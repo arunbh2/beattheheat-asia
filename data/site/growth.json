@@ -1102,7 +1102,7 @@
       "links": [{ "to": "lever:hap", "why": "City and state heat plans in nine cities, each at the stage its source shows.", "basis": "record" }]
     },
     {
-      "id": "g-heat-opportunities", "kind": "tool", "root": "institutions", "added": "2026-11-28", "pr": null,
+      "id": "g-heat-opportunities", "kind": "tool", "root": "institutions", "added": "2026-11-28", "pr": 374,
       "title": "Heat Opportunities: where you could help, and what is open now",
       "why": "One search for jobs, individual consultancies, fellowships, grants, research calls and tenders on extreme heat, each saying why it matters for heat in the listing's own words, with deadlines as published. Behind it, every organisation in the heat network had its public opportunity pages checked, and the page says plainly how many could be read.",
       "places": ["india", "singapore"], "people": ["workers"], "topics": ["hap", "coolbydesign"],
@@ -1113,6 +1113,19 @@
       "pages": [["/opportunities/", "Heat Opportunities"]],
       "action": ["Find a heat opportunity", "/opportunities/"],
       "links": [{ "to": "lever:hap", "why": "Roles supporting heat action planning, including Maharashtra's centre of excellence for heat resilience.", "basis": "record" }]
+    },
+    {
+      "id": "g-living-knowledge", "kind": "tool", "root": "practical", "added": "2026-11-28", "pr": null,
+      "title": "Living Knowledge: local practices for living with heat",
+      "why": "Earthen water pots, mud and thatch roofs, cooking at the edges of the day, shifting work to cooler hours: practices people across South and Southeast Asia already use, each recorded with what kind of evidence exists, where it stops working, and who has to decide, pay or carry the labour to keep it usable.",
+      "places": ["india", "bangladesh", "region"], "people": ["workers", "women"], "topics": ["coolbydesign", "hap"],
+      "event": { "what": "Feature published", "date": "2026-11-28" },
+      "review": "A targeted evidence scan, not a systematic review: logged searches of Europe PMC and Crossref by domain and region, official pages from WHO, UNICEF, UNFPA and the World Bank, and five seed sources appraised one by one. Twenty-eight sources were checked on GitHub; three abstracts were read through Crossref after journal pages refused the checker, and all 53 claims passed. No community, organisation or expert was contacted, and an attribution in the brief could not be verified and was left out.",
+      "effort": { "asked": "What would allow a valuable local practice to remain usable as heat intensifies, and who needs to support that?", "inbox": "data/inbox/2026-11-living-knowledge", "dropped": "research/2026-11/living-knowledge/screening.json",
+                  "open": "Local-language searches; traditional houses in Malaysia, Indonesia and the Philippines in journals not read in full; measured effects of any local practice on people's heat strain; findings on women's adaptation in pregnancy; community and expert review." },
+      "pages": [["/living-knowledge/", "Living Knowledge"], ["/living-knowledge/churu/", "Churu worked example"]],
+      "action": ["Browse the practices", "/living-knowledge/#browse"],
+      "links": [{ "to": "lever:hap", "why": "The Churu plan writes traditional clothing, food and architecture into named public measures.", "basis": "record" }]
     },
     {
       "id": "g-bengaluru-ecosystem", "kind": "tool", "root": "institutions", "added": "2026-11-28", "pr": 371,

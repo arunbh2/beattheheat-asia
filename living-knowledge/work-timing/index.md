@@ -1,0 +1,159 @@
+---
+title: "Working in cooler hours: Living Knowledge"
+url: https://beattheheat.asia/living-knowledge/work-timing/
+updated: 2026-11-28
+licence: CC BY 4.0
+---
+
+> Shifting outdoor work to early morning and evening. In Jodhpur district, rural employment-scheme hours were moved from 9 am to 5 pm to 6 am to 11 am or noon after heat alerts; but daily-wage workers said they had to keep working to eat. In Dhaka, older workers' altered schedules 
+
+[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+
+# Working in cooler hours
+
+Shifting outdoor work to early morning and evening. In Jodhpur district, rural employment-scheme hours were moved from 9 am to 5 pm to 6 am to 11 am or noon after heat alerts; but daily-wage workers said they had to keep working to eat. In Dhaka, older workers' altered schedules were largely insufficient without support.
+
+Work and restLocal adaptationCommunity-reported practiceOfficial health guidance or review
+
+## What people do
+
+Many participants schedule work in cooler parts of the day; supervisors halve scheme hours when a heatwave alert arrives. Labourers limit time in direct sun but cannot stop working. In Bangladesh, planning work in cooler hours was one behaviour surveyed among construction workers.
+
+## Where, and whose knowledge
+
+**Documented in**: Jodhpur district, Rajasthan; Bangladesh and Dhaka; Nepal (India, Bangladesh, Nepal; precision as the sources give it, no household locations)
+
+**Knowledge category**: Local adaptation. Current adjustments reported by workers, supervisors and village heads.
+
+**Settings**: Work
+
+## Why it might work
+
+Proposed mechanism. Avoids the hottest hours, as WHO advises.
+
+## What the evidence says
+
+Every claim, with its kind of evidence and source
+
+- Community-reported practice Key informants said scheme working hours are adjusted in summer, for example from 9 am to 5 pm to 6 am to 11 am or 12 pm, when a heatwave alert is received.
+
+Where: Results, theme 3, vocational and transport adjustments. Source: [International Health (Oxford University Press): Sociocultural and indigenous practices of rural India in adapting to heat stress: an exploratory descriptive qualitative study](https://doi.org/10.1093/inthealth/ihaf153)
+
+- Community-reported practice Participants described sickness absence and loss of wages in extreme heat, making it hard for daily-wage workers to make ends meet.
+
+Where: Results, theme 3. Source: [International Health (Oxford University Press): Sociocultural and indigenous practices of rural India in adapting to heat stress: an exploratory descriptive qualitative study](https://doi.org/10.1093/inthealth/ihaf153)
+
+- Community-reported practice Planning work during cooler hours was among the adaptive behaviours examined among construction and welding workers in Bangladesh.
+
+Where: Abstract, results. Source: [Scientific Reports: Occupational heat risk perceptions and behavioral adaptation strategies among construction and welding workers in Bangladesh](https://doi.org/10.1038/s41598-026-53118-x)
+
+- Community-reported practice Older informal workers in Dhaka use altered work schedules and traditional cooling practices, but these were largely insufficient given socioeconomic constraints.
+
+Where: Abstract. Source: [Health & Place: Heatwaves and health vulnerabilities of older informal workers in Dhaka, Bangladesh: A qualitative study](https://doi.org/10.1016/j.healthplace.2026.103677)
+
+- Official health guidance or review WHO advises avoiding going outside and strenuous activity during the hottest time of day.
+
+Where: WHO fact sheet. Source: [World Health Organization: Climate change, heat and health (fact sheet)](https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health)
+
+## Climate fit and transferability
+
+**Documented here**: Hot and dry, Hot and humid: Jodhpur district, Rajasthan; Bangladesh and Dhaka; Nepal
+
+**What it depends on**: Not tied to humidity in these sources. Needs no water. Needs the employer.
+
+**Where it may not work**: Pay is by the day or piece and hours cannot be shifted; early starts clash with childcare and transport; night work brings its own risks.
+
+**Elsewhere**: Requires local assessment. It has not been tested beyond the places named, and hotter nights, water shortages or crowding can change how it performs.
+
+## Benefits, uncertainties and cautions
+
+**Observed or described benefits**: Less exposure at midday.
+
+**Still uncertain**: Whether earnings, output and illness change has not been measured in these sources.
+
+**Cautions**: Shifting hours does not replace rest, shade and water during work.
+
+## What makes this possible?
+
+**Authority**: Employer, scheme supervisor or the worker if self-employed
+
+**Money**: Workers bear lost earnings unless protected. Costs: not reported in the sources
+
+**Maintenance**: Employer
+
+**Labour**: Reorganised working day
+
+**Infrastructure and services**: space: None; tenure: None; materials: None; skills: None; services: Transport at early and late hours
+
+**Access**: Depends on employer permission and pay; the study records wage loss and sickness absence among daily-wage workers.
+
+## What can I do with this?
+
+### What the sources say
+
+- Official health guidance or review WHO advises avoiding going outside and strenuous activity during the hottest time of day.
+
+### Suggestions by group
+
+Common Shade's suggestion, not a source's recommendation.
+
+**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Back changed hours with rules that protect earnings and paid rest.
+
+**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Shift public works hours on heat alerts, as some villages already do; keep transport running early and late.
+
+**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+
+**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Plan sites with shaded rest areas.
+
+**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Change hours only with pay protected; give paid breaks, shade and water; let workers report heat safely.
+
+**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Use alerts to reach outdoor workers.
+
+**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Move outdoor activities out of the hottest hours.
+
+**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+
+**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+
+## Questions an evaluation could answer
+
+- Do hour shifts keep earnings whole? Do they reduce heat illness?
+
+## Related on Common Shade
+
+- [Factory heat](https://beattheheat.asia/factory-heat/)
+- [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+
+## Sources
+
+- **Sociocultural and indigenous practices of rural India in adapting to heat stress: an exploratory descriptive qualitative study**. International Health (Oxford University Press), 2025-12-26 (online). DOI 10.1093/inthealth/ihaf153; PMID 41450294; PMC13329950.
+Exploratory descriptive qualitative study: 3 focus groups, 11 in-depth and 5 key informant interviews. Two villages in different blocks of Jodhpur district, Rajasthan, India (villages not named). 36 participants (15 men, 21 women): villagers, village council heads, frontline health workers and medical officers. Fieldwork: March to June 2023. Access: Full text (Europe PMC, open access). Licence: CC BY 4.0. Funding: NIHR, through a Royal Society of Tropical Medicine and Hygiene early career grant (NIHR22130); funders had no role in design or results. Limits: Qualitative accounts show what people describe and value, not how common a practice is or whether it lowers temperatures or prevents illness. Some author interpretations (for example that a clay paste helps protect against heat illness) go beyond what was measured.
+[Open the source](https://doi.org/10.1093/inthealth/ihaf153) Other copies of the same study: https://pmc.ncbi.nlm.nih.gov/articles/PMC13329950/ (refused automated reading with a CAPTCHA on 28 November 2026); https://www.sahf.info/wp-content/uploads/sahf-learning-resources/reports-articles/AKG-paper-with-AIIMS-Jodhpur.pdf (a hosted copy of the same study)
+- **Occupational heat risk perceptions and behavioral adaptation strategies among construction and welding workers in Bangladesh**. Scientific Reports, 2026. DOI 10.1038/s41598-026-53118-x; PMC13381582.
+Cross-sectional survey. Bangladesh. 320 construction and welding workers. Access: Abstract checked (open access). Licence: CC BY-NC-ND. Funding: Not reported. Limits: Self-reported behaviour; associations, not effects.
+[Open the source](https://doi.org/10.1038/s41598-026-53118-x)
+- **Heatwaves and health vulnerabilities of older informal workers in Dhaka, Bangladesh: A qualitative study**. Health & Place, 2026. DOI 10.1016/j.healthplace.2026.103677; PMID 42127528.
+Reflexive thematic analysis of 21 in-depth interviews, 4 key informant interviews and 2 focus groups. Dhaka, Bangladesh. Older informal labourers. Access: Abstract only (not open access). Licence: Not open access. Funding: Not reported. Limits: Abstract only; qualitative.
+[Open the source](https://doi.org/10.1016/j.healthplace.2026.103677)
+- **Climate change, heat and health (fact sheet)**. World Health Organization.
+Official public health guidance. Global. Access: Web page. Licence: WHO terms of use. Funding: Not reported. Limits: General guidance, not an assessment of any local practice. Its agreement with a practice is noted only where its own words match.
+[Open the source](https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health)
+
+## Review, rights and corrections
+
+**Sources last read by the check**: 28 November 2026
+
+**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
+
+**Community review**: Not reviewed by the communities described
+
+**Expert review**: Not reviewed by an external expert
+
+**Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
+
+**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+
+[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+
+---
+Human edition: https://beattheheat.asia/living-knowledge/work-timing/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
