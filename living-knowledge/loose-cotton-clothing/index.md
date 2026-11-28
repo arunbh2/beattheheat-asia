@@ -23,7 +23,13 @@ The Churu plan describes loose, breathable cotton garments in light shades as a 
 
 **Documented in**: Rajasthan (Churu plan); Bangladesh (construction workers) (India, Bangladesh; precision as the sources give it, no household locations)
 
-**Local names**: *angarkha* (Hindi/Rajasthani): a loose upper garment, named in the Churu plan
+**Local names**: *angarkha* (Hindi/Rajasthani; Latin script (romanised); from the source): a loose upper garment, named in the Churu plan
+
+**Region and area**: South and Southeast Asia (and wider Asia); Rajasthan
+
+**Heat type**: Dry heat, Humid heat
+
+**Family**: [Light, loose and covering clothing](https://beattheheat.asia/living-knowledge/family/light-clothing/)
 
 **Knowledge category**: Traditional or inherited practice. Described as a long-standing practice in Rajasthan by the Churu plan and reported as a current adaptation by workers in Bangladesh; also general public health advice.
 
@@ -144,6 +150,8 @@ Official guidance for families. Asia-Pacific. Access: Web page. Licence: UNICEF 
 **Sources last read by the check**: 28 November 2026
 
 **Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
+
+**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
 
 **Community review**: Not reviewed by the communities described
 

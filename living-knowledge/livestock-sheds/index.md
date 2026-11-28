@@ -23,7 +23,13 @@ Participants described straw sheds that are easy to water and keep cooler, and s
 
 **Documented in**: Jodhpur district, Rajasthan; Dairy research setting (India; site not stated in the abstract) (India; precision as the sources give it, no household locations)
 
-**Local names**: *chappra* (Hindi/Rajasthani): an animal shed made of straw
+**Local names**: *chappra* (Hindi/Rajasthani; Latin script (romanised); from the source): an animal shed made of straw
+
+**Region and area**: South and Southeast Asia (and wider Asia); Rajasthan (Thar Desert)
+
+**Heat type**: Dry heat
+
+**Family**: [Shelter and cooling for livestock](https://beattheheat.asia/living-knowledge/family/animal-shelter/)
 
 **Knowledge category**: Traditional or inherited practice. Straw sheds (chappra) reported by villagers; a ventilated thatched shed tested in a dairy study.
 
@@ -119,6 +125,8 @@ Controlled comparison of two shed designs. Not stated in the abstract (Indian da
 **Sources last read by the check**: 28 November 2026
 
 **Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
+
+**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
 
 **Community review**: Not reviewed by the communities described
 

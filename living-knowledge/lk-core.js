@@ -34,6 +34,14 @@
     guidance: "WHO, UNICEF, UNFPA or a systematic review says this in its own words.",
     interpretation: "What the authors conclude or believe; shown so the reader can weigh it, never as a finding."
   };
+  const HEAT_TYPE = { dry: "Dry heat", humid: "Humid heat", "coastal-humid": "Coastal humid heat", "hot-nights": "Hot nights", compound: "Heat with drought or flooding" };
+  const REGION = { Asia: "South and Southeast Asia (and wider Asia)", Elsewhere: "Learning from elsewhere" };
+  const REVIEW = { editorial: "Editorial review", "second-coder": "Second coder", community: "Community review", expert: "Expert review" };
+  const LINK = { "documented-transfer": "Documented transfer", analogue: "Analogue", contrast: "Contrast" };
+  const LINK_NOTE = { "documented-transfer": "A source says the practice moved from one place to the other, and what happened.", analogue: "The same idea in different conditions: Common Shade's comparison of the two records.", contrast: "The same idea with opposite results, and why." };
+  // more practices than this and the browse page shows the first cards, an index of all, and loads the rest when asked
+  const PAGE = 48;
+  const paginate = (list, page) => ({ shown: list.slice(0, page || PAGE), deferred: list.slice(page || PAGE) });
   const SETTING = { home: "Homes", work: "Work", public: "Public places and travel", neighbourhood: "Streets and neighbourhoods", care: "Care", livestock: "Livestock" };
   const FIT = { humidity: { dry: "Relies on dry air or dry heat", humid: "Studied in humid heat", both: "Not tied to humidity in these sources" },
     water: { none: "Needs no water", low: "Needs little water", some: "Needs some water", high: "Needs a lot of water" },
@@ -69,7 +77,7 @@
   const evidenceOf = cs => ORDER.filter(s => cs.some(c => c.status === s));
 
   // filters (state in the address): q, domain, country, climate, setting, evidence, category, water
-  const KEYS = ["q", "domain", "country", "climate", "setting", "evidence", "category", "water"];
+  const KEYS = ["q", "domain", "country", "climate", "setting", "evidence", "category", "water", "region", "heat", "family", "area"];
   function matches(p, s) {
     if (s.domain && p.domain !== s.domain) return false;
     if (s.country && !p.places.some(pl => pl.country === s.country)) return false;
@@ -78,7 +86,11 @@
     if (s.evidence && !p.evidence.includes(s.evidence)) return false;
     if (s.category && p.category !== s.category) return false;
     if (s.water && p.fit.water !== s.water) return false;
-    if (s.q) { const hay = [p.title, p.summary, (p.local_names || []).map(n => n.name).join(" "), p.places.map(pl => pl.place).join(" "), DOMAIN[p.domain]].join(" ").toLowerCase();
+    if (s.region && p.region !== s.region) return false;
+    if (s.heat && !(p.heat_type || []).includes(s.heat)) return false;
+    if (s.family && p.family !== s.family) return false;
+    if (s.area && !p.places.some(pl => pl.area && pl.area.replace(/ \(.*\)$/, "") === s.area)) return false;
+    if (s.q) { const hay = [p.title, p.summary, (p.local_names || []).map(n => n.name).join(" "), p.places.map(pl => pl.place + " " + (pl.area || "")).join(" "), DOMAIN[p.domain]].join(" ").toLowerCase();
       if (!String(s.q).toLowerCase().split(/\s+/).filter(Boolean).every(w => hay.includes(w))) return false; }
     return true;
   }
@@ -100,11 +112,11 @@
     return { shown: true, why, limits };
   }
   // comparison rows: the same fields for up to four practices; missing values read "Not reported"
-  const ROWS = [["Domain", p => DOMAIN[p.domain]], ["Where documented", p => p.places.map(pl => pl.place).join("; ")], ["Climate", p => p.climates.map(c => CLIMATE[c]).join(", ")],
+  const ROWS = [["Domain", p => DOMAIN[p.domain]], ["Where documented", p => p.places.map(pl => pl.place).join("; ")], ["Climate", p => p.climates.map(c => CLIMATE[c]).join(", ")], ["Heat type", p => (p.heat_type || []).map(h => HEAT_TYPE[h]).join(", ")],
     ["Kinds of evidence", p => p.evidence.map(e => STATUS[e]).join("; ")], ["What it needs", p => Object.entries(p.requires || {}).filter(([, v]) => v && v !== "None").map(([k, v]) => `${k}: ${v}`).join("; ") || "Nothing beyond what most households have"],
     ["Labour", p => p.labour], ["Water", p => p.water], ["Costs", p => p.cost ? `${p.cost.text}` : "Not reported in the sources"], ["Upkeep and limits", p => p.fails_when], ["What is uncertain", p => p.uncertain]];
   const compareRows = list => ROWS.map(([label, f]) => [label, list.map(p => { const v = f(p); return v == null || v === "" ? "Not reported" : v; })]);
   const MAX_COMPARE = 4;
 
-  return { DOMAIN, CATEGORY, CATEGORY_NOTE, CLIMATE, COUNTRY, STATUS, STATUS_NOTE, SETTING, FIT, STAKE, guidance, evidenceOf, KEYS, matches, readState, writeState, fit, compareRows, MAX_COMPARE };
+  return { HEAT_TYPE, REGION, REVIEW, LINK, LINK_NOTE, PAGE, paginate, DOMAIN, CATEGORY, CATEGORY_NOTE, CLIMATE, COUNTRY, STATUS, STATUS_NOTE, SETTING, FIT, STAKE, guidance, evidenceOf, KEYS, matches, readState, writeState, fit, compareRows, MAX_COMPARE };
 }));

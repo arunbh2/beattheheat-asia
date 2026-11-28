@@ -39,6 +39,15 @@ Singapore Southeast Asia | Searched; none located | Searched; none located | Pre
 Brunei Southeast Asia | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located |
 Timor-Leste Southeast Asia | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located |
 
+## India, state by state
+
+Practices documented in each Indian state or area, by domain. India spans dry, humid, coastal and mountain heat; a state missing here has not yet been covered.
+
+State or area | Clothing and textiles | Homes and buildings | Neighbourhoods and shared spaces | Water and evaporative practices | Food and diet | Work and rest | Care and recovery | Agriculture and livestock |
+Area not stated | | | | | | | | 2 |
+Rajasthan | 2 | 4 | 3 | 2 | 1 | 2 | 2 | 1 |
+West Bengal | | | 2 | | | | | |
+
 ## Where the evidence is thinnest
 
 - **Food and diet:** 1 checked record.

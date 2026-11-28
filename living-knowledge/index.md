@@ -28,13 +28,30 @@ Read this firstThis is a targeted evidence scan, not a systematic review, and it
 - [Care and recovery3 records](?domain=care)
 - [Agriculture and livestock2 records](?domain=agriculture)
 
+### Families: one idea, many places
+
+- [Cooling by evaporation4 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/evaporative-cooling/)
+- [Light, loose and covering clothing2 local versions](https://beattheheat.asia/living-knowledge/family/light-clothing/)
+- [Earth, lime and thatch in homes3 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/earth-lime-thatch/)
+- [Raised houses2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/raised-houses/)
+- [Courtyards and air wells3 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/courtyards-air-wells/)
+- [Shade in shared spaces2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shared-shade/)
+- [Shared drinking water1 local version](https://beattheheat.asia/living-knowledge/family/shared-water/)
+- [Moving tasks out of the hottest hours2 local versions](https://beattheheat.asia/living-knowledge/family/shifting-time/)
+- [Rest during work1 local version](https://beattheheat.asia/living-knowledge/family/rest-breaks/)
+- [Local ways of passing on heat warnings1 local version](https://beattheheat.asia/living-knowledge/family/local-warning/)
+- [Seasonal food and drink1 local version](https://beattheheat.asia/living-knowledge/family/seasonal-food/)
+- [Home remedies (documented, not recommended)1 local version](https://beattheheat.asia/living-knowledge/family/home-remedies/)
+- [Feeding infants in hot weather1 local version](https://beattheheat.asia/living-knowledge/family/infant-feeding/)
+- [Shelter and cooling for livestock1 local version](https://beattheheat.asia/living-knowledge/family/animal-shelter/)
+
 [Answer four questions about your setting](https://beattheheat.asia/living-knowledge/fit/) · [How a city plan uses local practice](https://beattheheat.asia/living-knowledge/churu/) · [What has and has not been found](https://beattheheat.asia/living-knowledge/coverage/) · Views for [state governments](https://beattheheat.asia/living-knowledge/for/state/), [municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/), [communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/), [artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/), [employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/), [health and care services](https://beattheheat.asia/living-knowledge/for/health/), [schools and educators](https://beattheheat.asia/living-knowledge/for/schools/), [researchers](https://beattheheat.asia/living-knowledge/for/research/), [funders](https://beattheheat.asia/living-knowledge/for/funders/)
 
 ## Browse the practices
 
 25 practices with every claim checked against its source.
 
-Clothing and textilesTraditional or inherited practice
+Clothing and textilesTraditional or inherited practiceDry heatHumid heat
 
 ### [Light, loose cotton clothing](https://beattheheat.asia/living-knowledge/loose-cotton-clothing/)
 
@@ -46,7 +63,7 @@ Evidence Community-reported practiceOfficial health guidance or reviewPolicy or 
 
 [Read the record](https://beattheheat.asia/living-knowledge/loose-cotton-clothing/)
 
-Clothing and textilesTraditional or inherited practice
+Clothing and textilesTraditional or inherited practiceDry heat
 
 ### [Rajasthani garments and head coverings (as described in the Churu plan)](https://beattheheat.asia/living-knowledge/rajasthani-garments/)
 
@@ -58,7 +75,7 @@ Evidence Policy or plan statement
 
 [Read the record](https://beattheheat.asia/living-knowledge/rajasthani-garments/)
 
-Homes and buildingsVernacular design
+Homes and buildingsVernacular designDry heat
 
 ### [Mud, hay and thatch houses, with more openings](https://beattheheat.asia/living-knowledge/kutcha-roofs/)
 
@@ -70,7 +87,7 @@ Evidence Community-reported practice
 
 [Read the record](https://beattheheat.asia/living-knowledge/kutcha-roofs/)
 
-Homes and buildingsVernacular design
+Homes and buildingsVernacular designDry heat
 
 ### [Lime or alum coating of roofs and floors, and lime plaster](https://beattheheat.asia/living-knowledge/lime-coating/)
 
@@ -82,7 +99,7 @@ Evidence Observed in the fieldCommunity-reported practicePolicy or plan statemen
 
 [Read the record](https://beattheheat.asia/living-knowledge/lime-coating/)
 
-Homes and buildingsLocal adaptation
+Homes and buildingsLocal adaptationDry heat
 
 ### [Wet sacks or cloths over doors and windows](https://beattheheat.asia/living-knowledge/wet-screens/)
 
@@ -94,7 +111,7 @@ Evidence Community-reported practice
 
 [Read the record](https://beattheheat.asia/living-knowledge/wet-screens/)
 
-Care and recoveryLocal adaptation
+Care and recoveryLocal adaptationDry heat
 
 ### [Cooking early and late, and stoves outside](https://beattheheat.asia/living-knowledge/cooking-timing/)
 
@@ -106,7 +123,7 @@ Evidence Community-reported practiceOfficial health guidance or review
 
 [Read the record](https://beattheheat.asia/living-knowledge/cooking-timing/)
 
-Neighbourhoods and shared spacesVernacular design
+Neighbourhoods and shared spacesVernacular designDry heat
 
 ### [Courtyards, dense lanes and shaded façades in old Rajasthan towns](https://beattheheat.asia/living-knowledge/courtyards-lanes/)
 
@@ -118,7 +135,7 @@ Evidence Policy or plan statementAn author's interpretation, not evidence
 
 [Read the record](https://beattheheat.asia/living-knowledge/courtyards-lanes/)
 
-Homes and buildingsLocal adaptation
+Homes and buildingsLocal adaptationHumid heat
 
 ### [Air wells in terraced houses](https://beattheheat.asia/living-knowledge/air-well-terrace/)
 
@@ -130,7 +147,7 @@ Evidence Measured in a specified settingAn author's interpretation, not evidence
 
 [Read the record](https://beattheheat.asia/living-knowledge/air-well-terrace/)
 
-Homes and buildingsVernacular design
+Homes and buildingsVernacular designHumid heat
 
 ### [Double-height mud houses](https://beattheheat.asia/living-knowledge/double-height-mud-house/)
 
@@ -142,7 +159,7 @@ Evidence Measured in a specified setting
 
 [Read the record](https://beattheheat.asia/living-knowledge/double-height-mud-house/)
 
-Homes and buildingsVernacular design
+Homes and buildingsVernacular designHumid heat
 
 ### [Vernacular stilt houses](https://beattheheat.asia/living-knowledge/stilt-house/)
 
@@ -154,7 +171,7 @@ Evidence Measured in a specified setting
 
 [Read the record](https://beattheheat.asia/living-knowledge/stilt-house/)
 
-Homes and buildingsTraditional or inherited practice
+Homes and buildingsTraditional or inherited practiceHumid heat
 
 ### [Simalungun traditional houses](https://beattheheat.asia/living-knowledge/simalungun-house/)
 
@@ -166,7 +183,7 @@ Evidence Measured in a specified setting
 
 [Read the record](https://beattheheat.asia/living-knowledge/simalungun-house/)
 
-Homes and buildingsVernacular design
+Homes and buildingsVernacular designDry heat
 
 ### [Courtyard houses in Jaffna](https://beattheheat.asia/living-knowledge/jaffna-courtyard/)
 
@@ -178,7 +195,7 @@ Evidence Measured in a specified setting
 
 [Read the record](https://beattheheat.asia/living-knowledge/jaffna-courtyard/)
 
-Water and evaporative practicesTraditional or inherited practice
+Water and evaporative practicesTraditional or inherited practiceDry heat
 
 ### [Earthen pots (matka) for drinking water](https://beattheheat.asia/living-knowledge/matka/)
 
@@ -190,7 +207,7 @@ Evidence Observed in the fieldCommunity-reported practicePolicy or plan statemen
 
 [Read the record](https://beattheheat.asia/living-knowledge/matka/)
 
-Water and evaporative practicesLocal adaptation
+Water and evaporative practicesLocal adaptationDry heat
 
 ### [Water bottles wrapped in wet jute](https://beattheheat.asia/living-knowledge/wet-jute-bottle/)
 
@@ -202,7 +219,7 @@ Evidence Observed in the field
 
 [Read the record](https://beattheheat.asia/living-knowledge/wet-jute-bottle/)
 
-Neighbourhoods and shared spacesLocal adaptation
+Neighbourhoods and shared spacesLocal adaptationDry heatHumid heat
 
 ### [Public water points: pots, taps and reservoirs](https://beattheheat.asia/living-knowledge/public-water/)
 
@@ -214,7 +231,7 @@ Evidence Community-reported practicePolicy or plan statement
 
 [Read the record](https://beattheheat.asia/living-knowledge/public-water/)
 
-Food and dietTraditional or inherited practice
+Food and dietTraditional or inherited practiceDry heat
 
 ### [Summer foods and drinks: buttermilk, curd, millet and desert beans](https://beattheheat.asia/living-knowledge/summer-foods/)
 
@@ -226,7 +243,7 @@ Evidence Community-reported practice
 
 [Read the record](https://beattheheat.asia/living-knowledge/summer-foods/)
 
-Care and recoveryTraditional or inherited practice
+Care and recoveryTraditional or inherited practiceDry heat
 
 ### [Reported home remedies for heat illness (documented, not recommended)](https://beattheheat.asia/living-knowledge/home-remedies/)
 
@@ -238,7 +255,7 @@ Evidence Community-reported practiceAn author's interpretation, not evidence
 
 [Read the record](https://beattheheat.asia/living-knowledge/home-remedies/)
 
-Work and restLocal adaptation
+Work and restLocal adaptationDry heatHumid heat
 
 ### [Working in cooler hours](https://beattheheat.asia/living-knowledge/work-timing/)
 
@@ -250,7 +267,7 @@ Evidence Community-reported practiceOfficial health guidance or review
 
 [Read the record](https://beattheheat.asia/living-knowledge/work-timing/)
 
-Work and restLocal adaptation
+Work and restLocal adaptationHumid heat
 
 ### [Regular breaks during work](https://beattheheat.asia/living-knowledge/rest-breaks/)
 
@@ -262,7 +279,7 @@ Evidence Community-reported practiceAn author's interpretation, not evidence
 
 [Read the record](https://beattheheat.asia/living-knowledge/rest-breaks/)
 
-Work and restLocal adaptation
+Work and restLocal adaptationDry heat
 
 ### [Village information groups that pass on heat alerts](https://beattheheat.asia/living-knowledge/village-alert-group/)
 
@@ -274,7 +291,7 @@ Evidence Community-reported practice
 
 [Read the record](https://beattheheat.asia/living-knowledge/village-alert-group/)
 
-Neighbourhoods and shared spacesLocal adaptation
+Neighbourhoods and shared spacesLocal adaptationDry heatHumid heat
 
 ### [Trees around homes and shared spaces](https://beattheheat.asia/living-knowledge/trees-shade/)
 
@@ -286,7 +303,7 @@ Evidence Measured in a specified settingObserved in the fieldCommunity-reported 
 
 [Read the record](https://beattheheat.asia/living-knowledge/trees-shade/)
 
-Neighbourhoods and shared spacesLocal adaptation
+Neighbourhoods and shared spacesLocal adaptationHumid heat
 
 ### [Shaded streets and covered walkways](https://beattheheat.asia/living-knowledge/street-shade/)
 
@@ -298,7 +315,7 @@ Evidence Measured in a specified settingPolicy or plan statement
 
 [Read the record](https://beattheheat.asia/living-knowledge/street-shade/)
 
-Care and recoveryLocal adaptation
+Care and recoveryLocal adaptationDry heatHumid heat
 
 ### [Feeding infants in hot weather: water supplements and exclusive breastfeeding](https://beattheheat.asia/living-knowledge/infant-feeding-heat/)
 
@@ -310,7 +327,7 @@ Evidence Official health guidance or review
 
 [Read the record](https://beattheheat.asia/living-knowledge/infant-feeding-heat/)
 
-Agriculture and livestockTraditional or inherited practice
+Agriculture and livestockTraditional or inherited practiceDry heat
 
 ### [Thatched sheds and water spraying for livestock](https://beattheheat.asia/living-knowledge/livestock-sheds/)
 
@@ -322,7 +339,7 @@ Evidence Measured in a specified settingCommunity-reported practice
 
 [Read the record](https://beattheheat.asia/living-knowledge/livestock-sheds/)
 
-Agriculture and livestockTraditional or inherited practice
+Agriculture and livestockTraditional or inherited practiceDry heat
 
 ### [Earthen pot water for livestock](https://beattheheat.asia/living-knowledge/livestock-pot-water/)
 

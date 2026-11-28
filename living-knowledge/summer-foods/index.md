@@ -23,7 +23,13 @@ Respondents preferred buttermilk, curd and dairy, ate millet flatbreads and porr
 
 **Documented in**: Jodhpur district and Churu, Rajasthan (India; precision as the sources give it, no household locations)
 
-**Local names**: *chaas* (Hindi): buttermilk; *ker sangri* (Rajasthani): a dish of desert beans and capers; *bajra* (Hindi): pearl millet; *rabdi* (Hindi): a dessert of thickened milk
+**Local names**: *chaas* (Hindi; Latin script (romanised); from the source): buttermilk; *ker sangri* (Rajasthani; Latin script (romanised); from the source): a dish of desert beans and capers; *bajra* (Hindi; Latin script (romanised); from the source): pearl millet; *rabdi* (Hindi; Latin script (romanised); from the source): a dessert of thickened milk
+
+**Region and area**: South and Southeast Asia (and wider Asia); Rajasthan (Thar Desert)
+
+**Heat type**: Dry heat
+
+**Family**: [Seasonal food and drink](https://beattheheat.asia/living-knowledge/family/seasonal-food/)
 
 **Knowledge category**: Traditional or inherited practice. Reported seasonal food practices in Jodhpur district; described in the Churu plan.
 
@@ -122,6 +128,8 @@ Exploratory descriptive qualitative study: 3 focus groups, 11 in-depth and 5 key
 **Sources last read by the check**: 28 November 2026
 
 **Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
+
+**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
 
 **Community review**: Not reviewed by the communities described
 

@@ -25,7 +25,13 @@ Participants preferred home remedies for milder illness, including multani mitti
 
 **Documented in**: Two villages, Jodhpur district, Rajasthan (India; precision as the sources give it, no household locations)
 
-**Local names**: *multani mitti* (Hindi/Urdu): bentonite clay, applied to the skin
+**Local names**: *multani mitti* (Hindi/Urdu; Latin script (romanised); from the source): bentonite clay, applied to the skin
+
+**Region and area**: South and Southeast Asia (and wider Asia); Rajasthan (Thar Desert)
+
+**Heat type**: Dry heat
+
+**Family**: [Home remedies (documented, not recommended)](https://beattheheat.asia/living-knowledge/family/home-remedies/)
 
 **Knowledge category**: Traditional or inherited practice. Remedies described by participants as traditional.
 
@@ -124,6 +130,8 @@ Exploratory descriptive qualitative study: 3 focus groups, 11 in-depth and 5 key
 **Sources last read by the check**: 28 November 2026
 
 **Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
+
+**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
 
 **Community review**: Not reviewed by the communities described
 

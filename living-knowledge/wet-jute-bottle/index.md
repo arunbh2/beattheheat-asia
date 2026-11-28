@@ -23,6 +23,12 @@ Carrying water bottles, sometimes covered by wet jute, was observed as a common 
 
 **Documented in**: Two villages, Jodhpur district, Rajasthan (India; precision as the sources give it, no household locations)
 
+**Region and area**: South and Southeast Asia (and wider Asia); Rajasthan (Thar Desert)
+
+**Heat type**: Dry heat
+
+**Family**: [Cooling by evaporation](https://beattheheat.asia/living-knowledge/family/evaporative-cooling/)
+
 **Knowledge category**: Local adaptation. Observed and reported as a current practice during travel and work.
 
 **Settings**: Work, Public places and travel
@@ -114,6 +120,8 @@ Exploratory descriptive qualitative study: 3 focus groups, 11 in-depth and 5 key
 **Sources last read by the check**: 28 November 2026
 
 **Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
+
+**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
 
 **Community review**: Not reviewed by the communities described
 

@@ -1,0 +1,37 @@
+// Common Shade, Living Knowledge v2: fields added to the first edition's 25 records in Phase 0, kept apart so records.js
+// stays as reviewed. New records from later waves write these fields inline (inline values win). assemble.js merges them.
+//   family: one family id (families.js)
+//   heat_type: dry | humid | coastal-humid | hot-nights | compound, from the source's own description of the setting
+//   region: Asia | Elsewhere
+//   areas: one per place, in order: the state, province, division or district the source names (null where none)
+//   coastal: only where a source says the place is coastal (none in the first edition)
+//   names: per local name, translation_status where it differs from "from the source"
+"use strict";
+const R = "Rajasthan (Thar Desert)";
+module.exports = {
+ "loose-cotton-clothing": { family: "light-clothing", heat_type: ["dry", "humid"], region: "Asia", areas: ["Rajasthan", null] },
+ "rajasthani-garments": { family: "light-clothing", heat_type: ["dry"], region: "Asia", areas: ["Rajasthan"] },
+ "kutcha-roofs": { family: "earth-lime-thatch", heat_type: ["dry"], region: "Asia", areas: [R] },
+ "lime-coating": { family: "earth-lime-thatch", heat_type: ["dry"], region: "Asia", areas: [R, "Rajasthan"] },
+ "wet-screens": { family: "evaporative-cooling", heat_type: ["dry"], region: "Asia", areas: [R] },
+ "cooking-timing": { family: "shifting-time", heat_type: ["dry"], region: "Asia", areas: [R] },
+ "courtyards-lanes": { family: "courtyards-air-wells", heat_type: ["dry"], region: "Asia", areas: [R] },
+ "air-well-terrace": { family: "courtyards-air-wells", heat_type: ["humid"], region: "Asia", areas: [null] },
+ "double-height-mud-house": { family: "earth-lime-thatch", heat_type: ["humid"], region: "Asia", areas: ["Dhaka Division"] },
+ "stilt-house": { family: "raised-houses", heat_type: ["humid"], region: "Asia", areas: ["Central Sulawesi"], names: { "rumah panggung": "general term, not from the source" } },
+ "simalungun-house": { family: "raised-houses", heat_type: ["humid"], region: "Asia", areas: ["North Sumatra"] },
+ "jaffna-courtyard": { family: "courtyards-air-wells", heat_type: ["dry"], region: "Asia", areas: ["Northern Province"] },
+ "matka": { family: "evaporative-cooling", heat_type: ["dry"], region: "Asia", areas: [R] },
+ "wet-jute-bottle": { family: "evaporative-cooling", heat_type: ["dry"], region: "Asia", areas: [R] },
+ "public-water": { family: "shared-water", heat_type: ["dry", "humid"], region: "Asia", areas: [R, "West Bengal"] },
+ "summer-foods": { family: "seasonal-food", heat_type: ["dry"], region: "Asia", areas: [R] },
+ "home-remedies": { family: "home-remedies", heat_type: ["dry"], region: "Asia", areas: [R] },
+ "work-timing": { family: "shifting-time", heat_type: ["dry", "humid"], region: "Asia", areas: [R, null, null] },
+ "rest-breaks": { family: "rest-breaks", heat_type: ["humid"], region: "Asia", areas: [null] },
+ "village-alert-group": { family: "local-warning", heat_type: ["dry"], region: "Asia", areas: [R] },
+ "trees-shade": { family: "shared-shade", heat_type: ["dry", "humid"], region: "Asia", areas: [R, "West Bengal", "Siem Reap"] },
+ "street-shade": { family: "shared-shade", heat_type: ["humid"], region: "Asia", areas: ["Singapore"] },
+ "infant-feeding-heat": { family: "infant-feeding", heat_type: ["dry", "humid"], region: "Asia", areas: [null] },
+ "livestock-sheds": { family: "animal-shelter", heat_type: ["dry"], region: "Asia", areas: [R, null] },
+ "livestock-pot-water": { family: "evaporative-cooling", heat_type: ["dry"], region: "Asia", areas: [null] }
+};

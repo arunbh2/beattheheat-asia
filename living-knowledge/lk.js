@@ -24,8 +24,9 @@
     var list = $("[data-tray-list]", tray); if (list) list.textContent = picks.length + " of " + C.MAX_COMPARE + " chosen";
     var go = $("[data-tray-go]", tray); if (go) go.href = "/living-knowledge/compare/?ids=" + picks.join(",");
   }
-  $$("[data-compare]").forEach(function (b) { b.addEventListener("click", function () { var id = b.getAttribute("data-compare"), i = picks.indexOf(id);
-    if (i > -1) picks.splice(i, 1); else if (picks.length < C.MAX_COMPARE) picks.push(id); store.set("cs-lk-compare", picks); drawTray(); }); });
+  // delegated, so cards loaded later from cards.json work the same way
+  document.addEventListener("click", function (e) { var b = e.target.closest && e.target.closest("[data-compare]"); if (!b || b.disabled) return; var id = b.getAttribute("data-compare"), i = picks.indexOf(id);
+    if (i > -1) picks.splice(i, 1); else if (picks.length < C.MAX_COMPARE) picks.push(id); store.set("cs-lk-compare", picks); drawTray(); });
   var clear = $("[data-tray-clear]"); if (clear) clear.addEventListener("click", function () { picks = []; store.set("cs-lk-compare", picks); drawTray(); });
   drawTray();
 
@@ -33,8 +34,16 @@
   var form = $(".lk-filters");
   if (form) {
     var cards = $$(".lk-grid [data-id]"), count = $("[data-count]"), none = $("[data-none]"), state = C.readState(location.search);
+    // only the first page of cards is in the HTML; the rest load once, when a reader filters, searches or asks for all
+    var grid = $("[data-more]"), moreNote = $("[data-more-note]"), loaded = !grid, loading = false;
+    var loadMore = function () { if (loaded || loading) return; loading = true; count.textContent = "Loading the remaining practices...";
+      fetch(grid.getAttribute("data-more")).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) {
+        grid.insertAdjacentHTML("beforeend", d.cards.map(function (c) { return c.html; }).join("")); loaded = true; loading = false;
+        cards = $$(".lk-grid [data-id]"); if (moreNote) moreNote.hidden = true; drawTray(); run(false);
+      }).catch(function () { loading = false; count.textContent = "The remaining practices could not load, so this shows only the first page. Every practice is listed under Every practice below."; }); };
+    var all = $("[data-more-all]"); if (all) all.addEventListener("click", loadMore);
     var fill = function () { $$("[data-f]", form).forEach(function (el) { el.value = state[el.getAttribute("data-f")] || ""; }); };
-    var run = function (push) { var n = 0; cards.forEach(function (c) { var ok = C.matches(byId[c.getAttribute("data-id")], state); c.hidden = !ok; if (ok) n++; });
+    var run = function (push) { if (!loaded && Object.keys(state).length) loadMore(); var n = 0; cards.forEach(function (c) { var ok = C.matches(byId[c.getAttribute("data-id")], state); c.hidden = !ok; if (ok) n++; });
       count.textContent = n + (n === 1 ? " practice shown" : " practices shown") + (Object.keys(state).length ? " (filtered)." : ".");
       none.hidden = n > 0; if (push) history.replaceState(null, "", location.pathname + C.writeState(state) + location.hash); };
     form.addEventListener("input", function (e) { var k = e.target.getAttribute("data-f"); if (!k) return; if (e.target.value) state[k] = e.target.value; else delete state[k]; run(true); });

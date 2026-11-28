@@ -23,6 +23,12 @@ Construction workers were far more likely than welders to report increasing regu
 
 **Documented in**: Bangladesh (Bangladesh; precision as the sources give it, no household locations)
 
+**Region and area**: South and Southeast Asia (and wider Asia)
+
+**Heat type**: Humid heat
+
+**Family**: [Rest during work](https://beattheheat.asia/living-knowledge/family/rest-breaks/)
+
 **Knowledge category**: Local adaptation. Reported adaptive behaviour among workers.
 
 **Settings**: Work
@@ -123,6 +129,8 @@ Cross-sectional pilot study with structured interviews. Dhaka, Bangladesh. 416 i
 **Sources last read by the check**: 28 November 2026
 
 **Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
+
+**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
 
 **Community review**: Not reviewed by the communities described
 

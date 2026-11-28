@@ -23,6 +23,12 @@ Many participants schedule work in cooler parts of the day; supervisors halve sc
 
 **Documented in**: Jodhpur district, Rajasthan; Bangladesh and Dhaka; Nepal (India, Bangladesh, Nepal; precision as the sources give it, no household locations)
 
+**Region and area**: South and Southeast Asia (and wider Asia); Rajasthan (Thar Desert)
+
+**Heat type**: Dry heat, Humid heat
+
+**Family**: [Moving tasks out of the hottest hours](https://beattheheat.asia/living-knowledge/family/shifting-time/)
+
 **Knowledge category**: Local adaptation. Current adjustments reported by workers, supervisors and village heads.
 
 **Settings**: Work
@@ -144,6 +150,8 @@ Official public health guidance. Global. Access: Web page. Licence: WHO terms of
 **Sources last read by the check**: 28 November 2026
 
 **Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
+
+**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
 
 **Community review**: Not reviewed by the communities described
 

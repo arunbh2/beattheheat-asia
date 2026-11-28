@@ -23,6 +23,12 @@ Measurements inside and outside the house were compared with simulation results.
 
 **Documented in**: Simalungun, North Sumatra (Indonesia; precision as the sources give it, no household locations)
 
+**Region and area**: South and Southeast Asia (and wider Asia); North Sumatra
+
+**Heat type**: Humid heat
+
+**Family**: [Raised houses](https://beattheheat.asia/living-knowledge/family/raised-houses/)
+
 **Knowledge category**: Traditional or inherited practice. The study describes a traditional house whose form is passed down through generations.
 
 **Settings**: Homes
@@ -95,6 +101,19 @@ Common Shade's suggestion, not a source's recommendation.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
+## Learn from elsewhere
+
+Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
+
+- Analogue [Vernacular stilt houses](https://beattheheat.asia/living-knowledge/stilt-house/)
+**What matches:** Both are traditional or vernacular raised timber houses in Indonesia, measured indoors and outdoors.
+
+**What differs:** Palu's study reports peak temperatures by room; the Simalungun abstract reports comfort without numbers. Central Sulawesi versus North Sumatra; climates and house forms differ.
+
+**Test first:** Compare upper and lower rooms, and roof forms, in the houses people live in now.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Report measured temperatures, period and comparison houses.
@@ -110,6 +129,8 @@ Temperature and humidity measurements compared with a building simulation. Simal
 **Sources last read by the check**: 28 November 2026
 
 **Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
+
+**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
 
 **Community review**: Not reviewed by the communities described
 

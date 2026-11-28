@@ -19,15 +19,18 @@ let _m;
 function load(opts = {}) {
   if (_m && !opts.fresh) return _m;
   const P = read(path.join(DIR, "practices.json"), { records: [] }).records, CL = read(path.join(DIR, "claims.json"), { records: [] }).records, S = read(path.join(DIR, "sources.json"), { records: [] }).records;
-  const LC = read(path.join(INBOX, "link-check.json"), {}), X = read(path.join(INBOX, "_excerpts.json"), {}), staged = read(path.join(INBOX, "sources.json"), []);
-  const urlOf = Object.fromEntries(staged.map(r => [r.id.replace(/^src-lk-/, ""), r.url]));
+  const FAM = read(path.join(DIR, "families.json"), { records: [] }).records, LNK = read(path.join(DIR, "links.json"), { records: [] }).records;
+  // one inbox per batch (several waves); each source is checked against its own batch's results
+  const inbox = {}; const box = b => { if (!inbox[b]) { const d = path.join(ROOT, "data", "inbox", b); inbox[b] = { LC: read(path.join(d, "link-check.json"), {}), X: read(path.join(d, "_excerpts.json"), {}), staged: read(path.join(d, "sources.json"), []) }; } return inbox[b]; };
   const src = Object.fromEntries(S.map(s => [s.id, s]));
+  const B = sid => box((src[sid] || {}).batch || "2026-11-living-knowledge");
+  const urlOf = sid => { const r = B(sid).staged.find(x => x.id === `src-lk-${sid}`); return r ? r.url : null; };
   // a term is found when the checker marked it found on that url, or it is in the stored excerpt text
-  const found = (sid, term) => { const u = urlOf[sid]; if (!u) return false; const t = (LC._terms || {})[u] || {}; if (t[term]) return true;
-    const x = X[`src-lk-${sid}`] || {}; return norm([x.title || "", ...(x.around || []), x.opening || ""].join(" ")).includes(norm(term)); };
-  const ran = sid => { const u = urlOf[sid]; return !!u && LC[u] !== undefined; };
-  const status = sid => { const u = urlOf[sid]; return u ? String(LC[u] || "not checked") : "not staged"; };
-  const checked = sid => (X[`src-lk-${sid}`] || {}).checked || null;
+  const found = (sid, term) => { const u = urlOf(sid); if (!u) return false; const b = B(sid), t = (b.LC._terms || {})[u] || {}; if (t[term]) return true;
+    const x = b.X[`src-lk-${sid}`] || {}; return norm([x.title || "", ...(x.around || []), x.opening || ""].join(" ")).includes(norm(term)); };
+  const ran = sid => { const u = urlOf(sid); return !!u && B(sid).LC[u] !== undefined; };
+  const status = sid => { const u = urlOf(sid); return u ? String(B(sid).LC[u] || "not checked") : "not staged"; };
+  const checked = sid => (B(sid).X[`src-lk-${sid}`] || {}).checked || null;
   const claims = CL.map(c => { const missing = c.terms.filter(([s, t]) => !found(s, t)).map(([s, t]) => `${s}: "${t}"`), notRun = [...new Set(c.terms.map(t => t[0]))].filter(s => !ran(s));
     return Object.assign({}, c, { confirmed: !missing.length && !notRun.length, missing, not_run: notRun }); });
   const byClaim = Object.fromEntries(claims.map(c => [c.id, c]));
@@ -37,7 +40,11 @@ function load(opts = {}) {
     return Object.assign({}, p, { public: pub, held_claims: held.map(c => ({ id: c.id, missing: c.missing, not_run: c.not_run })), claim_records: cs, source_ids: srcIds,
       evidence: CORE.evidenceOf(cs), checked: srcIds.map(checked).filter(Boolean).sort()[0] || null }); });
   const sources = S.map(s => Object.assign({}, s, { check_status: status(s.id), checked: checked(s.id) }));
-  _m = { practices, public: practices.filter(p => p.public), held: practices.filter(p => !p.public), claims, byClaim, sources, src: Object.fromEntries(sources.map(s => [s.id, s])), SOUTH, SOUTHEAST };
+  const pub = new Set(practices.filter(p => p.public).map(p => p.id));
+  // a link shows only when both practices are public; a family lists only public instances
+  const links = LNK.map(l => Object.assign({}, l, { public: pub.has(l.a) && pub.has(l.b) }));
+  const families = FAM.map(f => Object.assign({}, f, { instances: practices.filter(p => p.family === f.id && p.public).map(p => p.id) }));
+  _m = { practices, public: practices.filter(p => p.public), held: practices.filter(p => !p.public), claims, byClaim, sources, src: Object.fromEntries(sources.map(s => [s.id, s])), families, links, publicLinks: links.filter(l => l.public), SOUTH, SOUTHEAST };
   return _m;
 }
 
@@ -56,6 +63,12 @@ function coverage() {
   return rows;
 }
 
+// sub-national coverage: for each country, the areas (state, province, division) with public practices, by domain
+function areaCoverage(code) {
+  const m = load(), out = {};
+  m.public.forEach(p => p.places.filter(pl => pl.country === code).forEach(pl => { const a = (pl.area || "Area not stated").replace(/ \(.*\)$/, ""); (out[a] = out[a] || {})[p.domain] = ((out[a] || {})[p.domain] || 0) + 1; }));
+  return out;
+}
 // refuses broken references and unknown labels
 function validate() {
   const m = load(), bad = [], ids = new Set();
@@ -72,6 +85,15 @@ function validate() {
     const SOL = new Set(read(path.join(ROOT, "research", "2026-10", "passive_solutions.json"), { passive_solutions: [] }).passive_solutions.map(x => x.id));
     (p.links.solutions || []).forEach(s => { if (!SOL.has(s)) bad.push(`${p.id}: solution ${s} not in the solutions library`); });
   });
+  const FAMS = new Set(m.families.map(f => f.id));
+  m.practices.forEach(p => { if (!FAMS.has(p.family)) bad.push(`${p.id}: family ${p.family} missing`); if (!["Asia", "Elsewhere"].includes(p.region)) bad.push(`${p.id}: region ${p.region}`);
+    (p.heat_type || []).forEach(h => { if (!CORE.HEAT_TYPE[h]) bad.push(`${p.id}: heat type ${h}`); });
+    (p.local_names || []).forEach(n => { if (!n.language || !n.translation_status) bad.push(`${p.id}: local name ${n.name} needs a language and translation status`); });
+    (p.places || []).forEach(pl => { if (pl.koppen && !pl.koppen_source) bad.push(`${p.id}: Köppen class without its source`); });
+    ((p.review || {}).entries || []).forEach(e => { if (!CORE.REVIEW[e.type]) bad.push(`${p.id}: review type ${e.type}`); }); });
+  m.links.forEach(l => { const pa = m.practices.find(p => p.id === l.a), pb = m.practices.find(p => p.id === l.b);
+    if (!pa || !pb) bad.push(`${l.id}: practice missing`); if (!(l.matches || []).length || !(l.differs || []).length) bad.push(`${l.id}: matches and differs needed`);
+    if (!CORE.LINK[l.kind]) bad.push(`${l.id}: kind ${l.kind}`); if (l.kind === "documented-transfer" && !(l.sources || []).length) bad.push(`${l.id}: a documented transfer needs a source`); });
   m.claims.forEach(c => {
     if (!CORE.STATUS[c.status]) bad.push(`${c.id}: status ${c.status}`);
     c.sources.forEach(s => { if (!m.src[s]) bad.push(`${c.id}: source ${s} missing`); });
@@ -80,4 +102,4 @@ function validate() {
   });
   return bad;
 }
-module.exports = { load, coverage, validate, SOUTH, SOUTHEAST, ROOT, DIR, INBOX };
+module.exports = { load, coverage, areaCoverage, validate, SOUTH, SOUTHEAST, ROOT, DIR, INBOX };
