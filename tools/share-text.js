@@ -54,6 +54,11 @@ function family(p, title) {
     const g = (require("../living-knowledge/lk-core.js").STAKE.find(x => x[0] === m[1]) || [])[1]; if (!g) return null;
     return `What ${g.toLowerCase()} could do with each documented local practice for living with heat: one suggestion per practice, its kind of evidence and what it depends on. Printable.`;
   }
+  if ((m = p.match(/^\/living-knowledge\/family\/([a-z0-9-]+)\/$/))) {
+    let f = null; try { f = (JSON.parse(require("fs").readFileSync(require("path").join(__dirname, "..", "living-knowledge", "practices.json"), "utf8")).families || []).find(x => x.id === m[1]); } catch (e) { return null; }
+    if (!f) return null;
+    return `${f.title}: local versions of one idea for living with heat, side by side, with where each is documented, its kind of evidence, where it may not work, and what to test before one place learns from another.`;
+  }
   if ((m = p.match(/^\/living-knowledge\/([a-z0-9-]+)\/$/))) {
     let r = null; try { r = JSON.parse(require("fs").readFileSync(require("path").join(__dirname, "..", "living-knowledge", "practices.json"), "utf8")).practices.find(x => x.id === m[1]); } catch (e) { return null; }
     if (!r) return null;

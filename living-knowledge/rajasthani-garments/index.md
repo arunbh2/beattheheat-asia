@@ -23,7 +23,13 @@ The plan lists angarkha and lehariya turbans for men and odhnis and lehengas for
 
 **Documented in**: Churu, Rajasthan (India; precision as the sources give it, no household locations)
 
-**Local names**: *lehariya turban* (Rajasthani): a tie-dyed turban, named for men; *odhni* (Hindi/Rajasthani): a head and shoulder covering, named for women; *lehenga* (Hindi): a long skirt, named for women
+**Local names**: *lehariya turban* (Rajasthani; Latin script (romanised); from the source): a tie-dyed turban, named for men; *odhni* (Hindi/Rajasthani; Latin script (romanised); from the source): a head and shoulder covering, named for women; *lehenga* (Hindi; Latin script (romanised); from the source): a long skirt, named for women
+
+**Region and area**: South and Southeast Asia (and wider Asia); Rajasthan
+
+**Heat type**: Dry heat
+
+**Family**: [Light, loose and covering clothing](https://beattheheat.asia/living-knowledge/family/light-clothing/)
 
 **Knowledge category**: Traditional or inherited practice. Named garments described by the Churu plan as traditional; the plan does not cite a study of them.
 
@@ -124,6 +130,8 @@ City heat action plan. Churu, Rajasthan, India. Access: Full text (PDF, 54 pages
 **Sources last read by the check**: 28 November 2026
 
 **Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
+
+**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
 
 **Community review**: Not reviewed by the communities described
 

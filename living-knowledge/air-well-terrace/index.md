@@ -23,6 +23,12 @@ The house's air well (an open shaft through the house) was monitored with temper
 
 **Documented in**: Malaysia (one terraced house) (Malaysia; precision as the sources give it, no household locations)
 
+**Region and area**: South and Southeast Asia (and wider Asia)
+
+**Heat type**: Humid heat
+
+**Family**: [Courtyards and air wells](https://beattheheat.asia/living-knowledge/family/courtyards-air-wells/)
+
 **Knowledge category**: Local adaptation. A modern terraced house using an air well, a feature with a long history in the region's shophouses; studied as a current design, not as a tradition.
 
 **Settings**: Homes
@@ -101,6 +107,19 @@ Common Shade's suggestion, not a source's recommendation.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
+## Learn from elsewhere
+
+Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
+
+- Analogue [Courtyards, dense lanes and shaded façades in old Rajasthan towns](https://beattheheat.asia/living-knowledge/courtyards-lanes/)
+**What matches:** Both open the middle of a building or block to the sky so warm air can leave and light can enter.
+
+**What differs:** Dry heat in old Bikaner; humid heat in a Malaysian terrace. Bikaner's effect is described, not measured; the Malaysian air well was measured for six months. The Malaysian study found the minimum opening rule less effective than intended in humid, still air.
+
+**Test first:** Measure air movement and humidity in the place you are working; in humid heat, an opening without breeze may do little.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Larger openings and night ventilation compared in the same house types.
@@ -120,6 +139,8 @@ Field measurement in one house over six months. Malaysia (one single-storey terr
 **Sources last read by the check**: 28 November 2026
 
 **Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
+
+**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
 
 **Community review**: Not reviewed by the communities described
 

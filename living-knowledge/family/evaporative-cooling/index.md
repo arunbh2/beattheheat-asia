@@ -1,0 +1,29 @@
+---
+title: "Cooling by evaporation: Living Knowledge"
+url: https://beattheheat.asia/living-knowledge/family/evaporative-cooling/
+updated: 2026-10-01
+licence: CC BY 4.0
+---
+
+> Using water evaporating from a porous or wet surface to cool water, air or a body. Works best in dry, moving air; needs water and helps little in humid heat.
+
+[Living Knowledge](https://beattheheat.asia/living-knowledge/) · Family
+
+# Cooling by evaporation
+
+Using water evaporating from a porous or wet surface to cool water, air or a body. Works best in dry, moving air; needs water and helps little in humid heat.
+
+One idea, many placesA family groups local versions of one idea so places can learn from one another. It carries no evidence of its own: each version's evidence, limits and conditions stay with that version, and a result in one place does not show a result in another.
+
+## Compared across places
+
+- Analogue [Earthen pots (matka) for drinking water](https://beattheheat.asia/living-knowledge/matka/) and [Earthen pot water for livestock](https://beattheheat.asia/living-knowledge/livestock-pot-water/)**What matches:** Both keep drinking water in unglazed earthen pots, cooled by evaporation.
+
+**What differs:** For people, use is observed and described; for animals, effects were measured in a chamber with sheep. Animal results do not show any effect for people.
+
+**Test first:** Measure water temperature and water safety in pots in use, in the dry and the humid season.
+
+Common Shade's comparison of the two records' own fields and sources.
+
+---
+Human edition: https://beattheheat.asia/living-knowledge/family/evaporative-cooling/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

@@ -1,6 +1,6 @@
 # Living Knowledge, 100x: the brief for the next editions
 
-**Written:** 28 November 2026, after the first edition went live (25 practices, 53 claims, 28 sources; 21 of the 25 practices touch India, most from one Rajasthan study).
+**Written:** 28 November 2026, after the first edition went live (25 practices, 53 claims, 28 sources; 17 of the 25 practices touch India, most from one Rajasthan study).
 **For:** Claude Code sessions working in this repository. Read this file in full, then `CLAUDE.md` (section "Living Knowledge"), `data/living-knowledge/README.md` and `research/2026-11/living-knowledge/PROGRESS.md`.
 
 ## How to use this file

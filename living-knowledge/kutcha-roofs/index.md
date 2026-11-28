@@ -23,7 +23,13 @@ Participants described thatched roofs that deflect direct sun, mud and hay walls
 
 **Documented in**: Two villages, Jodhpur district, Rajasthan (India; precision as the sources give it, no household locations)
 
-**Local names**: *kutcha house* (Hindi): a house with roofs and walls of mud, bamboo, clay, cow dung or other natural materials, as the study defines it
+**Local names**: *kutcha house* (Hindi; Latin script (romanised); from the source): a house with roofs and walls of mud, bamboo, clay, cow dung or other natural materials, as the study defines it
+
+**Region and area**: South and Southeast Asia (and wider Asia); Rajasthan (Thar Desert)
+
+**Heat type**: Dry heat
+
+**Family**: [Earth, lime and thatch in homes](https://beattheheat.asia/living-knowledge/family/earth-lime-thatch/)
 
 **Knowledge category**: Vernacular design. Older residents describe earlier kutcha houses built from local materials; the study does not identify them as Indigenous.
 
@@ -101,6 +107,19 @@ Common Shade's suggestion, not a source's recommendation.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
+## Learn from elsewhere
+
+Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
+
+- Analogue [Double-height mud houses](https://beattheheat.asia/living-knowledge/double-height-mud-house/)
+**What matches:** Both are earthen homes built from local materials, which residents describe as cooler than metal-roofed houses.
+
+**What differs:** Hot, dry Rajasthan versus humid Dhaka region. Rajasthan's account is recalled by older residents; the Dhaka study measured temperature, humidity and air speed. In Dhaka, a double-height room was more comfortable than a single-height one; height is part of the difference, not earth alone.
+
+**Test first:** Measure indoor temperatures day and night in earthen and metal-roofed homes on the same days, and check flood and rain damage to earth walls.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Measure indoor air temperature in earthen, tin and concrete homes on the same days, including nights.
@@ -122,6 +141,8 @@ Exploratory descriptive qualitative study: 3 focus groups, 11 in-depth and 5 key
 **Sources last read by the check**: 28 November 2026
 
 **Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
+
+**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
 
 **Community review**: Not reviewed by the communities described
 

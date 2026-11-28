@@ -23,6 +23,12 @@ The review of 18 studies found that cultural practices and advice continue to en
 
 **Documented in**: Low- and middle-income countries, including in Asia (Several countries; precision as the sources give it, no household locations)
 
+**Region and area**: South and Southeast Asia (and wider Asia)
+
+**Heat type**: Dry heat, Humid heat
+
+**Family**: [Feeding infants in hot weather](https://beattheheat.asia/living-knowledge/family/infant-feeding/)
+
 **Knowledge category**: Local adaptation. Giving water to young infants in hot weather is a widespread practice and advice in some settings; this record follows the evidence on it.
 
 **Settings**: Homes, Care
@@ -126,6 +132,8 @@ Official guidance for families. Asia-Pacific. Access: Web page. Licence: UNICEF 
 **Sources last read by the check**: 28 November 2026
 
 **Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
+
+**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
 
 **Community review**: Not reviewed by the communities described
 

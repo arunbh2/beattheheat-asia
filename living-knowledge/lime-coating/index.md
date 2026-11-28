@@ -23,6 +23,12 @@ Participants said a house with a thatched roof, open windows and a roof coated w
 
 **Documented in**: Jodhpur district and Bikaner, Rajasthan; Churu, Rajasthan (plan) (India; precision as the sources give it, no household locations)
 
+**Region and area**: South and Southeast Asia (and wider Asia); Rajasthan (Thar Desert); Rajasthan
+
+**Heat type**: Dry heat
+
+**Family**: [Earth, lime and thatch in homes](https://beattheheat.asia/living-knowledge/family/earth-lime-thatch/)
+
 **Knowledge category**: Vernacular design. Reported by villagers in Jodhpur district and described in older Bikaner buildings and the Churu plan.
 
 **Settings**: Homes
@@ -133,6 +139,8 @@ City heat action plan. Churu, Rajasthan, India. Access: Full text (PDF, 54 pages
 **Sources last read by the check**: 28 November 2026
 
 **Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
+
+**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
 
 **Community review**: Not reviewed by the communities described
 

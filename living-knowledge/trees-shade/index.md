@@ -23,6 +23,12 @@ Participants in West Bengal preferred nature-based solutions over infrastructure
 
 **Documented in**: Jodhpur district, Rajasthan; Dalkhola, West Bengal; Angkor temples, Cambodia (India, Cambodia; precision as the sources give it, no household locations)
 
+**Region and area**: South and Southeast Asia (and wider Asia); Rajasthan (Thar Desert); West Bengal; Siem Reap
+
+**Heat type**: Dry heat, Humid heat
+
+**Family**: [Shade in shared spaces](https://beattheheat.asia/living-knowledge/family/shared-shade/)
+
 **Knowledge category**: Local adaptation. Reported and observed in Rajasthan and West Bengal; trees as protection from heat are not classified as Indigenous here.
 
 **Settings**: Streets and neighbourhoods, Homes
@@ -113,6 +119,19 @@ Common Shade's suggestion, not a source's recommendation.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
+## Learn from elsewhere
+
+Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
+
+- Analogue [Shaded streets and covered walkways](https://beattheheat.asia/living-knowledge/street-shade/)
+**What matches:** Both put people and surfaces in shade; shade mainly cuts radiant heat from sun and hot surfaces.
+
+**What differs:** Trees in Rajasthan and West Bengal are described by residents; Singapore's street shade was measured on one hot afternoon. Trees need water and years to grow; built shade needs construction and upkeep. The Angkor measurements describe sites, not people.
+
+**Test first:** Map where people actually wait, work and walk, and measure radiant heat there with and without shade.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Measure shade temperatures where people rest and work.
@@ -142,6 +161,8 @@ Regional report (summary page). East Asia and Pacific. Access: Web page (summary
 **Sources last read by the check**: 28 November 2026
 
 **Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
+
+**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
 
 **Community review**: Not reviewed by the communities described
 

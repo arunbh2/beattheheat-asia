@@ -23,7 +23,13 @@ Members are mainly workers, labourers and shopkeepers; messages are meant to rea
 
 **Documented in**: Jodhpur district, Rajasthan (India; precision as the sources give it, no household locations)
 
-**Local names**: *Sajag* (Hindi): meaning alert or aware, the group's name
+**Local names**: *Sajag* (Hindi; Latin script (romanised); from the source): meaning alert or aware, the group's name
+
+**Region and area**: South and Southeast Asia (and wider Asia); Rajasthan (Thar Desert)
+
+**Heat type**: Dry heat
+
+**Family**: [Local ways of passing on heat warnings](https://beattheheat.asia/living-knowledge/family/local-warning/)
 
 **Knowledge category**: Local adaptation. A contemporary village arrangement described by a village council head.
 
@@ -116,6 +122,8 @@ Exploratory descriptive qualitative study: 3 focus groups, 11 in-depth and 5 key
 **Sources last read by the check**: 28 November 2026
 
 **Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
+
+**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
 
 **Community review**: Not reviewed by the communities described
 

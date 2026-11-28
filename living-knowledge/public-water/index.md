@@ -23,7 +23,13 @@ Village councils and rural employment-scheme workers help set up temporary shelt
 
 **Documented in**: Jodhpur district and Churu, Rajasthan; Dalkhola, West Bengal (India; precision as the sources give it, no household locations)
 
-**Local names**: *kund* (Hindi/Rajasthani): a traditional water storage tank, named in the Churu plan
+**Local names**: *kund* (Hindi/Rajasthani; Latin script (romanised); from the source): a traditional water storage tank, named in the Churu plan
+
+**Region and area**: South and Southeast Asia (and wider Asia); Rajasthan (Thar Desert); West Bengal
+
+**Heat type**: Dry heat, Humid heat
+
+**Family**: [Shared drinking water](https://beattheheat.asia/living-knowledge/family/shared-water/)
 
 **Knowledge category**: Local adaptation. Community and municipal arrangements reported in Rajasthan and West Bengal.
 
@@ -127,6 +133,8 @@ City heat action plan. Churu, Rajasthan, India. Access: Full text (PDF, 54 pages
 **Sources last read by the check**: 28 November 2026
 
 **Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
+
+**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
 
 **Community review**: Not reviewed by the communities described
 

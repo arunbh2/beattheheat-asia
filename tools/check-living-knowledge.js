@@ -62,9 +62,34 @@ ok(C.fit(fx, { humidity: "humid" }).limits.some(l => /humid/.test(l)), "fit: a d
 ok(C.fit(fx, { water: "limited" }).limits.some(l => /water/i.test(l)), "fit: a water-hungry practice is flagged where water is limited");
 ok(C.fit(fx, { setting: "work" }).shown === false && /Documented for/.test(C.fit(fx, { setting: "work" }).why[0]), "fit: a practice documented for other settings is left out, and says why");
 ok(!JSON.stringify(C.fit(fx, { humidity: "dry", water: "reliable", setting: "home" })).match(/safe|guarantee|degrees cooler/i), "fit: never says safe, guarantees or predicts cooling");
-ok(C.compareRows([fx, Object.assign({}, fx, { labour: "" })])[5][1][1] === "Not reported", "comparison: missing values read Not reported, never blank or zero");
+ok(C.compareRows([fx, Object.assign({}, fx, { labour: "" })]).find(r => r[0] === "Labour")[1][1] === "Not reported", "comparison: missing values read Not reported, never blank or zero");
 ok(C.matches(fx, { domain: "buildings", climate: "hot-dry" }) && !C.matches(fx, { domain: "food" }) && C.matches(fx, { q: "wet screen" }) && !C.matches(fx, { q: "matka" }), "filters match domain, climate and search words");
 ok(JSON.stringify(C.readState(C.writeState({ domain: "water", country: "IN" }))) === JSON.stringify({ domain: "water", country: "IN" }), "filter state survives a round trip through the address");
+
+// ---- schema v2: families, links, geography, heat type, language, review states, batches, pagination
+ok(m.practices.every(p => m.families.some(f => f.id === p.family)), "every practice belongs to exactly one family that exists");
+ok(m.families.every(f => f.id && f.title && f.summary && C.DOMAIN[f.domain]), "every family has a title, summary and domain");
+ok(m.links.every(l => C.LINK[l.kind] && l.matches.length && l.differs.length && l.test_first && l.basis), "every link between practices says its kind, what matches, what differs, what to test first and its basis");
+ok(m.links.filter(l => l.kind === "documented-transfer").every(l => (l.sources || []).length), "a link is called a documented transfer only with a source that documents it");
+ok(m.links.every(l => !l.public || (P.some(p => p.id === l.a) && P.some(p => p.id === l.b))), "a link shows only when both practices are public");
+ok(m.practices.every(p => ["Asia", "Elsewhere"].includes(p.region)), "every practice has one region, Asia or Learning from elsewhere");
+ok(m.practices.every(p => (p.heat_type || []).every(h => C.HEAT_TYPE[h])), "heat types use the shared labels");
+ok(m.practices.every(p => p.places.every(pl => !pl.koppen || pl.koppen_source)), "a Koppen class is shown only with its source");
+ok(m.practices.every(p => p.places.every(pl => pl.coastal == null || typeof pl.coastal === "boolean")), "coastal is yes or no only where the source says so, otherwise not stated");
+ok(m.practices.every(p => p.local_names.every(n => n.language && n.script && n.translation_status)), "every local name carries its language, script and translation status");
+ok(m.practices.every(p => (p.review.entries || []).length && p.review.entries.every(e => C.REVIEW[e.type] && e.date && e.scope)), "every review is typed and dated, and says what it covered");
+ok(m.practices.every(p => (p.review.entries || []).every(e => e.type !== "editorial" || /not a second coder/i.test(e.scope))), "an editorial reading never stands in for a second coder, community or expert review");
+ok(m.sources.every(s => /^\d{4}-\d{2}-[a-z0-9-]+$/.test(s.batch) && exists(`data/inbox/${s.batch}/sources.json`)), "every source names its batch and that batch is staged");
+const pgn = C.paginate(Array.from({ length: C.PAGE + 5 }, (_, i) => i));
+ok(pgn.shown.length === C.PAGE && pgn.deferred.length === 5 && C.paginate([1, 2]).deferred.length === 0, "pagination: the first page is in the HTML and the rest is deferred, nothing lost");
+ok(C.matches(Object.assign({}, fx, { heat_type: ["humid"], region: "Asia", family: "x", places: [{ country: "IN", place: "P", area: "Kerala (coast)" }] }), { heat: "humid", region: "Asia", family: "x", area: "Kerala" }) && !C.matches(Object.assign({}, fx, { heat_type: ["dry"] }), { heat: "humid" }), "filters match heat type, region, family and state or province");
+if (exists("living-knowledge/index.html")) {
+  const html = read("living-knowledge/index.html");
+  ok(m.families.filter(f => f.instances.length).every(f => exists(`living-knowledge/family/${f.id}/index.html`)), "a page is built for every family with a public practice");
+  ok(P.length <= C.PAGE ? !exists("living-knowledge/cards.json") && !/data-more=/.test(html) : exists("living-knowledge/cards.json") && /data-more=/.test(html) && /Every practice \(/.test(html), "deferred cards exist exactly when there are more practices than one page, with a full index for readers without JavaScript");
+  const linked = m.publicLinks[0]; ok(!linked || read(`living-knowledge/${linked.a}/index.html`).includes("Learn from elsewhere"), "a practice with a public link shows Learn from elsewhere");
+  ok(/India, state by state/.test(read("living-knowledge/coverage/index.html")), "the coverage page shows India state by state");
+}
 
 // ---- refresh never empties the data
 const wf = exists(".github/workflows/living-knowledge-refresh.yml") ? read(".github/workflows/living-knowledge-refresh.yml") : "";

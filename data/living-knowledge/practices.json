@@ -1,5 +1,5 @@
 {
- "about": "Living Knowledge practice records (build-only). Written from research/2026-11/living-knowledge/records.js by assemble.js; edit there. A practice is shown only when every claim it rests on passed the source check (tools/living-knowledge.js).",
+ "about": "Living Knowledge practice records (build-only). Written from research/2026-11/living-knowledge/records*.js and practice-meta.js by assemble.js; edit there. A practice is shown only when every claim it rests on passed the source check (tools/living-knowledge.js).",
  "records": [
   {
    "id": "loose-cotton-clothing",
@@ -9,6 +9,8 @@
    "category_basis": "Described as a long-standing practice in Rajasthan by the Churu plan and reported as a current adaptation by workers in Bangladesh; also general public health advice.",
    "local_names": [
     {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
      "name": "angarkha",
      "language": "Hindi/Rajasthani",
      "note": "a loose upper garment, named in the Churu plan"
@@ -18,12 +20,16 @@
     {
      "country": "IN",
      "place": "Rajasthan (Churu plan)",
-     "precision": "state"
+     "precision": "state",
+     "area": "Rajasthan",
+     "coastal": null
     },
     {
      "country": "BD",
      "place": "Bangladesh (construction workers)",
-     "precision": "country"
+     "precision": "country",
+     "area": null,
+     "coastal": null
     }
    ],
    "climates": [
@@ -89,12 +95,26 @@
     "c-clothing-who",
     "c-clothing-unicef"
    ],
+   "family": "light-clothing",
+   "heat_type": [
+    "dry",
+    "humid"
+   ],
+   "region": "Asia",
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
     "substantive": "2026-11-28",
     "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert"
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
    },
    "rights": {
     "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
@@ -111,16 +131,22 @@
    "category_basis": "Named garments described by the Churu plan as traditional; the plan does not cite a study of them.",
    "local_names": [
     {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
      "name": "lehariya turban",
      "language": "Rajasthani",
      "note": "a tie-dyed turban, named for men"
     },
     {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
      "name": "odhni",
      "language": "Hindi/Rajasthani",
      "note": "a head and shoulder covering, named for women"
     },
     {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
      "name": "lehenga",
      "language": "Hindi",
      "note": "a long skirt, named for women"
@@ -130,7 +156,9 @@
     {
      "country": "IN",
      "place": "Churu, Rajasthan",
-     "precision": "city"
+     "precision": "city",
+     "area": "Rajasthan",
+     "coastal": null
     }
    ],
    "climates": [
@@ -186,12 +214,25 @@
     "c-garments-churu",
     "c-garments-layer"
    ],
+   "family": "light-clothing",
+   "heat_type": [
+    "dry"
+   ],
+   "region": "Asia",
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
     "substantive": "2026-11-28",
     "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert"
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
    },
    "rights": {
     "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
@@ -208,6 +249,8 @@
    "category_basis": "Older residents describe earlier kutcha houses built from local materials; the study does not identify them as Indigenous.",
    "local_names": [
     {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
      "name": "kutcha house",
      "language": "Hindi",
      "note": "a house with roofs and walls of mud, bamboo, clay, cow dung or other natural materials, as the study defines it"
@@ -217,7 +260,9 @@
     {
      "country": "IN",
      "place": "Two villages, Jodhpur district, Rajasthan",
-     "precision": "district"
+     "precision": "district",
+     "area": "Rajasthan (Thar Desert)",
+     "coastal": null
     }
    ],
    "climates": [
@@ -278,12 +323,25 @@
     "c-kutcha-recall",
     "c-kutcha-thatch"
    ],
+   "family": "earth-lime-thatch",
+   "heat_type": [
+    "dry"
+   ],
+   "region": "Asia",
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
     "substantive": "2026-11-28",
     "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert"
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
    },
    "rights": {
     "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
@@ -303,12 +361,16 @@
     {
      "country": "IN",
      "place": "Jodhpur district and Bikaner, Rajasthan",
-     "precision": "district"
+     "precision": "district",
+     "area": "Rajasthan (Thar Desert)",
+     "coastal": null
     },
     {
      "country": "IN",
      "place": "Churu, Rajasthan (plan)",
-     "precision": "city"
+     "precision": "city",
+     "area": "Rajasthan",
+     "coastal": null
     }
    ],
    "climates": [
@@ -368,12 +430,25 @@
     "c-lime-bikaner",
     "c-lime-churu"
    ],
+   "family": "earth-lime-thatch",
+   "heat_type": [
+    "dry"
+   ],
+   "region": "Asia",
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
     "substantive": "2026-11-28",
     "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert"
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
    },
    "rights": {
     "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
@@ -393,7 +468,9 @@
     {
      "country": "IN",
      "place": "Two villages, Jodhpur district, Rajasthan",
-     "precision": "district"
+     "precision": "district",
+     "area": "Rajasthan (Thar Desert)",
+     "coastal": null
     }
    ],
    "climates": [
@@ -448,12 +525,25 @@
     "c-wetscreen-report",
     "c-wetscreen-water"
    ],
+   "family": "evaporative-cooling",
+   "heat_type": [
+    "dry"
+   ],
+   "region": "Asia",
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
     "substantive": "2026-11-28",
     "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert"
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
    },
    "rights": {
     "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
@@ -473,7 +563,9 @@
     {
      "country": "IN",
      "place": "Two villages, Jodhpur district, Rajasthan",
-     "precision": "district"
+     "precision": "district",
+     "area": "Rajasthan (Thar Desert)",
+     "coastal": null
     }
    ],
    "climates": [
@@ -536,12 +628,25 @@
     "c-cook-report",
     "c-cook-who"
    ],
+   "family": "shifting-time",
+   "heat_type": [
+    "dry"
+   ],
+   "region": "Asia",
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
     "substantive": "2026-11-28",
     "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert"
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
    },
    "rights": {
     "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
@@ -558,11 +663,15 @@
    "category_basis": "Described in older parts of Bikaner and in the Churu plan.",
    "local_names": [
     {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
      "name": "chowk",
      "language": "Hindi",
      "note": "an open square or courtyard, named in the Churu plan"
     },
     {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
      "name": "jharokha",
      "language": "Hindi",
      "note": "an overhanging enclosed balcony, named in the Churu plan"
@@ -572,7 +681,9 @@
     {
      "country": "IN",
      "place": "Old walled city of Bikaner, Rajasthan",
-     "precision": "neighbourhoods"
+     "precision": "neighbourhoods",
+     "area": "Rajasthan (Thar Desert)",
+     "coastal": null
     }
    ],
    "climates": [
@@ -629,12 +740,25 @@
     "c-lanes-bikaner",
     "c-lanes-churu"
    ],
+   "family": "courtyards-air-wells",
+   "heat_type": [
+    "dry"
+   ],
+   "region": "Asia",
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
     "substantive": "2026-11-28",
     "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert"
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
    },
    "rights": {
     "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
@@ -654,7 +778,9 @@
     {
      "country": "MY",
      "place": "Malaysia (one terraced house)",
-     "precision": "sites"
+     "precision": "sites",
+     "area": null,
+     "coastal": null
     }
    ],
    "climates": [
@@ -709,12 +835,25 @@
     "c-airwell-measured",
     "c-airwell-conclusion"
    ],
+   "family": "courtyards-air-wells",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
     "substantive": "2026-11-28",
     "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert"
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
    },
    "rights": {
     "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
@@ -734,7 +873,9 @@
     {
      "country": "BD",
      "place": "Dhaka region, Bangladesh",
-     "precision": "district"
+     "precision": "district",
+     "area": "Dhaka Division",
+     "coastal": null
     }
    ],
    "climates": [
@@ -788,12 +929,25 @@
    "claims": [
     "c-dhaka-mud"
    ],
+   "family": "earth-lime-thatch",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
     "substantive": "2026-11-28",
     "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert"
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
    },
    "rights": {
     "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
@@ -810,6 +964,8 @@
    "category_basis": "Described by the study as vernacular architecture in Palu City; a house 70 to 100 years old.",
    "local_names": [
     {
+     "script": "Latin script (romanised)",
+     "translation_status": "general term, not from the source",
      "name": "rumah panggung",
      "language": "Indonesian",
      "note": "a common Indonesian term for raised houses; not used in the Palu abstract"
@@ -819,7 +975,9 @@
     {
      "country": "ID",
      "place": "Palu City, Central Sulawesi (one house)",
-     "precision": "sites"
+     "precision": "sites",
+     "area": "Central Sulawesi",
+     "coastal": null
     }
    ],
    "climates": [
@@ -871,12 +1029,25 @@
    "claims": [
     "c-palu-measured"
    ],
+   "family": "raised-houses",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
     "substantive": "2026-11-28",
     "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert"
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
    },
    "rights": {
     "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
@@ -896,7 +1067,9 @@
     {
      "country": "ID",
      "place": "Simalungun, North Sumatra",
-     "precision": "district"
+     "precision": "district",
+     "area": "North Sumatra",
+     "coastal": null
     }
    ],
    "climates": [
@@ -948,12 +1121,25 @@
    "claims": [
     "c-simalungun"
    ],
+   "family": "raised-houses",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
     "substantive": "2026-11-28",
     "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert"
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
    },
    "rights": {
     "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
@@ -973,7 +1159,9 @@
     {
      "country": "LK",
      "place": "Jaffna, Sri Lanka",
-     "precision": "city"
+     "precision": "city",
+     "area": "Northern Province",
+     "coastal": null
     }
    ],
    "climates": [
@@ -1027,12 +1215,25 @@
    "claims": [
     "c-jaffna"
    ],
+   "family": "courtyards-air-wells",
+   "heat_type": [
+    "dry"
+   ],
+   "region": "Asia",
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
     "substantive": "2026-11-28",
     "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert"
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
    },
    "rights": {
     "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
@@ -1049,6 +1250,8 @@
    "category_basis": "Described as a traditional village practice in India by a livestock study and the Churu plan; observed outside most houses in Jodhpur district.",
    "local_names": [
     {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
      "name": "matka",
      "language": "Hindi",
      "note": "an earthen water pot"
@@ -1058,7 +1261,9 @@
     {
      "country": "IN",
      "place": "Jodhpur district and Churu, Rajasthan",
-     "precision": "district"
+     "precision": "district",
+     "area": "Rajasthan (Thar Desert)",
+     "coastal": null
     }
    ],
    "climates": [
@@ -1116,12 +1321,25 @@
     "c-matka-churu",
     "c-matka-tradition"
    ],
+   "family": "evaporative-cooling",
+   "heat_type": [
+    "dry"
+   ],
+   "region": "Asia",
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
     "substantive": "2026-11-28",
     "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert"
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
    },
    "rights": {
     "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
@@ -1141,7 +1359,9 @@
     {
      "country": "IN",
      "place": "Two villages, Jodhpur district, Rajasthan",
-     "precision": "district"
+     "precision": "district",
+     "area": "Rajasthan (Thar Desert)",
+     "coastal": null
     }
    ],
    "climates": [
@@ -1200,12 +1420,25 @@
    "claims": [
     "c-jute-observed"
    ],
+   "family": "evaporative-cooling",
+   "heat_type": [
+    "dry"
+   ],
+   "region": "Asia",
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
     "substantive": "2026-11-28",
     "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert"
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
    },
    "rights": {
     "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
@@ -1222,6 +1455,8 @@
    "category_basis": "Community and municipal arrangements reported in Rajasthan and West Bengal.",
    "local_names": [
     {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
      "name": "kund",
      "language": "Hindi/Rajasthani",
      "note": "a traditional water storage tank, named in the Churu plan"
@@ -1231,12 +1466,16 @@
     {
      "country": "IN",
      "place": "Jodhpur district and Churu, Rajasthan",
-     "precision": "district"
+     "precision": "district",
+     "area": "Rajasthan (Thar Desert)",
+     "coastal": null
     },
     {
      "country": "IN",
      "place": "Dalkhola, West Bengal",
-     "precision": "city"
+     "precision": "city",
+     "area": "West Bengal",
+     "coastal": null
     }
    ],
    "climates": [
@@ -1295,12 +1534,26 @@
     "c-water-eastindia",
     "c-water-churu"
    ],
+   "family": "shared-water",
+   "heat_type": [
+    "dry",
+    "humid"
+   ],
+   "region": "Asia",
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
     "substantive": "2026-11-28",
     "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert"
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
    },
    "rights": {
     "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
@@ -1317,21 +1570,29 @@
    "category_basis": "Reported seasonal food practices in Jodhpur district; described in the Churu plan.",
    "local_names": [
     {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
      "name": "chaas",
      "language": "Hindi",
      "note": "buttermilk"
     },
     {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
      "name": "ker sangri",
      "language": "Rajasthani",
      "note": "a dish of desert beans and capers"
     },
     {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
      "name": "bajra",
      "language": "Hindi",
      "note": "pearl millet"
     },
     {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
      "name": "rabdi",
      "language": "Hindi",
      "note": "a dessert of thickened milk"
@@ -1341,7 +1602,9 @@
     {
      "country": "IN",
      "place": "Jodhpur district and Churu, Rajasthan",
-     "precision": "district"
+     "precision": "district",
+     "area": "Rajasthan (Thar Desert)",
+     "coastal": null
     }
    ],
    "climates": [
@@ -1395,12 +1658,25 @@
     "c-food-afford",
     "c-food-kevala"
    ],
+   "family": "seasonal-food",
+   "heat_type": [
+    "dry"
+   ],
+   "region": "Asia",
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
     "substantive": "2026-11-28",
     "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert"
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
    },
    "rights": {
     "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
@@ -1417,6 +1693,8 @@
    "category_basis": "Remedies described by participants as traditional.",
    "local_names": [
     {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
      "name": "multani mitti",
      "language": "Hindi/Urdu",
      "note": "bentonite clay, applied to the skin"
@@ -1426,7 +1704,9 @@
     {
      "country": "IN",
      "place": "Two villages, Jodhpur district, Rajasthan",
-     "precision": "district"
+     "precision": "district",
+     "area": "Rajasthan (Thar Desert)",
+     "coastal": null
     }
    ],
    "climates": [
@@ -1485,12 +1765,25 @@
     "c-remedy-clay",
     "c-remedy-noevidence"
    ],
+   "family": "home-remedies",
+   "heat_type": [
+    "dry"
+   ],
+   "region": "Asia",
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
     "substantive": "2026-11-28",
     "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert"
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
    },
    "rights": {
     "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
@@ -1510,17 +1803,23 @@
     {
      "country": "IN",
      "place": "Jodhpur district, Rajasthan",
-     "precision": "district"
+     "precision": "district",
+     "area": "Rajasthan (Thar Desert)",
+     "coastal": null
     },
     {
      "country": "BD",
      "place": "Bangladesh and Dhaka",
-     "precision": "country"
+     "precision": "country",
+     "area": null,
+     "coastal": null
     },
     {
      "country": "NP",
      "place": "Nepal",
-     "precision": "country"
+     "precision": "country",
+     "area": null,
+     "coastal": null
     }
    ],
    "climates": [
@@ -1586,12 +1885,26 @@
     "c-work-dhaka",
     "c-work-who"
    ],
+   "family": "shifting-time",
+   "heat_type": [
+    "dry",
+    "humid"
+   ],
+   "region": "Asia",
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
     "substantive": "2026-11-28",
     "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert"
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
    },
    "rights": {
     "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
@@ -1611,7 +1924,9 @@
     {
      "country": "BD",
      "place": "Bangladesh",
-     "precision": "country"
+     "precision": "country",
+     "area": null,
+     "coastal": null
     }
    ],
    "climates": [
@@ -1669,12 +1984,25 @@
     "c-breaks-bd",
     "c-breaks-dhaka"
    ],
+   "family": "rest-breaks",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
     "substantive": "2026-11-28",
     "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert"
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
    },
    "rights": {
     "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
@@ -1691,6 +2019,8 @@
    "category_basis": "A contemporary village arrangement described by a village council head.",
    "local_names": [
     {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
      "name": "Sajag",
      "language": "Hindi",
      "note": "meaning alert or aware, the group's name"
@@ -1700,7 +2030,9 @@
     {
      "country": "IN",
      "place": "Jodhpur district, Rajasthan",
-     "precision": "district"
+     "precision": "district",
+     "area": "Rajasthan (Thar Desert)",
+     "coastal": null
     }
    ],
    "climates": [
@@ -1759,12 +2091,25 @@
    "claims": [
     "c-sajag"
    ],
+   "family": "local-warning",
+   "heat_type": [
+    "dry"
+   ],
+   "region": "Asia",
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
     "substantive": "2026-11-28",
     "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert"
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
    },
    "rights": {
     "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
@@ -1784,17 +2129,23 @@
     {
      "country": "IN",
      "place": "Jodhpur district, Rajasthan",
-     "precision": "district"
+     "precision": "district",
+     "area": "Rajasthan (Thar Desert)",
+     "coastal": null
     },
     {
      "country": "IN",
      "place": "Dalkhola, West Bengal",
-     "precision": "city"
+     "precision": "city",
+     "area": "West Bengal",
+     "coastal": null
     },
     {
      "country": "KH",
      "place": "Angkor temples, Cambodia",
-     "precision": "sites"
+     "precision": "sites",
+     "area": "Siem Reap",
+     "coastal": null
     }
    ],
    "climates": [
@@ -1855,12 +2206,26 @@
     "c-trees-angkor",
     "c-trees-wb"
    ],
+   "family": "shared-shade",
+   "heat_type": [
+    "dry",
+    "humid"
+   ],
+   "region": "Asia",
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
     "substantive": "2026-11-28",
     "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert"
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
    },
    "rights": {
     "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
@@ -1880,7 +2245,9 @@
     {
      "country": "SG",
      "place": "A high-density district of Singapore",
-     "precision": "neighbourhoods"
+     "precision": "neighbourhoods",
+     "area": "Singapore",
+     "coastal": null
     }
    ],
    "climates": [
@@ -1935,12 +2302,25 @@
     "c-shade-sg",
     "c-shade-wb"
    ],
+   "family": "shared-shade",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
     "substantive": "2026-11-28",
     "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert"
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
    },
    "rights": {
     "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
@@ -1960,7 +2340,9 @@
     {
      "country": "ASIA",
      "place": "Low- and middle-income countries, including in Asia",
-     "precision": "region"
+     "precision": "region",
+     "area": null,
+     "coastal": null
     }
    ],
    "climates": [
@@ -2021,12 +2403,26 @@
     "c-infant-review",
     "c-infant-unicef"
    ],
+   "family": "infant-feeding",
+   "heat_type": [
+    "dry",
+    "humid"
+   ],
+   "region": "Asia",
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
     "substantive": "2026-11-28",
     "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert"
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
    },
    "rights": {
     "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
@@ -2043,6 +2439,8 @@
    "category_basis": "Straw sheds (chappra) reported by villagers; a ventilated thatched shed tested in a dairy study.",
    "local_names": [
     {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
      "name": "chappra",
      "language": "Hindi/Rajasthani",
      "note": "an animal shed made of straw"
@@ -2052,12 +2450,16 @@
     {
      "country": "IN",
      "place": "Jodhpur district, Rajasthan",
-     "precision": "district"
+     "precision": "district",
+     "area": "Rajasthan (Thar Desert)",
+     "coastal": null
     },
     {
      "country": "IN",
      "place": "Dairy research setting (India; site not stated in the abstract)",
-     "precision": "sites"
+     "precision": "sites",
+     "area": null,
+     "coastal": null
     }
    ],
    "climates": [
@@ -2110,12 +2512,25 @@
     "c-chappra",
     "c-thatch-shed"
    ],
+   "family": "animal-shelter",
+   "heat_type": [
+    "dry"
+   ],
+   "region": "Asia",
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
     "substantive": "2026-11-28",
     "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert"
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
    },
    "rights": {
     "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
@@ -2132,6 +2547,8 @@
    "category_basis": "The study builds on the village practice of cooling drinking water in earthen pots.",
    "local_names": [
     {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
      "name": "matka",
      "language": "Hindi",
      "note": "earthen pot"
@@ -2141,7 +2558,9 @@
     {
      "country": "IN",
      "place": "Experimental flock, India",
-     "precision": "sites"
+     "precision": "sites",
+     "area": null,
+     "coastal": null
     }
    ],
    "climates": [
@@ -2195,12 +2614,25 @@
    "claims": [
     "c-sheep-pot"
    ],
+   "family": "evaporative-cooling",
+   "heat_type": [
+    "dry"
+   ],
+   "region": "Asia",
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
     "substantive": "2026-11-28",
     "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert"
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
    },
    "rights": {
     "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",

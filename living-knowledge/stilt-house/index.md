@@ -23,7 +23,13 @@ Indoor and outdoor temperature and humidity were logged in one house and assesse
 
 **Documented in**: Palu City, Central Sulawesi (one house) (Indonesia; precision as the sources give it, no household locations)
 
-**Local names**: *rumah panggung* (Indonesian): a common Indonesian term for raised houses; not used in the Palu abstract
+**Local names**: *rumah panggung* (Indonesian; Latin script (romanised); general term, not from the source): a common Indonesian term for raised houses; not used in the Palu abstract
+
+**Region and area**: South and Southeast Asia (and wider Asia); Central Sulawesi
+
+**Heat type**: Humid heat
+
+**Family**: [Raised houses](https://beattheheat.asia/living-knowledge/family/raised-houses/)
 
 **Knowledge category**: Vernacular design. Described by the study as vernacular architecture in Palu City; a house 70 to 100 years old.
 
@@ -99,6 +105,19 @@ Common Shade's suggestion, not a source's recommendation.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
+## Learn from elsewhere
+
+Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
+
+- Analogue [Simalungun traditional houses](https://beattheheat.asia/living-knowledge/simalungun-house/)
+**What matches:** Both are traditional or vernacular raised timber houses in Indonesia, measured indoors and outdoors.
+
+**What differs:** Palu's study reports peak temperatures by room; the Simalungun abstract reports comfort without numbers. Central Sulawesi versus North Sumatra; climates and house forms differ.
+
+**Test first:** Compare upper and lower rooms, and roof forms, in the houses people live in now.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - More houses, longer periods, and night-time measurements.
@@ -114,6 +133,8 @@ Field measurement in one vernacular stilt house, assessed against the Indonesian
 **Sources last read by the check**: 28 November 2026
 
 **Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
+
+**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
 
 **Community review**: Not reviewed by the communities described
 

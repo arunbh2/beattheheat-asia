@@ -1,5 +1,5 @@
 {
- "about": "Living Knowledge sources and studies: one record per underlying study; other hosted copies listed under copies.",
+ "about": "Living Knowledge sources and studies: one record per underlying study; other hosted copies listed under copies. batch names the verification inbox.",
  "records": [
   {
    "id": "rajasthan",
@@ -56,7 +56,8 @@
     "loss of wages",
     "kutcha houses",
     "additional windows"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "bikaner",
@@ -90,7 +91,8 @@
     "Preliminary findings",
     "internal courtyards",
     "reciprocal shadowing"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "niua",
@@ -111,7 +113,8 @@
     "Traditional & Indigenous Practices for Climate Resilience in India",
     "Oran System",
     "June 2023"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "ik-review",
@@ -138,7 +141,8 @@
     "71 papers",
     "PRISMA",
     "bridge it with scientific knowledge"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "churu",
@@ -170,7 +174,8 @@
     "insulated shoes or cooling insoles",
     "Municipal Council Churu",
     "Mahila Housing Trust"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "who-heat",
@@ -191,7 +196,8 @@
     "women are primarily responsible for cooking indoors",
     "Use light and loose-fitting clothing and bed linens",
     "Wet your skin using a damp cloth"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "unicef-heat",
@@ -210,7 +216,8 @@
     "wear light and loose clothes",
     "Cotton is ideal",
     "Breastfeed infants under 6 months exclusively"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "unfpa-heat",
@@ -227,7 +234,8 @@
    "licence": "UNFPA terms of use",
    "expect": [
     "preterm birth by up to 16%"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "wb-unlivable",
@@ -246,7 +254,8 @@
     "promote urban greening through strategic planning",
     "cool city spaces through wind, shade, and urban design",
     "protect heat-exposed workers"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "east-india",
@@ -270,7 +279,8 @@
     "Trees were seen as the primary coping strategy",
     "loss of tree cover",
     "Cool drinking water from public taps"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "airwell",
@@ -297,7 +307,8 @@
     "27.48",
     "30.92",
     "less effective"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "dhaka-rural",
@@ -320,7 +331,8 @@
    "kind": "study",
    "expect": [
     "double-heightened mud home"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "jaffna",
@@ -341,7 +353,8 @@
    "kind": "study",
    "expect": [
     "vernacular courtyard houses in Jaffna"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "palu",
@@ -366,7 +379,8 @@
     "outdoor air temperature peak is 36.8",
     "indoor peak temperature on the 1st floor reached 32",
     "Hobo"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "simalungun",
@@ -388,7 +402,8 @@
    "expect": [
     "Simalungun traditional house",
     "Ecotech"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "bd-workers",
@@ -414,7 +429,8 @@
     "wearing loose clothing",
     "planning work during cooler hours",
     "9.49"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "nepal-workers",
@@ -437,7 +453,8 @@
    "expect": [
     "356 outdoor workers",
     "43% had heard of heatwaves"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "dhaka-informal",
@@ -460,7 +477,8 @@
    "expect": [
     "416 informal workers",
     "rest breaks"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "dhaka-older",
@@ -483,7 +501,8 @@
    "expect": [
     "altered work schedules and traditional cooling practices",
     "largely insufficient"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "infant-feeding",
@@ -504,7 +523,8 @@
    "expect": [
     "continue to advise water supplementation",
     "exclusive breastfeeding (EBF) is recommended even in hot conditions"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "hap-maternal",
@@ -525,7 +545,8 @@
    "expect": [
     "Twelve of 35 state plans",
     "no recommendations for pregnant or lactating women"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "hip-india",
@@ -545,7 +566,8 @@
    "kind": "protocol",
    "expect": [
     "document traditional and emerging coping strategies"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "tn-women",
@@ -567,7 +589,8 @@
    "expect": [
     "350 rural women",
     "reduced caregiving capacity"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "angkor",
@@ -590,7 +613,8 @@
     "warmer at night than the surrounding forest",
     "tree canopy cover",
     "1-5"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "sg-shade",
@@ -615,7 +639,8 @@
     "mean radiant temperature",
     "10.0",
     "3.1"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "thatch-shed",
@@ -636,7 +661,8 @@
    "expect": [
     "open-ridge ventilated, double-slope thatch roof shed",
     "asbestos roof"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "sheep-pot",
@@ -657,7 +683,8 @@
    "expect": [
     "earthen pot",
     "Avishaan rams"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   },
   {
    "id": "ghcf-2026",
@@ -675,7 +702,8 @@
    "licence": "Not stated",
    "expect": [
     "integration of traditional knowledge and ground-level community insights"
-   ]
+   ],
+   "batch": "2026-11-living-knowledge"
   }
  ]
 }

@@ -23,7 +23,13 @@ The Bikaner study compares the old walled city (narrow streets, courtyards, dens
 
 **Documented in**: Old walled city of Bikaner, Rajasthan (India; precision as the sources give it, no household locations)
 
-**Local names**: *chowk* (Hindi): an open square or courtyard, named in the Churu plan; *jharokha* (Hindi): an overhanging enclosed balcony, named in the Churu plan
+**Local names**: *chowk* (Hindi; Latin script (romanised); from the source): an open square or courtyard, named in the Churu plan; *jharokha* (Hindi; Latin script (romanised); from the source): an overhanging enclosed balcony, named in the Churu plan
+
+**Region and area**: South and Southeast Asia (and wider Asia); Rajasthan (Thar Desert)
+
+**Heat type**: Dry heat
+
+**Family**: [Courtyards and air wells](https://beattheheat.asia/living-knowledge/family/courtyards-air-wells/)
 
 **Knowledge category**: Vernacular design. Described in older parts of Bikaner and in the Churu plan.
 
@@ -105,6 +111,19 @@ Common Shade's suggestion, not a source's recommendation.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
+## Learn from elsewhere
+
+Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
+
+- Analogue [Air wells in terraced houses](https://beattheheat.asia/living-knowledge/air-well-terrace/)
+**What matches:** Both open the middle of a building or block to the sky so warm air can leave and light can enter.
+
+**What differs:** Dry heat in old Bikaner; humid heat in a Malaysian terrace. Bikaner's effect is described, not measured; the Malaysian air well was measured for six months. The Malaysian study found the minimum opening rule less effective than intended in humid, still air.
+
+**Test first:** Measure air movement and humidity in the place you are working; in humid heat, an opening without breeze may do little.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Measure air and radiant temperature in old and new streets on the same afternoons and nights.
@@ -128,6 +147,8 @@ City heat action plan. Churu, Rajasthan, India. Access: Full text (PDF, 54 pages
 **Sources last read by the check**: 28 November 2026
 
 **Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
+
+**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
 
 **Community review**: Not reviewed by the communities described
 

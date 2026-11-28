@@ -23,7 +23,13 @@ Water seeps slowly through the clay and evaporates from the outside surface, coo
 
 **Documented in**: Jodhpur district and Churu, Rajasthan (India; precision as the sources give it, no household locations)
 
-**Local names**: *matka* (Hindi): an earthen water pot
+**Local names**: *matka* (Hindi; Latin script (romanised); from the source): an earthen water pot
+
+**Region and area**: South and Southeast Asia (and wider Asia); Rajasthan (Thar Desert)
+
+**Heat type**: Dry heat
+
+**Family**: [Cooling by evaporation](https://beattheheat.asia/living-knowledge/family/evaporative-cooling/)
 
 **Knowledge category**: Traditional or inherited practice. Described as a traditional village practice in India by a livestock study and the Churu plan; observed outside most houses in Jodhpur district.
 
@@ -109,6 +115,19 @@ Common Shade's suggestion, not a source's recommendation.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
+## Learn from elsewhere
+
+Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
+
+- Analogue [Earthen pot water for livestock](https://beattheheat.asia/living-knowledge/livestock-pot-water/)
+**What matches:** Both keep drinking water in unglazed earthen pots, cooled by evaporation.
+
+**What differs:** For people, use is observed and described; for animals, effects were measured in a chamber with sheep. Animal results do not show any effect for people.
+
+**Test first:** Measure water temperature and water safety in pots in use, in the dry and the humid season.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Measure water temperature and microbial quality in pots in use, dry and humid seasons.
@@ -134,6 +153,8 @@ Controlled chamber experiment (18 rams, three groups, one month). India (experim
 **Sources last read by the check**: 28 November 2026
 
 **Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
+
+**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
 
 **Community review**: Not reviewed by the communities described
 

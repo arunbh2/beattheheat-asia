@@ -15,6 +15,8 @@ module.exports = {
     "No community, organisation or expert has reviewed these records yet; each record says so."
   ],
   editorial: "Common Shade's suggestion, not a source's recommendation.",
+  learn: "Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.",
+  family: "A family groups local versions of one idea so places can learn from one another. It carries no evidence of its own: each version's evidence, limits and conditions stay with that version, and a result in one place does not show a result in another.",
   emergency: "In dangerous heat or if someone shows signs of heat illness, follow official health guidance and seek medical care. Everyday practices are not emergency treatment.",
   method: {
     what: "Searches of Europe PMC (which covers PubMed and PMC) and Crossref by domain and region, official pages from WHO, UNICEF, UNFPA and the World Bank, and the seed sources supplied with the brief. Every query, date and hit count is in the search log; every screening decision is recorded.",

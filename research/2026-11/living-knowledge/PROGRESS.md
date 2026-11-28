@@ -31,3 +31,6 @@ Read this first in a later session. Brief: the consolidated prompt the owner sup
 
 ## Refresh
 `node research/2026-11/living-knowledge/search.js --since <date>` adds a dated run to search-log.json; screen it into screening.json; add sources and records by hand; `assemble.js`, `stage.js`, `verify-sources.yml`. `.github/workflows/living-knowledge-refresh.yml` runs the search monthly and opens a review pull request; nothing is published from it.
+
+## Phase 0 of the 100x brief (November 2026)
+Schema v2 and product for scale, with every first-edition record building unchanged: `families.js` (14 families), `links.js` (5 analogue links, no documented transfers), `practice-meta.js` (family, heat type, region, areas), multi-batch `assemble.js` and `stage.js`, family pages, "Learn from elsewhere", heat type, area, family and region filters, deferred cards beyond 48 practices, an India state-by-state coverage table, and the checks for all of these in `tools/check-living-knowledge.js`. No new sources or claims. Next: Wave 1 (India), after the owner's review.

@@ -21,17 +21,17 @@ const fmt = d => d ? new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { da
 const SOL = () => Object.fromEntries(JSON.parse(fs.readFileSync(path.join(ROOT, "research", "2026-10", "passive_solutions.json"), "utf8")).passive_solutions.map(s => [s.id, s.name]));
 const ext = (u, l) => `<a href="${esc(u)}" rel="noopener" target="_blank">${esc(l)}<span class="visually-hidden"> (opens in a new tab)</span></a>`;
 const chip = (cls, t, title) => `<span class="lk-chip lk-chip--${cls}"${title ? ` title="${esc(title)}"` : ""}>${esc(t)}</span>`;
-const placeText = p => p.places.map(pl => `${pl.place}${pl.country !== "ASIA" ? "" : ""}`).join("; ");
+const placeText = p => p.places.map(pl => pl.place).join("; ");
 const countries = p => [...new Set(p.places.map(pl => C.COUNTRY[pl.country]))].join(", ");
 
 // a public practice as the browser needs it (no held claims, no restricted fields)
 function pub(p, m) {
   return { id: p.id, title: p.title, summary: p.summary, domain: p.domain, category: p.category, climates: p.climates, settings: p.settings, places: p.places, local_names: p.local_names || [], evidence: p.evidence, fit: p.fit,
-    requires: p.requires, labour: p.labour, water: p.water, cost: p.cost, fails_when: p.fails_when, uncertain: p.uncertain };
+    requires: p.requires, labour: p.labour, water: p.water, cost: p.cost, fails_when: p.fails_when, uncertain: p.uncertain, family: p.family, heat_type: p.heat_type || [], region: p.region };
 }
 function card(p) {
   return `<article class="cs-card lk-card" id="p-${esc(p.id)}" data-id="${esc(p.id)}">
-    <p class="lk-chips">${chip("domain", C.DOMAIN[p.domain])}${chip("cat", C.CATEGORY[p.category], C.CATEGORY_NOTE[p.category])}</p>
+    <p class="lk-chips">${chip("domain", C.DOMAIN[p.domain])}${chip("cat", C.CATEGORY[p.category], C.CATEGORY_NOTE[p.category])}${(p.heat_type || []).map(h => chip("heat", C.HEAT_TYPE[h])).join("")}${p.region === "Elsewhere" ? chip("region", C.REGION.Elsewhere) : ""}</p>
     <h3 class="lk-card__h"><a href="/living-knowledge/${esc(p.id)}/">${esc(p.title)}</a></h3>
     <p class="lk-where">${esc(placeText(p))}</p>
     <p>${esc(p.summary)}</p>
@@ -57,12 +57,18 @@ module.exports = function buildLivingKnowledge({ page, write, V }) {
   const bad = M.validate(); if (bad.length) throw new Error("living knowledge: " + bad.join("; "));
   const m = M.load(), P = m.public, sol = SOL(), css = `\n  <link rel="stylesheet" href="/living-knowledge/lk.css?v=${V}">`;
   const data = list => `<script>window.LKDATA=${JSON.stringify({ practices: list.map(p => pub(p, m)) }).replace(/</g, "\\u003c")};</script><script src="/living-knowledge/lk-core.js?v=${V}"></script><script src="/living-knowledge/lk.js?v=${V}"></script>`;
+  const title = id => (P.find(x => x.id === id) || {}).title || id;
+  const learn = p => { const ls = m.publicLinks.filter(l => l.a === p.id || l.b === p.id); if (!ls.length) return "";
+    return `<section class="lk-sec"><h2>Learn from elsewhere</h2><p class="lk-sub">${esc(T.learn)}</p><ul class="lk-claims">${ls.map(l => { const o = l.a === p.id ? l.b : l.a;
+      return `<li class="lk-claim">${chip("link", C.LINK[l.kind], C.LINK_NOTE[l.kind])} <a href="/living-knowledge/${esc(o)}/">${esc(title(o))}</a>
+        <p><b>What matches:</b> ${esc(l.matches.join(" "))}</p><p><b>What differs:</b> ${esc(l.differs.join(" "))}</p><p><b>Test first:</b> ${esc(l.test_first)}</p><p class="lk-sub">${esc(l.basis)}</p></li>`; }).join("")}</ul></section>`; };
   const nav = cur => `<nav class="lk-nav" aria-label="Living Knowledge">${[["", "Browse"], ["fit/", "Fit questions"], ["compare/", "Compare"], ["churu/", "Churu example"], ["coverage/", "Coverage and gaps"], ["method/", "Method and rights"]].map(([u, l]) => `<a href="/living-knowledge/${u}"${cur === u ? ' aria-current="page"' : ""}>${esc(l)}</a>`).join("")}</nav>`;
   const hero = (eyebrow, h, lede) => `<header class="pg-hero"><div class="container"><p class="eyebrow">${eyebrow}</p><h1 class="pg-h1">${esc(h)}</h1>${lede ? `<p class="pg-lede">${esc(lede)}</p>` : ""}</div></header>`;
   const opts = (o, any) => `<option value="">${esc(any)}</option>` + o.map(([v, l]) => `<option value="${esc(v)}">${esc(l)}</option>`).join("");
   const used = f => [...new Set(P.flatMap(f))];
   const tray = `<aside class="lk-tray cs-panel" data-tray hidden aria-label="Practices to compare"><p><b>Compare</b> <span data-tray-list></span></p><p><a class="lk-btn lk-btn--go" data-tray-go href="/living-knowledge/compare/">Compare side by side</a> <button type="button" class="lk-btn" data-tray-clear>Clear</button></p></aside>`;
   const ev = Object.keys(C.STATUS).filter(s => P.some(p => p.evidence.includes(s)));
+  const pg = C.paginate(P);
 
   // ---- landing and browse
   const body = `${hero("Living Knowledge", T.title, T.lede)}
@@ -71,6 +77,8 @@ module.exports = function buildLivingKnowledge({ page, write, V }) {
     <p class="cs-note cs-note--limit"><span class="cs-note__label">Read this first</span>${esc(T.limits[0])} ${esc(T.limits[1])}</p>
     <section aria-labelledby="ways-h"><h2 class="hub-h" id="ways-h">Ways to explore</h2>
       <ul class="lk-ways">${Object.entries(C.DOMAIN).map(([k, l]) => { const n = P.filter(p => p.domain === k).length; return `<li><a href="?domain=${k}" data-quick="domain=${k}"><b>${esc(l)}</b><span>${n ? `${n} record${n === 1 ? "" : "s"}` : "No records yet: a gap"}</span></a></li>`; }).join("")}</ul>
+      <h3 class="lk-h3">Families: one idea, many places</h3>
+      <ul class="lk-ways">${m.families.filter(f => f.instances.length).map(f => `<li><a href="/living-knowledge/family/${esc(f.id)}/"><b>${esc(f.title)}</b><span>${f.instances.length} local version${f.instances.length === 1 ? "" : "s"}${m.publicLinks.some(l => l.family === f.id) ? " · compared across places" : ""}</span></a></li>`).join("")}</ul>
       <p class="lk-more"><a href="/living-knowledge/fit/">Answer four questions about your setting</a> · <a href="/living-knowledge/churu/">How a city plan uses local practice</a> · <a href="/living-knowledge/coverage/">What has and has not been found</a> · Views for ${C.STAKE.map(([k, l]) => `<a href="/living-knowledge/for/${k}/">${esc(l.toLowerCase())}</a>`).join(", ")}</p></section>
     <section id="browse" aria-labelledby="browse-h"><h2 class="hub-h" id="browse-h">Browse the practices</h2>
       <form class="lk-filters" role="search" onsubmit="return false" aria-label="Filter practices" data-js hidden>
@@ -81,11 +89,17 @@ module.exports = function buildLivingKnowledge({ page, write, V }) {
         <label class="lk-f"><span>Setting</span><select data-f="setting">${opts(used(p => p.settings).map(s => [s, C.SETTING[s]]), "Any setting")}</select></label>
         <label class="lk-f"><span>Kind of evidence</span><select data-f="evidence">${opts(ev.map(e => [e, C.STATUS[e]]), "Any evidence")}</select></label>
         <label class="lk-f"><span>Knowledge category</span><select data-f="category">${opts(Object.entries(C.CATEGORY).filter(([k]) => P.some(p => p.category === k)), "Any category")}</select></label>
+        <label class="lk-f"><span>Heat type</span><select data-f="heat">${opts(Object.entries(C.HEAT_TYPE).filter(([k]) => P.some(p => (p.heat_type || []).includes(k))), "Any heat")}</select></label>
+        <label class="lk-f"><span>State or province</span><select data-f="area">${opts([...new Set(P.flatMap(p => p.places.map(pl => pl.area && pl.area.replace(/ \(.*\)$/, "")).filter(Boolean)))].sort().map(a => [a, a]), "Any area")}</select></label>
+        <label class="lk-f"><span>Family</span><select data-f="family">${opts(m.families.filter(f => f.instances.length).map(f => [f.id, f.title]), "Any family")}</select></label>
+        ${new Set(P.map(p => p.region)).size > 1 ? `<label class="lk-f"><span>Region</span><select data-f="region">${opts(Object.entries(C.REGION), "Everywhere")}</select></label>` : ""}
         <label class="lk-f"><span>Water it needs</span><select data-f="water">${opts(Object.entries(C.FIT.water).filter(([k]) => P.some(p => p.fit.water === k)), "Any")}</select></label>
         <p class="lk-tools"><button type="button" class="lk-btn" data-reset>Clear filters</button> <button type="button" class="lk-btn" data-copyview>Copy link to this view</button></p>
       </form>
       <p class="lk-count" data-count role="status" aria-live="polite">${P.length} practices with every claim checked against its source.</p>
-      <div class="lk-grid" data-list>${P.map(card).join("\n")}</div>
+      <div class="lk-grid" data-list${pg.deferred.length ? ` data-more="/living-knowledge/cards.json"` : ""}>${pg.shown.map(card).join("\n")}</div>
+      ${pg.deferred.length ? `<p class="lk-sub" data-more-note>Showing the first ${pg.shown.length} practices. Search, filter or <button type="button" class="lk-btn" data-more-all data-js hidden>show all ${P.length}</button> to load the rest; every practice is also listed below.</p>
+      <details class="lk-index"><summary>Every practice (${P.length})</summary><ul class="sol-ul">${P.map(p => `<li><a href="/living-knowledge/${esc(p.id)}/">${esc(p.title)}</a> <span class="lk-sub">${esc(C.DOMAIN[p.domain])}; ${esc(countries(p))}</span></li>`).join("")}</ul></details>` : ""}
       <p class="lk-none" data-none hidden>No practice matches these filters. Try fewer filters, or see <a href="/living-knowledge/coverage/">what has not been found yet</a>.</p>
     </section>
     <section class="cty-s" aria-labelledby="lim-h"><h2 id="lim-h">Limits of this repository</h2><ul class="he-list">${T.limits.map(l => `<li>${esc(l)}</li>`).join("")}</ul><p class="lk-sub">${esc(T.emergency)}</p></section>
@@ -94,7 +108,7 @@ module.exports = function buildLivingKnowledge({ page, write, V }) {
   write("living-knowledge", page("living-knowledge", T.title, `${T.lede} ${P.length} documented practices from South and Southeast Asia, each with its evidence, limits and what it takes to keep it usable.`, body, css));
 
   // ---- detail pages
-  const keep = new Set([...P.map(p => p.id), "compare", "fit", "coverage", "method", "churu", "for"]), dir = path.join(ROOT, "living-knowledge");
+  const keep = new Set([...P.map(p => p.id), "compare", "fit", "coverage", "method", "churu", "for", "family"]), dir = path.join(ROOT, "living-knowledge");
   fs.readdirSync(dir).filter(d => fs.statSync(path.join(dir, d)).isDirectory() && !keep.has(d)).forEach(d => fs.rmSync(path.join(dir, d), { recursive: true }));
   P.forEach(p => {
     const g = C.guidance(p), sourced = p.claim_records.filter(c => c.status === "guidance" || c.status === "policy");
@@ -107,7 +121,10 @@ module.exports = function buildLivingKnowledge({ page, write, V }) {
     <section class="lk-sec"><h2>What people do</h2><p>${esc(p.description)}</p></section>
     <section class="lk-sec"><h2>Where, and whose knowledge</h2>
       <dl class="lk-dl"><div><dt>Documented in</dt><dd>${esc(placeText(p))} <span class="lk-sub">(${esc(countries(p))}; precision as the sources give it, no household locations)</span></dd></div>
-      ${(p.local_names || []).length ? `<div><dt>Local names</dt><dd>${p.local_names.map(n => `<i lang="${n.language.startsWith("Hindi") ? "hi-Latn" : "und-Latn"}">${esc(n.name)}</i> (${esc(n.language)}): ${esc(n.note)}`).join("; ")}</dd></div>` : ""}
+      ${(p.local_names || []).length ? `<div><dt>Local names</dt><dd>${p.local_names.map(n => `<i lang="${n.language.startsWith("Hindi") ? "hi-Latn" : "und-Latn"}">${esc(n.name)}</i> (${esc(n.language)}; ${esc(n.script)}; ${esc(n.translation_status)}): ${esc(n.note)}`).join("; ")}</dd></div>` : ""}
+      <div><dt>Region and area</dt><dd>${esc(C.REGION[p.region])}${p.places.some(pl => pl.area) ? `; ${esc([...new Set(p.places.map(pl => pl.area).filter(Boolean))].join("; "))}` : ""}${p.places.some(pl => pl.coastal) ? " (coastal, as the source states)" : ""}</dd></div>
+      <div><dt>Heat type</dt><dd>${esc((p.heat_type || []).map(h => C.HEAT_TYPE[h]).join(", ") || "Not stated")}${p.places.some(pl => pl.koppen) ? `. Köppen: ${esc(p.places.filter(pl => pl.koppen).map(pl => `${pl.koppen} (${pl.koppen_source})`).join("; "))}` : ""}</dd></div>
+      <div><dt>Family</dt><dd><a href="/living-knowledge/family/${esc(p.family)}/">${esc((m.families.find(f => f.id === p.family) || {}).title || p.family)}</a></dd></div>
       <div><dt>Knowledge category</dt><dd>${esc(C.CATEGORY[p.category])}. ${esc(p.category_basis)}</dd></div>
       <div><dt>Settings</dt><dd>${esc(p.settings.map(s => C.SETTING[s]).join(", "))}</dd></div></dl></section>
     <section class="lk-sec"><h2>Why it might work</h2><p><span class="lk-reading">Proposed mechanism.</span> ${esc(p.mechanism)}</p></section>
@@ -123,17 +140,36 @@ module.exports = function buildLivingKnowledge({ page, write, V }) {
       ${sourced.length ? `<h3>What the sources say</h3><ul class="he-list">${sourced.map(c => `<li>${chip("ev-" + c.status, C.STATUS[c.status])} ${esc(c.text)}</li>`).join("")}</ul>` : ""}
       <h3>Suggestions by group</h3><p class="lk-sub">${esc(T.editorial)}</p>
       <dl class="lk-dl lk-stake">${g.map(([k, l, t]) => `<div><dt><a href="/living-knowledge/for/${k}/">${esc(l)}</a></dt><dd>${esc(t)}</dd></div>`).join("")}</dl></section>
+    ${learn(p)}
     <section class="lk-sec"><h2>Questions an evaluation could answer</h2><ul class="he-list">${p.evaluation.map(q => `<li>${esc(q)}</li>`).join("")}</ul></section>
     ${(p.links.solutions || []).length || (p.links.pages || []).length ? `<section class="lk-sec"><h2>Related on Common Shade</h2><ul class="sol-ul">${(p.links.solutions || []).map(s => `<li><a href="/solutions/#${esc(s)}">${esc(sol[s] || s)}</a> <span class="lk-sub">(solutions library: performance evidence)</span></li>`).join("")}${(p.links.pages || []).map(([u, l]) => `<li><a href="${esc(u)}">${esc(l)}</a></li>`).join("")}</ul></section>` : ""}
     <section class="lk-sec"><h2>Sources</h2><ol class="lk-sources">${sourceBlock(p, m)}</ol></section>
     <section class="lk-sec lk-review"><h2>Review, rights and corrections</h2><dl class="lk-dl">
       <div><dt>Sources last read by the check</dt><dd>${esc(fmt(p.checked))}</dd></div><div><dt>Evidence last reviewed by a person</dt><dd>${esc(fmt(p.review.substantive))} (${esc(p.review.by)})</dd></div>
+      <div><dt>Reviews recorded</dt><dd>${esc((p.review.entries || []).map(e => `${C.REVIEW[e.type]}, ${fmt(e.date)}: ${e.scope}`).join(" "))}</dd></div>
       <div><dt>Community review</dt><dd>${esc(p.review.community)}</dd></div><div><dt>Expert review</dt><dd>${esc(p.review.expert)}</dd></div>
       <div><dt>Rights</dt><dd>${esc(p.rights.summary)} ${esc(p.rights.reuse)}</dd></div><div><dt>Corrections</dt><dd><a href="/corrections/">Tell us what is wrong or missing</a>.</dd></div></dl></section>
     ${tray}
   </div>${data([p])}`;
     write(`living-knowledge/${p.id}`, page(`living-knowledge/${p.id}`, `${p.title}: Living Knowledge`, p.summary.slice(0, 280), b, css));
   });
+
+  // ---- family pages: every local version side by side; a family carries no evidence of its own
+  m.families.filter(f => f.instances.length).forEach(f => {
+    const inst = f.instances.map(id => P.find(p => p.id === id)), ls = m.publicLinks.filter(l => l.family === f.id);
+    write(`living-knowledge/family/${f.id}`, page(`living-knowledge/family/${f.id}`, `${f.title}: Living Knowledge`, `${f.summary}`.slice(0, 280),
+      `${hero('<a href="/living-knowledge/">Living Knowledge</a> · Family', f.title, f.summary)}
+  <div class="container lk">${nav("x")}
+    <p class="cs-note cs-note--limit"><span class="cs-note__label">One idea, many places</span>${esc(T.family)}</p>
+    <div class="lk-tablewrap" role="region" aria-label="Local versions" tabindex="0"><table class="lk-table"><caption class="visually-hidden">Local versions of ${esc(f.title)}</caption>
+      <thead><tr><th scope="col">Local version</th><th scope="col">Where documented</th><th scope="col">Heat type</th><th scope="col">Kinds of evidence</th><th scope="col">Where it may not work</th></tr></thead>
+      <tbody>${inst.map(p => `<tr><th scope="row"><a href="/living-knowledge/${esc(p.id)}/">${esc(p.title)}</a></th><td>${esc(placeText(p))}</td><td>${esc((p.heat_type || []).map(h => C.HEAT_TYPE[h]).join(", "))}</td><td>${esc(p.evidence.map(e => C.STATUS[e]).join("; "))}</td><td>${esc(p.fails_when)}</td></tr>`).join("")}</tbody></table></div>
+    ${ls.length ? `<section class="cty-s"><h2>Compared across places</h2><ul class="lk-claims">${ls.map(l => `<li class="lk-claim">${chip("link", C.LINK[l.kind], C.LINK_NOTE[l.kind])} <a href="/living-knowledge/${esc(l.a)}/">${esc(title(l.a))}</a> and <a href="/living-knowledge/${esc(l.b)}/">${esc(title(l.b))}</a><p><b>What matches:</b> ${esc(l.matches.join(" "))}</p><p><b>What differs:</b> ${esc(l.differs.join(" "))}</p><p><b>Test first:</b> ${esc(l.test_first)}</p><p class="lk-sub">${esc(l.basis)}</p></li>`).join("")}</ul></section>` : ""}
+  </div>`, css));
+  });
+  // cards beyond the first page, loaded only when a reader filters, searches or asks for all
+  if (pg.deferred.length) fs.writeFileSync(path.join(dir, "cards.json"), JSON.stringify({ cards: pg.deferred.map(p => ({ id: p.id, html: card(p) })) }) + "\n");
+  else if (fs.existsSync(path.join(dir, "cards.json"))) fs.rmSync(path.join(dir, "cards.json"));
 
   // ---- compare
   write("living-knowledge/compare", page("living-knowledge/compare", "Compare practices: Living Knowledge", "Up to four documented practices side by side: climate, evidence, what each needs, labour, water, costs, upkeep and uncertainty.",
@@ -173,6 +209,8 @@ module.exports = function buildLivingKnowledge({ page, write, V }) {
     <div class="lk-tablewrap" role="region" aria-label="Coverage by country and domain" tabindex="0"><table class="lk-table"><caption class="visually-hidden">Coverage of each country and domain in this edition</caption>
       <thead><tr><th scope="col">Country</th>${Object.values(C.DOMAIN).map(d => `<th scope="col">${esc(d)}</th>`).join("")}</tr></thead>
       <tbody>${cov.map(r => `<tr><th scope="row">${esc(C.COUNTRY[r.code])} <span class="lk-sub">${esc(r.region)}</span></th>${Object.keys(C.DOMAIN).map(d => `<td><span class="lk-cell lk-cell--${r.cells[d]}">${esc(STATE[r.cells[d]][0])}</span></td>`).join("")}</tr>`).join("")}</tbody></table></div>
+    <section class="cty-s"><h2>India, state by state</h2><p class="lk-sub">Practices documented in each Indian state or area, by domain. India spans dry, humid, coastal and mountain heat; a state missing here has not yet been covered.</p>
+      ${(() => { const A = M.areaCoverage("IN"); return `<div class="lk-tablewrap" role="region" aria-label="India by state" tabindex="0"><table class="lk-table"><thead><tr><th scope="col">State or area</th>${Object.values(C.DOMAIN).map(d => `<th scope="col">${esc(d)}</th>`).join("")}</tr></thead><tbody>${Object.keys(A).sort().map(a => `<tr><th scope="row">${esc(a)}</th>${Object.keys(C.DOMAIN).map(d => `<td>${A[a][d] ? A[a][d] : ""}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`; })()}</section>
     <section class="cty-s"><h2>Where the evidence is thinnest</h2><ul class="he-list">${dCounts.slice(0, 4).map(([d, n]) => `<li><b>${esc(C.DOMAIN[d])}:</b> ${n} checked record${n === 1 ? "" : "s"}.</li>`).join("")}
       <li><b>Southeast Asia:</b> ${P.filter(p => p.places.some(pl => M.SOUTHEAST.includes(pl.country))).length} of ${P.length} records. Traditional houses in Malaysia, Indonesia and the Philippines are studied in architecture journals this edition could not read in full.</li>
       <li><b>Care, pregnancy and night heat:</b> the only study of women's adaptation in pregnancy in India found is a protocol, with findings still to come; a review of state heat plans found twelve of 35 with no recommendations for pregnant or lactating women.</li>
@@ -229,6 +267,8 @@ module.exports = function buildLivingKnowledge({ page, write, V }) {
   fs.writeFileSync(path.join(dir, "practices.json"), JSON.stringify({ about: "Living Knowledge (Common Shade): public practice records, each with its claims, sources, licences, limits and review status. Only records whose every claim passed the source check. Common Shade's summaries are CC BY 4.0; sources keep their own licences.", built: new Date().toISOString().slice(0, 10),
     practices: P.map(p => Object.assign(pub(p, m), { url: `${SITE}/living-knowledge/${p.id}/`, description: p.description, mechanism: p.mechanism, benefits: p.benefits, contraindications: p.contraindications, who: p.who, equity: p.equity, review: p.review, rights: p.rights, checked: p.checked,
       claims: p.claim_records.map(c => ({ id: c.id, text: c.text, status: c.status, kind: C.STATUS[c.status], outcome: c.outcome, locator: c.locator, quant: c.quant || null, restriction: c.restriction || null, sources: c.sources })) })),
+    families: m.families.filter(f => f.instances.length).map(f => ({ id: f.id, title: f.title, summary: f.summary, instances: f.instances })),
+    links: m.publicLinks.map(l => ({ id: l.id, kind: l.kind, a: l.a, b: l.b, family: l.family, matches: l.matches, differs: l.differs, test_first: l.test_first, basis: l.basis, sources: l.sources || [] })),
     sources: m.sources.filter(s => P.some(p => p.source_ids.includes(s.id))).map(s => ({ id: s.id, title: s.title, publisher: s.publisher, url: s.url, doi: s.doi || null, pmid: s.pmid || null, pmcid: s.pmcid || null, published: s.published || null, design: s.design || null, licence: s.licence || null, limits: s.limits || null })) }, null, 1) + "\n");
   console.log(`living knowledge: ${P.length} public practices, ${m.held.length} held back, ${m.sources.length} sources`);
   return { public: P.length, held: m.held.length };

@@ -23,6 +23,12 @@ Measurements at 20 pairs of sunlit and shaded sites compared air temperature, me
 
 **Documented in**: A high-density district of Singapore (Singapore; precision as the sources give it, no household locations)
 
+**Region and area**: South and Southeast Asia (and wider Asia); Singapore
+
+**Heat type**: Humid heat
+
+**Family**: [Shade in shared spaces](https://beattheheat.asia/living-knowledge/family/shared-shade/)
+
 **Knowledge category**: Local adaptation. A contemporary urban arrangement, measured in Singapore; included as the measured counterpart to shaded lanes.
 
 **Settings**: Streets and neighbourhoods, Public places and travel
@@ -105,6 +111,19 @@ Common Shade's suggestion, not a source's recommendation.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
+## Learn from elsewhere
+
+Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
+
+- Analogue [Trees around homes and shared spaces](https://beattheheat.asia/living-knowledge/trees-shade/)
+**What matches:** Both put people and surfaces in shade; shade mainly cuts radiant heat from sun and hot surfaces.
+
+**What differs:** Trees in Rajasthan and West Bengal are described by residents; Singapore's street shade was measured on one hot afternoon. Trees need water and years to grow; built shade needs construction and upkeep. The Angkor measurements describe sites, not people.
+
+**Test first:** Map where people actually wait, work and walk, and measure radiant heat there with and without shade.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Map shade where outdoor workers and waiting passengers are.
@@ -123,6 +142,8 @@ Regional report (summary page). East Asia and Pacific. Access: Web page (summary
 **Sources last read by the check**: 28 November 2026
 
 **Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
+
+**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
 
 **Community review**: Not reviewed by the communities described
 
