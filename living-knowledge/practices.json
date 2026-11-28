@@ -4047,140 +4047,6 @@
    ]
   },
   {
-   "id": "plan-light-roofs",
-   "title": "Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans",
-   "summary": "Karnataka's heat plan describes light-coloured roofs as a traditional heat management technique in India and proposes collating local coping strategies and vernacular building materials. Ahmedabad's plan reports pilots in 2017 and 2018 that applied white lime wash to 3,000 low-income homes. Neither plan reports measured indoor temperatures for these homes.",
-   "domain": "buildings",
-   "category": "traditional",
-   "climates": [
-    "hot-dry",
-    "tropical"
-   ],
-   "settings": [
-    "home"
-   ],
-   "places": [
-    {
-     "country": "IN",
-     "place": "Karnataka (state plan)",
-     "precision": "state",
-     "area": "Karnataka",
-     "coastal": null
-    },
-    {
-     "country": "IN",
-     "place": "Low-income homes in Ahmedabad (city pilots)",
-     "precision": "city",
-     "area": "Gujarat",
-     "coastal": null
-    }
-   ],
-   "local_names": [],
-   "evidence": [
-    "policy"
-   ],
-   "fit": {
-    "humidity": "both",
-    "water": "none",
-    "control": "household",
-    "setting": [
-     "home"
-    ]
-   },
-   "requires": {
-    "space": "Roof access",
-    "tenure": "Permission to alter the roof",
-    "materials": "Lime or reflective coating",
-    "skills": "Basic",
-    "services": "A programme to renew coatings"
-   },
-   "labour": "Applying and renewing",
-   "water": "Little",
-   "cost": null,
-   "fails_when": "Lime wash fades and needs renewing; dust darkens roofs; the benefit is small under concrete roofs with heavy thermal mass or in homes with no ceiling insulation.",
-   "uncertain": "Effect in these homes is not reported; the cooling figure in the Ahmedabad plan comes from other settings.",
-   "family": "earth-lime-thatch",
-   "heat_type": [
-    "dry",
-    "humid"
-   ],
-   "region": "Asia",
-   "url": "https://beattheheat.asia/living-knowledge/plan-light-roofs/",
-   "description": "The Karnataka plan places light-coloured roofs among traditional techniques and asks the forest department to collate local coping strategies and vernacular building materials. The Ahmedabad plan describes cool roof pilots using white lime wash, with 500 homes in each city zone.",
-   "mechanism": "A light surface reflects more sunlight, so less heat passes through the roof into the room below.",
-   "benefits": "Low cost; lime is a familiar material.",
-   "contraindications": "Lime is caustic; protect skin and eyes when applying.",
-   "who": {
-    "decides": "Households or the municipality's programme",
-    "pays": "Programme or household",
-    "maintains": "Household",
-    "benefits": "Occupants"
-   },
-   "equity": "Ahmedabad's pilots targeted low-income homes; tenants need landlords' agreement.",
-   "review": {
-    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
-    "substantive": "2026-11-28",
-    "community": "Not reviewed by the communities described",
-    "expert": "Not reviewed by an external expert",
-    "entries": [
-     {
-      "type": "editorial",
-      "date": "2026-11-28",
-      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
-      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
-     }
-    ]
-   },
-   "rights": {
-    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
-    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
-    "sensitive": false,
-    "contributions": "No community contributions in this edition."
-   },
-   "checked": "2026-11-28",
-   "claims": [
-    {
-     "id": "c-roof-ka-trad",
-     "text": "Karnataka's plan states that light-coloured roofs have been used as traditional heat management techniques in India.",
-     "status": "policy",
-     "kind": "Policy or plan statement",
-     "outcome": "policy",
-     "locator": "Karnataka State Heat Wave Action Plan 2024-25, cool roofs section",
-     "quant": null,
-     "restriction": null,
-     "sources": [
-      "karnataka-hap"
-     ]
-    },
-    {
-     "id": "c-roof-ka-collate",
-     "text": "The plan proposes involving the forest department to collate local coping and adaptation strategies and vernacular building materials.",
-     "status": "policy",
-     "kind": "Policy or plan statement",
-     "outcome": "policy",
-     "locator": "Karnataka State Heat Wave Action Plan 2024-25, long-term measures",
-     "quant": null,
-     "restriction": null,
-     "sources": [
-      "karnataka-hap"
-     ]
-    },
-    {
-     "id": "c-roof-ahd",
-     "text": "Ahmedabad's plan reports cool roof pilots in 2017 and 2018 that applied white lime wash to 3,000 low-income homes.",
-     "status": "policy",
-     "kind": "Policy or plan statement",
-     "outcome": "delivery",
-     "locator": "Ahmedabad Heat Action Plan, cool roofs",
-     "quant": null,
-     "restriction": null,
-     "sources": [
-      "ahmedabad-hap"
-     ]
-    }
-   ]
-  },
-  {
    "id": "straw-roofs",
    "title": "Straw spread on roofs in the slums of Bhubaneswar and Cuttack",
    "summary": "In a 2017 survey of 766 households in Bhubaneswar and Cuttack, people in slums spread straw on their roofs to protect their houses from heat and relied more on water and other traditional cooling; outside slums, painting houses light was common. Nearly half of slum houses had tin or asbestos roofs. The effect of the straw was not measured.",
@@ -4436,7 +4302,6 @@
     "kutcha-roofs",
     "lime-coating",
     "double-height-mud-house",
-    "plan-light-roofs",
     "straw-roofs"
    ]
   },
@@ -4685,42 +4550,6 @@
     "The phone group misses people without smartphones; word of mouth can miss isolated or newly arrived households."
    ],
    "test_first": "Ask who in the place is not reached by either channel, such as older people living alone or households new to the area.",
-   "basis": "Common Shade's comparison of the two records' own fields and sources.",
-   "sources": []
-  },
-  {
-   "id": "ln-lightroofs-limecoating",
-   "kind": "analogue",
-   "a": "plan-light-roofs",
-   "b": "lime-coating",
-   "family": "earth-lime-thatch",
-   "matches": [
-    "Both use lime or a light coat on roofs to reflect sun and keep rooms cooler."
-   ],
-   "differs": [
-    "Ahmedabad's lime wash was a municipal pilot on 3,000 low-income homes; in Jodhpur district households coat their own roofs and floors.",
-    "Karnataka's plan names light roofs as traditional without saying where; the Rajasthan sources describe use in specific villages and old Bikaner.",
-    "Neither reports measured indoor temperatures for these homes."
-   ],
-   "test_first": "Measure indoor temperature under treated and untreated roofs in the same street through a hot season, and note how quickly the coat wears.",
-   "basis": "Common Shade's comparison of the two records' own fields and sources.",
-   "sources": []
-  },
-  {
-   "id": "ln-straw-lightroofs",
-   "kind": "contrast",
-   "a": "straw-roofs",
-   "b": "plan-light-roofs",
-   "family": "earth-lime-thatch",
-   "matches": [
-    "Both try to keep the sun's heat from passing through a roof into the room below."
-   ],
-   "differs": [
-    "In Bhubaneswar and Cuttack, slum households lay straw on tin or asbestos roofs themselves; light paint was used outside slums. Ahmedabad's lime wash was a municipal pilot aimed at low-income homes.",
-    "Straw shades the roof; lime wash reflects sunlight. Straw burns and rots; lime wash fades.",
-    "Neither source reports measured indoor temperatures."
-   ],
-   "test_first": "Compare indoor temperature, fire risk and upkeep for straw, lime wash and paint on the same kind of roof before choosing between them.",
    "basis": "Common Shade's comparison of the two records' own fields and sources.",
    "sources": []
   }
@@ -5089,19 +4918,6 @@
    "design": "State heat wave action plan",
    "licence": "Not stated",
    "limits": "Advice in a plan, not evidence of use or effect."
-  },
-  {
-   "id": "ahmedabad-hap",
-   "title": "Ahmedabad Heat Action Plan",
-   "publisher": "Amdavad Municipal Corporation (posted by the Global Heat Health Information Network)",
-   "url": "https://heathealth.info/wp-content/uploads/ahmedabad-heat-action-plan-2018.pdf",
-   "doi": null,
-   "pmid": null,
-   "pmcid": null,
-   "published": "2018-2019",
-   "design": "City heat action plan",
-   "licence": "Not stated",
-   "limits": "The plan reports the pilots; it does not report measured indoor temperatures for these homes."
   },
   {
    "id": "odisha-twin-cities",

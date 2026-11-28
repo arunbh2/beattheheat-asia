@@ -90,7 +90,8 @@ function validate() {
     (p.heat_type || []).forEach(h => { if (!CORE.HEAT_TYPE[h]) bad.push(`${p.id}: heat type ${h}`); });
     (p.local_names || []).forEach(n => { if (!n.language || !n.translation_status) bad.push(`${p.id}: local name ${n.name} needs a language and translation status`); });
     (p.places || []).forEach(pl => { if (pl.koppen && !pl.koppen_source) bad.push(`${p.id}: Köppen class without its source`); });
-    ((p.review || {}).entries || []).forEach(e => { if (!CORE.REVIEW[e.type]) bad.push(`${p.id}: review type ${e.type}`); }); });
+    ((p.review || {}).entries || []).forEach(e => { if (!CORE.REVIEW[e.type]) bad.push(`${p.id}: review type ${e.type}`); });
+    (p.access || []).forEach(x => { if (!CORE.ACCESS[x.group] || !CORE.EFFECT[x.effect] || !x.text) bad.push(`${p.id}: access entry ${x.group}/${x.effect}`); if (!p.claims.includes(x.claim)) bad.push(`${p.id}: access entry cites ${x.claim}, not one of its claims`); }); });
   m.links.forEach(l => { const pa = m.practices.find(p => p.id === l.a), pb = m.practices.find(p => p.id === l.b);
     if (!pa || !pb) bad.push(`${l.id}: practice missing`); if (!(l.matches || []).length || !(l.differs || []).length) bad.push(`${l.id}: matches and differs needed`);
     if (!CORE.LINK[l.kind]) bad.push(`${l.id}: kind ${l.kind}`); if (l.kind === "documented-transfer" && !(l.sources || []).length) bad.push(`${l.id}: a documented transfer needs a source`); });

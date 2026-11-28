@@ -113,19 +113,6 @@ Common Shade's suggestion, not a source's recommendation.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
-## Learn from elsewhere
-
-Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
-
-- Analogue [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://beattheheat.asia/living-knowledge/plan-light-roofs/)
-**What matches:** Both use lime or a light coat on roofs to reflect sun and keep rooms cooler.
-
-**What differs:** Ahmedabad's lime wash was a municipal pilot on 3,000 low-income homes; in Jodhpur district households coat their own roofs and floors. Karnataka's plan names light roofs as traditional without saying where; the Rajasthan sources describe use in specific villages and old Bikaner. Neither reports measured indoor temperatures for these homes.
-
-**Test first:** Measure indoor temperature under treated and untreated roofs in the same street through a hot season, and note how quickly the coat wears.
-
-Common Shade's comparison of the two records' own fields and sources.
-
 ## Questions an evaluation could answer
 
 - Measure roof surface and room air temperature before and after coating, against an uncoated roof.

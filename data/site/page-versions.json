@@ -500,7 +500,7 @@
   "changed": "2026-11-28"
  },
  "/living-knowledge/": {
-  "hash": "e65e096cc79bcb9d",
+  "hash": "9b59c862563b2806",
   "changed": "2026-11-28"
  },
  "/living-knowledge/air-well-terrace/": {
@@ -528,7 +528,7 @@
   "changed": "2026-11-28"
  },
  "/living-knowledge/coverage/": {
-  "hash": "091fbd44a8136349",
+  "hash": "b7fe8e0b32c8f46c",
   "changed": "2026-11-28"
  },
  "/living-knowledge/double-height-mud-house/": {
@@ -548,7 +548,7 @@
   "changed": "2026-10-01"
  },
  "/living-knowledge/family/earth-lime-thatch/": {
-  "hash": "30216c43b42f7616",
+  "hash": "6cdd1a057a55a5d3",
   "changed": "2026-11-28"
  },
  "/living-knowledge/family/evaporative-cooling/": {
@@ -604,39 +604,39 @@
   "changed": "2026-10-01"
  },
  "/living-knowledge/for/builders/": {
-  "hash": "8d1052fa391a1486",
+  "hash": "a4244ecf94cf91d2",
   "changed": "2026-11-28"
  },
  "/living-knowledge/for/community/": {
-  "hash": "a1cab2ff866011a4",
+  "hash": "2179da765aed42bb",
   "changed": "2026-11-28"
  },
  "/living-knowledge/for/employers/": {
-  "hash": "019db1f7c68c98a8",
+  "hash": "394533a8fb514144",
   "changed": "2026-11-28"
  },
  "/living-knowledge/for/funders/": {
-  "hash": "1906ee8a80b27cb6",
+  "hash": "47bdb0c2c5ffe0e3",
   "changed": "2026-11-28"
  },
  "/living-knowledge/for/health/": {
-  "hash": "28c2c5383a3a3e47",
+  "hash": "f63c8b1b93675d27",
   "changed": "2026-11-28"
  },
  "/living-knowledge/for/local/": {
-  "hash": "441e7c7d396a69ba",
+  "hash": "68a1d9932d05d257",
   "changed": "2026-11-28"
  },
  "/living-knowledge/for/research/": {
-  "hash": "09e5dae3c1bb3fa5",
+  "hash": "fe2659ba21f2f165",
   "changed": "2026-11-28"
  },
  "/living-knowledge/for/schools/": {
-  "hash": "aad9a44669085fd0",
+  "hash": "f64ee565615bb15f",
   "changed": "2026-11-28"
  },
  "/living-knowledge/for/state/": {
-  "hash": "404d4b1638555f9f",
+  "hash": "b9ff52f6bf684ddd",
   "changed": "2026-11-28"
  },
  "/living-knowledge/home-remedies/": {
@@ -656,7 +656,7 @@
   "changed": "2026-11-28"
  },
  "/living-knowledge/lime-coating/": {
-  "hash": "3a381fbd97f289b5",
+  "hash": "21c2edf0b730b665",
   "changed": "2026-11-28"
  },
  "/living-knowledge/livestock-pot-water/": {
@@ -676,7 +676,7 @@
   "changed": "2026-11-28"
  },
  "/living-knowledge/method/": {
-  "hash": "83a247d2d19e2862",
+  "hash": "8ba39c1ac792958c",
   "changed": "2026-11-28"
  },
  "/living-knowledge/neighbour-warnings/": {
@@ -720,8 +720,8 @@
   "changed": "2026-11-28"
  },
  "/living-knowledge/straw-roofs/": {
-  "hash": "b887342092c40a41",
-  "changed": "2026-10-01"
+  "hash": "53ec0be76b095f06",
+  "changed": "2026-11-28"
  },
  "/living-knowledge/street-shade/": {
   "hash": "8c99a9943c99189c",
@@ -948,7 +948,7 @@
   "changed": "2026-11-13"
  },
  "/plan/": {
-  "hash": "ace6e598f160f23f",
+  "hash": "c1cc446205ca356b",
   "changed": "2026-11-28"
  },
  "/practical-actions/": {

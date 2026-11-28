@@ -207,12 +207,6 @@ Use alerts to reach outdoor workers.
 
 Work and rest · Evidence: Community-reported practice · Depends on: Needs the employer; needs some water · Documented in India
 
-- [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://beattheheat.asia/living-knowledge/plan-light-roofs/)
-
-Ask about home heat at visits, especially for older and ill people.
-
-Homes and buildings · Evidence: Policy or plan statement · Depends on: A household decides; needs no water · Documented in India
-
 - [Straw spread on roofs in the slums of Bhubaneswar and Cuttack](https://beattheheat.asia/living-knowledge/straw-roofs/)
 
 Ask about home heat at visits, especially for older and ill people.

@@ -207,12 +207,6 @@ Back changed hours with rules that protect earnings and paid rest.
 
 Work and rest · Evidence: Community-reported practice · Depends on: Needs the employer; needs some water · Documented in India
 
-- [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://beattheheat.asia/living-knowledge/plan-light-roofs/)
-
-Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
-
-Homes and buildings · Evidence: Policy or plan statement · Depends on: A household decides; needs no water · Documented in India
-
 - [Straw spread on roofs in the slums of Bhubaneswar and Cuttack](https://beattheheat.asia/living-knowledge/straw-roofs/)
 
 Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.

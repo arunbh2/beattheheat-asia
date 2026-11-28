@@ -5,7 +5,7 @@ updated: 2026-11-28
 licence: CC BY 4.0
 ---
 
-> How people have learned to live with heat, and what enables those practices to protect people today. 35 documented practices from South and Southeast Asia, each with its evidence, limits and what it takes to keep it usable.
+> How people have learned to live with heat, and what enables those practices to protect people today. 34 documented practices from South and Southeast Asia, each with its evidence, limits and what it takes to keep it usable.
 
 Living Knowledge
 
@@ -20,7 +20,7 @@ Read this firstThis is a targeted evidence scan, not a systematic review, and it
 ## Ways to explore
 
 - [Clothing and textiles2 records](?domain=clothing)
-- [Homes and buildings11 records](?domain=buildings)
+- [Homes and buildings10 records](?domain=buildings)
 - [Neighbourhoods and shared spaces6 records](?domain=neighbourhood)
 - [Water and evaporative practices4 records](?domain=water)
 - [Food and diet3 records](?domain=food)
@@ -32,7 +32,7 @@ Read this firstThis is a targeted evidence scan, not a systematic review, and it
 
 - [Cooling by evaporation6 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/evaporative-cooling/)
 - [Light, loose and covering clothing2 local versions](https://beattheheat.asia/living-knowledge/family/light-clothing/)
-- [Earth, lime and thatch in homes5 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/earth-lime-thatch/)
+- [Earth, lime and thatch in homes4 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/earth-lime-thatch/)
 - [Raised houses2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/raised-houses/)
 - [Courtyards and air wells3 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/courtyards-air-wells/)
 - [Shade in shared spaces2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shared-shade/)
@@ -50,7 +50,7 @@ Read this firstThis is a targeted evidence scan, not a systematic review, and it
 
 ## Browse the practices
 
-35 practices with every claim checked against its source.
+34 practices with every claim checked against its source.
 
 Clothing and textilesTraditional or inherited practiceDry heatHumid heat
 
@@ -435,18 +435,6 @@ Construction workers at a site in Gandhinagar described drinking a lot of water,
 Evidence Community-reported practice
 
 [Read the record](https://beattheheat.asia/living-knowledge/site-water-shade/)
-
-Homes and buildingsTraditional or inherited practiceDry heatHumid heat
-
-### [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://beattheheat.asia/living-knowledge/plan-light-roofs/)
-
-Karnataka (state plan); Low-income homes in Ahmedabad (city pilots)
-
-Karnataka's heat plan describes light-coloured roofs as a traditional heat management technique in India and proposes collating local coping strategies and vernacular building materials. Ahmedabad's plan reports pilots in 2017 and 2018 that applied white lime wash to 3,000 low-income homes. Neither plan reports measured indoor temperatures for these homes.
-
-Evidence Policy or plan statement
-
-[Read the record](https://beattheheat.asia/living-knowledge/plan-light-roofs/)
 
 Homes and buildingsLocal adaptationHumid heat
 

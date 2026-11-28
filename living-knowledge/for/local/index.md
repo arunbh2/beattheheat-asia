@@ -207,12 +207,6 @@ Shift public works hours on heat alerts, as some villages already do; keep trans
 
 Work and rest · Evidence: Community-reported practice · Depends on: Needs the employer; needs some water · Documented in India
 
-- [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://beattheheat.asia/living-knowledge/plan-light-roofs/)
-
-Ask in procurement for measured indoor temperatures and maintenance plans; involve residents in design.
-
-Homes and buildings · Evidence: Policy or plan statement · Depends on: A household decides; needs no water · Documented in India
-
 - [Straw spread on roofs in the slums of Bhubaneswar and Cuttack](https://beattheheat.asia/living-knowledge/straw-roofs/)
 
 Ask in procurement for measured indoor temperatures and maintenance plans; involve residents in design.

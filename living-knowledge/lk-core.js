@@ -77,7 +77,13 @@
   const evidenceOf = cs => ORDER.filter(s => cs.some(c => c.status === s));
 
   // filters (state in the address): q, domain, country, climate, setting, evidence, category, water
-  const KEYS = ["q", "domain", "country", "climate", "setting", "evidence", "category", "water", "region", "heat", "family", "area"];
+  // who can use a practice, as the sources show (Wave 1, second pass, the owner's choice). Groups map to the site's equity
+  // taxonomy (data/site/equity-taxonomy.json) where it has one; each entry cites one of the practice's own claims.
+  const ACCESS = { women: { label: "Women and girls", tax: "p-gender" }, older: { label: "Older people", tax: "p-older" },
+    settlements: { label: "People in slums and informal settlements", tax: null }, workers: { label: "Informal and outdoor workers", tax: "p-informal" },
+    children: { label: "Children and infants", tax: "p-children" } };
+  const EFFECT = { uses: "The source shows this group using it", condition: "The source names what lets this group use it", limited: "The source shows limits for this group", excluded: "The source shows this group left out" };
+  const KEYS = ["q", "domain", "country", "climate", "setting", "evidence", "category", "water", "region", "heat", "family", "area", "access"];
   function matches(p, s) {
     if (s.domain && p.domain !== s.domain) return false;
     if (s.country && !p.places.some(pl => pl.country === s.country)) return false;
@@ -90,6 +96,7 @@
     if (s.heat && !(p.heat_type || []).includes(s.heat)) return false;
     if (s.family && p.family !== s.family) return false;
     if (s.area && !p.places.some(pl => pl.area && pl.area.replace(/ \(.*\)$/, "") === s.area)) return false;
+    if (s.access && !(p.access || []).some(x => x.group === s.access)) return false;
     if (s.q) { const hay = [p.title, p.summary, (p.local_names || []).map(n => n.name).join(" "), p.places.map(pl => pl.place + " " + (pl.area || "")).join(" "), DOMAIN[p.domain]].join(" ").toLowerCase();
       if (!String(s.q).toLowerCase().split(/\s+/).filter(Boolean).every(w => hay.includes(w))) return false; }
     return true;
@@ -118,5 +125,5 @@
   const compareRows = list => ROWS.map(([label, f]) => [label, list.map(p => { const v = f(p); return v == null || v === "" ? "Not reported" : v; })]);
   const MAX_COMPARE = 4;
 
-  return { HEAT_TYPE, REGION, REVIEW, LINK, LINK_NOTE, PAGE, paginate, DOMAIN, CATEGORY, CATEGORY_NOTE, CLIMATE, COUNTRY, STATUS, STATUS_NOTE, SETTING, FIT, STAKE, guidance, evidenceOf, KEYS, matches, readState, writeState, fit, compareRows, MAX_COMPARE };
+  return { ACCESS, EFFECT, HEAT_TYPE, REGION, REVIEW, LINK, LINK_NOTE, PAGE, paginate, DOMAIN, CATEGORY, CATEGORY_NOTE, CLIMATE, COUNTRY, STATUS, STATUS_NOTE, SETTING, FIT, STAKE, guidance, evidenceOf, KEYS, matches, readState, writeState, fit, compareRows, MAX_COMPARE };
 }));
