@@ -149,6 +149,23 @@
     "Neither reports measured indoor temperatures for these homes."
    ],
    "test_first": "Measure indoor temperature under treated and untreated roofs in the same street through a hot season, and note how quickly the coat wears."
+  },
+  {
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "id": "ln-straw-lightroofs",
+   "kind": "contrast",
+   "a": "straw-roofs",
+   "b": "plan-light-roofs",
+   "family": "earth-lime-thatch",
+   "matches": [
+    "Both try to keep the sun's heat from passing through a roof into the room below."
+   ],
+   "differs": [
+    "In Bhubaneswar and Cuttack, slum households lay straw on tin or asbestos roofs themselves; light paint was used outside slums. Ahmedabad's lime wash was a municipal pilot aimed at low-income homes.",
+    "Straw shades the roof; lime wash reflects sunlight. Straw burns and rots; lime wash fades.",
+    "Neither source reports measured indoor temperatures."
+   ],
+   "test_first": "Compare indoor temperature, fire risk and upkeep for straw, lime wash and paint on the same kind of roof before choosing between them."
   }
  ]
 }

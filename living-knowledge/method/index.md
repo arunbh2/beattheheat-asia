@@ -15,7 +15,7 @@ How this was researched, what the labels mean, and whose knowledge it is.
 
 ## How it was researched
 
-Searches of Europe PMC (which covers PubMed and PMC) and Crossref by domain and region, official pages from WHO, UNICEF, UNFPA and the World Bank, and the seed sources supplied with the brief. Every query, date and hit count is in the search log; every screening decision is recorded.
+Searches of Europe PMC (which covers PubMed), PMC, Frontiers journals and Crossref by domain and region, official pages from WHO, UNICEF, UNFPA and the World Bank, and the seed sources supplied with the brief. Every query, date and hit count is in the search log; every screening decision is recorded.
 
 A claim is published only when every word it rests on was found on its source by an automated check on GitHub. A practice is shown only when all its claims passed. A page that merely opened is not evidence.
 
@@ -106,6 +106,8 @@ Suggest a correction, a missing practice or a better source through the correcti
 - **Bhubaneswar Heat Stress Action Plan**. Bhubaneswar Municipal Corporation (posted by the Global Heat Health Information Network). City heat action plan. Licence: Not stated. Check: not checked. [Open](https://heathealth.info/wp-content/uploads/Bhubaneswar-Heat-Action-Plan.pdf)Advice in a plan, not evidence of use or effect.
 - **Heat Wave Action Plan, West Bengal**. Government of West Bengal (posted by the Global Heat Health Information Network). State heat wave action plan. Licence: Not stated. Check: not checked. [Open](https://heathealth.info/wp-content/uploads/Action-plan-heat-Wave-West-Bengal-.pdf)Advice in a plan, not evidence of use or effect.
 - **Ahmedabad Heat Action Plan**. Amdavad Municipal Corporation (posted by the Global Heat Health Information Network). City heat action plan. Licence: Not stated. Check: not checked. [Open](https://heathealth.info/wp-content/uploads/ahmedabad-heat-action-plan-2018.pdf)The plan reports the pilots; it does not report measured indoor temperatures for these homes.
+- **Vulnerability and Adaptation to Extreme Heat in Odisha, India: A Community Based Comparative Study**. International Journal of Environmental Research and Public Health (MDPI). Cross-sectional household survey comparing slum and non-slum areas in randomly selected wards. Licence: CC BY (as listed by Europe PMC). Check: not checked. [Open](https://doi.org/10.3390/ijerph16245065)Self-reported practices from one summer; the study does not measure what straw on a roof does to indoor temperature.
+- **Heat Exposure, Heat-Related Symptoms and Coping Strategies among Elderly Residents of Urban Slums and Rural Villages in West Bengal, India**. International Journal of Environmental Research and Public Health (MDPI). Repeated interviews and individual heat exposure monitoring of older residents over a hot season. Licence: CC BY (as listed by Europe PMC). Check: not checked. [Open](https://doi.org/10.3390/ijerph191912446)Older residents only; coping is self-reported. The pond observation is the authors' description, not a measured effect.
 
 Files: [protocol, search log, screening, appraisal and blocked-source register](https://github.com/arunbh2/beattheheat-asia/tree/main/research/2026-11/living-knowledge) · [public data (JSON)](https://beattheheat.asia/living-knowledge/practices.json)
 

@@ -17,5 +17,9 @@ module.exports = [
  { id: "ln-lightroofs-limecoating", kind: "analogue", a: "plan-light-roofs", b: "lime-coating", family: "earth-lime-thatch",
    matches: ["Both use lime or a light coat on roofs to reflect sun and keep rooms cooler."],
    differs: ["Ahmedabad's lime wash was a municipal pilot on 3,000 low-income homes; in Jodhpur district households coat their own roofs and floors.", "Karnataka's plan names light roofs as traditional without saying where; the Rajasthan sources describe use in specific villages and old Bikaner.", "Neither reports measured indoor temperatures for these homes."],
-   test_first: "Measure indoor temperature under treated and untreated roofs in the same street through a hot season, and note how quickly the coat wears." }
+   test_first: "Measure indoor temperature under treated and untreated roofs in the same street through a hot season, and note how quickly the coat wears." },
+ { id: "ln-straw-lightroofs", kind: "contrast", a: "straw-roofs", b: "plan-light-roofs", family: "earth-lime-thatch",
+   matches: ["Both try to keep the sun's heat from passing through a roof into the room below."],
+   differs: ["In Bhubaneswar and Cuttack, slum households lay straw on tin or asbestos roofs themselves; light paint was used outside slums. Ahmedabad's lime wash was a municipal pilot aimed at low-income homes.", "Straw shades the roof; lime wash reflects sunlight. Straw burns and rots; lime wash fades.", "Neither source reports measured indoor temperatures."],
+   test_first: "Compare indoor temperature, fire risk and upkeep for straw, lime wash and paint on the same kind of roof before choosing between them." },
 ];

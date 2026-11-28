@@ -1505,6 +1505,94 @@
     ]
    ],
    "locator": "Ahmedabad Heat Action Plan, cool roofs"
+  },
+  {
+   "practice": "straw-roofs",
+   "sources": [
+    "odisha-twin-cities"
+   ],
+   "id": "c-straw-report",
+   "text": "In slum areas of Bhubaneswar and Cuttack, people spread straw on roofs to protect their houses from heat, while light-coloured painting of houses was common outside slums.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "odisha-twin-cities",
+     "spreading straws on roof to protect the houses from heat"
+    ],
+    [
+     "odisha-twin-cities",
+     "painting of the house was common in practice"
+    ]
+   ],
+   "locator": "Results and discussion, adaptive practices"
+  },
+  {
+   "practice": "straw-roofs",
+   "sources": [
+    "odisha-twin-cities"
+   ],
+   "id": "c-straw-trad",
+   "text": "Slum households were more dependent on water and other traditional cooling mechanisms; wet clothes and covering the roof were among the leading practices.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "odisha-twin-cities",
+     "more dependent on water and other traditional cooling mechanisms"
+    ],
+    [
+     "odisha-twin-cities",
+     "wearing wet clothes, covering the roof"
+    ]
+   ],
+   "locator": "Abstract; discussion"
+  },
+  {
+   "practice": "village-ponds",
+   "sources": [
+    "kolkata-elderly"
+   ],
+   "id": "c-pond-men",
+   "text": "In the rural villages, ponds were common and frequently used by men, significantly more than women, to cool off during the day.",
+   "status": "observed",
+   "outcome": "use",
+   "terms": [
+    [
+     "kolkata-elderly",
+     "ponds were common and frequently used by men (significantly more than women) to cool off during the day"
+    ],
+    [
+     "kolkata-elderly",
+     "75 km south of Kolkata"
+    ],
+    [
+     "kolkata-elderly",
+     "130 elderly residents of Kolkata slums and 180 elderly residents of rural villages"
+    ]
+   ],
+   "locator": "Discussion"
+  },
+  {
+   "practice": "village-ponds",
+   "sources": [
+    "kolkata-elderly"
+   ],
+   "id": "c-pond-slum",
+   "text": "No such opportunity existed in the slums, where limited water and privacy meant showers or sponge baths were not generally used.",
+   "status": "observed",
+   "outcome": "constraint",
+   "terms": [
+    [
+     "kolkata-elderly",
+     "No such opportunity existed in the slums"
+    ],
+    [
+     "kolkata-elderly",
+     "limited privacy"
+    ]
+   ],
+   "locator": "Discussion"
   }
  ]
 }

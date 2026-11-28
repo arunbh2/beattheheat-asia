@@ -19,7 +19,7 @@ module.exports = {
   family: "A family groups local versions of one idea so places can learn from one another. It carries no evidence of its own: each version's evidence, limits and conditions stay with that version, and a result in one place does not show a result in another.",
   emergency: "In dangerous heat or if someone shows signs of heat illness, follow official health guidance and seek medical care. Everyday practices are not emergency treatment.",
   method: {
-    what: "Searches of Europe PMC (which covers PubMed and PMC) and Crossref by domain and region, official pages from WHO, UNICEF, UNFPA and the World Bank, and the seed sources supplied with the brief. Every query, date and hit count is in the search log; every screening decision is recorded.",
+    what: "Searches of Europe PMC (which covers PubMed), PMC, Frontiers journals and Crossref by domain and region, official pages from WHO, UNICEF, UNFPA and the World Bank, and the seed sources supplied with the brief. Every query, date and hit count is in the search log; every screening decision is recorded.",
     gate: "A claim is published only when every word it rests on was found on its source by an automated check on GitHub. A practice is shown only when all its claims passed. A page that merely opened is not evidence.",
     dates: "Each record keeps three dates apart: when its sources were last read by the check, when its text was last edited, and when its evidence was last reviewed by a person. A link check never refreshes the evidence review date.",
     updates: "A monthly workflow repeats the logged searches from the last search date and opens a review pull request with new leads. Nothing is published automatically; health guidance is never published without review."

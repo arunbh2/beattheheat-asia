@@ -19,6 +19,8 @@
 |---|---|---|
 | Europe PMC REST (covers PubMed and PMC, plus preprints) | Discovery; open full text | `search.js`: heat terms and practice terms in title or abstract, region terms anywhere; one query per domain per region (South Asia, Southeast Asia), all years |
 | Crossref REST | Metadata checks; discovery in building-science, textile and architecture journals | `search.js` and `search-targeted.js`: bibliographic relevance search; totals are not meaningful, so the first 10 to 12 results were screened |
+| PMC (pmc.ncbi.nlm.nih.gov), through NCBI E-utilities | Discovery in the open-access subset; added on the owner's request, 28 November 2026 | `platforms.js` (used by `search.js` and the wave searches): the same queries with title-and-abstract terms tagged `[tiab]`, filtered to open access, sorted by relevance; full text is read and checked through Europe PMC's copy |
+| Frontiers (frontiersin.org), through Crossref's DOI prefix 10.3389 | Discovery in Frontiers journals (all open access), which carry much climate, built-environment and sustainable-food work; added on the owner's request, 28 November 2026 | `platforms.js`: Frontiers has no public search API, so its articles are searched by bibliographic relevance within its DOI prefix; the first 10 results are screened |
 | WHO, UNICEF, UNFPA, World Bank | Checking health-facing statements and policy framing | Official pages read directly (see `sources.js`) |
 | Seed sources supplied with the brief | Starting points | Retrieved and appraised one by one (`appraisal.md`) |
 

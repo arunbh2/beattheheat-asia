@@ -44,6 +44,17 @@ const Q2 = [
  ["cross", "India heat perception adaptation survey", 'India AND (heatwave OR "heat wave") AND ("adaptive measures" OR "adaptation measures" OR "protective measures") AND (survey OR household)']
 ];
 const Q = process.argv[2] === "2" ? Q2 : Q1;
+// node .../wave1/search.js pmc : every Q1 and Q2 query through PMC (open access) and Frontiers (platforms.js), one run
+if (process.argv[2] === "pmc") {
+  const P = require("../../living-knowledge/platforms.js"), log = JSON.parse(fs.readFileSync(LOG, "utf8"));
+  const run = { date: new Date().toISOString().slice(0, 10), source: "PMC (NCBI E-utilities, open access subset) and Frontiers (Crossref prefix 10.3389)", queries: [] };
+  for (const [band, name, q] of [...Q1, ...Q2]) {
+    const a = P.pmc(`(${q}) AND India`, null, 15), b = P.frontiers(`heat ${name} India`, null, 10);
+    run.queries.push(Object.assign({ band, name }, a), Object.assign({ band, name }, b));
+    console.log(String(a.hits).padStart(6), String(b.hits).padStart(7), band, name);
+  }
+  log.runs.push(run); fs.writeFileSync(LOG, JSON.stringify(log, null, 1) + "\n"); process.exit(0);
+}
 // curl goes through the session proxy reliably; Node's own https sometimes does not
 const get1 = u => Promise.resolve(JSON.parse(require("child_process").execFileSync("curl", ["-s", "-m", "40", u], { encoding: "utf8", maxBuffer: 1 << 26 })));
 const _unused = u => new Promise((res, rej) => https.get(u, r => { let d = ""; r.on("data", c => d += c); r.on("end", () => { try { res(JSON.parse(d)); } catch (e) { rej(e); } }); }).on("error", rej));

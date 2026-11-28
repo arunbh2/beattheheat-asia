@@ -95,7 +95,7 @@ Common Shade's suggestion, not a source's recommendation.
 - State heat action plans maternal analysis (Wiley): Wiley refused (403); abstract read through Europe PMC. Used at abstract level.
 - UNICEF and UNFPA heat pages at first-tried addresses: 404. Found current pages by search: UNICEF East Asia and Pacific heat wave tips; UNFPA Arab States article.
 
-8 draft records are held back until every claim passes the source check.
+10 draft records are held back until every claim passes the source check.
 
 ---
 Human edition: https://beattheheat.asia/living-knowledge/coverage/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

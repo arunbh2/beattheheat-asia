@@ -174,5 +174,41 @@ module.exports = [
     c("c-roof-ka-trad", "Karnataka's plan states that light-coloured roofs have been used as traditional heat management techniques in India.", "policy", "policy", T("karnataka-hap", "Light-colored roofs have been used", "traditional heat management techniques"), "Karnataka State Heat Wave Action Plan 2024-25, cool roofs section"),
     c("c-roof-ka-collate", "The plan proposes involving the forest department to collate local coping and adaptation strategies and vernacular building materials.", "policy", "policy", T("karnataka-hap", "collate local coping and adaptation strategies", "vernacular building materials"), "Karnataka State Heat Wave Action Plan 2024-25, long-term measures"),
     c("c-roof-ahd", "Ahmedabad's plan reports cool roof pilots in 2017 and 2018 that applied white lime wash to 3,000 low-income homes.", "policy", "delivery", T("ahmedabad-hap", "white lime wash to 3,000 low-income homes", "2017 and 2018"), "Ahmedabad Heat Action Plan, cool roofs")
-   ] }
+   ] },
+ // ---------------- found through the PMC search: Odisha and West Bengal ----------------
+ { id: "straw-roofs", title: "Straw spread on roofs in the slums of Bhubaneswar and Cuttack", domain: "buildings", category: "local", family: "earth-lime-thatch", heat_type: ["humid"], region: "Asia",
+   category_basis: "Reported by slum households in a survey in Odisha's twin cities; the authors group it with water use as traditional cooling mechanisms.", local_names: [],
+   places: [{ country: "IN", place: "Slum areas of Bhubaneswar and Cuttack", precision: "city", area: "Odisha" }], climates: ["hot-humid"], settings: ["home"],
+   summary: "In a 2017 survey of 766 households in Bhubaneswar and Cuttack, people in slums spread straw on their roofs to protect their houses from heat and relied more on water and other traditional cooling; outside slums, painting houses light was common. Nearly half of slum houses had tin or asbestos roofs. The effect of the straw was not measured.",
+   description: "Drinking water, wearing wet clothes, covering the roof and wearing light cotton clothes were the leading practices. Slum households used straw on roofs and water in many ways; non-slum households used light paint and changes to the building.",
+   mechanism: "A layer of straw shades a metal or asbestos sheet from direct sun, so less heat passes into the room below.",
+   benefits: "Cheap, uses available material, and can be added to an existing roof.", uncertain: "Effect on indoor temperature not measured; straw may hold moisture in the monsoon.",
+   fails_when: "Straw burns easily, blows away in storms and rots in the rains; it needs replacing.", contraindications: "Fire risk near cooking fires or electric wiring.",
+   requires: { space: "None", tenure: "Ability to alter the roof", materials: "Straw", skills: "None", services: "None" }, cost: null, labour: "Laying and replacing", water: "None", energy: "None",
+   equity: "Used where roofs are tin or asbestos and other options are out of reach; better houses had paint instead.",
+   who: { decides: "Household", pays: "Household", maintains: "Household", benefits: "Household" },
+   evaluation: ["Measure indoor temperature under tin roofs with and without straw through a hot season, and record fire and replacement needs."], links: { solutions: [], pages: [] },
+   fit: { humidity: "humid", water: "none", control: "household", setting: ["home"] },
+   claims: [
+    c("c-straw-report", "In slum areas of Bhubaneswar and Cuttack, people spread straw on roofs to protect their houses from heat, while light-coloured painting of houses was common outside slums.", "reported", "use", T("odisha-twin-cities", "spreading straws on roof to protect the houses from heat", "painting of the house was common in practice"), "Results and discussion, adaptive practices"),
+    c("c-straw-trad", "Slum households were more dependent on water and other traditional cooling mechanisms; wet clothes and covering the roof were among the leading practices.", "reported", "use", T("odisha-twin-cities", "more dependent on water and other traditional cooling mechanisms", "wearing wet clothes, covering the roof"), "Abstract; discussion")
+   ] },
+ { id: "village-ponds", title: "Cooling off in village ponds, south of Kolkata", domain: "water", category: "local", family: "evaporative-cooling", heat_type: ["humid"], region: "Asia",
+   category_basis: "Observed and reported among older residents of rural villages in West Bengal.", local_names: [],
+   places: [{ country: "IN", place: "Rural villages about 75 km south of Kolkata", precision: "district", area: "West Bengal" }], climates: ["hot-humid"], settings: ["neighbourhood"],
+   summary: "In villages about 75 km south of Kolkata, ponds were common and older men often used them to cool off during the day, significantly more than older women. In Kolkata's slums there was no such option, and limited water and privacy meant showers or sponge baths were not generally used. Who can use water to cool down depends on gender and privacy.",
+   description: "Older residents in both places were followed through a hot season. Village men bathed in ponds during the day; women did so far less. Slum residents lacked both ponds and the water and privacy to bathe at home.",
+   mechanism: "Immersion in water draws heat from the body directly; it works in humid heat, unlike cooling by evaporation alone.",
+   benefits: "Free, and effective while in the water.", uncertain: "Water quality and safety are not reported; the effect on symptoms was not measured separately.",
+   fails_when: "Ponds dry up or are polluted; women lack privacy to bathe; older or frail people cannot reach them; drowning risk.",
+   contraindications: "Unsafe or polluted water; take care with people who cannot swim.",
+   requires: { space: "A pond nearby", tenure: "Shared access to the pond", materials: "None", skills: "None", services: "Clean water bodies" }, cost: null, labour: "None", water: "High (a pond)", energy: "None",
+   equity: "Available to men far more than to women, and absent in the slums: a clear case of who can use a local practice.",
+   who: { decides: "Village custom", pays: "Nobody", maintains: "Village (pond upkeep)", benefits: "Mainly older men, in this study" },
+   evaluation: ["What would give women and slum residents a private, safe way to cool off with water?"], links: { solutions: [], pages: [["/heat-health-and-equity/", "Heat, health and equity"]] },
+   fit: { humidity: "humid", water: "high", control: "none", setting: ["neighbourhood"] },
+   claims: [
+    c("c-pond-men", "In the rural villages, ponds were common and frequently used by men, significantly more than women, to cool off during the day.", "observed", "use", T("kolkata-elderly", "ponds were common and frequently used by men (significantly more than women) to cool off during the day", "75 km south of Kolkata", "130 elderly residents of Kolkata slums and 180 elderly residents of rural villages"), "Discussion"),
+    c("c-pond-slum", "No such opportunity existed in the slums, where limited water and privacy meant showers or sponge baths were not generally used.", "observed", "constraint", T("kolkata-elderly", "No such opportunity existed in the slums", "limited privacy"), "Discussion")
+   ] },
 ];

@@ -5,14 +5,15 @@ Breadth first, the owner's choice (28 November 2026): practices in more Indian s
 ## Searches
 - Europe PMC, open access only: two logged runs (20 broad and 14 targeted queries by heat band and state). `search.js` (and `search.js 2`).
 - OpenAlex, open access only: one logged run of 30 queries. `openalex.js`.
+- PMC (pmc.ncbi.nlm.nih.gov, open access subset) and Frontiers (frontiersin.org, through Crossref's DOI prefix 10.3389), added on the owner's request: one logged run of every Europe PMC query through both (`search.js pmc`, using `research/2026-11/living-knowledge/platforms.js`). PMC found two studies the Europe PMC queries had missed (Odisha's twin cities; older residents in West Bengal), now records; Frontiers' top results held no eligible practice this time.
 - The repository's own heat action plan texts (`research/hap-text/`), read for local practices with their exact wording.
 - All runs are in `search-log.json`. Hits are leads; a practice reaches the site only through records, staging and `verify-sources.yml` (batch `2026-11-lk-wave1-india`).
 
 ## What was read and used
-Nine sources, each read in full: four open-access studies (Delhi resettlement colony; Kolkata and Angul household survey; Ahmedabad slum survey; Gandhinagar construction site) and five plans (Telangana, Karnataka, Bhubaneswar, West Bengal, Ahmedabad).
+Eleven sources, each read in full: six open-access studies (Delhi resettlement colony; Kolkata and Angul household survey; Ahmedabad slum survey; Gandhinagar construction site; Bhubaneswar and Cuttack households; older residents in Kolkata slums and nearby villages) and five plans (Telangana, Karnataka, Bhubaneswar, West Bengal, Ahmedabad).
 
-## Practices drafted (8)
-chalivendram (Telangana), plan-homemade-drinks (Odisha, Telangana, Karnataka, West Bengal), floor-wetting (Delhi), sleeping-cool (Delhi; Kolkata, coastal as the source states; Angul), summer-meat-avoidance (Kolkata, Angul), neighbour-warnings (Gujarat), site-water-shade (Gujarat), plan-light-roofs (Karnataka, Gujarat). New family: cool-sleeping. Four analogue links to first-edition records.
+## Practices drafted (10)
+chalivendram (Telangana), plan-homemade-drinks (Odisha, Telangana, Karnataka, West Bengal), floor-wetting (Delhi), sleeping-cool (Delhi; Kolkata, coastal as the source states; Angul), summer-meat-avoidance (Kolkata, Angul), neighbour-warnings (Gujarat), site-water-shade (Gujarat), plan-light-roofs (Karnataka, Gujarat), straw-roofs (Odisha), village-ponds (West Bengal). New family: cool-sleeping. Four analogue links to first-edition records and one contrast between straw and lime-washed roofs.
 
 ## Read and not used
 - Tamil Nadu rural women and heat (PMC13440180): coping strategies are named only as generic behaviours from cited literature, not as the study's findings.

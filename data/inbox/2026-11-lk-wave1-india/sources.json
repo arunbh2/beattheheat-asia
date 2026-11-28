@@ -151,5 +151,40 @@
    "2017 and 2018"
   ],
   "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox."
+ },
+ {
+  "id": "src-lk-odisha-twin-cities",
+  "type": "source",
+  "title": "Vulnerability and Adaptation to Extreme Heat in Odisha, India: A Community Based Comparative Study",
+  "publisher": "International Journal of Environmental Research and Public Health (MDPI)",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6950623/fullTextXML",
+  "kind": "study",
+  "where": "Living Knowledge",
+  "expect": [
+   "spreading straws on roof to protect the houses from heat",
+   "painting of the house was common in practice",
+   "more dependent on water and other traditional cooling mechanisms",
+   "wearing wet clothes, covering the roof"
+  ],
+  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox."
+ },
+ {
+  "id": "src-lk-kolkata-elderly",
+  "type": "source",
+  "title": "Heat Exposure, Heat-Related Symptoms and Coping Strategies among Elderly Residents of Urban Slums and Rural Villages in West Bengal, India",
+  "publisher": "International Journal of Environmental Research and Public Health (MDPI)",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9564637/fullTextXML",
+  "kind": "study",
+  "where": "Living Knowledge",
+  "expect": [
+   "ponds were common and frequently used by men (significantly more than women) to cool off during the day",
+   "No such opportunity existed in the slums",
+   "limited privacy",
+   "75 km south of Kolkata",
+   "130 elderly residents of Kolkata slums and 180 elderly residents of rural villages"
+  ],
+  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox."
  }
 ]
