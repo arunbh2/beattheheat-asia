@@ -24,7 +24,7 @@
   "changed": "2026-11-28"
  },
  "/actions/": {
-  "hash": "e0f77161a6bf7ba4",
+  "hash": "0cbdc33520e21ff5",
   "changed": "2026-11-28"
  },
  "/approach/": {
@@ -288,7 +288,7 @@
   "changed": "2026-11-26"
  },
  "/heat-assembly/": {
-  "hash": "b74d519259ce283f",
+  "hash": "d6d404e1fe7739e2",
   "changed": "2026-11-28"
  },
  "/heat-economy/": {
@@ -332,7 +332,7 @@
   "changed": "2026-10-01"
  },
  "/heat-network/": {
-  "hash": "7766d5360bc4f5f6",
+  "hash": "544e635420236cbd",
   "changed": "2026-11-28"
  },
  "/heat-tools/": {
@@ -496,7 +496,7 @@
   "changed": "2026-11-26"
  },
  "/live-through-a-heatwave/": {
-  "hash": "a0b191c89daa2c1b",
+  "hash": "38b687d4a4f11ddc",
   "changed": "2026-11-28"
  },
  "/living-knowledge/": {
@@ -1128,7 +1128,7 @@
   "changed": "2026-11-19"
  },
  "/signals/": {
-  "hash": "257fed5ca586d50d",
+  "hash": "b1b38faf35de2277",
   "changed": "2026-11-28"
  },
  "/signals/all/": {
