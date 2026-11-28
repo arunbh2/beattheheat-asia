@@ -19,7 +19,7 @@ What was searched, what was found, and where the record is thin. A blank is a ga
 - Preliminary One checked record
 - Searched; none located Searched in this edition; no eligible evidence located. This does not mean no practice exists.
 
-| Documented | Documented | Documented | Documented | Preliminary | Documented | Documented | Documented |
+| Documented | Documented | Documented | Documented | Documented | Documented | Documented | Documented |
 Pakistan South Asia | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located |
 Bangladesh South Asia | Preliminary | Preliminary | Searched; none located | Searched; none located | Searched; none located | Documented | Searched; none located | Searched; none located |
 Nepal South Asia | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Preliminary | Searched; none located | Searched; none located |
@@ -45,17 +45,22 @@ Practices documented in each Indian state or area, by domain. India spans dry, h
 
 State or area | Clothing and textiles | Homes and buildings | Neighbourhoods and shared spaces | Water and evaporative practices | Food and diet | Work and rest | Care and recovery | Agriculture and livestock |
 Area not stated | | | | | | | | 2 |
+Delhi | | 1 | | 1 | | | | |
+Gujarat | | 1 | 1 | | | 1 | | |
+Karnataka | | 1 | | | 1 | | | |
+Odisha | | 2 | | | 2 | | | |
 Rajasthan | 2 | 4 | 3 | 2 | 1 | 2 | 2 | 1 |
-West Bengal | | | 2 | | | | | |
+Telangana | | | 1 | | 1 | | | |
+West Bengal | | 1 | 2 | 1 | 2 | | | |
 
 ## Where the evidence is thinnest
 
-- **Food and diet:** 1 checked record.
 - **Clothing and textiles:** 2 checked records.
-- **Water and evaporative practices:** 2 checked records.
 - **Agriculture and livestock:** 2 checked records.
+- **Food and diet:** 3 checked records.
+- **Care and recovery:** 3 checked records.
 
-- **Southeast Asia:** 5 of 25 records. Traditional houses in Malaysia, Indonesia and the Philippines are studied in architecture journals this edition could not read in full.
+- **Southeast Asia:** 5 of 35 records. Traditional houses in Malaysia, Indonesia and the Philippines are studied in architecture journals this edition could not read in full.
 
 - **Care, pregnancy and night heat:** the only study of women's adaptation in pregnancy in India found is a protocol, with findings still to come; a review of state heat plans found twelve of 35 with no recommendations for pregnant or lactating women.
 

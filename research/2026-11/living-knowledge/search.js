@@ -2,11 +2,13 @@
 // Common Shade, Living Knowledge: the logged searches of the targeted evidence scan (protocol.md). Runs each query family
 // against Europe PMC (which also covers PubMed and PMC) and Crossref, and appends every query, platform, date, filter, hit
 // count and the first results to search-log.json. Screening decisions are recorded by hand in screening.json.
+// Also PMC (pmc.ncbi.nlm.nih.gov) and Frontiers (frontiersin.org), added on the owner's request (platforms.js).
 // Results are leads for screening, never evidence. Rerun for a refresh with --since YYYY-MM-DD.
 //   node research/2026-11/living-knowledge/search.js [--since 2026-11-28]
 "use strict";
 const fs = require("fs"), path = require("path"), cp = require("child_process");
 const LOG = path.join(__dirname, "search-log.json"), since = (process.argv.indexOf("--since") > -1 ? process.argv[process.argv.indexOf("--since") + 1] : null);
+const P = require("./platforms.js");
 const get = url => { try { return JSON.parse(cp.execFileSync("curl", ["-s", "-m", "40", "-A", "CommonShadeResearch/1.0 (+https://beattheheat.asia/for-ai/)", url], { maxBuffer: 2e7 }).toString()); } catch (e) { return null; } };
 const SA = "(India OR Pakistan OR Bangladesh OR Nepal OR Bhutan OR \"Sri Lanka\" OR Maldives OR Afghanistan)";
 const SEA = "(Indonesia OR Philippines OR Vietnam OR \"Viet Nam\" OR Thailand OR Cambodia OR Laos OR Myanmar OR Malaysia OR Singapore OR Brunei OR \"Timor-Leste\")";
@@ -35,6 +37,8 @@ for (const [fam, q] of Object.entries(FAMILIES)) for (const [reg, rq] of [["Sout
  const c = get(`https://api.crossref.org/works?query.bibliographic=${encodeURIComponent(cq)}&rows=10&select=DOI,title,issued,type,container-title${since ? `&filter=from-pub-date:${since}` : ""}`);
  run.queries.push({ family: fam, region: reg, platform: "Crossref REST (bibliographic match; metadata only)", query: cq, filters: since ? `from-pub-date ${since}` : "none", hits: c ? c.message["total-results"] : null, error: c ? null : "no response",
   first: c ? c.message.items.map(r => ({ doi: r.DOI, title: (r.title || [""])[0], year: ((r.issued || {})["date-parts"] || [[null]])[0][0], type: r.type, journal: (r["container-title"] || [""])[0] })) : [] });
- process.stdout.write(`${fam}/${reg}: EPMC ${run.queries[run.queries.length - 2].hits}, Crossref ${run.queries[run.queries.length - 1].hits}\n`);
+ const pm = P.pmc(P.toEntrez(query), since); run.queries.push(Object.assign({ family: fam, region: reg }, pm));
+ const fr = P.frontiers(cq, since); run.queries.push(Object.assign({ family: fam, region: reg }, fr));
+ const n = run.queries.length; process.stdout.write(`${fam}/${reg}: EPMC ${run.queries[n - 4].hits}, Crossref ${run.queries[n - 3].hits}, PMC ${pm.hits}, Frontiers ${fr.hits}\n`);
 }
 log.runs.push(run); fs.writeFileSync(LOG, JSON.stringify(log, null, 1) + "\n");

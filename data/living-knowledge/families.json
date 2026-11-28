@@ -62,6 +62,12 @@
    "summary": "Village and community channels that turn an official warning into local action. Reach depends on who has phones and who is in the group."
   },
   {
+   "id": "cool-sleeping",
+   "title": "Sleeping where it is coolest",
+   "domain": "buildings",
+   "summary": "Moving to the floor, the ground floor, a roof or outdoors on hot nights. Relief comes at no cost, but privacy, safety, insects and rain decide who can use it."
+  },
+  {
    "id": "seasonal-food",
    "title": "Seasonal food and drink",
    "domain": "food",

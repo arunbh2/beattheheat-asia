@@ -105,6 +105,19 @@ Common Shade's suggestion, not a source's recommendation.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
+## Learn from elsewhere
+
+Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
+
+- Analogue [Wetting floors with water or mud in a Delhi resettlement colony](https://beattheheat.asia/living-knowledge/floor-wetting/)
+**What matches:** Both wet a surface inside or around the home so evaporation takes heat from the room.
+
+**What differs:** Floors in an urban resettlement colony in Delhi; sacks and cloths over doors and windows in villages in Jodhpur district. Delhi's summer turns humid in the monsoon; the Thar villages are dry, where evaporation works better. The Delhi homes already had damp problems; both effects are described, not measured.
+
+**Test first:** Check humidity and existing damp first; in humid weather or damp homes, wetting surfaces may add discomfort and mould.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Measure room temperature and humidity with and without wet screens on dry and humid days.

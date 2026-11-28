@@ -165,6 +165,66 @@ Measure the outcomes that matter here (indoor and skin temperature, sleep, illne
 
 Agriculture and livestock · Evidence: Measured in a specified setting · Depends on: Needs the owner of the building or land; needs some water · Documented in India
 
+- [Chalivendrams: summer drinking-water booths kept by social organisations](https://beattheheat.asia/living-knowledge/chalivendram/)
+
+Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+
+Neighbourhoods and shared spaces · Evidence: Policy or plan statement · Depends on: Needs a council, city or authority; needs a lot of water · Documented in India
+
+- [Homemade drinks named in state heat advice: lassi, torani, lemon water and buttermilk](https://beattheheat.asia/living-knowledge/plan-homemade-drinks/)
+
+Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+
+Food and diet · Evidence: Official health guidance or review · Depends on: A household decides; needs no water · Documented in India
+
+- [Wetting floors with water or mud in a Delhi resettlement colony](https://beattheheat.asia/living-knowledge/floor-wetting/)
+
+Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+
+Water and evaporative practices · Evidence: Community-reported practice · Depends on: A household decides; needs some water · Documented in India
+
+- [Sleeping on the floor or outdoors on hot nights](https://beattheheat.asia/living-knowledge/sleeping-cool/)
+
+Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+
+Homes and buildings · Evidence: Modelled performance; Observed in the field; Community-reported practice · Depends on: A household decides; needs no water · Documented in India
+
+- [Avoiding meat during the hottest summers (Kolkata and Angul)](https://beattheheat.asia/living-knowledge/summer-meat-avoidance/)
+
+Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+
+Food and diet · Evidence: Modelled performance · Depends on: A household decides; needs no water · Documented in India
+
+- [Hearing heat warnings through neighbours in Ahmedabad's slums](https://beattheheat.asia/living-knowledge/neighbour-warnings/)
+
+Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+
+Neighbourhoods and shared spaces · Evidence: Observed in the field; Community-reported practice · Depends on: Anyone can do it; needs no water · Documented in India
+
+- [Water on the face and rest in shade on a Gujarat building site](https://beattheheat.asia/living-knowledge/site-water-shade/)
+
+Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+
+Work and rest · Evidence: Community-reported practice · Depends on: Needs the employer; needs some water · Documented in India
+
+- [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://beattheheat.asia/living-knowledge/plan-light-roofs/)
+
+Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+
+Homes and buildings · Evidence: Policy or plan statement · Depends on: A household decides; needs no water · Documented in India
+
+- [Straw spread on roofs in the slums of Bhubaneswar and Cuttack](https://beattheheat.asia/living-knowledge/straw-roofs/)
+
+Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+
+Homes and buildings · Evidence: Community-reported practice · Depends on: A household decides; needs no water · Documented in India
+
+- [Cooling off in village ponds, south of Kolkata](https://beattheheat.asia/living-knowledge/village-ponds/)
+
+Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+
+Water and evaporative practices · Evidence: Observed in the field · Depends on: Anyone can do it; needs a lot of water · Documented in India
+
 This is a targeted evidence scan, not a systematic review, and it is not exhaustive. A practice missing here is not a practice that does not exist. In dangerous heat or if someone shows signs of heat illness, follow official health guidance and seek medical care. Everyday practices are not emergency treatment. Sources and dates are on each practice's page.
 
 ---

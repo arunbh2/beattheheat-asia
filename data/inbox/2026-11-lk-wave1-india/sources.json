@@ -1,0 +1,195 @@
+[
+ {
+  "id": "src-lk-delhi-resettlement",
+  "type": "source",
+  "title": "Evaluating Housing Health Hazards: Prevalence, Practices and Priorities in Delhi's Informal Settlements",
+  "publisher": "Journal of Urban Health (Springer)",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7392988/fullTextXML",
+  "kind": "study",
+  "where": "Living Knowledge",
+  "expect": [
+   "applied water or mud to the floor",
+   "slept directly on the ground or outdoors",
+   "occupied the cooler ground floor spaces",
+   "Savda Ghevra",
+   "resettlement colony"
+  ],
+  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox."
+ },
+ {
+  "id": "src-lk-kolkata-angul",
+  "type": "source",
+  "title": "Characteristics of Households' Vulnerability to Extreme Heat: An Analytical Cross-Sectional Study from India",
+  "publisher": "International Journal of Environmental Research and Public Health (MDPI)",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9690422/fullTextXML",
+  "kind": "study",
+  "where": "Living Knowledge",
+  "expect": [
+   "sleep on the bare floor (as compared with a bed) during hot nights",
+   "more likely to have lower heat vulnerability",
+   "500 households (HHs) each in Angul and Kolkata",
+   "coastal (Kolkata)",
+   "avoid the consumption of nonvegetarian foods during hot summers",
+   "In 2020"
+  ],
+  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox."
+ },
+ {
+  "id": "src-lk-ahmedabad-slums",
+  "type": "source",
+  "title": "A cross-sectional, randomized cluster sample survey of household vulnerability to extreme heat among slum dwellers in Ahmedabad, India",
+  "publisher": "International Journal of Environmental Research and Public Health (MDPI)",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3717750/fullTextXML",
+  "kind": "study",
+  "where": "Living Knowledge",
+  "expect": [
+   "53.3% heard them through others",
+   "98.3% would call on neighbors during an emergency",
+   "78.7% reported having done so in the past",
+   "neighbors checking on each other during heat waves",
+   "300 households"
+  ],
+  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox."
+ },
+ {
+  "id": "src-lk-gandhinagar-construction",
+  "type": "source",
+  "title": "Perceived heat stress and health effects on construction workers",
+  "publisher": "Indian Journal of Occupational and Environmental Medicine",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4765254/fullTextXML",
+  "kind": "study",
+  "where": "Living Knowledge",
+  "expect": [
+   "sprinkling their face with water, resting in the shade",
+   "Restroom has no fan",
+   "Gujarati",
+   "summer 2014"
+  ],
+  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox."
+ },
+ {
+  "id": "src-lk-telangana-hap",
+  "type": "source",
+  "title": "Telangana State Heatwave Action Plan 2021",
+  "publisher": "Government of Telangana (posted by the Global Heat Health Information Network)",
+  "year": 2026,
+  "url": "https://heathealth.info/wp-content/uploads/ts-heatwave-action-plan-2021-signed-compressed.pdf",
+  "kind": "plan",
+  "where": "Living Knowledge",
+  "expect": [
+   "chalivendram",
+   "Ranjans",
+   "Adilabad, Nizamabad, Kothagudem and Badrachalam",
+   "through sponsors",
+   "traditional and present technologies",
+   "torani (rice water)"
+  ],
+  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20251011034113/https://heathealth.info/wp-content/uploads/ts-heatwave-action-plan-2021-signed-compressed.pdf"
+ },
+ {
+  "id": "src-lk-karnataka-hap",
+  "type": "source",
+  "title": "Karnataka State Heat Wave Action Plan 2024-25",
+  "publisher": "Karnataka State Disaster Management Authority (posted by the Global Heat Health Information Network)",
+  "year": 2026,
+  "url": "https://heathealth.info/wp-content/uploads/Karnataka-heat-action-plan-.pdf",
+  "kind": "plan",
+  "where": "Living Knowledge",
+  "expect": [
+   "Light-colored roofs have been used",
+   "traditional heat management techniques",
+   "collate local coping and adaptation strategies",
+   "vernacular building materials",
+   "torani"
+  ],
+  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20250601070413/https://heathealth.info/wp-content/uploads/Karnataka-heat-action-plan-.pdf"
+ },
+ {
+  "id": "src-lk-bhubaneswar-hap",
+  "type": "source",
+  "title": "Bhubaneswar Heat Stress Action Plan",
+  "publisher": "Bhubaneswar Municipal Corporation (posted by the Global Heat Health Information Network)",
+  "year": 2026,
+  "url": "https://heathealth.info/wp-content/uploads/Bhubaneswar-Heat-Action-Plan.pdf",
+  "kind": "plan",
+  "where": "Living Knowledge",
+  "expect": [
+   "torani (rice water)",
+   "lemon water, buttermilk"
+  ],
+  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20250909105624/https://heathealth.info/wp-content/uploads/Bhubaneswar-Heat-Action-Plan.pdf"
+ },
+ {
+  "id": "src-lk-westbengal-hap",
+  "type": "source",
+  "title": "Heat Wave Action Plan, West Bengal",
+  "publisher": "Government of West Bengal (posted by the Global Heat Health Information Network)",
+  "year": 2026,
+  "url": "https://heathealth.info/wp-content/uploads/Action-plan-heat-Wave-West-Bengal-.pdf",
+  "kind": "plan",
+  "where": "Living Knowledge",
+  "expect": [
+   "torani (rice water)"
+  ],
+  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20251010154419/https://heathealth.info/wp-content/uploads/Action-plan-heat-Wave-West-Bengal-.pdf"
+ },
+ {
+  "id": "src-lk-ahmedabad-hap",
+  "type": "source",
+  "title": "Ahmedabad Heat Action Plan",
+  "publisher": "Amdavad Municipal Corporation (posted by the Global Heat Health Information Network)",
+  "year": 2026,
+  "url": "https://heathealth.info/wp-content/uploads/ahmedabad-heat-action-plan-2018.pdf",
+  "kind": "plan",
+  "where": "Living Knowledge",
+  "expect": [
+   "white lime wash to 3,000 low-income homes",
+   "2017 and 2018"
+  ],
+  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261113165853/https://heathealth.info/wp-content/uploads/ahmedabad-heat-action-plan-2018.pdf"
+ },
+ {
+  "id": "src-lk-odisha-twin-cities",
+  "type": "source",
+  "title": "Vulnerability and Adaptation to Extreme Heat in Odisha, India: A Community Based Comparative Study",
+  "publisher": "International Journal of Environmental Research and Public Health (MDPI)",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6950623/fullTextXML",
+  "kind": "study",
+  "where": "Living Knowledge",
+  "expect": [
+   "spreading straws on roof to protect the houses from heat",
+   "painting of the house was common in practice",
+   "more dependent on water and other traditional cooling mechanisms",
+   "wearing wet clothes, covering the roof"
+  ],
+  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox."
+ },
+ {
+  "id": "src-lk-kolkata-elderly",
+  "type": "source",
+  "title": "Heat Exposure, Heat-Related Symptoms and Coping Strategies among Elderly Residents of Urban Slums and Rural Villages in West Bengal, India",
+  "publisher": "International Journal of Environmental Research and Public Health (MDPI)",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9564637/fullTextXML",
+  "kind": "study",
+  "where": "Living Knowledge",
+  "expect": [
+   "ponds were common and frequently used by men (significantly more than women) to cool off during the day",
+   "No such opportunity existed in the slums",
+   "limited privacy",
+   "75 km south of Kolkata",
+   "130 elderly residents of Kolkata slums and 180 elderly residents of rural villages"
+  ],
+  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox."
+ }
+]

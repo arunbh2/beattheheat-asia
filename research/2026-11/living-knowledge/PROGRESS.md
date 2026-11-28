@@ -34,3 +34,6 @@ Read this first in a later session. Brief: the consolidated prompt the owner sup
 
 ## Phase 0 of the 100x brief (November 2026)
 Schema v2 and product for scale, with every first-edition record building unchanged: `families.js` (14 families), `links.js` (5 analogue links, no documented transfers), `practice-meta.js` (family, heat type, region, areas), multi-batch `assemble.js` and `stage.js`, family pages, "Learn from elsewhere", heat type, area, family and region filters, deferred cards beyond 48 practices, an India state-by-state coverage table, and the checks for all of these in `tools/check-living-knowledge.js`. No new sources or claims. Next: Wave 1 (India), after the owner's review.
+
+## Wave 1, first pass: India in depth (November 2026)
+Breadth first, the owner's choice. Ten practices from eleven sources (six open-access studies, five heat plans), batch `2026-11-lk-wave1-india`; every term confirmed by `verify-sources.yml` in two runs. Indian states with a public practice: Rajasthan, Delhi, Gujarat, Telangana, Karnataka, Odisha and West Bengal. New family `cool-sleeping`; four analogue links and one contrast. PMC and Frontiers added as search platforms (`platforms.js`, the owner's request). Searches, sources read and set aside, unreachable hosts and gaps: `research/2026-11/living-knowledge-v2/wave1/README.md`.

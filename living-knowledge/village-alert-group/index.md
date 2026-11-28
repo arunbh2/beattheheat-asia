@@ -103,6 +103,19 @@ Common Shade's suggestion, not a source's recommendation.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
+## Learn from elsewhere
+
+Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
+
+- Analogue [Hearing heat warnings through neighbours in Ahmedabad's slums](https://beattheheat.asia/living-knowledge/neighbour-warnings/)
+**What matches:** Both carry an official heat warning the last step to households through local relationships.
+
+**What differs:** Word of mouth among neighbours in Ahmedabad's slums, measured in a survey; a village council's phone group in Jodhpur district, described in interviews. The phone group misses people without smartphones; word of mouth can miss isolated or newly arrived households.
+
+**Test first:** Ask who in the place is not reached by either channel, such as older people living alone or households new to the area.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Who receives alerts, and what do they change?
