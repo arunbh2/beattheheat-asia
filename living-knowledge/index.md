@@ -5,7 +5,7 @@ updated: 2026-11-28
 licence: CC BY 4.0
 ---
 
-> How people have learned to live with heat, and what enables those practices to protect people today. 33 documented practices from South and Southeast Asia, each with its evidence, limits and what it takes to keep it usable.
+> How people have learned to live with heat, and what enables those practices to protect people today. 35 documented practices from South and Southeast Asia, each with its evidence, limits and what it takes to keep it usable.
 
 Living Knowledge
 
@@ -20,9 +20,9 @@ Read this firstThis is a targeted evidence scan, not a systematic review, and it
 ## Ways to explore
 
 - [Clothing and textiles2 records](?domain=clothing)
-- [Homes and buildings10 records](?domain=buildings)
+- [Homes and buildings11 records](?domain=buildings)
 - [Neighbourhoods and shared spaces6 records](?domain=neighbourhood)
-- [Water and evaporative practices3 records](?domain=water)
+- [Water and evaporative practices4 records](?domain=water)
 - [Food and diet3 records](?domain=food)
 - [Work and rest4 records](?domain=work)
 - [Care and recovery3 records](?domain=care)
@@ -30,9 +30,9 @@ Read this firstThis is a targeted evidence scan, not a systematic review, and it
 
 ### Families: one idea, many places
 
-- [Cooling by evaporation5 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/evaporative-cooling/)
+- [Cooling by evaporation6 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/evaporative-cooling/)
 - [Light, loose and covering clothing2 local versions](https://beattheheat.asia/living-knowledge/family/light-clothing/)
-- [Earth, lime and thatch in homes4 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/earth-lime-thatch/)
+- [Earth, lime and thatch in homes5 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/earth-lime-thatch/)
 - [Raised houses2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/raised-houses/)
 - [Courtyards and air wells3 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/courtyards-air-wells/)
 - [Shade in shared spaces2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shared-shade/)
@@ -50,7 +50,7 @@ Read this firstThis is a targeted evidence scan, not a systematic review, and it
 
 ## Browse the practices
 
-33 practices with every claim checked against its source.
+35 practices with every claim checked against its source.
 
 Clothing and textilesTraditional or inherited practiceDry heatHumid heat
 
@@ -447,6 +447,30 @@ Karnataka's heat plan describes light-coloured roofs as a traditional heat manag
 Evidence Policy or plan statement
 
 [Read the record](https://beattheheat.asia/living-knowledge/plan-light-roofs/)
+
+Homes and buildingsLocal adaptationHumid heat
+
+### [Straw spread on roofs in the slums of Bhubaneswar and Cuttack](https://beattheheat.asia/living-knowledge/straw-roofs/)
+
+Slum areas of Bhubaneswar and Cuttack
+
+In a 2017 survey of 766 households in Bhubaneswar and Cuttack, people in slums spread straw on their roofs to protect their houses from heat and relied more on water and other traditional cooling; outside slums, painting houses light was common. Nearly half of slum houses had tin or asbestos roofs. The effect of the straw was not measured.
+
+Evidence Community-reported practice
+
+[Read the record](https://beattheheat.asia/living-knowledge/straw-roofs/)
+
+Water and evaporative practicesLocal adaptationHumid heat
+
+### [Cooling off in village ponds, south of Kolkata](https://beattheheat.asia/living-knowledge/village-ponds/)
+
+Rural villages about 75 km south of Kolkata
+
+In villages about 75 km south of Kolkata, ponds were common and older men often used them to cool off during the day, significantly more than older women. In Kolkata's slums there was no such option, and limited water and privacy meant showers or sponge baths were not generally used. Who can use water to cool down depends on gender and privacy.
+
+Evidence Observed in the field
+
+[Read the record](https://beattheheat.asia/living-knowledge/village-ponds/)
 
 ## Limits of this repository
 

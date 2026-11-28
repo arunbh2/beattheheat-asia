@@ -1,7 +1,7 @@
 ---
 title: "Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/plan-light-roofs/
-updated: 2026-10-01
+updated: 2026-11-28
 licence: CC BY 4.0
 ---
 
@@ -125,6 +125,15 @@ Each link says what matches, what differs, and what to test before learning from
 **What differs:** Ahmedabad's lime wash was a municipal pilot on 3,000 low-income homes; in Jodhpur district households coat their own roofs and floors. Karnataka's plan names light roofs as traditional without saying where; the Rajasthan sources describe use in specific villages and old Bikaner. Neither reports measured indoor temperatures for these homes.
 
 **Test first:** Measure indoor temperature under treated and untreated roofs in the same street through a hot season, and note how quickly the coat wears.
+
+Common Shade's comparison of the two records' own fields and sources.
+
+- Contrast [Straw spread on roofs in the slums of Bhubaneswar and Cuttack](https://beattheheat.asia/living-knowledge/straw-roofs/)
+**What matches:** Both try to keep the sun's heat from passing through a roof into the room below.
+
+**What differs:** In Bhubaneswar and Cuttack, slum households lay straw on tin or asbestos roofs themselves; light paint was used outside slums. Ahmedabad's lime wash was a municipal pilot aimed at low-income homes. Straw shades the roof; lime wash reflects sunlight. Straw burns and rots; lime wash fades. Neither source reports measured indoor temperatures.
+
+**Test first:** Compare indoor temperature, fire risk and upkeep for straw, lime wash and paint on the same kind of roof before choosing between them.
 
 Common Shade's comparison of the two records' own fields and sources.
 

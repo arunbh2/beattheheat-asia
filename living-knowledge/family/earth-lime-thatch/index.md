@@ -33,5 +33,13 @@ Common Shade's comparison of the two records' own fields and sources.
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Contrast [Straw spread on roofs in the slums of Bhubaneswar and Cuttack](https://beattheheat.asia/living-knowledge/straw-roofs/) and [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://beattheheat.asia/living-knowledge/plan-light-roofs/)**What matches:** Both try to keep the sun's heat from passing through a roof into the room below.
+
+**What differs:** In Bhubaneswar and Cuttack, slum households lay straw on tin or asbestos roofs themselves; light paint was used outside slums. Ahmedabad's lime wash was a municipal pilot aimed at low-income homes. Straw shades the roof; lime wash reflects sunlight. Straw burns and rots; lime wash fades. Neither source reports measured indoor temperatures.
+
+**Test first:** Compare indoor temperature, fire risk and upkeep for straw, lime wash and paint on the same kind of roof before choosing between them.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ---
 Human edition: https://beattheheat.asia/living-knowledge/family/earth-lime-thatch/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

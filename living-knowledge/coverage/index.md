@@ -48,19 +48,19 @@ Area not stated | | | | | | | | 2 |
 Delhi | | 1 | | 1 | | | | |
 Gujarat | | 1 | 1 | | | 1 | | |
 Karnataka | | 1 | | | 1 | | | |
-Odisha | | 1 | | | 2 | | | |
+Odisha | | 2 | | | 2 | | | |
 Rajasthan | 2 | 4 | 3 | 2 | 1 | 2 | 2 | 1 |
 Telangana | | | 1 | | 1 | | | |
-West Bengal | | 1 | 2 | | 2 | | | |
+West Bengal | | 1 | 2 | 1 | 2 | | | |
 
 ## Where the evidence is thinnest
 
 - **Clothing and textiles:** 2 checked records.
 - **Agriculture and livestock:** 2 checked records.
-- **Water and evaporative practices:** 3 checked records.
 - **Food and diet:** 3 checked records.
+- **Care and recovery:** 3 checked records.
 
-- **Southeast Asia:** 5 of 33 records. Traditional houses in Malaysia, Indonesia and the Philippines are studied in architecture journals this edition could not read in full.
+- **Southeast Asia:** 5 of 35 records. Traditional houses in Malaysia, Indonesia and the Philippines are studied in architecture journals this edition could not read in full.
 
 - **Care, pregnancy and night heat:** the only study of women's adaptation in pregnancy in India found is a protocol, with findings still to come; a review of state heat plans found twelve of 35 with no recommendations for pregnant or lactating women.
 
@@ -99,8 +99,6 @@ Common Shade's suggestion, not a source's recommendation.
 - Air-welled terraced house, Malaysia (MDPI): MDPI refused this container (403); abstract read through Europe PMC. Used at abstract level; the GitHub source check reads the page.
 - State heat action plans maternal analysis (Wiley): Wiley refused (403); abstract read through Europe PMC. Used at abstract level.
 - UNICEF and UNFPA heat pages at first-tried addresses: 404. Found current pages by search: UNICEF East Asia and Pacific heat wave tips; UNFPA Arab States article.
-
-2 draft records are held back until every claim passes the source check.
 
 ---
 Human edition: https://beattheheat.asia/living-knowledge/coverage/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

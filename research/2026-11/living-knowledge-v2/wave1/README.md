@@ -9,7 +9,7 @@ Breadth first, the owner's choice (28 November 2026): practices in more Indian s
 - The repository's own heat action plan texts (`research/hap-text/`), read for local practices with their exact wording.
 - All runs are in `search-log.json`. Hits are leads; a practice reaches the site only through records, staging and `verify-sources.yml` (batch `2026-11-lk-wave1-india`).
 
-## What was read and used
+## What was read and used (all confirmed by the source check)
 Eleven sources, each read in full: six open-access studies (Delhi resettlement colony; Kolkata and Angul household survey; Ahmedabad slum survey; Gandhinagar construction site; Bhubaneswar and Cuttack households; older residents in Kolkata slums and nearby villages) and five plans (Telangana, Karnataka, Bhubaneswar, West Bengal, Ahmedabad).
 
 ## Practices drafted (10)

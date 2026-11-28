@@ -213,6 +213,18 @@ Ask in procurement for measured indoor temperatures and maintenance plans; invol
 
 Homes and buildings · Evidence: Policy or plan statement · Depends on: A household decides; needs no water · Documented in India
 
+- [Straw spread on roofs in the slums of Bhubaneswar and Cuttack](https://beattheheat.asia/living-knowledge/straw-roofs/)
+
+Ask in procurement for measured indoor temperatures and maintenance plans; involve residents in design.
+
+Homes and buildings · Evidence: Community-reported practice · Depends on: A household decides; needs no water · Documented in India
+
+- [Cooling off in village ponds, south of Kolkata](https://beattheheat.asia/living-knowledge/village-ponds/)
+
+Site, fill and clean public water points; check water quality.
+
+Water and evaporative practices · Evidence: Observed in the field · Depends on: Anyone can do it; needs a lot of water · Documented in India
+
 This is a targeted evidence scan, not a systematic review, and it is not exhaustive. A practice missing here is not a practice that does not exist. In dangerous heat or if someone shows signs of heat illness, follow official health guidance and seek medical care. Everyday practices are not emergency treatment. Sources and dates are on each practice's page.
 
 ---

@@ -4179,6 +4179,230 @@
      ]
     }
    ]
+  },
+  {
+   "id": "straw-roofs",
+   "title": "Straw spread on roofs in the slums of Bhubaneswar and Cuttack",
+   "summary": "In a 2017 survey of 766 households in Bhubaneswar and Cuttack, people in slums spread straw on their roofs to protect their houses from heat and relied more on water and other traditional cooling; outside slums, painting houses light was common. Nearly half of slum houses had tin or asbestos roofs. The effect of the straw was not measured.",
+   "domain": "buildings",
+   "category": "local",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "IN",
+     "place": "Slum areas of Bhubaneswar and Cuttack",
+     "precision": "city",
+     "area": "Odisha",
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "reported"
+   ],
+   "fit": {
+    "humidity": "humid",
+    "water": "none",
+    "control": "household",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "None",
+    "tenure": "Ability to alter the roof",
+    "materials": "Straw",
+    "skills": "None",
+    "services": "None"
+   },
+   "labour": "Laying and replacing",
+   "water": "None",
+   "cost": null,
+   "fails_when": "Straw burns easily, blows away in storms and rots in the rains; it needs replacing.",
+   "uncertain": "Effect on indoor temperature not measured; straw may hold moisture in the monsoon.",
+   "family": "earth-lime-thatch",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "url": "https://beattheheat.asia/living-knowledge/straw-roofs/",
+   "description": "Drinking water, wearing wet clothes, covering the roof and wearing light cotton clothes were the leading practices. Slum households used straw on roofs and water in many ways; non-slum households used light paint and changes to the building.",
+   "mechanism": "A layer of straw shades a metal or asbestos sheet from direct sun, so less heat passes into the room below.",
+   "benefits": "Cheap, uses available material, and can be added to an existing roof.",
+   "contraindications": "Fire risk near cooking fires or electric wiring.",
+   "who": {
+    "decides": "Household",
+    "pays": "Household",
+    "maintains": "Household",
+    "benefits": "Household"
+   },
+   "equity": "Used where roofs are tin or asbestos and other options are out of reach; better houses had paint instead.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-straw-report",
+     "text": "In slum areas of Bhubaneswar and Cuttack, people spread straw on roofs to protect their houses from heat, while light-coloured painting of houses was common outside slums.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results and discussion, adaptive practices",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "odisha-twin-cities"
+     ]
+    },
+    {
+     "id": "c-straw-trad",
+     "text": "Slum households were more dependent on water and other traditional cooling mechanisms; wet clothes and covering the roof were among the leading practices.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Abstract; discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "odisha-twin-cities"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "village-ponds",
+   "title": "Cooling off in village ponds, south of Kolkata",
+   "summary": "In villages about 75 km south of Kolkata, ponds were common and older men often used them to cool off during the day, significantly more than older women. In Kolkata's slums there was no such option, and limited water and privacy meant showers or sponge baths were not generally used. Who can use water to cool down depends on gender and privacy.",
+   "domain": "water",
+   "category": "local",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "neighbourhood"
+   ],
+   "places": [
+    {
+     "country": "IN",
+     "place": "Rural villages about 75 km south of Kolkata",
+     "precision": "district",
+     "area": "West Bengal",
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "observed"
+   ],
+   "fit": {
+    "humidity": "humid",
+    "water": "high",
+    "control": "none",
+    "setting": [
+     "neighbourhood"
+    ]
+   },
+   "requires": {
+    "space": "A pond nearby",
+    "tenure": "Shared access to the pond",
+    "materials": "None",
+    "skills": "None",
+    "services": "Clean water bodies"
+   },
+   "labour": "None",
+   "water": "High (a pond)",
+   "cost": null,
+   "fails_when": "Ponds dry up or are polluted; women lack privacy to bathe; older or frail people cannot reach them; drowning risk.",
+   "uncertain": "Water quality and safety are not reported; the effect on symptoms was not measured separately.",
+   "family": "evaporative-cooling",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "url": "https://beattheheat.asia/living-knowledge/village-ponds/",
+   "description": "Older residents in both places were followed through a hot season. Village men bathed in ponds during the day; women did so far less. Slum residents lacked both ponds and the water and privacy to bathe at home.",
+   "mechanism": "Immersion in water draws heat from the body directly; it works in humid heat, unlike cooling by evaporation alone.",
+   "benefits": "Free, and effective while in the water.",
+   "contraindications": "Unsafe or polluted water; take care with people who cannot swim.",
+   "who": {
+    "decides": "Village custom",
+    "pays": "Nobody",
+    "maintains": "Village (pond upkeep)",
+    "benefits": "Mainly older men, in this study"
+   },
+   "equity": "Available to men far more than to women, and absent in the slums: a clear case of who can use a local practice.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-pond-men",
+     "text": "In the rural villages, ponds were common and frequently used by men, significantly more than women, to cool off during the day.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "use",
+     "locator": "Discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "kolkata-elderly"
+     ]
+    },
+    {
+     "id": "c-pond-slum",
+     "text": "No such opportunity existed in the slums, where limited water and privacy meant showers or sponge baths were not generally used.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "constraint",
+     "locator": "Discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "kolkata-elderly"
+     ]
+    }
+   ]
   }
  ],
  "families": [
@@ -4191,7 +4415,8 @@
     "matka",
     "wet-jute-bottle",
     "livestock-pot-water",
-    "floor-wetting"
+    "floor-wetting",
+    "village-ponds"
    ]
   },
   {
@@ -4211,7 +4436,8 @@
     "kutcha-roofs",
     "lime-coating",
     "double-height-mud-house",
-    "plan-light-roofs"
+    "plan-light-roofs",
+    "straw-roofs"
    ]
   },
   {
@@ -4477,6 +4703,24 @@
     "Neither reports measured indoor temperatures for these homes."
    ],
    "test_first": "Measure indoor temperature under treated and untreated roofs in the same street through a hot season, and note how quickly the coat wears.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-straw-lightroofs",
+   "kind": "contrast",
+   "a": "straw-roofs",
+   "b": "plan-light-roofs",
+   "family": "earth-lime-thatch",
+   "matches": [
+    "Both try to keep the sun's heat from passing through a roof into the room below."
+   ],
+   "differs": [
+    "In Bhubaneswar and Cuttack, slum households lay straw on tin or asbestos roofs themselves; light paint was used outside slums. Ahmedabad's lime wash was a municipal pilot aimed at low-income homes.",
+    "Straw shades the roof; lime wash reflects sunlight. Straw burns and rots; lime wash fades.",
+    "Neither source reports measured indoor temperatures."
+   ],
+   "test_first": "Compare indoor temperature, fire risk and upkeep for straw, lime wash and paint on the same kind of roof before choosing between them.",
    "basis": "Common Shade's comparison of the two records' own fields and sources.",
    "sources": []
   }
@@ -4858,6 +5102,32 @@
    "design": "City heat action plan",
    "licence": "Not stated",
    "limits": "The plan reports the pilots; it does not report measured indoor temperatures for these homes."
+  },
+  {
+   "id": "odisha-twin-cities",
+   "title": "Vulnerability and Adaptation to Extreme Heat in Odisha, India: A Community Based Comparative Study",
+   "publisher": "International Journal of Environmental Research and Public Health (MDPI)",
+   "url": "https://doi.org/10.3390/ijerph16245065",
+   "doi": "10.3390/ijerph16245065",
+   "pmid": "31842287",
+   "pmcid": "PMC6950623",
+   "published": "2019-12-12",
+   "design": "Cross-sectional household survey comparing slum and non-slum areas in randomly selected wards",
+   "licence": "CC BY (as listed by Europe PMC)",
+   "limits": "Self-reported practices from one summer; the study does not measure what straw on a roof does to indoor temperature."
+  },
+  {
+   "id": "kolkata-elderly",
+   "title": "Heat Exposure, Heat-Related Symptoms and Coping Strategies among Elderly Residents of Urban Slums and Rural Villages in West Bengal, India",
+   "publisher": "International Journal of Environmental Research and Public Health (MDPI)",
+   "url": "https://doi.org/10.3390/ijerph191912446",
+   "doi": "10.3390/ijerph191912446",
+   "pmid": "36231746",
+   "pmcid": "PMC9564637",
+   "published": "2022-09-29",
+   "design": "Repeated interviews and individual heat exposure monitoring of older residents over a hot season",
+   "licence": "CC BY (as listed by Europe PMC)",
+   "limits": "Older residents only; coping is self-reported. The pond observation is the authors' description, not a measured effect."
   }
  ]
 }

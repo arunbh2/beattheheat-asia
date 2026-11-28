@@ -500,7 +500,7 @@
   "changed": "2026-11-28"
  },
  "/living-knowledge/": {
-  "hash": "3fce89d8cb8c11b4",
+  "hash": "e65e096cc79bcb9d",
   "changed": "2026-11-28"
  },
  "/living-knowledge/air-well-terrace/": {
@@ -528,7 +528,7 @@
   "changed": "2026-11-28"
  },
  "/living-knowledge/coverage/": {
-  "hash": "fb1fa94742c9da98",
+  "hash": "091fbd44a8136349",
   "changed": "2026-11-28"
  },
  "/living-knowledge/double-height-mud-house/": {
@@ -548,11 +548,11 @@
   "changed": "2026-10-01"
  },
  "/living-knowledge/family/earth-lime-thatch/": {
-  "hash": "2c98701d520c06ed",
+  "hash": "30216c43b42f7616",
   "changed": "2026-11-28"
  },
  "/living-knowledge/family/evaporative-cooling/": {
-  "hash": "f0bc0cea47e51ee0",
+  "hash": "6b351b231bce9ee8",
   "changed": "2026-11-28"
  },
  "/living-knowledge/family/home-remedies/": {
@@ -604,39 +604,39 @@
   "changed": "2026-10-01"
  },
  "/living-knowledge/for/builders/": {
-  "hash": "df478b02764f0c12",
+  "hash": "8d1052fa391a1486",
   "changed": "2026-11-28"
  },
  "/living-knowledge/for/community/": {
-  "hash": "5ad1b9cf15433403",
+  "hash": "a1cab2ff866011a4",
   "changed": "2026-11-28"
  },
  "/living-knowledge/for/employers/": {
-  "hash": "86cb35a0cecf8790",
+  "hash": "019db1f7c68c98a8",
   "changed": "2026-11-28"
  },
  "/living-knowledge/for/funders/": {
-  "hash": "a69c2185fe6bc5bf",
+  "hash": "1906ee8a80b27cb6",
   "changed": "2026-11-28"
  },
  "/living-knowledge/for/health/": {
-  "hash": "e9030cf627661637",
+  "hash": "28c2c5383a3a3e47",
   "changed": "2026-11-28"
  },
  "/living-knowledge/for/local/": {
-  "hash": "f2f3ad2c7dfa45fd",
+  "hash": "441e7c7d396a69ba",
   "changed": "2026-11-28"
  },
  "/living-knowledge/for/research/": {
-  "hash": "63539985391ea919",
+  "hash": "09e5dae3c1bb3fa5",
   "changed": "2026-11-28"
  },
  "/living-knowledge/for/schools/": {
-  "hash": "20455a60cb01a784",
+  "hash": "aad9a44669085fd0",
   "changed": "2026-11-28"
  },
  "/living-knowledge/for/state/": {
-  "hash": "aebaabf348a86ba9",
+  "hash": "404d4b1638555f9f",
   "changed": "2026-11-28"
  },
  "/living-knowledge/home-remedies/": {
@@ -676,7 +676,7 @@
   "changed": "2026-11-28"
  },
  "/living-knowledge/method/": {
-  "hash": "50362ea0b33e437a",
+  "hash": "83a247d2d19e2862",
   "changed": "2026-11-28"
  },
  "/living-knowledge/neighbour-warnings/": {
@@ -688,8 +688,8 @@
   "changed": "2026-10-01"
  },
  "/living-knowledge/plan-light-roofs/": {
-  "hash": "ad7308bee0e305f2",
-  "changed": "2026-10-01"
+  "hash": "cc6ad6a788708242",
+  "changed": "2026-11-28"
  },
  "/living-knowledge/public-water/": {
   "hash": "20cab9fe90c6ee53",
@@ -719,6 +719,10 @@
   "hash": "0046eb85eb77219d",
   "changed": "2026-11-28"
  },
+ "/living-knowledge/straw-roofs/": {
+  "hash": "b887342092c40a41",
+  "changed": "2026-10-01"
+ },
  "/living-knowledge/street-shade/": {
   "hash": "8c99a9943c99189c",
   "changed": "2026-11-28"
@@ -738,6 +742,10 @@
  "/living-knowledge/village-alert-group/": {
   "hash": "bfd7163451e4383b",
   "changed": "2026-11-28"
+ },
+ "/living-knowledge/village-ponds/": {
+  "hash": "9fa649ef553821ee",
+  "changed": "2026-10-01"
  },
  "/living-knowledge/wet-jute-bottle/": {
   "hash": "8a63d7d88330b1cf",
