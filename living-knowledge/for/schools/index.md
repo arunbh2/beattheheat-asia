@@ -1,0 +1,171 @@
+---
+title: "Schools and educators: Living Knowledge"
+url: https://beattheheat.asia/living-knowledge/for/schools/
+updated: 2026-11-28
+licence: CC BY 4.0
+---
+
+> What schools and educators could do with each documented local heat practice, with the evidence, limits and enabling conditions.
+
+[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+
+# For schools and educators
+
+One line per practice: a suggestion, the strongest kind of evidence, and what it depends on. Printable.
+
+Common Shade's suggestion, not a source's recommendation.
+
+- [Light, loose cotton clothing](https://beattheheat.asia/living-knowledge/loose-cotton-clothing/)
+
+Relax uniform rules in hot months.
+
+Clothing and textiles · Evidence: Community-reported practice; Official health guidance or review; Policy or plan statement · Depends on: Anyone can do it; needs little water · Documented in India, Bangladesh
+
+- [Rajasthani garments and head coverings (as described in the Churu plan)](https://beattheheat.asia/living-knowledge/rajasthani-garments/)
+
+Relax uniform rules in hot months.
+
+Clothing and textiles · Evidence: Policy or plan statement · Depends on: Anyone can do it; needs little water · Documented in India
+
+- [Mud, hay and thatch houses, with more openings](https://beattheheat.asia/living-knowledge/kutcha-roofs/)
+
+Use local building forms to teach how buildings shape heat, without implying they replace safe classrooms.
+
+Homes and buildings · Evidence: Community-reported practice · Depends on: Needs the owner of the building or land; needs little water · Documented in India
+
+- [Lime or alum coating of roofs and floors, and lime plaster](https://beattheheat.asia/living-knowledge/lime-coating/)
+
+Use local building forms to teach how buildings shape heat, without implying they replace safe classrooms.
+
+Homes and buildings · Evidence: Observed in the field; Community-reported practice; Policy or plan statement · Depends on: Needs the owner of the building or land; needs little water · Documented in India
+
+- [Wet sacks or cloths over doors and windows](https://beattheheat.asia/living-knowledge/wet-screens/)
+
+Use local building forms to teach how buildings shape heat, without implying they replace safe classrooms.
+
+Homes and buildings · Evidence: Community-reported practice · Depends on: Anyone can do it; needs a lot of water · Documented in India
+
+- [Cooking early and late, and stoves outside](https://beattheheat.asia/living-knowledge/cooking-timing/)
+
+Teach families heat warning signs with health services.
+
+Care and recovery · Evidence: Community-reported practice; Official health guidance or review · Depends on: A household decides; needs no water · Documented in India
+
+- [Courtyards, dense lanes and shaded façades in old Rajasthan towns](https://beattheheat.asia/living-knowledge/courtyards-lanes/)
+
+Shade playgrounds and routes to school.
+
+Neighbourhoods and shared spaces · Evidence: Policy or plan statement; An author's interpretation, not evidence · Depends on: Needs a council, city or authority; needs no water · Documented in India
+
+- [Air wells in terraced houses](https://beattheheat.asia/living-knowledge/air-well-terrace/)
+
+Use local building forms to teach how buildings shape heat, without implying they replace safe classrooms.
+
+Homes and buildings · Evidence: Measured in a specified setting; An author's interpretation, not evidence · Depends on: Needs the owner of the building or land; needs no water · Documented in Malaysia
+
+- [Double-height mud houses](https://beattheheat.asia/living-knowledge/double-height-mud-house/)
+
+Use local building forms to teach how buildings shape heat, without implying they replace safe classrooms.
+
+Homes and buildings · Evidence: Measured in a specified setting · Depends on: Needs the owner of the building or land; needs little water · Documented in Bangladesh
+
+- [Vernacular stilt houses](https://beattheheat.asia/living-knowledge/stilt-house/)
+
+Use local building forms to teach how buildings shape heat, without implying they replace safe classrooms.
+
+Homes and buildings · Evidence: Measured in a specified setting · Depends on: Needs the owner of the building or land; needs no water · Documented in Indonesia
+
+- [Simalungun traditional houses](https://beattheheat.asia/living-knowledge/simalungun-house/)
+
+Use local building forms to teach how buildings shape heat, without implying they replace safe classrooms.
+
+Homes and buildings · Evidence: Measured in a specified setting · Depends on: Needs the owner of the building or land; needs no water · Documented in Indonesia
+
+- [Courtyard houses in Jaffna](https://beattheheat.asia/living-knowledge/jaffna-courtyard/)
+
+Use local building forms to teach how buildings shape heat, without implying they replace safe classrooms.
+
+Homes and buildings · Evidence: Measured in a specified setting · Depends on: Needs the owner of the building or land; needs no water · Documented in Sri Lanka
+
+- [Earthen pots (matka) for drinking water](https://beattheheat.asia/living-knowledge/matka/)
+
+Keep safe drinking water within reach of every classroom.
+
+Water and evaporative practices · Evidence: Observed in the field; Community-reported practice; Policy or plan statement · Depends on: Anyone can do it; needs some water · Documented in India
+
+- [Water bottles wrapped in wet jute](https://beattheheat.asia/living-knowledge/wet-jute-bottle/)
+
+Keep safe drinking water within reach of every classroom.
+
+Water and evaporative practices · Evidence: Observed in the field · Depends on: Anyone can do it; needs some water · Documented in India
+
+- [Public water points: pots, taps and reservoirs](https://beattheheat.asia/living-knowledge/public-water/)
+
+Shade playgrounds and routes to school.
+
+Neighbourhoods and shared spaces · Evidence: Community-reported practice; Policy or plan statement · Depends on: Needs a council, city or authority; needs a lot of water · Documented in India
+
+- [Summer foods and drinks: buttermilk, curd, millet and desert beans](https://beattheheat.asia/living-knowledge/summer-foods/)
+
+Serve hot-season meals that are safe to store.
+
+Food and diet · Evidence: Community-reported practice · Depends on: A household decides; needs no water · Documented in India
+
+- [Reported home remedies for heat illness (documented, not recommended)](https://beattheheat.asia/living-knowledge/home-remedies/)
+
+Teach families heat warning signs with health services.
+
+Care and recovery · Evidence: Community-reported practice; An author's interpretation, not evidence · Depends on: A household decides; needs no water · Documented in India
+
+- [Working in cooler hours](https://beattheheat.asia/living-knowledge/work-timing/)
+
+Move outdoor activities out of the hottest hours.
+
+Work and rest · Evidence: Community-reported practice; Official health guidance or review · Depends on: Needs the employer; needs no water · Documented in India, Bangladesh, Nepal
+
+- [Regular breaks during work](https://beattheheat.asia/living-knowledge/rest-breaks/)
+
+Move outdoor activities out of the hottest hours.
+
+Work and rest · Evidence: Community-reported practice; An author's interpretation, not evidence · Depends on: Needs the employer; needs some water · Documented in Bangladesh
+
+- [Village information groups that pass on heat alerts](https://beattheheat.asia/living-knowledge/village-alert-group/)
+
+Move outdoor activities out of the hottest hours.
+
+Work and rest · Evidence: Community-reported practice · Depends on: Needs a council, city or authority; needs no water · Documented in India
+
+- [Trees around homes and shared spaces](https://beattheheat.asia/living-knowledge/trees-shade/)
+
+Shade playgrounds and routes to school.
+
+Neighbourhoods and shared spaces · Evidence: Measured in a specified setting; Observed in the field; Community-reported practice; Policy or plan statement · Depends on: Needs a council, city or authority; needs some water · Documented in India, Cambodia
+
+- [Shaded streets and covered walkways](https://beattheheat.asia/living-knowledge/street-shade/)
+
+Shade playgrounds and routes to school.
+
+Neighbourhoods and shared spaces · Evidence: Measured in a specified setting; Policy or plan statement · Depends on: Needs a council, city or authority; needs no water · Documented in Singapore
+
+- [Feeding infants in hot weather: water supplements and exclusive breastfeeding](https://beattheheat.asia/living-knowledge/infant-feeding-heat/)
+
+Teach families heat warning signs with health services.
+
+Care and recovery · Evidence: Official health guidance or review · Depends on: A household decides; needs some water · Documented in Several countries
+
+- [Thatched sheds and water spraying for livestock](https://beattheheat.asia/living-knowledge/livestock-sheds/)
+
+Not usually relevant.
+
+Agriculture and livestock · Evidence: Measured in a specified setting; Community-reported practice · Depends on: Needs the owner of the building or land; needs some water · Documented in India
+
+- [Earthen pot water for livestock](https://beattheheat.asia/living-knowledge/livestock-pot-water/)
+
+Not usually relevant.
+
+Agriculture and livestock · Evidence: Measured in a specified setting · Depends on: Needs the owner of the building or land; needs some water · Documented in India
+
+This is a targeted evidence scan, not a systematic review, and it is not exhaustive. A practice missing here is not a practice that does not exist. In dangerous heat or if someone shows signs of heat illness, follow official health guidance and seek medical care. Everyday practices are not emergency treatment. Sources and dates are on each practice's page.
+
+---
+Human edition: https://beattheheat.asia/living-knowledge/for/schools/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

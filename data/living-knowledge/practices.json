@@ -53,7 +53,7 @@
    "labour": "Washing and drying more often in the hot season",
    "water": "Some (washing)",
    "energy": "None",
-   "equity": "Workers who must wear employer-issued uniforms or protective gear may not be able to choose; women's dress norms may differ by place.",
+   "equity": "Workers required to wear employer-issued uniforms or protective gear may not be able to choose; women's dress norms may differ by place.",
    "who": {
     "decides": "The wearer, or the employer for uniforms",
     "pays": "The wearer, or the employer",
@@ -1530,7 +1530,7 @@
    "settings": [
     "work"
    ],
-   "summary": "Shifting outdoor work to early morning and evening. In Jodhpur district, rural employment-scheme hours were moved from 9 am to 5 pm to 6 am to 11 am or noon after heat alerts; but daily-wage workers said they must keep working to eat. In Dhaka, older workers' altered schedules were largely insufficient without support.",
+   "summary": "Shifting outdoor work to early morning and evening. In Jodhpur district, rural employment-scheme hours were moved from 9 am to 5 pm to 6 am to 11 am or noon after heat alerts; but daily-wage workers said they had to keep working to eat. In Dhaka, older workers' altered schedules were largely insufficient without support.",
    "description": "Many participants schedule work in cooler parts of the day; supervisors halve scheme hours when a heatwave alert arrives. Labourers limit time in direct sun but cannot stop working. In Bangladesh, planning work in cooler hours was one behaviour surveyed among construction workers.",
    "mechanism": "Avoids the hottest hours, as WHO advises.",
    "benefits": "Less exposure at midday.",

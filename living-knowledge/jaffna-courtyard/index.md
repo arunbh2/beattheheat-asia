@@ -1,0 +1,131 @@
+---
+title: "Courtyard houses in Jaffna: Living Knowledge"
+url: https://beattheheat.asia/living-knowledge/jaffna-courtyard/
+updated: 2026-11-28
+licence: CC BY 4.0
+---
+
+> A conference study compared the thermal performance of two vernacular courtyard houses of different types in Jaffna and argues courtyards improve thermal performance. The abstract does not say how performance was assessed.
+
+[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+
+# Courtyard houses in Jaffna
+
+A conference study compared the thermal performance of two vernacular courtyard houses of different types in Jaffna and argues courtyards improve thermal performance. The abstract does not say how performance was assessed.
+
+Homes and buildingsVernacular designMeasured in a specified setting
+
+## What people do
+
+The study reviewed literature, identified courtyard house types in Jaffna and compared two houses in the same climate zone.
+
+## Where, and whose knowledge
+
+**Documented in**: Jaffna, Sri Lanka (Sri Lanka; precision as the sources give it, no household locations)
+
+**Knowledge category**: Vernacular design. The study calls them vernacular courtyard houses.
+
+**Settings**: Homes
+
+## Why it might work
+
+Proposed mechanism. Courtyards bring light and air into the house and can hold cooler air.
+
+## What the evidence says
+
+Every claim, with its kind of evidence and source
+
+- Measured in a specified setting The study investigated the thermal performance of vernacular courtyard houses in Jaffna, comparing two houses.
+
+The abstract does not state whether performance was measured or simulated.
+
+Where: Abstract. Source: [University of Moratuwa, FARU International Research Conference 2023: Vernacular courtyard as a design strategy for thermal performance in hot dry climate with reference to residential buildings in Jaffna](https://doi.org/10.31705/faru.2023.10)
+
+## Climate fit and transferability
+
+**Documented here**: Hot and dry: Jaffna, Sri Lanka
+
+**What it depends on**: Not tied to humidity in these sources. Needs no water. Needs the owner of the building or land.
+
+**Where it may not work**: Courtyard proportions that let sun in at midday.
+
+**Elsewhere**: Requires local assessment. It has not been tested beyond the places named, and hotter nights, water shortages or crowding can change how it performs.
+
+## Benefits, uncertainties and cautions
+
+**Observed or described benefits**: Daylight and ventilation.
+
+**Still uncertain**: Method (measured or simulated) and results are not in the abstract.
+
+**Cautions**: None stated.
+
+## What makes this possible?
+
+**Authority**: Owner
+
+**Money**: Owner. Costs: not reported in the sources
+
+**Maintenance**: Owner
+
+**Labour**: Upkeep
+
+**Infrastructure and services**: space: Plot large enough for a courtyard; tenure: Ownership; materials: Local masonry; skills: Design; services: None
+
+**Access**: Needs land many urban households lack.
+
+## What can I do with this?
+
+### Suggestions by group
+
+Common Shade's suggestion, not a source's recommendation.
+
+**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
+
+**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Ask in procurement for measured indoor temperatures and maintenance plans; involve residents in design.
+
+**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+
+**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Keep and pass on local skills; get qualified structural, fire and moisture checks before retrofits.
+
+**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Not usually the decision-maker.
+
+**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Ask about home heat at visits, especially for older and ill people.
+
+**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Use local building forms to teach how buildings shape heat, without implying they replace safe classrooms.
+
+**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+
+**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+
+## Questions an evaluation could answer
+
+- Publish measured indoor temperatures for each house type.
+
+## Related on Common Shade
+
+- [Courtyards and open air wells](https://beattheheat.asia/solutions/#passive_courtyard_airwell) (solutions library: performance evidence)
+
+## Sources
+
+- **Vernacular courtyard as a design strategy for thermal performance in hot dry climate with reference to residential buildings in Jaffna**. University of Moratuwa, FARU International Research Conference 2023, 2023. DOI 10.31705/faru.2023.10.
+Literature analysis, typology survey and thermal performance study of two courtyard houses. Jaffna, Sri Lanka. Two houses. Access: Abstract only. Licence: Not stated. Funding: Not reported. Limits: Conference paper; the abstract does not say whether performance was measured or simulated.
+[Open the source](https://doi.org/10.31705/faru.2023.10)
+
+## Review, rights and corrections
+
+**Sources last read by the check**: 28 November 2026
+
+**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
+
+**Community review**: Not reviewed by the communities described
+
+**Expert review**: Not reviewed by an external expert
+
+**Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
+
+**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+
+[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+
+---
+Human edition: https://beattheheat.asia/living-knowledge/jaffna-courtyard/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

@@ -5,7 +5,7 @@ updated: 2026-11-28
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 95 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 96 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-95 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 3 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
+96 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 3 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -95,6 +95,46 @@ Roles supporting heat action planning, including Maharashtra's centre of excelle
 [Find a heat opportunity](https://beattheheat.asia/opportunities/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20Opportunities%3A%20where%20you%20could%20help%2C%20and%20what%20is%20open%20now&ref=g-heat-opportunities#way-share)
+
+Tool improved · Practical measures
+
+### Living Knowledge: local practices for living with heat
+
+Added 28 November 2026 · Feature published 28 November 2026
+
+Why it matters our readingEarthen water pots, mud and thatch roofs, cooking at the edges of the day, shifting work to cooler hours: practices people across South and Southeast Asia already use, each recorded with what kind of evidence exists, where it stops working, and who has to decide, pay or carry the labour to keep it usable.
+
+- India
+- Bangladesh
+- South and Southeast Asia
+- Workers in heat-exposed jobs
+- Women whose livelihoods are held back by unequal access
+- Cool by design
+- Heat action plans
+
+ReviewA targeted evidence scan, not a systematic review: logged searches of Europe PMC and Crossref by domain and region, official pages from WHO, UNICEF, UNFPA and the World Bank, and five seed sources appraised one by one. Twenty-eight sources were checked on GitHub; three abstracts were read through Crossref after journal pages refused the checker, and all 53 claims passed. No community, organisation or expert was contacted, and an attribution in the brief could not be verified and was left out.. 28 checked · 27 confirmed · 4 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** What would allow a valuable local practice to remain usable as heat intensifies, and who needs to support that?
+- **The search.** 28 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 27 confirmed, and 4 could not be (1 blocked automated reading, 2 did not respond, 1 did not show the expected text).
+- **What we set aside.** 51 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
+
+- **What is still open.** Local-language searches; traditional houses in Malaysia, Indonesia and the Philippines in journals not read in full; measured effects of any local practice on people's heat strain; findings on women's adaptation in pregnancy; community and expert review.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-living-knowledge/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/living-knowledge/screening.json)
+
+How it connects
+
+- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · from the site's records
+The Churu plan writes traditional clothing, food and architecture into named public measures.
+
+[Browse the practices](https://beattheheat.asia/living-knowledge/#browse)
+[Living Knowledge](https://beattheheat.asia/living-knowledge/)[Churu worked example](https://beattheheat.asia/living-knowledge/churu/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Living%20Knowledge%3A%20local%20practices%20for%20living%20with%20heat&ref=g-living-knowledge#way-share)
 
 Tool improved · Institutions and plans
 

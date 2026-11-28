@@ -1,0 +1,350 @@
+---
+title: "Living Knowledge: Local Practices for Heat Resilience"
+url: https://beattheheat.asia/living-knowledge/
+updated: 2026-11-28
+licence: CC BY 4.0
+---
+
+> How people have learned to live with heat, and what enables those practices to protect people today. 25 documented practices from South and Southeast Asia, each with its evidence, limits and what it takes to keep it usable.
+
+Living Knowledge
+
+# Living Knowledge: Local Practices for Heat Resilience
+
+How people have learned to live with heat, and what enables those practices to protect people today.
+
+A searchable repository of documented local, traditional and vernacular practices for living with heat in South and Southeast Asia. Each record says what people do, where it is documented, what kind of evidence exists, where it stops working, and what it takes to keep it usable: authority, money, labour, water, materials and maintenance.
+
+Read this firstThis is a targeted evidence scan, not a systematic review, and it is not exhaustive. A practice missing here is not a practice that does not exist. Local coping does not replace safe housing, worker protection, cooling and health care in dangerous heat.
+
+## Ways to explore
+
+- [Clothing and textiles2 records](?domain=clothing)
+- [Homes and buildings8 records](?domain=buildings)
+- [Neighbourhoods and shared spaces4 records](?domain=neighbourhood)
+- [Water and evaporative practices2 records](?domain=water)
+- [Food and diet1 record](?domain=food)
+- [Work and rest3 records](?domain=work)
+- [Care and recovery3 records](?domain=care)
+- [Agriculture and livestock2 records](?domain=agriculture)
+
+[Answer four questions about your setting](https://beattheheat.asia/living-knowledge/fit/) · [How a city plan uses local practice](https://beattheheat.asia/living-knowledge/churu/) · [What has and has not been found](https://beattheheat.asia/living-knowledge/coverage/) · Views for [state governments](https://beattheheat.asia/living-knowledge/for/state/), [municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/), [communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/), [artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/), [employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/), [health and care services](https://beattheheat.asia/living-knowledge/for/health/), [schools and educators](https://beattheheat.asia/living-knowledge/for/schools/), [researchers](https://beattheheat.asia/living-knowledge/for/research/), [funders](https://beattheheat.asia/living-knowledge/for/funders/)
+
+## Browse the practices
+
+25 practices with every claim checked against its source.
+
+Clothing and textilesTraditional or inherited practice
+
+### [Light, loose cotton clothing](https://beattheheat.asia/living-knowledge/loose-cotton-clothing/)
+
+Rajasthan (Churu plan); Bangladesh (construction workers)
+
+Wearing light-coloured, loose, breathable cotton clothes in the hot season, described in Rajasthan's Churu plan and reported by construction workers in Bangladesh. WHO and UNICEF give the same general advice.
+
+Evidence Community-reported practiceOfficial health guidance or reviewPolicy or plan statement
+
+[Read the record](https://beattheheat.asia/living-knowledge/loose-cotton-clothing/)
+
+Clothing and textilesTraditional or inherited practice
+
+### [Rajasthani garments and head coverings (as described in the Churu plan)](https://beattheheat.asia/living-knowledge/rajasthani-garments/)
+
+Churu, Rajasthan
+
+The Churu plan names turbans, odhnis, angarkhas and lehengas as garments that allow airflow while shielding from the sun, and says layered clothing protects by insulating against hot air. These are the plan's descriptions; no measurement is cited.
+
+Evidence Policy or plan statement
+
+[Read the record](https://beattheheat.asia/living-knowledge/rajasthani-garments/)
+
+Homes and buildingsVernacular design
+
+### [Mud, hay and thatch houses, with more openings](https://beattheheat.asia/living-knowledge/kutcha-roofs/)
+
+Two villages, Jodhpur district, Rajasthan
+
+Older villagers in Jodhpur district recalled that houses with mud-and-hay walls and roofs, or thatched roofs, stayed cooler than tin-sheet and closed concrete houses, and described adding windows for ventilation.
+
+Evidence Community-reported practice
+
+[Read the record](https://beattheheat.asia/living-knowledge/kutcha-roofs/)
+
+Homes and buildingsVernacular design
+
+### [Lime or alum coating of roofs and floors, and lime plaster](https://beattheheat.asia/living-knowledge/lime-coating/)
+
+Jodhpur district and Bikaner, Rajasthan; Churu, Rajasthan (plan)
+
+Villagers in Jodhpur district described coating roofs and floors with limestone or alum to keep houses cool; lime plaster is part of older buildings in Bikaner and is encouraged in the Churu plan. Its separate effect on indoor temperature has not been measured in these sources.
+
+Evidence Observed in the fieldCommunity-reported practicePolicy or plan statement
+
+[Read the record](https://beattheheat.asia/living-knowledge/lime-coating/)
+
+Homes and buildingsLocal adaptation
+
+### [Wet sacks or cloths over doors and windows](https://beattheheat.asia/living-knowledge/wet-screens/)
+
+Two villages, Jodhpur district, Rajasthan
+
+Some villagers in Jodhpur district hang wet sacks or cloths over doors and windows to keep hot air out. It relies on evaporation, which works best in dry air and needs water.
+
+Evidence Community-reported practice
+
+[Read the record](https://beattheheat.asia/living-knowledge/wet-screens/)
+
+Care and recoveryLocal adaptation
+
+### [Cooking early and late, and stoves outside](https://beattheheat.asia/living-knowledge/cooking-timing/)
+
+Two villages, Jodhpur district, Rajasthan
+
+Households in Jodhpur district cook very early and late in the day, store food for the afternoon, and place stoves in setbacks outside the house, to keep kitchen heat out during the hottest hours. Cooking indoors in hot weather is a heat exposure WHO notes for women.
+
+Evidence Community-reported practiceOfficial health guidance or review
+
+[Read the record](https://beattheheat.asia/living-knowledge/cooking-timing/)
+
+Neighbourhoods and shared spacesVernacular design
+
+### [Courtyards, dense lanes and shaded façades in old Rajasthan towns](https://beattheheat.asia/living-knowledge/courtyards-lanes/)
+
+Old walled city of Bikaner, Rajasthan
+
+In Bikaner's old walled city, narrow streets, internal courtyards and dense building put more of the street and walls in shade than the wide roads of the newer extension. The study describes this but reports no measurements that isolate it.
+
+Evidence Policy or plan statementAn author's interpretation, not evidence
+
+[Read the record](https://beattheheat.asia/living-knowledge/courtyards-lanes/)
+
+Homes and buildingsLocal adaptation
+
+### [Air wells in terraced houses](https://beattheheat.asia/living-knowledge/air-well-terrace/)
+
+Malaysia (one terraced house)
+
+A six-month field measurement in one single-storey terraced house in Malaysia found air-well and test-room temperatures of roughly 27.5 to 30.9 °C with humidity above 70%. The authors conclude the minimum opening rule is less effective than intended.
+
+Evidence Measured in a specified settingAn author's interpretation, not evidence
+
+[Read the record](https://beattheheat.asia/living-knowledge/air-well-terrace/)
+
+Homes and buildingsVernacular design
+
+### [Double-height mud houses](https://beattheheat.asia/living-knowledge/double-height-mud-house/)
+
+Dhaka region, Bangladesh
+
+A field and questionnaire study of rural houses in the Dhaka region found double-height mud houses more comfortable, by measurement and by residents' responses, than single-height mud houses and corrugated iron sheet houses.
+
+Evidence Measured in a specified setting
+
+[Read the record](https://beattheheat.asia/living-knowledge/double-height-mud-house/)
+
+Homes and buildingsVernacular design
+
+### [Vernacular stilt houses](https://beattheheat.asia/living-knowledge/stilt-house/)
+
+Palu City, Central Sulawesi (one house)
+
+Measurements in one vernacular stilt house in Palu City recorded an outdoor peak of 36.8 °C and an indoor peak of 32 °C on the first floor, with upper rooms varying between 29.5 and 34.6 °C depending on ceiling height, roof and openings.
+
+Evidence Measured in a specified setting
+
+[Read the record](https://beattheheat.asia/living-knowledge/stilt-house/)
+
+Homes and buildingsTraditional or inherited practice
+
+### [Simalungun traditional houses](https://beattheheat.asia/living-knowledge/simalungun-house/)
+
+Simalungun, North Sumatra
+
+Temperature and humidity were measured in a Simalungun traditional house in North Sumatra and compared with a simulation; the authors describe its comfort as optimal but the abstract gives no numbers.
+
+Evidence Measured in a specified setting
+
+[Read the record](https://beattheheat.asia/living-knowledge/simalungun-house/)
+
+Homes and buildingsVernacular design
+
+### [Courtyard houses in Jaffna](https://beattheheat.asia/living-knowledge/jaffna-courtyard/)
+
+Jaffna, Sri Lanka
+
+A conference study compared the thermal performance of two vernacular courtyard houses of different types in Jaffna and argues courtyards improve thermal performance. The abstract does not say how performance was assessed.
+
+Evidence Measured in a specified setting
+
+[Read the record](https://beattheheat.asia/living-knowledge/jaffna-courtyard/)
+
+Water and evaporative practicesTraditional or inherited practice
+
+### [Earthen pots (matka) for drinking water](https://beattheheat.asia/living-knowledge/matka/)
+
+Jodhpur district and Churu, Rajasthan
+
+Keeping drinking water in unglazed earthen pots, which cool it by evaporation. Researchers observed pots outside most houses in two Jodhpur villages, open to everyone; the Churu plan proposes distributing them and filling community pots in public places.
+
+Evidence Observed in the fieldCommunity-reported practicePolicy or plan statement
+
+[Read the record](https://beattheheat.asia/living-knowledge/matka/)
+
+Water and evaporative practicesLocal adaptation
+
+### [Water bottles wrapped in wet jute](https://beattheheat.asia/living-knowledge/wet-jute-bottle/)
+
+Two villages, Jodhpur district, Rajasthan
+
+People in Jodhpur district carry water bottles covered in a wet jute sack when travelling or working, keeping the water cooler by evaporation. The researchers observed it as near-universal; its cooling was not measured.
+
+Evidence Observed in the field
+
+[Read the record](https://beattheheat.asia/living-knowledge/wet-jute-bottle/)
+
+Neighbourhoods and shared spacesLocal adaptation
+
+### [Public water points: pots, taps and reservoirs](https://beattheheat.asia/living-knowledge/public-water/)
+
+Jodhpur district and Churu, Rajasthan; Dalkhola, West Bengal
+
+In Jodhpur district, rural employment-scheme workers and villagers set up temporary shelters and water reservoirs; in Dalkhola, cool drinking water from public taps was a preferred way to cope, though many lacked access. The Churu plan proposes community pots and water kiosks.
+
+Evidence Community-reported practicePolicy or plan statement
+
+[Read the record](https://beattheheat.asia/living-knowledge/public-water/)
+
+Food and dietTraditional or inherited practice
+
+### [Summer foods and drinks: buttermilk, curd, millet and desert beans](https://beattheheat.asia/living-knowledge/summer-foods/)
+
+Jodhpur district and Churu, Rajasthan
+
+In Jodhpur district people describe eating more curd, buttermilk and millet, less fried food, and seasonal dishes such as ker sangri in summer; fruit is preferred but many say it is unaffordable. The Churu plan says such foods regulate body temperature; that is the plan's claim, not a tested effect.
+
+Evidence Community-reported practice
+
+[Read the record](https://beattheheat.asia/living-knowledge/summer-foods/)
+
+Care and recoveryTraditional or inherited practice
+
+### [Reported home remedies for heat illness (documented, not recommended)](https://beattheheat.asia/living-knowledge/home-remedies/)
+
+Two villages, Jodhpur district, Rajasthan
+
+Villagers in Jodhpur district described applying bentonite clay to the skin, drinking or applying tamarind water, and a spice decoction for heat symptoms, alongside ORS and fluids. The study's authors note there is no scientific evidence for the decoction. These are documented here, not recommended.
+
+Evidence Community-reported practiceAn author's interpretation, not evidence
+
+[Read the record](https://beattheheat.asia/living-knowledge/home-remedies/)
+
+Work and restLocal adaptation
+
+### [Working in cooler hours](https://beattheheat.asia/living-knowledge/work-timing/)
+
+Jodhpur district, Rajasthan; Bangladesh and Dhaka; Nepal
+
+Shifting outdoor work to early morning and evening. In Jodhpur district, rural employment-scheme hours were moved from 9 am to 5 pm to 6 am to 11 am or noon after heat alerts; but daily-wage workers said they had to keep working to eat. In Dhaka, older workers' altered schedules were largely insufficient without support.
+
+Evidence Community-reported practiceOfficial health guidance or review
+
+[Read the record](https://beattheheat.asia/living-knowledge/work-timing/)
+
+Work and restLocal adaptation
+
+### [Regular breaks during work](https://beattheheat.asia/living-knowledge/rest-breaks/)
+
+Bangladesh
+
+Taking regular breaks was the adaptive behaviour construction workers in Bangladesh were most likely to have increased. A pilot study of informal workers in Dhaka calls for rest breaks and hydration access.
+
+Evidence Community-reported practiceAn author's interpretation, not evidence
+
+[Read the record](https://beattheheat.asia/living-knowledge/rest-breaks/)
+
+Work and restLocal adaptation
+
+### [Village information groups that pass on heat alerts](https://beattheheat.asia/living-knowledge/village-alert-group/)
+
+Jodhpur district, Rajasthan
+
+A village council in Jodhpur district runs an informal group called Sajag to pass on weather updates; when the state meteorological department warns of heat, scheme hours are adjusted and residents told to drink water. Older people without smartphones may miss such messages.
+
+Evidence Community-reported practice
+
+[Read the record](https://beattheheat.asia/living-knowledge/village-alert-group/)
+
+Neighbourhoods and shared spacesLocal adaptation
+
+### [Trees around homes and shared spaces](https://beattheheat.asia/living-knowledge/trees-shade/)
+
+Jodhpur district, Rajasthan; Dalkhola, West Bengal; Angkor temples, Cambodia
+
+In Dalkhola, West Bengal, trees were the primary way people coped with heat, though many noted trees being lost; in Jodhpur district, almost all households had large trees in their setbacks. At Angkor, temples with less tree cover were 1 to 5 °C warmer at night than the surrounding forest.
+
+Evidence Measured in a specified settingObserved in the fieldCommunity-reported practicePolicy or plan statement
+
+[Read the record](https://beattheheat.asia/living-knowledge/trees-shade/)
+
+Neighbourhoods and shared spacesLocal adaptation
+
+### [Shaded streets and covered walkways](https://beattheheat.asia/living-knowledge/street-shade/)
+
+A high-density district of Singapore
+
+On an extremely hot afternoon in Singapore, shaded spots were on average 0.8 °C cooler in air temperature and much cooler in radiant heat than paired sunlit spots, lowering heat stress categories. The World Bank lists shade and urban design as a way to cool city spaces.
+
+Evidence Measured in a specified settingPolicy or plan statement
+
+[Read the record](https://beattheheat.asia/living-knowledge/street-shade/)
+
+Care and recoveryLocal adaptation
+
+### [Feeding infants in hot weather: water supplements and exclusive breastfeeding](https://beattheheat.asia/living-knowledge/infant-feeding-heat/)
+
+Low- and middle-income countries, including in Asia
+
+In some places relatives and health workers advise giving water to young infants in hot weather. A systematic review found no evidence that infants under six months need extra fluids in hot weather, and UNICEF advises exclusive breastfeeding for infants under six months.
+
+Evidence Official health guidance or review
+
+[Read the record](https://beattheheat.asia/living-knowledge/infant-feeding-heat/)
+
+Agriculture and livestockTraditional or inherited practice
+
+### [Thatched sheds and water spraying for livestock](https://beattheheat.asia/living-knowledge/livestock-sheds/)
+
+Jodhpur district, Rajasthan; Dairy research setting (India; site not stated in the abstract)
+
+Villagers in Jodhpur district build straw sheds (chappra) and spray water on cattle in summer. In a dairy study, cows in an open-ridge ventilated, double-slope thatched shed had a better microclimate and less heat-related drop in milk yield than cows under an asbestos roof.
+
+Evidence Measured in a specified settingCommunity-reported practice
+
+[Read the record](https://beattheheat.asia/living-knowledge/livestock-sheds/)
+
+Agriculture and livestockTraditional or inherited practice
+
+### [Earthen pot water for livestock](https://beattheheat.asia/living-knowledge/livestock-pot-water/)
+
+Experimental flock, India
+
+In a chamber experiment, heat-stressed sheep given cooler earthen-pot water lost less body weight and ate more than heat-stressed sheep given water at ambient temperature.
+
+Evidence Measured in a specified setting
+
+[Read the record](https://beattheheat.asia/living-knowledge/livestock-pot-water/)
+
+## Limits of this repository
+
+- This is a targeted evidence scan, not a systematic review, and it is not exhaustive. A practice missing here is not a practice that does not exist.
+- Local coping does not replace safe housing, worker protection, cooling and health care in dangerous heat.
+- What people describe, what was measured, what a plan says and what Common Shade suggests are labelled separately on every record.
+- Reported home remedies are documented with respect and kept out of advice. For heat illness, follow official health guidance and seek care urgently for severe symptoms.
+- No community, organisation or expert has reviewed these records yet; each record says so.
+
+In dangerous heat or if someone shows signs of heat illness, follow official health guidance and seek medical care. Everyday practices are not emergency treatment.
+
+[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+
+---
+Human edition: https://beattheheat.asia/living-knowledge/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

@@ -18,6 +18,7 @@ What can be done, in which setting, by whom, and what keeps it working.
 ## The core pages
 
 - [Solutions library131 ways to protect people, with evidence, cost and limitsOn the path for: Funders](https://beattheheat.asia/solutions/)
+- [Living KnowledgeLocal and traditional practices for living with heat, with evidence and limits](https://beattheheat.asia/living-knowledge/)
 - [Build protectionAssemble actions for one place, or sketch a portfolioOn the path for: Funders, City teams](https://beattheheat.asia/build/)
 - [Find a heat toolWhich heat tool fits the decision in front of you: compare what each needs, gives and cannot tell you](https://beattheheat.asia/heat-tools/)
 - [Plan a responseA six-step workbook for a team or a workshopOn the path for: City teams, Health](https://beattheheat.asia/plan/)

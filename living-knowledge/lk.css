@@ -93,3 +93,10 @@
   details.lk-drawer > *:not(summary) { display: block; }
   a[href^="http"]::after { content: " (" attr(href) ")"; font-size: var(--fs-12); word-break: break-all; }
 }
+/* the tray's flex layout never overrides hidden (it appears only once a practice is chosen) */
+.lk-tray[hidden] { display: none; }
+/* reflow: fieldsets size to their content by default; let them shrink at large text */
+.lk-q { min-width: 0; }
+/* tap areas: card titles get an invisible layer so neighbouring links stay easy to hit (styles.css "Tap areas") */
+.lk-card__h a { position: relative; }
+.lk-card__h a::after { content: ""; position: absolute; inset: -4px -2px; }

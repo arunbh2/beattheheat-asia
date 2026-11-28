@@ -99,7 +99,7 @@ module.exports = function buildLivingKnowledge({ page, write, V }) {
   P.forEach(p => {
     const g = C.guidance(p), sourced = p.claim_records.filter(c => c.status === "guidance" || c.status === "policy");
     const possible = [["Authority", p.who.decides], ["Money", p.who.pays + (p.cost ? `. ${p.cost.text}` : ". Costs: not reported in the sources")], ["Maintenance", p.who.maintains], ["Labour", p.labour], ["Infrastructure and services", Object.entries(p.requires).map(([k, v]) => `${k}: ${v}`).join("; ")], ["Access", p.equity]];
-    const b = `${hero(`<a href="/living-knowledge/">Living Knowledge</a> · ${esc(C.DOMAIN[p.domain])}`, p.title, p.summary)}
+    const b = `${hero(`<a href="/living-knowledge/">Living Knowledge</a>`, p.title, p.summary)}
   <div class="container lk lk--one" data-one="${esc(p.id)}">${nav("x")}
     <p class="lk-chips">${chip("domain", C.DOMAIN[p.domain])}${chip("cat", C.CATEGORY[p.category], C.CATEGORY_NOTE[p.category])}${p.evidence.map(e => chip("ev-" + e, C.STATUS[e], C.STATUS_NOTE[e])).join("")}</p>
     <p class="lk-actions" data-js hidden><button type="button" class="lk-btn" data-compare="${esc(p.id)}" aria-pressed="false">Add to compare</button> <button type="button" class="lk-btn" data-print>Print this record</button> <button type="button" class="lk-btn" data-copy="${SITE}/living-knowledge/${esc(p.id)}/">Copy link</button></p>

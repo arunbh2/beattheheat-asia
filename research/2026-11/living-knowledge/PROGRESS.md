@@ -21,8 +21,13 @@ Read this first in a later session. Brief: the consolidated prompt the owner sup
 - Logged searches (search-log.json), screening (screening.json), blocked register (blocked.json), protocol and rights.
 - 28 sources, 25 practices, 53 claims staged; verify-sources.yml run on 28 November 2026.
 
-## Pending (update as you go)
-- Gate results from the source check; build pages, integrations, checks, docs; pull request (no merge without the owner).
+- Source check: first run confirmed 22 of 25 practices; three journal pages refused the checker, so their abstracts were checked through Crossref (check_url) and all 25 practices (53 claims) passed.
+- Pages, page script, stylesheet, checks (`check-living-knowledge.js`, `check-living-knowledge-ui.js`), refresh workflow, menu entry (Act), share messages, growth entry, CLAUDE.md and data README.
+
+## Pending
+- Owner review of the pull request (no merge without the owner).
+- Community and expert review of records (not started; records say so).
+- Next edition: local-language searches and the leads in screening.json.
 
 ## Refresh
 `node research/2026-11/living-knowledge/search.js --since <date>` adds a dated run to search-log.json; screen it into screening.json; add sources and records by hand; `assemble.js`, `stage.js`, `verify-sources.yml`. `.github/workflows/living-knowledge-refresh.yml` runs the search monthly and opens a review pull request; nothing is published from it.

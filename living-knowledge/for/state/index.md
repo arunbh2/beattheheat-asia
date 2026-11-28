@@ -1,0 +1,171 @@
+---
+title: "State governments: Living Knowledge"
+url: https://beattheheat.asia/living-knowledge/for/state/
+updated: 2026-11-28
+licence: CC BY 4.0
+---
+
+> What state governments could do with each documented local heat practice, with the evidence, limits and enabling conditions.
+
+[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+
+# For state governments
+
+One line per practice: a suggestion, the strongest kind of evidence, and what it depends on. Printable.
+
+Common Shade's suggestion, not a source's recommendation.
+
+- [Light, loose cotton clothing](https://beattheheat.asia/living-knowledge/loose-cotton-clothing/)
+
+Allow lighter work clothing and uniforms in the hot season where safety permits.
+
+Clothing and textiles · Evidence: Community-reported practice; Official health guidance or review; Policy or plan statement · Depends on: Anyone can do it; needs little water · Documented in India, Bangladesh
+
+- [Rajasthani garments and head coverings (as described in the Churu plan)](https://beattheheat.asia/living-knowledge/rajasthani-garments/)
+
+Allow lighter work clothing and uniforms in the hot season where safety permits.
+
+Clothing and textiles · Evidence: Policy or plan statement · Depends on: Anyone can do it; needs little water · Documented in India
+
+- [Mud, hay and thatch houses, with more openings](https://beattheheat.asia/living-knowledge/kutcha-roofs/)
+
+Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
+
+Homes and buildings · Evidence: Community-reported practice · Depends on: Needs the owner of the building or land; needs little water · Documented in India
+
+- [Lime or alum coating of roofs and floors, and lime plaster](https://beattheheat.asia/living-knowledge/lime-coating/)
+
+Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
+
+Homes and buildings · Evidence: Observed in the field; Community-reported practice; Policy or plan statement · Depends on: Needs the owner of the building or land; needs little water · Documented in India
+
+- [Wet sacks or cloths over doors and windows](https://beattheheat.asia/living-knowledge/wet-screens/)
+
+Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
+
+Homes and buildings · Evidence: Community-reported practice · Depends on: Anyone can do it; needs a lot of water · Documented in India
+
+- [Cooking early and late, and stoves outside](https://beattheheat.asia/living-knowledge/cooking-timing/)
+
+Make sure heat plans name pregnant women, infants and carers, with services, not only advice.
+
+Care and recovery · Evidence: Community-reported practice; Official health guidance or review · Depends on: A household decides; needs no water · Documented in India
+
+- [Courtyards, dense lanes and shaded façades in old Rajasthan towns](https://beattheheat.asia/living-knowledge/courtyards-lanes/)
+
+Back urban greening and shade with long-term maintenance budgets.
+
+Neighbourhoods and shared spaces · Evidence: Policy or plan statement; An author's interpretation, not evidence · Depends on: Needs a council, city or authority; needs no water · Documented in India
+
+- [Air wells in terraced houses](https://beattheheat.asia/living-knowledge/air-well-terrace/)
+
+Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
+
+Homes and buildings · Evidence: Measured in a specified setting; An author's interpretation, not evidence · Depends on: Needs the owner of the building or land; needs no water · Documented in Malaysia
+
+- [Double-height mud houses](https://beattheheat.asia/living-knowledge/double-height-mud-house/)
+
+Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
+
+Homes and buildings · Evidence: Measured in a specified setting · Depends on: Needs the owner of the building or land; needs little water · Documented in Bangladesh
+
+- [Vernacular stilt houses](https://beattheheat.asia/living-knowledge/stilt-house/)
+
+Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
+
+Homes and buildings · Evidence: Measured in a specified setting · Depends on: Needs the owner of the building or land; needs no water · Documented in Indonesia
+
+- [Simalungun traditional houses](https://beattheheat.asia/living-knowledge/simalungun-house/)
+
+Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
+
+Homes and buildings · Evidence: Measured in a specified setting · Depends on: Needs the owner of the building or land; needs no water · Documented in Indonesia
+
+- [Courtyard houses in Jaffna](https://beattheheat.asia/living-knowledge/jaffna-courtyard/)
+
+Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
+
+Homes and buildings · Evidence: Measured in a specified setting · Depends on: Needs the owner of the building or land; needs no water · Documented in Sri Lanka
+
+- [Earthen pots (matka) for drinking water](https://beattheheat.asia/living-knowledge/matka/)
+
+Fund safe public drinking water in the hot season.
+
+Water and evaporative practices · Evidence: Observed in the field; Community-reported practice; Policy or plan statement · Depends on: Anyone can do it; needs some water · Documented in India
+
+- [Water bottles wrapped in wet jute](https://beattheheat.asia/living-knowledge/wet-jute-bottle/)
+
+Fund safe public drinking water in the hot season.
+
+Water and evaporative practices · Evidence: Observed in the field · Depends on: Anyone can do it; needs some water · Documented in India
+
+- [Public water points: pots, taps and reservoirs](https://beattheheat.asia/living-knowledge/public-water/)
+
+Back urban greening and shade with long-term maintenance budgets.
+
+Neighbourhoods and shared spaces · Evidence: Community-reported practice; Policy or plan statement · Depends on: Needs a council, city or authority; needs a lot of water · Documented in India
+
+- [Summer foods and drinks: buttermilk, curd, millet and desert beans](https://beattheheat.asia/living-knowledge/summer-foods/)
+
+Make hot-season foods affordable through food schemes where people want them.
+
+Food and diet · Evidence: Community-reported practice · Depends on: A household decides; needs no water · Documented in India
+
+- [Reported home remedies for heat illness (documented, not recommended)](https://beattheheat.asia/living-knowledge/home-remedies/)
+
+Make sure heat plans name pregnant women, infants and carers, with services, not only advice.
+
+Care and recovery · Evidence: Community-reported practice; An author's interpretation, not evidence · Depends on: A household decides; needs no water · Documented in India
+
+- [Working in cooler hours](https://beattheheat.asia/living-knowledge/work-timing/)
+
+Back changed hours with rules that protect earnings and paid rest.
+
+Work and rest · Evidence: Community-reported practice; Official health guidance or review · Depends on: Needs the employer; needs no water · Documented in India, Bangladesh, Nepal
+
+- [Regular breaks during work](https://beattheheat.asia/living-knowledge/rest-breaks/)
+
+Back changed hours with rules that protect earnings and paid rest.
+
+Work and rest · Evidence: Community-reported practice; An author's interpretation, not evidence · Depends on: Needs the employer; needs some water · Documented in Bangladesh
+
+- [Village information groups that pass on heat alerts](https://beattheheat.asia/living-knowledge/village-alert-group/)
+
+Back changed hours with rules that protect earnings and paid rest.
+
+Work and rest · Evidence: Community-reported practice · Depends on: Needs a council, city or authority; needs no water · Documented in India
+
+- [Trees around homes and shared spaces](https://beattheheat.asia/living-knowledge/trees-shade/)
+
+Back urban greening and shade with long-term maintenance budgets.
+
+Neighbourhoods and shared spaces · Evidence: Measured in a specified setting; Observed in the field; Community-reported practice; Policy or plan statement · Depends on: Needs a council, city or authority; needs some water · Documented in India, Cambodia
+
+- [Shaded streets and covered walkways](https://beattheheat.asia/living-knowledge/street-shade/)
+
+Back urban greening and shade with long-term maintenance budgets.
+
+Neighbourhoods and shared spaces · Evidence: Measured in a specified setting; Policy or plan statement · Depends on: Needs a council, city or authority; needs no water · Documented in Singapore
+
+- [Feeding infants in hot weather: water supplements and exclusive breastfeeding](https://beattheheat.asia/living-knowledge/infant-feeding-heat/)
+
+Make sure heat plans name pregnant women, infants and carers, with services, not only advice.
+
+Care and recovery · Evidence: Official health guidance or review · Depends on: A household decides; needs some water · Documented in Several countries
+
+- [Thatched sheds and water spraying for livestock](https://beattheheat.asia/living-knowledge/livestock-sheds/)
+
+Support shelter and water for livestock in heat without shifting work onto women and children.
+
+Agriculture and livestock · Evidence: Measured in a specified setting; Community-reported practice · Depends on: Needs the owner of the building or land; needs some water · Documented in India
+
+- [Earthen pot water for livestock](https://beattheheat.asia/living-knowledge/livestock-pot-water/)
+
+Support shelter and water for livestock in heat without shifting work onto women and children.
+
+Agriculture and livestock · Evidence: Measured in a specified setting · Depends on: Needs the owner of the building or land; needs some water · Documented in India
+
+This is a targeted evidence scan, not a systematic review, and it is not exhaustive. A practice missing here is not a practice that does not exist. In dangerous heat or if someone shows signs of heat illness, follow official health guidance and seek medical care. Everyday practices are not emergency treatment. Sources and dates are on each practice's page.
+
+---
+Human edition: https://beattheheat.asia/living-knowledge/for/state/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

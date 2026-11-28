@@ -1,0 +1,138 @@
+---
+title: "Regular breaks during work: Living Knowledge"
+url: https://beattheheat.asia/living-knowledge/rest-breaks/
+updated: 2026-11-28
+licence: CC BY 4.0
+---
+
+> Taking regular breaks was the adaptive behaviour construction workers in Bangladesh were most likely to have increased. A pilot study of informal workers in Dhaka calls for rest breaks and hydration access.
+
+[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+
+# Regular breaks during work
+
+Taking regular breaks was the adaptive behaviour construction workers in Bangladesh were most likely to have increased. A pilot study of informal workers in Dhaka calls for rest breaks and hydration access.
+
+Work and restLocal adaptationCommunity-reported practiceAn author's interpretation, not evidence
+
+## What people do
+
+Construction workers were far more likely than welders to report increasing regular breaks (odds ratio 9.49).
+
+## Where, and whose knowledge
+
+**Documented in**: Bangladesh (Bangladesh; precision as the sources give it, no household locations)
+
+**Knowledge category**: Local adaptation. Reported adaptive behaviour among workers.
+
+**Settings**: Work
+
+## Why it might work
+
+Proposed mechanism. Rest lowers the body's heat production.
+
+## What the evidence says
+
+Every claim, with its kind of evidence and source
+
+- Community-reported practice Construction workers in Bangladesh were more likely to report increasing regular breaks (OR 9.49).
+
+**Number:** 9.49 (95% CI 2.45 to 36.74) odds ratio. **Compared with:** Welding workers. **Period:** Survey. **Setting:** 320 workers, Bangladesh.
+
+Where: Abstract, results. Source: [Scientific Reports: Occupational heat risk perceptions and behavioral adaptation strategies among construction and welding workers in Bangladesh](https://doi.org/10.1038/s41598-026-53118-x)
+
+- An author's interpretation, not evidence A pilot study of 416 informal workers in Dhaka recommends rest breaks and hydration access.
+
+Where: Abstract, conclusions. Source: [The Journal of Climate Change and Health: Comparative study of heat-related symptoms among indoor and outdoor informal workers: A pilot study in Dhaka, Bangladesh](https://doi.org/10.1016/j.joclim.2025.100576)
+
+## Climate fit and transferability
+
+**Documented here**: Hot and humid: Bangladesh
+
+**What it depends on**: Not tied to humidity in these sources. Needs some water. Needs the employer.
+
+**Where it may not work**: Breaks are unpaid or penalised.
+
+**Elsewhere**: Requires local assessment. It has not been tested beyond the places named, and hotter nights, water shortages or crowding can change how it performs.
+
+## Benefits, uncertainties and cautions
+
+**Observed or described benefits**: Lowers heat strain.
+
+**Still uncertain**: Break length and pay during breaks were not reported.
+
+**Cautions**: None.
+
+## What makes this possible?
+
+**Authority**: Employer
+
+**Money**: Employer. Costs: not reported in the sources
+
+**Maintenance**: Employer
+
+**Labour**: None
+
+**Infrastructure and services**: space: Shaded rest place; tenure: None; materials: None; skills: None; services: Water at work
+
+**Access**: Paid breaks depend on employers and labour rules.
+
+## What can I do with this?
+
+### Suggestions by group
+
+Common Shade's suggestion, not a source's recommendation.
+
+**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Back changed hours with rules that protect earnings and paid rest.
+
+**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Shift public works hours on heat alerts, as some villages already do; keep transport running early and late.
+
+**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+
+**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Plan sites with shaded rest areas.
+
+**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Change hours only with pay protected; give paid breaks, shade and water; let workers report heat safely.
+
+**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Use alerts to reach outdoor workers.
+
+**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Move outdoor activities out of the hottest hours.
+
+**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+
+**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+
+## Questions an evaluation could answer
+
+- Measure heat illness and earnings under paid break schedules.
+
+## Related on Common Shade
+
+- [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+
+## Sources
+
+- **Occupational heat risk perceptions and behavioral adaptation strategies among construction and welding workers in Bangladesh**. Scientific Reports, 2026. DOI 10.1038/s41598-026-53118-x; PMC13381582.
+Cross-sectional survey. Bangladesh. 320 construction and welding workers. Access: Abstract checked (open access). Licence: CC BY-NC-ND. Funding: Not reported. Limits: Self-reported behaviour; associations, not effects.
+[Open the source](https://doi.org/10.1038/s41598-026-53118-x)
+- **Comparative study of heat-related symptoms among indoor and outdoor informal workers: A pilot study in Dhaka, Bangladesh**. The Journal of Climate Change and Health, 2025. DOI 10.1016/j.joclim.2025.100576; PMC12851249.
+Cross-sectional pilot study with structured interviews. Dhaka, Bangladesh. 416 informal workers. Access: Abstract checked (open access). Licence: CC BY-NC-ND. Funding: Not reported. Limits: Pilot; self-reported symptoms; recommendations are the authors'.
+[Open the source](https://doi.org/10.1016/j.joclim.2025.100576)
+
+## Review, rights and corrections
+
+**Sources last read by the check**: 28 November 2026
+
+**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
+
+**Community review**: Not reviewed by the communities described
+
+**Expert review**: Not reviewed by an external expert
+
+**Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
+
+**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+
+[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+
+---
+Human edition: https://beattheheat.asia/living-knowledge/rest-breaks/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

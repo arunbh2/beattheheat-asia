@@ -1,6 +1,2945 @@
 {
  "about": "Living Knowledge (Common Shade): public practice records, each with its claims, sources, licences, limits and review status. Only records whose every claim passed the source check. Common Shade's summaries are CC BY 4.0; sources keep their own licences.",
  "built": "2026-11-28",
- "practices": [],
- "sources": []
+ "practices": [
+  {
+   "id": "loose-cotton-clothing",
+   "title": "Light, loose cotton clothing",
+   "summary": "Wearing light-coloured, loose, breathable cotton clothes in the hot season, described in Rajasthan's Churu plan and reported by construction workers in Bangladesh. WHO and UNICEF give the same general advice.",
+   "domain": "clothing",
+   "category": "traditional",
+   "climates": [
+    "hot-dry",
+    "hot-humid"
+   ],
+   "settings": [
+    "work",
+    "home",
+    "public"
+   ],
+   "places": [
+    {
+     "country": "IN",
+     "place": "Rajasthan (Churu plan)",
+     "precision": "state"
+    },
+    {
+     "country": "BD",
+     "place": "Bangladesh (construction workers)",
+     "precision": "country"
+    }
+   ],
+   "local_names": [
+    {
+     "name": "angarkha",
+     "language": "Hindi/Rajasthani",
+     "note": "a loose upper garment, named in the Churu plan"
+    }
+   ],
+   "evidence": [
+    "reported",
+    "guidance",
+    "policy"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "low",
+    "control": "none",
+    "setting": [
+     "work",
+     "home",
+     "public"
+    ]
+   },
+   "requires": {
+    "space": "None",
+    "tenure": "None",
+    "materials": "Suitable clothes",
+    "skills": "None",
+    "services": "None"
+   },
+   "labour": "Washing and drying more often in the hot season",
+   "water": "Some (washing)",
+   "cost": null,
+   "fails_when": "Work clothing, uniforms or protective equipment are required; in very humid heat evaporation slows; dress norms may limit choice.",
+   "uncertain": "How much it lowers heat strain for a given garment, work or humidity has not been measured in these sources.",
+   "url": "https://beattheheat.asia/living-knowledge/loose-cotton-clothing/",
+   "description": "The Churu plan describes loose, breathable cotton garments in light shades as a traditional way of dressing for heat in Rajasthan. In a survey of construction and welding workers in Bangladesh, wearing loose clothing was among the adaptive behaviours workers reported.",
+   "mechanism": "Loose, breathable fabric lets air move over the skin and sweat evaporate; light colours reflect more sunlight. This is the general basis of the official advice; no study here measured it for these garments.",
+   "benefits": "Low cost where clothes are already owned; consistent with WHO and UNICEF advice.",
+   "contraindications": "Not a substitute for rest, shade, water and cooler spaces in dangerous heat.",
+   "who": {
+    "decides": "The wearer, or the employer for uniforms",
+    "pays": "The wearer, or the employer",
+    "maintains": "The household (often women's washing labour)",
+    "benefits": "The wearer"
+   },
+   "equity": "Workers required to wear employer-issued uniforms or protective gear may not be able to choose; women's dress norms may differ by place.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert"
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-clothing-churu",
+     "text": "The Churu plan describes loose-fitting, breathable cotton garments in light shades as traditional dress for heat in Rajasthan.",
+     "status": "policy",
+     "kind": "Policy or plan statement",
+     "outcome": "use",
+     "locator": "Churu Heat Action Plan, section 2.3.3, p. 15",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "churu"
+     ]
+    },
+    {
+     "id": "c-clothing-bd",
+     "text": "In a survey of 320 construction and welding workers in Bangladesh, wearing loose clothing was one of the adaptive behaviours examined; construction workers were more likely to report increasing it.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Abstract, results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "bd-workers"
+     ]
+    },
+    {
+     "id": "c-clothing-who",
+     "text": "WHO advises light and loose-fitting clothing and bed linens in hot weather.",
+     "status": "guidance",
+     "kind": "Official health guidance or review",
+     "outcome": "guidance",
+     "locator": "WHO fact sheet, section on actions for the public",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "who-heat"
+     ]
+    },
+    {
+     "id": "c-clothing-unicef",
+     "text": "UNICEF advises light and loose clothes and calls cotton ideal on hot days.",
+     "status": "guidance",
+     "kind": "Official health guidance or review",
+     "outcome": "guidance",
+     "locator": "UNICEF heat wave safety tips",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "unicef-heat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rajasthani-garments",
+   "title": "Rajasthani garments and head coverings (as described in the Churu plan)",
+   "summary": "The Churu plan names turbans, odhnis, angarkhas and lehengas as garments that allow airflow while shielding from the sun, and says layered clothing protects by insulating against hot air. These are the plan's descriptions; no measurement is cited.",
+   "domain": "clothing",
+   "category": "traditional",
+   "climates": [
+    "hot-dry"
+   ],
+   "settings": [
+    "public",
+    "work"
+   ],
+   "places": [
+    {
+     "country": "IN",
+     "place": "Churu, Rajasthan",
+     "precision": "city"
+    }
+   ],
+   "local_names": [
+    {
+     "name": "lehariya turban",
+     "language": "Rajasthani",
+     "note": "a tie-dyed turban, named for men"
+    },
+    {
+     "name": "odhni",
+     "language": "Hindi/Rajasthani",
+     "note": "a head and shoulder covering, named for women"
+    },
+    {
+     "name": "lehenga",
+     "language": "Hindi",
+     "note": "a long skirt, named for women"
+    }
+   ],
+   "evidence": [
+    "policy"
+   ],
+   "fit": {
+    "humidity": "dry",
+    "water": "low",
+    "control": "none",
+    "setting": [
+     "public",
+     "work"
+    ]
+   },
+   "requires": {
+    "space": "None",
+    "tenure": "None",
+    "materials": "Garments",
+    "skills": "None",
+    "services": "None"
+   },
+   "labour": "None beyond washing",
+   "water": "Some (washing)",
+   "cost": null,
+   "fails_when": "Humid heat or heavy work, where layers trap sweat; garments that restrict movement at work.",
+   "uncertain": "Whether layering helps or harms depends on humidity, air speed and work rate; untested here.",
+   "url": "https://beattheheat.asia/living-knowledge/rajasthani-garments/",
+   "description": "The plan lists angarkha and lehariya turbans for men and odhnis and lehengas for women. It states that layered clothing, \"paradoxically\", protects against heat by minimising direct exposure.",
+   "mechanism": "Covering the head and skin reduces direct sun on the body; the claim that layers insulate against hot air is the plan's, and may hold only in very dry heat with strong sun. Not tested in these sources.",
+   "benefits": "Culturally familiar; covers the head from direct sun.",
+   "contraindications": "Not a substitute for shade, rest and water.",
+   "who": {
+    "decides": "The wearer, within community norms",
+    "pays": "The wearer",
+    "maintains": "The household",
+    "benefits": "The wearer"
+   },
+   "equity": "Dress norms differ by gender, caste and community; the plan presents men's and women's garments separately.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert"
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-garments-churu",
+     "text": "The Churu plan names lehariya turbans and odhnis among garments that allow airflow while shielding from the sun.",
+     "status": "policy",
+     "kind": "Policy or plan statement",
+     "outcome": "use",
+     "locator": "Churu Heat Action Plan, section 2.3.3, p. 15",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "churu"
+     ]
+    },
+    {
+     "id": "c-garments-layer",
+     "text": "The plan states that layered clothing protects against heat by insulating against hot air; this is the plan's statement, not a measured result.",
+     "status": "policy",
+     "kind": "Policy or plan statement",
+     "outcome": "thermal",
+     "locator": "Churu Heat Action Plan, section 2.3.3, p. 15",
+     "quant": null,
+     "restriction": "Not used as advice: untested, and may not hold in humid heat.",
+     "sources": [
+      "churu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kutcha-roofs",
+   "title": "Mud, hay and thatch houses, with more openings",
+   "summary": "Older villagers in Jodhpur district recalled that houses with mud-and-hay walls and roofs, or thatched roofs, stayed cooler than tin-sheet and closed concrete houses, and described adding windows for ventilation.",
+   "domain": "buildings",
+   "category": "vernacular",
+   "climates": [
+    "hot-dry"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "IN",
+     "place": "Two villages, Jodhpur district, Rajasthan",
+     "precision": "district"
+    }
+   ],
+   "local_names": [
+    {
+     "name": "kutcha house",
+     "language": "Hindi",
+     "note": "a house with roofs and walls of mud, bamboo, clay, cow dung or other natural materials, as the study defines it"
+    }
+   ],
+   "evidence": [
+    "reported"
+   ],
+   "fit": {
+    "humidity": "dry",
+    "water": "low",
+    "control": "owner",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "Own plot",
+    "tenure": "Ownership or permission to build",
+    "materials": "Mud, hay, thatch",
+    "skills": "Local building skills",
+    "services": "None"
+   },
+   "labour": "Building and seasonal repair, often family labour",
+   "water": "Some (mixing earth)",
+   "cost": null,
+   "fails_when": "Thatch needs regular renewal; earth walls need protection from rain; materials or skills may no longer be available; fire risk with thatch.",
+   "uncertain": "No temperatures were measured; how these houses compare at night, in humid spells or with today's longer heatwaves is unknown.",
+   "url": "https://beattheheat.asia/living-knowledge/kutcha-roofs/",
+   "description": "Participants described thatched roofs that deflect direct sun, mud and hay walls and roofs, and additional windows. Some contrasted these with newer tin-sheet roofs that \"get hot quickly\" and closed concrete houses.",
+   "mechanism": "Thatch and earth can limit heat passing through the roof and release it more slowly than thin metal sheets; openings let air move. Plausible, but not measured in this study.",
+   "benefits": "Uses local materials; residents describe them as cooler than tin roofs.",
+   "contraindications": "Safety, fire and structural checks before any retrofit; not a reason to avoid durable safe housing.",
+   "who": {
+    "decides": "Owner household, housing schemes",
+    "pays": "Owner household",
+    "maintains": "Owner household",
+    "benefits": "Occupants"
+   },
+   "equity": "Many households have moved to tin and concrete for durability, status or housing schemes; returning to earthen roofs is a choice only some can make.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert"
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-kutcha-recall",
+     "text": "Older participants recalled kutcha houses with mud and hay roofs that kept the house cooler than outside, and contrasted them with tin-sheet roofs.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "experience",
+     "locator": "Results, theme 2, housing adaptations",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "rajasthan"
+     ]
+    },
+    {
+     "id": "c-kutcha-thatch",
+     "text": "Participants described thatched roofs and additional windows as housing adaptations to heat.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, theme 2, housing adaptations",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "rajasthan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lime-coating",
+   "title": "Lime or alum coating of roofs and floors, and lime plaster",
+   "summary": "Villagers in Jodhpur district described coating roofs and floors with limestone or alum to keep houses cool; lime plaster is part of older buildings in Bikaner and is encouraged in the Churu plan. Its separate effect on indoor temperature has not been measured in these sources.",
+   "domain": "buildings",
+   "category": "vernacular",
+   "climates": [
+    "hot-dry"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "IN",
+     "place": "Jodhpur district and Bikaner, Rajasthan",
+     "precision": "district"
+    },
+    {
+     "country": "IN",
+     "place": "Churu, Rajasthan (plan)",
+     "precision": "city"
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "observed",
+    "reported",
+    "policy"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "low",
+    "control": "owner",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "Own roof",
+    "tenure": "Ownership or permission",
+    "materials": "Lime or alum",
+    "skills": "Local plastering skills",
+    "services": "None"
+   },
+   "labour": "Periodic re-coating",
+   "water": "Some",
+   "cost": null,
+   "fails_when": "Coatings wear off and need renewing; alum and lime handling needs care.",
+   "uncertain": "Effect on indoor air temperature is not measured; the Bikaner study treats thermal mass and insulation as one property, which they are not.",
+   "url": "https://beattheheat.asia/living-knowledge/lime-coating/",
+   "description": "Participants said a house with a thatched roof, open windows and a roof coated with limestone or alum \"remains cool\". A study of Bikaner describes lime plaster inside red brick walls of older buildings, but does not report measurements that isolate its effect.",
+   "mechanism": "A pale lime surface reflects more sunlight than a dark one; lime plaster also takes up and releases moisture. Whether either lowers indoor temperature here is untested.",
+   "benefits": "Low-cost, familiar materials.",
+   "contraindications": "Lime is caustic when fresh: skin and eye protection while mixing and applying.",
+   "who": {
+    "decides": "Owner",
+    "pays": "Owner",
+    "maintains": "Owner household",
+    "benefits": "Occupants"
+   },
+   "equity": "Renters may not be allowed to alter roofs.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert"
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-lime-report",
+     "text": "Participants described coating the roof with limestone or alum to keep the house cool.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, theme 2, housing adaptations",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "rajasthan"
+     ]
+    },
+    {
+     "id": "c-lime-bikaner",
+     "text": "Lime plaster and Dulmera sandstone feature in older Bikaner buildings; the study reports its results only as preliminary findings.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "use",
+     "locator": "Introduction and section 4",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "bikaner"
+     ]
+    },
+    {
+     "id": "c-lime-churu",
+     "text": "The Churu plan encourages lime-plastered surfaces, jaali, courtyards, thick mud walls and high ceilings in new construction and retrofits, assigned to the Municipal Council Churu.",
+     "status": "policy",
+     "kind": "Policy or plan statement",
+     "outcome": "policy",
+     "locator": "Churu Heat Action Plan, table 4, measure 2",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "churu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wet-screens",
+   "title": "Wet sacks or cloths over doors and windows",
+   "summary": "Some villagers in Jodhpur district hang wet sacks or cloths over doors and windows to keep hot air out. It relies on evaporation, which works best in dry air and needs water.",
+   "domain": "buildings",
+   "category": "local",
+   "climates": [
+    "hot-dry"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "IN",
+     "place": "Two villages, Jodhpur district, Rajasthan",
+     "precision": "district"
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "reported"
+   ],
+   "fit": {
+    "humidity": "dry",
+    "water": "high",
+    "control": "none",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "Openings to cover",
+    "tenure": "None",
+    "materials": "Sacks or cloth",
+    "skills": "None",
+    "services": "Water"
+   },
+   "labour": "Re-wetting through the day, often by women at home",
+   "water": "High",
+   "cost": null,
+   "fails_when": "Humid weather (little evaporation, more indoor humidity); water shortage, which the same villages report; damp can encourage mould.",
+   "uncertain": "How much it cools a room, and for how long, is unmeasured.",
+   "url": "https://beattheheat.asia/living-knowledge/wet-screens/",
+   "description": "Respondents described hanging wet sacks or cloths over doors and windows to prevent hot air from entering the house.",
+   "mechanism": "Air passing through a wet cloth is cooled by evaporation, as in an evaporative cooler. This works best when the air is dry; it adds humidity indoors. Not measured in this study.",
+   "benefits": "Uses materials at hand.",
+   "contraindications": "Not useful in humid heat; keep rooms ventilated.",
+   "who": {
+    "decides": "Household",
+    "pays": "Household (water)",
+    "maintains": "Whoever is at home",
+    "benefits": "Occupants"
+   },
+   "equity": "Depends on water that households in these villages buy from tankers in summer.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert"
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-wetscreen-report",
+     "text": "Some respondents hang wet sacks or cloths over the doors and windows to prevent hot air entering the house.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, theme 2, housing adaptations",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "rajasthan"
+     ]
+    },
+    {
+     "id": "c-wetscreen-water",
+     "text": "The same villages hire water tankers in summer because piped supply is irregular.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "livelihood",
+     "locator": "Results, theme 4, water and electricity",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "rajasthan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cooking-timing",
+   "title": "Cooking early and late, and stoves outside",
+   "summary": "Households in Jodhpur district cook very early and late in the day, store food for the afternoon, and place stoves in setbacks outside the house, to keep kitchen heat out during the hottest hours. Cooking indoors in hot weather is a heat exposure WHO notes for women.",
+   "domain": "care",
+   "category": "local",
+   "climates": [
+    "hot-dry"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "IN",
+     "place": "Two villages, Jodhpur district, Rajasthan",
+     "precision": "district"
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "reported",
+    "guidance"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "none",
+    "control": "household",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "Outdoor setback",
+    "tenure": "Use of outdoor space",
+    "materials": "Stove",
+    "skills": "None",
+    "services": "Clean fuel (helpful)"
+   },
+   "labour": "Rearranges cooking time, usually women's",
+   "water": "None",
+   "cost": null,
+   "fails_when": "No outdoor space; smoke and fuel safety outside; food spoils in heat.",
+   "uncertain": "Food safety of food stored through hot afternoons was not examined.",
+   "url": "https://beattheheat.asia/living-knowledge/cooking-timing/",
+   "description": "Where kitchens are inside, people cook early in the morning, store food for the afternoon and cook again late in the evening. Some place open stoves in setbacks outside.",
+   "mechanism": "Moves the heat of cooking away from the hottest hours and from living spaces.",
+   "benefits": "Less heat indoors at midday; less exposure for whoever cooks.",
+   "contraindications": "Store cooked food safely; keep fuel and flames away from thatch.",
+   "who": {
+    "decides": "Household",
+    "pays": "Household",
+    "maintains": "Whoever cooks, usually women",
+    "benefits": "Whoever cooks; occupants"
+   },
+   "equity": "Shifts the timing of women's work; the study's discussion links cleaner fuels and ventilated kitchens to lower heat for women who cook.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert"
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-cook-report",
+     "text": "Participants cook very early in the morning and in the evening to keep kitchen heat out of the house during hotter hours.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, theme 2, housing adaptations",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "rajasthan"
+     ]
+    },
+    {
+     "id": "c-cook-who",
+     "text": "WHO notes that gender shapes heat exposure, for example where women are primarily responsible for cooking indoors during hot weather.",
+     "status": "guidance",
+     "kind": "Official health guidance or review",
+     "outcome": "guidance",
+     "locator": "WHO fact sheet, vulnerability factors",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "who-heat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "courtyards-lanes",
+   "title": "Courtyards, dense lanes and shaded façades in old Rajasthan towns",
+   "summary": "In Bikaner's old walled city, narrow streets, internal courtyards and dense building put more of the street and walls in shade than the wide roads of the newer extension. The study describes this but reports no measurements that isolate it.",
+   "domain": "neighbourhood",
+   "category": "vernacular",
+   "climates": [
+    "hot-dry"
+   ],
+   "settings": [
+    "neighbourhood",
+    "home"
+   ],
+   "places": [
+    {
+     "country": "IN",
+     "place": "Old walled city of Bikaner, Rajasthan",
+     "precision": "neighbourhoods"
+    }
+   ],
+   "local_names": [
+    {
+     "name": "chowk",
+     "language": "Hindi",
+     "note": "an open square or courtyard, named in the Churu plan"
+    },
+    {
+     "name": "jharokha",
+     "language": "Hindi",
+     "note": "an overhanging enclosed balcony, named in the Churu plan"
+    }
+   ],
+   "evidence": [
+    "policy",
+    "interpretation"
+   ],
+   "fit": {
+    "humidity": "dry",
+    "water": "none",
+    "control": "authority",
+    "setting": [
+     "neighbourhood"
+    ]
+   },
+   "requires": {
+    "space": "Neighbourhood-scale form",
+    "tenure": "Planning authority",
+    "materials": "Local stone, brick, lime",
+    "skills": "Planning and design",
+    "services": "Planning rules"
+   },
+   "labour": "Upkeep of shared spaces",
+   "water": "None",
+   "cost": null,
+   "fails_when": "Dense fabric can trap heat at night or limit breeze; courtyards in humid climates behave differently.",
+   "uncertain": "No measured street or indoor temperatures are reported for Bikaner; the result is described, not shown.",
+   "url": "https://beattheheat.asia/living-knowledge/courtyards-lanes/",
+   "description": "The Bikaner study compares the old walled city (narrow streets, courtyards, dense fabric) with a planned modern extension (wider roads, exposed façades) and says the older form improves passive cooling through mutual shading. The Churu plan describes courtyards, jaali, verandas and jharokhas in the same terms.",
+   "mechanism": "Buildings shade each other and the street; courtyards can hold cooler air at night. Courtyard performance depends heavily on proportions and climate; see the solutions library record.",
+   "benefits": "Shade without energy; social space.",
+   "contraindications": "Not a template for humid cities.",
+   "who": {
+    "decides": "Planning authority and owners",
+    "pays": "Owners and the city",
+    "maintains": "Owners and the city",
+    "benefits": "Residents and passers-by"
+   },
+   "equity": "Old cores are often crowded and poorly serviced; conservation can raise costs for residents.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert"
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-lanes-bikaner",
+     "text": "The Bikaner study says older buildings within the walled city, with narrow streets, internal courtyards and dense fabric, improve passive cooling through reciprocal shadowing; it reports this as preliminary findings without measurements.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "thermal",
+     "locator": "Section 4, results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "bikaner"
+     ]
+    },
+    {
+     "id": "c-lanes-churu",
+     "text": "The Churu plan describes traditional architecture in Rajasthan, including jaali, courtyards and lime plaster, and includes it as a planned measure.",
+     "status": "policy",
+     "kind": "Policy or plan statement",
+     "outcome": "policy",
+     "locator": "Churu Heat Action Plan, section 2.3.3 and table 4",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "churu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "air-well-terrace",
+   "title": "Air wells in terraced houses",
+   "summary": "A six-month field measurement in one single-storey terraced house in Malaysia found air-well and test-room temperatures of roughly 27.5 to 30.9 °C with humidity above 70%. The authors conclude the minimum opening rule is less effective than intended.",
+   "domain": "buildings",
+   "category": "local",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "MY",
+     "place": "Malaysia (one terraced house)",
+     "precision": "sites"
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "measured",
+    "interpretation"
+   ],
+   "fit": {
+    "humidity": "humid",
+    "water": "none",
+    "control": "owner",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "A shaft or opening through the house",
+    "tenure": "Ownership or building rules",
+    "materials": "Building works",
+    "skills": "Design",
+    "services": "Building by-laws"
+   },
+   "labour": "Cleaning",
+   "water": "None",
+   "cost": null,
+   "fails_when": "Small openings; still, humid weather; noise, rain or security concerns that keep openings closed.",
+   "uncertain": "One house; results depend on opening size, wind and sun.",
+   "url": "https://beattheheat.asia/living-knowledge/air-well-terrace/",
+   "description": "The house's air well (an open shaft through the house) was monitored with temperature, humidity, air-speed and WBGT instruments for six months, alongside a single-sided ventilated test room.",
+   "mechanism": "Warm air rises and leaves through the shaft, drawing air through rooms; in humid heat, still air limits comfort.",
+   "benefits": "No energy needed; light and air into deep plans.",
+   "contraindications": "Do not rely on it alone in dangerous heat.",
+   "who": {
+    "decides": "Developer, owner, building regulator",
+    "pays": "Owner",
+    "maintains": "Owner",
+    "benefits": "Occupants"
+   },
+   "equity": "Terraced homeowners benefit; renters cannot change layouts.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert"
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-airwell-measured",
+     "text": "Over a six-month duration, the air-well air temperature ranged from 27.48 °C to 30.92 °C in a single-storey terraced house in Malaysia.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "thermal",
+     "locator": "Abstract, results",
+     "quant": {
+      "value": "27.48 to 30.92",
+      "unit": "°C air temperature",
+      "comparator": "None (range over the period)",
+      "period": "Six months",
+      "setting": "One air well in one house"
+     },
+     "restriction": null,
+     "sources": [
+      "airwell"
+     ]
+    },
+    {
+     "id": "c-airwell-conclusion",
+     "text": "The authors conclude the minimum 10% openings rule is less effective than intended for thermal comfort.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "thermal",
+     "locator": "Abstract, conclusion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "airwell"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "double-height-mud-house",
+   "title": "Double-height mud houses",
+   "summary": "A field and questionnaire study of rural houses in the Dhaka region found double-height mud houses more comfortable, by measurement and by residents' responses, than single-height mud houses and corrugated iron sheet houses.",
+   "domain": "buildings",
+   "category": "vernacular",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "BD",
+     "place": "Dhaka region, Bangladesh",
+     "precision": "district"
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "measured"
+   ],
+   "fit": {
+    "humidity": "humid",
+    "water": "low",
+    "control": "owner",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "Own plot",
+    "tenure": "Ownership",
+    "materials": "Earth, bamboo, timber",
+    "skills": "Local building skills",
+    "services": "None"
+   },
+   "labour": "Maintenance of earth walls",
+   "water": "Some",
+   "cost": null,
+   "fails_when": "Flooding and damp threaten earth walls; materials are being replaced by brick and iron sheet.",
+   "uncertain": "Sample size and dates are not in the abstract; the full paper was not reached.",
+   "url": "https://beattheheat.asia/living-knowledge/double-height-mud-house/",
+   "description": "Three types of naturally ventilated rural dwellings were compared using temperature, humidity and air speed, and residents' responses.",
+   "mechanism": "More height lets warm air rise away from occupants; earth walls change how quickly heat reaches the room.",
+   "benefits": "Uses local materials.",
+   "contraindications": "Structural and flood safety first.",
+   "who": {
+    "decides": "Owner household",
+    "pays": "Owner household",
+    "maintains": "Owner household",
+    "benefits": "Occupants"
+   },
+   "equity": "The abstract notes rising incomes are moving households to brick and iron sheet.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert"
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-dhaka-mud",
+     "text": "The study found the double-heightened mud home more pleasant in thermal comfort factors and residents' responses than single-height mud and corrugated iron sheet houses.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "thermal",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "dhaka-rural"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stilt-house",
+   "title": "Vernacular stilt houses",
+   "summary": "Measurements in one vernacular stilt house in Palu City recorded an outdoor peak of 36.8 °C and an indoor peak of 32 °C on the first floor, with upper rooms varying between 29.5 and 34.6 °C depending on ceiling height, roof and openings.",
+   "domain": "buildings",
+   "category": "vernacular",
+   "climates": [
+    "tropical"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "ID",
+     "place": "Palu City, Central Sulawesi (one house)",
+     "precision": "sites"
+    }
+   ],
+   "local_names": [
+    {
+     "name": "rumah panggung",
+     "language": "Indonesian",
+     "note": "a common Indonesian term for raised houses; not used in the Palu abstract"
+    }
+   ],
+   "evidence": [
+    "measured"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "none",
+    "control": "owner",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "Own plot",
+    "tenure": "Ownership",
+    "materials": "Timber",
+    "skills": "Carpentry",
+    "services": "None"
+   },
+   "labour": "Timber maintenance",
+   "water": "None",
+   "cost": null,
+   "fails_when": "Low ceilings or poorly ventilated upper rooms; timber decay or termites.",
+   "uncertain": "One house; the hottest upper rooms were close to outdoor peaks.",
+   "url": "https://beattheheat.asia/living-knowledge/stilt-house/",
+   "description": "Indoor and outdoor temperature and humidity were logged in one house and assessed against the Indonesian comfort standard.",
+   "mechanism": "Raising the floor lets air move underneath and keeps rooms off hot ground; roof form and openings set how hot upper rooms get.",
+   "benefits": "Raised floors also help in floods.",
+   "contraindications": "Timber structure needs inspection and fire safety.",
+   "who": {
+    "decides": "Owner",
+    "pays": "Owner",
+    "maintains": "Owner",
+    "benefits": "Occupants"
+   },
+   "equity": "Timber costs and skills limit who can build them today.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert"
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-palu-measured",
+     "text": "In one vernacular stilt house in Palu City, the outdoor air temperature peaked at 36.8 °C while the first-floor indoor peak reached 32 °C.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "thermal",
+     "locator": "Abstract, results",
+     "quant": {
+      "value": "36.8 outdoors; 32 first floor indoors (peaks)",
+      "unit": "°C air temperature",
+      "comparator": "Outdoor air at the same site",
+      "period": "Measurement period not stated in the abstract",
+      "setting": "One house, Palu City"
+     },
+     "restriction": null,
+     "sources": [
+      "palu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "simalungun-house",
+   "title": "Simalungun traditional houses",
+   "summary": "Temperature and humidity were measured in a Simalungun traditional house in North Sumatra and compared with a simulation; the authors describe its comfort as optimal but the abstract gives no numbers.",
+   "domain": "buildings",
+   "category": "traditional",
+   "climates": [
+    "tropical"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "ID",
+     "place": "Simalungun, North Sumatra",
+     "precision": "district"
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "measured"
+   ],
+   "fit": {
+    "humidity": "humid",
+    "water": "none",
+    "control": "owner",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "Own plot",
+    "tenure": "Ownership",
+    "materials": "Timber and thatch",
+    "skills": "Traditional building skills",
+    "services": "None"
+   },
+   "labour": "Not stated",
+   "water": "None",
+   "cost": null,
+   "fails_when": "Not described.",
+   "uncertain": "No figures in the abstract; full text not reached.",
+   "url": "https://beattheheat.asia/living-knowledge/simalungun-house/",
+   "description": "Measurements inside and outside the house were compared with simulation results.",
+   "mechanism": "Not described in the abstract.",
+   "benefits": "Not quantified.",
+   "contraindications": "None stated.",
+   "who": {
+    "decides": "Owner",
+    "pays": "Owner",
+    "maintains": "Owner",
+    "benefits": "Occupants"
+   },
+   "equity": "Not described.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert"
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-simalungun",
+     "text": "Measurements in a Simalungun traditional house were compared with simulation in a building tool.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "thermal",
+     "locator": "Abstract, methods",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "simalungun"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jaffna-courtyard",
+   "title": "Courtyard houses in Jaffna",
+   "summary": "A conference study compared the thermal performance of two vernacular courtyard houses of different types in Jaffna and argues courtyards improve thermal performance. The abstract does not say how performance was assessed.",
+   "domain": "buildings",
+   "category": "vernacular",
+   "climates": [
+    "hot-dry"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "LK",
+     "place": "Jaffna, Sri Lanka",
+     "precision": "city"
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "measured"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "none",
+    "control": "owner",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "Plot large enough for a courtyard",
+    "tenure": "Ownership",
+    "materials": "Local masonry",
+    "skills": "Design",
+    "services": "None"
+   },
+   "labour": "Upkeep",
+   "water": "None",
+   "cost": null,
+   "fails_when": "Courtyard proportions that let sun in at midday.",
+   "uncertain": "Method (measured or simulated) and results are not in the abstract.",
+   "url": "https://beattheheat.asia/living-knowledge/jaffna-courtyard/",
+   "description": "The study reviewed literature, identified courtyard house types in Jaffna and compared two houses in the same climate zone.",
+   "mechanism": "Courtyards bring light and air into the house and can hold cooler air.",
+   "benefits": "Daylight and ventilation.",
+   "contraindications": "None stated.",
+   "who": {
+    "decides": "Owner",
+    "pays": "Owner",
+    "maintains": "Owner",
+    "benefits": "Occupants"
+   },
+   "equity": "Needs land many urban households lack.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert"
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-jaffna",
+     "text": "The study investigated the thermal performance of vernacular courtyard houses in Jaffna, comparing two houses.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "thermal",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "jaffna"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "matka",
+   "title": "Earthen pots (matka) for drinking water",
+   "summary": "Keeping drinking water in unglazed earthen pots, which cool it by evaporation. Researchers observed pots outside most houses in two Jodhpur villages, open to everyone; the Churu plan proposes distributing them and filling community pots in public places.",
+   "domain": "water",
+   "category": "traditional",
+   "climates": [
+    "hot-dry"
+   ],
+   "settings": [
+    "home",
+    "public"
+   ],
+   "places": [
+    {
+     "country": "IN",
+     "place": "Jodhpur district and Churu, Rajasthan",
+     "precision": "district"
+    }
+   ],
+   "local_names": [
+    {
+     "name": "matka",
+     "language": "Hindi",
+     "note": "an earthen water pot"
+    }
+   ],
+   "evidence": [
+    "observed",
+    "reported",
+    "policy"
+   ],
+   "fit": {
+    "humidity": "dry",
+    "water": "some",
+    "control": "none",
+    "setting": [
+     "home",
+     "public"
+    ]
+   },
+   "requires": {
+    "space": "Shaded spot",
+    "tenure": "None",
+    "materials": "Earthen pot",
+    "skills": "None",
+    "services": "Safe water supply"
+   },
+   "labour": "Filling and cleaning, often women's",
+   "water": "Some (refilling)",
+   "cost": null,
+   "fails_when": "Humid air (little evaporation); shortages; pots left uncovered or not cleaned.",
+   "uncertain": "How much cooler, and how water safety is kept, was not measured in these sources.",
+   "url": "https://beattheheat.asia/living-knowledge/matka/",
+   "description": "Water seeps slowly through the clay and evaporates from the outside surface, cooling the water inside. In Jodhpur district, drinking-water pots stood in front of most houses for anyone to use.",
+   "mechanism": "Evaporative cooling through porous clay; works best in dry, moving air.",
+   "benefits": "Cooler water without electricity; shared pots offer water to passers-by.",
+   "contraindications": "Water safety: covered pots, a clean dipper or tap, and regular cleaning. Cool water is not a treatment for heat illness.",
+   "who": {
+    "decides": "Households, or the municipality for public pots",
+    "pays": "Households or the municipality",
+    "maintains": "Households, volunteers or the municipality",
+    "benefits": "Anyone who drinks"
+   },
+   "equity": "Public pots help those without water at work or on the road; depends on who refills them.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert"
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-matka-observed",
+     "text": "Researchers observed water pots for drinking in front of most houses, accessible to everyone.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "use",
+     "locator": "Figure 3 caption",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "rajasthan"
+     ]
+    },
+    {
+     "id": "c-matka-churu",
+     "text": "The Churu plan proposes distributing cool clay refrigerators and water pots to low-income groups and filling community matkas at bus stops, hospitals and markets.",
+     "status": "policy",
+     "kind": "Policy or plan statement",
+     "outcome": "policy",
+     "locator": "Churu Heat Action Plan, table 4, measures 2 and 5",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "churu"
+     ]
+    },
+    {
+     "id": "c-matka-tradition",
+     "text": "A livestock study describes keeping drinking water in an earthen pot to cool it in summer as a traditional village practice in India.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Abstract, introduction",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "sheep-pot"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wet-jute-bottle",
+   "title": "Water bottles wrapped in wet jute",
+   "summary": "People in Jodhpur district carry water bottles covered in a wet jute sack when travelling or working, keeping the water cooler by evaporation. The researchers observed it as near-universal; its cooling was not measured.",
+   "domain": "water",
+   "category": "local",
+   "climates": [
+    "hot-dry"
+   ],
+   "settings": [
+    "work",
+    "public"
+   ],
+   "places": [
+    {
+     "country": "IN",
+     "place": "Two villages, Jodhpur district, Rajasthan",
+     "precision": "district"
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "observed"
+   ],
+   "fit": {
+    "humidity": "dry",
+    "water": "some",
+    "control": "none",
+    "setting": [
+     "work",
+     "public"
+    ]
+   },
+   "requires": {
+    "space": "None",
+    "tenure": "None",
+    "materials": "Jute and a bottle",
+    "skills": "None",
+    "services": "Water"
+   },
+   "labour": "Re-wetting",
+   "water": "Some",
+   "cost": null,
+   "fails_when": "Humid air; no water to re-wet.",
+   "uncertain": "The figure caption says it can effectively keep water cool; this is the authors' description, not a measurement.",
+   "url": "https://beattheheat.asia/living-knowledge/wet-jute-bottle/",
+   "description": "Carrying water bottles, sometimes covered by wet jute, was observed as a common practice during journeys and at work.",
+   "mechanism": "Evaporation from the wet jute cools the bottle.",
+   "benefits": "Cooler drinking water on the move.",
+   "contraindications": "None beyond keeping the bottle clean.",
+   "who": {
+    "decides": "The worker",
+    "pays": "The worker",
+    "maintains": "The worker",
+    "benefits": "The worker"
+   },
+   "equity": "Helps workers without cool water at worksites; employers remain responsible for drinking water at work.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert"
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-jute-observed",
+     "text": "Carrying water bottles covered by wet jute was observed as a common practice during travel and at work.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "use",
+     "locator": "Results, theme 3, vocational and transport adjustments",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "rajasthan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "public-water",
+   "title": "Public water points: pots, taps and reservoirs",
+   "summary": "In Jodhpur district, rural employment-scheme workers and villagers set up temporary shelters and water reservoirs; in Dalkhola, cool drinking water from public taps was a preferred way to cope, though many lacked access. The Churu plan proposes community pots and water kiosks.",
+   "domain": "neighbourhood",
+   "category": "local",
+   "climates": [
+    "hot-dry",
+    "hot-humid"
+   ],
+   "settings": [
+    "public"
+   ],
+   "places": [
+    {
+     "country": "IN",
+     "place": "Jodhpur district and Churu, Rajasthan",
+     "precision": "district"
+    },
+    {
+     "country": "IN",
+     "place": "Dalkhola, West Bengal",
+     "precision": "city"
+    }
+   ],
+   "local_names": [
+    {
+     "name": "kund",
+     "language": "Hindi/Rajasthani",
+     "note": "a traditional water storage tank, named in the Churu plan"
+    }
+   ],
+   "evidence": [
+    "reported",
+    "policy"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "high",
+    "control": "authority",
+    "setting": [
+     "public"
+    ]
+   },
+   "requires": {
+    "space": "Public sites",
+    "tenure": "Public authority",
+    "materials": "Pots, taps or tanks",
+    "skills": "None",
+    "services": "Safe water and someone responsible"
+   },
+   "labour": "Refilling and cleaning",
+   "water": "High",
+   "cost": null,
+   "fails_when": "Supply interruptions, unsafe water, no one responsible for refilling.",
+   "uncertain": "Coverage and upkeep are not measured.",
+   "url": "https://beattheheat.asia/living-knowledge/public-water/",
+   "description": "Village councils and rural employment-scheme workers help set up temporary shelters, water reservoirs and huts. In West Bengal, participants named cool water from public taps as a preferred coping mechanism.",
+   "mechanism": "Access to cool drinking water away from home.",
+   "benefits": "Serves people working or travelling outdoors.",
+   "contraindications": "Water quality checks.",
+   "who": {
+    "decides": "Village council or municipality",
+    "pays": "Public funds",
+    "maintains": "Council, scheme workers or volunteers",
+    "benefits": "People outdoors"
+   },
+   "equity": "Depends on public budgets and on whose neighbourhoods get taps first.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert"
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-water-eastindia",
+     "text": "Cool drinking water from public taps was among participants' preferred coping mechanisms in Dalkhola, West Bengal.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "experience",
+     "locator": "Abstract, results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "east-india"
+     ]
+    },
+    {
+     "id": "c-water-churu",
+     "text": "The Churu plan proposes filling community matkas at key locations.",
+     "status": "policy",
+     "kind": "Policy or plan statement",
+     "outcome": "policy",
+     "locator": "Churu Heat Action Plan, table 4, measure 5",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "churu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "summer-foods",
+   "title": "Summer foods and drinks: buttermilk, curd, millet and desert beans",
+   "summary": "In Jodhpur district people describe eating more curd, buttermilk and millet, less fried food, and seasonal dishes such as ker sangri in summer; fruit is preferred but many say it is unaffordable. The Churu plan says such foods regulate body temperature; that is the plan's claim, not a tested effect.",
+   "domain": "food",
+   "category": "traditional",
+   "climates": [
+    "hot-dry"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "IN",
+     "place": "Jodhpur district and Churu, Rajasthan",
+     "precision": "district"
+    }
+   ],
+   "local_names": [
+    {
+     "name": "chaas",
+     "language": "Hindi",
+     "note": "buttermilk"
+    },
+    {
+     "name": "ker sangri",
+     "language": "Rajasthani",
+     "note": "a dish of desert beans and capers"
+    },
+    {
+     "name": "bajra",
+     "language": "Hindi",
+     "note": "pearl millet"
+    },
+    {
+     "name": "rabdi",
+     "language": "Hindi",
+     "note": "a dessert of thickened milk"
+    }
+   ],
+   "evidence": [
+    "reported"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "none",
+    "control": "household",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "None",
+    "tenure": "None",
+    "materials": "Food",
+    "skills": "Cooking",
+    "services": "None"
+   },
+   "labour": "Food preparation, usually women's",
+   "water": "None",
+   "cost": null,
+   "fails_when": "Cost: fruit and dairy were described as unaffordable for some; food spoils in heat.",
+   "uncertain": "No effect on body temperature or illness has been measured; ordinary drinks are not oral rehydration solution.",
+   "url": "https://beattheheat.asia/living-knowledge/summer-foods/",
+   "description": "Respondents preferred buttermilk, curd and dairy, ate millet flatbreads and porridge, ate fewer spicy and fried foods, and used desert beans. Some soak screw pine (kevala) flowers in pot water, believed to cool the body.",
+   "mechanism": "Fluids such as buttermilk contribute to hydration. Claims that foods \"cool\" the body or regulate core temperature are cultural explanations, not tested here.",
+   "benefits": "Familiar, local foods; fluids help hydration.",
+   "contraindications": "Do not treat these as remedies for heat illness; seek care for symptoms.",
+   "who": {
+    "decides": "Household",
+    "pays": "Household",
+    "maintains": "Whoever cooks",
+    "benefits": "Household"
+   },
+   "equity": "Affordability shaped who could adapt their diet, the study notes.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert"
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-food-report",
+     "text": "Participants described preferring buttermilk and curd in summer and using desert beans in dishes such as ker sangri.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, theme 3, dietary practices",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "rajasthan"
+     ]
+    },
+    {
+     "id": "c-food-afford",
+     "text": "Fruit was preferred in summer, but many respondents said it is not affordable.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "livelihood",
+     "locator": "Results, theme 3, dietary practices",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "rajasthan"
+     ]
+    },
+    {
+     "id": "c-food-kevala",
+     "text": "Some participants soak screw pine flowers in stored water, believing it cools the body; no evidence of an effect is offered.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, theme 3, dietary practices",
+     "quant": null,
+     "restriction": "A cultural belief, documented without effect claims.",
+     "sources": [
+      "rajasthan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "home-remedies",
+   "title": "Reported home remedies for heat illness (documented, not recommended)",
+   "summary": "Villagers in Jodhpur district described applying bentonite clay to the skin, drinking or applying tamarind water, and a spice decoction for heat symptoms, alongside ORS and fluids. The study's authors note there is no scientific evidence for the decoction. These are documented here, not recommended.",
+   "domain": "care",
+   "category": "traditional",
+   "climates": [
+    "hot-dry"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "IN",
+     "place": "Two villages, Jodhpur district, Rajasthan",
+     "precision": "district"
+    }
+   ],
+   "local_names": [
+    {
+     "name": "multani mitti",
+     "language": "Hindi/Urdu",
+     "note": "bentonite clay, applied to the skin"
+    }
+   ],
+   "evidence": [
+    "reported",
+    "interpretation"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "none",
+    "control": "household",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "None",
+    "tenure": "None",
+    "materials": "None",
+    "skills": "None",
+    "services": "Health services"
+   },
+   "labour": "Caregiving",
+   "water": "None",
+   "cost": null,
+   "fails_when": "Heat stroke and severe heat illness need urgent medical care.",
+   "uncertain": "No evidence that these prevent or treat heat illness; delaying care can be dangerous.",
+   "url": "https://beattheheat.asia/living-knowledge/home-remedies/",
+   "description": "Participants preferred home remedies for milder illness, including multani mitti on the body, tamarind water and paste, and a decoction of sugar candy, coriander, black pepper and cloves. They seek hospital care if a person does not recover.",
+   "mechanism": "None established for heat illness.",
+   "benefits": "Not established.",
+   "contraindications": "Not treatment guidance. For heat illness follow official health advice and seek care urgently for severe symptoms.",
+   "who": {
+    "decides": "Household",
+    "pays": "Household",
+    "maintains": "Caregivers",
+    "benefits": "Not established"
+   },
+   "equity": "Participants described understaffed health facilities and travel to the city for emergencies, which shapes reliance on home care.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert"
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-remedy-clay",
+     "text": "Participants described applying multani mitti (bentonite clay) to the body and using tamarind water for heat symptoms.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, theme 1, home remedies",
+     "quant": null,
+     "restriction": "Documented only; not treatment guidance.",
+     "sources": [
+      "rajasthan"
+     ]
+    },
+    {
+     "id": "c-remedy-noevidence",
+     "text": "The authors state there is no scientific evidence supporting the spice decoction's effectiveness.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "health",
+     "locator": "Discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "rajasthan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "work-timing",
+   "title": "Working in cooler hours",
+   "summary": "Shifting outdoor work to early morning and evening. In Jodhpur district, rural employment-scheme hours were moved from 9 am to 5 pm to 6 am to 11 am or noon after heat alerts; but daily-wage workers said they had to keep working to eat. In Dhaka, older workers' altered schedules were largely insufficient without support.",
+   "domain": "work",
+   "category": "local",
+   "climates": [
+    "hot-dry",
+    "hot-humid"
+   ],
+   "settings": [
+    "work"
+   ],
+   "places": [
+    {
+     "country": "IN",
+     "place": "Jodhpur district, Rajasthan",
+     "precision": "district"
+    },
+    {
+     "country": "BD",
+     "place": "Bangladesh and Dhaka",
+     "precision": "country"
+    },
+    {
+     "country": "NP",
+     "place": "Nepal",
+     "precision": "country"
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "reported",
+    "guidance"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "none",
+    "control": "employer",
+    "setting": [
+     "work"
+    ]
+   },
+   "requires": {
+    "space": "None",
+    "tenure": "None",
+    "materials": "None",
+    "skills": "None",
+    "services": "Transport at early and late hours"
+   },
+   "labour": "Reorganised working day",
+   "water": "None",
+   "cost": null,
+   "fails_when": "Pay is by the day or piece and hours cannot be shifted; early starts clash with childcare and transport; night work brings its own risks.",
+   "uncertain": "Whether earnings, output and illness change has not been measured in these sources.",
+   "url": "https://beattheheat.asia/living-knowledge/work-timing/",
+   "description": "Many participants schedule work in cooler parts of the day; supervisors halve scheme hours when a heatwave alert arrives. Labourers limit time in direct sun but cannot stop working. In Bangladesh, planning work in cooler hours was one behaviour surveyed among construction workers.",
+   "mechanism": "Avoids the hottest hours, as WHO advises.",
+   "benefits": "Less exposure at midday.",
+   "contraindications": "Shifting hours does not replace rest, shade and water during work.",
+   "who": {
+    "decides": "Employer, scheme supervisor or the worker if self-employed",
+    "pays": "Workers bear lost earnings unless protected",
+    "maintains": "Employer",
+    "benefits": "Workers"
+   },
+   "equity": "Depends on employer permission and pay; the study records wage loss and sickness absence among daily-wage workers.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert"
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-work-mnrega",
+     "text": "Key informants said scheme working hours are adjusted in summer, for example from 9 am to 5 pm to 6 am to 11 am or 12 pm, when a heatwave alert is received.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, theme 3, vocational and transport adjustments",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "rajasthan"
+     ]
+    },
+    {
+     "id": "c-work-wages",
+     "text": "Participants described sickness absence and loss of wages in extreme heat, making it hard for daily-wage workers to make ends meet.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "livelihood",
+     "locator": "Results, theme 3",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "rajasthan"
+     ]
+    },
+    {
+     "id": "c-work-bd",
+     "text": "Planning work during cooler hours was among the adaptive behaviours examined among construction and welding workers in Bangladesh.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Abstract, results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "bd-workers"
+     ]
+    },
+    {
+     "id": "c-work-dhaka",
+     "text": "Older informal workers in Dhaka use altered work schedules and traditional cooling practices, but these were largely insufficient given socioeconomic constraints.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "experience",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "dhaka-older"
+     ]
+    },
+    {
+     "id": "c-work-who",
+     "text": "WHO advises avoiding going outside and strenuous activity during the hottest time of day.",
+     "status": "guidance",
+     "kind": "Official health guidance or review",
+     "outcome": "guidance",
+     "locator": "WHO fact sheet",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "who-heat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rest-breaks",
+   "title": "Regular breaks during work",
+   "summary": "Taking regular breaks was the adaptive behaviour construction workers in Bangladesh were most likely to have increased. A pilot study of informal workers in Dhaka calls for rest breaks and hydration access.",
+   "domain": "work",
+   "category": "local",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "work"
+   ],
+   "places": [
+    {
+     "country": "BD",
+     "place": "Bangladesh",
+     "precision": "country"
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "reported",
+    "interpretation"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "some",
+    "control": "employer",
+    "setting": [
+     "work"
+    ]
+   },
+   "requires": {
+    "space": "Shaded rest place",
+    "tenure": "None",
+    "materials": "None",
+    "skills": "None",
+    "services": "Water at work"
+   },
+   "labour": "None",
+   "water": "Drinking water",
+   "cost": null,
+   "fails_when": "Breaks are unpaid or penalised.",
+   "uncertain": "Break length and pay during breaks were not reported.",
+   "url": "https://beattheheat.asia/living-knowledge/rest-breaks/",
+   "description": "Construction workers were far more likely than welders to report increasing regular breaks (odds ratio 9.49).",
+   "mechanism": "Rest lowers the body's heat production.",
+   "benefits": "Lowers heat strain.",
+   "contraindications": "None.",
+   "who": {
+    "decides": "Employer",
+    "pays": "Employer",
+    "maintains": "Employer",
+    "benefits": "Workers"
+   },
+   "equity": "Paid breaks depend on employers and labour rules.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert"
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-breaks-bd",
+     "text": "Construction workers in Bangladesh were more likely to report increasing regular breaks (OR 9.49).",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Abstract, results",
+     "quant": {
+      "value": "9.49 (95% CI 2.45 to 36.74)",
+      "unit": "odds ratio",
+      "comparator": "Welding workers",
+      "period": "Survey",
+      "setting": "320 workers, Bangladesh"
+     },
+     "restriction": null,
+     "sources": [
+      "bd-workers"
+     ]
+    },
+    {
+     "id": "c-breaks-dhaka",
+     "text": "A pilot study of 416 informal workers in Dhaka recommends rest breaks and hydration access.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "health",
+     "locator": "Abstract, conclusions",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "dhaka-informal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "village-alert-group",
+   "title": "Village information groups that pass on heat alerts",
+   "summary": "A village council in Jodhpur district runs an informal group called Sajag to pass on weather updates; when the state meteorological department warns of heat, scheme hours are adjusted and residents told to drink water. Older people without smartphones may miss such messages.",
+   "domain": "work",
+   "category": "local",
+   "climates": [
+    "hot-dry"
+   ],
+   "settings": [
+    "public",
+    "work"
+   ],
+   "places": [
+    {
+     "country": "IN",
+     "place": "Jodhpur district, Rajasthan",
+     "precision": "district"
+    }
+   ],
+   "local_names": [
+    {
+     "name": "Sajag",
+     "language": "Hindi",
+     "note": "meaning alert or aware, the group's name"
+    }
+   ],
+   "evidence": [
+    "reported"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "none",
+    "control": "authority",
+    "setting": [
+     "public",
+     "work"
+    ]
+   },
+   "requires": {
+    "space": "None",
+    "tenure": "None",
+    "materials": "Phones",
+    "skills": "None",
+    "services": "Official warnings"
+   },
+   "labour": "Volunteer time",
+   "water": "None",
+   "cost": null,
+   "fails_when": "Messages reach only phone users.",
+   "uncertain": "Reach among older people and those without phones.",
+   "url": "https://beattheheat.asia/living-knowledge/village-alert-group/",
+   "description": "Members are mainly workers, labourers and shopkeepers; messages are meant to reach everyone in the village.",
+   "mechanism": "Turns an official warning into a local action (changed hours, reminders).",
+   "benefits": "Fast, trusted local reach.",
+   "contraindications": "None.",
+   "who": {
+    "decides": "Village council",
+    "pays": "None stated",
+    "maintains": "Village council members",
+    "benefits": "Villagers"
+   },
+   "equity": "Older residents believed alerts reached only smartphone owners.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert"
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-sajag",
+     "text": "A village council head described an informal group called Sajag used to disseminate weather and heat information and to adjust scheme working hours.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, theme 1, awareness about heatwaves",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "rajasthan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trees-shade",
+   "title": "Trees around homes and shared spaces",
+   "summary": "In Dalkhola, West Bengal, trees were the primary way people coped with heat, though many noted trees being lost; in Jodhpur district, almost all households had large trees in their setbacks. At Angkor, temples with less tree cover were 1 to 5 °C warmer at night than the surrounding forest.",
+   "domain": "neighbourhood",
+   "category": "local",
+   "climates": [
+    "hot-dry",
+    "hot-humid"
+   ],
+   "settings": [
+    "neighbourhood",
+    "home"
+   ],
+   "places": [
+    {
+     "country": "IN",
+     "place": "Jodhpur district, Rajasthan",
+     "precision": "district"
+    },
+    {
+     "country": "IN",
+     "place": "Dalkhola, West Bengal",
+     "precision": "city"
+    },
+    {
+     "country": "KH",
+     "place": "Angkor temples, Cambodia",
+     "precision": "sites"
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "measured",
+    "observed",
+    "reported",
+    "policy"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "some",
+    "control": "authority",
+    "setting": [
+     "neighbourhood",
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "Land for trees",
+    "tenure": "Land rights or public land",
+    "materials": "Saplings",
+    "skills": "Care of young trees",
+    "services": "Water for establishment"
+   },
+   "labour": "Watering and care",
+   "water": "Some (establishment)",
+   "cost": null,
+   "fails_when": "Water scarcity for young trees; trees cut for roads and building.",
+   "uncertain": "Cooling for people was not measured in the Indian studies; the Angkor study measures sites, not people.",
+   "url": "https://beattheheat.asia/living-knowledge/trees-shade/",
+   "description": "Participants in West Bengal preferred nature-based solutions over infrastructure; in Rajasthan, villagers valued trees, took part in planting drives and recalled the Bishnoi community's protection of trees.",
+   "mechanism": "Shade blocks direct and reflected sun; leaves cool by evaporation.",
+   "benefits": "Shade for people and animals; shared rest places.",
+   "contraindications": "Choose species suited to local water.",
+   "who": {
+    "decides": "Households, councils, city planners",
+    "pays": "Public funds or households",
+    "maintains": "Councils, residents",
+    "benefits": "Everyone nearby"
+   },
+   "equity": "Tree cover is often thinner in poorer neighbourhoods; the World Bank recommends strategic urban greening.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert"
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-trees-eastindia",
+     "text": "Trees were seen as the primary coping strategy for heat stress in Dalkhola, though many participants noted a loss of tree cover.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "experience",
+     "locator": "Abstract, results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "east-india"
+     ]
+    },
+    {
+     "id": "c-trees-rajasthan",
+     "text": "Researchers observed that almost all households had huge trees in their setbacks, offering shade.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "use",
+     "locator": "Results, theme 2",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "rajasthan"
+     ]
+    },
+    {
+     "id": "c-trees-angkor",
+     "text": "Temples at Angkor with less tree canopy cover were warmer at night than the surrounding forest.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "thermal",
+     "locator": "Abstract, results",
+     "quant": {
+      "value": "1 to 5",
+      "unit": "°C ambient temperature, warmer at night",
+      "comparator": "Surrounding forest",
+      "period": "Dry and rainy seasons",
+      "setting": "Three temples, Angkor"
+     },
+     "restriction": null,
+     "sources": [
+      "angkor"
+     ]
+    },
+    {
+     "id": "c-trees-wb",
+     "text": "The World Bank recommends promoting urban greening through strategic planning.",
+     "status": "policy",
+     "kind": "Policy or plan statement",
+     "outcome": "policy",
+     "locator": "Report summary",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "wb-unlivable"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "street-shade",
+   "title": "Shaded streets and covered walkways",
+   "summary": "On an extremely hot afternoon in Singapore, shaded spots were on average 0.8 °C cooler in air temperature and much cooler in radiant heat than paired sunlit spots, lowering heat stress categories. The World Bank lists shade and urban design as a way to cool city spaces.",
+   "domain": "neighbourhood",
+   "category": "local",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "neighbourhood",
+    "public"
+   ],
+   "places": [
+    {
+     "country": "SG",
+     "place": "A high-density district of Singapore",
+     "precision": "neighbourhoods"
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "measured",
+    "policy"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "none",
+    "control": "authority",
+    "setting": [
+     "neighbourhood",
+     "public"
+    ]
+   },
+   "requires": {
+    "space": "Street space",
+    "tenure": "City authority",
+    "materials": "Trees, canopies or arcades",
+    "skills": "Urban design",
+    "services": "Maintenance"
+   },
+   "labour": "Maintenance",
+   "water": "None (structures) or some (trees)",
+   "cost": null,
+   "fails_when": "Shade structures that trap heat or block breeze.",
+   "uncertain": "One afternoon, one district.",
+   "url": "https://beattheheat.asia/living-knowledge/street-shade/",
+   "description": "Measurements at 20 pairs of sunlit and shaded sites compared air temperature, mean radiant temperature and the UTCI heat stress index.",
+   "mechanism": "Shade mainly cuts radiant heat from the sun and hot surfaces; air temperature changes less.",
+   "benefits": "Less heat stress for people walking, waiting and working outside.",
+   "contraindications": "None.",
+   "who": {
+    "decides": "City authority",
+    "pays": "City",
+    "maintains": "City",
+    "benefits": "People outdoors"
+   },
+   "equity": "Shade is unevenly spread across neighbourhoods.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert"
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-shade-sg",
+     "text": "Across 20 pairs of parallel sites in Singapore, street shade lowered air temperature by an average of 0.8 °C and lowered mean radiant temperature markedly.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "thermal",
+     "locator": "Abstract, results",
+     "quant": {
+      "value": "0.8 (air); 10.0 (mean radiant); 3.1 (UTCI)",
+      "unit": "°C average decrease",
+      "comparator": "Paired sunlit site",
+      "period": "One extremely hot afternoon",
+      "setting": "High-density district, Singapore"
+     },
+     "restriction": null,
+     "sources": [
+      "sg-shade"
+     ]
+    },
+    {
+     "id": "c-shade-wb",
+     "text": "The World Bank lists cooling city spaces through wind, shade and urban design among its options for action.",
+     "status": "policy",
+     "kind": "Policy or plan statement",
+     "outcome": "policy",
+     "locator": "Report summary",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "wb-unlivable"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "infant-feeding-heat",
+   "title": "Feeding infants in hot weather: water supplements and exclusive breastfeeding",
+   "summary": "In some places relatives and health workers advise giving water to young infants in hot weather. A systematic review found no evidence that infants under six months need extra fluids in hot weather, and UNICEF advises exclusive breastfeeding for infants under six months.",
+   "domain": "care",
+   "category": "local",
+   "climates": [
+    "hot-dry",
+    "hot-humid"
+   ],
+   "settings": [
+    "home",
+    "care"
+   ],
+   "places": [
+    {
+     "country": "ASIA",
+     "place": "Low- and middle-income countries, including in Asia",
+     "precision": "region"
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "guidance"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "some",
+    "control": "household",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "Cool place to rest",
+    "tenure": "None",
+    "materials": "None",
+    "skills": "Breastfeeding support",
+    "services": "Health workers' advice"
+   },
+   "labour": "Mothers' time and rest",
+   "water": "Drinking water for mothers",
+   "cost": null,
+   "fails_when": "Mothers lack water, rest or support to keep breastfeeding in heat.",
+   "uncertain": "Few studies; settings vary.",
+   "url": "https://beattheheat.asia/living-knowledge/infant-feeding-heat/",
+   "description": "The review of 18 studies found that cultural practices and advice continue to encourage water supplementation in hot seasons in some settings.",
+   "mechanism": "Breastmilk meets young infants' fluid needs; water supplements can displace breastmilk.",
+   "benefits": "Exclusive breastfeeding is recommended even in hot conditions.",
+   "contraindications": "For a sick infant, follow health worker advice and seek care urgently for warning signs.",
+   "who": {
+    "decides": "Families, advised by health workers",
+    "pays": "None",
+    "maintains": "Mothers and families",
+    "benefits": "Infants"
+   },
+   "equity": "Depends on mothers having water, rest and support; UNICEF advises breastfeeding mothers to drink plenty of water.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert"
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-infant-review",
+     "text": "A systematic review found that in some settings health care providers and relatives continue to advise water supplementation in hot weather, and concludes that exclusive breastfeeding is recommended even in hot conditions.",
+     "status": "guidance",
+     "kind": "Official health guidance or review",
+     "outcome": "health",
+     "locator": "Abstract, results and conclusion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "infant-feeding"
+     ]
+    },
+    {
+     "id": "c-infant-unicef",
+     "text": "UNICEF advises breastfeeding infants under 6 months exclusively in heat waves.",
+     "status": "guidance",
+     "kind": "Official health guidance or review",
+     "outcome": "guidance",
+     "locator": "UNICEF heat wave safety tips",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "unicef-heat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "livestock-sheds",
+   "title": "Thatched sheds and water spraying for livestock",
+   "summary": "Villagers in Jodhpur district build straw sheds (chappra) and spray water on cattle in summer. In a dairy study, cows in an open-ridge ventilated, double-slope thatched shed had a better microclimate and less heat-related drop in milk yield than cows under an asbestos roof.",
+   "domain": "agriculture",
+   "category": "traditional",
+   "climates": [
+    "hot-dry"
+   ],
+   "settings": [
+    "livestock"
+   ],
+   "places": [
+    {
+     "country": "IN",
+     "place": "Jodhpur district, Rajasthan",
+     "precision": "district"
+    },
+    {
+     "country": "IN",
+     "place": "Dairy research setting (India; site not stated in the abstract)",
+     "precision": "sites"
+    }
+   ],
+   "local_names": [
+    {
+     "name": "chappra",
+     "language": "Hindi/Rajasthani",
+     "note": "an animal shed made of straw"
+    }
+   ],
+   "evidence": [
+    "measured",
+    "reported"
+   ],
+   "fit": {
+    "humidity": "dry",
+    "water": "some",
+    "control": "owner",
+    "setting": [
+     "livestock"
+    ]
+   },
+   "requires": {
+    "space": "Shed space",
+    "tenure": "Own or shared land",
+    "materials": "Straw or thatch",
+    "skills": "Shed building",
+    "services": "Water"
+   },
+   "labour": "Building, re-thatching and spraying",
+   "water": "Some to high",
+   "cost": null,
+   "fails_when": "Water scarcity; thatch fire risk and renewal.",
+   "uncertain": "The dairy study measured animals, not the people who look after them.",
+   "url": "https://beattheheat.asia/living-knowledge/livestock-sheds/",
+   "description": "Participants described straw sheds that are easy to water and keep cooler, and spraying water on animals; a controlled study compared a ventilated thatched shed with a single-slope asbestos shed.",
+   "mechanism": "Thatch limits radiant heat from the roof; a ridge opening lets hot air escape; water on animals cools by evaporation.",
+   "benefits": "Animal welfare and milk yield (in the dairy study).",
+   "contraindications": "Fire safety around thatch.",
+   "who": {
+    "decides": "Livestock keeper",
+    "pays": "Livestock keeper",
+    "maintains": "Household",
+    "benefits": "Animals and the household's income"
+   },
+   "equity": "Smallholders depend on livestock income in heat.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert"
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-chappra",
+     "text": "Participants described constructing chappra (animal sheds made of straw) and spraying water to cool animals.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, theme 2, protection of animals",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "rajasthan"
+     ]
+    },
+    {
+     "id": "c-thatch-shed",
+     "text": "In a controlled comparison, an open-ridge ventilated, double-slope thatch roof shed created a more favourable microclimate than an asbestos roof shed and reduced the heat-related drop in milk yield.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "animal",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "thatch-shed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "livestock-pot-water",
+   "title": "Earthen pot water for livestock",
+   "summary": "In a chamber experiment, heat-stressed sheep given cooler earthen-pot water lost less body weight and ate more than heat-stressed sheep given water at ambient temperature.",
+   "domain": "agriculture",
+   "category": "traditional",
+   "climates": [
+    "hot-dry"
+   ],
+   "settings": [
+    "livestock"
+   ],
+   "places": [
+    {
+     "country": "IN",
+     "place": "Experimental flock, India",
+     "precision": "sites"
+    }
+   ],
+   "local_names": [
+    {
+     "name": "matka",
+     "language": "Hindi",
+     "note": "earthen pot"
+    }
+   ],
+   "evidence": [
+    "measured"
+   ],
+   "fit": {
+    "humidity": "dry",
+    "water": "some",
+    "control": "owner",
+    "setting": [
+     "livestock"
+    ]
+   },
+   "requires": {
+    "space": "None",
+    "tenure": "None",
+    "materials": "Earthen pots",
+    "skills": "None",
+    "services": "Water"
+   },
+   "labour": "Refilling",
+   "water": "Some",
+   "cost": null,
+   "fails_when": "Water scarcity; pots not refilled.",
+   "uncertain": "A chamber, not a farm; sheep only.",
+   "url": "https://beattheheat.asia/living-knowledge/livestock-pot-water/",
+   "description": "Eighteen rams were divided into control, heat stress and heat stress with earthen pot water groups for one month.",
+   "mechanism": "Cooler drinking water helps animals shed heat.",
+   "benefits": "Less weight loss and better intake in heat (in sheep).",
+   "contraindications": "Clean water.",
+   "who": {
+    "decides": "Livestock keeper",
+    "pays": "Livestock keeper",
+    "maintains": "Household",
+    "benefits": "Animals"
+   },
+   "equity": "Low-cost for smallholders.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert"
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-sheep-pot",
+     "text": "Avishaan rams under heat stress given earthen pot water lost less body weight and had higher intake than heat-stressed rams given ambient water.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "animal",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "sheep-pot"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "rajasthan",
+   "title": "Sociocultural and indigenous practices of rural India in adapting to heat stress: an exploratory descriptive qualitative study",
+   "publisher": "International Health (Oxford University Press)",
+   "url": "https://doi.org/10.1093/inthealth/ihaf153",
+   "doi": "10.1093/inthealth/ihaf153",
+   "pmid": "41450294",
+   "pmcid": "PMC13329950",
+   "published": "2025-12-26 (online)",
+   "design": "Exploratory descriptive qualitative study: 3 focus groups, 11 in-depth and 5 key informant interviews",
+   "licence": "CC BY 4.0",
+   "limits": "Qualitative accounts show what people describe and value, not how common a practice is or whether it lowers temperatures or prevents illness. Some author interpretations (for example that a clay paste helps protect against heat illness) go beyond what was measured."
+  },
+  {
+   "id": "bikaner",
+   "title": "Vernacular Knowledge for Modern Sustainability: Integrating Traditional Construction Practices for Thermal Comfort in Rajasthan",
+   "publisher": "SSRG International Journal of Civil Engineering",
+   "url": "https://doi.org/10.14445/23488352/IJCE-V12I8P105",
+   "doi": "10.14445/23488352/IJCE-V12I8P105",
+   "pmid": null,
+   "pmcid": null,
+   "published": "2025-08-29",
+   "design": "Comparative description of two urban areas of Bikaner (old walled city and planned extension), with a climate-file analysis, a comfort-tool check and a heat-loss calculation",
+   "licence": "CC BY-NC-ND 4.0",
+   "limits": "Cannot isolate the effect of lime plaster or sandstone from building form, courtyards or street layout. The paper treats thermal mass and insulation as one property; they are different. Used here only as documentation that these materials and forms are part of Bikaner's older buildings."
+  },
+  {
+   "id": "churu",
+   "title": "Churu Heat Action Plan",
+   "publisher": "Municipal Council Churu, with NRDC India and Mahila Housing Trust (posted by the Global Heat Health Information Network)",
+   "url": "https://heathealth.info/wp-content/uploads/MHT-Churu-Heat-Action-Plan-compressed.pdf",
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "published": "Undated in the document; posted 27 May 2025",
+   "design": "City heat action plan",
+   "licence": "Not stated",
+   "limits": "Inclusion in a plan is not implementation, funding or a measured result. The plan's descriptions of foods that \"regulate body temperature\" or clothing that \"insulates against hot air\" are the plan's own statements, not evidence."
+  },
+  {
+   "id": "who-heat",
+   "title": "Climate change, heat and health (fact sheet)",
+   "publisher": "World Health Organization",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health",
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "published": null,
+   "design": "Official public health guidance",
+   "licence": "WHO terms of use",
+   "limits": "General guidance, not an assessment of any local practice. Its agreement with a practice is noted only where its own words match."
+  },
+  {
+   "id": "unicef-heat",
+   "title": "Heat wave safety tips",
+   "publisher": "UNICEF East Asia and the Pacific",
+   "url": "https://www.unicef.org/asia-pacific/stories/heat-wave-safety-tips",
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "published": null,
+   "design": "Official guidance for families",
+   "licence": "UNICEF terms of use",
+   "limits": "General guidance; not an assessment of any local practice."
+  },
+  {
+   "id": "wb-unlivable",
+   "title": "Unlivable: What the Urban Heat Island Effect Means for East Asia's Cities",
+   "publisher": "World Bank",
+   "url": "https://www.worldbank.org/en/region/eap/publication/unlivable-what-the-urban-heat-island-effect-means-for-east-asia-s-cities",
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "published": null,
+   "design": "Regional report (summary page)",
+   "licence": "World Bank terms (report CC BY 3.0 IGO)",
+   "limits": "Policy options, not an evaluation of local practices."
+  },
+  {
+   "id": "east-india",
+   "title": "Adaptation to heat stress: a qualitative study from Eastern India",
+   "publisher": "Environmental Research Letters (IOP Publishing)",
+   "url": "https://doi.org/10.1088/1748-9326/ad33d2",
+   "doi": "10.1088/1748-9326/ad33d2",
+   "pmid": null,
+   "pmcid": null,
+   "published": "2024",
+   "design": "Seven structured focus group discussions",
+   "licence": "CC BY 4.0",
+   "limits": "Describes preferences and experiences in one town; no measured temperatures."
+  },
+  {
+   "id": "airwell",
+   "title": "Thermal Performance of Single-Story Air-Welled Terraced House in Malaysia: A Field Measurement Approach",
+   "publisher": "Sustainability (MDPI)",
+   "url": "https://www.mdpi.com/2071-1050/13/1/201",
+   "doi": "10.3390/su13010201",
+   "pmid": null,
+   "pmcid": null,
+   "published": "2020",
+   "design": "Field measurement in one house over six months",
+   "licence": "CC BY 4.0",
+   "limits": "One house; it measures conditions, not occupants' health. The authors conclude the minimum 10% openings rule is less effective than hoped."
+  },
+  {
+   "id": "dhaka-rural",
+   "title": "Indoor Thermal Comfort Condition Analyzing In Naturally Ventilated Rural Houses of Dhaka Region, Bangladesh",
+   "publisher": "Journal of Interior Designing and Regional Planning",
+   "url": "https://doi.org/10.46610/joidrp.2023.v08i02.001",
+   "doi": "10.46610/joidrp.2023.v08i02.001",
+   "pmid": null,
+   "pmcid": null,
+   "published": "2023",
+   "design": "Field investigation and questionnaire survey of three types of naturally ventilated rural houses",
+   "licence": "Not stated",
+   "limits": "Sample and dates are not given in the abstract; full text not reached."
+  },
+  {
+   "id": "jaffna",
+   "title": "Vernacular courtyard as a design strategy for thermal performance in hot dry climate with reference to residential buildings in Jaffna",
+   "publisher": "University of Moratuwa, FARU International Research Conference 2023",
+   "url": "https://doi.org/10.31705/faru.2023.10",
+   "doi": "10.31705/faru.2023.10",
+   "pmid": null,
+   "pmcid": null,
+   "published": "2023",
+   "design": "Literature analysis, typology survey and thermal performance study of two courtyard houses",
+   "licence": "Not stated",
+   "limits": "Conference paper; the abstract does not say whether performance was measured or simulated."
+  },
+  {
+   "id": "palu",
+   "title": "Thermal Performance of Vernacular Stilt House in Palu City",
+   "publisher": "Interdisciplinary Journal and Humanity (INJURITY)",
+   "url": "https://injurity.pusatpublikasi.id/index.php/inj/article/view/180",
+   "doi": "10.58631/injurity.v3i2.180",
+   "pmid": null,
+   "pmcid": null,
+   "published": "2024",
+   "design": "Field measurement in one vernacular stilt house, assessed against the Indonesian comfort standard SNI 03-6572-2001",
+   "licence": "Not stated",
+   "limits": "One house and a short measurement; indoor temperatures varied from room to room with ceiling height, roof shape and openings."
+  },
+  {
+   "id": "simalungun",
+   "title": "Study of Thermal Comfort in Traditional House Buildings (Case Study: Simalungun Traditional House)",
+   "publisher": "International Journal of Architecture and Urbanism",
+   "url": "https://talenta.usu.ac.id/ijau/article/view/6035",
+   "doi": "10.32734/ijau.v5i1.6035",
+   "pmid": null,
+   "pmcid": null,
+   "published": "2021",
+   "design": "Temperature and humidity measurements compared with a building simulation",
+   "licence": "Not stated",
+   "limits": "The abstract reports \"optimal comfort\" without numbers; full text not reached."
+  },
+  {
+   "id": "bd-workers",
+   "title": "Occupational heat risk perceptions and behavioral adaptation strategies among construction and welding workers in Bangladesh",
+   "publisher": "Scientific Reports",
+   "url": "https://doi.org/10.1038/s41598-026-53118-x",
+   "doi": "10.1038/s41598-026-53118-x",
+   "pmid": null,
+   "pmcid": "PMC13381582",
+   "published": "2026",
+   "design": "Cross-sectional survey",
+   "licence": "CC BY-NC-ND",
+   "limits": "Self-reported behaviour; associations, not effects."
+  },
+  {
+   "id": "dhaka-informal",
+   "title": "Comparative study of heat-related symptoms among indoor and outdoor informal workers: A pilot study in Dhaka, Bangladesh",
+   "publisher": "The Journal of Climate Change and Health",
+   "url": "https://doi.org/10.1016/j.joclim.2025.100576",
+   "doi": "10.1016/j.joclim.2025.100576",
+   "pmid": null,
+   "pmcid": "PMC12851249",
+   "published": "2025",
+   "design": "Cross-sectional pilot study with structured interviews",
+   "licence": "CC BY-NC-ND",
+   "limits": "Pilot; self-reported symptoms; recommendations are the authors'."
+  },
+  {
+   "id": "dhaka-older",
+   "title": "Heatwaves and health vulnerabilities of older informal workers in Dhaka, Bangladesh: A qualitative study",
+   "publisher": "Health & Place",
+   "url": "https://doi.org/10.1016/j.healthplace.2026.103677",
+   "doi": "10.1016/j.healthplace.2026.103677",
+   "pmid": "42127528",
+   "pmcid": null,
+   "published": "2026",
+   "design": "Reflexive thematic analysis of 21 in-depth interviews, 4 key informant interviews and 2 focus groups",
+   "licence": "Not open access",
+   "limits": "Abstract only; qualitative."
+  },
+  {
+   "id": "infant-feeding",
+   "title": "A systematic review of hot weather impacts on infant feeding practices in low-and middle-income countries",
+   "publisher": "Frontiers in Pediatrics",
+   "url": "https://doi.org/10.3389/fped.2022.930348",
+   "doi": "10.3389/fped.2022.930348",
+   "pmid": null,
+   "pmcid": "PMC9485728",
+   "published": "2022",
+   "design": "Systematic review (18 studies)",
+   "licence": "CC BY 4.0",
+   "limits": "Few studies; some settings outside Asia."
+  },
+  {
+   "id": "angkor",
+   "title": "Impact of tree canopy cover on the local thermal environments at the Angkor temples of Cambodia",
+   "publisher": "Scientific Reports",
+   "url": "https://doi.org/10.1038/s41598-025-07695-y",
+   "doi": "10.1038/s41598-025-07695-y",
+   "pmid": null,
+   "pmcid": "PMC12215856",
+   "published": "2025",
+   "design": "Temperature measurements at three temples with remote-sensing land cover analysis",
+   "licence": "CC BY-NC-ND",
+   "limits": "Studies stone weathering at monuments, not people's heat exposure; shows how tree cover changes a site's temperatures."
+  },
+  {
+   "id": "sg-shade",
+   "title": "Harnessing street shade to mitigate heat stress: An in-situ parallel investigation under extreme heat conditions in tropical Singapore",
+   "publisher": "Science of the Total Environment",
+   "url": "https://doi.org/10.1016/j.scitotenv.2024.177864",
+   "doi": "10.1016/j.scitotenv.2024.177864",
+   "pmid": "39674147",
+   "pmcid": null,
+   "published": "2025",
+   "design": "Paired measurements (sunlit versus shaded) at 20 sites on one extremely hot afternoon",
+   "licence": "CC BY",
+   "limits": "One afternoon in one district; shade types vary."
+  },
+  {
+   "id": "thatch-shed",
+   "title": "Effect of heat stress amelioration through open-ridge ventilated thatched roof housing on production and reproduction performance of lactating crossbred Jersey cows",
+   "publisher": "Tropical Animal Health and Production",
+   "url": "https://doi.org/10.1007/s11250-021-02574-w",
+   "doi": "10.1007/s11250-021-02574-w",
+   "pmid": "33506432",
+   "pmcid": null,
+   "published": "2021",
+   "design": "Controlled comparison of two shed designs",
+   "licence": "Not open access",
+   "limits": "Animal outcomes; says nothing about the people who tend the animals."
+  },
+  {
+   "id": "sheep-pot",
+   "title": "Effect of drinking earthen pot water on physiological response and behavior of sheep under heat stress",
+   "publisher": "Journal of Thermal Biology",
+   "url": "https://doi.org/10.1016/j.jtherbio.2019.102476",
+   "doi": "10.1016/j.jtherbio.2019.102476",
+   "pmid": "32001019",
+   "pmcid": null,
+   "published": "2020",
+   "design": "Controlled chamber experiment (18 rams, three groups, one month)",
+   "licence": "Not open access",
+   "limits": "Animals in a chamber; not evidence about people."
+  }
+ ]
 }
