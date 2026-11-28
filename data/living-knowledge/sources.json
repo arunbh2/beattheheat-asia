@@ -704,6 +704,280 @@
     "integration of traditional knowledge and ground-level community insights"
    ],
    "batch": "2026-11-living-knowledge"
+  },
+  {
+   "id": "delhi-resettlement",
+   "batch": "2026-11-lk-wave1-india",
+   "title": "Evaluating Housing Health Hazards: Prevalence, Practices and Priorities in Delhi's Informal Settlements",
+   "publisher": "Journal of Urban Health (Springer)",
+   "doi": "10.1007/s11524-020-00442-w",
+   "pmid": "32472433",
+   "pmcid": "PMC7392988",
+   "url": "https://doi.org/10.1007/s11524-020-00442-w",
+   "check_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7392988/fullTextXML",
+   "copies": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7392988/"
+   ],
+   "language": "English (discussions held in Hindi with an interpreter, translated)",
+   "published": "2020-08-01",
+   "issue": "2020, vol. 97, issue 4, pp. 502-518",
+   "fieldwork": "Not stated as dates in the passages used",
+   "design": "Mixed methods: household self-assessment, six focus group discussions by dwelling type, and measurements",
+   "site": "Savda Ghevra resettlement colony, Delhi, India",
+   "climate": "Composite: hot, dry summers and a humid monsoon",
+   "sample": "27 households",
+   "outcomes": "Reported housing hazards, coping practices and priorities; indoor measurements",
+   "limits": "A small, purposive sample in one resettlement colony. Coping practices are what households described; their effect on indoor temperature or health was not tested.",
+   "access": "Full text (Europe PMC, open access)",
+   "licence": "CC BY (as listed by Europe PMC)",
+   "funding": "See the article",
+   "conflicts": "See the article",
+   "corrections": "None found",
+   "kind": "study",
+   "expect": [
+    "applied water or mud to the floor",
+    "slept directly on the ground or outdoors",
+    "occupied the cooler ground floor spaces",
+    "Savda Ghevra",
+    "resettlement colony"
+   ]
+  },
+  {
+   "id": "kolkata-angul",
+   "batch": "2026-11-lk-wave1-india",
+   "title": "Characteristics of Households' Vulnerability to Extreme Heat: An Analytical Cross-Sectional Study from India",
+   "publisher": "International Journal of Environmental Research and Public Health (MDPI)",
+   "doi": "10.3390/ijerph192215334",
+   "pmid": "36430053",
+   "pmcid": "PMC9690422",
+   "url": "https://doi.org/10.3390/ijerph192215334",
+   "check_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9690422/fullTextXML",
+   "copies": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9690422/"
+   ],
+   "language": "English",
+   "published": "2022-11-20",
+   "issue": "2022, vol. 19, issue 22, 15334",
+   "fieldwork": "2020",
+   "design": "Cross-sectional household survey with a heat vulnerability index and logit models, plus qualitative questions",
+   "site": "Kolkata (West Bengal) and Angul (Odisha), India; the authors describe Kolkata as coastal and Angul as hilly",
+   "climate": "Hot and humid (Kolkata); hot, with heat waves (Angul)",
+   "sample": "500 households in each city",
+   "outcomes": "A household heat vulnerability index and the factors associated with it",
+   "limits": "An association in a cross-sectional survey, not an effect: households that sleep on the floor or avoid meat in summer differ in other ways too. The index is the authors' construct, not a health outcome.",
+   "access": "Full text (Europe PMC, open access)",
+   "licence": "CC BY (as listed by Europe PMC)",
+   "funding": "See the article",
+   "conflicts": "See the article",
+   "corrections": "None found",
+   "kind": "study",
+   "expect": [
+    "sleep on the bare floor (as compared with a bed) during hot nights",
+    "more likely to have lower heat vulnerability",
+    "500 households (HHs) each in Angul and Kolkata",
+    "coastal (Kolkata)",
+    "avoid the consumption of nonvegetarian foods during hot summers",
+    "In 2020"
+   ]
+  },
+  {
+   "id": "ahmedabad-slums",
+   "batch": "2026-11-lk-wave1-india",
+   "title": "A cross-sectional, randomized cluster sample survey of household vulnerability to extreme heat among slum dwellers in Ahmedabad, India",
+   "publisher": "International Journal of Environmental Research and Public Health (MDPI)",
+   "doi": "10.3390/ijerph10062515",
+   "pmid": "23778061",
+   "pmcid": "PMC3717750",
+   "url": "https://doi.org/10.3390/ijerph10062515",
+   "check_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3717750/fullTextXML",
+   "copies": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3717750/"
+   ],
+   "language": "English",
+   "published": "2013-06-18",
+   "issue": "2013, vol. 10, issue 6, pp. 2515-2543",
+   "fieldwork": "Summer 2011",
+   "design": "Cross-sectional, randomised cluster sample household survey",
+   "site": "Slum communities in sampled wards of Ahmedabad, Gujarat, India",
+   "climate": "Hot semi-arid",
+   "sample": "300 households",
+   "outcomes": "Self-reported heat symptoms and illness, coping, social connectedness and how warnings were heard",
+   "limits": "Self-reported, from one summer in one city. Shows how warnings travelled and how often neighbours were relied on, not whether that reduced illness.",
+   "access": "Full text (Europe PMC, open access)",
+   "licence": "CC BY (as listed by Europe PMC)",
+   "funding": "See the article",
+   "conflicts": "See the article",
+   "corrections": "None found",
+   "kind": "study",
+   "expect": [
+    "53.3% heard them through others",
+    "98.3% would call on neighbors during an emergency",
+    "78.7% reported having done so in the past",
+    "neighbors checking on each other during heat waves",
+    "300 households"
+   ]
+  },
+  {
+   "id": "gandhinagar-construction",
+   "batch": "2026-11-lk-wave1-india",
+   "title": "Perceived heat stress and health effects on construction workers",
+   "publisher": "Indian Journal of Occupational and Environmental Medicine",
+   "doi": "10.4103/0019-5278.174002",
+   "pmid": "26957814",
+   "pmcid": "PMC4765254",
+   "url": "https://doi.org/10.4103/0019-5278.174002",
+   "check_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4765254/fullTextXML",
+   "copies": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4765254/"
+   ],
+   "language": "English (focus groups in Gujarati and Hindi, translated)",
+   "published": "2015-09-01",
+   "issue": "2015, vol. 19, issue 3, pp. 151-158",
+   "fieldwork": "Summer 2014 and the following winter",
+   "design": "Cross-sectional survey with anthropometric measurements, four focus groups and heat stress measurements at one construction site",
+   "site": "One construction site in Gandhinagar, Gujarat, adjacent to Ahmedabad",
+   "climate": "Hot semi-arid; humid heat in the early hours",
+   "sample": "219 workers surveyed; four focus groups",
+   "outcomes": "Self-reported heat symptoms, prevention practices and measured heat stress",
+   "limits": "One site; workers' own descriptions of what they do. Measured conditions exceeded recommended limits, so these practices did not make the work safe.",
+   "access": "Full text (Europe PMC, open access)",
+   "licence": "CC BY-NC-SA (as listed by Europe PMC)",
+   "funding": "See the article",
+   "conflicts": "See the article",
+   "corrections": "None found",
+   "kind": "study",
+   "expect": [
+    "sprinkling their face with water, resting in the shade",
+    "Restroom has no fan",
+    "Gujarati",
+    "summer 2014"
+   ]
+  },
+  {
+   "id": "telangana-hap",
+   "batch": "2026-11-lk-wave1-india",
+   "title": "Telangana State Heatwave Action Plan 2021",
+   "publisher": "Government of Telangana (posted by the Global Heat Health Information Network)",
+   "url": "https://heathealth.info/wp-content/uploads/ts-heatwave-action-plan-2021-signed-compressed.pdf",
+   "copies": [
+    "research/hap-text/IN-TG-STATE-TG-2021.txt (Common Shade's text copy, used to read the plan)"
+   ],
+   "language": "English",
+   "published": "2021",
+   "design": "State heat wave action plan",
+   "site": "Telangana, India",
+   "climate": "Hot, semi-arid interior",
+   "outcomes": "Assigns summer measures to departments, including drinking water and buttermilk at bus stations for staff and passengers",
+   "limits": "A plan says what departments are to do; it does not show that the measures were delivered or what they achieved.",
+   "access": "Full text (PDF)",
+   "licence": "Not stated",
+   "kind": "plan",
+   "expect": [
+    "chalivendram",
+    "Ranjans",
+    "Adilabad, Nizamabad, Kothagudem and Badrachalam",
+    "through sponsors",
+    "traditional and present technologies",
+    "torani (rice water)"
+   ]
+  },
+  {
+   "id": "karnataka-hap",
+   "batch": "2026-11-lk-wave1-india",
+   "title": "Karnataka State Heat Wave Action Plan 2024-25",
+   "publisher": "Karnataka State Disaster Management Authority (posted by the Global Heat Health Information Network)",
+   "url": "https://heathealth.info/wp-content/uploads/Karnataka-heat-action-plan-.pdf",
+   "copies": [
+    "research/hap-text/IN-KA-STATE-KA-2024-25.txt (Common Shade's text copy, used to read the plan)"
+   ],
+   "language": "English",
+   "published": "2024",
+   "design": "State heat wave action plan",
+   "site": "Karnataka, India",
+   "climate": "Varied: semi-arid north, humid coast",
+   "outcomes": "Long-term measures include collating local coping strategies and vernacular building materials; describes light-coloured roofs as a traditional technique; public advice names homemade drinks",
+   "limits": "Plan statements, not evidence that measures happened or worked.",
+   "access": "Full text (PDF)",
+   "licence": "Not stated",
+   "kind": "plan",
+   "expect": [
+    "Light-colored roofs have been used",
+    "traditional heat management techniques",
+    "collate local coping and adaptation strategies",
+    "vernacular building materials",
+    "torani"
+   ]
+  },
+  {
+   "id": "bhubaneswar-hap",
+   "batch": "2026-11-lk-wave1-india",
+   "title": "Bhubaneswar Heat Stress Action Plan",
+   "publisher": "Bhubaneswar Municipal Corporation (posted by the Global Heat Health Information Network)",
+   "url": "https://heathealth.info/wp-content/uploads/Bhubaneswar-Heat-Action-Plan.pdf",
+   "copies": [
+    "research/hap-text/IN-OD-CITY-BHUBANESWAR-2020.txt (Common Shade's text copy, used to read the plan)"
+   ],
+   "language": "English",
+   "published": "2020",
+   "design": "City heat action plan",
+   "site": "Bhubaneswar, Odisha, India",
+   "climate": "Hot and humid",
+   "outcomes": "Public advice during heat waves, including homemade drinks",
+   "limits": "Advice in a plan, not evidence of use or effect.",
+   "access": "Full text (PDF)",
+   "licence": "Not stated",
+   "kind": "plan",
+   "expect": [
+    "torani (rice water)",
+    "lemon water, buttermilk"
+   ]
+  },
+  {
+   "id": "westbengal-hap",
+   "batch": "2026-11-lk-wave1-india",
+   "title": "Heat Wave Action Plan, West Bengal",
+   "publisher": "Government of West Bengal (posted by the Global Heat Health Information Network)",
+   "url": "https://heathealth.info/wp-content/uploads/Action-plan-heat-Wave-West-Bengal-.pdf",
+   "copies": [
+    "research/hap-text/IN-WB-STATE-WB-2023.txt (Common Shade's text copy, used to read the plan)"
+   ],
+   "language": "English",
+   "published": "2023",
+   "design": "State heat wave action plan",
+   "site": "West Bengal, India",
+   "climate": "Hot and humid",
+   "outcomes": "Public advice during heat waves, including homemade drinks",
+   "limits": "Advice in a plan, not evidence of use or effect.",
+   "access": "Full text (PDF)",
+   "licence": "Not stated",
+   "kind": "plan",
+   "expect": [
+    "torani (rice water)"
+   ]
+  },
+  {
+   "id": "ahmedabad-hap",
+   "batch": "2026-11-lk-wave1-india",
+   "title": "Ahmedabad Heat Action Plan",
+   "publisher": "Amdavad Municipal Corporation (posted by the Global Heat Health Information Network)",
+   "url": "https://heathealth.info/wp-content/uploads/ahmedabad-heat-action-plan-2018.pdf",
+   "copies": [
+    "research/hap-text/IN-GJ-CITY-AHMEDABAD-2019.txt (Common Shade's text copy, used to read the plan)"
+   ],
+   "language": "English",
+   "published": "2018-2019",
+   "design": "City heat action plan",
+   "site": "Ahmedabad, Gujarat, India",
+   "climate": "Hot semi-arid",
+   "outcomes": "Reports cool roof pilots in 2017 and 2018 that applied white lime wash to low-income homes",
+   "limits": "The plan reports the pilots; it does not report measured indoor temperatures for these homes.",
+   "access": "Full text (PDF)",
+   "licence": "Not stated",
+   "kind": "plan",
+   "expect": [
+    "white lime wash to 3,000 low-income homes",
+    "2017 and 2018"
+   ]
   }
  ]
 }

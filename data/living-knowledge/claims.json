@@ -1068,6 +1068,443 @@
     ]
    ],
    "locator": "Abstract"
+  },
+  {
+   "practice": "chalivendram",
+   "sources": [
+    "telangana-hap"
+   ],
+   "id": "c-chali-plan",
+   "text": "Telangana's plan lists drinking water for transport staff and passengers through chalivendrams organised by social organisations during summer.",
+   "status": "policy",
+   "outcome": "policy",
+   "terms": [
+    [
+     "telangana-hap",
+     "chalivendram"
+    ]
+   ],
+   "locator": "Telangana State Heatwave Action Plan 2021, transport corporation measures, item 7"
+  },
+  {
+   "practice": "chalivendram",
+   "sources": [
+    "telangana-hap"
+   ],
+   "id": "c-chali-pots",
+   "text": "The plan asks for earthen pots and Ranjans at offices, workshops, depots and bus stations.",
+   "status": "policy",
+   "outcome": "policy",
+   "terms": [
+    [
+     "telangana-hap",
+     "Ranjans"
+    ]
+   ],
+   "locator": "Telangana State Heatwave Action Plan 2021, transport corporation measures, item 8"
+  },
+  {
+   "practice": "chalivendram",
+   "sources": [
+    "telangana-hap"
+   ],
+   "id": "c-chali-buttermilk",
+   "text": "The plan names buttermilk for passengers at Adilabad, Nizamabad, Kothagudem and Badrachalam, provided through sponsors.",
+   "status": "policy",
+   "outcome": "policy",
+   "terms": [
+    [
+     "telangana-hap",
+     "Adilabad, Nizamabad, Kothagudem and Badrachalam"
+    ],
+    [
+     "telangana-hap",
+     "through sponsors"
+    ]
+   ],
+   "locator": "Telangana State Heatwave Action Plan 2021, transport corporation measures, item 11"
+  },
+  {
+   "practice": "chalivendram",
+   "sources": [
+    "telangana-hap"
+   ],
+   "id": "c-chali-trad",
+   "text": "The plan describes the state as incorporating both traditional and present technologies against heat waves.",
+   "status": "policy",
+   "outcome": "policy",
+   "terms": [
+    [
+     "telangana-hap",
+     "traditional and present technologies"
+    ]
+   ],
+   "locator": "Telangana State Heatwave Action Plan 2021, foreword"
+  },
+  {
+   "practice": "plan-homemade-drinks",
+   "sources": [
+    "bhubaneswar-hap"
+   ],
+   "id": "c-drinks-bbsr",
+   "text": "Bhubaneswar's heat plan advises homemade drinks such as torani (rice water), lemon water and buttermilk.",
+   "status": "guidance",
+   "outcome": "use",
+   "terms": [
+    [
+     "bhubaneswar-hap",
+     "torani (rice water)"
+    ],
+    [
+     "bhubaneswar-hap",
+     "lemon water, buttermilk"
+    ]
+   ],
+   "locator": "Bhubaneswar Heat Stress Action Plan, do's during a heat wave"
+  },
+  {
+   "practice": "plan-homemade-drinks",
+   "sources": [
+    "telangana-hap"
+   ],
+   "id": "c-drinks-tg",
+   "text": "Telangana's state plan gives the same advice, naming torani (rice water).",
+   "status": "guidance",
+   "outcome": "use",
+   "terms": [
+    [
+     "telangana-hap",
+     "torani (rice water)"
+    ]
+   ],
+   "locator": "Telangana State Heatwave Action Plan 2021, public advice"
+  },
+  {
+   "practice": "plan-homemade-drinks",
+   "sources": [
+    "karnataka-hap"
+   ],
+   "id": "c-drinks-ka",
+   "text": "Karnataka's state plan names torani among homemade drinks in its public advice.",
+   "status": "guidance",
+   "outcome": "use",
+   "terms": [
+    [
+     "karnataka-hap",
+     "torani"
+    ]
+   ],
+   "locator": "Karnataka State Heat Wave Action Plan 2024-25, public advice"
+  },
+  {
+   "practice": "plan-homemade-drinks",
+   "sources": [
+    "westbengal-hap"
+   ],
+   "id": "c-drinks-wb",
+   "text": "West Bengal's state plan names torani (rice water) among homemade drinks.",
+   "status": "guidance",
+   "outcome": "use",
+   "terms": [
+    [
+     "westbengal-hap",
+     "torani (rice water)"
+    ]
+   ],
+   "locator": "Heat Wave Action Plan, West Bengal, do's"
+  },
+  {
+   "practice": "floor-wetting",
+   "sources": [
+    "delhi-resettlement"
+   ],
+   "id": "c-floor-delhi",
+   "text": "Residents of Savda Ghevra resettlement colony described applying water or mud to the floor to keep cool.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "delhi-resettlement",
+     "applied water or mud to the floor"
+    ],
+    [
+     "delhi-resettlement",
+     "Savda Ghevra"
+    ],
+    [
+     "delhi-resettlement",
+     "resettlement colony"
+    ]
+   ],
+   "locator": "Results, thermal comfort"
+  },
+  {
+   "practice": "sleeping-cool",
+   "sources": [
+    "delhi-resettlement"
+   ],
+   "id": "c-sleep-delhi",
+   "text": "Delhi resettlement colony residents described sleeping directly on the ground or outdoors and occupying the cooler ground floor spaces.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "delhi-resettlement",
+     "slept directly on the ground or outdoors"
+    ],
+    [
+     "delhi-resettlement",
+     "occupied the cooler ground floor spaces"
+    ]
+   ],
+   "locator": "Results, thermal comfort"
+  },
+  {
+   "practice": "sleeping-cool",
+   "sources": [
+    "kolkata-angul"
+   ],
+   "id": "c-sleep-kol",
+   "text": "In a 2020 survey of 500 households each in Angul and Kolkata, respondents who slept on the bare floor rather than a bed on hot nights were more likely to have lower heat vulnerability scores.",
+   "status": "modelled",
+   "outcome": "association",
+   "terms": [
+    [
+     "kolkata-angul",
+     "sleep on the bare floor (as compared with a bed) during hot nights"
+    ],
+    [
+     "kolkata-angul",
+     "more likely to have lower heat vulnerability"
+    ],
+    [
+     "kolkata-angul",
+     "500 households (HHs) each in Angul and Kolkata"
+    ],
+    [
+     "kolkata-angul",
+     "In 2020"
+    ]
+   ],
+   "locator": "Discussion; Table 3",
+   "restriction": "An association in a cross-sectional survey, not an effect."
+  },
+  {
+   "practice": "sleeping-cool",
+   "sources": [
+    "kolkata-angul"
+   ],
+   "id": "c-sleep-coastal",
+   "text": "The authors describe Kolkata as a coastal city and Angul as hilly.",
+   "status": "observed",
+   "outcome": "setting",
+   "terms": [
+    [
+     "kolkata-angul",
+     "coastal (Kolkata)"
+    ]
+   ],
+   "locator": "Methods, study area"
+  },
+  {
+   "practice": "summer-meat-avoidance",
+   "sources": [
+    "kolkata-angul"
+   ],
+   "id": "c-meat-kol",
+   "text": "In Kolkata and Angul, households that avoid non-vegetarian food during hot summers were more likely to have lower heat vulnerability scores.",
+   "status": "modelled",
+   "outcome": "association",
+   "terms": [
+    [
+     "kolkata-angul",
+     "avoid the consumption of nonvegetarian foods during hot summers"
+    ],
+    [
+     "kolkata-angul",
+     "more likely to have lower heat vulnerability"
+    ]
+   ],
+   "locator": "Discussion; Table 3",
+   "restriction": "An association in a cross-sectional survey; not dietary advice."
+  },
+  {
+   "practice": "neighbour-warnings",
+   "sources": [
+    "ahmedabad-slums"
+   ],
+   "id": "c-neigh-warn",
+   "text": "Of households that heard heat warnings in 2011, 53.3% heard them through others and 46.7% through the media.",
+   "status": "reported",
+   "outcome": "reach",
+   "terms": [
+    [
+     "ahmedabad-slums",
+     "53.3% heard them through others"
+    ],
+    [
+     "ahmedabad-slums",
+     "300 households"
+    ]
+   ],
+   "locator": "Results, section 3.5",
+   "quant": {
+    "value": 53.3,
+    "unit": "% of households that heard warnings",
+    "comparator": "46.7% heard them through the media",
+    "period": "Summer 2011",
+    "setting": "300 slum households, Ahmedabad"
+   }
+  },
+  {
+   "practice": "neighbour-warnings",
+   "sources": [
+    "ahmedabad-slums"
+   ],
+   "id": "c-neigh-call",
+   "text": "98.3% of households said they would call on neighbours in an emergency, and 78.7% had done so.",
+   "status": "reported",
+   "outcome": "reach",
+   "terms": [
+    [
+     "ahmedabad-slums",
+     "98.3% would call on neighbors during an emergency"
+    ],
+    [
+     "ahmedabad-slums",
+     "78.7% reported having done so in the past"
+    ]
+   ],
+   "locator": "Results, section 3.5",
+   "quant": {
+    "value": 98.3,
+    "unit": "% of households",
+    "comparator": "78.7% had called on neighbours in the past",
+    "period": "Summer 2011",
+    "setting": "300 slum households, Ahmedabad"
+   }
+  },
+  {
+   "practice": "neighbour-warnings",
+   "sources": [
+    "ahmedabad-slums"
+   ],
+   "id": "c-neigh-check",
+   "text": "The survey's measure of social connectedness included neighbours checking on each other during heat waves.",
+   "status": "observed",
+   "outcome": "method",
+   "terms": [
+    [
+     "ahmedabad-slums",
+     "neighbors checking on each other during heat waves"
+    ]
+   ],
+   "locator": "Methods and appendix, social connectedness"
+  },
+  {
+   "practice": "site-water-shade",
+   "sources": [
+    "gandhinagar-construction"
+   ],
+   "id": "c-site-practice",
+   "text": "Workers reported drinking a large amount of water, sprinkling their face with water and resting in the shade to prevent heat illness.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "gandhinagar-construction",
+     "sprinkling their face with water, resting in the shade"
+    ],
+    [
+     "gandhinagar-construction",
+     "Gujarati"
+    ]
+   ],
+   "locator": "Results, awareness of preventive measures"
+  },
+  {
+   "practice": "site-water-shade",
+   "sources": [
+    "gandhinagar-construction"
+   ],
+   "id": "c-site-gap",
+   "text": "Workers said the rest room had no fan and was not enough for all workers; heat was measured on site in summer 2014.",
+   "status": "reported",
+   "outcome": "constraint",
+   "terms": [
+    [
+     "gandhinagar-construction",
+     "Restroom has no fan"
+    ],
+    [
+     "gandhinagar-construction",
+     "summer 2014"
+    ]
+   ],
+   "locator": "Results, focus groups; methods"
+  },
+  {
+   "practice": "plan-light-roofs",
+   "sources": [
+    "karnataka-hap"
+   ],
+   "id": "c-roof-ka-trad",
+   "text": "Karnataka's plan states that light-coloured roofs have been used as traditional heat management techniques in India.",
+   "status": "policy",
+   "outcome": "policy",
+   "terms": [
+    [
+     "karnataka-hap",
+     "Light-colored roofs have been used"
+    ],
+    [
+     "karnataka-hap",
+     "traditional heat management techniques"
+    ]
+   ],
+   "locator": "Karnataka State Heat Wave Action Plan 2024-25, cool roofs section"
+  },
+  {
+   "practice": "plan-light-roofs",
+   "sources": [
+    "karnataka-hap"
+   ],
+   "id": "c-roof-ka-collate",
+   "text": "The plan proposes involving the forest department to collate local coping and adaptation strategies and vernacular building materials.",
+   "status": "policy",
+   "outcome": "policy",
+   "terms": [
+    [
+     "karnataka-hap",
+     "collate local coping and adaptation strategies"
+    ],
+    [
+     "karnataka-hap",
+     "vernacular building materials"
+    ]
+   ],
+   "locator": "Karnataka State Heat Wave Action Plan 2024-25, long-term measures"
+  },
+  {
+   "practice": "plan-light-roofs",
+   "sources": [
+    "ahmedabad-hap"
+   ],
+   "id": "c-roof-ahd",
+   "text": "Ahmedabad's plan reports cool roof pilots in 2017 and 2018 that applied white lime wash to 3,000 low-income homes.",
+   "status": "policy",
+   "outcome": "delivery",
+   "terms": [
+    [
+     "ahmedabad-hap",
+     "white lime wash to 3,000 low-income homes"
+    ],
+    [
+     "ahmedabad-hap",
+     "2017 and 2018"
+    ]
+   ],
+   "locator": "Ahmedabad Heat Action Plan, cool roofs"
   }
  ]
 }

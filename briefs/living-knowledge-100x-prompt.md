@@ -284,6 +284,7 @@ Run these across all regions, with their own searches, so architecture papers do
 ## 11. Stop and ask the owner
 
 - Whether and how Africa, or other places outside Asia, appear (section 3, item 5).
+  - Decided by the owner, 28 November 2026: African records go in as full records under "Learning from elsewhere" (region `Elsewhere`). Wave 1 takes breadth first: practices in more Indian states before deeper transfer evidence.
 - Any outreach, review invitation, partnership or payment.
 - Any new dependency, service or paid API.
 - Adopting the CARE principles or TK labels in the published rights statement.
