@@ -1,0 +1,67 @@
+{
+ "_terms": {
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7392988/fullTextXML": {
+   "applied water or mud to the floor": true,
+   "slept directly on the ground or outdoors": true,
+   "occupied the cooler ground floor spaces": true,
+   "Savda Ghevra": true,
+   "resettlement colony": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9690422/fullTextXML": {
+   "sleep on the bare floor (as compared with a bed) during hot nights": true,
+   "more likely to have lower heat vulnerability": true,
+   "500 households (HHs) each in Angul and Kolkata": true,
+   "coastal (Kolkata)": true,
+   "avoid the consumption of nonvegetarian foods during hot summers": true,
+   "In 2020": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3717750/fullTextXML": {
+   "53.3% heard them through others": true,
+   "98.3% would call on neighbors during an emergency": true,
+   "78.7% reported having done so in the past": true,
+   "neighbors checking on each other during heat waves": true,
+   "300 households": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4765254/fullTextXML": {
+   "sprinkling their face with water, resting in the shade": true,
+   "Restroom has no fan": true,
+   "Gujarati": true,
+   "summer 2014": true
+  },
+  "https://heathealth.info/wp-content/uploads/ts-heatwave-action-plan-2021-signed-compressed.pdf": {
+   "chalivendram": true,
+   "Ranjans": true,
+   "Adilabad, Nizamabad, Kothagudem and Badrachalam": true,
+   "through sponsors": true,
+   "traditional and present technologies": true,
+   "torani (rice water)": true
+  },
+  "https://heathealth.info/wp-content/uploads/Karnataka-heat-action-plan-.pdf": {
+   "Light-colored roofs have been used": true,
+   "traditional heat management techniques": true,
+   "collate local coping and adaptation strategies": true,
+   "vernacular building materials": true,
+   "torani": true
+  },
+  "https://heathealth.info/wp-content/uploads/Bhubaneswar-Heat-Action-Plan.pdf": {
+   "torani (rice water)": true,
+   "lemon water, buttermilk": true
+  },
+  "https://heathealth.info/wp-content/uploads/Action-plan-heat-Wave-West-Bengal-.pdf": {
+   "torani (rice water)": true
+  },
+  "https://heathealth.info/wp-content/uploads/ahmedabad-heat-action-plan-2018.pdf": {
+   "white lime wash to 3,000 low-income homes": true,
+   "2017 and 2018": true
+  }
+ },
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7392988/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9690422/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3717750/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4765254/fullTextXML": "OK",
+ "https://heathealth.info/wp-content/uploads/ts-heatwave-action-plan-2021-signed-compressed.pdf": "OK",
+ "https://heathealth.info/wp-content/uploads/Karnataka-heat-action-plan-.pdf": "OK",
+ "https://heathealth.info/wp-content/uploads/Bhubaneswar-Heat-Action-Plan.pdf": "OK",
+ "https://heathealth.info/wp-content/uploads/Action-plan-heat-Wave-West-Bengal-.pdf": "OK",
+ "https://heathealth.info/wp-content/uploads/ahmedabad-heat-action-plan-2018.pdf": "OK"
+}
