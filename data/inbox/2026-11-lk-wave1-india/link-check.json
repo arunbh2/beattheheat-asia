@@ -53,6 +53,19 @@
   "https://heathealth.info/wp-content/uploads/ahmedabad-heat-action-plan-2018.pdf": {
    "white lime wash to 3,000 low-income homes": true,
    "2017 and 2018": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6950623/fullTextXML": {
+   "spreading straws on roof to protect the houses from heat": true,
+   "painting of the house was common in practice": true,
+   "more dependent on water and other traditional cooling mechanisms": true,
+   "wearing wet clothes, covering the roof": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9564637/fullTextXML": {
+   "ponds were common and frequently used by men (significantly more than women) to cool off during the day": true,
+   "No such opportunity existed in the slums": true,
+   "limited privacy": true,
+   "75 km south of Kolkata": true,
+   "130 elderly residents of Kolkata slums and 180 elderly residents of rural villages": true
   }
  },
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7392988/fullTextXML": "OK",
@@ -63,5 +76,7 @@
  "https://heathealth.info/wp-content/uploads/Karnataka-heat-action-plan-.pdf": "OK",
  "https://heathealth.info/wp-content/uploads/Bhubaneswar-Heat-Action-Plan.pdf": "OK",
  "https://heathealth.info/wp-content/uploads/Action-plan-heat-Wave-West-Bengal-.pdf": "OK",
- "https://heathealth.info/wp-content/uploads/ahmedabad-heat-action-plan-2018.pdf": "OK"
+ "https://heathealth.info/wp-content/uploads/ahmedabad-heat-action-plan-2018.pdf": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6950623/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9564637/fullTextXML": "OK"
 }
