@@ -165,6 +165,54 @@ Provide water points for animals and people in rural areas.
 
 Agriculture and livestock · Evidence: Measured in a specified setting · Depends on: Needs the owner of the building or land; needs some water · Documented in India
 
+- [Chalivendrams: summer drinking-water booths kept by social organisations](https://beattheheat.asia/living-knowledge/chalivendram/)
+
+Map shade and water where people work and wait; plant and maintain trees with residents.
+
+Neighbourhoods and shared spaces · Evidence: Policy or plan statement · Depends on: Needs a council, city or authority; needs a lot of water · Documented in India
+
+- [Homemade drinks named in state heat advice: lassi, torani, lemon water and buttermilk](https://beattheheat.asia/living-knowledge/plan-homemade-drinks/)
+
+Support markets and shade for food vendors.
+
+Food and diet · Evidence: Official health guidance or review · Depends on: A household decides; needs no water · Documented in India
+
+- [Wetting floors with water or mud in a Delhi resettlement colony](https://beattheheat.asia/living-knowledge/floor-wetting/)
+
+Site, fill and clean public water points; check water quality.
+
+Water and evaporative practices · Evidence: Community-reported practice · Depends on: A household decides; needs some water · Documented in India
+
+- [Sleeping on the floor or outdoors on hot nights](https://beattheheat.asia/living-knowledge/sleeping-cool/)
+
+Ask in procurement for measured indoor temperatures and maintenance plans; involve residents in design.
+
+Homes and buildings · Evidence: Modelled performance; Observed in the field; Community-reported practice · Depends on: A household decides; needs no water · Documented in India
+
+- [Avoiding meat during the hottest summers (Kolkata and Angul)](https://beattheheat.asia/living-knowledge/summer-meat-avoidance/)
+
+Support markets and shade for food vendors.
+
+Food and diet · Evidence: Modelled performance · Depends on: A household decides; needs no water · Documented in India
+
+- [Hearing heat warnings through neighbours in Ahmedabad's slums](https://beattheheat.asia/living-knowledge/neighbour-warnings/)
+
+Map shade and water where people work and wait; plant and maintain trees with residents.
+
+Neighbourhoods and shared spaces · Evidence: Observed in the field; Community-reported practice · Depends on: Anyone can do it; needs no water · Documented in India
+
+- [Water on the face and rest in shade on a Gujarat building site](https://beattheheat.asia/living-knowledge/site-water-shade/)
+
+Shift public works hours on heat alerts, as some villages already do; keep transport running early and late.
+
+Work and rest · Evidence: Community-reported practice · Depends on: Needs the employer; needs some water · Documented in India
+
+- [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://beattheheat.asia/living-knowledge/plan-light-roofs/)
+
+Ask in procurement for measured indoor temperatures and maintenance plans; involve residents in design.
+
+Homes and buildings · Evidence: Policy or plan statement · Depends on: A household decides; needs no water · Documented in India
+
 This is a targeted evidence scan, not a systematic review, and it is not exhaustive. A practice missing here is not a practice that does not exist. In dangerous heat or if someone shows signs of heat illness, follow official health guidance and seek medical care. Everyday practices are not emergency treatment. Sources and dates are on each practice's page.
 
 ---

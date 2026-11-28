@@ -1,7 +1,7 @@
 ---
 title: "Cooling by evaporation: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/family/evaporative-cooling/
-updated: 2026-10-01
+updated: 2026-11-28
 licence: CC BY 4.0
 ---
 
@@ -22,6 +22,14 @@ One idea, many placesA family groups local versions of one idea so places can le
 **What differs:** For people, use is observed and described; for animals, effects were measured in a chamber with sheep. Animal results do not show any effect for people.
 
 **Test first:** Measure water temperature and water safety in pots in use, in the dry and the humid season.
+
+Common Shade's comparison of the two records' own fields and sources.
+
+- Analogue [Wetting floors with water or mud in a Delhi resettlement colony](https://beattheheat.asia/living-knowledge/floor-wetting/) and [Wet sacks or cloths over doors and windows](https://beattheheat.asia/living-knowledge/wet-screens/)**What matches:** Both wet a surface inside or around the home so evaporation takes heat from the room.
+
+**What differs:** Floors in an urban resettlement colony in Delhi; sacks and cloths over doors and windows in villages in Jodhpur district. Delhi's summer turns humid in the monsoon; the Thar villages are dry, where evaporation works better. The Delhi homes already had damp problems; both effects are described, not measured.
+
+**Test first:** Check humidity and existing damp first; in humid weather or damp homes, wetting surfaces may add discomfort and mould.
 
 Common Shade's comparison of the two records' own fields and sources.
 

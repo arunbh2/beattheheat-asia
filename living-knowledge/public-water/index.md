@@ -111,6 +111,19 @@ Common Shade's suggestion, not a source's recommendation.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
+## Learn from elsewhere
+
+Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
+
+- Analogue [Chalivendrams: summer drinking-water booths kept by social organisations](https://beattheheat.asia/living-knowledge/chalivendram/)
+**What matches:** Both put drinking water within reach of people outdoors in the hot season, run by someone other than the people who drink it.
+
+**What differs:** Telangana's booths are organised by social organisations and named in a state plan for bus stations; in Rajasthan and West Bengal the sources describe village councils, scheme workers and public taps. Both rest on plan statements or reports of use; neither source measures coverage or water safety.
+
+**Test first:** Find out who refills the water, for how many weeks, and whether it is tested, before relying on volunteers in a new place.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Map public water points against where outdoor workers are.

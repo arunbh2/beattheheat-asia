@@ -5,7 +5,7 @@ updated: 2026-11-28
 licence: CC BY 4.0
 ---
 
-> How people have learned to live with heat, and what enables those practices to protect people today. 25 documented practices from South and Southeast Asia, each with its evidence, limits and what it takes to keep it usable.
+> How people have learned to live with heat, and what enables those practices to protect people today. 33 documented practices from South and Southeast Asia, each with its evidence, limits and what it takes to keep it usable.
 
 Living Knowledge
 
@@ -20,27 +20,28 @@ Read this firstThis is a targeted evidence scan, not a systematic review, and it
 ## Ways to explore
 
 - [Clothing and textiles2 records](?domain=clothing)
-- [Homes and buildings8 records](?domain=buildings)
-- [Neighbourhoods and shared spaces4 records](?domain=neighbourhood)
-- [Water and evaporative practices2 records](?domain=water)
-- [Food and diet1 record](?domain=food)
-- [Work and rest3 records](?domain=work)
+- [Homes and buildings10 records](?domain=buildings)
+- [Neighbourhoods and shared spaces6 records](?domain=neighbourhood)
+- [Water and evaporative practices3 records](?domain=water)
+- [Food and diet3 records](?domain=food)
+- [Work and rest4 records](?domain=work)
 - [Care and recovery3 records](?domain=care)
 - [Agriculture and livestock2 records](?domain=agriculture)
 
 ### Families: one idea, many places
 
-- [Cooling by evaporation4 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/evaporative-cooling/)
+- [Cooling by evaporation5 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/evaporative-cooling/)
 - [Light, loose and covering clothing2 local versions](https://beattheheat.asia/living-knowledge/family/light-clothing/)
-- [Earth, lime and thatch in homes3 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/earth-lime-thatch/)
+- [Earth, lime and thatch in homes4 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/earth-lime-thatch/)
 - [Raised houses2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/raised-houses/)
 - [Courtyards and air wells3 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/courtyards-air-wells/)
 - [Shade in shared spaces2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shared-shade/)
-- [Shared drinking water1 local version](https://beattheheat.asia/living-knowledge/family/shared-water/)
+- [Shared drinking water2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shared-water/)
 - [Moving tasks out of the hottest hours2 local versions](https://beattheheat.asia/living-knowledge/family/shifting-time/)
-- [Rest during work1 local version](https://beattheheat.asia/living-knowledge/family/rest-breaks/)
-- [Local ways of passing on heat warnings1 local version](https://beattheheat.asia/living-knowledge/family/local-warning/)
-- [Seasonal food and drink1 local version](https://beattheheat.asia/living-knowledge/family/seasonal-food/)
+- [Rest during work2 local versions](https://beattheheat.asia/living-knowledge/family/rest-breaks/)
+- [Local ways of passing on heat warnings2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/local-warning/)
+- [Sleeping where it is coolest1 local version](https://beattheheat.asia/living-knowledge/family/cool-sleeping/)
+- [Seasonal food and drink3 local versions](https://beattheheat.asia/living-knowledge/family/seasonal-food/)
 - [Home remedies (documented, not recommended)1 local version](https://beattheheat.asia/living-knowledge/family/home-remedies/)
 - [Feeding infants in hot weather1 local version](https://beattheheat.asia/living-knowledge/family/infant-feeding/)
 - [Shelter and cooling for livestock1 local version](https://beattheheat.asia/living-knowledge/family/animal-shelter/)
@@ -49,7 +50,7 @@ Read this firstThis is a targeted evidence scan, not a systematic review, and it
 
 ## Browse the practices
 
-25 practices with every claim checked against its source.
+33 practices with every claim checked against its source.
 
 Clothing and textilesTraditional or inherited practiceDry heatHumid heat
 
@@ -350,6 +351,102 @@ In a chamber experiment, heat-stressed sheep given cooler earthen-pot water lost
 Evidence Measured in a specified setting
 
 [Read the record](https://beattheheat.asia/living-knowledge/livestock-pot-water/)
+
+Neighbourhoods and shared spacesLocal adaptationDry heat
+
+### [Chalivendrams: summer drinking-water booths kept by social organisations](https://beattheheat.asia/living-knowledge/chalivendram/)
+
+Bus stations and depots across Telangana (state plan)
+
+Telangana's heat wave plan relies on chalivendrams, drinking-water booths organised by social organisations in summer, alongside piped and purified water at bus stations, and asks for earthen pots at workplaces. It also names buttermilk for passengers in hot towns, through sponsors. The plan says what is to be done, not what was delivered.
+
+Evidence Policy or plan statement
+
+[Read the record](https://beattheheat.asia/living-knowledge/chalivendram/)
+
+Food and dietTraditional or inherited practiceDry heatHumid heat
+
+### [Homemade drinks named in state heat advice: lassi, torani, lemon water and buttermilk](https://beattheheat.asia/living-knowledge/plan-homemade-drinks/)
+
+Bhubaneswar, Odisha (city plan); Telangana (state plan); Karnataka (state plan); West Bengal (state plan)
+
+Heat plans for Bhubaneswar, Telangana, Karnataka and West Bengal advise using oral rehydration solution and homemade drinks such as lassi, torani (rice water), lemon water and buttermilk. This is official advice in the plans; it does not measure how many people use these drinks or what they do.
+
+Evidence Official health guidance or review
+
+[Read the record](https://beattheheat.asia/living-knowledge/plan-homemade-drinks/)
+
+Water and evaporative practicesLocal adaptationDry heatHot nights
+
+### [Wetting floors with water or mud in a Delhi resettlement colony](https://beattheheat.asia/living-knowledge/floor-wetting/)
+
+Savda Ghevra resettlement colony, Delhi
+
+Households in a Delhi resettlement colony described applying water or mud to the floor to keep cool, along with bathing often, staying on the ground floor and using fans and coolers. It is what residents describe; its effect was not measured.
+
+Evidence Community-reported practice
+
+[Read the record](https://beattheheat.asia/living-knowledge/floor-wetting/)
+
+Homes and buildingsLocal adaptationHot nightsHumid heatDry heat
+
+### [Sleeping on the floor or outdoors on hot nights](https://beattheheat.asia/living-knowledge/sleeping-cool/)
+
+Savda Ghevra resettlement colony, Delhi; Kolkata; Angul
+
+In a Delhi resettlement colony people slept directly on the ground or outdoors, on terraces or the street, and moved to cooler ground floor rooms. In a survey of 1,000 households in Kolkata and Angul, households that slept on the bare floor on hot nights were more likely to score lower on a heat vulnerability index. That is an association, not proof that sleeping on the floor protects.
+
+Evidence Modelled performanceObserved in the fieldCommunity-reported practice
+
+[Read the record](https://beattheheat.asia/living-knowledge/sleeping-cool/)
+
+Food and dietLocal adaptationHumid heatDry heat
+
+### [Avoiding meat during the hottest summers (Kolkata and Angul)](https://beattheheat.asia/living-knowledge/summer-meat-avoidance/)
+
+Kolkata; Angul
+
+In Kolkata and Angul, some households avoid meat and other non-vegetarian food during extreme summers. Those households were more likely to score lower on the study's heat vulnerability index. The study does not show that the diet change itself lowers risk.
+
+Evidence Modelled performance
+
+[Read the record](https://beattheheat.asia/living-knowledge/summer-meat-avoidance/)
+
+Neighbourhoods and shared spacesLocal adaptationDry heat
+
+### [Hearing heat warnings through neighbours in Ahmedabad's slums](https://beattheheat.asia/living-knowledge/neighbour-warnings/)
+
+Slum communities in sampled wards of Ahmedabad
+
+In a survey of 300 slum households in Ahmedabad in summer 2011, most households heard heat warnings, and more heard them from other people than from the media. Nearly all said they would call on neighbours in an emergency, and most had done so. Word of mouth carried the city's warnings; the study does not show that it reduced illness.
+
+Evidence Observed in the fieldCommunity-reported practice
+
+[Read the record](https://beattheheat.asia/living-knowledge/neighbour-warnings/)
+
+Work and restLocal adaptationDry heatHumid heat
+
+### [Water on the face and rest in shade on a Gujarat building site](https://beattheheat.asia/living-knowledge/site-water-shade/)
+
+A construction site in Gandhinagar, adjacent to Ahmedabad
+
+Construction workers at a site in Gandhinagar described drinking a lot of water, sprinkling water on their faces and resting in the shade to prevent heat illness. Measured heat at the site exceeded recommended limits in summer, and workers said the rest room had no fan, so these practices did not make the work safe on their own.
+
+Evidence Community-reported practice
+
+[Read the record](https://beattheheat.asia/living-knowledge/site-water-shade/)
+
+Homes and buildingsTraditional or inherited practiceDry heatHumid heat
+
+### [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://beattheheat.asia/living-knowledge/plan-light-roofs/)
+
+Karnataka (state plan); Low-income homes in Ahmedabad (city pilots)
+
+Karnataka's heat plan describes light-coloured roofs as a traditional heat management technique in India and proposes collating local coping strategies and vernacular building materials. Ahmedabad's plan reports pilots in 2017 and 2018 that applied white lime wash to 3,000 low-income homes. Neither plan reports measured indoor temperatures for these homes.
+
+Evidence Policy or plan statement
+
+[Read the record](https://beattheheat.asia/living-knowledge/plan-light-roofs/)
 
 ## Limits of this repository
 
