@@ -160,12 +160,27 @@
   },
   "https://www.ghcf.co.in/wp-content/uploads/2026/06/GHCF-2026_Proceedings_web-optimised.pdf": {
    "integration of traditional knowledge and ground-level community insights": true
+  },
+  "https://api.crossref.org/works/10.3390/su13010201": {
+   "air-well": true,
+   "six-month duration": true,
+   "27.48": true,
+   "30.92": true,
+   "less effective": true
+  },
+  "https://api.crossref.org/works/10.46610/joidrp.2023.v08i02.001": {
+   "double-heightened mud home": true
+  },
+  "https://api.crossref.org/works/10.58631/injurity.v3i2.180": {
+   "outdoor air temperature peak is 36.8": true,
+   "indoor peak temperature on the 1st floor reached 32": true,
+   "Hobo": true
   }
  },
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13329950/fullTextXML": "OK",
  "https://www.internationaljournalssrg.org/IJCE/2025/Volume12-Issue8/IJCE-V12I8P105.pdf": "OK",
  "https://niua.in/intranet/sites/default/files/2853.pdf": "OK",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11549107/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11549107/fullTextXML": "FAIL",
  "https://heathealth.info/wp-content/uploads/MHT-Churu-Heat-Action-Plan-compressed.pdf": "OK",
  "https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health": "OK",
  "https://www.unicef.org/asia-pacific/stories/heat-wave-safety-tips": "OK",
@@ -189,5 +204,8 @@
  "https://doi.org/10.1016/j.scitotenv.2024.177864": "REDIRECT",
  "https://doi.org/10.1007/s11250-021-02574-w": "REDIRECT",
  "https://doi.org/10.1016/j.jtherbio.2019.102476": "REDIRECT",
- "https://www.ghcf.co.in/wp-content/uploads/2026/06/GHCF-2026_Proceedings_web-optimised.pdf": "OK"
+ "https://www.ghcf.co.in/wp-content/uploads/2026/06/GHCF-2026_Proceedings_web-optimised.pdf": "OK",
+ "https://api.crossref.org/works/10.3390/su13010201": "OK",
+ "https://api.crossref.org/works/10.46610/joidrp.2023.v08i02.001": "OK",
+ "https://api.crossref.org/works/10.58631/injurity.v3i2.180": "OK"
 }
