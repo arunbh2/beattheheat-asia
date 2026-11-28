@@ -15711,6 +15711,48 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-11-28",
+   "source": "Europe PMC REST search (OPEN_ACCESS:y), gap-state spot checks",
+   "note": "No eligible source found: hits were microbiology, clinical or nutrition papers that do not link the food or house to heat.",
+   "queries": [
+    {
+     "band": "gap",
+     "name": "pakhala AND (summer OR heat)",
+     "query": "pakhala AND (summer OR heat)",
+     "hits": 6,
+     "top": []
+    },
+    {
+     "band": "gap",
+     "name": "(\"neer mor\" OR \"neermor\" OR \"spiced buttermilk\") AND (summer OR heat)",
+     "query": "(\"neer mor\" OR \"neermor\" OR \"spiced buttermilk\") AND (summer OR heat)",
+     "hits": 4,
+     "top": []
+    },
+    {
+     "band": "gap",
+     "name": "sattu AND (summer OR heat)",
+     "query": "sattu AND (summer OR heat)",
+     "hits": 25,
+     "top": []
+    },
+    {
+     "band": "gap",
+     "name": "(\"thatch\" OR \"thatched\") AND (Assam OR Tripura OR Bihar OR \"Uttar Pradesh\") AND heat",
+     "query": "(\"thatch\" OR \"thatched\") AND (Assam OR Tripura OR Bihar OR \"Uttar Pradesh\") AND heat",
+     "hits": 29,
+     "top": []
+    },
+    {
+     "band": "gap",
+     "name": "(\"Kerala\") AND (heatwave OR \"heat wave\" OR \"heat stress\") AND (workers OR coping)",
+     "query": "(\"Kerala\") AND (heatwave OR \"heat wave\" OR \"heat stress\") AND (workers OR coping)",
+     "hits": 80,
+     "top": []
+    }
+   ]
   }
  ]
 }

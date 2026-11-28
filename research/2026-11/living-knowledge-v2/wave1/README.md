@@ -1,0 +1,29 @@
+# Wave 1: India in depth (first pass, November 2026)
+
+Breadth first, the owner's choice (28 November 2026): practices in more Indian states before deeper transfer evidence.
+
+## Searches
+- Europe PMC, open access only: two logged runs (20 broad and 14 targeted queries by heat band and state). `search.js` (and `search.js 2`).
+- OpenAlex, open access only: one logged run of 30 queries. `openalex.js`.
+- The repository's own heat action plan texts (`research/hap-text/`), read for local practices with their exact wording.
+- All runs are in `search-log.json`. Hits are leads; a practice reaches the site only through records, staging and `verify-sources.yml` (batch `2026-11-lk-wave1-india`).
+
+## What was read and used
+Nine sources, each read in full: four open-access studies (Delhi resettlement colony; Kolkata and Angul household survey; Ahmedabad slum survey; Gandhinagar construction site) and five plans (Telangana, Karnataka, Bhubaneswar, West Bengal, Ahmedabad).
+
+## Practices drafted (8)
+chalivendram (Telangana), plan-homemade-drinks (Odisha, Telangana, Karnataka, West Bengal), floor-wetting (Delhi), sleeping-cool (Delhi; Kolkata, coastal as the source states; Angul), summer-meat-avoidance (Kolkata, Angul), neighbour-warnings (Gujarat), site-water-shade (Gujarat), plan-light-roofs (Karnataka, Gujarat). New family: cool-sleeping. Four analogue links to first-edition records.
+
+## Read and not used
+- Tamil Nadu rural women and heat (PMC13440180): coping strategies are named only as generic behaviours from cited literature, not as the study's findings.
+- Heat in Pregnancy India qualitative protocol (PMC13125996): a protocol; no findings yet. Revisit when results are published.
+- Coastal West Bengal livestock farmers (PMC12830859): the heat practice named is electric fans, not a local practice.
+- Kerala dairy farm (PMC13461177): a commercial farm's engineered cooling system, not a local practice.
+- Sundarbans food and nutrition (PMC13285281): panta bhat is described as a daily staple, not linked to heat by the source.
+- Bhil and Bhilala vulnerability (PMC11868570): perceptions of heat, no practices.
+
+## Not reachable from this session
+Several Indian government and institutional hosts (NIDM, NDMA, state disaster authorities, Shodhganga, the Indian Journal of Traditional Knowledge) and some publishers (MDPI, ScienceDirect, Taylor & Francis) refused or did not answer this session's network. Leads there include the Population Council's community assessment of heatwaves in Odisha (2018), Kerala traditional house thermal studies, laterite masonry in coastal Karnataka and Nagpur's heat marginalisation study. They need a reading route (Europe PMC copy, Crossref abstract or a GitHub-side fetch) before any claim.
+
+## Biggest gaps after this pass
+Kerala, Tamil Nadu, coastal Andhra Pradesh, the Konkan and Mumbai, Bihar, Uttar Pradesh, Punjab and Haryana, and the whole northeast have no public practice yet. Hot-dry Kutch (bhunga) and Rajasthan beyond Jodhpur and Bikaner are also still open. Local-language searches have not started.
