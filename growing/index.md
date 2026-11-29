@@ -1,11 +1,11 @@
 ---
 title: "Watch Common Shade grow"
 url: https://beattheheat.asia/growing/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 96 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 97 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,11 +13,49 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-96 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 3 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
+97 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 3 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
 ## Updates, newest first
+
+Tool improved · Practical measures
+
+### Living Knowledge across India, and what lets people use a practice
+
+Added 29 November 2026 · Feature published 29 November 2026
+
+Why it matters our readingLiving Knowledge now reaches eight Indian states, from summer water booths in Telangana to straw on slum roofs in Odisha and tree-shade rest at West Bengal brickfields. Each record says who can use a practice, as its sources show, and a new page reads across every record for the conditions that decide it: toilets and privacy, pay during rest, secure tenure, and who does the household work and care.
+
+- India
+- South and Southeast Asia
+- Workers in heat-exposed jobs
+- Women whose livelihoods are held back by unequal access
+- Cool by design
+- Heat-safe work
+
+ReviewFifteen new sources were checked on GitHub with every term found. Who can use a practice is recorded only where a source describes it, each line tied to one of the record's own checked claims; grouping a line under a condition is labelled an editorial reading. Every record carries an editorial reading only; no community, second-coder or expert review has been done.. 15 checked · 15 confirmed.
+
+What it took to add this
+
+- **The question.** Which local practices for living with heat are documented across India's states, and what do the sources say decides whether women, older people, informal workers and households in informal settlements can use them?
+- **The search.** 15 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 15 confirmed.
+
+- **What is still open.** Kerala, coastal Andhra Pradesh, the Konkan and Mumbai, Bihar, Uttar Pradesh, Punjab and Haryana, the northeast and Kutch; searches in local languages; any study that measures what changes for a group when a condition such as toilets or paid rest changes.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-lk-wave1-india/link-check.json)
+
+How it connects
+
+- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · from the site's records
+The conditions page sets out what the sources say lets workers rest, drink and keep earning while they protect themselves.
+
+[What lets people use a practice](https://beattheheat.asia/living-knowledge/conditions/)
+[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Living%20Knowledge%20across%20India%2C%20and%20what%20lets%20people%20use%20a%20practice&ref=g-living-knowledge-india#way-share)
 
 Tool improved · Institutions and plans
 
@@ -112,14 +150,14 @@ Why it matters our readingEarthen water pots, mud and thatch roofs, cooking at t
 - Cool by design
 - Heat action plans
 
-ReviewA targeted evidence scan, not a systematic review: logged searches of Europe PMC and Crossref by domain and region, official pages from WHO, UNICEF, UNFPA and the World Bank, and five seed sources appraised one by one. Twenty-eight sources were checked on GitHub; three abstracts were read through Crossref after journal pages refused the checker, and all 53 claims passed. No community, organisation or expert was contacted, and an attribution in the brief could not be verified and was left out.. 28 checked · 27 confirmed · 4 not confirmed, each recorded.
+ReviewA targeted evidence scan, not a systematic review: logged searches of Europe PMC and Crossref by domain and region, official pages from WHO, UNICEF, UNFPA and the World Bank, and five seed sources appraised one by one. Twenty-eight sources were checked on GitHub; three abstracts were read through Crossref after journal pages refused the checker, and all 53 claims passed. No community, organisation or expert was contacted, and an attribution in the brief could not be verified and was left out.. 28 checked · 29 confirmed · 4 not confirmed, each recorded.
 
 What it took to add this
 
 - **The question.** What would allow a valuable local practice to remain usable as heat intensifies, and who needs to support that?
 - **The search.** 28 sources were gathered for checking.
 
-- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 27 confirmed, and 4 could not be (1 blocked automated reading, 2 did not respond, 1 did not show the expected text).
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 29 confirmed, and 4 could not be (1 blocked automated reading, 2 did not respond, 1 did not show the expected text).
 - **What we set aside.** 51 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Local-language searches; traditional houses in Malaysia, Indonesia and the Philippines in journals not read in full; measured effects of any local practice on people's heat strain; findings on women's adaptation in pregnancy; community and expert review.

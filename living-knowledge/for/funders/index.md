@@ -237,6 +237,60 @@ Fund the enabling costs (materials, labour, maintenance, water) and an evaluatio
 
 Work and rest · Evidence: Observed in the field · Depends on: Needs the employer; needs some water · Documented in India
 
+- [Trees shading tin-roofed homes in coastal Chakaria](https://beattheheat.asia/living-knowledge/homestead-shade-chakaria/)
+
+Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+
+Neighbourhoods and shared spaces · Evidence: Measured in a specified setting; An author's interpretation, not evidence · Depends on: A household decides; needs some water · Documented in Bangladesh
+
+- [Head cover, wet towels and shade among rickshaw pullers in Chattogram](https://beattheheat.asia/living-knowledge/rickshaw-wet-towels/)
+
+Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+
+Work and rest · Evidence: Community-reported practice; An author's interpretation, not evidence · Depends on: Anyone can do it; needs little water · Documented in Bangladesh
+
+- ['West open' houses that catch the sea breeze in Karachi](https://beattheheat.asia/living-knowledge/west-open-karachi/)
+
+Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+
+Homes and buildings · Evidence: Observed in the field; Community-reported practice · Depends on: Needs the owner of the building or land; needs no water · Documented in Pakistan
+
+- [Lemonade and lassi in a Karachi squatter settlement](https://beattheheat.asia/living-knowledge/karachi-lemonade-lassi/)
+
+Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+
+Food and diet · Evidence: Community-reported practice · Depends on: A household decides; needs some water · Documented in Pakistan
+
+- [Summer nights on rooftops and lawns, and tree shade by day, in Faisalabad's low-income neighbourhoods](https://beattheheat.asia/living-knowledge/faisalabad-rooftop-nights/)
+
+Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+
+Homes and buildings · Evidence: Measured in a specified setting; Community-reported practice · Depends on: A household decides; needs no water · Documented in Pakistan
+
+- [Wind catchers, courtyards and thick walls in rural Pakistan, and a trial to retrofit homes in Matiari](https://beattheheat.asia/living-knowledge/sindh-vernacular-retrofit/)
+
+Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+
+Homes and buildings · Evidence: Policy or plan statement; An author's interpretation, not evidence · Depends on: Needs the owner of the building or land; needs some water · Documented in Pakistan
+
+- [Umbrellas, shade and shifted hours among farmers in Nepal's Terai](https://beattheheat.asia/living-knowledge/terai-farm-hours/)
+
+Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+
+Agriculture and livestock · Evidence: Community-reported practice · Depends on: A household decides; needs little water · Documented in Nepal
+
+- [Drinking water through the working day in Sri Lanka's dry-zone farming villages](https://beattheheat.asia/living-knowledge/lk-dryzone-water/)
+
+Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+
+Water and evaporative practices · Evidence: Observed in the field; Community-reported practice · Depends on: Needs a council, city or authority; needs a lot of water · Documented in Sri Lanka
+
+- [Light wells and open windows in Colombo's low-income high-rises, closed for privacy](https://beattheheat.asia/living-knowledge/colombo-lightwells-privacy/)
+
+Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+
+Homes and buildings · Evidence: Observed in the field; Community-reported practice · Depends on: Needs the owner of the building or land; needs no water · Documented in Sri Lanka
+
 This is a targeted evidence scan, not a systematic review, and it is not exhaustive. A practice missing here is not a practice that does not exist. In dangerous heat or if someone shows signs of heat illness, follow official health guidance and seek medical care. Everyday practices are not emergency treatment. Sources and dates are on each practice's page.
 
 ---

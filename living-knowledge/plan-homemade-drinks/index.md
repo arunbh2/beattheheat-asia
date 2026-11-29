@@ -126,6 +126,19 @@ Common Shade's suggestion, not a source's recommendation.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
+## Learn from elsewhere
+
+Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
+
+- Analogue [Lemonade and lassi in a Karachi squatter settlement](https://beattheheat.asia/living-knowledge/karachi-lemonade-lassi/)
+**What matches:** Both name lassi and lemon drinks for hot weather.
+
+**What differs:** In Karachi, residents of a squatter settlement describe the drinks themselves; in India, state and city plans recommend them. Karachi's residents also said plain water is enough when it is available, and water came only with electricity.
+
+**Test first:** Check whether households have safe water and electricity to make these drinks before repeating the advice.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Do households in each state use these drinks in heat waves, and does the advice change fluid intake?

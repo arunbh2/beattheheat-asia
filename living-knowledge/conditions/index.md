@@ -37,6 +37,22 @@ In the site's equity taxonomy: [Water, sanitation and privacy](https://beatthehe
 
 [Carrying water to work, and the toilets that decide whether women drink it](https://beattheheat.asia/living-knowledge/work-water-bottles/) · Practice documented in India · Community-reported practice. From claim: About 23% of women said they would drink more if toilet access improved.
 
+- People in slums and informal settlements The source names what lets this group use itIn this low-income area, scarce water and electricity ruled out bathing and air conditioning as advice, leaving low-energy measures like a breeze-facing home.
+
+['West open' houses that catch the sea breeze in Karachi](https://beattheheat.asia/living-knowledge/west-open-karachi/) · Practice documented in Pakistan · Community-reported practice. From claim: Bathing and air conditioners were removed from the trial's advice because of electric and water scarcity in the community.
+
+- People in slums and informal settlements The source names what lets this group use itResidents of the squatter settlement carried water from neighbouring areas and stored it when supply failed.
+
+[Lemonade and lassi in a Karachi squatter settlement](https://beattheheat.asia/living-knowledge/karachi-lemonade-lassi/) · Practice documented in Pakistan · Community-reported practice. From claim: A woman resident described bringing water from neighbouring areas and storing it when the supply failed.
+
+- Informal and outdoor workers The source names what lets this group use itCost, limited supply and travel time decided whether farming households could use safer water.
+
+[Drinking water through the working day in Sri Lanka's dry-zone farming villages](https://beattheheat.asia/living-knowledge/lk-dryzone-water/) · Practice documented in Sri Lanka · Observed in the field. From claim: Consistent use of improved water sources, such as reverse osmosis filters, was hindered by cost, limited availability and travel time, with RO water ranging from free to 500 Sri Lankan rupees per 20 litres.
+
+- People in slums and informal settlements The source shows limits for this groupResettled low-income households close windows facing corridors for privacy and security, losing natural airflow.
+
+[Light wells and open windows in Colombo's low-income high-rises, closed for privacy](https://beattheheat.asia/living-knowledge/colombo-lightwells-privacy/) · Practice documented in Sri Lanka · Community-reported practice. From claim: Residents close windows for privacy and use fans and lights for light and ventilation; windows facing corridors give up natural light and airflow in exchange for security and privacy.
+
 ## Income that does not stop when people protect themselves
 
 In the site's equity taxonomy: [Earnings protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
@@ -56,6 +72,10 @@ In the site's equity taxonomy: [Earnings protection](https://beattheheat.asia/he
 ## Time and a place to rest at work
 
 In the site's equity taxonomy: [Work-rest coverage](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+
+- Informal and outdoor workers The source shows limits for this groupWelding work tied to fixed stations, equipment and safety gear leaves fewer chances to rest than building-site work, as the authors describe.
+
+[Regular breaks during work](https://beattheheat.asia/living-knowledge/rest-breaks/) · Practice documented in Bangladesh · An author's interpretation, not evidence. From claim: The authors describe welding tasks as often tied to fixed locations, equipment and safety requirements that may limit movement and adaptive options.
 
 - Informal and outdoor workers The source shows limits for this groupThe rest room had no fan and was too small for all workers, and measured heat stayed above recommended limits.
 
@@ -82,6 +102,10 @@ In the site's equity taxonomy: [Tenant protections](https://beattheheat.asia/hea
 - Women and girls The source shows limits for this groupAfter work, men rested while women cooked and cared for children.
 
 [Resting in tree shade at West Bengal brickfields, and who gets to rest after work](https://beattheheat.asia/living-knowledge/brickfield-rest/) · Practice documented in India · Observed in the field. From claim: After work, male workers went back to rest, but female workers had to look after their children and cook for their families.
+
+- Women and girls The source shows this group using itA mother described making lemonade for her children after school; the work of preparing drinks is described as hers.
+
+[Lemonade and lassi in a Karachi squatter settlement](https://beattheheat.asia/living-knowledge/karachi-lemonade-lassi/) · Practice documented in Pakistan · Community-reported practice. From claim: A mother described making lemonade for her children once they are back home from school.
 
 ## Hearing about heat in time
 
@@ -126,6 +150,22 @@ Each cell names the practices whose sources tie that group to that condition. An
 - Informal and outdoor workers The source shows this group using itSalt pan workers bring their own bottles and refill them at work.
 
 [Carrying water to work, and the toilets that decide whether women drink it](https://beattheheat.asia/living-knowledge/work-water-bottles/) · Practice documented in India · Observed in the field. From claim: At seven salt pans in Marakkanam and Vedharanyam, workers brought water bottles from home and could refill them at the workplace; there were no shaded areas to rest.
+
+- Informal and outdoor workers The source shows limits for this groupOnly 27 of 399 informal transport workers limited work to cooler hours.
+
+[Head cover, wet towels and shade among rickshaw pullers in Chattogram](https://beattheheat.asia/living-knowledge/rickshaw-wet-towels/) · Practice documented in Bangladesh · Community-reported practice. From claim: Only 27 of 399 pullers (6.77%) limited work to cooler hours, and 7 (1.75%) had planted trees.
+
+- People in slums and informal settlements The source shows this group using itDescribed in low-income communities whose homes are congested, poorly ventilated and exposed to the sun.
+
+[Summer nights on rooftops and lawns, and tree shade by day, in Faisalabad's low-income neighbourhoods](https://beattheheat.asia/living-knowledge/faisalabad-rooftop-nights/) · Practice documented in Pakistan · Community-reported practice. From claim: In five low-income communities of Faisalabad, customary heat mitigation included spending summer nights outside on lawns or the rooftops and remaining under tree shade outside the homes during peak hot hours.
+
+- Informal and outdoor workers The source shows limits for this groupFarm households hired extra labourers on hot days; the source records their lower productivity but not whether their hours were shifted.
+
+[Umbrellas, shade and shifted hours among farmers in Nepal's Terai](https://beattheheat.asia/living-knowledge/terai-farm-hours/) · Practice documented in Nepal · Community-reported practice. From claim: Many respondents regularly hired additional labourers to get work done on hot days.
+
+- Women and girls The source shows limits for this groupWomen reported drinking less water each day than men and carried a greater heat stress and dehydration burden; the source does not say why.
+
+[Drinking water through the working day in Sri Lanka's dry-zone farming villages](https://beattheheat.asia/living-knowledge/lk-dryzone-water/) · Practice documented in Sri Lanka · Community-reported practice. From claim: In farming villages of North Central Province, women reported lower daily water intake than men, and the authors found a greater heat stress and dehydration burden among women.
 
 ## Decisions that need evidence
 

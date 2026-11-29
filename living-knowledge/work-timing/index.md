@@ -133,6 +133,19 @@ Common Shade's suggestion, not a source's recommendation.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
+## Learn from elsewhere
+
+Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
+
+- Analogue [Umbrellas, shade and shifted hours among farmers in Nepal's Terai](https://beattheheat.asia/living-knowledge/terai-farm-hours/)
+**What matches:** Both move outdoor work to early morning and evening on hot days.
+
+**What differs:** Terai farm households set their own hours and hire labourers; the earlier record includes employed and informal workers whose hours others set. Both rest on reports; neither measured heat exposure.
+
+**Test first:** Find out whether hired workers' hours change along with the owners' before counting shifted hours as protection for everyone.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Do hour shifts keep earnings whole? Do they reduce heat illness?

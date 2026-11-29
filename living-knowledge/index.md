@@ -5,7 +5,7 @@ updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
-> How people have learned to live with heat, and what enables those practices to protect people today. 37 documented practices from South and Southeast Asia, each with its evidence, limits and what it takes to keep it usable.
+> How people have learned to live with heat, and what enables those practices to protect people today. 46 documented practices from South and Southeast Asia, each with its evidence, limits and what it takes to keep it usable.
 
 Living Knowledge
 
@@ -20,13 +20,13 @@ Read this firstThis is a targeted evidence scan, not a systematic review, and it
 ## Ways to explore
 
 - [Clothing and textiles2 records](?domain=clothing)
-- [Homes and buildings11 records](?domain=buildings)
-- [Neighbourhoods and shared spaces6 records](?domain=neighbourhood)
-- [Water and evaporative practices4 records](?domain=water)
-- [Food and diet3 records](?domain=food)
-- [Work and rest6 records](?domain=work)
+- [Homes and buildings15 records](?domain=buildings)
+- [Neighbourhoods and shared spaces7 records](?domain=neighbourhood)
+- [Water and evaporative practices5 records](?domain=water)
+- [Food and diet4 records](?domain=food)
+- [Work and rest7 records](?domain=work)
 - [Care and recovery3 records](?domain=care)
-- [Agriculture and livestock2 records](?domain=agriculture)
+- [Agriculture and livestock3 records](?domain=agriculture)
 
 ### Families: one idea, many places
 
@@ -34,24 +34,25 @@ Read this firstThis is a targeted evidence scan, not a systematic review, and it
 - [Light, loose and covering clothing2 local versions](https://beattheheat.asia/living-knowledge/family/light-clothing/)
 - [Earth, lime and thatch in homes5 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/earth-lime-thatch/)
 - [Raised houses2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/raised-houses/)
-- [Courtyards and air wells3 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/courtyards-air-wells/)
-- [Shade in shared spaces2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shared-shade/)
+- [Courtyards and air wells4 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/courtyards-air-wells/)
+- [Shade in shared spaces3 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shared-shade/)
 - [Shared drinking water2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shared-water/)
-- [Moving tasks out of the hottest hours2 local versions](https://beattheheat.asia/living-knowledge/family/shifting-time/)
-- [Rest during work3 local versions](https://beattheheat.asia/living-knowledge/family/rest-breaks/)
+- [Moving tasks out of the hottest hours3 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shifting-time/)
+- [Rest during work4 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/rest-breaks/)
 - [Local ways of passing on heat warnings2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/local-warning/)
-- [Sleeping where it is coolest1 local version](https://beattheheat.asia/living-knowledge/family/cool-sleeping/)
-- [Keeping hydrated through hot days1 local version](https://beattheheat.asia/living-knowledge/family/keeping-hydrated/)
-- [Seasonal food and drink3 local versions](https://beattheheat.asia/living-knowledge/family/seasonal-food/)
+- [Sleeping where it is coolest2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/cool-sleeping/)
+- [Keeping hydrated through hot days2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/keeping-hydrated/)
+- [Seasonal food and drink4 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/seasonal-food/)
 - [Home remedies (documented, not recommended)1 local version](https://beattheheat.asia/living-knowledge/family/home-remedies/)
 - [Feeding infants in hot weather1 local version](https://beattheheat.asia/living-knowledge/family/infant-feeding/)
 - [Shelter and cooling for livestock1 local version](https://beattheheat.asia/living-knowledge/family/animal-shelter/)
+- [Catching the cooling breeze2 local versions](https://beattheheat.asia/living-knowledge/family/catching-breeze/)
 
 [Answer four questions about your setting](https://beattheheat.asia/living-knowledge/fit/) · [How a city plan uses local practice](https://beattheheat.asia/living-knowledge/churu/) · [What has and has not been found](https://beattheheat.asia/living-knowledge/coverage/) · [What lets people use a practice](https://beattheheat.asia/living-knowledge/conditions/) · Views for [state governments](https://beattheheat.asia/living-knowledge/for/state/), [municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/), [communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/), [artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/), [employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/), [health and care services](https://beattheheat.asia/living-knowledge/for/health/), [schools and educators](https://beattheheat.asia/living-knowledge/for/schools/), [researchers](https://beattheheat.asia/living-knowledge/for/research/), [funders](https://beattheheat.asia/living-knowledge/for/funders/)
 
 ## Browse the practices
 
-37 practices with every claim checked against its source.
+46 practices with every claim checked against its source.
 
 Clothing and textilesTraditional or inherited practiceDry heatHumid heat
 
@@ -496,6 +497,114 @@ Female brick carriers and moulders in West Bengal worked until they were fully e
 Evidence Observed in the field
 
 [Read the record](https://beattheheat.asia/living-knowledge/brickfield-rest/)
+
+Neighbourhoods and shared spacesLocal adaptationCoastal humid heatAccess described: people in slums and informal settlements
+
+### [Trees shading tin-roofed homes in coastal Chakaria](https://beattheheat.asia/living-knowledge/homestead-shade-chakaria/)
+
+Rural villages in Chakaria, a coastal area of Bangladesh
+
+In 490 tin-roofed homes in coastal Chakaria, indoor heat was measured lower in houses with shade from trees or plants, and lower again with three or more trees. Bamboo-walled homes ran hotter than cement ones, and a false ceiling showed no clear effect. About two-thirds of households had shade from at least one plant.
+
+Evidence Measured in a specified settingAn author's interpretation, not evidence
+
+[Read the record](https://beattheheat.asia/living-knowledge/homestead-shade-chakaria/)
+
+Work and restLocal adaptationHumid heatAccess described: informal and outdoor workers
+
+### [Head cover, wet towels and shade among rickshaw pullers in Chattogram](https://beattheheat.asia/living-knowledge/rickshaw-wet-towels/)
+
+Chattogram city
+
+In a survey of 399 rickshaw pullers in Chattogram during a hot spell, about half covered their heads with a cap, straw hat or umbrella and about a quarter used wet towels. Few could move work to cooler hours (under 7%) and almost none had planted trees, which the authors read as individual, reactive coping with little room for more.
+
+Evidence Community-reported practiceAn author's interpretation, not evidence
+
+[Read the record](https://beattheheat.asia/living-knowledge/rickshaw-wet-towels/)
+
+Homes and buildingsLocal adaptationHumid heatAccess described: people in slums and informal settlements
+
+### ['West open' houses that catch the sea breeze in Karachi](https://beattheheat.asia/living-knowledge/west-open-karachi/)
+
+Ibrahim Hyderi, Karachi
+
+In Karachi, houses or flats facing west or with west-facing windows are locally called 'west open' and are sought after for the cooling breeze. A trial in the low-income area of Ibrahim Hyderi recorded which homes were west-facing, about half of them. The trial also dropped bathing and air conditioning from its advice because water and power were scarce there.
+
+Evidence Observed in the fieldCommunity-reported practice
+
+[Read the record](https://beattheheat.asia/living-knowledge/west-open-karachi/)
+
+Food and dietTraditional or inherited practiceHumid heatAccess described: women and girls, people in slums and informal settlements
+
+### [Lemonade and lassi in a Karachi squatter settlement](https://beattheheat.asia/living-knowledge/karachi-lemonade-lassi/)
+
+Ibrahim Hyderi, Karachi
+
+Residents of an urban squatter settlement in Karachi described drinking lemonade and lassi in hot weather, and mothers making lemonade for children back from school. They also said plain water is enough when it is available, but water came and went with the electricity, so families carried and stored it.
+
+Evidence Community-reported practice
+
+[Read the record](https://beattheheat.asia/living-knowledge/karachi-lemonade-lassi/)
+
+Homes and buildingsTraditional or inherited practiceDry heatHot nightsAccess described: people in slums and informal settlements
+
+### [Summer nights on rooftops and lawns, and tree shade by day, in Faisalabad's low-income neighbourhoods](https://beattheheat.asia/living-knowledge/faisalabad-rooftop-nights/)
+
+Five low-income communities in Faisalabad
+
+In five low-income communities of Faisalabad, residents described spending summer nights outside on lawns or rooftops and staying in tree shade outside their homes in the hottest hours. Indoor loggers in 52 houses found discomfort highest in homes exposed to sun and without ventilation.
+
+Evidence Measured in a specified settingCommunity-reported practice
+
+[Read the record](https://beattheheat.asia/living-knowledge/faisalabad-rooftop-nights/)
+
+Homes and buildingsVernacular designDry heatHumid heatAccess described: women and girls
+
+### [Wind catchers, courtyards and thick walls in rural Pakistan, and a trial to retrofit homes in Matiari](https://beattheheat.asia/living-knowledge/sindh-vernacular-retrofit/)
+
+Rural Pakistan (authors' general description); trial planned in Matiari district
+
+A trial protocol from rural Sindh describes how rural communities historically used mud, brick and stone, wind catchers, thermal mass, orientation, courtyards and shade to keep homes cool. The planned trial in Matiari district retrofits roofs and walls, adds shade and ventilation, and holds separate sessions for women and men. It is a plan, not a result.
+
+Evidence Policy or plan statementAn author's interpretation, not evidence
+
+[Read the record](https://beattheheat.asia/living-knowledge/sindh-vernacular-retrofit/)
+
+Agriculture and livestockLocal adaptationHumid heatAccess described: informal and outdoor workers
+
+### [Umbrellas, shade and shifted hours among farmers in Nepal's Terai](https://beattheheat.asia/living-knowledge/terai-farm-hours/)
+
+Gulariya municipality and Rapti Sonari rural municipality
+
+Farmers in Bardiya and Banke, in Nepal's Terai, almost all wore broad-brimmed hats or used umbrellas in the fields. Most heat-stressed farmers rested in shade and slowed down; about two-thirds had rescheduled working shifts, and over four in five wanted to work early morning and late evening on very hot days. Others cooled down with cold water, sheds or wet clothing.
+
+Evidence Community-reported practice
+
+[Read the record](https://beattheheat.asia/living-knowledge/terai-farm-hours/)
+
+Water and evaporative practicesLocal adaptationDry heatHeat with drought or floodingAccess described: women and girls, informal and outdoor workers
+
+### [Drinking water through the working day in Sri Lanka's dry-zone farming villages](https://beattheheat.asia/living-knowledge/lk-dryzone-water/)
+
+Farming villages in North Central Province and other rural areas
+
+In farming villages of Sri Lanka's North Central Province, women reported drinking less water each day than men and carried a greater heat stress and dehydration burden. A second study found that people's use of safer water, such as reverse osmosis filters, was held back by cost, supply and travel time, so many went on drinking well water.
+
+Evidence Observed in the fieldCommunity-reported practice
+
+[Read the record](https://beattheheat.asia/living-knowledge/lk-dryzone-water/)
+
+Homes and buildingsLocal adaptationHumid heatAccess described: people in slums and informal settlements
+
+### [Light wells and open windows in Colombo's low-income high-rises, closed for privacy](https://beattheheat.asia/living-knowledge/colombo-lightwells-privacy/)
+
+A low-income high-rise housing block, Colombo
+
+In a 14-storey block built to rehouse Colombo's low-income settlements, windows, ventilation grills and light wells let residents regulate airflow. But windows opening onto corridors are kept closed for privacy and security, and residents use fans and lights through the day instead.
+
+Evidence Observed in the fieldCommunity-reported practice
+
+[Read the record](https://beattheheat.asia/living-knowledge/colombo-lightwells-privacy/)
 
 ## Limits of this repository
 

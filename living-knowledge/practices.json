@@ -392,7 +392,7 @@
     "sensitive": false,
     "contributions": "No community contributions in this edition."
    },
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "claims": [
     {
      "id": "c-kutcha-recall",
@@ -640,7 +640,7 @@
     "sensitive": false,
     "contributions": "No community contributions in this edition."
    },
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "claims": [
     {
      "id": "c-wetscreen-report",
@@ -729,7 +729,8 @@
      "claim": "c-cook-who",
      "needs": [
       "household"
-     ]
+     ],
+     "emerging": null
     }
    ],
    "url": "https://beattheheat.asia/living-knowledge/cooking-timing/",
@@ -1008,7 +1009,7 @@
     "sensitive": false,
     "contributions": "No community contributions in this edition."
    },
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "claims": [
     {
      "id": "c-airwell-measured",
@@ -1127,7 +1128,7 @@
     "sensitive": false,
     "contributions": "No community contributions in this edition."
    },
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "claims": [
     {
      "id": "c-dhaka-mud",
@@ -1235,7 +1236,7 @@
     "sensitive": false,
     "contributions": "No community contributions in this edition."
    },
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "claims": [
     {
      "id": "c-palu-measured",
@@ -1441,7 +1442,7 @@
     "sensitive": false,
     "contributions": "No community contributions in this edition."
    },
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "claims": [
     {
      "id": "c-jaffna",
@@ -1681,7 +1682,7 @@
     "sensitive": false,
     "contributions": "No community contributions in this edition."
    },
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "claims": [
     {
      "id": "c-jute-observed",
@@ -1941,7 +1942,7 @@
     "sensitive": false,
     "contributions": "No community contributions in this edition."
    },
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "claims": [
     {
      "id": "c-food-report",
@@ -2076,7 +2077,7 @@
     "sensitive": false,
     "contributions": "No community contributions in this edition."
    },
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "claims": [
     {
      "id": "c-remedy-clay",
@@ -2181,7 +2182,8 @@
      "claim": "c-work-wages",
      "needs": [
       "income"
-     ]
+     ],
+     "emerging": null
     },
     {
      "group": "older",
@@ -2190,7 +2192,8 @@
      "claim": "c-work-dhaka",
      "needs": [
       "income"
-     ]
+     ],
+     "emerging": null
     }
    ],
    "url": "https://beattheheat.asia/living-knowledge/work-timing/",
@@ -2351,7 +2354,18 @@
      "effect": "uses",
      "text": "Construction workers in Bangladesh were more likely than welders to report taking more regular breaks.",
      "claim": "c-breaks-bd",
-     "needs": []
+     "needs": [],
+     "emerging": null
+    },
+    {
+     "group": "workers",
+     "effect": "limited",
+     "text": "Welding work tied to fixed stations, equipment and safety gear leaves fewer chances to rest than building-site work, as the authors describe.",
+     "claim": "c-breaks-welding",
+     "needs": [
+      "rest"
+     ],
+     "emerging": null
     }
    ],
    "url": "https://beattheheat.asia/living-knowledge/rest-breaks/",
@@ -2386,7 +2400,7 @@
     "sensitive": false,
     "contributions": "No community contributions in this edition."
    },
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "claims": [
     {
      "id": "c-breaks-bd",
@@ -2418,6 +2432,19 @@
      "restriction": null,
      "sources": [
       "dhaka-informal"
+     ]
+    },
+    {
+     "id": "c-breaks-welding",
+     "text": "The authors describe welding tasks as often tied to fixed locations, equipment and safety requirements that may limit movement and adaptive options.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "use",
+     "locator": "Introduction",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "bd-workers"
      ]
     }
    ]
@@ -2515,7 +2542,7 @@
     "sensitive": false,
     "contributions": "No community contributions in this edition."
    },
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "claims": [
     {
      "id": "c-sajag",
@@ -2906,7 +2933,7 @@
     "sensitive": false,
     "contributions": "No community contributions in this edition."
    },
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "claims": [
     {
      "id": "c-infant-review",
@@ -3035,7 +3062,7 @@
     "sensitive": false,
     "contributions": "No community contributions in this edition."
    },
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "claims": [
     {
      "id": "c-chappra",
@@ -3156,7 +3183,7 @@
     "sensitive": false,
     "contributions": "No community contributions in this edition."
    },
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "claims": [
     {
      "id": "c-sheep-pot",
@@ -3563,7 +3590,8 @@
      "effect": "uses",
      "text": "Described by households in a resettlement colony with damp, poorly ventilated homes.",
      "claim": "c-floor-delhi",
-     "needs": []
+     "needs": [],
+     "emerging": null
     }
    ],
    "url": "https://beattheheat.asia/living-knowledge/floor-wetting/",
@@ -3690,7 +3718,8 @@
      "effect": "uses",
      "text": "Resettlement colony residents slept on the ground or outdoors; the source does not report who could not do so safely.",
      "claim": "c-sleep-delhi",
-     "needs": []
+     "needs": [],
+     "emerging": null
     }
    ],
    "url": "https://beattheheat.asia/living-knowledge/sleeping-cool/",
@@ -3937,7 +3966,8 @@
      "claim": "c-neigh-warn",
      "needs": [
       "information"
-     ]
+     ],
+     "emerging": null
     }
    ],
    "url": "https://beattheheat.asia/living-knowledge/neighbour-warnings/",
@@ -4086,7 +4116,8 @@
      "claim": "c-site-gap",
      "needs": [
       "rest"
-     ]
+     ],
+     "emerging": null
     }
    ],
    "url": "https://beattheheat.asia/living-knowledge/site-water-shade/",
@@ -4220,14 +4251,16 @@
      "claim": "c-roof-slum-tenure",
      "needs": [
       "tenure"
-     ]
+     ],
+     "emerging": null
     },
     {
      "group": "settlements",
      "effect": "uses",
      "text": "Measured in slum homes in Ahmedabad: reflective white roof paint lowered indoor temperature compared with untreated roofs.",
      "claim": "c-roof-slum-measured",
-     "needs": []
+     "needs": [],
+     "emerging": null
     }
    ],
    "url": "https://beattheheat.asia/living-knowledge/plan-light-roofs/",
@@ -4387,7 +4420,8 @@
      "effect": "uses",
      "text": "Slum households used straw on roofs; households outside slums used paint instead.",
      "claim": "c-straw-report",
-     "needs": []
+     "needs": [],
+     "emerging": null
     }
    ],
    "url": "https://beattheheat.asia/living-knowledge/straw-roofs/",
@@ -4508,14 +4542,16 @@
      "effect": "limited",
      "text": "Older men used the ponds to cool off significantly more than older women.",
      "claim": "c-pond-men",
-     "needs": []
+     "needs": [],
+     "emerging": null
     },
     {
      "group": "older",
      "effect": "uses",
      "text": "Older men in the villages used ponds during the day.",
      "claim": "c-pond-men",
-     "needs": []
+     "needs": [],
+     "emerging": null
     },
     {
      "group": "settlements",
@@ -4524,7 +4560,8 @@
      "claim": "c-pond-slum",
      "needs": [
       "sanitation"
-     ]
+     ],
+     "emerging": null
     }
    ],
    "url": "https://beattheheat.asia/living-knowledge/village-ponds/",
@@ -4653,7 +4690,8 @@
      "effect": "uses",
      "text": "Salt pan workers bring their own bottles and refill them at work.",
      "claim": "c-bottle-practice",
-     "needs": []
+     "needs": [],
+     "emerging": null
     },
     {
      "group": "women",
@@ -4662,7 +4700,8 @@
      "claim": "c-bottle-wait",
      "needs": [
       "sanitation"
-     ]
+     ],
+     "emerging": null
     },
     {
      "group": "women",
@@ -4671,7 +4710,8 @@
      "claim": "c-bottle-toilets",
      "needs": [
       "sanitation"
-     ]
+     ],
+     "emerging": null
     }
    ],
    "url": "https://beattheheat.asia/living-knowledge/work-water-bottles/",
@@ -4832,7 +4872,8 @@
      "claim": "c-brick-home",
      "needs": [
       "household"
-     ]
+     ],
+     "emerging": null
     },
     {
      "group": "workers",
@@ -4842,7 +4883,8 @@
      "needs": [
       "rest",
       "income"
-     ]
+     ],
+     "emerging": null
     }
    ],
    "url": "https://beattheheat.asia/living-knowledge/brickfield-rest/",
@@ -4906,6 +4948,1303 @@
      ]
     }
    ]
+  },
+  {
+   "id": "homestead-shade-chakaria",
+   "title": "Trees shading tin-roofed homes in coastal Chakaria",
+   "summary": "In 490 tin-roofed homes in coastal Chakaria, indoor heat was measured lower in houses with shade from trees or plants, and lower again with three or more trees. Bamboo-walled homes ran hotter than cement ones, and a false ceiling showed no clear effect. About two-thirds of households had shade from at least one plant.",
+   "domain": "neighbourhood",
+   "category": "local",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "BD",
+     "place": "Rural villages in Chakaria, a coastal area of Bangladesh",
+     "precision": "area",
+     "area": null,
+     "coastal": true
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "measured",
+    "interpretation"
+   ],
+   "fit": {
+    "humidity": "humid",
+    "water": "some",
+    "control": "household",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "A yard or homestead land",
+    "tenure": "Secure use of the land around the house",
+    "materials": "Saplings and water while they establish",
+    "skills": "None beyond tree care",
+    "services": "None"
+   },
+   "labour": "Watering and care while trees establish",
+   "water": "Some, early on",
+   "cost": null,
+   "fails_when": "Trees take years to grow, need space and secure land, can raise humidity and damp, and fall in cyclones. Households without a yard have nowhere to plant.",
+   "uncertain": "Shade was counted, not measured as canopy; the study covers one season and tin roofs only. The health benefit of a shaded house was not tested on its own.",
+   "family": "shared-shade",
+   "heat_type": [
+    "coastal-humid"
+   ],
+   "region": "Asia",
+   "access": [
+    {
+     "group": "settlements",
+     "effect": "condition",
+     "text": "The study measured homes whose occupants cannot afford fans or air conditioning; shade was one of the few things that lowered indoor heat there.",
+     "claim": "c-chak-afford",
+     "needs": [],
+     "emerging": "Cooling a household can afford"
+    }
+   ],
+   "url": "https://beattheheat.asia/living-knowledge/homestead-shade-chakaria/",
+   "description": "Health workers counted the trees and buildings shading each house; loggers recorded indoor temperature and humidity across house types in the pre-monsoon months of 2022. Shade raised indoor humidity but lowered the indoor heat index.",
+   "mechanism": "Tree canopy keeps sun off a thin tin roof and walls, so less heat passes into the room.",
+   "benefits": "Trees already grow around many homesteads; they cost little once grown and give shade outdoors too.",
+   "contraindications": "Trees close to houses can damage roofs or fall in storms.",
+   "who": {
+    "decides": "Household or landowner",
+    "pays": "Household",
+    "maintains": "Household",
+    "benefits": "Everyone in the house"
+   },
+   "equity": "The study measured homes of people who cannot afford fans or air conditioning; who has land for trees is not reported.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-chak-shade",
+     "text": "Across 490 houses in rural villages in the coastal area of Chakaria, having shade significantly decreased indoor temperature.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "temperature",
+     "locator": "Abstract, results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "chakaria-indoor-heat"
+     ]
+    },
+    {
+     "id": "c-chak-trees",
+     "text": "Having three or more trees had a significantly greater effect than having fewer than three, and 67.8% of households had shade from at least one plant.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "temperature",
+     "locator": "Results, protective factors",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "chakaria-indoor-heat"
+     ]
+    },
+    {
+     "id": "c-chak-walls",
+     "text": "Indoor temperatures were higher in bamboo-walled houses than cement ones, and a false ceiling did not have a conclusive effect on the indoor heat index.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "temperature",
+     "locator": "Abstract; results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "chakaria-indoor-heat"
+     ]
+    },
+    {
+     "id": "c-chak-afford",
+     "text": "The study focused on people who cannot afford indoor heat mitigation in the form of fans or air conditioning.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "use",
+     "locator": "Background",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "chakaria-indoor-heat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rickshaw-wet-towels",
+   "title": "Head cover, wet towels and shade among rickshaw pullers in Chattogram",
+   "summary": "In a survey of 399 rickshaw pullers in Chattogram during a hot spell, about half covered their heads with a cap, straw hat or umbrella and about a quarter used wet towels. Few could move work to cooler hours (under 7%) and almost none had planted trees, which the authors read as individual, reactive coping with little room for more.",
+   "domain": "work",
+   "category": "local",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "work",
+    "public"
+   ],
+   "places": [
+    {
+     "country": "BD",
+     "place": "Chattogram city",
+     "precision": "city",
+     "area": null,
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "reported",
+    "interpretation"
+   ],
+   "fit": {
+    "humidity": "humid",
+    "water": "low",
+    "control": "none",
+    "setting": [
+     "work",
+     "public"
+    ]
+   },
+   "requires": {
+    "space": "Shade along the route",
+    "tenure": "None",
+    "materials": "A cap, umbrella or towel; water",
+    "skills": "None",
+    "services": "Drinking water on the street"
+   },
+   "labour": "None beyond the work itself",
+   "water": "Some",
+   "cost": null,
+   "fails_when": "Earnings depend on trips, so time in shade or cooler hours means less income; wet towels help less in very humid air; shade is scarce on main roads.",
+   "uncertain": "Self-reported, from men in one city; heat exposure and the effect of each strategy were not measured.",
+   "family": "rest-breaks",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "access": [
+    {
+     "group": "workers",
+     "effect": "limited",
+     "text": "Only 27 of 399 informal transport workers limited work to cooler hours.",
+     "claim": "c-rick-hours",
+     "needs": [],
+     "emerging": null
+    }
+   ],
+   "url": "https://beattheheat.asia/living-knowledge/rickshaw-wet-towels/",
+   "description": "Reported strategies, from most to least common: drinking water, juice or saline; covering the head; resting in shade or under trees; wet towels; light clothes; working in cooler hours; planting trees nearby.",
+   "mechanism": "Head cover cuts direct sun on the head; a wet towel cools the skin as it dries; shade cuts radiant heat during a pause.",
+   "benefits": "Costs almost nothing and needs no one's permission.",
+   "contraindications": "Not a substitute for rest, water and medical care when someone shows signs of heat illness.",
+   "who": {
+    "decides": "The puller, within the hours and fares the work allows",
+    "pays": "The puller",
+    "maintains": "The puller",
+    "benefits": "The puller"
+   },
+   "equity": "Only a few pullers could shift to cooler hours; the source links coping to low education and little occupational protection.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-rick-head",
+     "text": "Rickshaw pullers in Chattogram reported covering the head with a cap, straw hat or umbrella, and fewer used wet towels (96 of 399, 24.06%).",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, adaptation strategies",
+     "quant": {
+      "value": 24.06,
+      "unit": "% of rickshaw pullers who used wet towels",
+      "comparator": "the rest did not report it",
+      "period": "A hot-weather period",
+      "setting": "399 rickshaw pullers, Chattogram"
+     },
+     "restriction": null,
+     "sources": [
+      "chattogram-rickshaw"
+     ]
+    },
+    {
+     "id": "c-rick-hours",
+     "text": "Only 27 of 399 pullers (6.77%) limited work to cooler hours, and 7 (1.75%) had planted trees.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, adaptation strategies",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "chattogram-rickshaw"
+     ]
+    },
+    {
+     "id": "c-rick-men",
+     "text": "All participants were men from one city, so the findings do not extend to women or other settings.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "use",
+     "locator": "Limitations",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "chattogram-rickshaw"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "west-open-karachi",
+   "title": "'West open' houses that catch the sea breeze in Karachi",
+   "summary": "In Karachi, houses or flats facing west or with west-facing windows are locally called 'west open' and are sought after for the cooling breeze. A trial in the low-income area of Ibrahim Hyderi recorded which homes were west-facing, about half of them. The trial also dropped bathing and air conditioning from its advice because water and power were scarce there.",
+   "domain": "buildings",
+   "category": "local",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "PK",
+     "place": "Ibrahim Hyderi, Karachi",
+     "precision": "neighbourhood",
+     "area": null,
+     "coastal": null
+    }
+   ],
+   "local_names": [
+    {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
+     "name": "west open",
+     "language": "Urdu and English, as used locally",
+     "note": "a house or flat facing west or with west-facing windows; the study writes 'west open'"
+    }
+   ],
+   "evidence": [
+    "observed",
+    "reported"
+   ],
+   "fit": {
+    "humidity": "humid",
+    "water": "none",
+    "control": "owner",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "A plot or flat with west-facing openings",
+    "tenure": "A choice of where to live or how to build",
+    "materials": "Windows that open",
+    "skills": "None",
+    "services": "None"
+   },
+   "labour": "None",
+   "water": "None",
+   "cost": null,
+   "fails_when": "Dense building blocks the breeze; people with little choice of housing cannot pick orientation; windows kept closed for privacy or safety let no air through.",
+   "uncertain": "Whether west-facing homes were cooler, or their residents less often ill, is not reported.",
+   "family": "catching-breeze",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "access": [
+    {
+     "group": "settlements",
+     "effect": "condition",
+     "text": "In this low-income area, scarce water and electricity ruled out bathing and air conditioning as advice, leaving low-energy measures like a breeze-facing home.",
+     "claim": "c-west-bath",
+     "needs": [
+      "sanitation"
+     ],
+     "emerging": null
+    }
+   ],
+   "url": "https://beattheheat.asia/living-knowledge/west-open-karachi/",
+   "description": "The trial's household survey recorded roof material, windows and whether a house was 'west open', alongside water, electricity and appliances. It reports these as covariates, not as protective effects.",
+   "mechanism": "Openings facing the prevailing breeze let air move through rooms.",
+   "benefits": "Needs no energy; known locally and valued when people choose a home.",
+   "contraindications": "None known.",
+   "who": {
+    "decides": "Builders and those who choose a home",
+    "pays": "Household",
+    "maintains": "Household",
+    "benefits": "Household"
+   },
+   "equity": "Orientation is fixed when a home is built or chosen; low-income households often cannot choose.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-west-name",
+     "text": "In Karachi, houses or flats facing west or with west-facing windows, locally called 'west open', are considered desirable due to the cooling effect of the eastward breeze.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Methods, household survey",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "karachi-heat-education"
+     ]
+    },
+    {
+     "id": "c-west-share",
+     "text": "The trial in Ibrahim Hyderi recorded whether each house was westward facing, about half of the households surveyed.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "use",
+     "locator": "Table 1",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "karachi-heat-education"
+     ]
+    },
+    {
+     "id": "c-west-bath",
+     "text": "Bathing and air conditioners were removed from the trial's advice because of electric and water scarcity in the community.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Methods, intervention development",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "karachi-heat-education"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "karachi-lemonade-lassi",
+   "title": "Lemonade and lassi in a Karachi squatter settlement",
+   "summary": "Residents of an urban squatter settlement in Karachi described drinking lemonade and lassi in hot weather, and mothers making lemonade for children back from school. They also said plain water is enough when it is available, but water came and went with the electricity, so families carried and stored it.",
+   "domain": "food",
+   "category": "traditional",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "PK",
+     "place": "Ibrahim Hyderi, Karachi",
+     "precision": "neighbourhood",
+     "area": null,
+     "coastal": null
+    }
+   ],
+   "local_names": [
+    {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
+     "name": "lassi",
+     "language": "Urdu",
+     "note": "a drink of yoghurt, milk and water, as the source describes it"
+    }
+   ],
+   "evidence": [
+    "reported"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "some",
+    "control": "household",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "None",
+    "tenure": "None",
+    "materials": "Lemons, sugar, yoghurt, safe water",
+    "skills": "Household cooking",
+    "services": "Safe water and electricity"
+   },
+   "labour": "Preparation, here described by mothers",
+   "water": "Moderate",
+   "cost": null,
+   "fails_when": "Power cuts stop the water supply; stored water can be unsafe; preparation falls on whoever cooks.",
+   "uncertain": "Not tested for effect; how often families can afford milk, yoghurt and lemons is not reported.",
+   "family": "seasonal-food",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "access": [
+    {
+     "group": "women",
+     "effect": "uses",
+     "text": "A mother described making lemonade for her children after school; the work of preparing drinks is described as hers.",
+     "claim": "c-lemon-kids",
+     "needs": [
+      "household"
+     ],
+     "emerging": null
+    },
+    {
+     "group": "settlements",
+     "effect": "condition",
+     "text": "Residents of the squatter settlement carried water from neighbouring areas and stored it when supply failed.",
+     "claim": "c-lemon-store",
+     "needs": [
+      "sanitation"
+     ],
+     "emerging": null
+    }
+   ],
+   "url": "https://beattheheat.asia/living-knowledge/karachi-lemonade-lassi/",
+   "description": "Focus groups with women and men residents, and community health workers, described drinking plenty of water, homemade drinks and lighter food in summer. Remedies described for heat illness are not recorded here.",
+   "mechanism": "Drinks replace fluid lost in sweat; lassi adds some salts and nutrients.",
+   "benefits": "Familiar and made at home.",
+   "contraindications": "Not treatment for heat illness. Follow official health advice and seek care urgently for severe symptoms.",
+   "who": {
+    "decides": "Household",
+    "pays": "Household",
+    "maintains": "Whoever cooks",
+    "benefits": "Household, especially children"
+   },
+   "equity": "Depends on water that arrives with electricity and on the money and time to make drinks.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-lemon-drink",
+     "text": "Residents of an urban squatter settlement in Karachi said drinking lemonade and other homemade drinks, such as lassi, helps hydrate the body.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, community focus groups",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "karachi-heat-emergencies"
+     ]
+    },
+    {
+     "id": "c-lemon-kids",
+     "text": "A mother described making lemonade for her children once they are back home from school.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, community focus groups",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "karachi-heat-emergencies"
+     ]
+    },
+    {
+     "id": "c-lemon-water",
+     "text": "Residents emphasised that only simple water is enough to rehydrate if it is available.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, community focus groups",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "karachi-heat-emergencies"
+     ]
+    },
+    {
+     "id": "c-lemon-store",
+     "text": "A woman resident described bringing water from neighbouring areas and storing it when the supply failed.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, community challenges",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "karachi-heat-emergencies"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faisalabad-rooftop-nights",
+   "title": "Summer nights on rooftops and lawns, and tree shade by day, in Faisalabad's low-income neighbourhoods",
+   "summary": "In five low-income communities of Faisalabad, residents described spending summer nights outside on lawns or rooftops and staying in tree shade outside their homes in the hottest hours. Indoor loggers in 52 houses found discomfort highest in homes exposed to sun and without ventilation.",
+   "domain": "buildings",
+   "category": "traditional",
+   "climates": [
+    "hot-dry"
+   ],
+   "settings": [
+    "home",
+    "neighbourhood"
+   ],
+   "places": [
+    {
+     "country": "PK",
+     "place": "Five low-income communities in Faisalabad",
+     "precision": "city",
+     "area": "Punjab",
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "measured",
+    "reported"
+   ],
+   "fit": {
+    "humidity": "dry",
+    "water": "none",
+    "control": "household",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "A usable roof or yard",
+    "tenure": "Use of the roof",
+    "materials": "Bedding; mosquito nets",
+    "skills": "None",
+    "services": "None"
+   },
+   "labour": "Carrying bedding up and down",
+   "water": "None",
+   "cost": null,
+   "fails_when": "Rooftops need safe access and privacy; mosquitoes, dust storms and rain end it; flats and crowded houses may have no roof or yard to use.",
+   "uncertain": "The effect of sleeping outside on sleep or health was not measured.",
+   "family": "cool-sleeping",
+   "heat_type": [
+    "dry",
+    "hot-nights"
+   ],
+   "region": "Asia",
+   "access": [
+    {
+     "group": "settlements",
+     "effect": "uses",
+     "text": "Described in low-income communities whose homes are congested, poorly ventilated and exposed to the sun.",
+     "claim": "c-fsd-nights",
+     "needs": [],
+     "emerging": null
+    }
+   ],
+   "url": "https://beattheheat.asia/living-knowledge/faisalabad-rooftop-nights/",
+   "description": "The study logged indoor and outdoor temperatures through the summer of 2016 and asked residents what they did against heat. Customary measures included showers, plenty of water, sleeping outside and resting in tree shade.",
+   "mechanism": "Roofs and yards cool faster at night than rooms with heat stored in brick and tile; tree shade cuts radiant heat by day.",
+   "benefits": "Free relief on hot nights, using space households already have.",
+   "contraindications": "Use mosquito protection where dengue or malaria occur; railings on rooftops for children.",
+   "who": {
+    "decides": "Household",
+    "pays": "Household",
+    "maintains": "Household",
+    "benefits": "Household"
+   },
+   "equity": "Who sleeps outside depends on privacy norms and on having a roof or yard; the source does not report this by gender.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-fsd-nights",
+     "text": "In five low-income communities of Faisalabad, customary heat mitigation included spending summer nights outside on lawns or the rooftops and remaining under tree shade outside the homes during peak hot hours.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Discussion and conclusions",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "faisalabad-low-income"
+     ]
+    },
+    {
+     "id": "c-fsd-indoor",
+     "text": "Indoor discomfort was higher in houses exposed to sunlight and without ventilation.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "temperature",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "faisalabad-low-income"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sindh-vernacular-retrofit",
+   "title": "Wind catchers, courtyards and thick walls in rural Pakistan, and a trial to retrofit homes in Matiari",
+   "summary": "A trial protocol from rural Sindh describes how rural communities historically used mud, brick and stone, wind catchers, thermal mass, orientation, courtyards and shade to keep homes cool. The planned trial in Matiari district retrofits roofs and walls, adds shade and ventilation, and holds separate sessions for women and men. It is a plan, not a result.",
+   "domain": "buildings",
+   "category": "vernacular",
+   "climates": [
+    "hot-dry"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "PK",
+     "place": "Rural Pakistan (authors' general description); trial planned in Matiari district",
+     "precision": "district",
+     "area": "Sindh",
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "policy",
+    "interpretation"
+   ],
+   "fit": {
+    "humidity": "dry",
+    "water": "some",
+    "control": "owner",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "A house that can be modified",
+    "tenure": "Ownership or the owner's agreement",
+    "materials": "Local earth, brick and roofing materials",
+    "skills": "Builders familiar with these techniques",
+    "services": "Funding for retrofits"
+   },
+   "labour": "Construction work",
+   "water": "Some, for earth construction",
+   "cost": null,
+   "fails_when": "Skills and materials for traditional construction are fading; floods damage earthen walls; retrofits need money and upkeep.",
+   "uncertain": "The historical description summarises other work; the trial has not reported results.",
+   "family": "catching-breeze",
+   "heat_type": [
+    "dry",
+    "humid"
+   ],
+   "region": "Asia",
+   "access": [
+    {
+     "group": "women",
+     "effect": "condition",
+     "text": "The trial plans separate sessions for women and men, a condition for women to take part in this setting.",
+     "claim": "c-sindh-women",
+     "needs": [],
+     "emerging": "Separate spaces where women can take part"
+    }
+   ],
+   "url": "https://beattheheat.asia/living-knowledge/sindh-vernacular-retrofit/",
+   "description": "The protocol plans structural retrofits (roof and wall treatments, shading, ventilation, energy installations and shared outdoor shelters) with community education, delivered in Sindhi, Pashto and Urdu.",
+   "mechanism": "Wind catchers and courtyards move air through rooms; thick earth and masonry walls slow the passage of heat into rooms.",
+   "benefits": "Builds on construction knowledge already familiar in the region.",
+   "contraindications": "None known.",
+   "who": {
+    "decides": "Households, with the trial team",
+    "pays": "The trial (planned)",
+    "maintains": "Households",
+    "benefits": "Households"
+   },
+   "equity": "The trial plans to include women, older adults and outdoor workers; results by group are not yet available.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-sindh-hist",
+     "text": "The protocol states that rural communities historically adopted passive, low-cost strategies embedded in vernacular architecture, including wind catchers.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "use",
+     "locator": "Introduction",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "matiari-rehab-protocol"
+     ]
+    },
+    {
+     "id": "c-sindh-trial",
+     "text": "The trial in the district of Matiari plans roof and wall treatments, enhanced shading and improved ventilation.",
+     "status": "policy",
+     "kind": "Policy or plan statement",
+     "outcome": "policy",
+     "locator": "Abstract; study setting",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "matiari-rehab-protocol"
+     ]
+    },
+    {
+     "id": "c-sindh-women",
+     "text": "Sessions are planned to be conducted separately for men and women.",
+     "status": "policy",
+     "kind": "Policy or plan statement",
+     "outcome": "policy",
+     "locator": "Methods, community sessions",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "matiari-rehab-protocol"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "terai-farm-hours",
+   "title": "Umbrellas, shade and shifted hours among farmers in Nepal's Terai",
+   "summary": "Farmers in Bardiya and Banke, in Nepal's Terai, almost all wore broad-brimmed hats or used umbrellas in the fields. Most heat-stressed farmers rested in shade and slowed down; about two-thirds had rescheduled working shifts, and over four in five wanted to work early morning and late evening on very hot days. Others cooled down with cold water, sheds or wet clothing.",
+   "domain": "agriculture",
+   "category": "local",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "work"
+   ],
+   "places": [
+    {
+     "country": "NP",
+     "place": "Gulariya municipality and Rapti Sonari rural municipality",
+     "precision": "district",
+     "area": "Bardiya and Banke districts (Terai)",
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "reported"
+   ],
+   "fit": {
+    "humidity": "humid",
+    "water": "low",
+    "control": "household",
+    "setting": [
+     "work"
+    ]
+   },
+   "requires": {
+    "space": "Shade or a shed near fields",
+    "tenure": "Control over one's own working hours",
+    "materials": "Hat or umbrella",
+    "skills": "None",
+    "services": "None"
+   },
+   "labour": "Rearranged, not reduced",
+   "water": "Some",
+   "cost": null,
+   "fails_when": "Hired labourers depend on the farmer's schedule; crop timing and irrigation turns fix some hours; early starts clash with care work at home.",
+   "uncertain": "Self-reported; no measurement of heat exposure or health.",
+   "family": "shifting-time",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "access": [
+    {
+     "group": "workers",
+     "effect": "limited",
+     "text": "Farm households hired extra labourers on hot days; the source records their lower productivity but not whether their hours were shifted.",
+     "claim": "c-terai-hired",
+     "needs": [],
+     "emerging": null
+    }
+   ],
+   "url": "https://beattheheat.asia/living-knowledge/terai-farm-hours/",
+   "description": "A household survey on heat and cold stress, productivity and adaptation. Many households hired extra labourers on hot days and found them less productive.",
+   "mechanism": "Moving heavy work out of the hottest hours and pausing in shade reduce heat gained during work.",
+   "benefits": "Farmers who own their land control their hours.",
+   "contraindications": "None known.",
+   "who": {
+    "decides": "Farm households",
+    "pays": "Farm households",
+    "maintains": "Farm households",
+    "benefits": "Farmers and, if their hours change too, hired workers"
+   },
+   "equity": "Hired labourers' hours are set by others; the survey reports their lower productivity, not their protection.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-terai-hats",
+     "text": "Farmers in Bardiya district and Banke district reported that they wear broad-brimmed hats or used umbrellas in the fields, and heat-stressed farmers reported resting in the shade and slowing down their working pace.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, adaptation and relief strategies",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "terai-farmers"
+     ]
+    },
+    {
+     "id": "c-terai-shift",
+     "text": "Nearly 65% of respondents rescheduled their working shifts, and about 82% wanted to work early in the morning and late in the evening on very hot days.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, adaptation and relief strategies",
+     "quant": {
+      "value": 65,
+      "unit": "% of respondents who rescheduled working shifts",
+      "comparator": "the rest did not",
+      "period": "A usual year, recalled in 2017",
+      "setting": "Farm households, Bardiya and Banke districts"
+     },
+     "restriction": null,
+     "sources": [
+      "terai-farmers"
+     ]
+    },
+    {
+     "id": "c-terai-wet",
+     "text": "Some respondents cooled down using wet clothing, among other means.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, adaptation and relief strategies",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "terai-farmers"
+     ]
+    },
+    {
+     "id": "c-terai-hired",
+     "text": "Many respondents regularly hired additional labourers to get work done on hot days.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, adaptation and relief strategies",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "terai-farmers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lk-dryzone-water",
+   "title": "Drinking water through the working day in Sri Lanka's dry-zone farming villages",
+   "summary": "In farming villages of Sri Lanka's North Central Province, women reported drinking less water each day than men and carried a greater heat stress and dehydration burden. A second study found that people's use of safer water, such as reverse osmosis filters, was held back by cost, supply and travel time, so many went on drinking well water.",
+   "domain": "water",
+   "category": "local",
+   "climates": [
+    "hot-dry"
+   ],
+   "settings": [
+    "work",
+    "home"
+   ],
+   "places": [
+    {
+     "country": "LK",
+     "place": "Farming villages in North Central Province and other rural areas",
+     "precision": "area",
+     "area": "North Central Province",
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "observed",
+    "reported"
+   ],
+   "fit": {
+    "humidity": "dry",
+    "water": "high",
+    "control": "authority",
+    "setting": [
+     "work",
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "None",
+    "tenure": "None",
+    "materials": "Containers",
+    "skills": "None",
+    "services": "Safe, affordable water near homes and fields"
+   },
+   "labour": "Fetching water, often time-consuming",
+   "water": "High",
+   "cost": "RO water from free to 500 Sri Lankan rupees per 20 L, as reported",
+   "fails_when": "Safe water costs money and time to fetch; wells dry up in the dry season; women may drink less where toilets or time are lacking.",
+   "uncertain": "The role of heat and low water intake in kidney disease is not settled; these studies do not show that more water prevents it.",
+   "family": "keeping-hydrated",
+   "heat_type": [
+    "dry",
+    "compound"
+   ],
+   "region": "Asia",
+   "access": [
+    {
+     "group": "women",
+     "effect": "limited",
+     "text": "Women reported drinking less water each day than men and carried a greater heat stress and dehydration burden; the source does not say why.",
+     "claim": "c-lkw-women",
+     "needs": [],
+     "emerging": null
+    },
+    {
+     "group": "workers",
+     "effect": "condition",
+     "text": "Cost, limited supply and travel time decided whether farming households could use safer water.",
+     "claim": "c-lkw-ro",
+     "needs": [
+      "sanitation"
+     ],
+     "emerging": null
+    }
+   ],
+   "url": "https://beattheheat.asia/living-knowledge/lk-dryzone-water/",
+   "description": "One survey measured heat stress symptoms, water intake and urine at the start of the dry season; a field study of villages described how water sources are used and what limits access. Both sit within research on chronic kidney disease of uncertain cause, whose causes remain debated.",
+   "mechanism": "Drinking enough through hot work replaces sweat losses; safe water avoids other harms.",
+   "benefits": "Water is the most basic protection in heat.",
+   "contraindications": "Water safety matters as much as quantity.",
+   "who": {
+    "decides": "Households, within what water supply allows",
+    "pays": "Households, sometimes local water schemes",
+    "maintains": "Water schemes and households",
+    "benefits": "Farmers and households"
+   },
+   "equity": "Women drank less; cost and travel time decide who can use safer water.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-lkw-women",
+     "text": "In farming villages of North Central Province, women reported lower daily water intake than men, and the authors found a greater heat stress and dehydration burden among women.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "health",
+     "locator": "Results; discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "lk-ncp-dehydration"
+     ]
+    },
+    {
+     "id": "c-lkw-ro",
+     "text": "Consistent use of improved water sources, such as reverse osmosis filters, was hindered by cost, limited availability and travel time, with RO water ranging from free to 500 Sri Lankan rupees per 20 litres.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "use",
+     "locator": "Abstract; results, drinking water",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "lk-ckdu-water"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "colombo-lightwells-privacy",
+   "title": "Light wells and open windows in Colombo's low-income high-rises, closed for privacy",
+   "summary": "In a 14-storey block built to rehouse Colombo's low-income settlements, windows, ventilation grills and light wells let residents regulate airflow. But windows opening onto corridors are kept closed for privacy and security, and residents use fans and lights through the day instead.",
+   "domain": "buildings",
+   "category": "local",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "LK",
+     "place": "A low-income high-rise housing block, Colombo",
+     "precision": "city",
+     "area": null,
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "observed",
+    "reported"
+   ],
+   "fit": {
+    "humidity": "humid",
+    "water": "none",
+    "control": "owner",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "Openings that do not face shared corridors",
+    "tenure": "Permission to modify the flat",
+    "materials": "Screens or grilles that give privacy and air",
+    "skills": "None",
+    "services": "Electricity for fans when windows stay shut"
+   },
+   "labour": "None",
+   "water": "None",
+   "cost": null,
+   "fails_when": "Windows face corridors or neighbouring towers; privacy and security needs keep them shut; fans need electricity residents pay for.",
+   "uncertain": "Indoor temperatures were not measured.",
+   "family": "courtyards-air-wells",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "access": [
+    {
+     "group": "settlements",
+     "effect": "limited",
+     "text": "Resettled low-income households close windows facing corridors for privacy and security, losing natural airflow.",
+     "claim": "c-col-privacy",
+     "needs": [
+      "sanitation"
+     ],
+     "emerging": null
+    }
+   ],
+   "url": "https://beattheheat.asia/living-knowledge/colombo-lightwells-privacy/",
+   "description": "A pilot survey of 150 residents and interviews with 57 documented how families adapt their homes: curtains, tinted glass and boards for privacy, corridors used as shared space, and windows shut.",
+   "mechanism": "Light wells and cross-ventilation let warm air leave and draw breeze through flats.",
+   "benefits": "Free cooling where windows can stay open.",
+   "contraindications": "None known.",
+   "who": {
+    "decides": "Designers of the block; then residents",
+    "pays": "Residents, for fans and electricity",
+    "maintains": "Residents and the housing authority",
+    "benefits": "Residents"
+   },
+   "equity": "Resettled low-income families trade airflow for privacy; the design leaves them the choice between the two.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-col-wells",
+     "text": "The block's windows, ventilation grills and light wells allow residents to regulate airflow.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "use",
+     "locator": "Case study description",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "colombo-highrise"
+     ]
+    },
+    {
+     "id": "c-col-privacy",
+     "text": "Residents close windows for privacy and use fans and lights for light and ventilation; windows facing corridors give up natural light and airflow in exchange for security and privacy.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Table 2; discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "colombo-highrise"
+     ]
+    },
+    {
+     "id": "c-col-sample",
+     "text": "Of 150 people in a pilot survey, 57 agreed to participate in further interviews.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "use",
+     "locator": "Data collection",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "colombo-highrise"
+     ]
+    }
+   ]
   }
  ],
  "families": [
@@ -4959,7 +6298,8 @@
    "instances": [
     "courtyards-lanes",
     "air-well-terrace",
-    "jaffna-courtyard"
+    "jaffna-courtyard",
+    "colombo-lightwells-privacy"
    ]
   },
   {
@@ -4968,7 +6308,8 @@
    "summary": "Trees, arcades, canopies and dense lanes that shade streets and resting places. Shade mainly cuts radiant heat; air temperature changes less.",
    "instances": [
     "trees-shade",
-    "street-shade"
+    "street-shade",
+    "homestead-shade-chakaria"
    ]
   },
   {
@@ -4986,7 +6327,8 @@
    "summary": "Doing heavy or hot tasks, from outdoor work to cooking, early or late in the day. Depends on who controls the hours and what happens to earnings, care and transport.",
    "instances": [
     "cooking-timing",
-    "work-timing"
+    "work-timing",
+    "terai-farm-hours"
    ]
   },
   {
@@ -4996,7 +6338,8 @@
    "instances": [
     "rest-breaks",
     "site-water-shade",
-    "brickfield-rest"
+    "brickfield-rest",
+    "rickshaw-wet-towels"
    ]
   },
   {
@@ -5013,7 +6356,8 @@
    "title": "Sleeping where it is coolest",
    "summary": "Moving to the floor, the ground floor, a roof or outdoors on hot nights. Relief comes at no cost, but privacy, safety, insects and rain decide who can use it.",
    "instances": [
-    "sleeping-cool"
+    "sleeping-cool",
+    "faisalabad-rooftop-nights"
    ]
   },
   {
@@ -5021,7 +6365,8 @@
    "title": "Keeping hydrated through hot days",
    "summary": "Carrying, storing and drinking water through a hot day. Whether people can keep drinking depends on safe water nearby and on toilets with privacy, especially for women.",
    "instances": [
-    "work-water-bottles"
+    "work-water-bottles",
+    "lk-dryzone-water"
    ]
   },
   {
@@ -5031,7 +6376,8 @@
    "instances": [
     "summer-foods",
     "plan-homemade-drinks",
-    "summer-meat-avoidance"
+    "summer-meat-avoidance",
+    "karachi-lemonade-lassi"
    ]
   },
   {
@@ -5056,6 +6402,15 @@
    "summary": "Sheds, shade, water and cooling for animals in heat; animal outcomes say nothing about the people who care for them.",
    "instances": [
     "livestock-sheds"
+   ]
+  },
+  {
+   "id": "catching-breeze",
+   "title": "Catching the cooling breeze",
+   "summary": "Turning houses, windows and towers toward the prevailing cool wind so air moves through rooms. Depends on the local wind, on neighbouring buildings, and on whether people can keep openings open.",
+   "instances": [
+    "west-open-karachi",
+    "sindh-vernacular-retrofit"
    ]
   }
  ],
@@ -5233,6 +6588,125 @@
     "Indoor temperature was measured under reflective paint in Ahmedabad's slums; the effect of straw was not measured."
    ],
    "test_first": "Compare indoor temperature, fire risk and upkeep for straw, lime wash and paint on the same kind of roof before choosing between them.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-chakaria-treesshade",
+   "kind": "analogue",
+   "a": "homestead-shade-chakaria",
+   "b": "trees-shade",
+   "family": "shared-shade",
+   "matches": [
+    "Both keep sun off homes and outdoor resting places with trees that households or villages already have."
+   ],
+   "differs": [
+    "Chakaria's homes are tin-roofed and coastal, and indoor heat was measured lower with shade; the earlier record rests on reports and observation in Rajasthan, West Bengal and Cambodia.",
+    "In humid coastal Bangladesh, shade also raised indoor humidity; the drier places in the earlier record do not report this."
+   ],
+   "test_first": "Measure indoor heat index, not only temperature, under shaded and unshaded roofs, since shade can add humidity in coastal homes.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-rickshaw-sitewater",
+   "kind": "analogue",
+   "a": "rickshaw-wet-towels",
+   "b": "site-water-shade",
+   "family": "rest-breaks",
+   "matches": [
+    "Both describe workers cooling themselves with water, head cover and shade during outdoor work, with little support from an employer."
+   ],
+   "differs": [
+    "Chattogram's rickshaw pullers are self-employed and paid by the trip; the Gandhinagar workers were on one construction site with a rest room.",
+    "Both rest on what workers report; neither measured the effect of these practices."
+   ],
+   "test_first": "Ask what a worker loses for each pause, before assuming shade or water points will be used.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-faisalabad-sleepingcool",
+   "kind": "analogue",
+   "a": "faisalabad-rooftop-nights",
+   "b": "sleeping-cool",
+   "family": "cool-sleeping",
+   "matches": [
+    "Both move sleep out of hot rooms on summer nights, to rooftops, lawns, floors or outdoors."
+   ],
+   "differs": [
+    "Faisalabad's low-income communities describe rooftops and lawns in a dry, hot city; the Indian records include a humid coastal city and a resettlement colony.",
+    "Neither source reports who in the household can sleep outside, or the effect on sleep."
+   ],
+   "test_first": "Ask who sleeps outside and who stays in, and why, before treating outdoor sleeping as available to everyone.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-karachidrinks-plandrinks",
+   "kind": "analogue",
+   "a": "karachi-lemonade-lassi",
+   "b": "plan-homemade-drinks",
+   "family": "seasonal-food",
+   "matches": [
+    "Both name lassi and lemon drinks for hot weather."
+   ],
+   "differs": [
+    "In Karachi, residents of a squatter settlement describe the drinks themselves; in India, state and city plans recommend them.",
+    "Karachi's residents also said plain water is enough when it is available, and water came only with electricity."
+   ],
+   "test_first": "Check whether households have safe water and electricity to make these drinks before repeating the advice.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-terai-worktiming",
+   "kind": "analogue",
+   "a": "terai-farm-hours",
+   "b": "work-timing",
+   "family": "shifting-time",
+   "matches": [
+    "Both move outdoor work to early morning and evening on hot days."
+   ],
+   "differs": [
+    "Terai farm households set their own hours and hire labourers; the earlier record includes employed and informal workers whose hours others set.",
+    "Both rest on reports; neither measured heat exposure."
+   ],
+   "test_first": "Find out whether hired workers' hours change along with the owners' before counting shifted hours as protection for everyone.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-colombo-jaffna",
+   "kind": "contrast",
+   "a": "colombo-lightwells-privacy",
+   "b": "jaffna-courtyard",
+   "family": "courtyards-air-wells",
+   "matches": [
+    "Both rely on an opening through the middle of a home to let warm air leave and light in."
+   ],
+   "differs": [
+    "Jaffna's courtyard houses are vernacular and private; Colombo's light wells sit in a 14-storey resettlement block whose windows face shared corridors.",
+    "In Colombo, privacy needs keep windows shut, so the openings work only when residents can leave them open."
+   ],
+   "test_first": "Check whether openings face private or shared space, and whether residents keep them open, before relying on light wells for cooling.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-drywater-workbottles",
+   "kind": "analogue",
+   "a": "lk-dryzone-water",
+   "b": "work-water-bottles",
+   "family": "keeping-hydrated",
+   "matches": [
+    "Both find women drinking less than they need during hot work, and point to conditions beyond the water itself."
+   ],
+   "differs": [
+    "In Tamil Nadu's salt pans, the sources link women's low intake to missing toilets; in Sri Lanka's dry zone the source does not say why women drank less, and cost and travel time limited safer water.",
+    "The Sri Lankan studies sit within debated research on kidney disease."
+   ],
+   "test_first": "Ask women workers directly what stops them drinking at work: toilets, time, cost or distance to safe water.",
    "basis": "Common Shade's comparison of the two records' own fields and sources.",
    "sources": []
   }
@@ -5692,6 +7166,136 @@
    "design": "Indoor temperature and humidity logging in homes with and without cool roof interventions, with a household survey",
    "licence": "CC BY-NC-SA (as listed by Europe PMC)",
    "limits": "Compares roof products in a small number of homes; lime wash itself was not among the tested treatments."
+  },
+  {
+   "id": "chakaria-indoor-heat",
+   "title": "High indoor temperatures increase reporting of acute symptoms: finding mitigating solutions for the climate-vulnerable of Bangladesh",
+   "publisher": "BMC Public Health",
+   "url": "https://doi.org/10.1186/s12889-025-21597-8",
+   "doi": "10.1186/s12889-025-21597-8",
+   "pmid": "40481472",
+   "pmcid": "PMC12143104",
+   "published": "2025-06-06",
+   "design": "Cross-sectional household survey with 49 indoor temperature and humidity loggers, by wall material and observed shade",
+   "licence": "CC BY (as listed by Europe PMC)",
+   "limits": "One pre-monsoon season in one coastal area, with tin roofs only. Shade was counted by health workers, not measured as canopy. Coping behaviours were not associated with less illness."
+  },
+  {
+   "id": "chattogram-rickshaw",
+   "title": "Psychological Distress Among Rickshaw Pullers During a Hot-Weather Period in Chattogram City, Bangladesh: A Cross-Sectional Study",
+   "publisher": "Health Science Reports (Wiley)",
+   "url": "https://doi.org/10.1002/hsr2.73525",
+   "doi": "10.1002/hsr2.73525",
+   "pmid": "43047726",
+   "pmcid": "PMC13774825",
+   "published": "2026-11-16",
+   "design": "Cross-sectional survey of rickshaw pullers approached at stands and rest points",
+   "licence": "CC BY-NC (as listed by Europe PMC)",
+   "limits": "Self-reported, from men in one city; heat exposure was not measured. The authors note that results do not extend to women or other settings."
+  },
+  {
+   "id": "karachi-heat-education",
+   "title": "Impact of community education on heat-related health outcomes and heat literacy among low-income communities in Karachi, Pakistan: a randomised controlled trial",
+   "publisher": "BMJ Global Health",
+   "url": "https://doi.org/10.1136/bmjgh-2021-006845",
+   "doi": "10.1136/bmjgh-2021-006845",
+   "pmid": "35101860",
+   "pmcid": "PMC8804631",
+   "published": "2022-01-01",
+   "design": "Cluster randomised controlled trial of a community health worker-led education programme, with a household survey of house features",
+   "licence": "CC BY-NC (as listed by Europe PMC)",
+   "limits": "The 'west open' house is described as locally desirable and recorded as a covariate; the trial does not report it as an effect. One low-income area of one city."
+  },
+  {
+   "id": "karachi-heat-emergencies",
+   "title": "Heat Emergencies: Perceptions and Practices of Community Members and Emergency Department Healthcare Providers in Karachi, Pakistan: A Qualitative Study",
+   "publisher": "International Journal of Environmental Research and Public Health (MDPI)",
+   "url": "https://doi.org/10.3390/ijerph18094736",
+   "doi": "10.3390/ijerph18094736",
+   "pmid": "33946755",
+   "pmcid": "PMC8125281",
+   "published": "2021-04-29",
+   "design": "Qualitative: focus group discussions with residents and community health workers, and in-depth interviews with emergency department staff",
+   "licence": "CC BY (as listed by Europe PMC)",
+   "limits": "What residents describe and believe; drinks are not tested for effect. Remedies described for heat illness are not shown here and are never advice."
+  },
+  {
+   "id": "faisalabad-low-income",
+   "title": "Thermal Discomfort Levels, Building Design Concepts, and Some Heat Mitigation Strategies in Low-Income Communities of a South Asian City",
+   "publisher": "International Journal of Environmental Research and Public Health (MDPI)",
+   "url": "https://doi.org/10.3390/ijerph18052535",
+   "doi": "10.3390/ijerph18052535",
+   "pmid": "33806383",
+   "pmcid": "PMC7967520",
+   "published": "2021-03-04",
+   "design": "Indoor and outdoor temperature logging in 52 houses, with interviews and questionnaires",
+   "licence": "CC BY (as listed by Europe PMC)",
+   "limits": "One summer in one city. Strategies are what residents described; their effect was not measured."
+  },
+  {
+   "id": "matiari-rehab-protocol",
+   "title": "Structural heat adaptation and education in a rural setting of Pakistan: protocol for a randomised controlled trial",
+   "publisher": "BMJ Open",
+   "url": "https://doi.org/10.1136/bmjopen-2026-121448",
+   "doi": "10.1136/bmjopen-2026-121448",
+   "pmid": "42674797",
+   "pmcid": "PMC13536121",
+   "published": "2026-08-31",
+   "design": "Protocol for a cluster randomised controlled trial of structural retrofits with community education",
+   "licence": "CC BY (as listed by Europe PMC)",
+   "limits": "A protocol: what the trial plans to do, not results. The historical description of vernacular strategies is the authors' summary of other work."
+  },
+  {
+   "id": "terai-farmers",
+   "title": "Socio-Economic Impact of and Adaptation to Extreme Heat and Cold of Farmers in the Food Bowl of Nepal",
+   "publisher": "International Journal of Environmental Research and Public Health (MDPI)",
+   "url": "https://doi.org/10.3390/ijerph16091578",
+   "doi": "10.3390/ijerph16091578",
+   "pmid": "31064089",
+   "pmcid": "PMC6539874",
+   "published": "2019-05-06",
+   "design": "Household survey of farmers",
+   "licence": "CC BY (as listed by Europe PMC)",
+   "limits": "Self-reported adaptation and productivity; no measurement of heat exposure."
+  },
+  {
+   "id": "lk-ncp-dehydration",
+   "title": "Relevance of heat stress and dehydration to chronic kidney disease (CKDu) in Sri Lanka",
+   "publisher": "Preventive Medicine Reports (Elsevier)",
+   "url": "https://doi.org/10.1016/j.pmedr.2019.100928",
+   "doi": "10.1016/j.pmedr.2019.100928",
+   "pmid": "31304082",
+   "pmcid": "PMC6603435",
+   "published": "2019-06-22",
+   "design": "Cross-sectional survey with urine testing and WBGT readings, in villages grouped by kidney disease prevalence",
+   "licence": "CC BY-NC-ND (as listed by Europe PMC)",
+   "limits": "Cross-sectional; the link between heat, water intake and kidney disease is not settled, and the article sets out other suspected causes."
+  },
+  {
+   "id": "lk-ckdu-water",
+   "title": "Environmental and occupational exposures for chronic kidney disease of unknown aetiology (CKDu): field investigations in rural Sri Lanka",
+   "publisher": "BMC Public Health",
+   "url": "https://doi.org/10.1186/s12889-026-28172-9",
+   "doi": "10.1186/s12889-026-28172-9",
+   "pmid": "42316135",
+   "pmcid": "PMC13520464",
+   "published": "2026-06-18",
+   "design": "Field observation and informal conversations with villagers, with village-level comparisons",
+   "licence": "CC BY-NC-ND (as listed by Europe PMC)",
+   "limits": "Describes how water sources are used and what limits access; it does not measure heat exposure or water intake."
+  },
+  {
+   "id": "colombo-highrise",
+   "title": "Behavioural adaptations and housing modification: a case study of a low-income high-rise housing estate in Sri Lanka",
+   "publisher": "Proceedings of the 12th World Construction Symposium (University of Moratuwa); author's accepted manuscript in the Kent Academic Repository",
+   "url": "https://doi.org/10.31705/WCS.2024.22",
+   "doi": "10.31705/WCS.2024.22",
+   "pmid": null,
+   "pmcid": null,
+   "published": "2024-08-09",
+   "design": "Case study: pilot survey, interviews and observation in one low-income high-rise block",
+   "licence": "Not stated (the repository lists the licence as unspecified); cited, not reproduced",
+   "limits": "One block; adaptations described and observed, not measured for temperature. Access to homes for photographs was limited."
   }
  ]
 }

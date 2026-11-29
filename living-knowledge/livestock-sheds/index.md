@@ -126,7 +126,7 @@ Controlled comparison of two shed designs. Not stated in the abstract (Indian da
 
 ## Review, rights and corrections
 
-**Sources last read by the check**: 28 November 2026
+**Sources last read by the check**: 29 November 2026
 
 **Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
 

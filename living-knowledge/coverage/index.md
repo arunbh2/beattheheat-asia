@@ -20,11 +20,11 @@ What was searched, what was found, and where the record is thin. A blank is a ga
 - Searched; none located Searched in this edition; no eligible evidence located. This does not mean no practice exists.
 
 | Documented | Documented | Documented | Documented | Documented | Documented | Documented | Documented |
-Pakistan South Asia | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located |
-Bangladesh South Asia | Preliminary | Preliminary | Searched; none located | Searched; none located | Searched; none located | Documented | Searched; none located | Searched; none located |
-Nepal South Asia | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Preliminary | Searched; none located | Searched; none located |
+Pakistan South Asia | Searched; none located | Documented | Searched; none located | Searched; none located | Preliminary | Searched; none located | Searched; none located | Searched; none located |
+Bangladesh South Asia | Preliminary | Preliminary | Preliminary | Searched; none located | Searched; none located | Documented | Searched; none located | Searched; none located |
+Nepal South Asia | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Preliminary | Searched; none located | Preliminary |
 Bhutan South Asia | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located |
-Sri Lanka South Asia | Searched; none located | Preliminary | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located |
+Sri Lanka South Asia | Searched; none located | Documented | Searched; none located | Preliminary | Searched; none located | Searched; none located | Searched; none located | Searched; none located |
 Maldives South Asia | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located |
 Afghanistan South Asia | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located |
 Indonesia Southeast Asia | Searched; none located | Documented | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located |
@@ -57,11 +57,11 @@ West Bengal | | 1 | 2 | 1 | 2 | 1 | | |
 ## Where the evidence is thinnest
 
 - **Clothing and textiles:** 2 checked records.
-- **Agriculture and livestock:** 2 checked records.
-- **Food and diet:** 3 checked records.
 - **Care and recovery:** 3 checked records.
+- **Agriculture and livestock:** 3 checked records.
+- **Food and diet:** 4 checked records.
 
-- **Southeast Asia:** 5 of 37 records. Traditional houses in Malaysia, Indonesia and the Philippines are studied in architecture journals this edition could not read in full.
+- **Southeast Asia:** 5 of 46 records. Traditional houses in Malaysia, Indonesia and the Philippines are studied in architecture journals this edition could not read in full.
 
 - **Care, pregnancy and night heat:** the only study of women's adaptation in pregnancy in India found is a protocol, with findings still to come; a review of state heat plans found twelve of 35 with no recommendations for pregnant or lactating women.
 
@@ -74,6 +74,22 @@ West Bengal | | 1 | 2 | 1 | 2 | 1 | | |
 - Before promoting evaporative practices, check humidity and water supply in the hot season.
 
 Common Shade's suggestion, not a source's recommendation.
+
+## Conditions named in one place so far
+
+A condition one source names, from one place, is listed here as a lead for the next search, not as a finding. It gets its own heading on the conditions page only when a second source, from another place, names it too.
+
+- One source; not yet seen elsewhere**Cooling a household can afford**
+
+The study measured homes whose occupants cannot afford fans or air conditioning; shade was one of the few things that lowered indoor heat there.
+
+People in slums and informal settlements · [Trees shading tin-roofed homes in coastal Chakaria](https://beattheheat.asia/living-knowledge/homestead-shade-chakaria/) · Practice documented in Bangladesh. From claim: The study focused on people who cannot afford indoor heat mitigation in the form of fans or air conditioning.
+
+- One source; not yet seen elsewhere**Separate spaces where women can take part**
+
+The trial plans separate sessions for women and men, a condition for women to take part in this setting.
+
+Women and girls · [Wind catchers, courtyards and thick walls in rural Pakistan, and a trial to retrofit homes in Matiari](https://beattheheat.asia/living-knowledge/sindh-vernacular-retrofit/) · Practice documented in Pakistan. From claim: Sessions are planned to be conducted separately for men and women.
 
 ## Leads for the next edition
 
@@ -100,6 +116,8 @@ Common Shade's suggestion, not a source's recommendation.
 - Air-welled terraced house, Malaysia (MDPI): MDPI refused this container (403); abstract read through Europe PMC. Used at abstract level; the GitHub source check reads the page.
 - State heat action plans maternal analysis (Wiley): Wiley refused (403); abstract read through Europe PMC. Used at abstract level.
 - UNICEF and UNFPA heat pages at first-tried addresses: 404. Found current pages by search: UNICEF East Asia and Pacific heat wave tips; UNFPA Arab States article.
+
+1 draft record is held back until every claim passes the source check.
 
 ---
 Human edition: https://beattheheat.asia/living-knowledge/coverage/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

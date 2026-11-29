@@ -133,6 +133,19 @@ Common Shade's suggestion, not a source's recommendation.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
+## Learn from elsewhere
+
+Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
+
+- Analogue [Drinking water through the working day in Sri Lanka's dry-zone farming villages](https://beattheheat.asia/living-knowledge/lk-dryzone-water/)
+**What matches:** Both find women drinking less than they need during hot work, and point to conditions beyond the water itself.
+
+**What differs:** In Tamil Nadu's salt pans, the sources link women's low intake to missing toilets; in Sri Lanka's dry zone the source does not say why women drank less, and cost and travel time limited safer water. The Sri Lankan studies sit within debated research on kidney disease.
+
+**Test first:** Ask women workers directly what stops them drinking at work: toilets, time, cost or distance to safe water.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Do women drink more, and report fewer urinary problems, once private toilets are provided at hot workplaces?
