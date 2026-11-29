@@ -1163,6 +1163,19 @@
         "open": "Kerala, coastal Andhra Pradesh, the Konkan and Mumbai, Bihar, Uttar Pradesh, Punjab and Haryana, the northeast and Kutch; searches in local languages; any study that measures what changes for a group when a condition such as toilets or paid rest changes." },
       "pages": [["/living-knowledge/", "Living Knowledge"], ["/living-knowledge/conditions/", "What lets people use a practice"]], "action": ["What lets people use a practice", "/living-knowledge/conditions/"],
       "links": [{ "to": "lever:heatrules", "why": "The conditions page sets out what the sources say lets workers rest, drink and keep earning while they protect themselves.", "basis": "record" }]
+    },
+    {
+      "id": "g-living-knowledge-south-asia", "kind": "tool", "root": "practical", "added": "2026-11-29", "pr": 379,
+      "title": "Living Knowledge in Bangladesh, Pakistan, Nepal and Sri Lanka",
+      "why": "Homes in Karachi built to face the sea breeze, rooftop nights in Faisalabad, shade around coastal homes in Bangladesh where indoor heat was measured, shade breaks among Nepal's outdoor workers and light wells in Colombo's resettlement towers: each with who can use it, as its sources show, and a first list of conditions named in one place so far.",
+      "places": ["bangladesh", "nepal", "sri-lanka", "region"], "people": ["workers", "women"], "topics": ["coolbydesign", "heatrules"],
+      "event": { "what": "Feature published", "date": "2026-11-29" },
+      "review": "Ten new sources were checked on GitHub with every term found, and two first-edition studies found again were re-read in full text rather than added twice. A condition named by one source in one place is listed as a lead, not a finding. Every record carries an editorial reading only.",
+      "effort": { "asked": "Which local practices for living with heat are documented in Bangladesh, Pakistan, Nepal and Sri Lanka, and what decides who can use them?",
+        "inbox": "data/inbox/2026-11-lk-wave2-south-asia",
+        "open": "Jacobabad, windcatchers in Hyderabad, Sindh, Tharu mud houses, char and coastal houses in Bangladesh, Red Crescent early action and Sri Lanka's dry-zone tank villages, whose studies sit on hosts this session could not reach; searches in Bangla, Urdu, Sindhi, Nepali, Sinhala and Tamil." },
+      "pages": [["/living-knowledge/", "Living Knowledge"], ["/living-knowledge/coverage/#emerging", "Conditions named in one place so far"]], "action": ["Browse the practices", "/living-knowledge/#browse"],
+      "links": [{ "to": "lever:heatrules", "why": "Records from Nepal and Bangladesh show daily wages deciding whether outdoor workers can rest.", "basis": "record" }]
     }
   ]
 }
