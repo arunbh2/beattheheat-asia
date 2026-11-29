@@ -614,6 +614,7 @@ md.push(require("./build-funding.js").llms());
 md.push(require("./build-opportunities.js").md());
 md.push(require("./build-living-knowledge.js").md());
 md.push(require("./build-heat-economy.js").md(SITE));
+md.push(require("./build-heat-economy.js").ledgerMd(SITE));
 // ---- The Heat Assembly: page and game by tools/build-heat-assembly.js, the same words from tools/heat-assembly-text.js ----
 md.push(require("./build-heat-assembly.js").md(D, SITE));
 // ---- State of the field: the latest published edition and the archive, from tools/sof-text.js ----
