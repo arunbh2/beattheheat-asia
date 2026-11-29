@@ -1150,6 +1150,19 @@
                   "open": "The full Greenpeace India and National Hawkers Federation report with its exact Delhi figures; the WIEGO Bangkok brief in readable text; any evaluation of market shade, toilets or stall-minding on vendors' health or earnings." },
       "pages": [["/market-heat/", "Heat in markets and street vending"], ["/market-heat/worksheet/", "Walk the market together"]], "action": ["Explore a market", "/market-heat/#explore"],
       "links": [{ "to": "lever:heatrules", "why": "The intervention library sets out what lets vendors and porters drink, rest and stop in an open market, measure by measure.", "basis": "record" }]
+    },
+    {
+      "id": "g-living-knowledge-india", "kind": "tool", "root": "practical", "added": "2026-11-29", "pr": 378,
+      "title": "Living Knowledge across India, and what lets people use a practice",
+      "why": "Living Knowledge now reaches eight Indian states, from summer water booths in Telangana to straw on slum roofs in Odisha and tree-shade rest at West Bengal brickfields. Each record says who can use a practice, as its sources show, and a new page reads across every record for the conditions that decide it: toilets and privacy, pay during rest, secure tenure, and who does the household work and care.",
+      "places": ["india", "region"], "people": ["workers", "women"], "topics": ["coolbydesign", "heatrules"],
+      "event": { "what": "Feature published", "date": "2026-11-29" },
+      "review": "Fifteen new sources were checked on GitHub with every term found. Who can use a practice is recorded only where a source describes it, each line tied to one of the record's own checked claims; grouping a line under a condition is labelled an editorial reading. Every record carries an editorial reading only; no community, second-coder or expert review has been done.",
+      "effort": { "asked": "Which local practices for living with heat are documented across India's states, and what do the sources say decides whether women, older people, informal workers and households in informal settlements can use them?",
+        "inbox": "data/inbox/2026-11-lk-wave1-india",
+        "open": "Kerala, coastal Andhra Pradesh, the Konkan and Mumbai, Bihar, Uttar Pradesh, Punjab and Haryana, the northeast and Kutch; searches in local languages; any study that measures what changes for a group when a condition such as toilets or paid rest changes." },
+      "pages": [["/living-knowledge/", "Living Knowledge"], ["/living-knowledge/conditions/", "What lets people use a practice"]], "action": ["What lets people use a practice", "/living-knowledge/conditions/"],
+      "links": [{ "to": "lever:heatrules", "why": "The conditions page sets out what the sources say lets workers rest, drink and keep earning while they protect themselves.", "basis": "record" }]
     }
   ]
 }
