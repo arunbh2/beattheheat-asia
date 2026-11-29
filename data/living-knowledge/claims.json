@@ -2437,6 +2437,1049 @@
     ]
    ],
    "locator": "Data collection"
+  },
+  {
+   "practice": "banco-roofs-burkina",
+   "sources": [
+    "nouna-cool-roofs"
+   ],
+   "id": "c-banco-replaced",
+   "text": "The study reports that many banco roofs traditionally used in rural Burkina Faso have been replaced with corrugated metal sheets, because banco needs high maintenance and gives poor protection against rain.",
+   "status": "interpretation",
+   "outcome": "use",
+   "terms": [
+    [
+     "nouna-cool-roofs",
+     "banco roofs traditionally used have been replaced with these corrugated metal sheets"
+    ]
+   ],
+   "locator": "Introduction"
+  },
+  {
+   "practice": "banco-roofs-burkina",
+   "sources": [
+    "nouna-cool-roofs"
+   ],
+   "id": "c-banco-cool",
+   "text": "Participants considered banco roofs superior for keeping homes cool.",
+   "status": "reported",
+   "outcome": "thermal",
+   "terms": [
+    [
+     "nouna-cool-roofs",
+     "banco roofs were considered superior for keeping homes cool"
+    ]
+   ],
+   "locator": "Results"
+  },
+  {
+   "practice": "banco-roofs-burkina",
+   "sources": [
+    "nouna-cool-roofs"
+   ],
+   "id": "c-banco-poor",
+   "text": "A participant said that in a banco house you are at peace, but people call you poor.",
+   "status": "reported",
+   "outcome": "constraint",
+   "terms": [
+    [
+     "nouna-cool-roofs",
+     "if it’s a banco house , you’re at peace but people call you poor"
+    ]
+   ],
+   "locator": "Results, quotation"
+  },
+  {
+   "practice": "banco-roofs-burkina",
+   "sources": [
+    "nouna-cool-roofs"
+   ],
+   "id": "c-banco-skill",
+   "text": "A participant said there is no longer a qualified hand for banco building like the people of the past.",
+   "status": "reported",
+   "outcome": "constraint",
+   "terms": [
+    [
+     "nouna-cool-roofs",
+     "there’s no longer a qualified hand in this matter like the people of the past"
+    ]
+   ],
+   "locator": "Results, quotation"
+  },
+  {
+   "practice": "banco-roofs-burkina",
+   "sources": [
+    "nouna-cool-roofs"
+   ],
+   "id": "c-banco-wood",
+   "text": "The authors note that banco roofs need wood for structural support, and that wood is becoming scarcer.",
+   "status": "interpretation",
+   "outcome": "constraint",
+   "terms": [
+    [
+     "nouna-cool-roofs",
+     "Banco roofs also require wood to provide structural support, whose availability is diminishing"
+    ]
+   ],
+   "locator": "Discussion"
+  },
+  {
+   "practice": "cool-roof-views-africa",
+   "sources": [
+    "nouna-cool-roofs"
+   ],
+   "id": "c-crv-nouna",
+   "text": "In Nouna, affordability and longevity of the cool roof were major considerations affecting whether residents found it acceptable.",
+   "status": "reported",
+   "outcome": "constraint",
+   "terms": [
+    [
+     "nouna-cool-roofs",
+     "Affordability and longevity of the cool roof were major considerations affecting acceptability"
+    ]
+   ],
+   "locator": "Discussion"
+  },
+  {
+   "practice": "cool-roof-views-africa",
+   "sources": [
+    "nouna-cool-roofs"
+   ],
+   "id": "c-crv-electric",
+   "text": "Of the 600 households enrolled in the Nouna trial, only 19 had access to electricity.",
+   "status": "observed",
+   "outcome": "setting",
+   "terms": [
+    [
+     "nouna-cool-roofs",
+     "only 19 households have access to electricity"
+    ]
+   ],
+   "locator": "Discussion"
+  },
+  {
+   "practice": "cool-roof-views-africa",
+   "sources": [
+    "umlazi-cool-roofs"
+   ],
+   "id": "c-crv-cost",
+   "text": "Umlazi participants felt the current cost of paint may make the intervention inaccessible to those most in need of it, as most people were unemployed.",
+   "status": "reported",
+   "outcome": "constraint",
+   "terms": [
+    [
+     "umlazi-cool-roofs",
+     "the current cost of paint may make the intervention inaccessible to those most in need of it"
+    ],
+    [
+     "umlazi-cool-roofs",
+     "most people were unemployed"
+    ]
+   ],
+   "locator": "Abstract, results"
+  },
+  {
+   "practice": "cool-roof-views-africa",
+   "sources": [
+    "umlazi-cool-roofs"
+   ],
+   "id": "c-crv-informal",
+   "text": "Umlazi participants questioned whether cool roofs would suit existing informal housing structures lacking traditional roofs.",
+   "status": "reported",
+   "outcome": "constraint",
+   "terms": [
+    [
+     "umlazi-cool-roofs",
+     "compatibility with existing informal housing structures lacking traditional roofs"
+    ]
+   ],
+   "locator": "Abstract, results"
+  },
+  {
+   "practice": "cool-roof-views-africa",
+   "sources": [
+    "umlazi-cool-roofs"
+   ],
+   "id": "c-crv-older",
+   "text": "Participants raised concerns that some older people might believe that white roofs attract death.",
+   "status": "reported",
+   "outcome": "constraint",
+   "terms": [
+    [
+     "umlazi-cool-roofs",
+     "some older people might believe that white roofs attract death"
+    ]
+   ],
+   "locator": "Abstract, results"
+  },
+  {
+   "practice": "cool-roof-views-africa",
+   "sources": [
+    "umlazi-cool-roofs"
+   ],
+   "id": "c-crv-diy",
+   "text": "The proposed paint can be applied by homeowners and needs washing once a year.",
+   "status": "interpretation",
+   "outcome": "method",
+   "terms": [
+    [
+     "umlazi-cool-roofs",
+     "Homeowners will be able to apply the paint, which requires washing annually to maintain the surface"
+    ]
+   ],
+   "locator": "Methods"
+  },
+  {
+   "practice": "siaya-mat-ceilings",
+   "sources": [
+    "siaya-house-modifications"
+   ],
+   "id": "c-siaya-mats",
+   "text": "Mat-ceiling houses were fitted with papyrus reed mats installed horizontally across the roof space as a ceiling for cooling.",
+   "status": "observed",
+   "outcome": "method",
+   "terms": [
+    [
+     "siaya-house-modifications",
+     "Mat-ceiling houses were fitted with horizontally installed papyrus reed mats"
+    ]
+   ],
+   "locator": "Results, housing modifications"
+  },
+  {
+   "practice": "siaya-mat-ceilings",
+   "sources": [
+    "siaya-house-modifications"
+   ],
+   "id": "c-siaya-houses",
+   "text": "The rural houses had walls of mud and sticks and roofs of corrugated iron sheets.",
+   "status": "observed",
+   "outcome": "setting",
+   "terms": [
+    [
+     "siaya-house-modifications",
+     "walls made of mud and sticks and roofs of corrugated iron sheets"
+    ],
+    [
+     "siaya-house-modifications",
+     "Siaya County, western Kenya"
+    ]
+   ],
+   "locator": "Results, housing modifications"
+  },
+  {
+   "practice": "siaya-mat-ceilings",
+   "sources": [
+    "siaya-house-modifications"
+   ],
+   "id": "c-siaya-roof",
+   "text": "The indoor heat index was lowest in houses with white-painted cool roofs.",
+   "status": "measured",
+   "outcome": "thermal",
+   "terms": [
+    [
+     "siaya-house-modifications",
+     "The HI in cool-roof houses was the lowest"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "siaya-mat-ceilings",
+   "sources": [
+    "siaya-house-modifications"
+   ],
+   "id": "c-siaya-night",
+   "text": "Mat-ceiling houses lowered the daytime heat index but raised it at night compared with unchanged houses.",
+   "status": "measured",
+   "outcome": "thermal",
+   "terms": [
+    [
+     "siaya-house-modifications",
+     "Mat-ceiling houses lowered daytime HI but increased nighttime HI compared to control"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "siaya-mat-ceilings",
+   "sources": [
+    "siaya-house-modifications"
+   ],
+   "id": "c-siaya-nets",
+   "text": "The authors note that hotter nights reduce the use of insecticide-treated bed nets.",
+   "status": "interpretation",
+   "outcome": "health",
+   "terms": [
+    [
+     "siaya-house-modifications",
+     "climate-induced temperature increases further reduce long-lasting insecticidal net (LLIN) use during hot nights"
+    ]
+   ],
+   "locator": "Introduction"
+  },
+  {
+   "practice": "kilifi-mothers-shade",
+   "sources": [
+    "kilifi-mothers-heat"
+   ],
+   "id": "c-kil-five",
+   "text": "Women in rural Kilifi described seeking outdoor shade and fresh air among their main ways of coping with extreme heat.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "kilifi-mothers-heat",
+     "rural Kilifi"
+    ],
+    [
+     "kilifi-mothers-heat",
+     "seeking outdoor shade and fresh air"
+    ]
+   ],
+   "locator": "Abstract, results"
+  },
+  {
+   "practice": "kilifi-mothers-shade",
+   "sources": [
+    "kilifi-mothers-heat"
+   ],
+   "id": "c-kil-mat",
+   "text": "A woman said she takes her mat and rests under a tree because inside the house the body feels as if it is burning.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "kilifi-mothers-heat",
+     "I take my mat and rest under it"
+    ]
+   ],
+   "locator": "Results, 3.2"
+  },
+  {
+   "practice": "kilifi-mothers-shade",
+   "sources": [
+    "kilifi-mothers-heat"
+   ],
+   "id": "c-kil-mil",
+   "text": "Mothers-in-law reinforced the practice of keeping babies in shaded outdoor areas during hot weather.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "kilifi-mothers-heat",
+     "Mothers-in-law reinforced this practice"
+    ]
+   ],
+   "locator": "Results, 3.2"
+  },
+  {
+   "practice": "kilifi-mothers-shade",
+   "sources": [
+    "kilifi-mothers-heat"
+   ],
+   "id": "c-kil-night",
+   "text": "Many chose to sleep outdoors despite unsafe locations, security risks and mosquitoes; a health volunteer advised against it because nets cannot be used outside.",
+   "status": "reported",
+   "outcome": "health",
+   "terms": [
+    [
+     "kilifi-mothers-heat",
+     "Many choose to sleep outdoors despite the unsafe locations"
+    ],
+    [
+     "kilifi-mothers-heat",
+     "I tell them not to sleep outside because they can't use mosquito nets there"
+    ]
+   ],
+   "locator": "Results, 3.2"
+  },
+  {
+   "practice": "kilifi-mothers-shade",
+   "sources": [
+    "kilifi-mothers-heat"
+   ],
+   "id": "c-kil-trees",
+   "text": "Outdoor shade was becoming scarce as tree cover diminished.",
+   "status": "reported",
+   "outcome": "constraint",
+   "terms": [
+    [
+     "kilifi-mothers-heat",
+     "Outdoor shade was increasingly scarce"
+    ]
+   ],
+   "locator": "Results"
+  },
+  {
+   "practice": "kilifi-mothers-shade",
+   "sources": [
+    "kilifi-mothers-heat"
+   ],
+   "id": "c-kil-norms",
+   "text": "Expectations about modesty, women's domestic workloads and appropriate newborn care constrained women's coping.",
+   "status": "interpretation",
+   "outcome": "constraint",
+   "terms": [
+    [
+     "kilifi-mothers-heat",
+     "Expectations concerning modesty, women's domestic workloads, and appropriate newborn care further constrained coping"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "kilifi-mothers-shade",
+   "sources": [
+    "kilifi-mothers-heat"
+   ],
+   "id": "c-kil-share",
+   "text": "Women were better able to protect themselves and their infants when male partners and mothers-in-law shared water collection, household work and childcare.",
+   "status": "interpretation",
+   "outcome": "access",
+   "terms": [
+    [
+     "kilifi-mothers-heat",
+     "Women were better able to protect themselves and their infants when male partners and mothers-in-law shared water collection, household work and childcare"
+    ]
+   ],
+   "locator": "Discussion"
+  },
+  {
+   "practice": "kilifi-mothers-shade",
+   "sources": [
+    "kilifi-mothers-heat"
+   ],
+   "id": "c-kil-water",
+   "text": "Water was one of the few cooling options for households without electricity or fans.",
+   "status": "interpretation",
+   "outcome": "constraint",
+   "terms": [
+    [
+     "kilifi-mothers-heat",
+     "water was one of the few cooling options available to households without electricity or fans"
+    ]
+   ],
+   "locator": "Discussion, 4.4"
+  },
+  {
+   "practice": "delga-shadow-to-shadow",
+   "sources": [
+    "delga-pregnancy-heat"
+   ],
+   "id": "c-delga-shadow",
+   "text": "A pregnant woman said that during the day she moves from shadow to shadow until evening, and that at night she cannot sleep.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "delga-pregnancy-heat",
+     "During the day, you move from shadow to shadow to sit until evening"
+    ]
+   ],
+   "locator": "Results, quotation"
+  },
+  {
+   "practice": "delga-shadow-to-shadow",
+   "sources": [
+    "delga-pregnancy-heat"
+   ],
+   "id": "c-delga-40",
+   "text": "The authors note that a taboo on taking the baby outside before the 40th day may worsen some effects of heat.",
+   "status": "interpretation",
+   "outcome": "constraint",
+   "terms": [
+    [
+     "delga-pregnancy-heat",
+     "a taboo on taking the baby outside before the 40th day"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "delga-shadow-to-shadow",
+   "sources": [
+    "delga-pregnancy-heat"
+   ],
+   "id": "c-delga-power",
+   "text": "The study cites an estimate that in 2020 only 20% of Burkina Faso's population, and 3% in rural areas, had access to electricity.",
+   "status": "interpretation",
+   "outcome": "setting",
+   "terms": [
+    [
+     "delga-pregnancy-heat",
+     "only 20% of the population (66% in urban areas, 3% in rural areas) had access to electricity"
+    ]
+   ],
+   "locator": "Introduction"
+  },
+  {
+   "practice": "gambia-farm-shade",
+   "sources": [
+    "gambia-pregnant-farmers"
+   ],
+   "id": "c-gm-shade",
+   "text": "The most common techniques included resting in the shade while working and completing work in several shorter stretches.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "gambia-pregnant-farmers",
+     "resting in the shade while working, completing their work in multiple shorter time increments"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "gambia-farm-shade",
+   "sources": [
+    "gambia-pregnant-farmers"
+   ],
+   "id": "c-gm-water",
+   "text": "A woman described parking her water in the shade and drinking it while resting under a tree when tired and hot.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "gambia-pregnant-farmers",
+     "park my water in the shade"
+    ]
+   ],
+   "locator": "Results, quotation"
+  },
+  {
+   "practice": "gambia-farm-shade",
+   "sources": [
+    "gambia-pregnant-farmers"
+   ],
+   "id": "c-gm-dress",
+   "text": "Norms around dress and modesty kept women from wearing lighter clothing in the field, though they did at home.",
+   "status": "reported",
+   "outcome": "constraint",
+   "terms": [
+    [
+     "gambia-pregnant-farmers",
+     "social norms around dress and modesty prevented them from doing this while in the field"
+    ]
+   ],
+   "locator": "Results"
+  },
+  {
+   "practice": "gambia-farm-shade",
+   "sources": [
+    "gambia-pregnant-farmers"
+   ],
+   "id": "c-gm-income",
+   "text": "Income lost was not often replaced by other means.",
+   "status": "interpretation",
+   "outcome": "livelihood",
+   "terms": [
+    [
+     "gambia-pregnant-farmers",
+     "income lost was not often replaced by other means"
+    ]
+   ],
+   "locator": "Discussion"
+  },
+  {
+   "practice": "gambia-farm-shade",
+   "sources": [
+    "gambia-pregnant-farmers"
+   ],
+   "id": "c-gm-cowife",
+   "text": "One woman was able to split household duties with her co-wife, giving her more time for rest during pregnancy.",
+   "status": "reported",
+   "outcome": "access",
+   "terms": [
+    [
+     "gambia-pregnant-farmers",
+     "split household duties with her co-wife, enabling more time for rest during her pregnancy"
+    ]
+   ],
+   "locator": "Discussion"
+  },
+  {
+   "practice": "gambia-farm-shade",
+   "sources": [
+    "gambia-pregnant-farmers"
+   ],
+   "id": "c-gm-group",
+   "text": "Collective work, where all members are expected to contribute equally, limited some women's ability to pace themselves.",
+   "status": "interpretation",
+   "outcome": "constraint",
+   "terms": [
+    [
+     "gambia-pregnant-farmers",
+     "collective work where social norms expect all members to contribute equally"
+    ]
+   ],
+   "locator": "Discussion"
+  },
+  {
+   "practice": "gambia-farm-shade",
+   "sources": [
+    "gambia-pregnant-farmers"
+   ],
+   "id": "c-gm-older",
+   "text": "Older women had more agency in deciding what kind of work to carry out.",
+   "status": "interpretation",
+   "outcome": "access",
+   "terms": [
+    [
+     "gambia-pregnant-farmers",
+     "older women had a higher level of agency in deciding what kind of work to carry out"
+    ]
+   ],
+   "locator": "Discussion"
+  },
+  {
+   "practice": "bawku-food-cloth",
+   "sources": [
+    "bawku-farmers"
+   ],
+   "id": "c-bawku-food",
+   "text": "Farmers in Bawku East reported eating traditional food that induces regular intake of water as a way of coping with heat.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "bawku-farmers",
+     "Bawku East"
+    ],
+    [
+     "bawku-farmers",
+     "Eating traditional food which induces regular intake of water"
+    ]
+   ],
+   "locator": "Results, table 3"
+  },
+  {
+   "practice": "bawku-food-cloth",
+   "sources": [
+    "bawku-farmers"
+   ],
+   "id": "c-bawku-cloth",
+   "text": "Some farmers reported wearing airy traditional cloth or covering the head with a traditional scarf.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "bawku-farmers",
+     "Wearing traditional cloth which is airy"
+    ],
+    [
+     "bawku-farmers",
+     "Cover head with traditional scarf"
+    ]
+   ],
+   "locator": "Results, table 3"
+  },
+  {
+   "practice": "bawku-food-cloth",
+   "sources": [
+    "bawku-farmers"
+   ],
+   "id": "c-bawku-shade",
+   "text": "At the farm, some farmers reported getting away to shade for a while; at night, some slept outside the room.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "bawku-farmers",
+     "Get away to a shade for a while"
+    ],
+    [
+     "bawku-farmers",
+     "Sleeping outside the room"
+    ]
+   ],
+   "locator": "Results, tables 2 and 3"
+  },
+  {
+   "practice": "bawku-food-cloth",
+   "sources": [
+    "bawku-farmers"
+   ],
+   "id": "c-bawku-chores",
+   "text": "Most respondents said heat makes domestic chores difficult.",
+   "status": "reported",
+   "outcome": "experience",
+   "terms": [
+    [
+     "bawku-farmers",
+     "Makes domestic chores difficult"
+    ]
+   ],
+   "locator": "Results, table 1"
+  },
+  {
+   "practice": "injera-bakers-rest",
+   "sources": [
+    "injera-bakers"
+   ],
+   "id": "c-inj-mitad",
+   "text": "Injera is traditionally baked on hot clay griddles (mitads), and the baking is done only by women.",
+   "status": "interpretation",
+   "outcome": "setting",
+   "terms": [
+    [
+     "injera-bakers",
+     "Injera, a staple food for millions, is traditionally baked on hot clay griddles (mitads)"
+    ],
+    [
+     "injera-bakers",
+     "injera baking is performed exclusively by women"
+    ]
+   ],
+   "locator": "Introduction, methods"
+  },
+  {
+   "practice": "injera-bakers-rest",
+   "sources": [
+    "injera-bakers"
+   ],
+   "id": "c-inj-rooms",
+   "text": "Women often work in enclosed or semi-enclosed spaces with poor ventilation.",
+   "status": "interpretation",
+   "outcome": "setting",
+   "terms": [
+    [
+     "injera-bakers",
+     "enclosed or semi-enclosed spaces with poor ventilation"
+    ]
+   ],
+   "locator": "Introduction"
+  },
+  {
+   "practice": "injera-bakers-rest",
+   "sources": [
+    "injera-bakers"
+   ],
+   "id": "c-inj-factors",
+   "text": "Lack of cold drinking water and inadequate rest breaks were associated with heat-related illness.",
+   "status": "modelled",
+   "outcome": "association",
+   "terms": [
+    [
+     "injera-bakers",
+     "lack of cold drinking water"
+    ],
+    [
+     "injera-bakers",
+     "inadequate rest breaks"
+    ]
+   ],
+   "locator": "Abstract, results"
+  },
+  {
+   "practice": "swahili-mombasa",
+   "sources": [
+    "mombasa-swahili"
+   ],
+   "id": "c-sw-walls",
+   "text": "Old Town walls are generally built of coral rag bonded with coral lime or soil.",
+   "status": "interpretation",
+   "outcome": "setting",
+   "terms": [
+    [
+     "mombasa-swahili",
+     "Old Town, Mombasa"
+    ],
+    [
+     "mombasa-swahili",
+     "coral rag bonded with coral lime or soil"
+    ]
+   ],
+   "locator": "Wall thermal mass"
+  },
+  {
+   "practice": "swahili-mombasa",
+   "sources": [
+    "mombasa-swahili"
+   ],
+   "id": "c-sw-baraza",
+   "text": "A baraza is a low stone or concrete bench attached to the main building facade, where people sit in the street's shade.",
+   "status": "observed",
+   "outcome": "use",
+   "terms": [
+    [
+     "mombasa-swahili",
+     "The baraza is a low stone or concrete bench/seat that is attached to the main building facade"
+    ]
+   ],
+   "locator": "Urban and building scale strategies"
+  },
+  {
+   "practice": "swahili-mombasa",
+   "sources": [
+    "mombasa-swahili"
+   ],
+   "id": "c-sw-breeze",
+   "text": "Inclined streets toward the coast channel sea breezes.",
+   "status": "interpretation",
+   "outcome": "thermal",
+   "terms": [
+    [
+     "mombasa-swahili",
+     "channelling sea breezes"
+    ]
+   ],
+   "locator": "Street geometry"
+  },
+  {
+   "practice": "swahili-mombasa",
+   "sources": [
+    "mombasa-swahili"
+   ],
+   "id": "c-sw-logger",
+   "text": "Of the two street loggers, the one with direct breeze from the sea recorded somewhat lower temperatures.",
+   "status": "measured",
+   "outcome": "thermal",
+   "terms": [
+    [
+     "mombasa-swahili",
+     "the logger that had direct breeze from the sea recorded fairly lower temperatures"
+    ]
+   ],
+   "locator": "Conclusions"
+  },
+  {
+   "practice": "swahili-mombasa",
+   "sources": [
+    "mombasa-swahili"
+   ],
+   "id": "c-sw-shutters",
+   "text": "Double louvred shutters can be opened at the top for air while the lower part shades occupants.",
+   "status": "interpretation",
+   "outcome": "thermal",
+   "terms": [
+    [
+     "mombasa-swahili",
+     "Double louver shutters perform a dual purpose"
+    ]
+   ],
+   "locator": "Building scale strategies"
+  },
+  {
+   "practice": "swahili-mombasa",
+   "sources": [
+    "mombasa-swahili"
+   ],
+   "id": "c-sw-court",
+   "text": "High exterior walls shade the courtyards and keep them cool.",
+   "status": "interpretation",
+   "outcome": "thermal",
+   "terms": [
+    [
+     "mombasa-swahili",
+     "The high exterior walls provide shade for the courtyards"
+    ]
+   ],
+   "locator": "Courtyards"
+  },
+  {
+   "practice": "egypt-malqaf",
+   "sources": [
+    "egypt-malqaf"
+   ],
+   "id": "c-malqaf-old",
+   "text": "The malqaf, or windcatcher, has been used in Egypt since very early times.",
+   "status": "interpretation",
+   "outcome": "use",
+   "terms": [
+    [
+     "egypt-malqaf",
+     "The malqaf or windcatcher has been around in Egypt"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "egypt-malqaf",
+   "sources": [
+    "egypt-malqaf"
+   ],
+   "id": "c-malqaf-shaft",
+   "text": "The malqaf is a shaft rising high above the building with an opening facing the prevailing wind.",
+   "status": "interpretation",
+   "outcome": "method",
+   "terms": [
+    [
+     "egypt-malqaf",
+     "The malqaf is a shaft rising high above the building with uni-directional opening facing the prevailing wind"
+    ]
+   ],
+   "locator": "1.3"
+  },
+  {
+   "practice": "egypt-malqaf",
+   "sources": [
+    "egypt-malqaf"
+   ],
+   "id": "c-malqaf-height",
+   "text": "In the traditional buildings analysed, the most common shaft height in Cairene buildings was 6 metres.",
+   "status": "observed",
+   "outcome": "method",
+   "terms": [
+    [
+     "egypt-malqaf",
+     "the most common height in Cairene buildings was 6m"
+    ]
+   ],
+   "locator": "2.1"
+  },
+  {
+   "practice": "egypt-malqaf",
+   "sources": [
+    "egypt-malqaf"
+   ],
+   "id": "c-malqaf-water",
+   "text": "In some analysed buildings, the malqaf directed airflow over water to cool it by evaporation.",
+   "status": "observed",
+   "outcome": "thermal",
+   "terms": [
+    [
+     "egypt-malqaf",
+     "the malqaf was directing the airflow over water elements in order to achieve evaporative cooling"
+    ]
+   ],
+   "locator": "2.1"
+  },
+  {
+   "practice": "egypt-malqaf",
+   "sources": [
+    "egypt-malqaf"
+   ],
+   "id": "c-malqaf-lost",
+   "text": "The author writes that for the last 50 years Egyptian practice has not combined traditional devices with new techniques.",
+   "status": "interpretation",
+   "outcome": "constraint",
+   "terms": [
+    [
+     "egypt-malqaf",
+     "for the last 50 years, Egyptian practice has failed in combining traditional architectural devices into new techniques"
+    ]
+   ],
+   "locator": "1.2"
+  },
+  {
+   "practice": "morocco-courtyards",
+   "sources": [
+    "morocco-courtyards"
+   ],
+   "id": "c-mor-small",
+   "text": "In hot regions, courtyards are designed with small dimensions and shaded by tall walls.",
+   "status": "interpretation",
+   "outcome": "thermal",
+   "terms": [
+    [
+     "morocco-courtyards",
+     "courtyards are designed with small dimensions and are shaded by tall walls"
+    ]
+   ],
+   "locator": "5"
+  },
+  {
+   "practice": "morocco-courtyards",
+   "sources": [
+    "morocco-courtyards"
+   ],
+   "id": "c-mor-water",
+   "text": "Within the courtyard, plants and fountains help cool the air by evaporation.",
+   "status": "interpretation",
+   "outcome": "thermal",
+   "terms": [
+    [
+     "morocco-courtyards",
+     "the use of plants and fountains aids in cooling the air through the process of evaporation"
+    ]
+   ],
+   "locator": "5"
+  },
+  {
+   "practice": "morocco-courtyards",
+   "sources": [
+    "morocco-courtyards"
+   ],
+   "id": "c-mor-night",
+   "text": "Inhabitants used the courtyard to gather cool breezes at night and for shelter from the sun by day.",
+   "status": "interpretation",
+   "outcome": "use",
+   "terms": [
+    [
+     "morocco-courtyards",
+     "Inhabitants of such regions utilized the courtyard to gather cool breezes during the night"
+    ]
+   ],
+   "locator": "5"
+  },
+  {
+   "practice": "morocco-courtyards",
+   "sources": [
+    "morocco-courtyards"
+   ],
+   "id": "c-mor-uses",
+   "text": "Courtyards accommodated cooking, sleeping, work, play and gardening.",
+   "status": "interpretation",
+   "outcome": "use",
+   "terms": [
+    [
+     "morocco-courtyards",
+     "accommodating cooking, sleeping, work, play, gardening"
+    ]
+   ],
+   "locator": "3"
+  },
+  {
+   "practice": "nubian-vault-burkina",
+   "sources": [
+    "burkina-nubian-vault"
+   ],
+   "id": "c-nv-sim",
+   "text": "The study simulated the thermal behaviour of the mud-brick walls of a Nubian vault.",
+   "status": "modelled",
+   "outcome": "method",
+   "terms": [
+    [
+     "burkina-nubian-vault",
+     "we simulated the thermal behavior of the mud-brick walls of a Nubian vault"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "nubian-vault-burkina",
+   "sources": [
+    "burkina-nubian-vault"
+   ],
+   "id": "c-nv-comfort",
+   "text": "The authors found the level of thermal comfort in the Nubian vault acceptable in both cool and hot periods.",
+   "status": "modelled",
+   "outcome": "thermal",
+   "terms": [
+    [
+     "burkina-nubian-vault",
+     "the level of thermal comfort in the Nubian vault is acceptable in both cool and hot periods"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "nubian-vault-burkina",
+   "sources": [
+    "burkina-nubian-vault"
+   ],
+   "id": "c-nv-sahel",
+   "text": "The authors describe the Nubian vault as adapted to the climatic conditions and traditional know-how of the Sahel.",
+   "status": "interpretation",
+   "outcome": "use",
+   "terms": [
+    [
+     "burkina-nubian-vault",
+     "adapted to the climatic conditions and traditional know-how of the Sahel"
+    ]
+   ],
+   "locator": "Abstract"
   }
  ]
 }

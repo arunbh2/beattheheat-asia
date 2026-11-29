@@ -22,7 +22,9 @@
   };
   const CLIMATE = { "hot-dry": "Hot and dry", "hot-humid": "Hot and humid", tropical: "Tropical (humidity varies)", composite: "Composite (seasonally changing)" };
   const COUNTRY = { IN: "India", PK: "Pakistan", BD: "Bangladesh", NP: "Nepal", BT: "Bhutan", LK: "Sri Lanka", MV: "Maldives", AF: "Afghanistan", ID: "Indonesia", PH: "Philippines", VN: "Viet Nam", TH: "Thailand",
-    KH: "Cambodia", LA: "Lao PDR", MM: "Myanmar", MY: "Malaysia", SG: "Singapore", BN: "Brunei", TL: "Timor-Leste", ASIA: "Several countries" };
+    KH: "Cambodia", LA: "Lao PDR", MM: "Myanmar", MY: "Malaysia", SG: "Singapore", BN: "Brunei", TL: "Timor-Leste", ASIA: "Several countries",
+    // Learning from elsewhere (region "Elsewhere", the owner's decision, 28 November 2026): never part of the Asia coverage grid
+    BF: "Burkina Faso", ET: "Ethiopia", EG: "Egypt", GH: "Ghana", GM: "The Gambia", KE: "Kenya", MA: "Morocco", ZA: "South Africa" };
   const STATUS = { reported: "Community-reported practice", observed: "Observed in the field", measured: "Measured in a specified setting", modelled: "Modelled performance",
     policy: "Policy or plan statement", guidance: "Official health guidance or review", interpretation: "An author's interpretation, not evidence" };
   const STATUS_NOTE = {
