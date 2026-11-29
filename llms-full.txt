@@ -1954,7 +1954,7 @@ Doctors at two Indian hospitals with heatstroke units said more than 90% of the 
 
 In a survey of 721 Delhi street vendors in 2024, 80% saw fewer customers during heatwaves and 49% lost income. (Greenpeace India and National Hawkers Federation, 2024, https://www.greenpeace.org/india/en/press/16737/new-report-by-greenpeace-india-and-national-hawkers-federation-reveals-harsh-heatwave-toll-on-street-vendors/)
 
-In Singapore, a study of 355 workers found each hot day cost a median S$21 in lost income, about 24% of a day’s median pay, and heat at workplaces was often higher than nearby weather stations showed. (NUS Project HeatSafe, 2024, https://medicine.nus.edu.sg/wp-content/uploads/2024/03/PRESS-RELEASE_Project-HeatSafe-18MAR2024-FOR-IMMEDIATE-RELEASE.pdf)
+In Singapore, a study of 355 workers estimated that reduced productivity on each hot day meant a median S$21 in lost income per worker, about 24% of a day’s median pay, and heat at workplaces was often higher than nearby weather stations showed. (NUS Project HeatSafe, 2024, https://medicine.nus.edu.sg/wp-content/uploads/2024/03/PRESS-RELEASE_Project-HeatSafe-18MAR2024-FOR-IMMEDIATE-RELEASE.pdf)
 
 Few delivery platforms in Asia make concessions to riders in hot weather, and riders may not be allowed into restaurants to pick up orders, get a drink of water or use the washroom, according to a source quoted by Eco-Business. (Eco-Business: Heatwave fee for Asia's gig workers does little to cool climate stress, https://www.eco-business.com/news/heatwave-fee-for-asias-gig-workers-does-little-to-cool-climate-stress/)
 
@@ -2428,7 +2428,7 @@ Source: Tamil Nadu Pollution Control Board, G.O. 215, 2023: the tree cover targe
 
 ### Singapore’s heat rules for outdoor work (Singapore, 2023 onwards)
 
-What happened: In one of the world’s densest, most humid cities, the commercial centre has measured up to about 7 °C warmer than the outskirts, and builders, shipyard and landscape workers labour outdoors through it. A study of 355 workers found each hot day cost a median S$21 in lost income.
+What happened: In one of the world’s densest, most humid cities, the commercial centre has measured up to about 7 °C warmer than the outskirts, and builders, shipyard and landscape workers labour outdoors through it. A study of 355 workers estimated that reduced productivity on each hot day meant a median S$21 in lost income per worker.
 
 What they decided: In 2023 Singapore launched a national heat stress advisory, developed by the environment ministry and the National Environment Agency with the Ministry of Health and its expert panel on heat stress, based on wet-bulb globe temperature (WBGT), which counts humidity, sun and wind, with low, moderate and high levels. The Ministry of Manpower made employers check WBGT hourly at outdoor work, give at least 10 minutes’ shaded rest each hour for heavy work at 32 °C or above, help new workers acclimatise, and enforced it.
 
@@ -5334,7 +5334,7 @@ Follow one worker’s money through a heatwave week, build protection, then test
 
 Every worker here is a composite, not a real person. The numbers are examples in local currency a day; change them to match the people you work with. The tool adds up cash. It does not predict illness, productivity or payouts.
 
-- In Singapore, a study of 355 workers found each hot day cost a median S$21, about 24% of a day’s pay. (NUS Project HeatSafe, 2024, https://medicine.nus.edu.sg/wp-content/uploads/2024/03/PRESS-RELEASE_Project-HeatSafe-18MAR2024-FOR-IMMEDIATE-RELEASE.pdf)
+- In Singapore, a study of 355 workers estimated that reduced productivity on each hot day meant a median S$21 in lost income per worker, about 24% of a day’s pay. (NUS Project HeatSafe, 2024, https://medicine.nus.edu.sg/wp-content/uploads/2024/03/PRESS-RELEASE_Project-HeatSafe-18MAR2024-FOR-IMMEDIATE-RELEASE.pdf)
 
 - Of 721 Delhi street vendors surveyed in 2024, 80% saw fewer customers during heatwaves and 49% lost income. (Greenpeace India and National Hawkers Federation, 2024, https://www.greenpeace.org/india/en/press/16737/new-report-by-greenpeace-india-and-national-hawkers-federation-reveals-harsh-heatwave-toll-on-street-vendors/)
 
@@ -5478,7 +5478,7 @@ Who paid: The Government of Lao PDR, through the Southeast Asia Disaster Risk In
 
 Who received it: The government, for emergency response and budget planning.
 
-What it made possible: The first policy paid on a modelled count of people affected, which kept disagreeing with the government’s own figures. The renewed 2025–2027 policy pays on the national disaster office’s reported impact data, up to US$8 million a year. A US$2 million payout was made in September 2025, six days after the figures were finalised.
+What it made possible: The first policy paid on a modelled count of people affected, which kept disagreeing with the government’s own figures. The renewed 2025–2027 policy pays on the national disaster office’s reported impact data, up to US$8 million a year. A US$2 million payout was made in September 2025, six business days after the government’s impact figures were received.
 
 What it left out: The report does not describe how the money then reached affected families.
 
@@ -9383,7 +9383,7 @@ The direction of each relationship comes from evidence already on Common Shade. 
 - Why a break costs a porter paid per load more than one on a day rate. Piece-rate pay and fixed deadlines that make stopping cost money, and no inspection. Source: NUS Project HeatSafe, 2024 (https://medicine.nus.edu.sg/wp-content/uploads/2024/03/PRESS-RELEASE_Project-HeatSafe-18MAR2024-FOR-IMMEDIATE-RELEASE.pdf)
 - Why an open hall can stay unusable for someone who cannot leave work. A cooled building nobody can reach, open at the wrong hours, or a worker who cannot leave work to use it. Source: US Centers for Disease Control and Prevention, in the GHHIN resource library (https://heathealth.info/wp-content/uploads/cdc_47657_DS1-compressed-1.pdf)
 - The same limit for worker cooling stations. A station nobody can leave work to use, or one that closes when the day is hottest. Source: People’s Courage International, 2025: emergency response to the heatwave crisis in South and Southeast Asia (https://www.peoplescourageinternational.org/pdfs/Emergency%20response%20to%20heat%20wave%20crisis%20in%20South%20and%20Southeast%20Asia.pdf)
-- Why a hot day without protection lowers earnings. In Singapore, a study of 355 workers found each hot day cost a median S$21, about 24% of a day’s pay. Source: NUS Project HeatSafe, 2024 (https://medicine.nus.edu.sg/wp-content/uploads/2024/03/PRESS-RELEASE_Project-HeatSafe-18MAR2024-FOR-IMMEDIATE-RELEASE.pdf)
+- Why a hot day without protection lowers earnings. In Singapore, a study of 355 workers estimated that reduced productivity on each hot day meant a median S$21 in lost income per worker, about 24% of a day’s pay. Source: NUS Project HeatSafe, 2024 (https://medicine.nus.edu.sg/wp-content/uploads/2024/03/PRESS-RELEASE_Project-HeatSafe-18MAR2024-FOR-IMMEDIATE-RELEASE.pdf)
 - Why traders lose income in a heatwave. Of 721 Delhi street vendors surveyed in 2024, 80% saw fewer customers during heatwaves and 49% lost income. Source: Greenpeace India and National Hawkers Federation, 2024 (https://www.greenpeace.org/india/en/press/16737/new-report-by-greenpeace-india-and-national-hawkers-federation-reveals-harsh-heatwave-toll-on-street-vendors/)
 - Why informal workers cut hours in the heat. In Bangkok, nearly 80% of informal workers surveyed had cut their hours because of heat. Source: WIEGO and HomeNet Thailand, 2025 (https://www.wiego.org/wp-content/uploads/2025/10/WIEGO-Policy-Brief-33-Climate-Change-and-Heat-Stress.pdf)
 - Why spending that starts when the heat does arrives late. Procurement that starts when the heat does. Source: The Hitavada, 11 May 2026 (https://www.thehitavada.com//Encyc/2026/5/11/green-nets-at-city-squares-relief-measure-or-another-half-planned-half-planned-civic-experiment.html)

@@ -1,7 +1,7 @@
 ---
 title: "Worked heat action plans from Asia | Common Shade"
 url: https://beattheheat.asia/worked-plans/
-updated: 2026-11-26
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -92,7 +92,7 @@ Sources: [Tamil Nadu State Planning Commission, 2024: Beating the Heat](https://
 
 Singapore · 2023 onwards
 
-**What happened:** In one of the world’s densest, most humid cities, the commercial centre has measured up to about 7 °C warmer than the outskirts, and builders, shipyard and landscape workers labour outdoors through it. A study of 355 workers found each hot day cost a median S$21 in lost income.
+**What happened:** In one of the world’s densest, most humid cities, the commercial centre has measured up to about 7 °C warmer than the outskirts, and builders, shipyard and landscape workers labour outdoors through it. A study of 355 workers estimated that reduced productivity on each hot day meant a median S$21 in lost income per worker.
 
 **What they decided:** In 2023 Singapore launched a national heat stress advisory, developed by the environment ministry and the National Environment Agency with the Ministry of Health and its expert panel on heat stress, based on wet-bulb globe temperature (WBGT), which counts humidity, sun and wind, with low, moderate and high levels. The Ministry of Manpower made employers check WBGT hourly at outdoor work, give at least 10 minutes’ shaded rest each hour for heavy work at 32 °C or above, help new workers acclimatise, and enforced it.
 

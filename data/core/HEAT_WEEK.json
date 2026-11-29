@@ -1435,7 +1435,7 @@
   "statuses": ["Assumed","Being explored","Confirmed"],
   "evidence": [
     {
-      "text": "In Singapore, a study of 355 workers found each hot day cost a median S$21, about 24% of a day’s pay.",
+      "text": "In Singapore, a study of 355 workers estimated that reduced productivity on each hot day meant a median S$21 in lost income per worker, about 24% of a day’s pay.",
       "source": {
         "label": "NUS Project HeatSafe, 2024",
         "url": "https://medicine.nus.edu.sg/wp-content/uploads/2024/03/PRESS-RELEASE_Project-HeatSafe-18MAR2024-FOR-IMMEDIATE-RELEASE.pdf"

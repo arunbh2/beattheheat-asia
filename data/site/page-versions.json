@@ -5276,7 +5276,7 @@
   "changed": "2026-11-26"
  },
  "/heat-assembly/": {
-  "hash": "b5c037ebd2eeb91d",
+  "hash": "61cf822c3051c2e0",
   "changed": "2026-11-29"
  },
  "/heat-economy/": {
@@ -6120,8 +6120,8 @@
   "changed": "2026-10-01"
  },
  "/paying-for-protection/": {
-  "hash": "c6379610056b2947",
-  "changed": "2026-11-19"
+  "hash": "573fd916653fc2d7",
+  "changed": "2026-11-29"
  },
  "/paying-when-heat-strikes/": {
   "hash": "1e04bab979f6fa91",
@@ -6132,8 +6132,8 @@
   "changed": "2026-11-29"
  },
  "/practical-actions/": {
-  "hash": "2233b37304c3df68",
-  "changed": "2026-11-28"
+  "hash": "0c198b1ff9a9f8a6",
+  "changed": "2026-11-29"
  },
  "/practical/": {
   "hash": "aa2e75dc265fb5c9",
@@ -6408,11 +6408,11 @@
   "changed": "2026-11-19"
  },
  "/who-is-at-risk/": {
-  "hash": "6add55ebac6fdd5a",
-  "changed": "2026-11-28"
+  "hash": "2ccba9656bc7a9c2",
+  "changed": "2026-11-29"
  },
  "/worked-plans/": {
-  "hash": "7c579e3076b7ac2f",
-  "changed": "2026-11-26"
+  "hash": "b3e3624e1c30b13f",
+  "changed": "2026-11-29"
  }
 }
