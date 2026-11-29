@@ -1252,6 +1252,18 @@
         "open": "Employer costs, outage costs, hot-season tariffs, tanker water, vendors' spoilage, out-of-pocket spending on heat illness, budget tagging and microfinance have no checked figure yet; local-language sources have not been searched." },
       "pages": [["/heat-economy/where-costs-land/", "Where heat's costs land"]], "action": ["Follow the costs", "/heat-economy/where-costs-land/"],
       "links": [{ "to": "lever:heatrules", "why": "Garment, migrant and informal workers' records show how heat's costs are passed to those least able to carry them.", "basis": "record" }]
+    },
+    {
+      "id": "g-heat-economy-tools", "kind": "tool", "root": "practical", "added": "2026-11-29", "pr": 388,
+      "title": "Work it through: heat's costs in your own figures",
+      "why": "Five tools for working through your own figures: what rest costs and who carries it, a household's hot season, what a heat plan costs to run each year, an employer's ledger, and the routes money can take. Country and city pages now show where heat's costs land there, and the records can be downloaded.",
+      "places": ["region"], "people": ["workers"], "topics": ["heatrules", "hap"],
+      "event": { "what": "Feature published", "date": "2026-11-29" },
+      "review": "The tools hold no default figures and recommend nothing; their arithmetic is tested on fixtures and in a browser. The routes to pay cite only checked records as examples.",
+      "effort": { "asked": "How can a worker organisation, a city, a household helper or an employer put their own figures beside the questions of who pays for heat?",
+        "open": "The plan workbook and the systems map do not yet read the role ledger; a monthly refresh of the economic searches is still to come." },
+      "pages": [["/heat-economy/work-it-through/", "Work it through"]], "action": ["Work it through", "/heat-economy/work-it-through/"],
+      "links": [{ "to": "lever:heatrules", "why": "The rest tool shows who carries the cost of a break under each way of paying.", "basis": "record" }]
     }
   ]
 }

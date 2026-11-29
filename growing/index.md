@@ -5,7 +5,7 @@ updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 104 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 105 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-104 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 3 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
+105 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 3 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -327,6 +327,38 @@ Garment, migrant and informal workers' records show how heat's costs are passed 
 [Follow the costs](https://beattheheat.asia/heat-economy/where-costs-land/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat's%20costs%2C%20followed%20through%20every%20part%20of%20the%20economy&ref=g-heat-economy-waves#way-share)
+
+Tool improved · Practical measures
+
+### Work it through: heat's costs in your own figures
+
+Added 29 November 2026 · Feature published 29 November 2026
+
+Why it matters our readingFive tools for working through your own figures: what rest costs and who carries it, a household's hot season, what a heat plan costs to run each year, an employer's ledger, and the routes money can take. Country and city pages now show where heat's costs land there, and the records can be downloaded.
+
+- South and Southeast Asia
+- Workers in heat-exposed jobs
+- Heat-safe work
+- Heat action plans
+
+ReviewThe tools hold no default figures and recommend nothing; their arithmetic is tested on fixtures and in a browser. The routes to pay cite only checked records as examples..
+
+What it took to add this
+
+- **The question.** How can a worker organisation, a city, a household helper or an employer put their own figures beside the questions of who pays for heat?
+
+- **What is still open.** The plan workbook and the systems map do not yet read the role ledger; a monthly refresh of the economic searches is still to come.
+
+See for yourself:
+
+How it connects
+
+- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · from the site's records
+The rest tool shows who carries the cost of a break under each way of paying.
+
+[Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Work%20it%20through%3A%20heat's%20costs%20in%20your%20own%20figures&ref=g-heat-economy-tools#way-share)
 
 Tool improved · Institutions and plans
 
