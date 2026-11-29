@@ -3197,6 +3197,9 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
 .hx-src a { color: var(--ink); text-decoration-color: var(--orange); text-underline-offset: 3px; }
 .hx-cap { text-align: left; font-size: var(--fs-12); font-weight: 700; text-transform: uppercase; letter-spacing: var(--label-track); color: var(--grey-700); padding-bottom: 4px; }
 .hx-figs th[scope="row"] { min-width: 8em; }
+.hx-links { padding-left: 1.1em; }
+.hx-links li { margin: 0 0 4px; }
+.hx-links a { display: inline-block; min-height: 24px; padding: 3px 0; color: var(--ink); text-decoration-color: var(--orange); text-underline-offset: 3px; }
 .he-more { grid-column: 1 / -1; margin-top: 10px; border-top: 1px dashed var(--line); padding-top: 8px; }
 .he-more > summary { cursor: pointer; font-size: var(--fs-14); font-weight: 600; color: var(--grey-700); padding: 6px 0; }
 .he-more > summary:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }

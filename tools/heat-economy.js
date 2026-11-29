@@ -52,7 +52,9 @@ function checkedSource(ref) {
 function load() {
   if (_m) return _m;
   const raw = JSON.parse(fs.readFileSync(FILE, "utf8"));
-  const flows = raw.flows.map(f => { const ev = f.ref.claim ? confirmedClaim(f.ref.claim) : checkedSource(f.ref); return Object.assign({}, f, { evidence: ev, public: !!ev }); });
+  // each research wave adds its own file, data/heat-economy/flows-<wave>.json ({ "wave": ..., "flows": [...] })
+  const dir = path.dirname(FILE), more = fs.readdirSync(dir).filter(n => /^flows-[a-z0-9-]+\.json$/.test(n)).sort().flatMap(n => JSON.parse(fs.readFileSync(path.join(dir, n), "utf8")).flows.map(f => Object.assign({ file: n }, f)));
+  const flows = [...raw.flows, ...more].map(f => { const ev = f.ref.claim ? confirmedClaim(f.ref.claim) : checkedSource(f.ref); return Object.assign({}, f, { evidence: ev, public: !!ev }); });
   _m = { about: raw.about, flows, public: flows.filter(f => f.public), held: flows.filter(f => !f.public) };
   return _m;
 }

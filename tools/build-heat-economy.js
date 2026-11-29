@@ -42,13 +42,13 @@ function body(esc) {
         <figure class="hx-diagram">${diagram(v, esc)}</figure>
         <details class="hx-list"><summary>${esc(T.diagram.table)}</summary><ul class="he-list">${list}</ul></details></section>
       <section class="cty-s" aria-labelledby="hx-v-h"><h2 id="hx-v-h">${esc(T.visibility.h)}</h2><p class="he-intro">${esc(T.visibility.lede)}</p>
-        <div class="he-roles">${v.byVisibility.map(g => `<div class="he-role"><h3>${esc(g.label)} <span class="he-n">${g.flows.length}</span></h3><p>${esc(g.note)}</p><ul>${g.flows.map(f => `<li>${link(f)}</li>`).join("")}</ul></div>`).join("")}</div>
+        <div class="he-roles">${v.byVisibility.map(g => `<div class="he-role"><h3>${esc(g.label)} <span class="he-n">${g.flows.length}</span></h3><p>${esc(g.note)}</p><ul class="hx-links">${g.flows.map(f => `<li>${link(f)}</li>`).join("")}</ul></div>`).join("")}</div>
         <p class="sol-caveat">${esc(T.editorial)}</p></section>
       <section class="cty-s" aria-labelledby="hx-c-h"><h2 id="hx-c-h">${esc(T.channels.h)}</h2>
         ${v.byChannel.filter(c => c.flows.length).map(c => `<h3 id="ch-${esc(c.id)}">${esc(c.label)} <span class="he-n">${c.flows.length}</span></h3><ul class="hx-recs">${c.flows.map(f => record(f, esc)).join("")}</ul>`).join("")}
         ${v.empty.length ? `<p class="he-intro"><b>${esc(T.channels.none)}</b> ${esc(v.empty.join(", "))}. ${esc(T.channels.noneNote)}</p>` : ""}</section>
       <section class="cty-s" aria-labelledby="hx-l-h"><h2 id="hx-l-h">${esc(T.lands.h)}</h2><p class="he-intro">${esc(T.lands.lede)}</p>
-        <div class="he-roles">${landsGroups.map(g => `<div class="he-role"><h3>${esc(g.a === "unstated" ? T.record.unstated : M.ACTOR[g.a].label)} <span class="he-n">${g.fl.length}</span></h3><ul>${g.fl.map(f => `<li>${link(f)}</li>`).join("")}</ul></div>`).join("")}</div></section>
+        <div class="he-roles">${landsGroups.map(g => `<div class="he-role"><h3>${esc(g.a === "unstated" ? T.record.unstated : M.ACTOR[g.a].label)} <span class="he-n">${g.fl.length}</span></h3><ul class="hx-links">${g.fl.map(f => `<li>${link(f)}</li>`).join("")}</ul></div>`).join("")}</div></section>
       <section class="cty-s"><h2>${esc(T.next.h)}</h2><ul class="he-list">${T.next.items.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
         <p class="sol-caveat">${esc(T.build)}${m.held.length ? ` ${m.held.length} ${m.held.length === 1 ? "record is" : "records are"} held back.` : ""} Related: <a href="/paying-for-protection/">paying for heat protection</a>, <a href="/rest-without-losing-income/">rest without losing income</a>, <a href="/social-protection/">who could help a household through a hot season</a>, <a href="/living-knowledge/conditions/">what lets people use a practice</a>.</p></section>`;
 }
