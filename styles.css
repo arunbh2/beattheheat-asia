@@ -3204,7 +3204,7 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
 .hx-form { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: var(--s-3); }
 .hx-row { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 160px), 1fr)); gap: var(--s-2); padding-bottom: var(--s-2); border-bottom: 1px solid var(--line); }
 .hx-f { display: grid; gap: 4px; font-size: var(--fs-14); line-height: 1.4; }
-.hx-f input { min-height: 44px; padding: 8px 10px; border: 1px solid var(--line-strong); border-radius: var(--r-sm); font: inherit; font-size: 16px; background: #fff; color: var(--ink); width: 100%; box-sizing: border-box; }
+.hx-f input { min-height: 44px; padding: 8px 10px; border: 1px solid var(--line-strong); border-radius: var(--r-sm); font: inherit; font-size: var(--fs-16); background: #fff; color: var(--ink); width: 100%; box-sizing: border-box; }
 .hx-actions { grid-column: 1 / -1; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .hx-btn { min-height: 44px; padding: 8px 14px; border: 1px solid var(--line-strong); border-radius: 999px; background: #fff; color: var(--ink); font: inherit; font-size: var(--fs-14); font-weight: 700; cursor: pointer; }
 .hx-out { margin-top: var(--s-3); font-size: var(--fs-16); line-height: 1.55; }

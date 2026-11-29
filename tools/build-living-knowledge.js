@@ -224,7 +224,8 @@ module.exports = function buildLivingKnowledge({ page, write, V }) {
     ${m.held.length ? `<p class="lk-sub">${m.held.length} draft record${m.held.length === 1 ? " is" : "s are"} held back until every claim passes the source check.</p>` : ""}
   </div>`, css));
 
-  // ---- conditions: read across every record's access entries
+  // ---- conditions: read across every record's access entries (each condition links to the part of the economy its costs travel through)
+  const HXCH = { income: "work", rest: "work", clothing: "work", sanitation: "health", household: "health", tenure: "household" };
   {
     const TC = T.conditions, E = M.conditions(P), title = id => (P.find(p => p.id === id) || {}).title || id;
     const line = x => `<li class="lk-claim">${chip("access", C.ACCESS[x.group].label)} ${chip("effect-" + x.effect, C.EFFECT[x.effect])}<p>${esc(x.text)}</p><p class="lk-sub"><a href="/living-knowledge/${esc(x.practice)}/">${esc(title(x.practice))}</a> · Practice documented in ${esc(x.places)} · ${esc(C.STATUS[x.status] || "")}. From claim: ${esc(x.claimText)}</p></li>`;
@@ -235,7 +236,7 @@ module.exports = function buildLivingKnowledge({ page, write, V }) {
     <p>${esc(TC.how)}</p>
     <div class="cs-note cs-note--watch"><p class="cs-note__label">A pattern across the records</p><p>${esc(TC.pattern)}</p><p class="lk-sub">${esc(TC.reading)}</p></div>
     <nav aria-label="Conditions"><ul class="lk-chips">${E.list.map(c => `<li><a class="lk-chip lk-chip--cond" href="#${c.id}">${esc(c.label)}</a></li>`).join("")}</ul></nav>
-    ${E.list.map(c => `<section class="lk-sec" id="${c.id}"><h2>${esc(c.label)}</h2>${c.tax ? `<p class="lk-sub">In the site's equity taxonomy: <a href="/heat-health-and-equity/#taxonomy">${esc(c.taxLabel)}</a>.</p>` : ""}<ul class="lk-claims">${c.entries.map(line).join("")}</ul></section>`).join("")}
+    ${E.list.map(c => `<section class="lk-sec" id="${c.id}"><h2>${esc(c.label)}</h2>${HXCH[c.id] ? `<p class="lk-sub">Where these costs land in the economy: <a href="/heat-economy/where-costs-land/#ch-${HXCH[c.id]}">${esc(require("./heat-economy.js").CHANNEL[HXCH[c.id]].label)}</a>.</p>` : ""}${c.tax ? `<p class="lk-sub">In the site's equity taxonomy: <a href="/heat-health-and-equity/#taxonomy">${esc(c.taxLabel)}</a>.</p>` : ""}<ul class="lk-claims">${c.entries.map(line).join("")}</ul></section>`).join("")}
     <section class="cty-s"><h2>${esc(TC.matrix)}</h2><p class="lk-sub">${esc(TC.matrixNote)}</p>
       <div class="lk-tablewrap" role="region" aria-label="${esc(TC.matrix)}" tabindex="0"><table class="lk-table"><caption class="visually-hidden">${esc(TC.matrix)}</caption>
       <thead><tr><th scope="col">Condition</th>${groups.map(g => `<th scope="col">${esc(C.ACCESS[g].label)}</th>`).join("")}</tr></thead>

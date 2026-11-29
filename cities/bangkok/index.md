@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Bangkok: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/bangkok/
-updated: 2026-11-26
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -193,6 +193,18 @@ Listing does not imply partnership, affiliation or endorsement.
 ## The national picture
 
 Plans and law, warnings, rules for heat at work, cooling, money and other cities in Thailand: [the Thailand country snapshot](https://beattheheat.asia/countries/thailand/).
+
+**Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
+
+Records by part of the economy: Energy (1), Public budgets (4)
+
+- [In consultations for Bangkok's financing strategy, participants said some childcare centres could not install air conditioning because of concerns about electricity costs.](https://beattheheat.asia/heat-economy/where-costs-land/#f-bkk-childcare-power)
+- [A 2026 financing strategy with UNDP costs the plan at about THB 146 million to set up and THB 10.8 million a year to run. These are indicative costs, not a budget shortfall: the plan is mainly paid for from existing city budgets.](https://beattheheat.asia/heat-economy/where-costs-land/#f-bkk-plan-cost)
+- [The city reported that it generally receives enough money to build, but running costs are not always covered, which limits continuity and scaling.](https://beattheheat.asia/heat-economy/where-costs-land/#f-bkk-running-gap)
+- [Most of the plan's projects are public goods with little potential to earn revenue, so the strategy matches each to the financing that fits it, which for most means public budgets.](https://beattheheat.asia/heat-economy/where-costs-land/#f-bkk-public-goods)
+- [In consultations for Bangkok's financing strategy, participants said residents who use local services but are not registered in Bangkok mean some project budgets have to stretch to cover them.](https://beattheheat.asia/heat-economy/where-costs-land/#f-bkk-unregistered)
+
+Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Thailand: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=TH)
 

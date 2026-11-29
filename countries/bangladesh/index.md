@@ -1,7 +1,7 @@
 ---
 title: "Bangladesh: heat country snapshot"
 url: https://beattheheat.asia/countries/bangladesh/
-updated: 2026-11-26
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -429,6 +429,23 @@ Listing does not imply partnership, endorsement or ranking.
 **Uncertain:** Current city spending, legal details after amendments, service reach, unit lifecycle costs and causal protection outcomes.
 
 Other snapshots: [India](https://beattheheat.asia/countries/india/) · [Indonesia](https://beattheheat.asia/countries/indonesia/) · [Nepal](https://beattheheat.asia/countries/nepal/) · [Philippines](https://beattheheat.asia/countries/philippines/) · [Sri Lanka](https://beattheheat.asia/countries/sri-lanka/) · [Thailand](https://beattheheat.asia/countries/thailand/) · [Solutions library](https://beattheheat.asia/solutions/)
+
+**Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
+
+Records by part of the economy: Work and earnings (3), Household budgets (1), Food, farming and livestock (1), Firms and value chains (3), Public budgets (2)
+
+- [In a qualitative study at two garment factories in Dhaka in 2022, workers and health professionals attributed headaches, dizziness, fatigue and nausea to heat, and quota pressures restricted workers' use of drinking water.](https://beattheheat.asia/heat-economy/where-costs-land/#f-dhaka-quota-water)
+- [Narayanganj's 2025 heat action plan gives each short-term action a tentative cost in taka and names potential funding sources, often development partners and NGOs.](https://beattheheat.asia/heat-economy/where-costs-land/#f-bd-narayanganj)
+- [Bangladesh's Health National Adaptation Plan 2026 estimates about US$1.4 billion is needed over five years, and plans to draw on public budgets through a climate fiscal framework and on international climate funds such as the Adaptation Fund and the GCF.](https://beattheheat.asia/heat-economy/where-costs-land/#f-bd-health-adaptation)
+- [In a study of garment workers in Bangladesh, more than three-quarters of the respondents (78%) became sick because of increased heat while working, and none of these factories offered any risk allowance for sickness due to increased heat.](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-bd-rmg-no-allowance)
+- [In the same study, a male garment worker said: "But if we take leave they cut down our salary."](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-bd-rmg-leave-pay)
+- [More than half (about 59%) of the garment workers surveyed said there was no extra fan/ air conditioning facility in their workplaces to address the increased heat.](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-bd-rmg-no-fans)
+- [In Bangladesh, Better Work advisers reported workers turning off production floor lights to reduce the heat, creating a low-light problem.](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-bd-lights-off)
+- [In an IFC case study at an apparel factory in Bangladesh, an uninsulated exhaust-gas boiler and pipes producing steam for the pressing section had surface temperatures above 100 °C; after insulation, the factory reported lower heat loss and energy use and improved indoor air temperature.](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-bd-boiler-insulation)
+- [Young adults in Bangladesh described high summer temperatures and humidity in conjunction with electricity interruptions, especially in the absence of fans or other cooling methods during outages. Financial insecurity, excessive heat and humidity, electricity interruptions and crowded living were identified as important barriers to restful sleep.](https://beattheheat.asia/heat-economy/where-costs-land/#f-b-bd-outages-sleep)
+- [In northeast Bangladesh, postharvest fish losses incurred about 10% and 12% at the farmer and trader levels, with causes including high temperatures and a lack of storage facilities, alongside handling and market problems.](https://beattheheat.asia/heat-economy/where-costs-land/#f-c-bd-fish-losses)
+
+Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
 
 **Who is already working here.** Organisations whose listed heat work is in Bangladesh, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=BD)
 

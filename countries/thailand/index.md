@@ -1,7 +1,7 @@
 ---
 title: "Thailand: heat country snapshot"
 url: https://beattheheat.asia/countries/thailand/
-updated: 2026-11-26
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -495,6 +495,21 @@ Listing does not imply partnership, endorsement or ranking.
 - **[World Bank - Thailand urban-heat research ](https://www.worldbank.org/en/country/thailand)** Published Bangkok urban-heat assessment; no specific heat grant or finance eligibility inferred.
 
 Other snapshots: [Bangladesh](https://beattheheat.asia/countries/bangladesh/) · [India](https://beattheheat.asia/countries/india/) · [Indonesia](https://beattheheat.asia/countries/indonesia/) · [Nepal](https://beattheheat.asia/countries/nepal/) · [Philippines](https://beattheheat.asia/countries/philippines/) · [Sri Lanka](https://beattheheat.asia/countries/sri-lanka/) · [Solutions library](https://beattheheat.asia/solutions/)
+
+**Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
+
+Records by part of the economy: Work and earnings (1), Health and care (1), Energy (1), Public budgets (5)
+
+- [Among 287 Thai sugarcane workers, each degree of full-shift heat was associated with about 9 fewer stalks harvested per hour.](https://beattheheat.asia/heat-economy/where-costs-land/#f-th-sugarcane-output)
+- [In consultations for Bangkok's financing strategy, participants said some childcare centres could not install air conditioning because of concerns about electricity costs.](https://beattheheat.asia/heat-economy/where-costs-land/#f-bkk-childcare-power)
+- [A 2026 financing strategy with UNDP costs the plan at about THB 146 million to set up and THB 10.8 million a year to run. These are indicative costs, not a budget shortfall: the plan is mainly paid for from existing city budgets.](https://beattheheat.asia/heat-economy/where-costs-land/#f-bkk-plan-cost)
+- [The city reported that it generally receives enough money to build, but running costs are not always covered, which limits continuity and scaling.](https://beattheheat.asia/heat-economy/where-costs-land/#f-bkk-running-gap)
+- [Most of the plan's projects are public goods with little potential to earn revenue, so the strategy matches each to the financing that fits it, which for most means public budgets.](https://beattheheat.asia/heat-economy/where-costs-land/#f-bkk-public-goods)
+- [In consultations for Bangkok's financing strategy, participants said residents who use local services but are not registered in Bangkok mean some project budgets have to stretch to cover them.](https://beattheheat.asia/heat-economy/where-costs-land/#f-bkk-unregistered)
+- [Under the Environmental Fund, a local government adaptation project can request up to THB 5 million for up to three years, with at least 70% of the budget spent on activities. About 74.8% of the fund's disbursements have gone to local governments.](https://beattheheat.asia/heat-economy/where-costs-land/#f-th-envfund)
+- [Across 77 provinces in Thailand, hot temperatures were responsible for most of the AFs of hospital admissions (the share attributable to non-optimum temperatures): 6.71% of outpatient and 4.50% of inpatient hospital admissions. The burden of hospital admissions was greater in females and in children and adolescents.](https://beattheheat.asia/heat-economy/where-costs-land/#f-c-th-hospital-admissions)
+
+Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
 
 **Who is already working here.** Organisations whose listed heat work is in Thailand, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=TH)
 

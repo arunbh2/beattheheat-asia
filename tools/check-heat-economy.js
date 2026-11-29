@@ -66,6 +66,14 @@ ok(["rest", "household", "plan", "employer"].every(id => wp.includes(`data-tool=
 ok(BH.ROUTES.every(r => wp.includes(`id="route-${r.id}"`)) && BH.ROUTES.every(r => r.ex.every(id => P.some(f => f.id === id) ? wp.includes(`where-costs-land/#${id}`) : true)), "every route to pay is listed, its examples linking to public records");
 ok(!/value="\d/.test(wp), "no tool holds a default figure");
 ok(llms.includes("## " + T.tools.title), "llms-full.txt carries Work it through");
+// integration (Phase 5): country and city pages, open data, Living Knowledge
+const BHE = require("./build-heat-economy.js");
+Object.entries(BHE.COUNTRY_PAGE).forEach(([c, slug]) => { const pth = `countries/${slug}/index.html`; if (!fs.existsSync(path.join(ROOT, pth))) return; const h = read(pth), mine = P.filter(f => f.place.country === c);
+  ok(h.includes("<!--hx-ctx-->") && mine.every(f => h.includes(`where-costs-land/#${f.id}`)) && (mine.length || h.includes(esc(T.here.none))), `${slug}: the country page carries its checked records, or says none has been found`); });
+const dj = JSON.parse(read("heat-economy/data/costs-land.json")), dc = read("heat-economy/data/costs-land.csv");
+ok(dj.flows.length === P.length && dj.flows.every(f => f.reading_is) && dc.split("\r\n").length - 2 === P.length, "the open data carries every public record, readings labelled editorial, as CSV and JSON");
+ok(dj.flows.every(f => !m.held.some(h => h.id === f.id)), "the open data holds no held-back record");
+ok(read("living-knowledge/conditions/index.html").includes("/heat-economy/where-costs-land/#ch-work"), "Living Knowledge's conditions link to the part of the economy their costs travel through");
 const v = M.views(P);
 ok(v.empty.every(l => page.includes(esc(l))), "parts of the economy with no checked record are named, not hidden");
 console.log(fails ? `heat economy check: ${fails} failing` : `heat economy check passed: ${P.length} public records, ${m.held.length} held back, ${v.channels.length} of ${Object.keys(M.CHANNEL).length} channels with records`);

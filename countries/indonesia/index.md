@@ -1,7 +1,7 @@
 ---
 title: "Indonesia: heat country snapshot"
 url: https://beattheheat.asia/countries/indonesia/
-updated: 2026-11-26
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -518,6 +518,14 @@ Listing does not imply partnership, endorsement or ranking.
 - **[World Health Organization - Indonesia and ACE ](https://www.who.int/indonesia)** Co-launched KATALIS-HEAT with health authorities.
 
 Other snapshots: [Bangladesh](https://beattheheat.asia/countries/bangladesh/) · [India](https://beattheheat.asia/countries/india/) · [Nepal](https://beattheheat.asia/countries/nepal/) · [Philippines](https://beattheheat.asia/countries/philippines/) · [Sri Lanka](https://beattheheat.asia/countries/sri-lanka/) · [Thailand](https://beattheheat.asia/countries/thailand/) · [Solutions library](https://beattheheat.asia/solutions/)
+
+**Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
+
+Records by part of the economy: Work and earnings (1)
+
+- [The review cites a field trial in Indonesia that observed an 8.22% reduction in labor productivity with local warming from deforestation.](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-id-forest-productivity)
+
+Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
 
 **Who is already working here.** Organisations whose listed heat work is in Indonesia, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=ID)
 

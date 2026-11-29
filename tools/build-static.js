@@ -743,3 +743,6 @@ require("./build-funding.js").inject();
 require("./build-opportunities.js").context();
 // ---- "Local practices documented for this topic" on linked pages (tools/build-living-knowledge.js) ----
 require("./build-living-knowledge.js").context();
+// ---- "Where heat's costs land here" on country and city pages, and the open data (tools/build-heat-economy.js) ----
+require("./build-heat-economy.js").context(ROOT);
+require("./build-heat-economy.js").exportData(ROOT);
