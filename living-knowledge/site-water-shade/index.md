@@ -1,7 +1,7 @@
 ---
 title: "Water on the face and rest in shade on a Gujarat building site: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/site-water-shade/
-updated: 2026-10-01
+updated: 2026-11-28
 licence: CC BY 4.0
 ---
 
@@ -66,6 +66,14 @@ Where: Results, focus groups; methods. Source: [Indian Journal of Occupational a
 **Still uncertain**: How often workers can actually stop, and whether pay is lost, is not reported.
 
 **Cautions**: Not a substitute for work-rest schedules, shade, water and rest areas provided by the employer.
+
+## Who can use it, as the sources show
+
+- Informal and outdoor workers The source shows limits for this groupThe rest room had no fan and was too small for all workers, and measured heat stayed above recommended limits.
+
+From claim: Workers said the rest room had no fan and was not enough for all workers; heat was measured on site in summer 2014.
+
+Each line comes from one of this record's checked claims. A group not listed here was not described by the sources for this practice; that is not a finding that it can or cannot use it.
 
 ## What makes this possible?
 

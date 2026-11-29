@@ -75,6 +75,7 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/loose-cotton-clothing/",
    "description": "The Churu plan describes loose, breathable cotton garments in light shades as a traditional way of dressing for heat in Rajasthan. In a survey of construction and welding workers in Bangladesh, wearing loose clothing was among the adaptive behaviours workers reported.",
    "mechanism": "Loose, breathable fabric lets air move over the skin and sweat evaporate; light colours reflect more sunlight. This is the general basis of the official advice; no study here measured it for these garments.",
@@ -237,6 +238,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/rajasthani-garments/",
    "description": "The plan lists angarkha and lehariya turbans for men and odhnis and lehengas for women. It states that layered clothing, \"paradoxically\", protects against heat by minimising direct exposure.",
    "mechanism": "Covering the head and skin reduces direct sun on the body; the claim that layers insulate against hot air is the plan's, and may hold only in very dry heat with strong sun. Not tested in these sources.",
@@ -357,6 +359,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/kutcha-roofs/",
    "description": "Participants described thatched roofs that deflect direct sun, mud and hay walls and roofs, and additional windows. Some contrasted these with newer tin-sheet roofs that \"get hot quickly\" and closed concrete houses.",
    "mechanism": "Thatch and earth can limit heat passing through the roof and release it more slowly than thin metal sheets; openings let air move. Plausible, but not measured in this study.",
@@ -478,6 +481,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/lime-coating/",
    "description": "Participants said a house with a thatched roof, open windows and a roof coated with limestone or alum \"remains cool\". A study of Bikaner describes lime plaster inside red brick walls of older buildings, but does not report measurements that isolate its effect.",
    "mechanism": "A pale lime surface reflects more sunlight than a dark one; lime plaster also takes up and releases moisture. Whether either lowers indoor temperature here is untested.",
@@ -603,6 +607,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/wet-screens/",
    "description": "Respondents described hanging wet sacks or cloths over doors and windows to prevent hot air from entering the house.",
    "mechanism": "Air passing through a wet cloth is cooled by evaporation, as in an evaporative cooler. This works best when the air is dry; it adds humidity indoors. Not measured in this study.",
@@ -716,6 +721,14 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [
+    {
+     "group": "women",
+     "effect": "limited",
+     "text": "WHO notes that where women do most indoor cooking in hot weather, kitchen heat falls mainly on them.",
+     "claim": "c-cook-who"
+    }
+   ],
    "url": "https://beattheheat.asia/living-knowledge/cooking-timing/",
    "description": "Where kitchens are inside, people cook early in the morning, store food for the afternoon and cook again late in the evening. Some place open stoves in setbacks outside.",
    "mechanism": "Moves the heat of cooking away from the hottest hours and from living spaces.",
@@ -845,6 +858,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/courtyards-lanes/",
    "description": "The Bikaner study compares the old walled city (narrow streets, courtyards, dense fabric) with a planned modern extension (wider roads, exposed façades) and says the older form improves passive cooling through mutual shading. The Churu plan describes courtyards, jaali, verandas and jharokhas in the same terms.",
    "mechanism": "Buildings shade each other and the street; courtyards can hold cooler air at night. Courtyard performance depends heavily on proportions and climate; see the solutions library record.",
@@ -958,6 +972,7 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/air-well-terrace/",
    "description": "The house's air well (an open shaft through the house) was monitored with temperature, humidity, air-speed and WBGT instruments for six months, alongside a single-sided ventilated test room.",
    "mechanism": "Warm air rises and leaves through the shaft, drawing air through rooms; in humid heat, still air limits comfort.",
@@ -1076,6 +1091,7 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/double-height-mud-house/",
    "description": "Three types of naturally ventilated rural dwellings were compared using temperature, humidity and air speed, and residents' responses.",
    "mechanism": "More height lets warm air rise away from occupants; earth walls change how quickly heat reaches the room.",
@@ -1183,6 +1199,7 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/stilt-house/",
    "description": "Indoor and outdoor temperature and humidity were logged in one house and assessed against the Indonesian comfort standard.",
    "mechanism": "Raising the floor lets air move underneath and keeps rooms off hot ground; roof form and openings set how hot upper rooms get.",
@@ -1288,6 +1305,7 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/simalungun-house/",
    "description": "Measurements inside and outside the house were compared with simulation results.",
    "mechanism": "Not described in the abstract.",
@@ -1387,6 +1405,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/jaffna-courtyard/",
    "description": "The study reviewed literature, identified courtyard house types in Jaffna and compared two houses in the same climate zone.",
    "mechanism": "Courtyards bring light and air into the house and can hold cooler air.",
@@ -1498,6 +1517,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/matka/",
    "description": "Water seeps slowly through the clay and evaporates from the outside surface, cooling the water inside. In Jodhpur district, drinking-water pots stood in front of most houses for anyone to use.",
    "mechanism": "Evaporative cooling through porous clay; works best in dry, moving air.",
@@ -1625,6 +1645,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/wet-jute-bottle/",
    "description": "Carrying water bottles, sometimes covered by wet jute, was observed as a common practice during journeys and at work.",
    "mechanism": "Evaporation from the wet jute cools the bottle.",
@@ -1742,6 +1763,7 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/public-water/",
    "description": "Village councils and rural employment-scheme workers help set up temporary shelters, water reservoirs and huts. In West Bengal, participants named cool water from public taps as a preferred coping mechanism.",
    "mechanism": "Access to cool drinking water away from home.",
@@ -1883,6 +1905,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/summer-foods/",
    "description": "Respondents preferred buttermilk, curd and dairy, ate millet flatbreads and porridge, ate fewer spicy and fried foods, and used desert beans. Some soak screw pine (kevala) flowers in pot water, believed to cool the body.",
    "mechanism": "Fluids such as buttermilk contribute to hydration. Claims that foods \"cool\" the body or regulate core temperature are cultural explanations, not tested here.",
@@ -2017,6 +2040,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/home-remedies/",
    "description": "Participants preferred home remedies for milder illness, including multani mitti on the body, tamarind water and paste, and a decoction of sugar candy, coriander, black pepper and cloves. They seek hospital care if a person does not recover.",
    "mechanism": "None established for heat illness.",
@@ -2146,6 +2170,20 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [
+    {
+     "group": "workers",
+     "effect": "limited",
+     "text": "Daily-wage workers described lost wages when heat kept them from work, so shifting hours costs them income.",
+     "claim": "c-work-wages"
+    },
+    {
+     "group": "older",
+     "effect": "limited",
+     "text": "Older informal workers in Dhaka shift their schedules, but the source found this largely insufficient given their economic constraints.",
+     "claim": "c-work-dhaka"
+    }
+   ],
    "url": "https://beattheheat.asia/living-knowledge/work-timing/",
    "description": "Many participants schedule work in cooler parts of the day; supervisors halve scheme hours when a heatwave alert arrives. Labourers limit time in direct sun but cannot stop working. In Bangladesh, planning work in cooler hours was one behaviour surveyed among construction workers.",
    "mechanism": "Avoids the hottest hours, as WHO advises.",
@@ -2298,6 +2336,14 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [
+    {
+     "group": "workers",
+     "effect": "uses",
+     "text": "Construction workers in Bangladesh were more likely than welders to report taking more regular breaks.",
+     "claim": "c-breaks-bd"
+    }
+   ],
    "url": "https://beattheheat.asia/living-knowledge/rest-breaks/",
    "description": "Construction workers were far more likely than welders to report increasing regular breaks (odds ratio 9.49).",
    "mechanism": "Rest lowers the body's heat production.",
@@ -2426,6 +2472,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/village-alert-group/",
    "description": "Members are mainly workers, labourers and shopkeepers; messages are meant to reach everyone in the village.",
    "mechanism": "Turns an official warning into a local action (changed hours, reminders).",
@@ -2546,6 +2593,7 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/trees-shade/",
    "description": "Participants in West Bengal preferred nature-based solutions over infrastructure; in Rajasthan, villagers valued trees, took part in planting drives and recalled the Bishnoi community's protection of trees.",
    "mechanism": "Shade blocks direct and reflected sun; leaves cool by evaporation.",
@@ -2693,6 +2741,7 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/street-shade/",
    "description": "Measurements at 20 pairs of sunlit and shaded sites compared air temperature, mean radiant temperature and the UTCI heat stress index.",
    "mechanism": "Shade mainly cuts radiant heat from the sun and hot surfaces; air temperature changes less.",
@@ -2814,6 +2863,7 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/infant-feeding-heat/",
    "description": "The review of 18 studies found that cultural practices and advice continue to encourage water supplementation in hot seasons in some settings.",
    "mechanism": "Breastmilk meets young infants' fluid needs; water supplements can displace breastmilk.",
@@ -2942,6 +2992,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/livestock-sheds/",
    "description": "Participants described straw sheds that are easy to water and keep cooler, and spraying water on animals; a controlled study compared a ventilated thatched shed with a single-slope asbestos shed.",
    "mechanism": "Thatch limits radiant heat from the roof; a ridge opening lets hot air escape; water on animals cools by evaporation.",
@@ -3062,6 +3113,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/livestock-pot-water/",
    "description": "Eighteen rams were divided into control, heat stress and heat stress with earthen pot water groups for one month.",
    "mechanism": "Cooler drinking water helps animals shed heat.",
@@ -3178,6 +3230,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/chalivendram/",
    "description": "Among the measures for the state transport corporation, the plan lists safe drinking water for staff and passengers through purified water plants, municipal supply and chalivendrams organised by social organisations during summer; earthen pots and \"Ranjans\" at offices, workshops, depots and bus stations; and buttermilk at Adilabad, Nizamabad, Kothagudem and Badrachalam, through sponsors.",
    "mechanism": "Drinking water within reach of people travelling or working outdoors; earthen pots cool water by evaporation through the clay.",
@@ -3354,6 +3407,7 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/plan-homemade-drinks/",
    "description": "The plans' lists of things to do in a heat wave include using oral rehydration solution and homemade drinks like lassi, torani (rice water), lemon water and buttermilk to rehydrate. The same wording recurs across the plans.",
    "mechanism": "Fluids, with some salts in buttermilk and similar drinks, help replace what is lost in sweat. They are not a substitute for oral rehydration solution when someone is dehydrated.",
@@ -3493,6 +3547,14 @@
     "hot-nights"
    ],
    "region": "Asia",
+   "access": [
+    {
+     "group": "settlements",
+     "effect": "uses",
+     "text": "Described by households in a resettlement colony with damp, poorly ventilated homes.",
+     "claim": "c-floor-delhi"
+    }
+   ],
    "url": "https://beattheheat.asia/living-knowledge/floor-wetting/",
    "description": "In focus groups, residents of single-storey and multi-storey homes described heat that left them feeling dizzy; to keep cool they applied water or mud to the floor, among other measures.",
    "mechanism": "Water evaporating from the floor takes heat from the room; a fresh mud layer can feel cooler underfoot. Evaporation adds humidity and works less in humid weather.",
@@ -3611,6 +3673,14 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [
+    {
+     "group": "settlements",
+     "effect": "uses",
+     "text": "Resettlement colony residents slept on the ground or outdoors; the source does not report who could not do so safely.",
+     "claim": "c-sleep-delhi"
+    }
+   ],
    "url": "https://beattheheat.asia/living-knowledge/sleeping-cool/",
    "description": "Delhi households described sleeping on the ground or outdoors and occupying cooler ground floor spaces. In Kolkata and Angul, the survey recorded where households slept (bed, bare floor, mattress on the floor, terrace) and modelled its link with an index of heat vulnerability.",
    "mechanism": "Floors and ground keep cooler than the air near the ceiling, and outdoors at night can be cooler than a room that held the day's heat.",
@@ -3744,6 +3814,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/summer-meat-avoidance/",
    "description": "The survey asked whether households avoid non-vegetarian food during extreme summers and included it in a model of heat vulnerability.",
    "mechanism": "Not established. The authors treat it as one of several behaviour changes in hot weather.",
@@ -3846,6 +3917,14 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [
+    {
+     "group": "settlements",
+     "effect": "uses",
+     "text": "In Ahmedabad's slums, more households heard warnings from other people than from the media.",
+     "claim": "c-neigh-warn"
+    }
+   ],
    "url": "https://beattheheat.asia/living-knowledge/neighbour-warnings/",
    "description": "The survey measured how warnings reached households and how far households relied on neighbours, including neighbours checking on each other during heat waves.",
    "mechanism": "Neighbours pass on warnings and can notice when someone is unwell.",
@@ -3984,6 +4063,14 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [
+    {
+     "group": "workers",
+     "effect": "limited",
+     "text": "The rest room had no fan and was too small for all workers, and measured heat stayed above recommended limits.",
+     "claim": "c-site-gap"
+    }
+   ],
    "url": "https://beattheheat.asia/living-knowledge/site-water-shade/",
    "description": "In focus groups held in Gujarati and Hindi, workers described their prevention practices and the gaps on site; the study also measured heat stress through the working day in summer 2014 and the following winter.",
    "mechanism": "Water evaporating from the skin and time out of the sun help the body shed heat.",
@@ -4096,6 +4183,14 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [
+    {
+     "group": "settlements",
+     "effect": "uses",
+     "text": "Slum households used straw on roofs; households outside slums used paint instead.",
+     "claim": "c-straw-report"
+    }
+   ],
    "url": "https://beattheheat.asia/living-knowledge/straw-roofs/",
    "description": "Drinking water, wearing wet clothes, covering the roof and wearing light cotton clothes were the leading practices. Slum households used straw on roofs and water in many ways; non-slum households used light paint and changes to the building.",
    "mechanism": "A layer of straw shades a metal or asbestos sheet from direct sun, so less heat passes into the room below.",
@@ -4208,6 +4303,26 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [
+    {
+     "group": "women",
+     "effect": "limited",
+     "text": "Older men used the ponds to cool off significantly more than older women.",
+     "claim": "c-pond-men"
+    },
+    {
+     "group": "older",
+     "effect": "uses",
+     "text": "Older men in the villages used ponds during the day.",
+     "claim": "c-pond-men"
+    },
+    {
+     "group": "settlements",
+     "effect": "excluded",
+     "text": "Slum residents had no ponds, and limited water and privacy kept them from bathing at home.",
+     "claim": "c-pond-slum"
+    }
+   ],
    "url": "https://beattheheat.asia/living-knowledge/village-ponds/",
    "description": "Older residents in both places were followed through a hot season. Village men bathed in ponds during the day; women did so far less. Slum residents lacked both ponds and the water and privacy to bathe at home.",
    "mechanism": "Immersion in water draws heat from the body directly; it works in humid heat, unlike cooling by evaporation alone.",

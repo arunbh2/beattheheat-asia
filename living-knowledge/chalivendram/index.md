@@ -1,7 +1,7 @@
 ---
 title: "Chalivendrams: summer drinking-water booths kept by social organisations: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/chalivendram/
-updated: 2026-10-01
+updated: 2026-11-28
 licence: CC BY 4.0
 ---
 
@@ -76,6 +76,10 @@ Where: Telangana State Heatwave Action Plan 2021, foreword. Source: [Government 
 **Still uncertain**: How many booths run, for how long, and whether the water is safe are not reported in the plan.
 
 **Cautions**: Water safety checks; clean cups or glasses.
+
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
 
 ## What makes this possible?
 

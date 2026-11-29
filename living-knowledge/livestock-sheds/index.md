@@ -69,6 +69,10 @@ Where: Abstract. Source: [Tropical Animal Health and Production: Effect of heat 
 
 **Cautions**: Fire safety around thatch.
 
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
+
 ## What makes this possible?
 
 **Authority**: Livestock keeper

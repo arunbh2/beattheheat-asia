@@ -83,12 +83,20 @@ ok(m.sources.every(s => /^\d{4}-\d{2}-[a-z0-9-]+$/.test(s.batch) && exists(`data
 const pgn = C.paginate(Array.from({ length: C.PAGE + 5 }, (_, i) => i));
 ok(pgn.shown.length === C.PAGE && pgn.deferred.length === 5 && C.paginate([1, 2]).deferred.length === 0, "pagination: the first page is in the HTML and the rest is deferred, nothing lost");
 ok(C.matches(Object.assign({}, fx, { heat_type: ["humid"], region: "Asia", family: "x", places: [{ country: "IN", place: "P", area: "Kerala (coast)" }] }), { heat: "humid", region: "Asia", family: "x", area: "Kerala" }) && !C.matches(Object.assign({}, fx, { heat_type: ["dry"] }), { heat: "humid" }), "filters match heat type, region, family and state or province");
+// ---- who can use it, as the sources show
+ok(m.practices.every(p => (p.access || []).every(x => C.ACCESS[x.group] && C.EFFECT[x.effect] && x.text && p.claims.includes(x.claim))), "every access entry names a known group and effect and cites one of its own practice's claims");
+ok(P.every(p => (p.access || []).every(x => m.byClaim[x.claim] && m.byClaim[x.claim].confirmed)), "an access entry shows only when the claim it cites passed the source check");
+ok(Object.values(C.ACCESS).every(g => g.tax === null || /^p-/.test(g.tax)), "access groups map to the equity taxonomy's people groups where one exists");
+ok(C.matches(Object.assign({}, fx, { access: [{ group: "women", effect: "limited" }] }), { access: "women" }) && !C.matches(fx, { access: "women" }), "the access filter keeps only practices whose sources describe that group");
 if (exists("living-knowledge/index.html")) {
   const html = read("living-knowledge/index.html");
   ok(m.families.filter(f => f.instances.length).every(f => exists(`living-knowledge/family/${f.id}/index.html`)), "a page is built for every family with a public practice");
   ok(P.length <= C.PAGE ? !exists("living-knowledge/cards.json") && !/data-more=/.test(html) : exists("living-knowledge/cards.json") && /data-more=/.test(html) && /Every practice \(/.test(html), "deferred cards exist exactly when there are more practices than one page, with a full index for readers without JavaScript");
   const linked = m.publicLinks[0]; ok(!linked || read(`living-knowledge/${linked.a}/index.html`).includes("Learn from elsewhere"), "a practice with a public link shows Learn from elsewhere");
   ok(/India, state by state/.test(read("living-knowledge/coverage/index.html")), "the coverage page shows India state by state");
+  const withAcc = P.find(p => (p.access || []).length), without = P.find(p => !(p.access || []).length);
+  ok(!withAcc || read(`living-knowledge/${withAcc.id}/index.html`).includes("Who can use it, as the sources show"), "a practice with access entries shows who can use it");
+  ok(!without || read(`living-knowledge/${without.id}/index.html`).includes("do not describe who can or cannot use it"), "a practice without access entries says the sources do not describe it, never implying anyone is excluded");
 }
 
 // ---- refresh never empties the data

@@ -1,7 +1,7 @@
 ---
 title: "Hearing heat warnings through neighbours in Ahmedabad's slums: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/neighbour-warnings/
-updated: 2026-10-01
+updated: 2026-11-28
 licence: CC BY 4.0
 ---
 
@@ -74,6 +74,14 @@ Where: Methods and appendix, social connectedness. Source: [International Journa
 **Still uncertain**: Whether word of mouth changed what people did, or protected anyone, was not measured.
 
 **Cautions**: None.
+
+## Who can use it, as the sources show
+
+- People in slums and informal settlements The source shows this group using itIn Ahmedabad's slums, more households heard warnings from other people than from the media.
+
+From claim: Of households that heard heat warnings in 2011, 53.3% heard them through others and 46.7% through the media.
+
+Each line comes from one of this record's checked claims. A group not listed here was not described by the sources for this practice; that is not a finding that it can or cannot use it.
 
 ## What makes this possible?
 

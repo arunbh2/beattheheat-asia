@@ -69,6 +69,10 @@ Where: Results, theme 2, housing adaptations. Source: [International Health (Oxf
 
 **Cautions**: Safety, fire and structural checks before any retrofit; not a reason to avoid durable safe housing.
 
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
+
 ## What makes this possible?
 
 **Authority**: Owner household, housing schemes

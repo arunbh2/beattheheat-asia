@@ -77,6 +77,10 @@ Where: Report summary. Source: [World Bank: Unlivable: What the Urban Heat Islan
 
 **Cautions**: Choose species suited to local water.
 
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
+
 ## What makes this possible?
 
 **Authority**: Households, councils, city planners

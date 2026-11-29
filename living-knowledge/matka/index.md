@@ -73,6 +73,10 @@ Where: Abstract, introduction. Source: [Journal of Thermal Biology: Effect of dr
 
 **Cautions**: Water safety: covered pots, a clean dipper or tap, and regular cleaning. Cool water is not a treatment for heat illness.
 
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
+
 ## What makes this possible?
 
 **Authority**: Households, or the municipality for public pots

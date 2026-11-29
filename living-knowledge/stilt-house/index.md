@@ -67,6 +67,10 @@ Where: Abstract, results. Source: [Interdisciplinary Journal and Humanity (INJUR
 
 **Cautions**: Timber structure needs inspection and fire safety.
 
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
+
 ## What makes this possible?
 
 **Authority**: Owner

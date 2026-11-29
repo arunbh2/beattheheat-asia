@@ -69,6 +69,10 @@ Where: Churu Heat Action Plan, section 2.3.3 and table 4. Source: [Municipal Cou
 
 **Cautions**: Not a template for humid cities.
 
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
+
 ## What makes this possible?
 
 **Authority**: Planning authority and owners

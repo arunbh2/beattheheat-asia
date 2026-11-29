@@ -71,6 +71,10 @@ Where: Churu Heat Action Plan, table 4, measure 2. Source: [Municipal Council Ch
 
 **Cautions**: Lime is caustic when fresh: skin and eye protection while mixing and applying.
 
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
+
 ## What makes this possible?
 
 **Authority**: Owner

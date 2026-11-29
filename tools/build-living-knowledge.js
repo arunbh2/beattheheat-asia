@@ -27,11 +27,11 @@ const countries = p => [...new Set(p.places.map(pl => C.COUNTRY[pl.country]))].j
 // a public practice as the browser needs it (no held claims, no restricted fields)
 function pub(p, m) {
   return { id: p.id, title: p.title, summary: p.summary, domain: p.domain, category: p.category, climates: p.climates, settings: p.settings, places: p.places, local_names: p.local_names || [], evidence: p.evidence, fit: p.fit,
-    requires: p.requires, labour: p.labour, water: p.water, cost: p.cost, fails_when: p.fails_when, uncertain: p.uncertain, family: p.family, heat_type: p.heat_type || [], region: p.region };
+    requires: p.requires, labour: p.labour, water: p.water, cost: p.cost, fails_when: p.fails_when, uncertain: p.uncertain, family: p.family, heat_type: p.heat_type || [], region: p.region, access: (p.access || []).map(x => ({ group: x.group, effect: x.effect, text: x.text, claim: x.claim })) };
 }
 function card(p) {
   return `<article class="cs-card lk-card" id="p-${esc(p.id)}" data-id="${esc(p.id)}">
-    <p class="lk-chips">${chip("domain", C.DOMAIN[p.domain])}${chip("cat", C.CATEGORY[p.category], C.CATEGORY_NOTE[p.category])}${(p.heat_type || []).map(h => chip("heat", C.HEAT_TYPE[h])).join("")}${p.region === "Elsewhere" ? chip("region", C.REGION.Elsewhere) : ""}</p>
+    <p class="lk-chips">${chip("domain", C.DOMAIN[p.domain])}${chip("cat", C.CATEGORY[p.category], C.CATEGORY_NOTE[p.category])}${(p.heat_type || []).map(h => chip("heat", C.HEAT_TYPE[h])).join("")}${p.region === "Elsewhere" ? chip("region", C.REGION.Elsewhere) : ""}${(p.access || []).length ? chip("access", "Access described: " + [...new Set(p.access.map(x => C.ACCESS[x.group].label.toLowerCase()))].join(", ")) : ""}</p>
     <h3 class="lk-card__h"><a href="/living-knowledge/${esc(p.id)}/">${esc(p.title)}</a></h3>
     <p class="lk-where">${esc(placeText(p))}</p>
     <p>${esc(p.summary)}</p>
@@ -91,6 +91,7 @@ module.exports = function buildLivingKnowledge({ page, write, V }) {
         <label class="lk-f"><span>Knowledge category</span><select data-f="category">${opts(Object.entries(C.CATEGORY).filter(([k]) => P.some(p => p.category === k)), "Any category")}</select></label>
         <label class="lk-f"><span>Heat type</span><select data-f="heat">${opts(Object.entries(C.HEAT_TYPE).filter(([k]) => P.some(p => (p.heat_type || []).includes(k))), "Any heat")}</select></label>
         <label class="lk-f"><span>State or province</span><select data-f="area">${opts([...new Set(P.flatMap(p => p.places.map(pl => pl.area && pl.area.replace(/ \(.*\)$/, "")).filter(Boolean)))].sort().map(a => [a, a]), "Any area")}</select></label>
+        <label class="lk-f"><span>Sources describe access for</span><select data-f="access">${opts(Object.entries(C.ACCESS).filter(([k]) => P.some(p => (p.access || []).some(x => x.group === k))).map(([k, v]) => [k, v.label]), "Anyone")}</select></label>
         <label class="lk-f"><span>Family</span><select data-f="family">${opts(m.families.filter(f => f.instances.length).map(f => [f.id, f.title]), "Any family")}</select></label>
         ${new Set(P.map(p => p.region)).size > 1 ? `<label class="lk-f"><span>Region</span><select data-f="region">${opts(Object.entries(C.REGION), "Everywhere")}</select></label>` : ""}
         <label class="lk-f"><span>Water it needs</span><select data-f="water">${opts(Object.entries(C.FIT.water).filter(([k]) => P.some(p => p.fit.water === k)), "Any")}</select></label>
@@ -135,6 +136,7 @@ module.exports = function buildLivingKnowledge({ page, write, V }) {
       <div><dt>Where it may not work</dt><dd>${esc(p.fails_when)}</dd></div>
       <div><dt>Elsewhere</dt><dd>Requires local assessment. It has not been tested beyond the places named, and hotter nights, water shortages or crowding can change how it performs.</dd></div></dl></section>
     <section class="lk-sec"><h2>Benefits, uncertainties and cautions</h2><dl class="lk-dl"><div><dt>Observed or described benefits</dt><dd>${esc(p.benefits)}</dd></div><div><dt>Still uncertain</dt><dd>${esc(p.uncertain)}</dd></div><div><dt>Cautions</dt><dd>${esc(p.contraindications)}</dd></div></dl></section>
+    <section class="lk-sec"><h2>Who can use it, as the sources show</h2>${(p.access || []).length ? `<ul class="lk-claims">${p.access.map(x => `<li class="lk-claim">${chip("access", C.ACCESS[x.group].label)} ${chip("effect-" + x.effect, C.EFFECT[x.effect])}<p>${esc(x.text)}</p><p class="lk-sub">From claim: ${esc((m.byClaim[x.claim] || {}).text || x.claim)}</p></li>`).join("")}</ul>` : ""}<p class="lk-sub">${esc((p.access || []).length ? T.access.some : T.access.none)}</p></section>
     <section class="lk-sec cs-panel lk-possible"><h2>What makes this possible?</h2><dl class="lk-dl">${possible.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl></section>
     <section class="lk-sec"><h2>What can I do with this?</h2>
       ${sourced.length ? `<h3>What the sources say</h3><ul class="he-list">${sourced.map(c => `<li>${chip("ev-" + c.status, C.STATUS[c.status])} ${esc(c.text)}</li>`).join("")}</ul>` : ""}
@@ -277,7 +279,7 @@ module.exports = function buildLivingKnowledge({ page, write, V }) {
 module.exports.md = function md() {
   const m = M.load(), P = m.public;
   return [`## Living Knowledge: local practices for heat resilience`, "", T.lede, "", `${SITE}/living-knowledge/ · data ${SITE}/living-knowledge/practices.json`, "", ...T.limits.map(l => `- ${l}`), "",
-    ...P.map(p => `- ${p.title} (${C.DOMAIN[p.domain]}; ${C.CATEGORY[p.category]}; documented in ${countries(p)}; evidence: ${p.evidence.map(e => C.STATUS[e]).join(", ")}). ${p.summary} Limits: ${p.fails_when} ${SITE}/living-knowledge/${p.id}/`), ""].join("\n");
+    ...P.map(p => `- ${p.title} (${C.DOMAIN[p.domain]}; ${C.CATEGORY[p.category]}; documented in ${countries(p)}; evidence: ${p.evidence.map(e => C.STATUS[e]).join(", ")}). ${p.summary} Limits: ${p.fails_when}${(p.access || []).length ? ` Who can use it, as the sources show: ${p.access.map(x => `${C.ACCESS[x.group].label} (${C.EFFECT[x.effect].replace(/^The source shows |^The source names /, "").toLowerCase()}): ${x.text}`).join(" ")}` : ""} ${SITE}/living-knowledge/${p.id}/`), ""].join("\n");
 };
 // "Local practices" lines on the pages a practice links to (between <!--lk-ctx--> markers, safe to rerun)
 module.exports.context = function context() {

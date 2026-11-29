@@ -63,6 +63,10 @@ Where: Abstract, methods. Source: [International Journal of Architecture and Urb
 
 **Cautions**: None stated.
 
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
+
 ## What makes this possible?
 
 **Authority**: Owner

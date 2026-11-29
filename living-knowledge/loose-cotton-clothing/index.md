@@ -77,6 +77,10 @@ Where: UNICEF heat wave safety tips. Source: [UNICEF East Asia and the Pacific: 
 
 **Cautions**: Not a substitute for rest, shade, water and cooler spaces in dangerous heat.
 
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
+
 ## What makes this possible?
 
 **Authority**: The wearer, or the employer for uniforms

@@ -112,7 +112,7 @@ Evidence Community-reported practice
 
 [Read the record](https://beattheheat.asia/living-knowledge/wet-screens/)
 
-Care and recoveryLocal adaptationDry heat
+Care and recoveryLocal adaptationDry heatAccess described: women and girls
 
 ### [Cooking early and late, and stoves outside](https://beattheheat.asia/living-knowledge/cooking-timing/)
 
@@ -256,7 +256,7 @@ Evidence Community-reported practiceAn author's interpretation, not evidence
 
 [Read the record](https://beattheheat.asia/living-knowledge/home-remedies/)
 
-Work and restLocal adaptationDry heatHumid heat
+Work and restLocal adaptationDry heatHumid heatAccess described: informal and outdoor workers, older people
 
 ### [Working in cooler hours](https://beattheheat.asia/living-knowledge/work-timing/)
 
@@ -268,7 +268,7 @@ Evidence Community-reported practiceOfficial health guidance or review
 
 [Read the record](https://beattheheat.asia/living-knowledge/work-timing/)
 
-Work and restLocal adaptationHumid heat
+Work and restLocal adaptationHumid heatAccess described: informal and outdoor workers
 
 ### [Regular breaks during work](https://beattheheat.asia/living-knowledge/rest-breaks/)
 
@@ -376,7 +376,7 @@ Evidence Official health guidance or review
 
 [Read the record](https://beattheheat.asia/living-knowledge/plan-homemade-drinks/)
 
-Water and evaporative practicesLocal adaptationDry heatHot nights
+Water and evaporative practicesLocal adaptationDry heatHot nightsAccess described: people in slums and informal settlements
 
 ### [Wetting floors with water or mud in a Delhi resettlement colony](https://beattheheat.asia/living-knowledge/floor-wetting/)
 
@@ -388,7 +388,7 @@ Evidence Community-reported practice
 
 [Read the record](https://beattheheat.asia/living-knowledge/floor-wetting/)
 
-Homes and buildingsLocal adaptationHot nightsHumid heatDry heat
+Homes and buildingsLocal adaptationHot nightsHumid heatDry heatAccess described: people in slums and informal settlements
 
 ### [Sleeping on the floor or outdoors on hot nights](https://beattheheat.asia/living-knowledge/sleeping-cool/)
 
@@ -412,7 +412,7 @@ Evidence Modelled performance
 
 [Read the record](https://beattheheat.asia/living-knowledge/summer-meat-avoidance/)
 
-Neighbourhoods and shared spacesLocal adaptationDry heat
+Neighbourhoods and shared spacesLocal adaptationDry heatAccess described: people in slums and informal settlements
 
 ### [Hearing heat warnings through neighbours in Ahmedabad's slums](https://beattheheat.asia/living-knowledge/neighbour-warnings/)
 
@@ -424,7 +424,7 @@ Evidence Observed in the fieldCommunity-reported practice
 
 [Read the record](https://beattheheat.asia/living-knowledge/neighbour-warnings/)
 
-Work and restLocal adaptationDry heatHumid heat
+Work and restLocal adaptationDry heatHumid heatAccess described: informal and outdoor workers
 
 ### [Water on the face and rest in shade on a Gujarat building site](https://beattheheat.asia/living-knowledge/site-water-shade/)
 
@@ -436,7 +436,7 @@ Evidence Community-reported practice
 
 [Read the record](https://beattheheat.asia/living-knowledge/site-water-shade/)
 
-Homes and buildingsLocal adaptationHumid heat
+Homes and buildingsLocal adaptationHumid heatAccess described: people in slums and informal settlements
 
 ### [Straw spread on roofs in the slums of Bhubaneswar and Cuttack](https://beattheheat.asia/living-knowledge/straw-roofs/)
 
@@ -448,7 +448,7 @@ Evidence Community-reported practice
 
 [Read the record](https://beattheheat.asia/living-knowledge/straw-roofs/)
 
-Water and evaporative practicesLocal adaptationHumid heat
+Water and evaporative practicesLocal adaptationHumid heatAccess described: women and girls, older people, people in slums and informal settlements
 
 ### [Cooling off in village ponds, south of Kolkata](https://beattheheat.asia/living-knowledge/village-ponds/)
 

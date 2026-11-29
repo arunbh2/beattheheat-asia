@@ -1,7 +1,7 @@
 ---
 title: "Avoiding meat during the hottest summers (Kolkata and Angul): Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/summer-meat-avoidance/
-updated: 2026-10-01
+updated: 2026-11-28
 licence: CC BY 4.0
 ---
 
@@ -64,6 +64,10 @@ Where: Discussion; Table 3. Source: [International Journal of Environmental Rese
 **Still uncertain**: Association only; diet may reflect income, religion or other habits.
 
 **Cautions**: Not dietary advice.
+
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
 
 ## What makes this possible?
 

@@ -1,7 +1,7 @@
 ---
 title: "Cooling off in village ponds, south of Kolkata: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/village-ponds/
-updated: 2026-10-01
+updated: 2026-11-28
 licence: CC BY 4.0
 ---
 
@@ -66,6 +66,22 @@ Where: Discussion. Source: [International Journal of Environmental Research and 
 **Still uncertain**: Water quality and safety are not reported; the effect on symptoms was not measured separately.
 
 **Cautions**: Unsafe or polluted water; take care with people who cannot swim.
+
+## Who can use it, as the sources show
+
+- Women and girls The source shows limits for this groupOlder men used the ponds to cool off significantly more than older women.
+
+From claim: In the rural villages, ponds were common and frequently used by men, significantly more than women, to cool off during the day.
+
+- Older people The source shows this group using itOlder men in the villages used ponds during the day.
+
+From claim: In the rural villages, ponds were common and frequently used by men, significantly more than women, to cool off during the day.
+
+- People in slums and informal settlements The source shows this group left outSlum residents had no ponds, and limited water and privacy kept them from bathing at home.
+
+From claim: No such opportunity existed in the slums, where limited water and privacy meant showers or sponge baths were not generally used.
+
+Each line comes from one of this record's checked claims. A group not listed here was not described by the sources for this practice; that is not a finding that it can or cannot use it.
 
 ## What makes this possible?
 

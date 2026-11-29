@@ -75,6 +75,10 @@ Where: Results, theme 3, dietary practices. Source: [International Health (Oxfor
 
 **Cautions**: Do not treat these as remedies for heat illness; seek care for symptoms.
 
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
+
 ## What makes this possible?
 
 **Authority**: Household

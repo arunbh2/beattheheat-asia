@@ -1,7 +1,7 @@
 ---
 title: "Homemade drinks named in state heat advice: lassi, torani, lemon water and buttermilk: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/plan-homemade-drinks/
-updated: 2026-10-01
+updated: 2026-11-28
 licence: CC BY 4.0
 ---
 
@@ -76,6 +76,10 @@ Where: Heat Wave Action Plan, West Bengal, do's. Source: [Government of West Ben
 **Still uncertain**: No plan reports use or effect; the recipes and salt content vary between households.
 
 **Cautions**: Not treatment for heat illness. For heat illness follow official health advice and seek care urgently for severe symptoms.
+
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
 
 ## What makes this possible?
 

@@ -16,6 +16,7 @@ module.exports = {
   ],
   editorial: "Common Shade's suggestion, not a source's recommendation.",
   learn: "Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.",
+  access: { some: "Each line comes from one of this record's checked claims. A group not listed here was not described by the sources for this practice; that is not a finding that it can or cannot use it.", none: "The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements." },
   family: "A family groups local versions of one idea so places can learn from one another. It carries no evidence of its own: each version's evidence, limits and conditions stay with that version, and a result in one place does not show a result in another.",
   emergency: "In dangerous heat or if someone shows signs of heat illness, follow official health guidance and seek medical care. Everyday practices are not emergency treatment.",
   method: {

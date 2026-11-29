@@ -69,6 +69,14 @@ Where: Abstract, conclusions. Source: [The Journal of Climate Change and Health:
 
 **Cautions**: None.
 
+## Who can use it, as the sources show
+
+- Informal and outdoor workers The source shows this group using itConstruction workers in Bangladesh were more likely than welders to report taking more regular breaks.
+
+From claim: Construction workers in Bangladesh were more likely to report increasing regular breaks (OR 9.49).
+
+Each line comes from one of this record's checked claims. A group not listed here was not described by the sources for this practice; that is not a finding that it can or cannot use it.
+
 ## What makes this possible?
 
 **Authority**: Employer

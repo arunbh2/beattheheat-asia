@@ -1,7 +1,7 @@
 ---
 title: "Wetting floors with water or mud in a Delhi resettlement colony: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/floor-wetting/
-updated: 2026-10-01
+updated: 2026-11-28
 licence: CC BY 4.0
 ---
 
@@ -62,6 +62,14 @@ Where: Results, thermal comfort. Source: [Journal of Urban Health (Springer): Ev
 **Still uncertain**: Not measured; it may raise indoor humidity, and the study reports damp problems in these homes.
 
 **Cautions**: Avoid where damp and mould are already a problem.
+
+## Who can use it, as the sources show
+
+- People in slums and informal settlements The source shows this group using itDescribed by households in a resettlement colony with damp, poorly ventilated homes.
+
+From claim: Residents of Savda Ghevra resettlement colony described applying water or mud to the floor to keep cool.
+
+Each line comes from one of this record's checked claims. A group not listed here was not described by the sources for this practice; that is not a finding that it can or cannot use it.
 
 ## What makes this possible?
 

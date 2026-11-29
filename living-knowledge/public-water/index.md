@@ -69,6 +69,10 @@ Where: Churu Heat Action Plan, table 4, measure 5. Source: [Municipal Council Ch
 
 **Cautions**: Water quality checks.
 
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
+
 ## What makes this possible?
 
 **Authority**: Village council or municipality

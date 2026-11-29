@@ -67,6 +67,14 @@ Where: WHO fact sheet, vulnerability factors. Source: [World Health Organization
 
 **Cautions**: Store cooked food safely; keep fuel and flames away from thatch.
 
+## Who can use it, as the sources show
+
+- Women and girls The source shows limits for this groupWHO notes that where women do most indoor cooking in hot weather, kitchen heat falls mainly on them.
+
+From claim: WHO notes that gender shapes heat exposure, for example where women are primarily responsible for cooking indoors during hot weather.
+
+Each line comes from one of this record's checked claims. A group not listed here was not described by the sources for this practice; that is not a finding that it can or cannot use it.
+
 ## What makes this possible?
 
 **Authority**: Household

@@ -69,6 +69,10 @@ Where: Abstract, conclusion. Source: [Sustainability (MDPI): Thermal Performance
 
 **Cautions**: Do not rely on it alone in dangerous heat.
 
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
+
 ## What makes this possible?
 
 **Authority**: Developer, owner, building regulator

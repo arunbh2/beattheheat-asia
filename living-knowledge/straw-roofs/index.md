@@ -67,6 +67,14 @@ Where: Abstract; discussion. Source: [International Journal of Environmental Res
 
 **Cautions**: Fire risk near cooking fires or electric wiring.
 
+## Who can use it, as the sources show
+
+- People in slums and informal settlements The source shows this group using itSlum households used straw on roofs; households outside slums used paint instead.
+
+From claim: In slum areas of Bhubaneswar and Cuttack, people spread straw on roofs to protect their houses from heat, while light-coloured painting of houses was common outside slums.
+
+Each line comes from one of this record's checked claims. A group not listed here was not described by the sources for this practice; that is not a finding that it can or cannot use it.
+
 ## What makes this possible?
 
 **Authority**: Household

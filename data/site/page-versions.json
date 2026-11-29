@@ -24,7 +24,7 @@
   "changed": "2026-11-28"
  },
  "/actions/": {
-  "hash": "0cbdc33520e21ff5",
+  "hash": "f14dcb42e832893a",
   "changed": "2026-11-28"
  },
  "/approach/": {
@@ -288,7 +288,7 @@
   "changed": "2026-11-26"
  },
  "/heat-assembly/": {
-  "hash": "d6d404e1fe7739e2",
+  "hash": "65b3e0206629cf73",
   "changed": "2026-11-28"
  },
  "/heat-economy/": {
@@ -332,7 +332,7 @@
   "changed": "2026-10-01"
  },
  "/heat-network/": {
-  "hash": "544e635420236cbd",
+  "hash": "210bd8915100869e",
   "changed": "2026-11-28"
  },
  "/heat-tools/": {
@@ -496,20 +496,20 @@
   "changed": "2026-11-26"
  },
  "/live-through-a-heatwave/": {
-  "hash": "38b687d4a4f11ddc",
+  "hash": "016adb89e70d5894",
   "changed": "2026-11-28"
  },
  "/living-knowledge/": {
-  "hash": "9b59c862563b2806",
+  "hash": "f3e27db26fd18e1e",
   "changed": "2026-11-28"
  },
  "/living-knowledge/air-well-terrace/": {
-  "hash": "af4686491fdc7fce",
+  "hash": "d40b02f755ce7b94",
   "changed": "2026-11-28"
  },
  "/living-knowledge/chalivendram/": {
-  "hash": "6835cc39b68b14ce",
-  "changed": "2026-10-01"
+  "hash": "1fae2589b4df632f",
+  "changed": "2026-11-28"
  },
  "/living-knowledge/churu/": {
   "hash": "69b08ee593ab6ead",
@@ -520,11 +520,11 @@
   "changed": "2026-10-01"
  },
  "/living-knowledge/cooking-timing/": {
-  "hash": "494c4373c9cb57eb",
+  "hash": "fa1641e0493cc81c",
   "changed": "2026-11-28"
  },
  "/living-knowledge/courtyards-lanes/": {
-  "hash": "577152b84759eef8",
+  "hash": "000cf260d9f9a8c8",
   "changed": "2026-11-28"
  },
  "/living-knowledge/coverage/": {
@@ -532,7 +532,7 @@
   "changed": "2026-11-28"
  },
  "/living-knowledge/double-height-mud-house/": {
-  "hash": "dda6e81d26f4b95f",
+  "hash": "2851a16577c77393",
   "changed": "2026-11-28"
  },
  "/living-knowledge/family/animal-shelter/": {
@@ -600,8 +600,8 @@
   "changed": "2026-10-01"
  },
  "/living-knowledge/floor-wetting/": {
-  "hash": "97a62f46148949f5",
-  "changed": "2026-10-01"
+  "hash": "29abffe8bb1e8119",
+  "changed": "2026-11-28"
  },
  "/living-knowledge/for/builders/": {
   "hash": "a4244ecf94cf91d2",
@@ -640,39 +640,39 @@
   "changed": "2026-11-28"
  },
  "/living-knowledge/home-remedies/": {
-  "hash": "b4f30f11f3aa2296",
+  "hash": "6b9102fd8264acf3",
   "changed": "2026-11-28"
  },
  "/living-knowledge/infant-feeding-heat/": {
-  "hash": "17edbd6d866ae952",
+  "hash": "14c940e5147c2d32",
   "changed": "2026-11-28"
  },
  "/living-knowledge/jaffna-courtyard/": {
-  "hash": "4855e03c48315806",
+  "hash": "1a6678804b2a7c10",
   "changed": "2026-11-28"
  },
  "/living-knowledge/kutcha-roofs/": {
-  "hash": "da06141db3bc0ad2",
+  "hash": "757a2dab80f2f354",
   "changed": "2026-11-28"
  },
  "/living-knowledge/lime-coating/": {
-  "hash": "21c2edf0b730b665",
+  "hash": "d82e51389947fec0",
   "changed": "2026-11-28"
  },
  "/living-knowledge/livestock-pot-water/": {
-  "hash": "f4d1c1f0e9fd62ae",
+  "hash": "dba758856375e512",
   "changed": "2026-11-28"
  },
  "/living-knowledge/livestock-sheds/": {
-  "hash": "3a42b5b1cb073b6b",
+  "hash": "b70c33452be7d420",
   "changed": "2026-11-28"
  },
  "/living-knowledge/loose-cotton-clothing/": {
-  "hash": "7b0255532758a608",
+  "hash": "36feacc44e9996b0",
   "changed": "2026-11-28"
  },
  "/living-knowledge/matka/": {
-  "hash": "a8a7f9665ea43493",
+  "hash": "f028fd4d1a56b5bc",
   "changed": "2026-11-28"
  },
  "/living-knowledge/method/": {
@@ -680,83 +680,83 @@
   "changed": "2026-11-28"
  },
  "/living-knowledge/neighbour-warnings/": {
-  "hash": "987b36cc05679d8d",
-  "changed": "2026-10-01"
+  "hash": "4b0475591fe900f6",
+  "changed": "2026-11-28"
  },
  "/living-knowledge/plan-homemade-drinks/": {
-  "hash": "3bb2025dfc5bb81f",
-  "changed": "2026-10-01"
+  "hash": "5ce076b737a88513",
+  "changed": "2026-11-28"
  },
  "/living-knowledge/plan-light-roofs/": {
   "hash": "cc6ad6a788708242",
   "changed": "2026-11-28"
  },
  "/living-knowledge/public-water/": {
-  "hash": "20cab9fe90c6ee53",
+  "hash": "901686fc2322a226",
   "changed": "2026-11-28"
  },
  "/living-knowledge/rajasthani-garments/": {
-  "hash": "2179cf5c735cc285",
+  "hash": "6ddfef099aed1f6f",
   "changed": "2026-11-28"
  },
  "/living-knowledge/rest-breaks/": {
-  "hash": "b46e80d87947465d",
+  "hash": "d89b492c3bcf4ce2",
   "changed": "2026-11-28"
  },
  "/living-knowledge/simalungun-house/": {
-  "hash": "120cf056a9491551",
+  "hash": "ffb10cefccb42e0f",
   "changed": "2026-11-28"
  },
  "/living-knowledge/site-water-shade/": {
-  "hash": "772638f127429333",
-  "changed": "2026-10-01"
+  "hash": "97d3a968078f8b62",
+  "changed": "2026-11-28"
  },
  "/living-knowledge/sleeping-cool/": {
-  "hash": "763420276e113301",
-  "changed": "2026-10-01"
+  "hash": "1ff0bb2df1fe0a94",
+  "changed": "2026-11-28"
  },
  "/living-knowledge/stilt-house/": {
-  "hash": "0046eb85eb77219d",
+  "hash": "5e7af52e4048735f",
   "changed": "2026-11-28"
  },
  "/living-knowledge/straw-roofs/": {
-  "hash": "53ec0be76b095f06",
+  "hash": "4886cf02d59a8e34",
   "changed": "2026-11-28"
  },
  "/living-knowledge/street-shade/": {
-  "hash": "8c99a9943c99189c",
+  "hash": "94072fe81c998ac1",
   "changed": "2026-11-28"
  },
  "/living-knowledge/summer-foods/": {
-  "hash": "28b60c7088a36e5a",
+  "hash": "e35fecc180f3d8dd",
   "changed": "2026-11-28"
  },
  "/living-knowledge/summer-meat-avoidance/": {
-  "hash": "666be537235a5f6d",
-  "changed": "2026-10-01"
+  "hash": "b53a55437e59ed22",
+  "changed": "2026-11-28"
  },
  "/living-knowledge/trees-shade/": {
-  "hash": "90263b3f85f46e49",
+  "hash": "2c8063b57ac8e18e",
   "changed": "2026-11-28"
  },
  "/living-knowledge/village-alert-group/": {
-  "hash": "bfd7163451e4383b",
+  "hash": "bcb204be71ffa8ab",
   "changed": "2026-11-28"
  },
  "/living-knowledge/village-ponds/": {
-  "hash": "9fa649ef553821ee",
-  "changed": "2026-10-01"
+  "hash": "2af122c81f4f9215",
+  "changed": "2026-11-28"
  },
  "/living-knowledge/wet-jute-bottle/": {
-  "hash": "8a63d7d88330b1cf",
+  "hash": "51b49fb4d5362cf4",
   "changed": "2026-11-28"
  },
  "/living-knowledge/wet-screens/": {
-  "hash": "cbe3c682328100d2",
+  "hash": "502cb98ebc8337d6",
   "changed": "2026-11-28"
  },
  "/living-knowledge/work-timing/": {
-  "hash": "199041204a3892dd",
+  "hash": "d6b3671a9dd707f4",
   "changed": "2026-11-28"
  },
  "/loops/": {
@@ -1172,7 +1172,7 @@
   "changed": "2026-11-19"
  },
  "/signals/": {
-  "hash": "b1b38faf35de2277",
+  "hash": "a457f339f8a3877e",
   "changed": "2026-11-28"
  },
  "/signals/all/": {

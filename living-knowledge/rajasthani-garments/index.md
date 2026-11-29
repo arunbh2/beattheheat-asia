@@ -71,6 +71,10 @@ Where: Churu Heat Action Plan, section 2.3.3, p. 15. Source: [Municipal Council 
 
 **Cautions**: Not a substitute for shade, rest and water.
 
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
+
 ## What makes this possible?
 
 **Authority**: The wearer, within community norms
