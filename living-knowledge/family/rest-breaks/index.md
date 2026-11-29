@@ -1,7 +1,7 @@
 ---
 title: "Rest during work: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/family/rest-breaks/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 

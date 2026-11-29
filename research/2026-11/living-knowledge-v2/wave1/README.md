@@ -28,3 +28,11 @@ Several Indian government and institutional hosts (NIDM, NDMA, state disaster au
 
 ## Biggest gaps after this pass
 Kerala, Tamil Nadu, coastal Andhra Pradesh, the Konkan and Mumbai, Bihar, Uttar Pradesh, Punjab and Haryana, and the whole northeast have no public practice yet. Hot-dry Kutch (bhunga) and Rajasthan beyond Jodhpur and Bikaner are also still open. Local-language searches have not started.
+
+## Second pass: who can use a practice, and more states (the owner's choice, 28 November 2026)
+- Logged PMC and Frontiers queries for women, older people and slum households in heat, and for the gap states (`access-search.js`).
+- Read and used (all confirmed by the source check): salt pan workers in Marakkanam and Vedharanyam (Tamil Nadu); women workers and toilets in southern India; female brick workers in West Bengal; cool roofs measured in Ahmedabad's slums.
+- New records: `work-water-bottles` (Tamil Nadu: women waited 5 to 6 hours to urinate; about 23% would drink more with toilets) and `brickfield-rest` (West Bengal: rest only once exhausted; women cook and care after work). `plan-light-roofs` gained a measured claim and the tenure condition (no legal sanction needed; the roof can be moved). New family: `keeping-hydrated`.
+- Access layer: each practice can carry `access` entries (women, older people, people in slums and informal settlements, informal workers, children), each with an effect (uses, condition, limited, excluded) and one of the practice's own claims. Groups map to the equity taxonomy where it has one. Shown as "Who can use it, as the sources show" on records, as a browse filter and in llms-full.txt; a record without entries says the sources do not describe it.
+- Read and not used: kitchen workers in Lucknow (records no drinking during shifts, an absence rather than a practice); rural women's heat exposure in Tamil Nadu (exposure, no practice); Pune heat-stroke knowledge (knowledge, no practice).
+- Still without a practice: Kerala, coastal Andhra Pradesh, the Konkan and Mumbai, Bihar, Uttar Pradesh, Punjab and Haryana, the northeast, Kutch.

@@ -1,7 +1,7 @@
 ---
 title: "Artisans, builders and designers: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/for/builders/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -207,6 +207,12 @@ Plan sites with shaded rest areas.
 
 Work and rest · Evidence: Community-reported practice · Depends on: Needs the employer; needs some water · Documented in India
 
+- [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://beattheheat.asia/living-knowledge/plan-light-roofs/)
+
+Keep and pass on local skills; get qualified structural, fire and moisture checks before retrofits.
+
+Homes and buildings · Evidence: Measured in a specified setting; Policy or plan statement; An author's interpretation, not evidence · Depends on: A household decides; needs no water · Documented in India
+
 - [Straw spread on roofs in the slums of Bhubaneswar and Cuttack](https://beattheheat.asia/living-knowledge/straw-roofs/)
 
 Keep and pass on local skills; get qualified structural, fire and moisture checks before retrofits.
@@ -218,6 +224,18 @@ Homes and buildings · Evidence: Community-reported practice · Depends on: A ho
 Design shaded, cleanable water points.
 
 Water and evaporative practices · Evidence: Observed in the field · Depends on: Anyone can do it; needs a lot of water · Documented in India
+
+- [Carrying water to work, and the toilets that decide whether women drink it](https://beattheheat.asia/living-knowledge/work-water-bottles/)
+
+Plan sites with shaded rest areas.
+
+Work and rest · Evidence: Observed in the field; Community-reported practice · Depends on: Needs the employer; needs a lot of water · Documented in India
+
+- [Resting in tree shade at West Bengal brickfields, and who gets to rest after work](https://beattheheat.asia/living-knowledge/brickfield-rest/)
+
+Plan sites with shaded rest areas.
+
+Work and rest · Evidence: Observed in the field · Depends on: Needs the employer; needs some water · Documented in India
 
 This is a targeted evidence scan, not a systematic review, and it is not exhaustive. A practice missing here is not a practice that does not exist. In dangerous heat or if someone shows signs of heat illness, follow official health guidance and seek medical care. Everyday practices are not emergency treatment. Sources and dates are on each practice's page.
 
