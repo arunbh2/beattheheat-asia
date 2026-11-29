@@ -1239,6 +1239,19 @@
         "open": "Running costs for most protections are not recorded with figures; buyer cost-sharing, insurance and credit routes need their own evidence." },
       "pages": [["/heat-economy/who-keeps-it-running/", "Who keeps heat protection running"]], "action": ["See who keeps it running", "/heat-economy/who-keeps-it-running/"],
       "links": [{ "to": "lever:heatrules", "why": "Rest breaks, water and toilets at work are where the payer and the person protected most often differ.", "basis": "record" }]
+    },
+    {
+      "id": "g-heat-economy-waves", "kind": "evidence", "root": "practical", "added": "2026-11-29", "pr": 386,
+      "title": "Heat's costs, followed through every part of the economy",
+      "why": "Where heat's costs land now covers work and earnings, firms, households, energy, water, health and care, food, markets, infrastructure, public budgets, finance and insurance, the wider economy and the market for protection, each record from a checked source.",
+      "places": ["india", "bangladesh", "nepal", "thailand", "singapore", "region"], "people": ["workers", "women"], "topics": ["heatrules", "hap", "coolbydesign"],
+      "event": { "what": "Evidence added", "date": "2026-11-29" },
+      "review": "Four research batches were checked on GitHub; studies found by two batches were merged into one source, and every record shows only once every term it rests on was found. Where a cost lands is labelled Common Shade's reading, and figures are never added together.",
+      "effort": { "asked": "Through which parts of the economy do heat's costs travel in South and Southeast Asia, and who carries them in the end?",
+        "inbox": "data/inbox/2026-12-heat-economy-wave-a",
+        "open": "Employer costs, outage costs, hot-season tariffs, tanker water, vendors' spoilage, out-of-pocket spending on heat illness, budget tagging and microfinance have no checked figure yet; local-language sources have not been searched." },
+      "pages": [["/heat-economy/where-costs-land/", "Where heat's costs land"]], "action": ["Follow the costs", "/heat-economy/where-costs-land/"],
+      "links": [{ "to": "lever:heatrules", "why": "Garment, migrant and informal workers' records show how heat's costs are passed to those least able to carry them.", "basis": "record" }]
     }
   ]
 }
