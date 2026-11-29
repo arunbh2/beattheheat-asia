@@ -125,6 +125,19 @@ Common Shade's suggestion, not a source's recommendation.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
+## Learn from elsewhere
+
+Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
+
+- Contrast [Saris, churidars and a towel on the head at brick kilns near Chennai, and the heat clothing adds](https://beattheheat.asia/living-knowledge/kiln-clothing/)
+**What matches:** Both concern what workers wear in humid heat in South Asia, with covering for sun as a reason.
+
+**What differs:** At the kilns, women's usual clothing was estimated at higher insulation than men's and the authors conclude it adds heat; the earlier record describes light, loose cotton as a way of keeping cool. The kiln figures are estimates from standard clothing values; the earlier record rests on reports.
+
+**Test first:** Ask which clothing women find acceptable at work before recommending lighter clothing, and measure heat strain in both.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Does a given garment change skin temperature, sweat rate or heat strain during real work?

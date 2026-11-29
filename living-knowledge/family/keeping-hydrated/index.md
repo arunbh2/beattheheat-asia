@@ -25,5 +25,13 @@ One idea, many placesA family groups local versions of one idea so places can le
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Analogue [Water bottles and lunch breaks on Bangladesh's garment production lines, and the quotas that decide whether workers drink](https://beattheheat.asia/living-knowledge/garment-line-water/) and [Carrying water to work, and the toilets that decide whether women drink it](https://beattheheat.asia/living-knowledge/work-water-bottles/)**What matches:** In both, water is close to the work, and something else decides whether workers drink it.
+
+**What differs:** In Bangladesh's garment factories, workers name quota pressure and supervisors; at Tamil Nadu's salt pans, women name the lack of toilets. The garment workers are employed indoors on production lines; the salt pan workers carry their own bottles outdoors.
+
+**Test first:** Ask what stops workers from drinking, time on the line or a toilet nearby, before adding more water points.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ---
 Human edition: https://beattheheat.asia/living-knowledge/family/keeping-hydrated/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

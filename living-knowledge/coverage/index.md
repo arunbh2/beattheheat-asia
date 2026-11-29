@@ -20,8 +20,8 @@ What was searched, what was found, and where the record is thin. A blank is a ga
 - Searched; none located Searched in this edition; no eligible evidence located. This does not mean no practice exists.
 
 | Documented | Documented | Documented | Documented | Documented | Documented | Documented | Documented |
-Pakistan South Asia | Searched; none located | Documented | Searched; none located | Searched; none located | Preliminary | Searched; none located | Searched; none located | Searched; none located |
-Bangladesh South Asia | Preliminary | Preliminary | Preliminary | Searched; none located | Searched; none located | Documented | Searched; none located | Searched; none located |
+Pakistan South Asia | Searched; none located | Documented | Searched; none located | Searched; none located | Preliminary | Searched; none located | Searched; none located | Preliminary |
+Bangladesh South Asia | Preliminary | Preliminary | Preliminary | Preliminary | Searched; none located | Documented | Searched; none located | Searched; none located |
 Nepal South Asia | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Documented | Searched; none located | Preliminary |
 Bhutan South Asia | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located |
 Sri Lanka South Asia | Searched; none located | Documented | Searched; none located | Preliminary | Searched; none located | Searched; none located | Searched; none located | Searched; none located |
@@ -35,7 +35,7 @@ Cambodia Southeast Asia | Searched; none located | Searched; none located | Prel
 Lao PDR Southeast Asia | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located |
 Myanmar Southeast Asia | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located |
 Malaysia Southeast Asia | Searched; none located | Preliminary | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located |
-Singapore Southeast Asia | Searched; none located | Searched; none located | Preliminary | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located |
+Singapore Southeast Asia | Searched; none located | Searched; none located | Preliminary | Searched; none located | Searched; none located | Preliminary | Searched; none located | Searched; none located |
 Brunei Southeast Asia | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located |
 Timor-Leste Southeast Asia | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located | Searched; none located |
 
@@ -44,9 +44,9 @@ Timor-Leste Southeast Asia | Searched; none located | Searched; none located | S
 Practices documented in each Indian state or area, by domain. India spans dry, humid, coastal and mountain heat; a state missing here has not yet been covered.
 
 State or area | Clothing and textiles | Homes and buildings | Neighbourhoods and shared spaces | Water and evaporative practices | Food and diet | Work and rest | Care and recovery | Agriculture and livestock |
-Area not stated | | | | | | | | 2 |
+Area not stated | 1 | | | | | | | 2 |
 Delhi | | 1 | | 1 | | | | |
-Gujarat | | 1 | 1 | | | 1 | | |
+Gujarat | | 1 | 1 | | | 2 | | |
 Karnataka | | 1 | | | 1 | | | |
 Odisha | | 2 | | | 2 | | | |
 Rajasthan | 2 | 4 | 3 | 2 | 1 | 2 | 2 | 1 |
@@ -56,12 +56,12 @@ West Bengal | | 1 | 2 | 1 | 2 | 1 | | |
 
 ## Where the evidence is thinnest
 
-- **Clothing and textiles:** 2 checked records.
-- **Agriculture and livestock:** 3 checked records.
-- **Water and evaporative practices:** 5 checked records.
+- **Clothing and textiles:** 3 checked records.
+- **Agriculture and livestock:** 4 checked records.
 - **Food and diet:** 5 checked records.
+- **Care and recovery:** 5 checked records.
 
-- **Southeast Asia:** 5 of 57 records. Traditional houses in Malaysia, Indonesia and the Philippines are studied in architecture journals this edition could not read in full.
+- **Southeast Asia:** 6 of 63 records. Traditional houses in Malaysia, Indonesia and the Philippines are studied in architecture journals this edition could not read in full.
 
 - **Care, pregnancy and night heat:** the only study of women's adaptation in pregnancy in India found is a protocol, with findings still to come; a review of state heat plans found twelve of 35 with no recommendations for pregnant or lactating women.
 

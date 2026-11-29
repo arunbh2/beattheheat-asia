@@ -33,5 +33,21 @@ Common Shade's comparison of the two records' own fields and sources.
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Analogue [Rest breaks, lassi and buttermilk among Ahmedabad's traffic police, with no extra breaks in the heat season](https://beattheheat.asia/living-knowledge/traffic-police-rest/) and [Water on the face and rest in shade on a Gujarat building site](https://beattheheat.asia/living-knowledge/site-water-shade/)**What matches:** Both describe workers resting and drinking to cope with heat at a hot workplace in Gujarat, with heat measured above recommended limits.
+
+**What differs:** Ahmedabad's traffic police work at open junctions with no extra heat-season breaks; the Gandhinagar workers were on a building site with a small rest room. The traffic police also drink lassi or buttermilk; the site workers splash water on their faces.
+
+**Test first:** Check who covers a post or task during a break, since traffic and building work do not stop on their own.
+
+Common Shade's comparison of the two records' own fields and sources.
+
+- Contrast [Water parades and work-rest cycles in Singapore's military training](https://beattheheat.asia/living-knowledge/sg-work-rest-cycles/) and [Regular breaks during work](https://beattheheat.asia/living-knowledge/rest-breaks/)**What matches:** Both concern regular rest during hard physical work in humid heat.
+
+**What differs:** Singapore's military sets rest by rule and enforces drinking; in the earlier record, Bangladeshi construction workers reported taking more breaks themselves, with pay during breaks not reported. The Singapore source is a history of policy with reported falls in heat injury; the Bangladesh source is a survey of workers.
+
+**Test first:** Find out who sets and protects the rest time, and whether pay continues, before treating breaks as available to every worker.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ---
 Human edition: https://beattheheat.asia/living-knowledge/family/rest-breaks/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

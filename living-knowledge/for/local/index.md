@@ -49,7 +49,7 @@ Homes and buildings · Evidence: Community-reported practice · Depends on: Anyo
 
 Keep clinics and Anganwadi centres cool and staffed in heat.
 
-Care and recovery · Evidence: Community-reported practice; Official health guidance or review · Depends on: A household decides; needs no water · Documented in India
+Care and recovery · Evidence: Community-reported practice; Official health guidance or review; An author's interpretation, not evidence · Depends on: A household decides; needs no water · Documented in India
 
 - [Courtyards, dense lanes and shaded façades in old Rajasthan towns](https://beattheheat.asia/living-knowledge/courtyards-lanes/)
 
@@ -356,6 +356,42 @@ Homes and buildings · Evidence: Observed in the field; An author's interpretati
 Ask in procurement for measured indoor temperatures and maintenance plans; involve residents in design.
 
 Homes and buildings · Evidence: Modelled performance; An author's interpretation, not evidence · Depends on: Needs the owner of the building or land; needs some water · Documented in Burkina Faso
+
+- [Water bottles and lunch breaks on Bangladesh's garment production lines, and the quotas that decide whether workers drink](https://beattheheat.asia/living-knowledge/garment-line-water/)
+
+Shift public works hours on heat alerts, as some villages already do; keep transport running early and late.
+
+Work and rest · Evidence: Observed in the field; Community-reported practice · Depends on: Needs the employer; needs some water · Documented in Bangladesh
+
+- [Saris, churidars and a towel on the head at brick kilns near Chennai, and the heat clothing adds](https://beattheheat.asia/living-knowledge/kiln-clothing/)
+
+Supply suitable clothing to outdoor municipal workers, as the Churu plan proposes.
+
+Clothing and textiles · Evidence: Measured in a specified setting; Community-reported practice; An author's interpretation, not evidence · Depends on: Anyone can do it; needs no water · Documented in India
+
+- [Rest breaks, lassi and buttermilk among Ahmedabad's traffic police, with no extra breaks in the heat season](https://beattheheat.asia/living-knowledge/traffic-police-rest/)
+
+Shift public works hours on heat alerts, as some villages already do; keep transport running early and late.
+
+Work and rest · Evidence: Measured in a specified setting; Community-reported practice · Depends on: Needs the employer; needs some water · Documented in India
+
+- [Drinking more water and bathing in ponds through Satkhira's summers, as ponds dry and salinity spreads](https://beattheheat.asia/living-knowledge/satkhira-water-summer/)
+
+Site, fill and clean public water points; check water quality.
+
+Water and evaporative practices · Evidence: Community-reported practice · Depends on: A household decides; needs a lot of water · Documented in Bangladesh
+
+- [Hosing and sprinkling dairy buffaloes in Punjab's summers, as wallowing ponds disappear](https://beattheheat.asia/living-knowledge/buffalo-sprinkling/)
+
+Provide water points for animals and people in rural areas.
+
+Agriculture and livestock · Evidence: Measured in a specified setting; Community-reported practice; An author's interpretation, not evidence · Depends on: A household decides; needs a lot of water · Documented in Pakistan
+
+- [Water parades and work-rest cycles in Singapore's military training](https://beattheheat.asia/living-knowledge/sg-work-rest-cycles/)
+
+Shift public works hours on heat alerts, as some villages already do; keep transport running early and late.
+
+Work and rest · Evidence: Community-reported practice; Policy or plan statement · Depends on: Needs a council, city or authority; needs some water · Documented in Singapore
 
 This is a targeted evidence scan, not a systematic review, and it is not exhaustive. A practice missing here is not a practice that does not exist. In dangerous heat or if someone shows signs of heat illness, follow official health guidance and seek medical care. Everyday practices are not emergency treatment. Sources and dates are on each practice's page.
 

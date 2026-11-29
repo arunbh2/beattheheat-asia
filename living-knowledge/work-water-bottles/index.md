@@ -146,6 +146,15 @@ Each link says what matches, what differs, and what to test before learning from
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Analogue [Water bottles and lunch breaks on Bangladesh's garment production lines, and the quotas that decide whether workers drink](https://beattheheat.asia/living-knowledge/garment-line-water/)
+**What matches:** In both, water is close to the work, and something else decides whether workers drink it.
+
+**What differs:** In Bangladesh's garment factories, workers name quota pressure and supervisors; at Tamil Nadu's salt pans, women name the lack of toilets. The garment workers are employed indoors on production lines; the salt pan workers carry their own bottles outdoors.
+
+**Test first:** Ask what stops workers from drinking, time on the line or a toilet nearby, before adding more water points.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Do women drink more, and report fewer urinary problems, once private toilets are provided at hot workplaces?
