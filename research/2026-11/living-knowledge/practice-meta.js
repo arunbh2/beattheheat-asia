@@ -15,7 +15,7 @@ module.exports = {
  "kutcha-roofs": { family: "earth-lime-thatch", heat_type: ["dry"], region: "Asia", areas: [R] },
  "lime-coating": { family: "earth-lime-thatch", heat_type: ["dry"], region: "Asia", areas: [R, "Rajasthan"] },
  "wet-screens": { family: "evaporative-cooling", heat_type: ["dry"], region: "Asia", areas: [R] },
- "cooking-timing": { family: "shifting-time", heat_type: ["dry"], region: "Asia", areas: [R], access: [{ group: "women", effect: "limited", claim: "c-cook-who", needs: ["household"], text: "WHO notes that where women do most indoor cooking in hot weather, kitchen heat falls mainly on them." }] },
+ "cooking-timing": { family: "shifting-time", heat_type: ["dry"], region: "Asia", areas: [R], access: [{ group: "women", effect: "limited", claim: "c-cook-who", needs: ["household"], text: "WHO notes that where women do most indoor cooking in hot weather, kitchen heat falls mainly on them." }, { group: "women", effect: "limited", claim: "c-cook-madhesh", needs: ["household"], text: "In Madhesh Province, Nepal, women spend about four hours a day at biomass stoves, and few Dalit households in the Terai use clean cooking fuels, as the article reports." }] },
  "courtyards-lanes": { family: "courtyards-air-wells", heat_type: ["dry"], region: "Asia", areas: [R] },
  "air-well-terrace": { family: "courtyards-air-wells", heat_type: ["humid"], region: "Asia", areas: [null] },
  "double-height-mud-house": { family: "earth-lime-thatch", heat_type: ["humid"], region: "Asia", areas: ["Dhaka Division"] },
