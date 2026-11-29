@@ -19,8 +19,8 @@
    "Bundled weather-index insurance-savings disinterest women": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9207985/fullTextXML": {
-   "where a plot of land is too far from the physical weather station where a given weather index is measured": false,
-   "can be influenced by the spatial resolution of the satellite images": false
+   "where a plot of land is too far from the physical weather station where a given weather index is measured": true,
+   "can be influenced by the spatial resolution of the satellite images": true
   },
   "https://power.larc.nasa.gov/docs/methodology/": {
    "GEOS 5.12.4 near-real time products": true,
@@ -73,7 +73,7 @@
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6472668/fullTextXML": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7821195/fullTextXML": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4862443/fullTextXML": "OK",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9207985/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9207985/fullTextXML": "OK",
  "https://power.larc.nasa.gov/docs/methodology/": "OK",
  "https://www.ecmwf.int/en/era5-land": "OK",
  "https://confluence.ecmwf.int/display/CKB/ERA5-Land%3A+data+documentation": "OK",
