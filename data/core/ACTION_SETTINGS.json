@@ -292,7 +292,7 @@
         "status": "measured",
         "horizon": "before",
         "title": "Income protection when it is too hot to work",
-        "what": "Cash that pays out automatically when heat crosses a set threshold, so workers can afford to stop.",
+        "what": "Cash paid when a measured heat index crosses a threshold set in the contract, which can help workers afford to stop; losses the index misses go unpaid.",
         "protects": "Informal and daily-wage workers, especially women.",
         "suits": "Where workers belong to an association, cooperative or scheme that can enrol them and pay by phone.",
         "who": ["insurers","workers","nat"],

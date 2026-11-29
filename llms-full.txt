@@ -1640,7 +1640,7 @@ On the page: Illustrative drawing of the watch-out above: an outdoor cleaner swe
 
 ### Income protection in heatwaves
 
-Cash that pays out automatically when temperatures cross a danger threshold, so people can afford to stop. Triggers need careful design to limit basis risk: heat that hurts people without triggering a payout.
+Cash paid when a measured temperature index crosses a threshold set in the contract (a contract term, not a medical danger line), which can help people afford to stop. Triggers need careful design to limit basis risk: heat that hurts people without triggering a payout.
 
 Cuts the link: Heatstroke and heat exhaustion → Lost work hours and wages. Who can act: Banks, insurers and financial regulators, National governments, Worker organisations and unions.
 
@@ -2652,7 +2652,7 @@ From interviews with city officials in October and November 2024 and published m
 
 ### Money and protection
 
-- **Parametric insurance**: Insurance that pays out automatically when a measured trigger, such as a temperature threshold, is crossed. There is no claim form and no damage assessment.
+- **Parametric insurance**: Insurance that pays an agreed amount when a measured index, such as a temperature reading, crosses a threshold set in the contract, instead of assessing each person’s loss. Payment still depends on enrolment, a check of the data and a working payment route, and losses the index does not capture go unpaid. The contract’s threshold is not a medical safety limit.
 
 - **Basis risk**: When the trigger and the real loss don’t match: people suffer from the heat, but the threshold isn’t crossed and no payout comes.
 
@@ -4548,7 +4548,7 @@ Evidence: Reported, not evaluated · Before the season
 
 Evidence: Measured in a study · Before the season
 
-- What to do: Cash that pays out automatically when heat crosses a set threshold, so workers can afford to stop.
+- What to do: Cash paid when a measured heat index crosses a threshold set in the contract, which can help workers afford to stop; losses the index misses go unpaid.
 
 - Who it protects: Informal and daily-wage workers, especially women.
 
@@ -9346,6 +9346,77 @@ https://beattheheat.asia/living-knowledge/conditions/
 - Who does the household work and care: Women and girls, cooking timing (WHO notes that where women do most indoor cooking in hot weather, kitchen heat falls mainly on them.); Women and girls, cooking timing (In Madhesh Province, Nepal, women spend about four hours a day at biomass stoves, and few Dalit households in the Terai use clean cooking fuels, as the article reports.); Women and girls, brickfield rest (After work, men rested while women cooked and cared for children.); Women and girls, karachi lemonade lassi (A mother described making lemonade for her children after school; the work of preparing drinks is described as hers.); Women and girls, kilifi mothers shade (Expectations about modesty, women's domestic workloads and newborn care limited how women could cool themselves.); Women and girls, kilifi mothers shade (Women could protect themselves and their babies better when partners and mothers-in-law shared water collection, housework and childcare.); Women and girls, gambia farm shade (A woman who split household duties with her co-wife had more time to rest during pregnancy.); Women and girls, satkhira water summer (Women bear the burden of acquiring water, with limited hygiene facilities and maternal care, and collecting water weighs heavily on them.)
 - Hearing about heat in time: People in slums and informal settlements, neighbour warnings (In Ahmedabad's slums, more households heard warnings from other people than from the media.)
 - Clothing people are expected to wear: Women and girls, garment line water (Women workers said social norms require them to wear multiple layers, a barrier to keeping cool.); Women and girls, kiln clothing (The study found that clothing adds heat stress, in particular for women, whose usual kiln clothing was estimated at higher insulation than men's.)
+
+
+## Heat insurance and financial protection
+
+Insurance is one possible instrument. These pages explain when heat insurance helps, when it fails, and when another instrument, or a combination, fits better: with the products documented so far, what each contract says, and what is still not known.
+
+https://beattheheat.asia/paying-when-heat-strikes/insurance/ · products https://beattheheat.asia/paying-when-heat-strikes/insurance/products/ · data https://beattheheat.asia/paying-when-heat-strikes/insurance/products.json
+
+Parametric (index) insurance pays an agreed amount when a measured index, such as a daily maximum temperature, crosses a threshold written into the contract, instead of assessing each person's loss. Payment still depends on being enrolled, on the data being checked, and on a working way to receive the money. A person can lose income on a hot day and receive nothing if the index does not cross its threshold where and when the contract measures it: that gap is called basis risk, and no design removes it entirely.
+
+- A contract's threshold is a term of the contract, not a medical safety limit.
+- A payout shows that a contract worked as written; on its own it is not evidence of better health, income or resilience.
+- Insurance does not replace safe working conditions, paid rest, social protection or cooling. It can sit beside them.
+- Products, partners and terms change between policy years. A past product is not an offer, and a design described here is not a quote.
+
+### How heat insurance works
+
+https://beattheheat.asia/paying-when-heat-strikes/insurance/how-it-works/
+
+Basis risk is the gap between what the index measures and what people lose. It can be reduced, never removed.
+
+- Spatial mismatch: The station or grid cell is not where people work and live.
+- Temporal mismatch: Losses happen on days, nights or seasons the contract does not count.
+- Weak index-to-loss link: The index rises without losses, or losses happen without the index rising.
+- Threshold and payout shape: The trigger is too high or the payout too flat for the losses people face.
+- Measurement and revisions: Station changes, gaps or later data corrections change the result.
+- Indoor exposure: Outdoor weather indices miss heat inside homes, workshops and factories.
+- Different impacts: The same heat hurts a street vendor, a pregnant worker and an office worker differently.
+- Outside the season: Heat before or after the coverage period is not covered.
+- Payment limits: Caps leave part of a large loss unpaid.
+
+A historical average payout is not a premium. A commercial price adds expenses, distribution costs, a charge for uncertainty, the cost of capital, reinsurance and taxes.
+
+A payout is evidence that a contract worked, not that health or resilience improved. Look for a credible comparison, relevant outcomes, inclusion of excluded groups and reports of harm.
+
+Insurance is not a substitute for safe working conditions. An employer receiving a payout does not by itself show that workers were protected.
+
+### Heat insurance tools
+
+https://beattheheat.asia/paying-when-heat-strikes/insurance/tools/
+
+Learning tools for how a trigger pays, how basis risk shows up, how financing options compare, how documented products differ, and how to write a design brief. All run in your browser; nothing is sent anywhere. Synthetic data: an invented series to show how the rules behave. Not real weather, not a forecast and not a validated product. This builds a research and design brief, not a quote or a ready-to-sell product. Insurer, actuarial, legal and community decisions are still required.
+
+### Documented direct heat products
+
+- AXA Hong Kong Heatwave Parametric Insurance, launch design (China; status: unclear). For: Outdoor employees; contract-level enrolment not found.. Trigger: Air temperature; launch footnote describes arithmetic average of daily maximum temperatures; threshold: Above 36.0°C for three consecutive days; averaging detail needs contract confirmation.. Premium paid by: Buyer/corporation channel; exact allocation not found. Did it pay: unknown. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-axa_hk_2024
+- Ushma Kavach dairy heat index insurance (India; status: unclear). For: Dairy farmers' heat-related milk-income risk. Trigger: not found; threshold: not found. Premium paid by: not found. Did it pay: unknown. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-ushma_kavach
+- SEWA / CRC / Blue Marble heat pilot, 2023 (India; status: ended). For: Women informal workers enrolled through SEWA. Trigger: Three-day sum of maximum air temperature; threshold: Phase/district-specific; full schedule not found. Premium paid by: CRC grant funded insurer premium; programme member contribution is distinct.. Did it pay: never. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-sewa_heat_2023
+- SEWA / HERA Women's Climate Shock Insurance, 2024 policy year (India; status: ended). For: Women informal workers enrolled through SEWA. Trigger: Daily maximum temperature over consecutive days; threshold: Two days; published threshold ranges conflict, so district numeric schedule withheld. Premium paid by: Member contribution plus donor support. Did it pay: paid. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-sewa_wcs_2024
+- SEWA / HERA heat plus cyclone, 2025 policy year (India; status: ended). For: Women informal workers enrolled through SEWA. Trigger: Daily maximum air temperature; threshold: District-specific; numeric schedule not found; continuing-event rules include tolerance for a small daily dip. Premium paid by: Member plus grant. Did it pay: paid. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-sewa_heat_cyclone_2025
+- SEWA / Blue Marble / CRC heat plus excessive rain, 2025 policy year (India; status: ended). For: Women informal workers enrolled through SEWA. Trigger: Maximum temperature and daily rainfall; threshold: Heat: two consecutive days above phase-specific threshold; numeric schedule not found. Premium paid by: not found. Did it pay: paid. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-sewa_heat_rain_2025
+- VimoSEWA heat prototype, 2024 design and subsequent pause (India; status: paused). For: Women informal workers enrolled through VimoSEWA. Trigger: Temperature index from ERA5; daily statistic insufficiently clear; threshold: More than 43.2°C on 7 non-consecutive days for first scheduled benefit. Premium paid by: Participating women; no subsidy established. Did it pay: never. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-vimosewa_heat_2024
+- Mahila Housing Trust Climate Risk Insurance, 2024 pilot (India; status: ended). For: Women cooperative members in low-income urban communities. Trigger: Maximum air temperature on two consecutive days; threshold: Ahmedabad lower/higher 43.7/44.1°C; Vadodara 43.6/44.18°C; Surat 37.8/38.08°C; full contract not retrieved. Premium paid by: MHT; credited to accounts before debit to insurer as study describes. Did it pay: paid. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-mht_heat_2024
+- Jan Sahas / Go Digit worker heat cover, 2025 (India; status: unclear). For: Informal and migrant workers. Trigger: Daily temperature and consecutive days; threshold: Noida: 42°C for five consecutive days; additional ten-day tier reported. Other city schedules not found.. Premium paid by: Jan Sahas sponsorship reported; amount not found. Did it pay: activated. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-jansahas_digit_2025
+- Bajaj ClimateSafe (India; status: active). For: Retail customers including gig workers, drivers, households and small shops. Trigger: Customised heat/temperature index; threshold: not found. Premium paid by: Buyer; quote-specific amount and subsidies not found. Did it pay: unknown. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-climatesafe_2025
+- Saral Krishi Bima / Malabar Milma dairy heat cover (India; status: unclear). For: Dairy cattle owned by cooperative farmers. Trigger: Daily maximum temperature; threshold: District-specific schedule not found. Premium paid by: Farmer, with milk-payment deduction channel described by sector source. Did it pay: activated. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-saral_dairy_2023
+- IBISA / HDFC ERGO dairy channels: Stellapps and Godrej Agrovet (India; status: unclear). For: Dairy livestock keepers. Trigger: High-temperature index; threshold: Five-day exceedance approach described in sector account; full channel-specific schedules not found. Premium paid by: Farmer-funded through milk receipts described for dairy distribution; channel-specific invoice not found. Did it pay: unknown. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-india_dairy_channels_2023
+- Green Delta / IBISA Bangladesh dairy heat-index pilot (Bangladesh; status: unclear). For: Smallholder dairy farmers. Trigger: Temperature and humidity heat index; threshold: not found. Premium paid by: not found. Did it pay: activated. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-green_delta_dairy
+- WFP / Asia Gate drought-and-heat pilot (Iraq; status: ended). For: Agricultural households. Trigger: Drought and heat weather indices; threshold: not found. Premium paid by: Programme-supported pilot; exact premium incidence not found.. Did it pay: paid. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-iraq_wfp_2025
+- Heat Stress Protect dairy cover (France; status: unclear). For: Dairy income affected by heat stress. Trigger: Temperature–humidity heat-stress model; threshold: not found. Premium paid by: not found. Did it pay: unknown. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-france_heat_stress
+- NFU Mutual / Markel dairy heat-stress pilot (United Kingdom; status: unclear). For: Dairy farms. Trigger: Dairy heat-stress index; full schedule not found; threshold: not found. Premium paid by: not found. Did it pay: unknown. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-uk_dairy_heat_2023
+- AXA Climate bespoke heat cover (Global; status: active). For: Businesses; low-income or small-business enrolment not found. Trigger: Temperature index; contract-specific; threshold: not found. Premium paid by: Customer; bespoke quote, amount not found. Did it pay: unknown. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-axa_climate
+- Descartes extreme-temperature cover (Global; status: active). For: Businesses; low-income or small-business enrolment not found. Trigger: Heat days and/or intensity, customised; threshold: not found. Premium paid by: Customer; bespoke quote, amount not found. Did it pay: unknown. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-descartes_heat
+- Arbol high-temperature cover (United States; status: active). For: Businesses; low-income or small-business enrolment not found. Trigger: Daily maximum temperature / maximum during coverage period; threshold: not found. Premium paid by: Customer; bespoke quote, amount not found. Did it pay: unknown. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-arbol_temperature
+- Hillridge agricultural high-temperature cover (Australia; status: active). For: Agricultural businesses. Trigger: Temperature index; contract-specific; threshold: not found. Premium paid by: Customer; bespoke quote, amount not found. Did it pay: unknown. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-hillridge_heat
+- India Restructured Weather Based Crop Insurance Scheme: heat-capable framework (India; status: unclear). For: Farmers cultivating notified insured crops. Trigger: Notified crop-stage temperature index; threshold: Crop/location/season-specific; no complete issued heat schedule imported. Premium paid by: Farmer contribution plus public premium subsidy; heat-only premium and incidence not found. Did it pay: unknown. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-rwbcis_framework
+- Mahila Housing Trust parametric heat insurance, 2026 season (Delhi and Faridabad) (India; status: ended). For: Women informal workers, including construction labourers, home-based workers and street vendors. Trigger: Between 45.27°C and 47°C in Delhi; threshold: undefined. Premium paid by: not disclosed. Did it pay: undefined. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-mht-heat-2026
+- HERA insurance programme for women workers in India, 2026 (India; status: unknown). For: Women. Trigger: not disclosed; threshold: undefined. Premium paid by: Each woman about $3.5; HERA the rest. Did it pay: undefined. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-hera-india-2026
+- VimoSEWA parametric extreme heat insurance, revised policy (India; status: unknown). For: Women from the informal sector, aged 18 to 75. Trigger: not disclosed; threshold: undefined. Premium paid by: not disclosed. Did it pay: undefined. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-vimosewa-heat-v2
+- HomeNet Thailand extreme heat insurance pilot for informal economy workers (Thailand; status: pilot). For: Informal economy workers: home-based workers, domestic workers, market vendors and motorcycle taxi drivers. Trigger: not disclosed; threshold: undefined. Premium paid by: Workers contribute 100 baht; the remainder is not disclosed. Did it pay: undefined. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-homenet-th-2026
+- Digitally sold parametric heat cover from a private insurer in India (insurer not named in the source) (India; status: unknown). For: not disclosed. Trigger: 38°C in April 2026 for one Pune location; threshold: undefined. Premium paid by: not disclosed. Did it pay: undefined. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-in-digital-retail-heat
 
 
 ## Where heat's costs land

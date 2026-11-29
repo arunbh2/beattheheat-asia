@@ -1,7 +1,7 @@
 ---
 title: "Heat futures: 2035–2050"
 url: https://beattheheat.asia/heat-futures/
-updated: 2026-11-27
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -226,7 +226,7 @@ Makes stopping or slowing work possible without losing pay.
 
 **Action**: [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash)
 
-**Intended benefit**: Cash that pays out automatically when temperatures cross a danger threshold, so people can afford to stop. Triggers need careful design to limit basis risk: heat that hurts people without triggering a payout.
+**Intended benefit**: Cash paid when a measured temperature index crosses a threshold set in the contract (a contract term, not a medical danger line), which can help people afford to stop. Triggers need careful design to limit basis risk: heat that hurts people without triggering a payout.
 
 **Who acts**: insurers, national government, workers
 

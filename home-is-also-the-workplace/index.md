@@ -1,7 +1,7 @@
 ---
 title: "When home is also the workplace"
 url: https://beattheheat.asia/home-is-also-the-workplace/
-updated: 2026-10-01
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -96,7 +96,7 @@ A two-room rented home with a metal roof. One adult does garment piecework here 
 - [Cool, affordable housing](https://beattheheat.asia/actions/#coolhousing) Roof and ceiling improvements, external shading and ventilation lower indoor heat; they work differently by climate, building and season.**Watch for:** In 16 Ahmedabad homes compared over one week, most roof treatments lowered daytime indoor heat, but one coating left rooms hotter than untreated roofs. Designs differ, and night-time effects were not measured.
 - [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool) Suitable cooling and electricity people can afford to run, with reliable supply.**Watch for:** In laboratory trials with older adults, fans slightly cooled the body in hot, humid air but raised body temperature in very hot, dry air. These were short trials, not homes.
 - [Cool nights and support](https://beattheheat.asia/actions/#coolnights) Support for cooler nights, so recovery is possible.
-- [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) Cash that pays out automatically when temperatures cross a danger threshold, so people can afford to stop. Triggers need careful design to limit basis risk: heat that hurts people without triggering a payout.**Watch for:** A payout trigger set too high can pay nothing: the first year of a heat insurance scheme for informal women workers in India paid nothing for that reason, until the threshold was redesigned.
+- [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) Cash paid when a measured temperature index crosses a threshold set in the contract (a contract term, not a medical danger line), which can help people afford to stop. Triggers need careful design to limit basis risk: heat that hurts people without triggering a payout.**Watch for:** A payout trigger set too high can pay nothing: the first year of a heat insurance scheme for informal women workers in India paid nothing for that reason, until the threshold was redesigned.
 
 Trade-offs to plan for
 

@@ -499,7 +499,7 @@
     "who": ["insurers","nat","workers"],
     "when": "years",
     "measure": "Workers covered, and days from trigger to payout",
-    "text": "Cash that pays out automatically when temperatures cross a danger threshold, so people can afford to stop. Triggers need careful design to limit basis risk: heat that hurts people without triggering a payout.",
+    "text": "Cash paid when a measured temperature index crosses a threshold set in the contract (a contract term, not a medical danger line), which can help people afford to stop. Triggers need careful design to limit basis risk: heat that hurts people without triggering a payout.",
     "example": "Parametric heat insurance has been piloted with women informal workers in India.",
     "exampleSources": [
       {

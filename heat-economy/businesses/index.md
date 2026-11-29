@@ -3011,7 +3011,7 @@ Based on the company’s own information. Before buying, see [the questions to a
 
 ## Heat insurance 4
 
-Insurance that pays out automatically when heat passes a set level, often to replace lost income. It is sometimes called parametric insurance.
+Insurance that pays an agreed amount when a measured heat index passes a level set in the contract, often meant to help replace lost income. It is sometimes called parametric insurance. Payment depends on a check of the data and a working payment route, and losses the index misses go unpaid.
 
 **Ask before buying:**
 - Could someone lose income on a hot day and still get no payout?

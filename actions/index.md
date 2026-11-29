@@ -320,7 +320,7 @@ Moving now [The Philippines issues guidelines on heat stress at work and on comp
 
 ## Income protection in heatwaves
 
-Cash that pays out automatically when temperatures cross a danger threshold, so people can afford to stop. Triggers need careful design to limit basis risk: heat that hurts people without triggering a payout.
+Cash paid when a measured temperature index crosses a threshold set in the contract (a contract term, not a medical danger line), which can help people afford to stop. Triggers need careful design to limit basis risk: heat that hurts people without triggering a payout.
 
 Cuts the link: Heatstroke and heat exhaustion → Lost work hours and wages. How soon it works: 1–3 years. Who can act: Banks, insurers and financial regulators, National governments, Worker organisations and unions. How to track it: Workers covered, and days from trigger to payout.
 

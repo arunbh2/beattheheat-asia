@@ -44,7 +44,7 @@ Evidence: source 1 below.
 Evidence: source 2 below.
 
 **Income protection when it is too hot to work** Measured in a study
-**What to do:** Cash that pays out automatically when heat crosses a set threshold, so workers can afford to stop.
+**What to do:** Cash paid when a measured heat index crosses a threshold set in the contract, which can help workers afford to stop; losses the index misses go unpaid.
 
 **Who acts:** Banks, insurers and financial regulators, Worker organisations and unions, National governments
 
