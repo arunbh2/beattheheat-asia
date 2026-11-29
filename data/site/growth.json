@@ -1215,6 +1215,18 @@
         "open": "Myanmar and Timor-Leste; Singapore's estates and five-foot ways; Toraja and Minangkabau houses; Manila's settlements; Bangkok's canals; Viet Nam's tube and stilt houses; Malacca shophouses; searches in Bahasa Indonesia, Bahasa Melayu, Filipino, Thai, Vietnamese, Khmer and Burmese." },
       "pages": [["/living-knowledge/", "Living Knowledge"]], "action": ["Browse the practices", "/living-knowledge/#browse"],
       "links": [{ "to": "lever:coolbydesign", "why": "Raised timber houses, roof openings and alleys show how buildings in humid heat are shaped for air and shade.", "basis": "record" }]
+    },
+    {
+      "id": "g-heat-economy-costs-land", "kind": "tool", "root": "practical", "added": "2026-11-29", "pr": 384,
+      "title": "Where heat's costs land",
+      "why": "Heat's costs travel from workers' bodies and hours into household budgets, unpaid care and city budgets. A new page follows them record by record, from where a cost first falls to who carries it in the end, and shows which costs no one counts.",
+      "places": ["india", "bangladesh", "thailand", "singapore", "region"], "people": ["workers", "women"], "topics": ["heatrules", "hap"],
+      "event": { "what": "Feature published", "date": "2026-11-29" },
+      "review": "Every record reuses a claim the site's source check had already confirmed, so no new claim was published. Figures keep their sources' frames and are never added together; where a cost lands is labelled Common Shade's reading.",
+      "effort": { "asked": "Where do the costs of heat land, who carries them in the end, and which of them does anyone count?",
+        "open": "Water and the market for protection have no checked record yet; household budgets, energy and the wider economy have few. The research waves of the heat economy brief follow each channel in turn." },
+      "pages": [["/heat-economy/where-costs-land/", "Where heat's costs land"]], "action": ["Follow the costs", "/heat-economy/where-costs-land/"],
+      "links": [{ "to": "lever:heatrules", "why": "Records on piece pay, quotas and missing toilets show how work arrangements pass heat's costs to workers.", "basis": "record" }]
     }
   ]
 }
