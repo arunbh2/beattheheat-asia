@@ -3174,6 +3174,29 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
 .he-list li { margin-bottom: 10px; }
 .he-list .sol-src { display: inline; font-size: var(--fs-14); }
 .he-list a, .he-askbox a { color: var(--ink); text-decoration-color: var(--orange); text-underline-offset: 3px; }
+/* Where heat's costs land (/heat-economy/where-costs-land/, tools/build-heat-economy.js): a build-time SVG flow and checked records */
+.hx-diagram { margin: var(--s-3) 0 0; padding: var(--pad-std); background: #fff; border: 1px solid var(--line); border-radius: var(--r-md); }
+.hx-svg { display: block; width: 100%; max-width: 680px; height: auto; margin: 0 auto; }
+.hx-svg text { font-family: var(--font-body); font-size: 12px; fill: var(--ink); }
+.hx-svg .hx-head { font-size: 12px; font-weight: 700; fill: var(--grey-700); }
+.hx-node rect { fill: var(--sand-50); stroke: var(--line-strong); stroke-width: 1; }
+.hx-node--channel rect { fill: #fff; }
+.hx-edge { fill: none; stroke: var(--ember); stroke-opacity: .35; }
+.hx-list { margin-top: var(--s-3); }
+.hx-list summary { cursor: pointer; font-weight: 700; min-height: 24px; }
+.hx-recs { list-style: none; margin: var(--s-3) 0 var(--s-5); padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-3); }
+.hx-rec { min-width: 0; content-visibility: auto; contain-intrinsic-size: auto 380px; }
+.hx-rec p { margin: 0 0 var(--s-2); }
+.hx-meta { display: flex; flex-wrap: wrap; gap: 6px; }
+.hx-chip { display: inline-block; padding: 2px 8px; border: 1px solid var(--line); border-radius: 999px; background: var(--canvas); font-size: var(--fs-12); line-height: 1.4; }
+.hx-chip--uncovered { background: color-mix(in srgb, var(--ember) 10%, #fff); }
+.hx-chip--routine { background: color-mix(in srgb, var(--break) 12%, #fff); }
+.hx-text { font-size: var(--fs-16); line-height: 1.55; }
+.hx-path, .hx-reading, .hx-src { font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); }
+.hx-path b, .hx-reading b { color: var(--ink); }
+.hx-src a { color: var(--ink); text-decoration-color: var(--orange); text-underline-offset: 3px; }
+.hx-cap { text-align: left; font-size: var(--fs-12); font-weight: 700; text-transform: uppercase; letter-spacing: var(--label-track); color: var(--grey-700); padding-bottom: 4px; }
+.hx-figs th[scope="row"] { min-width: 8em; }
 .he-more { grid-column: 1 / -1; margin-top: 10px; border-top: 1px dashed var(--line); padding-top: 8px; }
 .he-more > summary { cursor: pointer; font-size: var(--fs-14); font-weight: 600; color: var(--grey-700); padding: 6px 0; }
 .he-more > summary:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }

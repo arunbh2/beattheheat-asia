@@ -1,7 +1,7 @@
 ---
 title: "Solutions library"
 url: https://beattheheat.asia/solutions/
-updated: 2026-11-27
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -70,7 +70,7 @@ Fragile sheets, leaks, insecure tenure and product quality need checking. Existi
 
 #### Rough cost
 
-- **Upfront:** 20–40 INR per ft² (about US$0.28–0.57, per ft²). Indicative material range from manufacturer interactions, not installed household quote
+- **Upfront:** 20–40 INR per ft² (about US$0.28–0.57, per ft²; converted at 70.42 INR per US dollar, 2019). Indicative material range from manufacturer interactions, not installed household quote
 
 Prices from 2019. 2019 indicative Indian market information, published May 2020; labour/tax/preparation not separately specified. Running/upkeep prices not disclosed. [NRDC/ASCI/IIIT-H cool-roof FAQ ](https://www.nrdc.org/sites/default/files/india-cool-roofs-faq-20200527.pdf)
 
@@ -169,7 +169,7 @@ Upfront procurement, repairs, wind uplift, roof access and installer capacity re
 
 #### Rough cost
 
-- **Upfront:** 20–55 INR per ft² (about US$0.28–0.78, per ft²). Indicative material range, not installed quote
+- **Upfront:** 20–55 INR per ft² (about US$0.28–0.78, per ft²; converted at 70.42 INR per US dollar, 2019). Indicative material range, not installed quote
 
 Prices from 2019. Indian manufacturer-market range collected 2019 and published 2020. No universal payback inferred. [NRDC/ASCI/IIIT-H cool-roof FAQ ](https://www.nrdc.org/sites/default/files/india-cool-roofs-faq-20200527.pdf)
 
@@ -813,7 +813,7 @@ Added weight, cracking, leakage, installation quality, tenancy permission and up
 
 #### Rough cost
 
-- **Upfront:** 50–100 INR per ft² (about US$0.71–1.42, per ft²). Indicative cool-roof tile material range, not specific installed china-mosaic quote
+- **Upfront:** 50–100 INR per ft² (about US$0.71–1.42, per ft²; converted at 70.42 INR per US dollar, 2019). Indicative cool-roof tile material range, not specific installed china-mosaic quote
 
 Prices from 2019. 2019 indicative Indian market information published 2020. Do not apply directly to every mosaic product; installation/preparation unspecified. [NRDC/ASCI/IIIT-H cool-roof FAQ ](https://www.nrdc.org/sites/default/files/india-cool-roofs-faq-20200527.pdf)
 
@@ -1094,7 +1094,7 @@ Screen permissions, insecure tenure, landlord–tenant incentives, unsafe access
 
 #### Rough cost
 
-- **Upfront:** 2,200–3,000 INR/ft² (about US$26.63–36.32, per ft²)
+- **Upfront:** 2,200–3,000 INR/ft² (about US$26.63–36.32, per ft²; converted at 82.6 INR per US dollar, 2023)
 
 Prices from 2023. Published 2023 industry-discussion range; precise quote year not disclosed. Not the cost of the model-box experiment. [BEE/BEEP external movable shading study and market research Table 1, PDF p32 ](https://www.beepindia.org/wp-content/uploads/2023/05/EMSyS-Policy-Paper-April2023.pdf)
 
@@ -1188,7 +1188,7 @@ Screen permissions, insecure tenure, landlord–tenant incentives, unsafe access
 
 #### Rough cost
 
-- **Upfront:** 200–500 INR/ft² (about US$2.42–6.05, per ft²)
+- **Upfront:** 200–500 INR/ft² (about US$2.42–6.05, per ft²; converted at 82.6 INR per US dollar, 2023)
 
 Prices from 2023. Document-year 2023; precise quotation year not reported. Not a universal installed price. [BEE/BEEP external movable shading study and market research Table 1, PDF p32 ](https://www.beepindia.org/wp-content/uploads/2023/05/EMSyS-Policy-Paper-April2023.pdf)
 
@@ -1376,7 +1376,7 @@ Screen permissions, insecure tenure, landlord–tenant incentives, unsafe access
 
 #### Rough cost
 
-- **Upfront:** 350–800 INR/ft² (about US$4.24–9.69, per ft²)
+- **Upfront:** 350–800 INR/ft² (about US$4.24–9.69, per ft²; converted at 82.6 INR per US dollar, 2023)
 
 Prices from 2023. Document-year price, not a quote for the Chennai example. Manual versions avoid motor energy; tested PNNL systems were motorised. [BEE/BEEP external movable shading study and market research Table 1, PDF p32 ](https://www.beepindia.org/wp-content/uploads/2023/05/EMSyS-Policy-Paper-April2023.pdf)
 
@@ -4936,7 +4936,7 @@ Unreliable supply, unaffordable purchase or electricity, obstructed airflow, uns
 
 #### Rough cost
 
-- **Upfront:** 2,699 INR/unit (about US$28.36/unit)
+- **Upfront:** 2,699 INR/unit (about US$28.36/unit; converted at 95.16 INR per US dollar, 2026-10-27)
 
 Prices from 2026. Observed listing, not confirmed stock/delivery or a universal quote. No electricity tariff or upkeep price verified. [EESL Mart BLDC fan listing, checked27October2026 ](https://eeslmart.in/fan)
 
@@ -5537,7 +5537,7 @@ Upfront affordability, bills, outages, poor installation, high outdoor design te
 
 #### Rough cost
 
-- **Upfront:** 3,000 INR (about US$38.17). Incremental price of efficient model over comparison model, not total installed price
+- **Upfront:** 3,000 INR (about US$38.17; converted at 78.6 INR per US dollar, 2022). Incremental price of efficient model over comparison model, not total installed price
 
 Prices from 2022. Historical illustrative incremental price difference in November 2022 report; underlying price observation date not separately verified. The October 2022 footnote concerns currency conversion and is not treated as the price survey date. no payback copied. [GIZ cooling-sector mitigation guidance ](https://www.giz.de/de/downloads/giz2022-en-proklima-raising-ambition-in-ndcs-through-holistic-mitigation-approaches-in-the-cooling-sector.pdf)
 

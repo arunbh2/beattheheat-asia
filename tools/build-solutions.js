@@ -78,12 +78,15 @@ const money = (o, unit) => {
   if (lo == null) return "";
   return (hi == null || hi === lo ? num(lo) : `${num(lo)}–${num(hi)}`) + (o.unit || unit ? ` ${o.unit || unit}` : "");
 };
+// the rate and date a converted figure used, shown beside it (the owner's decision, 29 November 2026)
+const fxAt = c => { const x = c.fx || {}, r = x.local_currency_per_usd; if (!r || r === 1) return ""; const when = x.date ? String(x.date).slice(0, 10) : x.year;
+  return `; converted at ${Math.round(r * 100) / 100} ${x.currency || c.currency || "local currency"} per US dollar${when ? `, ${when}` : ""}`; };
 function costHTML(c) {
   if (!c) return "";
   const parts = ["upfront", "running", "upkeep"].filter(k => c[k] && money(c[k])).map(k => {
     const uu = c.usd && c.usd.unit ? String(c.usd.unit).split(";")[0].replace(/^USD\s*/, "").trim() : "";
     const local = typeof c[k] === "object" ? String(c[k].unit || "") : "";
-    const usd = c.usd && c.usd[k] != null && money(c.usd[k]) && !/^USD\b/.test(local) ? ` (about US$${money(c.usd[k])}${uu ? (uu.startsWith("/") ? uu : `, ${uu}`) : ""})` : "";
+    const usd = c.usd && c.usd[k] != null && money(c.usd[k]) && !/^USD\b/.test(local) ? ` (about US$${money(c.usd[k])}${uu ? (uu.startsWith("/") ? uu : `, ${uu}`) : ""}${fxAt(c)})` : "";
     return `<li><b>${k[0].toUpperCase() + k.slice(1)}:</b> ${esc(money(c[k]))}${esc(usd)}${c[k].basis ? `. <span class="sol-note">${esc(c[k].basis)}</span>` : ""}</li>`;
   });
   const note = c.note || "";

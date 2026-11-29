@@ -23,7 +23,7 @@ What to build or change, what keeps it working, the traps to avoid and rough cos
 
 Option | What it does | Keeps working with | Avoid | Rough cost |
 
-**Reflective roof coating** | A white, solar-reflective coat on the roof, so less of the sun’s heat passes into the room below. | Repainting every few years, and a thermometer to check it works. | Promising a fixed number of degrees before you have measured. | About US$2.6–US$3.7 per m² (₹250–₹350 at Indian prices) |
+**Reflective roof coating** | A white, solar-reflective coat on the roof, so less of the sun’s heat passes into the room below. | Repainting every few years, and a thermometer to check it works. | Promising a fixed number of degrees before you have measured. | About US$2.6–US$3.7 per m² (₹250–₹350 at Indian prices, converted at ₹95 per US dollar, mid-2026) |
 **Lime whitewash** | A cheap seasonal white coat that households can apply themselves when a commercial coating is out of reach. | Recoating every season, by a named group. | Treating it as a lasting retrofit. | No solid range: get local quotes |
 **Better roof panels** | Replace or cover thin tin or asbestos sheets with an insulated roof panel. | A structural check, and secure enough tenure to make the investment safe. | Scaling up before checking structure and tenure. | No solid range: get local quotes |
 **Insulation under the roof** | A fire-safe layer or false ceiling that slows heat coming through the roof. | A fire-safety review of the material. | Flammable sheets near kitchens or wiring. | No solid range: get local quotes |

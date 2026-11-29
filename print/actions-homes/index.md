@@ -22,7 +22,7 @@ Where people sleep, cook and care for others, often under thin roofs that stay h
 
 **Who acts:** City and local governments, Community and civil society groups, Development banks, donors and climate funds
 
-**Running and upkeep:** Recoating every few years, and a thermometer to check it works. Rough cost: about US$2.6–US$3.7 per m² (₹250–₹350 at Indian prices).
+**Running and upkeep:** Recoating every few years, and a thermometer to check it works. Rough cost: about US$2.6–US$3.7 per m² (₹250–₹350 at Indian prices, converted at ₹95 per US dollar, mid-2026).
 
 **What could stop it:** Promising degrees nobody measured, renters who cannot change the roof, and no money to recoat.
 

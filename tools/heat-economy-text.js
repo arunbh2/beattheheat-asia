@@ -1,0 +1,24 @@
+// Common Shade: the words "Where heat's costs land" (/heat-economy/where-costs-land/) shares with llms-full.txt, so they
+// never differ. Counts are never typed here: they come from data/heat-economy/flows.json through tools/heat-economy.js.
+"use strict";
+module.exports = {
+  title: "Where heat's costs land",
+  short: "Where costs land",
+  lede: "Heat's costs fall on bodies, hours, household budgets, care work and public budgets, often far from where the heat was felt. This page follows them, one checked statement at a time.",
+  question: "Why does protection that can cost less than the harm it prevents still not reach the people who need it?",
+  how: "Each record below rests on one claim the site's source check has already confirmed. Common Shade reads each one for three things: where the cost first falls, where it ends up, and whether anyone counts it. Those readings are editorial and labelled as such. Every figure keeps the frame its source gives (what it measures, the year, the scope and the method), and no figure is added to another: they come from different methods, years and places.",
+  limits: [
+    "Adaptation reduces harm; it does not remove it. Some heat is beyond what any protection makes safe for outdoor work, and those losses remain.",
+    "How much heat the future holds depends on cutting emissions. Cooling that adds to peak demand and emissions can raise the heat it protects from.",
+    "A blank here is a gap in the records Common Shade has checked, not proof that a cost does not exist."
+  ],
+  diagram: { h: "From where a cost first falls, through the economy, to where it ends up", note: "Lines join who a cost first falls on, the part of the economy it travels through, and who ends up carrying it. A thicker line means more checked records, not a larger cost. 'Not stated' means the source does not say who ends up carrying it.", table: "The same diagram as a list" },
+  visibility: { h: "Counted, or not counted", lede: "Costs that no one counts rarely get a budget. Each record is read for whether a public budget or programme counts it, whether only a study describes it, or whether it falls outside records and protection altogether." },
+  channels: { h: "By part of the economy", none: "No checked record yet for these parts of the economy:", noneNote: "They are in the model and in the research plan; a blank describes the records, not the economy." },
+  lands: { h: "Where costs end up", lede: "Grouped by who ends up carrying the cost, as Common Shade reads each record." },
+  record: { first: "First falls on", lands: "Ends up with", unstated: "Not stated in the source", reading: "Common Shade's reading", figures: "Figures, in the source's own frame", source: "Source", method: "Kind of evidence" },
+  figureCols: ["Figure", "What it measures", "When", "Scope", "Method"],
+  next: { h: "Where this goes next", items: ["Who decides, acts, pays, keeps it running and benefits, for every protection on the site, and where those roles do not line up.", "Protections whose running costs no one is named to pay.", "Tools for a worker organisation, a city, an employer and a funder to work through their own figures."] },
+  editorial: "Common Shade's editorial reading of the cited claim, not a finding of the source.",
+  build: "Built from data/heat-economy/flows.json. Each record cites a claim confirmed by a research batch's gate, or a staged source whose quoted words the source check found; a record whose evidence has not passed is held back."
+};

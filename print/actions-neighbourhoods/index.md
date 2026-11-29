@@ -22,7 +22,7 @@ The streets, markets, stops and public spaces where people spend the hottest hou
 
 **Who acts:** City and local governments, Community and civil society groups, Worker organisations and unions
 
-**Running and upkeep:** Storm-proof fixing, replacing worn cloth, and a refill and cleaning roster. Rough cost: about US$3.2–US$9.5 per m² for shade nets (₹300–₹900 at Indian prices).
+**Running and upkeep:** Storm-proof fixing, replacing worn cloth, and a refill and cleaning roster. Rough cost: about US$3.2–US$9.5 per m² for shade nets (₹300–₹900 at Indian prices, converted at ₹95 per US dollar, mid-2026).
 
 **What could stop it:** Beautification that pushes informal vendors out, and shade that blocks fire access.
 
@@ -35,7 +35,7 @@ Evidence: source 1 below.
 
 **Who acts:** City and local governments, Community and civil society groups
 
-**Running and upkeep:** Refilling the water, and keeping access clear for wheelchairs. Rough cost: about US$530–US$6,300 per site (₹50,000–₹6 lakh at Indian prices).
+**Running and upkeep:** Refilling the water, and keeping access clear for wheelchairs. Rough cost: about US$530–US$6,300 per site (₹50,000–₹6 lakh at Indian prices, converted at ₹95 per US dollar, mid-2026).
 
 **What could stop it:** Counting shelters built instead of people protected.
 
@@ -61,7 +61,7 @@ Evidence: source 3 below.
 
 **Who acts:** City and local governments, Water authorities, Community and civil society groups
 
-**Running and upkeep:** Watering and care for at least three years after planting. Rough cost: about US$21–US$84 per tree, with 2–3 years’ care (₹2,000–₹8,000 at Indian prices).
+**Running and upkeep:** Watering and care for at least three years after planting. Rough cost: about US$21–US$84 per tree, with 2–3 years’ care (₹2,000–₹8,000 at Indian prices, converted at ₹95 per US dollar, mid-2026).
 
 **What could stop it:** No water plan, and counting saplings instead of canopy.
 

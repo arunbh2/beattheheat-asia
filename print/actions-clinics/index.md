@@ -74,7 +74,7 @@ Evidence: source 4 below.
 
 **Who acts:** Health authorities, City and local governments
 
-**Running and upkeep:** Someone to refill water and keep the space usable. Rough cost: about US$530–US$6,300 per site (₹50,000–₹6 lakh at Indian prices).
+**Running and upkeep:** Someone to refill water and keep the space usable. Rough cost: about US$530–US$6,300 per site (₹50,000–₹6 lakh at Indian prices, converted at ₹95 per US dollar, mid-2026).
 
 **What could stop it:** Shade built where the queue isn’t.
 
