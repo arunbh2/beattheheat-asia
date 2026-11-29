@@ -8,14 +8,14 @@
    "77 provinces in Thailand": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13018346/fullTextXML": {
-   "On heatwave days, daily admissions for depression rose from 2.3 to 2.6, a 13% increase": false,
-   "Combined psychiatric admissions rose by 11%": false,
-   "at a tertiary hospital over a two-year period": false
+   "On heatwave days, daily admissions for depression rose from 2.3 to 2.6, a 13% increase": true,
+   "Combined psychiatric admissions rose by 11%": true,
+   "at a tertiary hospital over a two-year period": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13722347/fullTextXML": {
-   "The average length of hospital stay was 8.3": false,
-   "four patients required renal replacement therapy": false,
-   "10 consecutive patients diagnosed with heat stroke": false,
+   "The average length of hospital stay was 8.3": true,
+   "four patients required renal replacement therapy": true,
+   "10 consecutive patients diagnosed with heat stroke": true,
    "2025 summer heatwave": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13440180/fullTextXML": {
@@ -24,7 +24,7 @@
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13524647/fullTextXML": {
    "was associated with up to 8.61% of mortality in Bangkok": true,
-   "approximately 4.5% of global climate": true
+   "approximately 4.5% of global climate": false
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12573994/fullTextXML": {
    "The population above 55 and below 5 years in South Asia and Southeast Asia experienced higher disease burden attributed to high temperature": true
@@ -48,13 +48,13 @@
    "rice harvests across Asia": true
   }
  },
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11000193/fullTextXML": "FAIL",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13018346/fullTextXML": "FAIL",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13722347/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11000193/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13018346/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13722347/fullTextXML": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13440180/fullTextXML": "FAIL",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13524647/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13524647/fullTextXML": "FAIL",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12573994/fullTextXML": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13578687/fullTextXML": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13150061/fullTextXML": "FAIL",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8592055/fullTextXML": "OK"
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8592055/fullTextXML": "FAIL"
 }
