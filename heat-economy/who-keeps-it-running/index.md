@@ -45,7 +45,7 @@ Cases where the person who pays, or who could change the arrangement, is not the
 - [Cooling in childcare centres](#p-childcare-cooling): The centre pays the electricity and the children benefit; no support with running costs was found in the sources read.
 - [Cooler homes: roofs, fans and coatings](#p-home-cooling): A household that rents cannot always change the roof it lives under; removable treatments that need no permission protect the investment of households without secure tenure.
 
-## Harm that triggers no payment 25
+## Harm that triggers no payment 24
 
 Costs the sources describe falling on workers, households and carers that no scheme, budget or employer named in those sources covers.
 
@@ -69,7 +69,6 @@ Costs the sources describe falling on workers, households and carers that no sch
 - [Nepal](https://beattheheat.asia/heat-economy/where-costs-land/#f-c-np-dialysis-costs): A worker's kidney disease becomes a recurring household bill at home, after the income from work abroad has stopped; the review finds these costs are not counted.
 - [Nepal](https://beattheheat.asia/heat-economy/where-costs-land/#f-c-np-migrant-compensation): When a job ends with the illness, the cost of care and lost income passes from the workplace abroad to the worker's family.
 - [Tamil Nadu, India](https://beattheheat.asia/heat-economy/where-costs-land/#f-c-tn-caregiving): Heat reduces the unpaid care women give at home; that care is valued by no budget, so its loss is not counted either.
-- [Several countries in Asia](https://beattheheat.asia/heat-economy/where-costs-land/#f-c-sea-attribution-gap): Harm that is not attributed to heat is hard to budget for or to finance; the region's evidence base is thin for its size.
 - [Khyber Pakhtunkhwa, Pakistan](https://beattheheat.asia/heat-economy/where-costs-land/#f-d-pk-cash-transfers): Regular cash transfers arrive on a fixed calendar; the income heat takes away is not replaced.
 - [Khyber Pakhtunkhwa, Pakistan](https://beattheheat.asia/heat-economy/where-costs-land/#f-d-pk-work-tools): Heat also damages the tools informal workers earn with, a loss no scheme in the study replaced.
 - [Worldwide](https://beattheheat.asia/heat-economy/where-costs-land/#f-d-world-earmarking): The money for adaptation seldom reaches the pause in work that protects a worker's body.

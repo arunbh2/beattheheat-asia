@@ -5,7 +5,7 @@ updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
-> Heat's costs fall on bodies, hours, household budgets, care work and public budgets, often far from where the heat was felt. 95 checked records, each read for where a cost first falls, where it ends up and whether anyone counts it.
+> Heat's costs fall on bodies, hours, household budgets, care work and public budgets, often far from where the heat was felt. 96 checked records, each read for where a cost first falls, where it ends up and whether anyone counts it.
 
 The heat economy · Where costs land
 
@@ -29,7 +29,7 @@ Lines join who a cost first falls on, the part of the economy it travels through
 The same diagram as a list
 
 - **Work and earnings:** Workers to not stated in the source (3 records); Workers to Workers (11 records); Workers to Employers (1 record); Women workers to Women workers (1 record); Farmers and farm workers to Farmers and farm workers (1 record); Workers to Households (1 record); National governments to Workers (1 record); Employers to Employers (1 record); City governments to City governments (1 record)
-- **Health and care:** Women workers to Households (1 record); Women workers to Women workers (1 record); Workers to Workers (1 record); Women workers to Unpaid carers (2 records); Workers to Unpaid carers (1 record); Households to National governments (1 record); Workers to Households (2 records); Households to not stated in the source (1 record); National governments to not stated in the source (1 record); Households to Unpaid carers (1 record); Farmers and farm workers to Farmers and farm workers (1 record); Farmers and farm workers to Households (1 record)
+- **Health and care:** Women workers to Households (1 record); Women workers to Women workers (1 record); Workers to Workers (1 record); Women workers to Unpaid carers (2 records); Workers to Unpaid carers (1 record); Households to National governments (1 record); Households to not stated in the source (2 records); Workers to Households (2 records); National governments to not stated in the source (1 record); Households to Unpaid carers (1 record); Farmers and farm workers to Farmers and farm workers (1 record); Farmers and farm workers to Households (1 record)
 - **Household budgets:** Households to Employers (1 record); Households to Households (6 records)
 - **Energy:** Service providers to Children (1 record); Households to Households (2 records); Households to not stated in the source (2 records); City governments to Households (1 record); Households to Service providers (1 record)
 - **Water:** Households to Households (1 record)
@@ -62,7 +62,7 @@ A public document puts a figure or a line on it.
 - [India: public budgets](#f-d-in-sdrf-state-disasters)
 - [Gujarat, Maharashtra and Rajasthan, India: finance and insurance](#f-d-sewa-2024-payouts)
 
-### Documented in a study or report, not routinely counted 53
+### Documented in a study or report, not routinely counted 55
 
 A study or report describes it; no routine public count was found in the sources read.
 
@@ -104,6 +104,8 @@ A study or report describes it; no routine public count was found in the sources
 - [Worldwide: the market for protection](#f-b-cool-roofs-evidence)
 - [Several countries in Asia: household budgets](#f-b-sa-loose-buildings)
 - [Thailand: health and care](#f-c-th-hospital-admissions)
+- [India: health and care](#f-c-in-psychiatric-admissions)
+- [a northwestern arid region, India: health and care](#f-c-in-heatstroke-stays)
 - [Several countries in Asia: health and care](#f-c-sasia-age-burden)
 - [Ha Tinh province, Viet Nam: health and care](#f-c-vn-rice-farmers)
 - [Bargarh district, Odisha, India: health and care](#f-c-odisha-kidney)
@@ -120,7 +122,7 @@ A study or report describes it; no routine public count was found in the sources
 - [Worldwide: the wider economy](#f-d-world-labour-losses-2020)
 - [India: infrastructure and buildings](#f-d-in-power-demand-2022)
 
-### Outside records or protection 31
+### Outside records or protection 30
 
 The source says no one covers or records this cost, or that the people carrying it are outside the schemes that would.
 
@@ -148,7 +150,6 @@ The source says no one covers or records this cost, or that the people carrying 
 - [Nepal: health and care](#f-c-np-dialysis-costs)
 - [Nepal: health and care](#f-c-np-migrant-compensation)
 - [Tamil Nadu, India: health and care](#f-c-tn-caregiving)
-- [Several countries in Asia: health and care](#f-c-sea-attribution-gap)
 - [Worldwide: health and care](#f-c-world-health-plans)
 - [India: public budgets](#f-d-in-heat-finance-architecture)
 - [Khyber Pakhtunkhwa, Pakistan: public budgets](#f-d-pk-cash-transfers)
@@ -400,7 +401,7 @@ Under its heat action plan, Jodhpur built a net-zero cooling station for informa
 
 Source: [Natural Resources Defense Council (NRDC): Extreme Heat in India: A Review of the Evolving Policy and Practice Landscape, 2026](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf)
 
-### Health and care 14
+### Health and care 15
 
 - Punjab, Pakistan Reported by the people affected or a report Documented in a study or report, not routinely counted
 
@@ -475,6 +476,33 @@ Figures, in the source's own frameFigure | What it measures | When | Scope | Met
 
 Source: [The Lancet Regional Health: Western Pacific: Association of cause-specific hospital admissions with high and low temperatures in Thailand: a nationwide time series study](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11000193/fullTextXML)
 
+- India Observed or measured in a setting Documented in a study or report, not routinely counted
+
+In a study at a tertiary hospital over a two-year period in India, on heatwave days, daily admissions for depression rose from 2.3 to 2.6, a 13% increase. Combined psychiatric admissions rose by 11%.
+
+Figures, in the source's own frameFigure | What it measures | When | Scope | Method |
+13% | rise in daily admissions for depression on heatwave days | a two-year study period | one tertiary hospital in India | Observed or measured in a setting |
+11% | rise in combined psychiatric admissions on heatwave days | a two-year study period | one tertiary hospital in India | Observed or measured in a setting |
+
+**First falls on:** Households · **Ends up with:** Not stated in the source
+
+**Common Shade's reading:** Heat adds to mental health care as well as to physical care, a load that rarely appears in heat plans' costs.
+
+Source: [Bioinformation: Impact of heatwaves on depression and anxiety in India: A time-series analysis](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13018346/fullTextXML)
+
+- a northwestern arid region, India Observed or measured in a setting Documented in a study or report, not routinely counted
+
+Among 10 consecutive patients diagnosed with heat stroke at one emergency department in northwestern India during the 2025 summer heatwave, the average length of hospital stay was 8.3 days, and four patients required renal replacement therapy.
+
+Figures, in the source's own frameFigure | What it measures | When | Scope | Method |
+8.3 days | length of hospital stay, on average | 2025 heatwave | 10 patients at one tertiary care emergency department | Observed or measured in a setting |
+
+**First falls on:** Households · **Ends up with:** Not stated in the source
+
+**Common Shade's reading:** Each severe case means days in hospital and, for some, kidney treatment; a cost to families and hospitals that the case series does not price.
+
+Source: [Turkish Journal of Emergency Medicine: Heat stroke during the 2025 summer heatwave in Northwestern India: A tertiary care emergency department case series](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13722347/fullTextXML)
+
 - Nepal An author's estimate Outside records or protection
 
 For Nepali migrant workers with kidney disease linked to heat stress, return to Nepal is accompanied by high and recurrent costs of renal replacement therapy: monthly hemodialysis costs in Nepal are estimated at NPR 15,000 or more, often exceeding or approaching average rural household income. There is a lack of data on direct and indirect costs.
@@ -510,20 +538,6 @@ Figures, in the source's own frameFigure | What it measures | When | Scope | Met
 **Common Shade's reading:** Heat reduces the unpaid care women give at home; that care is valued by no budget, so its loss is not counted either.
 
 Source: [BMC Public Health: High heat exposure and climate anxiety among rural women in Tamil Nadu: health and social impacts](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13440180/fullTextXML)
-
-- Several countries in Asia Modelled or projected Outside records or protection
-
-A scoping review found that heat was associated with up to 8.61% of mortality in Bangkok, while Southeast Asia accounts for approximately 4.5% of global climate and health research output.
-
-Figures, in the source's own frameFigure | What it measures | When | Scope | Method |
-8.61% | highest share of mortality associated with heat in the studies reviewed | as reviewed in 2026 | Bangkok | Modelled or projected |
-4.5% | Southeast Asia's share of global climate and health research output | as reviewed in 2026 | Southeast Asia | From budgets, plans or programme records |
-
-**First falls on:** Households · **Ends up with:** Not stated in the source
-
-**Common Shade's reading:** Harm that is not attributed to heat is hard to budget for or to finance; the region's evidence base is thin for its size.
-
-Source: [The Lancet Regional Health: Western Pacific: Attributing climate-related health burdens in Southeast Asia: a scoping review](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13524647/fullTextXML)
 
 - Worldwide From budgets, plans or programme records Outside records or protection
 
@@ -1423,7 +1437,7 @@ Grouped by who ends up carrying the cost, as Common Shade reads each record.
 - [Narayanganj, Bangladesh: public budgets](#f-bd-narayanganj)
 - [Bangladesh: public budgets](#f-bd-health-adaptation)
 
-### Not stated in the source 14
+### Not stated in the source 15
 
 - [Thailand: work and earnings](#f-th-sugarcane-output)
 - [Bangkok, Thailand: public budgets](#f-bkk-running-gap)
@@ -1433,7 +1447,8 @@ Grouped by who ends up carrying the cost, as Common Shade reads each record.
 - [Indonesia: work and earnings](#f-a-id-forest-productivity)
 - [Worldwide: energy](#f-b-world-ac-warming)
 - [Ahmedabad, India: energy](#f-b-ahd-cooling-demand)
-- [Several countries in Asia: health and care](#f-c-sea-attribution-gap)
+- [India: health and care](#f-c-in-psychiatric-admissions)
+- [a northwestern arid region, India: health and care](#f-c-in-heatstroke-stays)
 - [Worldwide: health and care](#f-c-world-health-plans)
 - [India: public budgets](#f-d-in-heat-finance-architecture)
 - [Worldwide: the wider economy](#f-d-world-gdp-2060)
@@ -1446,7 +1461,7 @@ Grouped by who ends up carrying the cost, as Common Shade reads each record.
 - Protections whose running costs no one is named to pay.
 - Tools for a worker organisation, a city, an employer and a funder to work through their own figures.
 
-Built from data/heat-economy/flows.json. Each record cites a claim confirmed by a research batch's gate, or a staged source whose quoted words the source check found; a record whose evidence has not passed is held back. 2 records are held back. Related: [paying for heat protection](https://beattheheat.asia/paying-for-protection/), [rest without losing income](https://beattheheat.asia/rest-without-losing-income/), [who could help a household through a hot season](https://beattheheat.asia/social-protection/), [what lets people use a practice](https://beattheheat.asia/living-knowledge/conditions/).
+Built from data/heat-economy/flows.json. Each record cites a claim confirmed by a research batch's gate, or a staged source whose quoted words the source check found; a record whose evidence has not passed is held back. 1 record is held back. Related: [paying for heat protection](https://beattheheat.asia/paying-for-protection/), [rest without losing income](https://beattheheat.asia/rest-without-losing-income/), [who could help a household through a hot season](https://beattheheat.asia/social-protection/), [what lets people use a practice](https://beattheheat.asia/living-knowledge/conditions/).
 
 ---
 Human edition: https://beattheheat.asia/heat-economy/where-costs-land/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
