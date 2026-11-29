@@ -1,7 +1,7 @@
 ---
 title: "The wet-bulb wall"
 url: https://beattheheat.asia/wet-bulb-wall/
-updated: 2026-11-27
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -144,7 +144,7 @@ Cooling spaces, water and reliable power only help when people can reach and use
 
 Income protection, employer duties and local heat plans decide whether stopping is possible.
 
-- [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash)Cash that pays out automatically when temperatures cross a danger threshold, so people can afford to stop. Triggers need careful design to limit basis risk: heat that hurts people without triggering a payout.**Watch for:** A payout trigger set too high can pay nothing: the first year of a heat insurance scheme for informal women workers in India paid nothing for that reason, until the threshold was redesigned.
+- [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash)Cash paid when a measured temperature index crosses a threshold set in the contract (a contract term, not a medical danger line), which can help people afford to stop. Triggers need careful design to limit basis risk: heat that hurts people without triggering a payout.**Watch for:** A payout trigger set too high can pay nothing: the first year of a heat insurance scheme for informal women workers in India paid nothing for that reason, until the threshold was redesigned.
 - [Social protection floors](https://beattheheat.asia/actions/#socialprotection)Basic income security that keeps households above the line between one hot season and the next.
 - [Heat action plans](https://beattheheat.asia/actions/#hap)Early warnings, public cooling spaces and outreach to the people most at risk prevent illness before it reaches hospital.**Watch for:** Plans are often sized to the worst heatwave in memory. A 2026 modelling study found that even with low emissions, 6 to 11% of future heatwaves in India and Pakistan, Europe and North Africa could outlast each region’s recent record heatwave; with high emissions, close to 1 in 5 in India and Pakistan.
 

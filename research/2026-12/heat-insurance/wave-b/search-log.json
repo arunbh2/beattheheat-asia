@@ -1,0 +1,180 @@
+{
+ "wave": "b",
+ "date": "2026-11-29",
+ "method": "Searches from a cloud session through its proxy (curl), plus Europe PMC's REST search. Each source was fetched once into _cache/ and terms were copied from the text read (read.py). Nothing was submitted to any organisation. Query strings are recorded as summaries of what was looked for, not as exact search syntax.",
+ "searches": [
+  {
+   "platform": "Europe PMC REST search",
+   "query": "(\"index insurance\" OR \"parametric insurance\" OR \"weather index insurance\") AND (Bangladesh OR Pakistan OR Nepal OR \"Sri Lanka\" OR Philippines OR Indonesia OR Vietnam OR Thailand OR Cambodia OR Malaysia) AND OPEN_ACCESS:y",
+   "result": "Open access studies screened by title and abstract; PMC6472668, PMC4862443 used",
+   "language": "English"
+  },
+  {
+   "platform": "Europe PMC REST search",
+   "query": "(\"heat\" OR \"temperature\") AND (\"index insurance\" OR \"parametric\") AND (India OR Asia) AND OPEN_ACCESS:y",
+   "result": "PMC7821195 used; PMC7188305, PMC6988121, PMC8913323, PMC13748065 read and not used (out of scope, not insurance outcomes, or terms not specific enough)",
+   "language": "English"
+  },
+  {
+   "platform": "Europe PMC REST search",
+   "query": "microinsurance AND (\"basis risk\" OR \"consumer protection\") AND OPEN_ACCESS:y",
+   "result": "PMC9207985 used",
+   "language": "English"
+  },
+  {
+   "platform": "Europe PMC REST search",
+   "query": "(SEWA OR \"Self Employed Women's Association\" OR \"Mahila Housing Trust\" OR VimoSEWA) AND (insurance OR heat)",
+   "result": "No open access full text with insurance outcomes beyond what riskfin already holds",
+   "language": "English"
+  },
+  {
+   "platform": "irdai.gov.in site search",
+   "query": "parametric",
+   "result": "21 results; Bima Vistaar committee order (2022) and Inter-operable Regulatory Sandbox FAQs used",
+   "language": "English"
+  },
+  {
+   "platform": "irdai.gov.in product filings",
+   "query": "weather index, temperature, micro-insurance",
+   "result": "AIC Laghu Fasal Kawach wording (UIN IRDAN126MP0001V01202122) used",
+   "language": "English"
+  },
+  {
+   "platform": "irdai.gov.in",
+   "query": "Inter-operable Regulatory Sandbox FAQs",
+   "result": "Bilingual Hindi and English document; English text used",
+   "language": "Hindi and English"
+  },
+  {
+   "platform": "insurance.gov.ph",
+   "query": "parametric; index-based insurance circular",
+   "result": "HTTP 403 to automated reading",
+   "language": "English"
+  },
+  {
+   "platform": "secp.gov.pk",
+   "query": "parametric; index insurance; takaful microinsurance",
+   "result": "HTTP 403 to automated reading",
+   "language": "English"
+  },
+  {
+   "platform": "idra.org.bd",
+   "query": "index insurance; microinsurance guideline",
+   "result": "No response",
+   "language": "English"
+  },
+  {
+   "platform": "nia.gov.np",
+   "query": "parametric; index insurance; crop and livestock insurance directive",
+   "result": "No response",
+   "language": "English"
+  },
+  {
+   "platform": "ojk.go.id",
+   "query": "homepage and regulation listing",
+   "result": "Site reachable; not searched in depth; no parametric or index-specific rule found",
+   "language": "English"
+  },
+  {
+   "platform": "oic.or.th site search",
+   "query": "parametric",
+   "result": "Site reachable; search returned nothing usable",
+   "language": "English"
+  },
+  {
+   "platform": "bnm.gov.my site search",
+   "query": "parametric; index-based takaful",
+   "result": "Site reachable; search returned nothing usable",
+   "language": "English"
+  },
+  {
+   "platform": "ircsl.gov.lk site search",
+   "query": "parametric",
+   "result": "Nothing Found",
+   "language": "English"
+  },
+  {
+   "platform": "mof.gov.vn",
+   "query": "not run",
+   "result": "Not searched",
+   "language": "not applicable"
+  },
+  {
+   "platform": "power.larc.nasa.gov",
+   "query": "methodology",
+   "result": "Used",
+   "language": "English"
+  },
+  {
+   "platform": "ecmwf.int; confluence.ecmwf.int",
+   "query": "ERA5-Land",
+   "result": "Both pages used",
+   "language": "English"
+  },
+  {
+   "platform": "chc.ucsb.edu",
+   "query": "CHIRTS-ERA5; chirtsdaily",
+   "result": "CHIRTS-ERA5 page used",
+   "language": "English"
+  },
+  {
+   "platform": "mausam.imd.gov.in",
+   "query": "data supply policy; gridded temperature",
+   "result": "Homepage only; data information page returned no readable text",
+   "language": "English"
+  },
+  {
+   "platform": "weforum.org",
+   "query": "workforce heat report with heat insurance figures",
+   "result": "Blocked to automated reading",
+   "language": "English"
+  }
+ ],
+ "found": [
+  "hi-b-bd-hybrid-rct",
+  "hi-b-in-crop-wtp",
+  "hi-b-bd-gender-wii",
+  "hi-b-microinsurance-review",
+  "hi-b-nasa-power",
+  "hi-b-era5-land",
+  "hi-b-era5-land-doc",
+  "hi-b-chirts-era5",
+  "hi-b-aic-lfk",
+  "hi-b-irdai-bima-vistaar",
+  "hi-b-irdai-sandbox-faq"
+ ],
+ "excluded": [
+  {
+   "item": "PMC7188305, PMC6988121, PMC8913323, PMC13748065",
+   "reason": "Read; not about insurance outcomes in the covered countries, or no specific claim to stage"
+  },
+  {
+   "item": "Schemes already in research/2026-10/riskfin/R1-R7.json",
+   "reason": "Not repeated; no new content-checkable claim found that extends them"
+  }
+ ],
+ "unreachable": [
+  "insurance.gov.ph (403)",
+  "secp.gov.pk (403)",
+  "idra.org.bd (no response)",
+  "nia.gov.np (no response)",
+  "weforum.org (blocked)",
+  "IMD data policy page (no readable text)"
+ ],
+ "conflicts": [],
+ "unverified_leads": [
+  {
+   "lead": "A 2026 report of heat insurance payouts to about 17,000 workers through a workers' organisation",
+   "why": "Only secondary mentions; the primary report was blocked. Not staged, not used."
+  }
+ ],
+ "gaps": [
+  "No new Asian direct-heat insurance product beyond riskfin was found in reachable sources.",
+  "No new SEWA, VimoSEWA, Mahila Housing Trust, Jan Sahas, cooperative or microfinance material beyond riskfin, including on pauses or redesigns.",
+  "Regulators for the Philippines, Pakistan, Bangladesh and Nepal could not be read; Thailand, Malaysia and Sri Lanka searches found nothing; Indonesia and Viet Nam were not searched in depth.",
+  "No independent evaluation of a heat-index product in Asia was found; the four evaluations are drought, dry-spell or crop index insurance (adjacent).",
+  "Dataset licences, revision policies and IMD's data latency and licence were not found in readable official text.",
+  "No documented use of NASA POWER, ERA5-Land or CHIRTS-ERA5 in a heat insurance contract was found in the sources read."
+ ],
+ "non_english": "Limited: the only non-English material read was the bilingual Hindi and English sandbox FAQ. No searches in Indonesian, Thai, Vietnamese, Bangla, Urdu, Nepali, Sinhala, Tamil, Khmer, Malay or Filipino were run."
+}

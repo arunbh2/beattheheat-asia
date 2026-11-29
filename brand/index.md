@@ -1,7 +1,7 @@
 ---
 title: "Brand & Media"
 url: https://beattheheat.asia/brand/
-updated: 2026-11-27
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -1072,7 +1072,7 @@ Glossary explainers
 
 ### Parametric insurance
 
-Insurance that pays out automatically when a measured trigger, such as a temperature threshold, is crossed. There is no claim form and no damage assessment.
+Insurance that pays an agreed amount when a measured index, such as a temperature reading, crosses a threshold set in the contract, instead of assessing each person’s loss.
 
 0:36 · Captions: not stated
 

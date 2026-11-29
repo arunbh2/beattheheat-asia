@@ -1,7 +1,7 @@
 ---
 title: "Plain-language glossary of extreme heat | Common Shade"
 url: https://beattheheat.asia/glossary/
-updated: 2026-11-19
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -111,7 +111,7 @@ licence: CC BY 4.0
 
 ## Money and protection
 
-****Parametric insurance****: Insurance that pays out automatically when a measured trigger, such as a temperature threshold, is crossed. There is no claim form and no damage assessment. [Watch the explainer (0:36)](https://beattheheat.asia/media/glossary/parametric.mp4)
+****Parametric insurance****: Insurance that pays an agreed amount when a measured index, such as a temperature reading, crosses a threshold set in the contract, instead of assessing each person’s loss. Payment still depends on enrolment, a check of the data and a working payment route, and losses the index does not capture go unpaid. The contract’s threshold is not a medical safety limit. [Watch the explainer (0:36)](https://beattheheat.asia/media/glossary/parametric.mp4)
 
 ****Basis risk****: When the trigger and the real loss don’t match: people suffer from the heat, but the threshold isn’t crossed and no payout comes. [Watch the explainer (0:36)](https://beattheheat.asia/media/glossary/basisrisk.mp4)
 

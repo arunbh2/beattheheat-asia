@@ -613,6 +613,7 @@ md.push(require("./signals-text.js").md(SITE));
 md.push(require("./build-funding.js").llms());
 md.push(require("./build-opportunities.js").md());
 md.push(require("./build-living-knowledge.js").md());
+md.push(require("./build-heat-insurance.js").md());
 md.push(require("./build-heat-economy.js").md(SITE));
 md.push(require("./build-heat-economy.js").ledgerMd(SITE));
 md.push(require("./build-heat-economy.js").toolsMd(SITE));

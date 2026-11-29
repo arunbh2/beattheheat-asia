@@ -3210,6 +3210,23 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
 .hx-out { margin-top: var(--s-3); font-size: var(--fs-16); line-height: 1.55; }
 .hx-out p { margin: 0 0 var(--s-2); }
 @media print { .hx-btn, .he-sub { display: none !important; } .hx-form input { border-color: #000; } }
+.hx-f select { min-height: 44px; padding: 8px 10px; border: 1px solid var(--line-strong); border-radius: var(--r-sm); font: inherit; font-size: var(--fs-16); background: #fff; color: var(--ink); width: 100%; max-width: 100%; box-sizing: border-box; }
+.hx-syn { margin: 0 0 var(--s-3); color: var(--grey-700); }
+.hx-chart { margin-top: var(--s-3); }
+.hx-chart svg { display: block; max-width: 100%; height: auto; }
+.hx-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: var(--s-1) 0 0; font-size: var(--fs-12); line-height: 1.4; color: var(--grey-700); }
+.hx-k { display: inline-block; width: 12px; height: 12px; background: var(--line-strong); }
+.hx-k--pay { background: var(--ember); }
+.hx-k--line { height: 2px; background: var(--orange); }
+.hx-picks { border: 1px solid var(--line); border-radius: var(--r-md); padding: var(--pad-compact); margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 4px 12px; }
+.hx-picks legend { font-size: var(--fs-14); font-weight: 700; padding: 0 4px; }
+.hx-pick { display: flex; align-items: flex-start; gap: 8px; min-height: 44px; padding: 6px 0; font-size: var(--fs-14); line-height: 1.4; cursor: pointer; }
+.hx-pick input { width: 20px; height: 20px; flex: 0 0 auto; margin: 0; }
+.hx-brief h4 { font-size: var(--fs-16); margin: var(--s-3) 0 var(--s-1); }
+@media print { .hx-ins [data-tool]:not([data-tool="concept"]), .hx-ins [data-tool="concept"] .hx-form, .hx-ins [data-tool="concept"] .hx-actions { display: none !important; } }
+.hx-steps { counter-reset: hxs; list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 8px; }
+.hx-steps li { counter-increment: hxs; padding: var(--pad-compact); border: 1px solid var(--line); border-radius: var(--r-md); background: #fff; font-size: var(--fs-14); line-height: 1.4; }
+.hx-steps li::before { content: counter(hxs) ". "; font-weight: 700; }
 .hx-links { padding-left: 1.1em; }
 .hx-links li { margin: 0 0 4px; }
 .hx-links a { display: inline-block; min-height: 24px; padding: 3px 0; color: var(--ink); text-decoration-color: var(--orange); text-underline-offset: 3px; }

@@ -1609,7 +1609,7 @@
    "id": "glossary-parametric",
    "collection": "glossary",
    "title": "Parametric insurance",
-   "description": "Insurance that pays out automatically when a measured trigger, such as a temperature threshold, is crossed. There is no claim form and no damage assessment.",
+   "description": "Insurance that pays an agreed amount when a measured index, such as a temperature reading, crosses a threshold set in the contract, instead of assessing each person’s loss.",
    "url": "https://beattheheat.asia/media/glossary/parametric.mp4",
    "poster": "https://beattheheat.asia/media/glossary/parametric.jpg",
    "duration": "0:36",

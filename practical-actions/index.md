@@ -187,7 +187,7 @@ Evidence: Reported, not evaluated · Before the season
 
 Evidence: Measured in a study · Before the season
 
-- **What to do:** Cash that pays out automatically when heat crosses a set threshold, so workers can afford to stop.
+- **What to do:** Cash paid when a measured heat index crosses a threshold set in the contract, which can help workers afford to stop; losses the index misses go unpaid.
 - **Who it protects:** Informal and daily-wage workers, especially women.
 - **Where it suits:** Where workers belong to an association, cooperative or scheme that can enrol them and pay by phone.
 - **Who acts:** Banks, insurers and financial regulators, Worker organisations and unions, National governments

@@ -1264,6 +1264,17 @@
         "open": "The plan workbook and the systems map do not yet read the role ledger; a monthly refresh of the economic searches is still to come." },
       "pages": [["/heat-economy/work-it-through/", "Work it through"]], "action": ["Work it through", "/heat-economy/work-it-through/"],
       "links": [{ "to": "lever:heatrules", "why": "The rest tool shows who carries the cost of a break under each way of paying.", "basis": "record" }]
+    },
+    {
+      "id": "g-heat-insurance", "kind": "tool", "root": "practical", "added": "2026-11-29", "pr": 389,
+      "title": "Heat insurance, in depth",
+      "why": "Heat insurance explained for workers, insurers, data teams, funders, governments and researchers: how a contract works, why some losses go unpaid, what a premium has to cover, and what funders can ask. One record per product version, organisations, rules, datasets and evaluations, and learning tools on invented data.",
+      "places": ["region"], "people": ["workers"], "topics": [],
+      "event": { "what": "Feature published", "date": "2026-11-29" },
+      "review": "Records come from the risk-finance research and two new research waves; a wave claim shows only once the content check found every term. Earlier wording that promised automatic payment was corrected.",
+      "effort": { "asked": "When does heat insurance help people, when does it fail, and how does money actually reach them?",
+        "open": "Policy wordings and payment-received figures are rarely public; four regulators could not be read; no independent evaluation of a heat product in the region was found; two films still carry the earlier wording and need a re-render." },
+      "pages": [["/paying-when-heat-strikes/insurance/", "Heat insurance"]], "action": ["Heat insurance", "/paying-when-heat-strikes/insurance/"]
     }
   ]
 }
