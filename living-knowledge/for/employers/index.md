@@ -297,6 +297,108 @@ Not usually the decision-maker.
 
 Homes and buildings · Evidence: Observed in the field; Community-reported practice · Depends on: Needs the owner of the building or land; needs no water · Documented in Sri Lanka
 
+- [Fans and hot nights indoors in Makassar's informal settlements](https://beattheheat.asia/living-knowledge/makassar-fans-nights/)
+
+Not usually the decision-maker.
+
+Homes and buildings · Evidence: Measured in a specified setting; Community-reported practice; An author's interpretation, not evidence · Depends on: A household decides; needs no water · Documented in Indonesia
+
+- [Carrying water and covering skin among young people in Yogyakarta](https://beattheheat.asia/living-knowledge/yogya-water-cover/)
+
+Give carers flexibility in heat.
+
+Care and recovery · Evidence: Observed in the field; Community-reported practice · Depends on: A household decides; needs little water · Documented in Indonesia
+
+- [Traditional Bugis raised houses in South Sulawesi](https://beattheheat.asia/living-knowledge/bugis-raised-houses/)
+
+Not usually the decision-maker.
+
+Homes and buildings · Evidence: Measured in a specified setting · Depends on: Needs the owner of the building or land; needs no water · Documented in Indonesia
+
+- [Openings in the Javanese joglo roof](https://beattheheat.asia/living-knowledge/joglo-roof-openings/)
+
+Not usually the decision-maker.
+
+Homes and buildings · Evidence: Modelled performance · Depends on: Needs the owner of the building or land; needs no water · Documented in Indonesia
+
+- [Slowing down and seeking shade on building sites in East Sumba](https://beattheheat.asia/living-knowledge/sumba-site-pace/)
+
+Change hours only with pay protected; give paid breaks, shade and water; let workers report heat safely.
+
+Work and rest · Evidence: Observed in the field; Community-reported practice; An author's interpretation, not evidence · Depends on: Needs the employer; needs little water · Documented in Indonesia
+
+- [Openings, eaves and stilts of the bahay kubo](https://beattheheat.asia/living-knowledge/bahay-kubo-strategies/)
+
+Not usually the decision-maker.
+
+Homes and buildings · Evidence: Measured in a specified setting; Modelled performance; An author's interpretation, not evidence · Depends on: Needs the owner of the building or land; needs no water · Documented in Philippines
+
+- [Water, tree shade and changed class times on a campus in Isabela](https://beattheheat.asia/living-knowledge/isabela-campus/)
+
+Give carers flexibility in heat.
+
+Care and recovery · Evidence: Community-reported practice · Depends on: Needs a council, city or authority; needs some water · Documented in Philippines
+
+- [Cane shade and layered clothing in Thai sugarcane fields](https://beattheheat.asia/living-knowledge/sugarcane-shade-layers/)
+
+Change hours only with pay protected; give paid breaks, shade and water; let workers report heat safely.
+
+Work and rest · Evidence: Observed in the field; Community-reported practice · Depends on: Needs the employer; needs little water · Documented in Thailand
+
+- [Working at night on farms in Tak, among migrants from Myanmar](https://beattheheat.asia/living-knowledge/tak-night-work/)
+
+Change hours only with pay protected; give paid breaks, shade and water; let workers report heat safely.
+
+Work and rest · Evidence: Observed in the field; Community-reported practice; An author's interpretation, not evidence · Depends on: Needs the employer; needs little water · Documented in Thailand
+
+- [River-breeze alleys and old houses in Hoi An](https://beattheheat.asia/living-knowledge/hoian-alleys-houses/)
+
+Provide shaded rest places for outdoor workers.
+
+Neighbourhoods and shared spaces · Evidence: Measured in a specified setting; Observed in the field; An author's interpretation, not evidence · Depends on: Needs a council, city or authority; needs no water · Documented in Viet Nam
+
+- [Hearing about heat through official channels, social media and local authorities in central Viet Nam](https://beattheheat.asia/living-knowledge/central-vn-heat-info/)
+
+Provide shaded rest places for outdoor workers.
+
+Neighbourhoods and shared spaces · Evidence: Modelled performance; Observed in the field; Community-reported practice; An author's interpretation, not evidence · Depends on: Needs a council, city or authority; needs no water · Documented in Viet Nam
+
+- [Traditional Malay houses on stilts in Pontian](https://beattheheat.asia/living-knowledge/malay-raised-houses/)
+
+Not usually the decision-maker.
+
+Homes and buildings · Evidence: Measured in a specified setting · Depends on: Needs the owner of the building or land; needs no water · Documented in Malaysia
+
+- [Students mapping hot and cool spots at a rural school in Segamat](https://beattheheat.asia/living-knowledge/segamat-school-mapping/)
+
+Give carers flexibility in heat.
+
+Care and recovery · Evidence: Measured in a specified setting; Observed in the field; Community-reported practice · Depends on: Needs a council, city or authority; needs no water · Documented in Malaysia
+
+- [Rest areas, PPE off at breaks and ice slurry for hospital workers in Singapore](https://beattheheat.asia/living-knowledge/sg-rest-ice-ppe/)
+
+Change hours only with pay protected; give paid breaks, shade and water; let workers report heat safely.
+
+Work and rest · Evidence: Measured in a specified setting; Community-reported practice · Depends on: Needs the employer; needs little water · Documented in Singapore, India
+
+- [Water, fans and water over the head among garment workers in Phnom Penh](https://beattheheat.asia/living-knowledge/phnompenh-garment-relief/)
+
+Change hours only with pay protected; give paid breaks, shade and water; let workers report heat safely.
+
+Work and rest · Evidence: Community-reported practice; An author's interpretation, not evidence · Depends on: Needs the employer; needs little water · Documented in Cambodia
+
+- [Steep roofs and deep eaves from traditional Khmer houses](https://beattheheat.asia/living-knowledge/khmer-eaves-roofs/)
+
+Not usually the decision-maker.
+
+Homes and buildings · Evidence: Observed in the field; An author's interpretation, not evidence · Depends on: Needs the owner of the building or land; needs no water · Documented in Cambodia
+
+- [Thatched stilt houses of the Tai Dam in Houaphanh, built with mutual help](https://beattheheat.asia/living-knowledge/taidam-thatch-houses/)
+
+Not usually the decision-maker.
+
+Homes and buildings · Evidence: Observed in the field; Community-reported practice · Depends on: A household decides; needs no water · Documented in Lao PDR
+
 - [Banco earth roofs in rural Burkina Faso, and the move to metal sheets](https://beattheheat.asia/living-knowledge/banco-roofs-burkina/)
 
 Not usually the decision-maker.

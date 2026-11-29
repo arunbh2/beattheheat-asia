@@ -25,6 +25,14 @@ One idea, many placesA family groups local versions of one idea so places can le
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Analogue [Cane shade and layered clothing in Thai sugarcane fields](https://beattheheat.asia/living-knowledge/sugarcane-shade-layers/) and [Resting in tree shade at West Bengal brickfields, and who gets to rest after work](https://beattheheat.asia/living-knowledge/brickfield-rest/)**What matches:** Both describe outdoor workers resting in whatever shade is near, cane or trees, with no set breaks.
+
+**What differs:** Thai cane cutters' heat was measured in the fields and most kept two layers on; West Bengal's brickfield workers rested only once exhausted, and women went on to cook and care at home. Both rest on what workers report about their breaks.
+
+**Test first:** Ask what a worker loses in output or pay for each break before assuming shade nearby will be used.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 - Analogue [Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia](https://beattheheat.asia/living-knowledge/gambia-farm-shade/) and [Resting in tree shade at West Bengal brickfields, and who gets to rest after work](https://beattheheat.asia/living-knowledge/brickfield-rest/)**What matches:** Both describe resting in tree shade during hard outdoor work, and both find that rest costs output and that women carry household work as well.
 
 **What differs:** Pregnant subsistence farmers in The Gambia, often working in groups; brickfield workers in West Bengal paid by output. In The Gambia, older women and women with a co-wife to share housework had more room to rest.

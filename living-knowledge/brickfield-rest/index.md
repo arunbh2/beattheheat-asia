@@ -121,6 +121,15 @@ Common Shade's suggestion, not a source's recommendation.
 
 Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
 
+- Analogue [Cane shade and layered clothing in Thai sugarcane fields](https://beattheheat.asia/living-knowledge/sugarcane-shade-layers/)
+**What matches:** Both describe outdoor workers resting in whatever shade is near, cane or trees, with no set breaks.
+
+**What differs:** Thai cane cutters' heat was measured in the fields and most kept two layers on; West Bengal's brickfield workers rested only once exhausted, and women went on to cook and care at home. Both rest on what workers report about their breaks.
+
+**Test first:** Ask what a worker loses in output or pay for each break before assuming shade nearby will be used.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 - Analogue [Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia](https://beattheheat.asia/living-knowledge/gambia-farm-shade/)
 **What matches:** Both describe resting in tree shade during hard outdoor work, and both find that rest costs output and that women carry household work as well.
 

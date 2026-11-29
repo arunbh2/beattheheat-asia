@@ -25,5 +25,13 @@ One idea, many placesA family groups local versions of one idea so places can le
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Analogue [Water, tree shade and changed class times on a campus in Isabela](https://beattheheat.asia/living-knowledge/isabela-campus/) and [Chalivendrams: summer drinking-water booths kept by social organisations](https://beattheheat.asia/living-knowledge/chalivendram/)**What matches:** Both put free drinking water where people gather in hot weather.
+
+**What differs:** The Isabela campus provides water dispensers for students alongside shade and moved classes; Telangana's chalivendrams are summer water booths named in a state plan. Neither source measured who uses the water or the effect on heat illness.
+
+**Test first:** Check that free water points are clean, filled through the day and within reach of those who need them most.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ---
 Human edition: https://beattheheat.asia/living-knowledge/family/shared-water/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

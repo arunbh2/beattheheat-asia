@@ -139,6 +139,15 @@ Each link says what matches, what differs, and what to test before learning from
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Analogue [Water, tree shade and changed class times on a campus in Isabela](https://beattheheat.asia/living-knowledge/isabela-campus/)
+**What matches:** Both put free drinking water where people gather in hot weather.
+
+**What differs:** The Isabela campus provides water dispensers for students alongside shade and moved classes; Telangana's chalivendrams are summer water booths named in a state plan. Neither source measured who uses the water or the effect on heat illness.
+
+**Test first:** Check that free water points are clean, filled through the day and within reach of those who need them most.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Where do chalivendrams run, for how many weeks, and who refills them?

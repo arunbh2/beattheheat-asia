@@ -25,5 +25,13 @@ One idea, many placesA family groups local versions of one idea so places can le
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Analogue [Working at night on farms in Tak, among migrants from Myanmar](https://beattheheat.asia/living-knowledge/tak-night-work/) and [Working in cooler hours](https://beattheheat.asia/living-knowledge/work-timing/)**What matches:** Both move hard work out of the hottest hours.
+
+**What differs:** In Tak, migrant farm workers moved to night work and named its risks to safety, especially for women; the earlier record covers shifted daytime hours and the wages lost. Legal insecurity shaped Tak workers' choices; the earlier sources do not describe it.
+
+**Test first:** Ask who is safe travelling and working at night, and whether workers can refuse, before treating night work as protection.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ---
 Human edition: https://beattheheat.asia/living-knowledge/family/shifting-time/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

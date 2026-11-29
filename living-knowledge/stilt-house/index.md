@@ -122,6 +122,15 @@ Each link says what matches, what differs, and what to test before learning from
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Analogue [Traditional Bugis raised houses in South Sulawesi](https://beattheheat.asia/living-knowledge/bugis-raised-houses/)
+**What matches:** Both are raised timber houses in Sulawesi, measured indoors in hot and humid weather.
+
+**What differs:** The Bugis study measured 18 houses and found roof form, orientation and ceiling height mattered; the Palu record rests on one vernacular stilt house. Neither compares the houses with brick or concrete homes built nearby.
+
+**Test first:** Measure a raised house and a nearby brick house side by side, through the night as well as the day.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - More houses, longer periods, and night-time measurements.

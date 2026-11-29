@@ -1,7 +1,7 @@
 ---
 title: "'West open' houses that catch the sea breeze in Karachi: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/west-open-karachi/
-updated: 2026-10-01
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -118,6 +118,19 @@ Common Shade's suggestion, not a source's recommendation.
 **[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+
+## Learn from elsewhere
+
+Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
+
+- Analogue [Openings in the Javanese joglo roof](https://beattheheat.asia/living-knowledge/joglo-roof-openings/)
+**What matches:** Both use the form of a home to move air through it without power.
+
+**What differs:** The joglo result is a simulation of rising air leaving a tall roof; Karachi's 'west open' houses face the sea breeze and rest on residents' reports. Neither measured indoor temperature over a hot season in lived-in homes.
+
+**Test first:** Measure indoor temperature and air speed in homes with and without the feature through a hot season.
+
+Common Shade's comparison of the two records' own fields and sources.
 
 ## Questions an evaluation could answer
 

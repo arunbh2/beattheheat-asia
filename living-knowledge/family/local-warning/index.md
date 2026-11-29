@@ -25,5 +25,13 @@ One idea, many placesA family groups local versions of one idea so places can le
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Analogue [Hearing about heat through official channels, social media and local authorities in central Viet Nam](https://beattheheat.asia/living-knowledge/central-vn-heat-info/) and [Hearing heat warnings through neighbours in Ahmedabad's slums](https://beattheheat.asia/living-knowledge/neighbour-warnings/)**What matches:** Both describe how people hear about heat through more than one channel, official and informal.
+
+**What differs:** Central Viet Nam's respondents used official agencies, social media and local authorities, and many lacked access; in Ahmedabad's slums, more households heard warnings from other people than from the media. The Vietnamese study links several channels to lower costs of illness; the Ahmedabad study counts channels only.
+
+**Test first:** Find out which channel reaches people without phones, such as neighbours or local officials, before relying on social media alone.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ---
 Human edition: https://beattheheat.asia/living-knowledge/family/local-warning/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
