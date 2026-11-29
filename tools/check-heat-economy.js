@@ -25,7 +25,7 @@ const has = (f, re) => M.check([f]).some(x => re.test(x));
 ok(has(Object.assign({}, base, { figures: [{ value: "12%", unit: "hours", year: "2024", scope: "a study", method: "reported" }] }), /not in the cited text/), "fixture: a figure not in its checked text is refused");
 ok(has(Object.assign({}, base, { figures: [{ value: "10%", unit: "hours" }] }), /has no year/), "fixture: a figure without its year (frame) is refused");
 ok(has(Object.assign({}, base, { figures: [{ value: "10%", unit: "total of hours", year: "2024", scope: "x", method: "reported" }] }), /total Common Shade made/), "fixture: a total made by Common Shade is refused");
-ok(has(Object.assign({}, base, { channel: "tourism" }), /channel tourism/) && has(Object.assign({}, base, { lands: "landlords" }), /lands landlords/), "fixture: an unknown channel or actor is refused");
+ok(has(Object.assign({}, base, { channel: "tourism" }), /channel tourism/) && has(Object.assign({}, base, { lands: "mayors" }), /lands mayors/), "fixture: an unknown channel or actor is refused");
 ok(has(Object.assign({}, base, { reading: "" }), /reading missing/), "fixture: a record without its editorial reading is refused");
 ok(has(Object.assign({}, base, { visibility: "hidden" }), /visibility hidden/), "fixture: an unknown visibility is refused");
 
@@ -40,6 +40,16 @@ ok(!/\b(total|in all|altogether|combined)\b[^.]{0,40}(US\$|USD|THB|S\$|₹|billi
 ok(/aria-current="page"[^>]*>Where costs land/.test(page) || page.includes('href="/heat-economy/where-costs-land/" aria-current="page"'), "the page sits in the heat economy section's tabs");
 ok(read("heat-economy/index.html").includes('href="/heat-economy/where-costs-land/"'), "the heat economy hub links to it");
 ok(llms.includes("## " + T.title) && P.every(f => llms.includes(f.evidence.text)), "llms-full.txt carries the section with every public record, in the same words");
+// the role ledger (Phase 3)
+const PR = M.protections(), lp = read("heat-economy/who-keeps-it-running/index.html");
+ok(M.checkProtections(PR.all).length === 0, `the role ledger validates (${M.checkProtections(PR.all).slice(0, 2).join("; ") || "no problems"})`);
+ok(PR.public.every(p => p.ev.every(Boolean)), "every ledger entry rests only on confirmed evidence");
+ok(PR.public.every(p => lp.includes(`id="${p.id}"`)) && PR.held.every(p => !lp.includes(`id="${p.id}"`)), "every public ledger entry is on the page and no held one is");
+ok(PR.public.filter(p => p.recurring && p.running_payer !== "named").every(p => lp.includes(`href="#${p.id}"`)), "every protection whose running costs have no named payer is listed as such");
+ok(lp.includes(esc(T.ledger.none)) && lp.includes(esc(T.editorial)), "unnamed roles say so, and readings are labelled editorial");
+ok(M.checkProtections([{ id: "p-x", label: "x", reading: "r", roles: { decides: ["mayors"], acts: [], pays_build: [], pays_running: [], maintains: [], benefits: [] }, running_payer: "named", recurring: true, evidence: [{ flow: "f" }] }]).some(x => /unknown actor mayors/.test(x) && true) &&
+  M.checkProtections([{ id: "p-x", label: "x", reading: "r", roles: { decides: [], acts: [], pays_build: [], pays_running: [], maintains: [], benefits: [] }, running_payer: "named", recurring: true, evidence: [{ flow: "f" }] }]).some(x => /pays_running is empty/.test(x)), "fixture: an unknown actor, or a named running payer with no one named, is refused");
+ok(llms.includes("## " + T.ledger.title), "llms-full.txt carries the role ledger");
 const v = M.views(P);
 ok(v.empty.every(l => page.includes(esc(l))), "parts of the economy with no checked record are named, not hidden");
 console.log(fails ? `heat economy check: ${fails} failing` : `heat economy check passed: ${P.length} public records, ${m.held.length} held back, ${v.channels.length} of ${Object.keys(M.CHANNEL).length} channels with records`);

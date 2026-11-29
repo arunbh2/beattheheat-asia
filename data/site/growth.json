@@ -1227,6 +1227,18 @@
         "open": "Water and the market for protection have no checked record yet; household budgets, energy and the wider economy have few. The research waves of the heat economy brief follow each channel in turn." },
       "pages": [["/heat-economy/where-costs-land/", "Where heat's costs land"]], "action": ["Follow the costs", "/heat-economy/where-costs-land/"],
       "links": [{ "to": "lever:heatrules", "why": "Records on piece pay, quotas and missing toilets show how work arrangements pass heat's costs to workers.", "basis": "record" }]
+    },
+    {
+      "id": "g-heat-economy-ledger", "kind": "tool", "root": "practical", "added": "2026-11-29", "pr": 385,
+      "title": "Who keeps heat protection running",
+      "why": "For cooling centres, rest breaks, water and toilets at work, market shade, cooler classrooms and cooler homes: who decides, who pays to build, who pays to keep it running and who benefits, with the running costs no one is named to pay and the harm that triggers no payment.",
+      "places": ["india", "bangladesh", "thailand", "region"], "people": ["workers", "women"], "topics": ["heatrules", "hap"],
+      "event": { "what": "Feature published", "date": "2026-11-29" },
+      "review": "Every entry rests only on evidence the site's source check had already confirmed. Roles and readings are labelled as Common Shade's reading, and an empty role means no one is named in the sources read, not that no one exists.",
+      "effort": { "asked": "For each kind of heat protection, who pays to keep it running, and where do the person who pays and the person who benefits differ?",
+        "open": "Running costs for most protections are not recorded with figures; buyer cost-sharing, insurance and credit routes need their own evidence." },
+      "pages": [["/heat-economy/who-keeps-it-running/", "Who keeps heat protection running"]], "action": ["See who keeps it running", "/heat-economy/who-keeps-it-running/"],
+      "links": [{ "to": "lever:heatrules", "why": "Rest breaks, water and toilets at work are where the payer and the person protected most often differ.", "basis": "record" }]
     }
   ]
 }

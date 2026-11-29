@@ -26,7 +26,8 @@ const ACTOR = {
   workers: { label: "Workers", tax: "p-informal" }, women: { label: "Women workers", tax: "p-gender" }, farmers: { label: "Farmers and farm workers", tax: null },
   vendors: { label: "Street vendors", tax: "p-informal" }, carers: { label: "Unpaid carers", tax: "p-carers" }, households: { label: "Households", tax: null },
   children: { label: "Children", tax: "p-children" }, employers: { label: "Employers", tax: null }, providers: { label: "Service providers", tax: null },
-  cities: { label: "City governments", tax: null }, national: { label: "National governments", tax: null }, funders: { label: "Funders and development partners", tax: null } };
+  cities: { label: "City governments", tax: null }, national: { label: "National governments", tax: null }, funders: { label: "Funders and development partners", tax: null },
+  tenants: { label: "Tenants", tax: "p-tenants" }, landlords: { label: "Landlords", tax: null } };
 const METHOD = { observed: "Observed or measured in a setting", reported: "Reported by the people affected or a report", administrative: "From budgets, plans or programme records",
   modelled: "Modelled or projected", estimate: "An author's estimate", guidance: "Official or expert guidance" };
 const VISIBILITY = {
@@ -69,6 +70,37 @@ function views(P) {
   const channels = Object.keys(CHANNEL).filter(c => P.some(f => f.channel === c));
   return { byChannel, byVisibility, links, actorsFirst, actorsLand, channels, empty: byChannel.filter(c => !c.flows.length).map(c => c.label) };
 }
+// the role ledger (Phase 3): data/heat-economy/protections.json. A protection is public when it has evidence and every
+// piece of it is confirmed: a public flow, a claim in a batch's confirmed.json, or a confirmed Living Knowledge claim.
+const ROLE = { decides: "Decides", acts: "Acts", pays_build: "Pays to build", pays_running: "Pays to keep it running", maintains: "Maintains", benefits: "Benefits" };
+const RUNNING = { named: "A payer for the running costs is named", partly: "Running costs are named only in part", "not-named": "No payer for the running costs is named in the sources read" };
+let _p = null;
+function lkClaim(id) { try { const L = require("./living-knowledge.js").load(), c = L.byClaim[id]; return c && c.confirmed ? { text: c.text, sources: [] } : null; } catch (e) { return null; } }
+function protections() {
+  if (_p) return _p;
+  const m = load(), byFlow = Object.fromEntries(m.public.map(f => [f.id, f]));
+  const raw = JSON.parse(fs.readFileSync(path.join(path.dirname(FILE), "protections.json"), "utf8"));
+  const all = raw.protections.map(p => { const ev = (p.evidence || []).map(e => e.flow ? (byFlow[e.flow] ? { kind: "flow", id: e.flow, text: byFlow[e.flow].evidence.text } : null)
+    : e.claim ? (x => x && { kind: "claim", id: e.claim, text: x.text, sources: x.sources })(confirmedClaim(e.claim)) : e.lk ? (x => x && { kind: "lk", id: e.lk, text: x.text })(lkClaim(e.lk)) : null);
+    return Object.assign({}, p, { ev, public: ev.length > 0 && ev.every(Boolean) }); });
+  _p = { about: raw.about, all, public: all.filter(p => p.public), held: all.filter(p => !p.public) };
+  return _p;
+}
+function checkProtections(list) {
+  const bad = [], ids = new Set();
+  list.forEach(p => {
+    if (ids.has(p.id)) bad.push(`duplicate protection ${p.id}`); ids.add(p.id);
+    if (!/^p-[a-z0-9-]+$/.test(p.id)) bad.push(`${p.id}: id must start p-`);
+    if (!p.label || !p.reading) bad.push(`${p.id}: label and reading are required`);
+    Object.keys(ROLE).forEach(r => { if (!Array.isArray((p.roles || {})[r])) bad.push(`${p.id}: role ${r} must be a list (empty when no one is named)`); else p.roles[r].forEach(a => { if (!ACTOR[a]) bad.push(`${p.id}: role ${r} names unknown actor ${a}`); }); });
+    if (!RUNNING[p.running_payer]) bad.push(`${p.id}: running_payer ${p.running_payer}`);
+    if (p.recurring && p.running_payer === "named" && !(p.roles.pays_running || []).length) bad.push(`${p.id}: running costs said to have a named payer, but pays_running is empty`);
+    if (p.running_payer === "not-named" && (p.roles.pays_running || []).length) bad.push(`${p.id}: no named payer for running costs, but pays_running names one`);
+    if (!(p.evidence || []).length) bad.push(`${p.id}: no evidence`);
+    (p.na || []).forEach(r => { if (!ROLE[r] || (p.roles[r] || []).length) bad.push(`${p.id}: role ${r} marked not applicable must be a known role with no one named`); });
+  });
+  return bad;
+}
 // refuses broken references, unknown labels and figures outside their frame
 function validate() { return check(load().flows); }
 // the rules on any list of flows (each with .evidence attached, or null), so fixtures can test them
@@ -95,4 +127,4 @@ function check(flows) {
   });
   return bad;
 }
-module.exports = { load, validate, check, views, placeLabel, CHANNEL, ACTOR, METHOD, VISIBILITY, PLACE, FILE };
+module.exports = { load, validate, check, views, protections, checkProtections, ROLE, RUNNING, placeLabel, CHANNEL, ACTOR, METHOD, VISIBILITY, PLACE, FILE };

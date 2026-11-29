@@ -53,10 +53,43 @@ function body(esc) {
         <p class="sol-caveat">${esc(T.build)}${m.held.length ? ` ${m.held.length} ${m.held.length === 1 ? "record is" : "records are"} held back.` : ""} Related: <a href="/paying-for-protection/">paying for heat protection</a>, <a href="/rest-without-losing-income/">rest without losing income</a>, <a href="/social-protection/">who could help a household through a hot season</a>, <a href="/living-knowledge/conditions/">what lets people use a practice</a>.</p></section>`;
 }
 
+// "Who keeps it running" (/heat-economy/who-keeps-it-running/): the role ledger, Phase 3
+const UNPAID_TO = ["workers", "women", "farmers", "carers", "vendors", "households", "children"];
+function ledgerBody(esc) {
+  const bad = M.checkProtections(M.protections().all); if (bad.length) throw new Error("heat economy ledger: " + bad.join("; "));
+  const L = T.ledger, P = M.protections().public, F = M.load().public, who = l => l.length ? l.map(a => esc(M.ACTOR[a].label)).join(", ") : `<span class="he-gap">${esc(L.none)}</span>`;
+  const evi = p => p.ev.map(e => e.kind === "flow" ? `<a href="/heat-economy/where-costs-land/#${esc(e.id)}">${esc(e.text)}</a>` : esc(e.text)).map(x => `<li>${x}</li>`).join("");
+  const orphans = P.filter(p => p.recurring && p.running_payer !== "named"), splits = P.filter(p => p.split);
+  const unpaid = F.filter(f => f.visibility === "uncovered" && UNPAID_TO.includes(f.lands || f.first));
+  const card = p => `<li class="cs-card hx-rec" id="${esc(p.id)}"><h3 class="hx-ph">${esc(p.label)}</h3>
+      <dl class="hx-roles">${Object.entries(M.ROLE).map(([k, l]) => `<div><dt>${esc(l)}</dt><dd>${(p.na || []).includes(k) ? "Not applicable" : who(p.roles[k])}</dd></div>`).join("")}</dl>
+      <p class="hx-meta"><span class="hx-chip hx-chip--${p.running_payer === "named" ? "routine" : "uncovered"}">${esc(M.RUNNING[p.running_payer])}</span></p>
+      ${p.split ? `<p class="hx-reading"><b>Where roles differ:</b> ${esc(p.split)}</p>` : ""}
+      <p class="hx-reading"><b>${esc(L.reading)}:</b> ${esc(p.reading)}</p>
+      <details class="hx-list"><summary>${esc(L.evidence)} (${p.ev.length})</summary><ul class="hx-links">${evi(p)}</ul></details></li>`;
+  return `
+      <section class="cty-s"><p class="he-intro">${esc(L.how)}</p>
+        <div class="cs-note cs-note--limit"><p class="cs-note__label">What adaptation cannot do</p><ul class="he-list">${T.limits.slice(0, 2).map(l => `<li>${esc(l)}</li>`).join("")}</ul></div></section>
+      <section class="cty-s" aria-labelledby="hx-o-h"><h2 id="hx-o-h">${esc(L.orphans.h)} <span class="he-n">${orphans.length}</span></h2><p class="he-intro">${esc(L.orphans.lede)}</p>
+        <ul class="hx-links">${orphans.map(p => `<li><a href="#${esc(p.id)}">${esc(p.label)}</a>: ${esc(M.RUNNING[p.running_payer].toLowerCase())}</li>`).join("")}</ul></section>
+      <section class="cty-s" aria-labelledby="hx-s-h"><h2 id="hx-s-h">${esc(L.split.h)} <span class="he-n">${splits.length}</span></h2><p class="he-intro">${esc(L.split.lede)}</p>
+        <ul class="he-list">${splits.map(p => `<li><a href="#${esc(p.id)}">${esc(p.label)}</a>: ${esc(p.split)}</li>`).join("")}</ul></section>
+      <section class="cty-s" aria-labelledby="hx-u-h"><h2 id="hx-u-h">${esc(L.unpaid.h)} <span class="he-n">${unpaid.length}</span></h2><p class="he-intro">${esc(L.unpaid.lede)}</p>
+        <ul class="he-list">${unpaid.map(f => `<li><a href="/heat-economy/where-costs-land/#${esc(f.id)}">${esc(M.placeLabel(f.place))}</a>: ${esc(f.reading)}</li>`).join("")}</ul>
+        <p class="sol-caveat">${esc(T.editorial)}</p></section>
+      <section class="cty-s" aria-labelledby="hx-t-h"><h2 id="hx-t-h">${esc(L.table)} <span class="he-n">${P.length}</span></h2>
+        <ul class="hx-recs">${P.map(card).join("")}</ul>
+        <p class="sol-caveat">${esc(L.solutions)} <a href="/solutions/">Solutions library</a> · <a href="/living-knowledge/">Living Knowledge</a> · <a href="/heat-economy/where-costs-land/">Where heat's costs land</a></p></section>`;
+}
+function ledgerMd(SITE) {
+  const L = T.ledger, P = M.protections().public, who = l => l.length ? l.map(a => M.ACTOR[a].label).join(", ") : L.none;
+  return [`## ${L.title}`, "", L.lede, "", `${SITE}/heat-economy/who-keeps-it-running/`, "", L.how, "",
+    ...P.map(p => `- ${p.label}: ${Object.entries(M.ROLE).map(([k, l]) => `${l}: ${(p.na || []).includes(k) ? "not applicable" : who(p.roles[k])}`).join("; ")}. ${M.RUNNING[p.running_payer]}.${p.split ? ` Where roles differ: ${p.split}` : ""} Common Shade's reading: ${p.reading}`), ""].join("\n");
+}
 function md(SITE) {
   const m = M.load(), P = m.public, v = M.views(P);
   return [`## ${T.title}`, "", T.lede, "", `${SITE}/heat-economy/where-costs-land/`, "", T.how, "", ...T.limits.map(l => `- ${l}`), "",
     ...v.byChannel.filter(c => c.flows.length).flatMap(c => [`### ${c.label}`, "", ...c.flows.map(f => `- ${M.placeLabel(f.place)}: ${f.evidence.text}${(f.figures || []).length ? ` Figures: ${f.figures.map(g => `${g.value} (${g.unit}; ${g.year}${g.period ? `, ${g.period}` : ""}; ${g.scope}; ${M.METHOD[g.method].toLowerCase()})`).join("; ")}.` : ""} First falls on: ${f.first ? M.ACTOR[f.first].label : T.record.unstated}; ends up with: ${f.lands ? M.ACTOR[f.lands].label : T.record.unstated}; ${M.VISIBILITY[f.visibility].label.toLowerCase()} (Common Shade's reading: ${f.reading}) Source: ${f.evidence.sources.map(s => `${s.label} ${s.url}`).join("; ")}`), ""]),
     ...(v.empty.length ? [`${T.channels.none} ${v.empty.join(", ")}. ${T.channels.noneNote}`, ""] : [])].join("\n");
 }
-module.exports = { body, md };
+module.exports = { body, md, ledgerBody, ledgerMd };

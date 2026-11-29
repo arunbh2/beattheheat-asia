@@ -3197,6 +3197,10 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
 .hx-src a { color: var(--ink); text-decoration-color: var(--orange); text-underline-offset: 3px; }
 .hx-cap { text-align: left; font-size: var(--fs-12); font-weight: 700; text-transform: uppercase; letter-spacing: var(--label-track); color: var(--grey-700); padding-bottom: 4px; }
 .hx-figs th[scope="row"] { min-width: 8em; }
+.hx-ph { font-size: var(--fs-18); margin: 0 0 var(--s-2); }
+.hx-roles { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 8px 16px; margin: 0 0 var(--s-2); font-size: var(--fs-14); line-height: 1.5; }
+.hx-roles dt { font-size: var(--fs-12); font-weight: 700; text-transform: uppercase; letter-spacing: var(--label-track); color: var(--grey-700); }
+.hx-roles dd { margin: 0; }
 .hx-links { padding-left: 1.1em; }
 .hx-links li { margin: 0 0 4px; }
 .hx-links a { display: inline-block; min-height: 24px; padding: 3px 0; color: var(--ink); text-decoration-color: var(--orange); text-underline-offset: 3px; }
