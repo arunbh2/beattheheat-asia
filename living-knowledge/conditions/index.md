@@ -69,6 +69,10 @@ In the site's equity taxonomy: [Earnings protection](https://beattheheat.asia/he
 
 [Resting in tree shade at West Bengal brickfields, and who gets to rest after work](https://beattheheat.asia/living-knowledge/brickfield-rest/) · Practice documented in India · Observed in the field. From claim: In three brickfields in West Bengal, workers worked until they were fully exhausted and only then rested for 10 to 15 minutes in the shade of trees; as heat rose they slowed their working speed, which cut productivity.
 
+- Informal and outdoor workers The source shows limits for this groupDaily wage earners struggled to take breaks or change hours because a day not worked meant no food that evening.
+
+[Shade breaks, water and head cloths among Nepal's outdoor workers](https://beattheheat.asia/living-knowledge/nepal-worker-shade/) · Practice documented in Nepal · Community-reported practice. From claim: Daily wage earners in particular struggled to take breaks or modify work hours because of economic constraints; a participant said that without a day's work there is no food in the evening.
+
 ## Time and a place to rest at work
 
 In the site's equity taxonomy: [Work-rest coverage](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
@@ -158,6 +162,10 @@ Each cell names the practices whose sources tie that group to that condition. An
 - People in slums and informal settlements The source shows this group using itDescribed in low-income communities whose homes are congested, poorly ventilated and exposed to the sun.
 
 [Summer nights on rooftops and lawns, and tree shade by day, in Faisalabad's low-income neighbourhoods](https://beattheheat.asia/living-knowledge/faisalabad-rooftop-nights/) · Practice documented in Pakistan · Community-reported practice. From claim: In five low-income communities of Faisalabad, customary heat mitigation included spending summer nights outside on lawns or the rooftops and remaining under tree shade outside the homes during peak hot hours.
+
+- Women and girls The source shows this group using itWomen outdoor workers reported more heat-protective practice than men.
+
+[Shade breaks, water and head cloths among Nepal's outdoor workers](https://beattheheat.asia/living-knowledge/nepal-worker-shade/) · Practice documented in Nepal · Modelled performance. From claim: Compared with women, men had lower heat-protection practice scores.
 
 - Informal and outdoor workers The source shows limits for this groupFarm households hired extra labourers on hot days; the source records their lower productivity but not whether their hours were shifted.
 

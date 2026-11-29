@@ -5819,6 +5819,154 @@
    ]
   },
   {
+   "id": "nepal-worker-shade",
+   "title": "Shade breaks, water and head cloths among Nepal's outdoor workers",
+   "summary": "Street vendors, farm workers, rickshaw drivers, labourers and service workers across eight districts of Nepal described taking breaks in the shade, drinking plenty of water and covering their heads with hats or shawls. Many said these were often not practical: daily wage earners struggled to take breaks or change hours because a day not worked is a day without food.",
+   "domain": "work",
+   "category": "local",
+   "climates": [
+    "hot-humid",
+    "composite"
+   ],
+   "settings": [
+    "work"
+   ],
+   "places": [
+    {
+     "country": "NP",
+     "place": "Eight districts in five provinces",
+     "precision": "country",
+     "area": null,
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "modelled",
+    "reported"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "low",
+    "control": "none",
+    "setting": [
+     "work"
+    ]
+   },
+   "requires": {
+    "space": "Shade near the work",
+    "tenure": "None",
+    "materials": "Hat or shawl; water",
+    "skills": "None",
+    "services": "Drinking water"
+   },
+   "labour": "None",
+   "water": "Some",
+   "cost": null,
+   "fails_when": "Daily wages leave no room to stop; shade is not where the work is.",
+   "uncertain": "Self-reported, and workers said they practised these inconsistently.",
+   "family": "rest-breaks",
+   "heat_type": [
+    "humid",
+    "dry"
+   ],
+   "region": "Asia",
+   "access": [
+    {
+     "group": "workers",
+     "effect": "limited",
+     "text": "Daily wage earners struggled to take breaks or change hours because a day not worked meant no food that evening.",
+     "claim": "c-np-wage",
+     "needs": [
+      "income"
+     ],
+     "emerging": null
+    },
+    {
+     "group": "women",
+     "effect": "uses",
+     "text": "Women outdoor workers reported more heat-protective practice than men.",
+     "claim": "c-np-women",
+     "needs": [],
+     "emerging": null
+    }
+   ],
+   "url": "https://beattheheat.asia/living-knowledge/nepal-worker-shade/",
+   "description": "A survey of 356 outdoor workers and 11 focus groups. Women had higher protective practice scores than men.",
+   "mechanism": "Shade and head cover cut direct sun; water replaces sweat.",
+   "benefits": "Simple and familiar.",
+   "contraindications": "None known.",
+   "who": {
+    "decides": "Workers, within what their earnings allow",
+    "pays": "Workers",
+    "maintains": "Workers",
+    "benefits": "Workers"
+   },
+   "equity": "Daily wage earners are least able to pause; women reported more protective practice than men.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-np-strat",
+     "text": "In a study of 356 outdoor workers across eight districts in five provinces of Nepal, common protective strategies included periodic breaks in the shade, drinking plenty of water and wearing hats or shawls to protect the head.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, theme 3",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "nepal-workers"
+     ]
+    },
+    {
+     "id": "c-np-wage",
+     "text": "Daily wage earners in particular struggled to take breaks or modify work hours because of economic constraints; a participant said that without a day's work there is no food in the evening.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, theme 3; discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "nepal-workers"
+     ]
+    },
+    {
+     "id": "c-np-women",
+     "text": "Compared with women, men had lower heat-protection practice scores.",
+     "status": "modelled",
+     "kind": "Modelled performance",
+     "outcome": "association",
+     "locator": "Results, regression",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "nepal-workers"
+     ]
+    }
+   ]
+  },
+  {
    "id": "terai-farm-hours",
    "title": "Umbrellas, shade and shifted hours among farmers in Nepal's Terai",
    "summary": "Farmers in Bardiya and Banke, in Nepal's Terai, almost all wore broad-brimmed hats or used umbrellas in the fields. Most heat-stressed farmers rested in shade and slowed down; about two-thirds had rescheduled working shifts, and over four in five wanted to work early morning and late evening on very hot days. Others cooled down with cold water, sheds or wet clothing.",
@@ -6339,7 +6487,8 @@
     "rest-breaks",
     "site-water-shade",
     "brickfield-rest",
-    "rickshaw-wet-towels"
+    "rickshaw-wet-towels",
+    "nepal-worker-shade"
    ]
   },
   {
@@ -6880,6 +7029,19 @@
    "design": "Cross-sectional survey",
    "licence": "CC BY-NC-ND",
    "limits": "Self-reported behaviour; associations, not effects."
+  },
+  {
+   "id": "nepal-workers",
+   "title": "Exploring outdoor workers' knowledge, attitudes, practices, and perceived risks of heatwaves in Nepal",
+   "publisher": "PLOS ONE",
+   "url": "https://doi.org/10.1371/journal.pone.0329557",
+   "doi": "10.1371/journal.pone.0329557",
+   "pmid": null,
+   "pmcid": "PMC12349071",
+   "published": "2025",
+   "design": "Cross-sectional mixed-methods study with 11 focus groups",
+   "licence": "CC BY 4.0",
+   "limits": "Self-reported practices."
   },
   {
    "id": "dhaka-informal",

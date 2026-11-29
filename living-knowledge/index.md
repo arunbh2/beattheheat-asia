@@ -5,7 +5,7 @@ updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
-> How people have learned to live with heat, and what enables those practices to protect people today. 46 documented practices from South and Southeast Asia, each with its evidence, limits and what it takes to keep it usable.
+> How people have learned to live with heat, and what enables those practices to protect people today. 47 documented practices from South and Southeast Asia, each with its evidence, limits and what it takes to keep it usable.
 
 Living Knowledge
 
@@ -24,7 +24,7 @@ Read this firstThis is a targeted evidence scan, not a systematic review, and it
 - [Neighbourhoods and shared spaces7 records](?domain=neighbourhood)
 - [Water and evaporative practices5 records](?domain=water)
 - [Food and diet4 records](?domain=food)
-- [Work and rest7 records](?domain=work)
+- [Work and rest8 records](?domain=work)
 - [Care and recovery3 records](?domain=care)
 - [Agriculture and livestock3 records](?domain=agriculture)
 
@@ -38,7 +38,7 @@ Read this firstThis is a targeted evidence scan, not a systematic review, and it
 - [Shade in shared spaces3 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shared-shade/)
 - [Shared drinking water2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shared-water/)
 - [Moving tasks out of the hottest hours3 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shifting-time/)
-- [Rest during work4 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/rest-breaks/)
+- [Rest during work5 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/rest-breaks/)
 - [Local ways of passing on heat warnings2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/local-warning/)
 - [Sleeping where it is coolest2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/cool-sleeping/)
 - [Keeping hydrated through hot days2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/keeping-hydrated/)
@@ -52,7 +52,7 @@ Read this firstThis is a targeted evidence scan, not a systematic review, and it
 
 ## Browse the practices
 
-46 practices with every claim checked against its source.
+47 practices with every claim checked against its source.
 
 Clothing and textilesTraditional or inherited practiceDry heatHumid heat
 
@@ -569,6 +569,18 @@ A trial protocol from rural Sindh describes how rural communities historically u
 Evidence Policy or plan statementAn author's interpretation, not evidence
 
 [Read the record](https://beattheheat.asia/living-knowledge/sindh-vernacular-retrofit/)
+
+Work and restLocal adaptationHumid heatDry heatAccess described: informal and outdoor workers, women and girls
+
+### [Shade breaks, water and head cloths among Nepal's outdoor workers](https://beattheheat.asia/living-knowledge/nepal-worker-shade/)
+
+Eight districts in five provinces
+
+Street vendors, farm workers, rickshaw drivers, labourers and service workers across eight districts of Nepal described taking breaks in the shade, drinking plenty of water and covering their heads with hats or shawls. Many said these were often not practical: daily wage earners struggled to take breaks or change hours because a day not worked is a day without food.
+
+Evidence Modelled performanceCommunity-reported practice
+
+[Read the record](https://beattheheat.asia/living-knowledge/nepal-worker-shade/)
 
 Agriculture and livestockLocal adaptationHumid heatAccess described: informal and outdoor workers
 

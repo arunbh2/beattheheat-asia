@@ -5268,7 +5268,7 @@
   "changed": "2026-11-19"
  },
  "/growing/": {
-  "hash": "10dcc9a6e97bfb49",
+  "hash": "51047d382f3de66d",
   "changed": "2026-11-29"
  },
  "/guide/": {
@@ -5488,7 +5488,7 @@
   "changed": "2026-11-29"
  },
  "/living-knowledge/": {
-  "hash": "0417fe86fbd0f1e8",
+  "hash": "7f20a27707ce9c4d",
   "changed": "2026-11-29"
  },
  "/living-knowledge/air-well-terrace/": {
@@ -5516,7 +5516,7 @@
   "changed": "2026-11-29"
  },
  "/living-knowledge/conditions/": {
-  "hash": "3da4119d01ca17e2",
+  "hash": "7fd556dedc7e0f25",
   "changed": "2026-11-29"
  },
  "/living-knowledge/cooking-timing/": {
@@ -5528,7 +5528,7 @@
   "changed": "2026-11-29"
  },
  "/living-knowledge/coverage/": {
-  "hash": "502733452c66c26a",
+  "hash": "69fbe80d3387f314",
   "changed": "2026-11-29"
  },
  "/living-knowledge/double-height-mud-house/": {
@@ -5588,7 +5588,7 @@
   "changed": "2026-11-29"
  },
  "/living-knowledge/family/rest-breaks/": {
-  "hash": "8860dbf6f58a92f4",
+  "hash": "69393d7730389827",
   "changed": "2026-11-29"
  },
  "/living-knowledge/family/seasonal-food/": {
@@ -5616,39 +5616,39 @@
   "changed": "2026-11-29"
  },
  "/living-knowledge/for/builders/": {
-  "hash": "f16846ed30d79c8e",
+  "hash": "ee74ea4e4cc687a6",
   "changed": "2026-11-29"
  },
  "/living-knowledge/for/community/": {
-  "hash": "67650063aa8b7f17",
+  "hash": "ee7299d9e83d881f",
   "changed": "2026-11-29"
  },
  "/living-knowledge/for/employers/": {
-  "hash": "80e9dc0bf34f9b27",
+  "hash": "4cee779ba1696796",
   "changed": "2026-11-29"
  },
  "/living-knowledge/for/funders/": {
-  "hash": "f67fce30184f85a2",
+  "hash": "1a0517b5c2b315b4",
   "changed": "2026-11-29"
  },
  "/living-knowledge/for/health/": {
-  "hash": "b105b29c1b2bcb68",
+  "hash": "b02f9c5c4173ac3e",
   "changed": "2026-11-29"
  },
  "/living-knowledge/for/local/": {
-  "hash": "e6c01d60b6c8c336",
+  "hash": "d1a937ffa1b3b3a1",
   "changed": "2026-11-29"
  },
  "/living-knowledge/for/research/": {
-  "hash": "0048f75d1d05dce8",
+  "hash": "3ee51527d3a3e0f7",
   "changed": "2026-11-29"
  },
  "/living-knowledge/for/schools/": {
-  "hash": "029379d2d37b7915",
+  "hash": "08bfa9af27ad5a1c",
   "changed": "2026-11-29"
  },
  "/living-knowledge/for/state/": {
-  "hash": "55bb9423da1e8c66",
+  "hash": "928c6a94157db9f1",
   "changed": "2026-11-29"
  },
  "/living-knowledge/home-remedies/": {
@@ -5700,12 +5700,16 @@
   "changed": "2026-11-29"
  },
  "/living-knowledge/method/": {
-  "hash": "3c58871b7234329e",
+  "hash": "c72986cc055e1788",
   "changed": "2026-11-29"
  },
  "/living-knowledge/neighbour-warnings/": {
   "hash": "1638d0ea0c08aa6c",
   "changed": "2026-11-29"
+ },
+ "/living-knowledge/nepal-worker-shade/": {
+  "hash": "abb03a9e2c40b41b",
+  "changed": "2026-10-01"
  },
  "/living-knowledge/plan-homemade-drinks/": {
   "hash": "8dbd6b1e8f97a9ea",

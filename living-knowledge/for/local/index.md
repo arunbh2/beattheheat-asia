@@ -273,6 +273,12 @@ Ask in procurement for measured indoor temperatures and maintenance plans; invol
 
 Homes and buildings · Evidence: Policy or plan statement; An author's interpretation, not evidence · Depends on: Needs the owner of the building or land; needs some water · Documented in Pakistan
 
+- [Shade breaks, water and head cloths among Nepal's outdoor workers](https://beattheheat.asia/living-knowledge/nepal-worker-shade/)
+
+Shift public works hours on heat alerts, as some villages already do; keep transport running early and late.
+
+Work and rest · Evidence: Modelled performance; Community-reported practice · Depends on: Anyone can do it; needs little water · Documented in Nepal
+
 - [Umbrellas, shade and shifted hours among farmers in Nepal's Terai](https://beattheheat.asia/living-knowledge/terai-farm-hours/)
 
 Provide water points for animals and people in rural areas.

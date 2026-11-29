@@ -150,14 +150,14 @@ Why it matters our readingEarthen water pots, mud and thatch roofs, cooking at t
 - Cool by design
 - Heat action plans
 
-ReviewA targeted evidence scan, not a systematic review: logged searches of Europe PMC and Crossref by domain and region, official pages from WHO, UNICEF, UNFPA and the World Bank, and five seed sources appraised one by one. Twenty-eight sources were checked on GitHub; three abstracts were read through Crossref after journal pages refused the checker, and all 53 claims passed. No community, organisation or expert was contacted, and an attribution in the brief could not be verified and was left out.. 28 checked · 29 confirmed · 4 not confirmed, each recorded.
+ReviewA targeted evidence scan, not a systematic review: logged searches of Europe PMC and Crossref by domain and region, official pages from WHO, UNICEF, UNFPA and the World Bank, and five seed sources appraised one by one. Twenty-eight sources were checked on GitHub; three abstracts were read through Crossref after journal pages refused the checker, and all 53 claims passed. No community, organisation or expert was contacted, and an attribution in the brief could not be verified and was left out.. 28 checked · 30 confirmed · 3 not confirmed, each recorded.
 
 What it took to add this
 
 - **The question.** What would allow a valuable local practice to remain usable as heat intensifies, and who needs to support that?
 - **The search.** 28 sources were gathered for checking.
 
-- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 29 confirmed, and 4 could not be (1 blocked automated reading, 2 did not respond, 1 did not show the expected text).
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 30 confirmed, and 3 could not be (1 blocked automated reading, 1 did not respond, 1 did not show the expected text).
 - **What we set aside.** 51 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Local-language searches; traditional houses in Malaysia, Indonesia and the Philippines in journals not read in full; measured effects of any local practice on people's heat strain; findings on women's adaptation in pregnancy; community and expert review.
