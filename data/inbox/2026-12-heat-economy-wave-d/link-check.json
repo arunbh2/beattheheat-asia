@@ -1,0 +1,49 @@
+{
+ "_terms": {
+  "https://researchonline.lse.ac.uk/id/eprint/138979/1/Parametric_Insurance_in_India.pdf": {
+   "covered the insurance premiums of 21,000 of SEWA members": true,
+   "did not trigger any payouts, despite the fact that 2023 was the second-warmest year on record": true,
+   "every participant received a payment of INR 400": true,
+   "46,339 people (92% of participants) receiving payouts that ranged from INR 151 to INR 1,651": true,
+   "In 2025, the programme was scaled up to cover 250,000 women": true,
+   "insurance premiums may not be affordable to beneficiaries": true
+  },
+  "https://journals.plos.org/climate/article/file?id=10.1371/journal.pclm.0000484&type=printable": {
+   "India lacks a concrete financial architecture to combat extreme heat": true,
+   "currently does not include heatwaves in the list of disasters that are eligible for assistance": true,
+   "funding up to 10 percent of the State Disaster Response Funds": true,
+   "low availability of flexible financing": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10972753/fullTextXML": {
+   "indirect losses due to economic disruptions cascading through supply chains": true,
+   "total GDP losses in 2060 are 0.8% under SSP 119, 2.0% under SSP 245 and 3.9% under SSP 585": true,
+   "labour productivity loss in West Africa and Southeast Asia": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12508443/fullTextXML": {
+   "electricity demand hit its highest level in 38 years due to high temperatures": false,
+   "blackouts of up to eight hours a day in some regions": false
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13700232/fullTextXML": {
+   "Every flood or heatwave brings new losses": true,
+   "did not compensate for lost income or broader economic disruption": true,
+   "support comes only every three months": true,
+   "If heatwaves damaged their sewing machine or handcart, they should get help to replace those items": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13173611/fullTextXML": {
+   "We identified these strategies in 10 HAPs and zero SAPCCs": false,
+   "representing 24% of total strategies": false
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13581488/fullTextXML": {
+   "Heat-related labor losses reached 5.3% of global work hours": true,
+   "US$671 billion in 2020": true,
+   "Only 27% of World Health Organization (WHO) member States report fully funded health adaptation plans": true
+  }
+ },
+ "https://researchonline.lse.ac.uk/id/eprint/138979/1/Parametric_Insurance_in_India.pdf": "OK",
+ "https://journals.plos.org/climate/article/file?id=10.1371/journal.pclm.0000484&type=printable": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10972753/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12508443/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13700232/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13173611/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13581488/fullTextXML": "OK"
+}
