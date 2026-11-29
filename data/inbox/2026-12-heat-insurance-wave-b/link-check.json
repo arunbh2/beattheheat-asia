@@ -1,0 +1,84 @@
+{
+ "_terms": {
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6472668/fullTextXML": {
+   "index insurance pilot program in Bogra district in northwestern Bangladesh during the 2013 monsoon season": true,
+   "based on the number of consecutive dry days that were observed during the monsoon season": true,
+   "we find demand to be fairly price elastic, with discounts significantly more successful in stimulating demand than rebates": true,
+   "unless there was at least a 23 percent discount on the actuarially-fair cost of insurance, or a 40 percent rebate": true,
+   "led to a roughly 8 percent increase in boro rice production": true,
+   "Payouts were made in November 2013": true,
+   "the farmer experiences a loss and receives no insurance payout because it is not a loss that is reflected by the index": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7821195/fullTextXML": {
+   "We find that farmers who primarily cultivate rice during the monsoon season have a significantly higher WTP for insurance policies with loss assessments based on remote sensing": true,
+   "between prompt payments (generally requiring less individually specific assessment of losses) and basis risk": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4862443/fullTextXML": {
+   "433 male and female farmers living on a climate change vulnerable coastal island in Bangladesh": true,
+   "level of trust in insurance institutions and financial literacy were the key factors driving the heterogeneous preferences observed between men and women": true,
+   "Bundled weather-index insurance-savings disinterest women": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9207985/fullTextXML": {
+   "where a plot of land is too far from the physical weather station where a given weather index is measured": false,
+   "can be influenced by the spatial resolution of the satellite images": false
+  },
+  "https://power.larc.nasa.gov/docs/methodology/": {
+   "GEOS 5.12.4 near-real time products": true,
+   "Modern Era Retrospective-Analysis for Research and Applications": true,
+   "½° latitude by ⅝° longitude for the meteorological data sets": true,
+   "MERRA-2 data spans the time period from 1981 to within several months of real time": true,
+   "data covers the time period from the end of the MERRA-2 data stream to within several days of real time": true,
+   "The uncertainty estimates are based upon comparisons with surface measurements": true
+  },
+  "https://www.ecmwf.int/en/era5-land": {
+   "replay of the land component of the ERA5 climate reanalysis": false,
+   "available for public use for the period from 1950 to 5 days before the current date": true,
+   "~9km grid spacing": true,
+   "ERA5-Land provides hourly high resolution information of surface variables": true
+  },
+  "https://confluence.ecmwf.int/display/CKB/ERA5-Land%3A+data+documentation": {
+   "ERA5-Land runs at enhanced resolution (9 km vs 31 km in ERA5)": true,
+   "Uncertainty information can currently be used from the reduced resolution ten member ensemble (EDA) of ERA5": true
+  },
+  "https://www.chc.ucsb.edu/data/chirts-era5": {
+   "data set of daily maximum and minimum temperatures, heat index, and wet bulb globe temperature which we refer to as CHIRTS-ERA5": true,
+   "The spatial scale of CHIRTSmax is approximately 5km by 5km": true,
+   "Climate Hazards Center Infrared Temperature with Stations (CHIRTS) product (1983-2016)": true,
+   "regularly updated (5-day latency) ERA5": true
+  },
+  "https://irdai.gov.in/documents/37343/993134/IRDAN126MP0001V01202122.pdf/983e1d29-6b0b-c8a2-696c-0fbc5741fbc6?version=1.1&t=1668849585934&download=true": {
+   "Agriculture Insurance Company of India": true,
+   "LAGHU FASAL KAWACH Micro-Insurance Product": true,
+   "Gridded Temperature Data uses a Grid of 0.5 x 0.5 Degrees": true,
+   "Reference Weather Station Automated Weather Station IMD Gridded data": true,
+   "UIN: IRDAN126MP0001V01202122": true,
+   "cover and indemnify the insured against pecuniary loss due to crop damage, on account of adverse weather conditions": true,
+   "recorded as per weather data above the trigger level consecutively": true,
+   "The sum of deviations in daily actual maximum temperature recorded as per weather data above the trigger level": true,
+   "claims will be settled on weather data": true,
+   "the claim payment will be made through online mode": true,
+   "Grievance Redressal Mechanism": true
+  },
+  "https://irdai.gov.in/documents/37343/365561/Committee+to+study+and+recommend+on+Bima+Vahak+and+Bima+Vistaar.pdf/cf497b00-e07b-bf5a-66ae-66121b20b340?version=1.0&t=1666367987308&download=true": {
+   "Date: 21.10.2022": true,
+   "affordable, accessible and comprehensive cover for rural population, on benefit based / parametric structure": true,
+   "Ref No: IRDAI/LIFE/ORD/MISC/223/10/2022": true,
+   "may submit its report to Chairman, IRDAI within a period of 21 days": true
+  },
+  "https://irdai.gov.in/documents/37343/379608/Inter-operable+Regulatory+Sandbox+FAQs.pdf/e4b43803-a2d9-fbab-39b4-05fb9a4f3892?version=2.0&t=1759735396962&download=true": {
+   "live testing of new products or services in a controlled/test regulatory environment": true,
+   "for the limited purpose of the testing": true
+  }
+ },
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6472668/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7821195/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4862443/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9207985/fullTextXML": "FAIL",
+ "https://power.larc.nasa.gov/docs/methodology/": "OK",
+ "https://www.ecmwf.int/en/era5-land": "OK",
+ "https://confluence.ecmwf.int/display/CKB/ERA5-Land%3A+data+documentation": "OK",
+ "https://www.chc.ucsb.edu/data/chirts-era5": "OK",
+ "https://irdai.gov.in/documents/37343/993134/IRDAN126MP0001V01202122.pdf/983e1d29-6b0b-c8a2-696c-0fbc5741fbc6?version=1.1&t=1668849585934&download=true": "OK",
+ "https://irdai.gov.in/documents/37343/365561/Committee+to+study+and+recommend+on+Bima+Vahak+and+Bima+Vistaar.pdf/cf497b00-e07b-bf5a-66ae-66121b20b340?version=1.0&t=1666367987308&download=true": "OK",
+ "https://irdai.gov.in/documents/37343/379608/Inter-operable+Regulatory+Sandbox+FAQs.pdf/e4b43803-a2d9-fbab-39b4-05fb9a4f3892?version=2.0&t=1759735396962&download=true": "OK"
+}

@@ -103,7 +103,8 @@
    "data covers the time period from the end of the MERRA-2 data stream to within several days of real time",
    "The uncertainty estimates are based upon comparisons with surface measurements"
   ],
-  "note": "Staged from heat insurance research wave B to check the source holds these terms before any record rests on it. Not published from the inbox."
+  "note": "Staged from heat insurance research wave B to check the source holds these terms before any record rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261104184829/https://power.larc.nasa.gov/docs/methodology/"
  },
  {
   "id": "hi-b-era5-land",
@@ -121,7 +122,8 @@
    "~9km grid spacing",
    "ERA5-Land provides hourly high resolution information of surface variables"
   ],
-  "note": "Staged from heat insurance research wave B to check the source holds these terms before any record rests on it. Not published from the inbox."
+  "note": "Staged from heat insurance research wave B to check the source holds these terms before any record rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261012132242/https://www.ecmwf.int/en/era5-land"
  },
  {
   "id": "hi-b-era5-land-doc",
@@ -137,7 +139,8 @@
    "ERA5-Land runs at enhanced resolution (9 km vs 31 km in ERA5)",
    "Uncertainty information can currently be used from the reduced resolution ten member ensemble (EDA) of ERA5"
   ],
-  "note": "Staged from heat insurance research wave B to check the source holds these terms before any record rests on it. Not published from the inbox."
+  "note": "Staged from heat insurance research wave B to check the source holds these terms before any record rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260608132149/https://confluence.ecmwf.int/display/CKB/ERA5-Land%3A+data+documentation"
  },
  {
   "id": "hi-b-chirts-era5",
@@ -155,7 +158,8 @@
    "Climate Hazards Center Infrared Temperature with Stations (CHIRTS) product (1983-2016)",
    "regularly updated (5-day latency) ERA5"
   ],
-  "note": "Staged from heat insurance research wave B to check the source holds these terms before any record rests on it. Not published from the inbox."
+  "note": "Staged from heat insurance research wave B to check the source holds these terms before any record rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260921113001/https://chc.ucsb.edu/data/chirts-era5"
  },
  {
   "id": "hi-b-aic-lfk",
@@ -180,7 +184,8 @@
    "the claim payment will be made through online mode",
    "Grievance Redressal Mechanism"
   ],
-  "note": "Staged from heat insurance research wave B to check the source holds these terms before any record rests on it. Not published from the inbox."
+  "note": "Staged from heat insurance research wave B to check the source holds these terms before any record rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20240916164254/https://irdai.gov.in/documents/37343/993134/IRDAN126MP0001V01202122.pdf/983e1d29-6b0b-c8a2-696c-0fbc5741fbc6?version=1.1&t=1668849585934&download=true"
  },
  {
   "id": "hi-b-irdai-bima-vistaar",
@@ -198,7 +203,8 @@
    "Ref No: IRDAI/LIFE/ORD/MISC/223/10/2022",
    "may submit its report to Chairman, IRDAI within a period of 21 days"
   ],
-  "note": "Staged from heat insurance research wave B to check the source holds these terms before any record rests on it. Not published from the inbox."
+  "note": "Staged from heat insurance research wave B to check the source holds these terms before any record rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20250402120236/https://irdai.gov.in/documents/37343/365561/Committee+to+study+and+recommend+on+Bima+Vahak+and+Bima+Vistaar.pdf/cf497b00-e07b-bf5a-66ae-66121b20b340?version=1.0&t=1666367987308&download=true"
  },
  {
   "id": "hi-b-irdai-sandbox-faq",
