@@ -1,0 +1,46 @@
+{
+ "_terms": {
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13570764/fullTextXML": {
+   "continuing work to avoid wage loss": true,
+   "approximately 72% of this exposure": true,
+   "only 7% of global labour compensation": true,
+   "fail to provide income support when work must be halted due to heat": true,
+   "very few brands have detailed policies or financing for heat adaptation in their supplier codes of conduct": true,
+   "rarely earmark resources for workplace cooling infrastructure or social protection": true,
+   "South Asia is expected to lose more than 5% of working hours in some countries": true,
+   "470 billion labour hours were lost globally in agriculture in 2021": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13527680/fullTextXML": {
+   "who cannot stop work without losing income": true,
+   "relying only on obligations placed on formal employers will leave many exposed informal workers outside protection": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13249586/fullTextXML": {
+   "Limited access to water and toilets led to deliberate fluid restriction": true,
+   "to maintain productivity and avoid wage loss": true,
+   "resulting in immediate loss of household income": true,
+   "nearly one quarter of its gross domestic product": true,
+   "limited political and regulatory incentive to enforce stringent occupational protections": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10662533/fullTextXML": {
+   "none of these factories offered any risk allowance for sickness due to increased heat": true,
+   "More than three-quarters of the respondents (78%) became sick because of increased heat while working": true,
+   "But if we take leave they cut down our salary": true,
+   "(about 59%)": true,
+   "no extra fan/ air conditioning facility": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12688029/fullTextXML": {
+   "India and Cambodia reaching approximately 11% of annual hours compromised": true,
+   "8.22% reduction in labor productivity": true
+  },
+  "https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work/faqs-on-heat-stress-measures-for-outdoor-work": {
+   "considered paid working hours": true,
+   "a minimum rest break of 10 minutes is required every hour": true
+  }
+ },
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13570764/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13527680/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13249586/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10662533/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12688029/fullTextXML": "OK",
+ "https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work/faqs-on-heat-stress-measures-for-outdoor-work": "OK"
+}
