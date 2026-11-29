@@ -175,12 +175,29 @@
    "outdoor air temperature peak is 36.8": true,
    "indoor peak temperature on the 1st floor reached 32": true,
    "Hobo": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13381582/fullTextXML": {
+   "320 construction and welding workers": true,
+   "taking regular breaks": true,
+   "wearing loose clothing": true,
+   "planning work during cooler hours": true,
+   "9.49": true,
+   "welding tasks are often tied to fixed locations, equipment, and safety requirements that may limit movement and adaptive options": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12349071/fullTextXML": {
+   "356 outdoor workers": true,
+   "43% had heard of heatwaves": true,
+   "eight districts in five provinces of Nepal": true,
+   "Common protective strategies included taking periodic breaks in the shade, drinking plenty of water, wearing hats or shawls to protect their heads": false,
+   "Daily wage earners, in particular, struggled to take breaks or modify work hours due to economic constraints": false,
+   "If we do not work during the day, we will not have food in the evening": false,
+   "Compared to females, males had lesser practices of heat protection": false
   }
  },
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13329950/fullTextXML": "OK",
  "https://www.internationaljournalssrg.org/IJCE/2025/Volume12-Issue8/IJCE-V12I8P105.pdf": "OK",
  "https://niua.in/intranet/sites/default/files/2853.pdf": "OK",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11549107/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11549107/fullTextXML": "OK",
  "https://heathealth.info/wp-content/uploads/MHT-Churu-Heat-Action-Plan-compressed.pdf": "OK",
  "https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health": "OK",
  "https://www.unicef.org/asia-pacific/stories/heat-wave-safety-tips": "OK",
@@ -207,5 +224,7 @@
  "https://www.ghcf.co.in/wp-content/uploads/2026/06/GHCF-2026_Proceedings_web-optimised.pdf": "OK",
  "https://api.crossref.org/works/10.3390/su13010201": "OK",
  "https://api.crossref.org/works/10.46610/joidrp.2023.v08i02.001": "OK",
- "https://api.crossref.org/works/10.58631/injurity.v3i2.180": "OK"
+ "https://api.crossref.org/works/10.58631/injurity.v3i2.180": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13381582/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12349071/fullTextXML": "FAIL"
 }
