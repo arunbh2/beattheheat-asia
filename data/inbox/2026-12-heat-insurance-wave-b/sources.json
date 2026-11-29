@@ -1,0 +1,219 @@
+[
+ {
+  "id": "hi-b-bd-hybrid-rct",
+  "type": "source",
+  "title": "Ex ante and ex post effects of hybrid index insurance in Bangladesh",
+  "publisher": "Journal of Development Economics",
+  "year": 2019,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6472668/fullTextXML",
+  "kind": "study",
+  "where": "Bangladesh",
+  "licence": "open access in Europe PMC; licence not recorded here",
+  "expect": [
+   "index insurance pilot program in Bogra district in northwestern Bangladesh during the 2013 monsoon season",
+   "based on the number of consecutive dry days that were observed during the monsoon season",
+   "we find demand to be fairly price elastic, with discounts significantly more successful in stimulating demand than rebates",
+   "unless there was at least a 23 percent discount on the actuarially-fair cost of insurance, or a 40 percent rebate",
+   "led to a roughly 8 percent increase in boro rice production",
+   "Payouts were made in November 2013",
+   "the farmer experiences a loss and receives no insurance payout because it is not a loss that is reflected by the index"
+  ],
+  "pmcid": "PMC6472668",
+  "copies": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6472668/"
+  ],
+  "note": "Staged from heat insurance research wave B to check the source holds these terms before any record rests on it. Not published from the inbox."
+ },
+ {
+  "id": "hi-b-in-crop-wtp",
+  "type": "source",
+  "title": "Demand for Crop Insurance in Developing Countries: New Evidence from India",
+  "publisher": "Journal of Agricultural Economics",
+  "year": 2020,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7821195/fullTextXML",
+  "kind": "study",
+  "where": "India",
+  "licence": "open access in Europe PMC; licence not recorded here",
+  "expect": [
+   "We find that farmers who primarily cultivate rice during the monsoon season have a significantly higher WTP for insurance policies with loss assessments based on remote sensing",
+   "between prompt payments (generally requiring less individually specific assessment of losses) and basis risk"
+  ],
+  "pmcid": "PMC7821195",
+  "copies": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7821195/"
+  ],
+  "note": "Staged from heat insurance research wave B to check the source holds these terms before any record rests on it. Not published from the inbox."
+ },
+ {
+  "id": "hi-b-bd-gender-wii",
+  "type": "source",
+  "title": "The influence of gender and product design on farmers' preferences for weather-indexed crop insurance",
+  "publisher": "Global Environmental Change",
+  "year": 2016,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4862443/fullTextXML",
+  "kind": "study",
+  "where": "Bangladesh",
+  "licence": "open access in Europe PMC; licence not recorded here",
+  "expect": [
+   "433 male and female farmers living on a climate change vulnerable coastal island in Bangladesh",
+   "level of trust in insurance institutions and financial literacy were the key factors driving the heterogeneous preferences observed between men and women",
+   "Bundled weather-index insurance-savings disinterest women"
+  ],
+  "pmcid": "PMC4862443",
+  "copies": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4862443/"
+  ],
+  "note": "Staged from heat insurance research wave B to check the source holds these terms before any record rests on it. Not published from the inbox."
+ },
+ {
+  "id": "hi-b-microinsurance-review",
+  "type": "source",
+  "title": "Waiting for the market? Microinsurance and development as anticipatory marketization",
+  "publisher": "Environment and Planning A",
+  "year": 2022,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9207985/fullTextXML",
+  "kind": "review",
+  "where": "Global",
+  "licence": "open access in Europe PMC; licence not recorded here",
+  "expect": [
+   "where a plot of land is too far from the physical weather station where a given weather index is measured",
+   "can be influenced by the spatial resolution of the satellite images"
+  ],
+  "pmcid": "PMC9207985",
+  "copies": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9207985/"
+  ],
+  "note": "Staged from heat insurance research wave B to check the source holds these terms before any record rests on it. Not published from the inbox."
+ },
+ {
+  "id": "hi-b-nasa-power",
+  "type": "source",
+  "title": "POWER Data Methodology",
+  "publisher": "NASA Prediction Of Worldwide Energy Resources (POWER)",
+  "year": 2026,
+  "url": "https://power.larc.nasa.gov/docs/methodology/",
+  "kind": "data documentation",
+  "where": "Global",
+  "licence": "not found",
+  "expect": [
+   "GEOS 5.12.4 near-real time products",
+   "Modern Era Retrospective-Analysis for Research and Applications",
+   "½° latitude by ⅝° longitude for the meteorological data sets",
+   "MERRA-2 data spans the time period from 1981 to within several months of real time",
+   "data covers the time period from the end of the MERRA-2 data stream to within several days of real time",
+   "The uncertainty estimates are based upon comparisons with surface measurements"
+  ],
+  "note": "Staged from heat insurance research wave B to check the source holds these terms before any record rests on it. Not published from the inbox."
+ },
+ {
+  "id": "hi-b-era5-land",
+  "type": "source",
+  "title": "ERA5-Land",
+  "publisher": "European Centre for Medium-Range Weather Forecasts (ECMWF)",
+  "year": 2026,
+  "url": "https://www.ecmwf.int/en/era5-land",
+  "kind": "data documentation",
+  "where": "Global",
+  "licence": "not found",
+  "expect": [
+   "replay of the land component of the ERA5 climate reanalysis",
+   "available for public use for the period from 1950 to 5 days before the current date",
+   "~9km grid spacing",
+   "ERA5-Land provides hourly high resolution information of surface variables"
+  ],
+  "note": "Staged from heat insurance research wave B to check the source holds these terms before any record rests on it. Not published from the inbox."
+ },
+ {
+  "id": "hi-b-era5-land-doc",
+  "type": "source",
+  "title": "ERA5-Land: data documentation",
+  "publisher": "Copernicus Knowledge Base, ECMWF",
+  "year": 2026,
+  "url": "https://confluence.ecmwf.int/display/CKB/ERA5-Land%3A+data+documentation",
+  "kind": "data documentation",
+  "where": "Global",
+  "licence": "not found",
+  "expect": [
+   "ERA5-Land runs at enhanced resolution (9 km vs 31 km in ERA5)",
+   "Uncertainty information can currently be used from the reduced resolution ten member ensemble (EDA) of ERA5"
+  ],
+  "note": "Staged from heat insurance research wave B to check the source holds these terms before any record rests on it. Not published from the inbox."
+ },
+ {
+  "id": "hi-b-chirts-era5",
+  "type": "source",
+  "title": "CHIRTS-ERA5",
+  "publisher": "Climate Hazards Center, UC Santa Barbara",
+  "year": 2026,
+  "url": "https://www.chc.ucsb.edu/data/chirts-era5",
+  "kind": "data documentation",
+  "where": "Quasi-global",
+  "licence": "not found",
+  "expect": [
+   "data set of daily maximum and minimum temperatures, heat index, and wet bulb globe temperature which we refer to as CHIRTS-ERA5",
+   "The spatial scale of CHIRTSmax is approximately 5km by 5km",
+   "Climate Hazards Center Infrared Temperature with Stations (CHIRTS) product (1983-2016)",
+   "regularly updated (5-day latency) ERA5"
+  ],
+  "note": "Staged from heat insurance research wave B to check the source holds these terms before any record rests on it. Not published from the inbox."
+ },
+ {
+  "id": "hi-b-aic-lfk",
+  "type": "source",
+  "title": "Laghu Fasal Kawach Micro-Insurance Product: policy wording (UIN IRDAN126MP0001V01202122)",
+  "publisher": "Agriculture Insurance Company of India, as filed on the IRDAI website",
+  "year": 2022,
+  "url": "https://irdai.gov.in/documents/37343/993134/IRDAN126MP0001V01202122.pdf/983e1d29-6b0b-c8a2-696c-0fbc5741fbc6?version=1.1&t=1668849585934&download=true",
+  "kind": "policy wording",
+  "where": "India",
+  "licence": "not found",
+  "expect": [
+   "Agriculture Insurance Company of India",
+   "LAGHU FASAL KAWACH Micro-Insurance Product",
+   "Gridded Temperature Data uses a Grid of 0.5 x 0.5 Degrees",
+   "Reference Weather Station Automated Weather Station IMD Gridded data",
+   "UIN: IRDAN126MP0001V01202122",
+   "cover and indemnify the insured against pecuniary loss due to crop damage, on account of adverse weather conditions",
+   "recorded as per weather data above the trigger level consecutively",
+   "The sum of deviations in daily actual maximum temperature recorded as per weather data above the trigger level",
+   "claims will be settled on weather data",
+   "the claim payment will be made through online mode",
+   "Grievance Redressal Mechanism"
+  ],
+  "note": "Staged from heat insurance research wave B to check the source holds these terms before any record rests on it. Not published from the inbox."
+ },
+ {
+  "id": "hi-b-irdai-bima-vistaar",
+  "type": "source",
+  "title": "Order: Committee to study and recommend on Bima Vahak and Bima Vistaar (21 October 2022)",
+  "publisher": "Insurance Regulatory and Development Authority of India (IRDAI)",
+  "year": 2022,
+  "url": "https://irdai.gov.in/documents/37343/365561/Committee+to+study+and+recommend+on+Bima+Vahak+and+Bima+Vistaar.pdf/cf497b00-e07b-bf5a-66ae-66121b20b340?version=1.0&t=1666367987308&download=true",
+  "kind": "regulator order",
+  "where": "India",
+  "licence": "not found",
+  "expect": [
+   "Date: 21.10.2022",
+   "affordable, accessible and comprehensive cover for rural population, on benefit based / parametric structure",
+   "Ref No: IRDAI/LIFE/ORD/MISC/223/10/2022",
+   "may submit its report to Chairman, IRDAI within a period of 21 days"
+  ],
+  "note": "Staged from heat insurance research wave B to check the source holds these terms before any record rests on it. Not published from the inbox."
+ },
+ {
+  "id": "hi-b-irdai-sandbox-faq",
+  "type": "source",
+  "title": "Inter-operable Regulatory Sandbox: FAQs",
+  "publisher": "IRDAI website (inter-regulator initiative; enquiries to the Reserve Bank of India)",
+  "year": 2025,
+  "url": "https://irdai.gov.in/documents/37343/379608/Inter-operable+Regulatory+Sandbox+FAQs.pdf/e4b43803-a2d9-fbab-39b4-05fb9a4f3892?version=2.0&t=1759735396962&download=true",
+  "kind": "regulator guidance",
+  "where": "India",
+  "licence": "not found",
+  "expect": [
+   "live testing of new products or services in a controlled/test regulatory environment",
+   "for the limited purpose of the testing"
+  ],
+  "note": "Staged from heat insurance research wave B to check the source holds these terms before any record rests on it. Not published from the inbox."
+ }
+]

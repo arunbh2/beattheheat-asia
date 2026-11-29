@@ -1,0 +1,1849 @@
+{
+ "wave": "a",
+ "note": "Heat insurance research wave A (insurers, reinsurers, insurtech, brokers, evaluators). Draft records for review: every value that is not \"not disclosed\", \"not found\" or \"not applicable\" rests on a claim with that field, and every claim names a staged source (data/inbox/2026-12-heat-insurance-wave-a/) and the exact terms the checker looks for there. Nothing here is published until verify-sources.yml finds every term and a person approves. Existing schemes in research/2026-10/riskfin are not repeated: new evidence for them is in `evidence`, keyed by riskfin id.",
+ "searched": "2026-11-29",
+ "organisations": [
+  {
+   "id": "org-swiss-re",
+   "name": "Swiss Re",
+   "kind": "reinsurer",
+   "countries": [
+    "India"
+   ],
+   "url": "https://www.swissre.com/our-business/public-sector-solutions/case-studies/india-extreme-heat-cover.html",
+   "riskfin_actor": "swiss_re",
+   "claims": [
+    {
+     "text": "Swiss Re co-designed the heat cover of the Women's Climate Shock and Insurance and Livelihoods Initiative (WCS) in India with ICICI Lombard, as Swiss Re describes it.",
+     "source": "hi-a-sr-wcs-case",
+     "terms": [
+      "co-designed by Swiss Re and ICICI Lombard"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "org-icici-lombard",
+   "name": "ICICI Lombard General Insurance",
+   "kind": "insurer",
+   "countries": [
+    "India"
+   ],
+   "url": "not found",
+   "riskfin_actor": "icici_lombard",
+   "claims": [
+    {
+     "text": "ICICI Lombard co-designed the WCS heat cover with Swiss Re, as Swiss Re describes it.",
+     "source": "hi-a-sr-wcs-case",
+     "terms": [
+      "co-designed by Swiss Re and ICICI Lombard"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "org-howden-foundation",
+   "name": "Howden Foundation",
+   "kind": "funder",
+   "countries": [
+    "India"
+   ],
+   "url": "https://www.howdengroupholdings.com/insights/pioneering-initiative-protects-women-workers-in-india-during-record-breaking-heatwave",
+   "riskfin_actor": "not found",
+   "claims": [
+    {
+     "text": "The Howden Foundation funded a financial product that pays low-income workers in India when temperatures reach 40°C, as the Howden group describes it.",
+     "source": "hi-a-howden-wcs",
+     "terms": [
+      "The Howden Foundation funds a new financial product that pays low-income workers when temperatures hit 40°C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "org-howden-brokers-india",
+   "name": "Howden Insurance Brokers Limited (India)",
+   "kind": "broker",
+   "countries": [
+    "India"
+   ],
+   "url": "not found",
+   "riskfin_actor": "howden_india",
+   "claims": [
+    {
+     "text": "Howden Insurance Brokers Limited took part in the 2024 Mahila Housing Trust heat cover with Go Digit and CelsiusPro, as reported by Reinsurance News.",
+     "source": "hi-a-rn-celsiuspro",
+     "terms": [
+      "in collaboration with Mahila Housing Trust, Howden Insurance Brokers Limited, and Go Digit General Insurance"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "org-go-digit",
+   "name": "Go Digit General Insurance",
+   "kind": "insurer",
+   "countries": [
+    "India"
+   ],
+   "url": "not found",
+   "riskfin_actor": "go_digit",
+   "claims": [
+    {
+     "text": "Go Digit General Insurance took part in the 2024 Mahila Housing Trust heat cover, as reported by Reinsurance News.",
+     "source": "hi-a-rn-celsiuspro",
+     "terms": [
+      "in collaboration with Mahila Housing Trust, Howden Insurance Brokers Limited, and Go Digit General Insurance"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "org-celsiuspro",
+   "name": "CelsiusPro (with its Global Parametrics team)",
+   "kind": "data-and-structuring",
+   "countries": [
+    "India",
+    "Global"
+   ],
+   "url": "https://www.celsiuspro.com/parametric-insurance-toolkit",
+   "riskfin_actor": "global_parametrics",
+   "claims": [
+    {
+     "text": "The 2024 Mahila Housing Trust heat cover was managed by CelsiusPro's Global Parametrics team, as reported by Reinsurance News.",
+     "source": "hi-a-rn-celsiuspro",
+     "terms": [
+      "managed by CelsiusPro's Global Parametrics team"
+     ]
+    },
+    {
+     "text": "CelsiusPro's parametric toolkit lists a heat day index based on daily maximum temperature.",
+     "source": "hi-a-celsiuspro-toolkit",
+     "terms": [
+      "Heat Day (Tmax)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "org-mht",
+   "name": "Mahila Housing Trust (MHT)",
+   "kind": "community-organisation",
+   "countries": [
+    "India"
+   ],
+   "url": "not found",
+   "riskfin_actor": "mahila_housing_trust",
+   "claims": [
+    {
+     "text": "Mahila Housing Trust implements a parametric heat insurance programme for women informal workers in Delhi, as reported by Down To Earth in May 2026.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "The programme is being implemented by Mahila Housing Trust (MHT), a grassroots development group"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "org-vimosewa",
+   "name": "VimoSEWA (SEWA's insurance cooperative)",
+   "kind": "cooperative-insurer-or-distributor",
+   "countries": [
+    "India"
+   ],
+   "url": "https://sewafederation.org/wp-content/uploads/2026/03/Research_Parametric-Insurance-by-VimoSEWA.pdf",
+   "riskfin_actor": "national_insurance_vimosewa_cooperative_ltd",
+   "claims": [
+    {
+     "text": "VimoSEWA covered 2,421 members under extreme heat insurance and 492 under heavy rain insurance in its 2024 pilot, as the SEWA Cooperative Federation report records.",
+     "source": "hi-a-vimosewa-report",
+     "terms": [
+      "2,421 members under the extreme heat insurance and 492 under the heavy rain insurance"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "org-ibisa",
+   "name": "IBISA Network",
+   "kind": "insurtech",
+   "countries": [
+    "India"
+   ],
+   "url": "https://www.ibisa.network/en/blog/ushma-kavach-a-climate-resilient-shield-for-indias-dairy-farmers",
+   "riskfin_actor": "ibisa_network",
+   "claims": [
+    {
+     "text": "IBISA Network is named as one of VimoSEWA's insurtech partners in co-creating its parametric products.",
+     "source": "hi-a-vimosewa-report",
+     "terms": [
+      "Insurtech partners- IBISA Network and AXA Climate"
+     ]
+    },
+    {
+     "text": "IBISA states that Ushma Kavach, a heat cover for dairy farmers, launched in February 2024.",
+     "source": "hi-a-ibisa-ushma",
+     "terms": [
+      "Launched in February 2024"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "org-axa-climate",
+   "name": "AXA Climate",
+   "kind": "insurtech",
+   "countries": [
+    "India"
+   ],
+   "url": "not found",
+   "riskfin_actor": "axa_climate",
+   "claims": [
+    {
+     "text": "AXA Climate is named as one of VimoSEWA's insurtech partners in co-creating its parametric products.",
+     "source": "hi-a-vimosewa-report",
+     "terms": [
+      "Insurtech partners- IBISA Network and AXA Climate"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "org-cra-hera",
+   "name": "Climate Resilience for All (CRA), Heat Resilience Alliance (HERA) programme",
+   "kind": "funder-and-programme",
+   "countries": [
+    "India",
+    "Thailand"
+   ],
+   "url": "not found",
+   "riskfin_actor": "hera_then_climate_resilience_for_all",
+   "claims": [
+    {
+     "text": "HERA covered about 225,000 women across 34 districts in India under its insurance programme, as reported by Down To Earth in May 2026.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "HERA has also covered about 225,000 women across 34 districts in India under its insurance programme"
+     ]
+    },
+    {
+     "text": "The Thailand extreme heat insurance pilot runs with support from Climate Resilience for All (CRA)/HERA, as HomeNet International reports.",
+     "source": "hi-a-homenet-th",
+     "terms": [
+      "Climate Resilience for All (CRA)/HERA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "org-homenet-thailand",
+   "name": "HomeNet Thailand, with the Federation of Informal Workers",
+   "kind": "community-organisation",
+   "countries": [
+    "Thailand"
+   ],
+   "url": "https://www.homenetinternational.org/homenet-thailand-runs-a-pilot-extreme-heat-insurance-project-for-informal-economy-workers/",
+   "riskfin_actor": "not found",
+   "claims": [
+    {
+     "text": "HomeNet Thailand and the Federation of Informal Workers run a pilot extreme heat insurance scheme for informal economy workers.",
+     "source": "hi-a-homenet-th",
+     "terms": [
+      "HomeNet Thailand and the Federation of Informal Workers are piloting an extreme heat insurance scheme"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "org-esewa",
+   "name": "eSewa",
+   "kind": "digital-wallet",
+   "countries": [
+    "Nepal"
+   ],
+   "url": "https://blog.esewa.com.np/esewa-care-heat-protection-plan",
+   "riskfin_actor": "not found",
+   "claims": [
+    {
+     "text": "eSewa offered a Heat Protection Plan to eSewa Care users in Nepal in 2025.",
+     "source": "hi-a-esewa",
+     "terms": [
+      "eSewa Care Heat Protection Plan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "org-dhm-nepal",
+   "name": "Department of Hydrology and Meteorology, Nepal",
+   "kind": "data-provider",
+   "countries": [
+    "Nepal"
+   ],
+   "url": "not found",
+   "riskfin_actor": "not found",
+   "claims": [
+    {
+     "text": "The eSewa Heat Protection Plan sourced its temperature data from Nepal's Department of Hydrology and Meteorology.",
+     "source": "hi-a-esewa",
+     "terms": [
+      "Temperature data is sourced from the Department of Hydrology and Meteorology (DHM)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "org-jpal",
+   "name": "J-PAL (Abdul Latif Jameel Poverty Action Lab)",
+   "kind": "evaluator",
+   "countries": [
+    "India"
+   ],
+   "url": "https://www.povertyactionlab.org/initiative-project/insuring-against-extreme-heat-randomised-evaluation",
+   "riskfin_actor": "not found",
+   "claims": [
+    {
+     "text": "A J-PAL funded study evaluates an intervention in India that makes automatic daily wage payments to low-income workers when temperatures pass a set threshold.",
+     "source": "hi-a-jpal-rct",
+     "terms": [
+      "automatic daily wage payments to low-income workers when temperatures exceed a predetermined threshold"
+     ]
+    },
+    {
+     "text": "A second J-PAL project proposes a scoping exercise and a pilot randomised trial of parametric heat insurance with gig workers in New Delhi NCR.",
+     "source": "hi-a-jpal-gig",
+     "terms": [
+      "pilot Randomized Controlled Trial with gig workers in New Delhi NCR"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "org-cgap",
+   "name": "CGAP",
+   "kind": "evaluator",
+   "countries": [
+    "India"
+   ],
+   "url": "https://www.cgap.org/sites/default/files/publications/Case%20Study_SEWA_Final.pdf",
+   "riskfin_actor": "not found",
+   "claims": [
+    {
+     "text": "CGAP published a case study of SEWA's heat insurance programme, which notes that a predefined trigger might not match the losses individuals face.",
+     "source": "hi-a-cgap-sewa",
+     "terms": [
+      "the predefined trigger event might not align with the actual losses incurred by individuals"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "org-sewa",
+   "name": "Self-Employed Women's Association (SEWA)",
+   "kind": "community-organisation",
+   "countries": [
+    "India"
+   ],
+   "url": "not found",
+   "riskfin_actor": "sewa",
+   "claims": [
+    {
+     "text": "In 2025 SEWA created a Climate Welfare Facility combining savings, credit and index insurance, as CGAP describes it.",
+     "source": "hi-a-cgap-sewa",
+     "terms": [
+      "In 2025, SEWA created the CWF"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "org-descartes",
+   "name": "Descartes Underwriting",
+   "kind": "insurer-or-mga",
+   "countries": [
+    "Global"
+   ],
+   "url": "https://descartesunderwriting.com/solutions/extreme-temperatures",
+   "riskfin_actor": "descartes",
+   "claims": [
+    {
+     "text": "Descartes Underwriting states capacity of up to $80M per contract for its extreme temperature covers.",
+     "source": "hi-a-descartes-temp",
+     "terms": [
+      "Up to $80M capacity per contract"
+     ]
+    }
+   ]
+  }
+ ],
+ "products": [
+  {
+   "id": "prod-mht-heat-2026",
+   "name": "Mahila Housing Trust parametric heat insurance, 2026 season (Delhi and Faridabad)",
+   "version": "2026 season",
+   "status": "ended",
+   "category": "direct-heat",
+   "countries": [
+    "India"
+   ],
+   "area": "Delhi and Faridabad",
+   "target_group": "Women informal workers, including construction labourers, home-based workers and street vendors",
+   "hazard": "Extreme heat (temperature thresholds)",
+   "loss": "Income lost due to high temperatures",
+   "riskfin_id": "mht_heat_2024",
+   "partners": [
+    {
+     "org": "org-mht",
+     "role": "implementer",
+     "claim": "c-mht26-impl"
+    }
+   ],
+   "contract": {
+    "trigger": "Between 45.27°C and 47°C in Delhi",
+    "payout": "Rs 100 to Rs 500",
+    "risk_period": "1 May to 31 July 2026 (Delhi)",
+    "premium": "not disclosed",
+    "insurer": "not disclosed",
+    "redesign": "Lower trigger thresholds and a lower minimum payout (Rs 750 in 2025, Rs 100 in 2026)"
+   },
+   "data": {
+    "index": "not disclosed",
+    "source": "not disclosed"
+   },
+   "delivery": {
+    "channel": "Mahila Housing Trust"
+   },
+   "finance": {
+    "premium_payer": "not disclosed"
+   },
+   "results": {
+    "enrolled": "Nearly 8,500 women in Delhi and Faridabad; 30,800 women across the programme",
+    "payouts": "not found",
+    "evidence_kind": "none"
+   },
+   "limits": [
+    "Two periods are reported for 2026: 1 May to 31 July for Delhi, and four months from March to June for the programme as a whole. Both are recorded as reported."
+   ],
+   "claims": [
+    {
+     "id": "c-mht26-status",
+     "field": "status",
+     "text": "The 2026 Delhi cover ran from 1 May to 31 July; that period has passed as of 29 November 2026.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "Between May 1 and July 31"
+     ]
+    },
+    {
+     "id": "c-mht26-area",
+     "field": "area",
+     "text": "Nearly 8,500 women informal workers in Delhi and Faridabad were covered for summer 2026.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "Nearly 8,500 women informal workers in Delhi and Faridabad"
+     ]
+    },
+    {
+     "id": "c-mht26-impl",
+     "field": "partners",
+     "text": "The programme is implemented by Mahila Housing Trust.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "The programme is being implemented by Mahila Housing Trust (MHT), a grassroots development group"
+     ]
+    },
+    {
+     "id": "c-mht26-target",
+     "field": "target_group",
+     "text": "Covered workers include construction labourers, home-based workers and street vendors.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "including construction labourers, home-based workers, and street vendors"
+     ]
+    },
+    {
+     "id": "c-mht26-trigger",
+     "field": "contract.trigger",
+     "text": "The Delhi trigger lies between 45.27°C and 47°C.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "the trigger is between 45.27 degrees Celsius"
+     ]
+    },
+    {
+     "id": "c-mht26-payout",
+     "field": "contract.payout",
+     "text": "Workers receive between Rs 100 and Rs 500 as payouts for income lost to high temperatures.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "between Rs 100 and Rs 500"
+     ]
+    },
+    {
+     "id": "c-mht26-period",
+     "field": "contract.risk_period",
+     "text": "The Delhi cover runs between 1 May and 31 July.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "Between May 1 and July 31"
+     ]
+    },
+    {
+     "id": "c-mht26-redesign",
+     "field": "contract.redesign",
+     "text": "MHT asked insurers for a lower trigger threshold so the scheme activates more easily; the minimum payout fell from Rs 750 to Rs 100.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "the minimum payout has also been reduced from Rs 750 last year to Rs 100",
+      "we met with insurers and pushed for a lower trigger threshold"
+     ]
+    },
+    {
+     "id": "c-mht26-loss",
+     "field": "loss",
+     "text": "Payouts are for income lost due to high temperatures.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "as insurance payouts for income lost due to high temperatures"
+     ]
+    },
+    {
+     "id": "c-mht26-enrolled",
+     "field": "results.enrolled",
+     "text": "MHT added 4,000 women in 2026, bringing its programme to 30,800.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "taking the total number to 30,800"
+     ]
+    },
+    {
+     "id": "c-mht26-limits",
+     "field": "limits",
+     "text": "The programme as a whole is reported to run four months, from March to June.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "The insurance will run for four months, from March to June"
+     ]
+    },
+    {
+     "id": "c-mht26-hazard",
+     "field": "hazard",
+     "text": "The cover pays when temperatures cross set heat thresholds.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "the trigger is between 45.27 degrees Celsius"
+     ]
+    },
+    {
+     "id": "c-mht26-delivery",
+     "field": "delivery.channel",
+     "text": "Mahila Housing Trust implements the programme.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "The programme is being implemented by Mahila Housing Trust (MHT), a grassroots development group"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prod-hera-india-2026",
+   "name": "HERA insurance programme for women workers in India, 2026",
+   "version": "2026",
+   "status": "unknown",
+   "category": "direct-heat",
+   "countries": [
+    "India"
+   ],
+   "area": "34 districts",
+   "target_group": "Women",
+   "hazard": "Extreme heat",
+   "loss": "not disclosed",
+   "riskfin_id": "not found",
+   "partners": [
+    {
+     "org": "org-cra-hera",
+     "role": "programme and premium co-funder",
+     "claim": "c-hera26-area"
+    }
+   ],
+   "contract": {
+    "trigger": "not disclosed",
+    "payout": "not disclosed",
+    "risk_period": "not disclosed",
+    "premium": "About $8 per person",
+    "insurer": "not disclosed"
+   },
+   "data": {
+    "index": "not disclosed",
+    "source": "not disclosed"
+   },
+   "delivery": {
+    "channel": "not disclosed"
+   },
+   "finance": {
+    "premium_payer": "Each woman about $3.5; HERA the rest"
+   },
+   "results": {
+    "enrolled": "About 225,000 women",
+    "payouts": "not found",
+    "evidence_kind": "none"
+   },
+   "limits": [
+    "Riskfin record sewa_heat_cyclone_2025 (SEWA and HERA, 2025) also lists 34 districts, and CGAP mentions growth to 225,000 by year three; this may be the 2026 year of the same programme, but no source read here says so, so it is kept as its own record until confirmed."
+   ],
+   "claims": [
+    {
+     "id": "c-hera26-area",
+     "field": "area",
+     "text": "HERA covered about 225,000 women across 34 districts in India.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "HERA has also covered about 225,000 women across 34 districts in India under its insurance programme"
+     ]
+    },
+    {
+     "id": "c-hera26-target",
+     "field": "target_group",
+     "text": "The programme covers women.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "HERA has also covered about 225,000 women across 34 districts in India under its insurance programme"
+     ]
+    },
+    {
+     "id": "c-hera26-enrolled",
+     "field": "results.enrolled",
+     "text": "About 225,000 women were covered.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "HERA has also covered about 225,000 women across 34 districts in India under its insurance programme"
+     ]
+    },
+    {
+     "id": "c-hera26-premium",
+     "field": "contract.premium",
+     "text": "The premium costs about $8 per person.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "The insurance premium costs about $8 per person"
+     ]
+    },
+    {
+     "id": "c-hera26-payer",
+     "field": "finance.premium_payer",
+     "text": "Each woman contributes about $3.5 and HERA covers the rest.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "Each woman contributes about $3.5, while HERA covers the rest"
+     ]
+    },
+    {
+     "id": "c-hera26-hazard",
+     "field": "hazard",
+     "text": "Down To Earth reports the programme in an article on parametric insurance for extreme heat.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "Can parametric insurance really put a price on extreme heat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prod-vimosewa-heat-v2",
+   "name": "VimoSEWA parametric extreme heat insurance, revised policy",
+   "version": "Revised policy after the 2024 pilot",
+   "status": "unknown",
+   "category": "direct-heat",
+   "countries": [
+    "India"
+   ],
+   "area": "not disclosed",
+   "target_group": "Women from the informal sector, aged 18 to 75",
+   "hazard": "Extreme heat (temperature thresholds)",
+   "loss": "not disclosed",
+   "riskfin_id": "vimosewa_heat_2024",
+   "partners": [
+    {
+     "org": "org-vimosewa",
+     "role": "cooperative insurer or distributor",
+     "claim": "c-vs2-redesign"
+    }
+   ],
+   "contract": {
+    "trigger": "not disclosed",
+    "payout": "Maximum coverage INR 3500; INR 875 for the minimum of 3 days",
+    "risk_period": "not disclosed",
+    "premium": "not disclosed",
+    "insurer": "not found",
+    "redesign": "Age limit raised to 75, maximum coverage raised to INR 3500, minimum covered days reduced to 3"
+   },
+   "data": {
+    "index": "not disclosed",
+    "source": "not disclosed"
+   },
+   "delivery": {
+    "channel": "VimoSEWA"
+   },
+   "finance": {
+    "premium_payer": "not disclosed"
+   },
+   "results": {
+    "enrolled": "not found",
+    "payouts": "not found",
+    "evidence_kind": "none"
+   },
+   "limits": [
+    "The riskfin record (vimosewa_heat_2024) lists the scheme as paused; this report, published December 2025, describes a new policy built on member suggestions. Whether the revised policy was sold, and when, is not found."
+   ],
+   "claims": [
+    {
+     "id": "c-vs2-redesign",
+     "field": "contract.redesign",
+     "text": "The new policy raised the age limit to 75 and the maximum coverage to INR 3500.",
+     "source": "hi-a-vimosewa-report",
+     "terms": [
+      "The new policy has increased the age limit to 75 years, with a maximum coverage of INR 3500"
+     ]
+    },
+    {
+     "id": "c-vs2-payout",
+     "field": "contract.payout",
+     "text": "The minimum number of covered days was reduced to 3, paying INR 875.",
+     "source": "hi-a-vimosewa-report",
+     "terms": [
+      "reduced to 3 days for which INR 875 would be paid"
+     ]
+    },
+    {
+     "id": "c-vs2-target",
+     "field": "target_group",
+     "text": "The heat insurance is for women from the informal sector; the revised policy raised the upper age limit to 75.",
+     "source": "hi-a-vimosewa-report",
+     "terms": [
+      "Women from the informal sector",
+      "increased the age limit to 75 years"
+     ]
+    },
+    {
+     "id": "c-vs2-hazard",
+     "field": "hazard",
+     "text": "The heat product pays on temperature thresholds.",
+     "source": "hi-a-vimosewa-report",
+     "terms": [
+      "Temperature threshold More than 43.2 degrees"
+     ]
+    },
+    {
+     "id": "c-vs2-delivery",
+     "field": "delivery.channel",
+     "text": "VimoSEWA provided the coverage to its members.",
+     "source": "hi-a-vimosewa-report",
+     "terms": [
+      "VimoSEWA provided coverage to a total of 2,913 members"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prod-vimosewa-rain-2024",
+   "name": "VimoSEWA parametric heavy rain insurance, 2024 pilot",
+   "version": "2024 pilot",
+   "status": "ended",
+   "category": "adjacent",
+   "countries": [
+    "India"
+   ],
+   "area": "not disclosed",
+   "target_group": "Women from the informal sector",
+   "hazard": "Heavy rainfall",
+   "loss": "not disclosed",
+   "riskfin_id": "not applicable",
+   "partners": [
+    {
+     "org": "org-vimosewa",
+     "role": "cooperative insurer or distributor",
+     "claim": "c-vsr-enrolled"
+    }
+   ],
+   "contract": {
+    "trigger": "Rainfall above 45.28 inches (as printed)",
+    "payout": "Maximum coverage INR 7000",
+    "risk_period": "25 June to 30 September 2024",
+    "premium": "INR 425 per policy",
+    "insurer": "not found"
+   },
+   "data": {
+    "index": "not disclosed",
+    "source": "not disclosed"
+   },
+   "delivery": {
+    "channel": "VimoSEWA"
+   },
+   "finance": {
+    "premium_payer": "not disclosed"
+   },
+   "results": {
+    "enrolled": "492 members",
+    "payouts": "not found",
+    "evidence_kind": "provider-reported"
+   },
+   "limits": [
+    "Recorded as an adjacent product because it ran beside the heat pilot under the same cooperative; it covers rain, not heat. The report prints the threshold in inches, and in another place as 45.2; both are as printed."
+   ],
+   "claims": [
+    {
+     "id": "c-vsr-status",
+     "field": "status",
+     "text": "The rain cover's risk period was 25 June to 30 September 2024, which has passed.",
+     "source": "hi-a-vimosewa-report",
+     "terms": [
+      "Risk period 25th June 2024 to 30th September 2024"
+     ]
+    },
+    {
+     "id": "c-vsr-period",
+     "field": "contract.risk_period",
+     "text": "Risk period 25 June to 30 September 2024.",
+     "source": "hi-a-vimosewa-report",
+     "terms": [
+      "Risk period 25th June 2024 to 30th September 2024"
+     ]
+    },
+    {
+     "id": "c-vsr-trigger",
+     "field": "contract.trigger",
+     "text": "Rainfall threshold more than 45.28 inches, as printed.",
+     "source": "hi-a-vimosewa-report",
+     "terms": [
+      "Rainfall threshold More than 45.28 inches"
+     ]
+    },
+    {
+     "id": "c-vsr-hazard",
+     "field": "hazard",
+     "text": "The product pays on a rainfall threshold.",
+     "source": "hi-a-vimosewa-report",
+     "terms": [
+      "Rainfall threshold More than 45.28 inches"
+     ]
+    },
+    {
+     "id": "c-vsr-premium",
+     "field": "contract.premium",
+     "text": "Annual premium INR 425 per policy.",
+     "source": "hi-a-vimosewa-report",
+     "terms": [
+      "Annual Premium INR 425 per policy"
+     ]
+    },
+    {
+     "id": "c-vsr-payout",
+     "field": "contract.payout",
+     "text": "Maximum coverage INR 7000.",
+     "source": "hi-a-vimosewa-report",
+     "terms": [
+      "Maximum coverage INR 7000"
+     ]
+    },
+    {
+     "id": "c-vsr-target",
+     "field": "target_group",
+     "text": "For women from the informal sector.",
+     "source": "hi-a-vimosewa-report",
+     "terms": [
+      "Women from the informal sector"
+     ]
+    },
+    {
+     "id": "c-vsr-enrolled",
+     "field": "results.enrolled",
+     "text": "492 members were covered under the heavy rain insurance.",
+     "source": "hi-a-vimosewa-report",
+     "terms": [
+      "2,421 members under the extreme heat insurance and 492 under the heavy rain insurance"
+     ]
+    },
+    {
+     "id": "c-vsr-delivery",
+     "field": "delivery.channel",
+     "text": "VimoSEWA provided the coverage to its members.",
+     "source": "hi-a-vimosewa-report",
+     "terms": [
+      "VimoSEWA provided coverage to a total of 2,913 members"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prod-homenet-th-2026",
+   "name": "HomeNet Thailand extreme heat insurance pilot for informal economy workers",
+   "version": "2026 pilot",
+   "status": "pilot",
+   "category": "direct-heat",
+   "countries": [
+    "Thailand"
+   ],
+   "area": "10 provinces",
+   "target_group": "Informal economy workers: home-based workers, domestic workers, market vendors and motorcycle taxi drivers",
+   "hazard": "Extreme heat",
+   "loss": "Lost working hours and income",
+   "riskfin_id": "homenet_thailand_2026",
+   "partners": [
+    {
+     "org": "org-homenet-thailand",
+     "role": "implementer",
+     "claim": "c-th-impl"
+    },
+    {
+     "org": "org-cra-hera",
+     "role": "supporter",
+     "claim": "c-th-support"
+    }
+   ],
+   "contract": {
+    "trigger": "not disclosed",
+    "payout": "300 baht per day when extreme heat affects workers' ability to work",
+    "risk_period": "May to July 2026",
+    "premium": "100 baht contribution from each insured worker",
+    "insurer": "not disclosed"
+   },
+   "data": {
+    "index": "not disclosed",
+    "source": "not disclosed"
+   },
+   "delivery": {
+    "channel": "HomeNet Thailand and the Federation of Informal Workers"
+   },
+   "finance": {
+    "premium_payer": "Workers contribute 100 baht; the remainder is not disclosed"
+   },
+   "results": {
+    "enrolled": "1,000 workers",
+    "payouts": "In the first month, four of the ten provinces had extreme heat that triggered payouts",
+    "evidence_kind": "provider-reported"
+   },
+   "limits": [
+    "The source calls it both an extreme heat insurance scheme and trigger-based cash assistance; whether a licensed insurer carries the risk is not found.",
+    "Riskfin holds this pilot only as a one-line related initiative (homenet_thailand_2026); this record adds field-level claims."
+   ],
+   "claims": [
+    {
+     "id": "c-th-status",
+     "field": "status",
+     "text": "HomeNet Thailand describes the scheme as a pilot.",
+     "source": "hi-a-homenet-th",
+     "terms": [
+      "piloting an extreme heat insurance scheme for 1,000 informal economy workers"
+     ]
+    },
+    {
+     "id": "c-th-impl",
+     "field": "partners",
+     "text": "HomeNet Thailand and the Federation of Informal Workers run the pilot.",
+     "source": "hi-a-homenet-th",
+     "terms": [
+      "HomeNet Thailand and the Federation of Informal Workers are piloting an extreme heat insurance scheme"
+     ]
+    },
+    {
+     "id": "c-th-support",
+     "field": "partners",
+     "text": "The pilot runs with support from CRA/HERA.",
+     "source": "hi-a-homenet-th",
+     "terms": [
+      "Climate Resilience for All (CRA)/HERA"
+     ]
+    },
+    {
+     "id": "c-th-area",
+     "field": "area",
+     "text": "The pilot covers workers across 10 provinces.",
+     "source": "hi-a-homenet-th",
+     "terms": [
+      "across 10 provinces"
+     ]
+    },
+    {
+     "id": "c-th-target",
+     "field": "target_group",
+     "text": "Covered workers include home-based workers, domestic workers, market vendors and motorcycle taxi drivers.",
+     "source": "hi-a-homenet-th",
+     "terms": [
+      "including home-based workers, domestic workers, market vendors, and motorcycle taxi drivers"
+     ]
+    },
+    {
+     "id": "c-th-premium",
+     "field": "contract.premium",
+     "text": "Insured workers contribute 100 baht and receive a 300-baht payout.",
+     "source": "hi-a-homenet-th",
+     "terms": [
+      "Insured workers contribute 100 baht and receive a 300-baht payout"
+     ]
+    },
+    {
+     "id": "c-th-payout",
+     "field": "contract.payout",
+     "text": "The 300-baht payout is made on days when extreme heat affects workers' ability to work.",
+     "source": "hi-a-homenet-th",
+     "terms": [
+      "receive a 300-baht payout on days when extreme heat affects their ability to work"
+     ]
+    },
+    {
+     "id": "c-th-payer",
+     "field": "finance.premium_payer",
+     "text": "Insured workers contribute 100 baht.",
+     "source": "hi-a-homenet-th",
+     "terms": [
+      "Insured workers contribute 100 baht"
+     ]
+    },
+    {
+     "id": "c-th-loss",
+     "field": "loss",
+     "text": "Extreme heat shortens working hours and results in lost income.",
+     "source": "hi-a-homenet-th",
+     "terms": [
+      "resulting in lost income"
+     ]
+    },
+    {
+     "id": "c-th-hazard",
+     "field": "hazard",
+     "text": "The scheme is an extreme heat insurance pilot.",
+     "source": "hi-a-homenet-th",
+     "terms": [
+      "piloting an extreme heat insurance scheme"
+     ]
+    },
+    {
+     "id": "c-th-period",
+     "field": "contract.risk_period",
+     "text": "The pilot runs for three months, from May to July 2026.",
+     "source": "hi-a-homenet-th",
+     "terms": [
+      "from May to July 2026"
+     ]
+    },
+    {
+     "id": "c-th-enrolled",
+     "field": "results.enrolled",
+     "text": "The pilot covers 1,000 informal economy workers.",
+     "source": "hi-a-homenet-th",
+     "terms": [
+      "piloting an extreme heat insurance scheme for 1,000 informal economy workers"
+     ]
+    },
+    {
+     "id": "c-th-payouts",
+     "field": "results.payouts",
+     "text": "In the first month, four of the ten provinces had extreme heat that triggered payouts.",
+     "source": "hi-a-homenet-th",
+     "terms": [
+      "four of the ten participating provinces experienced extreme heat conditions that triggered payouts"
+     ]
+    },
+    {
+     "id": "c-th-limits",
+     "field": "limits",
+     "text": "The project is also described as trigger-based cash assistance.",
+     "source": "hi-a-homenet-th",
+     "terms": [
+      "The project provides trigger-based cash assistance"
+     ]
+    },
+    {
+     "id": "c-th-delivery",
+     "field": "delivery.channel",
+     "text": "HomeNet Thailand and the Federation of Informal Workers run the pilot with workers.",
+     "source": "hi-a-homenet-th",
+     "terms": [
+      "HomeNet Thailand and the Federation of Informal Workers are piloting an extreme heat insurance scheme"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prod-esewa-heat-2025",
+   "name": "eSewa Care Heat Protection Plan",
+   "version": "2025",
+   "status": "ended",
+   "category": "adjacent",
+   "countries": [
+    "Nepal"
+   ],
+   "area": "Kathmandu, Biratnagar, Nepalgunj and Janakpur",
+   "target_group": "Around 1,000 eSewa Care users in the four cities, selected by their KYC location",
+   "hazard": "Heat (city temperature triggers)",
+   "loss": "not disclosed",
+   "riskfin_id": "esewa_heat_plan",
+   "partners": [
+    {
+     "org": "org-esewa",
+     "role": "provider and payment channel",
+     "claim": "c-es-name"
+    },
+    {
+     "org": "org-dhm-nepal",
+     "role": "temperature data",
+     "claim": "c-es-data"
+    }
+   ],
+   "contract": {
+    "trigger": "Kathmandu 33°C, Biratnagar 39°C, Nepalgunj 39°C, Janakpur 40°C",
+    "payout": "Rs. 250 credited to the user's eSewa wallet",
+    "risk_period": "1 August to 31 October 2025",
+    "premium": "No premium",
+    "insurer": "not found"
+   },
+   "data": {
+    "index": "Recorded city temperature",
+    "source": "Department of Hydrology and Meteorology (DHM)"
+   },
+   "delivery": {
+    "channel": "eSewa wallet, credited within 7 days of the heat event"
+   },
+   "finance": {
+    "premium_payer": "not applicable"
+   },
+   "results": {
+    "enrolled": "not found",
+    "payouts": "not found",
+    "evidence_kind": "none"
+   },
+   "limits": [
+    "Recorded as adjacent, not as insurance: no premium is paid and no insurer is named; it works like a wallet benefit with a heat trigger.",
+    "Riskfin holds this plan only as a related initiative (esewa_heat_plan); this record adds field-level claims."
+   ],
+   "claims": [
+    {
+     "id": "c-es-name",
+     "field": "partners",
+     "text": "eSewa offered the eSewa Care Heat Protection Plan.",
+     "source": "hi-a-esewa",
+     "terms": [
+      "eSewa Care Heat Protection Plan"
+     ]
+    },
+    {
+     "id": "c-es-status",
+     "field": "status",
+     "text": "The plan was valid until 31 October 2025.",
+     "source": "hi-a-esewa",
+     "terms": [
+      "This plan is valid till October 31, 2025 only"
+     ]
+    },
+    {
+     "id": "c-es-area",
+     "field": "area",
+     "text": "Coverage locations were Kathmandu, Biratnagar, Nepalgunj and Janakpur, each with its own trigger.",
+     "source": "hi-a-esewa",
+     "terms": [
+      "Kathmandu 33°C Biratnagar 39°C Nepalgunj 39°C Janakpur 40°C"
+     ]
+    },
+    {
+     "id": "c-es-trigger",
+     "field": "contract.trigger",
+     "text": "Triggers: Kathmandu 33°C, Biratnagar 39°C, Nepalgunj 39°C, Janakpur 40°C.",
+     "source": "hi-a-esewa",
+     "terms": [
+      "Kathmandu 33°C Biratnagar 39°C Nepalgunj 39°C Janakpur 40°C"
+     ]
+    },
+    {
+     "id": "c-es-hazard",
+     "field": "hazard",
+     "text": "The plan pays when a covered city's temperature reaches its trigger.",
+     "source": "hi-a-esewa",
+     "terms": [
+      "Kathmandu 33°C Biratnagar 39°C Nepalgunj 39°C Janakpur 40°C"
+     ]
+    },
+    {
+     "id": "c-es-payout",
+     "field": "contract.payout",
+     "text": "Eligible users receive Rs. 250 in their eSewa wallet.",
+     "source": "hi-a-esewa",
+     "terms": [
+      "you will automatically receive Rs. 250 in your eSewa wallet"
+     ]
+    },
+    {
+     "id": "c-es-period",
+     "field": "contract.risk_period",
+     "text": "Coverage ran from 1 August to 31 October 2025.",
+     "source": "hi-a-esewa",
+     "terms": [
+      "Coverage Period August 1, 2025",
+      "October 31, 2025"
+     ]
+    },
+    {
+     "id": "c-es-premium",
+     "field": "contract.premium",
+     "text": "No premium payment is required to be eligible.",
+     "source": "hi-a-esewa",
+     "terms": [
+      "No premium payment is required to be eligible"
+     ]
+    },
+    {
+     "id": "c-es-target",
+     "field": "target_group",
+     "text": "Around 1,000 users from the four cities were to be selected by their KYC location.",
+     "source": "hi-a-esewa",
+     "terms": [
+      "Around 1,000 users from the four cities will be selected based on their KYC location"
+     ]
+    },
+    {
+     "id": "c-es-index",
+     "field": "data.index",
+     "text": "Payment follows the recorded temperature in a covered city.",
+     "source": "hi-a-esewa",
+     "terms": [
+      "If the recorded temperature in any covered city"
+     ]
+    },
+    {
+     "id": "c-es-data",
+     "field": "data.source",
+     "text": "Temperature data came from the Department of Hydrology and Meteorology.",
+     "source": "hi-a-esewa",
+     "terms": [
+      "Temperature data is sourced from the Department of Hydrology and Meteorology (DHM)"
+     ]
+    },
+    {
+     "id": "c-es-delivery",
+     "field": "delivery.channel",
+     "text": "Payments are credited to users' eSewa wallets within 7 days of the heat event.",
+     "source": "hi-a-esewa",
+     "terms": [
+      "eSewa wallets within 7 days of the heat event"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prod-in-digital-retail-heat",
+   "name": "Digitally sold parametric heat cover from a private insurer in India (insurer not named in the source)",
+   "version": "2026 (Pune example)",
+   "status": "unknown",
+   "category": "direct-heat",
+   "countries": [
+    "India"
+   ],
+   "area": "Pune (one location analysed)",
+   "target_group": "not disclosed",
+   "hazard": "Extreme heat (temperature threshold)",
+   "loss": "not disclosed",
+   "riskfin_id": "not found",
+   "partners": [],
+   "contract": {
+    "trigger": "38°C in April 2026 for one Pune location",
+    "payout": "not disclosed",
+    "risk_period": "not disclosed",
+    "premium": "Set by an algorithm from the insurer's AI technology partner",
+    "insurer": "not disclosed"
+   },
+   "data": {
+    "index": "not disclosed",
+    "source": "not disclosed"
+   },
+   "delivery": {
+    "channel": "Sold digitally"
+   },
+   "finance": {
+    "premium_payer": "not disclosed"
+   },
+   "results": {
+    "enrolled": "not found",
+    "payouts": "Back-testing over ten years: the threshold was crossed in six years, for two to four days each time; net annual payout after premium of about Rs 1,100 in a couple of years and Rs 100 in others, and four years with premiums and no payout",
+    "evidence_kind": "independent"
+   },
+   "limits": [
+    "The analysis, reported by Down To Earth, finds the amounts appear insufficient to offset the economic losses linked to extreme heat.",
+    "The insurer is not named in the source, so this record cannot yet be linked to a riskfin scheme."
+   ],
+   "claims": [
+    {
+     "id": "c-dr-delivery",
+     "field": "delivery.channel",
+     "text": "Researchers examined a parametric product from a private insurer in India that can be bought digitally.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "The policy can be purchased digitally"
+     ]
+    },
+    {
+     "id": "c-dr-premium",
+     "field": "contract.premium",
+     "text": "Premiums are set by an algorithm from the company's AI technology partner.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "the premiums are determined by an algorithm developed by the company"
+     ]
+    },
+    {
+     "id": "c-dr-trigger",
+     "field": "contract.trigger",
+     "text": "For one Pune location the payout threshold for April 2026 was 38°C.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "the payout threshold for April 2026 was set at 38°C"
+     ]
+    },
+    {
+     "id": "c-dr-area",
+     "field": "area",
+     "text": "The analysis looked at a location in Pune.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "for a location in Pune"
+     ]
+    },
+    {
+     "id": "c-dr-hazard",
+     "field": "hazard",
+     "text": "The product pays on a temperature threshold.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "the payout threshold for April 2026 was set at 38°C"
+     ]
+    },
+    {
+     "id": "c-dr-results",
+     "field": "results.payouts",
+     "text": "Over ten years of data the threshold was crossed in six years, on two to four days; there would be four years with premiums paid and no payouts.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "this threshold was crossed in six of those years",
+      "at between two and four days",
+      "would come to Rs 1,100 in a couple of years and Rs 100 in others",
+      "there would be four years in which premiums were paid but there were no payouts"
+     ]
+    },
+    {
+     "id": "c-dr-limits",
+     "field": "limits",
+     "text": "The analysis states the amounts appear insufficient to meaningfully offset heat's economic losses.",
+     "source": "hi-a-dte-2026",
+     "terms": [
+      "These amounts appear insufficient to meaningfully offset the economic losses associated with extreme heat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prod-jpal-gig-heat",
+   "name": "Parametric heat insurance for gig workers through a platform, New Delhi NCR (proposed trial)",
+   "version": "Proposed pilot",
+   "status": "proposed",
+   "category": "concept",
+   "countries": [
+    "India"
+   ],
+   "area": "New Delhi NCR",
+   "target_group": "Gig workers",
+   "hazard": "Extreme heat (maximum temperature thresholds)",
+   "loss": "Income lost when workers reduce work in peak heat",
+   "riskfin_id": "not applicable",
+   "partners": [
+    {
+     "org": "org-jpal",
+     "role": "research funder and evaluator",
+     "claim": "c-jg-trial"
+    }
+   ],
+   "contract": {
+    "trigger": "not disclosed",
+    "payout": "not disclosed",
+    "risk_period": "not disclosed",
+    "premium": "not disclosed",
+    "insurer": "not disclosed"
+   },
+   "data": {
+    "index": "not disclosed",
+    "source": "not disclosed"
+   },
+   "delivery": {
+    "channel": "A partner inclusion platform"
+   },
+   "finance": {
+    "premium_payer": "not disclosed"
+   },
+   "results": {
+    "enrolled": "not applicable",
+    "payouts": "not applicable",
+    "evidence_kind": "none"
+   },
+   "limits": [
+    "A research proposal: no product, insurer or results are public yet."
+   ],
+   "claims": [
+    {
+     "id": "c-jg-trial",
+     "field": "status",
+     "text": "Researchers propose a scoping exercise and a pilot randomised trial with gig workers in New Delhi NCR.",
+     "source": "hi-a-jpal-gig",
+     "terms": [
+      "pilot Randomized Controlled Trial with gig workers in New Delhi NCR"
+     ]
+    },
+    {
+     "id": "c-jg-area",
+     "field": "area",
+     "text": "The trial is proposed for New Delhi NCR.",
+     "source": "hi-a-jpal-gig",
+     "terms": [
+      "gig workers in New Delhi NCR"
+     ]
+    },
+    {
+     "id": "c-jg-target",
+     "field": "target_group",
+     "text": "The proposed trial is with gig workers.",
+     "source": "hi-a-jpal-gig",
+     "terms": [
+      "gig workers in New Delhi NCR"
+     ]
+    },
+    {
+     "id": "c-jg-delivery",
+     "field": "delivery.channel",
+     "text": "A partner inclusion platform is to develop the insurance product.",
+     "source": "hi-a-jpal-gig",
+     "terms": [
+      "A partner inclusion platform will develop the insurance product"
+     ]
+    },
+    {
+     "id": "c-jg-hazard",
+     "field": "hazard",
+     "text": "Payouts would trigger on weather thresholds such as maximum temperatures.",
+     "source": "hi-a-jpal-gig",
+     "terms": [
+      "such as maximum temperatures"
+     ]
+    },
+    {
+     "id": "c-jg-loss",
+     "field": "loss",
+     "text": "The aim is to let heat-sensitive workers adjust their work during peak heat without financial loss.",
+     "source": "hi-a-jpal-gig",
+     "terms": [
+      "allowing heat-sensitive workers to adjust their labor supply without financial loss during peak heat periods"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prod-celsiuspro-parameterpro",
+   "name": "CelsiusPro parametric insurance toolkit (heat day index)",
+   "version": "not disclosed",
+   "status": "active",
+   "category": "infrastructure",
+   "countries": [
+    "Global"
+   ],
+   "area": "not disclosed",
+   "target_group": "Insurers and other users designing parametric covers",
+   "hazard": "Heat (days above a maximum temperature)",
+   "loss": "not applicable",
+   "riskfin_id": "not applicable",
+   "partners": [
+    {
+     "org": "org-celsiuspro",
+     "role": "provider",
+     "claim": "c-cp-heat"
+    }
+   ],
+   "contract": {
+    "trigger": "not applicable",
+    "payout": "not applicable",
+    "risk_period": "not applicable",
+    "premium": "not applicable",
+    "insurer": "not applicable"
+   },
+   "data": {
+    "index": "Heat Day (Tmax)",
+    "source": "not disclosed"
+   },
+   "delivery": {
+    "channel": "not disclosed"
+   },
+   "finance": {
+    "premium_payer": "not applicable"
+   },
+   "results": {
+    "enrolled": "not applicable",
+    "payouts": "not applicable",
+    "evidence_kind": "none"
+   },
+   "limits": [
+    "Provider's own description. Which heat products in Asia use the toolkit is not found, beyond CelsiusPro's reported role in the 2024 Mahila Housing Trust cover."
+   ],
+   "claims": [
+    {
+     "id": "c-cp-status",
+     "field": "status",
+     "text": "CelsiusPro publishes the toolkit on its website (checked 29 November 2026).",
+     "source": "hi-a-celsiuspro-toolkit",
+     "terms": [
+      "Heat Day (Tmax)"
+     ]
+    },
+    {
+     "id": "c-cp-heat",
+     "field": "data.index",
+     "text": "The toolkit lists a heat day index based on daily maximum temperature.",
+     "source": "hi-a-celsiuspro-toolkit",
+     "terms": [
+      "Heat Day (Tmax)"
+     ]
+    },
+    {
+     "id": "c-cp-hazard",
+     "field": "hazard",
+     "text": "The heat day index counts days by maximum temperature.",
+     "source": "hi-a-celsiuspro-toolkit",
+     "terms": [
+      "Heat Day (Tmax)"
+     ]
+    },
+    {
+     "id": "c-cp-target",
+     "field": "target_group",
+     "text": "CelsiusPro presents the toolkit for designing parametric insurance.",
+     "source": "hi-a-celsiuspro-toolkit",
+     "terms": [
+      "parametric insurance"
+     ]
+    }
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "riskfin_id": "sewa_wcs_2024",
+   "claims": [
+    {
+     "id": "c-ev-wcs-design",
+     "field": "partners",
+     "text": "The WCS heat cover was co-designed by Swiss Re and ICICI Lombard.",
+     "source": "hi-a-sr-wcs-case",
+     "terms": [
+      "co-designed by Swiss Re and ICICI Lombard"
+     ]
+    },
+    {
+     "id": "c-ev-wcs-grid",
+     "field": "data.index",
+     "text": "Swiss Re describes a gridded design across 22 districts that measures daily maximum temperature.",
+     "source": "hi-a-sr-wcs-case",
+     "terms": [
+      "22 districts in a gridded design that measures daily maximum temperature"
+     ]
+    },
+    {
+     "id": "c-ev-wcs-payout",
+     "field": "contract.payout",
+     "text": "The payout amount is based on daily income per at-risk worker.",
+     "source": "hi-a-sr-wcs-case",
+     "terms": [
+      "The payout amount is based on the daily income per at-risk worker in the programme"
+     ]
+    },
+    {
+     "id": "c-ev-wcs-90",
+     "field": "results.payouts",
+     "text": "Swiss Re's case study states that about 90% of women enrolled received claims in 2024.",
+     "source": "hi-a-sr-wcs-case",
+     "terms": [
+      "Approximately 90% of women enrolled in the WCS received claims in 2024"
+     ]
+    },
+    {
+     "id": "c-ev-wcs-92",
+     "field": "results.payouts",
+     "text": "A Swiss Re article of June 2024 states 92% of the 50,000 enrolled at-risk workers received insurance payments.",
+     "source": "hi-a-sr-women-workers",
+     "terms": [
+      "Ninety-two percent of the 50,000 at-risk workers enrolled in the Women's Climate Shock and Insurance and Livelihoods Initiative (WCS) received insurance payments"
+     ]
+    },
+    {
+     "id": "c-ev-wcs-income",
+     "field": "target_group",
+     "text": "Enrolled workers earn an average of three dollars a day, as Swiss Re reports.",
+     "source": "hi-a-sr-women-workers",
+     "terms": [
+      "earning an average of three dollars per day"
+     ]
+    },
+    {
+     "id": "c-ev-wcs-23",
+     "field": "data.index",
+     "text": "A Swiss Re article of August 2024 describes an individual percentile threshold for each of 23 participating cities or communities in northwestern India, based on de-trended data.",
+     "source": "hi-a-sr-structure",
+     "terms": [
+      "individual percentile for each of the 23 participating cities/communities across northwestern India",
+      "based on de-trended data"
+     ]
+    },
+    {
+     "id": "c-ev-wcs-howden",
+     "field": "finance.premium_payer",
+     "text": "The Howden Foundation funded a product that pays low-income workers when temperatures reach 40°C, with funding of about £470,000.",
+     "source": "hi-a-howden-wcs",
+     "terms": [
+      "The Howden Foundation funds a new financial product that pays low-income workers when temperatures hit 40°C",
+      "totalling some £470,000 (almost $600,000)"
+     ]
+    }
+   ]
+  },
+  {
+   "riskfin_id": "mht_heat_2024",
+   "claims": [
+    {
+     "id": "c-ev-mht-partners",
+     "field": "partners",
+     "text": "Partners in 2024: Mahila Housing Trust, Howden Insurance Brokers Limited and Go Digit General Insurance, with CelsiusPro's Global Parametrics team managing the cover.",
+     "source": "hi-a-rn-celsiuspro",
+     "terms": [
+      "in collaboration with Mahila Housing Trust, Howden Insurance Brokers Limited, and Go Digit General Insurance",
+      "managed by CelsiusPro's Global Parametrics team"
+     ]
+    },
+    {
+     "id": "c-ev-mht-area",
+     "field": "area",
+     "text": "The 2024 cover reached three women's credit cooperatives in Ahmedabad, Vadodara and Surat.",
+     "source": "hi-a-rn-celsiuspro",
+     "terms": [
+      "three credit cooperatives for women in the cities of Ahmedabad, Vadodara, and Surat"
+     ]
+    },
+    {
+     "id": "c-ev-mht-trigger",
+     "field": "contract.trigger",
+     "text": "Payouts were made when maximum temperatures exceeded thresholds for two consecutive days, as a commissioned impact study records.",
+     "source": "hi-a-mht-impact",
+     "terms": [
+      "payouts when maximum temperatures exceeded critical thresholds for two consecutive days"
+     ]
+    },
+    {
+     "id": "c-ev-mht-premium",
+     "field": "finance.premium_payer",
+     "text": "MHT subsidised the premium in the pilot phase.",
+     "source": "hi-a-mht-impact",
+     "terms": [
+      "During the pilot phase, MHT subsidized the premium costs"
+     ]
+    },
+    {
+     "id": "c-ev-mht-payouts",
+     "field": "results.payouts",
+     "text": "In Ahmedabad, payouts of ₹15,00,000 went to 2,000 women members when thresholds were breached.",
+     "source": "hi-a-mht-impact",
+     "terms": [
+      "payouts amounting to ₹15,00,000 were disbursed to 2,000 women members"
+     ]
+    },
+    {
+     "id": "c-ev-mht-basis",
+     "field": "limits",
+     "text": "Mismatches between ERA5 temperature data and local weather reports confused beneficiaries about eligibility.",
+     "source": "hi-a-mht-impact",
+     "terms": [
+      "mismatches between ERA5 temperature data and local weather reports led to confusion over payout eligibility"
+     ]
+    },
+    {
+     "id": "c-ev-mht-bank",
+     "field": "limits",
+     "text": "Paying all beneficiaries directly needed bank details the cooperative did not hold; the insurer first asked for a list of 26,000 beneficiaries.",
+     "source": "hi-a-mht-impact",
+     "terms": [
+      "the insurance company requested a list of 26,000 beneficiaries",
+      "they did not have access to the beneficiaries' bank account details"
+     ]
+    },
+    {
+     "id": "c-ev-mht-wtp",
+     "field": "results.other",
+     "text": "86% of surveyed respondents said they would enrol even if they paid the premium themselves (stated willingness, not observed purchase).",
+     "source": "hi-a-mht-impact",
+     "terms": [
+      "The majority (86%) expressed willingness to enrol in the scheme, even if required to pay the premium themselves"
+     ]
+    }
+   ]
+  },
+  {
+   "riskfin_id": "vimosewa_heat_2024",
+   "claims": [
+    {
+     "id": "c-ev-vs-trigger",
+     "field": "contract.trigger",
+     "text": "Thresholds included temperatures above 43.2°C over specified days, using ERA-5 reanalysis data.",
+     "source": "hi-a-vimosewa-report",
+     "terms": [
+      "temperatures exceeding 43.2°C over specified days using ERA-5 reanalysis data",
+      "Temperature threshold More than 43.2 degrees"
+     ]
+    },
+    {
+     "id": "c-ev-vs-period",
+     "field": "contract.risk_period",
+     "text": "Risk period 1 April to 31 July 2024.",
+     "source": "hi-a-vimosewa-report",
+     "terms": [
+      "Risk period of heat insurance 1st April 2024 to 31st July 2024"
+     ]
+    },
+    {
+     "id": "c-ev-vs-premium",
+     "field": "contract.premium",
+     "text": "Annual premium INR 350 per policy; maximum coverage INR 3000; age 18 to 70.",
+     "source": "hi-a-vimosewa-report",
+     "terms": [
+      "Annual Premium INR 350 per policy",
+      "Maximum coverage INR 3000",
+      "Age limit 18 years to 70 years"
+     ]
+    },
+    {
+     "id": "c-ev-vs-enrolled",
+     "field": "results.enrolled",
+     "text": "2,421 members were covered under the heat insurance in the pilot.",
+     "source": "hi-a-vimosewa-report",
+     "terms": [
+      "2,421 members under the extreme heat insurance and 492 under the heavy rain insurance"
+     ]
+    },
+    {
+     "id": "c-ev-vs-nopay",
+     "field": "results.payouts",
+     "text": "No payouts were made in the pilot year because thresholds were not crossed, which confused members who relied on local weather apps.",
+     "source": "hi-a-vimosewa-report",
+     "terms": [
+      "lack of payouts during the pilot year - because thresholds were not crossed"
+     ]
+    },
+    {
+     "id": "c-ev-vs-partners",
+     "field": "partners",
+     "text": "IBISA Network and AXA Climate co-created the parametric products with VimoSEWA.",
+     "source": "hi-a-vimosewa-report",
+     "terms": [
+      "Insurtech partners- IBISA Network and AXA Climate"
+     ]
+    }
+   ]
+  },
+  {
+   "riskfin_id": "ushma_kavach",
+   "claims": [
+    {
+     "id": "c-ev-uk-launch",
+     "field": "status",
+     "text": "IBISA states the cover launched in February 2024.",
+     "source": "hi-a-ibisa-ushma",
+     "terms": [
+      "Launched in February 2024"
+     ]
+    }
+   ]
+  },
+  {
+   "riskfin_id": "descartes_heat",
+   "claims": [
+    {
+     "id": "c-ev-dc-capacity",
+     "field": "finance.capacity",
+     "text": "Descartes states capacity of up to $80M per contract for extreme temperature covers.",
+     "source": "hi-a-descartes-temp",
+     "terms": [
+      "Up to $80M capacity per contract"
+     ]
+    },
+    {
+     "id": "c-ev-dc-data",
+     "field": "data.source",
+     "text": "Descartes names weather stations and high-resolution weather and climate data as its data.",
+     "source": "hi-a-descartes-temp",
+     "terms": [
+      "weather stations + high-resolution weather/climate data"
+     ]
+    }
+   ]
+  },
+  {
+   "riskfin_id": "sewa_heat_2023",
+   "claims": [
+    {
+     "id": "c-ev-sh-index",
+     "field": "data.index",
+     "text": "CGAP describes the trigger as the sum of daily satellite temperatures over a three-day period reaching set thresholds that vary by district and time of year.",
+     "source": "hi-a-cgap-sewa",
+     "terms": [
+      "the sum of the temperatures recorded through satellite data each day over a threeday period"
+     ]
+    },
+    {
+     "id": "c-ev-sh-sum",
+     "field": "contract.payout",
+     "text": "A member could be paid several times in the coverage period, up to a total sum insured of INR 7,600 (USD 81).",
+     "source": "hi-a-cgap-sewa",
+     "terms": [
+      "up to the total sum insured amount of INR 7,600 (USD 81)"
+     ]
+    },
+    {
+     "id": "c-ev-sh-premium",
+     "field": "finance.premium_payer",
+     "text": "The premium per member was USD 12.14, funded by a grant from the Climate Resilience Center.",
+     "source": "hi-a-cgap-sewa",
+     "terms": [
+      "The premium per member was USD 12.14, which was funded by a grant from Climate Resilience Center"
+     ]
+    },
+    {
+     "id": "c-ev-sh-districts",
+     "field": "area",
+     "text": "The trigger calculation varied across the five districts covered.",
+     "source": "hi-a-cgap-sewa",
+     "terms": [
+      "varied across the five districts covered under the policy"
+     ]
+    },
+    {
+     "id": "c-ev-sh-basis",
+     "field": "limits",
+     "text": "CGAP notes a predefined trigger might not match individuals' actual losses, leading to basis risk.",
+     "source": "hi-a-cgap-sewa",
+     "terms": [
+      "the predefined trigger event might not align with the actual losses incurred by individuals"
+     ]
+    },
+    {
+     "id": "c-ev-sh-layer",
+     "field": "limits",
+     "text": "CGAP draws the lesson that risk layering is essential for long-term economic viability; SEWA's Climate Welfare Facility absorbs the first layer of losses.",
+     "source": "hi-a-cgap-sewa",
+     "terms": [
+      "risk layering is essential for long-term economic viability",
+      "to absorb the first layer of losses"
+     ]
+    }
+   ]
+  }
+ ]
+}

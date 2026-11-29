@@ -1,0 +1,30 @@
+{
+ "wave": "a",
+ "date": "2026-11-29",
+ "note": "Searches run through the session's web search, and pages read with curl through read.js (cached in _cache, never committed). Query wording is recorded as run, grouped by topic; where a session break lost the exact wording the entry says so. A fetch result is what curl returned, not a judgement on the site.",
+ "searches": [
+  { "topic": "Existing riskfin coverage", "query": "research/2026-10/riskfin R1.json and R2.json schemes, actors, related initiatives and source urls (existing.js)", "result": "22 R2 schemes and R1 schemes listed; actors (47), related initiatives (homenet_thailand_2026, esewa_heat_plan and others) and evidence_of_effect (mht_survey_2024, vimo_process_2024, gw_herinsura_2025) noted", "decision": "No scheme repeated; new evidence keyed by riskfin id; related initiatives upgraded to product records with riskfin_id set" },
+  { "topic": "Swiss Re and ICICI Lombard, SEWA WCS", "query": "Swiss Re extreme heat cover India women workers SEWA ICICI Lombard", "result": "Swiss Re case study and two Swiss Re insight articles (June and August 2024)", "decision": "Included as provider sources; evidence for sewa_wcs_2024" },
+  { "topic": "Howden", "query": "Howden Foundation heat insurance India women workers 40°C", "result": "Howden group insight, July 2024", "decision": "Included; Howden Foundation recorded as funder" },
+  { "topic": "CelsiusPro, Global Parametrics, Go Digit, MHT", "query": "CelsiusPro Global Parametrics Mahila Housing Trust Go Digit heat insurance", "result": "Reinsurance News, May 2024; MHT impact study PDF (CMSR, 2024 pilot); CelsiusPro toolkit page", "decision": "Included; evidence for mht_heat_2024; toolkit as infrastructure record" },
+  { "topic": "MHT and HERA 2026 season", "query": "parametric insurance extreme heat India informal workers 2026", "result": "Down To Earth, 22 May 2026", "decision": "Included as news: MHT 2026 season, HERA 2026 programme, an unnamed digitally sold product's back-test" },
+  { "topic": "Go Digit and K.M. Dastur", "query": "Digit Insurance K.M. Dastur parametric heat cover migrant workers Delhi NCR", "result": "Search summaries only; ibsintelligence.com page returned 103 bytes", "decision": "Unverified lead; no record" },
+  { "topic": "VimoSEWA", "query": "VimoSEWA parametric heat rainfall insurance report", "result": "SEWA Cooperative Federation report PDF (December 2025)", "decision": "Included: evidence for vimosewa_heat_2024, revised heat policy, 2024 rain pilot" },
+  { "topic": "HERA HERInsura evaluation", "query": "HERInsura pilot evaluation study heat pregnancy insurance", "result": "heranow.org PDF returned 146 bytes", "decision": "Unreachable; riskfin already holds gw_herinsura_2025" },
+  { "topic": "Thailand", "query": "HomeNet Thailand extreme heat insurance pilot informal workers", "result": "HomeNet International report, 2026", "decision": "Included as product record" },
+  { "topic": "Nepal", "query": "eSewa Heat Protection Plan", "result": "eSewa blog, 2 September 2025", "decision": "Included as adjacent product (no premium, no insurer named)" },
+  { "topic": "Evaluations", "query": "J-PAL parametric heat insurance India randomised evaluation; gig workers parametric insurance labor supply", "result": "Two J-PAL project pages", "decision": "Included: J-PAL as evaluator; gig-worker trial as a proposed concept" },
+  { "topic": "Evaluations", "query": "CGAP SEWA heat insurance case study climate health nexus", "result": "CGAP landing page and case study PDF (May 2026)", "decision": "Included: evidence for sewa_heat_2023 and lessons on basis risk and risk layering" },
+  { "topic": "Evaluations", "query": "ILO doi 10.54394/00033621", "result": "Resolver page only, no text", "decision": "Unreachable in this session; riskfin already cites the ILO SEWA case study" },
+  { "topic": "Evaluations", "query": "UNDP Insurance and Risk Finance Facility parametric insurance publication", "result": "UNDP page returned 446 bytes", "decision": "Unreachable" },
+  { "topic": "Insurtech", "query": "IBISA Ushma Kavach; Descartes Underwriting extreme temperatures; AXA Climate heat India", "result": "IBISA blog; Descartes solution page; AXA Climate named in VimoSEWA report", "decision": "Included as provider evidence for ushma_kavach and descartes_heat" },
+  { "topic": "China", "query": "China outdoor workers extreme heat insurance delivery riders", "result": "Eco-Business (Dialogue Earth), July 2025: heat allowances and occupational-disease insurance benefits; Meituan heatstroke cover in search summaries only", "decision": "Excluded: heat allowances are wage rules, not insurance; Meituan an unverified lead" },
+  { "topic": "Large reinsurers and brokers", "query": "Munich Re, Hannover Re, SCOR, Aon, Marsh, WTW, Blue Marble heat parametric Asia", "result": "Not run in full before the session break (exact wording lost); no heat-specific Asian product page read", "decision": "Gap; see README" }
+ ],
+ "fetch_failures": [
+  { "url": "https://ibsintelligence.com/ibsi-news/digit-insurance-kmd-launch-parametric-cover-for-delhi-ncr-migrant-workers", "bytes": 103 },
+  { "url": "https://heranow.org/wp-content/uploads/2026/10/HERInsura-Pilot-Evaluation-Study.pdf", "bytes": 146 },
+  { "url": "UNDP IRFF parametric insurance publication page", "bytes": 446 },
+  { "url": "https://doi.org/10.54394/00033621", "bytes": "resolver page only" }
+ ]
+}
