@@ -1,7 +1,7 @@
 ---
 title: "The heat economy"
 url: https://beattheheat.asia/heat-economy/
-updated: 2026-11-26
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 

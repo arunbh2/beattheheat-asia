@@ -296,7 +296,7 @@ if(rm){b.hidden=true;}else{b.textContent="Play again";b.focus();requestAnimation
 {
   const p = PAGES[4], intro = "What to build or change where people are: homes, outdoor work, schools, markets, waiting areas, heat with waterlogging and greening where water is short. With what keeps each option working, rough costs and the traps to avoid.";
   const FXr = D.COOL_FX.inrPerUsd, usd = n => { const v = n / FXr, e = 10 ** (Math.floor(Math.log10(v)) - 1); return "US$" + (v >= 10 ? (Math.round(v / e) * e).toLocaleString("en-US") : String(Math.round(v * 10) / 10)); };
-  const cost = c => !c || c.conf === "low" || !c.high ? "No range solid enough to share: get local quotes." : `about ${usd(c.low)}–${usd(c.high)} per ${c.unit} (₹${c.low.toLocaleString("en-IN")}–₹${c.high.toLocaleString("en-IN")} at Indian prices; planning estimate, ${c.conf === "medium" ? "medium" : "low to medium"} confidence)${c.src ? `; ${c.src.label}` : ""}`;
+  const cost = c => !c || c.conf === "low" || !c.high ? "No range solid enough to share: get local quotes." : `about ${usd(c.low)}–${usd(c.high)} per ${c.unit} (₹${c.low.toLocaleString("en-IN")}–₹${c.high.toLocaleString("en-IN")} at Indian prices, converted at ₹${FXr} per US dollar, ${D.COOL_FX.asOf}; planning estimate, ${c.conf === "medium" ? "medium" : "low to medium"} confidence)${c.src ? `; ${c.src.label}` : ""}`;
   let h = `<p class="meta">${esc(D.COOL_COST_NOTE)}</p>`, m = [`## ${p.title}`, intro, D.COOL_COST_NOTE];
   D.COOL_PLACES.forEach(pl => {
     h += `<h2 id="${pl.id}">${esc(pl.name)}</h2><p><strong>Protects:</strong> ${esc(pl.protects)}</p><p><strong>Key caution:</strong> ${esc(pl.caution)}</p>
@@ -613,6 +613,7 @@ md.push(require("./signals-text.js").md(SITE));
 md.push(require("./build-funding.js").llms());
 md.push(require("./build-opportunities.js").md());
 md.push(require("./build-living-knowledge.js").md());
+md.push(require("./build-heat-economy.js").md(SITE));
 // ---- The Heat Assembly: page and game by tools/build-heat-assembly.js, the same words from tools/heat-assembly-text.js ----
 md.push(require("./build-heat-assembly.js").md(D, SITE));
 // ---- State of the field: the latest published edition and the archive, from tools/sof-text.js ----

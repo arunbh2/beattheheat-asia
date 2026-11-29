@@ -5012,7 +5012,7 @@
   "changed": "2026-11-28"
  },
  "/actions/": {
-  "hash": "2f5c8b587688fbb4",
+  "hash": "d5016022745310b3",
   "changed": "2026-11-29"
  },
  "/approach/": {
@@ -5184,8 +5184,8 @@
   "changed": "2026-11-26"
  },
  "/cooling-options/": {
-  "hash": "c68d0ac6e9a65b3e",
-  "changed": "2026-11-28"
+  "hash": "ca629c3f1886dbbf",
+  "changed": "2026-11-29"
  },
  "/corrections/": {
   "hash": "d65cc0c273912c1c",
@@ -5268,7 +5268,7 @@
   "changed": "2026-11-19"
  },
  "/growing/": {
-  "hash": "b1d9278651c56aab",
+  "hash": "4a6bc0c004696e79",
   "changed": "2026-11-29"
  },
  "/guide/": {
@@ -5276,40 +5276,44 @@
   "changed": "2026-11-26"
  },
  "/heat-assembly/": {
-  "hash": "61cf822c3051c2e0",
+  "hash": "3341ddd0d47f4ed3",
   "changed": "2026-11-29"
  },
  "/heat-economy/": {
-  "hash": "a84c70cf483dd687",
-  "changed": "2026-11-26"
+  "hash": "69ea93cdf5696d31",
+  "changed": "2026-11-29"
  },
  "/heat-economy/businesses/": {
-  "hash": "895cc39aec527bb7",
-  "changed": "2026-11-26"
+  "hash": "6c4604f3df1db0e6",
+  "changed": "2026-11-29"
  },
  "/heat-economy/conditions/": {
-  "hash": "8f1f7fd1706c72c6",
-  "changed": "2026-11-26"
+  "hash": "e1961b21ed77cdf6",
+  "changed": "2026-11-29"
  },
  "/heat-economy/flows/": {
-  "hash": "0bdb01e2940dd510",
-  "changed": "2026-11-21"
+  "hash": "fba2c8240a0fd349",
+  "changed": "2026-11-29"
  },
  "/heat-economy/money/": {
-  "hash": "b6106ec45c55d09c",
-  "changed": "2026-11-28"
+  "hash": "0a40720f02902f79",
+  "changed": "2026-11-29"
  },
  "/heat-economy/money/careers/": {
-  "hash": "d8d416871eca6f84",
-  "changed": "2026-11-28"
+  "hash": "07bc30aa80770327",
+  "changed": "2026-11-29"
  },
  "/heat-economy/money/opportunities/": {
-  "hash": "1487d188ab4eebcb",
+  "hash": "8aad4ce2ba7e3986",
   "changed": "2026-11-29"
  },
  "/heat-economy/opportunities/": {
-  "hash": "944c28f7fef381a5",
-  "changed": "2026-11-26"
+  "hash": "0b06af7b2abd4b42",
+  "changed": "2026-11-29"
+ },
+ "/heat-economy/where-costs-land/": {
+  "hash": "86f2156b9ff19c99",
+  "changed": "2026-11-29"
  },
  "/heat-futures/": {
   "hash": "b3f8d1f357b60d04",
@@ -5320,7 +5324,7 @@
   "changed": "2026-10-01"
  },
  "/heat-network/": {
-  "hash": "56c2d38af78443e9",
+  "hash": "7bf438b3869e49b3",
   "changed": "2026-11-29"
  },
  "/heat-tools/": {
@@ -5484,7 +5488,7 @@
   "changed": "2026-11-26"
  },
  "/live-through-a-heatwave/": {
-  "hash": "783f4f2684b89e6f",
+  "hash": "dbd56be3f30fa5b9",
   "changed": "2026-11-29"
  },
  "/living-knowledge/": {
@@ -6144,19 +6148,19 @@
   "changed": "2026-11-29"
  },
  "/print/actions-clinics/": {
-  "hash": "64a1a6d9f8131216",
+  "hash": "23b87592cd76f229",
   "changed": "2026-11-29"
  },
  "/print/actions-homes/": {
-  "hash": "374bb6a91071de05",
+  "hash": "7ff0722d00398435",
   "changed": "2026-11-29"
  },
  "/print/actions-neighbourhoods/": {
-  "hash": "03ed6c12f758f869",
+  "hash": "ef318baff0959c9c",
   "changed": "2026-11-29"
  },
  "/print/actions-schools/": {
-  "hash": "f069a3e4bda5bf8a",
+  "hash": "338b25cf667537f4",
   "changed": "2026-11-29"
  },
  "/print/actions-summer/": {
@@ -6164,7 +6168,7 @@
   "changed": "2026-11-29"
  },
  "/print/actions-work-2/": {
-  "hash": "fbc2161fb1050ed7",
+  "hash": "29b8f66d07df4917",
   "changed": "2026-11-29"
  },
  "/print/actions-work/": {
@@ -6264,35 +6268,35 @@
   "changed": "2026-11-29"
  },
  "/print/cooling-dry/": {
-  "hash": "9628c880129d449d",
+  "hash": "599eafbafaa522f9",
   "changed": "2026-11-29"
  },
  "/print/cooling-flood/": {
-  "hash": "b1adaca28d63cf17",
+  "hash": "b2954a9a8e8f49f1",
   "changed": "2026-11-29"
  },
  "/print/cooling-homes/": {
-  "hash": "8342ca94e20333ec",
+  "hash": "89e8299dc222c27e",
   "changed": "2026-11-29"
  },
  "/print/cooling-markets/": {
-  "hash": "a39859696a7fef74",
+  "hash": "28a2c1b674108882",
   "changed": "2026-11-29"
  },
  "/print/cooling-schools/": {
-  "hash": "ff8a56785fe8a01f",
+  "hash": "b50ec85524f60e82",
   "changed": "2026-11-29"
  },
  "/print/cooling-system/": {
-  "hash": "c5e14a57207d0ee0",
+  "hash": "429a20f86d034faf",
   "changed": "2026-11-29"
  },
  "/print/cooling-waiting/": {
-  "hash": "af7e013f32f0322c",
+  "hash": "0e7c92f61d19b53c",
   "changed": "2026-11-29"
  },
  "/print/cooling-work/": {
-  "hash": "0aca9596238a5542",
+  "hash": "73073023c984544c",
   "changed": "2026-11-29"
  },
  "/print/dry-and-humid-heat/": {
@@ -6352,7 +6356,7 @@
   "changed": "2026-11-19"
  },
  "/signals/": {
-  "hash": "70aeaa9312f819ec",
+  "hash": "141f9cd20996427e",
   "changed": "2026-11-29"
  },
  "/signals/all/": {
@@ -6364,8 +6368,8 @@
   "changed": "2026-11-15"
  },
  "/solutions/": {
-  "hash": "59ae7e65d33fe761",
-  "changed": "2026-11-27"
+  "hash": "f3407bbfe0c6c234",
+  "changed": "2026-11-29"
  },
  "/sources/": {
   "hash": "e653ec6fd78ba4f1",

@@ -35,7 +35,7 @@ Evidence: source 1 below.
 
 **Who acts:** City and local governments, Employers and businesses, Community and civil society groups
 
-**Running and upkeep:** A daily refill and cleaning roster, often ₹500–2,000 a day per water point, and repairs before each season. Rough cost: about US$110–US$530 per site (₹10,000–₹50,000 at Indian prices).
+**Running and upkeep:** A daily refill and cleaning roster, often ₹500–2,000 a day per water point, and repairs before each season. Rough cost: about US$110–US$530 per site (₹10,000–₹50,000 at Indian prices, converted at ₹95 per US dollar, mid-2026).
 
 **What could stop it:** Nobody named to refill and repair it, or it goes up after the heat has started.
 

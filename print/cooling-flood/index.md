@@ -23,11 +23,11 @@ What to build or change, what keeps it working, the traps to avoid and rough cos
 
 Option | What it does | Keeps working with | Avoid | Rough cost |
 
-**Sponge parks** | Small parks shaped to hold, soak up and slowly release stormwater, with plants that cool the area around them. | An overflow, mosquito control and desilting before each monsoon. | Standing water. | About US$8,400–US$18,000 per park (₹8 lakh–₹17 lakh at Indian prices) |
-**Restored ponds and lakes** | Desilted, protected water bodies with planted edges that store floodwater, recharge groundwater and cool their surroundings. | Sewage diverted away, and rubbish kept out. | Calling a polluted pond a cooling asset. | About US$38,000–US$320,000 per pond (₹36 lakh–₹3 crore at Indian prices) |
-**Planted drains and rain gardens** | Channels and hollows that slow, clean and soak up runoff from roofs and lanes. | Rubbish collection and an overflow. | Places where they will become open garbage drains. | About US$5.3–US$32 per m² (₹500–₹3,000 at Indian prices) |
-**Permeable paving** | Paving that lets rain soak in instead of running off. | Regular cleaning so it does not clog. | Claiming it cools unless there is shade and moist soil too. | About US$9.5–US$26 per m² (₹900–₹2,500 at Indian prices) |
-**Recharge pits** | Small pits that send roof and courtyard runoff into the ground. | A filter, so polluted water does not reach shallow wells. | Recharging dirty runoff. | About US$53–US$320 per pit (₹5,000–₹30,000 at Indian prices) |
+**Sponge parks** | Small parks shaped to hold, soak up and slowly release stormwater, with plants that cool the area around them. | An overflow, mosquito control and desilting before each monsoon. | Standing water. | About US$8,400–US$18,000 per park (₹8 lakh–₹17 lakh at Indian prices, converted at ₹95 per US dollar, mid-2026) |
+**Restored ponds and lakes** | Desilted, protected water bodies with planted edges that store floodwater, recharge groundwater and cool their surroundings. | Sewage diverted away, and rubbish kept out. | Calling a polluted pond a cooling asset. | About US$38,000–US$320,000 per pond (₹36 lakh–₹3 crore at Indian prices, converted at ₹95 per US dollar, mid-2026) |
+**Planted drains and rain gardens** | Channels and hollows that slow, clean and soak up runoff from roofs and lanes. | Rubbish collection and an overflow. | Places where they will become open garbage drains. | About US$5.3–US$32 per m² (₹500–₹3,000 at Indian prices, converted at ₹95 per US dollar, mid-2026) |
+**Permeable paving** | Paving that lets rain soak in instead of running off. | Regular cleaning so it does not clog. | Claiming it cools unless there is shade and moist soil too. | About US$9.5–US$26 per m² (₹900–₹2,500 at Indian prices, converted at ₹95 per US dollar, mid-2026) |
+**Recharge pits** | Small pits that send roof and courtyard runoff into the ground. | A filter, so polluted water does not reach shallow wells. | Recharging dirty runoff. | About US$53–US$320 per pit (₹5,000–₹30,000 at Indian prices, converted at ₹95 per US dollar, mid-2026) |
 
 ## What the evidence says
 

@@ -405,7 +405,7 @@ async function build() {
     const st = sh.st, slug = `actions-${st.id}${sh.part ? "-" + (sh.part + 1) : ""}`, of = sh.parts > 1 ? ` (${sh.part + 1} of ${sh.parts})` : "";
     const inst = id => (D.INSTITUTIONS.find(i => i.id === id) || {}).name || id;
     const costOf = ref => { const pl = ref && D.COOL_PLACES.find(x => x.id === ref[0]), o = pl && pl.options.find(x => x.name === ref[1]);
-      return o && o.cost && o.cost.conf !== "low" && o.cost.high ? ` Rough cost: about ${usd(o.cost.low)}–${usd(o.cost.high)} per ${esc(o.cost.unit)} (${inr(o.cost.low)}–${inr(o.cost.high)} at Indian prices).` : ""; };
+      return o && o.cost && o.cost.conf !== "low" && o.cost.high ? ` Rough cost: about ${usd(o.cost.low)}–${usd(o.cost.high)} per ${esc(o.cost.unit)} (${inr(o.cost.low)}–${inr(o.cost.high)} at Indian prices, converted at ₹${FX} per US dollar, ${D.COOL_FX.asOf}).` : ""; };
     const line = (c, k) => k === "who" ? esc(c.who.map(inst).join(", ")) : k === "running" ? esc(c.running) + costOf(c.cost)
       : k === "evidence" ? esc(c.evidence.text) : k === "worksIf" ? esc(c.worksIf.join("; ")) + "." : esc(c[k]);
     const srcs = sh.cards.map(c => c.evidence.source).filter((v, i, a) => a.findIndex(w => w.url === v.url) === i);
@@ -426,7 +426,7 @@ async function build() {
 
   // 5. Cooling options, one sheet per place
   for (const pl of D.COOL_PLACES) {
-    const cost = c => !c || c.conf === "low" || !c.high ? "No solid range: get local quotes" : `About ${usd(c.low)}–${usd(c.high)} per ${esc(c.unit)} (${inr(c.low)}–${inr(c.high)} at Indian prices)`;
+    const cost = c => !c || c.conf === "low" || !c.high ? "No solid range: get local quotes" : `About ${usd(c.low)}–${usd(c.high)} per ${esc(c.unit)} (${inr(c.low)}–${inr(c.high)} at Indian prices, converted at ₹${FX} per US dollar, ${D.COOL_FX.asOf})`;
     const body = `<div class="cols" style="margin-top:8px"><div class="box"><b>Protects.</b> ${esc(pl.protects)}</div><div class="box hot"><b>Key caution.</b> ${esc(pl.caution)}</div></div>
       <h2>Options, and what keeps each working</h2>
       <table><tr><th style="width:17%">Option</th><th>What it does</th><th>Keeps working with</th><th>Avoid</th><th style="width:20%">Rough cost</th></tr>

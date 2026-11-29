@@ -1,7 +1,7 @@
 ---
 title: "Ideas for businesses and services that protect people from heat"
 url: https://beattheheat.asia/heat-economy/opportunities/
-updated: 2026-11-26
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 

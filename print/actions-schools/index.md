@@ -22,7 +22,7 @@ Children in hot classrooms learn less and fall ill more easily. Most fixes are s
 
 **Who acts:** Schools and education authorities, City and local governments, Development banks, donors and climate funds
 
-**Running and upkeep:** A line in the school maintenance budget for recoating; anchors checked before the monsoon. Rough cost: about US$2.6–US$3.7 per m² for a coating (₹250–₹350 at Indian prices).
+**Running and upkeep:** A line in the school maintenance budget for recoating; anchors checked before the monsoon. Rough cost: about US$2.6–US$3.7 per m² for a coating (₹250–₹350 at Indian prices, converted at ₹95 per US dollar, mid-2026).
 
 **What could stop it:** Canopies not anchored for monsoon winds, and no budget to recoat.
 
@@ -35,7 +35,7 @@ Evidence: source 1 below.
 
 **Who acts:** Schools and education authorities, Water authorities
 
-**Running and upkeep:** Filter changes, cleaning and a supply that lasts the hottest weeks. Rough cost: about US$110–US$530 per point (₹10,000–₹50,000 at Indian prices).
+**Running and upkeep:** Filter changes, cleaning and a supply that lasts the hottest weeks. Rough cost: about US$110–US$530 per point (₹10,000–₹50,000 at Indian prices, converted at ₹95 per US dollar, mid-2026).
 
 **What could stop it:** One tap for hundreds of children, or filters nobody changes.
 
@@ -61,7 +61,7 @@ Evidence: source 3 below.
 
 **Who acts:** Schools and education authorities, City and local governments, Community and civil society groups
 
-**Running and upkeep:** Watering through the holidays, when nobody is at school. Rough cost: about US$2,100–US$42,000 per school, from basic greening to a full package (₹2 lakh–₹40 lakh at Indian prices).
+**Running and upkeep:** Watering through the holidays, when nobody is at school. Rough cost: about US$2,100–US$42,000 per school, from basic greening to a full package (₹2 lakh–₹40 lakh at Indian prices, converted at ₹95 per US dollar, mid-2026).
 
 **What could stop it:** Planting that dies in the first summer break.
 

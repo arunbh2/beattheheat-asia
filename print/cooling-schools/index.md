@@ -23,10 +23,10 @@ What to build or change, what keeps it working, the traps to avoid and rough cos
 
 Option | What it does | Keeps working with | Avoid | Rough cost |
 
-**Cool classroom roofs** | A reflective coat or a ventilated second roof over the hottest classrooms. | A line in the school’s maintenance budget. | Roof canopies that are not anchored for monsoon winds. | About US$2.6–US$3.7 per m² for a coating (₹250–₹350 at Indian prices) |
-**Shaded play space** | Trees, shade structures and less hard paving where children play. | Watering through the holidays, when nobody is at school. | Planting that dies in the first summer break. | About US$2,100–US$42,000 per school, from basic greening to a full package (₹2 lakh–₹40 lakh at Indian prices) |
+**Cool classroom roofs** | A reflective coat or a ventilated second roof over the hottest classrooms. | A line in the school’s maintenance budget. | Roof canopies that are not anchored for monsoon winds. | About US$2.6–US$3.7 per m² for a coating (₹250–₹350 at Indian prices, converted at ₹95 per US dollar, mid-2026) |
+**Shaded play space** | Trees, shade structures and less hard paving where children play. | Watering through the holidays, when nobody is at school. | Planting that dies in the first summer break. | About US$2,100–US$42,000 per school, from basic greening to a full package (₹2 lakh–₹40 lakh at Indian prices, converted at ₹95 per US dollar, mid-2026) |
 **Shade on classroom windows** | Screens or awnings on the sunny side of classrooms. | Fixing them back after each monsoon. | Making rooms so dark that lights and fans run all day. | No solid range: get local quotes |
-**Drinking water at school** | Enough safe, cool water for every child, with time in the timetable to drink it. | Filter changes and cleaning. | One tap for hundreds of children. | About US$110–US$530 per point (₹10,000–₹50,000 at Indian prices) |
+**Drinking water at school** | Enough safe, cool water for every child, with time in the timetable to drink it. | Filter changes and cleaning. | One tap for hundreds of children. | About US$110–US$530 per point (₹10,000–₹50,000 at Indian prices, converted at ₹95 per US dollar, mid-2026) |
 
 ## What the evidence says
 

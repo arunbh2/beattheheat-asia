@@ -24,9 +24,9 @@ What to build or change, what keeps it working, the traps to avoid and rough cos
 Option | What it does | Keeps working with | Avoid | Rough cost |
 
 **Care for the trees you have** | Better tree pits, mulch, compost and looser soil so existing trees take up water and survive. | A yearly care round. | Replanting instead of fixing why trees die. | No solid range: get local quotes |
-**Rainwater for trees** | Store runoff from roofs and streets to water trees and gardens through dry spells. | Clean tanks and a plan for the dry months. | Planting with no water source at all. | About US$210–US$2,100 per site (₹20,000–₹2 lakh at Indian prices) |
+**Rainwater for trees** | Store runoff from roofs and streets to water trees and gardens through dry spells. | Clean tanks and a plan for the dry months. | Planting with no water source at all. | About US$210–US$2,100 per site (₹20,000–₹2 lakh at Indian prices, converted at ₹95 per US dollar, mid-2026) |
 **Treated wastewater for parks** | Use treated water from a treatment plant for parks and tree corridors, so greenery does not compete with drinking water. | Treatment that is checked. | Untreated sewage on public land. | No solid range: get local quotes |
-**Street trees with three years’ care** | Hardy, shade-giving species, chosen for the heat and drought ahead. | Species choice, root space, water and a named owner. | Counting planted trees. | About US$21–US$84 per tree, with 2–3 years’ care (₹2,000–₹8,000 at Indian prices) |
+**Street trees with three years’ care** | Hardy, shade-giving species, chosen for the heat and drought ahead. | Species choice, root space, water and a named owner. | Counting planted trees. | About US$21–US$84 per tree, with 2–3 years’ care (₹2,000–₹8,000 at Indian prices, converted at ₹95 per US dollar, mid-2026) |
 **Dense mini-forests** | Small, densely planted native woods on spare public land. | Water through the first years. | Assuming they beat ordinary shade trees on value. | No solid range: get local quotes |
 
 ## What the evidence says

@@ -1,0 +1,46 @@
+#!/usr/bin/env node
+// Common Shade: checks the heat economy model and "Where heat's costs land" (briefs/heat-economy-1000x-prompt.md,
+// Phase 1): the gate (only confirmed evidence), the numbers discipline (every figure in its frame and word for word in
+// its checked text; no totals), the editorial labels, the page without JavaScript, the diagram and its text twin, and
+// the same words in llms-full.txt. Fixtures test the rules on broken records without touching published data.
+"use strict";
+const fs = require("fs"), path = require("path");
+const ROOT = path.join(__dirname, ".."), M = require("./heat-economy.js"), T = require("./heat-economy-text.js");
+const read = p => fs.readFileSync(path.join(ROOT, p), "utf8");
+let fails = 0; const ok = (c, m) => { console.log(`  ${c ? "ok  " : "FAIL"} ${m}`); if (!c) fails++; };
+const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+const m = M.load(), P = m.public;
+ok(M.validate().length === 0, `the model validates (${M.validate().slice(0, 3).join("; ") || "no problems"})`);
+ok(P.length > 0, `${P.length} public records`);
+ok(P.every(f => f.evidence && f.evidence.text && f.evidence.sources.length && f.evidence.sources.every(s => /^https?:\/\//.test(s.url))), "every public record carries its checked text and a source with a link");
+ok(P.every(f => !f.ref.claim || fs.existsSync(path.join(ROOT, f.evidence.via))), "every cited claim comes from a batch's confirmed.json");
+ok(P.filter(f => f.ref.source).every(f => f.evidence.via.startsWith("data/inbox/")), "every cited staged source comes from a checked inbox batch");
+ok(P.every(f => (f.figures || []).every(g => f.evidence.text.includes(g.value))), "every figure appears word for word in its checked text");
+ok(P.every(f => (f.figures || []).every(g => g.value && g.unit && g.year && g.scope && M.METHOD[g.method])), "every figure keeps its frame: value, what it measures, when, scope and method");
+
+// fixtures: the rules on broken records
+const base = { id: "f-fixture", channel: "work", place: { country: "IN" }, first: "workers", lands: null, method: "reported", visibility: "studied", reading: "A reading.", ref: { claim: "x/y" }, evidence: { text: "Workers lost 10% of their hours.", sources: [] } };
+const has = (f, re) => M.check([f]).some(x => re.test(x));
+ok(has(Object.assign({}, base, { figures: [{ value: "12%", unit: "hours", year: "2024", scope: "a study", method: "reported" }] }), /not in the cited text/), "fixture: a figure not in its checked text is refused");
+ok(has(Object.assign({}, base, { figures: [{ value: "10%", unit: "hours" }] }), /has no year/), "fixture: a figure without its year (frame) is refused");
+ok(has(Object.assign({}, base, { figures: [{ value: "10%", unit: "total of hours", year: "2024", scope: "x", method: "reported" }] }), /total Common Shade made/), "fixture: a total made by Common Shade is refused");
+ok(has(Object.assign({}, base, { channel: "tourism" }), /channel tourism/) && has(Object.assign({}, base, { lands: "landlords" }), /lands landlords/), "fixture: an unknown channel or actor is refused");
+ok(has(Object.assign({}, base, { reading: "" }), /reading missing/), "fixture: a record without its editorial reading is refused");
+ok(has(Object.assign({}, base, { visibility: "hidden" }), /visibility hidden/), "fixture: an unknown visibility is refused");
+
+// the page
+const page = read("heat-economy/where-costs-land/index.html"), md = read("heat-economy/where-costs-land/index.md"), llms = read("llms-full.txt");
+ok(P.every(f => page.includes(`id="${f.id}"`) && page.includes(esc(f.evidence.text))), "every public record is on the page in the HTML (works without JavaScript)");
+ok(m.held.every(f => !page.includes(`id="${f.id}"`)), "no held-back record is on the page");
+ok(page.includes('class="hx-svg"') && page.includes('role="img"') && page.includes(esc(T.diagram.table)), "the diagram is an image with a title and a text list beside it");
+ok(page.includes(esc(T.editorial)) && page.includes("Common Shade's reading") || page.includes("Common Shade&#39;s reading"), "the editorial reading is labelled");
+ok(T.limits.every(l => page.includes(esc(l))), "the limits of adaptation and the link with mitigation are on the page");
+ok(!/\b(total|in all|altogether|combined)\b[^.]{0,40}(US\$|USD|THB|S\$|₹|billion|million)/i.test(md), "the page adds no money together");
+ok(/aria-current="page"[^>]*>Where costs land/.test(page) || page.includes('href="/heat-economy/where-costs-land/" aria-current="page"'), "the page sits in the heat economy section's tabs");
+ok(read("heat-economy/index.html").includes('href="/heat-economy/where-costs-land/"'), "the heat economy hub links to it");
+ok(llms.includes("## " + T.title) && P.every(f => llms.includes(f.evidence.text)), "llms-full.txt carries the section with every public record, in the same words");
+const v = M.views(P);
+ok(v.empty.every(l => page.includes(esc(l))), "parts of the economy with no checked record are named, not hidden");
+console.log(fails ? `heat economy check: ${fails} failing` : `heat economy check passed: ${P.length} public records, ${m.held.length} held back, ${v.channels.length} of ${Object.keys(M.CHANNEL).length} channels with records`);
+process.exit(fails ? 1 : 0);

@@ -23,10 +23,10 @@ What to build or change, what keeps it working, the traps to avoid and rough cos
 
 Option | What it does | Keeps working with | Avoid | Rough cost |
 
-**Shade over stalls and aisles** | Nets, fabric or a light frame with climbing plants over the places vendors sit. | Storm-proof fixing and someone to replace worn cloth. | Shade that blocks fire access or loading. | About US$3.2–US$9.5 per m² for shade nets (₹300–₹900 at Indian prices) |
-**Water and rehydration points** | Safe drinking water for vendors and customers. | A refill and cleaning roster agreed with the market association. | Points nobody is responsible for. | About US$110–US$530 per site (₹10,000–₹50,000 at Indian prices) |
-**Planted drains and rain gardens** | Planted channels and hollows that soak up runoff so the market does not flood after a storm. | Rubbish collection, or they clog. | Building them where waste is dumped. | About US$5.3–US$32 per m² (₹500–₹3,000 at Indian prices) |
-**A whole-market package** | Shade, water, cool roofs, drainage, trees and waste collection together, run with the vendors. | A vendor committee with a say over the design and the upkeep. | Beautification that pushes informal vendors out. | About US$11,000–US$53,000 per market cluster (₹10 lakh–₹50 lakh at Indian prices) |
+**Shade over stalls and aisles** | Nets, fabric or a light frame with climbing plants over the places vendors sit. | Storm-proof fixing and someone to replace worn cloth. | Shade that blocks fire access or loading. | About US$3.2–US$9.5 per m² for shade nets (₹300–₹900 at Indian prices, converted at ₹95 per US dollar, mid-2026) |
+**Water and rehydration points** | Safe drinking water for vendors and customers. | A refill and cleaning roster agreed with the market association. | Points nobody is responsible for. | About US$110–US$530 per site (₹10,000–₹50,000 at Indian prices, converted at ₹95 per US dollar, mid-2026) |
+**Planted drains and rain gardens** | Planted channels and hollows that soak up runoff so the market does not flood after a storm. | Rubbish collection, or they clog. | Building them where waste is dumped. | About US$5.3–US$32 per m² (₹500–₹3,000 at Indian prices, converted at ₹95 per US dollar, mid-2026) |
+**A whole-market package** | Shade, water, cool roofs, drainage, trees and waste collection together, run with the vendors. | A vendor committee with a say over the design and the upkeep. | Beautification that pushes informal vendors out. | About US$11,000–US$53,000 per market cluster (₹10 lakh–₹50 lakh at Indian prices, converted at ₹95 per US dollar, mid-2026) |
 
 ## What the evidence says
 

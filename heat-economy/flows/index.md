@@ -1,7 +1,7 @@
 ---
 title: "Follow the money"
 url: https://beattheheat.asia/heat-economy/flows/
-updated: 2026-11-21
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 

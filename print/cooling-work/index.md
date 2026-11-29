@@ -23,11 +23,11 @@ What to build or change, what keeps it working, the traps to avoid and rough cos
 
 Option | What it does | Keeps working with | Avoid | Rough cost |
 
-**Rest shelters on work routes** | Shade, seating and water where workers can recover during a shift. | Paid rest time, and someone who cleans and refills it. | Treating the shelter as a substitute for work rules. | About US$1,600–US$5,300 per site (₹1.5 lakh–₹5 lakh at Indian prices) |
-**Drinking water and rehydration salts** | Refill points with safe water and oral rehydration salts at markets, sites and junctions. | A daily refill and cleaning roster, often ₹500–2,000 a day. | Counting it as cooling: it protects bodies, not temperatures. | About US$110–US$530 per site (₹10,000–₹50,000 at Indian prices) |
-**Shade nets** | Quick shade over junctions, queues and work yards. | Poles set firmly into the ground, and nets up before the heat starts. | Bamboo frames that fall in the first storm. | About US$3.2–US$9.5 per m² (₹300–₹900 at Indian prices) |
-**Shade trees on work routes** | Canopy along the streets where people work and wait. | Water, root space and three years of care. | Counting saplings planted instead of canopy that survives. | About US$21–US$84 per tree, with 2–3 years’ care (₹2,000–₹8,000 at Indian prices) |
-**Misting at hotspots** | Fine water spray at a few crowded, dry spots. | Safe water, drainage, filters and a technician. | Humid places and water-short cities: in humid heat the benefit roughly halves. | About US$420–US$2,100 per site (₹40,000–₹2 lakh at Indian prices) |
+**Rest shelters on work routes** | Shade, seating and water where workers can recover during a shift. | Paid rest time, and someone who cleans and refills it. | Treating the shelter as a substitute for work rules. | About US$1,600–US$5,300 per site (₹1.5 lakh–₹5 lakh at Indian prices, converted at ₹95 per US dollar, mid-2026) |
+**Drinking water and rehydration salts** | Refill points with safe water and oral rehydration salts at markets, sites and junctions. | A daily refill and cleaning roster, often ₹500–2,000 a day. | Counting it as cooling: it protects bodies, not temperatures. | About US$110–US$530 per site (₹10,000–₹50,000 at Indian prices, converted at ₹95 per US dollar, mid-2026) |
+**Shade nets** | Quick shade over junctions, queues and work yards. | Poles set firmly into the ground, and nets up before the heat starts. | Bamboo frames that fall in the first storm. | About US$3.2–US$9.5 per m² (₹300–₹900 at Indian prices, converted at ₹95 per US dollar, mid-2026) |
+**Shade trees on work routes** | Canopy along the streets where people work and wait. | Water, root space and three years of care. | Counting saplings planted instead of canopy that survives. | About US$21–US$84 per tree, with 2–3 years’ care (₹2,000–₹8,000 at Indian prices, converted at ₹95 per US dollar, mid-2026) |
+**Misting at hotspots** | Fine water spray at a few crowded, dry spots. | Safe water, drainage, filters and a technician. | Humid places and water-short cities: in humid heat the benefit roughly halves. | About US$420–US$2,100 per site (₹40,000–₹2 lakh at Indian prices, converted at ₹95 per US dollar, mid-2026) |
 
 ## What the evidence says
 

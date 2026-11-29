@@ -5,7 +5,7 @@ updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 101 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 102 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-101 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 3 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
+102 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 3 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -212,6 +212,43 @@ Raised timber houses, roof openings and alleys show how buildings in humid heat 
 [Living Knowledge](https://beattheheat.asia/living-knowledge/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Living%20Knowledge%20across%20Southeast%20Asia&ref=g-living-knowledge-southeast-asia#way-share)
+
+Tool improved · Practical measures
+
+### Where heat's costs land
+
+Added 29 November 2026 · Feature published 29 November 2026
+
+Why it matters our readingHeat's costs travel from workers' bodies and hours into household budgets, unpaid care and city budgets. A new page follows them record by record, from where a cost first falls to who carries it in the end, and shows which costs no one counts.
+
+- India
+- Bangladesh
+- Thailand
+- Singapore
+- South and Southeast Asia
+- Workers in heat-exposed jobs
+- Women whose livelihoods are held back by unequal access
+- Heat-safe work
+- Heat action plans
+
+ReviewEvery record reuses a claim the site's source check had already confirmed, so no new claim was published. Figures keep their sources' frames and are never added together; where a cost lands is labelled Common Shade's reading..
+
+What it took to add this
+
+- **The question.** Where do the costs of heat land, who carries them in the end, and which of them does anyone count?
+
+- **What is still open.** Water and the market for protection have no checked record yet; household budgets, energy and the wider economy have few. The research waves of the heat economy brief follow each channel in turn.
+
+See for yourself:
+
+How it connects
+
+- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · from the site's records
+Records on piece pay, quotas and missing toilets show how work arrangements pass heat's costs to workers.
+
+[Follow the costs](https://beattheheat.asia/heat-economy/where-costs-land/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Where%20heat's%20costs%20land&ref=g-heat-economy-costs-land#way-share)
 
 Tool improved · Institutions and plans
 
