@@ -1176,6 +1176,19 @@
         "open": "Jacobabad, windcatchers in Hyderabad, Sindh, Tharu mud houses, char and coastal houses in Bangladesh, Red Crescent early action and Sri Lanka's dry-zone tank villages, whose studies sit on hosts this session could not reach; searches in Bangla, Urdu, Sindhi, Nepali, Sinhala and Tamil." },
       "pages": [["/living-knowledge/", "Living Knowledge"], ["/living-knowledge/coverage/#emerging", "Conditions named in one place so far"]], "action": ["Browse the practices", "/living-knowledge/#browse"],
       "links": [{ "to": "lever:heatrules", "why": "Records from Nepal and Bangladesh show daily wages deciding whether outdoor workers can rest.", "basis": "record" }]
+    },
+    {
+      "id": "g-living-knowledge-africa", "kind": "tool", "root": "practical", "added": "2026-11-29", "pr": 380,
+      "title": "Living Knowledge: learning from elsewhere, Africa",
+      "why": "Earth roofs and Nubian vaults in Burkina Faso, windcatchers in Cairo, shade for mothers on the Kenyan coast and rest among injera bakers in Addis Ababa, each set beside an Asian practice with what matches, what differs and what to test before one place learns from another.",
+      "places": ["region"], "people": ["women", "workers"], "topics": ["coolbydesign", "heatrules"],
+      "event": { "what": "Feature published", "date": "2026-11-29" },
+      "review": "Twelve sources were staged and ten confirmed on GitHub; two records stay held back because their sources could not be read. Links between places are analogues or contrasts, never a claimed transfer. Every record carries an editorial reading only.",
+      "effort": { "asked": "Which documented African practices for living with heat can South and Southeast Asia learn from, and under what conditions?",
+        "inbox": "data/inbox/2026-11-lk-wave4-africa",
+        "open": "Swahili stone houses in Mombasa and Moroccan courtyards in a readable copy; Senegal, Sudan, Kano, market traders in Accra and Lagos, and nomadic shelter; sources in French, Hausa, Arabic, Amharic and Swahili." },
+      "pages": [["/living-knowledge/", "Living Knowledge"]], "action": ["Browse the practices", "/living-knowledge/#browse"],
+      "links": [{ "to": "lever:coolbydesign", "why": "Earth roofs, vaults and windcatchers from Africa sit beside Asian roofs and courtyards with the conditions compared.", "basis": "record" }]
     }
   ]
 }

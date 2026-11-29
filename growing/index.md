@@ -5,7 +5,7 @@ updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 98 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 99 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-98 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 3 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
+99 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 3 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -96,6 +96,43 @@ Records from Nepal and Bangladesh show daily wages deciding whether outdoor work
 [Living Knowledge](https://beattheheat.asia/living-knowledge/)[Conditions named in one place so far](https://beattheheat.asia/living-knowledge/coverage/#emerging)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Living%20Knowledge%20in%20Bangladesh%2C%20Pakistan%2C%20Nepal%20and%20Sri%20Lanka&ref=g-living-knowledge-south-asia#way-share)
+
+Tool improved · Practical measures
+
+### Living Knowledge: learning from elsewhere, Africa
+
+Added 29 November 2026 · Feature published 29 November 2026
+
+Why it matters our readingEarth roofs and Nubian vaults in Burkina Faso, windcatchers in Cairo, shade for mothers on the Kenyan coast and rest among injera bakers in Addis Ababa, each set beside an Asian practice with what matches, what differs and what to test before one place learns from another.
+
+- South and Southeast Asia
+- Women whose livelihoods are held back by unequal access
+- Workers in heat-exposed jobs
+- Cool by design
+- Heat-safe work
+
+ReviewTwelve sources were staged and ten confirmed on GitHub; two records stay held back because their sources could not be read. Links between places are analogues or contrasts, never a claimed transfer. Every record carries an editorial reading only.. 12 checked · 10 confirmed · 2 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** Which documented African practices for living with heat can South and Southeast Asia learn from, and under what conditions?
+- **The search.** 12 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 10 confirmed, and 2 could not be (1 blocked automated reading, 1 did not show the expected text).
+
+- **What is still open.** Swahili stone houses in Mombasa and Moroccan courtyards in a readable copy; Senegal, Sudan, Kano, market traders in Accra and Lagos, and nomadic shelter; sources in French, Hausa, Arabic, Amharic and Swahili.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-lk-wave4-africa/link-check.json)
+
+How it connects
+
+- [Cool by design](https://beattheheat.asia/actions/#coolbydesign) Action · from the site's records
+Earth roofs, vaults and windcatchers from Africa sit beside Asian roofs and courtyards with the conditions compared.
+
+[Browse the practices](https://beattheheat.asia/living-knowledge/#browse)
+[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Living%20Knowledge%3A%20learning%20from%20elsewhere%2C%20Africa&ref=g-living-knowledge-africa#way-share)
 
 Tool improved · Institutions and plans
 

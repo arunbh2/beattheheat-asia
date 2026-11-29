@@ -41,5 +41,37 @@ Common Shade's comparison of the two records' own fields and sources.
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Analogue [Banco earth roofs in rural Burkina Faso, and the move to metal sheets](https://beattheheat.asia/living-knowledge/banco-roofs-burkina/) and [Mud, hay and thatch houses, with more openings](https://beattheheat.asia/living-knowledge/kutcha-roofs/)**What matches:** Both are earth or thatch roofs that people describe as cooler than the metal or concrete roofs now common.
+
+**What differs:** Banco roofs in villages around Nouna, Burkina Faso, described in focus groups before a cool roof trial; mud-and-hay and thatched roofs in two villages of Jodhpur district, Rajasthan, recalled by older villagers. In Burkina Faso, metal roofs carry status, wood for supports is scarce and skilled builders are fewer. Neither rests on measured indoor temperature.
+
+**Test first:** Measure indoor temperature under earth and metal roofs in the same place, and ask who can still build and repair earth roofs, before promoting them.
+
+Common Shade's comparison of the two records' own fields and sources.
+
+- Analogue [White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up](https://beattheheat.asia/living-knowledge/cool-roof-views-africa/) and [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://beattheheat.asia/living-knowledge/plan-light-roofs/)**What matches:** Both concern light or reflective coats on the roofs of low-income homes to keep rooms cooler, and both name cost and tenure as deciding who can use them.
+
+**What differs:** Nouna and Umlazi record residents' views before any roof was painted; Ahmedabad measured indoor temperature in slum homes under reflective paint. Umlazi residents doubted that homes without proper roofs could take a coating; in Ahmedabad the source notes the roofs can be taken down and moved, which helps households without secure tenure.
+
+**Test first:** Ask residents what price, upkeep and roof type would make a coating usable, then measure indoor temperature through a hot season.
+
+Common Shade's comparison of the two records' own fields and sources.
+
+- Contrast [Papyrus reed mat ceilings and white-painted roofs in rural western Kenya](https://beattheheat.asia/living-knowledge/siaya-mat-ceilings/) and [Straw spread on roofs in the slums of Bhubaneswar and Cuttack](https://beattheheat.asia/living-knowledge/straw-roofs/)**What matches:** Both add a plant material to a metal roof to keep the sun's heat from reaching the room.
+
+**What differs:** In Siaya, papyrus mats were fitted inside as a ceiling in a trial, and indoor heat was measured: cooler by day, warmer at night. In Bhubaneswar and Cuttack, slum households lay straw on top of the roof themselves, and the effect was not measured. Straw on top shades the roof; a mat below the roof traps heat in the room at night.
+
+**Test first:** Measure both day and night indoor heat before adding any layer above or below a metal roof.
+
+Common Shade's comparison of the two records' own fields and sources.
+
+- Analogue [Nubian vault earth-brick houses in the Sahel, modelled in Burkina Faso](https://beattheheat.asia/living-knowledge/nubian-vault-burkina/) and [Double-height mud houses](https://beattheheat.asia/living-knowledge/double-height-mud-house/)**What matches:** Both are earth buildings whose thick walls damp the swing between day and night heat.
+
+**What differs:** The Nubian vault has an earth vault roof and no timber, studied by simulating one building in dry heat in Burkina Faso; the double-height mud houses near Dhaka were studied in humid heat by measurement and residents' responses.
+
+**Test first:** Measure indoor temperature through the hot months and check that masons trained in the technique are available.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ---
 Human edition: https://beattheheat.asia/living-knowledge/family/earth-lime-thatch/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

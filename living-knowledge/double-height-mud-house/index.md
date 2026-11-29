@@ -118,6 +118,15 @@ Each link says what matches, what differs, and what to test before learning from
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Analogue [Nubian vault earth-brick houses in the Sahel, modelled in Burkina Faso](https://beattheheat.asia/living-knowledge/nubian-vault-burkina/)
+**What matches:** Both are earth buildings whose thick walls damp the swing between day and night heat.
+
+**What differs:** The Nubian vault has an earth vault roof and no timber, studied by simulating one building in dry heat in Burkina Faso; the double-height mud houses near Dhaka were studied in humid heat by measurement and residents' responses.
+
+**Test first:** Measure indoor temperature through the hot months and check that masons trained in the technique are available.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - A larger comparison with measured night-time temperatures and flood resilience.

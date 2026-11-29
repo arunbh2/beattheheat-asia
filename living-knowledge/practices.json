@@ -6393,6 +6393,1701 @@
      ]
     }
    ]
+  },
+  {
+   "id": "banco-roofs-burkina",
+   "title": "Banco earth roofs in rural Burkina Faso, and the move to metal sheets",
+   "summary": "In villages around Nouna, people described banco earth roofs as better at keeping homes cool than the corrugated metal sheets that have replaced most of them. Metal keeps out rain and needs less upkeep, and it carries status: a banco house can mark a family as poor. Skilled banco builders and the wood to hold up the roof are becoming scarce.",
+   "domain": "buildings",
+   "category": "traditional",
+   "climates": [
+    "hot-dry"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "BF",
+     "place": "Villages in the Nouna health and demographic surveillance area",
+     "precision": "district",
+     "area": null,
+     "coastal": null
+    }
+   ],
+   "local_names": [
+    {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
+     "name": "banco",
+     "language": "French (as used in Burkina Faso)",
+     "note": "beaten earth or mud used for walls and roofs; the article writes 'banco' or 'beaten earth'"
+    }
+   ],
+   "evidence": [
+    "reported",
+    "interpretation"
+   ],
+   "fit": {
+    "humidity": "dry",
+    "water": "some",
+    "control": "household",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "None beyond the house",
+    "tenure": "The household's own house",
+    "materials": "Earth and wood for supports",
+    "skills": "Banco building and yearly upkeep",
+    "services": "None"
+   },
+   "labour": "Building and upkeep each year",
+   "water": "Some, for mixing earth",
+   "cost": null,
+   "fails_when": "Heavy rain soaks and weighs down the roof; wood for supports runs short; skilled builders are no longer there; families avoid a roof that marks them as poor.",
+   "uncertain": "No indoor temperature was measured in this study; the comparison rests on what people describe.",
+   "family": "earth-lime-thatch",
+   "heat_type": [
+    "dry"
+   ],
+   "region": "Elsewhere",
+   "access": [],
+   "url": "https://beattheheat.asia/living-knowledge/banco-roofs-burkina/",
+   "description": "Focus groups held before a cool roof trial asked about life under two roof types. Participants said banco roofs kept homes cool and that people used to sleep in peace under them, while metal sheets heat the house. Metal was seen as socially desirable and easier to maintain; banco roofs need upkeep, can fail in heavy rain and depend on wood for support.",
+   "mechanism": "A thick earth roof absorbs heat slowly and releases it later, so less of the midday heat reaches the room below; thin metal passes heat straight through.",
+   "benefits": "Built from local earth by people who know how; described with affection and as comfortable.",
+   "contraindications": "Structural safety in heavy rain; a roof that can collapse puts people at risk.",
+   "who": {
+    "decides": "Households",
+    "pays": "Households",
+    "maintains": "Households and local builders",
+    "benefits": "Everyone sleeping under the roof"
+   },
+   "equity": "Households who cannot afford metal stay under banco, and are called poor for it; households who can afford metal live in hotter rooms.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-banco-replaced",
+     "text": "The study reports that many banco roofs traditionally used in rural Burkina Faso have been replaced with corrugated metal sheets, because banco needs high maintenance and gives poor protection against rain.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "use",
+     "locator": "Introduction",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "nouna-cool-roofs"
+     ]
+    },
+    {
+     "id": "c-banco-cool",
+     "text": "Participants considered banco roofs superior for keeping homes cool.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "thermal",
+     "locator": "Results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "nouna-cool-roofs"
+     ]
+    },
+    {
+     "id": "c-banco-poor",
+     "text": "A participant said that in a banco house you are at peace, but people call you poor.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "constraint",
+     "locator": "Results, quotation",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "nouna-cool-roofs"
+     ]
+    },
+    {
+     "id": "c-banco-skill",
+     "text": "A participant said there is no longer a qualified hand for banco building like the people of the past.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "constraint",
+     "locator": "Results, quotation",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "nouna-cool-roofs"
+     ]
+    },
+    {
+     "id": "c-banco-wood",
+     "text": "The authors note that banco roofs need wood for structural support, and that wood is becoming scarcer.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "constraint",
+     "locator": "Discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "nouna-cool-roofs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cool-roof-views-africa",
+   "title": "White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up",
+   "summary": "Before cool roof trials in rural Burkina Faso and peri-urban South Africa, residents said they would welcome a cooler home but named the conditions: a price people without work can pay, a coating that lasts, local production and upkeep they can do themselves. In Umlazi, homes without proper roofs may not take a coating at all, and some older residents link white roofs with death.",
+   "domain": "buildings",
+   "category": "local",
+   "climates": [
+    "hot-dry",
+    "hot-humid"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "BF",
+     "place": "Villages in the Nouna health and demographic surveillance area",
+     "precision": "district",
+     "area": null,
+     "coastal": null
+    },
+    {
+     "country": "ZA",
+     "place": "Umlazi, peri-urban",
+     "precision": "city",
+     "area": "KwaZulu-Natal",
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "observed",
+    "reported",
+    "interpretation"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "low",
+    "control": "owner",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "None",
+    "tenure": "Permission to change the roof",
+    "materials": "Reflective coating and primer",
+    "skills": "Painting; yearly washing",
+    "services": "A supplier, ideally local"
+   },
+   "labour": "Painting, and washing the roof each year",
+   "water": "Some, for washing",
+   "cost": null,
+   "fails_when": "The coating costs more than households can pay; it wears off and needs constant upkeep; the home has no roof that can take it; people distrust a product brought from outside.",
+   "uncertain": "These studies record views before the roofs were painted; they do not measure temperature or health.",
+   "family": "earth-lime-thatch",
+   "heat_type": [
+    "dry",
+    "humid"
+   ],
+   "region": "Elsewhere",
+   "access": [
+    {
+     "group": "settlements",
+     "effect": "limited",
+     "text": "In Umlazi, residents said the cost of paint may put cool roofs out of reach of those most in need, since most people were unemployed.",
+     "claim": "c-crv-cost",
+     "needs": [
+      "income"
+     ],
+     "emerging": null
+    },
+    {
+     "group": "settlements",
+     "effect": "limited",
+     "text": "Residents asked whether a coating would suit informal homes that lack traditional roofs.",
+     "claim": "c-crv-informal",
+     "needs": [
+      "tenure"
+     ],
+     "emerging": null
+    },
+    {
+     "group": "older",
+     "effect": "limited",
+     "text": "Residents said some older people might believe that white roofs attract death.",
+     "claim": "c-crv-older",
+     "needs": [],
+     "emerging": null
+    }
+   ],
+   "url": "https://beattheheat.asia/living-knowledge/cool-roof-views-africa/",
+   "description": "In Nouna, focus groups judged a cool roof acceptable if it was affordable, effective, long-lasting and locally made; in a village where only 19 of 600 enrolled households had electricity, cost meant the price of the coating and its upkeep. In Umlazi, focus groups with community representatives welcomed the idea, worried about the cost of paint when most people were unemployed, asked whether it would suit informal homes without traditional roofs, and noted beliefs about white roofs among some older people.",
+   "mechanism": "A white coating reflects sunlight, so a metal roof heats up less and passes less heat into the room.",
+   "benefits": "Can be applied to existing metal roofs; in Umlazi the proposed paint can be applied by homeowners.",
+   "contraindications": "Paint safety and runoff where roofs collect drinking water; checking whether the room gets colder than wanted in winter.",
+   "who": {
+    "decides": "Homeowners",
+    "pays": "Households or a programme",
+    "maintains": "Homeowners",
+    "benefits": "People living under the roof"
+   },
+   "equity": "Households with the least money and the hottest homes are the ones residents expect to be priced out.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-crv-nouna",
+     "text": "In Nouna, affordability and longevity of the cool roof were major considerations affecting whether residents found it acceptable.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "constraint",
+     "locator": "Discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "nouna-cool-roofs"
+     ]
+    },
+    {
+     "id": "c-crv-electric",
+     "text": "Of the 600 households enrolled in the Nouna trial, only 19 had access to electricity.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "setting",
+     "locator": "Discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "nouna-cool-roofs"
+     ]
+    },
+    {
+     "id": "c-crv-cost",
+     "text": "Umlazi participants felt the current cost of paint may make the intervention inaccessible to those most in need of it, as most people were unemployed.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "constraint",
+     "locator": "Abstract, results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "umlazi-cool-roofs"
+     ]
+    },
+    {
+     "id": "c-crv-informal",
+     "text": "Umlazi participants questioned whether cool roofs would suit existing informal housing structures lacking traditional roofs.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "constraint",
+     "locator": "Abstract, results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "umlazi-cool-roofs"
+     ]
+    },
+    {
+     "id": "c-crv-older",
+     "text": "Participants raised concerns that some older people might believe that white roofs attract death.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "constraint",
+     "locator": "Abstract, results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "umlazi-cool-roofs"
+     ]
+    },
+    {
+     "id": "c-crv-diy",
+     "text": "The proposed paint can be applied by homeowners and needs washing once a year.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "method",
+     "locator": "Methods",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "umlazi-cool-roofs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siaya-mat-ceilings",
+   "title": "Papyrus reed mat ceilings and white-painted roofs in rural western Kenya",
+   "summary": "In a pilot in Siaya County, forty mud-walled houses with corrugated iron roofs were given white roof paint, papyrus reed mat ceilings or new windows, with screened doors and eaves against malaria mosquitoes. White roofs lowered the indoor heat index the most. Mat ceilings cooled the day but kept the night warmer.",
+   "domain": "buildings",
+   "category": "local",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "KE",
+     "place": "Rural villages, Siaya County, western Kenya",
+     "precision": "district",
+     "area": "Siaya County",
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "measured",
+    "observed",
+    "interpretation"
+   ],
+   "fit": {
+    "humidity": "humid",
+    "water": "low",
+    "control": "owner",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "None",
+    "tenure": "Permission to change the house",
+    "materials": "Papyrus reed mats, or reflective paint; insect mesh",
+    "skills": "Basic building",
+    "services": "A programme or supplier"
+   },
+   "labour": "Fitting mats or painting; upkeep",
+   "water": "None",
+   "cost": null,
+   "fails_when": "A mat ceiling traps heat at night; screening eaves without other changes can make rooms hotter; paint wears off without upkeep.",
+   "uncertain": "Ten houses per arm in one county; indoor heat, not people's heat strain or illness, was measured.",
+   "family": "earth-lime-thatch",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Elsewhere",
+   "access": [],
+   "url": "https://beattheheat.asia/living-knowledge/siaya-mat-ceilings/",
+   "description": "Houses were allocated at random to a cool roof, cross-ventilation, a papyrus mat ceiling or no change. Indoor temperature and humidity were logged continuously. Intervention houses had their doors, windows and eaves screened, which cut indoor mosquito numbers.",
+   "mechanism": "White paint reflects sunlight off the metal roof; a reed mat under the roof blocks heat radiating down during the day but also holds warmth in at night.",
+   "benefits": "Uses local reed mats or paint on houses people already live in; combined with screens, it also kept mosquitoes out.",
+   "contraindications": "Screens and ceilings change airflow; check night-time heat as well as daytime.",
+   "who": {
+    "decides": "Households, with the research team in the trial",
+    "pays": "The trial",
+    "maintains": "Households",
+    "benefits": "People sleeping in the house"
+   },
+   "equity": "Tested in poor rural houses where fans are out of reach; who pays outside a trial is not reported here.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-siaya-mats",
+     "text": "Mat-ceiling houses were fitted with papyrus reed mats installed horizontally across the roof space as a ceiling for cooling.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "method",
+     "locator": "Results, housing modifications",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "siaya-house-modifications"
+     ]
+    },
+    {
+     "id": "c-siaya-houses",
+     "text": "The rural houses had walls of mud and sticks and roofs of corrugated iron sheets.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "setting",
+     "locator": "Results, housing modifications",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "siaya-house-modifications"
+     ]
+    },
+    {
+     "id": "c-siaya-roof",
+     "text": "The indoor heat index was lowest in houses with white-painted cool roofs.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "thermal",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "siaya-house-modifications"
+     ]
+    },
+    {
+     "id": "c-siaya-night",
+     "text": "Mat-ceiling houses lowered the daytime heat index but raised it at night compared with unchanged houses.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "thermal",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "siaya-house-modifications"
+     ]
+    },
+    {
+     "id": "c-siaya-nets",
+     "text": "The authors note that hotter nights reduce the use of insecticide-treated bed nets.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "health",
+     "locator": "Introduction",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "siaya-house-modifications"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kilifi-mothers-shade",
+   "title": "Tree shade, airflow and water for mothers and newborns in coastal Kilifi",
+   "summary": "In a hot, dry season on Kenya's coast, pregnant and postpartum women rested on mats under trees, took their babies into shade on the advice of mothers-in-law, opened windows, bathed and drank cold water. Some slept outdoors at night, where mosquito nets cannot be used. Women could protect themselves and their babies better when partners and mothers-in-law shared water collection, housework and childcare.",
+   "domain": "care",
+   "category": "local",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "home",
+    "care"
+   ],
+   "places": [
+    {
+     "country": "KE",
+     "place": "Rabai and Kaloleni, rural Kilifi",
+     "precision": "district",
+     "area": "Kilifi",
+     "coastal": true
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "reported",
+    "interpretation"
+   ],
+   "fit": {
+    "humidity": "humid",
+    "water": "high",
+    "control": "household",
+    "setting": [
+     "home",
+     "care"
+    ]
+   },
+   "requires": {
+    "space": "Shaded outdoor space near the home",
+    "tenure": "None",
+    "materials": "Mats, water",
+    "skills": "None",
+    "services": "Reliable, safe water"
+   },
+   "labour": "Water collection, largely by women",
+   "water": "High",
+   "cost": null,
+   "fails_when": "Trees are cut down; water runs short; at night outdoor sleeping brings mosquitoes and safety risks; norms about modesty and newborn care hold women back.",
+   "uncertain": "Accounts from one coastal area in one season; no measurements. Remedies women described for babies are recorded in the source with respect and are not advice here.",
+   "family": "shared-shade",
+   "heat_type": [
+    "coastal-humid",
+    "compound"
+   ],
+   "region": "Elsewhere",
+   "access": [
+    {
+     "group": "women",
+     "effect": "uses",
+     "text": "Pregnant and postpartum women rest on mats under trees because rooms are too hot.",
+     "claim": "c-kil-mat",
+     "needs": [],
+     "emerging": null
+    },
+    {
+     "group": "women",
+     "effect": "limited",
+     "text": "Expectations about modesty, women's domestic workloads and newborn care limited how women could cool themselves.",
+     "claim": "c-kil-norms",
+     "needs": [
+      "household"
+     ],
+     "emerging": null
+    },
+    {
+     "group": "women",
+     "effect": "condition",
+     "text": "Women could protect themselves and their babies better when partners and mothers-in-law shared water collection, housework and childcare.",
+     "claim": "c-kil-share",
+     "needs": [
+      "household",
+      "sanitation"
+     ],
+     "emerging": null
+    },
+    {
+     "group": "children",
+     "effect": "uses",
+     "text": "Mothers-in-law advised keeping babies in shaded outdoor spaces in hot weather.",
+     "claim": "c-kil-mil",
+     "needs": [],
+     "emerging": null
+    }
+   ],
+   "url": "https://beattheheat.asia/living-knowledge/kilifi-mothers-shade/",
+   "description": "Women described five strategies: reducing clothing, seeking outdoor shade and fresh air, ventilating rooms, bathing and drinking cold water, and reducing or moving daily tasks. Trees were becoming scarcer, water was short and sometimes unsafe, electricity was unreliable, and expectations about modesty, housework and newborn care limited what women could do.",
+   "mechanism": "Shade and moving air outdoors are cooler than rooms that hold the day's heat; water cools the skin as it evaporates.",
+   "benefits": "Uses what households have at no cost; older women pass on the practice of keeping babies in the shade.",
+   "contraindications": "Malaria: outdoor sleeping without nets. For infants under six months, the source notes that WHO advises no water even on hot days; follow official health guidance.",
+   "who": {
+    "decides": "Women, negotiating with partners and mothers-in-law",
+    "pays": "Households",
+    "maintains": "Women",
+    "benefits": "Mothers and newborns"
+   },
+   "equity": "Women's ability to cool themselves and their babies depended on control over their time and labour and on household support.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-kil-five",
+     "text": "Women in rural Kilifi described seeking outdoor shade and fresh air among their main ways of coping with extreme heat.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Abstract, results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "kilifi-mothers-heat"
+     ]
+    },
+    {
+     "id": "c-kil-mat",
+     "text": "A woman said she takes her mat and rests under a tree because inside the house the body feels as if it is burning.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, 3.2",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "kilifi-mothers-heat"
+     ]
+    },
+    {
+     "id": "c-kil-mil",
+     "text": "Mothers-in-law reinforced the practice of keeping babies in shaded outdoor areas during hot weather.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, 3.2",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "kilifi-mothers-heat"
+     ]
+    },
+    {
+     "id": "c-kil-night",
+     "text": "Many chose to sleep outdoors despite unsafe locations, security risks and mosquitoes; a health volunteer advised against it because nets cannot be used outside.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "health",
+     "locator": "Results, 3.2",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "kilifi-mothers-heat"
+     ]
+    },
+    {
+     "id": "c-kil-trees",
+     "text": "Outdoor shade was becoming scarce as tree cover diminished.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "constraint",
+     "locator": "Results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "kilifi-mothers-heat"
+     ]
+    },
+    {
+     "id": "c-kil-norms",
+     "text": "Expectations about modesty, women's domestic workloads and appropriate newborn care constrained women's coping.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "constraint",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "kilifi-mothers-heat"
+     ]
+    },
+    {
+     "id": "c-kil-share",
+     "text": "Women were better able to protect themselves and their infants when male partners and mothers-in-law shared water collection, household work and childcare.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "access",
+     "locator": "Discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "kilifi-mothers-heat"
+     ]
+    },
+    {
+     "id": "c-kil-water",
+     "text": "Water was one of the few cooling options for households without electricity or fans.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "constraint",
+     "locator": "Discussion, 4.4",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "kilifi-mothers-heat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "delga-shadow-to-shadow",
+   "title": "Moving from shade to shade through the day: pregnancy in the hot season in rural Burkina Faso",
+   "summary": "In a village in rural Burkina Faso, where very few rural households have electricity, a pregnant woman described moving from shadow to shadow through the day until evening, and still being unable to sleep at night. A custom of not taking a baby outside before the fortieth day can keep newborns in hot rooms.",
+   "domain": "care",
+   "category": "local",
+   "climates": [
+    "hot-dry"
+   ],
+   "settings": [
+    "home",
+    "care"
+   ],
+   "places": [
+    {
+     "country": "BF",
+     "place": "Delga village and its health catchment",
+     "precision": "village",
+     "area": null,
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "reported",
+    "interpretation"
+   ],
+   "fit": {
+    "humidity": "dry",
+    "water": "low",
+    "control": "none",
+    "setting": [
+     "home",
+     "care"
+    ]
+   },
+   "requires": {
+    "space": "Shade near the home",
+    "tenure": "None",
+    "materials": "None",
+    "skills": "None",
+    "services": "None"
+   },
+   "labour": "None",
+   "water": "None",
+   "cost": null,
+   "fails_when": "There is no shade near the home; nights stay hot indoors; customs keep newborns inside.",
+   "uncertain": "Accounts from one village; nothing was measured.",
+   "family": "shared-shade",
+   "heat_type": [
+    "dry"
+   ],
+   "region": "Elsewhere",
+   "access": [
+    {
+     "group": "women",
+     "effect": "uses",
+     "text": "A pregnant woman described moving from shadow to shadow through the day.",
+     "claim": "c-delga-shadow",
+     "needs": [],
+     "emerging": null
+    },
+    {
+     "group": "children",
+     "effect": "limited",
+     "text": "A custom against taking a baby outside before the fortieth day can keep newborns in hot rooms, as the authors describe.",
+     "claim": "c-delga-40",
+     "needs": [],
+     "emerging": null
+    }
+   ],
+   "url": "https://beattheheat.asia/living-knowledge/delga-shadow-to-shadow/",
+   "description": "An ethnographic study of pregnancy and the postpartum period in the hot season heard how heat brings exhaustion, thirst and sleepless nights. With little electricity and few cooling options, shade outdoors was what women had during the day.",
+   "mechanism": "Shade blocks direct sun; moving with the shade through the day keeps a person out of the sun's heat.",
+   "benefits": "Needs nothing but trees or shelters near the home.",
+   "contraindications": "None documented beyond heat itself.",
+   "who": {
+    "decides": "Women and their households",
+    "pays": "Nobody",
+    "maintains": "Households, through trees",
+    "benefits": "Pregnant women"
+   },
+   "equity": "Women in rural homes without electricity have few other options.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-delga-shadow",
+     "text": "A pregnant woman said that during the day she moves from shadow to shadow until evening, and that at night she cannot sleep.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, quotation",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "delga-pregnancy-heat"
+     ]
+    },
+    {
+     "id": "c-delga-40",
+     "text": "The authors note that a taboo on taking the baby outside before the 40th day may worsen some effects of heat.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "constraint",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "delga-pregnancy-heat"
+     ]
+    },
+    {
+     "id": "c-delga-power",
+     "text": "The study cites an estimate that in 2020 only 20% of Burkina Faso's population, and 3% in rural areas, had access to electricity.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "setting",
+     "locator": "Introduction",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "delga-pregnancy-heat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gambia-farm-shade",
+   "title": "Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia",
+   "summary": "Pregnant women farming rice fields and gardens in The Gambia rested in the shade, split their work into shorter stretches and kept water in the shade to drink and cool down. Lost work was rarely made up, collective work made it hard to set their own pace, and norms of dress kept them from lighter clothes in the field. Older women, and women who could share housework with a co-wife, had more room to rest.",
+   "domain": "work",
+   "category": "local",
+   "climates": [
+    "hot-dry",
+    "hot-humid"
+   ],
+   "settings": [
+    "work"
+   ],
+   "places": [
+    {
+     "country": "GM",
+     "place": "Villages in West Kiang",
+     "precision": "district",
+     "area": "West Kiang",
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "reported",
+    "interpretation"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "some",
+    "control": "none",
+    "setting": [
+     "work"
+    ]
+   },
+   "requires": {
+    "space": "A tree or shelter near the field",
+    "tenure": "None",
+    "materials": "Water container",
+    "skills": "None",
+    "services": "Water"
+   },
+   "labour": "Work not done has to be done later or is lost",
+   "water": "Some",
+   "cost": null,
+   "fails_when": "Work done together sets a pace no one can leave; lost output is not made up; there is no one to share housework or field work.",
+   "uncertain": "Accounts from one area; no measurement of heat strain.",
+   "family": "rest-breaks",
+   "heat_type": [
+    "dry",
+    "humid"
+   ],
+   "region": "Elsewhere",
+   "access": [
+    {
+     "group": "women",
+     "effect": "limited",
+     "text": "Income lost by working less was not often replaced, a significant cost for women and their families.",
+     "claim": "c-gm-income",
+     "needs": [
+      "income"
+     ],
+     "emerging": null
+    },
+    {
+     "group": "women",
+     "effect": "condition",
+     "text": "A woman who split household duties with her co-wife had more time to rest during pregnancy.",
+     "claim": "c-gm-cowife",
+     "needs": [
+      "household"
+     ],
+     "emerging": null
+    },
+    {
+     "group": "women",
+     "effect": "limited",
+     "text": "Collective work, where everyone is expected to contribute equally, limited women's ability to pace themselves.",
+     "claim": "c-gm-group",
+     "needs": [
+      "rest"
+     ],
+     "emerging": null
+    },
+    {
+     "group": "older",
+     "effect": "uses",
+     "text": "Older women had more say in what work they did.",
+     "claim": "c-gm-older",
+     "needs": [],
+     "emerging": null
+    }
+   ],
+   "url": "https://beattheheat.asia/living-knowledge/gambia-farm-shade/",
+   "description": "Interviews with pregnant subsistence farmers described heat in the dry season and humid days in the rice fields, the strategies women used, and how age, marriage, household support and money shaped who could use them.",
+   "mechanism": "Rest in shade lets the body shed heat; shorter stretches of work limit the heat the body builds up.",
+   "benefits": "Women can do it themselves where work allows; water kept in shade stays cooler.",
+   "contraindications": "None documented.",
+   "who": {
+    "decides": "Women, within household and group expectations",
+    "pays": "Women, through lost output",
+    "maintains": "Women",
+    "benefits": "Pregnant women"
+   },
+   "equity": "Older women and those with daughters, sisters or co-wives nearby could rest more; younger and poorer women had less room.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-gm-shade",
+     "text": "The most common techniques included resting in the shade while working and completing work in several shorter stretches.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "gambia-pregnant-farmers"
+     ]
+    },
+    {
+     "id": "c-gm-water",
+     "text": "A woman described parking her water in the shade and drinking it while resting under a tree when tired and hot.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, quotation",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "gambia-pregnant-farmers"
+     ]
+    },
+    {
+     "id": "c-gm-dress",
+     "text": "Norms around dress and modesty kept women from wearing lighter clothing in the field, though they did at home.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "constraint",
+     "locator": "Results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "gambia-pregnant-farmers"
+     ]
+    },
+    {
+     "id": "c-gm-income",
+     "text": "Income lost was not often replaced by other means.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "livelihood",
+     "locator": "Discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "gambia-pregnant-farmers"
+     ]
+    },
+    {
+     "id": "c-gm-cowife",
+     "text": "One woman was able to split household duties with her co-wife, giving her more time for rest during pregnancy.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "access",
+     "locator": "Discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "gambia-pregnant-farmers"
+     ]
+    },
+    {
+     "id": "c-gm-group",
+     "text": "Collective work, where all members are expected to contribute equally, limited some women's ability to pace themselves.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "constraint",
+     "locator": "Discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "gambia-pregnant-farmers"
+     ]
+    },
+    {
+     "id": "c-gm-older",
+     "text": "Older women had more agency in deciding what kind of work to carry out.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "access",
+     "locator": "Discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "gambia-pregnant-farmers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bawku-food-cloth",
+   "title": "Water-rich traditional food, airy cloth and shade breaks among farmers in northern Ghana",
+   "summary": "In a survey of farmers in Bawku East, the most common traditional way of coping with heat was eating traditional food that leads people to drink water regularly; others wore airy traditional cloth or covered their heads with a traditional scarf. In the field, farmers moved into shade for a while; at night, some slept outside their rooms.",
+   "domain": "food",
+   "category": "traditional",
+   "climates": [
+    "hot-dry"
+   ],
+   "settings": [
+    "work",
+    "home"
+   ],
+   "places": [
+    {
+     "country": "GH",
+     "place": "Villages in Bawku East, Northern Ghana",
+     "precision": "district",
+     "area": "Upper East",
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "reported"
+   ],
+   "fit": {
+    "humidity": "dry",
+    "water": "some",
+    "control": "household",
+    "setting": [
+     "work",
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "Shade near fields",
+    "tenure": "None",
+    "materials": "Local food, cloth",
+    "skills": "None",
+    "services": "Water"
+   },
+   "labour": "Food preparation, usually by women",
+   "water": "Some",
+   "cost": null,
+   "fails_when": "Water is short (many households said they lacked enough); field work cannot pause.",
+   "uncertain": "Self-reported, associations only. The food is recorded as farmers' way of coping, not as a dietary or health claim; the source does not name the foods.",
+   "family": "seasonal-food",
+   "heat_type": [
+    "dry"
+   ],
+   "region": "Elsewhere",
+   "access": [],
+   "url": "https://beattheheat.asia/living-knowledge/bawku-food-cloth/",
+   "description": "A household survey and focus group asked about impacts of heat and adaptation at home and on the farm. Most said heat made domestic chores difficult and disturbed sleep.",
+   "mechanism": "Food that prompts people to drink keeps them drinking through the day; loose, airy cloth lets sweat evaporate; shade cuts direct sun.",
+   "benefits": "Uses foods, clothing and habits people already have.",
+   "contraindications": "None documented. Not dietary advice.",
+   "who": {
+    "decides": "Households",
+    "pays": "Households",
+    "maintains": "Households",
+    "benefits": "Farmers"
+   },
+   "equity": "Food and water at home depend on household resources and on who prepares food.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-bawku-food",
+     "text": "Farmers in Bawku East reported eating traditional food that induces regular intake of water as a way of coping with heat.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, table 3",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "bawku-farmers"
+     ]
+    },
+    {
+     "id": "c-bawku-cloth",
+     "text": "Some farmers reported wearing airy traditional cloth or covering the head with a traditional scarf.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, table 3",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "bawku-farmers"
+     ]
+    },
+    {
+     "id": "c-bawku-shade",
+     "text": "At the farm, some farmers reported getting away to shade for a while; at night, some slept outside the room.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, tables 2 and 3",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "bawku-farmers"
+     ]
+    },
+    {
+     "id": "c-bawku-chores",
+     "text": "Most respondents said heat makes domestic chores difficult.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "experience",
+     "locator": "Results, table 1",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "bawku-farmers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "injera-bakers-rest",
+   "title": "Cold drinking water and rest for women baking injera on clay griddles in Addis Ababa",
+   "summary": "Injera is baked on hot clay griddles by women, often in enclosed rooms with poor ventilation. At a baking centre in Addis Ababa, heat stress was measured higher than at a local market, and heat-related illness was linked with no cold drinking water and too few rest breaks.",
+   "domain": "work",
+   "category": "local",
+   "climates": [
+    "composite"
+   ],
+   "settings": [
+    "work"
+   ],
+   "places": [
+    {
+     "country": "ET",
+     "place": "An injera baking centre, Addis Ababa",
+     "precision": "city",
+     "area": "Addis Ababa",
+     "coastal": null
+    }
+   ],
+   "local_names": [
+    {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
+     "name": "mitad",
+     "language": "Amharic",
+     "note": "the clay griddle injera is baked on; the article writes 'mitads'"
+    }
+   ],
+   "evidence": [
+    "modelled",
+    "interpretation"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "some",
+    "control": "employer",
+    "setting": [
+     "work"
+    ]
+   },
+   "requires": {
+    "space": "A cooler rest area away from the griddles",
+    "tenure": "None",
+    "materials": "Cold drinking water",
+    "skills": "None",
+    "services": "Water supply"
+   },
+   "labour": "None",
+   "water": "Drinking water",
+   "cost": null,
+   "fails_when": "Breaks cost output; rooms stay enclosed; no cold water is provided.",
+   "uncertain": "Two workplaces in one city; associations, not proof that water or rest prevents illness.",
+   "family": "rest-breaks",
+   "heat_type": [
+    "compound"
+   ],
+   "region": "Elsewhere",
+   "access": [
+    {
+     "group": "women",
+     "effect": "limited",
+     "text": "Heat-related illness among women bakers was linked with no cold drinking water and inadequate rest breaks.",
+     "claim": "c-inj-factors",
+     "needs": [
+      "rest",
+      "sanitation"
+     ],
+     "emerging": null
+    }
+   ],
+   "url": "https://beattheheat.asia/living-knowledge/injera-bakers-rest/",
+   "description": "A comparative study measured WBGT over shifts at a baking centre and a market and surveyed women workers at both. Lack of cold drinking water, inadequate rest breaks and drinking less than three litres a day were associated with heat-related illness.",
+   "mechanism": "Rest away from the griddles and cold water let the body shed the radiant heat it takes in at work.",
+   "benefits": "Low-cost changes inside a workplace where the heat comes from the work itself.",
+   "contraindications": "None documented.",
+   "who": {
+    "decides": "Baking centre managers",
+    "pays": "Employers",
+    "maintains": "Employers",
+    "benefits": "Women bakers"
+   },
+   "equity": "The work is done only by women; rest and water depend on the employer or centre.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-inj-mitad",
+     "text": "Injera is traditionally baked on hot clay griddles (mitads), and the baking is done only by women.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "setting",
+     "locator": "Introduction, methods",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "injera-bakers"
+     ]
+    },
+    {
+     "id": "c-inj-rooms",
+     "text": "Women often work in enclosed or semi-enclosed spaces with poor ventilation.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "setting",
+     "locator": "Introduction",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "injera-bakers"
+     ]
+    },
+    {
+     "id": "c-inj-factors",
+     "text": "Lack of cold drinking water and inadequate rest breaks were associated with heat-related illness.",
+     "status": "modelled",
+     "kind": "Modelled performance",
+     "outcome": "association",
+     "locator": "Abstract, results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "injera-bakers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "egypt-malqaf",
+   "title": "The malqaf, Egypt's windcatcher, in old Cairene houses",
+   "summary": "The malqaf is a shaft rising above the roof with one opening facing the prevailing wind, bringing air down into the room below. In old Cairene houses it most often stood about six metres high, sometimes with a courtyard as a reservoir of cool air, and in some houses it drew air over water for evaporative cooling. The author notes that for fifty years Egyptian building practice has not carried such devices into new homes.",
+   "domain": "buildings",
+   "category": "vernacular",
+   "climates": [
+    "hot-dry"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "EG",
+     "place": "Traditional houses, mainly in Cairo",
+     "precision": "city",
+     "area": "Cairo",
+     "coastal": null
+    }
+   ],
+   "local_names": [
+    {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
+     "name": "malqaf",
+     "language": "Arabic",
+     "note": "windcatcher, as the paper writes it"
+    }
+   ],
+   "evidence": [
+    "observed",
+    "interpretation"
+   ],
+   "fit": {
+    "humidity": "dry",
+    "water": "low",
+    "control": "owner",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "Roof space above the room",
+    "tenure": "Owner",
+    "materials": "Masonry or timber shaft",
+    "skills": "Design and building skill",
+    "services": "None"
+   },
+   "labour": "Upkeep of openings and filters",
+   "water": "None, unless used with water",
+   "cost": null,
+   "fails_when": "There is little wind at roof height in the hot hours; outside air is hotter than the room; dust filters clog.",
+   "uncertain": "Airflow tested in a model; indoor temperature and people's comfort were not measured. Evaporative cooling was left out of the tests.",
+   "family": "courtyards-air-wells",
+   "heat_type": [
+    "dry"
+   ],
+   "region": "Elsewhere",
+   "access": [],
+   "url": "https://beattheheat.asia/living-knowledge/egypt-malqaf/",
+   "description": "A conference paper analysed existing malqaf houses to find their usual position, orientation and size, then tested airflow through a model in a wind tunnel.",
+   "mechanism": "Wind pressure at the raised opening pushes air down the shaft and across the room, moving air and cooling the building's mass; air passed over water cools further by evaporation.",
+   "benefits": "Ventilates rooms where streets are too dense for windows to catch wind, and reduces sand and dust.",
+   "contraindications": "None documented.",
+   "who": {
+    "decides": "Owners and designers",
+    "pays": "Owners",
+    "maintains": "Owners",
+    "benefits": "Residents"
+   },
+   "equity": "Mostly found in older houses; whether new low-cost housing could use it is the paper's question.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-malqaf-old",
+     "text": "The malqaf, or windcatcher, has been used in Egypt since very early times.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "use",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "egypt-malqaf"
+     ]
+    },
+    {
+     "id": "c-malqaf-shaft",
+     "text": "The malqaf is a shaft rising high above the building with an opening facing the prevailing wind.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "method",
+     "locator": "1.3",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "egypt-malqaf"
+     ]
+    },
+    {
+     "id": "c-malqaf-height",
+     "text": "In the traditional buildings analysed, the most common shaft height in Cairene buildings was 6 metres.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "method",
+     "locator": "2.1",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "egypt-malqaf"
+     ]
+    },
+    {
+     "id": "c-malqaf-water",
+     "text": "In some analysed buildings, the malqaf directed airflow over water to cool it by evaporation.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "thermal",
+     "locator": "2.1",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "egypt-malqaf"
+     ]
+    },
+    {
+     "id": "c-malqaf-lost",
+     "text": "The author writes that for the last 50 years Egyptian practice has not combined traditional devices with new techniques.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "constraint",
+     "locator": "1.2",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "egypt-malqaf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nubian-vault-burkina",
+   "title": "Nubian vault earth-brick houses in the Sahel, modelled in Burkina Faso",
+   "summary": "A Nubian vault is built entirely of mud brick, with an earth vault for a roof and no wood. In a simulation of one such building in Burkina Faso, checked against measured temperatures, the authors judged thermal comfort acceptable in both cool and hot months.",
+   "domain": "buildings",
+   "category": "vernacular",
+   "climates": [
+    "hot-dry"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "BF",
+     "place": "A Nubian vault building (location not stated beyond Burkina Faso)",
+     "precision": "country",
+     "area": null,
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "modelled",
+    "interpretation"
+   ],
+   "fit": {
+    "humidity": "dry",
+    "water": "some",
+    "control": "owner",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "A plot",
+    "tenure": "Owner",
+    "materials": "Earth bricks",
+    "skills": "Nubian vault building",
+    "services": "Training of masons"
+   },
+   "labour": "Brick-making and building",
+   "water": "Some, for bricks",
+   "cost": null,
+   "fails_when": "Builders trained in the technique are not available; heavy rain damages unprotected earth.",
+   "uncertain": "One building, modelled; the comfort judgement is the authors'. Not a study of the people who live in such houses.",
+   "family": "earth-lime-thatch",
+   "heat_type": [
+    "dry"
+   ],
+   "region": "Elsewhere",
+   "access": [],
+   "url": "https://beattheheat.asia/living-knowledge/nubian-vault-burkina/",
+   "description": "Dynamic thermal simulation of the mud-brick walls of a Nubian vault, compared with temperature and humidity measured in January, April and July 2018.",
+   "mechanism": "Thick earth walls and vault store heat and release it slowly, damping the swing between day and night.",
+   "benefits": "Uses raw earth, a local material, and needs no timber for the roof.",
+   "contraindications": "Structural safety depends on correct building.",
+   "who": {
+    "decides": "Households",
+    "pays": "Households",
+    "maintains": "Households",
+    "benefits": "Residents"
+   },
+   "equity": "Not discussed.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-nv-sim",
+     "text": "The study simulated the thermal behaviour of the mud-brick walls of a Nubian vault.",
+     "status": "modelled",
+     "kind": "Modelled performance",
+     "outcome": "method",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "burkina-nubian-vault"
+     ]
+    },
+    {
+     "id": "c-nv-comfort",
+     "text": "The authors found the level of thermal comfort in the Nubian vault acceptable in both cool and hot periods.",
+     "status": "modelled",
+     "kind": "Modelled performance",
+     "outcome": "thermal",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "burkina-nubian-vault"
+     ]
+    },
+    {
+     "id": "c-nv-sahel",
+     "text": "The authors describe the Nubian vault as adapted to the climatic conditions and traditional know-how of the Sahel.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "use",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "burkina-nubian-vault"
+     ]
+    }
+   ]
   }
  ],
  "families": [
@@ -6427,7 +8122,11 @@
     "lime-coating",
     "double-height-mud-house",
     "plan-light-roofs",
-    "straw-roofs"
+    "straw-roofs",
+    "banco-roofs-burkina",
+    "cool-roof-views-africa",
+    "siaya-mat-ceilings",
+    "nubian-vault-burkina"
    ]
   },
   {
@@ -6447,7 +8146,8 @@
     "courtyards-lanes",
     "air-well-terrace",
     "jaffna-courtyard",
-    "colombo-lightwells-privacy"
+    "colombo-lightwells-privacy",
+    "egypt-malqaf"
    ]
   },
   {
@@ -6457,7 +8157,9 @@
    "instances": [
     "trees-shade",
     "street-shade",
-    "homestead-shade-chakaria"
+    "homestead-shade-chakaria",
+    "kilifi-mothers-shade",
+    "delga-shadow-to-shadow"
    ]
   },
   {
@@ -6488,7 +8190,9 @@
     "site-water-shade",
     "brickfield-rest",
     "rickshaw-wet-towels",
-    "nepal-worker-shade"
+    "nepal-worker-shade",
+    "gambia-farm-shade",
+    "injera-bakers-rest"
    ]
   },
   {
@@ -6526,7 +8230,8 @@
     "summer-foods",
     "plan-homemade-drinks",
     "summer-meat-avoidance",
-    "karachi-lemonade-lassi"
+    "karachi-lemonade-lassi",
+    "bawku-food-cloth"
    ]
   },
   {
@@ -6856,6 +8561,191 @@
     "The Sri Lankan studies sit within debated research on kidney disease."
    ],
    "test_first": "Ask women workers directly what stops them drinking at work: toilets, time, cost or distance to safe water.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-banco-kutcha",
+   "kind": "analogue",
+   "a": "banco-roofs-burkina",
+   "b": "kutcha-roofs",
+   "family": "earth-lime-thatch",
+   "matches": [
+    "Both are earth or thatch roofs that people describe as cooler than the metal or concrete roofs now common."
+   ],
+   "differs": [
+    "Banco roofs in villages around Nouna, Burkina Faso, described in focus groups before a cool roof trial; mud-and-hay and thatched roofs in two villages of Jodhpur district, Rajasthan, recalled by older villagers.",
+    "In Burkina Faso, metal roofs carry status, wood for supports is scarce and skilled builders are fewer.",
+    "Neither rests on measured indoor temperature."
+   ],
+   "test_first": "Measure indoor temperature under earth and metal roofs in the same place, and ask who can still build and repair earth roofs, before promoting them.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-coolroofviews-lightroofs",
+   "kind": "analogue",
+   "a": "cool-roof-views-africa",
+   "b": "plan-light-roofs",
+   "family": "earth-lime-thatch",
+   "matches": [
+    "Both concern light or reflective coats on the roofs of low-income homes to keep rooms cooler, and both name cost and tenure as deciding who can use them."
+   ],
+   "differs": [
+    "Nouna and Umlazi record residents' views before any roof was painted; Ahmedabad measured indoor temperature in slum homes under reflective paint.",
+    "Umlazi residents doubted that homes without proper roofs could take a coating; in Ahmedabad the source notes the roofs can be taken down and moved, which helps households without secure tenure."
+   ],
+   "test_first": "Ask residents what price, upkeep and roof type would make a coating usable, then measure indoor temperature through a hot season.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-siaya-straw",
+   "kind": "contrast",
+   "a": "siaya-mat-ceilings",
+   "b": "straw-roofs",
+   "family": "earth-lime-thatch",
+   "matches": [
+    "Both add a plant material to a metal roof to keep the sun's heat from reaching the room."
+   ],
+   "differs": [
+    "In Siaya, papyrus mats were fitted inside as a ceiling in a trial, and indoor heat was measured: cooler by day, warmer at night. In Bhubaneswar and Cuttack, slum households lay straw on top of the roof themselves, and the effect was not measured.",
+    "Straw on top shades the roof; a mat below the roof traps heat in the room at night."
+   ],
+   "test_first": "Measure both day and night indoor heat before adding any layer above or below a metal roof.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-kilifi-trees",
+   "kind": "analogue",
+   "a": "kilifi-mothers-shade",
+   "b": "trees-shade",
+   "family": "shared-shade",
+   "matches": [
+    "Both rest on shade from trees near the home as one of the few cooling options households have."
+   ],
+   "differs": [
+    "In coastal Kilifi, the source follows pregnant and postpartum women and newborns; the Asian record concerns trees and shade more generally.",
+    "Kilifi's sources name scarce trees, short water and malaria risk when people move outdoors at night."
+   ],
+   "test_first": "Ask who can use shade near the home at which hours, and what happens at night, before relying on shade alone.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-kilifi-sleeping",
+   "kind": "contrast",
+   "a": "kilifi-mothers-shade",
+   "b": "sleeping-cool",
+   "matches": [
+    "Both describe people moving to sleep outdoors or on the ground when rooms are too hot at night."
+   ],
+   "differs": [
+    "In Kilifi, sleeping outdoors meant mosquito nets could not be used, and health workers advised against it; the Indian sources record sleeping outdoors or on the floor without a malaria risk being reported.",
+    "Kilifi's source also names night-time safety for women."
+   ],
+   "test_first": "Check malaria risk and night-time safety where people sleep outdoors before treating it as a way of coping.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-delga-trees",
+   "kind": "analogue",
+   "a": "delga-shadow-to-shadow",
+   "b": "trees-shade",
+   "family": "shared-shade",
+   "matches": [
+    "Both rest on shade from trees near the home during the hottest hours."
+   ],
+   "differs": [
+    "In rural Burkina Faso, a pregnant woman describes following the shade through the day, with very little electricity to fall back on; in Dalkhola and Jodhpur district the sources describe trees as a main way of coping, and note trees being lost.",
+    "Neither source measures people's heat exposure in the shade."
+   ],
+   "test_first": "Ask who can stay in shade through the day, and what happens at night, before relying on trees alone.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-gambia-brickfield",
+   "kind": "analogue",
+   "a": "gambia-farm-shade",
+   "b": "brickfield-rest",
+   "family": "rest-breaks",
+   "matches": [
+    "Both describe resting in tree shade during hard outdoor work, and both find that rest costs output and that women carry household work as well."
+   ],
+   "differs": [
+    "Pregnant subsistence farmers in The Gambia, often working in groups; brickfield workers in West Bengal paid by output.",
+    "In The Gambia, older women and women with a co-wife to share housework had more room to rest."
+   ],
+   "test_first": "Ask who loses income when someone rests, and who takes over household work, before advising rest breaks.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-bawku-summerfoods",
+   "kind": "analogue",
+   "a": "bawku-food-cloth",
+   "b": "summer-foods",
+   "family": "seasonal-food",
+   "matches": [
+    "Both record foods people associate with hot weather, reported as part of how they cope."
+   ],
+   "differs": [
+    "Bawku's survey does not name the foods, only that they lead people to drink water; the Asian record names its own foods.",
+    "Neither is dietary advice, and neither measures an effect on the body."
+   ],
+   "test_first": "Ask which foods are meant, who prepares them and whether water is available, before drawing anything from either record.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-injera-cooking",
+   "kind": "analogue",
+   "a": "injera-bakers-rest",
+   "b": "cooking-timing",
+   "matches": [
+    "Both concern women exposed to heat from cooking fires or griddles on top of hot weather."
+   ],
+   "differs": [
+    "Injera bakers work for pay at a baking centre in Addis Ababa, where heat was measured; the Asian record concerns cooking at home at the edges of the day.",
+    "At the baking centre, cold water and rest depend on the employer; at home, timing depends on the household."
+   ],
+   "test_first": "Measure heat at the cooking place and ask who decides when cooks can rest and drink.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-malqaf-airwell",
+   "kind": "analogue",
+   "a": "egypt-malqaf",
+   "b": "air-well-terrace",
+   "family": "courtyards-air-wells",
+   "matches": [
+    "Both move air through a house by its form, without fans."
+   ],
+   "differs": [
+    "The malqaf catches wind above the roof and brings it down in dry heat; an air well in a Malaysian terraced house lets air move through a house in humid heat.",
+    "The malqaf evidence is airflow in a wind tunnel model; the air well was measured for six months in one house."
+   ],
+   "test_first": "Measure wind at roof height in the hot hours and indoor temperature before relying on either.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-nubian-doubleheight",
+   "kind": "analogue",
+   "a": "nubian-vault-burkina",
+   "b": "double-height-mud-house",
+   "family": "earth-lime-thatch",
+   "matches": [
+    "Both are earth buildings whose thick walls damp the swing between day and night heat."
+   ],
+   "differs": [
+    "The Nubian vault has an earth vault roof and no timber, studied by simulating one building in dry heat in Burkina Faso; the double-height mud houses near Dhaka were studied in humid heat by measurement and residents' responses."
+   ],
+   "test_first": "Measure indoor temperature through the hot months and check that masons trained in the technique are available.",
    "basis": "Common Shade's comparison of the two records' own fields and sources.",
    "sources": []
   }
@@ -7458,6 +9348,136 @@
    "design": "Case study: pilot survey, interviews and observation in one low-income high-rise block",
    "licence": "Not stated (the repository lists the licence as unspecified); cited, not reproduced",
    "limits": "One block; adaptations described and observed, not measured for temperature. Access to homes for photographs was limited."
+  },
+  {
+   "id": "nouna-cool-roofs",
+   "title": "Acceptability of cool roofs: a qualitative study in Nouna, Burkina Faso",
+   "publisher": "BMC Public Health",
+   "url": "https://doi.org/10.1186/s12889-025-23806-w",
+   "doi": "10.1186/s12889-025-23806-w",
+   "pmid": "40866869",
+   "pmcid": "PMC12382116",
+   "published": "2025-08-27",
+   "design": "Qualitative study: four focus groups (two with women, two with men) before a randomised trial of cool roofs",
+   "licence": "CC BY (as listed by Europe PMC)",
+   "limits": "Views before the cool roofs were installed; most participants had both roof types. Not a measurement of indoor temperature."
+  },
+  {
+   "id": "umlazi-cool-roofs",
+   "title": "\"The heat really troubles us\": community perspectives on a cool roof intervention, Umlazi, KwaZulu-Natal, South Africa",
+   "publisher": "Frontiers in Climate",
+   "url": "https://doi.org/10.3389/fclim.2026.1873846",
+   "doi": "10.3389/fclim.2026.1873846",
+   "pmid": "42614977",
+   "pmcid": "PMC13484278",
+   "published": "2026-07-26",
+   "design": "Qualitative pilot study with focus groups and visual aids of cool roofs",
+   "licence": "CC BY (as listed by Europe PMC)",
+   "limits": "A pilot with community representatives before any roof was painted; it does not measure temperature or health."
+  },
+  {
+   "id": "siaya-house-modifications",
+   "title": "Housing modifications for heat adaptation, thermal comfort and malaria vector control in rural African settlements",
+   "publisher": "Nature Medicine",
+   "url": "https://doi.org/10.1038/s41591-025-04104-9",
+   "doi": "10.1038/s41591-025-04104-9",
+   "pmid": "41491107",
+   "pmcid": "PMC12920145",
+   "published": "2026-01-05",
+   "design": "Pilot randomised field study with mixed methods: 40 houses in four arms (cool roof, cross-ventilation, mat ceiling, control), with indoor temperature and humidity logged continuously",
+   "licence": "CC BY-NC-ND (as listed by Europe PMC)",
+   "limits": "A pilot with ten houses per arm in one county; indoor heat, not people's heat strain or illness."
+  },
+  {
+   "id": "kilifi-mothers-heat",
+   "title": "Left to cope alone: how pregnant and postpartum women and their newborns manage extreme heat in coastal Kilifi, Kenya",
+   "publisher": "Frontiers in Global Women's Health",
+   "url": "https://doi.org/10.3389/fgwh.2026.1825348",
+   "doi": "10.3389/fgwh.2026.1825348",
+   "pmid": "42936054",
+   "pmcid": "PMC13696479",
+   "published": "2026-10-12",
+   "design": "Qualitative study with interviews, focus groups and key informants",
+   "licence": "CC BY (as listed by Europe PMC)",
+   "limits": "One rural coastal area in one hot dry season; accounts, not measurements. Remedies described in the article are recorded with respect and are not advice."
+  },
+  {
+   "id": "delga-pregnancy-heat",
+   "title": "Extreme heat, pregnancy and women's well-being in Burkina Faso: an ethnographical study",
+   "publisher": "BMJ Global Health",
+   "url": "https://doi.org/10.1136/bmjgh-2023-014230",
+   "doi": "10.1136/bmjgh-2023-014230",
+   "pmid": "38382997",
+   "pmcid": "PMC10897842",
+   "published": "2024-02-21",
+   "design": "Ethnographic study with interviews and focus groups",
+   "licence": "CC BY-NC (as listed by Europe PMC)",
+   "limits": "One village area; accounts, not measurements."
+  },
+  {
+   "id": "gambia-pregnant-farmers",
+   "title": "The Challenges of Working in the Heat Whilst Pregnant: Insights From Gambian Women Farmers in the Face of Climate Change",
+   "publisher": "Frontiers in Public Health",
+   "url": "https://doi.org/10.3389/fpubh.2022.785254",
+   "doi": "10.3389/fpubh.2022.785254",
+   "pmid": "35237548",
+   "pmcid": "PMC8883819",
+   "published": "2022-02-10",
+   "design": "Qualitative interviews with pregnant women farmers",
+   "licence": "CC BY (as listed by Europe PMC)",
+   "limits": "Accounts from one area; the authors note a risk of courtesy bias."
+  },
+  {
+   "id": "bawku-farmers",
+   "title": "Evaluation of heat stress impacts and adaptations: perspectives from smallholder rural farmers in Bawku East of Northern Ghana",
+   "publisher": "Heliyon",
+   "url": "https://doi.org/10.1016/j.heliyon.2020.e03679",
+   "doi": "10.1016/j.heliyon.2020.e03679",
+   "pmid": "32337378",
+   "pmcid": "PMC7177031",
+   "published": "2020-04-21",
+   "design": "Mixed methods: household survey and a focus group",
+   "licence": "CC BY-NC-ND (as listed by Europe PMC)",
+   "limits": "Self-reported; associations only. Food is recorded as a reported way of coping, not as a dietary or health claim."
+  },
+  {
+   "id": "injera-bakers",
+   "title": "Heat stress and illness among injera baking workers in Addis Ababa",
+   "publisher": "BMC Public Health",
+   "url": "https://doi.org/10.1186/s12889-026-26832-4",
+   "doi": "10.1186/s12889-026-26832-4",
+   "pmid": "41772528",
+   "pmcid": "PMC13063609",
+   "published": "2026-03-03",
+   "design": "Comparative cross-sectional study with WBGT measurements at a baking centre and a market",
+   "licence": "CC BY (as listed by Europe PMC)",
+   "limits": "Two workplaces in one city; associations, not effects. Pregnant women and women aged 60 or over were excluded."
+  },
+  {
+   "id": "egypt-malqaf",
+   "title": "Designing the Malqaf for summer cooling in low-rise housing, an experimental study",
+   "publisher": "PLEA 2009, 26th Conference on Passive and Low Energy Architecture (Quebec City)",
+   "url": "https://orbi.uliege.be/bitstream/2268/167581/1/Attia_Designing%20the%20Malqaf%20for%20summer%20cooling%20in%20low-rise%20housing%2C%20an%20experimental%20study.pdf",
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "published": "2009-06",
+   "design": "Analysis of traditional malqaf houses, then smoke and anemometer tests on a model in a wind tunnel",
+   "licence": "Not stated; cited, not reproduced",
+   "limits": "A conference paper testing airflow in a model; it measures air movement, not indoor temperature or people's comfort, and leaves evaporative cooling out."
+  },
+  {
+   "id": "burkina-nubian-vault",
+   "title": "Modeling and Simulation of the Thermal Behavior of Nubian Vault Walls",
+   "publisher": "Journal of Energy and Power Engineering (David Publishing)",
+   "url": "https://doi.org/10.17265/1934-8975/2025.03.003",
+   "doi": "10.17265/1934-8975/2025.03.003",
+   "pmid": null,
+   "pmcid": null,
+   "published": "2025",
+   "design": "Dynamic thermal simulation of a Nubian vault building, compared with measured temperature and humidity",
+   "licence": "Not stated; cited, not reproduced",
+   "limits": "One building, modelled; the comfort finding is the authors' assessment. Not a study of the people who live in such houses."
   }
  ]
 }

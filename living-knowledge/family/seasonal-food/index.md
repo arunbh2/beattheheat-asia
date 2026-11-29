@@ -25,5 +25,13 @@ One idea, many placesA family groups local versions of one idea so places can le
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Analogue [Water-rich traditional food, airy cloth and shade breaks among farmers in northern Ghana](https://beattheheat.asia/living-knowledge/bawku-food-cloth/) and [Summer foods and drinks: buttermilk, curd, millet and desert beans](https://beattheheat.asia/living-knowledge/summer-foods/)**What matches:** Both record foods people associate with hot weather, reported as part of how they cope.
+
+**What differs:** Bawku's survey does not name the foods, only that they lead people to drink water; the Asian record names its own foods. Neither is dietary advice, and neither measures an effect on the body.
+
+**Test first:** Ask which foods are meant, who prepares them and whether water is available, before drawing anything from either record.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ---
 Human edition: https://beattheheat.asia/living-knowledge/family/seasonal-food/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

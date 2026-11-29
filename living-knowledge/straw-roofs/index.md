@@ -126,6 +126,15 @@ Each link says what matches, what differs, and what to test before learning from
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Contrast [Papyrus reed mat ceilings and white-painted roofs in rural western Kenya](https://beattheheat.asia/living-knowledge/siaya-mat-ceilings/)
+**What matches:** Both add a plant material to a metal roof to keep the sun's heat from reaching the room.
+
+**What differs:** In Siaya, papyrus mats were fitted inside as a ceiling in a trial, and indoor heat was measured: cooler by day, warmer at night. In Bhubaneswar and Cuttack, slum households lay straw on top of the roof themselves, and the effect was not measured. Straw on top shades the roof; a mat below the roof traps heat in the room at night.
+
+**Test first:** Measure both day and night indoor heat before adding any layer above or below a metal roof.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Measure indoor temperature under tin roofs with and without straw through a hot season, and record fire and replacement needs.

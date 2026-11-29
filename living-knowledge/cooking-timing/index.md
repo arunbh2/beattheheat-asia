@@ -117,6 +117,19 @@ Common Shade's suggestion, not a source's recommendation.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
+## Learn from elsewhere
+
+Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
+
+- Analogue [Cold drinking water and rest for women baking injera on clay griddles in Addis Ababa](https://beattheheat.asia/living-knowledge/injera-bakers-rest/)
+**What matches:** Both concern women exposed to heat from cooking fires or griddles on top of hot weather.
+
+**What differs:** Injera bakers work for pay at a baking centre in Addis Ababa, where heat was measured; the Asian record concerns cooking at home at the edges of the day. At the baking centre, cold water and rest depend on the employer; at home, timing depends on the household.
+
+**Test first:** Measure heat at the cooking place and ask who decides when cooks can rest and drink.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Measure kitchen and living-room temperature with indoor and outdoor cooking.

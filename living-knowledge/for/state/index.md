@@ -297,6 +297,66 @@ Fit traditional materials and forms into housing scheme guidance with climate-sp
 
 Homes and buildings · Evidence: Observed in the field; Community-reported practice · Depends on: Needs the owner of the building or land; needs no water · Documented in Sri Lanka
 
+- [Banco earth roofs in rural Burkina Faso, and the move to metal sheets](https://beattheheat.asia/living-knowledge/banco-roofs-burkina/)
+
+Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
+
+Homes and buildings · Evidence: Community-reported practice; An author's interpretation, not evidence · Depends on: A household decides; needs some water · Documented in Burkina Faso
+
+- [White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up](https://beattheheat.asia/living-knowledge/cool-roof-views-africa/)
+
+Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
+
+Homes and buildings · Evidence: Observed in the field; Community-reported practice; An author's interpretation, not evidence · Depends on: Needs the owner of the building or land; needs little water · Documented in Burkina Faso, South Africa
+
+- [Papyrus reed mat ceilings and white-painted roofs in rural western Kenya](https://beattheheat.asia/living-knowledge/siaya-mat-ceilings/)
+
+Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
+
+Homes and buildings · Evidence: Measured in a specified setting; Observed in the field; An author's interpretation, not evidence · Depends on: Needs the owner of the building or land; needs little water · Documented in Kenya
+
+- [Tree shade, airflow and water for mothers and newborns in coastal Kilifi](https://beattheheat.asia/living-knowledge/kilifi-mothers-shade/)
+
+Make sure heat plans name pregnant women, infants and carers, with services, not only advice.
+
+Care and recovery · Evidence: Community-reported practice; An author's interpretation, not evidence · Depends on: A household decides; needs a lot of water · Documented in Kenya
+
+- [Moving from shade to shade through the day: pregnancy in the hot season in rural Burkina Faso](https://beattheheat.asia/living-knowledge/delga-shadow-to-shadow/)
+
+Make sure heat plans name pregnant women, infants and carers, with services, not only advice.
+
+Care and recovery · Evidence: Community-reported practice; An author's interpretation, not evidence · Depends on: Anyone can do it; needs little water · Documented in Burkina Faso
+
+- [Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia](https://beattheheat.asia/living-knowledge/gambia-farm-shade/)
+
+Back changed hours with rules that protect earnings and paid rest.
+
+Work and rest · Evidence: Community-reported practice; An author's interpretation, not evidence · Depends on: Anyone can do it; needs some water · Documented in The Gambia
+
+- [Water-rich traditional food, airy cloth and shade breaks among farmers in northern Ghana](https://beattheheat.asia/living-knowledge/bawku-food-cloth/)
+
+Make hot-season foods affordable through food schemes where people want them.
+
+Food and diet · Evidence: Community-reported practice · Depends on: A household decides; needs some water · Documented in Ghana
+
+- [Cold drinking water and rest for women baking injera on clay griddles in Addis Ababa](https://beattheheat.asia/living-knowledge/injera-bakers-rest/)
+
+Back changed hours with rules that protect earnings and paid rest.
+
+Work and rest · Evidence: Modelled performance; An author's interpretation, not evidence · Depends on: Needs the employer; needs some water · Documented in Ethiopia
+
+- [The malqaf, Egypt's windcatcher, in old Cairene houses](https://beattheheat.asia/living-knowledge/egypt-malqaf/)
+
+Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
+
+Homes and buildings · Evidence: Observed in the field; An author's interpretation, not evidence · Depends on: Needs the owner of the building or land; needs little water · Documented in Egypt
+
+- [Nubian vault earth-brick houses in the Sahel, modelled in Burkina Faso](https://beattheheat.asia/living-knowledge/nubian-vault-burkina/)
+
+Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
+
+Homes and buildings · Evidence: Modelled performance; An author's interpretation, not evidence · Depends on: Needs the owner of the building or land; needs some water · Documented in Burkina Faso
+
 This is a targeted evidence scan, not a systematic review, and it is not exhaustive. A practice missing here is not a practice that does not exist. In dangerous heat or if someone shows signs of heat illness, follow official health guidance and seek medical care. Everyday practices are not emergency treatment. Sources and dates are on each practice's page.
 
 ---
