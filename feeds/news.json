@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T07:43:13.837Z",
+ "updated": "2026-11-29T20:42:56.894Z",
  "keepDays": 14,
  "sources": [
   {
    "name": "regional news outlets",
    "ok": true,
-   "found": 522
+   "found": 521
   },
   {
    "name": "GDELT Project",
@@ -111,22 +111,6 @@
    "date": "2026-11-16T11:28:28Z",
    "place": "Bangladesh",
    "via": "Mongabay"
-  },
-  {
-   "title": "Puerto Princesa heat index to hit 45°C Monday",
-   "url": "https://newsinfo.inquirer.net/2341794/puerto-princesa-heat-index-to-hit-45c-monday",
-   "domain": "newsinfo.inquirer.net",
-   "date": "2026-11-15T19:42:55Z",
-   "place": "Philippines",
-   "via": "Inquirer"
-  },
-  {
-   "title": "Heat index in parts of Eastern Visayas expected to increase",
-   "url": "https://newsinfo.inquirer.net/2341684/heat-index-in-parts-of-eastern-visayas-expected-to-increase",
-   "domain": "newsinfo.inquirer.net",
-   "date": "2026-11-15T13:05:30Z",
-   "place": "Philippines",
-   "via": "Inquirer"
   }
  ]
 }
