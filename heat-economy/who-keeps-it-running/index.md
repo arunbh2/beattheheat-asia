@@ -45,7 +45,7 @@ Cases where the person who pays, or who could change the arrangement, is not the
 - [Cooling in childcare centres](#p-childcare-cooling): The centre pays the electricity and the children benefit; no support with running costs was found in the sources read.
 - [Cooler homes: roofs, fans and coatings](#p-home-cooling): A household that rents cannot always change the roof it lives under; removable treatments that need no permission protect the investment of households without secure tenure.
 
-## Harm that triggers no payment 4
+## Harm that triggers no payment 25
 
 Costs the sources describe falling on workers, households and carers that no scheme, budget or employer named in those sources covers.
 
@@ -53,6 +53,27 @@ Costs the sources describe falling on workers, households and carers that no sch
 - [Several countries in Asia](https://beattheheat.asia/heat-economy/where-costs-land/#f-gig-riders): Platforms that make no hot-weather concessions leave riders to find water, rest and toilets on their own time.
 - [Sindh, Pakistan](https://beattheheat.asia/heat-economy/where-costs-land/#f-sindh-care-time): Unpaid care work fills the hours that could go to rest and recovery; it is paid by no one.
 - [Several countries in Asia](https://beattheheat.asia/heat-economy/where-costs-land/#f-care-recovery): Recovery outside working hours depends on care duties and commutes, which no workplace measure pays for.
+- [India](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-kiln-wage-loss): Where stopping costs a day's pay, workers carry the cost in their bodies instead.
+- [Worldwide](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-no-income-support): When work stops for heat and no scheme pays, the lost day's income stays with the worker.
+- [Worldwide](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-cannot-stop): A warning protects only those who can afford to act on it; for the rest the cost is the income they would lose.
+- [Worldwide](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-informal-outside): Rules written for employers miss workers with no employer, who carry heat's costs on their own.
+- [Nepal](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-nepal-fluid-restriction): Workers protect their pay by drinking less, moving the cost into their health.
+- [Nepal](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-nepal-household-income): Illness from work abroad becomes a loss carried by the household at home.
+- [Nepal](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-nepal-remittance-trap): The economy's reliance on workers' earnings abroad weakens the incentive to protect them from heat there.
+- [Bangladesh](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-bd-rmg-no-allowance): Heat illness at work is common, and its cost is not shared through any allowance.
+- [Bangladesh](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-bd-rmg-leave-pay): Taking leave to recover costs pay, so illness is worked through.
+- [Worldwide](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-brands-codes): Without a buyer's share, the cost of cooling stays with suppliers and their workers.
+- [Pakistan](https://beattheheat.asia/heat-economy/where-costs-land/#f-b-pk-water-sources): When piped water fails, households pay for water from other sources or take the risk of unsafe water.
+- [Bangladesh](https://beattheheat.asia/heat-economy/where-costs-land/#f-b-bd-outages-sleep): Without power or a fan, the cost of a hot night is lost sleep, which no scheme counts.
+- [Several countries in Asia](https://beattheheat.asia/heat-economy/where-costs-land/#f-b-sa-indoor-amenities): Advice to stay indoors assumes a home that stays cool; the cost of a hot home stays with the household.
+- [Nepal](https://beattheheat.asia/heat-economy/where-costs-land/#f-c-np-dialysis-costs): A worker's kidney disease becomes a recurring household bill at home, after the income from work abroad has stopped; the review finds these costs are not counted.
+- [Nepal](https://beattheheat.asia/heat-economy/where-costs-land/#f-c-np-migrant-compensation): When a job ends with the illness, the cost of care and lost income passes from the workplace abroad to the worker's family.
+- [Tamil Nadu, India](https://beattheheat.asia/heat-economy/where-costs-land/#f-c-tn-caregiving): Heat reduces the unpaid care women give at home; that care is valued by no budget, so its loss is not counted either.
+- [Several countries in Asia](https://beattheheat.asia/heat-economy/where-costs-land/#f-c-sea-attribution-gap): Harm that is not attributed to heat is hard to budget for or to finance; the region's evidence base is thin for its size.
+- [Khyber Pakhtunkhwa, Pakistan](https://beattheheat.asia/heat-economy/where-costs-land/#f-d-pk-cash-transfers): Regular cash transfers arrive on a fixed calendar; the income heat takes away is not replaced.
+- [Khyber Pakhtunkhwa, Pakistan](https://beattheheat.asia/heat-economy/where-costs-land/#f-d-pk-work-tools): Heat also damages the tools informal workers earn with, a loss no scheme in the study replaced.
+- [Worldwide](https://beattheheat.asia/heat-economy/where-costs-land/#f-d-world-earmarking): The money for adaptation seldom reaches the pause in work that protects a worker's body.
+- [India](https://beattheheat.asia/heat-economy/where-costs-land/#f-d-in-premium-affordability): Those most exposed to heat are the least able to pay for cover against it.
 
 Common Shade's editorial reading of the cited claim, not a finding of the source.
 
