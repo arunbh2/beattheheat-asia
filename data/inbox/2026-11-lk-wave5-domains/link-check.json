@@ -1,0 +1,59 @@
+{
+ "_terms": {
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12328437/fullTextXML": {
+   "women spend about four hours per day cooking on traditional biomass stoves": true,
+   "only 4% of Dalit households in the Terai use clean cooking fuels": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12188113/fullTextXML": {
+   "Drinking water stations are available for workers on every floor": true,
+   "Lunch time is the only break for the workers- there are no morning or afternoon breaks": true,
+   "often sacrifice frequent water breaks when they need to refill their water bottles": true,
+   "some supervisors scolding workers for taking breaks": true,
+   "social norms require women to wear multiple layers": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5854725/fullTextXML": {
+   "brick kilns near Chennai, India": true,
+   "churidars and saris are commonly worn at the kilns by women": true,
+   "0.58 clo for the churidar to 0.96 clo for a sari with a protective shirt and towel on the head": true,
+   "Men usually wear a shirt and trousers with an average clothing insulation of 0.61 clo": true,
+   "clothing adds further heat stress in particular for females": true,
+   "There is typically a lack of basic facilities, such as access to clean drinking water and sanitation": true,
+   "Families, including young children, work in harsh, low-paying conditions, commonly compensated piece by piece": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6309351/fullTextXML": {
+   "All the traffic police chosen for this study were men": true,
+   "94% of them cope with heat exhaustion by taking rest breaks and 31% of them cope by drinking a cold drink like lassi or buttermilk": true,
+   "no additional breaks are institutionalized during the heat season": true,
+   "50% of participants responded that water was accessible at work": true,
+   "Heavy traffic load was indicated as a reason for not drinking water even when the participant is thirsty": true,
+   "50% of participants noted that improvements could be made by switching to breathable cotton material": true,
+   "exposed to WBGT levels higher than the recommended threshold limit value": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10649221/fullTextXML": {
+   "Haroonabad, Punjab, Pakistan": true,
+   "farmers employ handheld hoses to spray water on buffaloes to cool them down during the summers": true,
+   "decreasing availability of potholes and ponds in rural areas have led to restricted or even nonexistent opportunities for water buffaloes to engage in wallowing": true,
+   "The 5CS group produced 1.6 and 3.2 kg more milk per day than 3CS and CTL, respectively": true,
+   "may require infrastructure investment and ongoing operational costs": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9858648/fullTextXML": {
+   "15 min of rest for every 60 min of continuous physical exertion": true,
+   "which enforced pre-strenuous exercise liquid consumption": true,
+   "to 1.4 per 1,000 soldiers in 1996, compared to 6.9 per 1000 soldiers in 1987": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12234526/fullTextXML": {
+   "Shyamnagar upazila in Satkhira district": true,
+   "every day, I drink at least 5 liters of water": true,
+   "in summer, all the ponds dry up, and we cannot even get fresh water for bathing": true,
+   "Women also bear an encountered burden in their struggle to acquire water and good health, including limited hygiene facilities and maternal care": true,
+   "the burden of collecting water and managing household tasks weighs heavily on women": true
+  }
+ },
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12328437/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12188113/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5854725/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6309351/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10649221/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9858648/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12234526/fullTextXML": "OK"
+}
