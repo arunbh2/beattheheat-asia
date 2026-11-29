@@ -146,6 +146,15 @@ Each link says what matches, what differs, and what to test before learning from
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Analogue [Working at night on farms in Tak, among migrants from Myanmar](https://beattheheat.asia/living-knowledge/tak-night-work/)
+**What matches:** Both move hard work out of the hottest hours.
+
+**What differs:** In Tak, migrant farm workers moved to night work and named its risks to safety, especially for women; the earlier record covers shifted daytime hours and the wages lost. Legal insecurity shaped Tak workers' choices; the earlier sources do not describe it.
+
+**Test first:** Ask who is safe travelling and working at night, and whether workers can refuse, before treating night work as protection.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Do hour shifts keep earnings whole? Do they reduce heat illness?

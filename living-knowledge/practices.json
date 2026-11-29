@@ -6419,6 +6419,2421 @@
    ]
   },
   {
+   "id": "makassar-fans-nights",
+   "title": "Fans and hot nights indoors in Makassar's informal settlements",
+   "summary": "Sensors inside and outside homes in 12 informal settlements in Makassar found that at night, when people are mostly indoors, heat stress in houses was higher than outdoors. Almost nine in ten households owned an electric fan, but the authors note that fans help little in humid heat.",
+   "domain": "buildings",
+   "category": "local",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "ID",
+     "place": "12 informal settlements in Makassar",
+     "precision": "city",
+     "area": "South Sulawesi",
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "measured",
+    "reported",
+    "interpretation"
+   ],
+   "fit": {
+    "humidity": "humid",
+    "water": "none",
+    "control": "household",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "None",
+    "tenure": "None",
+    "materials": "An electric fan",
+    "skills": "None",
+    "services": "Reliable electricity"
+   },
+   "labour": "None",
+   "water": "None",
+   "cost": null,
+   "fails_when": "Air is very humid, power is cut or unaffordable, or the home stays hotter than outdoors through the night.",
+   "uncertain": "Fan use was not observed or linked to health; heat stress was estimated with assumed wind and sun.",
+   "family": "cool-sleeping",
+   "heat_type": [
+    "humid",
+    "hot-nights"
+   ],
+   "region": "Asia",
+   "access": [
+    {
+     "group": "settlements",
+     "effect": "limited",
+     "text": "Most households in the settlements owned a fan, but the authors note that fans cool little in humid air, and houses stayed hotter than outdoors at night.",
+     "claim": "c-mks-fan-limit",
+     "needs": [],
+     "emerging": null
+    }
+   ],
+   "url": "https://beattheheat.asia/living-knowledge/makassar-fans-nights/",
+   "description": "A sensor network recorded temperature and humidity in and around homes, and a baseline survey, answered mostly by the adult woman heading each household, recorded household assets.",
+   "mechanism": "A fan moves air over the skin so sweat can evaporate; in very humid air, little sweat evaporates, so the cooling is small.",
+   "benefits": "Fans are already common and cost far less to run than air conditioning.",
+   "contraindications": "None documented in the source.",
+   "who": {
+    "decides": "Household",
+    "pays": "Household",
+    "maintains": "Household",
+    "benefits": "Whoever sits or sleeps near the fan"
+   },
+   "equity": "Informal settlements were measured because their residents are exposed to heat with little refuge; the study did not compare who in a household gets the fan.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-mks-network",
+     "text": "A sensor network across 12 informal settlements in Makassar measured the heat people experience inside and outside their homes.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "thermal",
+     "locator": "Summary",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "makassar-settlements"
+     ]
+    },
+    {
+     "id": "c-mks-night",
+     "text": "At night, when people are more likely to be indoors, heat stress (WBGT) in houses was warmer than outdoors.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "thermal",
+     "locator": "Results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "makassar-settlements"
+     ]
+    },
+    {
+     "id": "c-mks-fans",
+     "text": "Electric fan ownership was reported by 89.4% of households.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results, household assets",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "makassar-settlements"
+     ]
+    },
+    {
+     "id": "c-mks-fan-limit",
+     "text": "The authors note that cooling by evaporation, for example with an electric fan, is severely reduced in humid environments, and that heat stress is likely unavoidable in these settlements.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "constraint",
+     "locator": "Discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "makassar-settlements"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yogya-water-cover",
+   "title": "Carrying water and covering skin among young people in Yogyakarta",
+   "summary": "Among 439 adolescents and young people in Yogyakarta, the most common heat practices were sunblock and bringing drinking water outdoors, each used by about six in ten. Overall engagement was low, and young women were more likely than young men to take up heat practices.",
+   "domain": "care",
+   "category": "local",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "public"
+   ],
+   "places": [
+    {
+     "country": "ID",
+     "place": "Yogyakarta City",
+     "precision": "city",
+     "area": "Special Region of Yogyakarta",
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "observed",
+    "reported"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "low",
+    "control": "household",
+    "setting": [
+     "public"
+    ]
+   },
+   "requires": {
+    "space": "None",
+    "tenure": "None",
+    "materials": "A water bottle; sun protection",
+    "skills": "None",
+    "services": "Safe drinking water"
+   },
+   "labour": "None",
+   "water": "Drinking water",
+   "cost": null,
+   "fails_when": "Safe water is not at hand, or school, work and travel leave no time to drink or rest.",
+   "uncertain": "Self-reported, from one city; the effect on heat symptoms was not tested.",
+   "family": "keeping-hydrated",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "access": [
+    {
+     "group": "women",
+     "effect": "uses",
+     "text": "Young women were more likely than young men to take up heat practices.",
+     "claim": "c-yog-women",
+     "needs": [],
+     "emerging": null
+    }
+   ],
+   "url": "https://beattheheat.asia/living-knowledge/yogya-water-cover/",
+   "description": "Interviews covered heat symptoms, eleven possible adaptation practices and the beliefs and habits behind them.",
+   "mechanism": "Drinking water replaces fluid lost through sweat; covering skin cuts the sun's heat on the body.",
+   "benefits": "Cheap habits young people can carry with them.",
+   "contraindications": "None documented in the source.",
+   "who": {
+    "decides": "Young people themselves",
+    "pays": "Young people or their families",
+    "maintains": "Not applicable",
+    "benefits": "The person"
+   },
+   "equity": "The study links taking up practices to having felt heat's effects and to habit; it did not examine cost.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-yog-site",
+     "text": "The study examined outdoor heat exposure among adolescents and young people in Yogyakarta City, Indonesia.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "setting",
+     "locator": "Introduction",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "yogya-adolescents"
+     ]
+    },
+    {
+     "id": "c-yog-common",
+     "text": "The most common practices were using sunblock (62.6%) and bringing drinking water when outdoors (62.2%).",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "yogya-adolescents"
+     ]
+    },
+    {
+     "id": "c-yog-low",
+     "text": "Engagement in heat adaptation practices was low overall.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "yogya-adolescents"
+     ]
+    },
+    {
+     "id": "c-yog-women",
+     "text": "Young women were more likely than young men to adopt heat adaptation practices.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "association",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "yogya-adolescents"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bugis-raised-houses",
+   "title": "Traditional Bugis raised houses in South Sulawesi",
+   "summary": "Indoor temperature and humidity were measured in 18 traditional Bugis houses in South Sulawesi. Houses facing north-south, with double-sloped roofs and lower ceilings, were hotter inside.",
+   "domain": "buildings",
+   "category": "vernacular",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "ID",
+     "place": "Traditional Bugis houses in South Sulawesi",
+     "precision": "state",
+     "area": "South Sulawesi",
+     "coastal": null
+    }
+   ],
+   "local_names": [
+    {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
+     "name": "rumah panggung",
+     "language": "Indonesian",
+     "note": "raised house on posts, the construction the source names"
+    }
+   ],
+   "evidence": [
+    "measured"
+   ],
+   "fit": {
+    "humidity": "humid",
+    "water": "none",
+    "control": "owner",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "A plot for a detached house",
+    "tenure": "Ownership or secure use of the land",
+    "materials": "Timber and roofing",
+    "skills": "Local carpentry",
+    "services": "None"
+   },
+   "labour": "Building and upkeep by carpenters and household",
+   "water": "None",
+   "cost": null,
+   "fails_when": "Roof, orientation and ceiling choices that the study found hotter are kept, or timber and skills are not available.",
+   "uncertain": "Short measurements in 18 houses, without a comparison with modern houses; features were not varied on purpose.",
+   "family": "raised-houses",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "access": [],
+   "url": "https://beattheheat.asia/living-knowledge/bugis-raised-houses/",
+   "description": "Measurements were set beside observations of each house's orientation, roof slope, room geometry and materials.",
+   "mechanism": "A raised timber floor lets air pass beneath; roof form, orientation and ceiling height change how much sun heat reaches the rooms.",
+   "benefits": "Shows which features of a familiar house type go with cooler rooms, which can guide repairs and new houses.",
+   "contraindications": "None documented in the source.",
+   "who": {
+    "decides": "Owner or builder",
+    "pays": "Owner",
+    "maintains": "Owner",
+    "benefits": "Household"
+   },
+   "equity": "Not described in the source.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-bugis-site",
+     "text": "The study set out to determine thermal comfort inside traditional Bugis houses in South Sulawesi, measuring 18 houses.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "thermal",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "bugis-houses"
+     ]
+    },
+    {
+     "id": "c-bugis-features",
+     "text": "Houses with a double-sloped roof were hotter, and the lower the ceiling, the hotter the room.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "thermal",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "bugis-houses"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joglo-roof-openings",
+   "title": "Openings in the Javanese joglo roof",
+   "summary": "A computer simulation of a joglo roof with openings found that ventilating the roof raised indoor air speed by about 0.4 m/s and cooled the room by a little under one degree. It is a model, not a measurement in a lived-in house.",
+   "domain": "buildings",
+   "category": "vernacular",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "ID",
+     "place": "Javanese joglo house form, studied in East Java",
+     "precision": "state",
+     "area": "East Java",
+     "coastal": null
+    }
+   ],
+   "local_names": [
+    {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
+     "name": "joglo",
+     "language": "Javanese",
+     "note": "a traditional Javanese house with a tall, stepped central roof"
+    }
+   ],
+   "evidence": [
+    "modelled"
+   ],
+   "fit": {
+    "humidity": "humid",
+    "water": "none",
+    "control": "owner",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "A house with a tall roof",
+    "tenure": "Ownership to alter the roof",
+    "materials": "Roof vents or openings",
+    "skills": "Carpentry",
+    "services": "None"
+   },
+   "labour": "Building and upkeep",
+   "water": "None",
+   "cost": null,
+   "fails_when": "Roof openings are closed against rain, insects or noise, or modern roofs are built without the tall form.",
+   "uncertain": "One simulation with few details of the model; not tested in homes.",
+   "family": "catching-breeze",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "access": [],
+   "url": "https://beattheheat.asia/living-knowledge/joglo-roof-openings/",
+   "description": "Computational fluid dynamics traced air movement through openings in the roof of a Javanese house.",
+   "mechanism": "Warm air rises into the tall roof and leaves through openings, drawing cooler air through the rooms below.",
+   "benefits": "Uses the shape of an existing house type, with no running cost.",
+   "contraindications": "Openings need protection from rain.",
+   "who": {
+    "decides": "Owner or builder",
+    "pays": "Owner",
+    "maintains": "Owner",
+    "benefits": "Household"
+   },
+   "equity": "Not described in the source.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-joglo-method",
+     "text": "The study used a computational fluid dynamics program to model air movement through the roof of a Javanese house.",
+     "status": "modelled",
+     "kind": "Modelled performance",
+     "outcome": "method",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "joglo-roof"
+     ]
+    },
+    {
+     "id": "c-joglo-result",
+     "text": "In the model, ventilating the roof added indoor air speed, an average of 0.4 m/s, and gave a cooling effect of about 0.7 °C.",
+     "status": "modelled",
+     "kind": "Modelled performance",
+     "outcome": "thermal",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "joglo-roof"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sumba-site-pace",
+   "title": "Slowing down and seeking shade on building sites in East Sumba",
+   "summary": "On building sites in East Sumba, where heat stress was high in most months and work ran from 08:00 to 16:00, local workers showed more heat tolerance than workers from elsewhere. The authors suggest local workers adjust their pace and seek shade more often, but did not measure this.",
+   "domain": "work",
+   "category": "local",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "work"
+   ],
+   "places": [
+    {
+     "country": "ID",
+     "place": "Construction sites in East Sumba",
+     "precision": "district",
+     "area": "East Nusa Tenggara",
+     "coastal": true
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "observed",
+    "reported",
+    "interpretation"
+   ],
+   "fit": {
+    "humidity": "humid",
+    "water": "low",
+    "control": "employer",
+    "setting": [
+     "work"
+    ]
+   },
+   "requires": {
+    "space": "Shade near the site",
+    "tenure": "None",
+    "materials": "None",
+    "skills": "Experience of local heat",
+    "services": "Water on site"
+   },
+   "labour": "None",
+   "water": "Drinking water",
+   "cost": null,
+   "fails_when": "Pay or deadlines push for speed, sites have no shade, or workers new to the area do not know the local rhythm.",
+   "uncertain": "The coping is the authors' suggestion, not a measured finding.",
+   "family": "rest-breaks",
+   "heat_type": [
+    "coastal-humid"
+   ],
+   "region": "Asia",
+   "access": [
+    {
+     "group": "workers",
+     "effect": "uses",
+     "text": "The authors suggest local construction workers adjust their pace and seek shade more often; workers new to the area showed less heat tolerance.",
+     "claim": "c-sumba-pace",
+     "needs": [],
+     "emerging": null
+    }
+   ],
+   "url": "https://beattheheat.asia/living-knowledge/sumba-site-pace/",
+   "description": "78 workers answered questionnaires and interviews; sites were checked for shade, water and rest practices.",
+   "mechanism": "Working more slowly and resting in shade lower the heat the body makes and takes in.",
+   "benefits": "Something workers can do themselves, with no equipment.",
+   "contraindications": "None documented in the source.",
+   "who": {
+    "decides": "Workers, within what supervisors allow",
+    "pays": "Workers, in output",
+    "maintains": "Not applicable",
+    "benefits": "Workers"
+   },
+   "equity": "Workers from outside Sumba reported more health problems from heat than local workers.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-sumba-site",
+     "text": "The study looked at 78 construction workers in East Sumba, where site work generally ran from 08:00 to 16:00.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "setting",
+     "locator": "Abstract; results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "sumba-construction"
+     ]
+    },
+    {
+     "id": "c-sumba-tolerance",
+     "text": "Local workers showed higher acclimatisation and heat tolerance than workers from outside Sumba.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "association",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "sumba-construction"
+     ]
+    },
+    {
+     "id": "c-sumba-pace",
+     "text": "The authors suggest local workers may have developed informal coping, such as adjusting their pace and seeking shade more often.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "use",
+     "locator": "Discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "sumba-construction"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bahay-kubo-strategies",
+   "title": "Openings, eaves and stilts of the bahay kubo",
+   "summary": "A study of the bahay kubo's strategies for low-income housing measured one house in Cebu, then simulated each strategy. Large openings did most for comfort, followed by orientation, eaves and stilts. Most results are modelled, from a master's thesis.",
+   "domain": "buildings",
+   "category": "vernacular",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "PH",
+     "place": "San Remigio, Cebu (measured house); low-income housing (simulations)",
+     "precision": "district",
+     "area": "Cebu",
+     "coastal": null
+    }
+   ],
+   "local_names": [
+    {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
+     "name": "bahay kubo",
+     "language": "Filipino",
+     "note": "a house of bamboo, wood and thatch on stilts"
+    }
+   ],
+   "evidence": [
+    "measured",
+    "modelled",
+    "interpretation"
+   ],
+   "fit": {
+    "humidity": "humid",
+    "water": "none",
+    "control": "owner",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "A plot open to breezes",
+    "tenure": "Secure tenure to build or alter",
+    "materials": "Timber, bamboo or light materials",
+    "skills": "Carpentry",
+    "services": "None"
+   },
+   "labour": "Building and upkeep",
+   "water": "None",
+   "cost": null,
+   "fails_when": "Openings are closed for privacy, safety or storms, or plots are too dense for breezes.",
+   "uncertain": "A thesis, not peer reviewed; two days of measurement and mostly simulated results.",
+   "family": "raised-houses",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "access": [],
+   "url": "https://beattheheat.asia/living-knowledge/bahay-kubo-strategies/",
+   "description": "The bamboo hut rests on stilts under a steep roof; the study tested openings, eaves, stilts, orientation, roof insulation and roof angle in validated energy and airflow models.",
+   "mechanism": "Openings on windward and leeward sides let breezes through; eaves shade walls; stilts lift the floor into moving air.",
+   "benefits": "Strategies that cost little and suit low-income housing without air conditioning.",
+   "contraindications": "Structures in typhoon and earthquake zones need qualified checks.",
+   "who": {
+    "decides": "Household, builder or housing agency",
+    "pays": "Household or housing programme",
+    "maintains": "Household",
+    "benefits": "Household"
+   },
+   "equity": "Written for low-income households that cannot use active cooling.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-kubo-form",
+     "text": "The bamboo hut was built of wood, bamboo and thatch, rested on stilts and was covered by a steep roof.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "setting",
+     "locator": "Chapter on Philippine vernacular buildings",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "bahay-kubo"
+     ]
+    },
+    {
+     "id": "c-kubo-measured",
+     "text": "Thermal measurements were made on a house in San Remigio, Cebu.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "thermal",
+     "locator": "Measurement chapter",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "bahay-kubo"
+     ]
+    },
+    {
+     "id": "c-kubo-model",
+     "text": "In the case study simulations, the overheating measure fell by about 5 K for openings, 0.7 K for orientation, 0.6 K for eaves and 0.5 K for stilts.",
+     "status": "modelled",
+     "kind": "Modelled performance",
+     "outcome": "thermal",
+     "locator": "Summary",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "bahay-kubo"
+     ]
+    },
+    {
+     "id": "c-kubo-lowincome",
+     "text": "The author describes Philippine low-income housing as uncomfortable because it is not built to deal with hot and humid climate passively.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "constraint",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "bahay-kubo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "isabela-campus",
+   "title": "Water, tree shade and changed class times on a campus in Isabela",
+   "summary": "Students at a university campus in Isabela coped with heat mainly by drinking cold water and carrying their own tumblers, and rested under trees and in parks. The campus provided free water dispensers, adjusted class schedules and kept up green and blue spaces.",
+   "domain": "care",
+   "category": "local",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "public"
+   ],
+   "places": [
+    {
+     "country": "PH",
+     "place": "Isabela State University, Cabagan Campus",
+     "precision": "district",
+     "area": "Isabela",
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "reported"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "some",
+    "control": "authority",
+    "setting": [
+     "public"
+    ]
+   },
+   "requires": {
+    "space": "Trees and open space",
+    "tenure": "None",
+    "materials": "Water dispensers",
+    "skills": "None",
+    "services": "Safe water supply"
+   },
+   "labour": "Refilling and cleaning dispensers; tending trees",
+   "water": "Drinking water",
+   "cost": null,
+   "fails_when": "Water points run dry or are far away, shade is lost, or timetables cannot move.",
+   "uncertain": "One campus, self-reported; the effect on health or learning was not measured.",
+   "family": "shared-water",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "access": [],
+   "url": "https://beattheheat.asia/living-knowledge/isabela-campus/",
+   "description": "583 respondents rated the risks and effects of heat, their coping and their satisfaction with the campus's measures; managers described those measures.",
+   "mechanism": "Free water and shaded resting places let students drink and cool off; moving classes avoids the hottest hours.",
+   "benefits": "Measures a school can run with what it has: water, trees and timetables.",
+   "contraindications": "None documented in the source.",
+   "who": {
+    "decides": "Campus management",
+    "pays": "University",
+    "maintains": "University",
+    "benefits": "Students"
+   },
+   "equity": "Free water reaches students who cannot buy drinks; the study did not examine who misses out.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-isa-site",
+     "text": "The survey of students at Isabela State University's Cabagan Campus covered 583 respondents.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "setting",
+     "locator": "Abstract; objectives",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "isabela-students"
+     ]
+    },
+    {
+     "id": "c-isa-water",
+     "text": "Students' coping included keeping a personal tumbler of drinking water and using trees and parks as resting places on hot days.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "isabela-students"
+     ]
+    },
+    {
+     "id": "c-isa-school",
+     "text": "The campus made water dispensers available at no cost and adjusted class schedules, among other measures.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "delivery",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "isabela-students"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sugarcane-shade-layers",
+   "title": "Cane shade and layered clothing in Thai sugarcane fields",
+   "summary": "Most sugarcane workers in Nakhon Sawan cooled off during breaks in the shade of the cane or nearby trees, and about a fifth rigged their own shade. Most wore two layers and few loosened them when hot; women wore layers more often. The workers had no official breaks.",
+   "domain": "work",
+   "category": "local",
+   "climates": [
+    "tropical"
+   ],
+   "settings": [
+    "work"
+   ],
+   "places": [
+    {
+     "country": "TH",
+     "place": "Sugarcane fields, Nakhon Sawan Province",
+     "precision": "state",
+     "area": "Nakhon Sawan",
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "observed",
+    "reported"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "low",
+    "control": "employer",
+    "setting": [
+     "work"
+    ]
+   },
+   "requires": {
+    "space": "Cane or trees near the work",
+    "tenure": "None",
+    "materials": "Umbrella, cloth or tent for makeshift shade",
+    "skills": "None",
+    "services": "Water in the fields"
+   },
+   "labour": "None",
+   "water": "Drinking water",
+   "cost": null,
+   "fails_when": "There are no set breaks, pay depends on output, or fields are burnt or cut so that no cane shade is left.",
+   "uncertain": "Self-reported; the effect of shade on heat strain was not measured.",
+   "family": "rest-breaks",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "access": [
+    {
+     "group": "workers",
+     "effect": "limited",
+     "text": "Sugarcane workers had no official breaks or break rules, so resting in shade depended on each worker.",
+     "claim": "c-cane-nobreaks",
+     "needs": [
+      "rest"
+     ],
+     "emerging": null
+    },
+    {
+     "group": "women",
+     "effect": "uses",
+     "text": "Women wore two layers of clothing more often than men in the fields.",
+     "claim": "c-cane-women",
+     "needs": [],
+     "emerging": null
+    }
+   ],
+   "url": "https://beattheheat.asia/living-knowledge/sugarcane-shade-layers/",
+   "description": "Two studies measured heat in the fields and asked about clothing, breaks and how workers kept cool.",
+   "mechanism": "Shade cuts the sun's heat during a pause; layers keep sun and cane off the skin but hold in heat.",
+   "benefits": "Shade from the crop itself is free and close at hand.",
+   "contraindications": "Layers protect against sun and cuts; removing them is not a simple fix.",
+   "who": {
+    "decides": "Workers, within what the work allows",
+    "pays": "Workers",
+    "maintains": "Not applicable",
+    "benefits": "Workers"
+   },
+   "equity": "Workers had no break rules, so resting is left to each worker; women wore more layers.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-cane-site",
+     "text": "Three hundred sugarcane workers in Nakhon Sawan Province took part.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "setting",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "th-sugarcane-shade"
+     ]
+    },
+    {
+     "id": "c-cane-shade",
+     "text": "Most workers kept cool during breaks by going into the shade of sugarcane plants or nearby trees; others used man-made shade such as umbrellas, cloth or tents.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "th-sugarcane-shade"
+     ]
+    },
+    {
+     "id": "c-cane-nobreaks",
+     "text": "The sugarcane workers had no official breaks or break rules.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "constraint",
+     "locator": "Discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "th-sugarcane-shade"
+     ]
+    },
+    {
+     "id": "c-cane-layers",
+     "text": "Most workers did not loosen or remove a layer of clothing when they felt hot.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "th-sugarcane-shade"
+     ]
+    },
+    {
+     "id": "c-cane-women",
+     "text": "In a second study in the same province, 80.8% of women wore two layers compared with 67.3% of men.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "th-sugarcane-layers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tak-night-work",
+   "title": "Working at night on farms in Tak, among migrants from Myanmar",
+   "summary": "Migrant and displaced farm workers from Myanmar living in Tak Province described shifting to night work to avoid the heat or finish what the day's heat stopped. Night work brought its own risks to safety, especially for women, and pregnant women described working on through very high temperatures.",
+   "domain": "work",
+   "category": "local",
+   "climates": [
+    "tropical"
+   ],
+   "settings": [
+    "work"
+   ],
+   "places": [
+    {
+     "country": "TH",
+     "place": "Rural migrant communities in Tak Province, near the Myanmar border",
+     "precision": "state",
+     "area": "Tak",
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "observed",
+    "reported",
+    "interpretation"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "low",
+    "control": "employer",
+    "setting": [
+     "work"
+    ]
+   },
+   "requires": {
+    "space": "None",
+    "tenure": "None",
+    "materials": "Light for night work",
+    "skills": "None",
+    "services": "Safe transport"
+   },
+   "labour": "Disrupted sleep and family time",
+   "water": "Drinking water",
+   "cost": null,
+   "fails_when": "Night brings danger on the way to or at work, or legal status leaves workers no choice of work or hours.",
+   "uncertain": "Qualitative; how many workers shift, and with what effect on health, is not known.",
+   "family": "shifting-time",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "access": [
+    {
+     "group": "women",
+     "effect": "limited",
+     "text": "Working at night to avoid the heat brought its own risks to safety, especially for women.",
+     "claim": "c-tak-safety",
+     "needs": [],
+     "emerging": "Safety when working at night"
+    },
+    {
+     "group": "workers",
+     "effect": "limited",
+     "text": "Legal insecurity limited workers' ability to move, find other work or seek support.",
+     "claim": "c-tak-legal",
+     "needs": [],
+     "emerging": "Legal status to change work or seek support"
+    }
+   ],
+   "url": "https://beattheheat.asia/living-knowledge/tak-night-work/",
+   "description": "Focus groups with pregnant women, adolescents, farm workers and health workers discussed climate, daily stresses and coping.",
+   "mechanism": "Night hours are cooler, so physical work generates less heat strain.",
+   "benefits": "Lets work get done when daytime heat makes it too hard.",
+   "contraindications": "Night work carries safety risks the source names, especially for women.",
+   "who": {
+    "decides": "Workers and farm employers",
+    "pays": "Workers, in sleep and safety",
+    "maintains": "Not applicable",
+    "benefits": "Workers"
+   },
+   "equity": "Legal insecurity limited workers' ability to move, find other work or seek support.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-tak-site",
+     "text": "Participants were migrant and displaced people from Myanmar living in Tak Province, Thailand.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "setting",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "tak-migrants"
+     ]
+    },
+    {
+     "id": "c-tak-night",
+     "text": "Some participants described shifting to night-time work to avoid the heat or to finish work that could not be done in the heat of the day.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "tak-migrants"
+     ]
+    },
+    {
+     "id": "c-tak-safety",
+     "text": "The authors note that night work brought its own risks to safety, especially for women.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "constraint",
+     "locator": "Discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "tak-migrants"
+     ]
+    },
+    {
+     "id": "c-tak-pregnant",
+     "text": "Pregnant women described having to keep working despite very high temperatures.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "experience",
+     "locator": "Results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "tak-migrants"
+     ]
+    },
+    {
+     "id": "c-tak-legal",
+     "text": "The authors describe legal precarity as limiting participants' ability to move, seek other work or get support.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "constraint",
+     "locator": "Discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "tak-migrants"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hoian-alleys-houses",
+   "title": "River-breeze alleys and old houses in Hoi An",
+   "summary": "In Hoi An's old town, narrow alleys run from the river into the houses behind the main street, and the authors describe them bringing a cool breeze deep inside. Yet over a month of measurement, indoor temperatures in two vernacular houses were higher than in two modern terraced houses, in an area with fewer canopy trees.",
+   "domain": "neighbourhood",
+   "category": "vernacular",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "home",
+    "neighbourhood"
+   ],
+   "places": [
+    {
+     "country": "VN",
+     "place": "Hoi An old town and its buffer zone",
+     "precision": "city",
+     "area": "Quang Nam",
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "measured",
+    "observed",
+    "interpretation"
+   ],
+   "fit": {
+    "humidity": "humid",
+    "water": "none",
+    "control": "authority",
+    "setting": [
+     "home",
+     "neighbourhood"
+    ]
+   },
+   "requires": {
+    "space": "Alleys kept open to the river",
+    "tenure": "Not applicable",
+    "materials": "Trees and shade",
+    "skills": "None",
+    "services": "Heritage and street management"
+   },
+   "labour": "Tree care",
+   "water": "None",
+   "cost": null,
+   "fails_when": "Dense blocks and few trees outweigh the breeze, or alleys are closed or built over.",
+   "uncertain": "Four houses over one month; tree cover and street width also differed, so cause is hard to separate.",
+   "family": "catching-breeze",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "access": [],
+   "url": "https://beattheheat.asia/living-knowledge/hoian-alleys-houses/",
+   "description": "Sensors were installed in four houses, two in the old town and two in the buffer zone, alongside surveys of streets, alleys and trees.",
+   "mechanism": "Alleys open to the river channel breezes between dense buildings; trees shade streets and walls.",
+   "benefits": "Shows a heritage street pattern that moves air, and its limits.",
+   "contraindications": "None documented in the source.",
+   "who": {
+    "decides": "City and heritage authorities, with residents",
+    "pays": "City",
+    "maintains": "City and residents",
+    "benefits": "Residents of the old town"
+   },
+   "equity": "Not described in the source.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-hoian-method",
+     "text": "Temperature sensors were installed in four houses for a month.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "thermal",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "hoian-morphology"
+     ]
+    },
+    {
+     "id": "c-hoian-alleys",
+     "text": "The authors describe the old town's small alleys as bringing the cool breeze from the river to buildings deep inside the old town.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "thermal",
+     "locator": "Urban morphology",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "hoian-morphology"
+     ]
+    },
+    {
+     "id": "c-hoian-hotter",
+     "text": "Indoor temperature in the vernacular houses was higher than in the modern terraced houses.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "thermal",
+     "locator": "Abstract, results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "hoian-morphology"
+     ]
+    },
+    {
+     "id": "c-hoian-trees",
+     "text": "The old town area has fewer canopy trees than the buffer area.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "setting",
+     "locator": "Tree survey",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "hoian-morphology"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "central-vn-heat-info",
+   "title": "Hearing about heat through official channels, social media and local authorities in central Viet Nam",
+   "summary": "Among people hospitalised after heat stress in central Viet Nam, weather information came from official agencies, social media and local authorities, and using several channels was linked with lower costs of illness. A large share of people had no access to these channels.",
+   "domain": "neighbourhood",
+   "category": "local",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "public",
+    "home"
+   ],
+   "places": [
+    {
+     "country": "VN",
+     "place": "Quang Binh, Thua Thien Hue, Binh Dinh and Khanh Hoa",
+     "precision": "state",
+     "area": "Central Viet Nam",
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "modelled",
+    "observed",
+    "reported",
+    "interpretation"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "none",
+    "control": "authority",
+    "setting": [
+     "public",
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "None",
+    "tenure": "None",
+    "materials": "A phone, radio or contact with local officials",
+    "skills": "Reading or hearing the message",
+    "services": "Clear official forecasts"
+   },
+   "labour": "None",
+   "water": "None",
+   "cost": null,
+   "fails_when": "People lack a phone, signal or trust in the source, or cannot act on the warning.",
+   "uncertain": "An association with lower costs, among device owners who were hospitalised, not proof that information prevented illness.",
+   "family": "local-warning",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "access": [],
+   "url": "https://beattheheat.asia/living-knowledge/central-vn-heat-info/",
+   "description": "366 questionnaires were analysed with a two-stage model of who uses which sources and what heat illness cost them.",
+   "mechanism": "Timely information lets people plan work, water and rest before heat peaks.",
+   "benefits": "Reaches people through channels they already use.",
+   "contraindications": "None documented in the source.",
+   "who": {
+    "decides": "Weather agencies and local authorities",
+    "pays": "Public agencies",
+    "maintains": "Public agencies",
+    "benefits": "Residents"
+   },
+   "equity": "The authors call for clearer official information for households at different income levels.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-vn-site",
+     "text": "The survey covered people hospitalised after heat stress in central Viet Nam.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "setting",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "vn-weather-info"
+     ]
+    },
+    {
+     "id": "c-vn-sources",
+     "text": "People used diverse weather information sources, including official agencies, social media and local authorities, to respond to heat.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "vn-weather-info"
+     ]
+    },
+    {
+     "id": "c-vn-cost",
+     "text": "Using multiple information channels, including official agencies and social media, was associated with a significantly lower cost of illness.",
+     "status": "modelled",
+     "kind": "Modelled performance",
+     "outcome": "association",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "vn-weather-info"
+     ]
+    },
+    {
+     "id": "c-vn-gap",
+     "text": "A significant proportion of the population does not have access to these information channels.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "access",
+     "locator": "Discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "vn-weather-info"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "malay-raised-houses",
+   "title": "Traditional Malay houses on stilts in Pontian",
+   "summary": "Two traditional Malay houses in Pontian, timber structures raised more than a metre above the ground, were measured. Indoor air was warmer than outdoors through the day except for a few morning hours; the authors point to open windows or ceiling fans for air movement.",
+   "domain": "buildings",
+   "category": "vernacular",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "MY",
+     "place": "Pontian, about 40 km west of Johor Bahru",
+     "precision": "district",
+     "area": "Johor",
+     "coastal": null
+    }
+   ],
+   "local_names": [
+    {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
+     "name": "rumah Melayu",
+     "language": "Malay",
+     "note": "the traditional Malay house"
+    }
+   ],
+   "evidence": [
+    "measured"
+   ],
+   "fit": {
+    "humidity": "humid",
+    "water": "none",
+    "control": "owner",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "A plot with trees and breezes",
+    "tenure": "Ownership",
+    "materials": "Timber",
+    "skills": "Traditional carpentry",
+    "services": "Electricity for fans, if used"
+   },
+   "labour": "Timber upkeep",
+   "water": "None",
+   "cost": null,
+   "fails_when": "Windows are shut or there is no breeze, so indoor air stays warmer than outside.",
+   "uncertain": "Two houses; the measurements do not compare with brick houses nearby.",
+   "family": "raised-houses",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "access": [],
+   "url": "https://beattheheat.asia/living-knowledge/malay-raised-houses/",
+   "description": "Temperature, humidity and air movement were logged in the front living halls, with window opening and fan use recorded hourly.",
+   "mechanism": "Raised, lightweight timber houses with large openings cool quickly at night and let breezes through, but gain heat through the day.",
+   "benefits": "Shows what a well-known vernacular form does and does not do in today's heat.",
+   "contraindications": "None documented in the source.",
+   "who": {
+    "decides": "Owner",
+    "pays": "Owner",
+    "maintains": "Owner",
+    "benefits": "Household"
+   },
+   "equity": "Not described in the source.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-malay-site",
+     "text": "Two traditional Malay houses in Pontian, with timber structures raised more than 1 m above the ground, were measured.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "thermal",
+     "locator": "Method",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "malay-houses-pontian"
+     ]
+    },
+    {
+     "id": "c-malay-result",
+     "text": "Indoor air temperatures in both houses were higher than outdoor air temperatures throughout the day, except for a few morning hours.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "thermal",
+     "locator": "Conclusions",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "malay-houses-pontian"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "segamat-school-mapping",
+   "title": "Students mapping hot and cool spots at a rural school in Segamat",
+   "summary": "Thirty students at a rural school in Segamat mapped where heat gathers: cool spots were indoor or shaded rooms, hot spots were workshops, canteens, prayer halls, classrooms and fields. Peak heat fell at school dismissal. Students proposed resting in shade, less outdoor activity and folded sleeves, alongside fans and air-conditioned rooms.",
+   "domain": "care",
+   "category": "local",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "public"
+   ],
+   "places": [
+    {
+     "country": "MY",
+     "place": "A rural high school in Segamat",
+     "precision": "district",
+     "area": "Johor",
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "measured",
+    "observed",
+    "reported"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "none",
+    "control": "authority",
+    "setting": [
+     "public"
+    ]
+   },
+   "requires": {
+    "space": "Shaded or indoor rooms",
+    "tenure": "None",
+    "materials": "Thermometers and maps",
+    "skills": "A facilitator",
+    "services": "School support"
+   },
+   "labour": "A workshop day",
+   "water": "None",
+   "cost": null,
+   "fails_when": "The map is not acted on, or timetables and buildings cannot change.",
+   "uncertain": "One workshop; the proposals were not put in place or evaluated.",
+   "family": "shared-shade",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "access": [
+    {
+     "group": "children",
+     "effect": "limited",
+     "text": "Peak heat fell at school dismissal, exposing students on the way home.",
+     "claim": "c-seg-peak",
+     "needs": [],
+     "emerging": null
+    }
+   ],
+   "url": "https://beattheheat.asia/living-knowledge/segamat-school-mapping/",
+   "description": "Students worked in groups with temperature readings and dot maps to mark hot and cool places and propose measures.",
+   "mechanism": "Knowing where and when heat peaks lets a school move activities and add shade where they are most needed.",
+   "benefits": "Cheap, builds students' understanding and gives the school a map to act on.",
+   "contraindications": "None documented in the source.",
+   "who": {
+    "decides": "School and students",
+    "pays": "School or project",
+    "maintains": "School",
+    "benefits": "Students and staff"
+   },
+   "equity": "Rural students were chosen because they have less capacity to adapt, as the authors describe.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-seg-site",
+     "text": "Thirty Form Three students from a rural high school in Segamat, Johor took part.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "setting",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "segamat-school"
+     ]
+    },
+    {
+     "id": "c-seg-peak",
+     "text": "Peak heat occurred between 11:00 AM and 1:30 PM, coinciding with school dismissal.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "thermal",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "segamat-school"
+     ]
+    },
+    {
+     "id": "c-seg-spots",
+     "text": "Cold spots were mainly indoor or shaded areas.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "setting",
+     "locator": "Results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "segamat-school"
+     ]
+    },
+    {
+     "id": "c-seg-proposals",
+     "text": "Students' proposals included resting in shaded areas, reducing outdoor activity and folding shirt sleeves.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "segamat-school"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sg-rest-ice-ppe",
+   "title": "Rest areas, PPE off at breaks and ice slurry for hospital workers in Singapore",
+   "summary": "Health workers in protective equipment at a Singapore emergency department all had a dedicated rest area and almost all took off their PPE during breaks. In a small test, comfort ratings improved after drinking ice slurry. The study compared them with health workers in southern India.",
+   "domain": "work",
+   "category": "local",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "work"
+   ],
+   "places": [
+    {
+     "country": "SG",
+     "place": "A hospital emergency department",
+     "precision": "country",
+     "area": null,
+     "coastal": null
+    },
+    {
+     "country": "IN",
+     "place": "Hospitals in southern India (comparison)",
+     "precision": "region",
+     "area": null,
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "measured",
+    "reported"
+   ],
+   "fit": {
+    "humidity": "humid",
+    "water": "low",
+    "control": "employer",
+    "setting": [
+     "work"
+    ]
+   },
+   "requires": {
+    "space": "A dedicated rest area",
+    "tenure": "None",
+    "materials": "Ice slurry machine or freezer",
+    "skills": "None",
+    "services": "Employer's break arrangements"
+   },
+   "labour": "Preparing the slurry",
+   "water": "Some",
+   "cost": null,
+   "fails_when": "There is no rest area, breaks are too short to take PPE off, or no machine or freezer is available.",
+   "uncertain": "Comfort ratings only; no core temperature measured; pandemic conditions.",
+   "family": "rest-breaks",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "access": [],
+   "url": "https://beattheheat.asia/living-knowledge/sg-rest-ice-ppe/",
+   "description": "165 health workers answered a survey and heat was measured at work; 37 in Singapore rated their comfort before and after ice slurry.",
+   "mechanism": "Breaks out of PPE let sweat evaporate; a very cold drink takes heat from the body.",
+   "benefits": "Arrangements an employer can make with existing space and equipment.",
+   "contraindications": "Not a treatment for heat illness; follow official health guidance.",
+   "who": {
+    "decides": "Employer",
+    "pays": "Employer",
+    "maintains": "Employer",
+    "benefits": "Health workers"
+   },
+   "equity": "Air conditioning and rest areas were more common for the Singapore workers than for those in India, as the study reports.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-sg-rest",
+     "text": "In Singapore, all respondents reported a dedicated rest area, and almost all took off their PPE during breaks.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Abstract, results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "sg-healthcare-ppe"
+     ]
+    },
+    {
+     "id": "c-sg-ice-test",
+     "text": "Thirty-seven health workers in Singapore rated their thermal comfort before and after ice slurry.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "method",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "sg-healthcare-ppe"
+     ]
+    },
+    {
+     "id": "c-sg-ice",
+     "text": "The median comfort rating improved from 2 to 0 after ice slurry.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "experience",
+     "locator": "Results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "sg-healthcare-ppe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phnompenh-garment-relief",
+   "title": "Water, fans and water over the head among garment workers in Phnom Penh",
+   "summary": "Women garment workers in three Phnom Penh factories most often coped with heat by drinking more water; some rested in front of a fan or poured water over their heads. Air-conditioned rooms were reserved for offices and meetings, and piece-rate contracts kept workers at their machines.",
+   "domain": "work",
+   "category": "local",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "work"
+   ],
+   "places": [
+    {
+     "country": "KH",
+     "place": "Three garment factories in Phnom Penh",
+     "precision": "city",
+     "area": "Phnom Penh",
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "reported",
+    "interpretation"
+   ],
+   "fit": {
+    "humidity": "humid",
+    "water": "low",
+    "control": "employer",
+    "setting": [
+     "work"
+    ]
+   },
+   "requires": {
+    "space": "A place to rest by a fan",
+    "tenure": "None",
+    "materials": "Water and fans",
+    "skills": "None",
+    "services": "Employer's water and break arrangements"
+   },
+   "labour": "None",
+   "water": "Drinking water",
+   "cost": null,
+   "fails_when": "Water, fans or breaks are not provided, or piece-rate pay keeps workers from stopping.",
+   "uncertain": "Self-reported; use and effect were not observed.",
+   "family": "keeping-hydrated",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "access": [
+    {
+     "group": "women",
+     "effect": "uses",
+     "text": "Women garment workers most often coped by drinking more water.",
+     "claim": "c-pp-water",
+     "needs": [],
+     "emerging": null
+    },
+    {
+     "group": "workers",
+     "effect": "limited",
+     "text": "Air-conditioned rooms were reserved for offices and meetings, so sewing staff had few cool places to rest.",
+     "claim": "c-pp-ac",
+     "needs": [
+      "rest"
+     ],
+     "emerging": null
+    }
+   ],
+   "url": "https://beattheheat.asia/living-knowledge/phnompenh-garment-relief/",
+   "description": "753 responses compared the cool and hot months on symptoms, productivity, clothing and heat relief.",
+   "mechanism": "Water replaces sweat; moving air and wet skin help sweat evaporate.",
+   "benefits": "Simple measures workers can take during a shift.",
+   "contraindications": "None documented in the source.",
+   "who": {
+    "decides": "Workers, within what the factory allows",
+    "pays": "Factory and workers",
+    "maintains": "Factory",
+    "benefits": "Workers"
+   },
+   "equity": "Cool rooms were kept for offices and meetings, not for sewing staff.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-pp-site",
+     "text": "The survey gathered 753 responses from women across three factories in Phnom Penh.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "setting",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "phnompenh-garment"
+     ]
+    },
+    {
+     "id": "c-pp-water",
+     "text": "Increasing water intake was the most common heat relief measure; others included resting in front of a fan and pouring water over the head.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "phnompenh-garment"
+     ]
+    },
+    {
+     "id": "c-pp-ac",
+     "text": "Access to air-conditioned areas was limited, as these were typically reserved for offices and meetings.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "constraint",
+     "locator": "Discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "phnompenh-garment"
+     ]
+    },
+    {
+     "id": "c-pp-piece",
+     "text": "The authors note that workers were employed on piece-rate contracts.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "livelihood",
+     "locator": "Discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "phnompenh-garment"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "khmer-eaves-roofs",
+   "title": "Steep roofs and deep eaves from traditional Khmer houses",
+   "summary": "A survey of twelve houses in Phnom Penh and Siem Reap found climate-responsive features throughout. Steeply sloped roofs and large eaves, adapted from traditional Khmer housing, shed heavy rain and shade the walls; deep eaves and slab overhangs cut direct sun.",
+   "domain": "buildings",
+   "category": "vernacular",
+   "climates": [
+    "tropical"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "KH",
+     "place": "Single-family houses in Phnom Penh and Siem Reap",
+     "precision": "city",
+     "area": null,
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "observed",
+    "interpretation"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "none",
+    "control": "owner",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "Room for overhangs",
+    "tenure": "Ownership",
+    "materials": "Roofing and supports for eaves",
+    "skills": "Local building skills",
+    "services": "None"
+   },
+   "labour": "Building and upkeep",
+   "water": "None",
+   "cost": null,
+   "fails_when": "Plots are too tight for wide eaves, or flat concrete roofs replace them.",
+   "uncertain": "Features were recorded, not measured for their effect on indoor heat.",
+   "family": "earth-lime-thatch",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "access": [],
+   "url": "https://beattheheat.asia/living-knowledge/khmer-eaves-roofs/",
+   "description": "Six houses in each region were examined for 17 climate-responsive design features, materials and style.",
+   "mechanism": "Wide eaves keep sun off walls and windows; steep roofs shed rain quickly.",
+   "benefits": "Shading built into the roof, with no running cost.",
+   "contraindications": "None documented in the source.",
+   "who": {
+    "decides": "Owner or builder",
+    "pays": "Owner",
+    "maintains": "Owner",
+    "benefits": "Household"
+   },
+   "equity": "Not described in the source.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-kh-survey",
+     "text": "The study examined climate-responsive design in single-family houses in two regions of Cambodia.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "setting",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "khmer-houses-survey"
+     ]
+    },
+    {
+     "id": "c-kh-roofs",
+     "text": "Steeply sloped roofs and large eaves, adapted from traditional Khmer housing, help manage rainfall and provide shade.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "use",
+     "locator": "Site and setting",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "khmer-houses-survey"
+     ]
+    },
+    {
+     "id": "c-kh-eaves",
+     "text": "Deep eaves and slab overhangs of about 1.5 m offered effective shade against direct sunlight in most houses surveyed.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "thermal",
+     "locator": "Results, solar shading",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "khmer-houses-survey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "taidam-thatch-houses",
+   "title": "Thatched stilt houses of the Tai Dam in Houaphanh, built with mutual help",
+   "summary": "Tai Dam houses in a village in Houaphanh are mainly two-level stilt houses with thatched roofs and plank walls. Thatch or tiles are laid to give shade and keep off rain, and houses are built through a tradition of mutual help among villagers.",
+   "domain": "buildings",
+   "category": "traditional",
+   "climates": [
+    "tropical"
+   ],
+   "settings": [
+    "home"
+   ],
+   "places": [
+    {
+     "country": "LA",
+     "place": "Shop Mone Village, Xiengkhor District",
+     "precision": "sites",
+     "area": "Houaphanh Province",
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "observed",
+    "reported"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "none",
+    "control": "household",
+    "setting": [
+     "home"
+    ]
+   },
+   "requires": {
+    "space": "Village land",
+    "tenure": "Community or household land",
+    "materials": "Timber, bamboo, thatching grass",
+    "skills": "Builders who know the process",
+    "services": "None"
+   },
+   "labour": "Shared labour among villagers",
+   "water": "None",
+   "cost": null,
+   "fails_when": "Thatching grass becomes scarce, mutual help weakens, or tin roofs replace thatch.",
+   "uncertain": "No thermal measurement; heat is mentioned only as shade from the roof.",
+   "family": "raised-houses",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "access": [],
+   "url": "https://beattheheat.asia/living-knowledge/taidam-thatch-houses/",
+   "description": "Field surveys, observation and interviews with villagers and house builders documented the whole construction process.",
+   "mechanism": "Thatch shades the house and holds little heat; a raised floor lets air move beneath.",
+   "benefits": "Local materials and shared labour keep building within villagers' reach.",
+   "contraindications": "Thatch carries a fire risk.",
+   "who": {
+    "decides": "Household, with village customs",
+    "pays": "Household, in materials and labour",
+    "maintains": "Household",
+    "benefits": "Household"
+   },
+   "equity": "Building relies on family labour and neighbours' help, as the source describes.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-29",
+   "claims": [
+    {
+     "id": "c-taidam-site",
+     "text": "The study focused on traditional houses of the Tai Dam ethnic group in Shop Mone Village, Houaphanh Province.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "setting",
+     "locator": "Abstract",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "taidam-houses"
+     ]
+    },
+    {
+     "id": "c-taidam-form",
+     "text": "These houses are mainly stilt houses with thatched roofs.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "setting",
+     "locator": "Findings",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "taidam-houses"
+     ]
+    },
+    {
+     "id": "c-taidam-shade",
+     "text": "Thatch or roof tiles are laid to provide shade and protection from rain.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "use",
+     "locator": "Construction process",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "taidam-houses"
+     ]
+    },
+    {
+     "id": "c-taidam-help",
+     "text": "House building follows a tradition of mutual assistance and community cooperation.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "use",
+     "locator": "Construction process",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "taidam-houses"
+     ]
+    }
+   ]
+  },
+  {
    "id": "banco-roofs-burkina",
    "title": "Banco earth roofs in rural Burkina Faso, and the move to metal sheets",
    "summary": "In villages around Nouna, people described banco earth roofs as better at keeping homes cool than the corrugated metal sheets that have replaced most of them. Metal keeps out rain and needs less upkeep, and it carries status: a banco house can mark a family as poor. Skilled banco builders and the wood to hold up the roof are becoming scarce.",
@@ -9074,6 +11489,7 @@
     "double-height-mud-house",
     "plan-light-roofs",
     "straw-roofs",
+    "khmer-eaves-roofs",
     "banco-roofs-burkina",
     "cool-roof-views-africa",
     "siaya-mat-ceilings",
@@ -9086,7 +11502,11 @@
    "summary": "Houses lifted on posts or stilts, with air moving underneath. Common across humid and flood-prone places; roof form and openings decide how hot upper rooms get.",
    "instances": [
     "stilt-house",
-    "simalungun-house"
+    "simalungun-house",
+    "bugis-raised-houses",
+    "bahay-kubo-strategies",
+    "malay-raised-houses",
+    "taidam-thatch-houses"
    ]
   },
   {
@@ -9109,6 +11529,7 @@
     "trees-shade",
     "street-shade",
     "homestead-shade-chakaria",
+    "segamat-school-mapping",
     "kilifi-mothers-shade",
     "delga-shadow-to-shadow"
    ]
@@ -9119,7 +11540,8 @@
    "summary": "Water points kept by households, councils or volunteers for anyone outdoors. Depends on safe supply and on someone being responsible for refilling and cleaning.",
    "instances": [
     "public-water",
-    "chalivendram"
+    "chalivendram",
+    "isabela-campus"
    ]
   },
   {
@@ -9129,7 +11551,8 @@
    "instances": [
     "cooking-timing",
     "work-timing",
-    "terai-farm-hours"
+    "terai-farm-hours",
+    "tak-night-work"
    ]
   },
   {
@@ -9142,6 +11565,9 @@
     "brickfield-rest",
     "rickshaw-wet-towels",
     "nepal-worker-shade",
+    "sumba-site-pace",
+    "sugarcane-shade-layers",
+    "sg-rest-ice-ppe",
     "gambia-farm-shade",
     "injera-bakers-rest",
     "traffic-police-rest",
@@ -9154,7 +11580,8 @@
    "summary": "Village and community channels that turn an official warning into local action. Reach depends on who has phones and who is in the group.",
    "instances": [
     "village-alert-group",
-    "neighbour-warnings"
+    "neighbour-warnings",
+    "central-vn-heat-info"
    ]
   },
   {
@@ -9163,7 +11590,8 @@
    "summary": "Moving to the floor, the ground floor, a roof or outdoors on hot nights. Relief comes at no cost, but privacy, safety, insects and rain decide who can use it.",
    "instances": [
     "sleeping-cool",
-    "faisalabad-rooftop-nights"
+    "faisalabad-rooftop-nights",
+    "makassar-fans-nights"
    ]
   },
   {
@@ -9173,6 +11601,8 @@
    "instances": [
     "work-water-bottles",
     "lk-dryzone-water",
+    "yogya-water-cover",
+    "phnompenh-garment-relief",
     "garment-line-water",
     "satkhira-water-summer"
    ]
@@ -9220,7 +11650,9 @@
    "summary": "Turning houses, windows and towers toward the prevailing cool wind so air moves through rooms. Depends on the local wind, on neighbouring buildings, and on whether people can keep openings open.",
    "instances": [
     "west-open-karachi",
-    "sindh-vernacular-retrofit"
+    "sindh-vernacular-retrofit",
+    "joglo-roof-openings",
+    "hoian-alleys-houses"
    ]
   }
  ],
@@ -9517,6 +11949,159 @@
     "The Sri Lankan studies sit within debated research on kidney disease."
    ],
    "test_first": "Ask women workers directly what stops them drinking at work: toilets, time, cost or distance to safe water.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-bugis-stilthouse",
+   "kind": "analogue",
+   "a": "bugis-raised-houses",
+   "b": "stilt-house",
+   "family": "raised-houses",
+   "matches": [
+    "Both are raised timber houses in Sulawesi, measured indoors in hot and humid weather."
+   ],
+   "differs": [
+    "The Bugis study measured 18 houses and found roof form, orientation and ceiling height mattered; the Palu record rests on one vernacular stilt house.",
+    "Neither compares the houses with brick or concrete homes built nearby."
+   ],
+   "test_first": "Measure a raised house and a nearby brick house side by side, through the night as well as the day.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-malay-kubo",
+   "kind": "analogue",
+   "a": "malay-raised-houses",
+   "b": "bahay-kubo-strategies",
+   "family": "raised-houses",
+   "matches": [
+    "Both lift lightweight homes off the ground and rely on large openings and eaves for air and shade."
+   ],
+   "differs": [
+    "In Pontian, two traditional houses were measured and indoor air was warmer than outdoors most of the day; the bahay kubo results are mostly simulated, for low-income housing.",
+    "The Malay study points to open windows or fans for air movement; the bahay kubo study finds openings matter most of all the strategies."
+   ],
+   "test_first": "Check whether residents can keep openings open by day and night, for privacy, safety and storms, before counting on breezes.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-joglo-westopen",
+   "kind": "analogue",
+   "a": "joglo-roof-openings",
+   "b": "west-open-karachi",
+   "family": "catching-breeze",
+   "matches": [
+    "Both use the form of a home to move air through it without power."
+   ],
+   "differs": [
+    "The joglo result is a simulation of rising air leaving a tall roof; Karachi's 'west open' houses face the sea breeze and rest on residents' reports.",
+    "Neither measured indoor temperature over a hot season in lived-in homes."
+   ],
+   "test_first": "Measure indoor temperature and air speed in homes with and without the feature through a hot season.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-hoian-jaffna",
+   "kind": "contrast",
+   "a": "hoian-alleys-houses",
+   "b": "jaffna-courtyard",
+   "family": null,
+   "matches": [
+    "Both are heritage house forms in dense old towns, studied for how they handle heat."
+   ],
+   "differs": [
+    "In Hoi An, two vernacular houses measured warmer indoors than modern terraced houses, in an area with fewer trees; the Jaffna record describes courtyards as a cooling feature without that comparison.",
+    "Hoi An's breeze comes along alleys from the river; Jaffna's courtyards open each house to the sky."
+   ],
+   "test_first": "Compare old and new houses in the same street, with tree cover recorded, before assuming the older form is cooler.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-sugarcane-brickfield",
+   "kind": "analogue",
+   "a": "sugarcane-shade-layers",
+   "b": "brickfield-rest",
+   "family": "rest-breaks",
+   "matches": [
+    "Both describe outdoor workers resting in whatever shade is near, cane or trees, with no set breaks."
+   ],
+   "differs": [
+    "Thai cane cutters' heat was measured in the fields and most kept two layers on; West Bengal's brickfield workers rested only once exhausted, and women went on to cook and care at home.",
+    "Both rest on what workers report about their breaks."
+   ],
+   "test_first": "Ask what a worker loses in output or pay for each break before assuming shade nearby will be used.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-taknight-worktiming",
+   "kind": "analogue",
+   "a": "tak-night-work",
+   "b": "work-timing",
+   "family": "shifting-time",
+   "matches": [
+    "Both move hard work out of the hottest hours."
+   ],
+   "differs": [
+    "In Tak, migrant farm workers moved to night work and named its risks to safety, especially for women; the earlier record covers shifted daytime hours and the wages lost.",
+    "Legal insecurity shaped Tak workers' choices; the earlier sources do not describe it."
+   ],
+   "test_first": "Ask who is safe travelling and working at night, and whether workers can refuse, before treating night work as protection.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-garment-workbottles",
+   "kind": "analogue",
+   "a": "phnompenh-garment-relief",
+   "b": "work-water-bottles",
+   "family": "keeping-hydrated",
+   "matches": [
+    "Both are women workers whose main heat relief is drinking water at work."
+   ],
+   "differs": [
+    "Phnom Penh's garment workers are in factories with fans and piece-rate pay; Tamil Nadu's salt pan workers are outdoors, and missing toilets kept women from drinking.",
+    "The Cambodian study does not report on toilets."
+   ],
+   "test_first": "Ask whether women can reach a toilet and take a break when they drink more, in both factories and fields.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-vninfo-neighbour",
+   "kind": "analogue",
+   "a": "central-vn-heat-info",
+   "b": "neighbour-warnings",
+   "family": "local-warning",
+   "matches": [
+    "Both describe how people hear about heat through more than one channel, official and informal."
+   ],
+   "differs": [
+    "Central Viet Nam's respondents used official agencies, social media and local authorities, and many lacked access; in Ahmedabad's slums, more households heard warnings from other people than from the media.",
+    "The Vietnamese study links several channels to lower costs of illness; the Ahmedabad study counts channels only."
+   ],
+   "test_first": "Find out which channel reaches people without phones, such as neighbours or local officials, before relying on social media alone.",
+   "basis": "Common Shade's comparison of the two records' own fields and sources.",
+   "sources": []
+  },
+  {
+   "id": "ln-isabela-publicwater",
+   "kind": "analogue",
+   "a": "isabela-campus",
+   "b": "chalivendram",
+   "family": "shared-water",
+   "matches": [
+    "Both put free drinking water where people gather in hot weather."
+   ],
+   "differs": [
+    "The Isabela campus provides water dispensers for students alongside shade and moved classes; Telangana's chalivendrams are summer water booths named in a state plan.",
+    "Neither source measured who uses the water or the effect on heat illness."
+   ],
+   "test_first": "Check that free water points are clean, filled through the day and within reach of those who need them most.",
    "basis": "Common Shade's comparison of the two records' own fields and sources.",
    "sources": []
   },
@@ -10406,6 +12991,240 @@
    "design": "Case study: pilot survey, interviews and observation in one low-income high-rise block",
    "licence": "Not stated (the repository lists the licence as unspecified); cited, not reproduced",
    "limits": "One block; adaptations described and observed, not measured for temperature. Access to homes for photographs was limited."
+  },
+  {
+   "id": "makassar-settlements",
+   "title": "Chronic heat stress in tropical urban informal settlements",
+   "publisher": "iScience",
+   "url": "https://doi.org/10.1016/j.isci.2021.103248",
+   "doi": "10.1016/j.isci.2021.103248",
+   "pmid": "34849460",
+   "pmcid": "PMC8609203",
+   "published": "2021-11-10",
+   "design": "Sensor network inside and outside homes, with a household baseline survey",
+   "licence": "CC BY (as listed by Europe PMC)",
+   "limits": "Fans were counted as owned, not observed in use; heat stress was estimated from measured temperature and humidity with assumed wind and sun. One city."
+  },
+  {
+   "id": "yogya-adolescents",
+   "title": "Urban heat stress and adolescent health: impacts and adaptation strategies in Indonesia",
+   "publisher": "Scientific Reports",
+   "url": "https://doi.org/10.1038/s41598-025-34800-y",
+   "doi": "10.1038/s41598-025-34800-y",
+   "pmid": "41644962",
+   "pmcid": "PMC12876849",
+   "published": "2026-02-05",
+   "design": "Cross-sectional interviews with microclimate readings",
+   "licence": "CC BY-NC-ND (as listed by Europe PMC)",
+   "limits": "Self-reported practices in one city; average age about 20, so mostly young adults rather than children."
+  },
+  {
+   "id": "bugis-houses",
+   "title": "Thermal Comfort Identification of Traditional Bugis House in Humid Tropical Climate",
+   "publisher": "Tesa Arsitektur (Universitas Katolik Soegijapranata)",
+   "url": "https://journal.unika.ac.id/index.php/tesa/article/view/1803",
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "published": "2019",
+   "design": "Field measurement of indoor air temperature and humidity, with observation of house geometry",
+   "licence": "Not stated in the PDF (cited, not reproduced)",
+   "limits": "Short measurements in 18 houses; no comparison with modern houses; the house features were not varied on purpose."
+  },
+  {
+   "id": "joglo-roof",
+   "title": "Javanese House's Roof (Joglo) with the Opening as a Cooling Energy Provider",
+   "publisher": "Journal of Physics: Conference Series (IOP)",
+   "url": "https://doi.org/10.1088/1742-6596/953/1/012238",
+   "doi": "10.1088/1742-6596/953/1/012238",
+   "pmid": null,
+   "pmcid": null,
+   "published": "2018",
+   "design": "Computational fluid dynamics simulation of a joglo roof with openings",
+   "licence": "CC BY 3.0 (as stated in the PDF)",
+   "limits": "A simulation, not a measurement in a lived-in house; the paper gives few details of the model."
+  },
+  {
+   "id": "sumba-construction",
+   "title": "Heat Stress Risk of Construction Workers in Semi-Arid Coastal Areas: Evidence from East Sumba, Indonesia",
+   "publisher": "Journal of Infrastructure and Civil Engineering (JICE), Universitas Islam Malang",
+   "url": "https://riset.unisma.ac.id/index.php/JICE/article/view/24468",
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "published": "2026-06-15",
+   "design": "Questionnaire, interviews, site observation checklist and WBGT estimates",
+   "licence": "Not stated in the PDF (cited, not reproduced)",
+   "limits": "Small sample; the local workers' coping is the authors' suggestion, not something the study measured."
+  },
+  {
+   "id": "bahay-kubo",
+   "title": "Passive design guidelines for Philippine housing based on the bahay kubo: thermal comfort analyses and conceptual implementation of vernacular design strategies",
+   "publisher": "TU Delft (master's thesis)",
+   "url": "https://resolver.tudelft.nl/uuid:ed58420b-af86-48ea-be65-fcab9991902e",
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "published": "2019-08",
+   "design": "In-situ measurement of one house, then validated energy and CFD simulations of vernacular strategies",
+   "licence": "Not stated in the PDF (cited, not reproduced)",
+   "limits": "A thesis, not peer reviewed; most results are simulated; two days of measurement."
+  },
+  {
+   "id": "isabela-students",
+   "title": "Perceived Risks and Effects of Heat Stress to Students and their Coping Strategies",
+   "publisher": "International Journal of Arts, Sciences and Education",
+   "url": "https://www.ijase.org/index.php/ijase/article/view/519",
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "published": "2025",
+   "design": "Cross-sectional survey of students, with school managers as key informants",
+   "licence": "Not stated in the PDF (cited, not reproduced)",
+   "limits": "One campus; self-reported coping; university students, not schoolchildren."
+  },
+  {
+   "id": "th-sugarcane-shade",
+   "title": "High levels of heat stress among sugarcane workers in Thailand",
+   "publisher": "Annals of Work Exposures and Health",
+   "url": "https://doi.org/10.1093/annweh/wxaf002",
+   "doi": "10.1093/annweh/wxaf002",
+   "pmid": "39899707",
+   "pmcid": "PMC12018072",
+   "published": "2025-04-01",
+   "design": "WBGT measurement in the fields with a questionnaire on work, clothing and cooling",
+   "licence": "CC BY (as listed by Europe PMC)",
+   "limits": "Self-reported cooling methods; the effect of shade on workers' heat strain was not measured."
+  },
+  {
+   "id": "th-sugarcane-layers",
+   "title": "Occupational related heat stress exposure and heat-related symptoms among sugarcane workers in Thailand",
+   "publisher": "International Archives of Occupational and Environmental Health",
+   "url": "https://doi.org/10.1007/s00420-026-02216-4",
+   "doi": "10.1007/s00420-026-02216-4",
+   "pmid": "42303799",
+   "pmcid": "PMC13272210",
+   "published": "2026-06-16",
+   "design": "WBGT exposure with clothing adjustment, and a symptom questionnaire",
+   "licence": "CC BY (as listed by Europe PMC)",
+   "limits": "Observational; clothing was recorded, not varied."
+  },
+  {
+   "id": "tak-migrants",
+   "title": "They are all inter-related, like a cycle: an exploratory qualitative study of climate change, chronic stressors and mental health among displaced populations",
+   "publisher": "Frontiers in Public Health",
+   "url": "https://doi.org/10.3389/fpubh.2026.1846043",
+   "doi": "10.3389/fpubh.2026.1846043",
+   "pmid": "42756140",
+   "pmcid": "PMC13582530",
+   "published": "2026-09-03",
+   "design": "Qualitative focus group discussions",
+   "licence": "CC BY (as listed by Europe PMC)",
+   "limits": "Qualitative; heat was one of several stressors; few pregnant women took part."
+  },
+  {
+   "id": "hoian-morphology",
+   "title": "The Impacts of Urban Morphology on Housing Indoor Thermal Condition in Hoi An City, Vietnam",
+   "publisher": "Journal of Contemporary Urban Affairs",
+   "url": "https://doi.org/10.25034/ijcua.2021.v5n2-4",
+   "doi": "10.25034/ijcua.2021.v5n2-4",
+   "pmid": null,
+   "pmcid": null,
+   "published": "2021",
+   "design": "In-situ survey, indoor temperature sensors in four houses, and map analysis",
+   "licence": "CC BY (as stated in the PDF)",
+   "limits": "Four houses over one month; differences in trees and street width make cause hard to separate."
+  },
+  {
+   "id": "vn-weather-info",
+   "title": "Reducing consequences of extreme heat: The role of weather information access",
+   "publisher": "Dialogues in Health",
+   "url": "https://doi.org/10.1016/j.dialog.2024.100177",
+   "doi": "10.1016/j.dialog.2024.100177",
+   "pmid": "39668848",
+   "pmcid": "PMC11636927",
+   "published": "2024-04-12",
+   "design": "Cross-sectional survey with a two-stage regression on cost of illness",
+   "licence": "CC BY-NC (as listed by Europe PMC)",
+   "limits": "People hospitalised after heat stress who own a device; an association with lower costs, not proof of cause."
+  },
+  {
+   "id": "malay-houses-pontian",
+   "title": "Field measurement on thermal comfort in traditional Malay houses",
+   "publisher": "AIJ Journal of Technology and Design (Architectural Institute of Japan)",
+   "url": "https://doi.org/10.3130/aijt.19.219",
+   "doi": "10.3130/aijt.19.219",
+   "pmid": null,
+   "pmcid": null,
+   "published": "2013-02",
+   "design": "Field measurement in the front living halls of two houses, with window and fan use recorded",
+   "licence": "Not stated in the PDF (cited, not reproduced)",
+   "limits": "Two houses; the two-column PDF text is hard to read automatically, so only short phrases are relied on."
+  },
+  {
+   "id": "segamat-school",
+   "title": "Youth-led spatio-temporal heatwave co-adaptation mapping through data-driven participatory dotmocracy approach",
+   "publisher": "International Journal of Biometeorology",
+   "url": "https://doi.org/10.1007/s00484-026-03218-0",
+   "doi": "10.1007/s00484-026-03218-0",
+   "pmid": "42101717",
+   "pmcid": "PMC13156233",
+   "published": "2026-05-08",
+   "design": "Participatory mapping workshop with temperature readings",
+   "licence": "CC BY (as listed by Europe PMC)",
+   "limits": "One school and one workshop; proposals, not measures put in place."
+  },
+  {
+   "id": "sg-healthcare-ppe",
+   "title": "Heat Stress and Thermal Perception amongst Healthcare Workers during the COVID-19 Pandemic in India and Singapore",
+   "publisher": "International Journal of Environmental Research and Public Health",
+   "url": "https://doi.org/10.3390/ijerph17218100",
+   "doi": "10.3390/ijerph17218100",
+   "pmid": "33153079",
+   "pmcid": "PMC7663197",
+   "published": "2020-11-03",
+   "design": "Cross-sectional survey with WBGT, and a before-and-after comfort rating with ice slurry in Singapore",
+   "licence": "CC BY (as listed by Europe PMC)",
+   "limits": "Health workers in PPE during the pandemic; comfort ratings only, no core temperature in the ice slurry test."
+  },
+  {
+   "id": "phnompenh-garment",
+   "title": "Perceived impact of heat stress on health and productivity of tropical female garment workers: a comparison between cool and hot months",
+   "publisher": "BMC Public Health",
+   "url": "https://doi.org/10.1186/s12889-025-22787-0",
+   "doi": "10.1186/s12889-025-22787-0",
+   "pmid": "40281560",
+   "pmcid": "PMC12023358",
+   "published": "2025-04-25",
+   "design": "Repeated survey in cool and hot months, with factory WBGT",
+   "licence": "CC BY (as listed by Europe PMC)",
+   "limits": "Self-reported; heat relief use was not observed."
+  },
+  {
+   "id": "khmer-houses-survey",
+   "title": "A Survey of Climate Responsive Design Strategies in Cambodian Residential Architecture",
+   "publisher": "Atlantis Press (conference proceedings)",
+   "url": "https://doi.org/10.2991/978-94-6463-688-8_29",
+   "doi": "10.2991/978-94-6463-688-8_29",
+   "pmid": null,
+   "pmcid": null,
+   "published": "2025",
+   "design": "Qualitative survey of design features in twelve single-family houses",
+   "licence": "CC BY-NC 4.0 (as stated in the PDF)",
+   "limits": "Design features were recorded, not measured for their thermal effect."
+  },
+  {
+   "id": "taidam-houses",
+   "title": "Research on the Construction Process and Spatial Use of Traditional Tai Dam Houses in Shop Mone Village",
+   "publisher": "Souphanouvong University Journal of Multidisciplinary Research and Development",
+   "url": "https://www.su-journal.com/index.php/su/article/view/1831",
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "published": "2026",
+   "design": "Qualitative field survey, observation and interviews with house builders and villagers",
+   "licence": "CC BY-NC-ND (as stated in the PDF)",
+   "limits": "Describes construction and meaning; no thermal measurement."
   },
   {
    "id": "nouna-cool-roofs",

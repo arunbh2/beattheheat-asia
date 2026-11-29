@@ -120,6 +120,15 @@ Each link says what matches, what differs, and what to test before learning from
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Contrast [River-breeze alleys and old houses in Hoi An](https://beattheheat.asia/living-knowledge/hoian-alleys-houses/)
+**What matches:** Both are heritage house forms in dense old towns, studied for how they handle heat.
+
+**What differs:** In Hoi An, two vernacular houses measured warmer indoors than modern terraced houses, in an area with fewer trees; the Jaffna record describes courtyards as a cooling feature without that comparison. Hoi An's breeze comes along alleys from the river; Jaffna's courtyards open each house to the sky.
+
+**Test first:** Compare old and new houses in the same street, with tree cover recorded, before assuming the older form is cooler.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Publish measured indoor temperatures for each house type.

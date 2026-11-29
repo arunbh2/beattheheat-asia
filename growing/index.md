@@ -5,7 +5,7 @@ updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 100 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 101 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-100 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 3 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
+101 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 3 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -171,6 +171,47 @@ Garment, kiln and traffic police records show quotas, missing breaks and clothin
 [Clothing people are expected to wear](https://beattheheat.asia/living-knowledge/conditions/#clothing)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Living%20Knowledge%3A%20clothing%2C%20work%20and%20rest%2C%20water%20and%20livestock&ref=g-living-knowledge-domains#way-share)
+
+Tool improved · Practical measures
+
+### Living Knowledge across Southeast Asia
+
+Added 29 November 2026 · Feature published 29 November 2026
+
+Why it matters our readingRaised houses in South Sulawesi, Johor and Laos, Hoi An's alleys, shade and layered shirts among Thai sugarcane cutters, night work among migrant workers in Tak, relief on Phnom Penh's garment lines and shade mapping at Malaysian schools, each with who can use it, as its sources show.
+
+- Indonesia
+- Philippines
+- Thailand
+- Singapore
+- South and Southeast Asia
+- Workers in heat-exposed jobs
+- Women whose livelihoods are held back by unequal access
+- Cool by design
+- Heat-safe work
+
+ReviewEighteen sources, eight of them PDFs from regional journals and repositories, were checked on GitHub with every term found. Records resting mainly on simulation or description say so. Every record carries an editorial reading only.. 18 checked · 18 confirmed.
+
+What it took to add this
+
+- **The question.** Which local practices for living with heat are documented across Southeast Asia, and what decides who can use them?
+- **The search.** 18 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 18 confirmed.
+
+- **What is still open.** Myanmar and Timor-Leste; Singapore's estates and five-foot ways; Toraja and Minangkabau houses; Manila's settlements; Bangkok's canals; Viet Nam's tube and stilt houses; Malacca shophouses; searches in Bahasa Indonesia, Bahasa Melayu, Filipino, Thai, Vietnamese, Khmer and Burmese.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-lk-wave3-southeast-asia/link-check.json)
+
+How it connects
+
+- [Cool by design](https://beattheheat.asia/actions/#coolbydesign) Action · from the site's records
+Raised timber houses, roof openings and alleys show how buildings in humid heat are shaped for air and shade.
+
+[Browse the practices](https://beattheheat.asia/living-knowledge/#browse)
+[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Living%20Knowledge%20across%20Southeast%20Asia&ref=g-living-knowledge-southeast-asia#way-share)
 
 Tool improved · Institutions and plans
 

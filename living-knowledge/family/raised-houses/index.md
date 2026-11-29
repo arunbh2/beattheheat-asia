@@ -25,5 +25,21 @@ One idea, many placesA family groups local versions of one idea so places can le
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Analogue [Traditional Bugis raised houses in South Sulawesi](https://beattheheat.asia/living-knowledge/bugis-raised-houses/) and [Vernacular stilt houses](https://beattheheat.asia/living-knowledge/stilt-house/)**What matches:** Both are raised timber houses in Sulawesi, measured indoors in hot and humid weather.
+
+**What differs:** The Bugis study measured 18 houses and found roof form, orientation and ceiling height mattered; the Palu record rests on one vernacular stilt house. Neither compares the houses with brick or concrete homes built nearby.
+
+**Test first:** Measure a raised house and a nearby brick house side by side, through the night as well as the day.
+
+Common Shade's comparison of the two records' own fields and sources.
+
+- Analogue [Traditional Malay houses on stilts in Pontian](https://beattheheat.asia/living-knowledge/malay-raised-houses/) and [Openings, eaves and stilts of the bahay kubo](https://beattheheat.asia/living-knowledge/bahay-kubo-strategies/)**What matches:** Both lift lightweight homes off the ground and rely on large openings and eaves for air and shade.
+
+**What differs:** In Pontian, two traditional houses were measured and indoor air was warmer than outdoors most of the day; the bahay kubo results are mostly simulated, for low-income housing. The Malay study points to open windows or fans for air movement; the bahay kubo study finds openings matter most of all the strategies.
+
+**Test first:** Check whether residents can keep openings open by day and night, for privacy, safety and storms, before counting on breezes.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ---
 Human edition: https://beattheheat.asia/living-knowledge/family/raised-houses/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

@@ -5,7 +5,7 @@ updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
-> How people have learned to live with heat, and what enables those practices to protect people today. 63 documented practices from South and Southeast Asia, each with its evidence, limits and what it takes to keep it usable.
+> How people have learned to live with heat, and what enables those practices to protect people today. 80 documented practices from South and Southeast Asia, each with its evidence, limits and what it takes to keep it usable.
 
 Living Knowledge
 
@@ -20,39 +20,39 @@ Read this firstThis is a targeted evidence scan, not a systematic review, and it
 ## Ways to explore
 
 - [Clothing and textiles3 records](?domain=clothing)
-- [Homes and buildings20 records](?domain=buildings)
-- [Neighbourhoods and shared spaces7 records](?domain=neighbourhood)
+- [Homes and buildings27 records](?domain=buildings)
+- [Neighbourhoods and shared spaces9 records](?domain=neighbourhood)
 - [Water and evaporative practices6 records](?domain=water)
 - [Food and diet5 records](?domain=food)
-- [Work and rest13 records](?domain=work)
-- [Care and recovery5 records](?domain=care)
+- [Work and rest18 records](?domain=work)
+- [Care and recovery8 records](?domain=care)
 - [Agriculture and livestock4 records](?domain=agriculture)
 
 ### Families: one idea, many places
 
 - [Cooling by evaporation6 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/evaporative-cooling/)
 - [Light, loose and covering clothing3 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/light-clothing/)
-- [Earth, lime and thatch in homes9 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/earth-lime-thatch/)
-- [Raised houses2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/raised-houses/)
+- [Earth, lime and thatch in homes10 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/earth-lime-thatch/)
+- [Raised houses6 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/raised-houses/)
 - [Courtyards and air wells5 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/courtyards-air-wells/)
-- [Shade in shared spaces5 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shared-shade/)
-- [Shared drinking water2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shared-water/)
-- [Moving tasks out of the hottest hours3 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shifting-time/)
-- [Rest during work9 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/rest-breaks/)
-- [Local ways of passing on heat warnings2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/local-warning/)
-- [Sleeping where it is coolest2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/cool-sleeping/)
-- [Keeping hydrated through hot days4 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/keeping-hydrated/)
+- [Shade in shared spaces6 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shared-shade/)
+- [Shared drinking water3 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shared-water/)
+- [Moving tasks out of the hottest hours4 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shifting-time/)
+- [Rest during work12 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/rest-breaks/)
+- [Local ways of passing on heat warnings3 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/local-warning/)
+- [Sleeping where it is coolest3 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/cool-sleeping/)
+- [Keeping hydrated through hot days6 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/keeping-hydrated/)
 - [Seasonal food and drink5 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/seasonal-food/)
 - [Home remedies (documented, not recommended)1 local version](https://beattheheat.asia/living-knowledge/family/home-remedies/)
 - [Feeding infants in hot weather1 local version](https://beattheheat.asia/living-knowledge/family/infant-feeding/)
 - [Shelter and cooling for livestock2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/animal-shelter/)
-- [Catching the cooling breeze2 local versions](https://beattheheat.asia/living-knowledge/family/catching-breeze/)
+- [Catching the cooling breeze4 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/catching-breeze/)
 
 [Answer four questions about your setting](https://beattheheat.asia/living-knowledge/fit/) · [How a city plan uses local practice](https://beattheheat.asia/living-knowledge/churu/) · [What has and has not been found](https://beattheheat.asia/living-knowledge/coverage/) · [What lets people use a practice](https://beattheheat.asia/living-knowledge/conditions/) · Views for [state governments](https://beattheheat.asia/living-knowledge/for/state/), [municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/), [communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/), [artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/), [employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/), [health and care services](https://beattheheat.asia/living-knowledge/for/health/), [schools and educators](https://beattheheat.asia/living-knowledge/for/schools/), [researchers](https://beattheheat.asia/living-knowledge/for/research/), [funders](https://beattheheat.asia/living-knowledge/for/funders/)
 
 ## Browse the practices
 
-63 practices with every claim checked against its source.
+80 practices with every claim checked against its source.
 
 Clothing and textilesTraditional or inherited practiceDry heatHumid heat
 
@@ -618,21 +618,21 @@ Evidence Observed in the fieldCommunity-reported practice
 
 [Read the record](https://beattheheat.asia/living-knowledge/colombo-lightwells-privacy/)
 
-Homes and buildingsTraditional or inherited practiceDry heatLearning from elsewhere
+Homes and buildingsLocal adaptationHumid heatHot nightsAccess described: people in slums and informal settlements
 
-### [Banco earth roofs in rural Burkina Faso, and the move to metal sheets](https://beattheheat.asia/living-knowledge/banco-roofs-burkina/)
+### [Fans and hot nights indoors in Makassar's informal settlements](https://beattheheat.asia/living-knowledge/makassar-fans-nights/)
 
-Villages in the Nouna health and demographic surveillance area
+12 informal settlements in Makassar
 
-In villages around Nouna, people described banco earth roofs as better at keeping homes cool than the corrugated metal sheets that have replaced most of them. Metal keeps out rain and needs less upkeep, and it carries status: a banco house can mark a family as poor. Skilled banco builders and the wood to hold up the roof are becoming scarce.
+Sensors inside and outside homes in 12 informal settlements in Makassar found that at night, when people are mostly indoors, heat stress in houses was higher than outdoors. Almost nine in ten households owned an electric fan, but the authors note that fans help little in humid heat.
 
-Evidence Community-reported practiceAn author's interpretation, not evidence
+Evidence Measured in a specified settingCommunity-reported practiceAn author's interpretation, not evidence
 
-[Read the record](https://beattheheat.asia/living-knowledge/banco-roofs-burkina/)
+[Read the record](https://beattheheat.asia/living-knowledge/makassar-fans-nights/)
 
 Showing the first 48 practices. Search, filter or to load the rest; every practice is also listed below.
 
-Every practice (63)
+Every practice (80)
 
 - [Light, loose cotton clothing](https://beattheheat.asia/living-knowledge/loose-cotton-clothing/) Clothing and textiles; India, Bangladesh
 - [Rajasthani garments and head coverings (as described in the Churu plan)](https://beattheheat.asia/living-knowledge/rajasthani-garments/) Clothing and textiles; India
@@ -681,6 +681,23 @@ Every practice (63)
 - [Umbrellas, shade and shifted hours among farmers in Nepal's Terai](https://beattheheat.asia/living-knowledge/terai-farm-hours/) Agriculture and livestock; Nepal
 - [Drinking water through the working day in Sri Lanka's dry-zone farming villages](https://beattheheat.asia/living-knowledge/lk-dryzone-water/) Water and evaporative practices; Sri Lanka
 - [Light wells and open windows in Colombo's low-income high-rises, closed for privacy](https://beattheheat.asia/living-knowledge/colombo-lightwells-privacy/) Homes and buildings; Sri Lanka
+- [Fans and hot nights indoors in Makassar's informal settlements](https://beattheheat.asia/living-knowledge/makassar-fans-nights/) Homes and buildings; Indonesia
+- [Carrying water and covering skin among young people in Yogyakarta](https://beattheheat.asia/living-knowledge/yogya-water-cover/) Care and recovery; Indonesia
+- [Traditional Bugis raised houses in South Sulawesi](https://beattheheat.asia/living-knowledge/bugis-raised-houses/) Homes and buildings; Indonesia
+- [Openings in the Javanese joglo roof](https://beattheheat.asia/living-knowledge/joglo-roof-openings/) Homes and buildings; Indonesia
+- [Slowing down and seeking shade on building sites in East Sumba](https://beattheheat.asia/living-knowledge/sumba-site-pace/) Work and rest; Indonesia
+- [Openings, eaves and stilts of the bahay kubo](https://beattheheat.asia/living-knowledge/bahay-kubo-strategies/) Homes and buildings; Philippines
+- [Water, tree shade and changed class times on a campus in Isabela](https://beattheheat.asia/living-knowledge/isabela-campus/) Care and recovery; Philippines
+- [Cane shade and layered clothing in Thai sugarcane fields](https://beattheheat.asia/living-knowledge/sugarcane-shade-layers/) Work and rest; Thailand
+- [Working at night on farms in Tak, among migrants from Myanmar](https://beattheheat.asia/living-knowledge/tak-night-work/) Work and rest; Thailand
+- [River-breeze alleys and old houses in Hoi An](https://beattheheat.asia/living-knowledge/hoian-alleys-houses/) Neighbourhoods and shared spaces; Viet Nam
+- [Hearing about heat through official channels, social media and local authorities in central Viet Nam](https://beattheheat.asia/living-knowledge/central-vn-heat-info/) Neighbourhoods and shared spaces; Viet Nam
+- [Traditional Malay houses on stilts in Pontian](https://beattheheat.asia/living-knowledge/malay-raised-houses/) Homes and buildings; Malaysia
+- [Students mapping hot and cool spots at a rural school in Segamat](https://beattheheat.asia/living-knowledge/segamat-school-mapping/) Care and recovery; Malaysia
+- [Rest areas, PPE off at breaks and ice slurry for hospital workers in Singapore](https://beattheheat.asia/living-knowledge/sg-rest-ice-ppe/) Work and rest; Singapore, India
+- [Water, fans and water over the head among garment workers in Phnom Penh](https://beattheheat.asia/living-knowledge/phnompenh-garment-relief/) Work and rest; Cambodia
+- [Steep roofs and deep eaves from traditional Khmer houses](https://beattheheat.asia/living-knowledge/khmer-eaves-roofs/) Homes and buildings; Cambodia
+- [Thatched stilt houses of the Tai Dam in Houaphanh, built with mutual help](https://beattheheat.asia/living-knowledge/taidam-thatch-houses/) Homes and buildings; Lao PDR
 - [Banco earth roofs in rural Burkina Faso, and the move to metal sheets](https://beattheheat.asia/living-knowledge/banco-roofs-burkina/) Homes and buildings; Burkina Faso
 - [White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up](https://beattheheat.asia/living-knowledge/cool-roof-views-africa/) Homes and buildings; Burkina Faso, South Africa
 - [Papyrus reed mat ceilings and white-painted roofs in rural western Kenya](https://beattheheat.asia/living-knowledge/siaya-mat-ceilings/) Homes and buildings; Kenya

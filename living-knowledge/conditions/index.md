@@ -117,6 +117,14 @@ In the site's equity taxonomy: [Work-rest coverage](https://beattheheat.asia/hea
 
 [Resting in tree shade at West Bengal brickfields, and who gets to rest after work](https://beattheheat.asia/living-knowledge/brickfield-rest/) · Practice documented in India · Observed in the field. From claim: In three brickfields in West Bengal, workers worked until they were fully exhausted and only then rested for 10 to 15 minutes in the shade of trees; as heat rose they slowed their working speed, which cut productivity.
 
+- Informal and outdoor workers The source shows limits for this groupSugarcane workers had no official breaks or break rules, so resting in shade depended on each worker.
+
+[Cane shade and layered clothing in Thai sugarcane fields](https://beattheheat.asia/living-knowledge/sugarcane-shade-layers/) · Practice documented in Thailand · Observed in the field. From claim: The sugarcane workers had no official breaks or break rules.
+
+- Informal and outdoor workers The source shows limits for this groupAir-conditioned rooms were reserved for offices and meetings, so sewing staff had few cool places to rest.
+
+[Water, fans and water over the head among garment workers in Phnom Penh](https://beattheheat.asia/living-knowledge/phnompenh-garment-relief/) · Practice documented in Cambodia · Community-reported practice. From claim: Access to air-conditioned areas was limited, as these were typically reserved for offices and meetings.
+
 - Women and girls The source shows limits for this groupCollective work, where everyone is expected to contribute equally, limited women's ability to pace themselves.
 
 [Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia](https://beattheheat.asia/living-knowledge/gambia-farm-shade/) · Practice documented in The Gambia · An author's interpretation, not evidence. From claim: Collective work, where all members are expected to contribute equally, limited some women's ability to pace themselves.
@@ -252,6 +260,30 @@ Each cell names the practices whose sources tie that group to that condition. An
 - Women and girls The source shows limits for this groupWomen reported drinking less water each day than men and carried a greater heat stress and dehydration burden; the source does not say why.
 
 [Drinking water through the working day in Sri Lanka's dry-zone farming villages](https://beattheheat.asia/living-knowledge/lk-dryzone-water/) · Practice documented in Sri Lanka · Community-reported practice. From claim: In farming villages of North Central Province, women reported lower daily water intake than men, and the authors found a greater heat stress and dehydration burden among women.
+
+- People in slums and informal settlements The source shows limits for this groupMost households in the settlements owned a fan, but the authors note that fans cool little in humid air, and houses stayed hotter than outdoors at night.
+
+[Fans and hot nights indoors in Makassar's informal settlements](https://beattheheat.asia/living-knowledge/makassar-fans-nights/) · Practice documented in Indonesia · An author's interpretation, not evidence. From claim: The authors note that cooling by evaporation, for example with an electric fan, is severely reduced in humid environments, and that heat stress is likely unavoidable in these settlements.
+
+- Women and girls The source shows this group using itYoung women were more likely than young men to take up heat practices.
+
+[Carrying water and covering skin among young people in Yogyakarta](https://beattheheat.asia/living-knowledge/yogya-water-cover/) · Practice documented in Indonesia · Community-reported practice. From claim: Young women were more likely than young men to adopt heat adaptation practices.
+
+- Informal and outdoor workers The source shows this group using itThe authors suggest local construction workers adjust their pace and seek shade more often; workers new to the area showed less heat tolerance.
+
+[Slowing down and seeking shade on building sites in East Sumba](https://beattheheat.asia/living-knowledge/sumba-site-pace/) · Practice documented in Indonesia · An author's interpretation, not evidence. From claim: The authors suggest local workers may have developed informal coping, such as adjusting their pace and seeking shade more often.
+
+- Women and girls The source shows this group using itWomen wore two layers of clothing more often than men in the fields.
+
+[Cane shade and layered clothing in Thai sugarcane fields](https://beattheheat.asia/living-knowledge/sugarcane-shade-layers/) · Practice documented in Thailand · Community-reported practice. From claim: In a second study in the same province, 80.8% of women wore two layers compared with 67.3% of men.
+
+- Children and infants The source shows limits for this groupPeak heat fell at school dismissal, exposing students on the way home.
+
+[Students mapping hot and cool spots at a rural school in Segamat](https://beattheheat.asia/living-knowledge/segamat-school-mapping/) · Practice documented in Malaysia · Measured in a specified setting. From claim: Peak heat occurred between 11:00 AM and 1:30 PM, coinciding with school dismissal.
+
+- Women and girls The source shows this group using itWomen garment workers most often coped by drinking more water.
+
+[Water, fans and water over the head among garment workers in Phnom Penh](https://beattheheat.asia/living-knowledge/phnompenh-garment-relief/) · Practice documented in Cambodia · Community-reported practice. From claim: Increasing water intake was the most common heat relief measure; others included resting in front of a fan and pouring water over the head.
 
 - Older people The source shows limits for this groupResidents said some older people might believe that white roofs attract death.
 

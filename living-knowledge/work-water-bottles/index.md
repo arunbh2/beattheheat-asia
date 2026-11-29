@@ -146,6 +146,15 @@ Each link says what matches, what differs, and what to test before learning from
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Analogue [Water, fans and water over the head among garment workers in Phnom Penh](https://beattheheat.asia/living-knowledge/phnompenh-garment-relief/)
+**What matches:** Both are women workers whose main heat relief is drinking water at work.
+
+**What differs:** Phnom Penh's garment workers are in factories with fans and piece-rate pay; Tamil Nadu's salt pan workers are outdoors, and missing toilets kept women from drinking. The Cambodian study does not report on toilets.
+
+**Test first:** Ask whether women can reach a toilet and take a break when they drink more, in both factories and fields.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 - Analogue [Water bottles and lunch breaks on Bangladesh's garment production lines, and the quotas that decide whether workers drink](https://beattheheat.asia/living-knowledge/garment-line-water/)
 **What matches:** In both, water is close to the work, and something else decides whether workers drink it.
 
