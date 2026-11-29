@@ -631,7 +631,8 @@
    },
    "claims": [
     "c-cook-report",
-    "c-cook-who"
+    "c-cook-who",
+    "c-cook-madhesh"
    ],
    "family": "shifting-time",
    "heat_type": [
@@ -647,6 +648,15 @@
       "household"
      ],
      "text": "WHO notes that where women do most indoor cooking in hot weather, kitchen heat falls mainly on them."
+    },
+    {
+     "group": "women",
+     "effect": "limited",
+     "claim": "c-cook-madhesh",
+     "needs": [
+      "household"
+     ],
+     "text": "In Madhesh Province, Nepal, women spend about four hours a day at biomass stoves, and few Dalit households in the Terai use clean cooking fuels, as the article reports."
     }
    ],
    "status": "published",
@@ -6552,6 +6562,687 @@
     "c-nv-sahel"
    ],
    "access": [],
+   "status": "published",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   }
+  },
+  {
+   "id": "garment-line-water",
+   "title": "Water bottles and lunch breaks on Bangladesh's garment production lines, and the quotas that decide whether workers drink",
+   "domain": "work",
+   "category": "local",
+   "family": "keeping-hydrated",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "category_basis": "How production-line workers keep drinking and resting inside two factories, as workers and managers describe it; no claim of tradition.",
+   "local_names": [],
+   "places": [
+    {
+     "country": "BD",
+     "place": "Two ready-made garment factories",
+     "precision": "country",
+     "area": null,
+     "coastal": null
+    }
+   ],
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "work"
+   ],
+   "summary": "In two Bangladeshi garment factories, drinking water stations stood on every floor, but the lunch hour was the only break. Workers said quota pressure, and supervisors who scolded them for breaks, meant they often skipped refilling their bottles. Women also named the layered clothing social norms ask of them as a barrier to keeping cool.",
+   "description": "Focus groups with production-line workers and interviews with managers, doctors, nurses, officials and industry representatives. Factory doctors encouraged drinking and rest when exhausted; workers described heat from irons and machines.",
+   "mechanism": "Regular drinking replaces water lost in sweat; a pause away from hot machines lets the body shed heat.",
+   "benefits": "Water stations already exist on each floor; the measure needs time to use them more than new equipment.",
+   "uncertain": "Two factories, described by the people in them; how much workers drank and how hot the lines were was not measured.",
+   "fails_when": "Production quotas, piece rates or supervisors leave no time to leave the line, so water nearby goes undrunk.",
+   "contraindications": "Not a substitute for cooling the factory floor or medical care for heat illness.",
+   "requires": {
+    "space": "Water stations near the line",
+    "tenure": "None",
+    "materials": "Bottles; clean water",
+    "skills": "None",
+    "services": "Water supply in the factory"
+   },
+   "cost": null,
+   "labour": "None beyond the work itself",
+   "water": "Drinking water",
+   "energy": "None",
+   "equity": "Whether a worker can drink depends on the quota and the supervisor; women also carry the heat of clothing norms.",
+   "who": {
+    "decides": "Factory management and line supervisors",
+    "pays": "Employer",
+    "maintains": "Employer",
+    "benefits": "Production-line workers"
+   },
+   "evaluation": [
+    "Do scheduled water breaks, protected from quota targets, change how much workers drink?",
+    "What clothing would women choose for the line if norms allowed?"
+   ],
+   "links": {
+    "solutions": [],
+    "pages": [
+     [
+      "/rest-without-losing-income/",
+      "Rest without losing income"
+     ]
+    ]
+   },
+   "fit": {
+    "humidity": "humid",
+    "water": "some",
+    "control": "employer",
+    "setting": [
+     "work"
+    ]
+   },
+   "access": [
+    {
+     "group": "workers",
+     "effect": "limited",
+     "claim": "c-gl-quota",
+     "needs": [
+      "rest"
+     ],
+     "text": "Workers said quota pressure and supervisors' scolding led them to skip water breaks."
+    },
+    {
+     "group": "women",
+     "effect": "limited",
+     "claim": "c-gl-clothing",
+     "needs": [
+      "clothing"
+     ],
+     "text": "Women workers said social norms require them to wear multiple layers, a barrier to keeping cool."
+    }
+   ],
+   "claims": [
+    "c-gl-stations",
+    "c-gl-quota",
+    "c-gl-clothing"
+   ],
+   "status": "published",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   }
+  },
+  {
+   "id": "kiln-clothing",
+   "title": "Saris, churidars and a towel on the head at brick kilns near Chennai, and the heat clothing adds",
+   "domain": "clothing",
+   "category": "traditional",
+   "family": "light-clothing",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "category_basis": "The source calls churidars and saris traditional clothing commonly worn by women at the kilns.",
+   "local_names": [
+    {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
+     "name": "churidar",
+     "language": "As named in the source (English text)",
+     "note": "fitted trousers worn with a long tunic"
+    },
+    {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
+     "name": "sari",
+     "language": "As named in the source (English text)",
+     "note": "a long draped cloth"
+    }
+   ],
+   "places": [
+    {
+     "country": "IN",
+     "place": "Brick kilns near Chennai",
+     "precision": "area",
+     "area": null,
+     "coastal": null
+    }
+   ],
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "work"
+   ],
+   "summary": "At brick kilns near Chennai, women commonly work in churidars or saris, the sari often with a protective shirt and a towel on the head. The study estimated their clothing insulation at 0.58 clo for a churidar and up to 0.96 clo for the sari outfit, against 0.61 clo for men's shirt and trousers, and concluded that clothing adds heat stress, especially for women.",
+   "description": "A transdisciplinary case study of migrant brick kiln workers, many from Bihar and other poorer states, combining heat measurement, clothing insulation estimates, questionnaires and a reading of the social conditions at the kilns.",
+   "mechanism": "A towel or shirt over the sari shields head and skin from sun and dust, but more layers hold heat and slow the evaporation of sweat.",
+   "benefits": "Covers skin and hair from sun and kiln dust with clothing workers already own.",
+   "uncertain": "Clothing insulation is estimated from standard values, not measured on each worker; the study does not report what women would wear if they could choose.",
+   "fails_when": "In humid heat, more insulation means more heat strain; kilns lack water and sanitation, and piece-rate pay leaves little room to rest.",
+   "contraindications": "Covering for sun and dust protection is not a reason to add layers in very humid heat.",
+   "requires": {
+    "space": "None",
+    "tenure": "None",
+    "materials": "Everyday clothing; a towel",
+    "skills": "None",
+    "services": "Water and sanitation at the kiln"
+   },
+   "cost": null,
+   "labour": "None",
+   "water": "None",
+   "energy": "None",
+   "equity": "The added heat falls on women; families, including young children, work at the kilns for piece-rate pay.",
+   "who": {
+    "decides": "Workers, within social norms",
+    "pays": "Workers",
+    "maintains": "Workers",
+    "benefits": "Workers"
+   },
+   "evaluation": [
+    "Measure the heat strain of women at kilns in their usual clothing against lighter alternatives they find acceptable.",
+    "Would water, shade and rest at the kiln change how much clothing matters?"
+   ],
+   "links": {
+    "solutions": [],
+    "pages": []
+   },
+   "fit": {
+    "humidity": "humid",
+    "water": "none",
+    "control": "none",
+    "setting": [
+     "work"
+    ]
+   },
+   "access": [
+    {
+     "group": "women",
+     "effect": "limited",
+     "claim": "c-kc-adds",
+     "needs": [
+      "clothing"
+     ],
+     "text": "The study found that clothing adds heat stress, in particular for women, whose usual kiln clothing was estimated at higher insulation than men's."
+    },
+    {
+     "group": "workers",
+     "effect": "limited",
+     "claim": "c-kc-conditions",
+     "needs": [
+      "sanitation",
+      "income"
+     ],
+     "text": "Kilns typically lack clean drinking water and sanitation, and families, including young children, work for piece-rate pay."
+    }
+   ],
+   "claims": [
+    "c-kc-clo",
+    "c-kc-men",
+    "c-kc-adds",
+    "c-kc-conditions"
+   ],
+   "status": "published",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   }
+  },
+  {
+   "id": "traffic-police-rest",
+   "title": "Rest breaks, lassi and buttermilk among Ahmedabad's traffic police, with no extra breaks in the heat season",
+   "domain": "work",
+   "category": "local",
+   "family": "rest-breaks",
+   "heat_type": [
+    "dry"
+   ],
+   "region": "Asia",
+   "category_basis": "How traffic police at four junctions said they cope with heat during duty; no claim of tradition.",
+   "local_names": [
+    {
+     "script": "Latin script (romanised)",
+     "translation_status": "from the source",
+     "name": "lassi",
+     "language": "As named in the source (English text)",
+     "note": "a yoghurt drink"
+    }
+   ],
+   "places": [
+    {
+     "country": "IN",
+     "place": "Four traffic junctions in Ahmedabad",
+     "precision": "city",
+     "area": "Gujarat",
+     "coastal": null
+    }
+   ],
+   "climates": [
+    "hot-dry"
+   ],
+   "settings": [
+    "work",
+    "public"
+   ],
+   "summary": "Traffic police at four Ahmedabad junctions, measured above recommended heat limits in June and July 2015, said they cope with heat exhaustion by resting (94%) and by drinking a cold drink like lassi or buttermilk (31%). No extra breaks were set for the heat season, half said water was accessible at work, and heavy traffic kept some from drinking when thirsty.",
+   "description": "A six-week study of 16 officers, all men, with heat monitoring at their junctions, a survey of symptoms, coping, water and toilet access, and their views on uniforms; half suggested breathable cotton uniforms and many a peaked cap to shade the face.",
+   "mechanism": "Rest lowers the body's heat production; cold drinks replace water and cool slightly.",
+   "benefits": "Uses drinks and pauses officers already know; uniform changes officers themselves suggested could add shade and airflow.",
+   "uncertain": "Sixteen men at four junctions over six weeks; how long rests were and whether they reduced symptoms was not measured.",
+   "fails_when": "Traffic does not stop for breaks; with no institutional break and no water at some junctions, rest and drinking depend on the officer and the junction.",
+   "contraindications": "Not a substitute for shaded posts, water and relief cover in dangerous heat.",
+   "requires": {
+    "space": "Shade near the junction",
+    "tenure": "None",
+    "materials": "Water or a cold drink",
+    "skills": "None",
+    "services": "Water at the post; relief cover for breaks"
+   },
+   "cost": null,
+   "labour": "None beyond the work itself",
+   "water": "Drinking water",
+   "energy": "None",
+   "equity": "Officers included permanent and temporary staff; most worked seven days a week.",
+   "who": {
+    "decides": "The traffic police department",
+    "pays": "The department and officers",
+    "maintains": "The department",
+    "benefits": "Traffic police"
+   },
+   "evaluation": [
+    "Would scheduled relief cover and water at every junction change heat symptoms during duty?",
+    "Would a breathable cotton uniform and peaked cap lower heat strain at the junction?"
+   ],
+   "links": {
+    "solutions": [],
+    "pages": [
+     [
+      "/rest-without-losing-income/",
+      "Rest without losing income"
+     ]
+    ]
+   },
+   "fit": {
+    "humidity": "dry",
+    "water": "some",
+    "control": "employer",
+    "setting": [
+     "work",
+     "public"
+    ]
+   },
+   "access": [
+    {
+     "group": "workers",
+     "effect": "limited",
+     "claim": "c-tp-nobreaks",
+     "needs": [
+      "rest"
+     ],
+     "text": "No additional breaks were set for the heat season, so rest depended on each officer and junction."
+    }
+   ],
+   "claims": [
+    "c-tp-cope",
+    "c-tp-nobreaks",
+    "c-tp-water",
+    "c-tp-uniform",
+    "c-tp-wbgt"
+   ],
+   "status": "published",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   }
+  },
+  {
+   "id": "satkhira-water-summer",
+   "title": "Drinking more water and bathing in ponds through Satkhira's summers, as ponds dry and salinity spreads",
+   "domain": "water",
+   "category": "local",
+   "family": "keeping-hydrated",
+   "heat_type": [
+    "coastal-humid"
+   ],
+   "region": "Asia",
+   "category_basis": "Everyday ways of getting through summer described in interviews in a coastal upazila; no claim of tradition.",
+   "local_names": [],
+   "places": [
+    {
+     "country": "BD",
+     "place": "Five unions of Shyamnagar upazila",
+     "precision": "area",
+     "area": "Satkhira district",
+     "coastal": true
+    }
+   ],
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "home",
+    "work"
+   ],
+   "summary": "In coastal Satkhira, people described drinking at least five litres of water a day in summer to keep up field work, and losing pond bathing as ponds dry up. Saline groundwater leaves little fresh water, and the work of collecting it falls on women, who also face limited hygiene facilities and maternal care.",
+   "description": "Interviews with 25 women of reproductive age and 5 married men, checked against key-informant interviews with health workers and medical officers, on how salinity and heat shape women's health.",
+   "mechanism": "Drinking replaces water lost in sweat; bathing in a pond cools the skin.",
+   "benefits": "Relies on water sources households already use, where fresh water can be found.",
+   "uncertain": "Described, not measured; the study does not report how much women themselves drink or bathe in summer.",
+   "fails_when": "Ponds dry and groundwater is saline in the hottest months, so fresh water for drinking and bathing becomes scarce just when it is most needed.",
+   "contraindications": "Saline water is not safe for drinking; the source links salty drinking water to raised blood pressure.",
+   "requires": {
+    "space": "Access to ponds or a fresh water source",
+    "tenure": "Access to shared ponds",
+    "materials": "Containers",
+    "skills": "None",
+    "services": "Fresh water supply"
+   },
+   "cost": null,
+   "labour": "Collecting water, mostly by women",
+   "water": "A lot",
+   "energy": "None",
+   "equity": "Collecting water and managing the household weigh heavily on women, adding to heat stress and anxiety.",
+   "who": {
+    "decides": "Households",
+    "pays": "Households",
+    "maintains": "Households and communities",
+    "benefits": "Everyone in the household"
+   },
+   "evaluation": [
+    "How much fresh water do women in saline coastal villages get in summer, compared with men?",
+    "Would rainwater storage or protected ponds keep bathing and drinking water through the dry months?"
+   ],
+   "links": {
+    "solutions": [],
+    "pages": []
+   },
+   "fit": {
+    "humidity": "humid",
+    "water": "high",
+    "control": "household",
+    "setting": [
+     "home",
+     "work"
+    ]
+   },
+   "access": [
+    {
+     "group": "women",
+     "effect": "limited",
+     "claim": "c-sk-women",
+     "needs": [
+      "sanitation",
+      "household"
+     ],
+     "text": "Women bear the burden of acquiring water, with limited hygiene facilities and maternal care, and collecting water weighs heavily on them."
+    }
+   ],
+   "claims": [
+    "c-sk-drink",
+    "c-sk-ponds",
+    "c-sk-women"
+   ],
+   "status": "published",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   }
+  },
+  {
+   "id": "buffalo-sprinkling",
+   "title": "Hosing and sprinkling dairy buffaloes in Punjab's summers, as wallowing ponds disappear",
+   "domain": "agriculture",
+   "category": "local",
+   "family": "animal-shelter",
+   "heat_type": [
+    "dry"
+   ],
+   "region": "Asia",
+   "category_basis": "Farmers' common way of cooling buffaloes with handheld hoses, as the source describes it, tested against more frequent sprinkling.",
+   "local_names": [],
+   "places": [
+    {
+     "country": "PK",
+     "place": "Livestock Experiment Station, Haroonabad",
+     "precision": "site",
+     "area": "Punjab",
+     "coastal": null
+    }
+   ],
+   "climates": [
+    "hot-dry"
+   ],
+   "settings": [
+    "livestock"
+   ],
+   "summary": "In Pakistan, farmers spray buffaloes with handheld hoses in summer, partly because the ponds and potholes buffaloes once wallowed in are disappearing. At a research station in Punjab, buffaloes sprinkled five times a day gave 1.6 and 3.2 kg more milk daily than those sprinkled three times or hosed twice, with lower body temperatures.",
+   "description": "A trial with 18 Nili Ravi buffaloes over June and July 2022 compared farmers' usual hosing with sprinkler sessions three or five times a day.",
+   "mechanism": "Water on the skin evaporates and carries heat away, standing in for the wallowing buffaloes rely on.",
+   "benefits": "Keeps milk yield and animal welfare up in summer; hosing uses equipment many farms have.",
+   "uncertain": "Animal outcomes only, at one research station; the effect on the people who tend the animals, and the cost of sprinklers to small farms, were not measured.",
+   "fails_when": "Water or electricity runs short in summer; sprinklers need investment and running costs; tied animals cannot reach shade or water themselves.",
+   "contraindications": "Not evidence about protecting the people who work with livestock.",
+   "requires": {
+    "space": "A shed or yard with drainage",
+    "tenure": "Use of the farm",
+    "materials": "Hose or sprinklers",
+    "skills": "Animal care",
+    "services": "Water and electricity"
+   },
+   "cost": null,
+   "labour": "Hosing by hand several times a day, or tending sprinklers",
+   "water": "A lot",
+   "energy": "Pumping water",
+   "equity": "The source notes sprinklers need infrastructure investment and running costs, which small farms may not afford.",
+   "who": {
+    "decides": "Farmer",
+    "pays": "Farmer",
+    "maintains": "Farmer",
+    "benefits": "Animals and the household that depends on milk"
+   },
+   "evaluation": [
+    "What do sprinklers cost a small dairy farm, and who does the extra hosing work?",
+    "Can shared wallowing ponds be kept in villages where they are disappearing?"
+   ],
+   "links": {
+    "solutions": [],
+    "pages": []
+   },
+   "fit": {
+    "humidity": "dry",
+    "water": "high",
+    "control": "household",
+    "setting": [
+     "livestock"
+    ]
+   },
+   "access": [],
+   "claims": [
+    "c-bs-hose",
+    "c-bs-wallow",
+    "c-bs-milk",
+    "c-bs-cost"
+   ],
+   "status": "published",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   }
+  },
+  {
+   "id": "sg-work-rest-cycles",
+   "title": "Water parades and work-rest cycles in Singapore's military training",
+   "domain": "work",
+   "category": "local",
+   "family": "rest-breaks",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "category_basis": "An institution's heat rules for its own training, described in a history of policy; a contrast with workers who arrange rest themselves, not a community practice.",
+   "local_names": [],
+   "places": [
+    {
+     "country": "SG",
+     "place": "Singapore Armed Forces training",
+     "precision": "country",
+     "area": null,
+     "coastal": null
+    }
+   ],
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "work"
+   ],
+   "summary": "Singapore's military set rest by rule: 15 minutes of rest for every 60 of continuous strenuous exertion, and water parades where drinking before strenuous exercise was enforced. A history of these policies reports heat injuries falling from 6.9 per 1,000 soldiers in 1987 to 1.4 in 1996, alongside other measures; the falls are reported, not shown to be caused by any one rule.",
+   "description": "Rules introduced from the 1980s also limited strenuous activity in the hottest part of the day, grouped recruits by fitness and taught buddy first aid; later came cooling systems and ice slurry.",
+   "mechanism": "Fixed rest stops heat building up in the body; drinking before exertion starts the work hydrated.",
+   "benefits": "Rest and water do not depend on each person's choice or bargaining power.",
+   "uncertain": "A history of one military; reported falls in heat injury came with many measures at once, and soldiers' conditions differ from informal work.",
+   "fails_when": "Outside an institution that sets and enforces rules, no one guarantees the rest time; work paid by output does not stop for a cycle.",
+   "contraindications": "None reported.",
+   "requires": {
+    "space": "Shaded rest area",
+    "tenure": "None",
+    "materials": "Water",
+    "skills": "Supervisors trained to keep the rules",
+    "services": "Water and medical cover"
+   },
+   "cost": null,
+   "labour": "None",
+   "water": "Drinking water",
+   "energy": "None",
+   "equity": "Protection comes from rules that apply to every recruit, unlike the informal workers in other records who arrange rest themselves.",
+   "who": {
+    "decides": "The military",
+    "pays": "The military",
+    "maintains": "The military",
+    "benefits": "Soldiers and recruits"
+   },
+   "evaluation": [
+    "Which parts of rule-based rest could transfer to informal work, where no employer sets the schedule?"
+   ],
+   "links": {
+    "solutions": [],
+    "pages": [
+     [
+      "/rest-without-losing-income/",
+      "Rest without losing income"
+     ]
+    ]
+   },
+   "fit": {
+    "humidity": "humid",
+    "water": "some",
+    "control": "authority",
+    "setting": [
+     "work"
+    ]
+   },
+   "access": [],
+   "claims": [
+    "c-sg-cycle",
+    "c-sg-water",
+    "c-sg-cases"
+   ],
    "status": "published",
    "review": {
     "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
