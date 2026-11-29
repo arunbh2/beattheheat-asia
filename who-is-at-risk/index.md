@@ -1,7 +1,7 @@
 ---
 title: "Who extreme heat hits hardest | Common Shade"
 url: https://beattheheat.asia/who-is-at-risk/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -121,7 +121,7 @@ Doctors at two Indian hospitals with heatstroke units said more than 90% of the 
 
 In a survey of 721 Delhi street vendors in 2024, 80% saw fewer customers during heatwaves and 49% lost income. [Greenpeace India and National Hawkers Federation, 2024](https://www.greenpeace.org/india/en/press/16737/new-report-by-greenpeace-india-and-national-hawkers-federation-reveals-harsh-heatwave-toll-on-street-vendors/)
 
-In Singapore, a study of 355 workers found each hot day cost a median S$21 in lost income, about 24% of a day’s median pay, and heat at workplaces was often higher than nearby weather stations showed. [NUS Project HeatSafe, 2024](https://medicine.nus.edu.sg/wp-content/uploads/2024/03/PRESS-RELEASE_Project-HeatSafe-18MAR2024-FOR-IMMEDIATE-RELEASE.pdf)
+In Singapore, a study of 355 workers estimated that reduced productivity on each hot day meant a median S$21 in lost income per worker, about 24% of a day’s median pay, and heat at workplaces was often higher than nearby weather stations showed. [NUS Project HeatSafe, 2024](https://medicine.nus.edu.sg/wp-content/uploads/2024/03/PRESS-RELEASE_Project-HeatSafe-18MAR2024-FOR-IMMEDIATE-RELEASE.pdf)
 
 Few delivery platforms in Asia make concessions to riders in hot weather, and riders may not be allowed into restaurants to pick up orders, get a drink of water or use the washroom, according to a source quoted by Eco-Business. [Eco-Business: Heatwave fee for Asia's gig workers does little to cool climate stress](https://www.eco-business.com/news/heatwave-fee-for-asias-gig-workers-does-little-to-cool-climate-stress/)
 

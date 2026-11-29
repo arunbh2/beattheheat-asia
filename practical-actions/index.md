@@ -1,7 +1,7 @@
 ---
 title: "Practical actions against extreme heat, by setting | Common Shade"
 url: https://beattheheat.asia/practical-actions/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -765,7 +765,7 @@ What is known:
 
 Every worker here is a composite, not a real person. The numbers are examples in local currency a day; change them to match the people you work with. The tool adds up cash. It does not predict illness, productivity or payouts.
 
-- In Singapore, a study of 355 workers found each hot day cost a median S$21, about 24% of a day’s pay. [NUS Project HeatSafe, 2024](https://medicine.nus.edu.sg/wp-content/uploads/2024/03/PRESS-RELEASE_Project-HeatSafe-18MAR2024-FOR-IMMEDIATE-RELEASE.pdf)
+- In Singapore, a study of 355 workers estimated that reduced productivity on each hot day meant a median S$21 in lost income per worker, about 24% of a day’s pay. [NUS Project HeatSafe, 2024](https://medicine.nus.edu.sg/wp-content/uploads/2024/03/PRESS-RELEASE_Project-HeatSafe-18MAR2024-FOR-IMMEDIATE-RELEASE.pdf)
 - Of 721 Delhi street vendors surveyed in 2024, 80% saw fewer customers during heatwaves and 49% lost income. [Greenpeace India and National Hawkers Federation, 2024](https://www.greenpeace.org/india/en/press/16737/new-report-by-greenpeace-india-and-national-hawkers-federation-reveals-harsh-heatwave-toll-on-street-vendors/)
 - In Bangkok, nearly 80% of informal workers surveyed had cut their hours because of heat. [WIEGO and HomeNet Thailand, 2025](https://www.wiego.org/wp-content/uploads/2025/10/WIEGO-Policy-Brief-33-Climate-Change-and-Heat-Stress.pdf)
 - Doctors at two Indian hospitals said more than 90% of their heat-illness patients in 2024 were outdoor workers. [Context (Thomson Reuters Foundation), 2024](https://www.context.news/climate-risks/ice-baths-and-ventilators-indias-hospitals-adapt-to-killer-heat)

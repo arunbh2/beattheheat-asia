@@ -1,7 +1,7 @@
 ---
 title: "Paying for heat protection: who pays, how money arrives, and whether it lasts | Common Shade"
 url: https://beattheheat.asia/paying-for-protection/
-updated: 2026-11-19
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -115,7 +115,7 @@ Lao PDR · Floods and other disasters, not heat
 
 - **Who paid:** The Government of Lao PDR, through the Southeast Asia Disaster Risk Insurance Facility (SEADRIF).
 - **Who received it:** The government, for emergency response and budget planning.
-- **What it made possible:** The first policy paid on a modelled count of people affected, which kept disagreeing with the government’s own figures. The renewed 2025–2027 policy pays on the national disaster office’s reported impact data, up to US$8 million a year. A US$2 million payout was made in September 2025, six days after the figures were finalised.
+- **What it made possible:** The first policy paid on a modelled count of people affected, which kept disagreeing with the government’s own figures. The renewed 2025–2027 policy pays on the national disaster office’s reported impact data, up to US$8 million a year. A US$2 million payout was made in September 2025, six business days after the government’s impact figures were received.
 - **What it left out:** The report does not describe how the money then reached affected families.
 - **Did it continue?** Renewed for 2025–2027 after the redesign.
 - **Lesson:** Trust grows when the trigger uses data the government already relies on to run its response. A lesson about data, not heat evidence.
