@@ -1,0 +1,12 @@
+[
+ ["oop-india", "heat AND \"out-of-pocket\" AND India"],
+ ["oop-bangladesh", "heat AND \"out-of-pocket\" AND Bangladesh"],
+ ["heatstroke-cost", "\"heat stroke\" AND cost AND (India OR Pakistan OR Thailand OR Vietnam)"],
+ ["vendors-asia", "heat AND \"street vendors\" AND (India OR Bangladesh OR Thailand OR Indonesia)"],
+ ["older-asia", "heatwave AND \"older adults\" AND (India OR Thailand OR Vietnam OR Bangladesh) AND (cost OR income OR care)"],
+ ["pregnancy-income", "heat AND pregnancy AND (income OR wage OR work) AND (India OR Bangladesh OR Pakistan OR Nepal)"],
+ ["heat-days-wage", "heat AND \"wage loss\" AND (India OR Bangladesh OR Pakistan OR Nepal)"],
+ ["livestock-asia", "\"heat stress\" AND (cattle OR buffalo) AND (\"economic loss\" OR \"economic losses\") AND (India OR Pakistan OR Bangladesh)"],
+ ["poultry-loss", "heatwave AND (poultry OR broiler) AND (mortality OR \"economic loss\") AND (India OR Bangladesh OR Pakistan)"],
+ ["vegetable-price", "heatwave AND (vegetable OR tomato OR onion) AND price AND India"]
+]

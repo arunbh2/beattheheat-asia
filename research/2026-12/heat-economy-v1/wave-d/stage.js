@@ -34,7 +34,7 @@ const SOURCES = [
     expect: ["We identified these strategies in 10 HAPs and zero SAPCCs", "representing 24% of total strategies"] },
   { id: "hx-d-burden-review", title: "The global burden of climate-sensitive health impacts: a systematic review of mortality, morbidity, and economic costs", publisher: "Pan African Medical Journal (Europe PMC full text, open access)", year: 2026,
     url: EPMC("PMC13581488"), kind: "review", where: "Global",
-    expect: ["Heat-related labor losses reached 5.3% of global work hours", "US$671 billion in 2020"] }
+    expect: ["Heat-related labor losses reached 5.3% of global work hours", "US$671 billion in 2020", "Only 27% of World Health Organization (WHO) member States report fully funded health adaptation plans"] }
 ];
 const prev = fs.existsSync(OUT) ? Object.fromEntries(JSON.parse(fs.readFileSync(OUT, "utf8")).map(r => [r.url, r])) : {};
 const list = SOURCES.map(s => Object.assign({ type: "source" }, s, { archive: (prev[s.url] || {}).archive || undefined,

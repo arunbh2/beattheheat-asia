@@ -1,0 +1,464 @@
+{
+ "wave": "c",
+ "about": "Heat economy Phase 2, wave C: health and care, and food, farming and livestock (briefs/heat-economy-1000x-prompt.md, section 6). Sources staged in data/inbox/2026-12-heat-economy-wave-c/ by research/2026-12/heat-economy-v1/wave-c/stage.js; three flows cite claims already confirmed in research/2026-11/agri-heat/confirmed.json. Each text is written only from the terms the check finds; 'first', 'lands', 'visibility' and 'reading' are Common Shade's editorial reading.",
+ "flows": [
+  {
+   "id": "f-c-th-hospital-admissions",
+   "channel": "health",
+   "place": {
+    "country": "TH"
+   },
+   "first": "households",
+   "lands": "national",
+   "ref": {
+    "source": "hx-c-th-admissions",
+    "terms": [
+     "Hot temperatures were responsible for most of the AFs of hospital admissions",
+     "6.71%",
+     "4.50%",
+     "The burden of hospital admissions was greater in females and in children and adolescents",
+     "77 provinces in Thailand"
+    ],
+    "text": "Across 77 provinces in Thailand, hot temperatures were responsible for most of the AFs of hospital admissions (the share attributable to non-optimum temperatures): 6.71% of outpatient and 4.50% of inpatient hospital admissions. The burden of hospital admissions was greater in females and in children and adolescents."
+   },
+   "figures": [
+    {
+     "value": "6.71%",
+     "unit": "share of outpatient hospital admissions attributable to hot temperatures",
+     "year": "2013 to 2019 (study period)",
+     "scope": "77 provinces in Thailand",
+     "method": "modelled"
+    },
+    {
+     "value": "4.50%",
+     "unit": "share of inpatient hospital admissions attributable to hot temperatures",
+     "year": "2013 to 2019 (study period)",
+     "scope": "77 provinces in Thailand",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "visibility": "studied",
+   "reading": "Hot days add patients across a country's hospitals. The study counts admissions, not their cost; who pays for the extra care, the public system or patients, is not stated."
+  },
+  {
+   "id": "f-c-in-psychiatric-admissions",
+   "channel": "health",
+   "place": {
+    "country": "IN"
+   },
+   "first": "households",
+   "lands": null,
+   "ref": {
+    "source": "hx-c-in-psych",
+    "terms": [
+     "On heatwave days, daily admissions for depression rose from 2.3 to 2.6, a 13% increase",
+     "Combined psychiatric admissions rose by 11%",
+     "at a tertiary hospital over a two-year period"
+    ],
+    "text": "In a study at a tertiary hospital over a two-year period in India, on heatwave days, daily admissions for depression rose from 2.3 to 2.6, a 13% increase. Combined psychiatric admissions rose by 11%."
+   },
+   "figures": [
+    {
+     "value": "13%",
+     "unit": "rise in daily admissions for depression on heatwave days",
+     "year": "a two-year study period",
+     "scope": "one tertiary hospital in India",
+     "method": "observed"
+    },
+    {
+     "value": "11%",
+     "unit": "rise in combined psychiatric admissions on heatwave days",
+     "year": "a two-year study period",
+     "scope": "one tertiary hospital in India",
+     "method": "observed"
+    }
+   ],
+   "method": "observed",
+   "visibility": "studied",
+   "reading": "Heat adds to mental health care as well as to physical care, a load that rarely appears in heat plans' costs."
+  },
+  {
+   "id": "f-c-in-heatstroke-stays",
+   "channel": "health",
+   "place": {
+    "country": "IN",
+    "area": "a northwestern arid region"
+   },
+   "first": "households",
+   "lands": null,
+   "ref": {
+    "source": "hx-c-in-heatstroke",
+    "terms": [
+     "10 consecutive patients diagnosed with heat stroke",
+     "2025 summer heatwave",
+     "The average length of hospital stay was 8.3",
+     "four patients required renal replacement therapy"
+    ],
+    "text": "Among 10 consecutive patients diagnosed with heat stroke at one emergency department in northwestern India during the 2025 summer heatwave, the average length of hospital stay was 8.3 days, and four patients required renal replacement therapy."
+   },
+   "figures": [
+    {
+     "value": "8.3 days",
+     "unit": "length of hospital stay, on average",
+     "year": "2025 heatwave",
+     "scope": "10 patients at one tertiary care emergency department",
+     "method": "observed"
+    }
+   ],
+   "method": "observed",
+   "visibility": "studied",
+   "reading": "Each severe case means days in hospital and, for some, kidney treatment; a cost to families and hospitals that the case series does not price."
+  },
+  {
+   "id": "f-c-np-dialysis-costs",
+   "channel": "health",
+   "place": {
+    "country": "NP"
+   },
+   "first": "workers",
+   "lands": "households",
+   "ref": {
+    "source": "hx-a-nepal-migrants",
+    "terms": [
+     "Return to Nepal is accompanied by high and recurrent costs of renal replacement therapy",
+     "Monthly hemodialysis costs in Nepal are estimated at NPR 15,000",
+     "average rural household income",
+     "There is a lack of data on direct and indirect costs"
+    ],
+    "text": "For Nepali migrant workers with kidney disease linked to heat stress, return to Nepal is accompanied by high and recurrent costs of renal replacement therapy: monthly hemodialysis costs in Nepal are estimated at NPR 15,000 or more, often exceeding or approaching average rural household income. There is a lack of data on direct and indirect costs."
+   },
+   "figures": [
+    {
+     "value": "NPR 15,000",
+     "unit": "lower end of the estimated monthly cost of hemodialysis",
+     "currency": "NPR",
+     "year": "as cited in a 2026 review",
+     "period": "per month",
+     "scope": "Nepal",
+     "method": "estimate"
+    }
+   ],
+   "method": "estimate",
+   "visibility": "uncovered",
+   "reading": "A worker's kidney disease becomes a recurring household bill at home, after the income from work abroad has stopped; the review finds these costs are not counted."
+  },
+  {
+   "id": "f-c-np-migrant-compensation",
+   "channel": "health",
+   "place": {
+    "country": "NP"
+   },
+   "first": "workers",
+   "lands": "households",
+   "ref": {
+    "source": "hx-a-nepal-migrants",
+    "terms": [
+     "Workers collapsing from heat illness often faced termination without medical care or compensation"
+    ],
+    "text": "A review of Nepali migrant workers' heat stress found that workers collapsing from heat illness often faced termination without medical care or compensation."
+   },
+   "method": "reported",
+   "visibility": "uncovered",
+   "reading": "When a job ends with the illness, the cost of care and lost income passes from the workplace abroad to the worker's family."
+  },
+  {
+   "id": "f-c-tn-caregiving",
+   "channel": "health",
+   "place": {
+    "country": "IN",
+    "area": "Tamil Nadu"
+   },
+   "first": "women",
+   "lands": "carers",
+   "ref": {
+    "source": "hx-c-tn-women",
+    "terms": [
+     "85% women exposed above the WBGT",
+     "independently predicted impaired household functioning, including reduced caregiving capacity"
+    ],
+    "text": "In a study of rural women in Tamil Nadu, with 85% women exposed above the WBGT threshold used, extreme heat exposure independently predicted impaired household functioning, including reduced caregiving capacity."
+   },
+   "figures": [
+    {
+     "value": "85%",
+     "unit": "share of women exposed above the study's WBGT threshold",
+     "year": "2026 (publication)",
+     "scope": "rural women in Tamil Nadu",
+     "method": "observed"
+    }
+   ],
+   "method": "observed",
+   "visibility": "uncovered",
+   "reading": "Heat reduces the unpaid care women give at home; that care is valued by no budget, so its loss is not counted either."
+  },
+  {
+   "id": "f-c-sea-attribution-gap",
+   "channel": "health",
+   "place": {
+    "country": "ASIA"
+   },
+   "first": "households",
+   "lands": null,
+   "ref": {
+    "source": "hx-c-sea-attribution",
+    "terms": [
+     "was associated with up to 8.61% of mortality in Bangkok",
+     "approximately 4.5% of global climate"
+    ],
+    "text": "A scoping review found that heat was associated with up to 8.61% of mortality in Bangkok, while Southeast Asia accounts for approximately 4.5% of global climate and health research output."
+   },
+   "figures": [
+    {
+     "value": "8.61%",
+     "unit": "highest share of mortality associated with heat in the studies reviewed",
+     "year": "as reviewed in 2026",
+     "scope": "Bangkok",
+     "method": "modelled"
+    },
+    {
+     "value": "4.5%",
+     "unit": "Southeast Asia's share of global climate and health research output",
+     "year": "as reviewed in 2026",
+     "scope": "Southeast Asia",
+     "method": "administrative"
+    }
+   ],
+   "method": "modelled",
+   "visibility": "uncovered",
+   "reading": "Harm that is not attributed to heat is hard to budget for or to finance; the region's evidence base is thin for its size."
+  },
+  {
+   "id": "f-c-world-health-plans",
+   "channel": "health",
+   "place": {
+    "country": "WORLD"
+   },
+   "first": "national",
+   "lands": null,
+   "ref": {
+    "source": "hx-d-burden-review",
+    "terms": [
+     "Only 27% of World Health Organization (WHO) member States report fully funded health adaptation plans"
+    ],
+    "text": "A 2026 systematic review reports that only 27% of World Health Organization (WHO) member States report fully funded health adaptation plans."
+   },
+   "figures": [
+    {
+     "value": "27%",
+     "unit": "share of WHO member States reporting fully funded health adaptation plans",
+     "year": "as reported in 2026",
+     "scope": "WHO member States",
+     "method": "administrative"
+    }
+   ],
+   "method": "administrative",
+   "visibility": "uncovered",
+   "reading": "Most health adaptation plans lack the money to carry them out, so the cost of heat's harm stays with health services and households."
+  },
+  {
+   "id": "f-c-sasia-age-burden",
+   "channel": "health",
+   "place": {
+    "country": "ASIA"
+   },
+   "first": "households",
+   "lands": "carers",
+   "ref": {
+    "source": "hx-c-sasia-burden",
+    "terms": [
+     "The population above 55 and below 5 years in South Asia and Southeast Asia experienced higher disease burden attributed to high temperature"
+    ],
+    "text": "The population above 55 and below 5 years in South Asia and Southeast Asia experienced higher disease burden attributed to high temperature, in an analysis of Global Burden of Disease estimates."
+   },
+   "method": "modelled",
+   "visibility": "studied",
+   "reading": "Heat's health burden falls most on young children and older people, whose care at home is often unpaid."
+  },
+  {
+   "id": "f-c-vn-rice-farmers",
+   "channel": "health",
+   "place": {
+    "country": "VN",
+    "area": "Ha Tinh province"
+   },
+   "first": "farmers",
+   "lands": "farmers",
+   "ref": {
+    "claim": "agri-heat/a-vn"
+   },
+   "figures": [
+    {
+     "value": "83.4%",
+     "unit": "share of rice farmers reporting at least one heat-related symptom",
+     "year": "2021 summer-autumn harvest",
+     "scope": "379 rice farmers in Ha Tinh province",
+     "method": "reported"
+    }
+   ],
+   "method": "reported",
+   "visibility": "studied",
+   "reading": "Illness at harvest time falls on farming households at the moment their income depends on working."
+  },
+  {
+   "id": "f-c-odisha-kidney",
+   "channel": "health",
+   "place": {
+    "country": "IN",
+    "area": "Bargarh district, Odisha"
+   },
+   "first": "farmers",
+   "lands": "households",
+   "ref": {
+    "claim": "agri-heat/a-bargarh"
+   },
+   "figures": [
+    {
+     "value": "63.3%",
+     "unit": "share of potential heat stress nephropathy cases who were farmers",
+     "year": "not stated in the claim",
+     "scope": "1,136 people screened in hotspot villages",
+     "method": "observed"
+    }
+   ],
+   "method": "observed",
+   "visibility": "studied",
+   "reading": "Long-term kidney disease is a lasting cost for farming households; the study does not show cause."
+  },
+  {
+   "id": "f-c-haryana-milk",
+   "channel": "food",
+   "place": {
+    "country": "IN",
+    "area": "Haryana"
+   },
+   "first": "farmers",
+   "lands": "farmers",
+   "ref": {
+    "source": "hx-c-haryana-milk",
+    "terms": [
+     "1,148 villages were surveyed",
+     "combined with elevated humidity",
+     "during July and August significantly reduce milk production",
+     "3.2 million tonnes of losses in milk, which is worth 2661 crore"
+    ],
+    "text": "In Haryana, where 1,148 villages were surveyed each year, high temperatures combined with elevated humidity during July and August significantly reduce milk production. The study cites an estimate for India of 3.2 million tonnes of losses in milk, which is worth 2661 crore."
+   },
+   "figures": [
+    {
+     "value": "3.2 million tonnes",
+     "unit": "milk lost to such stressors in India, as cited",
+     "year": "not stated in the cited sentence",
+     "scope": "India",
+     "method": "estimate"
+    },
+    {
+     "value": "2661 crore",
+     "unit": "value of that milk lost, in rupees, as cited",
+     "currency": "INR",
+     "year": "not stated in the cited sentence",
+     "scope": "India",
+     "method": "estimate"
+    }
+   ],
+   "method": "observed",
+   "visibility": "studied",
+   "reading": "Lost milk is lost income for dairy households, felt most in the hottest, most humid months."
+  },
+  {
+   "id": "f-c-bd-fish-losses",
+   "channel": "food",
+   "place": {
+    "country": "BD",
+    "area": "northeast Bangladesh"
+   },
+   "first": "farmers",
+   "lands": "farmers",
+   "ref": {
+    "source": "hx-c-bd-fish",
+    "terms": [
+     "incurred about 10% and 12% at the farmer and trader levels",
+     "including high temperatures",
+     "lack of storage facilities"
+    ],
+    "text": "In northeast Bangladesh, postharvest fish losses incurred about 10% and 12% at the farmer and trader levels, with causes including high temperatures and a lack of storage facilities, alongside handling and market problems."
+   },
+   "figures": [
+    {
+     "value": "about 10% and 12%",
+     "unit": "postharvest losses (physical, quality and market) at the farmer and trader levels, on average",
+     "year": "2026 (publication)",
+     "scope": "small-scale fish value chain in northeast Bangladesh",
+     "method": "reported"
+    }
+   ],
+   "method": "reported",
+   "visibility": "studied",
+   "reading": "Without cold storage, heat turns into spoiled fish and lower prices, a cost split between fish farmers and traders."
+  },
+  {
+   "id": "f-c-asia-rice-labour",
+   "channel": "food",
+   "place": {
+    "country": "ASIA"
+   },
+   "first": "farmers",
+   "lands": "farmers",
+   "ref": {
+    "source": "hx-c-asia-rice-labour",
+    "terms": [
+     "rice harvests across Asia",
+     "Limiting global warming to 1.5",
+     "prevents a clear reduction in labour capacity of 1% across all Asia and 2% across Southeast Asia",
+     "affecting the livelihoods of around 100 million people",
+     "rice labour is especially vulnerable in Indonesia, the Philippines, Bangladesh, and the Indian states of West Bengal and Kerala"
+    ],
+    "text": "For rice harvests across Asia, limiting global warming to 1.5 °C rather than 2.0 °C prevents a clear reduction in labour capacity of 1% across all Asia and 2% across Southeast Asia, affecting the livelihoods of around 100 million people; rice labour is especially vulnerable in Indonesia, the Philippines, Bangladesh, and the Indian states of West Bengal and Kerala."
+   },
+   "figures": [
+    {
+     "value": "1%",
+     "unit": "reduction in rice-harvest labour capacity avoided across Asia by limiting warming to 1.5 °C rather than 2.0 °C",
+     "year": "projection (CMIP6), published 2021",
+     "scope": "rice harvests across Asia",
+     "method": "modelled"
+    },
+    {
+     "value": "2%",
+     "unit": "the same, across Southeast Asia",
+     "year": "projection (CMIP6), published 2021",
+     "scope": "rice harvests across Southeast Asia",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "visibility": "studied",
+   "reading": "How much farm work heat takes away depends on how much warming is avoided; adaptation alone does not settle it."
+  },
+  {
+   "id": "f-c-wb-rice-bundles",
+   "channel": "food",
+   "place": {
+    "country": "IN",
+    "area": "West Bengal"
+   },
+   "first": "farmers",
+   "lands": "farmers",
+   "ref": {
+    "claim": "agri-heat/a-sahu"
+   },
+   "figures": [
+    {
+     "value": "about 5%",
+     "unit": "fall in bundles collected for each degree of WBGT above 26°C",
+     "year": "not stated in the claim",
+     "scope": "rice harvesters in West Bengal",
+     "method": "observed"
+    }
+   ],
+   "method": "observed",
+   "visibility": "studied",
+   "reading": "Slower harvesting in the heat means less output for harvesters, and less pay where they are paid by what they collect."
+  }
+ ]
+}
