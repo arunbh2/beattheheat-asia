@@ -10724,7 +10724,7 @@
   "changed": "2026-11-28"
  },
  "/actions/": {
-  "hash": "d5016022745310b3",
+  "hash": "99472df9cafbbdc6",
   "changed": "2026-11-29"
  },
  "/approach/": {
@@ -10988,47 +10988,51 @@
   "changed": "2026-11-26"
  },
  "/heat-assembly/": {
-  "hash": "3341ddd0d47f4ed3",
+  "hash": "460743ccfca26f62",
   "changed": "2026-11-29"
  },
  "/heat-economy/": {
-  "hash": "5d4512d352df77c9",
+  "hash": "12e93bec13687376",
   "changed": "2026-11-29"
  },
  "/heat-economy/businesses/": {
-  "hash": "b9b7883efc971929",
+  "hash": "967aa8107b3a68fd",
   "changed": "2026-11-29"
  },
  "/heat-economy/conditions/": {
-  "hash": "87d3c7e09f43ed33",
+  "hash": "fe4594a66a092334",
   "changed": "2026-11-29"
  },
  "/heat-economy/flows/": {
-  "hash": "a410be791da9b0d6",
+  "hash": "fd3873329c93638f",
   "changed": "2026-11-29"
  },
  "/heat-economy/money/": {
-  "hash": "cd39b6f460c40ffa",
+  "hash": "9180276dcc985f3a",
   "changed": "2026-11-29"
  },
  "/heat-economy/money/careers/": {
-  "hash": "5d7484aa18a8a324",
+  "hash": "61da353f59ab347d",
   "changed": "2026-11-29"
  },
  "/heat-economy/money/opportunities/": {
-  "hash": "fb3c66222f18d2e1",
+  "hash": "4b1424d23d4acd81",
   "changed": "2026-11-29"
  },
  "/heat-economy/opportunities/": {
-  "hash": "b8bafe99e00ed281",
+  "hash": "d445e02409fc184a",
   "changed": "2026-11-29"
  },
  "/heat-economy/where-costs-land/": {
-  "hash": "f6baa2f346174476",
+  "hash": "104a90e6ec0a7dd1",
   "changed": "2026-11-29"
  },
  "/heat-economy/who-keeps-it-running/": {
-  "hash": "d17d6e787fc505c7",
+  "hash": "2062f505706a0b7f",
+  "changed": "2026-11-29"
+ },
+ "/heat-economy/work-it-through/": {
+  "hash": "9fae8757d5735524",
   "changed": "2026-11-29"
  },
  "/heat-futures/": {
@@ -11040,7 +11044,7 @@
   "changed": "2026-10-01"
  },
  "/heat-network/": {
-  "hash": "7bf438b3869e49b3",
+  "hash": "9513c7d3f5fe89df",
   "changed": "2026-11-29"
  },
  "/heat-tools/": {
@@ -11204,7 +11208,7 @@
   "changed": "2026-11-26"
  },
  "/live-through-a-heatwave/": {
-  "hash": "dbd56be3f30fa5b9",
+  "hash": "db7052abd70b7910",
   "changed": "2026-11-29"
  },
  "/living-knowledge/": {
@@ -12072,7 +12076,7 @@
   "changed": "2026-11-19"
  },
  "/signals/": {
-  "hash": "141f9cd20996427e",
+  "hash": "cea3227dd0f10a64",
   "changed": "2026-11-29"
  },
  "/signals/all/": {

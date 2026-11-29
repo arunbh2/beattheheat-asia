@@ -17,8 +17,8 @@
       const r = H.rest(vals(form));
       if (!r.ok) { out.innerHTML = `<p>${T("restEmpty", "Enter pay, hours worked and minutes of rest an hour to see who carries the cost.")}</p>`; return; }
       out.innerHTML = `<p><b>${fmt(r.share)}%</b> of each working hour is rest: about <b>${fmt(r.restHours)}</b> hours a day, worth <b>${fmt(r.perDay)}</b> of a day's pay${r.season != null ? `, or <b>${fmt(r.season)}</b> over the days entered` : ""}.</p>
-        <table class="fo-table"><thead><tr><th scope="col">How rest is treated</th><th scope="col">The worker carries</th><th scope="col">The employer carries</th></tr></thead><tbody>
-        ${r.arrangements.map(a => `<tr><th scope="row">${T("arr_" + a.id, a.id)}</th><td>${fmt(a.worker)}</td><td>${fmt(a.employer)}</td></tr>`).join("")}</tbody></table>
+        <div class="fo-tablewrap" role="region" aria-label="Result" tabindex="0"><table class="fo-table"><thead><tr><th scope="col">How rest is treated</th><th scope="col">The worker carries</th><th scope="col">The employer carries</th></tr></thead><tbody>
+        ${r.arrangements.map(a => `<tr><th scope="row">${T("arr_" + a.id, a.id)}</th><td>${fmt(a.worker)}</td><td>${fmt(a.employer)}</td></tr>`).join("")}</tbody></table></div>
         <p class="sol-caveat">${T("restNote", "Per day, in the currency you entered. A comparison of arrangements, not a recommendation.")}</p>`;
     },
     household(form, out) {
@@ -36,10 +36,10 @@
     employer(form, out) {
       const r = H.employer(vals(form));
       if (!r.ok) { out.innerHTML = `<p>${T("empEmpty", "Enter the costs of heat you already carry, and the costs of the measures you are weighing.")}</p>`; return; }
-      out.innerHTML = `<table class="fo-table"><thead><tr><th scope="col">Costs of heat already carried, a year</th><th scope="col">Amount</th></tr></thead><tbody>
+      out.innerHTML = `<div class="fo-tablewrap" role="region" aria-label="Result" tabindex="0"><table class="fo-table"><thead><tr><th scope="col">Costs of heat already carried, a year</th><th scope="col">Amount</th></tr></thead><tbody>
         <tr><th scope="row">Absence</th><td>${fmt(r.carried.absence)}</td></tr><tr><th scope="row">Replacing workers who leave</th><td>${fmt(r.carried.turnover)}</td></tr>
         <tr><th scope="row">Defects and rework</th><td>${fmt(r.carried.defects)}</td></tr><tr><th scope="row">Overtime to catch up</th><td>${fmt(r.carried.overtime)}</td></tr>
-        <tr><th scope="row"><b>In all</b></th><td><b>${fmt(r.carriedYear)}</b></td></tr></tbody></table>
+        <tr><th scope="row"><b>In all</b></th><td><b>${fmt(r.carriedYear)}</b></td></tr></tbody></table></div>
         <p>Measures: <b>${fmt(r.measures.once)}</b> one-time and <b>${fmt(r.measures.yearly)}</b> a year.</p>
         <p class="sol-caveat">${T("empNote", "Your own figures side by side. No return is calculated, and costs workers carry outside the workplace are not counted here.")}</p>`;
     }

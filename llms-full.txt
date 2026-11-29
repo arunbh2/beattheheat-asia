@@ -9515,6 +9515,30 @@ Each row is Common Shade's reading of the evidence beside it: flows from Where h
 - Heat-ready health systems: Decides: National governments; Acts: National governments; Pays to build: National governments, Funders and development partners; Pays to keep it running: National governments; Maintains: National governments; Benefits: Households. Running costs are named only in part. Common Shade's reading: A national estimate of need, to be met from public budgets and international climate funds.
 
 
+## Work it through
+
+Five ways to put your own figures beside the questions on these pages: what rest costs and who carries it, a household's hot season, what a heat plan costs to run, the costs an employer already carries, and the routes money can take.
+
+https://beattheheat.asia/heat-economy/work-it-through/
+
+Each tool works only on the figures you type, in whatever currency you use; none holds a default figure, converts money or recommends an arrangement. Your entries stay in this browser and are sent nowhere. Without JavaScript, the forms print as a worksheet.
+
+The tools add up the figures you enter; they predict nothing about heat, health or earnings, and a sum here is not an estimate of anyone's real costs.
+
+### Ways to pay
+
+The routes money can take to pay for protection, each with what it needs, who carries the risk if it falls short, and an example from the checked records where one exists. Common Shade's summary of the routes; there is no fit score.
+
+- A public budget line. Needs: A line in the annual budget of the body that runs the protection, renewed each year. Risk if it falls short: The public body, and the people who lose the protection if the line is cut. When money arrives: Each budget year. Checked example: Bangkok, Thailand (https://beattheheat.asia/heat-economy/where-costs-land/#f-bkk-public-goods); Bangkok, Thailand (https://beattheheat.asia/heat-economy/where-costs-land/#f-bkk-plan-cost).
+- Disaster and contingency funds. Needs: Rules that let the fund pay for heat, and a way for local offices to draw on it. Risk if it falls short: The fund's owner; the money may arrive only once a hazard is declared. When money arrives: Before a season where rules allow, or after an alert. Checked example: Kerala, India (https://beattheheat.asia/heat-economy/where-costs-land/#f-in-disaster-funds).
+- National funds for local governments. Needs: An application that fits the fund's rules, and capacity to prepare it. Risk if it falls short: The local government, if the grant ends before the protection does. When money arrives: Grant cycles of a few years. Checked example: Thailand (https://beattheheat.asia/heat-economy/where-costs-land/#f-th-envfund).
+- International climate funds. Needs: A project prepared to the fund's standards, often through a national body. Risk if it falls short: The national government and implementing partners. When money arrives: Project cycles, often slow to start. Checked example: Bangladesh (https://beattheheat.asia/heat-economy/where-costs-land/#f-bd-health-adaptation); Worldwide (https://beattheheat.asia/heat-economy/where-costs-land/#f-world-adaptation-finance).
+- Development partners and NGOs. Needs: A partner whose priorities match, and a plan for what happens when the project ends. Risk if it falls short: The city or community, when partner money ends. When money arrives: Project by project. Checked example: Narayanganj, Bangladesh (https://beattheheat.asia/heat-economy/where-costs-land/#f-bd-narayanganj).
+- Social protection. Needs: A programme that reaches the people affected, and a rule that counts heat. Risk if it falls short: Households, where the programme does not reach them or pays too late. When money arrives: On the programme's schedule, or after a trigger. Checked example: Who could help a household through a hot season (https://beattheheat.asia/social-protection/).
+- Insurance and pre-arranged payouts. Needs: A trigger that matches the harm, data to measure it, and someone to pay the premium. Risk if it falls short: People whose losses the trigger does not catch (basis risk). When money arrives: Days to weeks after a trigger. Checked example: Paying when heat strikes (https://beattheheat.asia/paying-when-heat-strikes/).
+- Employers and buyers. Needs: An agreement on who pays for rest, water and cooling, and checks that it happens. Risk if it falls short: Workers, where costs are passed down the value chain. When money arrives: In contracts and wages. Checked example: Who keeps it running: cooling inside factories (https://beattheheat.asia/heat-economy/who-keeps-it-running/#p-factory-cooling).
+
+
 ## The Heat Assembly
 
 https://beattheheat.asia/heat-assembly/

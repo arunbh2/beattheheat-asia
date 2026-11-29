@@ -86,10 +86,46 @@ function ledgerMd(SITE) {
   return [`## ${L.title}`, "", L.lede, "", `${SITE}/heat-economy/who-keeps-it-running/`, "", L.how, "",
     ...P.map(p => `- ${p.label}: ${Object.entries(M.ROLE).map(([k, l]) => `${l}: ${(p.na || []).includes(k) ? "not applicable" : who(p.roles[k])}`).join("; ")}. ${M.RUNNING[p.running_payer]}.${p.split ? ` Where roles differ: ${p.split}` : ""} Common Shade's reading: ${p.reading}`), ""].join("\n");
 }
+// "Work it through" (/heat-economy/work-it-through/): the decision tools, Phase 4. The routes table cites checked flows
+// as examples; everything else on the page is the reader's own figures, computed by heat-economy/tools-core.js.
+const ROUTES = [
+  { id: "budget", label: "A public budget line", needs: "A line in the annual budget of the body that runs the protection, renewed each year", risk: "The public body, and the people who lose the protection if the line is cut", when: "Each budget year", ex: ["f-bkk-public-goods", "f-bkk-plan-cost"] },
+  { id: "disaster", label: "Disaster and contingency funds", needs: "Rules that let the fund pay for heat, and a way for local offices to draw on it", risk: "The fund's owner; the money may arrive only once a hazard is declared", when: "Before a season where rules allow, or after an alert", ex: ["f-in-disaster-funds"] },
+  { id: "transfer", label: "National funds for local governments", needs: "An application that fits the fund's rules, and capacity to prepare it", risk: "The local government, if the grant ends before the protection does", when: "Grant cycles of a few years", ex: ["f-th-envfund"] },
+  { id: "climate", label: "International climate funds", needs: "A project prepared to the fund's standards, often through a national body", risk: "The national government and implementing partners", when: "Project cycles, often slow to start", ex: ["f-bd-health-adaptation", "f-world-adaptation-finance"] },
+  { id: "partners", label: "Development partners and NGOs", needs: "A partner whose priorities match, and a plan for what happens when the project ends", risk: "The city or community, when partner money ends", when: "Project by project", ex: ["f-bd-narayanganj"] },
+  { id: "social", label: "Social protection", needs: "A programme that reaches the people affected, and a rule that counts heat", risk: "Households, where the programme does not reach them or pays too late", when: "On the programme's schedule, or after a trigger", ex: [], see: ["/social-protection/", "Who could help a household through a hot season"] },
+  { id: "insurance", label: "Insurance and pre-arranged payouts", needs: "A trigger that matches the harm, data to measure it, and someone to pay the premium", risk: "People whose losses the trigger does not catch (basis risk)", when: "Days to weeks after a trigger", ex: [], see: ["/paying-when-heat-strikes/", "Paying when heat strikes"] },
+  { id: "employer", label: "Employers and buyers", needs: "An agreement on who pays for rest, water and cooling, and checks that it happens", risk: "Workers, where costs are passed down the value chain", when: "In contracts and wages", ex: [], see: ["/heat-economy/who-keeps-it-running/#p-factory-cooling", "Who keeps it running: cooling inside factories"] }
+];
+function toolsBody(esc) {
+  const X = T.tools, F = M.load().public, byId = Object.fromEntries(F.map(f => [f.id, f]));
+  const field = (k, l) => `<label class="hx-f"><span>${esc(l)}</span><input name="${esc(k)}" inputmode="decimal" autocomplete="off"></label>`;
+  const tool = (id, h, lede, inner) => `<section class="cty-s hx-tool" aria-labelledby="hx-${id}-h"><h2 id="hx-${id}-h">${esc(h)}</h2><p class="he-intro">${esc(lede)}</p>
+        <form class="cs-card hx-form" data-tool="${id}" novalidate>${inner}<p class="hx-actions"><button type="button" class="hx-btn" data-clear>${esc(X.clear)}</button></p></form>
+        <div class="cs-card hx-out" data-out="${id}"><p class="sol-caveat">${esc(X.limits)}</p></div></section>`;
+  const planRow = `<div class="hx-row" data-row>${X.plan.cols.map(([k, l]) => `<label class="hx-f"><span>${esc(l)}</span><input name="${esc(k)}"${k === "once" || k === "yearly" ? ' inputmode="decimal"' : ""} autocomplete="off"></label>`).join("")}</div>`;
+  const ex = r => [...r.ex.filter(id => byId[id]).map(id => `<a href="/heat-economy/where-costs-land/#${esc(id)}">${esc(M.placeLabel(byId[id].place))}</a>`), ...(r.see ? [`<a href="${esc(r.see[0])}">${esc(r.see[1])}</a>`] : [])].join("; ") || "No checked example in these records yet";
+  return `
+      <section class="cty-s"><p class="he-intro">${esc(X.how)}</p><p class="hx-actions"><button type="button" class="hx-btn" data-print hidden>${esc(X.print)}</button></p></section>
+      ${tool("rest", X.rest.h, X.rest.lede, X.rest.f.map(([k, l]) => field(k, l)).join(""))}
+      ${tool("household", X.household.h, X.household.lede, X.household.f.map(([k, l]) => field(k, l)).join(""))}
+      ${tool("plan", X.plan.h, X.plan.lede, planRow.repeat(4) + `<p class="hx-actions"><button type="button" class="hx-btn" data-addrow>${esc(X.addrow)}</button></p>`)}
+      ${tool("employer", X.employer.h, X.employer.lede, X.employer.f.map(([k, l]) => field(k, l)).join(""))}
+      <section class="cty-s" aria-labelledby="hx-routes-h"><h2 id="hx-routes-h">${esc(X.routes.h)}</h2><p class="he-intro">${esc(X.routes.lede)}</p>
+        <div class="fo-tablewrap" role="region" aria-label="${esc(X.routes.h)}" tabindex="0"><table class="fo-table"><thead><tr>${X.routes.cols.map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead>
+        <tbody>${ROUTES.map(r => `<tr id="route-${r.id}"><th scope="row">${esc(r.label)}</th><td>${esc(r.needs)}</td><td>${esc(r.risk)}</td><td>${esc(r.when)}</td><td>${ex(r)}</td></tr>`).join("")}</tbody></table></div>
+        <p class="sol-caveat">${esc(T.editorial)} <a href="/heat-economy/who-keeps-it-running/">Who keeps it running</a> · <a href="/heat-economy/where-costs-land/">Where heat's costs land</a></p></section>`;
+}
+function toolsMd(SITE) {
+  const X = T.tools, F = Object.fromEntries(M.load().public.map(f => [f.id, f]));
+  return [`## ${X.title}`, "", X.lede, "", `${SITE}/heat-economy/work-it-through/`, "", X.how, "", X.limits, "", `### ${X.routes.h}`, "", X.routes.lede, "",
+    ...ROUTES.map(r => `- ${r.label}. Needs: ${r.needs}. Risk if it falls short: ${r.risk}. When money arrives: ${r.when}. Checked example: ${[...r.ex.filter(id => F[id]).map(id => `${M.placeLabel(F[id].place)} (${SITE}/heat-economy/where-costs-land/#${id})`), ...(r.see ? [`${r.see[1]} (${SITE}${r.see[0]})`] : [])].join("; ") || "none in these records yet"}.`), ""].join("\n");
+}
 function md(SITE) {
   const m = M.load(), P = m.public, v = M.views(P);
   return [`## ${T.title}`, "", T.lede, "", `${SITE}/heat-economy/where-costs-land/`, "", T.how, "", ...T.limits.map(l => `- ${l}`), "",
     ...v.byChannel.filter(c => c.flows.length).flatMap(c => [`### ${c.label}`, "", ...c.flows.map(f => `- ${M.placeLabel(f.place)}: ${f.evidence.text}${(f.figures || []).length ? ` Figures: ${f.figures.map(g => `${g.value} (${g.unit}; ${g.year}${g.period ? `, ${g.period}` : ""}; ${g.scope}; ${M.METHOD[g.method].toLowerCase()})`).join("; ")}.` : ""} First falls on: ${f.first ? M.ACTOR[f.first].label : T.record.unstated}; ends up with: ${f.lands ? M.ACTOR[f.lands].label : T.record.unstated}; ${M.VISIBILITY[f.visibility].label.toLowerCase()} (Common Shade's reading: ${f.reading}) Source: ${f.evidence.sources.map(s => `${s.label} ${s.url}`).join("; ")}`), ""]),
     ...(v.empty.length ? [`${T.channels.none} ${v.empty.join(", ")}. ${T.channels.noneNote}`, ""] : [])].join("\n");
 }
-module.exports = { body, md, ledgerBody, ledgerMd };
+module.exports = { body, md, ledgerBody, ledgerMd, toolsBody, toolsMd, ROUTES };
