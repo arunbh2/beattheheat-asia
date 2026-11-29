@@ -7417,6 +7417,27 @@
     }
    ],
    "public": true
+  },
+  {
+   "id": "ev-microinsurance-review",
+   "subject": "Index-based microinsurance in development finance (global review)",
+   "design": "Critical review",
+   "comparator": "not applicable",
+   "outcomes": "Basis risk and the role of data resolution",
+   "findings": "Spatial basis risk arises when a plot is far from the weather station that measures the index, and satellite-based indices remain limited by the spatial resolution of the images.",
+   "independence": "independent",
+   "limits": "A review of programme documents and literature, not a measured outcome study.",
+   "claims": [
+    {
+     "text": "Spatial basis risk arises where a plot is too far from the weather station where the index is measured, and basis risk can be influenced by the spatial resolution of satellite images.",
+     "source": "hi-b-microinsurance-review",
+     "terms": [
+      "where a plot of land is too far from the physical weather station where a given weather index is measured",
+      "can be influenced by the spatial resolution of the satellite images"
+     ]
+    }
+   ],
+   "public": true
   }
  ]
 }

@@ -268,7 +268,7 @@ Whether a dataset is fit to settle a contract depends on more than availability;
 - In the Laghu Fasal Kawach wording, IMD gridded temperature data use a 0.5 by 0.5 degree grid, and the high temperature cover works on daily actual maximum temperature. ([Laghu Fasal Kawach Micro-Insurance Product: policy wording (UIN IRDAN126MP0001V01202122), Agriculture Insurance Company of India, as filed on the IRDAI website, 2022](https://irdai.gov.in/documents/37343/993134/IRDAN126MP0001V01202122.pdf/983e1d29-6b0b-c8a2-696c-0fbc5741fbc6?version=1.1&t=1668849585934&download=true))
 - The wording lets the term sheet name a reference weather station, an automated weather station or IMD gridded data as the source of weather data. ([Laghu Fasal Kawach Micro-Insurance Product: policy wording (UIN IRDAN126MP0001V01202122), Agriculture Insurance Company of India, as filed on the IRDAI website, 2022](https://irdai.gov.in/documents/37343/993134/IRDAN126MP0001V01202122.pdf/983e1d29-6b0b-c8a2-696c-0fbc5741fbc6?version=1.1&t=1668849585934&download=true))
 
-## Evaluations 3
+## Evaluations 4
 
 Independent studies read so far. None found yet evaluates a heat product in the region; these speak to demand, gender and basis risk in other index insurance.
 
@@ -324,6 +324,22 @@ Independent studies read so far. None found yet evaluates a heat product in the 
 
 - The study surveyed 433 male and female farmers on a climate-vulnerable coastal island in Bangladesh. ([The influence of gender and product design on farmers' preferences for weather-indexed crop insurance, Global Environmental Change, 2016](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4862443/fullTextXML))
 - Trust in insurance institutions and financial literacy were the key factors behind different preferences between men and women, and bundled insurance with savings did not interest women. ([The influence of gender and product design on farmers' preferences for weather-indexed crop insurance, Global Environmental Change, 2016](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4862443/fullTextXML))
+
+- Index-based microinsurance in development finance (global review)
+
+**Design**: Critical review
+
+**Comparison**: not applicable
+
+**Outcomes measured**: Basis risk and the role of data resolution
+
+**Findings**: Spatial basis risk arises when a plot is far from the weather station that measures the index, and satellite-based indices remain limited by the spatial resolution of the images.
+
+**Independence**: independent
+
+**Limits**: A review of programme documents and literature, not a measured outcome study.
+
+- Spatial basis risk arises where a plot is too far from the weather station where the index is measured, and basis risk can be influenced by the spatial resolution of satellite images. ([Waiting for the market? Microinsurance and development as anticipatory marketization, Environment and Planning A, 2022](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9207985/fullTextXML))
 
 Common Shade's summary of the documented record, not a recommendation of any product, provider or arrangement.
 

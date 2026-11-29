@@ -98,7 +98,7 @@ Every step can delay or block a payment. A payout approved by an insurer is not 
 
 47 product versions: 26 direct extreme-heat insurance, 16 adjacent climate insurance or risk transfer, and 4 proposed concepts. By status: 14 active, 1 pilot, 1 paused, 12 ended, 14 unclear.
 
-[See every product record](https://beattheheat.asia/paying-when-heat-strikes/insurance/products/) · [Compare documented designs](https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#compare) · [Organisations, rules, data and evaluations](https://beattheheat.asia/paying-when-heat-strikes/insurance/evidence/) (23 organisations, 3 rules, 3 datasets, 3 evaluations checked so far) · [How this was researched, and the gaps](https://beattheheat.asia/paying-when-heat-strikes/insurance/method/)
+[See every product record](https://beattheheat.asia/paying-when-heat-strikes/insurance/products/) · [Compare documented designs](https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#compare) · [Organisations, rules, data and evaluations](https://beattheheat.asia/paying-when-heat-strikes/insurance/evidence/) (23 organisations, 3 rules, 3 datasets, 4 evaluations checked so far) · [How this was researched, and the gaps](https://beattheheat.asia/paying-when-heat-strikes/insurance/method/)
 
 Common Shade's summary of the documented record, not a recommendation of any product, provider or arrangement.
 
