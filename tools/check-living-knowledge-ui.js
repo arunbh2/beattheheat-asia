@@ -24,7 +24,7 @@ let bad = 0; const ok = (c, m) => { console.log(c ? "  ok  " : "  FAIL", m); if 
     await p.fill("[data-f=q]", "zzzz-nothing"); await p.waitForTimeout(30);
     ok(await p.isVisible("[data-none]"), `${width}px: an empty result says so and points to the gaps`);
     await p.click("[data-reset]");
-    ok((await shown(p)).length === all.length && !/\?/.test(p.url()), `${width}px: Clear filters restores every practice`);
+    const after = (await shown(p)).length; ok((after === all.length || after === data.length) && !/\?/.test(p.url()), `${width}px: Clear filters restores every practice (the first page, or all once cards.json has loaded)`);
     // keyboard: the search box takes focus with a visible outline
     await p.focus("[data-f=q]"); const outline = await p.evaluate(() => getComputedStyle(document.activeElement).outlineStyle + "|" + getComputedStyle(document.activeElement).boxShadow);
     ok(outline !== "none|none", `${width}px: the search box shows focus`);

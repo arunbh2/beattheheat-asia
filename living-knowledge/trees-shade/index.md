@@ -145,6 +145,24 @@ Common Shade's comparison of the two records' own fields and sources.
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Analogue [Tree shade, airflow and water for mothers and newborns in coastal Kilifi](https://beattheheat.asia/living-knowledge/kilifi-mothers-shade/)
+**What matches:** Both rest on shade from trees near the home as one of the few cooling options households have.
+
+**What differs:** In coastal Kilifi, the source follows pregnant and postpartum women and newborns; the Asian record concerns trees and shade more generally. Kilifi's sources name scarce trees, short water and malaria risk when people move outdoors at night.
+
+**Test first:** Ask who can use shade near the home at which hours, and what happens at night, before relying on shade alone.
+
+Common Shade's comparison of the two records' own fields and sources.
+
+- Analogue [Moving from shade to shade through the day: pregnancy in the hot season in rural Burkina Faso](https://beattheheat.asia/living-knowledge/delga-shadow-to-shadow/)
+**What matches:** Both rest on shade from trees near the home during the hottest hours.
+
+**What differs:** In rural Burkina Faso, a pregnant woman describes following the shade through the day, with very little electricity to fall back on; in Dalkhola and Jodhpur district the sources describe trees as a main way of coping, and note trees being lost. Neither source measures people's heat exposure in the shade.
+
+**Test first:** Ask who can stay in shade through the day, and what happens at night, before relying on trees alone.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Measure shade temperatures where people rest and work.

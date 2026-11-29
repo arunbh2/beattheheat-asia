@@ -25,5 +25,13 @@ One idea, many placesA family groups local versions of one idea so places can le
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Analogue [Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia](https://beattheheat.asia/living-knowledge/gambia-farm-shade/) and [Resting in tree shade at West Bengal brickfields, and who gets to rest after work](https://beattheheat.asia/living-knowledge/brickfield-rest/)**What matches:** Both describe resting in tree shade during hard outdoor work, and both find that rest costs output and that women carry household work as well.
+
+**What differs:** Pregnant subsistence farmers in The Gambia, often working in groups; brickfield workers in West Bengal paid by output. In The Gambia, older women and women with a co-wife to share housework had more room to rest.
+
+**Test first:** Ask who loses income when someone rests, and who takes over household work, before advising rest breaks.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ---
 Human edition: https://beattheheat.asia/living-knowledge/family/rest-breaks/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

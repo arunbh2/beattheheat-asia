@@ -38,7 +38,7 @@ if (exists("living-knowledge/index.html")) {
   ok(m.held.every(p => !llms.includes(`/living-knowledge/${p.id}/`)), "no held-back practice is in llms-full.txt");
   ok(json.practices.every(p => p.claims.every(c => m.byClaim[c.id] && m.byClaim[c.id].confirmed)), "the public JSON carries only confirmed claims");
   ok(json.practices.every(p => p.rights && p.rights.reuse) && json.sources.every(s => "licence" in s), "rights and source licences travel with the export");
-  ok(P.every(p => html.includes(`id="p-${p.id}"`)), "every public practice is on the browse page, so it works without JavaScript");
+  ok(P.every(p => html.includes(`id="p-${p.id}"`) || (html.includes('class="lk-index"') && html.includes(`href="/living-knowledge/${p.id}/"`))), "every public practice is on the browse page, as a card or (beyond the first page) in its index, so it works without JavaScript");
   ok(P.every(p => { const d = read(`living-knowledge/${p.id}/index.html`); return d.includes("What makes this possible?") && d.includes("What can I do with this?") && d.includes(C.STAKE[0][1]) && d.includes("Common Shade's suggestion"); }), "every record page has the enabling-conditions panel and labelled stakeholder guidance for all nine groups");
   ok(P.every(p => read(`living-knowledge/${p.id}/index.html`).includes("Requires local assessment")), "every record says use elsewhere requires local assessment");
   ok(P.every(p => { const d = read(`living-knowledge/${p.id}/index.html`); return d.includes("Sources last read by the check") && d.includes("Evidence last reviewed by a person") && d.includes("Community review"); }), "every record keeps source-check, review and community-review dates apart");

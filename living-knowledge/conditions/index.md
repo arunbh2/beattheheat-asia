@@ -53,6 +53,14 @@ In the site's equity taxonomy: [Water, sanitation and privacy](https://beatthehe
 
 [Light wells and open windows in Colombo's low-income high-rises, closed for privacy](https://beattheheat.asia/living-knowledge/colombo-lightwells-privacy/) · Practice documented in Sri Lanka · Community-reported practice. From claim: Residents close windows for privacy and use fans and lights for light and ventilation; windows facing corridors give up natural light and airflow in exchange for security and privacy.
 
+- Women and girls The source names what lets this group use itWomen could protect themselves and their babies better when partners and mothers-in-law shared water collection, housework and childcare.
+
+[Tree shade, airflow and water for mothers and newborns in coastal Kilifi](https://beattheheat.asia/living-knowledge/kilifi-mothers-shade/) · Practice documented in Kenya · An author's interpretation, not evidence. From claim: Women were better able to protect themselves and their infants when male partners and mothers-in-law shared water collection, household work and childcare.
+
+- Women and girls The source shows limits for this groupHeat-related illness among women bakers was linked with no cold drinking water and inadequate rest breaks.
+
+[Cold drinking water and rest for women baking injera on clay griddles in Addis Ababa](https://beattheheat.asia/living-knowledge/injera-bakers-rest/) · Practice documented in Ethiopia · Modelled performance. From claim: Lack of cold drinking water and inadequate rest breaks were associated with heat-related illness.
+
 ## Income that does not stop when people protect themselves
 
 In the site's equity taxonomy: [Earnings protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
@@ -73,6 +81,14 @@ In the site's equity taxonomy: [Earnings protection](https://beattheheat.asia/he
 
 [Shade breaks, water and head cloths among Nepal's outdoor workers](https://beattheheat.asia/living-knowledge/nepal-worker-shade/) · Practice documented in Nepal · Community-reported practice. From claim: Daily wage earners in particular struggled to take breaks or modify work hours because of economic constraints; a participant said that without a day's work there is no food in the evening.
 
+- People in slums and informal settlements The source shows limits for this groupIn Umlazi, residents said the cost of paint may put cool roofs out of reach of those most in need, since most people were unemployed.
+
+[White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up](https://beattheheat.asia/living-knowledge/cool-roof-views-africa/) · Practice documented in Burkina Faso, South Africa · Community-reported practice. From claim: Umlazi participants felt the current cost of paint may make the intervention inaccessible to those most in need of it, as most people were unemployed.
+
+- Women and girls The source shows limits for this groupIncome lost by working less was not often replaced, a significant cost for women and their families.
+
+[Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia](https://beattheheat.asia/living-knowledge/gambia-farm-shade/) · Practice documented in The Gambia · An author's interpretation, not evidence. From claim: Income lost was not often replaced by other means.
+
 ## Time and a place to rest at work
 
 In the site's equity taxonomy: [Work-rest coverage](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
@@ -89,6 +105,14 @@ In the site's equity taxonomy: [Work-rest coverage](https://beattheheat.asia/hea
 
 [Resting in tree shade at West Bengal brickfields, and who gets to rest after work](https://beattheheat.asia/living-knowledge/brickfield-rest/) · Practice documented in India · Observed in the field. From claim: In three brickfields in West Bengal, workers worked until they were fully exhausted and only then rested for 10 to 15 minutes in the shade of trees; as heat rose they slowed their working speed, which cut productivity.
 
+- Women and girls The source shows limits for this groupCollective work, where everyone is expected to contribute equally, limited women's ability to pace themselves.
+
+[Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia](https://beattheheat.asia/living-knowledge/gambia-farm-shade/) · Practice documented in The Gambia · An author's interpretation, not evidence. From claim: Collective work, where all members are expected to contribute equally, limited some women's ability to pace themselves.
+
+- Women and girls The source shows limits for this groupHeat-related illness among women bakers was linked with no cold drinking water and inadequate rest breaks.
+
+[Cold drinking water and rest for women baking injera on clay griddles in Addis Ababa](https://beattheheat.asia/living-knowledge/injera-bakers-rest/) · Practice documented in Ethiopia · Modelled performance. From claim: Lack of cold drinking water and inadequate rest breaks were associated with heat-related illness.
+
 ## Secure tenure, or changes a household can take with it
 
 In the site's equity taxonomy: [Tenant protections](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
@@ -96,6 +120,10 @@ In the site's equity taxonomy: [Tenant protections](https://beattheheat.asia/hea
 - People in slums and informal settlements The source names what lets this group use itThe Ahmedabad slum study notes that these roofs need no legal sanction and can be taken down and moved, which protects the investment of households without secure tenure.
 
 [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://beattheheat.asia/living-knowledge/plan-light-roofs/) · Practice documented in India · An author's interpretation, not evidence. From claim: The authors note these roofs need no legal sanction and are easily dismantled and installed elsewhere, which safeguards the investment of the urban poor.
+
+- People in slums and informal settlements The source shows limits for this groupResidents asked whether a coating would suit informal homes that lack traditional roofs.
+
+[White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up](https://beattheheat.asia/living-knowledge/cool-roof-views-africa/) · Practice documented in Burkina Faso, South Africa · Community-reported practice. From claim: Umlazi participants questioned whether cool roofs would suit existing informal housing structures lacking traditional roofs.
 
 ## Who does the household work and care
 
@@ -110,6 +138,18 @@ In the site's equity taxonomy: [Tenant protections](https://beattheheat.asia/hea
 - Women and girls The source shows this group using itA mother described making lemonade for her children after school; the work of preparing drinks is described as hers.
 
 [Lemonade and lassi in a Karachi squatter settlement](https://beattheheat.asia/living-knowledge/karachi-lemonade-lassi/) · Practice documented in Pakistan · Community-reported practice. From claim: A mother described making lemonade for her children once they are back home from school.
+
+- Women and girls The source shows limits for this groupExpectations about modesty, women's domestic workloads and newborn care limited how women could cool themselves.
+
+[Tree shade, airflow and water for mothers and newborns in coastal Kilifi](https://beattheheat.asia/living-knowledge/kilifi-mothers-shade/) · Practice documented in Kenya · An author's interpretation, not evidence. From claim: Expectations about modesty, women's domestic workloads and appropriate newborn care constrained women's coping.
+
+- Women and girls The source names what lets this group use itWomen could protect themselves and their babies better when partners and mothers-in-law shared water collection, housework and childcare.
+
+[Tree shade, airflow and water for mothers and newborns in coastal Kilifi](https://beattheheat.asia/living-knowledge/kilifi-mothers-shade/) · Practice documented in Kenya · An author's interpretation, not evidence. From claim: Women were better able to protect themselves and their infants when male partners and mothers-in-law shared water collection, household work and childcare.
+
+- Women and girls The source names what lets this group use itA woman who split household duties with her co-wife had more time to rest during pregnancy.
+
+[Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia](https://beattheheat.asia/living-knowledge/gambia-farm-shade/) · Practice documented in The Gambia · Community-reported practice. From claim: One woman was able to split household duties with her co-wife, giving her more time for rest during pregnancy.
 
 ## Hearing about heat in time
 
@@ -174,6 +214,30 @@ Each cell names the practices whose sources tie that group to that condition. An
 - Women and girls The source shows limits for this groupWomen reported drinking less water each day than men and carried a greater heat stress and dehydration burden; the source does not say why.
 
 [Drinking water through the working day in Sri Lanka's dry-zone farming villages](https://beattheheat.asia/living-knowledge/lk-dryzone-water/) · Practice documented in Sri Lanka · Community-reported practice. From claim: In farming villages of North Central Province, women reported lower daily water intake than men, and the authors found a greater heat stress and dehydration burden among women.
+
+- Older people The source shows limits for this groupResidents said some older people might believe that white roofs attract death.
+
+[White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up](https://beattheheat.asia/living-knowledge/cool-roof-views-africa/) · Practice documented in Burkina Faso, South Africa · Community-reported practice. From claim: Participants raised concerns that some older people might believe that white roofs attract death.
+
+- Women and girls The source shows this group using itPregnant and postpartum women rest on mats under trees because rooms are too hot.
+
+[Tree shade, airflow and water for mothers and newborns in coastal Kilifi](https://beattheheat.asia/living-knowledge/kilifi-mothers-shade/) · Practice documented in Kenya · Community-reported practice. From claim: A woman said she takes her mat and rests under a tree because inside the house the body feels as if it is burning.
+
+- Children and infants The source shows this group using itMothers-in-law advised keeping babies in shaded outdoor spaces in hot weather.
+
+[Tree shade, airflow and water for mothers and newborns in coastal Kilifi](https://beattheheat.asia/living-knowledge/kilifi-mothers-shade/) · Practice documented in Kenya · Community-reported practice. From claim: Mothers-in-law reinforced the practice of keeping babies in shaded outdoor areas during hot weather.
+
+- Women and girls The source shows this group using itA pregnant woman described moving from shadow to shadow through the day.
+
+[Moving from shade to shade through the day: pregnancy in the hot season in rural Burkina Faso](https://beattheheat.asia/living-knowledge/delga-shadow-to-shadow/) · Practice documented in Burkina Faso · Community-reported practice. From claim: A pregnant woman said that during the day she moves from shadow to shadow until evening, and that at night she cannot sleep.
+
+- Children and infants The source shows limits for this groupA custom against taking a baby outside before the fortieth day can keep newborns in hot rooms, as the authors describe.
+
+[Moving from shade to shade through the day: pregnancy in the hot season in rural Burkina Faso](https://beattheheat.asia/living-knowledge/delga-shadow-to-shadow/) · Practice documented in Burkina Faso · An author's interpretation, not evidence. From claim: The authors note that a taboo on taking the baby outside before the 40th day may worsen some effects of heat.
+
+- Older people The source shows this group using itOlder women had more say in what work they did.
+
+[Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia](https://beattheheat.asia/living-knowledge/gambia-farm-shade/) · Practice documented in The Gambia · An author's interpretation, not evidence. From claim: Older women had more agency in deciding what kind of work to carry out.
 
 ## Decisions that need evidence
 

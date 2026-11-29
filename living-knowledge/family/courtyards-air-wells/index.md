@@ -33,5 +33,13 @@ Common Shade's comparison of the two records' own fields and sources.
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Analogue [The malqaf, Egypt's windcatcher, in old Cairene houses](https://beattheheat.asia/living-knowledge/egypt-malqaf/) and [Air wells in terraced houses](https://beattheheat.asia/living-knowledge/air-well-terrace/)**What matches:** Both move air through a house by its form, without fans.
+
+**What differs:** The malqaf catches wind above the roof and brings it down in dry heat; an air well in a Malaysian terraced house lets air move through a house in humid heat. The malqaf evidence is airflow in a wind tunnel model; the air well was measured for six months in one house.
+
+**Test first:** Measure wind at roof height in the hot hours and indoor temperature before relying on either.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ---
 Human edition: https://beattheheat.asia/living-knowledge/family/courtyards-air-wells/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

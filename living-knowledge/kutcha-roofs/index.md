@@ -124,6 +124,15 @@ Each link says what matches, what differs, and what to test before learning from
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Analogue [Banco earth roofs in rural Burkina Faso, and the move to metal sheets](https://beattheheat.asia/living-knowledge/banco-roofs-burkina/)
+**What matches:** Both are earth or thatch roofs that people describe as cooler than the metal or concrete roofs now common.
+
+**What differs:** Banco roofs in villages around Nouna, Burkina Faso, described in focus groups before a cool roof trial; mud-and-hay and thatched roofs in two villages of Jodhpur district, Rajasthan, recalled by older villagers. In Burkina Faso, metal roofs carry status, wood for supports is scarce and skilled builders are fewer. Neither rests on measured indoor temperature.
+
+**Test first:** Measure indoor temperature under earth and metal roofs in the same place, and ask who can still build and repair earth roofs, before promoting them.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Measure indoor air temperature in earthen, tin and concrete homes on the same days, including nights.

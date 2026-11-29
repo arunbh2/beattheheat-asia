@@ -132,6 +132,15 @@ Each link says what matches, what differs, and what to test before learning from
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Contrast [Tree shade, airflow and water for mothers and newborns in coastal Kilifi](https://beattheheat.asia/living-knowledge/kilifi-mothers-shade/)
+**What matches:** Both describe people moving to sleep outdoors or on the ground when rooms are too hot at night.
+
+**What differs:** In Kilifi, sleeping outdoors meant mosquito nets could not be used, and health workers advised against it; the Indian sources record sleeping outdoors or on the floor without a malaria risk being reported. Kilifi's source also names night-time safety for women.
+
+**Test first:** Check malaria risk and night-time safety where people sleep outdoors before treating it as a way of coping.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Does sleeping on the floor or outdoors improve sleep and next-day heat strain?

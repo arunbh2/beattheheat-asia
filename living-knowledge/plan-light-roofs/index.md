@@ -157,6 +157,15 @@ Common Shade's comparison of the two records' own fields and sources.
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Analogue [White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up](https://beattheheat.asia/living-knowledge/cool-roof-views-africa/)
+**What matches:** Both concern light or reflective coats on the roofs of low-income homes to keep rooms cooler, and both name cost and tenure as deciding who can use them.
+
+**What differs:** Nouna and Umlazi record residents' views before any roof was painted; Ahmedabad measured indoor temperature in slum homes under reflective paint. Umlazi residents doubted that homes without proper roofs could take a coating; in Ahmedabad the source notes the roofs can be taken down and moved, which helps households without secure tenure.
+
+**Test first:** Ask residents what price, upkeep and roof type would make a coating usable, then measure indoor temperature through a hot season.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Measure indoor temperatures under lime-washed and untreated roofs through a hot season, and track how long the wash lasts.

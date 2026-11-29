@@ -37,3 +37,6 @@ The owner decided that African records go in as full records under "Learning fro
 - Local-language searches (French, Hausa, Arabic, Amharic, Swahili) not run.
 - Lead for the conditions page: sleeping outdoors on hot nights brings mosquito exposure, named in two places (Nouna and Kilifi), and hot nights reduce bed-net use (Siaya). Recorded as limits, not as an emerging condition.
 - Needs the African country codes in `lk-core.js` COUNTRY before `validate()` passes: BF, ZA, KE, GM, GH, ET, EG, MA.
+
+## After the source check
+- Confirmed: 10 of 12 sources. Blocked: mediatum.ub.tum.de (Mombasa). Terms not found in the copy read: the Springer PDF on Moroccan courtyards. Both practices are held back by the gate.

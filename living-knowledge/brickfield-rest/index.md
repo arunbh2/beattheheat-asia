@@ -117,6 +117,19 @@ Common Shade's suggestion, not a source's recommendation.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
+## Learn from elsewhere
+
+Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
+
+- Analogue [Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia](https://beattheheat.asia/living-knowledge/gambia-farm-shade/)
+**What matches:** Both describe resting in tree shade during hard outdoor work, and both find that rest costs output and that women carry household work as well.
+
+**What differs:** Pregnant subsistence farmers in The Gambia, often working in groups; brickfield workers in West Bengal paid by output. In The Gambia, older women and women with a co-wife to share housework had more room to rest.
+
+**Test first:** Ask who loses income when someone rests, and who takes over household work, before advising rest breaks.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Would scheduled paid breaks, before exhaustion, change heart rate and output over a shift?

@@ -117,6 +117,19 @@ Common Shade's suggestion, not a source's recommendation.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
+## Learn from elsewhere
+
+Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
+
+- Analogue [Water-rich traditional food, airy cloth and shade breaks among farmers in northern Ghana](https://beattheheat.asia/living-knowledge/bawku-food-cloth/)
+**What matches:** Both record foods people associate with hot weather, reported as part of how they cope.
+
+**What differs:** Bawku's survey does not name the foods, only that they lead people to drink water; the Asian record names its own foods. Neither is dietary advice, and neither measures an effect on the body.
+
+**Test first:** Ask which foods are meant, who prepares them and whether water is available, before drawing anything from either record.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Do hot-season diets change fluid intake or illness? Can food schemes make these foods affordable?
