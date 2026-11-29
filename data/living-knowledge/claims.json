@@ -2439,6 +2439,1078 @@
    "locator": "Data collection"
   },
   {
+   "practice": "makassar-fans-nights",
+   "sources": [
+    "makassar-settlements"
+   ],
+   "id": "c-mks-network",
+   "text": "A sensor network across 12 informal settlements in Makassar measured the heat people experience inside and outside their homes.",
+   "status": "measured",
+   "outcome": "thermal",
+   "terms": [
+    [
+     "makassar-settlements",
+     "We deployed a sensor network across 12 informal settlements in Makassar, Indonesia"
+    ]
+   ],
+   "locator": "Summary"
+  },
+  {
+   "practice": "makassar-fans-nights",
+   "sources": [
+    "makassar-settlements"
+   ],
+   "id": "c-mks-night",
+   "text": "At night, when people are more likely to be indoors, heat stress (WBGT) in houses was warmer than outdoors.",
+   "status": "measured",
+   "outcome": "thermal",
+   "terms": [
+    [
+     "makassar-settlements",
+     "At night, when people are more likely to be spending time indoors, WBGT in houses was warmer than WBGT outdoors"
+    ]
+   ],
+   "locator": "Results"
+  },
+  {
+   "practice": "makassar-fans-nights",
+   "sources": [
+    "makassar-settlements"
+   ],
+   "id": "c-mks-fans",
+   "text": "Electric fan ownership was reported by 89.4% of households.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "makassar-settlements",
+     "Electric fan ownership (89.4% of households)"
+    ]
+   ],
+   "locator": "Results, household assets"
+  },
+  {
+   "practice": "makassar-fans-nights",
+   "sources": [
+    "makassar-settlements"
+   ],
+   "id": "c-mks-fan-limit",
+   "text": "The authors note that cooling by evaporation, for example with an electric fan, is severely reduced in humid environments, and that heat stress is likely unavoidable in these settlements.",
+   "status": "interpretation",
+   "outcome": "constraint",
+   "terms": [
+    [
+     "makassar-settlements",
+     "is severely reduced in humid environments"
+    ],
+    [
+     "makassar-settlements",
+     "heat stress is likely unavoidable in these informal settlements"
+    ]
+   ],
+   "locator": "Discussion"
+  },
+  {
+   "practice": "yogya-water-cover",
+   "sources": [
+    "yogya-adolescents"
+   ],
+   "id": "c-yog-site",
+   "text": "The study examined outdoor heat exposure among adolescents and young people in Yogyakarta City, Indonesia.",
+   "status": "observed",
+   "outcome": "setting",
+   "terms": [
+    [
+     "yogya-adolescents",
+     "focusing on Yogyakarta City, Indonesia"
+    ]
+   ],
+   "locator": "Introduction"
+  },
+  {
+   "practice": "yogya-water-cover",
+   "sources": [
+    "yogya-adolescents"
+   ],
+   "id": "c-yog-common",
+   "text": "The most common practices were using sunblock (62.6%) and bringing drinking water when outdoors (62.2%).",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "yogya-adolescents",
+     "using sunblock (62.6%)"
+    ],
+    [
+     "yogya-adolescents",
+     "bringing drinking water when outdoors (62.2%)"
+    ]
+   ],
+   "locator": "Results"
+  },
+  {
+   "practice": "yogya-water-cover",
+   "sources": [
+    "yogya-adolescents"
+   ],
+   "id": "c-yog-low",
+   "text": "Engagement in heat adaptation practices was low overall.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "yogya-adolescents",
+     "low engagement in heat adaptation practices"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "yogya-water-cover",
+   "sources": [
+    "yogya-adolescents"
+   ],
+   "id": "c-yog-women",
+   "text": "Young women were more likely than young men to adopt heat adaptation practices.",
+   "status": "reported",
+   "outcome": "association",
+   "terms": [
+    [
+     "yogya-adolescents",
+     "Young women were more likely than young men to adopt heat adaptation practices"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "bugis-raised-houses",
+   "sources": [
+    "bugis-houses"
+   ],
+   "id": "c-bugis-site",
+   "text": "The study set out to determine thermal comfort inside traditional Bugis houses in South Sulawesi, measuring 18 houses.",
+   "status": "measured",
+   "outcome": "thermal",
+   "terms": [
+    [
+     "bugis-houses",
+     "thermal comfort conditions in the interior of traditional Bugis houses in South Sulawesi"
+    ],
+    [
+     "bugis-houses",
+     "This phase measured 18 (eighteen) houses"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "bugis-raised-houses",
+   "sources": [
+    "bugis-houses"
+   ],
+   "id": "c-bugis-features",
+   "text": "Houses with a double-sloped roof were hotter, and the lower the ceiling, the hotter the room.",
+   "status": "measured",
+   "outcome": "thermal",
+   "terms": [
+    [
+     "bugis-houses",
+     "the roof with a double slope is hotter, and the lower the ceiling is more hot"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "joglo-roof-openings",
+   "sources": [
+    "joglo-roof"
+   ],
+   "id": "c-joglo-method",
+   "text": "The study used a computational fluid dynamics program to model air movement through the roof of a Javanese house.",
+   "status": "modelled",
+   "outcome": "method",
+   "terms": [
+    [
+     "joglo-roof",
+     "In this research, The Computational Fluid Dynamics Program, is used to draw and analysis"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "joglo-roof-openings",
+   "sources": [
+    "joglo-roof"
+   ],
+   "id": "c-joglo-result",
+   "text": "In the model, ventilating the roof added indoor air speed, an average of 0.4 m/s, and gave a cooling effect of about 0.7 °C.",
+   "status": "modelled",
+   "outcome": "thermal",
+   "terms": [
+    [
+     "joglo-roof",
+     "the ventilation of the roof of this Javanese house can add the velocity of air at indoor"
+    ],
+    [
+     "joglo-roof",
+     "give the effect of cooling"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "sumba-site-pace",
+   "sources": [
+    "sumba-construction"
+   ],
+   "id": "c-sumba-site",
+   "text": "The study looked at 78 construction workers in East Sumba, where site work generally ran from 08:00 to 16:00.",
+   "status": "observed",
+   "outcome": "setting",
+   "terms": [
+    [
+     "sumba-construction",
+     "78 construction workers in East Sumba, Indonesia"
+    ],
+    [
+     "sumba-construction",
+     "The actual working hours of construction projects in East Sumba generally ranged from 08:00 to 16:00"
+    ]
+   ],
+   "locator": "Abstract; results"
+  },
+  {
+   "practice": "sumba-site-pace",
+   "sources": [
+    "sumba-construction"
+   ],
+   "id": "c-sumba-tolerance",
+   "text": "Local workers showed higher acclimatisation and heat tolerance than workers from outside Sumba.",
+   "status": "reported",
+   "outcome": "association",
+   "terms": [
+    [
+     "sumba-construction",
+     "local workers demonstrated higher acclimatization and thermal tolerance than non-local workers"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "sumba-site-pace",
+   "sources": [
+    "sumba-construction"
+   ],
+   "id": "c-sumba-pace",
+   "text": "The authors suggest local workers may have developed informal coping, such as adjusting their pace and seeking shade more often.",
+   "status": "interpretation",
+   "outcome": "use",
+   "terms": [
+    [
+     "sumba-construction",
+     "such as adjusting work pace, seeking shade more frequently"
+    ]
+   ],
+   "locator": "Discussion"
+  },
+  {
+   "practice": "bahay-kubo-strategies",
+   "sources": [
+    "bahay-kubo"
+   ],
+   "id": "c-kubo-form",
+   "text": "The bamboo hut was built of wood, bamboo and thatch, rested on stilts and was covered by a steep roof.",
+   "status": "interpretation",
+   "outcome": "setting",
+   "terms": [
+    [
+     "bahay-kubo",
+     "It rested on stilts and was covered by a steep roof"
+    ]
+   ],
+   "locator": "Chapter on Philippine vernacular buildings"
+  },
+  {
+   "practice": "bahay-kubo-strategies",
+   "sources": [
+    "bahay-kubo"
+   ],
+   "id": "c-kubo-measured",
+   "text": "Thermal measurements were made on a house in San Remigio, Cebu.",
+   "status": "measured",
+   "outcome": "thermal",
+   "terms": [
+    [
+     "bahay-kubo",
+     "thermal measurement are performed on a house in San Remigio, Cebu, the Philippines"
+    ]
+   ],
+   "locator": "Measurement chapter"
+  },
+  {
+   "practice": "bahay-kubo-strategies",
+   "sources": [
+    "bahay-kubo"
+   ],
+   "id": "c-kubo-model",
+   "text": "In the case study simulations, the overheating measure fell by about 5 K for openings, 0.7 K for orientation, 0.6 K for eaves and 0.5 K for stilts.",
+   "status": "modelled",
+   "outcome": "thermal",
+   "terms": [
+    [
+     "bahay-kubo",
+     "a reduction in AET of about 5 K for openings, 0.7 K for orientation, 0.6 K for eaves, 0.5 K for stilts"
+    ]
+   ],
+   "locator": "Summary"
+  },
+  {
+   "practice": "bahay-kubo-strategies",
+   "sources": [
+    "bahay-kubo"
+   ],
+   "id": "c-kubo-lowincome",
+   "text": "The author describes Philippine low-income housing as uncomfortable because it is not built to deal with hot and humid climate passively.",
+   "status": "interpretation",
+   "outcome": "constraint",
+   "terms": [
+    [
+     "bahay-kubo",
+     "Philippine low-income housing is uncomfortable since it is not built to deal with the hot and humid climate in a passive way"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "isabela-campus",
+   "sources": [
+    "isabela-students"
+   ],
+   "id": "c-isa-site",
+   "text": "The survey of students at Isabela State University's Cabagan Campus covered 583 respondents.",
+   "status": "reported",
+   "outcome": "setting",
+   "terms": [
+    [
+     "isabela-students",
+     "Isabela State University-Cabagan Campus"
+    ],
+    [
+     "isabela-students",
+     "covering 583 respondents"
+    ]
+   ],
+   "locator": "Abstract; objectives"
+  },
+  {
+   "practice": "isabela-campus",
+   "sources": [
+    "isabela-students"
+   ],
+   "id": "c-isa-water",
+   "text": "Students' coping included keeping a personal tumbler of drinking water and using trees and parks as resting places on hot days.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "isabela-students",
+     "keeping a personal tumbler to keep drinking water"
+    ],
+    [
+     "isabela-students",
+     "They also utilized trees and parks as the preferred places to stay or resting space for thermal comfort during hot days"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "isabela-campus",
+   "sources": [
+    "isabela-students"
+   ],
+   "id": "c-isa-school",
+   "text": "The campus made water dispensers available at no cost and adjusted class schedules, among other measures.",
+   "status": "reported",
+   "outcome": "delivery",
+   "terms": [
+    [
+     "isabela-students",
+     "water dispenser made available at no cost to the students, adjustment in class schedules"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "sugarcane-shade-layers",
+   "sources": [
+    "th-sugarcane-shade"
+   ],
+   "id": "c-cane-site",
+   "text": "Three hundred sugarcane workers in Nakhon Sawan Province took part.",
+   "status": "observed",
+   "outcome": "setting",
+   "terms": [
+    [
+     "th-sugarcane-shade",
+     "Three hundred sugarcane workers in Nakhon Sawan Province, Thailand"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "sugarcane-shade-layers",
+   "sources": [
+    "th-sugarcane-shade"
+   ],
+   "id": "c-cane-shade",
+   "text": "Most workers kept cool during breaks by going into the shade of sugarcane plants or nearby trees; others used man-made shade such as umbrellas, cloth or tents.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "th-sugarcane-shade",
+     "going into the shade of sugarcane plants or nearby trees"
+    ],
+    [
+     "th-sugarcane-shade",
+     "used man-made shade to provide temporary shade in the fields"
+    ]
+   ],
+   "locator": "Results"
+  },
+  {
+   "practice": "sugarcane-shade-layers",
+   "sources": [
+    "th-sugarcane-shade"
+   ],
+   "id": "c-cane-nobreaks",
+   "text": "The sugarcane workers had no official breaks or break rules.",
+   "status": "observed",
+   "outcome": "constraint",
+   "terms": [
+    [
+     "th-sugarcane-shade",
+     "The Thai sugarcane workers in this study had no official breaks or break rules"
+    ]
+   ],
+   "locator": "Discussion"
+  },
+  {
+   "practice": "sugarcane-shade-layers",
+   "sources": [
+    "th-sugarcane-shade"
+   ],
+   "id": "c-cane-layers",
+   "text": "Most workers did not loosen or remove a layer of clothing when they felt hot.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "th-sugarcane-shade",
+     "did not unbutton, unzip, or remove any layer of their clothing whenever they felt hot"
+    ]
+   ],
+   "locator": "Results"
+  },
+  {
+   "practice": "sugarcane-shade-layers",
+   "sources": [
+    "th-sugarcane-layers"
+   ],
+   "id": "c-cane-women",
+   "text": "In a second study in the same province, 80.8% of women wore two layers compared with 67.3% of men.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "th-sugarcane-layers",
+     "Sugarcane workers in Nakhon Sawan Province, Thailand"
+    ],
+    [
+     "th-sugarcane-layers",
+     "80.8% of women wore two layers, compared to 67.3% of men"
+    ]
+   ],
+   "locator": "Results"
+  },
+  {
+   "practice": "tak-night-work",
+   "sources": [
+    "tak-migrants"
+   ],
+   "id": "c-tak-site",
+   "text": "Participants were migrant and displaced people from Myanmar living in Tak Province, Thailand.",
+   "status": "observed",
+   "outcome": "setting",
+   "terms": [
+    [
+     "tak-migrants",
+     "living in Tak Province, Thailand"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "tak-night-work",
+   "sources": [
+    "tak-migrants"
+   ],
+   "id": "c-tak-night",
+   "text": "Some participants described shifting to night-time work to avoid the heat or to finish work that could not be done in the heat of the day.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "tak-migrants",
+     "Some participants described having to shift to night-time working to avoid the heat"
+    ]
+   ],
+   "locator": "Results"
+  },
+  {
+   "practice": "tak-night-work",
+   "sources": [
+    "tak-migrants"
+   ],
+   "id": "c-tak-safety",
+   "text": "The authors note that night work brought its own risks to safety, especially for women.",
+   "status": "interpretation",
+   "outcome": "constraint",
+   "terms": [
+    [
+     "tak-migrants",
+     "bringing its own risks to safety, especially for women"
+    ]
+   ],
+   "locator": "Discussion"
+  },
+  {
+   "practice": "tak-night-work",
+   "sources": [
+    "tak-migrants"
+   ],
+   "id": "c-tak-pregnant",
+   "text": "Pregnant women described having to keep working despite very high temperatures.",
+   "status": "reported",
+   "outcome": "experience",
+   "terms": [
+    [
+     "tak-migrants",
+     "Pregnant women described having to continue working despite very high temperatures"
+    ]
+   ],
+   "locator": "Results"
+  },
+  {
+   "practice": "tak-night-work",
+   "sources": [
+    "tak-migrants"
+   ],
+   "id": "c-tak-legal",
+   "text": "The authors describe legal precarity as limiting participants' ability to move, seek other work or get support.",
+   "status": "interpretation",
+   "outcome": "constraint",
+   "terms": [
+    [
+     "tak-migrants",
+     "legal precarity limited participants"
+    ]
+   ],
+   "locator": "Discussion"
+  },
+  {
+   "practice": "hoian-alleys-houses",
+   "sources": [
+    "hoian-morphology"
+   ],
+   "id": "c-hoian-method",
+   "text": "Temperature sensors were installed in four houses for a month.",
+   "status": "measured",
+   "outcome": "thermal",
+   "terms": [
+    [
+     "hoian-morphology",
+     "Temperature sensors were permanently installed in 4 houses"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "hoian-alleys-houses",
+   "sources": [
+    "hoian-morphology"
+   ],
+   "id": "c-hoian-alleys",
+   "text": "The authors describe the old town's small alleys as bringing the cool breeze from the river to buildings deep inside the old town.",
+   "status": "interpretation",
+   "outcome": "thermal",
+   "terms": [
+    [
+     "hoian-morphology",
+     "they also provide the cool breeze from the river to the buildings deep inside the old town"
+    ]
+   ],
+   "locator": "Urban morphology"
+  },
+  {
+   "practice": "hoian-alleys-houses",
+   "sources": [
+    "hoian-morphology"
+   ],
+   "id": "c-hoian-hotter",
+   "text": "Indoor temperature in the vernacular houses was higher than in the modern terraced houses.",
+   "status": "measured",
+   "outcome": "thermal",
+   "terms": [
+    [
+     "hoian-morphology",
+     "indoor temperature in the vernacular houses is higher than in modern terraced houses"
+    ]
+   ],
+   "locator": "Abstract, results"
+  },
+  {
+   "practice": "hoian-alleys-houses",
+   "sources": [
+    "hoian-morphology"
+   ],
+   "id": "c-hoian-trees",
+   "text": "The old town area has fewer canopy trees than the buffer area.",
+   "status": "observed",
+   "outcome": "setting",
+   "terms": [
+    [
+     "hoian-morphology",
+     "the old town area has fewer canopy trees than the buffer area"
+    ]
+   ],
+   "locator": "Tree survey"
+  },
+  {
+   "practice": "central-vn-heat-info",
+   "sources": [
+    "vn-weather-info"
+   ],
+   "id": "c-vn-site",
+   "text": "The survey covered people hospitalised after heat stress in central Viet Nam.",
+   "status": "observed",
+   "outcome": "setting",
+   "terms": [
+    [
+     "vn-weather-info",
+     "hospitalized individuals who have experienced heat stress in Central Vietnam"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "central-vn-heat-info",
+   "sources": [
+    "vn-weather-info"
+   ],
+   "id": "c-vn-sources",
+   "text": "People used diverse weather information sources, including official agencies, social media and local authorities, to respond to heat.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "vn-weather-info",
+     "we found diverse weather information sources, such as from official agencies, social media, and local authorities"
+    ]
+   ],
+   "locator": "Discussion"
+  },
+  {
+   "practice": "central-vn-heat-info",
+   "sources": [
+    "vn-weather-info"
+   ],
+   "id": "c-vn-cost",
+   "text": "Using multiple information channels, including official agencies and social media, was associated with a significantly lower cost of illness.",
+   "status": "modelled",
+   "outcome": "association",
+   "terms": [
+    [
+     "vn-weather-info",
+     "Multiple information channels, including official agencies and social media, were found to significantly reduce the Cost of Illness"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "central-vn-heat-info",
+   "sources": [
+    "vn-weather-info"
+   ],
+   "id": "c-vn-gap",
+   "text": "A significant proportion of the population does not have access to these information channels.",
+   "status": "interpretation",
+   "outcome": "access",
+   "terms": [
+    [
+     "vn-weather-info",
+     "a significant proportion of the population does not have access to these information channels"
+    ]
+   ],
+   "locator": "Discussion"
+  },
+  {
+   "practice": "malay-raised-houses",
+   "sources": [
+    "malay-houses-pontian"
+   ],
+   "id": "c-malay-site",
+   "text": "Two traditional Malay houses in Pontian, with timber structures raised more than 1 m above the ground, were measured.",
+   "status": "measured",
+   "outcome": "thermal",
+   "terms": [
+    [
+     "malay-houses-pontian",
+     "selected traditional Malay houses in Pontian, Malaysia"
+    ],
+    [
+     "malay-houses-pontian",
+     "have timber structure elevated more than 1m above the ground"
+    ]
+   ],
+   "locator": "Method"
+  },
+  {
+   "practice": "malay-raised-houses",
+   "sources": [
+    "malay-houses-pontian"
+   ],
+   "id": "c-malay-result",
+   "text": "Indoor air temperatures in both houses were higher than outdoor air temperatures throughout the day, except for a few morning hours.",
+   "status": "measured",
+   "outcome": "thermal",
+   "terms": [
+    [
+     "malay-houses-pontian",
+     "two traditional Malay houses show that indoor air temperatures were higher than the corresponding outdoor air temperatures"
+    ]
+   ],
+   "locator": "Conclusions"
+  },
+  {
+   "practice": "segamat-school-mapping",
+   "sources": [
+    "segamat-school"
+   ],
+   "id": "c-seg-site",
+   "text": "Thirty Form Three students from a rural high school in Segamat, Johor took part.",
+   "status": "observed",
+   "outcome": "setting",
+   "terms": [
+    [
+     "segamat-school",
+     "thirty Form Three students from a rural high school in Segamat, Johor"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "segamat-school-mapping",
+   "sources": [
+    "segamat-school"
+   ],
+   "id": "c-seg-peak",
+   "text": "Peak heat occurred between 11:00 AM and 1:30 PM, coinciding with school dismissal.",
+   "status": "measured",
+   "outcome": "thermal",
+   "terms": [
+    [
+     "segamat-school",
+     "Peak heat occurred between 11:00 AM and 1:30 PM, coinciding with school dismissal"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "segamat-school-mapping",
+   "sources": [
+    "segamat-school"
+   ],
+   "id": "c-seg-spots",
+   "text": "Cold spots were mainly indoor or shaded areas.",
+   "status": "observed",
+   "outcome": "setting",
+   "terms": [
+    [
+     "segamat-school",
+     "cold spots were mainly indoor or shaded areas"
+    ]
+   ],
+   "locator": "Results"
+  },
+  {
+   "practice": "segamat-school-mapping",
+   "sources": [
+    "segamat-school"
+   ],
+   "id": "c-seg-proposals",
+   "text": "Students' proposals included resting in shaded areas, reducing outdoor activity and folding shirt sleeves.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "segamat-school",
+     "resting in shaded areas, reducing outdoor activity, and folding shirt sleeves"
+    ]
+   ],
+   "locator": "Results"
+  },
+  {
+   "practice": "sg-rest-ice-ppe",
+   "sources": [
+    "sg-healthcare-ppe"
+   ],
+   "id": "c-sg-rest",
+   "text": "In Singapore, all respondents reported a dedicated rest area, and almost all took off their PPE during breaks.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "sg-healthcare-ppe",
+     "dedicated rest area availability ( n = 55, 100%)"
+    ],
+    [
+     "sg-healthcare-ppe",
+     "PPE removal during breaks"
+    ]
+   ],
+   "locator": "Abstract, results"
+  },
+  {
+   "practice": "sg-rest-ice-ppe",
+   "sources": [
+    "sg-healthcare-ppe"
+   ],
+   "id": "c-sg-ice-test",
+   "text": "Thirty-seven health workers in Singapore rated their thermal comfort before and after ice slurry.",
+   "status": "measured",
+   "outcome": "method",
+   "terms": [
+    [
+     "sg-healthcare-ppe",
+     "Thirty-seven HCWs from Singapore provided thermal comfort ratings before and after ice slurry ingestion"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "sg-rest-ice-ppe",
+   "sources": [
+    "sg-healthcare-ppe"
+   ],
+   "id": "c-sg-ice",
+   "text": "The median comfort rating improved from 2 to 0 after ice slurry.",
+   "status": "measured",
+   "outcome": "experience",
+   "terms": [
+    [
+     "sg-healthcare-ppe",
+     "Median thermal comfort rating improved from 2 (IQR 1–2) to 0 (IQR 0–1) after ice slurry ingestion in Singapore"
+    ]
+   ],
+   "locator": "Results"
+  },
+  {
+   "practice": "phnompenh-garment-relief",
+   "sources": [
+    "phnompenh-garment"
+   ],
+   "id": "c-pp-site",
+   "text": "The survey gathered 753 responses from women across three factories in Phnom Penh.",
+   "status": "reported",
+   "outcome": "setting",
+   "terms": [
+    [
+     "phnompenh-garment",
+     "753 female responses across three factories in tropical Phnom Penh, Cambodia"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "phnompenh-garment-relief",
+   "sources": [
+    "phnompenh-garment"
+   ],
+   "id": "c-pp-water",
+   "text": "Increasing water intake was the most common heat relief measure; others included resting in front of a fan and pouring water over the head.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "phnompenh-garment",
+     "Increasing water intake was the most common heat relief measure"
+    ],
+    [
+     "phnompenh-garment",
+     "resting in front of a fan"
+    ],
+    [
+     "phnompenh-garment",
+     "pouring water over their head"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "phnompenh-garment-relief",
+   "sources": [
+    "phnompenh-garment"
+   ],
+   "id": "c-pp-ac",
+   "text": "Access to air-conditioned areas was limited, as these were typically reserved for offices and meetings.",
+   "status": "reported",
+   "outcome": "constraint",
+   "terms": [
+    [
+     "phnompenh-garment",
+     "Access to air-conditioned areas was limited, as these spaces were typically reserved for offices and meetings"
+    ]
+   ],
+   "locator": "Discussion"
+  },
+  {
+   "practice": "phnompenh-garment-relief",
+   "sources": [
+    "phnompenh-garment"
+   ],
+   "id": "c-pp-piece",
+   "text": "The authors note that workers were employed on piece-rate contracts.",
+   "status": "interpretation",
+   "outcome": "livelihood",
+   "terms": [
+    [
+     "phnompenh-garment",
+     "employed via a piece-rate contract"
+    ]
+   ],
+   "locator": "Discussion"
+  },
+  {
+   "practice": "khmer-eaves-roofs",
+   "sources": [
+    "khmer-houses-survey"
+   ],
+   "id": "c-kh-survey",
+   "text": "The study examined climate-responsive design in single-family houses in two regions of Cambodia.",
+   "status": "observed",
+   "outcome": "setting",
+   "terms": [
+    [
+     "khmer-houses-survey",
+     "single-family houses in two regions of Cambodia"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "khmer-eaves-roofs",
+   "sources": [
+    "khmer-houses-survey"
+   ],
+   "id": "c-kh-roofs",
+   "text": "Steeply sloped roofs and large eaves, adapted from traditional Khmer housing, help manage rainfall and provide shade.",
+   "status": "observed",
+   "outcome": "use",
+   "terms": [
+    [
+     "khmer-houses-survey",
+     "Steeply sloped roofs and large eaves, adapted from traditional Khmer housing, help manage rainfall and provide shade"
+    ]
+   ],
+   "locator": "Site and setting"
+  },
+  {
+   "practice": "khmer-eaves-roofs",
+   "sources": [
+    "khmer-houses-survey"
+   ],
+   "id": "c-kh-eaves",
+   "text": "Deep eaves and slab overhangs of about 1.5 m offered effective shade against direct sunlight in most houses surveyed.",
+   "status": "interpretation",
+   "outcome": "thermal",
+   "terms": [
+    [
+     "khmer-houses-survey",
+     "offer effective shade to reduce direct sunlight"
+    ]
+   ],
+   "locator": "Results, solar shading"
+  },
+  {
+   "practice": "taidam-thatch-houses",
+   "sources": [
+    "taidam-houses"
+   ],
+   "id": "c-taidam-site",
+   "text": "The study focused on traditional houses of the Tai Dam ethnic group in Shop Mone Village, Houaphanh Province.",
+   "status": "observed",
+   "outcome": "setting",
+   "terms": [
+    [
+     "taidam-houses",
+     "Tai Dam ethnic group in Shop Mone Village, Xiengkhor District, Houaphanh Province, Lao PDR"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "taidam-thatch-houses",
+   "sources": [
+    "taidam-houses"
+   ],
+   "id": "c-taidam-form",
+   "text": "These houses are mainly stilt houses with thatched roofs.",
+   "status": "observed",
+   "outcome": "setting",
+   "terms": [
+    [
+     "taidam-houses",
+     "These houses are primarily stilt houses with thatched roofs"
+    ]
+   ],
+   "locator": "Findings"
+  },
+  {
+   "practice": "taidam-thatch-houses",
+   "sources": [
+    "taidam-houses"
+   ],
+   "id": "c-taidam-shade",
+   "text": "Thatch or roof tiles are laid to provide shade and protection from rain.",
+   "status": "observed",
+   "outcome": "use",
+   "terms": [
+    [
+     "taidam-houses",
+     "laying thatch or roof tiles to provide shade and protection from rain"
+    ]
+   ],
+   "locator": "Construction process"
+  },
+  {
+   "practice": "taidam-thatch-houses",
+   "sources": [
+    "taidam-houses"
+   ],
+   "id": "c-taidam-help",
+   "text": "House building follows a tradition of mutual assistance and community cooperation.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "taidam-houses",
+     "tradition of mutual assistance and community cooperation"
+    ]
+   ],
+   "locator": "Construction process"
+  },
+  {
    "practice": "banco-roofs-burkina",
    "sources": [
     "nouna-cool-roofs"
