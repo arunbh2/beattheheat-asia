@@ -23,6 +23,8 @@ Common Shade's reading across the records, not a finding of any one source.
 
 ## Water, toilets and privacy
 
+Where these costs land in the economy: [Health and care](https://beattheheat.asia/heat-economy/where-costs-land/#ch-health).
+
 In the site's equity taxonomy: [Water, sanitation and privacy](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 - People in slums and informal settlements The source shows this group left outSlum residents had no ponds, and limited water and privacy kept them from bathing at home.
@@ -71,6 +73,8 @@ In the site's equity taxonomy: [Water, sanitation and privacy](https://beatthehe
 
 ## Income that does not stop when people protect themselves
 
+Where these costs land in the economy: [Work and earnings](https://beattheheat.asia/heat-economy/where-costs-land/#ch-work).
+
 In the site's equity taxonomy: [Earnings protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 - Informal and outdoor workers The source shows limits for this groupDaily-wage workers described lost wages when heat kept them from work, so shifting hours costs them income.
@@ -102,6 +106,8 @@ In the site's equity taxonomy: [Earnings protection](https://beattheheat.asia/he
 [Saris, churidars and a towel on the head at brick kilns near Chennai, and the heat clothing adds](https://beattheheat.asia/living-knowledge/kiln-clothing/) · Practice documented in India · Community-reported practice. From claim: Kilns typically lack basic facilities such as clean drinking water and sanitation, and families, including young children, work in harsh, low-paying conditions, commonly paid piece by piece.
 
 ## Time and a place to rest at work
+
+Where these costs land in the economy: [Work and earnings](https://beattheheat.asia/heat-economy/where-costs-land/#ch-work).
 
 In the site's equity taxonomy: [Work-rest coverage](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
@@ -143,6 +149,8 @@ In the site's equity taxonomy: [Work-rest coverage](https://beattheheat.asia/hea
 
 ## Secure tenure, or changes a household can take with it
 
+Where these costs land in the economy: [Household budgets](https://beattheheat.asia/heat-economy/where-costs-land/#ch-household).
+
 In the site's equity taxonomy: [Tenant protections](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 - People in slums and informal settlements The source names what lets this group use itThe Ahmedabad slum study notes that these roofs need no legal sanction and can be taken down and moved, which protects the investment of households without secure tenure.
@@ -154,6 +162,8 @@ In the site's equity taxonomy: [Tenant protections](https://beattheheat.asia/hea
 [White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up](https://beattheheat.asia/living-knowledge/cool-roof-views-africa/) · Practice documented in Burkina Faso, South Africa · Community-reported practice. From claim: Umlazi participants questioned whether cool roofs would suit existing informal housing structures lacking traditional roofs.
 
 ## Who does the household work and care
+
+Where these costs land in the economy: [Health and care](https://beattheheat.asia/heat-economy/where-costs-land/#ch-health).
 
 - Women and girls The source shows limits for this groupWHO notes that where women do most indoor cooking in hot weather, kitchen heat falls mainly on them.
 
@@ -194,6 +204,8 @@ In the site's equity taxonomy: [Tenant protections](https://beattheheat.asia/hea
 [Hearing heat warnings through neighbours in Ahmedabad's slums](https://beattheheat.asia/living-knowledge/neighbour-warnings/) · Practice documented in India · Community-reported practice. From claim: Of households that heard heat warnings in 2011, 53.3% heard them through others and 46.7% through the media.
 
 ## Clothing people are expected to wear
+
+Where these costs land in the economy: [Work and earnings](https://beattheheat.asia/heat-economy/where-costs-land/#ch-work).
 
 - Women and girls The source shows limits for this groupWomen workers said social norms require them to wear multiple layers, a barrier to keeping cool.
 

@@ -29,6 +29,31 @@ module.exports = {
     table: "The ledger", none: "None named", evidence: "Evidence", reading: "Common Shade's reading",
     solutions: "Every protection in the solutions library also carries its own who acts, who pays and upkeep notes, and every Living Knowledge practice its own decides, pays, maintains and benefits."
   },
+  tools: {
+    title: "Work it through", h1: "Work it through: <br>your own figures.",
+    lede: "Five ways to put your own figures beside the questions on these pages: what rest costs and who carries it, a household's hot season, what a heat plan costs to run, the costs an employer already carries, and the routes money can take.",
+    how: "Each tool works only on the figures you type, in whatever currency you use; none holds a default figure, converts money or recommends an arrangement. Your entries stay in this browser and are sent nowhere. Without JavaScript, the forms print as a worksheet.",
+    limits: "The tools add up the figures you enter; they predict nothing about heat, health or earnings, and a sum here is not an estimate of anyone's real costs.",
+    rest: { h: "What rest costs, and who carries it", lede: "For a worker paid by the day or by output: how much of the day goes to rest, and who carries that cost when rest is unpaid, counted as paid time, or covered by a higher piece rate.",
+      f: [["pay", "Pay for a full day of work"], ["hours", "Hours worked in a day"], ["rest", "Minutes of rest in each hour"], ["days", "Hot days in the season (optional)"]] },
+    household: { h: "A household's hot season", lede: "Add up what a hot season costs one household, month by month: cooling, water, health, borrowing and the earnings lost on days too hot to work.",
+      f: [["months", "Months the hot season lasts"], ["cooling", "Extra spent on cooling each month (electricity, fans, ice)"], ["water", "Water bought each month"], ["health", "Health costs each month"], ["borrowing", "Interest or fees on money borrowed each month"], ["daysLost", "Days of work lost each month"], ["dayPay", "Earnings for one day of work"], ["income", "Household income each month (optional)"]] },
+    plan: { h: "What a heat plan costs to run", lede: "List each measure with its one-time cost, its yearly running cost and who pays each year. Yearly costs with no payer named are flagged: they are where protection lapses.",
+      cols: [["measure", "Measure"], ["once", "One-time cost"], ["yearly", "Yearly running cost"], ["payer", "Who pays each year"]] },
+    employer: { h: "The employer's ledger", lede: "The costs of heat a workplace already carries, set beside the costs of the measures being weighed, from your own figures.",
+      f: [["absenceDays", "Days of absence linked to heat in a year"], ["absenceCost", "Cost of one day of absence"], ["leavers", "Workers who leave because of heat, in a year"], ["replaceCost", "Cost of replacing one worker"], ["defects", "Defects and rework linked to heat, in a year"], ["overtime", "Overtime to catch up after hot days, in a year"], ["measuresOnce", "Measures: one-time cost"], ["measuresYearly", "Measures: yearly running cost"]] },
+    routes: { h: "Ways to pay", lede: "The routes money can take to pay for protection, each with what it needs, who carries the risk if it falls short, and an example from the checked records where one exists. Common Shade's summary of the routes; there is no fit score.",
+      cols: ["Route", "What it needs", "Who carries the risk if it falls short", "When money arrives", "Checked example on this site"] },
+    labels: { arr_unpaid: "Unpaid: pay falls with time not worked", arr_paid: "Counted as paid time", arr_rate: "Piece rate raised to keep daily pay whole",
+      restEmpty: "Enter pay, hours worked and minutes of rest an hour to see who carries the cost.", restNote: "Per day, in the currency you entered. A comparison of arrangements, not a recommendation.",
+      houseEmpty: "Enter how many months the hot season lasts, then any costs you know.", houseNote: "Your own figures, added up. Illustrative: it predicts nothing and stores nothing beyond this browser.",
+      planEmpty: "Add a measure, its one-time cost, its yearly running cost and who pays.", empEmpty: "Enter the costs of heat you already carry, and the costs of the measures you are weighing.",
+      empNote: "Your own figures side by side. No return is calculated, and costs workers carry outside the workplace are not counted here." },
+    clear: "Clear", print: "Print this page", addrow: "Add a measure"
+  },
+  here: { h: "Where heat's costs land here", lede: "Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.",
+    summary: "Records by part of the economy", none: "No checked record for this place yet; the records describe what has been found, not the place.",
+    note: "Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading." },
   editorial: "Common Shade's editorial reading of the cited claim, not a finding of the source.",
   build: "Built from data/heat-economy/flows.json. Each record cites a claim confirmed by a research batch's gate, or a staged source whose quoted words the source check found; a record whose evidence has not passed is held back."
 };

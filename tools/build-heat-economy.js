@@ -50,6 +50,7 @@ function body(esc) {
       <section class="cty-s" aria-labelledby="hx-l-h"><h2 id="hx-l-h">${esc(T.lands.h)}</h2><p class="he-intro">${esc(T.lands.lede)}</p>
         <div class="he-roles">${landsGroups.map(g => `<div class="he-role"><h3>${esc(g.a === "unstated" ? T.record.unstated : M.ACTOR[g.a].label)} <span class="he-n">${g.fl.length}</span></h3><ul class="hx-links">${g.fl.map(f => `<li>${link(f)}</li>`).join("")}</ul></div>`).join("")}</div></section>
       <section class="cty-s"><h2>${esc(T.next.h)}</h2><ul class="he-list">${T.next.items.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+        <p class="sol-caveat"><a href="/heat-economy/data/costs-land.csv" download>Download the records (CSV)</a> · <a href="/heat-economy/data/costs-land.json">JSON, with the role ledger</a></p>
         <p class="sol-caveat">${esc(T.build)}${m.held.length ? ` ${m.held.length} ${m.held.length === 1 ? "record is" : "records are"} held back.` : ""} Related: <a href="/paying-for-protection/">paying for heat protection</a>, <a href="/rest-without-losing-income/">rest without losing income</a>, <a href="/social-protection/">who could help a household through a hot season</a>, <a href="/living-knowledge/conditions/">what lets people use a practice</a>.</p></section>`;
 }
 
@@ -86,10 +87,77 @@ function ledgerMd(SITE) {
   return [`## ${L.title}`, "", L.lede, "", `${SITE}/heat-economy/who-keeps-it-running/`, "", L.how, "",
     ...P.map(p => `- ${p.label}: ${Object.entries(M.ROLE).map(([k, l]) => `${l}: ${(p.na || []).includes(k) ? "not applicable" : who(p.roles[k])}`).join("; ")}. ${M.RUNNING[p.running_payer]}.${p.split ? ` Where roles differ: ${p.split}` : ""} Common Shade's reading: ${p.reading}`), ""].join("\n");
 }
+// "Work it through" (/heat-economy/work-it-through/): the decision tools, Phase 4. The routes table cites checked flows
+// as examples; everything else on the page is the reader's own figures, computed by heat-economy/tools-core.js.
+const ROUTES = [
+  { id: "budget", label: "A public budget line", needs: "A line in the annual budget of the body that runs the protection, renewed each year", risk: "The public body, and the people who lose the protection if the line is cut", when: "Each budget year", ex: ["f-bkk-public-goods", "f-bkk-plan-cost"] },
+  { id: "disaster", label: "Disaster and contingency funds", needs: "Rules that let the fund pay for heat, and a way for local offices to draw on it", risk: "The fund's owner; the money may arrive only once a hazard is declared", when: "Before a season where rules allow, or after an alert", ex: ["f-in-disaster-funds"] },
+  { id: "transfer", label: "National funds for local governments", needs: "An application that fits the fund's rules, and capacity to prepare it", risk: "The local government, if the grant ends before the protection does", when: "Grant cycles of a few years", ex: ["f-th-envfund"] },
+  { id: "climate", label: "International climate funds", needs: "A project prepared to the fund's standards, often through a national body", risk: "The national government and implementing partners", when: "Project cycles, often slow to start", ex: ["f-bd-health-adaptation", "f-world-adaptation-finance"] },
+  { id: "partners", label: "Development partners and NGOs", needs: "A partner whose priorities match, and a plan for what happens when the project ends", risk: "The city or community, when partner money ends", when: "Project by project", ex: ["f-bd-narayanganj"] },
+  { id: "social", label: "Social protection", needs: "A programme that reaches the people affected, and a rule that counts heat", risk: "Households, where the programme does not reach them or pays too late", when: "On the programme's schedule, or after a trigger", ex: [], see: ["/social-protection/", "Who could help a household through a hot season"] },
+  { id: "insurance", label: "Insurance and pre-arranged payouts", needs: "A trigger that matches the harm, data to measure it, and someone to pay the premium", risk: "People whose losses the trigger does not catch (basis risk)", when: "Days to weeks after a trigger", ex: [], see: ["/paying-when-heat-strikes/", "Paying when heat strikes"] },
+  { id: "employer", label: "Employers and buyers", needs: "An agreement on who pays for rest, water and cooling, and checks that it happens", risk: "Workers, where costs are passed down the value chain", when: "In contracts and wages", ex: [], see: ["/heat-economy/who-keeps-it-running/#p-factory-cooling", "Who keeps it running: cooling inside factories"] }
+];
+function toolsBody(esc) {
+  const X = T.tools, F = M.load().public, byId = Object.fromEntries(F.map(f => [f.id, f]));
+  const field = (k, l) => `<label class="hx-f"><span>${esc(l)}</span><input name="${esc(k)}" inputmode="decimal" autocomplete="off"></label>`;
+  const tool = (id, h, lede, inner) => `<section class="cty-s hx-tool" aria-labelledby="hx-${id}-h"><h2 id="hx-${id}-h">${esc(h)}</h2><p class="he-intro">${esc(lede)}</p>
+        <form class="cs-card hx-form" data-tool="${id}" novalidate>${inner}<p class="hx-actions"><button type="button" class="hx-btn" data-clear>${esc(X.clear)}</button></p></form>
+        <div class="cs-card hx-out" data-out="${id}"><p class="sol-caveat">${esc(X.limits)}</p></div></section>`;
+  const planRow = `<div class="hx-row" data-row>${X.plan.cols.map(([k, l]) => `<label class="hx-f"><span>${esc(l)}</span><input name="${esc(k)}"${k === "once" || k === "yearly" ? ' inputmode="decimal"' : ""} autocomplete="off"></label>`).join("")}</div>`;
+  const ex = r => [...r.ex.filter(id => byId[id]).map(id => `<a href="/heat-economy/where-costs-land/#${esc(id)}">${esc(M.placeLabel(byId[id].place))}</a>`), ...(r.see ? [`<a href="${esc(r.see[0])}">${esc(r.see[1])}</a>`] : [])].join("; ") || "No checked example in these records yet";
+  return `
+      <section class="cty-s"><p class="he-intro">${esc(X.how)}</p><p class="hx-actions"><button type="button" class="hx-btn" data-print hidden>${esc(X.print)}</button></p></section>
+      ${tool("rest", X.rest.h, X.rest.lede, X.rest.f.map(([k, l]) => field(k, l)).join(""))}
+      ${tool("household", X.household.h, X.household.lede, X.household.f.map(([k, l]) => field(k, l)).join(""))}
+      ${tool("plan", X.plan.h, X.plan.lede, planRow.repeat(4) + `<p class="hx-actions"><button type="button" class="hx-btn" data-addrow>${esc(X.addrow)}</button></p>`)}
+      ${tool("employer", X.employer.h, X.employer.lede, X.employer.f.map(([k, l]) => field(k, l)).join(""))}
+      <section class="cty-s" aria-labelledby="hx-routes-h"><h2 id="hx-routes-h">${esc(X.routes.h)}</h2><p class="he-intro">${esc(X.routes.lede)}</p>
+        <div class="fo-tablewrap" role="region" aria-label="${esc(X.routes.h)}" tabindex="0"><table class="fo-table"><thead><tr>${X.routes.cols.map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead>
+        <tbody>${ROUTES.map(r => `<tr id="route-${r.id}"><th scope="row">${esc(r.label)}</th><td>${esc(r.needs)}</td><td>${esc(r.risk)}</td><td>${esc(r.when)}</td><td>${ex(r)}</td></tr>`).join("")}</tbody></table></div>
+        <p class="sol-caveat">${esc(T.editorial)} <a href="/heat-economy/who-keeps-it-running/">Who keeps it running</a> · <a href="/heat-economy/where-costs-land/">Where heat's costs land</a></p></section>`;
+}
+function toolsMd(SITE) {
+  const X = T.tools, F = Object.fromEntries(M.load().public.map(f => [f.id, f]));
+  return [`## ${X.title}`, "", X.lede, "", `${SITE}/heat-economy/work-it-through/`, "", X.how, "", X.limits, "", `### ${X.routes.h}`, "", X.routes.lede, "",
+    ...ROUTES.map(r => `- ${r.label}. Needs: ${r.needs}. Risk if it falls short: ${r.risk}. When money arrives: ${r.when}. Checked example: ${[...r.ex.filter(id => F[id]).map(id => `${M.placeLabel(F[id].place)} (${SITE}/heat-economy/where-costs-land/#${id})`), ...(r.see ? [`${r.see[1]} (${SITE}${r.see[0]})`] : [])].join("; ") || "none in these records yet"}.`), ""].join("\n");
+}
+// Phase 5: "Where heat's costs land here" on country and city pages (between <!--hx-ctx--> markers, safe to rerun), and
+// the open data in /heat-economy/data/ (flows and the role ledger, figures in their frames, never totals)
+const COUNTRY_PAGE = { BD: "bangladesh", IN: "india", ID: "indonesia", NP: "nepal", PH: "philippines", LK: "sri-lanka", TH: "thailand" };
+const CITY_PAGE = { ahmedabad: ["IN", /ahmedabad/i], bangkok: ["TH", /bangkok/i], bengaluru: ["IN", /bengaluru/i], bhubaneswar: ["IN", /bhubaneswar/i], chattogram: ["BD", /chattogram/i],
+  chennai: ["IN", /chennai/i], colombo: ["LK", /colombo/i], delhi: ["IN", /delhi/i], dhaka: ["BD", /dhaka/i], hyderabad: ["IN", /^hyderabad$/i], kathmandu: ["NP", /kathmandu/i],
+  kolkata: ["IN", /kolkata/i], mumbai: ["IN", /mumbai/i], singapore: ["SG", /./], jakarta: ["ID", /jakarta/i], manila: ["PH", /manila/i], surabaya: ["ID", /surabaya/i] };
+function context(ROOT) {
+  const fs = require("fs"), path = require("path"), F = M.load().public, esc = x => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  const pages = [...Object.entries(COUNTRY_PAGE).map(([c, slug]) => [`countries/${slug}`, F.filter(f => f.place.country === c)]),
+    ...Object.entries(CITY_PAGE).map(([slug, [c, re]]) => [`cities/${slug}`, F.filter(f => f.place.country === c && (c === "SG" || (f.place.area && re.test(f.place.area))))])];
+  pages.forEach(([slug, list]) => {
+    const file = path.join(ROOT, slug, "index.html"); if (!fs.existsSync(file)) return;
+    let h = fs.readFileSync(file, "utf8").replace(/\n?\s*<!--hx-ctx-->[\s\S]*?<!--\/hx-ctx-->/, ""); const at = h.lastIndexOf("</main>"); if (at < 0) return;
+    const by = Object.keys(M.CHANNEL).map(c => [c, list.filter(f => f.channel === c)]).filter(([, l]) => l.length);
+    const inner = list.length ? `<details><summary>${esc(T.here.summary)}: ${by.map(([c, l]) => `${esc(M.CHANNEL[c].label)} (${l.length})`).join(", ")}</summary><ul class="hx-links">${list.map(f => `<li><a href="/heat-economy/where-costs-land/#${esc(f.id)}">${esc(f.evidence.text)}</a></li>`).join("")}</ul></details>` : `<span>${esc(T.here.none)}</span>`;
+    const block = `\n  <!--hx-ctx--><section class="container hub" aria-label="${esc(T.here.h)}"><p class="hub-p"><b>${esc(T.here.h)}.</b> ${esc(T.here.lede)}</p>${inner}<p class="sol-caveat">${esc(T.here.note)} <a href="/heat-economy/who-keeps-it-running/">Who keeps it running</a> · <a href="/heat-economy/work-it-through/">Work it through</a></p></section><!--/hx-ctx-->`;
+    fs.writeFileSync(file, h.slice(0, at).replace(/\s*$/, "") + block + "\n  " + h.slice(at));
+  });
+}
+function exportData(ROOT) {
+  const fs = require("fs"), path = require("path"), F = M.load().public, P = M.protections().public, dir = path.join(ROOT, "heat-economy", "data");
+  fs.mkdirSync(dir, { recursive: true });
+  const flows = F.map(f => ({ id: f.id, channel: f.channel, channel_label: M.CHANNEL[f.channel].label, place: M.placeLabel(f.place), country: f.place.country, area: f.place.area || null,
+    text: f.evidence.text, figures: f.figures || [], method: f.method, first: f.first, lands: f.lands, visibility: f.visibility, reading: f.reading, reading_is: "Common Shade's editorial reading", sources: f.evidence.sources }));
+  fs.writeFileSync(path.join(dir, "costs-land.json"), JSON.stringify({ about: T.lede, rules: "Figures keep their sources' frames and are never added together; first, lands, visibility and reading are Common Shade's editorial readings.", flows,
+    protections: P.map(p => ({ id: p.id, label: p.label, roles: p.roles, not_applicable: p.na || [], running_payer: p.running_payer, split: p.split, reading: p.reading, evidence: p.ev.map(e => ({ kind: e.kind, id: e.id, text: e.text })) })) }, null, 1) + "\n");
+  const cell = v => { const x = String(v == null ? "" : v); return /[",\n\r]/.test(x) ? `"${x.replace(/"/g, '""')}"` : x; };
+  const rows = [["id", "channel", "place", "text", "figures", "method", "first falls on", "ends up with", "visibility", "reading (editorial)", "source urls"],
+    ...flows.map(f => [f.id, f.channel_label, f.place, f.text, f.figures.map(g => `${g.value} (${g.unit}; ${g.year}; ${g.scope}; ${g.method})`).join(" | "), f.method, f.first, f.lands || "not stated", f.visibility, f.reading, f.sources.map(x => x.url).join(" ")])];
+  fs.writeFileSync(path.join(dir, "costs-land.csv"), "\ufeff" + rows.map(r => r.map(cell).join(",")).join("\r\n") + "\r\n");
+}
 function md(SITE) {
   const m = M.load(), P = m.public, v = M.views(P);
   return [`## ${T.title}`, "", T.lede, "", `${SITE}/heat-economy/where-costs-land/`, "", T.how, "", ...T.limits.map(l => `- ${l}`), "",
     ...v.byChannel.filter(c => c.flows.length).flatMap(c => [`### ${c.label}`, "", ...c.flows.map(f => `- ${M.placeLabel(f.place)}: ${f.evidence.text}${(f.figures || []).length ? ` Figures: ${f.figures.map(g => `${g.value} (${g.unit}; ${g.year}${g.period ? `, ${g.period}` : ""}; ${g.scope}; ${M.METHOD[g.method].toLowerCase()})`).join("; ")}.` : ""} First falls on: ${f.first ? M.ACTOR[f.first].label : T.record.unstated}; ends up with: ${f.lands ? M.ACTOR[f.lands].label : T.record.unstated}; ${M.VISIBILITY[f.visibility].label.toLowerCase()} (Common Shade's reading: ${f.reading}) Source: ${f.evidence.sources.map(s => `${s.label} ${s.url}`).join("; ")}`), ""]),
     ...(v.empty.length ? [`${T.channels.none} ${v.empty.join(", ")}. ${T.channels.noneNote}`, ""] : [])].join("\n");
 }
-module.exports = { body, md, ledgerBody, ledgerMd };
+module.exports = { body, md, ledgerBody, ledgerMd, toolsBody, toolsMd, ROUTES, context, exportData, COUNTRY_PAGE, CITY_PAGE };

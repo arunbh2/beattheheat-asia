@@ -1461,6 +1461,8 @@ Grouped by who ends up carrying the cost, as Common Shade reads each record.
 - Protections whose running costs no one is named to pay.
 - Tools for a worker organisation, a city, an employer and a funder to work through their own figures.
 
+[Download the records (CSV)](https://beattheheat.asia/heat-economy/data/costs-land.csv) · [JSON, with the role ledger](https://beattheheat.asia/heat-economy/data/costs-land.json)
+
 Built from data/heat-economy/flows.json. Each record cites a claim confirmed by a research batch's gate, or a staged source whose quoted words the source check found; a record whose evidence has not passed is held back. 1 record is held back. Related: [paying for heat protection](https://beattheheat.asia/paying-for-protection/), [rest without losing income](https://beattheheat.asia/rest-without-losing-income/), [who could help a household through a hot season](https://beattheheat.asia/social-protection/), [what lets people use a practice](https://beattheheat.asia/living-knowledge/conditions/).
 
 ---

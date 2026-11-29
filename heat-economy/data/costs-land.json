@@ -1,0 +1,3162 @@
+{
+ "about": "Heat's costs fall on bodies, hours, household budgets, care work and public budgets, often far from where the heat was felt. This page follows them, one checked statement at a time.",
+ "rules": "Figures keep their sources' frames and are never added together; first, lands, visibility and reading are Common Shade's editorial readings.",
+ "flows": [
+  {
+   "id": "f-th-sugarcane-output",
+   "channel": "work",
+   "channel_label": "Work and earnings",
+   "place": "Thailand",
+   "country": "TH",
+   "area": null,
+   "text": "Among 287 Thai sugarcane workers, each degree of full-shift heat was associated with about 9 fewer stalks harvested per hour.",
+   "figures": [
+    {
+     "value": "9 fewer stalks harvested per hour",
+     "unit": "stalks per hour, for each degree of full-shift heat",
+     "year": "not stated in the claim",
+     "scope": "287 sugarcane workers in Thailand",
+     "method": "observed"
+    }
+   ],
+   "method": "observed",
+   "first": "workers",
+   "lands": null,
+   "visibility": "studied",
+   "reading": "Output falls with heat; who carries the lost output (workers paid by the stalk, or growers) is not stated.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Scandinavian Journal of Work, Environment and Health: Effect of occupation-related heat stress exposure on productivity among sugarcane workers in Thailand, 2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42853598/"
+    }
+   ]
+  },
+  {
+   "id": "f-tn-productivity",
+   "channel": "work",
+   "channel_label": "Work and earnings",
+   "place": "Tamil Nadu, India",
+   "country": "IN",
+   "area": "Tamil Nadu",
+   "text": "Across 11 districts of Tamil Nadu, WBGT measured at outdoor workplaces exceeded 30°C, and among 1,560 informal outdoor workers higher heat was associated with 1.4 times the risk of reported productivity loss.",
+   "figures": [
+    {
+     "value": "1.4 times the risk",
+     "unit": "relative risk of reported productivity loss",
+     "year": "not stated in the claim",
+     "scope": "1,560 informal outdoor workers in 11 districts",
+     "method": "observed"
+    }
+   ],
+   "method": "observed",
+   "first": "workers",
+   "lands": "workers",
+   "visibility": "studied",
+   "reading": "Informal outdoor workers carry productivity loss with no employer or scheme named to share it.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Scientific Reports: Quantifying the impact of heat stress on labour productivity in outdoor workplaces in Southern India amid a changing climate, 2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41857093/"
+    }
+   ]
+  },
+  {
+   "id": "f-manufacturing-productivity",
+   "channel": "work",
+   "channel_label": "Work and earnings",
+   "place": "Several countries in Asia",
+   "country": "ASIA",
+   "area": null,
+   "text": "The report cites an estimated average fall of 1.5% in productivity for moderate effort in manufacturing for every 1 °C above 25 °C WBGT.",
+   "figures": [
+    {
+     "value": "1.5%",
+     "unit": "fall in productivity for moderate effort, for every 1 °C above 25 °C WBGT",
+     "year": "as cited in a 2025 report",
+     "scope": "manufacturing",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "first": "workers",
+   "lands": "employers",
+   "visibility": "studied",
+   "reading": "Lost output shows first in workers' bodies and then in employers' production.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Cornell Global Labor Institute and IFC, with ILO Better Work: The Heat is On: how heat stress impacts the apparel industry, jobs, and worker health, 2025",
+     "url": "https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf"
+    }
+   ]
+  },
+  {
+   "id": "f-sg-income-loss",
+   "channel": "work",
+   "channel_label": "Work and earnings",
+   "place": "Singapore",
+   "country": "SG",
+   "area": null,
+   "text": "A Singapore study of 355 workers estimated that reduced productivity on each hot day meant a median income loss of S$21 per worker.",
+   "figures": [
+    {
+     "value": "S$21",
+     "unit": "median income loss per worker per hot day",
+     "currency": "SGD",
+     "year": "2024 (research summary)",
+     "scope": "355 workers in Singapore",
+     "method": "estimate"
+    }
+   ],
+   "method": "estimate",
+   "first": "workers",
+   "lands": "workers",
+   "visibility": "studied",
+   "reading": "An estimate from lost productivity, not observed wage loss.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "National University of Singapore Medicine: Heat stress causes lower fertility, productivity and reduced cognitive capacity: Project HeatSafe",
+     "url": "https://medicine.nus.edu.sg/news/heat-stress-causes-lower-fertility-productivity-and-reduced-cognitive-capacity-project-heatsafe/"
+    }
+   ]
+  },
+  {
+   "id": "f-pk-weighed-pay",
+   "channel": "work",
+   "channel_label": "Work and earnings",
+   "place": "Pakistan",
+   "country": "PK",
+   "area": null,
+   "text": "A 2017 report from Pakistan's cotton belt described cotton picked by hand, with women carrying their bundles to be weighed at the end of the day to determine their pay; women made up the bulk of an estimated half a million cotton pickers.",
+   "figures": [],
+   "method": "reported",
+   "first": "women",
+   "lands": "women",
+   "visibility": "studied",
+   "reading": "Where pay is set by the weight picked, any slowing in the heat comes out of the picker's pay.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "The Express Tribune, from Reuters: Women pickers toil unprotected in cotton fields (Thomson Reuters Foundation report), 2017",
+     "url": "https://tribune.com.pk/story/1502534/women-pickers-toil-unprotected-pakistans-cotton-fields"
+    }
+   ]
+  },
+  {
+   "id": "f-dhaka-quota-water",
+   "channel": "work",
+   "channel_label": "Work and earnings",
+   "place": "Dhaka, Bangladesh",
+   "country": "BD",
+   "area": "Dhaka",
+   "text": "In a qualitative study at two garment factories in Dhaka in 2022, workers and health professionals attributed headaches, dizziness, fatigue and nausea to heat, and quota pressures restricted workers' use of drinking water.",
+   "figures": [],
+   "method": "reported",
+   "first": "workers",
+   "lands": "workers",
+   "visibility": "studied",
+   "reading": "Production quotas push the cost of drinking and resting back onto workers' health.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Yeasmin et al., Environmental and Occupational Health Practice: Heat impacts on health and productivity: the case of two ready-made garment factories in tropical Bangladesh, 2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40568029/"
+    }
+   ]
+  },
+  {
+   "id": "f-mp-cotton-unprotected",
+   "channel": "work",
+   "channel_label": "Work and earnings",
+   "place": "Madhya Pradesh, India",
+   "country": "IN",
+   "area": "Madhya Pradesh",
+   "text": "The workshops highlighted inadequate access to safe drinking water, sanitation, washing areas, resting spaces and safe transport, and that the farmers lack coverage under labour legislation and social protection systems.",
+   "figures": [],
+   "method": "reported",
+   "first": "farmers",
+   "lands": "farmers",
+   "visibility": "uncovered",
+   "reading": "Outside labour law and social protection, small farmers carry heat's costs themselves.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "International Labour Organization: Cotton farming communities trained on safe work practices amid extreme heat in India, 2026",
+     "url": "https://www.ilo.org/resource/news/cotton-farming-communities-trained-safe-work-practices-amid-extreme-heat"
+    }
+   ]
+  },
+  {
+   "id": "f-gig-riders",
+   "channel": "firms",
+   "channel_label": "Firms and value chains",
+   "place": "Several countries in Asia",
+   "country": "ASIA",
+   "area": null,
+   "text": "Few delivery platforms in Asia make concessions to riders in hot weather, and riders may not be allowed into restaurants to pick up orders, get a drink of water or use the washroom, according to a source quoted by Eco-Business.",
+   "figures": [],
+   "method": "reported",
+   "first": "workers",
+   "lands": "workers",
+   "visibility": "uncovered",
+   "reading": "Platforms that make no hot-weather concessions leave riders to find water, rest and toilets on their own time.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Eco-Business: Heatwave fee for Asia's gig workers does little to cool climate stress",
+     "url": "https://www.eco-business.com/news/heatwave-fee-for-asias-gig-workers-does-little-to-cool-climate-stress/"
+    }
+   ]
+  },
+  {
+   "id": "f-blr-led",
+   "channel": "firms",
+   "channel_label": "Firms and value chains",
+   "place": "near Bengaluru, India",
+   "country": "IN",
+   "area": "near Bengaluru",
+   "text": "In garment factories near Bengaluru, a working paper found that switching to LED lighting, which gives off less heat, softened the drop in output on hot days.",
+   "figures": [],
+   "method": "observed",
+   "first": "employers",
+   "lands": "employers",
+   "visibility": "studied",
+   "reading": "Output falls on hot days inside factories; a change to the building softened it.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Adhvaryu, Kala and Nyshadham, MIT CEEPR working paper: The light and the heat: productivity co-benefits of energy-saving technology, 2017",
+     "url": "https://ceepr.mit.edu/wp-content/uploads/2021/09/2017-019.pdf"
+    }
+   ]
+  },
+  {
+   "id": "f-pk-health-costs",
+   "channel": "health",
+   "channel_label": "Health and care",
+   "place": "Punjab, Pakistan",
+   "country": "PK",
+   "area": "Punjab",
+   "text": "A survey of 600 women cotton pickers in three Punjab districts found lower health costs among pickers trained in precautionary measures under Better Cotton, and that distance from hospital affected health costs.",
+   "figures": [],
+   "method": "reported",
+   "first": "women",
+   "lands": "households",
+   "visibility": "studied",
+   "reading": "Health costs fall on pickers' households, and distance to a hospital adds to them.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Yasin et al., Environmental Science and Pollution Research: Impact of Better Cotton Initiative on health cost and pesticide exposure of women cotton pickers in Punjab, Pakistan, 2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32865685/"
+    }
+   ]
+  },
+  {
+   "id": "f-in-toilets",
+   "channel": "health",
+   "channel_label": "Health and care",
+   "place": "India",
+   "country": "IN",
+   "area": null,
+   "text": "In a study of Indian women workers across several kinds of work, 87% of those with poor or no toilets at work reported genitourinary problems, and about 1 in 10 showed heat strain and moderate dehydration.",
+   "figures": [
+    {
+     "value": "87%",
+     "unit": "share reporting genitourinary problems, among women with poor or no toilets at work",
+     "year": "not stated in the claim",
+     "scope": "Indian women workers across several kinds of work",
+     "method": "reported"
+    }
+   ],
+   "method": "reported",
+   "first": "women",
+   "lands": "women",
+   "visibility": "studied",
+   "reading": "Without toilets at work, women carry the cost in their health.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Global Health Action: Heat stress and inadequate sanitary facilities at workplaces: an occupational health concern for women?, 2016",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5025522/"
+    }
+   ]
+  },
+  {
+   "id": "f-in-salt-kidney",
+   "channel": "health",
+   "channel_label": "Health and care",
+   "place": "India",
+   "country": "IN",
+   "area": null,
+   "text": "In seven Indian salt pans, where there is no pesticide exposure, 87% of 352 workers exceeded the heat-stress limit and median water intake over the workday was one litre. Workers above the limit had 2.9 times the odds of reduced kidney function.",
+   "figures": [
+    {
+     "value": "87% of 352 workers",
+     "unit": "share exceeding the heat-stress limit",
+     "year": "not stated in the claim",
+     "scope": "seven Indian salt pans",
+     "method": "observed"
+    }
+   ],
+   "method": "observed",
+   "first": "workers",
+   "lands": "workers",
+   "visibility": "studied",
+   "reading": "Long-term health costs, such as reduced kidney function, are carried by the workers.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Kidney International Reports: Occupational heat stress and kidney health in salt pan workers, 2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37441492/"
+    }
+   ]
+  },
+  {
+   "id": "f-sindh-care-time",
+   "channel": "health",
+   "channel_label": "Health and care",
+   "place": "Sindh, Pakistan",
+   "country": "PK",
+   "area": "Sindh",
+   "text": "The same assessment found women's waking hours split almost evenly between cotton farming and unpaid domestic and care work, with only 4% left for leisure or learning.",
+   "figures": [
+    {
+     "value": "4%",
+     "unit": "share of waking hours left for leisure or learning",
+     "year": "2025 (assessment)",
+     "scope": "300 women cotton farmers in four districts of Sindh",
+     "method": "reported"
+    }
+   ],
+   "method": "reported",
+   "first": "women",
+   "lands": "carers",
+   "visibility": "uncovered",
+   "reading": "Unpaid care work fills the hours that could go to rest and recovery; it is paid by no one.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Better Cotton Initiative (study by Ardis Research & Consultancy): Co-creating sustainable futures with women cotton farmers in Pakistan: insights on time use, support structures and farm-level programming, 2025",
+     "url": "https://bettercotton.org/wp-content/uploads/2026/01/Co-Creating-Sustainable-Futures-With-Women-Farmers-in-Pakistan.pdf"
+    }
+   ]
+  },
+  {
+   "id": "f-care-recovery",
+   "channel": "health",
+   "channel_label": "Health and care",
+   "place": "Several countries in Asia",
+   "country": "ASIA",
+   "area": null,
+   "text": "Pregnant workers and workers with long commutes or unpaid care responsibilities may have less time to rest, rehydrate and recover outside working hours.",
+   "figures": [],
+   "method": "guidance",
+   "first": "workers",
+   "lands": "carers",
+   "visibility": "uncovered",
+   "reading": "Recovery outside working hours depends on care duties and commutes, which no workplace measure pays for.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "GIZ FABRIC Cambodia, with Cornell Global Labor Institute: Mitigating heat stress in the garment, footwear, and travel goods sector (Sustainability Recommendation Paper), 2026",
+     "url": "https://www.giz.de/sites/default/files/media/els-document/2026-06/5-heat-stress-srp-final_2.pdf"
+    }
+   ]
+  },
+  {
+   "id": "f-home-recovery",
+   "channel": "household",
+   "channel_label": "Household budgets",
+   "place": "Several countries in Asia",
+   "country": "ASIA",
+   "area": null,
+   "text": "Heat at home disrupts workers' sleep and recovery, and its effects carry into the production environment even in factories with effective indoor cooling.",
+   "figures": [],
+   "method": "reported",
+   "first": "households",
+   "lands": "employers",
+   "visibility": "uncovered",
+   "reading": "Heat at home is a household cost that also reaches the factory floor.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Cornell Global Labor Institute: Cooling before it got cool: case studies in heat adaptation in Southeast Asian factories, 2026",
+     "url": "https://archive.ilr.cornell.edu/sites/default/files-d8/2026-01/gli-cooling-before-it-got-cool-jan-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "f-bkk-childcare-power",
+   "channel": "energy",
+   "channel_label": "Energy",
+   "place": "Bangkok, Thailand",
+   "country": "TH",
+   "area": "Bangkok",
+   "text": "In consultations for Bangkok's financing strategy, participants said some childcare centres could not install air conditioning because of concerns about electricity costs.",
+   "figures": [],
+   "method": "reported",
+   "first": "providers",
+   "lands": "children",
+   "visibility": "studied",
+   "reading": "Electricity costs decide whether a childcare centre can cool its rooms.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "UNDP and Bangkok Metropolitan Administration: Bangkok's Financing Strategy for Tackling Urban Heat Challenges, 2026",
+     "url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-10/en-undp-bma_financial_strategy_on_urban_heat.pdf"
+    }
+   ]
+  },
+  {
+   "id": "f-bkk-plan-cost",
+   "channel": "public",
+   "channel_label": "Public budgets",
+   "place": "Bangkok, Thailand",
+   "country": "TH",
+   "area": "Bangkok",
+   "text": "A 2026 financing strategy with UNDP costs the plan at about THB 146 million to set up and THB 10.8 million a year to run. These are indicative costs, not a budget shortfall: the plan is mainly paid for from existing city budgets.",
+   "figures": [
+    {
+     "value": "THB 146 million",
+     "unit": "indicative cost to set up the plan",
+     "currency": "THB",
+     "year": "2026",
+     "scope": "Bangkok's Urban Heat Management Action Plan",
+     "method": "estimate"
+    },
+    {
+     "value": "THB 10.8 million a year",
+     "unit": "indicative running cost",
+     "currency": "THB",
+     "year": "2026",
+     "period": "per year",
+     "scope": "Bangkok's Urban Heat Management Action Plan",
+     "method": "estimate"
+    }
+   ],
+   "method": "estimate",
+   "first": "cities",
+   "lands": "cities",
+   "visibility": "routine",
+   "reading": "Set-up and running costs are kept apart; the plan is paid for mainly from existing city budgets.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "UNDP and Bangkok Metropolitan Administration: Bangkok's Financing Strategy for Tackling Urban Heat Challenges, 2026",
+     "url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-10/en-undp-bma_financial_strategy_on_urban_heat.pdf"
+    }
+   ]
+  },
+  {
+   "id": "f-bkk-running-gap",
+   "channel": "public",
+   "channel_label": "Public budgets",
+   "place": "Bangkok, Thailand",
+   "country": "TH",
+   "area": "Bangkok",
+   "text": "The city reported that it generally receives enough money to build, but running costs are not always covered, which limits continuity and scaling.",
+   "figures": [],
+   "method": "administrative",
+   "first": "cities",
+   "lands": null,
+   "visibility": "uncovered",
+   "reading": "Money arrives to build; running costs are not always covered, so protection can lapse.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "UNDP and Bangkok Metropolitan Administration: Bangkok's Financing Strategy for Tackling Urban Heat Challenges, 2026",
+     "url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-10/en-undp-bma_financial_strategy_on_urban_heat.pdf"
+    }
+   ]
+  },
+  {
+   "id": "f-bkk-public-goods",
+   "channel": "public",
+   "channel_label": "Public budgets",
+   "place": "Bangkok, Thailand",
+   "country": "TH",
+   "area": "Bangkok",
+   "text": "Most of the plan's projects are public goods with little potential to earn revenue, so the strategy matches each to the financing that fits it, which for most means public budgets.",
+   "figures": [],
+   "method": "administrative",
+   "first": "cities",
+   "lands": "cities",
+   "visibility": "routine",
+   "reading": "Most heat protection earns no revenue, so its cost stays with public budgets.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "UNDP and Bangkok Metropolitan Administration: Bangkok's Financing Strategy for Tackling Urban Heat Challenges, 2026",
+     "url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-10/en-undp-bma_financial_strategy_on_urban_heat.pdf"
+    }
+   ]
+  },
+  {
+   "id": "f-bkk-unregistered",
+   "channel": "public",
+   "channel_label": "Public budgets",
+   "place": "Bangkok, Thailand",
+   "country": "TH",
+   "area": "Bangkok",
+   "text": "In consultations for Bangkok's financing strategy, participants said residents who use local services but are not registered in Bangkok mean some project budgets have to stretch to cover them.",
+   "figures": [],
+   "method": "reported",
+   "first": "cities",
+   "lands": "cities",
+   "visibility": "uncovered",
+   "reading": "Services used by residents who are not registered stretch budgets that count only registered people.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "UNDP and Bangkok Metropolitan Administration: Bangkok's Financing Strategy for Tackling Urban Heat Challenges, 2026",
+     "url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-10/en-undp-bma_financial_strategy_on_urban_heat.pdf"
+    }
+   ]
+  },
+  {
+   "id": "f-th-envfund",
+   "channel": "public",
+   "channel_label": "Public budgets",
+   "place": "Thailand",
+   "country": "TH",
+   "area": null,
+   "text": "Under the Environmental Fund, a local government adaptation project can request up to THB 5 million for up to three years, with at least 70% of the budget spent on activities. About 74.8% of the fund's disbursements have gone to local governments.",
+   "figures": [
+    {
+     "value": "THB 5 million",
+     "unit": "maximum request per local adaptation project, for up to three years",
+     "currency": "THB",
+     "year": "not stated in the claim",
+     "scope": "Thailand's Environmental Fund",
+     "method": "administrative"
+    }
+   ],
+   "method": "administrative",
+   "first": "national",
+   "lands": "cities",
+   "visibility": "routine",
+   "reading": "A national fund that local governments can draw on for adaptation.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "UNDP and Bangkok Metropolitan Administration: Bangkok's Financing Strategy for Tackling Urban Heat Challenges, 2026",
+     "url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-10/en-undp-bma_financial_strategy_on_urban_heat.pdf"
+    }
+   ]
+  },
+  {
+   "id": "f-in-plans-finance",
+   "channel": "public",
+   "channel_label": "Public budgets",
+   "place": "India",
+   "country": "IN",
+   "area": null,
+   "text": "A 2023 review of 37 Indian heat action plans found them underfunded: only two cited specific sources of finance for any of their actions.",
+   "figures": [
+    {
+     "value": "only two",
+     "unit": "plans citing specific sources of finance for any action",
+     "year": "2023 (review)",
+     "scope": "37 Indian heat action plans",
+     "method": "administrative"
+    }
+   ],
+   "method": "administrative",
+   "first": "cities",
+   "lands": null,
+   "visibility": "uncovered",
+   "reading": "Most plans name actions without naming who pays for them.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Centre for Policy Research: Finding the Finance, a guide to identifying centrally sponsored schemes to fund heat resilience",
+     "url": "https://cprindia.org/workingpapers/finding-the-finance-a-guide-to-identifying-centrally-sponsored-schemes-to-fund-heat-resilience-solutions/"
+    },
+    {
+     "label": "Centre for Policy Research, 2023: assessment of 37 heat action plans",
+     "url": "https://cprindia.org/briefsreports/how-is-india-adapting-to-heatwaves-an-assessment-of-heat-action-plans-with-insights-for-transformative-climate-action/"
+    }
+   ]
+  },
+  {
+   "id": "f-in-disaster-funds",
+   "channel": "public",
+   "channel_label": "Public budgets",
+   "place": "Kerala, India",
+   "country": "IN",
+   "area": "Kerala",
+   "text": "Since September 2024, Indian states may use their disaster mitigation funds for heatwave projects; Kerala gave each district collector ₹1 crore for heat protection such as drinking water kiosks and cooling centres.",
+   "figures": [
+    {
+     "value": "₹1 crore",
+     "unit": "given to each district collector for heat protection",
+     "currency": "INR",
+     "year": "since September 2024",
+     "scope": "Kerala",
+     "method": "administrative"
+    }
+   ],
+   "method": "administrative",
+   "first": "national",
+   "lands": "cities",
+   "visibility": "routine",
+   "reading": "Disaster mitigation money can now reach heat protection through district offices.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Natural Resources Defense Council (NRDC): Extreme Heat in India: A Review of the Evolving Policy and Practice Landscape, 2026",
+     "url": "https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf"
+    }
+   ]
+  },
+  {
+   "id": "f-bd-narayanganj",
+   "channel": "public",
+   "channel_label": "Public budgets",
+   "place": "Narayanganj, Bangladesh",
+   "country": "BD",
+   "area": "Narayanganj",
+   "text": "Narayanganj's 2025 heat action plan gives each short-term action a tentative cost in taka and names potential funding sources, often development partners and NGOs.",
+   "figures": [],
+   "method": "administrative",
+   "first": "cities",
+   "lands": "funders",
+   "visibility": "studied",
+   "reading": "Costs are named, and the hoped-for payers are often development partners and NGOs rather than a recurring city budget.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Narayanganj City Corporation: Heat Action Plan, 2025",
+     "url": "https://southasia.iclei.org/wp-content/uploads/2026/02/Heat-Action-Plan_Narayanganj_Final_9th-Sept_2025_compressed.pdf"
+    }
+   ]
+  },
+  {
+   "id": "f-bd-health-adaptation",
+   "channel": "public",
+   "channel_label": "Public budgets",
+   "place": "Bangladesh",
+   "country": "BD",
+   "area": null,
+   "text": "Bangladesh's Health National Adaptation Plan 2026 estimates about US$1.4 billion is needed over five years, and plans to draw on public budgets through a climate fiscal framework and on international climate funds such as the Adaptation Fund and the GCF.",
+   "figures": [
+    {
+     "value": "US$1.4 billion",
+     "unit": "estimated need over five years",
+     "currency": "USD",
+     "year": "2026",
+     "period": "five years",
+     "scope": "Bangladesh's Health National Adaptation Plan",
+     "method": "estimate"
+    }
+   ],
+   "method": "estimate",
+   "first": "national",
+   "lands": "funders",
+   "visibility": "routine",
+   "reading": "A national estimate that plans to draw on public budgets and international climate funds.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Government of Bangladesh: Health National Adaptation Plan 2026",
+     "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-iedcr/2026/2/9ef9325c-4d07-45ce-9159-94a51b2fce43.pdf"
+    }
+   ]
+  },
+  {
+   "id": "f-sg-research-fund",
+   "channel": "public",
+   "channel_label": "Public budgets",
+   "place": "Singapore",
+   "country": "SG",
+   "area": null,
+   "text": "Its S$40 million 'Adapting to Heat Impacts' funding initiative (2026) supports research on heat impacts and community heat resilience.",
+   "figures": [
+    {
+     "value": "S$40 million",
+     "unit": "research funding initiative",
+     "currency": "SGD",
+     "year": "2026",
+     "scope": "Singapore's 'Adapting to Heat Impacts' initiative",
+     "method": "administrative"
+    }
+   ],
+   "method": "administrative",
+   "first": "national",
+   "lands": "national",
+   "visibility": "routine",
+   "reading": "Public money for research on heat impacts and community resilience.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Ministry of Sustainability and the Environment, Singapore: Committee of Supply 2026: speech on heat resilience, 2026",
+     "url": "https://www.mse.gov.sg/latest-news/speech-by-sms-janil-puthucheary-committee-of-supply-2026/"
+    }
+   ]
+  },
+  {
+   "id": "f-world-adaptation-finance",
+   "channel": "finance",
+   "channel_label": "Finance and insurance",
+   "place": "Worldwide",
+   "country": "WORLD",
+   "area": null,
+   "text": "Worldwide, urban climate finance averaged USD 831 billion a year in 2021-2022, of which adaptation was about USD 10 billion, by the count of the 2024 State of Cities Climate Finance report.",
+   "figures": [
+    {
+     "value": "USD 831 billion",
+     "unit": "urban climate finance a year",
+     "currency": "USD",
+     "year": "2021-2022 average",
+     "period": "per year",
+     "scope": "worldwide",
+     "method": "administrative"
+    },
+    {
+     "value": "USD 10 billion",
+     "unit": "of which adaptation",
+     "currency": "USD",
+     "year": "2021-2022 average",
+     "period": "per year",
+     "scope": "worldwide",
+     "method": "administrative"
+    }
+   ],
+   "method": "administrative",
+   "first": "funders",
+   "lands": "cities",
+   "visibility": "routine",
+   "reading": "Adaptation is a small part of the climate finance that reaches cities.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Climate Policy Initiative and National Institute of Urban Affairs, Climate Centre for Cities: Understanding Urban Climate Finance: Learning Note 3, 2026",
+     "url": "https://niua.in/intranet/sites/default/files/publications/Module%203-Understanding%20Urban%20Climate%20Finance_Learning%20Note_0.pdf"
+    }
+   ]
+  },
+  {
+   "id": "f-cotton-yield",
+   "channel": "food",
+   "channel_label": "Food, farming and livestock",
+   "place": "Not place-specific (a controlled-environment study)",
+   "country": "LAB",
+   "area": null,
+   "text": "In a controlled-environment study of 16 upland cotton cultivars, heat during the reproductive stage (36/24 °C day/night against 32/24 °C) cut pollen germination by 71% and seed cotton and lint yield by 19% and 26% on average; cultivars responded differently.",
+   "figures": [
+    {
+     "value": "19% and 26%",
+     "unit": "fall in seed cotton and lint yield, on average across cultivars",
+     "year": "not stated in the claim",
+     "scope": "16 upland cotton cultivars in a controlled environment",
+     "method": "observed"
+    }
+   ],
+   "method": "observed",
+   "first": "farmers",
+   "lands": "farmers",
+   "visibility": "studied",
+   "reading": "Heat at flowering cuts the crop a farmer sells.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Bista et al., BMC Plant Biology: Intensifying heat stress impacts cotton flowering and boll development efficiency, 2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40739483/"
+    }
+   ]
+  },
+  {
+   "id": "f-delhi-vendors",
+   "channel": "markets",
+   "channel_label": "Markets and vending",
+   "place": "Delhi, India",
+   "country": "IN",
+   "area": "Delhi",
+   "text": "A 2024 report by Greenpeace India and the National Hawkers Federation recorded the experiences of over 700 street vendors through one of India's worst heat waves, and the toll it took on their livelihoods.",
+   "figures": [],
+   "method": "reported",
+   "first": "vendors",
+   "lands": "vendors",
+   "visibility": "studied",
+   "reading": "Vendors carry heat's cost in lost trade and health, with no scheme named to share it.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Greenpeace India and National Hawkers Federation: Report by Greenpeace India and National Hawkers Federation on the heatwave toll on street vendors, 2024",
+     "url": "https://www.greenpeace.org/india/en/press/16737/new-report-by-greenpeace-india-and-national-hawkers-federation-reveals-harsh-heatwave-toll-on-street-vendors/"
+    }
+   ]
+  },
+  {
+   "id": "f-nagpur-seasonal",
+   "channel": "infrastructure",
+   "channel_label": "Infrastructure and buildings",
+   "place": "Nagpur, India",
+   "country": "IN",
+   "area": "Nagpur",
+   "text": "In Nagpur in May 2026, temporary green nets over busy junctions kept collapsing in strong winds; commuters and officials asked for durable structures and a long-term heat action plan instead of seasonal fixes.",
+   "figures": [],
+   "method": "reported",
+   "first": "cities",
+   "lands": "cities",
+   "visibility": "studied",
+   "reading": "Seasonal fixes that collapse return as a cost each year.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "The Hitavada: Green nets at city squares: relief measure or another half-planned civic experiment?, 2026",
+     "url": "https://www.thehitavada.com//Encyc/2026/5/11/green-nets-at-city-squares-relief-measure-or-another-half-planned-half-planned-civic-experiment.html"
+    }
+   ]
+  },
+  {
+   "id": "f-world-working-hours",
+   "channel": "macro",
+   "channel_label": "The wider economy",
+   "place": "Worldwide",
+   "country": "WORLD",
+   "area": null,
+   "text": "The ILO projected in 2019 that heat stress would cut total working hours worldwide by 2.2 per cent in 2030, a productivity loss equivalent to 80 million full-time jobs and about US$2,400 billion.",
+   "figures": [
+    {
+     "value": "2.2 per cent",
+     "unit": "of total working hours worldwide",
+     "year": "projection for 2030, published 2019",
+     "scope": "worldwide",
+     "method": "modelled"
+    },
+    {
+     "value": "80 million",
+     "unit": "full-time jobs, as the equivalent productivity loss",
+     "year": "projection for 2030, published 2019",
+     "scope": "worldwide",
+     "method": "modelled"
+    },
+    {
+     "value": "2,400 billion",
+     "unit": "US dollars of economic loss",
+     "currency": "USD",
+     "year": "projection for 2030, published 2019",
+     "scope": "worldwide",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "first": "workers",
+   "lands": null,
+   "visibility": "studied",
+   "reading": "A global projection; it does not say how the loss is shared between workers, employers and public budgets.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "International Labour Organization: Increase in heat stress predicted to bring productivity loss equivalent to 80 million jobs",
+     "url": "https://www.ilo.org/resource/news/increase-heat-stress-predicted-bring-productivity-loss-equivalent-80"
+    }
+   ]
+  },
+  {
+   "id": "f-a-kiln-wage-loss",
+   "channel": "work",
+   "channel_label": "Work and earnings",
+   "place": "India",
+   "country": "IN",
+   "area": null,
+   "text": "A 2026 review cites reporting from India's brick kilns of workers near collapse in the heat continuing work to avoid wage loss.",
+   "figures": [],
+   "method": "reported",
+   "first": "workers",
+   "lands": "workers",
+   "visibility": "uncovered",
+   "reading": "Where stopping costs a day's pay, workers carry the cost in their bodies instead.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Developing World Bioethics (open access, as listed by Europe PMC): Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13570764/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-a-no-income-support",
+   "channel": "work",
+   "channel_label": "Work and earnings",
+   "place": "Worldwide",
+   "country": "WORLD",
+   "area": null,
+   "text": "A 2026 review finds that many countries provide no income support when heat stops work.",
+   "figures": [],
+   "method": "reported",
+   "first": "workers",
+   "lands": "workers",
+   "visibility": "uncovered",
+   "reading": "When work stops for heat and no scheme pays, the lost day's income stays with the worker.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Developing World Bioethics (open access, as listed by Europe PMC): Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13570764/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-a-exposure-pay-gap",
+   "channel": "work",
+   "channel_label": "Work and earnings",
+   "place": "Worldwide",
+   "country": "WORLD",
+   "area": null,
+   "text": "A 2026 review reports that lower-middle-income and low-income economies account for approximately 72% of this exposure to workplace heat but receive only 7% of global labour compensation.",
+   "figures": [
+    {
+     "value": "approximately 72% of this exposure",
+     "unit": "share of workplace heat exposure in lower-middle-income and low-income economies",
+     "year": "as cited in a 2026 review",
+     "scope": "worldwide",
+     "method": "estimate"
+    },
+    {
+     "value": "only 7% of global labour compensation",
+     "unit": "share of global labour compensation received by the same economies",
+     "year": "as cited in a 2026 review",
+     "scope": "worldwide",
+     "method": "estimate"
+    }
+   ],
+   "method": "estimate",
+   "first": "workers",
+   "lands": "workers",
+   "visibility": "studied",
+   "reading": "The heat is carried where pay is lowest, so the cost of exposure falls on the workers least able to absorb it.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Developing World Bioethics (open access, as listed by Europe PMC): Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13570764/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-a-cannot-stop",
+   "channel": "work",
+   "channel_label": "Work and earnings",
+   "place": "Worldwide",
+   "country": "WORLD",
+   "area": null,
+   "text": "A WHO Bulletin policy article notes that a heat warning has limited protective value for workers who cannot stop work without losing income.",
+   "figures": [],
+   "method": "guidance",
+   "first": "workers",
+   "lands": "workers",
+   "visibility": "uncovered",
+   "reading": "A warning protects only those who can afford to act on it; for the rest the cost is the income they would lose.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Bulletin of the World Health Organization (CC BY IGO, as listed by Europe PMC): Occupational heat protection policies",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13527680/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-a-informal-outside",
+   "channel": "work",
+   "channel_label": "Work and earnings",
+   "place": "Worldwide",
+   "country": "WORLD",
+   "area": null,
+   "text": "The same article notes that relying only on obligations placed on formal employers will leave many exposed informal workers outside protection.",
+   "figures": [],
+   "method": "guidance",
+   "first": "workers",
+   "lands": "workers",
+   "visibility": "uncovered",
+   "reading": "Rules written for employers miss workers with no employer, who carry heat's costs on their own.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Bulletin of the World Health Organization (CC BY IGO, as listed by Europe PMC): Occupational heat protection policies",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13527680/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-a-nepal-fluid-restriction",
+   "channel": "work",
+   "channel_label": "Work and earnings",
+   "place": "Nepal",
+   "country": "NP",
+   "area": null,
+   "text": "A 2026 review of Nepali migrant workers abroad finds that limited access to water and toilets led to deliberate fluid restriction to maintain productivity and avoid wage loss.",
+   "figures": [],
+   "method": "reported",
+   "first": "workers",
+   "lands": "workers",
+   "visibility": "uncovered",
+   "reading": "Workers protect their pay by drinking less, moving the cost into their health.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Open access journal article (CC BY, as listed by Europe PMC): Heat Stress and Non-Traditional Chronic Kidney Disease (CKDnt) Among Nepali Migrant Workers: A Climate-Sensitive Global Health Perspective",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13249586/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-a-nepal-household-income",
+   "channel": "work",
+   "channel_label": "Work and earnings",
+   "place": "Nepal",
+   "country": "NP",
+   "area": null,
+   "text": "The review finds that migrant workers who develop kidney disease are typically forced to end overseas employment, resulting in immediate loss of household income.",
+   "figures": [],
+   "method": "reported",
+   "first": "workers",
+   "lands": "households",
+   "visibility": "uncovered",
+   "reading": "Illness from work abroad becomes a loss carried by the household at home.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Open access journal article (CC BY, as listed by Europe PMC): Heat Stress and Non-Traditional Chronic Kidney Disease (CKDnt) Among Nepali Migrant Workers: A Climate-Sensitive Global Health Perspective",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13249586/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-a-nepal-remittance-trap",
+   "channel": "work",
+   "channel_label": "Work and earnings",
+   "place": "Nepal",
+   "country": "NP",
+   "area": null,
+   "text": "With remittances contributing nearly one quarter of its gross domestic product, the review finds limited political and regulatory incentive to enforce stringent occupational protections for Nepal's workers abroad.",
+   "figures": [
+    {
+     "value": "nearly one quarter of its gross domestic product",
+     "unit": "remittances as a share of Nepal's GDP",
+     "year": "as cited in a 2026 review",
+     "scope": "Nepal",
+     "method": "estimate"
+    }
+   ],
+   "method": "reported",
+   "first": "national",
+   "lands": "workers",
+   "visibility": "uncovered",
+   "reading": "The economy's reliance on workers' earnings abroad weakens the incentive to protect them from heat there.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Open access journal article (CC BY, as listed by Europe PMC): Heat Stress and Non-Traditional Chronic Kidney Disease (CKDnt) Among Nepali Migrant Workers: A Climate-Sensitive Global Health Perspective",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13249586/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-a-bd-rmg-no-allowance",
+   "channel": "work",
+   "channel_label": "Work and earnings",
+   "place": "Bangladesh",
+   "country": "BD",
+   "area": null,
+   "text": "In a study of garment workers in Bangladesh, more than three-quarters of the respondents (78%) became sick because of increased heat while working, and none of these factories offered any risk allowance for sickness due to increased heat.",
+   "figures": [
+    {
+     "value": "78%",
+     "unit": "share of respondents who became sick because of increased heat while working",
+     "year": "2023 (study)",
+     "scope": "200 garment workers in selected factories in Bangladesh",
+     "method": "reported"
+    }
+   ],
+   "method": "reported",
+   "first": "workers",
+   "lands": "workers",
+   "visibility": "uncovered",
+   "reading": "Heat illness at work is common, and its cost is not shared through any allowance.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Open access journal article (CC BY 4.0, as listed by Europe PMC): The impact of climate change on the lives and livelihoods of readymade garment (RMG) workers: an exploratory study in selected readymade garment factories in Bangladesh",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10662533/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-a-bd-rmg-leave-pay",
+   "channel": "work",
+   "channel_label": "Work and earnings",
+   "place": "Bangladesh",
+   "country": "BD",
+   "area": null,
+   "text": "In the same study, a male garment worker said: \"But if we take leave they cut down our salary.\"",
+   "figures": [],
+   "method": "reported",
+   "first": "workers",
+   "lands": "workers",
+   "visibility": "uncovered",
+   "reading": "Taking leave to recover costs pay, so illness is worked through.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Open access journal article (CC BY 4.0, as listed by Europe PMC): The impact of climate change on the lives and livelihoods of readymade garment (RMG) workers: an exploratory study in selected readymade garment factories in Bangladesh",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10662533/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-a-bd-rmg-no-fans",
+   "channel": "firms",
+   "channel_label": "Firms and value chains",
+   "place": "Bangladesh",
+   "country": "BD",
+   "area": null,
+   "text": "More than half (about 59%) of the garment workers surveyed said there was no extra fan/ air conditioning facility in their workplaces to address the increased heat.",
+   "figures": [
+    {
+     "value": "(about 59%)",
+     "unit": "share of respondents reporting no extra fan or air conditioning for the increased heat",
+     "year": "2023 (study)",
+     "scope": "200 garment workers in selected factories in Bangladesh",
+     "method": "reported"
+    }
+   ],
+   "method": "reported",
+   "first": "employers",
+   "lands": "workers",
+   "visibility": "studied",
+   "reading": "Where a factory does not invest in cooling, the cost of the heat stays on the production floor with the workers.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Open access journal article (CC BY 4.0, as listed by Europe PMC): The impact of climate change on the lives and livelihoods of readymade garment (RMG) workers: an exploratory study in selected readymade garment factories in Bangladesh",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10662533/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-a-asia-hours",
+   "channel": "work",
+   "channel_label": "Work and earnings",
+   "place": "Several countries in Asia",
+   "country": "ASIA",
+   "area": null,
+   "text": "A 2025 review cites projections of work-hour losses under warming, with regions such as India and Cambodia reaching approximately 11% of annual hours compromised.",
+   "figures": [
+    {
+     "value": "approximately 11% of annual hours",
+     "unit": "share of annual work hours compromised by heat, in a warming projection",
+     "year": "projection cited in a 2025 review",
+     "scope": "India and Cambodia",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "first": "workers",
+   "lands": null,
+   "visibility": "studied",
+   "reading": "A projection of lost hours; it does not say who absorbs them.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Open access journal article (CC BY, as listed by Europe PMC): Impacts of climate change on labor productivity: a narrative review",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12688029/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-a-id-forest-productivity",
+   "channel": "work",
+   "channel_label": "Work and earnings",
+   "place": "Indonesia",
+   "country": "ID",
+   "area": null,
+   "text": "The review cites a field trial in Indonesia that observed an 8.22% reduction in labor productivity with local warming from deforestation.",
+   "figures": [
+    {
+     "value": "8.22% reduction in labor productivity",
+     "unit": "fall in labour productivity with local warming of up to 2.84 °C from deforestation",
+     "year": "as cited in a 2025 review",
+     "scope": "a field trial in Indonesia",
+     "method": "observed"
+    }
+   ],
+   "method": "observed",
+   "first": "workers",
+   "lands": null,
+   "visibility": "studied",
+   "reading": "Local land change raises the heat outdoor workers carry, and their output falls with it.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Open access journal article (CC BY, as listed by Europe PMC): Impacts of climate change on labor productivity: a narrative review",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12688029/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-a-sg-paid-rest",
+   "channel": "work",
+   "channel_label": "Work and earnings",
+   "place": "Singapore",
+   "country": "SG",
+   "area": null,
+   "text": "Singapore's Ministry of Manpower says that for heavy outdoor work at high heat a minimum rest break of 10 minutes is required every hour, and that these rest breaks are considered paid working hours.",
+   "figures": [],
+   "method": "guidance",
+   "first": "employers",
+   "lands": "employers",
+   "visibility": "routine",
+   "reading": "Counting rest as paid time moves the cost of a heat break from the worker to the employer.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Ministry of Manpower, Singapore: FAQs on Heat stress measures for outdoor work",
+     "url": "https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work/faqs-on-heat-stress-measures-for-outdoor-work"
+    }
+   ]
+  },
+  {
+   "id": "f-a-brands-codes",
+   "channel": "firms",
+   "channel_label": "Firms and value chains",
+   "place": "Worldwide",
+   "country": "WORLD",
+   "area": null,
+   "text": "A 2026 review finds that very few brands have detailed policies or financing for heat adaptation in their supplier codes of conduct.",
+   "figures": [],
+   "method": "reported",
+   "first": "employers",
+   "lands": "workers",
+   "visibility": "uncovered",
+   "reading": "Without a buyer's share, the cost of cooling stays with suppliers and their workers.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Developing World Bioethics (open access, as listed by Europe PMC): Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13570764/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-a-capital-buyer-support",
+   "channel": "firms",
+   "channel_label": "Firms and value chains",
+   "place": "Several countries in Asia",
+   "country": "ASIA",
+   "area": null,
+   "text": "Low-cost measures such as water access, ventilation, fans, shaded rest areas, maintenance and adjusted breaks can be put in place quickly; roof insulation, evaporative cooling, water curtains, sensors and retrofits need capital, planning and buyer support.",
+   "figures": [],
+   "method": "guidance",
+   "first": "employers",
+   "lands": "employers",
+   "visibility": "studied",
+   "reading": "Quick measures sit within a factory's own budget; the larger ones depend on capital and on buyers sharing the cost.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "GIZ FABRIC Cambodia, with Cornell Global Labor Institute: Mitigating heat stress in the garment, footwear, and travel goods sector (Sustainability Recommendation Paper), 2026",
+     "url": "https://www.giz.de/sites/default/files/media/els-document/2026-06/5-heat-stress-srp-final_2.pdf"
+    }
+   ]
+  },
+  {
+   "id": "f-a-bd-lights-off",
+   "channel": "firms",
+   "channel_label": "Firms and value chains",
+   "place": "Bangladesh",
+   "country": "BD",
+   "area": null,
+   "text": "In Bangladesh, Better Work advisers reported workers turning off production floor lights to reduce the heat, creating a low-light problem.",
+   "figures": [],
+   "method": "reported",
+   "first": "workers",
+   "lands": "workers",
+   "visibility": "studied",
+   "reading": "Without cooling, workers trade one hazard for another to bring the heat down.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Cornell Global Labor Institute: Warming to the Idea? Labor governance and extreme heat in apparel production, 2025",
+     "url": "https://archive.ilr.cornell.edu/sites/default/files-d8/2025-11/gli-brief-warming-to-the-idea-nov-2025.pdf"
+    }
+   ]
+  },
+  {
+   "id": "f-a-kh-union-bargaining",
+   "channel": "firms",
+   "channel_label": "Firms and value chains",
+   "place": "Cambodia",
+   "country": "KH",
+   "area": null,
+   "text": "At that factory, workers report warm corners, stagnant air and discomfort near machines through their union and a messaging app, and cooling improvements formed part of the bargaining relationship with the union.",
+   "figures": [],
+   "method": "reported",
+   "first": "workers",
+   "lands": "employers",
+   "visibility": "studied",
+   "reading": "Through bargaining, the cost of cooling moves from workers' bodies to the factory's investment.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Cornell Global Labor Institute: Cooling before it got cool: case studies in heat adaptation in Southeast Asian factories, 2026",
+     "url": "https://archive.ilr.cornell.edu/sites/default/files-d8/2026-01/gli-cooling-before-it-got-cool-jan-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "f-a-bd-boiler-insulation",
+   "channel": "firms",
+   "channel_label": "Firms and value chains",
+   "place": "Bangladesh",
+   "country": "BD",
+   "area": null,
+   "text": "In an IFC case study at an apparel factory in Bangladesh, an uninsulated exhaust-gas boiler and pipes producing steam for the pressing section had surface temperatures above 100 °C; after insulation, the factory reported lower heat loss and energy use and improved indoor air temperature.",
+   "figures": [],
+   "method": "observed",
+   "first": "employers",
+   "lands": "employers",
+   "visibility": "studied",
+   "reading": "An investment by the factory that also lowered its energy use.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Cornell Global Labor Institute and IFC, with ILO Better Work: The Heat is On: how heat stress impacts the apparel industry, jobs, and worker health, 2025",
+     "url": "https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf"
+    }
+   ]
+  },
+  {
+   "id": "f-a-lk-apparel-injuries",
+   "channel": "firms",
+   "channel_label": "Firms and value chains",
+   "place": "Sri Lanka",
+   "country": "LK",
+   "area": null,
+   "text": "In a survey of 384 workers at small and medium apparel firms in Sri Lanka's export zones, 81% reported heat stress, and workers linked headaches, dehydration and diminished concentration to needle injuries, by their own accounts.",
+   "figures": [
+    {
+     "value": "81%",
+     "unit": "share of workers reporting heat stress",
+     "year": "not stated in the claim",
+     "scope": "384 workers at small and medium apparel firms in Sri Lanka's export zones",
+     "method": "reported"
+    }
+   ],
+   "method": "reported",
+   "first": "workers",
+   "lands": "workers",
+   "visibility": "studied",
+   "reading": "Heat shows up as injuries on the line, carried by workers first.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Senadeera et al., BMC Public Health: Workplace health and safety under climate stress in Sri Lankan apparel SMEs, 2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41559604/"
+    }
+   ]
+  },
+  {
+   "id": "f-a-jodhpur-cooling-station",
+   "channel": "work",
+   "channel_label": "Work and earnings",
+   "place": "Jodhpur, India",
+   "country": "IN",
+   "area": "Jodhpur",
+   "text": "Under its heat action plan, Jodhpur built a net-zero cooling station for informal workers in a high-risk ward.",
+   "figures": [],
+   "method": "administrative",
+   "first": "cities",
+   "lands": "cities",
+   "visibility": "routine",
+   "reading": "A city takes on part of the cost of rest for workers who have no employer to provide it.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Natural Resources Defense Council (NRDC): Extreme Heat in India: A Review of the Evolving Policy and Practice Landscape, 2026",
+     "url": "https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf"
+    }
+   ]
+  },
+  {
+   "id": "f-b-in-cooling-ownership",
+   "channel": "household",
+   "channel_label": "Household budgets",
+   "place": "India",
+   "country": "IN",
+   "area": null,
+   "text": "Across 421 district-equivalents of India, the median district-level household-average AC-ownership was 2%, and for evaporative coolers 6.4%. In Tamil Nadu, urban Chennai is much higher at 31%, against only 2% AC-ownership in the rural, less wealthy Thanjavur district.",
+   "figures": [
+    {
+     "value": "2%",
+     "unit": "median district-level share of households owning an air conditioner",
+     "year": "modelled from 2022-23 household survey data",
+     "scope": "421 district-equivalents of India",
+     "method": "modelled"
+    },
+    {
+     "value": "6.4%",
+     "unit": "median district-level share of households owning an evaporative cooler",
+     "year": "modelled from 2022-23 household survey data",
+     "scope": "421 district-equivalents of India",
+     "method": "modelled"
+    },
+    {
+     "value": "31%",
+     "unit": "share of households owning an air conditioner",
+     "year": "modelled from 2022-23 household survey data",
+     "scope": "urban Chennai",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "first": "households",
+   "lands": "households",
+   "visibility": "studied",
+   "reading": "Cooling at home is bought and run by each household, so who has it follows income and place.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Environmental Science & Technology: Spatializing Air Conditioner and Evaporative Cooler Ownership, Use, and Inequality across 400+ Districts Pan-India",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13738697/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-b-in-cooling-use",
+   "channel": "energy",
+   "channel_label": "Energy",
+   "place": "India",
+   "country": "IN",
+   "area": null,
+   "text": "Owning a cooling appliance does not show whether cooling appliances translate into sustained use: the study notes that low-income homes often use less electricity than high-income homes.",
+   "figures": [],
+   "method": "observed",
+   "first": "households",
+   "lands": "households",
+   "visibility": "studied",
+   "reading": "The running cost of electricity decides whether a fan or cooler is switched on; that cost stays with the household.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Environmental Science & Technology: Spatializing Air Conditioner and Evaporative Cooler Ownership, Use, and Inequality across 400+ Districts Pan-India",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13738697/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-b-world-ac-quintiles",
+   "channel": "household",
+   "channel_label": "Household budgets",
+   "place": "Worldwide",
+   "country": "WORLD",
+   "area": null,
+   "text": "Globally, the lowest quintile of income AC penetration is expected to grow from a mean of about 17%, while the highest grows from a mean of 52%; the AC availability gap between the top and lowest income quintiles is projected to enlarge in sub-Saharan Africa and South Asia.",
+   "figures": [
+    {
+     "value": "about 17%",
+     "unit": "mean household air-conditioning penetration in the lowest income quintile, before projected growth",
+     "year": "2020 base of a projection to 2050",
+     "scope": "worldwide, middle-of-the-road scenario",
+     "method": "modelled"
+    },
+    {
+     "value": "52%",
+     "unit": "mean household air-conditioning penetration in the highest income quintile, before projected growth",
+     "year": "2020 base of a projection to 2050",
+     "scope": "worldwide, middle-of-the-road scenario",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "first": "households",
+   "lands": "households",
+   "visibility": "studied",
+   "reading": "Cooling bought privately widens the gap between households that can pay and those that cannot.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Nature Communications: Inequalities in global residential cooling energy use to 2050",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11405700/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-b-world-lack-ac",
+   "channel": "household",
+   "channel_label": "Household budgets",
+   "place": "Worldwide",
+   "country": "WORLD",
+   "area": null,
+   "text": "Up to 4 billion people may lack air-conditioning in 2050, mainly due to income constraints, despite living in climates with considerable heat exposure.",
+   "figures": [
+    {
+     "value": "4 billion",
+     "unit": "people who may lack air-conditioning",
+     "year": "projection for 2050, published 2024",
+     "scope": "worldwide",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "first": "households",
+   "lands": "households",
+   "visibility": "studied",
+   "reading": "Where cooling depends on what a household can buy, income decides who goes without.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Nature Communications: Inequalities in global residential cooling energy use to 2050",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11405700/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-b-sa-regressive",
+   "channel": "energy",
+   "channel_label": "Energy",
+   "place": "Several countries in Asia",
+   "country": "ASIA",
+   "area": null,
+   "text": "Large areas of Bangladesh and Pakistan are both low-income and heat exposed. Families in low-income quintiles were found to be consuming similar or higher quantities of electricity to families in higher quintiles within their region, a significant regressive effect on household energy expenditure.",
+   "figures": [],
+   "method": "modelled",
+   "first": "households",
+   "lands": "households",
+   "visibility": "studied",
+   "reading": "Cooling electricity takes a larger share of poorer households' budgets.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Nature Communications: Inequalities in global residential cooling energy use to 2050",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11405700/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-b-world-ac-warming",
+   "channel": "energy",
+   "channel_label": "Energy",
+   "place": "Worldwide",
+   "country": "WORLD",
+   "area": null,
+   "text": "In a middle-of-the-road scenario, cumulative AC-related emissions reach 113.3 gigatonnes of CO2 equivalent between 2010 and 2050, increasing global-mean temperature by 0.05 °C. The authors call for a rapid low-carbon cooling transition that balances total warming impacts with equitable cooling access.",
+   "figures": [
+    {
+     "value": "113.3",
+     "unit": "gigatonnes of CO2 equivalent, cumulative emissions from air-conditioning",
+     "year": "2010 to 2050 (projection)",
+     "scope": "worldwide, middle-of-the-road scenario",
+     "method": "modelled"
+    },
+    {
+     "value": "0.05 °C",
+     "unit": "added global-mean warming",
+     "year": "by 2050 (projection)",
+     "scope": "worldwide, middle-of-the-road scenario",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "first": "households",
+   "lands": null,
+   "visibility": "studied",
+   "reading": "Each household's cooling adds a little to everyone's heat; the buyer does not pay that share.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Nature Communications: Rising Air-Conditioning Use Intensifies Global Warming",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12936058/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-b-ahd-cooling-demand",
+   "channel": "energy",
+   "channel_label": "Energy",
+   "place": "Ahmedabad, India",
+   "country": "IN",
+   "area": "Ahmedabad",
+   "text": "Modelling for Ahmedabad projects a nearly threefold growth in cooling demand by 2030; renewable energy capacity could increase from meeting 9% of cooling energy demand in 2018 to 45% in 2030.",
+   "figures": [
+    {
+     "value": "9%",
+     "unit": "share of cooling energy demand met by renewable energy",
+     "year": "2018",
+     "scope": "Ahmedabad",
+     "method": "modelled"
+    },
+    {
+     "value": "45%",
+     "unit": "share of cooling energy demand that renewable energy could meet",
+     "year": "2030 (projection)",
+     "scope": "Ahmedabad",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "first": "households",
+   "lands": null,
+   "visibility": "studied",
+   "reading": "Rising cooling demand lands on the city's power supply, and how much of it comes from coal decides its emissions.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Mitigation and Adaptation Strategies for Global Change: Climate change and 2030 cooling demand in Ahmedabad, India: opportunities for expansion of renewable energy and cool roofs",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9360156/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-b-ahd-cool-roofs",
+   "channel": "energy",
+   "channel_label": "Energy",
+   "place": "Ahmedabad, India",
+   "country": "IN",
+   "area": "Ahmedabad",
+   "text": "For Ahmedabad, strong ambition to expand cool roofs to 12.5% to 20% coverage would reduce that growth in cooling demand by 0.10 to 0.21 TWh in 2030.",
+   "figures": [
+    {
+     "value": "0.10 to 0.21 TWh",
+     "unit": "reduction in the growth of cooling energy demand",
+     "year": "2030 (projection)",
+     "scope": "Ahmedabad, cool roofs on 12.5% to 20% of roof area",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "first": "cities",
+   "lands": "households",
+   "visibility": "studied",
+   "reading": "Passive cooling lowers the demand that households and the grid would otherwise pay for.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Mitigation and Adaptation Strategies for Global Change: Climate change and 2030 cooling demand in Ahmedabad, India: opportunities for expansion of renewable energy and cool roofs",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9360156/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-b-pk-water-sources",
+   "channel": "water",
+   "channel_label": "Water",
+   "place": "Pakistan",
+   "country": "PK",
+   "area": null,
+   "text": "Residents of megacities like Karachi and Lahore are forced to rely on expensive or dangerous alternative sources due to frequent pipeline disruptions. Lack of access to clean water and electricity makes it difficult to stay hydrated, maintain hygiene and cool down.",
+   "figures": [],
+   "method": "reported",
+   "first": "households",
+   "lands": "households",
+   "visibility": "uncovered",
+   "reading": "When piped water fails, households pay for water from other sources or take the risk of unsafe water.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "BMJ Global Health: Heatwaves and water scarcity in Pakistan: a climate-health emergency demanding global attention",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12716552/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-b-pk-outages",
+   "channel": "energy",
+   "channel_label": "Energy",
+   "place": "Pakistan",
+   "country": "PK",
+   "area": null,
+   "text": "The summer heatwaves of 2024 caused widespread power outages in Pakistan, and extended power outages that further taxed vital health infrastructure.",
+   "figures": [],
+   "method": "reported",
+   "first": "households",
+   "lands": "providers",
+   "visibility": "studied",
+   "reading": "Outages in a heatwave fall on households first and then on clinics already stretched by the heat.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "BMJ Global Health: Heatwaves and water scarcity in Pakistan: a climate-health emergency demanding global attention",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12716552/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-b-bd-outages-sleep",
+   "channel": "household",
+   "channel_label": "Household budgets",
+   "place": "Bangladesh",
+   "country": "BD",
+   "area": null,
+   "text": "Young adults in Bangladesh described high summer temperatures and humidity in conjunction with electricity interruptions, especially in the absence of fans or other cooling methods during outages. Financial insecurity, excessive heat and humidity, electricity interruptions and crowded living were identified as important barriers to restful sleep.",
+   "figures": [],
+   "method": "reported",
+   "first": "households",
+   "lands": "households",
+   "visibility": "uncovered",
+   "reading": "Without power or a fan, the cost of a hot night is lost sleep, which no scheme counts.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Health Expectations: Losing Sleep, Gaining Weight? Young Bangladeshi Adults' Perceptions of Sleep, Eating and Body Weight: A Qualitative Study",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13674411/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-b-sa-indoor-amenities",
+   "channel": "household",
+   "channel_label": "Household budgets",
+   "place": "Several countries in Asia",
+   "country": "ASIA",
+   "area": null,
+   "text": "For millions of people living in densely populated urban settlements in south Asia, limited access to cooling, lack of basic amenities such as electricity, water, and ventilated housing with thermally safe construction make it difficult to maintain hydration, hygiene, and comfort during prolonged hot periods; staying indoors is no longer a reliable message.",
+   "figures": [],
+   "method": "guidance",
+   "first": "households",
+   "lands": "households",
+   "visibility": "uncovered",
+   "reading": "Advice to stay indoors assumes a home that stays cool; the cost of a hot home stays with the household.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "The Lancet Regional Health - Southeast Asia: No escape: crisis of extreme heat indoors",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13282783/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-b-sa-passive-cooling",
+   "channel": "protection",
+   "channel_label": "The market for protection",
+   "place": "Several countries in Asia",
+   "country": "ASIA",
+   "area": null,
+   "text": "Cool roofs, shading, ventilation, low-heat-gain materials, and urban greening can reduce indoor temperatures without increasing electricity demand; Ahmedabad's heat action plan included later low-cost cooling interventions such as cool roofs for low-income settlements.",
+   "figures": [],
+   "method": "guidance",
+   "first": "cities",
+   "lands": "households",
+   "visibility": "studied",
+   "reading": "Passive cooling paid for through public plans reaches households that could not buy cooling themselves, without adding to electricity bills.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "The Lancet Regional Health - Southeast Asia: No escape: crisis of extreme heat indoors",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13282783/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-b-cool-roofs-evidence",
+   "channel": "protection",
+   "channel_label": "The market for protection",
+   "place": "Worldwide",
+   "country": "WORLD",
+   "area": null,
+   "text": "A scoping review describes cool roof coatings as low-cost, passive building modifications that can reduce peak indoor air temperatures; trials such as the REFLECT study in Mexico, Burkina Faso, India and elsewhere are currently in the process of developing empirical evidence on health.",
+   "figures": [],
+   "method": "observed",
+   "first": "households",
+   "lands": "households",
+   "visibility": "studied",
+   "reading": "A low-cost protection whose health benefits are still being measured; who pays to apply and renew it is not settled by the evidence.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Current Environmental Health Reports: Assessing the Impact of Cool Roofs on Health and Wellbeing: A Scoping Review",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13541873/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-b-sa-loose-buildings",
+   "channel": "household",
+   "channel_label": "Household budgets",
+   "place": "Several countries in Asia",
+   "country": "ASIA",
+   "area": null,
+   "text": "More recently built, loose buildings are predominant in the remaining African regions, Northern India and Bangladesh; for lower-income countries with such recent, lightweight expansion, this could increase their energy demand and pose further challenges to ensure affordable thermal comfort for all.",
+   "figures": [],
+   "method": "modelled",
+   "first": "households",
+   "lands": "households",
+   "visibility": "studied",
+   "reading": "Light, recently built housing passes more of the heat, and the cost of keeping cool, to the people who live in it.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Scientific Reports: A global, proxy-based assessment of building climatization vulnerability",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13416028/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-c-th-hospital-admissions",
+   "channel": "health",
+   "channel_label": "Health and care",
+   "place": "Thailand",
+   "country": "TH",
+   "area": null,
+   "text": "Across 77 provinces in Thailand, hot temperatures were responsible for most of the AFs of hospital admissions (the share attributable to non-optimum temperatures): 6.71% of outpatient and 4.50% of inpatient hospital admissions. The burden of hospital admissions was greater in females and in children and adolescents.",
+   "figures": [
+    {
+     "value": "6.71%",
+     "unit": "share of outpatient hospital admissions attributable to hot temperatures",
+     "year": "2013 to 2019 (study period)",
+     "scope": "77 provinces in Thailand",
+     "method": "modelled"
+    },
+    {
+     "value": "4.50%",
+     "unit": "share of inpatient hospital admissions attributable to hot temperatures",
+     "year": "2013 to 2019 (study period)",
+     "scope": "77 provinces in Thailand",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "first": "households",
+   "lands": "national",
+   "visibility": "studied",
+   "reading": "Hot days add patients across a country's hospitals. The study counts admissions, not their cost; who pays for the extra care, the public system or patients, is not stated.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "The Lancet Regional Health: Western Pacific: Association of cause-specific hospital admissions with high and low temperatures in Thailand: a nationwide time series study",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11000193/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-c-in-psychiatric-admissions",
+   "channel": "health",
+   "channel_label": "Health and care",
+   "place": "India",
+   "country": "IN",
+   "area": null,
+   "text": "In a study at a tertiary hospital over a two-year period in India, on heatwave days, daily admissions for depression rose from 2.3 to 2.6, a 13% increase. Combined psychiatric admissions rose by 11%.",
+   "figures": [
+    {
+     "value": "13%",
+     "unit": "rise in daily admissions for depression on heatwave days",
+     "year": "a two-year study period",
+     "scope": "one tertiary hospital in India",
+     "method": "observed"
+    },
+    {
+     "value": "11%",
+     "unit": "rise in combined psychiatric admissions on heatwave days",
+     "year": "a two-year study period",
+     "scope": "one tertiary hospital in India",
+     "method": "observed"
+    }
+   ],
+   "method": "observed",
+   "first": "households",
+   "lands": null,
+   "visibility": "studied",
+   "reading": "Heat adds to mental health care as well as to physical care, a load that rarely appears in heat plans' costs.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Bioinformation: Impact of heatwaves on depression and anxiety in India: A time-series analysis",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13018346/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-c-in-heatstroke-stays",
+   "channel": "health",
+   "channel_label": "Health and care",
+   "place": "a northwestern arid region, India",
+   "country": "IN",
+   "area": "a northwestern arid region",
+   "text": "Among 10 consecutive patients diagnosed with heat stroke at one emergency department in northwestern India during the 2025 summer heatwave, the average length of hospital stay was 8.3 days, and four patients required renal replacement therapy.",
+   "figures": [
+    {
+     "value": "8.3 days",
+     "unit": "length of hospital stay, on average",
+     "year": "2025 heatwave",
+     "scope": "10 patients at one tertiary care emergency department",
+     "method": "observed"
+    }
+   ],
+   "method": "observed",
+   "first": "households",
+   "lands": null,
+   "visibility": "studied",
+   "reading": "Each severe case means days in hospital and, for some, kidney treatment; a cost to families and hospitals that the case series does not price.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Turkish Journal of Emergency Medicine: Heat stroke during the 2025 summer heatwave in Northwestern India: A tertiary care emergency department case series",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13722347/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-c-np-dialysis-costs",
+   "channel": "health",
+   "channel_label": "Health and care",
+   "place": "Nepal",
+   "country": "NP",
+   "area": null,
+   "text": "For Nepali migrant workers with kidney disease linked to heat stress, return to Nepal is accompanied by high and recurrent costs of renal replacement therapy: monthly hemodialysis costs in Nepal are estimated at NPR 15,000 or more, often exceeding or approaching average rural household income. There is a lack of data on direct and indirect costs.",
+   "figures": [
+    {
+     "value": "NPR 15,000",
+     "unit": "lower end of the estimated monthly cost of hemodialysis",
+     "currency": "NPR",
+     "year": "as cited in a 2026 review",
+     "period": "per month",
+     "scope": "Nepal",
+     "method": "estimate"
+    }
+   ],
+   "method": "estimate",
+   "first": "workers",
+   "lands": "households",
+   "visibility": "uncovered",
+   "reading": "A worker's kidney disease becomes a recurring household bill at home, after the income from work abroad has stopped; the review finds these costs are not counted.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Open access journal article (CC BY, as listed by Europe PMC): Heat Stress and Non-Traditional Chronic Kidney Disease (CKDnt) Among Nepali Migrant Workers: A Climate-Sensitive Global Health Perspective",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13249586/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-c-np-migrant-compensation",
+   "channel": "health",
+   "channel_label": "Health and care",
+   "place": "Nepal",
+   "country": "NP",
+   "area": null,
+   "text": "A review of Nepali migrant workers' heat stress found that workers collapsing from heat illness often faced termination without medical care or compensation.",
+   "figures": [],
+   "method": "reported",
+   "first": "workers",
+   "lands": "households",
+   "visibility": "uncovered",
+   "reading": "When a job ends with the illness, the cost of care and lost income passes from the workplace abroad to the worker's family.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Open access journal article (CC BY, as listed by Europe PMC): Heat Stress and Non-Traditional Chronic Kidney Disease (CKDnt) Among Nepali Migrant Workers: A Climate-Sensitive Global Health Perspective",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13249586/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-c-tn-caregiving",
+   "channel": "health",
+   "channel_label": "Health and care",
+   "place": "Tamil Nadu, India",
+   "country": "IN",
+   "area": "Tamil Nadu",
+   "text": "In a study of rural women in Tamil Nadu, with 85% women exposed above the WBGT threshold used, extreme heat exposure independently predicted impaired household functioning, including reduced caregiving capacity.",
+   "figures": [
+    {
+     "value": "85%",
+     "unit": "share of women exposed above the study's WBGT threshold",
+     "year": "2026 (publication)",
+     "scope": "rural women in Tamil Nadu",
+     "method": "observed"
+    }
+   ],
+   "method": "observed",
+   "first": "women",
+   "lands": "carers",
+   "visibility": "uncovered",
+   "reading": "Heat reduces the unpaid care women give at home; that care is valued by no budget, so its loss is not counted either.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "BMC Public Health: High heat exposure and climate anxiety among rural women in Tamil Nadu: health and social impacts",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13440180/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-c-world-health-plans",
+   "channel": "health",
+   "channel_label": "Health and care",
+   "place": "Worldwide",
+   "country": "WORLD",
+   "area": null,
+   "text": "A 2026 systematic review reports that only 27% of World Health Organization (WHO) member States report fully funded health adaptation plans.",
+   "figures": [
+    {
+     "value": "27%",
+     "unit": "share of WHO member States reporting fully funded health adaptation plans",
+     "year": "as reported in 2026",
+     "scope": "WHO member States",
+     "method": "administrative"
+    }
+   ],
+   "method": "administrative",
+   "first": "national",
+   "lands": null,
+   "visibility": "uncovered",
+   "reading": "Most health adaptation plans lack the money to carry them out, so the cost of heat's harm stays with health services and households.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Pan African Medical Journal (Europe PMC full text, open access): The global burden of climate-sensitive health impacts: a systematic review of mortality, morbidity, and economic costs",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13581488/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-c-sasia-age-burden",
+   "channel": "health",
+   "channel_label": "Health and care",
+   "place": "Several countries in Asia",
+   "country": "ASIA",
+   "area": null,
+   "text": "The population above 55 and below 5 years in South Asia and Southeast Asia experienced higher disease burden attributed to high temperature, in an analysis of Global Burden of Disease estimates.",
+   "figures": [],
+   "method": "modelled",
+   "first": "households",
+   "lands": "carers",
+   "visibility": "studied",
+   "reading": "Heat's health burden falls most on young children and older people, whose care at home is often unpaid.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Tropical Medicine and Health: Disease burden attributable to high temperature between 1990 and 2021 in South Asia and Southeast Asia, with projections to 2045",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12573994/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-c-vn-rice-farmers",
+   "channel": "health",
+   "channel_label": "Health and care",
+   "place": "Ha Tinh province, Viet Nam",
+   "country": "VN",
+   "area": "Ha Tinh province",
+   "text": "Among 379 rice farmers in Ha Tinh province, Viet Nam, 83.4% reported at least one heat-related symptom during the 2021 summer-autumn harvest. More than 4 hours outdoors in the heat and heavy tasks were associated with more illness, and drinking more water with less.",
+   "figures": [
+    {
+     "value": "83.4%",
+     "unit": "share of rice farmers reporting at least one heat-related symptom",
+     "year": "2021 summer-autumn harvest",
+     "scope": "379 rice farmers in Ha Tinh province",
+     "method": "reported"
+    }
+   ],
+   "method": "reported",
+   "first": "farmers",
+   "lands": "farmers",
+   "visibility": "studied",
+   "reading": "Illness at harvest time falls on farming households at the moment their income depends on working.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Journal of Agromedicine: The prevalence of heat-related illnesses and associated factors among rice farmers in Vietnam, 2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36453470/"
+    }
+   ]
+  },
+  {
+   "id": "f-c-odisha-kidney",
+   "channel": "health",
+   "channel_label": "Health and care",
+   "place": "Bargarh district, Odisha, India",
+   "country": "IN",
+   "area": "Bargarh district, Odisha",
+   "text": "In chronic kidney disease hotspot villages of Bargarh district, Odisha, screening of 1,136 people identified 157 potential cases of heat stress nephropathy, 63.3% of them farmers. The study is cross-sectional and does not show cause.",
+   "figures": [
+    {
+     "value": "63.3%",
+     "unit": "share of potential heat stress nephropathy cases who were farmers",
+     "year": "not stated in the claim",
+     "scope": "1,136 people screened in hotspot villages",
+     "method": "observed"
+    }
+   ],
+   "method": "observed",
+   "first": "farmers",
+   "lands": "households",
+   "visibility": "studied",
+   "reading": "Long-term kidney disease is a lasting cost for farming households; the study does not show cause.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Kidney International Reports: Heat stress nephropathy in CKD of uncertain etiology hotspots of Bargarh district, Odisha, India, 2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41141547/"
+    }
+   ]
+  },
+  {
+   "id": "f-c-haryana-milk",
+   "channel": "food",
+   "channel_label": "Food, farming and livestock",
+   "place": "Haryana, India",
+   "country": "IN",
+   "area": "Haryana",
+   "text": "In Haryana, where 1,148 villages were surveyed each year, high temperatures combined with elevated humidity during July and August significantly reduce milk production. The study cites an estimate for India of 3.2 million tonnes of losses in milk, which is worth 2661 crore.",
+   "figures": [
+    {
+     "value": "3.2 million tonnes",
+     "unit": "milk lost to such stressors in India, as cited",
+     "year": "not stated in the cited sentence",
+     "scope": "India",
+     "method": "estimate"
+    },
+    {
+     "value": "2661 crore",
+     "unit": "value of that milk lost, in rupees, as cited",
+     "currency": "INR",
+     "year": "not stated in the cited sentence",
+     "scope": "India",
+     "method": "estimate"
+    }
+   ],
+   "method": "observed",
+   "first": "farmers",
+   "lands": "farmers",
+   "visibility": "studied",
+   "reading": "Lost milk is lost income for dairy households, felt most in the hottest, most humid months.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Scientific Reports: Effect of climate change on milk production and yield of buffalo, indigenous cattle and crossbred cattle in Haryana, India",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13578687/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-c-bd-fish-losses",
+   "channel": "food",
+   "channel_label": "Food, farming and livestock",
+   "place": "northeast Bangladesh, Bangladesh",
+   "country": "BD",
+   "area": "northeast Bangladesh",
+   "text": "In northeast Bangladesh, postharvest fish losses incurred about 10% and 12% at the farmer and trader levels, with causes including high temperatures and a lack of storage facilities, alongside handling and market problems.",
+   "figures": [
+    {
+     "value": "about 10% and 12%",
+     "unit": "postharvest losses (physical, quality and market) at the farmer and trader levels, on average",
+     "year": "2026 (publication)",
+     "scope": "small-scale fish value chain in northeast Bangladesh",
+     "method": "reported"
+    }
+   ],
+   "method": "reported",
+   "first": "farmers",
+   "lands": "farmers",
+   "visibility": "studied",
+   "reading": "Without cold storage, heat turns into spoiled fish and lower prices, a cost split between fish farmers and traders.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Food Science & Nutrition: Postharvest Losses Along the Small-Scale Fish Value Chain in Bangladesh: Perceptions, Determinants and Implications for Food Security",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13150061/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-c-asia-rice-labour",
+   "channel": "food",
+   "channel_label": "Food, farming and livestock",
+   "place": "Several countries in Asia",
+   "country": "ASIA",
+   "area": null,
+   "text": "For rice harvests across Asia, limiting global warming to 1.5 °C rather than 2.0 °C prevents a clear reduction in labour capacity of 1% across all Asia and 2% across Southeast Asia, affecting the livelihoods of around 100 million people; rice labour is especially vulnerable in Indonesia, the Philippines, Bangladesh, and the Indian states of West Bengal and Kerala.",
+   "figures": [
+    {
+     "value": "1%",
+     "unit": "reduction in rice-harvest labour capacity avoided across Asia by limiting warming to 1.5 °C rather than 2.0 °C",
+     "year": "projection (CMIP6), published 2021",
+     "scope": "rice harvests across Asia",
+     "method": "modelled"
+    },
+    {
+     "value": "2%",
+     "unit": "the same, across Southeast Asia",
+     "year": "projection (CMIP6), published 2021",
+     "scope": "rice harvests across Southeast Asia",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "first": "farmers",
+   "lands": "farmers",
+   "visibility": "studied",
+   "reading": "How much farm work heat takes away depends on how much warming is avoided; adaptation alone does not settle it.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Environmental Research Letters: Regional disparities and seasonal differences in climate risk to rice labour",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8592055/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-c-wb-rice-bundles",
+   "channel": "food",
+   "channel_label": "Food, farming and livestock",
+   "place": "West Bengal, India",
+   "country": "IN",
+   "area": "West Bengal",
+   "text": "In rice fields in West Bengal, India, hourly heat (WBGT) was 26-32°C. Among 124 harvesters, most reported exhaustion and pain on hot days; in 48 whose heart rate was recorded, it recovered more slowly at high heat, and bundles collected fell by about 5% for each degree of WBGT above 26°C.",
+   "figures": [
+    {
+     "value": "about 5%",
+     "unit": "fall in bundles collected for each degree of WBGT above 26°C",
+     "year": "not stated in the claim",
+     "scope": "rice harvesters in West Bengal",
+     "method": "observed"
+    }
+   ],
+   "method": "observed",
+   "first": "farmers",
+   "lands": "farmers",
+   "visibility": "studied",
+   "reading": "Slower harvesting in the heat means less output for harvesters, and less pay where they are paid by what they collect.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Sahu et al., Industrial Health: Heat exposure, cardiovascular stress and work productivity in rice harvesters in India: implications for a climate change future, 2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23685851/"
+    }
+   ]
+  },
+  {
+   "id": "f-d-in-heat-finance-architecture",
+   "channel": "public",
+   "channel_label": "Public budgets",
+   "place": "India",
+   "country": "IN",
+   "area": null,
+   "text": "A 2024 study of ten Indian cities' heat action plans finds that India lacks a concrete financial architecture to combat extreme heat: the national and state disaster response funds currently do not include heatwaves in the list of disasters that are eligible for assistance, and cities report low availability of flexible financing.",
+   "figures": [],
+   "method": "administrative",
+   "first": "cities",
+   "lands": null,
+   "visibility": "uncovered",
+   "reading": "Heat plans name actions, but the disaster funds that pay for other hazards were not set up to pay for heat.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "PLOS Climate: How are Indian cities adapting to extreme heat? Insights on heat risk governance and incremental adaptation from ten Indian cities",
+     "url": "https://journals.plos.org/climate/article/file?id=10.1371/journal.pclm.0000484&type=printable"
+    }
+   ]
+  },
+  {
+   "id": "f-d-in-sdrf-state-disasters",
+   "channel": "public",
+   "channel_label": "Public budgets",
+   "place": "India",
+   "country": "IN",
+   "area": null,
+   "text": "The same study notes that states can use funding up to 10 percent of the State Disaster Response Funds for disasters they notify as state-specific, and that only a few states had notified heatwaves this way.",
+   "figures": [
+    {
+     "value": "10 percent",
+     "unit": "share of a state's disaster response fund usable for state-notified disasters",
+     "year": "2024 (as reviewed)",
+     "scope": "Indian states that notify heatwaves as a state-specific disaster",
+     "method": "administrative"
+    }
+   ],
+   "method": "administrative",
+   "first": "national",
+   "lands": "cities",
+   "visibility": "routine",
+   "reading": "A narrow route for disaster money to reach heat, open only where a state chooses to notify heat.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "PLOS Climate: How are Indian cities adapting to extreme heat? Insights on heat risk governance and incremental adaptation from ten Indian cities",
+     "url": "https://journals.plos.org/climate/article/file?id=10.1371/journal.pclm.0000484&type=printable"
+    }
+   ]
+  },
+  {
+   "id": "f-d-in-maternal-plans-finance",
+   "channel": "public",
+   "channel_label": "Public budgets",
+   "place": "India",
+   "country": "IN",
+   "area": null,
+   "text": "A 2026 analysis of Indian state heat action plans and state climate action plans for measures that protect maternal health found structural, policy and climate financing strategies in 10 heat action plans and in none of the state climate action plans, representing 24% of the strategies identified.",
+   "figures": [
+    {
+     "value": "24%",
+     "unit": "share of maternal-health strategies that were structural, policy or climate financing measures",
+     "year": "2026 (analysis)",
+     "scope": "Indian state heat action plans and state action plans on climate change",
+     "method": "administrative"
+    }
+   ],
+   "method": "administrative",
+   "first": "national",
+   "lands": "women",
+   "visibility": "studied",
+   "reading": "Plans lean on awareness; the measures that need money, such as cooling in maternal care, are fewer.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "International Journal of Gynecology and Obstetrics (Europe PMC full text, open access): Safeguarding maternal health against extreme heat in India: A policy analysis of state-level heat action plans",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13173611/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-d-pk-cash-transfers",
+   "channel": "public",
+   "channel_label": "Public budgets",
+   "place": "Khyber Pakhtunkhwa, Pakistan",
+   "country": "PK",
+   "area": "Khyber Pakhtunkhwa",
+   "text": "In a 2026 qualitative study of informal workers in Khyber Pakhtunkhwa, one participant said every flood or heatwave brings new losses; urban informal workers said cash support from the national programme did not compensate for lost income or broader economic disruption, and a farmer said support comes only every three months.",
+   "figures": [],
+   "method": "reported",
+   "first": "workers",
+   "lands": "workers",
+   "visibility": "uncovered",
+   "reading": "Regular cash transfers arrive on a fixed calendar; the income heat takes away is not replaced.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "BMC Public Health (Europe PMC full text, open access): Social protection and climate resilience among informal workers in Pakistan: a qualitative study of the Benazir income support programme",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13700232/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-d-pk-work-tools",
+   "channel": "public",
+   "channel_label": "Public budgets",
+   "place": "Khyber Pakhtunkhwa, Pakistan",
+   "country": "PK",
+   "area": "Khyber Pakhtunkhwa",
+   "text": "Participants proposed that if heatwaves damaged a worker's sewing machine or handcart, the worker could get help to replace those items.",
+   "figures": [],
+   "method": "reported",
+   "first": "workers",
+   "lands": "workers",
+   "visibility": "uncovered",
+   "reading": "Heat also damages the tools informal workers earn with, a loss no scheme in the study replaced.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "BMC Public Health (Europe PMC full text, open access): Social protection and climate resilience among informal workers in Pakistan: a qualitative study of the Benazir income support programme",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13700232/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-d-world-earmarking",
+   "channel": "finance",
+   "channel_label": "Finance and insurance",
+   "place": "Worldwide",
+   "country": "WORLD",
+   "area": null,
+   "text": "A 2026 review finds that climate finance, national adaptation plans and just transition frameworks rarely earmark resources for workplace cooling infrastructure or social protection that would let workers pause in extreme heat without losing income.",
+   "figures": [],
+   "method": "reported",
+   "first": "funders",
+   "lands": "workers",
+   "visibility": "uncovered",
+   "reading": "The money for adaptation seldom reaches the pause in work that protects a worker's body.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Developing World Bioethics (open access, as listed by Europe PMC): Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13570764/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-d-sewa-2023-no-payout",
+   "channel": "finance",
+   "channel_label": "Finance and insurance",
+   "place": "Gujarat, Maharashtra and Rajasthan, India",
+   "country": "IN",
+   "area": "Gujarat, Maharashtra and Rajasthan",
+   "text": "In 2023, partners covered the insurance premiums of 21,000 of SEWA members, a trade union of women informal workers; the product did not trigger any payouts, despite the fact that 2023 was the second-warmest year on record.",
+   "figures": [
+    {
+     "value": "21,000",
+     "unit": "members whose premiums were covered",
+     "year": "2023",
+     "scope": "a heat insurance pilot for women informal workers",
+     "method": "administrative"
+    }
+   ],
+   "method": "administrative",
+   "first": "women",
+   "lands": "women",
+   "visibility": "studied",
+   "reading": "When the trigger misses the heat people work in, the lost income stays with the women the cover was for (negative basis risk).",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Grantham Research Institute, London School of Economics (policy brief): Leveraging parametric insurance for climate adaptation and resilience in India",
+     "url": "https://researchonline.lse.ac.uk/id/eprint/138979/1/Parametric_Insurance_in_India.pdf"
+    }
+   ]
+  },
+  {
+   "id": "f-d-sewa-2024-payouts",
+   "channel": "finance",
+   "channel_label": "Finance and insurance",
+   "place": "Gujarat, Maharashtra and Rajasthan, India",
+   "country": "IN",
+   "area": "Gujarat, Maharashtra and Rajasthan",
+   "text": "Redesigned in 2024 with two tiers, the cover paid every participant a payment of INR 400 from a lower heat threshold, and its second tier paid 46,339 people (92% of participants) receiving payouts that ranged from INR 151 to INR 1,651; in 2025, the programme was scaled up to cover 250,000 women.",
+   "figures": [
+    {
+     "value": "INR 400",
+     "unit": "payment to every participant from the first tier",
+     "currency": "INR",
+     "year": "2024",
+     "scope": "a two-tier heat cover for women informal workers in 22 districts",
+     "method": "administrative"
+    },
+    {
+     "value": "INR 151 to INR 1,651",
+     "unit": "range of second-tier payouts per person",
+     "currency": "INR",
+     "year": "2024",
+     "scope": "46,339 participants who received second-tier payouts",
+     "method": "administrative"
+    },
+    {
+     "value": "250,000 women",
+     "unit": "people covered after scale-up",
+     "year": "2025",
+     "scope": "the same programme",
+     "method": "administrative"
+    }
+   ],
+   "method": "administrative",
+   "first": "funders",
+   "lands": "women",
+   "visibility": "routine",
+   "reading": "A redesigned trigger moved money to women on hot days; the premiums were paid by partners, not the workers.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Grantham Research Institute, London School of Economics (policy brief): Leveraging parametric insurance for climate adaptation and resilience in India",
+     "url": "https://researchonline.lse.ac.uk/id/eprint/138979/1/Parametric_Insurance_in_India.pdf"
+    }
+   ]
+  },
+  {
+   "id": "f-d-in-premium-affordability",
+   "channel": "finance",
+   "channel_label": "Finance and insurance",
+   "place": "India",
+   "country": "IN",
+   "area": null,
+   "text": "A 2026 policy brief on parametric insurance in India notes that insurance premiums may not be affordable to beneficiaries, especially those on low incomes who are highly exposed to climate change.",
+   "figures": [],
+   "method": "reported",
+   "first": "households",
+   "lands": "households",
+   "visibility": "uncovered",
+   "reading": "Those most exposed to heat are the least able to pay for cover against it.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Grantham Research Institute, London School of Economics (policy brief): Leveraging parametric insurance for climate adaptation and resilience in India",
+     "url": "https://researchonline.lse.ac.uk/id/eprint/138979/1/Parametric_Insurance_in_India.pdf"
+    }
+   ]
+  },
+  {
+   "id": "f-d-world-gdp-2060",
+   "channel": "macro",
+   "channel_label": "The wider economy",
+   "place": "Worldwide",
+   "country": "WORLD",
+   "area": null,
+   "text": "A 2024 modelling study that counts health costs, lost labour productivity and indirect losses due to economic disruptions cascading through supply chains projects that total GDP losses in 2060 are 0.8% under SSP 119, 2.0% under SSP 245 and 3.9% under SSP 585.",
+   "figures": [
+    {
+     "value": "0.8%",
+     "unit": "of global GDP lost to heat in 2060, lowest-emissions scenario (SSP1-1.9)",
+     "year": "projection for 2060, published 2024",
+     "scope": "worldwide",
+     "method": "modelled"
+    },
+    {
+     "value": "2.0%",
+     "unit": "of global GDP, middle scenario (SSP2-4.5)",
+     "year": "projection for 2060, published 2024",
+     "scope": "worldwide",
+     "method": "modelled"
+    },
+    {
+     "value": "3.9%",
+     "unit": "of global GDP, high-emissions scenario (SSP5-8.5)",
+     "year": "projection for 2060, published 2024",
+     "scope": "worldwide",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "first": "workers",
+   "lands": null,
+   "visibility": "studied",
+   "reading": "How much heat costs the economy depends on the emissions path; part of the cost travels through supply chains far from where the heat fell.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Nature (Europe PMC full text, open access): Global supply chains amplify economic costs of future extreme heat risk",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10972753/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-d-sea-labour-productivity",
+   "channel": "macro",
+   "channel_label": "The wider economy",
+   "place": "Several countries in Asia",
+   "country": "ASIA",
+   "area": null,
+   "text": "The same study finds labour productivity loss in West Africa and Southeast Asia well above the global average.",
+   "figures": [],
+   "method": "modelled",
+   "first": "workers",
+   "lands": null,
+   "visibility": "studied",
+   "reading": "The productivity cost of heat is concentrated where much of the world's outdoor and factory work is done.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Nature (Europe PMC full text, open access): Global supply chains amplify economic costs of future extreme heat risk",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10972753/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-d-south-asia-hours",
+   "channel": "macro",
+   "channel_label": "The wider economy",
+   "place": "Several countries in Asia",
+   "country": "ASIA",
+   "area": null,
+   "text": "A 2026 review notes that South Asia is expected to lose more than 5% of working hours in some countries.",
+   "figures": [
+    {
+     "value": "more than 5% of working hours",
+     "unit": "working hours lost to heat, in some South Asian countries",
+     "year": "projection for 2030, as cited in 2026",
+     "scope": "some countries in South Asia",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "first": "workers",
+   "lands": "workers",
+   "visibility": "studied",
+   "reading": "The hours lost fall mostly on low-wage, informal work, where a lost hour is lost pay.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Developing World Bioethics (open access, as listed by Europe PMC): Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13570764/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-d-agriculture-hours",
+   "channel": "macro",
+   "channel_label": "The wider economy",
+   "place": "Worldwide",
+   "country": "WORLD",
+   "area": null,
+   "text": "A 2026 review cites a joint FAO and WMO assessment that 470 billion labour hours were lost globally in agriculture in 2021 due to extreme heat.",
+   "figures": [
+    {
+     "value": "470 billion labour hours",
+     "unit": "labour hours lost in agriculture to extreme heat",
+     "year": "2021",
+     "scope": "worldwide",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "first": "farmers",
+   "lands": "farmers",
+   "visibility": "studied",
+   "reading": "Farm work carries a large share of the hours heat takes.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Developing World Bioethics (open access, as listed by Europe PMC): Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13570764/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-d-world-labour-losses-2020",
+   "channel": "macro",
+   "channel_label": "The wider economy",
+   "place": "Worldwide",
+   "country": "WORLD",
+   "area": null,
+   "text": "A 2026 systematic review reports that heat-related labor losses reached 5.3% of global work hours, about US$671 billion in 2020.",
+   "figures": [
+    {
+     "value": "5.3% of global work hours",
+     "unit": "work hours lost to heat",
+     "year": "2020",
+     "scope": "worldwide",
+     "method": "modelled"
+    },
+    {
+     "value": "US$671 billion",
+     "unit": "value of the work hours lost",
+     "currency": "USD",
+     "year": "2020",
+     "scope": "worldwide",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "first": "workers",
+   "lands": null,
+   "visibility": "studied",
+   "reading": "A global valuation of lost work; it does not say who absorbed the loss.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Pan African Medical Journal (Europe PMC full text, open access): The global burden of climate-sensitive health impacts: a systematic review of mortality, morbidity, and economic costs",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13581488/fullTextXML"
+    }
+   ]
+  },
+  {
+   "id": "f-d-in-power-demand-2022",
+   "channel": "infrastructure",
+   "channel_label": "Infrastructure and buildings",
+   "place": "India",
+   "country": "IN",
+   "area": null,
+   "text": "A 2025 study of power outages notes that in April 2022 India's electricity demand hit its highest level in 38 years due to high temperatures, forcing power cuts and blackouts of up to eight hours a day in some regions.",
+   "figures": [
+    {
+     "value": "up to eight hours a day",
+     "unit": "length of blackouts",
+     "year": "April 2022",
+     "scope": "some regions of India",
+     "method": "reported"
+    }
+   ],
+   "method": "reported",
+   "first": "households",
+   "lands": "households",
+   "visibility": "studied",
+   "reading": "When heat pushes demand past what the grid can supply, the cost lands as hours without power for fans, water pumps and work.",
+   "reading_is": "Common Shade's editorial reading",
+   "sources": [
+    {
+     "label": "Europe PMC full text (open access): Unequal power outages induced by natural disasters",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12508443/fullTextXML"
+    }
+   ]
+  }
+ ],
+ "protections": [
+  {
+   "id": "p-cooling-centres",
+   "label": "Cooling centres and cool community spaces",
+   "roles": {
+    "decides": [
+     "cities"
+    ],
+    "acts": [
+     "cities"
+    ],
+    "pays_build": [
+     "cities"
+    ],
+    "pays_running": [
+     "cities"
+    ],
+    "maintains": [
+     "cities"
+    ],
+    "benefits": [
+     "households",
+     "workers"
+    ]
+   },
+   "not_applicable": [],
+   "running_payer": "partly",
+   "split": null,
+   "reading": "Money tends to arrive to build a centre. Who pays to staff, cool and open it every hot season is where the records thin out; one city strategy proposes sponsor agreements that specify operation and maintenance.",
+   "evidence": [
+    {
+     "kind": "flow",
+     "id": "f-bkk-running-gap",
+     "text": "The city reported that it generally receives enough money to build, but running costs are not always covered, which limits continuity and scaling."
+    },
+    {
+     "kind": "claim",
+     "id": "bangkok-heat-finance/c-plan-targets",
+     "text": "Its targets include cooling rooms in 80% of schools and public health service centres, at least 100 Cool Community Centers, at least two cooling points in every district, and home visits to at least 5,000 vulnerable households a year during heat alerts."
+    },
+    {
+     "kind": "claim",
+     "id": "bangkok-heat-finance/c-bundle",
+     "text": "The strategy suggests offering cooling facilities to sponsors as one bundled, citywide programme rather than one site at a time, with agreements that specify operation and maintenance."
+    },
+    {
+     "kind": "claim",
+     "id": "heat-plan-running-costs/c-nara-users",
+     "text": "Narayanganj's 2025 heat action plan in Bangladesh proposes cooling centres in accessible public buildings and counts their daily users as an indicator, a way to see whether people use them."
+    },
+    {
+     "kind": "claim",
+     "id": "heat-india-policy/c-jodhpur",
+     "text": "Under its heat action plan, Jodhpur built a net-zero cooling station for informal workers in a high-risk ward."
+    }
+   ]
+  },
+  {
+   "id": "p-heat-plans",
+   "label": "Heat action plans",
+   "roles": {
+    "decides": [
+     "cities",
+     "national"
+    ],
+    "acts": [
+     "cities"
+    ],
+    "pays_build": [],
+    "pays_running": [],
+    "maintains": [
+     "cities"
+    ],
+    "benefits": [
+     "households",
+     "workers"
+    ]
+   },
+   "not_applicable": [],
+   "running_payer": "not-named",
+   "split": null,
+   "reading": "Plans name actions far more often than the budget that pays for them each season. Where money is named, it is often hoped-for partner funding or a fund a district can draw on, not a recurring line.",
+   "evidence": [
+    {
+     "kind": "flow",
+     "id": "f-in-plans-finance",
+     "text": "A 2023 review of 37 Indian heat action plans found them underfunded: only two cited specific sources of finance for any of their actions."
+    },
+    {
+     "kind": "flow",
+     "id": "f-bd-narayanganj",
+     "text": "Narayanganj's 2025 heat action plan gives each short-term action a tentative cost in taka and names potential funding sources, often development partners and NGOs."
+    },
+    {
+     "kind": "flow",
+     "id": "f-in-disaster-funds",
+     "text": "Since September 2024, Indian states may use their disaster mitigation funds for heatwave projects; Kerala gave each district collector ₹1 crore for heat protection such as drinking water kiosks and cooling centres."
+    },
+    {
+     "kind": "flow",
+     "id": "f-bkk-plan-cost",
+     "text": "A 2026 financing strategy with UNDP costs the plan at about THB 146 million to set up and THB 10.8 million a year to run. These are indicative costs, not a budget shortfall: the plan is mainly paid for from existing city budgets."
+    },
+    {
+     "kind": "claim",
+     "id": "bangkok-heat-finance/c-districts",
+     "text": "District offices have no independent fiscal authority; the strategy proposes dedicated allocations for district climate action and criteria that steer money towards more vulnerable districts."
+    }
+   ]
+  },
+  {
+   "id": "p-paid-rest",
+   "label": "Rest breaks at work",
+   "roles": {
+    "decides": [
+     "employers"
+    ],
+    "acts": [
+     "employers"
+    ],
+    "pays_build": [],
+    "pays_running": [
+     "employers"
+    ],
+    "maintains": [
+     "employers"
+    ],
+    "benefits": [
+     "workers"
+    ]
+   },
+   "not_applicable": [
+    "pays_build"
+   ],
+   "running_payer": "partly",
+   "split": "Where pay is set by output, by weight or by the delivery, a break is paid for by the worker in lost earnings, not by the employer or platform.",
+   "reading": "Rest is free to recommend and costly to take. Who pays for it depends on how work is paid.",
+   "evidence": [
+    {
+     "kind": "flow",
+     "id": "f-pk-weighed-pay",
+     "text": "A 2017 report from Pakistan's cotton belt described cotton picked by hand, with women carrying their bundles to be weighed at the end of the day to determine their pay; women made up the bulk of an estimated half a million cotton pickers."
+    },
+    {
+     "kind": "flow",
+     "id": "f-dhaka-quota-water",
+     "text": "In a qualitative study at two garment factories in Dhaka in 2022, workers and health professionals attributed headaches, dizziness, fatigue and nausea to heat, and quota pressures restricted workers' use of drinking water."
+    },
+    {
+     "kind": "flow",
+     "id": "f-gig-riders",
+     "text": "Few delivery platforms in Asia make concessions to riders in hot weather, and riders may not be allowed into restaurants to pick up orders, get a drink of water or use the washroom, according to a source quoted by Eco-Business."
+    },
+    {
+     "kind": "flow",
+     "id": "f-tn-productivity",
+     "text": "Across 11 districts of Tamil Nadu, WBGT measured at outdoor workplaces exceeded 30°C, and among 1,560 informal outdoor workers higher heat was associated with 1.4 times the risk of reported productivity loss."
+    },
+    {
+     "kind": "claim",
+     "id": "singapore-brief/c-rules-2024",
+     "text": "In September 2024 the rules were revised to follow the advisory's three levels: at 33 °C or above, at least 15 minutes' rest an hour is recommended for heavy work; new workers acclimatise over at least 7 days; and construction sites with contracts of S$5 million or more, shipyards and process plants keep their own WBGT meters."
+    }
+   ]
+  },
+  {
+   "id": "p-water-toilets",
+   "label": "Drinking water and toilets at work",
+   "roles": {
+    "decides": [
+     "employers"
+    ],
+    "acts": [
+     "employers"
+    ],
+    "pays_build": [
+     "employers"
+    ],
+    "pays_running": [
+     "employers"
+    ],
+    "maintains": [
+     "employers"
+    ],
+    "benefits": [
+     "workers",
+     "women"
+    ]
+   },
+   "not_applicable": [],
+   "running_payer": "partly",
+   "split": "For farm, home-based and informal work there is often no employer to provide them, and women carry the cost of their absence in their health.",
+   "reading": "Cheap to provide and decisive for whether women drink enough at work; the people most often without them have no employer named.",
+   "evidence": [
+    {
+     "kind": "flow",
+     "id": "f-in-toilets",
+     "text": "In a study of Indian women workers across several kinds of work, 87% of those with poor or no toilets at work reported genitourinary problems, and about 1 in 10 showed heat strain and moderate dehydration."
+    },
+    {
+     "kind": "flow",
+     "id": "f-dhaka-quota-water",
+     "text": "In a qualitative study at two garment factories in Dhaka in 2022, workers and health professionals attributed headaches, dizziness, fatigue and nausea to heat, and quota pressures restricted workers' use of drinking water."
+    },
+    {
+     "kind": "flow",
+     "id": "f-mp-cotton-unprotected",
+     "text": "The workshops highlighted inadequate access to safe drinking water, sanitation, washing areas, resting spaces and safe transport, and that the farmers lack coverage under labour legislation and social protection systems."
+    }
+   ]
+  },
+  {
+   "id": "p-factory-cooling",
+   "label": "Cooling inside factories",
+   "roles": {
+    "decides": [
+     "employers"
+    ],
+    "acts": [
+     "employers"
+    ],
+    "pays_build": [
+     "employers"
+    ],
+    "pays_running": [
+     "employers"
+    ],
+    "maintains": [
+     "employers"
+    ],
+    "benefits": [
+     "workers",
+     "employers"
+    ]
+   },
+   "not_applicable": [],
+   "running_payer": "named",
+   "split": "Capital measures need buyer support, the guidance notes; no record of a buyer sharing the cost was found in the sources read.",
+   "reading": "Employers carry the cost and share the benefit through output, but heat at home still reaches the factory floor.",
+   "evidence": [
+    {
+     "kind": "flow",
+     "id": "f-blr-led",
+     "text": "In garment factories near Bengaluru, a working paper found that switching to LED lighting, which gives off less heat, softened the drop in output on hot days."
+    },
+    {
+     "kind": "flow",
+     "id": "f-manufacturing-productivity",
+     "text": "The report cites an estimated average fall of 1.5% in productivity for moderate effort in manufacturing for every 1 °C above 25 °C WBGT."
+    },
+    {
+     "kind": "claim",
+     "id": "factory-heat/c-giz-low",
+     "text": "Low-cost measures such as water access, ventilation, fans, shaded rest areas, maintenance and adjusted breaks can be put in place quickly; roof insulation, evaporative cooling, water curtains, sensors and retrofits need capital, planning and buyer support."
+    },
+    {
+     "kind": "flow",
+     "id": "f-home-recovery",
+     "text": "Heat at home disrupts workers' sleep and recovery, and its effects carry into the production environment even in factories with effective indoor cooling."
+    }
+   ]
+  },
+  {
+   "id": "p-market-shade",
+   "label": "Shade over markets and streets",
+   "roles": {
+    "decides": [
+     "cities"
+    ],
+    "acts": [
+     "cities"
+    ],
+    "pays_build": [
+     "cities"
+    ],
+    "pays_running": [],
+    "maintains": [],
+    "benefits": [
+     "vendors"
+    ]
+   },
+   "not_applicable": [],
+   "running_payer": "not-named",
+   "split": null,
+   "reading": "Temporary shade returns as a cost each season when no one is named to maintain it.",
+   "evidence": [
+    {
+     "kind": "flow",
+     "id": "f-nagpur-seasonal",
+     "text": "In Nagpur in May 2026, temporary green nets over busy junctions kept collapsing in strong winds; commuters and officials asked for durable structures and a long-term heat action plan instead of seasonal fixes."
+    },
+    {
+     "kind": "claim",
+     "id": "market-heat/c-mh-canopy",
+     "text": "In a small trial in a university car park in Pathum Thani, Thailand, artificial canopy materials of the kind used over market stalls lowered air temperature by 1.6-2.3 °C, and dense tree clusters by up to 2.3-3 °C. It measured air temperature, not a working market or anyone's health."
+    },
+    {
+     "kind": "flow",
+     "id": "f-delhi-vendors",
+     "text": "A 2024 report by Greenpeace India and the National Hawkers Federation recorded the experiences of over 700 street vendors through one of India's worst heat waves, and the toll it took on their livelihoods."
+    }
+   ]
+  },
+  {
+   "id": "p-heat-alerts",
+   "label": "Heat warnings that reach workers",
+   "roles": {
+    "decides": [
+     "national"
+    ],
+    "acts": [
+     "national",
+     "workers"
+    ],
+    "pays_build": [],
+    "pays_running": [],
+    "maintains": [],
+    "benefits": [
+     "vendors",
+     "workers"
+    ]
+   },
+   "not_applicable": [],
+   "running_payer": "not-named",
+   "split": "Worker leaders pass the alerts on; who pays for that work is not stated in the sources read.",
+   "reading": "Warnings reach street workers through their own organisations; who pays for that last mile is not named.",
+   "evidence": [
+    {
+     "kind": "claim",
+     "id": "market-heat/c-mh-delhi-boards",
+     "text": "In Delhi in 2025, the India Meteorological Department, worker organisations and Greenpeace India set up colour-coded heat boards at vending carts and sent bilingual audio and text alerts on WhatsApp to worker leaders, who passed them on."
+    }
+   ]
+  },
+  {
+   "id": "p-school-cooling",
+   "label": "Cooler classrooms",
+   "roles": {
+    "decides": [
+     "national",
+     "cities"
+    ],
+    "acts": [
+     "national",
+     "cities"
+    ],
+    "pays_build": [
+     "national",
+     "cities"
+    ],
+    "pays_running": [],
+    "maintains": [],
+    "benefits": [
+     "children"
+    ]
+   },
+   "not_applicable": [],
+   "running_payer": "not-named",
+   "split": null,
+   "reading": "Roof coatings and cooling rooms are built with public money; who renews the coating or pays the electricity later is not named in the sources read.",
+   "evidence": [
+    {
+     "kind": "claim",
+     "id": "heat-india-policy/c-schools",
+     "text": "Tamil Nadu's Green Schools initiative put cool roof coatings on 300 government schools, lowering classroom temperatures during school hours from 31 °C to 27 °C."
+    },
+    {
+     "kind": "claim",
+     "id": "bangkok-heat-finance/c-plan-targets",
+     "text": "Its targets include cooling rooms in 80% of schools and public health service centres, at least 100 Cool Community Centers, at least two cooling points in every district, and home visits to at least 5,000 vulnerable households a year during heat alerts."
+    }
+   ]
+  },
+  {
+   "id": "p-childcare-cooling",
+   "label": "Cooling in childcare centres",
+   "roles": {
+    "decides": [
+     "providers"
+    ],
+    "acts": [
+     "providers"
+    ],
+    "pays_build": [
+     "providers"
+    ],
+    "pays_running": [
+     "providers"
+    ],
+    "maintains": [
+     "providers"
+    ],
+    "benefits": [
+     "children"
+    ]
+   },
+   "not_applicable": [],
+   "running_payer": "named",
+   "split": "The centre pays the electricity and the children benefit; no support with running costs was found in the sources read.",
+   "reading": "Running costs decide whether the protection is installed at all.",
+   "evidence": [
+    {
+     "kind": "flow",
+     "id": "f-bkk-childcare-power",
+     "text": "In consultations for Bangkok's financing strategy, participants said some childcare centres could not install air conditioning because of concerns about electricity costs."
+    }
+   ]
+  },
+  {
+   "id": "p-home-cooling",
+   "label": "Cooler homes: roofs, fans and coatings",
+   "roles": {
+    "decides": [
+     "households",
+     "landlords"
+    ],
+    "acts": [
+     "households"
+    ],
+    "pays_build": [
+     "households"
+    ],
+    "pays_running": [
+     "households"
+    ],
+    "maintains": [
+     "households"
+    ],
+    "benefits": [
+     "households",
+     "tenants"
+    ]
+   },
+   "not_applicable": [],
+   "running_payer": "named",
+   "split": "A household that rents cannot always change the roof it lives under; removable treatments that need no permission protect the investment of households without secure tenure.",
+   "reading": "Households pay and benefit, until tenure separates who can change the home from who lives in it.",
+   "evidence": [
+    {
+     "kind": "lk",
+     "id": "c-roof-slum-tenure",
+     "text": "The authors note these roofs need no legal sanction and are easily dismantled and installed elsewhere, which safeguards the investment of the urban poor."
+    },
+    {
+     "kind": "flow",
+     "id": "f-home-recovery",
+     "text": "Heat at home disrupts workers' sleep and recovery, and its effects carry into the production environment even in factories with effective indoor cooling."
+    }
+   ]
+  },
+  {
+   "id": "p-health-adaptation",
+   "label": "Heat-ready health systems",
+   "roles": {
+    "decides": [
+     "national"
+    ],
+    "acts": [
+     "national"
+    ],
+    "pays_build": [
+     "national",
+     "funders"
+    ],
+    "pays_running": [
+     "national"
+    ],
+    "maintains": [
+     "national"
+    ],
+    "benefits": [
+     "households"
+    ]
+   },
+   "not_applicable": [],
+   "running_payer": "partly",
+   "split": null,
+   "reading": "A national estimate of need, to be met from public budgets and international climate funds.",
+   "evidence": [
+    {
+     "kind": "flow",
+     "id": "f-bd-health-adaptation",
+     "text": "Bangladesh's Health National Adaptation Plan 2026 estimates about US$1.4 billion is needed over five years, and plans to draw on public budgets through a climate fiscal framework and on international climate funds such as the Adaptation Fund and the GCF."
+    }
+   ]
+  }
+ ]
+}

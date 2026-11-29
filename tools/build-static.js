@@ -615,6 +615,7 @@ md.push(require("./build-opportunities.js").md());
 md.push(require("./build-living-knowledge.js").md());
 md.push(require("./build-heat-economy.js").md(SITE));
 md.push(require("./build-heat-economy.js").ledgerMd(SITE));
+md.push(require("./build-heat-economy.js").toolsMd(SITE));
 // ---- The Heat Assembly: page and game by tools/build-heat-assembly.js, the same words from tools/heat-assembly-text.js ----
 md.push(require("./build-heat-assembly.js").md(D, SITE));
 // ---- State of the field: the latest published edition and the archive, from tools/sof-text.js ----
@@ -742,3 +743,6 @@ require("./build-funding.js").inject();
 require("./build-opportunities.js").context();
 // ---- "Local practices documented for this topic" on linked pages (tools/build-living-knowledge.js) ----
 require("./build-living-knowledge.js").context();
+// ---- "Where heat's costs land here" on country and city pages, and the open data (tools/build-heat-economy.js) ----
+require("./build-heat-economy.js").context(ROOT);
+require("./build-heat-economy.js").exportData(ROOT);

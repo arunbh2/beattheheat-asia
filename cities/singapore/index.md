@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Singapore: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/singapore/
-updated: 2026-11-26
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -178,6 +178,16 @@ If something is missing or not quite right, [please tell us](https://beattheheat
 - [C40 Cities](https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-joins-global-coalition-to-beat-extreme-heat-3786724): Its Cool Cities Accelerator brings together cities including Ahmedabad, Bengaluru, Mumbai and Singapore on early warnings, building standards and tree cover.
 
 Listing does not imply partnership, affiliation or endorsement.
+
+**Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
+
+Records by part of the economy: Work and earnings (2), Public budgets (1)
+
+- [A Singapore study of 355 workers estimated that reduced productivity on each hot day meant a median income loss of S$21 per worker.](https://beattheheat.asia/heat-economy/where-costs-land/#f-sg-income-loss)
+- [Its S$40 million 'Adapting to Heat Impacts' funding initiative (2026) supports research on heat impacts and community heat resilience.](https://beattheheat.asia/heat-economy/where-costs-land/#f-sg-research-fund)
+- [Singapore's Ministry of Manpower says that for heavy outdoor work at high heat a minimum rest break of 10 minutes is required every hour, and that these rest breaks are considered paid working hours.](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-sg-paid-rest)
+
+Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Singapore: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=SG)
 
