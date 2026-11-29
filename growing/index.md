@@ -5,7 +5,7 @@ updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 102 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 103 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-102 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 3 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
+103 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 3 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -249,6 +249,42 @@ Records on piece pay, quotas and missing toilets show how work arrangements pass
 [Follow the costs](https://beattheheat.asia/heat-economy/where-costs-land/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Where%20heat's%20costs%20land&ref=g-heat-economy-costs-land#way-share)
+
+Tool improved · Practical measures
+
+### Who keeps heat protection running
+
+Added 29 November 2026 · Feature published 29 November 2026
+
+Why it matters our readingFor cooling centres, rest breaks, water and toilets at work, market shade, cooler classrooms and cooler homes: who decides, who pays to build, who pays to keep it running and who benefits, with the running costs no one is named to pay and the harm that triggers no payment.
+
+- India
+- Bangladesh
+- Thailand
+- South and Southeast Asia
+- Workers in heat-exposed jobs
+- Women whose livelihoods are held back by unequal access
+- Heat-safe work
+- Heat action plans
+
+ReviewEvery entry rests only on evidence the site's source check had already confirmed. Roles and readings are labelled as Common Shade's reading, and an empty role means no one is named in the sources read, not that no one exists..
+
+What it took to add this
+
+- **The question.** For each kind of heat protection, who pays to keep it running, and where do the person who pays and the person who benefits differ?
+
+- **What is still open.** Running costs for most protections are not recorded with figures; buyer cost-sharing, insurance and credit routes need their own evidence.
+
+See for yourself:
+
+How it connects
+
+- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · from the site's records
+Rest breaks, water and toilets at work are where the payer and the person protected most often differ.
+
+[See who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Who%20keeps%20heat%20protection%20running&ref=g-heat-economy-ledger#way-share)
 
 Tool improved · Institutions and plans
 
