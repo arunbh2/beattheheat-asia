@@ -361,6 +361,8 @@ Treat relationships as part of the problem:
 - Naming companies or buyers in value-chain gaps.
 - Publishing proposals that assign responsibilities to named public bodies.
 - Standing approval to merge each wave, recorded here once given.
+  - Granted by the owner, 29 November 2026: merge each phase once its source check and the full checks pass, with a Growing entry.
+- Decided by the owner, 29 November 2026: `COOL_FX` stays, with the rate and its date shown beside every converted figure; no new conversions elsewhere.
 
 ## 14. The final report for each wave
 
