@@ -1,0 +1,204 @@
+[
+ {
+  "id": "hx-b-ac-india",
+  "type": "source",
+  "title": "Spatializing Air Conditioner and Evaporative Cooler Ownership, Use, and Inequality across 400+ Districts Pan-India",
+  "publisher": "Environmental Science & Technology",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13738697/fullTextXML",
+  "pmcid": "PMC13738697",
+  "kind": "study",
+  "where": "India",
+  "expect": [
+   "421 district-equivalents",
+   "The median district-level household-average AC-ownership was 2%",
+   "median district-level household-average EC-ownership was 6.4%",
+   "urban Chennai is much higher at 31%",
+   "only 2% AC-ownership in the rural, less wealthy Thanjavur district",
+   "whether cooling appliances translate into sustained use",
+   "low-income homes often use less electricity than high-income homes"
+  ],
+  "flows": [
+   "f-b-in-cooling-ownership",
+   "f-b-in-cooling-use"
+  ],
+  "note": "Staged from heat economy wave B to check the Europe PMC full text holds these terms before any flow rests on it. Not published from the inbox."
+ },
+ {
+  "id": "hx-b-cooling-inequality",
+  "type": "source",
+  "title": "Inequalities in global residential cooling energy use to 2050",
+  "publisher": "Nature Communications",
+  "year": 2024,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11405700/fullTextXML",
+  "pmcid": "PMC11405700",
+  "kind": "study",
+  "where": "Global",
+  "expect": [
+   "the lowest quintile of income AC penetration is expected to grow from a mean of about 17%",
+   "growth in the mean value from 52%",
+   "AC availability gap between the top and lowest income quintiles is projected to enlarge in sub-Saharan Africa and South Asia",
+   "Up to 4 billion people may lack air-conditioning in 2050",
+   "mainly due to income constraints",
+   "despite living in climates with considerable heat exposure",
+   "large areas of Bangladesh and Pakistan being both low-income and heat exposed",
+   "are consuming similar or higher quantities of electricity to families in higher quintiles",
+   "significant regressive effect on household energy expenditure"
+  ],
+  "flows": [
+   "f-b-world-ac-quintiles",
+   "f-b-world-lack-ac",
+   "f-b-sa-regressive"
+  ],
+  "note": "Staged from heat economy wave B to check the Europe PMC full text holds these terms before any flow rests on it. Not published from the inbox."
+ },
+ {
+  "id": "hx-b-ac-warming",
+  "type": "source",
+  "title": "Rising Air-Conditioning Use Intensifies Global Warming",
+  "publisher": "Nature Communications",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12936058/fullTextXML",
+  "pmcid": "PMC12936058",
+  "kind": "study",
+  "where": "Global",
+  "expect": [
+   "cumulative AC-related emissions reach 113.3",
+   "between 2010 and 2050, increasing global-mean temperature by 0.05",
+   "rapid low-carbon cooling transition that balances total warming impacts with equitable cooling access"
+  ],
+  "flows": [
+   "f-b-world-ac-warming"
+  ],
+  "note": "Staged from heat economy wave B to check the Europe PMC full text holds these terms before any flow rests on it. Not published from the inbox."
+ },
+ {
+  "id": "hx-b-ahmedabad-cooling",
+  "type": "source",
+  "title": "Climate change and 2030 cooling demand in Ahmedabad, India: opportunities for expansion of renewable energy and cool roofs",
+  "publisher": "Mitigation and Adaptation Strategies for Global Change",
+  "year": 2022,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9360156/fullTextXML",
+  "pmcid": "PMC9360156",
+  "kind": "study",
+  "where": "Ahmedabad, India",
+  "expect": [
+   "a nearly threefold growth in cooling demand by 2030",
+   "renewable energy capacity could increase from meeting 9% of cooling energy demand in 2018 to 45% in 2030",
+   "strong ambition to expand cool roofs to 12.5",
+   "20% coverage would reduce that growth in cooling demand by 0.10",
+   "0.21 TWh"
+  ],
+  "flows": [
+   "f-b-ahd-cooling-demand",
+   "f-b-ahd-cool-roofs"
+  ],
+  "note": "Staged from heat economy wave B to check the Europe PMC full text holds these terms before any flow rests on it. Not published from the inbox."
+ },
+ {
+  "id": "hx-b-pk-water",
+  "type": "source",
+  "title": "Heatwaves and water scarcity in Pakistan: a climate-health emergency demanding global attention",
+  "publisher": "BMJ Global Health",
+  "year": 2025,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12716552/fullTextXML",
+  "pmcid": "PMC12716552",
+  "kind": "commentary",
+  "where": "Pakistan",
+  "expect": [
+   "Residents of megacities like Karachi and Lahore are forced to rely on expensive or dangerous alternative sources due to frequent pipeline disruptions",
+   "Lack of access to clean water and electricity makes it difficult to stay hydrated",
+   "The summer heatwaves of 2024 caused widespread power outages",
+   "extended power outages that further taxed vital health infrastructure"
+  ],
+  "flows": [
+   "f-b-pk-water-sources",
+   "f-b-pk-outages"
+  ],
+  "note": "Staged from heat economy wave B to check the Europe PMC full text holds these terms before any flow rests on it. Not published from the inbox."
+ },
+ {
+  "id": "hx-b-bd-sleep",
+  "type": "source",
+  "title": "Losing Sleep, Gaining Weight? Young Bangladeshi Adults' Perceptions of Sleep, Eating and Body Weight: A Qualitative Study",
+  "publisher": "Health Expectations",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13674411/fullTextXML",
+  "pmcid": "PMC13674411",
+  "kind": "study",
+  "where": "Bangladesh",
+  "expect": [
+   "high summer temperatures and humidity in conjunction with electricity interruptions",
+   "in the absence of fans or other cooling methods during outages",
+   "financial insecurity, excessive heat and humidity, electricity interruptions",
+   "important barriers to restful sleep"
+  ],
+  "flows": [
+   "f-b-bd-outages-sleep"
+  ],
+  "note": "Staged from heat economy wave B to check the Europe PMC full text holds these terms before any flow rests on it. Not published from the inbox."
+ },
+ {
+  "id": "hx-b-indoor-heat",
+  "type": "source",
+  "title": "No escape: crisis of extreme heat indoors",
+  "publisher": "The Lancet Regional Health - Southeast Asia",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13282783/fullTextXML",
+  "pmcid": "PMC13282783",
+  "kind": "editorial",
+  "where": "South Asia",
+  "expect": [
+   "limited access to cooling, lack of basic amenities such as electricity, water, and ventilated housing with thermally safe construction",
+   "make it difficult to maintain hydration, hygiene, and comfort during prolonged hot periods",
+   "staying indoors is no longer a reliable message",
+   "Cool roofs, shading, ventilation, low-heat-gain materials, and urban greening can reduce indoor temperatures without increasing electricity demand",
+   "later low-cost cooling interventions such as cool roofs for low-income settlements"
+  ],
+  "flows": [
+   "f-b-sa-indoor-amenities",
+   "f-b-sa-passive-cooling"
+  ],
+  "note": "Staged from heat economy wave B to check the Europe PMC full text holds these terms before any flow rests on it. Not published from the inbox."
+ },
+ {
+  "id": "hx-b-cool-roofs-review",
+  "type": "source",
+  "title": "Assessing the Impact of Cool Roofs on Health and Wellbeing: A Scoping Review",
+  "publisher": "Current Environmental Health Reports",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13541873/fullTextXML",
+  "pmcid": "PMC13541873",
+  "kind": "review",
+  "where": "Global",
+  "expect": [
+   "Cool roof coatings are low-cost, passive building modifications that can reduce peak indoor air temperatures",
+   "the REFLECT study in Mexico, Burkina Faso, India",
+   "currently in the process of developing empirical evidence"
+  ],
+  "flows": [
+   "f-b-cool-roofs-evidence"
+  ],
+  "note": "Staged from heat economy wave B to check the Europe PMC full text holds these terms before any flow rests on it. Not published from the inbox."
+ },
+ {
+  "id": "hx-b-climatization",
+  "type": "source",
+  "title": "A global, proxy-based assessment of building climatization vulnerability",
+  "publisher": "Scientific Reports",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13416028/fullTextXML",
+  "pmcid": "PMC13416028",
+  "kind": "study",
+  "where": "Global",
+  "expect": [
+   "More recently built, loose buildings are predominant in the remaining African regions, Northern India and Bangladesh",
+   "this could increase their energy demand",
+   "challenges to ensure affordable thermal comfort for all"
+  ],
+  "flows": [
+   "f-b-sa-loose-buildings"
+  ],
+  "note": "Staged from heat economy wave B to check the Europe PMC full text holds these terms before any flow rests on it. Not published from the inbox."
+ }
+]

@@ -1,0 +1,425 @@
+{
+ "wave": "d",
+ "about": "Wave D of the heat economy brief: public budgets, finance and insurance, the wider economy and infrastructure. Each record cites a source staged in data/inbox/2026-12-heat-economy-wave-d/ and the exact terms its text is written from; it shows only once verify-sources.yml finds every one. Research notes: research/2026-12/heat-economy-v1/wave-d/.",
+ "flows": [
+  {
+   "id": "f-d-in-heat-finance-architecture",
+   "channel": "public",
+   "place": {
+    "country": "IN"
+   },
+   "first": "cities",
+   "lands": null,
+   "ref": {
+    "source": "hx-d-plos-cities",
+    "terms": [
+     "India lacks a concrete financial architecture to combat extreme heat",
+     "currently does not include heatwaves in the list of disasters that are eligible for assistance",
+     "low availability of flexible financing"
+    ],
+    "text": "A 2024 study of ten Indian cities' heat action plans finds that India lacks a concrete financial architecture to combat extreme heat: the national and state disaster response funds currently do not include heatwaves in the list of disasters that are eligible for assistance, and cities report low availability of flexible financing."
+   },
+   "method": "administrative",
+   "visibility": "uncovered",
+   "reading": "Heat plans name actions, but the disaster funds that pay for other hazards were not set up to pay for heat."
+  },
+  {
+   "id": "f-d-in-sdrf-state-disasters",
+   "channel": "public",
+   "place": {
+    "country": "IN"
+   },
+   "first": "national",
+   "lands": "cities",
+   "ref": {
+    "source": "hx-d-plos-cities",
+    "terms": [
+     "funding up to 10 percent of the State Disaster Response Funds"
+    ],
+    "text": "The same study notes that states can use funding up to 10 percent of the State Disaster Response Funds for disasters they notify as state-specific, and that only a few states had notified heatwaves this way."
+   },
+   "figures": [
+    {
+     "value": "10 percent",
+     "unit": "share of a state's disaster response fund usable for state-notified disasters",
+     "year": "2024 (as reviewed)",
+     "scope": "Indian states that notify heatwaves as a state-specific disaster",
+     "method": "administrative"
+    }
+   ],
+   "method": "administrative",
+   "visibility": "routine",
+   "reading": "A narrow route for disaster money to reach heat, open only where a state chooses to notify heat."
+  },
+  {
+   "id": "f-d-in-maternal-plans-finance",
+   "channel": "public",
+   "place": {
+    "country": "IN"
+   },
+   "first": "national",
+   "lands": "women",
+   "ref": {
+    "source": "hx-d-maternal-haps",
+    "terms": [
+     "We identified these strategies in 10 HAPs and zero SAPCCs",
+     "representing 24% of total strategies"
+    ],
+    "text": "A 2026 analysis of Indian state heat action plans and state climate action plans for measures that protect maternal health found structural, policy and climate financing strategies in 10 heat action plans and in none of the state climate action plans, representing 24% of the strategies identified."
+   },
+   "figures": [
+    {
+     "value": "24%",
+     "unit": "share of maternal-health strategies that were structural, policy or climate financing measures",
+     "year": "2026 (analysis)",
+     "scope": "Indian state heat action plans and state action plans on climate change",
+     "method": "administrative"
+    }
+   ],
+   "method": "administrative",
+   "visibility": "studied",
+   "reading": "Plans lean on awareness; the measures that need money, such as cooling in maternal care, are fewer."
+  },
+  {
+   "id": "f-d-pk-cash-transfers",
+   "channel": "public",
+   "place": {
+    "country": "PK",
+    "area": "Khyber Pakhtunkhwa"
+   },
+   "first": "workers",
+   "lands": "workers",
+   "ref": {
+    "source": "hx-d-bisp-kp",
+    "terms": [
+     "Every flood or heatwave brings new losses",
+     "did not compensate for lost income or broader economic disruption",
+     "support comes only every three months"
+    ],
+    "text": "In a 2026 qualitative study of informal workers in Khyber Pakhtunkhwa, one participant said every flood or heatwave brings new losses; urban informal workers said cash support from the national programme did not compensate for lost income or broader economic disruption, and a farmer said support comes only every three months."
+   },
+   "method": "reported",
+   "visibility": "uncovered",
+   "reading": "Regular cash transfers arrive on a fixed calendar; the income heat takes away is not replaced."
+  },
+  {
+   "id": "f-d-pk-work-tools",
+   "channel": "public",
+   "place": {
+    "country": "PK",
+    "area": "Khyber Pakhtunkhwa"
+   },
+   "first": "workers",
+   "lands": "workers",
+   "ref": {
+    "source": "hx-d-bisp-kp",
+    "terms": [
+     "If heatwaves damaged their sewing machine or handcart, they should get help to replace those items"
+    ],
+    "text": "Participants proposed that if heatwaves damaged a worker's sewing machine or handcart, the worker could get help to replace those items."
+   },
+   "method": "reported",
+   "visibility": "uncovered",
+   "reading": "Heat also damages the tools informal workers earn with, a loss no scheme in the study replaced."
+  },
+  {
+   "id": "f-d-world-earmarking",
+   "channel": "finance",
+   "place": {
+    "country": "WORLD"
+   },
+   "first": "funders",
+   "lands": "workers",
+   "ref": {
+    "source": "hx-a-heat-debt",
+    "terms": [
+     "rarely earmark resources for workplace cooling infrastructure or social protection"
+    ],
+    "text": "A 2026 review finds that climate finance, national adaptation plans and just transition frameworks rarely earmark resources for workplace cooling infrastructure or social protection that would let workers pause in extreme heat without losing income."
+   },
+   "method": "reported",
+   "visibility": "uncovered",
+   "reading": "The money for adaptation seldom reaches the pause in work that protects a worker's body."
+  },
+  {
+   "id": "f-d-sewa-2023-no-payout",
+   "channel": "finance",
+   "place": {
+    "country": "IN",
+    "area": "Gujarat, Maharashtra and Rajasthan"
+   },
+   "first": "women",
+   "lands": "women",
+   "ref": {
+    "source": "hx-d-lse-parametric",
+    "terms": [
+     "covered the insurance premiums of 21,000 of SEWA members",
+     "did not trigger any payouts, despite the fact that 2023 was the second-warmest year on record"
+    ],
+    "text": "In 2023, partners covered the insurance premiums of 21,000 of SEWA members, a trade union of women informal workers; the product did not trigger any payouts, despite the fact that 2023 was the second-warmest year on record."
+   },
+   "figures": [
+    {
+     "value": "21,000",
+     "unit": "members whose premiums were covered",
+     "year": "2023",
+     "scope": "a heat insurance pilot for women informal workers",
+     "method": "administrative"
+    }
+   ],
+   "method": "administrative",
+   "visibility": "studied",
+   "reading": "When the trigger misses the heat people work in, the lost income stays with the women the cover was for (negative basis risk)."
+  },
+  {
+   "id": "f-d-sewa-2024-payouts",
+   "channel": "finance",
+   "place": {
+    "country": "IN",
+    "area": "Gujarat, Maharashtra and Rajasthan"
+   },
+   "first": "funders",
+   "lands": "women",
+   "ref": {
+    "source": "hx-d-lse-parametric",
+    "terms": [
+     "every participant received a payment of INR 400",
+     "46,339 people (92% of participants) receiving payouts that ranged from INR 151 to INR 1,651",
+     "In 2025, the programme was scaled up to cover 250,000 women"
+    ],
+    "text": "Redesigned in 2024 with two tiers, the cover paid every participant a payment of INR 400 from a lower heat threshold, and its second tier paid 46,339 people (92% of participants) receiving payouts that ranged from INR 151 to INR 1,651; in 2025, the programme was scaled up to cover 250,000 women."
+   },
+   "figures": [
+    {
+     "value": "INR 400",
+     "unit": "payment to every participant from the first tier",
+     "currency": "INR",
+     "year": "2024",
+     "scope": "a two-tier heat cover for women informal workers in 22 districts",
+     "method": "administrative"
+    },
+    {
+     "value": "INR 151 to INR 1,651",
+     "unit": "range of second-tier payouts per person",
+     "currency": "INR",
+     "year": "2024",
+     "scope": "46,339 participants who received second-tier payouts",
+     "method": "administrative"
+    },
+    {
+     "value": "250,000 women",
+     "unit": "people covered after scale-up",
+     "year": "2025",
+     "scope": "the same programme",
+     "method": "administrative"
+    }
+   ],
+   "method": "administrative",
+   "visibility": "routine",
+   "reading": "A redesigned trigger moved money to women on hot days; the premiums were paid by partners, not the workers."
+  },
+  {
+   "id": "f-d-in-premium-affordability",
+   "channel": "finance",
+   "place": {
+    "country": "IN"
+   },
+   "first": "households",
+   "lands": "households",
+   "ref": {
+    "source": "hx-d-lse-parametric",
+    "terms": [
+     "insurance premiums may not be affordable to beneficiaries"
+    ],
+    "text": "A 2026 policy brief on parametric insurance in India notes that insurance premiums may not be affordable to beneficiaries, especially those on low incomes who are highly exposed to climate change."
+   },
+   "method": "reported",
+   "visibility": "uncovered",
+   "reading": "Those most exposed to heat are the least able to pay for cover against it."
+  },
+  {
+   "id": "f-d-world-gdp-2060",
+   "channel": "macro",
+   "place": {
+    "country": "WORLD"
+   },
+   "first": "workers",
+   "lands": null,
+   "ref": {
+    "source": "hx-d-supply-chains",
+    "terms": [
+     "total GDP losses in 2060 are 0.8% under SSP 119, 2.0% under SSP 245 and 3.9% under SSP 585",
+     "indirect losses due to economic disruptions cascading through supply chains"
+    ],
+    "text": "A 2024 modelling study that counts health costs, lost labour productivity and indirect losses due to economic disruptions cascading through supply chains projects that total GDP losses in 2060 are 0.8% under SSP 119, 2.0% under SSP 245 and 3.9% under SSP 585."
+   },
+   "figures": [
+    {
+     "value": "0.8%",
+     "unit": "of global GDP lost to heat in 2060, lowest-emissions scenario (SSP1-1.9)",
+     "year": "projection for 2060, published 2024",
+     "scope": "worldwide",
+     "method": "modelled"
+    },
+    {
+     "value": "2.0%",
+     "unit": "of global GDP, middle scenario (SSP2-4.5)",
+     "year": "projection for 2060, published 2024",
+     "scope": "worldwide",
+     "method": "modelled"
+    },
+    {
+     "value": "3.9%",
+     "unit": "of global GDP, high-emissions scenario (SSP5-8.5)",
+     "year": "projection for 2060, published 2024",
+     "scope": "worldwide",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "visibility": "studied",
+   "reading": "How much heat costs the economy depends on the emissions path; part of the cost travels through supply chains far from where the heat fell."
+  },
+  {
+   "id": "f-d-sea-labour-productivity",
+   "channel": "macro",
+   "place": {
+    "country": "ASIA"
+   },
+   "first": "workers",
+   "lands": null,
+   "ref": {
+    "source": "hx-d-supply-chains",
+    "terms": [
+     "labour productivity loss in West Africa and Southeast Asia"
+    ],
+    "text": "The same study finds labour productivity loss in West Africa and Southeast Asia well above the global average."
+   },
+   "method": "modelled",
+   "visibility": "studied",
+   "reading": "The productivity cost of heat is concentrated where much of the world's outdoor and factory work is done."
+  },
+  {
+   "id": "f-d-south-asia-hours",
+   "channel": "macro",
+   "place": {
+    "country": "ASIA"
+   },
+   "first": "workers",
+   "lands": "workers",
+   "ref": {
+    "source": "hx-a-heat-debt",
+    "terms": [
+     "South Asia is expected to lose more than 5% of working hours in some countries"
+    ],
+    "text": "A 2026 review notes that South Asia is expected to lose more than 5% of working hours in some countries."
+   },
+   "figures": [
+    {
+     "value": "more than 5% of working hours",
+     "unit": "working hours lost to heat, in some South Asian countries",
+     "year": "projection for 2030, as cited in 2026",
+     "scope": "some countries in South Asia",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "visibility": "studied",
+   "reading": "The hours lost fall mostly on low-wage, informal work, where a lost hour is lost pay."
+  },
+  {
+   "id": "f-d-agriculture-hours",
+   "channel": "macro",
+   "place": {
+    "country": "WORLD"
+   },
+   "first": "farmers",
+   "lands": "farmers",
+   "ref": {
+    "source": "hx-a-heat-debt",
+    "terms": [
+     "470 billion labour hours were lost globally in agriculture in 2021"
+    ],
+    "text": "A 2026 review cites a joint FAO and WMO assessment that 470 billion labour hours were lost globally in agriculture in 2021 due to extreme heat."
+   },
+   "figures": [
+    {
+     "value": "470 billion labour hours",
+     "unit": "labour hours lost in agriculture to extreme heat",
+     "year": "2021",
+     "scope": "worldwide",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "visibility": "studied",
+   "reading": "Farm work carries a large share of the hours heat takes."
+  },
+  {
+   "id": "f-d-world-labour-losses-2020",
+   "channel": "macro",
+   "place": {
+    "country": "WORLD"
+   },
+   "first": "workers",
+   "lands": null,
+   "ref": {
+    "source": "hx-d-burden-review",
+    "terms": [
+     "Heat-related labor losses reached 5.3% of global work hours",
+     "US$671 billion in 2020"
+    ],
+    "text": "A 2026 systematic review reports that heat-related labor losses reached 5.3% of global work hours, about US$671 billion in 2020."
+   },
+   "figures": [
+    {
+     "value": "5.3% of global work hours",
+     "unit": "work hours lost to heat",
+     "year": "2020",
+     "scope": "worldwide",
+     "method": "modelled"
+    },
+    {
+     "value": "US$671 billion",
+     "unit": "value of the work hours lost",
+     "currency": "USD",
+     "year": "2020",
+     "scope": "worldwide",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "visibility": "studied",
+   "reading": "A global valuation of lost work; it does not say who absorbed the loss."
+  },
+  {
+   "id": "f-d-in-power-demand-2022",
+   "channel": "infrastructure",
+   "place": {
+    "country": "IN"
+   },
+   "first": "households",
+   "lands": "households",
+   "ref": {
+    "source": "hx-d-power-outages",
+    "terms": [
+     "electricity demand hit its highest level in 38 years due to high temperatures",
+     "blackouts of up to eight hours a day in some regions"
+    ],
+    "text": "A 2025 study of power outages notes that in April 2022 India's electricity demand hit its highest level in 38 years due to high temperatures, forcing power cuts and blackouts of up to eight hours a day in some regions."
+   },
+   "figures": [
+    {
+     "value": "up to eight hours a day",
+     "unit": "length of blackouts",
+     "year": "April 2022",
+     "scope": "some regions of India",
+     "method": "reported"
+    }
+   ],
+   "method": "reported",
+   "visibility": "studied",
+   "reading": "When heat pushes demand past what the grid can supply, the cost lands as hours without power for fans, water pumps and work."
+  }
+ ]
+}

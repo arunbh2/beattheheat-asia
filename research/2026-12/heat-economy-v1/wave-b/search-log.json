@@ -1,0 +1,1462 @@
+{
+ "searched": "2026-11-29",
+ "platform": "Europe PMC REST search, open access only",
+ "runs": [
+  {
+   "key": "cooling-access-income",
+   "query": "((heat OR heatwave) AND (\"air conditioning\" OR \"air conditioner\" OR fan OR cooling) AND (income OR afford* OR ownership OR \"energy poverty\") AND (India OR Bangladesh OR Pakistan OR Nepal OR \"Sri Lanka\" OR Indonesia OR Philippines OR Thailand OR Vietnam OR \"Viet Nam\" OR Malaysia OR Cambodia OR Myanmar OR \"South Asia\" OR \"Southeast Asia\")) AND OPEN_ACCESS:Y AND FIRST_PDATE:[2014-01-01 TO 2026-12-31]",
+   "hits": 5275,
+   "first": [
+    {
+     "pmcid": "PMC13132106",
+     "doi": "10.21315/mjms-08-2025-s02",
+     "title": "Climate Cognition Crisis: Urgent Call to Address Air Pollution and Extreme Heat Impacts in Learning Environments of Children in South and Southeast Asia.",
+     "year": "2025",
+     "journal": "Malays J Med Sci"
+    },
+    {
+     "pmcid": "PMC13282783",
+     "doi": "10.1016/j.lansea.2026.100799",
+     "title": "No escape: crisis of extreme heat indoors.",
+     "year": "2026",
+     "journal": "Lancet Reg Health Southeast Asia"
+    },
+    {
+     "pmcid": "PMC12959306",
+     "doi": "10.1016/j.jacasi.2026.01.001",
+     "title": "Asia at the Epicenter of the Global Cardiometabolic Shift.",
+     "year": "2026",
+     "journal": "JACC Asia"
+    },
+    {
+     "pmcid": "PMC13687249",
+     "doi": "10.1007/s40572-026-00567-1",
+     "title": "Trends in Occupational Heat-Health Research in Low-and Middle-Income Countries: A Mapping Review.",
+     "year": "2026",
+     "journal": "Curr Environ Health Rep"
+    },
+    {
+     "pmcid": "PMC13738697",
+     "doi": "10.1021/acs.est.6c05101",
+     "title": "Spatializing Air Conditioner and Evaporative Cooler Ownership, Use, and Inequality across 400+ Districts Pan-India: Unpacking Social, Environmental, and Urbanization Correlates.",
+     "year": "2026",
+     "journal": "Environ Sci Technol"
+    },
+    {
+     "pmcid": "PMC12433489",
+     "doi": "10.1016/j.crpvbd.2025.100311",
+     "title": "&lt;i&gt;Cryptosporidium&lt;/i&gt; and cryptosporidiosis: An update of Asian perspectives in humans, water and food, 2015-2025.",
+     "year": "2025",
+     "journal": "Curr Res Parasitol Vector Borne Dis"
+    },
+    {
+     "pmcid": "PMC13772769",
+     "doi": "10.2147/cia.s645450",
+     "title": "Managing Chronic Conditions During Extreme Heat Among Older Women in China: An Interpretative Phenomenological Study to Inform Heat-Health Intervention Design.",
+     "year": "2026",
+     "journal": "Clin Interv Aging"
+    },
+    {
+     "pmcid": "PMC13090525",
+     "doi": "10.1016/j.joclim.2025.100645",
+     "title": "Climate change and health in South Asia: A systematic mapping.",
+     "year": "2026",
+     "journal": "J Clim Chang Health"
+    },
+    {
+     "pmcid": "PMC13570764",
+     "doi": "10.1111/bioe.70162",
+     "title": "Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World.",
+     "year": "2026",
+     "journal": "Bioethics"
+    },
+    {
+     "pmcid": "PMC13488029",
+     "doi": "10.1016/j.ebiom.2026.106419",
+     "title": "Global, regional and national projections of heatwave-related death burdens under climate change, urbanisation, adaptation and population growth scenarios.",
+     "year": "2026",
+     "journal": "EBioMedicine"
+    },
+    {
+     "pmcid": "PMC13340356",
+     "doi": "10.1186/s12991-026-00668-z",
+     "title": "Impacts of climate change on mental health and its underlying mechanisms: an umberella review.",
+     "year": "2026",
+     "journal": "Ann Gen Psychiatry"
+    },
+    {
+     "pmcid": "PMC12070842",
+     "doi": "10.3390/ani15091226",
+     "title": "Reproductive Failure in Smallholder Pig Farms in East and Southeast Asia: A Systematic Review.",
+     "year": "2025",
+     "journal": "Animals (Basel)"
+    },
+    {
+     "pmcid": "PMC12419652",
+     "doi": "10.1371/journal.pntd.0012649",
+     "title": "Extreme weather events and dengue in Southeast Asia: A regionally-representative analysis of 291 locations from 1998 to 2021.",
+     "year": "2025",
+     "journal": "PLoS Negl Trop Dis"
+    },
+    {
+     "pmcid": "PMC13156233",
+     "doi": "10.1007/s00484-026-03218-0",
+     "title": "Youth-led spatio-temporal heatwave co-adaptation mapping through data-driven participatory dotmocracy approach.",
+     "year": "2026",
+     "journal": "Int J Biometeorol"
+    },
+    {
+     "pmcid": "PMC13018635",
+     "doi": "10.1038/s41598-026-39887-5",
+     "title": "Global historical population exposure to heating and cooling degree days.",
+     "year": "2026",
+     "journal": "Sci Rep"
+    },
+    {
+     "pmcid": "PMC13753280",
+     "doi": "10.1186/s12889-026-28365-2",
+     "title": "Geographical disparities and temporal trends of end stage kidney disease incidence: a systematic review.",
+     "year": "2026",
+     "journal": "BMC Public Health"
+    },
+    {
+     "pmcid": "PMC13666011",
+     "doi": "10.1126/sciadv.aea9749",
+     "title": "Rising global population coexposure to heatwaves and landscape fire-sourced air pollution.",
+     "year": "2026",
+     "journal": "Sci Adv"
+    },
+    {
+     "pmcid": "PMC13459508",
+     "doi": "10.1016/j.jfca.2026.109278",
+     "title": "Unlocking the potential of rice bean (&lt;i&gt;Vigna umbellata&lt;/i&gt;): Emerging source of bioactives for future foods and food security.",
+     "year": "2026",
+     "journal": "J Food Compost Anal"
+    },
+    {
+     "pmcid": "PMC13154721",
+     "doi": "10.1111/cch.70284",
+     "title": "Environmental Factors Associated With Preschoolers' Outdoor Play and Napping in Childcare Settings: The SUNRISE International Study.",
+     "year": "2026",
+     "journal": "Child Care Health Dev"
+    },
+    {
+     "pmcid": "PMC12936058",
+     "doi": "10.1038/s41467-026-69393-1",
+     "title": "Rising Air-Conditioning Use Intensifies Global Warming.",
+     "year": "2026",
+     "journal": "Nat Commun"
+    },
+    {
+     "pmcid": "PMC13431170",
+     "doi": "10.3389/fpubh.2026.1789137",
+     "title": "A participatory qualitative study exploring prioritization of climate change and health research among women in Indonesia and Malaysia.",
+     "year": "2026",
+     "journal": "Front Public Health"
+    },
+    {
+     "pmcid": "PMC13795609",
+     "doi": "10.1093/geront/gnag250",
+     "title": "Perceptions, knowledge, and adaptive actions in response to climate events: a scoping review of climate health literacy among community-dwelling older adults.",
+     "year": "2026",
+     "journal": "Gerontologist"
+    },
+    {
+     "pmcid": "PMC13746820",
+     "doi": "10.1155/ghe3/1751686",
+     "title": "Geospatial Epidemiology in Low-Resource Settings: Advances, Challenges, and Future Directions.",
+     "year": "2026",
+     "journal": "Glob Health Epidemiol Genom"
+    },
+    {
+     "pmcid": "PMC10972753",
+     "doi": "10.1038/s41586-024-07147-z",
+     "title": "Global supply chains amplify economic costs of future extreme heat risk.",
+     "year": "2024",
+     "journal": "Nature"
+    },
+    {
+     "pmcid": "PMC12004400",
+     "doi": "10.1002/cl2.70038",
+     "title": "Effects of El Niño and the Positive Indian Ocean Dipole (+IOD) on Health, Food Security, Economics, and Conflict in Low- and Middle-Income Countries in the Indo-Pacific: A Systematic Review.",
+     "year": "2025",
+     "journal": "Campbell Syst Rev"
+    }
+   ]
+  },
+  {
+   "key": "energy-poverty-heat",
+   "query": "((\"energy poverty\" OR \"cooling poverty\" OR \"energy burden\") AND (heat OR cooling) AND (India OR Bangladesh OR Pakistan OR Nepal OR \"Sri Lanka\" OR Indonesia OR Philippines OR Thailand OR Vietnam OR \"Viet Nam\" OR Malaysia OR Cambodia OR Myanmar OR \"South Asia\" OR \"Southeast Asia\")) AND OPEN_ACCESS:Y AND FIRST_PDATE:[2014-01-01 TO 2026-12-31]",
+   "hits": 228,
+   "first": [
+    {
+     "pmcid": "PMC13167978",
+     "doi": "10.3389/fpubh.2026.1775273",
+     "title": "The impacts of development finance for climate on public health outcomes and life satisfaction: evidence from developing countries in the global south.",
+     "year": "2026",
+     "journal": "Front Public Health"
+    },
+    {
+     "pmcid": "PMC13018635",
+     "doi": "10.1038/s41598-026-39887-5",
+     "title": "Global historical population exposure to heating and cooling degree days.",
+     "year": "2026",
+     "journal": "Sci Rep"
+    },
+    {
+     "pmcid": "PMC13738697",
+     "doi": "10.1021/acs.est.6c05101",
+     "title": "Spatializing Air Conditioner and Evaporative Cooler Ownership, Use, and Inequality across 400+ Districts Pan-India: Unpacking Social, Environmental, and Urbanization Correlates.",
+     "year": "2026",
+     "journal": "Environ Sci Technol"
+    },
+    {
+     "pmcid": "PMC13450794",
+     "doi": "10.1371/journal.pone.0354309",
+     "title": "Household level multidimensional energy poverty and its determinants: Evidence from tea estates in Bangladesh.",
+     "year": "2026",
+     "journal": "PLoS One"
+    },
+    {
+     "pmcid": "PMC9393102",
+     "doi": "10.1007/s12053-022-10055-8",
+     "title": "Energy poverty assessment in the Belt and Road Initiative countries: based on entropy weight-TOPSIS approach.",
+     "year": "2022",
+     "journal": "Energy Effic"
+    },
+    {
+     "pmcid": "PMC13662766",
+     "doi": "10.3389/fpubh.2026.1961371",
+     "title": "Environmental cold exposure and cardiovascular mortality: biological mechanisms, regional heterogeneity, and public health implications.",
+     "year": "2026",
+     "journal": "Front Public Health"
+    },
+    {
+     "pmcid": "PMC13490534",
+     "doi": "10.1038/s41467-026-75606-4",
+     "title": "A global feasibility gap in resilient island energy transitions.",
+     "year": "2026",
+     "journal": "Nat Commun"
+    },
+    {
+     "pmcid": "PMC13416028",
+     "doi": "10.1038/s41598-026-58888-y",
+     "title": "A global, proxy-based assessment of building climatization vulnerability.",
+     "year": "2026",
+     "journal": "Sci Rep"
+    },
+    {
+     "pmcid": "PMC13131281",
+     "doi": "10.1177/27539687251331070",
+     "title": "Raising the temperature: A critical geographical perspective on heat.",
+     "year": "2025",
+     "journal": "Prog Environ Geogr"
+    },
+    {
+     "pmcid": "PMC13133345",
+     "doi": "10.1038/s41598-026-41128-8",
+     "title": "Exploring the role of technological innovation and renewable energy in environmental sustainability across Asian economies.",
+     "year": "2026",
+     "journal": "Sci Rep"
+    },
+    {
+     "pmcid": "PMC9734592",
+     "doi": "10.1007/s11356-022-24541-0",
+     "title": "Assessing financial factors for oil supply disruptions and its impact on oil supply security and transportation risks.",
+     "year": "2023",
+     "journal": "Environ Sci Pollut Res Int"
+    },
+    {
+     "pmcid": "PMC13700569",
+     "doi": "10.3390/ani16203290",
+     "title": "Integrating Heat Stress into Circular Livestock Production and Life Cycle Assessment: Toward a Heat-Stress Circularity Index.",
+     "year": "2026",
+     "journal": "Animals (Basel)"
+    },
+    {
+     "pmcid": "PMC11405700",
+     "doi": "10.1038/s41467-024-52028-8",
+     "title": "Inequalities in global residential cooling energy use to 2050.",
+     "year": "2024",
+     "journal": "Nat Commun"
+    },
+    {
+     "pmcid": "PMC12796389",
+     "doi": "10.1038/s41598-025-31547-4",
+     "title": "A global perspective on cold wave disasters.",
+     "year": "2025",
+     "journal": "Sci Rep"
+    },
+    {
+     "pmcid": "PMC9838292",
+     "doi": "10.1007/s10668-022-02893-4",
+     "title": "A local perspective of the socio-environmental vulnerability to environmental pollution and economic crises: a case of locals around a coal power plant in Sri Lanka.",
+     "year": "2023",
+     "journal": "Environ Dev Sustain"
+    },
+    {
+     "pmcid": "PMC12950271",
+     "doi": "10.2471/blt.25.294493",
+     "title": "A healthy cities agenda for extreme heat adaptation in urban settings.",
+     "year": "2026",
+     "journal": "Bull World Health Organ"
+    },
+    {
+     "pmcid": "PMC13464416",
+     "doi": "10.3389/fpubh.2026.1867864",
+     "title": "Aesthetics over health: stakeholder perceptions of residential window design, indoor ventilation, disease risk, and energy use in urban Dar es Salaam, Tanzania: a mixed-methods study.",
+     "year": "2026",
+     "journal": "Front Public Health"
+    },
+    {
+     "pmcid": "PMC11336461",
+     "doi": "10.1016/j.heliyon.2024.e35134",
+     "title": "The socioeconomic impact of climate change in developing countries over the next decades: A literature survey.",
+     "year": "2024",
+     "journal": "Heliyon"
+    },
+    {
+     "pmcid": "PMC12328437",
+     "doi": "10.3389/fpubh.2025.1657267",
+     "title": "Negotiating household heat: thermal labor, energy justice, and women's health in Nepal's Madhesh Province.",
+     "year": "2025",
+     "journal": "Front Public Health"
+    },
+    {
+     "pmcid": "PMC12534928",
+     "doi": "10.1186/s40001-025-03263-2",
+     "title": "Burden of environmental heat and cold exposure and its attributable risk factors in 204 countries and territories (1990-2021).",
+     "year": "2025",
+     "journal": "Eur J Med Res"
+    },
+    {
+     "pmcid": "PMC12743407",
+     "doi": "10.1186/s13068-025-02710-w",
+     "title": "Sustainable biodiesel production from Ceiba pentandra (Kapok): a scientometric and technological assessment with performance, emission insights, and future challenges.",
+     "year": "2025",
+     "journal": "Biotechnol Biofuels Bioprod"
+    },
+    {
+     "pmcid": "PMC12977901",
+     "doi": "10.1186/s13021-026-00399-4",
+     "title": "A study on carbon emission prediction of multi-energy complementary power system based on multiple linear regression model.",
+     "year": "2026",
+     "journal": "Carbon Balance Manag"
+    },
+    {
+     "pmcid": "PMC13612634",
+     "doi": "10.1007/s00281-026-01085-w",
+     "title": "Non optimal temperatures and chronic cardiovascular diseases.",
+     "year": "2026",
+     "journal": "Semin Immunopathol"
+    },
+    {
+     "pmcid": "PMC13750366",
+     "doi": "10.1093/gerona/glag239",
+     "title": "Heat stress and coping strategies among older adults in 3 Sunbelt cities in the United States.",
+     "year": "2026",
+     "journal": "J Gerontol A Biol Sci Med Sci"
+    },
+    {
+     "pmcid": "PMC12840611",
+     "doi": "10.3390/ijerph23010065",
+     "title": "Climate Change Policies and Social Inequalities in the Transport, Infrastructure and Health Sectors: A Scoping Review Protocol.",
+     "year": "2025",
+     "journal": "Int J Environ Res Public Health"
+    }
+   ]
+  },
+  {
+   "key": "outage-heat",
+   "query": "((outage* OR \"power cuts\" OR \"load shedding\" OR blackout) AND (heat OR heatwave OR summer) AND (India OR Bangladesh OR Pakistan OR Nepal OR \"Sri Lanka\" OR Indonesia OR Philippines OR Thailand OR Vietnam OR \"Viet Nam\" OR Malaysia OR Cambodia OR Myanmar OR \"South Asia\" OR \"Southeast Asia\")) AND OPEN_ACCESS:Y AND FIRST_PDATE:[2014-01-01 TO 2026-12-31]",
+   "hits": 989,
+   "first": [
+    {
+     "pmcid": "PMC13431170",
+     "doi": "10.3389/fpubh.2026.1789137",
+     "title": "A participatory qualitative study exploring prioritization of climate change and health research among women in Indonesia and Malaysia.",
+     "year": "2026",
+     "journal": "Front Public Health"
+    },
+    {
+     "pmcid": "PMC13271511",
+     "doi": "10.1371/journal.pone.0350231",
+     "title": "Vaccine management systems with a focus on cold chain management and delivery of immunization services in low- and middle-income countries: A scoping review.",
+     "year": "2026",
+     "journal": "PLoS One"
+    },
+    {
+     "pmcid": "PMC13774825",
+     "doi": "10.1002/hsr2.73525",
+     "title": "Psychological Distress Among Rickshaw Pullers During a Hot-Weather Period in Chattogram City, Bangladesh: A Cross-Sectional Study.",
+     "year": "2026",
+     "journal": "Health Sci Rep"
+    },
+    {
+     "pmcid": "PMC13329950",
+     "doi": "10.1093/inthealth/ihaf153",
+     "title": "Sociocultural and indigenous practices of rural India in adapting to heat stress: an exploratory descriptive qualitative study.",
+     "year": "2026",
+     "journal": "Int Health"
+    },
+    {
+     "pmcid": "PMC13709947",
+     "doi": "10.3390/vaccines14100837",
+     "title": "Vaccine Cold Chain Performance Across Seven Provinces and Two Seasons in Nepal: Findings from a Nationwide Temperature Monitoring Study.",
+     "year": "2026",
+     "journal": "Vaccines (Basel)"
+    },
+    {
+     "pmcid": "PMC13471576",
+     "doi": "10.1186/s12909-026-09424-z",
+     "title": "Training under planetary risk: planetary health ethics in clinical education and governance.",
+     "year": "2026",
+     "journal": "BMC Med Educ"
+    },
+    {
+     "pmcid": "PMC11701854",
+     "doi": "10.1016/j.eclinm.2024.102680",
+     "title": "Lung cancer in Asia: the impact of climate change.",
+     "year": "2024",
+     "journal": "EClinicalMedicine"
+    },
+    {
+     "pmcid": "PMC13536121",
+     "doi": "10.1136/bmjopen-2026-121448",
+     "title": "Structural heat adaptation and education in a rural setting of Pakistan: protocol for a randomised controlled trial.",
+     "year": "2026",
+     "journal": "BMJ Open"
+    },
+    {
+     "pmcid": "PMC12857774",
+     "doi": "10.7759/cureus.100499",
+     "title": "The Impact of Climate-Related Natural Disasters and Extreme Weather Events on Plastic and Reconstructive Surgery: A Scoping Review.",
+     "year": "2025",
+     "journal": "Cureus"
+    },
+    {
+     "pmcid": "PMC11419363",
+     "doi": "10.1371/journal.pgph.0003764",
+     "title": "Data-driven nexus between malaria incidence and World Bank indicators in the Mekong River during 2000-2022.",
+     "year": "2024",
+     "journal": "PLOS Glob Public Health"
+    },
+    {
+     "pmcid": "PMC12716552",
+     "doi": "10.1136/bmjgh-2025-020980",
+     "title": "Heatwaves and water scarcity in Pakistan: a climate-health emergency demanding global attention.",
+     "year": "2025",
+     "journal": "BMJ Glob Health"
+    },
+    {
+     "pmcid": "PMC13126935",
+     "doi": "10.1186/s12916-026-04779-y",
+     "title": "Compound climate extreme events and associated health impacts: a scoping review.",
+     "year": "2026",
+     "journal": "BMC Med"
+    },
+    {
+     "pmcid": "PMC13674411",
+     "doi": null,
+     "title": "Losing Sleep, Gaining Weight? Young Bangladeshi Adults' Perceptions of Sleep, Eating and Body Weight: A Qualitative Study",
+     "year": "2026",
+     "journal": "Health Expect"
+    },
+    {
+     "pmcid": "PMC13592648",
+     "doi": "10.1371/journal.pone.0358137",
+     "title": "Prediction of the performance of industrial gas turbine based on different environmental conditions.",
+     "year": "2026",
+     "journal": "PLoS One"
+    },
+    {
+     "pmcid": "PMC12541936",
+     "doi": "10.1186/s12882-025-04356-0",
+     "title": "Symptoms of heat stress predict changes in serum creatinine among rural patients with chronic kidney disease during heatwave conditions in Northern India.",
+     "year": "2025",
+     "journal": "BMC Nephrol"
+    },
+    {
+     "pmcid": "PMC13731400",
+     "doi": "10.3389/frai.2026.1918025",
+     "title": "ClimateEdge: a lightweight weather-augmented LSTM framework for real-time demand response in climate-stressed smart grids.",
+     "year": "2026",
+     "journal": "Front Artif Intell"
+    },
+    {
+     "pmcid": "PMC11121980",
+     "doi": "10.3390/insects15050335",
+     "title": "Migration Activity of <i>Spodoptera litura</i> (Lepidoptera: Noctuidae) between China and the South-Southeast Asian Region.",
+     "year": "2024",
+     "journal": "Insects"
+    },
+    {
+     "pmcid": "PMC13129090",
+     "doi": "10.1038/s41598-026-37934-9",
+     "title": "Estimation of surface PM&lt;sub&gt;2.5&lt;/sub&gt; over the Indo-Gangetic Basin using MERRA-2 reanalysis and machine learning.",
+     "year": "2026",
+     "journal": "Sci Rep"
+    },
+    {
+     "pmcid": "PMC13612634",
+     "doi": "10.1007/s00281-026-01085-w",
+     "title": "Non optimal temperatures and chronic cardiovascular diseases.",
+     "year": "2026",
+     "journal": "Semin Immunopathol"
+    },
+    {
+     "pmcid": "PMC13131281",
+     "doi": "10.1177/27539687251331070",
+     "title": "Raising the temperature: A critical geographical perspective on heat.",
+     "year": "2025",
+     "journal": "Prog Environ Geogr"
+    },
+    {
+     "pmcid": "PMC12462372",
+     "doi": "10.5334/aogh.4749",
+     "title": "Long-Term Impact of HEAT Educational Intervention in the Emergency Department in Karachi, Pakistan.",
+     "year": "2025",
+     "journal": "Ann Glob Health"
+    },
+    {
+     "pmcid": "PMC12058667",
+     "doi": "10.3389/fgwh.2025.1569046",
+     "title": "The ripple effect: impacts of climate change on menstrual health and paths to resilience.",
+     "year": "2025",
+     "journal": "Front Glob Womens Health"
+    },
+    {
+     "pmcid": "PMC13507234",
+     "doi": "10.1038/s41598-026-56377-w",
+     "title": "Design and optimization of a climate-resilient hybrid renewable microgrid for rural electrification in flood-affected regions.",
+     "year": "2026",
+     "journal": "Sci Rep"
+    },
+    {
+     "pmcid": "PMC12559714",
+     "doi": "10.1038/s41598-025-16057-7",
+     "title": "Resilience and flexibility optimization in solar integrated power systems via deep Q network under extreme weather.",
+     "year": "2025",
+     "journal": "Sci Rep"
+    },
+    {
+     "pmcid": "PMC11784133",
+     "doi": "10.1136/bmjpo-2024-002883",
+     "title": "Exceeding the limits of paediatric heat stress tolerance: the risk of losing a generation to climate inaction.",
+     "year": "2025",
+     "journal": "BMJ Paediatr Open"
+    }
+   ]
+  },
+  {
+   "key": "peak-demand-cooling",
+   "query": "((\"peak demand\" OR \"electricity demand\") AND (cooling OR \"air conditioning\") AND (heat OR temperature) AND (India OR Bangladesh OR Pakistan OR Nepal OR \"Sri Lanka\" OR Indonesia OR Philippines OR Thailand OR Vietnam OR \"Viet Nam\" OR Malaysia OR Cambodia OR Myanmar OR \"South Asia\" OR \"Southeast Asia\")) AND OPEN_ACCESS:Y AND FIRST_PDATE:[2014-01-01 TO 2026-12-31]",
+   "hits": 496,
+   "first": [
+    {
+     "pmcid": "PMC13282783",
+     "doi": "10.1016/j.lansea.2026.100799",
+     "title": "No escape: crisis of extreme heat indoors.",
+     "year": "2026",
+     "journal": "Lancet Reg Health Southeast Asia"
+    },
+    {
+     "pmcid": "PMC13738697",
+     "doi": "10.1021/acs.est.6c05101",
+     "title": "Spatializing Air Conditioner and Evaporative Cooler Ownership, Use, and Inequality across 400+ Districts Pan-India: Unpacking Social, Environmental, and Urbanization Correlates.",
+     "year": "2026",
+     "journal": "Environ Sci Technol"
+    },
+    {
+     "pmcid": "PMC12936058",
+     "doi": "10.1038/s41467-026-69393-1",
+     "title": "Rising Air-Conditioning Use Intensifies Global Warming.",
+     "year": "2026",
+     "journal": "Nat Commun"
+    },
+    {
+     "pmcid": "PMC12496165",
+     "doi": "10.1016/j.isci.2025.113328",
+     "title": "Effects of ambient temperature on electric vehicle electricity consumption are reduced in a warming world.",
+     "year": "2025",
+     "journal": "iScience"
+    },
+    {
+     "pmcid": "PMC13416028",
+     "doi": "10.1038/s41598-026-58888-y",
+     "title": "A global, proxy-based assessment of building climatization vulnerability.",
+     "year": "2026",
+     "journal": "Sci Rep"
+    },
+    {
+     "pmcid": "PMC13522486",
+     "doi": "10.1038/s41598-026-56926-3",
+     "title": "Limitations to air free cooling in data centers under rising heat and humidity.",
+     "year": "2026",
+     "journal": "Sci Rep"
+    },
+    {
+     "pmcid": "PMC13490534",
+     "doi": "10.1038/s41467-026-75606-4",
+     "title": "A global feasibility gap in resilient island energy transitions.",
+     "year": "2026",
+     "journal": "Nat Commun"
+    },
+    {
+     "pmcid": "PMC13690979",
+     "doi": "10.1002/advs.78353",
+     "title": "Quenching Photo-Induced Free Radicals Endows Superomniphobic Atmospheric Water Harvesting Hydrogels With UV Resistance for Durable Bifacial Photovoltaic Cooling.",
+     "year": "2026",
+     "journal": "Adv Sci (Weinh)"
+    },
+    {
+     "pmcid": "PMC13648243",
+     "doi": "10.1021/acs.est.6c08088",
+     "title": "One Quarter of Global Data Centers are Located in Water-Stressed Areas.",
+     "year": "2026",
+     "journal": "Environ Sci Technol"
+    },
+    {
+     "pmcid": "PMC13507135",
+     "doi": "10.1038/s41467-026-75879-9",
+     "title": "Navigating optimal solar-wind trade-offs under climate change.",
+     "year": "2026",
+     "journal": "Nat Commun"
+    },
+    {
+     "pmcid": "PMC13369767",
+     "doi": "10.1038/s41467-026-74289-1",
+     "title": "Warming-driven shifts in global building energy use reshape climate mitigation planning.",
+     "year": "2026",
+     "journal": "Nat Commun"
+    },
+    {
+     "pmcid": "PMC13507234",
+     "doi": "10.1038/s41598-026-56377-w",
+     "title": "Design and optimization of a climate-resilient hybrid renewable microgrid for rural electrification in flood-affected regions.",
+     "year": "2026",
+     "journal": "Sci Rep"
+    },
+    {
+     "pmcid": "PMC13046834",
+     "doi": "10.1038/s41598-026-41650-9",
+     "title": "A comparative analysis of multi-stage evaporative cooling and conventional chillers for office-scale cooling loads.",
+     "year": "2026",
+     "journal": "Sci Rep"
+    },
+    {
+     "pmcid": "PMC13000172",
+     "doi": "10.1038/s41467-026-69280-9",
+     "title": "Global application of radiative cooling in grain storage.",
+     "year": "2026",
+     "journal": "Nat Commun"
+    },
+    {
+     "pmcid": "PMC13704819",
+     "doi": "10.1371/journal.pone.0359972",
+     "title": "Rethinking deep geological disposal: Opportunities for reimagining nuclear waste management created through iMAGINE.",
+     "year": "2026",
+     "journal": "PLoS One"
+    },
+    {
+     "pmcid": "PMC12963443",
+     "doi": "10.1038/s41598-026-39034-0",
+     "title": "Techno economic and environmental evaluation of second life battery PV hybrid charging stations for sustainable e-mobility in tropical regions.",
+     "year": "2026",
+     "journal": "Sci Rep"
+    },
+    {
+     "pmcid": "PMC13155059",
+     "doi": "10.1002/smll.202513911",
+     "title": "Site-Engineered Corundum-Structured Aesthetic Composites for Alleviating Heat Accumulation to Mitigate Urban Heat Islands.",
+     "year": "2026",
+     "journal": "Small"
+    },
+    {
+     "pmcid": "PMC13062034",
+     "doi": "10.1038/s41598-026-47817-8",
+     "title": "Experimental comparative analysis of solar thermal and photovoltaic integrated vapor absorption refrigeration systems for low-GWP sustainable cooling under tropical conditions.",
+     "year": "2026",
+     "journal": "Sci Rep"
+    },
+    {
+     "pmcid": "PMC12986632",
+     "doi": "10.3390/polym18050596",
+     "title": "Promising Radiative Cooling Materials and Their Application in Construction and Building.",
+     "year": "2026",
+     "journal": "Polymers (Basel)"
+    },
+    {
+     "pmcid": "PMC13287610",
+     "doi": "10.1038/s41467-026-74157-y",
+     "title": "Patterns, drivers, and trends of urban cooling demand across global cities.",
+     "year": "2026",
+     "journal": "Nat Commun"
+    },
+    {
+     "pmcid": "PMC12701008",
+     "doi": "10.1038/s41597-025-06256-2",
+     "title": "Multi-resolution dataset of electricity consumption in Chinese cities.",
+     "year": "2025",
+     "journal": "Sci Data"
+    },
+    {
+     "pmcid": "PMC11405700",
+     "doi": "10.1038/s41467-024-52028-8",
+     "title": "Inequalities in global residential cooling energy use to 2050.",
+     "year": "2024",
+     "journal": "Nat Commun"
+    },
+    {
+     "pmcid": "PMC13282691",
+     "doi": "10.1029/2025gh001763",
+     "title": "Characterizing the Compound Extreme Temperature and PM&lt;sub&gt;2.5&lt;/sub&gt; Pollution Events: A Multi-Country Analysis.",
+     "year": "2026",
+     "journal": "Geohealth"
+    },
+    {
+     "pmcid": "PMC12623783",
+     "doi": "10.1038/s41598-025-23857-4",
+     "title": "High-resolution global pathways to achieve 100% electricity access in 2030.",
+     "year": "2025",
+     "journal": "Sci Rep"
+    },
+    {
+     "pmcid": "PMC13357737",
+     "doi": "10.1038/s41598-026-52509-4",
+     "title": "Techno-economic and environmental assessment of a multi-storage hybrid renewable energy system for post-conflict urban electrification.",
+     "year": "2026",
+     "journal": "Sci Rep"
+    }
+   ]
+  },
+  {
+   "key": "water-purchase",
+   "query": "((water) AND (tanker* OR vendor* OR purchas* OR \"bottled water\") AND (summer OR heat OR scarcity) AND (household* OR slum* OR \"informal settlements\") AND (India OR Bangladesh OR Pakistan OR Nepal OR \"Sri Lanka\" OR Indonesia OR Philippines OR Thailand OR Vietnam OR \"Viet Nam\" OR Malaysia OR Cambodia OR Myanmar OR \"South Asia\" OR \"Southeast Asia\")) AND OPEN_ACCESS:Y AND FIRST_PDATE:[2014-01-01 TO 2026-12-31]",
+   "hits": 4578,
+   "first": [
+    {
+     "pmcid": "PMC13679246",
+     "doi": "10.1186/s12905-026-04683-w",
+     "title": "Beyond the floodwaters: women's multidimensional vulnerability to flood disasters - a scoping review.",
+     "year": "2026",
+     "journal": "BMC Womens Health"
+    },
+    {
+     "pmcid": "PMC12433489",
+     "doi": "10.1016/j.crpvbd.2025.100311",
+     "title": "&lt;i&gt;Cryptosporidium&lt;/i&gt; and cryptosporidiosis: An update of Asian perspectives in humans, water and food, 2015-2025.",
+     "year": "2025",
+     "journal": "Curr Res Parasitol Vector Borne Dis"
+    },
+    {
+     "pmcid": "PMC12986657",
+     "doi": "10.3390/nu18050776",
+     "title": "Family Member and Healthcare Provider Perceptions of Factors Influencing Undernutrition Among Infants and Young Children in South Asia: A Systematic Review of Qualitative Studies.",
+     "year": "2026",
+     "journal": "Nutrients"
+    },
+    {
+     "pmcid": "PMC13191906",
+     "doi": null,
+     "title": "2nd SAFETYNET Scientific Conference (September 22–26, 2025) Abstracts",
+     "year": "2026",
+     "journal": "BMC Proc"
+    },
+    {
+     "pmcid": "PMC13455460",
+     "doi": "10.1186/s12889-026-27842-y",
+     "title": "Gender and equity within antimicrobial resistance: a scoping review of evidence and policy in Bangladesh and Sri Lanka.",
+     "year": "2026",
+     "journal": "BMC Public Health"
+    },
+    {
+     "pmcid": "PMC13444775",
+     "doi": "10.4102/phcfm.v18i1.5429",
+     "title": "Assessing existing infection prevention and control measures used by nurses in water-scarce healthcare in a global setting: A scoping review.",
+     "year": "2026",
+     "journal": "Afr J Prim Health Care Fam Med"
+    },
+    {
+     "pmcid": "PMC13682385",
+     "doi": "10.1016/j.isci.2026.117794",
+     "title": "Climate change and sexual and reproductive health: A mixed methods scoping review of possible mechanisms.",
+     "year": "2026",
+     "journal": "iScience"
+    },
+    {
+     "pmcid": "PMC13399487",
+     "doi": "10.1371/journal.pone.0354260",
+     "title": "Unspoken cycles: A qualitative study exploring the lived experiences of women's menstruation in the urban informal settlements of Bangladesh.",
+     "year": "2026",
+     "journal": "PLoS One"
+    },
+    {
+     "pmcid": "PMC13164800",
+     "doi": "10.3390/nu18091471",
+     "title": "National and Sub-National Delivery of Balanced Energy and Protein (BEP) Supplements to Pregnant and Lactating Women in LMICs: Lessons from Multi-Country Implementation Case Studies.",
+     "year": "2026",
+     "journal": "Nutrients"
+    },
+    {
+     "pmcid": "PMC13558523",
+     "doi": "10.1007/s44197-026-00598-9",
+     "title": "Economic Losses from Premature Under-Five Mortality due to Diarrhoeal Diseases in South Asia: Trends, Aetiologies, and Key Risk Factors.",
+     "year": "2026",
+     "journal": "J Epidemiol Glob Health"
+    },
+    {
+     "pmcid": "PMC13719856",
+     "doi": "10.1007/s13668-026-00809-6",
+     "title": "Climate Events, Food Environment, and Nutritional Outcomes: A Scoping Review.",
+     "year": "2026",
+     "journal": "Curr Nutr Rep"
+    },
+    {
+     "pmcid": "PMC13029129",
+     "doi": "10.3390/microorganisms14030527",
+     "title": "Operationalising Genomic Surveillance for Antimicrobial Resistance in Low- and Middle-Income Countries: A One Health Perspective from Bangladesh.",
+     "year": "2026",
+     "journal": "Microorganisms"
+    },
+    {
+     "pmcid": "PMC13209988",
+     "doi": "10.4103/jehp.jehp_383_25",
+     "title": "Bibliometric analysis of scientific research development on drinking water supply in natural disaster-affected areas.",
+     "year": "2026",
+     "journal": "J Educ Health Promot"
+    },
+    {
+     "pmcid": "PMC13128905",
+     "doi": "10.1038/s41538-026-00787-7",
+     "title": "Challenges and strategies for globally resilient shrimp aquaculture.",
+     "year": "2026",
+     "journal": "NPJ Sci Food"
+    },
+    {
+     "pmcid": "PMC13360435",
+     "doi": "10.3390/ani16131937",
+     "title": "Avian Influenza at the Wild Bird-Poultry Interface: An Asia-Focused Review with Ecological Risk Scenarios for China.",
+     "year": "2026",
+     "journal": "Animals (Basel)"
+    },
+    {
+     "pmcid": "PMC11215516",
+     "doi": "10.1016/j.gfs.2024.100754",
+     "title": "Domestic and international impacts of rice export restrictions: The recent case of indian non-basmati rice.",
+     "year": "2024",
+     "journal": "Glob Food Sec"
+    },
+    {
+     "pmcid": "PMC13723855",
+     "doi": "10.1136/bmjopen-2026-124493",
+     "title": "Systematic review and modelling study of the global environmental impacts of caesarean sections mediated by infant feeding practices: protocol.",
+     "year": "2026",
+     "journal": "BMJ Open"
+    },
+    {
+     "pmcid": "PMC13536753",
+     "doi": "10.1186/s12937-026-01353-3",
+     "title": "Exploratory household food consumption patterns and their associations with socioeconomic characteristics in Thailand: analysis of 19 rounds of the national household socio - economic survey from 2000 to 2021.",
+     "year": "2026",
+     "journal": "Nutr J"
+    },
+    {
+     "pmcid": "PMC13212296",
+     "doi": "10.3389/fvets.2026.1760996",
+     "title": "Manure management during African swine fever outbreak: identifying gaps through a narrative review.",
+     "year": "2026",
+     "journal": "Front Vet Sci"
+    },
+    {
+     "pmcid": "PMC11377067",
+     "doi": "10.1093/af/vfae020",
+     "title": "Sustainable aquaculture practices in South Asia: a comparative analysis of feed formulation and utilization.",
+     "year": "2024",
+     "journal": "Anim Front"
+    },
+    {
+     "pmcid": "PMC11410733",
+     "doi": "10.1016/j.lansea.2024.100466",
+     "title": "Reorienting health systems towards Primary Health Care in South Asia.",
+     "year": "2024",
+     "journal": "Lancet Reg Health Southeast Asia"
+    },
+    {
+     "pmcid": "PMC11002055",
+     "doi": "10.1016/j.heliyon.2024.e28707",
+     "title": "An in-depth analysis and review of management strategies for E-waste in the south Asian region: A way forward towards waste to energy conversion and sustainability.",
+     "year": "2024",
+     "journal": "Heliyon"
+    },
+    {
+     "pmcid": "PMC13371495",
+     "doi": "10.1080/19490976.2026.2700042",
+     "title": "Distinct trajectories of urbanization shape the human gut microbiome across South Asia.",
+     "year": "2026",
+     "journal": "Gut Microbes"
+    },
+    {
+     "pmcid": "PMC13440113",
+     "doi": "10.1186/s42522-026-00228-1",
+     "title": "Understanding zoonotic spillover interfaces for the design of a One Health education intervention: a qualitative baseline study from rural Thailand.",
+     "year": "2026",
+     "journal": "One Health Outlook"
+    },
+    {
+     "pmcid": "PMC12766577",
+     "doi": "10.1002/fsn3.71400",
+     "title": "Food Safety in the Catering Sector: Nonconformities, Challenges, and Strategic Interventions With Insights From South Asia and Africa.",
+     "year": "2026",
+     "journal": "Food Sci Nutr"
+    }
+   ]
+  },
+  {
+   "key": "coping-costs",
+   "query": "((heat OR heatwave) AND (household*) AND (coping OR expenditure OR spending OR borrow* OR debt OR cost*) AND (India OR Bangladesh OR Pakistan OR Nepal OR \"Sri Lanka\" OR Indonesia OR Philippines OR Thailand OR Vietnam OR \"Viet Nam\" OR Malaysia OR Cambodia OR Myanmar OR \"South Asia\" OR \"Southeast Asia\")) AND OPEN_ACCESS:Y AND FIRST_PDATE:[2014-01-01 TO 2026-12-31]",
+   "hits": 7727,
+   "first": [
+    {
+     "pmcid": "PMC13132106",
+     "doi": "10.21315/mjms-08-2025-s02",
+     "title": "Climate Cognition Crisis: Urgent Call to Address Air Pollution and Extreme Heat Impacts in Learning Environments of Children in South and Southeast Asia.",
+     "year": "2025",
+     "journal": "Malays J Med Sci"
+    },
+    {
+     "pmcid": "PMC13736586",
+     "doi": "10.47895/amp.v60i18.3979",
+     "title": "Climate-related Health and Environmental Data in Selected Asian Countries.",
+     "year": "2026",
+     "journal": "Acta Med Philipp"
+    },
+    {
+     "pmcid": "PMC12936538",
+     "doi": "10.1136/bmjnph-2024-001118",
+     "title": "Socioeconomic inequalities in receiving vitamin A supplementation among children 6-59 months in South and Southeast Asia: a population-based study.",
+     "year": "2025",
+     "journal": "BMJ Nutr Prev Health"
+    },
+    {
+     "pmcid": "PMC13358298",
+     "doi": "10.1136/bmjgh-2025-021543",
+     "title": "Global, regional and national intake of plant-based foods among youth in 185 countries (1990-2018): findings from the Global Dietary Database.",
+     "year": "2026",
+     "journal": "BMJ Glob Health"
+    },
+    {
+     "pmcid": "PMC13447620",
+     "doi": "10.1007/s44463-026-00078-5",
+     "title": "Technological landscapes and sustainable transitions: reconfiguring the meat industry in Asia.",
+     "year": "2026",
+     "journal": "Food Sci Anim Resour"
+    },
+    {
+     "pmcid": "PMC12742401",
+     "doi": "10.3389/bjbs.2025.15902",
+     "title": "Nasopharyngeal Carcinoma in Southeast Asia: Current Landscape and Future Priorities.",
+     "year": "2025",
+     "journal": "Br J Biomed Sci"
+    },
+    {
+     "pmcid": "PMC13282783",
+     "doi": "10.1016/j.lansea.2026.100799",
+     "title": "No escape: crisis of extreme heat indoors.",
+     "year": "2026",
+     "journal": "Lancet Reg Health Southeast Asia"
+    },
+    {
+     "pmcid": "PMC13375834",
+     "doi": "10.1017/gmh.2026.10249",
+     "title": "Mental health interventions for climate change-induced disaster survivors in low- and middle-income countries (LMICs): A systematic review.",
+     "year": "2026",
+     "journal": "Glob Ment Health (Camb)"
+    },
+    {
+     "pmcid": "PMC12937209",
+     "doi": "10.3390/ani16040539",
+     "title": "Genomic Insights into the Origins, Population Structure, and Local Adaptation of Philippine Visayan Native Cattle.",
+     "year": "2026",
+     "journal": "Animals (Basel)"
+    },
+    {
+     "pmcid": "PMC13090525",
+     "doi": "10.1016/j.joclim.2025.100645",
+     "title": "Climate change and health in South Asia: A systematic mapping.",
+     "year": "2026",
+     "journal": "J Clim Chang Health"
+    },
+    {
+     "pmcid": "PMC13516462",
+     "doi": "10.3390/plants15162462",
+     "title": "Adding Value to Cassava Genetic Resources Conserved at CIAT-Part II: Fifty Years of Evaluation and Use of Landraces for Variety Development.",
+     "year": "2026",
+     "journal": "Plants (Basel)"
+    },
+    {
+     "pmcid": "PMC13340356",
+     "doi": "10.1186/s12991-026-00668-z",
+     "title": "Impacts of climate change on mental health and its underlying mechanisms: an umberella review.",
+     "year": "2026",
+     "journal": "Ann Gen Psychiatry"
+    },
+    {
+     "pmcid": "PMC12765293",
+     "doi": "10.1186/s12936-025-05687-x",
+     "title": "Plasmodium knowlesi and global changes: socio-ecological drivers and challenges.",
+     "year": "2025",
+     "journal": "Malar J"
+    },
+    {
+     "pmcid": "PMC12419652",
+     "doi": "10.1371/journal.pntd.0012649",
+     "title": "Extreme weather events and dengue in Southeast Asia: A regionally-representative analysis of 291 locations from 1998 to 2021.",
+     "year": "2025",
+     "journal": "PLoS Negl Trop Dis"
+    },
+    {
+     "pmcid": "PMC13682385",
+     "doi": "10.1016/j.isci.2026.117794",
+     "title": "Climate change and sexual and reproductive health: A mixed methods scoping review of possible mechanisms.",
+     "year": "2026",
+     "journal": "iScience"
+    },
+    {
+     "pmcid": "PMC13581017",
+     "doi": "10.1371/journal.pone.0350969",
+     "title": "Grow against the flow: The impact of off-season vegetable production in Cambodia.",
+     "year": "2026",
+     "journal": "PLoS One"
+    },
+    {
+     "pmcid": "PMC10018026",
+     "doi": "10.3389/fpubh.2023.1039279",
+     "title": "Rehabilitation professionals' perspectives of factors influencing return to occupation for people with lower limb amputation in East, South, and Southeast Asian developing countries: A qualitative study.",
+     "year": "2023",
+     "journal": "Front Public Health"
+    },
+    {
+     "pmcid": "PMC13128905",
+     "doi": "10.1038/s41538-026-00787-7",
+     "title": "Challenges and strategies for globally resilient shrimp aquaculture.",
+     "year": "2026",
+     "journal": "NPJ Sci Food"
+    },
+    {
+     "pmcid": "PMC13459508",
+     "doi": "10.1016/j.jfca.2026.109278",
+     "title": "Unlocking the potential of rice bean (&lt;i&gt;Vigna umbellata&lt;/i&gt;): Emerging source of bioactives for future foods and food security.",
+     "year": "2026",
+     "journal": "J Food Compost Anal"
+    },
+    {
+     "pmcid": "PMC13558523",
+     "doi": "10.1007/s44197-026-00598-9",
+     "title": "Economic Losses from Premature Under-Five Mortality due to Diarrhoeal Diseases in South Asia: Trends, Aetiologies, and Key Risk Factors.",
+     "year": "2026",
+     "journal": "J Epidemiol Glob Health"
+    },
+    {
+     "pmcid": "PMC13340411",
+     "doi": "10.3389/fpubh.2026.1818149",
+     "title": "From awareness to action: determinants of zoonotic risk perception and protective practices among farm and livestock workers.",
+     "year": "2026",
+     "journal": "Front Public Health"
+    },
+    {
+     "pmcid": "PMC12070842",
+     "doi": "10.3390/ani15091226",
+     "title": "Reproductive Failure in Smallholder Pig Farms in East and Southeast Asia: A Systematic Review.",
+     "year": "2025",
+     "journal": "Animals (Basel)"
+    },
+    {
+     "pmcid": "PMC13631769",
+     "doi": "10.7189/jogh.16.04272",
+     "title": "Postnatal interventions to support newborn survival: updates for the Lives Saved Tool.",
+     "year": "2026",
+     "journal": "J Glob Health"
+    },
+    {
+     "pmcid": "PMC13763527",
+     "doi": "10.3390/foods15213858",
+     "title": "Influence of Rearing Systems on the Genetic, Nutritional and Medicinal Properties of Edible Insects: A Critical Review.",
+     "year": "2026",
+     "journal": "Foods"
+    },
+    {
+     "pmcid": "PMC11410733",
+     "doi": "10.1016/j.lansea.2024.100466",
+     "title": "Reorienting health systems towards Primary Health Care in South Asia.",
+     "year": "2024",
+     "journal": "Lancet Reg Health Southeast Asia"
+    }
+   ]
+  },
+  {
+   "key": "cool-roof-cost",
+   "query": "((\"cool roof\" OR \"passive cooling\") AND (cost OR afford* OR \"low-income\") AND (India OR Bangladesh OR Pakistan OR Nepal OR \"Sri Lanka\" OR Indonesia OR Philippines OR Thailand OR Vietnam OR \"Viet Nam\" OR Malaysia OR Cambodia OR Myanmar OR \"South Asia\" OR \"Southeast Asia\")) AND OPEN_ACCESS:Y AND FIRST_PDATE:[2014-01-01 TO 2026-12-31]",
+   "hits": 282,
+   "first": [
+    {
+     "pmcid": "PMC13282783",
+     "doi": "10.1016/j.lansea.2026.100799",
+     "title": "No escape: crisis of extreme heat indoors.",
+     "year": "2026",
+     "journal": "Lancet Reg Health Southeast Asia"
+    },
+    {
+     "pmcid": "PMC13090525",
+     "doi": "10.1016/j.joclim.2025.100645",
+     "title": "Climate change and health in South Asia: A systematic mapping.",
+     "year": "2026",
+     "journal": "J Clim Chang Health"
+    },
+    {
+     "pmcid": "PMC13570764",
+     "doi": "10.1111/bioe.70162",
+     "title": "Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World.",
+     "year": "2026",
+     "journal": "Bioethics"
+    },
+    {
+     "pmcid": "PMC13484278",
+     "doi": "10.3389/fclim.2026.1873846",
+     "title": "\"The heat really troubles us\": community perspectives on a cool roof intervention, Umlazi, KwaZulu-Natal, South Africa.",
+     "year": "2026",
+     "journal": "Front Clim"
+    },
+    {
+     "pmcid": "PMC13541873",
+     "doi": "10.1007/s40572-026-00558-2",
+     "title": "Assessing the Impact of Cool Roofs on Health and Wellbeing: A Scoping Review.",
+     "year": "2026",
+     "journal": "Curr Environ Health Rep"
+    },
+    {
+     "pmcid": "PMC12903649",
+     "doi": "10.1186/s12889-026-26344-1",
+     "title": "Workplace health and safety under climate stress in Sri Lankan apparel SMEs.",
+     "year": "2026",
+     "journal": "BMC Public Health"
+    },
+    {
+     "pmcid": "PMC11189284",
+     "doi": "10.4103/ijem.ijem_473_23",
+     "title": "Global Warming and Endocrinology: The Hyderabad Declaration of the South Asian Federation of Endocrine Societies.",
+     "year": "2024",
+     "journal": "Indian J Endocrinol Metab"
+    },
+    {
+     "pmcid": "PMC12910411",
+     "doi": "10.1002/gch2.202500581",
+     "title": "A Review of Floating Photovoltaic Systems: Prospects, Challenges, and Sustainability Considerations.",
+     "year": "2026",
+     "journal": "Glob Chall"
+    },
+    {
+     "pmcid": "PMC13809407",
+     "doi": "10.2147/nss.s615004",
+     "title": "Sleep Health: The Neglected Third Pillar of Global Health.",
+     "year": "2026",
+     "journal": "Nat Sci Sleep"
+    },
+    {
+     "pmcid": "PMC12382116",
+     "doi": "10.1186/s12889-025-23806-w",
+     "title": "Acceptability of cool roofs: a qualitative study in Nouna, Burkina Faso.",
+     "year": "2025",
+     "journal": "BMC Public Health"
+    },
+    {
+     "pmcid": "PMC13367708",
+     "doi": "10.1371/journal.pone.0342926",
+     "title": "Machine learning-based long-term degradation and LCOE Analysis of floating PV with custom pontoon design.",
+     "year": "2026",
+     "journal": "PLoS One"
+    },
+    {
+     "pmcid": "PMC13416028",
+     "doi": "10.1038/s41598-026-58888-y",
+     "title": "A global, proxy-based assessment of building climatization vulnerability.",
+     "year": "2026",
+     "journal": "Sci Rep"
+    },
+    {
+     "pmcid": "PMC12789183",
+     "doi": "10.1007/s00520-025-10307-0",
+     "title": "Innovations for cost-effective and eco-friendly solutions to combat chemotherapy-induced alopecia: a narrative systematic review.",
+     "year": "2026",
+     "journal": "Support Care Cancer"
+    },
+    {
+     "pmcid": "PMC12636985",
+     "doi": "10.1136/bmjph-2024-002537",
+     "title": "Integrating gender in health interventions for adapting to extreme heat in low- and middle-income countries: a scoping review.",
+     "year": "2025",
+     "journal": "BMJ Public Health"
+    },
+    {
+     "pmcid": "PMC12936058",
+     "doi": "10.1038/s41467-026-69393-1",
+     "title": "Rising Air-Conditioning Use Intensifies Global Warming.",
+     "year": "2026",
+     "journal": "Nat Commun"
+    },
+    {
+     "pmcid": "PMC12963443",
+     "doi": "10.1038/s41598-026-39034-0",
+     "title": "Techno economic and environmental evaluation of second life battery PV hybrid charging stations for sustainable e-mobility in tropical regions.",
+     "year": "2026",
+     "journal": "Sci Rep"
+    },
+    {
+     "pmcid": "PMC12950271",
+     "doi": "10.2471/blt.25.294493",
+     "title": "A healthy cities agenda for extreme heat adaptation in urban settings.",
+     "year": "2026",
+     "journal": "Bull World Health Organ"
+    },
+    {
+     "pmcid": "PMC12615621",
+     "doi": "10.1038/s41598-025-23490-1",
+     "title": "Integrated spherical phase change modules in concrete roofs enhance thermal performance in hot climates.",
+     "year": "2025",
+     "journal": "Sci Rep"
+    },
+    {
+     "pmcid": "PMC7617864",
+     "doi": "10.1016/s1473-3099(25)00292-0",
+     "title": "Tetanus: recognition and management.",
+     "year": "2025",
+     "journal": "Lancet Infect Dis"
+    },
+    {
+     "pmcid": "PMC7618560",
+     "doi": "10.1016/j.lanplh.2025.101317",
+     "title": "Sustainable cooling strategies for workers in the ready-made garment factory industry in Bangladesh under simulated extreme heat: a randomised crossover trial.",
+     "year": "2025",
+     "journal": "Lancet Planet Health"
+    },
+    {
+     "pmcid": "PMC13278959",
+     "doi": "10.1038/s41591-026-04367-w",
+     "title": "A sustainable house design to improve child health in rural Africa: a cluster-randomized controlled trial.",
+     "year": "2026",
+     "journal": "Nat Med"
+    },
+    {
+     "pmcid": "PMC13201559",
+     "doi": "10.1038/s41598-026-50636-6",
+     "title": "Enhancing photovoltaic efficiency in arid climates using cooling strategies.",
+     "year": "2026",
+     "journal": "Sci Rep"
+    },
+    {
+     "pmcid": "PMC11308214",
+     "doi": "10.1186/s12887-024-04987-6",
+     "title": "Cooling during transportation of newborns with hypoxic ischemic encephalopathy using phase change material mattresses in low-resource settings: a randomized controlled trial in Hanoi, Vietnam.",
+     "year": "2024",
+     "journal": "BMC Pediatr"
+    },
+    {
+     "pmcid": "PMC13075234",
+     "doi": "10.3390/ma19071435",
+     "title": "Advanced Materials, Machinability and Intelligent Manufacturing Systems.",
+     "year": "2026",
+     "journal": "Materials (Basel)"
+    },
+    {
+     "pmcid": "PMC13156233",
+     "doi": "10.1007/s00484-026-03218-0",
+     "title": "Youth-led spatio-temporal heatwave co-adaptation mapping through data-driven participatory dotmocracy approach.",
+     "year": "2026",
+     "journal": "Int J Biometeorol"
+    }
+   ]
+  },
+  {
+   "key": "cooling-market-jobs",
+   "query": "((cooling OR \"air conditioning\" OR refrigerant*) AND (market OR jobs OR technician* OR servicing OR maintenance) AND (India OR Bangladesh OR Pakistan OR Nepal OR \"Sri Lanka\" OR Indonesia OR Philippines OR Thailand OR Vietnam OR \"Viet Nam\" OR Malaysia OR Cambodia OR Myanmar OR \"South Asia\" OR \"Southeast Asia\")) AND OPEN_ACCESS:Y AND FIRST_PDATE:[2014-01-01 TO 2026-12-31]",
+   "hits": 14456,
+   "first": [
+    {
+     "pmcid": "PMC13485019",
+     "doi": "10.1371/journal.pntd.0014641",
+     "title": "Japanese encephalitis: Current status, recent progress, and persistent challenges.",
+     "year": "2026",
+     "journal": "PLoS Negl Trop Dis"
+    },
+    {
+     "pmcid": "PMC13784725",
+     "doi": "10.1371/journal.pone.0340245",
+     "title": "Scoping review of HbA1c device use in selected Asian countries: Implications for point-of-care testing in Nepal.",
+     "year": "2026",
+     "journal": "PLoS One"
+    },
+    {
+     "pmcid": "PMC13530127",
+     "doi": "10.1038/s41598-026-57671-3",
+     "title": "A decision-making framework integrating energy efficiency and climate resilience: evidence from ASEAN economies.",
+     "year": "2026",
+     "journal": "Sci Rep"
+    },
+    {
+     "pmcid": "PMC12944837",
+     "doi": "10.3390/toxics14020167",
+     "title": "Concentrations and Probabilistic Health Risks of Seven Metals in Face and Eye Cosmetics Across Seven Asian Countries.",
+     "year": "2026",
+     "journal": "Toxics"
+    },
+    {
+     "pmcid": "PMC13687249",
+     "doi": "10.1007/s40572-026-00567-1",
+     "title": "Trends in Occupational Heat-Health Research in Low-and Middle-Income Countries: A Mapping Review.",
+     "year": "2026",
+     "journal": "Curr Environ Health Rep"
+    },
+    {
+     "pmcid": "PMC12515540",
+     "doi": "10.1111/cea.70137",
+     "title": "Landscape of Aeroallergen Sensitization in Asia.",
+     "year": "2025",
+     "journal": "Clin Exp Allergy"
+    },
+    {
+     "pmcid": "PMC13709924",
+     "doi": "10.3390/vetsci13101113",
+     "title": "Implementation of African Swine Fever Biosecurity and Post-Outbreak Recovery in Vietnam, Malaysia, and the Philippines.",
+     "year": "2026",
+     "journal": "Vet Sci"
+    },
+    {
+     "pmcid": "PMC11804168",
+     "doi": "10.1088/2515-7620/adae5e",
+     "title": "The truth about co-benefits: a multidimensional feasibility assessment for thailand and beyond.",
+     "year": "2025",
+     "journal": "Environ Res Commun"
+    },
+    {
+     "pmcid": "PMC10971684",
+     "doi": "10.1371/journal.pgph.0002628",
+     "title": "The social determinants of migrant domestic worker (MDW) health and well-being in the Western Pacific Region: A Scoping Review.",
+     "year": "2024",
+     "journal": "PLOS Glob Public Health"
+    },
+    {
+     "pmcid": "PMC13187714",
+     "doi": "10.12688/f1000research.177782.2",
+     "title": "Strategic Decisions and the Entrepreneurial Mindset in Sustaining Agribusiness SMEs in Emerging Economies: Unlocking Pathways to Resilience - A Narrative Review.",
+     "year": "2026",
+     "journal": "F1000Res"
+    },
+    {
+     "pmcid": "PMC13251308",
+     "doi": "10.1186/s12870-026-08892-1",
+     "title": "Genetic diversity and population structure analysis of mango (Mangifera indica L.) germplasm using microsatellite markers.",
+     "year": "2026",
+     "journal": "BMC Plant Biol"
+    },
+    {
+     "pmcid": "PMC13570764",
+     "doi": "10.1111/bioe.70162",
+     "title": "Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World.",
+     "year": "2026",
+     "journal": "Bioethics"
+    },
+    {
+     "pmcid": "PMC13429513",
+     "doi": "10.3389/fvets.2026.1888726",
+     "title": "Comparative epidemiology and preparedness for African swine fever and porcine reproductive and respiratory syndrome in four major Asian swine industries.",
+     "year": "2026",
+     "journal": "Front Vet Sci"
+    },
+    {
+     "pmcid": "PMC12997447",
+     "doi": "10.3389/fvets.2025.1677993",
+     "title": "FAO laboratory mapping tool results analysis for veterinary laboratories from 2012 to 2020: highlights of the gaps, the strengths across Southeast Asia and implications for capacity building activities.",
+     "year": "2025",
+     "journal": "Front Vet Sci"
+    },
+    {
+     "pmcid": "PMC12004400",
+     "doi": "10.1002/cl2.70038",
+     "title": "Effects of El Niño and the Positive Indian Ocean Dipole (+IOD) on Health, Food Security, Economics, and Conflict in Low- and Middle-Income Countries in the Indo-Pacific: A Systematic Review.",
+     "year": "2025",
+     "journal": "Campbell Syst Rev"
+    },
+    {
+     "pmcid": "PMC11002055",
+     "doi": "10.1016/j.heliyon.2024.e28707",
+     "title": "An in-depth analysis and review of management strategies for E-waste in the south Asian region: A way forward towards waste to energy conversion and sustainability.",
+     "year": "2024",
+     "journal": "Heliyon"
+    },
+    {
+     "pmcid": "PMC12766577",
+     "doi": "10.1002/fsn3.71400",
+     "title": "Food Safety in the Catering Sector: Nonconformities, Challenges, and Strategic Interventions With Insights From South Asia and Africa.",
+     "year": "2026",
+     "journal": "Food Sci Nutr"
+    },
+    {
+     "pmcid": "PMC12903649",
+     "doi": "10.1186/s12889-026-26344-1",
+     "title": "Workplace health and safety under climate stress in Sri Lankan apparel SMEs.",
+     "year": "2026",
+     "journal": "BMC Public Health"
+    },
+    {
+     "pmcid": "PMC13371495",
+     "doi": "10.1080/19490976.2026.2700042",
+     "title": "Distinct trajectories of urbanization shape the human gut microbiome across South Asia.",
+     "year": "2026",
+     "journal": "Gut Microbes"
+    },
+    {
+     "pmcid": "PMC12720353",
+     "doi": "10.1016/j.crfs.2025.101255",
+     "title": "The potential of immature jackfruit in meat analogues.",
+     "year": "2026",
+     "journal": "Curr Res Food Sci"
+    },
+    {
+     "pmcid": "PMC13431170",
+     "doi": "10.3389/fpubh.2026.1789137",
+     "title": "A participatory qualitative study exploring prioritization of climate change and health research among women in Indonesia and Malaysia.",
+     "year": "2026",
+     "journal": "Front Public Health"
+    },
+    {
+     "pmcid": "PMC12817406",
+     "doi": "10.1186/s12889-025-25873-5",
+     "title": "Disaster preparedness of health systems in LMICs in the face of climate change: a systematic mapping review of vulnerabilities and response strategies.",
+     "year": "2025",
+     "journal": "BMC Public Health"
+    },
+    {
+     "pmcid": "PMC13529768",
+     "doi": "10.3389/fdgth.2026.1872925",
+     "title": "Value driven co-design of smart sportswear for heat illness prevention in tropical regions.",
+     "year": "2026",
+     "journal": "Front Digit Health"
+    },
+    {
+     "pmcid": "PMC13281631",
+     "doi": "10.1186/s12992-026-01220-0",
+     "title": "The policy implementation playbook: a cross-policy taxonomy of post-adoption tobacco industry tactics.",
+     "year": "2026",
+     "journal": "Global Health"
+    },
+    {
+     "pmcid": "PMC13547597",
+     "doi": "10.1155/ipid/4901627",
+     "title": "Proactive Initiative to Establish a Dengue-Free Factory Assessment Framework in Dengue High-Risk Industrial Areas: A Narrative Review.",
+     "year": "2026",
+     "journal": "Interdiscip Perspect Infect Dis"
+    }
+   ]
+  }
+ ]
+}
