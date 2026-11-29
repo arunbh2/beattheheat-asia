@@ -1,7 +1,7 @@
 ---
 title: "Feeding infants in hot weather: water supplements and exclusive breastfeeding: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/infant-feeding-heat/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -66,6 +66,10 @@ Where: UNICEF heat wave safety tips. Source: [UNICEF East Asia and the Pacific: 
 **Still uncertain**: Few studies; settings vary.
 
 **Cautions**: For a sick infant, follow health worker advice and seek care urgently for warning signs.
+
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
 
 ## What makes this possible?
 

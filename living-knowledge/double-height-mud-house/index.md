@@ -1,7 +1,7 @@
 ---
 title: "Double-height mud houses: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/double-height-mud-house/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -62,6 +62,10 @@ Where: Abstract. Source: [Journal of Interior Designing and Regional Planning: I
 **Still uncertain**: Sample size and dates are not in the abstract; the full paper was not reached.
 
 **Cautions**: Structural and flood safety first.
+
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
 
 ## What makes this possible?
 

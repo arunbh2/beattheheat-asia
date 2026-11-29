@@ -1,7 +1,7 @@
 ---
 title: "Cooking early and late, and stoves outside: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/cooking-timing/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -66,6 +66,14 @@ Where: WHO fact sheet, vulnerability factors. Source: [World Health Organization
 **Still uncertain**: Food safety of food stored through hot afternoons was not examined.
 
 **Cautions**: Store cooked food safely; keep fuel and flames away from thatch.
+
+## Who can use it, as the sources show
+
+- Women and girls The source shows limits for this group [Condition: who does the household work and care](https://beattheheat.asia/living-knowledge/conditions/#household)WHO notes that where women do most indoor cooking in hot weather, kitchen heat falls mainly on them.
+
+From claim: WHO notes that gender shapes heat exposure, for example where women are primarily responsible for cooking indoors during hot weather.
+
+Each line comes from one of this record's checked claims. A group not listed here was not described by the sources for this practice; that is not a finding that it can or cannot use it.
 
 ## What makes this possible?
 

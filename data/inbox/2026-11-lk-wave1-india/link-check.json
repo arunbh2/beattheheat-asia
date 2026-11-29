@@ -66,6 +66,32 @@
    "limited privacy": true,
    "75 km south of Kolkata": true,
    "130 elderly residents of Kolkata slums and 180 elderly residents of rural villages": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10334398/fullTextXML": {
+   "brought water bottles from home and could refill them at the workplace": true,
+   "females usually waited 5 to 6 hours before going in search of a urinating spot": true,
+   "About 23% of women stated that if they had improved toilet access, they would drink more": true,
+   "no shaded areas for the workers to rest": true,
+   "4 in Marakkanam and 3 in Vedharanyam": true,
+   "352 workers": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5025522/fullTextXML": {
+   "Eighty-seven percent of the 200 women who had inadequate/no toilets": true,
+   "312 women workers in three occupational sectors": true,
+   "outskirts of Chennai": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3914028/fullTextXML": {
+   "rest for 10–15 min in the shades of the trees": true,
+   "worked until they were fully exhausted": true,
+   "male counterparts go back to take rest, but the female workers have to manage their children and cook food": true,
+   "slow down their working speed and increase their cycle time": true,
+   "three brickfields of West Bengal": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7227734/fullTextXML": {
+   "solar reflective white paint on the outer surface of the roof": true,
+   "effectively reducing the indoor temperature": true,
+   "not requires legal sanctions and easily dismantled": true,
+   "urban slums of Ahmedabad": true
   }
  },
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7392988/fullTextXML": "OK",
@@ -78,5 +104,9 @@
  "https://heathealth.info/wp-content/uploads/Action-plan-heat-Wave-West-Bengal-.pdf": "OK",
  "https://heathealth.info/wp-content/uploads/ahmedabad-heat-action-plan-2018.pdf": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6950623/fullTextXML": "OK",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9564637/fullTextXML": "OK"
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9564637/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10334398/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5025522/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3914028/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7227734/fullTextXML": "OK"
 }

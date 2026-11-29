@@ -1,7 +1,7 @@
 ---
 title: "Village information groups that pass on heat alerts: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/village-alert-group/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -64,6 +64,10 @@ Where: Results, theme 1, awareness about heatwaves. Source: [International Healt
 **Still uncertain**: Reach among older people and those without phones.
 
 **Cautions**: None.
+
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
 
 ## What makes this possible?
 

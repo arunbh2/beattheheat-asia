@@ -1,7 +1,7 @@
 ---
 title: "Reported home remedies for heat illness (documented, not recommended): Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/home-remedies/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -72,6 +72,10 @@ Where: Discussion. Source: [International Health (Oxford University Press): Soci
 **Still uncertain**: No evidence that these prevent or treat heat illness; delaying care can be dangerous.
 
 **Cautions**: Not treatment guidance. For heat illness follow official health advice and seek care urgently for severe symptoms.
+
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
 
 ## What makes this possible?
 

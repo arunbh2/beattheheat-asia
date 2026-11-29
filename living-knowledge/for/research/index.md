@@ -1,7 +1,7 @@
 ---
 title: "Researchers: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/for/research/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -211,7 +211,7 @@ Work and rest · Evidence: Community-reported practice · Depends on: Needs the 
 
 Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-Homes and buildings · Evidence: Policy or plan statement · Depends on: A household decides; needs no water · Documented in India
+Homes and buildings · Evidence: Measured in a specified setting; Policy or plan statement; An author's interpretation, not evidence · Depends on: A household decides; needs no water · Documented in India
 
 - [Straw spread on roofs in the slums of Bhubaneswar and Cuttack](https://beattheheat.asia/living-knowledge/straw-roofs/)
 
@@ -224,6 +224,18 @@ Homes and buildings · Evidence: Community-reported practice · Depends on: A ho
 Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
 Water and evaporative practices · Evidence: Observed in the field · Depends on: Anyone can do it; needs a lot of water · Documented in India
+
+- [Carrying water to work, and the toilets that decide whether women drink it](https://beattheheat.asia/living-knowledge/work-water-bottles/)
+
+Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+
+Work and rest · Evidence: Observed in the field; Community-reported practice · Depends on: Needs the employer; needs a lot of water · Documented in India
+
+- [Resting in tree shade at West Bengal brickfields, and who gets to rest after work](https://beattheheat.asia/living-knowledge/brickfield-rest/)
+
+Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+
+Work and rest · Evidence: Observed in the field · Depends on: Needs the employer; needs some water · Documented in India
 
 This is a targeted evidence scan, not a systematic review, and it is not exhaustive. A practice missing here is not a practice that does not exist. In dangerous heat or if someone shows signs of heat illness, follow official health guidance and seek medical care. Everyday practices are not emergency treatment. Sources and dates are on each practice's page.
 

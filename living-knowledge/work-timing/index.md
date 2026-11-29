@@ -1,7 +1,7 @@
 ---
 title: "Working in cooler hours: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/work-timing/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -78,6 +78,18 @@ Where: WHO fact sheet. Source: [World Health Organization: Climate change, heat 
 **Still uncertain**: Whether earnings, output and illness change has not been measured in these sources.
 
 **Cautions**: Shifting hours does not replace rest, shade and water during work.
+
+## Who can use it, as the sources show
+
+- Informal and outdoor workers The source shows limits for this group [Condition: income that does not stop when people protect themselves](https://beattheheat.asia/living-knowledge/conditions/#income)Daily-wage workers described lost wages when heat kept them from work, so shifting hours costs them income.
+
+From claim: Participants described sickness absence and loss of wages in extreme heat, making it hard for daily-wage workers to make ends meet.
+
+- Older people The source shows limits for this group [Condition: income that does not stop when people protect themselves](https://beattheheat.asia/living-knowledge/conditions/#income)Older informal workers in Dhaka shift their schedules, but the source found this largely insufficient given their economic constraints.
+
+From claim: Older informal workers in Dhaka use altered work schedules and traditional cooling practices, but these were largely insufficient given socioeconomic constraints.
+
+Each line comes from one of this record's checked claims. A group not listed here was not described by the sources for this practice; that is not a finding that it can or cannot use it.
 
 ## What makes this possible?
 

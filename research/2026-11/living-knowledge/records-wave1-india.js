@@ -70,6 +70,7 @@ module.exports = [
    who: { decides: "Household", pays: "Household", maintains: "Household", benefits: "Household" },
    evaluation: ["Does floor wetting lower indoor air temperature, and how much does it raise humidity?"], links: { solutions: [], pages: [] },
    fit: { humidity: "dry", water: "some", control: "household", setting: ["home"] },
+   access: [{ group: "settlements", effect: "uses", claim: "c-floor-delhi", text: "Described by households in a resettlement colony with damp, poorly ventilated homes." }],
    claims: [
     c("c-floor-delhi", "Residents of Savda Ghevra resettlement colony described applying water or mud to the floor to keep cool.", "reported", "use", T("delhi-resettlement", "applied water or mud to the floor", "Savda Ghevra", "resettlement colony"), "Results, thermal comfort")
    ] },
@@ -91,6 +92,7 @@ module.exports = [
    who: { decides: "Household", pays: "Household", maintains: "Household", benefits: "Household" },
    evaluation: ["Does sleeping on the floor or outdoors improve sleep and next-day heat strain?", "Who cannot use it safely?"], links: { solutions: [], pages: [] },
    fit: { humidity: "both", water: "none", control: "household", setting: ["home"] },
+   access: [{ group: "settlements", effect: "uses", claim: "c-sleep-delhi", text: "Resettlement colony residents slept on the ground or outdoors; the source does not report who could not do so safely." }],
    claims: [
     c("c-sleep-delhi", "Delhi resettlement colony residents described sleeping directly on the ground or outdoors and occupying the cooler ground floor spaces.", "reported", "use", T("delhi-resettlement", "slept directly on the ground or outdoors", "occupied the cooler ground floor spaces"), "Results, thermal comfort"),
     c("c-sleep-kol", "In a 2020 survey of 500 households each in Angul and Kolkata, respondents who slept on the bare floor rather than a bed on hot nights were more likely to have lower heat vulnerability scores.", "modelled", "association",
@@ -127,6 +129,7 @@ module.exports = [
    who: { decides: "Neighbours", pays: "Nobody", maintains: "Neighbourhood relationships", benefits: "Households in the area" },
    evaluation: ["Do households who hear warnings from neighbours act on them as often as those who hear them from the media?"], links: { solutions: [], pages: [] },
    fit: { humidity: "both", water: "none", control: "none", setting: ["home", "public"] },
+   access: [{ group: "settlements", effect: "uses", claim: "c-neigh-warn", needs: ["information"], text: "In Ahmedabad's slums, more households heard warnings from other people than from the media." }],
    claims: [
     c("c-neigh-warn", "Of households that heard heat warnings in 2011, 53.3% heard them through others and 46.7% through the media.", "reported", "reach", T("ahmedabad-slums", "53.3% heard them through others", "300 households"), "Results, section 3.5",
       { quant: { value: 53.3, unit: "% of households that heard warnings", comparator: "46.7% heard them through the media", period: "Summer 2011", setting: "300 slum households, Ahmedabad" } }),
@@ -149,19 +152,20 @@ module.exports = [
    who: { decides: "Workers, within what supervisors allow", pays: "Employer for water and shade", maintains: "Employer", benefits: "Workers" },
    evaluation: ["How often can workers take shade breaks, and does pay change when they do?"], links: { solutions: [], pages: [["/rest-without-losing-income/", "Rest without losing income"]] },
    fit: { humidity: "both", water: "some", control: "employer", setting: ["work"] },
+   access: [{ group: "workers", effect: "limited", claim: "c-site-gap", needs: ["rest"], text: "The rest room had no fan and was too small for all workers, and measured heat stayed above recommended limits." }],
    claims: [
     c("c-site-practice", "Workers reported drinking a large amount of water, sprinkling their face with water and resting in the shade to prevent heat illness.", "reported", "use", T("gandhinagar-construction", "sprinkling their face with water, resting in the shade", "Gujarati"), "Results, awareness of preventive measures"),
     c("c-site-gap", "Workers said the rest room had no fan and was not enough for all workers; heat was measured on site in summer 2014.", "reported", "constraint", T("gandhinagar-construction", "Restroom has no fan", "summer 2014"), "Results, focus groups; methods")
    ] },
  // ---------------- light roofs in plans: Karnataka and Ahmedabad ----------------
  { id: "plan-light-roofs", title: "Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans", domain: "buildings", category: "traditional", family: "earth-lime-thatch", heat_type: ["dry", "humid"], region: "Asia",
-   category_basis: "Karnataka's plan calls light-coloured roofs a traditional heat management technique in India; Ahmedabad's plan reports lime-wash pilots on low-income homes.", local_names: [],
-   places: [{ country: "IN", place: "Karnataka (state plan)", precision: "state", area: "Karnataka" }, { country: "IN", place: "Low-income homes in Ahmedabad (city pilots)", precision: "city", area: "Gujarat" }],
+   category_basis: "Karnataka's plan calls light-coloured roofs a traditional heat management technique in India; Ahmedabad's plan reports lime-wash pilots on low-income homes, and a study measured light roof paint in the city's slums.", local_names: [],
+   places: [{ country: "IN", place: "Karnataka (state plan)", precision: "state", area: "Karnataka" }, { country: "IN", place: "Low-income homes and slums in Ahmedabad (city pilots and a measured study)", precision: "city", area: "Gujarat" }],
    climates: ["hot-dry", "tropical"], settings: ["home"],
-   summary: "Karnataka's heat plan describes light-coloured roofs as a traditional heat management technique in India and proposes collating local coping strategies and vernacular building materials. Ahmedabad's plan reports pilots in 2017 and 2018 that applied white lime wash to 3,000 low-income homes. Neither plan reports measured indoor temperatures for these homes.",
+   summary: "Karnataka's heat plan describes light-coloured roofs as a traditional heat management technique in India and proposes collating local coping strategies and vernacular building materials. Ahmedabad's plan reports pilots in 2017 and 2018 that applied white lime wash to 3,000 low-income homes. A separate study in Ahmedabad's slums measured lower indoor temperatures under reflective white roof paint than under untreated tin, asbestos or concrete roofs.",
    description: "The Karnataka plan places light-coloured roofs among traditional techniques and asks the forest department to collate local coping strategies and vernacular building materials. The Ahmedabad plan describes cool roof pilots using white lime wash, with 500 homes in each city zone.",
    mechanism: "A light surface reflects more sunlight, so less heat passes through the roof into the room below.",
-   benefits: "Low cost; lime is a familiar material.", uncertain: "Effect in these homes is not reported; the cooling figure in the Ahmedabad plan comes from other settings.",
+   benefits: "Low cost; lime is a familiar material.", uncertain: "The plans report no measured effect for the lime-washed homes; the Ahmedabad slum study measured paint and other cool roof products, not lime wash, and the plan's cooling figure comes from other settings.",
    fails_when: "Lime wash fades and needs renewing; dust darkens roofs; the benefit is small under concrete roofs with heavy thermal mass or in homes with no ceiling insulation.",
    contraindications: "Lime is caustic; protect skin and eyes when applying.",
    requires: { space: "Roof access", tenure: "Permission to alter the roof", materials: "Lime or reflective coating", skills: "Basic", services: "A programme to renew coatings" }, cost: null,
@@ -170,10 +174,13 @@ module.exports = [
    who: { decides: "Households or the municipality's programme", pays: "Programme or household", maintains: "Household", benefits: "Occupants" },
    evaluation: ["Measure indoor temperatures under lime-washed and untreated roofs through a hot season, and track how long the wash lasts."], links: { solutions: [], pages: [["/plan/", "Plan a heat response"]] },
    fit: { humidity: "both", water: "none", control: "household", setting: ["home"] },
+   access: [{ group: "settlements", effect: "condition", claim: "c-roof-slum-tenure", needs: ["tenure"], text: "The Ahmedabad slum study notes that these roofs need no legal sanction and can be taken down and moved, which protects the investment of households without secure tenure." }, { group: "settlements", effect: "uses", claim: "c-roof-slum-measured", text: "Measured in slum homes in Ahmedabad: reflective white roof paint lowered indoor temperature compared with untreated roofs." }],
    claims: [
     c("c-roof-ka-trad", "Karnataka's plan states that light-coloured roofs have been used as traditional heat management techniques in India.", "policy", "policy", T("karnataka-hap", "Light-colored roofs have been used", "traditional heat management techniques"), "Karnataka State Heat Wave Action Plan 2024-25, cool roofs section"),
     c("c-roof-ka-collate", "The plan proposes involving the forest department to collate local coping and adaptation strategies and vernacular building materials.", "policy", "policy", T("karnataka-hap", "collate local coping and adaptation strategies", "vernacular building materials"), "Karnataka State Heat Wave Action Plan 2024-25, long-term measures"),
-    c("c-roof-ahd", "Ahmedabad's plan reports cool roof pilots in 2017 and 2018 that applied white lime wash to 3,000 low-income homes.", "policy", "delivery", T("ahmedabad-hap", "white lime wash to 3,000 low-income homes", "2017 and 2018"), "Ahmedabad Heat Action Plan, cool roofs")
+    c("c-roof-ahd", "Ahmedabad's plan reports cool roof pilots in 2017 and 2018 that applied white lime wash to 3,000 low-income homes.", "policy", "delivery", T("ahmedabad-hap", "white lime wash to 3,000 low-income homes", "2017 and 2018"), "Ahmedabad Heat Action Plan, cool roofs"),
+    c("c-roof-slum-measured", "In urban slums of Ahmedabad, solar reflective white paint on the outer surface of the roof, among other cool roof options, reduced measured indoor temperature compared with untreated tin, asbestos and concrete roofs.", "measured", "temperature", T("ahmedabad-coolroofs", "solar reflective white paint on the outer surface of the roof", "effectively reducing the indoor temperature", "urban slums of Ahmedabad"), "Abstract, results; methods (indoor data loggers)"),
+    c("c-roof-slum-tenure", "The authors note these roofs need no legal sanction and are easily dismantled and installed elsewhere, which safeguards the investment of the urban poor.", "interpretation", "access", T("ahmedabad-coolroofs", "not requires legal sanctions and easily dismantled"), "Abstract, conclusion")
    ] },
  // ---------------- found through the PMC search: Odisha and West Bengal ----------------
  { id: "straw-roofs", title: "Straw spread on roofs in the slums of Bhubaneswar and Cuttack", domain: "buildings", category: "local", family: "earth-lime-thatch", heat_type: ["humid"], region: "Asia",
@@ -189,6 +196,7 @@ module.exports = [
    who: { decides: "Household", pays: "Household", maintains: "Household", benefits: "Household" },
    evaluation: ["Measure indoor temperature under tin roofs with and without straw through a hot season, and record fire and replacement needs."], links: { solutions: [], pages: [] },
    fit: { humidity: "humid", water: "none", control: "household", setting: ["home"] },
+   access: [{ group: "settlements", effect: "uses", claim: "c-straw-report", text: "Slum households used straw on roofs; households outside slums used paint instead." }],
    claims: [
     c("c-straw-report", "In slum areas of Bhubaneswar and Cuttack, people spread straw on roofs to protect their houses from heat, while light-coloured painting of houses was common outside slums.", "reported", "use", T("odisha-twin-cities", "spreading straws on roof to protect the houses from heat", "painting of the house was common in practice"), "Results and discussion, adaptive practices"),
     c("c-straw-trad", "Slum households were more dependent on water and other traditional cooling mechanisms; wet clothes and covering the roof were among the leading practices.", "reported", "use", T("odisha-twin-cities", "more dependent on water and other traditional cooling mechanisms", "wearing wet clothes, covering the roof"), "Abstract; discussion")
@@ -207,8 +215,58 @@ module.exports = [
    who: { decides: "Village custom", pays: "Nobody", maintains: "Village (pond upkeep)", benefits: "Mainly older men, in this study" },
    evaluation: ["What would give women and slum residents a private, safe way to cool off with water?"], links: { solutions: [], pages: [["/heat-health-and-equity/", "Heat, health and equity"]] },
    fit: { humidity: "humid", water: "high", control: "none", setting: ["neighbourhood"] },
+   access: [{ group: "women", effect: "limited", claim: "c-pond-men", text: "Older men used the ponds to cool off significantly more than older women." }, { group: "older", effect: "uses", claim: "c-pond-men", text: "Older men in the villages used ponds during the day." }, { group: "settlements", effect: "excluded", claim: "c-pond-slum", needs: ["sanitation"], text: "Slum residents had no ponds, and limited water and privacy kept them from bathing at home." }],
    claims: [
     c("c-pond-men", "In the rural villages, ponds were common and frequently used by men, significantly more than women, to cool off during the day.", "observed", "use", T("kolkata-elderly", "ponds were common and frequently used by men (significantly more than women) to cool off during the day", "75 km south of Kolkata", "130 elderly residents of Kolkata slums and 180 elderly residents of rural villages"), "Discussion"),
     c("c-pond-slum", "No such opportunity existed in the slums, where limited water and privacy meant showers or sponge baths were not generally used.", "observed", "constraint", T("kolkata-elderly", "No such opportunity existed in the slums", "limited privacy"), "Discussion")
    ] },
+ // ---------------- second pass: who can use a practice (women, older people, slum households) and more states ----------------
+ { id: "work-water-bottles", title: "Carrying water to work, and the toilets that decide whether women drink it", domain: "work", category: "local", family: "keeping-hydrated", heat_type: ["humid"], region: "Asia",
+   category_basis: "Workers' own practice observed at salt pans in Tamil Nadu; women's toilet access documented there and at other southern Indian workplaces.", local_names: [],
+   places: [{ country: "IN", place: "Salt pans in Marakkanam and Vedharanyam", precision: "district", area: "Tamil Nadu" }, { country: "IN", place: "Brick kilns, a steel plant and farms in southern India, including near Chennai", precision: "region", area: "Tamil Nadu" }],
+   climates: ["hot-humid"], settings: ["work"],
+   summary: "Salt pan workers in Tamil Nadu bring water bottles from home and refill them at work, yet median intake was about a litre a day and there were no toilets. Women usually waited 5 to 6 hours before going to find a place to urinate, and about 23% said they would drink more with better toilet access. In a second study of women workers in southern India, most of those without adequate toilets reported genitourinary problems.",
+   description: "At seven salt pans, workers sipped from their own bottles through the day, with no shade to rest in. Toilets were absent, and women limited drinking and waited hours to urinate. Across brick kilns, a steel plant and farms, women without adequate toilets reported frequent genitourinary problems.",
+   mechanism: "Regular drinking replaces water lost in sweat; holding back fluids to avoid needing a toilet leaves the body short of water in heat.",
+   benefits: "Workers control their own water through the day.", uncertain: "How much more women would drink with toilets is a stated intention, not measured.",
+   fails_when: "No toilets or no privacy, especially for women and during menstruation; no water to refill; no shade to stop and drink.",
+   contraindications: "Drinking water alone does not make work above heat limits safe; it needs breaks, shade and toilets.",
+   requires: { space: "Toilets and shade at the workplace", tenure: "Employer's site", materials: "Water bottles", skills: "None", services: "Safe drinking water, toilets with privacy" }, cost: null,
+   labour: "None", water: "High", energy: "None",
+   equity: "Toilets decide whether women can keep drinking through a shift; a practice that looks the same for everyone is not equally usable.",
+   who: { decides: "Workers, within what the site provides", pays: "Workers for bottles; employers for water and toilets", maintains: "Employer", benefits: "Workers" },
+   evaluation: ["Do women drink more, and report fewer urinary problems, once private toilets are provided at hot workplaces?"], links: { solutions: [], pages: [["/heat-health-and-equity/", "Heat, health and equity"], ["/rest-without-losing-income/", "Rest without losing income"]] },
+   fit: { humidity: "both", water: "high", control: "employer", setting: ["work"] },
+   access: [{ group: "workers", effect: "uses", claim: "c-bottle-practice", text: "Salt pan workers bring their own bottles and refill them at work." },
+     { group: "women", effect: "limited", claim: "c-bottle-wait", needs: ["sanitation"], text: "With no toilets, women usually waited 5 to 6 hours before going to find a place to urinate." },
+     { group: "women", effect: "condition", claim: "c-bottle-toilets", needs: ["sanitation"], text: "About 23% of women said they would drink more if toilet access improved." }],
+   claims: [
+    c("c-bottle-practice", "At seven salt pans in Marakkanam and Vedharanyam, workers brought water bottles from home and could refill them at the workplace; there were no shaded areas to rest.", "observed", "use", T("tn-salt-pans", "brought water bottles from home and could refill them at the workplace", "no shaded areas for the workers to rest", "4 in Marakkanam and 3 in Vedharanyam", "352 workers"), "Results, workplace observations"),
+    c("c-bottle-wait", "Women usually waited 5 to 6 hours before going in search of a place to urinate, because there were no toilets.", "observed", "constraint", T("tn-salt-pans", "females usually waited 5 to 6 hours before going in search of a urinating spot"), "Results"),
+    c("c-bottle-toilets", "About 23% of women said they would drink more if toilet access improved.", "reported", "access", T("tn-salt-pans", "About 23% of women stated that if they had improved toilet access, they would drink more"), "Results",
+      { quant: { value: 23, unit: "% of women workers", comparator: "the remaining women did not say so", period: "Summers of 2017 to 2019", setting: "Salt pans in Marakkanam and Vedharanyam, Tamil Nadu" } }),
+    c("c-bottle-sanitation", "In a survey of 312 women workers in southern India, including near Chennai, 87% of the 200 women with inadequate or no toilets at work reported periodic genitourinary problems.", "reported", "health", T("women-sanitation", "Eighty-seven percent of the 200 women who had inadequate/no toilets", "312 women workers in three occupational sectors", "outskirts of Chennai"), "Abstract, results",
+      { quant: { value: 87, unit: "% of women without adequate toilets at work", comparator: "women with toilet access (see the article)", period: "2014 to 2015", setting: "Brick kilns, a steel plant and farms in southern India" } })
+   ] },
+ { id: "brickfield-rest", title: "Resting in tree shade at West Bengal brickfields, and who gets to rest after work", domain: "work", category: "local", family: "rest-breaks", heat_type: ["humid"], region: "Asia",
+   category_basis: "Work patterns of female brick workers observed in three brickfields in West Bengal.", local_names: [],
+   places: [{ country: "IN", place: "Three brickfields in West Bengal", precision: "sites", area: "West Bengal" }], climates: ["hot-humid"], settings: ["work"],
+   summary: "Female brick carriers and moulders in West Bengal worked until they were fully exhausted, then rested 10 to 15 minutes in the shade of trees before starting again, and slowed their pace as heat rose, which cut their output and income. After work, men went back to rest while women cooked and cared for children, so women had little recovery at all.",
+   description: "The study followed women at three brickfields through summer and winter, recording heart rate, productivity and how they worked and rested.",
+   mechanism: "Shade and rest let the body shed heat; slowing down lowers the heat the body makes.",
+   benefits: "Tree shade is free and close to the work.", uncertain: "Whether longer or earlier breaks would protect health was not tested.",
+   fails_when: "Piece-rate pay that punishes stopping; no shade; household work that takes the rest hours.",
+   contraindications: "Not a substitute for scheduled paid breaks and limits on heavy work in heat.",
+   requires: { space: "Trees or shelter near the work", tenure: "Employer's site", materials: "None", skills: "None", services: "Water and scheduled breaks" }, cost: null,
+   labour: "Unpaid care work after hours falls on women", water: "Some", energy: "None",
+   equity: "Women carry paid work and household work, so the recovery that rest is meant to give is shorter for them.",
+   who: { decides: "Workers, under piece-rate pressure", pays: "Workers, in lost output", maintains: "Kiln owners (shade, water)", benefits: "Workers" },
+   evaluation: ["Would scheduled paid breaks, before exhaustion, change heart rate and output over a shift?"], links: { solutions: [], pages: [["/rest-without-losing-income/", "Rest without losing income"]] },
+   fit: { humidity: "both", water: "some", control: "employer", setting: ["work"] },
+   access: [{ group: "women", effect: "limited", claim: "c-brick-home", needs: ["household"], text: "After work, men rested while women cooked and cared for children." },
+     { group: "workers", effect: "limited", claim: "c-brick-rest", needs: ["rest", "income"], text: "Workers rested only once exhausted, and slowing down cost them output and income." }],
+   claims: [
+    c("c-brick-rest", "In three brickfields in West Bengal, workers worked until they were fully exhausted and only then rested for 10 to 15 minutes in the shade of trees; as heat rose they slowed their working speed, which cut productivity.", "observed", "use", T("wb-brickfields", "worked until they were fully exhausted", "rest for 10–15 min in the shades of the trees", "slow down their working speed and increase their cycle time", "three brickfields of West Bengal"), "Results and discussion"),
+    c("c-brick-home", "After work, male workers went back to rest, but female workers had to look after their children and cook for their families.", "observed", "constraint", T("wb-brickfields", "male counterparts go back to take rest, but the female workers have to manage their children and cook food"), "Discussion")
+   ] }
 ];

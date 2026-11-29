@@ -1,7 +1,7 @@
 ---
 title: "Shared drinking water: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/family/shared-water/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 

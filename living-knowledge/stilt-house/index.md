@@ -1,7 +1,7 @@
 ---
 title: "Vernacular stilt houses: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/stilt-house/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -66,6 +66,10 @@ Where: Abstract, results. Source: [Interdisciplinary Journal and Humanity (INJUR
 **Still uncertain**: One house; the hottest upper rooms were close to outdoor peaks.
 
 **Cautions**: Timber structure needs inspection and fire safety.
+
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
 
 ## What makes this possible?
 

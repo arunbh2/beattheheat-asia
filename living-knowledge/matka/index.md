@@ -1,7 +1,7 @@
 ---
 title: "Earthen pots (matka) for drinking water: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/matka/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -72,6 +72,10 @@ Where: Abstract, introduction. Source: [Journal of Thermal Biology: Effect of dr
 **Still uncertain**: How much cooler, and how water safety is kept, was not measured in these sources.
 
 **Cautions**: Water safety: covered pots, a clean dipper or tap, and regular cleaning. Cool water is not a treatment for heat illness.
+
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
 
 ## What makes this possible?
 

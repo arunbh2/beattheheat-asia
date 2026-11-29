@@ -1,7 +1,7 @@
 ---
 title: "Wet sacks or cloths over doors and windows: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/wet-screens/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -66,6 +66,10 @@ Where: Results, theme 4, water and electricity. Source: [International Health (O
 **Still uncertain**: How much it cools a room, and for how long, is unmeasured.
 
 **Cautions**: Not useful in humid heat; keep rooms ventilated.
+
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
 
 ## What makes this possible?
 

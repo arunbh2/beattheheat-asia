@@ -23307,6 +23307,2686 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-11-28",
+   "source": "PMC (open access) and Frontiers: access and gap-state queries",
+   "queries": [
+    {
+     "band": "women",
+     "name": "women heat coping India",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR heatwave[tiab] OR \"heat wave\"[tiab] OR \"hot weather\"[tiab] OR summer[tiab]) AND (women[tiab] OR woman[tiab] OR female[tiab]) AND (coping[tiab] OR adaptation[tiab] OR practices[tiab] OR strategies[tiab]) AND India) AND \"open access\"[filter]",
+     "filters": "none (all years)",
+     "hits": 135,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC6950623",
+       "doi": "10.3390/ijerph16245065",
+       "title": "Vulnerability and Adaptation to Extreme Heat in Odisha, India: A Community Based Comparative Study.",
+       "year": "2019",
+       "journal": "International journal of environmental research and public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13696479",
+       "doi": "10.3389/fgwh.2026.1825348",
+       "title": "Left to cope alone: how pregnant and postpartum women and their newborns manage extreme heat in coastal Kilifi, Kenya.",
+       "year": "2026",
+       "journal": "Frontiers in global women's health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13125996",
+       "doi": "10.12688/wellcomeopenres.25507.2",
+       "title": "To gain insights into heat adaptations among women during the antenatal period in India -The Heat in Pregnancy Project (HiP-I) India- Qualitative Study Protocol.",
+       "year": "2026",
+       "journal": "Wellcome open research",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12715503",
+       "doi": "10.1093/heapro/daaf221",
+       "title": "A qualitative study on utilization of vulnerability assessment tool for heatwave-related health adaptation intervention in Australia.",
+       "year": "2025",
+       "journal": "Health promotion international",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC4765254",
+       "doi": "10.4103/0019-5278.174002",
+       "title": "Perceived heat stress and health effects on construction workers.",
+       "year": "2015",
+       "journal": "Indian journal of occupational and environmental medicine",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC9564637",
+       "doi": "10.3390/ijerph191912446",
+       "title": "Heat Exposure, Heat-Related Symptoms and Coping Strategies among Elderly Residents of Urban Slums and Rural Vilages in West Bengal, India.",
+       "year": "2022",
+       "journal": "International journal of environmental research and public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13173611",
+       "doi": "10.1002/ijgo.70747",
+       "title": "Safeguarding maternal health against extreme heat in India: A policy analysis of state-level heat action plans.",
+       "year": "2026",
+       "journal": "International journal of gynaecology and obstetrics: the official organ of the International Federation of Gynaecology and Obstetrics",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC3914028",
+       "doi": "10.3402/gha.v7.21923",
+       "title": "Effects of occupational heat exposure on female brick workers in West Bengal, India.",
+       "year": "2014",
+       "journal": "Global health action",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11491414",
+       "doi": "10.1002/ece3.70399",
+       "title": "Heatwave-Induced Paternal Effects Have Limited Adaptive Benefits in Offspring.",
+       "year": "2024",
+       "journal": "Ecology and evolution",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11210127",
+       "doi": "10.1186/s12889-024-19212-3",
+       "title": "Climate change and heat stress resilient outdoor workers: findings from systematic literature review.",
+       "year": "2024",
+       "journal": "BMC public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13440180",
+       "doi": "10.1186/s12889-026-27397-y",
+       "title": "High heat exposure and climate anxiety among rural women in Tamil Nadu: health and social impacts.",
+       "year": "2026",
+       "journal": "BMC public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11680666",
+       "doi": "10.1007/s00484-024-02807-1",
+       "title": "Suitable temperature indicator for adverse health impacts in sub-tropical cities: a case study in Hong Kong from 2010-2019.",
+       "year": "2025",
+       "journal": "International journal of biometeorology",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC5664643",
+       "doi": "10.3390/ijerph14101142",
+       "title": "Sun Exposure, Sun-Related Symptoms, and Sun Protection Practices in an African Informal Traditional Medicines Market.",
+       "year": "2017",
+       "journal": "International journal of environmental research and public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12719280",
+       "doi": "10.3389/fvets.2025.1703367",
+       "title": "Giant panda seasonal adaptations in feeding strategies and blood physiology.",
+       "year": "2025",
+       "journal": "Frontiers in veterinary science",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12636985",
+       "doi": "10.1136/bmjph-2024-002537",
+       "title": "Integrating gender in health interventions for adapting to extreme heat in low- and middle-income countries: a scoping review.",
+       "year": "2025",
+       "journal": "BMJ public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13007072",
+       "doi": "10.1136/bmjopen-2025-115295",
+       "title": "Experiences of heat stress and adapting practices among farmworkers in northwest Nicaragua: a qualitative study.",
+       "year": "2026",
+       "journal": "BMJ open",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11782163",
+       "doi": "10.1113/EP091456",
+       "title": "Using environmental and exercise physiology to address gender inequalities in climate change and occupational health research.",
+       "year": "2025",
+       "journal": "Experimental physiology",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC7821537",
+       "doi": "10.1186/s12978-020-01063-x",
+       "title": "Cost of hospital care of women with postpartum haemorrhage in India, Kenya, Nigeria and Uganda: a financial case for improved prevention.",
+       "year": "2021",
+       "journal": "Reproductive health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13323501",
+       "doi": "10.3389/fgwh.2026.1758225",
+       "title": "Premenstrual symptoms and academic performance: exploring female medical students' experience, triggering factors, and coping approaches.",
+       "year": "2026",
+       "journal": "Frontiers in global women's health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12382208",
+       "doi": "10.1186/s12889-025-24373-w",
+       "title": "Burden of heat stress on residual work capacity among farmers living with chronic HIV in Siaya county, Kenya: a longitudinal observational study protocol.",
+       "year": "2025",
+       "journal": "BMC public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC10897842",
+       "doi": "10.1136/bmjgh-2023-014230",
+       "title": "Extreme heat, pregnancy and women's well-being in Burkina Faso: an ethnographical study.",
+       "year": "2024",
+       "journal": "BMJ global health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12854206",
+       "doi": "10.12688/wellcomeopenres.24393.2",
+       "title": "Cohort Profile for the Heat in Pregnancy- India (HiP-India) Study.",
+       "year": "2025",
+       "journal": "Wellcome open research",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13595756",
+       "doi": "10.1186/s12884-026-09318-4",
+       "title": "Comparing the health implications of heat exposure in pregnant women in rural and urban Tamil Nadu: An exploratory cohort study.",
+       "year": "2026",
+       "journal": "BMC pregnancy and childbirth",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC6121297",
+       "doi": "10.3390/ijerph15081581",
+       "title": "The Effect of an Automated Phone Warning and Health Advisory System on Adaptation to High Heat Episodes and Health Services Use in Vulnerable Groups-Evidence from a Randomized Controlled Study.",
+       "year": "2018",
+       "journal": "International journal of environmental research and public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12687978",
+       "doi": "10.4103/indianjpsychiatry_517_25",
+       "title": "Female Dhat syndrome: A scoping review of sociodemographic and clinical profiles, etiological attributions, and comorbidities.",
+       "year": "2025",
+       "journal": "Indian journal of psychiatry",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "women",
+     "name": "women heat coping India",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat women heat coping India",
+     "filters": "none",
+     "hits": 11866,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/frsc.2023.1084573",
+       "url": "https://doi.org/10.3389/frsc.2023.1084573",
+       "title": "Two decades of nighttime surface urban heat island intensity analysis over nine major populated cities of India and implications for heat stress",
+       "year": 2023,
+       "journal": "Frontiers in Sustainable Cities",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fclim.2026.1679941",
+       "url": "https://doi.org/10.3389/fclim.2026.1679941",
+       "title": "Assessing climate change impacts on heat waves and heat index: a case study of Uttar Pradesh, India",
+       "year": 2026,
+       "journal": "Frontiers in Climate",
+       "oa": true
+      },
+      {
+       "doi": "10.1080/09674845.2007.11732761",
+       "url": "https://doi.org/10.1080/09674845.2007.11732761",
+       "title": "Seroprevalence of antibodies to conserved regions of <i>Chlamydia trachomatis</i> heat shock proteins60 and 10 in women in India",
+       "year": 2007,
+       "journal": "British Journal of Biomedical Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fped.2026.1895976",
+       "url": "https://doi.org/10.3389/fped.2026.1895976",
+       "title": "Shaping the discourse on rehydrating children in heat stress: expositions from India",
+       "year": 2026,
+       "journal": "Frontiers in Pediatrics",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fgene.2025.1561804",
+       "url": "https://doi.org/10.3389/fgene.2025.1561804",
+       "title": "Mini review: Studying epigenomic alterations can shed light on coping and adaptive abilities during heat stress in monogastric livestock",
+       "year": 2025,
+       "journal": "Frontiers in Genetics",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fgene.2025.1736538",
+       "url": "https://doi.org/10.3389/fgene.2025.1736538",
+       "title": "Time-series transcriptomic analysis of flower tissue during heat stress in heat-resilient and heat-sensitive Brassica napus L.",
+       "year": 2026,
+       "journal": "Frontiers in Genetics",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpls.2022.837152",
+       "url": "https://doi.org/10.3389/fpls.2022.837152",
+       "title": "Molecular Bases of Heat Stress Responses in Vegetable Crops With Focusing on Heat Shock Factors and Heat Shock Proteins",
+       "year": 2022,
+       "journal": "Frontiers in Plant Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpls.2015.00999",
+       "url": "https://doi.org/10.3389/fpls.2015.00999",
+       "title": "Multi-Level Interactions Between Heat Shock Factors, Heat Shock Proteins, and the Redox System Regulate Acclimation to Heat",
+       "year": 2015,
+       "journal": "Frontiers in Plant Science",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "women",
+     "name": "pregnant women heat India qualitative",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR heatwave[tiab] OR \"heat wave\"[tiab] OR \"hot weather\"[tiab] OR summer[tiab]) AND (pregnant[tiab] OR pregnancy[tiab] OR antenatal[tiab]) AND (qualitative[tiab] OR interviews[tiab] OR \"focus group\"[tiab]) AND India) AND \"open access\"[filter]",
+     "filters": "none (all years)",
+     "hits": 12,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC13125996",
+       "doi": "10.12688/wellcomeopenres.25507.2",
+       "title": "To gain insights into heat adaptations among women during the antenatal period in India -The Heat in Pregnancy Project (HiP-I) India- Qualitative Study Protocol.",
+       "year": "2026",
+       "journal": "Wellcome open research",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13696479",
+       "doi": "10.3389/fgwh.2026.1825348",
+       "title": "Left to cope alone: how pregnant and postpartum women and their newborns manage extreme heat in coastal Kilifi, Kenya.",
+       "year": "2026",
+       "journal": "Frontiers in global women's health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC5460573",
+       "doi": "10.4103/ijmr.IJMR_603_15",
+       "title": "Community based kangaroo mother care for low birth weight babies: A pilot study.",
+       "year": "2017",
+       "journal": "The Indian journal of medical research",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC10897842",
+       "doi": "10.1136/bmjgh-2023-014230",
+       "title": "Extreme heat, pregnancy and women's well-being in Burkina Faso: an ethnographical study.",
+       "year": "2024",
+       "journal": "BMJ global health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12854206",
+       "doi": "10.12688/wellcomeopenres.24393.2",
+       "title": "Cohort Profile for the Heat in Pregnancy- India (HiP-India) Study.",
+       "year": "2025",
+       "journal": "Wellcome open research",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC10022347",
+       "doi": "10.1371/journal.pgph.0001321",
+       "title": "The supply is there. So why can't pregnant and breastfeeding women in rural India get the COVID-19 vaccine?",
+       "year": "2022",
+       "journal": "PLOS global public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC8320158",
+       "doi": "10.1186/s12884-021-04009-8",
+       "title": "Oral Misoprostol alone versus oral misoprostol followed by oxytocin for labour induction in women with hypertension in pregnancy (MOLI): protocol for a randomised controlled trial.",
+       "year": "2021",
+       "journal": "BMC pregnancy and childbirth",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11917142",
+       "doi": "10.1242/bio.061923",
+       "title": "First person – Pratibha Bhadauriya and Akanksha Onkar.",
+       "year": "2025",
+       "journal": "Biology Open",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC8259116",
+       "doi": "10.1186/s12936-021-03837-5",
+       "title": "Ownership and utilization of bed nets and reasons for use or non-use of bed nets among community members at risk of malaria along the Thai-Myanmar border.",
+       "year": "2021",
+       "journal": "Malaria journal",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13582530",
+       "doi": "10.3389/fpubh.2026.1846043",
+       "title": "They are all inter-related, like a cycle: an exploratory qualitative study of climate change, chronic stressors and mental health among displaced populations on the Thailand-Myanmar border.",
+       "year": "2026",
+       "journal": "Frontiers in public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13670609",
+       "doi": "10.1186/s12992-026-01235-7",
+       "title": "Global systematic review of how climate change degrades the wellbeing and health of Indigenous children.",
+       "year": "2026",
+       "journal": "Globalization and health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13681778",
+       "doi": "10.1186/s12884-026-09679-w",
+       "title": "Prevention and management of postpartum hemorrhage and hypertensive disorders of pregnancy: results from a 31-country rapid assessment.",
+       "year": "2026",
+       "journal": "BMC pregnancy and childbirth",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "women",
+     "name": "pregnant women heat India qualitative",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat pregnant women heat India qualitative",
+     "filters": "none",
+     "hits": 14196,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/fpubh.2022.785254",
+       "url": "https://doi.org/10.3389/fpubh.2022.785254",
+       "title": "The Challenges of Working in the Heat Whilst Pregnant: Insights From Gambian Women Farmers in the Face of Climate Change",
+       "year": 2022,
+       "journal": "Frontiers in Public Health",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpsyt.2023.1203835",
+       "url": "https://doi.org/10.3389/fpsyt.2023.1203835",
+       "title": "Community-based counselling programme for pregnant women with alcohol problems in Cape Town, South Africa: a qualitative study of the views of pregnant women and healthcare professionals",
+       "year": 2023,
+       "journal": "Frontiers in Psychiatry",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fnut.2023.1185696",
+       "url": "https://doi.org/10.3389/fnut.2023.1185696",
+       "title": "Opportunities and barriers for maternal nutrition behavior change: an in-depth qualitative analysis of pregnant women and their families in Uttar Pradesh, India",
+       "year": 2023,
+       "journal": "Frontiers in Nutrition",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frsc.2023.1084573",
+       "url": "https://doi.org/10.3389/frsc.2023.1084573",
+       "title": "Two decades of nighttime surface urban heat island intensity analysis over nine major populated cities of India and implications for heat stress",
+       "year": 2023,
+       "journal": "Frontiers in Sustainable Cities",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fgwh.2026.1825348",
+       "url": "https://doi.org/10.3389/fgwh.2026.1825348",
+       "title": "Left to cope alone: how pregnant and postpartum women and their newborns manage extreme heat in coastal Kilifi, Kenya",
+       "year": 2026,
+       "journal": "Frontiers in Global Women's Health",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fclim.2026.1679941",
+       "url": "https://doi.org/10.3389/fclim.2026.1679941",
+       "title": "Assessing climate change impacts on heat waves and heat index: a case study of Uttar Pradesh, India",
+       "year": 2026,
+       "journal": "Frontiers in Climate",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fgwh.2025.1558231",
+       "url": "https://doi.org/10.3389/fgwh.2025.1558231",
+       "title": "Perceptions of mindfulness to pregnant women with gestational diabetes: an exploratory qualitative Portuguese study",
+       "year": 2025,
+       "journal": "Frontiers in Global Women's Health",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpsyg.2023.1110116",
+       "url": "https://doi.org/10.3389/fpsyg.2023.1110116",
+       "title": "Why do pregnant women with fear of birth prefer vaginal birth? A qualitative study in China",
+       "year": 2023,
+       "journal": "Frontiers in Psychology",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "women",
+     "name": "women workers heat India",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR heatwave[tiab] OR \"heat wave\"[tiab] OR \"hot weather\"[tiab] OR summer[tiab]) AND (women[tiab] OR female[tiab]) AND (workers[tiab] OR labourers[tiab] OR vendors[tiab] OR \"brick\"[tiab]) AND India) AND \"open access\"[filter]",
+     "filters": "none (all years)",
+     "hits": 50,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC3914028",
+       "doi": "10.3402/gha.v7.21923",
+       "title": "Effects of occupational heat exposure on female brick workers in West Bengal, India.",
+       "year": "2014",
+       "journal": "Global health action",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC4765254",
+       "doi": "10.4103/0019-5278.174002",
+       "title": "Perceived heat stress and health effects on construction workers.",
+       "year": "2015",
+       "journal": "Indian journal of occupational and environmental medicine",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13285726",
+       "doi": "10.1093/annweh/wxag048",
+       "title": "Occupational heat stress among female agricultural workers in the Jordan Valley, Palestine.",
+       "year": "2026",
+       "journal": "Annals of work exposures and health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12991406",
+       "doi": "10.35371/aoem.2026.38.e3",
+       "title": "Impacts of heat on sleep quality among heat-exposed workers: a systematic review.",
+       "year": "2026",
+       "journal": "Annals of occupational and environmental medicine",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12797478",
+       "doi": "10.1186/s12913-025-13855-7",
+       "title": "Toward inclusive primary health care: understanding health needs of women in India's informal economy through a socioecological framework.",
+       "year": "2025",
+       "journal": "BMC health services research",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11111142",
+       "doi": "10.4103/ijoem.ijoem_320_21",
+       "title": "Climate Change and Occupational Heat Strain Among Women Workers: A Systematic Review.",
+       "year": "2024",
+       "journal": "Indian journal of occupational and environmental medicine",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC5664643",
+       "doi": "10.3390/ijerph14101142",
+       "title": "Sun Exposure, Sun-Related Symptoms, and Sun Protection Practices in an African Informal Traditional Medicines Market.",
+       "year": "2017",
+       "journal": "International journal of environmental research and public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC5025522",
+       "doi": "10.3402/gha.v9.31945",
+       "title": "Heat stress and inadequate sanitary facilities at workplaces - an occupational health concern for women?",
+       "year": "2016",
+       "journal": "Global health action",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12448058",
+       "doi": "10.1016/j.joclim.2024.100408",
+       "title": "A work and off-work evaluation of female workers' heat and particulate matter exposures and kidney health in Guatemala.",
+       "year": "2025",
+       "journal": "The journal of climate change and health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11583663",
+       "doi": "10.1186/s12889-024-20744-x",
+       "title": "Heat exposure and productivity loss among construction workers: a meta-analysis.",
+       "year": "2024",
+       "journal": "BMC public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13125996",
+       "doi": "10.12688/wellcomeopenres.25507.2",
+       "title": "To gain insights into heat adaptations among women during the antenatal period in India -The Heat in Pregnancy Project (HiP-I) India- Qualitative Study Protocol.",
+       "year": "2026",
+       "journal": "Wellcome open research",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12023358",
+       "doi": "10.1186/s12889-025-22787-0",
+       "title": "Perceived impact of heat stress on health and productivity of tropical female garment workers- a comparison between cool and hot months.",
+       "year": "2025",
+       "journal": "BMC public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12448059",
+       "doi": "10.3390/atmos15101175",
+       "title": "Concurrent Particulate Matter and Heat Exposure in Working and Non-working Women in Rural Guatemala.",
+       "year": "2024",
+       "journal": "Atmosphere",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC8834922",
+       "doi": "10.3390/ijerph19031905",
+       "title": "Heat Strain and Use of Heat Mitigation Strategies among COVID-19 Healthcare Workers Wearing Personal Protective Equipment-A Retrospective Study.",
+       "year": "2022",
+       "journal": "International journal of environmental research and public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13007072",
+       "doi": "10.1136/bmjopen-2025-115295",
+       "title": "Experiences of heat stress and adapting practices among farmworkers in northwest Nicaragua: a qualitative study.",
+       "year": "2026",
+       "journal": "BMJ open",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11210127",
+       "doi": "10.1186/s12889-024-19212-3",
+       "title": "Climate change and heat stress resilient outdoor workers: findings from systematic literature review.",
+       "year": "2024",
+       "journal": "BMC public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11655324",
+       "doi": "10.3389/fpubh.2024.1505331",
+       "title": "Occupational injuries among healthcare workers: a nationwide study in Turkey.",
+       "year": "2024",
+       "journal": "Frontiers in public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13687249",
+       "doi": "10.1007/s40572-026-00567-1",
+       "title": "Trends in Occupational Heat-Health Research in Low-and Middle-Income Countries: A Mapping Review.",
+       "year": "2026",
+       "journal": "Current environmental health reports",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11703974",
+       "doi": "10.3389/fgwh.2024.1497686",
+       "title": "Suitability, acceptability, feasibility of modern menstrual methods: a qualitative study in Coimbatore district, Tamil Nadu, India.",
+       "year": "2024",
+       "journal": "Frontiers in global women's health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12779733",
+       "doi": "10.1007/s40572-025-00520-8",
+       "title": "An Umbrella Review of Systematic Reviews and Meta-Analyses on Occupational Heat Exposure, Health Risks, and Productivity Losses Globally.",
+       "year": "2026",
+       "journal": "Current environmental health reports",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11142675",
+       "doi": "10.1371/journal.pone.0303993",
+       "title": "Influence of COVID-19 on female sex workers in Dar es Salaam, Tanzania: A mixed-methods analysis.",
+       "year": "2024",
+       "journal": "PloS one",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11773483",
+       "doi": "10.1016/j.dialog.2024.100203",
+       "title": "Impact of Heat on Human and Animal Health in India: A Landscape Review.",
+       "year": "2025",
+       "journal": "Dialogues in health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12382208",
+       "doi": "10.1186/s12889-025-24373-w",
+       "title": "Burden of heat stress on residual work capacity among farmers living with chronic HIV in Siaya county, Kenya: a longitudinal observational study protocol.",
+       "year": "2025",
+       "journal": "BMC public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC3733030",
+       "doi": null,
+       "title": "Validation of a questionnaire for heat strain evaluation in women workers.",
+       "year": "2013",
+       "journal": "International journal of preventive medicine",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12170321",
+       "doi": "10.3389/fphys.2025.1507398",
+       "title": "Mapping the evidence on the impact of heat stress on exercise and work performance in females: a scoping review.",
+       "year": "2025",
+       "journal": "Frontiers in physiology",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "women",
+     "name": "women workers heat India",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat women workers heat India",
+     "filters": "none",
+     "hits": 12575,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/frsc.2023.1084573",
+       "url": "https://doi.org/10.3389/frsc.2023.1084573",
+       "title": "Two decades of nighttime surface urban heat island intensity analysis over nine major populated cities of India and implications for heat stress",
+       "year": 2023,
+       "journal": "Frontiers in Sustainable Cities",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fclim.2026.1679941",
+       "url": "https://doi.org/10.3389/fclim.2026.1679941",
+       "title": "Assessing climate change impacts on heat waves and heat index: a case study of Uttar Pradesh, India",
+       "year": 2026,
+       "journal": "Frontiers in Climate",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpubh.2026.1925435",
+       "url": "https://doi.org/10.3389/fpubh.2026.1925435",
+       "title": "Heat-health warning systems for outdoor workers: recent advances, implementation gaps, and future priorities",
+       "year": 2026,
+       "journal": "Frontiers in Public Health",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpubh.2024.1484975",
+       "url": "https://doi.org/10.3389/fpubh.2024.1484975",
+       "title": "Boiling point: the health risks of heat protection restrictions for agriculture and construction workers",
+       "year": 2024,
+       "journal": "Frontiers in Public Health",
+       "oa": true
+      },
+      {
+       "doi": "10.1080/09674845.2007.11732761",
+       "url": "https://doi.org/10.1080/09674845.2007.11732761",
+       "title": "Seroprevalence of antibodies to conserved regions of <i>Chlamydia trachomatis</i> heat shock proteins60 and 10 in women in India",
+       "year": 2007,
+       "journal": "British Journal of Biomedical Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fped.2026.1895976",
+       "url": "https://doi.org/10.3389/fped.2026.1895976",
+       "title": "Shaping the discourse on rehydrating children in heat stress: expositions from India",
+       "year": 2026,
+       "journal": "Frontiers in Pediatrics",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpubh.2024.1477186",
+       "url": "https://doi.org/10.3389/fpubh.2024.1477186",
+       "title": "Effectiveness of heat stress interventions among outdoor workers: a protocol paper",
+       "year": 2024,
+       "journal": "Frontiers in Public Health",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsoc.2026.1882363",
+       "url": "https://doi.org/10.3389/fsoc.2026.1882363",
+       "title": "Women workers’ labour market engagement and financial autonomy: the mediating role of government initiatives in Kerala, India",
+       "year": 2026,
+       "journal": "Frontiers in Sociology",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "older",
+     "name": "older people heat India",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR heatwave[tiab] OR \"heat wave\"[tiab] OR \"hot weather\"[tiab] OR summer[tiab]) AND (elderly[tiab] OR \"older adults\"[tiab] OR \"older people\"[tiab] OR aged[tiab]) AND (coping[tiab] OR adaptation[tiab] OR practices[tiab]) AND India) AND \"open access\"[filter]",
+     "filters": "none (all years)",
+     "hits": 64,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC9675182",
+       "doi": "10.1186/s12940-022-00921-4",
+       "title": "An analysis of past and future heatwaves based on a heat-associated mortality threshold: towards a heat health warning system.",
+       "year": "2022",
+       "journal": "Environmental health : a global access science source",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12652248",
+       "doi": "10.1126/sciadv.ady7379",
+       "title": "Escalated heatwave mortality risk in sub-Saharan Africa under recent warming trend.",
+       "year": "2025",
+       "journal": "Science advances",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC9564637",
+       "doi": "10.3390/ijerph191912446",
+       "title": "Heat Exposure, Heat-Related Symptoms and Coping Strategies among Elderly Residents of Urban Slums and Rural Vilages in West Bengal, India.",
+       "year": "2022",
+       "journal": "International journal of environmental research and public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC7038119",
+       "doi": "10.3390/ijerph17030874",
+       "title": "Predictors Associated with Health-Related Heat Risk Perception of Urban Citizens in Germany.",
+       "year": "2020",
+       "journal": "International journal of environmental research and public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11078460",
+       "doi": "10.4103/jehp.jehp_134_23",
+       "title": "The practices of heat adaptation among elderly in Dezful: A qualitative study.",
+       "year": "2024",
+       "journal": "Journal of education and health promotion",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12703895",
+       "doi": "10.1186/s40779-025-00676-2",
+       "title": "National mortality burden attributable to the unprecedented heatwave in 2022 in China.",
+       "year": "2025",
+       "journal": "Military Medical Research",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12617830",
+       "doi": "10.2196/67721",
+       "title": "Effects of Heat Adaptation Behaviors on Resting Heart Rate Response to Summer Temperatures in Older Adults: Wearable Device Panel Study.",
+       "year": "2025",
+       "journal": "JMIR mHealth and uHealth",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC8056477",
+       "doi": "10.1016/j.envres.2021.111153",
+       "title": "COVID-19 and heat waves: New challenges for healthcare systems.",
+       "year": "2021",
+       "journal": "Environmental research",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13570422",
+       "doi": "10.1029/2026GH001914",
+       "title": "Who Can Avoid the Heat? Inter-Individual Differences in 24-hr Heat Exposure Reveal Disparities in Heat Adaptation and Stress.",
+       "year": "2026",
+       "journal": "GeoHealth",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13750366",
+       "doi": "10.1093/gerona/glag239",
+       "title": "Heat stress and coping strategies among older adults in 3 Sunbelt cities in the United States.",
+       "year": "2026",
+       "journal": "The journals of gerontology. Series A, Biological sciences and medical sciences",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11409306",
+       "doi": "10.1136/bmjment-2024-301131",
+       "title": "Suicide deaths associated with climate change-induced heat anomalies in Australia: a time series regression analysis.",
+       "year": "2024",
+       "journal": "BMJ mental health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13007072",
+       "doi": "10.1136/bmjopen-2025-115295",
+       "title": "Experiences of heat stress and adapting practices among farmworkers in northwest Nicaragua: a qualitative study.",
+       "year": "2026",
+       "journal": "BMJ open",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13232824",
+       "doi": "10.1371/journal.pone.0350730",
+       "title": "Winter outdoor thermal comfort of older people with different degrees of frailty: A study in Nanyang city, China's hot-summer and cold-winter region.",
+       "year": "2026",
+       "journal": "PloS one",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12560566",
+       "doi": "10.1186/s12877-025-06467-7",
+       "title": "Exploring effects of greenness and extreme heat exposure on hypertension incidence in elderly Chinese: a national cohort study.",
+       "year": "2025",
+       "journal": "BMC geriatrics",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11832133",
+       "doi": "10.1093/eurpub/ckae203",
+       "title": "Evaluating the socioeconomic benefits of heat-health warning systems.",
+       "year": "2025",
+       "journal": "European journal of public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13184487",
+       "doi": "10.1016/j.joclim.2025.100614",
+       "title": "Towards climate-responsive cities: developing a heat vulnerability index for Jodhpur City, India.",
+       "year": "2026",
+       "journal": "The journal of climate change and health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC8125281",
+       "doi": "10.3390/ijerph18094736",
+       "title": "Heat Emergencies: Perceptions and Practices of Community Members and Emergency Department Healthcare Providers in Karachi, Pakistan: A Qualitative Study.",
+       "year": "2021",
+       "journal": "International journal of environmental research and public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC10002076",
+       "doi": "10.3390/ijerph20054168",
+       "title": "Territory Differences in Adaptation to Heat among Persons Aged 65 Years and Over in Spain (1983-2018).",
+       "year": "2023",
+       "journal": "International journal of environmental research and public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13510599",
+       "doi": "10.1126/sciadv.aeb3232",
+       "title": "Age-specific exposure to human-induced increases in humid heat.",
+       "year": "2026",
+       "journal": "Science advances",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC9890699",
+       "doi": "10.1186/s12873-022-00768-5",
+       "title": "Improvement in the diagnosis and practices of emergency healthcare providers for heat emergencies after HEAT (heat emergency awareness & treatment) an educational intervention: a multicenter quasi-experimental study.",
+       "year": "2023",
+       "journal": "BMC emergency medicine",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12477759",
+       "doi": "10.5527/wjn.v14.i3.107571",
+       "title": "Role of heat shock proteins in renal function and adaptation to heat stress: Implications for global warming.",
+       "year": "2025",
+       "journal": "World journal of nephrology",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11812521",
+       "doi": "10.3389/fpubh.2024.1492523",
+       "title": "The temporal change of heat exposure and adaptation capacity in Chinese adults from 1994 to 2023.",
+       "year": "2024",
+       "journal": "Frontiers in public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13443412",
+       "doi": "10.1192/j.eurpsy.2026.10550",
+       "title": "Culturally Adapting a Transdiagnostic Problem-Solving Intervention for British Bangladeshi Youth: A Qualitative Co-design Study.",
+       "year": "2026",
+       "journal": "European Psychiatry",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11458800",
+       "doi": "10.1038/s41598-024-74821-7",
+       "title": "Association of heat and cold waves with cause-specific mortality in Iran: a systematic review and meta-analysis.",
+       "year": "2024",
+       "journal": "Scientific reports",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC4825484",
+       "doi": "10.5539/gjhs.v6n5p164",
+       "title": "Possible causes of malnutrition in Melghat, a tribal region of Maharashtra, India.",
+       "year": "2014",
+       "journal": "Global journal of health science",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "older",
+     "name": "older people heat India",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat older people heat India",
+     "filters": "none",
+     "hits": 15181,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/frsc.2023.1084573",
+       "url": "https://doi.org/10.3389/frsc.2023.1084573",
+       "title": "Two decades of nighttime surface urban heat island intensity analysis over nine major populated cities of India and implications for heat stress",
+       "year": 2023,
+       "journal": "Frontiers in Sustainable Cities",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fclim.2026.1679941",
+       "url": "https://doi.org/10.3389/fclim.2026.1679941",
+       "title": "Assessing climate change impacts on heat waves and heat index: a case study of Uttar Pradesh, India",
+       "year": 2026,
+       "journal": "Frontiers in Climate",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fnagi.2023.1239656",
+       "url": "https://doi.org/10.3389/fnagi.2023.1239656",
+       "title": "Can exposure to heat attenuate neurodegeneration in older adults with Parkinson's disease?",
+       "year": 2023,
+       "journal": "Frontiers in Aging Neuroscience",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fped.2026.1895976",
+       "url": "https://doi.org/10.3389/fped.2026.1895976",
+       "title": "Shaping the discourse on rehydrating children in heat stress: expositions from India",
+       "year": 2026,
+       "journal": "Frontiers in Pediatrics",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsoc.2023.1329005",
+       "url": "https://doi.org/10.3389/fsoc.2023.1329005",
+       "title": "“Older people are weak”: perceptions and meanings of ageing and abuse against older people",
+       "year": 2024,
+       "journal": "Frontiers in Sociology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fgene.2025.1736538",
+       "url": "https://doi.org/10.3389/fgene.2025.1736538",
+       "title": "Time-series transcriptomic analysis of flower tissue during heat stress in heat-resilient and heat-sensitive Brassica napus L.",
+       "year": 2026,
+       "journal": "Frontiers in Genetics",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpls.2022.837152",
+       "url": "https://doi.org/10.3389/fpls.2022.837152",
+       "title": "Molecular Bases of Heat Stress Responses in Vegetable Crops With Focusing on Heat Shock Factors and Heat Shock Proteins",
+       "year": 2022,
+       "journal": "Frontiers in Plant Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpls.2015.00999",
+       "url": "https://doi.org/10.3389/fpls.2015.00999",
+       "title": "Multi-Level Interactions Between Heat Shock Factors, Heat Shock Proteins, and the Redox System Regulate Acclimation to Heat",
+       "year": 2015,
+       "journal": "Frontiers in Plant Science",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "slum",
+     "name": "slum heat India",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR heatwave[tiab] OR \"heat wave\"[tiab] OR \"hot weather\"[tiab] OR summer[tiab]) AND (slum[tiab] OR slums[tiab] OR \"informal settlement\"[tiab] OR \"informal settlements\"[tiab] OR \"low-income\"[tiab]) AND India) AND \"open access\"[filter]",
+     "filters": "none (all years)",
+     "hits": 103,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC6950623",
+       "doi": "10.3390/ijerph16245065",
+       "title": "Vulnerability and Adaptation to Extreme Heat in Odisha, India: A Community Based Comparative Study.",
+       "year": "2019",
+       "journal": "International journal of environmental research and public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC9564637",
+       "doi": "10.3390/ijerph191912446",
+       "title": "Heat Exposure, Heat-Related Symptoms and Coping Strategies among Elderly Residents of Urban Slums and Rural Vilages in West Bengal, India.",
+       "year": "2022",
+       "journal": "International journal of environmental research and public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC7227734",
+       "doi": "10.4103/ijoem.IJOEM_120_19",
+       "title": "Combating Climate Change-induced Heat Stress: Assessing Cool Roofs and Its Impact on the Indoor Ambient Temperature of the Households in the Urban Slums of Ahmedabad.",
+       "year": "2020",
+       "journal": "Indian journal of occupational and environmental medicine",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC3717750",
+       "doi": "10.3390/ijerph10062515",
+       "title": "A cross-sectional, randomized cluster sample survey of household vulnerability to extreme heat among slum dwellers in ahmedabad, india.",
+       "year": "2013",
+       "journal": "International journal of environmental research and public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC3599692",
+       "doi": "10.1186/1471-2458-13-173",
+       "title": "The social ecology of water in a Mumbai slum: failures in water quality, quantity, and reliability.",
+       "year": "2013",
+       "journal": "BMC public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC4548419",
+       "doi": "10.4103/0972-5229.162470",
+       "title": "The evaluation and management of heat injuries in an intensive care unit.",
+       "year": "2015",
+       "journal": "Indian journal of critical care medicine : peer-reviewed, official publication of Indian Society of Critical Care Medicine",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC5540495",
+       "doi": "10.1186/s13006-017-0127-8",
+       "title": "Exclusive breastfeeding practices among mothers in urban slum settlements: pooled analysis from three prospective birth cohort studies in South India.",
+       "year": "2017",
+       "journal": "International breastfeeding journal",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11801778",
+       "doi": "10.25259/ijmr_299_24",
+       "title": "Wastewater-based genomic surveillance of SARS-CoV-2 in vulnerable communities in Mumbai.",
+       "year": "2024",
+       "journal": "The Indian journal of medical research",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11445678",
+       "doi": "10.1093/emph/eoae015",
+       "title": "Coping with extreme heat: current exposure and implications for the future.",
+       "year": "2024",
+       "journal": "Evolution, medicine, and public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC8750942",
+       "doi": "10.3390/ijerph19010283",
+       "title": "A Heat Vulnerability Index: Spatial Patterns of Exposure, Sensitivity and Adaptive Capacity for Urbanites of Four Cities of India.",
+       "year": "2021",
+       "journal": "International journal of environmental research and public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11108931",
+       "doi": "10.1007/s00484-024-02650-4",
+       "title": "The effects of extreme heat on human health in tropical Africa.",
+       "year": "2024",
+       "journal": "International journal of biometeorology",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC4024996",
+       "doi": "10.3390/ijerph110403473",
+       "title": "Development and implementation of South Asia's first heat-health action plan in Ahmedabad (Gujarat, India).",
+       "year": "2014",
+       "journal": "International journal of environmental research and public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC7413138",
+       "doi": "10.5334/aogh.2938",
+       "title": "Dwelling Characteristics Influence Indoor Temperature and May Pose Health Threats in LMICs.",
+       "year": "2020",
+       "journal": "Annals of global health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC10859370",
+       "doi": "10.1038/s41598-024-54015-x",
+       "title": "Assessing heatwave effects on disabled persons in South Korea.",
+       "year": "2024",
+       "journal": "Scientific reports",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12394523",
+       "doi": "10.3389/fmicb.2025.1637369",
+       "title": "Epidemiology of enterotoxigenic Escherichia coli among children under five years in Kenya's urban informal settlement.",
+       "year": "2025",
+       "journal": "Frontiers in microbiology",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12103727",
+       "doi": "10.7759/cureus.82963",
+       "title": "Identifying Knowledge Gaps Regarding Heat Stroke Among an Adult Sample in Pune, India: A Descriptive Analysis.",
+       "year": "2025",
+       "journal": "Cureus",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC7616699",
+       "doi": "10.1080/23748834.2020.1800161",
+       "title": "Housing, health and energy: a characterisation of risks and priorities across Delhi's diverse settlements.",
+       "year": "2021",
+       "journal": "Cities & health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC8804631",
+       "doi": "10.1136/bmjgh-2021-006845",
+       "title": "Impact of community education on heat-related health outcomes and heat literacy among low-income communities in Karachi, Pakistan: a randomised controlled trial.",
+       "year": "2022",
+       "journal": "BMJ global health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC7967520",
+       "doi": "10.3390/ijerph18052535",
+       "title": "Thermal Discomfort Levels, Building Design Concepts, and Some Heat Mitigation Strategies in Low-Income Communities of a South Asian City.",
+       "year": "2021",
+       "journal": "International journal of environmental research and public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC5956829",
+       "doi": "10.1186/s12936-018-2342-1",
+       "title": "Microclimate variables of the ambient environment deliver the actual estimates of the extrinsic incubation period of Plasmodium vivax and Plasmodium falciparum: a study from a malaria-endemic urban setting, Chennai in India.",
+       "year": "2018",
+       "journal": "Malaria journal",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12775141",
+       "doi": "10.1038/s41467-025-66868-5",
+       "title": "Persistent river heatwaves are emerging worldwide under climate change.",
+       "year": "2026",
+       "journal": "Nature communications",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12851302",
+       "doi": "10.1016/j.joclim.2023.100277",
+       "title": "Climate change and health of the urban poor: The role of environmental justice.",
+       "year": "2024",
+       "journal": "The journal of climate change and health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11038264",
+       "doi": "10.2478/helm-2024-0009",
+       "title": "Temporal and spatial patterns of Trichuris trichiura eggs: a potential threat to human health in Pakistan.",
+       "year": "2024",
+       "journal": "Helminthologia",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC6539114",
+       "doi": "10.3390/ijerph16091646",
+       "title": "Community-Based Participatory Research and Drug Utilization Research to Improve Childhood Diarrhea Case Management in Ujjain, India: A Cross-Sectional Survey.",
+       "year": "2019",
+       "journal": "International journal of environmental research and public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC8609203",
+       "doi": "10.1016/j.isci.2021.103248",
+       "title": "Chronic heat stress in tropical urban informal settlements.",
+       "year": "2021",
+       "journal": "iScience",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "slum",
+     "name": "slum heat India",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat slum heat India",
+     "filters": "none",
+     "hits": 4386,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/frsc.2023.1084573",
+       "url": "https://doi.org/10.3389/frsc.2023.1084573",
+       "title": "Two decades of nighttime surface urban heat island intensity analysis over nine major populated cities of India and implications for heat stress",
+       "year": 2023,
+       "journal": "Frontiers in Sustainable Cities",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fclim.2026.1679941",
+       "url": "https://doi.org/10.3389/fclim.2026.1679941",
+       "title": "Assessing climate change impacts on heat waves and heat index: a case study of Uttar Pradesh, India",
+       "year": 2026,
+       "journal": "Frontiers in Climate",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fped.2026.1895976",
+       "url": "https://doi.org/10.3389/fped.2026.1895976",
+       "title": "Shaping the discourse on rehydrating children in heat stress: expositions from India",
+       "year": 2026,
+       "journal": "Frontiers in Pediatrics",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fgene.2025.1736538",
+       "url": "https://doi.org/10.3389/fgene.2025.1736538",
+       "title": "Time-series transcriptomic analysis of flower tissue during heat stress in heat-resilient and heat-sensitive Brassica napus L.",
+       "year": 2026,
+       "journal": "Frontiers in Genetics",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpls.2022.837152",
+       "url": "https://doi.org/10.3389/fpls.2022.837152",
+       "title": "Molecular Bases of Heat Stress Responses in Vegetable Crops With Focusing on Heat Shock Factors and Heat Shock Proteins",
+       "year": 2022,
+       "journal": "Frontiers in Plant Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpls.2015.00999",
+       "url": "https://doi.org/10.3389/fpls.2015.00999",
+       "title": "Multi-Level Interactions Between Heat Shock Factors, Heat Shock Proteins, and the Redox System Regulate Acclimation to Heat",
+       "year": 2015,
+       "journal": "Frontiers in Plant Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fncel.2020.612480",
+       "url": "https://doi.org/10.3389/fncel.2020.612480",
+       "title": "Beyond Neuronal Heat Sensing: Diversity of TRPV1 Heat-Capsaicin Receptor-Channel Functions",
+       "year": 2021,
+       "journal": "Frontiers in Cellular Neuroscience",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenrg.2021.771900",
+       "url": "https://doi.org/10.3389/fenrg.2021.771900",
+       "title": "Transient Heat Transfer Characteristics of Twisted Structure Heated by Exponential Heat Flux",
+       "year": 2021,
+       "journal": "Frontiers in Energy Research",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "slum",
+     "name": "housing heat low-income India",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR heatwave[tiab] OR \"heat wave\"[tiab] OR \"hot weather\"[tiab] OR summer[tiab]) AND (housing[tiab] OR roof[tiab] OR \"tin\"[tiab] OR \"indoor temperature\"[tiab]) AND (slum[tiab] OR \"low-income\"[tiab] OR \"informal\"[tiab]) AND India) AND \"open access\"[filter]",
+     "filters": "none (all years)",
+     "hits": 12,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC7227734",
+       "doi": "10.4103/ijoem.IJOEM_120_19",
+       "title": "Combating Climate Change-induced Heat Stress: Assessing Cool Roofs and Its Impact on the Indoor Ambient Temperature of the Households in the Urban Slums of Ahmedabad.",
+       "year": "2020",
+       "journal": "Indian journal of occupational and environmental medicine",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC7616699",
+       "doi": "10.1080/23748834.2020.1800161",
+       "title": "Housing, health and energy: a characterisation of risks and priorities across Delhi's diverse settlements.",
+       "year": "2021",
+       "journal": "Cities & health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11445678",
+       "doi": "10.1093/emph/eoae015",
+       "title": "Coping with extreme heat: current exposure and implications for the future.",
+       "year": "2024",
+       "journal": "Evolution, medicine, and public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13484278",
+       "doi": "10.3389/fclim.2026.1873846",
+       "title": "\"The heat really troubles us\": community perspectives on a cool roof intervention, Umlazi, KwaZulu-Natal, South Africa.",
+       "year": "2026",
+       "journal": "Frontiers in climate",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC7618560",
+       "doi": "10.1016/j.lanplh.2025.101317",
+       "title": "Sustainable cooling strategies for workers in the ready-made garment factory industry in Bangladesh under simulated extreme heat: a randomised crossover trial.",
+       "year": "2025",
+       "journal": "The Lancet. Planetary health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12063451",
+       "doi": "10.1186/s12889-025-22757-6",
+       "title": "Heat Adaptation Benefits for Vulnerable groups In Africa (HABVIA): a study protocol for a controlled clinical heat adaptation trial.",
+       "year": "2025",
+       "journal": "BMC public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13536121",
+       "doi": "10.1136/bmjopen-2026-121448",
+       "title": "Structural heat adaptation and education in a rural setting of Pakistan: protocol for a randomised controlled trial.",
+       "year": "2026",
+       "journal": "BMJ open",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12382116",
+       "doi": "10.1186/s12889-025-23806-w",
+       "title": "Acceptability of cool roofs: a qualitative study in Nouna, Burkina Faso.",
+       "year": "2025",
+       "journal": "BMC public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12991406",
+       "doi": "10.35371/aoem.2026.38.e3",
+       "title": "Impacts of heat on sleep quality among heat-exposed workers: a systematic review.",
+       "year": "2026",
+       "journal": "Annals of occupational and environmental medicine",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC6651653",
+       "doi": "10.3390/ijerph16132373",
+       "title": "Building Vulnerability in a Changing Climate: Indoor Temperature Exposures and Health Outcomes in Older Adults Living in Public Housing during an Extreme Heat Event in Cambridge, MA.",
+       "year": "2019",
+       "journal": "International journal of environmental research and public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13389746",
+       "doi": "10.1088/2752-5309/ae87bf",
+       "title": "Effectiveness and feasibility of residential passive heat adaptation interventions on reducing indoor temperature in low-income communities in Africa: a systematic review.",
+       "year": "2026",
+       "journal": "Environmental research, health : ERH",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC9184534",
+       "doi": "10.1038/s41597-022-01314-5",
+       "title": "Indoor heat measurement data from low-income households in rural and urban South Asia.",
+       "year": "2022",
+       "journal": "Scientific data",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "slum",
+     "name": "housing heat low-income India",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat housing heat low-income India",
+     "filters": "none",
+     "hits": 14551,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/fmats.2021.697380",
+       "url": "https://doi.org/10.3389/fmats.2021.697380",
+       "title": "Influence and Mechanism Research of Hydration Heat Inhibitor on Low-Heat Portland Cement",
+       "year": 2021,
+       "journal": "Frontiers in Materials",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frsc.2023.1084573",
+       "url": "https://doi.org/10.3389/frsc.2023.1084573",
+       "title": "Two decades of nighttime surface urban heat island intensity analysis over nine major populated cities of India and implications for heat stress",
+       "year": 2023,
+       "journal": "Frontiers in Sustainable Cities",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fclim.2026.1679941",
+       "url": "https://doi.org/10.3389/fclim.2026.1679941",
+       "title": "Assessing climate change impacts on heat waves and heat index: a case study of Uttar Pradesh, India",
+       "year": 2026,
+       "journal": "Frontiers in Climate",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fbuil.2022.870240",
+       "url": "https://doi.org/10.3389/fbuil.2022.870240",
+       "title": "Assessing the public attitude toward low-income housing; (case study: Small- and medium-density cities of Iran)",
+       "year": 2022,
+       "journal": "Frontiers in Built Environment",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frsc.2024.1244187",
+       "url": "https://doi.org/10.3389/frsc.2024.1244187",
+       "title": "A triple whammy: how urban heat, housing unaffordability and disadvantage affect urban spatial resilience",
+       "year": 2024,
+       "journal": "Frontiers in Sustainable Cities",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenrg.2023.1236436",
+       "url": "https://doi.org/10.3389/fenrg.2023.1236436",
+       "title": "Thermodynamic analysis of mechanical booster pump-assisted sorption thermochemical heat transformer driven by low-grade heat for building applications",
+       "year": 2023,
+       "journal": "Frontiers in Energy Research",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frsc.2025.1468371",
+       "url": "https://doi.org/10.3389/frsc.2025.1468371",
+       "title": "“No place like home”: the plight of low-income earners in accessing housing subsidies in New Brighton, Gqeberha, South Africa",
+       "year": 2025,
+       "journal": "Frontiers in Sustainable Cities",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fped.2026.1895976",
+       "url": "https://doi.org/10.3389/fped.2026.1895976",
+       "title": "Shaping the discourse on rehydrating children in heat stress: expositions from India",
+       "year": 2026,
+       "journal": "Frontiers in Pediatrics",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "states",
+     "name": "Tamil Nadu heat women",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR heatwave[tiab] OR \"heat wave\"[tiab] OR \"hot weather\"[tiab] OR summer[tiab]) AND (\"Tamil Nadu\"[tiab] OR Chennai[tiab]) AND (women[tiab] OR coping[tiab] OR workers[tiab])) AND \"open access\"[filter]",
+     "filters": "none (all years)",
+     "hits": 14,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC5854725",
+       "doi": "10.1007/s00484-017-1476-0",
+       "title": "Climate change-induced heat risks for migrant populations working at brick kilns in India: a transdisciplinary approach.",
+       "year": "2018",
+       "journal": "International journal of biometeorology",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC4221496",
+       "doi": "10.3402/gha.v7.25283",
+       "title": "Occupational heat stress and associated productivity loss estimation using the PHS model (ISO 7933): a case study from workplaces in Chennai, India.",
+       "year": "2014",
+       "journal": "Global health action",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC2799256",
+       "doi": "10.3402/gha.v2i0.2060",
+       "title": "Work-related heat stress concerns in automotive industries: a case study from Chennai, India.",
+       "year": "2009",
+       "journal": "Global health action",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC6176705",
+       "doi": "10.4103/ijoem.IJOEM_51_18",
+       "title": "Evaluation of Heat Stress in Construction Site of Metro Rail in Chennai.",
+       "year": "2018",
+       "journal": "Indian journal of occupational and environmental medicine",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC2997729",
+       "doi": "10.3402/gha.v3i0.5635",
+       "title": "Case studies on heat stress related perceptions in different industrial sectors in southern India.",
+       "year": "2010",
+       "journal": "Global health action",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13310833",
+       "doi": "10.1186/s12982-026-02430-y",
+       "title": "Assessment of food safety knowledge and hygiene practices among poultry butchers in Chennai and its public health implications.",
+       "year": "2026",
+       "journal": "Discover public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11703974",
+       "doi": "10.3389/fgwh.2024.1497686",
+       "title": "Suitability, acceptability, feasibility of modern menstrual methods: a qualitative study in Coimbatore district, Tamil Nadu, India.",
+       "year": "2024",
+       "journal": "Frontiers in global women's health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13440180",
+       "doi": "10.1186/s12889-026-27397-y",
+       "title": "High heat exposure and climate anxiety among rural women in Tamil Nadu: health and social impacts.",
+       "year": "2026",
+       "journal": "BMC public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13139379",
+       "doi": "10.1038/s41598-026-41807-6",
+       "title": "Quantifying the impact of heat stress on labour productivity in outdoor workplaces in Southern India amid a changing climate.",
+       "year": "2026",
+       "journal": "Scientific reports",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13595756",
+       "doi": "10.1186/s12884-026-09318-4",
+       "title": "Comparing the health implications of heat exposure in pregnant women in rural and urban Tamil Nadu: An exploratory cohort study.",
+       "year": "2026",
+       "journal": "BMC pregnancy and childbirth",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC10785747",
+       "doi": "10.1021/acs.est.3c03461",
+       "title": "Heat Exposure among Adult Women in Rural Tamil Nadu, India.",
+       "year": "2024",
+       "journal": "Environmental science & technology",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12597305",
+       "doi": "10.1016/j.lansea.2025.100683",
+       "title": "CKDu-AGRI Study-a population-based cross-sectional study of chronic kidney disease and chronic kidney disease of unknown aetiology among agricultural workers in Tamil Nadu, India.",
+       "year": "2025",
+       "journal": "The Lancet regional health. Southeast Asia",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC10696875",
+       "doi": "10.1186/s12889-023-17231-0",
+       "title": "Gender-specific inequalities in coverage of Publicly Funded Health Insurance Schemes in Southern States of India: evidence from National Family Health Surveys.",
+       "year": "2023",
+       "journal": "BMC public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC5493079",
+       "doi": "10.1186/s13054-016-1208-6",
+       "title": "36th International Symposium on Intensive Care and Emergency Medicine : Brussels, Belgium. 15-18 March 2016.",
+       "year": "2016",
+       "journal": "Critical care (London, England)",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "states",
+     "name": "Tamil Nadu heat women",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat Tamil Nadu heat women",
+     "filters": "none",
+     "hits": 9059,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/feart.2021.663198",
+       "url": "https://doi.org/10.3389/feart.2021.663198",
+       "title": "Intersectoral Competition for Water Between Users and Uses in Tamil Nadu-India",
+       "year": 2021,
+       "journal": "Frontiers in Earth Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frsc.2026.1985565",
+       "url": "https://doi.org/10.3389/frsc.2026.1985565",
+       "title": "Electric vehicle growth in Tamil Nadu: beyond major urban centers",
+       "year": 2026,
+       "journal": "Frontiers in Sustainable Cities",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpubh.2022.966490",
+       "url": "https://doi.org/10.3389/fpubh.2022.966490",
+       "title": "Blocked by Gender: Disparities in COVID19 infection detection in Tamil Nadu, India",
+       "year": 2022,
+       "journal": "Frontiers in Public Health",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frsut.2025.1498749",
+       "url": "https://doi.org/10.3389/frsut.2025.1498749",
+       "title": "Exploring the supply side dynamics of agritourism in Tamil Nadu",
+       "year": 2025,
+       "journal": "Frontiers in Sustainable Tourism",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frwa.2025.1598238",
+       "url": "https://doi.org/10.3389/frwa.2025.1598238",
+       "title": "Interdependence of temperature and land use on water quality in urban lakes, Vellore, Tamil Nadu, India",
+       "year": 2025,
+       "journal": "Frontiers in Water",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/feduc.2026.1838734",
+       "url": "https://doi.org/10.3389/feduc.2026.1838734",
+       "title": "Project-based language learning: impact among engineering college students in rural south Tamil Nadu, India",
+       "year": 2026,
+       "journal": "Frontiers in Education",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmed.2026.1864106",
+       "url": "https://doi.org/10.3389/fmed.2026.1864106",
+       "title": "Genomic risk profiling in advanced maternal age: a Tamil Nadu prenatal study",
+       "year": 2026,
+       "journal": "Frontiers in Medicine",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmars.2026.1943975",
+       "url": "https://doi.org/10.3389/fmars.2026.1943975",
+       "title": "Environmental radioactivity in marine food webs of the Tamil Nadu coast: sources, transfer pathways and radiological implications",
+       "year": 2026,
+       "journal": "Frontiers in Marine Science",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "states",
+     "name": "Kerala heat",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR heatwave[tiab] OR \"heat wave\"[tiab] OR \"hot weather\"[tiab] OR summer[tiab]) AND (Kerala[tiab]) AND (coping[tiab] OR workers[tiab] OR women[tiab] OR adaptation[tiab])) AND \"open access\"[filter]",
+     "filters": "none (all years)",
+     "hits": 4,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC13013435",
+       "doi": "10.3389/fpubh.2026.1781213",
+       "title": "Job specific health status of workers in ayurvedic pharmaceutical manufacturing units across Kerala: a cross-sectional study.",
+       "year": "2026",
+       "journal": "Frontiers in public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC10696875",
+       "doi": "10.1186/s12889-023-17231-0",
+       "title": "Gender-specific inequalities in coverage of Publicly Funded Health Insurance Schemes in Southern States of India: evidence from National Family Health Surveys.",
+       "year": "2023",
+       "journal": "BMC public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12674474",
+       "doi": "10.4103/ijt.ijt_34_24",
+       "title": "Rightly Said Hair Heat Disease!",
+       "year": "2025",
+       "journal": "International journal of trichology",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC8592055",
+       "doi": "10.1088/1748-9326/ac3288",
+       "title": "Regional disparities and seasonal differences in climate risk to rice labour.",
+       "year": "2021",
+       "journal": "Environmental research letters : ERL [Web site]",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "states",
+     "name": "Kerala heat",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat Kerala heat",
+     "filters": "none",
+     "hits": 2634,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/fgene.2025.1736538",
+       "url": "https://doi.org/10.3389/fgene.2025.1736538",
+       "title": "Time-series transcriptomic analysis of flower tissue during heat stress in heat-resilient and heat-sensitive Brassica napus L.",
+       "year": 2026,
+       "journal": "Frontiers in Genetics",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpls.2022.837152",
+       "url": "https://doi.org/10.3389/fpls.2022.837152",
+       "title": "Molecular Bases of Heat Stress Responses in Vegetable Crops With Focusing on Heat Shock Factors and Heat Shock Proteins",
+       "year": 2022,
+       "journal": "Frontiers in Plant Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpls.2015.00999",
+       "url": "https://doi.org/10.3389/fpls.2015.00999",
+       "title": "Multi-Level Interactions Between Heat Shock Factors, Heat Shock Proteins, and the Redox System Regulate Acclimation to Heat",
+       "year": 2015,
+       "journal": "Frontiers in Plant Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fncel.2020.612480",
+       "url": "https://doi.org/10.3389/fncel.2020.612480",
+       "title": "Beyond Neuronal Heat Sensing: Diversity of TRPV1 Heat-Capsaicin Receptor-Channel Functions",
+       "year": 2021,
+       "journal": "Frontiers in Cellular Neuroscience",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenrg.2021.771900",
+       "url": "https://doi.org/10.3389/fenrg.2021.771900",
+       "title": "Transient Heat Transfer Characteristics of Twisted Structure Heated by Exponential Heat Flux",
+       "year": 2021,
+       "journal": "Frontiers in Energy Research",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenrg.2024.1430707",
+       "url": "https://doi.org/10.3389/fenrg.2024.1430707",
+       "title": "Heat transfer and system performance of a novel solar ground-source heat-pump system with borehole heat exchangers using a combined parallel and series connection",
+       "year": 2024,
+       "journal": "Frontiers in Energy Research",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fetho.2024.1447637",
+       "url": "https://doi.org/10.3389/fetho.2024.1447637",
+       "title": "Heat-absorbing sexual coloration co-adapts with increased heat tolerance in dragonflies",
+       "year": 2024,
+       "journal": "Frontiers in Ethology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenrg.2023.1213000",
+       "url": "https://doi.org/10.3389/fenrg.2023.1213000",
+       "title": "Multiphysics analysis of heat pipe cooled microreactor core with adjusted heat sink temperature for thermal stress reduction using OpenFOAM coupled with neutronics and heat pipe code",
+       "year": 2023,
+       "journal": "Frontiers in Energy Research",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "states",
+     "name": "Bihar Uttar Pradesh heat",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR heatwave[tiab] OR \"heat wave\"[tiab] OR \"hot weather\"[tiab] OR summer[tiab]) AND (Bihar[tiab] OR \"Uttar Pradesh\"[tiab] OR Lucknow[tiab] OR Patna[tiab]) AND (coping[tiab] OR women[tiab] OR adaptation[tiab] OR workers[tiab])) AND \"open access\"[filter]",
+     "filters": "none (all years)",
+     "hits": 5,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC4752274",
+       "doi": "10.1371/journal.pone.0148641",
+       "title": "Heat and PAHs Emissions in Indoor Kitchen Air and Its Impact on Kidney Dysfunctions among Kitchen Workers in Lucknow, North India.",
+       "year": "2016",
+       "journal": "PloS one",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12271325",
+       "doi": "10.1038/s41598-025-08738-0",
+       "title": "Association of Post Kala-Azar Dermal Leishmaniasis pathogenesis with prolonged sunlight (ultraviolet radiations) exposure in VL endemic population of Bihar.",
+       "year": "2025",
+       "journal": "Scientific reports",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC8818295",
+       "doi": "10.7189/jogh.12.04008",
+       "title": "Early life migration and undernutrition among circular migrant children: An observational study in the brick kilns of Bihar, India.",
+       "year": "2022",
+       "journal": "Journal of global health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC7729832",
+       "doi": "10.1016/j.crm.2019.01.001",
+       "title": "Adoption of potato varieties and their role for climate change adaptation in India.",
+       "year": "2019",
+       "journal": "Climate risk management",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11886071",
+       "doi": "10.5005/jaypee-journals-10071-24667.121",
+       "title": "Use of Immunomodulator (Mycobacterium W) in Sepsis: A Pilot Study.",
+       "year": "2024",
+       "journal": "Indian Journal of Critical Care Medicine : Peer-reviewed, Official Publication of Indian Society of Critical Care Medicine",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "states",
+     "name": "Bihar Uttar Pradesh heat",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat Bihar Uttar Pradesh heat",
+     "filters": "none",
+     "hits": 2677,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/fclim.2026.1679941",
+       "url": "https://doi.org/10.3389/fclim.2026.1679941",
+       "title": "Assessing climate change impacts on heat waves and heat index: a case study of Uttar Pradesh, India",
+       "year": 2026,
+       "journal": "Frontiers in Climate",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpara.2026.1892905",
+       "url": "https://doi.org/10.3389/fpara.2026.1892905",
+       "title": "Routine stool microscopy unmasking strongyloidiasis: a case report from Eastern Uttar Pradesh",
+       "year": 2026,
+       "journal": "Frontiers in Parasitology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fonc.2014.00237",
+       "url": "https://doi.org/10.3389/fonc.2014.00237",
+       "title": "Human Resources for Cancer Control in Uttar Pradesh, India: A Case Study for Low and Middle Income Countries",
+       "year": 2014,
+       "journal": "Frontiers in Oncology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenvs.2023.1193979",
+       "url": "https://doi.org/10.3389/fenvs.2023.1193979",
+       "title": "Hydrogeochemical characterization and quality assessment of groundwater resources in the Upper-Doab region of Uttar Pradesh, India",
+       "year": 2023,
+       "journal": "Frontiers in Environmental Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frwa.2025.1694963",
+       "url": "https://doi.org/10.3389/frwa.2025.1694963",
+       "title": "Heavy metal contamination and associated health risk assessment in groundwater of Mirzapur, Uttar Pradesh",
+       "year": 2025,
+       "journal": "Frontiers in Water",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsufs.2025.1685062",
+       "url": "https://doi.org/10.3389/fsufs.2025.1685062",
+       "title": "Reviving indigenous farming knowledge in an input-intensive agriculture system: evidence from Eastern Uttar Pradesh",
+       "year": 2026,
+       "journal": "Frontiers in Sustainable Food Systems",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fagro.2026.1834412",
+       "url": "https://doi.org/10.3389/fagro.2026.1834412",
+       "title": "Evaluation of indigenous and exotic wheat genotypes for tolerance to severe terminal heat stress in the agro-climatic conditions of Bihar",
+       "year": 2026,
+       "journal": "Frontiers in Agronomy",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fgene.2025.1736538",
+       "url": "https://doi.org/10.3389/fgene.2025.1736538",
+       "title": "Time-series transcriptomic analysis of flower tissue during heat stress in heat-resilient and heat-sensitive Brassica napus L.",
+       "year": 2026,
+       "journal": "Frontiers in Genetics",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "states",
+     "name": "Maharashtra Mumbai Nagpur heat",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR heatwave[tiab] OR \"heat wave\"[tiab] OR \"hot weather\"[tiab] OR summer[tiab]) AND (Maharashtra[tiab] OR Mumbai[tiab] OR Nagpur[tiab] OR Pune[tiab]) AND (coping[tiab] OR women[tiab] OR slum[tiab] OR workers[tiab])) AND \"open access\"[filter]",
+     "filters": "none (all years)",
+     "hits": 5,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC12674474",
+       "doi": "10.4103/ijt.ijt_34_24",
+       "title": "Rightly Said Hair Heat Disease!",
+       "year": "2025",
+       "journal": "International journal of trichology",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC3599692",
+       "doi": "10.1186/1471-2458-13-173",
+       "title": "The social ecology of water in a Mumbai slum: failures in water quality, quantity, and reliability.",
+       "year": "2013",
+       "journal": "BMC public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC9184534",
+       "doi": "10.1038/s41597-022-01314-5",
+       "title": "Indoor heat measurement data from low-income households in rural and urban South Asia.",
+       "year": "2022",
+       "journal": "Scientific data",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC10101365",
+       "doi": "10.4103/ijmr.IJMR_707_19",
+       "title": "Scrub typhus in urban areas of Wardha district in central India.",
+       "year": "2022",
+       "journal": "The Indian journal of medical research",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC5460573",
+       "doi": "10.4103/ijmr.IJMR_603_15",
+       "title": "Community based kangaroo mother care for low birth weight babies: A pilot study.",
+       "year": "2017",
+       "journal": "The Indian journal of medical research",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "states",
+     "name": "Maharashtra Mumbai Nagpur heat",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat Maharashtra Mumbai Nagpur heat",
+     "filters": "none",
+     "hits": 2644,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/fgene.2025.1736538",
+       "url": "https://doi.org/10.3389/fgene.2025.1736538",
+       "title": "Time-series transcriptomic analysis of flower tissue during heat stress in heat-resilient and heat-sensitive Brassica napus L.",
+       "year": 2026,
+       "journal": "Frontiers in Genetics",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpls.2022.837152",
+       "url": "https://doi.org/10.3389/fpls.2022.837152",
+       "title": "Molecular Bases of Heat Stress Responses in Vegetable Crops With Focusing on Heat Shock Factors and Heat Shock Proteins",
+       "year": 2022,
+       "journal": "Frontiers in Plant Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpls.2015.00999",
+       "url": "https://doi.org/10.3389/fpls.2015.00999",
+       "title": "Multi-Level Interactions Between Heat Shock Factors, Heat Shock Proteins, and the Redox System Regulate Acclimation to Heat",
+       "year": 2015,
+       "journal": "Frontiers in Plant Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fncel.2020.612480",
+       "url": "https://doi.org/10.3389/fncel.2020.612480",
+       "title": "Beyond Neuronal Heat Sensing: Diversity of TRPV1 Heat-Capsaicin Receptor-Channel Functions",
+       "year": 2021,
+       "journal": "Frontiers in Cellular Neuroscience",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenrg.2021.771900",
+       "url": "https://doi.org/10.3389/fenrg.2021.771900",
+       "title": "Transient Heat Transfer Characteristics of Twisted Structure Heated by Exponential Heat Flux",
+       "year": 2021,
+       "journal": "Frontiers in Energy Research",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenrg.2024.1430707",
+       "url": "https://doi.org/10.3389/fenrg.2024.1430707",
+       "title": "Heat transfer and system performance of a novel solar ground-source heat-pump system with borehole heat exchangers using a combined parallel and series connection",
+       "year": 2024,
+       "journal": "Frontiers in Energy Research",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fetho.2024.1447637",
+       "url": "https://doi.org/10.3389/fetho.2024.1447637",
+       "title": "Heat-absorbing sexual coloration co-adapts with increased heat tolerance in dragonflies",
+       "year": 2024,
+       "journal": "Frontiers in Ethology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenrg.2023.1213000",
+       "url": "https://doi.org/10.3389/fenrg.2023.1213000",
+       "title": "Multiphysics analysis of heat pipe cooled microreactor core with adjusted heat sink temperature for thermal stress reduction using OpenFOAM coupled with neutronics and heat pipe code",
+       "year": 2023,
+       "journal": "Frontiers in Energy Research",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "states",
+     "name": "Andhra Pradesh heat",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR heatwave[tiab] OR \"heat wave\"[tiab] OR \"hot weather\"[tiab] OR summer[tiab]) AND (\"Andhra Pradesh\"[tiab] OR Visakhapatnam[tiab] OR Vijayawada[tiab]) AND (coping[tiab] OR women[tiab] OR workers[tiab])) AND \"open access\"[filter]",
+     "filters": "none (all years)",
+     "hits": 4,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC12922234",
+       "doi": "10.3389/fpubh.2026.1688663",
+       "title": "Overcoming data collection challenges in rural settings by community engagement initiatives: reflections from the research team.",
+       "year": "2026",
+       "journal": "Frontiers in public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13331097",
+       "doi": "10.1136/bmjph-2025-004475",
+       "title": "Building heat resilience through district-wide training of frontline health workers in India: a pre-post evaluation of the climate care champions programme in Ananthapuramu district.",
+       "year": "2026",
+       "journal": "BMJ public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC10696875",
+       "doi": "10.1186/s12889-023-17231-0",
+       "title": "Gender-specific inequalities in coverage of Publicly Funded Health Insurance Schemes in Southern States of India: evidence from National Family Health Surveys.",
+       "year": "2023",
+       "journal": "BMC public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC6695815",
+       "doi": "10.3390/ijerph16152734",
+       "title": "Glyphosate's Synergistic Toxicity in Combination with Other Factors as a Cause of Chronic Kidney Disease of Unknown Origin.",
+       "year": "2019",
+       "journal": "International journal of environmental research and public health",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "states",
+     "name": "Andhra Pradesh heat",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat Andhra Pradesh heat",
+     "filters": "none",
+     "hits": 2653,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/fclim.2026.1679941",
+       "url": "https://doi.org/10.3389/fclim.2026.1679941",
+       "title": "Assessing climate change impacts on heat waves and heat index: a case study of Uttar Pradesh, India",
+       "year": 2026,
+       "journal": "Frontiers in Climate",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmicb.2017.01201",
+       "url": "https://doi.org/10.3389/fmicb.2017.01201",
+       "title": "Biological Significance of Marine Actinobacteria of East Coast of Andhra Pradesh, India",
+       "year": 2017,
+       "journal": "Frontiers in Microbiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmicb.2020.00074",
+       "url": "https://doi.org/10.3389/fmicb.2020.00074",
+       "title": "Corrigendum: Biological Significance of Marine Actinobacteria of East Coast of Andhra Pradesh, India",
+       "year": 2020,
+       "journal": "Frontiers in Microbiology",
+       "oa": true
+      },
+      {
+       "doi": "10.4149/av_2016_01_114",
+       "url": "https://doi.org/10.4149/av_2016_01_114",
+       "title": "Genetic diversity of 2006–2009 Chikungunya virus outbreaks in Andhra Pradesh, India, reveals complete absence of E1:A226V mutation",
+       "year": 2016,
+       "journal": "Acta virologica",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fgene.2025.1736538",
+       "url": "https://doi.org/10.3389/fgene.2025.1736538",
+       "title": "Time-series transcriptomic analysis of flower tissue during heat stress in heat-resilient and heat-sensitive Brassica napus L.",
+       "year": 2026,
+       "journal": "Frontiers in Genetics",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpls.2022.837152",
+       "url": "https://doi.org/10.3389/fpls.2022.837152",
+       "title": "Molecular Bases of Heat Stress Responses in Vegetable Crops With Focusing on Heat Shock Factors and Heat Shock Proteins",
+       "year": 2022,
+       "journal": "Frontiers in Plant Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpls.2015.00999",
+       "url": "https://doi.org/10.3389/fpls.2015.00999",
+       "title": "Multi-Level Interactions Between Heat Shock Factors, Heat Shock Proteins, and the Redox System Regulate Acclimation to Heat",
+       "year": 2015,
+       "journal": "Frontiers in Plant Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fncel.2020.612480",
+       "url": "https://doi.org/10.3389/fncel.2020.612480",
+       "title": "Beyond Neuronal Heat Sensing: Diversity of TRPV1 Heat-Capsaicin Receptor-Channel Functions",
+       "year": 2021,
+       "journal": "Frontiers in Cellular Neuroscience",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "states",
+     "name": "northeast heat",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR heatwave[tiab] OR \"heat wave\"[tiab] OR \"hot weather\"[tiab] OR summer[tiab]) AND (Assam[tiab] OR Tripura[tiab] OR Manipur[tiab] OR Meghalaya[tiab] OR Guwahati[tiab]) AND (coping[tiab] OR women[tiab] OR housing[tiab] OR workers[tiab])) AND \"open access\"[filter]",
+     "filters": "none (all years)",
+     "hits": 1,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC7390808",
+       "doi": "10.3897/zookeys.951.49855",
+       "title": "Geographical distribution of the giant honey bee Apis laboriosa Smith, 1871 (Hymenoptera, Apidae).",
+       "year": "2020",
+       "journal": "ZooKeys",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "states",
+     "name": "northeast heat",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat northeast heat",
+     "filters": "none",
+     "hits": 3125,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/fgene.2025.1736538",
+       "url": "https://doi.org/10.3389/fgene.2025.1736538",
+       "title": "Time-series transcriptomic analysis of flower tissue during heat stress in heat-resilient and heat-sensitive Brassica napus L.",
+       "year": 2026,
+       "journal": "Frontiers in Genetics",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpls.2022.837152",
+       "url": "https://doi.org/10.3389/fpls.2022.837152",
+       "title": "Molecular Bases of Heat Stress Responses in Vegetable Crops With Focusing on Heat Shock Factors and Heat Shock Proteins",
+       "year": 2022,
+       "journal": "Frontiers in Plant Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpls.2015.00999",
+       "url": "https://doi.org/10.3389/fpls.2015.00999",
+       "title": "Multi-Level Interactions Between Heat Shock Factors, Heat Shock Proteins, and the Redox System Regulate Acclimation to Heat",
+       "year": 2015,
+       "journal": "Frontiers in Plant Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fncel.2020.612480",
+       "url": "https://doi.org/10.3389/fncel.2020.612480",
+       "title": "Beyond Neuronal Heat Sensing: Diversity of TRPV1 Heat-Capsaicin Receptor-Channel Functions",
+       "year": 2021,
+       "journal": "Frontiers in Cellular Neuroscience",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenrg.2021.771900",
+       "url": "https://doi.org/10.3389/fenrg.2021.771900",
+       "title": "Transient Heat Transfer Characteristics of Twisted Structure Heated by Exponential Heat Flux",
+       "year": 2021,
+       "journal": "Frontiers in Energy Research",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenrg.2024.1430707",
+       "url": "https://doi.org/10.3389/fenrg.2024.1430707",
+       "title": "Heat transfer and system performance of a novel solar ground-source heat-pump system with borehole heat exchangers using a combined parallel and series connection",
+       "year": 2024,
+       "journal": "Frontiers in Energy Research",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fetho.2024.1447637",
+       "url": "https://doi.org/10.3389/fetho.2024.1447637",
+       "title": "Heat-absorbing sexual coloration co-adapts with increased heat tolerance in dragonflies",
+       "year": 2024,
+       "journal": "Frontiers in Ethology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenrg.2023.1213000",
+       "url": "https://doi.org/10.3389/fenrg.2023.1213000",
+       "title": "Multiphysics analysis of heat pipe cooled microreactor core with adjusted heat sink temperature for thermal stress reduction using OpenFOAM coupled with neutronics and heat pipe code",
+       "year": 2023,
+       "journal": "Frontiers in Energy Research",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "states",
+     "name": "Punjab Haryana heat",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR heatwave[tiab] OR \"heat wave\"[tiab] OR \"hot weather\"[tiab] OR summer[tiab]) AND (Punjab[tiab] OR Haryana[tiab] OR Chandigarh[tiab]) AND (coping[tiab] OR women[tiab] OR workers[tiab]) AND India) AND \"open access\"[filter]",
+     "filters": "none (all years)",
+     "hits": 4,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC13125996",
+       "doi": "10.12688/wellcomeopenres.25507.2",
+       "title": "To gain insights into heat adaptations among women during the antenatal period in India -The Heat in Pregnancy Project (HiP-I) India- Qualitative Study Protocol.",
+       "year": "2026",
+       "journal": "Wellcome open research",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC7503070",
+       "doi": "10.1016/j.agsy.2020.102954",
+       "title": "Agricultural labor, COVID-19, and potential implications for food security and air quality in the breadbasket of India.",
+       "year": "2020",
+       "journal": "Agricultural systems",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12934040",
+       "doi": "10.1186/s12916-026-04664-8",
+       "title": "Disproportionate climate burden of rising temperatures on low birth weight in Pakistan.",
+       "year": "2026",
+       "journal": "BMC medicine",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC4177060",
+       "doi": "10.1186/1471-2393-14-315",
+       "title": "The community-based delivery of an innovative neonatal kit to save newborn lives in rural Pakistan: design of a cluster randomized trial.",
+       "year": "2014",
+       "journal": "BMC pregnancy and childbirth",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "states",
+     "name": "Punjab Haryana heat",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat Punjab Haryana heat",
+     "filters": "none",
+     "hits": 2665,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/fpubh.2022.768471",
+       "url": "https://doi.org/10.3389/fpubh.2022.768471",
+       "title": "Prevalence, Awareness, Treatment, and Control of Hypertension and Diabetes: Results From Two State-Wide STEPS Survey in Punjab and Haryana, India",
+       "year": 2022,
+       "journal": "Frontiers in Public Health",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fgene.2025.1736538",
+       "url": "https://doi.org/10.3389/fgene.2025.1736538",
+       "title": "Time-series transcriptomic analysis of flower tissue during heat stress in heat-resilient and heat-sensitive Brassica napus L.",
+       "year": 2026,
+       "journal": "Frontiers in Genetics",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpls.2022.837152",
+       "url": "https://doi.org/10.3389/fpls.2022.837152",
+       "title": "Molecular Bases of Heat Stress Responses in Vegetable Crops With Focusing on Heat Shock Factors and Heat Shock Proteins",
+       "year": 2022,
+       "journal": "Frontiers in Plant Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpls.2015.00999",
+       "url": "https://doi.org/10.3389/fpls.2015.00999",
+       "title": "Multi-Level Interactions Between Heat Shock Factors, Heat Shock Proteins, and the Redox System Regulate Acclimation to Heat",
+       "year": 2015,
+       "journal": "Frontiers in Plant Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fncel.2020.612480",
+       "url": "https://doi.org/10.3389/fncel.2020.612480",
+       "title": "Beyond Neuronal Heat Sensing: Diversity of TRPV1 Heat-Capsaicin Receptor-Channel Functions",
+       "year": 2021,
+       "journal": "Frontiers in Cellular Neuroscience",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenrg.2021.771900",
+       "url": "https://doi.org/10.3389/fenrg.2021.771900",
+       "title": "Transient Heat Transfer Characteristics of Twisted Structure Heated by Exponential Heat Flux",
+       "year": 2021,
+       "journal": "Frontiers in Energy Research",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenrg.2024.1430707",
+       "url": "https://doi.org/10.3389/fenrg.2024.1430707",
+       "title": "Heat transfer and system performance of a novel solar ground-source heat-pump system with borehole heat exchangers using a combined parallel and series connection",
+       "year": 2024,
+       "journal": "Frontiers in Energy Research",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fetho.2024.1447637",
+       "url": "https://doi.org/10.3389/fetho.2024.1447637",
+       "title": "Heat-absorbing sexual coloration co-adapts with increased heat tolerance in dragonflies",
+       "year": 2024,
+       "journal": "Frontiers in Ethology",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "states",
+     "name": "Madhya Pradesh Chhattisgarh Jharkhand heat",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR heatwave[tiab] OR \"heat wave\"[tiab] OR \"hot weather\"[tiab] OR summer[tiab]) AND (\"Madhya Pradesh\"[tiab] OR Chhattisgarh[tiab] OR Jharkhand[tiab]) AND (coping[tiab] OR women[tiab] OR workers[tiab] OR tribal[tiab])) AND \"open access\"[filter]",
+     "filters": "none (all years)",
+     "hits": 4,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC13125996",
+       "doi": "10.12688/wellcomeopenres.25507.2",
+       "title": "To gain insights into heat adaptations among women during the antenatal period in India -The Heat in Pregnancy Project (HiP-I) India- Qualitative Study Protocol.",
+       "year": "2026",
+       "journal": "Wellcome open research",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11868570",
+       "doi": "10.1038/s41598-025-90390-9",
+       "title": "Assessing climate change risk and vulnerability among Bhil and Bhilala tribal communities in Madhya Pradesh, India: a multidimensional approach.",
+       "year": "2025",
+       "journal": "Scientific reports",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12854206",
+       "doi": "10.12688/wellcomeopenres.24393.2",
+       "title": "Cohort Profile for the Heat in Pregnancy- India (HiP-India) Study.",
+       "year": "2025",
+       "journal": "Wellcome open research",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11583813",
+       "doi": "10.25259/IJMA_11_2023",
+       "title": "Introduction of Heat-Stable Carbetocin through a Public-Private Partnership Model in India: A Retrospective Study to Determine Feasibility and Its Optimal Use in Public Health Settings.",
+       "year": "2024",
+       "journal": "International journal of MCH and AIDS",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "states",
+     "name": "Madhya Pradesh Chhattisgarh Jharkhand heat",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat Madhya Pradesh Chhattisgarh Jharkhand heat",
+     "filters": "none",
+     "hits": 2668,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/fclim.2026.1679941",
+       "url": "https://doi.org/10.3389/fclim.2026.1679941",
+       "title": "Assessing climate change impacts on heat waves and heat index: a case study of Uttar Pradesh, India",
+       "year": 2026,
+       "journal": "Frontiers in Climate",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpubh.2024.1363736",
+       "url": "https://doi.org/10.3389/fpubh.2024.1363736",
+       "title": "Malaria elimination: situation analysis of cases in India, the state of Madhya Pradesh in central India, and district Mandla of Madhya Pradesh",
+       "year": 2024,
+       "journal": "Frontiers in Public Health",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpubh.2022.926000",
+       "url": "https://doi.org/10.3389/fpubh.2022.926000",
+       "title": "Profile of diseases prevalent in Datia District of Madhya Pradesh, India",
+       "year": 2022,
+       "journal": "Frontiers in Public Health",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fgene.2025.1736538",
+       "url": "https://doi.org/10.3389/fgene.2025.1736538",
+       "title": "Time-series transcriptomic analysis of flower tissue during heat stress in heat-resilient and heat-sensitive Brassica napus L.",
+       "year": 2026,
+       "journal": "Frontiers in Genetics",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpls.2022.837152",
+       "url": "https://doi.org/10.3389/fpls.2022.837152",
+       "title": "Molecular Bases of Heat Stress Responses in Vegetable Crops With Focusing on Heat Shock Factors and Heat Shock Proteins",
+       "year": 2022,
+       "journal": "Frontiers in Plant Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpls.2015.00999",
+       "url": "https://doi.org/10.3389/fpls.2015.00999",
+       "title": "Multi-Level Interactions Between Heat Shock Factors, Heat Shock Proteins, and the Redox System Regulate Acclimation to Heat",
+       "year": 2015,
+       "journal": "Frontiers in Plant Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmed.2024.1416006",
+       "url": "https://doi.org/10.3389/fmed.2024.1416006",
+       "title": "Structural and genomic evolutionary dynamics of Omicron variant of SARS-CoV-2 circulating in Madhya Pradesh, India",
+       "year": 2024,
+       "journal": "Frontiers in Medicine",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fncel.2020.612480",
+       "url": "https://doi.org/10.3389/fncel.2020.612480",
+       "title": "Beyond Neuronal Heat Sensing: Diversity of TRPV1 Heat-Capsaicin Receptor-Channel Functions",
+       "year": 2021,
+       "journal": "Frontiers in Cellular Neuroscience",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "states",
+     "name": "brick kilns salt pans heat",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR heatwave[tiab] OR \"heat wave\"[tiab] OR \"hot weather\"[tiab] OR summer[tiab]) AND (\"brick kiln\"[tiab] OR \"brick kilns\"[tiab] OR \"salt pan\"[tiab] OR \"salt pans\"[tiab]) AND India) AND \"open access\"[filter]",
+     "filters": "none (all years)",
+     "hits": 8,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC5854725",
+       "doi": "10.1007/s00484-017-1476-0",
+       "title": "Climate change-induced heat risks for migrant populations working at brick kilns in India: a transdisciplinary approach.",
+       "year": "2018",
+       "journal": "International journal of biometeorology",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC3914028",
+       "doi": "10.3402/gha.v7.21923",
+       "title": "Effects of occupational heat exposure on female brick workers in West Bengal, India.",
+       "year": "2014",
+       "journal": "Global health action",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC10334398",
+       "doi": "10.1016/j.ekir.2023.04.011",
+       "title": "Occupational Heat Stress and Kidney Health in Salt Pan Workers.",
+       "year": "2023",
+       "journal": "Kidney international reports",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11543468",
+       "doi": "10.3389/fpubh.2024.1477186",
+       "title": "Effectiveness of heat stress interventions among outdoor workers: a protocol paper.",
+       "year": "2024",
+       "journal": "Frontiers in public health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC8818295",
+       "doi": "10.7189/jogh.12.04008",
+       "title": "Early life migration and undernutrition among circular migrant children: An observational study in the brick kilns of Bihar, India.",
+       "year": "2022",
+       "journal": "Journal of global health",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC11155984",
+       "doi": "10.4103/ijcm.ijcm_abstract314",
+       "title": "IJCM_314A: Risk perceptions of heat related illnesses, assessing vulnerability and adaptive capacity of brick- kiln workers in a rural Puducherry: A Cross-Sectional Study.",
+       "year": "2024",
+       "journal": "Indian Journal of Community Medicine: Official Publication of Indian Association of Preventive & Social Medicine",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC3543363",
+       "doi": "10.1186/2046-9063-8-30",
+       "title": "Community solar salt production in Goa, India.",
+       "year": "2012",
+       "journal": "Aquatic biosystems",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC10725883",
+       "doi": "10.1038/s41598-023-49884-7",
+       "title": "Quantification of ambient PM(2.5) concentrations adjacent to informal brick kilns in the Vhembe District using low-cost sensors.",
+       "year": "2023",
+       "journal": "Scientific reports",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "band": "states",
+     "name": "brick kilns salt pans heat",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat brick kilns salt pans heat",
+     "filters": "none",
+     "hits": 4526,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/fmicb.2023.1230929",
+       "url": "https://doi.org/10.3389/fmicb.2023.1230929",
+       "title": "Bacterial diversity and community structure of salt pans from Goa, India",
+       "year": 2023,
+       "journal": "Frontiers in Microbiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpls.2020.00243",
+       "url": "https://doi.org/10.3389/fpls.2020.00243",
+       "title": "Over-Expression of the Heat-Responsive Wheat Gene TaHSP23.9 in Transgenic Arabidopsis Conferred Tolerance to Heat and Salt Stress",
+       "year": 2020,
+       "journal": "Frontiers in Plant Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fvets.2020.00214",
+       "url": "https://doi.org/10.3389/fvets.2020.00214",
+       "title": "Cultural “Blind Spots,” Social Influence and the Welfare of Working Donkeys in Brick Kilns in Northern India",
+       "year": 2020,
+       "journal": "Frontiers in Veterinary Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmicb.2015.00605",
+       "url": "https://doi.org/10.3389/fmicb.2015.00605",
+       "title": "Proteome profiling of heat, oxidative, and salt stress responses in Thermococcus kodakarensis KOD1",
+       "year": 2015,
+       "journal": "Frontiers in Microbiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3181/00379727-75-18182",
+       "url": "https://doi.org/10.3181/00379727-75-18182",
+       "title": "Protective Effect of Salt on Reduction of Viscosity of Sodium Thymonucleate Solutions by Heat",
+       "year": 1950,
+       "journal": "Experimental Biology and Medicine",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmicb.2021.715678",
+       "url": "https://doi.org/10.3389/fmicb.2021.715678",
+       "title": "Genomic and Physiological Characterization of Bacilli Isolated From Salt-Pans With Plant Growth Promoting Features",
+       "year": 2021,
+       "journal": "Frontiers in Microbiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fgene.2025.1736538",
+       "url": "https://doi.org/10.3389/fgene.2025.1736538",
+       "title": "Time-series transcriptomic analysis of flower tissue during heat stress in heat-resilient and heat-sensitive Brassica napus L.",
+       "year": 2026,
+       "journal": "Frontiers in Genetics",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpls.2022.837152",
+       "url": "https://doi.org/10.3389/fpls.2022.837152",
+       "title": "Molecular Bases of Heat Stress Responses in Vegetable Crops With Focusing on Heat Shock Factors and Heat Shock Proteins",
+       "year": 2022,
+       "journal": "Frontiers in Plant Science",
+       "oa": true
+      }
+     ]
+    }
+   ]
   }
  ]
 }

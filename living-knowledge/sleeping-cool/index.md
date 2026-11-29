@@ -1,7 +1,7 @@
 ---
 title: "Sleeping on the floor or outdoors on hot nights: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/sleeping-cool/
-updated: 2026-10-01
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -72,6 +72,14 @@ Where: Methods, study area. Source: [International Journal of Environmental Rese
 **Still uncertain**: The Kolkata and Angul result is an association in one survey; other differences between households could explain it.
 
 **Cautions**: Use a mosquito net where malaria or dengue occur.
+
+## Who can use it, as the sources show
+
+- People in slums and informal settlements The source shows this group using itResettlement colony residents slept on the ground or outdoors; the source does not report who could not do so safely.
+
+From claim: Delhi resettlement colony residents described sleeping directly on the ground or outdoors and occupying the cooler ground floor spaces.
+
+Each line comes from one of this record's checked claims. A group not listed here was not described by the sources for this practice; that is not a finding that it can or cannot use it.
 
 ## What makes this possible?
 

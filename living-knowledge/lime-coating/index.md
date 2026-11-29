@@ -1,7 +1,7 @@
 ---
 title: "Lime or alum coating of roofs and floors, and lime plaster: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/lime-coating/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -71,6 +71,10 @@ Where: Churu Heat Action Plan, table 4, measure 2. Source: [Municipal Council Ch
 
 **Cautions**: Lime is caustic when fresh: skin and eye protection while mixing and applying.
 
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
+
 ## What makes this possible?
 
 **Authority**: Owner
@@ -120,7 +124,7 @@ Each link says what matches, what differs, and what to test before learning from
 - Analogue [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://beattheheat.asia/living-knowledge/plan-light-roofs/)
 **What matches:** Both use lime or a light coat on roofs to reflect sun and keep rooms cooler.
 
-**What differs:** Ahmedabad's lime wash was a municipal pilot on 3,000 low-income homes; in Jodhpur district households coat their own roofs and floors. Karnataka's plan names light roofs as traditional without saying where; the Rajasthan sources describe use in specific villages and old Bikaner. Neither reports measured indoor temperatures for these homes.
+**What differs:** Ahmedabad's lime wash was a municipal pilot on 3,000 low-income homes; in Jodhpur district households coat their own roofs and floors. Karnataka's plan names light roofs as traditional without saying where; the Rajasthan sources describe use in specific villages and old Bikaner. The Rajasthan sources report no measurement; in Ahmedabad, indoor temperature was measured under reflective paint in slum homes, not under the lime-washed pilot homes.
 
 **Test first:** Measure indoor temperature under treated and untreated roofs in the same street through a hot season, and note how quickly the coat wears.
 

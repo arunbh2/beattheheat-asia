@@ -1,7 +1,7 @@
 ---
 title: "Thatched sheds and water spraying for livestock: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/livestock-sheds/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -68,6 +68,10 @@ Where: Abstract. Source: [Tropical Animal Health and Production: Effect of heat 
 **Still uncertain**: The dairy study measured animals, not the people who look after them.
 
 **Cautions**: Fire safety around thatch.
+
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
 
 ## What makes this possible?
 

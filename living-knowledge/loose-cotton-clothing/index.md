@@ -1,7 +1,7 @@
 ---
 title: "Light, loose cotton clothing: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/loose-cotton-clothing/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -76,6 +76,10 @@ Where: UNICEF heat wave safety tips. Source: [UNICEF East Asia and the Pacific: 
 **Still uncertain**: How much it lowers heat strain for a given garment, work or humidity has not been measured in these sources.
 
 **Cautions**: Not a substitute for rest, shade, water and cooler spaces in dangerous heat.
+
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
 
 ## What makes this possible?
 

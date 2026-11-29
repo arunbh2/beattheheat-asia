@@ -1,11 +1,11 @@
 ---
 title: "Living Knowledge: Local Practices for Heat Resilience"
 url: https://beattheheat.asia/living-knowledge/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
-> How people have learned to live with heat, and what enables those practices to protect people today. 35 documented practices from South and Southeast Asia, each with its evidence, limits and what it takes to keep it usable.
+> How people have learned to live with heat, and what enables those practices to protect people today. 37 documented practices from South and Southeast Asia, each with its evidence, limits and what it takes to keep it usable.
 
 Living Knowledge
 
@@ -24,7 +24,7 @@ Read this firstThis is a targeted evidence scan, not a systematic review, and it
 - [Neighbourhoods and shared spaces6 records](?domain=neighbourhood)
 - [Water and evaporative practices4 records](?domain=water)
 - [Food and diet3 records](?domain=food)
-- [Work and rest4 records](?domain=work)
+- [Work and rest6 records](?domain=work)
 - [Care and recovery3 records](?domain=care)
 - [Agriculture and livestock2 records](?domain=agriculture)
 
@@ -38,19 +38,20 @@ Read this firstThis is a targeted evidence scan, not a systematic review, and it
 - [Shade in shared spaces2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shared-shade/)
 - [Shared drinking water2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shared-water/)
 - [Moving tasks out of the hottest hours2 local versions](https://beattheheat.asia/living-knowledge/family/shifting-time/)
-- [Rest during work2 local versions](https://beattheheat.asia/living-knowledge/family/rest-breaks/)
+- [Rest during work3 local versions](https://beattheheat.asia/living-knowledge/family/rest-breaks/)
 - [Local ways of passing on heat warnings2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/local-warning/)
 - [Sleeping where it is coolest1 local version](https://beattheheat.asia/living-knowledge/family/cool-sleeping/)
+- [Keeping hydrated through hot days1 local version](https://beattheheat.asia/living-knowledge/family/keeping-hydrated/)
 - [Seasonal food and drink3 local versions](https://beattheheat.asia/living-knowledge/family/seasonal-food/)
 - [Home remedies (documented, not recommended)1 local version](https://beattheheat.asia/living-knowledge/family/home-remedies/)
 - [Feeding infants in hot weather1 local version](https://beattheheat.asia/living-knowledge/family/infant-feeding/)
 - [Shelter and cooling for livestock1 local version](https://beattheheat.asia/living-knowledge/family/animal-shelter/)
 
-[Answer four questions about your setting](https://beattheheat.asia/living-knowledge/fit/) · [How a city plan uses local practice](https://beattheheat.asia/living-knowledge/churu/) · [What has and has not been found](https://beattheheat.asia/living-knowledge/coverage/) · Views for [state governments](https://beattheheat.asia/living-knowledge/for/state/), [municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/), [communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/), [artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/), [employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/), [health and care services](https://beattheheat.asia/living-knowledge/for/health/), [schools and educators](https://beattheheat.asia/living-knowledge/for/schools/), [researchers](https://beattheheat.asia/living-knowledge/for/research/), [funders](https://beattheheat.asia/living-knowledge/for/funders/)
+[Answer four questions about your setting](https://beattheheat.asia/living-knowledge/fit/) · [How a city plan uses local practice](https://beattheheat.asia/living-knowledge/churu/) · [What has and has not been found](https://beattheheat.asia/living-knowledge/coverage/) · [What lets people use a practice](https://beattheheat.asia/living-knowledge/conditions/) · Views for [state governments](https://beattheheat.asia/living-knowledge/for/state/), [municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/), [communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/), [artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/), [employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/), [health and care services](https://beattheheat.asia/living-knowledge/for/health/), [schools and educators](https://beattheheat.asia/living-knowledge/for/schools/), [researchers](https://beattheheat.asia/living-knowledge/for/research/), [funders](https://beattheheat.asia/living-knowledge/for/funders/)
 
 ## Browse the practices
 
-35 practices with every claim checked against its source.
+37 practices with every claim checked against its source.
 
 Clothing and textilesTraditional or inherited practiceDry heatHumid heat
 
@@ -112,7 +113,7 @@ Evidence Community-reported practice
 
 [Read the record](https://beattheheat.asia/living-knowledge/wet-screens/)
 
-Care and recoveryLocal adaptationDry heat
+Care and recoveryLocal adaptationDry heatAccess described: women and girls
 
 ### [Cooking early and late, and stoves outside](https://beattheheat.asia/living-knowledge/cooking-timing/)
 
@@ -256,7 +257,7 @@ Evidence Community-reported practiceAn author's interpretation, not evidence
 
 [Read the record](https://beattheheat.asia/living-knowledge/home-remedies/)
 
-Work and restLocal adaptationDry heatHumid heat
+Work and restLocal adaptationDry heatHumid heatAccess described: informal and outdoor workers, older people
 
 ### [Working in cooler hours](https://beattheheat.asia/living-knowledge/work-timing/)
 
@@ -268,7 +269,7 @@ Evidence Community-reported practiceOfficial health guidance or review
 
 [Read the record](https://beattheheat.asia/living-knowledge/work-timing/)
 
-Work and restLocal adaptationHumid heat
+Work and restLocal adaptationHumid heatAccess described: informal and outdoor workers
 
 ### [Regular breaks during work](https://beattheheat.asia/living-knowledge/rest-breaks/)
 
@@ -376,7 +377,7 @@ Evidence Official health guidance or review
 
 [Read the record](https://beattheheat.asia/living-knowledge/plan-homemade-drinks/)
 
-Water and evaporative practicesLocal adaptationDry heatHot nights
+Water and evaporative practicesLocal adaptationDry heatHot nightsAccess described: people in slums and informal settlements
 
 ### [Wetting floors with water or mud in a Delhi resettlement colony](https://beattheheat.asia/living-knowledge/floor-wetting/)
 
@@ -388,7 +389,7 @@ Evidence Community-reported practice
 
 [Read the record](https://beattheheat.asia/living-knowledge/floor-wetting/)
 
-Homes and buildingsLocal adaptationHot nightsHumid heatDry heat
+Homes and buildingsLocal adaptationHot nightsHumid heatDry heatAccess described: people in slums and informal settlements
 
 ### [Sleeping on the floor or outdoors on hot nights](https://beattheheat.asia/living-knowledge/sleeping-cool/)
 
@@ -412,7 +413,7 @@ Evidence Modelled performance
 
 [Read the record](https://beattheheat.asia/living-knowledge/summer-meat-avoidance/)
 
-Neighbourhoods and shared spacesLocal adaptationDry heat
+Neighbourhoods and shared spacesLocal adaptationDry heatAccess described: people in slums and informal settlements
 
 ### [Hearing heat warnings through neighbours in Ahmedabad's slums](https://beattheheat.asia/living-knowledge/neighbour-warnings/)
 
@@ -424,7 +425,7 @@ Evidence Observed in the fieldCommunity-reported practice
 
 [Read the record](https://beattheheat.asia/living-knowledge/neighbour-warnings/)
 
-Work and restLocal adaptationDry heatHumid heat
+Work and restLocal adaptationDry heatHumid heatAccess described: informal and outdoor workers
 
 ### [Water on the face and rest in shade on a Gujarat building site](https://beattheheat.asia/living-knowledge/site-water-shade/)
 
@@ -436,19 +437,19 @@ Evidence Community-reported practice
 
 [Read the record](https://beattheheat.asia/living-knowledge/site-water-shade/)
 
-Homes and buildingsTraditional or inherited practiceDry heatHumid heat
+Homes and buildingsTraditional or inherited practiceDry heatHumid heatAccess described: people in slums and informal settlements
 
 ### [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://beattheheat.asia/living-knowledge/plan-light-roofs/)
 
-Karnataka (state plan); Low-income homes in Ahmedabad (city pilots)
+Karnataka (state plan); Low-income homes and slums in Ahmedabad (city pilots and a measured study)
 
-Karnataka's heat plan describes light-coloured roofs as a traditional heat management technique in India and proposes collating local coping strategies and vernacular building materials. Ahmedabad's plan reports pilots in 2017 and 2018 that applied white lime wash to 3,000 low-income homes. Neither plan reports measured indoor temperatures for these homes.
+Karnataka's heat plan describes light-coloured roofs as a traditional heat management technique in India and proposes collating local coping strategies and vernacular building materials. Ahmedabad's plan reports pilots in 2017 and 2018 that applied white lime wash to 3,000 low-income homes. A separate study in Ahmedabad's slums measured lower indoor temperatures under reflective white roof paint than under untreated tin, asbestos or concrete roofs.
 
-Evidence Policy or plan statement
+Evidence Measured in a specified settingPolicy or plan statementAn author's interpretation, not evidence
 
 [Read the record](https://beattheheat.asia/living-knowledge/plan-light-roofs/)
 
-Homes and buildingsLocal adaptationHumid heat
+Homes and buildingsLocal adaptationHumid heatAccess described: people in slums and informal settlements
 
 ### [Straw spread on roofs in the slums of Bhubaneswar and Cuttack](https://beattheheat.asia/living-knowledge/straw-roofs/)
 
@@ -460,7 +461,7 @@ Evidence Community-reported practice
 
 [Read the record](https://beattheheat.asia/living-knowledge/straw-roofs/)
 
-Water and evaporative practicesLocal adaptationHumid heat
+Water and evaporative practicesLocal adaptationHumid heatAccess described: women and girls, older people, people in slums and informal settlements
 
 ### [Cooling off in village ponds, south of Kolkata](https://beattheheat.asia/living-knowledge/village-ponds/)
 
@@ -471,6 +472,30 @@ In villages about 75 km south of Kolkata, ponds were common and older men often 
 Evidence Observed in the field
 
 [Read the record](https://beattheheat.asia/living-knowledge/village-ponds/)
+
+Work and restLocal adaptationHumid heatAccess described: informal and outdoor workers, women and girls
+
+### [Carrying water to work, and the toilets that decide whether women drink it](https://beattheheat.asia/living-knowledge/work-water-bottles/)
+
+Salt pans in Marakkanam and Vedharanyam; Brick kilns, a steel plant and farms in southern India, including near Chennai
+
+Salt pan workers in Tamil Nadu bring water bottles from home and refill them at work, yet median intake was about a litre a day and there were no toilets. Women usually waited 5 to 6 hours before going to find a place to urinate, and about 23% said they would drink more with better toilet access. In a second study of women workers in southern India, most of those without adequate toilets reported genitourinary problems.
+
+Evidence Observed in the fieldCommunity-reported practice
+
+[Read the record](https://beattheheat.asia/living-knowledge/work-water-bottles/)
+
+Work and restLocal adaptationHumid heatAccess described: women and girls, informal and outdoor workers
+
+### [Resting in tree shade at West Bengal brickfields, and who gets to rest after work](https://beattheheat.asia/living-knowledge/brickfield-rest/)
+
+Three brickfields in West Bengal
+
+Female brick carriers and moulders in West Bengal worked until they were fully exhausted, then rested 10 to 15 minutes in the shade of trees before starting again, and slowed their pace as heat rose, which cut their output and income. After work, men went back to rest while women cooked and cared for children, so women had little recovery at all.
+
+Evidence Observed in the field
+
+[Read the record](https://beattheheat.asia/living-knowledge/brickfield-rest/)
 
 ## Limits of this repository
 

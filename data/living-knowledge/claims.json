@@ -1507,6 +1507,48 @@
    "locator": "Ahmedabad Heat Action Plan, cool roofs"
   },
   {
+   "practice": "plan-light-roofs",
+   "sources": [
+    "ahmedabad-coolroofs"
+   ],
+   "id": "c-roof-slum-measured",
+   "text": "In urban slums of Ahmedabad, solar reflective white paint on the outer surface of the roof, among other cool roof options, reduced measured indoor temperature compared with untreated tin, asbestos and concrete roofs.",
+   "status": "measured",
+   "outcome": "temperature",
+   "terms": [
+    [
+     "ahmedabad-coolroofs",
+     "solar reflective white paint on the outer surface of the roof"
+    ],
+    [
+     "ahmedabad-coolroofs",
+     "effectively reducing the indoor temperature"
+    ],
+    [
+     "ahmedabad-coolroofs",
+     "urban slums of Ahmedabad"
+    ]
+   ],
+   "locator": "Abstract, results; methods (indoor data loggers)"
+  },
+  {
+   "practice": "plan-light-roofs",
+   "sources": [
+    "ahmedabad-coolroofs"
+   ],
+   "id": "c-roof-slum-tenure",
+   "text": "The authors note these roofs need no legal sanction and are easily dismantled and installed elsewhere, which safeguards the investment of the urban poor.",
+   "status": "interpretation",
+   "outcome": "access",
+   "terms": [
+    [
+     "ahmedabad-coolroofs",
+     "not requires legal sanctions and easily dismantled"
+    ]
+   ],
+   "locator": "Abstract, conclusion"
+  },
+  {
    "practice": "straw-roofs",
    "sources": [
     "odisha-twin-cities"
@@ -1590,6 +1632,154 @@
     [
      "kolkata-elderly",
      "limited privacy"
+    ]
+   ],
+   "locator": "Discussion"
+  },
+  {
+   "practice": "work-water-bottles",
+   "sources": [
+    "tn-salt-pans"
+   ],
+   "id": "c-bottle-practice",
+   "text": "At seven salt pans in Marakkanam and Vedharanyam, workers brought water bottles from home and could refill them at the workplace; there were no shaded areas to rest.",
+   "status": "observed",
+   "outcome": "use",
+   "terms": [
+    [
+     "tn-salt-pans",
+     "brought water bottles from home and could refill them at the workplace"
+    ],
+    [
+     "tn-salt-pans",
+     "no shaded areas for the workers to rest"
+    ],
+    [
+     "tn-salt-pans",
+     "4 in Marakkanam and 3 in Vedharanyam"
+    ],
+    [
+     "tn-salt-pans",
+     "352 workers"
+    ]
+   ],
+   "locator": "Results, workplace observations"
+  },
+  {
+   "practice": "work-water-bottles",
+   "sources": [
+    "tn-salt-pans"
+   ],
+   "id": "c-bottle-wait",
+   "text": "Women usually waited 5 to 6 hours before going in search of a place to urinate, because there were no toilets.",
+   "status": "observed",
+   "outcome": "constraint",
+   "terms": [
+    [
+     "tn-salt-pans",
+     "females usually waited 5 to 6 hours before going in search of a urinating spot"
+    ]
+   ],
+   "locator": "Results"
+  },
+  {
+   "practice": "work-water-bottles",
+   "sources": [
+    "tn-salt-pans"
+   ],
+   "id": "c-bottle-toilets",
+   "text": "About 23% of women said they would drink more if toilet access improved.",
+   "status": "reported",
+   "outcome": "access",
+   "terms": [
+    [
+     "tn-salt-pans",
+     "About 23% of women stated that if they had improved toilet access, they would drink more"
+    ]
+   ],
+   "locator": "Results",
+   "quant": {
+    "value": 23,
+    "unit": "% of women workers",
+    "comparator": "the remaining women did not say so",
+    "period": "Summers of 2017 to 2019",
+    "setting": "Salt pans in Marakkanam and Vedharanyam, Tamil Nadu"
+   }
+  },
+  {
+   "practice": "work-water-bottles",
+   "sources": [
+    "women-sanitation"
+   ],
+   "id": "c-bottle-sanitation",
+   "text": "In a survey of 312 women workers in southern India, including near Chennai, 87% of the 200 women with inadequate or no toilets at work reported periodic genitourinary problems.",
+   "status": "reported",
+   "outcome": "health",
+   "terms": [
+    [
+     "women-sanitation",
+     "Eighty-seven percent of the 200 women who had inadequate/no toilets"
+    ],
+    [
+     "women-sanitation",
+     "312 women workers in three occupational sectors"
+    ],
+    [
+     "women-sanitation",
+     "outskirts of Chennai"
+    ]
+   ],
+   "locator": "Abstract, results",
+   "quant": {
+    "value": 87,
+    "unit": "% of women without adequate toilets at work",
+    "comparator": "women with toilet access (see the article)",
+    "period": "2014 to 2015",
+    "setting": "Brick kilns, a steel plant and farms in southern India"
+   }
+  },
+  {
+   "practice": "brickfield-rest",
+   "sources": [
+    "wb-brickfields"
+   ],
+   "id": "c-brick-rest",
+   "text": "In three brickfields in West Bengal, workers worked until they were fully exhausted and only then rested for 10 to 15 minutes in the shade of trees; as heat rose they slowed their working speed, which cut productivity.",
+   "status": "observed",
+   "outcome": "use",
+   "terms": [
+    [
+     "wb-brickfields",
+     "worked until they were fully exhausted"
+    ],
+    [
+     "wb-brickfields",
+     "rest for 10–15 min in the shades of the trees"
+    ],
+    [
+     "wb-brickfields",
+     "slow down their working speed and increase their cycle time"
+    ],
+    [
+     "wb-brickfields",
+     "three brickfields of West Bengal"
+    ]
+   ],
+   "locator": "Results and discussion"
+  },
+  {
+   "practice": "brickfield-rest",
+   "sources": [
+    "wb-brickfields"
+   ],
+   "id": "c-brick-home",
+   "text": "After work, male workers went back to rest, but female workers had to look after their children and cook for their families.",
+   "status": "observed",
+   "outcome": "constraint",
+   "terms": [
+    [
+     "wb-brickfields",
+     "male counterparts go back to take rest, but the female workers have to manage their children and cook food"
     ]
    ],
    "locator": "Discussion"

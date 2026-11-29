@@ -1,7 +1,7 @@
 ---
 title: "Mud, hay and thatch houses, with more openings: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/kutcha-roofs/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -68,6 +68,10 @@ Where: Results, theme 2, housing adaptations. Source: [International Health (Oxf
 **Still uncertain**: No temperatures were measured; how these houses compare at night, in humid spells or with today's longer heatwaves is unknown.
 
 **Cautions**: Safety, fire and structural checks before any retrofit; not a reason to avoid durable safe housing.
+
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
 
 ## What makes this possible?
 

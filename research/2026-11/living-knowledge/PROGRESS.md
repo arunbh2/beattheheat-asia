@@ -37,3 +37,9 @@ Schema v2 and product for scale, with every first-edition record building unchan
 
 ## Wave 1, first pass: India in depth (November 2026)
 Breadth first, the owner's choice. Ten practices from eleven sources (six open-access studies, five heat plans), batch `2026-11-lk-wave1-india`; every term confirmed by `verify-sources.yml` in two runs. Indian states with a public practice: Rajasthan, Delhi, Gujarat, Telangana, Karnataka, Odisha and West Bengal. New family `cool-sleeping`; four analogue links and one contrast. PMC and Frontiers added as search platforms (`platforms.js`, the owner's request). Searches, sources read and set aside, unreachable hosts and gaps: `research/2026-11/living-knowledge-v2/wave1/README.md`.
+
+## Wave 1, second pass (November 2026)
+Who can use a practice, as the sources show (access entries on twelve practices), and Tamil Nadu added: 37 public practices from 43 sources, all confirmed. Notes: `research/2026-11/living-knowledge-v2/wave1/README.md`.
+
+## Conditions across practices (November 2026, the owner's choice)
+Access entries may name `needs`, the conditions their source names as deciding whether a group can use a practice (`CONDITION` in lk-core.js, mapped to the equity taxonomy's provisions where one exists). `/living-knowledge/conditions/` reads them across every record: one section per condition, a groups-by-conditions table that names practices (no counts to compare), and the entries that name no condition kept apart. Eleven entries on eight practices name a condition so far: water, toilets and privacy; income; rest at work; tenure; household work and care; hearing about heat. Grouping is an editorial reading, labelled on the page. Wave 2 (Bangladesh, Pakistan, Nepal, Sri Lanka) was researched alongside in a separate working tree.

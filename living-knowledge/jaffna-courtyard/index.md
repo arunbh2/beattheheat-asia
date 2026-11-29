@@ -1,7 +1,7 @@
 ---
 title: "Courtyard houses in Jaffna: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/jaffna-courtyard/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -64,6 +64,10 @@ Where: Abstract. Source: [University of Moratuwa, FARU International Research Co
 **Still uncertain**: Method (measured or simulated) and results are not in the abstract.
 
 **Cautions**: None stated.
+
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
 
 ## What makes this possible?
 

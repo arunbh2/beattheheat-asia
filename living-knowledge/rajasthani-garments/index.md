@@ -1,7 +1,7 @@
 ---
 title: "Rajasthani garments and head coverings (as described in the Churu plan): Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/rajasthani-garments/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -70,6 +70,10 @@ Where: Churu Heat Action Plan, section 2.3.3, p. 15. Source: [Municipal Council 
 **Still uncertain**: Whether layering helps or harms depends on humidity, air speed and work rate; untested here.
 
 **Cautions**: Not a substitute for shade, rest and water.
+
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
 
 ## What makes this possible?
 

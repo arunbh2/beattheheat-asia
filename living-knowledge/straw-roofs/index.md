@@ -1,7 +1,7 @@
 ---
 title: "Straw spread on roofs in the slums of Bhubaneswar and Cuttack: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/straw-roofs/
-updated: 2026-10-01
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -67,6 +67,14 @@ Where: Abstract; discussion. Source: [International Journal of Environmental Res
 
 **Cautions**: Fire risk near cooking fires or electric wiring.
 
+## Who can use it, as the sources show
+
+- People in slums and informal settlements The source shows this group using itSlum households used straw on roofs; households outside slums used paint instead.
+
+From claim: In slum areas of Bhubaneswar and Cuttack, people spread straw on roofs to protect their houses from heat, while light-coloured painting of houses was common outside slums.
+
+Each line comes from one of this record's checked claims. A group not listed here was not described by the sources for this practice; that is not a finding that it can or cannot use it.
+
 ## What makes this possible?
 
 **Authority**: Household
@@ -112,7 +120,7 @@ Each link says what matches, what differs, and what to test before learning from
 - Contrast [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://beattheheat.asia/living-knowledge/plan-light-roofs/)
 **What matches:** Both try to keep the sun's heat from passing through a roof into the room below.
 
-**What differs:** In Bhubaneswar and Cuttack, slum households lay straw on tin or asbestos roofs themselves; light paint was used outside slums. Ahmedabad's lime wash was a municipal pilot aimed at low-income homes. Straw shades the roof; lime wash reflects sunlight. Straw burns and rots; lime wash fades. Neither source reports measured indoor temperatures.
+**What differs:** In Bhubaneswar and Cuttack, slum households lay straw on tin or asbestos roofs themselves; light paint was used outside slums. Ahmedabad's lime wash was a municipal pilot aimed at low-income homes. Straw shades the roof; lime wash reflects sunlight. Straw burns and rots; lime wash fades. Indoor temperature was measured under reflective paint in Ahmedabad's slums; the effect of straw was not measured.
 
 **Test first:** Compare indoor temperature, fire risk and upkeep for straw, lime wash and paint on the same kind of roof before choosing between them.
 

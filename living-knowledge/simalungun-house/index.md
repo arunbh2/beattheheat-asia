@@ -1,7 +1,7 @@
 ---
 title: "Simalungun traditional houses: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/simalungun-house/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -62,6 +62,10 @@ Where: Abstract, methods. Source: [International Journal of Architecture and Urb
 **Still uncertain**: No figures in the abstract; full text not reached.
 
 **Cautions**: None stated.
+
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
 
 ## What makes this possible?
 

@@ -1,7 +1,7 @@
 ---
 title: "Public water points: pots, taps and reservoirs: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/public-water/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -68,6 +68,10 @@ Where: Churu Heat Action Plan, table 4, measure 5. Source: [Municipal Council Ch
 **Still uncertain**: Coverage and upkeep are not measured.
 
 **Cautions**: Water quality checks.
+
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
 
 ## What makes this possible?
 

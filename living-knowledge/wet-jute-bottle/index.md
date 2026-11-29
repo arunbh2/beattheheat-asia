@@ -1,7 +1,7 @@
 ---
 title: "Water bottles wrapped in wet jute: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/wet-jute-bottle/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -62,6 +62,10 @@ Where: Results, theme 3, vocational and transport adjustments. Source: [Internat
 **Still uncertain**: The figure caption says it can effectively keep water cool; this is the authors' description, not a measurement.
 
 **Cautions**: None beyond keeping the bottle clean.
+
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
 
 ## What makes this possible?
 

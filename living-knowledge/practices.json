@@ -1,6 +1,6 @@
 {
  "about": "Living Knowledge (Common Shade): public practice records, each with its claims, sources, licences, limits and review status. Only records whose every claim passed the source check. Common Shade's summaries are CC BY 4.0; sources keep their own licences.",
- "built": "2026-11-28",
+ "built": "2026-11-29",
  "practices": [
   {
    "id": "loose-cotton-clothing",
@@ -75,6 +75,7 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/loose-cotton-clothing/",
    "description": "The Churu plan describes loose, breathable cotton garments in light shades as a traditional way of dressing for heat in Rajasthan. In a survey of construction and welding workers in Bangladesh, wearing loose clothing was among the adaptive behaviours workers reported.",
    "mechanism": "Loose, breathable fabric lets air move over the skin and sweat evaporate; light colours reflect more sunlight. This is the general basis of the official advice; no study here measured it for these garments.",
@@ -237,6 +238,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/rajasthani-garments/",
    "description": "The plan lists angarkha and lehariya turbans for men and odhnis and lehengas for women. It states that layered clothing, \"paradoxically\", protects against heat by minimising direct exposure.",
    "mechanism": "Covering the head and skin reduces direct sun on the body; the claim that layers insulate against hot air is the plan's, and may hold only in very dry heat with strong sun. Not tested in these sources.",
@@ -357,6 +359,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/kutcha-roofs/",
    "description": "Participants described thatched roofs that deflect direct sun, mud and hay walls and roofs, and additional windows. Some contrasted these with newer tin-sheet roofs that \"get hot quickly\" and closed concrete houses.",
    "mechanism": "Thatch and earth can limit heat passing through the roof and release it more slowly than thin metal sheets; openings let air move. Plausible, but not measured in this study.",
@@ -478,6 +481,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/lime-coating/",
    "description": "Participants said a house with a thatched roof, open windows and a roof coated with limestone or alum \"remains cool\". A study of Bikaner describes lime plaster inside red brick walls of older buildings, but does not report measurements that isolate its effect.",
    "mechanism": "A pale lime surface reflects more sunlight than a dark one; lime plaster also takes up and releases moisture. Whether either lowers indoor temperature here is untested.",
@@ -603,6 +607,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/wet-screens/",
    "description": "Respondents described hanging wet sacks or cloths over doors and windows to prevent hot air from entering the house.",
    "mechanism": "Air passing through a wet cloth is cooled by evaporation, as in an evaporative cooler. This works best when the air is dry; it adds humidity indoors. Not measured in this study.",
@@ -716,6 +721,17 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [
+    {
+     "group": "women",
+     "effect": "limited",
+     "text": "WHO notes that where women do most indoor cooking in hot weather, kitchen heat falls mainly on them.",
+     "claim": "c-cook-who",
+     "needs": [
+      "household"
+     ]
+    }
+   ],
    "url": "https://beattheheat.asia/living-knowledge/cooking-timing/",
    "description": "Where kitchens are inside, people cook early in the morning, store food for the afternoon and cook again late in the evening. Some place open stoves in setbacks outside.",
    "mechanism": "Moves the heat of cooking away from the hottest hours and from living spaces.",
@@ -845,6 +861,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/courtyards-lanes/",
    "description": "The Bikaner study compares the old walled city (narrow streets, courtyards, dense fabric) with a planned modern extension (wider roads, exposed façades) and says the older form improves passive cooling through mutual shading. The Churu plan describes courtyards, jaali, verandas and jharokhas in the same terms.",
    "mechanism": "Buildings shade each other and the street; courtyards can hold cooler air at night. Courtyard performance depends heavily on proportions and climate; see the solutions library record.",
@@ -958,6 +975,7 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/air-well-terrace/",
    "description": "The house's air well (an open shaft through the house) was monitored with temperature, humidity, air-speed and WBGT instruments for six months, alongside a single-sided ventilated test room.",
    "mechanism": "Warm air rises and leaves through the shaft, drawing air through rooms; in humid heat, still air limits comfort.",
@@ -1076,6 +1094,7 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/double-height-mud-house/",
    "description": "Three types of naturally ventilated rural dwellings were compared using temperature, humidity and air speed, and residents' responses.",
    "mechanism": "More height lets warm air rise away from occupants; earth walls change how quickly heat reaches the room.",
@@ -1183,6 +1202,7 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/stilt-house/",
    "description": "Indoor and outdoor temperature and humidity were logged in one house and assessed against the Indonesian comfort standard.",
    "mechanism": "Raising the floor lets air move underneath and keeps rooms off hot ground; roof form and openings set how hot upper rooms get.",
@@ -1288,6 +1308,7 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/simalungun-house/",
    "description": "Measurements inside and outside the house were compared with simulation results.",
    "mechanism": "Not described in the abstract.",
@@ -1387,6 +1408,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/jaffna-courtyard/",
    "description": "The study reviewed literature, identified courtyard house types in Jaffna and compared two houses in the same climate zone.",
    "mechanism": "Courtyards bring light and air into the house and can hold cooler air.",
@@ -1498,6 +1520,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/matka/",
    "description": "Water seeps slowly through the clay and evaporates from the outside surface, cooling the water inside. In Jodhpur district, drinking-water pots stood in front of most houses for anyone to use.",
    "mechanism": "Evaporative cooling through porous clay; works best in dry, moving air.",
@@ -1625,6 +1648,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/wet-jute-bottle/",
    "description": "Carrying water bottles, sometimes covered by wet jute, was observed as a common practice during journeys and at work.",
    "mechanism": "Evaporation from the wet jute cools the bottle.",
@@ -1742,6 +1766,7 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/public-water/",
    "description": "Village councils and rural employment-scheme workers help set up temporary shelters, water reservoirs and huts. In West Bengal, participants named cool water from public taps as a preferred coping mechanism.",
    "mechanism": "Access to cool drinking water away from home.",
@@ -1883,6 +1908,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/summer-foods/",
    "description": "Respondents preferred buttermilk, curd and dairy, ate millet flatbreads and porridge, ate fewer spicy and fried foods, and used desert beans. Some soak screw pine (kevala) flowers in pot water, believed to cool the body.",
    "mechanism": "Fluids such as buttermilk contribute to hydration. Claims that foods \"cool\" the body or regulate core temperature are cultural explanations, not tested here.",
@@ -2017,6 +2043,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/home-remedies/",
    "description": "Participants preferred home remedies for milder illness, including multani mitti on the body, tamarind water and paste, and a decoction of sugar candy, coriander, black pepper and cloves. They seek hospital care if a person does not recover.",
    "mechanism": "None established for heat illness.",
@@ -2146,6 +2173,26 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [
+    {
+     "group": "workers",
+     "effect": "limited",
+     "text": "Daily-wage workers described lost wages when heat kept them from work, so shifting hours costs them income.",
+     "claim": "c-work-wages",
+     "needs": [
+      "income"
+     ]
+    },
+    {
+     "group": "older",
+     "effect": "limited",
+     "text": "Older informal workers in Dhaka shift their schedules, but the source found this largely insufficient given their economic constraints.",
+     "claim": "c-work-dhaka",
+     "needs": [
+      "income"
+     ]
+    }
+   ],
    "url": "https://beattheheat.asia/living-knowledge/work-timing/",
    "description": "Many participants schedule work in cooler parts of the day; supervisors halve scheme hours when a heatwave alert arrives. Labourers limit time in direct sun but cannot stop working. In Bangladesh, planning work in cooler hours was one behaviour surveyed among construction workers.",
    "mechanism": "Avoids the hottest hours, as WHO advises.",
@@ -2298,6 +2345,15 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [
+    {
+     "group": "workers",
+     "effect": "uses",
+     "text": "Construction workers in Bangladesh were more likely than welders to report taking more regular breaks.",
+     "claim": "c-breaks-bd",
+     "needs": []
+    }
+   ],
    "url": "https://beattheheat.asia/living-knowledge/rest-breaks/",
    "description": "Construction workers were far more likely than welders to report increasing regular breaks (odds ratio 9.49).",
    "mechanism": "Rest lowers the body's heat production.",
@@ -2426,6 +2482,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/village-alert-group/",
    "description": "Members are mainly workers, labourers and shopkeepers; messages are meant to reach everyone in the village.",
    "mechanism": "Turns an official warning into a local action (changed hours, reminders).",
@@ -2546,6 +2603,7 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/trees-shade/",
    "description": "Participants in West Bengal preferred nature-based solutions over infrastructure; in Rajasthan, villagers valued trees, took part in planting drives and recalled the Bishnoi community's protection of trees.",
    "mechanism": "Shade blocks direct and reflected sun; leaves cool by evaporation.",
@@ -2693,6 +2751,7 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/street-shade/",
    "description": "Measurements at 20 pairs of sunlit and shaded sites compared air temperature, mean radiant temperature and the UTCI heat stress index.",
    "mechanism": "Shade mainly cuts radiant heat from the sun and hot surfaces; air temperature changes less.",
@@ -2814,6 +2873,7 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/infant-feeding-heat/",
    "description": "The review of 18 studies found that cultural practices and advice continue to encourage water supplementation in hot seasons in some settings.",
    "mechanism": "Breastmilk meets young infants' fluid needs; water supplements can displace breastmilk.",
@@ -2942,6 +3002,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/livestock-sheds/",
    "description": "Participants described straw sheds that are easy to water and keep cooler, and spraying water on animals; a controlled study compared a ventilated thatched shed with a single-slope asbestos shed.",
    "mechanism": "Thatch limits radiant heat from the roof; a ridge opening lets hot air escape; water on animals cools by evaporation.",
@@ -3062,6 +3123,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/livestock-pot-water/",
    "description": "Eighteen rams were divided into control, heat stress and heat stress with earthen pot water groups for one month.",
    "mechanism": "Cooler drinking water helps animals shed heat.",
@@ -3178,6 +3240,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/chalivendram/",
    "description": "Among the measures for the state transport corporation, the plan lists safe drinking water for staff and passengers through purified water plants, municipal supply and chalivendrams organised by social organisations during summer; earthen pots and \"Ranjans\" at offices, workshops, depots and bus stations; and buttermilk at Adilabad, Nizamabad, Kothagudem and Badrachalam, through sponsors.",
    "mechanism": "Drinking water within reach of people travelling or working outdoors; earthen pots cool water by evaporation through the clay.",
@@ -3354,6 +3417,7 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/plan-homemade-drinks/",
    "description": "The plans' lists of things to do in a heat wave include using oral rehydration solution and homemade drinks like lassi, torani (rice water), lemon water and buttermilk to rehydrate. The same wording recurs across the plans.",
    "mechanism": "Fluids, with some salts in buttermilk and similar drinks, help replace what is lost in sweat. They are not a substitute for oral rehydration solution when someone is dehydrated.",
@@ -3493,6 +3557,15 @@
     "hot-nights"
    ],
    "region": "Asia",
+   "access": [
+    {
+     "group": "settlements",
+     "effect": "uses",
+     "text": "Described by households in a resettlement colony with damp, poorly ventilated homes.",
+     "claim": "c-floor-delhi",
+     "needs": []
+    }
+   ],
    "url": "https://beattheheat.asia/living-knowledge/floor-wetting/",
    "description": "In focus groups, residents of single-storey and multi-storey homes described heat that left them feeling dizzy; to keep cool they applied water or mud to the floor, among other measures.",
    "mechanism": "Water evaporating from the floor takes heat from the room; a fresh mud layer can feel cooler underfoot. Evaporation adds humidity and works less in humid weather.",
@@ -3611,6 +3684,15 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [
+    {
+     "group": "settlements",
+     "effect": "uses",
+     "text": "Resettlement colony residents slept on the ground or outdoors; the source does not report who could not do so safely.",
+     "claim": "c-sleep-delhi",
+     "needs": []
+    }
+   ],
    "url": "https://beattheheat.asia/living-knowledge/sleeping-cool/",
    "description": "Delhi households described sleeping on the ground or outdoors and occupying cooler ground floor spaces. In Kolkata and Angul, the survey recorded where households slept (bed, bare floor, mattress on the floor, terrace) and modelled its link with an index of heat vulnerability.",
    "mechanism": "Floors and ground keep cooler than the air near the ceiling, and outdoors at night can be cooler than a room that held the day's heat.",
@@ -3744,6 +3826,7 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [],
    "url": "https://beattheheat.asia/living-knowledge/summer-meat-avoidance/",
    "description": "The survey asked whether households avoid non-vegetarian food during extreme summers and included it in a model of heat vulnerability.",
    "mechanism": "Not established. The authors treat it as one of several behaviour changes in hot weather.",
@@ -3846,6 +3929,17 @@
     "dry"
    ],
    "region": "Asia",
+   "access": [
+    {
+     "group": "settlements",
+     "effect": "uses",
+     "text": "In Ahmedabad's slums, more households heard warnings from other people than from the media.",
+     "claim": "c-neigh-warn",
+     "needs": [
+      "information"
+     ]
+    }
+   ],
    "url": "https://beattheheat.asia/living-knowledge/neighbour-warnings/",
    "description": "The survey measured how warnings reached households and how far households relied on neighbours, including neighbours checking on each other during heat waves.",
    "mechanism": "Neighbours pass on warnings and can notice when someone is unwell.",
@@ -3984,6 +4078,17 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [
+    {
+     "group": "workers",
+     "effect": "limited",
+     "text": "The rest room had no fan and was too small for all workers, and measured heat stayed above recommended limits.",
+     "claim": "c-site-gap",
+     "needs": [
+      "rest"
+     ]
+    }
+   ],
    "url": "https://beattheheat.asia/living-knowledge/site-water-shade/",
    "description": "In focus groups held in Gujarati and Hindi, workers described their prevention practices and the gaps on site; the study also measured heat stress through the working day in summer 2014 and the following winter.",
    "mechanism": "Water evaporating from the skin and time out of the sun help the body shed heat.",
@@ -4049,7 +4154,7 @@
   {
    "id": "plan-light-roofs",
    "title": "Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans",
-   "summary": "Karnataka's heat plan describes light-coloured roofs as a traditional heat management technique in India and proposes collating local coping strategies and vernacular building materials. Ahmedabad's plan reports pilots in 2017 and 2018 that applied white lime wash to 3,000 low-income homes. Neither plan reports measured indoor temperatures for these homes.",
+   "summary": "Karnataka's heat plan describes light-coloured roofs as a traditional heat management technique in India and proposes collating local coping strategies and vernacular building materials. Ahmedabad's plan reports pilots in 2017 and 2018 that applied white lime wash to 3,000 low-income homes. A separate study in Ahmedabad's slums measured lower indoor temperatures under reflective white roof paint than under untreated tin, asbestos or concrete roofs.",
    "domain": "buildings",
    "category": "traditional",
    "climates": [
@@ -4069,7 +4174,7 @@
     },
     {
      "country": "IN",
-     "place": "Low-income homes in Ahmedabad (city pilots)",
+     "place": "Low-income homes and slums in Ahmedabad (city pilots and a measured study)",
      "precision": "city",
      "area": "Gujarat",
      "coastal": null
@@ -4077,7 +4182,9 @@
    ],
    "local_names": [],
    "evidence": [
-    "policy"
+    "measured",
+    "policy",
+    "interpretation"
    ],
    "fit": {
     "humidity": "both",
@@ -4098,13 +4205,31 @@
    "water": "Little",
    "cost": null,
    "fails_when": "Lime wash fades and needs renewing; dust darkens roofs; the benefit is small under concrete roofs with heavy thermal mass or in homes with no ceiling insulation.",
-   "uncertain": "Effect in these homes is not reported; the cooling figure in the Ahmedabad plan comes from other settings.",
+   "uncertain": "The plans report no measured effect for the lime-washed homes; the Ahmedabad slum study measured paint and other cool roof products, not lime wash, and the plan's cooling figure comes from other settings.",
    "family": "earth-lime-thatch",
    "heat_type": [
     "dry",
     "humid"
    ],
    "region": "Asia",
+   "access": [
+    {
+     "group": "settlements",
+     "effect": "condition",
+     "text": "The Ahmedabad slum study notes that these roofs need no legal sanction and can be taken down and moved, which protects the investment of households without secure tenure.",
+     "claim": "c-roof-slum-tenure",
+     "needs": [
+      "tenure"
+     ]
+    },
+    {
+     "group": "settlements",
+     "effect": "uses",
+     "text": "Measured in slum homes in Ahmedabad: reflective white roof paint lowered indoor temperature compared with untreated roofs.",
+     "claim": "c-roof-slum-measured",
+     "needs": []
+    }
+   ],
    "url": "https://beattheheat.asia/living-knowledge/plan-light-roofs/",
    "description": "The Karnataka plan places light-coloured roofs among traditional techniques and asks the forest department to collate local coping strategies and vernacular building materials. The Ahmedabad plan describes cool roof pilots using white lime wash, with 500 homes in each city zone.",
    "mechanism": "A light surface reflects more sunlight, so less heat passes through the roof into the room below.",
@@ -4177,6 +4302,32 @@
      "sources": [
       "ahmedabad-hap"
      ]
+    },
+    {
+     "id": "c-roof-slum-measured",
+     "text": "In urban slums of Ahmedabad, solar reflective white paint on the outer surface of the roof, among other cool roof options, reduced measured indoor temperature compared with untreated tin, asbestos and concrete roofs.",
+     "status": "measured",
+     "kind": "Measured in a specified setting",
+     "outcome": "temperature",
+     "locator": "Abstract, results; methods (indoor data loggers)",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "ahmedabad-coolroofs"
+     ]
+    },
+    {
+     "id": "c-roof-slum-tenure",
+     "text": "The authors note these roofs need no legal sanction and are easily dismantled and installed elsewhere, which safeguards the investment of the urban poor.",
+     "status": "interpretation",
+     "kind": "An author's interpretation, not evidence",
+     "outcome": "access",
+     "locator": "Abstract, conclusion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "ahmedabad-coolroofs"
+     ]
     }
    ]
   },
@@ -4230,6 +4381,15 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [
+    {
+     "group": "settlements",
+     "effect": "uses",
+     "text": "Slum households used straw on roofs; households outside slums used paint instead.",
+     "claim": "c-straw-report",
+     "needs": []
+    }
+   ],
    "url": "https://beattheheat.asia/living-knowledge/straw-roofs/",
    "description": "Drinking water, wearing wet clothes, covering the roof and wearing light cotton clothes were the leading practices. Slum households used straw on roofs and water in many ways; non-slum households used light paint and changes to the building.",
    "mechanism": "A layer of straw shades a metal or asbestos sheet from direct sun, so less heat passes into the room below.",
@@ -4342,6 +4502,31 @@
     "humid"
    ],
    "region": "Asia",
+   "access": [
+    {
+     "group": "women",
+     "effect": "limited",
+     "text": "Older men used the ponds to cool off significantly more than older women.",
+     "claim": "c-pond-men",
+     "needs": []
+    },
+    {
+     "group": "older",
+     "effect": "uses",
+     "text": "Older men in the villages used ponds during the day.",
+     "claim": "c-pond-men",
+     "needs": []
+    },
+    {
+     "group": "settlements",
+     "effect": "excluded",
+     "text": "Slum residents had no ponds, and limited water and privacy kept them from bathing at home.",
+     "claim": "c-pond-slum",
+     "needs": [
+      "sanitation"
+     ]
+    }
+   ],
    "url": "https://beattheheat.asia/living-knowledge/village-ponds/",
    "description": "Older residents in both places were followed through a hot season. Village men bathed in ponds during the day; women did so far less. Slum residents lacked both ponds and the water and privacy to bathe at home.",
    "mechanism": "Immersion in water draws heat from the body directly; it works in humid heat, unlike cooling by evaporation alone.",
@@ -4400,6 +4585,324 @@
      "restriction": null,
      "sources": [
       "kolkata-elderly"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "work-water-bottles",
+   "title": "Carrying water to work, and the toilets that decide whether women drink it",
+   "summary": "Salt pan workers in Tamil Nadu bring water bottles from home and refill them at work, yet median intake was about a litre a day and there were no toilets. Women usually waited 5 to 6 hours before going to find a place to urinate, and about 23% said they would drink more with better toilet access. In a second study of women workers in southern India, most of those without adequate toilets reported genitourinary problems.",
+   "domain": "work",
+   "category": "local",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "work"
+   ],
+   "places": [
+    {
+     "country": "IN",
+     "place": "Salt pans in Marakkanam and Vedharanyam",
+     "precision": "district",
+     "area": "Tamil Nadu",
+     "coastal": null
+    },
+    {
+     "country": "IN",
+     "place": "Brick kilns, a steel plant and farms in southern India, including near Chennai",
+     "precision": "region",
+     "area": "Tamil Nadu",
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "observed",
+    "reported"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "high",
+    "control": "employer",
+    "setting": [
+     "work"
+    ]
+   },
+   "requires": {
+    "space": "Toilets and shade at the workplace",
+    "tenure": "Employer's site",
+    "materials": "Water bottles",
+    "skills": "None",
+    "services": "Safe drinking water, toilets with privacy"
+   },
+   "labour": "None",
+   "water": "High",
+   "cost": null,
+   "fails_when": "No toilets or no privacy, especially for women and during menstruation; no water to refill; no shade to stop and drink.",
+   "uncertain": "How much more women would drink with toilets is a stated intention, not measured.",
+   "family": "keeping-hydrated",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "access": [
+    {
+     "group": "workers",
+     "effect": "uses",
+     "text": "Salt pan workers bring their own bottles and refill them at work.",
+     "claim": "c-bottle-practice",
+     "needs": []
+    },
+    {
+     "group": "women",
+     "effect": "limited",
+     "text": "With no toilets, women usually waited 5 to 6 hours before going to find a place to urinate.",
+     "claim": "c-bottle-wait",
+     "needs": [
+      "sanitation"
+     ]
+    },
+    {
+     "group": "women",
+     "effect": "condition",
+     "text": "About 23% of women said they would drink more if toilet access improved.",
+     "claim": "c-bottle-toilets",
+     "needs": [
+      "sanitation"
+     ]
+    }
+   ],
+   "url": "https://beattheheat.asia/living-knowledge/work-water-bottles/",
+   "description": "At seven salt pans, workers sipped from their own bottles through the day, with no shade to rest in. Toilets were absent, and women limited drinking and waited hours to urinate. Across brick kilns, a steel plant and farms, women without adequate toilets reported frequent genitourinary problems.",
+   "mechanism": "Regular drinking replaces water lost in sweat; holding back fluids to avoid needing a toilet leaves the body short of water in heat.",
+   "benefits": "Workers control their own water through the day.",
+   "contraindications": "Drinking water alone does not make work above heat limits safe; it needs breaks, shade and toilets.",
+   "who": {
+    "decides": "Workers, within what the site provides",
+    "pays": "Workers for bottles; employers for water and toilets",
+    "maintains": "Employer",
+    "benefits": "Workers"
+   },
+   "equity": "Toilets decide whether women can keep drinking through a shift; a practice that looks the same for everyone is not equally usable.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-bottle-practice",
+     "text": "At seven salt pans in Marakkanam and Vedharanyam, workers brought water bottles from home and could refill them at the workplace; there were no shaded areas to rest.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "use",
+     "locator": "Results, workplace observations",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "tn-salt-pans"
+     ]
+    },
+    {
+     "id": "c-bottle-wait",
+     "text": "Women usually waited 5 to 6 hours before going in search of a place to urinate, because there were no toilets.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "constraint",
+     "locator": "Results",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "tn-salt-pans"
+     ]
+    },
+    {
+     "id": "c-bottle-toilets",
+     "text": "About 23% of women said they would drink more if toilet access improved.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "access",
+     "locator": "Results",
+     "quant": {
+      "value": 23,
+      "unit": "% of women workers",
+      "comparator": "the remaining women did not say so",
+      "period": "Summers of 2017 to 2019",
+      "setting": "Salt pans in Marakkanam and Vedharanyam, Tamil Nadu"
+     },
+     "restriction": null,
+     "sources": [
+      "tn-salt-pans"
+     ]
+    },
+    {
+     "id": "c-bottle-sanitation",
+     "text": "In a survey of 312 women workers in southern India, including near Chennai, 87% of the 200 women with inadequate or no toilets at work reported periodic genitourinary problems.",
+     "status": "reported",
+     "kind": "Community-reported practice",
+     "outcome": "health",
+     "locator": "Abstract, results",
+     "quant": {
+      "value": 87,
+      "unit": "% of women without adequate toilets at work",
+      "comparator": "women with toilet access (see the article)",
+      "period": "2014 to 2015",
+      "setting": "Brick kilns, a steel plant and farms in southern India"
+     },
+     "restriction": null,
+     "sources": [
+      "women-sanitation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "brickfield-rest",
+   "title": "Resting in tree shade at West Bengal brickfields, and who gets to rest after work",
+   "summary": "Female brick carriers and moulders in West Bengal worked until they were fully exhausted, then rested 10 to 15 minutes in the shade of trees before starting again, and slowed their pace as heat rose, which cut their output and income. After work, men went back to rest while women cooked and cared for children, so women had little recovery at all.",
+   "domain": "work",
+   "category": "local",
+   "climates": [
+    "hot-humid"
+   ],
+   "settings": [
+    "work"
+   ],
+   "places": [
+    {
+     "country": "IN",
+     "place": "Three brickfields in West Bengal",
+     "precision": "sites",
+     "area": "West Bengal",
+     "coastal": null
+    }
+   ],
+   "local_names": [],
+   "evidence": [
+    "observed"
+   ],
+   "fit": {
+    "humidity": "both",
+    "water": "some",
+    "control": "employer",
+    "setting": [
+     "work"
+    ]
+   },
+   "requires": {
+    "space": "Trees or shelter near the work",
+    "tenure": "Employer's site",
+    "materials": "None",
+    "skills": "None",
+    "services": "Water and scheduled breaks"
+   },
+   "labour": "Unpaid care work after hours falls on women",
+   "water": "Some",
+   "cost": null,
+   "fails_when": "Piece-rate pay that punishes stopping; no shade; household work that takes the rest hours.",
+   "uncertain": "Whether longer or earlier breaks would protect health was not tested.",
+   "family": "rest-breaks",
+   "heat_type": [
+    "humid"
+   ],
+   "region": "Asia",
+   "access": [
+    {
+     "group": "women",
+     "effect": "limited",
+     "text": "After work, men rested while women cooked and cared for children.",
+     "claim": "c-brick-home",
+     "needs": [
+      "household"
+     ]
+    },
+    {
+     "group": "workers",
+     "effect": "limited",
+     "text": "Workers rested only once exhausted, and slowing down cost them output and income.",
+     "claim": "c-brick-rest",
+     "needs": [
+      "rest",
+      "income"
+     ]
+    }
+   ],
+   "url": "https://beattheheat.asia/living-knowledge/brickfield-rest/",
+   "description": "The study followed women at three brickfields through summer and winter, recording heart rate, productivity and how they worked and rested.",
+   "mechanism": "Shade and rest let the body shed heat; slowing down lowers the heat the body makes.",
+   "benefits": "Tree shade is free and close to the work.",
+   "contraindications": "Not a substitute for scheduled paid breaks and limits on heavy work in heat.",
+   "who": {
+    "decides": "Workers, under piece-rate pressure",
+    "pays": "Workers, in lost output",
+    "maintains": "Kiln owners (shade, water)",
+    "benefits": "Workers"
+   },
+   "equity": "Women carry paid work and household work, so the recovery that rest is meant to give is shorter for them.",
+   "review": {
+    "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+    "substantive": "2026-11-28",
+    "community": "Not reviewed by the communities described",
+    "expert": "Not reviewed by an external expert",
+    "entries": [
+     {
+      "type": "editorial",
+      "date": "2026-11-28",
+      "by": "Common Shade editor (AI-assisted draft, reviewed against sources)",
+      "scope": "Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review."
+     }
+    ]
+   },
+   "rights": {
+    "summary": "Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources.",
+    "reuse": "Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).",
+    "sensitive": false,
+    "contributions": "No community contributions in this edition."
+   },
+   "checked": "2026-11-28",
+   "claims": [
+    {
+     "id": "c-brick-rest",
+     "text": "In three brickfields in West Bengal, workers worked until they were fully exhausted and only then rested for 10 to 15 minutes in the shade of trees; as heat rose they slowed their working speed, which cut productivity.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "use",
+     "locator": "Results and discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "wb-brickfields"
+     ]
+    },
+    {
+     "id": "c-brick-home",
+     "text": "After work, male workers went back to rest, but female workers had to look after their children and cook for their families.",
+     "status": "observed",
+     "kind": "Observed in the field",
+     "outcome": "constraint",
+     "locator": "Discussion",
+     "quant": null,
+     "restriction": null,
+     "sources": [
+      "wb-brickfields"
      ]
     }
    ]
@@ -4492,7 +4995,8 @@
    "summary": "Breaks, ideally paid and in shade with water, to let the body shed heat. Depends on employers and labour rules.",
    "instances": [
     "rest-breaks",
-    "site-water-shade"
+    "site-water-shade",
+    "brickfield-rest"
    ]
   },
   {
@@ -4510,6 +5014,14 @@
    "summary": "Moving to the floor, the ground floor, a roof or outdoors on hot nights. Relief comes at no cost, but privacy, safety, insects and rain decide who can use it.",
    "instances": [
     "sleeping-cool"
+   ]
+  },
+  {
+   "id": "keeping-hydrated",
+   "title": "Keeping hydrated through hot days",
+   "summary": "Carrying, storing and drinking water through a hot day. Whether people can keep drinking depends on safe water nearby and on toilets with privacy, especially for women.",
+   "instances": [
+    "work-water-bottles"
    ]
   },
   {
@@ -4700,7 +5212,7 @@
    "differs": [
     "Ahmedabad's lime wash was a municipal pilot on 3,000 low-income homes; in Jodhpur district households coat their own roofs and floors.",
     "Karnataka's plan names light roofs as traditional without saying where; the Rajasthan sources describe use in specific villages and old Bikaner.",
-    "Neither reports measured indoor temperatures for these homes."
+    "The Rajasthan sources report no measurement; in Ahmedabad, indoor temperature was measured under reflective paint in slum homes, not under the lime-washed pilot homes."
    ],
    "test_first": "Measure indoor temperature under treated and untreated roofs in the same street through a hot season, and note how quickly the coat wears.",
    "basis": "Common Shade's comparison of the two records' own fields and sources.",
@@ -4718,7 +5230,7 @@
    "differs": [
     "In Bhubaneswar and Cuttack, slum households lay straw on tin or asbestos roofs themselves; light paint was used outside slums. Ahmedabad's lime wash was a municipal pilot aimed at low-income homes.",
     "Straw shades the roof; lime wash reflects sunlight. Straw burns and rots; lime wash fades.",
-    "Neither source reports measured indoor temperatures."
+    "Indoor temperature was measured under reflective paint in Ahmedabad's slums; the effect of straw was not measured."
    ],
    "test_first": "Compare indoor temperature, fire risk and upkeep for straw, lime wash and paint on the same kind of roof before choosing between them.",
    "basis": "Common Shade's comparison of the two records' own fields and sources.",
@@ -5128,6 +5640,58 @@
    "design": "Repeated interviews and individual heat exposure monitoring of older residents over a hot season",
    "licence": "CC BY (as listed by Europe PMC)",
    "limits": "Older residents only; coping is self-reported. The pond observation is the authors' description, not a measured effect."
+  },
+  {
+   "id": "tn-salt-pans",
+   "title": "Occupational Heat Stress and Kidney Health in Salt Pan Workers",
+   "publisher": "Kidney International Reports (Elsevier)",
+   "url": "https://doi.org/10.1016/j.ekir.2023.04.011",
+   "doi": "10.1016/j.ekir.2023.04.011",
+   "pmid": "37441492",
+   "pmcid": "PMC10334398",
+   "published": "2023-04-20",
+   "design": "Seasonal field study with heat stress measurements, physiological and kidney measures, questionnaires and observation",
+   "licence": "CC BY (as listed by Europe PMC)",
+   "limits": "One industry in two places. Water intake and toilet use are partly observed, partly self-reported."
+  },
+  {
+   "id": "women-sanitation",
+   "title": "Heat stress and inadequate sanitary facilities at workplaces: an occupational health concern for women?",
+   "publisher": "Global Health Action (Taylor & Francis)",
+   "url": "https://doi.org/10.3402/gha.v9.31945",
+   "doi": "10.3402/gha.v9.31945",
+   "pmid": "27633034",
+   "pmcid": "PMC5025522",
+   "published": "2016-09-14",
+   "design": "Cross-sectional survey of women workers in three sectors",
+   "licence": "CC BY (as listed by Europe PMC)",
+   "limits": "Self-reported and cross-sectional; the link between toilets and fluid intake is partly drawn from cited literature."
+  },
+  {
+   "id": "wb-brickfields",
+   "title": "Effects of occupational heat exposure on female brick workers in West Bengal, India",
+   "publisher": "Global Health Action (Taylor & Francis)",
+   "url": "https://doi.org/10.3402/gha.v7.21923",
+   "doi": "10.3402/gha.v7.21923",
+   "pmid": "24499742",
+   "pmcid": "PMC3914028",
+   "published": "2014-02-03",
+   "design": "Field study with heart-rate monitoring, productivity measures and interviews",
+   "licence": "CC BY (as listed by Europe PMC)",
+   "limits": "Small samples in three brickfields; rest and household work are described by the authors from observation and interviews."
+  },
+  {
+   "id": "ahmedabad-coolroofs",
+   "title": "Combating Climate Change-induced Heat Stress: Assessing Cool Roofs and Its Impact on the Indoor Ambient Temperature of the Households in the Urban Slums of Ahmedabad",
+   "publisher": "Indian Journal of Occupational and Environmental Medicine",
+   "url": "https://doi.org/10.4103/ijoem.ijoem_120_19",
+   "doi": "10.4103/ijoem.ijoem_120_19",
+   "pmid": "32435111",
+   "pmcid": "PMC7227734",
+   "published": "2020-01-01",
+   "design": "Indoor temperature and humidity logging in homes with and without cool roof interventions, with a household survey",
+   "licence": "CC BY-NC-SA (as listed by Europe PMC)",
+   "limits": "Compares roof products in a small number of homes; lime wash itself was not among the tested treatments."
   }
  ]
 }

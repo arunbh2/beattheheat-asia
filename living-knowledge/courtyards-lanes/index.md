@@ -1,7 +1,7 @@
 ---
 title: "Courtyards, dense lanes and shaded façades in old Rajasthan towns: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/courtyards-lanes/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -68,6 +68,10 @@ Where: Churu Heat Action Plan, section 2.3.3 and table 4. Source: [Municipal Cou
 **Still uncertain**: No measured street or indoor temperatures are reported for Bikaner; the result is described, not shown.
 
 **Cautions**: Not a template for humid cities.
+
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
 
 ## What makes this possible?
 

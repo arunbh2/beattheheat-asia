@@ -1,7 +1,7 @@
 ---
 title: "Summer foods and drinks: buttermilk, curd, millet and desert beans: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/summer-foods/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -74,6 +74,10 @@ Where: Results, theme 3, dietary practices. Source: [International Health (Oxfor
 **Still uncertain**: No effect on body temperature or illness has been measured; ordinary drinks are not oral rehydration solution.
 
 **Cautions**: Do not treat these as remedies for heat illness; seek care for symptoms.
+
+## Who can use it, as the sources show
+
+The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements.
 
 ## What makes this possible?
 

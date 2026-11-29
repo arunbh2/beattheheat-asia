@@ -1,7 +1,7 @@
 ---
 title: "Coverage and research gaps: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/coverage/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -50,8 +50,9 @@ Gujarat | | 1 | 1 | | | 1 | | |
 Karnataka | | 1 | | | 1 | | | |
 Odisha | | 2 | | | 2 | | | |
 Rajasthan | 2 | 4 | 3 | 2 | 1 | 2 | 2 | 1 |
+Tamil Nadu | | | | | | 2 | | |
 Telangana | | | 1 | | 1 | | | |
-West Bengal | | 1 | 2 | 1 | 2 | | | |
+West Bengal | | 1 | 2 | 1 | 2 | 1 | | |
 
 ## Where the evidence is thinnest
 
@@ -60,7 +61,7 @@ West Bengal | | 1 | 2 | 1 | 2 | | | |
 - **Food and diet:** 3 checked records.
 - **Care and recovery:** 3 checked records.
 
-- **Southeast Asia:** 5 of 35 records. Traditional houses in Malaysia, Indonesia and the Philippines are studied in architecture journals this edition could not read in full.
+- **Southeast Asia:** 5 of 37 records. Traditional houses in Malaysia, Indonesia and the Philippines are studied in architecture journals this edition could not read in full.
 
 - **Care, pregnancy and night heat:** the only study of women's adaptation in pregnancy in India found is a protocol, with findings still to come; a review of state heat plans found twelve of 35 with no recommendations for pregnant or lactating women.
 
