@@ -1,7 +1,7 @@
 ---
 title: "Courtyards, dense lanes and shaded façades in old Rajasthan towns: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/courtyards-lanes/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 

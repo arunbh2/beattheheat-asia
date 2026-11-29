@@ -1,7 +1,7 @@
 ---
 title: "Thatched sheds and water spraying for livestock: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/livestock-sheds/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 

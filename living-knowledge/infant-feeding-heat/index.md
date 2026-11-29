@@ -1,7 +1,7 @@
 ---
 title: "Feeding infants in hot weather: water supplements and exclusive breastfeeding: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/infant-feeding-heat/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 

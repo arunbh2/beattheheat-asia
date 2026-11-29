@@ -1,7 +1,7 @@
 ---
 title: "Resting in tree shade at West Bengal brickfields, and who gets to rest after work: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/brickfield-rest/
-updated: 2026-10-01
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -69,11 +69,11 @@ Where: Discussion. Source: [Global Health Action (Taylor & Francis): Effects of 
 
 ## Who can use it, as the sources show
 
-- Women and girls The source shows limits for this groupAfter work, men rested while women cooked and cared for children.
+- Women and girls The source shows limits for this group [Condition: who does the household work and care](https://beattheheat.asia/living-knowledge/conditions/#household)After work, men rested while women cooked and cared for children.
 
 From claim: After work, male workers went back to rest, but female workers had to look after their children and cook for their families.
 
-- Informal and outdoor workers The source shows limits for this groupWorkers rested only once exhausted, and slowing down cost them output and income.
+- Informal and outdoor workers The source shows limits for this group [Condition: time and a place to rest at work](https://beattheheat.asia/living-knowledge/conditions/#rest) [Condition: income that does not stop when people protect themselves](https://beattheheat.asia/living-knowledge/conditions/#income)Workers rested only once exhausted, and slowing down cost them output and income.
 
 From claim: In three brickfields in West Bengal, workers worked until they were fully exhausted and only then rested for 10 to 15 minutes in the shade of trees; as heat rose they slowed their working speed, which cut productivity.
 

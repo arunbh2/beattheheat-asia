@@ -1,7 +1,7 @@
 ---
 title: "Rajasthani garments and head coverings (as described in the Churu plan): Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/rajasthani-garments/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 

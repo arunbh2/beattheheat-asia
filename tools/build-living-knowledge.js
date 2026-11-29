@@ -27,7 +27,7 @@ const countries = p => [...new Set(p.places.map(pl => C.COUNTRY[pl.country]))].j
 // a public practice as the browser needs it (no held claims, no restricted fields)
 function pub(p, m) {
   return { id: p.id, title: p.title, summary: p.summary, domain: p.domain, category: p.category, climates: p.climates, settings: p.settings, places: p.places, local_names: p.local_names || [], evidence: p.evidence, fit: p.fit,
-    requires: p.requires, labour: p.labour, water: p.water, cost: p.cost, fails_when: p.fails_when, uncertain: p.uncertain, family: p.family, heat_type: p.heat_type || [], region: p.region, access: (p.access || []).map(x => ({ group: x.group, effect: x.effect, text: x.text, claim: x.claim })) };
+    requires: p.requires, labour: p.labour, water: p.water, cost: p.cost, fails_when: p.fails_when, uncertain: p.uncertain, family: p.family, heat_type: p.heat_type || [], region: p.region, access: (p.access || []).map(x => ({ group: x.group, effect: x.effect, text: x.text, claim: x.claim, needs: x.needs || [] })) };
 }
 function card(p) {
   return `<article class="cs-card lk-card" id="p-${esc(p.id)}" data-id="${esc(p.id)}">
@@ -62,7 +62,7 @@ module.exports = function buildLivingKnowledge({ page, write, V }) {
     return `<section class="lk-sec"><h2>Learn from elsewhere</h2><p class="lk-sub">${esc(T.learn)}</p><ul class="lk-claims">${ls.map(l => { const o = l.a === p.id ? l.b : l.a;
       return `<li class="lk-claim">${chip("link", C.LINK[l.kind], C.LINK_NOTE[l.kind])} <a href="/living-knowledge/${esc(o)}/">${esc(title(o))}</a>
         <p><b>What matches:</b> ${esc(l.matches.join(" "))}</p><p><b>What differs:</b> ${esc(l.differs.join(" "))}</p><p><b>Test first:</b> ${esc(l.test_first)}</p><p class="lk-sub">${esc(l.basis)}</p></li>`; }).join("")}</ul></section>`; };
-  const nav = cur => `<nav class="lk-nav" aria-label="Living Knowledge">${[["", "Browse"], ["fit/", "Fit questions"], ["compare/", "Compare"], ["churu/", "Churu example"], ["coverage/", "Coverage and gaps"], ["method/", "Method and rights"]].map(([u, l]) => `<a href="/living-knowledge/${u}"${cur === u ? ' aria-current="page"' : ""}>${esc(l)}</a>`).join("")}</nav>`;
+  const nav = cur => `<nav class="lk-nav" aria-label="Living Knowledge">${[["", "Browse"], ["fit/", "Fit questions"], ["compare/", "Compare"], ["conditions/", "Conditions"], ["churu/", "Churu example"], ["coverage/", "Coverage and gaps"], ["method/", "Method and rights"]].map(([u, l]) => `<a href="/living-knowledge/${u}"${cur === u ? ' aria-current="page"' : ""}>${esc(l)}</a>`).join("")}</nav>`;
   const hero = (eyebrow, h, lede) => `<header class="pg-hero"><div class="container"><p class="eyebrow">${eyebrow}</p><h1 class="pg-h1">${esc(h)}</h1>${lede ? `<p class="pg-lede">${esc(lede)}</p>` : ""}</div></header>`;
   const opts = (o, any) => `<option value="">${esc(any)}</option>` + o.map(([v, l]) => `<option value="${esc(v)}">${esc(l)}</option>`).join("");
   const used = f => [...new Set(P.flatMap(f))];
@@ -79,7 +79,7 @@ module.exports = function buildLivingKnowledge({ page, write, V }) {
       <ul class="lk-ways">${Object.entries(C.DOMAIN).map(([k, l]) => { const n = P.filter(p => p.domain === k).length; return `<li><a href="?domain=${k}" data-quick="domain=${k}"><b>${esc(l)}</b><span>${n ? `${n} record${n === 1 ? "" : "s"}` : "No records yet: a gap"}</span></a></li>`; }).join("")}</ul>
       <h3 class="lk-h3">Families: one idea, many places</h3>
       <ul class="lk-ways">${m.families.filter(f => f.instances.length).map(f => `<li><a href="/living-knowledge/family/${esc(f.id)}/"><b>${esc(f.title)}</b><span>${f.instances.length} local version${f.instances.length === 1 ? "" : "s"}${m.publicLinks.some(l => l.family === f.id) ? " · compared across places" : ""}</span></a></li>`).join("")}</ul>
-      <p class="lk-more"><a href="/living-knowledge/fit/">Answer four questions about your setting</a> · <a href="/living-knowledge/churu/">How a city plan uses local practice</a> · <a href="/living-knowledge/coverage/">What has and has not been found</a> · Views for ${C.STAKE.map(([k, l]) => `<a href="/living-knowledge/for/${k}/">${esc(l.toLowerCase())}</a>`).join(", ")}</p></section>
+      <p class="lk-more"><a href="/living-knowledge/fit/">Answer four questions about your setting</a> · <a href="/living-knowledge/churu/">How a city plan uses local practice</a> · <a href="/living-knowledge/coverage/">What has and has not been found</a> · <a href="/living-knowledge/conditions/">What lets people use a practice</a> · Views for ${C.STAKE.map(([k, l]) => `<a href="/living-knowledge/for/${k}/">${esc(l.toLowerCase())}</a>`).join(", ")}</p></section>
     <section id="browse" aria-labelledby="browse-h"><h2 class="hub-h" id="browse-h">Browse the practices</h2>
       <form class="lk-filters" role="search" onsubmit="return false" aria-label="Filter practices" data-js hidden>
         <label class="lk-f lk-f--q"><span>Search names and places</span><input type="search" data-f="q" placeholder="For example: matka, roof, Dhaka"></label>
@@ -109,7 +109,7 @@ module.exports = function buildLivingKnowledge({ page, write, V }) {
   write("living-knowledge", page("living-knowledge", T.title, `${T.lede} ${P.length} documented practices from South and Southeast Asia, each with its evidence, limits and what it takes to keep it usable.`, body, css));
 
   // ---- detail pages
-  const keep = new Set([...P.map(p => p.id), "compare", "fit", "coverage", "method", "churu", "for", "family"]), dir = path.join(ROOT, "living-knowledge");
+  const keep = new Set([...P.map(p => p.id), "compare", "fit", "coverage", "method", "churu", "for", "family", "conditions"]), dir = path.join(ROOT, "living-knowledge");
   fs.readdirSync(dir).filter(d => fs.statSync(path.join(dir, d)).isDirectory() && !keep.has(d)).forEach(d => fs.rmSync(path.join(dir, d), { recursive: true }));
   P.forEach(p => {
     const g = C.guidance(p), sourced = p.claim_records.filter(c => c.status === "guidance" || c.status === "policy");
@@ -136,7 +136,7 @@ module.exports = function buildLivingKnowledge({ page, write, V }) {
       <div><dt>Where it may not work</dt><dd>${esc(p.fails_when)}</dd></div>
       <div><dt>Elsewhere</dt><dd>Requires local assessment. It has not been tested beyond the places named, and hotter nights, water shortages or crowding can change how it performs.</dd></div></dl></section>
     <section class="lk-sec"><h2>Benefits, uncertainties and cautions</h2><dl class="lk-dl"><div><dt>Observed or described benefits</dt><dd>${esc(p.benefits)}</dd></div><div><dt>Still uncertain</dt><dd>${esc(p.uncertain)}</dd></div><div><dt>Cautions</dt><dd>${esc(p.contraindications)}</dd></div></dl></section>
-    <section class="lk-sec"><h2>Who can use it, as the sources show</h2>${(p.access || []).length ? `<ul class="lk-claims">${p.access.map(x => `<li class="lk-claim">${chip("access", C.ACCESS[x.group].label)} ${chip("effect-" + x.effect, C.EFFECT[x.effect])}<p>${esc(x.text)}</p><p class="lk-sub">From claim: ${esc((m.byClaim[x.claim] || {}).text || x.claim)}</p></li>`).join("")}</ul>` : ""}<p class="lk-sub">${esc((p.access || []).length ? T.access.some : T.access.none)}</p></section>
+    <section class="lk-sec"><h2>Who can use it, as the sources show</h2>${(p.access || []).length ? `<ul class="lk-claims">${p.access.map(x => `<li class="lk-claim">${chip("access", C.ACCESS[x.group].label)} ${chip("effect-" + x.effect, C.EFFECT[x.effect])}${(x.needs || []).map(n => ` <a class="lk-chip lk-chip--cond" href="/living-knowledge/conditions/#${n}">Condition: ${esc(C.CONDITION[n].label.toLowerCase())}</a>`).join("")}<p>${esc(x.text)}</p><p class="lk-sub">From claim: ${esc((m.byClaim[x.claim] || {}).text || x.claim)}</p></li>`).join("")}</ul>` : ""}<p class="lk-sub">${esc((p.access || []).length ? T.access.some : T.access.none)}</p></section>
     <section class="lk-sec cs-panel lk-possible"><h2>What makes this possible?</h2><dl class="lk-dl">${possible.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl></section>
     <section class="lk-sec"><h2>What can I do with this?</h2>
       ${sourced.length ? `<h3>What the sources say</h3><ul class="he-list">${sourced.map(c => `<li>${chip("ev-" + c.status, C.STATUS[c.status])} ${esc(c.text)}</li>`).join("")}</ul>` : ""}
@@ -223,6 +223,27 @@ module.exports = function buildLivingKnowledge({ page, write, V }) {
     ${m.held.length ? `<p class="lk-sub">${m.held.length} draft record${m.held.length === 1 ? " is" : "s are"} held back until every claim passes the source check.</p>` : ""}
   </div>`, css));
 
+  // ---- conditions: read across every record's access entries
+  {
+    const TC = T.conditions, E = M.conditions(P), title = id => (P.find(p => p.id === id) || {}).title || id;
+    const line = x => `<li class="lk-claim">${chip("access", C.ACCESS[x.group].label)} ${chip("effect-" + x.effect, C.EFFECT[x.effect])}<p>${esc(x.text)}</p><p class="lk-sub"><a href="/living-knowledge/${esc(x.practice)}/">${esc(title(x.practice))}</a> · Practice documented in ${esc(x.places)} · ${esc(C.STATUS[x.status] || "")}. From claim: ${esc(x.claimText)}</p></li>`;
+    const groups = Object.keys(C.ACCESS).filter(g => E.named.some(x => x.group === g));
+    write("living-knowledge/conditions", page("living-knowledge/conditions", "What lets people use a practice: Living Knowledge", TC.lede,
+      `${hero('<a href="/living-knowledge/">Living Knowledge</a>', TC.h, TC.lede)}
+  <div class="container lk">${nav("conditions/")}
+    <p>${esc(TC.how)}</p>
+    <div class="cs-note cs-note--watch"><p class="cs-note__label">A pattern across the records</p><p>${esc(TC.pattern)}</p><p class="lk-sub">${esc(TC.reading)}</p></div>
+    <nav aria-label="Conditions"><ul class="lk-chips">${E.list.map(c => `<li><a class="lk-chip lk-chip--cond" href="#${c.id}">${esc(c.label)}</a></li>`).join("")}</ul></nav>
+    ${E.list.map(c => `<section class="lk-sec" id="${c.id}"><h2>${esc(c.label)}</h2>${c.tax ? `<p class="lk-sub">In the site's equity taxonomy: <a href="/heat-health-and-equity/#taxonomy">${esc(c.taxLabel)}</a>.</p>` : ""}<ul class="lk-claims">${c.entries.map(line).join("")}</ul></section>`).join("")}
+    <section class="cty-s"><h2>${esc(TC.matrix)}</h2><p class="lk-sub">${esc(TC.matrixNote)}</p>
+      <div class="lk-tablewrap" role="region" aria-label="${esc(TC.matrix)}" tabindex="0"><table class="lk-table"><caption class="visually-hidden">${esc(TC.matrix)}</caption>
+      <thead><tr><th scope="col">Condition</th>${groups.map(g => `<th scope="col">${esc(C.ACCESS[g].label)}</th>`).join("")}</tr></thead>
+      <tbody>${E.list.map(c => `<tr><th scope="row"><a href="#${c.id}">${esc(c.label)}</a></th>${groups.map(g => { const ids = [...new Set(c.entries.filter(x => x.group === g).map(x => x.practice))]; return `<td>${ids.map(id => `<a href="/living-knowledge/${esc(id)}/">${esc(title(id))}</a>`).join("; ")}</td>`; }).join("")}</tr>`).join("")}</tbody></table></div></section>
+    ${E.unnamed.length ? `<section class="cty-s"><h2>${esc(TC.unnamed)}</h2><ul class="lk-claims">${E.unnamed.map(line).join("")}</ul></section>` : ""}
+    <section class="cty-s"><h2>Decisions that need evidence</h2><p>${esc(TC.next)}</p><p class="lk-sub">${esc(T.editorial)}</p></section>
+  </div>`, css));
+  }
+
   // ---- method and rights
   write("living-knowledge/method", page("living-knowledge/method", "Method and rights: Living Knowledge", "How the Living Knowledge repository was researched, what each evidence label means, how knowledge rights are handled, and how it is updated and corrected.",
     `${hero('<a href="/living-knowledge/">Living Knowledge</a>', "Method and rights", "How this was researched, what the labels mean, and whose knowledge it is.")}
@@ -279,7 +300,9 @@ module.exports = function buildLivingKnowledge({ page, write, V }) {
 module.exports.md = function md() {
   const m = M.load(), P = m.public;
   return [`## Living Knowledge: local practices for heat resilience`, "", T.lede, "", `${SITE}/living-knowledge/ · data ${SITE}/living-knowledge/practices.json`, "", ...T.limits.map(l => `- ${l}`), "",
-    ...P.map(p => `- ${p.title} (${C.DOMAIN[p.domain]}; ${C.CATEGORY[p.category]}; documented in ${countries(p)}; evidence: ${p.evidence.map(e => C.STATUS[e]).join(", ")}). ${p.summary} Limits: ${p.fails_when}${(p.access || []).length ? ` Who can use it, as the sources show: ${p.access.map(x => `${C.ACCESS[x.group].label} (${C.EFFECT[x.effect].replace(/^The source shows |^The source names /, "").toLowerCase()}): ${x.text}`).join(" ")}` : ""} ${SITE}/living-knowledge/${p.id}/`), ""].join("\n");
+    ...P.map(p => `- ${p.title} (${C.DOMAIN[p.domain]}; ${C.CATEGORY[p.category]}; documented in ${countries(p)}; evidence: ${p.evidence.map(e => C.STATUS[e]).join(", ")}). ${p.summary} Limits: ${p.fails_when}${(p.access || []).length ? ` Who can use it, as the sources show: ${p.access.map(x => `${C.ACCESS[x.group].label} (${C.EFFECT[x.effect].replace(/^The source shows |^The source names /, "").toLowerCase()}): ${x.text}`).join(" ")}` : ""} ${SITE}/living-knowledge/${p.id}/`), "",
+    `### ${T.conditions.h}`, "", T.conditions.lede, "", T.conditions.how, "", `${SITE}/living-knowledge/conditions/`, "",
+    ...M.conditions(P).list.map(c => `- ${c.label}: ${c.entries.map(x => `${C.ACCESS[x.group].label}, ${x.practice.replace(/-/g, " ")} (${x.text})`).join("; ")}`), ""].join("\n");
 };
 // "Local practices" lines on the pages a practice links to (between <!--lk-ctx--> markers, safe to rerun)
 module.exports.context = function context() {

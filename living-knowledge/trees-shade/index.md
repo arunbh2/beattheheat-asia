@@ -1,7 +1,7 @@
 ---
 title: "Trees around homes and shared spaces: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/trees-shade/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 

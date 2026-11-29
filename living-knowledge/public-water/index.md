@@ -1,7 +1,7 @@
 ---
 title: "Public water points: pots, taps and reservoirs: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/public-water/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 

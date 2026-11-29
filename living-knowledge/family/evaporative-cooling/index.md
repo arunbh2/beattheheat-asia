@@ -1,7 +1,7 @@
 ---
 title: "Cooling by evaporation: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/family/evaporative-cooling/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 

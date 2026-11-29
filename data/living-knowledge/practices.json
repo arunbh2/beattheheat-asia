@@ -643,6 +643,9 @@
      "group": "women",
      "effect": "limited",
      "claim": "c-cook-who",
+     "needs": [
+      "household"
+     ],
      "text": "WHO notes that where women do most indoor cooking in hot weather, kitchen heat falls mainly on them."
     }
    ],
@@ -1920,12 +1923,18 @@
      "group": "workers",
      "effect": "limited",
      "claim": "c-work-wages",
+     "needs": [
+      "income"
+     ],
      "text": "Daily-wage workers described lost wages when heat kept them from work, so shifting hours costs them income."
     },
     {
      "group": "older",
      "effect": "limited",
      "claim": "c-work-dhaka",
+     "needs": [
+      "income"
+     ],
      "text": "Older informal workers in Dhaka shift their schedules, but the source found this largely insufficient given their economic constraints."
     }
    ],
@@ -3342,6 +3351,9 @@
      "group": "settlements",
      "effect": "uses",
      "claim": "c-neigh-warn",
+     "needs": [
+      "information"
+     ],
      "text": "In Ahmedabad's slums, more households heard warnings from other people than from the media."
     }
    ],
@@ -3450,6 +3462,9 @@
      "group": "workers",
      "effect": "limited",
      "claim": "c-site-gap",
+     "needs": [
+      "rest"
+     ],
      "text": "The rest room had no fan and was too small for all workers, and measured heat stayed above recommended limits."
     }
    ],
@@ -3565,6 +3580,9 @@
      "group": "settlements",
      "effect": "condition",
      "claim": "c-roof-slum-tenure",
+     "needs": [
+      "tenure"
+     ],
      "text": "The Ahmedabad slum study notes that these roofs need no legal sanction and can be taken down and moved, which protects the investment of households without secure tenure."
     },
     {
@@ -3793,6 +3811,9 @@
      "group": "settlements",
      "effect": "excluded",
      "claim": "c-pond-slum",
+     "needs": [
+      "sanitation"
+     ],
      "text": "Slum residents had no ponds, and limited water and privacy kept them from bathing at home."
     }
    ],
@@ -3916,12 +3937,18 @@
      "group": "women",
      "effect": "limited",
      "claim": "c-bottle-wait",
+     "needs": [
+      "sanitation"
+     ],
      "text": "With no toilets, women usually waited 5 to 6 hours before going to find a place to urinate."
     },
     {
      "group": "women",
      "effect": "condition",
      "claim": "c-bottle-toilets",
+     "needs": [
+      "sanitation"
+     ],
      "text": "About 23% of women said they would drink more if toilet access improved."
     }
    ],
@@ -4030,12 +4057,19 @@
      "group": "women",
      "effect": "limited",
      "claim": "c-brick-home",
+     "needs": [
+      "household"
+     ],
      "text": "After work, men rested while women cooked and cared for children."
     },
     {
      "group": "workers",
      "effect": "limited",
      "claim": "c-brick-rest",
+     "needs": [
+      "rest",
+      "income"
+     ],
      "text": "Workers rested only once exhausted, and slowing down cost them output and income."
     }
    ],

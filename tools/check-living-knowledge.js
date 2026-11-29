@@ -97,6 +97,17 @@ if (exists("living-knowledge/index.html")) {
   const withAcc = P.find(p => (p.access || []).length), without = P.find(p => !(p.access || []).length);
   ok(!withAcc || read(`living-knowledge/${withAcc.id}/index.html`).includes("Who can use it, as the sources show"), "a practice with access entries shows who can use it");
   ok(!without || read(`living-knowledge/${without.id}/index.html`).includes("do not describe who can or cannot use it"), "a practice without access entries says the sources do not describe it, never implying anyone is excluded");
+  // conditions page: every named condition is known, maps to a provision where one exists, and every entry on it is an
+  // access entry of a public practice (nothing inferred, nothing from a held record)
+  const EQT = require("./equity-taxonomy.js").T, prov = new Set((EQT.provisions || []).map(v => v.id));
+  ok(Object.values(C.CONDITION).every(c => c.tax === null || prov.has(c.tax)), "each condition maps to a provision in the equity taxonomy where one exists");
+  ok(m.practices.every(p => (p.access || []).every(x => (x.needs || []).every(n => C.CONDITION[n]))), "every condition named on an access entry is a known condition");
+  const CD = M.conditions(P), cpage = read("living-knowledge/conditions/index.html");
+  ok(CD.list.every(c => cpage.includes(`id="${c.id}"`)) && CD.named.every(x => cpage.includes(x.text.replace(/&/g, "&amp;").replace(/"/g, "&quot;"))), "the conditions page shows every condition named and every entry under it");
+  ok(CD.all.every(x => P.some(p => p.id === x.practice && p.access.some(a => a.claim === x.claim))), "every line on the conditions page is an access entry of a public practice");
+  ok(cpage.includes("editorial reading") && cpage.includes("not a finding that it does not matter"), "the conditions page says the grouping is an editorial reading and a missing condition is not a finding");
+  ok(!CD.named.length || read(`living-knowledge/${CD.named[0].practice}/index.html`).includes(`/living-knowledge/conditions/#${CD.named[0].needs[0]}`), "an access entry that names a condition links to it on the conditions page");
+  ok(read("llms-full.txt").includes("/living-knowledge/conditions/"), "llms-full.txt carries the conditions section");
 }
 
 // ---- refresh never empties the data

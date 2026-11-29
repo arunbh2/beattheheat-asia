@@ -1,7 +1,7 @@
 ---
 title: "Shaded streets and covered walkways: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/street-shade/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Chalivendrams: summer drinking-water booths kept by social organisations: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/chalivendram/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Cooling off in village ponds, south of Kolkata: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/village-ponds/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -77,7 +77,7 @@ From claim: In the rural villages, ponds were common and frequently used by men,
 
 From claim: In the rural villages, ponds were common and frequently used by men, significantly more than women, to cool off during the day.
 
-- People in slums and informal settlements The source shows this group left outSlum residents had no ponds, and limited water and privacy kept them from bathing at home.
+- People in slums and informal settlements The source shows this group left out [Condition: water, toilets and privacy](https://beattheheat.asia/living-knowledge/conditions/#sanitation)Slum residents had no ponds, and limited water and privacy kept them from bathing at home.
 
 From claim: No such opportunity existed in the slums, where limited water and privacy meant showers or sponge baths were not generally used.
 

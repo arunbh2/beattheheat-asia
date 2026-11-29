@@ -1,7 +1,7 @@
 ---
 title: "Homemade drinks named in state heat advice: lassi, torani, lemon water and buttermilk: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/plan-homemade-drinks/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 

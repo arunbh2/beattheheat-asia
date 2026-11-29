@@ -129,7 +129,7 @@ module.exports = [
    who: { decides: "Neighbours", pays: "Nobody", maintains: "Neighbourhood relationships", benefits: "Households in the area" },
    evaluation: ["Do households who hear warnings from neighbours act on them as often as those who hear them from the media?"], links: { solutions: [], pages: [] },
    fit: { humidity: "both", water: "none", control: "none", setting: ["home", "public"] },
-   access: [{ group: "settlements", effect: "uses", claim: "c-neigh-warn", text: "In Ahmedabad's slums, more households heard warnings from other people than from the media." }],
+   access: [{ group: "settlements", effect: "uses", claim: "c-neigh-warn", needs: ["information"], text: "In Ahmedabad's slums, more households heard warnings from other people than from the media." }],
    claims: [
     c("c-neigh-warn", "Of households that heard heat warnings in 2011, 53.3% heard them through others and 46.7% through the media.", "reported", "reach", T("ahmedabad-slums", "53.3% heard them through others", "300 households"), "Results, section 3.5",
       { quant: { value: 53.3, unit: "% of households that heard warnings", comparator: "46.7% heard them through the media", period: "Summer 2011", setting: "300 slum households, Ahmedabad" } }),
@@ -152,7 +152,7 @@ module.exports = [
    who: { decides: "Workers, within what supervisors allow", pays: "Employer for water and shade", maintains: "Employer", benefits: "Workers" },
    evaluation: ["How often can workers take shade breaks, and does pay change when they do?"], links: { solutions: [], pages: [["/rest-without-losing-income/", "Rest without losing income"]] },
    fit: { humidity: "both", water: "some", control: "employer", setting: ["work"] },
-   access: [{ group: "workers", effect: "limited", claim: "c-site-gap", text: "The rest room had no fan and was too small for all workers, and measured heat stayed above recommended limits." }],
+   access: [{ group: "workers", effect: "limited", claim: "c-site-gap", needs: ["rest"], text: "The rest room had no fan and was too small for all workers, and measured heat stayed above recommended limits." }],
    claims: [
     c("c-site-practice", "Workers reported drinking a large amount of water, sprinkling their face with water and resting in the shade to prevent heat illness.", "reported", "use", T("gandhinagar-construction", "sprinkling their face with water, resting in the shade", "Gujarati"), "Results, awareness of preventive measures"),
     c("c-site-gap", "Workers said the rest room had no fan and was not enough for all workers; heat was measured on site in summer 2014.", "reported", "constraint", T("gandhinagar-construction", "Restroom has no fan", "summer 2014"), "Results, focus groups; methods")
@@ -174,7 +174,7 @@ module.exports = [
    who: { decides: "Households or the municipality's programme", pays: "Programme or household", maintains: "Household", benefits: "Occupants" },
    evaluation: ["Measure indoor temperatures under lime-washed and untreated roofs through a hot season, and track how long the wash lasts."], links: { solutions: [], pages: [["/plan/", "Plan a heat response"]] },
    fit: { humidity: "both", water: "none", control: "household", setting: ["home"] },
-   access: [{ group: "settlements", effect: "condition", claim: "c-roof-slum-tenure", text: "The Ahmedabad slum study notes that these roofs need no legal sanction and can be taken down and moved, which protects the investment of households without secure tenure." }, { group: "settlements", effect: "uses", claim: "c-roof-slum-measured", text: "Measured in slum homes in Ahmedabad: reflective white roof paint lowered indoor temperature compared with untreated roofs." }],
+   access: [{ group: "settlements", effect: "condition", claim: "c-roof-slum-tenure", needs: ["tenure"], text: "The Ahmedabad slum study notes that these roofs need no legal sanction and can be taken down and moved, which protects the investment of households without secure tenure." }, { group: "settlements", effect: "uses", claim: "c-roof-slum-measured", text: "Measured in slum homes in Ahmedabad: reflective white roof paint lowered indoor temperature compared with untreated roofs." }],
    claims: [
     c("c-roof-ka-trad", "Karnataka's plan states that light-coloured roofs have been used as traditional heat management techniques in India.", "policy", "policy", T("karnataka-hap", "Light-colored roofs have been used", "traditional heat management techniques"), "Karnataka State Heat Wave Action Plan 2024-25, cool roofs section"),
     c("c-roof-ka-collate", "The plan proposes involving the forest department to collate local coping and adaptation strategies and vernacular building materials.", "policy", "policy", T("karnataka-hap", "collate local coping and adaptation strategies", "vernacular building materials"), "Karnataka State Heat Wave Action Plan 2024-25, long-term measures"),
@@ -215,7 +215,7 @@ module.exports = [
    who: { decides: "Village custom", pays: "Nobody", maintains: "Village (pond upkeep)", benefits: "Mainly older men, in this study" },
    evaluation: ["What would give women and slum residents a private, safe way to cool off with water?"], links: { solutions: [], pages: [["/heat-health-and-equity/", "Heat, health and equity"]] },
    fit: { humidity: "humid", water: "high", control: "none", setting: ["neighbourhood"] },
-   access: [{ group: "women", effect: "limited", claim: "c-pond-men", text: "Older men used the ponds to cool off significantly more than older women." }, { group: "older", effect: "uses", claim: "c-pond-men", text: "Older men in the villages used ponds during the day." }, { group: "settlements", effect: "excluded", claim: "c-pond-slum", text: "Slum residents had no ponds, and limited water and privacy kept them from bathing at home." }],
+   access: [{ group: "women", effect: "limited", claim: "c-pond-men", text: "Older men used the ponds to cool off significantly more than older women." }, { group: "older", effect: "uses", claim: "c-pond-men", text: "Older men in the villages used ponds during the day." }, { group: "settlements", effect: "excluded", claim: "c-pond-slum", needs: ["sanitation"], text: "Slum residents had no ponds, and limited water and privacy kept them from bathing at home." }],
    claims: [
     c("c-pond-men", "In the rural villages, ponds were common and frequently used by men, significantly more than women, to cool off during the day.", "observed", "use", T("kolkata-elderly", "ponds were common and frequently used by men (significantly more than women) to cool off during the day", "75 km south of Kolkata", "130 elderly residents of Kolkata slums and 180 elderly residents of rural villages"), "Discussion"),
     c("c-pond-slum", "No such opportunity existed in the slums, where limited water and privacy meant showers or sponge baths were not generally used.", "observed", "constraint", T("kolkata-elderly", "No such opportunity existed in the slums", "limited privacy"), "Discussion")
@@ -238,8 +238,8 @@ module.exports = [
    evaluation: ["Do women drink more, and report fewer urinary problems, once private toilets are provided at hot workplaces?"], links: { solutions: [], pages: [["/heat-health-and-equity/", "Heat, health and equity"], ["/rest-without-losing-income/", "Rest without losing income"]] },
    fit: { humidity: "both", water: "high", control: "employer", setting: ["work"] },
    access: [{ group: "workers", effect: "uses", claim: "c-bottle-practice", text: "Salt pan workers bring their own bottles and refill them at work." },
-     { group: "women", effect: "limited", claim: "c-bottle-wait", text: "With no toilets, women usually waited 5 to 6 hours before going to find a place to urinate." },
-     { group: "women", effect: "condition", claim: "c-bottle-toilets", text: "About 23% of women said they would drink more if toilet access improved." }],
+     { group: "women", effect: "limited", claim: "c-bottle-wait", needs: ["sanitation"], text: "With no toilets, women usually waited 5 to 6 hours before going to find a place to urinate." },
+     { group: "women", effect: "condition", claim: "c-bottle-toilets", needs: ["sanitation"], text: "About 23% of women said they would drink more if toilet access improved." }],
    claims: [
     c("c-bottle-practice", "At seven salt pans in Marakkanam and Vedharanyam, workers brought water bottles from home and could refill them at the workplace; there were no shaded areas to rest.", "observed", "use", T("tn-salt-pans", "brought water bottles from home and could refill them at the workplace", "no shaded areas for the workers to rest", "4 in Marakkanam and 3 in Vedharanyam", "352 workers"), "Results, workplace observations"),
     c("c-bottle-wait", "Women usually waited 5 to 6 hours before going in search of a place to urinate, because there were no toilets.", "observed", "constraint", T("tn-salt-pans", "females usually waited 5 to 6 hours before going in search of a urinating spot"), "Results"),
@@ -263,8 +263,8 @@ module.exports = [
    who: { decides: "Workers, under piece-rate pressure", pays: "Workers, in lost output", maintains: "Kiln owners (shade, water)", benefits: "Workers" },
    evaluation: ["Would scheduled paid breaks, before exhaustion, change heart rate and output over a shift?"], links: { solutions: [], pages: [["/rest-without-losing-income/", "Rest without losing income"]] },
    fit: { humidity: "both", water: "some", control: "employer", setting: ["work"] },
-   access: [{ group: "women", effect: "limited", claim: "c-brick-home", text: "After work, men rested while women cooked and cared for children." },
-     { group: "workers", effect: "limited", claim: "c-brick-rest", text: "Workers rested only once exhausted, and slowing down cost them output and income." }],
+   access: [{ group: "women", effect: "limited", claim: "c-brick-home", needs: ["household"], text: "After work, men rested while women cooked and cared for children." },
+     { group: "workers", effect: "limited", claim: "c-brick-rest", needs: ["rest", "income"], text: "Workers rested only once exhausted, and slowing down cost them output and income." }],
    claims: [
     c("c-brick-rest", "In three brickfields in West Bengal, workers worked until they were fully exhausted and only then rested for 10 to 15 minutes in the shade of trees; as heat rose they slowed their working speed, which cut productivity.", "observed", "use", T("wb-brickfields", "worked until they were fully exhausted", "rest for 10–15 min in the shades of the trees", "slow down their working speed and increase their cycle time", "three brickfields of West Bengal"), "Results and discussion"),
     c("c-brick-home", "After work, male workers went back to rest, but female workers had to look after their children and cook for their families.", "observed", "constraint", T("wb-brickfields", "male counterparts go back to take rest, but the female workers have to manage their children and cook food"), "Discussion")

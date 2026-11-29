@@ -30,6 +30,7 @@ const practices = REC.map(p0 => {
  // who can use it, as the sources show: each entry names a group and an effect and cites one of this practice's claims
  p.access = p0.access || meta.access || [];
  p.access.forEach(x => { if (!CORE.ACCESS[x.group]) bad.push(`${p.id}: access group ${x.group}`); if (!CORE.EFFECT[x.effect]) bad.push(`${p.id}: access effect ${x.effect}`);
+  (x.needs || []).forEach(n => { if (!CORE.CONDITION[n]) bad.push(`${p.id}: access condition ${n}`); });
   if (!x.text) bad.push(`${p.id}: access entry needs its text`); if (!(p0.claims || []).some(c => c.id === x.claim)) bad.push(`${p.id}: access entry cites ${x.claim}, not one of its claims`); });
  p.local_names = (p0.local_names || []).map(n => Object.assign({ script: "Latin script (romanised)", translation_status: (meta.names || {})[n.name] || "from the source" }, n));
  p.local_names.forEach(n => { if (!n.language) bad.push(`${p.id}: local name ${n.name} has no language`); });

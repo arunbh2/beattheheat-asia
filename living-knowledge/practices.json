@@ -726,7 +726,10 @@
      "group": "women",
      "effect": "limited",
      "text": "WHO notes that where women do most indoor cooking in hot weather, kitchen heat falls mainly on them.",
-     "claim": "c-cook-who"
+     "claim": "c-cook-who",
+     "needs": [
+      "household"
+     ]
     }
    ],
    "url": "https://beattheheat.asia/living-knowledge/cooking-timing/",
@@ -2175,13 +2178,19 @@
      "group": "workers",
      "effect": "limited",
      "text": "Daily-wage workers described lost wages when heat kept them from work, so shifting hours costs them income.",
-     "claim": "c-work-wages"
+     "claim": "c-work-wages",
+     "needs": [
+      "income"
+     ]
     },
     {
      "group": "older",
      "effect": "limited",
      "text": "Older informal workers in Dhaka shift their schedules, but the source found this largely insufficient given their economic constraints.",
-     "claim": "c-work-dhaka"
+     "claim": "c-work-dhaka",
+     "needs": [
+      "income"
+     ]
     }
    ],
    "url": "https://beattheheat.asia/living-knowledge/work-timing/",
@@ -2341,7 +2350,8 @@
      "group": "workers",
      "effect": "uses",
      "text": "Construction workers in Bangladesh were more likely than welders to report taking more regular breaks.",
-     "claim": "c-breaks-bd"
+     "claim": "c-breaks-bd",
+     "needs": []
     }
    ],
    "url": "https://beattheheat.asia/living-knowledge/rest-breaks/",
@@ -3552,7 +3562,8 @@
      "group": "settlements",
      "effect": "uses",
      "text": "Described by households in a resettlement colony with damp, poorly ventilated homes.",
-     "claim": "c-floor-delhi"
+     "claim": "c-floor-delhi",
+     "needs": []
     }
    ],
    "url": "https://beattheheat.asia/living-knowledge/floor-wetting/",
@@ -3678,7 +3689,8 @@
      "group": "settlements",
      "effect": "uses",
      "text": "Resettlement colony residents slept on the ground or outdoors; the source does not report who could not do so safely.",
-     "claim": "c-sleep-delhi"
+     "claim": "c-sleep-delhi",
+     "needs": []
     }
    ],
    "url": "https://beattheheat.asia/living-knowledge/sleeping-cool/",
@@ -3922,7 +3934,10 @@
      "group": "settlements",
      "effect": "uses",
      "text": "In Ahmedabad's slums, more households heard warnings from other people than from the media.",
-     "claim": "c-neigh-warn"
+     "claim": "c-neigh-warn",
+     "needs": [
+      "information"
+     ]
     }
    ],
    "url": "https://beattheheat.asia/living-knowledge/neighbour-warnings/",
@@ -4068,7 +4083,10 @@
      "group": "workers",
      "effect": "limited",
      "text": "The rest room had no fan and was too small for all workers, and measured heat stayed above recommended limits.",
-     "claim": "c-site-gap"
+     "claim": "c-site-gap",
+     "needs": [
+      "rest"
+     ]
     }
    ],
    "url": "https://beattheheat.asia/living-knowledge/site-water-shade/",
@@ -4199,13 +4217,17 @@
      "group": "settlements",
      "effect": "condition",
      "text": "The Ahmedabad slum study notes that these roofs need no legal sanction and can be taken down and moved, which protects the investment of households without secure tenure.",
-     "claim": "c-roof-slum-tenure"
+     "claim": "c-roof-slum-tenure",
+     "needs": [
+      "tenure"
+     ]
     },
     {
      "group": "settlements",
      "effect": "uses",
      "text": "Measured in slum homes in Ahmedabad: reflective white roof paint lowered indoor temperature compared with untreated roofs.",
-     "claim": "c-roof-slum-measured"
+     "claim": "c-roof-slum-measured",
+     "needs": []
     }
    ],
    "url": "https://beattheheat.asia/living-knowledge/plan-light-roofs/",
@@ -4364,7 +4386,8 @@
      "group": "settlements",
      "effect": "uses",
      "text": "Slum households used straw on roofs; households outside slums used paint instead.",
-     "claim": "c-straw-report"
+     "claim": "c-straw-report",
+     "needs": []
     }
    ],
    "url": "https://beattheheat.asia/living-knowledge/straw-roofs/",
@@ -4484,19 +4507,24 @@
      "group": "women",
      "effect": "limited",
      "text": "Older men used the ponds to cool off significantly more than older women.",
-     "claim": "c-pond-men"
+     "claim": "c-pond-men",
+     "needs": []
     },
     {
      "group": "older",
      "effect": "uses",
      "text": "Older men in the villages used ponds during the day.",
-     "claim": "c-pond-men"
+     "claim": "c-pond-men",
+     "needs": []
     },
     {
      "group": "settlements",
      "effect": "excluded",
      "text": "Slum residents had no ponds, and limited water and privacy kept them from bathing at home.",
-     "claim": "c-pond-slum"
+     "claim": "c-pond-slum",
+     "needs": [
+      "sanitation"
+     ]
     }
    ],
    "url": "https://beattheheat.asia/living-knowledge/village-ponds/",
@@ -4624,19 +4652,26 @@
      "group": "workers",
      "effect": "uses",
      "text": "Salt pan workers bring their own bottles and refill them at work.",
-     "claim": "c-bottle-practice"
+     "claim": "c-bottle-practice",
+     "needs": []
     },
     {
      "group": "women",
      "effect": "limited",
      "text": "With no toilets, women usually waited 5 to 6 hours before going to find a place to urinate.",
-     "claim": "c-bottle-wait"
+     "claim": "c-bottle-wait",
+     "needs": [
+      "sanitation"
+     ]
     },
     {
      "group": "women",
      "effect": "condition",
      "text": "About 23% of women said they would drink more if toilet access improved.",
-     "claim": "c-bottle-toilets"
+     "claim": "c-bottle-toilets",
+     "needs": [
+      "sanitation"
+     ]
     }
    ],
    "url": "https://beattheheat.asia/living-knowledge/work-water-bottles/",
@@ -4794,13 +4829,20 @@
      "group": "women",
      "effect": "limited",
      "text": "After work, men rested while women cooked and cared for children.",
-     "claim": "c-brick-home"
+     "claim": "c-brick-home",
+     "needs": [
+      "household"
+     ]
     },
     {
      "group": "workers",
      "effect": "limited",
      "text": "Workers rested only once exhausted, and slowing down cost them output and income.",
-     "claim": "c-brick-rest"
+     "claim": "c-brick-rest",
+     "needs": [
+      "rest",
+      "income"
+     ]
     }
    ],
    "url": "https://beattheheat.asia/living-knowledge/brickfield-rest/",

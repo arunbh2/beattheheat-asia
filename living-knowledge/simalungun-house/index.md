@@ -1,7 +1,7 @@
 ---
 title: "Simalungun traditional houses: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/simalungun-house/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 

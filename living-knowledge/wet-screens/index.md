@@ -1,7 +1,7 @@
 ---
 title: "Wet sacks or cloths over doors and windows: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/wet-screens/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 

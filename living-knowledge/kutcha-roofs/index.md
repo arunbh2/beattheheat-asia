@@ -1,7 +1,7 @@
 ---
 title: "Mud, hay and thatch houses, with more openings: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/kutcha-roofs/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 

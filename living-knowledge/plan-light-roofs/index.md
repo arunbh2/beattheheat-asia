@@ -81,7 +81,7 @@ Where: Abstract, conclusion. Source: [Indian Journal of Occupational and Environ
 
 ## Who can use it, as the sources show
 
-- People in slums and informal settlements The source names what lets this group use itThe Ahmedabad slum study notes that these roofs need no legal sanction and can be taken down and moved, which protects the investment of households without secure tenure.
+- People in slums and informal settlements The source names what lets this group use it [Condition: secure tenure, or changes a household can take with it](https://beattheheat.asia/living-knowledge/conditions/#tenure)The Ahmedabad slum study notes that these roofs need no legal sanction and can be taken down and moved, which protects the investment of households without secure tenure.
 
 From claim: The authors note these roofs need no legal sanction and are easily dismantled and installed elsewhere, which safeguards the investment of the urban poor.
 

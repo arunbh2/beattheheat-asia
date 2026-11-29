@@ -1,7 +1,7 @@
 ---
 title: "Carrying water to work, and the toilets that decide whether women drink it: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/work-water-bottles/
-updated: 2026-10-01
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -85,11 +85,11 @@ Where: Abstract, results. Source: [Global Health Action (Taylor & Francis): Heat
 
 From claim: At seven salt pans in Marakkanam and Vedharanyam, workers brought water bottles from home and could refill them at the workplace; there were no shaded areas to rest.
 
-- Women and girls The source shows limits for this groupWith no toilets, women usually waited 5 to 6 hours before going to find a place to urinate.
+- Women and girls The source shows limits for this group [Condition: water, toilets and privacy](https://beattheheat.asia/living-knowledge/conditions/#sanitation)With no toilets, women usually waited 5 to 6 hours before going to find a place to urinate.
 
 From claim: Women usually waited 5 to 6 hours before going in search of a place to urinate, because there were no toilets.
 
-- Women and girls The source names what lets this group use itAbout 23% of women said they would drink more if toilet access improved.
+- Women and girls The source names what lets this group use it [Condition: water, toilets and privacy](https://beattheheat.asia/living-knowledge/conditions/#sanitation)About 23% of women said they would drink more if toilet access improved.
 
 From claim: About 23% of women said they would drink more if toilet access improved.
 

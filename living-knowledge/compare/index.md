@@ -1,7 +1,7 @@
 ---
 title: "Compare practices: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/compare/
-updated: 2026-10-01
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 

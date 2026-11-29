@@ -1,7 +1,7 @@
 ---
 title: "Cooking early and late, and stoves outside: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/cooking-timing/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
@@ -69,7 +69,7 @@ Where: WHO fact sheet, vulnerability factors. Source: [World Health Organization
 
 ## Who can use it, as the sources show
 
-- Women and girls The source shows limits for this groupWHO notes that where women do most indoor cooking in hot weather, kitchen heat falls mainly on them.
+- Women and girls The source shows limits for this group [Condition: who does the household work and care](https://beattheheat.asia/living-knowledge/conditions/#household)WHO notes that where women do most indoor cooking in hot weather, kitchen heat falls mainly on them.
 
 From claim: WHO notes that gender shapes heat exposure, for example where women are primarily responsible for cooking indoors during hot weather.
 

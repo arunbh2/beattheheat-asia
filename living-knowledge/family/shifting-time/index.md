@@ -1,7 +1,7 @@
 ---
 title: "Moving tasks out of the hottest hours: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/family/shifting-time/
-updated: 2026-10-01
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 

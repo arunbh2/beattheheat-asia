@@ -1,7 +1,7 @@
 ---
 title: "Regular breaks during work: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/rest-breaks/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 

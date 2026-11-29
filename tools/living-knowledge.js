@@ -69,6 +69,16 @@ function areaCoverage(code) {
   m.public.forEach(p => p.places.filter(pl => pl.country === code).forEach(pl => { const a = (pl.area || "Area not stated").replace(/ \(.*\)$/, ""); (out[a] = out[a] || {})[p.domain] = ((out[a] || {})[p.domain] || 0) + 1; }));
   return out;
 }
+// the conditions page: every access entry on a public practice, under each condition its source names (CORE.CONDITION
+// order), with the entries that name none kept apart. Only confirmed claims, since a public practice has no other kind.
+function conditions(P) {
+  const m = load(), tax = (() => { try { return require("./equity-taxonomy.js").T; } catch (e) { return null; } })();
+  const taxLabel = id => { const v = tax && (tax.provisions || []).find(x => x.id === id); return v ? v.label : id; };
+  const all = []; (P || m.public).forEach(p => (p.access || []).forEach(x => { const c = m.byClaim[x.claim] || {};
+    all.push(Object.assign({}, x, { practice: p.id, claimText: c.text || x.claim, status: c.status, places: [...new Set(p.places.map(pl => CORE.COUNTRY[pl.country]))].join(", "), needs: x.needs || [] })); }));
+  const list = Object.entries(CORE.CONDITION).map(([id, v]) => ({ id, label: v.label, tax: v.tax, taxLabel: v.tax ? taxLabel(v.tax) : null, entries: all.filter(x => x.needs.includes(id)) })).filter(c => c.entries.length);
+  return { list, named: all.filter(x => x.needs.length), unnamed: all.filter(x => !x.needs.length), all };
+}
 // refuses broken references and unknown labels
 function validate() {
   const m = load(), bad = [], ids = new Set();
@@ -91,7 +101,7 @@ function validate() {
     (p.local_names || []).forEach(n => { if (!n.language || !n.translation_status) bad.push(`${p.id}: local name ${n.name} needs a language and translation status`); });
     (p.places || []).forEach(pl => { if (pl.koppen && !pl.koppen_source) bad.push(`${p.id}: Köppen class without its source`); });
     ((p.review || {}).entries || []).forEach(e => { if (!CORE.REVIEW[e.type]) bad.push(`${p.id}: review type ${e.type}`); });
-    (p.access || []).forEach(x => { if (!CORE.ACCESS[x.group] || !CORE.EFFECT[x.effect] || !x.text) bad.push(`${p.id}: access entry ${x.group}/${x.effect}`); if (!p.claims.includes(x.claim)) bad.push(`${p.id}: access entry cites ${x.claim}, not one of its claims`); }); });
+    (p.access || []).forEach(x => { if (!CORE.ACCESS[x.group] || !CORE.EFFECT[x.effect] || !x.text) bad.push(`${p.id}: access entry ${x.group}/${x.effect}`); if (!p.claims.includes(x.claim)) bad.push(`${p.id}: access entry cites ${x.claim}, not one of its claims`); (x.needs || []).forEach(n => { if (!CORE.CONDITION[n]) bad.push(`${p.id}: access entry names condition ${n}`); }); }); });
   m.links.forEach(l => { const pa = m.practices.find(p => p.id === l.a), pb = m.practices.find(p => p.id === l.b);
     if (!pa || !pb) bad.push(`${l.id}: practice missing`); if (!(l.matches || []).length || !(l.differs || []).length) bad.push(`${l.id}: matches and differs needed`);
     if (!CORE.LINK[l.kind]) bad.push(`${l.id}: kind ${l.kind}`); if (l.kind === "documented-transfer" && !(l.sources || []).length) bad.push(`${l.id}: a documented transfer needs a source`); });
@@ -103,4 +113,4 @@ function validate() {
   });
   return bad;
 }
-module.exports = { load, coverage, areaCoverage, validate, SOUTH, SOUTHEAST, ROOT, DIR, INBOX };
+module.exports = { load, coverage, areaCoverage, conditions, validate, SOUTH, SOUTHEAST, ROOT, DIR, INBOX };

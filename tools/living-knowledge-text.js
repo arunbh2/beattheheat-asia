@@ -17,6 +17,17 @@ module.exports = {
   editorial: "Common Shade's suggestion, not a source's recommendation.",
   learn: "Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.",
   access: { some: "Each line comes from one of this record's checked claims. A group not listed here was not described by the sources for this practice; that is not a finding that it can or cannot use it.", none: "The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements." },
+  conditions: {
+    h: "What lets people use a practice",
+    lede: "Read across every record: the conditions the sources name as deciding whether women, older people, households in informal settlements and informal workers can use a practice.",
+    how: "Each line below is one of the \"who can use it\" entries on a practice record, and each rests on one of that record's checked claims. Grouping an entry under a condition is Common Shade's editorial reading of that claim. A condition appears only where a source names it; a condition missing here was not named by the sources found, which is not a finding that it does not matter.",
+    reading: "Common Shade's reading across the records, not a finding of any one source.",
+    pattern: "In several records, what stands between a group and a practice is not the practice itself. What decides it, as those sources describe, is whether there is a toilet nearby and privacy, whether pay stops during a break, whether a household can change a home it does not own, and who does the cooking and care.",
+    matrix: "Groups and conditions",
+    matrixNote: "Each cell names the practices whose sources tie that group to that condition. An empty cell means no source found here makes the link, not that there is none. Nothing here is a count to compare places, groups or practices.",
+    unnamed: "Where sources describe who uses a practice without naming a condition",
+    next: "Questions an evaluation could answer: whether adding toilets near a worksite changes how much women drink; whether paid rest changes when workers rest; whether removable roof treatments reach tenants. None of these has been measured in the records found."
+  },
   family: "A family groups local versions of one idea so places can learn from one another. It carries no evidence of its own: each version's evidence, limits and conditions stay with that version, and a result in one place does not show a result in another.",
   emergency: "In dangerous heat or if someone shows signs of heat illness, follow official health guidance and seek medical care. Everyday practices are not emergency treatment.",
   method: {

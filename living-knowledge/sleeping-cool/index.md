@@ -1,7 +1,7 @@
 ---
 title: "Sleeping on the floor or outdoors on hot nights: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/sleeping-cool/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 

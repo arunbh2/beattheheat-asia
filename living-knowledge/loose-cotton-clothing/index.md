@@ -1,7 +1,7 @@
 ---
 title: "Light, loose cotton clothing: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/loose-cotton-clothing/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 

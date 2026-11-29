@@ -1,7 +1,7 @@
 ---
 title: "Vernacular stilt houses: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/stilt-house/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 

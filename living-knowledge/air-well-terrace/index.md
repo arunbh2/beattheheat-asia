@@ -1,7 +1,7 @@
 ---
 title: "Air wells in terraced houses: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/air-well-terrace/
-updated: 2026-11-28
+updated: 2026-11-29
 licence: CC BY 4.0
 ---
 

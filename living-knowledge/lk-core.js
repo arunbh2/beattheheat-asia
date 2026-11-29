@@ -83,6 +83,12 @@
     settlements: { label: "People in slums and informal settlements", tax: null }, workers: { label: "Informal and outdoor workers", tax: "p-informal" },
     children: { label: "Children and infants", tax: "p-children" } };
   const EFFECT = { uses: "The source shows this group using it", condition: "The source names what lets this group use it", limited: "The source shows limits for this group", excluded: "The source shows this group left out" };
+  // conditions a source names as deciding whether a group can use a practice (the cross-practice page, conditions/).
+  // Grouping an entry under a condition is Common Shade's editorial reading of the cited claim; provisions map to the
+  // equity taxonomy's v-* entries where it has one.
+  const CONDITION = { sanitation: { label: "Water, toilets and privacy", tax: "v-sanitation" }, income: { label: "Income that does not stop when people protect themselves", tax: "v-earnings" },
+    rest: { label: "Time and a place to rest at work", tax: "v-workrest" }, tenure: { label: "Secure tenure, or changes a household can take with it", tax: "v-tenure" },
+    household: { label: "Who does the household work and care", tax: null }, information: { label: "Hearing about heat in time", tax: null } };
   const KEYS = ["q", "domain", "country", "climate", "setting", "evidence", "category", "water", "region", "heat", "family", "area", "access"];
   function matches(p, s) {
     if (s.domain && p.domain !== s.domain) return false;
@@ -125,5 +131,5 @@
   const compareRows = list => ROWS.map(([label, f]) => [label, list.map(p => { const v = f(p); return v == null || v === "" ? "Not reported" : v; })]);
   const MAX_COMPARE = 4;
 
-  return { ACCESS, EFFECT, HEAT_TYPE, REGION, REVIEW, LINK, LINK_NOTE, PAGE, paginate, DOMAIN, CATEGORY, CATEGORY_NOTE, CLIMATE, COUNTRY, STATUS, STATUS_NOTE, SETTING, FIT, STAKE, guidance, evidenceOf, KEYS, matches, readState, writeState, fit, compareRows, MAX_COMPARE };
+  return { ACCESS, EFFECT, CONDITION, HEAT_TYPE, REGION, REVIEW, LINK, LINK_NOTE, PAGE, paginate, DOMAIN, CATEGORY, CATEGORY_NOTE, CLIMATE, COUNTRY, STATUS, STATUS_NOTE, SETTING, FIT, STAKE, guidance, evidenceOf, KEYS, matches, readState, writeState, fit, compareRows, MAX_COMPARE };
 }));
