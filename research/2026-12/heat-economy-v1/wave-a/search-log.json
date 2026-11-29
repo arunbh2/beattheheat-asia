@@ -1,0 +1,1715 @@
+{
+ "about": "Heat economy wave A searches (work and earnings; firms and value chains). Leads only.",
+ "runs": [
+  {
+   "date": "2026-11-29",
+   "queries": [
+    {
+     "platform": "Europe PMC (open access)",
+     "query": "(TITLE:heat OR TITLE:\"heat stress\") AND (productivity OR wage OR income OR earnings) AND (India OR Bangladesh OR Nepal OR Pakistan OR \"Viet Nam\" OR Vietnam OR Thailand OR Indonesia OR Philippines OR Cambodia)",
+     "hits": 1024,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC13687249",
+       "doi": "10.1007/s40572-026-00567-1",
+       "year": "2026",
+       "title": "Trends in Occupational Heat-Health Research in Low-and Middle-Income Countries: A Mapping Review.",
+       "journal": "Curr Environ Health Rep"
+      },
+      {
+       "pmcid": "PMC13570764",
+       "doi": "10.1111/bioe.70162",
+       "year": "2026",
+       "title": "Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World.",
+       "journal": "Bioethics"
+      },
+      {
+       "pmcid": "PMC13796599",
+       "doi": "10.1007/s10265-026-01735-y",
+       "year": "2026",
+       "title": "Heat susceptibility evaluation among 100 mango (Mangifera indica) genotypes: a comparative study on leaf cell membrane stability at high temperatures using electrolyte leakage.",
+       "journal": "J Plant Res"
+      },
+      {
+       "pmcid": "PMC13132106",
+       "doi": "10.21315/mjms-08-2025-s02",
+       "year": "2025",
+       "title": "Climate Cognition Crisis: Urgent Call to Address Air Pollution and Extreme Heat Impacts in Learning Environments of Children in South and Southeast Asia.",
+       "journal": "Malays J Med Sci"
+      },
+      {
+       "pmcid": "PMC13249586",
+       "doi": "10.7759/cureus.108607",
+       "year": "2026",
+       "title": "Heat Stress and Non-Traditional Chronic Kidney Disease (CKDnt) Among Nepali Migrant Workers: A Climate-Sensitive Global Health Perspective.",
+       "journal": "Cureus"
+      },
+      {
+       "pmcid": "PMC13139379",
+       "doi": "10.1038/s41598-026-41807-6",
+       "year": "2026",
+       "title": "Quantifying the impact of heat stress on labour productivity in outdoor workplaces in Southern India amid a changing climate.",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC12756238",
+       "doi": "10.1038/s41598-025-28817-6",
+       "year": "2025",
+       "title": "Widespread heat stress will become the norm in a warming Southeast Asia.",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC13253189",
+       "doi": "10.1016/j.vas.2026.100716",
+       "year": "2026",
+       "title": "Comparative analysis of physiological, biochemical and immunological responses to heat stress in hybrid and purebred ducks in tropical environments.",
+       "journal": "Vet Anim Sci"
+      },
+      {
+       "pmcid": "PMC13631013",
+       "doi": "10.3389/fped.2026.1895976",
+       "year": "2026",
+       "title": "Shaping the discourse on rehydrating children in heat stress: expositions from India.",
+       "journal": "Front Pediatr"
+      },
+      {
+       "pmcid": "PMC13062120",
+       "doi": "10.1038/s41598-026-41813-8",
+       "year": "2026",
+       "title": "Whole genome analysis of selection associated with resistance to heat stress in chickens.",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC13748455",
+       "doi": "10.3389/fpls.2026.1949670",
+       "year": "2026",
+       "title": "Integrating heat stress tolerance indices based on grain yield for the selection of resilient wheat genotypes.",
+       "journal": "Front Plant Sci"
+      },
+      {
+       "pmcid": "PMC13574544",
+       "doi": "10.1002/vms3.71219",
+       "year": "2026",
+       "title": "A Review on Heat Stress in Broiler Chickens: Mechanisms, Effects and Mitigation Strategies.",
+       "journal": "Vet Med Sci"
+      },
+      {
+       "pmcid": "PMC12477759",
+       "doi": "10.5527/wjn.v14.i3.107571",
+       "year": "2025",
+       "title": "Role of heat shock proteins in renal function and adaptation to heat stress: Implications for global warming.",
+       "journal": "World J Nephrol"
+      },
+      {
+       "pmcid": "PMC13794220",
+       "doi": "10.1021/envhealth.6c00187",
+       "year": "2026",
+       "title": "Developing a Personalized Occupational Heat Exposure Index.",
+       "journal": "Environ Health (Wash)"
+      },
+      {
+       "pmcid": "PMC10978954",
+       "doi": "10.1038/s41598-024-58288-0",
+       "year": "2024",
+       "title": "Spatiotemporal link between El Niño Southern Oscillation (ENSO), extreme heat, and thermal stress in the Asia-Pacific region.",
+       "journal": "Sci Rep"
+      }
+     ]
+    },
+    {
+     "platform": "Europe PMC (open access)",
+     "query": "\"heat stress\" AND (\"brick kiln\" OR \"brick kilns\" OR \"construction workers\") AND (wage OR income OR \"piece rate\" OR productivity)",
+     "hits": 267,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC13570764",
+       "doi": "10.1111/bioe.70162",
+       "year": "2026",
+       "title": "Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World.",
+       "journal": "Bioethics"
+      },
+      {
+       "pmcid": "PMC13732333",
+       "doi": "10.23749/mdl.2026.18722",
+       "year": "2026",
+       "title": "Climate Change and Workers' Health and Safety: An Umbrella Review.",
+       "journal": "Med Lav"
+      },
+      {
+       "pmcid": "PMC12880655",
+       "doi": "10.1371/journal.pgph.0005888",
+       "year": "2026",
+       "title": "The impacts of climate change on occupational health and work among outdoor workers: A scoping review.",
+       "journal": "PLOS Glob Public Health"
+      },
+      {
+       "pmcid": "PMC13139379",
+       "doi": "10.1038/s41598-026-41807-6",
+       "year": "2026",
+       "title": "Quantifying the impact of heat stress on labour productivity in outdoor workplaces in Southern India amid a changing climate.",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC13381582",
+       "doi": "10.1038/s41598-026-53118-x",
+       "year": "2026",
+       "title": "Occupational heat risk perceptions and behavioral adaptation strategies among construction and welding workers in Bangladesh.",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC12691173",
+       "doi": "10.3390/ani15233464",
+       "year": "2025",
+       "title": "Overview of Donkey Welfare and Husbandry Practices in Asia.",
+       "journal": "Animals (Basel)"
+      },
+      {
+       "pmcid": "PMC13737417",
+       "doi": "10.3389/ijph.2026.1610170",
+       "year": "2026",
+       "title": "Environmental health determinants among seasonal migrants in China: a multi-dimensional analysis.",
+       "journal": "Int J Public Health"
+      },
+      {
+       "pmcid": "PMC13067567",
+       "doi": "10.1186/s12995-026-00510-y",
+       "year": "2026",
+       "title": "Systematic review of health challenges experienced by Indian women engaged in informal labor.",
+       "journal": "J Occup Med Toxicol"
+      },
+      {
+       "pmcid": "PMC13686495",
+       "doi": "10.1371/journal.pone.0361296",
+       "year": "2026",
+       "title": "Occupational health risks from climate-related and infectious-disease stressors: A scoping review of worker safety and resilience.",
+       "journal": "PLoS One"
+      },
+      {
+       "pmcid": "PMC11773483",
+       "doi": "10.1016/j.dialog.2024.100203",
+       "year": "2025",
+       "title": "Impact of Heat on Human and Animal Health in India: A Landscape Review.",
+       "journal": "Dialogues Health"
+      },
+      {
+       "pmcid": "PMC13766298",
+       "doi": "10.1371/journal.pgph.0007624",
+       "year": "2026",
+       "title": "Occupational health outcomes among migrant and non-migrant construction workers: A systematic review and narrative synthesis.",
+       "journal": "PLOS Glob Public Health"
+      },
+      {
+       "pmcid": "PMC12982856",
+       "doi": "10.1177/11786302261426720",
+       "year": "2026",
+       "title": "Heat Exposure and Health Outcomes in Construction Workers: A Systematic Review and Meta-Analysis.",
+       "journal": "Environ Health Insights"
+      },
+      {
+       "pmcid": "PMC12652538",
+       "doi": "10.3390/ijerph22111651",
+       "year": "2025",
+       "title": "Extreme Heat Exposure in the Construction Industry: A Scoping Review on Risk Factors and Heat-Related Health Consequences.",
+       "journal": "Int J Environ Res Public Health"
+      },
+      {
+       "pmcid": "PMC13794220",
+       "doi": "10.1021/envhealth.6c00187",
+       "year": "2026",
+       "title": "Developing a Personalized Occupational Heat Exposure Index.",
+       "journal": "Environ Health (Wash)"
+      },
+      {
+       "pmcid": "PMC12957072",
+       "doi": "10.1007/s40572-026-00525-x",
+       "year": "2026",
+       "title": "Policies and Interventions in Middle Eastern and North African Countries to Mitigate Heat Stress Experienced by Outdoor Workers: A Scoping Literature Review.",
+       "journal": "Curr Environ Health Rep"
+      }
+     ]
+    },
+    {
+     "platform": "Europe PMC (open access)",
+     "query": "heat AND (garment OR apparel) AND (productivity OR absenteeism OR output) AND (Bangladesh OR India OR Cambodia OR Vietnam)",
+     "hits": 291,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC12903649",
+       "doi": "10.1186/s12889-026-26344-1",
+       "year": "2026",
+       "title": "Workplace health and safety under climate stress in Sri Lankan apparel SMEs.",
+       "journal": "BMC Public Health"
+      },
+      {
+       "pmcid": "PMC13752683",
+       "doi": "10.3389/frai.2026.1934450",
+       "year": "2026",
+       "title": "Artificial intelligence for intimate apparel fit and comfort from technical evidence to business governance.",
+       "journal": "Front Artif Intell"
+      },
+      {
+       "pmcid": "PMC13687249",
+       "doi": "10.1007/s40572-026-00567-1",
+       "year": "2026",
+       "title": "Trends in Occupational Heat-Health Research in Low-and Middle-Income Countries: A Mapping Review.",
+       "journal": "Curr Environ Health Rep"
+      },
+      {
+       "pmcid": "PMC12188113",
+       "doi": "10.1539/eohp.2024-0009",
+       "year": "2025",
+       "title": "Heat impacts on health and productivity: the case of two ready-made garment factories in tropical Bangladesh.",
+       "journal": "Environ Occup Health Pract"
+      },
+      {
+       "pmcid": "PMC13570764",
+       "doi": "10.1111/bioe.70162",
+       "year": "2026",
+       "title": "Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World.",
+       "journal": "Bioethics"
+      },
+      {
+       "pmcid": "PMC7618560",
+       "doi": "10.1016/j.lanplh.2025.101317",
+       "year": "2025",
+       "title": "Sustainable cooling strategies for workers in the ready-made garment factory industry in Bangladesh under simulated extreme heat: a randomised crossover trial.",
+       "journal": "Lancet Planet Health"
+      },
+      {
+       "pmcid": "PMC13534822",
+       "doi": "10.1002/hsr2.73184",
+       "year": "2026",
+       "title": "Correlates of Work-Related Disability Among Injured Garment Workers in Bangladesh: A Cross-Sectional Investigation.",
+       "journal": "Health Sci Rep"
+      },
+      {
+       "pmcid": "PMC12716241",
+       "doi": "10.1039/d5ra07231j",
+       "year": "2025",
+       "title": "Advancements in functional smart and wearable textiles for sportswear applications.",
+       "journal": "RSC Adv"
+      },
+      {
+       "pmcid": "PMC12023358",
+       "doi": "10.1186/s12889-025-22787-0",
+       "year": "2025",
+       "title": "Perceived impact of heat stress on health and productivity of tropical female garment workers- a comparison between cool and hot months.",
+       "journal": "BMC Public Health"
+      },
+      {
+       "pmcid": "PMC13009921",
+       "doi": "10.1177/11786302261428856",
+       "year": "2026",
+       "title": "Exposure to Occupational Risks and Labour Productivity in Africa: An Empirical Investigation From 1992 to 2021.",
+       "journal": "Environ Health Insights"
+      },
+      {
+       "pmcid": "PMC12648207",
+       "doi": "10.1039/d5ra05917h",
+       "year": "2025",
+       "title": "Water and electricity consumption patterns with effluent quality in the textile processing industry of Bangladesh.",
+       "journal": "RSC Adv"
+      },
+      {
+       "pmcid": "PMC13381582",
+       "doi": "10.1038/s41598-026-53118-x",
+       "year": "2026",
+       "title": "Occupational heat risk perceptions and behavioral adaptation strategies among construction and welding workers in Bangladesh.",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC13054820",
+       "doi": "10.1039/d5ra09580h",
+       "year": "2026",
+       "title": "Tannery solid waste generation trend and sustainable management techniques for commercialization.",
+       "journal": "RSC Adv"
+      },
+      {
+       "pmcid": "PMC12926875",
+       "doi": "10.1039/d5ra09029f",
+       "year": "2026",
+       "title": "Natural fibers in sustainable materials: extraction technologies, fiber modification, and performance-sustainability relationships.",
+       "journal": "RSC Adv"
+      },
+      {
+       "pmcid": "PMC13527680",
+       "doi": "10.2471/blt.26.295639",
+       "year": "2026",
+       "title": "Occupational heat protection policies.",
+       "journal": "Bull World Health Organ"
+      }
+     ]
+    },
+    {
+     "platform": "Europe PMC (open access)",
+     "query": "\"heat stress\" AND (\"delivery workers\" OR \"gig workers\" OR \"platform workers\" OR \"domestic workers\")",
+     "hits": 31,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC12652404",
+       "doi": "10.3390/ijerph22111666",
+       "year": "2025",
+       "title": "Climate-Related Heat Stress and Psychological Outcomes in Self-Employed Delivery Workers: Evidence from Brasília, Brazil.",
+       "journal": "Int J Environ Res Public Health"
+      },
+      {
+       "pmcid": "PMC13810041",
+       "doi": "10.1136/bmjopen-2026-121983",
+       "year": "2026",
+       "title": "Health indicators across occupational groups among gig workers in Jiangsu Province, China, 2022-2025: a retrospective cross-sectional study.",
+       "journal": "BMJ Open"
+      },
+      {
+       "pmcid": "PMC12832176",
+       "doi": "10.2486/indhealth.2025-0111",
+       "year": "2026",
+       "title": "Heat stress and social dialogue in Greece.",
+       "journal": "Ind Health"
+      },
+      {
+       "pmcid": "PMC13687249",
+       "doi": "10.1007/s40572-026-00567-1",
+       "year": "2026",
+       "title": "Trends in Occupational Heat-Health Research in Low-and Middle-Income Countries: A Mapping Review.",
+       "journal": "Curr Environ Health Rep"
+      },
+      {
+       "pmcid": "PMC13570764",
+       "doi": "10.1111/bioe.70162",
+       "year": "2026",
+       "title": "Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World.",
+       "journal": "Bioethics"
+      },
+      {
+       "pmcid": "PMC12912288",
+       "doi": "10.4103/ijoem.ijoem_484_25",
+       "year": "2025",
+       "title": "From Fields to Factories: The Silent Epidemic of Climate-Driven Morbidity and Mortality.",
+       "journal": "Indian J Occup Environ Med"
+      },
+      {
+       "pmcid": "PMC12851249",
+       "doi": "10.1016/j.joclim.2025.100576",
+       "year": "2025",
+       "title": "Comparative study of heat-related symptoms among indoor and outdoor informal workers: A pilot study in Dhaka, Bangladesh.",
+       "journal": "J Clim Chang Health"
+      },
+      {
+       "pmcid": "PMC13595756",
+       "doi": "10.1186/s12884-026-09318-4",
+       "year": "2026",
+       "title": "Comparing the health implications of heat exposure in pregnant women in rural and urban Tamil Nadu: An exploratory cohort study.",
+       "journal": "BMC Pregnancy Childbirth"
+      },
+      {
+       "pmcid": "PMC12827769",
+       "doi": "10.3389/fphar.2025.1712917",
+       "year": "2025",
+       "title": "Integrating traditional and herbal medicine into heatwave resilience and care.",
+       "journal": "Front Pharmacol"
+      },
+      {
+       "pmcid": "PMC13518301",
+       "doi": "10.1177/18911803261461576",
+       "year": "2026",
+       "title": "PROTOCOL: Interventions to Reduce or Prevent the Effects of Climate Change on Populations Vulnerable to Poverty and Social Exclusion in Low- and Middle-Income Countries: An Evidence and Gap Map.",
+       "journal": "Campbell Syst Rev"
+      },
+      {
+       "pmcid": "PMC12207249",
+       "doi": "10.1029/2024gh001277",
+       "year": "2025",
+       "title": "Overheated and Understudied: A Scoping Review of Heat-Related Health Impacts in the Arabian Peninsula.",
+       "journal": "Geohealth"
+      },
+      {
+       "pmcid": "PMC11192031",
+       "doi": "10.1021/acs.est.4c00424",
+       "year": "2024",
+       "title": "Moderating AC Usage Can Reduce Thermal Disparity between Indoor and Outdoor Environments.",
+       "journal": "Environ Sci Technol"
+      },
+      {
+       "pmcid": "PMC12296701",
+       "doi": "10.26633/rpsp.2025.76",
+       "year": "2025",
+       "title": "Excess mortality associated with extreme heat in Rio de Janeiro, Brazil, 2023.",
+       "journal": "Rev Panam Salud Publica"
+      },
+      {
+       "pmcid": "PMC12443377",
+       "doi": "10.47626/1679-4435-2025-1423",
+       "year": "2025",
+       "title": "Integration of work, environment, and human health - agendas for sustainability and decent work.",
+       "journal": "Rev Bras Med Trab"
+      },
+      {
+       "pmcid": "PMC10314047",
+       "doi": "10.1136/oemed-2022-108697",
+       "year": "2023",
+       "title": "Extreme heat and work injuries in Kuwait's hot summers.",
+       "journal": "Occup Environ Med"
+      }
+     ]
+    },
+    {
+     "platform": "Europe PMC (open access)",
+     "query": "\"heat\" AND (\"informal workers\" OR \"street vendors\" OR \"outdoor workers\") AND (\"income loss\" OR \"lost income\" OR \"loss of income\" OR wages)",
+     "hits": 163,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC13570764",
+       "doi": "10.1111/bioe.70162",
+       "year": "2026",
+       "title": "Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World.",
+       "journal": "Bioethics"
+      },
+      {
+       "pmcid": "PMC13527680",
+       "doi": "10.2471/blt.26.295639",
+       "year": "2026",
+       "title": "Occupational heat protection policies.",
+       "journal": "Bull World Health Organ"
+      },
+      {
+       "pmcid": "PMC12797478",
+       "doi": "10.1186/s12913-025-13855-7",
+       "year": "2025",
+       "title": "Toward inclusive primary health care: understanding health needs of women in India's informal economy through a socioecological framework.",
+       "journal": "BMC Health Serv Res"
+      },
+      {
+       "pmcid": "PMC13139379",
+       "doi": "10.1038/s41598-026-41807-6",
+       "year": "2026",
+       "title": "Quantifying the impact of heat stress on labour productivity in outdoor workplaces in Southern India amid a changing climate.",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC12880655",
+       "doi": "10.1371/journal.pgph.0005888",
+       "year": "2026",
+       "title": "The impacts of climate change on occupational health and work among outdoor workers: A scoping review.",
+       "journal": "PLOS Glob Public Health"
+      },
+      {
+       "pmcid": "PMC13794220",
+       "doi": "10.1021/envhealth.6c00187",
+       "year": "2026",
+       "title": "Developing a Personalized Occupational Heat Exposure Index.",
+       "journal": "Environ Health (Wash)"
+      },
+      {
+       "pmcid": "PMC13532046",
+       "doi": "10.3389/fpubh.2026.1925435",
+       "year": "2026",
+       "title": "Heat-health warning systems for outdoor workers: recent advances, implementation gaps, and future priorities.",
+       "journal": "Front Public Health"
+      },
+      {
+       "pmcid": "PMC13774825",
+       "doi": "10.1002/hsr2.73525",
+       "year": "2026",
+       "title": "Psychological Distress Among Rickshaw Pullers During a Hot-Weather Period in Chattogram City, Bangladesh: A Cross-Sectional Study.",
+       "journal": "Health Sci Rep"
+      },
+      {
+       "pmcid": "PMC12349071",
+       "doi": "10.1371/journal.pone.0329557",
+       "year": "2025",
+       "title": "Exploring outdoor workers' knowledge, attitudes, practices, and perceived risks of heatwaves in Nepal.",
+       "journal": "PLoS One"
+      },
+      {
+       "pmcid": "PMC13396984",
+       "doi": "10.4274/thoracrespract.2026.2026-2-5",
+       "year": "2026",
+       "title": "Working in Extreme Heat, an Invisible Occupational Risk: Legislation, Risk Management and Policy Recommendations for Türkiye: Turkish Thoracic Society Workshop Report on the Regulation of Working Conditions in Extreme Heat.",
+       "journal": "Thorac Res Pract"
+      },
+      {
+       "pmcid": "PMC13067567",
+       "doi": "10.1186/s12995-026-00510-y",
+       "year": "2026",
+       "title": "Systematic review of health challenges experienced by Indian women engaged in informal labor.",
+       "journal": "J Occup Med Toxicol"
+      },
+      {
+       "pmcid": "PMC13739089",
+       "doi": "10.5271/sjweh.4328",
+       "year": "2026",
+       "title": "Work as the missing link in Europe's Climate and Health Strategic Research Agenda.",
+       "journal": "Scand J Work Environ Health"
+      },
+      {
+       "pmcid": "PMC13471271",
+       "doi": "10.1186/s12889-026-28106-5",
+       "year": "2026",
+       "title": "Heat-related illness symptoms among migrant farmworkers: a systematic literature review and meta-analysis.",
+       "journal": "BMC Public Health"
+      },
+      {
+       "pmcid": "PMC12441045",
+       "doi": "10.3389/fnut.2025.1621204",
+       "year": "2025",
+       "title": "Market shocks, climate vulnerability, and income loss in informal indigenous food systems: evidence from street vendors in Durban, South Africa.",
+       "journal": "Front Nutr"
+      },
+      {
+       "pmcid": "PMC12551757",
+       "doi": "10.1513/annalsats.202509-969st",
+       "year": "2025",
+       "title": "Occupational Exposure to Ambient Air Pollution: At-Risk Worker Groups, Regulatory and Research Needs An Official American Thoracic Society Workshop Report.",
+       "journal": "Ann Am Thorac Soc"
+      }
+     ]
+    },
+    {
+     "platform": "Europe PMC (open access)",
+     "query": "\"heat stress\" AND (sugarcane OR \"salt pan\" OR \"salt workers\") AND (productivity OR income OR wage)",
+     "hits": 850,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC13687249",
+       "doi": "10.1007/s40572-026-00567-1",
+       "year": "2026",
+       "title": "Trends in Occupational Heat-Health Research in Low-and Middle-Income Countries: A Mapping Review.",
+       "journal": "Curr Environ Health Rep"
+      },
+      {
+       "pmcid": "PMC13532046",
+       "doi": "10.3389/fpubh.2026.1925435",
+       "year": "2026",
+       "title": "Heat-health warning systems for outdoor workers: recent advances, implementation gaps, and future priorities.",
+       "journal": "Front Public Health"
+      },
+      {
+       "pmcid": "PMC13249586",
+       "doi": "10.7759/cureus.108607",
+       "year": "2026",
+       "title": "Heat Stress and Non-Traditional Chronic Kidney Disease (CKDnt) Among Nepali Migrant Workers: A Climate-Sensitive Global Health Perspective.",
+       "journal": "Cureus"
+      },
+      {
+       "pmcid": "PMC13714499",
+       "doi": "10.3389/fgeed.2026.1942811",
+       "year": "2026",
+       "title": "CRISPR/Cas genome editing strategies to enhance abiotic stress tolerance in sugar crops.",
+       "journal": "Front Genome Ed"
+      },
+      {
+       "pmcid": "PMC13334883",
+       "doi": "10.1029/2025gh001604",
+       "year": "2026",
+       "title": "High-Resolution Modeling of Wet Bulb Globe Temperature Reveals Substantial Heat Risks Across Crops and Work Shifts Among Agricultural Workers in Southern California.",
+       "journal": "Geohealth"
+      },
+      {
+       "pmcid": "PMC13139379",
+       "doi": "10.1038/s41598-026-41807-6",
+       "year": "2026",
+       "title": "Quantifying the impact of heat stress on labour productivity in outdoor workplaces in Southern India amid a changing climate.",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC12880655",
+       "doi": "10.1371/journal.pgph.0005888",
+       "year": "2026",
+       "title": "The impacts of climate change on occupational health and work among outdoor workers: A scoping review.",
+       "journal": "PLOS Glob Public Health"
+      },
+      {
+       "pmcid": "PMC13022669",
+       "doi": "10.1016/j.ekir.2026.106379",
+       "year": "2026",
+       "title": "Scoping Review of Interventions to Prevent CKD of Unknown Origin in Working Populations.",
+       "journal": "Kidney Int Rep"
+      },
+      {
+       "pmcid": "PMC13272665",
+       "doi": "10.1038/s41598-026-48029-w",
+       "year": "2026",
+       "title": "Long-term trends and variability in sugarcane production: a five-district comparative analysis with meteorological context in Maharashtra and Karnataka, India.",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC13610238",
+       "doi": "10.3390/plants15182820",
+       "year": "2026",
+       "title": "Yield Stability and Adaptability of Black Soybean Line BSCM41 Support Bi-Directional Seed Rotation System in Northeast Thailand.",
+       "journal": "Plants (Basel)"
+      },
+      {
+       "pmcid": "PMC13396984",
+       "doi": "10.4274/thoracrespract.2026.2026-2-5",
+       "year": "2026",
+       "title": "Working in Extreme Heat, an Invisible Occupational Risk: Legislation, Risk Management and Policy Recommendations for Türkiye: Turkish Thoracic Society Workshop Report on the Regulation of Working Conditions in Extreme Heat.",
+       "journal": "Thorac Res Pract"
+      },
+      {
+       "pmcid": "PMC13679141",
+       "doi": "10.3389/fpls.2026.1925822",
+       "year": "2026",
+       "title": "Breeding innovations focused on drought tolerance, and Nitrogen and phosphorus uptake, for sustainable and climate-resilient sugarcane.",
+       "journal": "Front Plant Sci"
+      },
+      {
+       "pmcid": "PMC12617403",
+       "doi": "10.5334/aogh.4753",
+       "year": "2025",
+       "title": "Economic Analysis of a Rest-Shade-Hydration-Sanitation Program at a Nicaraguan Sugar Mill.",
+       "journal": "Ann Glob Health"
+      },
+      {
+       "pmcid": "PMC13007072",
+       "doi": "10.1136/bmjopen-2025-115295",
+       "year": "2026",
+       "title": "Experiences of heat stress and adapting practices among farmworkers in northwest Nicaragua: a qualitative study.",
+       "journal": "BMJ Open"
+      },
+      {
+       "pmcid": "PMC13403741",
+       "doi": "10.1002/advs.76735",
+       "year": "2026",
+       "title": "Adaptive Responses of Tropical Crops: A Multi-Scale Omics Integrated Perspective.",
+       "journal": "Adv Sci (Weinh)"
+      }
+     ]
+    },
+    {
+     "platform": "Europe PMC (open access)",
+     "query": "\"occupational heat\" AND (absenteeism OR \"sick leave\" OR turnover OR \"lost work\")",
+     "hits": 97,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC12617403",
+       "doi": "10.5334/aogh.4753",
+       "year": "2025",
+       "title": "Economic Analysis of a Rest-Shade-Hydration-Sanitation Program at a Nicaraguan Sugar Mill.",
+       "journal": "Ann Glob Health"
+      },
+      {
+       "pmcid": "PMC13772791",
+       "doi": "10.3389/fpubh.2026.1986823",
+       "year": "2026",
+       "title": "Occupational heat stress in nurses working in hot environments and wearing personal protective equipment: mechanisms, health and safety implications, and prevention.",
+       "journal": "Front Public Health"
+      },
+      {
+       "pmcid": "PMC13532046",
+       "doi": "10.3389/fpubh.2026.1925435",
+       "year": "2026",
+       "title": "Heat-health warning systems for outdoor workers: recent advances, implementation gaps, and future priorities.",
+       "journal": "Front Public Health"
+      },
+      {
+       "pmcid": "PMC13139379",
+       "doi": "10.1038/s41598-026-41807-6",
+       "year": "2026",
+       "title": "Quantifying the impact of heat stress on labour productivity in outdoor workplaces in Southern India amid a changing climate.",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC13721877",
+       "doi": "10.47626/1679-4435-2026-1623",
+       "year": "2026",
+       "title": "The urgent need to adapt working conditions to global warming-driven heat waves to protect workers' health.",
+       "journal": "Rev Bras Med Trab"
+      },
+      {
+       "pmcid": "PMC13621764",
+       "doi": "10.1186/s12889-026-28969-8",
+       "year": "2026",
+       "title": "Occupational heat strain among home health care workers: a cross-sectional study.",
+       "journal": "BMC Public Health"
+      },
+      {
+       "pmcid": "PMC13101271",
+       "doi": "10.1186/s12940-026-01284-w",
+       "year": "2026",
+       "title": "Occupational characteristics are missing from heat vulnerability indices: a study in New York and New Jersey.",
+       "journal": "Environ Health"
+      },
+      {
+       "pmcid": "PMC13570764",
+       "doi": "10.1111/bioe.70162",
+       "year": "2026",
+       "title": "Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World.",
+       "journal": "Bioethics"
+      },
+      {
+       "pmcid": "PMC12875526",
+       "doi": null,
+       "year": "2026",
+       "title": "Abstracts for IJOEM",
+       "journal": "Indian J Occup Environ Med"
+      },
+      {
+       "pmcid": "PMC13686495",
+       "doi": "10.1371/journal.pone.0361296",
+       "year": "2026",
+       "title": "Occupational health risks from climate-related and infectious-disease stressors: A scoping review of worker safety and resilience.",
+       "journal": "PLoS One"
+      },
+      {
+       "pmcid": "PMC13739089",
+       "doi": "10.5271/sjweh.4328",
+       "year": "2026",
+       "title": "Work as the missing link in Europe's Climate and Health Strategic Research Agenda.",
+       "journal": "Scand J Work Environ Health"
+      },
+      {
+       "pmcid": "PMC13781499",
+       "doi": "10.7759/cureus.118192",
+       "year": "2026",
+       "title": "Health and Emergency Preparedness for Mass Gatherings at the 2034 FIFA World Cup in Saudi Arabia: A Systematic Review and Targeted Evidence Update.",
+       "journal": "Cureus"
+      },
+      {
+       "pmcid": "PMC13032351",
+       "doi": "10.1186/s12889-026-26752-3",
+       "year": "2026",
+       "title": "Identification and prioritization of physiological and perceptual indicators for heat stress assessment in Iranian labor-intensive industries using Fuzzy Delphi and Fuzzy Analytic Hierarchy Process methods.",
+       "journal": "BMC Public Health"
+      },
+      {
+       "pmcid": "PMC12421119",
+       "doi": "10.1136/oemed-2025-110128",
+       "year": "2025",
+       "title": "Rest, shade, hydration and hygiene for the prevention of kidney injuries and inflammation in a Nicaraguan sugarcane worker cohort.",
+       "journal": "Occup Environ Med"
+      },
+      {
+       "pmcid": "PMC13803999",
+       "doi": "10.3390/healthcare14223973",
+       "year": "2026",
+       "title": "Meta-Analytic Study of Occupational Heat Stress in Healthcare Workers: Scientific Evidence to Guide the Design of Mitigation Strategies.",
+       "journal": "Healthcare (Basel)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "queries": [
+    {
+     "platform": "Europe PMC (open access)",
+     "query": "\"heat\" AND (\"wage loss\" OR \"lost wages\" OR \"loss of wages\" OR \"income loss\" OR \"lost earnings\") AND (India OR Bangladesh OR Pakistan OR Nepal OR Indonesia OR Philippines OR Vietnam OR Thailand OR Cambodia OR \"Sri Lanka\")",
+     "hits": 229,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC13570764",
+       "doi": "10.1111/bioe.70162",
+       "year": "2026",
+       "title": "Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World.",
+       "journal": "Bioethics"
+      },
+      {
+       "pmcid": "PMC13556993",
+       "doi": "10.3389/fvets.2026.1908298",
+       "year": "2026",
+       "title": "Prevalence of bovine mastitis and antibiotic susceptibility patterns of bacterial isolates in the Jaffna District, Sri Lanka.",
+       "journal": "Front Vet Sci"
+      },
+      {
+       "pmcid": "PMC13249586",
+       "doi": "10.7759/cureus.108607",
+       "year": "2026",
+       "title": "Heat Stress and Non-Traditional Chronic Kidney Disease (CKDnt) Among Nepali Migrant Workers: A Climate-Sensitive Global Health Perspective.",
+       "journal": "Cureus"
+      },
+      {
+       "pmcid": "PMC12880655",
+       "doi": "10.1371/journal.pgph.0005888",
+       "year": "2026",
+       "title": "The impacts of climate change on occupational health and work among outdoor workers: A scoping review.",
+       "journal": "PLOS Glob Public Health"
+      },
+      {
+       "pmcid": "PMC13527680",
+       "doi": "10.2471/blt.26.295639",
+       "year": "2026",
+       "title": "Occupational heat protection policies.",
+       "journal": "Bull World Health Organ"
+      },
+      {
+       "pmcid": "PMC13329950",
+       "doi": "10.1093/inthealth/ihaf153",
+       "year": "2026",
+       "title": "Sociocultural and indigenous practices of rural India in adapting to heat stress: an exploratory descriptive qualitative study.",
+       "journal": "Int Health"
+      },
+      {
+       "pmcid": "PMC13777757",
+       "doi": "10.7759/cureus.118133",
+       "year": "2026",
+       "title": "Quality of Life Among Mothers Caring for Children With Cancer at a Tertiary Cancer Hospital in Bangladesh: A Cross-Sectional Study.",
+       "journal": "Cureus"
+      },
+      {
+       "pmcid": "PMC13794220",
+       "doi": "10.1021/envhealth.6c00187",
+       "year": "2026",
+       "title": "Developing a Personalized Occupational Heat Exposure Index.",
+       "journal": "Environ Health (Wash)"
+      },
+      {
+       "pmcid": "PMC13582530",
+       "doi": "10.3389/fpubh.2026.1846043",
+       "year": "2026",
+       "title": "&lt;i&gt;They are all inter-related, like a cycle&lt;/i&gt;: an exploratory qualitative study of climate change, chronic stressors and mental health among displaced populations on the Thailand-Myanmar border.",
+       "journal": "Front Public Health"
+      },
+      {
+       "pmcid": "PMC12742073",
+       "doi": "10.1136/bmjgh-2025-020502",
+       "year": "2025",
+       "title": "Economic shocks and mental health in Bangladesh.",
+       "journal": "BMJ Glob Health"
+      },
+      {
+       "pmcid": "PMC12973803",
+       "doi": "10.1186/s12889-026-26497-z",
+       "year": "2026",
+       "title": "The gendered health impacts of climate change on smallholder women farmers in Mhondoro Ngezi, Zimbabwe.",
+       "journal": "BMC Public Health"
+      },
+      {
+       "pmcid": "PMC12153079",
+       "doi": "10.1186/s12919-025-00325-5",
+       "year": "2025",
+       "title": "Abstracts from the Globesync Community Research and Sustainability (GlobeCoReS 2024).",
+       "journal": "BMC Proc"
+      },
+      {
+       "pmcid": "PMC13448623",
+       "doi": "10.1136/bmjgh-2026-023722",
+       "year": "2026",
+       "title": "Mapping research priorities related to maternal and infant nutritional health in the context of climate change in Pakistan: a mixed-methods study.",
+       "journal": "BMJ Glob Health"
+      },
+      {
+       "pmcid": "PMC13139379",
+       "doi": "10.1038/s41598-026-41807-6",
+       "year": "2026",
+       "title": "Quantifying the impact of heat stress on labour productivity in outdoor workplaces in Southern India amid a changing climate.",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC12188113",
+       "doi": "10.1539/eohp.2024-0009",
+       "year": "2025",
+       "title": "Heat impacts on health and productivity: the case of two ready-made garment factories in tropical Bangladesh.",
+       "journal": "Environ Occup Health Pract"
+      }
+     ]
+    },
+    {
+     "platform": "Europe PMC (open access)",
+     "query": "\"heat\" AND (\"piece rate\" OR \"piece-rate\" OR \"daily wage\" OR \"daily-wage\") AND workers",
+     "hits": 166,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC13700232",
+       "doi": "10.1186/s12889-026-28367-0",
+       "year": "2026",
+       "title": "Social protection and climate resilience among informal workers in Pakistan: a qualitative study of the Benazir income support programme in Khyber Pakhtunkhwa.",
+       "journal": "BMC Public Health"
+      },
+      {
+       "pmcid": "PMC13527680",
+       "doi": "10.2471/blt.26.295639",
+       "year": "2026",
+       "title": "Occupational heat protection policies.",
+       "journal": "Bull World Health Organ"
+      },
+      {
+       "pmcid": "PMC13727674",
+       "doi": "10.1038/s41370-026-00919-x",
+       "year": "2026",
+       "title": "Heat exposure and cardiovascular risk factors among migrant and seasonal farmworkers in the United States: data from the National Agricultural Workers Survey (1999-2020).",
+       "journal": "J Expo Sci Environ Epidemiol"
+      },
+      {
+       "pmcid": "PMC13732333",
+       "doi": "10.23749/mdl.2026.18722",
+       "year": "2026",
+       "title": "Climate Change and Workers' Health and Safety: An Umbrella Review.",
+       "journal": "Med Lav"
+      },
+      {
+       "pmcid": "PMC13381582",
+       "doi": "10.1038/s41598-026-53118-x",
+       "year": "2026",
+       "title": "Occupational heat risk perceptions and behavioral adaptation strategies among construction and welding workers in Bangladesh.",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC13532046",
+       "doi": "10.3389/fpubh.2026.1925435",
+       "year": "2026",
+       "title": "Heat-health warning systems for outdoor workers: recent advances, implementation gaps, and future priorities.",
+       "journal": "Front Public Health"
+      },
+      {
+       "pmcid": "PMC12386589",
+       "doi": "10.3390/ijerph22081268",
+       "year": "2025",
+       "title": "Heat Stress and Determinants of Kidney Health Among Agricultural Workers in the United States: An Integrative Review.",
+       "journal": "Int J Environ Res Public Health"
+      },
+      {
+       "pmcid": "PMC13007072",
+       "doi": "10.1136/bmjopen-2025-115295",
+       "year": "2026",
+       "title": "Experiences of heat stress and adapting practices among farmworkers in northwest Nicaragua: a qualitative study.",
+       "journal": "BMJ Open"
+      },
+      {
+       "pmcid": "PMC13122860",
+       "doi": "10.1186/s12882-026-04872-7",
+       "year": "2026",
+       "title": "A comparison of chronic kidney risk among returnee Nepalese migrant workers in the countries of the Gulf and Malaysia and non-migrants in Nepal: a population-based cross-sectional study.",
+       "journal": "BMC Nephrol"
+      },
+      {
+       "pmcid": "PMC13570764",
+       "doi": "10.1111/bioe.70162",
+       "year": "2026",
+       "title": "Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World.",
+       "journal": "Bioethics"
+      },
+      {
+       "pmcid": "PMC12615811",
+       "doi": "10.1038/s41598-025-23487-w",
+       "year": "2025",
+       "title": "Projected productivity losses and economic costs due to heat stress under climate change scenarios in Brazil.",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC13289409",
+       "doi": "10.1136/bmjph-2025-003288",
+       "year": "2026",
+       "title": "Perfect storm: a scoping review of interventions and preparedness strategies at the intersections of climate change, migrant worker health and health systems.",
+       "journal": "BMJ Public Health"
+      },
+      {
+       "pmcid": "PMC13205723",
+       "doi": "10.3390/ijerph23050549",
+       "year": "2026",
+       "title": "Heat-Related Illnesses Among U.S. Agricultural Workers from 2016 to 2024: Content Analysis of News Media Reports.",
+       "journal": "Int J Environ Res Public Health"
+      },
+      {
+       "pmcid": "PMC13533799",
+       "doi": "10.3389/fsoc.2026.1865798",
+       "year": "2026",
+       "title": "Structured vulnerability: nationality stratifies wages, working conditions, and labor rights among migrant workers in Malaysian oil palm plantations.",
+       "journal": "Front Sociol"
+      },
+      {
+       "pmcid": "PMC13223574",
+       "doi": "10.1093/ckj/sfag151",
+       "year": "2026",
+       "title": "Disparity in the regulation and prevention of water versus sodium imbalance in heat-stress nephropathy: a phylogenetic perspective.",
+       "journal": "Clin Kidney J"
+      }
+     ]
+    },
+    {
+     "platform": "Europe PMC (open access)",
+     "query": "\"heat\" AND \"work hours\" AND (lost OR loss) AND (India OR Bangladesh OR \"South Asia\" OR \"Southeast Asia\")",
+     "hits": 264,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC12688029",
+       "doi": "10.47626/1679-4435-2025-1524",
+       "year": "2025",
+       "title": "Impacts of climate change on labor productivity: a narrative review.",
+       "journal": "Rev Bras Med Trab"
+      },
+      {
+       "pmcid": "PMC13093684",
+       "doi": "10.1029/2026gh001815",
+       "year": "2026",
+       "title": "Climate Change Projected to Worsen Global Economic Inequality Due To Lost Worker Productivity.",
+       "journal": "Geohealth"
+      },
+      {
+       "pmcid": "PMC13677029",
+       "doi": "10.1016/j.advnut.2026.100724",
+       "year": "2026",
+       "title": "Interface of Climate and Environmental Change on Food Systems-A Report from the \"Agriculture and Diet: Value Added for Nutrition, Translation, and Adaptation in a Global Ecology\" (ADVANTAGE) Project Working Group 3.",
+       "journal": "Adv Nutr"
+      },
+      {
+       "pmcid": "PMC12597305",
+       "doi": "10.1016/j.lansea.2025.100683",
+       "year": "2025",
+       "title": "CKDu-AGRI Study-a population-based cross-sectional study of chronic kidney disease and chronic kidney disease of unknown aetiology among agricultural workers in Tamil Nadu, India.",
+       "journal": "Lancet Reg Health Southeast Asia"
+      },
+      {
+       "pmcid": "PMC13381582",
+       "doi": "10.1038/s41598-026-53118-x",
+       "year": "2026",
+       "title": "Occupational heat risk perceptions and behavioral adaptation strategies among construction and welding workers in Bangladesh.",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC13686495",
+       "doi": "10.1371/journal.pone.0361296",
+       "year": "2026",
+       "title": "Occupational health risks from climate-related and infectious-disease stressors: A scoping review of worker safety and resilience.",
+       "journal": "PLoS One"
+      },
+      {
+       "pmcid": "PMC13232802",
+       "doi": "10.1371/journal.pone.0346851",
+       "year": "2026",
+       "title": "The interplay of economic shocks and cultural practices in child marriage: Comparative evidence from India and Zambia during the COVID-19 pandemic.",
+       "journal": "PLoS One"
+      },
+      {
+       "pmcid": "PMC12851249",
+       "doi": "10.1016/j.joclim.2025.100576",
+       "year": "2025",
+       "title": "Comparative study of heat-related symptoms among indoor and outdoor informal workers: A pilot study in Dhaka, Bangladesh.",
+       "journal": "J Clim Chang Health"
+      },
+      {
+       "pmcid": "PMC13139379",
+       "doi": "10.1038/s41598-026-41807-6",
+       "year": "2026",
+       "title": "Quantifying the impact of heat stress on labour productivity in outdoor workplaces in Southern India amid a changing climate.",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC13433331",
+       "doi": "10.1017/gmh.2026.10251",
+       "year": "2026",
+       "title": "Between leaves and lives: Maternal mental health among tea garden workers in Bangladesh and its association with children's behavioural difficulties.",
+       "journal": "Glob Ment Health (Camb)"
+      },
+      {
+       "pmcid": "PMC12569015",
+       "doi": "10.1038/s41467-025-64840-x",
+       "year": "2025",
+       "title": "Spatiotemporal changes in heat stress exposure in India, 1981-2023.",
+       "journal": "Nat Commun"
+      },
+      {
+       "pmcid": "PMC13794220",
+       "doi": "10.1021/envhealth.6c00187",
+       "year": "2026",
+       "title": "Developing a Personalized Occupational Heat Exposure Index.",
+       "journal": "Environ Health (Wash)"
+      },
+      {
+       "pmcid": "PMC13330185",
+       "doi": "10.1186/s12889-026-27657-x",
+       "year": "2026",
+       "title": "Occupational exposure and health risks among traditional copper bell makers in India: a comprehensive assessment with policy and preventive implications.",
+       "journal": "BMC Public Health"
+      },
+      {
+       "pmcid": "PMC13329950",
+       "doi": "10.1093/inthealth/ihaf153",
+       "year": "2026",
+       "title": "Sociocultural and indigenous practices of rural India in adapting to heat stress: an exploratory descriptive qualitative study.",
+       "journal": "Int Health"
+      },
+      {
+       "pmcid": "PMC13368653",
+       "doi": "10.3934/publichealth.2026035",
+       "year": "2026",
+       "title": "Mesoamerican nephropathy: A silent epidemic at the nexus of climate, labor, and health.",
+       "journal": "AIMS Public Health"
+      }
+     ]
+    },
+    {
+     "platform": "Europe PMC (open access)",
+     "query": "\"heat\" AND (construction OR \"brick\") AND (Nepal OR India OR Bangladesh OR Pakistan) AND (productivity OR \"work loss\" OR absence)",
+     "hits": 13015,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC12880655",
+       "doi": "10.1371/journal.pgph.0005888",
+       "year": "2026",
+       "title": "The impacts of climate change on occupational health and work among outdoor workers: A scoping review.",
+       "journal": "PLOS Glob Public Health"
+      },
+      {
+       "pmcid": "PMC13570764",
+       "doi": "10.1111/bioe.70162",
+       "year": "2026",
+       "title": "Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World.",
+       "journal": "Bioethics"
+      },
+      {
+       "pmcid": "PMC13687249",
+       "doi": "10.1007/s40572-026-00567-1",
+       "year": "2026",
+       "title": "Trends in Occupational Heat-Health Research in Low-and Middle-Income Countries: A Mapping Review.",
+       "journal": "Curr Environ Health Rep"
+      },
+      {
+       "pmcid": "PMC13054097",
+       "doi": "10.1016/j.vas.2026.100625",
+       "year": "2026",
+       "title": "The global scenario of lumpy skin disease, its epidemiological investigation, and prevalence in livestock: A review.",
+       "journal": "Vet Anim Sci"
+      },
+      {
+       "pmcid": "PMC13565193",
+       "doi": "10.3390/foods15173041",
+       "year": "2026",
+       "title": "Impacts of Food Adulteration and Contamination: Health, Socio-Economic, and Legislative Aspects.",
+       "journal": "Foods"
+      },
+      {
+       "pmcid": "PMC13067567",
+       "doi": "10.1186/s12995-026-00510-y",
+       "year": "2026",
+       "title": "Systematic review of health challenges experienced by Indian women engaged in informal labor.",
+       "journal": "J Occup Med Toxicol"
+      },
+      {
+       "pmcid": "PMC13139379",
+       "doi": "10.1038/s41598-026-41807-6",
+       "year": "2026",
+       "title": "Quantifying the impact of heat stress on labour productivity in outdoor workplaces in Southern India amid a changing climate.",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC13249586",
+       "doi": "10.7759/cureus.108607",
+       "year": "2026",
+       "title": "Heat Stress and Non-Traditional Chronic Kidney Disease (CKDnt) Among Nepali Migrant Workers: A Climate-Sensitive Global Health Perspective.",
+       "journal": "Cureus"
+      },
+      {
+       "pmcid": "PMC12691173",
+       "doi": "10.3390/ani15233464",
+       "year": "2025",
+       "title": "Overview of Donkey Welfare and Husbandry Practices in Asia.",
+       "journal": "Animals (Basel)"
+      },
+      {
+       "pmcid": "PMC13793861",
+       "doi": "10.1029/2026gh002051",
+       "year": "2026",
+       "title": "Explainable Geospatial AI Reveals Associations Between Ambient Air Quality and Thermal Predictors of Child Respiratory Disease in Bangladesh.",
+       "journal": "Geohealth"
+      },
+      {
+       "pmcid": "PMC13290697",
+       "doi": "10.1002/ccr3.73022",
+       "year": "2026",
+       "title": "Atypical Follicular-Pigmentary Variant of Hailey-Hailey Disease: A Diagnostic Dilemma.",
+       "journal": "Clin Case Rep"
+      },
+      {
+       "pmcid": "PMC13686495",
+       "doi": "10.1371/journal.pone.0361296",
+       "year": "2026",
+       "title": "Occupational health risks from climate-related and infectious-disease stressors: A scoping review of worker safety and resilience.",
+       "journal": "PLoS One"
+      },
+      {
+       "pmcid": "PMC13774825",
+       "doi": "10.1002/hsr2.73525",
+       "year": "2026",
+       "title": "Psychological Distress Among Rickshaw Pullers During a Hot-Weather Period in Chattogram City, Bangladesh: A Cross-Sectional Study.",
+       "journal": "Health Sci Rep"
+      },
+      {
+       "pmcid": "PMC13029726",
+       "doi": "10.1371/journal.pgph.0006079",
+       "year": "2026",
+       "title": "Understanding imported malaria in western Nepal: Implications for malaria control and elimination.",
+       "journal": "PLOS Glob Public Health"
+      },
+      {
+       "pmcid": "PMC13083986",
+       "doi": "10.1038/s41598-026-40899-4",
+       "year": "2026",
+       "title": "Development of lightweight, environmentally friendly bricks using leather shaving and buffing dust waste.",
+       "journal": "Sci Rep"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "queries": [
+    {
+     "platform": "Europe PMC (open access)",
+     "query": "\"heat\" AND (\"supply chain\" OR \"supply chains\" OR brands OR buyers) AND (workers) AND (garment OR apparel OR factory) AND (Asia OR Bangladesh OR India OR Cambodia OR Vietnam)",
+     "hits": 289,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC13570764",
+       "doi": "10.1111/bioe.70162",
+       "year": "2026",
+       "title": "Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World.",
+       "journal": "Bioethics"
+      },
+      {
+       "pmcid": "PMC12903649",
+       "doi": "10.1186/s12889-026-26344-1",
+       "year": "2026",
+       "title": "Workplace health and safety under climate stress in Sri Lankan apparel SMEs.",
+       "journal": "BMC Public Health"
+      },
+      {
+       "pmcid": "PMC11896112",
+       "doi": "10.1057/s41291-025-00287-8",
+       "year": "2025",
+       "title": "Negotiating the ethical terrain in global value chains on the road towards the SDGs.",
+       "journal": "Asian Bus Manag"
+      },
+      {
+       "pmcid": "PMC13681778",
+       "doi": "10.1186/s12884-026-09679-w",
+       "year": "2026",
+       "title": "Prevention and management of postpartum hemorrhage and hypertensive disorders of pregnancy: results from a 31-country rapid assessment.",
+       "journal": "BMC Pregnancy Childbirth"
+      },
+      {
+       "pmcid": "PMC12912288",
+       "doi": "10.4103/ijoem.ijoem_484_25",
+       "year": "2025",
+       "title": "From Fields to Factories: The Silent Epidemic of Climate-Driven Morbidity and Mortality.",
+       "journal": "Indian J Occup Environ Med"
+      },
+      {
+       "pmcid": "PMC12188113",
+       "doi": "10.1539/eohp.2024-0009",
+       "year": "2025",
+       "title": "Heat impacts on health and productivity: the case of two ready-made garment factories in tropical Bangladesh.",
+       "journal": "Environ Occup Health Pract"
+      },
+      {
+       "pmcid": "PMC12716241",
+       "doi": "10.1039/d5ra07231j",
+       "year": "2025",
+       "title": "Advancements in functional smart and wearable textiles for sportswear applications.",
+       "journal": "RSC Adv"
+      },
+      {
+       "pmcid": "PMC10662533",
+       "doi": "10.1186/s12889-023-17165-7",
+       "year": "2023",
+       "title": "The impact of climate change on the lives and livelihoods of readymade garment (RMG) workers: an exploratory study in selected readymade garment factories in Bangladesh.",
+       "journal": "BMC Public Health"
+      },
+      {
+       "pmcid": "PMC12875526",
+       "doi": null,
+       "year": "2026",
+       "title": "Abstracts for IJOEM",
+       "journal": "Indian J Occup Environ Med"
+      },
+      {
+       "pmcid": "PMC12926875",
+       "doi": "10.1039/d5ra09029f",
+       "year": "2026",
+       "title": "Natural fibers in sustainable materials: extraction technologies, fiber modification, and performance-sustainability relationships.",
+       "journal": "RSC Adv"
+      },
+      {
+       "pmcid": "PMC11865775",
+       "doi": "10.1136/bmjgh-2024-017681",
+       "year": "2025",
+       "title": "Systematic review of the barriers and facilitators to the implementation of non-pneumatic antishock garments in low- and middle-income countries: lessons for global health.",
+       "journal": "BMJ Glob Health"
+      },
+      {
+       "pmcid": "PMC8437773",
+       "doi": "10.1016/j.jbusres.2021.07.056",
+       "year": "2021",
+       "title": "Supply chain recovery challenges in the wake of COVID-19 pandemic.",
+       "journal": "J Bus Res"
+      },
+      {
+       "pmcid": "PMC13526822",
+       "doi": "10.3389/frhs.2026.1886853",
+       "year": "2026",
+       "title": "Clinical and healthcare systems-level interventions for postpartum hemorrhage prevention and management in Nigeria: a systematic review of effectiveness and implementation outcomes.",
+       "journal": "Front Health Serv"
+      },
+      {
+       "pmcid": null,
+       "doi": "10.2139/ssrn.3930247",
+       "year": "2021",
+       "title": "Modern Slavery, Human Trafficking, and Child Labor in Corporate Supply Chains: Creating Oppression-Free Portfolios",
+       "journal": null
+      },
+      {
+       "pmcid": "PMC12859927",
+       "doi": "10.1186/s13002-025-00843-8",
+       "year": "2025",
+       "title": "Gold from nature's pantry: a diachronic study of Rubus chamaemorus L. (Rosaceae) in swedish gastronomy and economy.",
+       "journal": "J Ethnobiol Ethnomed"
+      }
+     ]
+    },
+    {
+     "platform": "Europe PMC (open access)",
+     "query": "\"heat\" AND (\"delivery riders\" OR \"food delivery\" OR \"ride-hailing\" OR \"motorcycle taxi\") AND (India OR Indonesia OR Philippines OR Thailand OR Vietnam OR Bangladesh)",
+     "hits": 178,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC13447620",
+       "doi": "10.1007/s44463-026-00078-5",
+       "year": "2026",
+       "title": "Technological landscapes and sustainable transitions: reconfiguring the meat industry in Asia.",
+       "journal": "Food Sci Anim Resour"
+      },
+      {
+       "pmcid": "PMC12990256",
+       "doi": "10.1080/17482631.2026.2644577",
+       "year": "2026",
+       "title": "Invisible burdens of platform work: a qualitative study of food-delivery riders' lived experiences in urban India.",
+       "journal": "Int J Qual Stud Health Well-being"
+      },
+      {
+       "pmcid": "PMC12065142",
+       "doi": "10.1186/s12995-025-00460-x",
+       "year": "2025",
+       "title": "Assessment of occupational hazards, health effects, and personal protective equipment usage among motorcycle food delivery riders in Thailand: a cross-sectional survey.",
+       "journal": "J Occup Med Toxicol"
+      },
+      {
+       "pmcid": "PMC7619734",
+       "doi": null,
+       "year": "2026",
+       "title": "Living with extreme weather: Health vulnerabilities and everyday adaptations of informal outdoor workers in urban Vietnam",
+       "journal": "Glob Environ Change"
+      },
+      {
+       "pmcid": "PMC13677067",
+       "doi": "10.1093/joccuh/uiag056",
+       "year": "2026",
+       "title": "Perceived traffic and road-surface exposures are associated with recent musculoskeletal complaints among motorcycle couriers.",
+       "journal": "J Occup Health"
+      },
+      {
+       "pmcid": "PMC11840416",
+       "doi": "10.4178/epih.e2024095",
+       "year": "2024",
+       "title": "A decision tree model for traffic accident prediction among food delivery riders in Thailand.",
+       "journal": "Epidemiol Health"
+      },
+      {
+       "pmcid": "PMC11941894",
+       "doi": "10.3390/healthcare13060645",
+       "year": "2025",
+       "title": "Determinants of Work-Related Musculoskeletal Disorders Among Food Delivery Riders in Eastern Peninsular Malaysia: An Ergonomic Risk Assessment.",
+       "journal": "Healthcare (Basel)"
+      },
+      {
+       "pmcid": "PMC13527680",
+       "doi": "10.2471/blt.26.295639",
+       "year": "2026",
+       "title": "Occupational heat protection policies.",
+       "journal": "Bull World Health Organ"
+      },
+      {
+       "pmcid": "PMC12519394",
+       "doi": "10.1136/bmjgh-2025-019383",
+       "year": "2025",
+       "title": "Municipal officials' perspectives on challenges and opportunities in shaping urban built environments for active living in Thailand: a qualitative study.",
+       "journal": "BMJ Glob Health"
+      },
+      {
+       "pmcid": "PMC13240911",
+       "doi": "10.1371/journal.pgph.0004851",
+       "year": "2026",
+       "title": "\"Each moon we come to weigh the pregnancy:\" Exploring the experience of group antenatal care processes in Benin and their contributions to self-efficacy.",
+       "journal": "PLOS Glob Public Health"
+      },
+      {
+       "pmcid": "PMC13046270",
+       "doi": "10.1177/03611981251346454",
+       "year": "2025",
+       "title": "Mobility On Demand: What About the Weekend?",
+       "journal": "Transp Res Rec"
+      },
+      {
+       "pmcid": "PMC13372899",
+       "doi": "10.3389/fpubh.2026.1850342",
+       "year": "2026",
+       "title": "Crash causation, countermeasures, and strengthening of road safety policy in Nepal: a narrative review.",
+       "journal": "Front Public Health"
+      },
+      {
+       "pmcid": "PMC13605368",
+       "doi": "10.3390/foods15183175",
+       "year": "2026",
+       "title": "From Encapsulation to Food Delivery: Application-Driven Design of Functional Ingredients Using Encapsulation and Coating Approaches for Future Food Systems.",
+       "journal": "Foods"
+      },
+      {
+       "pmcid": "PMC12715716",
+       "doi": "10.3389/fpubh.2025.1720363",
+       "year": "2025",
+       "title": "Impact of personal protective equipment in preventing occupational injuries: a systematic review and meta-analysis.",
+       "journal": "Front Public Health"
+      },
+      {
+       "pmcid": "PMC13533813",
+       "doi": "10.3389/fnut.2026.1908801",
+       "year": "2026",
+       "title": "Digital food environments, food literacy, and sustainable eating among children in China: evidence from National Panel Data on supermarket availability and nutritional status.",
+       "journal": "Front Nutr"
+      }
+     ]
+    },
+    {
+     "platform": "Europe PMC (open access)",
+     "query": "\"heat\" AND (\"domestic workers\" OR \"home-based workers\") AND (India OR Bangladesh OR Pakistan OR Nepal OR Thailand OR Philippines OR Indonesia)",
+     "hits": 58,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC13687249",
+       "doi": "10.1007/s40572-026-00567-1",
+       "year": "2026",
+       "title": "Trends in Occupational Heat-Health Research in Low-and Middle-Income Countries: A Mapping Review.",
+       "journal": "Curr Environ Health Rep"
+      },
+      {
+       "pmcid": "PMC7619735",
+       "doi": "10.1111/area.70080",
+       "year": "2026",
+       "title": "What Difference Does Language Make? Comparing Systematic Evidence Reviews of Vietnamese and English Language Literatures on Climate Change and the Health of Outdoor Workers.",
+       "journal": "Area (Oxf)"
+      },
+      {
+       "pmcid": "PMC13282783",
+       "doi": "10.1016/j.lansea.2026.100799",
+       "year": "2026",
+       "title": "No escape: crisis of extreme heat indoors.",
+       "journal": "Lancet Reg Health Southeast Asia"
+      },
+      {
+       "pmcid": "PMC13766298",
+       "doi": "10.1371/journal.pgph.0007624",
+       "year": "2026",
+       "title": "Occupational health outcomes among migrant and non-migrant construction workers: A systematic review and narrative synthesis.",
+       "journal": "PLOS Glob Public Health"
+      },
+      {
+       "pmcid": "PMC11650791",
+       "doi": "10.1016/j.shaw.2024.09.002",
+       "year": "2024",
+       "title": "Participatory Training Activities in South Asia for Promoting Safety and Health in Informal Economy Workplaces-Roles of Trade Unions and Employer Organizations.",
+       "journal": "Saf Health Work"
+      },
+      {
+       "pmcid": "PMC13570764",
+       "doi": "10.1111/bioe.70162",
+       "year": "2026",
+       "title": "Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World.",
+       "journal": "Bioethics"
+      },
+      {
+       "pmcid": "PMC13533799",
+       "doi": "10.3389/fsoc.2026.1865798",
+       "year": "2026",
+       "title": "Structured vulnerability: nationality stratifies wages, working conditions, and labor rights among migrant workers in Malaysian oil palm plantations.",
+       "journal": "Front Sociol"
+      },
+      {
+       "pmcid": "PMC12851249",
+       "doi": "10.1016/j.joclim.2025.100576",
+       "year": "2025",
+       "title": "Comparative study of heat-related symptoms among indoor and outdoor informal workers: A pilot study in Dhaka, Bangladesh.",
+       "journal": "J Clim Chang Health"
+      },
+      {
+       "pmcid": "PMC13794220",
+       "doi": "10.1021/envhealth.6c00187",
+       "year": "2026",
+       "title": "Developing a Personalized Occupational Heat Exposure Index.",
+       "journal": "Environ Health (Wash)"
+      },
+      {
+       "pmcid": "PMC13527680",
+       "doi": "10.2471/blt.26.295639",
+       "year": "2026",
+       "title": "Occupational heat protection policies.",
+       "journal": "Bull World Health Organ"
+      },
+      {
+       "pmcid": "PMC13529551",
+       "doi": "10.3389/fcimb.2026.1920586",
+       "year": "2026",
+       "title": "Dengue outbreaks in China during 2005-2023: a systematic analysis.",
+       "journal": "Front Cell Infect Microbiol"
+      },
+      {
+       "pmcid": "PMC12797478",
+       "doi": "10.1186/s12913-025-13855-7",
+       "year": "2025",
+       "title": "Toward inclusive primary health care: understanding health needs of women in India's informal economy through a socioecological framework.",
+       "journal": "BMC Health Serv Res"
+      },
+      {
+       "pmcid": "PMC13595756",
+       "doi": "10.1186/s12884-026-09318-4",
+       "year": "2026",
+       "title": "Comparing the health implications of heat exposure in pregnant women in rural and urban Tamil Nadu: An exploratory cohort study.",
+       "journal": "BMC Pregnancy Childbirth"
+      },
+      {
+       "pmcid": "PMC12659327",
+       "doi": "10.1186/s12889-025-25503-0",
+       "year": "2025",
+       "title": "Induced poverty, increased remittances: unveiling the lived realities of Nepali migrant workers.",
+       "journal": "BMC Public Health"
+      },
+      {
+       "pmcid": "PMC13430773",
+       "doi": "10.1186/s40359-026-04906-7",
+       "year": "2026",
+       "title": "Household living conditions and mental health of youth and adults: differences between urban and rural regions.",
+       "journal": "BMC Psychol"
+      }
+     ]
+    },
+    {
+     "platform": "Europe PMC (open access)",
+     "query": "\"heat\" AND \"construction\" AND (India OR Bangladesh OR Vietnam OR Indonesia) AND (productivity OR \"work loss\" OR wage OR \"rest break\")",
+     "hits": 3802,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC13570764",
+       "doi": "10.1111/bioe.70162",
+       "year": "2026",
+       "title": "Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World.",
+       "journal": "Bioethics"
+      },
+      {
+       "pmcid": "PMC12880655",
+       "doi": "10.1371/journal.pgph.0005888",
+       "year": "2026",
+       "title": "The impacts of climate change on occupational health and work among outdoor workers: A scoping review.",
+       "journal": "PLOS Glob Public Health"
+      },
+      {
+       "pmcid": "PMC13687249",
+       "doi": "10.1007/s40572-026-00567-1",
+       "year": "2026",
+       "title": "Trends in Occupational Heat-Health Research in Low-and Middle-Income Countries: A Mapping Review.",
+       "journal": "Curr Environ Health Rep"
+      },
+      {
+       "pmcid": "PMC13381782",
+       "doi": "10.3389/fpls.2026.1848455",
+       "year": "2026",
+       "title": "From classical practices to precision agriculture: a multidisciplinary review of tea (&lt;i&gt;Camellia sinensis&lt;/i&gt;).",
+       "journal": "Front Plant Sci"
+      },
+      {
+       "pmcid": "PMC13686495",
+       "doi": "10.1371/journal.pone.0361296",
+       "year": "2026",
+       "title": "Occupational health risks from climate-related and infectious-disease stressors: A scoping review of worker safety and resilience.",
+       "journal": "PLoS One"
+      },
+      {
+       "pmcid": "PMC13533799",
+       "doi": "10.3389/fsoc.2026.1865798",
+       "year": "2026",
+       "title": "Structured vulnerability: nationality stratifies wages, working conditions, and labor rights among migrant workers in Malaysian oil palm plantations.",
+       "journal": "Front Sociol"
+      },
+      {
+       "pmcid": "PMC12688029",
+       "doi": "10.47626/1679-4435-2025-1524",
+       "year": "2025",
+       "title": "Impacts of climate change on labor productivity: a narrative review.",
+       "journal": "Rev Bras Med Trab"
+      },
+      {
+       "pmcid": "PMC13093684",
+       "doi": "10.1029/2026gh001815",
+       "year": "2026",
+       "title": "Climate Change Projected to Worsen Global Economic Inequality Due To Lost Worker Productivity.",
+       "journal": "Geohealth"
+      },
+      {
+       "pmcid": "PMC13381582",
+       "doi": "10.1038/s41598-026-53118-x",
+       "year": "2026",
+       "title": "Occupational heat risk perceptions and behavioral adaptation strategies among construction and welding workers in Bangladesh.",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC13527680",
+       "doi": "10.2471/blt.26.295639",
+       "year": "2026",
+       "title": "Occupational heat protection policies.",
+       "journal": "Bull World Health Organ"
+      },
+      {
+       "pmcid": "PMC7619735",
+       "doi": "10.1111/area.70080",
+       "year": "2026",
+       "title": "What Difference Does Language Make? Comparing Systematic Evidence Reviews of Vietnamese and English Language Literatures on Climate Change and the Health of Outdoor Workers.",
+       "journal": "Area (Oxf)"
+      },
+      {
+       "pmcid": "PMC12652538",
+       "doi": "10.3390/ijerph22111651",
+       "year": "2025",
+       "title": "Extreme Heat Exposure in the Construction Industry: A Scoping Review on Risk Factors and Heat-Related Health Consequences.",
+       "journal": "Int J Environ Res Public Health"
+      },
+      {
+       "pmcid": "PMC13794220",
+       "doi": "10.1021/envhealth.6c00187",
+       "year": "2026",
+       "title": "Developing a Personalized Occupational Heat Exposure Index.",
+       "journal": "Environ Health (Wash)"
+      },
+      {
+       "pmcid": "PMC13139379",
+       "doi": "10.1038/s41598-026-41807-6",
+       "year": "2026",
+       "title": "Quantifying the impact of heat stress on labour productivity in outdoor workplaces in Southern India amid a changing climate.",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC13641888",
+       "doi": "10.1098/rsos.260431",
+       "year": "2026",
+       "title": "On the potential for crop yield increases to spare land: the role of rebound effects.",
+       "journal": "R Soc Open Sci"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

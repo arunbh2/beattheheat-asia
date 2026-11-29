@@ -1,0 +1,119 @@
+[
+ {
+  "type": "source",
+  "id": "hx-d-lse-parametric",
+  "title": "Leveraging parametric insurance for climate adaptation and resilience in India",
+  "publisher": "Grantham Research Institute, London School of Economics (policy brief)",
+  "year": 2026,
+  "url": "https://researchonline.lse.ac.uk/id/eprint/138979/1/Parametric_Insurance_in_India.pdf",
+  "kind": "report",
+  "where": "India",
+  "expect": [
+   "covered the insurance premiums of 21,000 of SEWA members",
+   "did not trigger any payouts, despite the fact that 2023 was the second-warmest year on record",
+   "every participant received a payment of INR 400",
+   "46,339 people (92% of participants) receiving payouts that ranged from INR 151 to INR 1,651",
+   "In 2025, the programme was scaled up to cover 250,000 women",
+   "insurance premiums may not be affordable to beneficiaries"
+  ],
+  "note": "Staged from wave D of the heat economy brief to check the page opens and holds these terms before any record rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261129094029/https://researchonline.lse.ac.uk/id/eprint/138979/1/Parametric_Insurance_in_India.pdf"
+ },
+ {
+  "type": "source",
+  "id": "hx-d-plos-cities",
+  "title": "How are Indian cities adapting to extreme heat? Insights on heat risk governance and incremental adaptation from ten Indian cities",
+  "publisher": "PLOS Climate",
+  "year": 2024,
+  "url": "https://journals.plos.org/climate/article/file?id=10.1371/journal.pclm.0000484&type=printable",
+  "kind": "study",
+  "where": "India",
+  "expect": [
+   "India lacks a concrete financial architecture to combat extreme heat",
+   "currently does not include heatwaves in the list of disasters that are eligible for assistance",
+   "funding up to 10 percent of the State Disaster Response Funds",
+   "low availability of flexible financing"
+  ],
+  "note": "Staged from wave D of the heat economy brief to check the page opens and holds these terms before any record rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261017093843/https://journals.plos.org/climate/article/file?id=10.1371%2Fjournal.pclm.0000484&type=printable"
+ },
+ {
+  "type": "source",
+  "id": "hx-d-supply-chains",
+  "title": "Global supply chains amplify economic costs of future extreme heat risk",
+  "publisher": "Nature (Europe PMC full text, open access)",
+  "year": 2024,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10972753/fullTextXML",
+  "kind": "study",
+  "where": "Global",
+  "expect": [
+   "indirect losses due to economic disruptions cascading through supply chains",
+   "total GDP losses in 2060 are 0.8% under SSP 119, 2.0% under SSP 245 and 3.9% under SSP 585",
+   "labour productivity loss in West Africa and Southeast Asia"
+  ],
+  "note": "Staged from wave D of the heat economy brief to check the page opens and holds these terms before any record rests on it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hx-d-power-outages",
+  "title": "Unequal power outages induced by natural disasters",
+  "publisher": "Europe PMC full text (open access)",
+  "year": 2025,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12508443/fullTextXML",
+  "kind": "study",
+  "where": "India (cited context); China (study)",
+  "expect": [
+   "electricity demand hit its highest level in 38 years due to high temperatures",
+   "blackouts of up to eight hours a day in some regions"
+  ],
+  "note": "Staged from wave D of the heat economy brief to check the page opens and holds these terms before any record rests on it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hx-d-bisp-kp",
+  "title": "Social protection and climate resilience among informal workers in Pakistan: a qualitative study of the Benazir income support programme",
+  "publisher": "BMC Public Health (Europe PMC full text, open access)",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13700232/fullTextXML",
+  "kind": "study",
+  "where": "Khyber Pakhtunkhwa, Pakistan",
+  "expect": [
+   "Every flood or heatwave brings new losses",
+   "did not compensate for lost income or broader economic disruption",
+   "support comes only every three months",
+   "If heatwaves damaged their sewing machine or handcart, they should get help to replace those items"
+  ],
+  "note": "Staged from wave D of the heat economy brief to check the page opens and holds these terms before any record rests on it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hx-d-maternal-haps",
+  "title": "Safeguarding maternal health against extreme heat in India: A policy analysis of state-level heat action plans",
+  "publisher": "International Journal of Gynecology and Obstetrics (Europe PMC full text, open access)",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13173611/fullTextXML",
+  "kind": "study",
+  "where": "India",
+  "expect": [
+   "We identified these strategies in 10 HAPs and zero SAPCCs",
+   "representing 24% of total strategies"
+  ],
+  "note": "Staged from wave D of the heat economy brief to check the page opens and holds these terms before any record rests on it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hx-d-burden-review",
+  "title": "The global burden of climate-sensitive health impacts: a systematic review of mortality, morbidity, and economic costs",
+  "publisher": "Pan African Medical Journal (Europe PMC full text, open access)",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13581488/fullTextXML",
+  "kind": "review",
+  "where": "Global",
+  "expect": [
+   "Heat-related labor losses reached 5.3% of global work hours",
+   "US$671 billion in 2020",
+   "Only 27% of World Health Organization (WHO) member States report fully funded health adaptation plans"
+  ],
+  "note": "Staged from wave D of the heat economy brief to check the page opens and holds these terms before any record rests on it. Not published from the inbox."
+ }
+]

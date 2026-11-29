@@ -1,0 +1,60 @@
+{
+ "_terms": {
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11000193/fullTextXML": {
+   "6.71%": true,
+   "4.50%": true,
+   "Hot temperatures were responsible for most of the AFs of hospital admissions": true,
+   "The burden of hospital admissions was greater in females and in children and adolescents": true,
+   "77 provinces in Thailand": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13018346/fullTextXML": {
+   "On heatwave days, daily admissions for depression rose from 2.3 to 2.6, a 13% increase": true,
+   "Combined psychiatric admissions rose by 11%": true,
+   "at a tertiary hospital over a two-year period": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13722347/fullTextXML": {
+   "The average length of hospital stay was 8.3": true,
+   "four patients required renal replacement therapy": true,
+   "10 consecutive patients diagnosed with heat stroke": true,
+   "2025 summer heatwave": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13440180/fullTextXML": {
+   "85% women exposed above the WBGT": true,
+   "independently predicted impaired household functioning, including reduced caregiving capacity": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13524647/fullTextXML": {
+   "was associated with up to 8.61% of mortality in Bangkok": true,
+   "approximately 4.5% of global climate": false
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12573994/fullTextXML": {
+   "The population above 55 and below 5 years in South Asia and Southeast Asia experienced higher disease burden attributed to high temperature": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13578687/fullTextXML": {
+   "during July and August significantly reduce milk production": true,
+   "3.2 million tonnes of losses in milk, which is worth 2661 crore": true,
+   "1,148 villages were surveyed": true,
+   "combined with elevated humidity": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13150061/fullTextXML": {
+   "incurred about 10% and 12% at the farmer and trader levels": true,
+   "including high temperatures": true,
+   "lack of storage facilities": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8592055/fullTextXML": {
+   "prevents a clear reduction in labour capacity of 1% across all Asia and 2% across Southeast Asia": true,
+   "affecting the livelihoods of around 100 million people": true,
+   "rice labour is especially vulnerable in Indonesia, the Philippines, Bangladesh, and the Indian states of West Bengal and Kerala": true,
+   "Limiting global warming to 1.5": true,
+   "rice harvests across Asia": true
+  }
+ },
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11000193/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13018346/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13722347/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13440180/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13524647/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12573994/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13578687/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13150061/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8592055/fullTextXML": "FAIL"
+}

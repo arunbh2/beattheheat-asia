@@ -1,0 +1,74 @@
+{
+ "_terms": {
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13738697/fullTextXML": {
+   "421 district-equivalents": true,
+   "The median district-level household-average AC-ownership was 2%": true,
+   "median district-level household-average EC-ownership was 6.4%": true,
+   "urban Chennai is much higher at 31%": true,
+   "only 2% AC-ownership in the rural, less wealthy Thanjavur district": true,
+   "whether cooling appliances translate into sustained use": true,
+   "low-income homes often use less electricity than high-income homes": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11405700/fullTextXML": {
+   "the lowest quintile of income AC penetration is expected to grow from a mean of about 17%": true,
+   "growth in the mean value from 52%": true,
+   "AC availability gap between the top and lowest income quintiles is projected to enlarge in sub-Saharan Africa and South Asia": true,
+   "Up to 4 billion people may lack air-conditioning in 2050": true,
+   "mainly due to income constraints": true,
+   "despite living in climates with considerable heat exposure": true,
+   "large areas of Bangladesh and Pakistan being both low-income and heat exposed": true,
+   "are consuming similar or higher quantities of electricity to families in higher quintiles": true,
+   "significant regressive effect on household energy expenditure": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12936058/fullTextXML": {
+   "cumulative AC-related emissions reach 113.3": true,
+   "between 2010 and 2050, increasing global-mean temperature by 0.05": true,
+   "rapid low-carbon cooling transition that balances total warming impacts with equitable cooling access": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9360156/fullTextXML": {
+   "a nearly threefold growth in cooling demand by 2030": true,
+   "renewable energy capacity could increase from meeting 9% of cooling energy demand in 2018 to 45% in 2030": true,
+   "strong ambition to expand cool roofs to 12.5": true,
+   "20% coverage would reduce that growth in cooling demand by 0.10": true,
+   "0.21 TWh": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12716552/fullTextXML": {
+   "Residents of megacities like Karachi and Lahore are forced to rely on expensive or dangerous alternative sources due to frequent pipeline disruptions": true,
+   "Lack of access to clean water and electricity makes it difficult to stay hydrated": true,
+   "The summer heatwaves of 2024 caused widespread power outages": true,
+   "extended power outages that further taxed vital health infrastructure": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13674411/fullTextXML": {
+   "high summer temperatures and humidity in conjunction with electricity interruptions": true,
+   "in the absence of fans or other cooling methods during outages": true,
+   "financial insecurity, excessive heat and humidity, electricity interruptions": true,
+   "important barriers to restful sleep": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13282783/fullTextXML": {
+   "limited access to cooling, lack of basic amenities such as electricity, water, and ventilated housing with thermally safe construction": true,
+   "make it difficult to maintain hydration, hygiene, and comfort during prolonged hot periods": true,
+   "staying indoors is no longer a reliable message": true,
+   "Cool roofs, shading, ventilation, low-heat-gain materials, and urban greening can reduce indoor temperatures without increasing electricity demand": true,
+   "later low-cost cooling interventions such as cool roofs for low-income settlements": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13541873/fullTextXML": {
+   "Cool roof coatings are low-cost, passive building modifications that can reduce peak indoor air temperatures": true,
+   "the REFLECT study in Mexico, Burkina Faso, India": true,
+   "currently in the process of developing empirical evidence": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13416028/fullTextXML": {
+   "More recently built, loose buildings are predominant in the remaining African regions, Northern India and Bangladesh": true,
+   "this could increase their energy demand": true,
+   "challenges to ensure affordable thermal comfort for all": true
+  }
+ },
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13738697/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11405700/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12936058/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9360156/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12716552/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13674411/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13282783/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13541873/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13416028/fullTextXML": "OK"
+}

@@ -5,7 +5,7 @@ updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 103 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 104 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-103 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 3 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
+104 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 3 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -285,6 +285,48 @@ Rest breaks, water and toilets at work are where the payer and the person protec
 [See who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Who%20keeps%20heat%20protection%20running&ref=g-heat-economy-ledger#way-share)
+
+Evidence added · Practical measures
+
+### Heat's costs, followed through every part of the economy
+
+Added 29 November 2026 · Evidence added 29 November 2026
+
+Why it matters our readingWhere heat's costs land now covers work and earnings, firms, households, energy, water, health and care, food, markets, infrastructure, public budgets, finance and insurance, the wider economy and the market for protection, each record from a checked source.
+
+- India
+- Bangladesh
+- Nepal
+- Thailand
+- Singapore
+- South and Southeast Asia
+- Workers in heat-exposed jobs
+- Women whose livelihoods are held back by unequal access
+- Heat-safe work
+- Heat action plans
+- Cool by design
+
+ReviewFour research batches were checked on GitHub; studies found by two batches were merged into one source, and every record shows only once every term it rests on was found. Where a cost lands is labelled Common Shade's reading, and figures are never added together.. 6 checked · 6 confirmed.
+
+What it took to add this
+
+- **The question.** Through which parts of the economy do heat's costs travel in South and Southeast Asia, and who carries them in the end?
+- **The search.** 6 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 6 confirmed.
+
+- **What is still open.** Employer costs, outage costs, hot-season tariffs, tanker water, vendors' spoilage, out-of-pocket spending on heat illness, budget tagging and microfinance have no checked figure yet; local-language sources have not been searched.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-heat-economy-wave-a/link-check.json)
+
+How it connects
+
+- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · from the site's records
+Garment, migrant and informal workers' records show how heat's costs are passed to those least able to carry them.
+
+[Follow the costs](https://beattheheat.asia/heat-economy/where-costs-land/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat's%20costs%2C%20followed%20through%20every%20part%20of%20the%20economy&ref=g-heat-economy-waves#way-share)
 
 Tool improved · Institutions and plans
 

@@ -1,0 +1,185 @@
+[
+ {
+  "id": "hx-c-th-admissions",
+  "type": "source",
+  "title": "Association of cause-specific hospital admissions with high and low temperatures in Thailand: a nationwide time series study",
+  "publisher": "The Lancet Regional Health: Western Pacific",
+  "year": 2024,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11000193/fullTextXML",
+  "kind": "study",
+  "where": "Thailand",
+  "licence": "not stated in the full-text record",
+  "expect": [
+   "6.71%",
+   "4.50%",
+   "Hot temperatures were responsible for most of the AFs of hospital admissions",
+   "The burden of hospital admissions was greater in females and in children and adolescents",
+   "77 provinces in Thailand"
+  ],
+  "flows": [
+   "f-c-th-hospital-admissions"
+  ],
+  "note": "Staged from heat economy wave C to check the page holds these terms before any flow rests on it. Not published from the inbox."
+ },
+ {
+  "id": "hx-c-in-psych",
+  "type": "source",
+  "title": "Impact of heatwaves on depression and anxiety in India: A time-series analysis",
+  "publisher": "Bioinformation",
+  "year": 2025,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13018346/fullTextXML",
+  "kind": "study",
+  "where": "India",
+  "licence": "not stated in the full-text record",
+  "expect": [
+   "On heatwave days, daily admissions for depression rose from 2.3 to 2.6, a 13% increase",
+   "Combined psychiatric admissions rose by 11%",
+   "at a tertiary hospital over a two-year period"
+  ],
+  "flows": [
+   "f-c-in-psychiatric-admissions"
+  ],
+  "note": "Staged from heat economy wave C to check the page holds these terms before any flow rests on it. Not published from the inbox."
+ },
+ {
+  "id": "hx-c-in-heatstroke",
+  "type": "source",
+  "title": "Heat stroke during the 2025 summer heatwave in Northwestern India: A tertiary care emergency department case series",
+  "publisher": "Turkish Journal of Emergency Medicine",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13722347/fullTextXML",
+  "kind": "study",
+  "where": "India",
+  "licence": "not stated in the full-text record",
+  "expect": [
+   "The average length of hospital stay was 8.3",
+   "four patients required renal replacement therapy",
+   "10 consecutive patients diagnosed with heat stroke",
+   "2025 summer heatwave"
+  ],
+  "flows": [
+   "f-c-in-heatstroke-stays"
+  ],
+  "note": "Staged from heat economy wave C to check the page holds these terms before any flow rests on it. Not published from the inbox."
+ },
+ {
+  "id": "hx-c-tn-women",
+  "type": "source",
+  "title": "High heat exposure and climate anxiety among rural women in Tamil Nadu: health and social impacts",
+  "publisher": "BMC Public Health",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13440180/fullTextXML",
+  "kind": "study",
+  "where": "India",
+  "licence": "CC BY-NC-ND 4.0",
+  "expect": [
+   "85% women exposed above the WBGT",
+   "independently predicted impaired household functioning, including reduced caregiving capacity"
+  ],
+  "flows": [
+   "f-c-tn-caregiving"
+  ],
+  "note": "Staged from heat economy wave C to check the page holds these terms before any flow rests on it. Not published from the inbox."
+ },
+ {
+  "id": "hx-c-sea-attribution",
+  "type": "source",
+  "title": "Attributing climate-related health burdens in Southeast Asia: a scoping review",
+  "publisher": "The Lancet Regional Health: Western Pacific",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13524647/fullTextXML",
+  "kind": "review",
+  "where": "Southeast Asia",
+  "licence": "not stated in the full-text record",
+  "expect": [
+   "was associated with up to 8.61% of mortality in Bangkok",
+   "approximately 4.5% of global climate"
+  ],
+  "flows": [
+   "f-c-sea-attribution-gap"
+  ],
+  "note": "Staged from heat economy wave C to check the page holds these terms before any flow rests on it. Not published from the inbox."
+ },
+ {
+  "id": "hx-c-sasia-burden",
+  "type": "source",
+  "title": "Disease burden attributable to high temperature between 1990 and 2021 in South Asia and Southeast Asia, with projections to 2045",
+  "publisher": "Tropical Medicine and Health",
+  "year": 2025,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12573994/fullTextXML",
+  "kind": "study",
+  "where": "South and Southeast Asia",
+  "licence": "CC BY 4.0",
+  "expect": [
+   "The population above 55 and below 5 years in South Asia and Southeast Asia experienced higher disease burden attributed to high temperature"
+  ],
+  "flows": [
+   "f-c-sasia-age-burden"
+  ],
+  "note": "Staged from heat economy wave C to check the page holds these terms before any flow rests on it. Not published from the inbox."
+ },
+ {
+  "id": "hx-c-haryana-milk",
+  "type": "source",
+  "title": "Effect of climate change on milk production and yield of buffalo, indigenous cattle and crossbred cattle in Haryana, India",
+  "publisher": "Scientific Reports",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13578687/fullTextXML",
+  "kind": "study",
+  "where": "India",
+  "licence": "CC BY-NC-ND 4.0",
+  "expect": [
+   "during July and August significantly reduce milk production",
+   "3.2 million tonnes of losses in milk, which is worth 2661 crore",
+   "1,148 villages were surveyed",
+   "combined with elevated humidity"
+  ],
+  "flows": [
+   "f-c-haryana-milk"
+  ],
+  "note": "Staged from heat economy wave C to check the page holds these terms before any flow rests on it. Not published from the inbox."
+ },
+ {
+  "id": "hx-c-bd-fish",
+  "type": "source",
+  "title": "Postharvest Losses Along the Small-Scale Fish Value Chain in Bangladesh: Perceptions, Determinants and Implications for Food Security",
+  "publisher": "Food Science & Nutrition",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13150061/fullTextXML",
+  "kind": "study",
+  "where": "Bangladesh",
+  "licence": "CC BY 4.0",
+  "expect": [
+   "incurred about 10% and 12% at the farmer and trader levels",
+   "including high temperatures",
+   "lack of storage facilities"
+  ],
+  "flows": [
+   "f-c-bd-fish-losses"
+  ],
+  "note": "Staged from heat economy wave C to check the page holds these terms before any flow rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261129095208/https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13150061/fullTextXML"
+ },
+ {
+  "id": "hx-c-asia-rice-labour",
+  "type": "source",
+  "title": "Regional disparities and seasonal differences in climate risk to rice labour",
+  "publisher": "Environmental Research Letters",
+  "year": 2021,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8592055/fullTextXML",
+  "kind": "study",
+  "where": "Asia",
+  "licence": "CC BY 4.0",
+  "expect": [
+   "prevents a clear reduction in labour capacity of 1% across all Asia and 2% across Southeast Asia",
+   "affecting the livelihoods of around 100 million people",
+   "rice labour is especially vulnerable in Indonesia, the Philippines, Bangladesh, and the Indian states of West Bengal and Kerala",
+   "Limiting global warming to 1.5",
+   "rice harvests across Asia"
+  ],
+  "flows": [
+   "f-c-asia-rice-labour"
+  ],
+  "note": "Staged from heat economy wave C to check the page holds these terms before any flow rests on it. Not published from the inbox."
+ }
+]

@@ -1,0 +1,1881 @@
+{
+ "runs": [
+  {
+   "date": "2026-11-29",
+   "platform": "Europe PMC REST search (OPEN_ACCESS:y, HAS_FT:y), sorted by relevance",
+   "queries": [
+    {
+     "family": "health-cost",
+     "query": "((heatwave OR \"heat wave\" OR \"extreme heat\" OR \"high temperature\") AND (\"out-of-pocket\" OR \"health expenditure\" OR \"hospital cost\" OR \"economic burden\" OR \"medical cost\") AND (India OR Bangladesh OR Pakistan OR Nepal OR Vietnam OR \"Viet Nam\" OR Thailand OR Indonesia OR Philippines OR Malaysia OR \"Sri Lanka\")) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": null,
+     "first": []
+    },
+    {
+     "family": "clinic-load",
+     "query": "((heatwave OR \"heat wave\" OR \"extreme heat\") AND (\"hospital admissions\" OR \"emergency department\" OR \"health system\") AND (cost OR burden) AND (India OR Bangladesh OR Pakistan OR Vietnam OR Thailand OR Philippines)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": null,
+     "first": []
+    },
+    {
+     "family": "care",
+     "query": "((heat OR heatwave) AND (\"unpaid care\" OR caregiving OR \"care work\") AND (women) AND (India OR Bangladesh OR Pakistan OR Nepal)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": null,
+     "first": []
+    },
+    {
+     "family": "livestock",
+     "query": "((\"heat stress\") AND (\"milk yield\" OR \"milk production\" OR livestock OR dairy) AND (loss OR losses OR economic) AND (India OR Pakistan OR Bangladesh OR Thailand OR Vietnam)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": null,
+     "first": []
+    },
+    {
+     "family": "farm-labour",
+     "query": "((heat OR \"high temperature\") AND (\"labour productivity\" OR \"labor productivity\" OR \"work hours\" OR workdays) AND (farm OR agricultur*) AND (India OR Bangladesh OR Pakistan OR Vietnam OR Cambodia OR Indonesia)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": null,
+     "first": []
+    },
+    {
+     "family": "post-harvest",
+     "query": "((heat OR \"high temperature\") AND (\"post-harvest\" OR \"postharvest\" OR spoilage OR \"cold chain\") AND (loss OR losses) AND (India OR Bangladesh OR Pakistan OR Nepal OR Vietnam OR Thailand OR Indonesia OR Philippines)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": null,
+     "first": []
+    },
+    {
+     "family": "food-price",
+     "query": "((heatwave OR \"heat wave\" OR \"extreme heat\" OR \"high temperature\") AND (\"food price\" OR \"food prices\" OR inflation) AND (India OR Asia)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": null,
+     "first": []
+    },
+    {
+     "family": "vendors",
+     "query": "((heat OR heatwave) AND (\"street vendor*\" OR \"street vending\" OR \"informal traders\" OR hawkers) AND (income OR earnings OR loss)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": null,
+     "first": []
+    },
+    {
+     "family": "poultry-fish",
+     "query": "((\"heat stress\" OR heatwave) AND (poultry OR broiler OR fish OR aquaculture) AND (mortality OR loss OR losses) AND (India OR Bangladesh OR Vietnam OR Thailand OR Indonesia OR Philippines OR Pakistan)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": null,
+     "first": []
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "platform": "PMC (NCBI E-utilities, open-access subset), relevance order",
+   "note": "Europe PMC's search returned 503 on this date",
+   "queries": [
+    {
+     "family": "health-cost",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heatwave[tiab] OR \"heat wave\"[tiab] OR \"extreme heat\"[tiab]) AND (\"out-of-pocket\"[tiab] OR \"economic burden\"[tiab] OR \"health expenditure\"[tiab] OR \"medical cost\"[tiab] OR \"hospital cost\"[tiab]) AND (India[tiab] OR Bangladesh[tiab] OR Pakistan[tiab] OR Nepal[tiab] OR Vietnam[tiab] OR Thailand[tiab] OR Indonesia[tiab] OR Philippines[tiab])) AND \"open access\"[filter]",
+     "filters": "none (all years)",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "clinic-load",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heatwave[tiab] OR \"extreme heat\"[tiab] OR \"high temperature\"[tiab]) AND (\"hospital admissions\"[tiab] OR \"emergency department\"[tiab]) AND (cost[tiab] OR costs[tiab] OR burden[tiab]) AND (India[tiab] OR Bangladesh[tiab] OR Vietnam[tiab] OR Thailand[tiab] OR Pakistan[tiab])) AND \"open access\"[filter]",
+     "filters": "none (all years)",
+     "hits": 2,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC11000193",
+       "doi": "10.1016/j.lanwpc.2024.101058",
+       "title": "Association of cause-specific hospital admissions with high and low temperatures in Thailand: a nationwide time series study.",
+       "year": "2024",
+       "journal": "The Lancet regional health. Western Pacific",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13742321",
+       "doi": "10.1016/j.joclim.2026.100768",
+       "title": "Ambient temperature and non-communicable disease presentations and mortality in a Pakistani ED.",
+       "year": "2026",
+       "journal": "The journal of climate change and health",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "family": "care",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR heatwave[tiab]) AND (\"unpaid care\"[tiab] OR caregiving[tiab] OR \"care work\"[tiab]) AND women[tiab] AND (India[tiab] OR Bangladesh[tiab] OR Pakistan[tiab] OR Nepal[tiab])) AND \"open access\"[filter]",
+     "filters": "none (all years)",
+     "hits": null,
+     "error": "no response",
+     "first": []
+    },
+    {
+     "family": "livestock",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "(\"heat stress\"[tiab] AND (\"milk yield\"[tiab] OR \"milk production\"[tiab]) AND (loss[tiab] OR losses[tiab] OR economic[tiab]) AND (India[tiab] OR Pakistan[tiab] OR Bangladesh[tiab] OR Thailand[tiab] OR Vietnam[tiab])) AND \"open access\"[filter]",
+     "filters": "none (all years)",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "farm-labour",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR \"high temperature\"[tiab]) AND (\"labour productivity\"[tiab] OR \"labor productivity\"[tiab] OR \"working hours\"[tiab]) AND (farm[tiab] OR agricultural[tiab]) AND (India[tiab] OR Bangladesh[tiab] OR Pakistan[tiab] OR Vietnam[tiab] OR Cambodia[tiab] OR Indonesia[tiab])) AND \"open access\"[filter]",
+     "filters": "none (all years)",
+     "hits": 2,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC8592055",
+       "doi": "10.1088/1748-9326/ac3288",
+       "title": "Regional disparities and seasonal differences in climate risk to rice labour.",
+       "year": "2021",
+       "journal": "Environmental research letters : ERL [Web site]",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC4221496",
+       "doi": "10.3402/gha.v7.25283",
+       "title": "Occupational heat stress and associated productivity loss estimation using the PHS model (ISO 7933): a case study from workplaces in Chennai, India.",
+       "year": "2014",
+       "journal": "Global health action",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "family": "post-harvest",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR temperature[tiab]) AND (\"post-harvest\"[tiab] OR postharvest[tiab] OR \"cold chain\"[tiab]) AND (loss[tiab] OR losses[tiab]) AND (India[tiab] OR Bangladesh[tiab] OR Nepal[tiab] OR Vietnam[tiab] OR Indonesia[tiab] OR Philippines[tiab])) AND \"open access\"[filter]",
+     "filters": "none (all years)",
+     "hits": 5,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC5853344",
+       "doi": "10.1093/infdis/jiw591",
+       "title": "Cold-Chain Adaptability During Introduction of Inactivated Polio Vaccine in Bangladesh, 2015.",
+       "year": "2017",
+       "journal": "The Journal of infectious diseases",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12490920",
+       "doi": "10.1155/sci5/6694951",
+       "title": "Establishing the Most Appropriate Modified Atmosphere Composition to Store Dewi Star Fruit (Averrhoa carambola L.).",
+       "year": "2025",
+       "journal": "Scientifica",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12573198",
+       "doi": "10.7759/cureus.93537",
+       "title": "Comparative Effectiveness of Carbetocin Versus Oxytocin in Active Management of the Third Stage of Labour for Preventing Atonic Postpartum Haemorrhage: A Study at a Tertiary Care Centre in Central India.",
+       "year": "2025",
+       "journal": "Cureus",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12925515",
+       "doi": "10.1016/j.dib.2026.112545",
+       "title": "Multimodal perishable fruits and vegetables dataset.",
+       "year": "2026",
+       "journal": "Data in brief",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12759163",
+       "doi": "10.7759/cureus.98418",
+       "title": "In-Use Stability and Functional Efficacy of a Monoclonal Antibody Cocktail (TwinRab™) for Rabies Post-exposure Prophylaxis.",
+       "year": "2025",
+       "journal": "Cureus",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "family": "food-price",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heatwave[tiab] OR \"heat wave\"[tiab] OR \"extreme heat\"[tiab]) AND (\"food price\"[tiab] OR \"food prices\"[tiab] OR inflation[tiab])) AND \"open access\"[filter]",
+     "filters": "none (all years)",
+     "hits": 3,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC3556608",
+       "doi": "10.1289/ehp.1104728",
+       "title": "Excessive heat and respiratory hospitalizations in New York State: estimating current and future public health burden related to climate change.",
+       "year": "2012",
+       "journal": "Environmental health perspectives",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC13531811",
+       "doi": "10.1186/s12877-026-07828-6",
+       "title": "Uncovering the role of preventive health services utilization in protecting older adults from heat-related depressive risks.",
+       "year": "2026",
+       "journal": "BMC geriatrics",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12564575",
+       "doi": "10.3390/healthcare13202627",
+       "title": "Perceived Causes of Illness Among Infants and Young Children in Bangladesh: An Exploratory Qualitative Study.",
+       "year": "2025",
+       "journal": "Healthcare (Basel, Switzerland)",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "family": "vendors",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR heatwave[tiab]) AND (\"street vendors\"[tiab] OR \"street vending\"[tiab] OR hawkers[tiab] OR \"informal traders\"[tiab])) AND \"open access\"[filter]",
+     "filters": "none (all years)",
+     "hits": 3,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC12349071",
+       "doi": "10.1371/journal.pone.0329557",
+       "title": "Exploring outdoor workers' knowledge, attitudes, practices, and perceived risks of heatwaves in Nepal.",
+       "year": "2025",
+       "journal": "PloS one",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12797478",
+       "doi": "10.1186/s12913-025-13855-7",
+       "title": "Toward inclusive primary health care: understanding health needs of women in India's informal economy through a socioecological framework.",
+       "year": "2025",
+       "journal": "BMC health services research",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC9200945",
+       "doi": "10.1007/s11356-022-18886-9",
+       "title": "Health impact assessment of Delhi's outdoor workers exposed to air pollution and extreme weather events: an integrated epidemiology approach.",
+       "year": "2022",
+       "journal": "Environmental science and pollution research international",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "family": "poultry-fish",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((\"heat stress\"[tiab] OR heatwave[tiab]) AND (poultry[tiab] OR broiler[tiab] OR aquaculture[tiab]) AND (mortality[tiab] OR losses[tiab]) AND (India[tiab] OR Bangladesh[tiab] OR Vietnam[tiab] OR Thailand[tiab] OR Pakistan[tiab] OR Indonesia[tiab])) AND \"open access\"[filter]",
+     "filters": "none (all years)",
+     "hits": 1,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC13120342",
+       "doi": "10.3390/vetsci13040364",
+       "title": "A Case of Avian Influenza Co-Infection and Multifactorial Diseases in a Broiler Chicken Farm in Majalengka, West Java, Indonesia.",
+       "year": "2026",
+       "journal": "Veterinary sciences",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "family": "heat-illness-cost",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((\"heat-related illness\"[tiab] OR \"heat stroke\"[tiab]) AND (cost[tiab] OR expenditure[tiab] OR wage[tiab] OR income[tiab]) AND (India[tiab] OR Bangladesh[tiab] OR Pakistan[tiab] OR Vietnam[tiab] OR Thailand[tiab])) AND \"open access\"[filter]",
+     "filters": "none (all years)",
+     "hits": 2,
+     "error": null,
+     "first": [
+      {
+       "pmcid": "PMC12777464",
+       "doi": "10.1186/s12245-025-01071-3",
+       "title": "Exertional heat stroke with multiorgan dysfunction in a community sports event: case report and one-month follow-up.",
+       "year": "2025",
+       "journal": "International journal of emergency medicine",
+       "oa": true
+      },
+      {
+       "pmcid": "PMC12103727",
+       "doi": "10.7759/cureus.82963",
+       "title": "Identifying Knowledge Gaps Regarding Heat Stroke Among an Adult Sample in Pune, India: A Descriptive Analysis.",
+       "year": "2025",
+       "journal": "Cureus",
+       "oa": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "platform": "Europe PMC REST search (OPEN_ACCESS:y, HAS_FT:y), sorted by relevance",
+   "queries": [
+    {
+     "family": "health-cost",
+     "query": "((heatwave OR \"heat wave\" OR \"extreme heat\" OR \"high temperature\") AND (\"out-of-pocket\" OR \"health expenditure\" OR \"hospital cost\" OR \"economic burden\" OR \"medical cost\") AND (India OR Bangladesh OR Pakistan OR Nepal OR Vietnam OR \"Viet Nam\" OR Thailand OR Indonesia OR Philippines OR Malaysia OR \"Sri Lanka\")) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": null,
+     "first": []
+    },
+    {
+     "family": "clinic-load",
+     "query": "((heatwave OR \"heat wave\" OR \"extreme heat\") AND (\"hospital admissions\" OR \"emergency department\" OR \"health system\") AND (cost OR burden) AND (India OR Bangladesh OR Pakistan OR Vietnam OR Thailand OR Philippines)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": null,
+     "first": []
+    },
+    {
+     "family": "care",
+     "query": "((heat OR heatwave) AND (\"unpaid care\" OR caregiving OR \"care work\") AND (women) AND (India OR Bangladesh OR Pakistan OR Nepal)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": null,
+     "first": []
+    },
+    {
+     "family": "livestock",
+     "query": "((\"heat stress\") AND (\"milk yield\" OR \"milk production\" OR livestock OR dairy) AND (loss OR losses OR economic) AND (India OR Pakistan OR Bangladesh OR Thailand OR Vietnam)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": null,
+     "first": []
+    },
+    {
+     "family": "farm-labour",
+     "query": "((heat OR \"high temperature\") AND (\"labour productivity\" OR \"labor productivity\" OR \"work hours\" OR workdays) AND (farm OR agricultur*) AND (India OR Bangladesh OR Pakistan OR Vietnam OR Cambodia OR Indonesia)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": null,
+     "first": []
+    },
+    {
+     "family": "post-harvest",
+     "query": "((heat OR \"high temperature\") AND (\"post-harvest\" OR \"postharvest\" OR spoilage OR \"cold chain\") AND (loss OR losses) AND (India OR Bangladesh OR Pakistan OR Nepal OR Vietnam OR Thailand OR Indonesia OR Philippines)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": null,
+     "first": []
+    },
+    {
+     "family": "food-price",
+     "query": "((heatwave OR \"heat wave\" OR \"extreme heat\" OR \"high temperature\") AND (\"food price\" OR \"food prices\" OR inflation) AND (India OR Asia)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": null,
+     "first": []
+    },
+    {
+     "family": "vendors",
+     "query": "((heat OR heatwave) AND (\"street vendor*\" OR \"street vending\" OR \"informal traders\" OR hawkers) AND (income OR earnings OR loss)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": null,
+     "first": []
+    },
+    {
+     "family": "poultry-fish",
+     "query": "((\"heat stress\" OR heatwave) AND (poultry OR broiler OR fish OR aquaculture) AND (mortality OR loss OR losses) AND (India OR Bangladesh OR Vietnam OR Thailand OR Indonesia OR Philippines OR Pakistan)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": null,
+     "first": []
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "platform": "Europe PMC REST search (OPEN_ACCESS:y, HAS_FT:y), sorted by relevance",
+   "queries": [
+    {
+     "family": "health-cost",
+     "query": "((heatwave OR \"heat wave\" OR \"extreme heat\" OR \"high temperature\") AND (\"out-of-pocket\" OR \"health expenditure\" OR \"hospital cost\" OR \"economic burden\" OR \"medical cost\") AND (India OR Bangladesh OR Pakistan OR Nepal OR Vietnam OR \"Viet Nam\" OR Thailand OR Indonesia OR Philippines OR Malaysia OR \"Sri Lanka\")) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": 596,
+     "first": [
+      {
+       "pmcid": "PMC12959306",
+       "title": "Asia at the Epicenter of the Global Cardiometabolic Shift.",
+       "year": "2026",
+       "journal": "JACC Asia"
+      },
+      {
+       "pmcid": "PMC13054097",
+       "title": "The global scenario of lumpy skin disease, its epidemiological investigation, and prevalence in livestock: A review.",
+       "year": "2026",
+       "journal": "Vet Anim Sci"
+      },
+      {
+       "pmcid": "PMC13481328",
+       "title": "Vaccination in Islamic countries: a narrative review.",
+       "year": "2026",
+       "journal": "Public Health Rev"
+      },
+      {
+       "pmcid": "PMC12656587",
+       "title": "Dengue Fever Resurgence in Iran: An Integrative Review of Causative Factors and Control Strategies.",
+       "year": "2025",
+       "journal": "Trop Med Infect Dis"
+      },
+      {
+       "pmcid": "PMC13249586",
+       "title": "Heat Stress and Non-Traditional Chronic Kidney Disease (CKDnt) Among Nepali Migrant Workers: A Climate-Sensitive Global Health Perspective.",
+       "year": "2026",
+       "journal": "Cureus"
+      },
+      {
+       "pmcid": "PMC12941366",
+       "title": "Global Warming and the Elderly: A Socio-Ecological Framework.",
+       "year": "2026",
+       "journal": "Int J Environ Res Public Health"
+      },
+      {
+       "pmcid": "PMC13431170",
+       "title": "A participatory qualitative study exploring prioritization of climate change and health research among women in Indonesia and Malaysia.",
+       "year": "2026",
+       "journal": "Front Public Health"
+      },
+      {
+       "pmcid": "PMC13785116",
+       "title": "The financial burden of climate disasters on household's health expenditure: evidence from Australia.",
+       "year": "2026",
+       "journal": "Front Public Health"
+      },
+      {
+       "pmcid": "PMC12438046",
+       "title": "Management of COPD With Cardiovascular Risk in Asia: A Review by the Asian Pacific Society of Respirology COPD Assembly.",
+       "year": "2025",
+       "journal": "Respirology"
+      },
+      {
+       "pmcid": "PMC13686452",
+       "title": "Impact of temperature on patient-derived dengue virus breakthrough infections in wMel-infected Aedes aegypti.",
+       "year": "2026",
+       "journal": "PLoS Negl Trop Dis"
+      },
+      {
+       "pmcid": "PMC12652538",
+       "title": "Extreme Heat Exposure in the Construction Industry: A Scoping Review on Risk Factors and Heat-Related Health Consequences.",
+       "year": "2025",
+       "journal": "Int J Environ Res Public Health"
+      },
+      {
+       "pmcid": "PMC12361483",
+       "title": "Extreme weather and climate-related adverse childhood experiences are a humanitarian crisis during the 21st century.",
+       "year": "2025",
+       "journal": "Commun Med (Lond)"
+      }
+     ]
+    },
+    {
+     "family": "clinic-load",
+     "query": "((heatwave OR \"heat wave\" OR \"extreme heat\") AND (\"hospital admissions\" OR \"emergency department\" OR \"health system\") AND (cost OR burden) AND (India OR Bangladesh OR Pakistan OR Vietnam OR Thailand OR Philippines)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": 639,
+     "first": [
+      {
+       "pmcid": "PMC13573736",
+       "title": "Mental health outcomes relating to climate-sensitive extreme weather events: A scoping review of measures of mental health impact.",
+       "year": "2026",
+       "journal": "J Clim Chang Health"
+      },
+      {
+       "pmcid": "PMC13524647",
+       "title": "Attributing climate-related health burdens in Southeast Asia: a scoping review.",
+       "year": "2026",
+       "journal": "Lancet Reg Health West Pac"
+      },
+      {
+       "pmcid": "PMC13701080",
+       "title": "Projected Exposure of Canadian Children to Rare, High-Severity Heatwaves Under Continued Warming.",
+       "year": "2026",
+       "journal": "Geohealth"
+      },
+      {
+       "pmcid": "PMC13620412",
+       "title": "Explainable Machine Learning for Predicting Global Malaria Incidence From 2000 to 2022 With Climatic and Extreme Weather Conditions Across 78 Endemic Countries: A Retrospective Ecological Study.",
+       "year": "2026",
+       "journal": "Health Sci Rep"
+      },
+      {
+       "pmcid": "PMC13774825",
+       "title": "Psychological Distress Among Rickshaw Pullers During a Hot-Weather Period in Chattogram City, Bangladesh: A Cross-Sectional Study.",
+       "year": "2026",
+       "journal": "Health Sci Rep"
+      },
+      {
+       "pmcid": "PMC13126718",
+       "title": "Mapping heat-related morbidity burden attributable to human-induced climate change across 460 communities of Victoria, Australia.",
+       "year": "2026",
+       "journal": "Environ Health"
+      },
+      {
+       "pmcid": "PMC12829453",
+       "title": "Temperature-Related Health Impacts: A Scoping Review and Benchmarking Exercise to Inform a Heat Action Plan.",
+       "year": "2026",
+       "journal": "Ann Glob Health"
+      },
+      {
+       "pmcid": "PMC13126935",
+       "title": "Compound climate extreme events and associated health impacts: a scoping review.",
+       "year": "2026",
+       "journal": "BMC Med"
+      },
+      {
+       "pmcid": "PMC13205340",
+       "title": "Effects of Heat Waves on Hospitalizations, Emergency Department Visits, and Outpatient Care in Frail Older Adults: A Systematic Review and Meta-Analysis.",
+       "year": "2026",
+       "journal": "Diseases"
+      },
+      {
+       "pmcid": "PMC13722347",
+       "title": "Heat stroke during the 2025 summer heatwave in Northwestern India: A tertiary care emergency department case series.",
+       "year": "2026",
+       "journal": "Turk J Emerg Med"
+      },
+      {
+       "pmcid": "PMC13132106",
+       "title": "Climate Cognition Crisis: Urgent Call to Address Air Pollution and Extreme Heat Impacts in Learning Environments of Children in South and Southeast Asia.",
+       "year": "2025",
+       "journal": "Malays J Med Sci"
+      },
+      {
+       "pmcid": "PMC12573994",
+       "title": "Disease burden attributable to high temperature between 1990 and 2021 in South Asia and Southeast Asia, with projections to 2045.",
+       "year": "2025",
+       "journal": "Trop Med Health"
+      }
+     ]
+    },
+    {
+     "family": "care",
+     "query": "((heat OR heatwave) AND (\"unpaid care\" OR caregiving OR \"care work\") AND (women) AND (India OR Bangladesh OR Pakistan OR Nepal)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": 396,
+     "first": [
+      {
+       "pmcid": "PMC13294140",
+       "title": "Climate-induced vulnerability and health outcomes in urban Bangladesh: the mediating role of psychological stress.",
+       "year": "2026",
+       "journal": "Front Public Health"
+      },
+      {
+       "pmcid": "PMC13696479",
+       "title": "Left to cope alone: how pregnant and postpartum women and their newborns manage extreme heat in coastal Kilifi, Kenya.",
+       "year": "2026",
+       "journal": "Front Glob Womens Health"
+      },
+      {
+       "pmcid": "PMC13687249",
+       "title": "Trends in Occupational Heat-Health Research in Low-and Middle-Income Countries: A Mapping Review.",
+       "year": "2026",
+       "journal": "Curr Environ Health Rep"
+      },
+      {
+       "pmcid": "PMC13777757",
+       "title": "Quality of Life Among Mothers Caring for Children With Cancer at a Tertiary Cancer Hospital in Bangladesh: A Cross-Sectional Study.",
+       "year": "2026",
+       "journal": "Cureus"
+      },
+      {
+       "pmcid": "PMC13411896",
+       "title": "Spillover effects on infant caregiving and domestic work during the poriborton clean cookstove trial.",
+       "year": "2026",
+       "journal": "PLoS One"
+      },
+      {
+       "pmcid": "PMC13771621",
+       "title": "Climate Change and Women's Health in Afghanistan: Addressing Gender Inequities.",
+       "year": "2026",
+       "journal": "Health Sci Rep"
+      },
+      {
+       "pmcid": "PMC13674411",
+       "title": "Losing Sleep, Gaining Weight? Young Bangladeshi Adults' Perceptions of Sleep, Eating and Body Weight: A Qualitative Study",
+       "year": "2026",
+       "journal": "Health Expect"
+      },
+      {
+       "pmcid": "PMC11865018",
+       "title": "Trends of the Dementia Burden in South Asia: An Analysis of 2021 Global Burden of Disease Study.",
+       "year": "2025",
+       "journal": "Aging Med (Milton)"
+      },
+      {
+       "pmcid": "PMC13340356",
+       "title": "Impacts of climate change on mental health and its underlying mechanisms: an umberella review.",
+       "year": "2026",
+       "journal": "Ann Gen Psychiatry"
+      },
+      {
+       "pmcid": "PMC13440180",
+       "title": "High heat exposure and climate anxiety among rural women in Tamil Nadu: health and social impacts.",
+       "year": "2026",
+       "journal": "BMC Public Health"
+      },
+      {
+       "pmcid": "PMC12866305",
+       "title": "Exploring the Impact of Home-Based Support on Informal Caregivers: A Qualitative Study in Hyderabad, Pakistan.",
+       "year": "2026",
+       "journal": "Cureus"
+      },
+      {
+       "pmcid": "PMC12922987",
+       "title": "Frontlines burning: Women's lives at the heart of climate injustice.",
+       "year": "2026",
+       "journal": "PLOS Glob Public Health"
+      }
+     ]
+    },
+    {
+     "family": "livestock",
+     "query": "((\"heat stress\") AND (\"milk yield\" OR \"milk production\" OR livestock OR dairy) AND (loss OR losses OR economic) AND (India OR Pakistan OR Bangladesh OR Thailand OR Vietnam)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": 1747,
+     "first": [
+      {
+       "pmcid": "PMC13555895",
+       "title": "Lameness-associated changes in milk yield, composition, and inflammatory quality indicators in dairy cows under tropical conditions in Bangladesh.",
+       "year": "2026",
+       "journal": "BMC Vet Res"
+      },
+      {
+       "pmcid": "PMC13788684",
+       "title": "Buffalo farming in Nepal: current status, sustainability, value chains, and future development opportunities",
+       "year": "2026",
+       "journal": "Vet Anim Sci"
+      },
+      {
+       "pmcid": "PMC13545050",
+       "title": "An updated systematic review of buffalo nutritional requirements (2000-2024).",
+       "year": "2026",
+       "journal": "Trop Anim Health Prod"
+      },
+      {
+       "pmcid": "PMC13578687",
+       "title": "Effect of climate change on milk production and yield of buffalo, indigenous cattle and crossbred cattle in Haryana, India.",
+       "year": "2026",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC13777593",
+       "title": "Association between lumpy skin disease outbreaks in cattle and climatological variables, Thailand.",
+       "year": "2026",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC13115979",
+       "title": "Potential Applications of Genome-Wide Association Studies in Establishing Climate Resilience in Livestock: A Comprehensive Review.",
+       "year": "2026",
+       "journal": "Int J Mol Sci"
+      },
+      {
+       "pmcid": "PMC13663420",
+       "title": "Balanced Animal Nutrition for Better Feeds, Healthy Animals, Safe Food, and a Healthy Planet: A One Health Perspective-An Invited Review.",
+       "year": "2026",
+       "journal": "Animals (Basel)"
+      },
+      {
+       "pmcid": "PMC13494221",
+       "title": "Bovine Leukemia Virus as a One Health Challenge in Nutrition, Food Security, and Public Health: A Narrative Review.",
+       "year": "2026",
+       "journal": "J Nutr"
+      },
+      {
+       "pmcid": "PMC13392647",
+       "title": "High dietary cation-anion difference as a biological coolant: Mechanisms of enhanced evaporative heat dissipation and comfort in tropical dairy ruminants under natural high ambient temperature.",
+       "year": "2026",
+       "journal": "Vet World"
+      },
+      {
+       "pmcid": "PMC13517236",
+       "title": "Microbiome Engineering in Dairy Cattle: A Critical Review of Strategies for Disease Resistance, Productivity, and Sustainable Farming.",
+       "year": "2026",
+       "journal": "Vet Sci"
+      },
+      {
+       "pmcid": "PMC13023264",
+       "title": "Integrating Precision Livestock Farming and Genomic Tools for Heat Stress Mitigation in South African Dairy Cattle.",
+       "year": "2026",
+       "journal": "Animals (Basel)"
+      },
+      {
+       "pmcid": "PMC13500143",
+       "title": "Valorization of cassava-based agro-industrial byproducts as ensiled total mixed fiber for sustainable roughage replacement in early-lactating dairy cows.",
+       "year": "2026",
+       "journal": "Vet World"
+      }
+     ]
+    },
+    {
+     "family": "farm-labour",
+     "query": "((heat OR \"high temperature\") AND (\"labour productivity\" OR \"labor productivity\" OR \"work hours\" OR workdays) AND (farm OR agricultur*) AND (India OR Bangladesh OR Pakistan OR Vietnam OR Cambodia OR Indonesia)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": 435,
+     "first": [
+      {
+       "pmcid": "PMC12688029",
+       "title": "Impacts of climate change on labor productivity: a narrative review.",
+       "year": "2025",
+       "journal": "Rev Bras Med Trab"
+      },
+      {
+       "pmcid": "PMC13334883",
+       "title": "High-Resolution Modeling of Wet Bulb Globe Temperature Reveals Substantial Heat Risks Across Crops and Work Shifts Among Agricultural Workers in Southern California.",
+       "year": "2026",
+       "journal": "Geohealth"
+      },
+      {
+       "pmcid": "PMC13641888",
+       "title": "On the potential for crop yield increases to spare land: the role of rebound effects.",
+       "year": "2026",
+       "journal": "R Soc Open Sci"
+      },
+      {
+       "pmcid": "PMC13516462",
+       "title": "Adding Value to Cassava Genetic Resources Conserved at CIAT-Part II: Fifty Years of Evaluation and Use of Landraces for Variety Development.",
+       "year": "2026",
+       "journal": "Plants (Basel)"
+      },
+      {
+       "pmcid": "PMC12880655",
+       "title": "The impacts of climate change on occupational health and work among outdoor workers: A scoping review.",
+       "year": "2026",
+       "journal": "PLOS Glob Public Health"
+      },
+      {
+       "pmcid": "PMC13139379",
+       "title": "Quantifying the impact of heat stress on labour productivity in outdoor workplaces in Southern India amid a changing climate.",
+       "year": "2026",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC13093684",
+       "title": "Climate Change Projected to Worsen Global Economic Inequality Due To Lost Worker Productivity.",
+       "year": "2026",
+       "journal": "Geohealth"
+      },
+      {
+       "pmcid": "PMC12756238",
+       "title": "Widespread heat stress will become the norm in a warming Southeast Asia.",
+       "year": "2025",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC13570764",
+       "title": "Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World.",
+       "year": "2026",
+       "journal": "Bioethics"
+      },
+      {
+       "pmcid": "PMC12765293",
+       "title": "Plasmodium knowlesi and global changes: socio-ecological drivers and challenges.",
+       "year": "2025",
+       "journal": "Malar J"
+      },
+      {
+       "pmcid": "PMC10434255",
+       "title": "Occupational heat stress, heat-related effects and the related social and economic loss: a scoping literature review.",
+       "year": "2023",
+       "journal": "Front Public Health"
+      },
+      {
+       "pmcid": "PMC12667051",
+       "title": "International migrant workers, heat exposure, and climate change: a systematic review of health risks and protective interventions.",
+       "year": "2025",
+       "journal": "BMC Glob Public Health"
+      }
+     ]
+    },
+    {
+     "family": "post-harvest",
+     "query": "((heat OR \"high temperature\") AND (\"post-harvest\" OR \"postharvest\" OR spoilage OR \"cold chain\") AND (loss OR losses) AND (India OR Bangladesh OR Pakistan OR Nepal OR Vietnam OR Thailand OR Indonesia OR Philippines)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": 5345,
+     "first": [
+      {
+       "pmcid": "PMC13054097",
+       "title": "The global scenario of lumpy skin disease, its epidemiological investigation, and prevalence in livestock: A review.",
+       "year": "2026",
+       "journal": "Vet Anim Sci"
+      },
+      {
+       "pmcid": "PMC13150061",
+       "title": "Postharvest Losses Along the Small-Scale Fish Value Chain in Bangladesh: Perceptions, Determinants and Implications for Food Security.",
+       "year": "2026",
+       "journal": "Food Sci Nutr"
+      },
+      {
+       "pmcid": "PMC13447620",
+       "title": "Technological landscapes and sustainable transitions: reconfiguring the meat industry in Asia.",
+       "year": "2026",
+       "journal": "Food Sci Anim Resour"
+      },
+      {
+       "pmcid": "PMC13076146",
+       "title": "Digital technologies for sustainable food supply chains: a scoping review of impacts on food safety, loss reduction, and implications for nutritional security.",
+       "year": "2026",
+       "journal": "Front Nutr"
+      },
+      {
+       "pmcid": "PMC13635641",
+       "title": "&lt;i&gt;Staphylococcus aureus&lt;/i&gt; in bovine intramammary infections: A global systematic review and meta-analysis of prevalence and antimicrobial resistance patterns.",
+       "year": "2026",
+       "journal": "New Microbes New Infect"
+      },
+      {
+       "pmcid": "PMC13606648",
+       "title": "Postharvest Management of Fruits: Navigating the Affordability, Efficacy, and Non-Destructive Quality Evaluation of Thermal Versus Non-Thermal Interventions.",
+       "year": "2026",
+       "journal": "Foods"
+      },
+      {
+       "pmcid": "PMC13565193",
+       "title": "Impacts of Food Adulteration and Contamination: Health, Socio-Economic, and Legislative Aspects.",
+       "year": "2026",
+       "journal": "Foods"
+      },
+      {
+       "pmcid": "PMC13639942",
+       "title": "Synergistic preservation of fresh cut fruits and vegetables through cold chain logistics and antagonistic microorganisms: mechanisms and emerging applications.",
+       "year": "2026",
+       "journal": "Front Microbiol"
+      },
+      {
+       "pmcid": "PMC13719856",
+       "title": "Climate Events, Food Environment, and Nutritional Outcomes: A Scoping Review.",
+       "year": "2026",
+       "journal": "Curr Nutr Rep"
+      },
+      {
+       "pmcid": "PMC13363746",
+       "title": "AI and IoT in Sugar Beet Systems: A Review of Monitoring, VOC Sensing, and Post-Harvest Applications.",
+       "year": "2026",
+       "journal": "Sensors (Basel)"
+      },
+      {
+       "pmcid": "PMC13111447",
+       "title": "Microbial contamination and microbiome composition of fresh edible mushrooms: a critical review.",
+       "year": "2026",
+       "journal": "Front Microbiol"
+      },
+      {
+       "pmcid": "PMC13128905",
+       "title": "Challenges and strategies for globally resilient shrimp aquaculture.",
+       "year": "2026",
+       "journal": "NPJ Sci Food"
+      }
+     ]
+    },
+    {
+     "family": "food-price",
+     "query": "((heatwave OR \"heat wave\" OR \"extreme heat\" OR \"high temperature\") AND (\"food price\" OR \"food prices\" OR inflation) AND (India OR Asia)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": 924,
+     "first": [
+      {
+       "pmcid": "PMC13021964",
+       "title": "Deadly heat stress conditions are already occurring for submission to Nature Communications.",
+       "year": "2026",
+       "journal": "Nat Commun"
+      },
+      {
+       "pmcid": "PMC13501758",
+       "title": "Public health challenges of climate change-induced non-communicable diseases in vulnerable populations and resource-limited healthcare system: a systematic review.",
+       "year": "2026",
+       "journal": "BMC Public Health"
+      },
+      {
+       "pmcid": "PMC12886909",
+       "title": "Benchmarking econometric, decomposable additive, and neural network methods for food inflation prediction featuring policy insights.",
+       "year": "2026",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC13581488",
+       "title": "The global burden of climate-sensitive health impacts: a systematic review of mortality, morbidity, and economic costs.",
+       "year": "2026",
+       "journal": "Pan Afr Med J"
+      },
+      {
+       "pmcid": "PMC13774825",
+       "title": "Psychological Distress Among Rickshaw Pullers During a Hot-Weather Period in Chattogram City, Bangladesh: A Cross-Sectional Study.",
+       "year": "2026",
+       "journal": "Health Sci Rep"
+      },
+      {
+       "pmcid": "PMC13172263",
+       "title": "Investigating the Association Between Heatstroke Mortality and Climatic Factors in Bangladesh: An Ecological Time Series Study.",
+       "year": "2026",
+       "journal": "Health Sci Rep"
+      },
+      {
+       "pmcid": "PMC12941366",
+       "title": "Global Warming and the Elderly: A Socio-Ecological Framework.",
+       "year": "2026",
+       "journal": "Int J Environ Res Public Health"
+      },
+      {
+       "pmcid": "PMC12506164",
+       "title": "Understanding the mechanisms of climate change impact on tuberculosis: a complex systems approach.",
+       "year": "2025",
+       "journal": "BMC Public Health"
+      },
+      {
+       "title": "non-survivable heat stress conditions are already occurring",
+       "year": "2025"
+      },
+      {
+       "pmcid": "PMC13105836",
+       "title": "Long-Term Evolution Under Heatwave Conditions in the Seed Beetle, &lt;i&gt;Callosobruchus maculatus&lt;/i&gt;.",
+       "year": "2026",
+       "journal": "Ecol Evol"
+      },
+      {
+       "pmcid": "PMC12970061",
+       "title": "Climate, migration and health: a global perspective.",
+       "year": "2026",
+       "journal": "BMJ Paediatr Open"
+      },
+      {
+       "pmcid": "PMC13473636",
+       "title": "Critical slowing down of semiarid vegetation resilience is amplified by intensifying heatwaves.",
+       "year": "2026",
+       "journal": "Nat Commun"
+      }
+     ]
+    },
+    {
+     "family": "vendors",
+     "query": "((heat OR heatwave) AND (\"street vendor*\" OR \"street vending\" OR \"informal traders\" OR hawkers) AND (income OR earnings OR loss)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": 178,
+     "first": [
+      {
+       "pmcid": "PMC13602620",
+       "title": "Occupational exposure to air pollution and respiratory health among urban street vendors in South India.",
+       "year": "2026",
+       "journal": "BMC Public Health"
+      },
+      {
+       "pmcid": "PMC12349071",
+       "title": "Exploring outdoor workers' knowledge, attitudes, practices, and perceived risks of heatwaves in Nepal.",
+       "year": "2025",
+       "journal": "PLoS One"
+      },
+      {
+       "pmcid": "PMC13683580",
+       "title": "Perceived health and well-being of migrant female street food vendors: a mixed - method study of vendor - consumer perceptions of informal street food economy in Chennai, India.",
+       "year": "2026",
+       "journal": "Front Public Health"
+      },
+      {
+       "pmcid": "PMC13700232",
+       "title": "Social protection and climate resilience among informal workers in Pakistan: a qualitative study of the Benazir income support programme in Khyber Pakhtunkhwa.",
+       "year": "2026",
+       "journal": "BMC Public Health"
+      },
+      {
+       "pmcid": "PMC12851249",
+       "title": "Comparative study of heat-related symptoms among indoor and outdoor informal workers: A pilot study in Dhaka, Bangladesh.",
+       "year": "2025",
+       "journal": "J Clim Chang Health"
+      },
+      {
+       "pmcid": "PMC13261897",
+       "title": "Risk factors analysis of febrile diseases in LMICs: a case of southern Nigeria.",
+       "year": "2026",
+       "journal": "BMC Infect Dis"
+      },
+      {
+       "pmcid": "PMC12441045",
+       "title": "Market shocks, climate vulnerability, and income loss in informal indigenous food systems: evidence from street vendors in Durban, South Africa.",
+       "year": "2025",
+       "journal": "Front Nutr"
+      },
+      {
+       "pmcid": "PMC13483704",
+       "title": "Kidney health among adolescents living in a high-risk region for CKDu.",
+       "year": "2026",
+       "journal": "BMC Nephrol"
+      },
+      {
+       "pmcid": "PMC13086417",
+       "title": "Consumption of antioxidant-rich foods attenuates respiratory and cardiovascular health effects in a population highly exposed to air pollution.",
+       "year": "2026",
+       "journal": "Environ Epidemiol"
+      },
+      {
+       "pmcid": "PMC13691882",
+       "title": "Navigating the urban food frontier: a cross-sectional study to evaluate the determinants of self-reported hygiene practices among street food vendors (&lt;i&gt;machinga&lt;/i&gt;) in Dodoma region, Tanzania.",
+       "year": "2026",
+       "journal": "BMJ Open"
+      },
+      {
+       "pmcid": "PMC12940182",
+       "title": "Environmental Stressors and Intimate Partner Violence in Urban Tanzania: A Thematic and Visual Analysis from Dar es Salaam.",
+       "year": "2026",
+       "journal": "Int J Environ Res Public Health"
+      },
+      {
+       "pmcid": "PMC13067567",
+       "title": "Systematic review of health challenges experienced by Indian women engaged in informal labor.",
+       "year": "2026",
+       "journal": "J Occup Med Toxicol"
+      }
+     ]
+    },
+    {
+     "family": "poultry-fish",
+     "query": "((\"heat stress\" OR heatwave) AND (poultry OR broiler OR fish OR aquaculture) AND (mortality OR loss OR losses) AND (India OR Bangladesh OR Vietnam OR Thailand OR Indonesia OR Philippines OR Pakistan)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": 1635,
+     "first": [
+      {
+       "pmcid": "PMC13136741",
+       "title": "Steering nitrogen emission from poultry production through precision nutrition.",
+       "year": "2026",
+       "journal": "Poult Sci"
+      },
+      {
+       "pmcid": "PMC13574544",
+       "title": "A Review on Heat Stress in Broiler Chickens: Mechanisms, Effects and Mitigation Strategies.",
+       "year": "2026",
+       "journal": "Vet Med Sci"
+      },
+      {
+       "pmcid": "PMC13514677",
+       "title": "Interactive Effects of Dietary Guanidinoacetic Acid and Energy Density on Growth Performance, Carcass Characteristics, Meat Quality, and Heat Stress Tolerance in Broilers.",
+       "year": "2026",
+       "journal": "Life (Basel)"
+      },
+      {
+       "pmcid": "PMC13607133",
+       "title": "The Role of Postbiotics in Poultry Health and Performance: A Review on Existing Knowledge and Further Research Needs.",
+       "year": "2026",
+       "journal": "Int J Mol Sci"
+      },
+      {
+       "pmcid": "PMC13312109",
+       "title": "Feasibility of rearing broilers in open-sided houses for extended periods: impacts of feed withdrawal approaches on growth, carcass traits, and meat quality metrics.",
+       "year": "2026",
+       "journal": "Poult Sci"
+      },
+      {
+       "pmcid": "PMC13771384",
+       "title": "Research Progress on the Nutritional Compounds and Regulation, Processing Technologies, Allergenicity Risks, Consumer Acceptance, Environmental Sustainability, and Production Regulatory of Cricket: A Critical Narrative Review.",
+       "year": "2026",
+       "journal": "Food Sci Nutr"
+      },
+      {
+       "pmcid": "PMC13636443",
+       "title": "Intended reduction in formulated net energy density and associated changes in diet composition improved growth performance and breast meat yield in broiler chickens under both cyclic heat stress and thermoneutral conditions.",
+       "year": "2026",
+       "journal": "Poult Sci"
+      },
+      {
+       "pmcid": "PMC13292787",
+       "title": "Combined use of red ginger extract and a cooling perch improves thermoregulation and performance of broilers in tropical semi-open housing.",
+       "year": "2026",
+       "journal": "Poult Sci"
+      },
+      {
+       "pmcid": "PMC13463564",
+       "title": "Environmental Benefits of Yeast Postbiotic &lt;i&gt;Saccharomyces cerevisiae&lt;/i&gt; in Broiler Production: A Life Cycle Assessment Approach.",
+       "year": "2026",
+       "journal": "Animals (Basel)"
+      },
+      {
+       "pmcid": "PMC13120342",
+       "title": "A Case of Avian Influenza Co-Infection and Multifactorial Diseases in a Broiler Chicken Farm in Majalengka, West Java, Indonesia.",
+       "year": "2026",
+       "journal": "Vet Sci"
+      },
+      {
+       "pmcid": "PMC13314909",
+       "title": "Transportation welfare under commercial conditions: A multifactorial assessment of stress physiology, meat quality, and microbial load in broiler chickens.",
+       "year": "2026",
+       "journal": "Poult Sci"
+      },
+      {
+       "pmcid": "PMC13517731",
+       "title": "Pomegranate (&lt;i&gt;Punica granatum&lt;/i&gt; L.) in Veterinary Medicine: A Comprehensive Review of Pharmacological Activities and Species-Specific Therapeutic Applications.",
+       "year": "2026",
+       "journal": "Vet Sci"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "platform": "Europe PMC REST search (OPEN_ACCESS:y, HAS_FT:y), sorted by relevance",
+   "queries": [
+    {
+     "family": "oop-india",
+     "query": "(heat AND \"out-of-pocket\" AND India) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": 457,
+     "first": [
+      {
+       "pmcid": "PMC13761901",
+       "title": "Cardiology Beyond the Risk Factors.",
+       "year": "2026",
+       "journal": "Glob Heart"
+      },
+      {
+       "pmcid": "PMC13225316",
+       "title": "Optimizing the invisible costs of anti-VEGF: The road to regularity.",
+       "year": "2026",
+       "journal": "Indian J Ophthalmol"
+      },
+      {
+       "pmcid": "PMC13481328",
+       "title": "Vaccination in Islamic countries: a narrative review.",
+       "year": "2026",
+       "journal": "Public Health Rev"
+      },
+      {
+       "pmcid": "PMC13659590",
+       "title": "Diagnostic testing for pulmonary tuberculosis in low and middle-income countries: innovations to achieve universal access—a narrative review",
+       "year": "2026",
+       "journal": "EClinicalMedicine"
+      },
+      {
+       "pmcid": "PMC12821588",
+       "title": "Provider Survey on Burn Care in India.",
+       "year": "2025",
+       "journal": "Eur Burn J"
+      },
+      {
+       "pmcid": "PMC13558914",
+       "title": "Kidney Health for all: Caring for People, Protecting the Planet.",
+       "year": "2026",
+       "journal": "Can J Kidney Health Dis"
+      },
+      {
+       "pmcid": "PMC13743021",
+       "title": "Evaluating the cost of self-care: Impact of enhanced morbidity management protocol on people living with lymphatic filariasis in Bangladesh.",
+       "year": "2026",
+       "journal": "PLoS Negl Trop Dis"
+      },
+      {
+       "pmcid": "PMC13314607",
+       "title": "Strengthening health systems in low and middle-income countries: performance determinants and pathways to universal health coverage.",
+       "year": "2026",
+       "journal": "Front Health Serv"
+      },
+      {
+       "pmcid": "PMC12959306",
+       "title": "Asia at the Epicenter of the Global Cardiometabolic Shift.",
+       "year": "2026",
+       "journal": "JACC Asia"
+      },
+      {
+       "pmcid": "PMC13312082",
+       "title": "Kidney health for all: caring for people, protecting the planet.",
+       "year": "2026",
+       "journal": "Kidney Med"
+      },
+      {
+       "pmcid": "PMC13444291",
+       "title": "Chronic kidney disease awareness, prevention and policy gaps with implications for the Nigerian Navy: a scoping review.",
+       "year": "2026",
+       "journal": "Afr Health Sci"
+      },
+      {
+       "pmcid": "PMC13032382",
+       "title": "Prevalence and determinants of financial toxicity in patients with colorectal cancer: a systematic review and meta-analysis.",
+       "year": "2026",
+       "journal": "Int J Equity Health"
+      }
+     ]
+    },
+    {
+     "family": "oop-bangladesh",
+     "query": "(heat AND \"out-of-pocket\" AND Bangladesh) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": 167,
+     "first": [
+      {
+       "pmcid": "PMC13743021",
+       "title": "Evaluating the cost of self-care: Impact of enhanced morbidity management protocol on people living with lymphatic filariasis in Bangladesh.",
+       "year": "2026",
+       "journal": "PLoS Negl Trop Dis"
+      },
+      {
+       "pmcid": "PMC13481328",
+       "title": "Vaccination in Islamic countries: a narrative review.",
+       "year": "2026",
+       "journal": "Public Health Rev"
+      },
+      {
+       "pmcid": "PMC13583752",
+       "title": "Cascade of care for type 2 diabetes mellitus and hypertension in rural Bangladesh: sub-regional mapping of gaps in care.",
+       "year": "2026",
+       "journal": "BMJ Public Health"
+      },
+      {
+       "pmcid": "PMC13777757",
+       "title": "Quality of Life Among Mothers Caring for Children With Cancer at a Tertiary Cancer Hospital in Bangladesh: A Cross-Sectional Study.",
+       "year": "2026",
+       "journal": "Cureus"
+      },
+      {
+       "pmcid": "PMC13534822",
+       "title": "Correlates of Work-Related Disability Among Injured Garment Workers in Bangladesh: A Cross-Sectional Investigation.",
+       "year": "2026",
+       "journal": "Health Sci Rep"
+      },
+      {
+       "pmcid": "PMC13586622",
+       "title": "Exploring the roles of informal healthcare providers in urban settings to improve access and quality of care for the urban poor: experience from Bangladesh, Ghana, Nepal, and Nigeria.",
+       "year": "2026",
+       "journal": "Health Policy Plan"
+      },
+      {
+       "pmcid": "PMC12959306",
+       "title": "Asia at the Epicenter of the Global Cardiometabolic Shift.",
+       "year": "2026",
+       "journal": "JACC Asia"
+      },
+      {
+       "pmcid": "PMC13137666",
+       "title": "Financial barriers to healthcare access among reproductive-age women in Sierra Leone: evidence from demographic health surveys of 2008, 2013, and 2019.",
+       "year": "2026",
+       "journal": "Reprod Health"
+      },
+      {
+       "pmcid": "PMC13157659",
+       "title": "Climate change and infectious diseases: breaking the poverty-disease-environment trap.",
+       "year": "2026",
+       "journal": "Infect Dis Poverty"
+      },
+      {
+       "pmcid": "PMC13627398",
+       "title": "The silent risk: cardiometabolic burden and etiology of young stroke in a South Asian migrant cohort, United Arab Emirates.",
+       "year": "2026",
+       "journal": "Front Neurol"
+      },
+      {
+       "pmcid": "PMC12086797",
+       "title": "Psittacosis in Focus: A Review Addressing the Risks and Management Challenges in Outbreak Scenarios.",
+       "year": "2025",
+       "journal": "Health Sci Rep"
+      },
+      {
+       "pmcid": "PMC12869463",
+       "title": "The influence of climate change on children attending primary care in Isiolo County, Northern Kenya.",
+       "year": "2026",
+       "journal": "Afr J Prim Health Care Fam Med"
+      }
+     ]
+    },
+    {
+     "family": "heatstroke-cost",
+     "query": "(\"heat stroke\" AND cost AND (India OR Pakistan OR Thailand OR Vietnam)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": 345,
+     "first": [
+      {
+       "pmcid": "PMC13722842",
+       "title": "Heat-Related Illnesses in India: Focus on Fluid-Electrolyte Management.",
+       "year": "2026",
+       "journal": "Cureus"
+      },
+      {
+       "pmcid": "PMC12777464",
+       "title": "Exertional heat stroke with multiorgan dysfunction in a community sports event: case report and one-month follow-up.",
+       "year": "2025",
+       "journal": "Int J Emerg Med"
+      },
+      {
+       "pmcid": "PMC13021964",
+       "title": "Deadly heat stress conditions are already occurring for submission to Nature Communications.",
+       "year": "2026",
+       "journal": "Nat Commun"
+      },
+      {
+       "pmcid": "PMC13536121",
+       "title": "Structural heat adaptation and education in a rural setting of Pakistan: protocol for a randomised controlled trial.",
+       "year": "2026",
+       "journal": "BMJ Open"
+      },
+      {
+       "pmcid": "PMC12880655",
+       "title": "The impacts of climate change on occupational health and work among outdoor workers: A scoping review.",
+       "year": "2026",
+       "journal": "PLOS Glob Public Health"
+      },
+      {
+       "pmcid": "PMC13475081",
+       "title": "Structural heat adaptation and education in urban settings (SHAPES trial): study protocol for a cluster randomised controlled trial.",
+       "year": "2026",
+       "journal": "BMJ Open"
+      },
+      {
+       "pmcid": "PMC12652538",
+       "title": "Extreme Heat Exposure in the Construction Industry: A Scoping Review on Risk Factors and Heat-Related Health Consequences.",
+       "year": "2025",
+       "journal": "Int J Environ Res Public Health"
+      },
+      {
+       "pmcid": "PMC12462372",
+       "title": "Long-Term Impact of HEAT Educational Intervention in the Emergency Department in Karachi, Pakistan.",
+       "year": "2025",
+       "journal": "Ann Glob Health"
+      },
+      {
+       "pmcid": "PMC12941366",
+       "title": "Global Warming and the Elderly: A Socio-Ecological Framework.",
+       "year": "2026",
+       "journal": "Int J Environ Res Public Health"
+      },
+      {
+       "pmcid": "PMC13120291",
+       "title": "Development of Wearable Heatstroke Warning System (HeatGuard): Design, Validation and Controlled-Environment Testing Among Triathletes.",
+       "year": "2026",
+       "journal": "Sensors (Basel)"
+      },
+      {
+       "pmcid": "PMC12851249",
+       "title": "Comparative study of heat-related symptoms among indoor and outdoor informal workers: A pilot study in Dhaka, Bangladesh.",
+       "year": "2025",
+       "journal": "J Clim Chang Health"
+      },
+      {
+       "pmcid": "PMC13329950",
+       "title": "Sociocultural and indigenous practices of rural India in adapting to heat stress: an exploratory descriptive qualitative study.",
+       "year": "2026",
+       "journal": "Int Health"
+      }
+     ]
+    },
+    {
+     "family": "vendors-asia",
+     "query": "(heat AND \"street vendors\" AND (India OR Bangladesh OR Thailand OR Indonesia)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": 216,
+     "first": [
+      {
+       "pmcid": "PMC13602620",
+       "title": "Occupational exposure to air pollution and respiratory health among urban street vendors in South India.",
+       "year": "2026",
+       "journal": "BMC Public Health"
+      },
+      {
+       "pmcid": "PMC13794220",
+       "title": "Developing a Personalized Occupational Heat Exposure Index.",
+       "year": "2026",
+       "journal": "Environ Health (Wash)"
+      },
+      {
+       "pmcid": "PMC13683580",
+       "title": "Perceived health and well-being of migrant female street food vendors: a mixed - method study of vendor - consumer perceptions of informal street food economy in Chennai, India.",
+       "year": "2026",
+       "journal": "Front Public Health"
+      },
+      {
+       "pmcid": "PMC13570764",
+       "title": "Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World.",
+       "year": "2026",
+       "journal": "Bioethics"
+      },
+      {
+       "pmcid": "PMC7619735",
+       "title": "What Difference Does Language Make? Comparing Systematic Evidence Reviews of Vietnamese and English Language Literatures on Climate Change and the Health of Outdoor Workers.",
+       "year": "2026",
+       "journal": "Area (Oxf)"
+      },
+      {
+       "pmcid": "PMC13565193",
+       "title": "Impacts of Food Adulteration and Contamination: Health, Socio-Economic, and Legislative Aspects.",
+       "year": "2026",
+       "journal": "Foods"
+      },
+      {
+       "pmcid": "PMC13427002",
+       "title": "Iodized Salt Consumption Practices and Iodine Status in the Rural Adult Population Near Chennai, India.",
+       "year": "2026",
+       "journal": "Indian J Endocrinol Metab"
+      },
+      {
+       "pmcid": "PMC12851249",
+       "title": "Comparative study of heat-related symptoms among indoor and outdoor informal workers: A pilot study in Dhaka, Bangladesh.",
+       "year": "2025",
+       "journal": "J Clim Chang Health"
+      },
+      {
+       "pmcid": "PMC12612182",
+       "title": "Predictors of heel pain among healthy street vendors in Delhi: a cross-sectional study.",
+       "year": "2025",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC13714498",
+       "title": "Exposure assessment of benzene, toluene, and xylene in petrol station attendants: methods, biomarkers, and the case for integrated monitoring: a narrative review.",
+       "year": "2026",
+       "journal": "Front Public Health"
+      },
+      {
+       "pmcid": "PMC13527680",
+       "title": "Occupational heat protection policies.",
+       "year": "2026",
+       "journal": "Bull World Health Organ"
+      },
+      {
+       "pmcid": "PMC12880655",
+       "title": "The impacts of climate change on occupational health and work among outdoor workers: A scoping review.",
+       "year": "2026",
+       "journal": "PLOS Glob Public Health"
+      }
+     ]
+    },
+    {
+     "family": "older-asia",
+     "query": "(heatwave AND \"older adults\" AND (India OR Thailand OR Vietnam OR Bangladesh) AND (cost OR income OR care)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": 124,
+     "first": [
+      {
+       "pmcid": "PMC13398121",
+       "title": "Effects of Heatwaves and Tropical Nights on Sleep in Middle-Aged and Older Adults: A Scoping Review.",
+       "year": "2026",
+       "journal": "Clocks Sleep"
+      },
+      {
+       "pmcid": "PMC13722347",
+       "title": "Heat stroke during the 2025 summer heatwave in Northwestern India: A tertiary care emergency department case series.",
+       "year": "2026",
+       "journal": "Turk J Emerg Med"
+      },
+      {
+       "pmcid": "PMC13595377",
+       "title": "Protecting High-Vulnerability Elderly in Climate Emergencies: Lessons from Beijing's 2025 Floods.",
+       "year": "2026",
+       "journal": "Environ Health (Wash)"
+      },
+      {
+       "pmcid": "PMC13018346",
+       "title": "Impact of heatwaves on depression and anxiety in India: A time-series analysis.",
+       "year": "2025",
+       "journal": "Bioinformation"
+      },
+      {
+       "pmcid": "PMC13473147",
+       "title": "Nationwide analysis of cases of emergency transport due to heatstroke in Japan from 2010 to 2024.",
+       "year": "2026",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC13223078",
+       "title": "Rethinking biological resilience of older adults under climate change: an integrative perspective from planetary health and cultural ethics.",
+       "year": "2026",
+       "journal": "Front Physiol"
+      },
+      {
+       "pmcid": "PMC12941366",
+       "title": "Global Warming and the Elderly: A Socio-Ecological Framework.",
+       "year": "2026",
+       "journal": "Int J Environ Res Public Health"
+      },
+      {
+       "pmcid": "PMC13795609",
+       "title": "Perceptions, knowledge, and adaptive actions in response to climate events: a scoping review of climate health literacy among community-dwelling older adults.",
+       "year": "2026",
+       "journal": "Gerontologist"
+      },
+      {
+       "pmcid": "PMC13722842",
+       "title": "Heat-Related Illnesses in India: Focus on Fluid-Electrolyte Management.",
+       "year": "2026",
+       "journal": "Cureus"
+      },
+      {
+       "pmcid": "PMC13346910",
+       "title": "Climate change and older adults: mapping health impacts and intervention strategies: a scoping review.",
+       "year": "2026",
+       "journal": "Osong Public Health Res Perspect"
+      },
+      {
+       "pmcid": "PMC12859097",
+       "title": "Extreme temperature events and their relationship with excess all-cause mortality in Chandigarh, India.",
+       "year": "2026",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC13753267",
+       "title": "Climate change and cardiovascular diseases: a review of systemic challenges, policies, and management strategies.",
+       "year": "2026",
+       "journal": "J Health Popul Nutr"
+      }
+     ]
+    },
+    {
+     "family": "pregnancy-income",
+     "query": "(heat AND pregnancy AND (income OR wage OR work) AND (India OR Bangladesh OR Pakistan OR Nepal)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": 6700,
+     "first": [
+      {
+       "pmcid": "PMC13682385",
+       "title": "Climate change and sexual and reproductive health: A mixed methods scoping review of possible mechanisms.",
+       "year": "2026",
+       "journal": "iScience"
+      },
+      {
+       "pmcid": "PMC13719856",
+       "title": "Climate Events, Food Environment, and Nutritional Outcomes: A Scoping Review.",
+       "year": "2026",
+       "journal": "Curr Nutr Rep"
+      },
+      {
+       "pmcid": "PMC13570764",
+       "title": "Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World.",
+       "year": "2026",
+       "journal": "Bioethics"
+      },
+      {
+       "pmcid": "PMC13687249",
+       "title": "Trends in Occupational Heat-Health Research in Low-and Middle-Income Countries: A Mapping Review.",
+       "year": "2026",
+       "journal": "Curr Environ Health Rep"
+      },
+      {
+       "pmcid": "PMC13677763",
+       "title": "Pregnancy outcome documentation in low-resource settings: a multi-country study.",
+       "year": "2026",
+       "journal": "AJOG Glob Rep"
+      },
+      {
+       "pmcid": "PMC13132106",
+       "title": "Climate Cognition Crisis: Urgent Call to Address Air Pollution and Extreme Heat Impacts in Learning Environments of Children in South and Southeast Asia.",
+       "year": "2025",
+       "journal": "Malays J Med Sci"
+      },
+      {
+       "pmcid": "PMC13311683",
+       "title": "Availability and readiness of health facilities to provide emergency obstetric care in eight low- and lower-middle-income countries: insights from nationally representative health facility surveys.",
+       "year": "2026",
+       "journal": "BMJ Glob Health"
+      },
+      {
+       "pmcid": "PMC13797318",
+       "title": "Multimorbidity Guidelines in Low- and Lower-Middle-Income Countries: A Scoping Review.",
+       "year": "2027",
+       "journal": "Clin Public Health Guidel"
+      },
+      {
+       "pmcid": "PMC13448623",
+       "title": "Mapping research priorities related to maternal and infant nutritional health in the context of climate change in Pakistan: a mixed-methods study.",
+       "year": "2026",
+       "journal": "BMJ Glob Health"
+      },
+      {
+       "pmcid": "PMC13753066",
+       "title": "Mapping obstetric biobanks: A scoping review highlighting gaps in the study of alloimmunized pregnancies.",
+       "year": "2026",
+       "journal": "Transfusion"
+      },
+      {
+       "pmcid": "PMC13246579",
+       "title": "Role of professional associations in the drive for policy change and uptake of new WHO recommendations for the prevention and treatment of postpartum hemorrhage.",
+       "year": "2026",
+       "journal": "Int J Gynaecol Obstet"
+      },
+      {
+       "pmcid": "PMC12822059",
+       "title": "Natural history parameters for enteric pathogens to inform modeling studies of diarrhea among children in low-resource settings: results from the MAL-ED longitudinal birth cohort.",
+       "year": "2025",
+       "journal": "BMC Infect Dis"
+      }
+     ]
+    },
+    {
+     "family": "heat-days-wage",
+     "query": "(heat AND \"wage loss\" AND (India OR Bangladesh OR Pakistan OR Nepal)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": 19,
+     "first": [
+      {
+       "pmcid": "PMC13570764",
+       "title": "Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World.",
+       "year": "2026",
+       "journal": "Bioethics"
+      },
+      {
+       "pmcid": "PMC13249586",
+       "title": "Heat Stress and Non-Traditional Chronic Kidney Disease (CKDnt) Among Nepali Migrant Workers: A Climate-Sensitive Global Health Perspective.",
+       "year": "2026",
+       "journal": "Cureus"
+      },
+      {
+       "pmcid": "PMC13527680",
+       "title": "Occupational heat protection policies.",
+       "year": "2026",
+       "journal": "Bull World Health Organ"
+      },
+      {
+       "pmcid": "PMC13794220",
+       "title": "Developing a Personalized Occupational Heat Exposure Index.",
+       "year": "2026",
+       "journal": "Environ Health (Wash)"
+      },
+      {
+       "pmcid": "PMC13411552",
+       "title": "Workers' Safety and Health in a Changing Climate: Proceedings from the National Strategic Workshop at the All India Institute of Hygiene and Public Health, Kolkata.",
+       "year": "2026",
+       "journal": "Indian J Occup Environ Med"
+      },
+      {
+       "pmcid": "PMC12188113",
+       "title": "Heat impacts on health and productivity: the case of two ready-made garment factories in tropical Bangladesh.",
+       "year": "2025",
+       "journal": "Environ Occup Health Pract"
+      },
+      {
+       "pmcid": "PMC13170853",
+       "title": "Exploring pathways leading to stillbirths and gaps in postnatal care among affected women in a rural north Indian district: A qualitative study using the social autopsy lens.",
+       "year": "2026",
+       "journal": "PLoS One"
+      },
+      {
+       "pmcid": "PMC12797478",
+       "title": "Toward inclusive primary health care: understanding health needs of women in India's informal economy through a socioecological framework.",
+       "year": "2025",
+       "journal": "BMC Health Serv Res"
+      },
+      {
+       "pmcid": "PMC12875526",
+       "title": "Abstracts for IJOEM",
+       "year": "2026",
+       "journal": "Indian J Occup Environ Med"
+      },
+      {
+       "title": "A Year of Pandemic, Deadlock, Disaster and Dissent",
+       "year": "2021"
+      },
+      {
+       "pmcid": "PMC7571358",
+       "title": "Epidemiology of injuries from fire, heat and hot substances: global, regional and national morbidity and mortality estimates from the Global Burden of Disease 2017 study.",
+       "year": "2020",
+       "journal": "Inj Prev"
+      },
+      {
+       "pmcid": "PMC9241105",
+       "title": "Economic Burden of Denatured Alcohol-Induced Burns: A 20-Year Retrospective Study.",
+       "year": "2022",
+       "journal": "Front Med (Lausanne)"
+      }
+     ]
+    },
+    {
+     "family": "livestock-asia",
+     "query": "(\"heat stress\" AND (cattle OR buffalo) AND (\"economic loss\" OR \"economic losses\") AND (India OR Pakistan OR Bangladesh)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": 230,
+     "first": [
+      {
+       "pmcid": "PMC13555895",
+       "title": "Lameness-associated changes in milk yield, composition, and inflammatory quality indicators in dairy cows under tropical conditions in Bangladesh.",
+       "year": "2026",
+       "journal": "BMC Vet Res"
+      },
+      {
+       "pmcid": "PMC13777593",
+       "title": "Association between lumpy skin disease outbreaks in cattle and climatological variables, Thailand.",
+       "year": "2026",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC12396408",
+       "title": "A holistic review of buffalo productivity, reproductive efficiency, genetic improvement, and disease management in Bangladesh.",
+       "year": "2025",
+       "journal": "Vet Anim Sci"
+      },
+      {
+       "pmcid": "PMC13548812",
+       "title": "Perinatal physiology and welfare in water buffalo: calving, mother-calf bonding, lactation, and postpartum disorders.",
+       "year": "2026",
+       "journal": "Front Vet Sci"
+      },
+      {
+       "pmcid": "PMC12747922",
+       "title": "Seroprevalence of bovine viral diarrhea virus (BVDV) in cattle in the Northern, Northcentral, Central, and Southern provinces of Sri Lanka.",
+       "year": "2025",
+       "journal": "Front Vet Sci"
+      },
+      {
+       "pmcid": "PMC13113468",
+       "title": "Effect of Heat Stress on Physiological and Behavioral Responses of Dehong Dairy Buffaloes.",
+       "year": "2026",
+       "journal": "Biology (Basel)"
+      },
+      {
+       "pmcid": "PMC13723676",
+       "title": "Integrating epidemiological, regulatory and social perspectives to improve bovine leukemia virus control.",
+       "year": "2026",
+       "journal": "Vet Res Commun"
+      },
+      {
+       "pmcid": "PMC13115979",
+       "title": "Potential Applications of Genome-Wide Association Studies in Establishing Climate Resilience in Livestock: A Comprehensive Review.",
+       "year": "2026",
+       "journal": "Int J Mol Sci"
+      },
+      {
+       "pmcid": "PMC13230931",
+       "title": "Targeted gene expression of toll-like receptors during cold stress in buffalo calves.",
+       "year": "2026",
+       "journal": "Sci Rep"
+      },
+      {
+       "pmcid": "PMC12390401",
+       "title": "Challenges and Future Prospects of Pakistan's Animal Industry: Economic Potential, Emerging Trends, and Strategic Directions.",
+       "year": "2025",
+       "journal": "Vet Sci"
+      },
+      {
+       "pmcid": "PMC13500142",
+       "title": "Delayed ovulation in cattle: Physiological mechanisms, diagnostic approaches, and reproductive management strategies.",
+       "year": "2026",
+       "journal": "Vet World"
+      },
+      {
+       "pmcid": "PMC11586948",
+       "title": "Climate Resilience in Farm Animals: Transcriptomics-Based Alterations in Differentially Expressed Genes and Stress Pathways.",
+       "year": "2024",
+       "journal": "BioTech (Basel)"
+      }
+     ]
+    },
+    {
+     "family": "poultry-loss",
+     "query": "(heatwave AND (poultry OR broiler) AND (mortality OR \"economic loss\") AND (India OR Bangladesh OR Pakistan)) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": 17,
+     "first": [
+      {
+       "pmcid": "PMC13707665",
+       "title": "Food- and Waterborne Bacteria Transmission and Antimicrobial Resistance Under Climate Change: Evidence Gaps in Mainland Portugal.",
+       "year": "2026",
+       "journal": "Microorganisms"
+      },
+      {
+       "pmcid": "PMC11728943",
+       "title": "A systematic review on the trend of transcriptomic study in livestock: An effort to unwind the complexity of adaptation in a climate change environment.",
+       "year": "2025",
+       "journal": "Heliyon"
+      },
+      {
+       "pmcid": "PMC9708371",
+       "title": "Climate Change and Water Crises in Pakistan: Implications on Water Quality and Health Risks.",
+       "year": "2022",
+       "journal": "J Environ Public Health"
+      },
+      {
+       "pmcid": "PMC11972597",
+       "title": "The 2024 report of the MJA-Lancet Countdown on health and climate change: Australia emerging as a hotspot for litigation.",
+       "year": "2025",
+       "journal": "Med J Aust"
+      },
+      {
+       "pmcid": "PMC12616928",
+       "title": "The silent microbial shift: climate change amplifies pathogen evolution, microbiome dysbiosis, and antimicrobial resistance.",
+       "year": "2025",
+       "journal": "Trop Dis Travel Med Vaccines"
+      },
+      {
+       "pmcid": "PMC11736460",
+       "title": "A systematic review and meta-analysis of ambient temperature and precipitation with infections from five food-borne bacterial pathogens.",
+       "year": "2024",
+       "journal": "Epidemiol Infect"
+      },
+      {
+       "pmcid": "PMC12943860",
+       "title": "Microbiome-Mediated Cd Stabilization in Chilli Pepper: Roles of Capsaicinoids and Cultivar Genetics Under Environmental Stress.",
+       "year": "2026",
+       "journal": "Plants (Basel)"
+      },
+      {
+       "pmcid": "PMC11495746",
+       "title": "Abstracts for the ISEE Asia and Western Pacific (AWPC) Chapter",
+       "year": "2024",
+       "journal": "Environ Epidemiol"
+      },
+      {
+       "pmcid": "PMC13312925",
+       "title": "ISEE North America Chapter (NAC) Conference 2026 Abstracts",
+       "year": "2025",
+       "journal": "Environ Epidemiol"
+      },
+      {
+       "pmcid": "PMC7106697",
+       "title": "Heat-health vulnerability in temperate climates: lessons and response options from Ireland.",
+       "year": "2020",
+       "journal": "Global Health"
+      },
+      {
+       "pmcid": "PMC12457634",
+       "title": "World Congress on Osteoporosis, Osteoarthritis and Musculoskeletal Diseases (WCO-IOF-ESCEO 2025).",
+       "year": "2025",
+       "journal": "Aging Clin Exp Res"
+      },
+      {
+       "pmcid": "PMC6696070",
+       "title": "Aggravation of Human Diseases and Climate Change Nexus.",
+       "year": "2019",
+       "journal": "Int J Environ Res Public Health"
+      }
+     ]
+    },
+    {
+     "family": "vegetable-price",
+     "query": "(heatwave AND (vegetable OR tomato OR onion) AND price AND India) AND OPEN_ACCESS:y AND HAS_FT:y",
+     "hits": 13,
+     "first": [
+      {
+       "pmcid": "PMC12692572",
+       "title": "The Impacts of Global Climate Change and Environmental Security on Fruits and Vegetables-A Policy-Technology Nexus Perspective.",
+       "year": "2025",
+       "journal": "Foods"
+      },
+      {
+       "pmcid": "PMC11972597",
+       "title": "The 2024 report of the MJA-Lancet Countdown on health and climate change: Australia emerging as a hotspot for litigation.",
+       "year": "2025",
+       "journal": "Med J Aust"
+      },
+      {
+       "pmcid": "PMC12893690",
+       "title": "Advancing climate adaptation in saffron through CRISPR-based modulation of stress tolerance and photoperiodic flowering control.",
+       "year": "2026",
+       "journal": "GM Crops Food"
+      },
+      {
+       "pmcid": "PMC12473644",
+       "title": "Multi-Scale Remote-Sensing Phenomics Integrated with Multi-Omics: Advances in Crop Drought-Heat Stress Tolerance Mechanisms and Perspectives for Climate-Smart Agriculture.",
+       "year": "2025",
+       "journal": "Plants (Basel)"
+      },
+      {
+       "pmcid": "PMC9368568",
+       "title": "Impacts of the Russia-Ukraine War on Global Food Security: Towards More Sustainable and Resilient Food Systems?",
+       "year": "2022",
+       "journal": "Foods"
+      },
+      {
+       "pmcid": "PMC11855690",
+       "title": "Investigating Older Adults' Response to Climate Change.",
+       "year": "2025",
+       "journal": "Int J Environ Res Public Health"
+      },
+      {
+       "pmcid": "PMC8192688",
+       "title": "Nature-based solutions efficiency evaluation against natural hazards: Modelling methods, advantages and limitations.",
+       "year": "2021",
+       "journal": "Sci Total Environ"
+      },
+      {
+       "pmcid": "PMC8715229",
+       "title": "Toward resilient food systems after COVID-19.",
+       "year": "2022",
+       "journal": "Curr Res Environ Sustain"
+      },
+      {
+       "pmcid": "PMC12457634",
+       "title": "World Congress on Osteoporosis, Osteoarthritis and Musculoskeletal Diseases (WCO-IOF-ESCEO 2025).",
+       "year": "2025",
+       "journal": "Aging Clin Exp Res"
+      },
+      {
+       "pmcid": "PMC8436081",
+       "title": "Systematic review of climate change impact research in Nigeria: implication for sustainable development.",
+       "year": "2021",
+       "journal": "Heliyon"
+      },
+      {
+       "pmcid": "PMC7442119",
+       "title": "Three scenarios in insect-borne diseases",
+       "year": "2020",
+       "journal": "Insect-Borne Diseases in the 21st Century"
+      },
+      {
+       "pmcid": "PMC7170206",
+       "title": "Environmental and Occupational Health",
+       "year": "2014",
+       "journal": "The New Public Health"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

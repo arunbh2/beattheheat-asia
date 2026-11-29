@@ -1,0 +1,11 @@
+[
+ ["health-cost", "(heatwave OR \"heat wave\" OR \"extreme heat\" OR \"high temperature\") AND (\"out-of-pocket\" OR \"health expenditure\" OR \"hospital cost\" OR \"economic burden\" OR \"medical cost\") AND (India OR Bangladesh OR Pakistan OR Nepal OR Vietnam OR \"Viet Nam\" OR Thailand OR Indonesia OR Philippines OR Malaysia OR \"Sri Lanka\")"],
+ ["clinic-load", "(heatwave OR \"heat wave\" OR \"extreme heat\") AND (\"hospital admissions\" OR \"emergency department\" OR \"health system\") AND (cost OR burden) AND (India OR Bangladesh OR Pakistan OR Vietnam OR Thailand OR Philippines)"],
+ ["care", "(heat OR heatwave) AND (\"unpaid care\" OR caregiving OR \"care work\") AND (women) AND (India OR Bangladesh OR Pakistan OR Nepal)"],
+ ["livestock", "(\"heat stress\") AND (\"milk yield\" OR \"milk production\" OR livestock OR dairy) AND (loss OR losses OR economic) AND (India OR Pakistan OR Bangladesh OR Thailand OR Vietnam)"],
+ ["farm-labour", "(heat OR \"high temperature\") AND (\"labour productivity\" OR \"labor productivity\" OR \"work hours\" OR workdays) AND (farm OR agricultur*) AND (India OR Bangladesh OR Pakistan OR Vietnam OR Cambodia OR Indonesia)"],
+ ["post-harvest", "(heat OR \"high temperature\") AND (\"post-harvest\" OR \"postharvest\" OR spoilage OR \"cold chain\") AND (loss OR losses) AND (India OR Bangladesh OR Pakistan OR Nepal OR Vietnam OR Thailand OR Indonesia OR Philippines)"],
+ ["food-price", "(heatwave OR \"heat wave\" OR \"extreme heat\" OR \"high temperature\") AND (\"food price\" OR \"food prices\" OR inflation) AND (India OR Asia)"],
+ ["vendors", "(heat OR heatwave) AND (\"street vendor*\" OR \"street vending\" OR \"informal traders\" OR hawkers) AND (income OR earnings OR loss)"],
+ ["poultry-fish", "(\"heat stress\" OR heatwave) AND (poultry OR broiler OR fish OR aquaculture) AND (mortality OR loss OR losses) AND (India OR Bangladesh OR Vietnam OR Thailand OR Indonesia OR Philippines OR Pakistan)"]
+]
