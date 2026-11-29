@@ -281,7 +281,7 @@
   "title": "Occupational heat risk perceptions and behavioral adaptation strategies among construction and welding workers in Bangladesh",
   "publisher": "Scientific Reports",
   "year": 2026,
-  "url": "https://doi.org/10.1038/s41598-026-53118-x",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13381582/fullTextXML",
   "kind": "study",
   "where": "Living Knowledge",
   "expect": [
@@ -289,7 +289,8 @@
    "taking regular breaks",
    "wearing loose clothing",
    "planning work during cooler hours",
-   "9.49"
+   "9.49",
+   "welding tasks are often tied to fixed locations, equipment, and safety requirements that may limit movement and adaptive options"
   ],
   "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox."
  },
@@ -299,12 +300,17 @@
   "title": "Exploring outdoor workers' knowledge, attitudes, practices, and perceived risks of heatwaves in Nepal",
   "publisher": "PLOS ONE",
   "year": 2026,
-  "url": "https://doi.org/10.1371/journal.pone.0329557",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12349071/fullTextXML",
   "kind": "study",
   "where": "Living Knowledge",
   "expect": [
    "356 outdoor workers",
-   "43% had heard of heatwaves"
+   "43% had heard of heatwaves",
+   "eight districts in five provinces of Nepal",
+   "Common protective strategies included taking periodic breaks in the shade, drinking plenty of water, wearing hats or shawls to protect their heads",
+   "Daily wage earners, in particular, struggled to take breaks or modify work hours due to economic constraints",
+   "If we do not work during the day, we will not have food in the evening",
+   "Compared to females, males had lesser practices of heat protection"
   ],
   "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox."
  },

@@ -273,7 +273,8 @@ module.exports = [
    evaluation: ["Measure heat illness and earnings under paid break schedules."], links: { solutions: [], pages: [["/rest-without-losing-income/", "Rest without losing income"]] }, fit: { humidity: "both", water: "some", control: "employer", setting: ["work"] },
    claims: [
     c("c-breaks-bd", "Construction workers in Bangladesh were more likely to report increasing regular breaks (OR 9.49).", "reported", "use", T("bd-workers", "taking regular breaks", "9.49"), "Abstract, results", { quant: { value: "9.49 (95% CI 2.45 to 36.74)", unit: "odds ratio", comparator: "Welding workers", period: "Survey", setting: "320 workers, Bangladesh" } }),
-    c("c-breaks-dhaka", "A pilot study of 416 informal workers in Dhaka recommends rest breaks and hydration access.", "interpretation", "health", T("dhaka-informal", "rest breaks"), "Abstract, conclusions")
+    c("c-breaks-dhaka", "A pilot study of 416 informal workers in Dhaka recommends rest breaks and hydration access.", "interpretation", "health", T("dhaka-informal", "rest breaks"), "Abstract, conclusions"),
+    c("c-breaks-welding", "The authors describe welding tasks as often tied to fixed locations, equipment and safety requirements that may limit movement and adaptive options.", "interpretation", "use", T("bd-workers", "welding tasks are often tied to fixed locations, equipment, and safety requirements that may limit movement and adaptive options"), "Introduction")
    ] },
  { id: "village-alert-group", title: "Village information groups that pass on heat alerts", domain: "work", category: "local", category_basis: "A contemporary village arrangement described by a village council head.",
    local_names: [{ name: "Sajag", language: "Hindi", note: "meaning alert or aware, the group's name" }],

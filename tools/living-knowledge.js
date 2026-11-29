@@ -77,7 +77,11 @@ function conditions(P) {
   const all = []; (P || m.public).forEach(p => (p.access || []).forEach(x => { const c = m.byClaim[x.claim] || {};
     all.push(Object.assign({}, x, { practice: p.id, claimText: c.text || x.claim, status: c.status, places: [...new Set(p.places.map(pl => CORE.COUNTRY[pl.country]))].join(", "), needs: x.needs || [] })); }));
   const list = Object.entries(CORE.CONDITION).map(([id, v]) => ({ id, label: v.label, tax: v.tax, taxLabel: v.tax ? taxLabel(v.tax) : null, entries: all.filter(x => x.needs.includes(id)) })).filter(c => c.entries.length);
-  return { list, named: all.filter(x => x.needs.length), unnamed: all.filter(x => !x.needs.length), all };
+  // a condition named in one place so far (the owner left it to judgement, November 2026): listed on coverage/ as a lead,
+  // never as a heading or in the table, until a second source in another place names it
+  const emerging = [...new Set(all.filter(x => x.emerging).map(x => x.emerging))].map(label => { const es = all.filter(x => x.emerging === label);
+    return { label, entries: es, sources: [...new Set(es.flatMap(x => (m.byClaim[x.claim] || {}).sources || []))], places: [...new Set(es.map(x => x.places))] }; });
+  return { list, named: all.filter(x => x.needs.length), unnamed: all.filter(x => !x.needs.length && !x.emerging), emerging, all };
 }
 // refuses broken references and unknown labels
 function validate() {
@@ -101,7 +105,7 @@ function validate() {
     (p.local_names || []).forEach(n => { if (!n.language || !n.translation_status) bad.push(`${p.id}: local name ${n.name} needs a language and translation status`); });
     (p.places || []).forEach(pl => { if (pl.koppen && !pl.koppen_source) bad.push(`${p.id}: Köppen class without its source`); });
     ((p.review || {}).entries || []).forEach(e => { if (!CORE.REVIEW[e.type]) bad.push(`${p.id}: review type ${e.type}`); });
-    (p.access || []).forEach(x => { if (!CORE.ACCESS[x.group] || !CORE.EFFECT[x.effect] || !x.text) bad.push(`${p.id}: access entry ${x.group}/${x.effect}`); if (!p.claims.includes(x.claim)) bad.push(`${p.id}: access entry cites ${x.claim}, not one of its claims`); (x.needs || []).forEach(n => { if (!CORE.CONDITION[n]) bad.push(`${p.id}: access entry names condition ${n}`); }); }); });
+    (p.access || []).forEach(x => { if (!CORE.ACCESS[x.group] || !CORE.EFFECT[x.effect] || !x.text) bad.push(`${p.id}: access entry ${x.group}/${x.effect}`); if (!p.claims.includes(x.claim)) bad.push(`${p.id}: access entry cites ${x.claim}, not one of its claims`); (x.needs || []).forEach(n => { if (!CORE.CONDITION[n]) bad.push(`${p.id}: access entry names condition ${n}`); }); if (x.emerging && (x.needs || []).length) bad.push(`${p.id}: an access entry is either emerging or under a condition, not both`); }); });
   m.links.forEach(l => { const pa = m.practices.find(p => p.id === l.a), pb = m.practices.find(p => p.id === l.b);
     if (!pa || !pb) bad.push(`${l.id}: practice missing`); if (!(l.matches || []).length || !(l.differs || []).length) bad.push(`${l.id}: matches and differs needed`);
     if (!CORE.LINK[l.kind]) bad.push(`${l.id}: kind ${l.kind}`); if (l.kind === "documented-transfer" && !(l.sources || []).length) bad.push(`${l.id}: a documented transfer needs a source`); });
