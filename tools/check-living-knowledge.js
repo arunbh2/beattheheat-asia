@@ -7,6 +7,7 @@
 "use strict";
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
+const esc = t => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const M = require("./living-knowledge.js"), C = require("../living-knowledge/lk-core.js");
 let bad = 0; const ok = (c, msg) => { console.log(c ? "  ok  " : "  FAIL", msg); if (!c) bad++; };
 const read = f => fs.readFileSync(path.join(ROOT, f), "utf8"), exists = f => fs.existsSync(path.join(ROOT, f));
@@ -108,6 +109,12 @@ if (exists("living-knowledge/index.html")) {
   ok(cpage.includes("editorial reading") && cpage.includes("not a finding that it does not matter"), "the conditions page says the grouping is an editorial reading and a missing condition is not a finding");
   ok(!CD.named.length || read(`living-knowledge/${CD.named[0].practice}/index.html`).includes(`/living-knowledge/conditions/#${CD.named[0].needs[0]}`), "an access entry that names a condition links to it on the conditions page");
   ok(read("llms-full.txt").includes("/living-knowledge/conditions/"), "llms-full.txt carries the conditions section");
+  // emerging conditions: one place only, a confirmed claim, never also a heading; two places means promote it
+  ok(CD.emerging.every(e => e.places.length === 1 || e.sources.length < 2), "an emerging condition comes from one place; once a second source in another place names it, add it to CONDITION");
+  ok(CD.emerging.every(e => !Object.values(C.CONDITION).some(c => c.label === e.label) && e.entries.every(x => !x.needs.length)), "an emerging condition never also has its own heading or sits in the table");
+  ok(CD.emerging.every(e => e.entries.every(x => m.byClaim[x.claim] && m.byClaim[x.claim].confirmed)), "an emerging condition cites a confirmed claim");
+  const covp = read("living-knowledge/coverage/index.html");
+  ok(CD.emerging.length ? CD.emerging.every(e => covp.includes(esc(e.label))) && covp.includes("One source; not yet seen elsewhere") : !covp.includes('id="emerging"'), "coverage lists each emerging condition labelled one source, and shows no section when there is none");
 }
 
 // ---- refresh never empties the data

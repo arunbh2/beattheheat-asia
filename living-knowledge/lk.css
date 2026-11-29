@@ -34,6 +34,7 @@
 .lk-chip--effect-limited, .lk-chip--effect-excluded { background: color-mix(in srgb, var(--ember) 10%, #fff); }
 .lk-chip--effect-condition { background: color-mix(in srgb, var(--break) 12%, #fff); }
 .lk-chip--cond { position: relative; display: inline-flex; align-items: center; min-height: 24px; background: #fff; color: var(--ink); text-decoration: underline; text-decoration-color: var(--orange); text-underline-offset: 2px; }
+.lk-chip--cond-one { background: color-mix(in srgb, var(--amber) 14%, #fff); }
 .lk-chip--cond::after { content: ""; position: absolute; inset: -6px -2px; }
 ul.lk-chips { list-style: none; padding: 0; }
 .lk-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 8px; }

@@ -146,7 +146,8 @@
    "Cotton is ideal",
    "Breastfeed infants under 6 months exclusively"
   ],
-  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox."
+  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261129034559/https://www.unicef.org/asia-pacific/stories/heat-wave-safety-tips"
  },
  {
   "id": "src-lk-unfpa-heat",
@@ -213,7 +214,8 @@
    "30.92",
    "less effective"
   ],
-  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox."
+  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261129034624/https://api.crossref.org/works/10.3390/su13010201"
  },
  {
   "id": "src-lk-dhaka-rural",
@@ -227,7 +229,8 @@
   "expect": [
    "double-heightened mud home"
   ],
-  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox."
+  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261129034651/https://api.crossref.org/works/10.46610/joidrp.2023.v08i02.001"
  },
  {
   "id": "src-lk-jaffna",
@@ -241,7 +244,8 @@
   "expect": [
    "vernacular courtyard houses in Jaffna"
   ],
-  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox."
+  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261129034747/https://dl.lib.uom.lk/items/bbd75dd5-f535-4a3d-aa7e-9bd78ca6ca5a"
  },
  {
   "id": "src-lk-palu",
@@ -257,7 +261,8 @@
    "indoor peak temperature on the 1st floor reached 32",
    "Hobo"
   ],
-  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox."
+  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261129034811/https://api.crossref.org/works/10.58631/injurity.v3i2.180"
  },
  {
   "id": "src-lk-simalungun",
@@ -281,7 +286,7 @@
   "title": "Occupational heat risk perceptions and behavioral adaptation strategies among construction and welding workers in Bangladesh",
   "publisher": "Scientific Reports",
   "year": 2026,
-  "url": "https://doi.org/10.1038/s41598-026-53118-x",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13381582/fullTextXML",
   "kind": "study",
   "where": "Living Knowledge",
   "expect": [
@@ -289,9 +294,11 @@
    "taking regular breaks",
    "wearing loose clothing",
    "planning work during cooler hours",
-   "9.49"
+   "9.49",
+   "welding tasks are often tied to fixed locations, equipment, and safety requirements that may limit movement and adaptive options"
   ],
-  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox."
+  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261129034835/https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13381582/fullTextXML"
  },
  {
   "id": "src-lk-nepal-workers",
@@ -299,12 +306,17 @@
   "title": "Exploring outdoor workers' knowledge, attitudes, practices, and perceived risks of heatwaves in Nepal",
   "publisher": "PLOS ONE",
   "year": 2026,
-  "url": "https://doi.org/10.1371/journal.pone.0329557",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12349071/fullTextXML",
   "kind": "study",
   "where": "Living Knowledge",
   "expect": [
    "356 outdoor workers",
-   "43% had heard of heatwaves"
+   "43% had heard of heatwaves",
+   "eight districts in five provinces of Nepal",
+   "Common protective strategies included taking periodic breaks in the shade, drinking plenty of water, wearing hats or shawls to protect their heads",
+   "Daily wage earners, in particular, struggled to take breaks or modify work hours due to economic constraints",
+   "If we do not work during the day, we will not have food in the evening",
+   "Compared to females, males had lesser practices of heat protection"
   ],
   "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox."
  },
@@ -321,7 +333,8 @@
    "416 informal workers",
    "rest breaks"
   ],
-  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox."
+  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261129035006/https://www.sciencedirect.com/science/article/pii/S2667278225000847?via%3Dihub"
  },
  {
   "id": "src-lk-dhaka-older",
@@ -336,7 +349,8 @@
    "altered work schedules and traditional cooling practices",
    "largely insufficient"
   ],
-  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox."
+  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261129035030/https://www.sciencedirect.com/science/article/pii/S1353829226000729?via%3Dihub"
  },
  {
   "id": "src-lk-infant-feeding",
@@ -351,7 +365,8 @@
    "continue to advise water supplementation",
    "exclusive breastfeeding (EBF) is recommended even in hot conditions"
   ],
-  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox."
+  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261129035101/https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2022.930348/full"
  },
  {
   "id": "src-lk-hap-maternal",
@@ -380,7 +395,8 @@
   "expect": [
    "document traditional and emerging coping strategies"
   ],
-  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox."
+  "note": "Staged for Living Knowledge: a claim is published only when every term it rests on is found here. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261129035134/https://wellcomeopenresearch.org/articles/11-93/v2"
  },
  {
   "id": "src-lk-tn-women",

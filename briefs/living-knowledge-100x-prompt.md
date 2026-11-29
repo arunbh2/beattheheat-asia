@@ -289,6 +289,7 @@ Run these across all regions, with their own searches, so architecture papers do
 - Any new dependency, service or paid API.
 - Adopting the CARE principles or TK labels in the published rights statement.
 - Translating pages (the owner's standing choice for the briefing is English only).
+- Conditions across practices (decided 29 November 2026, the owner leaving the detail to judgement): a cross-practice page, `conditions/`, reads the conditions sources name; the six conditions stay fixed, a new one needs two sources from two places, and a condition named in one place so far is listed on `coverage/` as a lead, labelled one source.
 
 ## 12. The final report for each wave
 

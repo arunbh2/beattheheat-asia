@@ -136,6 +136,15 @@ Each link says what matches, what differs, and what to test before learning from
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Analogue [Trees shading tin-roofed homes in coastal Chakaria](https://beattheheat.asia/living-knowledge/homestead-shade-chakaria/)
+**What matches:** Both keep sun off homes and outdoor resting places with trees that households or villages already have.
+
+**What differs:** Chakaria's homes are tin-roofed and coastal, and indoor heat was measured lower with shade; the earlier record rests on reports and observation in Rajasthan, West Bengal and Cambodia. In humid coastal Bangladesh, shade also raised indoor humidity; the drier places in the earlier record do not report this.
+
+**Test first:** Measure indoor heat index, not only temperature, under shaded and unshaded roofs, since shade can add humidity in coastal homes.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Measure shade temperatures where people rest and work.

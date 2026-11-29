@@ -237,6 +237,66 @@ Back changed hours with rules that protect earnings and paid rest.
 
 Work and rest · Evidence: Observed in the field · Depends on: Needs the employer; needs some water · Documented in India
 
+- [Trees shading tin-roofed homes in coastal Chakaria](https://beattheheat.asia/living-knowledge/homestead-shade-chakaria/)
+
+Back urban greening and shade with long-term maintenance budgets.
+
+Neighbourhoods and shared spaces · Evidence: Measured in a specified setting; An author's interpretation, not evidence · Depends on: A household decides; needs some water · Documented in Bangladesh
+
+- [Head cover, wet towels and shade among rickshaw pullers in Chattogram](https://beattheheat.asia/living-knowledge/rickshaw-wet-towels/)
+
+Back changed hours with rules that protect earnings and paid rest.
+
+Work and rest · Evidence: Community-reported practice; An author's interpretation, not evidence · Depends on: Anyone can do it; needs little water · Documented in Bangladesh
+
+- ['West open' houses that catch the sea breeze in Karachi](https://beattheheat.asia/living-knowledge/west-open-karachi/)
+
+Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
+
+Homes and buildings · Evidence: Observed in the field; Community-reported practice · Depends on: Needs the owner of the building or land; needs no water · Documented in Pakistan
+
+- [Lemonade and lassi in a Karachi squatter settlement](https://beattheheat.asia/living-knowledge/karachi-lemonade-lassi/)
+
+Make hot-season foods affordable through food schemes where people want them.
+
+Food and diet · Evidence: Community-reported practice · Depends on: A household decides; needs some water · Documented in Pakistan
+
+- [Summer nights on rooftops and lawns, and tree shade by day, in Faisalabad's low-income neighbourhoods](https://beattheheat.asia/living-knowledge/faisalabad-rooftop-nights/)
+
+Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
+
+Homes and buildings · Evidence: Measured in a specified setting; Community-reported practice · Depends on: A household decides; needs no water · Documented in Pakistan
+
+- [Wind catchers, courtyards and thick walls in rural Pakistan, and a trial to retrofit homes in Matiari](https://beattheheat.asia/living-knowledge/sindh-vernacular-retrofit/)
+
+Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
+
+Homes and buildings · Evidence: Policy or plan statement; An author's interpretation, not evidence · Depends on: Needs the owner of the building or land; needs some water · Documented in Pakistan
+
+- [Shade breaks, water and head cloths among Nepal's outdoor workers](https://beattheheat.asia/living-knowledge/nepal-worker-shade/)
+
+Back changed hours with rules that protect earnings and paid rest.
+
+Work and rest · Evidence: Modelled performance; Community-reported practice · Depends on: Anyone can do it; needs little water · Documented in Nepal
+
+- [Umbrellas, shade and shifted hours among farmers in Nepal's Terai](https://beattheheat.asia/living-knowledge/terai-farm-hours/)
+
+Support shelter and water for livestock in heat without shifting work onto women and children.
+
+Agriculture and livestock · Evidence: Community-reported practice · Depends on: A household decides; needs little water · Documented in Nepal
+
+- [Drinking water through the working day in Sri Lanka's dry-zone farming villages](https://beattheheat.asia/living-knowledge/lk-dryzone-water/)
+
+Fund safe public drinking water in the hot season.
+
+Water and evaporative practices · Evidence: Observed in the field; Community-reported practice · Depends on: Needs a council, city or authority; needs a lot of water · Documented in Sri Lanka
+
+- [Light wells and open windows in Colombo's low-income high-rises, closed for privacy](https://beattheheat.asia/living-knowledge/colombo-lightwells-privacy/)
+
+Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
+
+Homes and buildings · Evidence: Observed in the field; Community-reported practice · Depends on: Needs the owner of the building or land; needs no water · Documented in Sri Lanka
+
 This is a targeted evidence scan, not a systematic review, and it is not exhaustive. A practice missing here is not a practice that does not exist. In dangerous heat or if someone shows signs of heat illness, follow official health guidance and seek medical care. Everyday practices are not emergency treatment. Sources and dates are on each practice's page.
 
 ---

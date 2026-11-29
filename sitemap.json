@@ -32,7 +32,7 @@
     {
       "url": "https://beattheheat.asia/actions/",
       "markdown": "https://beattheheat.asia/actions/index.md",
-      "updated": "2026-11-28"
+      "updated": "2026-11-29"
     },
     {
       "url": "https://beattheheat.asia/approach/",
@@ -352,7 +352,7 @@
     {
       "url": "https://beattheheat.asia/growing/",
       "markdown": "https://beattheheat.asia/growing/index.md",
-      "updated": "2026-11-28"
+      "updated": "2026-11-29"
     },
     {
       "url": "https://beattheheat.asia/guide/",
@@ -362,7 +362,7 @@
     {
       "url": "https://beattheheat.asia/heat-assembly/",
       "markdown": "https://beattheheat.asia/heat-assembly/index.md",
-      "updated": "2026-11-28"
+      "updated": "2026-11-29"
     },
     {
       "url": "https://beattheheat.asia/heat-economy/",
@@ -417,7 +417,7 @@
     {
       "url": "https://beattheheat.asia/heat-network/",
       "markdown": "https://beattheheat.asia/heat-network/index.md",
-      "updated": "2026-11-28"
+      "updated": "2026-11-29"
     },
     {
       "url": "https://beattheheat.asia/heat-tools/",
@@ -622,7 +622,7 @@
     {
       "url": "https://beattheheat.asia/live-through-a-heatwave/",
       "markdown": "https://beattheheat.asia/live-through-a-heatwave/index.md",
-      "updated": "2026-11-28"
+      "updated": "2026-11-29"
     },
     {
       "url": "https://beattheheat.asia/living-knowledge/",
@@ -648,6 +648,11 @@
       "url": "https://beattheheat.asia/living-knowledge/churu/",
       "markdown": "https://beattheheat.asia/living-knowledge/churu/index.md",
       "updated": "2026-11-29"
+    },
+    {
+      "url": "https://beattheheat.asia/living-knowledge/colombo-lightwells-privacy/",
+      "markdown": "https://beattheheat.asia/living-knowledge/colombo-lightwells-privacy/index.md",
+      "updated": "2026-10-01"
     },
     {
       "url": "https://beattheheat.asia/living-knowledge/compare/",
@@ -680,9 +685,19 @@
       "updated": "2026-11-29"
     },
     {
+      "url": "https://beattheheat.asia/living-knowledge/faisalabad-rooftop-nights/",
+      "markdown": "https://beattheheat.asia/living-knowledge/faisalabad-rooftop-nights/index.md",
+      "updated": "2026-10-01"
+    },
+    {
       "url": "https://beattheheat.asia/living-knowledge/family/animal-shelter/",
       "markdown": "https://beattheheat.asia/living-knowledge/family/animal-shelter/index.md",
       "updated": "2026-11-29"
+    },
+    {
+      "url": "https://beattheheat.asia/living-knowledge/family/catching-breeze/",
+      "markdown": "https://beattheheat.asia/living-knowledge/family/catching-breeze/index.md",
+      "updated": "2026-10-01"
     },
     {
       "url": "https://beattheheat.asia/living-knowledge/family/cool-sleeping/",
@@ -820,6 +835,11 @@
       "updated": "2026-11-29"
     },
     {
+      "url": "https://beattheheat.asia/living-knowledge/homestead-shade-chakaria/",
+      "markdown": "https://beattheheat.asia/living-knowledge/homestead-shade-chakaria/index.md",
+      "updated": "2026-10-01"
+    },
+    {
       "url": "https://beattheheat.asia/living-knowledge/infant-feeding-heat/",
       "markdown": "https://beattheheat.asia/living-knowledge/infant-feeding-heat/index.md",
       "updated": "2026-11-29"
@@ -828,6 +848,11 @@
       "url": "https://beattheheat.asia/living-knowledge/jaffna-courtyard/",
       "markdown": "https://beattheheat.asia/living-knowledge/jaffna-courtyard/index.md",
       "updated": "2026-11-29"
+    },
+    {
+      "url": "https://beattheheat.asia/living-knowledge/karachi-lemonade-lassi/",
+      "markdown": "https://beattheheat.asia/living-knowledge/karachi-lemonade-lassi/index.md",
+      "updated": "2026-10-01"
     },
     {
       "url": "https://beattheheat.asia/living-knowledge/kutcha-roofs/",
@@ -850,6 +875,11 @@
       "updated": "2026-11-29"
     },
     {
+      "url": "https://beattheheat.asia/living-knowledge/lk-dryzone-water/",
+      "markdown": "https://beattheheat.asia/living-knowledge/lk-dryzone-water/index.md",
+      "updated": "2026-10-01"
+    },
+    {
       "url": "https://beattheheat.asia/living-knowledge/loose-cotton-clothing/",
       "markdown": "https://beattheheat.asia/living-knowledge/loose-cotton-clothing/index.md",
       "updated": "2026-11-29"
@@ -868,6 +898,11 @@
       "url": "https://beattheheat.asia/living-knowledge/neighbour-warnings/",
       "markdown": "https://beattheheat.asia/living-knowledge/neighbour-warnings/index.md",
       "updated": "2026-11-29"
+    },
+    {
+      "url": "https://beattheheat.asia/living-knowledge/nepal-worker-shade/",
+      "markdown": "https://beattheheat.asia/living-knowledge/nepal-worker-shade/index.md",
+      "updated": "2026-10-01"
     },
     {
       "url": "https://beattheheat.asia/living-knowledge/plan-homemade-drinks/",
@@ -895,9 +930,19 @@
       "updated": "2026-11-29"
     },
     {
+      "url": "https://beattheheat.asia/living-knowledge/rickshaw-wet-towels/",
+      "markdown": "https://beattheheat.asia/living-knowledge/rickshaw-wet-towels/index.md",
+      "updated": "2026-10-01"
+    },
+    {
       "url": "https://beattheheat.asia/living-knowledge/simalungun-house/",
       "markdown": "https://beattheheat.asia/living-knowledge/simalungun-house/index.md",
       "updated": "2026-11-29"
+    },
+    {
+      "url": "https://beattheheat.asia/living-knowledge/sindh-vernacular-retrofit/",
+      "markdown": "https://beattheheat.asia/living-knowledge/sindh-vernacular-retrofit/index.md",
+      "updated": "2026-10-01"
     },
     {
       "url": "https://beattheheat.asia/living-knowledge/site-water-shade/",
@@ -935,6 +980,11 @@
       "updated": "2026-11-29"
     },
     {
+      "url": "https://beattheheat.asia/living-knowledge/terai-farm-hours/",
+      "markdown": "https://beattheheat.asia/living-knowledge/terai-farm-hours/index.md",
+      "updated": "2026-10-01"
+    },
+    {
       "url": "https://beattheheat.asia/living-knowledge/trees-shade/",
       "markdown": "https://beattheheat.asia/living-knowledge/trees-shade/index.md",
       "updated": "2026-11-29"
@@ -948,6 +998,11 @@
       "url": "https://beattheheat.asia/living-knowledge/village-ponds/",
       "markdown": "https://beattheheat.asia/living-knowledge/village-ponds/index.md",
       "updated": "2026-11-29"
+    },
+    {
+      "url": "https://beattheheat.asia/living-knowledge/west-open-karachi/",
+      "markdown": "https://beattheheat.asia/living-knowledge/west-open-karachi/index.md",
+      "updated": "2026-10-01"
     },
     {
       "url": "https://beattheheat.asia/living-knowledge/wet-jute-bottle/",
@@ -1482,7 +1537,7 @@
     {
       "url": "https://beattheheat.asia/signals/",
       "markdown": "https://beattheheat.asia/signals/index.md",
-      "updated": "2026-11-28"
+      "updated": "2026-11-29"
     },
     {
       "url": "https://beattheheat.asia/signals/all/",

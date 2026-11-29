@@ -3,6 +3,3750 @@
   "hash": "8f7caeca0429bc3f",
   "changed": "2026-10-01"
  },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/": {
+  "hash": "e4bac9beeb79d2bd",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/.agents/skills/stick-scene/site/": {
+  "hash": "8f7caeca0429bc3f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/a-city-under-strain/": {
+  "hash": "d5658f8b69d51edf",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/a-night-in-the-heat/": {
+  "hash": "4268392086a1313b",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/a-week-in-the-heat/": {
+  "hash": "9baf836a18286243",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/act/": {
+  "hash": "9d5d3f687036c74f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/actions/": {
+  "hash": "f44be080e851db35",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/approach/": {
+  "hash": "e89e4d4a4230d3af",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/atlas/": {
+  "hash": "4de8675d65ddeb61",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/brand/": {
+  "hash": "3c3a1e9879105d67",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/briefs/": {
+  "hash": "bda291fed3d1631c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/briefs/heat-mothers-children-minds/": {
+  "hash": "81f185f1492d0eed",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/briefs/heat-ready-social-security/": {
+  "hash": "06d7bf5ae037e35d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/build/": {
+  "hash": "01880e0755477fe1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/care-through-heat/": {
+  "hash": "aac92709fcfea294",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cite/": {
+  "hash": "fa1f831229497194",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/": {
+  "hash": "a191029dfc475f30",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/ahmedabad/": {
+  "hash": "ffaa3da116338953",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/ahmedabad/who-is-doing-what/": {
+  "hash": "6133e6193875922d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/bangkok/": {
+  "hash": "ceb31e8ecdeffaa9",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/bengaluru/": {
+  "hash": "e66fa1da48c0e1fb",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/bengaluru/who-is-doing-what/": {
+  "hash": "abccbdb49169143d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/bhubaneswar/": {
+  "hash": "e3288e8047e892d8",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/bhubaneswar/who-is-doing-what/": {
+  "hash": "37f07db4c69106e8",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/chattogram/": {
+  "hash": "75d3edb4d8cca626",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/chennai/": {
+  "hash": "79febc6cfd05ce6a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/chennai/who-is-doing-what/": {
+  "hash": "24fd20860463787c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/chiangmai/": {
+  "hash": "bce5c8e1fac6515e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/colombo/": {
+  "hash": "2e3ba79da5b8ac43",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/delhi/": {
+  "hash": "1400f6af0294ee92",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/delhi/who-is-doing-what/": {
+  "hash": "74d1b058ade3148c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/dhaka/": {
+  "hash": "1b9e5ba80333dcfe",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/dhaka/who-is-doing-what/": {
+  "hash": "2054f20f07ca8275",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/hanoi/": {
+  "hash": "c4376d388e751356",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/hochiminh/": {
+  "hash": "1cb5130d838fc6f2",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/hyderabad/": {
+  "hash": "66307e634bb170fe",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/hyderabad/who-is-doing-what/": {
+  "hash": "624076f7400de946",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/jakarta/": {
+  "hash": "46e605eecc7ad502",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/kathmandu/": {
+  "hash": "a9de44db16e363aa",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/kathmandu/who-is-doing-what/": {
+  "hash": "019ae0cb620bc65c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/kolkata/": {
+  "hash": "c4a091e43ce8b500",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/kolkata/who-is-doing-what/": {
+  "hash": "d0c2d283be56f2ce",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/manila/": {
+  "hash": "8140ef07d0d1d71c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/mumbai/": {
+  "hash": "4ce6f813556d047f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/mumbai/who-is-doing-what/": {
+  "hash": "3a2adcf9fa5a33b1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/phnompenh/": {
+  "hash": "795ab85f5675ecd3",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/quezoncity/": {
+  "hash": "b875d06354215859",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/singapore/": {
+  "hash": "c90ca5cb06a4ca4c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cities/surabaya/": {
+  "hash": "b39339b411442d98",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cooling-options/": {
+  "hash": "c68d0ac6e9a65b3e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/corrections/": {
+  "hash": "d65cc0c273912c1c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/cotton-and-heat/": {
+  "hash": "750fa5d42b332098",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/countries/": {
+  "hash": "4615f69c6d000321",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/countries/bangladesh/": {
+  "hash": "24087ee252382e3c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/countries/india/": {
+  "hash": "31280cedc1231b73",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/countries/indonesia/": {
+  "hash": "83298bae85aed431",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/countries/nepal/": {
+  "hash": "64e7cda5401f8750",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/countries/philippines/": {
+  "hash": "0a28c8840a633834",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/countries/sri-lanka/": {
+  "hash": "1e9f4ad60e39e7ec",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/countries/thailand/": {
+  "hash": "d1668c24e42655a1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/el-nino-and-cities/": {
+  "hash": "5ad221fddcac42cd",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/el-nino/": {
+  "hash": "6e13ed4a95198eb4",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/evidence-map/": {
+  "hash": "e88bc52d06c90706",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/evidence/": {
+  "hash": "d2ecedfb1580cad5",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/factory-heat/": {
+  "hash": "6fe1691bd0ad423d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/factory-heat/worksheet/": {
+  "hash": "0b6d8f6faa6b8005",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/finance/": {
+  "hash": "2efdcb132fa3ae81",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/for-ai/": {
+  "hash": "a6a5409ea855bd72",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/fund/": {
+  "hash": "c9607ef71b8287cb",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/glossary/": {
+  "hash": "2d8c19f27a4d3421",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/growing/": {
+  "hash": "c390dc5efa9e9571",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/guide/": {
+  "hash": "2c7d2aacf77f240a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-assembly/": {
+  "hash": "65b3e0206629cf73",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-economy/": {
+  "hash": "d9436e062bb52fc6",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-economy/businesses/": {
+  "hash": "168b1829f5f93bec",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-economy/conditions/": {
+  "hash": "5f1f6897c3ec2fb4",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-economy/flows/": {
+  "hash": "0bdb01e2940dd510",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-economy/money/": {
+  "hash": "33cb2cac1cca7293",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-economy/money/careers/": {
+  "hash": "d8d416871eca6f84",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-economy/money/opportunities/": {
+  "hash": "1487d188ab4eebcb",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-economy/opportunities/": {
+  "hash": "f9a53a6ce5a84676",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-futures/": {
+  "hash": "b3f8d1f357b60d04",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-health-and-equity/": {
+  "hash": "d35cee442d70dec7",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-network/": {
+  "hash": "68da891f18432e88",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/": {
+  "hash": "f31c4175f95cf6f5",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/artpark_heat_forecast/": {
+  "hash": "8d46263f038fb21c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/asmc_enso/": {
+  "hash": "b943b753b0db2074",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/asmc_so/": {
+  "hash": "d06baf9a2ddd4c94",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/bmd/": {
+  "hash": "c68a37a836632ce4",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/bom_enso/": {
+  "hash": "7569c7fb354e7570",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/cbe/": {
+  "hash": "710986eb10c075f5",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/cckp/": {
+  "hash": "121d7db927f32ab3",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/ceew/": {
+  "hash": "efdb3d3a3222ab88",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/chirts_era5/": {
+  "hash": "b36a7adc080c4166",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/cs_build/": {
+  "hash": "ea02ee431a18510c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/cs_enso_worksheet/": {
+  "hash": "ce71ce16cd31db22",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/cs_finance/": {
+  "hash": "c9619800f2f60d48",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/cs_intersections/": {
+  "hash": "de5e5f8765981a53",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/cs_plan/": {
+  "hash": "f9cf0de6d559a7f7",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/cstep_deft/": {
+  "hash": "87e46ec9a98538be",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/dhm/": {
+  "hash": "09859bf44c7f5f43",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/edge/": {
+  "hash": "69f4dbcf0e36abae",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/era5/": {
+  "hash": "cc5c2a8afeb30f02",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/ghhin/": {
+  "hash": "834048960f47fff9",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/heatwatch_apartment_charter/": {
+  "hash": "2bf1f99674371345",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/imd/": {
+  "hash": "62b829a131994446",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/imd_enso/": {
+  "hash": "840ac1844aedfc7a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/imd_erf/": {
+  "hash": "61519e5a9cb53e5b",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/niosh/": {
+  "hash": "b513fd4643bda32e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/noaa_enso/": {
+  "hash": "9b4ea35c52d9f23f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/sg/": {
+  "hash": "b627333cd8485a64",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/solweig/": {
+  "hash": "1be8edd92ae3cef8",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/thinkhazard/": {
+  "hash": "ff9581574d1d2313",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/who_hhap/": {
+  "hash": "0f2675cf4000ac75",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/who_work/": {
+  "hash": "01e64d6cdcff2686",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/wmo_gscu/": {
+  "hash": "5b8166a31030f820",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heat-tools/workheat/": {
+  "hash": "244a98c239e57002",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/heatwaves/": {
+  "hash": "014ae145818bfb4c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/home-is-also-the-workplace/": {
+  "hash": "8a2bf3c9b7946c00",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/how-heat-became-visible/": {
+  "hash": "416b6b10abc6ea04",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/how-heat-is-reported/": {
+  "hash": "57834719e20bec00",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/intersections/": {
+  "hash": "2d222df3304f5eb8",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/join/": {
+  "hash": "150465899076b4c9",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/lancet-countdown-2026/": {
+  "hash": "0e3be158cef5d91a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/live-through-a-heatwave/": {
+  "hash": "016adb89e70d5894",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/": {
+  "hash": "333be505aaef7444",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/air-well-terrace/": {
+  "hash": "c8ed898778532c03",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/brickfield-rest/": {
+  "hash": "6266893db61b6859",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/chalivendram/": {
+  "hash": "fbb043c4036eb522",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/churu/": {
+  "hash": "04cc4621b6795932",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/compare/": {
+  "hash": "7b026dd02979ef12",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/conditions/": {
+  "hash": "d13b7ed350e11bfe",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/cooking-timing/": {
+  "hash": "bd8e3a07a68e8aba",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/courtyards-lanes/": {
+  "hash": "6d264a0b3fb3de90",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/coverage/": {
+  "hash": "f575c2e243922e7a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/double-height-mud-house/": {
+  "hash": "856d625b65b8120b",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/family/animal-shelter/": {
+  "hash": "73c5365acadf6f0e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/family/cool-sleeping/": {
+  "hash": "b11b21e5e1762c61",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/family/courtyards-air-wells/": {
+  "hash": "e7dbfa7d7a99ef46",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/family/earth-lime-thatch/": {
+  "hash": "70997804cbd0b7fe",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/family/evaporative-cooling/": {
+  "hash": "3e6384d2fbaabb62",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/family/home-remedies/": {
+  "hash": "489ff790d2d6e421",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/family/infant-feeding/": {
+  "hash": "f6e21a4790dcc9ad",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/family/keeping-hydrated/": {
+  "hash": "647490fb08e86fda",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/family/light-clothing/": {
+  "hash": "25a3f82968ec6c57",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/family/local-warning/": {
+  "hash": "06567d4c45b6a59d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/family/raised-houses/": {
+  "hash": "edfa5009b774b84a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/family/rest-breaks/": {
+  "hash": "33372c14c5685a9c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/family/seasonal-food/": {
+  "hash": "cce47264c1eaa9da",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/family/shared-shade/": {
+  "hash": "9f22cea2f45f43e5",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/family/shared-water/": {
+  "hash": "f6c2dadf735943ff",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/family/shifting-time/": {
+  "hash": "1e0ecf3c206b25c5",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/fit/": {
+  "hash": "36f2319fa81b67b9",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/floor-wetting/": {
+  "hash": "b2d9fa3eee58300f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/for/builders/": {
+  "hash": "56ca678f3e102ae1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/for/community/": {
+  "hash": "0f22f4a8116d125a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/for/employers/": {
+  "hash": "34dcfb914fdff35f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/for/funders/": {
+  "hash": "75c068ee6c6b042a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/for/health/": {
+  "hash": "7ad052a28b19d307",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/for/local/": {
+  "hash": "f33592541205250f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/for/research/": {
+  "hash": "a1290deb0bb221ea",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/for/schools/": {
+  "hash": "96777ae4bed916dd",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/for/state/": {
+  "hash": "f1eaca93779b277c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/home-remedies/": {
+  "hash": "7dc94243a0a2d213",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/infant-feeding-heat/": {
+  "hash": "a64274d1522f4928",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/jaffna-courtyard/": {
+  "hash": "9f6d9471a5128473",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/kutcha-roofs/": {
+  "hash": "932a6899c1a11b98",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/lime-coating/": {
+  "hash": "3f6f409b0ead0e7c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/livestock-pot-water/": {
+  "hash": "8f900e06eabd755d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/livestock-sheds/": {
+  "hash": "92a14a0cc677a53d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/loose-cotton-clothing/": {
+  "hash": "a9df9c0d3ef24c03",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/matka/": {
+  "hash": "9ce988fa7101407a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/method/": {
+  "hash": "41ba773876019547",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/neighbour-warnings/": {
+  "hash": "1638d0ea0c08aa6c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/plan-homemade-drinks/": {
+  "hash": "29a61d0c2d996aa1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/plan-light-roofs/": {
+  "hash": "dadb8b9547860ed6",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/public-water/": {
+  "hash": "14a1b169203c05b3",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/rajasthani-garments/": {
+  "hash": "2d7cd502b774da87",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/rest-breaks/": {
+  "hash": "b6bf3f3d41cdcc9c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/simalungun-house/": {
+  "hash": "e31b92e1dc48d2c0",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/site-water-shade/": {
+  "hash": "2ff202b9aef80df7",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/sleeping-cool/": {
+  "hash": "551ecb3ef18bcc90",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/stilt-house/": {
+  "hash": "a06469776ce8265f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/straw-roofs/": {
+  "hash": "0aa3ec8110b99bcb",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/street-shade/": {
+  "hash": "0cbee9fd25d19770",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/summer-foods/": {
+  "hash": "df1823ed0786dcb1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/summer-meat-avoidance/": {
+  "hash": "6bdba4e244c7b20e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/trees-shade/": {
+  "hash": "5ade9cec85cd2a17",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/village-alert-group/": {
+  "hash": "85c052171c746480",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/village-ponds/": {
+  "hash": "5d3d13b050bbbf11",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/wet-jute-bottle/": {
+  "hash": "7a9344d477567148",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/wet-screens/": {
+  "hash": "5b2a5cb2429d8645",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/work-timing/": {
+  "hash": "48c42939fc391948",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/living-knowledge/work-water-bottles/": {
+  "hash": "fc737a67f24a5633",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/loops/": {
+  "hash": "26ea5cfdf69e3614",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/market-heat/": {
+  "hash": "092d01dd065aaf2c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/market-heat/worksheet/": {
+  "hash": "3088a11f60b89a9a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/news/": {
+  "hash": "09af98243a415b6c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/": {
+  "hash": "1477caa3bd93cccb",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/car-clasp-associate-india/": {
+  "hash": "3af76a5b8a37b84c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/car-hghi-burke-climate-2027/": {
+  "hash": "b35ee44fb7296af2",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/car-nrdcin-admin-assistant-2026/": {
+  "hash": "48b7c4127e882f13",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/car-nrdcin-cehsc-analyst-2026/": {
+  "hash": "a0bbb3c324804c82",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/car-nrdcin-cehsc-senior-analyst-2026/": {
+  "hash": "bb6dd195deb41ad1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/car-nrdcin-climate-resilience-assoc-2026/": {
+  "hash": "b13edd9fc859e705",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/car-nrdcin-director-program-2026/": {
+  "hash": "947d91756a22aa35",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/car-nus-hrpc-programme-manager/": {
+  "hash": "41c10287d00f0a75",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/car-nus-microclimate-ra-33562/": {
+  "hash": "d8df30fc53ddf514",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/car-nus-microclimate-rf/": {
+  "hash": "2e34387c83dec7df",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/car-nus-thermal-sensing-engineer/": {
+  "hash": "68d7fdf7c6db6548",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/car-nus-urban-climate-postdoc/": {
+  "hash": "5f9fcf49f87b1e86",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/car-nus-ylls-assistant-professor/": {
+  "hash": "87a3d0e55923ff4e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/car-selco-architect-be-health/": {
+  "hash": "e463793d2aac8c71",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/car-selco-pm-disaster-climate/": {
+  "hash": "59f0c94af491c9fa",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/car-unep-scccs-mel-287469/": {
+  "hash": "6f2f5ead51f97859",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/car-unep-urban-heat-expert-287135/": {
+  "hash": "fd3818b68c575b0c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/car-who-heat-aq-consultant-2026/": {
+  "hash": "b5a38741b8f5742a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/coverage/": {
+  "hash": "4ee6c590b8b7205c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/opp-cool-bth-eoi/": {
+  "hash": "64dac302902e4273",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/opp-gcc-nexa-lighthouse-2026/": {
+  "hash": "f3c74f39c8a78c8f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/opp-gcf-readiness-2027/": {
+  "hash": "2edbd2512a1d0a3a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/opp-ghhinsea-heritage-practices-2026/": {
+  "hash": "5e5b7a032ed66bc9",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/opp-global-eba-small-2026/": {
+  "hash": "8aaee66479f5b6c5",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/opp-grp-2026/": {
+  "hash": "1128a2577373c9ba",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/opp-he-envhlth-02-2027/": {
+  "hash": "3d34a0329c8c5395",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/opp-iki-medium-2026/": {
+  "hash": "19301a4f75bd9c06",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/opp-iki-small-2026/": {
+  "hash": "973bb5ed95b1a095",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/opp-ilo-th-heat-review-2026/": {
+  "hash": "c6661c130f0e6805",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/opp-undp-ind-heatsmart-2026/": {
+  "hash": "5cf440311b47aedf",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/opportunities/opp-unicef-climate-health-2026/": {
+  "hash": "bb6694797c760952",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/paths/": {
+  "hash": "df19ea438bbf729f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/paths/city/": {
+  "hash": "61dc5dcec29861f2",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/paths/community/": {
+  "hash": "e128884ae82d0456",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/paths/employer/": {
+  "hash": "cc0748e7a3b7dce9",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/paths/funder/": {
+  "hash": "719df66c891e59a9",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/paths/health/": {
+  "hash": "7515e4902dde7982",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/paths/national/": {
+  "hash": "379ba510621de57d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/paths/research/": {
+  "hash": "865a68e9a478e87e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/paying-for-protection/": {
+  "hash": "c6379610056b2947",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/paying-when-heat-strikes/": {
+  "hash": "1e04bab979f6fa91",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/plan/": {
+  "hash": "ace6e598f160f23f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/practical-actions/": {
+  "hash": "d73f2f27d5ad1c91",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/practical/": {
+  "hash": "aa2e75dc265fb5c9",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/": {
+  "hash": "200b6613e0960ec4",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/actions-clinics/": {
+  "hash": "64a1a6d9f8131216",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/actions-homes/": {
+  "hash": "374bb6a91071de05",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/actions-neighbourhoods/": {
+  "hash": "03ed6c12f758f869",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/actions-schools/": {
+  "hash": "f069a3e4bda5bf8a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/actions-summer/": {
+  "hash": "8ea6e03fdb6aa04d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/actions-work-2/": {
+  "hash": "fbc2161fb1050ed7",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/actions-work/": {
+  "hash": "bfdc02bcfa341a1e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/city-ahmedabad/": {
+  "hash": "80167a251d8b0284",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/city-bangkok/": {
+  "hash": "84fef46249ae7b42",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/city-bengaluru/": {
+  "hash": "fb6fc491b6820385",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/city-bhubaneswar/": {
+  "hash": "43e9e40c34fb3d0c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/city-chattogram/": {
+  "hash": "d661bc59e834832c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/city-chennai/": {
+  "hash": "13a997966e3971a1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/city-chiangmai/": {
+  "hash": "40b33f5992f10251",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/city-colombo/": {
+  "hash": "a9918e2e6ab5c640",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/city-delhi/": {
+  "hash": "481dc690a39dd785",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/city-dhaka/": {
+  "hash": "dbcb636e0b03d6ab",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/city-hanoi/": {
+  "hash": "02db67ab2f82d9f3",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/city-hochiminh/": {
+  "hash": "e0389f969e1aad50",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/city-hyderabad/": {
+  "hash": "1367fe8b8b0bb18c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/city-jakarta/": {
+  "hash": "5d259ebe7d093120",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/city-kathmandu/": {
+  "hash": "fade0d18e6e1abd0",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/city-kolkata/": {
+  "hash": "b6874c621c55ce3a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/city-manila/": {
+  "hash": "765b5bfbce01dd3a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/city-mumbai/": {
+  "hash": "3b8c7deaea52d506",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/city-phnompenh/": {
+  "hash": "438a3827d5dadb5e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/city-quezoncity/": {
+  "hash": "ed921c80fb976cca",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/city-singapore/": {
+  "hash": "7cd364a586d5e2e2",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/city-surabaya/": {
+  "hash": "0906f9ec0f4d1bc7",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/community-workshop-guide/": {
+  "hash": "4d9dadd04980ebb3",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/cooling-dry/": {
+  "hash": "9628c880129d449d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/cooling-flood/": {
+  "hash": "b1adaca28d63cf17",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/cooling-homes/": {
+  "hash": "8342ca94e20333ec",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/cooling-markets/": {
+  "hash": "a39859696a7fef74",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/cooling-schools/": {
+  "hash": "ff8a56785fe8a01f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/cooling-system/": {
+  "hash": "c5e14a57207d0ee0",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/cooling-waiting/": {
+  "hash": "af7e013f32f0322c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/cooling-work/": {
+  "hash": "0aca9596238a5542",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/dry-and-humid-heat/": {
+  "hash": "1f8a0e8de99a0afe",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/el-nino-briefing/": {
+  "hash": "c57afd0fbfdccb22",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/el-nino-worksheet/": {
+  "hash": "10b347301b8ede4d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/four-heats/": {
+  "hash": "8c00e2bcc849e1d2",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/heatwaves/": {
+  "hash": "6737d992dcf5ad68",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/paying-for-protection/": {
+  "hash": "09cd0b04a2a465fd",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/weather-work-person/": {
+  "hash": "55a2b62df3428854",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/print/workshop-guide/": {
+  "hash": "5cc1a141d0bfcf50",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/privacy/": {
+  "hash": "891301fe21fbfc07",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/resources/": {
+  "hash": "a08671d2bf20c1da",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/resources/heat-action-plans/": {
+  "hash": "250a1973f8e8aced",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/resources/heat-action-plans/india/": {
+  "hash": "a174ccee6d73a533",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/rest-without-losing-income/": {
+  "hash": "3a56ed2671257af1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/shared-heat/": {
+  "hash": "26b9450abb59d932",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/signals/": {
+  "hash": "70aeaa9312f819ec",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/signals/all/": {
+  "hash": "0d0ef389a74839cc",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/social-protection/": {
+  "hash": "e98f3467dfa14b44",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/solutions/": {
+  "hash": "dac543546f83f7c8",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/sources/": {
+  "hash": "37a5a5dab39d1626",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/the-web/": {
+  "hash": "578f06d48766f726",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/together/": {
+  "hash": "75f693b786ade955",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/understand/": {
+  "hash": "30d669c79e9a10b0",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/use-with-ai/": {
+  "hash": "b1b604513cefb53b",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/wet-bulb-wall/": {
+  "hash": "b6276487eac2f821",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/whats-new/": {
+  "hash": "6ee7336145141810",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/whats-new/2026-10/": {
+  "hash": "07177ea8d4c3e2d1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/whats-new/2026-11/": {
+  "hash": "7f36c1197d16c3fd",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/who-holds-it/": {
+  "hash": "33ea9693a73dbe1c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/who-is-at-risk/": {
+  "hash": "6add55ebac6fdd5a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-a95d0ee992604e0af/worked-plans/": {
+  "hash": "3caaffced38d7305",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/": {
+  "hash": "e4bac9beeb79d2bd",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/.agents/skills/stick-scene/site/": {
+  "hash": "8f7caeca0429bc3f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/a-city-under-strain/": {
+  "hash": "d5658f8b69d51edf",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/a-night-in-the-heat/": {
+  "hash": "4268392086a1313b",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/a-week-in-the-heat/": {
+  "hash": "9baf836a18286243",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/act/": {
+  "hash": "9d5d3f687036c74f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/actions/": {
+  "hash": "f44be080e851db35",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/approach/": {
+  "hash": "e89e4d4a4230d3af",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/atlas/": {
+  "hash": "4de8675d65ddeb61",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/brand/": {
+  "hash": "3c3a1e9879105d67",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/briefs/": {
+  "hash": "bda291fed3d1631c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/briefs/heat-mothers-children-minds/": {
+  "hash": "81f185f1492d0eed",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/briefs/heat-ready-social-security/": {
+  "hash": "06d7bf5ae037e35d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/build/": {
+  "hash": "01880e0755477fe1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/care-through-heat/": {
+  "hash": "aac92709fcfea294",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cite/": {
+  "hash": "fa1f831229497194",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/": {
+  "hash": "a191029dfc475f30",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/ahmedabad/": {
+  "hash": "ffaa3da116338953",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/ahmedabad/who-is-doing-what/": {
+  "hash": "6133e6193875922d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/bangkok/": {
+  "hash": "ceb31e8ecdeffaa9",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/bengaluru/": {
+  "hash": "e66fa1da48c0e1fb",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/bengaluru/who-is-doing-what/": {
+  "hash": "abccbdb49169143d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/bhubaneswar/": {
+  "hash": "e3288e8047e892d8",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/bhubaneswar/who-is-doing-what/": {
+  "hash": "37f07db4c69106e8",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/chattogram/": {
+  "hash": "75d3edb4d8cca626",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/chennai/": {
+  "hash": "79febc6cfd05ce6a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/chennai/who-is-doing-what/": {
+  "hash": "24fd20860463787c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/chiangmai/": {
+  "hash": "bce5c8e1fac6515e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/colombo/": {
+  "hash": "2e3ba79da5b8ac43",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/delhi/": {
+  "hash": "1400f6af0294ee92",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/delhi/who-is-doing-what/": {
+  "hash": "74d1b058ade3148c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/dhaka/": {
+  "hash": "1b9e5ba80333dcfe",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/dhaka/who-is-doing-what/": {
+  "hash": "2054f20f07ca8275",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/hanoi/": {
+  "hash": "c4376d388e751356",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/hochiminh/": {
+  "hash": "1cb5130d838fc6f2",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/hyderabad/": {
+  "hash": "66307e634bb170fe",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/hyderabad/who-is-doing-what/": {
+  "hash": "624076f7400de946",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/jakarta/": {
+  "hash": "46e605eecc7ad502",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/kathmandu/": {
+  "hash": "a9de44db16e363aa",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/kathmandu/who-is-doing-what/": {
+  "hash": "019ae0cb620bc65c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/kolkata/": {
+  "hash": "c4a091e43ce8b500",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/kolkata/who-is-doing-what/": {
+  "hash": "d0c2d283be56f2ce",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/manila/": {
+  "hash": "8140ef07d0d1d71c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/mumbai/": {
+  "hash": "4ce6f813556d047f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/mumbai/who-is-doing-what/": {
+  "hash": "3a2adcf9fa5a33b1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/phnompenh/": {
+  "hash": "795ab85f5675ecd3",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/quezoncity/": {
+  "hash": "b875d06354215859",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/singapore/": {
+  "hash": "c90ca5cb06a4ca4c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cities/surabaya/": {
+  "hash": "b39339b411442d98",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cooling-options/": {
+  "hash": "c68d0ac6e9a65b3e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/corrections/": {
+  "hash": "d65cc0c273912c1c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/cotton-and-heat/": {
+  "hash": "750fa5d42b332098",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/countries/": {
+  "hash": "4615f69c6d000321",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/countries/bangladesh/": {
+  "hash": "24087ee252382e3c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/countries/india/": {
+  "hash": "31280cedc1231b73",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/countries/indonesia/": {
+  "hash": "83298bae85aed431",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/countries/nepal/": {
+  "hash": "64e7cda5401f8750",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/countries/philippines/": {
+  "hash": "0a28c8840a633834",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/countries/sri-lanka/": {
+  "hash": "1e9f4ad60e39e7ec",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/countries/thailand/": {
+  "hash": "d1668c24e42655a1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/el-nino-and-cities/": {
+  "hash": "5ad221fddcac42cd",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/el-nino/": {
+  "hash": "6e13ed4a95198eb4",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/evidence-map/": {
+  "hash": "e88bc52d06c90706",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/evidence/": {
+  "hash": "d2ecedfb1580cad5",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/factory-heat/": {
+  "hash": "6fe1691bd0ad423d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/factory-heat/worksheet/": {
+  "hash": "0b6d8f6faa6b8005",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/finance/": {
+  "hash": "2efdcb132fa3ae81",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/for-ai/": {
+  "hash": "a6a5409ea855bd72",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/fund/": {
+  "hash": "c9607ef71b8287cb",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/glossary/": {
+  "hash": "2d8c19f27a4d3421",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/growing/": {
+  "hash": "c390dc5efa9e9571",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/guide/": {
+  "hash": "2c7d2aacf77f240a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-assembly/": {
+  "hash": "65b3e0206629cf73",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-economy/": {
+  "hash": "d9436e062bb52fc6",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-economy/businesses/": {
+  "hash": "168b1829f5f93bec",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-economy/conditions/": {
+  "hash": "5f1f6897c3ec2fb4",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-economy/flows/": {
+  "hash": "0bdb01e2940dd510",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-economy/money/": {
+  "hash": "33cb2cac1cca7293",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-economy/money/careers/": {
+  "hash": "d8d416871eca6f84",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-economy/money/opportunities/": {
+  "hash": "1487d188ab4eebcb",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-economy/opportunities/": {
+  "hash": "f9a53a6ce5a84676",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-futures/": {
+  "hash": "b3f8d1f357b60d04",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-health-and-equity/": {
+  "hash": "d35cee442d70dec7",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-network/": {
+  "hash": "68da891f18432e88",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/": {
+  "hash": "f31c4175f95cf6f5",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/artpark_heat_forecast/": {
+  "hash": "8d46263f038fb21c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/asmc_enso/": {
+  "hash": "b943b753b0db2074",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/asmc_so/": {
+  "hash": "d06baf9a2ddd4c94",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/bmd/": {
+  "hash": "c68a37a836632ce4",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/bom_enso/": {
+  "hash": "7569c7fb354e7570",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/cbe/": {
+  "hash": "710986eb10c075f5",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/cckp/": {
+  "hash": "121d7db927f32ab3",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/ceew/": {
+  "hash": "efdb3d3a3222ab88",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/chirts_era5/": {
+  "hash": "b36a7adc080c4166",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/cs_build/": {
+  "hash": "ea02ee431a18510c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/cs_enso_worksheet/": {
+  "hash": "ce71ce16cd31db22",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/cs_finance/": {
+  "hash": "c9619800f2f60d48",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/cs_intersections/": {
+  "hash": "de5e5f8765981a53",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/cs_plan/": {
+  "hash": "f9cf0de6d559a7f7",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/cstep_deft/": {
+  "hash": "87e46ec9a98538be",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/dhm/": {
+  "hash": "09859bf44c7f5f43",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/edge/": {
+  "hash": "69f4dbcf0e36abae",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/era5/": {
+  "hash": "cc5c2a8afeb30f02",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/ghhin/": {
+  "hash": "834048960f47fff9",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/heatwatch_apartment_charter/": {
+  "hash": "2bf1f99674371345",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/imd/": {
+  "hash": "62b829a131994446",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/imd_enso/": {
+  "hash": "840ac1844aedfc7a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/imd_erf/": {
+  "hash": "61519e5a9cb53e5b",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/niosh/": {
+  "hash": "b513fd4643bda32e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/noaa_enso/": {
+  "hash": "9b4ea35c52d9f23f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/sg/": {
+  "hash": "b627333cd8485a64",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/solweig/": {
+  "hash": "1be8edd92ae3cef8",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/thinkhazard/": {
+  "hash": "ff9581574d1d2313",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/who_hhap/": {
+  "hash": "0f2675cf4000ac75",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/who_work/": {
+  "hash": "01e64d6cdcff2686",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/wmo_gscu/": {
+  "hash": "5b8166a31030f820",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heat-tools/workheat/": {
+  "hash": "244a98c239e57002",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/heatwaves/": {
+  "hash": "014ae145818bfb4c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/home-is-also-the-workplace/": {
+  "hash": "8a2bf3c9b7946c00",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/how-heat-became-visible/": {
+  "hash": "416b6b10abc6ea04",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/how-heat-is-reported/": {
+  "hash": "57834719e20bec00",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/intersections/": {
+  "hash": "2d222df3304f5eb8",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/join/": {
+  "hash": "150465899076b4c9",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/lancet-countdown-2026/": {
+  "hash": "0e3be158cef5d91a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/live-through-a-heatwave/": {
+  "hash": "016adb89e70d5894",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/": {
+  "hash": "333be505aaef7444",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/air-well-terrace/": {
+  "hash": "c8ed898778532c03",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/brickfield-rest/": {
+  "hash": "6266893db61b6859",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/chalivendram/": {
+  "hash": "fbb043c4036eb522",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/churu/": {
+  "hash": "04cc4621b6795932",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/compare/": {
+  "hash": "7b026dd02979ef12",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/conditions/": {
+  "hash": "d13b7ed350e11bfe",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/cooking-timing/": {
+  "hash": "bd8e3a07a68e8aba",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/courtyards-lanes/": {
+  "hash": "6d264a0b3fb3de90",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/coverage/": {
+  "hash": "f575c2e243922e7a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/double-height-mud-house/": {
+  "hash": "856d625b65b8120b",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/family/animal-shelter/": {
+  "hash": "73c5365acadf6f0e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/family/cool-sleeping/": {
+  "hash": "b11b21e5e1762c61",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/family/courtyards-air-wells/": {
+  "hash": "e7dbfa7d7a99ef46",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/family/earth-lime-thatch/": {
+  "hash": "70997804cbd0b7fe",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/family/evaporative-cooling/": {
+  "hash": "3e6384d2fbaabb62",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/family/home-remedies/": {
+  "hash": "489ff790d2d6e421",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/family/infant-feeding/": {
+  "hash": "f6e21a4790dcc9ad",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/family/keeping-hydrated/": {
+  "hash": "647490fb08e86fda",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/family/light-clothing/": {
+  "hash": "25a3f82968ec6c57",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/family/local-warning/": {
+  "hash": "06567d4c45b6a59d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/family/raised-houses/": {
+  "hash": "edfa5009b774b84a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/family/rest-breaks/": {
+  "hash": "33372c14c5685a9c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/family/seasonal-food/": {
+  "hash": "cce47264c1eaa9da",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/family/shared-shade/": {
+  "hash": "9f22cea2f45f43e5",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/family/shared-water/": {
+  "hash": "f6c2dadf735943ff",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/family/shifting-time/": {
+  "hash": "1e0ecf3c206b25c5",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/fit/": {
+  "hash": "36f2319fa81b67b9",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/floor-wetting/": {
+  "hash": "b2d9fa3eee58300f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/for/builders/": {
+  "hash": "56ca678f3e102ae1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/for/community/": {
+  "hash": "0f22f4a8116d125a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/for/employers/": {
+  "hash": "34dcfb914fdff35f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/for/funders/": {
+  "hash": "75c068ee6c6b042a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/for/health/": {
+  "hash": "7ad052a28b19d307",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/for/local/": {
+  "hash": "f33592541205250f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/for/research/": {
+  "hash": "a1290deb0bb221ea",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/for/schools/": {
+  "hash": "96777ae4bed916dd",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/for/state/": {
+  "hash": "f1eaca93779b277c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/home-remedies/": {
+  "hash": "7dc94243a0a2d213",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/infant-feeding-heat/": {
+  "hash": "a64274d1522f4928",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/jaffna-courtyard/": {
+  "hash": "9f6d9471a5128473",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/kutcha-roofs/": {
+  "hash": "932a6899c1a11b98",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/lime-coating/": {
+  "hash": "3f6f409b0ead0e7c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/livestock-pot-water/": {
+  "hash": "8f900e06eabd755d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/livestock-sheds/": {
+  "hash": "92a14a0cc677a53d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/loose-cotton-clothing/": {
+  "hash": "a9df9c0d3ef24c03",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/matka/": {
+  "hash": "9ce988fa7101407a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/method/": {
+  "hash": "41ba773876019547",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/neighbour-warnings/": {
+  "hash": "1638d0ea0c08aa6c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/plan-homemade-drinks/": {
+  "hash": "29a61d0c2d996aa1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/plan-light-roofs/": {
+  "hash": "dadb8b9547860ed6",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/public-water/": {
+  "hash": "14a1b169203c05b3",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/rajasthani-garments/": {
+  "hash": "2d7cd502b774da87",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/rest-breaks/": {
+  "hash": "b6bf3f3d41cdcc9c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/simalungun-house/": {
+  "hash": "e31b92e1dc48d2c0",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/site-water-shade/": {
+  "hash": "2ff202b9aef80df7",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/sleeping-cool/": {
+  "hash": "551ecb3ef18bcc90",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/stilt-house/": {
+  "hash": "a06469776ce8265f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/straw-roofs/": {
+  "hash": "0aa3ec8110b99bcb",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/street-shade/": {
+  "hash": "0cbee9fd25d19770",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/summer-foods/": {
+  "hash": "df1823ed0786dcb1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/summer-meat-avoidance/": {
+  "hash": "6bdba4e244c7b20e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/trees-shade/": {
+  "hash": "5ade9cec85cd2a17",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/village-alert-group/": {
+  "hash": "85c052171c746480",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/village-ponds/": {
+  "hash": "5d3d13b050bbbf11",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/wet-jute-bottle/": {
+  "hash": "7a9344d477567148",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/wet-screens/": {
+  "hash": "5b2a5cb2429d8645",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/work-timing/": {
+  "hash": "48c42939fc391948",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/living-knowledge/work-water-bottles/": {
+  "hash": "fc737a67f24a5633",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/loops/": {
+  "hash": "26ea5cfdf69e3614",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/market-heat/": {
+  "hash": "092d01dd065aaf2c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/market-heat/worksheet/": {
+  "hash": "3088a11f60b89a9a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/news/": {
+  "hash": "09af98243a415b6c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/": {
+  "hash": "1477caa3bd93cccb",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/car-clasp-associate-india/": {
+  "hash": "3af76a5b8a37b84c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/car-hghi-burke-climate-2027/": {
+  "hash": "b35ee44fb7296af2",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/car-nrdcin-admin-assistant-2026/": {
+  "hash": "48b7c4127e882f13",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/car-nrdcin-cehsc-analyst-2026/": {
+  "hash": "a0bbb3c324804c82",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/car-nrdcin-cehsc-senior-analyst-2026/": {
+  "hash": "bb6dd195deb41ad1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/car-nrdcin-climate-resilience-assoc-2026/": {
+  "hash": "b13edd9fc859e705",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/car-nrdcin-director-program-2026/": {
+  "hash": "947d91756a22aa35",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/car-nus-hrpc-programme-manager/": {
+  "hash": "41c10287d00f0a75",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/car-nus-microclimate-ra-33562/": {
+  "hash": "d8df30fc53ddf514",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/car-nus-microclimate-rf/": {
+  "hash": "2e34387c83dec7df",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/car-nus-thermal-sensing-engineer/": {
+  "hash": "68d7fdf7c6db6548",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/car-nus-urban-climate-postdoc/": {
+  "hash": "5f9fcf49f87b1e86",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/car-nus-ylls-assistant-professor/": {
+  "hash": "87a3d0e55923ff4e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/car-selco-architect-be-health/": {
+  "hash": "e463793d2aac8c71",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/car-selco-pm-disaster-climate/": {
+  "hash": "59f0c94af491c9fa",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/car-unep-scccs-mel-287469/": {
+  "hash": "6f2f5ead51f97859",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/car-unep-urban-heat-expert-287135/": {
+  "hash": "fd3818b68c575b0c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/car-who-heat-aq-consultant-2026/": {
+  "hash": "b5a38741b8f5742a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/coverage/": {
+  "hash": "4ee6c590b8b7205c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/opp-cool-bth-eoi/": {
+  "hash": "64dac302902e4273",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/opp-gcc-nexa-lighthouse-2026/": {
+  "hash": "f3c74f39c8a78c8f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/opp-gcf-readiness-2027/": {
+  "hash": "2edbd2512a1d0a3a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/opp-ghhinsea-heritage-practices-2026/": {
+  "hash": "5e5b7a032ed66bc9",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/opp-global-eba-small-2026/": {
+  "hash": "8aaee66479f5b6c5",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/opp-grp-2026/": {
+  "hash": "1128a2577373c9ba",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/opp-he-envhlth-02-2027/": {
+  "hash": "3d34a0329c8c5395",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/opp-iki-medium-2026/": {
+  "hash": "19301a4f75bd9c06",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/opp-iki-small-2026/": {
+  "hash": "973bb5ed95b1a095",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/opp-ilo-th-heat-review-2026/": {
+  "hash": "c6661c130f0e6805",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/opp-undp-ind-heatsmart-2026/": {
+  "hash": "5cf440311b47aedf",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/opportunities/opp-unicef-climate-health-2026/": {
+  "hash": "bb6694797c760952",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/paths/": {
+  "hash": "df19ea438bbf729f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/paths/city/": {
+  "hash": "61dc5dcec29861f2",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/paths/community/": {
+  "hash": "e128884ae82d0456",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/paths/employer/": {
+  "hash": "cc0748e7a3b7dce9",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/paths/funder/": {
+  "hash": "719df66c891e59a9",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/paths/health/": {
+  "hash": "7515e4902dde7982",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/paths/national/": {
+  "hash": "379ba510621de57d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/paths/research/": {
+  "hash": "865a68e9a478e87e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/paying-for-protection/": {
+  "hash": "c6379610056b2947",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/paying-when-heat-strikes/": {
+  "hash": "1e04bab979f6fa91",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/plan/": {
+  "hash": "ace6e598f160f23f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/practical-actions/": {
+  "hash": "d73f2f27d5ad1c91",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/practical/": {
+  "hash": "aa2e75dc265fb5c9",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/": {
+  "hash": "200b6613e0960ec4",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/actions-clinics/": {
+  "hash": "64a1a6d9f8131216",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/actions-homes/": {
+  "hash": "374bb6a91071de05",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/actions-neighbourhoods/": {
+  "hash": "03ed6c12f758f869",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/actions-schools/": {
+  "hash": "f069a3e4bda5bf8a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/actions-summer/": {
+  "hash": "8ea6e03fdb6aa04d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/actions-work-2/": {
+  "hash": "fbc2161fb1050ed7",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/actions-work/": {
+  "hash": "bfdc02bcfa341a1e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/city-ahmedabad/": {
+  "hash": "80167a251d8b0284",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/city-bangkok/": {
+  "hash": "84fef46249ae7b42",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/city-bengaluru/": {
+  "hash": "fb6fc491b6820385",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/city-bhubaneswar/": {
+  "hash": "43e9e40c34fb3d0c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/city-chattogram/": {
+  "hash": "d661bc59e834832c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/city-chennai/": {
+  "hash": "13a997966e3971a1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/city-chiangmai/": {
+  "hash": "40b33f5992f10251",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/city-colombo/": {
+  "hash": "a9918e2e6ab5c640",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/city-delhi/": {
+  "hash": "481dc690a39dd785",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/city-dhaka/": {
+  "hash": "dbcb636e0b03d6ab",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/city-hanoi/": {
+  "hash": "02db67ab2f82d9f3",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/city-hochiminh/": {
+  "hash": "e0389f969e1aad50",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/city-hyderabad/": {
+  "hash": "1367fe8b8b0bb18c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/city-jakarta/": {
+  "hash": "5d259ebe7d093120",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/city-kathmandu/": {
+  "hash": "fade0d18e6e1abd0",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/city-kolkata/": {
+  "hash": "b6874c621c55ce3a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/city-manila/": {
+  "hash": "765b5bfbce01dd3a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/city-mumbai/": {
+  "hash": "3b8c7deaea52d506",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/city-phnompenh/": {
+  "hash": "438a3827d5dadb5e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/city-quezoncity/": {
+  "hash": "ed921c80fb976cca",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/city-singapore/": {
+  "hash": "7cd364a586d5e2e2",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/city-surabaya/": {
+  "hash": "0906f9ec0f4d1bc7",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/community-workshop-guide/": {
+  "hash": "4d9dadd04980ebb3",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/cooling-dry/": {
+  "hash": "9628c880129d449d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/cooling-flood/": {
+  "hash": "b1adaca28d63cf17",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/cooling-homes/": {
+  "hash": "8342ca94e20333ec",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/cooling-markets/": {
+  "hash": "a39859696a7fef74",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/cooling-schools/": {
+  "hash": "ff8a56785fe8a01f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/cooling-system/": {
+  "hash": "c5e14a57207d0ee0",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/cooling-waiting/": {
+  "hash": "af7e013f32f0322c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/cooling-work/": {
+  "hash": "0aca9596238a5542",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/dry-and-humid-heat/": {
+  "hash": "1f8a0e8de99a0afe",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/el-nino-briefing/": {
+  "hash": "c57afd0fbfdccb22",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/el-nino-worksheet/": {
+  "hash": "10b347301b8ede4d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/four-heats/": {
+  "hash": "8c00e2bcc849e1d2",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/heatwaves/": {
+  "hash": "6737d992dcf5ad68",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/paying-for-protection/": {
+  "hash": "09cd0b04a2a465fd",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/weather-work-person/": {
+  "hash": "55a2b62df3428854",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/print/workshop-guide/": {
+  "hash": "5cc1a141d0bfcf50",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/privacy/": {
+  "hash": "891301fe21fbfc07",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/resources/": {
+  "hash": "a08671d2bf20c1da",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/resources/heat-action-plans/": {
+  "hash": "250a1973f8e8aced",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/resources/heat-action-plans/india/": {
+  "hash": "a174ccee6d73a533",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/rest-without-losing-income/": {
+  "hash": "3a56ed2671257af1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/shared-heat/": {
+  "hash": "26b9450abb59d932",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/signals/": {
+  "hash": "70aeaa9312f819ec",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/signals/all/": {
+  "hash": "0d0ef389a74839cc",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/social-protection/": {
+  "hash": "e98f3467dfa14b44",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/solutions/": {
+  "hash": "dac543546f83f7c8",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/sources/": {
+  "hash": "37a5a5dab39d1626",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/the-web/": {
+  "hash": "578f06d48766f726",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/together/": {
+  "hash": "75f693b786ade955",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/understand/": {
+  "hash": "30d669c79e9a10b0",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/use-with-ai/": {
+  "hash": "b1b604513cefb53b",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/wet-bulb-wall/": {
+  "hash": "b6276487eac2f821",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/whats-new/": {
+  "hash": "6ee7336145141810",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/whats-new/2026-10/": {
+  "hash": "07177ea8d4c3e2d1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/whats-new/2026-11/": {
+  "hash": "7f36c1197d16c3fd",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/who-holds-it/": {
+  "hash": "33ea9693a73dbe1c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/who-is-at-risk/": {
+  "hash": "6add55ebac6fdd5a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ab3ba6c51ecb2bcaa/worked-plans/": {
+  "hash": "3caaffced38d7305",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/": {
+  "hash": "e4bac9beeb79d2bd",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/.agents/skills/stick-scene/site/": {
+  "hash": "8f7caeca0429bc3f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/a-city-under-strain/": {
+  "hash": "d5658f8b69d51edf",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/a-night-in-the-heat/": {
+  "hash": "4268392086a1313b",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/a-week-in-the-heat/": {
+  "hash": "9baf836a18286243",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/act/": {
+  "hash": "9d5d3f687036c74f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/actions/": {
+  "hash": "f44be080e851db35",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/approach/": {
+  "hash": "e89e4d4a4230d3af",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/atlas/": {
+  "hash": "4de8675d65ddeb61",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/brand/": {
+  "hash": "3c3a1e9879105d67",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/briefs/": {
+  "hash": "bda291fed3d1631c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/briefs/heat-mothers-children-minds/": {
+  "hash": "81f185f1492d0eed",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/briefs/heat-ready-social-security/": {
+  "hash": "06d7bf5ae037e35d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/build/": {
+  "hash": "01880e0755477fe1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/care-through-heat/": {
+  "hash": "aac92709fcfea294",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cite/": {
+  "hash": "fa1f831229497194",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/": {
+  "hash": "a191029dfc475f30",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/ahmedabad/": {
+  "hash": "ffaa3da116338953",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/ahmedabad/who-is-doing-what/": {
+  "hash": "6133e6193875922d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/bangkok/": {
+  "hash": "ceb31e8ecdeffaa9",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/bengaluru/": {
+  "hash": "e66fa1da48c0e1fb",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/bengaluru/who-is-doing-what/": {
+  "hash": "abccbdb49169143d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/bhubaneswar/": {
+  "hash": "e3288e8047e892d8",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/bhubaneswar/who-is-doing-what/": {
+  "hash": "37f07db4c69106e8",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/chattogram/": {
+  "hash": "75d3edb4d8cca626",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/chennai/": {
+  "hash": "79febc6cfd05ce6a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/chennai/who-is-doing-what/": {
+  "hash": "24fd20860463787c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/chiangmai/": {
+  "hash": "bce5c8e1fac6515e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/colombo/": {
+  "hash": "2e3ba79da5b8ac43",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/delhi/": {
+  "hash": "1400f6af0294ee92",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/delhi/who-is-doing-what/": {
+  "hash": "74d1b058ade3148c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/dhaka/": {
+  "hash": "1b9e5ba80333dcfe",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/dhaka/who-is-doing-what/": {
+  "hash": "2054f20f07ca8275",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/hanoi/": {
+  "hash": "c4376d388e751356",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/hochiminh/": {
+  "hash": "1cb5130d838fc6f2",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/hyderabad/": {
+  "hash": "66307e634bb170fe",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/hyderabad/who-is-doing-what/": {
+  "hash": "624076f7400de946",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/jakarta/": {
+  "hash": "46e605eecc7ad502",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/kathmandu/": {
+  "hash": "a9de44db16e363aa",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/kathmandu/who-is-doing-what/": {
+  "hash": "019ae0cb620bc65c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/kolkata/": {
+  "hash": "c4a091e43ce8b500",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/kolkata/who-is-doing-what/": {
+  "hash": "d0c2d283be56f2ce",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/manila/": {
+  "hash": "8140ef07d0d1d71c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/mumbai/": {
+  "hash": "4ce6f813556d047f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/mumbai/who-is-doing-what/": {
+  "hash": "3a2adcf9fa5a33b1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/phnompenh/": {
+  "hash": "795ab85f5675ecd3",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/quezoncity/": {
+  "hash": "b875d06354215859",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/singapore/": {
+  "hash": "c90ca5cb06a4ca4c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cities/surabaya/": {
+  "hash": "b39339b411442d98",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cooling-options/": {
+  "hash": "c68d0ac6e9a65b3e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/corrections/": {
+  "hash": "d65cc0c273912c1c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/cotton-and-heat/": {
+  "hash": "750fa5d42b332098",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/countries/": {
+  "hash": "4615f69c6d000321",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/countries/bangladesh/": {
+  "hash": "24087ee252382e3c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/countries/india/": {
+  "hash": "31280cedc1231b73",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/countries/indonesia/": {
+  "hash": "83298bae85aed431",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/countries/nepal/": {
+  "hash": "64e7cda5401f8750",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/countries/philippines/": {
+  "hash": "0a28c8840a633834",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/countries/sri-lanka/": {
+  "hash": "1e9f4ad60e39e7ec",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/countries/thailand/": {
+  "hash": "d1668c24e42655a1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/el-nino-and-cities/": {
+  "hash": "5ad221fddcac42cd",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/el-nino/": {
+  "hash": "6e13ed4a95198eb4",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/evidence-map/": {
+  "hash": "e88bc52d06c90706",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/evidence/": {
+  "hash": "d2ecedfb1580cad5",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/factory-heat/": {
+  "hash": "6fe1691bd0ad423d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/factory-heat/worksheet/": {
+  "hash": "0b6d8f6faa6b8005",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/finance/": {
+  "hash": "2efdcb132fa3ae81",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/for-ai/": {
+  "hash": "a6a5409ea855bd72",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/fund/": {
+  "hash": "c9607ef71b8287cb",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/glossary/": {
+  "hash": "2d8c19f27a4d3421",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/growing/": {
+  "hash": "c390dc5efa9e9571",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/guide/": {
+  "hash": "2c7d2aacf77f240a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-assembly/": {
+  "hash": "65b3e0206629cf73",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-economy/": {
+  "hash": "d9436e062bb52fc6",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-economy/businesses/": {
+  "hash": "168b1829f5f93bec",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-economy/conditions/": {
+  "hash": "5f1f6897c3ec2fb4",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-economy/flows/": {
+  "hash": "0bdb01e2940dd510",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-economy/money/": {
+  "hash": "33cb2cac1cca7293",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-economy/money/careers/": {
+  "hash": "d8d416871eca6f84",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-economy/money/opportunities/": {
+  "hash": "1487d188ab4eebcb",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-economy/opportunities/": {
+  "hash": "f9a53a6ce5a84676",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-futures/": {
+  "hash": "b3f8d1f357b60d04",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-health-and-equity/": {
+  "hash": "d35cee442d70dec7",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-network/": {
+  "hash": "68da891f18432e88",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/": {
+  "hash": "f31c4175f95cf6f5",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/artpark_heat_forecast/": {
+  "hash": "8d46263f038fb21c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/asmc_enso/": {
+  "hash": "b943b753b0db2074",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/asmc_so/": {
+  "hash": "d06baf9a2ddd4c94",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/bmd/": {
+  "hash": "c68a37a836632ce4",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/bom_enso/": {
+  "hash": "7569c7fb354e7570",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/cbe/": {
+  "hash": "710986eb10c075f5",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/cckp/": {
+  "hash": "121d7db927f32ab3",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/ceew/": {
+  "hash": "efdb3d3a3222ab88",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/chirts_era5/": {
+  "hash": "b36a7adc080c4166",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/cs_build/": {
+  "hash": "ea02ee431a18510c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/cs_enso_worksheet/": {
+  "hash": "ce71ce16cd31db22",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/cs_finance/": {
+  "hash": "c9619800f2f60d48",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/cs_intersections/": {
+  "hash": "de5e5f8765981a53",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/cs_plan/": {
+  "hash": "f9cf0de6d559a7f7",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/cstep_deft/": {
+  "hash": "87e46ec9a98538be",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/dhm/": {
+  "hash": "09859bf44c7f5f43",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/edge/": {
+  "hash": "69f4dbcf0e36abae",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/era5/": {
+  "hash": "cc5c2a8afeb30f02",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/ghhin/": {
+  "hash": "834048960f47fff9",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/heatwatch_apartment_charter/": {
+  "hash": "2bf1f99674371345",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/imd/": {
+  "hash": "62b829a131994446",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/imd_enso/": {
+  "hash": "840ac1844aedfc7a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/imd_erf/": {
+  "hash": "61519e5a9cb53e5b",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/niosh/": {
+  "hash": "b513fd4643bda32e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/noaa_enso/": {
+  "hash": "9b4ea35c52d9f23f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/sg/": {
+  "hash": "b627333cd8485a64",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/solweig/": {
+  "hash": "1be8edd92ae3cef8",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/thinkhazard/": {
+  "hash": "ff9581574d1d2313",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/who_hhap/": {
+  "hash": "0f2675cf4000ac75",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/who_work/": {
+  "hash": "01e64d6cdcff2686",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/wmo_gscu/": {
+  "hash": "5b8166a31030f820",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heat-tools/workheat/": {
+  "hash": "244a98c239e57002",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/heatwaves/": {
+  "hash": "014ae145818bfb4c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/home-is-also-the-workplace/": {
+  "hash": "8a2bf3c9b7946c00",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/how-heat-became-visible/": {
+  "hash": "416b6b10abc6ea04",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/how-heat-is-reported/": {
+  "hash": "57834719e20bec00",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/intersections/": {
+  "hash": "2d222df3304f5eb8",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/join/": {
+  "hash": "150465899076b4c9",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/lancet-countdown-2026/": {
+  "hash": "0e3be158cef5d91a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/live-through-a-heatwave/": {
+  "hash": "016adb89e70d5894",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/": {
+  "hash": "333be505aaef7444",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/air-well-terrace/": {
+  "hash": "c8ed898778532c03",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/brickfield-rest/": {
+  "hash": "6266893db61b6859",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/chalivendram/": {
+  "hash": "fbb043c4036eb522",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/churu/": {
+  "hash": "04cc4621b6795932",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/compare/": {
+  "hash": "7b026dd02979ef12",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/conditions/": {
+  "hash": "d13b7ed350e11bfe",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/cooking-timing/": {
+  "hash": "bd8e3a07a68e8aba",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/courtyards-lanes/": {
+  "hash": "6d264a0b3fb3de90",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/coverage/": {
+  "hash": "f575c2e243922e7a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/double-height-mud-house/": {
+  "hash": "856d625b65b8120b",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/family/animal-shelter/": {
+  "hash": "73c5365acadf6f0e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/family/cool-sleeping/": {
+  "hash": "b11b21e5e1762c61",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/family/courtyards-air-wells/": {
+  "hash": "e7dbfa7d7a99ef46",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/family/earth-lime-thatch/": {
+  "hash": "70997804cbd0b7fe",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/family/evaporative-cooling/": {
+  "hash": "3e6384d2fbaabb62",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/family/home-remedies/": {
+  "hash": "489ff790d2d6e421",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/family/infant-feeding/": {
+  "hash": "f6e21a4790dcc9ad",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/family/keeping-hydrated/": {
+  "hash": "647490fb08e86fda",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/family/light-clothing/": {
+  "hash": "25a3f82968ec6c57",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/family/local-warning/": {
+  "hash": "06567d4c45b6a59d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/family/raised-houses/": {
+  "hash": "edfa5009b774b84a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/family/rest-breaks/": {
+  "hash": "33372c14c5685a9c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/family/seasonal-food/": {
+  "hash": "cce47264c1eaa9da",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/family/shared-shade/": {
+  "hash": "9f22cea2f45f43e5",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/family/shared-water/": {
+  "hash": "f6c2dadf735943ff",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/family/shifting-time/": {
+  "hash": "1e0ecf3c206b25c5",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/fit/": {
+  "hash": "36f2319fa81b67b9",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/floor-wetting/": {
+  "hash": "b2d9fa3eee58300f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/for/builders/": {
+  "hash": "56ca678f3e102ae1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/for/community/": {
+  "hash": "0f22f4a8116d125a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/for/employers/": {
+  "hash": "34dcfb914fdff35f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/for/funders/": {
+  "hash": "75c068ee6c6b042a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/for/health/": {
+  "hash": "7ad052a28b19d307",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/for/local/": {
+  "hash": "f33592541205250f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/for/research/": {
+  "hash": "a1290deb0bb221ea",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/for/schools/": {
+  "hash": "96777ae4bed916dd",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/for/state/": {
+  "hash": "f1eaca93779b277c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/home-remedies/": {
+  "hash": "7dc94243a0a2d213",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/infant-feeding-heat/": {
+  "hash": "a64274d1522f4928",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/jaffna-courtyard/": {
+  "hash": "9f6d9471a5128473",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/kutcha-roofs/": {
+  "hash": "932a6899c1a11b98",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/lime-coating/": {
+  "hash": "3f6f409b0ead0e7c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/livestock-pot-water/": {
+  "hash": "8f900e06eabd755d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/livestock-sheds/": {
+  "hash": "92a14a0cc677a53d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/loose-cotton-clothing/": {
+  "hash": "a9df9c0d3ef24c03",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/matka/": {
+  "hash": "9ce988fa7101407a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/method/": {
+  "hash": "41ba773876019547",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/neighbour-warnings/": {
+  "hash": "1638d0ea0c08aa6c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/plan-homemade-drinks/": {
+  "hash": "29a61d0c2d996aa1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/plan-light-roofs/": {
+  "hash": "dadb8b9547860ed6",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/public-water/": {
+  "hash": "14a1b169203c05b3",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/rajasthani-garments/": {
+  "hash": "2d7cd502b774da87",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/rest-breaks/": {
+  "hash": "b6bf3f3d41cdcc9c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/simalungun-house/": {
+  "hash": "e31b92e1dc48d2c0",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/site-water-shade/": {
+  "hash": "2ff202b9aef80df7",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/sleeping-cool/": {
+  "hash": "551ecb3ef18bcc90",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/stilt-house/": {
+  "hash": "a06469776ce8265f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/straw-roofs/": {
+  "hash": "0aa3ec8110b99bcb",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/street-shade/": {
+  "hash": "0cbee9fd25d19770",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/summer-foods/": {
+  "hash": "df1823ed0786dcb1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/summer-meat-avoidance/": {
+  "hash": "6bdba4e244c7b20e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/trees-shade/": {
+  "hash": "5ade9cec85cd2a17",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/village-alert-group/": {
+  "hash": "85c052171c746480",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/village-ponds/": {
+  "hash": "5d3d13b050bbbf11",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/wet-jute-bottle/": {
+  "hash": "7a9344d477567148",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/wet-screens/": {
+  "hash": "5b2a5cb2429d8645",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/work-timing/": {
+  "hash": "48c42939fc391948",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/living-knowledge/work-water-bottles/": {
+  "hash": "fc737a67f24a5633",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/loops/": {
+  "hash": "26ea5cfdf69e3614",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/market-heat/": {
+  "hash": "092d01dd065aaf2c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/market-heat/worksheet/": {
+  "hash": "3088a11f60b89a9a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/news/": {
+  "hash": "09af98243a415b6c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/": {
+  "hash": "1477caa3bd93cccb",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/car-clasp-associate-india/": {
+  "hash": "3af76a5b8a37b84c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/car-hghi-burke-climate-2027/": {
+  "hash": "b35ee44fb7296af2",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/car-nrdcin-admin-assistant-2026/": {
+  "hash": "48b7c4127e882f13",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/car-nrdcin-cehsc-analyst-2026/": {
+  "hash": "a0bbb3c324804c82",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/car-nrdcin-cehsc-senior-analyst-2026/": {
+  "hash": "bb6dd195deb41ad1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/car-nrdcin-climate-resilience-assoc-2026/": {
+  "hash": "b13edd9fc859e705",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/car-nrdcin-director-program-2026/": {
+  "hash": "947d91756a22aa35",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/car-nus-hrpc-programme-manager/": {
+  "hash": "41c10287d00f0a75",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/car-nus-microclimate-ra-33562/": {
+  "hash": "d8df30fc53ddf514",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/car-nus-microclimate-rf/": {
+  "hash": "2e34387c83dec7df",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/car-nus-thermal-sensing-engineer/": {
+  "hash": "68d7fdf7c6db6548",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/car-nus-urban-climate-postdoc/": {
+  "hash": "5f9fcf49f87b1e86",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/car-nus-ylls-assistant-professor/": {
+  "hash": "87a3d0e55923ff4e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/car-selco-architect-be-health/": {
+  "hash": "e463793d2aac8c71",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/car-selco-pm-disaster-climate/": {
+  "hash": "59f0c94af491c9fa",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/car-unep-scccs-mel-287469/": {
+  "hash": "6f2f5ead51f97859",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/car-unep-urban-heat-expert-287135/": {
+  "hash": "fd3818b68c575b0c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/car-who-heat-aq-consultant-2026/": {
+  "hash": "b5a38741b8f5742a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/coverage/": {
+  "hash": "4ee6c590b8b7205c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/opp-cool-bth-eoi/": {
+  "hash": "64dac302902e4273",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/opp-gcc-nexa-lighthouse-2026/": {
+  "hash": "f3c74f39c8a78c8f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/opp-gcf-readiness-2027/": {
+  "hash": "2edbd2512a1d0a3a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/opp-ghhinsea-heritage-practices-2026/": {
+  "hash": "5e5b7a032ed66bc9",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/opp-global-eba-small-2026/": {
+  "hash": "8aaee66479f5b6c5",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/opp-grp-2026/": {
+  "hash": "1128a2577373c9ba",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/opp-he-envhlth-02-2027/": {
+  "hash": "3d34a0329c8c5395",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/opp-iki-medium-2026/": {
+  "hash": "19301a4f75bd9c06",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/opp-iki-small-2026/": {
+  "hash": "973bb5ed95b1a095",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/opp-ilo-th-heat-review-2026/": {
+  "hash": "c6661c130f0e6805",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/opp-undp-ind-heatsmart-2026/": {
+  "hash": "5cf440311b47aedf",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/opportunities/opp-unicef-climate-health-2026/": {
+  "hash": "bb6694797c760952",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/paths/": {
+  "hash": "df19ea438bbf729f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/paths/city/": {
+  "hash": "61dc5dcec29861f2",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/paths/community/": {
+  "hash": "e128884ae82d0456",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/paths/employer/": {
+  "hash": "cc0748e7a3b7dce9",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/paths/funder/": {
+  "hash": "719df66c891e59a9",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/paths/health/": {
+  "hash": "7515e4902dde7982",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/paths/national/": {
+  "hash": "379ba510621de57d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/paths/research/": {
+  "hash": "865a68e9a478e87e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/paying-for-protection/": {
+  "hash": "c6379610056b2947",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/paying-when-heat-strikes/": {
+  "hash": "1e04bab979f6fa91",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/plan/": {
+  "hash": "ace6e598f160f23f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/practical-actions/": {
+  "hash": "d73f2f27d5ad1c91",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/practical/": {
+  "hash": "aa2e75dc265fb5c9",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/": {
+  "hash": "200b6613e0960ec4",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/actions-clinics/": {
+  "hash": "64a1a6d9f8131216",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/actions-homes/": {
+  "hash": "374bb6a91071de05",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/actions-neighbourhoods/": {
+  "hash": "03ed6c12f758f869",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/actions-schools/": {
+  "hash": "f069a3e4bda5bf8a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/actions-summer/": {
+  "hash": "8ea6e03fdb6aa04d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/actions-work-2/": {
+  "hash": "fbc2161fb1050ed7",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/actions-work/": {
+  "hash": "bfdc02bcfa341a1e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/city-ahmedabad/": {
+  "hash": "80167a251d8b0284",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/city-bangkok/": {
+  "hash": "84fef46249ae7b42",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/city-bengaluru/": {
+  "hash": "fb6fc491b6820385",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/city-bhubaneswar/": {
+  "hash": "43e9e40c34fb3d0c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/city-chattogram/": {
+  "hash": "d661bc59e834832c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/city-chennai/": {
+  "hash": "13a997966e3971a1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/city-chiangmai/": {
+  "hash": "40b33f5992f10251",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/city-colombo/": {
+  "hash": "a9918e2e6ab5c640",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/city-delhi/": {
+  "hash": "481dc690a39dd785",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/city-dhaka/": {
+  "hash": "dbcb636e0b03d6ab",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/city-hanoi/": {
+  "hash": "02db67ab2f82d9f3",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/city-hochiminh/": {
+  "hash": "e0389f969e1aad50",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/city-hyderabad/": {
+  "hash": "1367fe8b8b0bb18c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/city-jakarta/": {
+  "hash": "5d259ebe7d093120",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/city-kathmandu/": {
+  "hash": "fade0d18e6e1abd0",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/city-kolkata/": {
+  "hash": "b6874c621c55ce3a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/city-manila/": {
+  "hash": "765b5bfbce01dd3a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/city-mumbai/": {
+  "hash": "3b8c7deaea52d506",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/city-phnompenh/": {
+  "hash": "438a3827d5dadb5e",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/city-quezoncity/": {
+  "hash": "ed921c80fb976cca",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/city-singapore/": {
+  "hash": "7cd364a586d5e2e2",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/city-surabaya/": {
+  "hash": "0906f9ec0f4d1bc7",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/community-workshop-guide/": {
+  "hash": "4d9dadd04980ebb3",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/cooling-dry/": {
+  "hash": "9628c880129d449d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/cooling-flood/": {
+  "hash": "b1adaca28d63cf17",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/cooling-homes/": {
+  "hash": "8342ca94e20333ec",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/cooling-markets/": {
+  "hash": "a39859696a7fef74",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/cooling-schools/": {
+  "hash": "ff8a56785fe8a01f",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/cooling-system/": {
+  "hash": "c5e14a57207d0ee0",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/cooling-waiting/": {
+  "hash": "af7e013f32f0322c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/cooling-work/": {
+  "hash": "0aca9596238a5542",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/dry-and-humid-heat/": {
+  "hash": "1f8a0e8de99a0afe",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/el-nino-briefing/": {
+  "hash": "c57afd0fbfdccb22",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/el-nino-worksheet/": {
+  "hash": "10b347301b8ede4d",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/four-heats/": {
+  "hash": "8c00e2bcc849e1d2",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/heatwaves/": {
+  "hash": "6737d992dcf5ad68",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/paying-for-protection/": {
+  "hash": "09cd0b04a2a465fd",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/weather-work-person/": {
+  "hash": "55a2b62df3428854",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/print/workshop-guide/": {
+  "hash": "5cc1a141d0bfcf50",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/privacy/": {
+  "hash": "891301fe21fbfc07",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/resources/": {
+  "hash": "a08671d2bf20c1da",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/resources/heat-action-plans/": {
+  "hash": "250a1973f8e8aced",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/resources/heat-action-plans/india/": {
+  "hash": "a174ccee6d73a533",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/rest-without-losing-income/": {
+  "hash": "3a56ed2671257af1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/shared-heat/": {
+  "hash": "26b9450abb59d932",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/signals/": {
+  "hash": "70aeaa9312f819ec",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/signals/all/": {
+  "hash": "0d0ef389a74839cc",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/social-protection/": {
+  "hash": "e98f3467dfa14b44",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/solutions/": {
+  "hash": "dac543546f83f7c8",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/sources/": {
+  "hash": "37a5a5dab39d1626",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/the-web/": {
+  "hash": "578f06d48766f726",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/together/": {
+  "hash": "75f693b786ade955",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/understand/": {
+  "hash": "30d669c79e9a10b0",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/use-with-ai/": {
+  "hash": "b1b604513cefb53b",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/wet-bulb-wall/": {
+  "hash": "b6276487eac2f821",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/whats-new/": {
+  "hash": "6ee7336145141810",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/whats-new/2026-10/": {
+  "hash": "07177ea8d4c3e2d1",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/whats-new/2026-11/": {
+  "hash": "7f36c1197d16c3fd",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/who-holds-it/": {
+  "hash": "33ea9693a73dbe1c",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/who-is-at-risk/": {
+  "hash": "6add55ebac6fdd5a",
+  "changed": "2026-10-01"
+ },
+ "/.claude/worktrees/agent-ad4f4fb8f0159e888/worked-plans/": {
+  "hash": "3caaffced38d7305",
+  "changed": "2026-10-01"
+ },
  "/.claude/worktrees/agent-af889b9b33e18a753/": {
   "hash": "e4bac9beeb79d2bd",
   "changed": "2026-10-01"
@@ -336,8 +4080,8 @@
   "changed": "2026-10-01"
  },
  "/.claude/worktrees/agent-af889b9b33e18a753/heat-network/": {
-  "hash": "3a6605ede36932e3",
-  "changed": "2026-10-01"
+  "hash": "68da891f18432e88",
+  "changed": "2026-11-29"
  },
  "/.claude/worktrees/agent-af889b9b33e18a753/heat-tools/": {
   "hash": "f31c4175f95cf6f5",
@@ -1184,8 +4928,8 @@
   "changed": "2026-10-01"
  },
  "/.claude/worktrees/agent-af889b9b33e18a753/signals/": {
-  "hash": "a457f339f8a3877e",
-  "changed": "2026-10-01"
+  "hash": "70aeaa9312f819ec",
+  "changed": "2026-11-29"
  },
  "/.claude/worktrees/agent-af889b9b33e18a753/signals/all/": {
   "hash": "0d0ef389a74839cc",
@@ -1268,8 +5012,8 @@
   "changed": "2026-11-28"
  },
  "/actions/": {
-  "hash": "f14dcb42e832893a",
-  "changed": "2026-11-28"
+  "hash": "2f5c8b587688fbb4",
+  "changed": "2026-11-29"
  },
  "/approach/": {
   "hash": "e89e4d4a4230d3af",
@@ -1524,16 +5268,16 @@
   "changed": "2026-11-19"
  },
  "/growing/": {
-  "hash": "c390dc5efa9e9571",
-  "changed": "2026-11-28"
+  "hash": "618429e9a74cb91e",
+  "changed": "2026-11-29"
  },
  "/guide/": {
   "hash": "2c7d2aacf77f240a",
   "changed": "2026-11-26"
  },
  "/heat-assembly/": {
-  "hash": "65b3e0206629cf73",
-  "changed": "2026-11-28"
+  "hash": "b5c037ebd2eeb91d",
+  "changed": "2026-11-29"
  },
  "/heat-economy/": {
   "hash": "a84c70cf483dd687",
@@ -1576,8 +5320,8 @@
   "changed": "2026-10-01"
  },
  "/heat-network/": {
-  "hash": "210bd8915100869e",
-  "changed": "2026-11-28"
+  "hash": "56c2d38af78443e9",
+  "changed": "2026-11-29"
  },
  "/heat-tools/": {
   "hash": "f31c4175f95cf6f5",
@@ -1740,15 +5484,15 @@
   "changed": "2026-11-26"
  },
  "/live-through-a-heatwave/": {
-  "hash": "016adb89e70d5894",
-  "changed": "2026-11-28"
+  "hash": "783f4f2684b89e6f",
+  "changed": "2026-11-29"
  },
  "/living-knowledge/": {
-  "hash": "333be505aaef7444",
+  "hash": "7f20a27707ce9c4d",
   "changed": "2026-11-29"
  },
  "/living-knowledge/air-well-terrace/": {
-  "hash": "c8ed898778532c03",
+  "hash": "0dab911a5026fa35",
   "changed": "2026-11-29"
  },
  "/living-knowledge/brickfield-rest/": {
@@ -1763,12 +5507,16 @@
   "hash": "04cc4621b6795932",
   "changed": "2026-11-29"
  },
+ "/living-knowledge/colombo-lightwells-privacy/": {
+  "hash": "f76674a66065a6bd",
+  "changed": "2026-10-01"
+ },
  "/living-knowledge/compare/": {
   "hash": "7b026dd02979ef12",
   "changed": "2026-11-29"
  },
  "/living-knowledge/conditions/": {
-  "hash": "d13b7ed350e11bfe",
+  "hash": "7fd556dedc7e0f25",
   "changed": "2026-11-29"
  },
  "/living-knowledge/cooking-timing/": {
@@ -1780,23 +5528,31 @@
   "changed": "2026-11-29"
  },
  "/living-knowledge/coverage/": {
-  "hash": "f575c2e243922e7a",
+  "hash": "69fbe80d3387f314",
   "changed": "2026-11-29"
  },
  "/living-knowledge/double-height-mud-house/": {
-  "hash": "856d625b65b8120b",
+  "hash": "c33100be1ce856ad",
   "changed": "2026-11-29"
+ },
+ "/living-knowledge/faisalabad-rooftop-nights/": {
+  "hash": "9d36f3297dc5bf82",
+  "changed": "2026-10-01"
  },
  "/living-knowledge/family/animal-shelter/": {
   "hash": "73c5365acadf6f0e",
   "changed": "2026-11-29"
  },
+ "/living-knowledge/family/catching-breeze/": {
+  "hash": "454fb8b91c8107a5",
+  "changed": "2026-10-01"
+ },
  "/living-knowledge/family/cool-sleeping/": {
-  "hash": "b11b21e5e1762c61",
+  "hash": "561e128f5070d702",
   "changed": "2026-11-29"
  },
  "/living-knowledge/family/courtyards-air-wells/": {
-  "hash": "e7dbfa7d7a99ef46",
+  "hash": "aaf72f9daf217c9a",
   "changed": "2026-11-29"
  },
  "/living-knowledge/family/earth-lime-thatch/": {
@@ -1816,7 +5572,7 @@
   "changed": "2026-11-29"
  },
  "/living-knowledge/family/keeping-hydrated/": {
-  "hash": "647490fb08e86fda",
+  "hash": "e780bff5abfb9ee4",
   "changed": "2026-11-29"
  },
  "/living-knowledge/family/light-clothing/": {
@@ -1832,15 +5588,15 @@
   "changed": "2026-11-29"
  },
  "/living-knowledge/family/rest-breaks/": {
-  "hash": "33372c14c5685a9c",
+  "hash": "69393d7730389827",
   "changed": "2026-11-29"
  },
  "/living-knowledge/family/seasonal-food/": {
-  "hash": "cce47264c1eaa9da",
+  "hash": "eb59e73ad367a31c",
   "changed": "2026-11-29"
  },
  "/living-knowledge/family/shared-shade/": {
-  "hash": "9f22cea2f45f43e5",
+  "hash": "3d05c4f9b5d8e574",
   "changed": "2026-11-29"
  },
  "/living-knowledge/family/shared-water/": {
@@ -1848,7 +5604,7 @@
   "changed": "2026-11-29"
  },
  "/living-knowledge/family/shifting-time/": {
-  "hash": "1e0ecf3c206b25c5",
+  "hash": "8e338c244b525da0",
   "changed": "2026-11-29"
  },
  "/living-knowledge/fit/": {
@@ -1860,55 +5616,63 @@
   "changed": "2026-11-29"
  },
  "/living-knowledge/for/builders/": {
-  "hash": "56ca678f3e102ae1",
+  "hash": "ee74ea4e4cc687a6",
   "changed": "2026-11-29"
  },
  "/living-knowledge/for/community/": {
-  "hash": "0f22f4a8116d125a",
+  "hash": "ee7299d9e83d881f",
   "changed": "2026-11-29"
  },
  "/living-knowledge/for/employers/": {
-  "hash": "34dcfb914fdff35f",
+  "hash": "4cee779ba1696796",
   "changed": "2026-11-29"
  },
  "/living-knowledge/for/funders/": {
-  "hash": "75c068ee6c6b042a",
+  "hash": "1a0517b5c2b315b4",
   "changed": "2026-11-29"
  },
  "/living-knowledge/for/health/": {
-  "hash": "7ad052a28b19d307",
+  "hash": "b02f9c5c4173ac3e",
   "changed": "2026-11-29"
  },
  "/living-knowledge/for/local/": {
-  "hash": "f33592541205250f",
+  "hash": "d1a937ffa1b3b3a1",
   "changed": "2026-11-29"
  },
  "/living-knowledge/for/research/": {
-  "hash": "a1290deb0bb221ea",
+  "hash": "3ee51527d3a3e0f7",
   "changed": "2026-11-29"
  },
  "/living-knowledge/for/schools/": {
-  "hash": "96777ae4bed916dd",
+  "hash": "08bfa9af27ad5a1c",
   "changed": "2026-11-29"
  },
  "/living-knowledge/for/state/": {
-  "hash": "f1eaca93779b277c",
+  "hash": "928c6a94157db9f1",
   "changed": "2026-11-29"
  },
  "/living-knowledge/home-remedies/": {
-  "hash": "7dc94243a0a2d213",
+  "hash": "b5eeba26f607d003",
   "changed": "2026-11-29"
  },
+ "/living-knowledge/homestead-shade-chakaria/": {
+  "hash": "6d188d844425224e",
+  "changed": "2026-10-01"
+ },
  "/living-knowledge/infant-feeding-heat/": {
-  "hash": "a64274d1522f4928",
+  "hash": "1749de520500ae7d",
   "changed": "2026-11-29"
  },
  "/living-knowledge/jaffna-courtyard/": {
-  "hash": "9f6d9471a5128473",
+  "hash": "f0395cecca8d2de5",
   "changed": "2026-11-29"
  },
+ "/living-knowledge/karachi-lemonade-lassi/": {
+  "hash": "b46453d20c766791",
+  "changed": "2026-10-01"
+ },
  "/living-knowledge/kutcha-roofs/": {
-  "hash": "932a6899c1a11b98",
+  "hash": "93033e99aec88447",
   "changed": "2026-11-29"
  },
  "/living-knowledge/lime-coating/": {
@@ -1916,12 +5680,16 @@
   "changed": "2026-11-29"
  },
  "/living-knowledge/livestock-pot-water/": {
-  "hash": "8f900e06eabd755d",
+  "hash": "4cec5498f72b4426",
   "changed": "2026-11-29"
  },
  "/living-knowledge/livestock-sheds/": {
-  "hash": "92a14a0cc677a53d",
+  "hash": "bd54ec68e160f362",
   "changed": "2026-11-29"
+ },
+ "/living-knowledge/lk-dryzone-water/": {
+  "hash": "c1b9463345232af6",
+  "changed": "2026-10-01"
  },
  "/living-knowledge/loose-cotton-clothing/": {
   "hash": "a9df9c0d3ef24c03",
@@ -1932,15 +5700,19 @@
   "changed": "2026-11-29"
  },
  "/living-knowledge/method/": {
-  "hash": "41ba773876019547",
+  "hash": "c72986cc055e1788",
   "changed": "2026-11-29"
  },
  "/living-knowledge/neighbour-warnings/": {
   "hash": "1638d0ea0c08aa6c",
   "changed": "2026-11-29"
  },
+ "/living-knowledge/nepal-worker-shade/": {
+  "hash": "abb03a9e2c40b41b",
+  "changed": "2026-10-01"
+ },
  "/living-knowledge/plan-homemade-drinks/": {
-  "hash": "29a61d0c2d996aa1",
+  "hash": "8dbd6b1e8f97a9ea",
   "changed": "2026-11-29"
  },
  "/living-knowledge/plan-light-roofs/": {
@@ -1956,23 +5728,31 @@
   "changed": "2026-11-29"
  },
  "/living-knowledge/rest-breaks/": {
-  "hash": "b6bf3f3d41cdcc9c",
+  "hash": "cbab04fa6039588d",
   "changed": "2026-11-29"
+ },
+ "/living-knowledge/rickshaw-wet-towels/": {
+  "hash": "0ed254c56c23da71",
+  "changed": "2026-10-01"
  },
  "/living-knowledge/simalungun-house/": {
   "hash": "e31b92e1dc48d2c0",
   "changed": "2026-11-29"
  },
+ "/living-knowledge/sindh-vernacular-retrofit/": {
+  "hash": "26a45dea63b957f3",
+  "changed": "2026-10-01"
+ },
  "/living-knowledge/site-water-shade/": {
-  "hash": "2ff202b9aef80df7",
+  "hash": "9a0dd33a15741afc",
   "changed": "2026-11-29"
  },
  "/living-knowledge/sleeping-cool/": {
-  "hash": "551ecb3ef18bcc90",
+  "hash": "89d5b459e03d0308",
   "changed": "2026-11-29"
  },
  "/living-knowledge/stilt-house/": {
-  "hash": "a06469776ce8265f",
+  "hash": "37ad8c511eadd459",
   "changed": "2026-11-29"
  },
  "/living-knowledge/straw-roofs/": {
@@ -1984,39 +5764,47 @@
   "changed": "2026-11-29"
  },
  "/living-knowledge/summer-foods/": {
-  "hash": "df1823ed0786dcb1",
+  "hash": "b55f59ae105fb26f",
   "changed": "2026-11-29"
  },
  "/living-knowledge/summer-meat-avoidance/": {
   "hash": "6bdba4e244c7b20e",
   "changed": "2026-11-29"
  },
+ "/living-knowledge/terai-farm-hours/": {
+  "hash": "1e46e1cf40c21c2e",
+  "changed": "2026-10-01"
+ },
  "/living-knowledge/trees-shade/": {
-  "hash": "5ade9cec85cd2a17",
+  "hash": "ffd6a333f0e72f1b",
   "changed": "2026-11-29"
  },
  "/living-knowledge/village-alert-group/": {
-  "hash": "85c052171c746480",
+  "hash": "8d3140f21db02a3c",
   "changed": "2026-11-29"
  },
  "/living-knowledge/village-ponds/": {
   "hash": "5d3d13b050bbbf11",
   "changed": "2026-11-29"
  },
+ "/living-knowledge/west-open-karachi/": {
+  "hash": "b52f4263d5736a10",
+  "changed": "2026-10-01"
+ },
  "/living-knowledge/wet-jute-bottle/": {
-  "hash": "7a9344d477567148",
+  "hash": "bb2b0eb668035f7e",
   "changed": "2026-11-29"
  },
  "/living-knowledge/wet-screens/": {
-  "hash": "5b2a5cb2429d8645",
+  "hash": "ea70e13d357c945d",
   "changed": "2026-11-29"
  },
  "/living-knowledge/work-timing/": {
-  "hash": "48c42939fc391948",
+  "hash": "2014e2376f4b2a01",
   "changed": "2026-11-29"
  },
  "/living-knowledge/work-water-bottles/": {
-  "hash": "fc737a67f24a5633",
+  "hash": "0fe750ab7189962b",
   "changed": "2026-11-29"
  },
  "/loops/": {
@@ -2432,8 +6220,8 @@
   "changed": "2026-11-19"
  },
  "/signals/": {
-  "hash": "a457f339f8a3877e",
-  "changed": "2026-11-28"
+  "hash": "70aeaa9312f819ec",
+  "changed": "2026-11-29"
  },
  "/signals/all/": {
   "hash": "0d0ef389a74839cc",

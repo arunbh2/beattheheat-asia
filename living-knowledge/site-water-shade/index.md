@@ -113,6 +113,19 @@ Common Shade's suggestion, not a source's recommendation.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
+## Learn from elsewhere
+
+Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
+
+- Analogue [Head cover, wet towels and shade among rickshaw pullers in Chattogram](https://beattheheat.asia/living-knowledge/rickshaw-wet-towels/)
+**What matches:** Both describe workers cooling themselves with water, head cover and shade during outdoor work, with little support from an employer.
+
+**What differs:** Chattogram's rickshaw pullers are self-employed and paid by the trip; the Gandhinagar workers were on one construction site with a rest room. Both rest on what workers report; neither measured the effect of these practices.
+
+**Test first:** Ask what a worker loses for each pause, before assuming shade or water points will be used.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - How often can workers take shade breaks, and does pay change when they do?

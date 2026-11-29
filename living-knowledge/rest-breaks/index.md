@@ -51,6 +51,10 @@ Where: Abstract, results. Source: [Scientific Reports: Occupational heat risk pe
 
 Where: Abstract, conclusions. Source: [The Journal of Climate Change and Health: Comparative study of heat-related symptoms among indoor and outdoor informal workers: A pilot study in Dhaka, Bangladesh](https://doi.org/10.1016/j.joclim.2025.100576)
 
+- An author's interpretation, not evidence The authors describe welding tasks as often tied to fixed locations, equipment and safety requirements that may limit movement and adaptive options.
+
+Where: Introduction. Source: [Scientific Reports: Occupational heat risk perceptions and behavioral adaptation strategies among construction and welding workers in Bangladesh](https://doi.org/10.1038/s41598-026-53118-x)
+
 ## Climate fit and transferability
 
 **Documented here**: Hot and humid: Bangladesh
@@ -74,6 +78,10 @@ Where: Abstract, conclusions. Source: [The Journal of Climate Change and Health:
 - Informal and outdoor workers The source shows this group using itConstruction workers in Bangladesh were more likely than welders to report taking more regular breaks.
 
 From claim: Construction workers in Bangladesh were more likely to report increasing regular breaks (OR 9.49).
+
+- Informal and outdoor workers The source shows limits for this group [Condition: time and a place to rest at work](https://beattheheat.asia/living-knowledge/conditions/#rest)Welding work tied to fixed stations, equipment and safety gear leaves fewer chances to rest than building-site work, as the authors describe.
+
+From claim: The authors describe welding tasks as often tied to fixed locations, equipment and safety requirements that may limit movement and adaptive options.
 
 Each line comes from one of this record's checked claims. A group not listed here was not described by the sources for this practice; that is not a finding that it can or cannot use it.
 
@@ -134,7 +142,7 @@ Cross-sectional pilot study with structured interviews. Dhaka, Bangladesh. 416 i
 
 ## Review, rights and corrections
 
-**Sources last read by the check**: 28 November 2026
+**Sources last read by the check**: 29 November 2026
 
 **Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
 

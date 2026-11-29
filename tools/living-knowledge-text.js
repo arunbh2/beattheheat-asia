@@ -26,6 +26,9 @@ module.exports = {
     matrix: "Groups and conditions",
     matrixNote: "Each cell names the practices whose sources tie that group to that condition. An empty cell means no source found here makes the link, not that there is none. Nothing here is a count to compare places, groups or practices.",
     unnamed: "Where sources describe who uses a practice without naming a condition",
+    emergingH: "Conditions named in one place so far",
+    emerging: "A condition one source names, from one place, is listed here as a lead for the next search, not as a finding. It gets its own heading on the conditions page only when a second source, from another place, names it too.",
+    oneSource: "One source; not yet seen elsewhere",
     next: "Questions an evaluation could answer: whether adding toilets near a worksite changes how much women drink; whether paid rest changes when workers rest; whether removable roof treatments reach tenants. None of these has been measured in the records found."
   },
   family: "A family groups local versions of one idea so places can learn from one another. It carries no evidence of its own: each version's evidence, limits and conditions stay with that version, and a result in one place does not show a result in another.",

@@ -808,6 +808,23 @@
    "locator": "Abstract, conclusions"
   },
   {
+   "practice": "rest-breaks",
+   "sources": [
+    "bd-workers"
+   ],
+   "id": "c-breaks-welding",
+   "text": "The authors describe welding tasks as often tied to fixed locations, equipment and safety requirements that may limit movement and adaptive options.",
+   "status": "interpretation",
+   "outcome": "use",
+   "terms": [
+    [
+     "bd-workers",
+     "welding tasks are often tied to fixed locations, equipment, and safety requirements that may limit movement and adaptive options"
+    ]
+   ],
+   "locator": "Introduction"
+  },
+  {
    "practice": "village-alert-group",
    "sources": [
     "rajasthan"
@@ -1783,6 +1800,643 @@
     ]
    ],
    "locator": "Discussion"
+  },
+  {
+   "practice": "homestead-shade-chakaria",
+   "sources": [
+    "chakaria-indoor-heat"
+   ],
+   "id": "c-chak-shade",
+   "text": "Across 490 houses in rural villages in the coastal area of Chakaria, having shade significantly decreased indoor temperature.",
+   "status": "measured",
+   "outcome": "temperature",
+   "terms": [
+    [
+     "chakaria-indoor-heat",
+     "490 houses in rural villages in the coastal area of Chakaria"
+    ],
+    [
+     "chakaria-indoor-heat",
+     "having shade significantly decreased indoor temperature"
+    ]
+   ],
+   "locator": "Abstract, results"
+  },
+  {
+   "practice": "homestead-shade-chakaria",
+   "sources": [
+    "chakaria-indoor-heat"
+   ],
+   "id": "c-chak-trees",
+   "text": "Having three or more trees had a significantly greater effect than having fewer than three, and 67.8% of households had shade from at least one plant.",
+   "status": "measured",
+   "outcome": "temperature",
+   "terms": [
+    [
+     "chakaria-indoor-heat",
+     "Having 3 or more trees had a significantly greater effect than having less than 3"
+    ],
+    [
+     "chakaria-indoor-heat",
+     "67.8% of households had shade from at least one plant"
+    ]
+   ],
+   "locator": "Results, protective factors"
+  },
+  {
+   "practice": "homestead-shade-chakaria",
+   "sources": [
+    "chakaria-indoor-heat"
+   ],
+   "id": "c-chak-walls",
+   "text": "Indoor temperatures were higher in bamboo-walled houses than cement ones, and a false ceiling did not have a conclusive effect on the indoor heat index.",
+   "status": "measured",
+   "outcome": "temperature",
+   "terms": [
+    [
+     "chakaria-indoor-heat",
+     "Temperatures were higher in houses made of bamboo compared to cement"
+    ],
+    [
+     "chakaria-indoor-heat",
+     "False ceiling, did not have a conclusive effect on HI"
+    ]
+   ],
+   "locator": "Abstract; results"
+  },
+  {
+   "practice": "homestead-shade-chakaria",
+   "sources": [
+    "chakaria-indoor-heat"
+   ],
+   "id": "c-chak-afford",
+   "text": "The study focused on people who cannot afford indoor heat mitigation in the form of fans or air conditioning.",
+   "status": "interpretation",
+   "outcome": "use",
+   "terms": [
+    [
+     "chakaria-indoor-heat",
+     "cannot afford indoor heat mitigation in the form of fans or air conditioning"
+    ]
+   ],
+   "locator": "Background"
+  },
+  {
+   "practice": "rickshaw-wet-towels",
+   "sources": [
+    "chattogram-rickshaw"
+   ],
+   "id": "c-rick-head",
+   "text": "Rickshaw pullers in Chattogram reported covering the head with a cap, straw hat or umbrella, and fewer used wet towels (96 of 399, 24.06%).",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "chattogram-rickshaw",
+     "Chattogram"
+    ],
+    [
+     "chattogram-rickshaw",
+     "Covering head (cap, straw hat, umbrella, etc.)"
+    ],
+    [
+     "chattogram-rickshaw",
+     "fewer used wet towels (96/399, 24.06%)"
+    ]
+   ],
+   "locator": "Results, adaptation strategies",
+   "quant": {
+    "value": 24.06,
+    "unit": "% of rickshaw pullers who used wet towels",
+    "comparator": "the rest did not report it",
+    "period": "A hot-weather period",
+    "setting": "399 rickshaw pullers, Chattogram"
+   }
+  },
+  {
+   "practice": "rickshaw-wet-towels",
+   "sources": [
+    "chattogram-rickshaw"
+   ],
+   "id": "c-rick-hours",
+   "text": "Only 27 of 399 pullers (6.77%) limited work to cooler hours, and 7 (1.75%) had planted trees.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "chattogram-rickshaw",
+     "limited work to cooler hours (27/399, 6.77%)"
+    ],
+    [
+     "chattogram-rickshaw",
+     "7/399, 1.75% had planted trees"
+    ]
+   ],
+   "locator": "Results, adaptation strategies"
+  },
+  {
+   "practice": "rickshaw-wet-towels",
+   "sources": [
+    "chattogram-rickshaw"
+   ],
+   "id": "c-rick-men",
+   "text": "All participants were men from one city, so the findings do not extend to women or other settings.",
+   "status": "interpretation",
+   "outcome": "use",
+   "terms": [
+    [
+     "chattogram-rickshaw",
+     "all participants were men from one city"
+    ]
+   ],
+   "locator": "Limitations"
+  },
+  {
+   "practice": "west-open-karachi",
+   "sources": [
+    "karachi-heat-education"
+   ],
+   "id": "c-west-name",
+   "text": "In Karachi, houses or flats facing west or with west-facing windows, locally called 'west open', are considered desirable due to the cooling effect of the eastward breeze.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "karachi-heat-education",
+     "west open"
+    ],
+    [
+     "karachi-heat-education",
+     "are considered desirable due to the cooling effect of the eastward breeze"
+    ]
+   ],
+   "locator": "Methods, household survey"
+  },
+  {
+   "practice": "west-open-karachi",
+   "sources": [
+    "karachi-heat-education"
+   ],
+   "id": "c-west-share",
+   "text": "The trial in Ibrahim Hyderi recorded whether each house was westward facing, about half of the households surveyed.",
+   "status": "observed",
+   "outcome": "use",
+   "terms": [
+    [
+     "karachi-heat-education",
+     "Westward facing house"
+    ],
+    [
+     "karachi-heat-education",
+     "Ibrahim Hyderi"
+    ]
+   ],
+   "locator": "Table 1"
+  },
+  {
+   "practice": "west-open-karachi",
+   "sources": [
+    "karachi-heat-education"
+   ],
+   "id": "c-west-bath",
+   "text": "Bathing and air conditioners were removed from the trial's advice because of electric and water scarcity in the community.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "karachi-heat-education",
+     "excessive use of bathing as an intervention due to electric and water scarcity in the community"
+    ]
+   ],
+   "locator": "Methods, intervention development"
+  },
+  {
+   "practice": "karachi-lemonade-lassi",
+   "sources": [
+    "karachi-heat-emergencies"
+   ],
+   "id": "c-lemon-drink",
+   "text": "Residents of an urban squatter settlement in Karachi said drinking lemonade and other homemade drinks, such as lassi, helps hydrate the body.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "karachi-heat-emergencies",
+     "urban squatter settlement"
+    ],
+    [
+     "karachi-heat-emergencies",
+     "drinking lemonade and other homemade drinks"
+    ]
+   ],
+   "locator": "Results, community focus groups"
+  },
+  {
+   "practice": "karachi-lemonade-lassi",
+   "sources": [
+    "karachi-heat-emergencies"
+   ],
+   "id": "c-lemon-kids",
+   "text": "A mother described making lemonade for her children once they are back home from school.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "karachi-heat-emergencies",
+     "I often make lemonade for my kids once they are back home from school"
+    ]
+   ],
+   "locator": "Results, community focus groups"
+  },
+  {
+   "practice": "karachi-lemonade-lassi",
+   "sources": [
+    "karachi-heat-emergencies"
+   ],
+   "id": "c-lemon-water",
+   "text": "Residents emphasised that only simple water is enough to rehydrate if it is available.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "karachi-heat-emergencies",
+     "only simple water is enough to rehydrate if it is available"
+    ]
+   ],
+   "locator": "Results, community focus groups"
+  },
+  {
+   "practice": "karachi-lemonade-lassi",
+   "sources": [
+    "karachi-heat-emergencies"
+   ],
+   "id": "c-lemon-store",
+   "text": "A woman resident described bringing water from neighbouring areas and storing it when the supply failed.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "karachi-heat-emergencies",
+     "We bring water from our neighborhoods and store"
+    ]
+   ],
+   "locator": "Results, community challenges"
+  },
+  {
+   "practice": "faisalabad-rooftop-nights",
+   "sources": [
+    "faisalabad-low-income"
+   ],
+   "id": "c-fsd-nights",
+   "text": "In five low-income communities of Faisalabad, customary heat mitigation included spending summer nights outside on lawns or the rooftops and remaining under tree shade outside the homes during peak hot hours.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "faisalabad-low-income",
+     "five participating low-income communities"
+    ],
+    [
+     "faisalabad-low-income",
+     "spending summer nights outside on lawns or the rooftops"
+    ],
+    [
+     "faisalabad-low-income",
+     "remaining under the tree shades outside the homes during peak hot hours"
+    ]
+   ],
+   "locator": "Discussion and conclusions"
+  },
+  {
+   "practice": "faisalabad-rooftop-nights",
+   "sources": [
+    "faisalabad-low-income"
+   ],
+   "id": "c-fsd-indoor",
+   "text": "Indoor discomfort was higher in houses exposed to sunlight and without ventilation.",
+   "status": "measured",
+   "outcome": "temperature",
+   "terms": [
+    [
+     "faisalabad-low-income",
+     "higher in houses exposed to sunlight and without ventilation"
+    ]
+   ],
+   "locator": "Abstract"
+  },
+  {
+   "practice": "sindh-vernacular-retrofit",
+   "sources": [
+    "matiari-rehab-protocol"
+   ],
+   "id": "c-sindh-hist",
+   "text": "The protocol states that rural communities historically adopted passive, low-cost strategies embedded in vernacular architecture, including wind catchers.",
+   "status": "interpretation",
+   "outcome": "use",
+   "terms": [
+    [
+     "matiari-rehab-protocol",
+     "Historically, the rural communities adopted passive, low-cost strategies embedded in vernacular architecture"
+    ],
+    [
+     "matiari-rehab-protocol",
+     "wind catchers"
+    ]
+   ],
+   "locator": "Introduction"
+  },
+  {
+   "practice": "sindh-vernacular-retrofit",
+   "sources": [
+    "matiari-rehab-protocol"
+   ],
+   "id": "c-sindh-trial",
+   "text": "The trial in the district of Matiari plans roof and wall treatments, enhanced shading and improved ventilation.",
+   "status": "policy",
+   "outcome": "policy",
+   "terms": [
+    [
+     "matiari-rehab-protocol",
+     "district of Matiari"
+    ],
+    [
+     "matiari-rehab-protocol",
+     "roof and wall treatments, enhanced shading, improved ventilation"
+    ]
+   ],
+   "locator": "Abstract; study setting"
+  },
+  {
+   "practice": "sindh-vernacular-retrofit",
+   "sources": [
+    "matiari-rehab-protocol"
+   ],
+   "id": "c-sindh-women",
+   "text": "Sessions are planned to be conducted separately for men and women.",
+   "status": "policy",
+   "outcome": "policy",
+   "terms": [
+    [
+     "matiari-rehab-protocol",
+     "conducted separately for men and women"
+    ]
+   ],
+   "locator": "Methods, community sessions"
+  },
+  {
+   "practice": "nepal-worker-shade",
+   "sources": [
+    "nepal-workers"
+   ],
+   "id": "c-np-strat",
+   "text": "In a study of 356 outdoor workers across eight districts in five provinces of Nepal, common protective strategies included periodic breaks in the shade, drinking plenty of water and wearing hats or shawls to protect the head.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "nepal-workers",
+     "356 outdoor workers"
+    ],
+    [
+     "nepal-workers",
+     "eight districts in five provinces of Nepal"
+    ],
+    [
+     "nepal-workers",
+     "Common protective strategies included taking periodic breaks in the shade, drinking plenty of water, wearing hats or shawls to protect their heads"
+    ]
+   ],
+   "locator": "Results, theme 3"
+  },
+  {
+   "practice": "nepal-worker-shade",
+   "sources": [
+    "nepal-workers"
+   ],
+   "id": "c-np-wage",
+   "text": "Daily wage earners in particular struggled to take breaks or modify work hours because of economic constraints; a participant said that without a day's work there is no food in the evening.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "nepal-workers",
+     "Daily wage earners, in particular, struggled to take breaks or modify work hours due to economic constraints"
+    ],
+    [
+     "nepal-workers",
+     "If we do not work during the day, we will not have food in the evening"
+    ]
+   ],
+   "locator": "Results, theme 3; discussion"
+  },
+  {
+   "practice": "nepal-worker-shade",
+   "sources": [
+    "nepal-workers"
+   ],
+   "id": "c-np-women",
+   "text": "Compared with women, men had lower heat-protection practice scores.",
+   "status": "modelled",
+   "outcome": "association",
+   "terms": [
+    [
+     "nepal-workers",
+     "Compared to females, males had lesser practices of heat protection"
+    ]
+   ],
+   "locator": "Results, regression"
+  },
+  {
+   "practice": "terai-farm-hours",
+   "sources": [
+    "terai-farmers"
+   ],
+   "id": "c-terai-hats",
+   "text": "Farmers in Bardiya district and Banke district reported that they wear broad-brimmed hats or used umbrellas in the fields, and heat-stressed farmers reported resting in the shade and slowing down their working pace.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "terai-farmers",
+     "Bardiya district"
+    ],
+    [
+     "terai-farmers",
+     "Banke district"
+    ],
+    [
+     "terai-farmers",
+     "wear broad-brimmed hats or used umbrellas"
+    ],
+    [
+     "terai-farmers",
+     "resting in the shade and slowing down their working pace"
+    ]
+   ],
+   "locator": "Results, adaptation and relief strategies"
+  },
+  {
+   "practice": "terai-farm-hours",
+   "sources": [
+    "terai-farmers"
+   ],
+   "id": "c-terai-shift",
+   "text": "Nearly 65% of respondents rescheduled their working shifts, and about 82% wanted to work early in the morning and late in the evening on very hot days.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "terai-farmers",
+     "Nearly 65% of respondents rescheduled their working shifts"
+    ],
+    [
+     "terai-farmers",
+     "About 82% wanted to work early in the morning and late in the evening on very hot days"
+    ]
+   ],
+   "locator": "Results, adaptation and relief strategies",
+   "quant": {
+    "value": 65,
+    "unit": "% of respondents who rescheduled working shifts",
+    "comparator": "the rest did not",
+    "period": "A usual year, recalled in 2017",
+    "setting": "Farm households, Bardiya and Banke districts"
+   }
+  },
+  {
+   "practice": "terai-farm-hours",
+   "sources": [
+    "terai-farmers"
+   ],
+   "id": "c-terai-wet",
+   "text": "Some respondents cooled down using wet clothing, among other means.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "terai-farmers",
+     "using wet clothing to reduce the impacts of heat"
+    ]
+   ],
+   "locator": "Results, adaptation and relief strategies"
+  },
+  {
+   "practice": "terai-farm-hours",
+   "sources": [
+    "terai-farmers"
+   ],
+   "id": "c-terai-hired",
+   "text": "Many respondents regularly hired additional labourers to get work done on hot days.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "terai-farmers",
+     "hired additional labourers"
+    ]
+   ],
+   "locator": "Results, adaptation and relief strategies"
+  },
+  {
+   "practice": "lk-dryzone-water",
+   "sources": [
+    "lk-ncp-dehydration"
+   ],
+   "id": "c-lkw-women",
+   "text": "In farming villages of North Central Province, women reported lower daily water intake than men, and the authors found a greater heat stress and dehydration burden among women.",
+   "status": "reported",
+   "outcome": "health",
+   "terms": [
+    [
+     "lk-ncp-dehydration",
+     "North Central Province"
+    ],
+    [
+     "lk-ncp-dehydration",
+     "Women also reported lower daily intake of water than men"
+    ],
+    [
+     "lk-ncp-dehydration",
+     "greater heat stress-dehydration burden among women"
+    ]
+   ],
+   "locator": "Results; discussion"
+  },
+  {
+   "practice": "lk-dryzone-water",
+   "sources": [
+    "lk-ckdu-water"
+   ],
+   "id": "c-lkw-ro",
+   "text": "Consistent use of improved water sources, such as reverse osmosis filters, was hindered by cost, limited availability and travel time, with RO water ranging from free to 500 Sri Lankan rupees per 20 litres.",
+   "status": "observed",
+   "outcome": "use",
+   "terms": [
+    [
+     "lk-ckdu-water",
+     "Consistent use of improved water sources, such as reverse osmosis filters, was hindered by cost, limited availability and travel time"
+    ],
+    [
+     "lk-ckdu-water",
+     "RO water ranged from free to 500 Sri Lankan rupees per 20 L"
+    ]
+   ],
+   "locator": "Abstract; results, drinking water"
+  },
+  {
+   "practice": "colombo-lightwells-privacy",
+   "sources": [
+    "colombo-highrise"
+   ],
+   "id": "c-col-wells",
+   "text": "The block's windows, ventilation grills and light wells allow residents to regulate airflow.",
+   "status": "observed",
+   "outcome": "use",
+   "terms": [
+    [
+     "colombo-highrise",
+     "light wells, allowing residents to regulate airflow"
+    ]
+   ],
+   "locator": "Case study description"
+  },
+  {
+   "practice": "colombo-lightwells-privacy",
+   "sources": [
+    "colombo-highrise"
+   ],
+   "id": "c-col-privacy",
+   "text": "Residents close windows for privacy and use fans and lights for light and ventilation; windows facing corridors give up natural light and airflow in exchange for security and privacy.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "colombo-highrise",
+     "Closing windows due to privacy and using fans and lights for light & ventilation"
+    ],
+    [
+     "colombo-highrise",
+     "in exchange for security and privacy"
+    ]
+   ],
+   "locator": "Table 2; discussion"
+  },
+  {
+   "practice": "colombo-lightwells-privacy",
+   "sources": [
+    "colombo-highrise"
+   ],
+   "id": "c-col-sample",
+   "text": "Of 150 people in a pilot survey, 57 agreed to participate in further interviews.",
+   "status": "observed",
+   "outcome": "use",
+   "terms": [
+    [
+     "colombo-highrise",
+     "57 agreed to participate"
+    ]
+   ],
+   "locator": "Data collection"
   }
  ]
 }

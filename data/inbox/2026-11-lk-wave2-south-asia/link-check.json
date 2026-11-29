@@ -1,0 +1,84 @@
+{
+ "_terms": {
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12143104/fullTextXML": {
+   "490 houses in rural villages in the coastal area of Chakaria": true,
+   "having shade significantly decreased indoor temperature": true,
+   "Having 3 or more trees had a significantly greater effect than having less than 3": true,
+   "67.8% of households had shade from at least one plant": true,
+   "False ceiling, did not have a conclusive effect on HI": true,
+   "Temperatures were higher in houses made of bamboo compared to cement": true,
+   "showered, turned the fan on and drank more": true,
+   "cannot afford indoor heat mitigation in the form of fans or air conditioning": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13774825/fullTextXML": {
+   "Chattogram": true,
+   "Covering head (cap, straw hat, umbrella, etc.)": true,
+   "fewer used wet towels (96/399, 24.06%)": true,
+   "limited work to cooler hours (27/399, 6.77%)": true,
+   "7/399, 1.75% had planted trees": true,
+   "all participants were men from one city": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8804631/fullTextXML": {
+   "west open": true,
+   "are considered desirable due to the cooling effect of the eastward breeze": true,
+   "Westward facing house": true,
+   "Ibrahim Hyderi": true,
+   "excessive use of bathing as an intervention due to electric and water scarcity in the community": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8125281/fullTextXML": {
+   "urban squatter settlement": true,
+   "drinking lemonade and other homemade drinks": true,
+   "I often make lemonade for my kids once they are back home from school": true,
+   "only simple water is enough to rehydrate if it is available": true,
+   "We bring water from our neighborhoods and store": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7967520/fullTextXML": {
+   "spending summer nights outside on lawns or the rooftops": true,
+   "remaining under the tree shades outside the homes during peak hot hours": true,
+   "higher in houses exposed to sunlight and without ventilation": true,
+   "five participating low-income communities": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13536121/fullTextXML": {
+   "Historically, the rural communities adopted passive, low-cost strategies embedded in vernacular architecture": true,
+   "wind catchers": true,
+   "district of Matiari": true,
+   "roof and wall treatments, enhanced shading, improved ventilation": true,
+   "conducted separately for men and women": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6539874/fullTextXML": {
+   "Bardiya district": true,
+   "Banke district": true,
+   "wear broad-brimmed hats or used umbrellas": true,
+   "resting in the shade and slowing down their working pace": true,
+   "Nearly 65% of respondents rescheduled their working shifts": true,
+   "About 82% wanted to work early in the morning and late in the evening on very hot days": true,
+   "using wet clothing to reduce the impacts of heat": true,
+   "hired additional labourers": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6603435/fullTextXML": {
+   "North Central Province": true,
+   "Women also reported lower daily intake of water than men": true,
+   "greater heat stress-dehydration burden among women": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13520464/fullTextXML": {
+   "Consistent use of improved water sources, such as reverse osmosis filters, was hindered by cost, limited availability and travel time": true,
+   "RO water ranged from free to 500 Sri Lankan rupees per 20 L": true
+  },
+  "https://kar.kent.ac.uk/110118/1/S16068.pdf": {
+   "light wells, allowing residents to regulate airflow": true,
+   "Closing windows due to privacy and using fans and lights for light & ventilation": true,
+   "in exchange for security and privacy": true,
+   "57 agreed to participate": true
+  }
+ },
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12143104/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13774825/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8804631/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8125281/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7967520/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13536121/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6539874/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6603435/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13520464/fullTextXML": "OK",
+ "https://kar.kent.ac.uk/110118/1/S16068.pdf": "OK"
+}

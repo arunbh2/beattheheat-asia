@@ -15,5 +15,15 @@ Carrying, storing and drinking water through a hot day. Whether people can keep 
 
 One idea, many placesA family groups local versions of one idea so places can learn from one another. It carries no evidence of its own: each version's evidence, limits and conditions stay with that version, and a result in one place does not show a result in another.
 
+## Compared across places
+
+- Analogue [Drinking water through the working day in Sri Lanka's dry-zone farming villages](https://beattheheat.asia/living-knowledge/lk-dryzone-water/) and [Carrying water to work, and the toilets that decide whether women drink it](https://beattheheat.asia/living-knowledge/work-water-bottles/)**What matches:** Both find women drinking less than they need during hot work, and point to conditions beyond the water itself.
+
+**What differs:** In Tamil Nadu's salt pans, the sources link women's low intake to missing toilets; in Sri Lanka's dry zone the source does not say why women drank less, and cost and travel time limited safer water. The Sri Lankan studies sit within debated research on kidney disease.
+
+**Test first:** Ask women workers directly what stops them drinking at work: toilets, time, cost or distance to safe water.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ---
 Human edition: https://beattheheat.asia/living-knowledge/family/keeping-hydrated/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

@@ -25,5 +25,13 @@ One idea, many placesA family groups local versions of one idea so places can le
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Analogue [Trees shading tin-roofed homes in coastal Chakaria](https://beattheheat.asia/living-knowledge/homestead-shade-chakaria/) and [Trees around homes and shared spaces](https://beattheheat.asia/living-knowledge/trees-shade/)**What matches:** Both keep sun off homes and outdoor resting places with trees that households or villages already have.
+
+**What differs:** Chakaria's homes are tin-roofed and coastal, and indoor heat was measured lower with shade; the earlier record rests on reports and observation in Rajasthan, West Bengal and Cambodia. In humid coastal Bangladesh, shade also raised indoor humidity; the drier places in the earlier record do not report this.
+
+**Test first:** Measure indoor heat index, not only temperature, under shaded and unshaded roofs, since shade can add humidity in coastal homes.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ---
 Human edition: https://beattheheat.asia/living-knowledge/family/shared-shade/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

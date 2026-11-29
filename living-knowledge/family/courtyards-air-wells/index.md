@@ -25,5 +25,13 @@ One idea, many placesA family groups local versions of one idea so places can le
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Contrast [Light wells and open windows in Colombo's low-income high-rises, closed for privacy](https://beattheheat.asia/living-knowledge/colombo-lightwells-privacy/) and [Courtyard houses in Jaffna](https://beattheheat.asia/living-knowledge/jaffna-courtyard/)**What matches:** Both rely on an opening through the middle of a home to let warm air leave and light in.
+
+**What differs:** Jaffna's courtyard houses are vernacular and private; Colombo's light wells sit in a 14-storey resettlement block whose windows face shared corridors. In Colombo, privacy needs keep windows shut, so the openings work only when residents can leave them open.
+
+**Test first:** Check whether openings face private or shared space, and whether residents keep them open, before relying on light wells for cooling.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ---
 Human edition: https://beattheheat.asia/living-knowledge/family/courtyards-air-wells/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

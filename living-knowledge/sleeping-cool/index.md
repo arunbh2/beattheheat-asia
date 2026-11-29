@@ -119,6 +119,19 @@ Common Shade's suggestion, not a source's recommendation.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
+## Learn from elsewhere
+
+Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
+
+- Analogue [Summer nights on rooftops and lawns, and tree shade by day, in Faisalabad's low-income neighbourhoods](https://beattheheat.asia/living-knowledge/faisalabad-rooftop-nights/)
+**What matches:** Both move sleep out of hot rooms on summer nights, to rooftops, lawns, floors or outdoors.
+
+**What differs:** Faisalabad's low-income communities describe rooftops and lawns in a dry, hot city; the Indian records include a humid coastal city and a resettlement colony. Neither source reports who in the household can sleep outside, or the effect on sleep.
+
+**Test first:** Ask who sleeps outside and who stays in, and why, before treating outdoor sleeping as available to everyone.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Does sleeping on the floor or outdoors improve sleep and next-day heat strain?

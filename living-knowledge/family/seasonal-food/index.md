@@ -15,5 +15,15 @@ Hot-season diets with their cultural explanations. Fluids help hydration; claims
 
 One idea, many placesA family groups local versions of one idea so places can learn from one another. It carries no evidence of its own: each version's evidence, limits and conditions stay with that version, and a result in one place does not show a result in another.
 
+## Compared across places
+
+- Analogue [Lemonade and lassi in a Karachi squatter settlement](https://beattheheat.asia/living-knowledge/karachi-lemonade-lassi/) and [Homemade drinks named in state heat advice: lassi, torani, lemon water and buttermilk](https://beattheheat.asia/living-knowledge/plan-homemade-drinks/)**What matches:** Both name lassi and lemon drinks for hot weather.
+
+**What differs:** In Karachi, residents of a squatter settlement describe the drinks themselves; in India, state and city plans recommend them. Karachi's residents also said plain water is enough when it is available, and water came only with electricity.
+
+**Test first:** Check whether households have safe water and electricity to make these drinks before repeating the advice.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ---
 Human edition: https://beattheheat.asia/living-knowledge/family/seasonal-food/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

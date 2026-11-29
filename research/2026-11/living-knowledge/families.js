@@ -19,5 +19,6 @@ module.exports = [
  { id: "seasonal-food", title: "Seasonal food and drink", domain: "food", summary: "Hot-season diets with their cultural explanations. Fluids help hydration; claims that foods cool the body are documented as beliefs unless measured." },
  { id: "home-remedies", title: "Home remedies (documented, not recommended)", domain: "care", summary: "Remedies people describe for heat symptoms, kept on record with respect and kept out of advice. Heat illness needs official guidance and care." },
  { id: "infant-feeding", title: "Feeding infants in hot weather", domain: "care", summary: "Practices and advice around infants' fluids in heat, read against official guidance and reviews." },
- { id: "animal-shelter", title: "Shelter and cooling for livestock", domain: "agriculture", summary: "Sheds, shade, water and cooling for animals in heat; animal outcomes say nothing about the people who care for them." }
+ { id: "animal-shelter", title: "Shelter and cooling for livestock", domain: "agriculture", summary: "Sheds, shade, water and cooling for animals in heat; animal outcomes say nothing about the people who care for them." },
+ { id: "catching-breeze", title: "Catching the cooling breeze", domain: "buildings", summary: "Turning houses, windows and towers toward the prevailing cool wind so air moves through rooms. Depends on the local wind, on neighbouring buildings, and on whether people can keep openings open." }
 ];

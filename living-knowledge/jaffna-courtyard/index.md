@@ -107,6 +107,19 @@ Common Shade's suggestion, not a source's recommendation.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
+## Learn from elsewhere
+
+Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
+
+- Contrast [Light wells and open windows in Colombo's low-income high-rises, closed for privacy](https://beattheheat.asia/living-knowledge/colombo-lightwells-privacy/)
+**What matches:** Both rely on an opening through the middle of a home to let warm air leave and light in.
+
+**What differs:** Jaffna's courtyard houses are vernacular and private; Colombo's light wells sit in a 14-storey resettlement block whose windows face shared corridors. In Colombo, privacy needs keep windows shut, so the openings work only when residents can leave them open.
+
+**Test first:** Check whether openings face private or shared space, and whether residents keep them open, before relying on light wells for cooling.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Publish measured indoor temperatures for each house type.
@@ -123,7 +136,7 @@ Literature analysis, typology survey and thermal performance study of two courty
 
 ## Review, rights and corrections
 
-**Sources last read by the check**: 28 November 2026
+**Sources last read by the check**: 29 November 2026
 
 **Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
 
