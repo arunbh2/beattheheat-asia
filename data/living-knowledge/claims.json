@@ -286,6 +286,27 @@
    "locator": "WHO fact sheet, vulnerability factors"
   },
   {
+   "practice": "cooking-timing",
+   "sources": [
+    "madhesh-household-heat"
+   ],
+   "id": "c-cook-madhesh",
+   "text": "A perspective article on Madhesh Province, Nepal, notes that time-use studies in rural Nepal found women spend about four hours a day cooking on traditional biomass stoves, and that only 4% of Dalit households in the Terai use clean cooking fuels, compared with 31% of non-Dalit households.",
+   "status": "interpretation",
+   "outcome": "use",
+   "terms": [
+    [
+     "madhesh-household-heat",
+     "women spend about four hours per day cooking on traditional biomass stoves"
+    ],
+    [
+     "madhesh-household-heat",
+     "only 4% of Dalit households in the Terai use clean cooking fuels"
+    ]
+   ],
+   "locator": "Perspective, household energy and heat"
+  },
+  {
    "practice": "courtyards-lanes",
    "sources": [
     "bikaner"
@@ -3480,6 +3501,441 @@
     ]
    ],
    "locator": "Abstract"
+  },
+  {
+   "practice": "garment-line-water",
+   "sources": [
+    "bd-rmg-factories"
+   ],
+   "id": "c-gl-stations",
+   "text": "In the two factories, drinking water stations were available on every floor, and in one factory lunch was the only break, with no morning or afternoon breaks.",
+   "status": "observed",
+   "outcome": "use",
+   "terms": [
+    [
+     "bd-rmg-factories",
+     "Drinking water stations are available for workers on every floor"
+    ],
+    [
+     "bd-rmg-factories",
+     "Lunch time is the only break for the workers- there are no morning or afternoon breaks"
+    ]
+   ],
+   "locator": "Table, characteristics of the factories"
+  },
+  {
+   "practice": "garment-line-water",
+   "sources": [
+    "bd-rmg-factories"
+   ],
+   "id": "c-gl-quota",
+   "text": "Workers said they often sacrifice water breaks when they need to refill their bottles, and described supervisors scolding workers for taking breaks.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "bd-rmg-factories",
+     "often sacrifice frequent water breaks when they need to refill their water bottles"
+    ],
+    [
+     "bd-rmg-factories",
+     "some supervisors scolding workers for taking breaks"
+    ]
+   ],
+   "locator": "Results, barriers"
+  },
+  {
+   "practice": "garment-line-water",
+   "sources": [
+    "bd-rmg-factories"
+   ],
+   "id": "c-gl-clothing",
+   "text": "Some women workers said clothing was a barrier to heat adaptation, as social norms require women to wear multiple layers.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "bd-rmg-factories",
+     "social norms require women to wear multiple layers"
+    ]
+   ],
+   "locator": "Results, barriers"
+  },
+  {
+   "practice": "kiln-clothing",
+   "sources": [
+    "chennai-kilns"
+   ],
+   "id": "c-kc-clo",
+   "text": "Churidars and saris are commonly worn at the kilns by women, with an estimated clothing insulation of 0.58 clo for the churidar to 0.96 clo for a sari with a protective shirt and towel on the head.",
+   "status": "measured",
+   "outcome": "temperature",
+   "terms": [
+    [
+     "chennai-kilns",
+     "brick kilns near Chennai, India"
+    ],
+    [
+     "chennai-kilns",
+     "churidars and saris are commonly worn at the kilns by women"
+    ],
+    [
+     "chennai-kilns",
+     "0.58 clo for the churidar to 0.96 clo for a sari with a protective shirt and towel on the head"
+    ]
+   ],
+   "locator": "Results, work clothing trapping heat",
+   "quant": {
+    "value": "0.58 to 0.96",
+    "unit": "clo (basic clothing insulation, estimated)",
+    "comparator": "Men's shirt and trousers, 0.61 clo",
+    "period": "Kiln work seasons studied",
+    "setting": "Brick kilns near Chennai"
+   }
+  },
+  {
+   "practice": "kiln-clothing",
+   "sources": [
+    "chennai-kilns"
+   ],
+   "id": "c-kc-men",
+   "text": "Men usually wear a shirt and trousers with an average clothing insulation of 0.61 clo.",
+   "status": "measured",
+   "outcome": "temperature",
+   "terms": [
+    [
+     "chennai-kilns",
+     "Men usually wear a shirt and trousers with an average clothing insulation of 0.61 clo"
+    ]
+   ],
+   "locator": "Results, work clothing trapping heat"
+  },
+  {
+   "practice": "kiln-clothing",
+   "sources": [
+    "chennai-kilns"
+   ],
+   "id": "c-kc-adds",
+   "text": "The authors conclude that clothing adds further heat stress, in particular for women.",
+   "status": "interpretation",
+   "outcome": "health",
+   "terms": [
+    [
+     "chennai-kilns",
+     "clothing adds further heat stress in particular for females"
+    ]
+   ],
+   "locator": "Results, work clothing trapping heat"
+  },
+  {
+   "practice": "kiln-clothing",
+   "sources": [
+    "chennai-kilns"
+   ],
+   "id": "c-kc-conditions",
+   "text": "Kilns typically lack basic facilities such as clean drinking water and sanitation, and families, including young children, work in harsh, low-paying conditions, commonly paid piece by piece.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "chennai-kilns",
+     "There is typically a lack of basic facilities, such as access to clean drinking water and sanitation"
+    ],
+    [
+     "chennai-kilns",
+     "Families, including young children, work in harsh, low-paying conditions, commonly compensated piece by piece"
+    ]
+   ],
+   "locator": "Background"
+  },
+  {
+   "practice": "traffic-police-rest",
+   "sources": [
+    "ahmedabad-traffic-police"
+   ],
+   "id": "c-tp-cope",
+   "text": "94% of the traffic police said they cope with heat exhaustion by taking rest breaks, and 31% by drinking a cold drink like lassi or buttermilk.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "ahmedabad-traffic-police",
+     "All the traffic police chosen for this study were men"
+    ],
+    [
+     "ahmedabad-traffic-police",
+     "94% of them cope with heat exhaustion by taking rest breaks and 31% of them cope by drinking a cold drink like lassi or buttermilk"
+    ]
+   ],
+   "locator": "Results, coping",
+   "quant": {
+    "value": 94,
+    "unit": "% of traffic police who rest to cope with heat exhaustion",
+    "comparator": "31% who drink lassi or buttermilk",
+    "period": "June and July 2015",
+    "setting": "16 traffic police, four junctions, Ahmedabad"
+   }
+  },
+  {
+   "practice": "traffic-police-rest",
+   "sources": [
+    "ahmedabad-traffic-police"
+   ],
+   "id": "c-tp-nobreaks",
+   "text": "No additional breaks are institutionalised during the heat season.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "ahmedabad-traffic-police",
+     "no additional breaks are institutionalized during the heat season"
+    ]
+   ],
+   "locator": "Results, work structure"
+  },
+  {
+   "practice": "traffic-police-rest",
+   "sources": [
+    "ahmedabad-traffic-police"
+   ],
+   "id": "c-tp-water",
+   "text": "Half of the officers said water was accessible at work, and heavy traffic was given as a reason for not drinking water even when thirsty.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "ahmedabad-traffic-police",
+     "50% of participants responded that water was accessible at work"
+    ],
+    [
+     "ahmedabad-traffic-police",
+     "Heavy traffic load was indicated as a reason for not drinking water even when the participant is thirsty"
+    ]
+   ],
+   "locator": "Results, water access"
+  },
+  {
+   "practice": "traffic-police-rest",
+   "sources": [
+    "ahmedabad-traffic-police"
+   ],
+   "id": "c-tp-uniform",
+   "text": "Half of the officers said their uniform could be improved by switching to breathable cotton material.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "ahmedabad-traffic-police",
+     "50% of participants noted that improvements could be made by switching to breathable cotton material"
+    ]
+   ],
+   "locator": "Results, clothing"
+  },
+  {
+   "practice": "traffic-police-rest",
+   "sources": [
+    "ahmedabad-traffic-police"
+   ],
+   "id": "c-tp-wbgt",
+   "text": "The officers were exposed to WBGT levels higher than the recommended threshold limit value.",
+   "status": "measured",
+   "outcome": "temperature",
+   "terms": [
+    [
+     "ahmedabad-traffic-police",
+     "exposed to WBGT levels higher than the recommended threshold limit value"
+    ]
+   ],
+   "locator": "Abstract, conclusion"
+  },
+  {
+   "practice": "satkhira-water-summer",
+   "sources": [
+    "satkhira-women"
+   ],
+   "id": "c-sk-drink",
+   "text": "A participant doing field work in Shyamnagar upazila said that in summer they drink at least 5 litres of water every day.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "satkhira-women",
+     "Shyamnagar upazila in Satkhira district"
+    ],
+    [
+     "satkhira-women",
+     "every day, I drink at least 5 liters of water"
+    ]
+   ],
+   "locator": "Results, water"
+  },
+  {
+   "practice": "satkhira-water-summer",
+   "sources": [
+    "satkhira-women"
+   ],
+   "id": "c-sk-ponds",
+   "text": "Participants said that in summer all the ponds dry up and there is no fresh water even for bathing.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "satkhira-women",
+     "in summer, all the ponds dry up, and we cannot even get fresh water for bathing"
+    ]
+   ],
+   "locator": "Results, water"
+  },
+  {
+   "practice": "satkhira-water-summer",
+   "sources": [
+    "satkhira-women"
+   ],
+   "id": "c-sk-women",
+   "text": "Women bear an added burden in acquiring water and keeping healthy, including limited hygiene facilities and maternal care, and collecting water and managing household tasks weigh heavily on them.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "satkhira-women",
+     "Women also bear an encountered burden in their struggle to acquire water and good health, including limited hygiene facilities and maternal care"
+    ],
+    [
+     "satkhira-women",
+     "the burden of collecting water and managing household tasks weighs heavily on women"
+    ]
+   ],
+   "locator": "Abstract; results, mental health"
+  },
+  {
+   "practice": "buffalo-sprinkling",
+   "sources": [
+    "punjab-buffalo-cooling"
+   ],
+   "id": "c-bs-hose",
+   "text": "In Pakistan, farmers employ handheld hoses to spray water on buffaloes to cool them down during the summers.",
+   "status": "reported",
+   "outcome": "use",
+   "terms": [
+    [
+     "punjab-buffalo-cooling",
+     "farmers employ handheld hoses to spray water on buffaloes to cool them down during the summers"
+    ]
+   ],
+   "locator": "Introduction"
+  },
+  {
+   "practice": "buffalo-sprinkling",
+   "sources": [
+    "punjab-buffalo-cooling"
+   ],
+   "id": "c-bs-wallow",
+   "text": "The authors note that the decreasing availability of potholes and ponds in rural areas has restricted or ended opportunities for buffaloes to wallow.",
+   "status": "interpretation",
+   "outcome": "use",
+   "terms": [
+    [
+     "punjab-buffalo-cooling",
+     "decreasing availability of potholes and ponds in rural areas have led to restricted or even nonexistent opportunities for water buffaloes to engage in wallowing"
+    ]
+   ],
+   "locator": "Introduction"
+  },
+  {
+   "practice": "buffalo-sprinkling",
+   "sources": [
+    "punjab-buffalo-cooling"
+   ],
+   "id": "c-bs-milk",
+   "text": "At a research station in Haroonabad, Punjab, buffaloes sprinkled five times a day produced 1.6 and 3.2 kg more milk per day than those sprinkled three times or hosed twice.",
+   "status": "measured",
+   "outcome": "animal",
+   "terms": [
+    [
+     "punjab-buffalo-cooling",
+     "Haroonabad, Punjab, Pakistan"
+    ],
+    [
+     "punjab-buffalo-cooling",
+     "The 5CS group produced 1.6 and 3.2 kg more milk per day than 3CS and CTL, respectively"
+    ]
+   ],
+   "locator": "Simple summary; results",
+   "quant": {
+    "value": "1.6 and 3.2",
+    "unit": "kg more milk per buffalo per day",
+    "comparator": "Sprinkling three times a day, and hosing twice a day",
+    "period": "June and July 2022",
+    "setting": "18 Nili Ravi buffaloes, Haroonabad, Punjab"
+   }
+  },
+  {
+   "practice": "buffalo-sprinkling",
+   "sources": [
+    "punjab-buffalo-cooling"
+   ],
+   "id": "c-bs-cost",
+   "text": "More cooling sessions may require infrastructure investment and ongoing operational costs.",
+   "status": "interpretation",
+   "outcome": "use",
+   "terms": [
+    [
+     "punjab-buffalo-cooling",
+     "may require infrastructure investment and ongoing operational costs"
+    ]
+   ],
+   "locator": "Discussion"
+  },
+  {
+   "practice": "sg-work-rest-cycles",
+   "sources": [
+    "sg-military-heat"
+   ],
+   "id": "c-sg-cycle",
+   "text": "Training rules introduced a work-rest cycle for strenuous activities, for example 15 minutes of rest for every 60 minutes of continuous physical exertion.",
+   "status": "policy",
+   "outcome": "use",
+   "terms": [
+    [
+     "sg-military-heat",
+     "15 min of rest for every 60 min of continuous physical exertion"
+    ]
+   ],
+   "locator": "Section on training regulations"
+  },
+  {
+   "practice": "sg-work-rest-cycles",
+   "sources": [
+    "sg-military-heat"
+   ],
+   "id": "c-sg-water",
+   "text": "Water parades enforced drinking before strenuous exercise.",
+   "status": "policy",
+   "outcome": "use",
+   "terms": [
+    [
+     "sg-military-heat",
+     "which enforced pre-strenuous exercise liquid consumption"
+    ]
+   ],
+   "locator": "Section on training regulations"
+  },
+  {
+   "practice": "sg-work-rest-cycles",
+   "sources": [
+    "sg-military-heat"
+   ],
+   "id": "c-sg-cases",
+   "text": "A report cited in the history describes heat injury cases falling to 1.4 per 1,000 soldiers in 1996, compared with 6.9 per 1,000 in 1987, after these and other measures.",
+   "status": "reported",
+   "outcome": "health",
+   "terms": [
+    [
+     "sg-military-heat",
+     "to 1.4 per 1,000 soldiers in 1996, compared to 6.9 per 1000 soldiers in 1987"
+    ]
+   ],
+   "locator": "Section on the 1990s"
   }
  ]
 }

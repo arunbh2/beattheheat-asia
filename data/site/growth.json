@@ -1189,6 +1189,19 @@
         "open": "Swahili stone houses in Mombasa and Moroccan courtyards in a readable copy; Senegal, Sudan, Kano, market traders in Accra and Lagos, and nomadic shelter; sources in French, Hausa, Arabic, Amharic and Swahili." },
       "pages": [["/living-knowledge/", "Living Knowledge"]], "action": ["Browse the practices", "/living-knowledge/#browse"],
       "links": [{ "to": "lever:coolbydesign", "why": "Earth roofs, vaults and windcatchers from Africa sit beside Asian roofs and courtyards with the conditions compared.", "basis": "record" }]
+    },
+    {
+      "id": "g-living-knowledge-domains", "kind": "tool", "root": "practical", "added": "2026-11-29", "pr": 381,
+      "title": "Living Knowledge: clothing, work and rest, water and livestock",
+      "why": "Water on Bangladesh's garment lines, clothing at brick kilns near Chennai, rest among Ahmedabad's traffic police and summer water for women on the Satkhira coast, with clothing people are expected to wear now read across records as a condition of its own.",
+      "places": ["bangladesh", "india", "region"], "people": ["workers", "women"], "topics": ["heatrules"],
+      "event": { "what": "Feature published", "date": "2026-11-29" },
+      "review": "Seven sources were checked on GitHub with every term found. Clothing became a condition only once two sources from two places named it. Every record carries an editorial reading only.",
+      "effort": { "asked": "Which practices for clothing, work and rest, care, schools, shared spaces, warnings and livestock are documented in South and Southeast Asia, and what decides who can use them?",
+        "inbox": "data/inbox/2026-11-lk-wave5-domains",
+        "open": "School timetables and yards, sacred and shared spaces, local heat indicators beside official warnings, and practices rather than risks around pregnancy, infants, older people, disability and sleep." },
+      "pages": [["/living-knowledge/conditions/#clothing", "Clothing people are expected to wear"]], "action": ["What lets people use a practice", "/living-knowledge/conditions/"],
+      "links": [{ "to": "lever:heatrules", "why": "Garment, kiln and traffic police records show quotas, missing breaks and clothing deciding whether workers can cool down.", "basis": "record" }]
     }
   ]
 }

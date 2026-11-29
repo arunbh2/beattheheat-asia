@@ -121,6 +121,19 @@ Common Shade's suggestion, not a source's recommendation.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
+## Learn from elsewhere
+
+Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
+
+- Analogue [Drinking more water and bathing in ponds through Satkhira's summers, as ponds dry and salinity spreads](https://beattheheat.asia/living-knowledge/satkhira-water-summer/)
+**What matches:** Both rely on ponds for bathing to get through hot weather, and both sources show that not everyone can.
+
+**What differs:** In Satkhira, ponds dry up in summer and groundwater is saline; in the villages south of Kolkata, ponds were used, more by older men than older women. Satkhira's source is interviews about women's health; the Kolkata source is a survey of older residents.
+
+**Test first:** Check whether ponds hold fresh water through the hottest months, and who is able to bathe in them, before counting on them.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - What would give women and slum residents a private, safe way to cool off with water?

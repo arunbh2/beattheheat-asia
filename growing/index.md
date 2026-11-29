@@ -5,7 +5,7 @@ updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 99 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 100 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-99 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 3 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
+100 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 3 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -133,6 +133,44 @@ Earth roofs, vaults and windcatchers from Africa sit beside Asian roofs and cour
 [Living Knowledge](https://beattheheat.asia/living-knowledge/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Living%20Knowledge%3A%20learning%20from%20elsewhere%2C%20Africa&ref=g-living-knowledge-africa#way-share)
+
+Tool improved · Practical measures
+
+### Living Knowledge: clothing, work and rest, water and livestock
+
+Added 29 November 2026 · Feature published 29 November 2026
+
+Why it matters our readingWater on Bangladesh's garment lines, clothing at brick kilns near Chennai, rest among Ahmedabad's traffic police and summer water for women on the Satkhira coast, with clothing people are expected to wear now read across records as a condition of its own.
+
+- Bangladesh
+- India
+- South and Southeast Asia
+- Workers in heat-exposed jobs
+- Women whose livelihoods are held back by unequal access
+- Heat-safe work
+
+ReviewSeven sources were checked on GitHub with every term found. Clothing became a condition only once two sources from two places named it. Every record carries an editorial reading only.. 7 checked · 7 confirmed.
+
+What it took to add this
+
+- **The question.** Which practices for clothing, work and rest, care, schools, shared spaces, warnings and livestock are documented in South and Southeast Asia, and what decides who can use them?
+- **The search.** 7 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 7 confirmed.
+
+- **What is still open.** School timetables and yards, sacred and shared spaces, local heat indicators beside official warnings, and practices rather than risks around pregnancy, infants, older people, disability and sleep.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-lk-wave5-domains/link-check.json)
+
+How it connects
+
+- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · from the site's records
+Garment, kiln and traffic police records show quotas, missing breaks and clothing deciding whether workers can cool down.
+
+[What lets people use a practice](https://beattheheat.asia/living-knowledge/conditions/)
+[Clothing people are expected to wear](https://beattheheat.asia/living-knowledge/conditions/#clothing)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Living%20Knowledge%3A%20clothing%2C%20work%20and%20rest%2C%20water%20and%20livestock&ref=g-living-knowledge-domains#way-share)
 
 Tool improved · Institutions and plans
 

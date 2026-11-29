@@ -123,6 +123,19 @@ Common Shade's suggestion, not a source's recommendation.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
+## Learn from elsewhere
+
+Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
+
+- Contrast [Water parades and work-rest cycles in Singapore's military training](https://beattheheat.asia/living-knowledge/sg-work-rest-cycles/)
+**What matches:** Both concern regular rest during hard physical work in humid heat.
+
+**What differs:** Singapore's military sets rest by rule and enforces drinking; in the earlier record, Bangladeshi construction workers reported taking more breaks themselves, with pay during breaks not reported. The Singapore source is a history of policy with reported falls in heat injury; the Bangladesh source is a survey of workers.
+
+**Test first:** Find out who sets and protects the rest time, and whether pay continues, before treating breaks as available to every worker.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Measure heat illness and earnings under paid break schedules.

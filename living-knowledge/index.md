@@ -5,7 +5,7 @@ updated: 2026-11-29
 licence: CC BY 4.0
 ---
 
-> How people have learned to live with heat, and what enables those practices to protect people today. 57 documented practices from South and Southeast Asia, each with its evidence, limits and what it takes to keep it usable.
+> How people have learned to live with heat, and what enables those practices to protect people today. 63 documented practices from South and Southeast Asia, each with its evidence, limits and what it takes to keep it usable.
 
 Living Knowledge
 
@@ -19,40 +19,40 @@ Read this firstThis is a targeted evidence scan, not a systematic review, and it
 
 ## Ways to explore
 
-- [Clothing and textiles2 records](?domain=clothing)
+- [Clothing and textiles3 records](?domain=clothing)
 - [Homes and buildings20 records](?domain=buildings)
 - [Neighbourhoods and shared spaces7 records](?domain=neighbourhood)
-- [Water and evaporative practices5 records](?domain=water)
+- [Water and evaporative practices6 records](?domain=water)
 - [Food and diet5 records](?domain=food)
-- [Work and rest10 records](?domain=work)
+- [Work and rest13 records](?domain=work)
 - [Care and recovery5 records](?domain=care)
-- [Agriculture and livestock3 records](?domain=agriculture)
+- [Agriculture and livestock4 records](?domain=agriculture)
 
 ### Families: one idea, many places
 
 - [Cooling by evaporation6 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/evaporative-cooling/)
-- [Light, loose and covering clothing2 local versions](https://beattheheat.asia/living-knowledge/family/light-clothing/)
+- [Light, loose and covering clothing3 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/light-clothing/)
 - [Earth, lime and thatch in homes9 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/earth-lime-thatch/)
 - [Raised houses2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/raised-houses/)
 - [Courtyards and air wells5 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/courtyards-air-wells/)
 - [Shade in shared spaces5 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shared-shade/)
 - [Shared drinking water2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shared-water/)
 - [Moving tasks out of the hottest hours3 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shifting-time/)
-- [Rest during work7 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/rest-breaks/)
+- [Rest during work9 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/rest-breaks/)
 - [Local ways of passing on heat warnings2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/local-warning/)
 - [Sleeping where it is coolest2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/cool-sleeping/)
-- [Keeping hydrated through hot days2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/keeping-hydrated/)
+- [Keeping hydrated through hot days4 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/keeping-hydrated/)
 - [Seasonal food and drink5 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/seasonal-food/)
 - [Home remedies (documented, not recommended)1 local version](https://beattheheat.asia/living-knowledge/family/home-remedies/)
 - [Feeding infants in hot weather1 local version](https://beattheheat.asia/living-knowledge/family/infant-feeding/)
-- [Shelter and cooling for livestock1 local version](https://beattheheat.asia/living-knowledge/family/animal-shelter/)
+- [Shelter and cooling for livestock2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/animal-shelter/)
 - [Catching the cooling breeze2 local versions](https://beattheheat.asia/living-knowledge/family/catching-breeze/)
 
 [Answer four questions about your setting](https://beattheheat.asia/living-knowledge/fit/) · [How a city plan uses local practice](https://beattheheat.asia/living-knowledge/churu/) · [What has and has not been found](https://beattheheat.asia/living-knowledge/coverage/) · [What lets people use a practice](https://beattheheat.asia/living-knowledge/conditions/) · Views for [state governments](https://beattheheat.asia/living-knowledge/for/state/), [municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/), [communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/), [artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/), [employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/), [health and care services](https://beattheheat.asia/living-knowledge/for/health/), [schools and educators](https://beattheheat.asia/living-knowledge/for/schools/), [researchers](https://beattheheat.asia/living-knowledge/for/research/), [funders](https://beattheheat.asia/living-knowledge/for/funders/)
 
 ## Browse the practices
 
-57 practices with every claim checked against its source.
+63 practices with every claim checked against its source.
 
 Clothing and textilesTraditional or inherited practiceDry heatHumid heat
 
@@ -122,7 +122,7 @@ Two villages, Jodhpur district, Rajasthan
 
 Households in Jodhpur district cook very early and late in the day, store food for the afternoon, and place stoves in setbacks outside the house, to keep kitchen heat out during the hottest hours. Cooking indoors in hot weather is a heat exposure WHO notes for women.
 
-Evidence Community-reported practiceOfficial health guidance or review
+Evidence Community-reported practiceOfficial health guidance or reviewAn author's interpretation, not evidence
 
 [Read the record](https://beattheheat.asia/living-knowledge/cooking-timing/)
 
@@ -632,7 +632,7 @@ Evidence Community-reported practiceAn author's interpretation, not evidence
 
 Showing the first 48 practices. Search, filter or to load the rest; every practice is also listed below.
 
-Every practice (57)
+Every practice (63)
 
 - [Light, loose cotton clothing](https://beattheheat.asia/living-knowledge/loose-cotton-clothing/) Clothing and textiles; India, Bangladesh
 - [Rajasthani garments and head coverings (as described in the Churu plan)](https://beattheheat.asia/living-knowledge/rajasthani-garments/) Clothing and textiles; India
@@ -691,6 +691,12 @@ Every practice (57)
 - [Cold drinking water and rest for women baking injera on clay griddles in Addis Ababa](https://beattheheat.asia/living-knowledge/injera-bakers-rest/) Work and rest; Ethiopia
 - [The malqaf, Egypt's windcatcher, in old Cairene houses](https://beattheheat.asia/living-knowledge/egypt-malqaf/) Homes and buildings; Egypt
 - [Nubian vault earth-brick houses in the Sahel, modelled in Burkina Faso](https://beattheheat.asia/living-knowledge/nubian-vault-burkina/) Homes and buildings; Burkina Faso
+- [Water bottles and lunch breaks on Bangladesh's garment production lines, and the quotas that decide whether workers drink](https://beattheheat.asia/living-knowledge/garment-line-water/) Work and rest; Bangladesh
+- [Saris, churidars and a towel on the head at brick kilns near Chennai, and the heat clothing adds](https://beattheheat.asia/living-knowledge/kiln-clothing/) Clothing and textiles; India
+- [Rest breaks, lassi and buttermilk among Ahmedabad's traffic police, with no extra breaks in the heat season](https://beattheheat.asia/living-knowledge/traffic-police-rest/) Work and rest; India
+- [Drinking more water and bathing in ponds through Satkhira's summers, as ponds dry and salinity spreads](https://beattheheat.asia/living-knowledge/satkhira-water-summer/) Water and evaporative practices; Bangladesh
+- [Hosing and sprinkling dairy buffaloes in Punjab's summers, as wallowing ponds disappear](https://beattheheat.asia/living-knowledge/buffalo-sprinkling/) Agriculture and livestock; Pakistan
+- [Water parades and work-rest cycles in Singapore's military training](https://beattheheat.asia/living-knowledge/sg-work-rest-cycles/) Work and rest; Singapore
 
 ## Limits of this repository
 

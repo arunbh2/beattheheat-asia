@@ -126,6 +126,15 @@ Each link says what matches, what differs, and what to test before learning from
 
 Common Shade's comparison of the two records' own fields and sources.
 
+- Analogue [Rest breaks, lassi and buttermilk among Ahmedabad's traffic police, with no extra breaks in the heat season](https://beattheheat.asia/living-knowledge/traffic-police-rest/)
+**What matches:** Both describe workers resting and drinking to cope with heat at a hot workplace in Gujarat, with heat measured above recommended limits.
+
+**What differs:** Ahmedabad's traffic police work at open junctions with no extra heat-season breaks; the Gandhinagar workers were on a building site with a small rest room. The traffic police also drink lassi or buttermilk; the site workers splash water on their faces.
+
+**Test first:** Check who covers a post or task during a break, since traffic and building work do not stop on their own.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - How often can workers take shade breaks, and does pay change when they do?

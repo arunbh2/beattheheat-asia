@@ -13,7 +13,7 @@ licence: CC BY 4.0
 
 Households in Jodhpur district cook very early and late in the day, store food for the afternoon, and place stoves in setbacks outside the house, to keep kitchen heat out during the hottest hours. Cooking indoors in hot weather is a heat exposure WHO notes for women.
 
-Care and recoveryLocal adaptationCommunity-reported practiceOfficial health guidance or review
+Care and recoveryLocal adaptationCommunity-reported practiceOfficial health guidance or reviewAn author's interpretation, not evidence
 
 ## What people do
 
@@ -49,6 +49,10 @@ Where: Results, theme 2, housing adaptations. Source: [International Health (Oxf
 
 Where: WHO fact sheet, vulnerability factors. Source: [World Health Organization: Climate change, heat and health (fact sheet)](https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health)
 
+- An author's interpretation, not evidence A perspective article on Madhesh Province, Nepal, notes that time-use studies in rural Nepal found women spend about four hours a day cooking on traditional biomass stoves, and that only 4% of Dalit households in the Terai use clean cooking fuels, compared with 31% of non-Dalit households.
+
+Where: Perspective, household energy and heat. Source: [Frontiers in Public Health: Negotiating household heat: thermal labor, energy justice, and women's health in Nepal's Madhesh Province](https://doi.org/10.3389/fpubh.2025.1657267)
+
 ## Climate fit and transferability
 
 **Documented here**: Hot and dry: Two villages, Jodhpur district, Rajasthan
@@ -72,6 +76,10 @@ Where: WHO fact sheet, vulnerability factors. Source: [World Health Organization
 - Women and girls The source shows limits for this group [Condition: who does the household work and care](https://beattheheat.asia/living-knowledge/conditions/#household)WHO notes that where women do most indoor cooking in hot weather, kitchen heat falls mainly on them.
 
 From claim: WHO notes that gender shapes heat exposure, for example where women are primarily responsible for cooking indoors during hot weather.
+
+- Women and girls The source shows limits for this group [Condition: who does the household work and care](https://beattheheat.asia/living-knowledge/conditions/#household)In Madhesh Province, Nepal, women spend about four hours a day at biomass stoves, and few Dalit households in the Terai use clean cooking fuels, as the article reports.
+
+From claim: A perspective article on Madhesh Province, Nepal, notes that time-use studies in rural Nepal found women spend about four hours a day cooking on traditional biomass stoves, and that only 4% of Dalit households in the Terai use clean cooking fuels, compared with 31% of non-Dalit households.
 
 Each line comes from one of this record's checked claims. A group not listed here was not described by the sources for this practice; that is not a finding that it can or cannot use it.
 
@@ -148,6 +156,9 @@ Exploratory descriptive qualitative study: 3 focus groups, 11 in-depth and 5 key
 - **Climate change, heat and health (fact sheet)**. World Health Organization.
 Official public health guidance. Global. Access: Web page. Licence: WHO terms of use. Funding: Not reported. Limits: General guidance, not an assessment of any local practice. Its agreement with a practice is noted only where its own words match.
 [Open the source](https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health)
+- **Negotiating household heat: thermal labor, energy justice, and women's health in Nepal's Madhesh Province**. Frontiers in Public Health, 2025. DOI 10.3389/fpubh.2025.1657267; PMC12328437.
+Perspective article. Madhesh Province, Nepal. Not applicable (perspective drawing on cited studies and census data). Access: Full text (Europe PMC, open access). Licence: Open access (Frontiers); licence not stated in the Europe PMC record. Funding: See the article. Limits: A perspective article; figures are cited from other studies and census microdata, not newly measured.
+[Open the source](https://doi.org/10.3389/fpubh.2025.1657267) Other copies of the same study: https://pmc.ncbi.nlm.nih.gov/articles/PMC12328437/
 
 ## Review, rights and corrections
 

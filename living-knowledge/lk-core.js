@@ -90,7 +90,9 @@
   // equity taxonomy's v-* entries where it has one.
   const CONDITION = { sanitation: { label: "Water, toilets and privacy", tax: "v-sanitation" }, income: { label: "Income that does not stop when people protect themselves", tax: "v-earnings" },
     rest: { label: "Time and a place to rest at work", tax: "v-workrest" }, tenure: { label: "Secure tenure, or changes a household can take with it", tax: "v-tenure" },
-    household: { label: "Who does the household work and care", tax: null }, information: { label: "Hearing about heat in time", tax: null } };
+    household: { label: "Who does the household work and care", tax: null }, information: { label: "Hearing about heat in time", tax: null },
+    // added once two sources from two places named it (Bangladesh garment factories, brick kilns near Chennai), November 2026
+    clothing: { label: "Clothing people are expected to wear", tax: null } };
   const KEYS = ["q", "domain", "country", "climate", "setting", "evidence", "category", "water", "region", "heat", "family", "area", "access"];
   function matches(p, s) {
     if (s.domain && p.domain !== s.domain) return false;

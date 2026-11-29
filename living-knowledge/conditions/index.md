@@ -61,6 +61,14 @@ In the site's equity taxonomy: [Water, sanitation and privacy](https://beatthehe
 
 [Cold drinking water and rest for women baking injera on clay griddles in Addis Ababa](https://beattheheat.asia/living-knowledge/injera-bakers-rest/) · Practice documented in Ethiopia · Modelled performance. From claim: Lack of cold drinking water and inadequate rest breaks were associated with heat-related illness.
 
+- Informal and outdoor workers The source shows limits for this groupKilns typically lack clean drinking water and sanitation, and families, including young children, work for piece-rate pay.
+
+[Saris, churidars and a towel on the head at brick kilns near Chennai, and the heat clothing adds](https://beattheheat.asia/living-knowledge/kiln-clothing/) · Practice documented in India · Community-reported practice. From claim: Kilns typically lack basic facilities such as clean drinking water and sanitation, and families, including young children, work in harsh, low-paying conditions, commonly paid piece by piece.
+
+- Women and girls The source shows limits for this groupWomen bear the burden of acquiring water, with limited hygiene facilities and maternal care, and collecting water weighs heavily on them.
+
+[Drinking more water and bathing in ponds through Satkhira's summers, as ponds dry and salinity spreads](https://beattheheat.asia/living-knowledge/satkhira-water-summer/) · Practice documented in Bangladesh · Community-reported practice. From claim: Women bear an added burden in acquiring water and keeping healthy, including limited hygiene facilities and maternal care, and collecting water and managing household tasks weigh heavily on them.
+
 ## Income that does not stop when people protect themselves
 
 In the site's equity taxonomy: [Earnings protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
@@ -89,6 +97,10 @@ In the site's equity taxonomy: [Earnings protection](https://beattheheat.asia/he
 
 [Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia](https://beattheheat.asia/living-knowledge/gambia-farm-shade/) · Practice documented in The Gambia · An author's interpretation, not evidence. From claim: Income lost was not often replaced by other means.
 
+- Informal and outdoor workers The source shows limits for this groupKilns typically lack clean drinking water and sanitation, and families, including young children, work for piece-rate pay.
+
+[Saris, churidars and a towel on the head at brick kilns near Chennai, and the heat clothing adds](https://beattheheat.asia/living-knowledge/kiln-clothing/) · Practice documented in India · Community-reported practice. From claim: Kilns typically lack basic facilities such as clean drinking water and sanitation, and families, including young children, work in harsh, low-paying conditions, commonly paid piece by piece.
+
 ## Time and a place to rest at work
 
 In the site's equity taxonomy: [Work-rest coverage](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
@@ -113,6 +125,14 @@ In the site's equity taxonomy: [Work-rest coverage](https://beattheheat.asia/hea
 
 [Cold drinking water and rest for women baking injera on clay griddles in Addis Ababa](https://beattheheat.asia/living-knowledge/injera-bakers-rest/) · Practice documented in Ethiopia · Modelled performance. From claim: Lack of cold drinking water and inadequate rest breaks were associated with heat-related illness.
 
+- Informal and outdoor workers The source shows limits for this groupWorkers said quota pressure and supervisors' scolding led them to skip water breaks.
+
+[Water bottles and lunch breaks on Bangladesh's garment production lines, and the quotas that decide whether workers drink](https://beattheheat.asia/living-knowledge/garment-line-water/) · Practice documented in Bangladesh · Community-reported practice. From claim: Workers said they often sacrifice water breaks when they need to refill their bottles, and described supervisors scolding workers for taking breaks.
+
+- Informal and outdoor workers The source shows limits for this groupNo additional breaks were set for the heat season, so rest depended on each officer and junction.
+
+[Rest breaks, lassi and buttermilk among Ahmedabad's traffic police, with no extra breaks in the heat season](https://beattheheat.asia/living-knowledge/traffic-police-rest/) · Practice documented in India · Community-reported practice. From claim: No additional breaks are institutionalised during the heat season.
+
 ## Secure tenure, or changes a household can take with it
 
 In the site's equity taxonomy: [Tenant protections](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
@@ -130,6 +150,10 @@ In the site's equity taxonomy: [Tenant protections](https://beattheheat.asia/hea
 - Women and girls The source shows limits for this groupWHO notes that where women do most indoor cooking in hot weather, kitchen heat falls mainly on them.
 
 [Cooking early and late, and stoves outside](https://beattheheat.asia/living-knowledge/cooking-timing/) · Practice documented in India · Official health guidance or review. From claim: WHO notes that gender shapes heat exposure, for example where women are primarily responsible for cooking indoors during hot weather.
+
+- Women and girls The source shows limits for this groupIn Madhesh Province, Nepal, women spend about four hours a day at biomass stoves, and few Dalit households in the Terai use clean cooking fuels, as the article reports.
+
+[Cooking early and late, and stoves outside](https://beattheheat.asia/living-knowledge/cooking-timing/) · Practice documented in India · An author's interpretation, not evidence. From claim: A perspective article on Madhesh Province, Nepal, notes that time-use studies in rural Nepal found women spend about four hours a day cooking on traditional biomass stoves, and that only 4% of Dalit households in the Terai use clean cooking fuels, compared with 31% of non-Dalit households.
 
 - Women and girls The source shows limits for this groupAfter work, men rested while women cooked and cared for children.
 
@@ -151,11 +175,25 @@ In the site's equity taxonomy: [Tenant protections](https://beattheheat.asia/hea
 
 [Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia](https://beattheheat.asia/living-knowledge/gambia-farm-shade/) · Practice documented in The Gambia · Community-reported practice. From claim: One woman was able to split household duties with her co-wife, giving her more time for rest during pregnancy.
 
+- Women and girls The source shows limits for this groupWomen bear the burden of acquiring water, with limited hygiene facilities and maternal care, and collecting water weighs heavily on them.
+
+[Drinking more water and bathing in ponds through Satkhira's summers, as ponds dry and salinity spreads](https://beattheheat.asia/living-knowledge/satkhira-water-summer/) · Practice documented in Bangladesh · Community-reported practice. From claim: Women bear an added burden in acquiring water and keeping healthy, including limited hygiene facilities and maternal care, and collecting water and managing household tasks weigh heavily on them.
+
 ## Hearing about heat in time
 
 - People in slums and informal settlements The source shows this group using itIn Ahmedabad's slums, more households heard warnings from other people than from the media.
 
 [Hearing heat warnings through neighbours in Ahmedabad's slums](https://beattheheat.asia/living-knowledge/neighbour-warnings/) · Practice documented in India · Community-reported practice. From claim: Of households that heard heat warnings in 2011, 53.3% heard them through others and 46.7% through the media.
+
+## Clothing people are expected to wear
+
+- Women and girls The source shows limits for this groupWomen workers said social norms require them to wear multiple layers, a barrier to keeping cool.
+
+[Water bottles and lunch breaks on Bangladesh's garment production lines, and the quotas that decide whether workers drink](https://beattheheat.asia/living-knowledge/garment-line-water/) · Practice documented in Bangladesh · Community-reported practice. From claim: Some women workers said clothing was a barrier to heat adaptation, as social norms require women to wear multiple layers.
+
+- Women and girls The source shows limits for this groupThe study found that clothing adds heat stress, in particular for women, whose usual kiln clothing was estimated at higher insulation than men's.
+
+[Saris, churidars and a towel on the head at brick kilns near Chennai, and the heat clothing adds](https://beattheheat.asia/living-knowledge/kiln-clothing/) · Practice documented in India · An author's interpretation, not evidence. From claim: The authors conclude that clothing adds further heat stress, in particular for women.
 
 ## Groups and conditions
 

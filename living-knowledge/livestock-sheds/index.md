@@ -111,6 +111,19 @@ Common Shade's suggestion, not a source's recommendation.
 
 **[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
+## Learn from elsewhere
+
+Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
+
+- Analogue [Hosing and sprinkling dairy buffaloes in Punjab's summers, as wallowing ponds disappear](https://beattheheat.asia/living-knowledge/buffalo-sprinkling/)
+**What matches:** Both cool livestock with water sprayed on the animals in hot, dry summers.
+
+**What differs:** The Punjab trial measured milk yield and body temperature under hosing and sprinklers; the earlier record describes thatched sheds and spraying in India. The Punjab source notes sprinklers need investment and running costs.
+
+**Test first:** Check water and electricity supply in summer, and who does the hosing, before recommending more cooling sessions.
+
+Common Shade's comparison of the two records' own fields and sources.
+
 ## Questions an evaluation could answer
 
 - Do shed designs also change heat for people working in them?
