@@ -20,8 +20,8 @@
    "labour productivity loss in West Africa and Southeast Asia": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12508443/fullTextXML": {
-   "electricity demand hit its highest level in 38 years due to high temperatures": false,
-   "blackouts of up to eight hours a day in some regions": false
+   "electricity demand hit its highest level in 38 years due to high temperatures": true,
+   "blackouts of up to eight hours a day in some regions": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13700232/fullTextXML": {
    "Every flood or heatwave brings new losses": true,
@@ -30,8 +30,8 @@
    "If heatwaves damaged their sewing machine or handcart, they should get help to replace those items": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13173611/fullTextXML": {
-   "We identified these strategies in 10 HAPs and zero SAPCCs": false,
-   "representing 24% of total strategies": false
+   "We identified these strategies in 10 HAPs and zero SAPCCs": true,
+   "representing 24% of total strategies": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13581488/fullTextXML": {
    "Heat-related labor losses reached 5.3% of global work hours": true,
@@ -42,8 +42,8 @@
  "https://researchonline.lse.ac.uk/id/eprint/138979/1/Parametric_Insurance_in_India.pdf": "OK",
  "https://journals.plos.org/climate/article/file?id=10.1371/journal.pclm.0000484&type=printable": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10972753/fullTextXML": "OK",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12508443/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12508443/fullTextXML": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13700232/fullTextXML": "OK",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13173611/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13173611/fullTextXML": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13581488/fullTextXML": "OK"
 }
