@@ -1,0 +1,410 @@
+{
+ "wave": "b",
+ "about": "Heat economy Phase 2, wave B: household budgets, energy, water and the market for protection. Sources staged in data/inbox/2026-12-heat-economy-wave-b/ by research/2026-12/heat-economy-v1/wave-b/stage.js; each text is written from the quoted terms only. Schema: data/heat-economy/README.md.",
+ "flows": [
+  {
+   "id": "f-b-in-cooling-ownership",
+   "channel": "household",
+   "place": {
+    "country": "IN"
+   },
+   "first": "households",
+   "lands": "households",
+   "ref": {
+    "source": "hx-b-ac-india",
+    "terms": [
+     "421 district-equivalents",
+     "The median district-level household-average AC-ownership was 2%",
+     "median district-level household-average EC-ownership was 6.4%",
+     "urban Chennai is much higher at 31%",
+     "only 2% AC-ownership in the rural, less wealthy Thanjavur district"
+    ],
+    "text": "Across 421 district-equivalents of India, the median district-level household-average AC-ownership was 2%, and for evaporative coolers 6.4%. In Tamil Nadu, urban Chennai is much higher at 31%, against only 2% AC-ownership in the rural, less wealthy Thanjavur district."
+   },
+   "figures": [
+    {
+     "value": "2%",
+     "unit": "median district-level share of households owning an air conditioner",
+     "year": "modelled from 2022-23 household survey data",
+     "scope": "421 district-equivalents of India",
+     "method": "modelled"
+    },
+    {
+     "value": "6.4%",
+     "unit": "median district-level share of households owning an evaporative cooler",
+     "year": "modelled from 2022-23 household survey data",
+     "scope": "421 district-equivalents of India",
+     "method": "modelled"
+    },
+    {
+     "value": "31%",
+     "unit": "share of households owning an air conditioner",
+     "year": "modelled from 2022-23 household survey data",
+     "scope": "urban Chennai",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "visibility": "studied",
+   "reading": "Cooling at home is bought and run by each household, so who has it follows income and place."
+  },
+  {
+   "id": "f-b-in-cooling-use",
+   "channel": "energy",
+   "place": {
+    "country": "IN"
+   },
+   "first": "households",
+   "lands": "households",
+   "ref": {
+    "source": "hx-b-ac-india",
+    "terms": [
+     "whether cooling appliances translate into sustained use",
+     "low-income homes often use less electricity than high-income homes"
+    ],
+    "text": "Owning a cooling appliance does not show whether cooling appliances translate into sustained use: the study notes that low-income homes often use less electricity than high-income homes."
+   },
+   "method": "observed",
+   "visibility": "studied",
+   "reading": "The running cost of electricity decides whether a fan or cooler is switched on; that cost stays with the household."
+  },
+  {
+   "id": "f-b-world-ac-quintiles",
+   "channel": "household",
+   "place": {
+    "country": "WORLD"
+   },
+   "first": "households",
+   "lands": "households",
+   "ref": {
+    "source": "hx-b-cooling-inequality",
+    "terms": [
+     "the lowest quintile of income AC penetration is expected to grow from a mean of about 17%",
+     "growth in the mean value from 52%",
+     "AC availability gap between the top and lowest income quintiles is projected to enlarge in sub-Saharan Africa and South Asia"
+    ],
+    "text": "Globally, the lowest quintile of income AC penetration is expected to grow from a mean of about 17%, while the highest grows from a mean of 52%; the AC availability gap between the top and lowest income quintiles is projected to enlarge in sub-Saharan Africa and South Asia."
+   },
+   "figures": [
+    {
+     "value": "about 17%",
+     "unit": "mean household air-conditioning penetration in the lowest income quintile, before projected growth",
+     "year": "2020 base of a projection to 2050",
+     "scope": "worldwide, middle-of-the-road scenario",
+     "method": "modelled"
+    },
+    {
+     "value": "52%",
+     "unit": "mean household air-conditioning penetration in the highest income quintile, before projected growth",
+     "year": "2020 base of a projection to 2050",
+     "scope": "worldwide, middle-of-the-road scenario",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "visibility": "studied",
+   "reading": "Cooling bought privately widens the gap between households that can pay and those that cannot."
+  },
+  {
+   "id": "f-b-world-lack-ac",
+   "channel": "household",
+   "place": {
+    "country": "WORLD"
+   },
+   "first": "households",
+   "lands": "households",
+   "ref": {
+    "source": "hx-b-cooling-inequality",
+    "terms": [
+     "Up to 4 billion people may lack air-conditioning in 2050",
+     "mainly due to income constraints",
+     "despite living in climates with considerable heat exposure"
+    ],
+    "text": "Up to 4 billion people may lack air-conditioning in 2050, mainly due to income constraints, despite living in climates with considerable heat exposure."
+   },
+   "figures": [
+    {
+     "value": "4 billion",
+     "unit": "people who may lack air-conditioning",
+     "year": "projection for 2050, published 2024",
+     "scope": "worldwide",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "visibility": "studied",
+   "reading": "Where cooling depends on what a household can buy, income decides who goes without."
+  },
+  {
+   "id": "f-b-sa-regressive",
+   "channel": "energy",
+   "place": {
+    "country": "ASIA"
+   },
+   "first": "households",
+   "lands": "households",
+   "ref": {
+    "source": "hx-b-cooling-inequality",
+    "terms": [
+     "large areas of Bangladesh and Pakistan being both low-income and heat exposed",
+     "are consuming similar or higher quantities of electricity to families in higher quintiles",
+     "significant regressive effect on household energy expenditure"
+    ],
+    "text": "Large areas of Bangladesh and Pakistan are both low-income and heat exposed. Families in low-income quintiles were found to be consuming similar or higher quantities of electricity to families in higher quintiles within their region, a significant regressive effect on household energy expenditure."
+   },
+   "method": "modelled",
+   "visibility": "studied",
+   "reading": "Cooling electricity takes a larger share of poorer households' budgets."
+  },
+  {
+   "id": "f-b-world-ac-warming",
+   "channel": "energy",
+   "place": {
+    "country": "WORLD"
+   },
+   "first": "households",
+   "lands": null,
+   "ref": {
+    "source": "hx-b-ac-warming",
+    "terms": [
+     "cumulative AC-related emissions reach 113.3",
+     "between 2010 and 2050, increasing global-mean temperature by 0.05",
+     "rapid low-carbon cooling transition that balances total warming impacts with equitable cooling access"
+    ],
+    "text": "In a middle-of-the-road scenario, cumulative AC-related emissions reach 113.3 gigatonnes of CO2 equivalent between 2010 and 2050, increasing global-mean temperature by 0.05 °C. The authors call for a rapid low-carbon cooling transition that balances total warming impacts with equitable cooling access."
+   },
+   "figures": [
+    {
+     "value": "113.3",
+     "unit": "gigatonnes of CO2 equivalent, cumulative emissions from air-conditioning",
+     "year": "2010 to 2050 (projection)",
+     "scope": "worldwide, middle-of-the-road scenario",
+     "method": "modelled"
+    },
+    {
+     "value": "0.05 °C",
+     "unit": "added global-mean warming",
+     "year": "by 2050 (projection)",
+     "scope": "worldwide, middle-of-the-road scenario",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "visibility": "studied",
+   "reading": "Each household's cooling adds a little to everyone's heat; the buyer does not pay that share."
+  },
+  {
+   "id": "f-b-ahd-cooling-demand",
+   "channel": "energy",
+   "place": {
+    "country": "IN",
+    "area": "Ahmedabad"
+   },
+   "first": "households",
+   "lands": null,
+   "ref": {
+    "source": "hx-b-ahmedabad-cooling",
+    "terms": [
+     "a nearly threefold growth in cooling demand by 2030",
+     "renewable energy capacity could increase from meeting 9% of cooling energy demand in 2018 to 45% in 2030"
+    ],
+    "text": "Modelling for Ahmedabad projects a nearly threefold growth in cooling demand by 2030; renewable energy capacity could increase from meeting 9% of cooling energy demand in 2018 to 45% in 2030."
+   },
+   "figures": [
+    {
+     "value": "9%",
+     "unit": "share of cooling energy demand met by renewable energy",
+     "year": "2018",
+     "scope": "Ahmedabad",
+     "method": "modelled"
+    },
+    {
+     "value": "45%",
+     "unit": "share of cooling energy demand that renewable energy could meet",
+     "year": "2030 (projection)",
+     "scope": "Ahmedabad",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "visibility": "studied",
+   "reading": "Rising cooling demand lands on the city's power supply, and how much of it comes from coal decides its emissions."
+  },
+  {
+   "id": "f-b-ahd-cool-roofs",
+   "channel": "energy",
+   "place": {
+    "country": "IN",
+    "area": "Ahmedabad"
+   },
+   "first": "cities",
+   "lands": "households",
+   "ref": {
+    "source": "hx-b-ahmedabad-cooling",
+    "terms": [
+     "strong ambition to expand cool roofs to 12.5",
+     "20% coverage would reduce that growth in cooling demand by 0.10",
+     "0.21 TWh"
+    ],
+    "text": "For Ahmedabad, strong ambition to expand cool roofs to 12.5% to 20% coverage would reduce that growth in cooling demand by 0.10 to 0.21 TWh in 2030."
+   },
+   "figures": [
+    {
+     "value": "0.10 to 0.21 TWh",
+     "unit": "reduction in the growth of cooling energy demand",
+     "year": "2030 (projection)",
+     "scope": "Ahmedabad, cool roofs on 12.5% to 20% of roof area",
+     "method": "modelled"
+    }
+   ],
+   "method": "modelled",
+   "visibility": "studied",
+   "reading": "Passive cooling lowers the demand that households and the grid would otherwise pay for."
+  },
+  {
+   "id": "f-b-pk-water-sources",
+   "channel": "water",
+   "place": {
+    "country": "PK"
+   },
+   "first": "households",
+   "lands": "households",
+   "ref": {
+    "source": "hx-b-pk-water",
+    "terms": [
+     "Residents of megacities like Karachi and Lahore are forced to rely on expensive or dangerous alternative sources due to frequent pipeline disruptions",
+     "Lack of access to clean water and electricity makes it difficult to stay hydrated"
+    ],
+    "text": "Residents of megacities like Karachi and Lahore are forced to rely on expensive or dangerous alternative sources due to frequent pipeline disruptions. Lack of access to clean water and electricity makes it difficult to stay hydrated, maintain hygiene and cool down."
+   },
+   "method": "reported",
+   "visibility": "uncovered",
+   "reading": "When piped water fails, households pay for water from other sources or take the risk of unsafe water."
+  },
+  {
+   "id": "f-b-pk-outages",
+   "channel": "energy",
+   "place": {
+    "country": "PK"
+   },
+   "first": "households",
+   "lands": "providers",
+   "ref": {
+    "source": "hx-b-pk-water",
+    "terms": [
+     "The summer heatwaves of 2024 caused widespread power outages",
+     "extended power outages that further taxed vital health infrastructure"
+    ],
+    "text": "The summer heatwaves of 2024 caused widespread power outages in Pakistan, and extended power outages that further taxed vital health infrastructure."
+   },
+   "method": "reported",
+   "visibility": "studied",
+   "reading": "Outages in a heatwave fall on households first and then on clinics already stretched by the heat."
+  },
+  {
+   "id": "f-b-bd-outages-sleep",
+   "channel": "household",
+   "place": {
+    "country": "BD"
+   },
+   "first": "households",
+   "lands": "households",
+   "ref": {
+    "source": "hx-b-bd-sleep",
+    "terms": [
+     "high summer temperatures and humidity in conjunction with electricity interruptions",
+     "in the absence of fans or other cooling methods during outages",
+     "financial insecurity, excessive heat and humidity, electricity interruptions",
+     "important barriers to restful sleep"
+    ],
+    "text": "Young adults in Bangladesh described high summer temperatures and humidity in conjunction with electricity interruptions, especially in the absence of fans or other cooling methods during outages. Financial insecurity, excessive heat and humidity, electricity interruptions and crowded living were identified as important barriers to restful sleep."
+   },
+   "method": "reported",
+   "visibility": "uncovered",
+   "reading": "Without power or a fan, the cost of a hot night is lost sleep, which no scheme counts."
+  },
+  {
+   "id": "f-b-sa-indoor-amenities",
+   "channel": "household",
+   "place": {
+    "country": "ASIA"
+   },
+   "first": "households",
+   "lands": "households",
+   "ref": {
+    "source": "hx-b-indoor-heat",
+    "terms": [
+     "limited access to cooling, lack of basic amenities such as electricity, water, and ventilated housing with thermally safe construction",
+     "make it difficult to maintain hydration, hygiene, and comfort during prolonged hot periods",
+     "staying indoors is no longer a reliable message"
+    ],
+    "text": "For millions of people living in densely populated urban settlements in south Asia, limited access to cooling, lack of basic amenities such as electricity, water, and ventilated housing with thermally safe construction make it difficult to maintain hydration, hygiene, and comfort during prolonged hot periods; staying indoors is no longer a reliable message."
+   },
+   "method": "guidance",
+   "visibility": "uncovered",
+   "reading": "Advice to stay indoors assumes a home that stays cool; the cost of a hot home stays with the household."
+  },
+  {
+   "id": "f-b-sa-passive-cooling",
+   "channel": "protection",
+   "place": {
+    "country": "ASIA"
+   },
+   "first": "cities",
+   "lands": "households",
+   "ref": {
+    "source": "hx-b-indoor-heat",
+    "terms": [
+     "Cool roofs, shading, ventilation, low-heat-gain materials, and urban greening can reduce indoor temperatures without increasing electricity demand",
+     "later low-cost cooling interventions such as cool roofs for low-income settlements"
+    ],
+    "text": "Cool roofs, shading, ventilation, low-heat-gain materials, and urban greening can reduce indoor temperatures without increasing electricity demand; Ahmedabad's heat action plan included later low-cost cooling interventions such as cool roofs for low-income settlements."
+   },
+   "method": "guidance",
+   "visibility": "studied",
+   "reading": "Passive cooling paid for through public plans reaches households that could not buy cooling themselves, without adding to electricity bills."
+  },
+  {
+   "id": "f-b-cool-roofs-evidence",
+   "channel": "protection",
+   "place": {
+    "country": "WORLD"
+   },
+   "first": "households",
+   "lands": "households",
+   "ref": {
+    "source": "hx-b-cool-roofs-review",
+    "terms": [
+     "Cool roof coatings are low-cost, passive building modifications that can reduce peak indoor air temperatures",
+     "the REFLECT study in Mexico, Burkina Faso, India",
+     "currently in the process of developing empirical evidence"
+    ],
+    "text": "A scoping review describes cool roof coatings as low-cost, passive building modifications that can reduce peak indoor air temperatures; trials such as the REFLECT study in Mexico, Burkina Faso, India and elsewhere are currently in the process of developing empirical evidence on health."
+   },
+   "method": "observed",
+   "visibility": "studied",
+   "reading": "A low-cost protection whose health benefits are still being measured; who pays to apply and renew it is not settled by the evidence."
+  },
+  {
+   "id": "f-b-sa-loose-buildings",
+   "channel": "household",
+   "place": {
+    "country": "ASIA"
+   },
+   "first": "households",
+   "lands": "households",
+   "ref": {
+    "source": "hx-b-climatization",
+    "terms": [
+     "More recently built, loose buildings are predominant in the remaining African regions, Northern India and Bangladesh",
+     "this could increase their energy demand",
+     "challenges to ensure affordable thermal comfort for all"
+    ],
+    "text": "More recently built, loose buildings are predominant in the remaining African regions, Northern India and Bangladesh; for lower-income countries with such recent, lightweight expansion, this could increase their energy demand and pose further challenges to ensure affordable thermal comfort for all."
+   },
+   "method": "modelled",
+   "visibility": "studied",
+   "reading": "Light, recently built housing passes more of the heat, and the cost of keeping cool, to the people who live in it."
+  }
+ ]
+}
