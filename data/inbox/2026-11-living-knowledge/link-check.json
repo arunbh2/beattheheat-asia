@@ -188,10 +188,10 @@
    "356 outdoor workers": true,
    "43% had heard of heatwaves": true,
    "eight districts in five provinces of Nepal": true,
-   "Common protective strategies included taking periodic breaks in the shade, drinking plenty of water, wearing hats or shawls to protect their heads": false,
-   "Daily wage earners, in particular, struggled to take breaks or modify work hours due to economic constraints": false,
-   "If we do not work during the day, we will not have food in the evening": false,
-   "Compared to females, males had lesser practices of heat protection": false
+   "Common protective strategies included taking periodic breaks in the shade, drinking plenty of water, wearing hats or shawls to protect their heads": true,
+   "Daily wage earners, in particular, struggled to take breaks or modify work hours due to economic constraints": true,
+   "If we do not work during the day, we will not have food in the evening": true,
+   "Compared to females, males had lesser practices of heat protection": true
   }
  },
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13329950/fullTextXML": "OK",
@@ -226,5 +226,5 @@
  "https://api.crossref.org/works/10.46610/joidrp.2023.v08i02.001": "OK",
  "https://api.crossref.org/works/10.58631/injurity.v3i2.180": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13381582/fullTextXML": "OK",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12349071/fullTextXML": "FAIL"
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12349071/fullTextXML": "OK"
 }
