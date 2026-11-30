@@ -1,7 +1,7 @@
 ---
 title: "Symphony: evaporative coolers"
 url: https://beattheheat.asia/heat-economy/businesses/symphony/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -49,7 +49,7 @@ Retail and dealer appliance sales.
 
 #### Reach
 
-The reviewed source identifies activity/offers in IN. No independently checked current user/unit count is reproduced
+Not found in the sources read.
 
 #### Climate
 

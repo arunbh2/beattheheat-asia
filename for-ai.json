@@ -37,14 +37,14 @@
     "city_profiles": 22,
     "country_snapshots": 7,
     "heatwaves": 10,
-    "sources": 2446,
+    "sources": 2504,
     "studies_graded": 131,
     "learning_questions": 46,
     "solutions": 131,
     "heat_action_plans_verified": 147,
     "schemes": 98,
     "financial_instruments": 36,
-    "businesses": 91,
+    "businesses": 188,
     "funders": 77,
     "organisations": 367,
     "signals": 33,
@@ -59,7 +59,7 @@
   "why_it_helps_you": [
     {
       "title": "You can check it instead of trusting it.",
-      "text": "2,446 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back."
+      "text": "2,504 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back."
     },
     {
       "title": "It says how sure it is.",

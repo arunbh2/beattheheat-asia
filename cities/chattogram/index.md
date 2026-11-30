@@ -101,9 +101,13 @@ No checked record for this place yet; the records describe what has been found, 
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 
-2 businesses work in Bangladesh
+6 businesses work in Bangladesh
 
+- [Marcel - air coolers and air conditioning](https://beattheheat.asia/heat-economy/businesses/marcel-bd/) Established company
+- [Minister Hi-Tech Park - fans and air conditioning](https://beattheheat.asia/heat-economy/businesses/minister-bd/) Established company
 - [Promethean Power Systems](https://beattheheat.asia/heat-economy/businesses/promethean/) Small or medium business
+- [Transcom Digital - air conditioners](https://beattheheat.asia/heat-economy/businesses/transcom-digital/) Established company
+- [Vision Electronics (RFL) - cooling appliances](https://beattheheat.asia/heat-economy/businesses/vision-rfl/) Established company
 - [Walton - Bangladesh air conditioning](https://beattheheat.asia/heat-economy/businesses/walton/) Established company
 
 No record names this city; these are listed for Bangladesh as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=bd) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)

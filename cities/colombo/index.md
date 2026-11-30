@@ -101,8 +101,11 @@ No checked record for this place yet; the records describe what has been found, 
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 
-1 business works in Sri Lanka
+4 businesses work in Sri Lanka
 
+- [Abans - fans, air coolers and air conditioning](https://beattheheat.asia/heat-economy/businesses/abans/) Established company
+- [DIMO - refrigeration solutions](https://beattheheat.asia/heat-economy/businesses/dimo/) Established company
+- [Hayleys Fentons - air conditioning and ventilation](https://beattheheat.asia/heat-economy/businesses/hayleys-fentons/) Established company
 - [Promethean Power Systems](https://beattheheat.asia/heat-economy/businesses/promethean/) Small or medium business
 
 No record names this city; these are listed for Sri Lanka as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=lk) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)

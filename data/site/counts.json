@@ -1,6 +1,6 @@
 {
  "atRisk": 10,
- "businesses": 91,
+ "businesses": 188,
  "careers": 18,
  "cities": 22,
  "conditionQuestions": 24,
@@ -11,7 +11,7 @@
  "fundingTraced": 52,
  "glossaryFilms": 85,
  "glossaryTerms": 91,
- "growthChanges": 114,
+ "growthChanges": 115,
  "growthDated": 1123,
  "growthRevised": 5,
  "hapVerified": 147,
@@ -31,7 +31,7 @@
  "programmes": 24,
  "schemes": 98,
  "solutions": 131,
- "sources": 2446,
+ "sources": 2504,
  "spCountries": 6,
  "spSchemes": 55,
  "studies": 131

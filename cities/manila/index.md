@@ -173,7 +173,14 @@ No checked record for this place yet; the records describe what has been found, 
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 
-No business listed yet for Philippines.No record names this city; these are listed for Philippines as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=ph) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+4 businesses work in Philippines
+
+- [Carrier Philippines - air conditioning](https://beattheheat.asia/heat-economy/businesses/carrier-ph/) Established company
+- [Igloo - weather index insurance](https://beattheheat.asia/heat-economy/businesses/igloo/) Start-up
+- [Koppel - air conditioning](https://beattheheat.asia/heat-economy/businesses/koppel/) Established company
+- [V-KOOL window films](https://beattheheat.asia/heat-economy/businesses/v-kool/) Established company
+
+No record names this city; these are listed for Philippines as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=ph) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Philippines: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=PH)
 

@@ -1,7 +1,7 @@
 ---
 title: "Voltas: efficient air conditioning"
 url: https://beattheheat.asia/heat-economy/businesses/voltas/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -53,7 +53,7 @@ Equipment sales, dealer/integrator installation and after-sales services.
 
 #### Reach
 
-The reviewed source identifies activity/offers in IN. No independently checked current user/unit count is reproduced
+Not found in the sources read.
 
 #### Climate
 

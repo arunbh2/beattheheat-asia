@@ -191,16 +191,20 @@ Each record links to its source on Where heat's costs land; where a cost lands i
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 
-8 businesses work in Singapore
+12 businesses work in Singapore
 
+- [A-Gas](https://beattheheat.asia/heat-economy/businesses/a-gas/) Established company
 - [AkzoNobel / Dulux - Singapore roof line](https://beattheheat.asia/heat-economy/businesses/akzonobel/) Established company
 - [Azendian Solutions](https://beattheheat.asia/heat-economy/businesses/azendian/) Small or medium business
 - [Barghest Building Performance (bbp)](https://beattheheat.asia/heat-economy/businesses/bbp/) Small or medium business
 - [ENGIE South East Asia - cooling services](https://beattheheat.asia/heat-economy/businesses/engie/) Established company
+- [Fanco - ceiling fans](https://beattheheat.asia/heat-economy/businesses/fanco-sg/) Small or medium business
 - [Gush](https://beattheheat.asia/heat-economy/businesses/gush/) Small or medium business
+- [Igloo - weather index insurance](https://beattheheat.asia/heat-economy/businesses/igloo/) Start-up
 - [Kaer](https://beattheheat.asia/heat-economy/businesses/kaer/) Small or medium business
 - [SensorFlow](https://beattheheat.asia/heat-economy/businesses/sensorflow/) Small or medium business
 - [SP Group - district/centralised cooling](https://beattheheat.asia/heat-economy/businesses/spgroup/) Established company
+- [V-KOOL window films](https://beattheheat.asia/heat-economy/businesses/v-kool/) Established company
 
 No record names this city; these are listed for Singapore as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=sg) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 

@@ -2516,11 +2516,11 @@ Cold storage for food and medicine
 
 Check the funder’s own website for what it funds now and how to apply.
 
-Prime Coalition / Prime Impact Fund routeFoundationEfficient air conditioningHas funded: Gradient ()
+Prime Coalition / Prime Impact Fund routeFoundationEfficient air conditioningHas funded: Gradient - window heat pump ()
 
 #### Heat-related funding we found
 
-- [Gradient,](#deal-prime-gradient) (Not clear)
+- [Gradient - window heat pump,](#deal-prime-gradient) (Not clear)
 
 #### Kinds of protection
 
@@ -3515,7 +3515,7 @@ Shares (equity) | Announced | Power for cooling | India | [Source ](https://www.
 2020 | Keep IT Cool | Shell Foundation |
 not published |
 Not stated | Not clear | Cold storage for food and medicine | Kenya | [Source ](https://shellfoundation.org/news/keep-it-cool-wins-earthshot-prize/) |
-| Gradient | Prime Coalition / Prime Impact Fund |
+| Gradient - window heat pump | Prime Coalition / Prime Impact Fund |
 not published |
 Not stated | Not clear | Efficient air conditioning | United States | [Source ](https://www.primecoalition.org/investee-library/gradient) |
 | Smart Joules | Raintree Family Office |

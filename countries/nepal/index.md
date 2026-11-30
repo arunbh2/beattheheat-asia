@@ -543,7 +543,11 @@ Each record links to its source on Where heat's costs land; where a cost lands i
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 
-No business listed yet for Nepal. Fan, air-conditioner, roofing, cold storage and solar businesses in Nepal were searched; most pages could not be read automatically.Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=np) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+1 business works in Nepal
+
+- [Himstar - air conditioners](https://beattheheat.asia/heat-economy/businesses/himstar-np/) Established company
+
+Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=np) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 
 **Who is already working here.** Organisations whose listed heat work is in Nepal, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=NP)
 

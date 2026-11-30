@@ -153,9 +153,18 @@ Listing does not imply partnership, affiliation or endorsement.
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 
-1 business works in Vietnam
+10 businesses work in Vietnam
 
+- [Daikin Air Conditioning (Vietnam)](https://beattheheat.asia/heat-economy/businesses/daikin-vn/) Established company
+- [Dien Quang - fans](https://beattheheat.asia/heat-economy/businesses/dien-quang/) Established company
+- [Funiki - air conditioning](https://beattheheat.asia/heat-economy/businesses/funiki/) Established company
+- [Igloo - weather index insurance](https://beattheheat.asia/heat-economy/businesses/igloo/) Start-up
+- [Kangaroo - air coolers](https://beattheheat.asia/heat-economy/businesses/kangaroo/) Established company
+- [Nagakawa - air conditioning](https://beattheheat.asia/heat-economy/businesses/nagakawa/) Established company
 - [Reetech - Vietnam air conditioning](https://beattheheat.asia/heat-economy/businesses/reetech/) Established company
+- [Sunhouse - fans and air coolers](https://beattheheat.asia/heat-economy/businesses/sunhouse/) Established company
+- [Transimex - cold storage](https://beattheheat.asia/heat-economy/businesses/transimex/) Established company
+- [V-KOOL window films](https://beattheheat.asia/heat-economy/businesses/v-kool/) Established company
 
 No record names this city; these are listed for Vietnam as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=vn) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 

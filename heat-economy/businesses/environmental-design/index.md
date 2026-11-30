@@ -1,0 +1,114 @@
+---
+title: "Environmental Design Solutions: cooler building design"
+url: https://beattheheat.asia/heat-economy/businesses/environmental-design/
+updated: 2026-10-01
+licence: CC BY 4.0
+---
+
+> Sustainable building consultancy covering cool roofs, green roofs, shading and daylight.
+
+The heat economy · Cooler building design
+
+# Environmental Design Solutions
+
+Sustainable building consultancy covering cool roofs, green roofs, shading and daylight.
+
+**About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://beattheheat.asia/join/).
+
+Each listing says what the business offers in its own words, who buys and uses it, who pays, and the questions to ask. Nothing here is tested by Common Shade, and being listed is not a recommendation.
+
+## At a glance
+
+#### Type of business
+
+Small or medium business
+
+#### Kind of protection
+
+Cooler building design
+
+#### Where
+
+India
+
+#### Based in
+
+India
+
+#### Who buys it
+
+Developers, governments and building owners
+
+#### Who uses it
+
+People in the buildings
+
+#### Who pays
+
+Employers and businesses
+
+#### How it is sold
+
+Sales and services, as described on its own website.
+
+#### Price
+
+No price published in the sources read; ask for a dated local quote.
+
+#### Reach
+
+Not found in the sources read.
+
+#### Climate
+
+Works in dry and humid heat
+
+#### Can help break
+
+[The cooling trap](https://beattheheat.asia/#loop-cooling) · [The energy-poverty trap](https://beattheheat.asia/#loop-energypoverty) · [The sleepless-nights loop](https://beattheheat.asia/#loop-sleep)
+
+#### Website
+
+[www.edsglobal.com ](https://www.edsglobal.com/)
+
+## What the sources show
+
+- The company says: Sustainable building consultancy covering cool roofs, green roofs, shading and daylight. [Environmental Design Solutions - own website ](https://www.edsglobal.com/)
+
+The company's own description; not tested by Common Shade. Checked 2026-11-30.
+
+## How it could help (Common Shade's reading)
+
+If a material or design suits the whole building, it may reduce heat gain and cooling load. Ventilation, night heat and tenure remain conditions.
+
+### Limits and risks
+
+Material claims do not establish safe indoor conditions in every building. Fire, moisture, glare, structure and local certification need checking.
+
+### Trade-offs to check
+
+- **Energy:** Check running power, standby and what happens in a power cut.
+- **Refrigerant:** Where a refrigerant is used, check its type, servicing and recovery.
+- **Water:** Check whether the product uses water and how much.
+- **End of life:** Check repair, spare parts, collection and safe disposal.
+- **Data and privacy:** Where apps, sensors or accounts are used, check consent, purpose and retention.
+- **Credit and contracts:** If credit or a service contract is used, check the full cost and exit terms.
+
+## Before buying, funding or partnering
+
+- Is it designed for this climate, including humid weather and hot nights?
+- Will it work in existing homes, not only new buildings?
+- Who checks that it was built as designed?
+
+**Who could be left out:** Does the design include step-free entry, accessible toilets and a cool room for people who cannot leave the building?
+
+The questions are Common Shade's suggestions, drawn from the evidence above.
+
+## Connected on Common Shade
+
+[India: country snapshot](https://beattheheat.asia/countries/india/) · [Other businesses: Cooler building design](https://beattheheat.asia/heat-economy/businesses/#g-passive-buildings) · [Ideas for businesses and services](https://beattheheat.asia/heat-economy/opportunities/) · [Funding and support](https://beattheheat.asia/heat-economy/money/)
+
+[← All businesses](https://beattheheat.asia/heat-economy/businesses/#environmental-design)
+
+---
+Human edition: https://beattheheat.asia/heat-economy/businesses/environmental-design/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
