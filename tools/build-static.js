@@ -620,6 +620,7 @@ md.push(require("./build-heat-insurance.js").md());
 md.push(require("./build-disability-heat.js").md(SITE));
 md.push(require("./build-heat-economy.js").md(SITE));
 md.push(require("./economy-inclusion-text.js").md(SITE));
+md.push(require("./heat-businesses-text.js").md(SITE));
 md.push(require("./build-heat-economy.js").ledgerMd(SITE));
 md.push(require("./build-heat-economy.js").toolsMd(SITE));
 // ---- The Heat Assembly: page and game by tools/build-heat-assembly.js, the same words from tools/heat-assembly-text.js ----
@@ -751,4 +752,5 @@ require("./build-opportunities.js").context();
 require("./build-living-knowledge.js").context();
 // ---- "Where heat's costs land here" on country and city pages, and the open data (tools/build-heat-economy.js) ----
 require("./build-heat-economy.js").context(ROOT);
+require("./build-heat-businesses.js").context();
 require("./build-heat-economy.js").exportData(ROOT);

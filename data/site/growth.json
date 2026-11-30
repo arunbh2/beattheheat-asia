@@ -1362,6 +1362,17 @@
         "open": "No study found measures how heat adds to the extra costs of disability; few products report who uses them by gender or disability." },
       "links": [{ "to": "loop:poverty", "why": "Lost pay and extra costs feed the poverty-heat trap.", "basis": "editorial" }],
       "pages": [["/heat-economy/#who-carries", "The heat economy: who carries the cost"]], "action": ["Who carries the cost", "/heat-economy/#who-carries"]
+    },
+    {
+      "id": "g-heat-businesses", "kind": "experience", "root": "financing", "added": "2026-11-30", "pr": 397,
+      "title": "Businesses offering protection from heat, country by country",
+      "why": "The businesses section now reaches every kind of protection it describes and many more countries in South and Southeast Asia. Each business has its own page with who pays, who could be left out and what to ask, and the section shows where the market has not built anything yet.",
+      "places": ["region"], "people": ["workers", "women", "disability"], "topics": [],
+      "event": { "what": "Feature published", "date": "2026-11-30" },
+      "review": "Every new business rests on its own website, read for the exact name and product by the content check; a business whose page could not be confirmed is held back. Companies describe their own products and nothing is tested",
+      "effort": { "asked": "Who already sells or delivers protection from heat in South and Southeast Asia, who pays, and who could be left out?", "open": "Ways to pay for cooling and drinking water in the heat have few or no listings; Nepal, Cambodia, Myanmar and Laos have few readable business pages; almost no business page says whether it reaches low-income households, women, persons with disabilities or informal workers." },
+      "links": [{ "to": "loop:energypoverty", "why": "Who pays for cooling decides who keeps cool when energy is costly.", "basis": "editorial" }],
+      "pages": [["/heat-economy/businesses/", "The heat economy: businesses"], ["/heat-economy/businesses/#not-built", "What the market has not built yet"]], "action": ["Find a business", "/heat-economy/businesses/"]
     }
   ]
 }

@@ -1,7 +1,7 @@
 ---
 title: "Sri Lanka: heat country snapshot"
 url: https://beattheheat.asia/countries/sri-lanka/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -548,6 +548,17 @@ Records by part of the economy: Firms and value chains (1)
 - [In a survey of 384 workers at small and medium apparel firms in Sri Lanka's export zones, 81% reported heat stress, and workers linked headaches, dehydration and diminished concentration to needle injuries, by their own accounts.](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-lk-apparel-injuries)
 
 Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+
+**Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
+
+4 businesses work in Sri Lanka
+
+- [Abans - fans, air coolers and air conditioning](https://beattheheat.asia/heat-economy/businesses/abans/) Established company
+- [DIMO - refrigeration solutions](https://beattheheat.asia/heat-economy/businesses/dimo/) Established company
+- [Hayleys Fentons - air conditioning and ventilation](https://beattheheat.asia/heat-economy/businesses/hayleys-fentons/) Established company
+- [Promethean Power Systems](https://beattheheat.asia/heat-economy/businesses/promethean/) Small or medium business
+
+Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=lk) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 
 **Who is already working here.** Organisations whose listed heat work is in Sri Lanka, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=LK)
 

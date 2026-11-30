@@ -1,7 +1,7 @@
 ---
 title: "Thailand: heat country snapshot"
 url: https://beattheheat.asia/countries/thailand/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -510,6 +510,21 @@ Records by part of the economy: Work and earnings (1), Health and care (1), Ener
 - [Across 77 provinces in Thailand, hot temperatures were responsible for most of the AFs of hospital admissions (the share attributable to non-optimum temperatures): 6.71% of outpatient and 4.50% of inpatient hospital admissions. The burden of hospital admissions was greater in females and in children and adolescents.](https://beattheheat.asia/heat-economy/where-costs-land/#f-c-th-hospital-admissions)
 
 Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+
+**Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
+
+8 businesses work in Thailand
+
+- [A-Gas](https://beattheheat.asia/heat-economy/businesses/a-gas/) Established company
+- [Haier Thailand - air conditioning](https://beattheheat.asia/heat-economy/businesses/haier-th/) Established company
+- [Hatari](https://beattheheat.asia/heat-economy/businesses/hatari/) Established company
+- [Igloo - weather index insurance](https://beattheheat.asia/heat-economy/businesses/igloo/) Start-up
+- [Masterkool](https://beattheheat.asia/heat-economy/businesses/masterkool/) Small or medium business
+- [Saijo Denki](https://beattheheat.asia/heat-economy/businesses/saijo-denki/) Established company
+- [SCGJWD - cold chain](https://beattheheat.asia/heat-economy/businesses/scgjwd/) Established company
+- [V-KOOL window films](https://beattheheat.asia/heat-economy/businesses/v-kool/) Established company
+
+Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=th) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 
 **Who is already working here.** Organisations whose listed heat work is in Thailand, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=TH)
 

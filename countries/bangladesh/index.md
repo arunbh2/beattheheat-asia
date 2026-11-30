@@ -1,7 +1,7 @@
 ---
 title: "Bangladesh: heat country snapshot"
 url: https://beattheheat.asia/countries/bangladesh/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -446,6 +446,19 @@ Records by part of the economy: Work and earnings (3), Household budgets (1), Fo
 - [In northeast Bangladesh, postharvest fish losses incurred about 10% and 12% at the farmer and trader levels, with causes including high temperatures and a lack of storage facilities, alongside handling and market problems.](https://beattheheat.asia/heat-economy/where-costs-land/#f-c-bd-fish-losses)
 
 Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+
+**Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
+
+6 businesses work in Bangladesh
+
+- [Marcel - air coolers and air conditioning](https://beattheheat.asia/heat-economy/businesses/marcel-bd/) Established company
+- [Minister Hi-Tech Park - fans and air conditioning](https://beattheheat.asia/heat-economy/businesses/minister-bd/) Established company
+- [Promethean Power Systems](https://beattheheat.asia/heat-economy/businesses/promethean/) Small or medium business
+- [Transcom Digital - air conditioners](https://beattheheat.asia/heat-economy/businesses/transcom-digital/) Established company
+- [Vision Electronics (RFL) - cooling appliances](https://beattheheat.asia/heat-economy/businesses/vision-rfl/) Established company
+- [Walton - Bangladesh air conditioning](https://beattheheat.asia/heat-economy/businesses/walton/) Established company
+
+Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=bd) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 
 **Who is already working here.** Organisations whose listed heat work is in Bangladesh, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=BD)
 

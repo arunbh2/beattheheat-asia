@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Bangkok: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/bangkok/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -205,6 +205,21 @@ Records by part of the economy: Energy (1), Public budgets (4)
 - [In consultations for Bangkok's financing strategy, participants said residents who use local services but are not registered in Bangkok mean some project budgets have to stretch to cover them.](https://beattheheat.asia/heat-economy/where-costs-land/#f-bkk-unregistered)
 
 Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+
+**Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
+
+8 businesses work in Thailand
+
+- [A-Gas](https://beattheheat.asia/heat-economy/businesses/a-gas/) Established company
+- [Haier Thailand - air conditioning](https://beattheheat.asia/heat-economy/businesses/haier-th/) Established company
+- [Hatari](https://beattheheat.asia/heat-economy/businesses/hatari/) Established company
+- [Igloo - weather index insurance](https://beattheheat.asia/heat-economy/businesses/igloo/) Start-up
+- [Masterkool](https://beattheheat.asia/heat-economy/businesses/masterkool/) Small or medium business
+- [Saijo Denki](https://beattheheat.asia/heat-economy/businesses/saijo-denki/) Established company
+- [SCGJWD - cold chain](https://beattheheat.asia/heat-economy/businesses/scgjwd/) Established company
+- [V-KOOL window films](https://beattheheat.asia/heat-economy/businesses/v-kool/) Established company
+
+No record names this city; these are listed for Thailand as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=th) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Thailand: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=TH)
 

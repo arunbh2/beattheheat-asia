@@ -1,0 +1,110 @@
+---
+title: "Oizom - weather monitoring: heat sensors"
+url: https://beattheheat.asia/heat-economy/businesses/oizom/
+updated: 2026-10-01
+licence: CC BY 4.0
+---
+
+> Automatic weather stations measuring temperature and wind, alongside air quality monitors.
+
+The heat economy · Heat sensors
+
+# Oizom - weather monitoring
+
+Automatic weather stations measuring temperature and wind, alongside air quality monitors.
+
+**About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://beattheheat.asia/join/).
+
+Each listing says what the business offers in its own words, who buys and uses it, who pays, and the questions to ask. Nothing here is tested by Common Shade, and being listed is not a recommendation.
+
+## At a glance
+
+#### Type of business
+
+Start-up
+
+#### Kind of protection
+
+Heat sensors
+
+#### Where
+
+India
+
+#### Based in
+
+India
+
+#### Who buys it
+
+Cities, ports, airports and industry
+
+#### Who uses it
+
+People in the monitored areas
+
+#### Who pays
+
+Cities and public agencies
+
+#### How it is sold
+
+Sales and services, as described on its own website.
+
+#### Price
+
+No price published in the sources read; ask for a dated local quote.
+
+#### Reach
+
+Not found in the sources read.
+
+#### Can help break
+
+[The poverty–heat trap](https://beattheheat.asia/#loop-poverty) · [The overwhelmed-clinic loop](https://beattheheat.asia/#loop-clinic)
+
+#### Website
+
+[oizom.com/product/weathercom-automatic-weather-station ](https://oizom.com/product/weathercom-automatic-weather-station/)
+
+## What the sources show
+
+- The company says: Automatic weather stations measuring temperature and wind, alongside air quality monitors. [Oizom - own website ](https://oizom.com/product/weathercom-automatic-weather-station/)
+
+The company's own description; not tested by Common Shade. Checked 2026-11-30.
+
+## How it could help (Common Shade's reading)
+
+If measurements trigger paid rest, shade, water and escalation, they may help prevent illness and lost income. Monitoring alone does not.
+
+### Limits and risks
+
+False reassurance, inaccurate readings, intrusive monitoring and alerts without action are real risks.
+
+### Trade-offs to check
+
+- **Energy:** Check running power, standby and what happens in a power cut.
+- **Refrigerant:** Where a refrigerant is used, check its type, servicing and recovery.
+- **Water:** Check whether the product uses water and how much.
+- **End of life:** Check repair, spare parts, collection and safe disposal.
+- **Data and privacy:** Where apps, sensors or accounts are used, check consent, purpose and retention.
+- **Credit and contracts:** If credit or a service contract is used, check the full cost and exit terms.
+
+## Before buying, funding or partnering
+
+- What will people do when the reading is high?
+- Who checks the sensors are accurate?
+- Have workers agreed how the data is used?
+
+**Who could be left out:** Are sensors placed where women work at home and where persons with disabilities live, not only outdoors?
+
+The questions are Common Shade's suggestions, drawn from the evidence above.
+
+## Connected on Common Shade
+
+[India: country snapshot](https://beattheheat.asia/countries/india/) · [Other businesses: Heat sensors](https://beattheheat.asia/heat-economy/businesses/#g-heat-sensing) · [Ideas for businesses and services](https://beattheheat.asia/heat-economy/opportunities/) · [Funding and support](https://beattheheat.asia/heat-economy/money/)
+
+[← All businesses](https://beattheheat.asia/heat-economy/businesses/#oizom)
+
+---
+Human edition: https://beattheheat.asia/heat-economy/businesses/oizom/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

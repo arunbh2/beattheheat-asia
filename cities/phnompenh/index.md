@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Phnom Penh: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/phnompenh/
-updated: 2026-11-26
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -114,6 +114,10 @@ If something is missing or not quite right, [please tell us](https://beattheheat
 - [World Bank](https://www.worldbank.org/en/region/sar/publication/a-livable-future-protecting-jobs-and-growth-from-extreme-heat-in-south-asia-s-cities): Its 2026 report A Livable Future finds extreme heat already costs South Asia the equivalent of about 31 million full-time jobs a year, and sets out how cities can protect jobs and growth.
 
 Listing does not imply partnership, affiliation or endorsement.
+
+**Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
+
+No business listed yet for Cambodia. Solar, water, cold storage and appliance businesses in Cambodia were searched; no page could be read automatically or described a heat use.No record names this city; these are listed for Cambodia as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=kh) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Cambodia: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=KH)
 

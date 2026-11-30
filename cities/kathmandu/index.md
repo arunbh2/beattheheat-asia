@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Kathmandu: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/kathmandu/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -105,6 +105,14 @@ Plans and law, warnings, rules for heat at work, cooling, money and other cities
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
 No checked record for this place yet; the records describe what has been found, not the place.Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+
+**Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
+
+1 business works in Nepal
+
+- [Himstar - air conditioners](https://beattheheat.asia/heat-economy/businesses/himstar-np/) Established company
+
+No record names this city; these are listed for Nepal as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=np) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Nepal: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=NP)
 

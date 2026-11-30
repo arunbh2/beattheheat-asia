@@ -5,7 +5,7 @@ updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 114 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 115 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-114 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 8 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
+115 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 8 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -224,6 +224,39 @@ Lost pay and extra costs feed the poverty-heat trap.
 [Who carries the cost](https://beattheheat.asia/heat-economy/#who-carries)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Who%20carries%20the%20cost%3A%20gender%2C%20disability%20and%20inclusion&ref=g-heat-economy-inclusion#way-share)
+
+Practical experience contributed · Financing
+
+### Businesses offering protection from heat, country by country
+
+Added 30 November 2026 · Feature published 30 November 2026
+
+Why it matters our readingThe businesses section now reaches every kind of protection it describes and many more countries in South and Southeast Asia. Each business has its own page with who pays, who could be left out and what to ask, and the section shows where the market has not built anything yet.
+
+- South and Southeast Asia
+- Workers in heat-exposed jobs
+- Women whose livelihoods are held back by unequal access
+- Persons with disabilities or long-term illness
+
+ReviewEvery new business rests on its own website, read for the exact name and product by the content check; a business whose page could not be confirmed is held back. Companies describe their own products and nothing is tested.
+
+What it took to add this
+
+- **The question.** Who already sells or delivers protection from heat in South and Southeast Asia, who pays, and who could be left out?
+
+- **What is still open.** Ways to pay for cooling and drinking water in the heat have few or no listings; Nepal, Cambodia, Myanmar and Laos have few readable business pages; almost no business page says whether it reaches low-income households, women, persons with disabilities or informal workers.
+
+See for yourself:
+
+How it connects
+
+- [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty) Vicious cycle · our reading
+Who pays for cooling decides who keeps cool when energy is costly.
+
+[Find a business](https://beattheheat.asia/heat-economy/businesses/)
+[What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Businesses%20offering%20protection%20from%20heat%2C%20country%20by%20country&ref=g-heat-businesses#way-share)
 
 Tool improved · Practical measures
 

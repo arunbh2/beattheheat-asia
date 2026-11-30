@@ -1,0 +1,114 @@
+---
+title: "SUGi - urban forests: shade and greenery"
+url: https://beattheheat.asia/heat-economy/businesses/sugi/
+updated: 2026-10-01
+licence: CC BY 4.0
+---
+
+> Pocket forests planted in cities, with an urban heat profile recorded for each forest.
+
+The heat economy · Shade and greenery
+
+# SUGi - urban forests
+
+Pocket forests planted in cities, with an urban heat profile recorded for each forest.
+
+**About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://beattheheat.asia/join/).
+
+Each listing says what the business offers in its own words, who buys and uses it, who pays, and the questions to ask. Nothing here is tested by Common Shade, and being listed is not a recommendation.
+
+## At a glance
+
+#### Type of business
+
+Non-profit organisation
+
+#### Kind of protection
+
+Shade and greenery
+
+#### Where
+
+United Kingdom, United States
+
+#### Based in
+
+United Kingdom
+
+#### Who buys it
+
+Donors, companies and city partners
+
+#### Who uses it
+
+People living near the forests
+
+#### Who pays
+
+Several payers
+
+#### How it is sold
+
+Sales and services, as described on its own website.
+
+#### Price
+
+No price published in the sources read; ask for a dated local quote.
+
+#### Reach
+
+Not found in the sources read.
+
+#### Climate
+
+Works in dry and humid heat
+
+#### Can help break
+
+[The cooling trap](https://beattheheat.asia/#loop-cooling) · [The sleepless-nights loop](https://beattheheat.asia/#loop-sleep)
+
+#### Website
+
+[www.sugiproject.com/forests/danehy-park-forest ](https://www.sugiproject.com/forests/danehy-park-forest)
+
+## What the sources show
+
+- The company says: Pocket forests planted in cities, with an urban heat profile recorded for each forest. [SUGi - own website ](https://www.sugiproject.com/forests/danehy-park-forest)
+
+The company's own description; not tested by Common Shade. Checked 2026-11-30.
+
+## How it could help (Common Shade's reading)
+
+Shade and evaporation from trees can lower the heat people feel outdoors and the heat surfaces store. Benefits take years to grow and depend on water, upkeep and where trees are placed.
+
+### Limits and risks
+
+Planting counts are not shade delivered: survival, care, water, species and placement decide the benefit, and who can reach the shade matters.
+
+### Trade-offs to check
+
+- **Energy:** Check running power, standby and what happens in a power cut.
+- **Refrigerant:** Where a refrigerant is used, check its type, servicing and recovery.
+- **Water:** Check whether the product uses water and how much.
+- **End of life:** Check repair, spare parts, collection and safe disposal.
+- **Data and privacy:** Where apps, sensors or accounts are used, check consent, purpose and retention.
+- **Credit and contracts:** If credit or a service contract is used, check the full cost and exit terms.
+
+## Before buying, funding or partnering
+
+- Is there water and a paid caretaker for the dry season?
+- Could the improvement push up rents or move vendors out?
+- Is the shade where people actually wait, walk and work?
+
+**Who could be left out:** Can persons who use wheelchairs, older persons and women vendors reach the shade, and is it safe after dark?
+
+The questions are Common Shade's suggestions, drawn from the evidence above.
+
+## Connected on Common Shade
+
+[Other businesses: Shade and greenery](https://beattheheat.asia/heat-economy/businesses/#g-shade-greening) · [Ideas for businesses and services](https://beattheheat.asia/heat-economy/opportunities/) · [Funding and support](https://beattheheat.asia/heat-economy/money/)
+
+[← All businesses](https://beattheheat.asia/heat-economy/businesses/#sugi)
+
+---
+Human edition: https://beattheheat.asia/heat-economy/businesses/sugi/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

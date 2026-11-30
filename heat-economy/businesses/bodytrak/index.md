@@ -1,0 +1,98 @@
+---
+title: "Bodytrak: heat sensors"
+url: https://beattheheat.asia/heat-economy/businesses/bodytrak/
+updated: 2026-11-30
+licence: CC BY 4.0
+---
+
+> Wearable physiological monitoring and alerts for heat-exposed work.
+
+The heat economy · Heat sensors
+
+# Bodytrak
+
+Wearable physiological monitoring and alerts for heat-exposed work.
+
+**About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://beattheheat.asia/join/).
+
+Each listing says what the business offers in its own words, who buys and uses it, who pays, and the questions to ask. Nothing here is tested by Common Shade, and being listed is not a recommendation.
+
+## At a glance
+
+#### Type of business
+
+Small or medium business
+
+#### Kind of protection
+
+Heat sensors
+
+#### Who buys it
+
+Employers and occupational-safety buyers
+
+#### Who uses it
+
+Workers wearing the equipment
+
+#### How it is sold
+
+Wearable devices, monitoring platform and enterprise service contracts.
+
+#### Price
+
+No price published in the sources read; ask for a dated local quote.
+
+#### Reach
+
+No complete country deployment list checked. No independently checked current user/unit count is reproduced (2026-10-28)
+
+#### Can help break
+
+[The poverty–heat trap](https://beattheheat.asia/#loop-poverty) · [The overwhelmed-clinic loop](https://beattheheat.asia/#loop-clinic)
+
+#### Website
+
+[bodytrak.co ](https://bodytrak.co/)
+
+## What the sources show
+
+- Wearable physiological monitoring and alerts for heat-exposed work. The source documents this product/service and intended cooling or heat-risk use. No independently checked company-specific effect size, health effect or poorest-quintile reach is established in this record. [Bodytrak - original source ](https://bodytrak.co/)
+
+The company's own description; not tested by Common Shade. Checked 2026-10-28.
+
+## How it could help (Common Shade's reading)
+
+If validated exposure/physiology information triggers funded work-rest, shade, water and escalation measures, it may help interrupt illness and income-loss pathways. Monitoring alone does not do so. Analytical pathway
+
+### Limits and risks
+
+False reassurance, inaccurate inferred core temperature, intrusive worker surveillance and alerts without paid protective action are material risks. A wearable alert is not a guarantee of individual safety or a substitute for paid rest and environmental controls
+
+### Trade-offs to check
+
+- **Energy:** Devices need batteries/charging; connectivity may fail during outages. A sensor alone does not remove heat load.
+- **Refrigerant:** Not an operating refrigerant technology.
+- **Water:** Some instruments need wet-bulb water; wearable/other models vary. Follow actual calibration and hygiene instructions.
+- **End of life:** Check repairability, spare parts, collection and safe disposal of electronics, batteries, coatings, insulation, textiles and refrigerants as applicable. No company-wide recovery performance checked.
+- **Data and privacy:** Sensors, apps, customer finance and insurance may process sensitive data; check consent, purpose, retention, access and grievance rights. No product-wide privacy audit performed.
+- **Credit and contracts:** If credit, PAYG or a long service contract is used, verify effective cost, collateral, disconnection/default, exit and dispute terms. Not every listed business offers credit.
+
+## Before buying, funding or partnering
+
+- What will people do when the reading is high?
+- Who checks the sensors are accurate?
+- Have workers agreed how the data is used?
+
+**Who could be left out:** Are sensors placed where women work at home and where persons with disabilities live, not only outdoors?
+
+The questions are Common Shade's suggestions, drawn from the evidence above.
+
+## Connected on Common Shade
+
+[Other businesses: Heat sensors](https://beattheheat.asia/heat-economy/businesses/#g-heat-sensing) · [Ideas for businesses and services](https://beattheheat.asia/heat-economy/opportunities/) · [Funding and support](https://beattheheat.asia/heat-economy/money/)
+
+[← All businesses](https://beattheheat.asia/heat-economy/businesses/#bodytrak)
+
+---
+Human edition: https://beattheheat.asia/heat-economy/businesses/bodytrak/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

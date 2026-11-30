@@ -1,0 +1,2369 @@
+[
+ {
+  "id": "a-gas",
+  "name": "A-Gas",
+  "url": "https://www.agas.com/products-and-services/refrigerant-recovery-services/",
+  "home": "https://agas.com/",
+  "hq_country": "GB",
+  "countries": [
+   "GB",
+   "SG",
+   "TH"
+  ],
+  "segment": "refrigerant-services",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Safe servicing, recovery, reclaiming and destruction of the refrigerant gases in air conditioners and refrigerators.",
+  "loops": [
+   "cooling",
+   "global"
+  ],
+  "levers": [
+   "cleancool"
+  ],
+  "settings": [
+   "work"
+  ],
+  "link_it_cuts": "Recovering and destroying leaked or old refrigerants keeps a strong warming gas out of the air, and well-serviced equipment keeps cooling working. This protects the climate and equipment rather than cooling anyone directly.",
+  "product": "Refrigerant recovery services and lifecycle refrigerant management for the air-conditioning and refrigeration industries; the company lists operations in Singapore and Thailand.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Cooling contractors, building owners and equipment owners",
+  "user": "People served by maintained cooling equipment",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.agas.com/products-and-services/refrigerant-recovery-services/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "not-applicable",
+  "suits_why": "A servicing and gas-handling service, not a cooling product.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Refrigerant recovery services and lifecycle refrigerant management for the air-conditioning and refrigeration industries; the company lists operations in Singapore and Thailand.",
+    "source": {
+     "label": "A-Gas - own website",
+     "url": "https://www.agas.com/products-and-services/refrigerant-recovery-services/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Recovery is only as good as the chain of custody: check how gas is collected, stored, transported and destroyed, and who certifies it. Carbon credit claims need independent verification.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-a-gas"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "recoolit",
+  "name": "Recoolit",
+  "url": "https://www.recoolit.com/",
+  "home": "https://recoolit.com/",
+  "hq_country": "ID",
+  "countries": [
+   "ID"
+  ],
+  "segment": "refrigerant-services",
+  "founded": null,
+  "stage": null,
+  "kind": "startup",
+  "side": "supply",
+  "payer": "mixed",
+  "problem": "Safe servicing, recovery, reclaiming and destruction of the refrigerant gases in air conditioners and refrigerators.",
+  "loops": [
+   "cooling",
+   "global"
+  ],
+  "levers": [
+   "cleancool"
+  ],
+  "settings": [
+   "work"
+  ],
+  "link_it_cuts": "Recovering and destroying leaked or old refrigerants keeps a strong warming gas out of the air, and well-serviced equipment keeps cooling working. This protects the climate and equipment rather than cooling anyone directly.",
+  "product": "Recovery of used refrigerant gas from air conditioners and its destruction, with records of equipment, servicing, recovered gas and end-of-life treatment, financed by carbon credits.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Building owners, servicing technicians and buyers of carbon credits",
+  "user": "Technicians and households whose cooling is serviced",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.recoolit.com/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "not-applicable",
+  "suits_why": "A servicing and gas-handling service, not a cooling product.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Recovery of used refrigerant gas from air conditioners and its destruction, with records of equipment, servicing, recovered gas and end-of-life treatment, financed by carbon credits.",
+    "source": {
+     "label": "Recoolit - own website",
+     "url": "https://www.recoolit.com/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Recovery is only as good as the chain of custody: check how gas is collected, stored, transported and destroyed, and who certifies it. Carbon credit claims need independent verification.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-recoolit"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "tradewater",
+  "name": "Tradewater",
+  "url": "https://tradewater.co/refrigerant-solutions",
+  "home": "https://tradewater.co/",
+  "hq_country": "US",
+  "countries": [
+   "US"
+  ],
+  "segment": "refrigerant-services",
+  "founded": null,
+  "stage": null,
+  "kind": "sme",
+  "side": "supply",
+  "payer": "mixed",
+  "problem": "Safe servicing, recovery, reclaiming and destruction of the refrigerant gases in air conditioners and refrigerators.",
+  "loops": [
+   "cooling",
+   "global"
+  ],
+  "levers": [
+   "cleancool"
+  ],
+  "settings": [
+   "work"
+  ],
+  "link_it_cuts": "Recovering and destroying leaked or old refrigerants keeps a strong warming gas out of the air, and well-serviced equipment keeps cooling working. This protects the climate and equipment rather than cooling anyone directly.",
+  "product": "Collection and destruction of old refrigerants and halons, financed through carbon credits.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Owners of old refrigerant stocks and buyers of carbon credits",
+  "user": "Not a cooling service; it removes refrigerants that warm the climate",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://tradewater.co/refrigerant-solutions"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "not-applicable",
+  "suits_why": "A servicing and gas-handling service, not a cooling product.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Collection and destruction of old refrigerants and halons, financed through carbon credits.",
+    "source": {
+     "label": "Tradewater - own website",
+     "url": "https://tradewater.co/refrigerant-solutions"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Recovery is only as good as the chain of custody: check how gas is collected, stored, transported and destroyed, and who certifies it. Carbon credit claims need independent verification.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-tradewater"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "sankalptaru",
+  "name": "SankalpTaru",
+  "url": "https://sankalptaru.org/trees-for-air-pollution/",
+  "home": "https://sankalptaru.org/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "shade-greening",
+  "founded": null,
+  "stage": null,
+  "kind": "nonprofit",
+  "side": "supply",
+  "payer": "mixed",
+  "problem": "Trees, urban forests, shade structures and green cover that shade people and surfaces.",
+  "loops": [
+   "cooling",
+   "sleep"
+  ],
+  "levers": [
+   "coolbydesign"
+  ],
+  "settings": [
+   "neighbourhoods"
+  ],
+  "link_it_cuts": "Shade and evaporation from trees can lower the heat people feel outdoors and the heat surfaces store. Benefits take years to grow and depend on water, upkeep and where trees are placed.",
+  "product": "Tree planting for individuals, companies and programmes; the organisation says every tree planted contributes to cooling the environment.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Individuals, companies and programmes paying for planting",
+  "user": "Communities near the planted trees",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://sankalptaru.org/trees-for-air-pollution/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Shade helps in both climates; evaporative cooling from leaves is stronger in dry heat and needs water.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Tree planting for individuals, companies and programmes; the organisation says every tree planted contributes to cooling the environment.",
+    "source": {
+     "label": "SankalpTaru - own website",
+     "url": "https://sankalptaru.org/trees-for-air-pollution/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Planting counts are not shade delivered: survival, care, water, species and placement decide the benefit, and who can reach the shade matters.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-sankalptaru"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "saytrees",
+  "name": "SayTrees",
+  "url": "https://www.saytrees.org/urban-forestry",
+  "home": "https://saytrees.org/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "shade-greening",
+  "founded": null,
+  "stage": null,
+  "kind": "nonprofit",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Trees, urban forests, shade structures and green cover that shade people and surfaces.",
+  "loops": [
+   "cooling",
+   "sleep"
+  ],
+  "levers": [
+   "coolbydesign"
+  ],
+  "settings": [
+   "neighbourhoods"
+  ],
+  "link_it_cuts": "Shade and evaporation from trees can lower the heat people feel outdoors and the heat surfaces store. Benefits take years to grow and depend on water, upkeep and where trees are placed.",
+  "product": "Dense urban forests planted with the Miyawaki method, which the organisation says reduce the urban heat island effect, funded by companies.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Companies and city partners",
+  "user": "People living and working near the forests",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.saytrees.org/urban-forestry"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Shade helps in both climates; evaporative cooling from leaves is stronger in dry heat and needs water.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Dense urban forests planted with the Miyawaki method, which the organisation says reduce the urban heat island effect, funded by companies.",
+    "source": {
+     "label": "SayTrees - own website",
+     "url": "https://www.saytrees.org/urban-forestry"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Planting counts are not shade delivered: survival, care, water, species and placement decide the benefit, and who can reach the shade matters.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-saytrees"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "blue-star-water",
+  "name": "Blue Star - water coolers",
+  "url": "https://www.bluestarindia.com/products/water-coolers",
+  "home": "https://bluestarindia.com/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "heat-water-services",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Drinking water that is cool, safe and within reach during hot weather, at work, in public places and at home.",
+  "loops": [
+   "poverty"
+  ],
+  "levers": [],
+  "settings": [
+   "work",
+   "schools",
+   "neighbourhoods"
+  ],
+  "link_it_cuts": "Cool, safe drinking water within reach helps people drink enough in the heat. It does not replace rest, shade or cooling.",
+  "product": "Water coolers and bottled-water dispensers that cool drinking water, for offices and homes.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Employers, schools, institutions and households",
+  "user": "Staff, students and visitors who drink the water",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.bluestarindia.com/products/water-coolers"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Drinking water is needed in both climates; humid heat raises sweat loss without cooling the body as well.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Water coolers and bottled-water dispensers that cool drinking water, for offices and homes.",
+    "source": {
+     "label": "Blue Star - own website",
+     "url": "https://www.bluestarindia.com/products/water-coolers"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "A cooler is useful only if it is maintained, hygienic, powered and placed where people can reach it, including persons with disabilities, women and girls.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-blue-star-water"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "elanpro",
+  "name": "Elanpro",
+  "url": "https://elanpro.net/category/water-cooler",
+  "home": "https://elanpro.net/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "heat-water-services",
+  "founded": null,
+  "stage": null,
+  "kind": "sme",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Drinking water that is cool, safe and within reach during hot weather, at work, in public places and at home.",
+  "loops": [
+   "poverty"
+  ],
+  "levers": [],
+  "settings": [
+   "work",
+   "schools",
+   "neighbourhoods"
+  ],
+  "link_it_cuts": "Cool, safe drinking water within reach helps people drink enough in the heat. It does not replace rest, shade or cooling.",
+  "product": "Commercial stainless steel water coolers, alongside commercial refrigeration and pharmacy and vaccine coolers.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Employers, institutions and public sites",
+  "user": "People drinking cooled water at work and in public places",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://elanpro.net/category/water-cooler"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Drinking water is needed in both climates; humid heat raises sweat loss without cooling the body as well.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Commercial stainless steel water coolers, alongside commercial refrigeration and pharmacy and vaccine coolers.",
+    "source": {
+     "label": "Elanpro - own website",
+     "url": "https://elanpro.net/category/water-cooler"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "A cooler is useful only if it is maintained, hygienic, powered and placed where people can reach it, including persons with disabilities, women and girls.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-elanpro"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "kenzen",
+  "name": "Kenzen",
+  "url": "https://kenzen.com/heat-stress-illness-prevention/",
+  "home": "https://kenzen.com/",
+  "hq_country": "US",
+  "countries": [
+   "US"
+  ],
+  "segment": "workplace-heat-services",
+  "founded": null,
+  "stage": null,
+  "kind": "startup",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Products and services that help employers protect workers from heat: monitoring, cooling on site, training and work-rest planning.",
+  "loops": [
+   "poverty",
+   "clinic"
+  ],
+  "levers": [
+   "heatrules"
+  ],
+  "settings": [
+   "work"
+  ],
+  "link_it_cuts": "If an employer uses monitoring or site cooling to change work, rest, shade and water, workers may avoid heat illness and lost pay. Equipment alone does not do so.",
+  "product": "Wearable monitoring with predictive insights so employers can intervene before heat stress puts workers at risk.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Employers in construction, agriculture and industry",
+  "user": "Workers exposed to heat",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://kenzen.com/heat-stress-illness-prevention/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Depends on the product: evaporative coolers suit dry heat; monitoring and garments work in both with limits.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Wearable monitoring with predictive insights so employers can intervene before heat stress puts workers at risk.",
+    "source": {
+     "label": "Kenzen - own website",
+     "url": "https://kenzen.com/heat-stress-illness-prevention/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Monitoring can become surveillance, and alerts help only with paid rest and authority to stop work. Check consent, data use and who pays.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-kenzen"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "ergodyne",
+  "name": "Ergodyne - Chill-Its cooling",
+  "url": "https://www.ergodyne.com/",
+  "home": "https://ergodyne.com/",
+  "hq_country": "US",
+  "countries": [
+   "US"
+  ],
+  "segment": "workplace-heat-services",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Products and services that help employers protect workers from heat: monitoring, cooling on site, training and work-rest planning.",
+  "loops": [
+   "poverty",
+   "clinic"
+  ],
+  "levers": [
+   "heatrules"
+  ],
+  "settings": [
+   "work"
+  ],
+  "link_it_cuts": "If an employer uses monitoring or site cooling to change work, rest, shade and water, workers may avoid heat illness and lost pay. Equipment alone does not do so.",
+  "product": "Chill-Its cooling towels, cooling vests and cooling shirts for workers, with guidance on heat stress and heat-related illnesses.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Employers and safety buyers",
+  "user": "Workers in hot jobs",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.ergodyne.com/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Depends on the product: evaporative coolers suit dry heat; monitoring and garments work in both with limits.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Chill-Its cooling towels, cooling vests and cooling shirts for workers, with guidance on heat stress and heat-related illnesses.",
+    "source": {
+     "label": "Ergodyne - own website",
+     "url": "https://www.ergodyne.com/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Monitoring can become surveillance, and alerts help only with paid rest and authority to stop work. Check consent, data use and who pays.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-ergodyne"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "portacool",
+  "name": "Portacool",
+  "url": "https://www.portacool.com/products/apex-series/apex-500-portable-evaporative-coolers/",
+  "home": "https://portacool.com/",
+  "hq_country": "US",
+  "countries": [
+   "US"
+  ],
+  "segment": "workplace-heat-services",
+  "founded": null,
+  "stage": null,
+  "kind": "sme",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Products and services that help employers protect workers from heat: monitoring, cooling on site, training and work-rest planning.",
+  "loops": [
+   "poverty",
+   "clinic"
+  ],
+  "levers": [
+   "heatrules"
+  ],
+  "settings": [
+   "work"
+  ],
+  "link_it_cuts": "If an employer uses monitoring or site cooling to change work, rest, shade and water, workers may avoid heat illness and lost pay. Equipment alone does not do so.",
+  "product": "Portable evaporative coolers for worksites, warehouses and other hot open spaces.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Employers and site managers",
+  "user": "Workers on hot sites",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.portacool.com/products/apex-series/apex-500-portable-evaporative-coolers/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Depends on the product: evaporative coolers suit dry heat; monitoring and garments work in both with limits.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Portable evaporative coolers for worksites, warehouses and other hot open spaces.",
+    "source": {
+     "label": "Portacool - own website",
+     "url": "https://www.portacool.com/products/apex-series/apex-500-portable-evaporative-coolers/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Monitoring can become surveillance, and alerts help only with paid rest and authority to stop work. Check consent, data use and who pays.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-portacool"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "mahyco",
+  "name": "Mahyco",
+  "url": "https://www.mahyco.com/climate-smart-agriculture.html",
+  "home": "https://mahyco.com/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "heat-resilient-agriculture",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Seeds, greenhouse cooling and farm systems that help crops and farm work cope with heat.",
+  "loops": [
+   "farmdebt"
+  ],
+  "levers": [],
+  "settings": [
+   "work"
+  ],
+  "link_it_cuts": "Heat-tolerant varieties and cooled growing spaces may keep harvests and incomes steadier in hot seasons. They do not protect farm workers' bodies.",
+  "product": "Seeds that the company says are bred to be resilient to drought, heat, salt, pests and diseases.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Farmers",
+  "user": "Farming households",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.mahyco.com/climate-smart-agriculture.html"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Depends on the crop and system; greenhouse evaporative cooling works best in dry heat.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Seeds that the company says are bred to be resilient to drought, heat, salt, pests and diseases.",
+    "source": {
+     "label": "Mahyco - own website",
+     "url": "https://www.mahyco.com/climate-smart-agriculture.html"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Seed and equipment claims vary by place and season; costs, credit, water and who does the extra work need checking.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-mahyco"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "netafim",
+  "name": "Netafim - greenhouse cooling",
+  "url": "https://www.netafim.com/en/greenhouse/greenhouse-technology/",
+  "home": "https://netafim.com/",
+  "hq_country": "IL",
+  "countries": [
+   "IL"
+  ],
+  "segment": "heat-resilient-agriculture",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Seeds, greenhouse cooling and farm systems that help crops and farm work cope with heat.",
+  "loops": [
+   "farmdebt"
+  ],
+  "levers": [],
+  "settings": [
+   "work"
+  ],
+  "link_it_cuts": "Heat-tolerant varieties and cooled growing spaces may keep harvests and incomes steadier in hot seasons. They do not protect farm workers' bodies.",
+  "product": "Climate-controlled greenhouse systems, including cooling systems with pads and fans and screen systems.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Commercial growers and farmer groups",
+  "user": "Growers and farm workers",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.netafim.com/en/greenhouse/greenhouse-technology/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Depends on the crop and system; greenhouse evaporative cooling works best in dry heat.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Climate-controlled greenhouse systems, including cooling systems with pads and fans and screen systems.",
+    "source": {
+     "label": "Netafim - own website",
+     "url": "https://www.netafim.com/en/greenhouse/greenhouse-technology/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Seed and equipment claims vary by place and season; costs, credit, water and who does the extra work need checking.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-netafim"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "rivulis",
+  "name": "Rivulis - greenhouse foggers",
+  "url": "https://www.rivulis.com/category_product/products/sprinklers-jets/",
+  "home": "https://rivulis.com/",
+  "hq_country": "IL",
+  "countries": [
+   "IL"
+  ],
+  "segment": "heat-resilient-agriculture",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Seeds, greenhouse cooling and farm systems that help crops and farm work cope with heat.",
+  "loops": [
+   "farmdebt"
+  ],
+  "levers": [],
+  "settings": [
+   "work"
+  ],
+  "link_it_cuts": "Heat-tolerant varieties and cooled growing spaces may keep harvests and incomes steadier in hot seasons. They do not protect farm workers' bodies.",
+  "product": "Foggers and misters that the company describes as a solution for cooling and humidifying greenhouses.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Growers",
+  "user": "Growers and farm workers",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.rivulis.com/category_product/products/sprinklers-jets/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Depends on the crop and system; greenhouse evaporative cooling works best in dry heat.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Foggers and misters that the company describes as a solution for cooling and humidifying greenhouses.",
+    "source": {
+     "label": "Rivulis - own website",
+     "url": "https://www.rivulis.com/category_product/products/sprinklers-jets/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Seed and equipment claims vary by place and season; costs, credit, water and who does the extra work need checking.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-rivulis"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "bajaj-allianz-weather",
+  "name": "Bajaj Allianz - weather-based crop insurance",
+  "url": "https://www.bajajgeneralinsurance.com/weather-based-crop-insurance.html",
+  "home": "https://bajajgeneralinsurance.com/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "heat-insurance",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "programme",
+  "problem": "Insurance that pays out on weather triggers, including temperature, to cover income losses.",
+  "loops": [
+   "farmdebt",
+   "protection"
+  ],
+  "levers": [
+   "farmcredit",
+   "riskpools"
+  ],
+  "settings": [
+   "work"
+  ],
+  "link_it_cuts": "A timely payout under the contract's terms may soften an income shock. Insurance does not prevent heat exposure.",
+  "product": "Weather-based crop insurance that uses weather parameters as indicators, with compensation for crop losses from conditions including heatwaves.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Farmers, through government crop insurance schemes",
+  "user": "Farming households",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.bajajgeneralinsurance.com/weather-based-crop-insurance.html"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "not-applicable",
+  "suits_why": "Financial cover, not cooling. The trigger and who is covered decide relevance.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Weather-based crop insurance that uses weather parameters as indicators, with compensation for crop losses from conditions including heatwaves.",
+    "source": {
+     "label": "Bajaj Allianz - own website",
+     "url": "https://www.bajajgeneralinsurance.com/weather-based-crop-insurance.html"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Basis risk, exclusions, premiums, renewal, complaints routes and when cash reaches people all matter.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-bajaj-allianz-weather"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "climax-fans",
+  "name": "Climax Fans",
+  "url": "https://climaxfans.com/",
+  "home": "https://climaxfans.com/",
+  "hq_country": "PK",
+  "countries": [
+   "PK"
+  ],
+  "segment": "efficient-fans",
+  "founded": null,
+  "stage": null,
+  "kind": "sme",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Ceiling, table, pedestal, rechargeable and ventilation fans.",
+  "loops": [
+   "energypoverty",
+   "sleep",
+   "poverty"
+  ],
+  "levers": [
+   "cleancool",
+   "coolnights"
+  ],
+  "settings": [
+   "homes",
+   "work",
+   "schools"
+  ],
+  "link_it_cuts": "Air movement can help the body lose heat using far less power than compressors. It does not lower air temperature or protect in every exposure.",
+  "product": "Ceiling, pedestal, exhaust and bracket fans made in Pakistan.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Households and businesses",
+  "user": "People cooled by the fans",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://climaxfans.com/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Fans help in either climate, but benefit depends on air temperature, humidity, health and clothing; there is no universal safe fan threshold.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Ceiling, pedestal, exhaust and bracket fans made in Pakistan.",
+    "source": {
+     "label": "Climax Fans - own website",
+     "url": "https://climaxfans.com/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "A fan is not enough in all extreme heat; a cooler space and rest may be needed.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-climax-fans"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "tamoor-fans",
+  "name": "Tamoor Fans",
+  "url": "https://www.tamoorfans.com/",
+  "home": "https://tamoorfans.com/",
+  "hq_country": "PK",
+  "countries": [
+   "PK"
+  ],
+  "segment": "efficient-fans",
+  "founded": null,
+  "stage": null,
+  "kind": "sme",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Ceiling, table, pedestal, rechargeable and ventilation fans.",
+  "loops": [
+   "energypoverty",
+   "sleep",
+   "poverty"
+  ],
+  "levers": [
+   "cleancool",
+   "coolnights"
+  ],
+  "settings": [
+   "homes",
+   "work",
+   "schools"
+  ],
+  "link_it_cuts": "Air movement can help the body lose heat using far less power than compressors. It does not lower air temperature or protect in every exposure.",
+  "product": "Ceiling fans, including an energy-saving series, rechargeable fans and hybrid AC/DC fans.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Households and businesses",
+  "user": "People cooled by the fans",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.tamoorfans.com/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Fans help in either climate, but benefit depends on air temperature, humidity, health and clothing; there is no universal safe fan threshold.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Ceiling fans, including an energy-saving series, rechargeable fans and hybrid AC/DC fans.",
+    "source": {
+     "label": "Tamoor Fans - own website",
+     "url": "https://www.tamoorfans.com/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "A fan is not enough in all extreme heat; a cooler space and rest may be needed.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-tamoor-fans"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "haier-pk",
+  "name": "Haier Pakistan - air conditioning",
+  "url": "https://www.haier.com/pk/about-haier/news/20261128_297099.shtml",
+  "home": "https://haier.com/",
+  "hq_country": "PK",
+  "countries": [
+   "PK"
+  ],
+  "segment": "efficient-ac",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Air conditioners, chillers and their installation, servicing and repair.",
+  "loops": [
+   "cooling",
+   "global",
+   "energypoverty",
+   "sleep"
+  ],
+  "levers": [
+   "cleancool",
+   "coolnights"
+  ],
+  "settings": [
+   "homes",
+   "work"
+  ],
+  "link_it_cuts": "Well-sized, efficient, maintained cooling may reduce indoor heat while limiting energy use. Tariffs, outages, refrigerant leaks and rejected heat can work against other goals.",
+  "product": "Inverter air conditioners for the Pakistan market, including a model the company presents as built for Pakistan's summers and unstable grid.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Households and businesses",
+  "user": "People in cooled rooms",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.haier.com/pk/about-haier/news/20261128_297099.shtml"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Air conditioning can cool and dry air in either climate; very high outdoor heat reduces capacity and raises demand.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Inverter air conditioners for the Pakistan market, including a model the company presents as built for Pakistan's summers and unstable grid.",
+    "source": {
+     "label": "Haier Pakistan - own website",
+     "url": "https://www.haier.com/pk/about-haier/news/20261128_297099.shtml"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Heat rejected outdoors warms surroundings. Running costs, outages, repair and who can afford it remain critical.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-haier-pk"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "orient-pk",
+  "name": "Orient Electronics - Pakistan air conditioning",
+  "url": "https://www.orient.com.pk/air-conditioners.html",
+  "home": "https://orient.com.pk/",
+  "hq_country": "PK",
+  "countries": [
+   "PK"
+  ],
+  "segment": "efficient-ac",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Air conditioners, chillers and their installation, servicing and repair.",
+  "loops": [
+   "cooling",
+   "global",
+   "energypoverty",
+   "sleep"
+  ],
+  "levers": [
+   "cleancool",
+   "coolnights"
+  ],
+  "settings": [
+   "homes",
+   "work"
+  ],
+  "link_it_cuts": "Well-sized, efficient, maintained cooling may reduce indoor heat while limiting energy use. Tariffs, outages, refrigerant leaks and rejected heat can work against other goals.",
+  "product": "Inverter air conditioners for the Pakistan market.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Households and businesses",
+  "user": "People in cooled rooms",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.orient.com.pk/air-conditioners.html"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Air conditioning can cool and dry air in either climate; very high outdoor heat reduces capacity and raises demand.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Inverter air conditioners for the Pakistan market.",
+    "source": {
+     "label": "Orient Electronics - own website",
+     "url": "https://www.orient.com.pk/air-conditioners.html"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Heat rejected outdoors warms surroundings. Running costs, outages, repair and who can afford it remain critical.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-orient-pk"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "tcl-pk",
+  "name": "TCL Pakistan - air conditioning",
+  "url": "https://www.tcl.com/pk/en/air-conditioners",
+  "home": "https://tcl.com/",
+  "hq_country": "PK",
+  "countries": [
+   "PK"
+  ],
+  "segment": "efficient-ac",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Air conditioners, chillers and their installation, servicing and repair.",
+  "loops": [
+   "cooling",
+   "global",
+   "energypoverty",
+   "sleep"
+  ],
+  "levers": [
+   "cleancool",
+   "coolnights"
+  ],
+  "settings": [
+   "homes",
+   "work"
+  ],
+  "link_it_cuts": "Well-sized, efficient, maintained cooling may reduce indoor heat while limiting energy use. Tariffs, outages, refrigerant leaks and rejected heat can work against other goals.",
+  "product": "Inverter air conditioners for Pakistan, with models the company says keep full capacity in high temperatures.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Households and businesses",
+  "user": "People in cooled rooms",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.tcl.com/pk/en/air-conditioners"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Air conditioning can cool and dry air in either climate; very high outdoor heat reduces capacity and raises demand.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Inverter air conditioners for Pakistan, with models the company says keep full capacity in high temperatures.",
+    "source": {
+     "label": "TCL Pakistan - own website",
+     "url": "https://www.tcl.com/pk/en/air-conditioners"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Heat rejected outdoors warms surroundings. Running costs, outages, repair and who can afford it remain critical.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-tcl-pk"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "nas-gas",
+  "name": "Nas Gas - air and water coolers",
+  "url": "https://nasgas.com/",
+  "home": "https://nasgas.com/",
+  "hq_country": "PK",
+  "countries": [
+   "PK"
+  ],
+  "segment": "evaporative-cooling",
+  "founded": null,
+  "stage": null,
+  "kind": "sme",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Air coolers and evaporative cooling systems that cool air by evaporating water.",
+  "loops": [
+   "energypoverty",
+   "cooling",
+   "energywater"
+  ],
+  "levers": [
+   "cleancool"
+  ],
+  "settings": [
+   "homes",
+   "work",
+   "schools"
+  ],
+  "link_it_cuts": "Where the air is dry enough, evaporation cools with less electricity than compressors. Added humidity, water scarcity or poor upkeep can undo the benefit.",
+  "product": "Room air coolers and water coolers among its home appliances.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Households and businesses",
+  "user": "People cooled at home and at work",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://nasgas.com/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "hot-dry",
+  "suits_why": "Works best in dry heat; in humid air direct evaporation gives little cooling and adds moisture.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Room air coolers and water coolers among its home appliances.",
+    "source": {
+     "label": "Nas Gas - own website",
+     "url": "https://nasgas.com/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Needs water, ventilation and cleaning; no room temperature or health outcome is assumed.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-nas-gas"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "minister-bd",
+  "name": "Minister Hi-Tech Park - fans and air conditioning",
+  "url": "https://ministerbd.com/home-appliances/small-appliances/fan.html",
+  "home": "https://ministerbd.com/",
+  "hq_country": "BD",
+  "countries": [
+   "BD"
+  ],
+  "segment": "efficient-fans",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Ceiling, table, pedestal, rechargeable and ventilation fans.",
+  "loops": [
+   "energypoverty",
+   "sleep",
+   "poverty"
+  ],
+  "levers": [
+   "cleancool",
+   "coolnights"
+  ],
+  "settings": [
+   "homes",
+   "work",
+   "schools"
+  ],
+  "link_it_cuts": "Air movement can help the body lose heat using far less power than compressors. It does not lower air temperature or protect in every exposure.",
+  "product": "Fans, including rechargeable fans, and air conditioners made and sold in Bangladesh, with instalment purchase.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Households",
+  "user": "People cooled at home",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://ministerbd.com/home-appliances/small-appliances/fan.html"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Fans help in either climate, but benefit depends on air temperature, humidity, health and clothing; there is no universal safe fan threshold.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Fans, including rechargeable fans, and air conditioners made and sold in Bangladesh, with instalment purchase.",
+    "source": {
+     "label": "Minister Hi-Tech Park - own website",
+     "url": "https://ministerbd.com/home-appliances/small-appliances/fan.html"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "A fan is not enough in all extreme heat; a cooler space and rest may be needed.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-minister-bd"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "marcel-bd",
+  "name": "Marcel - air coolers and air conditioning",
+  "url": "https://marcelbd.com/",
+  "home": "https://marcelbd.com/",
+  "hq_country": "BD",
+  "countries": [
+   "BD"
+  ],
+  "segment": "evaporative-cooling",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Air coolers and evaporative cooling systems that cool air by evaporating water.",
+  "loops": [
+   "energypoverty",
+   "cooling",
+   "energywater"
+  ],
+  "levers": [
+   "cleancool"
+  ],
+  "settings": [
+   "homes",
+   "work",
+   "schools"
+  ],
+  "link_it_cuts": "Where the air is dry enough, evaporation cools with less electricity than compressors. Added humidity, water scarcity or poor upkeep can undo the benefit.",
+  "product": "Air coolers and air conditioners among its home appliances in Bangladesh.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Households",
+  "user": "People cooled at home",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://marcelbd.com/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "hot-dry",
+  "suits_why": "Works best in dry heat; in humid air direct evaporation gives little cooling and adds moisture.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Air coolers and air conditioners among its home appliances in Bangladesh.",
+    "source": {
+     "label": "Marcel - own website",
+     "url": "https://marcelbd.com/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Needs water, ventilation and cleaning; no room temperature or health outcome is assumed.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-marcel-bd"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "himstar-np",
+  "name": "Himstar - air conditioners",
+  "url": "https://himstar.com.np/",
+  "home": "https://himstar.com.np/",
+  "hq_country": "NP",
+  "countries": [
+   "NP"
+  ],
+  "segment": "efficient-ac",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Air conditioners, chillers and their installation, servicing and repair.",
+  "loops": [
+   "cooling",
+   "global",
+   "energypoverty",
+   "sleep"
+  ],
+  "levers": [
+   "cleancool",
+   "coolnights"
+  ],
+  "settings": [
+   "homes",
+   "work"
+  ],
+  "link_it_cuts": "Well-sized, efficient, maintained cooling may reduce indoor heat while limiting energy use. Tariffs, outages, refrigerant leaks and rejected heat can work against other goals.",
+  "product": "Air conditioners among its appliances sold in Nepal.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Households and businesses",
+  "user": "People in cooled rooms",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://himstar.com.np/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Air conditioning can cool and dry air in either climate; very high outdoor heat reduces capacity and raises demand.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Air conditioners among its appliances sold in Nepal.",
+    "source": {
+     "label": "Himstar - own website",
+     "url": "https://himstar.com.np/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Heat rejected outdoors warms surroundings. Running costs, outages, repair and who can afford it remain critical.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-himstar-np"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "abans",
+  "name": "Abans - fans, air coolers and air conditioning",
+  "url": "https://buyabans.com/home-appliance/fans",
+  "home": "https://buyabans.com/",
+  "hq_country": "LK",
+  "countries": [
+   "LK"
+  ],
+  "segment": "efficient-fans",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Ceiling, table, pedestal, rechargeable and ventilation fans.",
+  "loops": [
+   "energypoverty",
+   "sleep",
+   "poverty"
+  ],
+  "levers": [
+   "cleancool",
+   "coolnights"
+  ],
+  "settings": [
+   "homes",
+   "work",
+   "schools"
+  ],
+  "link_it_cuts": "Air movement can help the body lose heat using far less power than compressors. It does not lower air temperature or protect in every exposure.",
+  "product": "Ceiling, pedestal, wall and industrial fans, air coolers and air conditioners sold in Sri Lanka.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Households and businesses",
+  "user": "People cooled at home and at work",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://buyabans.com/home-appliance/fans"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Fans help in either climate, but benefit depends on air temperature, humidity, health and clothing; there is no universal safe fan threshold.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Ceiling, pedestal, wall and industrial fans, air coolers and air conditioners sold in Sri Lanka.",
+    "source": {
+     "label": "Abans - own website",
+     "url": "https://buyabans.com/home-appliance/fans"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "A fan is not enough in all extreme heat; a cooler space and rest may be needed.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-abans"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "hayleys-fentons",
+  "name": "Hayleys Fentons - air conditioning and ventilation",
+  "url": "https://hayleysfentons.com/air-conditioning-and-ventilation/",
+  "home": "https://hayleysfentons.com/",
+  "hq_country": "LK",
+  "countries": [
+   "LK"
+  ],
+  "segment": "efficient-ac",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Air conditioners, chillers and their installation, servicing and repair.",
+  "loops": [
+   "cooling",
+   "global",
+   "energypoverty",
+   "sleep"
+  ],
+  "levers": [
+   "cleancool",
+   "coolnights"
+  ],
+  "settings": [
+   "homes",
+   "work"
+  ],
+  "link_it_cuts": "Well-sized, efficient, maintained cooling may reduce indoor heat while limiting energy use. Tariffs, outages, refrigerant leaks and rejected heat can work against other goals.",
+  "product": "Design and installation of air-conditioning and ventilation systems for buildings in Sri Lanka.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Building owners and developers",
+  "user": "People in the buildings",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://hayleysfentons.com/air-conditioning-and-ventilation/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Air conditioning can cool and dry air in either climate; very high outdoor heat reduces capacity and raises demand.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Design and installation of air-conditioning and ventilation systems for buildings in Sri Lanka.",
+    "source": {
+     "label": "Hayleys Fentons - own website",
+     "url": "https://hayleysfentons.com/air-conditioning-and-ventilation/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Heat rejected outdoors warms surroundings. Running costs, outages, repair and who can afford it remain critical.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-hayleys-fentons"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "dimo",
+  "name": "DIMO - refrigeration solutions",
+  "url": "https://www.dimolanka.com/",
+  "home": "https://dimolanka.com/",
+  "hq_country": "LK",
+  "countries": [
+   "LK"
+  ],
+  "segment": "cold-chains",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Cold rooms, precooling, refrigerated transport and cold chain monitoring for food and goods.",
+  "loops": [
+   "farmdebt",
+   "squeeze"
+  ],
+  "levers": [
+   "cleancool"
+  ],
+  "settings": [
+   "work",
+   "neighbourhoods"
+  ],
+  "link_it_cuts": "If reliable cold storage or transport reduces spoilage, producers and sellers may keep more saleable output and income. This protects products and livelihoods, not workers' bodies.",
+  "product": "Refrigeration solutions among its engineering businesses in Sri Lanka.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Businesses and institutions",
+  "user": "Businesses that keep goods cold",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.dimolanka.com/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Engineered refrigeration can serve both climates within its rated ambient range; humidity adds load.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Refrigeration solutions among its engineering businesses in Sri Lanka.",
+    "source": {
+     "label": "DIMO - own website",
+     "url": "https://www.dimolanka.com/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Storage protects products, not necessarily workers; use, reliable markets, power backup and operator skills decide the value.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-dimo"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "vision-rfl",
+  "name": "Vision Electronics (RFL) - cooling appliances",
+  "url": "https://www.rflbd.com/",
+  "home": "https://rflbd.com/",
+  "hq_country": "BD",
+  "countries": [
+   "BD"
+  ],
+  "segment": "efficient-ac",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Air conditioners, chillers and their installation, servicing and repair.",
+  "loops": [
+   "cooling",
+   "global",
+   "energypoverty",
+   "sleep"
+  ],
+  "levers": [
+   "cleancool",
+   "coolnights"
+  ],
+  "settings": [
+   "homes",
+   "work"
+  ],
+  "link_it_cuts": "Well-sized, efficient, maintained cooling may reduce indoor heat while limiting energy use. Tariffs, outages, refrigerant leaks and rejected heat can work against other goals.",
+  "product": "Cooling appliances, including air conditioners and refrigerators, made and sold in Bangladesh under the Vision brand.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Households",
+  "user": "People cooled at home",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.rflbd.com/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Air conditioning can cool and dry air in either climate; very high outdoor heat reduces capacity and raises demand.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Cooling appliances, including air conditioners and refrigerators, made and sold in Bangladesh under the Vision brand.",
+    "source": {
+     "label": "Vision Electronics (RFL) - own website",
+     "url": "https://www.rflbd.com/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Heat rejected outdoors warms surroundings. Running costs, outages, repair and who can afford it remain critical.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-vision-rfl"
+  ],
+  "wave": "a"
+ },
+ {
+  "id": "transcom-digital",
+  "name": "Transcom Digital - air conditioners",
+  "url": "https://transcomdigital.com/air-conditioner",
+  "home": "https://transcomdigital.com/",
+  "hq_country": "BD",
+  "countries": [
+   "BD"
+  ],
+  "segment": "efficient-ac",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Air conditioners, chillers and their installation, servicing and repair.",
+  "loops": [
+   "cooling",
+   "global",
+   "energypoverty",
+   "sleep"
+  ],
+  "levers": [
+   "cleancool",
+   "coolnights"
+  ],
+  "settings": [
+   "homes",
+   "work"
+  ],
+  "link_it_cuts": "Well-sized, efficient, maintained cooling may reduce indoor heat while limiting energy use. Tariffs, outages, refrigerant leaks and rejected heat can work against other goals.",
+  "product": "A retailer selling residential and commercial air conditioners in Bangladesh, with installation and brand warranty.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Households and businesses",
+  "user": "People in cooled rooms",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://transcomdigital.com/air-conditioner"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Air conditioning can cool and dry air in either climate; very high outdoor heat reduces capacity and raises demand.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: A retailer selling residential and commercial air conditioners in Bangladesh, with installation and brand warranty.",
+    "source": {
+     "label": "Transcom Digital - own website",
+     "url": "https://transcomdigital.com/air-conditioner"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Heat rejected outdoors warms surroundings. Running costs, outages, repair and who can afford it remain critical.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-transcom-digital"
+  ],
+  "wave": "a"
+ }
+]

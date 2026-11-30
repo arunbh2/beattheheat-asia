@@ -1,0 +1,103 @@
+---
+title: "ICICI Lombard - Heat Index Cover: heat insurance"
+url: https://beattheheat.asia/heat-economy/businesses/icici/
+updated: 2026-11-30
+licence: CC BY 4.0
+---
+
+> Heat Index Cover described for women associated with SEWA in its FY2025 ESG report.
+
+The heat economy · Heat insurance
+
+# ICICI Lombard - Heat Index Cover
+
+Heat Index Cover described for women associated with SEWA in its FY2025 ESG report.
+
+**About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://beattheheat.asia/join/).
+
+Each listing says what the business offers in its own words, who buys and uses it, who pays, and the questions to ask. Nothing here is tested by Common Shade, and being listed is not a recommendation.
+
+## At a glance
+
+#### Type of business
+
+Established company
+
+#### Kind of protection
+
+Heat insurance
+
+#### Where
+
+India
+
+#### Who buys it
+
+Programme/premium sponsors and eligible policy purchasers
+
+#### Who uses it
+
+Eligible insured women workers
+
+#### How it is sold
+
+Insurance underwriting/distribution through programme partners.
+
+#### Price
+
+No price published in the sources read; ask for a dated local quote.
+
+#### Reach
+
+Not found in the sources read.
+
+#### Can help break
+
+[The poverty–heat trap](https://beattheheat.asia/#loop-poverty) · [The protection-gap loop](https://beattheheat.asia/#loop-protection) · [The medical-debt trap](https://beattheheat.asia/#loop-debt)
+
+#### Website
+
+[www.icicilombard.com ](https://www.icicilombard.com/)
+
+## What the sources show
+
+- Heat Index Cover described for women associated with SEWA in its FY2025 ESG report. The source documents this product/service and intended cooling or heat-risk use. No independently checked company-specific effect size, health effect or poorest-quintile reach is established in this record. [ICICI Lombard ESG report FY2025 - original source ](https://www.icicilombard.com/docs/default-source/esg/icici-lombard-esg-report-fy2025.pdf)
+- Identity/history: Original company history explicitly dates inception to 2001. [Original company history/profile ](https://www.icicilombard.com/about-us)
+
+The company's own description; not tested by Common Shade. Checked 2026-10-28.
+
+## How it could help (Common Shade's reading)
+
+A contractually eligible, timely payout may limit an income or liquidity shock. Premiums, trigger alignment and cash arrival determine this pathway
+
+### Limits and risks
+
+Basis risk, exclusions, waiting periods, premium support, renewal, grievance routes and timing of beneficiary cash matter. Insurance does not prevent heat exposure. Historical programme checked, not a current open retail offer. It does not establish that all informal workers qualify. Known: published commercial product/service or documented operating use. Inferred: the loop/levers mapping, customer-to-beneficiary pathway and conditional transferability. Uncertain: independently checked effects, full lifetime costs, poorest-quintile uptake and current contract terms.
+
+### Trade-offs to check
+
+- **Energy:** No direct cooling energy use; payout-funded equipment or activity may have separate impacts.
+- **Refrigerant:** Not a refrigerant product.
+- **Water:** No direct cooling-water use; premium and payout design do not replace water services.
+- **End of life:** Check repairability, spare parts, collection and safe disposal of electronics, batteries, coatings, insulation, textiles and refrigerants as applicable. No company-wide recovery performance checked.
+- **Data and privacy:** Sensors, apps, customer finance and insurance may process sensitive data; check consent, purpose, retention, access and grievance rights. No product-wide privacy audit performed.
+- **Credit and contracts:** If credit, PAYG or a long service contract is used, verify effective cost, collateral, disconnection/default, exit and dispute terms. Not every listed business offers credit.
+
+## Before buying, funding or partnering
+
+- Could someone lose income on a hot day and still get no payout?
+- Who pays the premium next year?
+- How fast is the money paid, and how?
+
+**Who could be left out:** Can women, informal workers and persons with disabilities enrol in formats they can use, and is disability an exclusion?
+
+The questions are Common Shade's suggestions, drawn from the evidence above.
+
+## Connected on Common Shade
+
+[India: country snapshot](https://beattheheat.asia/countries/india/) · [Other businesses: Heat insurance](https://beattheheat.asia/heat-economy/businesses/#g-heat-insurance) · [ICICI Lombard in the heat network](https://beattheheat.asia/heat-network/#icicilombard) · [Ideas for businesses and services](https://beattheheat.asia/heat-economy/opportunities/) · [Funding and support](https://beattheheat.asia/heat-economy/money/)
+
+[← All businesses](https://beattheheat.asia/heat-economy/businesses/#icici)
+
+---
+Human edition: https://beattheheat.asia/heat-economy/businesses/icici/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

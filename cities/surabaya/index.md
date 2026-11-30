@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Surabaya: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/surabaya/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -96,6 +96,26 @@ Plans and law, warnings, rules for heat at work, cooling, money and other cities
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
 No checked record for this place yet; the records describe what has been found, not the place.Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+
+**Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
+
+13 businesses work in Indonesia
+
+- [Arashi - fans](https://beattheheat.asia/heat-economy/businesses/arashi/) Established company
+- [Coldspace](https://beattheheat.asia/heat-economy/businesses/coldspace/) Small or medium business
+- [Cosmos - air coolers](https://beattheheat.asia/heat-economy/businesses/cosmos-id/) Established company
+- [Gree Indonesia](https://beattheheat.asia/heat-economy/businesses/gree-id/) Established company
+- [Igloo - weather index insurance](https://beattheheat.asia/heat-economy/businesses/igloo/) Start-up
+- [Kaer](https://beattheheat.asia/heat-economy/businesses/kaer/) Small or medium business
+- [Miyako - fans](https://beattheheat.asia/heat-economy/businesses/miyako/) Established company
+- [Paxel - cold-chain services](https://beattheheat.asia/heat-economy/businesses/paxel/) Small or medium business
+- [Polytron - air conditioning and fans](https://beattheheat.asia/heat-economy/businesses/polytron/) Established company
+- [Recoolit](https://beattheheat.asia/heat-economy/businesses/recoolit/) Start-up
+- [Sharp Indonesia - air conditioning](https://beattheheat.asia/heat-economy/businesses/sharp-id/) Established company
+- [Superkul](https://beattheheat.asia/heat-economy/businesses/superkul/) Start-up
+- [V-KOOL window films](https://beattheheat.asia/heat-economy/businesses/v-kool/) Established company
+
+No record names this city; these are listed for Indonesia as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=id) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Indonesia: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=ID)
 

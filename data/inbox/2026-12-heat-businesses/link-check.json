@@ -1,0 +1,531 @@
+{
+ "_terms": {
+  "https://www.agas.com/products-and-services/refrigerant-recovery-services/": {
+   "Refrigerant Recovery Services": true,
+   "A-Gas": true
+  },
+  "https://www.recoolit.com/": {
+   "Recoolit": true,
+   "Track servicing": true,
+   "End-of-life treatment": true
+  },
+  "https://tradewater.co/refrigerant-solutions": {
+   "Tradewater": true,
+   "Refrigerant solutions": true
+  },
+  "https://sankalptaru.org/trees-for-air-pollution/": {
+   "SankalpTaru": true,
+   "cooling the environment": true
+  },
+  "https://www.saytrees.org/urban-forestry": {
+   "SayTrees": true,
+   "Reduced urban heat island effect": true
+  },
+  "https://www.bluestarindia.com/products/water-coolers": {
+   "Water Cooler": true,
+   "Blue Star": true
+  },
+  "https://elanpro.net/category/water-cooler": {
+   "Commercial Stainless Steel Water Coolers": true,
+   "Elanpro": true
+  },
+  "https://kenzen.com/heat-stress-illness-prevention/": {
+   "Kenzen": true,
+   "Heat stress & illness prevention": true
+  },
+  "https://www.ergodyne.com/": {
+   "Chill-Its": true,
+   "Heat Stress": true
+  },
+  "https://www.portacool.com/products/apex-series/apex-500-portable-evaporative-coolers/": {
+   "Portacool": true,
+   "extreme heat environments": true
+  },
+  "https://www.mahyco.com/climate-smart-agriculture.html": {
+   "Mahyco": true,
+   "resilient to drought, heat, salt, pests and diseases": true
+  },
+  "https://www.netafim.com/en/greenhouse/greenhouse-technology/": {
+   "Cooling systems for greenhouses": true,
+   "Netafim": true
+  },
+  "https://www.rivulis.com/category_product/products/sprinklers-jets/": {
+   "Super Fogger": true,
+   "cooling, humidifying": true
+  },
+  "https://www.bajajgeneralinsurance.com/weather-based-crop-insurance.html": {
+   "Weather Based Crop Insurance": true,
+   "heatwaves": true
+  },
+  "https://climaxfans.com/": {
+   "Climax": true,
+   "Ceiling Fans": true
+  },
+  "https://www.tamoorfans.com/": {
+   "Tamoor": true,
+   "Rechargeable Fan": true
+  },
+  "https://www.haier.com/pk/about-haier/news/20261128_297099.shtml": {
+   "Haier": true,
+   "Pakistani summer": true
+  },
+  "https://www.orient.com.pk/air-conditioners.html": {
+   "Air Conditioners": true,
+   "Fast cooling with smart inverter efficiency": true
+  },
+  "https://www.tcl.com/pk/en/air-conditioners": {
+   "TCL Air Conditioners": true,
+   "high temperature": true
+  },
+  "https://nasgas.com/": {
+   "Room Air Cooler": true,
+   "Water Cooler": true
+  },
+  "https://ministerbd.com/home-appliances/small-appliances/fan.html": {
+   "Minister": true,
+   "Rechargeable Fan": true
+  },
+  "https://marcelbd.com/": {
+   "Marcel": true,
+   "Air Cooler": true
+  },
+  "https://himstar.com.np/": {
+   "Himstar": true,
+   "Air Conditioner": true
+  },
+  "https://buyabans.com/home-appliance/fans": {
+   "Ceiling Fans": true,
+   "Air Coolers": true
+  },
+  "https://hayleysfentons.com/air-conditioning-and-ventilation/": {
+   "Hayleys Fentons": true,
+   "Air Conditioning & Ventilation": true
+  },
+  "https://www.dimolanka.com/": {
+   "DIMO": true,
+   "Refrigeration Solutions": true
+  },
+  "https://www.rflbd.com/": {
+   "The ultimate cooling solution": true,
+   "RFL": true
+  },
+  "https://transcomdigital.com/air-conditioner": {
+   "Transcom": true,
+   "cooling": true
+  },
+  "https://hatari.co.th/products/industrial-fan": {
+   "Hatari": true,
+   "Industrial Fan": true,
+   "Air Cooler": true
+  },
+  "https://masterkool.com/evaporative-air-cooler/": {
+   "Evaporative Cooling System": true,
+   "Cooling Pad": true
+  },
+  "https://www.saijo-denki.co.th/": {
+   "Saijo": true,
+   "Smart Cool": true
+  },
+  "https://www.mitsubishi-kyw.co.th/th/home-products/air-conditioner/3d-move-eye-kiwami-aw-series/msy-aw09vf2": {
+   "อินเวอร์เตอร์": false,
+   "ฉลากประหยัดไฟเบอร์ 5": false
+  },
+  "https://www.scgjwd.com/services/industry/cold-chain": {
+   "Cold Chain": true,
+   "SCGJWD": true
+  },
+  "https://miyako.co.id/produk-kategori/kipas-angin/": {
+   "Kipas Angin Miyako": true,
+   "Industrial Fan": true
+  },
+  "https://polytron.co.id/kategori-produk/home-appliances/air-conditioner/tipe-ac/split": {
+   "Polytron": true,
+   "Air Cooler": true
+  },
+  "https://cosmos.id/": {
+   "Air Cooler": true,
+   "Cosmos": true
+  },
+  "https://gree.co.id/": {
+   "Gerah,Panas": true,
+   "Air Cooler": true
+  },
+  "https://www.arashi.co.id/": {
+   "Arashi": true,
+   "Kipas Angin Berdiri": true
+  },
+  "https://www.v-kool.com/architectural-window-film": {
+   "V-KOOL": true,
+   "Reduce Infra-red (heat) Build-up": true
+  },
+  "https://kangaroo.vn/danh-muc/hang-gia-dung-vi/may-lam-mat-khong-khi": {
+   "Máy làm mát không khí": true,
+   "Kangaroo": true
+  },
+  "https://sunhouse.com.vn/quat-mat/quat-tran": {
+   "Sunhouse": true,
+   "Quạt điều hòa": true
+  },
+  "https://dienquang.com/collections/quat-cam-tay-mini": {
+   "Quạt mini": true,
+   "nắng nóng": true
+  },
+  "https://nagakawa.com.vn/dieu-hoa-thuong-mai": {
+   "Nagakawa": true,
+   "Inverter": true
+  },
+  "https://www.daikin.com.vn/truyen-thong/tin-tuc/dieu-hoa-2-chieu-daikin-fthb-thoai-mai-quanh-nam-de-chiu-moi-mua": {
+   "Daikin": true,
+   "nắng nóng": true
+  },
+  "https://funiki.com.vn/": {
+   "Funiki": true,
+   "Điều hòa treo tường": true
+  },
+  "https://transimex.com.vn/": {
+   "Transimex": true,
+   "kho lạnh": true
+  },
+  "https://www.carrier.com.ph/": {
+   "Carrier": true,
+   "efficient cooling": true
+  },
+  "https://koppel.ph/": {
+   "Koppel": true,
+   "efficient cooling": true
+  },
+  "https://www.acson.com.my/product-aircond-cleaning/": {
+   "Acson": true,
+   "Aircond Cleaning": true
+  },
+  "https://www.pensonic.com/": {
+   "Pensonic": true,
+   "Ceiling Fans": true
+  },
+  "https://www.kdk.com.my/": {
+   "KDK": true,
+   "Ceiling Fans": true
+  },
+  "https://fanco.com.sg/": {
+   "Fanco": true,
+   "Ceiling Fan": true
+  },
+  "https://www.haier.com/th/air-conditioners/": {
+   "UV Cool Premium": true,
+   "Solar AC": true
+  },
+  "https://id.sharp/products/split": {
+   "Sharp": true,
+   "Air Conditioner": true
+  },
+  "https://www.fujidenzo.com/": {
+   "Fujidenzo": false,
+   "Window type AC": false
+  },
+  "https://iglooinsure.com/products/weather-index-insurance/": {
+   "Weather Index Insurance": true,
+   "temperature": true
+  },
+  "https://bluemarblemicro.com/climate-risk-insurance/": {
+   "Extreme Heat": true,
+   "temperature thresholds": true
+  },
+  "https://descartesunderwriting.com/": {
+   "Extreme temperatures": true,
+   "parametric": true
+  },
+  "https://www.arbol.io/post/how-ai-is-transforming-agricultural-and-crop-insurance": {
+   "Arbol": true,
+   "heat stress": true
+  },
+  "https://www.freshbox.co.ke/": {
+   "FreshBox": true,
+   "Cold storage": true
+  },
+  "https://aurassure.com/weather-and-climate-intelligence/": {
+   "Aurassure": true,
+   "Real-Time Weather Monitoring": true
+  },
+  "https://www.airveda.com/airveda-weather-station": {
+   "Airveda": true,
+   "Temperature, Humidity": true
+  },
+  "https://oizom.com/product/weathercom-automatic-weather-station/": {
+   "Weathercom": true,
+   "temperature": true
+  },
+  "https://www.getambee.com/api/weather": {
+   "Ambee": true,
+   "Heat index": true
+  },
+  "https://www.meteomatics.com/en/weather-api/": {
+   "Meteomatics": true,
+   "temperature extremes": true
+  },
+  "https://equivital.com/products/core-temperature-monitoring": {
+   "Core Temperature Monitoring": false,
+   "Equivital": false
+  },
+  "https://inuteq.com/products/cooling-vests/": {
+   "Cooling Vests": true,
+   "Heat Stress": true
+  },
+  "https://coolcore.com/en-us/resources/heat-stress": {
+   "Coolcore": true,
+   "worker heat stress": true
+  },
+  "https://glaciertek.com/products/oasis-cooling-mat": {
+   "Glacier Tek": true,
+   "Heat-Illness": true
+  },
+  "https://polarproducts.com/pages/medical-heat-intolerance": {
+   "Medical Heat Intolerance": true,
+   "Multiple Sclerosis": true
+  },
+  "https://9229.co.jp/lp/evaporative-cooling/": {
+   "空調服": true,
+   "サーマルギア": true
+  },
+  "https://bigassfans.com/fans/": {
+   "HVLS Fans": true,
+   "Evaporative Coolers": true
+  },
+  "https://kenstar.in/": {
+   "Kenstar": true,
+   "Personal Cooler": true
+  },
+  "https://hindware.com/c/home-appliances/air-coolers": {
+   "Air Coolers": true,
+   "Summers in India": true
+  },
+  "https://ramcoolers.com/": {
+   "Ram Coolers": true,
+   "Industrial Cooler": true
+  },
+  "https://www.drirotors.com/": {
+   "Evaporative Cooling Pads": true,
+   "DRI": true
+  },
+  "https://onida.com/": {
+   "Onida": true,
+   "Energy-Efficient Cooling": true
+  },
+  "https://www.kirloskarchillers.com/data-center-chillers1": {
+   "Kirloskar": true,
+   "Chillers": true
+  },
+  "https://www.empower.ae/district-cooling/": {
+   "Empower": false,
+   "District Cooling": false
+  },
+  "https://www.gradientcomfort.com/": {
+   "Gradient": true,
+   "Heat Pump": true
+  },
+  "https://windmillair.com/products/the-windmill-ac": {
+   "Windmill": true,
+   "AC": true
+  },
+  "https://www.crystalgroup.in/store/reefer-containers/": {
+   "Crystal Group": true,
+   "Reefer": true
+  },
+  "https://coldstarlogistics.com/industries/ambient-transport-and-logistics-service/": {
+   "ColdStar": true,
+   "cold storage": true
+  },
+  "https://www.stellapps.com/contrak/": {
+   "ConTrak": true,
+   "cold chain": true
+  },
+  "https://westernequipments.com/": {
+   "Visi Cooler": true,
+   "Medical Refrigeration": true
+  },
+  "https://www.rockwell.co.in/": {
+   "Rockwell": true,
+   "Medical Refrigeration": true
+  },
+  "https://www.kirloskarpneumatic.com/": {
+   "Air Conditioning & Refrigeration": true,
+   "Kirloskar": true
+  },
+  "https://www.haiermedical.com/solutions/u-vaccine-network.html": {
+   "U-Vaccine Network": true,
+   "Transport Cooler": true
+  },
+  "https://www.vestfrostsolutions.com/biomedical/": {
+   "Vaccine cold chain": true,
+   "Vestfrost": true
+  },
+  "https://coolar.co/": {
+   "Coolar": true,
+   "medical refrigerators": true
+  },
+  "https://www.pluss.co.in/business-areas/life-sciences-and-healthcare/miracradle/": {
+   "Phase Change Materials": true,
+   "neonate": true
+  },
+  "https://www.radi-cool.com/": {
+   "Radiative Cooling": true,
+   "Zero Energy Consumption": true
+  },
+  "https://www.everestind.com/roofing": {
+   "Everest": true,
+   "low heat": true
+  },
+  "https://www.nerolac.com/waterproofing/product/perma-no-heat": {
+   "Perma No Heat": true,
+   "Reflective": true
+  },
+  "https://indigopaints.com/product/leakproof-emulsion/": {
+   "Leakproof Emulsion": true,
+   "heat reflect": true
+  },
+  "https://tatasteelcolors.com/products-solutions/building-products-roofing-solutions/": {
+   "cooler interiors": true,
+   "heat radiation": true
+  },
+  "https://www.edsglobal.com/": {
+   "cool roofs": true,
+   "shading": true
+  },
+  "https://www.gkspl.in/": {
+   "Passive cooling solutions": true,
+   "external shading": true
+  },
+  "https://www.solargard.com/": {
+   "Solar Gard": true,
+   "Heat Rejection": true
+  },
+  "https://llumar.com/en/coverage/architectural-film/": {
+   "LLumar": true,
+   "reduce heat and glare": true
+  },
+  "https://www.rockwool.com/north-america/products/": {
+   "ROCKWOOL": true,
+   "Thermal performance": true
+  },
+  "https://www.mahilahousingtrust.org/": {
+   "Mahila Housing Trust": true,
+   "Cool Roofs": true
+  },
+  "https://www.sugiproject.com/forests/danehy-park-forest": {
+   "Urban Heat Island Effect": true,
+   "SUGi": true
+  },
+  "https://www.nexleaf.org/": {
+   "Nexleaf": true,
+   "temperature-damaged vaccines": true
+  },
+  "https://www.owenscorning.com/en-us/insulation/residential": {
+   "Owens Corning": true,
+   "Insulation": true
+  }
+ },
+ "https://www.agas.com/products-and-services/refrigerant-recovery-services/": "OK",
+ "https://www.recoolit.com/": "OK",
+ "https://tradewater.co/refrigerant-solutions": "OK",
+ "https://sankalptaru.org/trees-for-air-pollution/": "BLOCKED",
+ "https://www.saytrees.org/urban-forestry": "OK",
+ "https://www.bluestarindia.com/products/water-coolers": "FAIL",
+ "https://elanpro.net/category/water-cooler": "OK",
+ "https://kenzen.com/heat-stress-illness-prevention/": "OK",
+ "https://www.ergodyne.com/": "OK",
+ "https://www.portacool.com/products/apex-series/apex-500-portable-evaporative-coolers/": "OK",
+ "https://www.mahyco.com/climate-smart-agriculture.html": "OK",
+ "https://www.netafim.com/en/greenhouse/greenhouse-technology/": "OK",
+ "https://www.rivulis.com/category_product/products/sprinklers-jets/": "OK",
+ "https://www.bajajgeneralinsurance.com/weather-based-crop-insurance.html": "OK",
+ "https://climaxfans.com/": "REDIRECT",
+ "https://www.tamoorfans.com/": "OK",
+ "https://www.haier.com/pk/about-haier/news/20261128_297099.shtml": "OK",
+ "https://www.orient.com.pk/air-conditioners.html": "OK",
+ "https://www.tcl.com/pk/en/air-conditioners": "OK",
+ "https://nasgas.com/": "OK",
+ "https://ministerbd.com/home-appliances/small-appliances/fan.html": "OK",
+ "https://marcelbd.com/": "OK",
+ "https://himstar.com.np/": "OK",
+ "https://buyabans.com/home-appliance/fans": "OK",
+ "https://hayleysfentons.com/air-conditioning-and-ventilation/": "OK",
+ "https://www.dimolanka.com/": "OK",
+ "https://www.rflbd.com/": "OK",
+ "https://transcomdigital.com/air-conditioner": "OK",
+ "https://hatari.co.th/products/industrial-fan": "OK",
+ "https://masterkool.com/evaporative-air-cooler/": "OK",
+ "https://www.saijo-denki.co.th/": "OK",
+ "https://www.mitsubishi-kyw.co.th/th/home-products/air-conditioner/3d-move-eye-kiwami-aw-series/msy-aw09vf2": "BLOCKED",
+ "https://www.scgjwd.com/services/industry/cold-chain": "OK",
+ "https://miyako.co.id/produk-kategori/kipas-angin/": "OK",
+ "https://polytron.co.id/kategori-produk/home-appliances/air-conditioner/tipe-ac/split": "OK",
+ "https://cosmos.id/": "OK",
+ "https://gree.co.id/": "OK",
+ "https://www.arashi.co.id/": "OK",
+ "https://www.v-kool.com/architectural-window-film": "OK",
+ "https://kangaroo.vn/danh-muc/hang-gia-dung-vi/may-lam-mat-khong-khi": "OK",
+ "https://sunhouse.com.vn/quat-mat/quat-tran": "OK",
+ "https://dienquang.com/collections/quat-cam-tay-mini": "OK",
+ "https://nagakawa.com.vn/dieu-hoa-thuong-mai": "OK",
+ "https://www.daikin.com.vn/truyen-thong/tin-tuc/dieu-hoa-2-chieu-daikin-fthb-thoai-mai-quanh-nam-de-chiu-moi-mua": "OK",
+ "https://funiki.com.vn/": "OK",
+ "https://transimex.com.vn/": "OK",
+ "https://www.carrier.com.ph/": "OK",
+ "https://koppel.ph/": "OK",
+ "https://www.acson.com.my/product-aircond-cleaning/": "OK",
+ "https://www.pensonic.com/": "OK",
+ "https://www.kdk.com.my/": "OK",
+ "https://fanco.com.sg/": "OK",
+ "https://www.haier.com/th/air-conditioners/": "OK",
+ "https://id.sharp/products/split": "OK",
+ "https://www.fujidenzo.com/": "BLOCKED",
+ "https://iglooinsure.com/products/weather-index-insurance/": "OK",
+ "https://bluemarblemicro.com/climate-risk-insurance/": "OK",
+ "https://descartesunderwriting.com/": "OK",
+ "https://www.arbol.io/post/how-ai-is-transforming-agricultural-and-crop-insurance": "OK",
+ "https://www.freshbox.co.ke/": "OK",
+ "https://aurassure.com/weather-and-climate-intelligence/": "OK",
+ "https://www.airveda.com/airveda-weather-station": "OK",
+ "https://oizom.com/product/weathercom-automatic-weather-station/": "OK",
+ "https://www.getambee.com/api/weather": "OK",
+ "https://www.meteomatics.com/en/weather-api/": "OK",
+ "https://equivital.com/products/core-temperature-monitoring": "BLOCKED",
+ "https://inuteq.com/products/cooling-vests/": "OK",
+ "https://coolcore.com/en-us/resources/heat-stress": "OK",
+ "https://glaciertek.com/products/oasis-cooling-mat": "OK",
+ "https://polarproducts.com/pages/medical-heat-intolerance": "OK",
+ "https://9229.co.jp/lp/evaporative-cooling/": "OK",
+ "https://bigassfans.com/fans/": "OK",
+ "https://kenstar.in/": "OK",
+ "https://hindware.com/c/home-appliances/air-coolers": "OK",
+ "https://ramcoolers.com/": "OK",
+ "https://www.drirotors.com/": "OK",
+ "https://onida.com/": "OK",
+ "https://www.kirloskarchillers.com/data-center-chillers1": "OK",
+ "https://www.empower.ae/district-cooling/": "FAIL",
+ "https://www.gradientcomfort.com/": "REDIRECT",
+ "https://windmillair.com/products/the-windmill-ac": "OK",
+ "https://www.crystalgroup.in/store/reefer-containers/": "OK",
+ "https://coldstarlogistics.com/industries/ambient-transport-and-logistics-service/": "OK",
+ "https://www.stellapps.com/contrak/": "OK",
+ "https://westernequipments.com/": "OK",
+ "https://www.rockwell.co.in/": "OK",
+ "https://www.kirloskarpneumatic.com/": "OK",
+ "https://www.haiermedical.com/solutions/u-vaccine-network.html": "OK",
+ "https://www.vestfrostsolutions.com/biomedical/": "OK",
+ "https://coolar.co/": "OK",
+ "https://www.pluss.co.in/business-areas/life-sciences-and-healthcare/miracradle/": "OK",
+ "https://www.radi-cool.com/": "REDIRECT",
+ "https://www.everestind.com/roofing": "OK",
+ "https://www.nerolac.com/waterproofing/product/perma-no-heat": "OK",
+ "https://indigopaints.com/product/leakproof-emulsion/": "OK",
+ "https://tatasteelcolors.com/products-solutions/building-products-roofing-solutions/": "OK",
+ "https://www.edsglobal.com/": "OK",
+ "https://www.gkspl.in/": "OK",
+ "https://www.solargard.com/": "OK",
+ "https://llumar.com/en/coverage/architectural-film/": "OK",
+ "https://www.rockwool.com/north-america/products/": "OK",
+ "https://www.mahilahousingtrust.org/": "OK",
+ "https://www.sugiproject.com/forests/danehy-park-forest": "OK",
+ "https://www.nexleaf.org/": "OK",
+ "https://www.owenscorning.com/en-us/insulation/residential": "OK"
+}

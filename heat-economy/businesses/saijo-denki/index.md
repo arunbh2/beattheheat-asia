@@ -1,0 +1,114 @@
+---
+title: "Saijo Denki: efficient air conditioning"
+url: https://beattheheat.asia/heat-economy/businesses/saijo-denki/
+updated: 2026-10-01
+licence: CC BY 4.0
+---
+
+> Air conditioners made in Thailand, sold as energy saving.
+
+The heat economy · Efficient air conditioning
+
+# Saijo Denki
+
+Air conditioners made in Thailand, sold as energy saving.
+
+**About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://beattheheat.asia/join/).
+
+Each listing says what the business offers in its own words, who buys and uses it, who pays, and the questions to ask. Nothing here is tested by Common Shade, and being listed is not a recommendation.
+
+## At a glance
+
+#### Type of business
+
+Established company
+
+#### Kind of protection
+
+Efficient air conditioning
+
+#### Where
+
+Thailand
+
+#### Based in
+
+Thailand
+
+#### Who buys it
+
+Households and businesses
+
+#### Who uses it
+
+People in cooled rooms
+
+#### Who pays
+
+Households
+
+#### How it is sold
+
+Sales and services, as described on its own website.
+
+#### Price
+
+No price published in the sources read; ask for a dated local quote.
+
+#### Reach
+
+Not found in the sources read.
+
+#### Climate
+
+Works in dry and humid heat
+
+#### Can help break
+
+[The cooling trap](https://beattheheat.asia/#loop-cooling) · [The global cooling loop](https://beattheheat.asia/#loop-global) · [The energy-poverty trap](https://beattheheat.asia/#loop-energypoverty) · [The sleepless-nights loop](https://beattheheat.asia/#loop-sleep)
+
+#### Website
+
+[www.saijo-denki.co.th ](https://www.saijo-denki.co.th/)
+
+## What the sources show
+
+- The company says: Air conditioners made in Thailand, sold as energy saving. [Saijo Denki - own website ](https://www.saijo-denki.co.th/)
+
+The company's own description; not tested by Common Shade. Checked 2026-11-30.
+
+## How it could help (Common Shade's reading)
+
+Well-sized, efficient, maintained cooling may reduce indoor heat while limiting energy use. Tariffs, outages, refrigerant leaks and rejected heat can work against other goals.
+
+### Limits and risks
+
+Heat rejected outdoors warms surroundings. Running costs, outages, repair and who can afford it remain critical.
+
+### Trade-offs to check
+
+- **Energy:** Check running power, standby and what happens in a power cut.
+- **Refrigerant:** Where a refrigerant is used, check its type, servicing and recovery.
+- **Water:** Check whether the product uses water and how much.
+- **End of life:** Check repair, spare parts, collection and safe disposal.
+- **Data and privacy:** Where apps, sensors or accounts are used, check consent, purpose and retention.
+- **Credit and contracts:** If credit or a service contract is used, check the full cost and exit terms.
+
+## Before buying, funding or partnering
+
+- Can the people using it afford the electricity?
+- What happens in a power cut?
+- Does it push heat into the street or next door?
+
+**Who could be left out:** Is there support for persons who rely on cooling or power for their health, so they can afford to run it?
+
+The questions are Common Shade's suggestions, drawn from the evidence above.
+
+## Connected on Common Shade
+
+[Thailand: country snapshot](https://beattheheat.asia/countries/thailand/) · [Other businesses: Efficient air conditioning](https://beattheheat.asia/heat-economy/businesses/#g-efficient-ac) · [Ideas for businesses and services](https://beattheheat.asia/heat-economy/opportunities/) · [Funding and support](https://beattheheat.asia/heat-economy/money/)
+
+[← All businesses](https://beattheheat.asia/heat-economy/businesses/#saijo-denki)
+
+---
+Human edition: https://beattheheat.asia/heat-economy/businesses/saijo-denki/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

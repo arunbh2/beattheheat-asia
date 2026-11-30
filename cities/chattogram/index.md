@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Chattogram: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/chattogram/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -98,6 +98,19 @@ Plans and law, warnings, rules for heat at work, cooling, money and other cities
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
 No checked record for this place yet; the records describe what has been found, not the place.Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+
+**Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
+
+6 businesses work in Bangladesh
+
+- [Marcel - air coolers and air conditioning](https://beattheheat.asia/heat-economy/businesses/marcel-bd/) Established company
+- [Minister Hi-Tech Park - fans and air conditioning](https://beattheheat.asia/heat-economy/businesses/minister-bd/) Established company
+- [Promethean Power Systems](https://beattheheat.asia/heat-economy/businesses/promethean/) Small or medium business
+- [Transcom Digital - air conditioners](https://beattheheat.asia/heat-economy/businesses/transcom-digital/) Established company
+- [Vision Electronics (RFL) - cooling appliances](https://beattheheat.asia/heat-economy/businesses/vision-rfl/) Established company
+- [Walton - Bangladesh air conditioning](https://beattheheat.asia/heat-economy/businesses/walton/) Established company
+
+No record names this city; these are listed for Bangladesh as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=bd) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Bangladesh: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=BD)
 
