@@ -1274,7 +1274,60 @@
       "review": "Records come from the risk-finance research and two new research waves; a wave claim shows only once the content check found every term. Earlier wording that promised automatic payment was corrected.",
       "effort": { "asked": "When does heat insurance help people, when does it fail, and how does money actually reach them?",
         "open": "Policy wordings and payment-received figures are rarely public; four regulators could not be read; no independent evaluation of a heat product in the region was found; two films still carry the earlier wording and need a re-render." },
+      "links": [{ "to": "lever:heatcash", "why": "Insurance is one way money arranged in advance reaches people when heat strikes.", "basis": "editorial" }],
       "pages": [["/paying-when-heat-strikes/insurance/", "Heat insurance"]], "action": ["Heat insurance", "/paying-when-heat-strikes/insurance/"]
+    },
+    {
+      "id": "g-pmc-frontiers-scan", "kind": "evidence", "root": "evidence", "added": "2026-11-30", "pr": 390,
+      "title": "A targeted scan of PMC and Frontiers",
+      "why": "Studies on heat and health, work, homes, care and cooling in South and Southeast Asia, read in full and checked against their sources, now sit on the Evidence map with what each measured, the kind of result and how far it travels; the equity pages carry them as evidence lines.",
+      "places": ["region"], "people": ["workers", "women"], "topics": [],
+      "event": { "what": "Evidence added", "date": "2026-11-30" },
+      "review": "A targeted evidence scan, not a systematic review; one screener with an AI assistant; every claim found in its source by the content check; no expert has reviewed the entries.",
+      "effort": { "asked": "What does open research add to what the site says about who is exposed, what reduces harm and what makes protection usable?",
+        "open": "No follow-up searches yet for compound risks, adaptation limits and shared resilience; Southeast Asian countries are thin; no included study evaluates paid rest in a real workplace or keeping services open in a heat wave." },
+      "links": [{ "to": "loop:clinic", "why": "Most of the new studies speak to care in heat: reaching a clinic, training staff, pregnancy.", "basis": "record" }],
+      "pages": [["/evidence-map/", "Evidence map"], ["/rest-without-losing-income/", "Rest without losing income"], ["/care-through-heat/", "Care that continues through heat"], ["/home-is-also-the-workplace/", "When home is also the workplace"]], "action": ["Evidence map", "/evidence-map/"]
+    },
+    {
+      "id": "g-q-clinic-load-2026-11-30", "kind": "question-advanced", "root": "evidence", "added": "2026-11-30", "pr": 390, "question": "q-clinic-load",
+      "title": "Training emergency and frontline health staff",
+      "why": "Studies in Karachi and Andhra Pradesh found staff recognised heat illness more often after training; neither measured fewer severe cases.",
+      "places": ["region"], "people": [], "topics": [],
+      "event": { "what": "Question advanced", "date": "2026-11-30" },
+      "review": "Moved by studies read in full in the PMC and Frontiers scan and found in their sources by the content check; the question stays open.",
+      "links": [{ "to": "loop:clinic", "why": "The question sits on this cycle.", "basis": "record" }],
+      "pages": [["/evidence-map/#ev-clinic", "Evidence map"]], "action": ["Open questions", "/evidence-map/"]
+    },
+    {
+      "id": "g-q-kidney-persist-2026-11-30", "kind": "question-advanced", "root": "evidence", "added": "2026-11-30", "pr": 390, "question": "q-kidney-persist",
+      "title": "Heat at work and kidney disease",
+      "why": "A Thai cohort linked prolonged heat at work with later kidney disease in men, while a review argues the cause is still unproven.",
+      "places": ["region"], "people": [], "topics": [],
+      "event": { "what": "Question advanced", "date": "2026-11-30" },
+      "review": "Moved by studies read in full in the PMC and Frontiers scan and found in their sources by the content check; the question stays open.",
+      "links": [{ "to": "loop:clinic", "why": "The question sits on this cycle.", "basis": "record" }],
+      "pages": [["/evidence-map/#ev-poverty", "Evidence map"]], "action": ["Open questions", "/evidence-map/"]
+    },
+    {
+      "id": "g-q-pregnancy-heat-2026-11-30", "kind": "question-advanced", "root": "evidence", "added": "2026-11-30", "pr": 390, "question": "q-pregnancy-heat",
+      "title": "Nutrition and heat in pregnancy",
+      "why": "In Thatta, Pakistan, heat-linked growth restriction was partly weaker among women given nutrition supplements before pregnancy.",
+      "places": ["region"], "people": [], "topics": [],
+      "event": { "what": "Question advanced", "date": "2026-11-30" },
+      "review": "Moved by studies read in full in the PMC and Frontiers scan and found in their sources by the content check; the question stays open.",
+      "links": [{ "to": "loop:poverty", "why": "The question sits on this cycle.", "basis": "record" }],
+      "pages": [["/evidence-map/#ev-poverty", "Evidence map"]], "action": ["Open questions", "/evidence-map/"]
+    },
+    {
+      "id": "g-q-heat-ipv-2026-11-30", "kind": "question-advanced", "root": "evidence", "added": "2026-11-30", "pr": 390, "question": "q-heat-ipv",
+      "title": "Drought, heat and partner violence",
+      "why": "Across 42 low- and middle-income countries, drought and extreme heat were associated with more reported partner violence; why remains untested.",
+      "places": ["region"], "people": [], "topics": [],
+      "event": { "what": "Question advanced", "date": "2026-11-30" },
+      "review": "Moved by studies read in full in the PMC and Frontiers scan and found in their sources by the content check; the question stays open.",
+      "links": [{ "to": "loop:poverty", "why": "The question sits on this cycle.", "basis": "record" }],
+      "pages": [["/evidence-map/#ev-poverty", "Evidence map"]], "action": ["Open questions", "/evidence-map/"]
     }
   ]
 }

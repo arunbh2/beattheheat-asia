@@ -1,7 +1,7 @@
 ---
 title: "Care that continues through heat"
 url: https://beattheheat.asia/care-through-heat/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -21,6 +21,10 @@ Heat adds care: a child home from a closed school, an older relative who needs c
 - Qualitative study A 2026 study built on eight semistructured interviews describes disabled people's experience of heatwaves, including communication supported by caregivers. [Kibria et al.](https://link.springer.com/article/10.1007/s13753-026-00778-y), 2026
 - Qualitative study Interviews with 15 older people and 15 family members describe how households adapt, season by season, to extreme heat. [Junlapeeya et al.](https://pubmed.ncbi.nlm.nih.gov/37372754/), 2023
 - Study A laboratory study of 58 older adults (320 short exposures) examined fan use in extreme heat; short laboratory exposures do not show what happens over days at home. [Chaseling et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC12308431/), 2025
+- Study Across 208,368 births in India, heatwaves were associated with more births at home rather than in a facility, most in warmer regions. (Observational association, not proof of cause) [GeoHealth](https://pmc.ncbi.nlm.nih.gov/articles/PMC12635589/), 2025
+- Study After emergency staff in four Karachi hospitals were trained to recognise heat illness, they diagnosed it more often and cooled patients more; the study shows changed practice, not fewer deaths. (Measured result) [BMC Emergency Medicine](https://pmc.ncbi.nlm.nih.gov/articles/PMC9890699/), 2023
+- Study After a district-wide training in Andhra Pradesh, frontline health workers recognised early signs of heat illness far more often; knowledge was measured, not care. (Measured result) [BMJ Public Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC13331097/), 2026
+- Study Across 42 low- and middle-income countries, drought and extreme heat were associated with more reported partner violence against women. (Observational association, not proof of cause) [JAMA Network Open](https://pmc.ncbi.nlm.nih.gov/articles/PMC12368687/), 2025
 
 Each line says what kind of evidence it is. Guidance recommends; a study observes; a report describes what an organisation did. None of them alone shows that a measure improved health.
 
@@ -88,6 +92,10 @@ Home, work, the journey and the clinic all matter together. This page gives no p
 - Guidance Bangladesh launched national guidelines in 2024 to protect children and pregnant women from heat stress, with UNICEF. [UNICEF](https://www.unicef.org/press-releases/new-guidelines-launched-protect-children-and-pregnant-women-heat-stress-bangladesh), 2024
 - Guidance UNICEF's 2023 technical note on protecting children from heat stress covers infant feeding (breastfeeding infants under six months) and monitoring and assessment. [UNICEF](https://www.unicef.org/media/139926/file/Protecting-children-from-heat-stress-A-technical-note-2023.pdf), 2023
 - Guidance Occupational guidance on pregnancy at work names a rise in core body temperature above 38 °C as a concern and points to work-rest cycles. [Canadian Centre for Occupational Health and Safety (CCOHS)](https://ccohs.gc.ca/oshanswers/psychosocial/wh/reproductive-health-pregnancy-in-the-workplace.html), 2024
+- Study In 176,193 Indian women, a higher average heat load in pregnancy was modestly associated with reported complications, while daily peak heat showed the opposite pattern: a reason for care before drawing one threshold. (Observational association, not proof of cause) [iScience](https://pmc.ncbi.nlm.nih.gov/articles/PMC13602254/), 2026
+- Study In Thatta, Pakistan, hotter first trimesters were linked to smaller newborns, and the link was partly weaker among women given nutrition supplements before pregnancy. (Observational association, not proof of cause) [PNAS Nexus](https://pmc.ncbi.nlm.nih.gov/articles/PMC9896899/), 2023
+- Study Across Pakistan, very hot temperatures were associated with low birth weight, with higher risk among women with less schooling, urban residents and those breathing polluted air. (Observational association, not proof of cause) [BMC Medicine](https://pmc.ncbi.nlm.nih.gov/articles/PMC12934040/), 2026
+- Systematic review A scoping review found only five community heat-adaptation interventions in low- and middle-income countries that reported a health outcome, and three did not consider gender. (A review's reading of other studies) [BMJ Public Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC12636985/), 2025
 
 Each line says what kind of evidence it is. Guidance recommends; a study observes; a report describes what an organisation did. None of them alone shows that a measure improved health.
 
@@ -118,10 +126,12 @@ Accessible cooling, transport and assisted mobility, reliable power for devices,
 
 **What we know**:
 - Heatwaves can disrupt health services through power, transport and water failures.
+- In India, heatwaves were associated with more births at home rather than in a health facility.
 - Guidance exists on heat and pregnancy for health workers, and on protecting children from heat.
 
 **What has been tested**:
-- The sources checked here include guidance and small qualitative studies, not evaluations of service continuity in heat.
+- Training for emergency and frontline health staff has been evaluated before and after, in Karachi and Andhra Pradesh, and changed diagnosis and knowledge; neither study had a comparison group.
+- No source checked here evaluates whether services stay open in a heat wave, or who takes on the care when they close.
 
 **What remains uncertain**:
 - Who takes on care when services close, and at what cost to paid work.

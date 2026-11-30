@@ -13,6 +13,13 @@ const A = load();
 A.problems.forEach(p => fail.push(p));
 expect(!A.problems.length, `review queue: ${A.counts.weeks} weeks, ${A.counts.accept} accepted, ${A.counts.reject} rejected, ${A.counts.pending} pending`);
 
+// a study accepted from a research batch names its staged source by id; that source has to have passed its content check
+const G = require("../source-gate.js"), { RESULT, TRANSFER } = require("./accepted.js");
+const staged = A.accepted.filter(a => a.id && G.get(a.id));
+staged.filter(a => !G.passed(a.id)).forEach(a => fail.push(`accepted study ${a.id} rests on a staged source that has not passed verify-sources.yml; set it back to pending`));
+expect(staged.every(a => G.passed(a.id)), `${staged.length} accepted studies that name a staged source all passed their content check`);
+expect(A.accepted.every(a => !a.study.living.result_kind || RESULT.includes(a.study.living.result_kind)) && Object.keys(TRANSFER).length === 3, "kinds of result and transfer labels use the fixed lists");
+
 // extraction, on samples written to look like real abstracts
 const s1 = { title: "Cool roofs and indoor heat in informal settlements of Ahmedabad, India: a randomised trial",
   abstract: "We recruited 2,750 households in hot-dry Ahmedabad. Solar-reflective roof coatings reduced indoor air temperature by 1.5 °C at peak hours. The coating cost US$ 2.40 per m2. However, coatings lost reflectivity without maintenance after two years." };
