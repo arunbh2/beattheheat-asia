@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Dhaka: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/dhaka/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -134,6 +134,15 @@ Records by part of the economy: Work and earnings (1)
 - [In a qualitative study at two garment factories in Dhaka in 2022, workers and health professionals attributed headaches, dizziness, fatigue and nausea to heat, and quota pressures restricted workers' use of drinking water.](https://beattheheat.asia/heat-economy/where-costs-land/#f-dhaka-quota-water)
 
 Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+
+**Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
+
+2 businesses work in Bangladesh
+
+- [Promethean Power Systems](https://beattheheat.asia/heat-economy/businesses/promethean/) Small or medium business
+- [Walton - Bangladesh air conditioning](https://beattheheat.asia/heat-economy/businesses/walton/) Established company
+
+No record names this city; these are listed for Bangladesh as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=bd) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Bangladesh: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=BD)
 

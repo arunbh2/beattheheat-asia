@@ -1,7 +1,7 @@
 ---
 title: "Nepal: heat country snapshot"
 url: https://beattheheat.asia/countries/nepal/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -540,6 +540,10 @@ Records by part of the economy: Work and earnings (3), Health and care (2)
 - [A review of Nepali migrant workers' heat stress found that workers collapsing from heat illness often faced termination without medical care or compensation.](https://beattheheat.asia/heat-economy/where-costs-land/#f-c-np-migrant-compensation)
 
 Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+
+**Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
+
+No business listed yet for Nepal. Fan, air-conditioner, roofing, cold storage and solar businesses in Nepal were searched; most pages could not be read automatically.Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=np) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 
 **Who is already working here.** Organisations whose listed heat work is in Nepal, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=NP)
 

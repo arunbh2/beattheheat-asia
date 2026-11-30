@@ -9904,6 +9904,140 @@ The questions are Common Shade's suggestions, drawn from the evidence above.
 - cooling-access-finance: Can women without assets in their name, and persons with disabilities living on allowances, qualify?
 
 
+### Businesses offering protection from heat
+
+https://beattheheat.asia/heat-economy/businesses/
+
+Start-ups, small businesses, social enterprises, non-profits and established companies, from cool roofs and efficient fans to cold storage, heat sensors and insurance. 57 of them work in South or Southeast Asia.
+
+Each listing says what the business offers in its own words, who buys and uses it, who pays, and the questions to ask. Nothing here is tested by Common Shade, and being listed is not a recommendation.
+
+Data: https://beattheheat.asia/heat-economy/data/businesses.json (versioned JSON, every record) and https://beattheheat.asia/heat-economy/data/businesses.csv
+
+#### What the market has not built yet
+
+Where this list is thin, there may be room for a business, a public service or a partnership. A short list describes the records gathered so far, not the market, and a place with no listing may still have businesses this search did not reach.
+
+Kinds of protection with fewer than three businesses listed:
+- Shade and greenery: No business listed yet. Tree-planting organisations, shade-net makers and shade-structure firms in India and Singapore were searched; the listed organisations are non-profits, and no shade business page could be read automatically.
+- Safe servicing of cooling gases: No business listed yet.
+- Ways to pay for cooling: No business listed yet. Pay-as-you-go solar, appliance credit and cooling-as-a-service providers in India, Bangladesh, Cambodia, Kenya and Singapore were searched. Their pages either could not be read automatically or did not describe paying for cooling, so none is listed yet.
+- Drinking water in the heat: No business listed yet. Drinking water kiosks and water enterprises in India, Nepal and Cambodia were searched; their pages describe safe water but not its use in the heat, so only water coolers are listed.
+- Workplace heat safety: No business listed yet.
+- Heat-tolerant farming: No business listed yet.
+
+Countries with few or no businesses listed:
+- Bhutan: No business listed yet. Not searched in this round.
+- Brunei: No business listed yet. Not searched in this round.
+- Cambodia: No business listed yet. Solar, water, cold storage and appliance businesses in Cambodia were searched; no page could be read automatically or described a heat use.
+- Laos: No business listed yet. Solar and appliance businesses in Laos were searched; none described a heat-protection product on a readable page.
+- Maldives: No business listed yet. Not searched in this round.
+- Myanmar: No business listed yet. Cold chain and appliance businesses in Myanmar were searched; none described a heat-protection product on a readable page.
+- Nepal: No business listed yet. Fan, air-conditioner, roofing, cold storage and solar businesses in Nepal were searched; most pages could not be read automatically.
+- Philippines: No business listed yet.
+- Thailand: No business listed yet.
+- Timor-Leste: No business listed yet. Not searched in this round.
+- Sri Lanka: 1.
+- Vietnam: 1.
+- Bangladesh: 2.
+- Malaysia: 2.
+- Pakistan: 2.
+
+#### Every business listed
+
+- 75F (Small or medium business; Power for cooling; country not stated): Sensors, controls and software that automate commercial-building HVAC and indoor conditions. https://beattheheat.asia/heat-economy/businesses/75f/
+- AkzoNobel / Dulux - Singapore roof line (Established company; Cool roofs; Singapore): Dulux Weathershield Roof with Keep Cool heat-reflective properties. https://beattheheat.asia/heat-economy/businesses/akzonobel/
+- Ambiator (Small or medium business; Evaporative coolers; India): Water-fed conditioned-air cooling equipment offered for larger commercial, industrial and institutional spaces. https://beattheheat.asia/heat-economy/businesses/ambiator/
+- Asian Paints - SmartCare roof line (Established company; Cool roofs; India): SmartCare Damp Proof Ultra roof waterproofing/coating with heat-reflective properties. https://beattheheat.asia/heat-economy/businesses/asianpaints/
+- Atomberg Technologies - fans (Established company; Efficient fans; India): Ceiling and other fans, including BLDC product ranges and current direct retail offers. https://beattheheat.asia/heat-economy/businesses/atomberg/
+- AXA Climate - parametric heat-risk solutions (Established company; Heat insurance; France): Parametric risk-transfer solutions whose publication explicitly discusses heat-stress triggers. https://beattheheat.asia/heat-economy/businesses/axa/
+- Azendian Solutions (Small or medium business; Power for cooling; Singapore): EVOLV building analytics and optimisation, including HVAC operation. https://beattheheat.asia/heat-economy/businesses/azendian/
+- B Medical Systems (Established company; Heat-ready health care; country not stated): Medical refrigeration and cold-chain equipment for vaccines, blood and related healthcare products. https://beattheheat.asia/heat-economy/businesses/bmedical/
+- Bajaj Electricals (Established company; Efficient fans; India): Commercially offered household/room fans; other cooling products are not assumed to share the same specifications. https://beattheheat.asia/heat-economy/businesses/bajaj/
+- Barghest Building Performance (bbp) (Small or medium business; Power for cooling; Singapore): HVAC optimisation and selected equipment upgrades supported through Energy-Savings-as-a-Service. https://beattheheat.asia/heat-economy/businesses/bbp/
+- BeeBryte (Small or medium business; Power for cooling; France): Predictive control and maintenance for refrigeration and HVAC equipment. https://beattheheat.asia/heat-economy/businesses/beebryte/
+- Berger Paints India - Roof Kool & Seal (Established company; Cool roofs; India): HomeShield Roof Kool & Seal acrylic coating with published heat-reflection purpose. https://beattheheat.asia/heat-economy/businesses/berger/
+- Blue Frontier (Start-up; Efficient air conditioning; United States): Commercial cooling combining desiccant dehumidification, indirect evaporative cooling and stored regeneration capacity. https://beattheheat.asia/heat-economy/businesses/bluefrontier/
+- Blue Star (Established company; Efficient air conditioning; India): Room or commercial air-conditioning equipment from the named supplier’s published cooling catalogue. https://beattheheat.asia/heat-economy/businesses/bluestar/
+- Bodytrak (Small or medium business; Heat sensors; country not stated): Wearable physiological monitoring and alerts for heat-exposed work. https://beattheheat.asia/heat-economy/businesses/bodytrak/
+- Carrier - India commercial HVAC (Established company; Efficient air conditioning; India): Room or commercial air-conditioning equipment from the named supplier’s published cooling catalogue. https://beattheheat.asia/heat-economy/businesses/carrier/
+- Climate X (Small or medium business; Heat warnings and data; United Kingdom): Physical-climate risk and adaptation analytics, explicitly including extreme heat in asset-risk modelling. https://beattheheat.asia/heat-economy/businesses/climatex/
+- ColdHubs (Social enterprise; Cold storage for food and medicine; NG): Solar-powered walk-in cold rooms at markets and agricultural aggregation points. https://beattheheat.asia/heat-economy/businesses/coldhubs/
+- Coldspace (Small or medium business; Cold storage for food and medicine; Indonesia): Cold storage, refrigerated transport and fulfilment services with Indonesian facilities listed on its site. https://beattheheat.asia/heat-economy/businesses/coldspace/
+- CoolAnt / Ant Studio (Small or medium business; Evaporative coolers; India): Terracotta evaporative installations, including Cooling Cacti, for buildings and shared spaces. https://beattheheat.asia/heat-economy/businesses/coolant/
+- CoolCrop Technologies (Small or medium business; Cold storage for food and medicine; India): Decentralised cold-storage rooms for horticulture and farm-gate aggregation. https://beattheheat.asia/heat-economy/businesses/coolcrop/
+- Coolfinity Medical (Small or medium business; Heat-ready health care; country not stated): Medical refrigerators using thermal holdover intended to maintain product temperatures during interrupted power. https://beattheheat.asia/heat-economy/businesses/coolfinity/
+- Crompton Greaves Consumer Electricals (Established company; Efficient fans; India): Commercially offered household/room fans; other cooling products are not assumed to share the same specifications. https://beattheheat.asia/heat-economy/businesses/crompton/
+- Daikin - India AC business (Established company; Efficient air conditioning; India): Room or commercial air-conditioning equipment from the named supplier’s published cooling catalogue. https://beattheheat.asia/heat-economy/businesses/daikin/
+- Dawlance - Pakistan air conditioning (Established company; Efficient air conditioning; Pakistan): Split and floor-standing air-conditioning product families offered in Pakistan. https://beattheheat.asia/heat-economy/businesses/dawlance/
+- Devidayal Solar Solutions (Small or medium business; Cold storage for food and medicine; India): Solar refrigeration and livelihood-linked cold-chain solutions, with pay-as-you-go and finance routes advertised. https://beattheheat.asia/heat-economy/businesses/devidayal/
+- Dulas (Small or medium business; Heat-ready health care; NG, India, United Kingdom): Solar vaccine refrigeration, including reported health-programme and boat-clinic applications. https://beattheheat.asia/heat-economy/businesses/dulas/
+- Ecozen - Ecofrost (Start-up; Cold storage for food and medicine; India): Solar-powered modular cold storage with thermal storage for horticultural produce. https://beattheheat.asia/heat-economy/businesses/ecozen/
+- ENGIE South East Asia - cooling services (Established company; Shared cooling networks; Singapore): District and centralised cooling services offered through its Southeast Asia business. https://beattheheat.asia/heat-economy/businesses/engie/
+- Epicore Biosystems (Small or medium business; Heat sensors; United States): Sweat, hydration and skin-based wearable monitoring for work and other high-heat activities. https://beattheheat.asia/heat-economy/businesses/epicore/
+- EZCooldown (Small or medium business; Cooling for workers; country not stated): Phase-change and evaporative cooling vests and accessory products. https://beattheheat.asia/heat-economy/businesses/ezcooldown/
+- Godrej Enterprises - commercial appliances (Established company; Cold storage for food and medicine; India): Commercial refrigeration equipment for food and other temperature-controlled applications. https://beattheheat.asia/heat-economy/businesses/godrej/
+- Gree Electric Appliances (Established company; Efficient air conditioning; China): Room or commercial air-conditioning equipment from the named supplier’s published cooling catalogue. https://beattheheat.asia/heat-economy/businesses/gree/
+- GreenJams (Small or medium business; Cooler building design; India): Agrocrete building blocks made with agricultural residues, marketed for thermal insulation and lower embodied carbon. https://beattheheat.asia/heat-economy/businesses/greenjams/
+- Gush (Small or medium business; Cooler building design; Singapore): Solar-control window films and exterior coating products intended to reduce solar heat gain. https://beattheheat.asia/heat-economy/businesses/gush/
+- Haier - India cooling business (Established company; Efficient air conditioning; India): Room or commercial air-conditioning equipment from the named supplier’s published cooling catalogue. https://beattheheat.asia/heat-economy/businesses/haier/
+- Havells India - fans/cooling (Established company; Efficient fans; India): Commercially offered household/room fans; other cooling products are not assumed to share the same specifications. https://beattheheat.asia/heat-economy/businesses/havells/
+- i2Cool (Start-up; Cool roofs; HK, China): i2Coating and i2Film radiative-cooling products for exposed surfaces and buildings. https://beattheheat.asia/heat-economy/businesses/i2cool/
+- IBISA (Small or medium business; Heat insurance; India, Luxembourg): Parametric insurance design/platform services, including Ushma Kavach for heat-related dairy risk. https://beattheheat.asia/heat-economy/businesses/ibisa/
+- ICICI Lombard - Heat Index Cover (Established company; Heat insurance; India): Heat Index Cover described for women associated with SEWA in its FY2025 ESG report. https://beattheheat.asia/heat-economy/businesses/icici/
+- Inficold (Start-up; Cold storage for food and medicine; India): Solar cold rooms and refrigeration using integrated thermal storage. https://beattheheat.asia/heat-economy/businesses/inficold/
+- InspiraFarms Cooling (Small or medium business; Cold storage for food and medicine; country not stated): Cold rooms, pre-cooling, packhouses and related post-harvest cooling services for agricultural businesses. https://beattheheat.asia/heat-economy/businesses/inspirafarms/
+- Johnson Controls - HVAC equipment (Established company; Efficient air conditioning; country not stated): Room or commercial air-conditioning equipment from the named supplier’s published cooling catalogue. https://beattheheat.asia/heat-economy/businesses/jci/
+- Jupiter Intelligence (Small or medium business; Heat warnings and data; United States): Climate-risk analytics; its HeatScore manual documents urban heat, hot-day frequency and heat-index modelling. https://beattheheat.asia/heat-economy/businesses/jupiter/
+- Kaer (Small or medium business; Shared cooling networks; Singapore, Malaysia, Indonesia, India): Kaer Air cooling-as-a-service, including central plants and associated operation and maintenance. https://beattheheat.asia/heat-economy/businesses/kaer/
+- Keep IT Cool (Social enterprise; Cold storage for food and medicine; Kenya): Cold-chain and distribution services linking fish and other food producers to markets. https://beattheheat.asia/heat-economy/businesses/keepitcool/
+- KHIND - Malaysia fans (Established company; Efficient fans; Malaysia): Household and workplace fans and air movers offered through its Malaysia storefront. https://beattheheat.asia/heat-economy/businesses/khind/
+- Koolboks (Small or medium business; Cold storage for food and medicine; NG, France): Solar-powered freezer systems with pay-as-you-go purchasing routes. https://beattheheat.asia/heat-economy/businesses/koolboks/
+- Kooltech Engineering (Small or medium business; Cold storage for food and medicine; Pakistan): Cold-room and refrigeration design, manufacture, installation and after-sales support. https://beattheheat.asia/heat-economy/businesses/kooltech/
+- LG Electronics - India AC business (Established company; Efficient air conditioning; India): Room or commercial air-conditioning equipment from the named supplier’s published cooling catalogue. https://beattheheat.asia/heat-economy/businesses/lg/
+- Midea - air conditioning (Established company; Efficient air conditioning; country not stated): Room or commercial air-conditioning equipment from the named supplier’s published cooling catalogue. https://beattheheat.asia/heat-economy/businesses/midea/
+- Mitsubishi Electric - India AC business (Established company; Efficient air conditioning; India): Room or commercial air-conditioning equipment from the named supplier’s published cooling catalogue. https://beattheheat.asia/heat-economy/businesses/mitsubishi/
+- Munters (Established company; Evaporative coolers; Sweden): Industrial evaporative cooling and climate-control products, alongside dehumidification equipment. https://beattheheat.asia/heat-economy/businesses/munters/
+- National Central Cooling Company (Tabreed) (Established company; Shared cooling networks; United Arab Emirates): District cooling plant development and operation serving contracted buildings. https://beattheheat.asia/heat-economy/businesses/tabreed/
+- New Leaf Dynamic Technologies (Small or medium business; Cold storage for food and medicine; India): GreenCHILL biomass-powered refrigeration for farm and food-storage applications. https://beattheheat.asia/heat-economy/businesses/newleaf/
+- Nielsen-Kellerman - Kestrel heat instruments (Established company; Heat sensors; United States): Kestrel 5400 portable WBGT and heat-stress instrumentation. https://beattheheat.asia/heat-economy/businesses/kestrel/
+- Nippon Paint - India cool-roof line (Established company; Cool roofs; India, Japan): Walltron Cool Roof coating documented in the manufacturer’s technical data sheet. https://beattheheat.asia/heat-economy/businesses/nippon/
+- Orient Electric (Established company; Efficient fans; India): Commercially offered household/room fans; other cooling products are not assumed to share the same specifications. https://beattheheat.asia/heat-economy/businesses/orient/
+- Oxycom (Small or medium business; Evaporative coolers; country not stated): IntrCooll two-stage adiabatic cooling and related pre-cooling for industrial/commercial settings. https://beattheheat.asia/heat-economy/businesses/oxycool/
+- Panasonic - India AC business (Established company; Efficient air conditioning; India): Room or commercial air-conditioning equipment from the named supplier’s published cooling catalogue. https://beattheheat.asia/heat-economy/businesses/panasonic/
+- Paxel - cold-chain services (Small or medium business; Cold storage for food and medicine; Indonesia): Delivery and fulfilment with documented same-day cold-chain services, refrigerated vehicles and transit cold storage. https://beattheheat.asia/heat-economy/businesses/paxel/
+- Phaesun - SelfChill/off-grid cooling (Established company; Cold storage for food and medicine; Germany): Off-grid cooling and SelfChill-related cold-chain solutions described alongside solar power equipment. https://beattheheat.asia/heat-economy/businesses/phaesun/
+- Pidilite Industries - Dr. Fixit Roofseal (Established company; Cool roofs; India): Roofseal Classic and related heat-reflective roof waterproofing products. https://beattheheat.asia/heat-economy/businesses/pidilite/
+- Promethean Power Systems (Small or medium business; Cold storage for food and medicine; India, Bangladesh, Sri Lanka, TZ, MX, United States): Milk chilling systems using thermal storage; its company history also describes subscription chilling and dairy-linked farmer services. https://beattheheat.asia/heat-economy/businesses/promethean/
+- Qore Performance (Small or medium business; Cooling for workers; United States): ICEPLATE wearable ice/water cooling and hydration products used in work and other demanding settings. https://beattheheat.asia/heat-economy/businesses/qore/
+- Reetech - Vietnam air conditioning (Established company; Efficient air conditioning; Vietnam): Wall-mounted, multi-split, VRF, fan-coil and chiller cooling product families. https://beattheheat.asia/heat-economy/businesses/reetech/
+- Rukart (Social enterprise; Cold storage for food and medicine; India): Subjee Cooler and related produce-storage products using water-based evaporative cooling. https://beattheheat.asia/heat-economy/businesses/rukart/
+- Saint-Gobain - India thermal-comfort materials (Established company; Cooler building design; India): Building materials and glazing/insulation-related thermal-comfort solutions documented on its India site. https://beattheheat.asia/heat-economy/businesses/saintgobain/
+- Seeley International (Established company; Evaporative coolers; Australia): Evaporative and indirect evaporative cooling equipment sold under its cooling brands. https://beattheheat.asia/heat-economy/businesses/seeley/
+- SensorFlow (Small or medium business; Power for cooling; Singapore): Hotel occupancy sensing, room controls and energy-management tools that adjust HVAC operation. https://beattheheat.asia/heat-economy/businesses/sensorflow/
+- SkyCool Systems (Small or medium business; Power for cooling; United States): Radiative-cooling panels and roof products intended to reduce mechanical cooling loads. https://beattheheat.asia/heat-economy/businesses/skycool/
+- Smart Joules (Small or medium business; Shared cooling networks; India): JouleCOOL central cooling services and JoulePAYS/automation efficiency services for hospitals and other large buildings. https://beattheheat.asia/heat-economy/businesses/smartjoules/
+- SokoFresh (Social enterprise; Cold storage for food and medicine; Kenya, MG, SC): Solar cold storage, aggregation and market-access services for horticulture. https://beattheheat.asia/heat-economy/businesses/sokofresh/
+- SP Group - district/centralised cooling (Established company; Shared cooling networks; Singapore, China): District and distributed cooling, with operating Singapore and Chongqing examples described. https://beattheheat.asia/heat-economy/businesses/spgroup/
+- SPACECOOL (Small or medium business; Cool roofs; Japan): Radiative-cooling films and related sheet products for structures and equipment. https://beattheheat.asia/heat-economy/businesses/spacecool/
+- SunDanzer (Small or medium business; Cold storage for food and medicine; country not stated): Solar household/freezer and medical refrigeration products. https://beattheheat.asia/heat-economy/businesses/sundanzer/
+- Superkul (Start-up; Cold storage for food and medicine; Indonesia): Chilled last-mile and mid-mile delivery for temperature-sensitive products. https://beattheheat.asia/heat-economy/businesses/superkul/
+- Swiss Re - India extreme-heat cover (Established company; Heat insurance; India, Switzerland): Reinsurance/risk-transfer involvement in a documented India extreme-heat insurance initiative. https://beattheheat.asia/heat-economy/businesses/swissre/
+- Symphony (Established company; Evaporative coolers; India): Direct evaporative room/desert coolers; it also sells tower fans. https://beattheheat.asia/heat-economy/businesses/symphony/
+- Tan90 Thermal Solutions (Start-up; Cold storage for food and medicine; India): Phase-change packs, insulated bags, shippers, thermal panels and blast freezers for food and pharmaceuticals. https://beattheheat.asia/heat-economy/businesses/tan90/
+- TechNiche (Small or medium business; Cooling for workers; country not stated): Evaporative and phase-change cooling garments for workers and other heat-exposed users. https://beattheheat.asia/heat-economy/businesses/techniche/
+- TESSOL (Thermal Energy Service Solutions) (Small or medium business; Cold storage for food and medicine; India): PLUGnCHILL/SWAP cold-distribution systems using electrically charged phase-change storage and insulated compartments. https://beattheheat.asia/heat-economy/businesses/tessol/
+- Tomorrow.io - WBGT data (Small or medium business; Heat warnings and data; country not stated): Premium WBGT weather-data layer and weather-intelligence services. https://beattheheat.asia/heat-economy/businesses/tomorrow/
+- Trane - India commercial HVAC (Established company; Efficient air conditioning; India): Room or commercial air-conditioning equipment from the named supplier’s published cooling catalogue. https://beattheheat.asia/heat-economy/businesses/trane/
+- TSI - QUESTemp instruments (Established company; Heat sensors; United States): QUESTemp WBGT area heat-stress monitors and associated data-management tools. https://beattheheat.asia/heat-economy/businesses/tsi/
+- Usha International (Established company; Efficient fans; India): Commercially offered household/room fans; other cooling products are not assumed to share the same specifications. https://beattheheat.asia/heat-economy/businesses/usha/
+- V-Guard Industries (Established company; Efficient fans; India): Commercially offered household/room fans; other cooling products are not assumed to share the same specifications. https://beattheheat.asia/heat-economy/businesses/vguard/
+- Versa Drives - Superfan (Established company; Efficient fans; India): Superfan BLDC ceiling fans. https://beattheheat.asia/heat-economy/businesses/superfan/
+- Voltas (Established company; Efficient air conditioning; India): Room or commercial air-conditioning equipment from the named supplier’s published cooling catalogue. https://beattheheat.asia/heat-economy/businesses/voltas/
+- Walton - Bangladesh air conditioning (Established company; Efficient air conditioning; Bangladesh): Split and commercial/industrial air-conditioning products listed for the Bangladesh market. https://beattheheat.asia/heat-economy/businesses/walton/
+- XDI (Cross Dependency Initiative) (Small or medium business; Heat warnings and data; country not stated): Asset-level climate-risk analytics; the Hub documentation includes extreme-heat risk information. https://beattheheat.asia/heat-economy/businesses/xdi/
+
+
 ## Who keeps it running
 
 Protection that works on paper fails when no one pays to keep it going. For each kind of protection: who decides, who acts, who pays to build it, who pays to keep it running, who maintains it and who benefits, and where those roles do not line up.

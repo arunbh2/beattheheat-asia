@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Ho Chi Minh City: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/hochiminh/
-updated: 2026-11-26
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -169,6 +169,14 @@ If something is missing or not quite right, [please tell us](https://beattheheat
 - [Cornell Global Labor Institute](https://www.ilr.cornell.edu/global-labor-institute/higher-ground-fashions-climate-breakdown): With Schroders, mapped heat and flood risk in garment hubs including Dhaka, Hanoi, Ho Chi Minh City and Phnom Penh, and found few fashion brands require heat protection in their supplier codes.
 
 Listing does not imply partnership, affiliation or endorsement.
+
+**Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
+
+1 business works in Vietnam
+
+- [Reetech - Vietnam air conditioning](https://beattheheat.asia/heat-economy/businesses/reetech/) Established company
+
+No record names this city; these are listed for Vietnam as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=vn) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Vietnam: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=VN)
 

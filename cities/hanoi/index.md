@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Hanoi: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/hanoi/
-updated: 2026-11-26
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -150,6 +150,14 @@ If something is missing or not quite right, [please tell us](https://beattheheat
 - [State Bank of Vietnam](https://vietnamnews.vn/economy/1688781/banks-allowed-to-extend-debt-repayment-for-typhoon-yagi-affected-customers-to-2027.html): Requires banks to assess environmental risk before lending to projects (since 2023). After Typhoon Yagi in 2024, it let lenders reschedule repayments for affected borrowers across 26 provinces, with final repayment allowed until the end of 2027.
 
 Listing does not imply partnership, affiliation or endorsement.
+
+**Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
+
+1 business works in Vietnam
+
+- [Reetech - Vietnam air conditioning](https://beattheheat.asia/heat-economy/businesses/reetech/) Established company
+
+No record names this city; these are listed for Vietnam as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=vn) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Vietnam: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=VN)
 

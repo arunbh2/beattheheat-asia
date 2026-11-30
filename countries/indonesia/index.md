@@ -1,7 +1,7 @@
 ---
 title: "Indonesia: heat country snapshot"
 url: https://beattheheat.asia/countries/indonesia/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -526,6 +526,17 @@ Records by part of the economy: Work and earnings (1)
 - [The review cites a field trial in Indonesia that observed an 8.22% reduction in labor productivity with local warming from deforestation.](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-id-forest-productivity)
 
 Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+
+**Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
+
+4 businesses work in Indonesia
+
+- [Coldspace](https://beattheheat.asia/heat-economy/businesses/coldspace/) Small or medium business
+- [Kaer](https://beattheheat.asia/heat-economy/businesses/kaer/) Small or medium business
+- [Paxel - cold-chain services](https://beattheheat.asia/heat-economy/businesses/paxel/) Small or medium business
+- [Superkul](https://beattheheat.asia/heat-economy/businesses/superkul/) Start-up
+
+Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=id) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 
 **Who is already working here.** Organisations whose listed heat work is in Indonesia, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=ID)
 

@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Bhubaneswar: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/bhubaneswar/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -167,6 +167,55 @@ Plans and law, warnings, rules for heat at work, cooling, money and other cities
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
 No checked record for this place yet; the records describe what has been found, not the place.Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+
+**Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
+
+42 businesses work in India
+
+- [Ambiator](https://beattheheat.asia/heat-economy/businesses/ambiator/) Small or medium business
+- [Asian Paints - SmartCare roof line](https://beattheheat.asia/heat-economy/businesses/asianpaints/) Established company
+- [Atomberg Technologies - fans](https://beattheheat.asia/heat-economy/businesses/atomberg/) Established company
+- [Bajaj Electricals](https://beattheheat.asia/heat-economy/businesses/bajaj/) Established company
+- [Berger Paints India - Roof Kool & Seal](https://beattheheat.asia/heat-economy/businesses/berger/) Established company
+- [Blue Star](https://beattheheat.asia/heat-economy/businesses/bluestar/) Established company
+- [Carrier - India commercial HVAC](https://beattheheat.asia/heat-economy/businesses/carrier/) Established company
+- [CoolAnt / Ant Studio](https://beattheheat.asia/heat-economy/businesses/coolant/) Small or medium business
+- [CoolCrop Technologies](https://beattheheat.asia/heat-economy/businesses/coolcrop/) Small or medium business
+- [Crompton Greaves Consumer Electricals](https://beattheheat.asia/heat-economy/businesses/crompton/) Established company
+- [Daikin - India AC business](https://beattheheat.asia/heat-economy/businesses/daikin/) Established company
+- [Devidayal Solar Solutions](https://beattheheat.asia/heat-economy/businesses/devidayal/) Small or medium business
+- [Dulas](https://beattheheat.asia/heat-economy/businesses/dulas/) Small or medium business
+- [Ecozen - Ecofrost](https://beattheheat.asia/heat-economy/businesses/ecozen/) Start-up
+- [Godrej Enterprises - commercial appliances](https://beattheheat.asia/heat-economy/businesses/godrej/) Established company
+- [GreenJams](https://beattheheat.asia/heat-economy/businesses/greenjams/) Small or medium business
+- [Haier - India cooling business](https://beattheheat.asia/heat-economy/businesses/haier/) Established company
+- [Havells India - fans/cooling](https://beattheheat.asia/heat-economy/businesses/havells/) Established company
+- [IBISA](https://beattheheat.asia/heat-economy/businesses/ibisa/) Small or medium business
+- [ICICI Lombard - Heat Index Cover](https://beattheheat.asia/heat-economy/businesses/icici/) Established company
+- [Inficold](https://beattheheat.asia/heat-economy/businesses/inficold/) Start-up
+- [Kaer](https://beattheheat.asia/heat-economy/businesses/kaer/) Small or medium business
+- [LG Electronics - India AC business](https://beattheheat.asia/heat-economy/businesses/lg/) Established company
+- [Mitsubishi Electric - India AC business](https://beattheheat.asia/heat-economy/businesses/mitsubishi/) Established company
+- [New Leaf Dynamic Technologies](https://beattheheat.asia/heat-economy/businesses/newleaf/) Small or medium business
+- [Nippon Paint - India cool-roof line](https://beattheheat.asia/heat-economy/businesses/nippon/) Established company
+- [Orient Electric](https://beattheheat.asia/heat-economy/businesses/orient/) Established company
+- [Panasonic - India AC business](https://beattheheat.asia/heat-economy/businesses/panasonic/) Established company
+- [Pidilite Industries - Dr. Fixit Roofseal](https://beattheheat.asia/heat-economy/businesses/pidilite/) Established company
+- [Promethean Power Systems](https://beattheheat.asia/heat-economy/businesses/promethean/) Small or medium business
+- [Rukart](https://beattheheat.asia/heat-economy/businesses/rukart/) Social enterprise
+- [Saint-Gobain - India thermal-comfort materials](https://beattheheat.asia/heat-economy/businesses/saintgobain/) Established company
+- [Smart Joules](https://beattheheat.asia/heat-economy/businesses/smartjoules/) Small or medium business
+- [Swiss Re - India extreme-heat cover](https://beattheheat.asia/heat-economy/businesses/swissre/) Established company
+- [Symphony](https://beattheheat.asia/heat-economy/businesses/symphony/) Established company
+- [Tan90 Thermal Solutions](https://beattheheat.asia/heat-economy/businesses/tan90/) Start-up
+- [TESSOL (Thermal Energy Service Solutions)](https://beattheheat.asia/heat-economy/businesses/tessol/) Small or medium business
+- [Trane - India commercial HVAC](https://beattheheat.asia/heat-economy/businesses/trane/) Established company
+- [Usha International](https://beattheheat.asia/heat-economy/businesses/usha/) Established company
+- [V-Guard Industries](https://beattheheat.asia/heat-economy/businesses/vguard/) Established company
+- [Versa Drives - Superfan](https://beattheheat.asia/heat-economy/businesses/superfan/) Established company
+- [Voltas](https://beattheheat.asia/heat-economy/businesses/voltas/) Established company
+
+No record names this city; these are listed for India as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=in) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in India: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=IN)
 

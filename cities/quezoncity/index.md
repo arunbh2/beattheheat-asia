@@ -91,6 +91,10 @@ Listing does not imply partnership, affiliation or endorsement.
 
 Plans and law, warnings, rules for heat at work, cooling, money and other cities in Philippines: [the Philippines country snapshot](https://beattheheat.asia/countries/philippines/).
 
+**Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
+
+No business listed yet for Philippines.No record names this city; these are listed for Philippines as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=ph) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Philippines: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=PH)
 
 **Who is already working here.** Organisations whose listed heat work is in Philippines, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=PH)

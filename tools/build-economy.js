@@ -30,7 +30,8 @@ const cname = c => COUNTRY[c] || c || "";
 const usd = n => { const x = Number(n); if (!isFinite(x) || !n) return ""; return x >= 1e9 ? `US$${(x / 1e9).toFixed(2)} billion` : x >= 1e6 ? `US$${(x / 1e6).toFixed(1)} million` : `US$${Math.round(x).toLocaleString("en-GB")}`; };
 
 // ---- the research ----
-const SEG = J("segments.json"), BIZ = J("businesses.json"), INV = J("investors.json"), DEALS = J("deals.json"), PROG = J("programmes.json"),
+const HB = require("./heat-businesses.js");   // October records plus the December waves, gated by the source check
+const SEG = J("segments.json"), BIZ = HB.load().public, INV = J("investors.json"), DEALS = J("deals.json"), PROG = J("programmes.json"),
   OPP = J("opportunities.json"), COND = J("conditions.json"), FLOWS = J("flows.json");
 // funders the site names elsewhere but the investor research did not list: from traced deals, the knowledge base
 // (data/kb/funding.json) and the risk-finance research. Each is added with the record it comes from, so the list stays complete.
@@ -70,7 +71,7 @@ const inAsia = b => (b.countries || []).concat(b.hq_country || []).some(c => ASI
 const KBF = fs.existsSync(path.join(ROOT, "data", "kb", "funding.json")) ? JSON.parse(fs.readFileSync(path.join(ROOT, "data", "kb", "funding.json"), "utf8")).filter(r => r.status === "current") : [];
 const N = { traced: DEALS.length + KBF.length, biz: BIZ.length, bizAsia: BIZ.filter(inAsia).length, inv: INV.length, deals: DEALS.length, prog: PROG.length, opp: OPP.length,
   oppPublic: OPP.filter(o => o.viable_market === "with-public-money").length, oppYes: OPP.filter(o => o.viable_market === "yes").length };
-const KIND = { startup: "Start-up", sme: "Small or medium business", "social-enterprise": "Social enterprise", cooperative: "Co-operative", "corporate-line": "Established company" };
+const KIND = { startup: "Start-up", sme: "Small or medium business", "social-enterprise": "Social enterprise", cooperative: "Co-operative", nonprofit: "Non-profit organisation", "corporate-line": "Established company" };
 const VIABLE = { yes: ["Customers could pay", "yes"], "with-public-money": ["Needs public or shared funding", "public"], no: ["Public action, not a business", "no"] };
 const DSTATUS = { announced: "Announced", closed: "Confirmed", disbursed: "Paid out", unclear: "Not clear" };
 const INSTR = { "mandate/project contribution": "Project funding", equity: "Shares (equity)", debt: "Loan", grant: "Grant", convertible: "Convertible loan", guarantee: "Guarantee", prize: "Prize", "insurance-capital": "Insurance capital", "results-based": "Payment for results" };
@@ -220,39 +221,7 @@ const overview = shell("", "The heat economy", "Businesses, funding and ideas <b
         <p class="tool-alt"><a href="/solutions/">Solutions library</a> · <a href="/countries/">Country snapshots</a> · <a href="/finance/">Paying for protection</a> · <a href="/heat-network/">The heat network</a></p>`);
 
 // ================= 2. BUSINESSES =================
-const bizCard = b => {
-  const c = [...new Set((b.countries || []).concat(b.hq_country || []).filter(Boolean))];
-  const srcs = [...new Map((b.evidence || []).filter(e => e.source && live(e.source.url)).map(e => [e.source.url, e.source])).values()].slice(0, 3);
-  return `<details class="sol he-card" id="${esc(b.id)}" data-segment="${esc(b.segment)}" data-kind="${esc(b.kind)}" data-asia="${inAsia(b) ? "1" : ""}" data-q="${qtext(b.name, b.product, b.customer, b.user, segName(b.segment), c.map(cname))}">
-      <summary><span class="sol-h">${esc(b.name)}</span><span class="sol-tags"><span class="sol-clim">${esc(KIND[b.kind] || "")}</span>${c.length ? `<span class="sol-clim">${esc(c.map(cname).slice(0, 4).join(", "))}${c.length > 4 ? " and more" : ""}</span>` : ""}</span><span class="sol-sum">${esc(tidy(b.product))}</span></summary>
-      <div class="sol-body">
-        ${f("What it offers", p(tidy(b.product)) + (live(b.url) ? `<p>${ext(b.url, "Website")}</p>` : ""))}
-        ${f("Who buys it", p(tidy(b.customer)))}
-        ${f("Who uses it", p(tidy(b.user)))}
-        ${f("Where", p(c.map(cname).join(", ")))}
-        ${SUITS[b.suits] ? f("Climate", p(SUITS[b.suits])) : ""}
-        ${(b.loops || []).length ? f("Can help break", `<p>${loopLinks(b.loops)}</p>`) : ""}
-        ${f("Sources", srcs.length ? `<p class="sol-src">${srcs.map(s => ext(s.url, s.label)).join(" · ")}</p>` : "")}
-        <p class="sol-go">Based on the company’s own information. Before buying, see <a href="#q-${esc(b.segment)}">the questions to ask</a> and check details with the company.</p>
-      </div>
-    </details>`;
-};
-const segsWithBiz = PL.shelves.flatMap(x => x[1]).filter(id => bizBySeg(id));
-const businesses = shell("businesses", "The heat economy · Businesses", `${N.biz} businesses offering <br>protection from heat.`,
-  `Start-ups, small businesses, social enterprises and established companies, from cool roofs and efficient fans to cold storage, heat sensors and insurance. ${N.bizAsia} of them work in South or Southeast Asia.`,
-  `<div class="sol-bar" role="search">
-          ${search("For example: fan, cold room, roof, insurance, India")}
-          ${sel("segment", "Kind of protection", ["Any kind", ...segsWithBiz.map(id => [id, `${segName(id)} (${bizBySeg(id)})`])])}
-          ${sel("kind", "Type of business", ["Any type", ...Object.entries(KIND).filter(([k]) => BIZ.some(b => b.kind === k))])}
-          <label class="he-check"><input type="checkbox" data-filter="asia" value="1"> <span>Works in South or Southeast Asia</span></label>
-          <p class="sol-count" id="he-count" role="status" aria-live="polite"></p>
-        </div>
-        ${segsWithBiz.map(id => { const pl = plainSeg(id); return `<section class="sol-group he-group" aria-labelledby="g-${id}"><h2 class="sol-gh" id="g-${id}">${esc(segName(id))} <span>${bizBySeg(id)}</span></h2>
-          <p class="sol-gp">${esc(pl.what || "")}</p>
-          ${(pl.check || []).length ? `<div class="he-askbox" id="q-${id}"><b>Ask before buying:</b><ul>${pl.check.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
-          ${BIZ.filter(b => b.segment === id).sort((a, b) => a.name.localeCompare(b.name)).map(bizCard).join("\n")}</section>`; }).join("\n")}
-        <p class="sol-none" id="he-none" hidden>No business matches. Try fewer filters.</p>
-        <p class="tool-alt">Know a business we have missed? <a href="/join/">Tell us</a>. The <a href="/heat-economy/data/businesses.csv" download>spreadsheet</a> has the researchers’ fuller notes on each one.</p>`);
+// built by tools/build-heat-businesses.js, called below once the page helpers exist
 
 // ================= 3. FUNDING AND SUPPORT =================
 const viewName = { "business-project / exact": "Funding for companies and projects", "business-project / maximum": "Funding for companies and projects (‘up to’ amounts)", "credit-facility-limit / exact": "Credit lines", "guarantee-exposure / exact": "Loan guarantees", "mixed-round / exact": "Mixed funding rounds", "public-approved-envelope / exact": "Public programmes approved", "public-cash-transfer / exact": "Public money transferred", "public-programme-budget / exact": "Public programme budgets", "unclassified-instrument / exact": "Other funding" };
@@ -444,7 +413,6 @@ const FLOW_JS = `<script>window.FL=${JSON.stringify({ d: FDATA, m: FMETA }).repl
 // ---- write the pages ----
 const write = (slug, title, desc, body, script = "") => { const dir = path.join(ROOT, slug); fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(path.join(dir, "index.html"), page({ slug, title, desc, body, script })); };
 write("heat-economy", "The heat economy", "Businesses, funding and ideas that protect people from heat in Asia, and what to ask before you buy, fund or start something.", overview);
-write("heat-economy/businesses", "Businesses offering protection from heat", `${N.biz} businesses offering protection from extreme heat, ${N.bizAsia} working in South or Southeast Asia, with what to ask before buying.`, businesses, FILTER("he-count", "businesses"));
 write("heat-economy/flows", "Follow the money", `Where funding for heat protection comes from and where it reaches: ${FDATA.length} pieces of traced funding, followed from who gave them to the cycles they could help break.`, flows, FLOW_JS);
 write("heat-economy/money", "Funding and support for protection from heat", `The funding landscape and access routes, open calls and careers, plus ${N.inv} funders and investors, ${N.traced} pieces of funding traced and ${N.prog} accelerators, prizes and challenges in protection from extreme heat.`, money, FILTER("he-count", "funders and programmes") + FUND.LAND_JS);
 write("heat-economy/opportunities", "Ideas for businesses and services that protect people from heat", `${N.opp} ideas for businesses and services, one or more for each vicious cycle of extreme heat: who could pay, who it helps, what needs to be in place.`, opportunities, FILTER("he-count", "ideas"));
@@ -463,8 +431,7 @@ const cell = v => { let s = Array.isArray(v) ? v.join("; ") : v == null ? "" : S
   return /[",\r\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
 const csv = (file, head, rows) => { fs.mkdirSync(path.join(ROOT, "heat-economy", "data"), { recursive: true }); fs.writeFileSync(path.join(ROOT, "heat-economy", "data", file + ".csv"), "﻿" + [head, ...rows].map(r => r.map(cell).join(",")).join("\r\n") + "\r\n"); };
 const loopNames = ids => (ids || []).map(id => (loopById[id] || {}).name).filter(Boolean);
-csv("businesses", ["Business", "Kind of protection", "Type of business", "Headquarters", "Countries", "Works in South or Southeast Asia", "What it offers", "Business model", "Who buys it", "Who uses it", "Price (local)", "Currency", "Climate", "Reach to lowest-income households (researchers' note)", "Cycles it can help break", "How it could help (researchers' note)", "Risks and limits (researchers' note)", "Website", "Source", "Checked"],
-  BIZ.map(b => [b.name, segName(b.segment), KIND[b.kind] || b.kind, cname(b.hq_country), (b.countries || []).map(cname), inAsia(b) ? "yes" : "no", b.product, b.business_model, b.customer, b.user, (b.price || {}).local, (b.price || {}).currency, SUITS[b.suits] || "", b.reaches_poorest_why, loopNames(b.loops), b.link_it_cuts, b.risks, b.url, ((b.evidence || [])[0] || {}).source ? b.evidence[0].source.url : "", (b.reach || {}).date || ""]));
+require("./build-heat-businesses.js")({ esc, ext, live, f, p, tidy, segName, plainSeg, loopLinks, shell, write, csv, PL, INC, SUITS, search, sel, FILTER, qtext, loopNames });
 csv("investors", ["Funder or investor", "Kind", "Heat-related funding (researchers' note)", "Usually provides", "Stages", "Typical amount", "Kinds of protection", "Cycles", "Website", "Source", "Checked"],
   INV.map(i => [i.name, INVTYPE[i.type] || i.type, (i.heat_thesis || {}).text, (i.instruments || []).map(x => INSTR[x] || x), i.stages, (i.ticket_size || {}).text, (i.segments || []).map(segName), loopNames(i.loops), i.url, ((i.heat_thesis || {}).source || {}).url, i.last_checked]));
 csv("deals", ["Date", "Who received it", "From", "Amount (original)", "Currency", "Amount (US$)", "Exchange rate note", "Type", "Stage", "Status", "Heat-related use (researchers' note)", "Kind of protection", "Countries", "Cycles", "Source"],
