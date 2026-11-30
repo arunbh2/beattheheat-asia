@@ -6,14 +6,14 @@
 module.exports = function intersections({ page, write, esc, V, D }) {
   // barriers a protection can stumble on; each person carries some of them
   const TAGS = {
-    nophone: "has no phone", lang: "does not speak the language the notices are in", deaf: "is deaf", mobility: "cannot walk far",
+    nophone: "has no phone", lang: "does not speak the language the notices are in", deaf: "has a hearing disability", mobility: "cannot walk far",
     care: "cannot leave the people in their care", nightwork: "works at night and sleeps by day", far: "lives far from the services",
     unsafe: "has been harassed in crowded public places", nobank: "has no bank account", unregistered: "is not on the local lists, or has papers that do not match",
     informal: "works where no rules are inspected", renter: "rents a room and cannot change the roof", alone: "lives alone" };
   const PEOPLE = [
     { id: "widow", who: "An older widow who lives alone", tags: ["alone", "mobility", "nophone"], needs: ["older"], strength: "Knows everyone on her lane, and they know her." },
     { id: "garment", who: "A pregnant garment worker on night shifts, new to the city", tags: ["nightwork", "unregistered", "nobank", "renter"], needs: ["pregnant", "work"], strength: "Has a close friend on the same shift." },
-    { id: "vendor", who: "A street vendor who is deaf", tags: ["deaf", "informal"], needs: ["work"], strength: "Reads fast, and is in the vendors’ phone group." },
+    { id: "vendor", who: "A street vendor with a hearing disability", tags: ["deaf", "informal"], needs: ["work"], strength: "Reads fast, and is in the vendors’ phone group." },
     { id: "girl", who: "A girl of fourteen who looks after her younger brothers", tags: ["care", "nophone"], needs: ["child"], strength: "Her school has started a heat club." },
     { id: "builder", who: "A construction worker from another state", tags: ["lang", "unregistered", "nobank", "renter"], needs: ["work"], strength: "A workmate from his village translates for him." },
     { id: "seller", who: "A transgender woman who sells snacks near the station", tags: ["unsafe", "informal", "unregistered"], needs: ["work"], strength: "Belongs to a community group that looks out for its members." },

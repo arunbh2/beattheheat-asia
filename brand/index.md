@@ -1,7 +1,7 @@
 ---
 title: "Brand & Media"
 url: https://beattheheat.asia/brand/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -2296,7 +2296,7 @@ Why protection stalls
 
 ### The people at risk aren’t in the room
 
-Plans are often made without hearing from women, outdoor workers, older people, people with disabilities or migrants, so warnings and shelters miss them.
+Plans are often made without hearing from women, outdoor workers, older people, persons with disabilities or migrants, so warnings and shelters miss them.
 
 0:24 · Captions: not stated
 

@@ -1,7 +1,7 @@
 ---
 title: "Organisations working on extreme heat | Common Shade"
 url: https://beattheheat.asia/heat-network/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -122,10 +122,10 @@ Works on: [Heat action plans](https://beattheheat.asia/actions/#hap)
 - [United for Efficiency (UNEP-led)](https://united4efficiency.org/project/asean/) (Platform): Helps countries strengthen appliance efficiency policies and standards, including work across Southeast Asia on efficient, climate-friendly air conditioning.
 UN or multilateral bodyAcross the region
 Works on: [Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool)
-- [Humanity & Inclusion (HI)](https://www.hi-canada.org/sn_uploads/Disability-Inclusive-approaches-to-climate-action_1.pdf) (Supply): Sets out disability-inclusive approaches to climate action, including accessible early warnings, which people with disabilities often lack. A heat-specific programme in Asia is not confirmed.
+- [Humanity & Inclusion (HI)](https://www.hi-canada.org/sn_uploads/Disability-Inclusive-approaches-to-climate-action_1.pdf) (Supply): Sets out disability-inclusive approaches to climate action, including accessible early warnings, which persons with disabilities often lack. A heat-specific programme in Asia is not confirmed.
 Non-profit organisationAcross the region
 Works on: [Heat action plans](https://beattheheat.asia/actions/#hap)
-- [Human Rights Watch](https://www.hrw.org/news/2023/06/30/extreme-heat-signals-need-inclusive-climate-action) (Supply): Documents how extreme heat endangers older people and people with disabilities, and how heat and climate plans leave them out.
+- [Human Rights Watch](https://www.hrw.org/news/2023/06/30/extreme-heat-signals-need-inclusive-climate-action) (Supply): Documents how extreme heat endangers older people and persons with disabilities, and how heat and climate plans leave them out.
 Non-profit organisationGlobal
 Works on: [Heat action plans](https://beattheheat.asia/actions/#hap), [Count every heat death](https://beattheheat.asia/actions/#countdeaths)
 - [World Health Organization](https://www.who.int/news/item/22-08-2025-who-wmo-issue-new-report-and-guidance-to-protect-workers-from-increasing-heat-stress) (Platform): Supports Indonesian heat-health coordination and publishes occupational heat guidance with WMO.
@@ -700,7 +700,7 @@ Works on: [Heat action plans](https://beattheheat.asia/actions/#hap), [Heat-read
 - [Build Change](https://buildchange.org/extreme-heat-climate-resilient-housing-for-low-income-women-in-indonesia) (Supply): Pairs heat-resilient housing retrofits with microfinance and technical support.
 Non-profit organisationIndonesia
 Works on: [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool), [Cool, affordable housing](https://beattheheat.asia/actions/#coolhousing), [Cool nights and support](https://beattheheat.asia/actions/#coolnights)
-- [Disability Rights UK](https://www.disabilityrightsuk.org) (Demand): Launched an accessible survey on disabled people’s experiences of heatwaves.
+- [Disability Rights UK](https://www.disabilityrightsuk.org) (Demand): Launched an accessible survey on persons with disabilities’ experiences of heatwaves.
 Non-profit organisationPlace not stated in the listingLink not confirmed: the site turned the check away
 Works on: [Heat action plans](https://beattheheat.asia/actions/#hap), [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)
 - [Haqdarshak](https://www.haqdarshak.com/) (Supply): Helps people and small businesses in India find and apply for welfare schemes, through trained field agents and, as it describes itself, a database of over 5,000 benefit programmes.

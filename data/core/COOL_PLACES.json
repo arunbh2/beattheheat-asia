@@ -331,7 +331,7 @@
       {
         "name": "Cool waiting points",
         "does": "Shade, a bench, drinking water and a board showing the heat alert, at bus stops, clinics and ration shops.",
-        "keeps": "Access for older and disabled people, and someone who refills the water.",
+        "keeps": "Access for older persons and persons with disabilities, and someone who refills the water.",
         "avoid": "Counting shelters built instead of people protected.",
         "cost": {
           "low": 50000,
@@ -600,7 +600,7 @@
       },
       {
         "name": "Map risk with the people exposed",
-        "does": "Walk the area with workers, women, older and disabled people, migrants and renters to see who is exposed, why warnings fail, and where assets could go.",
+        "does": "Walk the area with workers, women, older persons and persons with disabilities, migrants and renters to see who is exposed, why warnings fail, and where assets could go.",
         "keeps": "Repeating it as people and places change.",
         "avoid": "Relying on satellite heat maps alone.",
         "cost": {

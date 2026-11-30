@@ -1,7 +1,7 @@
 ---
 title: "Bengaluru: who is doing what about heat?"
 url: https://beattheheat.asia/cities/bengaluru/who-is-doing-what/
-updated: 2026-11-28
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -1186,7 +1186,7 @@ Open questions, stated as gaps in what the sources show, not as failures of any 
 - The Collective's charter, strategy note, workstreams and any lead or coordinator.
 - How many workers used Bengaluru's cooling centres; published figures are national.
 - Whether the ARTPARK forecasts are used by any authority, and their accuracy.
-- Where women, older and disabled people, and migrant workers shape decisions, as distinct from being consulted or receiving support.
+- Where women, older persons and persons with disabilities, and migrant workers shape decisions, as distinct from being consulted or receiving support.
 - The Karnataka Heat Action Plan 2026 could not be read for this profile (its server returned an error), so its arrangements for Greater Bengaluru are not described here.
 - Kannada-language sources were not searched systematically for this first version.
 

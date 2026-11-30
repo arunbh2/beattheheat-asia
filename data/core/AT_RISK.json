@@ -303,7 +303,7 @@
   },
   {
     "id": "disability",
-    "name": "People with disabilities or long-term illness",
+    "name": "Persons with disabilities or long-term illness",
     "exposure": "Some conditions and common medicines, such as diuretics, interfere with the body’s cooling. Heart, kidney and lung disease and diabetes raise the danger, and heat worsens many mental health conditions.",
     "barriers": "Warnings in formats they can’t use, cooling centres they can’t reach, and heat plans that rarely name their needs.",
     "nodes": ["mental","heatstroke","kidney","isolation"],
@@ -315,7 +315,7 @@
     },
     "more": [
       {
-        "fact": "In interviews across three Bangladesh locations in 2025, people with disabilities described heat making it harder to move about and to get care, and leaning on family for help.",
+        "fact": "In interviews across three Bangladesh locations in 2025, persons with disabilities described heat making it harder to move about and to get care, and leaning on family for help.",
         "source": {
           "label": "International Journal of Disaster Risk Science, 2026",
           "url": "https://link.springer.com/article/10.1007/s13753-026-00778-y"

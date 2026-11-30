@@ -1,7 +1,7 @@
 ---
 title: "El Niño and heat in Asia"
 url: https://beattheheat.asia/el-nino/
-updated: 2026-11-26
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -373,7 +373,7 @@ On Common Shade: [Heat rules at work](https://beattheheat.asia/actions/#heatrule
 
 #### Community organisation
 
-- Map who is most exposed: people living alone, outdoor workers, people with disabilities, households without water storage.
+- Map who is most exposed: people living alone, outdoor workers, persons with disabilities, households without water storage.
 - Agree with the municipality how you will report failures and pass on warnings.
 - Keep a list of cool, accessible places and their opening hours.
 - Plan for care when schools or clinics change hours.

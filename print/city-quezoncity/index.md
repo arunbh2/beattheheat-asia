@@ -29,7 +29,7 @@ Cycle | Why here | One action that breaks it |
 ## Who heat hits hardest here
 
 - Older people
-- People with disabilities or long-term illness
+- Persons with disabilities or long-term illness
 
 ## Already at work here
 

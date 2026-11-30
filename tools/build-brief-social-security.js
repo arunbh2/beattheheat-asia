@@ -74,11 +74,11 @@ module.exports = function brief({ page, write, esc, ROOT }) {
         "Public works could move hours to the early morning and evening, release wages ahead of the hot months, and provide shade, water and crèches at worksites."],
       ["Whether existing welfare laws allow these uses differs by state; this brief does not offer a legal opinion."])}
 
-    ${route("home", 4, "Help with cooling and care at home", "Heat at home is hardest on older people, people with disabilities, infants and home-based workers in small, hot rooms, and electricity bills rise just as earnings fall.", [
+    ${route("home", 4, "Help with cooling and care at home", "Heat at home is hardest on older people, persons with disabilities, infants and home-based workers in small, hot rooms, and electricity bills rise just as earnings fall.", [
       ex("asia", "Bangkok, Thailand", `The city and UNDP prepared a financing strategy for tackling urban heat, to turn its heat plans into funded investments${ref("bkk-strategy")}.`),
       ex("asia", "South Asia", `The World Bank's 2026 report on heat in South Asia's cities sets out how cities can protect jobs and growth from heat${ref("wb-livable")}.`)],
       ["Utility support weighted towards summer cooling, a pause on disconnections during heat alerts, and grants for cool roofs and ventilation could reduce the cost of staying safe.",
-        "Households caring for infants, pregnant women, older people or people with disabilities are likely to need help first."],
+        "Households caring for infants, pregnant women, older people or persons with disabilities are likely to need help first."],
       ["No evaluation of heat-specific energy support in South or Southeast Asia was found in this check."])}
 
     ${route("prevention", 5, "Prevention, paid for by those who pay the bills", "Social security institutions pay for injuries and illness, so preventing heat harm also protects their funds. Rules that make protection mandatory, and inspections that check it, reach more workers than advice alone.", [

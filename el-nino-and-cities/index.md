@@ -1,7 +1,7 @@
 ---
 title: "El Niño and India's smaller cities: preparing for summer 2027"
 url: https://beattheheat.asia/el-nino-and-cities/
-updated: 2026-11-26
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -223,7 +223,7 @@ Sources for this section (3)
 
 **How to check it is usable**: Water available at lunchtime; pupils taken ill; whether a timetable change reached families in time. For respite: whether it opened when needed, who used it, and whether children stayed safe.
 
-Before a school offers respite to the publicBefore a school offers respite to the public, settle: permission and liability; safeguarding, with children and adults from outside kept apart; drinking water and toilets for the extra numbers; staff or volunteers on duty and their hours; access for people with disabilities; and what happens if the site floods or loses power. NDMA's guidelines for cooling centres cover site selection in high-risk areas, retrofitting, and operations and maintenance.
+Before a school offers respite to the publicBefore a school offers respite to the public, settle: permission and liability; safeguarding, with children and adults from outside kept apart; drinking water and toilets for the extra numbers; staff or volunteers on duty and their hours; access for persons with disabilities; and what happens if the site floods or loses power. NDMA's guidelines for cooling centres cover site selection in high-risk areas, retrofitting, and operations and maintenance.
 
 **What the evidence says:** The Ministry of Education has issued guidelines on precautions schools take against heat waves (as published on Vikaspedia).
 

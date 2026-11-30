@@ -267,7 +267,7 @@
    "name": "Workfare Income Supplement",
    "type": "cash",
    "run_by": "Central Provident Fund Board",
-   "who": "Eligible citizens aged 30+ or qualifying people with disabilities; income, property and other tests apply.",
+   "who": "Eligible citizens aged 30+ or qualifying persons with disabilities; income, property and other tests apply.",
    "gives": "Earnings/age-dependent cash and CPF support. Employee allocation is 40% cash and 60% CPF; 2026 maximum not verified.",
    "delivery": "Automatic employee assessment from contribution/income records; PayNow, bank or GovCash.",
    "documents": "Employee administrative records; self-employed reporting and contributions differ.",

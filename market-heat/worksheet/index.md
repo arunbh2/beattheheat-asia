@@ -1,7 +1,7 @@
 ---
 title: "Walk the market together"
 url: https://beattheheat.asia/market-heat/worksheet/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -24,7 +24,7 @@ Drinking water | Is free, safe, cool drinking water within a two-minute walk of 
 Toilets and hygiene | Are clean, safe, lit toilets open and free through all trading hours, with water, locks and menstrual-waste bins? Do vendors drink less to avoid them? | | |
 Stall-minding and queues | Can a vendor alone leave the stall for 15 minutes without losing goods? Can a porter rest without losing a paid load? | | |
 Stock, ice and income | What spoils fastest by midday? Has the price of ice risen? Which vendors lose most when footfall drops? | | |
-Children and access | Are children sitting at hot stalls? Can deaf, disabled, migrant and transgender vendors reach warnings, water and rest safely? | | |
+Children and access | Are children sitting at hot stalls? Can vendors with hearing disabilities or other disabilities, migrant vendors and transgender vendors reach warnings, water and rest safely? | | |
 
 ## 2. Protection check before any upgrade starts
 

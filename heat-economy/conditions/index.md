@@ -1,7 +1,7 @@
 ---
 title: "Questions to ask before you buy, fund or start"
 url: https://beattheheat.asia/heat-economy/conditions/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -16,7 +16,7 @@ before you buy, fund or start.
 
 For city officers, employers, worker and community organisations, funders, investors and founders: 24 questions, the rules and ways of paying that have helped elsewhere, the common obstacles, and what each kind of organisation could do.
 
-**About this section.** We gathered this from public websites and reports in October 2026. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://beattheheat.asia/join/).
+**About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://beattheheat.asia/join/).
 
 ## Does it really protect people here?
 
@@ -33,7 +33,7 @@ For city officers, employers, worker and community organisations, funders, inves
 - **Can workers stop to rest without losing pay or their job?**Equipment helps only if rest is paid and safe to take, including for contract workers.
 - **Could it push up rents or move residents and vendors out?**Involve tenants and vendors early, and agree protections in writing.
 - **Does it add unpaid work, often for women?**Pay for upkeep roles, and check opening hours, safety and toilets.
-- **Can older and disabled people reach it, use it and have a say?**Check access, transport, communication and help on site, with them.
+- **Can older persons and persons with disabilities reach it, use it and have a say?**Check access, transport, communication and help on site, with them.
 - **Who sees people’s health, location or repayment data?**Collect only what is needed, and keep a way to use the service without sharing data.
 
 ## Who keeps it working?
@@ -164,7 +164,7 @@ Suggestions to discuss, not commitments.
 
 ### Community and civil society groups
 
-- Make sure tenants, women, migrants, older and disabled people help design services.
+- Make sure tenants, women, migrants, older persons and persons with disabilities help design services.
 - Run trusted outreach and feedback, and paid maintenance where the community chooses it.
 
 ### International bodies

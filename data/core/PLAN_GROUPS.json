@@ -46,7 +46,7 @@
   },
   {
     "id": "disability",
-    "name": "People with disabilities",
+    "name": "Persons with disabilities",
     "levers": ["hap","coolingcentres","readyclinics","freecare"]
   },
   {

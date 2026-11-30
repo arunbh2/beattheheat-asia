@@ -1188,7 +1188,7 @@
     "role": "global",
     "name": "Humanity & Inclusion (HI)",
     "url": "https://www.hi-canada.org/sn_uploads/Disability-Inclusive-approaches-to-climate-action_1.pdf",
-    "does": "Sets out disability-inclusive approaches to climate action, including accessible early warnings, which people with disabilities often lack. A heat-specific programme in Asia is not confirmed.",
+    "does": "Sets out disability-inclusive approaches to climate action, including accessible early warnings, which persons with disabilities often lack. A heat-specific programme in Asia is not confirmed.",
     "levers": ["hap"]
   },
   {
@@ -1196,7 +1196,7 @@
     "role": "global",
     "name": "Human Rights Watch",
     "url": "https://www.hrw.org/news/2023/06/30/extreme-heat-signals-need-inclusive-climate-action",
-    "does": "Documents how extreme heat endangers older people and people with disabilities, and how heat and climate plans leave them out.",
+    "does": "Documents how extreme heat endangers older people and persons with disabilities, and how heat and climate plans leave them out.",
     "levers": ["hap","countdeaths"]
   },
   {
@@ -2604,7 +2604,7 @@
     "role": "ground",
     "name": "Disability Rights UK",
     "url": "https://www.disabilityrightsuk.org",
-    "does": "Launched an accessible survey on disabled people’s experiences of heatwaves.",
+    "does": "Launched an accessible survey on persons with disabilities’ experiences of heatwaves.",
     "levers": ["hap","readyclinics"]
   },
   {

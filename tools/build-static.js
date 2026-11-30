@@ -619,6 +619,7 @@ md.push(require("./build-living-knowledge.js").md());
 md.push(require("./build-heat-insurance.js").md());
 md.push(require("./build-disability-heat.js").md(SITE));
 md.push(require("./build-heat-economy.js").md(SITE));
+md.push(require("./economy-inclusion-text.js").md(SITE));
 md.push(require("./build-heat-economy.js").ledgerMd(SITE));
 md.push(require("./build-heat-economy.js").toolsMd(SITE));
 // ---- The Heat Assembly: page and game by tools/build-heat-assembly.js, the same words from tools/heat-assembly-text.js ----

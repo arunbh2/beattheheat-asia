@@ -144,7 +144,10 @@ for (const src of out.sources) {
   kbUrls.add(src.url); kbAdded++;
 }
 if (kbAdded) fs.writeFileSync(KB_FILE, JSON.stringify(kbAll, null, 1) + "\n");
-fs.writeFileSync(path.join(ROOT, "data", "core", "HEAT_VISIBILITY.json"), JSON.stringify(out, null, 1) + "\n");
+// the site's formal disability terms (tools/disability-terms.js), applied to every string written to the page data
+const TERMS = require(path.join(ROOT, "tools", "disability-terms.js"));
+const formal = v => typeof v === "string" ? TERMS.apply(v) : Array.isArray(v) ? v.map(formal) : v && typeof v === "object" ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, ["url", "title", "label", "expect"].includes(k) ? x : formal(x)])) : v;
+fs.writeFileSync(path.join(ROOT, "data", "core", "HEAT_VISIBILITY.json"), JSON.stringify(formal(out), null, 1) + "\n");
 fs.writeFileSync(path.join(HERE, "dropped.md"), `# What did not make it onto the page, and why\n\nWritten by convert.js from the source checks and edits.json.\n\n${log.length ? log.join("\n") : "- Nothing was dropped or downgraded."}\n`);
 console.log(`knowledge base: ${kbAdded} primary sources added to data/kb/source.json`);
 console.log(`HEAT_VISIBILITY: ${events.length} events, ${story.length} story lines, ${ipcc.length} IPCC rows, ${turning.length} turning points, ${unverified.length} unverified notes, ${Object.keys(sources).length} sources; ${log.length} notes in dropped.md`);

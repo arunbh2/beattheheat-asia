@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Quezon City: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/quezoncity/
-updated: 2026-11-26
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -79,7 +79,7 @@ If something is missing or not quite right, [please tell us](https://beattheheat
 ## Who heat hits hardest here
 
 - [Older people](https://beattheheat.asia/who-is-at-risk/#older)
-- [People with disabilities or long-term illness](https://beattheheat.asia/who-is-at-risk/#disability)
+- [Persons with disabilities or long-term illness](https://beattheheat.asia/who-is-at-risk/#disability)
 
 ## Already at work here
 
