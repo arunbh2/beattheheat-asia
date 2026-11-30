@@ -26,6 +26,7 @@ For many home-based workers, the room is also the workshop, the kitchen and the 
 - Study Sensors in 93 homes in Ahmedabad and Surat found indoor heat followed a different daily rhythm from outdoor heat, so street-level maps miss what people meet indoors. (Measured result) [Environmental Research Letters](https://pmc.ncbi.nlm.nih.gov/articles/PMC12560947/), 2025
 - Study In Nepal's Madhesh Province, women described hours a day cooking on biomass stoves in hot homes; few Dalit households used clean cooking fuels. (What participants reported) [Frontiers in Public Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328437/), 2026
 - Study Across 421 districts of India, the median share of households owning an air conditioner was 2%, far higher in some cities than in rural districts; owning a machine is not the same as being able to run it. (Measured result) [Environmental Science & Technology](https://pmc.ncbi.nlm.nih.gov/articles/PMC13738697/), 2026
+- Study In New York City, residents with mental health conditions reported more power outages than others; the survey also asked about electricity-dependent medical equipment. (Measured result) [Environmental Epidemiology](https://pmc.ncbi.nlm.nih.gov/articles/PMC11723689/), 2025
 
 Each line says what kind of evidence it is. Guidance recommends; a study observes; a report describes what an organisation did. None of them alone shows that a measure improved health.
 

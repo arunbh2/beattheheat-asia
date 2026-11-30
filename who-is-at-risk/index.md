@@ -1,7 +1,7 @@
 ---
 title: "Who extreme heat hits hardest | Common Shade"
 url: https://beattheheat.asia/who-is-at-risk/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -214,6 +214,8 @@ In interviews across three Bangladesh locations in 2025, people with disabilitie
 Among 272 people with chronic kidney disease at a Sri Lankan hospital in 2019, the median monthly cost of haemodialysis care was LKR 38,540, including income lost by patients and carers. The study did not look at heat. [Rathnayake et al., BMC Health Services Research, 2026](https://link.springer.com/article/10.1186/s12913-026-15146-1)
 
 **What helps:** [Heat action plans](https://beattheheat.asia/actions/#hap), [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres), [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics), [Free care for heat illness](https://beattheheat.asia/actions/#freecare), [Mental health in heat plans](https://beattheheat.asia/actions/#mindheat)
+
+**In depth:** [Disability and extreme heat](https://beattheheat.asia/heat-and-disability/): eight pathways, the evidence and how far it travels, and who can change each barrier.
 
 **Watch:** [Heat, kidneys and the heart (0:35)](https://beattheheat.asia/media/glossary/kidneyheat.mp4), [Heat and the mind (0:31)](https://beattheheat.asia/media/glossary/mindheat.mp4). Or [live through a hot night](https://beattheheat.asia/a-night-in-the-heat/).
 

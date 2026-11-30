@@ -122,6 +122,17 @@ Accessible cooling, transport and assisted mobility, reliable power for devices,
 - [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres) Public cooling spaces, water points and check-ins on older people living alone can offer relief in a heatwave. How much they protect health depends on who can reach them, how long people stay, and how hot it is once they leave.**Watch for:** A 2025 review found no study that measured health outcomes for people using cooling centres; in simulated heatwaves, the benefits were short-lived. That is not evidence of no benefit.
 - [Free care for heat illness](https://beattheheat.asia/actions/#freecare) Covering emergency treatment for heat illness stops one bad day from becoming years of debt.
 
+### Disability: what the evidence says
+
+- Study In Bangladesh, floods and cyclones damaged sanitation more often for disabled people; many, especially women, limited toileting and cut food and water because of privacy and reliance on carers. (Observational association, not proof of cause) [The Lancet Regional Health - Southeast Asia](https://pmc.ncbi.nlm.nih.gov/articles/PMC12997332/), 2026
+- Systematic review A Perspective from Tamil Nadu argues that climate stress reaches families of disabled children as a caregiving crisis, mostly for mothers; the authors note direct evidence is still limited. (A review's reading of other studies) [Frontiers in Environmental Health](https://www.frontiersin.org/journals/environmental-health/articles/10.3389/fenvh.2026.1877880/full), 2026
+- Study Among older adults with physical disabilities in Jilin, China, more extreme heat days went with fewer reported rehabilitation needs among those without a family doctor; the authors say this proves no protection. (Observational association, not proof of cause) [Frontiers in Public Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC13782253/), 2026
+- Study Short heat training for community mental health teams in Ontario raised staff knowledge; staff asked for rules such as maximum indoor temperatures, beyond training. (Measured result) [The Journal of Climate Change and Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC13520974/), 2026
+
+Each line says what kind of evidence it is. Guidance recommends; a study observes; a report describes what an organisation did. None of them alone shows that a measure improved health.
+
+In depth: [Disability and extreme heat](https://beattheheat.asia/heat-and-disability/), eight pathways where heat meets barriers, how far the evidence travels and who can change each barrier, with a printable accessibility check for cooling places and warnings.
+
 ### What we know, and what we do not
 
 **What we know**:

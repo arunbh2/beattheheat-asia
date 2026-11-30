@@ -5,7 +5,7 @@ updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 111 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 113 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-111 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 7 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
+113 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 8 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -138,6 +138,60 @@ The question sits on this cycle.
 [Evidence map](https://beattheheat.asia/evidence-map/#ev-poverty)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Drought%2C%20heat%20and%20partner%20violence&ref=g-q-heat-ipv-2026-11-30#way-share)
+
+Practical experience contributed · Experience
+
+### Disability and extreme heat
+
+Added 30 November 2026 · Feature published 30 November 2026
+
+Why it matters our readingHeat is often more dangerous for disabled people because of barriers, not bodies: warnings they cannot perceive, cool places they cannot reach, power their devices need, care that stops. Eight pathways, the evidence and how far it travels, who can change each barrier, and a printable accessibility check.
+
+- South and Southeast Asia
+- People with disabilities or long-term illness
+
+ReviewFrom a targeted scan of PMC and Frontiers; every evidence line found in its source by the content check; no disabled reviewer or organisation of persons with disabilities has reviewed it yet..
+
+What it took to add this
+
+- **The question.** What has to be true for a disabled person to get through a heat wave, and who has to make it true?
+
+- **What is still open.** Very little regional evidence; no count of people who rely on power for health; disability not recorded in heat records found; the review by disabled people is prepared, not done.
+
+See for yourself:
+
+How it connects
+
+- [People with disabilities or long-term illness](https://beattheheat.asia/who-is-at-risk/#disability) People at risk · from the site's records
+The group on Who heat hits hardest, now with its own page in depth.
+
+[Disability and extreme heat](https://beattheheat.asia/heat-and-disability/)
+[Accessibility check](https://beattheheat.asia/heat-and-disability/check/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Disability%20and%20extreme%20heat&ref=g-heat-and-disability#way-share)
+
+Question advanced · Evidence
+
+### Accessible warnings and help to travel
+
+Added 30 November 2026 · Question advanced 30 November 2026
+
+Why it matters our readingReviews and interviews describe transport and inaccessible warnings as recurring barriers for disabled people in disasters; none tests accessible warnings with help to travel in heat.
+
+- South and Southeast Asia
+- People with disabilities or long-term illness
+
+ReviewMoved by studies read in the disability and heat scan and found in their sources by the content check; the question stays open..
+
+How it connects
+
+- [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-clinic)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Accessible%20warnings%20and%20help%20to%20travel&ref=g-q-assisted-access-2026-11-30#way-share)
 
 Tool improved · Practical measures
 
@@ -3176,7 +3230,7 @@ Know something that would improve this? [Share evidence, experience or a correct
 
 Question opened · Evidence
 
-### A learning agenda: the questions the evidence has not yet answered (43 questions)
+### A learning agenda: the questions the evidence has not yet answered (45 questions)
 
 Added 31 October 2026 · Questions drawn from the limits studies state: dates vary; each source shows its own
 

@@ -142,8 +142,8 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 ## Everything the site covers: the evidence
 
 - [2,436 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
-- [103 studies graded](https://beattheheat.asia/evidence-map/index.md): cycle by cycle, on the evidence map
-- [44 learning questions](https://beattheheat.asia/evidence-map/index.md): nobody has answered yet
+- [131 studies graded](https://beattheheat.asia/evidence-map/index.md): cycle by cycle, on the evidence map
+- [46 learning questions](https://beattheheat.asia/evidence-map/index.md): nobody has answered yet
 - [397 report references](https://beattheheat.asia/lancet-countdown-2026/index.md): the Lancet Countdown 2026, in plain language
 - [187 news headlines](https://beattheheat.asia/news/index.md): and 71 articles studied for how heat is reported
 
@@ -164,6 +164,7 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/index.md): Who can use protection, what makes it possible, and who is left out; first published 2026-11-27
 - [When home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/index.md): Heat where people earn, cook, care and sleep; first published 2026-11-27
 - [Care that continues through heat](https://beattheheat.asia/care-through-heat/index.md): Who takes on care when services close in a heat wave; first published 2026-11-27
+- [Disability and extreme heat](https://beattheheat.asia/heat-and-disability/index.md): Eight pathways where heat meets barriers, and who can change each; first published 2026-11-30
 - [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/index.md): What makes advice to stop working possible to follow; first published 2026-11-27
 - [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/index.md): How heat and humidity together limit the body’s ability to cool, with six cities’ latest weather; first published 2026-11-27
 - [Heat futures: 2035–2050](https://beattheheat.asia/heat-futures/index.md): Projected hot days and nights near six cities, beside who could be protected; first published 2026-11-27

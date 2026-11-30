@@ -1328,6 +1328,28 @@
       "review": "Moved by studies read in full in the PMC and Frontiers scan and found in their sources by the content check; the question stays open.",
       "links": [{ "to": "loop:poverty", "why": "The question sits on this cycle.", "basis": "record" }],
       "pages": [["/evidence-map/#ev-poverty", "Evidence map"]], "action": ["Open questions", "/evidence-map/"]
+    },
+    {
+      "id": "g-heat-and-disability", "kind": "experience", "root": "experience", "added": "2026-11-30", "pr": 391,
+      "title": "Disability and extreme heat",
+      "why": "Heat is often more dangerous for disabled people because of barriers, not bodies: warnings they cannot perceive, cool places they cannot reach, power their devices need, care that stops. Eight pathways, the evidence and how far it travels, who can change each barrier, and a printable accessibility check.",
+      "places": ["region"], "people": ["disability"], "topics": [],
+      "event": { "what": "Feature published", "date": "2026-11-30" },
+      "review": "From a targeted scan of PMC and Frontiers; every evidence line found in its source by the content check; no disabled reviewer or organisation of persons with disabilities has reviewed it yet.",
+      "effort": { "asked": "What has to be true for a disabled person to get through a heat wave, and who has to make it true?",
+        "open": "Very little regional evidence; no count of people who rely on power for health; disability not recorded in heat records found; the review by disabled people is prepared, not done." },
+      "links": [{ "to": "people:disability", "why": "The group on Who heat hits hardest, now with its own page in depth.", "basis": "record" }],
+      "pages": [["/heat-and-disability/", "Disability and extreme heat"], ["/heat-and-disability/check/", "Accessibility check"]], "action": ["Disability and extreme heat", "/heat-and-disability/"]
+    },
+    {
+      "id": "g-q-assisted-access-2026-11-30", "kind": "question-advanced", "root": "evidence", "added": "2026-11-30", "pr": 391, "question": "q-assisted-access",
+      "title": "Accessible warnings and help to travel",
+      "why": "Reviews and interviews describe transport and inaccessible warnings as recurring barriers for disabled people in disasters; none tests accessible warnings with help to travel in heat.",
+      "places": ["region"], "people": ["disability"], "topics": [],
+      "event": { "what": "Question advanced", "date": "2026-11-30" },
+      "review": "Moved by studies read in the disability and heat scan and found in their sources by the content check; the question stays open.",
+      "links": [{ "to": "loop:clinic", "why": "The question sits on this cycle.", "basis": "record" }],
+      "pages": [["/evidence-map/#ev-clinic", "Evidence map"]], "action": ["Open questions", "/evidence-map/"]
     }
   ]
 }

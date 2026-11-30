@@ -88,8 +88,8 @@
     "q": "How much does heat add to diarrhoea and undernutrition in young children in the region, and how much do safe water and oral rehydration offset it?",
     "have": "A review of 26 studies finding about 7% more diarrhoea per 1 °C, uneven across regions and with signs of publication bias.",
     "could": "Combine clinic records of child diarrhoea with temperature and water-supply data in a few towns over several seasons.", "scale": "Three to five towns, three seasons" },
-  { "id": "q-assisted-access", "loop": "clinic", "status": "open",
-    "history": [{ "date": "2026-11-07", "status": "open", "note": "Opened on the learning agenda" }],
+  { "id": "q-assisted-access", "loop": "clinic", "status": "advanced",
+    "history": [{ "date": "2026-11-07", "status": "open", "note": "Opened on the learning agenda" }, { "date": "2026-11-30", "status": "advanced", "note": "Reviews and interviews describe transport and inaccessible warnings as recurring barriers for disabled people in disasters, and Deaf people relying on family to pass warnings on; none tests accessible warnings with help to travel in heat (disability and heat scan)", "records": ["dh-evac-review", "dh-deaf-israel"] }],
     "q": "Do heat warnings people can understand, with help to travel, get disabled and housebound older people to care sooner?",
     "have": "Interviews in Bangladesh and Thailand describe barriers and reliance on family; no evaluation of a support package in the region.",
     "could": "Offer accessible warnings and assisted transport in some neighbourhoods and compare time to care with similar neighbourhoods.", "scale": "Illustrative: a few hundred households over one hot season" },
@@ -218,6 +218,16 @@
     "history": [{ "date": "2026-11-16", "status": "open", "note": "Opened on the learning agenda" }],
     "q": "Can heat plans, budgets and cooling spaces keep running through a heatwave longer than any on record?",
     "have": "A 2026 modelling study projects that some future heatwaves in India and Pakistan could outlast the 2019 heatwave, the region’s reference event, even with low emissions. A 2025 study projects that far more people in Southeast Asia could face a week or more of extreme humid heat stress.",
-    "could": "Test one city’s plan, budget and staffing against a heatwave twice as long as its worst on record, with each department that would run it.", "scale": "Illustrative: one city, a two-day exercise with each lead department" }
+    "could": "Test one city’s plan, budget and staffing against a heatwave twice as long as its worst on record, with each department that would run it.", "scale": "Illustrative: one city, a two-day exercise with each lead department" },
+  { "id": "q-power-dependent", "loop": "energywater", "status": "open",
+    "history": [{ "date": "2026-11-30", "status": "open", "note": "Opened on the learning agenda (disability and heat scan)" }],
+    "q": "How many people in South and Southeast Asia rely on electricity for medical or assistive devices, and what keeps them safe when power fails in a heat wave?",
+    "have": "Studies in the United States link long outages with extreme weather and map electricity-dependent medical equipment; no count or register was found for any country in the region.",
+    "could": "Pilot a voluntary register with one utility and its health department, and record outages, warnings given and harm avoided over one hot season.", "scale": "Illustrative: one city and its utility, one hot season" },
+  { "id": "q-disability-counted", "loop": "invisible", "status": "open",
+    "history": [{ "date": "2026-11-30", "status": "open", "note": "Opened on the learning agenda (disability and heat scan)" }],
+    "q": "Do heat illness and death records in the region record disability, and what changes when they use the Washington Group questions?",
+    "have": "South Korean records show higher heat-illness risk for registered disabled people; rapid surveys during the pandemic rarely used standard disability questions; no record in the region was found that counts disability in heat.",
+    "could": "Add the Washington Group short questions to one district's heat-illness surveillance and compare who is counted before and after.", "scale": "Illustrative: one or two districts, one season" }
  ]
 }

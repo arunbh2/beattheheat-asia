@@ -38,8 +38,8 @@
     "country_snapshots": 7,
     "heatwaves": 10,
     "sources": 2436,
-    "studies_graded": 103,
-    "learning_questions": 44,
+    "studies_graded": 131,
+    "learning_questions": 46,
     "solutions": 131,
     "heat_action_plans_verified": 147,
     "schemes": 98,
@@ -67,7 +67,7 @@
     },
     {
       "title": "Gaps are marked, not filled.",
-      "text": "Where the research found nothing, the site says so, and 44 learning questions are listed as not yet answered. An honest \"nobody has measured this yet\" is more useful than a confident guess."
+      "text": "Where the research found nothing, the site says so, and 46 learning questions are listed as not yet answered. An honest \"nobody has measured this yet\" is more useful than a confident guess."
     },
     {
       "title": "It is open and light.",
