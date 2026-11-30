@@ -1,0 +1,411 @@
+[
+ {
+  "id": "pf-thai-kidney",
+  "type": "source",
+  "title": "Association between occupational heat stress and kidney disease among 37,816 workers in the Thai Cohort Study (TCS)",
+  "publisher": "Journal of Epidemiology",
+  "year": 2012,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3798627/fullTextXML",
+  "doi": "10.2188/jea.je20110082",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "self-reported doctor-diagnosed kidney disease",
+   "2.22 times",
+   "Exposure to heat stress was more common in men than in women"
+  ]
+ },
+ {
+  "id": "pf-ckdu-against",
+  "type": "source",
+  "title": "Kidney Diseases in Agricultural Communities: A Case Against Heat-Stress Nephropathy",
+  "publisher": "Kidney International Reports",
+  "year": 2018,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5932118/fullTextXML",
+  "doi": "10.1016/j.ekir.2017.10.006",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "sparse evidence for the occurrence of significant AKI",
+   "may be premature"
+  ]
+ },
+ {
+  "id": "pf-india-mds-temp",
+  "type": "source",
+  "title": "Mortality attributable to hot and cold ambient temperatures in India: a nationally representative case-crossover study",
+  "publisher": "PLoS Medicine",
+  "year": 2018,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6057641/fullTextXML",
+  "doi": "10.1371/journal.pmed.1002619",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "411,613",
+   "moderately cold temperature was estimated to have higher attributable risks",
+   "coarse spatial resolution of the temperature data"
+  ]
+ },
+ {
+  "id": "pf-heat-ed-karachi",
+  "type": "source",
+  "title": "Improvement in the diagnosis and practices of emergency healthcare providers for heat emergencies after HEAT (heat emergency awareness & treatment) an educational intervention: a multicenter quasi-experimental study",
+  "publisher": "BMC Emergency Medicine",
+  "year": 2023,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9890699/fullTextXML",
+  "doi": "10.1186/s12873-022-00768-5",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "four hospitals in Karachi",
+   "8203",
+   "The causation is difficult to prove"
+  ]
+ },
+ {
+  "id": "pf-heat-ed-karachi-10y",
+  "type": "source",
+  "title": "Long-Term Impact of HEAT Educational Intervention in the Emergency Department in Karachi, Pakistan",
+  "publisher": "Annals of Global Health",
+  "year": 2025,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12462372/fullTextXML",
+  "doi": "10.5334/aogh.4749",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "ten-year data",
+   "Findings need to be generalized with caution"
+  ]
+ },
+ {
+  "id": "pf-cccp-ap",
+  "type": "source",
+  "title": "Building heat resilience through district-wide training of frontline health workers in India: a pre-post evaluation of the climate care champions programme in Ananthapuramu district",
+  "publisher": "BMJ Public Health",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13331097/fullTextXML",
+  "doi": "10.1136/bmjph-2025-004475",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "2266 FHWs",
+   "from 19% to 70%"
+  ]
+ },
+ {
+  "id": "pf-home-births",
+  "type": "source",
+  "title": "Heatwaves and Home Births: Understanding the Impact of Extreme Heat on Place of Delivery in India",
+  "publisher": "GeoHealth",
+  "year": 2025,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12635589/fullTextXML",
+  "doi": "10.1029/2025GH001540",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "208,368 births",
+   "increased likelihood of home births"
+  ]
+ },
+ {
+  "id": "pf-utci-maternal",
+  "type": "source",
+  "title": "Heat stress and maternal complications in India: A nationwide analysis using the universal thermal climate index",
+  "publisher": "iScience",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13602254/fullTextXML",
+  "doi": "10.1016/j.isci.2026.117349",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "176,193 women",
+   "modestly associated with maternal complications",
+   "self-reported survey indicators rather than clinically verified diagnoses"
+  ]
+ },
+ {
+  "id": "pf-thatta-nutrition",
+  "type": "source",
+  "title": "Maternal nutritional status modifies heat-associated growth restriction in women with chronic malnutrition",
+  "publisher": "PNAS Nexus",
+  "year": 2023,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9896899/fullTextXML",
+  "doi": "10.1093/pnasnexus/pgac309",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "Thatta, Pakistan",
+   "in part mitigated in women randomized to comprehensive maternal nutritional supplementation"
+  ]
+ },
+ {
+  "id": "pf-pak-lbw",
+  "type": "source",
+  "title": "Disproportionate climate burden of rising temperatures on low birth weight in Pakistan",
+  "publisher": "BMC Medicine",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12934040/fullTextXML",
+  "doi": "10.1186/s12916-026-04664-8",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "85,017 participants",
+   "higher risk among women exposed to hazardous air pollution, those with less education, and urban residents"
+  ]
+ },
+ {
+  "id": "pf-gender-scoping",
+  "type": "source",
+  "title": "Integrating gender in health interventions for adapting to extreme heat in low- and middle-income countries: a scoping review",
+  "publisher": "BMJ Public Health",
+  "year": 2025,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12636985/fullTextXML",
+  "doi": "10.1136/bmjph-2024-002537",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "Of 468 studies, 5 met the inclusion criteria",
+   "Three studies were classified as gender blind"
+  ]
+ },
+ {
+  "id": "pf-bkk-schoolboys",
+  "type": "source",
+  "title": "Heat illness surveillance in schoolboys participating in physical education class in tropical climate: an analytical prospective descriptive study",
+  "publisher": "BMJ Open",
+  "year": 2012,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3400060/fullTextXML",
+  "doi": "10.1136/bmjopen-2011-000741",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "457 schoolboys",
+   "overweight and have poor hydration status"
+  ]
+ },
+ {
+  "id": "pf-rmg-crossover",
+  "type": "source",
+  "title": "Sustainable cooling strategies for workers in the ready-made garment factory industry in Bangladesh under simulated extreme heat: a randomised crossover trial",
+  "publisher": "The Lancet Planetary Health",
+  "year": 2025,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7618560/fullTextXML",
+  "doi": "10.1016/j.lanplh.2025.101317",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "42 participants",
+   "in females, core temperature decreased only with AC"
+  ]
+ },
+ {
+  "id": "pf-rmg-roofs-model",
+  "type": "source",
+  "title": "Retrofitting passive cooling strategies to combat heat stress in the face of climate change: A case study of a ready-made garment factory in Dhaka, Bangladesh",
+  "publisher": "Energy and Buildings",
+  "year": 2023,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7614966/fullTextXML",
+  "doi": "10.1016/j.enbuild.2023.112954",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "reduce indoor air temperatures by around 2",
+   "75 (8 h) working days per year"
+  ]
+ },
+ {
+  "id": "pf-tn-productivity",
+  "type": "source",
+  "title": "Quantifying the impact of heat stress on labour productivity in outdoor workplaces in Southern India amid a changing climate",
+  "publisher": "Scientific Reports",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13139379/fullTextXML",
+  "doi": "10.1038/s41598-026-41807-6",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "1560 outdoor workers",
+   "1.4-fold increased risk"
+  ]
+ },
+ {
+  "id": "pf-nepal-sanitation",
+  "type": "source",
+  "title": "Occupational health risks and working conditions of sanitation workers in Nepal: a cross-sectional study",
+  "publisher": "BMC Public Health",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12964975/fullTextXML",
+  "doi": "10.1186/s12889-025-25194-7",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "737 SW",
+   "Pickers also reported the lowest rates of access to PPE, sanitary materials, and water"
+  ]
+ },
+ {
+  "id": "pf-ac-tradeoff",
+  "type": "source",
+  "title": "Air-conditioning adoption and electricity demand highlight climate change mitigation-adaptation tradeoffs",
+  "publisher": "Scientific Reports",
+  "year": 2023,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10023814/fullTextXML",
+  "doi": "10.1038/s41598-023-31469-z",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "fourfold in India",
+   "168 TWh"
+  ]
+ },
+ {
+  "id": "pf-ac-identity",
+  "type": "source",
+  "title": "I cannot live without air conditioning! The role of identity, values and situational factors on cooling consumption patterns in India",
+  "publisher": "Energy Research & Social Science",
+  "year": 2020,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7274127/fullTextXML",
+  "doi": "10.1016/j.erss.2020.101634",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "Twenty in-depth qualitative interviews",
+   "hedonic factors such as comfort and sleep"
+  ]
+ },
+ {
+  "id": "pf-sleep-manikin",
+  "type": "source",
+  "title": "Passive and low-energy strategies to improve sleep thermal comfort and energy resilience during heat waves and cold snaps",
+  "publisher": "Scientific Reports",
+  "year": 2024,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11143215/fullTextXML",
+  "doi": "10.1038/s41598-024-62377-5",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "thermal manikin",
+   "enhances the cooling effect by three times compared to using fans alone"
+  ]
+ },
+ {
+  "id": "pf-gujarat-indoor",
+  "type": "source",
+  "title": "Spatiotemporal patterns of urban heat in indoor and outdoor microclimates",
+  "publisher": "Environmental Research Letters",
+  "year": 2025,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12560947/fullTextXML",
+  "doi": "10.1088/1748-9326/ae09bc",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "48 homes in Ahmedabad and 45 homes in Surat",
+   "vegetation had cooling effects on minimum T"
+  ]
+ },
+ {
+  "id": "pf-ugs-ageing",
+  "type": "source",
+  "title": "Designing Age-Friendly Communities: Exploring Qualitative Perspectives on Urban Green Spaces and Ageing in Two Indian Megacities",
+  "publisher": "International Journal of Environmental Research and Public Health",
+  "year": 2021,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7914589/fullTextXML",
+  "doi": "10.3390/ijerph18041491",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "N = 60",
+   "Poorly maintained UGS and lack of safe, age-friendly pedestrian infrastructure"
+  ]
+ },
+ {
+  "id": "pf-isb-green",
+  "type": "source",
+  "title": "Equitable urban green space planning for sustainable cities: a GIS-based analysis of spatial disparities and functional strategies",
+  "publisher": "Scientific Reports",
+  "year": 2025,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12214597/fullTextXML",
+  "doi": "10.1038/s41598-025-07578-2",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "Wealthier zones had larger, well-maintained green spaces, while denser areas lacked accessible and functional UGS"
+  ]
+ },
+ {
+  "id": "pf-thai-fire-heat",
+  "type": "source",
+  "title": "Effects of Coexposure to Air Pollution from Vegetation Fires and Extreme Heat on Mortality in Upper Northern Thailand",
+  "publisher": "Environmental Science & Technology",
+  "year": 2024,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11171450/fullTextXML",
+  "doi": "10.1021/acs.est.3c08074",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "12.8%",
+   "there was no evidence of a synergistic effect"
+  ]
+ },
+ {
+  "id": "pf-ipv-drought-heat",
+  "type": "source",
+  "title": "Drought, Extreme Heat, and Intimate Partner Violence in Low- and Middle-Income Countries",
+  "publisher": "JAMA Network Open",
+  "year": 2025,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12368687/fullTextXML",
+  "doi": "10.1001/jamanetworkopen.2025.27818",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "494 471 women",
+   "Overall drought exposures at all timescales were associated with increased IPV risk"
+  ]
+ },
+ {
+  "id": "pf-ahmedabad-hap-eval",
+  "type": "source",
+  "title": "Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality",
+  "publisher": "Journal of Environmental and Public Health",
+  "year": 2018,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6236972/fullTextXML",
+  "doi": "10.1155/2018/7973519",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "Pilot Evaluation of the Impact",
+   "1,190",
+   "largest declines at highest temperatures"
+  ]
+ },
+ {
+  "id": "pf-hap-eight-cities",
+  "type": "source",
+  "title": "Heat action plans in eight Indian cities: Knowledge gaps & opportunities for intersectoral heat governance",
+  "publisher": "Indian Journal of Medical Research",
+  "year": 2025,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12744582/fullTextXML",
+  "doi": "10.25259/IJMR_1019_2025",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "eight city-level HAPs",
+   "care for vulnerable populations, health system preparedness, long-term urban planning, and surveillance of health outcomes"
+  ]
+ },
+ {
+  "id": "pf-shapes-protocol",
+  "type": "source",
+  "title": "Structural heat adaptation and education in urban settings (SHAPES trial): study protocol for a cluster randomised controlled trial",
+  "publisher": "BMJ Open",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13475081/fullTextXML",
+  "doi": "10.1136/bmjopen-2026-120115",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan",
+  "expect": [
+   "22 clusters",
+   "reflective paints, shading, sustained energy/power, improved ventilation, and community shaded spaces"
+  ]
+ }
+]
