@@ -1,0 +1,445 @@
+[
+ {
+  "id": "dh-sci-review",
+  "type": "source",
+  "title": "The Thermoregulatory and Thermal Responses of Individuals With a Spinal Cord Injury During Exercise, Acclimation and by Using Cooling Strategies: A Systematic Review",
+  "publisher": "Frontiers in Physiology",
+  "year": 2021,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8049141/fullTextXML",
+  "doi": "10.3389/fphys.2021.636997",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "32 articles were included",
+   "especially those with a tetraplegia, reached a higher core and skin temperature with a lower sweat rate"
+  ]
+ },
+ {
+  "id": "dh-sci-climate",
+  "type": "source",
+  "title": "Impacts of a changing climate and adverse weather events on individuals with spinal cord injury: a narrative review",
+  "publisher": "The Journal of Climate Change and Health",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13157162/fullTextXML",
+  "doi": "10.1016/j.joclim.2026.100678",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "Twelve articles were analyzed thematically",
+   "mismatch between their perceived and actual preparedness"
+  ]
+ },
+ {
+  "id": "dh-ms-sweden",
+  "type": "source",
+  "title": "Sensitivity to heat in MS patients: a factor strongly influencing symptomology, an explorative survey",
+  "publisher": "BMC Neurology",
+  "year": 2011,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3056752/",
+  "doi": "10.1186/1471-2377-11-27",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "58% reported heat sensitivity"
+  ]
+ },
+ {
+  "id": "dh-medicare-meds",
+  "type": "source",
+  "title": "Heatwaves, medications, and heat-related hospitalization in older Medicare beneficiaries with chronic conditions",
+  "publisher": "PLoS ONE",
+  "year": 2020,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7728169/fullTextXML",
+  "doi": "10.1371/journal.pone.0243665",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "potentially heat-sensitizing medications",
+   "We did not observe meaningful synergistic interactions"
+  ]
+ },
+ {
+  "id": "dh-shanghai-mental",
+  "type": "source",
+  "title": "Temporal variation in the association between heatwave and mortality from mental disorders: population-based evidence from a megacity of China",
+  "publisher": "Journal of Global Health",
+  "year": 2025,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12319355/",
+  "doi": "10.7189/jogh.15.04231",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "9953 mental disorder deaths",
+   "without obvious evidence of adaptation to heatwaves"
+  ]
+ },
+ {
+  "id": "dh-china-dementia",
+  "type": "source",
+  "title": "Effect of heatwaves on mortality of Alzheimer's disease and other dementias among elderly aged 60 years and above in China, 2013-2020",
+  "publisher": "The Lancet Regional Health - Western Pacific",
+  "year": 2024,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11490898/",
+  "doi": "10.1016/j.lanwpc.2024.101217",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "399,036 death cases",
+   "1.459"
+  ]
+ },
+ {
+  "id": "dh-ny-bhd",
+  "type": "source",
+  "title": "Identifying Risk Factors for Hospitalization with Behavioral Health Disorders and Concurrent Temperature-Related Illness in New York State",
+  "publisher": "International Journal of Environmental Research and Public Health",
+  "year": 2022,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9779268/fullTextXML",
+  "doi": "10.3390/ijerph192416411",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "Dementia (RR 1.65",
+   "schizophrenia (RR 1.38"
+  ]
+ },
+ {
+  "id": "dh-spmi-education",
+  "type": "source",
+  "title": "Preventing heat-related illness in people with severe and persistent mental illness: a quality improvement educational intervention",
+  "publisher": "The Journal of Climate Change and Health",
+  "year": 2026,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13520974/",
+  "doi": "10.1016/j.joclim.2026.100726",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "26 mental health teams",
+   "maximum indoor temperature bylaws"
+  ]
+ },
+ {
+  "id": "dh-older-mental-meta",
+  "type": "source",
+  "title": "Effects of ambient temperature on mental and neurological conditions in older adults: A systematic review and meta-analysis",
+  "publisher": "Environment International",
+  "year": 2024,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11675999/",
+  "doi": "10.1016/j.envint.2024.109166",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "76 studies were deemed eligible",
+   "primarily from mainland China and North America"
+  ]
+ },
+ {
+  "id": "dh-japan-dementia",
+  "type": "source",
+  "title": "Effects of extreme heat on the onset of dementia and all-cause mortality: A 3-year follow-up study in a large population-based cohort in Japan",
+  "publisher": "Alzheimer's & Dementia",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12765402/fullTextXML",
+  "doi": "10.1002/alz.71057",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "57,178",
+   "Extreme heat may accelerate dementia onset or death"
+  ]
+ },
+ {
+  "id": "dh-kr-heatwave",
+  "type": "source",
+  "title": "Assessing heatwave effects on disabled persons in South Korea",
+  "publisher": "Scientific Reports",
+  "year": 2024,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10859370/",
+  "doi": "10.1038/s41598-024-54015-x",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "5.075",
+   "no significant difference in relative risk was observed between the mild"
+  ]
+ },
+ {
+  "id": "dh-pwd-sysreview",
+  "type": "source",
+  "title": "Adverse health effects of climate change and air pollution in people with disabilities: a systematic review",
+  "publisher": "Epidemiology and Health",
+  "year": 2024,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11832245/fullTextXML",
+  "doi": "10.4178/epih.e2024080",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "higher rates of injury, heat-related illness, functional impairment, heart disease, mental disorders, and mortality"
+  ]
+ },
+ {
+  "id": "dh-dev-review",
+  "type": "source",
+  "title": "Health impacts of climate-change related natural disasters on persons with disabilities in developing countries: A literature review",
+  "publisher": "The Journal of Climate Change and Health",
+  "year": 2024,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12851282/",
+  "doi": "10.1016/j.joclim.2024.100332",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "Fourteen articles were included",
+   "PWD involvement in inclusive disaster planning"
+  ]
+ },
+ {
+  "id": "dh-hfps-data",
+  "type": "source",
+  "title": "Did high frequency phone surveys during the COVID-19 pandemic include disability questions?",
+  "publisher": "BMJ Open",
+  "year": 2024,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11288142/fullTextXML",
+  "doi": "10.1136/bmjopen-2023-079760",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "only 3% of HFPS datasets included functional difficulty questions that meet international standards"
+  ]
+ },
+ {
+  "id": "dh-pmr-scoping",
+  "type": "source",
+  "title": "Climate change and health through the lens of physical medicine and rehabilitation: A scoping review",
+  "publisher": "The Journal of Climate Change and Health",
+  "year": 2025,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12851312/fullTextXML",
+  "doi": "10.1016/j.joclim.2024.100362",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "38 articles met the inclusion criteria",
+   "there was one randomized controlled trial"
+  ]
+ },
+ {
+  "id": "dh-deaf-israel",
+  "type": "source",
+  "title": "Emergency situations and deaf people in Israel: Communication obstacles and recommendations",
+  "publisher": "Disaster Health",
+  "year": 2014,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5314894/fullTextXML",
+  "doi": "10.4161/21665044.2014.989131",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "15 heterogeneous-background Deaf participants",
+   "Professional sign language interpreters are necessary during emergencies"
+  ]
+ },
+ {
+  "id": "dh-social-media",
+  "type": "source",
+  "title": "Use of social media during public emergencies by people with disabilities",
+  "publisher": "Western Journal of Emergency Medicine",
+  "year": 2014,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4140198/fullTextXML",
+  "doi": "10.5811/westjem.2014.4.21274",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "use of social media during emergencies is still low",
+   "multiple media types and channels"
+  ]
+ },
+ {
+  "id": "dh-evac-review",
+  "type": "source",
+  "title": "Evacuation and Transportation Barriers Among Vulnerable Populations in Natural Hazard-Related Disasters: A Scoping Review",
+  "publisher": "International Journal of Environmental Research and Public Health",
+  "year": 2025,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12652914/",
+  "doi": "10.3390/ijerph22111680",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "Twenty studies were included",
+   "inconsistent and inaccessible communication of transportation-related information"
+  ]
+ },
+ {
+  "id": "dh-iran-mobility",
+  "type": "source",
+  "title": "Experience of people with physical disability: Mobility needs during earthquakes",
+  "publisher": "Journal of Education and Health Promotion",
+  "year": 2018,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6009151/fullTextXML",
+  "doi": "10.4103/jehp.jehp_40_18",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "18 semi-structured interviews",
+   "spare assistive devices"
+  ]
+ },
+ {
+  "id": "dh-us-outages",
+  "type": "source",
+  "title": "Spatiotemporal distribution of power outages with climate events and social vulnerability in the USA",
+  "publisher": "Nature Communications",
+  "year": 2023,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10147900/fullTextXML",
+  "doi": "10.1038/s41467-023-38084-6",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "62.1% of 8+ hour outages co-occur with extreme weather/climate events",
+   "electricity-dependent durable medical equipment"
+  ]
+ },
+ {
+  "id": "dh-nyc-outages",
+  "type": "source",
+  "title": "A cross-sectional study characterizing the prevalence of utility service outages across demographic characteristics and health correlates in New York City",
+  "publisher": "Environmental Epidemiology",
+  "year": 2025,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11723689/fullTextXML",
+  "doi": "10.1097/EE9.0000000000000359",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "electricity-dependent medical equipment use",
+   "Outages impacted 20% of NYC residents"
+  ]
+ },
+ {
+  "id": "dh-prosthetic-review",
+  "type": "source",
+  "title": "The role of human thermoregulation in thermal discomfort in lower-limb prosthetics: A scoping review",
+  "publisher": "Canadian Prosthetics & Orthotics Journal",
+  "year": 2025,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12404349/fullTextXML",
+  "doi": "10.33137/cpoj.v8i1.43073",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "54% of users report thermal-related issues",
+   "8 articles were identified for inclusion"
+  ]
+ },
+ {
+  "id": "dh-tn-caregiving",
+  "type": "source",
+  "title": "Climate stress as a caregiving crisis for mothers of children with disabilities in Tamil Nadu, India",
+  "publisher": "Frontiers in Environmental Health",
+  "year": 2026,
+  "url": "https://www.frontiersin.org/journals/environmental-health/articles/10.3389/fenvh.2026.1877880/full",
+  "doi": "10.3389/fenvh.2026.1877880",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "household-centered framework for climate-health equity",
+   "Direct evidence linking climate disruption, increased caregiving demands, and maternal mental health remains limited"
+  ]
+ },
+ {
+  "id": "dh-bd-sanitation",
+  "type": "source",
+  "title": "Extreme weather and sanitation in Bangladesh: a mixed-methods study of lived experiences of people with disabilities",
+  "publisher": "The Lancet Regional Health - Southeast Asia",
+  "year": 2026,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12997332/",
+  "doi": "10.1016/j.lansea.2026.100744",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "1021 people with disabilities",
+   "Privacy concerns and reliance on caregivers led many, especially women, to restrict toileting"
+  ]
+ },
+ {
+  "id": "dh-id-wash",
+  "type": "source",
+  "title": "Implementing a climate-resilient and inclusive WASH guidance in Indonesia: A mixed-methods case study",
+  "publisher": "PLoS ONE",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13618932/fullTextXML",
+  "doi": "10.1371/journal.pone.0359266",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "1,243",
+   "Household modifications supported more resilient and inclusive access but could not replace system-level investments"
+  ]
+ },
+ {
+  "id": "dh-jilin-rehab",
+  "type": "source",
+  "title": "Climate exposure, family doctor contracting, and rehabilitation needs among older adults with physical disabilities in Jilin Province, China",
+  "publisher": "Frontiers in Public Health",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13782253/fullTextXML",
+  "doi": "10.3389/fpubh.2026.1975197",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "194,418 respondents",
+   "these cross-sectional associations do not establish clinical protection"
+  ]
+ },
+ {
+  "id": "dh-id-crisis",
+  "type": "source",
+  "title": "Crisis affected people with intellectual disabilities: experiences of conflict, natural hazard related disaster, and public health emergencies",
+  "publisher": "Frontiers in Psychiatry",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13381846/fullTextXML",
+  "doi": "10.3389/fpsyt.2026.1844950",
+  "kind": "study",
+  "where": "Disability and heat scan",
+  "expect": [
+   "Article 11 of the UN Convention on the Rights of Persons with Disabilities",
+   "little specific focus on crisis affected people with intellectual disabilities"
+  ]
+ },
+ {
+  "id": "dh-crpd-art11",
+  "type": "source",
+  "title": "Convention on the Rights of Persons with Disabilities, Article 11: Situations of risk and humanitarian emergencies",
+  "publisher": "United Nations (UN Enable)",
+  "year": 2006,
+  "url": "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-11-situations-of-risk-and-humanitarian-emergencies.html",
+  "kind": "official",
+  "where": "Disability and heat scan",
+  "expect": [
+   "Situations of risk and humanitarian emergencies",
+   "all necessary measures to ensure the protection and safety of persons with disabilities in situations of risk"
+  ]
+ },
+ {
+  "id": "dh-crpd-art9",
+  "type": "source",
+  "title": "Convention on the Rights of Persons with Disabilities, Article 9: Accessibility",
+  "publisher": "United Nations (UN Enable)",
+  "year": 2006,
+  "url": "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-9-accessibility.html",
+  "kind": "official",
+  "where": "Disability and heat scan",
+  "expect": [
+   "Accessibility",
+   "information and communications"
+  ]
+ },
+ {
+  "id": "dh-wg-ss",
+  "type": "source",
+  "title": "The Washington Group Short Set on Functioning (WG-SS)",
+  "publisher": "Washington Group on Disability Statistics",
+  "year": 2026,
+  "url": "https://www.washingtongroup-disability.com/question-sets/wg-short-set-on-functioning-wg-ss/",
+  "kind": "official",
+  "where": "Disability and heat scan",
+  "expect": [
+   "Short Set on Functioning"
+  ]
+ }
+]
