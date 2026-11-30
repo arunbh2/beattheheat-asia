@@ -5,17 +5,17 @@ updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
-> How extreme heat reaches people with disabilities through the body, warnings, cool places, power, devices, homes, care and income, what the evidence shows and how far it travels, and what each institution can change.
+> How extreme heat reaches persons with disabilities through the body, warnings, cool places, power, devices, homes, care and income, what the evidence shows and how far it travels, and what each institution can change.
 
 Disability and heat
 
 # Disability and extreme heat
 
-What has to be true for a disabled person to get through a heat wave, and who has to make it true.
+What has to be true for a person with a disability to get through a heat wave, and who has to make it true.
 
 ## Why this matters
 
-Heat does not reach everyone in the same way. For many disabled people, the danger comes less from the impairment itself than from what surrounds it: a warning given only as a siren or only in an app, a cooling centre up a flight of stairs, a power cut that stops an oxygen concentrator, home support that stops when services close, or work that cannot be paused without losing a day's pay.
+Heat does not reach everyone in the same way. For many persons with disabilities, the danger comes less from the impairment itself than from what surrounds it: a warning given only as a siren or only in an app, a cooling centre up a flight of stairs, a power cut that stops an oxygen concentrator, home support that stops when services close, or work that cannot be paused without losing a day's pay.
 
 That is the social model of disability, and it is how this page reads heat risk. Each barrier has someone who can change it: a warning service, a transport operator, a utility, a landlord, an employer, a care provider, a city plan. The sections below name the barrier first, then who holds it.
 
@@ -26,7 +26,7 @@ Rights frame the duty. The Convention on the Rights of Persons with Disabilities
 - Treaty text Article 11 of the Convention commits States Parties to all necessary measures to ensure the protection and safety of persons with disabilities in situations of risk, including natural disasters. [United Nations (UN Enable)](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-11-situations-of-risk-and-humanitarian-emergencies.html)
 - Treaty text Article 9 of the Convention covers access, on an equal basis with others, to the physical environment, transport, information and communications, and public facilities and services. [United Nations (UN Enable)](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-9-accessibility.html)
 
-Not one group. People with disabilities include people with physical and mobility impairments, spinal cord injury, blind and low-vision people, Deaf and hard of hearing people, people with intellectual and developmental disabilities, psychosocial disabilities, chronic illness, people who rely on power for medical or assistive devices, and people living with more than one. Each meets heat through different barriers, and gender, age, poverty, caste, migration, tenure and work shape them further. The order below follows the pathways, not any ranking.
+Not one group. Persons with disabilities include persons with physical disabilities, including spinal cord injury; persons with visual disabilities; persons with hearing disabilities; persons with intellectual and developmental disabilities; persons with psychosocial disabilities; persons with chronic illness; persons who rely on power for medical or assistive devices; and persons with multiple disabilities. Each meets heat through different barriers, and gender, age, poverty, caste, migration, tenure and work shape them further. The order below follows the pathways, not any ranking.
 
 Heat can also cause lasting impairment, for example after heatstroke or through kidney disease, and one cohort in Japan linked repeated extreme heat with later dementia. This page keeps two questions apart: disability as a reason heat is more dangerous, and heat as a cause of disability.
 
@@ -60,9 +60,9 @@ Watch for Advice built for people who sweat normally, such as 'drink water and r
 
 - Warnings people can perceive and act on
 
-A heat alert only protects people who receive it, understand it and can act on it. Sirens miss Deaf people; text-only or app-only alerts miss many blind people, people with intellectual disabilities and people without smartphones; information passed on by family members can arrive late or garbled.
+A heat alert only protects people who receive it, understand it and can act on it. Sirens miss Persons with hearing disabilities; text-only or app-only alerts miss many persons with visual disabilities, persons with intellectual disabilities and people without smartphones; information passed on by family members can arrive late or garbled.
 
-**Who meets this barrier:** Deaf and hard of hearing people, blind and low-vision people, people with intellectual disabilities, people living alone, older disabled people.
+**Who meets this barrier:** Persons with hearing disabilities, persons with visual disabilities, persons with intellectual disabilities, people living alone, older persons with disabilities.
 
 #### Who can change it
 
@@ -74,16 +74,16 @@ Watch for A warning sent is not a warning received, and a warning received is no
 
 #### What the evidence says
 
-- Original research Deaf people interviewed by a researcher from the Deaf community described warnings that arrived late or without context and dependence on family members, including children, to pass information on; they called for sign language interpreters in emergencies. (What participants reported. Global evidence that needs local assessment Its limit: A security emergency, not heat; 15 people.) [Disaster Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC5314894/), 2014
-- Original research Disabled people in a US survey used social media often in daily life but rarely during emergencies, and older people used it less: warnings need several channels at once. (What participants reported. Global evidence that needs local assessment Its limit: Convenience sample; 2012 to 2013.) [Western Journal of Emergency Medicine](https://pmc.ncbi.nlm.nih.gov/articles/PMC4140198/), 2014
-- Review A review finds little research focused on people with intellectual disabilities in crises, and describes disproportionate impacts and disrupted support before, during and after them. (A review's reading of other studies. Global evidence that needs local assessment Its limit: Crises broadly, not heat.) [Frontiers in Psychiatry](https://pmc.ncbi.nlm.nih.gov/articles/PMC13381846/), 2026
-- Study (staged in an earlier batch) Disabled people interviewed described heatwaves as an invisible disaster, with communication often running through caregivers. (What participants reported. Evidence from a comparable setting (other Asia or low- and middle-income countries)) [Kibria et al.](https://link.springer.com/article/10.1007/s13753-026-00778-y), 2026
+- Original research Persons with hearing disabilities interviewed by a researcher from their own community described warnings that arrived late or without context and dependence on family members, including children, to pass information on; they called for sign language interpreters in emergencies. (What participants reported. Global evidence that needs local assessment Its limit: A security emergency, not heat; 15 people.) [Disaster Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC5314894/), 2014
+- Original research Persons with disabilities in a US survey used social media often in daily life but rarely during emergencies, and older people used it less: warnings need several channels at once. (What participants reported. Global evidence that needs local assessment Its limit: Convenience sample; 2012 to 2013.) [Western Journal of Emergency Medicine](https://pmc.ncbi.nlm.nih.gov/articles/PMC4140198/), 2014
+- Review A review finds little research focused on persons with intellectual disabilities in crises, and describes disproportionate impacts and disrupted support before, during and after them. (A review's reading of other studies. Global evidence that needs local assessment Its limit: Crises broadly, not heat.) [Frontiers in Psychiatry](https://pmc.ncbi.nlm.nih.gov/articles/PMC13381846/), 2026
+- Study (staged in an earlier batch) Persons with disabilities interviewed described heatwaves as an invisible disaster, with communication often running through caregivers. (What participants reported. Evidence from a comparable setting (other Asia or low- and middle-income countries)) [Kibria et al.](https://link.springer.com/article/10.1007/s13753-026-00778-y), 2026
 
 - Reaching a cool place
 
 Cooling centres, shaded waiting areas and clinics help only people who can get there and use them: step-free entry, accessible toilets, seating, space for a carer or an assistance animal, transport that runs in heat and takes wheelchairs.
 
-**Who meets this barrier:** People with mobility impairments, people who use wheelchairs, people who need a carer with them, people with incontinence, older disabled people.
+**Who meets this barrier:** Persons with physical disabilities, persons who use wheelchairs, people who need a carer with them, people with incontinence, older persons with disabilities.
 
 #### Who can change it
 
@@ -96,14 +96,14 @@ Watch for 'Stay indoors' and 'go to a cooling centre' both assume a person can m
 #### What the evidence says
 
 - Scoping review Twenty studies described transport as a recurring barrier for disabled and older people before and after disasters, along with transport information that was inconsistent or inaccessible. (A review's reading of other studies. Global evidence that needs local assessment Its limit: Disasters broadly; few low- and middle-income settings.) [International Journal of Environmental Research and Public Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC12652914/), 2025
-- Original research People with mobility disabilities in Iran named what they needed in a disaster: adapted homes and workplaces, spare assistive devices, vehicles they could use, accessible shelters and toilets, and help to move. (What participants reported. Evidence from a comparable setting (other Asia or low- and middle-income countries) Its limit: Earthquakes, not heat; 18 people.) [Journal of Education and Health Promotion](https://pmc.ncbi.nlm.nih.gov/articles/PMC6009151/), 2018
+- Original research Persons with physical disabilities in Iran named what they needed in a disaster: adapted homes and workplaces, spare assistive devices, vehicles they could use, accessible shelters and toilets, and help to move. (What participants reported. Evidence from a comparable setting (other Asia or low- and middle-income countries) Its limit: Earthquakes, not heat; 18 people.) [Journal of Education and Health Promotion](https://pmc.ncbi.nlm.nih.gov/articles/PMC6009151/), 2018
 - Study (staged in an earlier batch) Ponds used to cool off were used more by men; slums offered no such place, and privacy limited women. (What participants reported. Evidence from South or Southeast Asia) [International Journal of Environmental Research and Public Health (MDPI)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9564637/), 2026
 
 - Power and devices
 
-Some people rely on electricity to breathe, move or stay well: oxygen concentrators, ventilators, powered wheelchairs, dialysis at home, refrigerated medicines such as insulin, fans and coolers. In the United States, most long outages studied coincided with extreme weather, including unusual heat; how often power fails during heat waves for disabled people in South and Southeast Asia was not counted in the sources read.
+Some people rely on electricity to breathe, move or stay well: oxygen concentrators, ventilators, powered wheelchairs, dialysis at home, refrigerated medicines such as insulin, fans and coolers. In the United States, most long outages studied coincided with extreme weather, including unusual heat; how often power fails during heat waves for persons with disabilities in South and Southeast Asia was not counted in the sources read.
 
-**Who meets this barrier:** People who use electricity-dependent medical or assistive devices, and the people who care for them.
+**Who meets this barrier:** Persons who use electricity-dependent medical or assistive devices, and the people who care for them.
 
 #### Who can change it
 
@@ -122,7 +122,7 @@ Watch for Load shedding during a heat wave can turn a power-dependent person's h
 
 Assistive devices can make heat harder to bear: prosthetic sockets and liners trap heat and sweat against the skin, wheelchair seats and frames heat up in the sun, and batteries lose performance in heat.
 
-**Who meets this barrier:** Prosthesis and orthosis users, wheelchair users, people who rely on battery-powered devices.
+**Who meets this barrier:** Persons who use prostheses or orthoses, persons who use wheelchairs, people who rely on battery-powered devices.
 
 #### Who can change it
 
@@ -139,23 +139,23 @@ Watch for A device that fits well in a cool clinic may not be wearable in a humi
 
 People who cannot open a window, move to a cooler room or leave the building without help depend on others to keep them cool. In residential care, group homes and psychiatric facilities, the building and its staff decide how hot it gets.
 
-**Who meets this barrier:** People living in institutions, people who rely on others to move, tenants who cannot change their home, people with limited mobility on upper floors.
+**Who meets this barrier:** People living in institutions, people who rely on others to move, tenants who cannot change their home, persons with physical disabilities on upper floors.
 
 #### Who can change it
 
 - **Care providers and institutions.** Set indoor temperature limits, check residents on hot days and cool at least one room.
-- **Landlords and housing programmes.** Make cooling changes accessible, and keep disabled tenants in their homes after improvements.
+- **Landlords and housing programmes.** Make cooling changes accessible, and keep tenants with disabilities in their homes after improvements.
 - **Regulators.** Count heat in inspections of care settings.
 
-Watch for An improved building can raise rents and push disabled tenants out.
+Watch for An improved building can raise rents and push tenants with disabilities out.
 
 No study on this pathway passed the source check in this scan.
 
 - Care and carers
 
-When heat closes services, care moves into homes, mostly onto women and girls. Home visits may stop; therapy and school for disabled children may pause; carers may lose paid work or travel in the heat themselves. In floods and storms in Bangladesh, disabled people, especially women, limited toileting and cut down food and water because of privacy and reliance on carers, which makes 'drink more water' hard to follow in heat too.
+When heat closes services, care moves into homes, mostly onto women and girls. Home visits may stop; therapy and school for children with disabilities may pause; carers may lose paid work or travel in the heat themselves. In floods and storms in Bangladesh, persons with disabilities, especially women, limited toileting and cut down food and water because of privacy and reliance on carers, which makes 'drink more water' hard to follow in heat too.
 
-**Who meets this barrier:** Disabled people who rely on support, their unpaid carers, paid care workers, families of disabled children.
+**Who meets this barrier:** Persons with disabilities who rely on support, their unpaid carers, paid care workers, families of children with disabilities.
 
 #### Who can change it
 
@@ -168,20 +168,20 @@ Watch for Closing a service to protect staff from heat can move the risk onto ca
 #### What the evidence says
 
 - Brief report (quality improvement) Short training for community mental health teams in Ontario raised staff knowledge and confidence about heat illness; staff asked for visual aids and for rules such as maximum indoor temperatures, beyond what training alone can do. (Measured result. Global evidence that needs local assessment Its limit: Pre-post with fewer responses after; knowledge, not health outcomes.) [The Journal of Climate Change and Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC13520974/), 2026
-- Perspective A Perspective from Tamil Nadu argues that heat, floods and service disruption reach families of disabled children as a caregiving crisis, mostly for mothers, and proposes treating such households as a unit for climate planning; the authors say direct evidence is still limited. (A review's reading of other studies. Evidence from South or Southeast Asia Its limit: A Perspective, not a study; it cites a flood study of 14 caregivers that this scan did not read.) [Frontiers in Environmental Health](https://www.frontiersin.org/journals/environmental-health/articles/10.3389/fenvh.2026.1877880/full), 2026
-- Original research (mixed methods) In Bangladesh, floods and cyclones damaged sanitation more often for disabled people; many, especially women, limited toileting and cut down food and water because of privacy and reliance on caregivers. Floods and storms, not heat, but the same limits on water and toilets make heat advice to drink more hard to follow. (Observational association, not proof of cause. Evidence from South or Southeast Asia Its limit: Floods and cyclones, not heat; the toileting findings are qualitative.) [The Lancet Regional Health - Southeast Asia](https://pmc.ncbi.nlm.nih.gov/articles/PMC12997332/), 2026
+- Perspective A Perspective from Tamil Nadu argues that heat, floods and service disruption reach families of children with disabilities as a caregiving crisis, mostly for mothers, and proposes treating such households as a unit for climate planning; the authors say direct evidence is still limited. (A review's reading of other studies. Evidence from South or Southeast Asia Its limit: A Perspective, not a study; it cites a flood study of 14 caregivers that this scan did not read.) [Frontiers in Environmental Health](https://www.frontiersin.org/journals/environmental-health/articles/10.3389/fenvh.2026.1877880/full), 2026
+- Original research (mixed methods) In Bangladesh, floods and cyclones damaged sanitation more often for persons with disabilities; many, especially women, limited toileting and cut down food and water because of privacy and reliance on caregivers. Floods and storms, not heat, but the same limits on water and toilets make heat advice to drink more hard to follow. (Observational association, not proof of cause. Evidence from South or Southeast Asia Its limit: Floods and cyclones, not heat; the toileting findings are qualitative.) [The Lancet Regional Health - Southeast Asia](https://pmc.ncbi.nlm.nih.gov/articles/PMC12997332/), 2026
 - Original research Among older adults with physical disabilities in Jilin, more extreme heat days went with fewer reported rehabilitation needs among those without a family doctor, a pattern weaker among those with one; the authors read this as needs going unexpressed, not unmet needs disappearing, and say it proves no protection. (Observational association, not proof of cause. Evidence from a comparable setting (other Asia or low- and middle-income countries) Its limit: Cross-sectional; cold climate province.) [Frontiers in Public Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC13782253/), 2026
 
 - Work, income and support
 
-Where work is informal or paid by the day, a day not worked is a day not paid, and heat makes some days unworkable. Disability allowances and social protection can help a household through a hot season, but only if heat-linked support reaches disabled people and enrolment is accessible.
+Where work is informal or paid by the day, a day not worked is a day not paid, and heat makes some days unworkable. Disability allowances and social protection can help a household through a hot season, but only if heat-linked support reaches persons with disabilities and enrolment is accessible.
 
-**Who meets this barrier:** Disabled informal workers, households caring for a disabled member, people on disability allowances.
+**Who meets this barrier:** Informal workers with disabilities, households caring for a member with a disability, people on disability allowances.
 
 #### Who can change it
 
 - **Employers.** Offer reasonable accommodation in heat: rest, cooler tasks, flexible hours, without loss of pay.
-- **Social protection agencies.** Check that heat-linked payments reach disabled people and that enrolment works for them.
+- **Social protection agencies.** Check that heat-linked payments reach persons with disabilities and that enrolment works for them.
 - **Insurers.** Check that accessible enrolment exists and that disability is not an exclusion.
 
 Watch for Protection that requires a smartphone, a long queue or proof of work can exclude the people it names.
@@ -194,16 +194,16 @@ Common Shade's suggestions, drawn from the barriers the sources describe. They a
 
 What the scan found, and how far each result travels. Each line says what kind of evidence it is and what kind of result: a review, a measured result, an association, or what people reported. An association is not proof of cause; a temperature drop or a training score is not a health benefit.
 
-Very little of this evidence comes from South and Southeast Asia. That describes what has been published, not what disabled people in the region experience. Of the 33 evidence lines on this page, 5 come from South or Southeast Asia.
+Very little of this evidence comes from South and Southeast Asia. That describes what has been published, not what persons with disabilities in the region experience. Of the 33 evidence lines on this page, 5 come from South or Southeast Asia.
 
 ### Disability as a group, and who gets counted
 
-- Original research In seven South Korean cities, heatwaves raised heat-illness visits more for disabled people than for non-disabled people, and young disabled people had a higher relative risk than non-disabled older people; mild and severe disability did not differ. (Observational association, not proof of cause. Evidence from a comparable setting (other Asia or low- and middle-income countries) Its limit: Registered disability only; relative risks, not absolute numbers.) [Scientific Reports](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859370/), 2024
-- Systematic review Across the studies reviewed, disabled people experienced more injury, heat-related illness, loss of function, heart disease, mental disorders and deaths in extreme temperatures than non-disabled people. (A review's reading of other studies. Global evidence that needs local assessment Its limit: Two databases; mixed designs.) [Epidemiology and Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC11832245/), 2024
-- Literature review (JBI and PRISMA) A review found only 14 studies on how climate-related disasters affect the health of disabled people in low- and middle-income countries, and named disabled people's involvement in disaster planning as a theme. (A review's reading of other studies. Evidence from a comparable setting (other Asia or low- and middle-income countries) Its limit: Disasters broadly, not heat alone.) [The Journal of Climate Change and Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC12851282/), 2024
-- Original research In rapid surveys run during the pandemic, only a small share used disability questions that meet international standards: emergency data can leave disabled people unseen. (Measured result. Global evidence that needs local assessment Its limit: COVID-era phone surveys, not heat surveys.) [BMJ Open](https://pmc.ncbi.nlm.nih.gov/articles/PMC11288142/), 2024
+- Original research In seven South Korean cities, heatwaves raised heat-illness visits more for persons with disabilities than for persons without disabilities, and young persons with disabilities had a higher relative risk than non-disabled older people; mild and severe disability did not differ. (Observational association, not proof of cause. Evidence from a comparable setting (other Asia or low- and middle-income countries) Its limit: Registered disability only; relative risks, not absolute numbers.) [Scientific Reports](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859370/), 2024
+- Systematic review Across the studies reviewed, persons with disabilities experienced more injury, heat-related illness, loss of function, heart disease, mental disorders and deaths in extreme temperatures than persons without disabilities. (A review's reading of other studies. Global evidence that needs local assessment Its limit: Two databases; mixed designs.) [Epidemiology and Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC11832245/), 2024
+- Literature review (JBI and PRISMA) A review found only 14 studies on how climate-related disasters affect the health of persons with disabilities in low- and middle-income countries, and named persons with disabilities' involvement in disaster planning as a theme. (A review's reading of other studies. Evidence from a comparable setting (other Asia or low- and middle-income countries) Its limit: Disasters broadly, not heat alone.) [The Journal of Climate Change and Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC12851282/), 2024
+- Original research In rapid surveys run during the pandemic, only a small share used disability questions that meet international standards: emergency data can leave persons with disabilities unseen. (Measured result. Global evidence that needs local assessment Its limit: COVID-era phone surveys, not heat surveys.) [BMJ Open](https://pmc.ncbi.nlm.nih.gov/articles/PMC11288142/), 2024
 - Scoping review Rehabilitation research on climate is thin: of 38 articles found, one was a randomised trial and the rest observational. (A review's reading of other studies. Global evidence that needs local assessment Its limit: Literature mapping, not effect estimates.) [The Journal of Climate Change and Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC12851312/), 2025
-- Measurement standard The Washington Group Short Set is an internationally used set of survey questions on functioning, which lets surveys and registers count disabled people in a comparable way. (Treaty or standard. Global evidence that needs local assessment Its limit: A measurement tool; it counts functional difficulty, not every experience of disability.) [Washington Group on Disability Statistics](https://www.washingtongroup-disability.com/question-sets/wg-short-set-on-functioning-wg-ss/), 2026
+- Measurement standard The Washington Group Short Set is an internationally used set of survey questions on functioning, which lets surveys and registers count persons with disabilities in a comparable way. (Treaty or standard. Global evidence that needs local assessment Its limit: A measurement tool; it counts functional difficulty, not every experience of disability.) [Washington Group on Disability Statistics](https://www.washingtongroup-disability.com/question-sets/wg-short-set-on-functioning-wg-ss/), 2026
 
 ### Plans and programmes
 
@@ -215,7 +215,7 @@ Common Shade's suggestions, drawn from the barriers the sources describe. They a
 
 ### City officials and disaster managers
 
-Sense: which disabled residents live alone, rely on power or support, or live in institutions. Decide: name disabled people and their organisations in the heat plan, with measures. Act: accessible warnings and cooling places, transport on alert days. Sustain: a budget line and a yearly check with disabled people.
+Sense: which residents with disabilities live alone, rely on power or support, or live in institutions. Decide: name persons with disabilities and their organisations in the heat plan, with measures. Act: accessible warnings and cooling places, transport on alert days. Sustain: a budget line and a yearly check with persons with disabilities.
 
 ### Health workers and clinics
 
@@ -243,15 +243,15 @@ Sense: who relies on power for health, through a voluntary register. Decide: pri
 
 ### Funders
 
-Sense: whether a proposal names disabled people and their organisations. Decide: fund accessibility as part of cooling, not an extra. Act: pay organisations of persons with disabilities for their time. Sustain: fund upkeep, not only installation.
+Sense: whether a proposal names persons with disabilities and their organisations. Decide: fund accessibility as part of cooling, not an extra. Act: pay organisations of persons with disabilities for their time. Sustain: fund upkeep, not only installation.
 
 ### Researchers
 
-Sense: which gaps block decisions (below). Decide: use the Washington Group questions so disability can be counted. Act: study disabled people in the region with their organisations. Sustain: publish openly, in accessible formats.
+Sense: which gaps block decisions (below). Decide: use the Washington Group questions so disability can be counted. Act: study persons with disabilities in the region with their organisations. Sustain: publish openly, in accessible formats.
 
 ## Accessibility check for cooling places and warnings
 
-Questions a city, NGO or care provider can work through before a hot season. There is no score and passing it certifies nothing; it is a way to find barriers. Print it and check each place with disabled people who will use it.
+Questions a city, NGO or care provider can work through before a hot season. There is no score and passing it certifies nothing; it is a way to find barriers. Print it and check each place with persons with disabilities who will use it.
 
 ### Getting there
 
@@ -271,12 +271,12 @@ Questions a city, NGO or care provider can work through before a hot season. The
 ### Knowing about it
 
 - Is the place listed in formats people can use: voice, SMS, sign language video, easy-read, large print?
-- Do the alerts that send people here reach Deaf, blind and intellectually disabled people?
+- Do the alerts that send people here reach Persons with hearing, visual and intellectual disabilities?
 - Do staff know how to communicate with people with different impairments?
 
 ### Who decided
 
-- Did disabled people or their organisations help choose and check this place?
+- Did persons with disabilities or their organisations help choose and check this place?
 - Is there a way to report a barrier, and does someone fix it?
 
 [Open the printable check](https://beattheheat.asia/heat-and-disability/check/)
@@ -295,11 +295,11 @@ For a person who relies on power, devices or support, to talk through with a car
 
 ## In short (easy read)
 
-- Heat can be more dangerous for some disabled people.
+- Heat can be more dangerous for some persons with disabilities.
 - Often the danger comes from barriers, not the disability.
 - Barriers can be: warnings you cannot hear or read, cool places you cannot reach, power cuts, care that stops.
 - Many people can remove these barriers: cities, health workers, power companies, employers, landlords, carers.
-- Disabled people and their organisations know which barriers matter most.
+- Persons with disabilities and their organisations know which barriers matter most.
 - Ask for help early, before the hot days start.
 
 ## What we know, and what we do not
@@ -315,9 +315,9 @@ For a person who relies on power, devices or support, to talk through with a car
 - Cooling strategies for spinal cord injury were tested mainly in athletes exercising, not in everyday heat.
 
 **What remains uncertain**:
-- How many disabled people in South and Southeast Asia face heat without cooling, power or support: no count was found.
-- Whether accessible warnings and transport on alert days change what disabled people do in a heat wave.
-- Whether heat-linked social protection reaches disabled people in the region.
+- How many persons with disabilities in South and Southeast Asia face heat without cooling, power or support: no count was found.
+- Whether accessible warnings and transport on alert days change what persons with disabilities do in a heat wave.
+- Whether heat-linked social protection reaches persons with disabilities in the region.
 - How hot residential care and psychiatric facilities in the region get.
 
 **What a useful next study would ask**: Do accessible warnings, with help to travel, get disabled and housebound people to cool places and care during heat waves in the region?
@@ -326,7 +326,7 @@ For a person who relies on power, devices or support, to talk through with a car
 
 ## Across Common Shade
 
-- [Who heat hits hardest: people with disabilities or long-term illnessthe short profile, with what helps](https://beattheheat.asia/who-is-at-risk/#disability)
+- [Who heat hits hardest: persons with disabilities or long-term illnessthe short profile, with what helps](https://beattheheat.asia/who-is-at-risk/#disability)
 - [Care that continues through heatwhen home support and services close](https://beattheheat.asia/care-through-heat/)
 - [When home is also the workplaceheat indoors, power and recovery](https://beattheheat.asia/home-is-also-the-workplace/)
 - [Rest without losing incomepay, permission and accommodation at work](https://beattheheat.asia/rest-without-losing-income/)

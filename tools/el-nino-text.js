@@ -248,7 +248,7 @@ const PROTECT = {
       pays: "The education budget for school measures; respite operations (staffing, cleaning, water, toilets) need their own budget line.",
       voice: "Parents and pupils, through the school management committee, and neighbours if the school will open to them.",
       check: "Water available at lunchtime; pupils taken ill; whether a timetable change reached families in time. For respite: whether it opened when needed, who used it, and whether children stayed safe.",
-      respite: "Before a school offers respite to the public, settle: permission and liability; safeguarding, with children and adults from outside kept apart; drinking water and toilets for the extra numbers; staff or volunteers on duty and their hours; access for people with disabilities; and what happens if the site floods or loses power. NDMA's guidelines for cooling centres cover site selection in high-risk areas, retrofitting, and operations and maintenance.",
+      respite: "Before a school offers respite to the public, settle: permission and liability; safeguarding, with children and adults from outside kept apart; drinking water and toilets for the extra numbers; staff or volunteers on duty and their hours; access for persons with disabilities; and what happens if the site floods or loses power. NDMA's guidelines for cooling centres cover site selection in high-risk areas, retrofitting, and operations and maintenance.",
       evidence: "The Ministry of Education has issued guidelines on precautions schools take against heat waves (as published on Vikaspedia).",
       claims: ["u-moe-title", "c-ndma-cc"], links: [["#school", "Worked example: a school at lunchtime"], ["/actions/#keepinschool", "Keep children in school"]] }
   ]

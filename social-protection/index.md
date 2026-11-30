@@ -1,7 +1,7 @@
 ---
 title: "Who could help a household through a hot season"
 url: https://beattheheat.asia/social-protection/
-updated: 2026-11-15
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -322,7 +322,7 @@ PensionChanged recently, as of 5 November 2026DisabilityIncome support
 
 **In a shock**: Not designed to respond to a shock
 
-**Why it matters in heat**: Could support recurring costs for households including people with disabilities.
+**Why it matters in heat**: Could support recurring costs for households including persons with disabilities.
 
 **How sure**: Confirmed in the sources. A national scheme; local delivery can differ.
 
@@ -918,7 +918,7 @@ Sources: [Government of Singapore, 2026: Managing Cost of Living in Singapore ](
 - Workfare Income SupplementCentral Provident Fund Board
 CashCurrent, as of 6 November 2026DisabilityIncome support
 
-**Who is eligible**: Eligible citizens aged 30+ or qualifying people with disabilities; income, property and other tests apply.
+**Who is eligible**: Eligible citizens aged 30+ or qualifying persons with disabilities; income, property and other tests apply.
 
 **What it gives**: Earnings/age-dependent cash and CPF support. Employee allocation is 40% cash and 60% CPF; 2026 maximum not verified.
 

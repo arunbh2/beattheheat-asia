@@ -8,6 +8,7 @@
    Run by tools/build-static.js, or alone: node tools/build-economy.js */
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const ROOT = path.join(__dirname, ".."), R = path.join(ROOT, "research", "2026-10"), E = path.join(R, "economy"), SITE = "https://beattheheat.asia";
+const INC = require("./economy-inclusion-text.js");   // who carries the cost: gender, disability and inclusion
 const PL = require("./economy-plain.js");
 const ctx = {}; vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(path.join(ROOT, "data.js"), "utf8") + ";Object.assign(this,{EVIDENCE_STATUS,INSTITUTIONS,LEVERS,LOOPS,LOOP_GROUPS,ACTION_SETTINGS})", ctx);
@@ -83,7 +84,7 @@ const V = (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\
 const NAV = `<nav aria-label="Elsewhere on the site"><a href="/#explore">The map</a><a href="/practical/">Practical actions</a><a href="/solutions/">Solutions</a><a href="/plan/">Plan a response</a><a href="/news/">Heat in the news</a><a href="/join/">Help build Common Shade</a></nav>`;
 const PAGES = [["", "Start here"], ["businesses", "Businesses"], ["flows", "Follow the money"], ["where-costs-land", "Where costs land"], ["who-keeps-it-running", "Who keeps it running"], ["work-it-through", "Work it through"], ["money", "Funding and support"], ["money/opportunities", "Open calls"], ["money/careers", "Careers"], ["opportunities", "Ideas"], ["conditions", "Questions to ask"]];
 const subnav = cur => `<nav class="he-sub" aria-label="The heat economy">${PAGES.map(([s, n]) => `<a href="/heat-economy/${s ? s + "/" : ""}"${s === cur ? ' aria-current="page"' : ""}>${esc(n)}</a>`).join("")}</nav>`;
-const ABOUT = `<p class="sol-caveat he-about"><b>About this section.</b> We gathered this from public websites and reports in October 2026. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, <a href="/join/">tell us</a>.</p>`;
+const ABOUT = `<p class="sol-caveat he-about"><b>About this section.</b> This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, <a href="/join/">tell us</a>.</p>`;
 const page = ({ slug, title, desc, body, script = "" }) => `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -149,6 +150,7 @@ const AUDIENCES = [
     [go("/heat-economy/conditions/#rules", "Rules that have helped elsewhere"), "Labels, building rules, heat-at-work rules and bulk buying."]]],
   ["For worker organisations and community groups", [
     [go("/heat-economy/conditions/#q-fair", `Is it fair? ${PL.questions[1][1].length} questions to ask`), "About cost, rent, paid rest, unpaid work, access and data."],
+    [go("#who-carries", "Who carries the cost"), "Pay, unpaid care, the extra costs of disability, and who is asked."],
     [go("/heat-economy/opportunities/#g5-poverty-paidrest", "Ideas that put workers and communities first"), "Paid rest at work, worker-run income support, shared cool rooms, upgrades that let residents stay."],
     [go("/heat-economy/businesses/?segment=heat-insurance", "How heat insurance works"), "And what to ask before joining a scheme."],
     [go("/join/", "Tell us what works where you are"), "Your experience helps others choose well."]]],
@@ -166,13 +168,14 @@ const FOUND = [
   [`${N.biz}`, "businesses already offer protection from heat", `${N.bizAsia} of them work in South or Southeast Asia, from cool roofs and efficient fans to cold storage, heat sensors and heat insurance.`, "/heat-economy/businesses/"],
   ["Most", "of the funding we could trace has a clear buyer", "It went to cooling equipment, cold storage, shared cooling networks and heat data, where someone pays for a product or a contract.", "/heat-economy/money/"],
   [`${N.oppPublic} of ${N.opp}`, "ideas need public or shared funding", "To reach the people who need them most: paid rest, cool rooms, care for heat illness, warnings that reach everyone.", "/heat-economy/opportunities/"],
-  ["1", "big open question", "Who ends up using these products? Published information rarely says whether they reach families on the lowest incomes. It is the most useful thing to ask any supplier, and to share.", "/heat-economy/conditions/#q-fair"]];
+  ["1", "big open question", INC.T.open, "#who-carries"]];
 const segCard = s => { const pl = plainSeg(s.id); const n = bizBySeg(s.id);
   return `<article class="he-seg" id="seg-${esc(s.id)}">
       <h3>${esc(pl.name || s.name)}</h3>
       <p>${esc(pl.what || s.definition)}</p>
       <p class="he-k"><b>Usually paid for by:</b> ${esc(pl.pays || s.who_pays)}</p>
       ${(pl.check || []).length ? `<p class="he-k"><b>Three things to check</b></p><ul class="he-checklist">${pl.check.map(c => `<li>${esc(c)}</li>`).join("")}</ul>` : ""}
+      ${INC.T.seg[s.id] ? `<p class="he-k"><b>${esc(INC.T.leftOut)}</b></p><ul class="he-checklist"><li>${esc(INC.T.seg[s.id])}</li></ul>` : ""}
       ${(s.loops || []).length ? `<p class="he-k he-small he-breakline"><b>Can help break:</b> ${loopLinks(s.loops)}</p>` : ""}
       <p class="he-go">${n ? go(`/heat-economy/businesses/?segment=${esc(s.id)}`, `${n} ${n === 1 ? "business" : "businesses"} offering this`) : "No business found yet. Know one? <a href=\"/join/\">Tell us</a>."}</p>
     </article>`; };
@@ -181,6 +184,7 @@ const flow = `<figure class="he-flow" aria-labelledby="he-flow-cap">
       <div class="he-lanes">
         <div class="he-lane he-lane--demand"><p class="he-lane__h">Who needs protection</p>
           <p>Residents, workers, farmers, pupils and patients.</p>
+          <p>${esc(INC.T.lane)}</p>
           <p>And those responsible for them: employers, cities, landlords, schools and health services.</p>
           <p class="he-gap">The people who need protection are often not the ones who pay for it.</p></div>
         <div class="he-lane he-lane--platform"><p class="he-lane__h">Who connects them</p>
@@ -206,8 +210,9 @@ const overview = shell("", "The heat economy", "Businesses, funding and ideas <b
         <section class="cty-s" id="flow"><h2>How the heat economy works</h2>
           <p class="he-intro">Three questions come before any product: who needs protection, who can approve it, and who can pay? They are often different people. A street vendor needs shade, but the city looks after the pavement. A worker needs rest breaks, but the employer sets the schedule.</p>
           ${flow}</section>
+        ${INC.render(esc)}
         <section class="cty-s" id="segments"><h2>${SEG.length} kinds of protection, and what to check</h2>
-          <p class="he-intro">For each: what it is, who usually pays, and three questions to ask a supplier.</p>
+          <p class="he-intro">For each: what it is, who usually pays, three questions to ask a supplier, and who could be left out.</p>
           ${PL.shelves.map(([n, ids]) => `<h3 class="he-shelf">${esc(n)}</h3><div class="he-segs">${ids.map(id => SEG.find(s => s.id === id)).filter(Boolean).map(segCard).join("")}</div>`).join("")}</section>
         <section class="cty-s" id="data"><h2>Download the data</h2>
           <p class="he-intro">Spreadsheets with one row per record, including the researchers’ fuller notes and every source. Free to reuse with a link to Common Shade (CC BY 4.0).</p>

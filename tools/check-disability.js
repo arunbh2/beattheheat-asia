@@ -27,6 +27,12 @@ expect(fs.existsSync(path.join(ROOT, "llms-full.txt")) && rd("llms-full.txt").in
 const own = JSON.stringify(T).toLowerCase();
 ["suffering from", "suffers from", "wheelchair-bound", "confined to a wheelchair", "the disabled ", "handicapped", "victims"].forEach(w => expect(!own.includes(w), `no "${w.trim()}" in the page's own words`));
 expect(!/safe (limit|threshold) of \d|°c is safe/i.test(own), "no single heat threshold is offered");
+// formal, rights-based terms (the owner's decision, 30 November 2026): no file holding the site's own words on disability
+// has anything left for tools/disability-terms.js to rewrite; study titles and quoted source terms are exempt
+const DT = require("./disability-terms.js");
+const TERM_FILES = ["tools/build-brief-social-security.js", "tools/build-disability-heat.js", "tools/build-health-equity.js", "tools/build-heat-futures.js", "tools/build-intersections.js", "tools/disability-heat-text.js", "tools/economy-plain.js", "tools/el-nino-explainer-text.js", "tools/el-nino-text.js", "tools/health-equity-text.js", "tools/market-heat-text.js", "tools/build-economy.js", "data/core/ACTION_SETTINGS.json", "data/core/AT_RISK.json", "data/core/CONSEQUENCES.json", "data/core/COOL_ASK.json", "data/core/COOL_PLACES.json", "data/core/EVIDENCE.json", "data/core/ORGANISATIONS.json", "data/core/PLACE_SIM.json", "data/core/PLAN_GROUPS.json", "data/core/PLAN_POINTS.json", "data/core/STALLS.json", "data/site/equity-taxonomy.json", "data/site/growth.json", "data/site/learning.json", "data/site/share.json", "research/2026-12/disability-heat/studies.js", "research/2026-12/heat-economy-inclusion/studies.js"];
+TERM_FILES.filter(f => fs.existsSync(path.join(ROOT, f))).forEach(f => { const t = rd(f), left = t !== DT.applyFile(t);
+  expect(!left, left ? `formal terms: ${f} still has older wording; run node tools/disability-terms.js --apply ${f}` : `formal terms: ${f}`); });
 ok.forEach(m => console.log("  ok   " + m));
 if (fail.length) { console.error(fail.map(m => "  FAIL " + m).join("\n")); console.error(`disability check: ${fail.length} problem(s)`); process.exit(1); }
 console.log(`disability check passed: ${lines.length} evidence lines, ${A.length} sections audited`);

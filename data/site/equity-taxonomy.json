@@ -38,7 +38,7 @@
       "id": "p-disability",
       "label": "Disabled people",
       "definition": "People with physical, sensory, intellectual or psychosocial disabilities.",
-      "include": "The record names disability or accessibility for disabled people.",
+      "include": "The record names disability or accessibility for persons with disabilities.",
       "exclude": "Health conditions not described as disability.",
       "examples": [
         "Step-free cooling spaces"
@@ -93,7 +93,7 @@
     {
       "id": "p-carers",
       "label": "Paid and unpaid caregivers",
-      "definition": "People who care for children, older or disabled people, paid or unpaid.",
+      "definition": "People who care for children, older persons or persons with disabilities, paid or unpaid.",
       "include": "The record names care work, caregivers, carers or care responsibilities.",
       "exclude": "Health services in general.",
       "examples": [

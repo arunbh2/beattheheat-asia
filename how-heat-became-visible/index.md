@@ -1,7 +1,7 @@
 ---
 title: "How heat became visible"
 url: https://beattheheat.asia/how-heat-became-visible/
-updated: 2026-11-06
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -149,7 +149,7 @@ Sources (2)
 
 Chicago supplied a sharply visible event and a surveillance problem. Europe supplied another large emergency. Health agencies carried lessons into operational guidance as repeated events made prevention harder to treat as a one-off response.
 
-**Who was still missing**Homebound and socially isolated older people were difficult to reach. Death certification could miss indirect effects. People with disabilities and informal workers were not consistently identifiable in the records used here. The evidence base was weighted towards well-documented northern cities.
+**Who was still missing**Homebound and socially isolated older people were difficult to reach. Death certification could miss indirect effects. Persons with disabilities and informal workers were not consistently identifiable in the records used here. The evidence base was weighted towards well-documented northern cities.
 
 Sources (3)
 
@@ -206,7 +206,7 @@ Sources (4)
 
 Rapid attribution connected an India-Pakistan event with climate change while the emergency remained current. Dhaka North named a coordination role; Singapore specified workplace triggers; Bangladesh issued health guidance. COP28 and the UN call carried the issue into broader policy audiences.
 
-**Who was still missing**A visible role or declaration does not demonstrate staffing, budgets, enforcement or coverage. Outdoor and informal workers, children outside formal care, and people with disabilities may need delivery channels beyond alerts. Asia-wide first claims remain bounded partner claims.
+**Who was still missing**A visible role or declaration does not demonstrate staffing, budgets, enforcement or coverage. Outdoor and informal workers, children outside formal care, and persons with disabilities may need delivery channels beyond alerts. Asia-wide first claims remain bounded partner claims.
 
 Sources (8)
 

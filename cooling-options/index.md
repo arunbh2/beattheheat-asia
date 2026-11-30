@@ -1,7 +1,7 @@
 ---
 title: "Cooling options by place, and what keeps them working | Common Shade"
 url: https://beattheheat.asia/cooling-options/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -108,7 +108,7 @@ How you will know: Vendors with shade and water at their stall, and vendors stil
 
 **Key caution:** Put the shade where people actually stand, at the hours they wait.
 
-- **Cool waiting points.** Shade, a bench, drinking water and a board showing the heat alert, at bus stops, clinics and ration shops. Keeps working with: Access for older and disabled people, and someone who refills the water. Avoid: Counting shelters built instead of people protected. Rough cost: about US$530–US$6,300 per site (₹50,000–₹6,00,000 at Indian prices, converted at ₹95 per US dollar, mid-2026; planning estimate, medium confidence)
+- **Cool waiting points.** Shade, a bench, drinking water and a board showing the heat alert, at bus stops, clinics and ration shops. Keeps working with: Access for older persons and persons with disabilities, and someone who refills the water. Avoid: Counting shelters built instead of people protected. Rough cost: about US$530–US$6,300 per site (₹50,000–₹6,00,000 at Indian prices, converted at ₹95 per US dollar, mid-2026; planning estimate, medium confidence)
 - **Planted bus stops.** Climbers on a frame that shade the stop more each year. Keeps working with: Watering and pruning. Avoid: Living shade with no water plan. Rough cost: No range solid enough to share: get local quotes.
 - **Trees where queues form.** Canopy over the places people wait every day. Keeps working with: Root space, water and three years of care. Avoid: Planting where the queue isn’t. Rough cost: about US$21–US$84 per tree, with 2–3 years’ care (₹2,000–₹8,000 at Indian prices, converted at ₹95 per US dollar, mid-2026; planning estimate, medium confidence)
 - **Shorter waits.** Appointment slots, token systems and timed services so fewer people stand in the sun at midday. Keeps working with: Agreement from the clinic, office or transport operator. Avoid: Assuming shade is the only answer. Rough cost: No range solid enough to share: get local quotes.
@@ -165,7 +165,7 @@ How you will know: Trees alive and growing after three years, against trees plan
 
 - **Link the heat plan to the assets.** A ward or settlement plan that says which shelters, water points and cool spaces open at each alert level, and who opens them. Keeps working with: A yearly review with the people who use them. Avoid: A plan with no budget or named owners. Rough cost: about US$5,300–US$26,000 per plan (₹5,00,000–₹25,00,000 at Indian prices, converted at ₹95 per US dollar, mid-2026; planning estimate, medium confidence)
 - **An upkeep agreement.** A written deal between the council, community groups, schools or vendors on who repaints, waters, prunes, refills and repairs. Keeps working with: Money from the running budget, not only the building budget. Avoid: Paying to build without paying to maintain. Rough cost: about US$2,100–US$11,000 per year, for a cluster of assets (₹2,00,000–₹10,00,000 at Indian prices, converted at ₹95 per US dollar, mid-2026; planning estimate, low to medium confidence)
-- **Map risk with the people exposed.** Walk the area with workers, women, older and disabled people, migrants and renters to see who is exposed, why warnings fail, and where assets could go. Keeps working with: Repeating it as people and places change. Avoid: Relying on satellite heat maps alone. Rough cost: about US$5,300–US$21,000 per baseline (₹5,00,000–₹20,00,000 at Indian prices, converted at ₹95 per US dollar, mid-2026; planning estimate, medium confidence)
+- **Map risk with the people exposed.** Walk the area with workers, women, older persons and persons with disabilities, migrants and renters to see who is exposed, why warnings fail, and where assets could go. Keeps working with: Repeating it as people and places change. Avoid: Relying on satellite heat maps alone. Rough cost: about US$5,300–US$21,000 per baseline (₹5,00,000–₹20,00,000 at Indian prices, converted at ₹95 per US dollar, mid-2026; planning estimate, medium confidence)
 - **A way to complain and be heard.** An accessible route for complaints and feedback, set up before work starts. Keeps working with: Someone who answers within a set time. Avoid: Starting work where affected people have no voice or remedy. Rough cost: about US$1,100–US$5,300 per set-up (₹1,00,000–₹5,00,000 at Indian prices, converted at ₹95 per US dollar, mid-2026; planning estimate, medium confidence)
 - **Find the hooks in existing plans.** Search city, disaster, water and climate plans and budgets for mandates and money that cooling can use. Keeps working with: Checking what you find with the officials concerned. Avoid: Assuming nothing exists because nobody uses the words “nature-based solutions”. Rough cost: about US$1,100–US$5,300 per review (₹1,00,000–₹5,00,000 at Indian prices, converted at ₹95 per US dollar, mid-2026; planning estimate, medium confidence)
 
@@ -188,7 +188,7 @@ How you will know: Cooling assets still working after three years, each with a n
 - Does it need water, and where will that water come from in a dry spell?
 - Who services or repairs it, and how fast?
 - Who owns the running cost each year, and from which budget?
-- Who can use it: renters, women, older people, people with disabilities?
+- Who can use it: renters, women, older people, persons with disabilities?
 
 **Keep the outcomes apart.** Name the outcome you want: a cooler room, people feeling comfortable, less heat strain on the body, fewer illnesses, or income kept. They are different. A cooler room does not prove better health, and comfort does not prove less strain, so measure the one you mean.
 

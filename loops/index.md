@@ -1,7 +1,7 @@
 ---
 title: "Vicious cycles of extreme heat, and where they can be broken | Common Shade"
 url: https://beattheheat.asia/loops/
-updated: 2026-11-26
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -346,7 +346,7 @@ Human rights investigation · Cambodia · National loan data with interviews. Li
 - Medicine costs alone were catastrophic for 11.2% of Indian households in 2011–12, about 29 million households. [Selvaraj, Farooqui and Karan, BMJ Open, 2018](https://bmjopen.bmj.com/content/8/5/e018020)
 Peer-reviewed study · India · National household survey, 2011–12. Limit: Older data on all medicine costs, not heat illness alone.
 **Our reading:** We read it as the hole a heat illness can fall into; the study does not single out heat.
-- In a survey of more than 2,000 residents of five cities, heat harmed health, cut incomes and working hours, and pushed some households towards high-interest loans. Women and people with disabilities faced the hardest trade-offs between health, work and care. [American Red Cross, Red Cross Red Crescent Climate Centre, Nepal Red Cross Society and Bangladesh Red Crescent Society, 2026](https://www.climatecentre.org/publications/17312/the-lived-experiences-of-vulnerable-populations-in-the-context-of-extreme-heat-a-comprehensive-narrative-report-based-on-survey-data-from-five-cities-in-nepal-and-bangladesh/)
+- In a survey of more than 2,000 residents of five cities, heat harmed health, cut incomes and working hours, and pushed some households towards high-interest loans. Women and persons with disabilities faced the hardest trade-offs between health, work and care. [American Red Cross, Red Cross Red Crescent Climate Centre, Nepal Red Cross Society and Bangladesh Red Crescent Society, 2026](https://www.climatecentre.org/publications/17312/the-lived-experiences-of-vulnerable-populations-in-the-context-of-extreme-heat-a-comprehensive-narrative-report-based-on-survey-data-from-five-cities-in-nepal-and-bangladesh/)
 Survey · Five cities in Nepal and Bangladesh · More than 2,000 residents. Limit: Reported experiences; it does not measure how often loans followed heat.
 
 [Follow it on the map](https://beattheheat.asia/#loop-debt) · [Watch the film (0:43)](https://beattheheat.asia/media/loops/debt.mp4)

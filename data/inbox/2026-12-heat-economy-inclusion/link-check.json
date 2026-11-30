@@ -1,0 +1,38 @@
+{
+ "_terms": {
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11534708/fullTextXML": {
+   "extra costs of living with disability in Indonesia": true,
+   "unaffordability of these costs for most individuals with disabilities and their families": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10569625/fullTextXML": {
+   "(20.32%) of the household's monthly consumption expenditure was spent on out-of-pocket expenditure for disability": true,
+   "More than half (57.1%) of the households were pushed to catastrophic health expenditure": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10341990/fullTextXML": {
+   "between 40% and 80% extra expenditure": true,
+   "lack of an inclusive environment": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4510056/fullTextXML": {
+   "borrowing, reducing and foregoing expenditures, drawing upon savings and substituting labour": true,
+   "Current social protection programs were reported as not accessible to all": true
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7212179/": {
+   "face significantly higher levels of poverty": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10785747/fullTextXML": {
+   "potentially a result of cooking with solid fuels": true,
+   "temperatures differ across individuals in the same area on the same day": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13386649/fullTextXML": {
+   "disability-inclusive ultra-poor graduation": true,
+   "lack of evidence on which livelihoods interventions are effective for persons with disabilities": true
+  }
+ },
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11534708/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10569625/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10341990/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4510056/fullTextXML": "OK",
+ "https://pmc.ncbi.nlm.nih.gov/articles/PMC7212179/": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10785747/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13386649/fullTextXML": "OK"
+}

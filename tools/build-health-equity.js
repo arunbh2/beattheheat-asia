@@ -79,7 +79,7 @@ module.exports = function healthEquity({ page, write, esc, hero, V }) {
       <ul class="he-acts">${lever("keepinschool")}${lever("childwater")}</ul>
     </section>
     <section class="he-sec" id="ageing-disability" aria-labelledby="ad-h"><h2 class="hub-h" id="ad-h">Ageing, disability and depending on services</h2>
-      <p class="hub-p">Accessible cooling, transport and assisted mobility, reliable power for devices, information in formats people can use, and supported care decide whether protection reaches older and disabled people. They are also the people best placed to say what works: plans that involve them from the start are more likely to fit.</p>
+      <p class="hub-p">Accessible cooling, transport and assisted mobility, reliable power for devices, information in formats people can use, and supported care decide whether protection reaches older persons and persons with disabilities. They are also the people best placed to say what works: plans that involve them from the start are more likely to fit.</p>
       <ul class="he-acts">${lever("coolingcentres")}${lever("freecare")}</ul>
       ${evList(["dhSanitation", "dhCaregiving", "dhRehab", "dhMentalTeams"], "Disability: what the evidence says")}
       <p class="hub-p">In depth: <a href="/heat-and-disability/">Disability and extreme heat</a>, eight pathways where heat meets barriers, how far the evidence travels and who can change each barrier, with a printable accessibility check for cooling places and warnings.</p>
@@ -112,10 +112,10 @@ module.exports = function healthEquity({ page, write, esc, hero, V }) {
         <tr><th scope="row">Opening hours</th><td>Open whenever people are working, including early and late shifts.</td></tr>
         <tr><th scope="row">Access</th><td>Free or affordable, step-free, safe to reach, usable without asking permission each time.</td></tr>
         <tr><th scope="row">Maintenance</th><td>Cleaned and refilled on a schedule, with someone paid and responsible, and supplies for menstrual needs.</td></tr>
-        <tr><th scope="row">User feedback</th><td>A way for users, including women and disabled people, to report problems and see them fixed.</td></tr></tbody></table></div>
+        <tr><th scope="row">User feedback</th><td>A way for users, including women and persons with disabilities, to report problems and see them fixed.</td></tr></tbody></table></div>
     </section>
     <section class="he-sec" id="journeys" aria-labelledby="jr-h"><h2 class="hub-h" id="jr-h">Journeys to work and care</h2>
-      <p class="hub-p">Walking, waiting at stops, queues and crowded transport, often with children or an older relative, add heat before and after work. Moving work to cooler hours can create new barriers: travelling in the dark, no transport at those times, or safety worries that fall differently on women, gender-diverse people and disabled people. Routes need assessing locally before anyone calls them safe.</p>
+      <p class="hub-p">Walking, waiting at stops, queues and crowded transport, often with children or an older relative, add heat before and after work. Moving work to cooler hours can create new barriers: travelling in the dark, no transport at those times, or safety worries that fall differently on women, gender-diverse people and persons with disabilities. Routes need assessing locally before anyone calls them safe.</p>
     </section>
     <section class="he-sec" id="agriculture" aria-labelledby="ag-h"><h2 class="hub-h" id="ag-h">Agricultural work and the cotton value chain</h2>
       <p class="hub-p">From growing and harvesting to sorting, loading, ginning and processing, tasks are shared out unevenly, and so is control over pay. Taking part in the work is not the same as owning or controlling the income from it. <a href="/cotton-and-heat/">Heat from field to factory</a> follows cotton task by task, and <a href="/factory-heat/">Heat inside factories</a> picks up the story indoors.</p>
@@ -141,7 +141,7 @@ module.exports = function healthEquity({ page, write, esc, hero, V }) {
       <li><a href="/rest-without-losing-income/"><b>Can I rest without losing income?</b><span>Pay, permission, targets and who decides</span></a></li>
       <li><a href="/home-is-also-the-workplace/"><b>Can my home support work and recovery?</b><span>Heat indoors, tenure, electricity and night-time recovery</span></a></li>
       <li><a href="/care-through-heat/"><b>Who provides care when services are disrupted?</b><span>Childcare, eldercare, disability support, clinics</span></a></li>
-      <li><a href="/heat-and-disability/"><b>What has to be true for a disabled person to get through a heat wave?</b><span>Warnings, cool places, power, devices, care and who can change each</span></a></li>
+      <li><a href="/heat-and-disability/"><b>What has to be true for a person with a disability to get through a heat wave?</b><span>Warnings, cool places, power, devices, care and who can change each</span></a></li>
       <li><a href="/rest-without-losing-income/#water-toilets"><b>Can I reach and use water, cooling or healthcare?</b><span>Water, toilets, journeys and access</span></a></li>
       <li><a href="#taxonomy"><b>Who gets to decide what protection looks like?</b><span>Participation, reporting and accountability</span></a></li></ul></section>
     <section class="he-sec" id="frame" aria-labelledby="fr-h"><h2 class="hub-h" id="fr-h">How this route reads heat risk</h2>

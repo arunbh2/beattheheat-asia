@@ -954,9 +954,9 @@ Opened 1 November 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 - The overwhelmed-clinic loop · Advanced, not answered
 
-### Do heat warnings people can understand, with help to travel, get disabled and housebound older people to care sooner?
+### Do heat warnings people can understand, with help to travel, get persons with disabilities and housebound older persons to care sooner?
 
-Opened 7 November 2026 · Advanced 30 November 2026: Reviews and interviews describe transport and inaccessible warnings as recurring barriers for disabled people in disasters, and Deaf people relying on family to pass warnings on; none tests accessible warnings with help to travel in heat. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026 · Advanced 30 November 2026: Reviews and interviews describe transport and inaccessible warnings as recurring barriers for persons with disabilities in disasters, and Persons with hearing disabilities relying on family to pass warnings on; none tests accessible warnings with help to travel in heat. [How the commons is growing](https://beattheheat.asia/growing/)
 
 **What we have**: Interviews in Bangladesh and Thailand describe barriers and reliance on family; no evaluation of a support package in the region. [The studies](#ev-clinic)
 
@@ -1284,7 +1284,7 @@ Opened 30 November 2026. [How the commons is growing](https://beattheheat.asia/g
 
 Opened 30 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
 
-**What we have**: South Korean records show higher heat-illness risk for registered disabled people; rapid surveys during the pandemic rarely used standard disability questions; no record in the region was found that counts disability in heat. [The studies](#ev-invisible)
+**What we have**: South Korean records show higher heat-illness risk for registered persons with disabilities; rapid surveys during the pandemic rarely used standard disability questions; no record in the region was found that counts disability in heat. [The studies](#ev-invisible)
 
 **What could answer it (our suggestion)**: Add the Washington Group short questions to one district's heat-illness surveillance and compare who is counted before and after.
 

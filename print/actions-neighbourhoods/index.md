@@ -39,7 +39,7 @@ Evidence: source 1 below.
 
 **What could stop it:** Counting shelters built instead of people protected.
 
-**Works only if:** It is where people actually wait; Older and disabled people can reach it.
+**Works only if:** It is where people actually wait; Older persons and persons with disabilities can reach it.
 
 Evidence: source 2 below.
 

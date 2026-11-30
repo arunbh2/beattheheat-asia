@@ -75,11 +75,11 @@ Access | Free or affordable, step-free, safe to reach, usable without asking per
 
 Maintenance | Cleaned and refilled on a schedule, with someone paid and responsible, and supplies for menstrual needs. |
 
-User feedback | A way for users, including women and disabled people, to report problems and see them fixed. |
+User feedback | A way for users, including women and persons with disabilities, to report problems and see them fixed. |
 
 ## Journeys to work and care
 
-Walking, waiting at stops, queues and crowded transport, often with children or an older relative, add heat before and after work. Moving work to cooler hours can create new barriers: travelling in the dark, no transport at those times, or safety worries that fall differently on women, gender-diverse people and disabled people. Routes need assessing locally before anyone calls them safe.
+Walking, waiting at stops, queues and crowded transport, often with children or an older relative, add heat before and after work. Moving work to cooler hours can create new barriers: travelling in the dark, no transport at those times, or safety worries that fall differently on women, gender-diverse people and persons with disabilities. Routes need assessing locally before anyone calls them safe.
 
 ## Agricultural work and the cotton value chain
 

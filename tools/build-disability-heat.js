@@ -66,7 +66,7 @@ module.exports = function build({ page, write, esc, hero, V }) {
     <section><h2>Barriers found, and who will fix them</h2><p>______________________________________________________________</p><p>______________________________________________________________</p></section>
     <p class="dh-note">From Common Shade, ${esc("beattheheat.asia/" + SLUG + "/")}. Questions drawn from the barriers these sources describe: ${cite.join("; ")}. No score; passing certifies nothing. Free to use under CC BY 4.0.</p>
   </section>`;
-  write(`${SLUG}/check`, page(`${SLUG}/check`, "Accessibility check for cooling places and warnings", "A printable check of cooling places and heat warnings for disabled people: getting there, getting in, knowing about it, and who decided. No score.", chk, css));
+  write(`${SLUG}/check`, page(`${SLUG}/check`, "Accessibility check for cooling places and warnings", "A printable check of cooling places and heat warnings for persons with disabilities: getting there, getting in, knowing about it, and who decided. No score.", chk, css));
   console.log(`disability and heat: 2 pages, ${all.length} evidence lines shown (${local} from South or Southeast Asia), ${S.length - S.filter(s => G.passed(s.id)).length} staged sources not passed`);
 };
 module.exports.md = SITE => md(SITE, Object.fromEntries(Object.entries(lines()).map(([k, v]) => [k, v.map(l => `${l.text} (${T.kind[l.result] || l.result}; ${T.transfer[l.transfer]}; ${l.url})`)])));

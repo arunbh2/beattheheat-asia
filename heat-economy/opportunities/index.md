@@ -1,7 +1,7 @@
 ---
 title: "Ideas for businesses and services that protect people from heat"
 url: https://beattheheat.asia/heat-economy/opportunities/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -16,7 +16,7 @@ cycle by cycle.
 
 32 ideas for new businesses and services, one or more for each of the 21 vicious cycles on the map. Each says who could pay, who it helps and what needs to be in place. They are ideas to explore and test, not proven models.
 
-**About this section.** We gathered this from public websites and reports in October 2026. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://beattheheat.asia/join/).
+**About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://beattheheat.asia/join/).
 
 **What they have in common.** The strongest ideas sell protection that is **looked after over time**, not just a product. 6 could be paid for by customers. 25 need public or shared funding to reach the people who need them most, and many of those could still be run by local businesses, co-operatives or community groups on contract.
 

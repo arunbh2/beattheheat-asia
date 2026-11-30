@@ -18,7 +18,7 @@ Heat adds care: a child home from a closed school, an older relative who needs c
 ### What the evidence says
 
 - Guidance WHO warns that heatwaves can reduce health service delivery when power shortages disrupt health facilities, transport and water. [World Health Organization](https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health), 2026
-- Qualitative study A 2026 study built on eight semistructured interviews describes disabled people's experience of heatwaves, including communication supported by caregivers. [Kibria et al.](https://link.springer.com/article/10.1007/s13753-026-00778-y), 2026
+- Qualitative study A 2026 study built on eight semistructured interviews describes persons with disabilities' experience of heatwaves, including communication supported by caregivers. [Kibria et al.](https://link.springer.com/article/10.1007/s13753-026-00778-y), 2026
 - Qualitative study Interviews with 15 older people and 15 family members describe how households adapt, season by season, to extreme heat. [Junlapeeya et al.](https://pubmed.ncbi.nlm.nih.gov/37372754/), 2023
 - Study A laboratory study of 58 older adults (320 short exposures) examined fan use in extreme heat; short laboratory exposures do not show what happens over days at home. [Chaseling et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC12308431/), 2025
 - Study Across 208,368 births in India, heatwaves were associated with more births at home rather than in a facility, most in warmer regions. (Observational association, not proof of cause) [GeoHealth](https://pmc.ncbi.nlm.nih.gov/articles/PMC12635589/), 2025
@@ -48,9 +48,9 @@ Illustrative disruptions. No times or costs are estimated.
 
 **What trade-offs remain**: A centre that stays open needs cooling, staff and water that work in heat; one that closes keeps children out of a hot building but moves the work home. Neither is right everywhere.
 
-### Home support for an older or disabled person stops
+### Home support for an older or person with a disability stops
 
-**Who needs care**: An older or disabled person who relies on visits for meals, medicines, washing or checks.
+**Who needs care**: An older or person with a disability who relies on visits for meals, medicines, washing or checks.
 
 **Who provides it now**: Paid care workers, community health workers or family members.
 
@@ -117,15 +117,15 @@ Classrooms under hot roofs, water and toilets, shade in the yard, the journey, s
 
 ## Ageing, disability and depending on services
 
-Accessible cooling, transport and assisted mobility, reliable power for devices, information in formats people can use, and supported care decide whether protection reaches older and disabled people. They are also the people best placed to say what works: plans that involve them from the start are more likely to fit.
+Accessible cooling, transport and assisted mobility, reliable power for devices, information in formats people can use, and supported care decide whether protection reaches older persons and persons with disabilities. They are also the people best placed to say what works: plans that involve them from the start are more likely to fit.
 
 - [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres) Public cooling spaces, water points and check-ins on older people living alone can offer relief in a heatwave. How much they protect health depends on who can reach them, how long people stay, and how hot it is once they leave.**Watch for:** A 2025 review found no study that measured health outcomes for people using cooling centres; in simulated heatwaves, the benefits were short-lived. That is not evidence of no benefit.
 - [Free care for heat illness](https://beattheheat.asia/actions/#freecare) Covering emergency treatment for heat illness stops one bad day from becoming years of debt.
 
 ### Disability: what the evidence says
 
-- Study In Bangladesh, floods and cyclones damaged sanitation more often for disabled people; many, especially women, limited toileting and cut food and water because of privacy and reliance on carers. (Observational association, not proof of cause) [The Lancet Regional Health - Southeast Asia](https://pmc.ncbi.nlm.nih.gov/articles/PMC12997332/), 2026
-- Systematic review A Perspective from Tamil Nadu argues that climate stress reaches families of disabled children as a caregiving crisis, mostly for mothers; the authors note direct evidence is still limited. (A review's reading of other studies) [Frontiers in Environmental Health](https://www.frontiersin.org/journals/environmental-health/articles/10.3389/fenvh.2026.1877880/full), 2026
+- Study In Bangladesh, floods and cyclones damaged sanitation more often for persons with disabilities; many, especially women, limited toileting and cut food and water because of privacy and reliance on carers. (Observational association, not proof of cause) [The Lancet Regional Health - Southeast Asia](https://pmc.ncbi.nlm.nih.gov/articles/PMC12997332/), 2026
+- Systematic review A Perspective from Tamil Nadu argues that climate stress reaches families of children with disabilities as a caregiving crisis, mostly for mothers; the authors note direct evidence is still limited. (A review's reading of other studies) [Frontiers in Environmental Health](https://www.frontiersin.org/journals/environmental-health/articles/10.3389/fenvh.2026.1877880/full), 2026
 - Study Among older adults with physical disabilities in Jilin, China, more extreme heat days went with fewer reported rehabilitation needs among those without a family doctor; the authors say this proves no protection. (Observational association, not proof of cause) [Frontiers in Public Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC13782253/), 2026
 - Study Short heat training for community mental health teams in Ontario raised staff knowledge; staff asked for rules such as maximum indoor temperatures, beyond training. (Measured result) [The Journal of Climate Change and Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC13520974/), 2026
 

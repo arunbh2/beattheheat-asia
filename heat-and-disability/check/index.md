@@ -5,13 +5,13 @@ updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
-> A printable check of cooling places and heat warnings for disabled people: getting there, getting in, knowing about it, and who decided. No score.
+> A printable check of cooling places and heat warnings for persons with disabilities: getting there, getting in, knowing about it, and who decided. No score.
 
 [Back to Disability and extreme heat](https://beattheheat.asia/heat-and-disability/#check) ·
 
 # Accessibility check for cooling places and warnings
 
-Questions a city, NGO or care provider can work through before a hot season. There is no score and passing it certifies nothing; it is a way to find barriers. Print it and check each place with disabled people who will use it.
+Questions a city, NGO or care provider can work through before a hot season. There is no score and passing it certifies nothing; it is a way to find barriers. Print it and check each place with persons with disabilities who will use it.
 
 Place checked: ______________________ Date: __________ Checked with: ______________________
 
@@ -33,12 +33,12 @@ Place checked: ______________________ Date: __________ Checked with: ___________
 ## Knowing about it
 
 - Is the place listed in formats people can use: voice, SMS, sign language video, easy-read, large print?
-- Do the alerts that send people here reach Deaf, blind and intellectually disabled people?
+- Do the alerts that send people here reach Persons with hearing, visual and intellectual disabilities?
 - Do staff know how to communicate with people with different impairments?
 
 ## Who decided
 
-- Did disabled people or their organisations help choose and check this place?
+- Did persons with disabilities or their organisations help choose and check this place?
 - Is there a way to report a barrier, and does someone fix it?
 
 ## Barriers found, and who will fix them

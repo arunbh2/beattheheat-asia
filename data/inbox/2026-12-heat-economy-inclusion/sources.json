@@ -1,0 +1,101 @@
+[
+ {
+  "id": "hei-id-extra-costs",
+  "type": "source",
+  "title": "Counting the costs: understanding the extra costs of living with disability in Indonesia to advance inclusive policies within the SDG framework",
+  "publisher": "Frontiers in Rehabilitation Sciences",
+  "year": 2024,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11534708/fullTextXML",
+  "kind": "study",
+  "where": "Heat economy: who carries the cost",
+  "expect": [
+   "extra costs of living with disability in Indonesia",
+   "unaffordability of these costs for most individuals with disabilities and their families"
+  ]
+ },
+ {
+  "id": "hei-in-nss-costs",
+  "type": "source",
+  "title": "Measuring the financial impact of disabilities in India (an analysis of national sample survey data)",
+  "publisher": "PLoS ONE",
+  "year": 2023,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10569625/fullTextXML",
+  "kind": "study",
+  "where": "Heat economy: who carries the cost",
+  "expect": [
+   "(20.32%) of the household's monthly consumption expenditure was spent on out-of-pocket expenditure for disability",
+   "More than half (57.1%) of the households were pushed to catastrophic health expenditure"
+  ]
+ },
+ {
+  "id": "hei-ph-child-costs",
+  "type": "source",
+  "title": "Disability-Related Costs of Children with Disabilities in the Philippines",
+  "publisher": "International Journal of Environmental Research and Public Health",
+  "year": 2023,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10341990/fullTextXML",
+  "kind": "study",
+  "where": "Heat economy: who carries the cost",
+  "expect": [
+   "between 40% and 80% extra expenditure",
+   "lack of an inclusive environment"
+  ]
+ },
+ {
+  "id": "hei-vn-economic-lives",
+  "type": "source",
+  "title": "The Economic Lives of People with Disabilities in Vietnam",
+  "publisher": "PLoS ONE",
+  "year": 2015,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4510056/fullTextXML",
+  "kind": "study",
+  "where": "Heat economy: who carries the cost",
+  "expect": [
+   "borrowing, reducing and foregoing expenditures, drawing upon savings and substituting labour",
+   "Current social protection programs were reported as not accessible to all"
+  ],
+  "archive": "https://web.archive.org/web/20261130165212/https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4510056/fullTextXML"
+ },
+ {
+  "id": "hei-poverty-disability",
+  "type": "source",
+  "title": "Multidimensional poverty and disability: A case control study in India, Cameroon, and Guatemala",
+  "publisher": "SSM - Population Health",
+  "year": 2020,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7212179/",
+  "kind": "study",
+  "where": "Heat economy: who carries the cost",
+  "expect": [
+   "face significantly higher levels of poverty"
+  ],
+  "archive": "https://web.archive.org/web/20250207224330/https://pmc.ncbi.nlm.nih.gov/articles/PMC7212179/"
+ },
+ {
+  "id": "hei-tn-women-exposure",
+  "type": "source",
+  "title": "Heat Exposure among Adult Women in Rural Tamil Nadu, India",
+  "publisher": "Environmental Science & Technology",
+  "year": 2024,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10785747/fullTextXML",
+  "kind": "study",
+  "where": "Heat economy: who carries the cost",
+  "expect": [
+   "potentially a result of cooking with solid fuels",
+   "temperatures differ across individuals in the same area on the same day"
+  ]
+ },
+ {
+  "id": "hei-bd-diupg-protocol",
+  "type": "source",
+  "title": "Evaluation of a disability-inclusive ultra-poor graduation programme in Bangladesh: study protocol for a cluster-randomised controlled trial",
+  "publisher": "Trials",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13386649/fullTextXML",
+  "kind": "study",
+  "where": "Heat economy: who carries the cost",
+  "expect": [
+   "disability-inclusive ultra-poor graduation",
+   "lack of evidence on which livelihoods interventions are effective for persons with disabilities"
+  ]
+ }
+]

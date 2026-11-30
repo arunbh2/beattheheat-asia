@@ -1,7 +1,7 @@
 ---
 title: "Heat-ready social security"
 url: https://beattheheat.asia/briefs/heat-ready-social-security/
-updated: 2026-11-15
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -92,7 +92,7 @@ Uncertain
 
 ## 4. Help with cooling and care at home
 
-Heat at home is hardest on older people, people with disabilities, infants and home-based workers in small, hot rooms, and electricity bills rise just as earnings fall.
+Heat at home is hardest on older people, persons with disabilities, infants and home-based workers in small, hot rooms, and electricity bills rise just as earnings fall.
 
 - Asia **Bangkok, Thailand.** The city and UNDP prepared a financing strategy for tackling urban heat, to turn its heat plans into funded investments[30](#ref-30).
 - Asia **South Asia.** The World Bank's 2026 report on heat in South Asia's cities sets out how cities can protect jobs and growth from heat[31](#ref-31).
@@ -100,7 +100,7 @@ Heat at home is hardest on older people, people with disabilities, infants and h
 Inferred
 
 - Utility support weighted towards summer cooling, a pause on disconnections during heat alerts, and grants for cool roofs and ventilation could reduce the cost of staying safe.
-- Households caring for infants, pregnant women, older people or people with disabilities are likely to need help first.
+- Households caring for infants, pregnant women, older people or persons with disabilities are likely to need help first.
 
 Uncertain
 

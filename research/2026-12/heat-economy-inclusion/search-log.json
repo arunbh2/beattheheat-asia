@@ -1,0 +1,1017 @@
+{
+ "scan": "Heat economy, gender, disability and inclusion: targeted searches",
+ "searched": "2026-11-30",
+ "coverage": "all publication years",
+ "stopping_rule": "first 20 PMC and 10 Frontiers records per search, by relevance",
+ "searches": [
+  {
+   "theme": "extra costs of disability",
+   "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+   "query": "((\"extra costs\"[tiab] OR \"additional costs\"[tiab] OR \"costs of disability\"[tiab] OR \"disability-related costs\"[tiab]) AND (disability[tiab] OR disabilities[tiab]) AND (India[tiab] OR Bangladesh[tiab] OR Pakistan[tiab] OR Nepal[tiab] OR \"Sri Lanka\"[tiab] OR Indonesia[tiab] OR Vietnam[tiab] OR \"Viet Nam\"[tiab] OR Thailand[tiab] OR Philippines[tiab] OR Cambodia[tiab] OR \"South Asia\"[tiab] OR \"Southeast Asia\"[tiab] OR Asia[tiab] OR \"low- and middle-income\"[tiab])) AND \"open access\"[filter]",
+   "filters": "none (all years)",
+   "hits": 7,
+   "error": null,
+   "first": [
+    {
+     "pmcid": "PMC10341990",
+     "doi": "10.3390/ijerph20136304",
+     "title": "Disability-Related Costs of Children with Disabilities in the Philippines.",
+     "year": "2023",
+     "journal": "International journal of environmental research and public health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC4510056",
+     "doi": "10.1371/journal.pone.0133623",
+     "title": "The Economic Lives of People with Disabilities in Vietnam.",
+     "year": "2015",
+     "journal": "PloS one",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC11534708",
+     "doi": "10.3389/fresc.2024.1236365",
+     "title": "Counting the costs: understanding the extra costs of living with disability in Indonesia to advance inclusive policies within the SDG framework.",
+     "year": "2024",
+     "journal": "Frontiers in rehabilitation sciences",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC11056392",
+     "doi": "10.1016/j.eclinm.2024.102528",
+     "title": "Cost-effectiveness and budget impact of decentralising childhood tuberculosis diagnosis in six high tuberculosis incidence countries: a mathematical modelling study.",
+     "year": "2024",
+     "journal": "EClinicalMedicine",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC4412573",
+     "doi": "10.1371/journal.pone.0124525",
+     "title": "Costs and Consequences of Using Interferon-γ Release Assays for the Diagnosis of Active Tuberculosis in India.",
+     "year": "2014",
+     "journal": "PloS one",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC7356420",
+     "doi": "10.4269/ajtmh.19-0898",
+     "title": "Economic Costs and Benefits of Community-Based Lymphedema-Management Programs for Lymphatic Filariasis in India.",
+     "year": "2020",
+     "journal": "The American journal of tropical medicine and hygiene",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC12422431",
+     "doi": "10.1371/journal.pgph.0005050",
+     "title": "Potential impact, costs, and benefits of population-wide screening interventions for tuberculosis in Viet Nam: A mathematical modelling study.",
+     "year": "2025",
+     "journal": "PLOS global public health",
+     "oa": true
+    }
+   ]
+  },
+  {
+   "theme": "disability, poverty and work",
+   "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+   "query": "((disability[tiab] OR disabilities[tiab]) AND (poverty[tiab] OR employment[tiab] OR income[tiab] OR \"economic\"[tiab]) AND (India[tiab] OR Bangladesh[tiab] OR Pakistan[tiab] OR Nepal[tiab] OR \"Sri Lanka\"[tiab] OR Indonesia[tiab] OR Vietnam[tiab] OR \"Viet Nam\"[tiab] OR Thailand[tiab] OR Philippines[tiab] OR Cambodia[tiab] OR \"South Asia\"[tiab] OR \"Southeast Asia\"[tiab] OR Asia[tiab] OR \"low- and middle-income\"[tiab]) AND (survey[tiab] OR household[tiab])) AND \"open access\"[filter]",
+   "filters": "none (all years)",
+   "hits": 387,
+   "error": null,
+   "first": [
+    {
+     "pmcid": "PMC5074502",
+     "doi": "10.1371/journal.pone.0164362",
+     "title": "The Economic Burden of Road Traffic Injuries on Households in South Asia.",
+     "year": "2016",
+     "journal": "PloS one",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC5645570",
+     "doi": "10.4102/ajod.v6i0.300",
+     "title": "People with disabilities and income-related social protection measures in South Africa: Where is the gap?",
+     "year": "2017",
+     "journal": "African journal of disability",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC4309337",
+     "doi": "10.2185/jrm.2876",
+     "title": "Out-of-pocket Costs of Disabilities and Their Association with Household Socioeconomic Status Among School-aged Children in Vietnam.",
+     "year": "2013",
+     "journal": "Journal of rural medicine : JRM",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC13386649",
+     "doi": "10.1186/s13063-026-09800-6",
+     "title": "Evaluation of a disability-inclusive ultra-poor graduation programme in Bangladesh: study protocol for a cluster-randomised controlled trial.",
+     "year": "2026",
+     "journal": "Trials",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC7212179",
+     "doi": "10.1016/j.ssmph.2020.100591",
+     "title": "Multidimensional poverty and disability: A case control study in India, Cameroon, and Guatemala.",
+     "year": "2020",
+     "journal": "SSM - population health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC10569625",
+     "doi": "10.1371/journal.pone.0292592",
+     "title": "Measuring the financial impact of disabilities in India (an analysis of national sample survey data).",
+     "year": "2023",
+     "journal": "PloS one",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC5627690",
+     "doi": "10.1016/j.cdtm.2017.02.001",
+     "title": "Burden of chronic illness and associated disabilities in Bangladesh: Evidence from the Household Income and Expenditure Survey.",
+     "year": "2017",
+     "journal": "Chronic diseases and translational medicine",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC4667846",
+     "doi": "10.1371/journal.pone.0143610",
+     "title": "Development and Validation of the 34-Item Disability Screening Questionnaire (DSQ-34) for Use in Low and Middle Income Countries Epidemiological and Development Surveys.",
+     "year": "2015",
+     "journal": "PloS one",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC5694906",
+     "doi": "10.1186/s13690-017-0217-5",
+     "title": "Socio-demographic determinants of the severity of locomotor disability among adults in Bangladesh: a cross-sectional study, December 2010-February 2011.",
+     "year": "2017",
+     "journal": "Archives of public health = Archives belges de sante publique",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC4116223",
+     "doi": "10.1371/journal.pone.0103681",
+     "title": "Inequality in disability in Bangladesh.",
+     "year": "2014",
+     "journal": "PloS one",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC4510056",
+     "doi": "10.1371/journal.pone.0133623",
+     "title": "The Economic Lives of People with Disabilities in Vietnam.",
+     "year": "2015",
+     "journal": "PloS one",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC12918563",
+     "doi": "10.1186/s10194-026-02295-1",
+     "title": "Diagnosis challenges and accessibility barriers to migraine management in Southeast Asia: results from the South-East Asia Local breAch on MigraiNe Treatment (SEALANT) study.",
+     "year": "2026",
+     "journal": "The journal of headache and pain",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC5549315",
+     "doi": "10.1186/s12877-017-0577-2",
+     "title": "Gender differences in functional disability and self-care among seniors in Bangladesh.",
+     "year": "2017",
+     "journal": "BMC geriatrics",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC13648970",
+     "doi": "10.1371/journal.pgph.0007463",
+     "title": "National burden of disabilities in Bangladesh and its socio-demographic correlates: A 2021 cross-sectional analysis.",
+     "year": "2026",
+     "journal": "PLOS global public health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC4221634",
+     "doi": "10.1016/S2214-109X(13)70006-8",
+     "title": "National and regional estimates of term and preterm babies born small for gestational age in 138 low-income and middle-income countries in 2010.",
+     "year": "2013",
+     "journal": "The Lancet. Global health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC8984620",
+     "doi": "10.2185/jrm.2021-012",
+     "title": "Difference of sociodemographic characteristics among the disabled population in Cambodia: a cross-sectional study of the demographic and health survey data.",
+     "year": "2022",
+     "journal": "Journal of rural medicine : JRM",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC12659292",
+     "doi": "10.1186/s12889-025-25492-0",
+     "title": "Disability prevalence and associated factors in Nigeria: policy implications and the path towards inclusive development.",
+     "year": "2025",
+     "journal": "BMC public health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC13235914",
+     "doi": "10.1371/journal.pgph.0006579",
+     "title": "Disability and educational outcomes in Nepal: Evidence from the 2019 Multiple Indicator Cluster Survey.",
+     "year": "2026",
+     "journal": "PLOS global public health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC13087253",
+     "doi": "10.1038/s41598-026-43087-6",
+     "title": "The COVID-19 pandemic could worsen the psychological well-being of people with disabilities in Cambodia.",
+     "year": "2026",
+     "journal": "Scientific reports",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC13723856",
+     "doi": "10.1136/bmjopen-2026-125645",
+     "title": "Predictors, prevalence and economic burden of depression and anxiety in Vietnam and comparable lower-middle-income countries in Southeast Asia: protocol for an integrative review.",
+     "year": "2026",
+     "journal": "BMJ open",
+     "oa": true
+    }
+   ]
+  },
+  {
+   "theme": "heat, women and earnings",
+   "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+   "query": "((heat[tiab] OR heatwave[tiab] OR \"high temperature\"[tiab] OR \"extreme heat\"[tiab]) AND (women[tiab] OR gender[tiab] OR female[tiab]) AND (income[tiab] OR earnings[tiab] OR wage[tiab] OR wages[tiab] OR productivity[tiab] OR livelihood[tiab]) AND (India[tiab] OR Bangladesh[tiab] OR Pakistan[tiab] OR Nepal[tiab] OR \"Sri Lanka\"[tiab] OR Indonesia[tiab] OR Vietnam[tiab] OR \"Viet Nam\"[tiab] OR Thailand[tiab] OR Philippines[tiab] OR Cambodia[tiab] OR \"South Asia\"[tiab] OR \"Southeast Asia\"[tiab] OR Asia[tiab] OR \"low- and middle-income\"[tiab])) AND \"open access\"[filter]",
+   "filters": "none (all years)",
+   "hits": 63,
+   "error": null,
+   "first": [
+    {
+     "pmcid": "PMC3914028",
+     "doi": "10.3402/gha.v7.21923",
+     "title": "Effects of occupational heat exposure on female brick workers in West Bengal, India.",
+     "year": "2014",
+     "journal": "Global health action",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC12636985",
+     "doi": "10.1136/bmjph-2024-002537",
+     "title": "Integrating gender in health interventions for adapting to extreme heat in low- and middle-income countries: a scoping review.",
+     "year": "2025",
+     "journal": "BMJ public health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC6484153",
+     "doi": "10.1093/ofid/ofz150",
+     "title": "Household Costs of Diarrhea by Etiology in 7 Countries, The Global Enterics Mulitcenter Study (GEMS).",
+     "year": "2019",
+     "journal": "Open forum infectious diseases",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC7618560",
+     "doi": "10.1016/j.lanplh.2025.101317",
+     "title": "Sustainable cooling strategies for workers in the ready-made garment factory industry in Bangladesh under simulated extreme heat: a randomised crossover trial.",
+     "year": "2025",
+     "journal": "The Lancet. Planetary health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC13440180",
+     "doi": "10.1186/s12889-026-27397-y",
+     "title": "High heat exposure and climate anxiety among rural women in Tamil Nadu: health and social impacts.",
+     "year": "2026",
+     "journal": "BMC public health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC13687249",
+     "doi": "10.1007/s40572-026-00567-1",
+     "title": "Trends in Occupational Heat-Health Research in Low-and Middle-Income Countries: A Mapping Review.",
+     "year": "2026",
+     "journal": "Current environmental health reports",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC12718575",
+     "doi": "10.1136/bmjgh-2025-021455",
+     "title": "The neuropsychiatric toll of rising temperatures on women's health in low-income and middle-income countries: a scoping review.",
+     "year": "2025",
+     "journal": "BMJ global health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC12023358",
+     "doi": "10.1186/s12889-025-22787-0",
+     "title": "Perceived impact of heat stress on health and productivity of tropical female garment workers- a comparison between cool and hot months.",
+     "year": "2025",
+     "journal": "BMC public health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC4221496",
+     "doi": "10.3402/gha.v7.25283",
+     "title": "Occupational heat stress and associated productivity loss estimation using the PHS model (ISO 7933): a case study from workplaces in Chennai, India.",
+     "year": "2014",
+     "journal": "Global health action",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC12234526",
+     "doi": "10.3389/fpubh.2025.1560498",
+     "title": "The health impact of climate change on the women in reproductive age: a study of coastal communities in Satkhira, Bangladesh.",
+     "year": "2025",
+     "journal": "Frontiers in public health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC11636927",
+     "doi": "10.1016/j.dialog.2024.100177",
+     "title": "Reducing consequences of extreme heat: The role of weather information access.",
+     "year": "2024",
+     "journal": "Dialogues in health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC12128502",
+     "doi": "10.1186/s12885-025-14332-4",
+     "title": "Breast cancer incidence in Indonesia: a sex-disaggregated analysis using WHO health equity assessment toolkit data.",
+     "year": "2025",
+     "journal": "BMC cancer",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC12797478",
+     "doi": "10.1186/s12913-025-13855-7",
+     "title": "Toward inclusive primary health care: understanding health needs of women in India's informal economy through a socioecological framework.",
+     "year": "2025",
+     "journal": "BMC health services research",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC11773483",
+     "doi": "10.1016/j.dialog.2024.100203",
+     "title": "Impact of Heat on Human and Animal Health in India: A Landscape Review.",
+     "year": "2025",
+     "journal": "Dialogues in health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC11784426",
+     "doi": "10.1136/bmjgh-2024-016788",
+     "title": "How climate change is shaping young people's health: a participatory, youth co-led study from Bangladesh, Guatemala and Nigeria.",
+     "year": "2025",
+     "journal": "BMJ global health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC12368687",
+     "doi": "10.1001/jamanetworkopen.2025.27818",
+     "title": "Drought, Extreme Heat, and Intimate Partner Violence in Low- and Middle-Income Countries.",
+     "year": "2025",
+     "journal": "JAMA network open",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC12991406",
+     "doi": "10.35371/aoem.2026.38.e3",
+     "title": "Impacts of heat on sleep quality among heat-exposed workers: a systematic review.",
+     "year": "2026",
+     "journal": "Annals of occupational and environmental medicine",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC12103727",
+     "doi": "10.7759/cureus.82963",
+     "title": "Identifying Knowledge Gaps Regarding Heat Stroke Among an Adult Sample in Pune, India: A Descriptive Analysis.",
+     "year": "2025",
+     "journal": "Cureus",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC8945951",
+     "doi": "10.1093/jbcr/irac012.061",
+     "title": "58 Burn Injuries in Asia: A Global Burden of Disease Study.",
+     "year": "2022",
+     "journal": "Journal of Burn Care & Research: Official Publication of the American Burn Association",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC10024421",
+     "doi": "10.1186/s12913-023-09263-4",
+     "title": "Cost-effectiveness and budget impact of heat-stable carbetocin compared to oxytocin and misoprostol for the prevention of postpartum hemorrhage (PPH) in women giving birth in India.",
+     "year": "2023",
+     "journal": "BMC health services research",
+     "oa": true
+    }
+   ]
+  },
+  {
+   "theme": "heat, gender and time",
+   "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+   "query": "((heat[tiab] OR heatwave[tiab] OR \"hot weather\"[tiab]) AND (women[tiab] OR gender[tiab]) AND (\"time use\"[tiab] OR \"unpaid care\"[tiab] OR \"care work\"[tiab] OR \"domestic work\"[tiab] OR cooking[tiab] OR water[tiab])) AND \"open access\"[filter]",
+   "filters": "none (all years)",
+   "hits": 124,
+   "error": null,
+   "first": [
+    {
+     "pmcid": "PMC12328437",
+     "doi": "10.3389/fpubh.2025.1657267",
+     "title": "Negotiating household heat: thermal labor, energy justice, and women's health in Nepal's Madhesh Province.",
+     "year": "2025",
+     "journal": "Frontiers in public health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC13468048",
+     "doi": "10.3390/nu18152502",
+     "title": "Nutrition and Hydration Strategies for Heatwave Adaptation: A Narrative Review.",
+     "year": "2026",
+     "journal": "Nutrients",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC9915879",
+     "doi": "10.3390/ijerph20032750",
+     "title": "Mediating Effect of Heat Waves between Ecosystem Services and Heat-Related Mortality of Characteristic Populations: Evidence from Jiangsu Province, China.",
+     "year": "2023",
+     "journal": "International journal of environmental research and public health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC13254552",
+     "doi": "10.1088/2752-5309/ae73a7",
+     "title": "Perceived impacts of extreme heat on health and livelihoods in Nigeria.",
+     "year": "2026",
+     "journal": "Environmental research, health : ERH",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC13252737",
+     "doi": "10.1371/journal.pone.0348777",
+     "title": "Domestic ecologies of gender: Women, material life, and eco-folklore in Saudi proverbs.",
+     "year": "2026",
+     "journal": "PloS one",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC11383902",
+     "doi": "10.1007/s13280-024-02037-0",
+     "title": "An integrated agroforestry-bioenergy system for enhanced energy and food security in rural sub-Saharan Africa.",
+     "year": "2024",
+     "journal": "Ambio",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC13771621",
+     "doi": "10.1002/hsr2.73541",
+     "title": "Climate Change and Women's Health in Afghanistan: Addressing Gender Inequities.",
+     "year": "2026",
+     "journal": "Health science reports",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC13320144",
+     "doi": "10.1002/ajhb.70303",
+     "title": "Increased Vulnerability to Dehydration Due to Heat Stress and Drought Across Reproductive States for Pastoralist Women in Northern Kenya.",
+     "year": "2026",
+     "journal": "American journal of human biology : the official journal of the Human Biology Council",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC13285726",
+     "doi": "10.1093/annweh/wxag048",
+     "title": "Occupational heat stress among female agricultural workers in the Jordan Valley, Palestine.",
+     "year": "2026",
+     "journal": "Annals of work exposures and health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC6245512",
+     "doi": "10.1371/journal.pone.0206822",
+     "title": "Traditional cooking practices and preferences for stove features among women in rural Senegal: Informing improved cookstove design and interventions.",
+     "year": "2018",
+     "journal": "PloS one",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC12973803",
+     "doi": "10.1186/s12889-026-26497-z",
+     "title": "The gendered health impacts of climate change on smallholder women farmers in Mhondoro Ngezi, Zimbabwe.",
+     "year": "2026",
+     "journal": "BMC public health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC9732943",
+     "doi": "10.3389/fphys.2022.1055810",
+     "title": "Treating exertional heat stroke: Limited understanding of the female response to cold water immersion.",
+     "year": "2022",
+     "journal": "Frontiers in physiology",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC7007102",
+     "doi": "10.1029/2018GH000163",
+     "title": "Climate Change and Women's Health: Impacts and Opportunities in India.",
+     "year": "2018",
+     "journal": "GeoHealth",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC10785747",
+     "doi": "10.1021/acs.est.3c03461",
+     "title": "Heat Exposure among Adult Women in Rural Tamil Nadu, India.",
+     "year": "2024",
+     "journal": "Environmental science & technology",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC13696479",
+     "doi": "10.3389/fgwh.2026.1825348",
+     "title": "Left to cope alone: how pregnant and postpartum women and their newborns manage extreme heat in coastal Kilifi, Kenya.",
+     "year": "2026",
+     "journal": "Frontiers in global women's health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC5084015",
+     "doi": "10.3390/nu8100627",
+     "title": "Characteristics of Beverage Consumption Habits among a Large Sample of French Adults: Associations with Total Water and Energy Intakes.",
+     "year": "2016",
+     "journal": "Nutrients",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC12797478",
+     "doi": "10.1186/s12913-025-13855-7",
+     "title": "Toward inclusive primary health care: understanding health needs of women in India's informal economy through a socioecological framework.",
+     "year": "2025",
+     "journal": "BMC health services research",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC12209768",
+     "doi": "10.12688/wellcomeopenres.23616.2",
+     "title": "Study protocol for the Bio-HEAT study: Investigating the Biological pathways from HEAT exposure to preterm birth and other adverse maternal and child health outcomes in South Africa.",
+     "year": "2025",
+     "journal": "Wellcome open research",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC10787431",
+     "doi": "10.1186/s12887-023-04517-w",
+     "title": "Too hot to thrive: a qualitative inquiry of community perspectives on the effect of high ambient temperature on postpartum women and neonates in Kilifi, Kenya.",
+     "year": "2024",
+     "journal": "BMC pediatrics",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC12387888",
+     "doi": "10.3390/jcm14165803",
+     "title": "Are Dietary and Serum Advanced Glycation End Products (AGEs) Potential Contributors to Inflammation in Women with Polycystic Ovary Syndrome?",
+     "year": "2025",
+     "journal": "Journal of clinical medicine",
+     "oa": true
+    }
+   ]
+  },
+  {
+   "theme": "gender and cooling access",
+   "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+   "query": "((gender[tiab] OR women[tiab]) AND (\"energy access\"[tiab] OR \"energy poverty\"[tiab] OR cooling[tiab] OR fans[tiab] OR \"air conditioning\"[tiab]) AND (India[tiab] OR Bangladesh[tiab] OR Pakistan[tiab] OR Nepal[tiab] OR \"Sri Lanka\"[tiab] OR Indonesia[tiab] OR Vietnam[tiab] OR \"Viet Nam\"[tiab] OR Thailand[tiab] OR Philippines[tiab] OR Cambodia[tiab] OR \"South Asia\"[tiab] OR \"Southeast Asia\"[tiab] OR Asia[tiab] OR \"low- and middle-income\"[tiab])) AND \"open access\"[filter]",
+   "filters": "none (all years)",
+   "hits": 19,
+   "error": null,
+   "first": [
+    {
+     "pmcid": "PMC7618560",
+     "doi": "10.1016/j.lanplh.2025.101317",
+     "title": "Sustainable cooling strategies for workers in the ready-made garment factory industry in Bangladesh under simulated extreme heat: a randomised crossover trial.",
+     "year": "2025",
+     "journal": "The Lancet. Planetary health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC13440180",
+     "doi": "10.1186/s12889-026-27397-y",
+     "title": "High heat exposure and climate anxiety among rural women in Tamil Nadu: health and social impacts.",
+     "year": "2026",
+     "journal": "BMC public health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC7430032",
+     "doi": "10.1186/s13002-020-00394-0",
+     "title": "Mazri (Nannorrhops ritchiana (Griff) Aitch.): a remarkable source of manufacturing traditional handicrafts, goods and utensils in Pakistan.",
+     "year": "2020",
+     "journal": "Journal of ethnobiology and ethnomedicine",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC3915557",
+     "doi": "10.1186/1752-4458-8-7",
+     "title": "Family networks to improve outcomes in children with intellectual and developmental disorders: a qualitative study.",
+     "year": "2014",
+     "journal": "International journal of mental health systems",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC11563997",
+     "doi": "10.1016/j.heliyon.2024.e39801",
+     "title": "Multidimensional energy poverty and its effects on household consumption and savings: Evidence from Nepal.",
+     "year": "2024",
+     "journal": "Heliyon",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC12991406",
+     "doi": "10.35371/aoem.2026.38.e3",
+     "title": "Impacts of heat on sleep quality among heat-exposed workers: a systematic review.",
+     "year": "2026",
+     "journal": "Annals of occupational and environmental medicine",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC13450794",
+     "doi": "10.1371/journal.pone.0354309",
+     "title": "Household level multidimensional energy poverty and its determinants: Evidence from tea estates in Bangladesh.",
+     "year": "2026",
+     "journal": "PloS one",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC13173611",
+     "doi": "10.1002/ijgo.70747",
+     "title": "Safeguarding maternal health against extreme heat in India: A policy analysis of state-level heat action plans.",
+     "year": "2026",
+     "journal": "International journal of gynaecology and obstetrics: the official organ of the International Federation of Gynaecology and Obstetrics",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC13602254",
+     "doi": "10.1016/j.isci.2026.117349",
+     "title": "Heat stress and maternal complications in India: A nationwide analysis using the universal thermal climate index.",
+     "year": "2026",
+     "journal": "iScience",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC9690422",
+     "doi": "10.3390/ijerph192215334",
+     "title": "Characteristics of Households' Vulnerability to Extreme Heat: An Analytical Cross-Sectional Study from India.",
+     "year": "2022",
+     "journal": "International journal of environmental research and public health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC6736248",
+     "doi": "10.1371/journal.pone.0222038",
+     "title": "Saiga horn user characteristics, motivations, and purchasing behaviour in Singapore.",
+     "year": "2019",
+     "journal": "PloS one",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC10839566",
+     "doi": "10.1016/j.heliyon.2024.e24135",
+     "title": "Multidimensional energy poverty: A study of its measurement, decomposition, and determinants in Indonesia.",
+     "year": "2024",
+     "journal": "Heliyon",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC12364270",
+     "doi": "10.4103/ijcm.ijcm_191_24",
+     "title": "Relationship between Household Tuberculosis and Socioeconomic and Bioenvironmental Factors: A Statistical Model Approach Using NFHS-5 Data.",
+     "year": "2025",
+     "journal": "Indian journal of community medicine : official publication of Indian Association of Preventive & Social Medicine",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC7403382",
+     "doi": "10.1038/s41598-020-70131-w",
+     "title": "Transcriptomic profile of adverse neurodevelopmental outcomes after neonatal encephalopathy.",
+     "year": "2020",
+     "journal": "Scientific reports",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC8204598",
+     "doi": "10.1186/s13047-021-00483-7",
+     "title": "Sustainable healthcare - Time for 'Green Podiatry'.",
+     "year": "2021",
+     "journal": "Journal of foot and ankle research",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC11210127",
+     "doi": "10.1186/s12889-024-19212-3",
+     "title": "Climate change and heat stress resilient outdoor workers: findings from systematic literature review.",
+     "year": "2024",
+     "journal": "BMC public health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC9180902",
+     "doi": "10.3390/ijerph19116684",
+     "title": "Household Microenvironment and Under-Fives Health Outcomes in Uganda: Focusing on Multidimensional Energy Poverty and Women Empowerment Indices.",
+     "year": "2022",
+     "journal": "International journal of environmental research and public health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC7645633",
+     "doi": "10.1016/j.ssmph.2020.100665",
+     "title": "The association of energy poverty with health, health care utilisation and medication use in southern Europe.",
+     "year": "2020",
+     "journal": "SSM - population health",
+     "oa": true
+    },
+    {
+     "pmcid": "PMC8935180",
+     "doi": "10.1136/bmjopen-2021-050729",
+     "title": "Household food insecurity, maternal nutrition, environmental risks and infants' health outcomes: protocol of the IMPALA birth cohort study in Uganda.",
+     "year": "2022",
+     "journal": "BMJ open",
+     "oa": true
+    }
+   ]
+  },
+  {
+   "theme": "heat, women and earnings",
+   "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+   "query": "extreme heat women income loss India",
+   "filters": "none",
+   "hits": 16674,
+   "error": null,
+   "first": [
+    {
+     "doi": "10.3389/fmars.2022.968114",
+     "url": "https://doi.org/10.3389/fmars.2022.968114",
+     "title": "Extreme heat loss in the Northern Red Sea and associated atmospheric forcing",
+     "year": 2022,
+     "journal": "Frontiers in Marine Science",
+     "oa": true
+    },
+    {
+     "doi": "10.3181/00379727-41-10582p",
+     "url": "https://doi.org/10.3181/00379727-41-10582p",
+     "title": "Basal Heat Loss and Production in Women at Temperatures From 23 C to 36 C",
+     "year": 1939,
+     "journal": "Experimental Biology and Medicine",
+     "oa": true
+    },
+    {
+     "doi": "10.3389/fsoc.2020.00010",
+     "url": "https://doi.org/10.3389/fsoc.2020.00010",
+     "title": "Job Loss or Income Loss: How the Detrimental Effect of Unemployment on Men's Life Satisfaction Differs by Immigration Status",
+     "year": 2020,
+     "journal": "Frontiers in Sociology",
+     "oa": true
+    },
+    {
+     "doi": "10.3389/fmicb.2023.1339335",
+     "url": "https://doi.org/10.3389/fmicb.2023.1339335",
+     "title": "Editorial: Women in extreme microbiology: 2022",
+     "year": 2023,
+     "journal": "Frontiers in Microbiology",
+     "oa": true
+    },
+    {
+     "doi": "10.3389/fgwh.2026.1825348",
+     "url": "https://doi.org/10.3389/fgwh.2026.1825348",
+     "title": "Left to cope alone: how pregnant and postpartum women and their newborns manage extreme heat in coastal Kilifi, Kenya",
+     "year": 2026,
+     "journal": "Frontiers in Global Women's Health",
+     "oa": true
+    },
+    {
+     "doi": "10.3389/fams.2025.1698123",
+     "url": "https://doi.org/10.3389/fams.2025.1698123",
+     "title": "Extreme heat and disease burden in Southern Africa: a systematic review",
+     "year": 2025,
+     "journal": "Frontiers in Applied Mathematics and Statistics",
+     "oa": true
+    },
+    {
+     "doi": "10.1080/09674845.2007.11732761",
+     "url": "https://doi.org/10.1080/09674845.2007.11732761",
+     "title": "Seroprevalence of antibodies to conserved regions of <i>Chlamydia trachomatis</i> heat shock proteins60 and 10 in women in India",
+     "year": 2007,
+     "journal": "British Journal of Biomedical Science",
+     "oa": true
+    },
+    {
+     "doi": "10.3389/fpsyg.2024.1374747",
+     "url": "https://doi.org/10.3389/fpsyg.2024.1374747",
+     "title": "Significance loss brings to extreme self-care related behaviors: the role of interpersonal influence and obsessive (vs. harmonious) passion",
+     "year": 2024,
+     "journal": "Frontiers in Psychology",
+     "oa": true
+    },
+    {
+     "doi": "10.3389/fpsyt.2026.1910951",
+     "url": "https://doi.org/10.3389/fpsyt.2026.1910951",
+     "title": "Extreme heat exposure and depressive symptoms among adolescents: evidence from China",
+     "year": 2026,
+     "journal": "Frontiers in Psychiatry",
+     "oa": true
+    },
+    {
+     "doi": "10.3389/fauot.2025.1595281",
+     "url": "https://doi.org/10.3389/fauot.2025.1595281",
+     "title": "Hearing loss and tinnitus: association with employment and income among young adults",
+     "year": 2025,
+     "journal": "Frontiers in Audiology and Otology",
+     "oa": true
+    }
+   ]
+  },
+  {
+   "theme": "extra costs of disability",
+   "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+   "query": "extra costs of disability low and middle income countries",
+   "filters": "none",
+   "hits": 15604,
+   "error": null,
+   "first": [
+    {
+     "doi": "10.3389/frph.2023.1113926",
+     "url": "https://doi.org/10.3389/frph.2023.1113926",
+     "title": "Magnitude of unintended pregnancy and its determinants among childbearing age women in low and middle-income countries: evidence from 61 low and middle income countries",
+     "year": 2023,
+     "journal": "Frontiers in Reproductive Health",
+     "oa": true
+    },
+    {
+     "doi": "10.3389/fendo.2021.830700",
+     "url": "https://doi.org/10.3389/fendo.2021.830700",
+     "title": "Editorial: Childhood Diabetes in Low- and Middle-Income Countries",
+     "year": 2022,
+     "journal": "Frontiers in Endocrinology",
+     "oa": true
+    },
+    {
+     "doi": "10.3389/fneur.2022.1059974",
+     "url": "https://doi.org/10.3389/fneur.2022.1059974",
+     "title": "Editorial: Neuroepidemiology of stroke in low and middle income countries",
+     "year": 2022,
+     "journal": "Frontiers in Neurology",
+     "oa": true
+    },
+    {
+     "doi": "10.3389/fpsyt.2024.1396581",
+     "url": "https://doi.org/10.3389/fpsyt.2024.1396581",
+     "title": "Editorial: Psychosis in low- and middle-income countries (LMIC)",
+     "year": 2024,
+     "journal": "Frontiers in Psychiatry",
+     "oa": true
+    },
+    {
+     "doi": "10.3389/978-2-8325-6820-0",
+     "url": "https://doi.org/10.3389/978-2-8325-6820-0",
+     "title": "Healthcare Coverage and Payment Reforms in Low- and Middle-Income Countries",
+     "year": 2026,
+     "journal": "Frontiers Research Topics",
+     "oa": true
+    },
+    {
+     "doi": "10.3389/fvets.2016.00092",
+     "url": "https://doi.org/10.3389/fvets.2016.00092",
+     "title": "Challenges Associated with Informed Consent in Low- and Low-Middle-Income Countries",
+     "year": 2016,
+     "journal": "Frontiers in Veterinary Science",
+     "oa": true
+    },
+    {
+     "doi": "10.3389/fhumd.2023.1121662",
+     "url": "https://doi.org/10.3389/fhumd.2023.1121662",
+     "title": "Impacts of population growth and economic development on food security in low-income and middle-income countries",
+     "year": 2023,
+     "journal": "Frontiers in Human Dynamics",
+     "oa": true
+    },
+    {
+     "doi": "10.3389/falgy.2023.1240259",
+     "url": "https://doi.org/10.3389/falgy.2023.1240259",
+     "title": "Gaps in asthma diagnosis and treatment in low- and middle-income countries",
+     "year": 2023,
+     "journal": "Frontiers in Allergy",
+     "oa": true
+    },
+    {
+     "doi": "10.3389/978-2-8325-7458-4",
+     "url": "https://doi.org/10.3389/978-2-8325-7458-4",
+     "title": "The Impact of Ultra- Processed Food Consumption on Health in Low- and Middle-Income Countries",
+     "year": 2026,
+     "journal": "",
+     "oa": true
+    },
+    {
+     "doi": "10.3389/fpubh.2022.1024850",
+     "url": "https://doi.org/10.3389/fpubh.2022.1024850",
+     "title": "The inclusion of disability and aging in COVID-19 hygiene behavior change interventions across low-and middle-income countries: A review using the COVID-19 Inclusive WASH Checklist",
+     "year": 2022,
+     "journal": "Frontiers in Public Health",
+     "oa": true
+    }
+   ]
+  },
+  {
+   "theme": "gender and cooling access",
+   "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+   "query": "gender energy poverty cooling South Asia",
+   "filters": "none",
+   "hits": 18998,
+   "error": null,
+   "first": [
+    {
+     "doi": "10.3389/fsufs.2026.1749155",
+     "url": "https://doi.org/10.3389/fsufs.2026.1749155",
+     "title": "Association of energy poverty, import and export diversification with agricultural sector performance in South Asia",
+     "year": 2026,
+     "journal": "Frontiers in Sustainable Food Systems",
+     "oa": true
+    },
+    {
+     "doi": "10.3389/fsuep.2026.1773893",
+     "url": "https://doi.org/10.3389/fsuep.2026.1773893",
+     "title": "Measurable impacts of South Africa's just energy transition partnership on poverty reduction and economic opportunities in marginalized communities",
+     "year": 2026,
+     "journal": "Frontiers in Sustainable Energy Policy",
+     "oa": true
+    },
+    {
+     "doi": "10.3389/fsuep.2026.1890934",
+     "url": "https://doi.org/10.3389/fsuep.2026.1890934",
+     "title": "Correction: Measurable impacts of South Africa's just energy transition partnership on poverty reduction and economic opportunities in marginalized communities",
+     "year": 2026,
+     "journal": "Frontiers in Sustainable Energy Policy",
+     "oa": true
+    },
+    {
+     "doi": "10.3389/frsc.2026.1725821",
+     "url": "https://doi.org/10.3389/frsc.2026.1725821",
+     "title": "Empowering resilience: best practices for solar energy solutions in reducing energy poverty in South Africa’s marginalized communities",
+     "year": 2026,
+     "journal": "Frontiers in Sustainable Cities",
+     "oa": true
+    },
+    {
+     "doi": "10.3389/fpubh.2022.986548",
+     "url": "https://doi.org/10.3389/fpubh.2022.986548",
+     "title": "Is there gender inequality in the impacts of energy poverty on health?",
+     "year": 2022,
+     "journal": "Frontiers in Public Health",
+     "oa": true
+    },
+    {
+     "doi": "10.3389/frsc.2021.632009",
+     "url": "https://doi.org/10.3389/frsc.2021.632009",
+     "title": "Capturing Multidimensional Energy Poverty in South America: A Comparative Study of Argentina, Brazil, Uruguay, and Paraguay",
+     "year": 2021,
+     "journal": "Frontiers in Sustainable Cities",
+     "oa": true
+    },
+    {
+     "doi": "10.3389/fpubh.2022.976440",
+     "url": "https://doi.org/10.3389/fpubh.2022.976440",
+     "title": "Gender dimensions of youth vulnerability toward access to cigarettes in South-East Asia: Evidence from global youth tobacco survey",
+     "year": 2022,
+     "journal": "Frontiers in Public Health",
+     "oa": true
+    },
+    {
+     "doi": "10.3389/fsufs.2021.602475",
+     "url": "https://doi.org/10.3389/fsufs.2021.602475",
+     "title": "Improving Policy Coordination Across the Water, Energy, and Food, Sectors in South Asia: A Framework",
+     "year": 2021,
+     "journal": "Frontiers in Sustainable Food Systems",
+     "oa": true
+    },
+    {
+     "doi": "10.3389/fenrg.2025.1675311",
+     "url": "https://doi.org/10.3389/fenrg.2025.1675311",
+     "title": "Retraction: Energy security and energy poverty in emerging economies: a step towards sustainable energy efficiency",
+     "year": 2025,
+     "journal": "Frontiers in Energy Research",
+     "oa": true
+    },
+    {
+     "doi": "10.3389/fsufs.2022.1016093",
+     "url": "https://doi.org/10.3389/fsufs.2022.1016093",
+     "title": "The role of renewable energy in achieving water, energy, and food security under climate change constraints in South Asia",
+     "year": 2022,
+     "journal": "Frontiers in Sustainable Food Systems",
+     "oa": true
+    }
+   ]
+  }
+ ],
+ "unique_records": 110
+}

@@ -1,7 +1,7 @@
 ---
 title: "The web of extreme heat: every consequence, system by system | Common Shade"
 url: https://beattheheat.asia/the-web/
-updated: 2026-11-26
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -611,7 +611,7 @@ Sources: [APN: high temperatures and work-related injuries in Guangzhou, China](
 
 ### Health systems overwhelmed
 
-Heatwaves bring surges of patients just as staff, power and supplies are under strain. In Bangladesh, people with disabilities described heat making travel, communication and reaching care harder, and many relied on family to get help. During an outbreak, protective clothing adds heat: health workers in southern India and Singapore reported heat symptoms while wearing it in 2020.
+Heatwaves bring surges of patients just as staff, power and supplies are under strain. In Bangladesh, persons with disabilities described heat making travel, communication and reaching care harder, and many relied on family to get help. During an outbreak, protective clothing adds heat: health workers in southern India and Singapore reported heat symptoms while wearing it in 2020.
 
 Leads to: Heatstroke and heat exhaustion (Overstretched services treat people later, and heat illness turns severe fast.)
 

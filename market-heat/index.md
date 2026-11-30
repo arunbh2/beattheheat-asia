@@ -1,7 +1,7 @@
 ---
 title: "Heat in markets and street vending"
 url: https://beattheheat.asia/market-heat/
-updated: 2026-11-28
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -181,7 +181,7 @@ Porters and loaders paid by the load, cart pullers, drivers' helpers; mostly men
 
 #### Who works or waits here
 
-Every vendor and porter; women vendors, people who menstruate, pregnant women, older and disabled vendors and transgender vendors most affected by fees, distance, lighting and safety.
+Every vendor and porter; women vendors, people who menstruate, pregnant women, older and vendors with disabilities and transgender vendors most affected by fees, distance, lighting and safety.
 
 #### Ask the vendors and porters
 
@@ -332,7 +332,7 @@ Street improvements, shade projects and greening can push informal, migrant, wom
 
 - Vendors left out of warnings and services
 
-Deaf and disabled vendors, migrants, people who do not read the local language and people without smartphones are easily missed by alerts, signs and services.
+Vendors with hearing disabilities or other disabilities, migrants, people who do not read the local language and people without smartphones are easily missed by alerts, signs and services.
 
 - Who sits on market committees
 
@@ -484,7 +484,7 @@ How it works, when it fits, and its evidence
 
 **Works if**: No fee for vendors, at least during heat alerts; A named, paid caretaker cleans and stocks water every day; Open from early-morning to evening trading
 
-**Take care**: A locked or dry block can be counted as delivered while vendors still drink less; Safe access for transgender and disabled vendors needs planning, not assumption
+**Take care**: A locked or dry block can be counted as delivered while vendors still drink less; Safe access for transgender and vendors with disabilities needs planning, not assumption
 
 **Upfront**: Depends on whether an existing block is repaired or a new one built; local costing needed.
 
@@ -509,7 +509,7 @@ How it works, when it fits, and its evidence
 
 **Is that work paid and supported**: Paid when a caretaker is employed; unpaid if left to vendors.
 
-**Who might be left out**: Transgender and disabled vendors if access is not planned; anyone when it is locked during trading.
+**Who might be left out**: Transgender and vendors with disabilities if access is not planned; anyone when it is locked during trading.
 
 **What personal information it needs**: None.
 
@@ -645,7 +645,7 @@ How it works, when it fits, and its evidence
 
 **Vendors' and porters' part**: Vendors and porters say where it would be used.
 
-**Equity and access**: Older, pregnant and disabled vendors and porters gain most from a place to sit.
+**Equity and access**: Older, pregnant and vendors with disabilities and porters gain most from a place to sit.
 
 **Evidence**:
 - **Proposal requiring validation.** No evaluation of market rest points was found in the sources checked.
@@ -750,7 +750,7 @@ A seat for vendors in design, protection for pitches, and alerts with real servi
 
 Field report from markets
 
-**Addresses:** Alerts that are app-only or text-heavy, missing vendors who cannot read them, are deaf, speak another language or have no smartphone, and advice with no service behind it.
+**Addresses:** Alerts that are app-only or text-heavy, missing vendors who cannot read them, have hearing disabilities, speak another language or have no smartphone, and advice with no service behind it.
 
 How it works, when it fits, and its evidence
 
@@ -760,7 +760,7 @@ How it works, when it fits, and its evidence
 
 **Works if**: Every alert names a water point, toilet or cool space that is open; A city or clinic contact acts on what vendors report
 
-**Take care**: 'Stay indoors' advice does not fit people who have to trade to eat; Boards that rely on reading or hearing miss deaf and non-literate vendors unless they use colour and pictures
+**Take care**: 'Stay indoors' advice does not fit people who have to trade to eat; Boards that rely on reading or hearing miss vendors with hearing disabilities and vendors who cannot read unless they use colour and pictures
 
 **Upfront**: Low: weatherproof boards and a messaging group.
 
@@ -899,7 +899,7 @@ What is not known
 - Little measured evidence that sanitation upgrades in Asian markets reduce heat-linked dehydration or urinary problems.
 - Stall-minding rosters, protected queue turns and market crèches are described or proposed, not evaluated.
 - Heat alerts for vendors are documented as set up; their effect on what vendors do, or on illness, is not yet measured.
-- Little is known about heat among deaf, disabled, migrant and transgender vendors in particular.
+- Little is known about heat among vendors with hearing disabilities or other disabilities, migrant vendors and transgender vendors in particular.
 
 Where studies stand cycle by cycle: [the evidence map](https://beattheheat.asia/evidence-map/).
 

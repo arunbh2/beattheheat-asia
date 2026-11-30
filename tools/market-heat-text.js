@@ -66,7 +66,7 @@ const ZONES = [
   { id: "toilets", area: "toilets", short: "Toilet block", t: "Public toilet and menstrual-hygiene block",
     sources: ["A hot, airless block", "Distance from stalls in the sun"],
     time: { peak: "The cost of a walk to a far or paid toilet is highest, and so is the pull to drink less.", edge: "At 06:00 and after 18:00 the block may still be locked, though trading has begun or not yet ended." },
-    who: "Every vendor and porter; women vendors, people who menstruate, pregnant women, older and disabled vendors and transgender vendors most affected by fees, distance, lighting and safety.",
+    who: "Every vendor and porter; women vendors, people who menstruate, pregnant women, older and vendors with disabilities and transgender vendors most affected by fees, distance, lighting and safety.",
     ask: ["Is the toilet open, free, clean and safe for the whole trading day?", "Is there water, soap, a lock and a bin for menstrual waste?", "Do you drink less so you need it less?"],
     measure: ["Days and hours open during trading", "Water, soap and lighting working on a spot check", "How much vendors drink on a hot day"],
     fixes: ["market-toilets", "stall-buddy"], depends: "Who owns and pays for cleaning, and whether opening hours match trading hours." },
@@ -120,7 +120,7 @@ const HEALTH = {
     { id: "body", t: "Menstruation, pregnancy and breastfeeding in open public space", d: "Privacy, clean water, a place to change, sit or feed a baby, and a way to rest without losing a pitch decide whether these are manageable in heat." },
     { id: "care", t: "Childcare and school closures", d: "When heat closes schools, children may come to hot stalls, or a parent, often a mother, loses a day's trade.", claims: ["c-mh-schools"] },
     { id: "tenure", t: "Licences, tenure and eviction during upgrades", d: "Street improvements, shade projects and greening can push informal, migrant, women and transgender vendors off their pitches when their space is not protected first." },
-    { id: "excluded", t: "Vendors left out of warnings and services", d: "Deaf and disabled vendors, migrants, people who do not read the local language and people without smartphones are easily missed by alerts, signs and services." },
+    { id: "excluded", t: "Vendors left out of warnings and services", d: "Vendors with hearing disabilities or other disabilities, migrants, people who do not read the local language and people without smartphones are easily missed by alerts, signs and services." },
     { id: "voice", t: "Who sits on market committees", d: "Women vendors are often absent from the market boards and municipal meetings where shade, toilets and water are decided." }
   ],
   agency: "Protection without eviction or lost turns. Beautification that clears informal stalls, shade that blocks fire lanes or footfall, or a cooling centre that leaves a vendor to abandon goods or a porter to lose a paid load is not protection."
@@ -174,7 +174,7 @@ const RECORDS = [
     how: "Free, maintained, well-lit, separate and wheelchair-accessible toilets with running water, soap, locks and menstrual-waste bins, treated as part of the city's heat plan, inside or beside markets.",
     where: "Open street markets, weekly haats, bus-stand vending zones and wholesale mandis.",
     works: ["No fee for vendors, at least during heat alerts", "A named, paid caretaker cleans and stocks water every day", "Open from early-morning to evening trading"],
-    caution: ["A locked or dry block can be counted as delivered while vendors still drink less", "Safe access for transgender and disabled vendors needs planning, not assumption"],
+    caution: ["A locked or dry block can be counted as delivered while vendors still drink less", "Safe access for transgender and vendors with disabilities needs planning, not assumption"],
     upfront: "Depends on whether an existing block is repaired or a new one built; local costing needed.",
     recurrent: "Caretaker wages, cleaning supplies, water and lighting.",
     owners: "City and local governments, water and sanitation authorities, and market committees with women vendors' oversight.",
@@ -184,7 +184,7 @@ const RECORDS = [
     gap: "A study links poor toilets at work to genitourinary problems among women workers; no evaluation of a market toilet upgrade on heat illness was found in the sources checked.",
     measure: "Days and hours the block is open, clean and watered during trading; how much vendors drink; reported genitourinary and heat symptoms.",
     pair: ["water-point", "stall-buddy"],
-    use: { access: "Every vendor, porter and shopper, whatever their licence status.", cost: "Free to use, at least for vendors; any fee falls hardest on the lowest earners.", work: "Daily cleaning and restocking.", paid: "Paid when a caretaker is employed; unpaid if left to vendors.", excluded: "Transgender and disabled vendors if access is not planned; anyone when it is locked during trading.", info: "None.", shape: "Through vendor associations and women vendors on the market committee.", accountable: "The city or utility that owns the block, and the market committee.", check: "Whether it is open, clean and watered through the whole trading day." } }),
+    use: { access: "Every vendor, porter and shopper, whatever their licence status.", cost: "Free to use, at least for vendors; any fee falls hardest on the lowest earners.", work: "Daily cleaning and restocking.", paid: "Paid when a caretaker is employed; unpaid if left to vendors.", excluded: "Transgender and vendors with disabilities if access is not planned; anyone when it is locked during trading.", info: "None.", shape: "Through vendor associations and women vendors on the market committee.", accountable: "The city or utility that owns the block, and the market committee.", check: "Whether it is open, clean and watered through the whole trading day." } }),
   R({ id: "water-point", fam: "B", t: "Free drinking-water point within a short walk of every row",
     addresses: "Vendors leaving their stalls, or spending their earnings, to drink.",
     how: "A tap stand, refill point or cooler topped up through the day, close to where people trade, in shade so the water stays cool.",
@@ -227,7 +227,7 @@ const RECORDS = [
     recurrent: "Cleaning and upkeep.",
     owners: "Market committees and city governments.",
     voice: "Vendors and porters say where it would be used.",
-    equity: "Older, pregnant and disabled vendors and porters gain most from a place to sit.",
+    equity: "Older, pregnant and vendors with disabilities and porters gain most from a place to sit.",
     ev: [],
     gap: "No evaluation of market rest points was found in the sources checked.",
     measure: "Use of the rest point on hot afternoons; breaks taken by porters.",
@@ -266,11 +266,11 @@ const RECORDS = [
     pair: ["shaded-rest"] }),
   // F. governance
   R({ id: "market-messengers", fam: "F", t: "Two-way market heat boards and trusted vendor messengers",
-    addresses: "Alerts that are app-only or text-heavy, missing vendors who cannot read them, are deaf, speak another language or have no smartphone, and advice with no service behind it.",
+    addresses: "Alerts that are app-only or text-heavy, missing vendors who cannot read them, have hearing disabilities, speak another language or have no smartphone, and advice with no service behind it.",
     how: "Colour-coded heat boards at market entrances and on carts, with voice-note alerts in local languages sent to elected vendor leaders, who pass them along the row and report back missing water, broken fans or emergencies.",
     where: "Any open market, labour chowk or multilingual mandi.",
     works: ["Every alert names a water point, toilet or cool space that is open", "A city or clinic contact acts on what vendors report"],
-    caution: ["'Stay indoors' advice does not fit people who have to trade to eat", "Boards that rely on reading or hearing miss deaf and non-literate vendors unless they use colour and pictures"],
+    caution: ["'Stay indoors' advice does not fit people who have to trade to eat", "Boards that rely on reading or hearing miss vendors with hearing disabilities and vendors who cannot read unless they use colour and pictures"],
     upfront: "Low: weatherproof boards and a messaging group.",
     recurrent: "Phone credit or small stipends for messengers on alert days, and the city's follow-through.",
     owners: "Weather services, vendor unions, community groups and municipal heat cells.",
@@ -347,7 +347,7 @@ const GAPS = [
   "Little measured evidence that sanitation upgrades in Asian markets reduce heat-linked dehydration or urinary problems.",
   "Stall-minding rosters, protected queue turns and market crèches are described or proposed, not evaluated.",
   "Heat alerts for vendors are documented as set up; their effect on what vendors do, or on illness, is not yet measured.",
-  "Little is known about heat among deaf, disabled, migrant and transgender vendors in particular."
+  "Little is known about heat among vendors with hearing disabilities or other disabilities, migrant vendors and transgender vendors in particular."
 ];
 
 const WORKSHEET = {
@@ -360,7 +360,7 @@ const WORKSHEET = {
     { t: "Toilets and hygiene", q: "Are clean, safe, lit toilets open and free through all trading hours, with water, locks and menstrual-waste bins? Do vendors drink less to avoid them?" },
     { t: "Stall-minding and queues", q: "Can a vendor alone leave the stall for 15 minutes without losing goods? Can a porter rest without losing a paid load?" },
     { t: "Stock, ice and income", q: "What spoils fastest by midday? Has the price of ice risen? Which vendors lose most when footfall drops?" },
-    { t: "Children and access", q: "Are children sitting at hot stalls? Can deaf, disabled, migrant and transgender vendors reach warnings, water and rest safely?" }
+    { t: "Children and access", q: "Are children sitting at hot stalls? Can vendors with hearing disabilities or other disabilities, migrant vendors and transgender vendors reach warnings, water and rest safely?" }
   ],
   protect: ["No eviction or pitch loss: licensed and unlicensed vendors have their space guaranteed before any shade, tree planting or street work begins", "No unpaid burden: upkeep (water, toilet cleaning, child care) is paid work, not left to women vendors for free", "Ready before the heat: shade anchors, taps and boards are checked before the season starts", "Two-way alerts: every heat alert names an open water point, rest space and clinic contact, and who fixes them when they break"],
   steps: ["Action we want to try", "Who in the market leads", "Who else needs to agree or help pay", "How we will check it worked"],

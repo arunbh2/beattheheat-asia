@@ -201,7 +201,7 @@ For India, the health ministry and UNFPA India published guidance on heat and pr
 
 **Watch:** [Older people and heat (0:42)](https://beattheheat.asia/media/glossary/olderheat.mp4), [Heat check-ins (0:37)](https://beattheheat.asia/media/glossary/checkins.mp4), [Sleep in the heat (0:36)](https://beattheheat.asia/media/glossary/sleepheat.mp4). Or [live through a hot night](https://beattheheat.asia/a-night-in-the-heat/).
 
-## People with disabilities or long-term illness
+## Persons with disabilities or long-term illness
 
 **Exposed to:** Some conditions and common medicines, such as diuretics, interfere with the body’s cooling. Heart, kidney and lung disease and diabetes raise the danger, and heat worsens many mental health conditions.
 
@@ -209,7 +209,7 @@ For India, the health ministry and UNFPA India published guidance on heat and pr
 
 Heat can worsen underlying illness, including heart disease, diabetes, asthma and mental health conditions. [WHO, 2026: Heat and health, fact sheet](https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health)
 
-In interviews across three Bangladesh locations in 2025, people with disabilities described heat making it harder to move about and to get care, and leaning on family for help. [International Journal of Disaster Risk Science, 2026](https://link.springer.com/article/10.1007/s13753-026-00778-y)
+In interviews across three Bangladesh locations in 2025, persons with disabilities described heat making it harder to move about and to get care, and leaning on family for help. [International Journal of Disaster Risk Science, 2026](https://link.springer.com/article/10.1007/s13753-026-00778-y)
 
 Among 272 people with chronic kidney disease at a Sri Lankan hospital in 2019, the median monthly cost of haemodialysis care was LKR 38,540, including income lost by patients and carers. The study did not look at heat. [Rathnayake et al., BMC Health Services Research, 2026](https://link.springer.com/article/10.1186/s12913-026-15146-1)
 

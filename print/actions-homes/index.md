@@ -70,7 +70,7 @@ Evidence: source 3 below.
 Evidence: source 4 below.
 
 **Check on people alone through hot nights** Measured in a study
-**What to do:** Neighbours, health workers or volunteers call or visit older, ill and disabled people who live alone, day and night, during alerts.
+**What to do:** Neighbours, health workers or volunteers call or visit older persons, people who are ill and persons with disabilities who live alone, day and night, during alerts.
 
 **Who acts:** Community and civil society groups, Health authorities, City and local governments
 

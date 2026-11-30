@@ -13608,8 +13608,8 @@
   "changed": "2026-11-15"
  },
  "/brand/": {
-  "hash": "21020610ab848869",
-  "changed": "2026-11-29"
+  "hash": "e45bdf0366f17a53",
+  "changed": "2026-11-30"
  },
  "/briefs/": {
   "hash": "bda291fed3d1631c",
@@ -13620,15 +13620,15 @@
   "changed": "2026-11-07"
  },
  "/briefs/heat-ready-social-security/": {
-  "hash": "06d7bf5ae037e35d",
-  "changed": "2026-11-15"
+  "hash": "1e7256e6c43fa686",
+  "changed": "2026-11-30"
  },
  "/build/": {
   "hash": "01880e0755477fe1",
   "changed": "2026-11-16"
  },
  "/care-through-heat/": {
-  "hash": "c128b7d877889e77",
+  "hash": "89438c647af4eeba",
   "changed": "2026-11-30"
  },
  "/cite/": {
@@ -13656,8 +13656,8 @@
   "changed": "2026-11-29"
  },
  "/cities/bengaluru/who-is-doing-what/": {
-  "hash": "abccbdb49169143d",
-  "changed": "2026-11-28"
+  "hash": "8f5b91f35e997bb5",
+  "changed": "2026-11-30"
  },
  "/cities/bhubaneswar/": {
   "hash": "7ee7dbf37b66c7a3",
@@ -13756,8 +13756,8 @@
   "changed": "2026-11-26"
  },
  "/cities/quezoncity/": {
-  "hash": "b875d06354215859",
-  "changed": "2026-11-26"
+  "hash": "55ac56633aa95106",
+  "changed": "2026-11-30"
  },
  "/cities/singapore/": {
   "hash": "86441c0340e41a47",
@@ -13768,8 +13768,8 @@
   "changed": "2026-11-29"
  },
  "/cooling-options/": {
-  "hash": "ca629c3f1886dbbf",
-  "changed": "2026-11-29"
+  "hash": "9b5cd5e8dc9ce8c4",
+  "changed": "2026-11-30"
  },
  "/corrections/": {
   "hash": "d65cc0c273912c1c",
@@ -13812,15 +13812,15 @@
   "changed": "2026-11-29"
  },
  "/el-nino-and-cities/": {
-  "hash": "5ad221fddcac42cd",
-  "changed": "2026-11-26"
+  "hash": "fd411364bb00224e",
+  "changed": "2026-11-30"
  },
  "/el-nino/": {
-  "hash": "6e13ed4a95198eb4",
-  "changed": "2026-11-26"
+  "hash": "c193f99e10f6bb60",
+  "changed": "2026-11-30"
  },
  "/evidence-map/": {
-  "hash": "6a278074555c48c2",
+  "hash": "091e90dc051262f5",
   "changed": "2026-11-30"
  },
  "/evidence/": {
@@ -13840,7 +13840,7 @@
   "changed": "2026-11-26"
  },
  "/for-ai/": {
-  "hash": "84694d9f368cd796",
+  "hash": "cbef6b9052e7627a",
   "changed": "2026-11-30"
  },
  "/fund/": {
@@ -13852,7 +13852,7 @@
   "changed": "2026-11-29"
  },
  "/growing/": {
-  "hash": "60ab2597418819a9",
+  "hash": "e3ae1732d1165fd3",
   "changed": "2026-11-30"
  },
  "/guide/": {
@@ -13860,11 +13860,11 @@
   "changed": "2026-11-26"
  },
  "/heat-and-disability/": {
-  "hash": "ef531ceb89ead070",
+  "hash": "0cd195c5f8aeb4e5",
   "changed": "2026-11-30"
  },
  "/heat-and-disability/check/": {
-  "hash": "b3fcddbcae60e7db",
+  "hash": "36c032afcac4b5c4",
   "changed": "2026-11-30"
  },
  "/heat-assembly/": {
@@ -13872,24 +13872,24 @@
   "changed": "2026-11-29"
  },
  "/heat-economy/": {
-  "hash": "fd9075918966e8d6",
-  "changed": "2026-11-29"
+  "hash": "34e18435479a6fb0",
+  "changed": "2026-11-30"
  },
  "/heat-economy/businesses/": {
-  "hash": "7737a1eece036f6e",
-  "changed": "2026-11-29"
+  "hash": "8fe0fc8643d7f789",
+  "changed": "2026-11-30"
  },
  "/heat-economy/conditions/": {
-  "hash": "fe4594a66a092334",
-  "changed": "2026-11-29"
+  "hash": "0ce2e4bc658efdcf",
+  "changed": "2026-11-30"
  },
  "/heat-economy/flows/": {
-  "hash": "fd3873329c93638f",
-  "changed": "2026-11-29"
+  "hash": "aa25fad86037c9b1",
+  "changed": "2026-11-30"
  },
  "/heat-economy/money/": {
-  "hash": "9180276dcc985f3a",
-  "changed": "2026-11-29"
+  "hash": "ec12cd210e58df82",
+  "changed": "2026-11-30"
  },
  "/heat-economy/money/careers/": {
   "hash": "61da353f59ab347d",
@@ -13900,8 +13900,8 @@
   "changed": "2026-11-30"
  },
  "/heat-economy/opportunities/": {
-  "hash": "d445e02409fc184a",
-  "changed": "2026-11-29"
+  "hash": "81bde2272bc1f8c0",
+  "changed": "2026-11-30"
  },
  "/heat-economy/where-costs-land/": {
   "hash": "26222d9d0198786d",
@@ -13920,12 +13920,12 @@
   "changed": "2026-11-30"
  },
  "/heat-health-and-equity/": {
-  "hash": "2b9b654ba7960d3f",
+  "hash": "9e3e09147c6a7bc4",
   "changed": "2026-11-30"
  },
  "/heat-network/": {
-  "hash": "4842114c936fc35d",
-  "changed": "2026-11-29"
+  "hash": "4b1aba66bf702fc8",
+  "changed": "2026-11-30"
  },
  "/heat-tools/": {
   "hash": "f31c4175f95cf6f5",
@@ -14068,16 +14068,16 @@
   "changed": "2026-11-30"
  },
  "/how-heat-became-visible/": {
-  "hash": "416b6b10abc6ea04",
-  "changed": "2026-11-06"
+  "hash": "7e676883564528a5",
+  "changed": "2026-11-30"
  },
  "/how-heat-is-reported/": {
   "hash": "9131785edb24837b",
   "changed": "2026-11-26"
  },
  "/intersections/": {
-  "hash": "2d222df3304f5eb8",
-  "changed": "2026-11-28"
+  "hash": "980eb07c4c1858b7",
+  "changed": "2026-11-30"
  },
  "/join/": {
   "hash": "150465899076b4c9",
@@ -14544,16 +14544,16 @@
   "changed": "2026-11-30"
  },
  "/loops/": {
-  "hash": "56613217d5f39a88",
-  "changed": "2026-11-26"
+  "hash": "e6d47d302548f6e7",
+  "changed": "2026-11-30"
  },
  "/market-heat/": {
-  "hash": "092d01dd065aaf2c",
-  "changed": "2026-11-28"
+  "hash": "43d37521eaeced80",
+  "changed": "2026-11-30"
  },
  "/market-heat/worksheet/": {
-  "hash": "3088a11f60b89a9a",
-  "changed": "2026-10-01"
+  "hash": "9c04ebba32f8c5e0",
+  "changed": "2026-11-30"
  },
  "/news/": {
   "hash": "09af98243a415b6c",
@@ -14760,8 +14760,8 @@
   "changed": "2026-11-29"
  },
  "/practical-actions/": {
-  "hash": "529e9f705477e662",
-  "changed": "2026-11-29"
+  "hash": "630604a5e8b85d8f",
+  "changed": "2026-11-30"
  },
  "/practical/": {
   "hash": "aa2e75dc265fb5c9",
@@ -14776,11 +14776,11 @@
   "changed": "2026-11-30"
  },
  "/print/actions-homes/": {
-  "hash": "6bf4bc45bd385be0",
+  "hash": "eb74007a46470f25",
   "changed": "2026-11-30"
  },
  "/print/actions-neighbourhoods/": {
-  "hash": "49b99feaff53000c",
+  "hash": "aea0fdfe813775b0",
   "changed": "2026-11-30"
  },
  "/print/actions-schools/": {
@@ -14876,7 +14876,7 @@
   "changed": "2026-11-30"
  },
  "/print/city-quezoncity/": {
-  "hash": "12b700f16a506851",
+  "hash": "0ae1146143584ff4",
   "changed": "2026-11-30"
  },
  "/print/city-singapore/": {
@@ -14892,35 +14892,35 @@
   "changed": "2026-11-30"
  },
  "/print/cooling-dry/": {
-  "hash": "b813f135f610bad9",
+  "hash": "753c5b19488fb133",
   "changed": "2026-11-30"
  },
  "/print/cooling-flood/": {
-  "hash": "0744e9ab07550ce3",
+  "hash": "6c4020b9c6c5b33e",
   "changed": "2026-11-30"
  },
  "/print/cooling-homes/": {
-  "hash": "149bbeb9e743f3ce",
+  "hash": "3f18eba3bce05f9d",
   "changed": "2026-11-30"
  },
  "/print/cooling-markets/": {
-  "hash": "6756519e317e5480",
+  "hash": "47d9517c61460bda",
   "changed": "2026-11-30"
  },
  "/print/cooling-schools/": {
-  "hash": "d7c636a8547ead58",
+  "hash": "32c4e356f1911869",
   "changed": "2026-11-30"
  },
  "/print/cooling-system/": {
-  "hash": "d011ea4dfb7123cd",
+  "hash": "2126cce8f03ccfcc",
   "changed": "2026-11-30"
  },
  "/print/cooling-waiting/": {
-  "hash": "40840716c5545480",
+  "hash": "cc713909802a52a5",
   "changed": "2026-11-30"
  },
  "/print/cooling-work/": {
-  "hash": "55ed1fc37325ccbf",
+  "hash": "0b92c1dc2d8f2777",
   "changed": "2026-11-30"
  },
  "/print/dry-and-humid-heat/": {
@@ -14972,7 +14972,7 @@
   "changed": "2026-11-30"
  },
  "/rest-without-losing-income/": {
-  "hash": "f6d6f2087213df41",
+  "hash": "0571bd114ad03164",
   "changed": "2026-11-30"
  },
  "/shared-heat/": {
@@ -14988,20 +14988,20 @@
   "changed": "2026-11-28"
  },
  "/social-protection/": {
-  "hash": "e98f3467dfa14b44",
-  "changed": "2026-11-15"
+  "hash": "ca9216e510189631",
+  "changed": "2026-11-30"
  },
  "/solutions/": {
   "hash": "bd185572a7b5f2dc",
   "changed": "2026-11-30"
  },
  "/sources/": {
-  "hash": "e653ec6fd78ba4f1",
-  "changed": "2026-11-28"
+  "hash": "0a206b7ae0e955e0",
+  "changed": "2026-11-30"
  },
  "/the-web/": {
-  "hash": "c17a51f439075de3",
-  "changed": "2026-11-26"
+  "hash": "368ba1e55ebaeb72",
+  "changed": "2026-11-30"
  },
  "/together/": {
   "hash": "75f693b786ade955",
@@ -15036,7 +15036,7 @@
   "changed": "2026-11-19"
  },
  "/who-is-at-risk/": {
-  "hash": "5ed3c8cd34316e5c",
+  "hash": "15b0c640a11180c0",
   "changed": "2026-11-30"
  },
  "/worked-plans/": {

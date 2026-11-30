@@ -1,7 +1,7 @@
 ---
 title: "Intersections: same heat, different lives"
 url: https://beattheheat.asia/intersections/
-updated: 2026-11-28
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -38,7 +38,7 @@ Eight people live on one street. A heatwave is coming. You can put three protect
 
 - **A pregnant garment worker on night shifts, new to the city**Has a close friend on the same shift.
 
-- **A street vendor who is deaf**Reads fast, and is in the vendors’ phone group.
+- **A street vendor with a hearing disability**Reads fast, and is in the vendors’ phone group.
 
 - **A girl of fourteen who looks after her younger brothers**Her school has started a heat club.
 

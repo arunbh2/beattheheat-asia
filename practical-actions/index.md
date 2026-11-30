@@ -1,7 +1,7 @@
 ---
 title: "Practical actions against extreme heat, by setting | Common Shade"
 url: https://beattheheat.asia/practical-actions/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -292,8 +292,8 @@ Evidence: Measured in a study · Over years
 
 Evidence: Measured in a study · During the heat
 
-- **What to do:** Neighbours, health workers or volunteers call or visit older, ill and disabled people who live alone, day and night, during alerts.
-- **Who it protects:** Older people, people with disabilities or long-term illness, people living alone.
+- **What to do:** Neighbours, health workers or volunteers call or visit older persons, people who are ill and persons with disabilities who live alone, day and night, during alerts.
+- **Who it protects:** Older people, persons with disabilities or long-term illness, people living alone.
 - **Where it suits:** Any neighbourhood with a list of who lives alone.
 - **Who acts:** Community and civil society groups, Health authorities, City and local governments
 - **Running and upkeep:** A list kept up to date, and volunteers’ or health workers’ time during alerts.
@@ -450,13 +450,13 @@ Evidence: Measured in a study · Before the season
 Evidence: Measured in a study · Before the season
 
 - **What to do:** Shade, a bench, drinking water and the heat alert on a board, at bus stops, ration shops and other queues.
-- **Who it protects:** Commuters, older and disabled people, carers with children.
+- **Who it protects:** Commuters, older persons and persons with disabilities, carers with children.
 - **Where it suits:** Busy stops and queues with no shade.
 - **Who acts:** City and local governments, Community and civil society groups
 - **Running and upkeep:** Refilling the water, and keeping access clear for wheelchairs.
 - **Evidence:** Measuring how hot people feel on summer days, researchers found shade from buildings cooled most by day, then trees, then light structures such as sails. [Middel et al., 50 Grades of Shade, Bulletin of the American Meteorological Society](https://par.nsf.gov/biblio/10230332-grades-shade)
 - **What could stop it:** Counting shelters built instead of people protected.
-- **Works only if:** It is where people actually wait; Older and disabled people can reach it.
+- **Works only if:** It is where people actually wait; Older persons and persons with disabilities can reach it.
 
 ### Cooling centres people can actually use
 

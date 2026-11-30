@@ -21,7 +21,7 @@ Not only what reduces heat exposure, but who can use that protection, what makes
 
 - [Who provides care when services are disrupted?Childcare, eldercare, disability support, clinics](https://beattheheat.asia/care-through-heat/)
 
-- [What has to be true for a disabled person to get through a heat wave?Warnings, cool places, power, devices, care and who can change each](https://beattheheat.asia/heat-and-disability/)
+- [What has to be true for a person with a disability to get through a heat wave?Warnings, cool places, power, devices, care and who can change each](https://beattheheat.asia/heat-and-disability/)
 
 - [Can I reach and use water, cooling or healthcare?Water, toilets, journeys and access](https://beattheheat.asia/rest-without-losing-income/#water-toilets)
 
@@ -121,7 +121,7 @@ Who and where (10)
 
 **Migrant workers**: People working away from where they are from, within or across borders.
 
-**Paid and unpaid caregivers**: People who care for children, older or disabled people, paid or unpaid.
+**Paid and unpaid caregivers**: People who care for children, older persons or persons with disabilities, paid or unpaid.
 
 **People facing gender-related exclusion**: Women, transgender and gender-diverse people where gender shapes access, safety or control.
 

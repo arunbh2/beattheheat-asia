@@ -43,7 +43,7 @@ module.exports = {
       ["g6-check-wages", "Can workers stop to rest without losing pay or their job?", "Equipment helps only if rest is paid and safe to take, including for contract workers."],
       ["g6-check-rent", "Could it push up rents or move residents and vendors out?", "Involve tenants and vendors early, and agree protections in writing."],
       ["g6-check-gender", "Does it add unpaid work, often for women?", "Pay for upkeep roles, and check opening hours, safety and toilets."],
-      ["g6-check-disability", "Can older and disabled people reach it, use it and have a say?", "Check access, transport, communication and help on site, with them."],
+      ["g6-check-disability", "Can older persons and persons with disabilities reach it, use it and have a say?", "Check access, transport, communication and help on site, with them."],
       ["g6-check-privacy", "Who sees people’s health, location or repayment data?", "Collect only what is needed, and keep a way to use the service without sharing data."]]],
     ["Who keeps it working?", [
       ["g6-check-maintenance", "Who looks after it after the pilot, and with what budget?", "Name the owner, the repair plan and who pays each year."],
@@ -75,7 +75,7 @@ module.exports = {
     schools: ["Buy together for safe classrooms, drinking water, shade and equipment that can be maintained.", "Keep children learning and safe when schools change hours or close."],
     insurers: ["Keep loans, public help and insurance clearly separate, and protect borrowers.", "Be open about payout triggers, timing, data use and what subsidies really cover."],
     funders: ["Fund preparation, local skills, evidence and public access, as well as projects that can repay.", "Link support to fair delivery and a real upkeep plan, and be open about terms."],
-    community: ["Make sure tenants, women, migrants, older and disabled people help design services.", "Run trusted outreach and feedback, and paid maintenance where the community chooses it."],
+    community: ["Make sure tenants, women, migrants, older persons and persons with disabilities help design services.", "Run trusted outreach and feedback, and paid maintenance where the community chooses it."],
     intl: ["Share guidance, technical help and lessons across countries, adapted to each place.", "Support open evidence and trained servicing, without assuming one standard fits everywhere."]
   },
 

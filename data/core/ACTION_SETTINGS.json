@@ -509,8 +509,8 @@
         "status": "measured",
         "horizon": "during",
         "title": "Check on people alone through hot nights",
-        "what": "Neighbours, health workers or volunteers call or visit older, ill and disabled people who live alone, day and night, during alerts.",
-        "protects": "Older people, people with disabilities or long-term illness, people living alone.",
+        "what": "Neighbours, health workers or volunteers call or visit older persons, people who are ill and persons with disabilities who live alone, day and night, during alerts.",
+        "protects": "Older people, persons with disabilities or long-term illness, people living alone.",
         "suits": "Any neighbourhood with a list of who lives alone.",
         "who": ["community","health","city"],
         "running": "A list kept up to date, and volunteers’ or health workers’ time during alerts.",
@@ -786,7 +786,7 @@
         "horizon": "before",
         "title": "Cool waiting points",
         "what": "Shade, a bench, drinking water and the heat alert on a board, at bus stops, ration shops and other queues.",
-        "protects": "Commuters, older and disabled people, carers with children.",
+        "protects": "Commuters, older persons and persons with disabilities, carers with children.",
         "suits": "Busy stops and queues with no shade.",
         "who": ["city","community"],
         "running": "Refilling the water, and keeping access clear for wheelchairs.",
@@ -799,7 +799,7 @@
           }
         },
         "stops": "Counting shelters built instead of people protected.",
-        "worksIf": ["It is where people actually wait","Older and disabled people can reach it"],
+        "worksIf": ["It is where people actually wait","Older persons and persons with disabilities can reach it"],
         "lever": "coolingcentres"
       },
       {
