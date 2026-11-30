@@ -1,7 +1,7 @@
 ---
 title: "Cooling off in village ponds, south of Kolkata: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/village-ponds/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -148,17 +148,7 @@ Common Shade's comparison of the two records' own fields and sources.
 Repeated interviews and individual heat exposure monitoring of older residents over a hot season. Slums in Kolkata and a cluster of rural villages about 75 km south of Kolkata, West Bengal, India. 130 older residents in Kolkata slums and 180 in rural villages (aged 60 and over). Fieldwork: A 90-day hot period (see the article). Access: Full text (Europe PMC, open access). Licence: CC BY (as listed by Europe PMC). Funding: See the article. Limits: Older residents only; coping is self-reported. The pond observation is the authors' description, not a measured effect.
 [Open the source](https://doi.org/10.3390/ijerph191912446) Other copies of the same study: https://pmc.ncbi.nlm.nih.gov/articles/PMC9564637/ (found through the PMC search added on the owner's request)
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 28 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

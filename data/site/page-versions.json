@@ -13820,7 +13820,7 @@
   "changed": "2026-11-26"
  },
  "/evidence-map/": {
-  "hash": "41675b9f62d9b69f",
+  "hash": "6a278074555c48c2",
   "changed": "2026-11-30"
  },
  "/evidence/": {
@@ -13852,7 +13852,7 @@
   "changed": "2026-11-29"
  },
  "/growing/": {
-  "hash": "6c47df46ffb6495d",
+  "hash": "60ab2597418819a9",
   "changed": "2026-11-30"
  },
  "/guide/": {
@@ -13860,7 +13860,7 @@
   "changed": "2026-11-26"
  },
  "/heat-and-disability/": {
-  "hash": "62fce667922c6704",
+  "hash": "ef531ceb89ead070",
   "changed": "2026-11-30"
  },
  "/heat-and-disability/check/": {
@@ -13904,8 +13904,8 @@
   "changed": "2026-11-29"
  },
  "/heat-economy/where-costs-land/": {
-  "hash": "68ce57845e3a07e4",
-  "changed": "2026-11-29"
+  "hash": "26222d9d0198786d",
+  "changed": "2026-11-30"
  },
  "/heat-economy/who-keeps-it-running/": {
   "hash": "2062f505706a0b7f",
@@ -13916,8 +13916,8 @@
   "changed": "2026-11-29"
  },
  "/heat-futures/": {
-  "hash": "cbc6363a0db1dac7",
-  "changed": "2026-11-29"
+  "hash": "065abd2dbfa0aa19",
+  "changed": "2026-11-30"
  },
  "/heat-health-and-equity/": {
   "hash": "2b9b654ba7960d3f",
@@ -14092,52 +14092,52 @@
   "changed": "2026-11-29"
  },
  "/living-knowledge/": {
-  "hash": "bce92c1fbba772c3",
-  "changed": "2026-11-29"
+  "hash": "518992bb5de1e74b",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/air-well-terrace/": {
-  "hash": "1cff613603dcb835",
-  "changed": "2026-11-29"
+  "hash": "73ffd112d4c90c2e",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/bahay-kubo-strategies/": {
-  "hash": "458c177afef9a084",
-  "changed": "2026-10-01"
+  "hash": "8dfda2c28fc9d16e",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/banco-roofs-burkina/": {
-  "hash": "9294ef0921ff1f11",
-  "changed": "2026-10-01"
+  "hash": "75978fdcb110ac6c",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/bawku-food-cloth/": {
-  "hash": "cca3fd08f0c81fcc",
-  "changed": "2026-10-01"
+  "hash": "83ffdc6f9d71dc23",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/brickfield-rest/": {
-  "hash": "d1e798c3ca39e50e",
-  "changed": "2026-11-29"
+  "hash": "7455383cd3b399b3",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/buffalo-sprinkling/": {
-  "hash": "89831fd60de1991c",
-  "changed": "2026-10-01"
+  "hash": "313305abe8744621",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/bugis-raised-houses/": {
-  "hash": "7a29c52f1c95cb47",
-  "changed": "2026-10-01"
+  "hash": "cb2dbe8ff5fa9a32",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/central-vn-heat-info/": {
-  "hash": "371dcd2276c7522e",
-  "changed": "2026-10-01"
+  "hash": "7589905ff9deab3c",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/chalivendram/": {
-  "hash": "deb8d4167155dd8d",
-  "changed": "2026-11-29"
+  "hash": "c81d0986a98e3a23",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/churu/": {
   "hash": "04cc4621b6795932",
   "changed": "2026-11-29"
  },
  "/living-knowledge/colombo-lightwells-privacy/": {
-  "hash": "f76674a66065a6bd",
-  "changed": "2026-10-01"
+  "hash": "b7b9618c6c195e08",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/compare/": {
   "hash": "7b026dd02979ef12",
@@ -14148,36 +14148,36 @@
   "changed": "2026-11-29"
  },
  "/living-knowledge/cooking-timing/": {
-  "hash": "5209ce81e45c773a",
-  "changed": "2026-11-29"
+  "hash": "4bdc6a93d081c058",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/cool-roof-views-africa/": {
-  "hash": "1ff997d8cd00df67",
-  "changed": "2026-10-01"
+  "hash": "23602a3646d1a0ba",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/courtyards-lanes/": {
-  "hash": "6d264a0b3fb3de90",
-  "changed": "2026-11-29"
+  "hash": "80d9d04c0ccd36da",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/coverage/": {
   "hash": "55e68ad2b9182218",
   "changed": "2026-11-29"
  },
  "/living-knowledge/delga-shadow-to-shadow/": {
-  "hash": "820086cfe4c8d758",
-  "changed": "2026-10-01"
+  "hash": "94004674defa3c29",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/double-height-mud-house/": {
-  "hash": "b12f6ed43c5f702d",
-  "changed": "2026-11-29"
+  "hash": "ad5b5d6d26774074",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/egypt-malqaf/": {
-  "hash": "5796ca4b82131e3d",
-  "changed": "2026-10-01"
+  "hash": "512dd03ebd8a7560",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/faisalabad-rooftop-nights/": {
-  "hash": "9d36f3297dc5bf82",
-  "changed": "2026-10-01"
+  "hash": "743d55eb41a27b59",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/family/animal-shelter/": {
   "hash": "99c0273ee4da6b22",
@@ -14252,296 +14252,296 @@
   "changed": "2026-11-29"
  },
  "/living-knowledge/floor-wetting/": {
-  "hash": "b2d9fa3eee58300f",
-  "changed": "2026-11-29"
+  "hash": "bc1f7dd577ba2bf5",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/for/builders/": {
-  "hash": "1ae7c2a3e03c8158",
-  "changed": "2026-11-29"
+  "hash": "a12a5ddb1ea8c1f9",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/for/community/": {
-  "hash": "0a63eea94077e2ae",
-  "changed": "2026-11-29"
+  "hash": "8cab89f0986961c7",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/for/employers/": {
-  "hash": "1c2e3a1f3dffe784",
-  "changed": "2026-11-29"
+  "hash": "fd5531f5a7fea0e6",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/for/funders/": {
-  "hash": "7e834323df12cb22",
-  "changed": "2026-11-29"
+  "hash": "d69c4697839eee9a",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/for/health/": {
-  "hash": "40c35d74defd5881",
-  "changed": "2026-11-29"
+  "hash": "d36f52727fdd7d9c",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/for/local/": {
-  "hash": "9aab451699d74eab",
-  "changed": "2026-11-29"
+  "hash": "33aa14978c15e234",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/for/research/": {
-  "hash": "061e3967cb5159da",
-  "changed": "2026-11-29"
+  "hash": "9d5b111114b1f0d7",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/for/schools/": {
-  "hash": "2bfa398cb300b205",
-  "changed": "2026-11-29"
+  "hash": "92d59c519e987eb1",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/for/state/": {
-  "hash": "e7b34602a0f002ba",
-  "changed": "2026-11-29"
+  "hash": "2f4b80034010c55e",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/gambia-farm-shade/": {
-  "hash": "45665d00aeb874fd",
-  "changed": "2026-10-01"
+  "hash": "6c883a0ff55ade4f",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/garment-line-water/": {
-  "hash": "29b09c1750f68015",
-  "changed": "2026-10-01"
+  "hash": "b69e55d3438e00e4",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/hoian-alleys-houses/": {
-  "hash": "688f2e76e6812ccb",
-  "changed": "2026-10-01"
+  "hash": "807f906471345015",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/home-remedies/": {
-  "hash": "b5eeba26f607d003",
-  "changed": "2026-11-29"
+  "hash": "3a4ca6ef6b3cc4a0",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/homestead-shade-chakaria/": {
-  "hash": "6d188d844425224e",
-  "changed": "2026-10-01"
+  "hash": "34b0ef1adf83c764",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/infant-feeding-heat/": {
-  "hash": "1749de520500ae7d",
-  "changed": "2026-11-29"
+  "hash": "cdf8e0fa593f37a5",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/injera-bakers-rest/": {
-  "hash": "836d4714f88733c4",
-  "changed": "2026-10-01"
+  "hash": "d98dd81d5f7e45b6",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/isabela-campus/": {
-  "hash": "b36c2d3aaa5574b3",
-  "changed": "2026-10-01"
+  "hash": "dcfe2fb48816bdfd",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/jaffna-courtyard/": {
-  "hash": "295a1153cf4c276f",
-  "changed": "2026-11-29"
+  "hash": "ecca9df2d23b909f",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/joglo-roof-openings/": {
-  "hash": "980cec1f4c25c164",
-  "changed": "2026-10-01"
+  "hash": "0ec6afe940440e49",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/karachi-lemonade-lassi/": {
-  "hash": "b46453d20c766791",
-  "changed": "2026-10-01"
+  "hash": "6d5d56e888b7351a",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/khmer-eaves-roofs/": {
-  "hash": "eb401bb2f8912fef",
-  "changed": "2026-10-01"
+  "hash": "da331319b0d3ea0d",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/kilifi-mothers-shade/": {
-  "hash": "11d3bc7bcd1101a1",
-  "changed": "2026-10-01"
+  "hash": "5301715622b02c29",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/kiln-clothing/": {
-  "hash": "fc5574c2189247c7",
-  "changed": "2026-10-01"
+  "hash": "c3d3d2ffebc50ae3",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/kutcha-roofs/": {
-  "hash": "c4bfa8bf0f1bcd33",
-  "changed": "2026-11-29"
+  "hash": "0f53cb2323295391",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/lime-coating/": {
-  "hash": "3f6f409b0ead0e7c",
-  "changed": "2026-11-29"
+  "hash": "f8bbb6db8729128b",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/livestock-pot-water/": {
-  "hash": "4cec5498f72b4426",
-  "changed": "2026-11-29"
+  "hash": "97e6e3a82af490fe",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/livestock-sheds/": {
-  "hash": "02361e543f4ba885",
-  "changed": "2026-11-29"
+  "hash": "36d37dfe70ec217f",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/lk-dryzone-water/": {
-  "hash": "c1b9463345232af6",
-  "changed": "2026-10-01"
+  "hash": "7dfee9181ec07afb",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/loose-cotton-clothing/": {
-  "hash": "7eb7e3fb2ef058fc",
-  "changed": "2026-11-29"
+  "hash": "9d421ab6069dba02",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/makassar-fans-nights/": {
-  "hash": "59a06391c00f5962",
-  "changed": "2026-10-01"
+  "hash": "ec98c8667f586b8d",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/malay-raised-houses/": {
-  "hash": "32706cd8588bbf59",
-  "changed": "2026-10-01"
+  "hash": "f5b3c2cba424359f",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/matka/": {
-  "hash": "9ce988fa7101407a",
-  "changed": "2026-11-29"
+  "hash": "aa624da044368e7e",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/method/": {
-  "hash": "a589a6583fb26e06",
-  "changed": "2026-11-29"
+  "hash": "a748c162bcab1be0",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/neighbour-warnings/": {
-  "hash": "7e8a0935d6cf692b",
-  "changed": "2026-11-29"
+  "hash": "478eb79cf8419aad",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/nepal-worker-shade/": {
-  "hash": "abb03a9e2c40b41b",
-  "changed": "2026-10-01"
+  "hash": "55f666e0af592956",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/nubian-vault-burkina/": {
-  "hash": "e506de2df2e97120",
-  "changed": "2026-10-01"
+  "hash": "c060b2b49c234ece",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/phnompenh-garment-relief/": {
-  "hash": "7e8f703dc47fe208",
-  "changed": "2026-10-01"
+  "hash": "a75d04fd8ae44543",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/plan-homemade-drinks/": {
-  "hash": "8dbd6b1e8f97a9ea",
-  "changed": "2026-11-29"
+  "hash": "cfafc4d6691af8ab",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/plan-light-roofs/": {
-  "hash": "f68d243176b6374e",
-  "changed": "2026-11-29"
+  "hash": "93d19a2b4bc39d7c",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/public-water/": {
-  "hash": "14a1b169203c05b3",
-  "changed": "2026-11-29"
+  "hash": "15dbdf69d652ad62",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/rajasthani-garments/": {
-  "hash": "2d7cd502b774da87",
-  "changed": "2026-11-29"
+  "hash": "38c4def6abe89053",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/rest-breaks/": {
-  "hash": "c89000a5c569d61d",
-  "changed": "2026-11-29"
+  "hash": "3277fbfee363985d",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/rickshaw-wet-towels/": {
-  "hash": "0ed254c56c23da71",
-  "changed": "2026-10-01"
+  "hash": "c91525628a62cbd5",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/satkhira-water-summer/": {
-  "hash": "0035d007d6ee92f6",
-  "changed": "2026-10-01"
+  "hash": "05d57cbf080e6d1d",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/segamat-school-mapping/": {
-  "hash": "809f6bf7d35e0d99",
-  "changed": "2026-10-01"
+  "hash": "9b6b86b2ccfe0428",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/sg-rest-ice-ppe/": {
-  "hash": "9302701c49ffdf7f",
-  "changed": "2026-10-01"
+  "hash": "532b050b44f778e6",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/sg-work-rest-cycles/": {
-  "hash": "ebc4919b2564f5f6",
-  "changed": "2026-10-01"
+  "hash": "91917cb342fcddea",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/siaya-mat-ceilings/": {
-  "hash": "861095a5bad4f85f",
-  "changed": "2026-10-01"
+  "hash": "d9ba3f29eb398720",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/simalungun-house/": {
-  "hash": "e31b92e1dc48d2c0",
-  "changed": "2026-11-29"
+  "hash": "7dba26285f0d6711",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/sindh-vernacular-retrofit/": {
-  "hash": "26a45dea63b957f3",
-  "changed": "2026-10-01"
+  "hash": "1601b99c19125141",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/site-water-shade/": {
-  "hash": "103d4574dc98a0a2",
-  "changed": "2026-11-29"
+  "hash": "e29c16e23196cf2b",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/sleeping-cool/": {
-  "hash": "59e7531504cccd69",
-  "changed": "2026-11-29"
+  "hash": "a56c16232c331c7d",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/stilt-house/": {
-  "hash": "b8fe603031e88a6e",
-  "changed": "2026-11-29"
+  "hash": "31ece13290855523",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/straw-roofs/": {
-  "hash": "f900562367e9a6a0",
-  "changed": "2026-11-29"
+  "hash": "2f674db68ef4b7f4",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/street-shade/": {
-  "hash": "0cbee9fd25d19770",
-  "changed": "2026-11-29"
+  "hash": "688a4583bf9eeb4d",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/sugarcane-shade-layers/": {
-  "hash": "c97a8955994a55aa",
-  "changed": "2026-10-01"
+  "hash": "453b2d3ac1bea7ed",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/sumba-site-pace/": {
-  "hash": "dcc22dc717be6f64",
-  "changed": "2026-10-01"
+  "hash": "a979e2ac76350efa",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/summer-foods/": {
-  "hash": "cb4b80d7268908fc",
-  "changed": "2026-11-29"
+  "hash": "70b1c767f1830ebd",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/summer-meat-avoidance/": {
-  "hash": "6bdba4e244c7b20e",
-  "changed": "2026-11-29"
+  "hash": "5cf23d20df3b9cf8",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/taidam-thatch-houses/": {
-  "hash": "1719f3d11266aadf",
-  "changed": "2026-10-01"
+  "hash": "39a4eb0e061475e2",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/tak-night-work/": {
-  "hash": "5647f61c1d0625f4",
-  "changed": "2026-10-01"
+  "hash": "e5c16f26f45212e3",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/terai-farm-hours/": {
-  "hash": "1e46e1cf40c21c2e",
-  "changed": "2026-10-01"
+  "hash": "455c29b8a0a07f42",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/traffic-police-rest/": {
-  "hash": "aa26e9578437906f",
-  "changed": "2026-10-01"
+  "hash": "bbfc86a03e2e8b52",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/trees-shade/": {
-  "hash": "9b7de7225e29e7d9",
-  "changed": "2026-11-29"
+  "hash": "bc3682195a04fbe4",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/village-alert-group/": {
-  "hash": "8d3140f21db02a3c",
-  "changed": "2026-11-29"
+  "hash": "84edf414c78588e3",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/village-ponds/": {
-  "hash": "4e5bc2be7490ed1f",
-  "changed": "2026-11-29"
+  "hash": "0e57aedf5dcf7114",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/west-open-karachi/": {
-  "hash": "4ab52bb9810ba5b6",
-  "changed": "2026-11-29"
+  "hash": "8ba09cbea78a2034",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/wet-jute-bottle/": {
-  "hash": "bb2b0eb668035f7e",
-  "changed": "2026-11-29"
+  "hash": "475d819dcc35590e",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/wet-screens/": {
-  "hash": "ea70e13d357c945d",
-  "changed": "2026-11-29"
+  "hash": "87ee2ab1c33d6e35",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/work-timing/": {
-  "hash": "ff9843a46302ad99",
-  "changed": "2026-11-29"
+  "hash": "77abb9a37c773c39",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/work-water-bottles/": {
-  "hash": "9126f357a149a617",
-  "changed": "2026-11-29"
+  "hash": "6c403195f93a4f5a",
+  "changed": "2026-11-30"
  },
  "/living-knowledge/yogya-water-cover/": {
-  "hash": "65e95fb031f15c8f",
-  "changed": "2026-10-01"
+  "hash": "2b5c4661d9eb2d0d",
+  "changed": "2026-11-30"
  },
  "/loops/": {
   "hash": "56613217d5f39a88",
@@ -14968,8 +14968,8 @@
   "changed": "2026-11-19"
  },
  "/resources/heat-action-plans/india/": {
-  "hash": "a174ccee6d73a533",
-  "changed": "2026-11-27"
+  "hash": "32ef8bd7507ee56f",
+  "changed": "2026-11-30"
  },
  "/rest-without-losing-income/": {
   "hash": "f6d6f2087213df41",
@@ -14992,8 +14992,8 @@
   "changed": "2026-11-15"
  },
  "/solutions/": {
-  "hash": "f3407bbfe0c6c234",
-  "changed": "2026-11-29"
+  "hash": "bd185572a7b5f2dc",
+  "changed": "2026-11-30"
  },
  "/sources/": {
   "hash": "e653ec6fd78ba4f1",

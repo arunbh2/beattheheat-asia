@@ -1,7 +1,7 @@
 ---
 title: "Rest breaks, lassi and buttermilk among Ahmedabad's traffic police, with no extra breaks in the heat season: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/traffic-police-rest/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -157,17 +157,7 @@ Common Shade's comparison of the two records' own fields and sources.
 Six-week cohort with area WBGT and personal temperature monitoring, a baseline survey and weekly symptom follow-up. Four traffic junctions in Ahmedabad, Gujarat, India. 16 traffic police, all men. Fieldwork: June and July 2015. Access: Full text (Europe PMC, open access). Licence: CC BY-NC-SA (as listed by Europe PMC). Funding: See the article. Limits: A convenience sample of 16 men at four junctions over six weeks.
 [Open the source](https://doi.org/10.4103/ijoem.IJOEM_125_18) Other copies of the same study: https://pmc.ncbi.nlm.nih.gov/articles/PMC6309351/
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 29 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

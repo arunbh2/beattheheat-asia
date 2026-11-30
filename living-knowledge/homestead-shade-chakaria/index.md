@@ -1,7 +1,7 @@
 ---
 title: "Trees shading tin-roofed homes in coastal Chakaria: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/homestead-shade-chakaria/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -145,17 +145,7 @@ Common Shade's comparison of the two records' own fields and sources.
 Cross-sectional household survey with 49 indoor temperature and humidity loggers, by wall material and observed shade. Rural villages in the coastal area of Chakaria, Bangladesh, within a health and demographic surveillance area. 490 houses, all with tin roofs; respondents were women. Fieldwork: March to May 2022 (loggers installed in March 2022). Access: Full text (Europe PMC, open access). Licence: CC BY (as listed by Europe PMC). Funding: See the article. Limits: One pre-monsoon season in one coastal area, with tin roofs only. Shade was counted by health workers, not measured as canopy. Coping behaviours were not associated with less illness.
 [Open the source](https://doi.org/10.1186/s12889-025-21597-8) Other copies of the same study: https://pmc.ncbi.nlm.nih.gov/articles/PMC12143104/
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 29 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

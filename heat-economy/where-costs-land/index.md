@@ -1,7 +1,7 @@
 ---
 title: "Where heat's costs land"
 url: https://beattheheat.asia/heat-economy/where-costs-land/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -1463,7 +1463,7 @@ Grouped by who ends up carrying the cost, as Common Shade reads each record.
 
 [Download the records (CSV)](https://beattheheat.asia/heat-economy/data/costs-land.csv) · [JSON, with the role ledger](https://beattheheat.asia/heat-economy/data/costs-land.json)
 
-Built from data/heat-economy/flows.json. Each record cites a claim confirmed by a research batch's gate, or a staged source whose quoted words the source check found; a record whose evidence has not passed is held back. 1 record is held back. Related: [paying for heat protection](https://beattheheat.asia/paying-for-protection/), [rest without losing income](https://beattheheat.asia/rest-without-losing-income/), [who could help a household through a hot season](https://beattheheat.asia/social-protection/), [what lets people use a practice](https://beattheheat.asia/living-knowledge/conditions/).
+Each record cites a claim whose quoted words were found in its source; a record whose evidence has not been found in its source is held back. 1 record is held back. Related: [paying for heat protection](https://beattheheat.asia/paying-for-protection/), [rest without losing income](https://beattheheat.asia/rest-without-losing-income/), [who could help a household through a hot season](https://beattheheat.asia/social-protection/), [what lets people use a practice](https://beattheheat.asia/living-knowledge/conditions/).
 
 ---
 Human edition: https://beattheheat.asia/heat-economy/where-costs-land/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

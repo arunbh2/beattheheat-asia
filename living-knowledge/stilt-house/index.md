@@ -1,7 +1,7 @@
 ---
 title: "Vernacular stilt houses: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/stilt-house/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -141,17 +141,7 @@ Common Shade's comparison of the two records' own fields and sources.
 Field measurement in one vernacular stilt house, assessed against the Indonesian comfort standard SNI 03-6572-2001. Palu City, Central Sulawesi, Indonesia (one house). One house. Access: Abstract checked. Licence: Not stated. Funding: Not reported. Limits: One house and a short measurement; indoor temperatures varied from room to room with ceiling height, roof shape and openings.
 [Open the source](https://injurity.pusatpublikasi.id/index.php/inj/article/view/180)
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 29 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

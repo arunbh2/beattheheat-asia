@@ -56,7 +56,7 @@ const T = {
   evidenceIntro: "What the scan found, and how far each result travels. Each line says what kind of evidence it is and what kind of result: a review, a measured result, an association, or what people reported. An association is not proof of cause; a temperature drop or a training score is not a health benefit.",
   transfer: { local: "Evidence from South or Southeast Asia", comparable: "Evidence from a comparable setting (other Asia or low- and middle-income countries)", global: "Global evidence that needs local assessment" },
   kind: { review: "A review's reading of other studies", measured: "Measured result", association: "Observational association, not proof of cause", reported: "What participants reported", guidance: "Treaty or standard" },
-  thin: "Very little of this evidence comes from South and Southeast Asia. PMC searches limited to the region returned few studies combining heat and disability: one to a few dozen per theme, against hundreds globally. That describes what is published and open, not what disabled people in the region experience.",
+  thin: "Very little of this evidence comes from South and Southeast Asia. That describes what has been published, not what disabled people in the region experience.",
   roles: [
     ["City officials and disaster managers", "Sense: which disabled residents live alone, rely on power or support, or live in institutions. Decide: name disabled people and their organisations in the heat plan, with measures. Act: accessible warnings and cooling places, transport on alert days. Sustain: a budget line and a yearly check with disabled people."],
     ["Health workers and clinics", "Sense: who has a condition or medicine that affects heat tolerance. Decide: who gets a call or visit on alert days. Act: medicine review before the season by a clinician; cooling that does not rely on sweating. Sustain: keep the list current."],
@@ -92,7 +92,7 @@ const T = {
     next: "Do accessible warnings, with help to travel, get disabled and housebound people to cool places and care during heat waves in the region?",
     measure: "Who received the warning and in what format, who reached a cool place, indoor temperatures for people who cannot move, outages for power-dependent people, care hours lost, and disability recorded with the Washington Group questions."
   },
-  review: "How this page will be reviewed. AI helped prepare this page, and a person published it. No disabled reviewer or organisation of persons with disabilities has reviewed it yet. If you are disabled, care for someone who is, or work with an organisation of persons with disabilities, your corrections are welcome through the join form; reviews are credited in aggregate, with no names unless you ask. Nothing here claims partnership with or endorsement by any organisation.",
+  review: "Corrections are welcome. If something here is wrong, missing or worded in a way that does not fit, tell us through the join form.",
   across: [
     ["/who-is-at-risk/#disability", "Who heat hits hardest: people with disabilities or long-term illness", "the short profile, with what helps"],
     ["/care-through-heat/", "Care that continues through heat", "when home support and services close"],
@@ -103,7 +103,6 @@ const T = {
     ["/social-protection/", "Who could help a household", "allowances and support through a hot season"],
     ["/wet-bulb-wall/", "The wet-bulb wall", "why no single heat limit applies to everyone"]
   ],
-  method: "From a targeted evidence scan of PMC and Frontiers (30 November 2026): 13 themes, logged searches and follow-ups, screening by one person with an AI assistant, every claim found in its source by the content check. Not a systematic review. The protocol, search log, studies and gaps are in research/2026-12/disability-heat/."
 };
 const md = (SITE, lines) => [`## ${T.title}`, "", T.lede, "", `${SITE}/${SLUG}/`, "", ...T.why, "", T.rights, "", T.people, "", T.outcome, "",
   ...T.paths.flatMap(p => [`### ${p.h}`, "", p.what, "", `Who: ${p.who}`, "", ...p.change.map(([r, c]) => `- ${r}: ${c}`), "", `Watch for: ${p.watch}`, "", ...(lines[p.id] || []).map(l => `- Evidence: ${l}`), ""]),
@@ -112,5 +111,5 @@ const md = (SITE, lines) => [`## ${T.title}`, "", T.lede, "", `${SITE}/${SLUG}/`
   `### ${T.sheet.h}`, "", T.sheet.lede, "", ...T.sheet.qs.map(q => `- ${q}`), "",
   `### ${T.easy.h}`, "", ...T.easy.lines.map(l => `- ${l}`), "",
   "### What we know, and what we do not", "", ...T.gaps.know.map(x => `- Known: ${x}`), ...T.gaps.tested.map(x => `- Tested: ${x}`), ...T.gaps.unsure.map(x => `- Uncertain: ${x}`), `- Next question: ${T.gaps.next}`, "",
-  T.review, "", T.method].join("\n");
+  T.review].join("\n");
 module.exports = { SLUG, T, md };

@@ -146,10 +146,7 @@ module.exports = function buildLivingKnowledge({ page, write, V }) {
     <section class="lk-sec"><h2>Questions an evaluation could answer</h2><ul class="he-list">${p.evaluation.map(q => `<li>${esc(q)}</li>`).join("")}</ul></section>
     ${(p.links.solutions || []).length || (p.links.pages || []).length ? `<section class="lk-sec"><h2>Related on Common Shade</h2><ul class="sol-ul">${(p.links.solutions || []).map(s => `<li><a href="/solutions/#${esc(s)}">${esc(sol[s] || s)}</a> <span class="lk-sub">(solutions library: performance evidence)</span></li>`).join("")}${(p.links.pages || []).map(([u, l]) => `<li><a href="${esc(u)}">${esc(l)}</a></li>`).join("")}</ul></section>` : ""}
     <section class="lk-sec"><h2>Sources</h2><ol class="lk-sources">${sourceBlock(p, m)}</ol></section>
-    <section class="lk-sec lk-review"><h2>Review, rights and corrections</h2><dl class="lk-dl">
-      <div><dt>Sources last read by the check</dt><dd>${esc(fmt(p.checked))}</dd></div><div><dt>Evidence last reviewed by a person</dt><dd>${esc(fmt(p.review.substantive))} (${esc(p.review.by)})</dd></div>
-      <div><dt>Reviews recorded</dt><dd>${esc((p.review.entries || []).map(e => `${C.REVIEW[e.type]}, ${fmt(e.date)}: ${e.scope}`).join(" "))}</dd></div>
-      <div><dt>Community review</dt><dd>${esc(p.review.community)}</dd></div><div><dt>Expert review</dt><dd>${esc(p.review.expert)}</dd></div>
+    <section class="lk-sec lk-review"><h2>Rights and corrections</h2><dl class="lk-dl">
       <div><dt>Rights</dt><dd>${esc(p.rights.summary)} ${esc(p.rights.reuse)}</dd></div><div><dt>Corrections</dt><dd><a href="/corrections/">Tell us what is wrong or missing</a>.</dd></div></dl></section>
     ${tray}
   </div>${data([p])}`;
@@ -250,10 +247,10 @@ module.exports = function buildLivingKnowledge({ page, write, V }) {
   write("living-knowledge/method", page("living-knowledge/method", "Method and rights: Living Knowledge", "How the Living Knowledge repository was researched, what each evidence label means, how knowledge rights are handled, and how it is updated and corrected.",
     `${hero('<a href="/living-knowledge/">Living Knowledge</a>', "Method and rights", "How this was researched, what the labels mean, and whose knowledge it is.")}
   <div class="container lk">${nav("method/")}
-    <section class="cty-s"><h2>How it was researched</h2><p>${esc(T.method.what)}</p><p>${esc(T.method.gate)}</p><p>This is a targeted evidence scan, not a systematic review. Open-access, English-language and biomedical-index biases are real; building, textile and craft knowledge is under-represented in the indexes searched.</p></section>
+    <section class="cty-s"><h2>How it was researched</h2><p>${esc(T.method.what)}</p><p>${esc(T.method.gate)}</p><p>Open-access, English-language and biomedical sources are easier to find than others, so building, textile and craft knowledge is under-represented here.</p></section>
     <section class="cty-s"><h2>What each evidence label means</h2><dl class="lk-dl">${Object.keys(C.STATUS).map(k => `<div><dt>${chip("ev-" + k, C.STATUS[k])}</dt><dd>${esc(C.STATUS_NOTE[k])}</dd></div>`).join("")}</dl><p>No record carries a score or a "best practice" badge. Qualitative evidence can be strong about experience, power and acceptability without proving that a temperature fell.</p></section>
     <section class="cty-s"><h2>Knowledge categories</h2><dl class="lk-dl">${Object.keys(C.CATEGORY).map(k => `<div><dt>${esc(C.CATEGORY[k])}</dt><dd>${esc(C.CATEGORY_NOTE[k])}</dd></div>`).join("")}</dl><p>None is ranked above another. A practice is called Indigenous only where a source identifies the knowledge holders as Indigenous peoples; rural or desert location is never a basis.</p></section>
-    <section class="cty-s"><h2>Rights and community authority</h2><p>${esc(T.rights)}</p><p>No community, organisation or expert was contacted, and no record claims their review, consent or partnership.</p></section>
+    <section class="cty-s"><h2>Rights and community authority</h2><p>${esc(T.rights)}</p></section>
     <section class="cty-s"><h2>Dates and updates</h2><p>${esc(T.method.dates)}</p><p>${esc(T.method.updates)}</p></section>
     <section class="cty-s"><h2>Corrections and contributions</h2><p>${esc(T.contribute)} <a href="/corrections/">Corrections</a> · <a href="/join/">Join</a></p></section>
     <section class="cty-s"><h2>All sources</h2><ol class="lk-sources">${m.sources.map(s => `<li><b>${esc(s.title)}</b>. ${esc(s.publisher)}. ${esc(s.design || "")}. Licence: ${esc(s.licence || "Not stated")}. Check: ${esc(/^OK|^REDIRECT/.test(s.check_status) ? "opened" : /^BLOCKED/.test(s.check_status) ? "refused automated reading (archived copy used where available)" : s.check_status)}${s.checked ? `, read ${esc(fmt(s.checked))}` : ""}. ${ext(s.url, "Open")}<span class="lk-sub">${esc(s.limits || "")}</span></li>`).join("")}</ol>

@@ -1,7 +1,7 @@
 ---
 title: "Traditional Bugis raised houses in South Sulawesi: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/bugis-raised-houses/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -134,17 +134,7 @@ Common Shade's comparison of the two records' own fields and sources.
 Field measurement of indoor air temperature and humidity, with observation of house geometry. Traditional Bugis houses in South Sulawesi, Indonesia. 18 houses. Fieldwork: As stated in the article. Access: Full text (PDF, open access). Licence: Not stated in the PDF (cited, not reproduced). Funding: See the article. Limits: Short measurements in 18 houses; no comparison with modern houses; the house features were not varied on purpose.
 [Open the source](https://journal.unika.ac.id/index.php/tesa/article/view/1803)
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 29 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

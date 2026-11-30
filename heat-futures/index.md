@@ -1,7 +1,7 @@
 ---
 title: "Heat futures: 2035–2050"
 url: https://beattheheat.asia/heat-futures/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -346,10 +346,6 @@ Limitations | Outdoor air at about 2 m over a 28 km cell; city heat islands, ind
 Why there is no humid-heat projection here
 
 A humid-heat measure needs temperature and humidity from the same day. Combining separately averaged or separately maximised values would invent extremes, so this dashboard uses only measures computed by the data provider from daily values. For how heat and humidity combine, see [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/).
-
-Maintenance
-
-To refresh the climate values, run research/2026-11/heat-futures/extract.py (needs the netCDF4 Python package, a one-off step), rebuild, and run node tools/check-heat-futures.js. The protection pathways are editorial and live in heat-futures/futures-core.js.
 
 See also: [The World Bank Climate Change Knowledge Portal in the Heat Tool Finder](https://beattheheat.asia/heat-tools/cckp/) · [City pages, with station records in “Heat over time”](https://beattheheat.asia/cities/) · [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/).
 

@@ -55,5 +55,5 @@ module.exports = {
     summary: "Records by part of the economy", none: "No checked record for this place yet; the records describe what has been found, not the place.",
     note: "Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading." },
   editorial: "Common Shade's editorial reading of the cited claim, not a finding of the source.",
-  build: "Built from data/heat-economy/flows.json. Each record cites a claim confirmed by a research batch's gate, or a staged source whose quoted words the source check found; a record whose evidence has not passed is held back."
+  build: "Each record cites a claim whose quoted words were found in its source; a record whose evidence has not been found in its source is held back."
 };

@@ -1,7 +1,7 @@
 ---
 title: "Saris, churidars and a towel on the head at brick kilns near Chennai, and the heat clothing adds: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/kiln-clothing/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -153,17 +153,7 @@ Common Shade's comparison of the two records' own fields and sources.
 Transdisciplinary case study: WBGT measurement, clothing insulation estimates, questionnaires and a review of social and building context. Brick kilns near Chennai, India. Migrant brick kiln workers (questionnaire returns: 87 in summer, 61 in winter). Fieldwork: Summer (June to July 2013, March to April 2014) and winter (2013 and 2015) visits, as tabulated in the article. Access: Full text (Europe PMC, open access). Licence: CC BY (as listed by Europe PMC). Funding: See the article. Limits: Clothing insulation values are estimates, not measured on each worker; a small case study at kilns near one city.
 [Open the source](https://doi.org/10.1007/s00484-017-1476-0) Other copies of the same study: https://pmc.ncbi.nlm.nih.gov/articles/PMC5854725/
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 29 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

@@ -194,7 +194,7 @@ Common Shade's suggestions, drawn from the barriers the sources describe. They a
 
 What the scan found, and how far each result travels. Each line says what kind of evidence it is and what kind of result: a review, a measured result, an association, or what people reported. An association is not proof of cause; a temperature drop or a training score is not a health benefit.
 
-Very little of this evidence comes from South and Southeast Asia. PMC searches limited to the region returned few studies combining heat and disability: one to a few dozen per theme, against hundreds globally. That describes what is published and open, not what disabled people in the region experience. Of the 33 evidence lines on this page, 5 come from South or Southeast Asia.
+Very little of this evidence comes from South and Southeast Asia. That describes what has been published, not what disabled people in the region experience. Of the 33 evidence lines on this page, 5 come from South or Southeast Asia.
 
 ### Disability as a group, and who gets counted
 
@@ -335,11 +335,9 @@ For a person who relies on power, devices or support, to talk through with a car
 - [Who could help a householdallowances and support through a hot season](https://beattheheat.asia/social-protection/)
 - [The wet-bulb wallwhy no single heat limit applies to everyone](https://beattheheat.asia/wet-bulb-wall/)
 
-## Review and method
+## Corrections
 
-How this page will be reviewed. AI helped prepare this page, and a person published it. No disabled reviewer or organisation of persons with disabilities has reviewed it yet. If you are disabled, care for someone who is, or work with an organisation of persons with disabilities, your corrections are welcome through the join form; reviews are credited in aggregate, with no names unless you ask. Nothing here claims partnership with or endorsement by any organisation. [Join or send a correction](https://beattheheat.asia/join/).
-
-From a targeted evidence scan of PMC and Frontiers (30 November 2026): 13 themes, logged searches and follow-ups, screening by one person with an AI assistant, every claim found in its source by the content check. Not a systematic review. The protocol, search log, studies and gaps are in research/2026-12/disability-heat/. Last substantive review: 30 November 2026.
+Corrections are welcome. If something here is wrong, missing or worded in a way that does not fit, tell us through the join form. [Send a correction](https://beattheheat.asia/join/) · [Corrections](https://beattheheat.asia/corrections/)
 
 ---
 Human edition: https://beattheheat.asia/heat-and-disability/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

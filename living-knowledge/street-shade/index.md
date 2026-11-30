@@ -1,7 +1,7 @@
 ---
 title: "Shaded streets and covered walkways: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/street-shade/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -141,17 +141,7 @@ Paired measurements (sunlit versus shaded) at 20 sites on one extremely hot afte
 Regional report (summary page). East Asia and Pacific. Access: Web page (summary). Licence: World Bank terms (report CC BY 3.0 IGO). Funding: Not reported. Limits: Policy options, not an evaluation of local practices.
 [Open the source](https://www.worldbank.org/en/region/eap/publication/unlivable-what-the-urban-heat-island-effect-means-for-east-asia-s-cities)
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 28 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

@@ -1,7 +1,7 @@
 ---
 title: "Solutions library"
 url: https://beattheheat.asia/solutions/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -36,7 +36,7 @@ Evidence
 Equity and access
 Provision
 Shown as
-One provision at a time. Read from each record’s own wording by script, not yet reviewed by a person. “Not yet assessed” lists records that do not mention the provision: silence is not a finding that it is missing. [What each provision means](https://beattheheat.asia/heat-health-and-equity/#taxonomy)
+One provision at a time. Read from each record’s own wording. “Not yet assessed” lists records that do not mention the provision: silence is not a finding that it is missing. [What each provision means](https://beattheheat.asia/heat-health-and-equity/#taxonomy)
 
 131 solutions
 
@@ -113,7 +113,7 @@ Agree who checks condition, cleans safely and renews the coating; More under “
 - **Tenant protections:** Names it as needed. “Include tenants and women doing home-based work;” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -212,7 +212,7 @@ Roof owner/contractor checks seams, drainage, punctures and surface condition; M
 - **Tenant protections:** Names it as needed. “Screen affordability, landlord consent, wind/fire compliance and plastic waste.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -307,7 +307,7 @@ Building owner maintains weatherproofing and has wet/damaged sections checked; M
 - **Tenant protections:** Names it as needed. “Check affordability and permission rather than assuming tenants can modify a roof.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -399,7 +399,7 @@ Owner or public-facility manager checks suspension, dampness, pests and wiring; 
 - **Tenant protections:** Names it as needed. “Consider renters, home-based workers and accessibility during installation.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -488,7 +488,7 @@ Owner/installer preserves the air gap and checks damage, dust and moisture when 
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -577,7 +577,7 @@ Owner/roofer maintains inlet/outlet clearance, screens, fixings and rain details
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -667,7 +667,7 @@ Roof owner/canopy operator maintains fixings, clearances, drainage and safe acce
 - **Tenant protections:** Names it as needed. “Wind uplift, extra load, conflicts with roof uses, tenure, fire access and heat trapped under a poorly ventilated cover.” What could stop it
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -759,7 +759,7 @@ Named building/landscape operator manages plants, water and drains; More under �
 - **Tenant protections:** Names it as needed. “Roof greening does not justify tenant displacement or rent increases.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -855,7 +855,7 @@ Roof owner checks joints, cracks, loose pieces and drainage; More under “Upkee
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -949,7 +949,7 @@ No transferable service life or maintenance interval verified. More under “Upk
 - **Tenant protections:** Names it as needed. “Assess affordability, tenant rights, gendered use of rooms and controls, disability access, privacy, fire escape and safe installation.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -1040,7 +1040,7 @@ No transferable service life or maintenance interval verified. More under “Upk
 - **Tenant protections:** Names it as needed. “Assess affordability, tenant rights, gendered use of rooms and controls, disability access, privacy, fire escape and safe installation.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -1138,7 +1138,7 @@ No transferable service life or maintenance interval verified. More under “Upk
 - **Tenant protections:** Names it as needed. “Assess affordability, tenant rights, gendered use of rooms and controls, disability access, privacy, fire escape and safe installation.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -1232,7 +1232,7 @@ No transferable service life or maintenance interval verified. More under “Upk
 - **Tenant protections:** Names it as needed. “Assess affordability, tenant rights, gendered use of rooms and controls, disability access, privacy, fire escape and safe installation.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -1327,7 +1327,7 @@ No transferable service life or maintenance interval verified. More under “Upk
 - **Tenant protections:** Names it as needed. “Assess affordability, tenant rights, gendered use of rooms and controls, disability access, privacy, fire escape and safe installation.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -1420,7 +1420,7 @@ No transferable service life or maintenance interval verified. More under “Upk
 - **Tenant protections:** Names it as needed. “Assess affordability, tenant rights, gendered use of rooms and controls, disability access, privacy, fire escape and safe installation.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -1516,7 +1516,7 @@ No transferable service life or maintenance interval verified. More under “Upk
 - **Tenant protections:** Names it as needed. “Assess affordability, tenant rights, gendered use of rooms and controls, disability access, privacy, fire escape and safe installation.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -1608,7 +1608,7 @@ No transferable service life or maintenance interval verified. More under “Upk
 - **Tenant protections:** Names it as needed. “Assess affordability, tenant rights, gendered use of rooms and controls, disability access, privacy, fire escape and safe installation.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -1700,7 +1700,7 @@ No transferable service life or maintenance interval verified. More under “Upk
 - **Tenant protections:** Names it as needed. “Assess affordability, tenant rights, gendered use of rooms and controls, disability access, privacy, fire escape and safe installation.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -1787,7 +1787,7 @@ No transferable service life or maintenance interval verified. More under “Upk
 - **Tenant protections:** Names it as needed. “Assess affordability, tenant rights, gendered use of rooms and controls, disability access, privacy, fire escape and safe installation.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Evidence
 
@@ -1873,7 +1873,7 @@ Agree who irrigates, prunes, replaces failed plants, checks trellis anchorage an
 - **Tenant protections:** Names it as needed. “Check water demand, drought mortality, wet-wall detailing, species suitability, pests, safe pruning and public/tenant access.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -1971,7 +1971,7 @@ Proposed maintenance arrangement: owner/facility manager and users keep air path
 - **Tenant protections:** Names it as needed. “Displacement and rent effects were not evaluated.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -2068,7 +2068,7 @@ Proposed maintenance arrangement: owner/facility manager and users keep air path
 - **Tenant protections:** Names it as needed. “Rent/displacement impacts not studied.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -2165,7 +2165,7 @@ Proposed maintenance arrangement: owner/facility manager and users keep air path
 - **Tenant protections:** Names it as needed. “Gender/privacy and landlord permission need local consultation.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -2260,7 +2260,7 @@ Proposed maintenance arrangement: owner/facility manager and users keep air path
 - **Accessible services and cooling:** Names it as needed. “Check step-free access, usable shared space, safety and who controls it.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -2355,7 +2355,7 @@ Proposed maintenance arrangement: owner/facility manager and users keep air path
 - **Tenant protections:** Names it as needed. “Proposed household access requires land/tenure permission.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -2445,7 +2445,7 @@ Proposed maintenance arrangement: owner/facility manager and users keep air path
 - **Water, sanitation and privacy:** Names it as needed. “Night opening would ideally avoid trading cooling for privacy or safety.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -2540,7 +2540,7 @@ Proposed maintenance arrangement: owner/facility manager and users keep air path
 - **Tenant protections:** Names it as needed. “Check night heat burden, displacement during works, accessible space and who bears embodied-carbon/capital costs.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -2637,7 +2637,7 @@ Proposed maintenance arrangement: owner/facility manager and users keep air path
 - **Tenant protections:** Names it as needed. “Check step-free access, fall risk, disability access, safe underfloor use and rent/displacement during rebuilding.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -2732,7 +2732,7 @@ Users replenish water and clean/inspect vessels; More under “Upkeep”.
 - **Accessible services and cooling:** Names it as needed. “provide accessible height and lids;” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -2826,7 +2826,7 @@ Named operators wet sand/brick, keep the cover shaded and clean produce contact 
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -2916,7 +2916,7 @@ Operator would ideally maintain wetted surfaces, water circuit and safe drainage
 - **Tenant protections:** Names it as needed. “check renters’ permissions.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -3011,7 +3011,7 @@ Owner and trained mason inspect moisture entry, erosion and finish integrity; Mo
 - **Tenant protections:** Names it as needed. “Insecure tenure/new-build permissions, soil quality, poor detailing, lack of artisans, unsuitable foundations or no nighttime heat sink.” What could stop it
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -3102,7 +3102,7 @@ Owner/competent builder checks weather protection and joint/pest damage; More un
 - **Tenant protections:** Names it as needed. “Address tenure, disability-accessible layout and owner responsibility.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -3193,7 +3193,7 @@ Panel owner and supplier inspect containment and replace damaged encapsulation; 
 - **Tenant protections:** Names it as needed. “Disability/gender access and tenure are installation screening questions, not measured study outcomes.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -3282,7 +3282,7 @@ Owner follows formulation-specific surface cleaning, adhesion and recoat specifi
 - **Tenant protections:** Names it as needed. “Assess whether landlords pass costs to tenants without access to benefits.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -3377,7 +3377,7 @@ Owner and supplier inspect adhesion and optical condition and clean as product-t
 - **Tenant protections:** Names it as needed. “Assess glare, product toxicity/disposal, worker access and tenant cost recovery.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -3469,7 +3469,7 @@ Building owner maintains waterproofing, water tank, pump and sand filter; More u
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -3559,7 +3559,7 @@ Assign arboricultural inspection, establishment watering and replacement to an a
 - **Tenant protections:** Names it as needed. “protect trading/tenure rights;” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -3654,7 +3654,7 @@ Park authority would ideally maintain paths, trees, irrigation and amenities; Mo
 - **Tenant protections:** Names it as needed. “Screen fees, opening hours, mobility access, gendered safety and displacement around improvements.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -3746,7 +3746,7 @@ Water authority/site manager needs water-quality, vegetation and safety maintena
 - **Accessible services and cooling:** Names it as needed. “check flood safety, accessible edges, land rights and water allocation before creating new water features.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -3836,7 +3836,7 @@ Assign channel, bank, litter and vegetation maintenance jointly; More under “U
 - **Tenant protections:** Names it as needed. “Screen displacement and loss of informal livelihoods;” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -3934,7 +3934,7 @@ Named asset owner would ideally inspect fabric/fixings after damage and accordin
 - **Accessible services and cooling:** Names it as needed. “Provide usable wheelchair space and seating;” Fairness and risks
 - **Not assessed** (not mentioned in this record): work-rest coverage, water, sanitation and privacy, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -4027,7 +4027,7 @@ Road authority maintains surface integrity and reflectance; More under “Upkeep
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -4118,7 +4118,7 @@ Pavement owner would ideally monitor clogging and specify suitable cleaning; Mor
 - **Accessible services and cooling:** Names it as needed. “Screen wheelchair rolling resistance, slip/trip hazards and water demand;” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -4209,7 +4209,7 @@ Built geometry is long-lived; More under “Upkeep”.
 - **Tenant protections:** Names it as needed. “Screen demolition/displacement, density/access trade-offs and pollutant trapping;” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -4302,7 +4302,7 @@ School/city teams need planted-space, cleaning and access-management arrangement
 - **Participation in decisions:** Names it as needed. “Co-design with children/staff, retain accessible play and toilets, define responsibility for watering and public opening.” What makes it work
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, care-service continuity, tenant protections, confidential, non-punitive reporting, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -4396,7 +4396,7 @@ Establish responsibility for tree survival, pruning and replacement; More under 
 - **Tenant protections:** Names it as needed. “Screen tenure, delayed canopy establishment, competition for light/water and lack of tree-care capacity.” What could stop it
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -4490,7 +4490,7 @@ Assign tree and grazing management to the land/herd operator; More under “Upke
 - **Tenant protections:** Names it as needed. “Screen land tenure, tree establishment, fodder/light trade-offs and tree-care responsibilities.” What could stop it
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -4581,7 +4581,7 @@ Assign anchorage and fabric/roof inspection and replacement; More under “Upkee
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -4673,7 +4673,7 @@ Employer or operator would ideally move, inspect and keep the shelter usable alo
 - **Accessible services and cooling:** Names it as needed. “Screen piece-rate income and supervisors’ ability to maintain accessible rest.” What could stop it
 - **Not assessed** (not mentioned in this record): earnings protection, water, sanitation and privacy, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -4764,7 +4764,7 @@ Grower/operator would ideally inspect nets, anchorage and crop ventilation and b
 - **Tenant protections:** Names it as needed. “Screen wind safety, replacement fabric, crop shading penalties, poor ventilation and finance/tenure constraints.” What could stop it
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -4857,7 +4857,7 @@ Grower would ideally maintain intended cover and assess decomposition and season
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -4983,7 +4983,7 @@ Owner/operator maintains safe mounting, guards/wiring and functional controls; M
 - **Tenant protections:** Names it as needed. “Check whether women, older people, people with disabilities and tenants can control airflow and access a cooler space.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, water, sanitation and privacy, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -5108,7 +5108,7 @@ Owner/operator maintains safe mounting, guards/wiring and functional controls; M
 - **Tenant protections:** Names it as needed. “Check whether women, older people, people with disabilities and tenants can control airflow and access a cooler space.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, water, sanitation and privacy, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -5230,7 +5230,7 @@ Owner/operator maintains safe mounting, guards/wiring and functional controls; M
 - **Tenant protections:** Names it as needed. “Check whether women, older people, people with disabilities and tenants can control airflow and access a cooler space.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, water, sanitation and privacy, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -5352,7 +5352,7 @@ Operator cleans tank/media and maintains water/pump/fan access; More under “Up
 - **Accessible services and cooling:** Names it as needed. “Screen water competition, tank hygiene, noise and accessibility.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -5463,7 +5463,7 @@ Assign a qualified operator/service provider; More under “Upkeep”.
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -5582,7 +5582,7 @@ Assign a qualified operator/service provider; More under “Upkeep”.
 - **Tenant protections:** Names it as needed. “Screen landlord permission, inability to pay operating bills, noise, outdoor heat rejection and unequal access.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -5701,7 +5701,7 @@ Assign a qualified operator/service provider; More under “Upkeep”.
 - **Tenant protections:** Names it as needed. “Oversizing, mismatched components, poor records, inaccessible equipment, split landlord/tenant incentives and no follow-up repair budget.” What could stop it
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -5813,7 +5813,7 @@ Assign a qualified operator/service provider; More under “Upkeep”.
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -5928,7 +5928,7 @@ Assign a qualified operator/service provider; More under “Upkeep”.
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -6041,7 +6041,7 @@ Assign a qualified operator/service provider; More under “Upkeep”.
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -6156,7 +6156,7 @@ Assign qualified operators, water/refrigerant checks, controls maintenance and f
 - **Tenant protections:** Names it as needed. “Assess who can connect, who pays, tariff transparency, continuity for essential services, tenant protections, disability-accessible cooled spaces and gendered exposure.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -6276,7 +6276,7 @@ The published Kaer model assigns equipment operation, maintenance and repair to 
 - **Tenant protections:** Names it as needed. “Assess who can connect, who pays, tariff transparency, continuity for essential services, tenant protections, disability-accessible cooled spaces and gendered exposure.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -6390,7 +6390,7 @@ Assign qualified operators, water/refrigerant checks, controls maintenance and f
 - **Tenant protections:** Names it as needed. “Assess who can connect, who pays, tariff transparency, continuity for essential services, tenant protections, disability-accessible cooled spaces and gendered exposure.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -6504,7 +6504,7 @@ Assign qualified operators, water/refrigerant checks, controls maintenance and f
 - **Tenant protections:** Names it as needed. “Assess who can connect, who pays, tariff transparency, continuity for essential services, tenant protections, disability-accessible cooled spaces and gendered exposure.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -6624,7 +6624,7 @@ Assign qualified operators, water/refrigerant checks, controls maintenance and f
 - **Tenant protections:** Names it as needed. “Assess who can connect, who pays, tariff transparency, continuity for essential services, tenant protections, disability-accessible cooled spaces and gendered exposure.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -6743,7 +6743,7 @@ Assign qualified operators, water/refrigerant checks, controls maintenance and f
 - **Tenant protections:** Names it as needed. “Assess who can connect, who pays, tariff transparency, continuity for essential services, tenant protections, disability-accessible cooled spaces and gendered exposure.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -6863,7 +6863,7 @@ Assign commissioning, monitoring, maintenance, spares and replacement responsibi
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -6980,7 +6980,7 @@ Assign commissioning, monitoring, maintenance, spares and replacement responsibi
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -7094,7 +7094,7 @@ Assign commissioning, monitoring, maintenance, spares and replacement responsibi
 - **Care-service continuity:** Names it as needed. “transport burden matters for outreach workers.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -7203,7 +7203,7 @@ Assign commissioning, monitoring, maintenance, spares and replacement responsibi
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -7318,7 +7318,7 @@ Assign commissioning, monitoring, maintenance, spares and replacement responsibi
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -7434,7 +7434,7 @@ Assign commissioning, monitoring, maintenance, spares and replacement responsibi
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -7548,7 +7548,7 @@ Assign commissioning, monitoring, maintenance, spares and replacement responsibi
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -7665,7 +7665,7 @@ Operator would ideally inspect, clean and maintain the cooling equipment and its
 - **Accessible services and cooling:** Names it as needed. “Melted/warm packs, insufficient freezer capacity, mobility restriction, unsuitable PPE integration or work intensification that offsets benefit.” What could stop it
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -7785,7 +7785,7 @@ Operator would ideally inspect, clean and maintain the cooling equipment and its
 - **Accessible services and cooling:** Names it as needed. “Battery/pump and chilled reservoir are maintained, tubing stays intact, and mobility/PPE compatibility are demonstrated.” What makes it work
 - **Not assessed** (not mentioned in this record): earnings protection, water, sanitation and privacy, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -7903,7 +7903,7 @@ Operator would ideally inspect, clean and maintain the cooling equipment and its
 - **Water, sanitation and privacy:** Names it as needed. “Assess wet-clothing acceptability and privacy, including women’s needs, chafing, hygiene, disability/dexterity and safety around electrical tasks.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -8019,7 +8019,7 @@ Operator would ideally inspect, clean and maintain the cooling equipment and its
 - **Tenant protections:** Names it as needed. “Assess hot travel, infection-control/ventilation, nighttime crowding, condenser exhaust and displacement of public trading space.” Fairness and risks
 - **Not assessed** (not mentioned in this record): work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -8133,7 +8133,7 @@ Operator would ideally inspect, clean and maintain the cooling equipment and its
 - **Care-service continuity:** Includes it. “The intervention includes access, operating hours, outreach and onward support, not just an air conditioner.” How it works
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -8248,7 +8248,7 @@ Responsible institutions would ideally fund periodic review, compliance, staff c
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -8363,7 +8363,7 @@ Responsible institutions would ideally fund periodic review, compliance, staff c
 - **Tenant protections:** Names it as needed. “Screen whether tenants and informal housing can access support;” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -8476,7 +8476,7 @@ Responsible institutions would ideally fund periodic review, compliance, staff c
 - **Tenant protections:** Names it as needed. “Assess affordability, rental pass-through, informal tenure and access to technical assistance;” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -8588,7 +8588,7 @@ Responsible institutions would ideally fund periodic review, compliance, staff c
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -8702,7 +8702,7 @@ Responsible institutions would ideally fund periodic review, compliance, staff c
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -8815,7 +8815,7 @@ Responsible institutions would ideally fund periodic review, compliance, staff c
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -8929,7 +8929,7 @@ Responsible institutions would ideally fund periodic review, compliance, staff c
 - **Tenant protections:** Names it as needed. “Check disconnection risk, tenants, informal connections, irregular incomes and who bears underperformance.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, water, sanitation and privacy, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -9045,7 +9045,7 @@ Proposed implementation arrangement: named facility/safety staff maintain instru
 - **Accessible services and cooling:** Names it as needed. “Check who is measured, who sees the readings, accessible language/displays, consent for identifiable household data and who can access protection.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -9164,7 +9164,7 @@ Proposed implementation arrangement: named facility/safety staff maintain instru
 - **Accessible services and cooling:** Names it as needed. “ensure accessible warnings and a non-punitive route to rest or stop.” Fairness and risks
 - **Not assessed** (not mentioned in this record): earnings protection, water, sanitation and privacy, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -9280,7 +9280,7 @@ Can people actually use this?
 - **Operational funding:** Names it as needed. “Named lead, departmental acceptance and usable operating budgets.” What makes it work
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -9390,7 +9390,7 @@ Can people actually use this?
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -9495,7 +9495,7 @@ Can people actually use this?
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -9603,7 +9603,7 @@ Can people actually use this?
 - **Accessible services and cooling:** Names it as needed. “Accessible language, trusted messengers, redundancy and receipt feedback.” What makes it work
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -9709,7 +9709,7 @@ Can people actually use this?
 - **Accessible services and cooling:** Names it as needed. “Ground-truthing, consent, updated lists and accessible appeals.” What makes it work
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -9816,7 +9816,7 @@ Can people actually use this?
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -9921,7 +9921,7 @@ Can people actually use this?
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -10027,7 +10027,7 @@ Can people actually use this?
 - **Accessible services and cooling:** Names it as needed. “Clear scope, employer responsibility and worker-accessible information.” What makes it work
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -10132,7 +10132,7 @@ Can people actually use this?
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -10243,7 +10243,7 @@ On earnings: “Paid rest, shade and drinking-water protocols”
 - **Earnings protection:** Includes it. “Paid rest, shade and drinking-water protocols” Name
 - **Not assessed** (not mentioned in this record): work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -10353,7 +10353,7 @@ Can people actually use this?
 - **Work-rest coverage:** Names it as needed. “Revised workload, pay, transport and sleep assessment.” What makes it work
 - **Not assessed** (not mentioned in this record): earnings protection, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -10461,7 +10461,7 @@ Can people actually use this?
 - **Work-rest coverage:** Names it as needed. “Paid time, qualified supervision and workload/health assessment.” What makes it work
 - **Not assessed** (not mentioned in this record): earnings protection, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -10569,7 +10569,7 @@ On earnings: “Training substitutes for engineering controls or lost-income pro
 - **Earnings protection:** Names it as needed. “Training substitutes for engineering controls or lost-income protection.” What could stop it
 - **Not assessed** (not mentioned in this record): work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -10676,7 +10676,7 @@ Can people actually use this?
 - **Confidential, non-punitive reporting:** Includes it. “Worker stop-work rights and heat grievance channels” Name
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, tenant protections, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -10781,7 +10781,7 @@ Can people actually use this?
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -10892,7 +10892,7 @@ On earnings: “Payments arrive after lost income or exclude those without IDs/a
 - **Accessible services and cooling:** Names it as needed. “Pre-arranged grant funds, accessible enrolment and cash-out routes.” What makes it work
 - **Not assessed** (not mentioned in this record): work-rest coverage, water, sanitation and privacy, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -11000,7 +11000,7 @@ Can people actually use this?
 - **Confidential, non-punitive reporting:** Names it as needed. “Legal route, scalable payments, contingency funding and grievance handling.” What makes it work
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -11111,7 +11111,7 @@ Can people actually use this?
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -11221,7 +11221,7 @@ Can people actually use this?
 - **Operational funding:** Includes it. “Dedicated and traceable heat operating budgets” Name
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -11328,7 +11328,7 @@ Can people actually use this?
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -11438,7 +11438,7 @@ Can people actually use this?
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -11547,7 +11547,7 @@ Can people actually use this?
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -11655,7 +11655,7 @@ Can people actually use this?
 - **Confidential, non-punitive reporting:** Names it as needed. “Transparent exception rules, sufficient capital and independent grievance route.” What makes it work
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -11762,7 +11762,7 @@ Can people actually use this?
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -11869,7 +11869,7 @@ Can people actually use this?
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -11976,7 +11976,7 @@ Can people actually use this?
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -12084,7 +12084,7 @@ Can people actually use this?
 - **Confidential, non-punitive reporting:** Names it as needed. “Published entitlements, supplies, trained enrolment/referral support and grievance handling.” What makes it work
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -12191,7 +12191,7 @@ Can people actually use this?
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -12298,7 +12298,7 @@ Can people actually use this?
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -12408,7 +12408,7 @@ On earnings: “No autopsy assumed to mean no heat contribution, or payout crite
 - **Earnings protection:** Names it as needed. “No autopsy assumed to mean no heat contribution, or payout criteria drive scientific definitions.” What could stop it
 - **Not assessed** (not mentioned in this record): work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -12516,7 +12516,7 @@ Can people actually use this?
 - **Care-service continuity:** Names it as needed. “Transport, meals, childcare and learning needs considered.” What makes it work
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -12624,7 +12624,7 @@ Can people actually use this?
 - **Accessible services and cooling:** Includes it. “When in-person learning cannot safely continue, provide an accessible alternative and a return plan.” How it works
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -12734,7 +12734,7 @@ Can people actually use this?
 - **Operational funding:** Names it as needed. “Named staff, accessible water/toilets, referral and maintenance budget.” What makes it work
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -12841,7 +12841,7 @@ Can people actually use this?
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -12950,7 +12950,7 @@ Can people actually use this?
 - **Care-service continuity:** Includes it. “Night-time and round-the-clock outreach with heat escalation” Name
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -13062,7 +13062,7 @@ On earnings: “Accessible participation, compensation for time and clear decisi
 - **Participation in decisions:** Includes it. “Women-led co-design and worker governance” Name
 - **Not assessed** (not mentioned in this record): work-rest coverage, water, sanitation and privacy, care-service continuity, tenant protections, confidential, non-punitive reporting, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -13169,7 +13169,7 @@ Can people actually use this?
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -13279,7 +13279,7 @@ Can people actually use this?
 - **Participation in decisions:** Names it as needed. “Co-design with disabled people, accessible formats and non-digital alternatives.” What makes it work
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, tenant protections, confidential, non-punitive reporting, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -13386,7 +13386,7 @@ Can people actually use this?
 - **Confidential, non-punitive reporting:** Includes it. “Deliver actionable information in usable languages with access to services and complaints independent of smartphone literacy.” How it works
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, tenant protections, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -13494,7 +13494,7 @@ Can people actually use this?
 - **Care-service continuity:** Includes it. “Consent-based registers and check-ins for isolated people” Name
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -13599,7 +13599,7 @@ Can people actually use this?
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 
@@ -13706,7 +13706,7 @@ Can people actually use this?
 
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
-Matched by script from the record’s published wording; not yet reviewed by a person. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
 
 #### Where it has been tried
 

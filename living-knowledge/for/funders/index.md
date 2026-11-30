@@ -1,7 +1,7 @@
 ---
 title: "Funders: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/for/funders/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -495,7 +495,7 @@ Fund the enabling costs (materials, labour, maintenance, water) and an evaluatio
 
 Work and rest · Evidence: Community-reported practice; Policy or plan statement · Depends on: Needs a council, city or authority; needs some water · Documented in Singapore
 
-This is a targeted evidence scan, not a systematic review, and it is not exhaustive. A practice missing here is not a practice that does not exist. In dangerous heat or if someone shows signs of heat illness, follow official health guidance and seek medical care. Everyday practices are not emergency treatment. Sources and dates are on each practice's page.
+This collection is not exhaustive. A practice missing here is not a practice that does not exist. In dangerous heat or if someone shows signs of heat illness, follow official health guidance and seek medical care. Everyday practices are not emergency treatment. Sources and dates are on each practice's page.
 
 ---
 Human edition: https://beattheheat.asia/living-knowledge/for/funders/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

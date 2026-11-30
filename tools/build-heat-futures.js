@@ -140,7 +140,6 @@ module.exports = function heatFutures({ page, write, esc, hero, V }) {
       <h2 class="hub-h" id="hf-me-h">Sources and method</h2>
       ${register}
       <details class="hf-det"><summary>Why there is no humid-heat projection here</summary><p>A humid-heat measure needs temperature and humidity from the same day. Combining separately averaged or separately maximised values would invent extremes, so this dashboard uses only measures computed by the data provider from daily values. For how heat and humidity combine, see <a href="/wet-bulb-wall/">The wet-bulb wall</a>.</p></details>
-      <details class="hf-det"><summary>Maintenance</summary><p>To refresh the climate values, run <code>research/2026-11/heat-futures/extract.py</code> (needs the netCDF4 Python package, a one-off step), rebuild, and run <code>node tools/check-heat-futures.js</code>. The protection pathways are editorial and live in <code>heat-futures/futures-core.js</code>.</p></details>
       <p class="hf-meta">See also: <a href="/heat-tools/cckp/">The World Bank Climate Change Knowledge Portal in the Heat Tool Finder</a> · <a href="/cities/">City pages, with station records in “Heat over time”</a> · <a href="/wet-bulb-wall/">The wet-bulb wall</a>.</p>
     </section>
   </div>

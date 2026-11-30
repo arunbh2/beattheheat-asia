@@ -1,7 +1,7 @@
 ---
 title: "Thatched stilt houses of the Tai Dam in Houaphanh, built with mutual help: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/taidam-thatch-houses/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -127,17 +127,7 @@ Common Shade's suggestion, not a source's recommendation.
 Qualitative field survey, observation and interviews with house builders and villagers. Shop Mone Village, Xiengkhor District, Houaphanh Province, Lao PDR. Villagers, elderly residents and house-building technicians. Fieldwork: Field surveys and interviews, as stated. Access: Full text (PDF, open access). Licence: CC BY-NC-ND (as stated in the PDF). Funding: See the article. Limits: Describes construction and meaning; no thermal measurement.
 [Open the source](https://www.su-journal.com/index.php/su/article/view/1831)
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 29 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

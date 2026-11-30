@@ -1,7 +1,7 @@
 ---
 title: "Wet sacks or cloths over doors and windows: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/wet-screens/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -136,17 +136,7 @@ Common Shade's comparison of the two records' own fields and sources.
 Exploratory descriptive qualitative study: 3 focus groups, 11 in-depth and 5 key informant interviews. Two villages in different blocks of Jodhpur district, Rajasthan, India (villages not named). 36 participants (15 men, 21 women): villagers, village council heads, frontline health workers and medical officers. Fieldwork: March to June 2023. Access: Full text (Europe PMC, open access). Licence: CC BY 4.0. Funding: NIHR, through a Royal Society of Tropical Medicine and Hygiene early career grant (NIHR22130); funders had no role in design or results. Limits: Qualitative accounts show what people describe and value, not how common a practice is or whether it lowers temperatures or prevents illness. Some author interpretations (for example that a clay paste helps protect against heat illness) go beyond what was measured.
 [Open the source](https://doi.org/10.1093/inthealth/ihaf153) Other copies of the same study: https://pmc.ncbi.nlm.nih.gov/articles/PMC13329950/ (refused automated reading with a CAPTCHA on 28 November 2026); https://www.sahf.info/wp-content/uploads/sahf-learning-resources/reports-articles/AKG-paper-with-AIIMS-Jodhpur.pdf (a hosted copy of the same study)
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 29 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

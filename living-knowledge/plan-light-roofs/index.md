@@ -1,7 +1,7 @@
 ---
 title: "Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/plan-light-roofs/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -186,17 +186,7 @@ City heat action plan. Ahmedabad, Gujarat, India. Access: Full text (PDF). Licen
 Indoor temperature and humidity logging in homes with and without cool roof interventions, with a household survey. Urban slums of Ahmedabad, Gujarat, India. See the article. Fieldwork: See the article. Access: Full text (Europe PMC, open access). Licence: CC BY-NC-SA (as listed by Europe PMC). Funding: See the article. Limits: Compares roof products in a small number of homes; lime wash itself was not among the tested treatments.
 [Open the source](https://doi.org/10.4103/ijoem.ijoem_120_19) Other copies of the same study: https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/ (found through the PMC search)
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 28 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

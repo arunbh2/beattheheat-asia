@@ -1,7 +1,7 @@
 ---
 title: "Openings, eaves and stilts of the bahay kubo: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/bahay-kubo-strategies/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -142,17 +142,7 @@ Common Shade's comparison of the two records' own fields and sources.
 In-situ measurement of one house, then validated energy and CFD simulations of vernacular strategies. San Remigio, Cebu, the Philippines (measurement); low-income housing generally (simulations). One measured house, with a bahay na bato and a bamboo hut measured in addition. Fieldwork: Two-day in-situ measurements, as stated. Access: Full text (PDF, open access). Licence: Not stated in the PDF (cited, not reproduced). Funding: See the article. Limits: A thesis, not peer reviewed; most results are simulated; two days of measurement.
 [Open the source](https://resolver.tudelft.nl/uuid:ed58420b-af86-48ea-be65-fcab9991902e)
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 29 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

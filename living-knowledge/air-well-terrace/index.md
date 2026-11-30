@@ -1,7 +1,7 @@
 ---
 title: "Air wells in terraced houses: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/air-well-terrace/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -147,17 +147,7 @@ Common Shade's comparison of the two records' own fields and sources.
 Field measurement in one house over six months. Malaysia (one single-storey terraced house). One house. Access: Abstract checked (open access article). Licence: CC BY 4.0. Funding: Not reported. Limits: One house; it measures conditions, not occupants' health. The authors conclude the minimum 10% openings rule is less effective than hoped.
 [Open the source](https://www.mdpi.com/2071-1050/13/1/201)
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 29 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

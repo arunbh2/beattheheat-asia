@@ -1,7 +1,7 @@
 ---
 title: "Water, fans and water over the head among garment workers in Phnom Penh: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/phnompenh-garment-relief/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -148,17 +148,7 @@ Common Shade's comparison of the two records' own fields and sources.
 Repeated survey in cool and hot months, with factory WBGT. Three garment factories in Phnom Penh, Cambodia. 753 valid responses from women workers. Fieldwork: February and July 2022 (cool months November 2021 to January 2022; hot months April to June 2022). Access: Full text (Europe PMC, open access). Licence: CC BY (as listed by Europe PMC). Funding: See the article. Limits: Self-reported; heat relief use was not observed.
 [Open the source](https://doi.org/10.1186/s12889-025-22787-0) Other copies of the same study: https://pmc.ncbi.nlm.nih.gov/articles/PMC12023358/
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 29 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

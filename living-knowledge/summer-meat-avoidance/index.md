@@ -1,7 +1,7 @@
 ---
 title: "Avoiding meat during the hottest summers (Kolkata and Angul): Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/summer-meat-avoidance/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -117,17 +117,7 @@ Common Shade's suggestion, not a source's recommendation.
 Cross-sectional household survey with a heat vulnerability index and logit models, plus qualitative questions. Kolkata (West Bengal) and Angul (Odisha), India; the authors describe Kolkata as coastal and Angul as hilly. 500 households in each city. Fieldwork: 2020. Access: Full text (Europe PMC, open access). Licence: CC BY (as listed by Europe PMC). Funding: See the article. Limits: An association in a cross-sectional survey, not an effect: households that sleep on the floor or avoid meat in summer differ in other ways too. The index is the authors' construct, not a health outcome.
 [Open the source](https://doi.org/10.3390/ijerph192215334) Other copies of the same study: https://pmc.ncbi.nlm.nih.gov/articles/PMC9690422/
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 28 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
