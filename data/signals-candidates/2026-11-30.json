@@ -1,0 +1,80 @@
+{
+ "about": "Candidates for Signals from the weekly harvest (tools/signals-harvest.js). Not published and not evidence: each is a lead for a person to review. Set decision to 'propose' to take one into a research batch (its sources are then staged and checked like any other), 'context' to keep it as context on the heat season for the monthly briefing's editor (never a Signals record), or 'skip'. The kind and use hints come from words in the feed, not from a step on the ladder.",
+ "run": {
+  "date": "2026-11-30",
+  "since": "2026-11-22",
+  "days": 8
+ },
+ "searched_places": [
+  "bangladesh",
+  "cambodia",
+  "india",
+  "indonesia",
+  "lao",
+  "malaysia",
+  "myanmar",
+  "nepal",
+  "pakistan",
+  "philippines",
+  "singapore",
+  "sri-lanka",
+  "thailand",
+  "viet-nam",
+  "region"
+ ],
+ "feeds": [
+  {
+   "name": "ReliefWeb: reports on heat (API)",
+   "url": "https://api.reliefweb.int/v2/reports",
+   "status": "waiting for an approved app name (RELIEFWEB_APPNAME secret not set)",
+   "items": 0
+  },
+  {
+   "name": "PreventionWeb: news",
+   "url": "https://www.preventionweb.net/rss.xml",
+   "status": "OK",
+   "items": 40,
+   "kept": 1
+  },
+  {
+   "name": "UN News: climate change",
+   "url": "https://news.un.org/feed/subscribe/en/news/topic/climate-change/feed/rss.xml",
+   "status": "OK",
+   "items": 30,
+   "kept": 0
+  },
+  {
+   "name": "UN News: Asia Pacific",
+   "url": "https://news.un.org/feed/subscribe/en/news/region/asia-pacific/feed/rss.xml",
+   "status": "OK",
+   "items": 30,
+   "kept": 0
+  },
+  {
+   "name": "WHO: news",
+   "url": "https://www.who.int/rss-feeds/news-english.xml",
+   "status": "OK",
+   "items": 83,
+   "kept": 0
+  }
+ ],
+ "candidates": [
+  {
+   "title": "Study reveals rising ‘double threat’ of wildfire smoke and heatwaves in Indonesia",
+   "url": "https://www.preventionweb.net/news/study-reveals-rising-double-threat-wildfire-smoke-and-heatwaves-indonesia",
+   "feed": "PreventionWeb: news",
+   "published": "2026-11-27",
+   "places": [
+    "indonesia"
+   ],
+   "kind_hint": "finding",
+   "use_hint": "season context",
+   "heat_terms": [
+    "heatwaves",
+    "heatwave"
+   ],
+   "summary": "A Monash University study finds that days of combined wildfire smoke and heatwave exposure have become more common worldwide, with Indonesia recording the highest number of people affected, 101 million a year in 2010–2019.",
+   "decision": "pending"
+  }
+ ]
+}
