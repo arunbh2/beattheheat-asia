@@ -41,7 +41,8 @@
   "where": "Disability and heat scan",
   "expect": [
    "58% reported heat sensitivity"
-  ]
+  ],
+  "archive": "https://web.archive.org/web/20260610011929/https://pmc.ncbi.nlm.nih.gov/articles/PMC3056752/"
  },
  {
   "id": "dh-medicare-meds",
@@ -71,7 +72,8 @@
   "expect": [
    "9953 mental disorder deaths",
    "without obvious evidence of adaptation to heatwaves"
-  ]
+  ],
+  "archive": "https://web.archive.org/web/20261130073844/https://pmc.ncbi.nlm.nih.gov/articles/PMC12319355/"
  },
  {
   "id": "dh-china-dementia",
@@ -86,7 +88,8 @@
   "expect": [
    "399,036 death cases",
    "1.459"
-  ]
+  ],
+  "archive": "https://web.archive.org/web/20261130073910/https://pmc.ncbi.nlm.nih.gov/articles/PMC11490898/"
  },
  {
   "id": "dh-ny-bhd",
@@ -116,7 +119,8 @@
   "expect": [
    "26 mental health teams",
    "maximum indoor temperature bylaws"
-  ]
+  ],
+  "archive": "https://web.archive.org/web/20261130074055/https://pmc.ncbi.nlm.nih.gov/articles/PMC13520974/"
  },
  {
   "id": "dh-older-mental-meta",
@@ -131,7 +135,8 @@
   "expect": [
    "76 studies were deemed eligible",
    "primarily from mainland China and North America"
-  ]
+  ],
+  "archive": "https://web.archive.org/web/20250430152056/https://pmc.ncbi.nlm.nih.gov/articles/PMC11675999/"
  },
  {
   "id": "dh-japan-dementia",
@@ -161,7 +166,8 @@
   "expect": [
    "5.075",
    "no significant difference in relative risk was observed between the mild"
-  ]
+  ],
+  "archive": "https://web.archive.org/web/20250227025559/https://pmc.ncbi.nlm.nih.gov/articles/PMC10859370/"
  },
  {
   "id": "dh-pwd-sysreview",
@@ -190,7 +196,8 @@
   "expect": [
    "Fourteen articles were included",
    "PWD involvement in inclusive disaster planning"
-  ]
+  ],
+  "archive": "https://web.archive.org/web/20260718185209/https://pmc.ncbi.nlm.nih.gov/articles/PMC12851282/"
  },
  {
   "id": "dh-hfps-data",
@@ -219,7 +226,8 @@
   "expect": [
    "38 articles met the inclusion criteria",
    "there was one randomized controlled trial"
-  ]
+  ],
+  "archive": "https://web.archive.org/web/20261130074437/https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12851312/fullTextXML"
  },
  {
   "id": "dh-deaf-israel",
@@ -264,7 +272,8 @@
   "expect": [
    "Twenty studies were included",
    "inconsistent and inaccessible communication of transportation-related information"
-  ]
+  ],
+  "archive": "https://web.archive.org/web/20260721005722/https://pmc.ncbi.nlm.nih.gov/articles/PMC12652914/"
  },
  {
   "id": "dh-iran-mobility",
@@ -339,7 +348,8 @@
   "expect": [
    "household-centered framework for climate-health equity",
    "Direct evidence linking climate disruption, increased caregiving demands, and maternal mental health remains limited"
-  ]
+  ],
+  "archive": "https://web.archive.org/web/20260926050622/https://www.frontiersin.org/journals/environmental-health/articles/10.3389/fenvh.2026.1877880/full"
  },
  {
   "id": "dh-bd-sanitation",
@@ -354,7 +364,8 @@
   "expect": [
    "1021 people with disabilities",
    "Privacy concerns and reliance on caregivers led many, especially women, to restrict toileting"
-  ]
+  ],
+  "archive": "https://web.archive.org/web/20261130075018/https://pmc.ncbi.nlm.nih.gov/articles/PMC12997332/"
  },
  {
   "id": "dh-id-wash",
@@ -413,7 +424,8 @@
   "expect": [
    "Situations of risk and humanitarian emergencies",
    "all necessary measures to ensure the protection and safety of persons with disabilities in situations of risk"
-  ]
+  ],
+  "archive": "https://web.archive.org/web/20260927121513/https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-11-situations-of-risk-and-humanitarian-emergencies.html"
  },
  {
   "id": "dh-crpd-art9",
@@ -427,7 +439,8 @@
   "expect": [
    "Accessibility",
    "information and communications"
-  ]
+  ],
+  "archive": "https://web.archive.org/web/20240430085248/https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-9-accessibility.html"
  },
  {
   "id": "dh-wg-ss",
@@ -440,6 +453,7 @@
   "where": "Disability and heat scan",
   "expect": [
    "Short Set on Functioning"
-  ]
+  ],
+  "archive": "https://web.archive.org/web/20261120163234/https://www.washingtongroup-disability.com/question-sets/wg-short-set-on-functioning-wg-ss/"
  }
 ]
