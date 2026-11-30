@@ -51,7 +51,7 @@ Who already offers protection from heat, who funds it, which new businesses and 
 
 ## What we found
 
-[188businesses already offer protection from heat128 of them work in South or Southeast Asia, from cool roofs and efficient fans to cold storage, heat sensors and heat insurance.](https://beattheheat.asia/heat-economy/businesses/)[Mostof the funding we could trace has a clear buyerIt went to cooling equipment, cold storage, shared cooling networks and heat data, where someone pays for a product or a contract.](https://beattheheat.asia/heat-economy/money/)[25 of 32ideas need public or shared fundingTo reach the people who need them most: paid rest, cool rooms, care for heat illness, warnings that reach everyone.](https://beattheheat.asia/heat-economy/opportunities/)[1big open questionWho ends up using these products? Published information rarely says whether they reach families on the lowest incomes. Ask any supplier whether it reaches them, and women and persons with disabilities too, and share what you find.](#who-carries)
+[192businesses already offer protection from heat129 of them work in South or Southeast Asia, from cool roofs and efficient fans to cold storage, heat sensors and heat insurance.](https://beattheheat.asia/heat-economy/businesses/)[Mostof the funding we could trace has a clear buyerIt went to cooling equipment, cold storage, shared cooling networks and heat data, where someone pays for a product or a contract.](https://beattheheat.asia/heat-economy/money/)[25 of 32ideas need public or shared fundingTo reach the people who need them most: paid rest, cool rooms, care for heat illness, warnings that reach everyone.](https://beattheheat.asia/heat-economy/opportunities/)[1big open questionWho ends up using these products? Published information rarely says whether they reach families on the lowest incomes. Ask any supplier whether it reaches them, and women and persons with disabilities too, and share what you find.](#who-carries)
 
 The lesson running through all of it: protection works when someone is clearly responsible for buying it, paying for it and keeping it working, and when the people it is for can actually use it.
 
@@ -203,7 +203,7 @@ Paints, coatings and sheets that reflect sunlight, so less heat gets into the bu
 
 **Can help break:** [The cooling trap](https://beattheheat.asia/#loop-cooling) · [The energy-poverty trap](https://beattheheat.asia/#loop-energypoverty) · [The sleepless-nights loop](https://beattheheat.asia/#loop-sleep) · [The poverty–heat trap](https://beattheheat.asia/#loop-poverty)
 
-[12 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=cool-roofs)
+[13 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=cool-roofs)
 
 ### Cooler building design
 
@@ -223,7 +223,7 @@ Shading, insulation, false ceilings, ventilation and layouts that keep buildings
 
 **Can help break:** [The sleepless-nights loop](https://beattheheat.asia/#loop-sleep) · [The lost-schooling loop](https://beattheheat.asia/#loop-school) · [The cooling trap](https://beattheheat.asia/#loop-cooling) · [The energy-poverty trap](https://beattheheat.asia/#loop-energypoverty) · [The displacement loop](https://beattheheat.asia/#loop-displacement)
 
-[9 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=passive-buildings)
+[10 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=passive-buildings)
 
 ### Shade and greenery
 
@@ -243,7 +243,7 @@ Shade structures, trees and planting in streets, markets, bus stops and schoolya
 
 **Can help break:** [The dying-green loop](https://beattheheat.asia/#loop-deadgreen) · [The green-displacement loop](https://beattheheat.asia/#loop-greendisplace) · [The cooling trap](https://beattheheat.asia/#loop-cooling) · [The poverty–heat trap](https://beattheheat.asia/#loop-poverty)
 
-[2 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=shade-greening)
+[3 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=shade-greening)
 
 ### Efficient fans
 
@@ -505,7 +505,7 @@ Training, cooling and equipment that keep clinics working in a heatwave and help
 
 **Can help break:** [The overwhelmed-clinic loop](https://beattheheat.asia/#loop-clinic) · [The invisible-deaths loop](https://beattheheat.asia/#loop-invisible) · [The medical-debt trap](https://beattheheat.asia/#loop-debt) · [The reactive-spending loop](https://beattheheat.asia/#loop-reactive)
 
-[7 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=heat-ready-healthcare)
+[8 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=heat-ready-healthcare)
 
 ### Power for cooling
 

@@ -170,7 +170,7 @@ No checked record for this place yet; the records describe what has been found, 
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 
-71 businesses work in India
+72 businesses work in India
 
 - [Airveda - weather stations](https://beattheheat.asia/heat-economy/businesses/airveda/) Start-up
 - [Ambee](https://beattheheat.asia/heat-economy/businesses/ambee/) Start-up
@@ -213,6 +213,7 @@ No checked record for this place yet; the records describe what has been found, 
 - [Kirloskar Chillers](https://beattheheat.asia/heat-economy/businesses/kirloskar-chillers/) Established company
 - [Kirloskar Pneumatic - refrigeration and air conditioning](https://beattheheat.asia/heat-economy/businesses/kirloskar-pneumatic/) Established company
 - [LG Electronics - India AC business](https://beattheheat.asia/heat-economy/businesses/lg/) Established company
+- [Mahila Housing Trust - cool roofs](https://beattheheat.asia/heat-economy/businesses/mahila-housing-trust/) Non-profit organisation
 - [Mahyco](https://beattheheat.asia/heat-economy/businesses/mahyco/) Established company
 - [Mitsubishi Electric - India AC business](https://beattheheat.asia/heat-economy/businesses/mitsubishi/) Established company
 - [New Leaf Dynamic Technologies](https://beattheheat.asia/heat-economy/businesses/newleaf/) Small or medium business

@@ -13640,7 +13640,7 @@
   "changed": "2026-11-28"
  },
  "/cities/ahmedabad/": {
-  "hash": "51541e703531dded",
+  "hash": "af1b799910c8a9b8",
   "changed": "2026-11-30"
  },
  "/cities/ahmedabad/who-is-doing-what/": {
@@ -13652,7 +13652,7 @@
   "changed": "2026-11-30"
  },
  "/cities/bengaluru/": {
-  "hash": "c8a05fd9c3ee9885",
+  "hash": "9886f340197e2c63",
   "changed": "2026-11-30"
  },
  "/cities/bengaluru/who-is-doing-what/": {
@@ -13660,7 +13660,7 @@
   "changed": "2026-11-30"
  },
  "/cities/bhubaneswar/": {
-  "hash": "7b8ce8cc86f33aa4",
+  "hash": "2814cd188356599e",
   "changed": "2026-11-30"
  },
  "/cities/bhubaneswar/who-is-doing-what/": {
@@ -13672,7 +13672,7 @@
   "changed": "2026-11-30"
  },
  "/cities/chennai/": {
-  "hash": "e6d46c7133981b99",
+  "hash": "224d9072dd0181be",
   "changed": "2026-11-30"
  },
  "/cities/chennai/who-is-doing-what/": {
@@ -13688,7 +13688,7 @@
   "changed": "2026-11-30"
  },
  "/cities/delhi/": {
-  "hash": "73026d0be1683a48",
+  "hash": "f39c8e7a6ef145bc",
   "changed": "2026-11-30"
  },
  "/cities/delhi/who-is-doing-what/": {
@@ -13712,7 +13712,7 @@
   "changed": "2026-11-30"
  },
  "/cities/hyderabad/": {
-  "hash": "6b22da68bb828ed6",
+  "hash": "8f990a653b28f2cd",
   "changed": "2026-11-30"
  },
  "/cities/hyderabad/who-is-doing-what/": {
@@ -13732,7 +13732,7 @@
   "changed": "2026-11-28"
  },
  "/cities/kolkata/": {
-  "hash": "d6292a712b9b9c9e",
+  "hash": "3e15a72ffa92853f",
   "changed": "2026-11-30"
  },
  "/cities/kolkata/who-is-doing-what/": {
@@ -13744,7 +13744,7 @@
   "changed": "2026-11-30"
  },
  "/cities/mumbai/": {
-  "hash": "613fb102ca06a650",
+  "hash": "e97be6ceccda81b7",
   "changed": "2026-11-30"
  },
  "/cities/mumbai/who-is-doing-what/": {
@@ -13788,7 +13788,7 @@
   "changed": "2026-11-30"
  },
  "/countries/india/": {
-  "hash": "c70baed6f0f8a61f",
+  "hash": "c9bd6e02fa6c0be5",
   "changed": "2026-11-30"
  },
  "/countries/indonesia/": {
@@ -13840,11 +13840,11 @@
   "changed": "2026-11-26"
  },
  "/for-ai/": {
-  "hash": "ecf6d18720b09b12",
+  "hash": "7f7dbb59e756c0c0",
   "changed": "2026-11-30"
  },
  "/fund/": {
-  "hash": "4e1e1840f6171e62",
+  "hash": "9b90b9d04f157e0b",
   "changed": "2026-11-30"
  },
  "/glossary/": {
@@ -13872,11 +13872,11 @@
   "changed": "2026-11-29"
  },
  "/heat-economy/": {
-  "hash": "ae5954183992c688",
+  "hash": "3208e2eb2704e849",
   "changed": "2026-11-30"
  },
  "/heat-economy/businesses/": {
-  "hash": "8cc97df1a6eeac94",
+  "hash": "05fce0b0eea7a240",
   "changed": "2026-11-30"
  },
  "/heat-economy/businesses/75f/": {
@@ -14299,6 +14299,10 @@
   "hash": "c0afcd8a4c10fb5e",
   "changed": "2026-10-01"
  },
+ "/heat-economy/businesses/mahila-housing-trust/": {
+  "hash": "0a0258f6dd4fafdf",
+  "changed": "2026-10-01"
+ },
  "/heat-economy/businesses/mahyco/": {
   "hash": "62f865e6d0c222d4",
   "changed": "2026-10-01"
@@ -14351,6 +14355,10 @@
   "hash": "04135a824cc850ad",
   "changed": "2026-11-30"
  },
+ "/heat-economy/businesses/nexleaf/": {
+  "hash": "7c4abf1252410720",
+  "changed": "2026-10-01"
+ },
  "/heat-economy/businesses/nippon/": {
   "hash": "5db3fdc85092ed70",
   "changed": "2026-11-30"
@@ -14374,6 +14382,10 @@
  "/heat-economy/businesses/orient/": {
   "hash": "21d90ddb87a3bc5b",
   "changed": "2026-11-30"
+ },
+ "/heat-economy/businesses/owens-corning/": {
+  "hash": "5af8f6818f23ba64",
+  "changed": "2026-10-01"
  },
  "/heat-economy/businesses/oxycool/": {
   "hash": "9d8c272eebe785b9",
@@ -14513,6 +14525,10 @@
  },
  "/heat-economy/businesses/stellapps/": {
   "hash": "4d65f898ca7c62e7",
+  "changed": "2026-10-01"
+ },
+ "/heat-economy/businesses/sugi/": {
+  "hash": "bd1cc036c55287b5",
   "changed": "2026-10-01"
  },
  "/heat-economy/businesses/sundanzer/": {
@@ -15748,7 +15764,7 @@
   "changed": "2026-11-30"
  },
  "/sources/": {
-  "hash": "f920c2acdfb0e8bd",
+  "hash": "7cbe09a11a95e99a",
   "changed": "2026-11-30"
  },
  "/the-web/": {

@@ -9910,7 +9910,7 @@ The questions are Common Shade's suggestions, drawn from the evidence above.
 
 https://beattheheat.asia/heat-economy/businesses/
 
-Start-ups, small businesses, social enterprises, non-profits and established companies, from cool roofs and efficient fans to cold storage, heat sensors and insurance. 128 of them work in South or Southeast Asia.
+Start-ups, small businesses, social enterprises, non-profits and established companies, from cool roofs and efficient fans to cold storage, heat sensors and insurance. 129 of them work in South or Southeast Asia.
 
 Each listing says what the business offers in its own words, who buys and uses it, who pays, and the questions to ask. Nothing here is tested by Common Shade, and being listed is not a recommendation.
 
@@ -9921,7 +9921,6 @@ Data: https://beattheheat.asia/heat-economy/data/businesses.json (versioned JSON
 Where this list is thin, there may be room for a business, a public service or a partnership. A short list describes the records gathered so far, not the market, and a place with no listing may still have businesses this search did not reach.
 
 Kinds of protection with fewer than three businesses listed:
-- Shade and greenery: 2. Tree-planting organisations, shade-net makers and shade-structure firms in India and Singapore were searched; the listed organisations are non-profits, and no shade business page could be read automatically.
 - Ways to pay for cooling: No business listed yet. Pay-as-you-go solar, appliance credit and cooling-as-a-service providers in India, Bangladesh, Cambodia, Kenya and Singapore were searched. Their pages either could not be checked automatically or did not describe paying for cooling, so none is listed yet.
 - Drinking water in the heat: 2. Drinking water kiosks and water enterprises in India, Nepal and Cambodia were searched; their pages describe safe water but not its use in the heat, so only water coolers are listed.
 
@@ -10042,6 +10041,7 @@ Countries with few or no businesses listed:
 - Kuchofuku - fan-cooled clothing (Small or medium business; Cooling for workers; Japan): Work clothing with built-in fans that cool the body by evaporating sweat. Who pays: Employers and businesses. https://beattheheat.asia/heat-economy/businesses/kuchofuku/
 - LG Electronics - India AC business (Established company; Efficient air conditioning; India): Room or commercial air-conditioning equipment from the named supplier’s published cooling catalogue. https://beattheheat.asia/heat-economy/businesses/lg/
 - LLumar window films (Established company; Cooler building design; United States): Solar control window films that the company says reduce heat and glare. Who pays: Households. https://beattheheat.asia/heat-economy/businesses/llumar/
+- Mahila Housing Trust - cool roofs (Non-profit organisation; Cool roofs; India): Habitat work with women in informal settlements, including cool roofs and support for city heat action plans. Who pays: Several payers. https://beattheheat.asia/heat-economy/businesses/mahila-housing-trust/
 - Mahyco (Established company; Heat-tolerant farming; India): Seeds that the company says are bred to be resilient to drought, heat, salt, pests and diseases. Who pays: Households. https://beattheheat.asia/heat-economy/businesses/mahyco/
 - Marcel - air coolers and air conditioning (Established company; Evaporative coolers; Bangladesh): Air coolers and air conditioners among its home appliances in Bangladesh. Who pays: Households. https://beattheheat.asia/heat-economy/businesses/marcel-bd/
 - Masterkool (Small or medium business; Evaporative coolers; Thailand): Evaporative coolers and evaporative cooling systems for factories, warehouses, shopping centres and gyms. Who pays: Employers and businesses. https://beattheheat.asia/heat-economy/businesses/masterkool/
@@ -10056,12 +10056,14 @@ Countries with few or no businesses listed:
 - National Central Cooling Company (Tabreed) (Established company; Shared cooling networks; United Arab Emirates): District cooling plant development and operation serving contracted buildings. https://beattheheat.asia/heat-economy/businesses/tabreed/
 - Netafim - greenhouse cooling (Established company; Heat-tolerant farming; Israel): Climate-controlled greenhouse systems, including cooling systems with pads and fans and screen systems. Who pays: Households. https://beattheheat.asia/heat-economy/businesses/netafim/
 - New Leaf Dynamic Technologies (Small or medium business; Cold storage for food and medicine; India): GreenCHILL biomass-powered refrigeration for farm and food-storage applications. https://beattheheat.asia/heat-economy/businesses/newleaf/
+- Nexleaf Analytics - vaccine cold chain (Non-profit organisation; Heat-ready health care; United States): Sensors and data that monitor vaccine refrigerators, so health systems can stop vaccines being damaged by temperature. Who pays: Public and donor programmes. https://beattheheat.asia/heat-economy/businesses/nexleaf/
 - Nielsen-Kellerman - Kestrel heat instruments (Established company; Heat sensors; United States): Kestrel 5400 portable WBGT and heat-stress instrumentation. https://beattheheat.asia/heat-economy/businesses/kestrel/
 - Nippon Paint - India cool-roof line (Established company; Cool roofs; India, Japan): Walltron Cool Roof coating documented in the manufacturer’s technical data sheet. https://beattheheat.asia/heat-economy/businesses/nippon/
 - Oizom - weather monitoring (Start-up; Heat sensors; India): Automatic weather stations measuring temperature and wind, alongside air quality monitors. Who pays: Cities and public agencies. https://beattheheat.asia/heat-economy/businesses/oizom/
 - Onida - air conditioning (Established company; Efficient air conditioning; India): Inverter air conditioners for Indian homes. Who pays: Households. https://beattheheat.asia/heat-economy/businesses/onida/
 - Orient Electric (Established company; Efficient fans; India): Commercially offered household/room fans; other cooling products are not assumed to share the same specifications. https://beattheheat.asia/heat-economy/businesses/orient/
 - Orient Electronics - Pakistan air conditioning (Established company; Efficient air conditioning; Pakistan): Inverter air conditioners for the Pakistan market. Who pays: Households. https://beattheheat.asia/heat-economy/businesses/orient-pk/
+- Owens Corning insulation (Established company; Cooler building design; United States): Residential and commercial insulation for walls, attics and floors. Who pays: Households. https://beattheheat.asia/heat-economy/businesses/owens-corning/
 - Oxycom (Small or medium business; Evaporative coolers; country not stated): IntrCooll two-stage adiabatic cooling and related pre-cooling for industrial/commercial settings. https://beattheheat.asia/heat-economy/businesses/oxycool/
 - Panasonic - India AC business (Established company; Efficient air conditioning; India): Room or commercial air-conditioning equipment from the named supplier’s published cooling catalogue. https://beattheheat.asia/heat-economy/businesses/panasonic/
 - Paxel - cold-chain services (Small or medium business; Cold storage for food and medicine; Indonesia): Delivery and fulfilment with documented same-day cold-chain services, refrigerated vehicles and transit cold storage. https://beattheheat.asia/heat-economy/businesses/paxel/
@@ -10097,6 +10099,7 @@ Countries with few or no businesses listed:
 - SP Group - district/centralised cooling (Established company; Shared cooling networks; Singapore, China): District and distributed cooling, with operating Singapore and Chongqing examples described. https://beattheheat.asia/heat-economy/businesses/spgroup/
 - SPACECOOL (Small or medium business; Cool roofs; Japan): Radiative-cooling films and related sheet products for structures and equipment. https://beattheheat.asia/heat-economy/businesses/spacecool/
 - Stellapps - cold chain management (Start-up; Cold storage for food and medicine; India): Monitoring and control of milk chilling centres and dairy cold chains. Who pays: Employers and businesses. https://beattheheat.asia/heat-economy/businesses/stellapps/
+- SUGi - urban forests (Non-profit organisation; Shade and greenery; United Kingdom, United States): Pocket forests planted in cities, with an urban heat profile recorded for each forest. Who pays: Several payers. https://beattheheat.asia/heat-economy/businesses/sugi/
 - SunDanzer (Small or medium business; Cold storage for food and medicine; country not stated): Solar household/freezer and medical refrigeration products. https://beattheheat.asia/heat-economy/businesses/sundanzer/
 - Sunhouse - fans and air coolers (Established company; Efficient fans; Vietnam): Ceiling, standing and mini fans, air coolers and air conditioners for Vietnamese homes. Who pays: Households. https://beattheheat.asia/heat-economy/businesses/sunhouse/
 - Superkul (Start-up; Cold storage for food and medicine; Indonesia): Chilled last-mile and mid-mile delivery for temperature-sensitive products. https://beattheheat.asia/heat-economy/businesses/superkul/

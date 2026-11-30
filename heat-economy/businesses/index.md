@@ -5,7 +5,7 @@ updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
-> 188 businesses offering protection from extreme heat, 128 working in South or Southeast Asia, with who pays, who could be left out and what to ask before buying.
+> 192 businesses offering protection from extreme heat, 129 working in South or Southeast Asia, with who pays, who could be left out and what to ask before buying.
 
 Who offers it?
 
@@ -17,12 +17,12 @@ Businesses offering protection, with what to ask before buying.
 
 The heat economy · Businesses
 
-# 188 businesses offering
+# 192 businesses offering
 protection from heat.
 
 **Watch: Businesses that protect from heat** · 0:36 · narrated, captions in the picture
 
-Start-ups, small businesses, social enterprises, non-profits and established companies, from cool roofs and efficient fans to cold storage, heat sensors and insurance. 128 of them work in South or Southeast Asia.
+Start-ups, small businesses, social enterprises, non-profits and established companies, from cool roofs and efficient fans to cold storage, heat sensors and insurance. 129 of them work in South or Southeast Asia.
 
 **About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://beattheheat.asia/join/).
 
@@ -37,7 +37,7 @@ Stage
 Works in South or Southeast Asia
 Reaches low-income users, as the source shows (0)
 
-## Cool roofs 12
+## Cool roofs 13
 
 Paints, coatings and sheets that reflect sunlight, so less heat gets into the building.
 
@@ -158,6 +158,24 @@ Households
 
 [Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/kansai-nerolac/) · [Questions to ask](#q-cool-roofs)
 
+Mahila Housing Trust - cool roofsNon-profit organisationIndiaHabitat work with women in informal settlements, including cool roofs and support for city heat action plans.
+
+#### Who buys it
+
+Programmes, funders and city partners
+
+#### Who uses it
+
+Women and households in informal settlements
+
+#### Who pays
+
+Several payers
+
+[Mahila Housing Trust - own website ](https://www.mahilahousingtrust.org/)
+
+[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/mahila-housing-trust/) · [Questions to ask](#q-cool-roofs)
+
 Nippon Paint - India cool-roof lineEstablished companyIndia, JapanWalltron Cool Roof coating documented in the manufacturer’s technical data sheet.
 
 #### Who buys it
@@ -236,7 +254,7 @@ Households
 
 [Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/tata-steel-colors/) · [Questions to ask](#q-cool-roofs)
 
-## Cooler building design 9
+## Cooler building design 10
 
 Shading, insulation, false ceilings, ventilation and layouts that keep buildings cool with little or no power.
 
@@ -329,6 +347,24 @@ Households
 
 [Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/llumar/) · [Questions to ask](#q-passive-buildings)
 
+Owens Corning insulationEstablished companyUnited StatesResidential and commercial insulation for walls, attics and floors.
+
+#### Who buys it
+
+Builders and home owners
+
+#### Who uses it
+
+People in the buildings
+
+#### Who pays
+
+Households
+
+[Owens Corning insulation - own website ](https://www.owenscorning.com/en-us/insulation/residential)
+
+[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/owens-corning/) · [Questions to ask](#q-passive-buildings)
+
 ROCKWOOL insulationEstablished companyDenmarkStone wool insulation for walls, roofs and floors, sold for thermal performance.
 
 #### Who buys it
@@ -397,7 +433,7 @@ Households
 
 [Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/v-kool/) · [Questions to ask](#q-passive-buildings)
 
-## Shade and greenery 2
+## Shade and greenery 3
 
 Shade structures, trees and planting in streets, markets, bus stops and schoolyards, and the care that keeps them alive.
 
@@ -443,6 +479,24 @@ Employers and businesses
 [SayTrees - own website ](https://www.saytrees.org/urban-forestry)
 
 [Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/saytrees/) · [Questions to ask](#q-shade-greening)
+
+SUGi - urban forestsNon-profit organisationUnited Kingdom, United StatesPocket forests planted in cities, with an urban heat profile recorded for each forest.
+
+#### Who buys it
+
+Donors, companies and city partners
+
+#### Who uses it
+
+People living near the forests
+
+#### Who pays
+
+Several payers
+
+[SUGi - own website ](https://www.sugiproject.com/forests/danehy-park-forest)
+
+[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/sugi/) · [Questions to ask](#q-shade-greening)
 
 ## Efficient fans 22
 
@@ -2956,7 +3010,7 @@ Households
 
 [Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/rivulis/) · [Questions to ask](#q-heat-resilient-agriculture)
 
-## Heat-ready health care 7
+## Heat-ready health care 8
 
 Training, cooling and equipment that keep clinics working in a heatwave and help staff treat heat illness early.
 
@@ -3052,6 +3106,24 @@ Public and donor programmes
 [Haier Biomedical - own website ](https://www.haiermedical.com/solutions/u-vaccine-network.html)
 
 [Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/haier-biomedical/) · [Questions to ask](#q-heat-ready-healthcare)
+
+Nexleaf Analytics - vaccine cold chainNon-profit organisationUnited StatesSensors and data that monitor vaccine refrigerators, so health systems can stop vaccines being damaged by temperature.
+
+#### Who buys it
+
+Health ministries and programmes
+
+#### Who uses it
+
+Children and patients receiving vaccines
+
+#### Who pays
+
+Public and donor programmes
+
+[Nexleaf Analytics - own website ](https://www.nexleaf.org/)
+
+[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/nexleaf/) · [Questions to ask](#q-heat-ready-healthcare)
 
 Pluss Advanced TechnologiesSmall or medium businessIndiaPhase change materials, including a neonate cooler for treating newborns and temperature-controlled packaging for pharmaceuticals and food.
 
@@ -3355,7 +3427,6 @@ Where this list is thin, there may be room for a business, a public service or a
 
 ### Kinds of protection with fewer than three businesses listed
 
-- **Shade and greenery**: 2 listed. Tree-planting organisations, shade-net makers and shade-structure firms in India and Singapore were searched; the listed organisations are non-profits, and no shade business page could be read automatically.
 - **Ways to pay for cooling**: No business listed yet. Pay-as-you-go solar, appliance credit and cooling-as-a-service providers in India, Bangladesh, Cambodia, Kenya and Singapore were searched. Their pages either could not be checked automatically or did not describe paying for cooling, so none is listed yet.
 - **Drinking water in the heat**: 2 listed. Drinking water kiosks and water enterprises in India, Nepal and Cambodia were searched; their pages describe safe water but not its use in the heat, so only water coolers are listed.
 
