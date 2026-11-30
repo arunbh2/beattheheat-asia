@@ -5,11 +5,11 @@ updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
-> How sure we are, cycle by cycle: 103 studies graded by kind, where evidence looks stronger than the funding we traced, and 44 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 131 studies graded by kind, where evidence looks stronger than the funding we traced, and 46 questions nobody has answered yet.
 
 What is still unknown?
 
-44 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
+46 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
 
 **Read first:** [Questions nobody has answered yet](#questions) · [Stronger evidence, little funding traced](#stronger)
 
@@ -19,7 +19,7 @@ What is still unknown?
 
 How sure are we, and what is still unknown?
 
-Every study graded by kind, cycle by cycle, and 44 questions nobody has answered yet.
+Every study graded by kind, cycle by cycle, and 46 questions nobody has answered yet.
 
 **Read first:** [Questions nobody has answered yet](#questions)
 
@@ -35,7 +35,7 @@ A map of what the evidence shows firmly, what it suggests, and what nobody has m
 
 ## Cycle by cycle
 
-21 vicious cycles, 103 studies. 12 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
+21 vicious cycles, 131 studies. 12 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
 
 - **Peer-reviewed
 - **Modelled or projected
@@ -45,8 +45,8 @@ A map of what the evidence shows firmly, what it suggests, and what nobody has m
 - *A*From South or Southeast Asia
 
 The energy-poverty trapEvidence emerging
-**
-1 study · 0 peer-reviewed · 0 from the region
+****
+2 studies · 1 peer-reviewed · 0 from the region
 
 People who can’t afford to cool fall ill. Illness brings debt, and debt puts cooling even further out of reach.
 
@@ -56,6 +56,9 @@ A composite, drawn from the evidence for this cycle. Not a real person.
 
 - Official and agency **[Chilling Prospects: Global Access to Cooling Gaps 2023](https://www.seforall.org/our-work/research-analysis/chilling-prospects-series/chilling-prospects-global-access-to-cooling-gaps-2023)** Sustainable Energy for All, 2023 · Global, with country estimates · Global model
 Its limit: Risk of lacking cooling, estimated from income, power and heat data, not a direct survey.
+- Peer-reviewed **[The role of human thermoregulation in thermal discomfort in lower-limb prosthetics: A scoping review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12404349/)** Edwards et al., Canadian Prosthetics & Orthotics Journal, 2025 · global · Sample: 8 articles
+Many lower-limb prosthesis users report heat discomfort from the socket and liner, yet few studies measure how wearing a prosthesis affects the body's temperature control. **What was measured:** thermal comfort, physiological strain **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: Eight studies; none in hot climates of the region.
 
 Open question: [Who cannot afford to keep cool, measured directly rather than estimated?](#q-cooling-access)
 
@@ -197,37 +200,6 @@ Open question: [When heat cuts a harvest, how often does debt follow, and what h
 
 [See this cycle on the map](https://beattheheat.asia/#loop-farmdebt)
 
-The reactive-spending loopEvidence emerging
-*A******A**A**A**A*
-7 studies · 2 peer-reviewed · 5 from the region
-
-Stretched budgets skimp on prevention. Emergencies multiply, and costly emergency response stretches budgets further.
-
-**A municipal budget officer**With money stretched, the cooling shelters and water points she planned are cut back. When the heatwave arrives, emergency spending takes even more of the budget, and prevention is cut again.
-
-A composite, drawn from the evidence for this cycle. Not a real person.
-
-- Other studies and reports **[Urban heat, mortality, and economic costs: evidence from Bangkok, Thailand](https://openknowledge.worldbank.org/entities/publication/d8ba6f53-d778-47d2-b4a6-37dff7db2466/full)** Park and Rubinyi, World Bank working paper, 2026 · Bangkok, Thailand · One city, 2016–2018
-Its limit: An estimate from a statistical model; the value depends on how a life is priced.
-- Official and agency **[Adapt Now: A Global Call for Leadership on Climate Resilience](https://openknowledge.worldbank.org/entities/publication/7713887e-5c0c-5fce-9dd0-c18a8875736c)** Global Commission on Adaptation, 2019 · Developing countries · Global estimate
-Its limit: A broad benefit estimate covering many hazards, not heat alone.
-- Official and agency **[Spreading like Wildfire](https://www.unep.org/resources/report/spreading-wildfire-rising-threat-extraordinary-landscape-fires)** UNEP and GRID-Arendal, 2022 · Global · Global assessment
-Its limit: About wildfire budgets; we use it as a pattern for heat.
-- Other studies and reports **[How is India adapting to heatwaves? An assessment of heat action plans](https://cprindia.org/briefsreports/how-is-india-adapting-to-heatwaves-an-assessment-of-heat-action-plans-with-insights-for-transformative-climate-action/)** Centre for Policy Research, 2023 · India · 37 heat action plans
-Its limit: Plans as of 2023; several have been updated since.
-- News reports **[India updates disaster list to include heatwaves and lightning after Finance Commission push](https://www.downtoearth.org.in/climate-change/india-updates-disaster-list-to-include-heatwaves-and-lightning-after-finance-commission-push)** Ministry of Home Affairs, reply in India’s Lok Sabha, reported by Down To Earth, 2026 · India · National
-Its limit: A rule change; how money flows in practice is still to be seen.
-- Peer-reviewed **[Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality](https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/)** Hess et al., Journal of Environmental and Public Health, 2018 · Ahmedabad, India · Sample: daily all-cause deaths
-After Ahmedabad adopted its heat action plan, hot days were associated with fewer excess deaths than before, with the largest declines at the highest temperatures. A before and after comparison cannot separate the plan from other changes in the city. **Effect:** an estimated 1,190 (95% CI 162 to 2,218) deaths avoided a year; the authors call it a pilot evaluation **What was measured:** clinical health outcome, institutional uptake and sustained operation **Kind of result:** observational association **How far it travels:** Evidence from the place studied Added from a reviewed research batch (2026-12-pmc-frontiers).
-Its limit: Two summers after; no control city; other changes in those years.
-- Peer-reviewed **[Heat action plans in eight Indian cities: Knowledge gaps & opportunities for intersectoral heat governance](https://pmc.ncbi.nlm.nih.gov/articles/PMC12744582/)** Dasgupta et al., Indian Journal of Medical Research, 2025 · eight Indian cities · Sample: eight city heat action plans
-In eight city heat action plans, the elements that need long-term work across departments, such as care for vulnerable groups, health system preparedness, urban planning and health surveillance, got the least attention. The authors link this to treating heat as a short disaster. **What was measured:** institutional uptake and sustained operation **Kind of result:** author interpretation **How far it travels:** Evidence from the place studied Added from a reviewed research batch (2026-12-pmc-frontiers).
-Its limit: Plans as written, not as carried out.
-
-Open question: [Does money spent on prevention before summer reduce what is spent during heatwaves?](#q-prevention-pays)
-
-[See this cycle on the map](https://beattheheat.asia/#loop-reactive)
-
 The dying-green loopEvidence emerging
 ***A****A**A*
 5 studies · 5 peer-reviewed · 3 from the region
@@ -284,9 +256,43 @@ Open question: [When Asian cities add parks and trees, do rents rise and do resi
 
 [See this cycle on the map](https://beattheheat.asia/#loop-greendisplace)
 
+The reactive-spending loopEvidence emerging
+*A******A**A**A**A**A*
+8 studies · 3 peer-reviewed · 6 from the region
+
+Stretched budgets skimp on prevention. Emergencies multiply, and costly emergency response stretches budgets further.
+
+**A municipal budget officer**With money stretched, the cooling shelters and water points she planned are cut back. When the heatwave arrives, emergency spending takes even more of the budget, and prevention is cut again.
+
+A composite, drawn from the evidence for this cycle. Not a real person.
+
+- Other studies and reports **[Urban heat, mortality, and economic costs: evidence from Bangkok, Thailand](https://openknowledge.worldbank.org/entities/publication/d8ba6f53-d778-47d2-b4a6-37dff7db2466/full)** Park and Rubinyi, World Bank working paper, 2026 · Bangkok, Thailand · One city, 2016–2018
+Its limit: An estimate from a statistical model; the value depends on how a life is priced.
+- Official and agency **[Adapt Now: A Global Call for Leadership on Climate Resilience](https://openknowledge.worldbank.org/entities/publication/7713887e-5c0c-5fce-9dd0-c18a8875736c)** Global Commission on Adaptation, 2019 · Developing countries · Global estimate
+Its limit: A broad benefit estimate covering many hazards, not heat alone.
+- Official and agency **[Spreading like Wildfire](https://www.unep.org/resources/report/spreading-wildfire-rising-threat-extraordinary-landscape-fires)** UNEP and GRID-Arendal, 2022 · Global · Global assessment
+Its limit: About wildfire budgets; we use it as a pattern for heat.
+- Other studies and reports **[How is India adapting to heatwaves? An assessment of heat action plans](https://cprindia.org/briefsreports/how-is-india-adapting-to-heatwaves-an-assessment-of-heat-action-plans-with-insights-for-transformative-climate-action/)** Centre for Policy Research, 2023 · India · 37 heat action plans
+Its limit: Plans as of 2023; several have been updated since.
+- News reports **[India updates disaster list to include heatwaves and lightning after Finance Commission push](https://www.downtoearth.org.in/climate-change/india-updates-disaster-list-to-include-heatwaves-and-lightning-after-finance-commission-push)** Ministry of Home Affairs, reply in India’s Lok Sabha, reported by Down To Earth, 2026 · India · National
+Its limit: A rule change; how money flows in practice is still to be seen.
+- Peer-reviewed **[Implementing a climate-resilient and inclusive WASH guidance in Indonesia: A mixed-methods case study](https://pmc.ncbi.nlm.nih.gov/articles/PMC13618932/)** Landa et al., PLoS ONE, 2026 · 12 villages in Manggarai and Sumbawa, Indonesia · Sample: 1,243 household surveys; 29 interviews
+In Indonesian villages hit by floods, landslides and drought, inclusive water and sanitation guidance was adapted rather than adopted whole, and household changes helped access but could not replace investment in the wider system. **What was measured:** institutional uptake and sustained operation, service use and access **Kind of result:** measured result **How far it travels:** Evidence from the place studied Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: No baseline; programme monitoring data; floods, landslides and drought rather than heat.
+- Peer-reviewed **[Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality](https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/)** Hess et al., Journal of Environmental and Public Health, 2018 · Ahmedabad, India · Sample: daily all-cause deaths
+After Ahmedabad adopted its heat action plan, hot days were associated with fewer excess deaths than before, with the largest declines at the highest temperatures. A before and after comparison cannot separate the plan from other changes in the city. **Effect:** an estimated 1,190 (95% CI 162 to 2,218) deaths avoided a year; the authors call it a pilot evaluation **What was measured:** clinical health outcome, institutional uptake and sustained operation **Kind of result:** observational association **How far it travels:** Evidence from the place studied Added from a reviewed research batch (2026-12-pmc-frontiers).
+Its limit: Two summers after; no control city; other changes in those years.
+- Peer-reviewed **[Heat action plans in eight Indian cities: Knowledge gaps & opportunities for intersectoral heat governance](https://pmc.ncbi.nlm.nih.gov/articles/PMC12744582/)** Dasgupta et al., Indian Journal of Medical Research, 2025 · eight Indian cities · Sample: eight city heat action plans
+In eight city heat action plans, the elements that need long-term work across departments, such as care for vulnerable groups, health system preparedness, urban planning and health surveillance, got the least attention. The authors link this to treating heat as a short disaster. **What was measured:** institutional uptake and sustained operation **Kind of result:** author interpretation **How far it travels:** Evidence from the place studied Added from a reviewed research batch (2026-12-pmc-frontiers).
+Its limit: Plans as written, not as carried out.
+
+Open question: [Does money spent on prevention before summer reduce what is spent during heatwaves?](#q-prevention-pays)
+
+[See this cycle on the map](https://beattheheat.asia/#loop-reactive)
+
 The invisible-deaths loopEvidence emerging
-*A**A**A**A**A**A**A*
-7 studies · 2 peer-reviewed · 7 from the region
+*A**A**A**A**A******A********A**A*
+13 studies · 8 peer-reviewed · 8 from the region
 
 Heat deaths go uncounted, so heat protection goes unfunded, so more people die uncounted.
 
@@ -304,6 +310,24 @@ Its limit: Describes how deaths are recorded; it does not estimate the missing n
 Its limit: A part-season count; it shows the gap, not the true toll.
 - Other studies and reports **[Heat stress reduces productivity among workers in Singapore](https://medicine.nus.edu.sg/wp-content/uploads/2024/03/PRESS-RELEASE_Project-HeatSafe-18MAR2024-FOR-IMMEDIATE-RELEASE.pdf)** NUS Project HeatSafe, 2024 · Singapore · 24 workplaces
 Its limit: One city; site conditions vary.
+- Peer-reviewed **[Assessing heatwave effects on disabled persons in South Korea](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859370/)** Kang et al., Scientific Reports, 2024 · seven major cities, South Korea (2011 to 2020) · Sample: national health insurance records
+In seven South Korean cities, heatwaves raised heat-illness visits more for disabled people than for non-disabled people, and young disabled people had a higher relative risk than non-disabled older people; mild and severe disability did not differ. **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Evidence from a comparable setting Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: Registered disability only; relative risks, not absolute numbers.
+- Peer-reviewed **[Adverse health effects of climate change and air pollution in people with disabilities: a systematic review](https://pmc.ncbi.nlm.nih.gov/articles/PMC11832245/)** Rhim et al., Epidemiology and Health, 2024 · global · Sample: studies screened from PubMed and Web of Science
+Across the studies reviewed, disabled people experienced more injury, heat-related illness, loss of function, heart disease, mental disorders and deaths in extreme temperatures than non-disabled people. **What was measured:** clinical health outcome **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: Two databases; mixed designs.
+- Peer-reviewed **[Health impacts of climate-change related natural disasters on persons with disabilities in developing countries: A literature review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12851282/)** Uddin et al., The Journal of Climate Change and Health, 2024 · low- and middle-income countries, including Bangladesh, India, Nepal and the Philippines · Sample: 14 articles
+A review found only 14 studies on how climate-related disasters affect the health of disabled people in low- and middle-income countries, and named disabled people's involvement in disaster planning as a theme. **What was measured:** clinical health outcome, institutional uptake and sustained operation **Kind of result:** author interpretation **How far it travels:** Evidence from a comparable setting Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: Disasters broadly, not heat alone.
+- Peer-reviewed **[Did high frequency phone surveys during the COVID-19 pandemic include disability questions?](https://pmc.ncbi.nlm.nih.gov/articles/PMC11288142/)** Nascimento Dial et al., BMJ Open, 2024 · global (294 survey waves) · Sample: 294 dataset-waves
+In rapid surveys run during the pandemic, only a small share used disability questions that meet international standards: emergency data can leave disabled people unseen. **What was measured:** institutional uptake and sustained operation **Kind of result:** measured result **How far it travels:** Needs local assessment before use Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: COVID-era phone surveys, not heat surveys.
+- Peer-reviewed **[Climate change and health through the lens of physical medicine and rehabilitation: A scoping review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12851312/)** Newman et al., The Journal of Climate Change and Health, 2025 · global · Sample: 38 articles
+Rehabilitation research on climate is thin: of 38 articles found, one was a randomised trial and the rest observational. **What was measured:** institutional uptake and sustained operation **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: Literature mapping, not effect estimates.
+- Peer-reviewed **[The Washington Group Short Set on Functioning (WG-SS)](https://www.washingtongroup-disability.com/question-sets/wg-short-set-on-functioning-wg-ss/)** Washington Group on Disability Statistics, Washington Group on Disability Statistics, 2026 · global · Sample: not applicable
+The Washington Group Short Set is an internationally used set of survey questions on functioning, which lets surveys and registers count disabled people in a comparable way. **How far it travels:** Needs local assessment before use Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: A measurement tool; it counts functional difficulty, not every experience of disability.
 - Peer-reviewed **[Mortality attributable to hot and cold ambient temperatures in India: a nationally representative case-crossover study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6057641/)** Fu et al., PLoS Medicine, 2018 · India (nationally representative) · Sample: 411,613 deaths
 Across India in 2001 to 2013, moderately cold temperatures were linked to more attributable deaths than extremely hot days. Heat risk is real, and it is not the only temperature risk. **Effect:** attributable fractions with 95% empirical confidence intervals **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Evidence from the place studied Added from a reviewed research batch (2026-12-pmc-frontiers).
 Its limit: Coarse temperature data, which can hide microclimates; the period ends before the hottest recent years.
@@ -316,8 +340,8 @@ Open question: [How many heat deaths go uncounted, and which ways of counting cl
 [See this cycle on the map](https://beattheheat.asia/#loop-invisible)
 
 The overwhelmed-clinic loopEvidence emerging
-***A**A**A**A**A**A*
-7 studies · 7 peer-reviewed · 6 from the region
+***A******************************A**A******A**A**A**A**A*
+25 studies · 25 peer-reviewed · 8 from the region
 
 Heat illness floods clinics. Overwhelmed clinics treat people later, and more cases become severe.
 
@@ -329,6 +353,60 @@ A composite, drawn from the evidence for this cycle. Not a real person.
 Its limit: A global figure; it does not give Asia’s share.
 - Peer-reviewed **[Pilot evaluation of the impact of India’s first heat action plan on all-cause mortality](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)** Hess et al., Journal of Environmental and Public Health, 2018 · Ahmedabad, India · One city, before and after the plan
 Its limit: A pilot evaluation; other changes over the same years could explain part of the drop.
+- Peer-reviewed **[The Thermoregulatory and Thermal Responses of Individuals With a Spinal Cord Injury During Exercise, Acclimation and by Using Cooling Strategies: A Systematic Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8049141/)** Grossmann et al., Frontiers in Physiology, 2021 · studies from several countries · Sample: 32 studies
+People with a high-level spinal cord injury, especially tetraplegia, reach higher core and skin temperatures and sweat less during exercise in heat; cooling before and during activity reduced the strain in the studies reviewed. **What was measured:** physiological strain **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: Mostly small samples of athletes exercising; little on everyday heat at home or work, and none from South or Southeast Asia.
+- Peer-reviewed **[Impacts of a changing climate and adverse weather events on individuals with spinal cord injury: a narrative review](https://pmc.ncbi.nlm.nih.gov/articles/PMC13157162/)** Shah et al., The Journal of Climate Change and Health, 2026 · studies mainly from the Global North · Sample: 12 articles
+A review of research on spinal cord injury and climate found risks from impaired temperature control, from being unable to evacuate or reach care, and a gap between how prepared people felt and how prepared they were; the research comes mostly from the Global North. **What was measured:** physiological strain, service use and access **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: Twelve articles, narrative synthesis; South and Southeast Asia absent.
+- Peer-reviewed **[Sensitivity to heat in MS patients: a factor strongly influencing symptomology, an explorative survey](https://pmc.ncbi.nlm.nih.gov/articles/PMC3056752/)** Flensner et al., BMC Neurology, 2011 · eastern Sweden · Sample: 256 respondents
+More than half of people with multiple sclerosis surveyed in Sweden reported heat sensitivity, which went with fatigue, pain, difficulty concentrating and urinary urgency. **What was measured:** clinical health outcome **Kind of result:** participant-reported experience **How far it travels:** Needs local assessment before use Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: Self-report in a cool climate; one region.
+- Peer-reviewed **[Heatwaves, medications, and heat-related hospitalization in older Medicare beneficiaries with chronic conditions](https://pmc.ncbi.nlm.nih.gov/articles/PMC7728169/)** Layton et al., PLoS ONE, 2020 · United States · Sample: 9,721 patients
+Among older US patients with chronic conditions, several groups of medicines that can affect temperature control or fluid balance were associated with more heat-related hospital stays across the summer, not only during heatwaves. A reason for clinical review, never for stopping a medicine. **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Needs local assessment before use Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: US insurance records; medicines as dispensed; the authors call for confirmation.
+- Peer-reviewed **[Temporal variation in the association between heatwave and mortality from mental disorders: population-based evidence from a megacity of China](https://pmc.ncbi.nlm.nih.gov/articles/PMC12319355/)** Tao et al., Journal of Global Health, 2025 · Shanghai, China (2008 to 2021) · Sample: 9,953 deaths
+In Shanghai, both the intensity and the length of heatwaves were associated with more deaths from mental disorders, with no clear sign that people had adapted over 14 years. **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Evidence from a comparable setting Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: Death records; one city.
+- Peer-reviewed **[Effect of heatwaves on mortality of Alzheimer's disease and other dementias among elderly aged 60 years and above in China, 2013-2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC11490898/)** Zhang et al., The Lancet Regional Health - Western Pacific, 2024 · China (national death reporting) · Sample: 399,036 deaths
+Across China, deaths among people with dementia rose with heatwaves, and more steeply as heatwaves grew longer and hotter. **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Evidence from a comparable setting Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: Death records; case-crossover design.
+- Peer-reviewed **[Identifying Risk Factors for Hospitalization with Behavioral Health Disorders and Concurrent Temperature-Related Illness in New York State](https://pmc.ncbi.nlm.nih.gov/articles/PMC9779268/)** Aydin-Ghormoz et al., International Journal of Environmental Research and Public Health, 2022 · New York State, United States · Sample: state hospital records 2005 to 2019
+In New York State, hospital stays for people with dementia or schizophrenia were more likely to include heat-related illness than other behavioural health stays. **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Needs local assessment before use Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: Billing codes; cross-sectional.
+- Peer-reviewed **[Preventing heat-related illness in people with severe and persistent mental illness: a quality improvement educational intervention](https://pmc.ncbi.nlm.nih.gov/articles/PMC13520974/)** Green et al., The Journal of Climate Change and Health, 2026 · Ontario, Canada · Sample: 26 teams; 102 staff before, 44 after
+Short training for community mental health teams in Ontario raised staff knowledge and confidence about heat illness; staff asked for visual aids and for rules such as maximum indoor temperatures, beyond what training alone can do. **What was measured:** knowledge and practice **Kind of result:** measured result **How far it travels:** Needs local assessment before use Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: Pre-post with fewer responses after; knowledge, not health outcomes.
+- Peer-reviewed **[Effects of ambient temperature on mental and neurological conditions in older adults: A systematic review and meta-analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11675999/)** Byun et al., Environment International, 2024 · studies mainly from mainland China and North America · Sample: 76 studies
+Pooled studies found more hospital visits and deaths for mental disorders among older adults on heatwave days; most studies came from mainland China and North America. **What was measured:** clinical health outcome **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: Heterogeneous studies; English only.
+- Peer-reviewed **[Effects of extreme heat on the onset of dementia and all-cause mortality: A 3-year follow-up study in a large population-based cohort in Japan](https://pmc.ncbi.nlm.nih.gov/articles/PMC12765402/)** Morita et al., Alzheimer's & Dementia, 2026 · Japan (cohort) · Sample: 57,178 adults
+In a Japanese cohort, more extreme heat over one to three years was associated with higher odds of a later dementia diagnosis or death: heat may also cause lasting impairment, not only harm people who already have one. **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Evidence from a comparable setting Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: Diagnosis through long-term care insurance; inconsistent results for some lags.
+- Peer-reviewed **[Emergency situations and deaf people in Israel: Communication obstacles and recommendations](https://pmc.ncbi.nlm.nih.gov/articles/PMC5314894/)** Tannenbaum-Baruchi et al., Disaster Health, 2014 · southern Israel · Sample: 15 Deaf participants
+Deaf people interviewed by a researcher from the Deaf community described warnings that arrived late or without context and dependence on family members, including children, to pass information on; they called for sign language interpreters in emergencies. **What was measured:** service use and access **Kind of result:** participant-reported experience **How far it travels:** Needs local assessment before use Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: A security emergency, not heat; 15 people.
+- Peer-reviewed **[Use of social media during public emergencies by people with disabilities](https://pmc.ncbi.nlm.nih.gov/articles/PMC4140198/)** Morris et al., Western Journal of Emergency Medicine, 2014 · United States · Sample: survey (convenience sample)
+Disabled people in a US survey used social media often in daily life but rarely during emergencies, and older people used it less: warnings need several channels at once. **What was measured:** service use and access **Kind of result:** participant-reported experience **How far it travels:** Needs local assessment before use Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: Convenience sample; 2012 to 2013.
+- Peer-reviewed **[Evacuation and Transportation Barriers Among Vulnerable Populations in Natural Hazard-Related Disasters: A Scoping Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12652914/)** Matsuo et al., International Journal of Environmental Research and Public Health, 2025 · global · Sample: 20 studies
+Twenty studies described transport as a recurring barrier for disabled and older people before and after disasters, along with transport information that was inconsistent or inaccessible. **What was measured:** service use and access **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: Disasters broadly; few low- and middle-income settings.
+- Peer-reviewed **[Experience of people with physical disability: Mobility needs during earthquakes](https://pmc.ncbi.nlm.nih.gov/articles/PMC6009151/)** Pakjouei et al., Journal of Education and Health Promotion, 2018 · six provinces of Iran · Sample: 18 interviews
+People with mobility disabilities in Iran named what they needed in a disaster: adapted homes and workplaces, spare assistive devices, vehicles they could use, accessible shelters and toilets, and help to move. **What was measured:** service use and access **Kind of result:** participant-reported experience **How far it travels:** Evidence from a comparable setting Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: Earthquakes, not heat; 18 people.
+- Peer-reviewed **[Climate stress as a caregiving crisis for mothers of children with disabilities in Tamil Nadu, India](https://www.frontiersin.org/journals/environmental-health/articles/10.3389/fenvh.2026.1877880/full)** Thangarajan and Nadeau, Frontiers in Environmental Health, 2026 · Tamil Nadu, India · Sample: not applicable (Perspective)
+A Perspective from Tamil Nadu argues that heat, floods and service disruption reach families of disabled children as a caregiving crisis, mostly for mothers, and proposes treating such households as a unit for climate planning; the authors say direct evidence is still limited. **What was measured:** time use and care burden **Kind of result:** author interpretation **How far it travels:** Evidence from the place studied Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: A Perspective, not a study; it cites a flood study of 14 caregivers that this scan did not read.
+- Peer-reviewed **[Extreme weather and sanitation in Bangladesh: a mixed-methods study of lived experiences of people with disabilities](https://pmc.ncbi.nlm.nih.gov/articles/PMC12997332/)** Nawaz et al., The Lancet Regional Health - Southeast Asia, 2026 · Bangladesh · Sample: 1,021 people with disabilities and 909 without; 28 interviews with disabled people and 16 with caregivers
+In Bangladesh, floods and cyclones damaged sanitation more often for disabled people; many, especially women, limited toileting and cut down food and water because of privacy and reliance on caregivers. Floods and storms, not heat, but the same limits on water and toilets make heat advice to drink more hard to follow. **What was measured:** service use and access, clinical health outcome **Kind of result:** observational association **How far it travels:** Evidence from the place studied Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: Floods and cyclones, not heat; the toileting findings are qualitative.
+- Peer-reviewed **[Climate exposure, family doctor contracting, and rehabilitation needs among older adults with physical disabilities in Jilin Province, China](https://pmc.ncbi.nlm.nih.gov/articles/PMC13782253/)** Guo et al., Frontiers in Public Health, 2026 · Jilin Province, China · Sample: 194,418 respondents
+Among older adults with physical disabilities in Jilin, more extreme heat days went with fewer reported rehabilitation needs among those without a family doctor, a pattern weaker among those with one; the authors read this as needs going unexpressed, not unmet needs disappearing, and say it proves no protection. **What was measured:** service use and access **Kind of result:** observational association **How far it travels:** Evidence from a comparable setting Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: Cross-sectional; cold climate province.
+- Peer-reviewed **[Crisis affected people with intellectual disabilities: experiences of conflict, natural hazard related disaster, and public health emergencies](https://pmc.ncbi.nlm.nih.gov/articles/PMC13381846/)** Rohwerder et al., Frontiers in Psychiatry, 2026 · global · Sample: reviewed literature
+A review finds little research focused on people with intellectual disabilities in crises, and describes disproportionate impacts and disrupted support before, during and after them. **What was measured:** service use and access **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: Crises broadly, not heat.
 - Peer-reviewed **[Improvement in the diagnosis and practices of emergency healthcare providers for heat emergencies after HEAT (heat emergency awareness & treatment) an educational intervention: a multicenter quasi-experimental study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9890699/)** Khan et al., BMC Emergency Medicine, 2023 · Karachi, Pakistan · Sample: 8,203 patients
 After emergency staff in four Karachi hospitals were trained, heat emergencies were diagnosed more often among patients with matching symptoms, and temperature checks and cooling were used more. It shows changed practice, not fewer deaths. **Effect:** diagnosis rose from 3% to 7.5% of eligible patients **What was measured:** service use and access, knowledge and practice **Kind of result:** measured result **How far it travels:** Evidence from the place studied Added from a reviewed research batch (2026-12-pmc-frontiers).
 Its limit: Before and after, with no control group; the authors note causation is difficult to prove. A ten-year follow-up in one hospital (2025) reported lasting change.
@@ -426,28 +504,6 @@ Its limit: One region; smoke attributed to fires by modelling.
 
 [See this cycle on the map](https://beattheheat.asia/#loop-fire)
 
-The energy–water loopWell established
-*A**A**A*
-3 studies · 0 peer-reviewed · 3 from the region
-
-Water systems need power and power plants need water. In a heatwave, each failure deepens the other.
-
-**A water-pump operator on the city’s edge**During a heatwave the power fails, so the pumps stop and taps run dry. Meanwhile the power station upstream is short of water to cool itself, and the cuts come more often.
-
-A composite, drawn from the evidence for this cycle. Not a real person.
-
-- News reports **[Power crisis cost Vietnam $1.4B](https://manilatimes.net/2023/08/12/business/foreign-business/power-crisis-cost-vietnam-14b-wb/1904920/amp)** World Bank estimate, reported by AFP via The Manila Times, 2023 · Northern Vietnam · National, one season (2023)
-Its limit: An early estimate reported in the press; drought and demand both played a part.
-- Other studies and reports **[40% of India’s thermal power plants are in water-scarce areas, threatening shutdowns](https://www.wri.org/insights/40-indias-thermal-power-plants-are-water-scarce-areas-threatening-shutdowns)** World Resources Institute, 2018 · India · 20 largest thermal utilities, 2013–2016
-Its limit: Data from before 2017; plants and water rules have changed since.
-- Official and agency **[Ministry of Industry and Trade informs about power supply situation in hot season](https://en.evn.com.vn/d6/news/Ministry-of-Industry-and-Trade-informs-about-power-supply-situation-in-hot-season-66-163-3527.aspx)** Vietnam Electricity, 2023 · Northern Viet Nam ·
-In June 2023, heat pushed electricity demand up while low reservoirs cut the hydropower available. It shows the water to power part of the cycle during heat, not the whole loop. Added from a reviewed research batch (2026-11-gap-lenses).
-Its limit: The utility's own operational account; plant and transmission problems also contributed, and heat's share is not separated.
-
-Open question: [How much extra heat do people face when the power fails during a hot, low-water spell?](#q-outage-heat)
-
-[See this cycle on the map](https://beattheheat.asia/#loop-energywater)
-
 The groundwater loopWell established
 *A**A*
 2 studies · 1 peer-reviewed · 2 from the region
@@ -464,6 +520,34 @@ Its limit: Sinking rates vary across the delta; the top rate is not everywhere.
 Its limit: An older period; it measures water lost, not the heat link itself.
 
 [See this cycle on the map](https://beattheheat.asia/#loop-pumping)
+
+The energy–water loopWell established
+*A**A**A*****
+5 studies · 2 peer-reviewed · 3 from the region
+
+Water systems need power and power plants need water. In a heatwave, each failure deepens the other.
+
+**A water-pump operator on the city’s edge**During a heatwave the power fails, so the pumps stop and taps run dry. Meanwhile the power station upstream is short of water to cool itself, and the cuts come more often.
+
+A composite, drawn from the evidence for this cycle. Not a real person.
+
+- News reports **[Power crisis cost Vietnam $1.4B](https://manilatimes.net/2023/08/12/business/foreign-business/power-crisis-cost-vietnam-14b-wb/1904920/amp)** World Bank estimate, reported by AFP via The Manila Times, 2023 · Northern Vietnam · National, one season (2023)
+Its limit: An early estimate reported in the press; drought and demand both played a part.
+- Other studies and reports **[40% of India’s thermal power plants are in water-scarce areas, threatening shutdowns](https://www.wri.org/insights/40-indias-thermal-power-plants-are-water-scarce-areas-threatening-shutdowns)** World Resources Institute, 2018 · India · 20 largest thermal utilities, 2013–2016
+Its limit: Data from before 2017; plants and water rules have changed since.
+- Official and agency **[Ministry of Industry and Trade informs about power supply situation in hot season](https://en.evn.com.vn/d6/news/Ministry-of-Industry-and-Trade-informs-about-power-supply-situation-in-hot-season-66-163-3527.aspx)** Vietnam Electricity, 2023 · Northern Viet Nam ·
+In June 2023, heat pushed electricity demand up while low reservoirs cut the hydropower available. It shows the water to power part of the cycle during heat, not the whole loop. Added from a reviewed research batch (2026-11-gap-lenses).
+Its limit: The utility's own operational account; plant and transmission problems also contributed, and heat's share is not separated.
+- Peer-reviewed **[Spatiotemporal distribution of power outages with climate events and social vulnerability in the USA](https://pmc.ncbi.nlm.nih.gov/articles/PMC10147900/)** Do et al., Nature Communications, 2023 · United States (2,447 counties) · Sample: county outage records 2018 to 2020
+Across US counties, most long power outages coincided with extreme weather, including unusual heat, and some counties combined frequent long outages with many people using electricity-dependent medical equipment. **What was measured:** energy and water use **Kind of result:** measured result **How far it travels:** Needs local assessment before use Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: US grid; equipment use at county level.
+- Peer-reviewed **[A cross-sectional study characterizing the prevalence of utility service outages across demographic characteristics and health correlates in New York City](https://pmc.ncbi.nlm.nih.gov/articles/PMC11723689/)** Do et al., Environmental Epidemiology, 2025 · New York City · Sample: representative 2022 survey
+In New York City, residents with mental health conditions reported more electricity outages than others; the survey also looked at people who rely on electricity-dependent medical equipment. **What was measured:** energy and water use **Kind of result:** measured result **How far it travels:** Needs local assessment before use Added from a reviewed research batch (2026-12-disability-heat).
+Its limit: One city; self-reported outages.
+
+Open question: [How much extra heat do people face when the power fails during a hot, low-water spell?](#q-outage-heat)
+
+[See this cycle on the map](https://beattheheat.asia/#loop-energywater)
 
 The cooling trapWell established
 *****A**A**A**A**A**A**A*
@@ -868,11 +952,11 @@ Opened 1 November 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 **Scale**: Three to five towns, three seasons
 
-- The overwhelmed-clinic loop · Uncertain
+- The overwhelmed-clinic loop · Advanced, not answered
 
 ### Do heat warnings people can understand, with help to travel, get disabled and housebound older people to care sooner?
 
-Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026 · Advanced 30 November 2026: Reviews and interviews describe transport and inaccessible warnings as recurring barriers for disabled people in disasters, and Deaf people relying on family to pass warnings on; none tests accessible warnings with help to travel in heat (disability and heat scan). [How the commons is growing](https://beattheheat.asia/growing/)
 
 **What we have**: Interviews in Bangladesh and Thailand describe barriers and reliance on family; no evaluation of a support package in the region. [The studies](#ev-clinic)
 
@@ -1182,6 +1266,30 @@ Opened 16 November 2026. [How the commons is growing](https://beattheheat.asia/g
 
 **Scale**: Illustrative: one city, a two-day exercise with each lead department
 
+- The energy–water loop · Uncertain
+
+### How many people in South and Southeast Asia rely on electricity for medical or assistive devices, and what keeps them safe when power fails in a heat wave?
+
+Opened 30 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+
+**What we have**: Studies in the United States link long outages with extreme weather and map electricity-dependent medical equipment; no count or register was found for any country in the region. [The studies](#ev-energywater)
+
+**What could answer it (our suggestion)**: Pilot a voluntary register with one utility and its health department, and record outages, warnings given and harm avoided over one hot season.
+
+**Scale**: Illustrative: one city and its utility, one hot season
+
+- The invisible-deaths loop · Uncertain
+
+### Do heat illness and death records in the region record disability, and what changes when they use the Washington Group questions?
+
+Opened 30 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+
+**What we have**: South Korean records show higher heat-illness risk for registered disabled people; rapid surveys during the pandemic rarely used standard disability questions; no record in the region was found that counts disability in heat. [The studies](#ev-invisible)
+
+**What could answer it (our suggestion)**: Add the Washington Group short questions to one district's heat-illness surveillance and compare who is counted before and after.
+
+**Scale**: Illustrative: one or two districts, one season
+
 - The reactive-spending loop · Uncertain
 
 ### How do heat-health pilots in Southeast Asia keep their institutional footing once their first funding ends?
@@ -1198,7 +1306,7 @@ Know of a study that answers one of these, or a better question? [Tell us](https
 
 This map keeps growing. Each week, a harvest asks open research services for new studies on heat and health, passive cooling and heat finance in South and Southeast Asia: Europe PMC (which includes PubMed and preprints), Crossref (including SSRN, World Bank and ADB papers), arXiv, OpenAlex (including university repositories), the World Bank’s document library and WHO’s repository. Studies set in the region that report new data are queued, with their sample size, place, climate zone, effect size, unit cost and shortcomings copied from the abstract where the abstract states them.
 
-Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 31 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
+Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 59 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
 
 - **[Heat action plans in eight Indian cities: Knowledge gaps & opportunities for intersectoral heat governance](https://pmc.ncbi.nlm.nih.gov/articles/PMC12744582/)** Peer-reviewed study · eight Indian cities · [The reactive-spending loop](#ev-reactive) · 2026-12-pmc-frontiers
 - **[Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality](https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/)** Peer-reviewed study · Ahmedabad, India · [The reactive-spending loop](#ev-reactive), [The invisible-deaths loop](#ev-invisible) · 2026-12-pmc-frontiers

@@ -1,7 +1,7 @@
 ---
 title: "The wet-bulb wall"
 url: https://beattheheat.asia/wet-bulb-wall/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -273,6 +273,8 @@ Limits of this page
 - Indoor conditions can differ widely from the weather outside.
 
 - This page gives no survival times, risk percentages or personal predictions.
+
+- The studies behind the overlays tested healthy younger and older volunteers. People whose bodies shed heat differently, for example after a high spinal cord injury that stops sweating, were not tested, so no line here applies to them. [Disability and extreme heat](https://beattheheat.asia/heat-and-disability/#body)
 
 Sources checked 2026-11-27 with the site’s source checker. More on heat stress measures: [Glossary: wet-bulb temperature](https://beattheheat.asia/glossary/#wetbulb) · [Heat Tool Finder](https://beattheheat.asia/heat-tools/) · [Heat futures: 2035–2050](https://beattheheat.asia/heat-futures/).
 

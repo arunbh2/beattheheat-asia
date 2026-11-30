@@ -1,7 +1,7 @@
 ---
 title: "Heat, health and the ability to act"
 url: https://beattheheat.asia/heat-health-and-equity/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -20,6 +20,8 @@ Not only what reduces heat exposure, but who can use that protection, what makes
 - [Can my home support work and recovery?Heat indoors, tenure, electricity and night-time recovery](https://beattheheat.asia/home-is-also-the-workplace/)
 
 - [Who provides care when services are disrupted?Childcare, eldercare, disability support, clinics](https://beattheheat.asia/care-through-heat/)
+
+- [What has to be true for a disabled person to get through a heat wave?Warnings, cool places, power, devices, care and who can change each](https://beattheheat.asia/heat-and-disability/)
 
 - [Can I reach and use water, cooling or healthcare?Water, toilets, journeys and access](https://beattheheat.asia/rest-without-losing-income/#water-toilets)
 

@@ -1,7 +1,7 @@
 ---
 title: "Understand heat"
 url: https://beattheheat.asia/understand/
-updated: 2026-11-28
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -29,6 +29,7 @@ What extreme heat does, where, to whom, and how one harm leads to the next.
 - [Heat, health and the ability to actWho can use protection, what makes it possible, and who is left out](https://beattheheat.asia/heat-health-and-equity/)
 - [When home is also the workplaceHeat where people earn, cook, care and sleep](https://beattheheat.asia/home-is-also-the-workplace/)
 - [Care that continues through heatWho takes on care when services close in a heat wave](https://beattheheat.asia/care-through-heat/)
+- [Disability and extreme heatEight pathways where heat meets barriers, and who can change each](https://beattheheat.asia/heat-and-disability/)
 - [Rest without losing incomeWhat makes advice to stop working possible to follow](https://beattheheat.asia/rest-without-losing-income/)
 - [The wet-bulb wallHow heat and humidity together limit the body’s ability to cool, with six cities’ latest weather](https://beattheheat.asia/wet-bulb-wall/)
 - [Heat futures: 2035–2050Projected hot days and nights near six cities, beside who could be protected](https://beattheheat.asia/heat-futures/)

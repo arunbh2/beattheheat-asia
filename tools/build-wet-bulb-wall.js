@@ -195,6 +195,7 @@ module.exports = function wetBulbWall({ page, write, esc, hero, V }) {
         <li>The reference overlays come from small groups of healthy volunteers in a chamber at rest or very light effort. They are not limits for people working, for people with health conditions, or for children, and they are not safety lines.</li>
         <li>Indoor conditions can differ widely from the weather outside.</li>
         <li>This page gives no survival times, risk percentages or personal predictions.</li>
+        <li>The studies behind the overlays tested healthy younger and older volunteers. People whose bodies shed heat differently, for example after a high spinal cord injury that stops sweating, were not tested, so no line here applies to them. <a href="/heat-and-disability/#body">Disability and extreme heat</a></li>
       </ul></details>
       <p class="wbw-meta">Sources checked ${esc(HS.checkedOn() || "on GitHub")} with the site’s source checker. More on heat stress measures: <a href="/glossary/#wetbulb">Glossary: wet-bulb temperature</a> · <a href="/heat-tools/">Heat Tool Finder</a> · <a href="/heat-futures/">Heat futures: 2035–2050</a>.</p>
     </section>

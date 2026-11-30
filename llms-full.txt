@@ -2040,6 +2040,8 @@ Among 272 people with chronic kidney disease at a Sri Lankan hospital in 2019, t
 
 What helps: Heat action plans, Cooling centres and check-ins, Heat-ready health services, Free care for heat illness, Mental health in heat plans
 
+In depth: Disability and extreme heat, https://beattheheat.asia/heat-and-disability/
+
 ### Migrants, prisoners and other excluded groups
 
 Exposed to: Hot, crowded rented rooms, cells and the hardest outdoor jobs, often in a place where they have few connections.
@@ -8531,7 +8533,7 @@ Public schemes that could cushion a household through a hot season, in 6 countri
 
 https://beattheheat.asia/growing/
 
-See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 111 changes are recorded since 23 October 2026, 5 of them corrections or revised interpretations and 7 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
+See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 113 changes are recorded since 23 October 2026, 5 of them corrections or revised interpretations and 8 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
 
 ### How the work behind the commons grew
 
@@ -8556,6 +8558,10 @@ Dated by the publication date of the work Common Shade draws on (1123 of 1956 wo
 - Question advanced: Nutrition and heat in pregnancy. Added 30 November 2026 · Question advanced 30 November 2026. Why it matters (our reading): In Thatta, Pakistan, heat-linked growth restriction was partly weaker among women given nutrition supplements before pregnancy. Places: South and Southeast Asia. Review: Moved by studies read in full in the PMC and Frontiers scan and found in their sources by the content check; the question stays open.. Next: Open questions https://beattheheat.asia/evidence-map/. Connections: The poverty–heat trap (from the site's records): The question sits on this cycle.
 
 - Question advanced: Drought, heat and partner violence. Added 30 November 2026 · Question advanced 30 November 2026. Why it matters (our reading): Across 42 low- and middle-income countries, drought and extreme heat were associated with more reported partner violence; why remains untested. Places: South and Southeast Asia. Review: Moved by studies read in full in the PMC and Frontiers scan and found in their sources by the content check; the question stays open.. Next: Open questions https://beattheheat.asia/evidence-map/. Connections: The poverty–heat trap (from the site's records): The question sits on this cycle.
+
+- Practical experience contributed: Disability and extreme heat. Added 30 November 2026 · Feature published 30 November 2026. Why it matters (our reading): Heat is often more dangerous for disabled people because of barriers, not bodies: warnings they cannot perceive, cool places they cannot reach, power their devices need, care that stops. Eight pathways, the evidence and how far it travels, who can change each barrier, and a printable accessibility check. Places: South and Southeast Asia. People: People with disabilities or long-term illness. Review: From a targeted scan of PMC and Frontiers; every evidence line found in its source by the content check; no disabled reviewer or organisation of persons with disabilities has reviewed it yet.. Next: Disability and extreme heat https://beattheheat.asia/heat-and-disability/. Connections: People with disabilities or long-term illness (from the site's records): The group on Who heat hits hardest, now with its own page in depth. What it took to add this: The question: What has to be true for a disabled person to get through a heat wave, and who has to make it true? Still open: Very little regional evidence; no count of people who rely on power for health; disability not recorded in heat records found; the review by disabled people is prepared, not done.
+
+- Question advanced: Accessible warnings and help to travel. Added 30 November 2026 · Question advanced 30 November 2026. Why it matters (our reading): Reviews and interviews describe transport and inaccessible warnings as recurring barriers for disabled people in disasters; none tests accessible warnings with help to travel in heat. Places: South and Southeast Asia. People: People with disabilities or long-term illness. Review: Moved by studies read in the disability and heat scan and found in their sources by the content check; the question stays open.. Next: Open questions https://beattheheat.asia/evidence-map/. Connections: The overwhelmed-clinic loop (from the site's records): The question sits on this cycle.
 
 - Tool improved: Living Knowledge across India, and what lets people use a practice. Added 29 November 2026 · Feature published 29 November 2026. Why it matters (our reading): Living Knowledge now reaches eight Indian states, from summer water booths in Telangana to straw on slum roofs in Odisha and tree-shade rest at West Bengal brickfields. Each record says who can use a practice, as its sources show, and a new page reads across every record for the conditions that decide it: toilets and privacy, pay during rest, secure tenure, and who does the household work and care. Places: India, South and Southeast Asia. People: Workers in heat-exposed jobs, Women whose livelihoods are held back by unequal access. Topics: Cool by design, Heat-safe work. Review: Fifteen new sources were checked on GitHub with every term found. Who can use a practice is recorded only where a source describes it, each line tied to one of the record's own checked claims; grouping a line under a condition is labelled an editorial reading. Every record carries an editorial reading only; no community, second-coder or expert review has been done.. Next: What lets people use a practice https://beattheheat.asia/living-knowledge/conditions/. Connections: Heat-safe work (from the site's records): The conditions page sets out what the sources say lets workers rest, drink and keep earning while they protect themselves. What it took to add this: The question: Which local practices for living with heat are documented across India's states, and what do the sources say decides whether women, older people, informal workers and households in informal settlements can use them? 15 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 15 confirmed. Still open: Kerala, coastal Andhra Pradesh, the Konkan and Mumbai, Bihar, Uttar Pradesh, Punjab and Haryana, the northeast and Kutch; searches in local languages; any study that measures what changes for a group when a condition such as toilets or paid rest changes.
 
@@ -8743,7 +8749,7 @@ Dated by the publication date of the work Common Shade draws on (1123 of 1956 wo
 
 - Interpretation revised: Describing what we could see, never what someone did not do. Added 31 October 2026 · Wording revised across the site 31 October 2026. Why it matters (our reading): A gap in a record is not proof that nothing happened. The site now says what it could find and where it looked, so an absence reads as a question rather than a judgement. Places: South and Southeast Asia. Topics: The invisible-deaths loop. Review: Editorial revision, enforced by the voice check. Next: See how facts are checked https://beattheheat.asia/approach/. Connections: Approach (our reading): The approach page explains how the site words what it cannot confirm.
 
-- Question opened: A learning agenda: the questions the evidence has not yet answered (43 questions). Added 31 October 2026 · Questions drawn from the limits studies state: dates vary; each source shows its own. Why it matters (our reading): Naming what nobody knows yet is as useful as summarising what is known. Each question sits beside the cycle it belongs to, with a study that could answer it. Places: South and Southeast Asia. People: Workers in heat-exposed jobs, Older people, Pregnant women, babies and young children. Topics: The overwhelmed-clinic loop, The invisible-deaths loop. Review: Each question restates limits its cited studies give themselves; designs are our suggestions. Next: See the open questions https://beattheheat.asia/evidence-map/. Connections: The overwhelmed-clinic loop (from the site's records): One question asks how much of the load on clinics in a heatwave is heat illness.
+- Question opened: A learning agenda: the questions the evidence has not yet answered (45 questions). Added 31 October 2026 · Questions drawn from the limits studies state: dates vary; each source shows its own. Why it matters (our reading): Naming what nobody knows yet is as useful as summarising what is known. Each question sits beside the cycle it belongs to, with a study that could answer it. Places: South and Southeast Asia. People: Workers in heat-exposed jobs, Older people, Pregnant women, babies and young children. Topics: The overwhelmed-clinic loop, The invisible-deaths loop. Review: Each question restates limits its cited studies give themselves; designs are our suggestions. Next: See the open questions https://beattheheat.asia/evidence-map/. Connections: The overwhelmed-clinic loop (from the site's records): One question asks how much of the load on clinics in a heatwave is heat illness.
 
 - Evidence added: Paying when heat strikes: insurance, pools, credit and forecast funds. Added 31 October 2026 · Instruments and payouts documented: dates vary; each source shows its own. Why it matters (our reading): Whether a payout arrived, and when, matters more than whether a product exists. This section follows what is documented about each instrument paying out. Places: South and Southeast Asia. People: Workers in heat-exposed jobs, Smallholder and rainfed farming households, Women whose livelihoods are held back by unequal access. Topics: Income protection in heatwaves, Shared risk pools, Anticipatory action. Review: Every link checked and archived. Next: Read the evidence on payouts https://beattheheat.asia/paying-when-heat-strikes/. Connections: Anticipatory action (from the site's records): Forecast-based funds are one of the instruments followed. What it took to add this: The question: Which financial instruments pay out when heat strikes in Asia, and is there a record that they did? 256 links were gathered. Each link was opened: 216 answered, 28 blocked automated reading, and 12 could not be reached. Still open: For many instruments, no public record yet shows a payout reaching people.
 
@@ -9431,6 +9437,226 @@ Learning tools for how a trigger pays, how basis risk shows up, how financing op
 - Digitally sold parametric heat cover from a private insurer in India (insurer not named in the source) (India; status: unknown). For: not disclosed. Trigger: 38°C in April 2026 for one Pune location; threshold: undefined. Premium paid by: not disclosed. Did it pay: undefined. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-in-digital-retail-heat
 
 
+## Disability and extreme heat
+
+What has to be true for a disabled person to get through a heat wave, and who has to make it true.
+
+https://beattheheat.asia/heat-and-disability/
+
+Heat does not reach everyone in the same way. For many disabled people, the danger comes less from the impairment itself than from what surrounds it: a warning given only as a siren or only in an app, a cooling centre up a flight of stairs, a power cut that stops an oxygen concentrator, home support that stops when services close, or work that cannot be paused without losing a day's pay.
+That is the social model of disability, and it is how this page reads heat risk. Each barrier has someone who can change it: a warning service, a transport operator, a utility, a landlord, an employer, a care provider, a city plan. The sections below name the barrier first, then who holds it.
+Some bodies do carry more risk in heat. A high spinal cord injury can stop sweating below the injury; multiple sclerosis symptoms often worsen with warmth; some medicines affect how the body handles heat; dementia and some psychosocial disabilities are linked to higher heat deaths. Even then, whether that risk becomes harm depends on cooling, care, information and money.
+
+Rights frame the duty. The Convention on the Rights of Persons with Disabilities names situations of risk, including natural disasters, and accessibility of the environment, transport and information. A treaty duty is not proof that protection exists on the ground.
+
+Not one group. People with disabilities include people with physical and mobility impairments, spinal cord injury, blind and low-vision people, Deaf and hard of hearing people, people with intellectual and developmental disabilities, psychosocial disabilities, chronic illness, people who rely on power for medical or assistive devices, and people living with more than one. Each meets heat through different barriers, and gender, age, poverty, caste, migration, tenure and work shape them further. The order below follows the pathways, not any ranking.
+
+Heat can also cause lasting impairment, for example after heatstroke or through kidney disease, and one cohort in Japan linked repeated extreme heat with later dementia. This page keeps two questions apart: disability as a reason heat is more dangerous, and heat as a cause of disability.
+
+### The body
+
+Some impairments change how the body sheds heat. People with a high spinal cord injury may sweat little or not at all below the injury; many people with multiple sclerosis find heat worsens fatigue and other symptoms; dementia and some psychosocial disabilities are linked to more heat illness and deaths; some common medicines affect temperature control or fluid balance.
+
+Who: Spinal cord injury, multiple sclerosis and other neurological conditions; dementia; psychosocial disability; people taking medicines that affect heat tolerance.
+
+- Health workers and clinics: Ask about heat at routine visits; review medicines with the person before the hot season, never stopping one without a clinician; plan cooling that does not depend on sweating, such as water sprays, cool drinks and shade.
+- Researchers: Most physiology studies are small, from cool countries and on athletes; everyday heat at home and work in the region is unstudied.
+
+Watch for: Advice built for people who sweat normally, such as 'drink water and rest in the shade', may not cool someone who cannot sweat.
+
+- Evidence: People with a high-level spinal cord injury, especially tetraplegia, reach higher core and skin temperatures and sweat less during exercise in heat; cooling before and during activity reduced the strain in the studies reviewed. (A review's reading of other studies; Global evidence that needs local assessment; https://pmc.ncbi.nlm.nih.gov/articles/PMC8049141/)
+- Evidence: A review of research on spinal cord injury and climate found risks from impaired temperature control, from being unable to evacuate or reach care, and a gap between how prepared people felt and how prepared they were; the research comes mostly from the Global North. (A review's reading of other studies; Global evidence that needs local assessment; https://pmc.ncbi.nlm.nih.gov/articles/PMC13157162/)
+- Evidence: More than half of people with multiple sclerosis surveyed in Sweden reported heat sensitivity, which went with fatigue, pain, difficulty concentrating and urinary urgency. (What participants reported; Global evidence that needs local assessment; https://pmc.ncbi.nlm.nih.gov/articles/PMC3056752/)
+- Evidence: Among older US patients with chronic conditions, several groups of medicines that can affect temperature control or fluid balance were associated with more heat-related hospital stays across the summer, not only during heatwaves. A reason for clinical review, never for stopping a medicine. (Observational association, not proof of cause; Global evidence that needs local assessment; https://pmc.ncbi.nlm.nih.gov/articles/PMC7728169/)
+- Evidence: In Shanghai, both the intensity and the length of heatwaves were associated with more deaths from mental disorders, with no clear sign that people had adapted over 14 years. (Observational association, not proof of cause; Evidence from a comparable setting (other Asia or low- and middle-income countries); https://pmc.ncbi.nlm.nih.gov/articles/PMC12319355/)
+- Evidence: Across China, deaths among people with dementia rose with heatwaves, and more steeply as heatwaves grew longer and hotter. (Observational association, not proof of cause; Evidence from a comparable setting (other Asia or low- and middle-income countries); https://pmc.ncbi.nlm.nih.gov/articles/PMC11490898/)
+- Evidence: In New York State, hospital stays for people with dementia or schizophrenia were more likely to include heat-related illness than other behavioural health stays. (Observational association, not proof of cause; Global evidence that needs local assessment; https://pmc.ncbi.nlm.nih.gov/articles/PMC9779268/)
+- Evidence: Pooled studies found more hospital visits and deaths for mental disorders among older adults on heatwave days; most studies came from mainland China and North America. (A review's reading of other studies; Global evidence that needs local assessment; https://pmc.ncbi.nlm.nih.gov/articles/PMC11675999/)
+- Evidence: In a Japanese cohort, more extreme heat over one to three years was associated with higher odds of a later dementia diagnosis or death: heat may also cause lasting impairment, not only harm people who already have one. (Observational association, not proof of cause; Evidence from a comparable setting (other Asia or low- and middle-income countries); https://pmc.ncbi.nlm.nih.gov/articles/PMC12765402/)
+- Evidence: At one tertiary hospital in India, admissions for depression rose on heatwave days. (Observational association, not proof of cause; Evidence from South or Southeast Asia; https://pmc.ncbi.nlm.nih.gov/articles/PMC13018346/)
+
+### Warnings people can perceive and act on
+
+A heat alert only protects people who receive it, understand it and can act on it. Sirens miss Deaf people; text-only or app-only alerts miss many blind people, people with intellectual disabilities and people without smartphones; information passed on by family members can arrive late or garbled.
+
+Who: Deaf and hard of hearing people, blind and low-vision people, people with intellectual disabilities, people living alone, older disabled people.
+
+- Warning services and city disaster teams: Send each alert through several channels at once (voice call, SMS, sign language video, easy-read, community radio) and test them with organisations of persons with disabilities.
+- Organisations of persons with disabilities: Pass alerts through member networks and say what formats work.
+- Carers and neighbours: Check that the person received the warning and has a plan.
+
+Watch for: A warning sent is not a warning received, and a warning received is not protective action taken.
+
+- Evidence: Deaf people interviewed by a researcher from the Deaf community described warnings that arrived late or without context and dependence on family members, including children, to pass information on; they called for sign language interpreters in emergencies. (What participants reported; Global evidence that needs local assessment; https://pmc.ncbi.nlm.nih.gov/articles/PMC5314894/)
+- Evidence: Disabled people in a US survey used social media often in daily life but rarely during emergencies, and older people used it less: warnings need several channels at once. (What participants reported; Global evidence that needs local assessment; https://pmc.ncbi.nlm.nih.gov/articles/PMC4140198/)
+- Evidence: A review finds little research focused on people with intellectual disabilities in crises, and describes disproportionate impacts and disrupted support before, during and after them. (A review's reading of other studies; Global evidence that needs local assessment; https://pmc.ncbi.nlm.nih.gov/articles/PMC13381846/)
+- Evidence: Disabled people interviewed described heatwaves as an invisible disaster, with communication often running through caregivers. (What participants reported; Evidence from a comparable setting (other Asia or low- and middle-income countries); https://link.springer.com/article/10.1007/s13753-026-00778-y)
+
+### Reaching a cool place
+
+Cooling centres, shaded waiting areas and clinics help only people who can get there and use them: step-free entry, accessible toilets, seating, space for a carer or an assistance animal, transport that runs in heat and takes wheelchairs.
+
+Who: People with mobility impairments, people who use wheelchairs, people who need a carer with them, people with incontinence, older disabled people.
+
+- City officials and service providers: Check every cooling place against the accessibility questions below before the season; publish which places are accessible.
+- Transport operators: Run accessible transport to cooling places on alert days.
+- Funders: Pay for ramps, toilets and transport as part of the cooling budget, not as extras.
+
+Watch for: 'Stay indoors' and 'go to a cooling centre' both assume a person can move, and that home is cooler than outside.
+
+- Evidence: Twenty studies described transport as a recurring barrier for disabled and older people before and after disasters, along with transport information that was inconsistent or inaccessible. (A review's reading of other studies; Global evidence that needs local assessment; https://pmc.ncbi.nlm.nih.gov/articles/PMC12652914/)
+- Evidence: People with mobility disabilities in Iran named what they needed in a disaster: adapted homes and workplaces, spare assistive devices, vehicles they could use, accessible shelters and toilets, and help to move. (What participants reported; Evidence from a comparable setting (other Asia or low- and middle-income countries); https://pmc.ncbi.nlm.nih.gov/articles/PMC6009151/)
+- Evidence: Ponds used to cool off were used more by men; slums offered no such place, and privacy limited women. (What participants reported; Evidence from South or Southeast Asia; https://pmc.ncbi.nlm.nih.gov/articles/PMC9564637/)
+
+### Power and devices
+
+Some people rely on electricity to breathe, move or stay well: oxygen concentrators, ventilators, powered wheelchairs, dialysis at home, refrigerated medicines such as insulin, fans and coolers. In the United States, most long outages studied coincided with extreme weather, including unusual heat; how often power fails during heat waves for disabled people in South and Southeast Asia was not counted in the sources read.
+
+Who: People who use electricity-dependent medical or assistive devices, and the people who care for them.
+
+- Utilities and energy regulators: Keep a voluntary register of people who rely on power for health, warn them before planned cuts and restore their supply first where possible.
+- Health services: Help people plan for an outage: backup power, battery checks, where to go.
+- Researchers: No count of power-dependent people was found for any country in the region in the sources read.
+
+Watch for: Load shedding during a heat wave can turn a power-dependent person's home into the most dangerous place to be.
+
+- Evidence: Across US counties, most long power outages coincided with extreme weather, including unusual heat, and some counties combined frequent long outages with many people using electricity-dependent medical equipment. (Measured result; Global evidence that needs local assessment; https://pmc.ncbi.nlm.nih.gov/articles/PMC10147900/)
+- Evidence: In New York City, residents with mental health conditions reported more electricity outages than others; the survey also looked at people who rely on electricity-dependent medical equipment. (Measured result; Global evidence that needs local assessment; https://pmc.ncbi.nlm.nih.gov/articles/PMC11723689/)
+
+### Assistive devices in heat
+
+Assistive devices can make heat harder to bear: prosthetic sockets and liners trap heat and sweat against the skin, wheelchair seats and frames heat up in the sun, and batteries lose performance in heat.
+
+Who: Prosthesis and orthosis users, wheelchair users, people who rely on battery-powered devices.
+
+- Rehabilitation and assistive technology services: Offer breathable liners, shaded storage and advice on skin care in hot months; plan spare devices for emergencies.
+- Researchers: Few studies measure heat at the body and device interface, and none in the region's hot climates were found.
+
+Watch for: A device that fits well in a cool clinic may not be wearable in a humid hot season.
+
+- Evidence: Many lower-limb prosthesis users report heat discomfort from the socket and liner, yet few studies measure how wearing a prosthesis affects the body's temperature control. (A review's reading of other studies; Global evidence that needs local assessment; https://pmc.ncbi.nlm.nih.gov/articles/PMC12404349/)
+
+### Homes, tenure and institutions
+
+People who cannot open a window, move to a cooler room or leave the building without help depend on others to keep them cool. In residential care, group homes and psychiatric facilities, the building and its staff decide how hot it gets.
+
+Who: People living in institutions, people who rely on others to move, tenants who cannot change their home, people with limited mobility on upper floors.
+
+- Care providers and institutions: Set indoor temperature limits, check residents on hot days and cool at least one room.
+- Landlords and housing programmes: Make cooling changes accessible, and keep disabled tenants in their homes after improvements.
+- Regulators: Count heat in inspections of care settings.
+
+Watch for: An improved building can raise rents and push disabled tenants out.
+
+
+### Care and carers
+
+When heat closes services, care moves into homes, mostly onto women and girls. Home visits may stop; therapy and school for disabled children may pause; carers may lose paid work or travel in the heat themselves. In floods and storms in Bangladesh, disabled people, especially women, limited toileting and cut down food and water because of privacy and reliance on carers, which makes 'drink more water' hard to follow in heat too.
+
+Who: Disabled people who rely on support, their unpaid carers, paid care workers, families of disabled children.
+
+- Health and social services: Treat home visits and checks as essential on alert days; plan cover for care workers.
+- Water and sanitation programmes: Make toilets and water points accessible and private, so people do not have to drink less.
+- Funders: Fund respite and carer support as part of heat plans.
+
+Watch for: Closing a service to protect staff from heat can move the risk onto carers and the people they support.
+
+- Evidence: Short training for community mental health teams in Ontario raised staff knowledge and confidence about heat illness; staff asked for visual aids and for rules such as maximum indoor temperatures, beyond what training alone can do. (Measured result; Global evidence that needs local assessment; https://pmc.ncbi.nlm.nih.gov/articles/PMC13520974/)
+- Evidence: A Perspective from Tamil Nadu argues that heat, floods and service disruption reach families of disabled children as a caregiving crisis, mostly for mothers, and proposes treating such households as a unit for climate planning; the authors say direct evidence is still limited. (A review's reading of other studies; Evidence from South or Southeast Asia; https://www.frontiersin.org/journals/environmental-health/articles/10.3389/fenvh.2026.1877880/full)
+- Evidence: In Bangladesh, floods and cyclones damaged sanitation more often for disabled people; many, especially women, limited toileting and cut down food and water because of privacy and reliance on caregivers. Floods and storms, not heat, but the same limits on water and toilets make heat advice to drink more hard to follow. (Observational association, not proof of cause; Evidence from South or Southeast Asia; https://pmc.ncbi.nlm.nih.gov/articles/PMC12997332/)
+- Evidence: Among older adults with physical disabilities in Jilin, more extreme heat days went with fewer reported rehabilitation needs among those without a family doctor, a pattern weaker among those with one; the authors read this as needs going unexpressed, not unmet needs disappearing, and say it proves no protection. (Observational association, not proof of cause; Evidence from a comparable setting (other Asia or low- and middle-income countries); https://pmc.ncbi.nlm.nih.gov/articles/PMC13782253/)
+
+### Work, income and support
+
+Where work is informal or paid by the day, a day not worked is a day not paid, and heat makes some days unworkable. Disability allowances and social protection can help a household through a hot season, but only if heat-linked support reaches disabled people and enrolment is accessible.
+
+Who: Disabled informal workers, households caring for a disabled member, people on disability allowances.
+
+- Employers: Offer reasonable accommodation in heat: rest, cooler tasks, flexible hours, without loss of pay.
+- Social protection agencies: Check that heat-linked payments reach disabled people and that enrolment works for them.
+- Insurers: Check that accessible enrolment exists and that disability is not an exclusion.
+
+Watch for: Protection that requires a smartphone, a long queue or proof of work can exclude the people it names.
+
+
+Very little of this evidence comes from South and Southeast Asia. PMC searches limited to the region returned few studies combining heat and disability: one to a few dozen per theme, against hundreds globally. That describes what is published and open, not what disabled people in the region experience.
+
+### What people and institutions can do
+
+Common Shade's suggestions, drawn from the barriers the sources describe. They are not tested interventions.
+
+- City officials and disaster managers: Sense: which disabled residents live alone, rely on power or support, or live in institutions. Decide: name disabled people and their organisations in the heat plan, with measures. Act: accessible warnings and cooling places, transport on alert days. Sustain: a budget line and a yearly check with disabled people.
+- Health workers and clinics: Sense: who has a condition or medicine that affects heat tolerance. Decide: who gets a call or visit on alert days. Act: medicine review before the season by a clinician; cooling that does not rely on sweating. Sustain: keep the list current.
+- Organisations of persons with disabilities: Sense: what members say about warnings, places and power. Decide: which barriers to raise first. Act: pass alerts on, test cooling places, sit on heat planning committees. Sustain: ask for funding as partners, not volunteers.
+- Carers and families: Sense: what makes heat dangerous for the person they support. Decide: a plan for alerts, outages and getting to a cool place. Act: check in during heat; keep water and toilets reachable. Sustain: ask services for respite in long heat waves.
+- Employers: Sense: which workers need accommodation in heat. Decide: rest and task changes without loss of pay. Act: cooler tasks and accessible water and toilets. Sustain: write it into workplace heat rules.
+- Landlords, care homes and institutions: Sense: indoor temperatures in residents' rooms. Decide: a maximum indoor temperature and a cool room. Act: shade, ventilation, checks. Sustain: maintenance and staff time in the budget.
+- Utilities: Sense: who relies on power for health, through a voluntary register. Decide: priority warnings and restoration. Act: notice before planned cuts. Sustain: keep the register private and current.
+- Funders: Sense: whether a proposal names disabled people and their organisations. Decide: fund accessibility as part of cooling, not an extra. Act: pay organisations of persons with disabilities for their time. Sustain: fund upkeep, not only installation.
+- Researchers: Sense: which gaps block decisions (below). Decide: use the Washington Group questions so disability can be counted. Act: study disabled people in the region with their organisations. Sustain: publish openly, in accessible formats.
+
+### Accessibility check for cooling places and warnings
+
+Questions a city, NGO or care provider can work through before a hot season. There is no score and passing it certifies nothing; it is a way to find barriers. Print it and check each place with disabled people who will use it.
+
+Getting there:
+- Is there transport that takes wheelchairs and runs on alert days?
+- Is the route step-free, shaded and lit?
+- Can a carer or assistance animal come too?
+Getting in and staying:
+- Is the entrance step-free, with a ramp of a usable slope?
+- Is there an accessible toilet, with privacy, that works?
+- Is there seating, including seating with arms and back, and space to lie down?
+- Is drinking water reachable from a seated position?
+- Is there a quieter space for people who find crowds and noise hard?
+- Can a power-dependent device be charged here?
+Knowing about it:
+- Is the place listed in formats people can use: voice, SMS, sign language video, easy-read, large print?
+- Do the alerts that send people here reach Deaf, blind and intellectually disabled people?
+- Do staff know how to communicate with people with different impairments?
+Who decided:
+- Did disabled people or their organisations help choose and check this place?
+- Is there a way to report a barrier, and does someone fix it?
+
+### Before a hot season: questions to talk through
+
+For a person who relies on power, devices or support, to talk through with a carer, a health worker or a clinician. These are questions, not medical advice.
+
+- Does my condition or any medicine I take change how I handle heat? Ask a clinician; never stop a medicine on your own.
+- How will I hear a heat alert, and who will check that I did?
+- Where is the nearest cool place I can reach and use, and how will I get there?
+- If the power goes off, what happens to my devices, and how long will their batteries last?
+- Who will check on me during a heat wave, and how often?
+- Can I reach water and a toilet without help, or who will help?
+- If my usual care or support stops in a heat wave, who covers it?
+
+### In short (easy read)
+
+- Heat can be more dangerous for some disabled people.
+- Often the danger comes from barriers, not the disability.
+- Barriers can be: warnings you cannot hear or read, cool places you cannot reach, power cuts, care that stops.
+- Many people can remove these barriers: cities, health workers, power companies, employers, landlords, carers.
+- Disabled people and their organisations know which barriers matter most.
+- Ask for help early, before the hot days start.
+
+### What we know, and what we do not
+
+- Known: People with a high spinal cord injury and many people with multiple sclerosis handle heat less well.
+- Known: Dementia and some psychosocial disabilities are linked to more heat illness and deaths.
+- Known: In the United States, most long power outages studied coincided with extreme weather, and some people rely on power for health.
+- Known: Inaccessible warnings and transport are recurring barriers in disasters.
+- Tested: Training for mental health teams raised staff knowledge about heat; it did not measure health outcomes.
+- Tested: Cooling strategies for spinal cord injury were tested mainly in athletes exercising, not in everyday heat.
+- Uncertain: How many disabled people in South and Southeast Asia face heat without cooling, power or support: no count was found.
+- Uncertain: Whether accessible warnings and transport on alert days change what disabled people do in a heat wave.
+- Uncertain: Whether heat-linked social protection reaches disabled people in the region.
+- Uncertain: How hot residential care and psychiatric facilities in the region get.
+- Next question: Do accessible warnings, with help to travel, get disabled and housebound people to cool places and care during heat waves in the region?
+
+How this page will be reviewed. AI helped prepare this page, and a person published it. No disabled reviewer or organisation of persons with disabilities has reviewed it yet. If you are disabled, care for someone who is, or work with an organisation of persons with disabilities, your corrections are welcome through the join form; reviews are credited in aggregate, with no names unless you ask. Nothing here claims partnership with or endorsement by any organisation.
+
+From a targeted evidence scan of PMC and Frontiers (30 November 2026): 13 themes, logged searches and follow-ups, screening by one person with an AI assistant, every claim found in its source by the content check. Not a systematic review. The protocol, search log, studies and gaps are in research/2026-12/disability-heat/.
+
 ## Where heat's costs land
 
 Heat's costs fall on bodies, hours, household budgets, care work and public budgets, often far from where the heat was felt. This page follows them, one checked statement at a time.
@@ -9880,7 +10106,7 @@ What we have restates the limits the cited studies give themselves; what could a
 
 - How much does heat add to diarrhoea and undernutrition in young children in the region, and how much do safe water and oral rehydration offset it? [open; open 2026-11-01] What we have: A review of 26 studies finding about 7% more diarrhoea per 1 °C, uneven across regions and with signs of publication bias. What could answer it: Combine clinic records of child diarrhoea with temperature and water-supply data in a few towns over several seasons. Scale: Three to five towns, three seasons
 
-- Do heat warnings people can understand, with help to travel, get disabled and housebound older people to care sooner? [open; open 2026-11-07] What we have: Interviews in Bangladesh and Thailand describe barriers and reliance on family; no evaluation of a support package in the region. What could answer it: Offer accessible warnings and assisted transport in some neighbourhoods and compare time to care with similar neighbourhoods. Scale: Illustrative: a few hundred households over one hot season
+- Do heat warnings people can understand, with help to travel, get disabled and housebound older people to care sooner? [advanced; open 2026-11-07; advanced 2026-11-30: Reviews and interviews describe transport and inaccessible warnings as recurring barriers for disabled people in disasters, and Deaf people relying on family to pass warnings on; none tests accessible warnings with help to travel in heat (disability and heat scan)] What we have: Interviews in Bangladesh and Thailand describe barriers and reliance on family; no evaluation of a support package in the region. What could answer it: Offer accessible warnings and assisted transport in some neighbourhoods and compare time to care with similar neighbourhoods. Scale: Illustrative: a few hundred households over one hot season
 
 - Does a practical cooling package for workers' dormitories improve sleep after hot shifts? [open; open 2026-11-07] What we have: Migrant workers in Singapore link hot dormitories with poor sleep; no tested dormitory intervention in the region. What could answer it: Compare sleep, next-day tiredness and costs in dormitories with and without simple cooling changes. Scale: Illustrative: a few dormitories over six weeks
 
@@ -9931,6 +10157,10 @@ What we have restates the limits the cited studies give themselves; what could a
 - How long does protection last after people leave a cooling space? [open; open 2026-11-07] What we have: A review found only short-lived benefits in simulations and no real-world health outcomes for users. What could answer it: Follow consenting users and similar non-users through the rest of hot days, measuring exposure and health. Scale: Illustrative: about 150 people over six hot weeks
 
 - Can heat plans, budgets and cooling spaces keep running through a heatwave longer than any on record? [open; open 2026-11-16] What we have: A 2026 modelling study projects that some future heatwaves in India and Pakistan could outlast the 2019 heatwave, the region’s reference event, even with low emissions. A 2025 study projects that far more people in Southeast Asia could face a week or more of extreme humid heat stress. What could answer it: Test one city’s plan, budget and staffing against a heatwave twice as long as its worst on record, with each department that would run it. Scale: Illustrative: one city, a two-day exercise with each lead department
+
+- How many people in South and Southeast Asia rely on electricity for medical or assistive devices, and what keeps them safe when power fails in a heat wave? [open; open 2026-11-30] What we have: Studies in the United States link long outages with extreme weather and map electricity-dependent medical equipment; no count or register was found for any country in the region. What could answer it: Pilot a voluntary register with one utility and its health department, and record outages, warnings given and harm avoided over one hot season. Scale: Illustrative: one city and its utility, one hot season
+
+- Do heat illness and death records in the region record disability, and what changes when they use the Washington Group questions? [open; open 2026-11-30] What we have: South Korean records show higher heat-illness risk for registered disabled people; rapid surveys during the pandemic rarely used standard disability questions; no record in the region was found that counts disability in heat. What could answer it: Add the Washington Group short questions to one district's heat-illness surveillance and compare who is counted before and after. Scale: Illustrative: one or two districts, one season
 
 ## Heat Tool Finder
 

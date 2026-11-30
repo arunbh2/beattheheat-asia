@@ -1,0 +1,565 @@
+{
+ "week": "2026-12-disability-heat",
+ "note": "Studies from the disability and extreme heat targeted evidence scan (research/2026-12/disability-heat/), read in full where open and checked in data/inbox/2026-12-disability-heat; reviewed in a Claude Code session; merging the pull request is the sign-off. No disabled reviewer, organisation of persons with disabilities or expert has reviewed these entries yet.",
+ "candidates": [
+  {
+   "id": "dh-sci-review",
+   "decision": "accept",
+   "title": "The Thermoregulatory and Thermal Responses of Individuals With a Spinal Cord Injury During Exercise, Acclimation and by Using Cooling Strategies: A Systematic Review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8049141/",
+   "first_author": "Grossmann et al.",
+   "venue": "Frontiers in Physiology",
+   "date": "2021",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "studies from several countries",
+    "sample_size": "32 studies",
+    "finding": "People with a high-level spinal cord injury, especially tetraplegia, reach higher core and skin temperatures and sweat less during exercise in heat; cooling before and during activity reduced the strain in the studies reviewed.",
+    "limit": "Mostly small samples of athletes exercising; little on everyday heat at home or work, and none from South or Southeast Asia.",
+    "outcome": "physiological strain",
+    "result_kind": "author interpretation",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "dh-sci-climate",
+   "decision": "accept",
+   "title": "Impacts of a changing climate and adverse weather events on individuals with spinal cord injury: a narrative review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13157162/",
+   "first_author": "Shah et al.",
+   "venue": "The Journal of Climate Change and Health",
+   "date": "2026",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "studies mainly from the Global North",
+    "sample_size": "12 articles",
+    "finding": "A review of research on spinal cord injury and climate found risks from impaired temperature control, from being unable to evacuate or reach care, and a gap between how prepared people felt and how prepared they were; the research comes mostly from the Global North.",
+    "limit": "Twelve articles, narrative synthesis; South and Southeast Asia absent.",
+    "outcome": "physiological strain, service use and access",
+    "result_kind": "author interpretation",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "dh-ms-sweden",
+   "decision": "accept",
+   "title": "Sensitivity to heat in MS patients: a factor strongly influencing symptomology, an explorative survey",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3056752/",
+   "first_author": "Flensner et al.",
+   "venue": "BMC Neurology",
+   "date": "2011",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "eastern Sweden",
+    "sample_size": "256 respondents",
+    "finding": "More than half of people with multiple sclerosis surveyed in Sweden reported heat sensitivity, which went with fatigue, pain, difficulty concentrating and urinary urgency.",
+    "limit": "Self-report in a cool climate; one region.",
+    "outcome": "clinical health outcome",
+    "result_kind": "participant-reported experience",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "dh-medicare-meds",
+   "decision": "accept",
+   "title": "Heatwaves, medications, and heat-related hospitalization in older Medicare beneficiaries with chronic conditions",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7728169/",
+   "first_author": "Layton et al.",
+   "venue": "PLoS ONE",
+   "date": "2020",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "United States",
+    "sample_size": "9,721 patients",
+    "finding": "Among older US patients with chronic conditions, several groups of medicines that can affect temperature control or fluid balance were associated with more heat-related hospital stays across the summer, not only during heatwaves. A reason for clinical review, never for stopping a medicine.",
+    "limit": "US insurance records; medicines as dispensed; the authors call for confirmation.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "dh-shanghai-mental",
+   "decision": "accept",
+   "title": "Temporal variation in the association between heatwave and mortality from mental disorders: population-based evidence from a megacity of China",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12319355/",
+   "first_author": "Tao et al.",
+   "venue": "Journal of Global Health",
+   "date": "2025",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "Shanghai, China (2008 to 2021)",
+    "sample_size": "9,953 deaths",
+    "finding": "In Shanghai, both the intensity and the length of heatwaves were associated with more deaths from mental disorders, with no clear sign that people had adapted over 14 years.",
+    "limit": "Death records; one city.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "comparable"
+   }
+  },
+  {
+   "id": "dh-china-dementia",
+   "decision": "accept",
+   "title": "Effect of heatwaves on mortality of Alzheimer's disease and other dementias among elderly aged 60 years and above in China, 2013-2020",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11490898/",
+   "first_author": "Zhang et al.",
+   "venue": "The Lancet Regional Health - Western Pacific",
+   "date": "2024",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "China (national death reporting)",
+    "sample_size": "399,036 deaths",
+    "finding": "Across China, deaths among people with dementia rose with heatwaves, and more steeply as heatwaves grew longer and hotter.",
+    "limit": "Death records; case-crossover design.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "comparable"
+   }
+  },
+  {
+   "id": "dh-ny-bhd",
+   "decision": "accept",
+   "title": "Identifying Risk Factors for Hospitalization with Behavioral Health Disorders and Concurrent Temperature-Related Illness in New York State",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9779268/",
+   "first_author": "Aydin-Ghormoz et al.",
+   "venue": "International Journal of Environmental Research and Public Health",
+   "date": "2022",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "New York State, United States",
+    "sample_size": "state hospital records 2005 to 2019",
+    "finding": "In New York State, hospital stays for people with dementia or schizophrenia were more likely to include heat-related illness than other behavioural health stays.",
+    "limit": "Billing codes; cross-sectional.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "dh-spmi-education",
+   "decision": "accept",
+   "title": "Preventing heat-related illness in people with severe and persistent mental illness: a quality improvement educational intervention",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13520974/",
+   "first_author": "Green et al.",
+   "venue": "The Journal of Climate Change and Health",
+   "date": "2026",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "Ontario, Canada",
+    "sample_size": "26 teams; 102 staff before, 44 after",
+    "finding": "Short training for community mental health teams in Ontario raised staff knowledge and confidence about heat illness; staff asked for visual aids and for rules such as maximum indoor temperatures, beyond what training alone can do.",
+    "limit": "Pre-post with fewer responses after; knowledge, not health outcomes.",
+    "outcome": "knowledge and practice",
+    "result_kind": "measured result",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "dh-older-mental-meta",
+   "decision": "accept",
+   "title": "Effects of ambient temperature on mental and neurological conditions in older adults: A systematic review and meta-analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11675999/",
+   "first_author": "Byun et al.",
+   "venue": "Environment International",
+   "date": "2024",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "studies mainly from mainland China and North America",
+    "sample_size": "76 studies",
+    "finding": "Pooled studies found more hospital visits and deaths for mental disorders among older adults on heatwave days; most studies came from mainland China and North America.",
+    "limit": "Heterogeneous studies; English only.",
+    "outcome": "clinical health outcome",
+    "result_kind": "author interpretation",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "dh-japan-dementia",
+   "decision": "accept",
+   "title": "Effects of extreme heat on the onset of dementia and all-cause mortality: A 3-year follow-up study in a large population-based cohort in Japan",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12765402/",
+   "first_author": "Morita et al.",
+   "venue": "Alzheimer's & Dementia",
+   "date": "2026",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "Japan (cohort)",
+    "sample_size": "57,178 adults",
+    "finding": "In a Japanese cohort, more extreme heat over one to three years was associated with higher odds of a later dementia diagnosis or death: heat may also cause lasting impairment, not only harm people who already have one.",
+    "limit": "Diagnosis through long-term care insurance; inconsistent results for some lags.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "comparable"
+   }
+  },
+  {
+   "id": "dh-kr-heatwave",
+   "decision": "accept",
+   "title": "Assessing heatwave effects on disabled persons in South Korea",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10859370/",
+   "first_author": "Kang et al.",
+   "venue": "Scientific Reports",
+   "date": "2024",
+   "review": {
+    "cycle": "invisible",
+    "grade": "peer",
+    "where": "seven major cities, South Korea (2011 to 2020)",
+    "sample_size": "national health insurance records",
+    "finding": "In seven South Korean cities, heatwaves raised heat-illness visits more for disabled people than for non-disabled people, and young disabled people had a higher relative risk than non-disabled older people; mild and severe disability did not differ.",
+    "limit": "Registered disability only; relative risks, not absolute numbers.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "comparable"
+   }
+  },
+  {
+   "id": "dh-pwd-sysreview",
+   "decision": "accept",
+   "title": "Adverse health effects of climate change and air pollution in people with disabilities: a systematic review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11832245/",
+   "first_author": "Rhim et al.",
+   "venue": "Epidemiology and Health",
+   "date": "2024",
+   "review": {
+    "cycle": "invisible",
+    "grade": "peer",
+    "where": "global",
+    "sample_size": "studies screened from PubMed and Web of Science",
+    "finding": "Across the studies reviewed, disabled people experienced more injury, heat-related illness, loss of function, heart disease, mental disorders and deaths in extreme temperatures than non-disabled people.",
+    "limit": "Two databases; mixed designs.",
+    "outcome": "clinical health outcome",
+    "result_kind": "author interpretation",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "dh-dev-review",
+   "decision": "accept",
+   "title": "Health impacts of climate-change related natural disasters on persons with disabilities in developing countries: A literature review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12851282/",
+   "first_author": "Uddin et al.",
+   "venue": "The Journal of Climate Change and Health",
+   "date": "2024",
+   "review": {
+    "cycle": "invisible",
+    "grade": "peer",
+    "where": "low- and middle-income countries, including Bangladesh, India, Nepal and the Philippines",
+    "sample_size": "14 articles",
+    "finding": "A review found only 14 studies on how climate-related disasters affect the health of disabled people in low- and middle-income countries, and named disabled people's involvement in disaster planning as a theme.",
+    "limit": "Disasters broadly, not heat alone.",
+    "outcome": "clinical health outcome, institutional uptake and sustained operation",
+    "result_kind": "author interpretation",
+    "transfer": "comparable"
+   }
+  },
+  {
+   "id": "dh-hfps-data",
+   "decision": "accept",
+   "title": "Did high frequency phone surveys during the COVID-19 pandemic include disability questions?",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11288142/",
+   "first_author": "Nascimento Dial et al.",
+   "venue": "BMJ Open",
+   "date": "2024",
+   "review": {
+    "cycle": "invisible",
+    "grade": "peer",
+    "where": "global (294 survey waves)",
+    "sample_size": "294 dataset-waves",
+    "finding": "In rapid surveys run during the pandemic, only a small share used disability questions that meet international standards: emergency data can leave disabled people unseen.",
+    "limit": "COVID-era phone surveys, not heat surveys.",
+    "outcome": "institutional uptake and sustained operation",
+    "result_kind": "measured result",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "dh-pmr-scoping",
+   "decision": "accept",
+   "title": "Climate change and health through the lens of physical medicine and rehabilitation: A scoping review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12851312/",
+   "first_author": "Newman et al.",
+   "venue": "The Journal of Climate Change and Health",
+   "date": "2025",
+   "review": {
+    "cycle": "invisible",
+    "grade": "peer",
+    "where": "global",
+    "sample_size": "38 articles",
+    "finding": "Rehabilitation research on climate is thin: of 38 articles found, one was a randomised trial and the rest observational.",
+    "limit": "Literature mapping, not effect estimates.",
+    "outcome": "institutional uptake and sustained operation",
+    "result_kind": "author interpretation",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "dh-deaf-israel",
+   "decision": "accept",
+   "title": "Emergency situations and deaf people in Israel: Communication obstacles and recommendations",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5314894/",
+   "first_author": "Tannenbaum-Baruchi et al.",
+   "venue": "Disaster Health",
+   "date": "2014",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "southern Israel",
+    "sample_size": "15 Deaf participants",
+    "finding": "Deaf people interviewed by a researcher from the Deaf community described warnings that arrived late or without context and dependence on family members, including children, to pass information on; they called for sign language interpreters in emergencies.",
+    "limit": "A security emergency, not heat; 15 people.",
+    "outcome": "service use and access",
+    "result_kind": "participant-reported experience",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "dh-social-media",
+   "decision": "accept",
+   "title": "Use of social media during public emergencies by people with disabilities",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4140198/",
+   "first_author": "Morris et al.",
+   "venue": "Western Journal of Emergency Medicine",
+   "date": "2014",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "United States",
+    "sample_size": "survey (convenience sample)",
+    "finding": "Disabled people in a US survey used social media often in daily life but rarely during emergencies, and older people used it less: warnings need several channels at once.",
+    "limit": "Convenience sample; 2012 to 2013.",
+    "outcome": "service use and access",
+    "result_kind": "participant-reported experience",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "dh-evac-review",
+   "decision": "accept",
+   "title": "Evacuation and Transportation Barriers Among Vulnerable Populations in Natural Hazard-Related Disasters: A Scoping Review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12652914/",
+   "first_author": "Matsuo et al.",
+   "venue": "International Journal of Environmental Research and Public Health",
+   "date": "2025",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "global",
+    "sample_size": "20 studies",
+    "finding": "Twenty studies described transport as a recurring barrier for disabled and older people before and after disasters, along with transport information that was inconsistent or inaccessible.",
+    "limit": "Disasters broadly; few low- and middle-income settings.",
+    "outcome": "service use and access",
+    "result_kind": "author interpretation",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "dh-iran-mobility",
+   "decision": "accept",
+   "title": "Experience of people with physical disability: Mobility needs during earthquakes",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6009151/",
+   "first_author": "Pakjouei et al.",
+   "venue": "Journal of Education and Health Promotion",
+   "date": "2018",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "six provinces of Iran",
+    "sample_size": "18 interviews",
+    "finding": "People with mobility disabilities in Iran named what they needed in a disaster: adapted homes and workplaces, spare assistive devices, vehicles they could use, accessible shelters and toilets, and help to move.",
+    "limit": "Earthquakes, not heat; 18 people.",
+    "outcome": "service use and access",
+    "result_kind": "participant-reported experience",
+    "transfer": "comparable"
+   }
+  },
+  {
+   "id": "dh-us-outages",
+   "decision": "accept",
+   "title": "Spatiotemporal distribution of power outages with climate events and social vulnerability in the USA",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10147900/",
+   "first_author": "Do et al.",
+   "venue": "Nature Communications",
+   "date": "2023",
+   "review": {
+    "cycle": "energywater",
+    "grade": "peer",
+    "where": "United States (2,447 counties)",
+    "sample_size": "county outage records 2018 to 2020",
+    "finding": "Across US counties, most long power outages coincided with extreme weather, including unusual heat, and some counties combined frequent long outages with many people using electricity-dependent medical equipment.",
+    "limit": "US grid; equipment use at county level.",
+    "outcome": "energy and water use",
+    "result_kind": "measured result",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "dh-nyc-outages",
+   "decision": "accept",
+   "title": "A cross-sectional study characterizing the prevalence of utility service outages across demographic characteristics and health correlates in New York City",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723689/",
+   "first_author": "Do et al.",
+   "venue": "Environmental Epidemiology",
+   "date": "2025",
+   "review": {
+    "cycle": "energywater",
+    "grade": "peer",
+    "where": "New York City",
+    "sample_size": "representative 2022 survey",
+    "finding": "In New York City, residents with mental health conditions reported more electricity outages than others; the survey also looked at people who rely on electricity-dependent medical equipment.",
+    "limit": "One city; self-reported outages.",
+    "outcome": "energy and water use",
+    "result_kind": "measured result",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "dh-prosthetic-review",
+   "decision": "accept",
+   "title": "The role of human thermoregulation in thermal discomfort in lower-limb prosthetics: A scoping review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12404349/",
+   "first_author": "Edwards et al.",
+   "venue": "Canadian Prosthetics & Orthotics Journal",
+   "date": "2025",
+   "review": {
+    "cycle": "energypoverty",
+    "grade": "peer",
+    "where": "global",
+    "sample_size": "8 articles",
+    "finding": "Many lower-limb prosthesis users report heat discomfort from the socket and liner, yet few studies measure how wearing a prosthesis affects the body's temperature control.",
+    "limit": "Eight studies; none in hot climates of the region.",
+    "outcome": "thermal comfort, physiological strain",
+    "result_kind": "author interpretation",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "dh-tn-caregiving",
+   "decision": "accept",
+   "title": "Climate stress as a caregiving crisis for mothers of children with disabilities in Tamil Nadu, India",
+   "url": "https://www.frontiersin.org/journals/environmental-health/articles/10.3389/fenvh.2026.1877880/full",
+   "first_author": "Thangarajan and Nadeau",
+   "venue": "Frontiers in Environmental Health",
+   "date": "2026",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "Tamil Nadu, India",
+    "sample_size": "not applicable (Perspective)",
+    "finding": "A Perspective from Tamil Nadu argues that heat, floods and service disruption reach families of disabled children as a caregiving crisis, mostly for mothers, and proposes treating such households as a unit for climate planning; the authors say direct evidence is still limited.",
+    "limit": "A Perspective, not a study; it cites a flood study of 14 caregivers that this scan did not read.",
+    "outcome": "time use and care burden",
+    "result_kind": "author interpretation",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "dh-bd-sanitation",
+   "decision": "accept",
+   "title": "Extreme weather and sanitation in Bangladesh: a mixed-methods study of lived experiences of people with disabilities",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12997332/",
+   "first_author": "Nawaz et al.",
+   "venue": "The Lancet Regional Health - Southeast Asia",
+   "date": "2026",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "Bangladesh",
+    "sample_size": "1,021 people with disabilities and 909 without; 28 interviews with disabled people and 16 with caregivers",
+    "finding": "In Bangladesh, floods and cyclones damaged sanitation more often for disabled people; many, especially women, limited toileting and cut down food and water because of privacy and reliance on caregivers. Floods and storms, not heat, but the same limits on water and toilets make heat advice to drink more hard to follow.",
+    "limit": "Floods and cyclones, not heat; the toileting findings are qualitative.",
+    "outcome": "service use and access, clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "dh-id-wash",
+   "decision": "accept",
+   "title": "Implementing a climate-resilient and inclusive WASH guidance in Indonesia: A mixed-methods case study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13618932/",
+   "first_author": "Landa et al.",
+   "venue": "PLoS ONE",
+   "date": "2026",
+   "review": {
+    "cycle": "reactive",
+    "grade": "peer",
+    "where": "12 villages in Manggarai and Sumbawa, Indonesia",
+    "sample_size": "1,243 household surveys; 29 interviews",
+    "finding": "In Indonesian villages hit by floods, landslides and drought, inclusive water and sanitation guidance was adapted rather than adopted whole, and household changes helped access but could not replace investment in the wider system.",
+    "limit": "No baseline; programme monitoring data; floods, landslides and drought rather than heat.",
+    "outcome": "institutional uptake and sustained operation, service use and access",
+    "result_kind": "measured result",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "dh-jilin-rehab",
+   "decision": "accept",
+   "title": "Climate exposure, family doctor contracting, and rehabilitation needs among older adults with physical disabilities in Jilin Province, China",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13782253/",
+   "first_author": "Guo et al.",
+   "venue": "Frontiers in Public Health",
+   "date": "2026",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "Jilin Province, China",
+    "sample_size": "194,418 respondents",
+    "finding": "Among older adults with physical disabilities in Jilin, more extreme heat days went with fewer reported rehabilitation needs among those without a family doctor, a pattern weaker among those with one; the authors read this as needs going unexpressed, not unmet needs disappearing, and say it proves no protection.",
+    "limit": "Cross-sectional; cold climate province.",
+    "outcome": "service use and access",
+    "result_kind": "observational association",
+    "transfer": "comparable"
+   }
+  },
+  {
+   "id": "dh-id-crisis",
+   "decision": "accept",
+   "title": "Crisis affected people with intellectual disabilities: experiences of conflict, natural hazard related disaster, and public health emergencies",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13381846/",
+   "first_author": "Rohwerder et al.",
+   "venue": "Frontiers in Psychiatry",
+   "date": "2026",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "global",
+    "sample_size": "reviewed literature",
+    "finding": "A review finds little research focused on people with intellectual disabilities in crises, and describes disproportionate impacts and disrupted support before, during and after them.",
+    "limit": "Crises broadly, not heat.",
+    "outcome": "service use and access",
+    "result_kind": "author interpretation",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "dh-wg-ss",
+   "decision": "accept",
+   "title": "The Washington Group Short Set on Functioning (WG-SS)",
+   "url": "https://www.washingtongroup-disability.com/question-sets/wg-short-set-on-functioning-wg-ss/",
+   "first_author": "Washington Group on Disability Statistics",
+   "venue": "Washington Group on Disability Statistics",
+   "date": "2026",
+   "review": {
+    "cycle": "invisible",
+    "grade": "peer",
+    "where": "global",
+    "sample_size": "not applicable",
+    "finding": "The Washington Group Short Set is an internationally used set of survey questions on functioning, which lets surveys and registers count disabled people in a comparable way.",
+    "limit": "A measurement tool; it counts functional difficulty, not every experience of disability.",
+    "outcome": "",
+    "transfer": "global"
+   }
+  }
+ ]
+}

@@ -272,6 +272,8 @@ if(rm){b.hidden=true;}else{b.textContent="Play again";b.focus();requestAnimation
   // the short films and simulation that go with each group (the same pairs as the map's version, in script.js)
   const RISK_FILMS = { older: ["olderheat", "checkins", "sleepheat"], mothers: ["pregnancyheat", "babyheat"], settlements: ["homeheat", "shadegap"], women: ["kitchenheat"],
     disability: ["kidneyheat", "mindheat"], excluded: ["closedplaces"], workers: ["firstaid", "workrest"], farmers: ["drysoilloop", "nightcrops"], coastal: ["saltwater"], remote: ["clinicheat", "telecomheat"] };
+  // a group with its own page in depth
+  const RISK_DEEP = { disability: ["/heat-and-disability/", "Disability and extreme heat", "eight pathways, the evidence and how far it travels, and who can change each barrier"] };
   const RISK_SIM = { older: ["/a-night-in-the-heat/", "Live through a hot night"], mothers: ["/a-night-in-the-heat/", "Live through a hot night"], disability: ["/a-night-in-the-heat/", "Live through a hot night"],
     settlements: ["/a-city-under-strain/", "See a city under strain"], workers: ["/a-week-in-the-heat/", "Live through a worker’s week"] };
   D.AT_RISK.forEach(g => {
@@ -279,8 +281,9 @@ if(rm){b.hidden=true;}else{b.textContent="Play again";b.focus();requestAnimation
     h += `<h2 id="${g.id}">${esc(g.name)}</h2><p><strong>Exposed to:</strong> ${esc(g.exposure)}</p><p><strong>Held back by:</strong> ${esc(g.barriers)}</p>
       ${facts.map(f => `<p>${esc(f.fact)} ${ext(f.source.url, f.source.label)}</p>`).join("")}
       <p><strong>What helps:</strong> ${g.levers.map(id => lever[id] ? `<a href="/actions/#${id}">${esc(lever[id].title)}</a>` : "").filter(Boolean).join(", ")}</p>
+      ${RISK_DEEP[g.id] ? `<p><strong>In depth:</strong> <a href="${RISK_DEEP[g.id][0]}">${esc(RISK_DEEP[g.id][1])}</a>: ${esc(RISK_DEEP[g.id][2])}.</p>` : ""}
       ${(w => w.length ? `<p><strong>Watch:</strong> ${w.map(t => `<a href="/${t.video}">${esc(t.term)} (${esc(t.length)})</a>`).join(", ")}${RISK_SIM[g.id] ? `. Or <a href="${RISK_SIM[g.id][0]}">${esc(RISK_SIM[g.id][1].toLowerCase())}</a>` : ""}.</p>` : "")((RISK_FILMS[g.id] || []).map(id => D.GLOSSARY.find(t => t.id === id && t.video)).filter(Boolean))}`;
-    m.push(`### ${g.name}`, `Exposed to: ${g.exposure}`, `Held back by: ${g.barriers}`, ...facts.map(f => `${f.fact} (${f.source.label}, ${f.source.url})`), `What helps: ${g.levers.map(id => (lever[id] || {}).title).filter(Boolean).join(", ")}`);
+    m.push(`### ${g.name}`, `Exposed to: ${g.exposure}`, `Held back by: ${g.barriers}`, ...facts.map(f => `${f.fact} (${f.source.label}, ${f.source.url})`), `What helps: ${g.levers.map(id => (lever[id] || {}).title).filter(Boolean).join(", ")}`, ...(RISK_DEEP[g.id] ? [`In depth: ${RISK_DEEP[g.id][1]}, ${SITE}${RISK_DEEP[g.id][0]}`] : []));
   });
   const S = D.STRAIN, src = f => `${ext(f.source.url, f.source.label)}${f.also ? ` ${ext(f.also.url, f.also.label)}` : ""}`;
   h += `<h2 id="strain">Weather, work and the person</h2><p>${esc(S.intro)}</p>
@@ -614,6 +617,7 @@ md.push(require("./build-funding.js").llms());
 md.push(require("./build-opportunities.js").md());
 md.push(require("./build-living-knowledge.js").md());
 md.push(require("./build-heat-insurance.js").md());
+md.push(require("./build-disability-heat.js").md(SITE));
 md.push(require("./build-heat-economy.js").md(SITE));
 md.push(require("./build-heat-economy.js").ledgerMd(SITE));
 md.push(require("./build-heat-economy.js").toolsMd(SITE));

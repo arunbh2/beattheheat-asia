@@ -45,7 +45,7 @@ module.exports = function healthEquity({ page, write, esc, hero, V }) {
   shell("home-is-also-the-workplace", "When home is also the workplace", "Where do you recover when the place you earn, cook, care and sleep stays hot? Home-based work, housing, tenure, electricity and night-time recovery, with what could change and who decides.", "Heat, health and the ability to act", "When home is also the workplace",
     "Where do you recover when the place you earn, cook, care and sleep remains hot?", `${route}
     <p class="hub-p">For many home-based workers, the room is also the workshop, the kitchen and the bedroom. Heat from the roof, the walls, a stove and machines builds through the day and is still there at night, when the body would normally recover. Weather forecasts describe the air outside; the heat that matters here is indoors.</p>
-    ${evList(["hnsa", "wiegoBkk", "cookIndoors", "housing", "fans", "chakaria", "gujaratIndoor", "madhesh", "acIndia"])}
+    ${evList(["hnsa", "wiegoBkk", "cookIndoors", "housing", "fans", "chakaria", "gujaratIndoor", "madhesh", "acIndia", "dhOutages"])}
     ${day}
     <section class="he-sec" id="what-could-change" aria-labelledby="hw-ch"><h2 class="hub-h" id="hw-ch">What could change, and on what it depends</h2>
       <ul class="he-acts">${lever("coolhousing", "Roof and ceiling improvements, external shading and ventilation lower indoor heat; they work differently by climate, building and season.")}${lever("affordablecool", "Suitable cooling and electricity people can afford to run, with reliable supply.")}${lever("coolnights", "Support for cooler nights, so recovery is possible.")}${lever("heatcash")}</ul>
@@ -81,6 +81,8 @@ module.exports = function healthEquity({ page, write, esc, hero, V }) {
     <section class="he-sec" id="ageing-disability" aria-labelledby="ad-h"><h2 class="hub-h" id="ad-h">Ageing, disability and depending on services</h2>
       <p class="hub-p">Accessible cooling, transport and assisted mobility, reliable power for devices, information in formats people can use, and supported care decide whether protection reaches older and disabled people. They are also the people best placed to say what works: plans that involve them from the start are more likely to fit.</p>
       <ul class="he-acts">${lever("coolingcentres")}${lever("freecare")}</ul>
+      ${evList(["dhSanitation", "dhCaregiving", "dhRehab", "dhMentalTeams"], "Disability: what the evidence says")}
+      <p class="hub-p">In depth: <a href="/heat-and-disability/">Disability and extreme heat</a>, eight pathways where heat meets barriers, how far the evidence travels and who can change each barrier, with a printable accessibility check for cooling places and warnings.</p>
     </section>
     ${gaps(H.GAPS.care)}
     <p class="he-meta">Related: <a href="/who-is-at-risk/">Who heat hits hardest</a> · <a href="/intersections/">Intersections</a> · <a href="/social-protection/">Who could help a household through a hot season</a></p>`);
@@ -139,6 +141,7 @@ module.exports = function healthEquity({ page, write, esc, hero, V }) {
       <li><a href="/rest-without-losing-income/"><b>Can I rest without losing income?</b><span>Pay, permission, targets and who decides</span></a></li>
       <li><a href="/home-is-also-the-workplace/"><b>Can my home support work and recovery?</b><span>Heat indoors, tenure, electricity and night-time recovery</span></a></li>
       <li><a href="/care-through-heat/"><b>Who provides care when services are disrupted?</b><span>Childcare, eldercare, disability support, clinics</span></a></li>
+      <li><a href="/heat-and-disability/"><b>What has to be true for a disabled person to get through a heat wave?</b><span>Warnings, cool places, power, devices, care and who can change each</span></a></li>
       <li><a href="/rest-without-losing-income/#water-toilets"><b>Can I reach and use water, cooling or healthcare?</b><span>Water, toilets, journeys and access</span></a></li>
       <li><a href="#taxonomy"><b>Who gets to decide what protection looks like?</b><span>Participation, reporting and accountability</span></a></li></ul></section>
     <section class="he-sec" id="frame" aria-labelledby="fr-h"><h2 class="hub-h" id="fr-h">How this route reads heat risk</h2>
