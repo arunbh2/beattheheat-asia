@@ -2285,6 +2285,354 @@
   "wave": "c"
  },
  {
+  "id": "mahila-housing-trust",
+  "name": "Mahila Housing Trust - cool roofs",
+  "url": "https://www.mahilahousingtrust.org/",
+  "home": "https://mahilahousingtrust.org/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "cool-roofs",
+  "founded": null,
+  "stage": null,
+  "kind": "nonprofit",
+  "side": "supply",
+  "payer": "mixed",
+  "problem": "Reflective roof paints, coatings and roofing sheets that reduce the sun's heat entering buildings.",
+  "loops": [
+   "cooling",
+   "energypoverty",
+   "sleep"
+  ],
+  "levers": [
+   "coolhousing",
+   "coolbydesign"
+  ],
+  "settings": [
+   "homes",
+   "work",
+   "schools",
+   "clinics"
+  ],
+  "link_it_cuts": "If a suitable, maintained coating or sheet reduces solar heat gain, it may lower indoor heat and cooling costs. Surface cooling alone does not establish indoor or night-time protection.",
+  "product": "Habitat work with women in informal settlements, including cool roofs and support for city heat action plans.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Programmes, funders and city partners",
+  "user": "Women and households in informal settlements",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.mahilahousingtrust.org/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Reducing absorbed sunlight helps in both climates; roof condition, insulation, dirt and night heat limit the benefit.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Habitat work with women in informal settlements, including cool roofs and support for city heat action plans.",
+    "source": {
+     "label": "Mahila Housing Trust - own website",
+     "url": "https://www.mahilahousingtrust.org/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [
+   {
+    "group": "women",
+    "passage": "“Cool Roofs” Are Helping Women Earn More in India"
+   }
+  ],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Roof access, structure, waterproofing, tenure and recoating costs need checks. A cooler roof surface is not an indoor-temperature result.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-mahila-housing-trust"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "sugi",
+  "name": "SUGi - urban forests",
+  "url": "https://www.sugiproject.com/forests/danehy-park-forest",
+  "home": "https://sugiproject.com/",
+  "hq_country": "GB",
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "segment": "shade-greening",
+  "founded": null,
+  "stage": null,
+  "kind": "nonprofit",
+  "side": "supply",
+  "payer": "mixed",
+  "problem": "Trees, urban forests, shade structures and green cover that shade people and surfaces.",
+  "loops": [
+   "cooling",
+   "sleep"
+  ],
+  "levers": [
+   "coolbydesign"
+  ],
+  "settings": [
+   "neighbourhoods"
+  ],
+  "link_it_cuts": "Shade and evaporation from trees can lower the heat people feel outdoors and the heat surfaces store. Benefits take years to grow and depend on water, upkeep and where trees are placed.",
+  "product": "Pocket forests planted in cities, with an urban heat profile recorded for each forest.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Donors, companies and city partners",
+  "user": "People living near the forests",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.sugiproject.com/forests/danehy-park-forest"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Shade helps in both climates; evaporative cooling from leaves is stronger in dry heat and needs water.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Pocket forests planted in cities, with an urban heat profile recorded for each forest.",
+    "source": {
+     "label": "SUGi - own website",
+     "url": "https://www.sugiproject.com/forests/danehy-park-forest"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Planting counts are not shade delivered: survival, care, water, species and placement decide the benefit, and who can reach the shade matters.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-sugi"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "nexleaf",
+  "name": "Nexleaf Analytics - vaccine cold chain",
+  "url": "https://www.nexleaf.org/",
+  "home": "https://nexleaf.org/",
+  "hq_country": "US",
+  "countries": [
+   "US"
+  ],
+  "segment": "heat-ready-healthcare",
+  "founded": null,
+  "stage": null,
+  "kind": "nonprofit",
+  "side": "supply",
+  "payer": "programme",
+  "problem": "Medical refrigeration and cold chain equipment that keeps vaccines and medicines safe in heat and power cuts.",
+  "loops": [
+   "clinic"
+  ],
+  "levers": [
+   "readyclinics",
+   "cleancool"
+  ],
+  "settings": [
+   "clinics"
+  ],
+  "link_it_cuts": "Reliable medical cold storage can keep temperature-sensitive supplies safe during heat or power interruptions. It is one part of a ready health service, not patient cooling.",
+  "product": "Sensors and data that monitor vaccine refrigerators, so health systems can stop vaccines being damaged by temperature.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Health ministries and programmes",
+  "user": "Children and patients receiving vaccines",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.nexleaf.org/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Medical refrigeration serves both climates if its rated ambient range and power design match the site.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Sensors and data that monitor vaccine refrigerators, so health systems can stop vaccines being damaged by temperature.",
+    "source": {
+     "label": "Nexleaf Analytics - own website",
+     "url": "https://www.nexleaf.org/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Protecting vaccines or medicines is distinct from cooling patients or reducing deaths. Check product qualification for health programmes.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-nexleaf"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "owens-corning",
+  "name": "Owens Corning insulation",
+  "url": "https://www.owenscorning.com/en-us/insulation/residential",
+  "home": "https://owenscorning.com/",
+  "hq_country": "US",
+  "countries": [
+   "US"
+  ],
+  "segment": "passive-buildings",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Shading, insulation, ventilation, glazing films and building design that keep heat out.",
+  "loops": [
+   "cooling",
+   "energypoverty",
+   "sleep"
+  ],
+  "levers": [
+   "coolhousing",
+   "coolbydesign"
+  ],
+  "settings": [
+   "homes",
+   "work",
+   "schools",
+   "clinics"
+  ],
+  "link_it_cuts": "If a material or design suits the whole building, it may reduce heat gain and cooling load. Ventilation, night heat and tenure remain conditions.",
+  "product": "Residential and commercial insulation for walls, attics and floors.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Builders and home owners",
+  "user": "People in the buildings",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.owenscorning.com/en-us/insulation/residential"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Reducing solar heat gain helps in both climates; ventilation and night heat decide whole-building performance.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Residential and commercial insulation for walls, attics and floors.",
+    "source": {
+     "label": "Owens Corning insulation - own website",
+     "url": "https://www.owenscorning.com/en-us/insulation/residential"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Material claims do not establish safe indoor conditions in every building. Fire, moisture, glare, structure and local certification need checking.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-owens-corning"
+  ],
+  "wave": "c"
+ },
+ {
   "id": "haier-biomedical",
   "name": "Haier Biomedical",
   "url": "https://www.haiermedical.com/solutions/u-vaccine-network.html",
