@@ -1352,7 +1352,7 @@
       "pages": [["/evidence-map/#ev-clinic", "Evidence map"]], "action": ["Open questions", "/evidence-map/"]
     },
     {
-      "id": "g-heat-economy-inclusion", "kind": "evidence", "root": "financing", "added": "2026-11-30", "pr": 393,
+      "id": "g-heat-economy-inclusion", "kind": "evidence", "root": "financing", "added": "2026-11-30", "pr": 395,
       "title": "Who carries the cost: gender, disability and inclusion",
       "why": "The heat economy hub now shows who carries heat's costs: pay that falls when heat slows people, unpaid care that grows, the extra costs of disability, who can reach what is sold, and who is asked. Each kind of protection asks who could be left out.",
       "places": ["region"], "people": ["women", "disability", "workers"], "topics": [],
