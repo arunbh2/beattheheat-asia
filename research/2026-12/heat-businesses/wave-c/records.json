@@ -1,0 +1,3499 @@
+[
+ {
+  "id": "aurassure",
+  "name": "Aurassure",
+  "url": "https://aurassure.com/weather-and-climate-intelligence/",
+  "home": "https://aurassure.com/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "heat-sensing",
+  "founded": null,
+  "stage": null,
+  "kind": "startup",
+  "side": "supply",
+  "payer": "city",
+  "problem": "Instruments and monitoring that measure heat in places and on people.",
+  "loops": [
+   "poverty",
+   "clinic"
+  ],
+  "levers": [
+   "heatrules"
+  ],
+  "settings": [
+   "work",
+   "neighbourhoods"
+  ],
+  "link_it_cuts": "If measurements trigger paid rest, shade, water and escalation, they may help prevent illness and lost income. Monitoring alone does not.",
+  "product": "Weather and climate monitoring with AI analytics: temperature, humidity, rainfall and wind, for cities and enterprises.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Cities, enterprises and farms",
+  "user": "People in the monitored areas",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://aurassure.com/weather-and-climate-intelligence/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "not-applicable",
+  "suits_why": "Measurement, not cooling. Siting, calibration, humidity and radiant heat decide what the numbers mean.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Weather and climate monitoring with AI analytics: temperature, humidity, rainfall and wind, for cities and enterprises.",
+    "source": {
+     "label": "Aurassure - own website",
+     "url": "https://aurassure.com/weather-and-climate-intelligence/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "False reassurance, inaccurate readings, intrusive monitoring and alerts without action are real risks.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-aurassure"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "airveda",
+  "name": "Airveda - weather stations",
+  "url": "https://www.airveda.com/airveda-weather-station",
+  "home": "https://airveda.com/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "heat-sensing",
+  "founded": null,
+  "stage": null,
+  "kind": "startup",
+  "side": "supply",
+  "payer": "city",
+  "problem": "Instruments and monitoring that measure heat in places and on people.",
+  "loops": [
+   "poverty",
+   "clinic"
+  ],
+  "levers": [
+   "heatrules"
+  ],
+  "settings": [
+   "work",
+   "neighbourhoods"
+  ],
+  "link_it_cuts": "If measurements trigger paid rest, shade, water and escalation, they may help prevent illness and lost income. Monitoring alone does not.",
+  "product": "Weather stations that measure temperature and humidity with air quality, with GSM and Wi-Fi connectivity.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Cities, companies and institutions",
+  "user": "People in the monitored areas",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.airveda.com/airveda-weather-station"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "not-applicable",
+  "suits_why": "Measurement, not cooling. Siting, calibration, humidity and radiant heat decide what the numbers mean.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Weather stations that measure temperature and humidity with air quality, with GSM and Wi-Fi connectivity.",
+    "source": {
+     "label": "Airveda - own website",
+     "url": "https://www.airveda.com/airveda-weather-station"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "False reassurance, inaccurate readings, intrusive monitoring and alerts without action are real risks.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-airveda"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "oizom",
+  "name": "Oizom - weather monitoring",
+  "url": "https://oizom.com/product/weathercom-automatic-weather-station/",
+  "home": "https://oizom.com/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "heat-sensing",
+  "founded": null,
+  "stage": null,
+  "kind": "startup",
+  "side": "supply",
+  "payer": "city",
+  "problem": "Instruments and monitoring that measure heat in places and on people.",
+  "loops": [
+   "poverty",
+   "clinic"
+  ],
+  "levers": [
+   "heatrules"
+  ],
+  "settings": [
+   "work",
+   "neighbourhoods"
+  ],
+  "link_it_cuts": "If measurements trigger paid rest, shade, water and escalation, they may help prevent illness and lost income. Monitoring alone does not.",
+  "product": "Automatic weather stations measuring temperature and wind, alongside air quality monitors.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Cities, ports, airports and industry",
+  "user": "People in the monitored areas",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://oizom.com/product/weathercom-automatic-weather-station/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "not-applicable",
+  "suits_why": "Measurement, not cooling. Siting, calibration, humidity and radiant heat decide what the numbers mean.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Automatic weather stations measuring temperature and wind, alongside air quality monitors.",
+    "source": {
+     "label": "Oizom - own website",
+     "url": "https://oizom.com/product/weathercom-automatic-weather-station/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "False reassurance, inaccurate readings, intrusive monitoring and alerts without action are real risks.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-oizom"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "ambee",
+  "name": "Ambee",
+  "url": "https://www.getambee.com/api/weather",
+  "home": "https://getambee.com/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "heat-data-warnings",
+  "founded": null,
+  "stage": null,
+  "kind": "startup",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Weather and heat data, forecasts, APIs and alerts that help organisations act before heat harms.",
+  "loops": [
+   "reactive",
+   "protection"
+  ],
+  "levers": [
+   "hap",
+   "anticipatory"
+  ],
+  "settings": [
+   "summer"
+  ],
+  "link_it_cuts": "If local heat information feeds an agreed, funded plan, institutions may act before losses. A forecast alone is not protection.",
+  "product": "Weather and climate data through an API, including heat index and feels-like temperature, and real-time alerts.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Companies building apps and services",
+  "user": "People using those apps and services",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.getambee.com/api/weather"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "not-applicable",
+  "suits_why": "Data, not cooling. Local validation, humidity and night heat decide usefulness.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Weather and climate data through an API, including heat index and feels-like temperature, and real-time alerts.",
+    "source": {
+     "label": "Ambee - own website",
+     "url": "https://www.getambee.com/api/weather"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Model uncertainty, licence costs, access and biased data can leave people out.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-ambee"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "meteomatics",
+  "name": "Meteomatics",
+  "url": "https://www.meteomatics.com/en/weather-api/",
+  "home": "https://meteomatics.com/",
+  "hq_country": "CH",
+  "countries": [
+   "CH"
+  ],
+  "segment": "heat-data-warnings",
+  "founded": null,
+  "stage": null,
+  "kind": "sme",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Weather and heat data, forecasts, APIs and alerts that help organisations act before heat harms.",
+  "loops": [
+   "reactive",
+   "protection"
+  ],
+  "levers": [
+   "hap",
+   "anticipatory"
+  ],
+  "settings": [
+   "summer"
+  ],
+  "link_it_cuts": "If local heat information feeds an agreed, funded plan, institutions may act before losses. A forecast alone is not protection.",
+  "product": "A weather API with severe-weather indicators including temperature extremes, and weather alerts by e-mail or SMS.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Companies and public agencies",
+  "user": "People served by those organisations",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.meteomatics.com/en/weather-api/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "not-applicable",
+  "suits_why": "Data, not cooling. Local validation, humidity and night heat decide usefulness.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: A weather API with severe-weather indicators including temperature extremes, and weather alerts by e-mail or SMS.",
+    "source": {
+     "label": "Meteomatics - own website",
+     "url": "https://www.meteomatics.com/en/weather-api/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Model uncertainty, licence costs, access and biased data can leave people out.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-meteomatics"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "equivital",
+  "name": "Equivital",
+  "url": "https://equivital.com/products/core-temperature-monitoring",
+  "home": "https://equivital.com/",
+  "hq_country": "GB",
+  "countries": [
+   "GB"
+  ],
+  "segment": "heat-sensing",
+  "founded": null,
+  "stage": null,
+  "kind": "sme",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Instruments and monitoring that measure heat in places and on people.",
+  "loops": [
+   "poverty",
+   "clinic"
+  ],
+  "levers": [
+   "heatrules"
+  ],
+  "settings": [
+   "work",
+   "neighbourhoods"
+  ],
+  "link_it_cuts": "If measurements trigger paid rest, shade, water and escalation, they may help prevent illness and lost income. Monitoring alone does not.",
+  "product": "Wearable physiological monitoring, including core temperature monitoring, for industry, first responders and research.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Employers, emergency services and researchers",
+  "user": "Workers and responders who wear it",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://equivital.com/products/core-temperature-monitoring"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "not-applicable",
+  "suits_why": "Measurement, not cooling. Siting, calibration, humidity and radiant heat decide what the numbers mean.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Wearable physiological monitoring, including core temperature monitoring, for industry, first responders and research.",
+    "source": {
+     "label": "Equivital - own website",
+     "url": "https://equivital.com/products/core-temperature-monitoring"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "False reassurance, inaccurate readings, intrusive monitoring and alerts without action are real risks.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-equivital"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "inuteq",
+  "name": "INUTEQ - cooling vests",
+  "url": "https://inuteq.com/products/cooling-vests/",
+  "home": "https://inuteq.com/",
+  "hq_country": "NL",
+  "countries": [
+   "NL"
+  ],
+  "segment": "personal-cooling",
+  "founded": null,
+  "stage": null,
+  "kind": "sme",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Cooling garments and wearable cooling used alongside rest, shade and water.",
+  "loops": [
+   "poverty",
+   "clinic"
+  ],
+  "levers": [
+   "heatrules"
+  ],
+  "settings": [
+   "work"
+  ],
+  "link_it_cuts": "Personal cooling may add to rest, shade and water to reduce heat strain. It cannot replace environmental controls, pay protection or the authority to stop work.",
+  "product": "Evaporative, phase-change and ventilated cooling vests, with guidance on heat stress.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Employers and individuals",
+  "user": "Workers and people exposed to heat",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://inuteq.com/products/cooling-vests/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Phase-change garments work in either climate while charged; evaporative garments need dry air.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Evaporative, phase-change and ventilated cooling vests, with guidance on heat stress.",
+    "source": {
+     "label": "INUTEQ - own website",
+     "url": "https://inuteq.com/products/cooling-vests/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Weight, fit, compatibility with protective equipment, and the needs of women and persons with disabilities need testing.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-inuteq"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "coolcore",
+  "name": "Coolcore",
+  "url": "https://coolcore.com/en-us/resources/heat-stress",
+  "home": "https://coolcore.com/",
+  "hq_country": "US",
+  "countries": [
+   "US"
+  ],
+  "segment": "personal-cooling",
+  "founded": null,
+  "stage": null,
+  "kind": "sme",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Cooling garments and wearable cooling used alongside rest, shade and water.",
+  "loops": [
+   "poverty",
+   "clinic"
+  ],
+  "levers": [
+   "heatrules"
+  ],
+  "settings": [
+   "work"
+  ],
+  "link_it_cuts": "Personal cooling may add to rest, shade and water to reduce heat strain. It cannot replace environmental controls, pay protection or the authority to stop work.",
+  "product": "Fabrics engineered for evaporative cooling, licensed to apparel and workwear brands; the company writes about worker heat stress.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Apparel and workwear brands",
+  "user": "People wearing the garments",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://coolcore.com/en-us/resources/heat-stress"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Phase-change garments work in either climate while charged; evaporative garments need dry air.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Fabrics engineered for evaporative cooling, licensed to apparel and workwear brands; the company writes about worker heat stress.",
+    "source": {
+     "label": "Coolcore - own website",
+     "url": "https://coolcore.com/en-us/resources/heat-stress"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Weight, fit, compatibility with protective equipment, and the needs of women and persons with disabilities need testing.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-coolcore"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "glacier-tek",
+  "name": "Glacier Tek - cooling vests",
+  "url": "https://glaciertek.com/products/oasis-cooling-mat",
+  "home": "https://glaciertek.com/",
+  "hq_country": "US",
+  "countries": [
+   "US"
+  ],
+  "segment": "personal-cooling",
+  "founded": null,
+  "stage": null,
+  "kind": "sme",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Cooling garments and wearable cooling used alongside rest, shade and water.",
+  "loops": [
+   "poverty",
+   "clinic"
+  ],
+  "levers": [
+   "heatrules"
+  ],
+  "settings": [
+   "work"
+  ],
+  "link_it_cuts": "Personal cooling may add to rest, shade and water to reduce heat strain. It cannot replace environmental controls, pay protection or the authority to stop work.",
+  "product": "Cooling vests and products for work, sport and medical relief, including relief for heat illness and for people with multiple sclerosis.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Individuals, employers and health buyers",
+  "user": "People who need cooling, including people with heat-sensitive conditions",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://glaciertek.com/products/oasis-cooling-mat"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Phase-change garments work in either climate while charged; evaporative garments need dry air.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Cooling vests and products for work, sport and medical relief, including relief for heat illness and for people with multiple sclerosis.",
+    "source": {
+     "label": "Glacier Tek - own website",
+     "url": "https://glaciertek.com/products/oasis-cooling-mat"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Weight, fit, compatibility with protective equipment, and the needs of women and persons with disabilities need testing.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-glacier-tek"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "polar-products",
+  "name": "Polar Products - body cooling",
+  "url": "https://polarproducts.com/pages/medical-heat-intolerance",
+  "home": "https://polarproducts.com/",
+  "hq_country": "US",
+  "countries": [
+   "US"
+  ],
+  "segment": "personal-cooling",
+  "founded": null,
+  "stage": null,
+  "kind": "sme",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Cooling garments and wearable cooling used alongside rest, shade and water.",
+  "loops": [
+   "poverty",
+   "clinic"
+  ],
+  "levers": [
+   "heatrules"
+  ],
+  "settings": [
+   "work"
+  ],
+  "link_it_cuts": "Personal cooling may add to rest, shade and water to reduce heat strain. It cannot replace environmental controls, pay protection or the authority to stop work.",
+  "product": "Body cooling vests and accessories, including products for people with medical heat intolerance and multiple sclerosis.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Individuals and health buyers",
+  "user": "People with heat-sensitive conditions",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://polarproducts.com/pages/medical-heat-intolerance"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Phase-change garments work in either climate while charged; evaporative garments need dry air.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Body cooling vests and accessories, including products for people with medical heat intolerance and multiple sclerosis.",
+    "source": {
+     "label": "Polar Products - own website",
+     "url": "https://polarproducts.com/pages/medical-heat-intolerance"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Weight, fit, compatibility with protective equipment, and the needs of women and persons with disabilities need testing.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-polar-products"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "kuchofuku",
+  "name": "Kuchofuku - fan-cooled clothing",
+  "url": "https://9229.co.jp/lp/evaporative-cooling/",
+  "home": "https://9229.co.jp/",
+  "hq_country": "JP",
+  "countries": [
+   "JP"
+  ],
+  "segment": "personal-cooling",
+  "founded": null,
+  "stage": null,
+  "kind": "sme",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Cooling garments and wearable cooling used alongside rest, shade and water.",
+  "loops": [
+   "poverty",
+   "clinic"
+  ],
+  "levers": [
+   "heatrules"
+  ],
+  "settings": [
+   "work"
+  ],
+  "link_it_cuts": "Personal cooling may add to rest, shade and water to reduce heat strain. It cannot replace environmental controls, pay protection or the authority to stop work.",
+  "product": "Work clothing with built-in fans that cool the body by evaporating sweat.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Employers and workers",
+  "user": "Workers in hot jobs",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://9229.co.jp/lp/evaporative-cooling/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Phase-change garments work in either climate while charged; evaporative garments need dry air.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Work clothing with built-in fans that cool the body by evaporating sweat.",
+    "source": {
+     "label": "Kuchofuku - own website",
+     "url": "https://9229.co.jp/lp/evaporative-cooling/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Weight, fit, compatibility with protective equipment, and the needs of women and persons with disabilities need testing.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-kuchofuku"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "big-ass-fans",
+  "name": "Big Ass Fans",
+  "url": "https://bigassfans.com/fans/",
+  "home": "https://bigassfans.com/",
+  "hq_country": "US",
+  "countries": [
+   "US"
+  ],
+  "segment": "efficient-fans",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Ceiling, table, pedestal, rechargeable and ventilation fans.",
+  "loops": [
+   "energypoverty",
+   "sleep",
+   "poverty"
+  ],
+  "levers": [
+   "cleancool",
+   "coolnights"
+  ],
+  "settings": [
+   "homes",
+   "work",
+   "schools"
+  ],
+  "link_it_cuts": "Air movement can help the body lose heat using far less power than compressors. It does not lower air temperature or protect in every exposure.",
+  "product": "Large ceiling (HVLS), floor and wall fans and evaporative coolers for industrial, commercial and outdoor spaces.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Employers and building owners",
+  "user": "Workers and visitors",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://bigassfans.com/fans/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Fans help in either climate, but benefit depends on air temperature, humidity, health and clothing; there is no universal safe fan threshold.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Large ceiling (HVLS), floor and wall fans and evaporative coolers for industrial, commercial and outdoor spaces.",
+    "source": {
+     "label": "Big Ass Fans - own website",
+     "url": "https://bigassfans.com/fans/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "A fan is not enough in all extreme heat; a cooler space and rest may be needed.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-big-ass-fans"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "kenstar",
+  "name": "Kenstar - air coolers",
+  "url": "https://kenstar.in/",
+  "home": "https://kenstar.in/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "evaporative-cooling",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Air coolers and evaporative cooling systems that cool air by evaporating water.",
+  "loops": [
+   "energypoverty",
+   "cooling",
+   "energywater"
+  ],
+  "levers": [
+   "cleancool"
+  ],
+  "settings": [
+   "homes",
+   "work",
+   "schools"
+  ],
+  "link_it_cuts": "Where the air is dry enough, evaporation cools with less electricity than compressors. Added humidity, water scarcity or poor upkeep can undo the benefit.",
+  "product": "Personal, desert and energy-saving air coolers among its home appliances.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Households",
+  "user": "People cooled at home",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://kenstar.in/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "hot-dry",
+  "suits_why": "Works best in dry heat; in humid air direct evaporation gives little cooling and adds moisture.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Personal, desert and energy-saving air coolers among its home appliances.",
+    "source": {
+     "label": "Kenstar - own website",
+     "url": "https://kenstar.in/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Needs water, ventilation and cleaning; no room temperature or health outcome is assumed.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-kenstar"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "hindware-coolers",
+  "name": "Hindware - air coolers",
+  "url": "https://hindware.com/c/home-appliances/air-coolers",
+  "home": "https://hindware.com/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "evaporative-cooling",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Air coolers and evaporative cooling systems that cool air by evaporating water.",
+  "loops": [
+   "energypoverty",
+   "cooling",
+   "energywater"
+  ],
+  "levers": [
+   "cleancool"
+  ],
+  "settings": [
+   "homes",
+   "work",
+   "schools"
+  ],
+  "link_it_cuts": "Where the air is dry enough, evaporation cools with less electricity than compressors. Added humidity, water scarcity or poor upkeep can undo the benefit.",
+  "product": "Air coolers that the company presents for relief in India's hot summers.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Households",
+  "user": "People cooled at home",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://hindware.com/c/home-appliances/air-coolers"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "hot-dry",
+  "suits_why": "Works best in dry heat; in humid air direct evaporation gives little cooling and adds moisture.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Air coolers that the company presents for relief in India's hot summers.",
+    "source": {
+     "label": "Hindware - own website",
+     "url": "https://hindware.com/c/home-appliances/air-coolers"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Needs water, ventilation and cleaning; no room temperature or health outcome is assumed.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-hindware-coolers"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "ram-coolers",
+  "name": "Ram Coolers",
+  "url": "https://ramcoolers.com/",
+  "home": "https://ramcoolers.com/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "evaporative-cooling",
+  "founded": null,
+  "stage": null,
+  "kind": "sme",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Air coolers and evaporative cooling systems that cool air by evaporating water.",
+  "loops": [
+   "energypoverty",
+   "cooling",
+   "energywater"
+  ],
+  "levers": [
+   "cleancool"
+  ],
+  "settings": [
+   "homes",
+   "work",
+   "schools"
+  ],
+  "link_it_cuts": "Where the air is dry enough, evaporation cools with less electricity than compressors. Added humidity, water scarcity or poor upkeep can undo the benefit.",
+  "product": "Desert, duct, industrial, tent, room and tower air coolers.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Households, businesses and event organisers",
+  "user": "People cooled at home, at work and at events",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://ramcoolers.com/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "hot-dry",
+  "suits_why": "Works best in dry heat; in humid air direct evaporation gives little cooling and adds moisture.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Desert, duct, industrial, tent, room and tower air coolers.",
+    "source": {
+     "label": "Ram Coolers - own website",
+     "url": "https://ramcoolers.com/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Needs water, ventilation and cleaning; no room temperature or health outcome is assumed.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-ram-coolers"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "dri",
+  "name": "Desiccant Rotors International - evaporative cooling",
+  "url": "https://www.drirotors.com/",
+  "home": "https://drirotors.com/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "evaporative-cooling",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Air coolers and evaporative cooling systems that cool air by evaporating water.",
+  "loops": [
+   "energypoverty",
+   "cooling",
+   "energywater"
+  ],
+  "levers": [
+   "cleancool"
+  ],
+  "settings": [
+   "homes",
+   "work",
+   "schools"
+  ],
+  "link_it_cuts": "Where the air is dry enough, evaporation cools with less electricity than compressors. Added humidity, water scarcity or poor upkeep can undo the benefit.",
+  "product": "Evaporative cooling pads and modules, alongside energy recovery and dehumidification wheels.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Equipment makers, factories and building owners",
+  "user": "People in cooled buildings",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.drirotors.com/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "hot-dry",
+  "suits_why": "Works best in dry heat; in humid air direct evaporation gives little cooling and adds moisture.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Evaporative cooling pads and modules, alongside energy recovery and dehumidification wheels.",
+    "source": {
+     "label": "Desiccant Rotors International - own website",
+     "url": "https://www.drirotors.com/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Needs water, ventilation and cleaning; no room temperature or health outcome is assumed.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-dri"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "onida",
+  "name": "Onida - air conditioning",
+  "url": "https://onida.com/",
+  "home": "https://onida.com/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "efficient-ac",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Air conditioners, chillers and their installation, servicing and repair.",
+  "loops": [
+   "cooling",
+   "global",
+   "energypoverty",
+   "sleep"
+  ],
+  "levers": [
+   "cleancool",
+   "coolnights"
+  ],
+  "settings": [
+   "homes",
+   "work"
+  ],
+  "link_it_cuts": "Well-sized, efficient, maintained cooling may reduce indoor heat while limiting energy use. Tariffs, outages, refrigerant leaks and rejected heat can work against other goals.",
+  "product": "Inverter air conditioners for Indian homes.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Households",
+  "user": "People in cooled rooms",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://onida.com/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Air conditioning can cool and dry air in either climate; very high outdoor heat reduces capacity and raises demand.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Inverter air conditioners for Indian homes.",
+    "source": {
+     "label": "Onida - own website",
+     "url": "https://onida.com/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Heat rejected outdoors warms surroundings. Running costs, outages, repair and who can afford it remain critical.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-onida"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "kirloskar-chillers",
+  "name": "Kirloskar Chillers",
+  "url": "https://www.kirloskarchillers.com/data-center-chillers1",
+  "home": "https://kirloskarchillers.com/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "district-cooling",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Central chillers and chilled-water networks that cool many buildings.",
+  "loops": [
+   "cooling",
+   "global",
+   "energywater"
+  ],
+  "levers": [
+   "cleancool"
+  ],
+  "settings": [
+   "clinics",
+   "work"
+  ],
+  "link_it_cuts": "Maintained, well-designed central cooling may use less energy per unit of cooling and run more reliably. Heat rejected outdoors, water use and who can connect still decide the result.",
+  "product": "Centrifugal, screw and scroll chillers and heat pumps for hospitals, airports, data centres and industry, with rental chillers.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Building owners and industry",
+  "user": "People in cooled buildings",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.kirloskarchillers.com/data-center-chillers1"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Engineered central cooling can serve either climate if humidity and site conditions are designed for.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Centrifugal, screw and scroll chillers and heat pumps for hospitals, airports, data centres and industry, with rental chillers.",
+    "source": {
+     "label": "Kirloskar Chillers - own website",
+     "url": "https://www.kirloskarchillers.com/data-center-chillers1"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Heat rejected outdoors persists. Long contracts, connection costs and service interruptions need scrutiny.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-kirloskar-chillers"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "empower",
+  "name": "Empower (Emirates Central Cooling Systems)",
+  "url": "https://www.empower.ae/district-cooling/",
+  "home": "https://empower.ae/",
+  "hq_country": "AE",
+  "countries": [
+   "AE"
+  ],
+  "segment": "district-cooling",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Central chillers and chilled-water networks that cool many buildings.",
+  "loops": [
+   "cooling",
+   "global",
+   "energywater"
+  ],
+  "levers": [
+   "cleancool"
+  ],
+  "settings": [
+   "clinics",
+   "work"
+  ],
+  "link_it_cuts": "Maintained, well-designed central cooling may use less energy per unit of cooling and run more reliably. Heat rejected outdoors, water use and who can connect still decide the result.",
+  "product": "District cooling services that chill water centrally and pipe it to buildings.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Building owners and developers",
+  "user": "People in the connected buildings",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.empower.ae/district-cooling/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Engineered central cooling can serve either climate if humidity and site conditions are designed for.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: District cooling services that chill water centrally and pipe it to buildings.",
+    "source": {
+     "label": "Empower (Emirates Central Cooling Systems) - own website",
+     "url": "https://www.empower.ae/district-cooling/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Heat rejected outdoors persists. Long contracts, connection costs and service interruptions need scrutiny.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-empower"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "gradient",
+  "name": "Gradient - window heat pump",
+  "url": "https://www.gradientcomfort.com/",
+  "home": "https://gradientcomfort.com/",
+  "hq_country": "US",
+  "countries": [
+   "US"
+  ],
+  "segment": "efficient-ac",
+  "founded": null,
+  "stage": null,
+  "kind": "startup",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Air conditioners, chillers and their installation, servicing and repair.",
+  "loops": [
+   "cooling",
+   "global",
+   "energypoverty",
+   "sleep"
+  ],
+  "levers": [
+   "cleancool",
+   "coolnights"
+  ],
+  "settings": [
+   "homes",
+   "work"
+  ],
+  "link_it_cuts": "Well-sized, efficient, maintained cooling may reduce indoor heat while limiting energy use. Tariffs, outages, refrigerant leaks and rejected heat can work against other goals.",
+  "product": "A window heat pump that heats and cools and plugs into a standard outlet.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Households and building owners",
+  "user": "People in cooled rooms",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.gradientcomfort.com/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Air conditioning can cool and dry air in either climate; very high outdoor heat reduces capacity and raises demand.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: A window heat pump that heats and cools and plugs into a standard outlet.",
+    "source": {
+     "label": "Gradient - own website",
+     "url": "https://www.gradientcomfort.com/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Heat rejected outdoors warms surroundings. Running costs, outages, repair and who can afford it remain critical.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-gradient"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "windmill",
+  "name": "Windmill - window air conditioners",
+  "url": "https://windmillair.com/products/the-windmill-ac",
+  "home": "https://windmillair.com/",
+  "hq_country": "US",
+  "countries": [
+   "US"
+  ],
+  "segment": "efficient-ac",
+  "founded": null,
+  "stage": null,
+  "kind": "startup",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Air conditioners, chillers and their installation, servicing and repair.",
+  "loops": [
+   "cooling",
+   "global",
+   "energypoverty",
+   "sleep"
+  ],
+  "levers": [
+   "cleancool",
+   "coolnights"
+  ],
+  "settings": [
+   "homes",
+   "work"
+  ],
+  "link_it_cuts": "Well-sized, efficient, maintained cooling may reduce indoor heat while limiting energy use. Tariffs, outages, refrigerant leaks and rejected heat can work against other goals.",
+  "product": "Window air conditioners sold direct to households, with an app.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Households",
+  "user": "People in cooled rooms",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://windmillair.com/products/the-windmill-ac"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Air conditioning can cool and dry air in either climate; very high outdoor heat reduces capacity and raises demand.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Window air conditioners sold direct to households, with an app.",
+    "source": {
+     "label": "Windmill - own website",
+     "url": "https://windmillair.com/products/the-windmill-ac"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Heat rejected outdoors warms surroundings. Running costs, outages, repair and who can afford it remain critical.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-windmill"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "onkar-crystal",
+  "name": "Crystal Group - cold chain",
+  "url": "https://www.crystalgroup.in/store/reefer-containers/",
+  "home": "https://crystalgroup.in/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "cold-chains",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Cold rooms, precooling, refrigerated transport and cold chain monitoring for food and goods.",
+  "loops": [
+   "farmdebt",
+   "squeeze"
+  ],
+  "levers": [
+   "cleancool"
+  ],
+  "settings": [
+   "work",
+   "neighbourhoods"
+  ],
+  "link_it_cuts": "If reliable cold storage or transport reduces spoilage, producers and sellers may keep more saleable output and income. This protects products and livelihoods, not workers' bodies.",
+  "product": "Refrigerated containers, portable cold storage, cold rooms and temperature-controlled warehousing, to rent or buy.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Food, pharmaceutical and logistics businesses",
+  "user": "People who receive chilled food and medicines",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.crystalgroup.in/store/reefer-containers/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Engineered refrigeration can serve both climates within its rated ambient range; humidity adds load.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Refrigerated containers, portable cold storage, cold rooms and temperature-controlled warehousing, to rent or buy.",
+    "source": {
+     "label": "Crystal Group - own website",
+     "url": "https://www.crystalgroup.in/store/reefer-containers/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Storage protects products, not necessarily workers; use, reliable markets, power backup and operator skills decide the value.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-onkar-crystal"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "coldstar",
+  "name": "ColdStar Logistics",
+  "url": "https://coldstarlogistics.com/industries/ambient-transport-and-logistics-service/",
+  "home": "https://coldstarlogistics.com/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "cold-chains",
+  "founded": null,
+  "stage": null,
+  "kind": "sme",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Cold rooms, precooling, refrigerated transport and cold chain monitoring for food and goods.",
+  "loops": [
+   "farmdebt",
+   "squeeze"
+  ],
+  "levers": [
+   "cleancool"
+  ],
+  "settings": [
+   "work",
+   "neighbourhoods"
+  ],
+  "link_it_cuts": "If reliable cold storage or transport reduces spoilage, producers and sellers may keep more saleable output and income. This protects products and livelihoods, not workers' bodies.",
+  "product": "Cold storage, refrigerated transport and monitored handling for food, retail and healthcare across India.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Food, retail and healthcare businesses",
+  "user": "People who receive chilled food and medicines",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://coldstarlogistics.com/industries/ambient-transport-and-logistics-service/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Engineered refrigeration can serve both climates within its rated ambient range; humidity adds load.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Cold storage, refrigerated transport and monitored handling for food, retail and healthcare across India.",
+    "source": {
+     "label": "ColdStar Logistics - own website",
+     "url": "https://coldstarlogistics.com/industries/ambient-transport-and-logistics-service/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Storage protects products, not necessarily workers; use, reliable markets, power backup and operator skills decide the value.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-coldstar"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "stellapps",
+  "name": "Stellapps - cold chain management",
+  "url": "https://www.stellapps.com/contrak/",
+  "home": "https://stellapps.com/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "cold-chains",
+  "founded": null,
+  "stage": null,
+  "kind": "startup",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Cold rooms, precooling, refrigerated transport and cold chain monitoring for food and goods.",
+  "loops": [
+   "farmdebt",
+   "squeeze"
+  ],
+  "levers": [
+   "cleancool"
+  ],
+  "settings": [
+   "work",
+   "neighbourhoods"
+  ],
+  "link_it_cuts": "If reliable cold storage or transport reduces spoilage, producers and sellers may keep more saleable output and income. This protects products and livelihoods, not workers' bodies.",
+  "product": "Monitoring and control of milk chilling centres and dairy cold chains.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Dairy cooperatives and processors",
+  "user": "Dairy farmers and consumers",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.stellapps.com/contrak/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Engineered refrigeration can serve both climates within its rated ambient range; humidity adds load.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Monitoring and control of milk chilling centres and dairy cold chains.",
+    "source": {
+     "label": "Stellapps - own website",
+     "url": "https://www.stellapps.com/contrak/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Storage protects products, not necessarily workers; use, reliable markets, power backup and operator skills decide the value.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-stellapps"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "western-refrigeration",
+  "name": "Western Refrigeration",
+  "url": "https://westernequipments.com/",
+  "home": "https://westernequipments.com/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "cold-chains",
+  "founded": null,
+  "stage": null,
+  "kind": "sme",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Cold rooms, precooling, refrigerated transport and cold chain monitoring for food and goods.",
+  "loops": [
+   "farmdebt",
+   "squeeze"
+  ],
+  "levers": [
+   "cleancool"
+  ],
+  "settings": [
+   "work",
+   "neighbourhoods"
+  ],
+  "link_it_cuts": "If reliable cold storage or transport reduces spoilage, producers and sellers may keep more saleable output and income. This protects products and livelihoods, not workers' bodies.",
+  "product": "Commercial refrigeration, including visi coolers, deep freezers and medical refrigeration.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Shops, hospitality businesses and clinics",
+  "user": "People who receive chilled goods and medicines",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://westernequipments.com/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Engineered refrigeration can serve both climates within its rated ambient range; humidity adds load.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Commercial refrigeration, including visi coolers, deep freezers and medical refrigeration.",
+    "source": {
+     "label": "Western Refrigeration - own website",
+     "url": "https://westernequipments.com/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Storage protects products, not necessarily workers; use, reliable markets, power backup and operator skills decide the value.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-western-refrigeration"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "rockwell",
+  "name": "Rockwell Industries",
+  "url": "https://www.rockwell.co.in/",
+  "home": "https://rockwell.co.in/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "cold-chains",
+  "founded": null,
+  "stage": null,
+  "kind": "sme",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Cold rooms, precooling, refrigerated transport and cold chain monitoring for food and goods.",
+  "loops": [
+   "farmdebt",
+   "squeeze"
+  ],
+  "levers": [
+   "cleancool"
+  ],
+  "settings": [
+   "work",
+   "neighbourhoods"
+  ],
+  "link_it_cuts": "If reliable cold storage or transport reduces spoilage, producers and sellers may keep more saleable output and income. This protects products and livelihoods, not workers' bodies.",
+  "product": "Commercial and medical refrigeration: freezers, visi coolers and refrigeration for dairy, frozen food and medical uses.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Dairy, food, hospitality and medical buyers",
+  "user": "People who receive chilled goods and medicines",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.rockwell.co.in/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Engineered refrigeration can serve both climates within its rated ambient range; humidity adds load.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Commercial and medical refrigeration: freezers, visi coolers and refrigeration for dairy, frozen food and medical uses.",
+    "source": {
+     "label": "Rockwell Industries - own website",
+     "url": "https://www.rockwell.co.in/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Storage protects products, not necessarily workers; use, reliable markets, power backup and operator skills decide the value.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-rockwell"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "kirloskar-pneumatic",
+  "name": "Kirloskar Pneumatic - refrigeration and air conditioning",
+  "url": "https://www.kirloskarpneumatic.com/",
+  "home": "https://kirloskarpneumatic.com/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "cold-chains",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Cold rooms, precooling, refrigerated transport and cold chain monitoring for food and goods.",
+  "loops": [
+   "farmdebt",
+   "squeeze"
+  ],
+  "levers": [
+   "cleancool"
+  ],
+  "settings": [
+   "work",
+   "neighbourhoods"
+  ],
+  "link_it_cuts": "If reliable cold storage or transport reduces spoilage, producers and sellers may keep more saleable output and income. This protects products and livelihoods, not workers' bodies.",
+  "product": "Air-conditioning and refrigeration compressors and packages for cold storage, process cooling and buildings.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Equipment makers, cold stores and industry",
+  "user": "People served by the cooled spaces",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.kirloskarpneumatic.com/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Engineered refrigeration can serve both climates within its rated ambient range; humidity adds load.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Air-conditioning and refrigeration compressors and packages for cold storage, process cooling and buildings.",
+    "source": {
+     "label": "Kirloskar Pneumatic - own website",
+     "url": "https://www.kirloskarpneumatic.com/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Storage protects products, not necessarily workers; use, reliable markets, power backup and operator skills decide the value.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-kirloskar-pneumatic"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "haier-biomedical",
+  "name": "Haier Biomedical",
+  "url": "https://www.haiermedical.com/solutions/u-vaccine-network.html",
+  "home": "https://haiermedical.com/",
+  "hq_country": "CN",
+  "countries": [
+   "CN"
+  ],
+  "segment": "heat-ready-healthcare",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "programme",
+  "problem": "Medical refrigeration and cold chain equipment that keeps vaccines and medicines safe in heat and power cuts.",
+  "loops": [
+   "clinic"
+  ],
+  "levers": [
+   "readyclinics",
+   "cleancool"
+  ],
+  "settings": [
+   "clinics"
+  ],
+  "link_it_cuts": "Reliable medical cold storage can keep temperature-sensitive supplies safe during heat or power interruptions. It is one part of a ready health service, not patient cooling.",
+  "product": "Vaccine storage and transport: pharmacy refrigerators, freezers and active and passive transport coolers.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Health programmes, hospitals and laboratories",
+  "user": "Patients receiving vaccines and medicines",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.haiermedical.com/solutions/u-vaccine-network.html"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Medical refrigeration serves both climates if its rated ambient range and power design match the site.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Vaccine storage and transport: pharmacy refrigerators, freezers and active and passive transport coolers.",
+    "source": {
+     "label": "Haier Biomedical - own website",
+     "url": "https://www.haiermedical.com/solutions/u-vaccine-network.html"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Protecting vaccines or medicines is distinct from cooling patients or reducing deaths. Check product qualification for health programmes.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-haier-biomedical"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "vestfrost",
+  "name": "Vestfrost Solutions - vaccine cold chain",
+  "url": "https://www.vestfrostsolutions.com/biomedical/",
+  "home": "https://vestfrostsolutions.com/",
+  "hq_country": "DK",
+  "countries": [
+   "DK"
+  ],
+  "segment": "heat-ready-healthcare",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "programme",
+  "problem": "Medical refrigeration and cold chain equipment that keeps vaccines and medicines safe in heat and power cuts.",
+  "loops": [
+   "clinic"
+  ],
+  "levers": [
+   "readyclinics",
+   "cleancool"
+  ],
+  "settings": [
+   "clinics"
+  ],
+  "link_it_cuts": "Reliable medical cold storage can keep temperature-sensitive supplies safe during heat or power interruptions. It is one part of a ready health service, not patient cooling.",
+  "product": "Medical refrigerators and freezers, including solar direct-drive vaccine refrigerators, for clinics and hospitals.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Health programmes, hospitals and clinics",
+  "user": "Patients receiving vaccines and medicines",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.vestfrostsolutions.com/biomedical/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Medical refrigeration serves both climates if its rated ambient range and power design match the site.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Medical refrigerators and freezers, including solar direct-drive vaccine refrigerators, for clinics and hospitals.",
+    "source": {
+     "label": "Vestfrost Solutions - own website",
+     "url": "https://www.vestfrostsolutions.com/biomedical/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Protecting vaccines or medicines is distinct from cooling patients or reducing deaths. Check product qualification for health programmes.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-vestfrost"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "coolar",
+  "name": "Coolar",
+  "url": "https://coolar.co/",
+  "home": "https://coolar.co/",
+  "hq_country": "DE",
+  "countries": [
+   "DE"
+  ],
+  "segment": "heat-ready-healthcare",
+  "founded": null,
+  "stage": null,
+  "kind": "startup",
+  "side": "supply",
+  "payer": "programme",
+  "problem": "Medical refrigeration and cold chain equipment that keeps vaccines and medicines safe in heat and power cuts.",
+  "loops": [
+   "clinic"
+  ],
+  "levers": [
+   "readyclinics",
+   "cleancool"
+  ],
+  "settings": [
+   "clinics"
+  ],
+  "link_it_cuts": "Reliable medical cold storage can keep temperature-sensitive supplies safe during heat or power interruptions. It is one part of a ready health service, not patient cooling.",
+  "product": "Medical refrigerators that run on warm water from solar heat instead of electricity.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Health programmes and clinics",
+  "user": "Patients receiving vaccines and medicines",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://coolar.co/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Medical refrigeration serves both climates if its rated ambient range and power design match the site.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Medical refrigerators that run on warm water from solar heat instead of electricity.",
+    "source": {
+     "label": "Coolar - own website",
+     "url": "https://coolar.co/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Protecting vaccines or medicines is distinct from cooling patients or reducing deaths. Check product qualification for health programmes.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-coolar"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "pluss",
+  "name": "Pluss Advanced Technologies",
+  "url": "https://www.pluss.co.in/business-areas/life-sciences-and-healthcare/miracradle/",
+  "home": "https://pluss.co.in/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "heat-ready-healthcare",
+  "founded": null,
+  "stage": null,
+  "kind": "sme",
+  "side": "supply",
+  "payer": "programme",
+  "problem": "Medical refrigeration and cold chain equipment that keeps vaccines and medicines safe in heat and power cuts.",
+  "loops": [
+   "clinic"
+  ],
+  "levers": [
+   "readyclinics",
+   "cleancool"
+  ],
+  "settings": [
+   "clinics"
+  ],
+  "link_it_cuts": "Reliable medical cold storage can keep temperature-sensitive supplies safe during heat or power interruptions. It is one part of a ready health service, not patient cooling.",
+  "product": "Phase change materials, including a neonate cooler for treating newborns and temperature-controlled packaging for pharmaceuticals and food.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Hospitals, health programmes and pharmaceutical firms",
+  "user": "Newborns and patients",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.pluss.co.in/business-areas/life-sciences-and-healthcare/miracradle/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Medical refrigeration serves both climates if its rated ambient range and power design match the site.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Phase change materials, including a neonate cooler for treating newborns and temperature-controlled packaging for pharmaceuticals and food.",
+    "source": {
+     "label": "Pluss Advanced Technologies - own website",
+     "url": "https://www.pluss.co.in/business-areas/life-sciences-and-healthcare/miracradle/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Protecting vaccines or medicines is distinct from cooling patients or reducing deaths. Check product qualification for health programmes.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-pluss"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "radi-cool",
+  "name": "Radi-Cool",
+  "url": "https://www.radi-cool.com/",
+  "home": "https://radi-cool.com/",
+  "hq_country": "CN",
+  "countries": [
+   "CN"
+  ],
+  "segment": "cool-roofs",
+  "founded": null,
+  "stage": null,
+  "kind": "sme",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Reflective roof paints, coatings and roofing sheets that reduce the sun's heat entering buildings.",
+  "loops": [
+   "cooling",
+   "energypoverty",
+   "sleep"
+  ],
+  "levers": [
+   "coolhousing",
+   "coolbydesign"
+  ],
+  "settings": [
+   "homes",
+   "work",
+   "schools",
+   "clinics"
+  ],
+  "link_it_cuts": "If a suitable, maintained coating or sheet reduces solar heat gain, it may lower indoor heat and cooling costs. Surface cooling alone does not establish indoor or night-time protection.",
+  "product": "Radiative cooling materials that the company says cool surfaces with no energy consumption.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Building owners and industry",
+  "user": "People in buildings under the material",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.radi-cool.com/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Reducing absorbed sunlight helps in both climates; roof condition, insulation, dirt and night heat limit the benefit.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Radiative cooling materials that the company says cool surfaces with no energy consumption.",
+    "source": {
+     "label": "Radi-Cool - own website",
+     "url": "https://www.radi-cool.com/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Roof access, structure, waterproofing, tenure and recoating costs need checks. A cooler roof surface is not an indoor-temperature result.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-radi-cool"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "everest-roofing",
+  "name": "Everest Industries - cool roofing",
+  "url": "https://www.everestind.com/roofing",
+  "home": "https://everestind.com/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "cool-roofs",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Reflective roof paints, coatings and roofing sheets that reduce the sun's heat entering buildings.",
+  "loops": [
+   "cooling",
+   "energypoverty",
+   "sleep"
+  ],
+  "levers": [
+   "coolhousing",
+   "coolbydesign"
+  ],
+  "settings": [
+   "homes",
+   "work",
+   "schools",
+   "clinics"
+  ],
+  "link_it_cuts": "If a suitable, maintained coating or sheet reduces solar heat gain, it may lower indoor heat and cooling costs. Surface cooling alone does not establish indoor or night-time protection.",
+  "product": "Fibre cement and cool roofing sheets, which the company says keep homes and animal sheds cooler.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Households, farmers and builders",
+  "user": "People and livestock under the roofs",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.everestind.com/roofing"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Reducing absorbed sunlight helps in both climates; roof condition, insulation, dirt and night heat limit the benefit.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Fibre cement and cool roofing sheets, which the company says keep homes and animal sheds cooler.",
+    "source": {
+     "label": "Everest Industries - own website",
+     "url": "https://www.everestind.com/roofing"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Roof access, structure, waterproofing, tenure and recoating costs need checks. A cooler roof surface is not an indoor-temperature result.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-everest-roofing"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "kansai-nerolac",
+  "name": "Kansai Nerolac - Perma No Heat",
+  "url": "https://www.nerolac.com/waterproofing/product/perma-no-heat",
+  "home": "https://nerolac.com/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "cool-roofs",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Reflective roof paints, coatings and roofing sheets that reduce the sun's heat entering buildings.",
+  "loops": [
+   "cooling",
+   "energypoverty",
+   "sleep"
+  ],
+  "levers": [
+   "coolhousing",
+   "coolbydesign"
+  ],
+  "settings": [
+   "homes",
+   "work",
+   "schools",
+   "clinics"
+  ],
+  "link_it_cuts": "If a suitable, maintained coating or sheet reduces solar heat gain, it may lower indoor heat and cooling costs. Surface cooling alone does not establish indoor or night-time protection.",
+  "product": "A reflective waterproofing roof paint that the company says lowers surface temperature.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Households and builders",
+  "user": "People under the roofs",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.nerolac.com/waterproofing/product/perma-no-heat"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Reducing absorbed sunlight helps in both climates; roof condition, insulation, dirt and night heat limit the benefit.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: A reflective waterproofing roof paint that the company says lowers surface temperature.",
+    "source": {
+     "label": "Kansai Nerolac - own website",
+     "url": "https://www.nerolac.com/waterproofing/product/perma-no-heat"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Roof access, structure, waterproofing, tenure and recoating costs need checks. A cooler roof surface is not an indoor-temperature result.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-kansai-nerolac"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "indigo-paints",
+  "name": "Indigo Paints - Leakproof Emulsion",
+  "url": "https://indigopaints.com/product/leakproof-emulsion/",
+  "home": "https://indigopaints.com/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "cool-roofs",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Reflective roof paints, coatings and roofing sheets that reduce the sun's heat entering buildings.",
+  "loops": [
+   "cooling",
+   "energypoverty",
+   "sleep"
+  ],
+  "levers": [
+   "coolhousing",
+   "coolbydesign"
+  ],
+  "settings": [
+   "homes",
+   "work",
+   "schools",
+   "clinics"
+  ],
+  "link_it_cuts": "If a suitable, maintained coating or sheet reduces solar heat gain, it may lower indoor heat and cooling costs. Surface cooling alone does not establish indoor or night-time protection.",
+  "product": "A coating that combines waterproofing and heat reflect properties to keep rooms cooler.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Households and builders",
+  "user": "People in the rooms",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://indigopaints.com/product/leakproof-emulsion/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Reducing absorbed sunlight helps in both climates; roof condition, insulation, dirt and night heat limit the benefit.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: A coating that combines waterproofing and heat reflect properties to keep rooms cooler.",
+    "source": {
+     "label": "Indigo Paints - own website",
+     "url": "https://indigopaints.com/product/leakproof-emulsion/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Roof access, structure, waterproofing, tenure and recoating costs need checks. A cooler roof surface is not an indoor-temperature result.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-indigo-paints"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "tata-steel-colors",
+  "name": "Tata BlueScope Steel - roofing",
+  "url": "https://tatasteelcolors.com/products-solutions/building-products-roofing-solutions/",
+  "home": "https://tatasteelcolors.com/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "cool-roofs",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Reflective roof paints, coatings and roofing sheets that reduce the sun's heat entering buildings.",
+  "loops": [
+   "cooling",
+   "energypoverty",
+   "sleep"
+  ],
+  "levers": [
+   "coolhousing",
+   "coolbydesign"
+  ],
+  "settings": [
+   "homes",
+   "work",
+   "schools",
+   "clinics"
+  ],
+  "link_it_cuts": "If a suitable, maintained coating or sheet reduces solar heat gain, it may lower indoor heat and cooling costs. Surface cooling alone does not establish indoor or night-time protection.",
+  "product": "Coated steel roofing sheets that the company says keep interiors cooler by reducing heat radiation.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Households, builders and industry",
+  "user": "People under the roofs",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://tatasteelcolors.com/products-solutions/building-products-roofing-solutions/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Reducing absorbed sunlight helps in both climates; roof condition, insulation, dirt and night heat limit the benefit.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Coated steel roofing sheets that the company says keep interiors cooler by reducing heat radiation.",
+    "source": {
+     "label": "Tata BlueScope Steel - own website",
+     "url": "https://tatasteelcolors.com/products-solutions/building-products-roofing-solutions/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Roof access, structure, waterproofing, tenure and recoating costs need checks. A cooler roof surface is not an indoor-temperature result.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-tata-steel-colors"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "environmental-design",
+  "name": "Environmental Design Solutions",
+  "url": "https://www.edsglobal.com/",
+  "home": "https://edsglobal.com/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "passive-buildings",
+  "founded": null,
+  "stage": null,
+  "kind": "sme",
+  "side": "supply",
+  "payer": "employer",
+  "problem": "Shading, insulation, ventilation, glazing films and building design that keep heat out.",
+  "loops": [
+   "cooling",
+   "energypoverty",
+   "sleep"
+  ],
+  "levers": [
+   "coolhousing",
+   "coolbydesign"
+  ],
+  "settings": [
+   "homes",
+   "work",
+   "schools",
+   "clinics"
+  ],
+  "link_it_cuts": "If a material or design suits the whole building, it may reduce heat gain and cooling load. Ventilation, night heat and tenure remain conditions.",
+  "product": "Sustainable building consultancy covering cool roofs, green roofs, shading and daylight.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Developers, governments and building owners",
+  "user": "People in the buildings",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.edsglobal.com/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Reducing solar heat gain helps in both climates; ventilation and night heat decide whole-building performance.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Sustainable building consultancy covering cool roofs, green roofs, shading and daylight.",
+    "source": {
+     "label": "Environmental Design Solutions - own website",
+     "url": "https://www.edsglobal.com/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Material claims do not establish safe indoor conditions in every building. Fire, moisture, glare, structure and local certification need checking.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-environmental-design"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "greentech-knowledge",
+  "name": "Greentech Knowledge Solutions",
+  "url": "https://www.gkspl.in/",
+  "home": "https://gkspl.in/",
+  "hq_country": "IN",
+  "countries": [
+   "IN"
+  ],
+  "segment": "passive-buildings",
+  "founded": null,
+  "stage": null,
+  "kind": "sme",
+  "side": "supply",
+  "payer": "programme",
+  "problem": "Shading, insulation, ventilation, glazing films and building design that keep heat out.",
+  "loops": [
+   "cooling",
+   "energypoverty",
+   "sleep"
+  ],
+  "levers": [
+   "coolhousing",
+   "coolbydesign"
+  ],
+  "settings": [
+   "homes",
+   "work",
+   "schools",
+   "clinics"
+  ],
+  "link_it_cuts": "If a material or design suits the whole building, it may reduce heat gain and cooling load. Ventilation, night heat and tenure remain conditions.",
+  "product": "Consultancy on passive cooling: external shading, insulation, natural ventilation and low-energy cooling.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Governments, programmes and developers",
+  "user": "People in the buildings",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.gkspl.in/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Reducing solar heat gain helps in both climates; ventilation and night heat decide whole-building performance.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Consultancy on passive cooling: external shading, insulation, natural ventilation and low-energy cooling.",
+    "source": {
+     "label": "Greentech Knowledge Solutions - own website",
+     "url": "https://www.gkspl.in/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Material claims do not establish safe indoor conditions in every building. Fire, moisture, glare, structure and local certification need checking.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-greentech-knowledge"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "solar-gard",
+  "name": "Solar Gard window film",
+  "url": "https://www.solargard.com/",
+  "home": "https://solargard.com/",
+  "hq_country": "US",
+  "countries": [
+   "US"
+  ],
+  "segment": "passive-buildings",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Shading, insulation, ventilation, glazing films and building design that keep heat out.",
+  "loops": [
+   "cooling",
+   "energypoverty",
+   "sleep"
+  ],
+  "levers": [
+   "coolhousing",
+   "coolbydesign"
+  ],
+  "settings": [
+   "homes",
+   "work",
+   "schools",
+   "clinics"
+  ],
+  "link_it_cuts": "If a material or design suits the whole building, it may reduce heat gain and cooling load. Ventilation, night heat and tenure remain conditions.",
+  "product": "Window films that the company says reject solar heat and keep rooms cool.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Home and building owners",
+  "user": "People inside",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.solargard.com/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Reducing solar heat gain helps in both climates; ventilation and night heat decide whole-building performance.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Window films that the company says reject solar heat and keep rooms cool.",
+    "source": {
+     "label": "Solar Gard window film - own website",
+     "url": "https://www.solargard.com/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Material claims do not establish safe indoor conditions in every building. Fire, moisture, glare, structure and local certification need checking.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-solar-gard"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "llumar",
+  "name": "LLumar window films",
+  "url": "https://llumar.com/en/coverage/architectural-film/",
+  "home": "https://llumar.com/",
+  "hq_country": "US",
+  "countries": [
+   "US"
+  ],
+  "segment": "passive-buildings",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Shading, insulation, ventilation, glazing films and building design that keep heat out.",
+  "loops": [
+   "cooling",
+   "energypoverty",
+   "sleep"
+  ],
+  "levers": [
+   "coolhousing",
+   "coolbydesign"
+  ],
+  "settings": [
+   "homes",
+   "work",
+   "schools",
+   "clinics"
+  ],
+  "link_it_cuts": "If a material or design suits the whole building, it may reduce heat gain and cooling load. Ventilation, night heat and tenure remain conditions.",
+  "product": "Solar control window films that the company says reduce heat and glare.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Home and building owners",
+  "user": "People inside",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://llumar.com/en/coverage/architectural-film/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Reducing solar heat gain helps in both climates; ventilation and night heat decide whole-building performance.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Solar control window films that the company says reduce heat and glare.",
+    "source": {
+     "label": "LLumar window films - own website",
+     "url": "https://llumar.com/en/coverage/architectural-film/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Material claims do not establish safe indoor conditions in every building. Fire, moisture, glare, structure and local certification need checking.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-llumar"
+  ],
+  "wave": "c"
+ },
+ {
+  "id": "rockwool",
+  "name": "ROCKWOOL insulation",
+  "url": "https://www.rockwool.com/north-america/products/",
+  "home": "https://rockwool.com/",
+  "hq_country": "DK",
+  "countries": [
+   "DK"
+  ],
+  "segment": "passive-buildings",
+  "founded": null,
+  "stage": null,
+  "kind": "corporate-line",
+  "side": "supply",
+  "payer": "household",
+  "problem": "Shading, insulation, ventilation, glazing films and building design that keep heat out.",
+  "loops": [
+   "cooling",
+   "energypoverty",
+   "sleep"
+  ],
+  "levers": [
+   "coolhousing",
+   "coolbydesign"
+  ],
+  "settings": [
+   "homes",
+   "work",
+   "schools",
+   "clinics"
+  ],
+  "link_it_cuts": "If a material or design suits the whole building, it may reduce heat gain and cooling load. Ventilation, night heat and tenure remain conditions.",
+  "product": "Stone wool insulation for walls, roofs and floors, sold for thermal performance.",
+  "business_model": "Sales and services, as described on its own website.",
+  "customer": "Builders and building owners",
+  "user": "People in the buildings",
+  "price": {
+   "local": null,
+   "currency": null,
+   "usd": null,
+   "year": null,
+   "fx": null,
+   "source": {
+    "label": "No published price was read; ask for a dated local quote.",
+    "url": "https://www.rockwool.com/north-america/products/"
+   }
+  },
+  "reach": {
+   "text": "Not found in the sources read.",
+   "date": null,
+   "source": null
+  },
+  "suits": "both",
+  "suits_why": "Reducing solar heat gain helps in both climates; ventilation and night heat decide whole-building performance.",
+  "tradeoffs": {
+   "energy": "Check running power, standby and what happens in a power cut.",
+   "refrigerant": "Where a refrigerant is used, check its type, servicing and recovery.",
+   "water": "Check whether the product uses water and how much.",
+   "end_of_life": "Check repair, spare parts, collection and safe disposal.",
+   "data_privacy": "Where apps, sensors or accounts are used, check consent, purpose and retention.",
+   "debt_risk": "If credit or a service contract is used, check the full cost and exit terms."
+  },
+  "evidence": [
+   {
+    "status": "reported",
+    "kind": "claimed",
+    "text": "The company says: Stone wool insulation for walls, roofs and floors, sold for thermal performance.",
+    "source": {
+     "label": "ROCKWOOL insulation - own website",
+     "url": "https://www.rockwool.com/north-america/products/"
+    }
+   }
+  ],
+  "evaluation": null,
+  "serves": [],
+  "founder_led_by": null,
+  "partners": [],
+  "reaches_poorest": "unclear",
+  "reaches_poorest_why": "Not found in the sources read.",
+  "risks": "Material claims do not establish safe indoor conditions in every building. Fire, moisture, glare, structure and local certification need checking.",
+  "operating_status": "operating",
+  "operating_basis": "Its own website lists current products or services.",
+  "last_checked": "2026-11-30",
+  "sources": [
+   "hb-rockwool"
+  ],
+  "wave": "c"
+ }
+]
