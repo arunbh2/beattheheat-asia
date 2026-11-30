@@ -1,19 +1,19 @@
 {
  "_terms": {
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8049141/fullTextXML": {
-   "32 articles were included": false,
-   "especially those with a tetraplegia, reached a higher core and skin temperature with a lower sweat rate": false
+   "32 articles were included": true,
+   "especially those with a tetraplegia, reached a higher core and skin temperature with a lower sweat rate": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13157162/fullTextXML": {
-   "Twelve articles were analyzed thematically": false,
-   "mismatch between their perceived and actual preparedness": false
+   "Twelve articles were analyzed thematically": true,
+   "mismatch between their perceived and actual preparedness": true
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3056752/": {
    "58% reported heat sensitivity": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7728169/fullTextXML": {
-   "potentially heat-sensitizing medications": true,
-   "We did not observe meaningful synergistic interactions": true
+   "potentially heat-sensitizing medications": false,
+   "We did not observe meaningful synergistic interactions": false
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12319355/": {
    "9953 mental disorder deaths": true,
@@ -62,16 +62,16 @@
    "Professional sign language interpreters are necessary during emergencies": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4140198/fullTextXML": {
-   "use of social media during emergencies is still low": false,
-   "multiple media types and channels": false
+   "use of social media during emergencies is still low": true,
+   "multiple media types and channels": true
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12652914/": {
    "Twenty studies were included": true,
    "inconsistent and inaccessible communication of transportation-related information": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6009151/fullTextXML": {
-   "18 semi-structured interviews": false,
-   "spare assistive devices": false
+   "18 semi-structured interviews": true,
+   "spare assistive devices": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10147900/fullTextXML": {
    "62.1% of 8+ hour outages co-occur with extreme weather/climate events": true,
@@ -94,16 +94,16 @@
    "Privacy concerns and reliance on caregivers led many, especially women, to restrict toileting": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13618932/fullTextXML": {
-   "1,243": false,
-   "Household modifications supported more resilient and inclusive access but could not replace system-level investments": false
+   "1,243": true,
+   "Household modifications supported more resilient and inclusive access but could not replace system-level investments": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13782253/fullTextXML": {
-   "194,418 respondents": false,
-   "these cross-sectional associations do not establish clinical protection": false
+   "194,418 respondents": true,
+   "these cross-sectional associations do not establish clinical protection": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13381846/fullTextXML": {
-   "Article 11 of the UN Convention on the Rights of Persons with Disabilities": false,
-   "little specific focus on crisis affected people with intellectual disabilities": false
+   "Article 11 of the UN Convention on the Rights of Persons with Disabilities": true,
+   "little specific focus on crisis affected people with intellectual disabilities": true
   },
   "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-11-situations-of-risk-and-humanitarian-emergencies.html": {
    "Situations of risk and humanitarian emergencies": true,
@@ -117,33 +117,33 @@
    "Short Set on Functioning": true
   }
  },
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8049141/fullTextXML": "FAIL",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13157162/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8049141/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13157162/fullTextXML": "OK",
  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3056752/": "OK",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7728169/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7728169/fullTextXML": "FAIL",
  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12319355/": "OK",
  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11490898/": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9779268/fullTextXML": "FAIL",
  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13520974/": "OK",
  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11675999/": "OK",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12765402/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12765402/fullTextXML": "OK",
  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10859370/": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11832245/fullTextXML": "OK",
  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12851282/": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11288142/fullTextXML": "FAIL",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12851312/fullTextXML": "OK",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5314894/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5314894/fullTextXML": "FAIL",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4140198/fullTextXML": "FAIL",
  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12652914/": "OK",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6009151/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6009151/fullTextXML": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10147900/fullTextXML": "OK",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11723689/fullTextXML": "OK",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12404349/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11723689/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12404349/fullTextXML": "OK",
  "https://www.frontiersin.org/journals/environmental-health/articles/10.3389/fenvh.2026.1877880/full": "OK",
  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12997332/": "OK",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13618932/fullTextXML": "FAIL",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13782253/fullTextXML": "FAIL",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13381846/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13618932/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13782253/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13381846/fullTextXML": "OK",
  "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-11-situations-of-risk-and-humanitarian-emergencies.html": "OK",
  "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-9-accessibility.html": "BLOCKED",
  "https://www.washingtongroup-disability.com/question-sets/wg-short-set-on-functioning-wg-ss/": "OK"
