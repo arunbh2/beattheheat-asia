@@ -1,7 +1,7 @@
 ---
 title: "When home is also the workplace"
 url: https://beattheheat.asia/home-is-also-the-workplace/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -22,6 +22,10 @@ For many home-based workers, the room is also the workshop, the kitchen and the 
 - Guidance WHO notes that gender can shape heat exposure, for example where women are mainly responsible for cooking indoors during hot weather. [World Health Organization](https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health), 2026
 - Guidance WHO describes urban and rural poor people as often more exposed to overheating because of low-quality housing and lack of access to cooling. [World Health Organization](https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health), 2026
 - Modelling study A biophysical modelling study of healthy young adults found that whether a fan helps depends on humidity-dependent temperature thresholds. [Morris et al., The Lancet Planetary Health](https://pubmed.ncbi.nlm.nih.gov/34119011/), 2021
+- Study In 490 coastal Bangladeshi homes, shade from trees was linked to lower indoor heat, and people reporting more acute symptoms lived in hotter homes; many households said they could not afford a fan. (Measured result) [BMC Public Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC12143104/), 2026
+- Study Sensors in 93 homes in Ahmedabad and Surat found indoor heat followed a different daily rhythm from outdoor heat, so street-level maps miss what people meet indoors. (Measured result) [Environmental Research Letters](https://pmc.ncbi.nlm.nih.gov/articles/PMC12560947/), 2025
+- Study In Nepal's Madhesh Province, women described hours a day cooking on biomass stoves in hot homes; few Dalit households used clean cooking fuels. (What participants reported) [Frontiers in Public Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328437/), 2026
+- Study Across 421 districts of India, the median share of households owning an air conditioner was 2%, far higher in some cities than in rural districts; owning a machine is not the same as being able to run it. (Measured result) [Environmental Science & Technology](https://pmc.ncbi.nlm.nih.gov/articles/PMC13738697/), 2026
 
 Each line says what kind of evidence it is. Guidance recommends; a study observes; a report describes what an organisation did. None of them alone shows that a measure improved health.
 
@@ -115,7 +119,8 @@ Tenant–landlord agreements on improvements and rent, buyer and contractor arra
 - Poor housing and lack of cooling increase exposure.
 
 **What has been tested**:
-- Few evaluations in the sources checked here follow both indoor temperature and the health or earnings of people who work at home.
+- Sensor studies in Ahmedabad, Surat and coastal Bangladesh measure indoor heat in real homes, and the Bangladesh study links hotter homes with more reported symptoms.
+- None of the sources checked here follows both indoor temperature and the sleep or earnings of people who work at home.
 
 **What remains uncertain**:
 - Whether roof and ventilation changes improve sleep and recovery, not only indoor temperature.

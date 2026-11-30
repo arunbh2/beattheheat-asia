@@ -5,8 +5,43 @@
   <link href="https://beattheheat.asia/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://beattheheat.asia/growing/" rel="alternate" type="text/html"/>
   <id>https://beattheheat.asia/</id>
-  <updated>2026-11-29T00:00:00Z</updated>
+  <updated>2026-11-30T00:00:00Z</updated>
   <rights>CC BY 4.0</rights>
+  <entry>
+    <title>A targeted scan of PMC and Frontiers</title>
+    <link href="https://beattheheat.asia/growing/#g-pmc-frontiers-scan" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-pmc-frontiers-scan</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>Studies on heat and health, work, homes, care and cooling in South and Southeast Asia, read in full and checked against their sources, now sit on the Evidence map with what each measured, the kind of result and how far it travels; the equity pages carry them as evidence lines.</summary>
+  </entry>
+  <entry>
+    <title>Training emergency and frontline health staff</title>
+    <link href="https://beattheheat.asia/growing/#g-q-clinic-load-2026-11-30" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-q-clinic-load-2026-11-30</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>Studies in Karachi and Andhra Pradesh found staff recognised heat illness more often after training; neither measured fewer severe cases.</summary>
+  </entry>
+  <entry>
+    <title>Heat at work and kidney disease</title>
+    <link href="https://beattheheat.asia/growing/#g-q-kidney-persist-2026-11-30" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-q-kidney-persist-2026-11-30</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>A Thai cohort linked prolonged heat at work with later kidney disease in men, while a review argues the cause is still unproven.</summary>
+  </entry>
+  <entry>
+    <title>Nutrition and heat in pregnancy</title>
+    <link href="https://beattheheat.asia/growing/#g-q-pregnancy-heat-2026-11-30" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-q-pregnancy-heat-2026-11-30</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>In Thatta, Pakistan, heat-linked growth restriction was partly weaker among women given nutrition supplements before pregnancy.</summary>
+  </entry>
+  <entry>
+    <title>Drought, heat and partner violence</title>
+    <link href="https://beattheheat.asia/growing/#g-q-heat-ipv-2026-11-30" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-q-heat-ipv-2026-11-30</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>Across 42 low- and middle-income countries, drought and extreme heat were associated with more reported partner violence; why remains untested.</summary>
+  </entry>
   <entry>
     <title>Living Knowledge across India, and what lets people use a practice</title>
     <link href="https://beattheheat.asia/growing/#g-living-knowledge-india" rel="alternate" type="text/html"/>
@@ -69,6 +104,13 @@
     <id>https://beattheheat.asia/growing/#g-heat-economy-tools</id>
     <updated>2026-11-29T00:00:00Z</updated>
     <summary>Five tools for working through your own figures: what rest costs and who carries it, a household's hot season, what a heat plan costs to run each year, an employer's ledger, and the routes money can take. Country and city pages now show where heat's costs land there, and the records can be downloaded.</summary>
+  </entry>
+  <entry>
+    <title>Heat insurance, in depth</title>
+    <link href="https://beattheheat.asia/growing/#g-heat-insurance" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-heat-insurance</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Heat insurance explained for workers, insurers, data teams, funders, governments and researchers: how a contract works, why some losses go unpaid, what a premium has to cover, and what funders can ask. One record per product version, organisations, rules, datasets and evaluations, and learning tools on invented data.</summary>
   </entry>
   <entry>
     <title>Who is doing what about heat, in nine more cities</title>
@@ -174,47 +216,5 @@
     <id>https://beattheheat.asia/growing/#g-signals-sof-connected</id>
     <updated>2026-11-21T00:00:00Z</updated>
     <summary>Each checked piece of evidence on Signals now shows the sentence the source check found, and each commitment its dated path. Country, city and action pages show what is moving there, and State of the field lets each reader group read for its own question and keeps every open question in one running list.</summary>
-  </entry>
-  <entry>
-    <title>Signals opens with what moved, and both briefings can be followed without visiting</title>
-    <link href="https://beattheheat.asia/growing/#g-signals-sof-reach" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-signals-sof-reach</id>
-    <updated>2026-11-21T00:00:00Z</updated>
-    <summary>Signals now opens with the steps dated in the last 45 days and the dates coming up, so a phone reader reaches the first development within the first screen rather than after more than seven, and the page stays light as records grow. Signals, its scheduled dates and State of the field each have a feed or calendar, and every edition has three reading depths, a chat version and its own share image.</summary>
-  </entry>
-  <entry>
-    <title>Funding landscape, open calls and careers, checked against official pages</title>
-    <link href="https://beattheheat.asia/growing/#g-funding-opportunities" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-funding-opportunities</id>
-    <updated>2026-11-21T00:00:00Z</updated>
-    <summary>Funding for heat work is easy to misread: a funder is not an open call, a programme budget is not an award, and a tender is not a grant. The money page now opens with programmes and how each can be reached, and two new pages list calls and careers with application status and verification kept apart, so a closed or unconfirmed record never reads as open.</summary>
-  </entry>
-  <entry>
-    <title>Heat strain measured in Asian field work, beside the cotton page</title>
-    <link href="https://beattheheat.asia/growing/#g-agri-heat-strain" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-agri-heat-strain</id>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <summary>No study has measured heat strain among cotton workers in Asia, so the cotton page now sets out what researchers found in neighbouring work: rice and sugarcane fields, farming villages and salt pans in India, Thailand, Viet Nam, Malaysia and Sri Lanka. It keeps strain, symptoms, kidneys, output and the gaps in the research apart, and names what a cotton study could measure.</summary>
-  </entry>
-  <entry>
-    <title>Heat from field to factory: cotton, informal work and who can stop</title>
-    <link href="https://beattheheat.asia/growing/#g-cotton-heat" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-cotton-heat</id>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <summary>A new page follows cotton from field preparation and hand-picking through yards and ginning to the factory, keeping heat on people, heat on the crop and harm to livelihoods apart. It asks who can actually stop work in the heat, lists measures with who acts and who pays, and links both ways with Heat inside factories.</summary>
-  </entry>
-  <entry>
-    <title>The India archive adds Jalgaon's climate action plan, with its heat chapter</title>
-    <link href="https://beattheheat.asia/growing/#g-hap-jalgaon" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-hap-jalgaon</id>
-    <updated>2026-11-19T00:00:00Z</updated>
-    <summary>Jalgaon City Municipal Corporation's climate action plan, co-developed with Mahila Housing Trust, joins the India heat action plan archive. It is recorded as a heat plan inside a wider plan: its heat chapter includes ward-level heat-vulnerability mapping and cool-roof pilots, and it recommends passing a formal heat action plan.</summary>
-  </entry>
-  <entry>
-    <title>Heat inside factories: sources, protection and an intervention library</title>
-    <link href="https://beattheheat.asia/growing/#g-factory-heat" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-factory-heat</id>
-    <updated>2026-11-19T00:00:00Z</updated>
-    <summary>A new feature follows heat by task, place and time through a garment factory, explaining why two people in the same building can face very different heat. Its library of measures, from roofs and steam repair to paid breaks and buyer purchasing, gives each one's evidence type and limits, with a finder, comparison, worked examples and a worksheet for workers and managers.</summary>
   </entry>
 </feed>

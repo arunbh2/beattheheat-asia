@@ -16,7 +16,9 @@ const HS = require("./heat-interactives-sources.js");
 
 module.exports = function healthEquity({ page, write, esc, hero, V }) {
   const ext = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${t}<span class="visually-hidden"> (opens in a new tab)</span></a>`;
-  const ev = key => { const c = H.CLAIMS[key]; if (!c || !G.passed(c.src)) return ""; const s = G.get(c.src); return `<li class="he-ev"><span class="he-kind">${esc(H.KIND[c.kind])}</span> ${esc(c.text)} <span class="he-src">${ext(s.url, esc(s.publisher.split(";")[0]))}${s.year ? `, ${esc(String(s.year))}` : ""}</span></li>`; };
+  // a full-text XML address read by the content check opens as the article page for readers
+  const readable = u => (u.match(/europepmc\/webservices\/rest\/(PMC\d+)\/fullTextXML/) || [])[1] ? `https://pmc.ncbi.nlm.nih.gov/articles/${u.match(/(PMC\d+)/)[1]}/` : u;
+  const ev = key => { const c = H.CLAIMS[key]; if (!c || !G.passed(c.src)) return ""; const s = G.get(c.src); return `<li class="he-ev"><span class="he-kind">${esc(H.KIND[c.kind])}</span> ${esc(c.text)}${c.result ? ` <span class="he-meta">(${esc(H.RESULT[c.result])})</span>` : ""} <span class="he-src">${ext(readable(s.url), esc(s.publisher.split(";")[0]))}${s.year ? `, ${esc(String(s.year))}` : ""}</span></li>`; };
   const evList = (keys, h = "What the evidence says") => { const items = keys.map(ev).filter(Boolean); return items.length ? `<div class="he-evbox"><h3 class="he-h3">${h}</h3><ul class="he-evs">${items.join("")}</ul><p class="he-meta">Each line says what kind of evidence it is. Guidance recommends; a study observes; a report describes what an organisation did. None of them alone shows that a measure improved health.</p></div>` : ""; };
   const gaps = g => `<section class="he-gaps" aria-label="Evidence gaps"><h3 class="he-h3">What we know, and what we do not</h3><dl>
       <div><dt>What we know</dt><dd><ul>${g.know.map(x => `<li>${esc(x)}</li>`).join("")}</ul></dd></div>
@@ -43,7 +45,7 @@ module.exports = function healthEquity({ page, write, esc, hero, V }) {
   shell("home-is-also-the-workplace", "When home is also the workplace", "Where do you recover when the place you earn, cook, care and sleep stays hot? Home-based work, housing, tenure, electricity and night-time recovery, with what could change and who decides.", "Heat, health and the ability to act", "When home is also the workplace",
     "Where do you recover when the place you earn, cook, care and sleep remains hot?", `${route}
     <p class="hub-p">For many home-based workers, the room is also the workshop, the kitchen and the bedroom. Heat from the roof, the walls, a stove and machines builds through the day and is still there at night, when the body would normally recover. Weather forecasts describe the air outside; the heat that matters here is indoors.</p>
-    ${evList(["hnsa", "wiegoBkk", "cookIndoors", "housing", "fans"])}
+    ${evList(["hnsa", "wiegoBkk", "cookIndoors", "housing", "fans", "chakaria", "gujaratIndoor", "madhesh", "acIndia"])}
     ${day}
     <section class="he-sec" id="what-could-change" aria-labelledby="hw-ch"><h2 class="hub-h" id="hw-ch">What could change, and on what it depends</h2>
       <ul class="he-acts">${lever("coolhousing", "Roof and ceiling improvements, external shading and ventilation lower indoor heat; they work differently by climate, building and season.")}${lever("affordablecool", "Suitable cooling and electricity people can afford to run, with reliable supply.")}${lever("coolnights", "Support for cooler nights, so recovery is possible.")}${lever("heatcash")}</ul>
@@ -64,11 +66,11 @@ module.exports = function healthEquity({ page, write, esc, hero, V }) {
   shell("care-through-heat", "Care that continues through heat", "Who takes on the work when someone becomes ill or a service closes? Childcare, eldercare, disability support, care workers, pregnancy and newborn care, schools, and what keeps care going in heat.", "Heat, health and the ability to act", "Care that continues through heat",
     "Who takes on the work when someone becomes ill or a service closes?", `${route}
     <p class="hub-p">Heat adds care: a child home from a closed school, an older relative who needs checking, a clinic visit that takes half a day. Who absorbs it depends on the household and on the services around it. Where services close or cannot be reached, the work does not disappear; it moves, often onto women and girls, but not always and not only.</p>
-    ${evList(["serviceLoss", "disability", "olderFamily", "fansOlder"])}
+    ${evList(["serviceLoss", "disability", "olderFamily", "fansOlder", "homeBirths", "heatEd", "cccp", "ipv"])}
     ${closes}
     <section class="he-sec" id="pregnancy" aria-labelledby="pr-h"><h2 class="hub-h" id="pr-h">Pregnancy, postpartum, newborns and access to care</h2>
       <p class="hub-p">Home, work, the journey and the clinic all matter together. This page gives no personal medical advice and asks nothing about anyone’s pregnancy; people who are pregnant follow their health worker’s advice.</p>
-      ${evList(["indicators", "metaMaternal", "mohfw", "unicefBd", "unicefNote", "ccohsPreg"], "Guidance and evidence")}
+      ${evList(["indicators", "metaMaternal", "mohfw", "unicefBd", "unicefNote", "ccohsPreg", "utciMaternal", "thatta", "pakLbw", "genderReview"], "Guidance and evidence")}
       <ul class="he-list"><li><b>Appointments:</b> whether antenatal and postnatal visits can be reached in heat, at cooler times, with fewer repeat trips.</li><li><b>Transport and waiting:</b> shade, seating, water and toilets on the way and at the clinic.</li><li><b>Facility readiness:</b> cooling, backup power and staff who know heat illness in pregnancy and in newborns.</li><li><b>At work:</b> confidential adjustments, such as lighter duties or extra rest, without dismissal or loss of income.</li><li><b>What to monitor:</b> the shared indicators above, rather than new measures for each project.</li></ul>
       <ul class="he-acts">${lever("maternalheat")}${lever("readyclinics")}</ul>
     </section>
@@ -94,7 +96,7 @@ module.exports = function healthEquity({ page, write, esc, hero, V }) {
   shell("rest-without-losing-income", "Rest without losing income", "What would make advice to stop working possible to follow? Pay, permission, targets, care and travel for vendors, day-wage, home-based and agricultural workers, with water, toilets and dignity at work.", "Heat, health and the ability to act", "Rest without losing income",
     "What would make advice to stop working possible to follow?", `${route}
     <p class="hub-p">“Take a break in the shade” is good advice that many people cannot follow. Street vendors, day-wage and contract workers, home-based pieceworkers and agricultural labourers often lose earnings for every hour they stop. Whether rest is possible depends on how people are paid, who sets the schedule and the targets, whether breaks are paid, and whether reporting feeling unwell is safe.</p>
-    ${evList(["whoWork", "heatIsOnRest", "heatIsOnCare", "eis", "bils", "sewa"])}
+    ${evList(["whoWork", "heatIsOnRest", "heatIsOnCare", "eis", "bils", "sewa", "rmgTrial", "tnOutput", "bdBreaks", "dayWage", "brickCare", "pickers"])}
     ${use}
     <section class="he-sec" id="what-could-change" aria-labelledby="rw-ch"><h2 class="hub-h" id="rw-ch">Arrangements that make rest possible</h2>
       <ul class="he-acts">${lever("heatrules", "Paid rest, adjusted targets and schedules negotiated with workers, with shade, water and sanitation.")}${lever("heatcash", "Income support or cash when heat stops work; forecast-triggered help arrives before the heat.")}${lever("socialprotection")}${lever("anticipatory")}</ul>

@@ -56,7 +56,9 @@ The search code is `search.js` (it reuses `research/2026-11/living-knowledge/pla
 
 - Each search screens the first 20 PMC records and the first 10 Frontiers records, in the service's relevance order.
 - A theme gets one follow-up search only when fewer than two records were included from its first three searches.
-- In this pass, themes E (homes), F (traditional knowledge), I (nature-based) and M (limits) met that test. Their follow-up was the site's existing Living Knowledge and heat economy batches, which had already searched the same platforms in November and December 2026. Those records were reused, not searched again.
+- In this pass, themes F (traditional knowledge), J (compound risks), M (limits) and N (shared resilience) met that test, counting each record under its first theme (`screening.json`).
+  - For F, the follow-up was the site's existing Living Knowledge batches, which had searched the same platforms in November 2026. Their records were reused, not searched again.
+  - For J, M and N, no follow-up search was run in this pass. That is the first item in `gaps.md`, not a finding that the evidence does not exist.
 - The scan stops there. What it did not reach is listed in `gaps.md`.
 
 ## Screening

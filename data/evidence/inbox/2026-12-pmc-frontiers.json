@@ -1,0 +1,552 @@
+{
+ "week": "2026-12-pmc-frontiers",
+ "note": "Studies from the November 2026 PMC and Frontiers targeted evidence scan (research/2026-12/pmc-frontiers/), each read in full and checked in data/inbox/2026-12-pmc-frontiers; reviewed in a Claude Code session; merging the pull request is the sign-off. No expert has reviewed these entries.",
+ "candidates": [
+  {
+   "id": "pf-thai-kidney",
+   "decision": "accept",
+   "title": "Association between occupational heat stress and kidney disease among 37,816 workers in the Thai Cohort Study (TCS)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3798627/",
+   "first_author": "Tawatsupa et al.",
+   "venue": "Journal of Epidemiology",
+   "date": "2012",
+   "review": {
+    "cycle": "poverty",
+    "grade": "peer",
+    "where": "Thailand (national cohort of open-university students)",
+    "sample_size": "17,402 men and 20,414 women",
+    "effect_size": "adjusted odds ratio 1.48 (95% CI 1.01 to 2.16) in men; 2.22 (1.48 to 3.35) with prolonged exposure",
+    "finding": "Men who reported heat stress at work in both 2005 and 2009 had higher odds of a later doctor diagnosis of kidney disease, which they also reported themselves; the association was significant in men, not in women.",
+    "limit": "Exposure and diagnosis are both self-reported; the cohort is open-university students, not the most exposed manual workers.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf-ckdu-against",
+   "decision": "accept",
+   "title": "Kidney Diseases in Agricultural Communities: A Case Against Heat-Stress Nephropathy",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5932118/",
+   "first_author": "Herath et al.",
+   "venue": "Kidney International Reports",
+   "date": "2018",
+   "review": {
+    "cycle": "poverty",
+    "grade": "peer",
+    "where": "Sri Lanka and Central America",
+    "sample_size": "not applicable",
+    "effect_size": "",
+    "finding": "A review argues that evidence for heat stress and dehydration as the cause of the kidney disease epidemic in farming communities is still thin, and that calling it a heat-caused disease may be premature. It is a counterweight to studies that report an association.",
+    "limit": "A narrative review by one group; it weighs evidence rather than producing new data.",
+    "outcome": "clinical health outcome",
+    "result_kind": "author interpretation",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf-india-mds-temp",
+   "decision": "accept",
+   "title": "Mortality attributable to hot and cold ambient temperatures in India: a nationally representative case-crossover study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6057641/",
+   "first_author": "Fu et al.",
+   "venue": "PLoS Medicine",
+   "date": "2018",
+   "review": {
+    "cycle": "invisible",
+    "grade": "peer",
+    "where": "India (nationally representative)",
+    "sample_size": "411,613 deaths",
+    "effect_size": "attributable fractions with 95% empirical confidence intervals",
+    "finding": "Across India in 2001 to 2013, moderately cold temperatures were linked to more attributable deaths than extremely hot days. Heat risk is real, and it is not the only temperature risk.",
+    "limit": "Coarse temperature data, which can hide microclimates; the period ends before the hottest recent years.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf-heat-ed-karachi",
+   "decision": "accept",
+   "title": "Improvement in the diagnosis and practices of emergency healthcare providers for heat emergencies after HEAT (heat emergency awareness & treatment) an educational intervention: a multicenter quasi-experimental study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9890699/",
+   "first_author": "Khan et al.",
+   "venue": "BMC Emergency Medicine",
+   "date": "2023",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "Karachi, Pakistan",
+    "sample_size": "8,203 patients",
+    "effect_size": "diagnosis rose from 3% to 7.5% of eligible patients",
+    "finding": "After emergency staff in four Karachi hospitals were trained, heat emergencies were diagnosed more often among patients with matching symptoms, and temperature checks and cooling were used more. It shows changed practice, not fewer deaths.",
+    "limit": "Before and after, with no control group; the authors note causation is difficult to prove. A ten-year follow-up in one hospital (2025) reported lasting change.",
+    "outcome": "service use and access, knowledge and practice",
+    "result_kind": "measured result",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf-heat-ed-karachi-10y",
+   "decision": "accept",
+   "title": "Long-Term Impact of HEAT Educational Intervention in the Emergency Department in Karachi, Pakistan",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12462372/",
+   "first_author": "Khan et al.",
+   "venue": "Annals of Global Health",
+   "date": "2025",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "Karachi, Pakistan",
+    "sample_size": "ten years of department records",
+    "effect_size": "",
+    "finding": "A ten-year record from one hospital suggests the change in how staff diagnose and treat heat illness lasted after the training. It is the same programme as the multicentre study, so it is not an independent confirmation.",
+    "limit": "One hospital; the authors advise caution in generalising.",
+    "outcome": "service use and access, knowledge and practice",
+    "result_kind": "measured result",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf-cccp-ap",
+   "decision": "accept",
+   "title": "Building heat resilience through district-wide training of frontline health workers in India: a pre-post evaluation of the climate care champions programme in Ananthapuramu district",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13331097/",
+   "first_author": "Sorensen et al.",
+   "venue": "BMJ Public Health",
+   "date": "2026",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "Ananthapuramu district, Andhra Pradesh, India",
+    "sample_size": "2,266 trained; 1,453 in the knowledge evaluation",
+    "effect_size": "recognition of early symptoms rose from 19% to 70%",
+    "finding": "After a district-wide cascade training, frontline health workers recognised early heat-illness symptoms far more often. The study measures knowledge and confidence, not whether patients were treated sooner.",
+    "limit": "No comparison group; knowledge, not practice or health outcomes; funded by a foundation and a company named in the article.",
+    "outcome": "knowledge and practice",
+    "result_kind": "measured result",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf-home-births",
+   "decision": "accept",
+   "title": "Heatwaves and Home Births: Understanding the Impact of Extreme Heat on Place of Delivery in India",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12635589/",
+   "first_author": "Dey et al.",
+   "venue": "GeoHealth",
+   "date": "2025",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "India (national)",
+    "sample_size": "208,368 births",
+    "effect_size": "",
+    "finding": "Births during heatwaves were more likely to happen at home rather than in a health facility in India; the association was stronger in warmer regions. Heat may stand between a woman in labour and a facility.",
+    "limit": "Survey-based place of birth; heat assigned from grids to the home, not the journey.",
+    "outcome": "service use and access",
+    "result_kind": "observational association",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf-utci-maternal",
+   "decision": "accept",
+   "title": "Heat stress and maternal complications in India: A nationwide analysis using the universal thermal climate index",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13602254/",
+   "first_author": "Chaudhary et al.",
+   "venue": "iScience",
+   "date": "2026",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "India (national)",
+    "sample_size": "176,193 women",
+    "effect_size": "aOR 1.004 (95% CI 1.000 to 1.008) per 1 K mean UTCI",
+    "finding": "Higher average heat load across pregnancy was modestly associated with reported complications, most in the second trimester, while daily maximum heat showed the opposite association. Mixed results like these call for care before drawing a single threshold.",
+    "limit": "Self-reported complications recalled over five years; district-level exposure; live births only.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf-thatta-nutrition",
+   "decision": "accept",
+   "title": "Maternal nutritional status modifies heat-associated growth restriction in women with chronic malnutrition",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9896899/",
+   "first_author": "Shankar et al.",
+   "venue": "PNAS Nexus",
+   "date": "2023",
+   "review": {
+    "cycle": "poverty",
+    "grade": "peer",
+    "where": "Thatta, Pakistan",
+    "sample_size": "459 births",
+    "effect_size": "",
+    "finding": "Hotter first trimesters were associated with shorter birth length and smaller head circumference in Thatta, and the association was partly weaker among women randomised to nutrition supplements before pregnancy. Heat and nutrition act together.",
+    "limit": "The trial randomised nutrition, not heat; one district; a secondary analysis.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf-pak-lbw",
+   "decision": "accept",
+   "title": "Disproportionate climate burden of rising temperatures on low birth weight in Pakistan",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12934040/",
+   "first_author": "Fatima et al.",
+   "venue": "BMC Medicine",
+   "date": "2026",
+   "review": {
+    "cycle": "poverty",
+    "grade": "peer",
+    "where": "Pakistan (national)",
+    "sample_size": "85,017 participants",
+    "effect_size": "",
+    "finding": "Very hot temperatures were associated with low birth weight across Pakistan's provinces, with higher risk among women with less education, urban residents and those exposed to hazardous air pollution. Its future figures are projections, not observations.",
+    "limit": "Survey data with recall; projections rest on model assumptions.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf-gender-scoping",
+   "decision": "accept",
+   "title": "Integrating gender in health interventions for adapting to extreme heat in low- and middle-income countries: a scoping review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12636985/",
+   "first_author": "Kumar et al.",
+   "venue": "BMJ Public Health",
+   "date": "2025",
+   "review": {
+    "cycle": "protection",
+    "grade": "peer",
+    "where": "low- and middle-income countries",
+    "sample_size": "5 of 468 studies",
+    "effect_size": "",
+    "finding": "Only five community heat-adaptation interventions in low- and middle-income countries reported a health outcome, and three of them did not consider gender at all. Evaluations that follow both health and gender are rare.",
+    "limit": "English only; four databases; the small number found is itself the finding.",
+    "outcome": "institutional uptake and sustained operation",
+    "result_kind": "author interpretation",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "pf-bkk-schoolboys",
+   "decision": "accept",
+   "title": "Heat illness surveillance in schoolboys participating in physical education class in tropical climate: an analytical prospective descriptive study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3400060/",
+   "first_author": "Somboonwong et al.",
+   "venue": "BMJ Open",
+   "date": "2012",
+   "review": {
+    "cycle": "school",
+    "grade": "peer",
+    "where": "a primary school in Bangkok, Thailand",
+    "sample_size": "457 schoolboys",
+    "effect_size": "",
+    "finding": "Ear temperature, heart rate and hydration were measured in outdoor physical education in Bangkok; heat illness was more likely among children who were overweight or poorly hydrated. Lessons can be timed and planned around this.",
+    "limit": "One school, boys only, convenience sample, ear temperature rather than core.",
+    "outcome": "physiological strain, clinical health outcome",
+    "result_kind": "measured result",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf-rmg-crossover",
+   "decision": "accept",
+   "title": "Sustainable cooling strategies for workers in the ready-made garment factory industry in Bangladesh under simulated extreme heat: a randomised crossover trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618560/",
+   "first_author": "Smallcombe et al.",
+   "venue": "The Lancet Planetary Health",
+   "date": "2025",
+   "review": {
+    "cycle": "poverty,cooling",
+    "grade": "peer",
+    "where": "climate chamber in Sydney, simulating a Bangladesh garment factory",
+    "sample_size": "42 participants, 247 trials",
+    "effect_size": "99% confidence intervals for each contrast",
+    "finding": "In a simulated garment factory, fans with drinking water and a cooler roof lowered heart rate for men and women, but only air conditioning lowered women's core temperature. Low-energy options helped; they did not do everything, and they did not do the same for everyone.",
+    "limit": "Healthy volunteers in a laboratory, 3-hour sessions, sewing and ironing tasks only; not a factory trial.",
+    "outcome": "physiological strain",
+    "result_kind": "measured result",
+    "transfer": "comparable"
+   }
+  },
+  {
+   "id": "pf-rmg-roofs-model",
+   "decision": "accept",
+   "title": "Retrofitting passive cooling strategies to combat heat stress in the face of climate change: A case study of a ready-made garment factory in Dhaka, Bangladesh",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7614966/",
+   "first_author": "Bach et al.",
+   "venue": "Energy and Buildings",
+   "date": "2023",
+   "review": {
+    "cycle": "cooling",
+    "grade": "model",
+    "where": "a typical mid-sized factory in Dhaka, Bangladesh (modelled)",
+    "sample_size": "one modelled building, four roof retrofits",
+    "effect_size": "",
+    "finding": "A building model of a Dhaka garment factory found that roof retrofits cut indoor air temperature by about 2 °C on average and reduced hours above work heat limits. These are modelled hours, not measured health or output.",
+    "limit": "One typical building, simulated; no workers measured.",
+    "outcome": "indoor air temperature, learning or work performance",
+    "result_kind": "modelled result",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf-tn-productivity",
+   "decision": "accept",
+   "title": "Quantifying the impact of heat stress on labour productivity in outdoor workplaces in Southern India amid a changing climate",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13139379/",
+   "first_author": "Venugopal et al.",
+   "venue": "Scientific Reports",
+   "date": "2026",
+   "review": {
+    "cycle": "poverty",
+    "grade": "peer",
+    "where": "11 districts of Tamil Nadu, India",
+    "sample_size": "1,560 outdoor workers",
+    "effect_size": "1.4-fold risk (95% CI 1.1 to 1.8)",
+    "finding": "Informal outdoor workers in Tamil Nadu exposed to higher workplace heat more often reported losing output. The loss is reported by workers, not measured.",
+    "limit": "Perceived productivity loss; cross-sectional.",
+    "outcome": "learning or work performance",
+    "result_kind": "participant-reported experience",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf-nepal-sanitation",
+   "decision": "accept",
+   "title": "Occupational health risks and working conditions of sanitation workers in Nepal: a cross-sectional study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12964975/",
+   "first_author": "Kragh et al.",
+   "venue": "BMC Public Health",
+   "date": "2026",
+   "review": {
+    "cycle": "poverty",
+    "grade": "peer",
+    "where": "five municipalities of Nepal",
+    "sample_size": "737 sanitation workers",
+    "effect_size": "",
+    "finding": "Among sanitation workers in Nepal, waste pickers reported the least access to protective equipment, sanitary materials and water. Heat advice about drinking water reaches them least.",
+    "limit": "Convenience sample at a health camp; self-reported.",
+    "outcome": "service use and access, clinical health outcome",
+    "result_kind": "participant-reported experience",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf-ac-tradeoff",
+   "decision": "accept",
+   "title": "Air-conditioning adoption and electricity demand highlight climate change mitigation-adaptation tradeoffs",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10023814/",
+   "first_author": "Colelli et al.",
+   "venue": "Scientific Reports",
+   "date": "2023",
+   "review": {
+    "cycle": "global,cooling",
+    "grade": "model",
+    "where": "states of India and countries of Europe",
+    "sample_size": "not applicable",
+    "effect_size": "",
+    "finding": "A projection finds AC in India could reach around 40% of households by 2050 in a high-warming scenario, cutting heat exposure while adding about 15% to today's electricity use. Cooling that protects people can also add to the emissions that warm the climate.",
+    "limit": "Projection under one high-warming scenario; emissions assume today's power mix.",
+    "outcome": "energy and water use",
+    "result_kind": "modelled result",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf-ac-identity",
+   "decision": "accept",
+   "title": "I cannot live without air conditioning! The role of identity, values and situational factors on cooling consumption patterns in India",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7274127/",
+   "first_author": "Osunmuyiwa et al.",
+   "venue": "Energy Research & Social Science",
+   "date": "2020",
+   "review": {
+    "cycle": "sleep,cooling",
+    "grade": "peer",
+    "where": "an intentional community in India",
+    "sample_size": "20 interviews",
+    "effect_size": "",
+    "finding": "Even residents with strong environmental views described comfort and sleep as reasons to use air conditioning, with cost and function deciding which machine they chose. Sleep is part of why cooling demand is hard to shift.",
+    "limit": "20 people in one unusual community.",
+    "outcome": "energy and water use, sleep and recovery",
+    "result_kind": "participant-reported experience",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf-sleep-manikin",
+   "decision": "accept",
+   "title": "Passive and low-energy strategies to improve sleep thermal comfort and energy resilience during heat waves and cold snaps",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11143215/",
+   "first_author": "Aijazi et al.",
+   "venue": "Scientific Reports",
+   "date": "2024",
+   "review": {
+    "cycle": "sleep",
+    "grade": "model",
+    "where": "laboratory; extrapolated to the 2015 Pakistan heat wave",
+    "sample_size": "not applicable",
+    "effect_size": "",
+    "finding": "A heated-manikin experiment found that combining passive changes with ceiling or pedestal fans tripled the cooling effect of fans alone, using far less energy than air conditioning. A manikin is not a sleeping person in a humid room.",
+    "limit": "Manikin, not people; extrapolation to Karachi 2015 is a model.",
+    "outcome": "thermal comfort, energy and water use",
+    "result_kind": "modelled result",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "pf-gujarat-indoor",
+   "decision": "accept",
+   "title": "Spatiotemporal patterns of urban heat in indoor and outdoor microclimates",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12560947/",
+   "first_author": "Jamal et al.",
+   "venue": "Environmental Research Letters",
+   "date": "2025",
+   "review": {
+    "cycle": "sleep,deadgreen",
+    "grade": "peer",
+    "where": "Ahmedabad and Surat, India",
+    "sample_size": "48 homes in Ahmedabad and 45 in Surat",
+    "effect_size": "",
+    "finding": "Indoor and outdoor heat followed different daily patterns in Ahmedabad and Surat homes, and land cover acted differently indoors: vegetation was linked to cooler minimum temperatures, mainly outdoors, but to warmer maximum temperatures, mainly indoors. A street-level map is not a home-level map.",
+    "limit": "Air temperature and humidity only, no people or health outcomes; two cities.",
+    "outcome": "indoor air temperature, humidity and airflow",
+    "result_kind": "measured result",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf-ugs-ageing",
+   "decision": "accept",
+   "title": "Designing Age-Friendly Communities: Exploring Qualitative Perspectives on Urban Green Spaces and Ageing in Two Indian Megacities",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7914589/",
+   "first_author": "Adlakha et al.",
+   "venue": "International Journal of Environmental Research and Public Health",
+   "date": "2021",
+   "review": {
+    "cycle": "deadgreen,greendisplace",
+    "grade": "peer",
+    "where": "New Delhi and Chennai, India",
+    "sample_size": "60 participants",
+    "effect_size": "",
+    "finding": "Older people in Delhi and Chennai valued green spaces partly for relief from heat, but poor upkeep, unsafe walking routes and crime kept some away, especially in low-income neighbourhoods. A park helps only people who can reach and use it.",
+    "limit": "Snowball sample of people fluent in English, Hindi or Tamil.",
+    "outcome": "service use and access",
+    "result_kind": "participant-reported experience",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf-isb-green",
+   "decision": "accept",
+   "title": "Equitable urban green space planning for sustainable cities: a GIS-based analysis of spatial disparities and functional strategies",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12214597/",
+   "first_author": "Kifayatullah et al.",
+   "venue": "Scientific Reports",
+   "date": "2025",
+   "review": {
+    "cycle": "greendisplace",
+    "grade": "peer",
+    "where": "Islamabad, Pakistan",
+    "sample_size": "city-wide map",
+    "effect_size": "",
+    "finding": "In Islamabad, wealthier zones had larger, better-kept green spaces while denser areas lacked usable ones. Where shade grows follows where money is.",
+    "limit": "A map of green space, not of temperature or health.",
+    "outcome": "surface temperature",
+    "result_kind": "measured result",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf-thai-fire-heat",
+   "decision": "accept",
+   "title": "Effects of Coexposure to Air Pollution from Vegetation Fires and Extreme Heat on Mortality in Upper Northern Thailand",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11171450/",
+   "first_author": "Uttajug et al.",
+   "venue": "Environmental Science & Technology",
+   "date": "2024",
+   "review": {
+    "cycle": "fire",
+    "grade": "peer",
+    "where": "Upper Northern Thailand",
+    "sample_size": "regional death records",
+    "effect_size": "12.8% (95% CI 10.5 to 15.1) higher mortality on extreme heat days",
+    "finding": "In northern Thailand, both fire smoke and extreme heat days were each associated with more deaths, but the study found no extra effect when they came together. Compound events add up; this one did not multiply.",
+    "limit": "One region; smoke attributed to fires by modelling.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf-ipv-drought-heat",
+   "decision": "accept",
+   "title": "Drought, Extreme Heat, and Intimate Partner Violence in Low- and Middle-Income Countries",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12368687/",
+   "first_author": "Wang et al.",
+   "venue": "JAMA Network Open",
+   "date": "2025",
+   "review": {
+    "cycle": "poverty",
+    "grade": "peer",
+    "where": "42 low- and middle-income countries, including South and Southeast Asia",
+    "sample_size": "494,471 women",
+    "effect_size": "relative risk 1.07 (95% CI 1.06 to 1.09) for 12-month drought",
+    "finding": "Across 42 low- and middle-income countries, drought and extreme heat were associated with higher reported intimate partner violence. Heat can reach women's safety at home, not only their health.",
+    "limit": "Cross-sectional; reported violence; regional estimates vary.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "comparable"
+   }
+  },
+  {
+   "id": "pf-ahmedabad-hap-eval",
+   "decision": "accept",
+   "title": "Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/",
+   "first_author": "Hess et al.",
+   "venue": "Journal of Environmental and Public Health",
+   "date": "2018",
+   "review": {
+    "cycle": "reactive,invisible",
+    "grade": "peer",
+    "where": "Ahmedabad, India",
+    "sample_size": "daily all-cause deaths",
+    "effect_size": "an estimated 1,190 (95% CI 162 to 2,218) deaths avoided a year; the authors call it a pilot evaluation",
+    "finding": "After Ahmedabad adopted its heat action plan, hot days were associated with fewer excess deaths than before, with the largest declines at the highest temperatures. A before and after comparison cannot separate the plan from other changes in the city.",
+    "limit": "Two summers after; no control city; other changes in those years.",
+    "outcome": "clinical health outcome, institutional uptake and sustained operation",
+    "result_kind": "observational association",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf-hap-eight-cities",
+   "decision": "accept",
+   "title": "Heat action plans in eight Indian cities: Knowledge gaps & opportunities for intersectoral heat governance",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12744582/",
+   "first_author": "Dasgupta et al.",
+   "venue": "Indian Journal of Medical Research",
+   "date": "2025",
+   "review": {
+    "cycle": "reactive",
+    "grade": "peer",
+    "where": "eight Indian cities",
+    "sample_size": "eight city heat action plans",
+    "effect_size": "",
+    "finding": "In eight city heat action plans, the elements that need long-term work across departments, such as care for vulnerable groups, health system preparedness, urban planning and health surveillance, got the least attention. The authors link this to treating heat as a short disaster.",
+    "limit": "Plans as written, not as carried out.",
+    "outcome": "institutional uptake and sustained operation",
+    "result_kind": "author interpretation",
+    "transfer": "local"
+   }
+  }
+ ]
+}

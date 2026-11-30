@@ -243,7 +243,9 @@ function checkLearning(V) {
   const L = JSON.parse(fs.readFileSync(path.join(ROOT, "data/site/learning.json"), "utf8")), today = new Date().toISOString().slice(0, 10);
   const G = fs.existsSync(path.join(ROOT, "data/site/growth.json")) ? JSON.parse(fs.readFileSync(path.join(ROOT, "data/site/growth.json"), "utf8")).entries : [];
   const deepIds = x => Array.isArray(x) ? x.flatMap(deepIds) : x && typeof x === "object" ? [x.id, ...Object.values(x).flatMap(deepIds)] : [];
-  const known = new Set([...deepIds(V.EVIDENCE), ...deepIds(V.LEVERS),
+  // a study signed off on the Evidence map through the review queue (data/evidence/inbox, with an id) can move a question too
+  const live = require("./living-evidence/accepted.js").load().accepted.map(a => a.id);
+  const known = new Set([...deepIds(V.EVIDENCE), ...deepIds(V.LEVERS), ...live,
     ...fs.readdirSync(path.join(ROOT, "data/kb")).filter(f => f.endsWith(".json") && !f.startsWith("_")).flatMap(f => JSON.parse(fs.readFileSync(path.join(ROOT, "data/kb", f), "utf8")).map(r => r.id))].filter(Boolean));
   const ids = new Set();
   L.questions.forEach(q => { const at = `data/site/learning.json question ${q.id}`, h = q.history || [];
@@ -257,7 +259,7 @@ function checkLearning(V) {
       if (!s.note) P.push(`${st}: needs a short note`);
       if (s.status !== "open") {
         if (!(s.records || []).length) P.push(`${st}: an ${s.status} step names the record ids that moved it`);
-        (s.records || []).forEach(r => { if (!known.has(r)) P.push(`${st}: record "${r}" is not in EVIDENCE or data/kb`); });
+        (s.records || []).forEach(r => { if (!known.has(r)) P.push(`${st}: record "${r}" is not in EVIDENCE, data/kb or an accepted study in data/evidence/inbox`); });
         if (!G.some(e => e.kind === "question-advanced" && e.question === q.id && e.added === s.date)) P.push(`${st}: add a "question-advanced" change to data/site/growth.json with "question": "${q.id}" and "added": "${s.date}"`);
       } });
     (q.underway || []).forEach((u, i) => { const st = `${at} underway ${i + 1}`;

@@ -27,6 +27,7 @@ New studies reach the Evidence map (`/evidence-map/`) through a weekly cycle. It
      - `grade`: `peer`, `preprint`, `official`, `model` or `other`
      - `where`: the place, as the study states it
      - optional: `sample_size`, `effect_size`, `unit_cost`, `agro_climatic_zone`, `failure_modes`, `limit`
+     - optional, for studies reviewed in a research batch: `outcome` (what was measured), `result_kind` (measured result, modelled result, observational association, participant-reported experience or author interpretation) and `transfer` (local, comparable or global); the candidate may carry an `id`, its staged source id, which must have passed `verify-sources.yml`
 
      Use a suggested value only after checking it against the study.
    - `pending`, to decide later

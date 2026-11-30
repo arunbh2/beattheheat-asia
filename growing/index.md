@@ -1,11 +1,11 @@
 ---
 title: "Watch Common Shade grow"
 url: https://beattheheat.asia/growing/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 105 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 111 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,11 +13,131 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-105 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 3 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
+111 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 7 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
 ## Updates, newest first
+
+Evidence added · Evidence
+
+### A targeted scan of PMC and Frontiers
+
+Added 30 November 2026 · Evidence added 30 November 2026
+
+Why it matters our readingStudies on heat and health, work, homes, care and cooling in South and Southeast Asia, read in full and checked against their sources, now sit on the Evidence map with what each measured, the kind of result and how far it travels; the equity pages carry them as evidence lines.
+
+- South and Southeast Asia
+- Workers in heat-exposed jobs
+- Women whose livelihoods are held back by unequal access
+
+ReviewA targeted evidence scan, not a systematic review; one screener with an AI assistant; every claim found in its source by the content check; no expert has reviewed the entries..
+
+What it took to add this
+
+- **The question.** What does open research add to what the site says about who is exposed, what reduces harm and what makes protection usable?
+
+- **What is still open.** No follow-up searches yet for compound risks, adaptation limits and shared resilience; Southeast Asian countries are thin; no included study evaluates paid rest in a real workplace or keeping services open in a heat wave.
+
+See for yourself:
+
+How it connects
+
+- [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic) Vicious cycle · from the site's records
+Most of the new studies speak to care in heat: reaching a clinic, training staff, pregnancy.
+
+[Evidence map](https://beattheheat.asia/evidence-map/)
+[Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)[Care that continues through heat](https://beattheheat.asia/care-through-heat/)[When home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20targeted%20scan%20of%20PMC%20and%20Frontiers&ref=g-pmc-frontiers-scan#way-share)
+
+Question advanced · Evidence
+
+### Training emergency and frontline health staff
+
+Added 30 November 2026 · Question advanced 30 November 2026
+
+Why it matters our readingStudies in Karachi and Andhra Pradesh found staff recognised heat illness more often after training; neither measured fewer severe cases.
+
+- South and Southeast Asia
+
+ReviewMoved by studies read in full in the PMC and Frontiers scan and found in their sources by the content check; the question stays open..
+
+How it connects
+
+- [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-clinic)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Training%20emergency%20and%20frontline%20health%20staff&ref=g-q-clinic-load-2026-11-30#way-share)
+
+Question advanced · Evidence
+
+### Heat at work and kidney disease
+
+Added 30 November 2026 · Question advanced 30 November 2026
+
+Why it matters our readingA Thai cohort linked prolonged heat at work with later kidney disease in men, while a review argues the cause is still unproven.
+
+- South and Southeast Asia
+
+ReviewMoved by studies read in full in the PMC and Frontiers scan and found in their sources by the content check; the question stays open..
+
+How it connects
+
+- [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-poverty)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20at%20work%20and%20kidney%20disease&ref=g-q-kidney-persist-2026-11-30#way-share)
+
+Question advanced · Evidence
+
+### Nutrition and heat in pregnancy
+
+Added 30 November 2026 · Question advanced 30 November 2026
+
+Why it matters our readingIn Thatta, Pakistan, heat-linked growth restriction was partly weaker among women given nutrition supplements before pregnancy.
+
+- South and Southeast Asia
+
+ReviewMoved by studies read in full in the PMC and Frontiers scan and found in their sources by the content check; the question stays open..
+
+How it connects
+
+- [The poverty–heat trap](https://beattheheat.asia/loops/#poverty) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-poverty)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Nutrition%20and%20heat%20in%20pregnancy&ref=g-q-pregnancy-heat-2026-11-30#way-share)
+
+Question advanced · Evidence
+
+### Drought, heat and partner violence
+
+Added 30 November 2026 · Question advanced 30 November 2026
+
+Why it matters our readingAcross 42 low- and middle-income countries, drought and extreme heat were associated with more reported partner violence; why remains untested.
+
+- South and Southeast Asia
+
+ReviewMoved by studies read in full in the PMC and Frontiers scan and found in their sources by the content check; the question stays open..
+
+How it connects
+
+- [The poverty–heat trap](https://beattheheat.asia/loops/#poverty) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-poverty)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Drought%2C%20heat%20and%20partner%20violence&ref=g-q-heat-ipv-2026-11-30#way-share)
 
 Tool improved · Practical measures
 
@@ -359,6 +479,36 @@ The rest tool shows who carries the cost of a break under each way of paying.
 [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Work%20it%20through%3A%20heat's%20costs%20in%20your%20own%20figures&ref=g-heat-economy-tools#way-share)
+
+Tool improved · Practical measures
+
+### Heat insurance, in depth
+
+Added 29 November 2026 · Feature published 29 November 2026
+
+Why it matters our readingHeat insurance explained for workers, insurers, data teams, funders, governments and researchers: how a contract works, why some losses go unpaid, what a premium has to cover, and what funders can ask. One record per product version, organisations, rules, datasets and evaluations, and learning tools on invented data.
+
+- South and Southeast Asia
+- Workers in heat-exposed jobs
+
+ReviewRecords come from the risk-finance research and two new research waves; a wave claim shows only once the content check found every term. Earlier wording that promised automatic payment was corrected..
+
+What it took to add this
+
+- **The question.** When does heat insurance help people, when does it fail, and how does money actually reach them?
+
+- **What is still open.** Policy wordings and payment-received figures are rarely public; four regulators could not be read; no independent evaluation of a heat product in the region was found; two films still carry the earlier wording and need a re-render.
+
+See for yourself:
+
+How it connects
+
+- [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) Action · our reading
+Insurance is one way money arranged in advance reaches people when heat strikes.
+
+[Heat insurance](https://beattheheat.asia/paying-when-heat-strikes/insurance/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20insurance%2C%20in%20depth&ref=g-heat-insurance#way-share)
 
 Tool improved · Institutions and plans
 

@@ -1,7 +1,7 @@
 ---
 title: "Rest without losing income"
 url: https://beattheheat.asia/rest-without-losing-income/
-updated: 2026-11-27
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -23,6 +23,12 @@ What would make advice to stop working possible to follow?
 - Programme record Bangladesh runs a pilot Employment Injury Scheme with a central fund (ILO project record). [International Labour Organization](https://www.ilo.org/projects-and-partnerships/projects/implementation-pilot-employment-injury-scheme-eis-bangladesh)
 - Worker-organisation research A Bangladeshi labour institute has called for informal-sector workers to be included in the Employment Injury Scheme (2026). [Bangladesh Institute of Labour Studies](https://bilsbd.org/news/bils-calls-to-include-informal-sector-in-the-employment-injury-scheme/), 2026
 - Implementer or industry report SEWA, an organisation of women in informal work, set up a Climate Welfare Facility, documented by CGAP. [CGAP](https://www.cgap.org/research/publication/confronting-climate-and-health-nexus-lessons-self-employed-womens-association), 2026
+- Study In a laboratory simulation of a Bangladesh garment factory, fans with drinking water and a cooler roof lowered heart rate, but only air conditioning lowered women's core temperature; healthy volunteers, not a factory trial. (Measured result) [The Lancet Planetary Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC7618560/), 2025
+- Study Among 1,560 informal outdoor workers in Tamil Nadu, higher workplace heat went with more reported loss of output. (What participants reported) [Scientific Reports](https://pmc.ncbi.nlm.nih.gov/articles/PMC13139379/), 2026
+- Study In two Bangladesh garment factories, workers described lunch as the only break and supervisors scolding some workers for taking breaks. (What participants reported) [Environmental and Occupational Health Practice](https://pmc.ncbi.nlm.nih.gov/articles/PMC12188113/), 2026
+- Study Day-wage earners in Nepal described struggling to take breaks or change hours because of the earnings they would lose. (What participants reported) [PLOS ONE](https://pmc.ncbi.nlm.nih.gov/articles/PMC12349071/), 2026
+- Study Women in West Bengal brickfields described caring for children and cooking during the breaks that men used to rest. (What participants reported) [Global Health Action (Taylor & Francis)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3914028/), 2026
+- Study Among 737 sanitation workers in Nepal, waste pickers reported the least access to protective equipment, sanitary materials and water. (What participants reported) [BMC Public Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC12964975/), 2026
 
 Each line says what kind of evidence it is. Guidance recommends; a study observes; a report describes what an organisation did. None of them alone shows that a measure improved health.
 
@@ -83,10 +89,12 @@ From growing and harvesting to sorting, loading, ginning and processing, tasks a
 
 **What we know**:
 - WHO recommends occupational heat action programmes that consider jobs and worker vulnerability.
+- Workers paid by the day or the piece describe skipping breaks to protect earnings, in studies from Nepal, Bangladesh and West Bengal.
 - Industry reporting discusses production allowances and rest without loss of income.
 
 **What has been tested**:
-- Evaluations of paid rest and adjusted targets for informal and piece-rate workers are scarce in the sources checked here.
+- A laboratory trial compared fans, drinking water, a cooler roof and air conditioning for simulated garment work; low-energy options eased strain for men more than for women.
+- Evaluations of paid rest and adjusted targets in real workplaces, for informal and piece-rate workers, remain scarce in the sources checked here.
 
 **What remains uncertain**:
 - Whether paid breaks raise the use of shade and water without lowering earnings.
