@@ -12,8 +12,8 @@
    "58% reported heat sensitivity": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7728169/fullTextXML": {
-   "potentially heat-sensitizing medications": false,
-   "We did not observe meaningful synergistic interactions": false
+   "potentially heat-sensitizing medications": true,
+   "We did not observe meaningful synergistic interactions": true
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12319355/": {
    "9953 mental disorder deaths": true,
@@ -120,10 +120,10 @@
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8049141/fullTextXML": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13157162/fullTextXML": "OK",
  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3056752/": "OK",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7728169/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7728169/fullTextXML": "OK",
  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12319355/": "OK",
  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11490898/": "OK",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9779268/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9779268/fullTextXML": "OK",
  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13520974/": "OK",
  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11675999/": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12765402/fullTextXML": "OK",
@@ -133,12 +133,12 @@
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11288142/fullTextXML": "FAIL",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12851312/fullTextXML": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5314894/fullTextXML": "FAIL",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4140198/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4140198/fullTextXML": "OK",
  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12652914/": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6009151/fullTextXML": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10147900/fullTextXML": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11723689/fullTextXML": "FAIL",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12404349/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12404349/fullTextXML": "FAIL",
  "https://www.frontiersin.org/journals/environmental-health/articles/10.3389/fenvh.2026.1877880/full": "OK",
  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12997332/": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13618932/fullTextXML": "OK",
