@@ -1,7 +1,7 @@
 ---
 title: "Wetting floors with water or mud in a Delhi resettlement colony: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/floor-wetting/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -132,17 +132,7 @@ Common Shade's comparison of the two records' own fields and sources.
 Mixed methods: household self-assessment, six focus group discussions by dwelling type, and measurements. Savda Ghevra resettlement colony, Delhi, India. 27 households. Fieldwork: Not stated as dates in the passages used. Access: Full text (Europe PMC, open access). Licence: CC BY (as listed by Europe PMC). Funding: See the article. Limits: A small, purposive sample in one resettlement colony. Coping practices are what households described; their effect on indoor temperature or health was not tested.
 [Open the source](https://doi.org/10.1007/s11524-020-00442-w) Other copies of the same study: https://pmc.ncbi.nlm.nih.gov/articles/PMC7392988/
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 28 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

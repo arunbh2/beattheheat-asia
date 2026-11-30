@@ -1,7 +1,7 @@
 ---
 title: "Carrying water and covering skin among young people in Yogyakarta: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/yogya-water-cover/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -131,17 +131,7 @@ Common Shade's suggestion, not a source's recommendation.
 Cross-sectional interviews with microclimate readings. Yogyakarta City, Indonesia. 439 adolescents and young people; 63.3% women. Fieldwork: As stated in the article. Access: Full text (Europe PMC, open access). Licence: CC BY-NC-ND (as listed by Europe PMC). Funding: See the article. Limits: Self-reported practices in one city; average age about 20, so mostly young adults rather than children.
 [Open the source](https://doi.org/10.1038/s41598-025-34800-y) Other copies of the same study: https://pmc.ncbi.nlm.nih.gov/articles/PMC12876849/
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 29 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

@@ -1,7 +1,7 @@
 ---
 title: "Homemade drinks named in state heat advice: lassi, torani, lemon water and buttermilk: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/plan-homemade-drinks/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -158,17 +158,7 @@ State heat wave action plan. Karnataka, India. Access: Full text (PDF). Licence:
 State heat wave action plan. West Bengal, India. Access: Full text (PDF). Licence: Not stated. Funding: Not reported. Limits: Advice in a plan, not evidence of use or effect.
 [Open the source](https://heathealth.info/wp-content/uploads/Action-plan-heat-Wave-West-Bengal-.pdf) Other copies of the same study: research/hap-text/IN-WB-STATE-WB-2023.txt (Common Shade's text copy, used to read the plan)
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 28 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

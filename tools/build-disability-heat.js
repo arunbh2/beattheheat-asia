@@ -52,7 +52,7 @@ module.exports = function build({ page, write, esc, hero, V }) {
       <div><dt>What a useful next study would ask</dt><dd>${esc(T.gaps.next)}</dd></div>
       <div><dt>What needs measuring</dt><dd>${esc(T.gaps.measure)}</dd></div></dl></section>
     <section class="he-sec" id="across" aria-labelledby="ac-h"><h2 class="hub-h" id="ac-h">Across Common Shade</h2><ul class="he-qs">${T.across.map(([u, t, d]) => `<li><a href="${u}"><b>${esc(t)}</b><span>${esc(d)}</span></a></li>`).join("")}</ul></section>
-    <section class="he-sec" id="review" aria-labelledby="rv-h"><h2 class="hub-h" id="rv-h">Review and method</h2><p class="hub-p">${esc(T.review)} <a href="/join/">Join or send a correction</a>.</p><p class="he-meta">${esc(T.method)} Last substantive review: 30 November 2026.</p></section>
+    <section class="he-sec" id="review" aria-labelledby="rv-h"><h2 class="hub-h" id="rv-h">Corrections</h2><p class="hub-p">${esc(T.review)} <a href="/join/">Send a correction</a> · <a href="/corrections/">Corrections</a></p></section>
   </div>`;
   const css = `\n  <link rel="stylesheet" href="/health-equity/he.css?v=${V}"><link rel="stylesheet" href="/${SLUG}/dh.css?v=${V}">`;
   write(SLUG, page(SLUG, `${T.title}: pathways, evidence and what can change`, T.desc, body, css));

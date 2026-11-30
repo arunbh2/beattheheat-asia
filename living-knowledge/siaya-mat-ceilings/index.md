@@ -1,7 +1,7 @@
 ---
 title: "Papyrus reed mat ceilings and white-painted roofs in rural western Kenya: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/siaya-mat-ceilings/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -150,17 +150,7 @@ Common Shade's comparison of the two records' own fields and sources.
 Pilot randomised field study with mixed methods: 40 houses in four arms (cool roof, cross-ventilation, mat ceiling, control), with indoor temperature and humidity logged continuously. Siaya County, rural western Kenya. 40 houses with mud and stick walls and corrugated iron roofs. Fieldwork: As stated in the article. Access: Full text (Europe PMC, open access). Licence: CC BY-NC-ND (as listed by Europe PMC). Funding: See the article. Limits: A pilot with ten houses per arm in one county; indoor heat, not people's heat strain or illness.
 [Open the source](https://doi.org/10.1038/s41591-025-04104-9) Other copies of the same study: https://pmc.ncbi.nlm.nih.gov/articles/PMC12920145/
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 29 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

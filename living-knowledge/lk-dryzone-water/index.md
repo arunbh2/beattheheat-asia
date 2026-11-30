@@ -1,7 +1,7 @@
 ---
 title: "Drinking water through the working day in Sri Lanka's dry-zone farming villages: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/lk-dryzone-water/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -143,17 +143,7 @@ Cross-sectional survey with urine testing and WBGT readings, in villages grouped
 Field observation and informal conversations with villagers, with village-level comparisons. Rural farming villages in Sri Lanka. Villages in several divisional secretariats. Fieldwork: Not stated as dates in the passages used. Access: Full text (Europe PMC, open access). Licence: CC BY-NC-ND (as listed by Europe PMC). Funding: See the article. Limits: Describes how water sources are used and what limits access; it does not measure heat exposure or water intake.
 [Open the source](https://doi.org/10.1186/s12889-026-28172-9) Other copies of the same study: https://pmc.ncbi.nlm.nih.gov/articles/PMC13520464/
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 29 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

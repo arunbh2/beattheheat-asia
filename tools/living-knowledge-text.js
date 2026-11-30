@@ -8,12 +8,10 @@ module.exports = {
   question: "What would allow a valuable local practice to remain usable as heat intensifies, and who needs to support that?",
   intro: "A searchable repository of documented local, traditional and vernacular practices for living with heat in South and Southeast Asia. Each record says what people do, where it is documented, what kind of evidence exists, where it stops working, and what it takes to keep it usable: authority, money, labour, water, materials and maintenance.",
   limits: [
-    "This is a targeted evidence scan, not a systematic review, and it is not exhaustive. A practice missing here is not a practice that does not exist.",
+    "This collection is not exhaustive. A practice missing here is not a practice that does not exist.",
     "Local coping does not replace safe housing, worker protection, cooling and health care in dangerous heat.",
     "What people describe, what was measured, what a plan says and what Common Shade suggests are labelled separately on every record.",
-    "Reported home remedies are documented with respect and kept out of advice. For heat illness, follow official health guidance and seek care urgently for severe symptoms.",
-    "No community, organisation or expert has reviewed these records yet; each record says so."
-  ],
+    "Reported home remedies are documented with respect and kept out of advice. For heat illness, follow official health guidance and seek care urgently for severe symptoms.",],
   editorial: "Common Shade's suggestion, not a source's recommendation.",
   learn: "Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.",
   access: { some: "Each line comes from one of this record's checked claims. A group not listed here was not described by the sources for this practice; that is not a finding that it can or cannot use it.", none: "The sources for this practice do not describe who can or cannot use it, such as women, older people or households in informal settlements." },

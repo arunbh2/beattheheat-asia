@@ -1,7 +1,7 @@
 ---
 title: "Banco earth roofs in rural Burkina Faso, and the move to metal sheets: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/banco-roofs-burkina/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -151,17 +151,7 @@ Common Shade's comparison of the two records' own fields and sources.
 Qualitative study: four focus groups (two with women, two with men) before a randomised trial of cool roofs. Four villages in the Nouna health and demographic surveillance area, rural Burkina Faso. 48 participants purposively selected; 40 described in the socio-demographic table. Fieldwork: Before a cool roof trial in the Nouna health and demographic surveillance area, as stated in the article. Access: Full text (Europe PMC, open access). Licence: CC BY (as listed by Europe PMC). Funding: See the article. Limits: Views before the cool roofs were installed; most participants had both roof types. Not a measurement of indoor temperature.
 [Open the source](https://doi.org/10.1186/s12889-025-23806-w) Other copies of the same study: https://pmc.ncbi.nlm.nih.gov/articles/PMC12382116/
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 29 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

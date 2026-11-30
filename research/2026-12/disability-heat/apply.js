@@ -23,7 +23,7 @@ fs.writeFileSync(path.join(ROOT, "data", "evidence", "inbox", "2026-12-disabilit
 const lf = path.join(ROOT, "data", "site", "learning.json");
 let T = fs.readFileSync(lf, "utf8"), added = 0;
 const J = o => JSON.stringify(o).replace(/":/g, '": ').replace(/,"/g, ', "').replace(/^\{/, "{ ").replace(/\}$/, " }");
-const STEP = ["q-assisted-access", ["dh-evac-review", "dh-deaf-israel"], "Reviews and interviews describe transport and inaccessible warnings as recurring barriers for disabled people in disasters, and Deaf people relying on family to pass warnings on; none tests accessible warnings with help to travel in heat (disability and heat scan)"];
+const STEP = ["q-assisted-access", ["dh-evac-review", "dh-deaf-israel"], "Reviews and interviews describe transport and inaccessible warnings as recurring barriers for disabled people in disasters, and Deaf people relying on family to pass warnings on; none tests accessible warnings with help to travel in heat"];
 if (STEP[1].every(G.passed) && !T.includes(JSON.stringify(STEP[2]))) {
   const a = T.indexOf(`{ "id": "${STEP[0]}",`), b = T.indexOf('\n  { "id": ', a + 1);
   const q = T.slice(a, b).replace(/("status": )"[a-z]+"/, '$1"advanced"').replace(/("history": \[.*)\]\,/, (m, h) => `${h}, ${J({ date: DATE, status: "advanced", note: STEP[2], records: STEP[1] })}],`);
@@ -39,7 +39,7 @@ const NEW = [
 ];
 for (const q of NEW) {
   if (T.includes(`"id": "${q.id}"`)) continue;
-  const block = `,\n  { "id": "${q.id}", "loop": "${q.loop}", "status": "open",\n    "history": [${J({ date: DATE, status: "open", note: "Opened on the learning agenda (disability and heat scan)" })}],\n    "q": ${JSON.stringify(q.q)},\n    "have": ${JSON.stringify(q.have)},\n    "could": ${JSON.stringify(q.could)}, "scale": ${JSON.stringify(q.scale)} }`;
+  const block = `,\n  { "id": "${q.id}", "loop": "${q.loop}", "status": "open",\n    "history": [${J({ date: DATE, status: "open", note: "Opened on the learning agenda" })}],\n    "q": ${JSON.stringify(q.q)},\n    "have": ${JSON.stringify(q.have)},\n    "could": ${JSON.stringify(q.could)}, "scale": ${JSON.stringify(q.scale)} }`;
   const end = T.lastIndexOf("\n ]"); T = T.slice(0, end) + block + T.slice(end); added++;
 }
 JSON.parse(T); fs.writeFileSync(lf, T);

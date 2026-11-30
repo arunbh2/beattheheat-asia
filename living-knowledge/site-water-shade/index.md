@@ -1,7 +1,7 @@
 ---
 title: "Water on the face and rest in shade on a Gujarat building site: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/site-water-shade/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -149,17 +149,7 @@ Common Shade's comparison of the two records' own fields and sources.
 Cross-sectional survey with anthropometric measurements, four focus groups and heat stress measurements at one construction site. One construction site in Gandhinagar, Gujarat, adjacent to Ahmedabad. 219 workers surveyed; four focus groups. Fieldwork: Summer 2014 and the following winter. Access: Full text (Europe PMC, open access). Licence: CC BY-NC-SA (as listed by Europe PMC). Funding: See the article. Limits: One site; workers' own descriptions of what they do. Measured conditions exceeded recommended limits, so these practices did not make the work safe.
 [Open the source](https://doi.org/10.4103/0019-5278.174002) Other copies of the same study: https://pmc.ncbi.nlm.nih.gov/articles/PMC4765254/
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 28 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

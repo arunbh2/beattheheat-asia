@@ -1,7 +1,7 @@
 ---
 title: "Nubian vault earth-brick houses in the Sahel, modelled in Burkina Faso: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/nubian-vault-burkina/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -141,17 +141,7 @@ Common Shade's comparison of the two records' own fields and sources.
 Dynamic thermal simulation of a Nubian vault building, compared with measured temperature and humidity. Burkina Faso (the authors' institutions are in Ouagadougou). One Nubian vault building. Fieldwork: Measured and simulated indoor temperature and humidity in 2018, as stated in the article. Access: Full text (PDF, publisher). Licence: Not stated; cited, not reproduced. Funding: See the article. Limits: One building, modelled; the comfort finding is the authors' assessment. Not a study of the people who live in such houses.
 [Open the source](https://doi.org/10.17265/1934-8975/2025.03.003)
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 29 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

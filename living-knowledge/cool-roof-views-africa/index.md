@@ -1,7 +1,7 @@
 ---
 title: "White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/cool-roof-views-africa/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -168,17 +168,7 @@ Qualitative study: four focus groups (two with women, two with men) before a ran
 Qualitative pilot study with focus groups and visual aids of cool roofs. Umlazi, a peri-urban area of KwaZulu-Natal, South Africa. Advisory board members of the Umlazi Health and Demographic Surveillance Site. Fieldwork: Focus groups with advisory board members of a health and demographic surveillance site, as stated in the article. Access: Full text (Europe PMC, open access). Licence: CC BY (as listed by Europe PMC). Funding: See the article. Limits: A pilot with community representatives before any roof was painted; it does not measure temperature or health.
 [Open the source](https://doi.org/10.3389/fclim.2026.1873846) Other copies of the same study: https://pmc.ncbi.nlm.nih.gov/articles/PMC13484278/
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 29 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

@@ -1,7 +1,7 @@
 ---
 title: "Wind catchers, courtyards and thick walls in rural Pakistan, and a trial to retrofit homes in Matiari: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/sindh-vernacular-retrofit/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -132,17 +132,7 @@ Common Shade's suggestion, not a source's recommendation.
 Protocol for a cluster randomised controlled trial of structural retrofits with community education. Matiari district, Sindh, Pakistan. Planned. Fieldwork: Planned (a trial protocol). Access: Full text (Europe PMC, open access). Licence: CC BY (as listed by Europe PMC). Funding: See the article. Limits: A protocol: what the trial plans to do, not results. The historical description of vernacular strategies is the authors' summary of other work.
 [Open the source](https://doi.org/10.1136/bmjopen-2026-121448) Other copies of the same study: https://pmc.ncbi.nlm.nih.gov/articles/PMC13536121/
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 29 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

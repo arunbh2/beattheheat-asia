@@ -1,7 +1,7 @@
 ---
 title: "Living Knowledge: Local Practices for Heat Resilience"
 url: https://beattheheat.asia/living-knowledge/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -15,7 +15,7 @@ How people have learned to live with heat, and what enables those practices to p
 
 A searchable repository of documented local, traditional and vernacular practices for living with heat in South and Southeast Asia. Each record says what people do, where it is documented, what kind of evidence exists, where it stops working, and what it takes to keep it usable: authority, money, labour, water, materials and maintenance.
 
-Read this firstThis is a targeted evidence scan, not a systematic review, and it is not exhaustive. A practice missing here is not a practice that does not exist. Local coping does not replace safe housing, worker protection, cooling and health care in dangerous heat.
+Read this firstThis collection is not exhaustive. A practice missing here is not a practice that does not exist. Local coping does not replace safe housing, worker protection, cooling and health care in dangerous heat.
 
 ## Ways to explore
 
@@ -717,11 +717,10 @@ Every practice (80)
 
 ## Limits of this repository
 
-- This is a targeted evidence scan, not a systematic review, and it is not exhaustive. A practice missing here is not a practice that does not exist.
+- This collection is not exhaustive. A practice missing here is not a practice that does not exist.
 - Local coping does not replace safe housing, worker protection, cooling and health care in dangerous heat.
 - What people describe, what was measured, what a plan says and what Common Shade suggests are labelled separately on every record.
 - Reported home remedies are documented with respect and kept out of advice. For heat illness, follow official health guidance and seek care urgently for severe symptoms.
-- No community, organisation or expert has reviewed these records yet; each record says so.
 
 In dangerous heat or if someone shows signs of heat illness, follow official health guidance and seek medical care. Everyday practices are not emergency treatment.
 

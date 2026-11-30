@@ -1,7 +1,7 @@
 ---
 title: "Straw spread on roofs in the slums of Bhubaneswar and Cuttack: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/straw-roofs/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -145,17 +145,7 @@ Common Shade's comparison of the two records' own fields and sources.
 Cross-sectional household survey comparing slum and non-slum areas in randomly selected wards. Bhubaneswar and Cuttack, Odisha, India (the authors place the twin cities about 60 km from the Bay of Bengal). 766 households (1,099 people; 404 in slums, 695 outside). Fieldwork: June to August 2017. Access: Full text (Europe PMC, open access). Licence: CC BY (as listed by Europe PMC). Funding: See the article. Limits: Self-reported practices from one summer; the study does not measure what straw on a roof does to indoor temperature.
 [Open the source](https://doi.org/10.3390/ijerph16245065) Other copies of the same study: https://pmc.ncbi.nlm.nih.gov/articles/PMC6950623/ (found through the PMC search added on the owner's request)
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 28 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

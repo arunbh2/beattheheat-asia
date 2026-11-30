@@ -1,7 +1,7 @@
 ---
 title: "Rest areas, PPE off at breaks and ice slurry for hospital workers in Singapore: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/sg-rest-ice-ppe/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -123,17 +123,7 @@ Common Shade's suggestion, not a source's recommendation.
 Cross-sectional survey with WBGT, and a before-and-after comfort rating with ice slurry in Singapore. Hospitals in southern India and a hospital emergency department in Singapore. 165 health workers (110 in India, 55 in Singapore); 37 in the ice slurry test. Fieldwork: May and June 2020. Access: Full text (Europe PMC, open access). Licence: CC BY (as listed by Europe PMC). Funding: See the article. Limits: Health workers in PPE during the pandemic; comfort ratings only, no core temperature in the ice slurry test.
 [Open the source](https://doi.org/10.3390/ijerph17218100) Other copies of the same study: https://pmc.ncbi.nlm.nih.gov/articles/PMC7663197/
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 29 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

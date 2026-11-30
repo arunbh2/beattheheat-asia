@@ -1,7 +1,7 @@
 ---
 title: "River-breeze alleys and old houses in Hoi An: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/hoian-alleys-houses/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -140,17 +140,7 @@ Common Shade's comparison of the two records' own fields and sources.
 In-situ survey, indoor temperature sensors in four houses, and map analysis. Hoi An old town and its buffer zone, central Viet Nam. Four houses (two vernacular houses in the old town, two modern terraced houses). Fieldwork: One month of indoor temperature measurement. Access: Full text (PDF, open access). Licence: CC BY (as stated in the PDF). Funding: See the article. Limits: Four houses over one month; differences in trees and street width make cause hard to separate.
 [Open the source](https://doi.org/10.25034/ijcua.2021.v5n2-4)
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 29 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

@@ -25,10 +25,10 @@ fs.writeFileSync(inbox, JSON.stringify({ week: "2026-12-pmc-frontiers", note: "S
 
 // learning agenda: what this scan moves, never answers
 const STEPS = [
-  ["q-clinic-load", "advanced", ["pf-heat-ed-karachi", "pf-cccp-ap"], "Training studies in Karachi emergency departments and an Andhra Pradesh district found staff recognised heat illness more often afterwards; neither measured fewer severe cases (PMC and Frontiers scan)"],
-  ["q-kidney-persist", "advanced", ["pf-thai-kidney", "pf-ckdu-against"], "A Thai cohort linked prolonged self-reported heat at work with later kidney disease in men, while a review argues the case for heat as a cause is still thin; the question stays open (PMC and Frontiers scan)"],
-  ["q-pregnancy-heat", "advanced", ["pf-thatta-nutrition"], "In Thatta, Pakistan, heat-linked growth restriction was partly weaker among women given nutrition supplements before pregnancy, a first sign that nutrition can be part of protection (PMC and Frontiers scan)"],
-  ["q-heat-ipv", "advanced", ["pf-ipv-drought-heat"], "Across 42 low- and middle-income countries, drought and extreme heat were associated with more reported partner violence; why, and what lowers it, is still untested (PMC and Frontiers scan)"],
+  ["q-clinic-load", "advanced", ["pf-heat-ed-karachi", "pf-cccp-ap"], "Training studies in Karachi emergency departments and an Andhra Pradesh district found staff recognised heat illness more often afterwards; neither measured fewer severe cases"],
+  ["q-kidney-persist", "advanced", ["pf-thai-kidney", "pf-ckdu-against"], "A Thai cohort linked prolonged self-reported heat at work with later kidney disease in men, while a review argues the case for heat as a cause is still thin; the question stays open"],
+  ["q-pregnancy-heat", "advanced", ["pf-thatta-nutrition"], "In Thatta, Pakistan, heat-linked growth restriction was partly weaker among women given nutrition supplements before pregnancy, a first sign that nutrition can be part of protection"],
+  ["q-heat-ipv", "advanced", ["pf-ipv-drought-heat"], "Across 42 low- and middle-income countries, drought and extreme heat were associated with more reported partner violence; why, and what lowers it, is still untested"],
 ];
 const UNDER = [["q-cooling-package", "pf-shapes-protocol", "A cluster randomised trial in urban Pakistan (SHAPES) is testing education with reflective paint, shade, ventilation and power against heat illness and indoor heat; results are not yet published."]];
 // learning.json is hand-formatted (one line per field): edit it as text so the rest of the file stays as it is

@@ -1,7 +1,7 @@
 ---
 title: "Hosing and sprinkling dairy buffaloes in Punjab's summers, as wallowing ponds disappear: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/buffalo-sprinkling/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -143,17 +143,7 @@ Common Shade's comparison of the two records' own fields and sources.
 Randomised trial of three cooling routines (handheld hose twice daily, sprinklers three or five times daily). Livestock Experiment Station, Haroonabad, Punjab, Pakistan. 18 Nili Ravi dairy buffaloes. Fieldwork: June and July 2022. Access: Full text (Europe PMC, open access). Licence: CC BY (as listed by Europe PMC). Funding: See the article. Limits: Animals only, at one research station; says nothing about the people who tend them. Costs of sprinklers were not measured.
 [Open the source](https://doi.org/10.3390/ani13213315) Other copies of the same study: https://pmc.ncbi.nlm.nih.gov/articles/PMC10649221/
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 29 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

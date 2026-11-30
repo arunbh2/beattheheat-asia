@@ -1,7 +1,7 @@
 ---
 title: "India heat action plan archive"
 url: https://beattheheat.asia/resources/heat-action-plans/india/
-updated: 2026-11-27
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -3344,7 +3344,7 @@ Monitoring and accountability | Explicitp. 32 | Not assessed | Explicitp. 5 | Ex
 - **Budget or financing provisions:** Partial provision or general mention✓ Mention✓ Concrete action– Named responsible body✓ Resources– MonitoringThe average (77%) electricity bill in the sample survey is observed to be ranging from Rs. 100 to Rs. 500. page 108; also mentioned on pages 7, 8, 54, 62, 115, 120
 - **Monitoring and accountability:** Explicit provision found✓ Mention✓ Concrete action✓ Named responsible body– Resources✓ Monitoringby giving adequate and emergency medical care. This would require continuous planning, coordination, capacity building, monitoring, appraising, and acting in accordance with the laid down procedures along with collaborative efforts … page 33; also mentioned on pages 14, 30, 34, 35, 37, 40
 
-The same records as data: [hap-equity-review.json](https://beattheheat.asia/data/site/hap-equity-review.json). Method and code: research/2026-11/health-equity/hap-review.js. To correct a finding, an editor checks the page, edits the reviewed status in that file with a note, and records it on [Corrections](https://beattheheat.asia/corrections/); a new edition of a plan gets its own review, never a copy of the old one.
+The same records as data: [hap-equity-review.json](https://beattheheat.asia/data/site/hap-equity-review.json). Something wrong? [Corrections](https://beattheheat.asia/corrections/).
 
 ## How it was checked
 

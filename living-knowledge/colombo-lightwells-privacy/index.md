@@ -1,7 +1,7 @@
 ---
 title: "Light wells and open windows in Colombo's low-income high-rises, closed for privacy: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/colombo-lightwells-privacy/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -141,17 +141,7 @@ Common Shade's comparison of the two records' own fields and sources.
 Case study: pilot survey, interviews and observation in one low-income high-rise block. A 14-storey low-income high-rise housing block built under Colombo's urban regeneration projects, Sri Lanka. 150 in a pilot survey; 57 interviewed. Fieldwork: Not stated as dates in the passages used. Access: Author's accepted manuscript (Kent Academic Repository, PDF). Licence: Not stated (the repository lists the licence as unspecified); cited, not reproduced. Funding: See the article. Limits: One block; adaptations described and observed, not measured for temperature. Access to homes for photographs was limited.
 [Open the source](https://doi.org/10.31705/WCS.2024.22) Other copies of the same study: https://kar.kent.ac.uk/110118/
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 29 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

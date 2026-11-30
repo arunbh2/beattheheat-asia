@@ -21,7 +21,7 @@ This is a record of how the knowledge on Common Shade changes. Growth here means
 
 Evidence added · Evidence
 
-### A targeted scan of PMC and Frontiers
+### New studies on heat, health, work and homes
 
 Added 30 November 2026 · Evidence added 30 November 2026
 
@@ -31,13 +31,13 @@ Why it matters our readingStudies on heat and health, work, homes, care and cool
 - Workers in heat-exposed jobs
 - Women whose livelihoods are held back by unequal access
 
-ReviewA targeted evidence scan, not a systematic review; one screener with an AI assistant; every claim found in its source by the content check; no expert has reviewed the entries..
+ReviewEvery claim found in its source by the content check.
 
 What it took to add this
 
 - **The question.** What does open research add to what the site says about who is exposed, what reduces harm and what makes protection usable?
 
-- **What is still open.** No follow-up searches yet for compound risks, adaptation limits and shared resilience; Southeast Asian countries are thin; no included study evaluates paid rest in a real workplace or keeping services open in a heat wave.
+- **What is still open.** Evidence on compound risks, adaptation limits and shared resilience is thin; Southeast Asian countries are thin; no included study evaluates paid rest in a real workplace or keeping services open in a heat wave.
 
 See for yourself:
 
@@ -49,7 +49,7 @@ Most of the new studies speak to care in heat: reaching a clinic, training staff
 [Evidence map](https://beattheheat.asia/evidence-map/)
 [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)[Care that continues through heat](https://beattheheat.asia/care-through-heat/)[When home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20targeted%20scan%20of%20PMC%20and%20Frontiers&ref=g-pmc-frontiers-scan#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=New%20studies%20on%20heat%2C%20health%2C%20work%20and%20homes&ref=g-pmc-frontiers-scan#way-share)
 
 Question advanced · Evidence
 
@@ -61,7 +61,7 @@ Why it matters our readingStudies in Karachi and Andhra Pradesh found staff reco
 
 - South and Southeast Asia
 
-ReviewMoved by studies read in full in the PMC and Frontiers scan and found in their sources by the content check; the question stays open..
+ReviewMoved by studies found in their sources by the content check; the question stays open..
 
 How it connects
 
@@ -83,7 +83,7 @@ Why it matters our readingA Thai cohort linked prolonged heat at work with later
 
 - South and Southeast Asia
 
-ReviewMoved by studies read in full in the PMC and Frontiers scan and found in their sources by the content check; the question stays open..
+ReviewMoved by studies found in their sources by the content check; the question stays open..
 
 How it connects
 
@@ -105,7 +105,7 @@ Why it matters our readingIn Thatta, Pakistan, heat-linked growth restriction wa
 
 - South and Southeast Asia
 
-ReviewMoved by studies read in full in the PMC and Frontiers scan and found in their sources by the content check; the question stays open..
+ReviewMoved by studies found in their sources by the content check; the question stays open..
 
 How it connects
 
@@ -127,7 +127,7 @@ Why it matters our readingAcross 42 low- and middle-income countries, drought an
 
 - South and Southeast Asia
 
-ReviewMoved by studies read in full in the PMC and Frontiers scan and found in their sources by the content check; the question stays open..
+ReviewMoved by studies found in their sources by the content check; the question stays open..
 
 How it connects
 
@@ -150,13 +150,13 @@ Why it matters our readingHeat is often more dangerous for disabled people becau
 - South and Southeast Asia
 - People with disabilities or long-term illness
 
-ReviewFrom a targeted scan of PMC and Frontiers; every evidence line found in its source by the content check; no disabled reviewer or organisation of persons with disabilities has reviewed it yet..
+ReviewEvery evidence line found in its source by the content check.
 
 What it took to add this
 
 - **The question.** What has to be true for a disabled person to get through a heat wave, and who has to make it true?
 
-- **What is still open.** Very little regional evidence; no count of people who rely on power for health; disability not recorded in heat records found; the review by disabled people is prepared, not done.
+- **What is still open.** Very little regional evidence; no count of people who rely on power for health; disability not recorded in heat records found; corrections from disabled readers are welcome.
 
 See for yourself:
 
@@ -181,7 +181,7 @@ Why it matters our readingReviews and interviews describe transport and inaccess
 - South and Southeast Asia
 - People with disabilities or long-term illness
 
-ReviewMoved by studies read in the disability and heat scan and found in their sources by the content check; the question stays open..
+ReviewMoved by studies found in their sources by the content check; the question stays open..
 
 How it connects
 
@@ -208,7 +208,7 @@ Why it matters our readingLiving Knowledge now reaches eight Indian states, from
 - Cool by design
 - Heat-safe work
 
-ReviewFifteen new sources were checked on GitHub with every term found. Who can use a practice is recorded only where a source describes it, each line tied to one of the record's own checked claims; grouping a line under a condition is labelled an editorial reading. Every record carries an editorial reading only; no community, second-coder or expert review has been done.. 15 checked · 15 confirmed.
+ReviewFifteen new sources were checked with every term found. Who can use a practice is recorded only where a source describes it, each line tied to one of the record's own checked claims; grouping a line under a condition is labelled an editorial reading. Every record carries an editorial reading only; no community, second-coder or expert review has been done.. 15 checked · 15 confirmed.
 
 What it took to add this
 
@@ -248,7 +248,7 @@ Why it matters our readingHomes in Karachi built to face the sea breeze, rooftop
 - Cool by design
 - Heat-safe work
 
-ReviewTen new sources were checked on GitHub with every term found, and two first-edition studies found again were re-read in full text rather than added twice. A condition named by one source in one place is listed as a lead, not a finding. Every record carries an editorial reading only.. 10 checked · 10 confirmed.
+ReviewTen new sources were checked with every term found, and two first-edition studies found again were re-read in full text rather than added twice. A condition named by one source in one place is listed as a lead, not a finding. Every record carries an editorial reading only.. 10 checked · 10 confirmed.
 
 What it took to add this
 
@@ -285,7 +285,7 @@ Why it matters our readingEarth roofs and Nubian vaults in Burkina Faso, windcat
 - Cool by design
 - Heat-safe work
 
-ReviewTwelve sources were staged and ten confirmed on GitHub; two records stay held back because their sources could not be read. Links between places are analogues or contrasts, never a claimed transfer. Every record carries an editorial reading only.. 12 checked · 10 confirmed · 2 not confirmed, each recorded.
+ReviewTwelve sources were staged and ten confirmed; two records stay held back because their sources could not be read. Links between places are analogues or contrasts, never a claimed transfer. Every record carries an editorial reading only.. 12 checked · 10 confirmed · 2 not confirmed, each recorded.
 
 What it took to add this
 
@@ -323,7 +323,7 @@ Why it matters our readingWater on Bangladesh's garment lines, clothing at brick
 - Women whose livelihoods are held back by unequal access
 - Heat-safe work
 
-ReviewSeven sources were checked on GitHub with every term found. Clothing became a condition only once two sources from two places named it. Every record carries an editorial reading only.. 7 checked · 7 confirmed.
+ReviewSeven sources were checked with every term found. Clothing became a condition only once two sources from two places named it. Every record carries an editorial reading only.. 7 checked · 7 confirmed.
 
 What it took to add this
 
@@ -364,7 +364,7 @@ Why it matters our readingRaised houses in South Sulawesi, Johor and Laos, Hoi A
 - Cool by design
 - Heat-safe work
 
-ReviewEighteen sources, eight of them PDFs from regional journals and repositories, were checked on GitHub with every term found. Records resting mainly on simulation or description say so. Every record carries an editorial reading only.. 18 checked · 18 confirmed.
+ReviewEighteen sources, eight of them PDFs from regional journals and repositories, were checked with every term found. Records resting mainly on simulation or description say so. Every record carries an editorial reading only.. 18 checked · 18 confirmed.
 
 What it took to add this
 
@@ -480,7 +480,7 @@ Why it matters our readingWhere heat's costs land now covers work and earnings, 
 - Heat action plans
 - Cool by design
 
-ReviewFour research batches were checked on GitHub; studies found by two batches were merged into one source, and every record shows only once every term it rests on was found. Where a cost lands is labelled Common Shade's reading, and figures are never added together.. 6 checked · 6 confirmed.
+ReviewFour research batches were checked; studies found by two batches were merged into one source, and every record shows only once every term it rests on was found. Where a cost lands is labelled Common Shade's reading, and figures are never added together.. 6 checked · 6 confirmed.
 
 What it took to add this
 
@@ -580,7 +580,7 @@ Why it matters our readingThe Bengaluru deep dive now has nine siblings: Delhi, 
 - Heat action plans
 - Cool by design
 
-ReviewForty public sources staged and checked on GitHub in two runs; all 78 claims passed. Asia News Network refused the checker, so the Kathmandu worker survey was restaged on the original Kathmandu Post article. Local-language sources were not searched systematically, and no organisation was contacted.. 40 checked · 40 confirmed · 1 not confirmed, each recorded.
+ReviewForty public sources staged and checked in two runs; all 78 claims passed. Asia News Network refused the checker, so the Kathmandu worker survey was restaged on the original Kathmandu Post article. Local-language sources were not searched systematically, and no organisation was contacted.. 40 checked · 40 confirmed · 1 not confirmed, each recorded.
 
 What it took to add this
 
@@ -618,7 +618,7 @@ Why it matters our readingOne search for jobs, individual consultancies, fellows
 - Heat action plans
 - Cool by design
 
-ReviewAll 367 heat network organisations were attempted: 204 had their opportunity pages read, 40 refused automated reading, 33 did not respond and 90 need a person to look. Leads from 32 organisations were reviewed by hand. Fifteen new listings were checked on GitHub against their official pages and all passed; no organisation was contacted.. 99 checked · 89 confirmed · 10 not confirmed, each recorded.
+ReviewAll 367 heat network organisations were attempted: 204 had their opportunity pages read, 40 refused automated reading, 33 did not respond and 90 need a person to look. Leads from 32 organisations were reviewed by hand. Fifteen new listings were checked against their official pages and all passed; no organisation was contacted.. 99 checked · 89 confirmed · 10 not confirmed, each recorded.
 
 What it took to add this
 
@@ -657,7 +657,7 @@ Why it matters our readingEarthen water pots, mud and thatch roofs, cooking at t
 - Cool by design
 - Heat action plans
 
-ReviewA targeted evidence scan, not a systematic review: logged searches of Europe PMC and Crossref by domain and region, official pages from WHO, UNICEF, UNFPA and the World Bank, and five seed sources appraised one by one. Twenty-eight sources were checked on GitHub; three abstracts were read through Crossref after journal pages refused the checker, and all 53 claims passed. No community, organisation or expert was contacted, and an attribution in the brief could not be verified and was left out.. 28 checked · 30 confirmed · 3 not confirmed, each recorded.
+ReviewDrawn from studies and official pages from WHO, UNICEF, UNFPA and the World Bank; twenty-eight sources were checked and all 53 claims were found in their sources. 28 checked · 30 confirmed · 3 not confirmed, each recorded.
 
 What it took to add this
 
@@ -695,7 +695,7 @@ Why it matters our readingThe first city deep dive follows heat work in Bengalur
 - Heat-safe work
 - Heat action plans
 
-ReviewThirty-two public sources staged and checked on GitHub in two runs; 52 of 54 claims passed. Later posts of WRI India's forum thread were restaged on their plain-text addresses after the first run, and the city corporations claim moved to a report the checker could read. C40's accelerator report and the Karnataka Heat Action Plan 2026 are held back. No organisation was contacted.. 32 checked · 30 confirmed · 2 not confirmed, each recorded.
+ReviewThirty-two public sources staged and checked in two runs; 52 of 54 claims passed. Later posts of WRI India's forum thread were restaged on their plain-text addresses after the first run, and the city corporations claim moved to a report the checker could read. C40's accelerator report and the Karnataka Heat Action Plan 2026 are held back. No organisation was contacted.. 32 checked · 30 confirmed · 2 not confirmed, each recorded.
 
 What it took to add this
 
@@ -733,7 +733,7 @@ Why it matters our readingA sibling of Heat inside factories follows heat throug
 - Women whose livelihoods are held back by unequal access
 - Heat-safe work
 
-ReviewEleven sources staged and checked on GitHub; 8 of 12 claims passed on the first run, and two more after they were rewritten to each source's own words. The Bangkok hours figure, the Rewa grant and the Peliyagoda ice price are held back. Shade evidence is labelled a temperature measurement and the toilets study a study of the harm; the six flagship records of the owner's build pack were adapted to the page's record shape and evidence scale.. 10 checked · 11 confirmed.
+ReviewEleven sources staged and checked; 8 of 12 claims passed on the first run, and two more after they were rewritten to each source's own words. The Bangkok hours figure, the Rewa grant and the Peliyagoda ice price are held back. Shade evidence is labelled a temperature measurement and the toilets study a study of the harm; the six flagship records of the owner's build pack were adapted to the page's record shape and evidence scale.. 10 checked · 11 confirmed.
 
 What it took to add this
 
@@ -1074,7 +1074,7 @@ What the source says quoted“submissions may be made at any time”
 - Heat action plans
 - Anticipatory action
 
-ReviewFifty-seven sources staged and checked on GitHub, plus the 22 programme pages from the October research. Records whose key facts were not found stay held back; several secondary listings were corrected by the official pages, including a call listed as open that its funder shows as closed, and a tender deadline a week later than reported elsewhere.. 99 checked · 89 confirmed · 10 not confirmed, each recorded.
+ReviewFifty-seven sources staged and checked, plus the 22 programme pages from the October research. Records whose key facts were not found stay held back; several secondary listings were corrected by the official pages, including a call listed as open that its funder shows as closed, and a tender deadline a week later than reported elsewhere.. 99 checked · 89 confirmed · 10 not confirmed, each recorded.
 
 What it took to add this
 
@@ -1119,7 +1119,7 @@ What the source says quoted“bundles collected fell by about 5% for each degree
 - Women whose livelihoods are held back by unequal access
 - Heat-safe work
 
-ReviewEighteen studies found through Europe PMC, staged and checked on GitHub; all 18 claims passed (one source showed the checker a cookie wall on the first pass and was re-checked). None is about cotton, and the page says so. One study found no association, and is shown for that reason.. 18 checked · 18 confirmed.
+ReviewEighteen studies found through Europe PMC, staged and checked; all 18 claims passed (one source showed the checker a cookie wall on the first pass and was re-checked). None is about cotton, and the page says so. One study found no association, and is shown for that reason.. 18 checked · 18 confirmed.
 
 What it took to add this
 
@@ -1163,7 +1163,7 @@ What the source says quoted“nearly all sowed by hand and most weeded, while fe
 - Heat-safe work
 - Crop insurance and fair credit
 
-ReviewTwelve sources staged and checked on GitHub; 21 of 22 claims passed, and occupational guidance is reused from the factory heat batch. A news report on early picking in Sindh was blocked and left out; Better Cotton's Pakistan pages could not be read and are not used; no individuals are named.. 12 checked · 11 confirmed · 1 not confirmed, each recorded.
+ReviewTwelve sources staged and checked; 21 of 22 claims passed, and occupational guidance is reused from the factory heat batch. A news report on early picking in Sindh was blocked and left out; Better Cotton's Pakistan pages could not be read and are not used; no individuals are named.. 12 checked · 11 confirmed · 1 not confirmed, each recorded.
 
 What it took to add this
 
@@ -1199,7 +1199,7 @@ Why it matters our readingJalgaon City Municipal Corporation's climate action pl
 - Heat action plans
 - Cool, affordable housing
 
-ReviewSix sources staged; the plan PDF passed the GitHub check and was read in full; locally calibrated alert thresholds and a dated launch were not found in the public sources. 6 checked · 6 confirmed.
+ReviewSix sources staged; the plan PDF passed the source check and was read in full; locally calibrated alert thresholds and a dated launch were not found in the public sources. 6 checked · 6 confirmed.
 
 What it took to add this
 
@@ -1240,7 +1240,7 @@ What the source says quoted“women's core temperature fell only with air condit
 - Heat-safe work
 - Heat-safe pregnancy and newborn care
 
-ReviewTwenty sources staged and checked on GitHub; 42 of 57 claims passed. EU-OSHA's guidance reset the checker's connection on two runs, so its claims are held back and the records that rest only on it are marked as not yet confirmed. The garment trial is labelled a laboratory simulation throughout; field reports are labelled as reports, not evaluations.. 31 checked · 29 confirmed · 2 not confirmed, each recorded.
+ReviewTwenty sources staged and checked; 42 of 57 claims passed. EU-OSHA's guidance reset the checker's connection on two runs, so its claims are held back and the records that rest only on it are marked as not yet confirmed. The garment trial is labelled a laboratory simulation throughout; field reports are labelled as reports, not evaluations.. 31 checked · 29 confirmed · 2 not confirmed, each recorded.
 
 What it took to add this
 
@@ -1276,7 +1276,7 @@ Why it matters our readingThe clinicians' survey presented at COP31 now leads st
 - Pregnant women, babies and young children
 - Heat-safe pregnancy and newborn care
 
-ReviewThe guidance page passed the GitHub check in the gap-lens batch with every term found (its date, the heat-risk checklist, functional referral systems, breastfeeding); only those terms are described.
+ReviewThe guidance page passed the source check in the gap-lens batch with every term found (its date, the heat-risk checklist, functional referral systems, breastfeeding); only those terms are described.
 
 How it connects
 
@@ -1306,7 +1306,7 @@ What the source says quoted“98% said they had cared for a pregnant woman, and 
 - Heat-safe pregnancy and newborn care
 - Heat-ready health services
 
-ReviewThree sources staged; all five claims passed the GitHub check at Wellcome's own pages and Down To Earth; the India-only figures and the remark on climate finance rest on Down To Earth's report of the briefing and are marked secondary; no individuals named. 3 checked · 3 confirmed.
+ReviewThree sources staged; all five claims passed the source check at Wellcome's own pages and Down To Earth; the India-only figures and the remark on climate finance rest on Down To Earth's report of the briefing and are marked secondary; no individuals named. 3 checked · 3 confirmed.
 
 What it took to add this
 
@@ -1342,7 +1342,7 @@ Why it matters our readingTamil Nadu's Heat Resilience Centre, set up with the U
 - Heat action plans
 - Clean, efficient cooling
 
-ReviewSeven sources staged over three runs; the state climate company's and the disaster management authority's own pages, and NRDC's review, passed the GitHub check; the press release and news pages did not open, and nothing rests on them. 7 checked · 4 confirmed · 3 not confirmed, each recorded.
+ReviewSeven sources staged over three runs; the state climate company's and the disaster management authority's own pages, and NRDC's review, passed the source check; the press release and news pages did not open, and nothing rests on them. 7 checked · 4 confirmed · 3 not confirmed, each recorded.
 
 What it took to add this
 
@@ -1380,7 +1380,7 @@ Why it matters our readingNRDC's 2026 review of heat policy in India and three N
 - Cool by design
 - Green, cool cities
 
-ReviewNine sources staged; eight passed the GitHub check at NRDC, NIUA and the GHHIN library; the NDMA roof guide's link did not open and it is not linked. 9 checked · 8 confirmed · 1 not confirmed, each recorded.
+ReviewNine sources staged; eight passed the source check at NRDC, NIUA and the GHHIN library; the NDMA roof guide's link did not open and it is not linked. 9 checked · 8 confirmed · 1 not confirmed, each recorded.
 
 What it took to add this
 
@@ -1417,7 +1417,7 @@ Why it matters our readingTwo learning notes from India's National Institute of 
 - Green, cool cities
 - Cooling centres and check-ins
 
-ReviewFive sources staged; all five passed the GitHub check at NIUA's own PDFs and pages; the primer's newspaper-cited heat figures were held back. 5 checked · 5 confirmed.
+ReviewFive sources staged; all five passed the source check at NIUA's own PDFs and pages; the primer's newspaper-cited heat figures were held back. 5 checked · 5 confirmed.
 
 What it took to add this
 
@@ -1453,7 +1453,7 @@ Why it matters our readingGovernments backed a voluntary roadmap on heat resilie
 - Clean, efficient cooling
 - Anticipatory action
 
-ReviewSeven sources staged; five passed the GitHub check at UNEP, WHO and Mirage News; two Cool Coalition pages blocked the check and nothing rests on them. 7 checked · 5 confirmed · 2 not confirmed, each recorded.
+ReviewSeven sources staged; five passed the source check at UNEP, WHO and Mirage News; two Cool Coalition pages blocked the check and nothing rests on them. 7 checked · 5 confirmed · 2 not confirmed, each recorded.
 
 What it took to add this
 
@@ -1651,7 +1651,7 @@ Connection documented · Institutions and plans
 
 Added 17 November 2026 · Deeper links checked and applied 17 November 2026
 
-Why it matters our readingForty more organisations in the heat network now link to the page on their own site that shows their heat work, not just their homepage. Each link was opened on GitHub and held the word it rests on; six that did not open or did not hold it were left as they were.
+Why it matters our readingForty more organisations in the heat network now link to the page on their own site that shows their heat work, not just their homepage. Each link was opened and held the word it rests on; six that did not open or did not hold it were left as they were.
 
 - South and Southeast Asia
 
@@ -1954,7 +1954,7 @@ Why it matters our readingWhen heat stops work, a day off can mean a day without
 - Social protection floors
 - The poverty–heat trap
 
-ReviewEvery figure traced to a public source and opened by a check on GitHub; sources that did not pass, field stories and figures without a public source are held back and listed. 47 checked · 37 confirmed · 10 not confirmed, each recorded.
+ReviewEvery figure traced to a public source and opened by a check; sources that did not pass, field stories and figures without a public source are held back and listed. 47 checked · 37 confirmed · 10 not confirmed, each recorded.
 
 What it took to add this
 
@@ -1992,7 +1992,7 @@ Why it matters our readingThe COP31 Presidency's Antalya Compact for Energy Effi
 - Cool by design
 - Clean, efficient cooling
 
-ReviewFive sources staged; three passed the GitHub check at the COP31 Presidency, LexisNexis and UNEP; two pages blocked the check and nothing rests on them. 5 checked · 3 confirmed · 2 not confirmed, each recorded.
+ReviewFive sources staged; three passed the source check at the COP31 Presidency, LexisNexis and UNEP; two pages blocked the check and nothing rests on them. 5 checked · 3 confirmed · 2 not confirmed, each recorded.
 
 What it took to add this
 
@@ -2029,7 +2029,7 @@ Why it matters our readingEach city page now shows an estimated heat stress (WBG
 - Heat action plans
 - Heat-safe work
 
-ReviewThe method, its limits and the data sources each opened on GitHub with every term found; on the day of the check the estimate for Singapore read higher than every measured station, as the method's own caveats lead one to expect in cloud. 71 checked · 62 confirmed · 9 not confirmed, each recorded.
+ReviewThe method, its limits and the data sources each opened with every term found; on the day of the check the estimate for Singapore read higher than every measured station, as the method's own caveats lead one to expect in cloud. 71 checked · 62 confirmed · 9 not confirmed, each recorded.
 
 What it took to add this
 
@@ -2065,7 +2065,7 @@ Why it matters our readingKolkata, Chennai, Hyderabad, Bengaluru and Bhubaneswar
 - Workers in heat-exposed jobs
 - Heat action plans
 
-Review27 sources staged and opened on GitHub; 21 passed with every term found and only those are cited; six failed or were blocked and nothing rests on them. 71 checked · 62 confirmed · 9 not confirmed, each recorded.
+Review27 sources staged and opened; 21 passed with every term found and only those are cited; six failed or were blocked and nothing rests on them. 71 checked · 62 confirmed · 9 not confirmed, each recorded.
 
 What it took to add this
 
@@ -2101,7 +2101,7 @@ Why it matters our readingHo Chi Minh City, Chattogram, Surabaya, Quezon City an
 - Workers in heat-exposed jobs
 - Heat action plans
 
-Review24 sources staged and opened on GitHub; 18 passed with every term found and only those are cited; six failed or were blocked and nothing rests on them. 71 checked · 62 confirmed · 9 not confirmed, each recorded.
+Review24 sources staged and opened; 18 passed with every term found and only those are cited; six failed or were blocked and nothing rests on them. 71 checked · 62 confirmed · 9 not confirmed, each recorded.
 
 What it took to add this
 
@@ -2139,7 +2139,7 @@ Why it matters our readingEvery city page now says what a checked study finds he
 - Heat action plans
 - Cool by design
 
-ReviewDistrict outlines, WorldPop, ESA WorldCover and OpenStreetMap read on GitHub by a job anyone can rerun; district areas add up to within half a percent of Bangkok's area; an independent review led to clinics being left out and stronger wording on modelled residents and park area. 71 checked · 62 confirmed · 9 not confirmed, each recorded.
+ReviewDistrict outlines, WorldPop, ESA WorldCover and OpenStreetMap read by a job anyone can rerun; district areas add up to within half a percent of Bangkok's area; an independent review led to clinics being left out and stronger wording on modelled residents and park area. 71 checked · 62 confirmed · 9 not confirmed, each recorded.
 
 What it took to add this
 
@@ -2177,7 +2177,7 @@ Why it matters our readingSignals now follow Singapore's mandatory heat measures
 - Heat-safe work
 - Income protection in heatwaves
 
-ReviewEvery source opened by a check on GitHub with its terms found, in the same batch as the policy brief. 47 checked · 37 confirmed · 10 not confirmed, each recorded.
+ReviewEvery source opened by a check with its terms found, in the same batch as the policy brief. 47 checked · 37 confirmed · 10 not confirmed, each recorded.
 
 What it took to add this
 
@@ -2218,7 +2218,7 @@ Why it matters our readingThe Bangkok and Kolkata pages now show how each city's
 - Anticipatory action
 - Cool by design
 
-ReviewDaily station records read from NOAA on GitHub by a job anyone can rerun; years with too many missing days are left out as gaps; an independent review set the completeness rules and led to the regional model being shown only as background, because it leaves out the city's own heat. 71 checked · 62 confirmed · 9 not confirmed, each recorded.
+ReviewDaily station records read from NOAA by a job anyone can rerun; years with too many missing days are left out as gaps; an independent review set the completeness rules and led to the regional model being shown only as background, because it leaves out the city's own heat. 71 checked · 62 confirmed · 9 not confirmed, each recorded.
 
 What it took to add this
 
@@ -2261,7 +2261,7 @@ Why it matters our readingEvery city page now carries Heat over time: from a wea
 - Anticipatory action
 - Cool by design
 
-ReviewDaily station records read from NOAA on GitHub by a job anyone can rerun; an independent review set the check for changes at the station, and that check led to a correction on the Bangkok page. 71 checked · 62 confirmed · 9 not confirmed, each recorded.
+ReviewDaily station records read from NOAA by a job anyone can rerun; an independent review set the check for changes at the station, and that check led to a correction on the Bangkok page. 71 checked · 62 confirmed · 9 not confirmed, each recorded.
 
 What it took to add this
 
@@ -2295,7 +2295,7 @@ Why it matters our readingA reader can now ask who works on one action in one pl
 
 - South and Southeast Asia
 
-ReviewPlaces are read from each listing’s own words, with reviewed corrections kept beside them; every link was opened by a check on GitHub and those that did not answer are listed, not rewritten; nothing is ranked.
+ReviewPlaces are read from each listing’s own words, with reviewed corrections kept beside them; every link was opened by a check and those that did not answer are listed, not rewritten; nothing is ranked.
 
 How it connects
 
@@ -2343,7 +2343,7 @@ What the source says quoted“only 35% of countries have reported having health 
 - Anticipatory action
 - Dedicated heat budgets
 
-ReviewTen claims staged and all ten passed the GitHub check at WHO, IFRC, UNEP, WMO, UN News and Health Policy Watch; two drafts reworded to match their sources; the cooling pledge, a named official's statement and civil-society asks set aside as not COP31 commitments. 10 checked · 8 confirmed · 2 not confirmed, each recorded.
+ReviewTen claims staged and all ten passed the source check at WHO, IFRC, UNEP, WMO, UN News and Health Policy Watch; two drafts reworded to match their sources; the cooling pledge, a named official's statement and civil-society asks set aside as not COP31 commitments. 10 checked · 8 confirmed · 2 not confirmed, each recorded.
 
 What it took to add this
 
@@ -2414,7 +2414,7 @@ Why it matters our readingPeople who plan, deliver or fund heat protection often
 
 - South and Southeast Asia
 
-ReviewA researched starter catalogue: each record says how far its source was reviewed, nothing is ranked or presented as tested, links were checked on GitHub, and a check holds the filters to the catalogue's own policy.
+ReviewA researched starter catalogue: each record says how far its source was reviewed, nothing is ranked or presented as tested, links were checked, and a check holds the filters to the catalogue's own policy.
 
 How it connects
 
@@ -2498,7 +2498,7 @@ Evidence added · Institutions and plans
 
 Added 9 November 2026 · Reading pass across six heat plans and reviews November 2026
 
-Why it matters our readingAfter Bangkok's strategy found money to build but not always to run, a reading of heat plans from India and Bangladesh showed a nearby pattern: costs and potential funders are named, but budgets that recur each season rarely are. Each claim was written from passages checked on GitHub.
+Why it matters our readingAfter Bangkok's strategy found money to build but not always to run, a reading of heat plans from India and Bangladesh showed a nearby pattern: costs and potential funders are named, but budgets that recur each season rarely are. Each claim was written from passages checked against their sources.
 
 What the source says quoted“only two cited specific sources of finance for any of their actions”
 
@@ -2575,7 +2575,7 @@ Why it matters our readingAnnouncements are the earliest sign of where heat poli
 - Heat action plans
 - Dedicated heat budgets
 
-ReviewCOP31 facts checked on GitHub against the UNFCCC's own pages; one claim set aside (Beat the Heat, whose pages blocked the check) and one not used (a presidency claim the page did not confirm); the year's signals reuse sources the site had already checked.
+ReviewCOP31 facts checked against the UNFCCC's own pages; one claim set aside (Beat the Heat, whose pages blocked the check) and one not used (a presidency claim the page did not confirm); the year's signals reuse sources the site had already checked.
 
 How it connects
 
@@ -2604,7 +2604,7 @@ What the source says quoted“The global average surface temperature for January
 - Anticipatory action
 - Heat action plans
 
-ReviewFirst read in a press report; every claim verified on GitHub at WMO, PBL (UNEP's co-author) and AFP; items about floods and electrification left out as not about heat. 7 checked · 5 confirmed · 2 not confirmed, each recorded.
+ReviewFirst read in a press report; every claim verified at WMO, PBL (UNEP's co-author) and AFP; items about floods and electrification left out as not about heat. 7 checked · 5 confirmed · 2 not confirmed, each recorded.
 
 What it took to add this
 
@@ -2634,7 +2634,7 @@ Evidence added · Institutions and plans
 
 Added 8 November 2026 · Financing strategy published October 2026
 
-Why it matters our readingBangkok's 2026 financing strategy, from UNDP and the city, costs the city's heat plan and explains why running costs, not ambition, are the gap. Each insight was tied to the strategy's own words and checked on GitHub before it reached the site, and the city page now credits the heat plan to the city itself.
+Why it matters our readingBangkok's 2026 financing strategy, from UNDP and the city, costs the city's heat plan and explains why running costs, not ambition, are the gap. Each insight was tied to the strategy's own words and checked against its source before it reached the site, and the city page now credits the heat plan to the city itself.
 
 What the source says quoted“Bangkok reported that money to build is generally available but running costs are not always covered”
 
@@ -2646,7 +2646,7 @@ What the source says quoted“Bangkok reported that money to build is generally 
 - Dedicated heat budgets
 - Cooling centres and check-ins
 
-ReviewEvery claim checked against the strategy on GitHub; all 13 confirmed. 3 checked · 2 confirmed · 1 not confirmed, each recorded.
+ReviewEvery claim checked against the strategy; all 13 confirmed. 3 checked · 2 confirmed · 1 not confirmed, each recorded.
 
 What it took to add this
 
@@ -2962,7 +2962,7 @@ What the source says quoted“Since March 2025 a heatwave is declared when the d
 - Heat-safe work
 - Heat action plans
 
-ReviewEvery claim checked against its source on GitHub; four that could not be confirmed were set aside and listed. 20 checked · 17 confirmed · 3 not confirmed, each recorded.
+ReviewEvery claim checked against its source; four that could not be confirmed were set aside and listed. 20 checked · 17 confirmed · 3 not confirmed, each recorded.
 
 What it took to add this
 

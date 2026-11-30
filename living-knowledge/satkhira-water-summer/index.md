@@ -1,7 +1,7 @@
 ---
 title: "Drinking more water and bathing in ponds through Satkhira's summers, as ponds dry and salinity spreads: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/satkhira-water-summer/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -141,17 +141,7 @@ Common Shade's comparison of the two records' own fields and sources.
 Qualitative study: in-depth interviews and key-informant interviews with health workers and medical officers. Five unions of Shyamnagar upazila, Satkhira district, coastal Bangladesh. 25 women aged 14 to 49 and 5 married men, with key informants. Access: Full text (Europe PMC, open access). Licence: CC BY (as listed by Europe PMC). Funding: See the article. Limits: A small qualitative study in one upazila; drinking and bathing are described, not measured.
 [Open the source](https://doi.org/10.3389/fpubh.2025.1560498) Other copies of the same study: https://pmc.ncbi.nlm.nih.gov/articles/PMC12234526/
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 29 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

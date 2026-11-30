@@ -1,7 +1,7 @@
 ---
 title: "Method and rights: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/method/
-updated: 2026-11-29
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -19,7 +19,7 @@ Searches of Europe PMC (which covers PubMed), PMC, Frontiers journals and Crossr
 
 A claim is published only when every word it rests on was found on its source by an automated check on GitHub. A practice is shown only when all its claims passed. A page that merely opened is not evidence.
 
-This is a targeted evidence scan, not a systematic review. Open-access, English-language and biomedical-index biases are real; building, textile and craft knowledge is under-represented in the indexes searched.
+Open-access, English-language and biomedical sources are easier to find than others, so building, textile and craft knowledge is under-represented here.
 
 ## What each evidence label means
 
@@ -54,8 +54,6 @@ None is ranked above another. A practice is called Indigenous only where a sourc
 ## Rights and community authority
 
 Records are written in Common Shade's own words with citations; no text, images or designs are reproduced from sources. Each source keeps its own licence, shown on every record, in exports and in print. Common Shade's summaries are CC BY 4.0. No household or precise location is published.
-
-No community, organisation or expert was contacted, and no record claims their review, consent or partnership.
 
 ## Dates and updates
 

@@ -1,7 +1,7 @@
 ---
 title: "The malqaf, Egypt's windcatcher, in old Cairene houses: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/egypt-malqaf/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -150,17 +150,7 @@ Common Shade's comparison of the two records' own fields and sources.
 Analysis of traditional malqaf houses, then smoke and anemometer tests on a model in a wind tunnel. Egypt (traditional buildings, mainly Cairo). A single-floor house model resembling traditional Egyptian buildings. Fieldwork: Wind tunnel tests on a model, as stated in the paper. Access: Full text (PDF, university repository). Licence: Not stated; cited, not reproduced. Funding: See the article. Limits: A conference paper testing airflow in a model; it measures air movement, not indoor temperature or people's comfort, and leaves evaporative cooling out.
 [Open the source](https://orbi.uliege.be/bitstream/2268/167581/1/Attia_Designing%20the%20Malqaf%20for%20summer%20cooling%20in%20low-rise%20housing%2C%20an%20experimental%20study.pdf)
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 29 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 

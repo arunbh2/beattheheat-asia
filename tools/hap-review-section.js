@@ -31,7 +31,7 @@ module.exports = function section(esc) {
       <div class="hr-wrap" role="region" aria-label="Provisions by plan, scrollable" tabindex="0"><table class="hr-table"><caption>Documented provisions by plan (first pass, by script). Page numbers point to the passage shown in each plan’s details below.</caption><thead>${head}</thead><tbody>${rows}</tbody></table></div>
       <h3 class="hap-h3">Each plan, with its passages</h3>
       ${plans}
-      <p class="hap-p">The same records as data: <a href="/data/site/hap-equity-review.json">hap-equity-review.json</a>. Method and code: <code>research/2026-11/health-equity/hap-review.js</code>. To correct a finding, an editor checks the page, edits the reviewed status in that file with a note, and records it on <a href="/corrections/">Corrections</a>; a new edition of a plan gets its own review, never a copy of the old one.</p>
+      <p class="hap-p">The same records as data: <a href="/data/site/hap-equity-review.json">hap-equity-review.json</a>. Something wrong? <a href="/corrections/">Corrections</a>.</p>
     </div></section>
     <script>(function(){var f=document.querySelector("[data-hr]");if(!f)return;f.hidden=false;var dim=f.querySelector("[data-hr-dim]"),st=f.querySelector("[data-hr-st]"),cnt=f.querySelector("[data-hr-count]"),boxes=[].slice.call(f.querySelectorAll("[data-hr-plan]"));
     function run(){var picked=boxes.filter(function(b){return b.checked}).map(function(b){return b.getAttribute("data-hr-plan")});if(picked.length>3){boxes.forEach(function(b){if(b.checked&&picked.indexOf(b.getAttribute("data-hr-plan"))>2)b.checked=false});picked=picked.slice(0,3)}

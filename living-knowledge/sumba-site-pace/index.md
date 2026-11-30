@@ -1,7 +1,7 @@
 ---
 title: "Slowing down and seeking shade on building sites in East Sumba: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/sumba-site-pace/
-updated: 2026-10-01
+updated: 2026-11-30
 licence: CC BY 4.0
 ---
 
@@ -127,17 +127,7 @@ Common Shade's suggestion, not a source's recommendation.
 Questionnaire, interviews, site observation checklist and WBGT estimates. Construction sites in East Sumba, Indonesia. 78 construction workers (40 non-local, 38 local). Fieldwork: Hot-weather days in one season. Access: Full text (PDF, open access). Licence: Not stated in the PDF (cited, not reproduced). Funding: See the article. Limits: Small sample; the local workers' coping is the authors' suggestion, not something the study measured.
 [Open the source](https://riset.unisma.ac.id/index.php/JICE/article/view/24468)
 
-## Review, rights and corrections
-
-**Sources last read by the check**: 29 November 2026
-
-**Evidence last reviewed by a person**: 28 November 2026 (Common Shade editor (AI-assisted draft, reviewed against sources))
-
-**Reviews recorded**: Editorial review, 28 November 2026: Every claim read against its source; AI-assisted draft. Not a second coder, community or expert review.
-
-**Community review**: Not reviewed by the communities described
-
-**Expert review**: Not reviewed by an external expert
+## Rights and corrections
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
