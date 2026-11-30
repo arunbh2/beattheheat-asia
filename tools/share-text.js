@@ -50,6 +50,10 @@ function family(p, title) {
     const by = r.origin === "external" ? `, from ${r.provider}` : ", from Common Shade";
     return `${r.name}${by}: ${lc1(r.summary.replace(/\.$/, ""))}. Its Heat Tool Finder profile says what it needs, what it gives and what it cannot tell you. A listing, not an endorsement.`;
   }
+  if ((m = p.match(/^\/heat-economy\/businesses\/([a-z0-9-]+)\/$/))) {
+    const b = require("./heat-businesses.js").load().public.find(x => x.id === m[1]); if (!b) return null;
+    return `${b.name.split(" - ")[0]}, in its own words: ${lc1(b.product.split(/[.;,]/)[0])}. Who buys it, who pays, who could be left out and what to ask before buying. A listing, not an endorsement.`;
+  }
   if ((m = p.match(/^\/living-knowledge\/for\/([a-z]+)\/$/))) {
     const g = (require("../living-knowledge/lk-core.js").STAKE.find(x => x[0] === m[1]) || [])[1]; if (!g) return null;
     return `What ${g.toLowerCase()} could do with each documented local practice for living with heat: one suggestion per practice, its kind of evidence and what it depends on. Printable.`;
