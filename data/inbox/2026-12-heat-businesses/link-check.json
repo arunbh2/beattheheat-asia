@@ -405,6 +405,22 @@
   "https://www.rockwool.com/north-america/products/": {
    "ROCKWOOL": true,
    "Thermal performance": true
+  },
+  "https://www.mahilahousingtrust.org/": {
+   "Mahila Housing Trust": true,
+   "Cool Roofs": true
+  },
+  "https://www.sugiproject.com/forests/danehy-park-forest": {
+   "Urban Heat Island Effect": true,
+   "SUGi": true
+  },
+  "https://www.nexleaf.org/": {
+   "Nexleaf": true,
+   "temperature-damaged vaccines": true
+  },
+  "https://www.owenscorning.com/en-us/insulation/residential": {
+   "Owens Corning": true,
+   "Insulation": true
   }
  },
  "https://www.agas.com/products-and-services/refrigerant-recovery-services/": "OK",
@@ -412,7 +428,7 @@
  "https://tradewater.co/refrigerant-solutions": "OK",
  "https://sankalptaru.org/trees-for-air-pollution/": "BLOCKED",
  "https://www.saytrees.org/urban-forestry": "OK",
- "https://www.bluestarindia.com/products/water-coolers": "OK",
+ "https://www.bluestarindia.com/products/water-coolers": "FAIL",
  "https://elanpro.net/category/water-cooler": "OK",
  "https://kenzen.com/heat-stress-illness-prevention/": "OK",
  "https://www.ergodyne.com/": "OK",
@@ -507,5 +523,9 @@
  "https://www.gkspl.in/": "OK",
  "https://www.solargard.com/": "OK",
  "https://llumar.com/en/coverage/architectural-film/": "OK",
- "https://www.rockwool.com/north-america/products/": "OK"
+ "https://www.rockwool.com/north-america/products/": "OK",
+ "https://www.mahilahousingtrust.org/": "OK",
+ "https://www.sugiproject.com/forests/danehy-park-forest": "OK",
+ "https://www.nexleaf.org/": "OK",
+ "https://www.owenscorning.com/en-us/insulation/residential": "OK"
 }
