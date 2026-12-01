@@ -42,12 +42,16 @@
    "Weekly",
    "23 November 2026",
    "persisted over Indonesia",
-   "Since June 2026"
+   "Since June 2026",
+   "30 November 2026",
+   "The latest weekly",
+   "2.4ºC"
   ],
   "claims": [
    "u-noaa-weekly",
    "u-noaa-weekly-date",
-   "u-noaa-indonesia"
+   "u-noaa-indonesia",
+   "d-noaa-weekly-1130"
   ],
   "archive": "https://web.archive.org/web/20261118061311/https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.pdf",
   "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
@@ -113,14 +117,17 @@
    "at least March",
    "still be present in April 2027",
    "0.65",
-   "considered strong"
+   "considered strong",
+   "Updated on 20 November 2026",
+   "peak sometime during November"
   ],
   "claims": [
    "u-asmc-peak",
    "u-asmc-iod",
    "u-asmc-oct",
    "u-asmc-apr",
-   "u-asmc-thresh"
+   "u-asmc-thresh",
+   "d-asmc-1120"
   ],
   "archive": "https://web.archive.org/web/20261031052623/https://asmc.asean.org/asmc-el-nino/",
   "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
@@ -477,5 +484,77 @@
   ],
   "archive": "https://web.archive.org/web/20241125171159/https://www.mahilahousingtrust.org/wp-content/uploads/2024/04/Hot-Take-Cool-Roof-Research-Study-Report-2024.pdf",
   "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ensu-imd-lrf-dec",
+  "type": "source",
+  "keys": [
+   "imd-lrf-dec"
+  ],
+  "title": "Press release: Outlook for the temperatures during winter season (December 2026 to February 2027) and forecast for December 2026",
+  "publisher": "India Meteorological Department",
+  "year": 2026,
+  "url": "https://mausam.imd.gov.in/Forecast/marquee_data/Press_release_LRF_DJF_2026-27.pdf",
+  "kind": "Official seasonal outlook (press release)",
+  "where": "El Niño pages update",
+  "expect": [
+   "Winter Season",
+   "Currently very strong El Niño conditions prevail over the Pacific Ocean",
+   "El Niño conditions are likely to persist till May 2027",
+   "has crossed the threshold for a positive IOD event",
+   "neutral IOD conditions are likely to prevail during December 2026"
+  ],
+  "claims": [
+   "d-imd-lrf",
+   "d-imd-iod"
+  ],
+  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261201113412/https://mausam.imd.gov.in/Forecast/marquee_data/Press_release_LRF_DJF_2026-27.pdf"
+ },
+ {
+  "id": "src-ensu-dh-imd-brief",
+  "type": "source",
+  "keys": [
+   "dh-imd-brief"
+  ],
+  "title": "Strong El Nino to impact winter as IMD predicts warmer conditions across India",
+  "publisher": "Deccan Herald",
+  "year": 2026,
+  "url": "https://www.deccanherald.com/india/delhi/strong-el-nino-to-impact-winter-as-imd-predicts-warmer-conditions-across-india-4236846",
+  "kind": "Press report of IMD's briefing (secondary)",
+  "where": "El Niño pages update",
+  "expect": [
+   "IMD",
+   "unprecedented high last month",
+   "reached its peak between August and October"
+  ],
+  "claims": [
+   "d-press-peak"
+  ],
+  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261201170545/https://www.deccanherald.com/india/delhi/strong-el-nino-to-impact-winter-as-imd-predicts-warmer-conditions-across-india-4236846"
+ },
+ {
+  "id": "src-ensu-pamphlet-imd-brief",
+  "type": "source",
+  "keys": [
+   "pamphlet-imd-brief"
+  ],
+  "title": "IMD confirms El Niño peak: A hotter pre-monsoon season may be ahead",
+  "publisher": "The Pamphlet",
+  "year": 2026,
+  "url": "https://thepamphlet.in/imd-confirms-el-nino-peak-a-hotter-pre-monsoon-season-may-be-ahead/",
+  "kind": "Press report of IMD's briefing (secondary)",
+  "where": "El Niño pages update",
+  "expect": [
+   "IMD",
+   "reached its peak intensity in November",
+   "2.46 degrees Celsius above normal"
+  ],
+  "claims": [
+   "d-press-peak"
+  ],
+  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261201170624/https://thepamphlet.in/imd-confirms-el-nino-peak-a-hotter-pre-monsoon-season-may-be-ahead/"
  }
 ]

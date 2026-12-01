@@ -155,3 +155,29 @@ None is presented as a partner, and none turns ENSO odds into a local heatwave f
 3. Move the superseded entry to `history`.
 4. Edit `data/site/enso-outlook.json`.
 5. Rebuild, then run `node tools/check-enso.js`.
+
+
+## Update of 1 December 2026
+
+**Why:** a press article reported IMD saying that the Niño 3.4 region reached +2.46 °C in November 2026, the highest on record, and that El Niño peaked in November and will plateau into India's pre-monsoon season.
+
+**Official sources checked (1 December 2026):**
+
+| Issuer | Document | Issued | What it says | Status |
+|---|---|---|---|---|
+| IMD | Winter season outlook, press release (`Press_release_LRF_DJF_2026-27.pdf`) | 30 Nov 2026 | Very strong El Niño conditions prevail; per its Climate Forecast System models, likely to persist till May 2027. The Dipole Mode Index has crossed the positive IOD threshold; neutral IOD likely during December 2026. | Confirmed (`d-imd-lrf`, `d-imd-iod`) |
+| IMD | ENSO and IOD Bulletin | Oct 2026 | Still the latest bulletin online; no November bulletin yet | Unchanged |
+| NOAA CPC | ENSO weekly update | 30 Nov 2026 | El Niño Advisory; latest weekly Niño 3.4 departure +2.4 °C | Confirmed (`d-noaa-weekly-1130`); the 23 November update moved to history |
+| NOAA CPC | ENSO Diagnostic Discussion | 12 Nov 2026 | Unchanged; next due 10 December 2026 | Unchanged |
+| ASMC | El Niño / La Niña status | updated 20 Nov 2026 | October relative Niño3.4 2.3 °C; peak predicted during November to December 2026 | Confirmed (`d-asmc-1120`) |
+| Bureau of Meteorology | Climate driver update | — | Blocked from this session; the record keeps its values for the week ending 22 November, with that date | Not rechecked |
+
+**The article's specific claims:**
+- **The +2.46 °C November value and the record:** not in IMD's written outlook. They are reported in the press from IMD's briefing on 30 November.
+- **The peak month:** the press reports disagree. One (The Pamphlet) says the event peaked in November. Another (Deccan Herald) quotes IMD's Director General as saying it peaked between August and October, while the Niño 3.4 region reached an unprecedented high last month.
+- **How the pages show this:** "What changed?" gives both reports as reports (`d-press-peak`), states that the written outlook gives neither the figure nor the month, and asks readers to treat them as reports until IMD's November bulletin is published.
+- **Plateau:** no official source read here uses the word. NOAA, ASMC and the Bureau describe a peak around November to January and persistence into the first half of 2027, which is consistent with it.
+
+**Mechanics:**
+- The gate keeps a claim marked `snapshot` that was confirmed against an earlier copy of a page since replaced, such as a weekly update. It is used only for history entries.
+- The record's `checked` date is now 1 December 2026.

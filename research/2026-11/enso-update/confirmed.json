@@ -195,7 +195,8 @@
     "label": "NOAA Climate Prediction Center: ENSO: Recent Evolution, Current Status and Predictions (weekly update), 2026",
     "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.pdf"
    }
-  ]
+  ],
+  "snapshot": "confirmed on 26 November 2026 against the weekly update of 23 November 2026"
  },
  {
   "id": "u-noaa-indonesia",
@@ -315,6 +316,65 @@
    {
     "label": "National Centre for Disease Control (MoHFW): Heat and Pregnancy, 2025",
     "url": "https://ncdc.mohfw.gov.in/uploads/pdf/heat25.pdf"
+   }
+  ]
+ },
+ {
+  "id": "d-noaa-weekly-1130",
+  "where": "Shared outlook: weekly monitoring",
+  "text": "NOAA's weekly ENSO update of 30 November 2026 keeps the El Niño Advisory; its latest weekly Niño 3.4 departure is +2.4 °C. It is a weekly monitoring summary, not a new monthly outlook.",
+  "sources": [
+   {
+    "label": "NOAA Climate Prediction Center: ENSO: Recent Evolution, Current Status and Predictions (weekly update), 2026",
+    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.pdf"
+   }
+  ]
+ },
+ {
+  "id": "d-asmc-1120",
+  "where": "Shared outlook: ASMC",
+  "text": "ASMC's El Niño status, updated on 20 November 2026, gives a relative Niño3.4 of 2.3 °C for October 2026 and predicts the index to peak during November to December 2026.",
+  "sources": [
+   {
+    "label": "ASEAN Specialised Meteorological Centre: Regional Climate: El Niño / La Niña, 2026",
+    "url": "https://asmc.asean.org/asmc-el-nino/"
+   }
+  ]
+ },
+ {
+  "id": "d-imd-lrf",
+  "where": "Shared outlook: IMD",
+  "text": "IMD's winter outlook of 30 November 2026 says very strong El Niño conditions prevail over the Pacific Ocean and, according to its Climate Forecast System models, are likely to persist till May 2027.",
+  "sources": [
+   {
+    "label": "India Meteorological Department: Press release: Outlook for the temperatures during winter season (December 2026 to February 2027) and forecast for December 2026, 2026",
+    "url": "https://mausam.imd.gov.in/Forecast/marquee_data/Press_release_LRF_DJF_2026-27.pdf"
+   }
+  ]
+ },
+ {
+  "id": "d-imd-iod",
+  "where": "Shared outlook: IOD",
+  "text": "IMD's winter outlook of 30 November 2026 reports that the Dipole Mode Index has crossed the threshold for a positive Indian Ocean Dipole event, while its models indicate neutral conditions are likely during December 2026.",
+  "sources": [
+   {
+    "label": "India Meteorological Department: Press release: Outlook for the temperatures during winter season (December 2026 to February 2027) and forecast for December 2026, 2026",
+    "url": "https://mausam.imd.gov.in/Forecast/marquee_data/Press_release_LRF_DJF_2026-27.pdf"
+   }
+  ]
+ },
+ {
+  "id": "d-press-peak",
+  "where": "Shared outlook: what changed (press reports)",
+  "text": "Press reports of IMD's briefing on 30 November 2026 describe November's Niño 3.4 value as unprecedented but differ on the peak: one reports +2.46 °C and a peak in November, another quotes IMD as saying the event peaked between August and October.",
+  "sources": [
+   {
+    "label": "Deccan Herald: Strong El Nino to impact winter as IMD predicts warmer conditions across India, 2026",
+    "url": "https://www.deccanherald.com/india/delhi/strong-el-nino-to-impact-winter-as-imd-predicts-warmer-conditions-across-india-4236846"
+   },
+   {
+    "label": "The Pamphlet: IMD confirms El Niño peak: A hotter pre-monsoon season may be ahead, 2026",
+    "url": "https://thepamphlet.in/imd-confirms-el-nino-peak-a-hotter-pre-monsoon-season-may-be-ahead/"
    }
   ]
  }

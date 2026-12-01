@@ -1,7 +1,7 @@
 ---
 title: "El Niño and heat in Asia | Common Shade one-pager"
 url: https://beattheheat.asia/print/el-nino-briefing/
-updated: 2026-11-26
+updated: 2026-12-01
 licence: CC BY 4.0
 ---
 
@@ -28,7 +28,7 @@ BulletinNOAA Climate Prediction Center, ENSO Diagnostic Discussion, issued 12 No
 
 ObservedEl Niño strengthened compared with the previous month: sea surface temperature anomalies exceeded 4.0 °C and extended farther west across the eastern equatorial Pacific. The weekly Niño-3.4 index reached +2.5 °C, and rainfall stayed suppressed over Indonesia. NOAA's monthly review of conditions in the tropical Pacific. The +2.5 °C Niño-3.4 figure is the latest weekly value it reports, not the three-month RONI used to classify events.
 
-What changedNo substantive change since NOAA's discussion of 12 November 2026; the next discussion is due 10 December 2026.
+What changedNo substantive change in NOAA's outlook since its discussion of 12 November 2026; the next is due 10 December 2026. Since then; the next discussion is due 10 December 2026.
 
 ## ENSO phase odds (NOAA Climate Prediction Center, November 2026)
 
@@ -64,7 +64,8 @@ Our readingThe odds favour El Niño persisting into the start of the hot season 
 - NOAA, archived copy of that discussion. [cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_nov2026/ensodisc.pdf](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_nov2026/ensodisc.pdf)
 - NOAA ENSO probabilities (RONI), November 2026. [cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities](https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities/)
 - Bureau of Meteorology: Climate driver update: ENSO and the Indian Ocean, November 2026. [bom.gov.au/climate/enso](https://www.bom.gov.au/climate/enso/)
-- ASMC: Regional Climate: El Niño / La Niña, November 2026. [asmc.asean.org/asmc-el-nino](https://asmc.asean.org/asmc-el-nino/)
+- ASMC: Regional Climate: El Niño / La Niña, 20 November 2026. [asmc.asean.org/asmc-el-nino](https://asmc.asean.org/asmc-el-nino/)
+- IMD: Seasonal outlook for the winter season (December 2026 to February 2027), press release, 30 November 2026. [mausam.imd.gov.in/Forecast/marquee_data/Press_release_LRF_DJF_2026-27.pdf](https://mausam.imd.gov.in/Forecast/marquee_data/Press_release_LRF_DJF_2026-27.pdf)
 - IMD: ENSO and IOD Bulletin, October 2026. [mausam.imd.gov.in/ClimateInformation/imdweb/CLIMATE_FCST/Bulletin/ENSO_IOD_Update_Bulletin.pdf](https://mausam.imd.gov.in/ClimateInformation/imdweb/CLIMATE_FCST/Bulletin/ENSO_IOD_Update_Bulletin.pdf)
 - WMO: Global Seasonal Climate Update for November 2026 to January 2027, 21 October 2026. [wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-ndj2026](https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-ndj2026)
 

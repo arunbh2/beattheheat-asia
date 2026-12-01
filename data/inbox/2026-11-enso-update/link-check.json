@@ -10,7 +10,13 @@
    "El Niño Advisory": true,
    "weekly": true,
    "Advisory": true,
-   "Weekly": true
+   "Weekly": true,
+   "23 November 2026": false,
+   "persisted over Indonesia": true,
+   "Since June 2026": true,
+   "30 November 2026": true,
+   "The latest weekly": true,
+   "2.4ºC": true
   },
   "https://www.bom.gov.au/climate/enso/": {
    "El Niño": true,
@@ -33,7 +39,16 @@
    "persist": true,
    "IOD": true,
    "neutral": true,
-   "January 2027": true
+   "January 2027": true,
+   "2.3°C for October 2026": true,
+   "2.0°C for the three-month average August": true,
+   "Strong El Niño conditions are predicted to persist until February": true,
+   "at least March": true,
+   "still be present in April 2027": true,
+   "0.65": true,
+   "considered strong": true,
+   "Updated on 20 November 2026": true,
+   "peak sometime during November": true
   },
   "https://mausam.imd.gov.in/ClimateInformation/imdweb/CLIMATE_FCST/Bulletin/ENSO_IOD_Update_Bulletin.pdf": {
    "ENSO": true,
@@ -112,6 +127,23 @@
    "Cool Roof": true,
    "cool roof": true,
    "Ahmedabad": true
+  },
+  "https://mausam.imd.gov.in/Forecast/marquee_data/Press_release_LRF_DJF_2026-27.pdf": {
+   "Winter Season": true,
+   "Currently very strong El Niño conditions prevail over the Pacific Ocean": true,
+   "El Niño conditions are likely to persist till May 2027": true,
+   "has crossed the threshold for a positive IOD event": true,
+   "neutral IOD conditions are likely to prevail during December 2026": true
+  },
+  "https://www.deccanherald.com/india/delhi/strong-el-nino-to-impact-winter-as-imd-predicts-warmer-conditions-across-india-4236846": {
+   "IMD": true,
+   "unprecedented high last month": true,
+   "reached its peak between August and October": true
+  },
+  "https://thepamphlet.in/imd-confirms-el-nino-peak-a-hotter-pre-monsoon-season-may-be-ahead/": {
+   "IMD": true,
+   "reached its peak intensity in November": true,
+   "2.46 degrees Celsius above normal": true
   }
  },
  "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_nov2026/ensodisc.pdf": "OK",
@@ -131,5 +163,8 @@
  "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/05/1.Nation-Action-plan-on-Heat-Related-llnesses.pdf": "FAIL",
  "https://ncdc.mohfw.gov.in/uploads/pdf/heat25.pdf": "OK",
  "https://vikaspedia.in/education/teachers-corner/guidelines-regarding-precautions-to-be-observed-by-schools-to-combat-the-ill-effects-of-the-heat-wave": "REDIRECT",
- "https://www.mahilahousingtrust.org/wp-content/uploads/2024/04/Hot-Take-Cool-Roof-Research-Study-Report-2024.pdf": "OK"
+ "https://www.mahilahousingtrust.org/wp-content/uploads/2024/04/Hot-Take-Cool-Roof-Research-Study-Report-2024.pdf": "OK",
+ "https://mausam.imd.gov.in/Forecast/marquee_data/Press_release_LRF_DJF_2026-27.pdf": "OK",
+ "https://www.deccanherald.com/india/delhi/strong-el-nino-to-impact-winter-as-imd-predicts-warmer-conditions-across-india-4236846": "OK",
+ "https://thepamphlet.in/imd-confirms-el-nino-peak-a-hotter-pre-monsoon-season-may-be-ahead/": "OK"
 }

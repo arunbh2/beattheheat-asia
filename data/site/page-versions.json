@@ -13816,8 +13816,8 @@
   "changed": "2026-11-30"
  },
  "/el-nino/": {
-  "hash": "c193f99e10f6bb60",
-  "changed": "2026-11-30"
+  "hash": "ecde23ae41f7c4f1",
+  "changed": "2026-12-01"
  },
  "/evidence-map/": {
   "hash": "6597eed300aa8318",
@@ -13852,7 +13852,7 @@
   "changed": "2026-11-29"
  },
  "/growing/": {
-  "hash": "94d6a320d1ca24cf",
+  "hash": "3b4769d72f2f26f1",
   "changed": "2026-12-01"
  },
  "/guide/": {
@@ -15696,8 +15696,8 @@
   "changed": "2026-12-01"
  },
  "/print/el-nino-briefing/": {
-  "hash": "c57afd0fbfdccb22",
-  "changed": "2026-11-26"
+  "hash": "ce60712988ee12af",
+  "changed": "2026-12-01"
  },
  "/print/el-nino-worksheet/": {
   "hash": "10b347301b8ede4d",
@@ -15748,7 +15748,7 @@
   "changed": "2026-11-19"
  },
  "/signals/": {
-  "hash": "0d0b3d7ff14e4c66",
+  "hash": "14670e5c02f508ec",
   "changed": "2026-12-01"
  },
  "/signals/all/": {
