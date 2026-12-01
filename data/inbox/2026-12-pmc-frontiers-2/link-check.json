@@ -1,0 +1,109 @@
+{
+ "_terms": {
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10249403/fullTextXML": {
+   "more than double the estimated rate of heat-related mortality": true,
+   "individually experienced temperature": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11008645/fullTextXML": {
+   "14,912 HIAT cases and 74,064 deaths": true,
+   "93,200 power outage cases": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8796882/fullTextXML": {
+   "54 095 nursing home residents": true,
+   "more than half of residents experienced power loss": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12070252/fullTextXML": {
+   "HPE frequency increased significantly globally": true,
+   "India had by far the highest mortality burden": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7908481/fullTextXML": {
+   "15 empirical studies": true,
+   "longtime, marginalized residents are negatively impacted by green gentrification": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8578436/fullTextXML": {
+   "Air-conditioning is unevenly distributed across income levels": true,
+   "from 64 to 100 million families": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9483484/fullTextXML": {
+   "second hand market for air conditioners in Metro Manila": true,
+   "29 retailers and technicians": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4132829/fullTextXML": {
+   "consistently increases the long-term migration of men": true,
+   "has modest to insignificant impacts on migration": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10234508/fullTextXML": {
+   "Core temperature was 0.8°C (95% CI: 0.6, 0.9) lower in the cooling group": true,
+   "Forty adults 64–79 years of age": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11157955/fullTextXML": {
+   "377 cooling centers": true,
+   "only a third of NYS population within walking distance": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8583294/fullTextXML": {
+   "Reducing social isolation could limit the impact of heat waves on the mortality of the elderly population": true,
+   "retrospective ecologic design": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12519414/fullTextXML": {
+   "1,582 zip code tabulation areas": true,
+   "weakly negatively correlated within cities": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4265647/fullTextXML": {
+   "the high peak of mortality coincided with low temperatures in the month of February 2008": true,
+   "older people in Hanoi": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10850667/fullTextXML": {
+   "39 313 EIV": true,
+   "733 hospitals and clinics in Hanoi": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9350518/fullTextXML": {
+   "34,653 hospital admissions": true,
+   "cold temperatures showed a higher risk than hot temperatures": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5645680/fullTextXML": {
+   "15 HW definitions": true,
+   "the main temperature effects comprise a substantial portion of the risks compared to the HW effects": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8346076/fullTextXML": {
+   "Mortality risks were found to increase by 53.3%": true,
+   "National Capital Region, Philippines": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11251149/fullTextXML": {
+   "108 respondents from urban and rural areas in Klang Valley": true,
+   "lack of ceiling": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10801877/fullTextXML": {
+   "20 largest refugee settlements worldwide": true,
+   "extreme rainfall (in the case of Bangladesh)": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12571289/fullTextXML": {
+   "2,269 valid responses": true,
+   "Accra, Kumasi, Ouagadougou, Port Harcourt, Manila, and Dar es Salaam": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11068638/fullTextXML": {
+   "30.67% higher HHR in compact built-up landscapes": true,
+   "Jakarta, Indonesia; Mumbai, India": true
+  }
+ },
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10249403/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11008645/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8796882/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12070252/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7908481/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8578436/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9483484/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4132829/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10234508/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11157955/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8583294/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12519414/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4265647/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10850667/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9350518/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5645680/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8346076/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11251149/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10801877/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12571289/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11068638/fullTextXML": "OK"
+}

@@ -1,11 +1,11 @@
 ---
 title: "Watch Common Shade grow"
 url: https://beattheheat.asia/growing/
-updated: 2026-11-30
+updated: 2026-12-01
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 115 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 126 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,11 +13,263 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-115 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 8 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
+126 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 19 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
 ## Updates, newest first
+
+Question advanced · Evidence
+
+### Power cuts in hot weather
+
+Added 1 December 2026 · Question advanced 1 December 2026
+
+Why it matters our readingAfter a typhoon cut power in hot weather in Tokyo, heat-illness ambulance transports about doubled for up to six days; a US model found a blackout during a heat wave more than doubled estimated heat deaths. Neither study is from a hot, low-water spell in South or Southeast Asia.
+
+- South and Southeast Asia
+- Older people
+
+ReviewMoved by studies found in their sources by the content check; the question stays open..
+
+How it connects
+
+- [The energy–water loop](https://beattheheat.asia/loops/#energywater) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-energywater)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Power%20cuts%20in%20hot%20weather&ref=g-q-outage-heat-2026-12-01#way-share)
+
+Question advanced · Evidence
+
+### People who depend on power
+
+Added 1 December 2026 · Question advanced 1 December 2026
+
+Why it matters our readingIn Florida, nursing home residents who lost power after a hurricane had higher odds of dying within a week and a month; how many people in the region rely on powered devices is still not counted.
+
+- South and Southeast Asia
+- Older people
+- Persons with disabilities or long-term illness
+
+ReviewMoved by studies found in their sources by the content check; the question stays open..
+
+How it connects
+
+- [The energy–water loop](https://beattheheat.asia/loops/#energywater) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-energywater)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=People%20who%20depend%20on%20power&ref=g-q-power-dependent-2026-12-01#way-share)
+
+Question advanced · Evidence
+
+### Hot and polluted days
+
+Added 1 December 2026 · Question advanced 1 December 2026
+
+Why it matters our readingA global model found days that are both hot and polluted becoming more frequent, with India carrying by far the largest burden among the most affected countries; it does not test whether one joint warning protects people better.
+
+- South and Southeast Asia
+
+ReviewMoved by studies found in their sources by the content check; the question stays open..
+
+How it connects
+
+- [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-clinic)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Hot%20and%20polluted%20days&ref=g-q-joint-alerts-2026-12-01#way-share)
+
+Question advanced · Evidence
+
+### Greening and who stays
+
+Added 1 December 2026 · Question advanced 1 December 2026
+
+Why it matters our readingA scoping review of 15 studies, none from Asia, found longtime residents of greening, gentrifying neighbourhoods felt less welcome and often used new green space less; rents and moves in Asian cities remain unstudied.
+
+- South and Southeast Asia
+
+ReviewMoved by studies found in their sources by the content check; the question stays open..
+
+How it connects
+
+- [The green-displacement loop](https://beattheheat.asia/loops/#greendisplace) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-greendisplace)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Greening%20and%20who%20stays&ref=g-q-green-rents-2026-12-01#way-share)
+
+Question advanced · Evidence
+
+### Who can afford to keep cool
+
+Added 1 December 2026 · Question advanced 1 December 2026
+
+Why it matters our readingHousehold surveys in India and Indonesia show air conditioning concentrated among richer, urban, better-housed and better-educated households, with a projected cooling deficit for tens of millions of families; a California study finds ownership and vulnerability do not line up simply. Direct measures of who cannot afford to run cooling are still missing.
+
+- South and Southeast Asia
+
+ReviewMoved by studies found in their sources by the content check; the question stays open..
+
+How it connects
+
+- [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-energypoverty)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Who%20can%20afford%20to%20keep%20cool&ref=g-q-cooling-access-2026-12-01#way-share)
+
+Question advanced · Evidence
+
+### Heat and moving away
+
+Added 1 December 2026 · Question advanced 1 December 2026
+
+Why it matters our readingOver 21 years in rural Pakistan, heat stress increased long-term migration of men through lost income, while floods, which drew relief, did not; where people land is still not followed.
+
+- South and Southeast Asia
+- Smallholder and rainfed farming households
+- Migrants, prisoners and other excluded groups
+
+ReviewMoved by studies found in their sources by the content check; the question stays open..
+
+How it connects
+
+- [The displacement loop](https://beattheheat.asia/loops/#displacement) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-displacement)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20and%20moving%20away&ref=g-q-heat-moves-2026-12-01#way-share)
+
+Question advanced · Evidence
+
+### Reaching a cool place
+
+Added 1 December 2026 · Question advanced 1 December 2026
+
+Why it matters our readingTwo hours in a cool room lowered older adults' core temperature, but most of the benefit faded on return to the heat; only about half of heat-vulnerable areas in New York State were within walking distance of a cooling centre. Neither study is about people without secure housing in Asia.
+
+- South and Southeast Asia
+- Older people
+- Migrants, prisoners and other excluded groups
+
+ReviewMoved by studies found in their sources by the content check; the question stays open..
+
+How it connects
+
+- [The displacement loop](https://beattheheat.asia/loops/#displacement) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-displacement)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Reaching%20a%20cool%20place&ref=g-q-cool-refuge-access-2026-12-01#way-share)
+
+Question advanced · Evidence
+
+### Keeping in touch with people living alone
+
+Added 1 December 2026 · Question advanced 1 December 2026
+
+Why it matters our readingIn Rome, areas where a community programme kept in touch with isolated people over 80 had fewer excess deaths in heat waves than comparable areas; the comparison is ecological, not a trial.
+
+- South and Southeast Asia
+- Older people
+
+ReviewMoved by studies found in their sources by the content check; the question stays open..
+
+How it connects
+
+- [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-clinic)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Keeping%20in%20touch%20with%20people%20living%20alone&ref=g-q-assisted-access-2026-12-01#way-share)
+
+Question advanced · Evidence
+
+### Heat and severe diarrhoea
+
+Added 1 December 2026 · Question advanced 1 December 2026
+
+Why it matters our readingIn Metro Manila, deaths from severe diarrhoea were higher in the hottest weeks; the study did not measure water, sanitation or rehydration, so how much they offset the risk is still unknown.
+
+- South and Southeast Asia
+- Pregnant women, babies and young children
+
+ReviewMoved by studies found in their sources by the content check; the question stays open..
+
+How it connects
+
+- [The poverty–heat trap](https://beattheheat.asia/loops/#poverty) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-poverty)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20and%20severe%20diarrhoea&ref=g-q-child-diarrhoea-2026-12-01#way-share)
+
+Question advanced · Evidence
+
+### Heat inside informal homes
+
+Added 1 December 2026 · Question advanced 1 December 2026
+
+Why it matters our readingSensors in 12 informal settlements in Makassar showed chronic heat stress inside homes that weather stations underestimated; sleep and next-day work were not measured.
+
+- South and Southeast Asia
+- People in informal settlements
+
+ReviewMoved by studies found in their sources by the content check; the question stays open..
+
+How it connects
+
+- [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-sleep)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20inside%20informal%20homes&ref=g-q-night-recovery-2026-12-01#way-share)
+
+Question advanced · Evidence
+
+### Counting heat deaths
+
+Added 1 December 2026 · Question advanced 1 December 2026
+
+Why it matters our readingIn four Philippine cities, most of the heat risk to life came from high temperatures themselves rather than the extra effect of a heat wave, so counting only heat-wave deaths misses much of it.
+
+- South and Southeast Asia
+
+ReviewMoved by studies found in their sources by the content check; the question stays open..
+
+How it connects
+
+- [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-invisible)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Counting%20heat%20deaths&ref=g-q-uncounted-2026-12-01#way-share)
 
 Evidence added · Evidence
 

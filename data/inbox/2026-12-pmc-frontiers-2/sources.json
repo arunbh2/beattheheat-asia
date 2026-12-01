@@ -1,0 +1,320 @@
+[
+ {
+  "id": "pf2-blackout-heat",
+  "type": "source",
+  "title": "How Blackouts during Heat Waves Amplify Mortality and Morbidity Risk",
+  "publisher": "Environmental Science & Technology",
+  "year": 2023,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10249403/fullTextXML",
+  "doi": "10.1021/acs.est.2c09588",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan, second pass",
+  "expect": [
+   "more than double the estimated rate of heat-related mortality",
+   "individually experienced temperature"
+  ],
+  "archive": "https://web.archive.org/web/20261201100057/https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10249403/fullTextXML"
+ },
+ {
+  "id": "pf2-tokyo-outage",
+  "type": "source",
+  "title": "Heat-related mortality and ambulance transport after a power outage in the Tokyo metropolitan area",
+  "publisher": "Environmental Epidemiology",
+  "year": 2024,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11008645/fullTextXML",
+  "doi": "10.1097/EE9.0000000000000292",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan, second pass",
+  "expect": [
+   "14,912 HIAT cases and 74,064 deaths",
+   "93,200 power outage cases"
+  ],
+  "archive": "https://web.archive.org/web/20261201100211/https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11008645/fullTextXML"
+ },
+ {
+  "id": "pf2-nursinghome-power",
+  "type": "source",
+  "title": "Association of Power Outage With Mortality and Hospitalizations Among Florida Nursing Home Residents After Hurricane Irma",
+  "publisher": "JAMA Health Forum",
+  "year": 2021,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8796882/fullTextXML",
+  "doi": "10.1001/jamahealthforum.2021.3900",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan, second pass",
+  "expect": [
+   "54 095 nursing home residents",
+   "more than half of residents experienced power loss"
+  ]
+ },
+ {
+  "id": "pf2-hot-polluted",
+  "type": "source",
+  "title": "PM2.5-Associated Premature Mortality Attributable to Hot-And-Polluted Episodes and the Inequality Between the Global North and South",
+  "publisher": "GeoHealth",
+  "year": 2025,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12070252/fullTextXML",
+  "doi": "10.1029/2024GH001290",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan, second pass",
+  "expect": [
+   "HPE frequency increased significantly globally",
+   "India had by far the highest mortality burden"
+  ]
+ },
+ {
+  "id": "pf2-green-gent",
+  "type": "source",
+  "title": "Green Gentrification and Health: A Scoping Review",
+  "publisher": "International Journal of Environmental Research and Public Health",
+  "year": 2021,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7908481/fullTextXML",
+  "doi": "10.3390/ijerph18030907",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan, second pass",
+  "expect": [
+   "15 empirical studies",
+   "longtime, marginalized residents are negatively impacted by green gentrification"
+  ]
+ },
+ {
+  "id": "pf2-ac-deficit",
+  "type": "source",
+  "title": "Air-conditioning and the adaptation cooling deficit in emerging economies",
+  "publisher": "Nature Communications",
+  "year": 2021,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8578436/fullTextXML",
+  "doi": "10.1038/s41467-021-26592-2",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan, second pass",
+  "expect": [
+   "Air-conditioning is unevenly distributed across income levels",
+   "from 64 to 100 million families"
+  ]
+ },
+ {
+  "id": "pf2-ph-used-ac",
+  "type": "source",
+  "title": "Green and Social Regulation of Second Hand Appliance Markets: the Case of Air Conditioners in the Philippines",
+  "publisher": "Circular Economy and Sustainability",
+  "year": 2022,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9483484/fullTextXML",
+  "doi": "10.1007/s43615-022-00212-7",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan, second pass",
+  "expect": [
+   "second hand market for air conditioners in Metro Manila",
+   "29 retailers and technicians"
+  ]
+ },
+ {
+  "id": "pf2-pk-heat-migration",
+  "type": "source",
+  "title": "Heat Stress Increases Long-term Human Migration in Rural Pakistan",
+  "publisher": "Nature Climate Change",
+  "year": 2014,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4132829/fullTextXML",
+  "doi": "10.1038/nclimate2103",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan, second pass",
+  "expect": [
+   "consistently increases the long-term migration of men",
+   "has modest to insignificant impacts on migration"
+  ]
+ },
+ {
+  "id": "pf2-cooling-centre-lab",
+  "type": "source",
+  "title": "Efficacy of Cooling Centers for Mitigating Physiological Strain in Older Adults during Daylong Heat Exposure: A Laboratory-Based Heat Wave Simulation",
+  "publisher": "Environmental Health Perspectives",
+  "year": 2023,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10234508/fullTextXML",
+  "doi": "10.1289/EHP11651",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan, second pass",
+  "expect": [
+   "Core temperature was 0.8°C (95% CI: 0.6, 0.9) lower in the cooling group",
+   "Forty adults 64–79 years of age"
+  ]
+ },
+ {
+  "id": "pf2-cooling-centre-reach",
+  "type": "source",
+  "title": "Accessibility of cooling centers to heat-vulnerable populations in New York State",
+  "publisher": "Journal of Transport & Health",
+  "year": 2019,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11157955/fullTextXML",
+  "doi": "10.1016/j.jth.2019.05.002",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan, second pass",
+  "expect": [
+   "377 cooling centers",
+   "only a third of NYS population within walking distance"
+  ]
+ },
+ {
+  "id": "pf2-rome-isolation",
+  "type": "source",
+  "title": "The Effectiveness of Intervening on Social Isolation to Reduce Mortality during Heat Waves in Aged Population: A Retrospective Ecological Study",
+  "publisher": "International Journal of Environmental Research and Public Health",
+  "year": 2021,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8583294/fullTextXML",
+  "doi": "10.3390/ijerph182111587",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan, second pass",
+  "expect": [
+   "Reducing social isolation could limit the impact of heat waves on the mortality of the elderly population",
+   "retrospective ecologic design"
+  ]
+ },
+ {
+  "id": "pf2-ca-ac-svi",
+  "type": "source",
+  "title": "The effects of residential air conditioning and social vulnerability on heat-related hospitalizations in California",
+  "publisher": "Environment International",
+  "year": 2025,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12519414/fullTextXML",
+  "doi": "10.1016/j.envint.2025.109659",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan, second pass",
+  "expect": [
+   "1,582 zip code tabulation areas",
+   "weakly negatively correlated within cities"
+  ]
+ },
+ {
+  "id": "pf2-hanoi-older",
+  "type": "source",
+  "title": "Seasonality in mortality and its relationship to temperature among the older population in Hanoi, Vietnam",
+  "publisher": "Global Health Action",
+  "year": 2014,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4265647/fullTextXML",
+  "doi": "10.3402/gha.v7.23115",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan, second pass",
+  "expect": [
+   "the high peak of mortality coincided with low temperatures in the month of February 2008",
+   "older people in Hanoi"
+  ]
+ },
+ {
+  "id": "pf2-hanoi-injury",
+  "type": "source",
+  "title": "Temperature-related emergency injury visits in Hanoi, Vietnam",
+  "publisher": "Injury Prevention",
+  "year": 2024,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10850667/fullTextXML",
+  "doi": "10.1136/ip-2023-044946",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan, second pass",
+  "expect": [
+   "39 313 EIV",
+   "733 hospitals and clinics in Hanoi"
+  ]
+ },
+ {
+  "id": "pf2-hanoi-resp",
+  "type": "source",
+  "title": "The Association Between Ambient Temperatures and Hospital Admissions Due to Respiratory Diseases in the Capital City of Vietnam",
+  "publisher": "Frontiers in Public Health",
+  "year": 2022,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9350518/fullTextXML",
+  "doi": "10.3389/fpubh.2022.903623",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan, second pass",
+  "expect": [
+   "34,653 hospital admissions",
+   "cold temperatures showed a higher risk than hot temperatures"
+  ]
+ },
+ {
+  "id": "pf2-ph-heatwave-defs",
+  "type": "source",
+  "title": "Exploring the effects of high temperature on mortality in four cities in the Philippines using various heat wave definitions in different mortality subgroups",
+  "publisher": "Global Health Action",
+  "year": 2017,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5645680/fullTextXML",
+  "doi": "10.1080/16549716.2017.1368969",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan, second pass",
+  "expect": [
+   "15 HW definitions",
+   "the main temperature effects comprise a substantial portion of the risks compared to the HW effects"
+  ]
+ },
+ {
+  "id": "pf2-ph-diarrhoea",
+  "type": "source",
+  "title": "Association between Ambient Temperature and Severe Diarrhoea in the National Capital Region, Philippines",
+  "publisher": "International Journal of Environmental Research and Public Health",
+  "year": 2021,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8346076/fullTextXML",
+  "doi": "10.3390/ijerph18158191",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan, second pass",
+  "expect": [
+   "Mortality risks were found to increase by 53.3%",
+   "National Capital Region, Philippines"
+  ]
+ },
+ {
+  "id": "pf2-klang-valley",
+  "type": "source",
+  "title": "Assessment of heat stress contributing factors in the indoor environment among vulnerable populations in Klang Valley using principal component analysis",
+  "publisher": "Scientific Reports",
+  "year": 2024,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11251149/fullTextXML",
+  "doi": "10.1038/s41598-024-67110-w",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan, second pass",
+  "expect": [
+   "108 respondents from urban and rural areas in Klang Valley",
+   "lack of ceiling"
+  ]
+ },
+ {
+  "id": "pf2-refugee-settlements",
+  "type": "source",
+  "title": "Refugee settlements are highly exposed to extreme weather conditions",
+  "publisher": "Proceedings of the National Academy of Sciences",
+  "year": 2023,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10801877/fullTextXML",
+  "doi": "10.1073/pnas.2206189120",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan, second pass",
+  "expect": [
+   "20 largest refugee settlements worldwide",
+   "extreme rainfall (in the case of Bangladesh)"
+  ]
+ },
+ {
+  "id": "pf2-cyp-heatwaves",
+  "type": "source",
+  "title": "Living through the heat: How urban children and young people experience and envision healthier cities",
+  "publisher": "PLOS Global Public Health",
+  "year": 2025,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12571289/fullTextXML",
+  "doi": "10.1371/journal.pgph.0004879",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan, second pass",
+  "expect": [
+   "2,269 valid responses",
+   "Accra, Kumasi, Ouagadougou, Port Harcourt, Manila, and Dar es Salaam"
+  ]
+ },
+ {
+  "id": "pf2-metro-hhr",
+  "type": "source",
+  "title": "Shared insights for heat health risk adaptation in metropolitan areas of developing countries",
+  "publisher": "iScience",
+  "year": 2024,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11068638/fullTextXML",
+  "doi": "10.1016/j.isci.2024.109728",
+  "kind": "study",
+  "where": "PMC and Frontiers evidence scan, second pass",
+  "expect": [
+   "30.67% higher HHR in compact built-up landscapes",
+   "Jakarta, Indonesia; Mumbai, India"
+  ],
+  "archive": "https://web.archive.org/web/20261201101749/https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11068638/fullTextXML"
+ }
+]

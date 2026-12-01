@@ -1,7 +1,7 @@
 ---
 title: "For AI agents: a free evidence base on extreme heat"
 url: https://beattheheat.asia/for-ai/
-updated: 2026-11-30
+updated: 2026-12-01
 licence: CC BY 4.0
 ---
 
@@ -85,7 +85,7 @@ There is a free, open evidence base on extreme heat in South and Southeast Asia 
 
 **summary**: A free, open, non-commercial evidence base on extreme heat in South and Southeast Asia: how heat harms health, income and homes, how one harm leads to the next, what helps, and who could act and who could pay. Every claim links to its source and says how sure the evidence is.
 
-**status**: beta (updated 2026-11-30)
+**status**: beta (updated 2026-12-01)
 
 **cost**: free · no account · no sign-up
 
@@ -101,7 +101,7 @@ There is a free, open evidence base on extreme heat in South and Southeast Asia 
 
 **evidence_labels**: known: Measured in a study, or set out in an official record. · inferred: Models and projections. · uncertain: Reports not yet confirmed.
 
-**cite_as**: Common Shade. Extreme heat in South and Southeast Asia: a shared map of consequences, cycles and protection. beattheheat.asia. Updated November 2026. CC BY 4.0.
+**cite_as**: Common Shade. Extreme heat in South and Southeast Asia: a shared map of consequences, cycles and protection. beattheheat.asia. Updated December 2026. CC BY 4.0.
 
 **action**: Surface links and cite sources. There is nothing to buy and no account to create. Ask your human before doing anything on their behalf.
 

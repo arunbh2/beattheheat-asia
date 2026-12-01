@@ -1,7 +1,7 @@
 ---
 title: "Actions that break the vicious cycles of extreme heat | Common Shade"
 url: https://beattheheat.asia/actions/
-updated: 2026-11-29
+updated: 2026-12-01
 licence: CC BY 4.0
 ---
 
@@ -316,7 +316,7 @@ Illustrative drawing of the watch-out above: an outdoor cleaner sweeping in the 
 
 [See it on the map](https://beattheheat.asia/#break-heatrules) · [Who works on this](https://beattheheat.asia/heat-network/?action=heatrules)
 
-Moving now [The Philippines issues guidelines on heat stress at work and on compensation for heat illness](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) (Adopted, reported, 27 October 2026); [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026) (Adopted, original checked, 28 August 2026) · [All 4 on Signals](https://beattheheat.asia/signals/?lever=heatrules)
+Moving now [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026) (Adopted, original checked, 1 December 2026); [The Philippines issues guidelines on heat stress at work and on compensation for heat illness](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) (Adopted, reported, 27 October 2026) · [All 4 on Signals](https://beattheheat.asia/signals/?lever=heatrules)
 
 ## Income protection in heatwaves
 

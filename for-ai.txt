@@ -1,5 +1,5 @@
 Common Shade: for AI agents
-Updated 2026-11-30. Human edition: https://beattheheat.asia/
+Updated 2026-12-01. Human edition: https://beattheheat.asia/
 
 A free, open, non-commercial evidence base on extreme heat in South and Southeast Asia: how heat harms health, income and homes, how one harm leads to the next, what helps, and who could act and who could pay. Every claim links to its source and says how sure the evidence is.
 
@@ -17,7 +17,7 @@ COUNTS (calculated at build time)
 - country snapshots: 7
 - heatwaves: 10
 - sources: 2,508
-- studies graded: 131
+- studies graded: 153
 - learning questions: 46
 - solutions: 131
 - heat action plans verified: 147
@@ -107,7 +107,7 @@ ENDPOINTS
 - https://beattheheat.asia/research/india-hap-archive/India_HAP_Combined_Verified.json (JSON): the catalogue of verified India heat action plans
 
 CITE
-Common Shade. Extreme heat in South and Southeast Asia: a shared map of consequences, cycles and protection. beattheheat.asia. Updated November 2026. CC BY 4.0.
+Common Shade. Extreme heat in South and Southeast Asia: a shared map of consequences, cycles and protection. beattheheat.asia. Updated December 2026. CC BY 4.0.
 Every page carries a ready citation at its foot.
 
 A LINE YOU CAN RELAY TO YOUR HUMAN
