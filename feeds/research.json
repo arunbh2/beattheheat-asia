@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:45:01.865Z",
+ "updated": "2026-12-01T02:40:28.171Z",
  "days": 120,
  "source": "Europe PMC",
  "items": [
@@ -584,16 +584,6 @@
    "firstAuthor": "Akbulut Ş"
   },
   {
-   "title": "Occupational Heat Stress Prevention Interventions: A Scoping Review of Evidence and Gaps.",
-   "journal": "Journal of occupational health",
-   "date": "2026-09-26",
-   "doi": "10.1093/joccuh/uiag057",
-   "pmid": "42799657",
-   "preprint": false,
-   "url": "https://doi.org/10.1093/joccuh/uiag057",
-   "firstAuthor": "Venugopal V"
-  },
-  {
    "title": "Phenology, Growth, and Yield of Three Wheat Varieties Under Late-Sown Terminal Heat Stress Conditions in Bangladesh and Implications for Variety Selection",
    "journal": "Preprint",
    "date": "2026-09-25",
@@ -602,6 +592,16 @@
    "preprint": true,
    "url": "https://doi.org/10.21203/rs.3.rs-10941020/v1",
    "firstAuthor": "Mamun ARA"
+  },
+  {
+   "title": "Duration-dependent mild heat stress attenuates mercury-induced Neuroreproductive and oxidative toxicity in Drosophila melanogaster via hormetic mechanisms.",
+   "journal": "Biometals : an international journal on the role of metal ions in biology, biochemistry, and medicine",
+   "date": "2026-09-24",
+   "doi": "10.1007/s10534-026-00887-7",
+   "pmid": "42782463",
+   "preprint": false,
+   "url": "https://doi.org/10.1007/s10534-026-00887-7",
+   "firstAuthor": "Olatomide OD"
   }
  ]
 }
