@@ -61,7 +61,7 @@ const SEG = J("segments.json"), BIZ = HB.load().public, INV = J("investors.json"
   // passed the content check (research/2026-12/oecd-philanthropy/): one grant per line, amount as that record publishes it
   const OPG = require("./source-gate.js"), SITEOF = { "Wellcome Trust": "https://wellcome.org/", "Gates Foundation": "https://www.gatesfoundation.org/" };
   require("../research/2026-12/oecd-philanthropy/grants.js").G.filter(g => OPG.passed(g.id)).forEach(g =>
-    add(g.funder, "philanthropy", { text: `${g.title}: ${g.recipient}, ${g.year}, ${g.amount} ${g.url.includes("grantnav") ? "awarded" : "committed"} (work in ${g.where})`, url: g.url, label: g.url.includes("grantnav") ? "Grant record (360Giving GrantNav)" : "Grant record (Gates Foundation)" }, SITEOF[g.funder]));
+    add(g.funder, "philanthropy", { text: `${g.title}: ${g.recipient}, ${g.year}, ${g.amount} ${g.url.includes("europepmc") ? "awarded" : "committed"} (work in ${g.where})`, url: g.url, label: g.url.includes("europepmc") ? "Grant record (Europe PMC grant register)" : "Grant record (Gates Foundation)" }, SITEOF[g.funder]));
 }
 const plainSeg = id => PL.segments[id] || {};
 // research text shown to readers: drop the researchers' checking notes after a semicolon, and use everyday words

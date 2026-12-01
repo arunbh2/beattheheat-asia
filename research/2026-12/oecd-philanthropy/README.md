@@ -10,12 +10,13 @@
   - **Direct:** about heat or cooling (32 rows).
   - **Related:** heat is one part of a wider aim (35 rows).
   - **Out:** heat named only as background (1 row).
-- `grants.js`: the direct grants that could be confirmed on the funder's own public record. Wellcome's are confirmed on 360Giving GrantNav, Gates' on its committed-grants pages. That is 11 grants: 9 from Wellcome and 2 from Gates.
+- `grants.js`: the direct grants that could be confirmed on the funder's own public record. Wellcome's are confirmed on Europe PMC's grant register (GrantNav blocks the content check), Gates' on its committed-grants pages. That is 8 grants: 6 from Wellcome and 2 from Gates.
 - `stage.js` stages them in `data/inbox/2026-12-oecd-philanthropy/` for `verify-sources.yml`.
 
 **What reaches the site.** Each confirmed grant appears under its funder in "Funders and investors" on `/heat-economy/money/`. It shows the title, recipient, year and amount as the funder's record publishes it, with a link to that record. Grants are never converted or added together.
 
 **What does not reach the site yet, and why.**
+- Three Wellcome grants are held: the Bangladesh garment-worker heat stress grant (no Europe PMC grant record) and the two awards for extreme heat and maternal health in India (GrantNav and Europe PMC disagree on recipients and amounts).
 - Direct grants by the Children's Investment Fund Foundation (cooling, India), IKEA Foundation (Clean Cooling Collaborative), MacArthur (smart surfaces in Bhopal), Rockefeller (heat waves and women, India) and Laudes (drought and heatwave response; climate-proofing apparel supply chains in Bangladesh) appear only in the OECD file. No funder-side page was found that the content check could read. They stay in `heat-grants.json` as leads.
 - Related grants are recorded but not published as heat funding.
 
