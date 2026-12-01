@@ -1,0 +1,468 @@
+{
+ "week": "2026-12-pmc-frontiers-2",
+ "note": "Studies from the second pass of the PMC and Frontiers targeted evidence scan (research/2026-12/pmc-frontiers/pass2/), each read in full and checked in data/inbox/2026-12-pmc-frontiers-2 (one reused by its earlier id); reviewed in a Claude Code session; merging the pull request is the sign-off. No expert has reviewed these entries.",
+ "candidates": [
+  {
+   "id": "pf2-blackout-heat",
+   "decision": "accept",
+   "title": "How Blackouts during Heat Waves Amplify Mortality and Morbidity Risk",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10249403/",
+   "first_author": "Stone et al.",
+   "venue": "Environmental Science & Technology",
+   "date": "2023",
+   "review": {
+    "cycle": "energywater",
+    "grade": "model",
+    "where": "Atlanta, Detroit and Phoenix (United States)",
+    "sample_size": "three cities",
+    "effect_size": "",
+    "finding": "In a model of three US cities, a multiday blackout during a heat wave more than doubled estimated heat-related deaths and would leave between 3% and over half of residents needing medical attention, depending on the city.",
+    "limit": "Modelled exposure in US housing stock; health responses come from reference data, one of them a whole warm season rather than a single heat wave.",
+    "outcome": "physiological strain, clinical health outcome",
+    "result_kind": "modelled result",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "pf2-tokyo-outage",
+   "decision": "accept",
+   "title": "Heat-related mortality and ambulance transport after a power outage in the Tokyo metropolitan area",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11008645/",
+   "first_author": "Yamasaki et al.",
+   "venue": "Environmental Epidemiology",
+   "date": "2024",
+   "review": {
+    "cycle": "energywater",
+    "grade": "peer",
+    "where": "Tokyo metropolitan area (Japan)",
+    "sample_size": "14,912 heat-illness ambulance transports and 74,064 deaths",
+    "effect_size": "incidence rate ratio 2.01 (95% CI 1.42 to 2.84) for transports; 1.11 (1.02 to 1.22) for deaths",
+    "finding": "After a typhoon cut power to 93,200 households in hot weather, ambulance transports for heat illness about doubled for up to six days, and deaths rose slightly in the first three days; heat was riskier where more electricity was lost.",
+    "limit": "One event in a high-income city with near-universal air conditioning; outage levels are area averages, not household records.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "comparable"
+   }
+  },
+  {
+   "id": "pf2-nursinghome-power",
+   "decision": "accept",
+   "title": "Association of Power Outage With Mortality and Hospitalizations Among Florida Nursing Home Residents After Hurricane Irma",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8796882/",
+   "first_author": "Skarha et al.",
+   "venue": "JAMA Health Forum",
+   "date": "2021",
+   "review": {
+    "cycle": "energywater",
+    "grade": "peer",
+    "where": "Florida (United States)",
+    "sample_size": "54,095 residents",
+    "effect_size": "odds ratios with 95% confidence intervals in the article",
+    "finding": "More than half of Florida's nursing home residents lost power when Hurricane Irma landed, and power loss was associated with higher odds of death within 7 and 30 days.",
+    "limit": "One storm in one US state; power loss was recorded by facility, and heat exposure itself was not measured.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "pf2-hot-polluted",
+   "decision": "accept",
+   "title": "PM2.5-Associated Premature Mortality Attributable to Hot-And-Polluted Episodes and the Inequality Between the Global North and South",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12070252/",
+   "first_author": "Huang et al.",
+   "venue": "GeoHealth",
+   "date": "2025",
+   "review": {
+    "cycle": "clinic",
+    "grade": "model",
+    "where": "global, with country estimates",
+    "sample_size": "not applicable (gridded data)",
+    "effect_size": "694,440 deaths (95% CI 687,996 to 715,311)",
+    "finding": "Days that are both hot and polluted became more frequent worldwide from 1990 to 2019. The authors estimate about 694,000 deaths linked to fine particles on those days, around 80% of them in the Global South, with India carrying by far the largest burden among the most affected countries.",
+    "limit": "Modelled from reanalysis and a derived response function; it does not test whether a joint warning protects people better.",
+    "outcome": "clinical health outcome",
+    "result_kind": "modelled result",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf2-green-gent",
+   "decision": "accept",
+   "title": "Green Gentrification and Health: A Scoping Review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7908481/",
+   "first_author": "Jelks et al.",
+   "venue": "International Journal of Environmental Research and Public Health",
+   "date": "2021",
+   "review": {
+    "cycle": "greendisplace",
+    "grade": "peer",
+    "where": "mostly North America and Europe",
+    "sample_size": "15 studies",
+    "effect_size": "",
+    "finding": "Across 15 studies, longtime and marginalised residents of greening neighbourhoods that were gentrifying felt a weaker sense of community, felt they did not belong in the new green space, and often used it less than newcomers. The review found no study from Asia.",
+    "limit": "A small, mostly North American literature; health outcomes were rarely measured.",
+    "outcome": "institutional uptake and sustained operation",
+    "result_kind": "author interpretation",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "pf2-ac-deficit",
+   "decision": "accept",
+   "title": "Air-conditioning and the adaptation cooling deficit in emerging economies",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8578436/",
+   "first_author": "Pavanello et al.",
+   "venue": "Nature Communications",
+   "date": "2021",
+   "review": {
+    "cycle": "energypoverty",
+    "grade": "peer",
+    "where": "Brazil, India, Indonesia and Mexico",
+    "sample_size": "national household surveys",
+    "effect_size": "",
+    "finding": "In India and Indonesia, as in Brazil and Mexico, households with higher incomes, better dwellings, urban homes and more education were more likely to own air conditioning. The authors project that by 2040, 64 to 100 million families with electricity in these four countries will still lack the cooling they need: an 'adaptation cooling deficit'.",
+    "limit": "Projections depend on income and climate scenarios; ownership is not use, and fans are not modelled as cooling. An author correction was published (PMC8989946).",
+    "outcome": "energy and water consumption, income and financial security",
+    "result_kind": "observational association",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf2-ph-used-ac",
+   "decision": "accept",
+   "title": "Green and Social Regulation of Second Hand Appliance Markets: the Case of Air Conditioners in the Philippines",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9483484/",
+   "first_author": "Never et al.",
+   "venue": "Circular Economy and Sustainability",
+   "date": "2022",
+   "review": {
+    "cycle": "cooling",
+    "grade": "peer",
+    "where": "Metro Manila (Philippines)",
+    "sample_size": "10 experts and 29 retailers and technicians",
+    "effect_size": "",
+    "finding": "In Metro Manila, a sizeable semi-formal market sells used room air conditioners, with repair and refrigerant practices that matter for energy and climate. The authors argue that regulating it has to weigh environmental goals against the households and technicians who depend on it.",
+    "limit": "Interviews with sellers and experts, not buyers; no measurement of energy use or indoor heat.",
+    "outcome": "energy and water consumption, income and financial security",
+    "result_kind": "participant-reported experience",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf2-pk-heat-migration",
+   "decision": "accept",
+   "title": "Heat Stress Increases Long-term Human Migration in Rural Pakistan",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4132829/",
+   "first_author": "Mueller et al.",
+   "venue": "Nature Climate Change",
+   "date": "2014",
+   "review": {
+    "cycle": "displacement",
+    "grade": "peer",
+    "where": "rural Pakistan",
+    "sample_size": "a 21-year panel (sample size in the article)",
+    "effect_size": "",
+    "finding": "Over 21 years in rural Pakistan, heat stress consistently increased long-term migration of men, through lower farm and non-farm income, while flooding, which drew large relief efforts, had modest or no effect on migration.",
+    "limit": "Rural Pakistan to 2012; men's migration is measured better than women's; where people move to is not followed in detail.",
+    "outcome": "income and financial security",
+    "result_kind": "observational association",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf2-cooling-centre-lab",
+   "decision": "accept",
+   "title": "Efficacy of Cooling Centers for Mitigating Physiological Strain in Older Adults during Daylong Heat Exposure: A Laboratory-Based Heat Wave Simulation",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10234508/",
+   "first_author": "Meade et al.",
+   "venue": "Environmental Health Perspectives",
+   "date": "2023",
+   "review": {
+    "cycle": "displacement",
+    "grade": "peer",
+    "where": "laboratory, Ottawa (Canada)",
+    "sample_size": "40 adults (20 cooled, 20 control)",
+    "effect_size": "0.8 °C (95% CI 0.6 to 0.9) lower at hour 6; 0.3 °C (0.2 to 0.4) at hour 7",
+    "finding": "Two hours in an air-conditioned room lowered older adults' core temperature by 0.8 °C, but an hour after returning to the heat it was only 0.3 °C lower, and by the end of the day the two groups were similar. A short visit to a cool place helps while there; the benefit fades on return to a hot home.",
+    "limit": "A small laboratory study of healthy older adults; real homes, travel to a centre and sicker people were not studied.",
+    "outcome": "physiological strain",
+    "result_kind": "measured result",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "pf2-cooling-centre-reach",
+   "decision": "accept",
+   "title": "Accessibility of cooling centers to heat-vulnerable populations in New York State",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11157955/",
+   "first_author": "Nayak et al.",
+   "venue": "Journal of Transport & Health",
+   "date": "2019",
+   "review": {
+    "cycle": "displacement",
+    "grade": "peer",
+    "where": "New York State (United States)",
+    "sample_size": "377 cooling centres",
+    "effect_size": "",
+    "finding": "Only a third of the population lived within walking distance of one of 377 cooling centres, and about half of heat-vulnerable census tracts did; in rural areas people would have to drive.",
+    "limit": "Distance is measured, not use; centroids stand in for homes; opening hours and whether people want to go were not studied.",
+    "outcome": "institutional uptake and sustained operation",
+    "result_kind": "observational association",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "pf2-rome-isolation",
+   "decision": "accept",
+   "title": "The Effectiveness of Intervening on Social Isolation to Reduce Mortality during Heat Waves in Aged Population: A Retrospective Ecological Study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8583294/",
+   "first_author": "Orlando et al.",
+   "venue": "International Journal of Environmental Research and Public Health",
+   "date": "2021",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "Rome (Italy)",
+    "sample_size": "urban areas of Rome (numbers in the article)",
+    "effect_size": "",
+    "finding": "In areas of Rome where a community programme kept in touch with isolated people over 80, excess deaths during heat waves were lower than in comparable areas without it.",
+    "limit": "An ecological comparison, not a trial; areas differ in ways the adjustment may not capture. The same programme's 2015 results were published in 2018 (PMC5923757) and are not an independent confirmation.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "pf2-ca-ac-svi",
+   "decision": "accept",
+   "title": "The effects of residential air conditioning and social vulnerability on heat-related hospitalizations in California",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12519414/",
+   "first_author": "Romitti et al.",
+   "venue": "Environment International",
+   "date": "2025",
+   "review": {
+    "cycle": "energypoverty",
+    "grade": "peer",
+    "where": "27 California cities (United States)",
+    "sample_size": "1,582 zip code areas",
+    "effect_size": "correlations r = 0.15 and r = -0.25; effect modification estimates in the article",
+    "finding": "Across 27 California cities, air-conditioning ownership and social vulnerability did not line up simply: weakly positive across the state and weakly negative within cities. Both changed how strongly extreme heat was linked to hospital admissions.",
+    "limit": "Air-conditioning prevalence is estimated, not measured in each home; a high-income setting.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "pf2-hanoi-older",
+   "decision": "accept",
+   "title": "Seasonality in mortality and its relationship to temperature among the older population in Hanoi, Vietnam",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4265647/",
+   "first_author": "Xuan et al.",
+   "venue": "Global Health Action",
+   "date": "2014",
+   "review": {
+    "cycle": "invisible",
+    "grade": "peer",
+    "where": "Hanoi (Viet Nam)",
+    "sample_size": "deaths in Hanoi's surveillance population (numbers in the article)",
+    "effect_size": "",
+    "finding": "Among older people in Hanoi, deaths peaked in the coldest month of the study, February 2008; monthly temperature and mortality were clearly linked. Heat is not the only temperature risk in northern Viet Nam.",
+    "limit": "Monthly data hide short heat waves; one city.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf2-hanoi-injury",
+   "decision": "accept",
+   "title": "Temperature-related emergency injury visits in Hanoi, Vietnam",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10850667/",
+   "first_author": "Le et al.",
+   "venue": "Injury Prevention",
+   "date": "2024",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "Hanoi (Viet Nam)",
+    "sample_size": "39,313 emergency injury visits at 733 hospitals and clinics",
+    "effect_size": "relative risk increase 4.8% (95% CI 2.3 to 7.3); men 5.9% (3.0 to 8.9)",
+    "finding": "In Hanoi, a 5 °C rise in same-day temperature was linked to about 5% more emergency injury visits, with a larger rise among men.",
+    "limit": "Injury causes and work were not recorded; one city over three years.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf2-hanoi-resp",
+   "decision": "accept",
+   "title": "The Association Between Ambient Temperatures and Hospital Admissions Due to Respiratory Diseases in the Capital City of Vietnam",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9350518/",
+   "first_author": "Tran et al.",
+   "venue": "Frontiers in Public Health",
+   "date": "2022",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "Hanoi (Viet Nam)",
+    "sample_size": "34,653 admissions",
+    "effect_size": "RR 1.39 (1.26 to 1.54) at 13 °C; RR 1.21 (1.04 to 1.39) at 33 °C",
+    "finding": "In two Hanoi hospitals over one year, respiratory admissions rose on both cold and hot days, with the cold effect larger than the hot one.",
+    "limit": "One year and two hospitals; a brief report.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf2-ph-heatwave-defs",
+   "decision": "accept",
+   "title": "Exploring the effects of high temperature on mortality in four cities in the Philippines using various heat wave definitions in different mortality subgroups",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5645680/",
+   "first_author": "Seposo et al.",
+   "venue": "Global Health Action",
+   "date": "2017",
+   "review": {
+    "cycle": "invisible",
+    "grade": "peer",
+    "where": "four cities in the Philippines",
+    "sample_size": "daily deaths in four cities (numbers in the article)",
+    "effect_size": "",
+    "finding": "In four Philippine cities, most of the heat risk to life came from high temperatures themselves rather than from the extra effect of a heat wave, so warnings that wait for a multi-day heat wave may miss much of it.",
+    "limit": "2006 to 2010 data; the same data underlie the authors' 2015 and 2016 papers, which are not independent confirmations.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf2-ph-diarrhoea",
+   "decision": "accept",
+   "title": "Association between Ambient Temperature and Severe Diarrhoea in the National Capital Region, Philippines",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8346076/",
+   "first_author": "Chua et al.",
+   "venue": "International Journal of Environmental Research and Public Health",
+   "date": "2021",
+   "review": {
+    "cycle": "poverty",
+    "grade": "peer",
+    "where": "three districts of the National Capital Region (Philippines)",
+    "sample_size": "12 years of weekly cases",
+    "effect_size": "53.3% (95% CI 29.4% to 81.7%); 27.1% (0.7% to 60.4%)",
+    "finding": "In Metro Manila, deaths from severe diarrhoea were 53% higher in the hottest weeks than at the minimum-risk temperature, and hospital admissions with dehydration 27% higher.",
+    "limit": "Ecological weekly data; water supply and sanitation were not measured, so how much they offset the risk is unknown.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "src-lk-makassar-settlements",
+   "decision": "accept",
+   "title": "Chronic heat stress in tropical urban informal settlements",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8609203/",
+   "first_author": "Ramsay et al.",
+   "venue": "iScience",
+   "date": "2021",
+   "review": {
+    "cycle": "sleep",
+    "grade": "peer",
+    "where": "Makassar (Indonesia)",
+    "sample_size": "12 settlements",
+    "effect_size": "",
+    "finding": "Sensors in 12 informal settlements in Makassar showed chronic heat stress inside and outside homes that the weather stations underestimated; wet bulb globe temperatures regularly exceeded recommended limits for physical activity.",
+    "limit": "Measures heat, not health; one city.",
+    "outcome": "indoor air temperature, humidity and airflow",
+    "result_kind": "measured result",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf2-klang-valley",
+   "decision": "accept",
+   "title": "Assessment of heat stress contributing factors in the indoor environment among vulnerable populations in Klang Valley using principal component analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251149/",
+   "first_author": "Muhamad et al.",
+   "venue": "Scientific Reports",
+   "date": "2024",
+   "review": {
+    "cycle": "sleep",
+    "grade": "peer",
+    "where": "Klang Valley (Malaysia), urban and rural",
+    "sample_size": "108 respondents",
+    "effect_size": "principal components explained 64.3% (urban) and 71.5% (rural) of variability",
+    "finding": "Among 108 vulnerable residents of Klang Valley, the housing features that mattered most for heat were a missing ceiling, a roof that conducts heat, low ceilings and older buildings, alongside illness, medicines, age and outdoor work.",
+    "limit": "A small sample and self-reported factors; no indoor temperature was measured.",
+    "outcome": "indoor air temperature, physiological strain",
+    "result_kind": "participant-reported experience",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf2-refugee-settlements",
+   "decision": "accept",
+   "title": "Refugee settlements are highly exposed to extreme weather conditions",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10801877/",
+   "first_author": "Fransen et al.",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "date": "2023",
+   "review": {
+    "cycle": "displacement",
+    "grade": "peer",
+    "where": "the 20 largest refugee settlements worldwide, including Bangladesh",
+    "sample_size": "20 settlements",
+    "effect_size": "",
+    "finding": "The 20 largest refugee settlements are highly exposed to low rainfall, high temperatures and, in Bangladesh, extreme rainfall, on top of limited means to cope.",
+    "limit": "Exposure, not health or livelihood outcomes.",
+    "outcome": "income and financial security",
+    "result_kind": "measured result",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "pf2-cyp-heatwaves",
+   "decision": "accept",
+   "title": "Living through the heat: How urban children and young people experience and envision healthier cities",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12571289/",
+   "first_author": "Bwire et al.",
+   "venue": "PLOS Global Public Health",
+   "date": "2025",
+   "review": {
+    "cycle": "school",
+    "grade": "peer",
+    "where": "Accra, Kumasi, Ouagadougou, Port Harcourt, Manila and Dar es Salaam",
+    "sample_size": "2,269 responses",
+    "effect_size": "",
+    "finding": "In six cities including Manila, young people and parents described the health symptoms and disruption to daily life that heat waves brought, and named the changes they wanted in their cities.",
+    "limit": "An online survey recruited through advertisements, so it misses people without internet access; one Asian city.",
+    "outcome": "clinical health outcome, learning or work performance",
+    "result_kind": "participant-reported experience",
+    "transfer": "comparable"
+   }
+  },
+  {
+   "id": "pf2-metro-hhr",
+   "decision": "accept",
+   "title": "Shared insights for heat health risk adaptation in metropolitan areas of developing countries",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11068638/",
+   "first_author": "Yu et al.",
+   "venue": "iScience",
+   "date": "2024",
+   "review": {
+    "cycle": "cooling",
+    "grade": "model",
+    "where": "Beijing, Cairo, Jakarta, Mumbai, Rio de Janeiro and Tehran",
+    "sample_size": "six metropolitan areas",
+    "effect_size": "30.67% difference",
+    "finding": "Across six metropolitan areas including Jakarta and Mumbai, a heat health risk index was about 31% higher in compact built-up areas than in open ones; low vegetation inside the city and trees in the suburbs lowered it.",
+    "limit": "An index from satellite and census data, not observed health outcomes; a lower index does not establish a health benefit.",
+    "outcome": "surface temperature",
+    "result_kind": "modelled result",
+    "transfer": "local"
+   }
+  }
+ ]
+}

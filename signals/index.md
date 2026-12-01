@@ -1,7 +1,7 @@
 ---
 title: "Signals: which way heat policy is moving"
 url: https://beattheheat.asia/signals/
-updated: 2026-11-29
+updated: 2026-12-01
 licence: CC BY 4.0
 ---
 
@@ -17,27 +17,109 @@ Which way heat policy, finance, research and practice are moving in South and So
 
 Steps dated in the last 45 days, newest first: when each happened, not when Common Shade added it. Each links to its record, with the evidence behind it.
 
+- 1 December 2026Takes effect[Mandatory heat stress measures for outdoor work, including drinking water](#sig-singapore-mandatory-heat-measures-2026--d-rule--m-effective)Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026
 - 22 November 2026Adopted[A rule letting the Adaptation Fund receive a share of carbon-market proceeds](#sig-cop31-adaptation-fund-2026--d-proceeds--m-adopted)COP31 lets the Adaptation Fund receive a share of carbon-market proceeds
 - 22 November 2026Adopted[A task force to refine the adaptation indicators](#sig-belem-adaptation-indicators-2025--d-taskforce--m-tf-adopted)59 Belém Adaptation Indicators to measure progress on adaptation
 - 16 November 2026Funding announced[More than US$20 million in new support for the Cool Coalition's work on the Global Cooling Pledge](#sig-cop31-cooling-ministerial-2026--d-support--m-pledged)Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial
 - 16 November 2026Announced[A country-led, voluntary roadmap on heat resilience and sustainable cooling](#sig-cop31-cooling-ministerial-2026--d-roadmap--m-backed)Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial
 - 9 November 2026New finding[2026 will be one of the four warmest years on record](#sig-wmo-state-of-climate-2026)
-- 9 November 2026New finding[El Niño set to bring more heat into 2027](#sig-el-nino-2026-2027)
 
-5 more dated in the same 45 days are in the records below.
+6 more dated in the same 45 days are in the records below.
 
 ### Coming up
 
-- 1 December 2026Takes effect (scheduled)[Mandatory heat stress measures for outdoor work, including drinking water](#sig-singapore-mandatory-heat-measures-2026--d-rule--m-effective)Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026
 - 10 December 2026Next bulletin[NOAA Climate Prediction Center, ENSO Diagnostic Discussion](#el-nino-watch)
 
 A scheduled date is when a rule or plan is due to apply. Reaching it does not, by itself, show that it is applied.
 
-Follow without an account[Feed of records (Atom)](https://beattheheat.asia/signals/feed.xml)[Calendar of scheduled dates (2)](https://beattheheat.asia/signals/calendar.ics)[The monthly briefing](https://beattheheat.asia/whats-new/)
+Follow without an account[Feed of records (Atom)](https://beattheheat.asia/signals/feed.xml)[Calendar of scheduled dates (1)](https://beattheheat.asia/signals/calendar.ics)[The monthly briefing](https://beattheheat.asia/whats-new/)
 
 Every record
 
 ## Developments, newest first
+
+CommitmentLatest development 1 December 2026
+
+### [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](#sig-singapore-mandatory-heat-measures-2026)
+
+Ministry of Manpower, Singapore Singapore
+
+The Ministry of Manpower announced on 28 August 2026 that enhanced heat stress measures, including drinking water, become mandatory for outdoor work from 1 December 2026, giving employers three months to prepare. Measures that had been recommended become requirements.
+
+What is tracked (1 deliverable)
+
+#### Mandatory heat stress measures for outdoor work, including drinking water Rule or guideline
+
+- AdoptedTakes effect, 1 December 2026: original checked
+
+Announced: no separate evidence recorded. Delivered: not verified in the sources checked. No evaluation found. Funded: not tracked for this kind of deliverable.
+
+Next step, as the sources describe itInspection or enforcement reports after 1 December 2026. Commitment made by Ministry of Manpower, Singapore.
+
+Evidence, history and what is not known
+
+#### Mandatory heat stress measures for outdoor work, including drinking water
+
+Dated path, as far as the evidence showsAdopted 28 August 2026 Takes effect 1 December 2026
+
+- 28 August 2026 **Adopted**. Enhancements to the heat stress framework announced
+
+- [Ministry of Manpower, Singapore, 2026: Enhancements to heat stress framework (from 1 December 2026)](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework) Original
+The Ministry of Manpower announced the enhancements on 28 August 2026. original checked: checked 7 November 2026 for “28 August 2026”From the checked pageANNEX Share this page Share this page on facebook Tweet this page Email this page Print this page Last Updated: 28 August 2026 Information and Services Ministry of Manpower Social media About us Careers Contact us Feedback Share your views @ Reach Ministry…
+- [Rajah & Tann Asia, 2026: Heat stress management framework to be enhanced from 1 December 2026](https://www.rajahtannasia.com/viewpoints/heat-stress-management-framework-to-be-enhanced-from-1-december-2026/) Secondary
+A legal update describing the measures, including drinking water, from 1 December 2026. reported: checked 15 November 2026 for “1 December 2026”, “drinking water”From the checked pageThe enhanced Framework will take effect on 1 December 2026, giving employers time to review their workplace practices and put the necessary measures into place.
+
+- 1 December 2026 **Takes effect**. The measures become mandatory; this date alone does not show compliance
+
+- [Ministry of Manpower, Singapore, 2026: Enhancements to heat stress framework (from 1 December 2026)](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework) Original
+States that the measures take effect on 1 December 2026. original checked: checked 15 November 2026 for “1 December 2026”From the checked pageI encourage employers to use the next three months to review their workplace practices and put the necessary measures in place before the enhancements take effect on 1 December 2026.
+
+Not known yet
+
+- How compliance will be inspected and reported: not assessed in this record
+- Implementation after 1 December 2026: not yet possible to verify
+
+What would change this recordInspection or enforcement reports after 1 December 2026.
+
+ReviewRecord last reviewed 16 November 2026. Sources last checked 15 November 2026. Next review due 2 December 2026. [What a review covers](#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: Singapore
+
+**Type of protection**: Workplace heat protection
+
+**Equity provisions**: Named in the record: Water, sanitation and privacy
+
+**Who delivers**: Ministry of Manpower, Singapore
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Approved or adopted
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Common Shade's reading Interpretation
+
+**What has changed**: Heat stress measures for outdoor work, including drinking water, move from advice to requirements, announced on 28 August 2026 to apply from 1 December 2026.
+
+**Why it may matter for heat protection**: A requirement, rather than advice, can give workers, worker organisations and inspectors a common standard to refer to.
+
+**Decisions it could affect**: How employers prepare before 1 December; how worker organisations explain the new duties; what inspections cover.
+
+**What remains uncertain**: How compliance will be inspected and reported, and how far the measures reach subcontracted and migrant workers, are not assessed in this record.
+
+**What to examine next**: Inspection or enforcement reports after 1 December 2026, and the legal text that sets the duties.
+
+Interpretation by Common Shade, reviewed 16 November 2026, drawn only from the record above. It does not describe anyone's circumstances and is not an invitation to apply or partner.
+
+Explore on Common Shade[Heat-safe work](https://beattheheat.asia/actions/#heatrules)[Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/)
 
 Commitment[COP31 watch](#cop31)Latest development 22 November 2026
 
@@ -404,79 +486,17 @@ ReviewRecord last reviewed 17 November 2026. Sources last checked 26 November 20
 
 Explore on Common Shade[Heat action plans](https://beattheheat.asia/actions/#hap)[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)
 
-Commitment[COP31 watch](#cop31)Latest development November 2026
-
-### [WHO responds to El Niño's health risks at Grade 3](#sig-who-el-nino-response-2026)
-
-World Health Organization Global
-
-WHO is responding to El Niño's health risks at Grade 3 under a Strategic Preparedness and Response Plan for October 2026 to September 2027, and names heat among the risks it is preparing for. It is a plan for WHO's own response, published during COP31; it does not show what reaches clinics or households.
-
-What is tracked (1 deliverable)
-
-#### WHO's Strategic Preparedness and Response Plan for El Niño, October 2026 to September 2027 Plan
-
-- AdoptedAdopted, November 2026: original checked
-
-Announced: no separate evidence recorded. Funded and Delivered: not verified in the sources checked. No evaluation found.
-
-Next step, as the sources describe itSupport under the plan reaching countries in South and Southeast Asia. Commitment made by World Health Organization.
-
-Evidence, history and what is not known
-
-#### WHO's Strategic Preparedness and Response Plan for El Niño, October 2026 to September 2027
-
-- November 2026 **Adopted**. Published by WHO, with the response at Grade 3
-
-- [WHO, 2026: Global Preparedness and Response to El Niño-Related Public Health Risks and Emergencies - Strategic Preparedness and Response Plan](https://www.who.int/publications/m/item/who-global-preparedness-and-response-to-el-nino-related-public-health-risks-and-emergencies-strategic-preparedness-and-response-plan) Original
-WHO's plan, its Grade 3 response and its period. original checked: checked 18 November 2026 for “Strategic Preparedness and Response Plan”, “Grade 3”, “October 2026”, “September 2027”From the checked pageIt translates WHO’s Grade 3 response into coordinated action across headquarters, Regional Offices and Country Offices, while supporting nationally led preparedness and response.
-- [WHO: El Niño (emergency situation page)](https://www.who.int/emergencies/situations/el-nino) Original
-WHO names heat among El Niño's health risks. original checked: checked 18 November 2026 for “El Niño”, “heat”
-
-Not known yet
-
-- Funding for the plan: not verified
-- Which countries in South and Southeast Asia it prioritises: not verified
-
-What would change this recordSupport under the plan reaching countries in South and Southeast Asia.
-
-ReviewRecord last reviewed 18 November 2026. Sources last checked 26 November 2026. Next review due 27 November 2026. [What a review covers](#sg-method)
-
-Health and equity reach
-
-**Intended beneficiaries**: Not assessed
-
-**Setting and geography**: Global
-
-**Type of protection**: Warning and response systems; Healthcare and maternal services
-
-**Equity provisions**: Not assessed
-
-**Who delivers**: World Health Organization
-
-**Participation or governance**: Not assessed
-
-**Funding stage**: No funding milestone recorded: a policy step is not funded action
-
-**Implementation stage**: Approved or adopted
-
-**Evidence of actual reach**: Not assessed
-
-Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
-
-Explore on Common Shade[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)[Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)[Heat action plans](https://beattheheat.asia/actions/#hap)
-
 Showing the 8 newest of 33 records. [See all 33 records on one page](https://beattheheat.asia/signals/all/)
 
 Older records, newest first. Each opens here with its evidence; without JavaScript, on the page of every record.
 
+- [WHO responds to El Niño's health risks at Grade 3](https://beattheheat.asia/signals/all/#sig-who-el-nino-response-2026) Commitment · latest development November 2026
 - [The Antalya Compact for Energy Efficient Buildings opens for endorsement](https://beattheheat.asia/signals/all/#sig-cop31-antalya-compact-2026) Commitment · latest development 29 October 2026
 - [The Philippines issues guidelines on heat stress at work and on compensation for heat illness](https://beattheheat.asia/signals/all/#sig-philippines-heat-stress-advisories-2026) Commitment · latest development 27 October 2026
 - [Support for the Southeast Asia Heat Health Hub's next stage](https://beattheheat.asia/signals/all/#sig-sea-heat-health-hub-2026) Commitment · latest development 8 October 2026
 - [The first Global Heat Forum, in Bangkok](https://beattheheat.asia/signals/all/#sig-global-heat-forum-2026) Gathering · latest development 6 October 2026
 - [Only 35% of countries report health early warning systems for heat-related illness](https://beattheheat.asia/signals/all/#sig-ifrc-heat-warnings-2026) Finding · latest development October 2026
 - [98% of surveyed maternity and newborn clinicians say they have cared for a pregnant woman they believe heat harmed](https://beattheheat.asia/signals/all/#sig-clinicians-heat-pregnancy-2026) Finding · latest development September 2026
-- [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/all/#sig-singapore-mandatory-heat-measures-2026) Commitment · latest development 28 August 2026
 - [India adds heatwaves to its notified natural calamities](https://beattheheat.asia/signals/all/#sig-india-heatwave-calamity-2026) Commitment · latest development August 2026
 - [World Bank: extreme heat already costs jobs and growth in South Asia's cities](https://beattheheat.asia/signals/all/#sig-world-bank-livable-future-2026) Finding · latest development 29 July 2026
 - [Bengaluru's city corporations announce first heat resilience money](https://beattheheat.asia/signals/all/#sig-bengaluru-heat-resilience-2026) Commitment · latest development 15 July 2026

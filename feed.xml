@@ -5,8 +5,85 @@
   <link href="https://beattheheat.asia/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://beattheheat.asia/growing/" rel="alternate" type="text/html"/>
   <id>https://beattheheat.asia/</id>
-  <updated>2026-11-30T00:00:00Z</updated>
+  <updated>2026-12-01T00:00:00Z</updated>
   <rights>CC BY 4.0</rights>
+  <entry>
+    <title>Power cuts in hot weather</title>
+    <link href="https://beattheheat.asia/growing/#g-q-outage-heat-2026-12-01" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-q-outage-heat-2026-12-01</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>After a typhoon cut power in hot weather in Tokyo, heat-illness ambulance transports about doubled for up to six days; a US model found a blackout during a heat wave more than doubled estimated heat deaths. Neither study is from a hot, low-water spell in South or Southeast Asia.</summary>
+  </entry>
+  <entry>
+    <title>People who depend on power</title>
+    <link href="https://beattheheat.asia/growing/#g-q-power-dependent-2026-12-01" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-q-power-dependent-2026-12-01</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>In Florida, nursing home residents who lost power after a hurricane had higher odds of dying within a week and a month; how many people in the region rely on powered devices is still not counted.</summary>
+  </entry>
+  <entry>
+    <title>Hot and polluted days</title>
+    <link href="https://beattheheat.asia/growing/#g-q-joint-alerts-2026-12-01" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-q-joint-alerts-2026-12-01</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>A global model found days that are both hot and polluted becoming more frequent, with India carrying by far the largest burden among the most affected countries; it does not test whether one joint warning protects people better.</summary>
+  </entry>
+  <entry>
+    <title>Greening and who stays</title>
+    <link href="https://beattheheat.asia/growing/#g-q-green-rents-2026-12-01" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-q-green-rents-2026-12-01</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>A scoping review of 15 studies, none from Asia, found longtime residents of greening, gentrifying neighbourhoods felt less welcome and often used new green space less; rents and moves in Asian cities remain unstudied.</summary>
+  </entry>
+  <entry>
+    <title>Who can afford to keep cool</title>
+    <link href="https://beattheheat.asia/growing/#g-q-cooling-access-2026-12-01" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-q-cooling-access-2026-12-01</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>Household surveys in India and Indonesia show air conditioning concentrated among richer, urban, better-housed and better-educated households, with a projected cooling deficit for tens of millions of families; a California study finds ownership and vulnerability do not line up simply. Direct measures of who cannot afford to run cooling are still missing.</summary>
+  </entry>
+  <entry>
+    <title>Heat and moving away</title>
+    <link href="https://beattheheat.asia/growing/#g-q-heat-moves-2026-12-01" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-q-heat-moves-2026-12-01</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>Over 21 years in rural Pakistan, heat stress increased long-term migration of men through lost income, while floods, which drew relief, did not; where people land is still not followed.</summary>
+  </entry>
+  <entry>
+    <title>Reaching a cool place</title>
+    <link href="https://beattheheat.asia/growing/#g-q-cool-refuge-access-2026-12-01" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-q-cool-refuge-access-2026-12-01</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>Two hours in a cool room lowered older adults' core temperature, but most of the benefit faded on return to the heat; only about half of heat-vulnerable areas in New York State were within walking distance of a cooling centre. Neither study is about people without secure housing in Asia.</summary>
+  </entry>
+  <entry>
+    <title>Keeping in touch with people living alone</title>
+    <link href="https://beattheheat.asia/growing/#g-q-assisted-access-2026-12-01" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-q-assisted-access-2026-12-01</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>In Rome, areas where a community programme kept in touch with isolated people over 80 had fewer excess deaths in heat waves than comparable areas; the comparison is ecological, not a trial.</summary>
+  </entry>
+  <entry>
+    <title>Heat and severe diarrhoea</title>
+    <link href="https://beattheheat.asia/growing/#g-q-child-diarrhoea-2026-12-01" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-q-child-diarrhoea-2026-12-01</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>In Metro Manila, deaths from severe diarrhoea were higher in the hottest weeks; the study did not measure water, sanitation or rehydration, so how much they offset the risk is still unknown.</summary>
+  </entry>
+  <entry>
+    <title>Heat inside informal homes</title>
+    <link href="https://beattheheat.asia/growing/#g-q-night-recovery-2026-12-01" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-q-night-recovery-2026-12-01</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>Sensors in 12 informal settlements in Makassar showed chronic heat stress inside homes that weather stations underestimated; sleep and next-day work were not measured.</summary>
+  </entry>
+  <entry>
+    <title>Counting heat deaths</title>
+    <link href="https://beattheheat.asia/growing/#g-q-uncounted-2026-12-01" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-q-uncounted-2026-12-01</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>In four Philippine cities, most of the heat risk to life came from high temperatures themselves rather than the extra effect of a heat wave, so counting only heat-wave deaths misses much of it.</summary>
+  </entry>
   <entry>
     <title>New studies on heat, health, work and homes</title>
     <link href="https://beattheheat.asia/growing/#g-pmc-frontiers-scan" rel="alternate" type="text/html"/>
@@ -139,82 +216,5 @@
     <id>https://beattheheat.asia/growing/#g-heat-insurance</id>
     <updated>2026-11-29T00:00:00Z</updated>
     <summary>Heat insurance explained for workers, insurers, data teams, funders, governments and researchers: how a contract works, why some losses go unpaid, what a premium has to cover, and what funders can ask. One record per product version, organisations, rules, datasets and evaluations, and learning tools on invented data.</summary>
-  </entry>
-  <entry>
-    <title>Who is doing what about heat, in nine more cities</title>
-    <link href="https://beattheheat.asia/growing/#g-city-ecosystems-nine" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-city-ecosystems-nine</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>The Bengaluru deep dive now has nine siblings: Delhi, Mumbai, Ahmedabad, Kolkata, Chennai, Hyderabad, Bhubaneswar, Dhaka and Kathmandu. Each follows heat work activity by activity, from Ahmedabad's cool roofs and heat insurance to Dhaka's Red Crescent early action and Hyderabad's cool roof policy, with plans kept apart from delivery, and where the public record is thin, as in Kolkata and Kathmandu, the page says so.</summary>
-  </entry>
-  <entry>
-    <title>Heat Opportunities: where you could help, and what is open now</title>
-    <link href="https://beattheheat.asia/growing/#g-heat-opportunities" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-heat-opportunities</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>One search for jobs, individual consultancies, fellowships, grants, research calls and tenders on extreme heat, each saying why it matters for heat in the listing's own words, with deadlines as published. Behind it, every organisation in the heat network had its public opportunity pages checked, and the page says plainly how many could be read.</summary>
-  </entry>
-  <entry>
-    <title>Living Knowledge: local practices for living with heat</title>
-    <link href="https://beattheheat.asia/growing/#g-living-knowledge" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-living-knowledge</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>Earthen water pots, mud and thatch roofs, cooking at the edges of the day, shifting work to cooler hours: practices people across South and Southeast Asia already use, each recorded with what kind of evidence exists, where it stops working, and who has to decide, pay or carry the labour to keep it usable.</summary>
-  </entry>
-  <entry>
-    <title>Bengaluru: who is doing what about heat?</title>
-    <link href="https://beattheheat.asia/growing/#g-bengaluru-ecosystem" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-bengaluru-ecosystem</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>The first city deep dive follows heat work in Bengaluru activity by activity: the new Bengaluru Heat Collective and its eleven founding members, ward climate plans and their first budgets, a national heat pilot run through one city corporation, seasonal cooling centres and kits for outdoor workers, and the tools anyone can use. Plans are kept apart from delivery, announced money from money spent, and membership from any role.</summary>
-  </entry>
-  <entry>
-    <title>Heat in markets and street vending: a market plan, an intervention library and a worksheet</title>
-    <link href="https://beattheheat.asia/growing/#g-market-heat" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-market-heat</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>A sibling of Heat inside factories follows heat through an open street market by zone and by hour, from wholesale loading at dawn to unsold stock at dusk. Its library of measures, from storm-proof shade and women-safe toilets to stall-minding rosters, protected porter turns and pitch protection before upgrades, gives each one's evidence type and limits, with a finder, comparison, worked examples and a one-page worksheet for vendor associations and market teams.</summary>
-  </entry>
-  <entry>
-    <title>Heat, health and the ability to act: who can use protection, and what makes it possible</title>
-    <link href="https://beattheheat.asia/growing/#g-heat-health-equity" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-heat-health-equity</id>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Three new pages follow protection from a cooler room or a paid break to whether people can actually use it: a home that is also a workplace, care that continues through heat, and rest without losing income, each with an interaction, connected settings and what remains unknown.</summary>
-  </entry>
-  <entry>
-    <title>Equity questions now run through planning, solutions, heat plans and funding</title>
-    <link href="https://beattheheat.asia/growing/#g-equity-across-tools" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-equity-across-tools</id>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>The plan workbook gains an equity and accommodation check; the Solutions library an Equity and access filter with a usability panel on every card; the India archive a first review of documented health and equity provisions in seven plans; and funding and Signals records a health and equity reach panel.</summary>
-  </entry>
-  <entry>
-    <title>The wet-bulb wall shows how heat and humidity together limit cooling</title>
-    <link href="https://beattheheat.asia/growing/#g-wet-bulb-wall" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-wet-bulb-wall</id>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Readers can drag temperature and humidity across a chart shaded by calculated wet-bulb temperature, compare six cities’ latest modelled weather, switch on measured limits from chamber studies, and see why the same weather leaves people with different ways to protect themselves.</summary>
-  </entry>
-  <entry>
-    <title>Heat futures sets projected heat near six cities beside who could be protected</title>
-    <link href="https://beattheheat.asia/growing/#g-heat-futures" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-heat-futures</id>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Projected hot days, hot nights and hottest days around 2030 and 2050 for the grid cell near each of six cities under three emissions paths sit beside a separate, illustrative panel showing how the start, pace and reach of protection change who is covered, and what a later start costs in years without protection.</summary>
-  </entry>
-  <entry>
-    <title>Common Shade’s logo, colours, films and channels now sit together on one Brand &amp; Media page</title>
-    <link href="https://beattheheat.asia/growing/#g-brand-media" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-brand-media</id>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Partners, journalists and teachers asked to use the logo or show a film can now download the current logo files and pack, copy the colours, find any narrated film on the site with its captions and related page, and reach the official channels, which also join the footer of every page.</summary>
-  </entry>
-  <entry>
-    <title>What COP31 adopted for heat, and what it did not</title>
-    <link href="https://beattheheat.asia/growing/#g-cop31-closing" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-cop31-closing</id>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>COP31 ended without its cover decision; separate decisions set up a task force to refine the adaptation indicators and let the Adaptation Fund receive a share of carbon-market proceeds, each recorded at the adopted step only. No figure was set for tripling adaptation finance and no negotiated decision specific to heat was found, and the watch now sits folded below the El Niño watch on Signals.</summary>
   </entry>
 </feed>

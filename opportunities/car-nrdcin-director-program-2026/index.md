@@ -1,7 +1,7 @@
 ---
 title: "Director of Program (NRDC India)"
 url: https://beattheheat.asia/opportunities/car-nrdcin-director-program-2026/
-updated: 2026-10-01
+updated: 2026-12-01
 licence: CC BY 4.0
 ---
 
@@ -13,7 +13,7 @@ licence: CC BY 4.0
 
 [NRDC India](https://beattheheat.asia/heat-network/#org-nrdc-india) · New Delhi, India (hybrid; 30-40% domestic and international travel).
 
-JobFor individualsHeat-network organisationClosed by providerVerified
+JobFor individualsHeat-network organisationDeadline passedVerified
 
 **Location**: New Delhi, India (hybrid; 30-40% domestic and international travel). Hybrid
 
@@ -33,7 +33,7 @@ JobFor individualsHeat-network organisationClosed by providerVerified
 
 **How to apply**: As described on the official listing.
 
-Not openThe source says applications are closed. This listing is kept in the archive for the record.
+Not openThe deadline day has ended everywhere. This listing is kept in the archive for the record.
 
 [View official listing](https://www.nrdcindia.org/jobdetail/Director-of-program)
 [Share on WhatsApp](https://wa.me/?text=Director%20of%20Program%2C%20NRDC%20India%0ALocation%3A%20New%20Delhi%2C%20India%20(hybrid%3B%2030-40%25%20domestic%20and%20international%20travel).%0ADeadline%3A%2030%20November%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nrdcin-director-program-2026%2F)

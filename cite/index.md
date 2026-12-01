@@ -1,7 +1,7 @@
 ---
 title: "Cite and reuse"
 url: https://beattheheat.asia/cite/
-updated: 2026-11-17
+updated: 2026-12-01
 licence: CC BY 4.0
 ---
 
@@ -17,7 +17,7 @@ Everything on Common Shade is free to use, share and adapt under CC BY 4.0, with
 
 Every page carries a ready citation at its foot. For the site as a whole:
 
-Common Shade. *Extreme heat in South and Southeast Asia: a shared map of consequences, cycles and protection.* beattheheat.asia. Updated November 2026. CC BY 4.0.
+Common Shade. *Extreme heat in South and Southeast Asia: a shared map of consequences, cycles and protection.* beattheheat.asia. Updated December 2026. CC BY 4.0.
 
 When you cite a figure, please cite its original source too: each one is linked where it appears, and listed in [Sources and references](https://beattheheat.asia/sources/).
 

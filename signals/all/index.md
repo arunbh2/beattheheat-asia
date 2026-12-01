@@ -1,7 +1,7 @@
 ---
 title: "Signals: every record"
 url: https://beattheheat.asia/signals/all/
-updated: 2026-11-28
+updated: 2026-12-01
 licence: CC BY 4.0
 ---
 
@@ -12,6 +12,89 @@ Signals
 # Every record
 
 Every record on Signals, newest first, with its evidence. The main Signals page adds what moved, filters, saved records and the watches.
+
+CommitmentLatest development 1 December 2026
+
+### [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026)
+
+Ministry of Manpower, Singapore Singapore
+
+The Ministry of Manpower announced on 28 August 2026 that enhanced heat stress measures, including drinking water, become mandatory for outdoor work from 1 December 2026, giving employers three months to prepare. Measures that had been recommended become requirements.
+
+What is tracked (1 deliverable)
+
+#### Mandatory heat stress measures for outdoor work, including drinking water Rule or guideline
+
+- AdoptedTakes effect, 1 December 2026: original checked
+
+Announced: no separate evidence recorded. Delivered: not verified in the sources checked. No evaluation found. Funded: not tracked for this kind of deliverable.
+
+Next step, as the sources describe itInspection or enforcement reports after 1 December 2026. Commitment made by Ministry of Manpower, Singapore.
+
+Evidence, history and what is not known
+
+#### Mandatory heat stress measures for outdoor work, including drinking water
+
+Dated path, as far as the evidence showsAdopted 28 August 2026 Takes effect 1 December 2026
+
+- 28 August 2026 **Adopted**. Enhancements to the heat stress framework announced
+
+- [Ministry of Manpower, Singapore, 2026: Enhancements to heat stress framework (from 1 December 2026)](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework) Original
+The Ministry of Manpower announced the enhancements on 28 August 2026. original checked: checked 7 November 2026 for “28 August 2026”From the checked pageANNEX Share this page Share this page on facebook Tweet this page Email this page Print this page Last Updated: 28 August 2026 Information and Services Ministry of Manpower Social media About us Careers Contact us Feedback Share your views @ Reach Ministry…
+- [Rajah & Tann Asia, 2026: Heat stress management framework to be enhanced from 1 December 2026](https://www.rajahtannasia.com/viewpoints/heat-stress-management-framework-to-be-enhanced-from-1-december-2026/) Secondary
+A legal update describing the measures, including drinking water, from 1 December 2026. reported: checked 15 November 2026 for “1 December 2026”, “drinking water”From the checked pageThe enhanced Framework will take effect on 1 December 2026, giving employers time to review their workplace practices and put the necessary measures into place.
+
+- 1 December 2026 **Takes effect**. The measures become mandatory; this date alone does not show compliance
+
+- [Ministry of Manpower, Singapore, 2026: Enhancements to heat stress framework (from 1 December 2026)](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework) Original
+States that the measures take effect on 1 December 2026. original checked: checked 15 November 2026 for “1 December 2026”From the checked pageI encourage employers to use the next three months to review their workplace practices and put the necessary measures in place before the enhancements take effect on 1 December 2026.
+
+Not known yet
+
+- How compliance will be inspected and reported: not assessed in this record
+- Implementation after 1 December 2026: not yet possible to verify
+
+What would change this recordInspection or enforcement reports after 1 December 2026.
+
+ReviewRecord last reviewed 16 November 2026. Sources last checked 15 November 2026. Next review due 2 December 2026. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: Singapore
+
+**Type of protection**: Workplace heat protection
+
+**Equity provisions**: Named in the record: Water, sanitation and privacy
+
+**Who delivers**: Ministry of Manpower, Singapore
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Approved or adopted
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Common Shade's reading Interpretation
+
+**What has changed**: Heat stress measures for outdoor work, including drinking water, move from advice to requirements, announced on 28 August 2026 to apply from 1 December 2026.
+
+**Why it may matter for heat protection**: A requirement, rather than advice, can give workers, worker organisations and inspectors a common standard to refer to.
+
+**Decisions it could affect**: How employers prepare before 1 December; how worker organisations explain the new duties; what inspections cover.
+
+**What remains uncertain**: How compliance will be inspected and reported, and how far the measures reach subcontracted and migrant workers, are not assessed in this record.
+
+**What to examine next**: Inspection or enforcement reports after 1 December 2026, and the legal text that sets the duties.
+
+Interpretation by Common Shade, reviewed 16 November 2026, drawn only from the record above. It does not describe anyone's circumstances and is not an invitation to apply or partner.
+
+Explore on Common Shade[Heat-safe work](https://beattheheat.asia/actions/#heatrules)[Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/)
 
 Commitment[COP31 watch](https://beattheheat.asia/signals/#cop31)Latest development 22 November 2026
 
@@ -725,91 +808,6 @@ Sources and review
 ReviewRecord last reviewed 19 November 2026. Sources last checked 20 November 2026. Next review due 27 November 2026. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Explore on Common Shade[Heat-safe pregnancy and newborn care](https://beattheheat.asia/actions/#maternalheat)[Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)
-
-CommitmentLatest development 28 August 2026
-
-### [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026)
-
-Ministry of Manpower, Singapore Singapore
-
-The Ministry of Manpower announced on 28 August 2026 that enhanced heat stress measures, including drinking water, become mandatory for outdoor work from 1 December 2026, giving employers three months to prepare. Measures that had been recommended become requirements.
-
-Takes effect: Mandatory heat stress measures for outdoor work, including drinking water: 1 December 2026. Reaching this date will not, by itself, show the rule is being followed.
-
-What is tracked (1 deliverable)
-
-#### Mandatory heat stress measures for outdoor work, including drinking water Rule or guideline
-
-- AdoptedAdopted, 28 August 2026: original checked
-
-Announced: no separate evidence recorded. Delivered: not verified in the sources checked. No evaluation found. Funded: not tracked for this kind of deliverable.
-
-Next step, as the sources describe itInspection or enforcement reports after 1 December 2026. Commitment made by Ministry of Manpower, Singapore.
-
-Evidence, history and what is not known
-
-#### Mandatory heat stress measures for outdoor work, including drinking water
-
-Dated path, as far as the evidence showsAdopted 28 August 2026 Takes effect 1 December 2026 (scheduled)
-
-- 28 August 2026 **Adopted**. Enhancements to the heat stress framework announced
-
-- [Ministry of Manpower, Singapore, 2026: Enhancements to heat stress framework (from 1 December 2026)](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework) Original
-The Ministry of Manpower announced the enhancements on 28 August 2026. original checked: checked 7 November 2026 for “28 August 2026”From the checked pageANNEX Share this page Share this page on facebook Tweet this page Email this page Print this page Last Updated: 28 August 2026 Information and Services Ministry of Manpower Social media About us Careers Contact us Feedback Share your views @ Reach Ministry…
-- [Rajah & Tann Asia, 2026: Heat stress management framework to be enhanced from 1 December 2026](https://www.rajahtannasia.com/viewpoints/heat-stress-management-framework-to-be-enhanced-from-1-december-2026/) Secondary
-A legal update describing the measures, including drinking water, from 1 December 2026. reported: checked 15 November 2026 for “1 December 2026”, “drinking water”From the checked pageThe enhanced Framework will take effect on 1 December 2026, giving employers time to review their workplace practices and put the necessary measures into place.
-
-- 1 December 2026 **Takes effect** Scheduled, not yet reached. The measures become mandatory; this date alone does not show compliance
-
-- [Ministry of Manpower, Singapore, 2026: Enhancements to heat stress framework (from 1 December 2026)](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework) Original
-States that the measures take effect on 1 December 2026. original checked: checked 15 November 2026 for “1 December 2026”From the checked pageI encourage employers to use the next three months to review their workplace practices and put the necessary measures in place before the enhancements take effect on 1 December 2026.
-
-Not known yet
-
-- How compliance will be inspected and reported: not assessed in this record
-- Implementation after 1 December 2026: not yet possible to verify
-
-What would change this recordInspection or enforcement reports after 1 December 2026.
-
-ReviewRecord last reviewed 16 November 2026. Sources last checked 15 November 2026. Next review due 2 December 2026. [What a review covers](https://beattheheat.asia/signals/#sg-method)
-
-Health and equity reach
-
-**Intended beneficiaries**: Not assessed
-
-**Setting and geography**: Singapore
-
-**Type of protection**: Workplace heat protection
-
-**Equity provisions**: Named in the record: Water, sanitation and privacy
-
-**Who delivers**: Ministry of Manpower, Singapore
-
-**Participation or governance**: Not assessed
-
-**Funding stage**: No funding milestone recorded: a policy step is not funded action
-
-**Implementation stage**: Approved or adopted
-
-**Evidence of actual reach**: Not assessed
-
-Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
-
-Common Shade's reading Interpretation
-
-**What has changed**: Heat stress measures for outdoor work, including drinking water, move from advice to requirements, announced on 28 August 2026 to apply from 1 December 2026.
-
-**Why it may matter for heat protection**: A requirement, rather than advice, can give workers, worker organisations and inspectors a common standard to refer to.
-
-**Decisions it could affect**: How employers prepare before 1 December; how worker organisations explain the new duties; what inspections cover.
-
-**What remains uncertain**: How compliance will be inspected and reported, and how far the measures reach subcontracted and migrant workers, are not assessed in this record.
-
-**What to examine next**: Inspection or enforcement reports after 1 December 2026, and the legal text that sets the duties.
-
-Interpretation by Common Shade, reviewed 16 November 2026, drawn only from the record above. It does not describe anyone's circumstances and is not an invitation to apply or partner.
-
-Explore on Common Shade[Heat-safe work](https://beattheheat.asia/actions/#heatrules)[Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/)
 
 CommitmentLatest development August 2026
 
