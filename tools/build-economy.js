@@ -57,6 +57,11 @@ const SEG = J("segments.json"), BIZ = HB.load().public, INV = J("investors.json"
   const RFT = { philanthropy: "philanthropy", mdb: "mdb", facility: "humanitarian-fund" };
   require("./riskfin-data.js").actors.filter(a => a.side === "supply" && RFT[a.type]).forEach(a =>
     add(a.n, RFT[a.type], { text: a.role ? a.role.replace(/\.$/, "") : "Named in the research on paying when heat strikes", url: "", label: "", page: "/paying-when-heat-strikes/#who" }, a.url));
+  // grants for heat that the OECD's private philanthropy data reports, each shown only once the funder's own record
+  // passed the content check (research/2026-12/oecd-philanthropy/): one grant per line, amount as that record publishes it
+  const OPG = require("./source-gate.js"), SITEOF = { "Wellcome Trust": "https://wellcome.org/", "Gates Foundation": "https://www.gatesfoundation.org/" };
+  require("../research/2026-12/oecd-philanthropy/grants.js").G.filter(g => OPG.passed(g.id)).forEach(g =>
+    add(g.funder, "philanthropy", { text: `${g.title}: ${g.recipient}, ${g.year}, ${g.amount} ${g.url.includes("grantnav") ? "awarded" : "committed"} (work in ${g.where})`, url: g.url, label: g.url.includes("grantnav") ? "Grant record (360Giving GrantNav)" : "Grant record (Gates Foundation)" }, SITEOF[g.funder]));
 }
 const plainSeg = id => PL.segments[id] || {};
 // research text shown to readers: drop the researchers' checking notes after a semicolon, and use everyday words
