@@ -1,7 +1,7 @@
 ---
 title: "El Niño and heat in Asia"
 url: https://beattheheat.asia/el-nino/
-updated: 2026-11-30
+updated: 2026-12-01
 licence: CC BY 4.0
 ---
 
@@ -249,7 +249,7 @@ El Niño watch
 
 **Next scheduled bulletin**: 10 December 2026
 
-**What changed?** No substantive change since NOAA's discussion of 12 November 2026: no newer monthly discussion has been issued (the next is due 10 December 2026). NOAA's weekly update of 23 November, the Bureau of Meteorology's weekly values to 22 November and ASMC's status page are consistent with it. WMO's update of 20 November 2026 is a project update on preparedness, not a new forecast.
+**What changed?** No substantive change in NOAA's outlook since its discussion of 12 November 2026; the next is due 10 December 2026. Since then: NOAA's weekly update of 30 November keeps the El Niño Advisory, with a weekly Niño 3.4 departure of +2.4 °C; IMD's winter outlook of 30 November says very strong El Niño conditions prevail and are likely to persist till May 2027; ASMC's status of 20 November predicts a peak during November to December 2026. Press reports of IMD's briefing on 30 November describe November's Niño 3.4 value as unprecedented but differ on the peak: one reports +2.46 °C and a peak in November, another quotes IMD as saying the event peaked between August and October. IMD's written outlook gives neither the figure nor the month; read them as reports until IMD's November bulletin is published. WMO's update of 20 November 2026 is a project update on preparedness, not a new forecast.
 
 ### Observed What the measurements show
 
@@ -319,11 +319,13 @@ Issuer and bulletin | Issued | Covers | Index or variable | What it says |
 [NOAA Climate Prediction Center](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml)
 ENSO Diagnostic Discussion | 12 November 2026 | through January to March 2027 · Tropical Pacific | Relative Oceanic Niño Index (RONI), Niño-3.4 region, 1991–2020 base, ±0.5 °C thresholds | Observed and forecast A strong-to-very strong El Niño is likely through January to March 2027 (a greater than 79% chance), before it begins to weaken in early 2027. |
 [NOAA Climate Prediction Center](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.pdf)
-ENSO: Recent Evolution, Current Status and Predictions (weekly update) | 23 November 2026 | recent weeks to 23 November 2026 · Tropical Pacific | Weekly Niño indices and RONI (weekly values are not three-month indices) | Observed A weekly monitoring summary between monthly discussions, not a new outlook. Suppressed convection and rainfall has persisted over Indonesia since June 2026. |
+ENSO: Recent Evolution, Current Status and Predictions (weekly update) | 30 November 2026 | recent weeks to 30 November 2026 · Tropical Pacific | Weekly Niño indices and RONI (weekly values are not three-month indices) | Observed A weekly monitoring summary between monthly discussions, not a new outlook. It keeps the El Niño Advisory; the latest weekly Niño 3.4 departure is +2.4 °C (a weekly value, not the three-month RONI). Suppressed convection and rainfall has persisted over Indonesia since June 2026. |
 [Australian Bureau of Meteorology](https://www.bom.gov.au/climate/enso/)
 Climate driver update: ENSO and the Indian Ocean | November 2026 | week ending 22 November 2026; outlook to March to May 2027 (southern autumn) · Tropical Pacific and Indian Ocean | Weekly relative Niño3.4 (not RONI); weekly Indian Ocean Dipole index | Observed and forecast Weekly relative Niño3.4 of +2.67 °C for the week ending 22 November 2026, below the event's peak so far of +2.88 °C. Most models expect warming to peak in December or January and to stay above El Niño thresholds into the southern autumn of 2027 (March to May 2027). The Bureau notes that a strong Niño3.4 signal does not necessarily mean strong impacts. |
 [ASEAN Specialised Meteorological Centre](https://asmc.asean.org/asmc-el-nino/)
-Regional Climate: El Niño / La Niña (status with October 2026 values) | November 2026 | October 2026, and August to October 2026; outlook to April 2027 · Niño3.4 region, read for Southeast Asia | Relative Niño3.4; RONI (three-month); events classified at ±0.65 °C | Observed and forecast Relative Niño3.4 of 2.3 °C for October 2026 and 2.0 °C for August to October 2026. The index is predicted to peak during November to December 2026; strong El Niño conditions are predicted to persist until February to March 2027, with El Niño continuing until at least March to April 2027; most models (more than 70%) predict El Niño will still be present in April 2027. |
+Regional Climate: El Niño / La Niña (status updated 20 November 2026, with October 2026 values) | 20 November 2026 | October 2026, and August to October 2026; outlook to April 2027 · Niño3.4 region, read for Southeast Asia | Relative Niño3.4; RONI (three-month); events classified at ±0.65 °C | Observed and forecast Relative Niño3.4 of 2.3 °C for October 2026 and 2.0 °C for August to October 2026. The index is predicted to peak during November to December 2026; strong El Niño conditions are predicted to persist until February to March 2027, with El Niño continuing until at least March to April 2027; most models (more than 70%) predict El Niño will still be present in April 2027. |
+[India Meteorological Department](https://mausam.imd.gov.in/Forecast/marquee_data/Press_release_LRF_DJF_2026-27.pdf)
+Seasonal outlook for the winter season (December 2026 to February 2027), press release | 30 November 2026 | current conditions; El Niño outlook to May 2027 · Pacific and Indian Oceans, read for India | IMD's Climate Forecast System models; Dipole Mode Index | Observed and forecast Very strong El Niño conditions prevail over the Pacific Ocean and, according to IMD's Climate Forecast System models, are likely to persist till May 2027. The Dipole Mode Index has crossed the threshold for a positive Indian Ocean Dipole event, while the models indicate neutral conditions are likely during December 2026. |
 [India Meteorological Department](https://mausam.imd.gov.in/ClimateInformation/imdweb/CLIMATE_FCST/Bulletin/ENSO_IOD_Update_Bulletin.pdf)
 ENSO and IOD Bulletin, October 2026 | October 2026 | September 2026; outlook through January to March 2027 · Tropical Pacific and Indian Ocean, read for India | Niño 3.4 SST anomaly, ±0.5 °C (Monsoon Mission Coupled Forecast System, September 2026 start); Dipole Mode Index, ±0.4 °C | Observed and forecast A high likelihood of strong-to-very strong El Niño conditions persisting through January to March 2027. Neutral Indian Ocean Dipole conditions prevail and are most likely to continue; IMD notes some international centres expect the positive phase to continue in the near term. This was IMD's latest bulletin online on 26 November 2026. |
 [World Meteorological Organization](https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-ndj2026)
@@ -333,7 +335,7 @@ El Niño/La Niña Update (WMO's latest quarterly update; no newer one was found 
 [ASEAN Specialised Meteorological Centre](https://asmc.asean.org/asmc-seasonal-outlook/)
 Seasonal forecast for November 2026 to January 2027 | 5 November 2026 | November 2026 to January 2027 · ASEAN region | Multi-model rainfall and temperature terciles | Forecast Below-normal rainfall over parts of the southeastern and northeastern Maritime Continent and southeastern mainland Southeast Asia, and above-normal temperature over the ASEAN region. National services hold the national-scale outlook. |
 
-**The Indian Ocean.** Agencies read the Indian Ocean Dipole differently, because each uses its own index and threshold. The Bureau of Meteorology reports a weekly index of +0.53 °C for the week ending 22 November 2026 and expects the positive event to weaken and return to neutral in early southern summer; ASMC expects positive conditions to return to neutral in January 2027; IMD's October bulletin reports neutral conditions on its ±0.4 °C threshold. Read each with its own date; they are not averaged.
+**The Indian Ocean.** Agencies read the Indian Ocean Dipole differently, because each uses its own index and threshold. The Bureau of Meteorology reports a weekly index of +0.53 °C for the week ending 22 November 2026 and expects the positive event to weaken and return to neutral in early southern summer; ASMC expects positive conditions to return to neutral in January 2027; IMD's October bulletin reported neutral conditions on its ±0.4 °C threshold; its winter outlook of 30 November 2026 reports that the Dipole Mode Index has crossed the threshold for a positive event, with neutral conditions likely during December 2026. Read each with its own date; they are not averaged.
 
 The El Niño watch on [Signals](https://beattheheat.asia/signals/#el-nino-watch) shows the same bulletin. NOAA's own page for the current discussion is [its ENSO Diagnostic Discussion](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml), and this one stays available as [its archived copy](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_nov2026/ensodisc.pdf).
 
@@ -439,7 +441,7 @@ Sources: [ASEAN Specialised Meteorological Centre, 5 November 2026](https://asmc
 
 ## Sources and how they were checked
 
-Each source below was opened by the GitHub source check, and a claim reaches this page only when every term it rests on was found. A page that only opened is not evidence. Sources were last checked on 26 November 2026.
+Each source below was opened by the GitHub source check, and a claim reaches this page only when every term it rests on was found. A page that only opened is not evidence. Sources were last checked on 1 December 2026.
 
 - [NOAA Climate Prediction Center: ENSO Diagnostic Discussion](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml)issued 12 November 2026 · Tropical Pacific · ENSO status and outlook · Relative Oceanic Niño Index (RONI), 1991–2020 base
 - [NOAA Climate Prediction Center: Official NOAA CPC ENSO Probabilities](https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities/)issued November 2026 · Niño-3.4 region (170–120W, 5S–5N) · Chance of El Niño, neutral, La Niña by 3-month season · RONI, ±0.5 °C, 1991–2020 base

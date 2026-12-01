@@ -1305,14 +1305,14 @@ Why it matters our readingThe explainer, the printable briefing, the cities guid
 - Heat-safe work
 - Heat-safe pregnancy and newborn care
 
-Review29 of 35 claims confirmed by the source check; national guidance on pages that did not open (NDMA's guidelines, two Labour Ministry releases, NCDC's national action plan) is left out; a correction logged on /corrections/. 18 checked · 14 confirmed · 4 not confirmed, each recorded.
+Review29 of 35 claims confirmed by the source check; national guidance on pages that did not open (NDMA's guidelines, two Labour Ministry releases, NCDC's national action plan) is left out; a correction logged on /corrections/. 21 checked · 17 confirmed · 4 not confirmed, each recorded.
 
 What it took to add this
 
 - **The question.** Does each El Niño page show the latest verified outlook, keep what the Pacific is doing apart from what a place prepares for, and lead to the right tools?
-- **The search.** 18 sources were gathered for checking.
+- **The search.** 21 sources were gathered for checking.
 
-- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 14 confirmed, and 4 could not be (4 did not respond).
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 17 confirmed, and 4 could not be (4 did not respond).
 - **What we set aside.** 36 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** NOAA's next discussion (due 10 December 2026), IMD's November bulletin, WMO's December to February update, and the national guidance documents the checker could not open.

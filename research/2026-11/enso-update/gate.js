@@ -17,10 +17,14 @@ const ok = (key, term) => !!(T[S[key].url] || {})[term] || said(key).includes(te
 const opens = key => /^(OK|REDIRECT|BLOCKED)/.test(String(L[S[key].url] || ""));
 const test = set => { const miss = set.filter(([k, t]) => !(opens(k) && ok(k, t))).map(([k, t]) => `${k}: "${t}"`);
   return { pass: !miss.length, miss, used: [...new Set(set.map(([k]) => k))] }; };
+// a claim marked "snapshot" was confirmed against an earlier copy of a page that has since been updated (a weekly
+// update replaced by the next): it keeps its earlier confirmation, and only as history, never as the current reading
+const PREV = fs.existsSync(path.join(HERE, "confirmed.json")) ? Object.fromEntries(JSON.parse(fs.readFileSync(path.join(HERE, "confirmed.json"), "utf8")).map(c => [c.id, c])) : {};
 const confirmed = [], dropped = [];
 for (const c of C.claims) {
   const tries = [c.rests_on, ...(c.alt ? [c.alt] : []), ...(c.alts || [])].map(test), a = tries[0], win = tries.find(t => t.pass) || null, b = null;
   if (win) confirmed.push({ id: c.id, where: c.where, text: c.text, sources: win.used.map(k => ({ label: `${S[k].publisher}: ${S[k].title}${S[k].year ? ", " + S[k].year : ""}`, url: S[k].url })) });
+  else if (c.snapshot && PREV[c.id]) confirmed.push(Object.assign({}, PREV[c.id], { snapshot: c.snapshot }));
   else dropped.push({ id: c.id, where: c.where, text: c.text, missing: tries.flatMap(t => t.miss) });
 }
 fs.writeFileSync(path.join(HERE, "confirmed.json"), JSON.stringify(confirmed, null, 1) + "\n");
