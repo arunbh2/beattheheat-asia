@@ -12,7 +12,8 @@
   "expect": [
    "more than double the estimated rate of heat-related mortality",
    "individually experienced temperature"
-  ]
+  ],
+  "archive": "https://web.archive.org/web/20261201100057/https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10249403/fullTextXML"
  },
  {
   "id": "pf2-tokyo-outage",
@@ -312,6 +313,7 @@
   "expect": [
    "30.67% higher HHR in compact built-up landscapes",
    "Jakarta, Indonesia; Mumbai, India"
-  ]
+  ],
+  "archive": "https://web.archive.org/web/20261201101749/https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11068638/fullTextXML"
  }
 ]
