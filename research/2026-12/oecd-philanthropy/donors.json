@@ -1,0 +1,328 @@
+{
+ "source": "OECD Creditor Reporting System, private philanthropy for development (copy shared by the editor, 1 December 2026)",
+ "note": "Counts of rows only; amounts are never added up.",
+ "donors": [
+  {
+   "donor": "Arcadia",
+   "rows": 122,
+   "rows_asia": 19,
+   "rows_asia_adaptation_marked": 0,
+   "years": "2015 to 2024"
+  },
+  {
+   "donor": "Arcus Foundation",
+   "rows": 2496,
+   "rows_asia": 485,
+   "rows_asia_adaptation_marked": 0,
+   "years": "2015 to 2024"
+  },
+  {
+   "donor": "Bezos Earth Fund",
+   "rows": 109,
+   "rows_asia": 4,
+   "rows_asia_adaptation_marked": 2,
+   "years": "2020 to 2023"
+  },
+  {
+   "donor": "Bloomberg Family Foundation",
+   "rows": 770,
+   "rows_asia": 116,
+   "rows_asia_adaptation_marked": 0,
+   "years": "2017 to 2024"
+  },
+  {
+   "donor": "Carnegie Corporation of New York",
+   "rows": 247,
+   "rows_asia": 7,
+   "rows_asia_adaptation_marked": 0,
+   "years": "2017 to 2022"
+  },
+  {
+   "donor": "Charity Projects Ltd (Comic Relief)",
+   "rows": 3322,
+   "rows_asia": 265,
+   "rows_asia_adaptation_marked": 0,
+   "years": "2013 to 2021"
+  },
+  {
+   "donor": "Children's Investment Fund Foundation",
+   "rows": 3133,
+   "rows_asia": 674,
+   "rows_asia_adaptation_marked": 0,
+   "years": "2017 to 2023"
+  },
+  {
+   "donor": "Citi Foundation",
+   "rows": 512,
+   "rows_asia": 139,
+   "rows_asia_adaptation_marked": 3,
+   "years": "2017 to 2021"
+  },
+  {
+   "donor": "Conrad N. Hilton Foundation",
+   "rows": 3176,
+   "rows_asia": 92,
+   "rows_asia_adaptation_marked": 0,
+   "years": "2013 to 2025"
+  },
+  {
+   "donor": "David and Lucile Packard Foundation",
+   "rows": 3126,
+   "rows_asia": 889,
+   "rows_asia_adaptation_marked": 100,
+   "years": "2017 to 2024"
+  },
+  {
+   "donor": "Dutch Postcode Lottery",
+   "rows": 1827,
+   "rows_asia": 57,
+   "rows_asia_adaptation_marked": 3,
+   "years": "2016 to 2025"
+  },
+  {
+   "donor": "Fondation Botnar",
+   "rows": 469,
+   "rows_asia": 81,
+   "rows_asia_adaptation_marked": 1,
+   "years": "2017 to 2024"
+  },
+  {
+   "donor": "Ford Foundation",
+   "rows": 13464,
+   "rows_asia": 1783,
+   "rows_asia_adaptation_marked": 80,
+   "years": "2017 to 2024"
+  },
+  {
+   "donor": "Gates Foundation",
+   "rows": 75911,
+   "rows_asia": 13260,
+   "rows_asia_adaptation_marked": 540,
+   "years": "2009 to 2025"
+  },
+  {
+   "donor": "Gatsby Charitable Foundation",
+   "rows": 113,
+   "rows_asia": 0,
+   "rows_asia_adaptation_marked": 0,
+   "years": "2013 to 2020"
+  },
+  {
+   "donor": "German Postcode Lottery",
+   "rows": 349,
+   "rows_asia": 33,
+   "rows_asia_adaptation_marked": 11,
+   "years": "2021 to 2025"
+  },
+  {
+   "donor": "Good Ventures Foundation",
+   "rows": 386,
+   "rows_asia": 105,
+   "rows_asia_adaptation_marked": 11,
+   "years": "2020 to 2024"
+  },
+  {
+   "donor": "Gordon and Betty Moore Foundation",
+   "rows": 670,
+   "rows_asia": 28,
+   "rows_asia_adaptation_marked": 10,
+   "years": "2017 to 2024"
+  },
+  {
+   "donor": "H&M Foundation",
+   "rows": 362,
+   "rows_asia": 191,
+   "rows_asia_adaptation_marked": 14,
+   "years": "2013 to 2022"
+  },
+  {
+   "donor": "Howard G. Buffett Foundation",
+   "rows": 256,
+   "rows_asia": 0,
+   "rows_asia_adaptation_marked": 0,
+   "years": "2017 to 2023"
+  },
+  {
+   "donor": "IKEA Foundation",
+   "rows": 1647,
+   "rows_asia": 399,
+   "rows_asia_adaptation_marked": 78,
+   "years": "2015 to 2024"
+  },
+  {
+   "donor": "Jacobs Foundation",
+   "rows": 280,
+   "rows_asia": 8,
+   "rows_asia_adaptation_marked": 0,
+   "years": "2016 to 2024"
+  },
+  {
+   "donor": "John D. and Catherine T. MacArthur Foundation",
+   "rows": 2779,
+   "rows_asia": 511,
+   "rows_asia_adaptation_marked": 81,
+   "years": "2017 to 2025"
+  },
+  {
+   "donor": "LEGO Foundation",
+   "rows": 1130,
+   "rows_asia": 121,
+   "rows_asia_adaptation_marked": 0,
+   "years": "2018 to 2024"
+  },
+  {
+   "donor": "La Caixa Banking Foundation",
+   "rows": 442,
+   "rows_asia": 29,
+   "rows_asia_adaptation_marked": 1,
+   "years": "2017 to 2024"
+  },
+  {
+   "donor": "Laudes Foundation",
+   "rows": 1191,
+   "rows_asia": 424,
+   "rows_asia_adaptation_marked": 32,
+   "years": "2013 to 2024"
+  },
+  {
+   "donor": "Leona M. and Harry B. Helmsley Charitable Trust",
+   "rows": 153,
+   "rows_asia": 5,
+   "rows_asia_adaptation_marked": 0,
+   "years": "2017 to 2023"
+  },
+  {
+   "donor": "MAVA Foundation",
+   "rows": 1557,
+   "rows_asia": 7,
+   "rows_asia_adaptation_marked": 0,
+   "years": "2013 to 2022"
+  },
+  {
+   "donor": "Margaret A. Cargill Foundation",
+   "rows": 620,
+   "rows_asia": 308,
+   "rows_asia_adaptation_marked": 62,
+   "years": "2016 to 2023"
+  },
+  {
+   "donor": "Mastercard Foundation",
+   "rows": 2625,
+   "rows_asia": 0,
+   "rows_asia_adaptation_marked": 0,
+   "years": "2017 to 2023"
+  },
+  {
+   "donor": "McKnight Foundation",
+   "rows": 197,
+   "rows_asia": 46,
+   "rows_asia_adaptation_marked": 0,
+   "years": "2018 to 2020"
+  },
+  {
+   "donor": "MetLife Foundation",
+   "rows": 384,
+   "rows_asia": 123,
+   "rows_asia_adaptation_marked": 0,
+   "years": "2013 to 2020"
+  },
+  {
+   "donor": "Michael & Susan Dell Foundation",
+   "rows": 856,
+   "rows_asia": 392,
+   "rows_asia_adaptation_marked": 0,
+   "years": "2016 to 2024"
+  },
+  {
+   "donor": "Norwegian Postcode Lottery",
+   "rows": 24,
+   "rows_asia": 0,
+   "rows_asia_adaptation_marked": 0,
+   "years": "2018 to 2025"
+  },
+  {
+   "donor": "Oak Foundation",
+   "rows": 1953,
+   "rows_asia": 360,
+   "rows_asia_adaptation_marked": 46,
+   "years": "2017 to 2024"
+  },
+  {
+   "donor": "Omidyar Network Fund, Inc.",
+   "rows": 663,
+   "rows_asia": 174,
+   "rows_asia_adaptation_marked": 0,
+   "years": "2017 to 2022"
+  },
+  {
+   "donor": "Open Society Foundations",
+   "rows": 12496,
+   "rows_asia": 1275,
+   "rows_asia_adaptation_marked": 9,
+   "years": "2016 to 2023"
+  },
+  {
+   "donor": "People's Postcode Lottery",
+   "rows": 599,
+   "rows_asia": 5,
+   "rows_asia_adaptation_marked": 2,
+   "years": "2016 to 2025"
+  },
+  {
+   "donor": "Rockefeller Foundation",
+   "rows": 1430,
+   "rows_asia": 205,
+   "rows_asia_adaptation_marked": 15,
+   "years": "2018 to 2022"
+  },
+  {
+   "donor": "Susan T. Buffett Foundation",
+   "rows": 406,
+   "rows_asia": 14,
+   "rows_asia_adaptation_marked": 0,
+   "years": "2017 to 2023"
+  },
+  {
+   "donor": "Swedish Postcode Lottery",
+   "rows": 1137,
+   "rows_asia": 33,
+   "rows_asia_adaptation_marked": 5,
+   "years": "2016 to 2025"
+  },
+  {
+   "donor": "UBS Optimus Foundation",
+   "rows": 2219,
+   "rows_asia": 508,
+   "rows_asia_adaptation_marked": 27,
+   "years": "2019 to 2024"
+  },
+  {
+   "donor": "Van Leer Foundation",
+   "rows": 485,
+   "rows_asia": 64,
+   "rows_asia_adaptation_marked": 2,
+   "years": "2017 to 2023"
+  },
+  {
+   "donor": "Wellcome Trust",
+   "rows": 2689,
+   "rows_asia": 291,
+   "rows_asia_adaptation_marked": 28,
+   "years": "2017 to 2024"
+  },
+  {
+   "donor": "William and Flora Hewlett Foundation",
+   "rows": 3641,
+   "rows_asia": 297,
+   "rows_asia_adaptation_marked": 6,
+   "years": "2017 to 2024"
+  },
+  {
+   "donor": "World Diabetes Foundation",
+   "rows": 305,
+   "rows_asia": 69,
+   "rows_asia_adaptation_marked": 0,
+   "years": "2016 to 2024"
+  }
+ ]
+}
