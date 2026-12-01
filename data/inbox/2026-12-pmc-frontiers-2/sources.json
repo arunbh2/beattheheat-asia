@@ -28,7 +28,8 @@
   "expect": [
    "14,912 HIAT cases and 74,064 deaths",
    "93,200 power outage cases"
-  ]
+  ],
+  "archive": "https://web.archive.org/web/20261201100211/https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11008645/fullTextXML"
  },
  {
   "id": "pf2-nursinghome-power",

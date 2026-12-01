@@ -5,32 +5,32 @@
    "individually experienced temperature": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11008645/fullTextXML": {
-   "14,912 HIAT cases and 74,064 deaths": false,
-   "93,200 power outage cases": false
+   "14,912 HIAT cases and 74,064 deaths": true,
+   "93,200 power outage cases": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8796882/fullTextXML": {
-   "54 095 nursing home residents": false,
-   "more than half of residents experienced power loss": false
+   "54 095 nursing home residents": true,
+   "more than half of residents experienced power loss": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12070252/fullTextXML": {
-   "HPE frequency increased significantly globally": false,
-   "India had by far the highest mortality burden": false
+   "HPE frequency increased significantly globally": true,
+   "India had by far the highest mortality burden": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7908481/fullTextXML": {
-   "15 empirical studies": false,
-   "longtime, marginalized residents are negatively impacted by green gentrification": false
+   "15 empirical studies": true,
+   "longtime, marginalized residents are negatively impacted by green gentrification": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8578436/fullTextXML": {
    "Air-conditioning is unevenly distributed across income levels": true,
    "from 64 to 100 million families": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9483484/fullTextXML": {
-   "second hand market for air conditioners in Metro Manila": false,
-   "29 retailers and technicians": false
+   "second hand market for air conditioners in Metro Manila": true,
+   "29 retailers and technicians": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4132829/fullTextXML": {
-   "consistently increases the long-term migration of men": false,
-   "has modest to insignificant impacts on migration": false
+   "consistently increases the long-term migration of men": true,
+   "has modest to insignificant impacts on migration": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10234508/fullTextXML": {
    "Core temperature was 0.8°C (95% CI: 0.6, 0.9) lower in the cooling group": true,
@@ -86,17 +86,17 @@
   }
  },
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10249403/fullTextXML": "FAIL",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11008645/fullTextXML": "FAIL",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8796882/fullTextXML": "FAIL",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12070252/fullTextXML": "FAIL",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7908481/fullTextXML": "FAIL",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8578436/fullTextXML": "FAIL",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9483484/fullTextXML": "FAIL",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4132829/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11008645/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8796882/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12070252/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7908481/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8578436/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9483484/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4132829/fullTextXML": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10234508/fullTextXML": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11157955/fullTextXML": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8583294/fullTextXML": "OK",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12519414/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12519414/fullTextXML": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4265647/fullTextXML": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10850667/fullTextXML": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9350518/fullTextXML": "OK",
@@ -104,6 +104,6 @@
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8346076/fullTextXML": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11251149/fullTextXML": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10801877/fullTextXML": "OK",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12571289/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12571289/fullTextXML": "FAIL",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11068638/fullTextXML": "OK"
 }
