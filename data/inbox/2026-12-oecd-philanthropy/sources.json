@@ -11,7 +11,8 @@
   "expect": [
    "The HEaT INFORM Pregnancy Study",
    "2050809.0"
-  ]
+  ],
+  "archive": "https://web.archive.org/web/20261201151334/https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22227188/Z/23/Z%22&resultType=core&format=json"
  },
  {
   "id": "op-wellcome-227190-z-23-z",
@@ -25,7 +26,8 @@
   "expect": [
    "effects of extreme heat on maternal, fetal and newborn health",
    "1946070.0"
-  ]
+  ],
+  "archive": "https://web.archive.org/web/20261201151342/https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22227190/Z/23/Z%22&resultType=core&format=json"
  },
  {
   "id": "op-wellcome-227968-z-23-z",
@@ -39,7 +41,8 @@
   "expect": [
    "Heat Stress, Debt Bondage and British Overseas Investment in Cambodian Construction",
    "486704.0"
-  ]
+  ],
+  "archive": "https://web.archive.org/web/20261201151403/https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22227968/Z/23/Z%22&resultType=core&format=json"
  },
  {
   "id": "op-wellcome-304719-z-23-z",
@@ -53,7 +56,8 @@
   "expect": [
    "Living with Heat: Medical, Social and Cultural Contexts of Excess Heat in India",
    "499763.0"
-  ]
+  ],
+  "archive": "https://web.archive.org/web/20261201151415/https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22304719/Z/23/Z%22&resultType=core&format=json"
  },
  {
   "id": "op-wellcome-318503-z-24-z",
@@ -67,7 +71,8 @@
   "expect": [
    "Mobility, Heat Stress and Undernutrition (MoHSUn)",
    "42110.0"
-  ]
+  ],
+  "archive": "https://web.archive.org/web/20261201151421/https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22318503/Z/24/Z%22&resultType=core&format=json"
  },
  {
   "id": "op-wellcome-317085-z-24-z",
@@ -81,7 +86,8 @@
   "expect": [
    "Proposal for Heat Health Regional Forum in Southeast Asia 2024",
    "254932.77"
-  ]
+  ],
+  "archive": "https://web.archive.org/web/20261201151430/https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22317085/Z/24/Z%22&resultType=core&format=json"
  },
  {
   "id": "op-gates-inv-074857",
