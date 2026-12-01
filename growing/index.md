@@ -5,7 +5,7 @@ updated: 2026-12-01
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 126 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 127 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-126 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 19 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
+127 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 19 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -270,6 +270,37 @@ The question sits on this cycle.
 [Evidence map](https://beattheheat.asia/evidence-map/#ev-invisible)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Counting%20heat%20deaths&ref=g-q-uncounted-2026-12-01#way-share)
+
+Evidence added · Financing
+
+### Foundation grants for heat, confirmed on the funders' own records
+
+Added 1 December 2026 · Evidence added 1 December 2026
+
+Why it matters our readingGrants for heat in South and Southeast Asia that foundations report to the OECD now appear under their funders, each confirmed on the funder's own public record, with the amount as that record publishes it and never added up.
+
+- South and Southeast Asia
+- Pregnant women, babies and young children
+- Workers in heat-exposed jobs
+
+ReviewEach grant's title and amount were found on the funder's own record by the content check; grants found only in the OECD data stay as leads.
+
+What it took to add this
+
+- **The question.** Which foundations already fund work on heat in South and Southeast Asia, and on what?
+
+- **What is still open.** Grants by several foundations appear only in the OECD data and are not yet confirmed; Indian foundations mostly do not report to the OECD.
+
+See for yourself:
+
+How it connects
+
+- [The protection-gap loop](https://beattheheat.asia/loops/#protection) Vicious cycle · our reading
+Knowing who already funds heat work helps close the protection gap.
+
+[See the funders](https://beattheheat.asia/heat-economy/money/#investors)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Foundation%20grants%20for%20heat%2C%20confirmed%20on%20the%20funders'%20own%20records&ref=g-oecd-philanthropy-grants#way-share)
 
 Evidence added · Evidence
 

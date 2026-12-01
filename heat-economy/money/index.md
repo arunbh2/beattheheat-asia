@@ -1,11 +1,11 @@
 ---
 title: "Funding and support for protection from heat"
 url: https://beattheheat.asia/heat-economy/money/
-updated: 2026-11-30
+updated: 2026-12-01
 licence: CC BY 4.0
 ---
 
-> The funding landscape and access routes, open calls and careers, plus 77 funders and investors, 52 pieces of funding traced and 24 accelerators, prizes and challenges in protection from extreme heat.
+> The funding landscape and access routes, open calls and careers, plus 78 funders and investors, 52 pieces of funding traced and 24 accelerators, prizes and challenges in protection from extreme heat.
 
 The heat economy · Funding and support
 
@@ -14,7 +14,7 @@ how to reach them, and who is hiring.
 
 **Watch: Money for heat protection** · 0:31 · narrated, captions in the picture
 
-The funding landscape and how each programme can be reached, open calls and careers, and the record of funding we could trace: 77 funders and investors, 52 pieces of funding and 24 accelerators, prizes and challenges.
+The funding landscape and how each programme can be reached, open calls and careers, and the record of funding we could trace: 78 funders and investors, 52 pieces of funding and 24 accelerators, prizes and challenges.
 
 **About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://beattheheat.asia/join/).
 
@@ -1637,7 +1637,7 @@ Heat warnings and data | US$72.0 million | none found |
 
 Most of the funding we could trace went to cooling equipment, cold storage, shared cooling networks and heat data, where there is a clear buyer for a product or a contract. Services such as paid rest, shared cool rooms and warnings for everyone are usually paid for from public budgets, which this list does not cover. It is a sample of public announcements, not the whole picture.
 
-## Funders and investors 77
+## Funders and investors 78
 
 From the October 2026 research and the funding traced since, listed with the kind of money each provides. Venture capital, impact investors and company investment arms provide equity or loans, which are not grant funding; they are labelled by kind. For programmes with grants and their access routes, see [the funding landscape](#landscape).
 
@@ -2105,6 +2105,19 @@ Cold storage for food and medicine
 #### Website
 
 [FMO ](https://www.fmo.nl/)
+
+Check the funder’s own website for what it funds now and how to apply.
+
+Gates FoundationFoundation
+
+#### Heat-related funding we found
+
+- To understand the effect of heat stress on lactation performance and infant growth: The CBCI Society for Medical Education, 2024, US$192,795 committed (work in India) · [Grant record (Gates Foundation) ](https://www.gatesfoundation.org/about/committed-grants/2024/09/inv-074857)
+- To test nutritional interventions to mitigate the impact of heat stress in pregnancy: Aga Khan University, 2024, US$200,000 committed (work in Pakistan) · [Grant record (Gates Foundation) ](https://www.gatesfoundation.org/about/committed-grants/2024/09/inv-074884)
+
+#### Website
+
+[Gates Foundation ](https://www.gatesfoundation.org/)
 
 Check the funder’s own website for what it funds now and how to apply.
 
@@ -2795,6 +2808,12 @@ WellcomeFoundation
 #### Heat-related funding we found
 
 - A South Asia climate–health desk and a heat research consortium (2026) · [World Meteorological Organization ](https://wmo.int/media/news/new-initiatives-launched-address-extreme-heat-south-asia) · [See it on the site](https://beattheheat.asia/heat-economy/flows/)
+- The HEaT INFORM Pregnancy Study: University of Sydney, 2023, £2,050,809 awarded (work in India and Bangladesh) · [Grant record (Europe PMC grant register) ](https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22227188%2FZ%2F23%2FZ%22&resultType=core&format=json)
+- Assessment of biological vulnerability and effects of extreme heat on maternal, fetal and newborn health: implications for policy and action: The Aga Khan University, Pakistan, 2023, £1,946,070 awarded (work in Pakistan) · [Grant record (Europe PMC grant register) ](https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22227190%2FZ%2F23%2FZ%22&resultType=core&format=json)
+- Oppressive Heat: Heat Stress, Debt Bondage and British Overseas Investment in Cambodian Construction: Royal Holloway, University of London, 2023, £486,704 awarded (work in Cambodia) · [Grant record (Europe PMC grant register) ](https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22227968%2FZ%2F23%2FZ%22&resultType=core&format=json)
+- Living with Heat: Medical, Social and Cultural Contexts of Excess Heat in India: King's College London, 2024, £499,763 awarded (work in India) · [Grant record (Europe PMC grant register) ](https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22304719%2FZ%2F23%2FZ%22&resultType=core&format=json)
+- Mobility, Heat Stress and Undernutrition (MoHSUn): International Institute for Environment and Development, 2024, £42,110 awarded (work in Pakistan) · [Grant record (Europe PMC grant register) ](https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22318503%2FZ%2F24%2FZ%22&resultType=core&format=json)
+- Proposal for Heat Health Regional Forum in Southeast Asia 2024: National University of Singapore, 2024, £254,933 awarded (work in Southeast Asia) · [Grant record (Europe PMC grant register) ](https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22317085%2FZ%2F24%2FZ%22&resultType=core&format=json)
 
 Check the funder’s own website for what it funds now and how to apply.
 

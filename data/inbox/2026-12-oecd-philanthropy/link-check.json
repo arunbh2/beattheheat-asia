@@ -1,0 +1,89 @@
+{
+ "_terms": {
+  "https://grantnav.threesixtygiving.org/grant/360G-Wellcome-216059_Z_19_Z": {
+   "Managing heat stress among Bangladesh ready-made clothing industry workers": false,
+   "Griffith University": false
+  },
+  "https://grantnav.threesixtygiving.org/grant/360G-Wellcome-227188_Z_23_Z": {
+   "The HEaT INFORM Pregnancy Study": false,
+   "£2,050,809": false
+  },
+  "https://grantnav.threesixtygiving.org/grant/360G-Wellcome-227191_Z_23_Z": {
+   "Effects of extreme heat on maternal, placental and fetal physiology": false,
+   "Imperial College London": false
+  },
+  "https://grantnav.threesixtygiving.org/grant/360G-Wellcome-227191_A_23_Z": {
+   "Effects of extreme heat on maternal, placental and fetal physiology": false,
+   "Translational Health Science and Technology Insti": false
+  },
+  "https://grantnav.threesixtygiving.org/grant/360G-Wellcome-227190_Z_23_Z": {
+   "effects of extreme heat on maternal, fetal and newborn health": false,
+   "The Aga Khan University, Pakistan": false
+  },
+  "https://grantnav.threesixtygiving.org/grant/360G-Wellcome-227968_Z_23_Z": {
+   "Heat Stress, Debt Bondage and British Overseas Investment in Cambodian Construction": false,
+   "Royal Holloway, University of London": false
+  },
+  "https://grantnav.threesixtygiving.org/grant/360G-Wellcome-304719_Z_23_Z": {
+   "499763": false,
+   "Living with Heat: Medical, Social and Cultural Contexts of Excess Heat in India": false
+  },
+  "https://grantnav.threesixtygiving.org/grant/360G-Wellcome-318503_Z_24_Z": {
+   "42110": false,
+   "Mobility, Heat Stress and Undernutrition (MoHSUn)": false
+  },
+  "https://grantnav.threesixtygiving.org/grant/360G-Wellcome-317085_Z_24_Z": {
+   "Proposal for Heat Health Regional Forum in Southeast Asia 2024": false,
+   "National University of Singapore": false
+  },
+  "https://www.gatesfoundation.org/about/committed-grants/2024/09/inv-074857": {
+   "The CBCI Society for Medical Education": true,
+   "$192,795": true
+  },
+  "https://www.gatesfoundation.org/about/committed-grants/2024/09/inv-074884": {
+   "Aga Khan University": true,
+   "$200,000": true
+  },
+  "https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22227188%2FZ%2F23%2FZ%22&resultType=core&format=json": {
+   "The HEaT INFORM Pregnancy Study": true,
+   "2050809.0": true
+  },
+  "https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22227190%2FZ%2F23%2FZ%22&resultType=core&format=json": {
+   "effects of extreme heat on maternal, fetal and newborn health": true,
+   "1946070.0": true
+  },
+  "https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22227968%2FZ%2F23%2FZ%22&resultType=core&format=json": {
+   "Heat Stress, Debt Bondage and British Overseas Investment in Cambodian Construction": true,
+   "486704.0": true
+  },
+  "https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22304719%2FZ%2F23%2FZ%22&resultType=core&format=json": {
+   "Living with Heat: Medical, Social and Cultural Contexts of Excess Heat in India": true,
+   "499763.0": true
+  },
+  "https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22318503%2FZ%2F24%2FZ%22&resultType=core&format=json": {
+   "Mobility, Heat Stress and Undernutrition (MoHSUn)": true,
+   "42110.0": true
+  },
+  "https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22317085%2FZ%2F24%2FZ%22&resultType=core&format=json": {
+   "Proposal for Heat Health Regional Forum in Southeast Asia 2024": true,
+   "254932.77": true
+  }
+ },
+ "https://grantnav.threesixtygiving.org/grant/360G-Wellcome-216059_Z_19_Z": "BLOCKED",
+ "https://grantnav.threesixtygiving.org/grant/360G-Wellcome-227188_Z_23_Z": "BLOCKED",
+ "https://grantnav.threesixtygiving.org/grant/360G-Wellcome-227191_Z_23_Z": "BLOCKED",
+ "https://grantnav.threesixtygiving.org/grant/360G-Wellcome-227191_A_23_Z": "BLOCKED",
+ "https://grantnav.threesixtygiving.org/grant/360G-Wellcome-227190_Z_23_Z": "BLOCKED",
+ "https://grantnav.threesixtygiving.org/grant/360G-Wellcome-227968_Z_23_Z": "BLOCKED",
+ "https://grantnav.threesixtygiving.org/grant/360G-Wellcome-304719_Z_23_Z": "BLOCKED",
+ "https://grantnav.threesixtygiving.org/grant/360G-Wellcome-318503_Z_24_Z": "BLOCKED",
+ "https://grantnav.threesixtygiving.org/grant/360G-Wellcome-317085_Z_24_Z": "BLOCKED",
+ "https://www.gatesfoundation.org/about/committed-grants/2024/09/inv-074857": "OK",
+ "https://www.gatesfoundation.org/about/committed-grants/2024/09/inv-074884": "OK",
+ "https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22227188%2FZ%2F23%2FZ%22&resultType=core&format=json": "OK",
+ "https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22227190%2FZ%2F23%2FZ%22&resultType=core&format=json": "OK",
+ "https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22227968%2FZ%2F23%2FZ%22&resultType=core&format=json": "OK",
+ "https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22304719%2FZ%2F23%2FZ%22&resultType=core&format=json": "OK",
+ "https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22318503%2FZ%2F24%2FZ%22&resultType=core&format=json": "OK",
+ "https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22317085%2FZ%2F24%2FZ%22&resultType=core&format=json": "OK"
+}

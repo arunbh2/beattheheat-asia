@@ -178,7 +178,7 @@
                 "example": {
                   "name": "Common Shade",
                   "url": "https://beattheheat.asia/",
-                  "updated": "2026-11-30",
+                  "updated": "2026-12-01",
                   "license": "CC BY 4.0"
                 }
               }
@@ -1065,8 +1065,21 @@
                   ]
                 },
                 "example": {
-                  "updated": "2026-11-30T08:44:47.175Z",
-                  "keepDays": 14
+                  "updated": "2026-12-01T02:40:26.814Z",
+                  "keepDays": 14,
+                  "sources": [
+                    {
+                      "name": "regional news outlets",
+                      "ok": true,
+                      "found": 522
+                    },
+                    {
+                      "name": "GDELT Project",
+                      "ok": false,
+                      "found": 0,
+                      "error": "fetch failed: UND_ERR_CONNECT_TIMEOUT"
+                    }
+                  ]
                 }
               }
             }

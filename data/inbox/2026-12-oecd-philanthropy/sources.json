@@ -1,0 +1,120 @@
+[
+ {
+  "id": "op-wellcome-227188-z-23-z",
+  "type": "source",
+  "title": "Wellcome Trust: The HEaT INFORM Pregnancy Study",
+  "publisher": "Europe PMC grant register",
+  "year": 2023,
+  "url": "https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22227188%2FZ%2F23%2FZ%22&resultType=core&format=json",
+  "kind": "grant record",
+  "where": "Heat economy: funders and investors",
+  "expect": [
+   "The HEaT INFORM Pregnancy Study",
+   "2050809.0"
+  ],
+  "archive": "https://web.archive.org/web/20261201151334/https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22227188/Z/23/Z%22&resultType=core&format=json"
+ },
+ {
+  "id": "op-wellcome-227190-z-23-z",
+  "type": "source",
+  "title": "Wellcome Trust: Assessment of biological vulnerability and effects of extreme heat on maternal, fetal and newborn health: implications for policy and action",
+  "publisher": "Europe PMC grant register",
+  "year": 2023,
+  "url": "https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22227190%2FZ%2F23%2FZ%22&resultType=core&format=json",
+  "kind": "grant record",
+  "where": "Heat economy: funders and investors",
+  "expect": [
+   "effects of extreme heat on maternal, fetal and newborn health",
+   "1946070.0"
+  ],
+  "archive": "https://web.archive.org/web/20261201151342/https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22227190/Z/23/Z%22&resultType=core&format=json"
+ },
+ {
+  "id": "op-wellcome-227968-z-23-z",
+  "type": "source",
+  "title": "Wellcome Trust: Oppressive Heat: Heat Stress, Debt Bondage and British Overseas Investment in Cambodian Construction",
+  "publisher": "Europe PMC grant register",
+  "year": 2023,
+  "url": "https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22227968%2FZ%2F23%2FZ%22&resultType=core&format=json",
+  "kind": "grant record",
+  "where": "Heat economy: funders and investors",
+  "expect": [
+   "Heat Stress, Debt Bondage and British Overseas Investment in Cambodian Construction",
+   "486704.0"
+  ],
+  "archive": "https://web.archive.org/web/20261201151403/https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22227968/Z/23/Z%22&resultType=core&format=json"
+ },
+ {
+  "id": "op-wellcome-304719-z-23-z",
+  "type": "source",
+  "title": "Wellcome Trust: Living with Heat: Medical, Social and Cultural Contexts of Excess Heat in India",
+  "publisher": "Europe PMC grant register",
+  "year": 2024,
+  "url": "https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22304719%2FZ%2F23%2FZ%22&resultType=core&format=json",
+  "kind": "grant record",
+  "where": "Heat economy: funders and investors",
+  "expect": [
+   "Living with Heat: Medical, Social and Cultural Contexts of Excess Heat in India",
+   "499763.0"
+  ],
+  "archive": "https://web.archive.org/web/20261201151415/https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22304719/Z/23/Z%22&resultType=core&format=json"
+ },
+ {
+  "id": "op-wellcome-318503-z-24-z",
+  "type": "source",
+  "title": "Wellcome Trust: Mobility, Heat Stress and Undernutrition (MoHSUn)",
+  "publisher": "Europe PMC grant register",
+  "year": 2024,
+  "url": "https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22318503%2FZ%2F24%2FZ%22&resultType=core&format=json",
+  "kind": "grant record",
+  "where": "Heat economy: funders and investors",
+  "expect": [
+   "Mobility, Heat Stress and Undernutrition (MoHSUn)",
+   "42110.0"
+  ],
+  "archive": "https://web.archive.org/web/20261201151421/https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22318503/Z/24/Z%22&resultType=core&format=json"
+ },
+ {
+  "id": "op-wellcome-317085-z-24-z",
+  "type": "source",
+  "title": "Wellcome Trust: Proposal for Heat Health Regional Forum in Southeast Asia 2024",
+  "publisher": "Europe PMC grant register",
+  "year": 2024,
+  "url": "https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22317085%2FZ%2F24%2FZ%22&resultType=core&format=json",
+  "kind": "grant record",
+  "where": "Heat economy: funders and investors",
+  "expect": [
+   "Proposal for Heat Health Regional Forum in Southeast Asia 2024",
+   "254932.77"
+  ],
+  "archive": "https://web.archive.org/web/20261201151430/https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22317085/Z/24/Z%22&resultType=core&format=json"
+ },
+ {
+  "id": "op-gates-inv-074857",
+  "type": "source",
+  "title": "Gates Foundation: To understand the effect of heat stress on lactation performance and infant growth",
+  "publisher": "Gates Foundation",
+  "year": 2024,
+  "url": "https://www.gatesfoundation.org/about/committed-grants/2024/09/inv-074857",
+  "kind": "grant record",
+  "where": "Heat economy: funders and investors",
+  "expect": [
+   "The CBCI Society for Medical Education",
+   "$192,795"
+  ]
+ },
+ {
+  "id": "op-gates-inv-074884",
+  "type": "source",
+  "title": "Gates Foundation: To test nutritional interventions to mitigate the impact of heat stress in pregnancy",
+  "publisher": "Gates Foundation",
+  "year": 2024,
+  "url": "https://www.gatesfoundation.org/about/committed-grants/2024/09/inv-074884",
+  "kind": "grant record",
+  "where": "Heat economy: funders and investors",
+  "expect": [
+   "Aga Khan University",
+   "$200,000"
+  ]
+ }
+]
