@@ -57,3 +57,36 @@ This audit was written from the code and data, not from the brief: navigation (`
 | Breaks and pay | Advice to rest fails without pay | Pay for breaks; adjust targets | Employers, labour departments | Who carries the lost output is not studied |
 | Indoor heat | The street map misses the room | Measure indoors | Housing programmes, researchers | Sensor upkeep not studied |
 | AC trade-off | Protection can raise emissions | Pair cooling access with efficiency and passive measures | Energy and housing policy | Electricity bills fall on households |
+
+## 4. Second pass (1 December 2026): update matrix
+
+Each finding has one canonical record: its Evidence map entry (batch `2026-12-pmc-frontiers-2`), plus a dated step on the learning question it moves. Connections beyond what a study measured are labelled Common Shade's reading.
+
+| Finding (record) | Evidence limits | Affected page or record | Reader decision | Change made | Verification |
+|---|---|---|---|---|---|
+| Power cut in hot weather doubled heat-illness ambulance transports (pf2-tokyo-outage); a blackout in a heat wave more than doubles modelled deaths (pf2-blackout-heat) | One Japanese event; a US model | Evidence map: energy-water; q-outage-heat | Backup power and outage plans for hot spells | Entries and an advanced step | Content check, batch 2 |
+| Nursing home residents who lost power had higher odds of death (pf2-nursinghome-power) | One US storm; heat not measured | Evidence map: energy-water; q-power-dependent | Backup power for care homes and people on devices | Entry and step | same |
+| Hot-and-polluted days more frequent, burden largest in India (pf2-hot-polluted) | Modelled; no warning tested | Evidence map: clinic; q-joint-alerts | Whether to plan joint alerts | Entry and step | same |
+| Long-time residents feel less welcome in greening, gentrifying areas (pf2-green-gent) | No Asian study; small literature | Evidence map: green-displacement; q-green-rents | Pairing greening with tenure protection | Entry and step | same |
+| Air conditioning concentrated among richer, urban households; a cooling deficit by 2040 (pf2-ac-deficit); ownership and vulnerability do not line up simply (pf2-ca-ac-svi) | Ownership is not use; author correction noted | Evidence map: energy-poverty; q-cooling-access | Who to target for cooling support | Entries and step | same |
+| Used AC market in Metro Manila (pf2-ph-used-ac) | Seller interviews only | Evidence map: cooling | Regulating used appliances without cutting off buyers | Entry; gap 16 | same |
+| Heat stress raised men's long-term migration in rural Pakistan; floods did not (pf2-pk-heat-migration) | Data to 2012; men only measured well | Evidence map: displacement; q-heat-moves | Support in places of origin and arrival | Entry and step | same |
+| Cool room lowers core temperature, benefit fades on return (pf2-cooling-centre-lab); half of vulnerable areas within walking distance (pf2-cooling-centre-reach) | Laboratory; US geography | Evidence map: displacement; q-cool-refuge-access | Opening hours, transport, homes | Entries and step; gap 14 | same |
+| Fewer excess deaths where a programme kept in touch with isolated older people (pf2-rome-isolation) | Ecological; related 2018 paper not counted twice | Evidence map: clinic; q-assisted-access | Funding check-in programmes | Entry and step | same |
+| Hanoi: cold linked to more deaths and respiratory admissions than heat; heat linked to more injuries (pf2-hanoi-older, -resp, -injury) | Short or monthly series | Evidence map: invisible, clinic | Balancing heat and cold plans | Entries; gap 13 | same |
+| Philippine heat risk mostly from high temperatures, not the extra heat-wave effect (pf2-ph-heatwave-defs) | 2006 to 2010; related papers not counted twice | Evidence map: invisible; q-uncounted | Warning triggers and counting | Entry and step | same |
+| Severe diarrhoea deaths higher in hot weeks in Metro Manila (pf2-ph-diarrhoea) | Water and sanitation not measured | Evidence map: poverty; q-child-diarrhoea | Water and rehydration before hot weeks | Entry and step | same |
+| Chronic heat stress inside informal homes in Makassar, missed by weather stations (src-lk-makassar-settlements, reused) | Heat, not health | Evidence map: sleep; q-night-recovery | Measuring indoors | Entry and step | Content check, Living Knowledge batch |
+| Missing ceilings and conductive roofs matter in Klang Valley homes (pf2-klang-valley); compact built-up areas carry more heat health risk (pf2-metro-hhr) | Self-report; an index, not health | Evidence map: sleep, cooling | Housing and planning priorities | Entries | Content check, batch 2 |
+| Refugee settlements highly exposed to heat and, in Bangladesh, extreme rain (pf2-refugee-settlements); children's heat-wave experiences in six cities including Manila (pf2-cyp-heatwaves) | Exposure only; online sample | Evidence map: displacement, school | Including displaced people and children in plans | Entries | same |
+
+**Assessed, not changed:** the equity pages, `/heat-and-disability/`, city pages for Hanoi, Manila and Jakarta, the solutions library, the cool refuge and outage content on the map, and the tools. The findings either repeat what those pages already say with existing sources, or are global evidence that would need local assessment before a page states it. No tool, threshold or equation changed; no health guidance changed.
+
+### Sense, decide, act, sustain (second pass)
+
+| Update | Sense | Decide | Act (and who) | Sustain (who pays and maintains) |
+|---|---|---|---|---|
+| Outages in heat | A power cut turns cooling into exposure | Plan backup power for care homes, clinics and people on devices | Utilities, care home operators, health departments | Who pays for backup and fuel is not studied |
+| Cool refuges | A short cool visit helps only while there | Combine refuges with transport, longer hours and help at home | City heat officers, community groups | Staffing and opening costs not studied |
+| Check-in programmes | Isolation adds to heat risk | Fund regular contact with older people living alone | Municipal social services, volunteers | The Rome programme's funding is not analysed |
+| Cooling access | Ownership follows income and housing | Target support by need, not by who already owns | Energy and social protection agencies | Running costs fall on households |

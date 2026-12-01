@@ -15,6 +15,14 @@
 - No new scheduled job. The weekly evidence review already covers Europe PMC.
 - Funders are not named on pages.
 
+## Second pass (1 December 2026, `pass2/`)
+- 23 logged searches (16 PMC, 7 Frontiers) on themes J, M, N and Southeast Asian countries; 330 unique records, 72 already screened
+- 22 studies included: 21 new staged in `2026-12-pmc-frontiers-2`, one reused by id (`src-lk-makassar-settlements`)
+- Evidence map batch `2026-12-pmc-frontiers-2`, advanced steps on 11 learning questions with matching Growing entries
+- `gaps.md` items 1, 9, 10 and 12 updated; items 13 to 16 added; `matrix.md` section 4
+
 ## Next pass
-- `gaps.md` items 1, 9 and 12 (themes J, M and N; Southeast Asian countries; compound heat and PM2.5)
+- Myanmar, Cambodia and Laos (only infectious-disease records so far); national-language journals
+- The 43-country compound heat and PM2.5 study (2026), still a lead
+- Any Asian study of outages, green gentrification or cooling centres
 - `gaps.md` item 5 (factory cards and cooling options), after a review of the cards
