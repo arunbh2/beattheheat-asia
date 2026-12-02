@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:40:26.814Z",
+ "updated": "2026-12-02T03:06:26.481Z",
  "keepDays": 14,
  "sources": [
   {
@@ -93,22 +93,6 @@
    "url": "https://newsinfo.inquirer.net/2343110/walang-pasok-zamboanga-city-schools-suspend-classes-due-to-extreme-heat",
    "domain": "newsinfo.inquirer.net",
    "date": "2026-11-18T07:55:37Z",
-   "place": "Philippines",
-   "via": "Inquirer"
-  },
-  {
-   "title": "Pagasa warns of dangerous heat index in 8 areas on Wednesday",
-   "url": "https://newsinfo.inquirer.net/2342936/pagasa-warns-of-dangerous-heat-index-in-8-areas-on-wednesday",
-   "domain": "newsinfo.inquirer.net",
-   "date": "2026-11-17T20:28:52Z",
-   "place": "Philippines",
-   "via": "Inquirer"
-  },
-  {
-   "title": "Dangerous heat index forecast in 3 PH areas on Nov. 17",
-   "url": "https://newsinfo.inquirer.net/2342516/dangerous-heat-index-forecast-in-3-ph-areas-on-nov-17",
-   "domain": "newsinfo.inquirer.net",
-   "date": "2026-11-17T08:30:33Z",
    "place": "Philippines",
    "via": "Inquirer"
   }

@@ -1,11 +1,11 @@
 ---
 title: "Sources and references | Common Shade"
 url: https://beattheheat.asia/sources/
-updated: 2026-12-01
+updated: 2026-12-02
 licence: CC BY 4.0
 ---
 
-> Every paper, report, dataset and organisation cited on Common Shade, in one list you can search: 2518 sources, each with where it is used on the site.
+> Every paper, report, dataset and organisation cited on Common Shade, in one list you can search: 2520 sources, each with where it is used on the site.
 
 Where does every claim come from?
 
@@ -24,7 +24,7 @@ in one place.
 
 Every claim on Common Shade links to its source. Each entry below shows who published it and where on the site it is used.
 
-## Heat in the news 189
+## Heat in the news 191
 
 Every headline and new paper that has appeared on Heat in the news, newest first. The live page shows the latest two weeks of news and four months of research; this list keeps them all. Headlines are the outlets’ own; listing one is not an endorsement of its framing.
 
@@ -95,6 +95,8 @@ Every headline and new paper that has appeared on Heat in the news, newest first
 - [Too Hot to Slow Down: Extreme Heat, Working Hours, and Constrained Adaptation in Punjab, Pakistan](https://doi.org/10.21203/rs.3.rs-10514260/v1)Haroon MH et al. · Preprint · preprint · 18 Nov 2026 · doi.orgUsed on: Heat in the news: new research
 
 - [Effects of early and late heat stress during in vitro maturation on selected transcripts and embryo development in cattle](https://doi.org/10.1016/j.theriogenology.2026.118346)Kunkitti P et al. · Theriogenology · 18 Nov 2026 · doi.orgUsed on: Heat in the news: new research
+
+- [Quantitative trait loci mapping and candidate genes underlying heat stress tolerance in chickpea (<i>Cicer arietinum</i> L.) using a SNP Linkage map](https://doi.org/10.3389/fpls.2026.1975808)Puranam S et al. · Frontiers in plant science · 16 Nov 2026 · doi.orgUsed on: Heat in the news: new research
 
 - [Effects of Probiotic and Vitamin C Supplementation, Alone or Combined, on Nutrient Digestibility, Serum Biochemistry, Fatty Acid Profile, and Fecal Bacterial Counts in Adult Rabbits Under Naturally Occurring Heat-Stress Conditions](https://doi.org/10.3390/vetsci13111230)Sayedahmed MM et al. · Veterinary sciences · 15 Nov 2026 · doi.orgUsed on: Heat in the news: new research
 
@@ -317,6 +319,8 @@ Every headline and new paper that has appeared on Heat in the news, newest first
 - [Extreme heat and snow drought preconditioned the August 2026 Nepal rock–ice avalanche flood](https://doi.org/10.21203/rs.3.rs-11167819/v1)HASSAN WU et al. · Preprint · preprint · 30 Sept 2026 · doi.orgUsed on: Heat in the news: new research
 
 - [Heat-Related Illnesses in India: Focus on Fluid-Electrolyte Management](https://doi.org/10.7759/cureus.117265)Kalra S et al. · Cureus · 30 Sept 2026 · doi.orgUsed on: Heat in the news: new research
+
+- [Effects of dietary betaine supplementation on the performance, egg quality, hematological parameters, and serum electrolyte concentrations of older laying hens under heat stress conditions](https://doi.org/10.5455/javar.2026.m1091)Hasan MM et al. · Journal of advanced veterinary and animal research · 30 Sept 2026 · doi.orgUsed on: Heat in the news: new research
 
 - [Seasonal ambient temperature and particulate matter as discriminators of hyperemesis gravidarum severity: a retrospective comparative observational study](https://doi.org/10.3389/fpubh.2026.1957434)Akbulut Ş et al. · Frontiers in public health · 29 Sept 2026 · doi.orgUsed on: Heat in the news: new research
 

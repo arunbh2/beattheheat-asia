@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:40:28.171Z",
+ "updated": "2026-12-02T03:06:43.591Z",
  "days": 120,
  "source": "Europe PMC",
  "items": [
@@ -82,6 +82,16 @@
    "preprint": true,
    "url": "https://doi.org/10.21203/rs.3.rs-10514260/v1",
    "firstAuthor": "Haroon MH"
+  },
+  {
+   "title": "Quantitative trait loci mapping and candidate genes underlying heat stress tolerance in chickpea (&lt;i&gt;Cicer arietinum&lt;/i&gt; L.) using a SNP Linkage map.",
+   "journal": "Frontiers in plant science",
+   "date": "2026-11-16",
+   "doi": "10.3389/fpls.2026.1975808",
+   "pmid": "43115314",
+   "preprint": false,
+   "url": "https://doi.org/10.3389/fpls.2026.1975808",
+   "firstAuthor": "Puranam S"
   },
   {
    "title": "Effects of Probiotic and Vitamin C Supplementation, Alone or Combined, on Nutrient Digestibility, Serum Biochemistry, Fatty Acid Profile, and Fecal Bacterial Counts in Adult Rabbits Under Naturally Occurring Heat-Stress Conditions.",
@@ -544,6 +554,16 @@
    "firstAuthor": "Rashid F"
   },
   {
+   "title": "Effects of dietary betaine supplementation on the performance, egg quality, hematological parameters, and serum electrolyte concentrations of older laying hens under heat stress conditions.",
+   "journal": "Journal of advanced veterinary and animal research",
+   "date": "2026-09-30",
+   "doi": "10.5455/javar.2026.m1091",
+   "pmid": "43116270",
+   "preprint": false,
+   "url": "https://doi.org/10.5455/javar.2026.m1091",
+   "firstAuthor": "Hasan MM"
+  },
+  {
    "title": "Heat-Related Illnesses in India: Focus on Fluid-Electrolyte Management.",
    "journal": "Cureus",
    "date": "2026-09-30",
@@ -582,26 +602,6 @@
    "preprint": false,
    "url": "https://doi.org/10.3389/fpubh.2026.1957434",
    "firstAuthor": "Akbulut Ş"
-  },
-  {
-   "title": "Phenology, Growth, and Yield of Three Wheat Varieties Under Late-Sown Terminal Heat Stress Conditions in Bangladesh and Implications for Variety Selection",
-   "journal": "Preprint",
-   "date": "2026-09-25",
-   "doi": "10.21203/rs.3.rs-10941020/v1",
-   "pmid": "",
-   "preprint": true,
-   "url": "https://doi.org/10.21203/rs.3.rs-10941020/v1",
-   "firstAuthor": "Mamun ARA"
-  },
-  {
-   "title": "Duration-dependent mild heat stress attenuates mercury-induced Neuroreproductive and oxidative toxicity in Drosophila melanogaster via hormetic mechanisms.",
-   "journal": "Biometals : an international journal on the role of metal ions in biology, biochemistry, and medicine",
-   "date": "2026-09-24",
-   "doi": "10.1007/s10534-026-00887-7",
-   "pmid": "42782463",
-   "preprint": false,
-   "url": "https://doi.org/10.1007/s10534-026-00887-7",
-   "firstAuthor": "Olatomide OD"
   }
  ]
 }
