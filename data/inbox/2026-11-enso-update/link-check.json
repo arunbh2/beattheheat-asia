@@ -106,11 +106,11 @@
    "shade": false
   },
   "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/05/1.Nation-Action-plan-on-Heat-Related-llnesses.pdf": {
-   "Heat": false,
-   "preparedness": false,
-   "facility": false,
-   "Preparedness": false,
-   "Facility": false
+   "Heat": true,
+   "preparedness": true,
+   "facility": true,
+   "Preparedness": true,
+   "Facility": true
   },
   "https://ncdc.mohfw.gov.in/uploads/pdf/heat25.pdf": {
    "Pregnan": true,
@@ -144,6 +144,39 @@
    "IMD": true,
    "reached its peak intensity in November": true,
    "2.46 degrees Celsius above normal": true
+  },
+  "https://iopscience.iop.org/article/10.1088/1748-9326/aec3c1": {
+   "Climate change has intensified exceptional El Ni": true,
+   "probability ratio of 6.5": true,
+   "17.8": true,
+   "0.61": true,
+   "comparably rare event in the pre-industrial climate": true,
+   "relative Ni": true,
+   "adopted operationally by forecasting agencies": true,
+   "removes the background warming": true,
+   "3.23": true,
+   "2.55": true,
+   "1982/83": true,
+   "80% of ensemble members": true
+  },
+  "https://api.crossref.org/works/10.1088/1748-9326/aec3c1": {
+   "Climate change has intensified exceptional El Ni": true,
+   "probability ratio of 6.5": true,
+   "17.8": true,
+   "0.61": true,
+   "comparably rare event in the pre-industrial climate": true,
+   "relative Ni": true,
+   "adopted operationally by forecasting agencies": true,
+   "3.23": true,
+   "2.55": true,
+   "1982/83": false,
+   "80% of ensemble members": true
+  },
+  "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely": {
+   "6.5 times more likely": true,
+   "background warming": true,
+   "too confidently stated": true,
+   "known to be flawed in many ways": true
   }
  },
  "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_nov2026/ensodisc.pdf": "OK",
@@ -166,5 +199,8 @@
  "https://www.mahilahousingtrust.org/wp-content/uploads/2024/04/Hot-Take-Cool-Roof-Research-Study-Report-2024.pdf": "OK",
  "https://mausam.imd.gov.in/Forecast/marquee_data/Press_release_LRF_DJF_2026-27.pdf": "OK",
  "https://www.deccanherald.com/india/delhi/strong-el-nino-to-impact-winter-as-imd-predicts-warmer-conditions-across-india-4236846": "OK",
- "https://thepamphlet.in/imd-confirms-el-nino-peak-a-hotter-pre-monsoon-season-may-be-ahead/": "OK"
+ "https://thepamphlet.in/imd-confirms-el-nino-peak-a-hotter-pre-monsoon-season-may-be-ahead/": "OK",
+ "https://iopscience.iop.org/article/10.1088/1748-9326/aec3c1": "OK",
+ "https://api.crossref.org/works/10.1088/1748-9326/aec3c1": "OK",
+ "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely": "OK"
 }

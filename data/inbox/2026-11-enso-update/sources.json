@@ -588,7 +588,8 @@
    "a-erl-roni",
    "a-erl-forecast"
   ],
-  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261202073255/https://iopscience.iop.org/article/10.1088/1748-9326/aec3c1"
  },
  {
   "id": "src-ensu-erl-attrib-cr",
@@ -620,7 +621,8 @@
    "a-erl-roni",
    "a-erl-forecast"
   ],
-  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261202173445/https://api.crossref.org/works/10.1088/1748-9326/aec3c1"
  },
  {
   "id": "src-ensu-cb-attrib",
@@ -644,6 +646,7 @@
    "a-erl-roni",
    "a-cb-caveats"
   ],
-  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261202073321/https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely"
  }
 ]
