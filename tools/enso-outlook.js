@@ -18,7 +18,7 @@ const read = f => JSON.parse(fs.readFileSync(f, "utf8"));
 
 function claimsOf(O) {
   return [...O.status.claims, ...(O.status.archive ? O.status.archive.claims : []), ...(O.status.historic ? O.status.historic.claims : []), ...O.phase.claims,
-    ...O.others.flatMap(x => x.claims), ...(O.iod ? O.iod.claims : []), ...(O.history || []).flatMap(x => x.claims), ...(O.unchanged ? O.unchanged.claims : [])];
+    ...O.others.flatMap(x => x.claims), ...(O.iod ? O.iod.claims : []), ...(O.history || []).flatMap(x => x.claims), ...(O.unchanged ? O.unchanged.claims : []), ...(O.attribution ? O.attribution.claims : [])];
 }
 function load() {
   const O = read(path.join(ROOT, "data", "site", "enso-outlook.json"));
@@ -90,6 +90,7 @@ function facts() {
     historic: H ? `${P.issuer} calls an event historic if its ${H.threshold}, and gave that about a ${H.chance}% chance for ${H.seasons.join(" and for ")}.` : "",
     limit: "A Pacific probability is not any town's chance of a heatwave, water shortage or flood.",
     unchanged: O.unchanged ? O.unchanged.text : "",
+    attribution: O.attribution ? `${O.attribution.text} ${O.attribution.caveat}` : "",
     reading: O.interpretation,
     uncertain: O.local_uncertainty
   };
@@ -112,6 +113,7 @@ function panel(esc, { today, headingId = "enso-watch-h", h = "h2", links = true 
       <div><dt>Next scheduled bulletin</dt><dd>${t(S.next)}${overdue ? " (due; not yet checked here)" : ""}</dd></div>
     </dl>
     ${F.unchanged ? `<p class="ew-change"><b>What changed?</b> ${esc(F.unchanged)}</p>` : ""}
+    ${F.attribution ? `<p class="ew-change"><b>Climate change and this event.</b> ${esc(F.attribution)}</p>` : ""}
     <div class="ew-grid">
       <section class="ew-box"><h3><span class="ew-tag ew-tag--obs">Observed</span> What the measurements show</h3><p>${esc(S.observed)}</p><p class="ew-basis">${esc(S.observed_basis)}</p></section>
       <section class="ew-box"><h3><span class="ew-tag ew-tag--fc">Forecast</span> What the bulletin expects</h3><p>${esc(S.forecast)}</p><p>${esc(F.phase)}</p></section>
@@ -142,6 +144,7 @@ function md(SITE) {
   const { O } = load(), S = O.status, P = O.phase, F = facts();
   return [`El Niño watch (bulletin: ${F.bulletin})`,
     `- Official status: ${S.label}. ${S.means}`, ...(F.unchanged ? [`- What changed: ${F.unchanged}`] : []),
+    ...(F.attribution ? [`- Climate change and this event: ${F.attribution}`] : []),
     `- Observed: ${S.observed} ${S.observed_basis}`, `- Forecast (${S.forecast_period}): ${S.forecast}`, `- ${F.phase}`,
     `- ENSO phase probabilities (${P.issuer}, issued ${date(P.issued)}; ${P.index}): ${P.rows.map(r => `${r.season}: El Niño ${r.elnino}%, neutral ${r.neutral}%, La Niña ${r.lanina}%`).join("; ")}.`,
     `- Strength, ${F.strength}`, ...(F.historic ? [`- ${F.historic}`] : []),
