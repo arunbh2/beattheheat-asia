@@ -48,12 +48,13 @@ const F = EO.facts();
 const pages = { "/el-nino/": "el-nino/index.html", "/el-nino-and-cities/": "el-nino-and-cities/index.html", "/signals/": "signals/index.html", "/print/el-nino-briefing/": "print/el-nino-briefing/index.html" };
 const H = Object.fromEntries(Object.entries(pages).map(([u, f]) => [u, dec(read(f))]));
 for (const [u, h] of Object.entries(H)) ok(h.length > 1000, `${u} is built (node tools/build-static.js)`);
-const need = { "/el-nino/": ["status", "phase", "strength", "transition", "historic", "reading", "uncertain"], "/signals/": ["phase", "reading", "uncertain", "unchanged"],
+const need = { "/el-nino/": ["status", "phase", "strength", "transition", "historic", "reading", "uncertain"], "/signals/": ["phase", "reading", "uncertain", "unchanged", "attribution"],
   "/el-nino-and-cities/": ["phase"], "/print/el-nino-briefing/": ["status", "strength", "reading", "limit"] };
 for (const [u, keys] of Object.entries(need)) for (const k of keys) ok(F[k] && H[u].includes(F[k]), `${u} carries the shared "${k}" sentence word for word (tools/enso-outlook.js facts())`);
 for (const [u, h] of Object.entries(H)) ok(h.includes(S.label) && h.includes(EO.date(S.issued)), `${u} names the official status (${S.label}) and the bulletin's issue date (${EO.date(S.issued)})`);
 const llms = dec(read("llms-full.txt"));
 ok(llms.includes(F.phase) && llms.includes(F.reading), "llms-full.txt carries the same phase sentence and reading");
+ok(!F.attribution || (H["/el-nino/"].includes(F.attribution) && llms.includes(F.attribution) && /not a settled answer/.test(H["/el-nino/"]) && O.attribution.caveat), "the attribution study shows on /el-nino/ and in llms-full.txt with its independent caveat and its limit");
 // no stray outlook numbers typed into page words: the explainer's and the cities guide's words get them from the record
 const words = read("tools/el-nino-explainer-text.js") + read("tools/el-nino-text.js");
 ok(!/80% for March to May|weak 53%|38% for April to June|about a 60% chance/.test(words), "no outlook probability is typed into the page words (they come from facts())");

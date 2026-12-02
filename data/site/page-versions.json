@@ -13816,8 +13816,8 @@
   "changed": "2026-11-30"
  },
  "/el-nino/": {
-  "hash": "ecde23ae41f7c4f1",
-  "changed": "2026-12-01"
+  "hash": "fd080a5f67dd66a3",
+  "changed": "2026-12-02"
  },
  "/evidence-map/": {
   "hash": "6597eed300aa8318",
@@ -13840,8 +13840,8 @@
   "changed": "2026-11-26"
  },
  "/for-ai/": {
-  "hash": "14a8a159f9eadae2",
-  "changed": "2026-12-01"
+  "hash": "61d282496847dbc8",
+  "changed": "2026-12-02"
  },
  "/fund/": {
   "hash": "9b90b9d04f157e0b",
@@ -13852,8 +13852,8 @@
   "changed": "2026-11-29"
  },
  "/growing/": {
-  "hash": "3b4769d72f2f26f1",
-  "changed": "2026-12-01"
+  "hash": "91086aff1277d2db",
+  "changed": "2026-12-02"
  },
  "/guide/": {
   "hash": "2c7d2aacf77f240a",
@@ -14664,8 +14664,8 @@
   "changed": "2026-12-01"
  },
  "/heat-economy/money/opportunities/": {
-  "hash": "3120c09a31baf1c4",
-  "changed": "2026-12-01"
+  "hash": "0c32b5669ebe6ce6",
+  "changed": "2026-12-02"
  },
  "/heat-economy/opportunities/": {
   "hash": "81bde2272bc1f8c0",
@@ -15328,8 +15328,8 @@
   "changed": "2026-11-26"
  },
  "/opportunities/": {
-  "hash": "59790d77061db0bd",
-  "changed": "2026-12-01"
+  "hash": "0e2a0ec0c4b9e176",
+  "changed": "2026-12-02"
  },
  "/opportunities/car-clasp-associate-india/": {
   "hash": "3af76a5b8a37b84c",
@@ -15416,8 +15416,8 @@
   "changed": "2026-10-01"
  },
  "/opportunities/opp-gcc-nexa-lighthouse-2026/": {
-  "hash": "ba9277b436af1171",
-  "changed": "2026-12-01"
+  "hash": "712374f646ac7b89",
+  "changed": "2026-12-02"
  },
  "/opportunities/opp-gcf-readiness-2027/": {
   "hash": "2edbd2512a1d0a3a",
@@ -15536,164 +15536,164 @@
   "changed": "2026-11-28"
  },
  "/print/": {
-  "hash": "a2ffbdbf3356d1d2",
-  "changed": "2026-12-01"
+  "hash": "faa74ca2d82eb9a8",
+  "changed": "2026-12-02"
  },
  "/print/actions-clinics/": {
-  "hash": "0227b2962eb99f58",
-  "changed": "2026-12-01"
+  "hash": "e93fc0c6fbd4cb65",
+  "changed": "2026-12-02"
  },
  "/print/actions-homes/": {
-  "hash": "35e77c14a257aef6",
-  "changed": "2026-12-01"
+  "hash": "6215d8d076593dba",
+  "changed": "2026-12-02"
  },
  "/print/actions-neighbourhoods/": {
-  "hash": "e618dba36d22dcf8",
-  "changed": "2026-12-01"
+  "hash": "a257f1545fa1003e",
+  "changed": "2026-12-02"
  },
  "/print/actions-schools/": {
-  "hash": "b0e6b9cc3e1a37e4",
-  "changed": "2026-12-01"
+  "hash": "b7434f39b8bc3778",
+  "changed": "2026-12-02"
  },
  "/print/actions-summer/": {
-  "hash": "608b5627adabbab3",
-  "changed": "2026-12-01"
+  "hash": "4748e2bb88a695be",
+  "changed": "2026-12-02"
  },
  "/print/actions-work-2/": {
-  "hash": "62f27c6fce071f87",
-  "changed": "2026-12-01"
+  "hash": "3cca11ee7f5b8478",
+  "changed": "2026-12-02"
  },
  "/print/actions-work/": {
-  "hash": "37f24401905530ad",
-  "changed": "2026-12-01"
+  "hash": "5f7743946049cb29",
+  "changed": "2026-12-02"
  },
  "/print/city-ahmedabad/": {
-  "hash": "498d271513bb9e76",
-  "changed": "2026-12-01"
+  "hash": "129598e66b10a533",
+  "changed": "2026-12-02"
  },
  "/print/city-bangkok/": {
-  "hash": "947ab1729f9dde0f",
-  "changed": "2026-12-01"
+  "hash": "f721be3f6e969ebf",
+  "changed": "2026-12-02"
  },
  "/print/city-bengaluru/": {
-  "hash": "ebba86cffb35a9ff",
-  "changed": "2026-12-01"
+  "hash": "6ddbcb247710f8c6",
+  "changed": "2026-12-02"
  },
  "/print/city-bhubaneswar/": {
-  "hash": "d2d8de723edae4c9",
-  "changed": "2026-12-01"
+  "hash": "a54645863d3b3ad1",
+  "changed": "2026-12-02"
  },
  "/print/city-chattogram/": {
-  "hash": "8620304d203d2de3",
-  "changed": "2026-12-01"
+  "hash": "b67f14c8cc374c7e",
+  "changed": "2026-12-02"
  },
  "/print/city-chennai/": {
-  "hash": "70a403c278dd4390",
-  "changed": "2026-12-01"
+  "hash": "02040936d5f9afd5",
+  "changed": "2026-12-02"
  },
  "/print/city-chiangmai/": {
-  "hash": "d2a2e58e39129f57",
-  "changed": "2026-12-01"
+  "hash": "b8a41039a10ce136",
+  "changed": "2026-12-02"
  },
  "/print/city-colombo/": {
-  "hash": "c8157959d53d4b88",
-  "changed": "2026-12-01"
+  "hash": "7557be568788f244",
+  "changed": "2026-12-02"
  },
  "/print/city-delhi/": {
-  "hash": "9f1e7d1eb1d758ed",
-  "changed": "2026-12-01"
+  "hash": "15655d151a599c38",
+  "changed": "2026-12-02"
  },
  "/print/city-dhaka/": {
-  "hash": "f85ab80f59db0230",
-  "changed": "2026-12-01"
+  "hash": "0bc43cf15ec5351e",
+  "changed": "2026-12-02"
  },
  "/print/city-hanoi/": {
-  "hash": "43f885360d0f1f4d",
-  "changed": "2026-12-01"
+  "hash": "df3776534193a144",
+  "changed": "2026-12-02"
  },
  "/print/city-hochiminh/": {
-  "hash": "e36b8897ef295f9b",
-  "changed": "2026-12-01"
+  "hash": "56ca8d76b11eae6b",
+  "changed": "2026-12-02"
  },
  "/print/city-hyderabad/": {
-  "hash": "2bbf535ddaf05ffb",
-  "changed": "2026-12-01"
+  "hash": "284d6796893665e1",
+  "changed": "2026-12-02"
  },
  "/print/city-jakarta/": {
-  "hash": "c1be0363e0a927f7",
-  "changed": "2026-12-01"
+  "hash": "f0ef7495551de867",
+  "changed": "2026-12-02"
  },
  "/print/city-kathmandu/": {
-  "hash": "485fc23bfc62fe34",
-  "changed": "2026-12-01"
+  "hash": "7ce2684e95bb1b9b",
+  "changed": "2026-12-02"
  },
  "/print/city-kolkata/": {
-  "hash": "efc3f76cae848027",
-  "changed": "2026-12-01"
+  "hash": "4f1eb81287129db2",
+  "changed": "2026-12-02"
  },
  "/print/city-manila/": {
-  "hash": "8a8f92558b40ce22",
-  "changed": "2026-12-01"
+  "hash": "4b6c51ef10ce1e5b",
+  "changed": "2026-12-02"
  },
  "/print/city-mumbai/": {
-  "hash": "e7a2d3d2a5b0367d",
-  "changed": "2026-12-01"
+  "hash": "b741a1693f981039",
+  "changed": "2026-12-02"
  },
  "/print/city-phnompenh/": {
-  "hash": "6ec2922f4b31e7aa",
-  "changed": "2026-12-01"
+  "hash": "2043b9dd12c9c060",
+  "changed": "2026-12-02"
  },
  "/print/city-quezoncity/": {
-  "hash": "c1c432b293cc603d",
-  "changed": "2026-12-01"
+  "hash": "1732a21f0689145f",
+  "changed": "2026-12-02"
  },
  "/print/city-singapore/": {
-  "hash": "a2181acfc9e6196a",
-  "changed": "2026-12-01"
+  "hash": "605f8a5e7a7db975",
+  "changed": "2026-12-02"
  },
  "/print/city-surabaya/": {
-  "hash": "996571643127678b",
-  "changed": "2026-12-01"
+  "hash": "bf84bc89658e6579",
+  "changed": "2026-12-02"
  },
  "/print/community-workshop-guide/": {
-  "hash": "f47f780b0dc978c9",
-  "changed": "2026-12-01"
+  "hash": "6eb6b780382ba562",
+  "changed": "2026-12-02"
  },
  "/print/cooling-dry/": {
-  "hash": "5ea1a07c9676f6cd",
-  "changed": "2026-12-01"
+  "hash": "0bc364b82cd366d3",
+  "changed": "2026-12-02"
  },
  "/print/cooling-flood/": {
-  "hash": "42382f78a9ce22c6",
-  "changed": "2026-12-01"
+  "hash": "bf8d9534baea0a6c",
+  "changed": "2026-12-02"
  },
  "/print/cooling-homes/": {
-  "hash": "f1cf001e1058c3fc",
-  "changed": "2026-12-01"
+  "hash": "42cbd8cdda5c96c8",
+  "changed": "2026-12-02"
  },
  "/print/cooling-markets/": {
-  "hash": "e4a8039dd3de4b50",
-  "changed": "2026-12-01"
+  "hash": "c081957024c4764c",
+  "changed": "2026-12-02"
  },
  "/print/cooling-schools/": {
-  "hash": "b7c3bc5b115b2022",
-  "changed": "2026-12-01"
+  "hash": "0be4abef37545a75",
+  "changed": "2026-12-02"
  },
  "/print/cooling-system/": {
-  "hash": "c5c900b55bcd019f",
-  "changed": "2026-12-01"
+  "hash": "945f93840a9edbb0",
+  "changed": "2026-12-02"
  },
  "/print/cooling-waiting/": {
-  "hash": "d3e2ae8ca6abd3f6",
-  "changed": "2026-12-01"
+  "hash": "9757ec4c1e7cc668",
+  "changed": "2026-12-02"
  },
  "/print/cooling-work/": {
-  "hash": "fb500d5923bf271d",
-  "changed": "2026-12-01"
+  "hash": "165ad52fda2d44e0",
+  "changed": "2026-12-02"
  },
  "/print/dry-and-humid-heat/": {
-  "hash": "09e51866f799b8fc",
-  "changed": "2026-12-01"
+  "hash": "7e8345d070cca20e",
+  "changed": "2026-12-02"
  },
  "/print/el-nino-briefing/": {
   "hash": "ce60712988ee12af",
@@ -15704,24 +15704,24 @@
   "changed": "2026-11-26"
  },
  "/print/four-heats/": {
-  "hash": "1b3f2ad4f9773f82",
-  "changed": "2026-12-01"
+  "hash": "af0e14743f1ea5e4",
+  "changed": "2026-12-02"
  },
  "/print/heatwaves/": {
-  "hash": "6556fe5f10f24249",
-  "changed": "2026-12-01"
+  "hash": "ee5ef4321cbb51cd",
+  "changed": "2026-12-02"
  },
  "/print/paying-for-protection/": {
-  "hash": "e6aac2fde58ed51a",
-  "changed": "2026-12-01"
+  "hash": "fc40eeeeb978a552",
+  "changed": "2026-12-02"
  },
  "/print/weather-work-person/": {
-  "hash": "9577b095f943df6d",
-  "changed": "2026-12-01"
+  "hash": "d6344330dbab2a9e",
+  "changed": "2026-12-02"
  },
  "/print/workshop-guide/": {
-  "hash": "6f7142cda795f2f2",
-  "changed": "2026-12-01"
+  "hash": "9d3e4bf83edd7eaa",
+  "changed": "2026-12-02"
  },
  "/privacy/": {
   "hash": "891301fe21fbfc07",
@@ -15748,8 +15748,8 @@
   "changed": "2026-11-19"
  },
  "/signals/": {
-  "hash": "14670e5c02f508ec",
-  "changed": "2026-12-01"
+  "hash": "3b8708d22dbb22fd",
+  "changed": "2026-12-02"
  },
  "/signals/all/": {
   "hash": "cbddd9123b81bf72",
