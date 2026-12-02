@@ -235,6 +235,42 @@
    "expect": [
     "IMD"
    ]
+  },
+  {
+   "key": "erl-attrib",
+   "title": "Climate change has intensified exceptional El Niño events like the 2026/27 forecast",
+   "publisher": "Environmental Research Letters (IOP Publishing), CC BY 4.0",
+   "year": 2026,
+   "issued": "2026-12-01",
+   "kind": "Peer-reviewed attribution study",
+   "url": "https://iopscience.iop.org/article/10.1088/1748-9326/aec3c1",
+   "expect": [
+    "Climate change has intensified exceptional El Ni"
+   ]
+  },
+  {
+   "key": "erl-attrib-cr",
+   "title": "Climate change has intensified exceptional El Niño events like the 2026/27 forecast (Crossref record with abstract)",
+   "publisher": "Crossref",
+   "year": 2026,
+   "issued": "2026-12-01",
+   "kind": "Bibliographic record of the peer-reviewed study",
+   "url": "https://api.crossref.org/works/10.1088/1748-9326/aec3c1",
+   "expect": [
+    "Climate change has intensified exceptional El Ni"
+   ]
+  },
+  {
+   "key": "cb-attrib",
+   "title": "Climate change has made powerful El Niño 6.5 times more likely",
+   "publisher": "Carbon Brief",
+   "year": 2026,
+   "issued": "2026-12-01",
+   "kind": "Press report with independent scientists' reactions (secondary)",
+   "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely",
+   "expect": [
+    "6.5 times more likely"
+   ]
   }
  ],
  "claims": [
@@ -984,6 +1020,136 @@
     [
      "pamphlet-imd-brief",
      "2.46 degrees Celsius above normal"
+    ]
+   ]
+  },
+  {
+   "id": "a-erl-likely",
+   "where": "Shared outlook: climate change and this event",
+   "text": "A peer-reviewed study published on 1 December 2026 in Environmental Research Letters estimates that human-caused climate change made an El Niño as strong as the one forecast for 2026/27 about 6.5 times more likely (3.2 to 17.8 times across the models used), and 0.61 °C stronger than a comparably rare event in a pre-industrial climate.",
+   "rests_on": [
+    [
+     "erl-attrib",
+     "probability ratio of 6.5"
+    ],
+    [
+     "erl-attrib",
+     "17.8"
+    ],
+    [
+     "erl-attrib",
+     "0.61"
+    ],
+    [
+     "erl-attrib",
+     "comparably rare event in the pre-industrial climate"
+    ]
+   ],
+   "alt": [
+    [
+     "erl-attrib-cr",
+     "probability ratio of 6.5"
+    ],
+    [
+     "erl-attrib-cr",
+     "17.8"
+    ],
+    [
+     "erl-attrib-cr",
+     "0.61"
+    ],
+    [
+     "erl-attrib-cr",
+     "comparably rare event in the pre-industrial climate"
+    ]
+   ]
+  },
+  {
+   "id": "a-erl-roni",
+   "where": "Shared outlook: climate change and this event",
+   "text": "The study measures the event on the relative Niño 3.4 index, which forecasting agencies use operationally and which takes out the background warming of the tropical oceans, so that events in different climates can be compared.",
+   "rests_on": [
+    [
+     "erl-attrib",
+     "relative Ni"
+    ],
+    [
+     "erl-attrib",
+     "adopted operationally by forecasting agencies"
+    ],
+    [
+     "erl-attrib",
+     "removes the background warming"
+    ]
+   ],
+   "alt": [
+    [
+     "erl-attrib-cr",
+     "relative Ni"
+    ],
+    [
+     "erl-attrib-cr",
+     "adopted operationally by forecasting agencies"
+    ],
+    [
+     "cb-attrib",
+     "background warming"
+    ]
+   ]
+  },
+  {
+   "id": "a-erl-forecast",
+   "where": "Shared outlook: climate change and this event",
+   "text": "The forecasts the study uses put the peak at 3.23 °C on that index (2.55 to 3.73 °C), above the 1982/83 record in 80% of ensemble members.",
+   "rests_on": [
+    [
+     "erl-attrib",
+     "3.23"
+    ],
+    [
+     "erl-attrib",
+     "2.55"
+    ],
+    [
+     "erl-attrib",
+     "1982/83"
+    ],
+    [
+     "erl-attrib",
+     "80% of ensemble members"
+    ]
+   ],
+   "alt": [
+    [
+     "erl-attrib-cr",
+     "3.23"
+    ],
+    [
+     "erl-attrib-cr",
+     "2.55"
+    ],
+    [
+     "erl-attrib-cr",
+     "1982/83"
+    ],
+    [
+     "erl-attrib-cr",
+     "80% of ensemble members"
+    ]
+   ]
+  },
+  {
+   "id": "a-cb-caveats",
+   "where": "Shared outlook: climate change and this event (independent reactions)",
+   "text": "Independent scientists quoted by Carbon Brief caution that the headline conclusions are stated too confidently, partly because the result leans on forecasts from models known to be flawed in many ways.",
+   "rests_on": [
+    [
+     "cb-attrib",
+     "too confidently stated"
+    ],
+    [
+     "cb-attrib",
+     "known to be flawed in many ways"
     ]
    ]
   }
