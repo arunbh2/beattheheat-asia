@@ -1,7 +1,7 @@
 {
  "dataset": "Common Shade heat insurance products",
  "version": "1.0.0",
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "rules": [
   "A missing value is 'not found', never zero.",
   "Money stays in its own currency and kind; nothing is added up or converted.",

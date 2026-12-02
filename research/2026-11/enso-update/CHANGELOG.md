@@ -181,3 +181,22 @@ None is presented as a partner, and none turns ENSO odds into a local heatwave f
 **Mechanics:**
 - The gate keeps a claim marked `snapshot` that was confirmed against an earlier copy of a page since replaced, such as a weekly update. It is used only for history entries.
 - The record's `checked` date is now 1 December 2026.
+
+
+## Update of 2 December 2026
+
+**Why:** a press article (1 December 2026) reported a new study attributing the strength of the current El Niño to human-caused climate change.
+
+**Sources checked (2 December 2026):**
+
+| Source | What it says | Status |
+|---|---|---|
+| Environmental Research Letters, "Climate change has intensified exceptional El Niño events like the 2026/27 forecast" (1 Dec 2026, CC BY 4.0), with its Crossref record | Probability ratio 6.5 (3.2 to 17.8); 0.61 °C stronger than a comparably rare pre-industrial event; relative Niño 3.4 index; forecast peak 3.23 °C (2.55 to 3.73), above 1982/83 in 80% of ensemble members | Confirmed (`a-erl-likely`, `a-erl-roni`, `a-erl-forecast`) |
+| Carbon Brief report with independent reactions (1 Dec 2026) | Headline conclusions "too confidently stated"; forecasts from models "known to be flawed in many ways" | Confirmed (`a-cb-caveats`) |
+
+**Left out:**
+- The press article's rounded "six times" and "3 to 18" figures: the pages give the paper's own 6.5 and 3.2 to 17.8.
+- The return periods quoted from the university's statement (about one in 2,000 years before industrial times, one in 300 now): the article's URL could not be confirmed from this session, and the paper's own table was not read in full.
+- Impacts the article lists outside Asia, and the global 2 °C days: not specific to this study or to the region.
+
+**How the pages show it:** "Climate change and this event" on the El Niño watch (/signals/, /el-nino/), the explainer's uncertainty section (with the limit that it is a finding about the Pacific event, not any city's heat, and a first estimate) and llms-full.txt, from one sentence in `facts().attribution`.

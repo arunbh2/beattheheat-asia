@@ -1,6 +1,6 @@
 {
  "about": "The current El Niño outlook, shared by the El Niño watch on /signals/, the explainer at /el-nino/, the guide at /el-nino-and-cities/ and the printable briefing (read through tools/enso-outlook.js, which also checks this record and supplies the sentences every page repeats). Each entry keeps the issuer's own issue date, forecast period, geography and index; entries with different indices or baselines are never combined or averaged. Every entry names the claims it rests on in research/2026-11/enso-asia/claims.json or research/2026-11/enso-update/claims.json; the build stops if one has not passed the source check. To update: stage the new bulletin in a batch, run verify-sources.yml and the batch's gate.js, move the superseded entry to 'history', then edit this file. 'checked' is the editorial check date: it appears in source details and metadata only, never as a date the content was added. A failed fetch changes nothing here: the last verified bulletin stays until a newer one is confirmed.",
- "checked": "2026-12-01",
+ "checked": "2026-12-02",
  "status": {
   "label": "El Niño Advisory",
   "means": "NOAA's alert status when El Niño conditions are observed and expected to continue.",
@@ -275,6 +275,16 @@
    "d-press-peak",
    "u-bom-now",
    "u-wmo-proj"
+  ]
+ },
+ "attribution": {
+  "text": "A peer-reviewed study published on 1 December 2026 in Environmental Research Letters estimates that human-caused climate change made an El Niño as strong as the one forecast for 2026/27 about 6.5 times more likely (3.2 to 17.8 times across the models used), and 0.61 °C stronger than a comparably rare event in a pre-industrial climate. It measures the event on the relative Niño 3.4 index, which forecasting agencies use operationally and which takes out the background warming of the tropical oceans, so that events in different climates can be compared; the forecasts it uses put the peak at 3.23 °C on that index (2.55 to 3.73 °C), above the 1982/83 record in 80% of ensemble members.",
+  "caveat": "Independent scientists quoted by Carbon Brief caution that the headline conclusions are stated too confidently, partly because the result leans on forecasts from models known to be flawed in many ways.",
+  "claims": [
+   "a-erl-likely",
+   "a-erl-roni",
+   "a-erl-forecast",
+   "a-cb-caveats"
   ]
  }
 }

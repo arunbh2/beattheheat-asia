@@ -1,7 +1,7 @@
 ---
 title: "Heat Opportunities"
 url: https://beattheheat.asia/opportunities/
-updated: 2026-12-01
+updated: 2026-12-02
 licence: CC BY 4.0
 ---
 
@@ -31,7 +31,7 @@ Grand Challenges Canada
 
 **Why this is relevant to heat**: Extreme heat is one of the hazards named in the call.
 
-**Deadline**: 8 December 2026, 14:00 ET · 7 days leftAs published: “December 8, 2026, 2:00 p.m. ET (extended)”Extended: earlier deadline 17 November 2026
+**Deadline**: 8 December 2026, 14:00 ET · 6 days leftAs published: “December 8, 2026, 2:00 p.m. ET (extended)”Extended: earlier deadline 17 November 2026
 
 **Funding**: USD 250,000 to USD 2,000,000 per award
 
@@ -50,7 +50,7 @@ Eligibility and source details
 **Sources**: [Grand Challenges Canada: Funding Opportunity: Nexa Lighthouse](https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/)
 
 [View official listing](https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/)
-[Share on WhatsApp](https://wa.me/?text=Nexa%20Lighthouse%3A%20Transition%20to%20Scale%20funding%20for%20climate%20and%20health%20innovation%20in%20Asia%20and%20the%20Pacific%2C%20Grand%20Challenges%20Canada%0ALocation%3A%20Projects%20implemented%20in%20eligible%20countries%20in%20Asia%20and%20the%20Pacific%2C%20listed%20in%20Appendix%20B%20of%20the%20funding%20opportunity.%0ADeadline%3A%208%20December%202026%2C%2014%3A00%20ET%20%C2%B7%207%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fopp-gcc-nexa-lighthouse-2026%2F)
+[Share on WhatsApp](https://wa.me/?text=Nexa%20Lighthouse%3A%20Transition%20to%20Scale%20funding%20for%20climate%20and%20health%20innovation%20in%20Asia%20and%20the%20Pacific%2C%20Grand%20Challenges%20Canada%0ALocation%3A%20Projects%20implemented%20in%20eligible%20countries%20in%20Asia%20and%20the%20Pacific%2C%20listed%20in%20Appendix%20B%20of%20the%20funding%20opportunity.%0ADeadline%3A%208%20December%202026%2C%2014%3A00%20ET%20%C2%B7%206%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fopp-gcc-nexa-lighthouse-2026%2F)
 
 Individual consultancyFor individualsDirect heat relevanceOpenVerified
 

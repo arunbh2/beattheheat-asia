@@ -1,7 +1,7 @@
 ---
 title: "El Niño and heat in Asia"
 url: https://beattheheat.asia/el-nino/
-updated: 2026-12-01
+updated: 2026-12-02
 licence: CC BY 4.0
 ---
 
@@ -251,6 +251,8 @@ El Niño watch
 
 **What changed?** No substantive change in NOAA's outlook since its discussion of 12 November 2026; the next is due 10 December 2026. Since then: NOAA's weekly update of 30 November keeps the El Niño Advisory, with a weekly Niño 3.4 departure of +2.4 °C; IMD's winter outlook of 30 November says very strong El Niño conditions prevail and are likely to persist till May 2027; ASMC's status of 20 November predicts a peak during November to December 2026. Press reports of IMD's briefing on 30 November describe November's Niño 3.4 value as unprecedented but differ on the peak: one reports +2.46 °C and a peak in November, another quotes IMD as saying the event peaked between August and October. IMD's written outlook gives neither the figure nor the month; read them as reports until IMD's November bulletin is published. WMO's update of 20 November 2026 is a project update on preparedness, not a new forecast.
 
+**Climate change and this event.** A peer-reviewed study published on 1 December 2026 in Environmental Research Letters estimates that human-caused climate change made an El Niño as strong as the one forecast for 2026/27 about 6.5 times more likely (3.2 to 17.8 times across the models used), and 0.61 °C stronger than a comparably rare event in a pre-industrial climate. It measures the event on the relative Niño 3.4 index, which forecasting agencies use operationally and which takes out the background warming of the tropical oceans, so that events in different climates can be compared; the forecasts it uses put the peak at 3.23 °C on that index (2.55 to 3.73 °C), above the 1982/83 record in 80% of ensemble members. Independent scientists quoted by Carbon Brief caution that the headline conclusions are stated too confidently, partly because the result leans on forecasts from models known to be flawed in many ways.
+
 ### Observed What the measurements show
 
 El Niño strengthened compared with the previous month: sea surface temperature anomalies exceeded 4.0 °C and extended farther west across the eastern equatorial Pacific. The weekly Niño-3.4 index reached +2.5 °C, and rainfall stayed suppressed over Indonesia.
@@ -306,6 +308,8 @@ Sources: [NOAA Climate Prediction Center, November 2026](https://cpc.ncep.noaa.g
 Forecasts made in the northern spring are less reliable than at other times of year. Forecasters call this the spring predictability barrier, though it is more a dip in accuracy than a wall. It matters here because the odds for April to June 2027 rest partly on that season: NOAA Climate Prediction Center's chance of El Niño falls from 80% for March to May 2027 to 38% for April to June 2027, when neutral becomes more likely.
 
 El Niño sits on top of long-term warming rather than replacing it. Scientists have low confidence in predicting exactly how a warmer world will change ENSO itself. Attributing any single heatwave or flood solely to El Niño needs a study of that event.
+
+A peer-reviewed study published on 1 December 2026 in Environmental Research Letters estimates that human-caused climate change made an El Niño as strong as the one forecast for 2026/27 about 6.5 times more likely (3.2 to 17.8 times across the models used), and 0.61 °C stronger than a comparably rare event in a pre-industrial climate. It measures the event on the relative Niño 3.4 index, which forecasting agencies use operationally and which takes out the background warming of the tropical oceans, so that events in different climates can be compared; the forecasts it uses put the peak at 3.23 °C on that index (2.55 to 3.73 °C), above the 1982/83 record in 80% of ensemble members. Independent scientists quoted by Carbon Brief caution that the headline conclusions are stated too confidently, partly because the result leans on forecasts from models known to be flawed in many ways. This is a finding about the Pacific event, not about any city's heat; a single study is a first estimate, not a settled answer.
 
 Sources: [NOAA Climate.gov ENSO blog, 2015](https://www.climate.gov/news-features/blogs/enso/spring-predictability-barrier-we%E2%80%99d-rather-be-spring-break) · [NOAA Climate Prediction Center, November 2026](https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities/) · [NOAA Climate.gov, 2026](https://www.climate.gov/news-features/understanding-climate/el-nino-and-la-nina-frequently-asked-questions) · [NOAA Climate Prediction Center, 12 November 2026](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml)
 
@@ -441,7 +445,7 @@ Sources: [ASEAN Specialised Meteorological Centre, 5 November 2026](https://asmc
 
 ## Sources and how they were checked
 
-Each source below was opened by the GitHub source check, and a claim reaches this page only when every term it rests on was found. A page that only opened is not evidence. Sources were last checked on 1 December 2026.
+Each source below was opened by the GitHub source check, and a claim reaches this page only when every term it rests on was found. A page that only opened is not evidence. Sources were last checked on 2 December 2026.
 
 - [NOAA Climate Prediction Center: ENSO Diagnostic Discussion](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml)issued 12 November 2026 · Tropical Pacific · ENSO status and outlook · Relative Oceanic Niño Index (RONI), 1991–2020 base
 - [NOAA Climate Prediction Center: Official NOAA CPC ENSO Probabilities](https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities/)issued November 2026 · Niño-3.4 region (170–120W, 5S–5N) · Chance of El Niño, neutral, La Niña by 3-month season · RONI, ±0.5 °C, 1991–2020 base
