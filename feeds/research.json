@@ -1,8 +1,18 @@
 {
- "updated": "2026-12-02T03:06:43.591Z",
+ "updated": "2026-12-03T07:52:36.998Z",
  "days": 120,
  "source": "Europe PMC",
  "items": [
+  {
+   "title": "Effects of Dietary Intact and Fermented Green Cumin, &lt;i&gt;Cuminum cyminum&lt;/i&gt;, on Growth Performance, Antioxidant Responses, and Heat Stress Resistance in Common Carp, &lt;i&gt;Cyprinus carpio&lt;/i&gt;.",
+   "journal": "Aquaculture nutrition",
+   "date": "2026-12-01",
+   "doi": "10.1155/anu/7738136",
+   "pmid": "43121843",
+   "preprint": false,
+   "url": "https://doi.org/10.1155/anu/7738136",
+   "firstAuthor": "Hoseini SM"
+  },
   {
    "title": "Techno-Economic Assessment of Ambient-Temperature Hydrometallurgical Processing of Spent Lithium-Ion Batteries as a Secondary Resource in Bangladesh and Australia",
    "journal": "Preprint",
@@ -592,16 +602,6 @@
    "preprint": true,
    "url": "https://doi.org/10.21203/rs.3.rs-11167819/v1",
    "firstAuthor": "HASSAN WU"
-  },
-  {
-   "title": "Seasonal ambient temperature and particulate matter as discriminators of hyperemesis gravidarum severity: a retrospective comparative observational study.",
-   "journal": "Frontiers in public health",
-   "date": "2026-09-29",
-   "doi": "10.3389/fpubh.2026.1957434",
-   "pmid": "42871158",
-   "preprint": false,
-   "url": "https://doi.org/10.3389/fpubh.2026.1957434",
-   "firstAuthor": "Akbulut Ş"
   }
  ]
 }

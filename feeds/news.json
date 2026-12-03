@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-02T03:06:26.481Z",
+ "updated": "2026-12-03T07:52:35.093Z",
  "keepDays": 14,
  "sources": [
   {
    "name": "regional news outlets",
    "ok": true,
-   "found": 522
+   "found": 502
   },
   {
    "name": "GDELT Project",
    "ok": false,
    "found": 0,
-   "error": "fetch failed: UND_ERR_CONNECT_TIMEOUT"
+   "error": "HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us"
   }
  ],
  "query": "(heatwave OR \"heat wave\" OR \"extreme heat\" OR \"heat stress\" OR heatstroke OR \"heat index\") (India OR Bangladesh OR Nepal OR \"Sri Lanka\" OR Pakistan OR Bhutan OR Maldives OR Cambodia OR Indonesia OR Philippines OR Singapore OR Thailand OR Vietnam OR Malaysia OR Myanmar OR Laos) sourcelang:english",
@@ -77,22 +77,6 @@
    "url": "https://newsinfo.inquirer.net/2344414/quezon-town-schools-to-shift-to-online-learning-during-extreme-heat",
    "domain": "newsinfo.inquirer.net",
    "date": "2026-11-20T16:07:13Z",
-   "place": "Philippines",
-   "via": "Inquirer"
-  },
-  {
-   "title": "Heatwaves push up premature births in Bangladesh: study",
-   "url": "https://www.eco-business.com/news/heatwaves-push-up-premature-births-in-bangladesh-study/",
-   "domain": "eco-business.com",
-   "date": "2026-11-19T00:59:00Z",
-   "place": "Bangladesh",
-   "via": "Eco-Business"
-  },
-  {
-   "title": "Walang pasok: Zamboanga City schools suspend classes due to extreme heat",
-   "url": "https://newsinfo.inquirer.net/2343110/walang-pasok-zamboanga-city-schools-suspend-classes-due-to-extreme-heat",
-   "domain": "newsinfo.inquirer.net",
-   "date": "2026-11-18T07:55:37Z",
    "place": "Philippines",
    "via": "Inquirer"
   }
