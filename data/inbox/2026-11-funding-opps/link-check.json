@@ -204,9 +204,9 @@
    "heatwave": false
   },
   "https://www.ifrc.org/happening-now/emergency-appeals/disaster-response-emergency-fund-dref": {
-   "DREF": false,
-   "National Societies": false,
-   "anticipatory": false
+   "DREF": true,
+   "National Societies": true,
+   "anticipatory": true
   },
   "https://www.unicef.org/innovation/call-for-application-climate-and-health-2026": {
    "climate": true,
@@ -255,10 +255,10 @@
    "medium-size": true
   },
   "https://commonwealthfoundation.com/grants/annual/": {
-   "26 October 2026": false,
-   "Climate and environmental justice": false,
-   "Collective Action": false,
-   "Individual Organisation": false
+   "26 October 2026": true,
+   "Climate and environmental justice": true,
+   "Collective Action": true,
+   "Individual Organisation": true
   },
   "https://www.toyotafound.or.jp/english/grant/international/": {
    "International Grant Program": true,
@@ -479,9 +479,9 @@
    "closed": true
   },
   "https://10across.org/10xprize/": {
-   "2026": false,
-   "PRIZE": false,
-   "apply": false,
+   "2026": true,
+   "PRIZE": true,
+   "apply": true,
    "applications": false,
    "closed": false
   },
