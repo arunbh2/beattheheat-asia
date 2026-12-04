@@ -2,52 +2,82 @@
  "_meta": {
   "feed": "heat-pulse",
   "title": "Public attention to heat (news and Wikipedia)",
-  "source": "GDELT Project 2.0 DOC API (news); Wikimedia Analytics pageviews API (Wikipedia)",
-  "url": "https://www.gdeltproject.org/",
-  "licence": "GDELT: free and open with attribution to the GDELT Project. Wikimedia pageview data: CC0. Compiled by Common Shade, CC BY 4.0.",
+  "source": "Common Shade's heat news feed (regional outlets' RSS feeds, /news/); Wikimedia Analytics pageviews API (Wikipedia)",
+  "url": "https://beattheheat.asia/news/",
+  "licence": "Counts from Common Shade's news feed, CC BY 4.0. Wikimedia pageview data: CC0. Compiled by Common Shade, CC BY 4.0.",
   "cadence": "weekly",
-  "coverage_note": "Counts of online news and of Wikipedia reading, not of heat or of harm. News counts follow what GDELT monitors, mostly online outlets, and a city name shared with another place is counted too. Wikipedia figures are per language edition, read worldwide, never a city's. Both lean towards connected, literate and urban readers; they miss private messaging, radio, television, most social media and the people most exposed to heat who are offline. A rise is a change in attention, not a measure of heat.",
-  "privacy": "Counts only. No headline, link, outlet, username or post is kept.",
+  "coverage_note": "Counts of news headlines and of Wikipedia reading, not of heat or of harm. News counts follow the outlets the site's feed reads, mostly English-language and national, which keeps two weeks and at most 60 headlines at a time (older ones are kept in its archive); a headline names a city only sometimes, and a name shared with another place is counted too. Wikipedia figures are per language edition, read worldwide, never a city's. Both lean towards connected, literate and urban readers; they miss private messaging, radio, television, most social media and the people most exposed to heat who are offline. A rise is a change in attention, not a measure of heat.",
+  "privacy": "Counts only. No headline, link, outlet, username or post is copied into this file.",
   "not_built": [
+   "GDELT's API read directly: it refuses GitHub's shared runners, so GDELT reaches this only through the news feed",
    "Reddit: its Data API needs registered OAuth access",
    "YouTube: the Data API needs a key"
   ],
-  "method": "Last 7 complete days (UTC) against the 7 before; no percentage change is given when the earlier week has fewer than 20 views or articles. Themes are counted from English headlines with fixed word lists in tools/heat-pulse/run.js; a headline can touch several themes, and non-English headlines rarely match.",
-  "status": "ok, partly read",
+  "method": "Last 7 complete days (UTC) against the 7 before; no percentage change is given when the earlier week has fewer than 20 views or articles. Cities are matched by name and older names (Bangalore, Chittagong, Saigon, Calcutta, Bombay); countries by the feed's place tag or the name. Themes are counted from English headlines with fixed word lists in tools/heat-pulse/run.js; a headline can touch several themes, and non-English headlines rarely match.",
+  "status": "ok",
   "stale": false,
-  "fetched_at": "2026-12-04T21:44:16Z",
-  "checked_at": "2026-12-04T21:44:16Z"
+  "fetched_at": "2026-12-04T22:19:20Z",
+  "checked_at": "2026-12-04T22:19:20Z"
  },
  "period": {
   "last_7_days": "2026-11-27 to 2026-12-03",
   "previous_7_days": "2026-11-20 to 2026-11-26"
+ },
+ "news_feed": {
+  "headlines_last_7_days": 2,
+  "headlines_previous_7_days": 6,
+  "regional_items_seen_last_fetch": 522,
+  "note": "Everything the site's heat news feed gathered in each week. A city or country with none is not in the feed's headlines; it does not mean there was no heat or no news."
  },
  "news_by_city": [
   {
    "id": "ahmedabad",
    "name": "Ahmedabad",
    "country": "India",
-   "status": "not read",
-   "reason": "HTTP 429 from api.gdeltproject.org"
+   "names_matched": [
+    "Ahmedabad"
+   ],
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
   },
   {
    "id": "bangkok",
    "name": "Bangkok",
    "country": "Thailand",
-   "status": "not read",
-   "reason": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "names_matched": [
+    "Bangkok"
+   ],
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
   },
   {
    "id": "bengaluru",
    "name": "Bengaluru",
    "country": "India",
-   "last_7_days": 1,
-   "previous_7_days": 1,
+   "names_matched": [
+    "Bengaluru",
+    "Bangalore"
+   ],
+   "last_7_days": 0,
+   "previous_7_days": 0,
    "change_percent": null,
-   "headlines_read": 1,
    "headlines_by_theme": {
     "power_and_cooling": 0,
-    "health": 1,
+    "health": 0,
     "work_and_school": 0,
     "water_and_place": 0
    }
@@ -56,27 +86,50 @@
    "id": "bhubaneswar",
    "name": "Bhubaneswar",
    "country": "India",
-   "status": "not read",
-   "reason": "HTTP 429 from api.gdeltproject.org"
+   "names_matched": [
+    "Bhubaneswar"
+   ],
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
   },
   {
    "id": "chattogram",
    "name": "Chattogram",
    "country": "Bangladesh",
-   "status": "not read",
-   "reason": "HTTP 429 from api.gdeltproject.org"
+   "names_matched": [
+    "Chattogram",
+    "Chittagong"
+   ],
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
   },
   {
    "id": "chennai",
    "name": "Chennai",
    "country": "India",
-   "last_7_days": 1,
-   "previous_7_days": 1,
+   "names_matched": [
+    "Chennai"
+   ],
+   "last_7_days": 0,
+   "previous_7_days": 0,
    "change_percent": null,
-   "headlines_read": 1,
    "headlines_by_theme": {
     "power_and_cooling": 0,
-    "health": 1,
+    "health": 0,
     "work_and_school": 0,
     "water_and_place": 0
    }
@@ -85,31 +138,64 @@
    "id": "chiangmai",
    "name": "Chiang Mai",
    "country": "Thailand",
-   "status": "not read",
-   "reason": "HTTP 429 from api.gdeltproject.org"
+   "names_matched": [
+    "Chiang Mai"
+   ],
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
   },
   {
    "id": "colombo",
    "name": "Colombo",
    "country": "Sri Lanka",
-   "status": "not read",
-   "reason": "HTTP 429 from api.gdeltproject.org"
+   "names_matched": [
+    "Colombo"
+   ],
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
   },
   {
    "id": "delhi",
    "name": "Delhi",
    "country": "India",
-   "status": "not read",
-   "reason": "HTTP 429 from api.gdeltproject.org"
+   "names_matched": [
+    "Delhi",
+    "New Delhi"
+   ],
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
   },
   {
    "id": "dhaka",
    "name": "Dhaka",
    "country": "Bangladesh",
+   "names_matched": [
+    "Dhaka"
+   ],
    "last_7_days": 0,
    "previous_7_days": 0,
    "change_percent": null,
-   "headlines_read": 0,
    "headlines_by_theme": {
     "power_and_cooling": 0,
     "health": 0,
@@ -121,85 +207,331 @@
    "id": "hanoi",
    "name": "Hanoi",
    "country": "Vietnam",
-   "status": "not read",
-   "reason": "HTTP 429 from api.gdeltproject.org"
+   "names_matched": [
+    "Hanoi"
+   ],
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
   },
   {
    "id": "hochiminh",
    "name": "Ho Chi Minh City",
    "country": "Vietnam",
-   "status": "not read",
-   "reason": "HTTP 429 from api.gdeltproject.org"
+   "names_matched": [
+    "Ho Chi Minh City",
+    "Saigon",
+    "HCMC"
+   ],
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
   },
   {
    "id": "hyderabad",
    "name": "Hyderabad",
    "country": "India",
-   "status": "not read",
-   "reason": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "names_matched": [
+    "Hyderabad"
+   ],
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
   },
   {
    "id": "jakarta",
    "name": "Jakarta",
    "country": "Indonesia",
-   "status": "not read",
-   "reason": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "names_matched": [
+    "Jakarta"
+   ],
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
   },
   {
    "id": "kathmandu",
    "name": "Kathmandu",
    "country": "Nepal",
-   "status": "not read",
-   "reason": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "names_matched": [
+    "Kathmandu"
+   ],
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
   },
   {
    "id": "kolkata",
    "name": "Kolkata",
    "country": "India",
-   "status": "not read",
-   "reason": "GDELT refused repeated requests in this run"
+   "names_matched": [
+    "Kolkata",
+    "Calcutta"
+   ],
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
   },
   {
    "id": "manila",
    "name": "Manila",
    "country": "Philippines",
-   "status": "not read",
-   "reason": "GDELT refused repeated requests in this run"
+   "names_matched": [
+    "Manila"
+   ],
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
   },
   {
    "id": "mumbai",
    "name": "Mumbai",
    "country": "India",
-   "status": "not read",
-   "reason": "GDELT refused repeated requests in this run"
+   "names_matched": [
+    "Mumbai",
+    "Bombay"
+   ],
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
   },
   {
    "id": "phnompenh",
    "name": "Phnom Penh",
    "country": "Cambodia",
-   "status": "not read",
-   "reason": "GDELT refused repeated requests in this run"
+   "names_matched": [
+    "Phnom Penh"
+   ],
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
   },
   {
    "id": "quezoncity",
    "name": "Quezon City",
    "country": "Philippines",
-   "status": "not read",
-   "reason": "GDELT refused repeated requests in this run"
+   "names_matched": [
+    "Quezon City"
+   ],
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
   },
   {
    "id": "singapore",
    "name": "Singapore",
    "country": "Singapore",
-   "status": "not read",
-   "reason": "GDELT refused repeated requests in this run"
+   "names_matched": [
+    "Singapore"
+   ],
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
   },
   {
    "id": "surabaya",
    "name": "Surabaya",
    "country": "Indonesia",
-   "status": "not read",
-   "reason": "GDELT refused repeated requests in this run"
+   "names_matched": [
+    "Surabaya"
+   ],
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
+  }
+ ],
+ "news_by_country": [
+  {
+   "country": "Bangladesh",
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
+  },
+  {
+   "country": "Cambodia",
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
+  },
+  {
+   "country": "India",
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
+  },
+  {
+   "country": "Indonesia",
+   "last_7_days": 1,
+   "previous_7_days": 1,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
+  },
+  {
+   "country": "Nepal",
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
+  },
+  {
+   "country": "Philippines",
+   "last_7_days": 1,
+   "previous_7_days": 5,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
+  },
+  {
+   "country": "Singapore",
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
+  },
+  {
+   "country": "Sri Lanka",
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
+  },
+  {
+   "country": "Thailand",
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
+  },
+  {
+   "country": "Vietnam",
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
   }
  ],
  "wikipedia_by_language": [
@@ -368,19 +700,5 @@
    "previous_7_days": 8,
    "change_percent": null
   }
- ],
- "partial": [
-  "ahmedabad: HTTP 429 from api.gdeltproject.org",
-  "bangkok: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-  "bhubaneswar: HTTP 429 from api.gdeltproject.org",
-  "chattogram: HTTP 429 from api.gdeltproject.org",
-  "chiangmai: HTTP 429 from api.gdeltproject.org",
-  "colombo: HTTP 429 from api.gdeltproject.org",
-  "delhi: HTTP 429 from api.gdeltproject.org",
-  "hanoi: HTTP 429 from api.gdeltproject.org",
-  "hochiminh: HTTP 429 from api.gdeltproject.org",
-  "hyderabad: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-  "jakarta: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-  "kathmandu: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
  ]
 }
