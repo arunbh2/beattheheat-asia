@@ -1,7 +1,7 @@
 ---
 title: "Organisations, rules, data and evaluations: Heat insurance"
 url: https://beattheheat.asia/paying-when-heat-strikes/insurance/evidence/
-updated: 2026-11-29
+updated: 2026-12-04
 licence: CC BY 4.0
 ---
 
