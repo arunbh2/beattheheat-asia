@@ -30,16 +30,18 @@ const GDELT_TERMS = '(heatwave OR "heat wave" OR "extreme heat" OR "heat stress"
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const day = d => d.toISOString().slice(0, 10);
-async function get(url, tries = 4) {
+const DEADLINE = Date.now() + 15 * 60000; // stop asking well inside the workflow's time limit
+async function get(url, tries = 3) {
   let last;
   for (let i = 0; i < tries; i++) {
+    if (Date.now() > DEADLINE) throw new Error("time budget for this run used up");
     try {
       const r = await fetch(url, { headers: { "User-Agent": UA, Accept: "application/json" }, signal: AbortSignal.timeout(45000) });
       if (r.status === 404) return null;
       if (!r.ok) throw new Error(`HTTP ${r.status} from ${new URL(url).host}`);
       const t = await r.text();
       try { return JSON.parse(t); } catch { throw new Error(`not JSON from ${new URL(url).host}: ${t.slice(0, 80)}`); }
-    } catch (e) { last = e; await sleep((/429/.test(e.message) ? 15000 : 3000) * (i + 1)); }
+    } catch (e) { last = e; if (i < tries - 1) await sleep((/429|limit/i.test(e.message) ? 10000 : 3000) * (i + 1)); }
   }
   throw last;
 }
@@ -102,18 +104,24 @@ async function wiki(lang, titles, end) {
 async function collect() {
   const end = day(new Date(Date.now() - 864e5)); // the last complete day (UTC)
   const cities = JSON.parse(fs.readFileSync(path.join(ROOT, "data/core/LIVE_CITIES.json"), "utf8")).slice().sort((a, b) => a.name.localeCompare(b.name));
-  const news = [], errs = [];
-  for (const c of cities) {
-    try { news.push(Object.assign({ id: c.id, name: c.name, country: c.country }, await gdelt(c, end))); }
-    catch (e) { errs.push(`${c.id}: ${e.message}`); news.push({ id: c.id, name: c.name, country: c.country, status: "not read", reason: String(e.message).slice(0, 120) }); }
-  }
-  const T = await wikiTitles(), langs = [];
+  const news = [], errs = [], langs = [];
+  // Wikipedia first: quick and reliable, so a run limited by GDELT still records something
+  let T = null;
+  try { T = await wikiTitles(); } catch (e) { errs.push(`wikipedia links: ${e.message}`); }
   for (const l of LANGS) {
+    if (!T) { langs.push({ language: l, project: `${l}.wikipedia.org`, articles: [], status: "not read", reason: "interlanguage links could not be read" }); continue; }
     if (!T[l].length) { langs.push({ language: l, project: `${l}.wikipedia.org`, articles: [], status: "no linked heat article in this edition" }); continue; }
-    try { langs.push(await wiki(l, T[l], end)); } catch (e) { errs.push(`${l}: ${e.message}`); langs.push({ language: l, project: `${l}.wikipedia.org`, status: "not read", reason: String(e.message).slice(0, 120) }); }
+    try { langs.push(await wiki(l, T[l], end)); } catch (e) { errs.push(`${l}: ${e.message}`); langs.push({ language: l, project: `${l}.wikipedia.org`, articles: [], status: "not read", reason: String(e.message).slice(0, 120) }); }
   }
-  const read = news.filter(n => !n.status).length;
-  if (!read) throw new Error(`no city could be read from GDELT (${errs[0] || "no detail"})`);
+  console.log(`wikipedia: ${langs.filter(l => !l.status).length} of ${langs.length} language editions read`);
+  let refusals = 0;
+  for (const c of cities) {
+    if (refusals >= 3) { news.push({ id: c.id, name: c.name, country: c.country, status: "not read", reason: "GDELT refused repeated requests in this run" }); continue; }
+    try { news.push(Object.assign({ id: c.id, name: c.name, country: c.country }, await gdelt(c, end))); refusals = 0; console.log(`news: ${c.name} read`); }
+    catch (e) { refusals++; errs.push(`${c.id}: ${e.message}`); news.push({ id: c.id, name: c.name, country: c.country, status: "not read", reason: String(e.message).slice(0, 120) }); console.log(`news: ${c.name} not read (${e.message})`); }
+  }
+  const read = news.filter(n => !n.status).length + langs.filter(l => !l.status).length;
+  if (!read) throw new Error(`nothing could be read (${errs[0] || "no detail"})`);
   return {
     period: { last_7_days: `${day(new Date(new Date(end) - 6 * 864e5))} to ${end}`, previous_7_days: `${day(new Date(new Date(end) - 13 * 864e5))} to ${day(new Date(new Date(end) - 7 * 864e5))}` },
     news_by_city: news, wikipedia_by_language: langs, partial: errs.length ? errs : undefined
