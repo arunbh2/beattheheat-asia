@@ -1,7 +1,7 @@
 ---
 title: "Signals: which way heat policy is moving"
 url: https://beattheheat.asia/signals/
-updated: 2026-12-02
+updated: 2026-12-04
 licence: CC BY 4.0
 ---
 
@@ -515,6 +515,8 @@ Older records, newest first. Each opens here with its evidence; without JavaScri
 - [India's Heat Resilient Cities Framework](https://beattheheat.asia/signals/all/#sig-niua-heat-resilient-cities-2026) Guidance · latest development 2026
 - [Tamil Nadu and the UK set up a Heat Resilience Centre for the state](https://beattheheat.asia/signals/all/#sig-tamil-nadu-heat-resilience-centre) Commitment · latest development November 2025
 - [Bangladesh's first urban heatwave action plan, for Narayanganj](https://beattheheat.asia/signals/all/#sig-narayanganj-hap) Commitment · latest development 22 September 2025
+
+Every record as data: [records.csv](https://beattheheat.asia/signals/records.csv) · [records.json](https://beattheheat.asia/signals/records.json) · the full record with sources, [signals.json](https://beattheheat.asia/data/site/signals.json).
 
 Where the commitments stand
 

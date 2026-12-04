@@ -1,7 +1,7 @@
 ---
 title: "Evidence map"
 url: https://beattheheat.asia/evidence-map/
-updated: 2026-12-01
+updated: 2026-12-04
 licence: CC BY 4.0
 ---
 
@@ -43,6 +43,8 @@ A map of what the evidence shows firmly, what it suggests, and what nobody has m
 - **Other studies and reports
 - **News reports
 - *A*From South or Southeast Asia
+
+Every study on this map as data: [studies.csv](https://beattheheat.asia/evidence-map/studies.csv) · [studies.bib](https://beattheheat.asia/evidence-map/studies.bib) (BibTeX) · [studies.json](https://beattheheat.asia/evidence-map/studies.json).
 
 The protection-gap loopEvidence emerging
 *A**A***

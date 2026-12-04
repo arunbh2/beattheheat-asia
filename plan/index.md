@@ -1,7 +1,7 @@
 ---
 title: "Plan a response to extreme heat | Common Shade"
 url: https://beattheheat.asia/plan/
-updated: 2026-11-29
+updated: 2026-12-04
 licence: CC BY 4.0
 ---
 

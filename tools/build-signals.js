@@ -134,6 +134,18 @@ module.exports = function signals({ page, write, esc, hero }) {
   // /signals/all/ lists every record for readers without JavaScript, so the page stays light however many records there are
   const FIRST = 8, html = sorted.map(s => ({ id: s.id, html: card(s) })), shownFirst = html.slice(0, FIRST), rest = html.slice(FIRST);
   fs.writeFileSync(path.join(ROOT, "signals", "cards.json"), JSON.stringify({ about: "Record cards for /signals/ beyond the newest " + FIRST + ", loaded on request by signals/signals.js. Built by tools/build-signals.js from data/site/signals.json; do not edit.", cards: rest }) + "\n");
+  // the open record as rows (signals/records.csv and .json): one row per record, the furthest step that has evidence and
+  // how it was checked, as on the cards; the page filters these rows in the browser to download the view a reader has open
+  const rowOf = x => { const got = new Map();
+    for (const d of x.deliverables || []) for (const c of SM.checklist(d, x, ctx.CHECKS, today)) if (/confirmed|reported|unverified/.test(c.status)) { const o = got.get(c.rung); if (!o || ["confirmed", "reported", "unverified"].indexOf(c.status) < ["confirmed", "reported", "unverified"].indexOf(o)) got.set(c.rung, c.status); }
+    const top = SM.RUNGS.filter(r => got.has(r)).pop(), nx = SM.upcoming(x, today).find(u => u.kind === "milestone");
+    return { id: x.id, title: x.title, kind: T.kindOf(x).label, who: x.who, where: x.where, places: (x.places || []).join("; "), latest_development: SM.latest(x, today),
+      furthest_step_with_evidence: top ? SM.RUNG_LABEL[top] : "", evidence_for_that_step: top ? SM.STATE[got.get(top)].label : "", next_scheduled_step: nx ? `${nx.what} (${nx.date})` : "",
+      review_due: (x.review || {}).due || "", url: `https://beattheheat.asia/signals/#${x.id}` }; };
+  const ROWS = sorted.map(rowOf), COLS = Object.keys(ROWS[0] || {});
+  const csvCell = v => /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v);
+  fs.writeFileSync(path.join(ROOT, "signals", "records.csv"), [COLS.join(","), ...ROWS.map(r => COLS.map(k => csvCell(r[k])).join(","))].join("\n") + "\n");
+  fs.writeFileSync(path.join(ROOT, "signals", "records.json"), JSON.stringify({ about: "Every record on Common Shade's Signals page, one row each: the furthest step with evidence and how it was checked. Missing evidence means not verified, not failed. The full record, with sources and milestones, is /data/site/signals.json.", licence: "CC BY 4.0", fields: COLS, records: ROWS }, null, 1) + "\n");
   const mvItem = m => `<li><time datetime="${e(m.date)}">${e(SM.date(m.date))}</time><span class="sg-mv__what">${e(m.what)}</span><a href="#${e(m.anchor)}">${e(m.item)}</a>${m.item !== m.s.title ? `<span class="sg-mv__in">${e(m.s.title)}</span>` : ""}</li>`;
   const MAXMV = 6, enNext = ENSO.status && ENSO.status.next > today ? ENSO.status : null;
   const movedHtml = `<section class="sg-moved" id="moved" aria-labelledby="moved-h"><div class="container">
@@ -166,6 +178,7 @@ module.exports = function signals({ page, write, esc, hero }) {
     <p class="eyebrow eyebrow--break">Every record</p>
     <h2 class="sg-h2" id="records-h">Developments, newest first</h2>
     <form class="sg-find" id="sg-find" hidden role="search" aria-label="Find signals" onsubmit="return false">
+      <div class="sg-views sg-layout" role="group" aria-label="Show records as"><button type="button" data-layout="cards" aria-pressed="true">Cards</button><button type="button" data-layout="table" aria-pressed="false">Compact table</button></div>
       <div class="sg-views" role="group" aria-label="View"><button type="button" data-view="recent" aria-pressed="true">Recent developments</button><button type="button" data-view="commitments" aria-pressed="false">Commitments and evidence</button><button type="button" data-view="upcoming" aria-pressed="false">Coming up</button><button type="button" data-view="saved" aria-pressed="false">Saved</button></div>
       <label class="sg-f sg-f--q"><span>Search</span><input type="search" name="q" autocomplete="off" placeholder="A place, an institution, a word"></label>
       <details class="sg-more-f"><summary>More filters <span class="sg-nf"></span></summary><div class="sg-fields">
@@ -179,12 +192,14 @@ module.exports = function signals({ page, write, esc, hero }) {
         <label class="sg-f sg-f--c"><input type="checkbox" name="due" value="1"> <span>Due for review within 30 days</span></label>
       </div></details>
       <p class="sg-status" role="status" aria-live="polite"></p>
-      <div class="sg-actions"><button type="button" data-act="share">Copy link to this view</button><button type="button" data-act="print">Print a briefing</button><button type="button" data-act="download">Download as text</button><button type="button" data-act="reset">Clear filters</button></div>
+      <div class="sg-actions"><button type="button" data-act="share">Copy link to this view</button><button type="button" data-act="print">Print a briefing</button><button type="button" data-act="download">Download as text</button><button type="button" data-act="csv">Download this view (CSV)</button><button type="button" data-act="json">Download this view (JSON)</button><button type="button" data-act="whatsapp">Copy for WhatsApp</button><button type="button" data-act="reset">Clear filters</button></div>
       <p class="sg-small sg-saved-note">${e(T.SAVED_NOTE)} <button type="button" data-act="clear-saved" class="sg-link">Forget saved records</button></p>
     </form>
     <div class="sg-list" id="sg-list" data-total="${sorted.length}" data-more="${rest.length ? "/signals/cards.json?v=" + T.V : ""}">${shownFirst.map(c => c.html).join("")}</div>
     ${rest.length ? `<p class="sg-morelink" id="sg-morelink">${e(T.SHOWING(shownFirst.length, sorted.length))} <a href="/signals/all/">${e(T.SEE_ALL(sorted.length))}</a></p>
     <div class="sg-older" id="sg-older"><p class="sg-lab">${e(T.OLDER)}</p><ol>${sorted.slice(FIRST).map(s => `<li id="${e(s.id)}"><a href="/signals/all/#${e(s.id)}">${e(s.title)}</a> <span class="sg-small">${e(T.kindOf(s).label)} · latest development ${e(SM.date(SM.latest(s, today)))}</span></li>`).join("")}</ol></div>` : ""}
+    <div class="fo-tablewrap" id="sg-table" role="region" aria-label="Records shown, as a table" tabindex="0" hidden></div>
+    <p class="sg-small sg-data">Every record as data: <a href="/signals/records.csv" download>records.csv</a> · <a href="/signals/records.json">records.json</a> · the full record with sources, <a href="/data/site/signals.json">signals.json</a>.</p>
     <p class="sg-empty" id="sg-empty" hidden>${e(T.EMPTY)} <button type="button" data-act="reset" class="sg-link">Clear filters</button></p>
   </div></section>
   <section class="sg-glance" id="where" aria-labelledby="sg-glance-h"><div class="container">

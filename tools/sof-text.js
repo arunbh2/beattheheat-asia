@@ -125,4 +125,13 @@ function questions(P) {
 }
 const QH = "Questions so far";
 const QINTRO = "Every open question the briefing has asked, oldest first, with what later editions found. A question stays open until the evidence answers it.";
-module.exports = { PAIR, ROLE_LINKS, LENS, questions, QH, QINTRO,  depths, chatText, NEXT, FOLLOW,  TITLE, LEDE, DISTINCT, ROLE, METHOD, SECTIONS, TYPE, H, OPP, OPP2, QF, ROLEW, srcNo, srcLine, dates, summaryText, md, llms };
+// "Updated on Signals since this edition": steps a cited Signals record dates after the edition's cut-off, read from Signals
+// at each build. The edition's own text never changes; a date reached is not shown as proof of anything beyond the date.
+const SINCE = {
+  h: "Updated on Signals since this edition",
+  note: "Steps that the Signals records cited here date after this edition's evidence cut-off, as Signals reads them today. The edition's own text stays as published.",
+  reached: "The scheduled date has passed. Reaching it does not, by itself, show the rule is being followed.",
+  open: "See the current record"
+};
+const SWITCH = { label: "Read another edition", go: "Open" };
+module.exports = { SINCE, SWITCH, PAIR, ROLE_LINKS, LENS, questions, QH, QINTRO,  depths, chatText, NEXT, FOLLOW,  TITLE, LEDE, DISTINCT, ROLE, METHOD, SECTIONS, TYPE, H, OPP, OPP2, QF, ROLEW, srcNo, srcLine, dates, summaryText, md, llms };

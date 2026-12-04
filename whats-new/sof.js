@@ -55,4 +55,11 @@
     var d = el.closest("details"); if (d && !d.open) { d.open = true; el.scrollIntoView(); }
   };
   window.addEventListener("hashchange", reveal); reveal();
+  // the edition switcher: choose an edition, then Open (choosing alone never moves the page); without a script the
+  // list of editions below the article does the same
+  [].forEach.call(document.querySelectorAll("[data-sof-switch]"), function (f) {
+    var sel = f.querySelector("select"), b = f.querySelector("button"); f.hidden = false;
+    b.addEventListener("click", function () { if (sel.value && sel.value !== location.pathname) location.href = sel.value; });
+    sel.addEventListener("keydown", function (ev) { if (ev.key === "Enter") { ev.preventDefault(); b.click(); } });
+  });
 })();

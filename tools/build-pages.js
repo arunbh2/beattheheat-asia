@@ -200,6 +200,20 @@ const PEOPLE = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "peopl
     .sort((a, b) => (a.l.evidence === "emerging" ? 0 : 1) - (b.l.evidence === "emerging" ? 0 : 1) || a.peer + a.asia - (b.peer + b.asia));
   const nStudies = cyc.reduce((s, c) => s + c.st.length, 0), nEmerging = cyc.filter(c => c.l.evidence === "emerging").length;
   require("./site-counts.js")({ studies: nStudies, learningQuestions: LQ.length });
+  // every study as data: one row per study and cycle (a study can speak to more than one), with a BibTeX entry each;
+  // the page script filters these rows to download the studies a reader has on screen (evidence-map/evidence-map.js)
+  {
+    const bibEsc = t => String(t || "").replace(/\\/g, "").replace(/([{}&%$#_])/g, "\\$1");
+    const keys = {}, rows = cyc.flatMap(c => c.st.map(s => { const year = ((s.by || "").match(/(\d{4})\D*$/) || [])[1] || "", author = (s.by || "").replace(/,?\s*\d{4}\D*$/, "").trim();
+      const base = ((author.split(/[\s,]+/)[0] || "study").replace(/[^A-Za-z]/g, "").toLowerCase() || "study") + year;
+      let key = keys[s.title]; if (!key) { const n = keys["#" + base] = (keys["#" + base] || 0) + 1; key = keys[s.title] = n > 1 ? base + String.fromCharCode(96 + n) : base; }
+      return { cycle: c.l.id, cycle_name: c.l.name, title: s.title, by: author, year, kind: GRADES.find(g => g[0] === s.g)[1], grade: s.g, from_region: s.asia ? "yes" : "no", where: s.where || "", url: s.url || "", limit: s.limit || "",
+        bib: `@misc{${key},\n  title = {${bibEsc(s.title)}},\n  author = {{${bibEsc(author)}}},${year ? `\n  year = {${year}},` : ""}${s.url ? `\n  howpublished = {\\url{${s.url}}},` : ""}\n  note = {${bibEsc(GRADES.find(g => g[0] === s.g)[1])}. Listed on Common Shade's evidence map: ${bibEsc(c.l.name)}}\n}` }; }));
+    const F = ["cycle", "cycle_name", "title", "by", "year", "kind", "from_region", "where", "url", "limit"], cell = v => /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v);
+    fs.writeFileSync(path.join(ROOT, "evidence-map", "studies.csv"), [F.join(","), ...rows.map(r => F.map(k => cell(r[k])).join(","))].join("\n") + "\n");
+    const seenBib = new Set(); fs.writeFileSync(path.join(ROOT, "evidence-map", "studies.bib"), `% Common Shade evidence map: every study, ${nStudies} listings across ${D.LOOPS.length} cycles (a study in two cycles appears once here). CC BY 4.0.\n\n` + rows.filter(r => !seenBib.has(r.bib.split(",")[0]) && seenBib.add(r.bib.split(",")[0])).map(r => r.bib).join("\n\n") + "\n");
+    fs.writeFileSync(path.join(ROOT, "evidence-map", "studies.json"), JSON.stringify({ about: "Every study on Common Shade's evidence map, one row per study and cycle, graded by kind from each study's own description. It grades the knowledge, never a country, city or organisation.", licence: "CC BY 4.0", fields: F, studies: rows }, null, 1) + "\n");
+  }
   // solutions and their best evidence, and traced funding, per lever
   const RANKS = ["evaluated", "measured", "guidance", "reported", "test", "concept"];
   const SOLS = [["passive_solutions.json", "passive_solutions"], ["active_solutions.json", "active_solutions"], ["policy_and_finance_solutions.json", "policy_and_finance_solutions"]]
@@ -218,18 +232,26 @@ const PEOPLE = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "peopl
       <h2 class="hub-h" id="cycles">Cycle by cycle</h2>
       <p class="hub-p">${D.LOOPS.length} vicious cycles, ${nStudies} studies. ${nEmerging} cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.</p>
       <ul class="evm-key" aria-label="Kinds of evidence">${GRADES.map(([g, n]) => `<li><i class="evm-sq evm-sq--${g}"></i>${esc(n)}</li>`).join("")}<li><i class="evm-asia">A</i>From South or Southeast Asia</li></ul>
+      <form class="evm-filter" id="evm-filter" hidden onsubmit="return false" aria-label="Filter the studies">
+        <label class="evm-f evm-f--c"><input type="checkbox" name="asia"> <span>South and Southeast Asia studies only</span></label>
+        <label class="evm-f"><span>Kind of study</span><select name="g"><option value="">Every kind</option>${GRADES.map(([g, n]) => `<option value="${g}">${esc(n)}</option>`).join("")}</select></label>
+        <label class="evm-f evm-f--c"><input type="checkbox" name="gap"> <span>Only actions with stronger evidence and little funding traced</span></label>
+        <p class="evm-count" role="status" aria-live="polite"></p>
+        <p class="evm-dl"><button type="button" class="sof-btn" data-dl="csv">Download these studies (CSV)</button><button type="button" class="sof-btn" data-dl="bib">Download these studies (BibTeX)</button></p>
+      </form>
+      <p class="sol-note">Every study on this map as data: <a href="/evidence-map/studies.csv" download>studies.csv</a> · <a href="/evidence-map/studies.bib" download>studies.bib</a> (BibTeX) · <a href="/evidence-map/studies.json">studies.json</a>.</p>
       <div class="evm-rows">${cyc.map(c => `<details class="evm-row" id="ev-${c.l.id}"><summary>
           <span class="evm-name">${esc(c.l.name)}</span><span class="evm-chip evm-chip--${c.l.evidence}">${c.l.evidence === "established" ? "Well established" : "Evidence emerging"}</span>
-          <span class="evm-sqs">${c.st.map(s => `<i class="evm-sq evm-sq--${s.g}">${s.asia ? "A" : ""}</i>`).join("")}</span>
+          <span class="evm-sqs">${c.st.map(s => `<i class="evm-sq evm-sq--${s.g}" data-g="${s.g}" data-asia="${s.asia ? 1 : 0}">${s.asia ? "A" : ""}</i>`).join("")}</span>
           <span class="evm-meta">${c.st.length} ${c.st.length === 1 ? "study" : "studies"} · ${c.peer} peer-reviewed · ${c.asia} from the region</span></summary>
-        <div class="evm-body"><p>${esc(c.l.summary)}</p>${(x => x ? `<figure class="cs-person"><svg viewBox="0 0 56 56" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14 Q28 2 50 14" stroke="#F26430" stroke-width="3.4"/><circle cx="28" cy="22" r="5.5"/><path d="M28 27.5 V40 M28 40 L22 52 M28 40 L34 52 M28 31 L20 37 M28 31 L36 37"/></g></svg><figcaption><b>${esc(x.who)}</b><p>${esc(x.story)}</p><small>${esc(PEOPLE.note)}</small></figcaption></figure>` : "")(PEOPLE.people.find(q => q.loop === c.l.id))}<ul class="evm-studies">${c.st.map(s => `<li><span class="evm-g evm-g--${s.g}">${esc(GRADES.find(g => g[0] === s.g)[1])}</span> <b>${ok(s.url) ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : esc(s.title)}</b> <span class="sol-note">${esc(s.by)} · ${esc(s.where || "")} · ${esc(s.scale || "")}</span><br>${s.living ? `<span class="evm-live">${esc(s.finding)}${[["Effect", s.living.effect_size], ["Unit cost", s.living.unit_cost], ["Climate zone", s.living.agro_climatic_zone], ["Where it fell short", s.living.failure_modes], ["What was measured", s.living.outcome], ["Kind of result", s.living.result_kind], ["How far it travels", s.living.transfer]].filter(x => x[1]).map(([k, v]) => ` <b>${k}:</b> ${esc(v)}`).join("")} ${/^\d{4}-W\d{2}$/.test(s.living.week) ? `<small>Added in the weekly evidence review, ${esc(s.living.week)}.</small>` : ""}</span><br>` : ""}${s.limit ? `<span class="evm-limit">Its limit: ${esc(s.limit)}</span>` : ""}</li>`).join("")}</ul>
+        <div class="evm-body"><p>${esc(c.l.summary)}</p>${(x => x ? `<figure class="cs-person"><svg viewBox="0 0 56 56" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14 Q28 2 50 14" stroke="#F26430" stroke-width="3.4"/><circle cx="28" cy="22" r="5.5"/><path d="M28 27.5 V40 M28 40 L22 52 M28 40 L34 52 M28 31 L20 37 M28 31 L36 37"/></g></svg><figcaption><b>${esc(x.who)}</b><p>${esc(x.story)}</p><small>${esc(PEOPLE.note)}</small></figcaption></figure>` : "")(PEOPLE.people.find(q => q.loop === c.l.id))}<ul class="evm-studies">${c.st.map(s => `<li data-g="${s.g}" data-asia="${s.asia ? 1 : 0}"><span class="evm-g evm-g--${s.g}">${esc(GRADES.find(g => g[0] === s.g)[1])}</span> <b>${ok(s.url) ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : esc(s.title)}</b> <span class="sol-note">${esc(s.by)} · ${esc(s.where || "")} · ${esc(s.scale || "")}</span><br>${s.living ? `<span class="evm-live">${esc(s.finding)}${[["Effect", s.living.effect_size], ["Unit cost", s.living.unit_cost], ["Climate zone", s.living.agro_climatic_zone], ["Where it fell short", s.living.failure_modes], ["What was measured", s.living.outcome], ["Kind of result", s.living.result_kind], ["How far it travels", s.living.transfer]].filter(x => x[1]).map(([k, v]) => ` <b>${k}:</b> ${esc(v)}`).join("")} ${/^\d{4}-W\d{2}$/.test(s.living.week) ? `<small>Added in the weekly evidence review, ${esc(s.living.week)}.</small>` : ""}</span><br>` : ""}${s.limit ? `<span class="evm-limit">Its limit: ${esc(s.limit)}</span>` : ""}</li>`).join("")}</ul>
           ${c.q.length ? `<p class="evm-qlink">Open question: <a href="#${c.q[0].id}">${esc(c.q[0].q)}</a></p>` : ""}<p class="path-read"><a href="/#loop-${c.l.id}">See this cycle on the map <span aria-hidden="true">→</span></a></p></div></details>`).join("")}</div>
 
       <h2 class="hub-h" id="stronger">Stronger evidence, little funding traced</h2>
       <p class="hub-p">For each action that breaks cycles: on the left, how many solutions in our library have been measured in a study or independently evaluated; on the right, how many pieces of funding we traced. Our funding trace covers public announcements, mostly investment in businesses; public budgets, which pay for much of this work, are not in it. So a short bar on the right means <i>we have not traced</i> funding, not that none exists.</p>
       <div class="evm-fly" role="table" aria-label="Measured or evaluated solutions, and pieces of funding traced, for each action">
         <div class="evm-fly-h" role="row"><span role="columnheader">Measured or evaluated solutions</span><span role="columnheader">Action</span><span role="columnheader">Pieces of funding traced</span></div>
-        ${shown.map(x => `<div class="evm-fly-r${gap(x) ? " is-gap" : ""}" role="row"><span class="evm-fly-l" role="cell"><b>${x.strong}</b><i style="width:${(x.strong / maxS * 100).toFixed(1)}%"></i></span><span class="evm-fly-n" role="cell">${esc(x.v.title)}${gap(x) ? `<em>Stronger evidence, little funding traced</em>` : ""}</span><span class="evm-fly-rt" role="cell"><i style="width:${(x.money / maxM * 100).toFixed(1)}%"></i><b>${x.money}</b></span></div>`).join("")}
+        ${shown.map(x => `<div class="evm-fly-r${gap(x) ? " is-gap" : ""}" role="row"${gap(x) ? " data-gap" : ""}><span class="evm-fly-l" role="cell"><b>${x.strong}</b><i style="width:${(x.strong / maxS * 100).toFixed(1)}%"></i></span><span class="evm-fly-n" role="cell">${esc(x.v.title)}${gap(x) ? `<em>Stronger evidence, little funding traced</em>` : ""}</span><span class="evm-fly-rt" role="cell"><i style="width:${(x.money / maxM * 100).toFixed(1)}%"></i><b>${x.money}</b></span></div>`).join("")}
       </div>
       <p class="sol-note">Not shown, because our library has no solution or funding for them yet: ${unseen.map(x => esc(x.v.title)).join(", ")}. <a href="/solutions/">The solutions library</a> · <a href="/heat-economy/flows/">Follow the money</a></p>
 
@@ -254,7 +276,7 @@ const PEOPLE = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "peopl
         <li class="std"><b>Read by a person before it counts</b><span>Fields copied automatically from abstracts are suggestions for the reviewer. Only what a reviewer has checked and signed off is shown, and a preprint is labelled as awaiting review by other researchers.</span></li>
         <li class="std"><b>Open to correction</b><span>If a study is missing or graded wrongly, <a href="/corrections/">please tell us</a>.</span></li>
       </ul>
-    </section>`));
+    </section>`, `<script src="/evidence-map/evidence-map.js?v=${V}" defer></script>`));
 }
 
 // ---- Who holds it up: for each action, the four roles protection depends on (permits, pays, delivers, checks) ----
@@ -684,7 +706,7 @@ function searchIndex() {
   const out = [], seen = new Set();
   const add = (u, t, d, g, w = 0, k = "") => { if (seen.has(u + t)) return; seen.add(u + t); out.push({ u, t, d: String(d || "").slice(0, 140), g, w, k }); };
   const walk = dir => fs.readdirSync(dir, { withFileTypes: true }).forEach(e => {
-    if (e.isDirectory() && !/^(node_modules|\.git|research|tools|data|media|images|feeds|print|docs)$/.test(e.name)) walk(path.join(dir, e.name));
+    if (e.isDirectory() && !e.name.startsWith(".") && !/^(node_modules|\.git|research|tools|data|media|images|feeds|print|docs)$/.test(e.name)) walk(path.join(dir, e.name));
     else if (e.name === "index.html") {
       const s = fs.readFileSync(path.join(dir, e.name), "utf8"), u = "/" + path.relative(ROOT, dir).split(path.sep).join("/") + (dir === ROOT ? "" : "/");
       const t = (s.match(/<title>([\s\S]*?)<\/title>/) || [, ""])[1].replace(/\s*[·|]\s*Common Shade\s*$/, "").replace(/&amp;/g, "&").trim();
