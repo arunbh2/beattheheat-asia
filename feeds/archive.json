@@ -228,6 +228,14 @@
  ],
  "research": [
   {
+   "title": "A brief self-report scale for screening heat illness risk in heat-exposed young men: development and multicentre validation in China",
+   "url": "https://europepmc.org/article/PMC/PMC13830292",
+   "journal": "Frontiers in public health",
+   "date": "2026-12-04",
+   "firstAuthor": "Qiu Y",
+   "preprint": false
+  },
+  {
    "title": "Heat Force: A new operational 0–10 scale for environmental heat stress",
    "url": "https://europepmc.org/article/PMC/PMC13826080",
    "journal": "Temperature: Multidisciplinary Biomedical Journal",
@@ -249,6 +257,14 @@
    "journal": "Environmental monitoring and assessment",
    "date": "2026-12-02",
    "firstAuthor": "Singh M",
+   "preprint": false
+  },
+  {
+   "title": "Ambient temperature and cancer risk: A global ecological inquiry across 155 countries.",
+   "url": "https://doi.org/10.1371/journal.pone.0361993",
+   "journal": "PloS one",
+   "date": "2026-12-02",
+   "firstAuthor": "Hatami Goloujeh M",
    "preprint": false
   },
   {
@@ -337,6 +353,14 @@
    "journal": "Theriogenology",
    "date": "2026-11-18",
    "firstAuthor": "Kunkitti P",
+   "preprint": false
+  },
+  {
+   "title": "The impact of a polyphenol rich sugarcane extract nutrition intervention on bacterial DNA in plasma in response to exertional-heat stress.",
+   "url": "https://doi.org/10.3389/fnut.2026.1832197",
+   "journal": "Frontiers in nutrition",
+   "date": "2026-11-18",
+   "firstAuthor": "Henningsen K",
    "preprint": false
   },
   {
@@ -1557,5 +1581,5 @@
    "issue": "2027-07-28"
   }
  ],
- "updated": "2026-12-04T08:04:06.938Z"
+ "updated": "2026-12-04T21:00:39.337Z"
 }

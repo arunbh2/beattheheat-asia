@@ -1,8 +1,18 @@
 {
- "updated": "2026-12-04T08:04:06.759Z",
+ "updated": "2026-12-04T21:00:39.194Z",
  "days": 120,
  "source": "Europe PMC",
  "items": [
+  {
+   "title": "A brief self-report scale for screening heat illness risk in heat-exposed young men: development and multicentre validation in China",
+   "journal": "Frontiers in public health",
+   "date": "2026-12-04",
+   "doi": "",
+   "pmid": "",
+   "preprint": false,
+   "url": "https://europepmc.org/article/PMC/PMC13830292",
+   "firstAuthor": "Qiu Y"
+  },
   {
    "title": "Heat Force: A new operational 0–10 scale for environmental heat stress",
    "journal": "Temperature: Multidisciplinary Biomedical Journal",
@@ -14,14 +24,14 @@
    "firstAuthor": "Pereira Marghidan C"
   },
   {
-   "title": "The impact of a polyphenol rich sugarcane extract nutrition intervention on bacterial DNA in plasma in response to exertional-heat stress",
-   "journal": "Frontiers in nutrition",
-   "date": "2026-12-03",
-   "doi": "",
-   "pmid": "",
+   "title": "Ambient temperature and cancer risk: A global ecological inquiry across 155 countries.",
+   "journal": "PloS one",
+   "date": "2026-12-02",
+   "doi": "10.1371/journal.pone.0361993",
+   "pmid": "43123816",
    "preprint": false,
-   "url": "https://europepmc.org/article/PMC/PMC13828565",
-   "firstAuthor": "Henningsen K"
+   "url": "https://doi.org/10.1371/journal.pone.0361993",
+   "firstAuthor": "Hatami Goloujeh M"
   },
   {
    "title": "Characteristics and trends of heatwaves across Jammu division of Northwestern Himalayas.",
@@ -112,6 +122,16 @@
    "preprint": false,
    "url": "https://doi.org/10.1093/aob/mcag367",
    "firstAuthor": "Kobayashi T"
+  },
+  {
+   "title": "The impact of a polyphenol rich sugarcane extract nutrition intervention on bacterial DNA in plasma in response to exertional-heat stress.",
+   "journal": "Frontiers in nutrition",
+   "date": "2026-11-18",
+   "doi": "10.3389/fnut.2026.1832197",
+   "pmid": "43129838",
+   "preprint": false,
+   "url": "https://doi.org/10.3389/fnut.2026.1832197",
+   "firstAuthor": "Henningsen K"
   },
   {
    "title": "Effects of early and late heat stress during in vitro maturation on selected transcripts and embryo development in cattle.",
@@ -582,26 +602,6 @@
    "preprint": false,
    "url": "https://doi.org/10.1096/fj.202602708r",
    "firstAuthor": "Tariq A"
-  },
-  {
-   "title": "Physiological Responses to Intermittent Environmental Heat Stress in Mice.",
-   "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
-   "date": "2026-10-01",
-   "doi": "10.1096/fj.202603273r",
-   "pmid": "42823851",
-   "preprint": false,
-   "url": "https://doi.org/10.1096/fj.202603273r",
-   "firstAuthor": "Husain H"
-  },
-  {
-   "title": "Projecting Impacts of Marine Heatwaves and Their Effects on Long-Term Changes in Marine Ecosystems Over the 21st Century.",
-   "journal": "Global change biology",
-   "date": "2026-10-01",
-   "doi": "10.1111/gcb.71123",
-   "pmid": "42802139",
-   "preprint": false,
-   "url": "https://doi.org/10.1111/gcb.71123",
-   "firstAuthor": "Guibourd de Luzinais V"
   }
  ]
 }
