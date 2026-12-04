@@ -1,0 +1,33 @@
+# Refreshes the public heat pulse (tools/heat-pulse/run.js) every Monday: news articles per covered city that mention heat
+# (GDELT) and Wikipedia reading of heat articles per language edition (Wikimedia), counts only. No account, key, secret or
+# package is used. A failed run keeps the last good copy of data/live/heat-pulse.json, marked stale. Shares the open-data
+# concurrency group, so the two never push at once.
+name: Public heat pulse
+on:
+  schedule:
+    - cron: "23 2 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: open-data
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+      - name: Collect the heat pulse
+        run: node tools/heat-pulse/run.js
+      - name: Commit it if it changed
+        run: |
+          if git diff --quiet -- data/live/heat-pulse.json && [ -z "$(git ls-files --others --exclude-standard data/live/heat-pulse.json)" ]; then echo "No change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/live/heat-pulse.json
+          git commit -m "Refresh the public heat pulse"
+          git push
