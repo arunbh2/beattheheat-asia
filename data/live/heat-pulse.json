@@ -12,11 +12,11 @@
    "Reddit: its Data API needs registered OAuth access",
    "YouTube: the Data API needs a key"
   ],
-  "method": "Last 7 complete days (UTC) against the 7 before. Themes are counted from English headlines with fixed word lists in tools/heat-pulse/run.js; a headline can touch several themes, and non-English headlines rarely match.",
+  "method": "Last 7 complete days (UTC) against the 7 before; no percentage change is given when the earlier week has fewer than 20 views or articles. Themes are counted from English headlines with fixed word lists in tools/heat-pulse/run.js; a headline can touch several themes, and non-English headlines rarely match.",
   "status": "ok, partly read",
   "stale": false,
-  "fetched_at": "2026-12-04T21:30:37Z",
-  "checked_at": "2026-12-04T21:30:37Z"
+  "fetched_at": "2026-12-04T21:35:33Z",
+  "checked_at": "2026-12-04T21:35:33Z"
  },
  "period": {
   "last_7_days": "2026-11-27 to 2026-12-03",
@@ -28,42 +28,58 @@
    "name": "Ahmedabad",
    "country": "India",
    "status": "not read",
-   "reason": "fetch failed"
+   "reason": "HTTP 429 from api.gdeltproject.org"
   },
   {
    "id": "bangkok",
    "name": "Bangkok",
    "country": "Thailand",
-   "status": "not read",
-   "reason": "fetch failed"
+   "last_7_days": 0,
+   "previous_7_days": 3,
+   "change_percent": null,
+   "headlines_read": 0,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
   },
   {
    "id": "bengaluru",
    "name": "Bengaluru",
    "country": "India",
-   "status": "not read",
-   "reason": "fetch failed"
+   "last_7_days": 1,
+   "previous_7_days": 1,
+   "change_percent": null,
+   "headlines_read": 1,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 1,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
   },
   {
    "id": "bhubaneswar",
    "name": "Bhubaneswar",
    "country": "India",
    "status": "not read",
-   "reason": "GDELT refused repeated requests in this run"
+   "reason": "HTTP 429 from api.gdeltproject.org"
   },
   {
    "id": "chattogram",
    "name": "Chattogram",
    "country": "Bangladesh",
    "status": "not read",
-   "reason": "GDELT refused repeated requests in this run"
+   "reason": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   {
    "id": "chennai",
    "name": "Chennai",
    "country": "India",
    "status": "not read",
-   "reason": "GDELT refused repeated requests in this run"
+   "reason": "HTTP 429 from api.gdeltproject.org"
   },
   {
    "id": "chiangmai",
@@ -202,7 +218,7 @@
    ],
    "last_7_days": 4,
    "previous_7_days": 9,
-   "change_percent": -55.6
+   "change_percent": null
   },
   {
    "language": "gu",
@@ -220,7 +236,7 @@
    ],
    "last_7_days": 3,
    "previous_7_days": 10,
-   "change_percent": -70
+   "change_percent": null
   },
   {
    "language": "id",
@@ -265,7 +281,7 @@
    ],
    "last_7_days": 2,
    "previous_7_days": 5,
-   "change_percent": -60
+   "change_percent": null
   },
   {
    "language": "or",
@@ -276,7 +292,7 @@
    ],
    "last_7_days": 7,
    "previous_7_days": 6,
-   "change_percent": 16.7
+   "change_percent": null
   },
   {
    "language": "si",
@@ -286,7 +302,7 @@
    ],
    "last_7_days": 3,
    "previous_7_days": 7,
-   "change_percent": -57.1
+   "change_percent": null
   },
   {
    "language": "ta",
@@ -296,7 +312,7 @@
    ],
    "last_7_days": 5,
    "previous_7_days": 7,
-   "change_percent": -28.6
+   "change_percent": null
   },
   {
    "language": "te",
@@ -307,7 +323,7 @@
    ],
    "last_7_days": 4,
    "previous_7_days": 5,
-   "change_percent": -20
+   "change_percent": null
   },
   {
    "language": "th",
@@ -319,7 +335,7 @@
    ],
    "last_7_days": 8,
    "previous_7_days": 9,
-   "change_percent": -11.1
+   "change_percent": null
   },
   {
    "language": "tl",
@@ -330,7 +346,7 @@
    ],
    "last_7_days": 3,
    "previous_7_days": 6,
-   "change_percent": -50
+   "change_percent": null
   },
   {
    "language": "vi",
@@ -342,12 +358,13 @@
    ],
    "last_7_days": 20,
    "previous_7_days": 8,
-   "change_percent": 150
+   "change_percent": null
   }
  ],
  "partial": [
-  "ahmedabad: fetch failed",
-  "bangkok: fetch failed",
-  "bengaluru: fetch failed"
+  "ahmedabad: HTTP 429 from api.gdeltproject.org",
+  "bhubaneswar: HTTP 429 from api.gdeltproject.org",
+  "chattogram: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "chennai: HTTP 429 from api.gdeltproject.org"
  ]
 }
