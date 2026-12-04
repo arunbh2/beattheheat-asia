@@ -28,6 +28,7 @@ const THEMES = {
 };
 const GDELT_TERMS = '(heatwave OR "heat wave" OR "extreme heat" OR "heat stress")';
 
+const MIN_FOR_PERCENT = 20;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const day = d => d.toISOString().slice(0, 10);
 const DEADLINE = Date.now() + 15 * 60000; // stop asking well inside the workflow's time limit
@@ -41,7 +42,7 @@ async function get(url, tries = 3) {
       if (!r.ok) throw new Error(`HTTP ${r.status} from ${new URL(url).host}`);
       const t = await r.text();
       try { return JSON.parse(t); } catch { throw new Error(`not JSON from ${new URL(url).host}: ${t.slice(0, 80)}`); }
-    } catch (e) { last = e; if (i < tries - 1) await sleep((/429|limit/i.test(e.message) ? 10000 : 3000) * (i + 1)); }
+    } catch (e) { if (e.cause) e.message += ` (${e.cause.code || e.cause.message || e.cause})`; last = e; if (i < tries - 1) await sleep((/429|limit/i.test(e.message) ? 10000 : 3000) * (i + 1)); }
   }
   throw last;
 }
@@ -52,7 +53,8 @@ function split7(points, end) {
   const e = new Date(end + "T00:00:00Z"), cut = day(new Date(e - 6 * 864e5)), start = day(new Date(e - 13 * 864e5));
   let recent = 0, prior = 0;
   for (const p of points) { if (p.date > end || p.date < start) continue; if (p.date >= cut) recent += p.value; else prior += p.value; }
-  return { last_7_days: Math.round(recent), previous_7_days: Math.round(prior), change_percent: prior > 0 ? Math.round((recent - prior) / prior * 1000) / 10 : null };
+  // a percentage from a handful of views or articles is noise, so none is given below MIN_FOR_PERCENT in the earlier week
+  return { last_7_days: Math.round(recent), previous_7_days: Math.round(prior), change_percent: prior >= MIN_FOR_PERCENT ? Math.round((recent - prior) / prior * 1000) / 10 : null };
 }
 function themes(titles) {
   const out = Object.fromEntries(Object.keys(THEMES).map(k => [k, 0]));
@@ -137,7 +139,7 @@ const META = {
   coverage_note: "Counts of online news and of Wikipedia reading, not of heat or of harm. News counts follow what GDELT monitors, mostly online outlets, and a city name shared with another place is counted too. Wikipedia figures are per language edition, read worldwide, never a city's. Both lean towards connected, literate and urban readers; they miss private messaging, radio, television, most social media and the people most exposed to heat who are offline. A rise is a change in attention, not a measure of heat.",
   privacy: "Counts only. No headline, link, outlet, username or post is kept.",
   not_built: ["Reddit: its Data API needs registered OAuth access", "YouTube: the Data API needs a key"],
-  method: "Last 7 complete days (UTC) against the 7 before. Themes are counted from English headlines with fixed word lists in tools/heat-pulse/run.js; a headline can touch several themes, and non-English headlines rarely match."
+  method: "Last 7 complete days (UTC) against the 7 before; no percentage change is given when the earlier week has fewer than 20 views or articles. Themes are counted from English headlines with fixed word lists in tools/heat-pulse/run.js; a headline can touch several themes, and non-English headlines rarely match."
 };
 
 async function main() {

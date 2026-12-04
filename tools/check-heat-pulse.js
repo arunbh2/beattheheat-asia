@@ -11,10 +11,11 @@ const P = require("./heat-pulse/run.js");
 let fails = 0; const ok = (c, m) => { console.log(`  ${c ? "ok  " : "FAIL"} ${m}`); if (!c) fails++; };
 
 // ---- fixtures ----
-const pts = [{ date: "2026-11-20", value: 4 }, { date: "2026-11-26", value: 6 }, { date: "2026-11-27", value: 10 }, { date: "2026-12-03", value: 5 }, { date: "2026-12-04", value: 99 }];
+const pts = [{ date: "2026-11-20", value: 14 }, { date: "2026-11-26", value: 6 }, { date: "2026-11-27", value: 10 }, { date: "2026-12-03", value: 5 }, { date: "2026-12-04", value: 99 }];
 const s = P.split7(pts, "2026-12-03");
-ok(s.last_7_days === 15 && s.previous_7_days === 10 && s.change_percent === 50, "fixture: the last 7 days and the 7 before split by date, days after the end left out");
+ok(s.last_7_days === 15 && s.previous_7_days === 20 && s.change_percent === -25, "fixture: the last 7 days and the 7 before split by date, days after the end left out");
 ok(P.split7([{ date: "2026-12-01", value: 3 }], "2026-12-03").change_percent === null, "fixture: no earlier week gives no percentage, never infinity");
+ok(P.split7([{ date: "2026-11-21", value: 10 }, { date: "2026-12-01", value: 3 }], "2026-12-03").change_percent === null, "fixture: an earlier week under 20 gives no percentage (noise, not change)");
 const t = P.themes(["Power cuts as heatwave grips Dhaka", "Schools closed and heatstroke cases rise", "Weather today"]);
 ok(t.power_and_cooling === 1 && t.health === 1 && t.work_and_school === 1 && t.water_and_place === 0, "fixture: headlines are counted into themes, one headline can touch several");
 const old = { _meta: { status: "ok", stale: false, fetched_at: "2026-11-30T00:00:00Z" }, news_by_city: [{ id: "dhaka" }] };
