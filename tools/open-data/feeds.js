@@ -1,0 +1,105 @@
+// Common Shade: open, keyless data feeds read on a schedule (.github/workflows/open-data.yml) and kept as compact JSON in
+// data/live/<feed>.json. No account, key or package: plain fetch in Node 22. Each feed says where it comes from, its
+// licence and what it misses; tools/open-data/run.js fetches, validates and writes it, and keeps the last good copy
+// (marked stale, with the error) when a fetch fails. Pages read the files through tools/open-data.js; nothing here is
+// called from a visitor's browser.
+"use strict";
+const REGIONS = require("./regions.json");
+const C = REGIONS.countries, ISO3 = C.map(c => c.iso3);
+
+// latest observation per country from a list of {iso3, year, value, ...}
+const latest = rows => Object.values(rows.reduce((m, r) => { const k = r.iso3 + "|" + (r.series || ""); if (!m[k] || r.year > m[k].year) m[k] = r; return m; }, {}));
+const num = v => typeof v === "number" && isFinite(v) ? Math.round(v * 100) / 100 : null;
+
+const WHO = [
+  { code: "SDGPM25", label: "Annual mean fine particulate matter (PM2.5), whole country", unit: "µg/m³", dim1: "RESIDENCEAREATYPE_TOTL" },
+  { code: "MDG_0000000026", label: "Maternal mortality ratio", unit: "per 100,000 live births" },
+  { code: "MDG_0000000007", label: "Under-five mortality rate", unit: "per 1,000 live births", dim1: "SEX_BTSX" },
+  { code: "NCDMORT3070", label: "Probability of dying between 30 and 70 from the four main noncommunicable diseases", unit: "%", dim1: "SEX_BTSX" }
+];
+const WB = [
+  { code: "EG.ELC.ACCS.ZS", label: "Access to electricity", unit: "% of population" },
+  { code: "SP.POP.65UP.TO.ZS", label: "Population aged 65 and over", unit: "% of population" },
+  { code: "SP.URB.TOTL.IN.ZS", label: "Urban population", unit: "% of population" }
+];
+const ILO_SEX = { SEX_T: "Total", SEX_F: "Women", SEX_M: "Men" };
+
+const FEEDS = {
+  "who-gho": {
+    title: "Health baselines (WHO Global Health Observatory)",
+    source: "World Health Organization, Global Health Observatory OData API", url: "https://www.who.int/data/gho/info/gho-odata-api",
+    licence: "CC BY-NC-SA 3.0 IGO (WHO's terms for GHO data)", cadence: "monthly",
+    coverage: "National modelled estimates; they say nothing about a city, a district or a group within a country, and are not about heat.",
+    async fetch(get) {
+      const rows = [];
+      for (const ind of WHO) {
+        const f = `SpatialDim in (${ISO3.map(c => `'${c}'`).join(",")})` + (ind.dim1 ? ` and Dim1 eq '${ind.dim1}'` : "");
+        const j = await get(`https://ghoapi.azureedge.net/api/${ind.code}?$filter=${encodeURIComponent(f)}`, "json");
+        for (const v of j.value || []) if (v.NumericValue != null) rows.push({ series: ind.code, iso3: v.SpatialDim, year: +v.TimeDim, value: num(v.NumericValue), low: num(v.Low), high: num(v.High) });
+      }
+      return { indicators: WHO.map(({ code, label, unit }) => ({ code, label, unit })), data: latest(rows) };
+    }
+  },
+  "ilostat-informal": {
+    title: "Informal employment (ILOSTAT, SDG indicator 8.3.1)",
+    source: "International Labour Organization, ILOSTAT", url: "https://ilostat.ilo.org/data/",
+    licence: "CC BY 4.0", cadence: "monthly",
+    coverage: "Share of all employment that is informal, from labour force surveys; years differ by country. It does not show who works outdoors or in heat.",
+    async fetch(get) {
+      const t = await get(`https://rplumber.ilo.org/data/indicator/?id=SDG_0831_SEX_ECO_RT_A&ref_area=${ISO3.join("+")}&format=.csv`, "text");
+      const lines = t.replace(/^﻿/, "").trim().split(/\r?\n/), head = lines.shift().split(",").map(h => h.replace(/"/g, ""));
+      const ix = k => head.indexOf(k), rows = [];
+      for (const l of lines) { const f = l.split(",").map(x => x.replace(/"/g, ""));
+        if (f[ix("classif1")] !== "ECO_SECTOR_TOTAL" || !ILO_SEX[f[ix("sex")]]) continue;
+        rows.push({ series: f[ix("sex")], sex: ILO_SEX[f[ix("sex")]], iso3: f[ix("ref_area")], year: +f[ix("time")], value: num(+f[ix("obs_value")]) }); }
+      return { indicators: [{ code: "SDG_0831_SEX_ECO_RT_A", label: "Informal employment as a share of total employment", unit: "%" }], data: latest(rows) };
+    }
+  },
+  "worldbank": {
+    title: "Electricity, older people and cities (World Bank Open Data)",
+    source: "World Bank, World Development Indicators API", url: "https://data.worldbank.org/",
+    licence: "CC BY 4.0", cadence: "monthly",
+    coverage: "National shares; electricity access says nothing about whether power is reliable or affordable on the hottest days.",
+    async fetch(get) {
+      const rows = [];
+      for (const ind of WB) {
+        const j = await get(`https://api.worldbank.org/v2/country/${ISO3.join(";")}/indicator/${ind.code}?format=json&mrnev=1&per_page=100`, "json");
+        for (const v of (j[1] || [])) if (v.value != null) rows.push({ series: ind.code, iso3: v.countryiso3code, year: +v.date, value: num(v.value) });
+      }
+      return { indicators: WB, data: latest(rows) };
+    }
+  },
+  "nasa-power": {
+    title: "Sunshine on a flat surface, by city (NASA POWER)",
+    source: "NASA Langley Research Center, POWER Project (climatology, 2001 to 2020)", url: "https://power.larc.nasa.gov/",
+    licence: "Public domain (US Government work); NASA asks to be acknowledged", cadence: "quarterly",
+    coverage: "Modelled from satellite data on a grid of about 50 km; it describes the sun's load on a roof, not the heat inside a building.",
+    async fetch(get) {
+      const rows = [];
+      for (const c of require("../../data/core/LIVE_CITIES.json")) {
+        const j = await get(`https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=${c.lon}&latitude=${c.lat}&format=JSON`, "json");
+        const p = ((j.properties || {}).parameter || {}).ALLSKY_SFC_SW_DWN || {};
+        const months = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"].map(m => p[m]);
+        if (p.ANN == null) continue;
+        const max = Math.max(...months), peak = months.indexOf(max);
+        rows.push({ city: c.id, name: c.name, country: c.country, annual: num(p.ANN), peak_month: peak + 1, peak: num(max) });
+      }
+      return { indicators: [{ code: "ALLSKY_SFC_SW_DWN", label: "Average daily solar energy reaching a flat surface", unit: "kWh/m²/day" }], data: rows };
+    }
+  },
+  "wmo-warnings": {
+    title: "Official heat warnings in the WMO register",
+    source: "World Meteorological Organization, Severe Weather Information Centre (CAP warnings from national services)", url: "https://severeweather.wmo.int/",
+    licence: "WMO Unified Data Policy (Resolution 1, Cg-Ext 2021); each warning stays its issuing service's", cadence: "every six hours",
+    coverage: "Only services that send their warnings to the WMO register appear; many national services in the region publish warnings on their own sites and apps instead. A missing warning here never means no warning was issued.",
+    async fetch(get) {
+      const j = await get("https://severeweather.wmo.int/v2/json/wmo_all.json", "json"), now = new Date().toISOString().replace("T", " ").slice(0, 19);
+      const codes = Object.fromEntries(REGIONS.warning_countries.map(c => [c.iso2.toLowerCase(), c.name]));
+      const items = (j.items || []).map(i => Object.assign({ svc: String(i.capURL || i.url || "").split("/")[0] }, i)).filter(i => codes[i.svc.split("-")[0]]);
+      const heat = items.filter(i => /heat|high temperature|hot weather|extreme temperature/i.test(i.event + " " + i.headline) && !/low temperature|cold/i.test(i.event) && (!i.expires || i.expires > now));
+      const services = [...new Set(items.map(i => i.svc))].sort().map(s => ({ service: s, country: codes[s.split("-")[0]] }));
+      return { services, data: heat.map(i => ({ country: codes[i.svc.split("-")[0]], service: i.svc, event: i.event, headline: i.headline, area: i.areaDesc, severity: i.s, effective: i.effective, expires: i.expires })) };
+    }
+  }
+};
+module.exports = { FEEDS, REGIONS, WHO, WB };

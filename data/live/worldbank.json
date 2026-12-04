@@ -1,0 +1,161 @@
+{
+ "_meta": {
+  "feed": "worldbank",
+  "title": "Electricity, older people and cities (World Bank Open Data)",
+  "source": "World Bank, World Development Indicators API",
+  "url": "https://data.worldbank.org/",
+  "licence": "CC BY 4.0",
+  "cadence": "monthly",
+  "coverage_note": "National shares; electricity access says nothing about whether power is reliable or affordable on the hottest days.",
+  "status": "ok",
+  "stale": false,
+  "fetched_at": "2026-12-04T17:14:23Z",
+  "checked_at": "2026-12-04T17:14:23Z",
+  "record_count": 21
+ },
+ "indicators": [
+  {
+   "code": "EG.ELC.ACCS.ZS",
+   "label": "Access to electricity",
+   "unit": "% of population"
+  },
+  {
+   "code": "SP.POP.65UP.TO.ZS",
+   "label": "Population aged 65 and over",
+   "unit": "% of population"
+  },
+  {
+   "code": "SP.URB.TOTL.IN.ZS",
+   "label": "Urban population",
+   "unit": "% of population"
+  }
+ ],
+ "data": [
+  {
+   "series": "EG.ELC.ACCS.ZS",
+   "iso3": "BGD",
+   "year": 2024,
+   "value": 99.5
+  },
+  {
+   "series": "EG.ELC.ACCS.ZS",
+   "iso3": "IDN",
+   "year": 2024,
+   "value": 99.9
+  },
+  {
+   "series": "EG.ELC.ACCS.ZS",
+   "iso3": "IND",
+   "year": 2024,
+   "value": 99.9
+  },
+  {
+   "series": "EG.ELC.ACCS.ZS",
+   "iso3": "LKA",
+   "year": 2024,
+   "value": 100
+  },
+  {
+   "series": "EG.ELC.ACCS.ZS",
+   "iso3": "NPL",
+   "year": 2024,
+   "value": 97.9
+  },
+  {
+   "series": "EG.ELC.ACCS.ZS",
+   "iso3": "PHL",
+   "year": 2024,
+   "value": 94.8
+  },
+  {
+   "series": "EG.ELC.ACCS.ZS",
+   "iso3": "THA",
+   "year": 2024,
+   "value": 100
+  },
+  {
+   "series": "SP.POP.65UP.TO.ZS",
+   "iso3": "BGD",
+   "year": 2025,
+   "value": 6.67
+  },
+  {
+   "series": "SP.POP.65UP.TO.ZS",
+   "iso3": "IDN",
+   "year": 2025,
+   "value": 7.54
+  },
+  {
+   "series": "SP.POP.65UP.TO.ZS",
+   "iso3": "IND",
+   "year": 2025,
+   "value": 7.38
+  },
+  {
+   "series": "SP.POP.65UP.TO.ZS",
+   "iso3": "LKA",
+   "year": 2025,
+   "value": 12.47
+  },
+  {
+   "series": "SP.POP.65UP.TO.ZS",
+   "iso3": "NPL",
+   "year": 2025,
+   "value": 6.62
+  },
+  {
+   "series": "SP.POP.65UP.TO.ZS",
+   "iso3": "PHL",
+   "year": 2025,
+   "value": 5.72
+  },
+  {
+   "series": "SP.POP.65UP.TO.ZS",
+   "iso3": "THA",
+   "year": 2025,
+   "value": 16.02
+  },
+  {
+   "series": "SP.URB.TOTL.IN.ZS",
+   "iso3": "BGD",
+   "year": 2025,
+   "value": 33.24
+  },
+  {
+   "series": "SP.URB.TOTL.IN.ZS",
+   "iso3": "IDN",
+   "year": 2025,
+   "value": 59.39
+  },
+  {
+   "series": "SP.URB.TOTL.IN.ZS",
+   "iso3": "IND",
+   "year": 2025,
+   "value": 35.69
+  },
+  {
+   "series": "SP.URB.TOTL.IN.ZS",
+   "iso3": "LKA",
+   "year": 2025,
+   "value": 20.45
+  },
+  {
+   "series": "SP.URB.TOTL.IN.ZS",
+   "iso3": "NPL",
+   "year": 2025,
+   "value": 67
+  },
+  {
+   "series": "SP.URB.TOTL.IN.ZS",
+   "iso3": "PHL",
+   "year": 2025,
+   "value": 55.77
+  },
+  {
+   "series": "SP.URB.TOTL.IN.ZS",
+   "iso3": "THA",
+   "year": 2025,
+   "value": 62.8
+  }
+ ]
+}

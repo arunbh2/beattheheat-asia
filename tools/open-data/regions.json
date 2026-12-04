@@ -1,0 +1,19 @@
+{
+ "about": "The countries the open-data feeds cover: the seven with a country snapshot on /countries/. Cities come from data/core/LIVE_CITIES.json. warning_countries is the wider set read from the WMO register of warnings.",
+ "countries": [
+  { "iso2": "BD", "iso3": "BGD", "name": "Bangladesh", "slug": "bangladesh" },
+  { "iso2": "IN", "iso3": "IND", "name": "India", "slug": "india" },
+  { "iso2": "ID", "iso3": "IDN", "name": "Indonesia", "slug": "indonesia" },
+  { "iso2": "NP", "iso3": "NPL", "name": "Nepal", "slug": "nepal" },
+  { "iso2": "PH", "iso3": "PHL", "name": "Philippines", "slug": "philippines" },
+  { "iso2": "LK", "iso3": "LKA", "name": "Sri Lanka", "slug": "sri-lanka" },
+  { "iso2": "TH", "iso3": "THA", "name": "Thailand", "slug": "thailand" }
+ ],
+ "warning_countries": [
+  { "iso2": "BD", "name": "Bangladesh" }, { "iso2": "BT", "name": "Bhutan" }, { "iso2": "BN", "name": "Brunei" }, { "iso2": "KH", "name": "Cambodia" },
+  { "iso2": "IN", "name": "India" }, { "iso2": "ID", "name": "Indonesia" }, { "iso2": "LA", "name": "Laos" }, { "iso2": "MY", "name": "Malaysia" },
+  { "iso2": "MV", "name": "Maldives" }, { "iso2": "MM", "name": "Myanmar" }, { "iso2": "NP", "name": "Nepal" }, { "iso2": "PK", "name": "Pakistan" },
+  { "iso2": "PH", "name": "Philippines" }, { "iso2": "SG", "name": "Singapore" }, { "iso2": "LK", "name": "Sri Lanka" }, { "iso2": "TH", "name": "Thailand" },
+  { "iso2": "TL", "name": "Timor-Leste" }, { "iso2": "VN", "name": "Vietnam" }
+ ]
+}

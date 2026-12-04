@@ -1,0 +1,31 @@
+{
+ "_meta": {
+  "feed": "wmo-warnings",
+  "title": "Official heat warnings in the WMO register",
+  "source": "World Meteorological Organization, Severe Weather Information Centre (CAP warnings from national services)",
+  "url": "https://severeweather.wmo.int/",
+  "licence": "WMO Unified Data Policy (Resolution 1, Cg-Ext 2021); each warning stays its issuing service's",
+  "cadence": "every six hours",
+  "coverage_note": "Only services that send their warnings to the WMO register appear; many national services in the region publish warnings on their own sites and apps instead. A missing warning here never means no warning was issued.",
+  "status": "ok",
+  "stale": false,
+  "fetched_at": "2026-12-04T17:16:49Z",
+  "checked_at": "2026-12-04T17:16:49Z",
+  "record_count": 0
+ },
+ "services": [
+  {
+   "service": "id-inatews-id",
+   "country": "Indonesia"
+  },
+  {
+   "service": "mv-met-en",
+   "country": "Maldives"
+  },
+  {
+   "service": "th-tmd-th",
+   "country": "Thailand"
+  }
+ ],
+ "data": []
+}
