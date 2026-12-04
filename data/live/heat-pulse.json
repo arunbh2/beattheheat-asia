@@ -1,0 +1,353 @@
+{
+ "_meta": {
+  "feed": "heat-pulse",
+  "title": "Public attention to heat (news and Wikipedia)",
+  "source": "GDELT Project 2.0 DOC API (news); Wikimedia Analytics pageviews API (Wikipedia)",
+  "url": "https://www.gdeltproject.org/",
+  "licence": "GDELT: free and open with attribution to the GDELT Project. Wikimedia pageview data: CC0. Compiled by Common Shade, CC BY 4.0.",
+  "cadence": "weekly",
+  "coverage_note": "Counts of online news and of Wikipedia reading, not of heat or of harm. News counts follow what GDELT monitors, mostly online outlets, and a city name shared with another place is counted too. Wikipedia figures are per language edition, read worldwide, never a city's. Both lean towards connected, literate and urban readers; they miss private messaging, radio, television, most social media and the people most exposed to heat who are offline. A rise is a change in attention, not a measure of heat.",
+  "privacy": "Counts only. No headline, link, outlet, username or post is kept.",
+  "not_built": [
+   "Reddit: its Data API needs registered OAuth access",
+   "YouTube: the Data API needs a key"
+  ],
+  "method": "Last 7 complete days (UTC) against the 7 before. Themes are counted from English headlines with fixed word lists in tools/heat-pulse/run.js; a headline can touch several themes, and non-English headlines rarely match.",
+  "status": "ok, partly read",
+  "stale": false,
+  "fetched_at": "2026-12-04T21:30:37Z",
+  "checked_at": "2026-12-04T21:30:37Z"
+ },
+ "period": {
+  "last_7_days": "2026-11-27 to 2026-12-03",
+  "previous_7_days": "2026-11-20 to 2026-11-26"
+ },
+ "news_by_city": [
+  {
+   "id": "ahmedabad",
+   "name": "Ahmedabad",
+   "country": "India",
+   "status": "not read",
+   "reason": "fetch failed"
+  },
+  {
+   "id": "bangkok",
+   "name": "Bangkok",
+   "country": "Thailand",
+   "status": "not read",
+   "reason": "fetch failed"
+  },
+  {
+   "id": "bengaluru",
+   "name": "Bengaluru",
+   "country": "India",
+   "status": "not read",
+   "reason": "fetch failed"
+  },
+  {
+   "id": "bhubaneswar",
+   "name": "Bhubaneswar",
+   "country": "India",
+   "status": "not read",
+   "reason": "GDELT refused repeated requests in this run"
+  },
+  {
+   "id": "chattogram",
+   "name": "Chattogram",
+   "country": "Bangladesh",
+   "status": "not read",
+   "reason": "GDELT refused repeated requests in this run"
+  },
+  {
+   "id": "chennai",
+   "name": "Chennai",
+   "country": "India",
+   "status": "not read",
+   "reason": "GDELT refused repeated requests in this run"
+  },
+  {
+   "id": "chiangmai",
+   "name": "Chiang Mai",
+   "country": "Thailand",
+   "status": "not read",
+   "reason": "GDELT refused repeated requests in this run"
+  },
+  {
+   "id": "colombo",
+   "name": "Colombo",
+   "country": "Sri Lanka",
+   "status": "not read",
+   "reason": "GDELT refused repeated requests in this run"
+  },
+  {
+   "id": "delhi",
+   "name": "Delhi",
+   "country": "India",
+   "status": "not read",
+   "reason": "GDELT refused repeated requests in this run"
+  },
+  {
+   "id": "dhaka",
+   "name": "Dhaka",
+   "country": "Bangladesh",
+   "status": "not read",
+   "reason": "GDELT refused repeated requests in this run"
+  },
+  {
+   "id": "hanoi",
+   "name": "Hanoi",
+   "country": "Vietnam",
+   "status": "not read",
+   "reason": "GDELT refused repeated requests in this run"
+  },
+  {
+   "id": "hochiminh",
+   "name": "Ho Chi Minh City",
+   "country": "Vietnam",
+   "status": "not read",
+   "reason": "GDELT refused repeated requests in this run"
+  },
+  {
+   "id": "hyderabad",
+   "name": "Hyderabad",
+   "country": "India",
+   "status": "not read",
+   "reason": "GDELT refused repeated requests in this run"
+  },
+  {
+   "id": "jakarta",
+   "name": "Jakarta",
+   "country": "Indonesia",
+   "status": "not read",
+   "reason": "GDELT refused repeated requests in this run"
+  },
+  {
+   "id": "kathmandu",
+   "name": "Kathmandu",
+   "country": "Nepal",
+   "status": "not read",
+   "reason": "GDELT refused repeated requests in this run"
+  },
+  {
+   "id": "kolkata",
+   "name": "Kolkata",
+   "country": "India",
+   "status": "not read",
+   "reason": "GDELT refused repeated requests in this run"
+  },
+  {
+   "id": "manila",
+   "name": "Manila",
+   "country": "Philippines",
+   "status": "not read",
+   "reason": "GDELT refused repeated requests in this run"
+  },
+  {
+   "id": "mumbai",
+   "name": "Mumbai",
+   "country": "India",
+   "status": "not read",
+   "reason": "GDELT refused repeated requests in this run"
+  },
+  {
+   "id": "phnompenh",
+   "name": "Phnom Penh",
+   "country": "Cambodia",
+   "status": "not read",
+   "reason": "GDELT refused repeated requests in this run"
+  },
+  {
+   "id": "quezoncity",
+   "name": "Quezon City",
+   "country": "Philippines",
+   "status": "not read",
+   "reason": "GDELT refused repeated requests in this run"
+  },
+  {
+   "id": "singapore",
+   "name": "Singapore",
+   "country": "Singapore",
+   "status": "not read",
+   "reason": "GDELT refused repeated requests in this run"
+  },
+  {
+   "id": "surabaya",
+   "name": "Surabaya",
+   "country": "Indonesia",
+   "status": "not read",
+   "reason": "GDELT refused repeated requests in this run"
+  }
+ ],
+ "wikipedia_by_language": [
+  {
+   "language": "en",
+   "project": "en.wikipedia.org",
+   "articles": [
+    "Heat_wave",
+    "Heat_stroke",
+    "Wet-bulb_temperature",
+    "Oral_rehydration_therapy"
+   ],
+   "last_7_days": 4642,
+   "previous_7_days": 4317,
+   "change_percent": 7.5
+  },
+  {
+   "language": "bn",
+   "project": "bn.wikipedia.org",
+   "articles": [
+    "তাপপ্রবাহ",
+    "মৌখিক_পুনরুদন_থেরাপি",
+    "হিট_স্ট্রোক"
+   ],
+   "last_7_days": 4,
+   "previous_7_days": 9,
+   "change_percent": -55.6
+  },
+  {
+   "language": "gu",
+   "project": "gu.wikipedia.org",
+   "articles": [],
+   "status": "no linked heat article in this edition"
+  },
+  {
+   "language": "hi",
+   "project": "hi.wikipedia.org",
+   "articles": [
+    "ग्रीष्म_लहर",
+    "मौखिक_पुनर्जलीकरण_चिकित्सा",
+    "लू_लगना"
+   ],
+   "last_7_days": 3,
+   "previous_7_days": 10,
+   "change_percent": -70
+  },
+  {
+   "language": "id",
+   "project": "id.wikipedia.org",
+   "articles": [
+    "Gelombang_panas",
+    "Oralit",
+    "Sengatan_panas"
+   ],
+   "last_7_days": 44,
+   "previous_7_days": 31,
+   "change_percent": 41.9
+  },
+  {
+   "language": "km",
+   "project": "km.wikipedia.org",
+   "articles": [],
+   "status": "no linked heat article in this edition"
+  },
+  {
+   "language": "kn",
+   "project": "kn.wikipedia.org",
+   "articles": [],
+   "status": "no linked heat article in this edition"
+  },
+  {
+   "language": "mr",
+   "project": "mr.wikipedia.org",
+   "articles": [
+    "उष्माघात"
+   ],
+   "last_7_days": 1,
+   "previous_7_days": 0,
+   "change_percent": null
+  },
+  {
+   "language": "ne",
+   "project": "ne.wikipedia.org",
+   "articles": [
+    "ग्रीष्मलहर",
+    "पुनर्जलीकरण_चिकित्सा"
+   ],
+   "last_7_days": 2,
+   "previous_7_days": 5,
+   "change_percent": -60
+  },
+  {
+   "language": "or",
+   "project": "or.wikipedia.org",
+   "articles": [
+    "ଓଆରଟି",
+    "ଅଂଶୁଘାତ"
+   ],
+   "last_7_days": 7,
+   "previous_7_days": 6,
+   "change_percent": 16.7
+  },
+  {
+   "language": "si",
+   "project": "si.wikipedia.org",
+   "articles": [
+    "මුඛ_ප්‍රතිසජලන_ළවණය"
+   ],
+   "last_7_days": 3,
+   "previous_7_days": 7,
+   "change_percent": -57.1
+  },
+  {
+   "language": "ta",
+   "project": "ta.wikipedia.org",
+   "articles": [
+    "வாய்வழி_நீரேற்ற_சிகிச்சை"
+   ],
+   "last_7_days": 5,
+   "previous_7_days": 7,
+   "change_percent": -28.6
+  },
+  {
+   "language": "te",
+   "project": "te.wikipedia.org",
+   "articles": [
+    "ఓరల్_రీహైడ్రేషన్_థెరపీ",
+    "వడదెబ్బ"
+   ],
+   "last_7_days": 4,
+   "previous_7_days": 5,
+   "change_percent": -20
+  },
+  {
+   "language": "th",
+   "project": "th.wikipedia.org",
+   "articles": [
+    "คลื่นความร้อน",
+    "การรักษาด้วยการให้สารน้ำทางปาก",
+    "โรคลมเหตุร้อน"
+   ],
+   "last_7_days": 8,
+   "previous_7_days": 9,
+   "change_percent": -11.1
+  },
+  {
+   "language": "tl",
+   "project": "tl.wikipedia.org",
+   "articles": [
+    "Matinding_init",
+    "Istrok_sa_init"
+   ],
+   "last_7_days": 3,
+   "previous_7_days": 6,
+   "change_percent": -50
+  },
+  {
+   "language": "vi",
+   "project": "vi.wikipedia.org",
+   "articles": [
+    "Đợt_nóng",
+    "Liệu_pháp_bù_dịch_qua_đường_uống",
+    "Sốc_nhiệt"
+   ],
+   "last_7_days": 20,
+   "previous_7_days": 8,
+   "change_percent": 150
+  }
+ ],
+ "partial": [
+  "ahmedabad: fetch failed",
+  "bangkok: fetch failed",
+  "bengaluru: fetch failed"
+ ]
+}
