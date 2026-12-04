@@ -551,14 +551,14 @@ Companies describe their own products; being listed is not a recommendation. A s
 
 **Background figures from open data.** National context from open public sources, each with its year. They describe the country, not heat risk, and not any city or group within it.
 
-- Annual mean fine particulate matter (PM2.5), whole country: 46.7 µg/m³ (2023) [World Health Organization](https://beattheheat.asia/sources/open-data/#who-gho)
-- Maternal mortality ratio: 142 per 100,000 live births (2023) [World Health Organization](https://beattheheat.asia/sources/open-data/#who-gho)
-- Under-five mortality rate: 33.4 per 1,000 live births (2024) [World Health Organization](https://beattheheat.asia/sources/open-data/#who-gho)
-- Probability of dying between 30 and 70 from the four main noncommunicable diseases: 18.2% (2023) [World Health Organization](https://beattheheat.asia/sources/open-data/#who-gho)
-- Access to electricity: 97.9% (2024) [World Bank](https://beattheheat.asia/sources/open-data/#worldbank)
-- Population aged 65 and over: 6.6% (2025) [World Bank](https://beattheheat.asia/sources/open-data/#worldbank)
-- Urban population: 67% (2025) [World Bank](https://beattheheat.asia/sources/open-data/#worldbank)
-- Informal employment as a share of all employment: 78.3%; women 83.1%, men 75.6% (2022) [ILOSTAT](https://beattheheat.asia/sources/open-data/#ilostat-informal)
+- Annual mean fine particulate matter (PM2.5), whole country: 46.7 µg/m³ (2023) World Health Organization
+- Maternal mortality ratio: 142 per 100,000 live births (2023) World Health Organization
+- Under-five mortality rate: 33.4 per 1,000 live births (2024) World Health Organization
+- Probability of dying between 30 and 70 from the four main noncommunicable diseases: 18.2% (2023) World Health Organization
+- Access to electricity: 97.9% (2024) World Bank
+- Population aged 65 and over: 6.6% (2025) World Bank
+- Urban population: 67% (2025) World Bank
+- Informal employment as a share of all employment: 78.3%; women 83.1%, men 75.6% (2022) ILOSTAT
 
 [Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/)
 

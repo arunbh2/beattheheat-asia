@@ -67,9 +67,9 @@ module.exports.context = function context(esc) {
     const file = path.join(ROOT, "countries", c.slug, "index.html"); if (!fs.existsSync(file)) continue;
     let h = fs.readFileSync(file, "utf8").replace(/\n?\s*<!--od-ctx-->[\s\S]*?<!--\/od-ctx-->/, ""); const at = h.lastIndexOf("</main>"); if (at < 0) continue;
     const items = [];
-    for (const k of ["who-gho", "worldbank"]) { const D = L[k]; if (!D) continue; for (const i of D.indicators) { const r = D.data.find(x => x.iso3 === c.iso3 && x.series === i.code); if (r) items.push(`<li>${esc(i.label)}: ${fmt(r.value, i.unit)}${/%/.test(i.unit) ? "" : ` ${esc(i.unit)}`} (${r.year}) <span class="hx-src"><a href="/sources/open-data/#${k}">${esc(FEEDS[k].source.split(",")[0])}</a></span></li>`); } }
+    for (const k of ["who-gho", "worldbank"]) { const D = L[k]; if (!D) continue; for (const i of D.indicators) { const r = D.data.find(x => x.iso3 === c.iso3 && x.series === i.code); if (r) items.push(`<li>${esc(i.label)}: ${fmt(r.value, i.unit)}${/%/.test(i.unit) ? "" : ` ${esc(i.unit)}`} (${r.year}) <span class="hx-src">${esc(FEEDS[k].source.split(",")[0])}</span></li>`); } }
     const I = L["ilostat-informal"]; if (I) { const t = I.data.find(x => x.iso3 === c.iso3 && x.series === "SEX_T"), f = I.data.find(x => x.iso3 === c.iso3 && x.series === "SEX_F"), m = I.data.find(x => x.iso3 === c.iso3 && x.series === "SEX_M");
-      if (t) items.push(`<li>Informal employment as a share of all employment: ${fmt(t.value, "%")}${f && m ? `; women ${fmt(f.value, "%")}, men ${fmt(m.value, "%")}` : ""} (${t.year}) <span class="hx-src"><a href="/sources/open-data/#ilostat-informal">ILOSTAT</a></span></li>`); }
+      if (t) items.push(`<li>Informal employment as a share of all employment: ${fmt(t.value, "%")}${f && m ? `; women ${fmt(f.value, "%")}, men ${fmt(m.value, "%")}` : ""} (${t.year}) <span class="hx-src">ILOSTAT</span></li>`); }
     const block = `\n  <!--od-ctx--><section class="container hub" aria-label="${esc(T.here)}"><p class="hub-p"><b>${esc(T.here)}.</b> ${esc(T.hereLede)}</p>${items.length ? `<ul class="he-list">${items.join("")}</ul>` : "<p>Not yet fetched.</p>"}<p class="sol-caveat"><a href="/sources/open-data/">Open data feeds: sources, dates and what they miss</a></p></section><!--/od-ctx-->`;
     fs.writeFileSync(file, h.slice(0, at) + block + "\n" + h.slice(at)); n++;
   }
