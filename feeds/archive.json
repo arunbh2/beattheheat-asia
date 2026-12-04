@@ -228,11 +228,43 @@
  ],
  "research": [
   {
+   "title": "Heat Force: A new operational 0–10 scale for environmental heat stress",
+   "url": "https://europepmc.org/article/PMC/PMC13826080",
+   "journal": "Temperature: Multidisciplinary Biomedical Journal",
+   "date": "2026-12-03",
+   "firstAuthor": "Pereira Marghidan C",
+   "preprint": false
+  },
+  {
+   "title": "The impact of a polyphenol rich sugarcane extract nutrition intervention on bacterial DNA in plasma in response to exertional-heat stress",
+   "url": "https://europepmc.org/article/PMC/PMC13828565",
+   "journal": "Frontiers in nutrition",
+   "date": "2026-12-03",
+   "firstAuthor": "Henningsen K",
+   "preprint": false
+  },
+  {
+   "title": "Characteristics and trends of heatwaves across Jammu division of Northwestern Himalayas.",
+   "url": "https://doi.org/10.1007/s10661-026-16260-7",
+   "journal": "Environmental monitoring and assessment",
+   "date": "2026-12-02",
+   "firstAuthor": "Singh M",
+   "preprint": false
+  },
+  {
    "title": "Effects of Dietary Intact and Fermented Green Cumin, &lt;i&gt;Cuminum cyminum&lt;/i&gt;, on Growth Performance, Antioxidant Responses, and Heat Stress Resistance in Common Carp, &lt;i&gt;Cyprinus carpio&lt;/i&gt;.",
    "url": "https://doi.org/10.1155/anu/7738136",
    "journal": "Aquaculture nutrition",
    "date": "2026-12-01",
    "firstAuthor": "Hoseini SM",
+   "preprint": false
+  },
+  {
+   "title": "P-1409. Association of Residential Greenness and Ambient Temperature With Pulmonary Cryptococcosis in HIV-Negative Adults: A Propensity Score-Matched Case-Control Study",
+   "url": "https://europepmc.org/article/PMC/PMC13829786",
+   "journal": "Open forum infectious diseases",
+   "date": "2026-12-01",
+   "firstAuthor": "",
    "preprint": false
   },
   {
@@ -305,6 +337,22 @@
    "journal": "Theriogenology",
    "date": "2026-11-18",
    "firstAuthor": "Kunkitti P",
+   "preprint": false
+  },
+  {
+   "title": "Research progress in Guillain-Barré syndrome following heat stroke.",
+   "url": "https://doi.org/10.3389/fneur.2026.1944489",
+   "journal": "Frontiers in neurology",
+   "date": "2026-11-17",
+   "firstAuthor": "Pang Y",
+   "preprint": false
+  },
+  {
+   "title": "Genotype-dependent transcriptional trajectories during prolonged heat exposure in &lt;i&gt;Capsicum annuum&lt;/i&gt;.",
+   "url": "https://doi.org/10.3389/fpls.2026.1957068",
+   "journal": "Frontiers in plant science",
+   "date": "2026-11-17",
+   "firstAuthor": "Martina M",
    "preprint": false
   },
   {
@@ -1509,5 +1557,5 @@
    "issue": "2027-07-28"
   }
  ],
- "updated": "2026-12-03T07:52:37.360Z"
+ "updated": "2026-12-04T08:04:06.938Z"
 }

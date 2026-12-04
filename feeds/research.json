@@ -1,8 +1,48 @@
 {
- "updated": "2026-12-03T07:52:36.998Z",
+ "updated": "2026-12-04T08:04:06.759Z",
  "days": 120,
  "source": "Europe PMC",
  "items": [
+  {
+   "title": "Heat Force: A new operational 0–10 scale for environmental heat stress",
+   "journal": "Temperature: Multidisciplinary Biomedical Journal",
+   "date": "2026-12-03",
+   "doi": "",
+   "pmid": "",
+   "preprint": false,
+   "url": "https://europepmc.org/article/PMC/PMC13826080",
+   "firstAuthor": "Pereira Marghidan C"
+  },
+  {
+   "title": "The impact of a polyphenol rich sugarcane extract nutrition intervention on bacterial DNA in plasma in response to exertional-heat stress",
+   "journal": "Frontiers in nutrition",
+   "date": "2026-12-03",
+   "doi": "",
+   "pmid": "",
+   "preprint": false,
+   "url": "https://europepmc.org/article/PMC/PMC13828565",
+   "firstAuthor": "Henningsen K"
+  },
+  {
+   "title": "Characteristics and trends of heatwaves across Jammu division of Northwestern Himalayas.",
+   "journal": "Environmental monitoring and assessment",
+   "date": "2026-12-02",
+   "doi": "10.1007/s10661-026-16260-7",
+   "pmid": "43123374",
+   "preprint": false,
+   "url": "https://doi.org/10.1007/s10661-026-16260-7",
+   "firstAuthor": "Singh M"
+  },
+  {
+   "title": "P-1409. Association of Residential Greenness and Ambient Temperature With Pulmonary Cryptococcosis in HIV-Negative Adults: A Propensity Score-Matched Case-Control Study",
+   "journal": "Open forum infectious diseases",
+   "date": "2026-12-01",
+   "doi": "",
+   "pmid": "",
+   "preprint": false,
+   "url": "https://europepmc.org/article/PMC/PMC13829786",
+   "firstAuthor": ""
+  },
   {
    "title": "Effects of Dietary Intact and Fermented Green Cumin, &lt;i&gt;Cuminum cyminum&lt;/i&gt;, on Growth Performance, Antioxidant Responses, and Heat Stress Resistance in Common Carp, &lt;i&gt;Cyprinus carpio&lt;/i&gt;.",
    "journal": "Aquaculture nutrition",
@@ -92,6 +132,26 @@
    "preprint": true,
    "url": "https://doi.org/10.21203/rs.3.rs-10514260/v1",
    "firstAuthor": "Haroon MH"
+  },
+  {
+   "title": "Research progress in Guillain-Barré syndrome following heat stroke.",
+   "journal": "Frontiers in neurology",
+   "date": "2026-11-17",
+   "doi": "10.3389/fneur.2026.1944489",
+   "pmid": "43121751",
+   "preprint": false,
+   "url": "https://doi.org/10.3389/fneur.2026.1944489",
+   "firstAuthor": "Pang Y"
+  },
+  {
+   "title": "Genotype-dependent transcriptional trajectories during prolonged heat exposure in &lt;i&gt;Capsicum annuum&lt;/i&gt;.",
+   "journal": "Frontiers in plant science",
+   "date": "2026-11-17",
+   "doi": "10.3389/fpls.2026.1957068",
+   "pmid": "43121675",
+   "preprint": false,
+   "url": "https://doi.org/10.3389/fpls.2026.1957068",
+   "firstAuthor": "Martina M"
   },
   {
    "title": "Quantitative trait loci mapping and candidate genes underlying heat stress tolerance in chickpea (&lt;i&gt;Cicer arietinum&lt;/i&gt; L.) using a SNP Linkage map.",
@@ -542,66 +602,6 @@
    "preprint": false,
    "url": "https://doi.org/10.1111/gcb.71123",
    "firstAuthor": "Guibourd de Luzinais V"
-  },
-  {
-   "title": "Elevated CO2 buffers negative impacts of heat stress on short-term growth adjustments of 180-year-old Quercus robur.",
-   "journal": "Tree physiology",
-   "date": "2026-10-01",
-   "doi": "10.1093/treephys/tpag114",
-   "pmid": "42623274",
-   "preprint": false,
-   "url": "https://doi.org/10.1093/treephys/tpag114",
-   "firstAuthor": "Gardner A"
-  },
-  {
-   "title": "Transcriptomic profiles of the maternal-to-zygotic transition for Drosophila embryos exposed to acute and chronic heat stress.",
-   "journal": "G3 (Bethesda, Md.)",
-   "date": "2026-10-01",
-   "doi": "10.1093/g3journal/jkag203",
-   "pmid": "42593150",
-   "preprint": false,
-   "url": "https://doi.org/10.1093/g3journal/jkag203",
-   "firstAuthor": "Rashid F"
-  },
-  {
-   "title": "Effects of dietary betaine supplementation on the performance, egg quality, hematological parameters, and serum electrolyte concentrations of older laying hens under heat stress conditions.",
-   "journal": "Journal of advanced veterinary and animal research",
-   "date": "2026-09-30",
-   "doi": "10.5455/javar.2026.m1091",
-   "pmid": "43116270",
-   "preprint": false,
-   "url": "https://doi.org/10.5455/javar.2026.m1091",
-   "firstAuthor": "Hasan MM"
-  },
-  {
-   "title": "Heat-Related Illnesses in India: Focus on Fluid-Electrolyte Management.",
-   "journal": "Cureus",
-   "date": "2026-09-30",
-   "doi": "10.7759/cureus.117265",
-   "pmid": "42967065",
-   "preprint": false,
-   "url": "https://doi.org/10.7759/cureus.117265",
-   "firstAuthor": "Kalra S"
-  },
-  {
-   "title": "Effects of a 3-day simulated heatwave on physiological and functional outcomes in older adults in Canada: a single-site randomised crossover trial.",
-   "journal": "The Lancet. Planetary health",
-   "date": "2026-09-30",
-   "doi": "10.1016/j.lanplh.2026.101517",
-   "pmid": "42815509",
-   "preprint": false,
-   "url": "https://doi.org/10.1016/j.lanplh.2026.101517",
-   "firstAuthor": "Meade RD"
-  },
-  {
-   "title": "Extreme heat and snow drought preconditioned the August 2026 Nepal rock–ice avalanche flood",
-   "journal": "Preprint",
-   "date": "2026-09-30",
-   "doi": "10.21203/rs.3.rs-11167819/v1",
-   "pmid": "",
-   "preprint": true,
-   "url": "https://doi.org/10.21203/rs.3.rs-11167819/v1",
-   "firstAuthor": "HASSAN WU"
   }
  ]
 }
