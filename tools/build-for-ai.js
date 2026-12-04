@@ -67,8 +67,8 @@ module.exports = function forAi({ page, write, esc, hero, V, D, ROOT }) {
       <h3>Connect</h3><dl class="fa-dl">${Object.entries(R.api.setup).map(([k, v]) => kv(k.replace(/_/g, " "), `<pre><code>${esc(v)}</code></pre>`)).join("")}</dl>` : ""}
       <h3>MCP tools (read-only)</h3><ul class="fa-ep">${R.api.mcp_tools.map(t => `<li><span class="fa-path">${esc(t.name)}</span><span class="fa-what">${esc(t.what)}</span></li>`).join("")}</ul>
       <h3>REST routes</h3><ul class="fa-ep">${R.api.rest_routes.map(t => `<li><span class="fa-path">${esc(t.route)}</span><span class="fa-what">${esc(t.what)}</span></li>`).join("")}</ul>
-      <p class="fa-note"><b>Every answer carries</b> ${esc(R.api.every_answer_carries)}</p>
-      <p class="fa-note"><b>Attribution.</b> ${esc(R.api.attribution)} <b>Etiquette.</b> ${esc(R.api.etiquette)}</p></section>
+      <p class="fa-lede"><b>Every answer carries</b> ${esc(R.api.every_answer_carries)}</p>
+      <p class="fa-lede"><b>Attribution.</b> ${esc(R.api.attribution)} <b>Etiquette.</b> ${esc(R.api.etiquette)}</p></section>
 
     <section class="fa-sec fa-human" aria-labelledby="fa-hum-h"><h2 class="fa-h2" id="fa-hum-h">Curious human, still here?</h2>
       <p>Nothing on this page is hidden from you. Here is everything a machine can read about Common Shade, and why each exists:</p>
