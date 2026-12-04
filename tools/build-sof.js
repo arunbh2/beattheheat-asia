@@ -31,6 +31,7 @@ function render(esc, ctx) {
       <h2 class="sof-h">${esc(e.argument.headline)}</h2>
       <dl class="sof-dates">${dates}</dl>
       ${corr.map(c => `<p class="cs-note cs-note--watch sof-corr"><span class="cs-note__label">Corrected ${esc(d8(c.date))}</span>${esc(c.gist)} <a href="${base}#revisions">What changed</a></p>`).join("")}
+      ${(opt.since || []).length ? `<div class="cs-note cs-note--watch sof-since" id="since"><span class="cs-note__label">${esc(T.SINCE.h)}</span><p class="sof-note">${esc(T.SINCE.note)}</p><ul>${opt.since.map(r => r.steps.map(t => `<li><b>${esc(d8(t.date))}</b> · ${esc(t.what)}: ${esc(t.item)}${t.scheduled ? ` <span class="sof-note">${esc(T.SINCE.reached)}</span>` : ""} <a href="/signals/#${esc(t.anchor)}">${esc(T.SINCE.open)}<span class="visually-hidden">: ${esc(r.title)}</span></a></li>`).join("")).join("")}</ul></div>` : ""}
       ${opt.stale ? `<p class="cs-note sof-stale"><span class="cs-note__label">Not this month's news</span>${esc(opt.stale)}</p>` : ""}
     </header>`;
     const arg = `<section class="sof-arg" id="argument" aria-labelledby="argument-h"><h3 class="sof-k" id="argument-h">The argument</h3><p class="sof-claim-lede">${esc(e.argument.claim)}</p><p class="sof-rests"><b>What this rests on.</b> ${esc(e.argument.rests_on)}</p></section>`;
@@ -90,6 +91,15 @@ function render(esc, ctx) {
 }
 
 // a published edition is old news once the month after its period has ended and nothing newer is out
+// steps dated after the edition's cut-off in the Signals records its sources came from (origin "signals:<id>/<source>")
+function sinceSignals(e, today) {
+  const SM = require("./signals-model.js"), D = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "signals.json"), "utf8"));
+  const ids = [...new Set(Object.values(e.sources || {}).map(s => (String(s.origin || "").match(/^signals:([^/]+)/) || [])[1]).filter(Boolean))];
+  return ids.map(id => { const r = (D.signals || []).find(x => x.id === id); if (!r) return null;
+    const steps = (r.deliverables || []).flatMap(d => SM.timeline(d).filter(t => /^\d{4}-\d{2}-\d{2}/.test(t.date || "") && t.date > e.cutoff && t.date <= today)
+      .map(t => ({ date: t.date, what: t.kind === "event" ? SM.EVENTS[t.step] : SM.STEPS[t.step].label, item: d.what, scheduled: !!t.scheduled, anchor: `${id}--${d.id}` })));
+    return steps.length ? { id, title: r.title, steps: steps.sort((a, b) => a.date.localeCompare(b.date)) } : null; }).filter(Boolean);
+}
 function staleNote(e, today) {
   const [y, m] = e.period.to.split("-").map(Number), next = new Date(Date.UTC(y, m + 1, 0)).toISOString().slice(0, 10);
   return today > next ? `This edition covers ${M.range(e.period)}, and no newer edition has been published since. For developments after its cut-off, see Signals.` : "";
@@ -132,6 +142,7 @@ module.exports = function sof({ page, write, esc, hero, V }) {
   fs.writeFileSync(path.join(ROOT, "whats-new", "feed.xml"), feed(P));
   const nextF = path.join(M.DIR, "_next.json"), N = fs.existsSync(nextF) ? JSON.parse(fs.readFileSync(nextF, "utf8")) : null;
   const next = N && (!last || N.month > last.id) ? `<p class="sof-next">${esc(T.NEXT(N))} <span class="sof-follow"><span class="sof-k">${esc(T.FOLLOW)}</span><a href="/whats-new/feed.xml" type="application/atom+xml">Editions feed (Atom)</a><a href="/signals/calendar.ics" type="text/calendar">Calendar of scheduled dates</a><a href="/signals/feed.xml" type="application/atom+xml">Signals feed</a></span></p>` : "";
+  const switcher = cur => P.length > 1 ? `<form class="sof-switch" data-sof-switch hidden onsubmit="return false"><label><span class="sof-k">${esc(T.SWITCH.label)}</span> <select>${P.map(x => `<option value="${M.url(x)}"${x === cur ? " selected" : ""}>${esc(M.label(x))}${x === last ? " (latest)" : ""}</option>`).join("")}</select></label> <button type="button" class="sof-btn">${esc(T.SWITCH.go)}</button></form>` : "";
   const distinct = `<p class="sof-role">${esc(T.ROLE)} ${T.DISTINCT.map(([u, t, d]) => `<a href="${u}">${esc(t)}</a> ${esc(d)}.`).join(" ")}</p>`;
   const archive = `<section class="sof-archive" id="editions" aria-labelledby="editions-h"><h2 class="hub-h" id="editions-h">All editions</h2>
     ${P.length ? `<ol class="sof-arch">${P.map(e => `<li><a href="${M.url(e)}"><b>${esc(M.label(e))}</b><span>${esc(e.argument.headline)}</span></a><p class="sof-src">Reporting period ${esc(M.range(e.period))} · Evidence cut-off ${esc(M.date(e.cutoff))} · Published ${esc(M.date(e.published))}${M.revised(e) ? ` · Revised ${esc(M.date(M.revised(e)))}` : ""}${M.corrections(e).length ? ` · <span class="sof-flag">Corrected</span>` : ""}</p></li>`).join("")}</ol>` : `<p class="hub-p">No edition has been published yet.</p>`}
@@ -145,13 +156,13 @@ module.exports = function sof({ page, write, esc, hero, V }) {
   write("whats-new", withCard(page("whats-new", T.TITLE, last ? `${T.TITLE}, ${M.label(last)}: ${last.argument.headline}. A monthly briefing on extreme heat in South and Southeast Asia, with its sources and dates.` : T.LEDE,
     `${hero("News and evidence", T.TITLE, esc(T.LEDE))}
     <div class="container sof-wrap">
-      ${next}${last ? ed(last, { latest: true, base: "", stale: staleNote(last, today) }) : `<div class="cs-card"><p>No edition has been published yet.</p></div>`}
+      ${next}${switcher(last)}${last ? ed(last, { latest: true, base: "", stale: staleNote(last, today), since: sinceSignals(last, today) }) : `<div class="cs-card"><p>No edition has been published yet.</p></div>`}
       ${archive}${ledger}${distinct}${method}${log}</div>`, head), last));
   for (const e of P) {
     const isLast = e === last;
     write(`whats-new/${e.id}`, withCard(page(`whats-new/${e.id}`, `${T.TITLE}: ${M.label(e)}`, `${e.argument.headline}. ${T.TITLE}, ${M.label(e)}: reporting period ${M.range(e.period)}, evidence cut-off ${M.date(e.cutoff)}.`,
       `${hero("State of the field", `${esc(T.TITLE)}: ${esc(M.label(e))}`, isLast ? "The latest published edition. Its stable link stays the same when newer editions appear." : `An earlier edition, kept as published. <a href="/whats-new/">The latest edition</a>`)}
-      <div class="container sof-wrap">${ed(e, { latest: isLast, base: "", stale: isLast ? staleNote(e, today) : "" })}
+      <div class="container sof-wrap">${switcher(e)}${ed(e, { latest: isLast, base: "", stale: isLast ? staleNote(e, today) : "", since: sinceSignals(e, today) })}
         <nav class="sof-pager" aria-label="Other editions">${P.map(x => x === e ? `<span aria-current="page">${esc(M.label(x))}</span>` : `<a href="${M.url(x)}">${esc(M.label(x))}</a>`).join("")}<a href="/whats-new/#editions">All editions</a></nav>${method}</div>`, head), e));
     fs.writeFileSync(path.join(ROOT, "whats-new", e.id, "briefing.md"), T.md(e, SITE));
   }
@@ -168,3 +179,4 @@ module.exports = function sof({ page, write, esc, hero, V }) {
 };
 module.exports.render = render;
 module.exports.staleNote = staleNote;
+module.exports.sinceSignals = sinceSignals;

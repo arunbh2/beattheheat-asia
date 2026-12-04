@@ -15,7 +15,7 @@ for (const f of SHORTS) {
   const T = JSON.parse(fs.readFileSync(timing, "utf8"));
   fs.writeFileSync(path.join(ROOT, "media", "shorts", f.id + ".en.vtt"), "WEBVTT\n\n" + T.scenes.map((s, i) =>
     `${i + 1}\n${ts(s.start + (s.beats[0] || 0))} --> ${ts(Math.min(T.total, s.start + s.dur))}\n${s.text}\n`).join("\n"));
-  const block = `<!--short-->${CSS}<figure class="cs-short"><video controls playsinline preload="none" width="1280" height="720" poster="/media/shorts/${f.id}.jpg" aria-label="${esc(f.title)}: a short drawn film">` +
+  const block = `<!--short-->${CSS}<figure class="cs-short"><video controls playsinline preload="metadata" width="1280" height="720" poster="/media/shorts/${f.id}.jpg" aria-label="${esc(f.title)}: a short drawn film">` +
     `<source src="/media/shorts/${f.id}.mp4" type="video/mp4"><track kind="captions" srclang="en" label="English" src="/media/shorts/${f.id}.en.vtt" default></video>` +
     `<figcaption><b>Watch: ${esc(f.title)}</b> · ${len(T.total)} · narrated, with captions</figcaption></figure><!--/short-->`;
   let s = fs.readFileSync(page, "utf8").replace(/\n*<!--short-->[\s\S]*?<!--\/short-->/g, "");

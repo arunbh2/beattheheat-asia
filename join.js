@@ -110,14 +110,31 @@
         '<button type="button" class="invite__later">Not now</button>';
       var main = document.querySelector("main");   // after the main content in reading and Tab order, not after the footer
       if (main && main.parentNode) main.parentNode.insertBefore(el, main.nextSibling); else document.body.appendChild(el);
-      requestAnimationFrame(function () { el.classList.add("is-in"); });
+      requestAnimationFrame(function () { el.classList.add("is-in"); clear(); });
+      addEventListener("scroll", onMove, { passive: true }); addEventListener("resize", onMove, { passive: true });
+      document.addEventListener("focusin", onMove); document.addEventListener("focusout", onMove);
       el.addEventListener("click", function (e) {
         var t = e.target.closest("[data-act], .invite__x, .invite__later"); if (!t) return;
         close(!!t.dataset.act);
       });
       document.addEventListener("keydown", onKey);
     }
+    // The card never covers a filter or a form field: while it would overlap a visible control in the page, or while
+    // the reader is typing or choosing in one, it steps aside (hidden and out of the Tab order) and comes back after.
+    var CTRL = "main select, main input:not([type=hidden]), main textarea, main [role=searchbox], main [role=combobox], main [role=toolbar]", raf = 0;
+    function hits(a, b) { return a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom; }
+    function clear() {
+      raf = 0; if (!el || !el.isConnected) return;
+      if (el.contains(document.activeElement)) { el.classList.remove("is-away"); return; }
+      var box = el.getBoundingClientRect(), f = document.activeElement, typing = !!(f && f.matches && f.matches(CTRL)), clash = typing;
+      if (!clash) { var c = document.querySelectorAll(CTRL);
+        for (var i = 0; i < c.length; i++) { var r = c[i].getBoundingClientRect(); if (r.width && r.height && r.bottom > 0 && r.top < innerHeight && hits(box, r)) { clash = true; break; } } }
+      el.classList.toggle("is-away", clash);
+    }
+    function onMove() { if (!raf) raf = requestAnimationFrame(clear); }
     function close(joined) {
+      removeEventListener("scroll", onMove); removeEventListener("resize", onMove);
+      document.removeEventListener("focusin", onMove); document.removeEventListener("focusout", onMove);
       store(false, { at: Date.now(), joined: !!joined });
       try { sessionStorage.setItem(KEY, "1"); } catch (e) {}
       if (document.documentElement.dataset.csPop === "invite") delete document.documentElement.dataset.csPop;

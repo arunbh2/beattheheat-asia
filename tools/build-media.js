@@ -68,11 +68,18 @@ const LOCAL_TEXT = {
   "ph-labour-day-2024": "Time off in extreme heat stays unpaid unless a collective agreement between workers and their company changes that.",
   "th-outdoor-rights-2025": "Whether an outdoor or platform worker is protected depends on their employment status, and the article sets out the rules that apply.",
 };
+// Scripts that many phones and desktops lack a font for: Noto loads on this page only, subset to the letters the titles use
+// (Google Fonts text=), with display=swap so the title shows in a fallback at once.
+const NOTO = { ur: "Noto Sans Arabic", si: "Noto Sans Sinhala", th: "Noto Sans Thai" };
+const NOTO_HREF = (() => { const fams = Object.keys(NOTO).filter(l => R.some(r => r.language === l)); if (!fams.length) return "";
+  const chars = [...new Set(R.filter(r => NOTO[r.language]).map(r => r.title).join(""))].filter(c => /[^\x00-\x7F]/.test(c)).join("");
+  return `https://fonts.googleapis.com/css2?${fams.map(l => `family=${NOTO[l].replace(/ /g, "+")}`).join("&")}&display=swap&text=${encodeURIComponent(chars)}`; })();
+const NOTO_CSS = Object.entries(NOTO).map(([l, f]) => `[lang="${l}"]{font-family:"${f}",var(--font-body)}`).join("") + `[dir="rtl"]{unicode-bidi:isolate}`;
 const EXJ = Object.fromEntries(M.pilot().filter(a => a.exemplar).map(a => [a.id, a.exemplar]));
 
 // ---- pieces ----
 const langName = c => LANG[c] || c;
-const titleHtml = (r, tag = "span") => `<${tag} lang="${esc(r.language)}" dir="auto">${esc(r.title)}</${tag}>`;
+const titleHtml = (r, tag = "span") => `<${tag} lang="${esc(r.language)}" dir="${M.RTL.has(r.language) ? "rtl" : "auto"}">${esc(r.title)}</${tag}>`;
 const trLabel = r => r.translation === "researcher" ? `Working translation, not yet reviewed by a speaker of ${langName(r.language)}` : r.translation === "not-recorded" ? "No English translation recorded" : "";
 const enLine = r => r.language !== "en" ? `<p class="hr-en"><span lang="en">${r.title_en ? `English: ${esc(r.title_en)}` : "No English title recorded"}</span> <span class="hr-tr">${esc(trLabel(r))}</span></p>` : "";
 const meta = r => [r.outlet + (r.original_outlet ? ` (from ${r.original_outlet})` : ""), fdate(r), r.places.join(", "), langName(r.language), r.format ? FMT[r.format] + (r.format_basis === "the collection's link type" ? " (from the link type)" : "") : "Format not recorded"].map(esc).join(" · ");
@@ -285,7 +292,7 @@ const html = `<!DOCTYPE html>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Hanken+Grotesk:wght@400;500;600;700;800&family=Newsreader:ital,wght@0,400;0,500;1,400&display=swap">
   <link rel="stylesheet" href="/styles.css?v=${V}">
-  <link rel="stylesheet" href="/${SLUG}/media.css?v=${V}">
+  <link rel="stylesheet" href="/${SLUG}/media.css?v=${V}">${NOTO_HREF ? `\n  <link rel="stylesheet" href="${esc(NOTO_HREF)}"><style>${NOTO_CSS}</style>` : ""}
   <script src="/${SLUG}/media.js?v=${V}" defer></script>
 </head>
 <body data-page="media">

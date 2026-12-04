@@ -1714,6 +1714,8 @@
       <ol class="plan-workshop__agenda">${PLAN_WORKSHOP.steps.map(x => `<li><span>${esc(x.time)}</span><div><strong>${esc(x.what)}</strong>${esc(x.how)}</div></li>`).join("")}</ol>`;
   }
 
+  // actions paid for by money released before or during a heatwave (risk finance), rather than by building something
+  const PAY_RF = new Set(["heatcash", "anticipatory", "riskpools", "heatlending", "heatbudget", "socialprotection"]);
   function renderPlanSummary() {
     const box = document.getElementById("plan-summary"); if (!box) return;
     const loops = planLoops(), rows = plan.levers.map(id => planRow(id));
@@ -1742,13 +1744,17 @@
       ${loops.length ? `<p class="plan-summary__line"><b>Cycles in play:</b> ${loops.map(l => esc(l.name.replace(/^The /, ""))).join(", ")}</p>` : ""}
       ${planStalls().length ? `<p class="plan-summary__line"><b>Watch for:</b> ${planStalls().map(x => esc(x.name.toLowerCase())).join(", ")}</p>` : ""}
       <p class="plan-summary__note">Illustrative: real effect depends on reach, quality and how long each action lasts.</p>
+      ${plan.levers.filter(id => leverById[id]).length ? `<details class="plan-summary__pay"><summary>Paying for these actions</summary><ul>${plan.levers.filter(id => leverById[id]).map(id => { const rf = PAY_RF.has(id);
+        return `<li>${esc(leverById[id].title)}: <a href="${rf ? "/paying-when-heat-strikes/" : "/fund/"}">${rf ? "Paying when heat strikes" : "Fund and build"}<span class="visually-hidden">, for ${esc(leverById[id].title)}</span></a></li>`; }).join("")}</ul><p class="plan-summary__note">Programmes, calls and ways money reaches this kind of work: <a href="/fund/">Fund and build</a> · <a href="/paying-when-heat-strikes/">Paying when heat strikes</a> (money released before or during a heatwave).</p></details>` : ""}
       <div class="plan-summary__actions">
         <button type="button" class="btn btn--sm" data-pl-act="map"${plan.levers.length ? "" : " disabled"}>Show on the map</button>
         <button type="button" class="btn btn--sm btn--ghost" data-pl-act="print"${plan.levers.length ? "" : " disabled"}>Open a printable plan</button>
         <button type="button" class="btn btn--sm btn--ghost" data-pl-act="copy"${plan.levers.length ? "" : " disabled"}>Copy as text</button>
         <button type="button" class="btn btn--sm btn--ghost" data-pl-act="link"${plan.levers.length || plan.place ? "" : " disabled"}>Copy a link to start this plan</button>
-        <button type="button" class="btn btn--sm btn--ghost" data-pl-act="save"${plan.levers.length || plan.place ? "" : " disabled"}>Save the whole plan as a file</button>
-        <button type="button" class="btn btn--sm btn--ghost" data-pl-act="open">Open a saved plan</button>
+        <button type="button" class="btn btn--sm btn--ghost" data-pl-act="save"${plan.levers.length || plan.place ? "" : " disabled"}>Save editable plan (.json)</button>
+        <button type="button" class="btn btn--sm btn--ghost" data-pl-act="brief-md"${plan.levers.length ? "" : " disabled"}>Download shareable brief (.md)</button>
+        <button type="button" class="btn btn--sm btn--ghost" data-pl-act="open">Open a saved plan (.json)</button>
+        <p class="plan-summary__note">The .json file reopens here with every note, owner and date, to keep editing. The .md brief is plain text to read, send or paste; it does not reopen as a plan.</p>
         <button type="button" class="link" data-pl-act="clear">Start again</button>
       </div>
       <p class="plan-summary__status" data-pl-status role="status"></p>`;
@@ -2110,6 +2116,12 @@
         a.download = `heat-plan-${(plan.place || "draft").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "draft"}.json`;
         document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
         if (status) status.textContent = "Plan saved as a file, with notes, owners and money. A colleague can open it here with “Open a saved plan”."; }
+      else if (act === "brief-md") {
+        // the same words as "Copy as text", as a Markdown file to read and pass on (not reopened as a plan)
+        const name = (plan.place || "draft").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "draft";
+        const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["# Heat response plan: " + (plan.place || "draft") + "\n\n```text\n" + planText() + "\n```\n"], { type: "text/markdown;charset=utf-8" }));
+        a.download = `heat-plan-brief-${name}.md`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+        if (status) status.textContent = "Brief downloaded as a .md file to read or send. To keep editing later, save the editable plan (.json)."; }
       else if (act === "open") {
         const inp = document.createElement("input"); inp.type = "file"; inp.accept = ".json,application/json";
         inp.addEventListener("change", () => { const f = inp.files && inp.files[0]; if (!f) return;
@@ -3022,7 +3034,7 @@
   // so they add nothing to the first view of the homepage
   let CITIES = [], cityById = {}, profilesPromise = null, cityDrawn = false, cityWanted = null;
   function loadProfiles() {
-    if (!profilesPromise) profilesPromise = fetch("/cities/profiles.json?v=265").then(r => { if (!r.ok) throw new Error("profiles " + r.status); return r.json(); })
+    if (!profilesPromise) profilesPromise = fetch("/cities/profiles.json?v=266").then(r => { if (!r.ok) throw new Error("profiles " + r.status); return r.json(); })
       .then(list => { CITIES = Array.isArray(list) ? list.filter(p => LIVE.some(c => c.id === p.id)) : []; cityById = Object.fromEntries(CITIES.map(p => [p.id, p])); if (!CITIES.length) throw new Error("no profiles"); return CITIES; })
       .catch(e => { profilesPromise = null; throw e; });
     return profilesPromise;
