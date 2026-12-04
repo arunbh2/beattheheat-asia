@@ -31,8 +31,8 @@ const GDELT_TERMS = '(heatwave OR "heat wave" OR "extreme heat" OR "heat stress"
 const MIN_FOR_PERCENT = 20;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const day = d => d.toISOString().slice(0, 10);
-const DEADLINE = Date.now() + 15 * 60000; // stop asking well inside the workflow's time limit
-async function get(url, tries = 3) {
+const DEADLINE = Date.now() + 20 * 60000; // stop asking well inside the workflow's time limit
+async function get(url, tries = 2) {
   let last;
   for (let i = 0; i < tries; i++) {
     if (Date.now() > DEADLINE) throw new Error("time budget for this run used up");
@@ -77,14 +77,18 @@ function merge(prev, next, err, now) {
 
 // ---- the sources ----
 const gdeltDate = s => `${s.slice(0, 4)}-${s.slice(4, 6)}-${s.slice(6, 8)}`;
+// one request per city (GDELT throttles shared addresses): the article list for 15 days gives both the daily counts and
+// the headlines of the last 7. At GDELT's cap of 250 articles the counts are a floor, so no percentage is given then.
+const GDELT_CAP = 250;
 async function gdelt(city, end) {
   const q = encodeURIComponent(`"${city.name}" ${GDELT_TERMS}`);
-  const base = `https://api.gdeltproject.org/api/v2/doc/doc?query=${q}&format=json&timespan=15d`;
-  const tl = await get(`${base}&mode=TimelineVolRaw&timelinesmooth=0`); await sleep(6000); // GDELT asks for one request every 5 seconds
-  const pts = ((tl && tl.timeline && tl.timeline[0] && tl.timeline[0].data) || []).map(p => ({ date: gdeltDate(String(p.date)), value: +p.value || 0 }));
-  const al = await get(`${base.replace("timespan=15d", "timespan=7d")}&mode=ArtList&maxrecords=75&sort=DateDesc`); await sleep(6000);
-  const titles = ((al && al.articles) || []).map(a => a.title || "");
-  return Object.assign(split7(pts, end), { headlines_read: titles.length, headlines_by_theme: themes(titles) });
+  const al = await get(`https://api.gdeltproject.org/api/v2/doc/doc?query=${q}&format=json&timespan=15d&mode=ArtList&maxrecords=${GDELT_CAP}&sort=DateDesc`);
+  const arts = (al && al.articles) || [], capped = arts.length >= GDELT_CAP;
+  const pts = arts.map(a => ({ date: gdeltDate(String(a.seendate || "")), value: 1 }));
+  const s = split7(pts, end), cut = s && day(new Date(new Date(end + "T00:00:00Z") - 6 * 864e5));
+  const titles = arts.filter(a => gdeltDate(String(a.seendate || "")) >= cut).map(a => a.title || "");
+  return Object.assign(s, capped ? { change_percent: null, capped: `GDELT returns at most ${GDELT_CAP} articles, so these counts are a floor` } : {},
+    { headlines_read: titles.length, headlines_by_theme: themes(titles) });
 }
 async function wikiTitles() {
   const out = Object.fromEntries(LANGS.map(l => [l, l === "en" ? SEEDS.slice() : []]));
@@ -118,7 +122,9 @@ async function collect() {
   console.log(`wikipedia: ${langs.filter(l => !l.status).length} of ${langs.length} language editions read`);
   let refusals = 0;
   for (const c of cities) {
-    if (refusals >= 3) { news.push({ id: c.id, name: c.name, country: c.country, status: "not read", reason: "GDELT refused repeated requests in this run" }); continue; }
+    if (refusals) await sleep(60000); // a minute's pause after a refusal before asking again
+    else await sleep(12000);          // GDELT asks for no more than one request every 5 seconds; shared addresses need more
+    if (refusals >= 5) { news.push({ id: c.id, name: c.name, country: c.country, status: "not read", reason: "GDELT refused repeated requests in this run" }); continue; }
     try { news.push(Object.assign({ id: c.id, name: c.name, country: c.country }, await gdelt(c, end))); refusals = 0; console.log(`news: ${c.name} read`); }
     catch (e) { refusals++; errs.push(`${c.id}: ${e.message}`); news.push({ id: c.id, name: c.name, country: c.country, status: "not read", reason: String(e.message).slice(0, 120) }); console.log(`news: ${c.name} not read (${e.message})`); }
   }
