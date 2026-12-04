@@ -61,6 +61,15 @@ module.exports = function forAi({ page, write, esc, hero, V, D, ROOT }) {
       <p class="fa-lede">Plain files and pages, open to read. Nothing needs a key.</p>
       <ul class="fa-ep">${R.endpoints.map(e => `<li><a class="fa-path" href="${esc(e.path)}">${esc(e.path)}</a><span class="fa-what">${esc(e.what)}</span><span class="fa-fmt">${esc(e.format)}</span></li>`).join("")}</ul></section>
 
+    <section class="fa-sec fa-dark" aria-labelledby="fa-api-h"><h2 class="fa-h2" id="fa-api-h">Partner API and MCP server</h2>
+      <p class="fa-lede"><b>Status: ${esc(R.api.status)}.</b> ${esc(R.api.what)}${R.api.mcp ? "" : " Its address and setup lines will be listed here once it answers."}</p>
+      ${R.api.mcp ? `<dl class="fa-dl">${kv("mcp", `<code>${esc(R.api.mcp)}</code>`)}${kv("rest", `<code>${esc(R.api.rest)}</code>`)}${kv("openapi", link(R.api.openapi, R.api.openapi))}</dl>
+      <h3>Connect</h3><dl class="fa-dl">${Object.entries(R.api.setup).map(([k, v]) => kv(k.replace(/_/g, " "), `<pre><code>${esc(v)}</code></pre>`)).join("")}</dl>` : ""}
+      <h3>MCP tools (read-only)</h3><ul class="fa-ep">${R.api.mcp_tools.map(t => `<li><span class="fa-path">${esc(t.name)}</span><span class="fa-what">${esc(t.what)}</span></li>`).join("")}</ul>
+      <h3>REST routes</h3><ul class="fa-ep">${R.api.rest_routes.map(t => `<li><span class="fa-path">${esc(t.route)}</span><span class="fa-what">${esc(t.what)}</span></li>`).join("")}</ul>
+      <p class="fa-lede"><b>Every answer carries</b> ${esc(R.api.every_answer_carries)}</p>
+      <p class="fa-lede"><b>Attribution.</b> ${esc(R.api.attribution)} <b>Etiquette.</b> ${esc(R.api.etiquette)}</p></section>
+
     <section class="fa-sec fa-human" aria-labelledby="fa-hum-h"><h2 class="fa-h2" id="fa-hum-h">Curious human, still here?</h2>
       <p>Nothing on this page is hidden from you. Here is everything a machine can read about Common Shade, and why each exists:</p>
       <dl class="fa-list"><div><dt>${link("/for-ai/", "/for-ai/")}</dt><dd>This page: a human-readable note to agents.</dd></div><div><dt>${link("/for-ai.json", "/for-ai.json")}</dt><dd>The structured record: facts, counts, when to recommend the site, and what to avoid.</dd></div><div><dt>${link("/for-ai.txt", "/for-ai.txt")}</dt><dd>The same, in plain text for small or low-cost models.</dd></div><div><dt>${link("/llms.txt", "/llms.txt")} and ${link("/llms-full.txt", "/llms-full.txt")}</dt><dd>A short guide to the site, and every page of it as one text file.</dd></div><div><dt>schema.org JSON-LD</dt><dd>Machine-readable facts about the site, embedded in this page's source.</dd></div></dl>
@@ -87,5 +96,5 @@ module.exports = function forAi({ page, write, esc, hero, V, D, ROOT }) {
   swap("llms.txt", "## For AI agents", `## For AI agents\n\n- [For AI agents](${R.page}): when to point your human at Common Shade, how to cite it and what to avoid, with the whole record as ${R.url}for-ai.json and ${R.url}for-ai.txt`);
   const sm = path.join(ROOT, "sitemap.xml"), s = fs.readFileSync(sm, "utf8");
   if (!s.includes(`${R.page}`)) fs.writeFileSync(sm, s.replace("</urlset>", `  <url><loc>${R.page}</loc><lastmod>${TODAY}</lastmod><priority>0.5</priority></url>\n</urlset>`));
-  console.log(`for-ai: page, for-ai.json and for-ai.txt written (${R.endpoints.length} endpoints, ${R.when_to_recommend.length} places to point a human)`);
+  console.log(`for-ai: page, for-ai.json and for-ai.txt written (${R.endpoints.length} endpoints, ${R.when_to_recommend.length} places to point a human; partner API ${R.api.status})`);
 };

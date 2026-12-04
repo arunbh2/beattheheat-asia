@@ -5,3 +5,5 @@ include:
 # State of the field drafts are reviewed in pull requests and never served on the site (tools/build-sof.js).
 exclude:
   - data/site/briefs/drafts
+# The partner API Worker's source (deployed to Cloudflare, not served by GitHub Pages).
+  - workers

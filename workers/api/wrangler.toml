@@ -1,0 +1,9 @@
+# Common Shade partner API and MCP server. Free plan; no bindings, storage or secrets.
+name = "common-shade-api"
+main = "src/index.ts"
+compatibility_date = "2025-12-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+# Once beattheheat.asia's DNS is on Cloudflare, uncomment to serve the API at its own address:
+# routes = [{ pattern = "api.beattheheat.asia", custom_domain = true }]

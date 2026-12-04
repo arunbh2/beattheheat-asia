@@ -1,0 +1,26 @@
+{
+  "name": "common-shade-api",
+  "private": true,
+  "description": "Common Shade public partner REST API (/v1/*) and stateless remote MCP server (/mcp): read-only, built from the site's own data by tools/build-api-bundle.js.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "bundle": "node ../../tools/build-api-bundle.js",
+    "dev": "npm run bundle && wrangler dev",
+    "test": "npm run bundle && vitest run",
+    "typecheck": "tsc --noEmit",
+    "deploy": "npm run bundle && wrangler deploy"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "agents": "0.35.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "1.8.5",
+    "@cloudflare/workers-types": "4.20251231.0",
+    "typescript": "5.9.3",
+    "vitest": "4.1.12",
+    "wrangler": "4.171.0"
+  }
+}
