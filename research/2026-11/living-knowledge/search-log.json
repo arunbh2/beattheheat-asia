@@ -8222,6 +8222,3468 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "since": "2026-11-28",
+   "queries": [
+    {
+     "family": "buildings",
+     "region": "South Asia",
+     "platform": "Europe PMC REST (covers PubMed, PMC, preprints)",
+     "query": "(TITLE:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave) OR ABSTRACT:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave)) AND (TITLE:(vernacular OR traditional OR indigenous OR \"local knowledge\") OR ABSTRACT:(vernacular OR traditional OR indigenous OR \"local knowledge\")) AND (TITLE:(house OR housing OR dwelling OR roof OR courtyard OR earthen OR mud OR \"lime plaster\" OR thatch OR veranda) OR ABSTRACT:(house OR housing OR dwelling OR roof OR courtyard OR earthen OR mud OR \"lime plaster\" OR thatch OR veranda)) AND (India OR Pakistan OR Bangladesh OR Nepal OR Bhutan OR \"Sri Lanka\" OR Maldives OR Afghanistan) AND FIRST_PDATE:[2026-11-28 TO 2026-12-04]",
+     "filters": "first publication from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "buildings",
+     "region": "South Asia",
+     "platform": "Crossref REST (bibliographic match; metadata only)",
+     "query": "heat buildings traditional South Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 10184,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.1029/2026gl125548",
+       "title": "Anthropogenic Aerosols Modulate Pre‐Monsoon Extreme Heat in South Asia",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Geophysical Research Letters"
+      },
+      {
+       "doi": "10.1080/00856401.2026.2746304",
+       "title": "Waqf, Property and the Making of Women’s Authority in Colonial Malabar",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia: Journal of South Asian Studies"
+      },
+      {
+       "doi": "10.1080/00856401.2026.2751740",
+       "title": "Imperial Governance and the ‘Moralisation’ of Colonial Alliances: India, c. 1870–85",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia: Journal of South Asian Studies"
+      },
+      {
+       "doi": "10.1016/j.enbuild.2026.118622",
+       "title": "An interpretable data-driven zoning approach for urban heat mitigation through differentiated anthropogenic heat reductions",
+       "year": 2027,
+       "type": "journal-article",
+       "journal": "Energy and Buildings"
+      },
+      {
+       "doi": "10.3390/buildings16234838",
+       "title": "An Experimental Study on the Dynamic Thermal Storage and Release of a PCM Wall Coupled with a Heat Pump Under Constant and Periodic Heat Flux",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Buildings"
+      },
+      {
+       "doi": "10.1177/13915614261503655",
+       "title": "Role of Remittances in Promoting Gender Equality: The Experience of South Asian Countries",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia Economic Journal"
+      },
+      {
+       "doi": "10.1016/j.enbuild.2026.118397",
+       "title": "A machine learning-driven framework for mapping urban heat Island governance zoning",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Energy and Buildings"
+      },
+      {
+       "doi": "10.3390/buildings16234772",
+       "title": "Simulation-Enabled Evaluation of Advanced BIPV Roof Materials for Reducing Solar Heat Gain and Cooling Demand in Tropical Buildings",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Buildings"
+      },
+      {
+       "doi": "10.1016/j.enbuild.2026.118258",
+       "title": "From database uncertainty to procedural errors in building LCA: Evidence from G-SEED-certified buildings in South Korea",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Energy and Buildings"
+      },
+      {
+       "doi": "10.1080/09584935.2026.2764093",
+       "title": "Pinpricks and pushback in Goa’s land politics",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Contemporary South Asia"
+      }
+     ]
+    },
+    {
+     "family": "buildings",
+     "region": "South Asia",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR \"thermal comfort\"[tiab] OR overheating[tiab] OR \"hot weather\"[tiab] OR heatwave[tiab]) AND (vernacular[tiab] OR traditional[tiab] OR indigenous[tiab] OR \"local knowledge\"[tiab]) AND (house[tiab] OR housing[tiab] OR dwelling[tiab] OR roof[tiab] OR courtyard[tiab] OR earthen[tiab] OR mud[tiab] OR \"lime plaster\"[tiab] OR thatch[tiab] OR veranda[tiab]) AND (India OR Pakistan OR Bangladesh OR Nepal OR Bhutan OR \"Sri Lanka\" OR Maldives OR Afghanistan)) AND \"open access\"[filter]",
+     "filters": "publication date from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "buildings",
+     "region": "South Asia",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat buildings traditional South Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 43,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/fclim.2026.2026633",
+       "url": "https://doi.org/10.3389/fclim.2026.2026633",
+       "title": "Climate responsive design strategies for buildings and the built environment: a systematic review",
+       "year": 2026,
+       "journal": "Frontiers in Climate",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2043910",
+       "url": "https://doi.org/10.3389/fphys.2026.2043910",
+       "title": "Exercise in the heat among individuals with overweight or obesity: a scoping review of physiological responses, heat tolerance, and health outcomes",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2022897",
+       "url": "https://doi.org/10.3389/fphys.2026.2022897",
+       "title": "Heat acclimation reprograms hepatic tryptophan metabolism to preserve glycemic control during exertional heat stroke: a potential role for ACMSD",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpsyg.2026.2040421",
+       "url": "https://doi.org/10.3389/fpsyg.2026.2040421",
+       "title": "Comparing hybrid and traditional piano instruction in online and face-to-face settings: effects on learner psychology, achievement, and persistence",
+       "year": 2026,
+       "journal": "Frontiers in Psychology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenvs.2026.1919488",
+       "url": "https://doi.org/10.3389/fenvs.2026.1919488",
+       "title": "Expert perspectives on the multifunctionality of traditional hedgerows: perceived benefits, constraints, and implications for conservation and ecological enhancement of Knicks",
+       "year": 2026,
+       "journal": "Frontiers in Environmental Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmed.2026.1950497",
+       "url": "https://doi.org/10.3389/fmed.2026.1950497",
+       "title": "From traditional to precise: advances in clinical application and laboratory medicine of sepsis biomarkers (2025–2026)",
+       "year": 2026,
+       "journal": "Frontiers in Medicine",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsurg.2026.1943085",
+       "url": "https://doi.org/10.3389/fsurg.2026.1943085",
+       "title": "Laparoscopic myomectomy using a fully enclosed protection device vs. traditional phased protection: an exploratory retrospective comparative study",
+       "year": 2026,
+       "journal": "Frontiers in Surgery",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmolb.2026.2034181",
+       "url": "https://doi.org/10.3389/fmolb.2026.2034181",
+       "title": "Characterization and hemostatic effect of carbon dots derived from Schizonepetae Spica Carbonisata processed by traditional stir-frying",
+       "year": 2026,
+       "journal": "Frontiers in Molecular Biosciences",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frfst.2026.1973137",
+       "url": "https://doi.org/10.3389/frfst.2026.1973137",
+       "title": "Understanding the engineering approach in formulation of shengule, a traditional Indian product using composite flour",
+       "year": 2026,
+       "journal": "Frontiers in Food Science and Technology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphar.2026.1964502",
+       "url": "https://doi.org/10.3389/fphar.2026.1964502",
+       "title": "Traditional Chinese medicine for wound healing: bioactive metabolites, molecular mechanisms and translational topical formulations",
+       "year": 2026,
+       "journal": "Frontiers in Pharmacology",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "family": "buildings",
+     "region": "Southeast Asia",
+     "platform": "Europe PMC REST (covers PubMed, PMC, preprints)",
+     "query": "(TITLE:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave) OR ABSTRACT:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave)) AND (TITLE:(vernacular OR traditional OR indigenous OR \"local knowledge\") OR ABSTRACT:(vernacular OR traditional OR indigenous OR \"local knowledge\")) AND (TITLE:(house OR housing OR dwelling OR roof OR courtyard OR earthen OR mud OR \"lime plaster\" OR thatch OR veranda) OR ABSTRACT:(house OR housing OR dwelling OR roof OR courtyard OR earthen OR mud OR \"lime plaster\" OR thatch OR veranda)) AND (Indonesia OR Philippines OR Vietnam OR \"Viet Nam\" OR Thailand OR Cambodia OR Laos OR Myanmar OR Malaysia OR Singapore OR Brunei OR \"Timor-Leste\") AND FIRST_PDATE:[2026-11-28 TO 2026-12-04]",
+     "filters": "first publication from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "buildings",
+     "region": "Southeast Asia",
+     "platform": "Crossref REST (bibliographic match; metadata only)",
+     "query": "heat buildings traditional Southeast Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 7741,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.1515/9780271101767-015",
+       "title": "chapter 9 Christianity and Writing on the China– Southeast Asia Border",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Highland Christianity"
+      },
+      {
+       "doi": "10.1355/9789815306996-003",
+       "title": "Methane Mitigation: Fast-Tracking Agriculture Decarbonization in Southeast Asia",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Methane Mitigation"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100888",
+       "title": "Retraction notice to “Economic burden of suicide deaths in India (2019): a retrospective, cross-sectional study” [The Lancet Regional Health – Southeast Asia 2024; (29): 100477]",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9798880702510-003",
+       "title": "1. Memory, History, and Politics: The Dynamics of Japan–Southeast Asia Relations",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "The Contours of Endearment"
+      },
+      {
+       "doi": "10.1515/9780271101767-016",
+       "title": "chapter 10 Productions of Knowledge About Highland Christianity on China’s Southeast Asia Frontier: A Historical Review",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Highland Christianity"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100881",
+       "title": "South Asia's cardiometabolic burden: exposomal determinants of a health transition",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100875",
+       "title": "Bhotekoshi flash flood in Nepal: healthcare on the frontline",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9798880702510-008",
+       "title": "6. Recentering Japanese Studies in the Multilingual Space of Southeast Asia",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "The Contours of Endearment"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100896",
+       "title": "DNA identification after the 2026 Nepal floods: from emergency response to forensic preparedness",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.62436/a-1765187152414",
+       "title": "LegalOne Blue Ribbon 15: Intellectual Property (Southeast Asia 2025)",
+       "year": 2026,
+       "type": "report",
+       "journal": ""
+      }
+     ]
+    },
+    {
+     "family": "buildings",
+     "region": "Southeast Asia",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR \"thermal comfort\"[tiab] OR overheating[tiab] OR \"hot weather\"[tiab] OR heatwave[tiab]) AND (vernacular[tiab] OR traditional[tiab] OR indigenous[tiab] OR \"local knowledge\"[tiab]) AND (house[tiab] OR housing[tiab] OR dwelling[tiab] OR roof[tiab] OR courtyard[tiab] OR earthen[tiab] OR mud[tiab] OR \"lime plaster\"[tiab] OR thatch[tiab] OR veranda[tiab]) AND (Indonesia OR Philippines OR Vietnam OR \"Viet Nam\" OR Thailand OR Cambodia OR Laos OR Myanmar OR Malaysia OR Singapore OR Brunei OR \"Timor-Leste\")) AND \"open access\"[filter]",
+     "filters": "publication date from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "buildings",
+     "region": "Southeast Asia",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat buildings traditional Southeast Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 30,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/fclim.2026.2026633",
+       "url": "https://doi.org/10.3389/fclim.2026.2026633",
+       "title": "Climate responsive design strategies for buildings and the built environment: a systematic review",
+       "year": 2026,
+       "journal": "Frontiers in Climate",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2043910",
+       "url": "https://doi.org/10.3389/fphys.2026.2043910",
+       "title": "Exercise in the heat among individuals with overweight or obesity: a scoping review of physiological responses, heat tolerance, and health outcomes",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmars.2026.1938996",
+       "url": "https://doi.org/10.3389/fmars.2026.1938996",
+       "title": "Seasonal abundance and spatial distribution of blacktip sharks in southeast Florida",
+       "year": 2026,
+       "journal": "Frontiers in Marine Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2022897",
+       "url": "https://doi.org/10.3389/fphys.2026.2022897",
+       "title": "Heat acclimation reprograms hepatic tryptophan metabolism to preserve glycemic control during exertional heat stroke: a potential role for ACMSD",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpsyg.2026.2040421",
+       "url": "https://doi.org/10.3389/fpsyg.2026.2040421",
+       "title": "Comparing hybrid and traditional piano instruction in online and face-to-face settings: effects on learner psychology, achievement, and persistence",
+       "year": 2026,
+       "journal": "Frontiers in Psychology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenvs.2026.1919488",
+       "url": "https://doi.org/10.3389/fenvs.2026.1919488",
+       "title": "Expert perspectives on the multifunctionality of traditional hedgerows: perceived benefits, constraints, and implications for conservation and ecological enhancement of Knicks",
+       "year": 2026,
+       "journal": "Frontiers in Environmental Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmed.2026.1950497",
+       "url": "https://doi.org/10.3389/fmed.2026.1950497",
+       "title": "From traditional to precise: advances in clinical application and laboratory medicine of sepsis biomarkers (2025–2026)",
+       "year": 2026,
+       "journal": "Frontiers in Medicine",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsurg.2026.1943085",
+       "url": "https://doi.org/10.3389/fsurg.2026.1943085",
+       "title": "Laparoscopic myomectomy using a fully enclosed protection device vs. traditional phased protection: an exploratory retrospective comparative study",
+       "year": 2026,
+       "journal": "Frontiers in Surgery",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmolb.2026.2034181",
+       "url": "https://doi.org/10.3389/fmolb.2026.2034181",
+       "title": "Characterization and hemostatic effect of carbon dots derived from Schizonepetae Spica Carbonisata processed by traditional stir-frying",
+       "year": 2026,
+       "journal": "Frontiers in Molecular Biosciences",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frfst.2026.1973137",
+       "url": "https://doi.org/10.3389/frfst.2026.1973137",
+       "title": "Understanding the engineering approach in formulation of shengule, a traditional Indian product using composite flour",
+       "year": 2026,
+       "journal": "Frontiers in Food Science and Technology",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "family": "clothing",
+     "region": "South Asia",
+     "platform": "Europe PMC REST (covers PubMed, PMC, preprints)",
+     "query": "(TITLE:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave) OR ABSTRACT:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave)) AND (TITLE:(clothing OR textile OR garment OR \"head covering\" OR turban OR scarf OR sari OR fabric) OR ABSTRACT:(clothing OR textile OR garment OR \"head covering\" OR turban OR scarf OR sari OR fabric)) AND (India OR Pakistan OR Bangladesh OR Nepal OR Bhutan OR \"Sri Lanka\" OR Maldives OR Afghanistan) AND FIRST_PDATE:[2026-11-28 TO 2026-12-04]",
+     "filters": "first publication from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "clothing",
+     "region": "South Asia",
+     "platform": "Crossref REST (bibliographic match; metadata only)",
+     "query": "heat clothing traditional South Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 9407,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.1029/2026gl125548",
+       "title": "Anthropogenic Aerosols Modulate Pre‐Monsoon Extreme Heat in South Asia",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Geophysical Research Letters"
+      },
+      {
+       "doi": "10.1080/00856401.2026.2746304",
+       "title": "Waqf, Property and the Making of Women’s Authority in Colonial Malabar",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia: Journal of South Asian Studies"
+      },
+      {
+       "doi": "10.1080/00856401.2026.2751740",
+       "title": "Imperial Governance and the ‘Moralisation’ of Colonial Alliances: India, c. 1870–85",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia: Journal of South Asian Studies"
+      },
+      {
+       "doi": "10.1177/13915614261503655",
+       "title": "Role of Remittances in Promoting Gender Equality: The Experience of South Asian Countries",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia Economic Journal"
+      },
+      {
+       "doi": "10.1080/09584935.2026.2764093",
+       "title": "Pinpricks and pushback in Goa’s land politics",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Contemporary South Asia"
+      },
+      {
+       "doi": "10.20944/preprints202612.0089.v1",
+       "title": "Physiological Impact of Estonian Rescue Workers’ Protective Clothing on Heat Strain Development in Wildland Firefighting Scenario",
+       "year": 2026,
+       "type": "posted-content",
+       "journal": ""
+      },
+      {
+       "doi": "10.61162/9781643366869-002",
+       "title": "Chapter One A Traditional Faith",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "New Christianity for the New South"
+      },
+      {
+       "doi": "10.30872/jasima.v7i2.4909",
+       "title": "Representation of Traditional Clothing in Tourism Promotion Content on Instagram",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Jurnal Komunikasi Korporasi dan Media (JASIMA)"
+      },
+      {
+       "doi": "10.1080/0967828x.2026.2769779",
+       "title": "The Malaysian armed forces: building a quasi-monoethnic military in a multi-ethnic country",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South East Asia Research"
+      },
+      {
+       "doi": "10.1504/ijart.2028.10079917",
+       "title": "Path of 3D Digital Modeling and Virtual Simulation in the Contemporary Translation of Traditional Clothing Culture",
+       "year": 2028,
+       "type": "journal-article",
+       "journal": "International Journal of Arts and Technology"
+      }
+     ]
+    },
+    {
+     "family": "clothing",
+     "region": "South Asia",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR \"thermal comfort\"[tiab] OR overheating[tiab] OR \"hot weather\"[tiab] OR heatwave[tiab]) AND (clothing[tiab] OR textile[tiab] OR garment[tiab] OR \"head covering\"[tiab] OR turban[tiab] OR scarf[tiab] OR sari[tiab] OR fabric[tiab]) AND (India OR Pakistan OR Bangladesh OR Nepal OR Bhutan OR \"Sri Lanka\" OR Maldives OR Afghanistan)) AND \"open access\"[filter]",
+     "filters": "publication date from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "clothing",
+     "region": "South Asia",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat clothing traditional South Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 42,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/fphys.2026.2043910",
+       "url": "https://doi.org/10.3389/fphys.2026.2043910",
+       "title": "Exercise in the heat among individuals with overweight or obesity: a scoping review of physiological responses, heat tolerance, and health outcomes",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2022897",
+       "url": "https://doi.org/10.3389/fphys.2026.2022897",
+       "title": "Heat acclimation reprograms hepatic tryptophan metabolism to preserve glycemic control during exertional heat stroke: a potential role for ACMSD",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpsyg.2026.2040421",
+       "url": "https://doi.org/10.3389/fpsyg.2026.2040421",
+       "title": "Comparing hybrid and traditional piano instruction in online and face-to-face settings: effects on learner psychology, achievement, and persistence",
+       "year": 2026,
+       "journal": "Frontiers in Psychology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenvs.2026.1919488",
+       "url": "https://doi.org/10.3389/fenvs.2026.1919488",
+       "title": "Expert perspectives on the multifunctionality of traditional hedgerows: perceived benefits, constraints, and implications for conservation and ecological enhancement of Knicks",
+       "year": 2026,
+       "journal": "Frontiers in Environmental Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmed.2026.1950497",
+       "url": "https://doi.org/10.3389/fmed.2026.1950497",
+       "title": "From traditional to precise: advances in clinical application and laboratory medicine of sepsis biomarkers (2025–2026)",
+       "year": 2026,
+       "journal": "Frontiers in Medicine",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsurg.2026.1943085",
+       "url": "https://doi.org/10.3389/fsurg.2026.1943085",
+       "title": "Laparoscopic myomectomy using a fully enclosed protection device vs. traditional phased protection: an exploratory retrospective comparative study",
+       "year": 2026,
+       "journal": "Frontiers in Surgery",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmolb.2026.2034181",
+       "url": "https://doi.org/10.3389/fmolb.2026.2034181",
+       "title": "Characterization and hemostatic effect of carbon dots derived from Schizonepetae Spica Carbonisata processed by traditional stir-frying",
+       "year": 2026,
+       "journal": "Frontiers in Molecular Biosciences",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frfst.2026.1973137",
+       "url": "https://doi.org/10.3389/frfst.2026.1973137",
+       "title": "Understanding the engineering approach in formulation of shengule, a traditional Indian product using composite flour",
+       "year": 2026,
+       "journal": "Frontiers in Food Science and Technology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphar.2026.1964502",
+       "url": "https://doi.org/10.3389/fphar.2026.1964502",
+       "title": "Traditional Chinese medicine for wound healing: bioactive metabolites, molecular mechanisms and translational topical formulations",
+       "year": 2026,
+       "journal": "Frontiers in Pharmacology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpsyt.2026.2006747",
+       "url": "https://doi.org/10.3389/fpsyt.2026.2006747",
+       "title": "Artificial intelligence-assisted tools versus traditional clinical psychiatric assessment in suicide risk prediction: a systematic review and meta-analysis",
+       "year": 2026,
+       "journal": "Frontiers in Psychiatry",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "family": "clothing",
+     "region": "Southeast Asia",
+     "platform": "Europe PMC REST (covers PubMed, PMC, preprints)",
+     "query": "(TITLE:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave) OR ABSTRACT:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave)) AND (TITLE:(clothing OR textile OR garment OR \"head covering\" OR turban OR scarf OR sari OR fabric) OR ABSTRACT:(clothing OR textile OR garment OR \"head covering\" OR turban OR scarf OR sari OR fabric)) AND (Indonesia OR Philippines OR Vietnam OR \"Viet Nam\" OR Thailand OR Cambodia OR Laos OR Myanmar OR Malaysia OR Singapore OR Brunei OR \"Timor-Leste\") AND FIRST_PDATE:[2026-11-28 TO 2026-12-04]",
+     "filters": "first publication from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "clothing",
+     "region": "Southeast Asia",
+     "platform": "Crossref REST (bibliographic match; metadata only)",
+     "query": "heat clothing traditional Southeast Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 6959,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.1515/9780271101767-015",
+       "title": "chapter 9 Christianity and Writing on the China– Southeast Asia Border",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Highland Christianity"
+      },
+      {
+       "doi": "10.1355/9789815306996-003",
+       "title": "Methane Mitigation: Fast-Tracking Agriculture Decarbonization in Southeast Asia",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Methane Mitigation"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100888",
+       "title": "Retraction notice to “Economic burden of suicide deaths in India (2019): a retrospective, cross-sectional study” [The Lancet Regional Health – Southeast Asia 2024; (29): 100477]",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9798880702510-003",
+       "title": "1. Memory, History, and Politics: The Dynamics of Japan–Southeast Asia Relations",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "The Contours of Endearment"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100881",
+       "title": "South Asia's cardiometabolic burden: exposomal determinants of a health transition",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9780271101767-016",
+       "title": "chapter 10 Productions of Knowledge About Highland Christianity on China’s Southeast Asia Frontier: A Historical Review",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Highland Christianity"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100875",
+       "title": "Bhotekoshi flash flood in Nepal: healthcare on the frontline",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9798880702510-008",
+       "title": "6. Recentering Japanese Studies in the Multilingual Space of Southeast Asia",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "The Contours of Endearment"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100896",
+       "title": "DNA identification after the 2026 Nepal floods: from emergency response to forensic preparedness",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.62436/a-1765187152414",
+       "title": "LegalOne Blue Ribbon 15: Intellectual Property (Southeast Asia 2025)",
+       "year": 2026,
+       "type": "report",
+       "journal": ""
+      }
+     ]
+    },
+    {
+     "family": "clothing",
+     "region": "Southeast Asia",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR \"thermal comfort\"[tiab] OR overheating[tiab] OR \"hot weather\"[tiab] OR heatwave[tiab]) AND (clothing[tiab] OR textile[tiab] OR garment[tiab] OR \"head covering\"[tiab] OR turban[tiab] OR scarf[tiab] OR sari[tiab] OR fabric[tiab]) AND (Indonesia OR Philippines OR Vietnam OR \"Viet Nam\" OR Thailand OR Cambodia OR Laos OR Myanmar OR Malaysia OR Singapore OR Brunei OR \"Timor-Leste\")) AND \"open access\"[filter]",
+     "filters": "publication date from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "clothing",
+     "region": "Southeast Asia",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat clothing traditional Southeast Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 29,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/fphys.2026.2043910",
+       "url": "https://doi.org/10.3389/fphys.2026.2043910",
+       "title": "Exercise in the heat among individuals with overweight or obesity: a scoping review of physiological responses, heat tolerance, and health outcomes",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmars.2026.1938996",
+       "url": "https://doi.org/10.3389/fmars.2026.1938996",
+       "title": "Seasonal abundance and spatial distribution of blacktip sharks in southeast Florida",
+       "year": 2026,
+       "journal": "Frontiers in Marine Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2022897",
+       "url": "https://doi.org/10.3389/fphys.2026.2022897",
+       "title": "Heat acclimation reprograms hepatic tryptophan metabolism to preserve glycemic control during exertional heat stroke: a potential role for ACMSD",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpsyg.2026.2040421",
+       "url": "https://doi.org/10.3389/fpsyg.2026.2040421",
+       "title": "Comparing hybrid and traditional piano instruction in online and face-to-face settings: effects on learner psychology, achievement, and persistence",
+       "year": 2026,
+       "journal": "Frontiers in Psychology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenvs.2026.1919488",
+       "url": "https://doi.org/10.3389/fenvs.2026.1919488",
+       "title": "Expert perspectives on the multifunctionality of traditional hedgerows: perceived benefits, constraints, and implications for conservation and ecological enhancement of Knicks",
+       "year": 2026,
+       "journal": "Frontiers in Environmental Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmed.2026.1950497",
+       "url": "https://doi.org/10.3389/fmed.2026.1950497",
+       "title": "From traditional to precise: advances in clinical application and laboratory medicine of sepsis biomarkers (2025–2026)",
+       "year": 2026,
+       "journal": "Frontiers in Medicine",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsurg.2026.1943085",
+       "url": "https://doi.org/10.3389/fsurg.2026.1943085",
+       "title": "Laparoscopic myomectomy using a fully enclosed protection device vs. traditional phased protection: an exploratory retrospective comparative study",
+       "year": 2026,
+       "journal": "Frontiers in Surgery",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmolb.2026.2034181",
+       "url": "https://doi.org/10.3389/fmolb.2026.2034181",
+       "title": "Characterization and hemostatic effect of carbon dots derived from Schizonepetae Spica Carbonisata processed by traditional stir-frying",
+       "year": 2026,
+       "journal": "Frontiers in Molecular Biosciences",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frfst.2026.1973137",
+       "url": "https://doi.org/10.3389/frfst.2026.1973137",
+       "title": "Understanding the engineering approach in formulation of shengule, a traditional Indian product using composite flour",
+       "year": 2026,
+       "journal": "Frontiers in Food Science and Technology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphar.2026.1964502",
+       "url": "https://doi.org/10.3389/fphar.2026.1964502",
+       "title": "Traditional Chinese medicine for wound healing: bioactive metabolites, molecular mechanisms and translational topical formulations",
+       "year": 2026,
+       "journal": "Frontiers in Pharmacology",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "family": "water",
+     "region": "South Asia",
+     "platform": "Europe PMC REST (covers PubMed, PMC, preprints)",
+     "query": "(TITLE:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave) OR ABSTRACT:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave)) AND (TITLE:(\"water storage\" OR \"earthen pot\" OR clay pot OR evaporative OR \"wet cloth\" OR stepwell) OR ABSTRACT:(\"water storage\" OR \"earthen pot\" OR clay pot OR evaporative OR \"wet cloth\" OR stepwell)) AND (India OR Pakistan OR Bangladesh OR Nepal OR Bhutan OR \"Sri Lanka\" OR Maldives OR Afghanistan) AND FIRST_PDATE:[2026-11-28 TO 2026-12-04]",
+     "filters": "first publication from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "water",
+     "region": "South Asia",
+     "platform": "Crossref REST (bibliographic match; metadata only)",
+     "query": "heat water traditional South Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 17032,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.1016/j.wds.2026.100389",
+       "title": "Heat, water control and the limits of fertilizer: fixed-effects quantile evidence on cereal yields in South Asia",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "World Development Sustainability"
+      },
+      {
+       "doi": "10.1029/2026gl125548",
+       "title": "Anthropogenic Aerosols Modulate Pre‐Monsoon Extreme Heat in South Asia",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Geophysical Research Letters"
+      },
+      {
+       "doi": "10.1080/00856401.2026.2746304",
+       "title": "Waqf, Property and the Making of Women’s Authority in Colonial Malabar",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia: Journal of South Asian Studies"
+      },
+      {
+       "doi": "10.1080/00856401.2026.2751740",
+       "title": "Imperial Governance and the ‘Moralisation’ of Colonial Alliances: India, c. 1870–85",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia: Journal of South Asian Studies"
+      },
+      {
+       "doi": "10.1016/j.wasec.2026.100215",
+       "title": "From crisis to opportunity: Expanding biofloc technology for post-pandemic food and nutritional security in South and Southeast Asia",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Water Security"
+      },
+      {
+       "doi": "10.1177/13915614261503655",
+       "title": "Role of Remittances in Promoting Gender Equality: The Experience of South Asian Countries",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia Economic Journal"
+      },
+      {
+       "doi": "10.1080/09584935.2026.2764093",
+       "title": "Pinpricks and pushback in Goa’s land politics",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Contemporary South Asia"
+      },
+      {
+       "doi": "10.61162/9781643366869-002",
+       "title": "Chapter One A Traditional Faith",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "New Christianity for the New South"
+      },
+      {
+       "doi": "10.1177/17442591261509382",
+       "title": "Development and validation of an underground water flow model to simulate a method for enhancing groundwater heat pumps efficiency in traditional Japanese residential communities",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Journal of Building Physics"
+      },
+      {
+       "doi": "10.1080/0967828x.2026.2769779",
+       "title": "The Malaysian armed forces: building a quasi-monoethnic military in a multi-ethnic country",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South East Asia Research"
+      }
+     ]
+    },
+    {
+     "family": "water",
+     "region": "South Asia",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR \"thermal comfort\"[tiab] OR overheating[tiab] OR \"hot weather\"[tiab] OR heatwave[tiab]) AND (\"water storage\"[tiab] OR \"earthen pot\"[tiab] OR clay[tiab] pot[tiab] OR evaporative[tiab] OR \"wet cloth\"[tiab] OR stepwell[tiab]) AND (India OR Pakistan OR Bangladesh OR Nepal OR Bhutan OR \"Sri Lanka\" OR Maldives OR Afghanistan)) AND \"open access\"[filter]",
+     "filters": "publication date from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "water",
+     "region": "South Asia",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat water traditional South Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 61,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/fmars.2026.2019925",
+       "url": "https://doi.org/10.3389/fmars.2026.2019925",
+       "title": "Abundance and carbon flow diverge between HNA and LNA prokaryotes across summer water layers in the northern South China Sea",
+       "year": 2026,
+       "journal": "Frontiers in Marine Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frwa.2026.1977348",
+       "url": "https://doi.org/10.3389/frwa.2026.1977348",
+       "title": "From aquifer to household: linking groundwater-sourced drinking water chemistry, health risks, and community water security in the Sundarbans under variable hydroclimatic conditions",
+       "year": 2026,
+       "journal": "Frontiers in Water",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2043910",
+       "url": "https://doi.org/10.3389/fphys.2026.2043910",
+       "title": "Exercise in the heat among individuals with overweight or obesity: a scoping review of physiological responses, heat tolerance, and health outcomes",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frwa.2026.2040865",
+       "url": "https://doi.org/10.3389/frwa.2026.2040865",
+       "title": "Artificial intelligence for optical sensing of water contaminants: a critical review of learning-based denoising, calibration transfer, multiplexed detection, and explainability",
+       "year": 2026,
+       "journal": "Frontiers in Water",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frwa.2026.2042619",
+       "url": "https://doi.org/10.3389/frwa.2026.2042619",
+       "title": "An internet of things-connected portable photometer with data-driven calibration for on-demand iron determination in water",
+       "year": 2026,
+       "journal": "Frontiers in Water",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2022897",
+       "url": "https://doi.org/10.3389/fphys.2026.2022897",
+       "title": "Heat acclimation reprograms hepatic tryptophan metabolism to preserve glycemic control during exertional heat stroke: a potential role for ACMSD",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpsyg.2026.2040421",
+       "url": "https://doi.org/10.3389/fpsyg.2026.2040421",
+       "title": "Comparing hybrid and traditional piano instruction in online and face-to-face settings: effects on learner psychology, achievement, and persistence",
+       "year": 2026,
+       "journal": "Frontiers in Psychology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenvs.2026.1919488",
+       "url": "https://doi.org/10.3389/fenvs.2026.1919488",
+       "title": "Expert perspectives on the multifunctionality of traditional hedgerows: perceived benefits, constraints, and implications for conservation and ecological enhancement of Knicks",
+       "year": 2026,
+       "journal": "Frontiers in Environmental Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmed.2026.1950497",
+       "url": "https://doi.org/10.3389/fmed.2026.1950497",
+       "title": "From traditional to precise: advances in clinical application and laboratory medicine of sepsis biomarkers (2025–2026)",
+       "year": 2026,
+       "journal": "Frontiers in Medicine",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frwa.2026.1860948",
+       "url": "https://doi.org/10.3389/frwa.2026.1860948",
+       "title": "From prohibition to dignity: a social entrepreneurial pathway for intersectional rehabilitation and alternative livelihoods",
+       "year": 2026,
+       "journal": "Frontiers in Water",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "family": "water",
+     "region": "Southeast Asia",
+     "platform": "Europe PMC REST (covers PubMed, PMC, preprints)",
+     "query": "(TITLE:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave) OR ABSTRACT:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave)) AND (TITLE:(\"water storage\" OR \"earthen pot\" OR clay pot OR evaporative OR \"wet cloth\" OR stepwell) OR ABSTRACT:(\"water storage\" OR \"earthen pot\" OR clay pot OR evaporative OR \"wet cloth\" OR stepwell)) AND (Indonesia OR Philippines OR Vietnam OR \"Viet Nam\" OR Thailand OR Cambodia OR Laos OR Myanmar OR Malaysia OR Singapore OR Brunei OR \"Timor-Leste\") AND FIRST_PDATE:[2026-11-28 TO 2026-12-04]",
+     "filters": "first publication from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "water",
+     "region": "Southeast Asia",
+     "platform": "Crossref REST (bibliographic match; metadata only)",
+     "query": "heat water traditional Southeast Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 14639,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.1515/9798901270844-toc",
+       "title": "Оглавление",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Planning for Water Security in Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9798901270844-001",
+       "title": "Предисловие",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Planning for Water Security in Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9798901270844-fm",
+       "title": "Frontmatter",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Planning for Water Security in Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9798901270844-010",
+       "title": "Библиография",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Planning for Water Security in Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9798901270844-002",
+       "title": "Введение",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Planning for Water Security in Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9798901270844-011",
+       "title": "Предметно-именной указатель",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Planning for Water Security in Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9798901270844-003",
+       "title": "Глава 1. Вода и безопасность человека",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Planning for Water Security in Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9798901270844-007",
+       "title": "Глава 5. Ханой. Оптовая продажа воды в периурбанизированных районах",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Planning for Water Security in Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9780271101767-015",
+       "title": "chapter 9 Christianity and Writing on the China– Southeast Asia Border",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Highland Christianity"
+      },
+      {
+       "doi": "10.1355/9789815306996-003",
+       "title": "Methane Mitigation: Fast-Tracking Agriculture Decarbonization in Southeast Asia",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Methane Mitigation"
+      }
+     ]
+    },
+    {
+     "family": "water",
+     "region": "Southeast Asia",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR \"thermal comfort\"[tiab] OR overheating[tiab] OR \"hot weather\"[tiab] OR heatwave[tiab]) AND (\"water storage\"[tiab] OR \"earthen pot\"[tiab] OR clay[tiab] pot[tiab] OR evaporative[tiab] OR \"wet cloth\"[tiab] OR stepwell[tiab]) AND (Indonesia OR Philippines OR Vietnam OR \"Viet Nam\" OR Thailand OR Cambodia OR Laos OR Myanmar OR Malaysia OR Singapore OR Brunei OR \"Timor-Leste\")) AND \"open access\"[filter]",
+     "filters": "publication date from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "water",
+     "region": "Southeast Asia",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat water traditional Southeast Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 49,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/frwa.2026.1977348",
+       "url": "https://doi.org/10.3389/frwa.2026.1977348",
+       "title": "From aquifer to household: linking groundwater-sourced drinking water chemistry, health risks, and community water security in the Sundarbans under variable hydroclimatic conditions",
+       "year": 2026,
+       "journal": "Frontiers in Water",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2043910",
+       "url": "https://doi.org/10.3389/fphys.2026.2043910",
+       "title": "Exercise in the heat among individuals with overweight or obesity: a scoping review of physiological responses, heat tolerance, and health outcomes",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmars.2026.1938996",
+       "url": "https://doi.org/10.3389/fmars.2026.1938996",
+       "title": "Seasonal abundance and spatial distribution of blacktip sharks in southeast Florida",
+       "year": 2026,
+       "journal": "Frontiers in Marine Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frwa.2026.2040865",
+       "url": "https://doi.org/10.3389/frwa.2026.2040865",
+       "title": "Artificial intelligence for optical sensing of water contaminants: a critical review of learning-based denoising, calibration transfer, multiplexed detection, and explainability",
+       "year": 2026,
+       "journal": "Frontiers in Water",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frwa.2026.2042619",
+       "url": "https://doi.org/10.3389/frwa.2026.2042619",
+       "title": "An internet of things-connected portable photometer with data-driven calibration for on-demand iron determination in water",
+       "year": 2026,
+       "journal": "Frontiers in Water",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2022897",
+       "url": "https://doi.org/10.3389/fphys.2026.2022897",
+       "title": "Heat acclimation reprograms hepatic tryptophan metabolism to preserve glycemic control during exertional heat stroke: a potential role for ACMSD",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpsyg.2026.2040421",
+       "url": "https://doi.org/10.3389/fpsyg.2026.2040421",
+       "title": "Comparing hybrid and traditional piano instruction in online and face-to-face settings: effects on learner psychology, achievement, and persistence",
+       "year": 2026,
+       "journal": "Frontiers in Psychology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenvs.2026.1919488",
+       "url": "https://doi.org/10.3389/fenvs.2026.1919488",
+       "title": "Expert perspectives on the multifunctionality of traditional hedgerows: perceived benefits, constraints, and implications for conservation and ecological enhancement of Knicks",
+       "year": 2026,
+       "journal": "Frontiers in Environmental Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmed.2026.1950497",
+       "url": "https://doi.org/10.3389/fmed.2026.1950497",
+       "title": "From traditional to precise: advances in clinical application and laboratory medicine of sepsis biomarkers (2025–2026)",
+       "year": 2026,
+       "journal": "Frontiers in Medicine",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frwa.2026.1860948",
+       "url": "https://doi.org/10.3389/frwa.2026.1860948",
+       "title": "From prohibition to dignity: a social entrepreneurial pathway for intersectional rehabilitation and alternative livelihoods",
+       "year": 2026,
+       "journal": "Frontiers in Water",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "family": "food",
+     "region": "South Asia",
+     "platform": "Europe PMC REST (covers PubMed, PMC, preprints)",
+     "query": "(TITLE:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave) OR ABSTRACT:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave)) AND (TITLE:(diet OR food OR beverage OR drink OR \"cooling food\" OR buttermilk OR millet) OR ABSTRACT:(diet OR food OR beverage OR drink OR \"cooling food\" OR buttermilk OR millet)) AND (TITLE:(traditional OR cultural OR local) OR ABSTRACT:(traditional OR cultural OR local)) AND (India OR Pakistan OR Bangladesh OR Nepal OR Bhutan OR \"Sri Lanka\" OR Maldives OR Afghanistan) AND FIRST_PDATE:[2026-11-28 TO 2026-12-04]",
+     "filters": "first publication from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "food",
+     "region": "South Asia",
+     "platform": "Crossref REST (bibliographic match; metadata only)",
+     "query": "heat food traditional South Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 19370,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.1016/j.isci.2026.118298",
+       "title": "Institutional thresholds in the climate and food availability nexus in South Asia",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "iScience"
+      },
+      {
+       "doi": "10.1016/j.sajb.2026.10.049",
+       "title": "Traditional leafy vegetables in sub-Saharan Africa: A systematic review of nutritional composition, phytochemical profiles, sustainable food systems, and implications for human health",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South African Journal of Botany"
+      },
+      {
+       "doi": "10.1029/2026gl125548",
+       "title": "Anthropogenic Aerosols Modulate Pre‐Monsoon Extreme Heat in South Asia",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Geophysical Research Letters"
+      },
+      {
+       "doi": "10.4018/979-8-3373-9803-7.ch005",
+       "title": "Implication for Climate-Smart Food Systems and Elderly as Custodian of Traditional Ecological Knowledge in the Global South",
+       "year": 2027,
+       "type": "book-chapter",
+       "journal": "Climate-Smart Nutrition Policies"
+      },
+      {
+       "doi": "10.1080/00856401.2026.2746304",
+       "title": "Waqf, Property and the Making of Women’s Authority in Colonial Malabar",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia: Journal of South Asian Studies"
+      },
+      {
+       "doi": "10.4038/sljfa.v12i2.144",
+       "title": "&lt;p&gt;Ecosystem-Based Climate-Smart Agriculture in Sri Lanka: A Review with Comparative Evidence from South and South East Asia&lt;/p&gt;",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Sri Lanka Journal of Food and Agriculture"
+      },
+      {
+       "doi": "10.1080/00856401.2026.2751740",
+       "title": "Imperial Governance and the ‘Moralisation’ of Colonial Alliances: India, c. 1870–85",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia: Journal of South Asian Studies"
+      },
+      {
+       "doi": "10.1177/13915614261503655",
+       "title": "Role of Remittances in Promoting Gender Equality: The Experience of South Asian Countries",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia Economic Journal"
+      },
+      {
+       "doi": "10.1080/09584935.2026.2764093",
+       "title": "Pinpricks and pushback in Goa’s land politics",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Contemporary South Asia"
+      },
+      {
+       "doi": "10.61162/9781643366869-002",
+       "title": "Chapter One A Traditional Faith",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "New Christianity for the New South"
+      }
+     ]
+    },
+    {
+     "family": "food",
+     "region": "South Asia",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR \"thermal comfort\"[tiab] OR overheating[tiab] OR \"hot weather\"[tiab] OR heatwave[tiab]) AND (diet[tiab] OR food[tiab] OR beverage[tiab] OR drink[tiab] OR \"cooling food\"[tiab] OR buttermilk[tiab] OR millet[tiab]) AND (traditional[tiab] OR cultural[tiab] OR local[tiab]) AND (India OR Pakistan OR Bangladesh OR Nepal OR Bhutan OR \"Sri Lanka\" OR Maldives OR Afghanistan)) AND \"open access\"[filter]",
+     "filters": "publication date from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "food",
+     "region": "South Asia",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat food traditional South Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 98,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/frfst.2026.1973137",
+       "url": "https://doi.org/10.3389/frfst.2026.1973137",
+       "title": "Understanding the engineering approach in formulation of shengule, a traditional Indian product using composite flour",
+       "year": 2026,
+       "journal": "Frontiers in Food Science and Technology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frfst.2026.1990905",
+       "url": "https://doi.org/10.3389/frfst.2026.1990905",
+       "title": "From tradition to toxicity: lead exposure risk from traditional spirits intended for own consumption",
+       "year": 2026,
+       "journal": "Frontiers in Food Science and Technology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsufs.2026.2066876",
+       "url": "https://doi.org/10.3389/fsufs.2026.2066876",
+       "title": "Correction: Intercropping delivers multidimensional benefits in smallholder agrifood systems: the case of taro–cowpea–maize cultivation in South Pacific Island countries",
+       "year": 2026,
+       "journal": "Frontiers in Sustainable Food Systems",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsufs.2026.2022846",
+       "url": "https://doi.org/10.3389/fsufs.2026.2022846",
+       "title": "Food heritage and geographical indications in Henan, China: spatial associations with food market proximity",
+       "year": 2026,
+       "journal": "Frontiers in Sustainable Food Systems",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsufs.2026.2010306",
+       "url": "https://doi.org/10.3389/fsufs.2026.2010306",
+       "title": "Food security in scarcity contexts: opening the black box of the hidden middle in agri-food chains",
+       "year": 2026,
+       "journal": "Frontiers in Sustainable Food Systems",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsufs.2026.1979504",
+       "url": "https://doi.org/10.3389/fsufs.2026.1979504",
+       "title": "Preventive state obligations for food-system resilience under geopolitical policy shocks",
+       "year": 2026,
+       "journal": "Frontiers in Sustainable Food Systems",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsufs.2026.2020662",
+       "url": "https://doi.org/10.3389/fsufs.2026.2020662",
+       "title": "Does food Price volatility weaken the structural foundations of urban food system resilience? Evidence from Chinese prefecture-level cities",
+       "year": 2026,
+       "journal": "Frontiers in Sustainable Food Systems",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsufs.2026.1934233",
+       "url": "https://doi.org/10.3389/fsufs.2026.1934233",
+       "title": "Meeting healthy diet targets in The Gambia requires a more diverse food supply",
+       "year": 2026,
+       "journal": "Frontiers in Sustainable Food Systems",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsufs.2026.2054193",
+       "url": "https://doi.org/10.3389/fsufs.2026.2054193",
+       "title": "Rethinking consumer responsibility in urbanized market-driven food environments: shifting to supported consumer agency",
+       "year": 2026,
+       "journal": "Frontiers in Sustainable Food Systems",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsufs.2026.2010305",
+       "url": "https://doi.org/10.3389/fsufs.2026.2010305",
+       "title": "From climate adaptation to food-system transformation: a global multilevel meta-analysis of resilience, mitigation synergies and transformation pathways",
+       "year": 2026,
+       "journal": "Frontiers in Sustainable Food Systems",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "family": "food",
+     "region": "Southeast Asia",
+     "platform": "Europe PMC REST (covers PubMed, PMC, preprints)",
+     "query": "(TITLE:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave) OR ABSTRACT:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave)) AND (TITLE:(diet OR food OR beverage OR drink OR \"cooling food\" OR buttermilk OR millet) OR ABSTRACT:(diet OR food OR beverage OR drink OR \"cooling food\" OR buttermilk OR millet)) AND (TITLE:(traditional OR cultural OR local) OR ABSTRACT:(traditional OR cultural OR local)) AND (Indonesia OR Philippines OR Vietnam OR \"Viet Nam\" OR Thailand OR Cambodia OR Laos OR Myanmar OR Malaysia OR Singapore OR Brunei OR \"Timor-Leste\") AND FIRST_PDATE:[2026-11-28 TO 2026-12-04]",
+     "filters": "first publication from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "food",
+     "region": "Southeast Asia",
+     "platform": "Crossref REST (bibliographic match; metadata only)",
+     "query": "heat food traditional Southeast Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 16946,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.1016/j.fawpar.2026.e00362",
+       "title": "A systematic review of selected food-borne helminthiases in Southeast Asia with emphasis on anthelminthic treatment regimens",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Food and Waterborne Parasitology"
+      },
+      {
+       "doi": "10.1515/9780271101767-015",
+       "title": "chapter 9 Christianity and Writing on the China– Southeast Asia Border",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Highland Christianity"
+      },
+      {
+       "doi": "10.1355/9789815306996-003",
+       "title": "Methane Mitigation: Fast-Tracking Agriculture Decarbonization in Southeast Asia",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Methane Mitigation"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100888",
+       "title": "Retraction notice to “Economic burden of suicide deaths in India (2019): a retrospective, cross-sectional study” [The Lancet Regional Health – Southeast Asia 2024; (29): 100477]",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9798880702510-003",
+       "title": "1. Memory, History, and Politics: The Dynamics of Japan–Southeast Asia Relations",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "The Contours of Endearment"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100881",
+       "title": "South Asia's cardiometabolic burden: exposomal determinants of a health transition",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9780271101767-016",
+       "title": "chapter 10 Productions of Knowledge About Highland Christianity on China’s Southeast Asia Frontier: A Historical Review",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Highland Christianity"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100875",
+       "title": "Bhotekoshi flash flood in Nepal: healthcare on the frontline",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9798880702510-008",
+       "title": "6. Recentering Japanese Studies in the Multilingual Space of Southeast Asia",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "The Contours of Endearment"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100896",
+       "title": "DNA identification after the 2026 Nepal floods: from emergency response to forensic preparedness",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      }
+     ]
+    },
+    {
+     "family": "food",
+     "region": "Southeast Asia",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR \"thermal comfort\"[tiab] OR overheating[tiab] OR \"hot weather\"[tiab] OR heatwave[tiab]) AND (diet[tiab] OR food[tiab] OR beverage[tiab] OR drink[tiab] OR \"cooling food\"[tiab] OR buttermilk[tiab] OR millet[tiab]) AND (traditional[tiab] OR cultural[tiab] OR local[tiab]) AND (Indonesia OR Philippines OR Vietnam OR \"Viet Nam\" OR Thailand OR Cambodia OR Laos OR Myanmar OR Malaysia OR Singapore OR Brunei OR \"Timor-Leste\")) AND \"open access\"[filter]",
+     "filters": "publication date from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "food",
+     "region": "Southeast Asia",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat food traditional Southeast Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 86,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/frfst.2026.1973137",
+       "url": "https://doi.org/10.3389/frfst.2026.1973137",
+       "title": "Understanding the engineering approach in formulation of shengule, a traditional Indian product using composite flour",
+       "year": 2026,
+       "journal": "Frontiers in Food Science and Technology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frfst.2026.1990905",
+       "url": "https://doi.org/10.3389/frfst.2026.1990905",
+       "title": "From tradition to toxicity: lead exposure risk from traditional spirits intended for own consumption",
+       "year": 2026,
+       "journal": "Frontiers in Food Science and Technology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsufs.2026.2022846",
+       "url": "https://doi.org/10.3389/fsufs.2026.2022846",
+       "title": "Food heritage and geographical indications in Henan, China: spatial associations with food market proximity",
+       "year": 2026,
+       "journal": "Frontiers in Sustainable Food Systems",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsufs.2026.2010306",
+       "url": "https://doi.org/10.3389/fsufs.2026.2010306",
+       "title": "Food security in scarcity contexts: opening the black box of the hidden middle in agri-food chains",
+       "year": 2026,
+       "journal": "Frontiers in Sustainable Food Systems",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsufs.2026.2020662",
+       "url": "https://doi.org/10.3389/fsufs.2026.2020662",
+       "title": "Does food Price volatility weaken the structural foundations of urban food system resilience? Evidence from Chinese prefecture-level cities",
+       "year": 2026,
+       "journal": "Frontiers in Sustainable Food Systems",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsufs.2026.1979504",
+       "url": "https://doi.org/10.3389/fsufs.2026.1979504",
+       "title": "Preventive state obligations for food-system resilience under geopolitical policy shocks",
+       "year": 2026,
+       "journal": "Frontiers in Sustainable Food Systems",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsufs.2026.1934233",
+       "url": "https://doi.org/10.3389/fsufs.2026.1934233",
+       "title": "Meeting healthy diet targets in The Gambia requires a more diverse food supply",
+       "year": 2026,
+       "journal": "Frontiers in Sustainable Food Systems",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsufs.2026.2054193",
+       "url": "https://doi.org/10.3389/fsufs.2026.2054193",
+       "title": "Rethinking consumer responsibility in urbanized market-driven food environments: shifting to supported consumer agency",
+       "year": 2026,
+       "journal": "Frontiers in Sustainable Food Systems",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsufs.2026.2010305",
+       "url": "https://doi.org/10.3389/fsufs.2026.2010305",
+       "title": "From climate adaptation to food-system transformation: a global multilevel meta-analysis of resilience, mitigation synergies and transformation pathways",
+       "year": 2026,
+       "journal": "Frontiers in Sustainable Food Systems",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2043910",
+       "url": "https://doi.org/10.3389/fphys.2026.2043910",
+       "title": "Exercise in the heat among individuals with overweight or obesity: a scoping review of physiological responses, heat tolerance, and health outcomes",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "family": "work",
+     "region": "South Asia",
+     "platform": "Europe PMC REST (covers PubMed, PMC, preprints)",
+     "query": "(TITLE:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave) OR ABSTRACT:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave)) AND (TITLE:(\"work hours\" OR \"work timing\" OR rest OR break OR shade OR siesta) OR ABSTRACT:(\"work hours\" OR \"work timing\" OR rest OR break OR shade OR siesta)) AND (TITLE:(worker OR labour OR labor OR farmer OR outdoor) OR ABSTRACT:(worker OR labour OR labor OR farmer OR outdoor)) AND (India OR Pakistan OR Bangladesh OR Nepal OR Bhutan OR \"Sri Lanka\" OR Maldives OR Afghanistan) AND FIRST_PDATE:[2026-11-28 TO 2026-12-04]",
+     "filters": "first publication from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "work",
+     "region": "South Asia",
+     "platform": "Crossref REST (bibliographic match; metadata only)",
+     "query": "heat work traditional South Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 11642,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.1029/2026gl125548",
+       "title": "Anthropogenic Aerosols Modulate Pre‐Monsoon Extreme Heat in South Asia",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Geophysical Research Letters"
+      },
+      {
+       "doi": "10.1080/00856401.2026.2746304",
+       "title": "Waqf, Property and the Making of Women’s Authority in Colonial Malabar",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia: Journal of South Asian Studies"
+      },
+      {
+       "doi": "10.1080/00856401.2026.2751740",
+       "title": "Imperial Governance and the ‘Moralisation’ of Colonial Alliances: India, c. 1870–85",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia: Journal of South Asian Studies"
+      },
+      {
+       "doi": "10.1177/13915614261503655",
+       "title": "Role of Remittances in Promoting Gender Equality: The Experience of South Asian Countries",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia Economic Journal"
+      },
+      {
+       "doi": "10.1080/09584935.2026.2764093",
+       "title": "Pinpricks and pushback in Goa’s land politics",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Contemporary South Asia"
+      },
+      {
+       "doi": "10.61162/9781643366869-002",
+       "title": "Chapter One A Traditional Faith",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "New Christianity for the New South"
+      },
+      {
+       "doi": "10.1080/0967828x.2026.2769779",
+       "title": "The Malaysian armed forces: building a quasi-monoethnic military in a multi-ethnic country",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South East Asia Research"
+      },
+      {
+       "doi": "10.1093/9780197911570.003.0003",
+       "title": "Inclusiveness of Marginalized Communities in Local Governance",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Inclusive Governance and Marginalized Communities in South Asia"
+      },
+      {
+       "doi": "10.1016/j.wds.2026.100389",
+       "title": "Heat, water control and the limits of fertilizer: fixed-effects quantile evidence on cereal yields in South Asia",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "World Development Sustainability"
+      },
+      {
+       "doi": "10.21832/9781800418462-003",
+       "title": "1 English Language Education in South Asia: Possibilities and Prospects for Translingual Practices and Inclusivity and Equity",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Translingual Practices in English Language Education in South Asia"
+      }
+     ]
+    },
+    {
+     "family": "work",
+     "region": "South Asia",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR \"thermal comfort\"[tiab] OR overheating[tiab] OR \"hot weather\"[tiab] OR heatwave[tiab]) AND (\"work hours\"[tiab] OR \"work timing\"[tiab] OR rest[tiab] OR break[tiab] OR shade[tiab] OR siesta[tiab]) AND (worker[tiab] OR labour[tiab] OR labor[tiab] OR farmer[tiab] OR outdoor[tiab]) AND (India OR Pakistan OR Bangladesh OR Nepal OR Bhutan OR \"Sri Lanka\" OR Maldives OR Afghanistan)) AND \"open access\"[filter]",
+     "filters": "publication date from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "work",
+     "region": "South Asia",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat work traditional South Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 58,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/fsoc.2026.1963474",
+       "url": "https://doi.org/10.3389/fsoc.2026.1963474",
+       "title": "Advancing decent work for South African women: a sectoral perspective",
+       "year": 2026,
+       "journal": "Frontiers in Sociology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpsyg.2026.1841840",
+       "url": "https://doi.org/10.3389/fpsyg.2026.1841840",
+       "title": "How supportive human resource management enhances work performance: the mediating roles of work autonomy and thriving at work",
+       "year": 2026,
+       "journal": "Frontiers in Psychology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2043910",
+       "url": "https://doi.org/10.3389/fphys.2026.2043910",
+       "title": "Exercise in the heat among individuals with overweight or obesity: a scoping review of physiological responses, heat tolerance, and health outcomes",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2022897",
+       "url": "https://doi.org/10.3389/fphys.2026.2022897",
+       "title": "Heat acclimation reprograms hepatic tryptophan metabolism to preserve glycemic control during exertional heat stroke: a potential role for ACMSD",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpsyg.2026.2040421",
+       "url": "https://doi.org/10.3389/fpsyg.2026.2040421",
+       "title": "Comparing hybrid and traditional piano instruction in online and face-to-face settings: effects on learner psychology, achievement, and persistence",
+       "year": 2026,
+       "journal": "Frontiers in Psychology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenvs.2026.1919488",
+       "url": "https://doi.org/10.3389/fenvs.2026.1919488",
+       "title": "Expert perspectives on the multifunctionality of traditional hedgerows: perceived benefits, constraints, and implications for conservation and ecological enhancement of Knicks",
+       "year": 2026,
+       "journal": "Frontiers in Environmental Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmed.2026.1950497",
+       "url": "https://doi.org/10.3389/fmed.2026.1950497",
+       "title": "From traditional to precise: advances in clinical application and laboratory medicine of sepsis biomarkers (2025–2026)",
+       "year": 2026,
+       "journal": "Frontiers in Medicine",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsurg.2026.1943085",
+       "url": "https://doi.org/10.3389/fsurg.2026.1943085",
+       "title": "Laparoscopic myomectomy using a fully enclosed protection device vs. traditional phased protection: an exploratory retrospective comparative study",
+       "year": 2026,
+       "journal": "Frontiers in Surgery",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmolb.2026.2034181",
+       "url": "https://doi.org/10.3389/fmolb.2026.2034181",
+       "title": "Characterization and hemostatic effect of carbon dots derived from Schizonepetae Spica Carbonisata processed by traditional stir-frying",
+       "year": 2026,
+       "journal": "Frontiers in Molecular Biosciences",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frfst.2026.1973137",
+       "url": "https://doi.org/10.3389/frfst.2026.1973137",
+       "title": "Understanding the engineering approach in formulation of shengule, a traditional Indian product using composite flour",
+       "year": 2026,
+       "journal": "Frontiers in Food Science and Technology",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "family": "work",
+     "region": "Southeast Asia",
+     "platform": "Europe PMC REST (covers PubMed, PMC, preprints)",
+     "query": "(TITLE:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave) OR ABSTRACT:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave)) AND (TITLE:(\"work hours\" OR \"work timing\" OR rest OR break OR shade OR siesta) OR ABSTRACT:(\"work hours\" OR \"work timing\" OR rest OR break OR shade OR siesta)) AND (TITLE:(worker OR labour OR labor OR farmer OR outdoor) OR ABSTRACT:(worker OR labour OR labor OR farmer OR outdoor)) AND (Indonesia OR Philippines OR Vietnam OR \"Viet Nam\" OR Thailand OR Cambodia OR Laos OR Myanmar OR Malaysia OR Singapore OR Brunei OR \"Timor-Leste\") AND FIRST_PDATE:[2026-11-28 TO 2026-12-04]",
+     "filters": "first publication from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "work",
+     "region": "Southeast Asia",
+     "platform": "Crossref REST (bibliographic match; metadata only)",
+     "query": "heat work traditional Southeast Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 9215,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.1515/9798880702510-009",
+       "title": "7. Integrating through Care Work: Filipino Immigrants as Caregivers in Japan",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "The Contours of Endearment"
+      },
+      {
+       "doi": "10.1515/9780271101767-015",
+       "title": "chapter 9 Christianity and Writing on the China– Southeast Asia Border",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Highland Christianity"
+      },
+      {
+       "doi": "10.1355/9789815306996-003",
+       "title": "Methane Mitigation: Fast-Tracking Agriculture Decarbonization in Southeast Asia",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Methane Mitigation"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100888",
+       "title": "Retraction notice to “Economic burden of suicide deaths in India (2019): a retrospective, cross-sectional study” [The Lancet Regional Health – Southeast Asia 2024; (29): 100477]",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9798880702510-003",
+       "title": "1. Memory, History, and Politics: The Dynamics of Japan–Southeast Asia Relations",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "The Contours of Endearment"
+      },
+      {
+       "doi": "10.1007/s43545-026-01993-6",
+       "title": "Online sex-work advertising on Backpage in Southeast Asia, 2013–2018: a retrospective analysis of posting, place, and price",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "SN Social Sciences"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100881",
+       "title": "South Asia's cardiometabolic burden: exposomal determinants of a health transition",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9780271101767-016",
+       "title": "chapter 10 Productions of Knowledge About Highland Christianity on China’s Southeast Asia Frontier: A Historical Review",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Highland Christianity"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100875",
+       "title": "Bhotekoshi flash flood in Nepal: healthcare on the frontline",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9798880702510-008",
+       "title": "6. Recentering Japanese Studies in the Multilingual Space of Southeast Asia",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "The Contours of Endearment"
+      }
+     ]
+    },
+    {
+     "family": "work",
+     "region": "Southeast Asia",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR \"thermal comfort\"[tiab] OR overheating[tiab] OR \"hot weather\"[tiab] OR heatwave[tiab]) AND (\"work hours\"[tiab] OR \"work timing\"[tiab] OR rest[tiab] OR break[tiab] OR shade[tiab] OR siesta[tiab]) AND (worker[tiab] OR labour[tiab] OR labor[tiab] OR farmer[tiab] OR outdoor[tiab]) AND (Indonesia OR Philippines OR Vietnam OR \"Viet Nam\" OR Thailand OR Cambodia OR Laos OR Myanmar OR Malaysia OR Singapore OR Brunei OR \"Timor-Leste\")) AND \"open access\"[filter]",
+     "filters": "publication date from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "work",
+     "region": "Southeast Asia",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat work traditional Southeast Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 46,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/fpsyg.2026.1841840",
+       "url": "https://doi.org/10.3389/fpsyg.2026.1841840",
+       "title": "How supportive human resource management enhances work performance: the mediating roles of work autonomy and thriving at work",
+       "year": 2026,
+       "journal": "Frontiers in Psychology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2043910",
+       "url": "https://doi.org/10.3389/fphys.2026.2043910",
+       "title": "Exercise in the heat among individuals with overweight or obesity: a scoping review of physiological responses, heat tolerance, and health outcomes",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmars.2026.1938996",
+       "url": "https://doi.org/10.3389/fmars.2026.1938996",
+       "title": "Seasonal abundance and spatial distribution of blacktip sharks in southeast Florida",
+       "year": 2026,
+       "journal": "Frontiers in Marine Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2022897",
+       "url": "https://doi.org/10.3389/fphys.2026.2022897",
+       "title": "Heat acclimation reprograms hepatic tryptophan metabolism to preserve glycemic control during exertional heat stroke: a potential role for ACMSD",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpsyg.2026.2040421",
+       "url": "https://doi.org/10.3389/fpsyg.2026.2040421",
+       "title": "Comparing hybrid and traditional piano instruction in online and face-to-face settings: effects on learner psychology, achievement, and persistence",
+       "year": 2026,
+       "journal": "Frontiers in Psychology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenvs.2026.1919488",
+       "url": "https://doi.org/10.3389/fenvs.2026.1919488",
+       "title": "Expert perspectives on the multifunctionality of traditional hedgerows: perceived benefits, constraints, and implications for conservation and ecological enhancement of Knicks",
+       "year": 2026,
+       "journal": "Frontiers in Environmental Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmed.2026.1950497",
+       "url": "https://doi.org/10.3389/fmed.2026.1950497",
+       "title": "From traditional to precise: advances in clinical application and laboratory medicine of sepsis biomarkers (2025–2026)",
+       "year": 2026,
+       "journal": "Frontiers in Medicine",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsurg.2026.1943085",
+       "url": "https://doi.org/10.3389/fsurg.2026.1943085",
+       "title": "Laparoscopic myomectomy using a fully enclosed protection device vs. traditional phased protection: an exploratory retrospective comparative study",
+       "year": 2026,
+       "journal": "Frontiers in Surgery",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmolb.2026.2034181",
+       "url": "https://doi.org/10.3389/fmolb.2026.2034181",
+       "title": "Characterization and hemostatic effect of carbon dots derived from Schizonepetae Spica Carbonisata processed by traditional stir-frying",
+       "year": 2026,
+       "journal": "Frontiers in Molecular Biosciences",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frfst.2026.1973137",
+       "url": "https://doi.org/10.3389/frfst.2026.1973137",
+       "title": "Understanding the engineering approach in formulation of shengule, a traditional Indian product using composite flour",
+       "year": 2026,
+       "journal": "Frontiers in Food Science and Technology",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "family": "care",
+     "region": "South Asia",
+     "platform": "Europe PMC REST (covers PubMed, PMC, preprints)",
+     "query": "(TITLE:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave) OR ABSTRACT:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave)) AND (TITLE:(sleep OR night OR pregnancy OR pregnant OR elderly OR \"older people\" OR child OR caregiving) OR ABSTRACT:(sleep OR night OR pregnancy OR pregnant OR elderly OR \"older people\" OR child OR caregiving)) AND (TITLE:(coping OR adaptation OR practice) OR ABSTRACT:(coping OR adaptation OR practice)) AND (India OR Pakistan OR Bangladesh OR Nepal OR Bhutan OR \"Sri Lanka\" OR Maldives OR Afghanistan) AND FIRST_PDATE:[2026-11-28 TO 2026-12-04]",
+     "filters": "first publication from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "care",
+     "region": "South Asia",
+     "platform": "Crossref REST (bibliographic match; metadata only)",
+     "query": "heat care traditional South Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 15303,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.1029/2026gl125548",
+       "title": "Anthropogenic Aerosols Modulate Pre‐Monsoon Extreme Heat in South Asia",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Geophysical Research Letters"
+      },
+      {
+       "doi": "10.1080/00856401.2026.2746304",
+       "title": "Waqf, Property and the Making of Women’s Authority in Colonial Malabar",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia: Journal of South Asian Studies"
+      },
+      {
+       "doi": "10.1080/00856401.2026.2751740",
+       "title": "Imperial Governance and the ‘Moralisation’ of Colonial Alliances: India, c. 1870–85",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia: Journal of South Asian Studies"
+      },
+      {
+       "doi": "10.1177/13915614261503655",
+       "title": "Role of Remittances in Promoting Gender Equality: The Experience of South Asian Countries",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia Economic Journal"
+      },
+      {
+       "doi": "10.1080/09584935.2026.2764093",
+       "title": "Pinpricks and pushback in Goa’s land politics",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Contemporary South Asia"
+      },
+      {
+       "doi": "10.61162/9781643366869-002",
+       "title": "Chapter One A Traditional Faith",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "New Christianity for the New South"
+      },
+      {
+       "doi": "10.1080/0967828x.2026.2769779",
+       "title": "The Malaysian armed forces: building a quasi-monoethnic military in a multi-ethnic country",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South East Asia Research"
+      },
+      {
+       "doi": "10.1093/9780197911570.003.0003",
+       "title": "Inclusiveness of Marginalized Communities in Local Governance",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Inclusive Governance and Marginalized Communities in South Asia"
+      },
+      {
+       "doi": "10.1016/j.wds.2026.100389",
+       "title": "Heat, water control and the limits of fertilizer: fixed-effects quantile evidence on cereal yields in South Asia",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "World Development Sustainability"
+      },
+      {
+       "doi": "10.21832/9781800418462-003",
+       "title": "1 English Language Education in South Asia: Possibilities and Prospects for Translingual Practices and Inclusivity and Equity",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Translingual Practices in English Language Education in South Asia"
+      }
+     ]
+    },
+    {
+     "family": "care",
+     "region": "South Asia",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR \"thermal comfort\"[tiab] OR overheating[tiab] OR \"hot weather\"[tiab] OR heatwave[tiab]) AND (sleep[tiab] OR night[tiab] OR pregnancy[tiab] OR pregnant[tiab] OR elderly[tiab] OR \"older people\"[tiab] OR child[tiab] OR caregiving[tiab]) AND (coping[tiab] OR adaptation[tiab] OR practice[tiab]) AND (India OR Pakistan OR Bangladesh OR Nepal OR Bhutan OR \"Sri Lanka\" OR Maldives OR Afghanistan)) AND \"open access\"[filter]",
+     "filters": "publication date from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "care",
+     "region": "South Asia",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat care traditional South Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 98,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/fpubh.2026.1981397",
+       "url": "https://doi.org/10.3389/fpubh.2026.1981397",
+       "title": "Inequalities in newborn care and their association with neonatal mortality in Eastern Europe and Central Asia",
+       "year": 2026,
+       "journal": "Frontiers in Public Health",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2043910",
+       "url": "https://doi.org/10.3389/fphys.2026.2043910",
+       "title": "Exercise in the heat among individuals with overweight or obesity: a scoping review of physiological responses, heat tolerance, and health outcomes",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2022897",
+       "url": "https://doi.org/10.3389/fphys.2026.2022897",
+       "title": "Heat acclimation reprograms hepatic tryptophan metabolism to preserve glycemic control during exertional heat stroke: a potential role for ACMSD",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpsyg.2026.2040421",
+       "url": "https://doi.org/10.3389/fpsyg.2026.2040421",
+       "title": "Comparing hybrid and traditional piano instruction in online and face-to-face settings: effects on learner psychology, achievement, and persistence",
+       "year": 2026,
+       "journal": "Frontiers in Psychology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenvs.2026.1919488",
+       "url": "https://doi.org/10.3389/fenvs.2026.1919488",
+       "title": "Expert perspectives on the multifunctionality of traditional hedgerows: perceived benefits, constraints, and implications for conservation and ecological enhancement of Knicks",
+       "year": 2026,
+       "journal": "Frontiers in Environmental Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmed.2026.1950497",
+       "url": "https://doi.org/10.3389/fmed.2026.1950497",
+       "title": "From traditional to precise: advances in clinical application and laboratory medicine of sepsis biomarkers (2025–2026)",
+       "year": 2026,
+       "journal": "Frontiers in Medicine",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsurg.2026.1943085",
+       "url": "https://doi.org/10.3389/fsurg.2026.1943085",
+       "title": "Laparoscopic myomectomy using a fully enclosed protection device vs. traditional phased protection: an exploratory retrospective comparative study",
+       "year": 2026,
+       "journal": "Frontiers in Surgery",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmolb.2026.2034181",
+       "url": "https://doi.org/10.3389/fmolb.2026.2034181",
+       "title": "Characterization and hemostatic effect of carbon dots derived from Schizonepetae Spica Carbonisata processed by traditional stir-frying",
+       "year": 2026,
+       "journal": "Frontiers in Molecular Biosciences",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frfst.2026.1973137",
+       "url": "https://doi.org/10.3389/frfst.2026.1973137",
+       "title": "Understanding the engineering approach in formulation of shengule, a traditional Indian product using composite flour",
+       "year": 2026,
+       "journal": "Frontiers in Food Science and Technology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphar.2026.1964502",
+       "url": "https://doi.org/10.3389/fphar.2026.1964502",
+       "title": "Traditional Chinese medicine for wound healing: bioactive metabolites, molecular mechanisms and translational topical formulations",
+       "year": 2026,
+       "journal": "Frontiers in Pharmacology",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "family": "care",
+     "region": "Southeast Asia",
+     "platform": "Europe PMC REST (covers PubMed, PMC, preprints)",
+     "query": "(TITLE:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave) OR ABSTRACT:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave)) AND (TITLE:(sleep OR night OR pregnancy OR pregnant OR elderly OR \"older people\" OR child OR caregiving) OR ABSTRACT:(sleep OR night OR pregnancy OR pregnant OR elderly OR \"older people\" OR child OR caregiving)) AND (TITLE:(coping OR adaptation OR practice) OR ABSTRACT:(coping OR adaptation OR practice)) AND (Indonesia OR Philippines OR Vietnam OR \"Viet Nam\" OR Thailand OR Cambodia OR Laos OR Myanmar OR Malaysia OR Singapore OR Brunei OR \"Timor-Leste\") AND FIRST_PDATE:[2026-11-28 TO 2026-12-04]",
+     "filters": "first publication from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "care",
+     "region": "Southeast Asia",
+     "platform": "Crossref REST (bibliographic match; metadata only)",
+     "query": "heat care traditional Southeast Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 12908,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.1515/9780271101767-015",
+       "title": "chapter 9 Christianity and Writing on the China– Southeast Asia Border",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Highland Christianity"
+      },
+      {
+       "doi": "10.1355/9789815306996-003",
+       "title": "Methane Mitigation: Fast-Tracking Agriculture Decarbonization in Southeast Asia",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Methane Mitigation"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100888",
+       "title": "Retraction notice to “Economic burden of suicide deaths in India (2019): a retrospective, cross-sectional study” [The Lancet Regional Health – Southeast Asia 2024; (29): 100477]",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9798880702510-003",
+       "title": "1. Memory, History, and Politics: The Dynamics of Japan–Southeast Asia Relations",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "The Contours of Endearment"
+      },
+      {
+       "doi": "10.1515/9798880702510-009",
+       "title": "7. Integrating through Care Work: Filipino Immigrants as Caregivers in Japan",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "The Contours of Endearment"
+      },
+      {
+       "doi": "10.1515/9780271101767-016",
+       "title": "chapter 10 Productions of Knowledge About Highland Christianity on China’s Southeast Asia Frontier: A Historical Review",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Highland Christianity"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100881",
+       "title": "South Asia's cardiometabolic burden: exposomal determinants of a health transition",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100875",
+       "title": "Bhotekoshi flash flood in Nepal: healthcare on the frontline",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9798880702510-008",
+       "title": "6. Recentering Japanese Studies in the Multilingual Space of Southeast Asia",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "The Contours of Endearment"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100896",
+       "title": "DNA identification after the 2026 Nepal floods: from emergency response to forensic preparedness",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      }
+     ]
+    },
+    {
+     "family": "care",
+     "region": "Southeast Asia",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR \"thermal comfort\"[tiab] OR overheating[tiab] OR \"hot weather\"[tiab] OR heatwave[tiab]) AND (sleep[tiab] OR night[tiab] OR pregnancy[tiab] OR pregnant[tiab] OR elderly[tiab] OR \"older people\"[tiab] OR child[tiab] OR caregiving[tiab]) AND (coping[tiab] OR adaptation[tiab] OR practice[tiab]) AND (Indonesia OR Philippines OR Vietnam OR \"Viet Nam\" OR Thailand OR Cambodia OR Laos OR Myanmar OR Malaysia OR Singapore OR Brunei OR \"Timor-Leste\")) AND \"open access\"[filter]",
+     "filters": "publication date from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "care",
+     "region": "Southeast Asia",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat care traditional Southeast Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 85,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/fpubh.2026.1981397",
+       "url": "https://doi.org/10.3389/fpubh.2026.1981397",
+       "title": "Inequalities in newborn care and their association with neonatal mortality in Eastern Europe and Central Asia",
+       "year": 2026,
+       "journal": "Frontiers in Public Health",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2043910",
+       "url": "https://doi.org/10.3389/fphys.2026.2043910",
+       "title": "Exercise in the heat among individuals with overweight or obesity: a scoping review of physiological responses, heat tolerance, and health outcomes",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmars.2026.1938996",
+       "url": "https://doi.org/10.3389/fmars.2026.1938996",
+       "title": "Seasonal abundance and spatial distribution of blacktip sharks in southeast Florida",
+       "year": 2026,
+       "journal": "Frontiers in Marine Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2022897",
+       "url": "https://doi.org/10.3389/fphys.2026.2022897",
+       "title": "Heat acclimation reprograms hepatic tryptophan metabolism to preserve glycemic control during exertional heat stroke: a potential role for ACMSD",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpsyg.2026.2040421",
+       "url": "https://doi.org/10.3389/fpsyg.2026.2040421",
+       "title": "Comparing hybrid and traditional piano instruction in online and face-to-face settings: effects on learner psychology, achievement, and persistence",
+       "year": 2026,
+       "journal": "Frontiers in Psychology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenvs.2026.1919488",
+       "url": "https://doi.org/10.3389/fenvs.2026.1919488",
+       "title": "Expert perspectives on the multifunctionality of traditional hedgerows: perceived benefits, constraints, and implications for conservation and ecological enhancement of Knicks",
+       "year": 2026,
+       "journal": "Frontiers in Environmental Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmed.2026.1950497",
+       "url": "https://doi.org/10.3389/fmed.2026.1950497",
+       "title": "From traditional to precise: advances in clinical application and laboratory medicine of sepsis biomarkers (2025–2026)",
+       "year": 2026,
+       "journal": "Frontiers in Medicine",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsurg.2026.1943085",
+       "url": "https://doi.org/10.3389/fsurg.2026.1943085",
+       "title": "Laparoscopic myomectomy using a fully enclosed protection device vs. traditional phased protection: an exploratory retrospective comparative study",
+       "year": 2026,
+       "journal": "Frontiers in Surgery",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmolb.2026.2034181",
+       "url": "https://doi.org/10.3389/fmolb.2026.2034181",
+       "title": "Characterization and hemostatic effect of carbon dots derived from Schizonepetae Spica Carbonisata processed by traditional stir-frying",
+       "year": 2026,
+       "journal": "Frontiers in Molecular Biosciences",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frfst.2026.1973137",
+       "url": "https://doi.org/10.3389/frfst.2026.1973137",
+       "title": "Understanding the engineering approach in formulation of shengule, a traditional Indian product using composite flour",
+       "year": 2026,
+       "journal": "Frontiers in Food Science and Technology",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "family": "neighbourhood",
+     "region": "South Asia",
+     "platform": "Europe PMC REST (covers PubMed, PMC, preprints)",
+     "query": "(TITLE:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave) OR ABSTRACT:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave)) AND (TITLE:(street OR neighbourhood OR neighborhood OR \"public space\" OR tree OR shade OR \"water kiosk\") OR ABSTRACT:(street OR neighbourhood OR neighborhood OR \"public space\" OR tree OR shade OR \"water kiosk\")) AND (TITLE:(traditional OR community OR local) OR ABSTRACT:(traditional OR community OR local)) AND (India OR Pakistan OR Bangladesh OR Nepal OR Bhutan OR \"Sri Lanka\" OR Maldives OR Afghanistan) AND FIRST_PDATE:[2026-11-28 TO 2026-12-04]",
+     "filters": "first publication from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "neighbourhood",
+     "region": "South Asia",
+     "platform": "Crossref REST (bibliographic match; metadata only)",
+     "query": "heat neighbourhood traditional South Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 9404,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.1016/j.ara.2026.100759",
+       "title": "Pots in transition: new perspectives on ceramic research in Central Asia and its neighbourhood. Introduction to the special issue",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Archaeological Research in Asia"
+      },
+      {
+       "doi": "10.1029/2026gl125548",
+       "title": "Anthropogenic Aerosols Modulate Pre‐Monsoon Extreme Heat in South Asia",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Geophysical Research Letters"
+      },
+      {
+       "doi": "10.1080/00856401.2026.2746304",
+       "title": "Waqf, Property and the Making of Women’s Authority in Colonial Malabar",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia: Journal of South Asian Studies"
+      },
+      {
+       "doi": "10.1080/00856401.2026.2751740",
+       "title": "Imperial Governance and the ‘Moralisation’ of Colonial Alliances: India, c. 1870–85",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia: Journal of South Asian Studies"
+      },
+      {
+       "doi": "10.1016/j.ymgna.2026.100025",
+       "title": "Frailty and neighbourhood walkability among adults aged 75 years and older in a medium-sized Japanese city: A cross-sectional study,",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Geriatric Nursing: Asia"
+      },
+      {
+       "doi": "10.1177/13915614261503655",
+       "title": "Role of Remittances in Promoting Gender Equality: The Experience of South Asian Countries",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia Economic Journal"
+      },
+      {
+       "doi": "10.1080/09584935.2026.2764093",
+       "title": "Pinpricks and pushback in Goa’s land politics",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Contemporary South Asia"
+      },
+      {
+       "doi": "10.61162/9781643366869-002",
+       "title": "Chapter One A Traditional Faith",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "New Christianity for the New South"
+      },
+      {
+       "doi": "10.1080/0967828x.2026.2769779",
+       "title": "The Malaysian armed forces: building a quasi-monoethnic military in a multi-ethnic country",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South East Asia Research"
+      },
+      {
+       "doi": "10.1093/9780197911570.003.0003",
+       "title": "Inclusiveness of Marginalized Communities in Local Governance",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Inclusive Governance and Marginalized Communities in South Asia"
+      }
+     ]
+    },
+    {
+     "family": "neighbourhood",
+     "region": "South Asia",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR \"thermal comfort\"[tiab] OR overheating[tiab] OR \"hot weather\"[tiab] OR heatwave[tiab]) AND (street[tiab] OR neighbourhood[tiab] OR neighborhood[tiab] OR \"public space\"[tiab] OR tree[tiab] OR shade[tiab] OR \"water kiosk\"[tiab]) AND (traditional[tiab] OR community[tiab] OR local[tiab]) AND (India OR Pakistan OR Bangladesh OR Nepal OR Bhutan OR \"Sri Lanka\" OR Maldives OR Afghanistan)) AND \"open access\"[filter]",
+     "filters": "publication date from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "neighbourhood",
+     "region": "South Asia",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat neighbourhood traditional South Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 42,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/fphys.2026.2043910",
+       "url": "https://doi.org/10.3389/fphys.2026.2043910",
+       "title": "Exercise in the heat among individuals with overweight or obesity: a scoping review of physiological responses, heat tolerance, and health outcomes",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2022897",
+       "url": "https://doi.org/10.3389/fphys.2026.2022897",
+       "title": "Heat acclimation reprograms hepatic tryptophan metabolism to preserve glycemic control during exertional heat stroke: a potential role for ACMSD",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpsyg.2026.2040421",
+       "url": "https://doi.org/10.3389/fpsyg.2026.2040421",
+       "title": "Comparing hybrid and traditional piano instruction in online and face-to-face settings: effects on learner psychology, achievement, and persistence",
+       "year": 2026,
+       "journal": "Frontiers in Psychology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenvs.2026.1919488",
+       "url": "https://doi.org/10.3389/fenvs.2026.1919488",
+       "title": "Expert perspectives on the multifunctionality of traditional hedgerows: perceived benefits, constraints, and implications for conservation and ecological enhancement of Knicks",
+       "year": 2026,
+       "journal": "Frontiers in Environmental Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmed.2026.1950497",
+       "url": "https://doi.org/10.3389/fmed.2026.1950497",
+       "title": "From traditional to precise: advances in clinical application and laboratory medicine of sepsis biomarkers (2025–2026)",
+       "year": 2026,
+       "journal": "Frontiers in Medicine",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsurg.2026.1943085",
+       "url": "https://doi.org/10.3389/fsurg.2026.1943085",
+       "title": "Laparoscopic myomectomy using a fully enclosed protection device vs. traditional phased protection: an exploratory retrospective comparative study",
+       "year": 2026,
+       "journal": "Frontiers in Surgery",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmolb.2026.2034181",
+       "url": "https://doi.org/10.3389/fmolb.2026.2034181",
+       "title": "Characterization and hemostatic effect of carbon dots derived from Schizonepetae Spica Carbonisata processed by traditional stir-frying",
+       "year": 2026,
+       "journal": "Frontiers in Molecular Biosciences",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frfst.2026.1973137",
+       "url": "https://doi.org/10.3389/frfst.2026.1973137",
+       "title": "Understanding the engineering approach in formulation of shengule, a traditional Indian product using composite flour",
+       "year": 2026,
+       "journal": "Frontiers in Food Science and Technology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphar.2026.1964502",
+       "url": "https://doi.org/10.3389/fphar.2026.1964502",
+       "title": "Traditional Chinese medicine for wound healing: bioactive metabolites, molecular mechanisms and translational topical formulations",
+       "year": 2026,
+       "journal": "Frontiers in Pharmacology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpsyt.2026.2006747",
+       "url": "https://doi.org/10.3389/fpsyt.2026.2006747",
+       "title": "Artificial intelligence-assisted tools versus traditional clinical psychiatric assessment in suicide risk prediction: a systematic review and meta-analysis",
+       "year": 2026,
+       "journal": "Frontiers in Psychiatry",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "family": "neighbourhood",
+     "region": "Southeast Asia",
+     "platform": "Europe PMC REST (covers PubMed, PMC, preprints)",
+     "query": "(TITLE:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave) OR ABSTRACT:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave)) AND (TITLE:(street OR neighbourhood OR neighborhood OR \"public space\" OR tree OR shade OR \"water kiosk\") OR ABSTRACT:(street OR neighbourhood OR neighborhood OR \"public space\" OR tree OR shade OR \"water kiosk\")) AND (TITLE:(traditional OR community OR local) OR ABSTRACT:(traditional OR community OR local)) AND (Indonesia OR Philippines OR Vietnam OR \"Viet Nam\" OR Thailand OR Cambodia OR Laos OR Myanmar OR Malaysia OR Singapore OR Brunei OR \"Timor-Leste\") AND FIRST_PDATE:[2026-11-28 TO 2026-12-04]",
+     "filters": "first publication from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "neighbourhood",
+     "region": "Southeast Asia",
+     "platform": "Crossref REST (bibliographic match; metadata only)",
+     "query": "heat neighbourhood traditional Southeast Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 6955,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.1515/9780271101767-015",
+       "title": "chapter 9 Christianity and Writing on the China– Southeast Asia Border",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Highland Christianity"
+      },
+      {
+       "doi": "10.1355/9789815306996-003",
+       "title": "Methane Mitigation: Fast-Tracking Agriculture Decarbonization in Southeast Asia",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Methane Mitigation"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100888",
+       "title": "Retraction notice to “Economic burden of suicide deaths in India (2019): a retrospective, cross-sectional study” [The Lancet Regional Health – Southeast Asia 2024; (29): 100477]",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9798880702510-003",
+       "title": "1. Memory, History, and Politics: The Dynamics of Japan–Southeast Asia Relations",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "The Contours of Endearment"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100881",
+       "title": "South Asia's cardiometabolic burden: exposomal determinants of a health transition",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9780271101767-016",
+       "title": "chapter 10 Productions of Knowledge About Highland Christianity on China’s Southeast Asia Frontier: A Historical Review",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Highland Christianity"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100875",
+       "title": "Bhotekoshi flash flood in Nepal: healthcare on the frontline",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9798880702510-008",
+       "title": "6. Recentering Japanese Studies in the Multilingual Space of Southeast Asia",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "The Contours of Endearment"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100896",
+       "title": "DNA identification after the 2026 Nepal floods: from emergency response to forensic preparedness",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.62436/a-1765187152414",
+       "title": "LegalOne Blue Ribbon 15: Intellectual Property (Southeast Asia 2025)",
+       "year": 2026,
+       "type": "report",
+       "journal": ""
+      }
+     ]
+    },
+    {
+     "family": "neighbourhood",
+     "region": "Southeast Asia",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR \"thermal comfort\"[tiab] OR overheating[tiab] OR \"hot weather\"[tiab] OR heatwave[tiab]) AND (street[tiab] OR neighbourhood[tiab] OR neighborhood[tiab] OR \"public space\"[tiab] OR tree[tiab] OR shade[tiab] OR \"water kiosk\"[tiab]) AND (traditional[tiab] OR community[tiab] OR local[tiab]) AND (Indonesia OR Philippines OR Vietnam OR \"Viet Nam\" OR Thailand OR Cambodia OR Laos OR Myanmar OR Malaysia OR Singapore OR Brunei OR \"Timor-Leste\")) AND \"open access\"[filter]",
+     "filters": "publication date from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "neighbourhood",
+     "region": "Southeast Asia",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat neighbourhood traditional Southeast Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 29,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/fphys.2026.2043910",
+       "url": "https://doi.org/10.3389/fphys.2026.2043910",
+       "title": "Exercise in the heat among individuals with overweight or obesity: a scoping review of physiological responses, heat tolerance, and health outcomes",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmars.2026.1938996",
+       "url": "https://doi.org/10.3389/fmars.2026.1938996",
+       "title": "Seasonal abundance and spatial distribution of blacktip sharks in southeast Florida",
+       "year": 2026,
+       "journal": "Frontiers in Marine Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2022897",
+       "url": "https://doi.org/10.3389/fphys.2026.2022897",
+       "title": "Heat acclimation reprograms hepatic tryptophan metabolism to preserve glycemic control during exertional heat stroke: a potential role for ACMSD",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpsyg.2026.2040421",
+       "url": "https://doi.org/10.3389/fpsyg.2026.2040421",
+       "title": "Comparing hybrid and traditional piano instruction in online and face-to-face settings: effects on learner psychology, achievement, and persistence",
+       "year": 2026,
+       "journal": "Frontiers in Psychology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenvs.2026.1919488",
+       "url": "https://doi.org/10.3389/fenvs.2026.1919488",
+       "title": "Expert perspectives on the multifunctionality of traditional hedgerows: perceived benefits, constraints, and implications for conservation and ecological enhancement of Knicks",
+       "year": 2026,
+       "journal": "Frontiers in Environmental Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmed.2026.1950497",
+       "url": "https://doi.org/10.3389/fmed.2026.1950497",
+       "title": "From traditional to precise: advances in clinical application and laboratory medicine of sepsis biomarkers (2025–2026)",
+       "year": 2026,
+       "journal": "Frontiers in Medicine",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsurg.2026.1943085",
+       "url": "https://doi.org/10.3389/fsurg.2026.1943085",
+       "title": "Laparoscopic myomectomy using a fully enclosed protection device vs. traditional phased protection: an exploratory retrospective comparative study",
+       "year": 2026,
+       "journal": "Frontiers in Surgery",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmolb.2026.2034181",
+       "url": "https://doi.org/10.3389/fmolb.2026.2034181",
+       "title": "Characterization and hemostatic effect of carbon dots derived from Schizonepetae Spica Carbonisata processed by traditional stir-frying",
+       "year": 2026,
+       "journal": "Frontiers in Molecular Biosciences",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frfst.2026.1973137",
+       "url": "https://doi.org/10.3389/frfst.2026.1973137",
+       "title": "Understanding the engineering approach in formulation of shengule, a traditional Indian product using composite flour",
+       "year": 2026,
+       "journal": "Frontiers in Food Science and Technology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphar.2026.1964502",
+       "url": "https://doi.org/10.3389/fphar.2026.1964502",
+       "title": "Traditional Chinese medicine for wound healing: bioactive metabolites, molecular mechanisms and translational topical formulations",
+       "year": 2026,
+       "journal": "Frontiers in Pharmacology",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "family": "agriculture",
+     "region": "South Asia",
+     "platform": "Europe PMC REST (covers PubMed, PMC, preprints)",
+     "query": "(TITLE:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave) OR ABSTRACT:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave)) AND (TITLE:(livestock OR cattle OR crop OR farmer OR agriculture) OR ABSTRACT:(livestock OR cattle OR crop OR farmer OR agriculture)) AND (TITLE:(traditional OR indigenous OR local) OR ABSTRACT:(traditional OR indigenous OR local)) AND (TITLE:(coping OR adaptation) OR ABSTRACT:(coping OR adaptation)) AND (India OR Pakistan OR Bangladesh OR Nepal OR Bhutan OR \"Sri Lanka\" OR Maldives OR Afghanistan) AND FIRST_PDATE:[2026-11-28 TO 2026-12-04]",
+     "filters": "first publication from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "agriculture",
+     "region": "South Asia",
+     "platform": "Crossref REST (bibliographic match; metadata only)",
+     "query": "heat agriculture traditional South Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 10989,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.4038/sljfa.v12i2.144",
+       "title": "&lt;p&gt;Ecosystem-Based Climate-Smart Agriculture in Sri Lanka: A Review with Comparative Evidence from South and South East Asia&lt;/p&gt;",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Sri Lanka Journal of Food and Agriculture"
+      },
+      {
+       "doi": "10.1355/9789815306996-003",
+       "title": "Methane Mitigation: Fast-Tracking Agriculture Decarbonization in Southeast Asia",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Methane Mitigation"
+      },
+      {
+       "doi": "10.1029/2026gl125548",
+       "title": "Anthropogenic Aerosols Modulate Pre‐Monsoon Extreme Heat in South Asia",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Geophysical Research Letters"
+      },
+      {
+       "doi": "10.1080/00856401.2026.2746304",
+       "title": "Waqf, Property and the Making of Women’s Authority in Colonial Malabar",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia: Journal of South Asian Studies"
+      },
+      {
+       "doi": "10.1080/00856401.2026.2751740",
+       "title": "Imperial Governance and the ‘Moralisation’ of Colonial Alliances: India, c. 1870–85",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia: Journal of South Asian Studies"
+      },
+      {
+       "doi": "10.1177/13915614261503655",
+       "title": "Role of Remittances in Promoting Gender Equality: The Experience of South Asian Countries",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia Economic Journal"
+      },
+      {
+       "doi": "10.1080/09584935.2026.2764093",
+       "title": "Pinpricks and pushback in Goa’s land politics",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Contemporary South Asia"
+      },
+      {
+       "doi": "10.1355/9789815306996-001",
+       "title": "FOREWORD",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Methane Mitigation"
+      },
+      {
+       "doi": "10.1355/9789815306996-fm",
+       "title": "Frontmatter",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Methane Mitigation"
+      },
+      {
+       "doi": "10.61162/9781643366869-002",
+       "title": "Chapter One A Traditional Faith",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "New Christianity for the New South"
+      }
+     ]
+    },
+    {
+     "family": "agriculture",
+     "region": "South Asia",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR \"thermal comfort\"[tiab] OR overheating[tiab] OR \"hot weather\"[tiab] OR heatwave[tiab]) AND (livestock[tiab] OR cattle[tiab] OR crop[tiab] OR farmer[tiab] OR agriculture[tiab]) AND (traditional[tiab] OR indigenous[tiab] OR local[tiab]) AND (coping[tiab] OR adaptation[tiab]) AND (India OR Pakistan OR Bangladesh OR Nepal OR Bhutan OR \"Sri Lanka\" OR Maldives OR Afghanistan)) AND \"open access\"[filter]",
+     "filters": "publication date from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "agriculture",
+     "region": "South Asia",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat agriculture traditional South Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 46,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/frevc.2026.1993907",
+       "url": "https://doi.org/10.3389/frevc.2026.1993907",
+       "title": "Socio-economic factors associated with practice selection and adoption intensity among smallholder climate-smart agriculture adopters in Ekurhuleni and Lesedi, South Africa",
+       "year": 2026,
+       "journal": "Frontiers in Environmental Economics",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2043910",
+       "url": "https://doi.org/10.3389/fphys.2026.2043910",
+       "title": "Exercise in the heat among individuals with overweight or obesity: a scoping review of physiological responses, heat tolerance, and health outcomes",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2022897",
+       "url": "https://doi.org/10.3389/fphys.2026.2022897",
+       "title": "Heat acclimation reprograms hepatic tryptophan metabolism to preserve glycemic control during exertional heat stroke: a potential role for ACMSD",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpsyg.2026.2040421",
+       "url": "https://doi.org/10.3389/fpsyg.2026.2040421",
+       "title": "Comparing hybrid and traditional piano instruction in online and face-to-face settings: effects on learner psychology, achievement, and persistence",
+       "year": 2026,
+       "journal": "Frontiers in Psychology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenvs.2026.1919488",
+       "url": "https://doi.org/10.3389/fenvs.2026.1919488",
+       "title": "Expert perspectives on the multifunctionality of traditional hedgerows: perceived benefits, constraints, and implications for conservation and ecological enhancement of Knicks",
+       "year": 2026,
+       "journal": "Frontiers in Environmental Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmed.2026.1950497",
+       "url": "https://doi.org/10.3389/fmed.2026.1950497",
+       "title": "From traditional to precise: advances in clinical application and laboratory medicine of sepsis biomarkers (2025–2026)",
+       "year": 2026,
+       "journal": "Frontiers in Medicine",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsurg.2026.1943085",
+       "url": "https://doi.org/10.3389/fsurg.2026.1943085",
+       "title": "Laparoscopic myomectomy using a fully enclosed protection device vs. traditional phased protection: an exploratory retrospective comparative study",
+       "year": 2026,
+       "journal": "Frontiers in Surgery",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmolb.2026.2034181",
+       "url": "https://doi.org/10.3389/fmolb.2026.2034181",
+       "title": "Characterization and hemostatic effect of carbon dots derived from Schizonepetae Spica Carbonisata processed by traditional stir-frying",
+       "year": 2026,
+       "journal": "Frontiers in Molecular Biosciences",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frfst.2026.1973137",
+       "url": "https://doi.org/10.3389/frfst.2026.1973137",
+       "title": "Understanding the engineering approach in formulation of shengule, a traditional Indian product using composite flour",
+       "year": 2026,
+       "journal": "Frontiers in Food Science and Technology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphar.2026.1964502",
+       "url": "https://doi.org/10.3389/fphar.2026.1964502",
+       "title": "Traditional Chinese medicine for wound healing: bioactive metabolites, molecular mechanisms and translational topical formulations",
+       "year": 2026,
+       "journal": "Frontiers in Pharmacology",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "family": "agriculture",
+     "region": "Southeast Asia",
+     "platform": "Europe PMC REST (covers PubMed, PMC, preprints)",
+     "query": "(TITLE:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave) OR ABSTRACT:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave)) AND (TITLE:(livestock OR cattle OR crop OR farmer OR agriculture) OR ABSTRACT:(livestock OR cattle OR crop OR farmer OR agriculture)) AND (TITLE:(traditional OR indigenous OR local) OR ABSTRACT:(traditional OR indigenous OR local)) AND (TITLE:(coping OR adaptation) OR ABSTRACT:(coping OR adaptation)) AND (Indonesia OR Philippines OR Vietnam OR \"Viet Nam\" OR Thailand OR Cambodia OR Laos OR Myanmar OR Malaysia OR Singapore OR Brunei OR \"Timor-Leste\") AND FIRST_PDATE:[2026-11-28 TO 2026-12-04]",
+     "filters": "first publication from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "agriculture",
+     "region": "Southeast Asia",
+     "platform": "Crossref REST (bibliographic match; metadata only)",
+     "query": "heat agriculture traditional Southeast Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 8553,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.1355/9789815306996-003",
+       "title": "Methane Mitigation: Fast-Tracking Agriculture Decarbonization in Southeast Asia",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Methane Mitigation"
+      },
+      {
+       "doi": "10.1355/9789815306996-001",
+       "title": "FOREWORD",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Methane Mitigation"
+      },
+      {
+       "doi": "10.1355/9789815306996-fm",
+       "title": "Frontmatter",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Methane Mitigation"
+      },
+      {
+       "doi": "10.1355/9789815306996-002",
+       "title": "Executive Summary",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Methane Mitigation"
+      },
+      {
+       "doi": "10.37801/ajad2026.23.2.b2",
+       "title": "BOOK REVIEW | Rice Politics in Southeast Asia Legacies of the Green Revolution",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Asian Journal of Agriculture and Development"
+      },
+      {
+       "doi": "10.1515/9780271101767-015",
+       "title": "chapter 9 Christianity and Writing on the China– Southeast Asia Border",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Highland Christianity"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100888",
+       "title": "Retraction notice to “Economic burden of suicide deaths in India (2019): a retrospective, cross-sectional study” [The Lancet Regional Health – Southeast Asia 2024; (29): 100477]",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9798880702510-003",
+       "title": "1. Memory, History, and Politics: The Dynamics of Japan–Southeast Asia Relations",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "The Contours of Endearment"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100881",
+       "title": "South Asia's cardiometabolic burden: exposomal determinants of a health transition",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9780271101767-016",
+       "title": "chapter 10 Productions of Knowledge About Highland Christianity on China’s Southeast Asia Frontier: A Historical Review",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Highland Christianity"
+      }
+     ]
+    },
+    {
+     "family": "agriculture",
+     "region": "Southeast Asia",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR \"thermal comfort\"[tiab] OR overheating[tiab] OR \"hot weather\"[tiab] OR heatwave[tiab]) AND (livestock[tiab] OR cattle[tiab] OR crop[tiab] OR farmer[tiab] OR agriculture[tiab]) AND (traditional[tiab] OR indigenous[tiab] OR local[tiab]) AND (coping[tiab] OR adaptation[tiab]) AND (Indonesia OR Philippines OR Vietnam OR \"Viet Nam\" OR Thailand OR Cambodia OR Laos OR Myanmar OR Malaysia OR Singapore OR Brunei OR \"Timor-Leste\")) AND \"open access\"[filter]",
+     "filters": "publication date from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "agriculture",
+     "region": "Southeast Asia",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat agriculture traditional Southeast Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 34,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/fphys.2026.2043910",
+       "url": "https://doi.org/10.3389/fphys.2026.2043910",
+       "title": "Exercise in the heat among individuals with overweight or obesity: a scoping review of physiological responses, heat tolerance, and health outcomes",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmars.2026.1938996",
+       "url": "https://doi.org/10.3389/fmars.2026.1938996",
+       "title": "Seasonal abundance and spatial distribution of blacktip sharks in southeast Florida",
+       "year": 2026,
+       "journal": "Frontiers in Marine Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2022897",
+       "url": "https://doi.org/10.3389/fphys.2026.2022897",
+       "title": "Heat acclimation reprograms hepatic tryptophan metabolism to preserve glycemic control during exertional heat stroke: a potential role for ACMSD",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpsyg.2026.2040421",
+       "url": "https://doi.org/10.3389/fpsyg.2026.2040421",
+       "title": "Comparing hybrid and traditional piano instruction in online and face-to-face settings: effects on learner psychology, achievement, and persistence",
+       "year": 2026,
+       "journal": "Frontiers in Psychology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenvs.2026.1919488",
+       "url": "https://doi.org/10.3389/fenvs.2026.1919488",
+       "title": "Expert perspectives on the multifunctionality of traditional hedgerows: perceived benefits, constraints, and implications for conservation and ecological enhancement of Knicks",
+       "year": 2026,
+       "journal": "Frontiers in Environmental Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmed.2026.1950497",
+       "url": "https://doi.org/10.3389/fmed.2026.1950497",
+       "title": "From traditional to precise: advances in clinical application and laboratory medicine of sepsis biomarkers (2025–2026)",
+       "year": 2026,
+       "journal": "Frontiers in Medicine",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsurg.2026.1943085",
+       "url": "https://doi.org/10.3389/fsurg.2026.1943085",
+       "title": "Laparoscopic myomectomy using a fully enclosed protection device vs. traditional phased protection: an exploratory retrospective comparative study",
+       "year": 2026,
+       "journal": "Frontiers in Surgery",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmolb.2026.2034181",
+       "url": "https://doi.org/10.3389/fmolb.2026.2034181",
+       "title": "Characterization and hemostatic effect of carbon dots derived from Schizonepetae Spica Carbonisata processed by traditional stir-frying",
+       "year": 2026,
+       "journal": "Frontiers in Molecular Biosciences",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/frfst.2026.1973137",
+       "url": "https://doi.org/10.3389/frfst.2026.1973137",
+       "title": "Understanding the engineering approach in formulation of shengule, a traditional Indian product using composite flour",
+       "year": 2026,
+       "journal": "Frontiers in Food Science and Technology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphar.2026.1964502",
+       "url": "https://doi.org/10.3389/fphar.2026.1964502",
+       "title": "Traditional Chinese medicine for wound healing: bioactive metabolites, molecular mechanisms and translational topical formulations",
+       "year": 2026,
+       "journal": "Frontiers in Pharmacology",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "family": "coping",
+     "region": "South Asia",
+     "platform": "Europe PMC REST (covers PubMed, PMC, preprints)",
+     "query": "(TITLE:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave) OR ABSTRACT:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave)) AND (TITLE:(\"coping strategies\" OR \"adaptation strategies\" OR \"adaptive practices\" OR \"local practices\") OR ABSTRACT:(\"coping strategies\" OR \"adaptation strategies\" OR \"adaptive practices\" OR \"local practices\")) AND (TITLE:(community OR household OR rural OR urban) OR ABSTRACT:(community OR household OR rural OR urban)) AND (India OR Pakistan OR Bangladesh OR Nepal OR Bhutan OR \"Sri Lanka\" OR Maldives OR Afghanistan) AND FIRST_PDATE:[2026-11-28 TO 2026-12-04]",
+     "filters": "first publication from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "coping",
+     "region": "South Asia",
+     "platform": "Crossref REST (bibliographic match; metadata only)",
+     "query": "heat coping traditional South Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 9572,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.1029/2026gl125548",
+       "title": "Anthropogenic Aerosols Modulate Pre‐Monsoon Extreme Heat in South Asia",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Geophysical Research Letters"
+      },
+      {
+       "doi": "10.1080/00856401.2026.2746304",
+       "title": "Waqf, Property and the Making of Women’s Authority in Colonial Malabar",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia: Journal of South Asian Studies"
+      },
+      {
+       "doi": "10.1080/00856401.2026.2751740",
+       "title": "Imperial Governance and the ‘Moralisation’ of Colonial Alliances: India, c. 1870–85",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia: Journal of South Asian Studies"
+      },
+      {
+       "doi": "10.1177/13915614261503655",
+       "title": "Role of Remittances in Promoting Gender Equality: The Experience of South Asian Countries",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South Asia Economic Journal"
+      },
+      {
+       "doi": "10.1080/09584935.2026.2764093",
+       "title": "Pinpricks and pushback in Goa’s land politics",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "Contemporary South Asia"
+      },
+      {
+       "doi": "10.51952/9781447378112.ch014",
+       "title": "Coping with heat in older age: a synthesis of health behavior change and coping models",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Aging and Climate Change"
+      },
+      {
+       "doi": "10.61162/9781643366869-002",
+       "title": "Chapter One A Traditional Faith",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "New Christianity for the New South"
+      },
+      {
+       "doi": "10.1080/0967828x.2026.2769779",
+       "title": "The Malaysian armed forces: building a quasi-monoethnic military in a multi-ethnic country",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "South East Asia Research"
+      },
+      {
+       "doi": "10.1093/9780197911570.003.0003",
+       "title": "Inclusiveness of Marginalized Communities in Local Governance",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Inclusive Governance and Marginalized Communities in South Asia"
+      },
+      {
+       "doi": "10.14361/9783839481158",
+       "title": "Coping with Temporariness",
+       "year": 2026,
+       "type": "monograph",
+       "journal": "Urban Studies"
+      }
+     ]
+    },
+    {
+     "family": "coping",
+     "region": "South Asia",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR \"thermal comfort\"[tiab] OR overheating[tiab] OR \"hot weather\"[tiab] OR heatwave[tiab]) AND (\"coping strategies\"[tiab] OR \"adaptation strategies\"[tiab] OR \"adaptive practices\"[tiab] OR \"local practices\"[tiab]) AND (community[tiab] OR household[tiab] OR rural[tiab] OR urban[tiab]) AND (India OR Pakistan OR Bangladesh OR Nepal OR Bhutan OR \"Sri Lanka\" OR Maldives OR Afghanistan)) AND \"open access\"[filter]",
+     "filters": "publication date from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "coping",
+     "region": "South Asia",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat coping traditional South Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 45,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/fphys.2026.2043910",
+       "url": "https://doi.org/10.3389/fphys.2026.2043910",
+       "title": "Exercise in the heat among individuals with overweight or obesity: a scoping review of physiological responses, heat tolerance, and health outcomes",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fspor.2026.1925784",
+       "url": "https://doi.org/10.3389/fspor.2026.1925784",
+       "title": "Coping strategies and sensory behaviors during warm-up and competition attempts by Masters weightlifters",
+       "year": 2026,
+       "journal": "Frontiers in Sports and Active Living",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fresc.2026.1948962",
+       "url": "https://doi.org/10.3389/fresc.2026.1948962",
+       "title": "Factors associated with PTSD symptom severity three months after discharge from rehabilitation following combat injury: the role of family-related trauma and coping flexibility",
+       "year": 2026,
+       "journal": "Frontiers in Rehabilitation Sciences",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2022897",
+       "url": "https://doi.org/10.3389/fphys.2026.2022897",
+       "title": "Heat acclimation reprograms hepatic tryptophan metabolism to preserve glycemic control during exertional heat stroke: a potential role for ACMSD",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpsyg.2026.2040421",
+       "url": "https://doi.org/10.3389/fpsyg.2026.2040421",
+       "title": "Comparing hybrid and traditional piano instruction in online and face-to-face settings: effects on learner psychology, achievement, and persistence",
+       "year": 2026,
+       "journal": "Frontiers in Psychology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenvs.2026.1919488",
+       "url": "https://doi.org/10.3389/fenvs.2026.1919488",
+       "title": "Expert perspectives on the multifunctionality of traditional hedgerows: perceived benefits, constraints, and implications for conservation and ecological enhancement of Knicks",
+       "year": 2026,
+       "journal": "Frontiers in Environmental Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/or.2026.1937944",
+       "url": "https://doi.org/10.3389/or.2026.1937944",
+       "title": "Effects of dyadic coping–oriented nursing interventions on quality of life and psychosocial outcomes in Chinese patients with neoplasms and their spouses: a systematic review and meta-analysis",
+       "year": 2026,
+       "journal": "Oncology Reviews",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmed.2026.1950497",
+       "url": "https://doi.org/10.3389/fmed.2026.1950497",
+       "title": "From traditional to precise: advances in clinical application and laboratory medicine of sepsis biomarkers (2025–2026)",
+       "year": 2026,
+       "journal": "Frontiers in Medicine",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsurg.2026.1943085",
+       "url": "https://doi.org/10.3389/fsurg.2026.1943085",
+       "title": "Laparoscopic myomectomy using a fully enclosed protection device vs. traditional phased protection: an exploratory retrospective comparative study",
+       "year": 2026,
+       "journal": "Frontiers in Surgery",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmolb.2026.2034181",
+       "url": "https://doi.org/10.3389/fmolb.2026.2034181",
+       "title": "Characterization and hemostatic effect of carbon dots derived from Schizonepetae Spica Carbonisata processed by traditional stir-frying",
+       "year": 2026,
+       "journal": "Frontiers in Molecular Biosciences",
+       "oa": true
+      }
+     ]
+    },
+    {
+     "family": "coping",
+     "region": "Southeast Asia",
+     "platform": "Europe PMC REST (covers PubMed, PMC, preprints)",
+     "query": "(TITLE:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave) OR ABSTRACT:(heat OR \"thermal comfort\" OR overheating OR \"hot weather\" OR heatwave)) AND (TITLE:(\"coping strategies\" OR \"adaptation strategies\" OR \"adaptive practices\" OR \"local practices\") OR ABSTRACT:(\"coping strategies\" OR \"adaptation strategies\" OR \"adaptive practices\" OR \"local practices\")) AND (TITLE:(community OR household OR rural OR urban) OR ABSTRACT:(community OR household OR rural OR urban)) AND (Indonesia OR Philippines OR Vietnam OR \"Viet Nam\" OR Thailand OR Cambodia OR Laos OR Myanmar OR Malaysia OR Singapore OR Brunei OR \"Timor-Leste\") AND FIRST_PDATE:[2026-11-28 TO 2026-12-04]",
+     "filters": "first publication from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "coping",
+     "region": "Southeast Asia",
+     "platform": "Crossref REST (bibliographic match; metadata only)",
+     "query": "heat coping traditional Southeast Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 7125,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.1515/9780271101767-015",
+       "title": "chapter 9 Christianity and Writing on the China– Southeast Asia Border",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Highland Christianity"
+      },
+      {
+       "doi": "10.1355/9789815306996-003",
+       "title": "Methane Mitigation: Fast-Tracking Agriculture Decarbonization in Southeast Asia",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Methane Mitigation"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100888",
+       "title": "Retraction notice to “Economic burden of suicide deaths in India (2019): a retrospective, cross-sectional study” [The Lancet Regional Health – Southeast Asia 2024; (29): 100477]",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9798880702510-003",
+       "title": "1. Memory, History, and Politics: The Dynamics of Japan–Southeast Asia Relations",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "The Contours of Endearment"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100881",
+       "title": "South Asia's cardiometabolic burden: exposomal determinants of a health transition",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9780271101767-016",
+       "title": "chapter 10 Productions of Knowledge About Highland Christianity on China’s Southeast Asia Frontier: A Historical Review",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "Highland Christianity"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100875",
+       "title": "Bhotekoshi flash flood in Nepal: healthcare on the frontline",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.1515/9798880702510-008",
+       "title": "6. Recentering Japanese Studies in the Multilingual Space of Southeast Asia",
+       "year": 2026,
+       "type": "book-chapter",
+       "journal": "The Contours of Endearment"
+      },
+      {
+       "doi": "10.1016/j.lansea.2026.100896",
+       "title": "DNA identification after the 2026 Nepal floods: from emergency response to forensic preparedness",
+       "year": 2026,
+       "type": "journal-article",
+       "journal": "The Lancet Regional Health - Southeast Asia"
+      },
+      {
+       "doi": "10.62436/a-1765187152414",
+       "title": "LegalOne Blue Ribbon 15: Intellectual Property (Southeast Asia 2025)",
+       "year": 2026,
+       "type": "report",
+       "journal": ""
+      }
+     ]
+    },
+    {
+     "family": "coping",
+     "region": "Southeast Asia",
+     "platform": "PMC (NCBI E-utilities, db=pmc, open access subset)",
+     "query": "((heat[tiab] OR \"thermal comfort\"[tiab] OR overheating[tiab] OR \"hot weather\"[tiab] OR heatwave[tiab]) AND (\"coping strategies\"[tiab] OR \"adaptation strategies\"[tiab] OR \"adaptive practices\"[tiab] OR \"local practices\"[tiab]) AND (community[tiab] OR household[tiab] OR rural[tiab] OR urban[tiab]) AND (Indonesia OR Philippines OR Vietnam OR \"Viet Nam\" OR Thailand OR Cambodia OR Laos OR Myanmar OR Malaysia OR Singapore OR Brunei OR \"Timor-Leste\")) AND \"open access\"[filter]",
+     "filters": "publication date from 2026-11-28",
+     "hits": 0,
+     "error": null,
+     "first": []
+    },
+    {
+     "family": "coping",
+     "region": "Southeast Asia",
+     "platform": "Frontiers (frontiersin.org, through Crossref DOI prefix 10.3389; all open access)",
+     "query": "heat coping traditional Southeast Asia",
+     "filters": "from-pub-date 2026-11-28",
+     "hits": 32,
+     "error": null,
+     "first": [
+      {
+       "doi": "10.3389/fphys.2026.2043910",
+       "url": "https://doi.org/10.3389/fphys.2026.2043910",
+       "title": "Exercise in the heat among individuals with overweight or obesity: a scoping review of physiological responses, heat tolerance, and health outcomes",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmars.2026.1938996",
+       "url": "https://doi.org/10.3389/fmars.2026.1938996",
+       "title": "Seasonal abundance and spatial distribution of blacktip sharks in southeast Florida",
+       "year": 2026,
+       "journal": "Frontiers in Marine Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fspor.2026.1925784",
+       "url": "https://doi.org/10.3389/fspor.2026.1925784",
+       "title": "Coping strategies and sensory behaviors during warm-up and competition attempts by Masters weightlifters",
+       "year": 2026,
+       "journal": "Frontiers in Sports and Active Living",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fresc.2026.1948962",
+       "url": "https://doi.org/10.3389/fresc.2026.1948962",
+       "title": "Factors associated with PTSD symptom severity three months after discharge from rehabilitation following combat injury: the role of family-related trauma and coping flexibility",
+       "year": 2026,
+       "journal": "Frontiers in Rehabilitation Sciences",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fphys.2026.2022897",
+       "url": "https://doi.org/10.3389/fphys.2026.2022897",
+       "title": "Heat acclimation reprograms hepatic tryptophan metabolism to preserve glycemic control during exertional heat stroke: a potential role for ACMSD",
+       "year": 2026,
+       "journal": "Frontiers in Physiology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fpsyg.2026.2040421",
+       "url": "https://doi.org/10.3389/fpsyg.2026.2040421",
+       "title": "Comparing hybrid and traditional piano instruction in online and face-to-face settings: effects on learner psychology, achievement, and persistence",
+       "year": 2026,
+       "journal": "Frontiers in Psychology",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fenvs.2026.1919488",
+       "url": "https://doi.org/10.3389/fenvs.2026.1919488",
+       "title": "Expert perspectives on the multifunctionality of traditional hedgerows: perceived benefits, constraints, and implications for conservation and ecological enhancement of Knicks",
+       "year": 2026,
+       "journal": "Frontiers in Environmental Science",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/or.2026.1937944",
+       "url": "https://doi.org/10.3389/or.2026.1937944",
+       "title": "Effects of dyadic coping–oriented nursing interventions on quality of life and psychosocial outcomes in Chinese patients with neoplasms and their spouses: a systematic review and meta-analysis",
+       "year": 2026,
+       "journal": "Oncology Reviews",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fmed.2026.1950497",
+       "url": "https://doi.org/10.3389/fmed.2026.1950497",
+       "title": "From traditional to precise: advances in clinical application and laboratory medicine of sepsis biomarkers (2025–2026)",
+       "year": 2026,
+       "journal": "Frontiers in Medicine",
+       "oa": true
+      },
+      {
+       "doi": "10.3389/fsurg.2026.1943085",
+       "url": "https://doi.org/10.3389/fsurg.2026.1943085",
+       "title": "Laparoscopic myomectomy using a fully enclosed protection device vs. traditional phased protection: an exploratory retrospective comparative study",
+       "year": 2026,
+       "journal": "Frontiers in Surgery",
+       "oa": true
+      }
+     ]
+    }
+   ]
   }
  ]
 }
