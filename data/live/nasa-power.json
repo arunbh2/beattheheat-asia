@@ -1,0 +1,201 @@
+{
+ "_meta": {
+  "feed": "nasa-power",
+  "title": "Sunshine on a flat surface, by city (NASA POWER)",
+  "source": "NASA Langley Research Center, POWER Project (climatology, 2001 to 2020)",
+  "url": "https://power.larc.nasa.gov/",
+  "licence": "Public domain (US Government work); NASA asks to be acknowledged",
+  "cadence": "quarterly",
+  "coverage_note": "Modelled from satellite data on a grid of about 50 km; it describes the sun's load on a roof, not the heat inside a building.",
+  "status": "ok",
+  "stale": false,
+  "fetched_at": "2026-12-04T17:14:49Z",
+  "checked_at": "2026-12-04T17:14:49Z",
+  "record_count": 22
+ },
+ "indicators": [
+  {
+   "code": "ALLSKY_SFC_SW_DWN",
+   "label": "Average daily solar energy reaching a flat surface",
+   "unit": "kWh/m²/day"
+  }
+ ],
+ "data": [
+  {
+   "city": "singapore",
+   "name": "Singapore",
+   "country": "Singapore",
+   "annual": 4.59,
+   "peak_month": 2,
+   "peak": 5.15
+  },
+  {
+   "city": "bangkok",
+   "name": "Bangkok",
+   "country": "Thailand",
+   "annual": 5.23,
+   "peak_month": 4,
+   "peak": 6.06
+  },
+  {
+   "city": "hanoi",
+   "name": "Hanoi",
+   "country": "Vietnam",
+   "annual": 3.74,
+   "peak_month": 6,
+   "peak": 4.95
+  },
+  {
+   "city": "manila",
+   "name": "Manila",
+   "country": "Philippines",
+   "annual": 5.1,
+   "peak_month": 4,
+   "peak": 6.67
+  },
+  {
+   "city": "jakarta",
+   "name": "Jakarta",
+   "country": "Indonesia",
+   "annual": 4.83,
+   "peak_month": 9,
+   "peak": 5.55
+  },
+  {
+   "city": "delhi",
+   "name": "Delhi",
+   "country": "India",
+   "annual": 4.89,
+   "peak_month": 5,
+   "peak": 6.71
+  },
+  {
+   "city": "dhaka",
+   "name": "Dhaka",
+   "country": "Bangladesh",
+   "annual": 4.5,
+   "peak_month": 4,
+   "peak": 5.5
+  },
+  {
+   "city": "kathmandu",
+   "name": "Kathmandu",
+   "country": "Nepal",
+   "annual": 4.8,
+   "peak_month": 4,
+   "peak": 6.19
+  },
+  {
+   "city": "mumbai",
+   "name": "Mumbai",
+   "country": "India",
+   "annual": 5.29,
+   "peak_month": 5,
+   "peak": 7.09
+  },
+  {
+   "city": "ahmedabad",
+   "name": "Ahmedabad",
+   "country": "India",
+   "annual": 5.53,
+   "peak_month": 5,
+   "peak": 7.48
+  },
+  {
+   "city": "colombo",
+   "name": "Colombo",
+   "country": "Sri Lanka",
+   "annual": 5.61,
+   "peak_month": 3,
+   "peak": 6.47
+  },
+  {
+   "city": "phnompenh",
+   "name": "Phnom Penh",
+   "country": "Cambodia",
+   "annual": 5.22,
+   "peak_month": 4,
+   "peak": 5.66
+  },
+  {
+   "city": "kolkata",
+   "name": "Kolkata",
+   "country": "India",
+   "annual": 4.57,
+   "peak_month": 4,
+   "peak": 5.93
+  },
+  {
+   "city": "chennai",
+   "name": "Chennai",
+   "country": "India",
+   "annual": 5.22,
+   "peak_month": 4,
+   "peak": 6.5
+  },
+  {
+   "city": "hyderabad",
+   "name": "Hyderabad",
+   "country": "India",
+   "annual": 5.36,
+   "peak_month": 5,
+   "peak": 6.68
+  },
+  {
+   "city": "bengaluru",
+   "name": "Bengaluru",
+   "country": "India",
+   "annual": 5.48,
+   "peak_month": 3,
+   "peak": 6.61
+  },
+  {
+   "city": "bhubaneswar",
+   "name": "Bhubaneswar",
+   "country": "India",
+   "annual": 4.84,
+   "peak_month": 4,
+   "peak": 6.32
+  },
+  {
+   "city": "hochiminh",
+   "name": "Ho Chi Minh City",
+   "country": "Vietnam",
+   "annual": 5.2,
+   "peak_month": 3,
+   "peak": 6.16
+  },
+  {
+   "city": "chattogram",
+   "name": "Chattogram",
+   "country": "Bangladesh",
+   "annual": 4.93,
+   "peak_month": 4,
+   "peak": 5.96
+  },
+  {
+   "city": "surabaya",
+   "name": "Surabaya",
+   "country": "Indonesia",
+   "annual": 5.26,
+   "peak_month": 9,
+   "peak": 6.25
+  },
+  {
+   "city": "quezoncity",
+   "name": "Quezon City",
+   "country": "Philippines",
+   "annual": 4.64,
+   "peak_month": 4,
+   "peak": 6.08
+  },
+  {
+   "city": "chiangmai",
+   "name": "Chiang Mai",
+   "country": "Thailand",
+   "annual": 4.8,
+   "peak_month": 4,
+   "peak": 6.02
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+# Refreshes the keyless open-data feeds in data/live/ (tools/open-data/run.js): official heat warnings from the WMO register
+# every six hours, and the health, work, electricity and sunshine baselines on the first of each month. No account, key or
+# package is used. A failed fetch keeps the last good copy, marked stale. /sources/open-data/ reads the warnings file in the
+# browser, so a new warning shows without a rebuild; the tables and country blocks pick up the monthly figures at the next build.
+name: Open data feeds
+on:
+  schedule:
+    - cron: "41 */6 * * *"
+    - cron: "17 4 1 * *"
+  workflow_dispatch:
+    inputs:
+      feeds:
+        description: "Feeds to refresh (space-separated; empty for all)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: open-data
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+      - name: Fetch the feeds
+        env:
+          FEEDS_IN: ${{ github.event.inputs.feeds }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          if [ -n "$FEEDS_IN" ]; then node tools/open-data/run.js $FEEDS_IN
+          elif [ "$SCHEDULE" = "41 */6 * * *" ]; then node tools/open-data/run.js wmo-warnings
+          else node tools/open-data/run.js; fi
+      - name: Commit the feeds if they changed
+        run: |
+          if git diff --quiet -- data/live && [ -z "$(git ls-files --others --exclude-standard data/live)" ]; then echo "No change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/live/
+          git commit -m "Refresh open data feeds"
+          git push

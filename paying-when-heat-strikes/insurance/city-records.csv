@@ -1,0 +1,23 @@
+city_id,city,country,lat,lon,grid_years_1991_2020,grid_1in2_c,grid_1in5_c,grid_1in10_c,grid_recent_valid,grid_recent_passed_1in5,station_id,station_name,station_km,station_completeness_pct,station_daytime_break_year,station_years_1991_2020,station_1in2_c,station_1in5_c,station_1in10_c,station_recent_valid,station_recent_passed_1in5,basis_years,mean_station_minus_grid_c,p95_abs_gap_c,years_either_passed_1in5,years_both_passed_1in5,note
+chattogram,Chattogram,Bangladesh,22.36,91.78,30,34,35.1,35.9,5,4,,,,,,,,,,,,,,,,,"No nearby station passed the completeness rules, so only the grid record is shown."
+dhaka,Dhaka,Bangladesh,23.81,90.41,30,36.7,37.8,38.3,5,3,,,,,,,,,,,,,,,,,"No nearby station passed the completeness rules, so only the grid record is shown."
+phnompenh,Phnom Penh,Cambodia,11.56,104.92,30,37.8,38.8,39.1,5,0,,,,,,,,,,,,,,,,,"No nearby station passed the completeness rules, so only the grid record is shown."
+ahmedabad,Ahmedabad,India,23.02,72.57,30,42.8,43.9,44.8,5,1,,,,,,,,,,,,,,,,,"No nearby station passed the completeness rules, so only the grid record is shown."
+bengaluru,Bengaluru,India,12.97,77.59,30,35.7,36.1,36.8,5,2,gsod:43295099999,"BANGALORE, IN",1,82.9,,27,37.2,38,38.4,2,1,29,1.8,3.5,10,1,
+bhubaneswar,Bhubaneswar,India,20.3,85.82,30,40.8,42.7,43.4,5,0,gsod:42971099999,"BHUBANESHWAR, IN",6,85.7,,27,43.6,45.6,46.3,3,0,30,2.5,4.6,7,4,
+chennai,Chennai,India,13.08,80.27,30,39.8,40.6,40.8,5,0,gsod:43279099999,"CHENNAI INTERNATIONAL, IN",14,94.3,2006,,,,,,,,,,,,"The station's daytime record shows a step change around 2006, so its hottest days are not compared with the grid or used for levels."
+delhi,Delhi,India,28.61,77.21,30,44.7,45.4,45.9,5,1,gsod:42182099999,"SAFDARJUNG, IN",3,82.9,2012,,,,,,,,,,,,"The station's daytime record shows a step change around 2012, so its hottest days are not compared with the grid or used for levels."
+hyderabad,Hyderabad,India,17.39,78.49,30,41.1,41.7,42.1,5,1,gsod:43128099999,"BEGUMPET AIRPORT, IN",8,94.3,2006,,,,,,,,,,,,"The station's daytime record shows a step change around 2006, so its hottest days are not compared with the grid or used for levels."
+kolkata,Kolkata,India,22.57,88.36,30,39.4,40.9,41.4,5,1,gsod:42809099999,"NETAJI SUBHASH CHANDRA BOSE INTERNATIONAL, IN",13,91.4,,29,40.2,41.3,42,3,1,32,1.1,3,11,1,
+mumbai,Mumbai,India,19.08,72.88,30,37.1,37.9,38.2,5,2,gsod:43003099999,"CHHATRAPATI SHIVAJI INTERNATIONAL, IN",2,94.3,,30,39.5,41,41,3,0,33,2.4,4.2,9,0,
+jakarta,Jakarta,Indonesia,-6.21,106.85,30,33.1,34,34.1,5,1,gsod:96749099999,"SOEKARNO HATTA INTERNATIONAL, ID",23,85.7,,27,35.6,36.9,37.4,3,1,30,2.8,6.3,7,2,
+surabaya,Surabaya,Indonesia,-7.25,112.75,30,35,35.9,36.2,5,1,,,,,,,,,,,,,,,,,"No nearby station passed the completeness rules, so only the grid record is shown."
+kathmandu,Kathmandu,Nepal,27.72,85.32,30,29.6,30.5,30.8,5,1,,,,,,,,,,,,,,,,,"No nearby station passed the completeness rules, so only the grid record is shown."
+manila,Manila,Philippines,14.6,120.98,30,34.7,35.5,35.6,5,1,gsod:98429099999,"NINOY AQUINO INTERNATIONAL, RP",11,94.3,2007,,,,,,,,,,,,"The station's daytime record shows a step change around 2007, so its hottest days are not compared with the grid or used for levels."
+quezoncity,Quezon City,Philippines,14.68,121.04,30,35,35.8,36.2,5,1,,,,,,,,,,,,,,,,,"No nearby station passed the completeness rules, so only the grid record is shown."
+singapore,Singapore,Singapore,1.35,103.82,30,30.7,31.2,31.9,5,4,gsod:48698099999,"SINGAPORE CHANGI INTERNATIONAL, SN",19,94.3,,30,34.7,35.4,37.5,3,0,33,4.2,7.2,11,1,
+colombo,Colombo,Sri Lanka,6.93,79.86,30,34.3,34.9,35.7,5,1,,,,,,,,,,,,,,,,,"No nearby station passed the completeness rules, so only the grid record is shown."
+bangkok,Bangkok,Thailand,13.75,100.5,30,37.8,38.4,38.7,5,2,gsod:48455099999,"BANGKOK METROPOLIS, TH",7,82.9,2006,,,,,,,,,,,,"The station's daytime record shows a step change around 2006, so its hottest days are not compared with the grid or used for levels."
+chiangmai,Chiang Mai,Thailand,18.79,98.98,30,39,40.2,40.6,5,2,gsod:48327099999,"CHIANG MAI INTERNATIONAL, TH",3,94.3,2011,,,,,,,,,,,,"The station's daytime record shows a step change around 2011, so its hottest days are not compared with the grid or used for levels."
+hanoi,Hanoi,Vietnam,21.03,105.85,30,37,37.6,38.1,5,3,gsod:48820099999,"NOIBAI INTERNATIONAL, VM",22,88.6,,29,39,40,40.4,2,0,31,2.1,3.2,8,1,
+hochiminh,Ho Chi Minh City,Vietnam,10.82,106.63,30,36.7,37.6,38.2,5,0,gsod:48900099999,"TANSONNHAT INTERNATIONAL, VM",2,91.4,,30,38,38.5,39.3,2,0,32,1,2.5,7,2,

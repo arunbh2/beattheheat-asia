@@ -1,7 +1,7 @@
 ---
 title: "Heat insurance tools: Heat insurance"
 url: https://beattheheat.asia/paying-when-heat-strikes/insurance/tools/
-updated: 2026-11-29
+updated: 2026-12-04
 licence: CC BY 4.0
 ---
 

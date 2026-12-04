@@ -1,0 +1,151 @@
+{
+ "_meta": {
+  "feed": "ilostat-informal",
+  "title": "Informal employment (ILOSTAT, SDG indicator 8.3.1)",
+  "source": "International Labour Organization, ILOSTAT",
+  "url": "https://ilostat.ilo.org/data/",
+  "licence": "CC BY 4.0",
+  "cadence": "monthly",
+  "coverage_note": "Share of all employment that is informal, from labour force surveys; years differ by country. It does not show who works outdoors or in heat.",
+  "status": "ok",
+  "stale": false,
+  "fetched_at": "2026-12-04T17:14:22Z",
+  "checked_at": "2026-12-04T17:14:22Z",
+  "record_count": 18
+ },
+ "indicators": [
+  {
+   "code": "SDG_0831_SEX_ECO_RT_A",
+   "label": "Informal employment as a share of total employment",
+   "unit": "%"
+  }
+ ],
+ "data": [
+  {
+   "series": "SEX_T",
+   "sex": "Total",
+   "iso3": "BGD",
+   "year": 2024,
+   "value": 84.04
+  },
+  {
+   "series": "SEX_M",
+   "sex": "Men",
+   "iso3": "BGD",
+   "year": 2024,
+   "value": 78.13
+  },
+  {
+   "series": "SEX_F",
+   "sex": "Women",
+   "iso3": "BGD",
+   "year": 2024,
+   "value": 95.97
+  },
+  {
+   "series": "SEX_T",
+   "sex": "Total",
+   "iso3": "IDN",
+   "year": 2024,
+   "value": 88.29
+  },
+  {
+   "series": "SEX_M",
+   "sex": "Men",
+   "iso3": "IDN",
+   "year": 2024,
+   "value": 87.34
+  },
+  {
+   "series": "SEX_F",
+   "sex": "Women",
+   "iso3": "IDN",
+   "year": 2024,
+   "value": 89.74
+  },
+  {
+   "series": "SEX_T",
+   "sex": "Total",
+   "iso3": "IND",
+   "year": 2025,
+   "value": 87.2
+  },
+  {
+   "series": "SEX_M",
+   "sex": "Men",
+   "iso3": "IND",
+   "year": 2025,
+   "value": 85.82
+  },
+  {
+   "series": "SEX_F",
+   "sex": "Women",
+   "iso3": "IND",
+   "year": 2025,
+   "value": 90.24
+  },
+  {
+   "series": "SEX_T",
+   "sex": "Total",
+   "iso3": "LKA",
+   "year": 2025,
+   "value": 64.36
+  },
+  {
+   "series": "SEX_M",
+   "sex": "Men",
+   "iso3": "LKA",
+   "year": 2025,
+   "value": 67.63
+  },
+  {
+   "series": "SEX_F",
+   "sex": "Women",
+   "iso3": "LKA",
+   "year": 2025,
+   "value": 58.12
+  },
+  {
+   "series": "SEX_T",
+   "sex": "Total",
+   "iso3": "NPL",
+   "year": 2022,
+   "value": 78.28
+  },
+  {
+   "series": "SEX_M",
+   "sex": "Men",
+   "iso3": "NPL",
+   "year": 2022,
+   "value": 75.63
+  },
+  {
+   "series": "SEX_F",
+   "sex": "Women",
+   "iso3": "NPL",
+   "year": 2022,
+   "value": 83.09
+  },
+  {
+   "series": "SEX_T",
+   "sex": "Total",
+   "iso3": "THA",
+   "year": 2024,
+   "value": 63.17
+  },
+  {
+   "series": "SEX_M",
+   "sex": "Men",
+   "iso3": "THA",
+   "year": 2024,
+   "value": 63.94
+  },
+  {
+   "series": "SEX_F",
+   "sex": "Women",
+   "iso3": "THA",
+   "year": 2024,
+   "value": 62.28
+  }
+ ]
+}

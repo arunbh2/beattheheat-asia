@@ -1,7 +1,7 @@
 ---
 title: "Heat insurance and financial protection: Paying when heat strikes"
 url: https://beattheheat.asia/paying-when-heat-strikes/insurance/
-updated: 2026-11-29
+updated: 2026-12-04
 licence: CC BY 4.0
 ---
 
@@ -24,7 +24,7 @@ Before relying on it
 - Insurance does not replace safe working conditions, paid rest, social protection or cooling. It can sit beside them.
 - Products, partners and terms change between policy years. A past product is not an offer, and a design described here is not a quote.
 
-[How it works, term by term](https://beattheheat.asia/paying-when-heat-strikes/insurance/how-it-works/) · [Basis risk](https://beattheheat.asia/paying-when-heat-strikes/insurance/how-it-works/#basis-risk) · [Try the learning tools](https://beattheheat.asia/paying-when-heat-strikes/insurance/tools/)
+[How it works, term by term](https://beattheheat.asia/paying-when-heat-strikes/insurance/how-it-works/) · [Basis risk](https://beattheheat.asia/paying-when-heat-strikes/insurance/how-it-works/#basis-risk) · [Try the learning tools](https://beattheheat.asia/paying-when-heat-strikes/insurance/tools/) · [Trigger levels and basis risk, city by city](https://beattheheat.asia/paying-when-heat-strikes/insurance/city-records/)
 
 ## Start from your question
 

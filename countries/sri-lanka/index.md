@@ -1,7 +1,7 @@
 ---
 title: "Sri Lanka: heat country snapshot"
 url: https://beattheheat.asia/countries/sri-lanka/
-updated: 2026-11-30
+updated: 2026-12-04
 licence: CC BY 4.0
 ---
 
@@ -559,6 +559,19 @@ Each record links to its source on Where heat's costs land; where a cost lands i
 - [Promethean Power Systems](https://beattheheat.asia/heat-economy/businesses/promethean/) Small or medium business
 
 Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=lk) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+
+**Background figures from open data.** National context from open public sources, each with its year. They describe the country, not heat risk, and not any city or group within it.
+
+- Annual mean fine particulate matter (PM2.5), whole country: 21.2 µg/m³ (2023) World Health Organization
+- Maternal mortality ratio: 18.3 per 100,000 live births (2023) World Health Organization
+- Under-five mortality rate: 5.9 per 1,000 live births (2024) World Health Organization
+- Probability of dying between 30 and 70 from the four main noncommunicable diseases: 17.2% (2023) World Health Organization
+- Access to electricity: 100% (2024) World Bank
+- Population aged 65 and over: 12.5% (2025) World Bank
+- Urban population: 20.5% (2025) World Bank
+- Informal employment as a share of all employment: 64.4%; women 58.1%, men 67.6% (2025) ILOSTAT
+
+[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/)
 
 **Who is already working here.** Organisations whose listed heat work is in Sri Lanka, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=LK)
 

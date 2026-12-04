@@ -1,5 +1,5 @@
 Common Shade evidence pack: India
-Country · https://beattheheat.asia/countries/india/ · built 2026-12-02
+Country · https://beattheheat.asia/countries/india/ · built 2026-12-04
 Licence: CC BY 4.0. Credit Common Shade and link to beattheheat.asia; cite each figure's original source too.
 
 HOW TO USE THIS PACK
@@ -593,6 +593,19 @@ Each record links to its source on Where heat's costs land; where a cost lands i
 - [Western Refrigeration](https://beattheheat.asia/heat-economy/businesses/western-refrigeration/) Small or medium business
 
 Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=in) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+
+**Background figures from open data.** National context from open public sources, each with its year. They describe the country, not heat risk, and not any city or group within it.
+
+- Annual mean fine particulate matter (PM2.5), whole country: 42.5 µg/m³ (2023) World Health Organization
+- Maternal mortality ratio: 80.5 per 100,000 live births (2023) World Health Organization
+- Under-five mortality rate: 26.6 per 1,000 live births (2024) World Health Organization
+- Probability of dying between 30 and 70 from the four main noncommunicable diseases: 22.7% (2023) World Health Organization
+- Access to electricity: 99.9% (2024) World Bank
+- Population aged 65 and over: 7.4% (2025) World Bank
+- Urban population: 35.7% (2025) World Bank
+- Informal employment as a share of all employment: 87.2%; women 90.2%, men 85.8% (2025) ILOSTAT
+
+[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/)
 
 **Who is already working here.** Organisations whose listed heat work is in India, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=IN)
 

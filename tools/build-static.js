@@ -617,6 +617,7 @@ md.push(require("./build-funding.js").llms());
 md.push(require("./build-opportunities.js").md());
 md.push(require("./build-living-knowledge.js").md());
 md.push(require("./build-heat-insurance.js").md());
+md.push(require("./build-open-data.js").md());
 md.push(require("./build-disability-heat.js").md(SITE));
 md.push(require("./build-heat-economy.js").md(SITE));
 md.push(require("./economy-inclusion-text.js").md(SITE));
@@ -753,4 +754,5 @@ require("./build-living-knowledge.js").context();
 // ---- "Where heat's costs land here" on country and city pages, and the open data (tools/build-heat-economy.js) ----
 require("./build-heat-economy.js").context(ROOT);
 require("./build-heat-businesses.js").context();
+require("./build-open-data.js").context(s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;" })[c]));   // "Background figures from open data" on the country snapshots
 require("./build-heat-economy.js").exportData(ROOT);

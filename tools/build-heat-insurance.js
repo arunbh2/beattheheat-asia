@@ -17,7 +17,7 @@ module.exports = function buildHeatInsurance({ page, write, esc, hero, V }) {
   const bad = H.validate(); if (bad.length) throw new Error("heat insurance: " + bad.join("; "));
   const m = H.load(), P = m.products;
   const ext = (u, l) => `<a href="${esc(u)}" rel="noopener" target="_blank">${esc(l)}<span class="visually-hidden"> (opens in a new tab)</span></a>`;
-  const sub = cur => `<nav class="he-sub" aria-label="Heat insurance">${[["", "Start here"], ["how-it-works/", "How it works"], ["products/", "Products"], ["tools/", "Tools"], ["evidence/", "Organisations, rules and data"], ["method/", "Method and gaps"]].map(([u, l]) => `<a href="/${BASE}/${u}"${u === cur ? ' aria-current="page"' : ""}>${esc(l)}</a>`).join("")}<a href="/paying-when-heat-strikes/">Paying when heat strikes</a></nav>`;
+  const sub = cur => `<nav class="he-sub" aria-label="Heat insurance">${[["", "Start here"], ["how-it-works/", "How it works"], ["products/", "Products"], ["tools/", "Tools"], ["city-records/", "City records"], ["evidence/", "Organisations, rules and data"], ["method/", "Method and gaps"]].map(([u, l]) => `<a href="/${BASE}/${u}"${u === cur ? ' aria-current="page"' : ""}>${esc(l)}</a>`).join("")}<a href="/paying-when-heat-strikes/">Paying when heat strikes</a></nav>`;
   const count = (k, v) => P.filter(p => p[k] === v).length;
   const shell = (cur, h, lede, inner) => `${hero("Heat insurance", esc(h), esc(lede))}
   <div class="container hx-ins">${sub(cur)}${inner}</div>`;
@@ -25,7 +25,7 @@ module.exports = function buildHeatInsurance({ page, write, esc, hero, V }) {
   // ---- start here
   const start = shell("", T.title, T.lede, `
     <section class="cty-s" id="what"><h2>What heat insurance is</h2><p>${esc(T.what)}</p>
-      <div class="cs-note cs-note--limit"><p class="cs-note__label">Before relying on it</p><ul class="he-list">${T.cautions.map(c => `<li>${esc(c)}</li>`).join("")}</ul></div><p><a href="/${BASE}/how-it-works/">How it works, term by term</a> · <a href="/${BASE}/how-it-works/#basis-risk">Basis risk</a> · <a href="/${BASE}/tools/">Try the learning tools</a></p></section>
+      <div class="cs-note cs-note--limit"><p class="cs-note__label">Before relying on it</p><ul class="he-list">${T.cautions.map(c => `<li>${esc(c)}</li>`).join("")}</ul></div><p><a href="/${BASE}/how-it-works/">How it works, term by term</a> · <a href="/${BASE}/how-it-works/#basis-risk">Basis risk</a> · <a href="/${BASE}/tools/">Try the learning tools</a> · <a href="/${BASE}/city-records/">Trigger levels and basis risk, city by city</a></p></section>
     <section class="cty-s" id="readers"><h2>Start from your question</h2>
       <div class="he-roles">${T.readers.map(r => `<div class="he-role" id="for-${r.id}"><h3>${esc(r.h)}</h3><ul>${r.q.map(q => `<li>${esc(q)}</li>`).join("")}</ul><ul class="hx-links">${r.go.map(([u, l]) => `<li><a href="${esc(u.startsWith("/") || u.startsWith("#") ? u : `/${BASE}/${u}`)}">${esc(l)}</a></li>`).join("")}</ul></div>`).join("")}</div></section>
     <section class="cty-s" id="lifecycle"><h2>From design to money received</h2><p class="he-intro">Every step can delay or block a payment. A payout approved by an insurer is not yet money in a person's hands.</p>
@@ -121,6 +121,35 @@ module.exports = function buildHeatInsurance({ page, write, esc, hero, V }) {
     <p class="sol-caveat">These are learning tools: educational, not validated against observed losses. The same functions are documented for agents in docs/mcp/heat-insurance-tools.md (no live service). ${esc(T.editorial)}</p>`);
   write(`${BASE}/tools`, page(`${BASE}/tools`, `${TT.title}: Heat insurance`, TT.lede, tools, `<script>window.HXINSDATA=${JSON.stringify(direct.map(p => ({ id: p.id, name: p.name })))};</script><script src="/heat-insurance/insurance-core.js?v=${V}" defer></script><script src="/heat-insurance/tools.js?v=${V}" defer></script>`));
 
+  // ---- city records: historical trigger levels and station-versus-grid basis risk (tools/trigger-records.js)
+  const TR = require("./trigger-records.js"), CR = TR.load(), TRT = TR.T;
+  const c1 = v => v == null ? "needs a longer record" : `${v.toFixed(1)} °C`;
+  const passed = L => L.in5 == null ? "-" : `${L.recent.passed} of ${L.recent.valid}${L.recent.years.length ? ` <span class="hx-src">(${L.recent.years.join(", ")})</span>` : ""}`;
+  const crow = c => { const g = c.grid.levels, st = c.station, sl = st && st.levels, b = c.basis;
+    return `<tr data-country="${esc(c.country)}" id="${esc(c.id)}"><th scope="row"><a href="/cities/${esc(c.id)}/">${esc(c.name)}</a><br><span class="hx-src">${esc(c.country)}</span></th>
+      <td data-label="Grid: 1 in 2 / 5 / 10 years">${c1(g.in2)} · ${c1(g.in5)} · ${c1(g.in10)}</td><td data-label="Grid: recent years passing 1 in 5">${passed(g)}</td>
+      <td data-label="Station">${st ? `${esc(st.name)}<br><span class="hx-src">${esc(st.km)} km from the centre; ${esc(st.valid_years)} of ${esc(st.of)} years complete (${esc(st.completeness_pct)}%)</span>` : "None passed the rules"}</td>
+      <td data-label="Station: 1 in 2 / 5 / 10 years">${sl ? `${c1(sl.in2)} · ${c1(sl.in5)} · ${c1(sl.in10)}` : st ? `Not used: step change around ${esc(st.daytime_break)}` : "-"}</td><td data-label="Station: recent years passing 1 in 5">${sl ? passed(sl) : "-"}</td>
+      <td data-label="Station minus grid">${b ? `${b.mean_diff_c > 0 ? "+" : ""}${b.mean_diff_c.toFixed(1)} °C on average; 95% of years within ${b.p95_abs_diff_c.toFixed(1)} °C <span class="hx-src">(${b.pairs} years)</span>` : "-"}</td>
+      <td data-label="Agreement on 1-in-5 years">${b ? `Both in ${b.agree.both} of ${b.agree.either} years <span class="hx-src">(station only ${b.agree.station_only}, grid only ${b.agree.grid_only})</span>` : "-"}</td></tr>`; };
+  const ctys = [...new Set(CR.map(c => c.country))];
+  const records = shell("city-records/", TRT.title, TRT.lede, `
+    <div class="cs-note cs-note--limit"><p class="cs-note__label">Not pricing or advice</p><p>${esc(TRT.disclaimer)}</p></div>
+    <section class="cty-s" id="what"><h2>What this shows</h2>${TRT.what.map(p => `<p>${esc(p)}</p>`).join("")}
+      <dl class="hx-roles">${TRT.terms.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
+      <p><a href="/${BASE}/how-it-works/#basis-risk">Basis risk, explained</a> · <a href="/${BASE}/tools/">Try the trigger and basis-risk tools on example data</a></p></section>
+    <section class="cty-s" id="cities"><h2>The cities</h2>
+      <p class="hx-actions"><label for="cr-country">Country</label> <select id="cr-country" data-cr-filter><option value="">All countries</option>${ctys.map(c => `<option>${esc(c)}</option>`).join("")}</select> <span data-cr-count aria-live="polite">${CR.length} cities shown</span></p>
+      <div class="fo-tablewrap" role="region" aria-label="Trigger levels and basis risk by city" tabindex="0"><table class="fo-table"><caption>Hottest day of the year: levels from 1991 to 2020, recent years from 2021 to 2025</caption>
+        <thead><tr><th scope="col">City</th><th scope="col">Grid: 1 in 2 / 5 / 10 years</th><th scope="col">Grid: recent years passing 1 in 5</th><th scope="col">Station</th><th scope="col">Station: 1 in 2 / 5 / 10 years</th><th scope="col">Station: recent years passing 1 in 5</th><th scope="col">Station minus grid</th><th scope="col">Agreement on 1-in-5 years</th></tr></thead>
+        <tbody>${CR.map(crow).join("")}</tbody></table></div>
+      <p><a href="/${BASE}/city-records.csv" download>Download CSV</a> · <a href="/${BASE}/city-records.json" download>Download JSON</a></p></section>
+    <section class="cty-s" id="limits"><h2>Limits</h2><ul class="he-list">${TRT.limits.map(x => `<li>${esc(x)}</li>`).join("")}</ul></section>
+    <section class="cty-s" id="sources"><h2>Sources and method</h2><p>${esc(TRT.sources)}</p><p>Levels use Weibull plotting positions on the yearly hottest days, interpolated between ranks; a level needs at least ${TR.MIN_YEARS[2]}, ${TR.MIN_YEARS[5]} and ${TR.MIN_YEARS[10]} valid years for one in 2, 5 and 10 years. The gap's 95th percentile is a nearest-rank percentile over the years both records have. ${esc(TRT.licence)}</p></section>`);
+  write(`${BASE}/city-records`, page(`${BASE}/city-records`, `${TRT.title}: Heat insurance`, TRT.lede, records, `<script src="/heat-insurance/city-records.js?v=${V}" defer></script>`));
+  fs.writeFileSync(path.join(ROOT, BASE, "city-records.csv"), TR.csv(CR));
+  fs.writeFileSync(path.join(ROOT, BASE, "city-records.json"), JSON.stringify({ _meta: { dataset: "Common Shade trigger levels and basis risk by city", licence: "CC BY 4.0", sources: TRT.sources, disclaimer: TRT.disclaimer, limits: TRT.limits, baseline: TR.BASE, recent: TR.RECENT, min_years: TR.MIN_YEARS }, data: CR }, null, 1) + "\n");
+
   // ---- organisations, rules, datasets and evaluations (content-checked wave records only)
   const claimsOf = o => (o.claims || []).map(c => { const g = require("./source-gate.js").get(c.source); return `<li>${esc(c.text)}${g ? ` <span class="hx-src">(${ext(g.url, [g.title, g.publisher, g.year].filter(Boolean).join(", "))})</span>` : ""}</li>`; }).join("");
   const kv = (o, labels) => `<dl class="hx-roles">${Object.entries(labels).map(([k, l]) => row(l, o[k])).join("")}</dl>`;
@@ -141,12 +170,13 @@ module.exports = function buildHeatInsurance({ page, write, esc, hero, V }) {
   console.log(`heat insurance: ${P.length} product versions (${direct.length} direct heat), ${m.held.length} held back`);
 };
 
+const TR_MD = S => require("./trigger-records.js").md(S);
 module.exports.md = function md() {
   const P = H.load().products;
   return [`## ${T.title}`, "", T.lede, "", `${SITE}/${BASE}/ · products ${SITE}/${BASE}/products/ · data ${SITE}/${BASE}/products.json`, "", T.what, "", ...T.cautions.map(c => `- ${c}`), "",
     `### ${T.explain.title}`, "", `${SITE}/${BASE}/how-it-works/`, "", T.explain.basis.lede, "", ...T.explain.basis.kinds.map(([k, v]) => `- ${k}: ${v}`), "", T.explain.pricing.lede, "", T.explain.outcomes.note, "", T.explain.equity.note, "",
     `### ${T.tools.title}`, "", `${SITE}/${BASE}/tools/`, "", `${T.tools.lede} ${T.tools.synthetic} ${T.tools.concept}`, "",
-    "### Documented direct heat products", "",
+    TR_MD(SITE), "### Documented direct heat products", "",
     ...P.filter(p => p.category === "direct-heat").map(p => `- ${p.name} (${p.countries.join(", ")}; status: ${p.status}). For: ${p.target_group}. Trigger: ${p.contract.trigger}; threshold: ${p.contract.threshold}. Premium paid by: ${p.contract.premium_payer}. Did it pay: ${p.delivery.payment_state}. ${SITE}/${BASE}/products/#${p.id}`), ""].join("\n");
 };
 module.exports.DATA_VERSION = DATA_VERSION;
