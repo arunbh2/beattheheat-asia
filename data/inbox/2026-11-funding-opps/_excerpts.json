@@ -3,7 +3,7 @@
   "url": "https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-11-28",
+  "checked": "2026-12-04",
   "archive": "https://web.archive.org/web/20261103121231/https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/",
   "title": "Funding Opportunity: Nexa Lighthouse - Grand Challenges Canada",
   "found": {
@@ -319,7 +319,7 @@
   "url": "https://www.ctc-n.org/whats-happening/news/call-proposals-climate-adaptation-innovation-asia-pacific",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-11-28",
+  "checked": "2026-12-04",
   "archive": "https://web.archive.org/web/20260713190249/https://www.ctc-n.org/whats-happening/news/call-proposals-climate-adaptation-innovation-asia-pacific",
   "title": "",
   "found": {
@@ -533,7 +533,7 @@
   "url": "https://www.adb.org/work-with-us/consultants",
   "status": "FAIL",
   "http": 404,
-  "checked": "2026-11-28",
+  "checked": "2026-12-04",
   "archive": "",
   "title": "",
   "found": {
@@ -582,7 +582,7 @@
   "url": "https://cerf.un.org/what-we-do/anticipatory-action",
   "status": "FAIL",
   "http": 404,
-  "checked": "2026-11-28",
+  "checked": "2026-12-04",
   "archive": "",
   "title": "",
   "found": {
@@ -597,7 +597,7 @@
   "url": "https://startnetwork.org/funds/start-fund",
   "status": "FAIL",
   "http": 404,
-  "checked": "2026-11-28",
+  "checked": "2026-12-04",
   "archive": "",
   "title": "",
   "found": {
@@ -612,16 +612,18 @@
   "url": "https://www.ifrc.org/happening-now/emergency-appeals/disaster-response-emergency-fund-dref",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-11-28",
+  "checked": "2026-12-04",
   "archive": "https://web.archive.org/web/20240519210718/https://www.ifrc.org/happening-now/emergency-appeals/disaster-response-emergency-fund-dref",
   "title": "",
   "found": {
-   "DREF": false,
-   "National Societies": false,
-   "anticipatory": false
+   "DREF": true,
+   "National Societies": true,
+   "anticipatory": true
   },
-  "around": [],
-  "opening": ""
+  "around": [
+   "mmunity engagement and accountability --> --> --> --> --> --> --> --> Global plan 2022 Global plan Our work in a world facing increased humanitarian needs Learn more --> --> \" class=\"megamenu-nolink\" aria-haspopup=\"true\" aria-expanded=\"false\"> Who we are --> --> About the IFRC --> --> Global Plan --> --> --> --> --> --> Strategy 2030 Our history and archives --> --> People and Structures --> --> IFRC President IFRC Secretary General Global Leadership Team --> --> --> --> --> --> --> --> IFRC Governance --> --> --> --> --> --> The International Red Cross and Red Crescent Movement --> --> About National Societies --> --> --> --> Directory Reference centres --> --> --> --> Fundamental Principles In memoriam --> --> --> --> Fundamental principles Fundamental Principles Fundamental Principles of the International Red Cross and Red Crescent Movement Learn more --> --> \" class=\"megamenu-nolink\" aria-haspopup=\"true\" aria-expanded=\"false\"> Get involved --> --> Partner with us --> --> National Societies and governments Multilaterals and international financial institutions --> --> --> --> Private sector --> --> Learn with us --> --> IFRC Learning Platform Solferino Academy COVID-19 resources --> --> Volunteer with us --> --> Our volunteers Global Volunteering Alliance --> --> Campaign with us --> --> International Volunteer Day Reclaimed table for climate action Migrants are #NotAlone --> --> --> --> --> --> Work with us Work with us See our jobs, internships and consultancy opportunities Learn more --> --> \" class=\"megamenu-nolink\" aria-haspopup=\"true\" aria-expanded=\"false\"> Our promise --> --> Trust and accountability --> --> Annual Report Internal audit and investigations Data on the IFRC Policies and key commitments --> --> Do good --> --> Report a concern Staff Code of Conduct Code of Conduct for our Movement and NGOs --> --> --> --> Data protection --> --> Global humanitarian services --> --> Suppliers --> --> --> --> Business opportunities --> --> --> --> Annual report 2021 Annual report Our achievements and how we use donor funds Learn more --> --> \" class=\"megamenu-nolink\" aria-haspopup=\"true\" aria-expanded=\"false\"> Resources --> --> Documents --> --> Appeals Donor response Evaluations and research Statutory texts --> --> --> --> IFRC Multimedia library World Disasters Report 2022 Lessons from COVID-19 to avert the next global crisis Read the report --> --> Breadcrumb Happening now Emergency appeals Disaster Response Emergency Fund (DREF) Disaster Response Emergency Fund (DREF) The Disaster Response Emergency Fund (DREF) is the quickest, most efficient and most transparent way of getting funding directly to local humanitarian actors—both before and immediately after a crisis hits. About the DREF Every year, small and medium-sized disasters occur in silence. Without media attention or international visibility, they can struggle to attract funding—putting affected communities at risk of being completely neglected. To support these smaller disasters, or to provide initial funding before launching an Emergency Appeal , we rapidly channel funding to Red Cross and Red Crescent Societies through the DREF—enabling them to deliver fast and effective local humanitarian action. The DREF in detail How does it work? The DREF is a central pot of money through which we can release funds rapidly to National Societies for early action and immediate disaster response. Read more We provide funding in two ways: A loan facility: start-up funding for the IFRC and National Societies to respond to large-scale disasters, which will later be reimbursed by donor contributions to an Emergency Appeal A grant facility: funding for National Society responses to small- and medium-sized disasters. This is used when no Emergency Appeal will be launched or when support from other actors is not foreseen. The fund is demand-driven and locally-owned. It is open to all 191 National Societies that submit funding applications and plans of action reflecting locally identified priorities and needs. On average, the DREF supports more than 100 responses to small and medium-sized disasters every year. To see the latest DREF allocations and updates: Visit our appeals page Follow @IFRC_DREF on Twitter Visit our emergency operations data platform, IFRC GO How is it funded? The IFRC runs an annual DREF appeal to maintain the balance of funds required to meet National Society demand. Read more Our ambition is to provide CHF 100 million to National Societies through the DREF every year by 2025. Doing so will ensure that smaller, “silent” disasters are always met with loud and clear responses from our network. Anyone can support our annual DREF appeal by donating here . You can see the response to our DREF appeal so far this year on our donor response page . Since 2021, we convene donors and partners at an annual pledging conference who pledge new or renewed funding to the DREF. You can read about the last DREF pledging conference here . And in 2022, we set up the DREF Council —an independent body comprised of high-level representatives from major donor governments, their corresponding National Society, and chosen experts, who advise on the Fund's development and make sure it remains relevant to donors and to the people it supports. Anticipatory Pillar The Anticipatory Pillar of the DREF enables National Societies to take early action in advance of a hazard, saving lives and protecting livelihoods. Read more Watch: What is the DREF? Live DREF data DREF Insurance We ve developed an innovative insurance mechanism that uses commercial markets to make donor contributions to our Disaster Response Emergency Fund (DREF) go even further. Find out more IFRC-DREF Pledging Conference 2023 The 2023 IFRC-DREF Pledging Conference drew 70 participants representing 35 governments and the private sector. Photo: IFRC IFRC-DREF raises CHF 64 million at 2023 Pledging Conference, setting new record Leading donors from around the world gathered at the IFRC secretariate in Geneva, Switzerland on 17 November to pledge new or renewed funding to the IFRC's Disaster Response Emergency Fund, moving the fund a significant step closer to its strategic ambition of growing IFRC-DREF to CHF 100 million by 2025. Collectively, global cross-sector partners including governments and private-sector companies pledged over CHF 64 million in support of IFRC-DREF for 2023, beating last year’s total and previous record of CHF 43 million. Please click here to see a video recording of the entire conference live stream . Click here to read a news article detailing the accomplishments of the 2023 IFRC-DREF Pledging Conference. Read more IFRC-DREF Annual Plan The IFRC-DREF 2024 plan represents a pivotal commitment in our approach to disaster response and anticipation action. Notably, 82 per cent of our funds are directly allocated to National Societies, far exceeding the global average of 1.2 per cent. Additionally, our innovative IFRC-DREF Insurance has the potential to extend our reach to 6 million more people at risk from natural hazards. This plan underscores our commitment to providing direct, effective support to local actors in emergency response. Read more Guidance and support for National Societies Fiji Red Cross and IFRC teams in Fiji assemble to assess damage caused by Cyclone Yasa in December 2020 Photo: IFRC/Ponipate We want to make sure that each of our 191 National Societies knows how to request, has the capacity to process and knows how to report on DREF funding. We have therefore developed specific DREF guidelines for National Societies , as well as an introduction to DREF eLearning course available in English , French , Arabic and Spanish . We are also developing a range of practical DREF tools and resources to promote a culture of operational learning across our global network. If you are from a National Society and would like to access these resources, please contact Marco Vargas (Delegate, DREF Capacity Strengthening). Related documents 06/12/2023 pdf (14.4 MB) Digital Transformation Impact Platform Brochure 06/12/2023 | pdf (14.4 MB) Read more 27/11/2023 pdf (1.62 MB) IFRC-DREF 2023 Conference Pledge Statements Sum-up 27/11/2023 | pdf (1.62 MB) Read more 01/11/2023 pdf (4.05 MB) IFRC-DREF 2023 Mid-Year Report 01/11/2023 | pdf (4.05 MB) Read more 20/09/2023 pdf (21.84 MB) DREF Brochure 2023 20/09/2023 | pdf (21.84 MB) Read more View more documents Latest Article 21/03/2024 Bolivia: Drought on the one hand, floods on the other — safe water a critical challenge in both cases Bolivia: Drought on the one hand, floods on the other — safe water a critical challenge in both cases 21/03/2024 | Article Article 19/01/2024 Kazakhstan: ‘Early action’ helps people stay warm through deadly cold snaps Kazakhstan: ‘Early action’ helps people stay warm through deadly cold snaps 19/01/2024 | Article Article 19/12/2023 Off the radar: Ten disasters of 2023 you’ve likely never heard of Off the radar: Ten disasters of 2023 you’ve likely never heard of 19/12/2023 | Article Article 12/12/2023 Nigeria: A community response that is saving lives Nigeria: A community response that is saving lives 12/12/2023 | Article View more news, press releases & speeches DREF newsletter and notifications Sign up for our monthly DREF in Action newsletter, instant notifications whenever we make a DREF allocation, or both. Sign up today Related links DREF on X DREF Council Appeals Donor response to our programmes and appeals Partner with us Share: Share on X Share on Facebook Share on Linkedin About the IFRC The IFRC is the world’s largest humanitarian network, comprising 191 National Red Cross and Red Crescent Societies working to save lives, build community resilience, strengthen localization and promote dignity around the world. Footer menu For staff Careers Contact Alumni Association Fednet Learning Platform For journalists Media hub Press releases Rights-free AV Images For donors Partner with us Appeals Evaluations and research Annual Report Donor response Follow us Facebook Instagram Linkedin Tiktok X Youtube Donate © 2024 - IFRC Legal Accessibility statement | Sitemap | Disclaimer | Fraud notice | Contact us | Report a concern"
+  ],
+  "opening": " Disaster Response Emergency Fund (DREF) | IFRC Skip to main content English Français Español العربية Donate \" class=\"megamenu-nolink\" aria-haspopup=\"true\" aria-expanded=\"false\"> Happening now --> --> Emergency Appeals --> --> Disaster Response Emergency Fund (DREF) --> --> --> --> Anticipatory Pillar of the DREF IFRC GO IFRC network country plans --> --> Media Hub --> --> Press releases Articles People in the Red Vest Podcast Red Cross Red Crescent Magazine --> --> Advocacy hub --> --> Climate crisis Supporting people on the move Localization Community focus for global health risks --> --> --> --> Covid-19 What is a disaster? Learn about different hazards Learn more --> --> \" class=\"megamenu-nolink\" aria-haspopup=\"true\" aria-expanded=\"false\"> Our work --> --> Disasters, Climate and Crises --> --> Climate-smart disaster risk reduction --> --> --> --> --> --> --> --> --> --> Disaster preparedness --> --> --> --> Migration and displacement --> --> --> --> Cash and voucher assistance --> --> --> --> --> --> Health and care --> --> Community health --> --> --> --> --> --> --> --> Emergency health --> --> --> --> Water, sanitation and hygiene First aid --> --> National Society Development --> --> Funds for National Society Development --> --> --> --> Branch development Guidance for National Society Statutes --> --> Inclusion, protection and engagement --> --> Education --> --> --> --> Protection, gender and inclusion Youth engagement --> --> --> --> Community engagement and accoun"
  },
  "src-fo-unicef-ch-2026": {
   "url": "https://www.unicef.org/innovation/call-for-application-climate-and-health-2026",
@@ -703,7 +705,7 @@
   "url": "https://energy-base.org/?p=3408",
   "status": "OK",
   "http": 200,
-  "checked": "2026-11-28",
+  "checked": "2026-12-04",
   "archive": "",
   "title": "A moment for sustainable cooling: EPIC Deploy opens first Call for Proposals &#8211; BASE",
   "found": {
@@ -740,8 +742,8 @@
   "url": "https://iucn.org/news/202608/iucn-and-unep-offering-usd75-million-grants-ecosystem-based-adaptation-projects",
   "status": "OK",
   "http": 200,
-  "checked": "2026-11-28",
-  "archive": "",
+  "checked": "2026-12-04",
+  "archive": "https://web.archive.org/web/20261121121505/https://iucn.org/news/202608/iucn-and-unep-offering-usd75-million-grants-ecosystem-based-adaptation-projects",
   "title": "IUCN and UNEP offering USD7.5 million in grants for Ecosystem-based Adaptation projects - News | IUCN",
   "found": {
    "Global EbA Fund": true,
@@ -752,7 +754,7 @@
    "medium-size": true
   },
   "around": [
-   "limate impacts, we need to speed up adaptation efforts worldwide. With these new calls for proposals, we aim to scale nature-based solutions and funding in order to protect communities, ecosystems and economies. EbA holds the potential to tackle multiple challenges like climate change, land degradation and the loss of biodiversity while focussing on the resilience of people and their livelihoods.” - Ulf Jaeckel, Head of Division, German Federal Ministry for the Environment, Climate Action, Nature Conservation and Nuclear Safety (BMUKN). Submission windows will be open between 28 September and 26 October for the small-size grants call , and between 12 October and 16 November for the medium-size grants call . A series of informative webinars shall accompany the calls. Since its launch, the Global EbA Fund has launched seven calls for proposals and has awarded grants to 75 projects at various stages of implementation across 41 countries and covering nine ecosystems. It is helping organisations develop innovative approaches that strengthen resilience while generating knowledge, informing policy and creating enabling conditions for scaling EbA worldwide. Themes: Climate change Nature-based Solutions Topics: Nature-based solutions for climate Regions: Asia Nature 2030 priorities: IUCN teams: Climate Change Team Related event: IUCN at UNCCD COP17 Related content Story 04 Nov, 2026 New method developed by Newcastle University and IUCN translates global… New framework helps turn biodiversity goals into measurable action to help prevent species… Story 30 Oct, 2026 A Future for Lemurs: The people, landscapes and conservation efforts protecting… What does it really take to save a le",
+   "limate impacts, we need to speed up adaptation efforts worldwide. With these new calls for proposals, we aim to scale nature-based solutions and funding in order to protect communities, ecosystems and economies. EbA holds the potential to tackle multiple challenges like climate change, land degradation and the loss of biodiversity while focussing on the resilience of people and their livelihoods.” - Ulf Jaeckel, Head of Division, German Federal Ministry for the Environment, Climate Action, Nature Conservation and Nuclear Safety (BMUKN). Submission windows will be open between 28 September and 26 October for the small-size grants call , and between 12 October and 16 November for the medium-size grants call . A series of informative webinars shall accompany the calls. Since its launch, the Global EbA Fund has launched seven calls for proposals and has awarded grants to 75 projects at various stages of implementation across 41 countries and covering nine ecosystems. It is helping organisations develop innovative approaches that strengthen resilience while generating knowledge, informing policy and creating enabling conditions for scaling EbA worldwide. Themes: Climate change Nature-based Solutions Topics: Nature-based solutions for climate Regions: Asia Nature 2030 priorities: IUCN teams: Climate Change Team Related event: IUCN at UNCCD COP17 Related content Story 02 Dec, 2026 North Africa's IUCN Members strengthen engagement with the Commission on… For the first time, IUCN Members in North Africa engaged in a dedicated dialogue with the Chair of… Story 26 Nov, 2026 Forests, restoration and climate resilience in focus at COP31 Antalya, Türkiye, 26 November 2026 (IUCN) – At ",
    "initiative co-led by the International Union for Conservation of Nature (IUCN) and the United Nations Environment Programme (UNEP) and funded through the International Climate Initiative (IKI) of the German Federal Ministry for the Environment, Climate Action, Nature Conservation and Nuclear Safety (BMUKN). Photo: IUCN Dr. Grethel Aguilar, IUCN Director General, speaking at a High Ministerial Dialogue at UNCCD COP17 on Finance Day On Finance Day at the seventeenth session of the Conference of the Parties to the United Nations Convention to Combat Desertification (UNCCD COP17) in Mongolia, the Global EbA Fund announced up to USD 7.5 million in new grant funding. Two Calls for Proposals aim to accelerate innovative, scalable, and investable Nature-based Solutions that strengthen climate resilience and advance ecosystem restoration. This marks a major expansion of the Fund, with the eighth call for small-size grants and the first-ever call for medium-size grants opening – broadening support for organisations working at the intersection of land, climate and biodiversity and helping to overcome barriers to scaling-up EbA. Investing in pathways to scale adaptation The launch comes as governments, financial institutions and development partners gather at UNCCD COP17 to address a defining challenge of the decade: mobilising finance at the scale needed to halt land degradation, build drought resilience and advance sustainable development. Despite growing recognition of the role healthy ecosystems play in helping communities adapt to climate change, investment in EbA remains far below what is needed. Many countries, particularly Small Island Developing States (SIDS) and Least Developed Countries (LDCs), face barriers including limited technical capacity, insufficient proven data, fragmented governance and a lack of investment-ready projects. The Global EbA Fund addresses these upstream barriers by supporting initiatives that strengthen institutions, generate evidence, build learning networks and improve investment readiness. \"If we are serious about closing this financing gap, we need to think differently – not only about how much we invest, but what we invest in. We must invest not only in projects, but in the systems needed to scale successful solutions and unlock and expand impactful investment,\" said Dr. Grethel Aguilar, Director General, IUCN. \"Healthy ecosystems are among our strongest allies in building resilience to climate change, yet investment in adaptation remains far below what is required. Through the support of Germany, the Global EbA Fund is providing dedicated funding for EbA, working to tackle the systemic barriers that prevent promising solutions from reaching scale, empowering countries and communities to turn ambition into action and deliver lasting benefits for people, nature, and climate,\" said Martin Krause, Director, Climate Change Division, UN Environment Programme. Two funding windows to accelerate impact The small-size grants call will award grants of up to USD 250,000 each for projects lasting up to 24 months. The call is open to exceptional proposals from ODA-eligible countries with strong potential to scale EbA, with particular emphasis on SIDS and LDCs and other countries currently underrepresented in the Fund’s portfolio. Proposals should address barriers to scaling through stronger institutional and technical capacity, improved data and evidence, knowledge exchange and investment-ready approaches aligned with the International Climate Initiative (IKI) Strategy to 2030 . The new medium-size grants call will award grants of up to USD 500,000 each for projects lasting up to 24 months. The call focuses on unlocking broader systemic change for scaling EbA, with proposals encouraged in three areas: Innovative finance solutions for EbA, including investable business models, stronger climate finance pipelines and mobilisation of public and private investment. EbA for human development and security, supporting climate resilience in fragile and conflict-affected contexts through community-led, conflict-sensitive approaches. Stronger synergies across climate, biodiversity and land agendas, positioning EbA as a practical mechanism for connecting implementation across the Rio Conventions while generating evidence to inform future policy. Both calls are open to national and international NGOs, community-based organisations, Indigenous Peoples’ organisations, universities, re"
   ],
   "opening": "IUCN and UNEP offering USD7.5 million in grants for Ecosystem-based Adaptation projects - News | IUCN Skip to main content About IUCN News & Events Press Blog Regions Asia Eastern and Southern Africa Eastern Europe and Central Asia Europe Mediterranean Mexico, Central America and the Caribbean North America Oceania South America West and Central Africa West Asia Other Sites IUCN Academy IUCN Contributions for Nature IUCN Library IUCN Red List of Threatened Species TM IUCN Grant Management Portal IUCN Green List of Protected and Conserved Areas IUCN World Heritage Outlook IUCN Leaders Forum ECOLEX Protected Planet Union Portal (login required) IUCN Engage (login required) Commission portal (login required) English Our Vision Nature 2030 A call for mobilisation to the entire Union. Vision and Programme Nature 2030 second column IUCN PROGRAMME 2026 - 2029 CONTRIBUTIONS FOR NATURE Our Work Our work Data, analysis, convening and action. Our work THEMES Biodiversity Business engagement Climate change Freshwater and water security Governance - law and rights Nature-based Solutions Ocean and coasts Protected areas and land use REGIONS Asia Eastern and Southern Africa Eastern Europe and Central Asia Europe Mediterranean Mexico, Central America and the Caribbean North America Oceania South America West and Central Africa West Asia OTHER WORK SCIENCE-LED APPROACH INFORMING POLICY SUPPORTING CONSERVATION ACTION GEF AND GCF IMPLEMENTATION IUCN CONVENING IUCN ACADEMY IUCN YOUTH ENGAGEMENT "
@@ -761,17 +763,22 @@
   "url": "https://commonwealthfoundation.com/grants/annual/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-11-28",
+  "checked": "2026-12-04",
   "archive": "https://web.archive.org/web/20261015115955/https://commonwealthfoundation.com/grants/annual/",
-  "title": "One moment, please...",
+  "title": "Open grants call - Commonwealth Foundation",
   "found": {
-   "26 October 2026": false,
-   "Climate and environmental justice": false,
-   "Collective Action": false,
-   "Individual Organisation": false
+   "26 October 2026": true,
+   "Climate and environmental justice": true,
+   "Collective Action": true,
+   "Individual Organisation": true
   },
-  "around": [],
-  "opening": "One moment, please... Loader Please wait while your request is being verified..."
+  "around": [
+   ". Creative projects that do not aim for social or political change. Activities that promote hatred, discrimination or violence; or those that may endanger participants or communities. Electioneering or partisan political communications. Activities that primarily generate private profit or that do not demonstrate a clear public interest or advocacy outcome. The Foundation will only fund the following activities where they meet the relevant conditions : Attendance at, or hosting of, training courses, workshops, conferences or events, where they are: part of a larger project funded by the grant (Individual Organisation Grant); or closely aligned to or support the project’s advocacy objectives (Collective Action Grant). Academic study or research, where it is: part of a larger project funded by the grant (Individual Organisation Grant); or an integral part of the project’s advocacy strategy (Collective Action Grant). Publication of books or films, where they: are part of a larger project funded by the grant (Individual Organisation Grant). This provision does not apply to a creative element of a grant; or form part of a creative advocacy initiative undertaken by a creative organisation (Collective Action Grant). Who we fund Before you apply, please check that you are eligible. Only applications that meet all eligibility criteria will be considered. Individual Organisation Grants Read less Open to not-for-profit civil society organisations and creative organisations registered in eligible Commonwealth Foundation member countries. Applicants must have been registered and operating for at least three years, with a minimum of three years’ demonstrable experience relevant to the proposed project and our strategic impact areas. This may include constructive engagement between civil society and decision-makers, or using arts and creative expression to influence narratives, policy or public discourse. Applicants should also have significant experience of working in the communities where their proposed project will be delivered. The proposed project must, at minimum, be implemented in the applicant organisation’s country of registration. Projects may also be implemented in other eligible countries. Multi-country projects must demonstrate strong local participation by organisations, communities and other relevant actors in each country of implementation. The applicant organisation’s average annual income over the past two years must be less than £2.5 million. The requested grant must not exceed 70% of the applicant organisation’s total annual income, averaged over the past two years. Organisations that are currently implementing a Commonwealth Foundation grant, or have recently completed a grant but have not yet received their final payment, are not eligible to apply. Collective Action Grants Read more Open to not-for-profit networks, such as coalitions, alliances or platforms of civil society organisations (CSOs), community-based organisations (CBOs), groups, creative actors or creative collectives in eligible Commonwealth Foundation member countries. If the network or collective is not a registered organisation, a registered civil society organisation that is a member of the collective must act as lead applicant on its behalf. Networks or collectives must have a minimum of three years’ demonstrable experience relevant to the proposed project and our strategic impact areas. They must also have a minimum of three years’ demonstrable experience relevant to the proposed project and strategic impact area. This may include experience in participatory governance, advocacy, civic participation, community engagement, or using arts and creative expression to ",
+   " income over the past two years must be less than £2.5 million. The requested grant must not exceed 70% of the collective’s or lead applicant organisation’s average annual income over the past two years. Networks, collectives or lead applicant organisations that are currently implementing a Commonwealth Foundation grant, or have recently completed a grant but have not yet received their final payment, are not eligible to apply. Requirements for all projects All proposals must seek to advance at least one of the Foundation’s strategic impact areas: freedom of expression, economic inclusion, or climate and environmental justice. Proposals must also demonstrate how gender and intersectionality have informed their design and will be integrated throughout implementation. We welcome applications that propose the use of creative advocacy to advance change. Creative organisations applying for an Individual Organisation Grant, and creative organisations or creative collectives applying for a Collective Action Grant, should submit a small selection of previous or current work demonstrating their creative practice and relevance to the project. Projects are expected to begin between 1 August 2027 and 30 September 2027. To check your eligibility, please refer to the eligible countries map and complete the eligibility quiz . Eligible Countries Africa Botswana The Gambia Ghana Kenya Kingdom of Eswatini Lesotho Mauritius Mozambique Namibia Rwanda Seychelles Sierra Leone South Africa Uganda Zambia Americas Antigua and Barbuda Bahamas Barbados Belize Canada* (ineligible to apply as a lead applicant) Grenada Guyana Jamaica St Kitts and Nevis St Lucia Asia Bangladesh Brunei Darussalam India Malaysia Maldives Pakistan Sri Lanka Europe Cyprus Malta United Kingdom* (ineligible to apply as a lead applicant) Pacific Australia* (ineligible to apply as a lead applicant) Kiribati New Zealand* ",
+   "t applications. We will only consider completed applications that have been submitted using the online application system. Before applying, you need to set up a SurveyMonkey Apply account. To set up your account, click ‘register’ on the website here . Complete the online application form Read more To apply, you will first need to log in to your SurveyMonkey Apply account and complete and submit an online application form on the website here. The application and supporting documents cannot be emailed to the Foundation. Applications open at 12pm GMT on 23 September 2026 and close at 12pm GMT on 26 October 2026 . Provide the required additional documentation Read more All applicants must submit a completed online application form . All applications must include the following additional documentation: A logic model (using the template provided here ). A clear copy of the applicant’s or lead applicant’s registration certificate . If it does not state that the entity is not-for-profit, include other evidence such as articles of association. Shortlisted applicants whose original documents are not in English will be expected to provide a certified translation. A document listing the names, roles, responsibilities and contact details of the applicant’s or lead applicant’s board members or trustees . If there is no board or trustee structure, upload the relevant governance structure, including roles and responsibilities . Applicants based in India should comply with the Foreign Contrib",
+   "ly £15,000 per year, the applicant may choose to submit either the latest audited accounts or the most recent annual accounts. Annual accounts must include a balance sheet, profit and loss statement and notes, and be signed off by the Board or principal executive officer. The accounts must not be older than December 2024. Grants exceeding £15,000 per year, the applicant must submit the most recent audited accounts, including the accounts and the external auditor’s opinion. They must be signed by the auditor and the Board or principal executive officer and must not be older than December 2024. Collective Action Grant applicants must also provide the collective’s structure, governance, secretariat organisation where applicable, and a full list of current members. Creative applicants should submit a small selection of previous or current work that demonstrates your creative practice and its relevance to the project. You are permitted to share a maxiumum of: Six images Five minutes of video or audio Five pages of writing or relevant digital material All organisational and financial documents must relate to the same legal entity named as the lead applicant. Additional information on accounts is provided below. Note that incomplete applications will not be considered. Check you have successfully submitted your application Read more Filling in the application form does not automatically submit it. Please make sure that after you fill in the application form you go back to the main a"
+  ],
+  "opening": "--> Open grants call - Commonwealth Foundation Skip to content Skip to Navigation Menu About Strategic Plan Open grants call People’s Forum Commonwealth Quilt Poet Laureate Opportunities Short Story Prize Open grants call On this page you'll find everything you need to apply to our annual open grants call. Remember to check eligibility information carefully before applying. What we fund Who we fund How to apply Guidance documents FAQs Sign up for grants alerts Introduction The Foundation’s grants programme supports civil society across the Commonwealth—including grassroots communities and creative actors—to advance meaningful social, cultural and political change. We support projects that seek change through constructive engagement with governments and other decision-makers and/or through creative advocacy: the intentional use of creative practices to influence public discourse, policy, behaviours or decision-making. This year, the Foundation is expanding its funding offer to create new opportunities for civil society networks, coalitions, alliances and collectives, building on several years of support for grassroots communities and creative organisations. Applications must address one or more of our three funding priorities. All applicants are required to demonstrate how they intend to integrate considerations of gender and intersectionality into their project design and implementation. Applicants must check our eligibility criteria thoroughly and read all of the guidance do"
  },
  "src-fo-toyota-intl": {
   "url": "https://www.toyotafound.or.jp/english/grant/international/",
@@ -831,7 +838,7 @@
   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/horizon-hlth-2027-01-envhlth-02.json",
   "status": "OK",
   "http": 200,
-  "checked": "2026-11-28",
+  "checked": "2026-12-04",
   "archive": "",
   "title": "",
   "found": {
@@ -868,8 +875,8 @@
   "url": "https://www.ungm.org/Public/Notice/317698",
   "status": "OK",
   "http": 200,
-  "checked": "2026-11-28",
-  "archive": "",
+  "checked": "2026-12-04",
+  "archive": "https://web.archive.org/web/20261121121716/https://www.ungm.org/Public/Notice/317698",
   "title": "JPN/OSH/2026: Desk review and evidence mapping of occupational exposure to excessive heat and its impacts on workers’ safety and health in Thailand",
   "found": {
    "heat": true,
@@ -887,8 +894,8 @@
   "url": "https://www.who.int/news-room/articles-detail/call-for-consultant-health-sector-capacity-on-heat-air-quality-and-health",
   "status": "OK",
   "http": 200,
-  "checked": "2026-11-28",
-  "archive": "",
+  "checked": "2026-12-04",
+  "archive": "https://web.archive.org/web/20261121121738/https://www.who.int/news-room/articles-detail/call-for-consultant-health-sector-capacity-on-heat-air-quality-and-health",
   "title": "Call for consultant – Health sector capacity on heat, air quality and health",
   "found": {
    "heat": true,
@@ -897,10 +904,10 @@
    "consultant": true
   },
   "around": [
-   "ealth facility assessment GIS centre for health Reports World Health Statistics UHC global monitoring report About WHO About WHO Partnerships Committees and advisory groups Collaborating centres Technical teams Organizational structure Who we are Our work Activities Initiatives General Programme of Work WHO Academy Funding Investment in WHO WHO Foundation Accountability External audit Financial statements Internal audit and investigations Programme Budget Results reports Governance Governing bodies World Health Assembly Executive Board Member States Portal Home / Newsroom / Article / Call for consultant – Health sector capacity on heat, air quality and health Call for consultant – Health sector capacity on heat, air quality and health Deadline: 2 October 2026 18 September 2026 Call for consultant Background The WHO Department of Environment, Climate Change, One Health and Migration (ECO) focuses on integrating climate, nature, and health to address the interconnected risks intensified by climate change and other environmental risk factors. This approach emphasizes the importance of safeguarding planetary health and aligning global climate action with health and sustainability. In line with these activities and as part of WHO's mandate under the Global Action Plan on Climate Change and Health (A78/4), the Updated Road Map for an Enhanced Global Response to the Adverse Health Effects of Air Pollution (EB156/24), and the WHO Beat the Heat initiative, the unit is undertaking a mapping of heat and health activities across WHO. This work will document ongoing and planned heat-related activities across headquarters, regional and country offices and relevant programmes; identify areas of overlap, gaps and opportunities for coordination; and inform a coherent WHO-wide approach to heat and health. The consultancy will also support the development of a comprehensive suite of capacity-building materials and activities to strengthen the health sector's knowledge and capacity to address heat, air pollution, and related environmental health challenges. A consultant is required within the Climate Change, Air Quality, Energy and Health (CAE) unit to contribute to efforts aimed at strengthening the health sector's capacity to address major environmental risk factors such as heat and air pollution. The consultant will contribute to the mapping of heat and health activities across WHO, including data collection, analysis, synthesis and internal consultation; help identify gaps, overlaps, coordination needs and opportunities for collaboration; support the development of training materials, partnership-building efforts, awareness-raising and advocacy activities; and provide policy and technical input to support public health responses to climate change and environmental health risks. Purpose To contribute to the WHO Climate Change, Air Quality, Energy and Health (CAE) unit in strengthening health sector capacity to address environmental risk factors, particularly heat and air pollution, with a specific focus on mapping heat and health activities across WHO, identifying opportunities for coordination and synergies, developing training and capacity-building materials, supporting stakeholder engagement and communication, and providing technical and policy support related to climate change and health. Deliverables Deliverable 1: Produce a mapping of heat and health activities across WHO, including: a structured inventory of ongoing and planned heat-related work across relevant headquarters units, regional offices and programmes; a short synthesis of geographic and thematic coverage; identification of overlaps, gaps, coordination needs and opportunities for synergies; and proposed next steps to support WHO-wide collaboration on heat and health, including under the WHO Forum on Cross-Cutting Activities on Climate Change, Air Quality, Energy and Health. This deliverable includes preparation of a data collection template and interview guide, conducting interviews and collecting inputs from relevant WHO units. Expected by: End of December 2026. Deliverable 2: Contribute to the finalization, launch and dissemination of the updated WHO Air Pollution and Health Training (APHT) Toolkit, including: incorporation of review and refinement of training modules and supporting materials; development and/or adaptation of new modules and case studies, exercises and learning resources; technical review of content to ensure alignment with WHO guidance and current evidence; preparation of launch and dissemination materials; and documentation of opportunities for uptake and implementation by health sector stakeholders. This deliverable includes coordination with technical experts and contributors involved in the development and promotion of the toolkit. Expected by: End of November 2026. Deliverable 3: Provide technical and project support for the implementation of WHO's Beat the Heat initiative and the ATACH Task Team on Heat, including: provide technical inputs and prepare materials to support WHO-led coordination and monitoring of activities such as learning and advocacy materials, technical consultations, webinars and technical exchanges with partners and experts and briefing materials or recommendations to support heat and health action across WHO and partner networks. Expected by: End of December 2026. Deliverable 4: Develop and/or contribute to scientific reports, technical notes, policy briefs and other knowledge products on climate change, air quality and health, including: evidence reviews and synthesis; drafting and editing of technical content; coordination of internal review processes; integration of comments from technical experts and stakeholders; and preparation of presentations, briefing notes and summary documents aligned with WHO norms, standards and strategic priorities. Expected by: Throughout the consultancy period. Deliverable 5: Prepare communication materials and analytical inputs to inform WHO’s advocacy and partnership engagement related to heat, air quality and health, including: information products; status analysis and mapping of partners’ engagement; preparation of agendas, background documents, meeting reports; documentation and synthesis of stakeholder inputs; and identification of opportunities to strengthen collaboration and coordinated action across sectors, programmes and levels of WHO. Expected by: Throughout the consultancy period. Qualifications, experience, skills and languages Educational Qualifications: Essential: First university degree in Public Health, Public Policy, International Relations, Environmental Health, or a related field. Desirable: Advanced university degree (Master's level or higher) in Public Health, Environmental Health, Climate Change, International Development, Public Policy, or a related discipline. Experience Essential: Five to ten years of relevant professional experience in public health, e",
-   "nd health, or related fields. Demonstrated experience in capacity-building initiatives and the development of training materials and learning resources. At least five years of experience in developing and implementing science communication, awareness-raising, and advocacy activities, including multi-stakeholder engagement. Experience working in international and multicultural environments. Desirable: Experience in project management. Experience conducting mapping exercises, desk reviews, stakeholder consultations and synthesis of programme information, preferably in climate change and health, heat and health, environmental health, or global health settings. Experience planning and coordinating events and meetings involving government representatives, multilateral organizations, non-governmental organizations, academia, and other stakeholders. Skills/Knowledge: Strong writing and editing skills, including the preparation of training materials, policy briefs, advocacy products, communication materials, and technical documents. Excellent interpersonal, networking, and communication skills. Ability to work effectively in international and multicultural environments. Sound knowledge of the health impacts of climate change, heat, air pollution, and the social and environmental determinants of health. Ability to coordinate with multiple stakeholders, collect and synthesize inputs from different teams and offices, manage competing priorities, and translate findings into clear technical summaries and actionable recommendations. Languages and level required (Basic/Intermediate/Expert): Essential: English: Expert. Desirable: Knowledge of other UN languages would be an asset. Location Off site. Travel The consultant may be expected to travel to attend relevant meetings. Dates to be confirmed as the workload evolves. Remuneration and budget Daily rate range USD 350 499 Monthly rate range USD 7,000 - 9,980 Expected duration of contract 5 months Contact & application process If you are interested, please send your CV and cover letter by 2 October 2026 to WHO's climate change, air quality, energy and health team ( climatehealthmonitoring@who.int ) and add \" Consultancy heat, air quality and health \" to the email's subject. Further questions about this call can be directed using the above contact email address. Related Highlight WHO's Technical Work on Climate Change and Health WHO's Technical Work on Air Quality, Energy and Health Regions Africa Americas Eastern Mediterranean Europe South-East Asia Western Pacific Policies Cybersecurity Ethics Information disclosure Permissions and licensing Preventing sexual exploitation Terms of use About us Careers Frequently asked questions Library Procurement Publications Contact us Newsletters Report misconduct Privacy policy © 2026 WHO"
+   "Financial statements Internal audit and investigations Programme Budget Results reports Governance Governing bodies World Health Assembly Executive Board Member States Portal Global Regions WHO Regional websites Africa Americas South-East Asia Europe Eastern Mediterranean Western Pacific Select language Select language English العربية 中文 Fran ais Русский Espa ol Home Health Topics All topics A B C D E F G H I J K L M N O P Q R S T U V W X Y Z Resources Fact sheets Facts in pictures Multimedia Podcasts Publications Questions and answers Tools and toolkits Popular Dengue Endometriosis Excessive heat Herpes Mental disorders Mpox Countries All countries A B C D E F G H I J K L M N O P Q R S T U V W X Y Z Regions Africa Americas Europe Eastern Mediterranean South-East Asia Western Pacific WHO in countries Data by country Country presence Country cooperation strategies Country office profiles Strengthening country offices Newsroom Newsroom News releases Statements Campaigns Events Feature stories Speeches Commentaries Photo library Headlines Emergencies In focus Cholera Ebola disease Israel and the occupied Palestinian territory Middle East Sudan Ukraine Latest Disease Outbreak News Situation reports Rapid risk assessments Weekly Epidemiological Record WHO in emergencies Surveillance Alert and response Operations Research Funding Partners Health emergency appeals International Health Regulations Independent Oversight and Advisory Committee Data Data at WHO Data hub Global Health Es",
+   "ealth facility assessment GIS centre for health Reports World Health Statistics UHC global monitoring report About WHO About WHO Partnerships Committees and advisory groups Collaborating centres Technical teams Organizational structure Who we are Our work Activities Initiatives General Programme of Work WHO Academy Funding Investment in WHO WHO Foundation Accountability External audit Financial statements Internal audit and investigations Programme Budget Results reports Governance Governing bodies World Health Assembly Executive Board Member States Portal Home / Newsroom / Article / Call for consultant – Health sector capacity on heat, air quality and health Call for consultant – Health sector capacity on heat, air quality and health Deadline: 2 October 2026 18 September 2026 Call for consultant Background The WHO Department of Environment, Climate Change, One Health and Migration (ECO) focuses on integrating climate, nature, and health to address the interconnected risks intensified by climate change and other environmental risk factors. This approach emphasizes the importance of safeguarding planetary health and aligning global climate action with health and sustainability. In line with these activities and as part of WHO's mandate under the Global Action Plan on Climate Change and Health (A78/4), the Updated Road Map for an Enhanced Global Response to the Adverse Health Effects of Air Pollution (EB156/24), and the WHO Beat the Heat initiative, the unit is undertaking a mapping of heat and health activities across WHO. This work will document ongoing and planned heat-related activities across headquarters, regional and country offices and relevant programmes; identify areas of overlap, gaps and opportunities for coordination; and inform a coherent WHO-wide approach to heat and health. The consultancy will also support the development of a comprehensive suite of capacity-building materials and activities to strengthen the health sector's knowledge and capacity to address heat, air pollution, and related environmental health challenges. A consultant is required within the Climate Change, Air Quality, Energy and Health (CAE) unit to contribute to efforts aimed at strengthening the health sector's capacity to address major environmental risk factors such as heat and air pollution. The consultant will contribute to the mapping of heat and health activities across WHO, including data collection, analysis, synthesis and internal consultation; help identify gaps, overlaps, coordination needs and opportunities for collaboration; support the development of training materials, partnership-building efforts, awareness-raising and advocacy activities; and provide policy and technical input to support public health responses to climate change and environmental health risks. Purpose To contribute to the WHO Climate Change, Air Quality, Energy and Health (CAE) unit in strengthening health sector capacity to address environmental risk factors, particularly heat and air pollution, with a specific focus on mapping heat and health activities across WHO, identifying opportunities for coordination and synergies, developing training and capacity-building materials, supporting stakeholder engagement and communication, and providing technical and policy support related to climate change and health. Deliverables Deliverable 1: Produce a mapping of heat and health activities across WHO, including: a structured inventory of ongoing and planned heat-related work across relevant headquarters units, regional offices and programmes; a short synthesis of geographic and thematic coverage; identification of overlaps, gaps, coordination needs and opportunities for synergies; and proposed next steps to support WHO-wide collaboration on heat and health, including under the WHO Forum on Cross-Cutting Activities on Climate Change, Air Quality, Energy and Health. This deliverable includes preparation of a data collection template and interview guide, conducting interviews and collecting inputs from relevant WHO units. Expected by: End of December 2026. Deliverable 2: Contribute to the finalization, launch and dissemination of the updated WHO Air Pollution and Health Training (APHT) Toolkit, including: incorporation of review and refinement of training modules and supporting materials; development and/or adaptation of new modules and case studies, exercises and learning resources; technical review of content to ensure alignment with WHO guidance and current evidence; preparation of launch and dissemination materials; and documentation of opportunities for uptake and implementation by health sector stakeholders. This deliverable includes coordination with technical experts and contributors involved in the development and promotion of the toolkit. Expected by: End of November 2026. Deliverable 3: Provide technical and project support for the implementation of WHO's Beat the Heat initiative and the ATACH Task Team on Heat, including: provide technical inputs and prepare materials to support WHO-led coordination and monitoring of activities such as learning and advocacy materials, technical consultations, webinars and technical exchanges with partners and experts and briefing materials or recommendations to support heat and health action across WHO and partner networks. Expected by: End of December 2026. Deliverable 4: Develop and/or contribute to scientific reports, technical notes, policy briefs and other knowledge products on climate change, air quality and health, including: evidence reviews and synthesis; drafting and editing of technical content; coordination of internal review processes; integration of comments from technical experts and stakeholders; and preparation of presentations, briefing notes and summary documents aligned with WHO norms, standards and strategic priorities. Expected by: Throughout the consultancy period. Deliverable 5: Prepare communication materials and analytical inputs to inform WHO’s advocacy and partnership engagement related to heat, air quality and health, including: information products; status analysis and mapping of partners’ engagement; preparation of agendas, background documents, meeting reports; documentation and synthesis of stakeholder inputs; and identification of opportunities to strengthen collaboration and coordinated action across sectors, programmes and levels of WHO. Expected by: Throughout the consultancy period. Qualifications, experience, skills and languages Educational Qualifications: Essential: First university degree in Public Health, Public Policy, International Relations, Environmental Health, or a related field. Desirable: Advanced university degree (Master's level or higher) in Public Health, Environmental Health, Climate Change, International Development, Public Policy, or a related discipline. Experience Essential: Five to ten years of relevant professional experience in public health, e"
   ],
-  "opening": "Call for consultant – Health sector capacity on heat, air quality and health Skip to main content Global Regions WHO Regional websites Africa Americas South-East Asia Europe Eastern Mediterranean Western Pacific Select language Select language English العربية 中文 Fran ais Русский Espa ol Home Health Topics All topics A B C D E F G H I J K L M N O P Q R S T U V W X Y Z Resources Fact sheets Facts in pictures Multimedia Podcasts Publications Questions and answers Tools and toolkits Popular Dengue Endometriosis Excessive heat Herpes Mental disorders Mpox Countries All countries A B C D E F G H I J K L M N O P Q R S T U V W X Y Z Regions Africa Americas Europe Eastern Mediterranean South-East Asia Western Pacific WHO in countries Data by country Country presence Country cooperation strategies Country office profiles Strengthening country offices Newsroom Newsroom News releases Statements Campaigns Events Feature stories Speeches Commentaries Photo library Headlines Emergencies In focus Cholera Ebola disease Israel and the occupied Palestinian territory Middle East Sudan Ukraine Latest Disease Outbreak News Situation reports Rapid risk assessments Weekly Epidemiological Record WHO in emergencies Surveillance Alert and response Operations Research Funding Partners Health emergency appeals International Health Regulations Independent Oversight and Advisory Committee Data Data at WHO Data hub Global Health Estimates Health inequality Global Health Observatory Dashboards Triple Billion"
+  "opening": "Call for consultant – Health sector capacity on heat, air quality and health Skip to main content Regions World Health Organization Africa Americas Eastern Mediterranean Europe South-East Asia Western Pacific English العربية 中文 Fran ais Русский Espa ol Cancel Menu Health topics Countries Newsroom Emergencies Data About WHO Cancel English العربية 中文 Fran ais Русский Espa ol All topics Fact sheets Questions and answers Resources Multimedia Podcasts Publications Tools and toolkits All countries A B C D E F G H I J K L M N O P Q R S T U V W X Y Z Regions Africa Americas Europe Eastern Mediterranean South-East Asia Western Pacific WHO in countries Data by country Country presence Country cooperation strategies Country office profiles Strengthening country offices All news News releases Statements Campaigns Events Feature stories Speeches Photo library Focus on Cholera upsurge Ebola disease Israel and occupied Palestinian territory Middle East Sudan Ukraine Latest Disease Outbreak News Situation reports Rapid risk assessments Weekly Epidemiological Record WHO in emergencies Surveillance Alert and response Operations Research Funding Partners Health emergency appeals International Health Regulations Independent Oversight and Advisory Committee Data at WHO Data hub Global Health Estimates Health inequality Global Health Observatory Dashboards Triple Billion Progress Health Inequality Monitor Delivery for impact COVID-19 dashboard Data collection Classifications SCORE Surveys Civil re"
  },
  "src-fo-hghi-burke": {
   "url": "https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/",
@@ -926,8 +933,8 @@
   "url": "https://careers.nus.edu.sg/job/Research-Fellow-%28HRPC%29/27881-en_GB",
   "status": "OK",
   "http": 200,
-  "checked": "2026-11-28",
-  "archive": "",
+  "checked": "2026-12-04",
+  "archive": "https://web.archive.org/web/20261201195909/https://careers.nus.edu.sg/job/Research-Fellow-(HRPC)/27881-en_GB",
   "title": "Job Details | National University of Singapore",
   "found": {
    "Research Fellow": false,
@@ -944,8 +951,8 @@
   "url": "https://careers.nus.edu.sg/job/Research-Fellow-%28Urban-Microclimate-Modeling-and-Graph-Neural-Networks%29/33563-en_GB",
   "status": "OK",
   "http": 200,
-  "checked": "2026-11-28",
-  "archive": "",
+  "checked": "2026-12-04",
+  "archive": "https://web.archive.org/web/20261201195935/https://careers.nus.edu.sg/job/Research-Fellow-(Urban-Microclimate-Modeling-and-Graph-Neural-Networks)/33563-en_GB",
   "title": "Research Fellow (Urban Microclimate Modeling and Graph Neural Networks) Job Details | National University of Singapore",
   "found": {
    "Research Fellow": true,
@@ -963,8 +970,8 @@
   "url": "https://careers.nus.edu.sg/job/Research-Fellow-%28Data-Science-HRPC%29/30161-en_GB",
   "status": "OK",
   "http": 200,
-  "checked": "2026-11-28",
-  "archive": "",
+  "checked": "2026-12-04",
+  "archive": "https://web.archive.org/web/20261201195955/https://careers.nus.edu.sg/job/Research-Fellow-(Data-Science-HRPC)/30161-en_GB",
   "title": "Job Details | National University of Singapore",
   "found": {
    "Research Fellow": false,
@@ -995,7 +1002,7 @@
   "url": "https://www.ifrc.org/jobs",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-11-28",
+  "checked": "2026-12-04",
   "archive": "https://web.archive.org/web/20250608061818/https://www.ifrc.org/jobs",
   "title": "",
   "found": {
@@ -1003,7 +1010,7 @@
    "consultant": false
   },
   "around": [],
-  "opening": " IFRC jobs list | IFRC Skip to main content English Français Español العربية Donate Notifications The latest content notifications based on your preferences . Happening now --> --> Emergency Appeals --> --> Disaster Response Emergency Fund (DREF) --> --> --> --> Anticipatory Pillar of the DREF IFRC GO IFRC network country plans --> --> Media Hub --> --> Press releases Articles The Red Vest Podcast Red Cross Red Crescent Magazine --> --> Advocacy hub --> --> Climate crisis Supporting people on the move Localization Community focus for global health risks --> --> --> --> Covid-19 What is a disaster? Learn about different hazards Learn more --> --> Our work --> --> Disasters, Climate and Crises --> --> Climate-smart disaster risk reduction --> --> --> --> --> --> --> --> --> --> Migration and displacement --> --> --> --> Cash and voucher assistance --> --> --> --> --> --> Health and care --> --> Community health --> --> --> --> --> --> --> --> Emergency health --> --> --> --> Water, sanitation and hygiene First aid --> --> National Society Development --> --> Funds for National Society Development --> --> --> --> Branch development Guidance for National Society Statutes --> --> Inclusion, protection and engagement --> --> Education --> --> --> --> Protection, gender and inclusion Youth engagement --> --> --> --> Community engagement and accountability --> --> --> --> --> --> --> --> Global plan 2022 Global plan Our work in a world facing increased humanitarian needs Learn more -"
+  "opening": ""
  },
  "src-fo-legacy-gcp": {
   "url": "https://globalcoolingprize.org/grand-winners-press-release/",
@@ -1105,8 +1112,8 @@
   "url": "https://www.socialalpha.org/techtonic-innovations-in-clean-energy-2026/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-11-28",
-  "archive": "",
+  "checked": "2026-12-04",
+  "archive": "https://web.archive.org/web/20261128130406/https://www.socialalpha.org/techtonic-innovations-in-clean-energy-2026/",
   "title": "Techtonic Innovations in Clean Energy 2026 - SocialAlpha",
   "found": {
    "2026": true,
@@ -1207,8 +1214,8 @@
   "url": "https://challenges.adb.org/en/challenges/tic-coldchain",
   "status": "OK",
   "http": 200,
-  "checked": "2026-11-28",
-  "archive": "",
+  "checked": "2026-12-04",
+  "archive": "https://web.archive.org/web/20261129110613/https://challenges.adb.org/en/challenges/tic-coldchain",
   "title": "ADB Challenges - Bridging the Cold Chain Gap",
   "found": {
    "2026": true,
@@ -1286,8 +1293,8 @@
   "url": "https://www.prosperglobalventures.com/climate-lab",
   "status": "OK",
   "http": 200,
-  "checked": "2026-11-28",
-  "archive": "",
+  "checked": "2026-12-04",
+  "archive": "https://web.archive.org/web/20261129110645/https://www.prosperglobalventures.com/climate-lab",
   "title": "Climate Lab &mdash; Prosper Global Ventures | Supporting visionary entrepreneurs to deliver impact at scale (Copy)",
   "found": {
    "2026": true,
@@ -1427,18 +1434,22 @@
   "url": "https://10across.org/10xprize/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-11-28",
+  "checked": "2026-12-04",
   "archive": "https://web.archive.org/web/20260811105016/https://10across.org/10xprize/",
-  "title": "One moment, please...",
+  "title": "10X PRIZE: Clean Cooling Student Competition Update - Ten Across",
   "found": {
-   "2026": false,
-   "PRIZE": false,
-   "apply": false,
+   "2026": true,
+   "PRIZE": true,
+   "apply": true,
    "applications": false,
    "closed": false
   },
-  "around": [],
-  "opening": "One moment, please... Please wait while your request is being verified..."
+  "around": [
+   "e in the People’s Choice Award competition where the public-at-large was invited to select their favorite clean cooling solution via an online voting process. Semi-finalist teams included solutions from the University of South Florida, Arizona State University, California State University Fresno and UC Berkeley. The $10,000 People’s Choice award was given to Loyola University of New Orleans , who will use the additional award proceeds to support further development of their team’s Green Roofs are COOL initiative. By linking academic innovation with community implementation, the Ten Across 10X PRIZE demonstrates how universities, nonprofit partners, and philanthropy can work together to accelerate practical solutions that help communities adapt to rising temperatures. As the Floe SmartFan enters its testing phase in Habitat for Humanity homes, it represents not only a successful student innovation, but also a model for translating research into measurable community impact. A Special Thanks to Our Competition Judges Reflecting the multidisciplinary nature of the competition, Ten Across selected judges from diverse backgrounds to evaluate team submission materials in addition to pitch competition presentations to choose the finalist teams, and ultimately select one grand prize winner. The judges panel included: Shannon Clancy , Chief Executive Officer, St. Vincent de Paul Society-Phoenix, Arizona Anne Congilanese , Chief Resilience Officer, City of Jacksonville, Florida Kristopher Eclarino , Technical Project Manager, Climate Reserve, Los Angeles, California David Hondula , Director of Heat Response and Mitigation for the City of Phoenix, Arizona Steven Lewis , Principal, ZGF Architects, LLP “The 10X Prize Clean Cooling Competition showcased talented teams from across the country who showed us what the future of innovative solutions to climate challenges look like. But even more, it demonstrated the power of what’s possible when caring, committed people come together to learn from and care for one another and their community.” Shannon M. Clancy, The Rob and Melani Walton Endowed CEO of St. Vincent DePaul Society – Phoenix, A rizona Competition Overview Ten Across is launching a new student competition designed to inspire the development of new and innovative solutions to address the impacts of extreme heat in poor and underserved communities in the Ten Across region. Five teams will be selected to present their solutions to a panel of expert judges. The winning team solution will receive a $100K prize: $25K to go to the student team’s institution and an additional $75K grant to prototype the solution. Fifty thousand dollars will be given to the grand prize winner’s community partner to support implementation of the winning solution. The remaining four finalist teams will each receive $10K. A $10K People’s Choice prize will also be awarded. This competition is made possible through the generous sponsorship of the Clean Cooling Collaborative , a philanthropic initiative of the ClimateWorks Foundation , working to create a future with efficient, climate-friendly cooling for all. The Context : Adapting to a Hotter Future The most recent UN IPCC AR6 Synthesis Report highlights a troubling heat trajectory—the planet is getting hotter and disadvantaged communities are being hardest hit. Recent analysis from First Street Foundation predicts an “extreme heat belt” may form in the US by 2053 with 107 million Americans seeing temperatures above 125-degree Fahrenheit. In some cases, populated areas will become virtually unlivable while others will continue to experience and adapt to more intense and frequent heat waves with poorer and underserved communities being impacted the most. This scenario is playing",
+   "tter planet. Whether mechanical, passive, or policy driven, new options need to be responsive to local conditions and communities where creative thinking and adaptive problem solving will be required. To meet this challenge, Ten Across is hosting a competition to addresses the issue of needed clean cooling solutions, leveraging this selected geography, to foster innovative and viable solutions. In the process, the goal is also to encourage the exchange of ideas to generate a greater sense of community and common purpose around the extreme heat and decarbonization challenges before us. Who Can Apply Student teams of 3-5 students with at least one faculty lead from colleges and universities residing within the 8-state U.S. I-10 transect region are invited to participate in the competition. Student teams must bring together different study areas, skillsets, and perspectives to insure a comprehensive approach to the challenge. Teams will also be required to identify a community partner organization to work/consult with the team to inform solution responses and to be prepared to work with the winning team to implement the solution in a designated community location. Awards and Recognition This is an ideas competition but one with an intent to implement the winning solution. All entries will be available on the competition website with five finalists selected from the submissions. All finalist teams will be invited to present their presentation to a jury of topic experts. The winning team solution will receive a $100K prize: $25K to go to the student team’s institution and an additional $75K grant to prototype the solution. Fifty thousand dollars will be given to the grand prize winner’s community partner to support implementation of the winning solution. The remaining four finalist teams will each receive $10K. A $10K People’s Choice prize will also be awarded. Timeline Below is a high-level timeline to assist with planning. Note dates are subject to change. Competition Announced April 2023 Competition Launches September 5, 2023 Intent to Apply Deadline December 15, 2023 Final Application Deadline January 31, 2024 People’s Choice $10K Award Online Voting February 5 March 19, 2024 Finalists Announced February 14, 2024 Pitch Presentations March 19, 2024 10X Prize Winning Team Announced March 19, 2024 Prototype and Testing Executed March December 2024 Resources Download 10X PRIZE Overview Packet Media Release: March 20, 2024 ASU’s Ten Across Initiative Announces 10X Prize Clean Cooling Solution Grand Prize, Finalists, and People’s Choice Awards Media Release: Arizona State University’s Ten Across initiative invites college students from across the southern U.S. to compete for the 10X PRIZE Clean Cooling Student Competition $100K award. To receive updates and deadline reminders please submit the form below. Send Me Updates * indicates required Email Address * First Name * Last Name * Organization Institution * Questions? For questions regarding the competition please contact Rae Ulrich . Competition Sponsors The competition is offered in partnership with the Ten Across Initiative and the ClimateWorks Foundation Clean Cooling Collaborative. The Clean Cooling Collaborative is a philanthropic initiative of ClimateWorks Foundation that is working to create a future with efficient, climate-friendly cooling for all. Both organizations share an ongoing commitment to supporting and raising interest among young entrepreneurs to envision and create scalable solutions to address the world’s most pressing climate challenge. Tags: California Nevada Arizona New Mexico Texas Louisia",
+   "rds and Pramod Khargonekar on California’s Climate Forecast Podcast $7 Billion Bet Against the Next Big Storm: Rob Rogers on Protecting the Houston Ship Channel Podcast Election Integrity on the I-10: Three County Officials on Earning Voters’ Trust Subscribe Join the Ten Across network. Sign up for email updates. Subscribe to Ten Across \" * \" indicates required fields Email Address * First Name Last Name CAPTCHA Send Issues Water Energy Commerce Governance Land Use Equity Risk Insights Podcast Blog Videos Articles Events About Our team FAQs Collaborate with us Contact Twitter Facebook YouTube 2026 Ten Across Privacy Policy"
+  ],
+  "opening": "10X PRIZE: Clean Cooling Student Competition Update - Ten Across Show Menu Menu Hide Menu About Ten Across Update The case for 10X Our team FAQs Collaborate with us Support Ten Across Contact Us Issues Water Energy Commerce Governance Land Use Equity Risk Insights Podcast Blog Videos Articles Events 2027 Convergence San Antonio TX 2025 Convergence Jacksonville 2023 Los Angeles Summit 2023 Houston Summit Jesse Keenan On Climate, Cities, and the Inevitable Population Shift Abrahm Lustgarten Interview + Book Signing Jeff Goodell Interview + Book Signing Course Resources Framework for a Heat-Ready Nation Water Resources 10X PRIZE Twitter Facebook YouTube Search Close 10X PRIZE: Clean Cooling Student Competition Update July 22, 2026 From Student Competition to Community Impact: Ten Across 10X PRIZE Grand Prize Solution Begins Installation in Habitat for Humanity Homes More than two years after winning the inaugural Ten Across 10X PRIZE Clean Cooling Student Competition , Northern Arizona University’s Floe SmartFan has reached an important milestone: the first prototypes have now been installed in Habitat for Humanity of Northern Arizona starter homes, demonstrating how student-led innovation can translate into practical solutions for communities facing increasing heat challenges. The installations, completed in May 2026 at Habitat for Humanity’s Timber Sky development in Flagstaff, Arizona, mark the transition from award-winning concept to real-world application. The prototype sys"
  },
  "src-fo-legacy-tomkat-transfer": {
   "url": "https://tomkat.stanford.edu/innovation-transfer",
@@ -1483,7 +1494,7 @@
   "url": "https://careers.un.org/jobSearchDescription/287135?language=en",
   "status": "OK",
   "http": 200,
-  "checked": "2026-11-28",
+  "checked": "2026-12-04",
   "archive": "https://web.archive.org/web/20261128125408/https://careers.un.org/jobSearchDescription/287135?language=en",
   "title": "UN Careers",
   "found": {
@@ -1494,7 +1505,7 @@
    "Deadline": false
   },
   "around": [],
-  "opening": "UN Careers --> --> --> Welcome to the UN Careers website This is the main content of our website. UN Careers --> --> --> Welcome to the UN Careers website This is the main content of our website."
+  "opening": "UN Careers --> --> --> Welcome to the UN Careers website This is the main content of our website."
  },
  "src-fo-uncareers-287135-api": {
   "url": "https://careers.un.org/api/public/opening/jo/287135/en",
@@ -1571,7 +1582,7 @@
   "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Programme-Manager%2C-Heat-Resilience-&-Performance-Centre-%282-year-contract%29-Kent/58818644/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-11-28",
+  "checked": "2026-12-04",
   "archive": "",
   "title": "Programme Manager, Heat Resilience &amp; Performance Centre (2-year contract) Job Details | National University of Singapore",
   "found": {
@@ -1632,7 +1643,7 @@
   "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Assistant-Professor-NUS/59328944/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-11-28",
+  "checked": "2026-12-04",
   "archive": "",
   "title": "Assistant Professor Job Details | National University of Singapore",
   "found": {
@@ -1683,7 +1694,7 @@
   "url": "https://www.nrdcindia.org/careers",
   "status": "OK",
   "http": 200,
-  "checked": "2026-11-28",
+  "checked": "2026-12-04",
   "archive": "https://web.archive.org/web/20260717212345/https://nrdcindia.org/careers",
   "title": "NRDC",
   "found": {
@@ -1702,8 +1713,8 @@
   "url": "https://www.nrdcindia.org/jobdetail/Analyst-Consultant-CEHSC",
   "status": "OK",
   "http": 200,
-  "checked": "2026-11-28",
-  "archive": "",
+  "checked": "2026-12-04",
+  "archive": "https://web.archive.org/web/20261128130051/https://www.nrdcindia.org/jobdetail/Analyst-Consultant-CEHSC",
   "title": "NRDC",
   "found": {
    "Centre of Excellence for Heat Resilience and Sustainable Cooling": true,
@@ -1727,8 +1738,8 @@
   "url": "https://www.nrdcindia.org/jobdetail/Senior-Analyst-Consultant-CEHSC",
   "status": "OK",
   "http": 200,
-  "checked": "2026-11-28",
-  "archive": "",
+  "checked": "2026-12-04",
+  "archive": "https://web.archive.org/web/20261201200118/https://www.nrdcindia.org/jobdetail/Senior-Analyst-Consultant-CEHSC",
   "title": "NRDC",
   "found": {
    "Centre of Excellence for Heat Resilience and Sustainable Cooling": true,
@@ -1779,8 +1790,8 @@
   "url": "https://www.nrdcindia.org/jobdetail/Climate-resilience-associate",
   "status": "OK",
   "http": 200,
-  "checked": "2026-11-28",
-  "archive": "",
+  "checked": "2026-12-04",
+  "archive": "https://web.archive.org/web/20261128130217/https://www.nrdcindia.org/jobdetail/Climate-resilience-associate",
   "title": "NRDC",
   "found": {
    "CLIMATE RESILIENCE ASSOCIATE": true,
@@ -1802,8 +1813,8 @@
   "url": "https://www.nrdcindia.org/jobdetail/Director-of-program",
   "status": "OK",
   "http": 200,
-  "checked": "2026-11-28",
-  "archive": "",
+  "checked": "2026-12-04",
+  "archive": "https://web.archive.org/web/20261129110439/https://www.nrdcindia.org/jobdetail/Director-of-program",
   "title": "NRDC",
   "found": {
    "Director of Program": true,
@@ -1841,8 +1852,8 @@
   "url": "https://selcofoundation.org/careers/program-manager-disaster-climate-resilience/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-11-28",
-  "archive": "",
+  "checked": "2026-12-04",
+  "archive": "https://web.archive.org/web/20261129110510/https://selcofoundation.org/careers/program-manager-disaster-climate-resilience/",
   "title": "Selco Foundation - Home",
   "found": {
    "Program Manager": true,
@@ -1881,8 +1892,8 @@
   "url": "https://heathealth.info/news/new-regional-initiative-documenting-traditional-cultural-practices-of-heat-management-in-southeast-asia/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-11-28",
-  "archive": "",
+  "checked": "2026-12-04",
+  "archive": "https://web.archive.org/web/20261129110549/https://heathealth.info/news/new-regional-initiative-documenting-traditional-cultural-practices-of-heat-management-in-southeast-asia/",
   "title": "New Regional Initiative Documenting Traditional &amp; Cultural Practices of Heat Management in Southeast Asia | Global Heat Health Information Network",
   "found": {
    "18 December 2026": true,

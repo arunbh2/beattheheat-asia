@@ -1,0 +1,168 @@
+{
+ "about": "Leads from the heat network sweep (tools/opportunities-sweep.js). Leads for review, never published records; fetched text is untrusted data.",
+ "cycle": "2026-11-30",
+ "orgs": {
+  "escap": [
+   {
+    "url": "https://www.unescap.org/jobs/internships",
+    "title": "Careers",
+    "link_text": "Internship Opportunities",
+    "from": "https://www.unescap.org/jobs",
+    "heat": [],
+    "related": [
+     "disaster risk"
+    ],
+    "deadline_text": "Deadline: 05 December 2026",
+    "evidence": "vestment, Enterprise and Business Innovation Transport Environment And Development Information And Communication Technology, Science, Technology And Innovation Disaster Risk Reduction Social Development Statistics Energy Advisory Committee of Permanent Representatives Official Documents ESCAP Resolutions 2030 Agenda Overview Means"
+   },
+   {
+    "url": "https://www.unescap.org/procurement/expression-of-interest",
+    "title": "Procurement",
+    "link_text": "Expression of Interest",
+    "from": "https://www.unescap.org/procurement",
+    "heat": [],
+    "related": [
+     "disaster risk"
+    ],
+    "deadline_text": null,
+    "evidence": "vestment, Enterprise and Business Innovation Transport Environment And Development Information And Communication Technology, Science, Technology And Innovation Disaster Risk Reduction Social Development Statistics Energy Advisory Committee of Permanent Representatives Official Documents ESCAP Resolutions 2030 Agenda Overview Means"
+   }
+  ],
+  "homenet": [
+   {
+    "url": "https://www.wiego.org/news/africa-informal-workers-rights-guidelines/",
+    "title": "Call for Comments: Guidelines on the Protection of the Rights of Workers in the Informal Economy in Africa",
+    "link_text": "Call for Comments: Guidelines on the Protection of the Rights of Workers in the Informal Economy in Africa Read More",
+    "from": "https://www.wiego.org/work-with-us/",
+    "heat": [],
+    "related": [
+     "climate resilience",
+     "occupational health"
+    ],
+    "deadline_text": null,
+    "evidence": "ries Adapting Human Rights Due Diligence to the Realities of Home-Based Work Read More Why investing in workplace infrastructure is essential for strengthening climate resilience Read More News & Events Newsroom WIEGO calls for stronger protection and a rights-based approach to formalization for workers in informal employment at OECD re"
+   }
+  ],
+  "wiego": [
+   {
+    "url": "https://www.wiego.org/news/africa-informal-workers-rights-guidelines/",
+    "title": "Call for Comments: Guidelines on the Protection of the Rights of Workers in the Informal Economy in Africa",
+    "link_text": "Call for Comments: Guidelines on the Protection of the Rights of Workers in the Informal Economy in Africa Read More",
+    "from": "https://www.wiego.org/work-with-us/",
+    "heat": [],
+    "related": [
+     "climate resilience",
+     "occupational health"
+    ],
+    "deadline_text": null,
+    "evidence": "ries Adapting Human Rights Due Diligence to the Realities of Home-Based Work Read More Why investing in workplace infrastructure is essential for strengthening climate resilience Read More News & Events Newsroom WIEGO calls for stronger protection and a rights-based approach to formalization for workers in informal employment at OECD re"
+   }
+  ],
+  "janpahal": [
+   {
+    "url": "https://www.wiego.org/news/africa-informal-workers-rights-guidelines/",
+    "title": "Call for Comments: Guidelines on the Protection of the Rights of Workers in the Informal Economy in Africa",
+    "link_text": "Call for Comments: Guidelines on the Protection of the Rights of Workers in the Informal Economy in Africa Read More",
+    "from": "https://www.wiego.org/work-with-us/",
+    "heat": [],
+    "related": [
+     "climate resilience",
+     "occupational health"
+    ],
+    "deadline_text": null,
+    "evidence": "ries Adapting Human Rights Due Diligence to the Realities of Home-Based Work Read More Why investing in workplace infrastructure is essential for strengthening climate resilience Read More News & Events Newsroom WIEGO calls for stronger protection and a rights-based approach to formalization for workers in informal employment at OECD re"
+   }
+  ],
+  "aon": [
+   {
+    "url": "https://www.aon.com/en/insights/articles/pay-transparency-can-lead-to-better-equity-across-benefits?collection=a0c616c3-6700-4cdf-956c-639f55f279d8&parentUrl=/en/insights/articles/2025-life-sciences-outlook",
+    "title": "Pay Transparency Can Lead to Better Equity Across Benefits",
+    "link_text": "Pay Transparency Can Lead to Better Equity Across Benefits",
+    "from": "https://www.aon.com/en/insights/articles/2025-life-sciences-outlook",
+    "heat": [
+     "extreme heat",
+     "heatwave",
+     "heat risk"
+    ],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "dvisory Steps Article 7 mins Unlocking Capacity and Capital in a Challenging Construction Risk Market Article 7 mins Protecting North American Contractors from Extreme Heat Risks with Parametric Article 5 mins How Climate Modeling Can Mitigate Risks and Improve Resilience in the Construction Industry Report 1 mins Construction Ris"
+   },
+   {
+    "url": "https://www.aon.com/en/insights/articles/how-an-outsourced-chief-investment-officer-can-help-improve-governance-and-manage-complexity?collection=29da4b7b-a0c3-4034-998c-53bb528566eb&parentUrl=/en/insights/articles/2025-life-sciences-outlook",
+    "title": "How an Outsourced Chief Investment Officer Can Help Improve Governance and Manage Complexity",
+    "link_text": "How an Outsourced Chief Investment Officer Can Help Improve Governance and Manage Complexity",
+    "from": "https://www.aon.com/en/insights/articles/2025-life-sciences-outlook",
+    "heat": [
+     "extreme heat",
+     "heatwave",
+     "heat risk"
+    ],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "dvisory Steps Article 7 mins Unlocking Capacity and Capital in a Challenging Construction Risk Market Article 7 mins Protecting North American Contractors from Extreme Heat Risks with Parametric Article 5 mins How Climate Modeling Can Mitigate Risks and Improve Resilience in the Construction Industry Report 1 mins Construction Ris"
+   }
+  ],
+  "paa": [
+   {
+    "url": "https://philanthropyasiaalliance.org/insights/blog/the-evolving-landscape-of-asian-philanthropy--a-call-for-strategic-giving",
+    "title": "The Evolving Landscape of Asian Philanthropy: A Call for Strategic Giving",
+    "link_text": "The Evolving Landscape of Asian Philanthropy: A Call for Strategic Giving",
+    "from": "https://philanthropyasiaalliance.org/insights/blog/sustainable-land-use-grant-call-for-southeast-asia",
+    "heat": [],
+    "related": [
+     "climate and health",
+     "health and climate"
+    ],
+    "deadline_text": "Apply by 31 December 2026",
+    "evidence": "tions to advance Asia-focused solutions for a sustainable future. 26 Sep 2024 #ThreeQuestionsWith Beth Thompson, Wellcome Trust: Navigating the Intersection of Climate and Health Beth Thompson, Chief Strategy Officer at Wellcome Trust, explores the foundation’s focus on the intersection of climate and health in Asia, and how philanthrop"
+   }
+  ],
+  "seadrifinsurancecompany": [
+   {
+    "url": "https://seadrif.org/news/seadrif-is-hiring-an-executive-assistant/",
+    "title": "SEADRIF is Hiring an Executive Assistant",
+    "link_text": "SEADRIF is Hiring an Executive Assistant",
+    "from": "https://seadrif.org/news/seadrif-philippine-treasury-and-wfp-launch-nationwide-disaster-insurance-to-unlock-rapid-funding-and-protect-public-finances/",
+    "heat": [],
+    "related": [
+     "disaster risk",
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "Singapore-based general insurer, regulated by the Monetary Authority of Singapore and owned by ASEAN+3 member governments through the SEADRIF Trust. We provide disaster risk insurance for public risk in Southeast Asia, working with ministries of finance, and place that risk with international reinsurance markets. We are a small tea"
+   },
+   {
+    "url": "https://seadrif.org/news/seadrif-is-hiring-a-digital-and-ai-lead/",
+    "title": "SEADRIF is Hiring a Digital and AI Lead",
+    "link_text": "SEADRIF is Hiring a Digital and AI Lead",
+    "from": "https://seadrif.org/news/seadrif-philippine-treasury-and-wfp-launch-nationwide-disaster-insurance-to-unlock-rapid-funding-and-protect-public-finances/",
+    "heat": [],
+    "related": [
+     "disaster risk",
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "apid funding and protect public finances MANILA, November 30, 2026 — The Bureau of the Treasury (BTr) of the Republic of the Philippines and the Southeast Asia Disaster Risk Insurance Facility&hellip; Read more SEADRIF is Hiring an Executive Assistant Location: Singapore, office-based Type: Full-time Reports to: the CEO, as part"
+   }
+  ],
+  "workplacesafetyandhealth": [
+   {
+    "url": "https://www.tal.sg/our-people/chevy",
+    "title": "People of TAL",
+    "link_text": "WSH Council Manager, Planning & Development (Strategic Development) Chevy",
+    "from": "https://www.tal.sg/",
+    "heat": [],
+    "related": [
+     "built environment"
+    ],
+    "deadline_text": null,
+    "evidence": "ooking into improving our flagship programme, bizSAFE, to help companies achieve better WSH performance. Previously, I was in the Practices team supporting the Built Environment and Services clusters in developingWSH resources and materials. A memorable highlight for me was contributing to WSH Council's very first TikTok videos. Our te"
+   }
+  ]
+ }
+}
