@@ -1,7 +1,7 @@
 ---
 title: "Indonesia: heat country snapshot"
 url: https://beattheheat.asia/countries/indonesia/
-updated: 2026-11-30
+updated: 2026-12-04
 licence: CC BY 4.0
 ---
 
@@ -546,6 +546,19 @@ Each record links to its source on Where heat's costs land; where a cost lands i
 - [V-KOOL window films](https://beattheheat.asia/heat-economy/businesses/v-kool/) Established company
 
 Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=id) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+
+**Background figures from open data.** National context from open public sources, each with its year. They describe the country, not heat risk, and not any city or group within it.
+
+- Annual mean fine particulate matter (PM2.5), whole country: 17.4 µg/m³ (2023) [World Health Organization](https://beattheheat.asia/sources/open-data/#who-gho)
+- Maternal mortality ratio: 140.5 per 100,000 live births (2023) [World Health Organization](https://beattheheat.asia/sources/open-data/#who-gho)
+- Under-five mortality rate: 17.7 per 1,000 live births (2024) [World Health Organization](https://beattheheat.asia/sources/open-data/#who-gho)
+- Probability of dying between 30 and 70 from the four main noncommunicable diseases: 21.3% (2023) [World Health Organization](https://beattheheat.asia/sources/open-data/#who-gho)
+- Access to electricity: 99.9% (2024) [World Bank](https://beattheheat.asia/sources/open-data/#worldbank)
+- Population aged 65 and over: 7.5% (2025) [World Bank](https://beattheheat.asia/sources/open-data/#worldbank)
+- Urban population: 59.4% (2025) [World Bank](https://beattheheat.asia/sources/open-data/#worldbank)
+- Informal employment as a share of all employment: 88.3%; women 89.7%, men 87.3% (2024) [ILOSTAT](https://beattheheat.asia/sources/open-data/#ilostat-informal)
+
+[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/)
 
 **Who is already working here.** Organisations whose listed heat work is in Indonesia, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=ID)
 

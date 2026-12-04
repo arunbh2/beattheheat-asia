@@ -1,7 +1,7 @@
 ---
 title: "Bangladesh: heat country snapshot"
 url: https://beattheheat.asia/countries/bangladesh/
-updated: 2026-11-30
+updated: 2026-12-04
 licence: CC BY 4.0
 ---
 
@@ -459,6 +459,19 @@ Each record links to its source on Where heat's costs land; where a cost lands i
 - [Walton - Bangladesh air conditioning](https://beattheheat.asia/heat-economy/businesses/walton/) Established company
 
 Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=bd) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+
+**Background figures from open data.** National context from open public sources, each with its year. They describe the country, not heat risk, and not any city or group within it.
+
+- Annual mean fine particulate matter (PM2.5), whole country: 43.9 µg/m³ (2023) [World Health Organization](https://beattheheat.asia/sources/open-data/#who-gho)
+- Maternal mortality ratio: 115.1 per 100,000 live births (2023) [World Health Organization](https://beattheheat.asia/sources/open-data/#who-gho)
+- Under-five mortality rate: 30.5 per 1,000 live births (2024) [World Health Organization](https://beattheheat.asia/sources/open-data/#who-gho)
+- Probability of dying between 30 and 70 from the four main noncommunicable diseases: 21.7% (2023) [World Health Organization](https://beattheheat.asia/sources/open-data/#who-gho)
+- Access to electricity: 99.5% (2024) [World Bank](https://beattheheat.asia/sources/open-data/#worldbank)
+- Population aged 65 and over: 6.7% (2025) [World Bank](https://beattheheat.asia/sources/open-data/#worldbank)
+- Urban population: 33.2% (2025) [World Bank](https://beattheheat.asia/sources/open-data/#worldbank)
+- Informal employment as a share of all employment: 84%; women 96%, men 78.1% (2024) [ILOSTAT](https://beattheheat.asia/sources/open-data/#ilostat-informal)
+
+[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/)
 
 **Who is already working here.** Organisations whose listed heat work is in Bangladesh, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=BD)
 

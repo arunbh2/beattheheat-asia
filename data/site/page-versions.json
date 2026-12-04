@@ -13784,32 +13784,32 @@
   "changed": "2026-11-26"
  },
  "/countries/bangladesh/": {
-  "hash": "aeb44158485f8f86",
-  "changed": "2026-11-30"
+  "hash": "0602cd690e25271b",
+  "changed": "2026-12-04"
  },
  "/countries/india/": {
-  "hash": "c9bd6e02fa6c0be5",
-  "changed": "2026-11-30"
+  "hash": "cefb2d1c0d2878da",
+  "changed": "2026-12-04"
  },
  "/countries/indonesia/": {
-  "hash": "61a2a6cb3dd863aa",
-  "changed": "2026-11-30"
+  "hash": "b714d60977523201",
+  "changed": "2026-12-04"
  },
  "/countries/nepal/": {
-  "hash": "b8022fcdb3523c12",
-  "changed": "2026-11-30"
+  "hash": "5053c84d5559b3df",
+  "changed": "2026-12-04"
  },
  "/countries/philippines/": {
-  "hash": "8e74772ab9722499",
-  "changed": "2026-11-30"
+  "hash": "1a2136ba43aed15f",
+  "changed": "2026-12-04"
  },
  "/countries/sri-lanka/": {
-  "hash": "2b0a3c963fbead59",
-  "changed": "2026-11-30"
+  "hash": "af4bc9836ad28284",
+  "changed": "2026-12-04"
  },
  "/countries/thailand/": {
-  "hash": "eaeed15b2a9fc6de",
-  "changed": "2026-11-30"
+  "hash": "715fcea14fb8f077",
+  "changed": "2026-12-04"
  },
  "/el-nino-and-cities/": {
   "hash": "fd411364bb00224e",
@@ -15769,6 +15769,10 @@
  },
  "/sources/": {
   "hash": "126152c3a148272e",
+  "changed": "2026-12-04"
+ },
+ "/sources/open-data/": {
+  "hash": "f642cfe2695a9f51",
   "changed": "2026-12-04"
  },
  "/the-web/": {

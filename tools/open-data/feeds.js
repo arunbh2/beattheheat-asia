@@ -28,7 +28,7 @@ const FEEDS = {
   "who-gho": {
     title: "Health baselines (WHO Global Health Observatory)",
     source: "World Health Organization, Global Health Observatory OData API", url: "https://www.who.int/data/gho/info/gho-odata-api",
-    licence: "CC BY-NC-SA 3.0 IGO (WHO's terms for GHO data)", cadence: "monthly",
+    licence: "WHO's terms of use for Global Health Observatory data (see the source)", cadence: "monthly",
     coverage: "National modelled estimates; they say nothing about a city, a district or a group within a country, and are not about heat.",
     async fetch(get) {
       const rows = [];

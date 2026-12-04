@@ -9514,6 +9514,87 @@ Sources: NOAA Global Historical Climatology Network Daily or Global Summary of t
 - Digitally sold parametric heat cover from a private insurer in India (insurer not named in the source) (India; status: unknown). For: not disclosed. Trigger: 38°C in April 2026 for one Pune location; threshold: undefined. Premium paid by: not disclosed. Did it pay: undefined. https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#prod-in-digital-retail-heat
 
 
+### Open data feeds
+
+https://beattheheat.asia/sources/open-data/
+
+Health, work, electricity and sunshine figures for the countries and cities Common Shade covers, and official heat warnings, read on a schedule from open public sources. Each shows where it comes from, when it was fetched and what it misses.
+
+- Each feed is read from its publisher's free public interface on a schedule; no account or key is used.
+- When a fetch fails, the last good copy stays and is marked with the date it was fetched.
+- Countries appear in alphabetical order. The figures are national or modelled context, not a measure of heat risk, and they are never ranked.
+- Each figure keeps its own year; years differ between countries and are never mixed into one total.
+
+#### Health baselines (WHO Global Health Observatory)
+
+Source: World Health Organization, Global Health Observatory OData API (https://www.who.int/data/gho/info/gho-odata-api). Licence: WHO's terms of use for Global Health Observatory data (see the source). Read monthly; content last changed 4 December 2026. What it misses: National modelled estimates; they say nothing about a city, a district or a group within a country, and are not about heat. Data: https://beattheheat.asia/data/live/who-gho.json
+
+- Bangladesh: Annual mean fine particulate matter (PM2.5), whole country (µg/m³) 43.9 (range 39.1 to 48.9) (2023); Maternal mortality ratio (per 100,000 live births) 115.1 (range 82.2 to 166.6) (2023); Under-five mortality rate (per 1,000 live births) 30.5 (range 28.6 to 33.1) (2024); Probability of dying between 30 and 70 from the four main noncommunicable diseases (%) 21.7% (range 12% to 34.8%) (2023)
+- India: Annual mean fine particulate matter (PM2.5), whole country (µg/m³) 42.5 (range 40.9 to 43.7) (2023); Maternal mortality ratio (per 100,000 live births) 80.5 (range 73 to 87.5) (2023); Under-five mortality rate (per 1,000 live births) 26.6 (range 24.1 to 29.4) (2024); Probability of dying between 30 and 70 from the four main noncommunicable diseases (%) 22.7% (range 14.5% to 32.9%) (2023)
+- Indonesia: Annual mean fine particulate matter (PM2.5), whole country (µg/m³) 17.4 (range 14.5 to 21.1) (2023); Maternal mortality ratio (per 100,000 live births) 140.5 (range 93.4 to 235.1) (2023); Under-five mortality rate (per 1,000 live births) 17.7 (range 14.6 to 21.8) (2024); Probability of dying between 30 and 70 from the four main noncommunicable diseases (%) 21.3% (range 12.8% to 32.1%) (2023)
+- Nepal: Annual mean fine particulate matter (PM2.5), whole country (µg/m³) 46.7 (range 40.5 to 55.1) (2023); Maternal mortality ratio (per 100,000 live births) 142 (range 99.4 to 233.7) (2023); Under-five mortality rate (per 1,000 live births) 33.4 (range 25.2 to 44) (2024); Probability of dying between 30 and 70 from the four main noncommunicable diseases (%) 18.2% (range 10.3% to 28.9%) (2023)
+- Philippines: Annual mean fine particulate matter (PM2.5), whole country (µg/m³) 16.7 (range 15.6 to 17.9) (2023); Maternal mortality ratio (per 100,000 live births) 83.8 (range 64 to 119.3) (2023); Under-five mortality rate (per 1,000 live births) 26.5 (range 19.4 to 36.5) (2024); Probability of dying between 30 and 70 from the four main noncommunicable diseases (%) 22.9% (range 18.4% to 28.3%) (2023)
+- Sri Lanka: Annual mean fine particulate matter (PM2.5), whole country (µg/m³) 21.2 (range 16.3 to 28.6) (2023); Maternal mortality ratio (per 100,000 live births) 18.3 (range 14.9 to 24.7) (2023); Under-five mortality rate (per 1,000 live births) 5.9 (range 4.9 to 7) (2024); Probability of dying between 30 and 70 from the four main noncommunicable diseases (%) 17.2% (range 12.5% to 23%) (2023)
+- Thailand: Annual mean fine particulate matter (PM2.5), whole country (µg/m³) 25 (range 22.8 to 27.2) (2023); Maternal mortality ratio (per 100,000 live births) 34.5 (range 25.9 to 48.7) (2023); Under-five mortality rate (per 1,000 live births) 9 (range 7.9 to 11.5) (2024); Probability of dying between 30 and 70 from the four main noncommunicable diseases (%) 14.2% (range 9.9% to 19.8%) (2023)
+
+#### Informal employment (ILOSTAT, SDG indicator 8.3.1)
+
+Source: International Labour Organization, ILOSTAT (https://ilostat.ilo.org/data/). Licence: CC BY 4.0. Read monthly; content last changed 4 December 2026. What it misses: Share of all employment that is informal, from labour force surveys; years differ by country. It does not show who works outdoors or in heat. Data: https://beattheheat.asia/data/live/ilostat-informal.json
+
+- Bangladesh: All workers 84% (2024); Women 96% (2024); Men 78.1% (2024)
+- India: All workers 87.2% (2025); Women 90.2% (2025); Men 85.8% (2025)
+- Indonesia: All workers 88.3% (2024); Women 89.7% (2024); Men 87.3% (2024)
+- Nepal: All workers 78.3% (2022); Women 83.1% (2022); Men 75.6% (2022)
+- Philippines: All workers not found; Women not found; Men not found
+- Sri Lanka: All workers 64.4% (2025); Women 58.1% (2025); Men 67.6% (2025)
+- Thailand: All workers 63.2% (2024); Women 62.3% (2024); Men 63.9% (2024)
+
+#### Electricity, older people and cities (World Bank Open Data)
+
+Source: World Bank, World Development Indicators API (https://data.worldbank.org/). Licence: CC BY 4.0. Read monthly; content last changed 4 December 2026. What it misses: National shares; electricity access says nothing about whether power is reliable or affordable on the hottest days. Data: https://beattheheat.asia/data/live/worldbank.json
+
+- Bangladesh: Access to electricity (% of population) 99.5% (2024); Population aged 65 and over (% of population) 6.7% (2025); Urban population (% of population) 33.2% (2025)
+- India: Access to electricity (% of population) 99.9% (2024); Population aged 65 and over (% of population) 7.4% (2025); Urban population (% of population) 35.7% (2025)
+- Indonesia: Access to electricity (% of population) 99.9% (2024); Population aged 65 and over (% of population) 7.5% (2025); Urban population (% of population) 59.4% (2025)
+- Nepal: Access to electricity (% of population) 97.9% (2024); Population aged 65 and over (% of population) 6.6% (2025); Urban population (% of population) 67% (2025)
+- Philippines: Access to electricity (% of population) 94.8% (2024); Population aged 65 and over (% of population) 5.7% (2025); Urban population (% of population) 55.8% (2025)
+- Sri Lanka: Access to electricity (% of population) 100% (2024); Population aged 65 and over (% of population) 12.5% (2025); Urban population (% of population) 20.5% (2025)
+- Thailand: Access to electricity (% of population) 100% (2024); Population aged 65 and over (% of population) 16% (2025); Urban population (% of population) 62.8% (2025)
+
+#### Sunshine on a flat surface, by city (NASA POWER)
+
+Source: NASA Langley Research Center, POWER Project (climatology, 2001 to 2020) (https://power.larc.nasa.gov/). Licence: Public domain (US Government work); NASA asks to be acknowledged. Read quarterly; content last changed 4 December 2026. What it misses: Modelled from satellite data on a grid of about 50 km; it describes the sun's load on a roof, not the heat inside a building. Data: https://beattheheat.asia/data/live/nasa-power.json
+
+- Chattogram: Country Bangladesh; Average daily solar energy reaching a flat surface (kWh/m²/day), yearly average 4.93; Sunniest month (average) April (5.96)
+- Dhaka: Country Bangladesh; Average daily solar energy reaching a flat surface (kWh/m²/day), yearly average 4.5; Sunniest month (average) April (5.5)
+- Phnom Penh: Country Cambodia; Average daily solar energy reaching a flat surface (kWh/m²/day), yearly average 5.22; Sunniest month (average) April (5.66)
+- Ahmedabad: Country India; Average daily solar energy reaching a flat surface (kWh/m²/day), yearly average 5.53; Sunniest month (average) May (7.48)
+- Bengaluru: Country India; Average daily solar energy reaching a flat surface (kWh/m²/day), yearly average 5.48; Sunniest month (average) March (6.61)
+- Bhubaneswar: Country India; Average daily solar energy reaching a flat surface (kWh/m²/day), yearly average 4.84; Sunniest month (average) April (6.32)
+- Chennai: Country India; Average daily solar energy reaching a flat surface (kWh/m²/day), yearly average 5.22; Sunniest month (average) April (6.5)
+- Delhi: Country India; Average daily solar energy reaching a flat surface (kWh/m²/day), yearly average 4.89; Sunniest month (average) May (6.71)
+- Hyderabad: Country India; Average daily solar energy reaching a flat surface (kWh/m²/day), yearly average 5.36; Sunniest month (average) May (6.68)
+- Kolkata: Country India; Average daily solar energy reaching a flat surface (kWh/m²/day), yearly average 4.57; Sunniest month (average) April (5.93)
+- Mumbai: Country India; Average daily solar energy reaching a flat surface (kWh/m²/day), yearly average 5.29; Sunniest month (average) May (7.09)
+- Jakarta: Country Indonesia; Average daily solar energy reaching a flat surface (kWh/m²/day), yearly average 4.83; Sunniest month (average) September (5.55)
+- Surabaya: Country Indonesia; Average daily solar energy reaching a flat surface (kWh/m²/day), yearly average 5.26; Sunniest month (average) September (6.25)
+- Kathmandu: Country Nepal; Average daily solar energy reaching a flat surface (kWh/m²/day), yearly average 4.8; Sunniest month (average) April (6.19)
+- Manila: Country Philippines; Average daily solar energy reaching a flat surface (kWh/m²/day), yearly average 5.1; Sunniest month (average) April (6.67)
+- Quezon City: Country Philippines; Average daily solar energy reaching a flat surface (kWh/m²/day), yearly average 4.64; Sunniest month (average) April (6.08)
+- Singapore: Country Singapore; Average daily solar energy reaching a flat surface (kWh/m²/day), yearly average 4.59; Sunniest month (average) February (5.15)
+- Colombo: Country Sri Lanka; Average daily solar energy reaching a flat surface (kWh/m²/day), yearly average 5.61; Sunniest month (average) March (6.47)
+- Bangkok: Country Thailand; Average daily solar energy reaching a flat surface (kWh/m²/day), yearly average 5.23; Sunniest month (average) April (6.06)
+- Chiang Mai: Country Thailand; Average daily solar energy reaching a flat surface (kWh/m²/day), yearly average 4.8; Sunniest month (average) April (6.02)
+- Hanoi: Country Vietnam; Average daily solar energy reaching a flat surface (kWh/m²/day), yearly average 3.74; Sunniest month (average) June (4.95)
+- Ho Chi Minh City: Country Vietnam; Average daily solar energy reaching a flat surface (kWh/m²/day), yearly average 5.2; Sunniest month (average) March (6.16)
+
+#### Official heat warnings in the WMO register
+
+Source: World Meteorological Organization, Severe Weather Information Centre (CAP warnings from national services) (https://severeweather.wmo.int/). Licence: WMO Unified Data Policy (Resolution 1, Cg-Ext 2021); each warning stays its issuing service's. Read every six hours; content last changed 4 December 2026. What it misses: Only services that send their warnings to the WMO register appear; many national services in the region publish warnings on their own sites and apps instead. A missing warning here never means no warning was issued. Data: https://beattheheat.asia/data/live/wmo-warnings.json
+
+No heat warning from a service in the region was in force in the register at the last check.
+
+
 ## Disability and extreme heat
 
 What has to be true for a person with a disability to get through a heat wave, and who has to make it true.

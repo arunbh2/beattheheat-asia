@@ -677,6 +677,7 @@ require("./build-hap-archive.js")({ page, write, esc, V, ROOT });
 require("./build-opportunities.js")({ page, write, V });
 require("./build-living-knowledge.js")({ page, write, V });
 require("./build-heat-insurance.js")({ page, write, esc, hero, V });   // /paying-when-heat-strikes/insurance/: heat insurance and financial protection   // /living-knowledge/: local practices for heat resilience   // /opportunities/: Heat Opportunities, from the careers and calls records
+require("./build-open-data.js")({ page, write, esc, hero, V });   // /sources/open-data/: the keyless open-data feeds in data/live/
 
 // ---- the search index: pages, places, cycles, glossary terms, heatwaves and organisations ----
 function searchIndex() {
