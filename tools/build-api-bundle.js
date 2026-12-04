@@ -1,0 +1,142 @@
+#!/usr/bin/env node
+// Common Shade: compiles the read-only data bundle for the partner API and MCP server (workers/api/). It reads the
+// site's own files (never typed figures) and writes one compact JSON file, workers/api/src/data/bundle.json, that the
+// Worker imports. Every record carries its canonical page URL on beattheheat.asia, so an answer can always be cited.
+// Run by `npm run bundle` in workers/api (and before dev, test and deploy). Fails if the bundle passes 2 MB.
+"use strict";
+const fs = require("fs"), path = require("path");
+const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia";
+const read = p => JSON.parse(fs.readFileSync(path.join(ROOT, p), "utf8"));
+const list = x => Array.isArray(x) ? x : (x && typeof x === "object" ? Object.values(x).find(Array.isArray) || [] : []);
+const urlOf = (s) => (s && typeof s === "object" ? s.url : s) || null;
+const src = s => s && typeof s === "object" ? { label: s.label || s.title || null, url: s.url || null } : { label: null, url: s || null };
+const txt = x => x == null ? null : (typeof x === "string" ? x : (x.text || null));
+
+// ---- cities: live list + profiles + basis-risk records ----
+const LIVE = read("data/core/LIVE_CITIES.json"), PROF = list(read("data/core/CITY_PROFILES.json"));
+const profById = Object.fromEntries(PROF.map(p => [p.id, p]));
+const CR = read("paying-when-heat-strikes/insurance/city-records.json");
+const crById = Object.fromEntries(CR.data.map(r => [r.id, r]));
+const cityPage = id => fs.existsSync(path.join(ROOT, "cities", id, "index.html")) ? `${SITE}/cities/${id}/` : null;
+const ecoPage = id => fs.existsSync(path.join(ROOT, "cities", id, "who-is-doing-what", "index.html")) ? `${SITE}/cities/${id}/who-is-doing-what/` : null;
+const cities = LIVE.map(c => {
+  const p = profById[c.id] || {};
+  return {
+    id: c.id, name: c.name, country: c.country, lat: c.lat, lon: c.lon,
+    tagline: p.tagline || null, heat: p.heat || null,
+    heat_action_plan: p.hap ? { status: p.hap.status || null, text: p.hap.text || null } : null,
+    loops: p.loops || [], groups_at_risk: p.risk || [],
+    official_warnings: c.warn ? { label: c.warn.label, url: c.warn.url } : null,
+    measured_wbgt_available: !!c.wbgt,
+    has_trigger_record: !!crById[c.id],
+    url: cityPage(c.id), who_is_doing_what: ecoPage(c.id)
+  };
+});
+
+// ---- solutions ----
+const SOL = [["active", "active_solutions"], ["passive", "passive_solutions"], ["policy_and_finance", "policy_and_finance_solutions"]]
+  .flatMap(([f, k]) => read(`research/2026-10/${f}_solutions.json`)[k]);
+const RANK = ["evaluated", "measured", "guidance", "reported", "test", "concept"];
+const solutions = SOL.map(s => {
+  const ev = (s.evidence || []).map(e => ({ status: e.status, text: e.text, source: src(e.source) }));
+  const best = RANK.find(r => ev.some(e => e.status === r)) || null;
+  const c = s.cost || {};
+  return {
+    id: s.id, name: s.name, type: s.type, family: s.family || null,
+    settings: s.settings || [], places: s.places || [], systems: s.systems || [], levers: s.levers || [], loops: s.loops || [],
+    how_it_works: txt(s.mechanism), strongest_evidence: best, evidence: ev,
+    cost: c.upfront ? {
+      upfront: c.upfront.value ?? null, unit: c.upfront.unit || null, scope: c.upfront.scope || null, currency: c.currency || null, year: c.year || null,
+      usd: c.usd && c.usd.upfront != null ? { value: c.usd.upfront, unit: c.usd.unit, rate: c.fx ? c.fx.local_currency_per_usd : null, rate_date: c.fx ? c.fx.date : null } : null
+    } : null,
+    works_if: txt(s.works_if), stops_it: txt(s.stops_it), equity_and_risks: txt(s.equity_and_risks),
+    uncertainty: s.uncertainty || null,
+    examples: (s.examples || []).slice(0, 4).map(x => ({ place: x.place || null, date: x.date || null, description: x.description || null, status: x.status || null, source: src(x.source) })),
+    url: `${SITE}/solutions/#${s.id}`
+  };
+});
+
+// ---- cycles: loops, consequences, levers (break points), institutions, links ----
+const LOOPS = read("data/core/LOOPS.json"), CONS = read("data/core/CONSEQUENCES.json"), LEV = read("data/core/LEVERS.json"),
+  INST = read("data/core/INSTITUTIONS.json"), LINKS = read("data/core/LINKS.json");
+const cycles = LOOPS.map(l => ({
+  id: l.id, group: l.group, name: l.name, evidence: l.evidence, path: l.path, summary: l.summary,
+  levers: LEV.filter(v => (v.edge || []).every(n => (l.path || []).includes(n))).map(v => v.id),
+  url: `${SITE}/loops/#${l.id}`
+}));
+const consequences = CONS.map(c => ({ id: c.id, system: c.sys, label: c.label, description: c.desc, sources: (c.sources || []).map(src), url: `${SITE}/` }));
+const levers = LEV.map(v => ({
+  id: v.id, title: v.title, breaks_link: v.edge, who: v.who, when: v.when, measure: v.measure || null, text: v.text,
+  example: v.example || null, example_sources: (v.exampleSources || []).map(src),
+  watch_for: (v.watch || []).map(w => typeof w === "string" ? { text: w } : { text: w.text || null, sources: (w.sources || []).map(src) }),
+  url: `${SITE}/actions/#${v.id}`
+}));
+const institutions = INST.map(i => ({ id: i.id, name: i.name, description: i.desc }));
+const links = LINKS.map(([from, to, why]) => ({ from, to, why }));
+
+// ---- Indian heat action plans ----
+const HAP = list(read("research/india-hap-archive/India_HAP_Combined_Verified.json"));
+const haps = HAP.map(h => ({
+  id: h.id, title: h.title, state: h.state, district_or_city: h.district_or_city || null, level: h.level, year: h.year || null,
+  language: h.language || null, document_type: h.document_type || null, status: h.status, publisher: h.publisher_agency || null,
+  pdf_url: h.pdf_url || null, landing_page: h.landing_page || null, archive_org_url: h.archive_org_url || null, alternate_url: h.alternate_url || null,
+  checked: h.verification_checked || null,
+  url: `${SITE}/resources/heat-action-plans/india/#${h.id}`
+}));
+
+// ---- Signals (the built rows; the page is the source of the wording) ----
+const SG = read("data/site/signals.json"), REC = read("signals/records.json");
+const sgById = Object.fromEntries(SG.signals.map(s => [s.id, s]));
+const signals = REC.records.map(r => {
+  const s = sgById[r.id] || {};
+  return {
+    id: r.id, title: r.title, kind: (r.kind || "").toLowerCase(), who: r.who || null, where: r.where || null,
+    places: String(r.places || "").split(/[;,|\s]+/).filter(Boolean), date: s.date || null, summary: s.summary || null,
+    latest_development: r.latest_development || null, furthest_step_with_evidence: r.furthest_step_with_evidence || null,
+    evidence_for_that_step: r.evidence_for_that_step || null, next_scheduled_step: r.next_scheduled_step || null,
+    review_due: r.review_due || null, url: r.url
+  };
+});
+
+// ---- basis risk / trigger records ----
+const basis_risk = CR.data.map(r => ({
+  id: r.id, name: r.name, country: r.country, lat: r.lat, lon: r.lon,
+  grid: r.grid ? { source: r.grid.source, licence: r.grid.licence, levels: r.grid.levels } : null,
+  station: r.station || null, basis: r.basis || null, why_no_basis: r.why_no_basis || null,
+  url: `${SITE}/paying-when-heat-strikes/insurance/city-records/#${r.id}`
+}));
+const basis_meta = { dataset: CR._meta.dataset, sources: CR._meta.sources, disclaimer: CR._meta.disclaimer, limits: CR._meta.limits || [] };
+
+// ---- practical actions by setting ----
+const AS = read("data/core/ACTION_SETTINGS.json");
+const actions = AS.map(s => ({
+  id: s.id, name: s.name, short: s.short, intro: s.intro,
+  problems: (s.problems || []).map(p => ({ question: p.q, cards: p.cards || [], see_setting: p.setting || null })),
+  problems_source: s.problemsSource ? src(s.problemsSource) : null,
+  cards: (s.cards || []).map(c => ({
+    id: c.id, title: c.title, status: c.status, horizon: c.horizon, what: c.what, protects: c.protects || null, suits: c.suits || null,
+    who: c.who || [], running_costs: c.running || null, works_if: c.worksIf || null, stops_it: c.stops || null, lever: c.lever || null,
+    evidence: [].concat(c.evidence || []).map(e => typeof e === "string" ? { text: e } : { text: e.text || e.label || null, source: e.source ? src(e.source) : (e.url ? src(e) : null) })
+  })),
+  url: `${SITE}/practical/#practical-${s.id}`
+}));
+
+const counts = read("data/site/counts.json");
+const git = (() => { try { return require("child_process").execSync("git log -1 --format=%cI", { cwd: ROOT }).toString().trim(); } catch { return new Date().toISOString(); } })();
+const bundle = {
+  updated_at: git.slice(0, 10),
+  counts: {
+    cities: cities.length, solutions: solutions.length, cycles: cycles.length, consequences: consequences.length,
+    break_points: levers.length, institutional_levers: institutions.length, haps: haps.length, signals: signals.length,
+    basis_risk_cities: basis_risk.length, action_settings: actions.length,
+    site: { solutions: counts.solutions, loops: counts.loops, levers: counts.levers, hapVerified: counts.hapVerified, cities: counts.cities }
+  },
+  cities, solutions, cycles, consequences, levers, institutions, links, haps, signals, signal_kinds: SG.kinds, basis_risk, basis_meta, actions
+};
+const OUT = path.join(ROOT, "workers/api/src/data/bundle.json");
+fs.mkdirSync(path.dirname(OUT), { recursive: true });
+const body = JSON.stringify(bundle);
+fs.writeFileSync(OUT, body);
+const kb = Math.round(Buffer.byteLength(body) / 1024);
+console.log(`api bundle: ${kb} KB, ${Object.entries(bundle.counts).filter(([k]) => k !== "site").map(([k, v]) => `${v} ${k}`).join(", ")}`);
+if (kb > 2048) { console.error("api bundle is over 2 MB: move it to static assets or R2 (see workers/api/README.md)"); process.exit(1); }

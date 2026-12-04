@@ -106,6 +106,29 @@ ENDPOINTS
 - https://beattheheat.asia/feeds/news.json (JSON): heat headlines from the region, refreshed every six hours
 - https://beattheheat.asia/research/india-hap-archive/India_HAP_Combined_Verified.json (JSON): the catalogue of verified India heat action plans
 
+PARTNER API AND MCP SERVER
+status: prepared, not yet live
+A read-only partner API and remote MCP server over the same data as the site: no key, no account, nothing stored about what is asked.
+- tool get_city_heat_profile: a covered city's heat profile: kind of heat, heat action plan status, groups at risk, cycles, Signals and trigger levels
+- tool search_solutions: the solutions library, by words, setting and minimum evidence level
+- tool get_vicious_cycles: the vicious cycles, with consequences, break points and institutional levers
+- tool search_indian_haps: the India heat action plan archive, by state and words
+- tool get_signals: developments on heat, with the furthest step their sources show
+- tool get_underwriter_basis_risk: hottest-day trigger levels and station-versus-grid basis risk by city or country
+- tool get_practical_actions: practical actions for a setting, with the problems people name
+- /v1/meta: counts, licence, endpoints and caveats
+- /v1/cities: covered cities; /v1/cities/{id} for one profile
+- /v1/solutions: solutions, filtered by q, setting, evidence, cost and cycle
+- /v1/cycles: vicious cycles; /v1/cycles/{id} for one
+- /v1/haps: India heat action plans, by state and q
+- /v1/signals: Signals, by place, kind, status and since
+- /v1/basis-risk: trigger levels by country or city
+- /v1/actions: practical actions for a setting
+- /v1/openapi.json: OpenAPI 3.1 description
+every answer carries _meta: source, licence (CC BY 4.0), the date the data was built, the canonical page url to cite, and its caveats (not financial, insurance or medical advice; a step without checked evidence reads not verified).
+attribution: Credit Common Shade (beattheheat.asia), CC BY 4.0, and link the record's url. Cite a figure's original source too.
+etiquette: No key is needed. Please keep to a few requests a second and reuse answers for an hour: responses say they may be cached that long.
+
 CITE
 Common Shade. Extreme heat in South and Southeast Asia: a shared map of consequences, cycles and protection. beattheheat.asia. Updated December 2026. CC BY 4.0.
 Every page carries a ready citation at its foot.

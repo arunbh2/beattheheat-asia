@@ -348,6 +348,81 @@
       "format": "JSON"
     }
   ],
+  "api": {
+    "status": "prepared, not yet live",
+    "what": "A read-only partner API and remote MCP server over the same data as the site: no key, no account, nothing stored about what is asked.",
+    "mcp_tools": [
+      {
+        "name": "get_city_heat_profile",
+        "what": "a covered city's heat profile: kind of heat, heat action plan status, groups at risk, cycles, Signals and trigger levels"
+      },
+      {
+        "name": "search_solutions",
+        "what": "the solutions library, by words, setting and minimum evidence level"
+      },
+      {
+        "name": "get_vicious_cycles",
+        "what": "the vicious cycles, with consequences, break points and institutional levers"
+      },
+      {
+        "name": "search_indian_haps",
+        "what": "the India heat action plan archive, by state and words"
+      },
+      {
+        "name": "get_signals",
+        "what": "developments on heat, with the furthest step their sources show"
+      },
+      {
+        "name": "get_underwriter_basis_risk",
+        "what": "hottest-day trigger levels and station-versus-grid basis risk by city or country"
+      },
+      {
+        "name": "get_practical_actions",
+        "what": "practical actions for a setting, with the problems people name"
+      }
+    ],
+    "rest_routes": [
+      {
+        "route": "/v1/meta",
+        "what": "counts, licence, endpoints and caveats"
+      },
+      {
+        "route": "/v1/cities",
+        "what": "covered cities; /v1/cities/{id} for one profile"
+      },
+      {
+        "route": "/v1/solutions",
+        "what": "solutions, filtered by q, setting, evidence, cost and cycle"
+      },
+      {
+        "route": "/v1/cycles",
+        "what": "vicious cycles; /v1/cycles/{id} for one"
+      },
+      {
+        "route": "/v1/haps",
+        "what": "India heat action plans, by state and q"
+      },
+      {
+        "route": "/v1/signals",
+        "what": "Signals, by place, kind, status and since"
+      },
+      {
+        "route": "/v1/basis-risk",
+        "what": "trigger levels by country or city"
+      },
+      {
+        "route": "/v1/actions",
+        "what": "practical actions for a setting"
+      },
+      {
+        "route": "/v1/openapi.json",
+        "what": "OpenAPI 3.1 description"
+      }
+    ],
+    "every_answer_carries": "_meta: source, licence (CC BY 4.0), the date the data was built, the canonical page url to cite, and its caveats (not financial, insurance or medical advice; a step without checked evidence reads not verified).",
+    "attribution": "Credit Common Shade (beattheheat.asia), CC BY 4.0, and link the record's url. Cite a figure's original source too.",
+    "etiquette": "No key is needed. Please keep to a few requests a second and reuse answers for an hour: responses say they may be cached that long."
+  },
   "citation": {
     "site": "Common Shade. Extreme heat in South and Southeast Asia: a shared map of consequences, cycles and protection. beattheheat.asia. Updated December 2026. CC BY 4.0.",
     "page": "Every page carries a ready citation at its foot."

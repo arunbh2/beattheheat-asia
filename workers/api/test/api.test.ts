@@ -1,0 +1,154 @@
+// Tests for the Common Shade partner API: every /v1 endpoint, the OpenAPI document and the MCP server over POST /mcp.
+import { exports } from "cloudflare:workers";
+import { describe, expect, it } from "vitest";
+
+const BASE = "https://api.beattheheat.asia";
+const get = (p: string, init?: RequestInit) => (exports as any).default.fetch(new Request(BASE + p, init)) as Promise<Response>;
+const body = async (p: string) => { const r = await get(p); return { r, j: await r.json() as any }; };
+
+function envelope(r: Response, j: any, status = 200) {
+  expect(r.status).toBe(status);
+  expect(r.headers.get("access-control-allow-origin")).toBe("*");
+  expect(r.headers.get("cache-control")).toBe("public, max-age=3600");
+  expect(j._meta.source).toBe("Common Shade (beattheheat.asia)");
+  expect(j._meta.license).toBe("CC BY 4.0");
+  expect(j._meta.updated_at).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+  expect(j._meta.url).toMatch(/^https:\/\/beattheheat\.asia\//);
+}
+
+describe("REST /v1", () => {
+  it("meta: counts match the brief and the site", async () => {
+    const { r, j } = await body("/v1/meta"); envelope(r, j);
+    expect(j.counts).toMatchObject({ cycles: 21, consequences: 90, break_points: 33, institutional_levers: 14 });
+    expect(j.counts.solutions).toBe(j.counts.site.solutions);
+    expect(j.counts.haps).toBe(j.counts.site.hapVerified);
+    expect(j.mcp).toBe(`${BASE}/mcp`);
+  });
+  it("cities: list, paging, one profile, 404 with hint", async () => {
+    const { r, j } = await body("/v1/cities?limit=5&offset=1"); envelope(r, j);
+    expect(j.limit).toBe(5); expect(j.offset).toBe(1); expect(j.results).toHaveLength(5); expect(j.total).toBeGreaterThan(5);
+    const one = await body("/v1/cities/Dhaka"); envelope(one.r, one.j);
+    expect(one.j.id).toBe("dhaka"); expect(one.j.url).toBe("https://beattheheat.asia/cities/dhaka/");
+    expect(one.j.not_available.pm25).toBeTruthy(); expect(one.j._meta.caveats.join(" ")).toMatch(/not stored/);
+    const miss = await body("/v1/cities/atlantis"); envelope(miss.r, miss.j, 404);
+    expect(miss.j.error.hint).toMatch(/singapore/);
+  });
+  it("solutions: filters by setting, evidence, cost and cycle", async () => {
+    const all = await body("/v1/solutions?limit=100"); envelope(all.r, all.j);
+    const f = await body("/v1/solutions?setting=work&evidence=measured&limit=100"); envelope(f.r, f.j);
+    expect(f.j.total).toBeGreaterThan(0); expect(f.j.total).toBeLessThan(all.j.total);
+    for (const s of f.j.results) { expect(s.settings.concat(s.places)).toContain("work"); expect(["evaluated", "measured"]).toContain(s.strongest_evidence); }
+    const cheap = await body("/v1/solutions?cost=100&limit=100");
+    for (const s of cheap.j.results) expect(s.cost.usd.value).toBeLessThanOrEqual(100);
+    const cyc = await body("/v1/solutions?cycle=sleep&limit=100");
+    for (const s of cyc.j.results) expect(s.loops).toContain("sleep");
+    const q = await body("/v1/solutions?q=fan"); expect(q.j.total).toBeGreaterThan(0);
+    expect(q.j._meta.caveats.join(" ")).toMatch(/not quotes/);
+    const bad = await body("/v1/solutions?evidence=great"); envelope(bad.r, bad.j, 400);
+    const badLimit = await body("/v1/solutions?limit=500"); expect(badLimit.r.status).toBe(400);
+  });
+  it("cycles: overview, one cycle, keyword search, 404", async () => {
+    const { r, j } = await body("/v1/cycles"); envelope(r, j);
+    expect(j.counts).toEqual({ cycles: 21, consequences: 90, break_points: 33, institutional_levers: 14 });
+    const one = await body("/v1/cycles/sleep"); envelope(one.r, one.j);
+    expect(one.j.url).toBe("https://beattheheat.asia/loops/#sleep"); expect(Array.isArray(one.j.break_points)).toBe(true);
+    const k = await body("/v1/cycles?q=water"); expect(k.j.cycles.length + k.j.consequences.length).toBeGreaterThan(0);
+    expect((await get("/v1/cycles/nope")).status).toBe(404);
+  });
+  it("haps: state and words", async () => {
+    const { r, j } = await body("/v1/haps?state=Gujarat&limit=50"); envelope(r, j);
+    expect(j.total).toBeGreaterThan(0); for (const h of j.results) expect(h.state).toBe("Gujarat");
+    expect(j.results[0].url).toMatch(/heat-action-plans\/india\/#IN-/);
+    const q = await body("/v1/haps?q=ahmedabad"); expect(q.j.total).toBeGreaterThan(0);
+    expect((await get("/v1/haps?state=Atlantis")).status).toBe(400);
+  });
+  it("signals: newest first, filters, honest status", async () => {
+    const { r, j } = await body("/v1/signals?limit=100"); envelope(r, j);
+    const dates = j.results.map((s: any) => s.latest_development || ""); expect(dates).toEqual([...dates].sort().reverse());
+    for (const s of j.results) expect(s.furthest_step_with_evidence).toBeTruthy();
+    expect(j._meta.caveats.join(" ")).toMatch(/not verified/);
+    const sg = await body("/v1/signals?place=singapore&kind=commitment"); expect(sg.j.total).toBeGreaterThan(0);
+    for (const s of sg.j.results) expect(s.kind).toBe("commitment");
+    const since = await body("/v1/signals?since=2026-11-01&limit=100");
+    for (const s of since.j.results) expect(s.latest_development >= "2026-11-01").toBe(true);
+    expect((await get("/v1/signals?since=yesterday")).status).toBe(400);
+    expect((await get("/v1/signals?kind=rumour")).status).toBe(400);
+  });
+  it("basis-risk: by country and city, with disclaimer", async () => {
+    const { r, j } = await body("/v1/basis-risk?country=Bangladesh"); envelope(r, j);
+    expect(j.total).toBeGreaterThan(0); for (const c of j.results) expect(c.country).toBe("Bangladesh");
+    expect(j.method.disclaimer).toMatch(/not an offer or a quote/);
+    const c = await body("/v1/basis-risk?city=Chattogram"); expect(c.j.results[0].grid.levels.in5).toBeTypeOf("number");
+  });
+  it("actions: setting aliases and errors", async () => {
+    const { r, j } = await body("/v1/actions?setting=workplaces"); envelope(r, j);
+    expect(j.id).toBe("work"); expect(j.cards.length).toBeGreaterThan(0);
+    const a = await body("/v1/actions?setting=work&audience=employers"); for (const c of a.j.cards) expect(c.who.concat([c.protects, c.suits].join(" ")).join(" ")).toMatch(/employer/i);
+    const m = await body("/v1/actions?setting=markets"); envelope(m.r, m.j, 400); expect(m.j.error.hint).toMatch(/setting=markets/);
+    expect((await get("/v1/actions")).status).toBe(400);
+  });
+  it("errors and methods", async () => {
+    const { r, j } = await body("/v1/nothing"); envelope(r, j, 404); expect(j.error.hint).toMatch(/\/v1\/meta/);
+    expect((await get("/v1/meta", { method: "POST" })).status).toBe(405);
+    const o = await get("/v1/meta", { method: "OPTIONS" }); expect(o.status).toBe(204); expect(o.headers.get("access-control-allow-origin")).toBe("*");
+  });
+});
+
+describe("OpenAPI", () => {
+  it("is a valid-shaped OpenAPI 3.1 document covering every route", async () => {
+    const r = await get("/v1/openapi.json"); expect(r.status).toBe(200);
+    const d = await r.json() as any;
+    expect(d.openapi).toBe("3.1.0"); expect(d.info.title).toBeTruthy(); expect(d.info.version).toBeTruthy();
+    expect(d.info.license.identifier).toBe("CC-BY-4.0");
+    const paths = Object.keys(d.paths);
+    for (const p of ["/v1/meta", "/v1/cities", "/v1/cities/{id}", "/v1/solutions", "/v1/cycles", "/v1/cycles/{id}", "/v1/haps", "/v1/signals", "/v1/basis-risk", "/v1/actions", "/v1/openapi.json"]) expect(paths).toContain(p);
+    const refs = JSON.stringify(d).match(/"\$ref":"#\/components\/[^"]+"/g) || [];
+    for (const ref of refs) { const [, kind, name] = ref.match(/components\/(\w+)\/(\w+)/)!; expect(d.components[kind][name], ref).toBeTruthy(); }
+    for (const [p, item] of Object.entries<any>(d.paths)) {
+      expect(item.get.operationId, p).toBeTruthy(); expect(item.get.responses["200"], p).toBeTruthy();
+      for (const prm of item.get.parameters || []) { expect(["query", "path"]).toContain(prm.in); if (prm.in === "path") { expect(prm.required).toBe(true); expect(p).toContain(`{${prm.name}}`); } }
+    }
+  });
+});
+
+describe("MCP /mcp", () => {
+  const rpc = async (method: string, params: object = {}, id = 1) => {
+    const r = await get("/mcp", { method: "POST", headers: { "content-type": "application/json", accept: "application/json, text/event-stream", "mcp-protocol-version": "2025-06-18" }, body: JSON.stringify({ jsonrpc: "2.0", id, method, params }) });
+    expect(r.status).toBe(200);
+    const t = await r.text();
+    const line = t.split("\n").find(l => l.startsWith("data:"));
+    return JSON.parse(line ? line.slice(5) : t);
+  };
+  const call = async (name: string, args: object) => { const m = await rpc("tools/call", { name, arguments: args }); return m.result; };
+  const parsed = (res: any) => JSON.parse(res.content[0].text);
+
+  it("initialize", async () => {
+    const m = await rpc("initialize", { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "test", version: "1" } });
+    expect(m.result.serverInfo.name).toBe("common-shade"); expect(m.result.capabilities.tools).toBeTruthy();
+  });
+  it("tools/list: seven read-only tools with strict schemas", async () => {
+    const m = await rpc("tools/list");
+    const names = m.result.tools.map((t: any) => t.name).sort();
+    expect(names).toEqual(["get_city_heat_profile", "get_practical_actions", "get_signals", "get_underwriter_basis_risk", "get_vicious_cycles", "search_indian_haps", "search_solutions"]);
+    for (const t of m.result.tools) { expect(t.annotations.readOnlyHint).toBe(true); expect(t.inputSchema.additionalProperties).toBe(false); }
+  });
+  it("tools/call: every tool answers with _meta and citation URLs", async () => {
+    const city = parsed(await call("get_city_heat_profile", { city: "Bangkok" }));
+    expect(city.id).toBe("bangkok"); expect(city._meta.license).toBe("CC BY 4.0");
+    const sol = parsed(await call("search_solutions", { query: "roof", evidence_level: "measured", max_results: 3 }));
+    expect(sol.results.length).toBeLessThanOrEqual(3); for (const s of sol.results) expect(s.url).toMatch(/\/solutions\/#/);
+    const cyc = parsed(await call("get_vicious_cycles", { system_or_keyword: "sleep" })); expect(cyc.id).toBe("sleep");
+    const all = parsed(await call("get_vicious_cycles", {})); expect(all.counts.cycles).toBe(21);
+    const hap = parsed(await call("search_indian_haps", { state: "Odisha", max_results: 2 })); expect(hap.total).toBeGreaterThan(0);
+    const sig = parsed(await call("get_signals", { place: "Singapore", limit: 3 })); expect(sig._meta.caveats.join(" ")).toMatch(/not verified/);
+    const br = parsed(await call("get_underwriter_basis_risk", { city_or_country: "Bangladesh" })); expect(br.method.disclaimer).toMatch(/quote/);
+    const act = parsed(await call("get_practical_actions", { setting: "schools" })); expect(act.id).toBe("schools");
+  });
+  it("tools/call: bad input is a tool error, not a crash", async () => {
+    const miss = await call("get_city_heat_profile", { city: "Atlantis" }); expect(miss.isError).toBe(true); expect(miss.content[0].text).toMatch(/Known cities/);
+    const m = await rpc("tools/call", { name: "search_solutions", arguments: { evidence_level: "great" } });
+    expect(m.error || m.result.isError).toBeTruthy();
+    const extra = await rpc("tools/call", { name: "get_city_heat_profile", arguments: { city: "Delhi", sneaky: 1 } });
+    expect(extra.error || extra.result.isError).toBeTruthy();
+  });
+});

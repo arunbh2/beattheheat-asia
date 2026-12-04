@@ -1,0 +1,67 @@
+// Common Shade partner API: one Cloudflare Worker serving read-only REST (/v1/*) and a stateless MCP server (/mcp).
+// No database, accounts, keys or logs of what callers ask; every answer comes from the bundled site data.
+import { createMcpHandler } from "agents/mcp/server";
+import * as C from "./core";
+import { createServer } from "./mcp";
+import { openapi } from "./openapi";
+
+const HEAD = {
+  "content-type": "application/json; charset=utf-8",
+  "access-control-allow-origin": "*",
+  "access-control-allow-methods": "GET, HEAD, OPTIONS",
+  "access-control-allow-headers": "content-type",
+  "cache-control": "public, max-age=3600",
+  "x-content-type-options": "nosniff"
+};
+const json = (body: unknown, status = 200) => new Response(JSON.stringify(body), { status, headers: HEAD });
+const send = (body: object, url: string, caveats: string[] = []) => json({ ...body, _meta: C.meta(url, caveats) });
+const fail = (status: number, message: string, hint?: string) =>
+  json({ error: { status, message, ...(hint ? { hint } : {}) }, _meta: C.meta(`${C.SITE}/for-ai/`) }, status);
+
+const mcp = createMcpHandler(() => createServer(), { route: "/mcp", allowedOriginHostnames: "*" });
+
+const ENDPOINTS = ["/v1/meta", "/v1/cities", "/v1/cities/{id}", "/v1/solutions", "/v1/cycles", "/v1/cycles/{id}", "/v1/haps", "/v1/signals", "/v1/basis-risk", "/v1/actions", "/v1/openapi.json", "/mcp"];
+
+function route(url: URL): Response {
+  const g = (k: string) => url.searchParams.get(k) || undefined;
+  const pg = <T>(rows: T[]) => C.page(rows, url.searchParams.get("limit"), url.searchParams.get("offset"));
+  const parts = url.pathname.replace(/\/+$/, "").split("/").filter(Boolean).map(decodeURIComponent);
+  const [v, name, id, extra] = parts;
+  if (v !== "v1" || extra !== undefined) throw new C.ApiError(404, `No endpoint ${url.pathname}`, `Endpoints: ${ENDPOINTS.join(", ")}`);
+  switch (name) {
+    case "meta": return send({ name: "Common Shade partner API", version: "1.0.0", counts: C.data.counts, endpoints: ENDPOINTS, mcp: `${C.API}/mcp`, openapi: `${C.API}/v1/openapi.json`, attribution: `${C.SOURCE}, ${C.LICENSE}. Link the record's url.`, etiquette: "No key needed. Keep to a few requests a second and cache answers for an hour." }, `${C.SITE}/for-ai/`);
+    case "openapi.json": if (!id) return json(openapi()); break;
+    case "cities":
+      if (id) { const c = C.cityProfile(id); return send(c, c.url || `${C.SITE}/cities/`, [C.CAVEATS.city_live, C.CAVEATS.signals]); }
+      return send(pg(C.listCities({ country: g("country"), q: g("q") })), `${C.SITE}/cities/`);
+    case "solutions": if (!id) return send(pg(C.searchSolutions({ q: g("q"), setting: g("setting"), evidence: g("evidence"), cost: g("cost"), cycle: g("cycle") })), `${C.SITE}/solutions/`, [C.CAVEATS.solutions]); break;
+    case "cycles":
+      if (id) { const c = C.cycleById(id); return send(c, c.url); }
+      return send(C.searchCycles(g("q")), `${C.SITE}/loops/`);
+    case "haps": if (!id) return send(pg(C.searchHaps({ state: g("state"), q: g("q"), level: g("level"), year: g("year") })), `${C.SITE}/resources/heat-action-plans/india/`, [C.CAVEATS.haps]); break;
+    case "signals": if (!id) return send(pg(C.searchSignals({ place: g("place"), kind: g("kind"), status: g("status"), since: g("since") })), `${C.SITE}/signals/`, [C.CAVEATS.signals]); break;
+    case "basis-risk": if (!id) return send({ ...pg(C.basisRisk({ country: g("country"), city: g("city") })), method: C.data.basis_meta }, `${C.SITE}/paying-when-heat-strikes/insurance/city-records/`, [C.CAVEATS.basis]); break;
+    case "actions":
+      if (!id) {
+        const s = g("setting");
+        if (!s) throw new C.ApiError(400, "setting is required", `Settings: ${C.ACTION_SETTINGS.join(", ")}`);
+        const a = C.practicalActions(s, g("audience")); return send(a, a.url, [C.CAVEATS.actions]);
+      }
+      break;
+  }
+  throw new C.ApiError(404, `No endpoint ${url.pathname}`, `Endpoints: ${ENDPOINTS.join(", ")}`);
+}
+
+export default {
+  async fetch(request: Request, env: unknown, ctx: ExecutionContext): Promise<Response> {
+    const url = new URL(request.url);
+    if (url.pathname === "/mcp") return mcp(request, env, ctx);
+    if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: HEAD });
+    if (request.method !== "GET" && request.method !== "HEAD") return fail(405, "This API is read-only: use GET");
+    if (url.pathname === "/" || url.pathname === "") return Response.redirect(`${C.API}/v1/meta`, 302);
+    try { return route(url); } catch (e) {
+      if (e instanceof C.ApiError) return fail(e.status, e.message, e.hint);
+      return fail(500, "The request could not be answered");
+    }
+  }
+} satisfies ExportedHandler;

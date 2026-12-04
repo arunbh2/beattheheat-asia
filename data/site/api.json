@@ -1,0 +1,8 @@
+{
+  "about": "Status of the partner API and MCP server (workers/api/). Set live to true, with the date it was confirmed answering, only after a deploy has been checked at the address; /for-ai/ shows the address and setup lines only then.",
+  "live": false,
+  "confirmed": null,
+  "rest": "https://api.beattheheat.asia/v1/",
+  "mcp": "https://api.beattheheat.asia/mcp",
+  "openapi": "https://api.beattheheat.asia/v1/openapi.json"
+}

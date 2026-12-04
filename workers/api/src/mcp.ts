@@ -1,0 +1,102 @@
+// Common Shade remote MCP server: seven read-only tools over the same queries as the REST API (core.ts).
+// Stateless: a fresh McpServer per request, served by createMcpHandler (Streamable HTTP) in index.ts.
+import { McpServer } from "@modelcontextprotocol/server";
+import { z } from "zod";
+import * as C from "./core";
+
+const RO = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false } as const;
+
+function reply(body: unknown, url: string, caveats: string[] = []) {
+  const out = { ...(body as object), _meta: C.meta(url, caveats) };
+  return { content: [{ type: "text" as const, text: JSON.stringify(out, null, 1) }] };
+}
+function wrap(fn: () => ReturnType<typeof reply>) {
+  try { return fn(); } catch (e: any) {
+    const msg = e instanceof C.ApiError ? `${e.message}${e.hint ? `. ${e.hint}` : ""}` : "The request could not be answered.";
+    return { isError: true, content: [{ type: "text" as const, text: msg }] };
+  }
+}
+const take = <T>(rows: T[], n?: number) => ({ total: rows.length, shown: Math.min(rows.length, n ?? 10), results: rows.slice(0, n ?? 10) });
+
+export function createServer() {
+  const s = new McpServer({ name: "common-shade", title: "Common Shade: extreme heat in South and Southeast Asia", version: "1.0.0", websiteUrl: C.SITE },
+    { instructions: `Read-only evidence on extreme heat in South and Southeast Asia from ${C.SOURCE}, licensed ${C.LICENSE}. Cite the 'url' of each record. ${C.CAVEATS.general}` });
+
+  s.registerTool("get_city_heat_profile", {
+    title: "City heat profile",
+    description: "Heat profile of a covered city in South or Southeast Asia: kind of heat, heat action plan status, groups at risk, vicious cycles, tracked Signals, hottest-day trigger levels and links. Says plainly what is not available (live WBGT, PM2.5).",
+    inputSchema: z.object({ city: z.string().min(2).max(60).describe("City name or id, for example 'Dhaka' or 'hochiminh'") }).strict(),
+    annotations: RO
+  }, async ({ city }) => wrap(() => { const p = C.cityProfile(city); return reply(p, p.url || `${C.SITE}/cities/`, [C.CAVEATS.city_live, C.CAVEATS.signals]); }));
+
+  s.registerTool("search_solutions", {
+    title: "Search heat solutions",
+    description: "Search the solutions library (active cooling, passive design, policy and finance) by words, setting and minimum evidence level. Each result carries its evidence label, cost as published and a citation URL.",
+    inputSchema: z.object({
+      query: z.string().max(120).optional().describe("Words to match, for example 'cool roof' or 'fans'"),
+      setting: z.enum(C.SETTINGS as [string, ...string[]]).optional().describe("Where it is used"),
+      evidence_level: z.enum(C.EVIDENCE).optional().describe("Minimum evidence: evaluated is strongest, concept weakest"),
+      max_results: z.number().int().min(1).max(25).optional().describe("Default 10")
+    }).strict(),
+    annotations: RO
+  }, async ({ query, setting, evidence_level, max_results }) => wrap(() =>
+    reply(take(C.searchSolutions({ q: query, setting, evidence: evidence_level }).map(C.solutionLite), max_results), `${C.SITE}/solutions/`, [C.CAVEATS.solutions])));
+
+  s.registerTool("get_vicious_cycles", {
+    title: "Vicious cycles of heat",
+    description: "The map's vicious cycles (how heat harms feed each other), with their consequences, break points and institutional levers. Give a cycle id for its full detail, a keyword or system (for example 'water', 'health', 'sleep') to search, or nothing for the overview.",
+    inputSchema: z.object({ system_or_keyword: z.string().max(80).optional() }).strict(),
+    annotations: RO
+  }, async ({ system_or_keyword }) => wrap(() => {
+    const id = (system_or_keyword || "").trim().toLowerCase();
+    if (C.data.cycles.some((l: any) => l.id === id)) { const c = C.cycleById(id); return reply(c, c.url); }
+    return reply(C.searchCycles(system_or_keyword), `${C.SITE}/loops/`);
+  }));
+
+  s.registerTool("search_indian_haps", {
+    title: "Search India's heat action plans",
+    description: "Search the archive of Indian heat action plans and related documents by state and words. Returns titles, years, publishers and checked links to the documents.",
+    inputSchema: z.object({
+      state: z.string().max(60).optional().describe("Indian state or union territory as listed, for example 'Gujarat'"),
+      query: z.string().max(120).optional().describe("Words to match in the title, city, publisher or language"),
+      max_results: z.number().int().min(1).max(25).optional()
+    }).strict(),
+    annotations: RO
+  }, async ({ state, query, max_results }) => wrap(() => reply(take(C.searchHaps({ state, q: query }), max_results), `${C.SITE}/resources/heat-action-plans/india/`, [C.CAVEATS.haps])));
+
+  s.registerTool("get_signals", {
+    title: "Signals: developments on heat",
+    description: "Commitments, findings, gatherings and guidance on heat that Common Shade follows, newest first, each with the furthest step its sources show and how that step was checked.",
+    inputSchema: z.object({
+      place: z.string().max(60).optional().describe("City or country, for example 'Singapore' or 'India'"),
+      kind: z.enum(C.SIGNAL_KINDS as [string, ...string[]]).optional(),
+      status: z.string().max(40).optional().describe("A step such as 'adopted' or 'announced', or 'checked' / 'not verified'"),
+      limit: z.number().int().min(1).max(25).optional()
+    }).strict(),
+    annotations: RO
+  }, async ({ place, kind, status, limit }) => wrap(() => reply(take(C.searchSignals({ place, kind, status }), limit), `${C.SITE}/signals/`, [C.CAVEATS.signals])));
+
+  s.registerTool("get_underwriter_basis_risk", {
+    title: "Heat trigger levels and basis risk",
+    description: "Hottest-day return levels (1 in 2, 5 and 10 years, 1991 to 2020) from ERA5-Land and, where a nearby NOAA station passed completeness rules, the station-versus-grid gap. Exploratory open data for understanding parametric heat cover.",
+    inputSchema: z.object({ city_or_country: z.string().min(2).max(60) }).strict(),
+    annotations: RO
+  }, async ({ city_or_country }) => wrap(() => {
+    let rows = C.basisRisk({ city: city_or_country });
+    if (!rows.length) rows = C.basisRisk({ country: city_or_country });
+    if (!rows.length) throw new C.ApiError(404, `No trigger record for '${city_or_country}'`, `Covered: ${C.data.basis_risk.map((r: any) => r.name).join(", ")}`);
+    return reply({ results: rows, method: C.data.basis_meta }, rows.length === 1 ? rows[0].url : `${C.SITE}/paying-when-heat-strikes/insurance/city-records/`, [C.CAVEATS.basis]);
+  }));
+
+  s.registerTool("get_practical_actions", {
+    title: "Practical actions by setting",
+    description: "Practical options for a setting (work, homes, schools, clinics, neighbourhoods, summer): the problems people name and the action cards that answer them, with who acts, running costs and evidence status.",
+    inputSchema: z.object({
+      setting: z.string().min(3).max(40).describe(`One of ${C.ACTION_SETTINGS.join(", ")} (workplaces, home and similar also work)`),
+      audience: z.string().max(40).optional().describe("Who acts or is protected, for example 'employers', 'city', 'workers'")
+    }).strict(),
+    annotations: RO
+  }, async ({ setting, audience }) => wrap(() => { const a = C.practicalActions(setting, audience); return reply(a, a.url, [C.CAVEATS.actions]); }));
+
+  return s;
+}

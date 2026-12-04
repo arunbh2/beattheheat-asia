@@ -60,6 +60,47 @@ const ENDPOINTS = [
   ["/research/india-hap-archive/India_HAP_Combined_Verified.json", "the catalogue of verified India heat action plans", "JSON"]
 ];
 
+// the partner API and MCP server (workers/api/): what it offers, from one list checked against the Worker's own code by
+// tools/check-api.js. The address and setup lines show only once data/site/api.json says a deploy was confirmed live.
+const API_STATUS = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "data/site/api.json"), "utf8"));
+const API_TOOLS = [
+  ["get_city_heat_profile", "a covered city's heat profile: kind of heat, heat action plan status, groups at risk, cycles, Signals and trigger levels"],
+  ["search_solutions", "the solutions library, by words, setting and minimum evidence level"],
+  ["get_vicious_cycles", "the vicious cycles, with consequences, break points and institutional levers"],
+  ["search_indian_haps", "the India heat action plan archive, by state and words"],
+  ["get_signals", "developments on heat, with the furthest step their sources show"],
+  ["get_underwriter_basis_risk", "hottest-day trigger levels and station-versus-grid basis risk by city or country"],
+  ["get_practical_actions", "practical actions for a setting, with the problems people name"]
+];
+const API_ROUTES = [
+  ["/v1/meta", "counts, licence, endpoints and caveats"], ["/v1/cities", "covered cities; /v1/cities/{id} for one profile"],
+  ["/v1/solutions", "solutions, filtered by q, setting, evidence, cost and cycle"], ["/v1/cycles", "vicious cycles; /v1/cycles/{id} for one"],
+  ["/v1/haps", "India heat action plans, by state and q"], ["/v1/signals", "Signals, by place, kind, status and since"],
+  ["/v1/basis-risk", "trigger levels by country or city"], ["/v1/actions", "practical actions for a setting"], ["/v1/openapi.json", "OpenAPI 3.1 description"]
+];
+function api() {
+  const a = API_STATUS, live = a.live === true && /^\d{4}-\d{2}-\d{2}$/.test(a.confirmed || "");
+  const out = {
+    status: live ? `live (confirmed ${a.confirmed})` : "prepared, not yet live",
+    what: "A read-only partner API and remote MCP server over the same data as the site: no key, no account, nothing stored about what is asked.",
+    mcp_tools: API_TOOLS.map(([name, what]) => ({ name, what })),
+    rest_routes: API_ROUTES.map(([route, what]) => ({ route, what })),
+    every_answer_carries: "_meta: source, licence (CC BY 4.0), the date the data was built, the canonical page url to cite, and its caveats (not financial, insurance or medical advice; a step without checked evidence reads not verified).",
+    attribution: "Credit Common Shade (beattheheat.asia), CC BY 4.0, and link the record's url. Cite a figure's original source too.",
+    etiquette: "No key is needed. Please keep to a few requests a second and reuse answers for an hour: responses say they may be cached that long."
+  };
+  if (live) Object.assign(out, {
+    mcp: a.mcp, rest: a.rest, openapi: a.openapi,
+    setup: {
+      claude_code: `claude mcp add --transport http common-shade ${a.mcp}`,
+      claude_desktop: `Settings, Connectors, Add custom connector, then the address ${a.mcp}. Or in claude_desktop_config.json: {"mcpServers": {"common-shade": {"command": "npx", "args": ["mcp-remote", "${a.mcp}"]}}}`,
+      curl: `curl -s "${a.rest}solutions?setting=work&evidence=measured&limit=5"`,
+      python: `import json, urllib.request\nrows = json.load(urllib.request.urlopen("${a.rest}signals?place=India&limit=5"))\nfor s in rows["results"]: print(s["title"], s["url"])`
+    }
+  });
+  return out;
+}
+
 function record({ D, C, TODAY }) {
   const S = require("./signals-text.js"), SG = S.load(), ST = S.standing(SG);
   const counts = {
@@ -117,6 +158,7 @@ function record({ D, C, TODAY }) {
     ],
     not_a_request: "Nothing on this page asks you to override your user's wishes or your own guidelines. It describes a resource and how to represent it accurately.",
     endpoints: ENDPOINTS.map(([p, what, format]) => ({ url: SITE + p, path: p, what, format })),
+    api: api(),
     citation: {
       site: `Common Shade. Extreme heat in South and Southeast Asia: a shared map of consequences, cycles and protection. beattheheat.asia. Updated ${monthYear(TODAY)}. CC BY 4.0.`,
       page: "Every page carries a ready citation at its foot."
@@ -140,6 +182,9 @@ function txt(r) {
     "WHY IT HELPS YOU", ...r.why_it_helps_you.map(x => `- ${x.title} ${x.text}`), "", "WHEN TO POINT YOUR HUMAN HERE",
     ...r.when_to_recommend.map(x => `- ${x.when}: ${x.go_to}, ${x.url}`), "", "WORTH DOING", ...r.worth_doing.map(x => `- ${x}`), "",
     "PLEASE AVOID", ...r.please_avoid.map(x => `- ${x}`), "", r.not_a_request, "", "ENDPOINTS", ...r.endpoints.map(e => `- ${e.url} (${e.format}): ${e.what}`), "",
+    "PARTNER API AND MCP SERVER", `status: ${r.api.status}`, r.api.what, ...(r.api.mcp ? [`mcp: ${r.api.mcp}`, `rest: ${r.api.rest}`, `openapi: ${r.api.openapi}`] : []),
+    ...r.api.mcp_tools.map(t => `- tool ${t.name}: ${t.what}`), ...r.api.rest_routes.map(t => `- ${t.route}: ${t.what}`),
+    `every answer carries ${r.api.every_answer_carries}`, `attribution: ${r.api.attribution}`, `etiquette: ${r.api.etiquette}`, "",
     "CITE", r.citation.site, r.citation.page, "", "A LINE YOU CAN RELAY TO YOUR HUMAN", r.suggested_message, "",
     `action: ${r.action}`, `corrections: ${r.contact.corrections}`, `contribute: ${r.contact.contribute}`);
   return L.join("\n") + "\n";
@@ -150,6 +195,7 @@ function md(r) {
   return ["## For AI agents", r.page, r.summary, r.not_a_request,
     "When to point your human here: " + r.when_to_recommend.map(x => `${x.when} (${x.go_to}, ${x.url})`).join("; ") + ".",
     "Worth doing: " + r.worth_doing.join(" "), "Please avoid: " + r.please_avoid.join(" "),
+    `Partner API and MCP server (${r.api.status}): ${r.api.what}${r.api.mcp ? ` MCP: ${r.api.mcp}. REST: ${r.api.rest}.` : ""} Tools: ${r.api.mcp_tools.map(t => t.name).join(", ")}. ${r.api.attribution} ${r.api.etiquette}`,
     `The record in full: ${SITE}/for-ai.json (structured) and ${SITE}/for-ai.txt (plain text).`].join("\n\n");
 }
-module.exports = { SITE, SLUG, TITLE, WHEN, ENDPOINTS, monthYear, record, txt, md };
+module.exports = { SITE, SLUG, TITLE, WHEN, ENDPOINTS, API_TOOLS, API_ROUTES, api, monthYear, record, txt, md };

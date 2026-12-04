@@ -1,0 +1,62 @@
+// The OpenAPI 3.1 description of the partner API, served at /v1/openapi.json.
+import * as C from "./core";
+
+const q = (name: string, description: string, schema: object = { type: "string" }) => ({ name, in: "query", required: false, description, schema });
+const p = (name: string, description: string) => ({ name, in: "path", required: true, description, schema: { type: "string" } });
+const PAGE = [q("limit", "Results per page, 1 to 100 (default 20)", { type: "integer", minimum: 1, maximum: 100, default: 20 }), q("offset", "Results to skip (default 0)", { type: "integer", minimum: 0, default: 0 })];
+const ok = (description: string) => ({
+  "200": { description, content: { "application/json": { schema: { $ref: "#/components/schemas/Envelope" } } } },
+  "400": { $ref: "#/components/responses/BadRequest" }
+});
+const op = (operationId: string, summary: string, parameters: object[], description: string, notFound = false) =>
+  ({ get: { operationId, summary, parameters, responses: { ...ok(description), ...(notFound ? { "404": { $ref: "#/components/responses/NotFound" } } : {}) } } });
+
+export function openapi() {
+  return {
+    openapi: "3.1.0",
+    info: {
+      title: "Common Shade partner API",
+      version: "1.0.0",
+      summary: "Read-only evidence on extreme heat in South and Southeast Asia.",
+      description: `${C.CAVEATS.general} Data is ${C.LICENSE}: credit "${C.SOURCE}" and link the record's url. No key is needed; please keep to a few requests a second and cache answers (responses may be cached for an hour). An MCP server with the same data is at ${C.API}/mcp.`,
+      license: { name: "CC BY 4.0", identifier: "CC-BY-4.0" },
+      contact: { name: "Common Shade", url: `${C.SITE}/for-ai/` }
+    },
+    servers: [{ url: C.API }],
+    externalDocs: { url: `${C.SITE}/for-ai/` },
+    paths: {
+      "/v1/meta": op("getMeta", "Counts, licence, endpoints and caveats", [], "About the API"),
+      "/v1/cities": op("listCities", "Covered cities", [q("country", "Country name"), q("q", "Words to match"), ...PAGE], "A page of cities"),
+      "/v1/cities/{id}": op("getCity", "One city's heat profile", [p("id", "City id or name")], "The city's profile", true),
+      "/v1/solutions": op("searchSolutions", "Search the solutions library", [
+        q("q", "Words to match"), q("setting", "Where it is used", { type: "string", enum: C.SETTINGS }),
+        q("evidence", "Minimum evidence level (each includes the stronger levels before it)", { type: "string", enum: [...C.EVIDENCE] }),
+        q("cost", "'known', 'unknown', or a maximum upfront cost in US dollars per unit, as converted by each record's own rate and date"),
+        q("cycle", "A cycle id the solution acts on"), ...PAGE], "A page of solutions"),
+      "/v1/cycles": op("listCycles", "Vicious cycles, with counts of consequences, break points and institutional levers", [q("q", "Keyword or system to search")], "Cycles"),
+      "/v1/cycles/{id}": op("getCycle", "One cycle with its consequences, links, break points and solutions", [p("id", "Cycle id")], "The cycle", true),
+      "/v1/haps": op("searchHaps", "Indian heat action plans", [q("state", "State or union territory"), q("q", "Words to match"), q("level", "national, state, district or city"), q("year", "Year as printed"), ...PAGE], "A page of plan documents"),
+      "/v1/signals": op("searchSignals", "Developments on heat, newest first", [
+        q("place", "City or country"), q("kind", "Kind of signal", { type: "string", enum: C.SIGNAL_KINDS }),
+        q("status", "A step (for example 'adopted') or how it was checked"), q("since", "Latest development on or after, YYYY-MM-DD", { type: "string", format: "date" }), ...PAGE], "A page of signals"),
+      "/v1/basis-risk": op("basisRisk", "Hottest-day trigger levels and station-versus-grid basis risk", [q("country", "Country name"), q("city", "City id or name"), ...PAGE], "A page of city records"),
+      "/v1/actions": op("practicalActions", "Practical actions for one setting", [
+        { name: "setting", in: "query", required: true, description: "Setting", schema: { type: "string", enum: C.ACTION_SETTINGS } }, q("audience", "Who acts or is protected")], "The setting's problems and action cards"),
+      "/v1/openapi.json": { get: { operationId: "openapi", summary: "This document", responses: { "200": { description: "OpenAPI 3.1 document", content: { "application/json": { schema: { type: "object" } } } } } } }
+    },
+    components: {
+      schemas: {
+        Meta: {
+          type: "object", required: ["source", "license", "updated_at", "url"],
+          properties: { source: { type: "string" }, license: { type: "string" }, updated_at: { type: "string" }, url: { type: "string", format: "uri" }, caveats: { type: "array", items: { type: "string" } } }
+        },
+        Envelope: { type: "object", required: ["_meta"], properties: { _meta: { $ref: "#/components/schemas/Meta" } }, additionalProperties: true },
+        Error: { type: "object", required: ["error", "_meta"], properties: { error: { type: "object", properties: { status: { type: "integer" }, message: { type: "string" }, hint: { type: "string" } } }, _meta: { $ref: "#/components/schemas/Meta" } } }
+      },
+      responses: {
+        BadRequest: { description: "A parameter is not valid; the message says which and what it accepts", content: { "application/json": { schema: { $ref: "#/components/schemas/Error" } } } },
+        NotFound: { description: "No such record; the hint lists the known ids", content: { "application/json": { schema: { $ref: "#/components/schemas/Error" } } } }
+      }
+    }
+  };
+}

@@ -146,6 +146,36 @@ Plain files and pages, open to read. Nothing needs a key.
 - [/feeds/news.json](https://beattheheat.asia/feeds/news.json)heat headlines from the region, refreshed every six hoursJSON
 - [/research/india-hap-archive/India_HAP_Combined_Verified.json](https://beattheheat.asia/research/india-hap-archive/India_HAP_Combined_Verified.json)the catalogue of verified India heat action plansJSON
 
+## Partner API and MCP server
+
+**Status: prepared, not yet live.** A read-only partner API and remote MCP server over the same data as the site: no key, no account, nothing stored about what is asked. Its address and setup lines will be listed here once it answers.
+
+### MCP tools (read-only)
+
+- get_city_heat_profilea covered city's heat profile: kind of heat, heat action plan status, groups at risk, cycles, Signals and trigger levels
+- search_solutionsthe solutions library, by words, setting and minimum evidence level
+- get_vicious_cyclesthe vicious cycles, with consequences, break points and institutional levers
+- search_indian_hapsthe India heat action plan archive, by state and words
+- get_signalsdevelopments on heat, with the furthest step their sources show
+- get_underwriter_basis_riskhottest-day trigger levels and station-versus-grid basis risk by city or country
+- get_practical_actionspractical actions for a setting, with the problems people name
+
+### REST routes
+
+- /v1/metacounts, licence, endpoints and caveats
+- /v1/citiescovered cities; /v1/cities/{id} for one profile
+- /v1/solutionssolutions, filtered by q, setting, evidence, cost and cycle
+- /v1/cyclesvicious cycles; /v1/cycles/{id} for one
+- /v1/hapsIndia heat action plans, by state and q
+- /v1/signalsSignals, by place, kind, status and since
+- /v1/basis-risktrigger levels by country or city
+- /v1/actionspractical actions for a setting
+- /v1/openapi.jsonOpenAPI 3.1 description
+
+**Every answer carries** _meta: source, licence (CC BY 4.0), the date the data was built, the canonical page url to cite, and its caveats (not financial, insurance or medical advice; a step without checked evidence reads not verified).
+
+**Attribution.** Credit Common Shade (beattheheat.asia), CC BY 4.0, and link the record's url. Cite a figure's original source too. **Etiquette.** No key is needed. Please keep to a few requests a second and reuse answers for an hour: responses say they may be cached that long.
+
 ## Curious human, still here?
 
 Nothing on this page is hidden from you. Here is everything a machine can read about Common Shade, and why each exists:

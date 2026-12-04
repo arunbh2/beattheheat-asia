@@ -1,10 +1,12 @@
 // Common Shade: /privacy/, "Privacy and terms". What the site does and does not do with a visitor's data, in plain words,
 // and the terms of reuse. Facts here restate what the code does: choices stay in the browser (localStorage, the URL),
 // cookieless counts (GoatCounter), live temperature from Open-Meteo and data.gov.sg, fonts from Google Fonts, recent papers
-// from Europe PMC on /news/ (news.js, a fixed search), and the Microsoft Forms embed on /join/. If any of those change,
+// from Europe PMC on /news/ (news.js, a fixed search), the Microsoft Forms embed on /join/, and the partner API and MCP
+// server on Cloudflare Workers (workers/api/, status in data/site/api.json). If any of those change,
 // change this page in the same pull request.
 // The same terms are written as /terms-of-use.md by tools/build-agent-files.js. Called by build-pages.js.
 "use strict";
+const API = JSON.parse(require("fs").readFileSync(require("path").join(__dirname, "..", "data/site/api.json"), "utf8"));
 module.exports = function privacy({ page, write, esc, hero }) {
   const row = (a, b) => `<div><dt>${a}</dt><dd>${b}</dd></div>`;
   const body = `${hero("About this site", "Privacy and terms", "Common Shade is free to read, and it asks nothing of you. Here is what it keeps, what it asks other services for, and how its words and data can be reused.")}
@@ -26,6 +28,7 @@ module.exports = function privacy({ page, write, esc, hero }) {
     <p class="hub-p">Common Shade offers evidence to help people think and plan. It is not medical, legal or financial advice, and it is not an emergency service. Where it points to an organisation, that implies no partnership or endorsement. Illustrative numbers are labelled illustrative. The same terms are in plain text at <a href="/terms-of-use.md">/terms-of-use.md</a>.</p>
     <h2 class="hub-h">For AI agents and automated readers</h2>
     <p class="hub-p">Everything on the site may be read, quoted and used for search, answers and training. No key or login is needed, and none is asked for. Please keep to a gentle pace of requests so the site stays quick for the people who rely on it. The files made for machines are listed on <a href="/for-ai/">For AI agents</a>.</p>
+    <p class="hub-p">A read-only partner API and MCP server ${API.live ? "answer" : "are prepared, not yet live, to answer"} questions from software over the same data. ${API.live ? "They run" : "Once live, they run"} on Cloudflare Workers, which sees each request as any web host does. They need no key or account, store nothing about what is asked and set no cookies; what a person visits on this site is never passed to them.</p>
     <h2 class="hub-h">Questions, corrections and security</h2>
     <p class="hub-p">If something here is wrong or unclear, or you have found a problem with the site itself, tell us on <a href="/corrections/">Corrections</a> or through <a href="/join/">Help build Common Shade</a>. We will say sorry and put it right in the open.</p>
   </div>`;
