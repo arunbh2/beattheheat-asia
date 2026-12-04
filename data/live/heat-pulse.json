@@ -15,8 +15,8 @@
   "method": "Last 7 complete days (UTC) against the 7 before; no percentage change is given when the earlier week has fewer than 20 views or articles. Themes are counted from English headlines with fixed word lists in tools/heat-pulse/run.js; a headline can touch several themes, and non-English headlines rarely match.",
   "status": "ok, partly read",
   "stale": false,
-  "fetched_at": "2026-12-04T21:35:33Z",
-  "checked_at": "2026-12-04T21:35:33Z"
+  "fetched_at": "2026-12-04T21:44:16Z",
+  "checked_at": "2026-12-04T21:44:16Z"
  },
  "period": {
   "last_7_days": "2026-11-27 to 2026-12-03",
@@ -34,16 +34,8 @@
    "id": "bangkok",
    "name": "Bangkok",
    "country": "Thailand",
-   "last_7_days": 0,
-   "previous_7_days": 3,
-   "change_percent": null,
-   "headlines_read": 0,
-   "headlines_by_theme": {
-    "power_and_cooling": 0,
-    "health": 0,
-    "work_and_school": 0,
-    "water_and_place": 0
-   }
+   "status": "not read",
+   "reason": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   {
    "id": "bengaluru",
@@ -72,77 +64,93 @@
    "name": "Chattogram",
    "country": "Bangladesh",
    "status": "not read",
-   "reason": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "reason": "HTTP 429 from api.gdeltproject.org"
   },
   {
    "id": "chennai",
    "name": "Chennai",
    "country": "India",
-   "status": "not read",
-   "reason": "HTTP 429 from api.gdeltproject.org"
+   "last_7_days": 1,
+   "previous_7_days": 1,
+   "change_percent": null,
+   "headlines_read": 1,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 1,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
   },
   {
    "id": "chiangmai",
    "name": "Chiang Mai",
    "country": "Thailand",
    "status": "not read",
-   "reason": "GDELT refused repeated requests in this run"
+   "reason": "HTTP 429 from api.gdeltproject.org"
   },
   {
    "id": "colombo",
    "name": "Colombo",
    "country": "Sri Lanka",
    "status": "not read",
-   "reason": "GDELT refused repeated requests in this run"
+   "reason": "HTTP 429 from api.gdeltproject.org"
   },
   {
    "id": "delhi",
    "name": "Delhi",
    "country": "India",
    "status": "not read",
-   "reason": "GDELT refused repeated requests in this run"
+   "reason": "HTTP 429 from api.gdeltproject.org"
   },
   {
    "id": "dhaka",
    "name": "Dhaka",
    "country": "Bangladesh",
-   "status": "not read",
-   "reason": "GDELT refused repeated requests in this run"
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_read": 0,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
   },
   {
    "id": "hanoi",
    "name": "Hanoi",
    "country": "Vietnam",
    "status": "not read",
-   "reason": "GDELT refused repeated requests in this run"
+   "reason": "HTTP 429 from api.gdeltproject.org"
   },
   {
    "id": "hochiminh",
    "name": "Ho Chi Minh City",
    "country": "Vietnam",
    "status": "not read",
-   "reason": "GDELT refused repeated requests in this run"
+   "reason": "HTTP 429 from api.gdeltproject.org"
   },
   {
    "id": "hyderabad",
    "name": "Hyderabad",
    "country": "India",
    "status": "not read",
-   "reason": "GDELT refused repeated requests in this run"
+   "reason": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   {
    "id": "jakarta",
    "name": "Jakarta",
    "country": "Indonesia",
    "status": "not read",
-   "reason": "GDELT refused repeated requests in this run"
+   "reason": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   {
    "id": "kathmandu",
    "name": "Kathmandu",
    "country": "Nepal",
    "status": "not read",
-   "reason": "GDELT refused repeated requests in this run"
+   "reason": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   {
    "id": "kolkata",
@@ -363,8 +371,16 @@
  ],
  "partial": [
   "ahmedabad: HTTP 429 from api.gdeltproject.org",
+  "bangkok: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
   "bhubaneswar: HTTP 429 from api.gdeltproject.org",
-  "chattogram: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-  "chennai: HTTP 429 from api.gdeltproject.org"
+  "chattogram: HTTP 429 from api.gdeltproject.org",
+  "chiangmai: HTTP 429 from api.gdeltproject.org",
+  "colombo: HTTP 429 from api.gdeltproject.org",
+  "delhi: HTTP 429 from api.gdeltproject.org",
+  "hanoi: HTTP 429 from api.gdeltproject.org",
+  "hochiminh: HTTP 429 from api.gdeltproject.org",
+  "hyderabad: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "jakarta: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "kathmandu: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
  ]
 }
