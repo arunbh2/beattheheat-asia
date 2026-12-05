@@ -29,8 +29,8 @@ function route(url: URL): Response {
   const [v, name, id, extra] = parts;
   if (v !== "v1" || extra !== undefined) throw new C.ApiError(404, `No endpoint ${url.pathname}`, `Endpoints: ${ENDPOINTS.join(", ")}`);
   switch (name) {
-    case "meta": return send({ name: "Common Shade partner API", version: "1.0.0", counts: C.data.counts, endpoints: ENDPOINTS, mcp: `${C.API}/mcp`, openapi: `${C.API}/v1/openapi.json`, attribution: `${C.SOURCE}, ${C.LICENSE}. Link the record's url.`, etiquette: "No key needed. Keep to a few requests a second and cache answers for an hour." }, `${C.SITE}/for-ai/`);
-    case "openapi.json": if (!id) return json(openapi()); break;
+    case "meta": return send({ name: "Common Shade partner API", version: "1.0.0", counts: C.data.counts, endpoints: ENDPOINTS, mcp: `${url.origin}/mcp`, openapi: `${url.origin}/v1/openapi.json`, attribution: `${C.SOURCE}, ${C.LICENSE}. Link the record's url.`, etiquette: "No key needed. Keep to a few requests a second and cache answers for an hour." }, `${C.SITE}/for-ai/`);
+    case "openapi.json": if (!id) return json(openapi(url.origin)); break;
     case "cities":
       if (id) { const c = C.cityProfile(id); return send(c, c.url || `${C.SITE}/cities/`, [C.CAVEATS.city_live, C.CAVEATS.signals]); }
       return send(pg(C.listCities({ country: g("country"), q: g("q") })), `${C.SITE}/cities/`);
@@ -58,7 +58,7 @@ export default {
     if (url.pathname === "/mcp") return mcp(request, env, ctx);
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: HEAD });
     if (request.method !== "GET" && request.method !== "HEAD") return fail(405, "This API is read-only: use GET");
-    if (url.pathname === "/" || url.pathname === "") return Response.redirect(`${C.API}/v1/meta`, 302);
+    if (url.pathname === "/" || url.pathname === "") return Response.redirect(`${url.origin}/v1/meta`, 302);
     try { return route(url); } catch (e) {
       if (e instanceof C.ApiError) return fail(e.status, e.message, e.hint);
       return fail(500, "The request could not be answered");

@@ -52,6 +52,8 @@ ok(page.includes('id="fa-api-h"') && rec.api && rec.api.mcp_tools.length === too
 ok(A.live ? page.includes(A.mcp) && !!rec.api.setup : !page.includes(A.mcp) && !rec.api.mcp && /prepared, not yet live/.test(page),
   A.live ? "/for-ai/ lists the live MCP address and setup lines" : "/for-ai/ says prepared, not yet live, and lists no address until a deploy is confirmed");
 const live = T.api.call(null); ok(live && live.status, "api() record builds");
+const dw = read(".github/workflows/deploy-api.yml");
+ok(/workflow_dispatch:/.test(dw) && !/schedule:|push:|pull_request:/.test(dw) && /contents: read/.test(dw) && (dw.match(/secrets\.\w+/g) || []).every(x => /CLOUDFLARE_(API_TOKEN|ACCOUNT_ID)/.test(x)) && /actions\/checkout@[0-9a-f]{40}/.test(dw) && /actions\/setup-node@[0-9a-f]{40}/.test(dw) && /npm run deploy/.test(dw) && /\/v1\/meta/.test(dw) && /tools\/list/.test(dw), "deploy workflow: runs only when pressed, reads only the two Cloudflare secrets, pins actions, deploys with the bundle and checks /v1/meta and the MCP tool list");
 ok(/Cloudflare Workers/.test(read("privacy/index.html")), "/privacy/ names Cloudflare Workers for the partner API");
 console.log(fails ? `\n${fails} check(s) failed` : "\napi: all checks passed");
 process.exit(fails ? 1 : 0);

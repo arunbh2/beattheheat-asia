@@ -11,18 +11,19 @@ const ok = (description: string) => ({
 const op = (operationId: string, summary: string, parameters: object[], description: string, notFound = false) =>
   ({ get: { operationId, summary, parameters, responses: { ...ok(description), ...(notFound ? { "404": { $ref: "#/components/responses/NotFound" } } : {}) } } });
 
-export function openapi() {
+// base: the address the API was reached at (workers.dev or a custom domain), so the document is right on either.
+export function openapi(base: string = C.API) {
   return {
     openapi: "3.1.0",
     info: {
       title: "Common Shade partner API",
       version: "1.0.0",
       summary: "Read-only evidence on extreme heat in South and Southeast Asia.",
-      description: `${C.CAVEATS.general} Data is ${C.LICENSE}: credit "${C.SOURCE}" and link the record's url. No key is needed; please keep to a few requests a second and cache answers (responses may be cached for an hour). An MCP server with the same data is at ${C.API}/mcp.`,
+      description: `${C.CAVEATS.general} Data is ${C.LICENSE}: credit "${C.SOURCE}" and link the record's url. No key is needed; please keep to a few requests a second and cache answers (responses may be cached for an hour). An MCP server with the same data is at ${base}/mcp.`,
       license: { name: "CC BY 4.0", identifier: "CC-BY-4.0" },
       contact: { name: "Common Shade", url: `${C.SITE}/for-ai/` }
     },
-    servers: [{ url: C.API }],
+    servers: [{ url: base }],
     externalDocs: { url: `${C.SITE}/for-ai/` },
     paths: {
       "/v1/meta": op("getMeta", "Counts, licence, endpoints and caveats", [], "About the API"),

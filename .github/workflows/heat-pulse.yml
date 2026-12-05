@@ -1,5 +1,5 @@
-# Refreshes the public heat pulse (tools/heat-pulse/run.js) every Monday: news articles per covered city that mention heat
-# (GDELT) and Wikipedia reading of heat articles per language edition (Wikimedia), counts only. No account, key, secret or
+# Refreshes the public heat pulse (tools/heat-pulse/run.js) every Monday: headlines per covered city and country from the
+# site's own heat news feed and Wikipedia reading of heat articles per language edition (Wikimedia), counts only. No account, key, secret or
 # package is used. A failed run keeps the last good copy of data/live/heat-pulse.json, marked stale. Shares the open-data
 # concurrency group, so the two never push at once.
 name: Public heat pulse
