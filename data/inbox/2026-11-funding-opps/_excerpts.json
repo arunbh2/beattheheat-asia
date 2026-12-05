@@ -330,7 +330,7 @@
    "technical assistance": false
   },
   "around": [],
-  "opening": " (�/�\u0000X=�\u0000��\u0015MB E�j\u001b\u0000 \u0000 \u0000 \u0000�\u0010�\u0004,j������\"]�v�\u00149\u0011��U�nd�F�n�f�\u00176�m�6k��5�j�� \u0002�5#\u0002�\u0004�\u0004�\u0004Y��#Y�D~�;�!��\u001a\u0006��U+��7,e��t��zwz �c&�~9\u0004\b\u0010x �\u0007 �Fé�\"X��*\u001a' QE8UJ�S�\u0010M(�HtW�3֗��\u0015� �|�-�\b�8m�WAb�v���OBkH�S�w�zv�ڹ�y�=���:��S\u0004Z�\b�(\u0002�t� �Q�Q��\u0012 \u000e\u0014:í ��@��(8X!\u0005�\"�\u0006�~�K�J��YU��UW�c�+}\u000e���鷨�+΁�s\u0002R�nF ��]w\u0007GG�v�q�Qn��\u0001\u0005tti:f��ȁ\u000e�T�s��?�3�q����k�^s���w� #�5r�&Ϫ��=+\u000eo��J?�ۮ.�ՊH:o}ji��z+�ȟ����3���FYz�f\u0011���� ۦ���Q��;��\u0015�\u0010\u0007Z�\u0011j\u0000- ��y9ᾂ ����\u001e8�xm=�Dm�jU_\u0017��\u001b���:wQ�>l�GHܶ_\u0014��\u0007��\u0010��0����Z��t�]�y\u0017!�彉]�~�r���GH����i�D�y8k�\u0003B\"�D�f\u0017���h\u0001Q�\u0012 h��+�훞F\b������oO��_\b��\u0014\u000ft\u001c�}���\u0006���\bǁ��[�\u0017�=��\u001d8�\u0000�J�\u000ȅ�\u0007�N#\u001f��~����x�DJ(\u0015Kr�X��C+\u0002M�4�Z��\u0019ɯ�uN��V�X�|�\u0017;3k8/J;�8���\u0001\u000f��;㎫\u0000��\u001b��NW 9��k��s�`㻁\u0001�\u001bcu_�p\u0019g����9��� /\u001dQ\u001bncG��:��%��+%�_�����z���^&�bN~_M�7�p��S|-�eR�\u001dZQ\u0019o]7�ÓI��H������H��'�\u001f���� �+\u000e�H\u001f��8���\u0016s&[�A�L6����\u0019{\u0010 ��x윞ފ�v\u000e���V�8��'��\u0001 \u0010�\u001e�>�H�`4���?����\u001e�|\u0001�\u0003\u001a�5\u0000\u0001�7 O�d$\u0014�X�|V�y]�f\u000f��\b\u0010�\u0018�Db\u001d�V��[%j��OP�'j,\u0016�\u00023��u��z?��\u0013-\u0016��R=�w^ߺj�r�����:�'~���:w�s���l�! -b'v�[ ��3�:�b��ٯe�\u001d�M�� }ݹ�x��V���1��z�+�ɯ��j+έP�\u000f�\u0018;��N�jo��}?go\"�Uöʯ=��j9&���@\b\u001f\u001e�Vq�� O�l�zxN�\u0010z�9�>'��\\~��0��kv\u0018��\u0016g���\u0003\u0007�d@m�@4��\u0018;p`�\u0000�\u0018�ٓZ�XnM�\"�ôÙV�TUX��[�b�2\u0000!\u0006f�\u0006 ~{X�{��&\u001d80`�`��ކ~��\u0019���\u000e�$���q``�\u0011�&j=\u000f��#$z9Bb�\"$F��\u0011!1{\u0001��#�Z�n���9L������[_6{\u0011\u00127�\u0003 �D��ͮm=B��c�j\u0011\u0012�$n�[ԾH6�7��4�Y�ĸ�\"D����\u0017��_8cמ��F����9�כ��\u001b!�~�ī�;n��J��\u001d��c�EH�[��\u0011\u00129�7�f��M����q\u00135�.��⍚�v��殟�\u001c�\u0003�v��_�\u001e���yk\\�Y�Ae�j���\u0018�\u001b�xo\u000f�p�0O��:ϟ~ �\u0017b\u0007���O���U^�Z��o��\u0012�;����-\u0016;�j���\u0019�&������c\u0012\u0015\u0017��;O\u00024\u001eJ\u001a����&��\"c2�p�\u0014(P�k�jpp�,`�\u001f\u0006-y@\u0000] �\u0016`h�\u0005 �B�a�>L�%�����)\u001a\u0011\u0014\u001a��Zc/�>�\u0010��0\u0012�Q)�pA|P�'�\u0017�S��"
+  "opening": ""
  },
  "src-fo-wellcome-cia": {
   "url": "https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2",
@@ -581,7 +581,7 @@
  "src-fo-cerf-aa": {
   "url": "https://cerf.un.org/what-we-do/anticipatory-action",
   "status": "FAIL",
-  "http": 404,
+  "http": 406,
   "checked": "2026-12-05",
   "archive": "",
   "title": "",
@@ -979,7 +979,7 @@
    "Apply": false
   },
   "around": [],
-  "opening": "Job Details | National University of Singapore By continuing to use and navigate this website, you are agreeing to the use of cookies. Accept Close Skip to main content Sign In / Create Account HOME ALL JOBS ACADEMIC POSITIONS RESEARCH & OTHER TEACHING POSITIONS EXECUTIVE & ADMINISTRATIVE POSITIONS Sign In / Create Account HOME ALL JOBS ACADEMIC POSITIONS RESEARCH & OTHER TEACHING POSITIONS EXECUTIVE & ADMINISTRATIVE POSITIONS Sign In / Create Account HOME ALL JOBS ACADEMIC POSITIONS RESEARCH & OTHER TEACHING POSITIONS EXECUTIVE & ADMINISTRATIVE POSITIONS Search Jobs You can't view this job because it's not available at this time. Legal Branding guidelines Contact us Opens in a new tab. Opens in a new tab. Opens in a new tab. Opens in a new tab. © National University of Singapore. All Rights Reserved. Job Details | National University of Singapore By continuing to use and navigate this website, you are agreeing to the use of cookies. Accept Close Skip to main content Sign In / Create Account HOME ALL JOBS ACADEMIC POSITIONS RESEARCH & OTHER TEACHING POSITIONS EXECUTIVE & ADMINISTRATIVE POSITIONS Sign In / Create Account HOME ALL JOBS ACADEMIC POSITIONS RESEARCH & OTHER TEACHING POSITIONS EXECUTIVE & ADMINISTRATIVE POSITIONS Sign In / Create Account HOME ALL JOBS ACADEMIC POSITIONS RESEARCH & OTHER TEACHING POSITIONS EXECUTIVE & ADMINISTRATIVE POSITIONS Search Jobs You can't view this job because it's not available at this time. Legal Branding guidelines Contact us Opens in a "
+  "opening": "Job Details | National University of Singapore By continuing to use and navigate this website, you are agreeing to the use of cookies. Accept Close Skip to main content Sign In / Create Account HOME ALL JOBS ACADEMIC POSITIONS RESEARCH & OTHER TEACHING POSITIONS EXECUTIVE & ADMINISTRATIVE POSITIONS Sign In / Create Account HOME ALL JOBS ACADEMIC POSITIONS RESEARCH & OTHER TEACHING POSITIONS EXECUTIVE & ADMINISTRATIVE POSITIONS Sign In / Create Account HOME ALL JOBS ACADEMIC POSITIONS RESEARCH & OTHER TEACHING POSITIONS EXECUTIVE & ADMINISTRATIVE POSITIONS Search Jobs You can't view this job because it's not available at this time. Legal Branding guidelines Contact us Opens in a new tab. Opens in a new tab. Opens in a new tab. Opens in a new tab. © National University of Singapore. All Rights Reserved."
  },
  "src-fo-climatecentre-jobs": {
   "url": "https://www.climatecentre.org/contact/open-positions/",
@@ -1010,7 +1010,7 @@
    "consultant": false
   },
   "around": [],
-  "opening": " IFRC jobs list | IFRC Skip to main content English Français Español العربية Donate Notifications The latest content notifications based on your preferences . Happening now --> --> Emergency Appeals --> --> Disaster Response Emergency Fund (DREF) --> --> --> --> Anticipatory Pillar of the DREF IFRC GO IFRC network country plans --> --> Media Hub --> --> Press releases Articles The Red Vest Podcast Red Cross Red Crescent Magazine --> --> Advocacy hub --> --> Climate crisis Supporting people on the move Localization Community focus for global health risks --> --> --> --> Covid-19 What is a disaster? Learn about different hazards Learn more --> --> Our work --> --> Disasters, Climate and Crises --> --> Climate-smart disaster risk reduction --> --> --> --> --> --> --> --> --> --> Migration and displacement --> --> --> --> Cash and voucher assistance --> --> --> --> --> --> Health and care --> --> Community health --> --> --> --> --> --> --> --> Emergency health --> --> --> --> Water, sanitation and hygiene First aid --> --> National Society Development --> --> Funds for National Society Development --> --> --> --> Branch development Guidance for National Society Statutes --> --> Inclusion, protection and engagement --> --> Education --> --> --> --> Protection, gender and inclusion Youth engagement --> --> --> --> Community engagement and accountability --> --> --> --> --> --> --> --> Global plan 2022 Global plan Our work in a world facing increased humanitarian needs Learn more -"
+  "opening": ""
  },
  "src-fo-legacy-gcp": {
   "url": "https://globalcoolingprize.org/grand-winners-press-release/",
@@ -1505,7 +1505,7 @@
    "Deadline": false
   },
   "around": [],
-  "opening": "UN Careers --> --> --> Welcome to the UN Careers website This is the main content of our website. UN Careers --> --> --> Welcome to the UN Careers website This is the main content of our website."
+  "opening": "UN Careers --> --> --> Welcome to the UN Careers website This is the main content of our website."
  },
  "src-fo-uncareers-287135-api": {
   "url": "https://careers.un.org/api/public/opening/jo/287135/en",
@@ -1910,21 +1910,19 @@
  },
  "src-fo-apcrda-dcs-seed-road": {
   "url": "https://crda.ap.gov.in/apcrdav2/views/NotificationsView.aspx",
-  "status": "OK",
-  "http": 200,
+  "status": "FAIL",
+  "http": "EAI_AGAIN",
   "checked": "2026-12-05",
   "archive": "https://web.archive.org/web/20261024151213/https://crda.ap.gov.in/apcrdav2/views/NotificationsView.aspx",
-  "title": "Tenders/Auctions",
+  "title": "",
   "found": {
-   "Seed Access Road": true,
-   "District Cooling System for Business Entities": true,
-   "Public Private Partnership": true,
-   "15/12/2026": true
+   "Seed Access Road": false,
+   "District Cooling System for Business Entities": false,
+   "Public Private Partnership": false,
+   "15/12/2026": false
   },
-  "around": [
-   "ucture-I & T & T Infrastructure-II and Social Development S.No. Department Name Notification Number Tender/Auction Initiated on Tender/Auction Valid up to Notification Description Download 1 Procurement 66/MAU61-ADMN0STG(OTH)/11/2026-STG 14/10/2026 30/12/2026 Request for Proposal (RfP) Programme Management Consultant (PgMC) for the Amaravati Capital City Development Programme Click Here 2 Procurement 37/MAU61-USI0HB(OTH)/69/2026-IFR 28/08/2026 29/12/2026 District Cooling Plant – RFP for “Development of District Cooling System for Amaravati Government Complex in Amaravati, Andhra Pradesh under Public Private Partnership (PPP) Basis” Click Here 3 Housing & Buildings (Maintenance) 30/MAU61-USI0HB(OTH)/283/2026-HB 03/12/2026 18/12/2026 Providing Housekeeping and Sanitation, Pest Control Services including consumables and engaging Skilled Technicians for AP High Court Buildings (Main, Annex, HCDC & PEB) at Nelapadu, Amaravati, Andhra Pradesh, for a period of 15 months i.e., from 01.01.2027 to 31.03.2028 – Estimate Cost Rs.4,77,00,000/- Click Here 4 Housing & Buildings (Maintenance) 31/MAU61-USI0HB(OTH)/283/2026-HB 03/12/2026 18/12/2026 Providing Un-skilled workers for attending the services of cleaning and dusting of case records, arranging them serially, making them available to the Posting Section and attending other related works in the High Court of Andhra Pradesh, Nelapadu, Amaravati, for a period of 15 months i.e., from 01.01.2027 to 31.03.2028” – Estimate Cost Rs.4,46,50,000/- Click Here 5 Procurement 70/MAU61-ADMN0IS(INCS)/1/2026-IS 03/12/2026 17/12/2026 RFP for Selection of a Managed Service Provider for Consumption-based Cloud, GPU Compute and AI Model Services for APCRDA for a period of 3 years Click Here 6 Procurement 38/MAU61-USI0HB(OTH)/206/2026-CEAG 16/10/2026 15/12/2026 Development of District Cooling System for Business Entities along Seed Access Road in Amaravati, Andhra Pradesh under Public Private Partnership (PPP) Basis Click Here 7 Procurement 69/MAU61-ADMN0IS(APSW)/10/2026-IS 26/11/2026 11/12/2026 Expression of Interest for supply of Autodesk and STAAD Pro softwares subscription for the period of 3 years for O/o APCRDA, Rayapudi, Amaravati Click Here 8 Housing & Buildings (Maintenance) MAU61-ADMN0SD(VI)/14/2026-USI2-APCRDA 23/11/2026 09/12/2026 Operations and Maintenance of 10.00 MLD Water Treatment Plant at Rayapudi (V), Amaravati Capital City and Pumping of Portable (Chlorinated) drinking water to AGC and other parts of Amaravati Capital City for a period of one year - Estimate for Rs.99.00 lakhs Click Here 9 Procurement 39/MAU61-EE0ED(OTH)/55/2026-JDED 20/08/2026 09/12/2026 “RFP for onboarding Oil Marketing Companies (OMCs) for Development, Operation & Maintenance of Multi-Utility “Energy Stations” at Amaravati Capital City (7 locations)”. Click Here 10 Procur"
-  ],
-  "opening": "Tenders/Auctions Tenders / Auctions Awarded Works Department : ALL Procurement Housing & Buildings (Housing) Housing & Buildings (Offices) and CITIIS Housing & Buildings (Maintenance) Infrastructure-I & T & T Infrastructure-II and Social Development S.No. Department Name Notification Number Tender/Auction Initiated on Tender/Auction Valid up to Notification Description Download 1 Procurement 66/MAU61-ADMN0STG(OTH)/11/2026-STG 14/10/2026 30/12/2026 Request for Proposal (RfP) Programme Management Consultant (PgMC) for the Amaravati Capital City Development Programme Click Here 2 Procurement 37/MAU61-USI0HB(OTH)/69/2026-IFR 28/08/2026 29/12/2026 District Cooling Plant – RFP for “Development of District Cooling System for Amaravati Government Complex in Amaravati, Andhra Pradesh under Public Private Partnership (PPP) Basis” Click Here 3 Housing & Buildings (Maintenance) 30/MAU61-USI0HB(OTH)/283/2026-HB 03/12/2026 18/12/2026 Providing Housekeeping and Sanitation, Pest Control Services including consumables and engaging Skilled Technicians for AP High Court Buildings (Main, Annex, HCDC & PEB) at Nelapadu, Amaravati, Andhra Pradesh, for a period of 15 months i.e., from 01.01.2027 to 31.03.2028 – Estimate Cost Rs.4,77,00,000/- Click Here 4 Housing & Buildings (Maintenance) 31/MAU61-USI0HB(OTH)/283/2026-HB 03/12/2026 18/12/2026 Providing Un-skilled workers for attending the services of cleaning and dusting of case records, arranging them serially, making them available to the Posting "
+  "around": [],
+  "opening": ""
  },
  "src-fo-ungm-undp-brc-women-heat": {
   "url": "https://www.ungm.org/Public/Notice/313737",

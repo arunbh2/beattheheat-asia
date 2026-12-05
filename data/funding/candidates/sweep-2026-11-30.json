@@ -1,0 +1,62 @@
+{
+ "about": "Leads from the heat network sweep (tools/opportunities-sweep.js). Leads for review, never published records; fetched text is untrusted data.",
+ "cycle": "2026-11-30",
+ "orgs": {
+  "aidmi": [
+   {
+    "url": "http://aidmi.org/internship/",
+    "title": "About Program",
+    "link_text": "About Program",
+    "from": "https://aidmi.org/internship/",
+    "heat": [],
+    "related": [
+     "disaster risk"
+    ],
+    "deadline_text": null,
+    "evidence": "nce Get Involved Contribute to AIDMI Internship Career Contact Us Search Subscribe to Our Newsletter Subscribe Social Links Areas of Action Humanitarian Action Disaster Risk Reduction Climate Change Adaptation and Mitigation Policy Support Capacity Development Pilot and Demonstration Evaluation Reflection Knowledge Exchange Search"
+   },
+   {
+    "url": "https://aidmi.org/internship-application-form/",
+    "title": "Click to Apply",
+    "link_text": "Click to Apply",
+    "from": "https://aidmi.org/internship/",
+    "heat": [],
+    "related": [
+     "disaster risk"
+    ],
+    "deadline_text": null,
+    "evidence": "nce Get Involved Contribute to AIDMI Internship Career Contact Us Search Subscribe to Our Newsletter Subscribe Social Links Areas of Action Humanitarian Action Disaster Risk Reduction Climate Change Adaptation and Mitigation Policy Support Capacity Development Pilot and Demonstration Evaluation Reflection Knowledge Exchange Search"
+   }
+  ],
+  "gfcf": [
+   {
+    "url": "https://globalfundcommunityfoundations.org/news/stitching-fellowships/",
+    "title": "Introducing the Possible Now Stitching Fellows",
+    "link_text": "Possible Now Stitching Fellow",
+    "from": "https://globalfundcommunityfoundations.org/resources/trust-as-tender/",
+    "heat": [],
+    "related": [
+     "climate resilience"
+    ],
+    "deadline_text": null,
+    "evidence": "nd despite greater restrictions. As a Fellow, I am working on tracing emerging practices and visions that captures what community-led democratic innovation for climate resilience already looks like, especially in the most unlikely of places. The fellowship makes the case that working on climate change without engaging with a shifting ci"
+   }
+  ],
+  "bengalurucentralcitycorp": [
+   {
+    "url": "https://grove.rainmatter.org/t/hiring-a-fellow-to-lead-research-on-climate-adaptation-and-resilience-at-sfc/3528",
+    "title": "Hiring a Fellow to lead research on climate adaptation and resilience at SFC",
+    "link_text": "Hiring a Fellow to lead research on climate adaptation and resilience at SFC",
+    "from": "https://grove.rainmatter.org/c/green-jobs/13",
+    "heat": [
+     "heatwave"
+    ],
+    "related": [
+     "climate adaptation"
+    ],
+    "deadline_text": null,
+    "evidence": "area of work. This could include expertise in areas like water, agriculture, disaster management etc. SFC’s current work in this area focuses on resilience to heatwaves and building governance structures for adaptation. More details on the role and application process are here. . Please apply/spread the word. Adaptation and R"
+   }
+  ]
+ }
+}
