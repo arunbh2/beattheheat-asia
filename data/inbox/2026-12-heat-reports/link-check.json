@@ -153,7 +153,7 @@
    "CDC’s tracking network in action": false
   },
   "https://doi.org/10.1007/s10661-019-7412-5": {
-   "Heatwaves and hospitalizations due to hyperthermia": false
+   "Heatwaves and hospitalizations due to hyperthermia": true
   },
   "https://doi.org/10.1016/j.envres.2018.12.059": {
    "New approach to identifying proper thresholds": true
@@ -216,7 +216,7 @@
    "Interoception and autonomic nervous system": true
   },
   "https://doi.org/10.1161/01.res.52.4.367": {
-   "Cardiovascular aspects of human thermoregulation": false
+   "Cardiovascular aspects of human thermoregulation": true
   },
   "https://doi.org/10.1111/j.1748-1716.2010.02119.x": {
    "Cardiovascular function in the heat-stressed human": true
@@ -225,7 +225,7 @@
    "of air temperature on climate-sensitive mortality": true
   },
   "https://doi.org/10.1001/jama.2014.15715": {
-   "risk of hospital admission related to": false
+   "risk of hospital admission related to": true
   },
   "https://doi.org/10.1073/pnas.1113070109": {
    "Summer temperature variability and long-term survival": true
@@ -495,7 +495,7 @@
    "The impact of heat stress on": false
   },
   "https://www.iea.org/reports/space-cooling": {
-   "Space Cooling": false
+   "Space Cooling": true
   },
   "https://pib.gov.in/PressReleaseIframePage.asp": {
    "Press Release by Ministry of Environment": false
@@ -529,6 +529,114 @@
   },
   "https://coolcoalition.org/sustainable-cooling-is-a-super-cool-idea-for-india/": {
    "Sustainable Cooling is a Super Cool": true
+  },
+  "https://doi.org/10.1016/j.solener.2010.11.002": {
+   "Evaluation of the impact of the": false
+  },
+  "https://www.energy.gov/eere/wap/weatherization-assistance-program": {
+   "Weatherisation Assistance Program": false
+  },
+  "https://powerline.net.in/2018/10/19/interview-saurabh-kumar-2/": {
+   "Interview with Mr": false
+  },
+  "https://www.powergen-india.com/live-webinar-trigeneration-catalysingdecarbonisation-energy-efficiency": {
+   "Catalysing Decarbonisation & Energy": false
+  },
+  "https://doi.org/10.1016/j.energy.2017.03.095": {
+   "Global trends in urban electricity demands": false
+  },
+  "https://doi.org/10.1016/j.solener.2012.07.003": {
+   "heat island and improve comfort in": false
+  },
+  "https://www.rockefellerfoundation.org/blog/reduce-heat-stress-indoredevelops-cool/": {
+   "Indore Develops Cool Roof Technology": false
+  },
+  "https://www.preventionweb.net/news/india-keeping-it-cool-models-city-cool-roofprograms": {
+   "Models for city cool roof programs": false
+  },
+  "https://scroll.in/article/967946/indias-programme-to-create-200-urban-forests-has-seen-no-progressin-fouryears": {
+   "India’s programme to create 200 urban": true
+  },
+  "https://www.nrdc.org/sites/default/files/ahmedabad-heataction-plan-2018.pdf": {
+   "Guide to extreme heat planning in": false
+  },
+  "https://ndma.gov.in/sites/default/files/2020-08/heatwave-report-dec2019.pdf": {
+   "Mitigation & Management of Heat Wave": false
+  },
+  "https://www.frost.com/wp-content/uploads/2018/09/Dynamics-of-the-Indian-Fan-Market_EDT.pdf": {
+   "Dynamics of the Indian Fan Market": true
+  },
+  "https://www.tabreed.ae/news/tabreed-partners-ifc-expansion-india/": {
+   "Tabreed Partners with IFC for Expansion": true
+  },
+  "https://www.thehindu.com/business/eesl-gail-ink-trigeneration-project-mou/article31742394.ece": {
+   "GAIL ink trigeneration project MoU": true
+  },
+  "https://terrepolicycentre.com/Warje-Urban-Forestry.asp": {
+   "Warje Urban Forestry": false
+  },
+  "https://pib.gov.in/PressReleasePage.aspx?PRID=1658114": {
+   "Cold Storage Facilities in the Country": true
+  },
+  "http://nccd.gov.in/PDF/ComprehensiveNote.pdf": {
+   "Comprehensive Note on Creation and Management": true
+  },
+  "https://www.medicalbuyer.co.in/india-begins-augmenting-its-cold-chain-capacity/": {
+   "India begins augmenting its cold chain": true
+  },
+  "https://www.itln.in/building-agile-and-scalable-pharma-cold-chain-logistics": {
+   "Building agile and scalable pharma cold": true
+  },
+  "https://www.business-standard.com/article/economy-policy/cold-storage-capacity-expands-rs-21-000-crore-investment-lined-up-by-2023-119032200623_1.htm": {
+   "000 crore investment lined up by": false
+  },
+  "https://www.nccd.gov.in/PDF/E&Y-Report-Reefer-Transport.pdf": {
+   "bottlenecks and solutions": false
+  },
+  "https://shaktifoundation.in/wp-content/uploads/2019/04/Cold-chain-in-India-Report.pdf": {
+   "Promoting Clean and Energy": true
+  },
+  "https://pib.gov.in/PressReleseDetailm.asp": {
+   "Development of Agricultural Marketing Infrastructure": false
+  },
+  "https://www.caas-initiative.org/news/cooling-as-a-service-facilitatingresilient-agriculture-and-crops-in-india/": {
+   "Cooling as a Service facilitating resilient": false
+  },
+  "http://164.100.47.193/lsscommittee/Agriculture,%20Animal%20Husbandry%20and%20Food%20Processing/17_Agriculture_Animal_Husbandry_and_Food_Processing_33.pdf": {
+   "Seventeenth Report of the Standing Committee": false
+  },
+  "https://doi.org/10.1186/s13705-019-0232-1": {
+   "Renewable energy for sustainable development in": true
+  },
+  "https://nccd.gov.in/PDF/NCCD%20training%20-%20March%202021.pdf": {
+   "NCCD Entrepreneur Development and Skill Training": true
+  },
+  "https://www.innovationpolicyplatform.org/www.innovationpolicyplatform.org/system/files/8-Storage%20Solutions_Agri_2pg_Aug/index.pdf": {
+   "Inclusive Innovations": true
+  },
+  "https://www.nationalskillsnetwork.in/rac-service-technician-skills-training/": {
+   "National Skill Network": false
+  },
+  "https://www.ceew.in/publications/safety-upskilling-and-good-servicing-practices-cooling-0": {
+   "Standardising Training for Refrigeration and Air-Condition": true
+  },
+  "https://www.teriin.org/sites/default/files/2020-12/MAC-pb.pdf": {
+   "Challenges and Opportunities for Sustainable Cooling": true
+  },
+  "https://iea.blob.core.windows.net/assets/425608f4-4368-42ca-8faa-568d241ce7ea/Cooling_on_the_Move.pdf": {
+   "The future of air conditioning in": true
+  },
+  "https://www.ccacoalition.org/en/news/greenautomobile-air-conditioner-technology-demonstration-project": {
+   "Green Automobile Air Conditioner Technology Demonstration": false
+  },
+  "https://news.railanalysis.com/optimizing-quality-of-indoor-air-inmetro-trains/": {
+   "Optimizing Quality of Indoor Air in": false
+  },
+  "https://www.industryarc.com/Report/18273/india-ammonia-refrigerantmarket.htm": {
+   "India Ammonia Refrigerant Market - Forecast": false
+  },
+  "https://pib.gov.in/newsite/printrelease.asp": {
+   "Environment Ministry announces major initiative for": false
   }
  },
  "https://doi.org/10.1016/S0140-6736(21)01208-3": "REDIRECT",
@@ -655,7 +763,7 @@
  "https://doi.org/10.25424/cmcc/g20_climaterisk": "REDIRECT",
  "https://doi.org/10.1163/9789004322714_cclc_2019-0196-546": "REDIRECT",
  "https://www.iea.org/reports/space-cooling": "BLOCKED",
- "https://pib.gov.in/PressReleaseIframePage.asp": "REDIRECT",
+ "https://pib.gov.in/PressReleaseIframePage.asp": "FAIL",
  "https://www.rediff.com/business/column/neelkanth-mishra-india-must-build-10-millionhouses-a-year/20211223.htm": "FAIL",
  "https://www.iea.org/reports/the-future-of-cooling": "BLOCKED",
  "https://pib.gov.in/PressReleasePage.asp": "FAIL",
@@ -665,5 +773,41 @@
  "https://aspirecircle.org/wp-content/uploads/2022/01/Cold-Chain-ICEAGRI.pdf": "FAIL",
  "https://www.alliedmarketresearch.com/india-automotive-hvac-market": "BLOCKED",
  "https://eeslindia.org/en/ourujala/NewDelhi:AllianceforanEnergyEfficientEconomy": "FAIL",
- "https://coolcoalition.org/sustainable-cooling-is-a-super-cool-idea-for-india/": "BLOCKED"
+ "https://coolcoalition.org/sustainable-cooling-is-a-super-cool-idea-for-india/": "BLOCKED",
+ "https://doi.org/10.1016/j.solener.2010.11.002": "REDIRECT",
+ "https://www.energy.gov/eere/wap/weatherization-assistance-program": "OK",
+ "https://powerline.net.in/2018/10/19/interview-saurabh-kumar-2/": "OK",
+ "https://www.powergen-india.com/live-webinar-trigeneration-catalysingdecarbonisation-energy-efficiency": "FAIL",
+ "https://doi.org/10.1016/j.energy.2017.03.095": "REDIRECT",
+ "https://doi.org/10.1016/j.solener.2012.07.003": "REDIRECT",
+ "https://www.rockefellerfoundation.org/blog/reduce-heat-stress-indoredevelops-cool/": "FAIL",
+ "https://www.preventionweb.net/news/india-keeping-it-cool-models-city-cool-roofprograms": "BLOCKED",
+ "https://scroll.in/article/967946/indias-programme-to-create-200-urban-forests-has-seen-no-progressin-fouryears": "OK",
+ "https://www.nrdc.org/sites/default/files/ahmedabad-heataction-plan-2018.pdf": "FAIL",
+ "https://ndma.gov.in/sites/default/files/2020-08/heatwave-report-dec2019.pdf": "FAIL",
+ "https://www.frost.com/wp-content/uploads/2018/09/Dynamics-of-the-Indian-Fan-Market_EDT.pdf": "OK",
+ "https://www.tabreed.ae/news/tabreed-partners-ifc-expansion-india/": "OK",
+ "https://www.thehindu.com/business/eesl-gail-ink-trigeneration-project-mou/article31742394.ece": "OK",
+ "https://terrepolicycentre.com/Warje-Urban-Forestry.asp": "FAIL",
+ "https://pib.gov.in/PressReleasePage.aspx?PRID=1658114": "REDIRECT",
+ "http://nccd.gov.in/PDF/ComprehensiveNote.pdf": "FAIL",
+ "https://www.medicalbuyer.co.in/india-begins-augmenting-its-cold-chain-capacity/": "BLOCKED",
+ "https://www.itln.in/building-agile-and-scalable-pharma-cold-chain-logistics": "OK",
+ "https://www.business-standard.com/article/economy-policy/cold-storage-capacity-expands-rs-21-000-crore-investment-lined-up-by-2023-119032200623_1.htm": "BLOCKED",
+ "https://www.nccd.gov.in/PDF/E&Y-Report-Reefer-Transport.pdf": "OK",
+ "https://shaktifoundation.in/wp-content/uploads/2019/04/Cold-chain-in-India-Report.pdf": "OK",
+ "https://pib.gov.in/PressReleseDetailm.asp": "FAIL",
+ "https://www.caas-initiative.org/news/cooling-as-a-service-facilitatingresilient-agriculture-and-crops-in-india/": "FAIL",
+ "http://164.100.47.193/lsscommittee/Agriculture,%20Animal%20Husbandry%20and%20Food%20Processing/17_Agriculture_Animal_Husbandry_and_Food_Processing_33.pdf": "FAIL",
+ "https://doi.org/10.1186/s13705-019-0232-1": "REDIRECT",
+ "https://nccd.gov.in/PDF/NCCD%20training%20-%20March%202021.pdf": "OK",
+ "https://www.innovationpolicyplatform.org/www.innovationpolicyplatform.org/system/files/8-Storage%20Solutions_Agri_2pg_Aug/index.pdf": "REDIRECT",
+ "https://www.nationalskillsnetwork.in/rac-service-technician-skills-training/": "REDIRECT",
+ "https://www.ceew.in/publications/safety-upskilling-and-good-servicing-practices-cooling-0": "BLOCKED",
+ "https://www.teriin.org/sites/default/files/2020-12/MAC-pb.pdf": "OK",
+ "https://iea.blob.core.windows.net/assets/425608f4-4368-42ca-8faa-568d241ce7ea/Cooling_on_the_Move.pdf": "OK",
+ "https://www.ccacoalition.org/en/news/greenautomobile-air-conditioner-technology-demonstration-project": "BLOCKED",
+ "https://news.railanalysis.com/optimizing-quality-of-indoor-air-inmetro-trains/": "BLOCKED",
+ "https://www.industryarc.com/Report/18273/india-ammonia-refrigerantmarket.htm": "OK",
+ "https://pib.gov.in/newsite/printrelease.asp": "FAIL"
 }
