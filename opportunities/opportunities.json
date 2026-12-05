@@ -71,7 +71,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -162,7 +162,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -258,7 +258,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -277,6 +277,88 @@
    "lifecycle": "open",
    "verification": "verified",
    "url": "https://beattheheat.asia/opportunities/car-nrdcin-cehsc-senior-analyst-2026/"
+  },
+  {
+   "id": "opp-apcrda-district-cooling-seed-road-2026",
+   "kind": "opportunity",
+   "cat": "rfp",
+   "cat_label": "Consulting RFP or tender",
+   "who": "organisation",
+   "title": "APCRDA tender: district cooling system for business entities along Seed Access Road, Amaravati (PPP)",
+   "aliases": [],
+   "org": "org-apcrda",
+   "org_name": "Amaravati Capital Region Development Authority (APCRDA)",
+   "network_id": null,
+   "rel": "related",
+   "rel_why": "District cooling supplies chilled water to cool buildings; the notice names cooling, not heat or health.",
+   "rel_evidence": null,
+   "summary": "Development of a district cooling system for business entities along Seed Access Road in Amaravati, Andhra Pradesh, on a public-private partnership basis.",
+   "themes": [
+    "cooling",
+    "municipal"
+   ],
+   "countries": [
+    "IN"
+   ],
+   "cities": [],
+   "location": "Amaravati, Andhra Pradesh, India.",
+   "mode": "not-stated",
+   "remote_text": "",
+   "eligibility_geo": "Bidders through APCRDA's procurement; eligibility is set in the tender document.",
+   "experience": "Not stated",
+   "level": null,
+   "qualifications": "",
+   "contract": "Not stated",
+   "comp_disclosed": false,
+   "comp_text": "Not published",
+   "comp_kind": "funding",
+   "deadline": {
+    "date": "2026-12-15",
+    "time": null,
+    "tz": null,
+    "wording": "Tender/Auction Valid up to 15/12/2026",
+    "confirmed": true
+   },
+   "deadlines": [
+    {
+     "stage": "Tender",
+     "date": "2026-12-15",
+     "time": null,
+     "tz": null,
+     "wording": "Tender/Auction Valid up to 15/12/2026"
+    }
+   ],
+   "deadline_history": [],
+   "stated_status": "open",
+   "rolling": false,
+   "until_filled": false,
+   "withdrawn": false,
+   "opens": null,
+   "published": null,
+   "first_seen": null,
+   "requisition": "38/MAU61-USI0HB(OTH)/206/2026-CEAG",
+   "official_url": "https://crda.ap.gov.in/apcrdav2/views/NotificationsView.aspx",
+   "application_url": "",
+   "apply_text": "",
+   "repost_of": null,
+   "duplicates": [],
+   "conflict": "",
+   "check": {
+    "checked": "2026-12-05",
+    "ok": true,
+    "confirmed": true
+   },
+   "sources": [
+    {
+     "url": "https://crda.ap.gov.in/apcrdav2/views/NotificationsView.aspx",
+     "label": "Amaravati Capital Region Development Authority (APCRDA): APCRDA tenders: Development of District Cooling System for Business Entities along Seed Access Road in Amaravati (PPP)"
+    }
+   ],
+   "jobposting": null,
+   "network_name": "",
+   "lifecycle": "open",
+   "verification": "verified",
+   "url": "https://beattheheat.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/"
   },
   {
    "id": "opp-ghhinsea-heritage-practices-2026",
@@ -346,7 +428,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -427,7 +509,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -508,7 +590,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -589,7 +671,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -654,7 +736,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -721,7 +803,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -787,7 +869,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -858,7 +940,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -923,7 +1005,7 @@
    "duplicates": [],
    "conflict": "Published deadlines for this topic differ between sources (17 February 2027 and 13 April 2027); check the Funding and Tenders portal.",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -989,7 +1071,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -1058,7 +1140,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -1125,7 +1207,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -1190,7 +1272,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -1255,7 +1337,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -1320,7 +1402,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -1385,7 +1467,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -1466,7 +1548,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -1547,7 +1629,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -1636,7 +1718,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -1715,7 +1797,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -1796,7 +1878,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -1811,6 +1893,86 @@
    "lifecycle": "closed",
    "verification": "verified",
    "url": "https://beattheheat.asia/opportunities/opp-ilo-th-heat-review-2026/"
+  },
+  {
+   "id": "opp-cwf-2026",
+   "kind": "opportunity",
+   "cat": "grant",
+   "cat_label": "Grant or funding call",
+   "who": "organisation",
+   "title": "Commonwealth Foundation open grants call 2026 to 2027",
+   "aliases": [],
+   "org": "org-cwf",
+   "org_name": "Commonwealth Foundation",
+   "network_id": null,
+   "rel": "network",
+   "rel_why": "Civil society work on heat could fit the climate and environmental justice priority.",
+   "rel_evidence": null,
+   "summary": "Grants to civil society organisations and collectives; climate and environmental justice is one of three priorities.",
+   "themes": [
+    "inclusion",
+    "work"
+   ],
+   "countries": [],
+   "cities": [],
+   "location": "Eligible Commonwealth member countries (see the Foundation's eligible countries list); a project is implemented at least in the applicant's country of registration.",
+   "mode": "not-stated",
+   "remote_text": "",
+   "eligibility_geo": "Not-for-profit organisations and collectives registered in eligible Commonwealth member countries.",
+   "experience": "Not stated",
+   "level": null,
+   "qualifications": "",
+   "contract": "Not stated",
+   "comp_disclosed": false,
+   "comp_text": "Not published",
+   "comp_kind": "funding",
+   "deadline": {
+    "date": "2026-10-26",
+    "time": "13:00",
+    "tz": "GMT",
+    "wording": "1pm GMT on 26 October 2026",
+    "confirmed": true
+   },
+   "deadlines": [
+    {
+     "stage": "Application",
+     "date": "2026-10-26",
+     "time": "13:00",
+     "tz": "GMT",
+     "wording": "1pm GMT on 26 October 2026"
+    }
+   ],
+   "deadline_history": [],
+   "stated_status": "closed",
+   "rolling": false,
+   "until_filled": false,
+   "withdrawn": false,
+   "opens": null,
+   "published": null,
+   "first_seen": null,
+   "requisition": "",
+   "official_url": "https://commonwealthfoundation.com/grants/annual/",
+   "application_url": "",
+   "apply_text": "",
+   "repost_of": null,
+   "duplicates": [],
+   "conflict": "",
+   "check": {
+    "checked": "2026-12-05",
+    "ok": true,
+    "confirmed": true
+   },
+   "sources": [
+    {
+     "url": "https://commonwealthfoundation.com/grants/annual/",
+     "label": "Commonwealth Foundation: Open grants call"
+    }
+   ],
+   "jobposting": null,
+   "network_name": "",
+   "lifecycle": "closed",
+   "verification": "verified",
+   "url": "https://beattheheat.asia/opportunities/opp-cwf-2026/"
   },
   {
    "id": "opp-global-eba-small-2026",
@@ -1875,7 +2037,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -1952,7 +2114,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -1967,6 +2129,172 @@
    "lifecycle": "closed",
    "verification": "verified",
    "url": "https://beattheheat.asia/opportunities/car-who-heat-aq-consultant-2026/"
+  },
+  {
+   "id": "opp-undp-brc-women-heat-2026",
+   "kind": "opportunity",
+   "cat": "rfp",
+   "cat_label": "Consulting RFP or tender",
+   "who": "organisation",
+   "title": "UNDP request for proposals: heat stress, urban governance and gendered livelihood risks for women informal workers (Asia and the Pacific)",
+   "aliases": [],
+   "org": "org-undp",
+   "org_name": "UNDP",
+   "network_id": "undp",
+   "rel": "direct",
+   "rel_why": "Heat stress among women informal workers is the subject.",
+   "rel_evidence": null,
+   "summary": "A regional study of how heat stress affects women informal workers, with urban governance and gendered livelihood risks.",
+   "themes": [
+    "work",
+    "inclusion",
+    "municipal"
+   ],
+   "countries": [
+    "TH",
+    "VN"
+   ],
+   "cities": [],
+   "location": "Asia and the Pacific.",
+   "mode": "not-stated",
+   "remote_text": "",
+   "eligibility_geo": "Qualified bidders responding through the UN Global Marketplace.",
+   "experience": "Not stated",
+   "level": null,
+   "qualifications": "",
+   "contract": "Not stated",
+   "comp_disclosed": false,
+   "comp_text": "Not published",
+   "comp_kind": "funding",
+   "deadline": {
+    "date": "2026-09-23",
+    "time": "06:00",
+    "tz": "EDT",
+    "wording": "23-Sep-2026 06:00 (GMT -4.00)",
+    "confirmed": true
+   },
+   "deadlines": [
+    {
+     "stage": "Proposal",
+     "date": "2026-09-23",
+     "time": "06:00",
+     "tz": "EDT",
+     "wording": "23-Sep-2026 06:00 (GMT -4.00)"
+    }
+   ],
+   "deadline_history": [],
+   "stated_status": "closed",
+   "rolling": false,
+   "until_filled": false,
+   "withdrawn": false,
+   "opens": null,
+   "published": null,
+   "first_seen": null,
+   "requisition": "UNDP-BRC-00239,1",
+   "official_url": "https://www.ungm.org/Public/Notice/313737",
+   "application_url": "",
+   "apply_text": "",
+   "repost_of": null,
+   "duplicates": [],
+   "conflict": "",
+   "check": {
+    "checked": "2026-12-05",
+    "ok": true,
+    "confirmed": true
+   },
+   "sources": [
+    {
+     "url": "https://www.ungm.org/Public/Notice/313737",
+     "label": "UNDP Bangkok Regional Hub via UN Global Marketplace: RFP: Heat Stress, Urban Governance & Gendered Livelihood Risks for Women (Asia and the Pacific)"
+    }
+   ],
+   "jobposting": null,
+   "network_name": "United Nations Development Programme (UNDP)",
+   "lifecycle": "closed",
+   "verification": "verified",
+   "url": "https://beattheheat.asia/opportunities/opp-undp-brc-women-heat-2026/"
+  },
+  {
+   "id": "opp-c40-mumbai-heat-health-2026",
+   "kind": "opportunity",
+   "cat": "rfp",
+   "cat_label": "Consulting RFP or tender",
+   "who": "organisation",
+   "title": "C40 request for proposals: integrating heat actions into Mumbai's healthcare operations, with a cooling centre implementation guide",
+   "aliases": [],
+   "org": null,
+   "org_name": "C40 Cities",
+   "network_id": "c40",
+   "rel": "direct",
+   "rel_why": "Heat actions in health care and cooling centres are the subject.",
+   "rel_evidence": null,
+   "summary": "Integrating heat actions into Mumbai's healthcare operations, including a cooling centre implementation guide.",
+   "themes": [
+    "health",
+    "work"
+   ],
+   "countries": [
+    "IN"
+   ],
+   "cities": [],
+   "location": "Mumbai, India.",
+   "mode": "not-stated",
+   "remote_text": "",
+   "eligibility_geo": "Firms submitting offers to C40; a maximum budget of USD 65,000 including taxes.",
+   "experience": "Not stated",
+   "level": null,
+   "qualifications": "",
+   "contract": "Not stated",
+   "comp_disclosed": false,
+   "comp_text": "Not published",
+   "comp_kind": "funding",
+   "deadline": {
+    "date": "2026-08-17",
+    "time": null,
+    "tz": null,
+    "wording": "Deadline for receiving Offers: 17 August 2026",
+    "confirmed": true
+   },
+   "deadlines": [
+    {
+     "stage": "Offers",
+     "date": "2026-08-17",
+     "time": null,
+     "tz": null,
+     "wording": "Deadline for receiving Offers: 17 August 2026"
+    }
+   ],
+   "deadline_history": [],
+   "stated_status": "closed",
+   "rolling": false,
+   "until_filled": false,
+   "withdrawn": false,
+   "opens": null,
+   "published": null,
+   "first_seen": null,
+   "requisition": "",
+   "official_url": "https://www.c40.org/wp-content/uploads/2026/07/RfP-Heat-Health-protocols-for-Mumbai.pdf",
+   "application_url": "",
+   "apply_text": "",
+   "repost_of": null,
+   "duplicates": [],
+   "conflict": "",
+   "check": {
+    "checked": "2026-12-05",
+    "ok": true,
+    "confirmed": true
+   },
+   "sources": [
+    {
+     "url": "https://www.c40.org/wp-content/uploads/2026/07/RfP-Heat-Health-protocols-for-Mumbai.pdf",
+     "label": "C40 Cities Climate Leadership Group: Request for Proposals: Integrating Heat Actions into Mumbai's Healthcare Operations"
+    }
+   ],
+   "jobposting": null,
+   "network_name": "C40 Cities",
+   "lifecycle": "closed",
+   "verification": "verified",
+   "url": "https://beattheheat.asia/opportunities/opp-c40-mumbai-heat-health-2026/"
   },
   {
    "id": "opp-undp-ind-heatsmart-2026",
@@ -2033,7 +2361,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -2112,7 +2440,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -2192,7 +2520,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },
@@ -2258,7 +2586,7 @@
    "duplicates": [],
    "conflict": "The IKI page lists Medium Grants 2026 as closed; secondary listings gave a deadline of 12 January 2027. The official page is followed here.",
    "check": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "ok": true,
     "confirmed": true
    },

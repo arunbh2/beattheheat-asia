@@ -13768,7 +13768,7 @@
   "changed": "2026-11-30"
  },
  "/cooling-options/": {
-  "hash": "ad6740eee4e43214",
+  "hash": "f456f5debbb1bc8d",
   "changed": "2026-12-05"
  },
  "/corrections/": {
@@ -13788,8 +13788,8 @@
   "changed": "2026-12-04"
  },
  "/countries/india/": {
-  "hash": "f3a571063accf8fa",
-  "changed": "2026-12-04"
+  "hash": "9c89abe61b084595",
+  "changed": "2026-12-05"
  },
  "/countries/indonesia/": {
   "hash": "58575b15dd98de7b",
@@ -13840,7 +13840,7 @@
   "changed": "2026-12-04"
  },
  "/for-ai/": {
-  "hash": "e74288cbbd0561ef",
+  "hash": "668cb479aa7e239c",
   "changed": "2026-12-05"
  },
  "/fund/": {
@@ -13852,8 +13852,8 @@
   "changed": "2026-11-29"
  },
  "/growing/": {
-  "hash": "91086aff1277d2db",
-  "changed": "2026-12-02"
+  "hash": "5f5906f889f30787",
+  "changed": "2026-12-05"
  },
  "/guide/": {
   "hash": "2c7d2aacf77f240a",
@@ -14656,7 +14656,7 @@
   "changed": "2026-12-05"
  },
  "/heat-economy/money/": {
-  "hash": "d5ba6593a14acdd7",
+  "hash": "c361ff3918123656",
   "changed": "2026-12-05"
  },
  "/heat-economy/money/careers/": {
@@ -15328,136 +15328,148 @@
   "changed": "2026-11-26"
  },
  "/opportunities/": {
-  "hash": "8e773f23c3932df1",
+  "hash": "032d7b06e0b2e2a4",
   "changed": "2026-12-05"
  },
  "/opportunities/car-clasp-associate-india/": {
-  "hash": "3af76a5b8a37b84c",
-  "changed": "2026-10-01"
+  "hash": "b7b8b4a824ee992d",
+  "changed": "2026-12-05"
  },
  "/opportunities/car-hghi-burke-climate-2027/": {
-  "hash": "d48c7f6869377a78",
+  "hash": "f3dc1d33bb63303c",
   "changed": "2026-12-05"
  },
  "/opportunities/car-nrdcin-admin-assistant-2026/": {
-  "hash": "48b7c4127e882f13",
-  "changed": "2026-10-01"
+  "hash": "cf1b0cd09449d209",
+  "changed": "2026-12-05"
  },
  "/opportunities/car-nrdcin-cehsc-analyst-2026/": {
-  "hash": "a0bbb3c324804c82",
-  "changed": "2026-10-01"
+  "hash": "be43f8332f737cb9",
+  "changed": "2026-12-05"
  },
  "/opportunities/car-nrdcin-cehsc-senior-analyst-2026/": {
-  "hash": "bb6dd195deb41ad1",
-  "changed": "2026-10-01"
+  "hash": "0bb778d9ff137016",
+  "changed": "2026-12-05"
  },
  "/opportunities/car-nrdcin-climate-resilience-assoc-2026/": {
-  "hash": "b13edd9fc859e705",
-  "changed": "2026-10-01"
+  "hash": "c49251e94865c32a",
+  "changed": "2026-12-05"
  },
  "/opportunities/car-nrdcin-director-program-2026/": {
-  "hash": "064cfb8bc669965c",
-  "changed": "2026-12-01"
+  "hash": "72ef2d2c77ab38a1",
+  "changed": "2026-12-05"
  },
  "/opportunities/car-nus-hrpc-programme-manager/": {
-  "hash": "41c10287d00f0a75",
-  "changed": "2026-11-28"
+  "hash": "8a2a8841d83f4ba2",
+  "changed": "2026-12-05"
  },
  "/opportunities/car-nus-microclimate-ra-33562/": {
-  "hash": "d8df30fc53ddf514",
-  "changed": "2026-11-28"
+  "hash": "0690dc0839fb0e8b",
+  "changed": "2026-12-05"
  },
  "/opportunities/car-nus-microclimate-rf/": {
-  "hash": "2e34387c83dec7df",
-  "changed": "2026-11-28"
+  "hash": "29d1948ca90fc85a",
+  "changed": "2026-12-05"
  },
  "/opportunities/car-nus-thermal-sensing-engineer/": {
-  "hash": "68d7fdf7c6db6548",
-  "changed": "2026-11-28"
+  "hash": "67eefa3d93cae122",
+  "changed": "2026-12-05"
  },
  "/opportunities/car-nus-urban-climate-postdoc/": {
-  "hash": "5f9fcf49f87b1e86",
-  "changed": "2026-11-28"
+  "hash": "832144440fe483d7",
+  "changed": "2026-12-05"
  },
  "/opportunities/car-nus-ylls-assistant-professor/": {
-  "hash": "87a3d0e55923ff4e",
-  "changed": "2026-11-28"
+  "hash": "9410d23512f8d822",
+  "changed": "2026-12-05"
  },
  "/opportunities/car-selco-architect-be-health/": {
-  "hash": "e463793d2aac8c71",
-  "changed": "2026-10-01"
+  "hash": "199569b27799e91c",
+  "changed": "2026-12-05"
  },
  "/opportunities/car-selco-pm-disaster-climate/": {
-  "hash": "59f0c94af491c9fa",
-  "changed": "2026-10-01"
+  "hash": "88be27e65ba235b4",
+  "changed": "2026-12-05"
  },
  "/opportunities/car-unep-scccs-mel-287469/": {
-  "hash": "6f2f5ead51f97859",
-  "changed": "2026-11-28"
+  "hash": "5661c42b662730a9",
+  "changed": "2026-12-05"
  },
  "/opportunities/car-unep-urban-heat-expert-287135/": {
-  "hash": "fd3818b68c575b0c",
-  "changed": "2026-11-28"
+  "hash": "a0da125676482fc6",
+  "changed": "2026-12-05"
  },
  "/opportunities/car-who-heat-aq-consultant-2026/": {
-  "hash": "b5a38741b8f5742a",
-  "changed": "2026-11-28"
+  "hash": "0b5d395edce30ed5",
+  "changed": "2026-12-05"
  },
  "/opportunities/coverage/": {
   "hash": "4ee6c590b8b7205c",
   "changed": "2026-10-01"
  },
- "/opportunities/opp-cool-bth-eoi/": {
-  "hash": "64dac302902e4273",
+ "/opportunities/opp-apcrda-district-cooling-seed-road-2026/": {
+  "hash": "a5446e9e3670ef13",
   "changed": "2026-10-01"
+ },
+ "/opportunities/opp-c40-mumbai-heat-health-2026/": {
+  "hash": "4d8cdf230dbda28c",
+  "changed": "2026-10-01"
+ },
+ "/opportunities/opp-cool-bth-eoi/": {
+  "hash": "cb37764a9f457bd6",
+  "changed": "2026-12-05"
  },
  "/opportunities/opp-cwf-2026/": {
-  "hash": "2fb7b55b47d6be2c",
-  "changed": "2026-10-01"
+  "hash": "4bce4673fe878a5f",
+  "changed": "2026-12-05"
  },
  "/opportunities/opp-gcc-nexa-lighthouse-2026/": {
-  "hash": "d2adb164b70dc0b1",
+  "hash": "463b006e82b81b1f",
   "changed": "2026-12-05"
  },
  "/opportunities/opp-gcf-readiness-2027/": {
-  "hash": "2edbd2512a1d0a3a",
-  "changed": "2026-11-28"
+  "hash": "985a313918f62501",
+  "changed": "2026-12-05"
  },
  "/opportunities/opp-ghhinsea-heritage-practices-2026/": {
-  "hash": "5e5b7a032ed66bc9",
-  "changed": "2026-10-01"
+  "hash": "4b85a13f977a00ba",
+  "changed": "2026-12-05"
  },
  "/opportunities/opp-global-eba-small-2026/": {
-  "hash": "8aaee66479f5b6c5",
-  "changed": "2026-11-28"
+  "hash": "af032d59ae3f189c",
+  "changed": "2026-12-05"
  },
  "/opportunities/opp-grp-2026/": {
-  "hash": "1128a2577373c9ba",
-  "changed": "2026-11-28"
+  "hash": "6d10909f5c8b30ee",
+  "changed": "2026-12-05"
  },
  "/opportunities/opp-he-envhlth-02-2027/": {
-  "hash": "3d34a0329c8c5395",
-  "changed": "2026-11-28"
+  "hash": "71e812b04c2842ac",
+  "changed": "2026-12-05"
  },
  "/opportunities/opp-iki-medium-2026/": {
-  "hash": "19301a4f75bd9c06",
-  "changed": "2026-11-28"
+  "hash": "9d3ba4bee6bc4491",
+  "changed": "2026-12-05"
  },
  "/opportunities/opp-iki-small-2026/": {
-  "hash": "973bb5ed95b1a095",
-  "changed": "2026-11-28"
+  "hash": "0c9173e64e0337f4",
+  "changed": "2026-12-05"
  },
  "/opportunities/opp-ilo-th-heat-review-2026/": {
-  "hash": "c6661c130f0e6805",
-  "changed": "2026-11-28"
+  "hash": "043079b2ecc8b0b5",
+  "changed": "2026-12-05"
+ },
+ "/opportunities/opp-undp-brc-women-heat-2026/": {
+  "hash": "707c4c72bc36f551",
+  "changed": "2026-12-05"
  },
  "/opportunities/opp-undp-ind-heatsmart-2026/": {
-  "hash": "5cf440311b47aedf",
-  "changed": "2026-11-28"
+  "hash": "42c70d26b9303573",
+  "changed": "2026-12-05"
  },
  "/opportunities/opp-unicef-climate-health-2026/": {
-  "hash": "bb6694797c760952",
-  "changed": "2026-11-28"
+  "hash": "9b6833aee1076a19",
+  "changed": "2026-12-05"
  },
  "/paths/": {
   "hash": "df19ea438bbf729f",
@@ -15528,8 +15540,8 @@
   "changed": "2026-12-04"
  },
  "/plan/": {
-  "hash": "8f339ad2a1dd8277",
-  "changed": "2026-12-04"
+  "hash": "ada92eb66596d056",
+  "changed": "2026-12-05"
  },
  "/practical-actions/": {
   "hash": "630604a5e8b85d8f",
@@ -15768,8 +15780,8 @@
   "changed": "2026-11-30"
  },
  "/sources/": {
-  "hash": "90106f400a036d18",
-  "changed": "2026-12-04"
+  "hash": "2c127f1bbf82259a",
+  "changed": "2026-12-05"
  },
  "/sources/open-data/": {
   "hash": "f642cfe2695a9f51",

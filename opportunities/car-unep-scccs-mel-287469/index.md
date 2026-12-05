@@ -1,7 +1,7 @@
 ---
 title: "Programme support and MEL expert: Sustainable Cooling and Cold Chain Solutions programme (UN Environment Programme)"
 url: https://beattheheat.asia/opportunities/car-unep-scccs-mel-287469/
-updated: 2026-11-28
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
@@ -23,7 +23,7 @@ Individual consultancyFor individualsRelated to heat resilienceDeadline passedVe
 
 **Pay**: Not disclosed
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 **Experience**: Experienced
 
@@ -40,7 +40,7 @@ Not openThe published deadline has passed. This listing is kept in the archive f
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
-**Source checked:** 28 November 2026 · [United Nations Careers (UNEP): Programme support and MEL expert, job opening data](https://careers.un.org/api/public/opening/jo/287469/en)
+**Source checked:** 5 December 2026 · [United Nations Careers (UNEP): Programme support and MEL expert, job opening data](https://careers.un.org/api/public/opening/jo/287469/en)
 
 ## Related on Common Shade
 

@@ -1,7 +1,7 @@
 ---
 title: "Plan a response to extreme heat | Common Shade"
 url: https://beattheheat.asia/plan/
-updated: 2026-12-04
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
@@ -86,7 +86,7 @@ A plan holds up when it names the shared arrangement it depends on. Check that y
 
 [See it worked through for one market ](https://beattheheat.asia/shared-heat/)
 
-**Open heat opportunities on this topic:** [Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://beattheheat.asia/opportunities/car-nrdcin-cehsc-analyst-2026/) (NRDC India; 11 December 2026); [Senior Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://beattheheat.asia/opportunities/car-nrdcin-cehsc-senior-analyst-2026/) (NRDC India; 11 December 2026); [GCF Readiness support: proposals accepted at any time, recommended by 31 March 2027](https://beattheheat.asia/opportunities/opp-gcf-readiness-2027/) (Green Climate Fund; 31 March 2027); [Beat the Heat in Cities: expression of interest for countries and cities](https://beattheheat.asia/opportunities/opp-cool-bth-eoi/) (Cool Coalition (UNEP); No deadline published). [Heat Opportunities](https://beattheheat.asia/opportunities/?theme=municipal)
+**Open heat opportunities on this topic:** [Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://beattheheat.asia/opportunities/car-nrdcin-cehsc-analyst-2026/) (NRDC India; 11 December 2026); [Senior Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://beattheheat.asia/opportunities/car-nrdcin-cehsc-senior-analyst-2026/) (NRDC India; 11 December 2026); [APCRDA tender: district cooling system for business entities along Seed Access Road, Amaravati (PPP)](https://beattheheat.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/) (Amaravati Capital Region Development Authority (APCRDA); 15 December 2026); [GCF Readiness support: proposals accepted at any time, recommended by 31 March 2027](https://beattheheat.asia/opportunities/opp-gcf-readiness-2027/) (Green Climate Fund; 31 March 2027); and 1 more. [Heat Opportunities](https://beattheheat.asia/opportunities/?theme=municipal)
 
 **Local practices documented for this topic.** [Lime or alum coating of roofs and floors, and lime plaster](https://beattheheat.asia/living-knowledge/lime-coating/); [Public water points: pots, taps and reservoirs](https://beattheheat.asia/living-knowledge/public-water/); [Village information groups that pass on heat alerts](https://beattheheat.asia/living-knowledge/village-alert-group/); [Chalivendrams: summer drinking-water booths kept by social organisations](https://beattheheat.asia/living-knowledge/chalivendram/); [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://beattheheat.asia/living-knowledge/plan-light-roofs/). Each with its evidence and limits. [Living Knowledge](https://beattheheat.asia/living-knowledge/)
 

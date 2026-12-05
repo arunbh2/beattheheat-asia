@@ -1,7 +1,7 @@
 ---
 title: "Senior Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC) (NRDC India)"
 url: https://beattheheat.asia/opportunities/car-nrdcin-cehsc-senior-analyst-2026/
-updated: 2026-10-01
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
@@ -25,7 +25,7 @@ Leads research on extreme heat, including health impacts, occupational exposure 
 
 **Pay**: Not disclosed. The listing says competitive compensation aligned with qualifications, experience and scope.
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 **Experience**: The header says 8 - 10 years of relevant experience; the requirements say a minimum of 8 years.
 
@@ -46,7 +46,7 @@ Also titled: Senior Analyst Consultant CEHSC (careers page); Senior Consultant -
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
-**Source checked:** 28 November 2026 · [NRDC India: Senior Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://www.nrdcindia.org/jobdetail/Senior-Analyst-Consultant-CEHSC) · [NRDC India: Careers](https://www.nrdcindia.org/careers)
+**Source checked:** 5 December 2026 · [NRDC India: Senior Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://www.nrdcindia.org/jobdetail/Senior-Analyst-Consultant-CEHSC) · [NRDC India: Careers](https://www.nrdcindia.org/careers)
 
 ## Related on Common Shade
 

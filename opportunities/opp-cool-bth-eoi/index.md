@@ -1,7 +1,7 @@
 ---
 title: "Beat the Heat in Cities: expression of interest for countries and cities (Cool Coalition (UNEP))"
 url: https://beattheheat.asia/opportunities/opp-cool-bth-eoi/
-updated: 2026-10-01
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
@@ -25,7 +25,7 @@ Countries and cities propose up to three cities for support on heat action plann
 
 **Funding**: Not published
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 **Experience**: Not stated
 
@@ -40,7 +40,7 @@ Countries and cities propose up to three cities for support on heat action plann
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
-**Source checked:** 28 November 2026 · [Cool Coalition (UNEP): Beat the Heat in Cities](https://coolcoalition.org/pilot-projects/beat-the-heat-in-cities)
+**Source checked:** 5 December 2026 · [Cool Coalition (UNEP): Beat the Heat in Cities](https://coolcoalition.org/pilot-projects/beat-the-heat-in-cities)
 
 ## Related on Common Shade
 
