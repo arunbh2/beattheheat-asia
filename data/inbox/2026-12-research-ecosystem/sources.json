@@ -1,0 +1,183 @@
+[
+ {
+  "id": "re-brac",
+  "type": "source",
+  "title": "BRAC James P Grant School of Public Health: the page that shows its heat work",
+  "publisher": "BRAC James P Grant School of Public Health",
+  "url": "https://resource.bracjpgsph.org/assets/front/pdf/resource/policy-brief/Policy-Brief-Tackling-Heat-Exposure-in-Dhaka.pdf",
+  "expect": [
+   "Dhaka",
+   "heat"
+  ],
+  "note": "Staged from the research ecosystem leads to check the page opens and holds these terms before the heat network uses it. Not published from the inbox."
+ },
+ {
+  "id": "re-agakhanuniversity",
+  "type": "source",
+  "title": "Aga Khan University: the page that shows its heat work",
+  "publisher": "Aga Khan University",
+  "url": "https://www.aku.edu/cete/Pages/heat.aspx",
+  "expect": [
+   "Heat Emergency Awareness and Treatment",
+   "Karachi"
+  ],
+  "note": "Staged from the research ecosystem leads to check the page opens and holds these terms before the heat network uses it. Not published from the inbox."
+ },
+ {
+  "id": "re-nushrpc",
+  "type": "source",
+  "title": "NUS Heat Resilience & Performance Centre: the page that shows its heat work",
+  "publisher": "NUS Heat Resilience & Performance Centre",
+  "url": "https://ghhin.org/southeastasia",
+  "expect": [
+   "Indonesia",
+   "Thailand",
+   "Viet"
+  ],
+  "note": "Staged from the research ecosystem leads to check the page opens and holds these terms before the heat network uses it. Not published from the inbox."
+ },
+ {
+  "id": "re-icimod",
+  "type": "source",
+  "title": "ICIMOD: the page that shows its heat work",
+  "publisher": "ICIMOD",
+  "url": "https://www.icimod.org/initiative/about-hi-aware/",
+  "expect": [
+   "Hindu Kush Himalaya",
+   "heat"
+  ],
+  "note": "Staged from the research ecosystem leads to check the page opens and holds these terms before the heat network uses it. Not published from the inbox."
+ },
+ {
+  "id": "re-wwa",
+  "type": "source",
+  "title": "World Weather Attribution: the page that shows its heat work",
+  "publisher": "World Weather Attribution",
+  "url": "https://www.worldweatherattribution.org/climate-change-exposes-hundreds-of-millions-to-longer-and-deadlier-pre-monsoon-heat-in-south-asia/",
+  "expect": [
+   "South Asia",
+   "pre-monsoon"
+  ],
+  "note": "Staged from the research ecosystem leads to check the page opens and holds these terms before the heat network uses it. Not published from the inbox."
+ },
+ {
+  "id": "re-climatecentral",
+  "type": "source",
+  "title": "Climate Central: the page that shows its heat work",
+  "publisher": "Climate Central",
+  "url": "https://www.climatecentral.org/report/csi-india-june-2023",
+  "expect": [
+   "Climate Shift Index",
+   "India"
+  ],
+  "note": "Staged from the research ecosystem leads to check the page opens and holds these terms before the heat network uses it. Not published from the inbox."
+ },
+ {
+  "id": "re-mccnetwork",
+  "type": "source",
+  "title": "Multi-Country Multi-City (MCC) Collaborative Research Network: the page that shows its heat work",
+  "publisher": "Multi-Country Multi-City (MCC) Collaborative Research Network",
+  "url": "https://mccstudy.lshtm.ac.uk/",
+  "expect": [
+   "Multi-Country Multi-City",
+   "climate"
+  ],
+  "note": "Staged from the research ecosystem leads to check the page opens and holds these terms before the heat network uses it. Not published from the inbox."
+ },
+ {
+  "id": "re-iitdelhi",
+  "type": "source",
+  "title": "Indian Institute of Technology Delhi (urban heat vulnerability research): the page that shows its heat work",
+  "publisher": "Indian Institute of Technology Delhi (urban heat vulnerability research)",
+  "url": "https://web.iitd.ac.in/~jay/publications/Energise23_UHIE.pdf",
+  "expect": [
+   "heat vulnerability"
+  ],
+  "note": "Staged from the research ecosystem leads to check the page opens and holds these terms before the heat network uses it. Not published from the inbox."
+ },
+ {
+  "id": "re-iitkharagpur",
+  "type": "source",
+  "title": "Indian Institute of Technology Kharagpur: the page that shows its heat work",
+  "publisher": "Indian Institute of Technology Kharagpur",
+  "url": "https://wri-india.org/perspectives/when-heat-and-smog-team-up-indias-hidden-summer-air-crisis",
+  "expect": [
+   "IIT Kharagpur",
+   "ozone"
+  ],
+  "note": "Staged from the research ecosystem leads to check the page opens and holds these terms before the heat network uses it. Not published from the inbox."
+ },
+ {
+  "id": "re-iiscces",
+  "type": "source",
+  "title": "Indian Institute of Science, Centre for Ecological Sciences (energy and wetlands research): the page that shows its heat work",
+  "publisher": "Indian Institute of Science, Centre for Ecological Sciences (energy and wetlands research)",
+  "url": "https://wgbis.ces.iisc.ac.in/energy/paper/Bangalore_heatisland",
+  "expect": [
+   "heat island",
+   "Bangalore"
+  ],
+  "note": "Staged from the research ecosystem leads to check the page opens and holds these terms before the heat network uses it. Not published from the inbox."
+ },
+ {
+  "id": "re-adpc",
+  "type": "source",
+  "title": "Asian Disaster Preparedness Center (ADPC): the page that shows its heat work",
+  "publisher": "Asian Disaster Preparedness Center (ADPC)",
+  "url": "https://www.adpc.net/urbanheat",
+  "expect": [
+   "heat"
+  ],
+  "note": "Staged from the research ecosystem leads to check the page opens and holds these terms before the heat network uses it. Not published from the inbox."
+ },
+ {
+  "id": "re-manilaobservatory",
+  "type": "source",
+  "title": "Manila Observatory: the page that shows its heat work",
+  "publisher": "Manila Observatory",
+  "url": "https://www.mdpi.com/2073-4433/13/10/1658/htm",
+  "expect": [
+   "Manila Observatory",
+   "heat index"
+  ],
+  "note": "Staged from the research ecosystem leads to check the page opens and holds these terms before the heat network uses it. Not published from the inbox."
+ },
+ {
+  "id": "re-prayas",
+  "type": "source",
+  "title": "Prayas (Energy Group): the page that shows its heat work",
+  "publisher": "Prayas (Energy Group)",
+  "url": "https://energy.prayaspune.org/our-work/article-and-blog/space-conditioning-focus-on-fans-and-air-coolers-for-efficiency",
+  "expect": [
+   "fans",
+   "air coolers",
+   "Uttar Pradesh"
+  ],
+  "note": "Staged from the research ecosystem leads to check the page opens and holds these terms before the heat network uses it. Not published from the inbox."
+ },
+ {
+  "id": "re-cdri",
+  "type": "source",
+  "title": "Coalition for Disaster Resilient Infrastructure (CDRI): the page that shows its heat work",
+  "publisher": "Coalition for Disaster Resilient Infrastructure (CDRI)",
+  "url": "https://preventionweb.net/quick/92764",
+  "expect": [
+   "extreme heat",
+   "public transport"
+  ],
+  "note": "Staged from the research ecosystem leads to check the page opens and holds these terms before the heat network uses it. Not published from the inbox."
+ },
+ {
+  "id": "re-elrha",
+  "type": "source",
+  "title": "Elrha: the page that shows its heat work",
+  "publisher": "Elrha",
+  "url": "https://www.aku.edu/cete/Pages/heat.aspx",
+  "expect": [
+   "Elrha",
+   "Heat Emergency Awareness and Treatment",
+   "Karachi"
+  ],
+  "note": "Staged from the research ecosystem leads to check the page opens and holds these terms before the heat network uses it. Not published from the inbox."
+ }
+]
