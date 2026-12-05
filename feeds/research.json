@@ -1,18 +1,8 @@
 {
- "updated": "2026-12-05T08:05:28.651Z",
+ "updated": "2026-12-05T20:43:17.291Z",
  "days": 120,
  "source": "Europe PMC",
  "items": [
-  {
-   "title": "A brief self-report scale for screening heat illness risk in heat-exposed young men: development and multicentre validation in China",
-   "journal": "Frontiers in public health",
-   "date": "2026-12-04",
-   "doi": "",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://europepmc.org/article/PMC/PMC13830292",
-   "firstAuthor": "Qiu Y"
-  },
   {
    "title": "Heat Force: A new operational 0–10 scale for environmental heat stress",
    "journal": "Temperature: Multidisciplinary Biomedical Journal",
@@ -92,6 +82,16 @@
    "preprint": true,
    "url": "https://doi.org/10.21203/rs.3.rs-11611210/v1",
    "firstAuthor": "Mariaselvam MA"
+  },
+  {
+   "title": "A brief self-report scale for screening heat illness risk in heat-exposed young men: development and multicentre validation in China.",
+   "journal": "Frontiers in public health",
+   "date": "2026-11-19",
+   "doi": "10.3389/fpubh.2026.2010351",
+   "pmid": "43135167",
+   "preprint": false,
+   "url": "https://doi.org/10.3389/fpubh.2026.2010351",
+   "firstAuthor": "Qiu Y"
   },
   {
    "title": "Heatwaves spell to consequent heavy rainfall in a changing climate over Bangladesh.",
