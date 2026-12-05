@@ -5,7 +5,7 @@ updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
-> How sure we are, cycle by cycle: 155 studies graded by kind, where evidence looks stronger than the funding we traced, and 48 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 156 studies graded by kind, where evidence looks stronger than the funding we traced, and 48 questions nobody has answered yet.
 
 What is still unknown?
 
@@ -35,7 +35,7 @@ A map of what the evidence shows firmly, what it suggests, and what nobody has m
 
 ## Cycle by cycle
 
-21 vicious cycles, 155 studies. 12 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
+21 vicious cycles, 156 studies. 12 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
 
 - **Peer-reviewed
 - **Modelled or projected
@@ -250,40 +250,6 @@ Open question: [Which street trees in humid Asian cities survive repeated heatwa
 
 [See this cycle on the map](https://beattheheat.asia/#loop-deadgreen)
 
-The reactive-spending loopEvidence emerging
-*A******A**A**A**A**A*
-8 studies · 3 peer-reviewed · 6 from the region
-
-Stretched budgets skimp on prevention. Emergencies multiply, and costly emergency response stretches budgets further.
-
-**A municipal budget officer**With money stretched, the cooling shelters and water points she planned are cut back. When the heatwave arrives, emergency spending takes even more of the budget, and prevention is cut again.
-
-A composite, drawn from the evidence for this cycle. Not a real person.
-
-- Other studies and reports **[Urban heat, mortality, and economic costs: evidence from Bangkok, Thailand](https://openknowledge.worldbank.org/entities/publication/d8ba6f53-d778-47d2-b4a6-37dff7db2466/full)** Park and Rubinyi, World Bank working paper, 2026 · Bangkok, Thailand · One city, 2016–2018
-Its limit: An estimate from a statistical model; the value depends on how a life is priced.
-- Official and agency **[Adapt Now: A Global Call for Leadership on Climate Resilience](https://openknowledge.worldbank.org/entities/publication/7713887e-5c0c-5fce-9dd0-c18a8875736c)** Global Commission on Adaptation, 2019 · Developing countries · Global estimate
-Its limit: A broad benefit estimate covering many hazards, not heat alone.
-- Official and agency **[Spreading like Wildfire](https://www.unep.org/resources/report/spreading-wildfire-rising-threat-extraordinary-landscape-fires)** UNEP and GRID-Arendal, 2022 · Global · Global assessment
-Its limit: About wildfire budgets; we use it as a pattern for heat.
-- Other studies and reports **[How is India adapting to heatwaves? An assessment of heat action plans](https://cprindia.org/briefsreports/how-is-india-adapting-to-heatwaves-an-assessment-of-heat-action-plans-with-insights-for-transformative-climate-action/)** Centre for Policy Research, 2023 · India · 37 heat action plans
-Its limit: Plans as of 2023; several have been updated since.
-- News reports **[India updates disaster list to include heatwaves and lightning after Finance Commission push](https://www.downtoearth.org.in/climate-change/india-updates-disaster-list-to-include-heatwaves-and-lightning-after-finance-commission-push)** Ministry of Home Affairs, reply in India’s Lok Sabha, reported by Down To Earth, 2026 · India · National
-Its limit: A rule change; how money flows in practice is still to be seen.
-- Peer-reviewed **[Implementing a climate-resilient and inclusive WASH guidance in Indonesia: A mixed-methods case study](https://pmc.ncbi.nlm.nih.gov/articles/PMC13618932/)** Landa et al., PLoS ONE, 2026 · 12 villages in Manggarai and Sumbawa, Indonesia · Sample: 1,243 household surveys; 29 interviews
-In Indonesian villages hit by floods, landslides and drought, inclusive water and sanitation guidance was adapted rather than adopted whole, and household changes helped access but could not replace investment in the wider system. **What was measured:** institutional uptake and sustained operation, service use and access **Kind of result:** measured result **How far it travels:** Evidence from the place studied
-Its limit: No baseline; programme monitoring data; floods, landslides and drought rather than heat.
-- Peer-reviewed **[Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality](https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/)** Hess et al., Journal of Environmental and Public Health, 2018 · Ahmedabad, India · Sample: daily all-cause deaths
-After Ahmedabad adopted its heat action plan, hot days were associated with fewer excess deaths than before, with the largest declines at the highest temperatures. A before and after comparison cannot separate the plan from other changes in the city. **Effect:** an estimated 1,190 (95% CI 162 to 2,218) deaths avoided a year; the authors call it a pilot evaluation **What was measured:** clinical health outcome, institutional uptake and sustained operation **Kind of result:** observational association **How far it travels:** Evidence from the place studied
-Its limit: Two summers after; no control city; other changes in those years.
-- Peer-reviewed **[Heat action plans in eight Indian cities: Knowledge gaps & opportunities for intersectoral heat governance](https://pmc.ncbi.nlm.nih.gov/articles/PMC12744582/)** Dasgupta et al., Indian Journal of Medical Research, 2025 · eight Indian cities · Sample: eight city heat action plans
-In eight city heat action plans, the elements that need long-term work across departments, such as care for vulnerable groups, health system preparedness, urban planning and health surveillance, got the least attention. The authors link this to treating heat as a short disaster. **What was measured:** institutional uptake and sustained operation **Kind of result:** author interpretation **How far it travels:** Evidence from the place studied
-Its limit: Plans as written, not as carried out.
-
-Open question: [Does money spent on prevention before summer reduce what is spent during heatwaves?](#q-prevention-pays)
-
-[See this cycle on the map](https://beattheheat.asia/#loop-reactive)
-
 The green-displacement loopEvidence emerging
 *****A******A**A*
 7 studies · 7 peer-reviewed · 3 from the region
@@ -315,6 +281,43 @@ Its limit: A map of green space, not of temperature or health.
 Open question: [When Asian cities add parks and trees, do rents rise and do residents move?](#q-green-rents)
 
 [See this cycle on the map](https://beattheheat.asia/#loop-greendisplace)
+
+The reactive-spending loopEvidence emerging
+*A******A**A**A**A**A**A*
+9 studies · 4 peer-reviewed · 7 from the region
+
+Stretched budgets skimp on prevention. Emergencies multiply, and costly emergency response stretches budgets further.
+
+**A municipal budget officer**With money stretched, the cooling shelters and water points she planned are cut back. When the heatwave arrives, emergency spending takes even more of the budget, and prevention is cut again.
+
+A composite, drawn from the evidence for this cycle. Not a real person.
+
+- Other studies and reports **[Urban heat, mortality, and economic costs: evidence from Bangkok, Thailand](https://openknowledge.worldbank.org/entities/publication/d8ba6f53-d778-47d2-b4a6-37dff7db2466/full)** Park and Rubinyi, World Bank working paper, 2026 · Bangkok, Thailand · One city, 2016–2018
+Its limit: An estimate from a statistical model; the value depends on how a life is priced.
+- Official and agency **[Adapt Now: A Global Call for Leadership on Climate Resilience](https://openknowledge.worldbank.org/entities/publication/7713887e-5c0c-5fce-9dd0-c18a8875736c)** Global Commission on Adaptation, 2019 · Developing countries · Global estimate
+Its limit: A broad benefit estimate covering many hazards, not heat alone.
+- Official and agency **[Spreading like Wildfire](https://www.unep.org/resources/report/spreading-wildfire-rising-threat-extraordinary-landscape-fires)** UNEP and GRID-Arendal, 2022 · Global · Global assessment
+Its limit: About wildfire budgets; we use it as a pattern for heat.
+- Other studies and reports **[How is India adapting to heatwaves? An assessment of heat action plans](https://cprindia.org/briefsreports/how-is-india-adapting-to-heatwaves-an-assessment-of-heat-action-plans-with-insights-for-transformative-climate-action/)** Centre for Policy Research, 2023 · India · 37 heat action plans
+Its limit: Plans as of 2023; several have been updated since.
+- News reports **[India updates disaster list to include heatwaves and lightning after Finance Commission push](https://www.downtoearth.org.in/climate-change/india-updates-disaster-list-to-include-heatwaves-and-lightning-after-finance-commission-push)** Ministry of Home Affairs, reply in India’s Lok Sabha, reported by Down To Earth, 2026 · India · National
+Its limit: A rule change; how money flows in practice is still to be seen.
+- Peer-reviewed **[Implementing a climate-resilient and inclusive WASH guidance in Indonesia: A mixed-methods case study](https://pmc.ncbi.nlm.nih.gov/articles/PMC13618932/)** Landa et al., PLoS ONE, 2026 · 12 villages in Manggarai and Sumbawa, Indonesia · Sample: 1,243 household surveys; 29 interviews
+In Indonesian villages hit by floods, landslides and drought, inclusive water and sanitation guidance was adapted rather than adopted whole, and household changes helped access but could not replace investment in the wider system. **What was measured:** institutional uptake and sustained operation, service use and access **Kind of result:** measured result **How far it travels:** Evidence from the place studied
+Its limit: No baseline; programme monitoring data; floods, landslides and drought rather than heat.
+- Peer-reviewed **[How are Indian cities adapting to extreme heat? Insights on heat risk governance and incremental adaptation from ten urban Heat Action Plans](https://doi.org/10.1371/journal.pclm.0000484)** Singh et al., PLOS Climate, 2024 · ten Indian cities with Heat Action Plans · Sample: ten Heat Action Plans; 25 in-depth interviews with plan designers, funders and implementers
+A review of ten city Heat Action Plans and 25 interviews finds heat planning in Indian cities largely incremental: governance, capacities and finance carry the institutional thinness of climate governance and a hangover of relief-oriented disaster management, and actions such as water kiosks and awareness campaigns are rarely joined by system-wide measures such as heat-resilient building codes. **What was measured:** institutional uptake and sustained operation **Kind of result:** author interpretation **How far it travels:** Evidence from a comparable setting
+Its limit: A document review and interviews; describes plans and governance, not health outcomes.
+- Peer-reviewed **[Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality](https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/)** Hess et al., Journal of Environmental and Public Health, 2018 · Ahmedabad, India · Sample: daily all-cause deaths
+After Ahmedabad adopted its heat action plan, hot days were associated with fewer excess deaths than before, with the largest declines at the highest temperatures. A before and after comparison cannot separate the plan from other changes in the city. **Effect:** an estimated 1,190 (95% CI 162 to 2,218) deaths avoided a year; the authors call it a pilot evaluation **What was measured:** clinical health outcome, institutional uptake and sustained operation **Kind of result:** observational association **How far it travels:** Evidence from the place studied
+Its limit: Two summers after; no control city; other changes in those years.
+- Peer-reviewed **[Heat action plans in eight Indian cities: Knowledge gaps & opportunities for intersectoral heat governance](https://pmc.ncbi.nlm.nih.gov/articles/PMC12744582/)** Dasgupta et al., Indian Journal of Medical Research, 2025 · eight Indian cities · Sample: eight city heat action plans
+In eight city heat action plans, the elements that need long-term work across departments, such as care for vulnerable groups, health system preparedness, urban planning and health surveillance, got the least attention. The authors link this to treating heat as a short disaster. **What was measured:** institutional uptake and sustained operation **Kind of result:** author interpretation **How far it travels:** Evidence from the place studied
+Its limit: Plans as written, not as carried out.
+
+Open question: [Does money spent on prevention before summer reduce what is spent during heatwaves?](#q-prevention-pays)
+
+[See this cycle on the map](https://beattheheat.asia/#loop-reactive)
 
 The invisible-deaths loopEvidence emerging
 *A**A**A**A**A******A********A**A**A**A*
@@ -718,7 +721,7 @@ Its limit: Potential hours and income at risk, not hours actually lost.
 - Official and agency **[An Unsustainable Life: the impact of heat on health and the economy of Bangladesh](https://www.worldbank.org/en/news/press-release/2025/09/16/bangladesh-faces-health-and-economic-risks-from-rising-temperature-world-bank)** World Bank, 2025 · Bangladesh · National survey and model
 Its limit: Combines survey and modelling; the money value is an upper estimate.
 - Peer-reviewed **[Effects of occupational heat exposure on female brick workers in West Bengal, India](https://doi.org/10.3402/gha.v7.21923)** Sett et al., Global Health Action, 2014 · brickfields in West Bengal, India · Sample: 120 women (questionnaire); 40 (cardiac strain and walking speed)
-Over eight months in brickfields, women moulding bricks showed higher cardiac strain on hotter days; women carrying bricks slowed their walking to cope, and so lost part of their piece-rate earnings. **Effect:** about 2% of productivity lost for every degree of temperature rise; weekly productivity fell linearly above a maximum air temperature of 34.9°C **What was measured:** income or productivity **Kind of result:** measured result **How far it travels:** Evidence from the place studied
+Over eight months in brickfields, women moulding bricks showed higher cardiac strain on hotter days; women carrying bricks slowed their walking to cope, and so lost part of their piece-rate earnings. **Effect:** about 2% of productivity lost for every degree of temperature rise; weekly productivity fell linearly above a maximum air temperature of 34.9°C **What was measured:** physiological strain, income and financial security **Kind of result:** measured result **How far it travels:** Evidence from the place studied
 Its limit: A small sample in one district's brickfields; productivity from weekly records, not wages paid.
 - Peer-reviewed **[Association between Ambient Temperature and Severe Diarrhoea in the National Capital Region, Philippines](https://pmc.ncbi.nlm.nih.gov/articles/PMC8346076/)** Chua et al., International Journal of Environmental Research and Public Health, 2021 · three districts of the National Capital Region (Philippines) · Sample: 12 years of weekly cases
 In Metro Manila, deaths from severe diarrhoea were 53% higher in the hottest weeks than at the minimum-risk temperature, and hospital admissions with dehydration 27% higher. **Effect:** 53.3% (95% CI 29.4% to 81.7%); 27.1% (0.7% to 60.4%) **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Evidence from the place studied
@@ -1404,7 +1407,7 @@ Know of a study that answers one of these, or a better question? [Tell us](https
 
 This map keeps growing. Each week, a harvest asks open research services for new studies on heat and health, passive cooling and heat finance in South and Southeast Asia: Europe PMC (which includes PubMed and preprints), Crossref (including SSRN, World Bank and ADB papers), arXiv, OpenAlex (including university repositories), the World Bank’s document library and WHO’s repository. Studies set in the region that report new data are queued, with their sample size, place, climate zone, effect size, unit cost and shortcomings copied from the abstract where the abstract states them.
 
-Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 83 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
+Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 84 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
 
 - **[Heat action plans in eight Indian cities: Knowledge gaps & opportunities for intersectoral heat governance](https://pmc.ncbi.nlm.nih.gov/articles/PMC12744582/)** Peer-reviewed study · eight Indian cities · [The reactive-spending loop](#ev-reactive) · 2026-12-pmc-frontiers
 - **[Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality](https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/)** Peer-reviewed study · Ahmedabad, India · [The reactive-spending loop](#ev-reactive), [The invisible-deaths loop](#ev-invisible) · 2026-12-pmc-frontiers
