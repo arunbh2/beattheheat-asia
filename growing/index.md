@@ -5,7 +5,7 @@ updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 129 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 130 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-129 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 9 connections documented and 19 questions opened. Beneath them, 1,127 works the commons draws on carry a publication date, and 808 are still being dated.
+130 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 10 connections documented and 19 questions opened. Beneath them, 1,127 works the commons draws on carry a publication date, and 809 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -73,6 +73,34 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [Heat Tool Finder](https://beattheheat.asia/heat-tools/)[Signals](https://beattheheat.asia/signals/)[Evidence map](https://beattheheat.asia/evidence-map/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Research%20focus%20on%20the%20heat%20network%2C%20four%20tools%2C%20a%20funders'%20coalition%20and%20a%20question%20on%20heat%20plans&ref=g-research-ecosystem-2#way-share)
+
+Connection documented · Institutions and plans
+
+### A small-business heat insurance pilot, school guidance in four languages, and cotton farmers' heatwaves
+
+Added 5 December 2026 · Product, card, finding and learning question added 5 December 2026
+
+Why it matters our readingAn Ahmedabad institute's 2026 heat insurance pilot for small businesses now appears among heat insurance products, with what was not disclosed said plainly. Schools gain a card on heat guidance in the languages families read, the cotton page adds what farmers in Gujarat and Maharashtra report, and the learning agenda asks which plan measures were designed for heat.
+
+- India
+
+ReviewEach claim rests on a page that opened on the source check and held the exact phrase it rests on; the dossier that pointed to them was used as a lead only. 14 checked · 14 confirmed.
+
+What it took to add this
+
+- **The question.** Which of an institute's heat programmes and publications can rest on its own checked pages, and where does each belong on the site?
+- **The search.** 14 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 14 confirmed.
+
+- **What is still open.** Articles inside its newsletter issues on small towns, early finance, infrastructure and homes, each needing its own check.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-aidmi/link-check.json)
+
+[See heat insurance products](https://beattheheat.asia/paying-when-heat-strikes/insurance/products/)
+[Heat insurance and financial protection](https://beattheheat.asia/paying-when-heat-strikes/insurance/)[Heat from field to factory](https://beattheheat.asia/cotton-and-heat/)[Evidence map](https://beattheheat.asia/evidence-map/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20small-business%20heat%20insurance%20pilot%2C%20school%20guidance%20in%20four%20languages%2C%20and%20cotton%20farmers'%20heatwaves&ref=g-aidmi-1#way-share)
 
 Question advanced · Evidence
 
@@ -3633,7 +3661,7 @@ Know something that would improve this? [Share evidence, experience or a correct
 
 Question opened · Evidence
 
-### A learning agenda: the questions the evidence has not yet answered (46 questions)
+### A learning agenda: the questions the evidence has not yet answered (47 questions)
 
 Added 31 October 2026 · Questions drawn from the limits studies state: dates vary; each source shows its own
 
@@ -4053,7 +4081,7 @@ Steps toward protection this year: [Delhi launches its 2025 Heat Action Plan](ht
 
 - 2026 so far
 
-247 works published, 142 of them with a known month; 1,127 in all by the end of the year. 13 of the verified Indian heat action plans carry this year.
+247 works published, 143 of them with a known month; 1,127 in all by the end of the year. 13 of the verified Indian heat action plans carry this year.
 
 Steps toward protection this year: [Bangkok opens 304 cooling centres](https://beattheheat.asia/atlas/); [The first Global Heat Forum, in Bangkok](https://beattheheat.asia/atlas/).
 
@@ -4063,7 +4091,7 @@ Steps toward protection this year: [Bangkok opens 304 cooling centres](https://b
 - Institutions and plans138
 - Financing230
 
-Not yet dated: 808 works whose records carry no date, and 25 known only to have been online by a certain date. 486 links to organisations are counted apart and never dated. History before October 2026 is reconstructed only from these publication dates; Common Shade's own record of changes begins on 23 October 2026.
+Not yet dated: 809 works whose records carry no date, and 25 known only to have been online by a certain date. 486 links to organisations are counted apart and never dated. History before October 2026 is reconstructed only from these publication dates; Common Shade's own record of changes begins on 23 October 2026.
 
 ## What we've revised
 

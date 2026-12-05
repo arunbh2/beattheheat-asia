@@ -234,6 +234,12 @@
    "how": "meta"
   },
   {
+   "url": "https://aidmi.org/heatwave-preparedness/",
+   "label": "All India Disaster Mitigation Institute (AIDMI): heatwave guidelines for schools",
+   "root": "practical",
+   "org": false
+  },
+  {
    "url": "https://aidmi.org/key-resources-on-extreme-heat-cooling/",
    "label": "All India Disaster Mitigation Institute (AIDMI)",
    "root": "institutions",
@@ -11803,9 +11809,9 @@
    "label": "Down To Earth, 2026: IIT Kharagpur study of heatwaves and ozone exposure in India in 2024 (npj Clean Air)",
    "root": "evidence",
    "org": false,
-   "date": "2026",
-   "precision": "year",
-   "how": "label"
+   "date": "2026-06-16",
+   "precision": "day",
+   "how": "meta"
   },
   {
    "url": "https://www.downtoearth.org.in/climate-change/india-updates-disaster-list-to-include-heatwaves-and-lightning-after-finance-commission-push",

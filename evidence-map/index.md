@@ -5,11 +5,11 @@ updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
-> How sure we are, cycle by cycle: 153 studies graded by kind, where evidence looks stronger than the funding we traced, and 47 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 153 studies graded by kind, where evidence looks stronger than the funding we traced, and 48 questions nobody has answered yet.
 
 What is still unknown?
 
-47 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
+48 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
 
 **Read first:** [Questions nobody has answered yet](#questions) · [Stronger evidence, little funding traced](#stronger)
 
@@ -19,7 +19,7 @@ What is still unknown?
 
 How sure are we, and what is still unknown?
 
-Every study graded by kind, cycle by cycle, and 47 questions nobody has answered yet.
+Every study graded by kind, cycle by cycle, and 48 questions nobody has answered yet.
 
 **Read first:** [Questions nobody has answered yet](#questions)
 
@@ -1369,6 +1369,18 @@ Opened 5 December 2026. [How the commons is growing](https://beattheheat.asia/gr
 **What could answer it (our suggestion)**: Compare deaths and hospital visits on hot days before and after a plan in several cities, with similar cities that have no plan yet.
 
 **Scale**: Illustrative: three to five cities, five summers of records
+
+- The reactive-spending loop · Uncertain
+
+### Which measures in heat action plans were designed for heat, and do they reach the people most exposed more than measures folded in from other programmes?
+
+Opened 5 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+
+**What we have**: A 2026 analysis by NRDC India argues that most plans lean on heat-incidental measures, such as tree planting, water kiosks and shade built for other reasons, rather than measures designed around who bears the heat. No study comparing who each kind reaches was found. [The studies](#ev-reactive)
+
+**What could answer it (our suggestion)**: Sort each measure in a few cities' plans by whether it was designed for heat, then compare who it reached in one hot season.
+
+**Scale**: Illustrative: three cities, one hot season
 
 - The reactive-spending loop · Uncertain
 

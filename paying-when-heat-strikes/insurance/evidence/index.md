@@ -1,7 +1,7 @@
 ---
 title: "Organisations, rules, data and evaluations: Heat insurance"
 url: https://beattheheat.asia/paying-when-heat-strikes/insurance/evidence/
-updated: 2026-12-04
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
@@ -13,7 +13,7 @@ Heat insurance
 
 Who builds, sells, funds and studies heat insurance in the records; the rules that govern it where they were found; the datasets a contract could settle on; and the independent evaluations read. Every line here was found in its source by the content check.
 
-## Organisations 23
+## Organisations 24
 
 Named only for the part a source describes. Being named in a programme does not imply any other role.
 
@@ -158,6 +158,12 @@ data provider Global
 data provider Global
 
 - The Climate Hazards Center publishes CHIRTS-ERA5, daily maximum and minimum temperatures with heat index and wet bulb globe temperature estimates. ([CHIRTS-ERA5, Climate Hazards Center, UC Santa Barbara, 2026](https://www.chc.ucsb.edu/data/chirts-era5))
+
+- All India Disaster Mitigation Institute (AIDMI)
+
+implementer India
+
+- AIDMI operated a heat-linked insurance pilot for small businesses across five Indian locations in 2026, as it reports. ([Protecting small businesses from extreme heat: a priority for COP31, AIDMI, 2026](https://aidmi.org/protecting-small-businesses-from-extreme-heat-a-priority-for-cop31/))
 
 ## Rules and regulators 3
 

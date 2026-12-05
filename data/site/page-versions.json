@@ -13776,8 +13776,8 @@
   "changed": "2026-11-26"
  },
  "/cotton-and-heat/": {
-  "hash": "750fa5d42b332098",
-  "changed": "2026-11-20"
+  "hash": "b365ae719b168c7b",
+  "changed": "2026-12-05"
  },
  "/countries/": {
   "hash": "b3ffff3feb63ee0e",
@@ -13820,7 +13820,7 @@
   "changed": "2026-12-02"
  },
  "/evidence-map/": {
-  "hash": "f83dd14837787318",
+  "hash": "1d8e6916a0452c35",
   "changed": "2026-12-05"
  },
  "/evidence/": {
@@ -13840,7 +13840,7 @@
   "changed": "2026-12-04"
  },
  "/for-ai/": {
-  "hash": "25b8786dab7c7fb6",
+  "hash": "7d540a93832c60be",
   "changed": "2026-12-05"
  },
  "/fund/": {
@@ -13852,7 +13852,7 @@
   "changed": "2026-11-29"
  },
  "/growing/": {
-  "hash": "287ac234d8105ec3",
+  "hash": "6d5d563602bf462d",
   "changed": "2026-12-05"
  },
  "/guide/": {
@@ -15528,16 +15528,16 @@
   "changed": "2026-12-04"
  },
  "/paying-when-heat-strikes/insurance/": {
-  "hash": "fae6493357f2f75b",
-  "changed": "2026-12-04"
+  "hash": "5f60336b91486086",
+  "changed": "2026-12-05"
  },
  "/paying-when-heat-strikes/insurance/city-records/": {
   "hash": "c5d46e971ee4d3c9",
   "changed": "2026-10-01"
  },
  "/paying-when-heat-strikes/insurance/evidence/": {
-  "hash": "5204b64b974dce84",
-  "changed": "2026-12-04"
+  "hash": "45969639699cedc3",
+  "changed": "2026-12-05"
  },
  "/paying-when-heat-strikes/insurance/how-it-works/": {
   "hash": "57a29a837330d12e",
@@ -15548,8 +15548,8 @@
   "changed": "2026-12-04"
  },
  "/paying-when-heat-strikes/insurance/products/": {
-  "hash": "6a20c8467b64219f",
-  "changed": "2026-12-04"
+  "hash": "83a48efd9f289cc3",
+  "changed": "2026-12-05"
  },
  "/paying-when-heat-strikes/insurance/tools/": {
   "hash": "9f4cc4a06e8e1aa7",
@@ -15560,8 +15560,8 @@
   "changed": "2026-12-05"
  },
  "/practical-actions/": {
-  "hash": "630604a5e8b85d8f",
-  "changed": "2026-11-30"
+  "hash": "f7490e3d31a88f22",
+  "changed": "2026-12-05"
  },
  "/practical/": {
   "hash": "aa2e75dc265fb5c9",
@@ -15584,7 +15584,7 @@
   "changed": "2026-12-05"
  },
  "/print/actions-schools/": {
-  "hash": "5f8340822f645506",
+  "hash": "53c923618331dc72",
   "changed": "2026-12-05"
  },
  "/print/actions-summer/": {
@@ -15796,7 +15796,7 @@
   "changed": "2026-11-30"
  },
  "/sources/": {
-  "hash": "4a1bd6e32bb43170",
+  "hash": "ef3ac42c37b6385f",
   "changed": "2026-12-05"
  },
  "/sources/open-data/": {

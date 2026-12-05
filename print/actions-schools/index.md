@@ -56,6 +56,19 @@ Evidence: source 2 below.
 
 Evidence: source 3 below.
 
+**Heat guidance in the languages families read** Official guidance or data
+**What to do:** Put national heat guidance for schools into the local languages of teachers, parents and pupils, and share it before the hot season.
+
+**Who acts:** Schools and education authorities, National governments, Community and civil society groups
+
+**Running and upkeep:** Translation once, then a check each season that the guidance still matches the national version.
+
+**What could stop it:** Guidance that reaches head teachers but not parents, or that arrives after the heat.
+
+**Works only if:** It is in the languages people read at home; Schools receive it before the hot season.
+
+Evidence: source 4 below.
+
 **Shaded play space** Measured in a study
 **What to do:** Trees, shade structures and less hard paving where children play and queue.
 
@@ -67,7 +80,7 @@ Evidence: source 3 below.
 
 **Works only if:** Someone waters through the holidays; Children help choose where shade goes.
 
-Evidence: source 4 below.
+Evidence: source 5 below.
 
 Costs, where shown, are rough Indian planning ranges from the site’s cooling options, not quotes. Every action also needs a named owner and a running budget. Labels next to each title say what kind of evidence the card cites.
 
@@ -76,6 +89,7 @@ Costs, where shown, are rough Indian planning ranges from the site’s cooling o
 - Park, Goodman, Hurwitz and Smith, American Economic Journal: Economic Policy, 2020. [aeaweb.org/doi/10.1257/pol.20180612](https://www.aeaweb.org/doi/10.1257/pol.20180612)
 - UNICEF, 2025. [unicef.org/reports/learning-interrupted-global-snapshot-2024](https://www.unicef.org/reports/learning-interrupted-global-snapshot-2024)
 - NBC News, 2024. [nbcnews.com/news/world/schools-close-extreme-heat-philippines-bangladesh-asia-rcna149485](https://www.nbcnews.com/news/world/schools-close-extreme-heat-philippines-bangladesh-asia-rcna149485)
+- All India Disaster Mitigation Institute (AIDMI): heatwave guidelines for schools. [aidmi.org/heatwave-preparedness](https://aidmi.org/heatwave-preparedness/)
 - Frantzeskaki et al., chapter 11 in Nature-Based Solutions for Cities, 2023. [doi.org/10.4337/9781800376762](https://doi.org/10.4337/9781800376762)
 
 **Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/practical/#practical-schools

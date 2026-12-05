@@ -1,7 +1,7 @@
 ---
 title: "Heat from field to factory"
 url: https://beattheheat.asia/cotton-and-heat/
-updated: 2026-11-20
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
@@ -234,7 +234,7 @@ Plausible pathway, to investigate Long picking days in hot weather, paid by weig
 
 Heat acts on the plant through its own routes: establishment, flowering, boll development, water demand, yield and fibre quality. Drought, rain and pests act alongside it, and the effects differ by cultivar, growth stage, irrigation and place.
 
-Documented In a controlled-environment study, heat during flowering cut pollen germination by 71% and lint yield by 26% on average, and cultivars differed. Indian agronomists describe 27 to 32 °C as favourable for reproductive development, and rain at harvest damages fibre.
+Documented In a controlled-environment study, heat during flowering cut pollen germination by 71% and lint yield by 26% on average, and cultivars differed. Indian agronomists describe 27 to 32 °C as favourable for reproductive development, and rain at harvest damages fibre. In a survey of cotton farmers in Gujarat and Maharashtra, nearly 90% reported heatwaves every year or every one to three years, and heatwaves were often linked to crop losses.
 
 Plausible pathway, to investigate Field effects depend on how heat combines with water stress and timing; a growth-chamber result does not give a field yield loss for any district.
 
@@ -254,11 +254,12 @@ What this page does not claim
 - That protecting crop yields protects workers.
 - That a farm weather forecast measures any individual's exposure at work.
 
-Sources for this section (5)
+Sources for this section (6)
 
 - [Bakhsh et al., BMC Public Health: Occupational hazards and health cost of women cotton pickers in Pakistani Punjab (2016)](https://pubmed.ncbi.nlm.nih.gov/27618928/) Cross-sectional survey · Vehari district, Punjab, Pakistan
 - [Bista et al., BMC Plant Biology: Intensifying heat stress impacts cotton flowering and boll development efficiency (2025)](https://pubmed.ncbi.nlm.nih.gov/40739483/) Controlled-environment experiment · Controlled growth chambers (United States)
 - [Dhir et al., Indian Journal of Agricultural Sciences (ICAR): Climate-smart cotton crop production in Punjab: a comprehensive review of sustainable management practices (2024)](https://epubs.icar.org.in/index.php/IJAgS/article/download/141408/53846/402087) Agronomic review · Punjab, India
+- [IIED and AIDMI: Building resilience for cotton farmers in India: evidence from Gujarat and Maharashtra (2024)](https://www.iied.org/sites/default/files/pdfs/2024-11/22481IIED.pdf) ·
 - [Yasin et al., Environmental Science and Pollution Research: Impact of Better Cotton Initiative on health cost and pesticide exposure of women cotton pickers in Punjab, Pakistan (2021)](https://pubmed.ncbi.nlm.nih.gov/32865685/) Cross-sectional survey · Three districts of Punjab, Pakistan
 - [Better Cotton Initiative (study by Ardis Research & Consultancy): Co-creating sustainable futures with women cotton farmers in Pakistan: insights on time use, support structures and farm-level programming (2025)](https://bettercotton.org/wp-content/uploads/2026/01/Co-Creating-Sustainable-Futures-With-Women-Farmers-in-Pakistan.pdf) Commissioned rapid assessment (survey and focus groups) · Four districts of Sindh, Pakistan
 
@@ -1502,6 +1503,7 @@ Source | Kind | Place | Year | Statements |
 [Preventive Medicine Reports: Relevance of heat stress and dehydration to chronic kidney disease (CKDu) in Sri Lanka](https://pubmed.ncbi.nlm.nih.gov/31304082/) | Cross-sectional survey with urine tests (261 workers) | North Central Province, Sri Lanka | 2019 | 1 |
 [Scientific Reports: Quantifying the impact of heat stress on labour productivity in outdoor workplaces in Southern India amid a changing climate](https://pubmed.ncbi.nlm.nih.gov/41857093/) | Field heat measurements with a survey of reported productivity loss (1,560 outdoor workers) | Tamil Nadu, India (informal outdoor work) | 2026 | 1 |
 [Current Environmental Health Reports: Trends in occupational heat-health research in low- and middle-income countries: a mapping review](https://pubmed.ncbi.nlm.nih.gov/42905195/) | Mapping review of 210 field reports | Low- and middle-income countries | 2026 | 1 |
+[IIED and AIDMI: Building resilience for cotton farmers in India: evidence from Gujarat and Maharashtra](https://www.iied.org/sites/default/files/pdfs/2024-11/22481IIED.pdf) | | | 2024 | 1 |
 
 Ideas from history and development thinking shaped how this page looks at power, agency and local knowledge; none is used as evidence of present-day conditions. Cotton is the first value chain here; the same structure can hold others once their evidence is checked. Know a source we missed? [Tell us through the join form](https://beattheheat.asia/join/).
 
