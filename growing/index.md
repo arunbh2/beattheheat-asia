@@ -167,14 +167,14 @@ Why it matters our readingHealth workers, city officials, ministries and funders
 - South and Southeast Asia
 - India
 
-ReviewEach report and every reference it prints was staged and checked; a line shows only when every term it rests on was found, and lines whose source could not be read stay held back. 262 checked · 110 confirmed · 61 not confirmed, each recorded.
+ReviewEach report and every reference it prints was staged and checked; a line shows only when every term it rests on was found, and lines whose source could not be read stay held back. 262 checked · 120 confirmed · 51 not confirmed, each recorded.
 
 What it took to add this
 
 - **The question.** How can long reports on heat be read for the people who act on them, without repeating more than their sources confirm?
 - **The search.** 262 sources were gathered for checking.
 
-- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 110 confirmed, and 61 could not be (10 blocked automated reading, 20 did not respond, 31 did not show the expected text).
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 120 confirmed, and 51 could not be (8 blocked automated reading, 21 did not respond, 22 did not show the expected text).
 
 - **What is still open.** Two IMF working papers and a 2021 security assessment could not be read from the checker, so the lines resting on them stay held back.
 
