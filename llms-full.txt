@@ -10060,13 +10060,14 @@ Limits:
 References checked (2 of 125): Global, regional, and national burden of mortality associated with non-optimal ambient temperatures from 2000 to 2019: a three-stage modelling study (2021) https://doi.org/10.1016/S2542-5196(21)00081-4; Increased labor losses and decreased adaptation potential in a warmer world (2021) https://doi.org/10.1038/s41467-021-27328-y
 ## Heat as an economic risk, read for action
 https://beattheheat.asia/heat-economic-risk/
-Four documents from the worlds of insurance, development finance and consulting read heat as a risk to jobs, budgets and insurability: a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute studies of India. What each finds, in its own frame, and where the gaps lie.
+Six documents from insurance, development finance, economics and consulting read heat as a risk to growth, jobs, budgets and insurability: a World Economic Forum report on insuring against extreme heat, two IMF working papers, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute studies of India. What each finds, in its own frame, and where the gaps lie.
 Limits:
-- These are estimates from an industry forum and a consultancy, built on their own models and scenarios; they are not peer-reviewed studies, and Common Shade has not re-run them.
+- These are estimates from an industry forum, a consultancy and IMF staff, built on their own models and scenarios. IMF working papers are research in progress, in their authors' views; none of these documents is a peer-reviewed study, and Common Shade has not re-run them.
 - Figures stay in their document's frame and year, in US dollars as given; they are never added together or converted.
 - A projection of risk is not a forecast of what will happen; the 2020 study's figures assume no targeted adaptation.
 - Where a story reports another body's figure (the International Labour Organization, the World Meteorological Organization), the original is that body's.
 Endnotes of the insurance report checked (0 of 74): 
+References of the two IMF working papers checked (1 of 51): Heatwaves and Health: Guidance on Warning System Development (2015) https://cdn.who.int/media/docs/default-source/climate-change/heat-waves-and-health---guidance-on-warning-system-development.pdf?download=true&sfvrsn=e4813084_2
 
 ## Disability and extreme heat
 

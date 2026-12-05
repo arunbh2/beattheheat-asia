@@ -24,7 +24,7 @@ module.exports = function build({ page, write, esc, ROOT }) {
   // the reference list: every reference as the report prints it, with its own check
   function refsSection(which, intro) {
     const R = T.references(which), n = s => R.filter(r => r.status === s).length;
-    return `<section class="br-s" id="references"><h2>${which === "wef" ? "Every endnote" : "Every reference"}, checked one by one</h2>
+    return `<section class="br-s" id="references"><h2>${which === "wef" ? "Every endnote" : which === "imf" ? "The IMF papers' references" : "Every reference"}, checked one by one</h2>
       <p class="br-lede">${esc(intro)} A reference is linked once its source opened and its title was found there; the rest wait for a link or a further check. ${n("checked")} of ${R.length} are checked so far.</p>
       <p class="sol-note">Opened and checked: ${n("checked")} · Not yet confirmed: ${n("not confirmed")} · No link found: ${n("no link found")}</p>
       <ol class="refs__list">${R.map(r => `<li id="ref-${r.n}" value="${r.n}">${r.status === "checked" ? ext(r.url, esc(r.title)) : `<q class="hr-t">${esc(r.title)}</q>`} <span class="sol-note">${r.year || "n.d."} · ${esc(T.STATUS[r.status])}</span></li>`).join("")}</ol></section>`;
@@ -98,14 +98,16 @@ module.exports = function build({ page, write, esc, ROOT }) {
     </header>
     <section class="br-s" id="documents"><h2>The documents</h2><ul class="br-ex">${Object.values(T.DOCS).map(docLine).join("")}</ul></section>
     <nav class="br-s" aria-label="On this page"><ul class="sol-bar">
-      <li><a href="#world">The world</a></li><li><a href="#asia">Asia and the Pacific</a></li><li><a href="#india">India</a></li><li><a href="#insurance">Insurance and beside it</a></li><li><a href="#limits">Limits</a></li><li><a href="#references">Endnotes</a></li></ul></nav>
+      <li><a href="#world">The world</a></li><li><a href="#growth">Growth</a></li><li><a href="#asia">Asia and the Pacific</a></li><li><a href="#india">India</a></li><li><a href="#insurance">Insurance and beside it</a></li><li><a href="#limits">Limits</a></li><li><a href="#references">Endnotes</a></li><li><a href="#imf-references">IMF references</a></li></ul></nav>
     ${section("world", "The world, as the insurance report finds", "", T.ECON_WORLD)}
+    ${section("growth", "What heat does to growth", "From two IMF working papers, which describe research in progress in their authors' views.", T.ECON_GROWTH)}
     ${section("asia", "Asia and the Pacific", "From the World Economic Forum story written with the Asian Development Bank.", T.ECON_ASIA)}
     ${section("india", "India: lethal heat, lost work and the adaptation gap", "From the McKinsey Global Institute's 2020 case study and its 2026 article on adaptation costs.", T.ECON_INDIA)}
     ${section("insurance", "Insurance, and what sits beside it", "Insurance pays after a loss; the report sets it beside early warning and public-private measures that lower the loss in the first place.", T.ECON_INS)}
     <section class="br-s" id="go"><h2>Where to go from here</h2><p>${T.ECON_LINKS.map(link).join(" · ")}</p></section>
     <section class="br-s" id="limits"><h2>Limits</h2><div class="cs-note cs-note--limit"><p class="cs-note__label">How to read these figures</p><ul>${T.ECON_LIMITS.map(t => `<li>${esc(t)}</li>`).join("")}</ul></div></section>
     ${refsSection("wef", "The insurance report's endnotes, each with its own check (an endnote repeating an earlier one is listed once).")}
+    ${refsSection("imf", "The references the two IMF working papers print with their titles in quotation marks, each with its own check.").replace('id="references"', 'id="imf-references"').replace(/id="ref-/g, 'id="imf-ref-')}
   </article>`;
   write(T.ECON.slug, page(T.ECON.slug, T.ECON.title, T.ECON.desc, econ, HEAD));
 

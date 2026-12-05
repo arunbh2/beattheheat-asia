@@ -5,6 +5,8 @@
 //   - World Economic Forum story with the Asian Development Bank, 17 June 2026: Extreme heat is the next big economic risk for Asia and the Pacific
 //   - McKinsey Global Institute, February 2026: Addressing India's climate adaptation gap (first in Mint), and the report it draws on
 //   - McKinsey Global Institute, 2020: Will India get too hot to work? (its footnotes print no links and are not staged)
+//   - IMF Working Papers 2026/106 and 2024/202 (shared later the same day), and every reference they print with its title in
+//     quotation marks (refs-imf.json; a few printed without quotation marks are not parsed)
 // Not staged, by choice: a 2021 US National Intelligence Estimate on climate and security and a 2022 Army University Press book
 // on climate and the military. Both say little about heat itself and frame countries as security risks; see README.md.
 // Each endnote's expected term is a run of words from its own title, so a pass says the source exists as cited.
@@ -24,6 +26,10 @@ const REPORTS = [
   { id: "hr2-mck-2026", title: "Addressing India's climate adaptation gap", publisher: "McKinsey Global Institute", year: 2026, url: "https://www.mckinsey.com/mgi/media-center/addressing-indias-climate-adaptation-gap", kind: "Article", expect: T.mck_2026 },
   { id: "hr2-mgi-adapt", title: "Advancing adaptation: Mapping costs from cooling to coastal defenses", publisher: "McKinsey Global Institute", year: 2025, url: "https://www.mckinsey.com/mgi/our-research/advancing-adaptation-mapping-costs-from-cooling-to-coastal-defenses", kind: "Report page", expect: ["Advancing adaptation"] },
   { id: "hr2-mck-2020", title: "Will India get too hot to work? (Climate risk and response, case study)", publisher: "McKinsey Global Institute", year: 2020, url: "https://www.mckinsey.com/~/media/mckinsey/business%20functions/sustainability/our%20insights/will%20india%20get%20too%20hot%20to%20work/will-india-get%20too-hot-to-work-vf.pdf", kind: "Report", expect: T.mck_2020 },
+  { id: "hr2-imf-2026", title: "The Growth Effects of Natural Disasters: Evidence From A Novel Global Dataset Over 1970-2023 (IMF Working Paper 2026/106, full text)", publisher: "International Monetary Fund", year: 2026, url: "https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026106-print-pdf.pdf", kind: "Working paper", expect: T.imf_2026 },
+  { id: "hr2-imf-2026-page", title: "The Growth Effects of Natural Disasters: Evidence From A Novel Global Dataset Over 1970-2023 (publication page)", publisher: "International Monetary Fund", year: 2026, url: "https://www.imf.org/en/publications/wp/issues/2026/06/05/the-growth-effects-of-natural-disasters-evidence-from-a-novel-global-dataset-over-1970-2023-576571", kind: "Working paper", expect: T.imf_2026_abstract },
+  { id: "hr2-imf-2026-doi", title: "The Growth Effects of Natural Disasters (IMF Working Paper 2026/106, DOI record)", publisher: "International Monetary Fund", year: 2026, url: "https://doi.org/10.5089/9798229049689.001", kind: "Working paper", expect: T.imf_2026_abstract },
+  { id: "hr2-imf-2024", title: "Rising Temperature, Nuanced Effects: Evidence from Seasonal and Sectoral Data (IMF Working Paper 2024/202)", publisher: "International Monetary Fund", year: 2024, url: "https://imf.org/-/media/Files/Publications/WP/2024/English/wpiea2024202-print-pdf.ashx", kind: "Working paper", expect: T.imf_2024 },
 ].map(r => Object.assign({ type: "source" }, r, { note: NOTE }));
 
 const key = s => String(s || "").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, " ").trim();
@@ -48,10 +54,26 @@ for (const r of refs) {
 }
 fs.writeFileSync(fp, JSON.stringify(refs, null, 1) + "\n");
 
+// the two IMF working papers' references (titles printed in quotation marks; printed without links, so
+// tools/resolve-citations.js links each only where Europe PMC or Crossref holds the same title and year)
+const fi = path.join(__dirname, "refs-imf.json"), imf = JSON.parse(fs.readFileSync(fi, "utf8"));
+for (const r of imf) {
+  const k = key(r.title);
+  let earlier = EARLIER.get(k);
+  if (!earlier && k.length >= 40) for (const [t, id] of EARLIER) if (t.length >= 40 && !t.startsWith("http") && (t.startsWith(k) || k.startsWith(t))) { earlier = id; break; }
+  const twin = seen.get(k + "|" + r.year);
+  r.reuse = earlier || twin || "";
+  if (r.reuse) continue;
+  const id = `hr-${r.paper}-${r.n}`, label = r.paper === "imf2026" ? "IMF Working Paper 2026/106" : "IMF Working Paper 2024/202";
+  R.push({ type: "source", id, title: r.title, publisher: `${label}, reference`, year: r.year, kind: "Peer-reviewed article or working paper", cite: { title: r.title, year: r.year }, expect: [r.term], citation: r.cite, note: NOTE });
+  seen.set(k + "|" + r.year, id);
+}
+fs.writeFileSync(fi, JSON.stringify(imf, null, 1) + "\n");
+
 fs.mkdirSync(OUT, { recursive: true });
 const prevF = path.join(OUT, "sources.json"), prev = fs.existsSync(prevF) ? JSON.parse(fs.readFileSync(prevF, "utf8")) : [];
 const P = new Map(prev.map(s => [s.id, s]));
-const out = R.map(s => { const p = P.get(s.id); return p ? Object.assign({}, s, { archive: p.archive }) : s; })
+const out = R.map(s => { const p = P.get(s.id); return p ? Object.assign({}, s, { url: s.url || p.url, resolved: p.resolved, archive: p.archive }) : s; })
   .map(s => Object.fromEntries(Object.entries(s).filter(([, v]) => v !== undefined && v !== null)));
 const ids = new Set(); out.forEach(s => { if (ids.has(s.id)) throw new Error("duplicate id " + s.id); ids.add(s.id); });
 fs.writeFileSync(prevF, JSON.stringify(out, null, 1) + "\n");

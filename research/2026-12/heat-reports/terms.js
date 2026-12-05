@@ -95,6 +95,11 @@ module.exports = {
   mck_2026: ["about $13 billion a year on climate adaptation", "about $125 per person", "Nearly 80% of the spending would address heat stress and drought", "seven times its cost", "only one-quarter of the required amount", "average duration of debilitating heat stress", "early warning systems could help urban outdoor workers"],
   // McKinsey Global Institute, 2020: Will India get too hot to work? (case study, Climate risk and response)
   mck_2020: ["160-200 million", "5 percent chance of being exposed to a lethal heat wave", "approximately 15 percent by 2030", "$150-250 billion", "capital costs of up to $110 billion", "maximum air temperatures have not increased", "shifting work hours may entail"],
+  // IMF Working Paper 2026/106 (June 2026): The Growth Effects of Natural Disasters: Evidence From A Novel Global Dataset Over 1970-2023
+  imf_2026_abstract: ["storms, floods, droughts, and heatwaves significantly reduce growth on impact", "storms or heatwaves reducing growth by ~0.5pp", "contemporaneous growth impact of storms and heatwaves has attenuated"],
+  imf_2026: ["storms, floods, droughts, and heatwaves significantly reduce growth on impact", "storms or heatwaves reducing growth by ~0.5pp", "contemporaneous growth impact of storms and heatwaves has attenuated", "would lower growth by ~1.14pp", "advanced economies seem less harmed", "About 68% of years see at least one heatwave", "increased air-conditioning penetration", "may not trigger formal emergency declarations", "196 countries over the period 1970"],
+  // IMF Working Paper 2024/202 (September 2024): Rising Temperature, Nuanced Effects: Evidence from Seasonal and Sectoral Data
+  imf_2024: ["by about 0.8 percentage points", "hotter spring and summer temperatures reduce growth in real value-added of manufacturing", "larger and more persistent than the positive effect of a warmer winter", "seasonal temperature is a better approximation of weather than annual temperature", "which could affect labor productivity"],
   // World Bank, 2026: GFDRR Annual Report 2025: Bringing Resilience to Scale
   gfdrr: [
     "GFDRR was moved to the World Bank's Infrastructure Vertical in 2025",

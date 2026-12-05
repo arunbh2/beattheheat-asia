@@ -98,6 +98,74 @@
  },
  {
   "type": "source",
+  "id": "hr2-imf-2026",
+  "title": "The Growth Effects of Natural Disasters: Evidence From A Novel Global Dataset Over 1970-2023 (IMF Working Paper 2026/106, full text)",
+  "publisher": "International Monetary Fund",
+  "year": 2026,
+  "url": "https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026106-print-pdf.pdf",
+  "kind": "Working paper",
+  "expect": [
+   "storms, floods, droughts, and heatwaves significantly reduce growth on impact",
+   "storms or heatwaves reducing growth by ~0.5pp",
+   "contemporaneous growth impact of storms and heatwaves has attenuated",
+   "would lower growth by ~1.14pp",
+   "advanced economies seem less harmed",
+   "About 68% of years see at least one heatwave",
+   "increased air-conditioning penetration",
+   "may not trigger formal emergency declarations",
+   "196 countries over the period 1970"
+  ],
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr2-imf-2026-page",
+  "title": "The Growth Effects of Natural Disasters: Evidence From A Novel Global Dataset Over 1970-2023 (publication page)",
+  "publisher": "International Monetary Fund",
+  "year": 2026,
+  "url": "https://www.imf.org/en/publications/wp/issues/2026/06/05/the-growth-effects-of-natural-disasters-evidence-from-a-novel-global-dataset-over-1970-2023-576571",
+  "kind": "Working paper",
+  "expect": [
+   "storms, floods, droughts, and heatwaves significantly reduce growth on impact",
+   "storms or heatwaves reducing growth by ~0.5pp",
+   "contemporaneous growth impact of storms and heatwaves has attenuated"
+  ],
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr2-imf-2026-doi",
+  "title": "The Growth Effects of Natural Disasters (IMF Working Paper 2026/106, DOI record)",
+  "publisher": "International Monetary Fund",
+  "year": 2026,
+  "url": "https://doi.org/10.5089/9798229049689.001",
+  "kind": "Working paper",
+  "expect": [
+   "storms, floods, droughts, and heatwaves significantly reduce growth on impact",
+   "storms or heatwaves reducing growth by ~0.5pp",
+   "contemporaneous growth impact of storms and heatwaves has attenuated"
+  ],
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr2-imf-2024",
+  "title": "Rising Temperature, Nuanced Effects: Evidence from Seasonal and Sectoral Data (IMF Working Paper 2024/202)",
+  "publisher": "International Monetary Fund",
+  "year": 2024,
+  "url": "https://imf.org/-/media/Files/Publications/WP/2024/English/wpiea2024202-print-pdf.ashx",
+  "kind": "Working paper",
+  "expect": [
+   "by about 0.8 percentage points",
+   "hotter spring and summer temperatures reduce growth in real value-added of manufacturing",
+   "larger and more persistent than the positive effect of a warmer winter",
+   "seasonal temperature is a better approximation of weather than annual temperature",
+   "which could affect labor productivity"
+  ],
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
   "id": "hr-wef-1",
   "title": "Examining the association between apparent temperature and mental health-related emergency room visits in California",
   "publisher": "World Economic Forum, 2025, endnote 1",
@@ -1094,6 +1162,805 @@
    "President Biden Announces New Actions to"
   ],
   "citation": "The White House. (2024). FACT SHEET: President Biden Announces New Actions to Protect Workers and Communities from Extreme Weather. https://www.whitehouse.gov/briefing-room/statements-releases/2024/07/02/fact-sheet-president-biden-announces-new-actions-to-protect-workers-and-communities-from-extreme-weather/.TheWorldEconomicForum,committedtoimprovingthestateoftheworld,istheInternationalOrganizationforPublic-PrivateCooperation.TheForumengagestheforemostpolitical,businessandotherleadersofsocietytoshapeglobal,regionalandindustryagendas.WorldEconomicForum91–93routedelaCapiteCH-1223Cologny/GenevaSwitzerlandTel.:+41(0)228691212Fax:+41(0)227862744contact@weforum.orgwww.weforum.org",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2026-1",
+  "title": "Estimating Macrofiscal Effects of Climate Shocks from Billions of Geospatial Weather Observations",
+  "publisher": "IMF Working Paper 2026/106, reference",
+  "year": 2025,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Estimating Macrofiscal Effects of Climate Shocks from Billions of Geospatial Weather Observations",
+   "year": 2025
+  },
+  "expect": [
+   "Estimating Macrofiscal Effects of Climate Shocks"
+  ],
+  "citation": "Akyapı, Berkay, Matthieu Bellon, and Emanuele Massetti. 2025. \"Estimating Macrofiscal Effects of Climate Shocks from Billions of Geospatial Weather Observations.\" American Economic Journal: Macroeconomics 17 (3): 114–59. B",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2026-2",
+  "title": "The Economic Impacts of Natural Disasters: A Review of Models and Empirical Studies",
+  "publisher": "IMF Working Paper 2026/106, reference",
+  "year": 2019,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "The Economic Impacts of Natural Disasters: A Review of Models and Empirical Studies",
+   "year": 2019
+  },
+  "expect": [
+   "A Review of Models and Empirical"
+  ],
+  "citation": "er Observations.\" American Economic Journal: Macroeconomics 17 (3): 114–59. Botzen, W.J., O. Deschenes, and M. Sanders. 2019. “The Economic Impacts of Natural Disasters: A Review of Models and Empirical Studies.” Review of Environmental Economics and Policy, Volume 13, Is",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2026-3",
+  "title": "Catastrophic Natural Disasters and Economic Growth",
+  "publisher": "IMF Working Paper 2026/106, reference",
+  "year": 2013,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Catastrophic Natural Disasters and Economic Growth",
+   "year": 2013
+  },
+  "expect": [
+   "Catastrophic Natural Disasters and Economic Growth"
+  ],
+  "citation": "Volume 13, Issue 2, Summer 2019, pp. 167-188. Cavallo, Eduardo, Sebastian Galiani, Ilan Noy, and Juan Pantano Martinez. 2013. “Catastrophic Natural Disasters and Economic Growth.” Review of Economics and Statistics 95(5): 1549–1561. Centor",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2026-4",
+  "title": "Drought Under Global Warming: A Review",
+  "publisher": "IMF Working Paper 2026/106, reference",
+  "year": 2011,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Drought Under Global Warming: A Review",
+   "year": 2011
+  },
+  "expect": [
+   "Drought Under Global Warming"
+  ],
+  "citation": "us Panel Approach. Cambridge Working Papers in Economics, 2617. Faculty of Economics, University of Cambridge. Dai, A., 2011. “Drought Under Global Warming: A Review.” Wiley Interdisciplinary Reviews: Climate Change, 2(1), 45–6",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2026-5",
+  "title": "Naturally Negative: The Growth Effects of Natural Disasters",
+  "publisher": "IMF Working Paper 2026/106, reference",
+  "year": 2014,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Naturally Negative: The Growth Effects of Natural Disasters",
+   "year": 2014
+  },
+  "expect": [
+   "The Growth Effects of Natural Disasters"
+  ],
+  "citation": "dataset. Journal of Geophysical Research: Atmospheres, 118(5), 2098-2118. Felbermayr, Gabriel J., & Gröschl, Jasmin K., 2014. “Naturally Negative: The Growth Effects of Natural Disasters.” Journal of Development Economics, 111(C), 92–106. Felbermay",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2026-6",
+  "title": "The Economic Impact of Weather Anomalies",
+  "publisher": "IMF Working Paper 2026/106, reference",
+  "year": 2022,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "The Economic Impact of Weather Anomalies",
+   "year": 2022
+  },
+  "expect": [
+   "The Economic Impact of Weather Anomalies"
+  ],
+  "citation": "rnal of Development Economics, 111(C), 92–106. Felbermayr, G., J. Gröschl, M. Sanders, V. Schippers, and T. Steinwachs. 2022. “The Economic Impact of Weather Anomalies.” World Development 151 (2022) 105745. Fomby, Thomas, Yuki Ik",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2026-7",
+  "title": "The Growth Aftermath of Natural Disasters",
+  "publisher": "IMF Working Paper 2026/106, reference",
+  "year": 2013,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "The Growth Aftermath of Natural Disasters",
+   "year": 2013
+  },
+  "expect": [
+   "The Growth Aftermath of Natural Disasters"
+  ],
+  "citation": "conomic Impact of Weather Anomalies.” World Development 151 (2022) 105745. Fomby, Thomas, Yuki Ikeda and Norman Loayza. 2013. “The Growth Aftermath of Natural Disasters”, Journal of Applied Econometrics, Vol. 28, No. 3 (April-May",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2026-8",
+  "title": "Estimation and Inference of Impulse Responses by Local Projections",
+  "publisher": "IMF Working Paper 2026/106, reference",
+  "year": 2005,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Estimation and Inference of Impulse Responses by Local Projections",
+   "year": 2005
+  },
+  "expect": [
+   "Estimation and Inference of Impulse Responses"
+  ],
+  "citation": "or Pre-processed Climate Indicators Weighted by Gridded Economic Activity, Scientific Data 11, 533 (2024) Jordà, Oscar. 2005. “Estimation and Inference of Impulse Responses by Local Projections.” American Economic Review 95(1): 161–182. Kahn, M. E., Mohad",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2026-9",
+  "title": "Long-term Macroeconomic Effects of Climate Change: A Cross-country Analysis",
+  "publisher": "IMF Working Paper 2026/106, reference",
+  "year": 2021,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Long-term Macroeconomic Effects of Climate Change: A Cross-country Analysis",
+   "year": 2021
+  },
+  "expect": [
+   "Long-term Macroeconomic Effects of Climate Change"
+  ],
+  "citation": "erican Economic Review 95(1): 161–182. Kahn, M. E., Mohaddes, K., Ng, R. N., Pesaran, M. H., Raissi, M., & Yang, J. C., 2021. “Long-term Macroeconomic Effects of Climate Change: A Cross-country Analysis.” Energy Economics, 104, 105624. Klomp, J., and K. Valckx. 20",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2026-10",
+  "title": "Natural Disasters and Economic Growth: A Meta-Analysis",
+  "publisher": "IMF Working Paper 2026/106, reference",
+  "year": 2014,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Natural Disasters and Economic Growth: A Meta-Analysis",
+   "year": 2014
+  },
+  "expect": [
+   "Natural Disasters and Economic Growth"
+  ],
+  "citation": "economic Effects of Climate Change: A Cross-country Analysis.” Energy Economics, 104, 105624. Klomp, J., and K. Valckx. 2014. “Natural Disasters and Economic Growth: A Meta-Analysis.” Global Environmental Change 26:183–95. Loayza, Norman V., O",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2026-11",
+  "title": "Natural Disasters and Growth: Going Beyond the Averages",
+  "publisher": "IMF Working Paper 2026/106, reference",
+  "year": 2012,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Natural Disasters and Growth: Going Beyond the Averages",
+   "year": 2012
+  },
+  "expect": [
+   "Natural Disasters and Growth"
+  ],
+  "citation": "Global Environmental Change 26:183–95. Loayza, Norman V., Olaberría, Eduardo, Rigolini, Jamele, & Christiaensen, Luc., 2012. “Natural Disasters and Growth: Going Beyond the Averages.” World Development 40(7): 1317–1336. Lian, Weicheng, Nami Ha",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2026-12",
+  "title": "Aftermath of Natural Disasters: Economic Growth, Inequality, and Poverty",
+  "publisher": "IMF Working Paper 2026/106, reference",
+  "year": 2022,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Aftermath of Natural Disasters: Economic Growth, Inequality, and Poverty",
+   "year": 2022
+  },
+  "expect": [
+   "Aftermath of Natural Disasters"
+  ],
+  "citation": "rld Development 40(7): 1317–1336. Lian, Weicheng, Nami Hagiwara, Alan Timofeev, Benjamin Carton, and Florence Jaumotte. 2022. “Aftermath of Natural Disasters: Economic Growth, Inequality, and Poverty.” IMF Working Paper No. 2022/169, International Monetary Fund",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2026-13",
+  "title": "Integrating Climate Change into Macroeconomic Analysis: A Review of Data, Models, and Scenarios",
+  "publisher": "IMF Working Paper 2026/106, reference",
+  "year": 2025,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Integrating Climate Change into Macroeconomic Analysis: A Review of Data, Models, and Scenarios",
+   "year": 2025
+  },
+  "expect": [
+   "Integrating Climate Change into Macroeconomic Analysis"
+  ],
+  "citation": "r Redistribution Mitra, P., M. Raissi, B. Versailles, S. Centorrino, M. Ivanyna, K. Kirabaeva, E. Massetti, and others. 2025. “Integrating Climate Change into Macroeconomic Analysis: A Review of Data, Models, and Scenarios.” IMF Working Paper 2025/170, International Monetary Fund, Wa",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2026-14",
+  "title": "Climate Change and Economic Activity: Evidence from US States",
+  "publisher": "IMF Working Paper 2026/106, reference",
+  "year": 2023,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Climate Change and Economic Activity: Evidence from US States",
+   "year": 2023
+  },
+  "expect": [
+   "Climate Change and Economic Activity"
+  ],
+  "citation": "ional Monetary Fund, Washington, DC. Mohaddes, Kamiar, Ryan NC Ng, M. Hashem Pesaran, Mehdi Raissi, and Jui-Chung Yang. 2023. \"Climate Change and Economic Activity: Evidence from US States.\" Oxford Open Economics 2: odac010. Mohaddes, K., & Raissi, M",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2026-15",
+  "title": "Rising Temperatures, Melting Incomes: Country-specific Macroeconomic Effects of Climate Scenarios",
+  "publisher": "IMF Working Paper 2026/106, reference",
+  "year": 2025,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Rising Temperatures, Melting Incomes: Country-specific Macroeconomic Effects of Climate Scenarios",
+   "year": 2025
+  },
+  "expect": [
+   "Country-specific Macroeconomic Effects of Climate Scenarios"
+  ],
+  "citation": "e Change and Economic Activity: Evidence from US States.\" Oxford Open Economics 2: odac010. Mohaddes, K., & Raissi, M., 2025. “Rising Temperatures, Melting Incomes: Country-specific Macroeconomic Effects of Climate Scenarios.” PLOS Climate, 4(9), e0000621. Myhre, G. et al., 2019. “Freq",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2026-16",
+  "title": "Frequency of Extreme Precipitation Increases Extensively With Event Rareness Under Global Warming",
+  "publisher": "IMF Working Paper 2026/106, reference",
+  "year": 2019,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Frequency of Extreme Precipitation Increases Extensively With Event Rareness Under Global Warming",
+   "year": 2019
+  },
+  "expect": [
+   "Frequency of Extreme Precipitation Increases Extensively"
+  ],
+  "citation": "Incomes: Country-specific Macroeconomic Effects of Climate Scenarios.” PLOS Climate, 4(9), e0000621. Myhre, G. et al., 2019. “Frequency of Extreme Precipitation Increases Extensively With Event Rareness Under Global Warming.” Scientific Reports, 9, 16063. Nguyen, Ha Minh, Alan Feng, a",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2026-17",
+  "title": "Understanding the macroeconomic effects of natural disasters",
+  "publisher": "IMF Working Paper 2026/106, reference",
+  "year": 2025,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Understanding the macroeconomic effects of natural disasters",
+   "year": 2025
+  },
+  "expect": [
+   "Understanding the macroeconomic effects of natural"
+  ],
+  "citation": "areness Under Global Warming.” Scientific Reports, 9, 16063. Nguyen, Ha Minh, Alan Feng, and Mercedes Garcia-Escribano. 2025. \"Understanding the macroeconomic effects of natural disasters.\" IMF Economic Review: 1-38. Noy, Ilan. 2009. “The Macroecono",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2026-18",
+  "title": "The Macroeconomic Consequences of Disasters",
+  "publisher": "IMF Working Paper 2026/106, reference",
+  "year": 2009,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "The Macroeconomic Consequences of Disasters",
+   "year": 2009
+  },
+  "expect": [
+   "The Macroeconomic Consequences of Disasters"
+  ],
+  "citation": "-Escribano. 2025. \"Understanding the macroeconomic effects of natural disasters.\" IMF Economic Review: 1-38. Noy, Ilan. 2009. “The Macroeconomic Consequences of Disasters.” Journal of Development Economics 88(2): 221–231 Müller, Kar",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2026-19",
+  "title": "The Global Macro Database: A New International Macroeconomic Dataset",
+  "publisher": "IMF Working Paper 2026/106, reference",
+  "year": 2025,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "The Global Macro Database: A New International Macroeconomic Dataset",
+   "year": 2025
+  },
+  "expect": [
+   "A New International Macroeconomic Dataset"
+  ],
+  "citation": "Disasters.” Journal of Development Economics 88(2): 221–231 Müller, Karsten, Chenzi Xu, Mohamed Lehbib & Ziliang Chen. 2025. “The Global Macro Database: A New International Macroeconomic Dataset”. NBER Working Paper No. 33714 Pesaran, M.H. and Smith, R.,",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2026-20",
+  "title": "On the Measurement of Heat Waves",
+  "publisher": "IMF Working Paper 2026/106, reference",
+  "year": 2013,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "On the Measurement of Heat Waves",
+   "year": 2013
+  },
+  "expect": [
+   "On the Measurement of Heat Waves"
+  ],
+  "citation": "onships From Dynamic Heterogeneous Panels. Journal of econometrics, 68(1), pp.79-113. Perkins, S.E., & Alexander, L.V., 2013. “On the Measurement of Heat Waves.” Journal of Climate, 26(13), 4500–4517. Raddatz, Claudio. 20",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2026-21",
+  "title": "Are External Shocks Responsible for the Instability of Output in Low-Income Countries?",
+  "publisher": "IMF Working Paper 2026/106, reference",
+  "year": 2007,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Are External Shocks Responsible for the Instability of Output in Low-Income Countries?",
+   "year": 2007
+  },
+  "expect": [
+   "Are External Shocks Responsible for the"
+  ],
+  "citation": ", & Alexander, L.V., 2013. “On the Measurement of Heat Waves.” Journal of Climate, 26(13), 4500–4517. Raddatz, Claudio. 2007. “Are External Shocks Responsible for the Instability of Output in Low-Income Countries?” Journal of Development Economics 84(1): 155–187. Skidmore,",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2026-22",
+  "title": "Do Natural Disasters Promote Long-Run Growth?",
+  "publisher": "IMF Working Paper 2026/106, reference",
+  "year": 2002,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Do Natural Disasters Promote Long-Run Growth?",
+   "year": 2002
+  },
+  "expect": [
+   "Do Natural Disasters Promote Long-Run Growth"
+  ],
+  "citation": "ty of Output in Low-Income Countries?” Journal of Development Economics 84(1): 155–187. Skidmore, Mark, & Toya, Hideki. 2002. “Do Natural Disasters Promote Long-Run Growth?” Economic Inquiry 40(4): 664–687. Usman, S., Fernández, G. G",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2026-24",
+  "title": "Indices for Monitoring Changes in Extremes Based on Daily Temperature and Precipitation Data",
+  "publisher": "IMF Working Paper 2026/106, reference",
+  "year": 2011,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Indices for Monitoring Changes in Extremes Based on Daily Temperature and Precipitation Data",
+   "year": 2011
+  },
+  "expect": [
+   "Indices for Monitoring Changes in Extremes"
+  ],
+  "citation": "”, WMO-No. 1142. Zhang, X., Alexander, L., Hegerl, G. C., Jones, P., Tank, A. K., Peterson, T. C., ... & Zwiers, F. W., 2011. “Indices for Monitoring Changes in Extremes Based on Daily Temperature and Precipitation Data.” Wiley Interdisciplinary Reviews: Climate Change, 2(6), 851-",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2024-1",
+  "title": "The Effects of Weather Shocks on Economic Activity: What are the Channels of Impact?",
+  "publisher": "IMF Working Paper 2024/202, reference",
+  "year": 2020,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "The Effects of Weather Shocks on Economic Activity: What are the Channels of Impact?",
+   "year": 2020
+  },
+  "expect": [
+   "The Effects of Weather Shocks on"
+  ],
+  "citation": "Acevedo, Sebastian, Mico Mrkaic, Natalija Novta, Evgenia Pugacheva and Petia Topalova. 2020. \"The Effects of Weather Shocks on Economic Activity: What are the Channels of Impact?,\" Journal of Macroeconomics, vol. 65(C). AFP. 2022. Despite D",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2024-2",
+  "title": "Estimating Macro-Fiscal Effects of Climate Shocks From Billions of Geospatial Weather Observations",
+  "publisher": "IMF Working Paper 2024/202, reference",
+  "year": 2022,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Estimating Macro-Fiscal Effects of Climate Shocks From Billions of Geospatial Weather Observations",
+   "year": 2022
+  },
+  "expect": [
+   "Estimating Macro-Fiscal Effects of Climate Shocks"
+  ],
+  "citation": "s A Taboo Election Issue In US Coal Country (Oct 12, 2022) link Akyapi, Berkay, Matthieu Bellon, and Emanuele Massetti. 2022. \"Estimating Macro-Fiscal Effects of Climate Shocks From Billions of Geospatial Weather Observations.\" IMF Working Paper 2022/156 Auffhammer, Maximilian. 2018. \"Q",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2024-3",
+  "title": "Quantifying Economic Damages from Climate Change",
+  "publisher": "IMF Working Paper 2024/202, reference",
+  "year": 2018,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Quantifying Economic Damages from Climate Change",
+   "year": 2018
+  },
+  "expect": [
+   "Quantifying Economic Damages from Climate Change"
+  ],
+  "citation": "of Climate Shocks From Billions of Geospatial Weather Observations.\" IMF Working Paper 2022/156 Auffhammer, Maximilian. 2018. \"Quantifying Economic Damages from Climate Change.\" Journal of Economic Perspectives, 32 (4): 33-52. Battey, Ni",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2024-4",
+  "title": "GDP and Temperature: Evidence on CrossCountry Response Heterogeneity",
+  "publisher": "IMF Working Paper 2024/202, reference",
+  "year": 2023,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "GDP and Temperature: Evidence on CrossCountry Response Heterogeneity",
+   "year": 2023
+  },
+  "expect": [
+   "Evidence on CrossCountry Response Heterogeneity"
+  ],
+  "citation": "nality. Journal of Experimental Botany vol 51 (452), pp 1769-1780 Berg, Kimberly A, Chadwick C Curtis, and Nelson Mark. 2023. “GDP and Temperature: Evidence on CrossCountry Response Heterogeneity.” National Bureau of Economic Research Working Paper Series N",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2024-5",
+  "title": "Adaptation to Climate Change: Evidence from US Agriculture: Dataset",
+  "publisher": "IMF Working Paper 2024/202, reference",
+  "year": 2016,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Adaptation to Climate Change: Evidence from US Agriculture: Dataset",
+   "year": 2016
+  },
+  "expect": [
+   "Adaptation to Climate Change"
+  ],
+  "citation": "Global Non-Linear Effect of Temperature on Economic Production. Nature 527, 235–239. Burke, Marshall, and Kyle Emerick. 2016. “Adaptation to Climate Change: Evidence from US Agriculture: Dataset.” American Economic Journal: Economic Policy 8(3): 106-140 Ca",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2024-6",
+  "title": "Fair weather or foul? The macroeconomic effects of El Niño",
+  "publisher": "IMF Working Paper 2024/202, reference",
+  "year": 2017,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Fair weather or foul? The macroeconomic effects of El Niño",
+   "year": 2017
+  },
+  "expect": [
+   "The macroeconomic effects of El Niño"
+  ],
+  "citation": "re: Dataset.” American Economic Journal: Economic Policy 8(3): 106-140 Cashin, Paul & Mohaddes, Kamiar & Raissi, Mehdi, 2017. \"Fair weather or foul? The macroeconomic effects of El Niño,\" Journal of International Economics, vol. 106: 37-54. Chang,",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2024-7",
+  "title": "Temperature and GDP: A Review of Climate Econometrics Analysis",
+  "publisher": "IMF Working Paper 2024/202, reference",
+  "year": 2023,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Temperature and GDP: A Review of Climate Econometrics Analysis",
+   "year": 2023
+  },
+  "expect": [
+   "A Review of Climate Econometrics Analysis"
+  ],
+  "citation": "ic effects of El Niño,\" Journal of International Economics, vol. 106: 37-54. Chang, Jun-Jie, Zhifu Mi, and Yi-Ming Wei. 2023. “Temperature and GDP: A Review of Climate Econometrics Analysis.” Structural Change and Economic Dynamics 66 (September): 383",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2024-8",
+  "title": "Temperature and growth: A panel analysis of the United States",
+  "publisher": "IMF Working Paper 2024/202, reference",
+  "year": 2019,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Temperature and growth: A panel analysis of the United States",
+   "year": 2019
+  },
+  "expect": [
+   "A panel analysis of the United"
+  ],
+  "citation": ".” Structural Change and Economic Dynamics 66 (September): 383–92. Colacito, Riccardo, Bridget Hoffmann, and Toan Phan. 2019. \"Temperature and growth: A panel analysis of the United States.\" Journal of Money, Credit and Banking 51, no. 2-3: 313-368.",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2024-9",
+  "title": "The Dynamic Effects of Weather Shocks on Agricultural Production",
+  "publisher": "IMF Working Paper 2024/202, reference",
+  "year": 2024,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "The Dynamic Effects of Weather Shocks on Agricultural Production",
+   "year": 2024
+  },
+  "expect": [
+   "The Dynamic Effects of Weather Shocks"
+  ],
+  "citation": "States.\" Journal of Money, Credit and Banking 51, no. 2-3: 313-368. Crofils, Cedric, Ewen Gallic, Gauthier Vermandell. 2024. “The Dynamic Effects of Weather Shocks on Agricultural Production,” Université Paris-Dauphine Research Paper No. 4724174. Dell,",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2024-10",
+  "title": "Temperature Shocks and Economic Growth: Evidence from the Last Half Century",
+  "publisher": "IMF Working Paper 2024/202, reference",
+  "year": 2012,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Temperature Shocks and Economic Growth: Evidence from the Last Half Century",
+   "year": 2012
+  },
+  "expect": [
+   "Evidence from the Last Half Century"
+  ],
+  "citation": "uction,” Université Paris-Dauphine Research Paper No. 4724174. Dell, Melissa, Benjamin F. Jones, and Benjamin A. Olken. 2012 “Temperature Shocks and Economic Growth: Evidence from the Last Half Century.” American Economic Journal: Macroeconomics, 4, 66–95. Dell,",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2024-11",
+  "title": "What Do We Learn from the Weather? The New Climate-Economy Literature",
+  "publisher": "IMF Working Paper 2024/202, reference",
+  "year": 2014,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "What Do We Learn from the Weather? The New Climate-Economy Literature",
+   "year": 2014
+  },
+  "expect": [
+   "What Do We Learn from the"
+  ],
+  "citation": "Century.” American Economic Journal: Macroeconomics, 4, 66–95. Dell, Melissa, Benjamin F. Jones and Benjamin A. Olken. 2014. \"What Do We Learn from the Weather? The New Climate-Economy Literature,\" Journal of Economic Literature, vol. 52(3), pages 740-798,.",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2024-12",
+  "title": "The Marginal Product of Climate",
+  "publisher": "IMF Working Paper 2024/202, reference",
+  "year": 2017,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "The Marginal Product of Climate",
+   "year": 2017
+  },
+  "expect": [
+   "The Marginal Product of Climate"
+  ],
+  "citation": "Economy Literature,\" Journal of Economic Literature, vol. 52(3), pages 740-798,. Deryugina, Tatyana and Solomon Hsiang. 2017. \"The Marginal Product of Climate,\" NBER Working Papers 26 Deschênes, Olivier, and Michael Gree",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2024-13",
+  "title": "The economic impacts of climate change: evidence from agricultural output and random fluctuations in weather",
+  "publisher": "IMF Working Paper 2024/202, reference",
+  "year": 2007,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "The economic impacts of climate change: evidence from agricultural output and random fluctuations in weather",
+   "year": 2007
+  },
+  "expect": [
+   "evidence from agricultural output and random"
+  ],
+  "citation": "mon Hsiang. 2017. \"The Marginal Product of Climate,\" NBER Working Papers 26 Deschênes, Olivier, and Michael Greenstone. 2007. \"The economic impacts of climate change: evidence from agricultural output and random fluctuations in weather.\" American Economic Review 97, No. 1: 354-385. Jordà, Òscar.",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2024-15",
+  "title": "Geography and Economic Development",
+  "publisher": "IMF Working Paper 2024/202, reference",
+  "year": 1999,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Geography and Economic Development",
+   "year": 1999
+  },
+  "expect": [
+   "Geography and Economic Development"
+  ],
+  "citation": "Projections.\" American Economic Review, 95 (1): 161-182. Gallup, John Luke, Jeffrey D. Sachs, and Andrew D. Mellinger. 1999. “Geography and Economic Development.” International Regional Science Review 22 (2): 179–232. Hatf",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2024-16",
+  "title": "Temperature extremes: Effect on plant growth and development",
+  "publisher": "IMF Working Paper 2024/202, reference",
+  "year": 2015,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Temperature extremes: Effect on plant growth and development",
+   "year": 2015
+  },
+  "expect": [
+   "Effect on plant growth and development"
+  ],
+  "citation": "hy and Economic Development.” International Regional Science Review 22 (2): 179–232. Hatfield, J. L. and Prueger, J. H. 2015. “Temperature extremes: Effect on plant growth and development,” Weather and climate extremes 10: 4–10, Henseler, Martin and",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2024-17",
+  "title": "The impact of weather on economic growth and its production factors",
+  "publisher": "IMF Working Paper 2024/202, reference",
+  "year": 2019,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "The impact of weather on economic growth and its production factors",
+   "year": 2019
+  },
+  "expect": [
+   "The impact of weather on economic"
+  ],
+  "citation": "Effect on plant growth and development,” Weather and climate extremes 10: 4–10, Henseler, Martin and Ingmar Schumacher. 2019. \"The impact of weather on economic growth and its production factors,\" Climatic Change, vol. 154(3): 417-433. Hersbach, H., Bell,",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2024-19",
+  "title": "The impact of climate conditions on economic production. Evidence from a global panel of regions",
+  "publisher": "IMF Working Paper 2024/202, reference",
+  "year": 2020,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "The impact of climate conditions on economic production. Evidence from a global panel of regions",
+   "year": 2020
+  },
+  "expect": [
+   "The impact of climate conditions on"
+  ],
+  "citation": "Climate Change: A Cross-Country Analysis,” Energy Economics, 104, pp. 105624/1–13. Kalkuhl, Matthias, and Leonie Wenz. 2020. \"The impact of climate conditions on economic production. Evidence from a global panel of regions.\" Journal of Environmental Economics and Management 103: 1023",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2024-20",
+  "title": "Weather, Climate and Total Factor Productivity",
+  "publisher": "IMF Working Paper 2024/202, reference",
+  "year": 2019,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Weather, Climate and Total Factor Productivity",
+   "year": 2019
+  },
+  "expect": [
+   "Climate and Total Factor Productivity"
+  ],
+  "citation": "l panel of regions.\" Journal of Environmental Economics and Management 103: 102360. Letta, Marco and Richard S. J. Tol, 2019. \"Weather, Climate and Total Factor Productivity,\" Environmental & Resource Economics, vol. 73(1): 283-305 Lep",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2024-21",
+  "title": "Measuring Climate Adaptation: Methods and Evidence",
+  "publisher": "IMF Working Paper 2024/202, reference",
+  "year": 2018,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Measuring Climate Adaptation: Methods and Evidence",
+   "year": 2018
+  },
+  "expect": [
+   "Measuring Climate Adaptation"
+  ],
+  "citation": "l Economic Impacts of Physical Climate Risks. IMF Working Paper No. 2023/183, Massetti, Emanuele and Robert Mendelsohn. 2018. “Measuring Climate Adaptation: Methods and Evidence.” Review of Environmental Economics and Policy, 12(2): 324-34",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2024-22",
+  "title": "The GDP-Temperature Relationship: Implications for Climate Change Damages",
+  "publisher": "IMF Working Paper 2024/202, reference",
+  "year": 2021,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "The GDP-Temperature Relationship: Implications for Climate Change Damages",
+   "year": 2021
+  },
+  "expect": [
+   "Implications for Climate Change Damages"
+  ],
+  "citation": "t weeds due to enhanced detoxification. Planta 244, 1217–1227 Newell, Richard G., Brian C. Prest, and Steven E. Sexton. 2021. “The GDP-Temperature Relationship: Implications for Climate Change Damages.” Journal of Environmental Economics and Management 108 (July",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2024-23",
+  "title": "Beyond the Annual Averages: Impact of Seasonal Temperature on Employment Growth in US Counties",
+  "publisher": "IMF Working Paper 2024/202, reference",
+  "year": 2024,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Beyond the Annual Averages: Impact of Seasonal Temperature on Employment Growth in US Counties",
+   "year": 2024
+  },
+  "expect": [
+   "Impact of Seasonal Temperature on Employment"
+  ],
+  "citation": "ip: Implications for Climate Change Damages.” Journal of Environmental Economics and Management 108 (July): Nguyen, Ha. 2024. “Beyond the Annual Averages: Impact of Seasonal Temperature on Employment Growth in US Counties” Journal of Environmental Economics and Management, vol 125",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2024-24",
+  "title": "Is Workplace Temperature a Valuable Job Amenity? Implication for Climate Change",
+  "publisher": "IMF Working Paper 2024/202, reference",
+  "year": 2023,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Is Workplace Temperature a Valuable Job Amenity? Implication for Climate Change",
+   "year": 2023
+  },
+  "expect": [
+   "Is Workplace Temperature a Valuable Job"
+  ],
+  "citation": "n Employment Growth in US Counties” Journal of Environmental Economics and Management, vol 125 Rode, Ashwin and others. 2023. “Is Workplace Temperature a Valuable Job Amenity? Implication for Climate Change,” mimeo. Sachs, Jeffrey D., and Andrew M. Warner. 1997. “Sour",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2024-25",
+  "title": "Sources of Slow Growth in African Economies",
+  "publisher": "IMF Working Paper 2024/202, reference",
+  "year": 1997,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "Sources of Slow Growth in African Economies",
+   "year": 1997
+  },
+  "expect": [
+   "Sources of Slow Growth in African"
+  ],
+  "citation": "ce Temperature a Valuable Job Amenity? Implication for Climate Change,” mimeo. Sachs, Jeffrey D., and Andrew M. Warner. 1997. “Sources of Slow Growth in African Economies.” Journal of African Economies 6 (3): 335–76 Somanathan, E.,",
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr-imf2024-27",
+  "title": "For the Poorest Countries, Climate Action is Development in Action",
+  "publisher": "IMF Working Paper 2024/202, reference",
+  "year": 2023,
+  "kind": "Peer-reviewed article or working paper",
+  "cite": {
+   "title": "For the Poorest Countries, Climate Action is Development in Action",
+   "year": 2023
+  },
+  "expect": [
+   "Climate Action is Development in Action"
+  ],
+  "citation": "d. 2007. Heat tolerance in plants: An overview. Environmental and Experimental Botany, vol 61(3) pp 199-223 World Bank. 2023. “For the Poorest Countries, Climate Action is Development in Action”, https://www.worldbank.org/en/news/feature/2023/12/02/for-t",
   "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
  }
 ]

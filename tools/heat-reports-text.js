@@ -27,7 +27,8 @@ const COOL = { slug: "cooling-investment-india", title: "Cooling India, read for
 
 // sources a line may rest on: the first that holds every term decides
 const S = { lan: ["hr-lancet-full", "hr-lancet"], abs: ["hr-lancet", "hr-lancet-full"], cool: ["hr-cooling", "hr-cooling-okr"], pr: ["hr-cooling-pr"], gf: ["hr-gfdrr"],
-  ins: ["hr2-wef-ins"], story: ["hr2-wef-story"], m26: ["hr2-mck-2026"], m20: ["hr2-mck-2020"] };
+  ins: ["hr2-wef-ins"], story: ["hr2-wef-story"], m26: ["hr2-mck-2026"], m20: ["hr2-mck-2020"],
+  imf26: ["hr2-imf-2026", "hr2-imf-2026-page", "hr2-imf-2026-doi"], imf26f: ["hr2-imf-2026"], imf24: ["hr2-imf-2024"] };
 const C = (text, terms, src) => ({ text, terms, src });
 const via = c => c.src.find(id => G.found(id, c.terms)) || "";
 const ok = c => !!via(c);
@@ -145,11 +146,13 @@ const LAN_LIMITS = [
 
 // ================= Heat as an economic risk (second set, shared the same day) =================
 const ECON = { slug: "heat-economic-risk", title: "Heat as an economic risk, read for action",
-  lede: "Four documents from the worlds of insurance, development finance and consulting read heat as a risk to jobs, budgets and insurability: a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute studies of India. What each finds, in its own frame, and where the gaps lie.",
-  desc: "Heat as an economic risk, read for action: a World Economic Forum report on insuring against extreme heat, an Asia-Pacific story with the Asian Development Bank, and two McKinsey studies of India's heat and adaptation costs, with each figure in its own frame and every endnote checked." };
+  lede: "Six documents from insurance, development finance, economics and consulting read heat as a risk to growth, jobs, budgets and insurability: a World Economic Forum report on insuring against extreme heat, two IMF working papers, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute studies of India. What each finds, in its own frame, and where the gaps lie.",
+  desc: "Heat as an economic risk, read for action: a World Economic Forum report on insuring against extreme heat, two IMF working papers on heat and growth, an Asia-Pacific story with the Asian Development Bank, and two McKinsey studies of India's heat and adaptation costs, with each figure in its own frame and every endnote checked." };
 const DOCS = { ins: { id: "hr2-wef-ins", name: "Insuring Against Extreme Heat: Navigating Risks in a Warming World", by: "World Economic Forum, with Allianz, January 2025" },
   story: { id: "hr2-wef-story", name: "Extreme heat is the next big economic risk for Asia and the Pacific. Resilience is key", by: "World Economic Forum story, written with the Asian Development Bank, June 2026" },
   m20: { id: "hr2-mck-2020", name: "Will India get too hot to work?", by: "McKinsey Global Institute, 2020" },
+  imf26: { id: "hr2-imf-2026-page", name: "The Growth Effects of Natural Disasters: Evidence From A Novel Global Dataset Over 1970-2023", by: "IMF Working Paper 2026/106, June 2026 (the authors' views, not necessarily the IMF's)" },
+  imf24: { id: "hr2-imf-2024", name: "Rising Temperature, Nuanced Effects: Evidence from Seasonal and Sectoral Data", by: "IMF Working Paper 2024/202, September 2024 (the authors' views, not necessarily the IMF's)" },
   m26: { id: "hr2-mck-2026", name: "Addressing India's climate adaptation gap", by: "McKinsey Global Institute, February 2026 (first published in Mint), drawing on its December 2025 report Advancing adaptation", also: "hr2-mgi-adapt" } };
 const ECON_WORLD = [
   C("An estimated 489,000 people die from extreme heat each year, the report says, and heat is projected to cause $2.4 trillion in productivity losses a year by 2030.", ["489,000", "$2.4 trillion in productivity losses annually by 2030"], S.ins),
@@ -161,6 +164,15 @@ const ECON_ASIA = [
   C("Women carry more during heatwaves: the story reports that 60% see an increase in unpaid work, as caregiving, water and food duties grow.", ["60% seeing an increase in unpaid labour"], S.story),
   C("Heat strains the power that cooling depends on: solar panels lose efficiency above 25°C, and the region accounts for around 62% of cooling-related emissions worldwide.", ["Solar panels lose efficiency above 25", "62% of cooling-related emissions"], S.story),
   C("The Asian Development Bank's Urban Heat and Health (HEAT) Toolkit was used in Jakarta to map heat-risk hotspots, weighing heat exposure with vulnerability, informal settlements, critical infrastructure and access to cooling and health care.", ["Urban Heat and Health (HEAT) Toolkit", "In Jakarta"], S.story),
+];
+const ECON_GROWTH = [
+  C("Across 196 countries from 1970 to 2023, storms, floods, droughts and heatwaves each reduce GDP growth in the year they strike, by roughly 0.1 to 0.2 percentage points on average, with the largest effects in emerging markets and developing economies, an IMF working paper finds.", ["storms, floods, droughts, and heatwaves significantly reduce growth on impact", "196 countries over the period 1970"], S.imf26),
+  C("Severe events cost far more: a once-in-100-year heatwave is associated with growth about 0.5 percentage points lower, and the loss is often not made up quickly.", ["storms or heatwaves reducing growth by ~0.5pp"], S.imf26),
+  C("In its estimates, a heatwave one standard deviation more intense than usual lowers growth by about 1.14 percentage points; advanced economies seem less harmed, so the effect mostly reflects more vulnerable countries.", ["would lower growth by ~1.14pp", "advanced economies seem less harmed"], S.imf26f),
+  C("Heatwaves are frequent in its data, in about 68% of country-years, and often go unrecorded in disaster databases because they may not trigger a formal emergency declaration.", ["About 68% of years see at least one heatwave", "may not trigger formal emergency declarations"], S.imf26f),
+  C("The growth hit from heatwaves on impact has eased in recent decades, which the authors link to adaptation such as wider air conditioning and shifts away from heat-exposed work; droughts have grown more damaging.", ["contemporaneous growth impact of storms and heatwaves has attenuated", "increased air-conditioning penetration"], S.imf26f),
+  C("A second IMF working paper reads temperature by season: in emerging markets and developing economies, hotter springs and summers slow growth in manufacturing and, above all, agriculture.", ["hotter spring and summer temperatures reduce growth in real value-added of manufacturing", "seasonal temperature is a better approximation of weather than annual temperature"], S.imf24),
+  C("A spring 1°C hotter lowers year-on-year agricultural growth by about 0.8 percentage points in the same season, and the harm of a hot spring is larger and lasts longer than the benefit of a warmer winter.", ["by about 0.8 percentage points", "larger and more persistent than the positive effect of a warmer winter"], S.imf24),
 ];
 const ECON_INDIA = [
   C("Without targeted adaptation, around 160-200 million people in India could face a 5 percent chance each year of a lethal heat wave as early as 2030, the 2020 study estimates.", ["160-200 million", "5 percent chance of being exposed to a lethal heat wave"], S.m20),
@@ -180,7 +192,7 @@ const ECON_INS = [
 ];
 const ECON_LINKS = [["/paying-when-heat-strikes/insurance/", "Heat insurance and financial protection"], ["/heat-economy/where-costs-land/", "Where heat's costs land"], ["/a-livable-future/", "A Livable Future, read for action"], ["/cooling-investment-india/", "Cooling India, read for action"], ["/wet-bulb-wall/", "The wet-bulb wall"], ["/rest-without-losing-income/", "Rest without losing income"]];
 const ECON_LIMITS = [
-  "These are estimates from an industry forum and a consultancy, built on their own models and scenarios; they are not peer-reviewed studies, and Common Shade has not re-run them.",
+  "These are estimates from an industry forum, a consultancy and IMF staff, built on their own models and scenarios. IMF working papers are research in progress, in their authors' views; none of these documents is a peer-reviewed study, and Common Shade has not re-run them.",
   "Figures stay in their document's frame and year, in US dollars as given; they are never added together or converted.",
   "A projection of risk is not a forecast of what will happen; the 2020 study's figures assume no targeted adaptation.",
   "Where a story reports another body's figure (the International Labour Organization, the World Meteorological Organization), the original is that body's.",
@@ -198,18 +210,18 @@ const GFDRR = [
 // ================= references as printed, each with its own check =================
 const refs = file => JSON.parse(fs.readFileSync(path.join(DIR, file), "utf8"));
 function references(which) {
-  const [file, prefix] = { lancet: ["refs-lancet.json", "hr-lan-"], cooling: ["refs-cooling.json", "hr-cool-"], wef: ["refs-wef.json", "hr-wef-"] }[which];
-  return refs(file).map(r => {
-    const id = r.reuse || prefix + r.n, s = G.get(id);
+  const [file, prefix] = { lancet: ["refs-lancet.json", "hr-lan-"], cooling: ["refs-cooling.json", "hr-cool-"], wef: ["refs-wef.json", "hr-wef-"], imf: ["refs-imf.json", ""] }[which];
+  return refs(file).map((r, i) => {
+    const id = r.reuse || (which === "imf" ? `hr-${r.paper}-${r.n}` : prefix + r.n), s = G.get(id);
     const status = !s ? "not staged" : G.passed(id) ? "checked" : (s.url ? "not confirmed" : "no link found");
-    return { n: r.n, id, title: r.title.replace(/\s*\u2014\s*/g, " - "), year: r.year, kind: r.kind, url: s && s.url, status };
+    return { n: which === "imf" ? i + 1 : r.n, id, title: r.title.replace(/\s*\u2014\s*/g, " - "), year: r.year, kind: r.kind, url: s && s.url, status };
   });
 }
 const STATUS = { checked: "Opened and checked", "not confirmed": "Not yet confirmed", "no link found": "No link found", "not staged": "Not staged" };
 
 function gate(list) { const shown = [], held = []; list.forEach(c => (ok(c) ? shown : held).push(c)); return { shown, held }; }
 const ALL_LAN = () => [...LAN_KEY, ...LAN_BODY, ...LAN_WHO, ...LAN_WORK, ...LAN_SPORT, ...LAN_CITY, ...LAN_FUTURE];
-const ALL_ECON = () => [...ECON_WORLD, ...ECON_ASIA, ...ECON_INDIA, ...ECON_INS];
+const ALL_ECON = () => [...ECON_WORLD, ...ECON_GROWTH, ...ECON_ASIA, ...ECON_INDIA, ...ECON_INS];
 const ALL_COOL = () => [...COOL_WHY, ...COOL_CHAIN, ...COOL_ICAP, ...COOL_SECTORS.flatMap(s => [...s.lines, ...s.figs]), COOL_EIGHT, COOL_LAB, COOL_PR];
 function heldBack() { return [...ALL_LAN(), ...ALL_COOL(), ...ALL_ECON(), ...GFDRR].filter(c => !ok(c)).map(c => `${c.src[0]}: ${c.terms.join(" + ")}`); }
 const strip = s => s.replace(/<[^>]+>/g, "");
@@ -233,9 +245,10 @@ function md(site = SITE) {
     "Limits:", ...COOL_LIMITS.map(t => `- ${t}`),
     `References checked (${count("cooling")}): ${rl("cooling")}`,
     "", `## ${ECON.title}`, `${site}/${ECON.slug}/`, ECON.lede,
-    ...sec("The world, as the insurance report finds:", ECON_WORLD), ...sec("Asia and the Pacific:", ECON_ASIA), ...sec("India:", ECON_INDIA), ...sec("Insurance, and what sits beside it:", ECON_INS),
+    ...sec("The world, as the insurance report finds:", ECON_WORLD), ...sec("What heat does to growth (IMF working papers):", ECON_GROWTH), ...sec("Asia and the Pacific:", ECON_ASIA), ...sec("India:", ECON_INDIA), ...sec("Insurance, and what sits beside it:", ECON_INS),
     "Limits:", ...ECON_LIMITS.map(t => `- ${t}`),
-    `Endnotes of the insurance report checked (${count("wef")}): ${rl("wef")}`].filter(Boolean).join("\n");
+    `Endnotes of the insurance report checked (${count("wef")}): ${rl("wef")}`,
+    `References of the two IMF working papers checked (${count("imf")}): ${rl("imf")}`].filter(Boolean).join("\n");
 }
 
 // a pointer on the insurance hub (/paying-when-heat-strikes/insurance/), shown only once its line passed
@@ -244,6 +257,6 @@ function hubNote(esc) {
   return `<div class="cs-note cs-note--watch" id="wef-2025"><p class="cs-note__label">Read beside this</p><p>${esc(c.text)} The World Economic Forum's 2025 report on insuring against extreme heat is read, with its limits and every endnote checked, in <a href="/${ECON.slug}/">${esc(ECON.title)}</a>.</p></div>`;
 }
 
-module.exports = { hubNote, ECON, DOCS, ECON_WORLD, ECON_ASIA, ECON_INDIA, ECON_INS, ECON_LINKS, ECON_LIMITS, ALL_ECON, SITE, LAN, COOL, S, ok, via, gate, strip, heldBack, md, references, STATUS,
+module.exports = { hubNote, ECON, DOCS, ECON_WORLD, ECON_GROWTH, ECON_ASIA, ECON_INDIA, ECON_INS, ECON_LINKS, ECON_LIMITS, ALL_ECON, SITE, LAN, COOL, S, ok, via, gate, strip, heldBack, md, references, STATUS,
   LAN_KEY, LAN_BODY, LAN_WHO, LAN_WORK, LAN_SPORT, LAN_CITY, LAN_FUTURE, LAN_READING, LAN_LIMITS,
   COOL_WHY, COOL_CHAIN, COOL_ICAP, COOL_SECTORS, COOL_EIGHT, COOL_LAB, COOL_PR, COOL_READING, COOL_LINKS, COOL_LIMITS, GFDRR, ALL_LAN, ALL_COOL };

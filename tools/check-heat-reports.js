@@ -38,10 +38,10 @@ ok(T.ok(T.ECON_INS[1]) === hub.includes(`id="wef-2025"`), "the insurance hub poi
 ok(fs.existsSync(path.join(ROOT, "data/inbox/2026-12-heat-reports-2/sources.json")) && ["hr2-wef-ins", "hr2-wef-story", "hr2-mck-2026", "hr2-mck-2020"].every(id => G.get(id)), "the second set is staged in data/inbox/2026-12-heat-reports-2/", "node research/2026-12/heat-reports/stage-2.js");
 
 // every reference listed, linked only once checked
-for (const [w, h] of [["lancet", lanH], ["cooling", coolH], ["wef", econH]]) {
-  const R = T.references(w), items = [...h.matchAll(/<li id="ref-(\d+)"[^>]*>([\s\S]*?)<\/li>/g)];
+for (const [w, h, pre] of [["lancet", lanH, "ref-"], ["cooling", coolH, "ref-"], ["wef", econH, "ref-"], ["imf", econH, "imf-ref-"]]) {
+  const R = T.references(w), items = [...h.matchAll(new RegExp(`<li id="${pre}(\\d+)"[^>]*>([\\s\\S]*?)<\\/li>`, "g"))];
   ok(items.length === R.length, `${w}: all ${R.length} printed references are listed`, BUILD);
-  const wrong = R.filter((r, i) => !items[i] || (r.status === "checked") !== items[i][2].includes(`href="${r.url}"`));
+  const wrong = R.filter((r, i) => !items[i] || (r.status === "checked") !== items[i][2].replace(/&amp;/g, "&").includes(`href="${r.url}"`));
   ok(!wrong.length, `${w}: a reference is linked exactly when its source passed (${R.filter(r => r.status === "checked").length} linked)${wrong.length ? `; wrong: ${wrong[0].id}` : ""}`, BUILD);
 }
 
