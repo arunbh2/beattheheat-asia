@@ -28,7 +28,7 @@ const COOL = { slug: "cooling-investment-india", title: "Cooling India, read for
 // sources a line may rest on: the first that holds every term decides
 const S = { lan: ["hr-lancet-full", "hr-lancet"], abs: ["hr-lancet", "hr-lancet-full"], cool: ["hr-cooling", "hr-cooling-okr"], pr: ["hr-cooling-pr"], gf: ["hr-gfdrr"],
   ins: ["hr2-wef-ins"], story: ["hr2-wef-story"], m26: ["hr2-mck-2026"], m20: ["hr2-mck-2020"],
-  imf26: ["hr2-imf-2026", "hr2-imf-2026-page", "hr2-imf-2026-doi"], imf26f: ["hr2-imf-2026"], imf24: ["hr2-imf-2024"] };
+  imf26: ["hr2-imf-2026", "hr2-imf-2026-page", "hr2-imf-2026-doi", "hr2-imf-2026-repec"], imf26f: ["hr2-imf-2026"], imf24: ["hr2-imf-2024", "hr2-imf-2024-repec"] };
 const C = (text, terms, src) => ({ text, terms, src });
 const via = c => c.src.find(id => G.found(id, c.terms)) || "";
 const ok = c => !!via(c);
@@ -85,9 +85,9 @@ const LAN_READING = [
 const COOL_WHY = [
   C("Only 8 percent of Indian households own an air conditioner, according to analysis in the India Cooling Action Plan, and a unit can cost between US$260 and US$500 in a country where two-thirds of people live on less than US$2 a day.", ["only 8 percent of Indian households own air-conditioning units", "between US$260 and US$500", "two-thirds of the population live on less"], S.cool),
   C("Up to 75 percent of India's workforce, about 380 million people, depend on work exposed to heat.", ["380 million people"], S.cool),
-  C("By 2030, India may account for 34 million of the 80 million jobs' worth of work projected to be lost worldwide to heat stress.", ["34 million of the projected 80 million global job losses"], S.cool),
+  C("By 2030, India may account for 34 million of the 80 million jobs' worth of work projected to be lost worldwide to heat stress.", ["India may account for 34 million of", "80 million global job losses"], S.cool),
   C("A study the report cites found more than 101 billion hours of heavy labour lost in India each year to heat exposure.", ["101 billion hours"], S.cool),
-  C("A study the report cites attributes nearly 740,000 excess deaths a year in India to abnormal hot and cold temperatures.", ["740,000 excess deaths"], S.cool),
+  C("A study the report cites attributes nearly 740,000 excess deaths a year in India to abnormal hot and cold temperatures.", ["nearly 740,000", "excess deaths in India annually"], S.cool),
   C("India's wet-bulb temperature during the worst heatwaves rarely, if ever, exceeds 32°C today, the report notes, while humid heat is rising.", ["rarely, if ever, exceeds 32°C"], S.cool),
 ];
 const COOL_CHAIN = [
@@ -96,7 +96,7 @@ const COOL_CHAIN = [
 ];
 const COOL_ICAP = [
   C("The India Cooling Action Plan (2019) aims to provide sustainable cooling and thermal comfort for all, including a cut in cooling demand across sectors of up to 25 percent by 2037-38.", ["by up to 25 percent by 2037-38"], S.cool),
-  C("The report puts it plainly: \"Thermal comfort is not a luxury but a human right for all.\"", ["Thermal comfort is not a luxury but a human right for all"], S.cool),
+  C("The report puts it plainly: \"Thermal comfort is not a luxury but a human right for all.\"", ["Thermal comfort is not", "a luxury but a human right for all"], S.cool),
 ];
 // the eight opportunities, by sector (each with the figures the report gives and what they are)
 const COOL_SECTORS = [
@@ -171,7 +171,7 @@ const ECON_GROWTH = [
   C("In its estimates, a heatwave one standard deviation more intense than usual lowers growth by about 1.14 percentage points; advanced economies seem less harmed, so the effect mostly reflects more vulnerable countries.", ["would lower growth by ~1.14pp", "advanced economies seem less harmed"], S.imf26f),
   C("Heatwaves are frequent in its data, in about 68% of country-years, and often go unrecorded in disaster databases because they may not trigger a formal emergency declaration.", ["About 68% of years see at least one heatwave", "may not trigger formal emergency declarations"], S.imf26f),
   C("The growth hit from heatwaves on impact has eased in recent decades, which the authors link to adaptation such as wider air conditioning and shifts away from heat-exposed work; droughts have grown more damaging.", ["contemporaneous growth impact of storms and heatwaves has attenuated", "increased air-conditioning penetration"], S.imf26f),
-  C("A second IMF working paper reads temperature by season: in emerging markets and developing economies, hotter springs and summers slow growth in manufacturing and, above all, agriculture.", ["hotter spring and summer temperatures reduce growth in real value-added of manufacturing", "seasonal temperature is a better approximation of weather than annual temperature"], S.imf24),
+  C("A second IMF working paper reads temperature by season: in emerging markets and developing economies, hotter springs and summers slow growth in manufacturing and, above all, agriculture.", ["hotter spring and summer temperatures reduce growth in real value-added of manufacturing", "most significantly, of agriculture"], S.imf24),
   C("A spring 1°C hotter lowers year-on-year agricultural growth by about 0.8 percentage points in the same season, and the harm of a hot spring is larger and lasts longer than the benefit of a warmer winter.", ["by about 0.8 percentage points", "larger and more persistent than the positive effect of a warmer winter"], S.imf24),
 ];
 const ECON_INDIA = [

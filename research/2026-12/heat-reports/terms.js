@@ -47,9 +47,9 @@ module.exports = {
     "between US$260 and US$500",
     "two-thirds of the population live on less",
     "380 million people",
-    "34 million of the projected 80 million global job losses",
+    "India may account for 34 million of", "80 million global job losses",
     "101 billion hours",
-    "740,000 excess deaths",
+    "nearly 740,000", "excess deaths in India annually",
     "only 4 percent of fresh produce",
     "US$13 billion",
     "percent of vaccines due to broken cold chains",
@@ -77,7 +77,7 @@ module.exports = {
     "31 percent from a BAU scenario by 2038",
     "to 950 million units",
     "20 terawatt hours",
-    "Thermal comfort is not a luxury but a human right for all",
+    "Thermal comfort is not", "a luxury but a human right for all",
     "Iora Ecological Solutions",
     "rarely, if ever, exceeds 32°C",
     "living laboratories",
@@ -99,7 +99,7 @@ module.exports = {
   imf_2026_abstract: ["storms, floods, droughts, and heatwaves significantly reduce growth on impact", "storms or heatwaves reducing growth by ~0.5pp", "contemporaneous growth impact of storms and heatwaves has attenuated"],
   imf_2026: ["storms, floods, droughts, and heatwaves significantly reduce growth on impact", "storms or heatwaves reducing growth by ~0.5pp", "contemporaneous growth impact of storms and heatwaves has attenuated", "would lower growth by ~1.14pp", "advanced economies seem less harmed", "About 68% of years see at least one heatwave", "increased air-conditioning penetration", "may not trigger formal emergency declarations", "196 countries over the period 1970"],
   // IMF Working Paper 2024/202 (September 2024): Rising Temperature, Nuanced Effects: Evidence from Seasonal and Sectoral Data
-  imf_2024: ["by about 0.8 percentage points", "hotter spring and summer temperatures reduce growth in real value-added of manufacturing", "larger and more persistent than the positive effect of a warmer winter", "seasonal temperature is a better approximation of weather than annual temperature", "which could affect labor productivity"],
+  imf_2024: ["by about 0.8 percentage points", "hotter spring and summer temperatures reduce growth in real value-added of manufacturing", "most significantly, of agriculture", "larger and more persistent than the positive effect of a warmer winter", "seasonal temperature is a better approximation of weather than annual temperature", "which could affect labor productivity"],
   // US National Intelligence Council, 2021: Climate Change and International Responses Increasing Challenges to US National Security Through 2040
   nie: ["growing risk of conflict over water and migration", "unilaterally test and deploy large-scale solar geoengineering", "Increasing Challenges to US National Security Through 2040"],
   // Army University Press, 2022: Climate Change and National Security: Implications for the Military

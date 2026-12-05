@@ -1,7 +1,7 @@
 ---
 title: "Rising heat across Asia and the Pacific, read for action"
 url: https://beattheheat.asia/rising-heat-rising-risk/
-updated: 2026-10-01
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
@@ -38,9 +38,9 @@ How to read these figures
 
 ## Every bibliography entry, checked one by one
 
-The report's bibliography as printed: research, United Nations and government documents, and news reports. An entry already checked for another page keeps that check. A reference is linked once its source opened and its title was found there; the rest wait for a link or a further check. 3 of 173 are checked so far.
+The report's bibliography as printed: research, United Nations and government documents, and news reports. An entry already checked for another page keeps that check. A reference is linked once its source opened and its title was found there; the rest wait for a link or a further check. 5 of 173 are checked so far.
 
-Opened and checked: 3 · Not yet confirmed: 125 · No link found: 45
+Opened and checked: 5 · Not yet confirmed: 123 · No link found: 45
 
 - Quantifying the cooling effect for urban park microclimate: An analysis of peltophorum pterocarpum species in KLCC park, Kuala Lumpur, Malaysia 2024 · No link found
 - Month of May was world’s second-warmest on record: EU scientists 2025 · Not yet confirmed
@@ -62,7 +62,7 @@ Opened and checked: 3 · Not yet confirmed: 125 · No link found: 45
 - CDC announces important advances in protecting Americans from heat 2024 · Not yet confirmed
 - Homepage 2025 · Not yet confirmed
 - EM‑DAT - The International Disaster Database 2025 · Not yet confirmed
-- Cardiorespiratory effects of heatwaves: A systematic review and meta-analysis of global epidemiological evidence 2019 · Not yet confirmed
+- [Cardiorespiratory effects of heatwaves: A systematic review and meta-analysis of global epidemiological evidence](https://doi.org/10.1016/j.envres.2019.108610) 2019 · Opened and checked
 - Marine heatwave events strengthen the intensity of tropical cyclones 2024 · No link found
 - Atmospheric Moisture Increase 2025 · Not yet confirmed
 - Global Infrastructure Resilience: Capturing the Resilience Dividend 2025 · Not yet confirmed
@@ -212,7 +212,7 @@ Opened and checked: 3 · Not yet confirmed: 125 · No link found: 45
 - State of the Climate in the South-West Pacific 2024 2025 · No link found
 - Urban heat island 2025 · Not yet confirmed
 - WHO-WMO Climate and Health Programme is strengthened 2025 · Not yet confirmed
-- Impact of heatwave on mortality under different heatwave definitions: A systematic review and meta-analysis 2016 · Not yet confirmed
+- [Impact of heatwave on mortality under different heatwave definitions: A systematic review and meta-analysis](https://doi.org/10.1016/j.envint.2016.02.007) 2016 · Opened and checked
 - Piloting Nature-based Solutions for Urban Cooling : Overview 2022 · Not yet confirmed
 - Community estimate of global glacier mass changes from 2000 to 2023 2025 · No link found
 

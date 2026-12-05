@@ -15,6 +15,67 @@ The World Bank's 2022 report on climate investment in India's cooling sector, re
 
 The report: [Climate Investment Opportunities in India's Cooling Sector (PDF)](https://documents1.worldbank.org/curated/en/099920011222212474/pdf/P15743300f4cc10380b9f6051f8e7ed1147.pdf), World Bank, November 2022 (CC BY 3.0 IGO) · [Open Knowledge Repository](https://openknowledge.worldbank.org/handle/10986/38340)
 
+## Why cooling matters, as the report finds
+
+- Only 8 percent of Indian households own an air conditioner, according to analysis in the India Cooling Action Plan, and a unit can cost between US$260 and US$500 in a country where two-thirds of people live on less than US$2 a day.
+- Up to 75 percent of India's workforce, about 380 million people, depend on work exposed to heat.
+- A study the report cites found more than 101 billion hours of heavy labour lost in India each year to heat exposure.
+- India's wet-bulb temperature during the worst heatwaves rarely, if ever, exceeds 32°C today, the report notes, while humid heat is rising.
+
+## Cold chains: food and vaccines
+
+- Only 4 percent of fresh produce in India is covered by cold chain facilities, and food losses are estimated at US$13 billion a year.
+- In 2019, India lost about 20 percent of temperature-sensitive medical products and 25 percent of vaccines to broken cold chains, losses of US$313 million a year.
+
+## The India Cooling Action Plan
+
+- The India Cooling Action Plan (2019) aims to provide sustainable cooling and thermal comfort for all, including a cut in cooling demand across sectors of up to 25 percent by 2037-38.
+
+## Eight opportunities in four sectors
+
+The report identifies eight clustered opportunities where concessional finance can help most. Each figure is a market estimate in the report's own frame, never added across sectors.
+
+### Space cooling
+
+- Thermal comfort in affordable housing: the report proposes using India's flagship housing programme, Pradhan Mantri Awas Yojna, to bring passive cooling into affordable homes, with about 10 million new homes needed each year.
+- Super-efficient cooling appliances: the stock of fans could grow from 450 million to 950 million units by 2037-38, and efficiency could save 20 terawatt hours by 2038.
+- District cooling: in India it can use 20-30 percent less power than the most efficient conventional systems, and about 60-80 percent less than an average 3-star room air conditioner.
+- Passive cooling in urban planning: measures such as cool roofs and nature-based solutions can be written into city planning frameworks.
+
+The report's figures
+
+- US$1.5 trillion: the market potential and investment opportunity in space cooling by 2040, of which about US$1.25 trillion for residential and US$228 billion for commercial green buildings.
+- Over 200 million tons of carbon dioxide equivalent a year by 2040: the emissions the report finds sustainable space cooling could avoid.
+- 45 percent of India's peak electricity demand in 2050 could come from space cooling alone, the report notes.
+
+### Cold chain and refrigeration
+
+- Closing gaps in the cold chain: the national cold chain centre found a gap of 3.27 million metric tons of storage for fresh produce in 2015.
+
+The report's figures
+
+- US$29 billion by 2038: the market potential and investment opportunity in cold chain and refrigeration, with emissions savings of 77 million tons of carbon dioxide equivalent a year by 2038.
+- 1.7 million jobs: what the agricultural cold chain alone could create, the report estimates.
+
+### Passenger transport
+
+- More efficient air conditioning in cars and buses, through standards and labelling for vehicles.
+
+The report's figures
+
+- US$8 billion: the market potential and investment opportunity in passenger transport cooling, with emissions savings of 14 million tons of carbon dioxide equivalent a year by 2038.
+
+### Refrigerants and servicing
+
+- Lower-impact refrigerants: studies the report cites estimate India's yearly refrigerant demand could fall 31 percent from business as usual by 2038.
+- Skilled servicing: jobs for air-conditioning technicians are expected to grow tenfold, from 0.2 million in 2017 to 2 million.
+
+The report proposes "living laboratories" for thermal comfort: spaces where users and researchers develop affordable, energy-efficient cooling together.
+
+The headline total
+
+The World Bank's press release for the report gives a combined figure of about US$1.6 trillion by 2040 across these sectors, with 3.7 million jobs. The report's own figures are by sector and are given above in its frame.
+
 ## A reading for households
 
 Common Shade's reading, not the report's
@@ -32,13 +93,13 @@ Read beside the low share of homes with air conditioning, the report's emphasis 
 
 ## Every reference, checked one by one
 
-The report draws on government plans, industry studies and research. A reference is linked once its source opened and its title was found there; the rest wait for a link or a further check. 2 of 125 are checked so far.
+The report draws on government plans, industry studies and research. A reference is linked once its source opened and its title was found there; the rest wait for a link or a further check. 6 of 125 are checked so far.
 
-Opened and checked: 2 · Not yet confirmed: 53 · No link found: 70
+Opened and checked: 6 · Not yet confirmed: 49 · No link found: 70
 
 - Climate risk and response: Physical hazards and socioeconomic impacts. Will India get too hot to work? McKinsey Global Institute 2020 · No link found
 - Climate Change 2021: The Physical Science Basis 2021 · Not yet confirmed
-- G20 Climate Risk Atlas 2021 · Not yet confirmed
+- [G20 Climate Risk Atlas](https://doi.org/10.25424/cmcc/g20_climaterisk) 2021 · Opened and checked
 - Spring Never Came to India This Year 2022 · No link found
 - India Cooling Action Plan 2019 · No link found
 - [Global, regional, and national burden of mortality associated with non-optimal ambient temperatures from 2000 to 2019: a three-stage modelling study](https://doi.org/10.1016/S2542-5196(21)00081-4) 2021 · Opened and checked
@@ -48,13 +109,13 @@ Opened and checked: 2 · Not yet confirmed: 53 · No link found: 70
 - Space Cooling 2022 · Not yet confirmed
 - India Cooling Action Plan Launched: Press Release by Ministry of Environment, Forest and Climate Change 2019 · Not yet confirmed
 - India Must Build 10 Million Houses A Year 2021 · Not yet confirmed
-- The Future of Cooling: Opportunities for energy-efficient air conditioning 2018 · Not yet confirmed
+- [The Future of Cooling: Opportunities for energy-efficient air conditioning](https://www.iea.org/reports/the-future-of-cooling) 2018 · Opened and checked
 - Climate Investment Opportunities in South Asia: An IFC Analysis 2017 · No link found
 - Jobs, Growth and Sustainability: A New Social Contract for India’s Recovery 2020 · No link found
 - Cabinet approves PLI Scheme to 10 key Sectors for Enhancing - India’s Manufacturing Capabilities and Enhancing Exports – Atmanirbhar Bharat 2020 · Not yet confirmed
 - District Energy in Cities Initiative: National District Cooling Potential Study for India 2021 · No link found
 - Core principles for successfully implementing and upscaling Nature-based Solutions 2019 · Not yet confirmed
-- Nature-based Solutions to address global societal challenges 2016 · Not yet confirmed
+- [Nature-based Solutions to address global societal challenges](https://doi.org/10.2305/iucn.ch.2016.13.en) 2016 · Opened and checked
 - Taking Action for Urban Nature: Business Model Catalogue, NATURVATION Guide 2019 · No link found
 - All India Cold-chain Infrastructure (Capacity Assessment of Status & Gap) 2015 · Not yet confirmed
 - Cold Chain Opportunities in India: The Perishables Sector Perspective 2018 · Not yet confirmed
@@ -66,7 +127,7 @@ Opened and checked: 2 · Not yet confirmed: 53 · No link found: 70
 - Demand Analysis for Cooling by Sector in India in 2027 2018 · No link found
 - Unnat Jyoti by Affordable LED for All n.d. · Not yet confirmed
 - Jal Jeevan Mission: 52% rural households covered, tap water mission in key phase 2022 · No link found
-- Sustainable Cooling is a Super Cool Idea for India 2020 · Not yet confirmed
+- [Sustainable Cooling is a Super Cool Idea for India](https://coolcoalition.org/sustainable-cooling-is-a-super-cool-idea-for-india/) 2020 · Opened and checked
 - Deadly heat waves projected in the densely populated agricultural regions of South Asia 2017 · Not yet confirmed
 - Building back better: How climate-friendly cooling can support a clean, resilientCOVID-19 recovery 2020 · No link found
 - India Third Biennial Update Report to The United Nations Framework Convention on Climate Change 2021 · No link found

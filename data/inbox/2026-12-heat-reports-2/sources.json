@@ -158,9 +158,41 @@
   "expect": [
    "by about 0.8 percentage points",
    "hotter spring and summer temperatures reduce growth in real value-added of manufacturing",
+   "most significantly, of agriculture",
    "larger and more persistent than the positive effect of a warmer winter",
    "seasonal temperature is a better approximation of weather than annual temperature",
    "which could affect labor productivity"
+  ],
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr2-imf-2026-repec",
+  "title": "The Growth Effects of Natural Disasters: Evidence From A Novel Global Dataset Over 1970-2023 (IMF Working Paper 2026/106, RePEc record with abstract)",
+  "publisher": "RePEc (IDEAS), record of an International Monetary Fund working paper",
+  "year": 2026,
+  "url": "https://ideas.repec.org/p/imf/imfwpa/2026-106.html",
+  "kind": "Working paper",
+  "expect": [
+   "storms, floods, droughts, and heatwaves significantly reduce growth on impact",
+   "storms or heatwaves reducing growth by ~0.5pp",
+   "contemporaneous growth impact of storms and heatwaves has attenuated",
+   "196 countries over the period 1970"
+  ],
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr2-imf-2024-repec",
+  "title": "Rising Temperature, Nuanced Effects: Evidence from Seasonal and Sectoral Data (IMF Working Paper 2024/202, RePEc record with abstract)",
+  "publisher": "RePEc (IDEAS), record of an International Monetary Fund working paper",
+  "year": 2024,
+  "url": "https://ideas.repec.org/p/imf/imfwpa/2024-202.html",
+  "kind": "Working paper",
+  "expect": [
+   "hotter spring and summer temperatures reduce growth in real value-added of manufacturing",
+   "most significantly, of agriculture",
+   "larger and more persistent than the positive effect of a warmer winter"
   ],
   "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
  },
