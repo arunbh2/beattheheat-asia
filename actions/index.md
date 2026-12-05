@@ -1,7 +1,7 @@
 ---
 title: "Actions that break the vicious cycles of extreme heat | Common Shade"
 url: https://beattheheat.asia/actions/
-updated: 2026-12-04
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 

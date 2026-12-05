@@ -16,6 +16,7 @@
   }
   if (!acts.length) return;
   var mem = load("cs-journey", { act: 0 }), current = 0;
+  function resumeLine(n) { return n >= 1 && n <= 5 ? 'Welcome back. <a href="#act-' + n + '">Continue from Act ' + n + ': ' + NAMES[n] + ' <span aria-hidden="true">↓</span></a>' : ""; }
 
   // where you are: the last act whose opening has scrolled past the middle of the screen
   function update() {
@@ -26,7 +27,7 @@
       current = n;
       links.forEach(function (l) { var j = +l.dataset.j, on = j === Math.min(n, 5); l.classList.toggle("is-on", on); l.classList.toggle("is-past", j < n); if (on) l.setAttribute("aria-current", "step"); else l.removeAttribute("aria-current"); });
       if (nav) nav.classList.toggle("is-shown", n >= 1 && n <= 5);
-      if (n > (mem.act || 0) && n <= 6) { mem = { act: n, at: Date.now() }; save("cs-journey", mem); }
+      if (n > (mem.act || 0) && n <= 6) { mem = { act: n, at: Date.now(), line: resumeLine(n) }; save("cs-journey", mem); }
     }
     if (bar) { var h = document.documentElement, f = h.scrollTop / Math.max(1, h.scrollHeight - innerHeight); bar.style.transform = "scaleX(" + Math.min(1, Math.max(0, f)).toFixed(3) + ")"; }
   }
@@ -35,15 +36,18 @@
   addEventListener("resize", update);
   update();
 
-  // welcome back: continue where you left off (only when you arrive at the top, not from a link into the map)
+  // welcome back: continue where you left off (only when you arrive at the top, not from a link into the map). The line is
+  // kept with the reader's place, so a small script in index.html can set it before the opening is drawn.
   var resume = document.querySelector("[data-resume]");
   if (resume && !location.hash && mem.act >= 1 && mem.act <= 5 && Date.now() - (mem.at || 0) < 120 * 864e5) {
-    resume.innerHTML = 'Welcome back. <a href="#act-' + mem.act + '">Continue from Act ' + mem.act + ': ' + NAMES[mem.act] + ' <span aria-hidden="true">↓</span></a>';
+    resume.innerHTML = resumeLine(mem.act);
     resume.hidden = false;
   }
 
-  // the opening line: heat right now, from the model readings the site's live ticker keeps
-  var live = document.querySelector("[data-live]"), tries = 0;
+  // the opening line: heat right now, from the model readings the site's live ticker keeps. Shown only when a reading is
+  // already in this browser as the page opens (a later page or visit), never dropped in once the reader has started, so
+  // the opening does not jump down under them.
+  var live = document.querySelector("[data-live]");
   function cities() { try { return LIVE_CITIES; } catch (e) { return []; } }
   function nameOf(id) { var c = cities().filter(function (x) { return x.id === id; })[0]; return c ? c.name : ""; }
   function opening() {
@@ -53,10 +57,9 @@
       if (best && nameOf(best)) {
         var c = d.cities[best];
         live.innerHTML = "Right now in " + nameOf(best) + " it is " + Math.round(c.t) + "°C, and it feels like " + Math.round(c.feels) + "°C. <span>Model estimate, not an official warning.</span>";
-        live.hidden = false; return;
+        live.hidden = false; save("cs-live-line", { at: d.at, html: live.innerHTML }); return;
       }
     }
-    if (++tries < 15) setTimeout(opening, 1500);
   }
   if (live) opening();
 

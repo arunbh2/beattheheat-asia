@@ -1,7 +1,7 @@
 ---
 title: "Careers in heat resilience"
 url: https://beattheheat.asia/heat-economy/money/careers/
-updated: 2026-12-01
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
@@ -27,7 +27,7 @@ Heat resilience needs people working across health, engineering, labour rights, 
 [Research Assistant (Urban Microclimate Modeling and Graph Neural Networks)](#car-nus-microclimate-ra-33562)Research position | National University of Singapore | Kent Ridge Campus, Singapore; field work in HDB precincts and test-bed sites.No | Research staff post; duration as stated in the listing. | Pay not statedNot published | No deadline published |
 [Research Engineer/Assistant (Environmental and Thermal Sensing)](#car-nus-thermal-sensing-engineer)Research position | National University of Singapore | Kent Ridge Campus, Singapore.No | As stated in the listing. | Pay not statedNot published | No deadline published |
 [Research Fellow (Urban Microclimate Modeling and Graph Neural Networks)](#car-nus-microclimate-rf)Research position | National University of Singapore | Singapore.Not stated | As stated in the listing. | Pay not statedNot published | No deadline published |
-[HGHI-Salata Burke Climate and Health Research Fellowship, 2027 to 2028 cohort](#car-hghi-burke-climate-2027)Fellowship | Harvard Global Health Institute | Harvard University; applicants need a Harvard faculty mentor whose department hosts the fellow.Not stated | Two-year fellowship. | Pay not statedNot published | 3 January 2027, 23:59 ET |
+[HGHI-Salata Burke Climate and Health Research Fellowship, 2027 to 2028 cohort](#car-hghi-burke-climate-2027)Fellowship | Harvard Global Health Institute | Harvard University; applicants need a Harvard faculty mentor whose department hosts the fellow.Not stated | Two-year fellowship. | Pay not statedNot published | 3 January 2027, 23:59 ET · 29 days left |
 [Consultant Project Architect - BE for Health](#car-selco-architect-be-health)Individual consultancy | SELCO Foundation | Not stated on the listing; it asks for regular field travel to rural and semi-urban project sites across states in India.Not stated | A consultancy; its length is not stated. | Pay not statedNot published | No deadline published |
 [Program Manager - Disaster & Climate Resilience](#car-selco-pm-disaster-climate)Job | SELCO Foundation | Bengaluru (SELCO Foundation headquarters), with regular travel to project areas in the Northeast, Maharashtra, Karnataka and Odisha.Not stated | Full-time. | Pay not statedNot published | No deadline published |
 [Director of Program](#car-nrdcin-director-program-2026)Job | NRDC India | New Delhi, India (hybrid; 30-40% domestic and international travel).Hybrid, as the listing states | Not stated. | Pay not statedNot published | 30 November 2026 (cut-off time not published) |
@@ -248,7 +248,7 @@ Status unknownVerifiedFellowshipPay not statedAdjacent to heat
 
 **Pay**: Pay not stated. Not published
 
-**Deadline**: 3 January 2027, 23:59 ETAs published: “January 3, 2027”
+**Deadline**: 3 January 2027, 23:59 ET · 29 days leftAs published: “January 3, 2027”
 
 **How it connects to heat**: Common Shade's reading.
 
