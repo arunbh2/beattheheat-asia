@@ -47,7 +47,7 @@ Every consequence of heat and every link between them, each with its evidence.
 
 ## [How sure are we, and what is still unknown?](https://beattheheat.asia/evidence-map/)
 
-Every study graded by kind, cycle by cycle, and 47 questions nobody has answered yet.
+Every study graded by kind, cycle by cycle, and 48 questions nobody has answered yet.
 
 **Read first:** [Questions nobody has answered yet](https://beattheheat.asia/evidence-map/#questions)
 

@@ -39,7 +39,7 @@ Where support could matter most, what works, and who could carry it to people.
 
 ## [What is still unknown?](https://beattheheat.asia/evidence-map/)
 
-47 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
+48 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
 
 **Read first:** [Questions nobody has answered yet](https://beattheheat.asia/evidence-map/#questions) · [Stronger evidence, little funding traced](https://beattheheat.asia/evidence-map/#stronger)
 
