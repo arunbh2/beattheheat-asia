@@ -1,0 +1,75 @@
+{
+ "_terms": {
+  "https://resource.bracjpgsph.org/assets/front/pdf/resource/policy-brief/Policy-Brief-Tackling-Heat-Exposure-in-Dhaka.pdf": {
+   "Dhaka": true,
+   "heat": true
+  },
+  "https://www.aku.edu/cete/Pages/heat.aspx": {
+   "Elrha": true,
+   "Heat Emergency Awareness and Treatment": true,
+   "Karachi": true
+  },
+  "https://ghhin.org/southeastasia": {
+   "Indonesia": true,
+   "Thailand": true,
+   "Viet": true
+  },
+  "https://www.icimod.org/initiative/about-hi-aware/": {
+   "Hindu Kush Himalaya": true,
+   "heat": true
+  },
+  "https://www.worldweatherattribution.org/climate-change-exposes-hundreds-of-millions-to-longer-and-deadlier-pre-monsoon-heat-in-south-asia/": {
+   "South Asia": true,
+   "pre-monsoon": true
+  },
+  "https://www.climatecentral.org/report/csi-india-june-2023": {
+   "Climate Shift Index": true,
+   "India": true
+  },
+  "https://mccstudy.lshtm.ac.uk/": {
+   "Multi-Country Multi-City": true,
+   "climate": true
+  },
+  "https://web.iitd.ac.in/~jay/publications/Energise23_UHIE.pdf": {
+   "heat vulnerability": true
+  },
+  "https://wri-india.org/perspectives/when-heat-and-smog-team-up-indias-hidden-summer-air-crisis": {
+   "IIT Kharagpur": false,
+   "ozone": false
+  },
+  "https://wgbis.ces.iisc.ac.in/energy/paper/Bangalore_heatisland": {
+   "heat island": false,
+   "Bangalore": false
+  },
+  "https://www.adpc.net/urbanheat": {
+   "heat": true
+  },
+  "https://www.mdpi.com/2073-4433/13/10/1658/htm": {
+   "Manila Observatory": true,
+   "heat index": true
+  },
+  "https://energy.prayaspune.org/our-work/article-and-blog/space-conditioning-focus-on-fans-and-air-coolers-for-efficiency": {
+   "fans": true,
+   "air coolers": false,
+   "Uttar Pradesh": true
+  },
+  "https://preventionweb.net/quick/92764": {
+   "extreme heat": false,
+   "public transport": false
+  }
+ },
+ "https://resource.bracjpgsph.org/assets/front/pdf/resource/policy-brief/Policy-Brief-Tackling-Heat-Exposure-in-Dhaka.pdf": "OK",
+ "https://www.aku.edu/cete/Pages/heat.aspx": "OK",
+ "https://ghhin.org/southeastasia": "REDIRECT",
+ "https://www.icimod.org/initiative/about-hi-aware/": "OK",
+ "https://www.worldweatherattribution.org/climate-change-exposes-hundreds-of-millions-to-longer-and-deadlier-pre-monsoon-heat-in-south-asia/": "OK",
+ "https://www.climatecentral.org/report/csi-india-june-2023": "OK",
+ "https://mccstudy.lshtm.ac.uk/": "BLOCKED",
+ "https://web.iitd.ac.in/~jay/publications/Energise23_UHIE.pdf": "OK",
+ "https://wri-india.org/perspectives/when-heat-and-smog-team-up-indias-hidden-summer-air-crisis": "FAIL",
+ "https://wgbis.ces.iisc.ac.in/energy/paper/Bangalore_heatisland": "FAIL",
+ "https://www.adpc.net/urbanheat": "OK",
+ "https://www.mdpi.com/2073-4433/13/10/1658/htm": "BLOCKED",
+ "https://energy.prayaspune.org/our-work/article-and-blog/space-conditioning-focus-on-fans-and-air-coolers-for-efficiency": "OK",
+ "https://preventionweb.net/quick/92764": "BLOCKED"
+}
