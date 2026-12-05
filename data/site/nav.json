@@ -33,6 +33,7 @@
      ["/market-heat/", "Heat in markets and street vending", "Stalls, porters, toilets and shade: a market plan by time of day, an intervention library and a worksheet", 2],
      ["/cotton-and-heat/", "Heat from field to factory", "Cotton from field to gin: who can stop work in the heat, and who pays for protection", 2],
      ["/plan/", "Plan a response", "A six-step workbook for a team or a workshop", 1],
+     ["/heat-risk-assessment/", "Assessing a city's heat risk", "Three levels of assessment, the questions to ask about heat, health, work and infrastructure, and the methods that answer them", 2],
      ["/worked-plans/", "Worked plans", "How places in Asia turned heat risk into a plan", 1],
      ["/el-nino-and-cities/", "El Niño and smaller cities", "What a smaller Indian city can prepare before its hot season, and how to check people got relief", 2],
      ["/resources/heat-action-plans/india/", "India heat action plan archive", "Verified plans and guidance from across India, searchable", 1],
@@ -76,6 +77,7 @@
      ["/sources/", "Sources and references", "Every source the site cites, searchable", 1],
      ["/glossary/", "Glossary", "{glossaryTerms} terms, {glossaryFilms} with a short film", 1],
      ["/approach/", "How Common Shade sees heat", "The ideas and standards behind the site", 2],
+     ["/a-livable-future/", "A Livable Future, read for action", "The World Bank's 2026 report on heat and jobs in South Asia's cities: findings, its interventions and where to start", 2],
      ["/briefs/heat-mothers-children-minds/", "Heat and the health of mothers, children and minds", "An evidence brief: known, inferred, uncertain, and five open questions", 2],
      ["/print/", "Printable one-pagers", "Briefs for officials, partners and funders", 2],
      ["/use-with-ai/", "Use with your own AI", "Evidence packs to load into the assistant or notebook tool you already use", 2],
@@ -89,6 +91,6 @@
  "names": {
   "/resources/": "Resources", "/resources/heat-action-plans/": "Heat action plans", "/resources/heat-action-plans/india/": "India",
   "/heat-economy/businesses/": "Businesses", "/heat-economy/money/": "Funders and funding", "/opportunities/": "Heat Opportunities", "/living-knowledge/": "Living Knowledge", "/heat-economy/opportunities/": "Ideas", "/heat-economy/conditions/": "Questions to ask", "/heat-economy/flows/": "Follow the money",
-  "/heat-assembly/": "The Heat Assembly", "/el-nino/": "El Niño and heat in Asia", "/understand/": "Understand heat", "/act/": "Act", "/fund/": "Fund and build", "/evidence/": "News and evidence", "/paths/": "Paths by role", "/corrections/": "Corrections", "/evidence-map/": "Evidence map", "/who-holds-it/": "Who holds it up", "/build/": "Build protection", "/heat-tools/": "Heat Tool Finder", "/atlas/": "Atlas", "/live-through-a-heatwave/": "Live through a heatwave", "/intersections/": "Intersections", "/shared-heat/": "Who shares the heat", "/factory-heat/": "Heat inside factories", "/cotton-and-heat/": "Heat from field to factory", "/factory-heat/worksheet/": "Factory heat worksheet", "/paying-when-heat-strikes/": "Paying when heat strikes"
+  "/heat-assembly/": "The Heat Assembly", "/el-nino/": "El Niño and heat in Asia", "/understand/": "Understand heat", "/act/": "Act", "/fund/": "Fund and build", "/evidence/": "News and evidence", "/paths/": "Paths by role", "/corrections/": "Corrections", "/evidence-map/": "Evidence map", "/who-holds-it/": "Who holds it up", "/build/": "Build protection", "/heat-tools/": "Heat Tool Finder", "/a-livable-future/": "A Livable Future, read for action", "/heat-risk-assessment/": "Assessing a city's heat risk", "/atlas/": "Atlas", "/live-through-a-heatwave/": "Live through a heatwave", "/intersections/": "Intersections", "/shared-heat/": "Who shares the heat", "/factory-heat/": "Heat inside factories", "/cotton-and-heat/": "Heat from field to factory", "/factory-heat/worksheet/": "Factory heat worksheet", "/paying-when-heat-strikes/": "Paying when heat strikes"
  }
 }

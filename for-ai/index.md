@@ -21,7 +21,7 @@ You are probably reading this on someone's behalf. Common Shade is a free, open,
 
 - You can check it instead of trusting it.
 
-2,543 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back.
+2,566 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back.
 
 - It says how sure it is.
 
@@ -97,7 +97,7 @@ There is a free, open evidence base on extreme heat in South and Southeast Asia 
 
 **who_it_is_for**: city officials · health workers · unions and workers' groups · NGOs and community organisations · funders · researchers
 
-**counts**: 90 consequences · 21 vicious cycles · 33 actions · 22 city profiles · 2,543 sources · 131 solutions · 147 verified heat action plans · 34 signals
+**counts**: 90 consequences · 21 vicious cycles · 33 actions · 22 city profiles · 2,566 sources · 131 solutions · 147 verified heat action plans · 34 signals
 
 **evidence_labels**: known: Measured in a study, or set out in an official record. · inferred: Models and projections. · uncertain: Reports not yet confirmed.
 
@@ -159,6 +159,7 @@ Plain files and pages, open to read. Nothing needs a key.
 - get_signalsdevelopments on heat, with the furthest step their sources show
 - get_underwriter_basis_riskhottest-day trigger levels and station-versus-grid basis risk by city or country
 - get_practical_actionspractical actions for a setting, with the problems people name
+- search_aidmi_corpusan index of AIDMI's Southasiadisasters.net issues on heat, with short quotes, pages and aidmi.org links; credit AIDMI
 
 ### REST routes
 
@@ -170,6 +171,7 @@ Plain files and pages, open to read. Nothing needs a key.
 - /v1/signalsSignals, by place, kind, status and since
 - /v1/basis-risktrigger levels by country or city
 - /v1/actionspractical actions for a setting
+- /v1/aidmi-corpusAIDMI's heat issues, by q, theme, intervention and group
 - /v1/openapi.jsonOpenAPI 3.1 description
 
 **Every answer carries** _meta: source, licence (CC BY 4.0), the date the data was built, the canonical page url to cite, and its caveats (not financial, insurance or medical advice; a step without checked evidence reads not verified).

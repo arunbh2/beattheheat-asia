@@ -2,7 +2,9 @@
 //   passed(id)  true when the staged source with that id (in any data/inbox/<batch>/sources.json) had every expected
 //               term found by verify-sources.yml (that batch's link-check.json)
 //   get(id)     the staged record { id, title, publisher, year, url, kind, expect, batch }
-// Used by tools/build-health-equity.js and its check.
+//   found(id, terms)  true when every one of these terms was found on that source's page (for a long report staged with
+//               many terms, where a claim rests on a few of them; the page must have opened)
+// Used by tools/build-health-equity.js, tools/build-wb-heat.js (found) and their checks.
 "use strict";
 const fs = require("fs"), path = require("path");
 const IN = path.join(__dirname, "..", "data", "inbox");
@@ -12,7 +14,9 @@ for (const b of fs.readdirSync(IN)) {
   const lf = path.join(IN, b, "link-check.json"), T = fs.existsSync(lf) ? (JSON.parse(fs.readFileSync(lf, "utf8"))._terms || {}) : {};
   let S; try { S = JSON.parse(fs.readFileSync(sf, "utf8")); } catch (e) { continue; }
   if (!Array.isArray(S)) continue;
-  for (const s of S) if (s && s.id && !BY[s.id]) BY[s.id] = Object.assign({ batch: b, ok: (s.expect || []).length > 0 && (s.expect || []).every(e => (T[s.url] || {})[e] === true) }, s);
+  const L = fs.existsSync(lf) ? JSON.parse(fs.readFileSync(lf, "utf8")) : {};
+  for (const s of S) if (s && s.id && !BY[s.id]) BY[s.id] = Object.assign({ batch: b, opened: /^(OK|REDIRECT)$/.test(L[s.url] || ""), terms: T[s.url] || {}, ok: (s.expect || []).length > 0 && (s.expect || []).every(e => (T[s.url] || {})[e] === true) }, s);
 }
 const passed = id => !!(BY[id] && BY[id].ok), get = id => BY[id] || null;
-module.exports = { passed, get };
+const found = (id, terms) => { const r = BY[id]; return !!(r && (r.opened || r.ok) && terms.length && terms.every(t => r.terms[t] === true)); };
+module.exports = { passed, get, found };

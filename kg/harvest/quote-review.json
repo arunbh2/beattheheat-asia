@@ -1,0 +1,45 @@
+{
+  "_about": "Quotes the ingestion script picked that read wrongly out of context. Each is set aside with its reason, and the script takes the next sentence that passes its rules. Prepared for the owner's review (December 2026); a person approves the list.",
+  "set_aside": [
+    {
+      "id": "aidmi:snet-204",
+      "starts": "They struggle, they collaborate",
+      "reason": "'They' has no referent outside the article."
+    },
+    {
+      "id": "aidmi:snet-209",
+      "starts": "This led to the world",
+      "reason": "Depends on the sentence before it, and 'world's first' is a contested superlative the site does not repeat."
+    },
+    {
+      "id": "aidmi:snet-220",
+      "starts": "We must respond by massively",
+      "reason": "Reads as a speech quoted inside the issue, so crediting it to the issue could misattribute it."
+    },
+    {
+      "id": "aidmi:snet-224",
+      "starts": "Its pioneering work on disaster",
+      "reason": "A description of AIDMI itself, not of the issue's subject."
+    },
+    {
+      "id": "aidmi:snet-132",
+      "starts": "The second involves a warning",
+      "reason": "Depends on the sentence before it."
+    },
+    {
+      "id": "aidmi:snet-228",
+      "starts": "The main message is this",
+      "reason": "Depends on studies named elsewhere in the article."
+    },
+    {
+      "id": "aidmi:snet-209",
+      "starts": "As someone involved in projects",
+      "reason": "A contributor's first-person view; crediting it to the issue as a whole would blur whose voice it is."
+    },
+    {
+      "id": "aidmi:snet-132",
+      "starts": "The session, Scaling up",
+      "reason": "Garbled capitals from the PDF, and it reports a session's conclusion second-hand."
+    }
+  ]
+}

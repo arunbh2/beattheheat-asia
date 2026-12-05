@@ -1,0 +1,144 @@
+---
+title: "Assessing a city's heat risk"
+url: https://beattheheat.asia/heat-risk-assessment/
+updated: 2026-10-01
+licence: CC BY 4.0
+---
+
+> Three levels of city heat risk assessment from a World Bank technical note (2026): the questions to ask about heat hazard, health, work and infrastructure, the methods that answer them, and where to start on Common Shade.
+
+A guide for city teams · from a World Bank technical note, March 2026
+
+# Assessing a city's heat risk
+
+A guide for city teams, from a World Bank technical note (March 2026): three levels of heat risk assessment, the questions each part of the risk raises, the methods that answer them, and where Common Shade can help a team start.
+
+The note: [Urban Heat: Assessing Risks and Identifying Interventions (PDF)](https://documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf) · What the region's agenda looks like: [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)
+
+## Three levels of assessment
+
+Which one fits depends on where a city stands, from first look to designing specific investments. Data, time, methods and who takes part differ a great deal between them.
+
+- Level 1 · A city, or several cities
+
+### Preliminary
+
+**When:** A city at an early stage of setting a policy agenda on heat.
+
+**Aim:** A baseline of the scale, severity and likelihood of harm from heat, and consensus on addressing it.
+
+- Scale, severity and likelihood of harm understood
+- Options to reduce harm identified and shortlisted
+- Key stakeholders aware and engaged
+- Groups at most risk identified
+
+The hazard assessment can be selective; participatory and consultative methods carry most weight.
+
+**Questions it answers:**
+
+- Who is affected by extreme heat, and in what settings?
+- How will the severity and likelihood of heat-related harm change in coming decades?
+- With that knowledge, which options could reduce harm cost-effectively?
+
+Start on Common Shade: [Plan a response](https://beattheheat.asia/plan/) · [Who is at risk](https://beattheheat.asia/who-is-at-risk/)
+
+- Level 2 · One city
+
+### Strategic
+
+**When:** Once initial policy consensus exists: to prepare a heat action plan and identify investments.
+
+**Aim:** A quantitative picture of present and future risk that can set goals, targets and indicators, and prioritise measures by feasibility, impact and cost-effectiveness.
+
+- Present and future heat risks understood in numbers
+- Evidence for goals, targets and indicators
+- Measures prioritised by feasibility, impact and cost-effectiveness
+
+A comprehensive hazard assessment; stronger quantitative and qualitative methods; more groups and settings covered.
+
+Start on Common Shade: [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) · [Heat futures](https://beattheheat.asia/heat-futures/)
+
+- Level 3 · A project
+
+### Detailed (project level)
+
+**When:** Further along the project cycle: to design, finance, build and evaluate specific measures.
+
+**Aim:** Information for the design of early warning and emergency response, and of urban cooling investments, with pre-feasibility and economic appraisal.
+
+- Early warning and emergency response designed
+- Urban cooling investments designed
+- Pre-feasibility studies supported
+- Economic appraisal of investments supported
+
+May include micro-climate modelling, detailed exposure and impact work for priority settings, and quantitative methods for design, appraisal and evaluation.
+
+Start on Common Shade: [City trigger records](https://beattheheat.asia/paying-when-heat-strikes/insurance/city-records/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+
+## Three ways heat does harm
+
+Heat causes harm through three channels, the note explains (health, labour productivity and infrastructure), and the methods differ for each. Risk combines the hazard with who and what is exposed to it, and how vulnerable they are. (page 11)
+
+## How cities have gone about it
+
+The note draws on cities with a strong evidence base (Singapore, Tokyo, Ahmedabad, Paris, Miami-Dade and Phoenix) and finds these traits in common.
+
+- **An action coalition.** Miami-Dade County's heat action plan was led by a Chief Heat Officer whose team consulted residents, engaged NGOs and researchers to fill gaps, and argued for heat resilience across government. (page 13)
+- **A process that repeats.** Assessment is not done once: each hot season is a chance to take stock of harm and refine the response. Ahmedabad prepared a detailed plan, then revisited and improved it in later years. (page 13)
+- **Local and central government together.** National weather services, whose networks are the basis of early warning, and health departments are essential. The note suggests subsidiarity as a guide: decide locally where possible, at a higher level where necessary. (page 13)
+- **Research partnerships.** Local universities played a key role in each city; Cooling Singapore has drawn on university researchers from many disciplines since 2017. (page 13)
+- **Results can come quickly.** France lost some 15,000 lives in the 2003 European heatwave; heat-health warnings and action protocols introduced afterwards helped reduce deaths in another intense heatwave three years later (Fouillet and others, 2006). (page 13)
+
+## Questions, methods and where to start
+
+The note's questions for each part of the risk and the methods that answer them, with a starting point on Common Shade beside each.
+
+### Heat hazard
+
+Question to ask | Methods | Start on Common Shade |
+
+How much of the year do outdoor temperatures exceed hazardous levels now? | Review of meteorological data | [Heat over time on each city page](https://beattheheat.asia/cities/)
+[The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/) |
+Have heatwaves become more frequent and intense over past decades? | Review of local weather station or climate reanalysis data | [Heat over time (NOAA stations, ERA5-Land as background)](https://beattheheat.asia/cities/)
+[City trigger records](https://beattheheat.asia/paying-when-heat-strikes/insurance/city-records/) |
+Are some parts of the city systematically hotter? | Satellite land surface temperature mapping; urban climate models; measurements on the ground; citizen science; micro-climate modelling | [Districts table on city pages](https://beattheheat.asia/cities/)
+[Heat Tool Finder](https://beattheheat.asia/heat-tools/) |
+Will heat stress become more frequent and intense in future? | Urban climate models | [Heat futures (a 0.25° grid cell, not an urban climate model)](https://beattheheat.asia/heat-futures/) |
+Are residents and workers exposed to too much heat indoors because of how buildings are made? | Indoor heat stress measurements; architectural thermal comfort modelling; urban climate models | [Cooling options](https://beattheheat.asia/cooling-options/)
+[Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/) |
+
+### Health
+
+Question to ask | Methods | Start on Common Shade |
+
+During past heatwaves, did daily deaths from all causes rise above their usual level, and how many excess deaths were there? | Review of daily all-cause mortality data | [Count every heat death](https://beattheheat.asia/actions/#countdeaths) |
+Do some residents face a higher chance of dying from heat because of risk factors the city could address? | Public health analysis: environmental epidemiology | [Who is at risk](https://beattheheat.asia/who-is-at-risk/)
+[Disability and extreme heat](https://beattheheat.asia/heat-and-disability/) |
+What added burden of death and illness can be expected in future decades? | Climate health impact assessment | [Evidence map](https://beattheheat.asia/evidence-map/) |
+
+### Work
+
+Question to ask | Methods | Start on Common Shade |
+
+Which parts of the workforce are most exposed to outdoor conditions? | Consultations, occupational health and safety surveys, focus groups with workers' organisations | [Heat from field to factory](https://beattheheat.asia/factory-heat/)
+[Heat in markets](https://beattheheat.asia/market-heat/) |
+For what share of working hours do temperatures exceed safety-at-work thresholds, now and in future? | Review of meteorological data; global or urban climate models | [Work it through (on your own figures)](https://beattheheat.asia/heat-economy/work-it-through/) |
+How much might the city's economic output fall because of heat-related productivity loss? | Economic modelling | [Where heat's costs land](https://beattheheat.asia/heat-economy/where-costs-land/) |
+
+### Infrastructure
+
+Question to ask | Methods | Start on Common Shade |
+
+How were key infrastructure assets affected in past heatwaves? | Review of infrastructure operator data; key informant interviews | [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) |
+What is the impact and likelihood of heat damage to the city's infrastructure in future? | Infrastructure risk assessment (the relevant fields of engineering) | Not covered on Common Shade yet. |
+
+Questions and methods: the note, pages 12 and 13.
+
+## Limits
+
+How to read it
+
+The note offers methods, not a standard, and describes cities as examples. Where Common Shade suggests a starting point, that is the site's own reading: its data are city-wide or modelled and do not replace a local assessment.
+
+---
+Human edition: https://beattheheat.asia/heat-risk-assessment/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

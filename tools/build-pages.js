@@ -228,7 +228,7 @@ const PEOPLE = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "peopl
   write("evidence-map", page("evidence-map", "Evidence map", `How sure we are, cycle by cycle: ${nStudies} studies graded by kind, where evidence looks stronger than the funding we traced, and ${LQ.length} questions nobody has answered yet.`,
     `${hero("News and evidence", "How sure are we?", "A map of what the evidence shows firmly, what it suggests, and what nobody has measured yet. It ranks our knowledge, never any country, city or organisation.")}
     <section class="container hub">
-      <nav class="sol-jump" aria-label="On this page"><a href="#cycles">Cycle by cycle</a> · <a href="#stronger">Stronger evidence, little funding traced</a> · <a href="#questions">Questions nobody has answered yet</a> · <a href="#living">The weekly evidence review</a> · <a href="#method">How we graded</a></nav>
+      <nav class="sol-jump" aria-label="On this page"><a href="#cycles">Cycle by cycle</a> · <a href="#stronger">Stronger evidence, little funding traced</a> · <a href="#questions">Questions nobody has answered yet</a> · <a href="#living">The weekly evidence review</a> · <a href="#aidmi">AIDMI's heat issues</a> · <a href="#method">How we graded</a></nav>
       <h2 class="hub-h" id="cycles">Cycle by cycle</h2>
       <p class="hub-p">${D.LOOPS.length} vicious cycles, ${nStudies} studies. ${nEmerging} cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.</p>
       <ul class="evm-key" aria-label="Kinds of evidence">${GRADES.map(([g, n]) => `<li><i class="evm-sq evm-sq--${g}"></i>${esc(n)}</li>`).join("")}<li><i class="evm-asia">A</i>From South or Southeast Asia</li></ul>
@@ -267,6 +267,8 @@ const PEOPLE = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "peopl
       <p class="hub-p">This map keeps growing. Each week, a harvest asks open research services for new studies on heat and health, passive cooling and heat finance in South and Southeast Asia: Europe PMC (which includes PubMed and preprints), Crossref (including SSRN, World Bank and ADB papers), arXiv, OpenAlex (including university repositories), the World Bank’s document library and WHO’s repository. Studies set in the region that report new data are queued, with their sample size, place, climate zone, effect size, unit cost and shortcomings copied from the abstract where the abstract states them.</p>
       <p class="hub-p">Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. ${LIVE.accepted.length ? `So far, ${LIVE.accepted.length} ${LIVE.accepted.length === 1 ? "study has" : "studies have"} been added this way; each is marked in its cycle above.` : "The first reviewed studies will appear in their cycles above, marked as added in the weekly review."} Studies that were queued but not added are not judged here: many are simply outside what this map covers.</p>
       <ul class="evm-live-list">${LIVE.accepted.slice(-8).reverse().map(a => `<li><b>${ok(a.study.url) ? `<a href="${esc(a.study.url)}" target="_blank" rel="noopener">${esc(a.study.title)}</a>` : esc(a.study.title)}</b> <span class="sol-note">${esc(a.study.type)} · ${esc(a.study.where)} · ${a.cycles.map(id => `<a href="#ev-${esc(id)}">${esc((D.LOOPS.find(l => l.id === id) || {}).name || id)}</a>`).join(", ")} · ${esc(a.week)}</span></li>`).join("")}</ul>
+
+      ${require("./aidmi-corpus-text.js").evidenceSection(esc)}
 
       <h2 class="hub-h" id="method">How we graded</h2>
       <ul class="hub-grid hub-grid--plain">
@@ -673,6 +675,8 @@ require("./build-live.js")({ page, write, hero, esc, V, D, ROOT });
 require("./build-heat-assembly.js")({ page, write, hero, esc, V, D, ROOT });
 require("./build-brief-health.js")({ page, write, esc, D, ROOT });
 require("./build-brief-social-security.js")({ page, write, esc, ROOT });
+// ---- The World Bank's 2026 urban heat reports, read for action, and the city assessment guide (tools/build-wb-heat.js) ----
+require("./build-wb-heat.js")({ page, write, esc, ROOT });
 require("./build-intersections.js")({ page, write, esc, V, D });
 require("./build-visibility.js")({ page, write, esc, hero, V, D });
 require("./build-el-nino.js")({ page, write, esc, hero, V });

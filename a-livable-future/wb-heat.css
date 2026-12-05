@@ -1,0 +1,7 @@
+.wbh-h3{font-family:var(--font-body);font-weight:700;font-size:var(--fs-18);line-height:1.15;text-transform:none;margin:20px 0 6px}
+.wbh .cs-card .wbh-h3{margin-top:2px}
+.wbh-fig{font-family:var(--font-body);font-weight:700;font-size:var(--fs-22);line-height:1.15;margin-bottom:6px}
+.wbh .cs-card p+p,.wbh .cs-card p+ul,.wbh .cs-card ul+p{margin-top:8px}
+.wbh .cs-card ul{padding-left:18px}
+.wbh .hub-grid{margin-top:12px}
+.wbh .br-ex li+li{margin-top:8px}

@@ -1,7 +1,7 @@
 ---
 title: "News and evidence"
 url: https://beattheheat.asia/evidence/
-updated: 2026-11-28
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
@@ -29,6 +29,7 @@ What the evidence says, how sure we are, and where every claim comes from.
 ## Also in News and evidence
 
 - [How Common Shade sees heatThe ideas and standards behind the site](https://beattheheat.asia/approach/)
+- [A Livable Future, read for actionThe World Bank's 2026 report on heat and jobs in South Asia's cities: findings, its interventions and where to start](https://beattheheat.asia/a-livable-future/)
 - [Heat and the health of mothers, children and mindsAn evidence brief: known, inferred, uncertain, and five open questions](https://beattheheat.asia/briefs/heat-mothers-children-minds/)
 - [Printable one-pagersBriefs for officials, partners and funders](https://beattheheat.asia/print/)
 - [Use with your own AIEvidence packs to load into the assistant or notebook tool you already use](https://beattheheat.asia/use-with-ai/)

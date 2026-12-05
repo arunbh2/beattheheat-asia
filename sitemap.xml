@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beattheheat.asia/</loc><lastmod>2026-12-05</lastmod><priority>1.0</priority></url>
   <url><loc>https://beattheheat.asia/a-city-under-strain/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://beattheheat.asia/a-livable-future/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://beattheheat.asia/a-night-in-the-heat/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://beattheheat.asia/a-week-in-the-heat/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://beattheheat.asia/act/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
@@ -278,6 +279,7 @@
   <url><loc>https://beattheheat.asia/heat-futures/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://beattheheat.asia/heat-health-and-equity/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://beattheheat.asia/heat-network/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://beattheheat.asia/heat-risk-assessment/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://beattheheat.asia/heat-tools/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://beattheheat.asia/heat-tools/artpark_heat_forecast/</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/heat-tools/asmc_enso/</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>

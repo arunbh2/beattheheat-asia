@@ -121,6 +121,9 @@ const actions = AS.map(s => ({
   url: `${SITE}/practical/#practical-${s.id}`
 }));
 
+// ---- AIDMI's Southasiadisasters.net heat issues: an index, credited on every record (tools/aidmi-corpus-text.js) ----
+const aidmi = require("./aidmi-corpus-text.js").apiRecords();
+
 const counts = read("data/site/counts.json");
 const git = (() => { try { return require("child_process").execSync("git log -1 --format=%cI", { cwd: ROOT }).toString().trim(); } catch { return new Date().toISOString(); } })();
 const bundle = {
@@ -128,10 +131,10 @@ const bundle = {
   counts: {
     cities: cities.length, solutions: solutions.length, cycles: cycles.length, consequences: consequences.length,
     break_points: levers.length, institutional_levers: institutions.length, haps: haps.length, signals: signals.length,
-    basis_risk_cities: basis_risk.length, action_settings: actions.length,
+    basis_risk_cities: basis_risk.length, action_settings: actions.length, aidmi_issues: aidmi.issues.length,
     site: { solutions: counts.solutions, loops: counts.loops, levers: counts.levers, hapVerified: counts.hapVerified, cities: counts.cities }
   },
-  cities, solutions, cycles, consequences, levers, institutions, links, haps, signals, signal_kinds: SG.kinds, basis_risk, basis_meta, actions
+  cities, solutions, cycles, consequences, levers, institutions, links, haps, signals, signal_kinds: SG.kinds, basis_risk, basis_meta, actions, aidmi
 };
 const OUT = path.join(ROOT, "workers/api/src/data/bundle.json");
 fs.mkdirSync(path.dirname(OUT), { recursive: true });

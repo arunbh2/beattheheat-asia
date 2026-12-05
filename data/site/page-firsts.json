@@ -2,6 +2,7 @@
  "about": "When each page in the menu first appeared: the date its page was first committed, recorded once and kept. Written by tools/page-firsts.js; do not edit by hand.",
  "first": {
   "/a-city-under-strain/": "2026-10-31",
+  "/a-livable-future/": "2026-12-05",
   "/a-night-in-the-heat/": "2026-10-31",
   "/a-week-in-the-heat/": "2026-10-24",
   "/actions/": "2026-10-23",
@@ -39,6 +40,7 @@
   "/heat-futures/": "2026-11-27",
   "/heat-health-and-equity/": "2026-11-27",
   "/heat-network/": "2026-10-23",
+  "/heat-risk-assessment/": "2026-12-05",
   "/heat-tools/": "2026-11-13",
   "/heatwaves/": "2026-10-24",
   "/home-is-also-the-workplace/": "2026-11-27",

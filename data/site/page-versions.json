@@ -13583,6 +13583,10 @@
   "hash": "d5658f8b69d51edf",
   "changed": "2026-10-31"
  },
+ "/a-livable-future/": {
+  "hash": "28380cac64ee8f6a",
+  "changed": "2026-12-05"
+ },
  "/a-night-in-the-heat/": {
   "hash": "4268392086a1313b",
   "changed": "2026-11-07"
@@ -13592,11 +13596,11 @@
   "changed": "2026-12-04"
  },
  "/act/": {
-  "hash": "9d5d3f687036c74f",
-  "changed": "2026-11-28"
+  "hash": "a1e17a0ab76ea3d9",
+  "changed": "2026-12-05"
  },
  "/actions/": {
-  "hash": "cb5ee76bfb9f5d48",
+  "hash": "9b92fd51e491f90c",
   "changed": "2026-12-05"
  },
  "/approach/": {
@@ -13820,12 +13824,12 @@
   "changed": "2026-12-02"
  },
  "/evidence-map/": {
-  "hash": "1d8e6916a0452c35",
+  "hash": "0053aaf2302c489a",
   "changed": "2026-12-05"
  },
  "/evidence/": {
-  "hash": "d2ecedfb1580cad5",
-  "changed": "2026-11-28"
+  "hash": "37338276eb7b9d1d",
+  "changed": "2026-12-05"
  },
  "/factory-heat/": {
   "hash": "6fe1691bd0ad423d",
@@ -13840,7 +13844,7 @@
   "changed": "2026-12-04"
  },
  "/for-ai/": {
-  "hash": "7d540a93832c60be",
+  "hash": "8c3dfce2a9fe92b2",
   "changed": "2026-12-05"
  },
  "/fund/": {
@@ -13852,7 +13856,7 @@
   "changed": "2026-11-29"
  },
  "/growing/": {
-  "hash": "6d5d563602bf462d",
+  "hash": "ec0369a397836295",
   "changed": "2026-12-05"
  },
  "/guide/": {
@@ -14694,6 +14698,10 @@
  "/heat-network/": {
   "hash": "46c5ff90329408b3",
   "changed": "2026-12-05"
+ },
+ "/heat-risk-assessment/": {
+  "hash": "3ca6826237ae97a3",
+  "changed": "2026-10-01"
  },
  "/heat-tools/": {
   "hash": "4fb1f5ece04a85bc",
@@ -15784,7 +15792,7 @@
   "changed": "2026-12-05"
  },
  "/signals/all/": {
-  "hash": "249a6a89316d039e",
+  "hash": "d542bba6a3b90c21",
   "changed": "2026-12-05"
  },
  "/social-protection/": {
@@ -15796,7 +15804,7 @@
   "changed": "2026-11-30"
  },
  "/sources/": {
-  "hash": "ef3ac42c37b6385f",
+  "hash": "d436e04907934595",
   "changed": "2026-12-05"
  },
  "/sources/open-data/": {

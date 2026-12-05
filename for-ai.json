@@ -37,7 +37,7 @@
     "city_profiles": 22,
     "country_snapshots": 7,
     "heatwaves": 10,
-    "sources": 2543,
+    "sources": 2566,
     "studies_graded": 153,
     "learning_questions": 48,
     "solutions": 131,
@@ -59,7 +59,7 @@
   "why_it_helps_you": [
     {
       "title": "You can check it instead of trusting it.",
-      "text": "2,543 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back."
+      "text": "2,566 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back."
     },
     {
       "title": "It says how sure it is.",
@@ -379,6 +379,10 @@
       {
         "name": "get_practical_actions",
         "what": "practical actions for a setting, with the problems people name"
+      },
+      {
+        "name": "search_aidmi_corpus",
+        "what": "an index of AIDMI's Southasiadisasters.net issues on heat, with short quotes, pages and aidmi.org links; credit AIDMI"
       }
     ],
     "rest_routes": [
@@ -413,6 +417,10 @@
       {
         "route": "/v1/actions",
         "what": "practical actions for a setting"
+      },
+      {
+        "route": "/v1/aidmi-corpus",
+        "what": "AIDMI's heat issues, by q, theme, intervention and group"
       },
       {
         "route": "/v1/openapi.json",

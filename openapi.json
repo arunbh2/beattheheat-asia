@@ -149,7 +149,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url><loc>https://beattheheat.asia/</loc><lastmod>2026-12-05</lastmod><priority>1.0</priority></url>\n  <url><loc>https://beattheheat.asia/a-city-under-strain/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>\n  <url><loc>https://beattheheat.asia/a-night-in-the-heat/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>\n  <url><loc>https://beattheheat.asia/a-week-in-the-heat/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>"
+                "example": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url><loc>https://beattheheat.asia/</loc><lastmod>2026-12-05</lastmod><priority>1.0</priority></url>\n  <url><loc>https://beattheheat.asia/a-city-under-strain/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>\n  <url><loc>https://beattheheat.asia/a-livable-future/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>\n  <url><loc>https://beattheheat.asia/a-night-in-the-heat/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>"
               }
             }
           }

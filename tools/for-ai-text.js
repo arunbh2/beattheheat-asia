@@ -70,13 +70,14 @@ const API_TOOLS = [
   ["search_indian_haps", "the India heat action plan archive, by state and words"],
   ["get_signals", "developments on heat, with the furthest step their sources show"],
   ["get_underwriter_basis_risk", "hottest-day trigger levels and station-versus-grid basis risk by city or country"],
-  ["get_practical_actions", "practical actions for a setting, with the problems people name"]
+  ["get_practical_actions", "practical actions for a setting, with the problems people name"],
+  ["search_aidmi_corpus", "an index of AIDMI's Southasiadisasters.net issues on heat, with short quotes, pages and aidmi.org links; credit AIDMI"]
 ];
 const API_ROUTES = [
   ["/v1/meta", "counts, licence, endpoints and caveats"], ["/v1/cities", "covered cities; /v1/cities/{id} for one profile"],
   ["/v1/solutions", "solutions, filtered by q, setting, evidence, cost and cycle"], ["/v1/cycles", "vicious cycles; /v1/cycles/{id} for one"],
   ["/v1/haps", "India heat action plans, by state and q"], ["/v1/signals", "Signals, by place, kind, status and since"],
-  ["/v1/basis-risk", "trigger levels by country or city"], ["/v1/actions", "practical actions for a setting"], ["/v1/openapi.json", "OpenAPI 3.1 description"]
+  ["/v1/basis-risk", "trigger levels by country or city"], ["/v1/actions", "practical actions for a setting"], ["/v1/aidmi-corpus", "AIDMI's heat issues, by q, theme, intervention and group"], ["/v1/openapi.json", "OpenAPI 3.1 description"]
 ];
 function api() {
   const a = API_STATUS, live = a.live === true && /^\d{4}-\d{2}-\d{2}$/.test(a.confirmed || "");
