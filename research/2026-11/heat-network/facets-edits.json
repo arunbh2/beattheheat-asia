@@ -622,5 +622,19 @@
   ],
   "type": "funder",
   "why": "the checked page names the Karachi project it funded"
+ },
+ "prayas": {
+  "countries": [
+   "IN"
+  ],
+  "type": "research",
+  "why": "the checked survey is from two Indian states"
+ },
+ "iitkharagpur": {
+  "countries": [
+   "IN"
+  ],
+  "type": "research",
+  "why": "the checked report places the study in India"
  }
 }

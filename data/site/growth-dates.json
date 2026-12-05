@@ -4344,6 +4344,12 @@
    "how": "meta"
   },
   {
+   "url": "https://energy.prayaspune.org/our-work/article-and-blog/space-conditioning-focus-on-fans-and-air-coolers-for-efficiency",
+   "label": "Prayas (Energy Group)",
+   "root": "institutions",
+   "org": true
+  },
+  {
    "url": "https://english.newsfirst.lk/2024/03/04/heat-advisory-issued-by-sri-lanka-s-met-dept",
    "label": "News 1st, 2024",
    "root": "experience",
@@ -4474,6 +4480,24 @@
    "date": "2025-09",
    "precision": "month",
    "how": "url"
+  },
+  {
+   "url": "https://europepmc.org/article/MED/34119011",
+   "label": "Jay et al., 2021: electric fan use for cooling during hot weather, a biophysical modelling study (The Lancet Planetary Health)",
+   "root": "practical",
+   "org": false,
+   "date": "2021",
+   "precision": "year",
+   "how": "label"
+  },
+  {
+   "url": "https://europepmc.org/article/MED/38580427",
+   "label": "Meade et al., 2024: a critical review of electric fans as a personal cooling intervention (The Lancet Planetary Health)",
+   "root": "practical",
+   "org": false,
+   "date": "2024",
+   "precision": "year",
+   "how": "label"
   },
   {
    "url": "https://events.development.asia/sites/default/files/materials/2021/11/202111-mahila-housing-trust.pdf",
@@ -11775,6 +11799,15 @@
    "how": "meta"
   },
   {
+   "url": "https://www.downtoearth.org.in/climate-change/heatwaves-may-have-driven-ozone-exposure-linked-to-26500-deaths-in-india-in-2024-finds-iit-study",
+   "label": "Down To Earth, 2026: IIT Kharagpur study of heatwaves and ozone exposure in India in 2024 (npj Clean Air)",
+   "root": "evidence",
+   "org": false,
+   "date": "2026",
+   "precision": "year",
+   "how": "label"
+  },
+  {
    "url": "https://www.downtoearth.org.in/climate-change/india-updates-disaster-list-to-include-heatwaves-and-lightning-after-finance-commission-push",
    "label": "India updates disaster list to include heatwaves and lightning after Finance Commission push",
    "root": "evidence",
@@ -16321,6 +16354,15 @@
    "date": "2024-08-09",
    "precision": "day",
    "how": "meta"
+  },
+  {
+   "url": "https://www.sydney.edu.au/news-opinion/news/2021/06/11/air-conditioning-unnecessary-in-majority-of-heatwave-conditions-.html",
+   "label": "The University of Sydney, 2021: air conditioning unnecessary in majority of heatwave conditions globally",
+   "root": "practical",
+   "org": false,
+   "date": "2021-06-11",
+   "precision": "day",
+   "how": "url"
   },
   {
    "url": "https://www.sydney.edu.au/news-opinion/news/2025/10/21/garment-factories-are-sweltering--these-simple-fixes-could-keep-.html",

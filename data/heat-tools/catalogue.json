@@ -757,6 +757,42 @@
       "review_depth": "source_page_reviewed",
       "accessed_on": "2026-11-26",
       "scope": "Common Shade's own page; not an external source."
+    },
+    {
+      "id": "re2_duct_nus",
+      "title": "Cooling Singapore 2.0: Digital Urban Climate Twin",
+      "publisher": "National University of Singapore",
+      "url": "https://fass.nus.edu.sg/srn/2024/01/08/cooling-singapore-2-0-digital-urban-climate-twin/",
+      "review_depth": "source_page_reviewed",
+      "accessed_on": "2026-12-05",
+      "scope": "Public page checked by Common Shade's source check (batch 2026-12-research-ecosystem-2); no live tool execution or independent validation."
+    },
+    {
+      "id": "re2_hvi_iitd",
+      "title": "Identifying the high urban heat vulnerability zones of a city",
+      "publisher": "IIT Delhi",
+      "url": "https://web.iitd.ac.in/~jay/publications/Energise23_UHIE.pdf",
+      "review_depth": "source_page_reviewed",
+      "accessed_on": "2026-12-05",
+      "scope": "Public page checked by Common Shade's source check (batch 2026-12-research-ecosystem-2); no live tool execution or independent validation."
+    },
+    {
+      "id": "re2_csi_cc",
+      "title": "Climate Shift Index",
+      "publisher": "Climate Central",
+      "url": "https://www.climatecentral.org/climate-shift-index",
+      "review_depth": "source_page_reviewed",
+      "accessed_on": "2026-12-05",
+      "scope": "Public page checked by Common Shade's source check (batch 2026-12-research-ecosystem-2); no live tool execution or independent validation."
+    },
+    {
+      "id": "re2_niua_ccube",
+      "title": "Climate Centre for Cities",
+      "publisher": "National Institute of Urban Affairs",
+      "url": "https://niua.in/c-cube",
+      "review_depth": "source_page_reviewed",
+      "accessed_on": "2026-12-05",
+      "scope": "Public page checked by Common Shade's source check (batch 2026-12-research-ecosystem-2); no live tool execution or independent validation."
     }
   ],
   "records": [
@@ -3912,6 +3948,443 @@
         "lead_time": "Months ahead of the hot season",
         "update_frequency": "Fixed worksheet"
       }
+    },
+    {
+      "origin": "external",
+      "id": "cooling_singapore_duct",
+      "name": "Cooling Singapore Digital Urban Climate Twin",
+      "provider": "Cooling Singapore",
+      "resource_type": "modelling_tool",
+      "decision_tags": [
+        "design_cooling",
+        "understand_future_heat",
+        "prioritise_places"
+      ],
+      "user_roles": [
+        "city",
+        "designer",
+        "researcher"
+      ],
+      "summary": "A digital twin of Singapore's urban climate, for testing how design choices change urban heat.",
+      "inputs": [
+        "Not documented on the provider's page in a form a reader can supply."
+      ],
+      "outputs": [
+        "Scenario comparisons of urban heat for Singapore (as described)."
+      ],
+      "geography": {
+        "country_codes": [
+          "SG"
+        ],
+        "scope": "country_specific",
+        "asia_applicability": "explicit_geographic_coverage",
+        "local_validation_countries": [],
+        "spatial_scale": "Singapore, city scale"
+      },
+      "time_horizons": [
+        "design_scenario"
+      ],
+      "heat_metrics": [
+        "provider_defined"
+      ],
+      "method_summary": "Provider description only; the model chain and its validation are described in the provider's research outputs, not reviewed here.",
+      "limitations": [
+        "Built for Singapore; using it elsewhere would need new data and new models.",
+        "Public access for outside users was not found.",
+        "A scenario result is a model output, not a measured change."
+      ],
+      "src": [
+        "re2_duct_nus"
+      ],
+      "url": "https://fass.nus.edu.sg/srn/2024/01/08/cooling-singapore-2-0-digital-urban-climate-twin/",
+      "next": "/cooling-options/",
+      "unknown": [
+        "access.mode",
+        "access.licence",
+        "inputs"
+      ],
+      "follow": [
+        "Find a public access route or user guide.",
+        "Look for published validation against measurements."
+      ],
+      "access": {
+        "mode": "unknown",
+        "registration_required": null,
+        "price_amount": null,
+        "currency": null,
+        "licence": null,
+        "licence_status": "not_verified",
+        "rehosting_allowed": null
+      },
+      "technical": {
+        "api_status": "not_checked",
+        "api_docs_url": null,
+        "integration_mode": "link_out",
+        "live_execution_tested": false
+      },
+      "evidence": {
+        "review_depth": "source_page_reviewed",
+        "reviewed_on": "2026-12-05",
+        "local_validation_status": "not_assessed",
+        "source_ids": [
+          "re2_duct_nus"
+        ],
+        "classification_basis": "Provider description plus editorial categorisation; not independent certification."
+      },
+      "publication": {
+        "status": "provisional_listing",
+        "featured": false,
+        "maintenance_status": "not_verified",
+        "next_review_due": "2027-03-05"
+      },
+      "links": {
+        "primary_url": "https://fass.nus.edu.sg/srn/2024/01/08/cooling-singapore-2-0-digital-urban-climate-twin/",
+        "common_shade_next_step": "/cooling-options/"
+      },
+      "field_provenance": {
+        "provider_facts_source_ids": [
+          "re2_duct_nus"
+        ],
+        "editorial_fields": [
+          "decision_tags",
+          "user_roles",
+          "limitations",
+          "links.common_shade_next_step"
+        ],
+        "unknown_fields": [
+          "access.mode",
+          "access.licence",
+          "inputs"
+        ]
+      },
+      "follow_up_checks": [
+        "Find a public access route or user guide.",
+        "Look for published validation against measurements."
+      ]
+    },
+    {
+      "origin": "external",
+      "id": "iitd_heat_vulnerability_zones",
+      "name": "Urban heat vulnerability zoning method",
+      "provider": "IIT Delhi researchers",
+      "resource_type": "assessment",
+      "decision_tags": [
+        "prioritise_places",
+        "analyse_exposure",
+        "check_inclusion"
+      ],
+      "user_roles": [
+        "city",
+        "researcher"
+      ],
+      "summary": "A published method for finding a city's most heat-vulnerable zones.",
+      "inputs": [
+        "As set out in the paper; a reader would need comparable local data."
+      ],
+      "outputs": [
+        "A map of heat vulnerability zones for the city studied (as described)."
+      ],
+      "geography": {
+        "country_codes": [
+          "IN"
+        ],
+        "scope": "country_specific",
+        "asia_applicability": "requires_contextual_adaptation",
+        "local_validation_countries": [],
+        "spatial_scale": "One Indian city, zone level"
+      },
+      "time_horizons": [
+        "historical"
+      ],
+      "heat_metrics": [
+        "composite_risk"
+      ],
+      "method_summary": "A conference paper describing an index-based method; the indicators and weights are the authors' choices.",
+      "limitations": [
+        "A method in a paper, not a ready tool; applying it needs local data and skills.",
+        "Index weights are a choice and change which zones come first.",
+        "Not independently validated against health outcomes in the paper read."
+      ],
+      "src": [
+        "re2_hvi_iitd"
+      ],
+      "url": "https://web.iitd.ac.in/~jay/publications/Energise23_UHIE.pdf",
+      "next": "/plan/",
+      "unknown": [
+        "access.licence"
+      ],
+      "access": {
+        "mode": "public_read",
+        "registration_required": null,
+        "price_amount": null,
+        "currency": null,
+        "licence": null,
+        "licence_status": "not_verified",
+        "rehosting_allowed": null
+      },
+      "follow": [
+        "Check whether the method has been applied by a city.",
+        "Look for a peer-reviewed version."
+      ],
+      "technical": {
+        "api_status": "not_checked",
+        "api_docs_url": null,
+        "integration_mode": "link_out",
+        "live_execution_tested": false
+      },
+      "evidence": {
+        "review_depth": "source_page_reviewed",
+        "reviewed_on": "2026-12-05",
+        "local_validation_status": "not_assessed",
+        "source_ids": [
+          "re2_hvi_iitd"
+        ],
+        "classification_basis": "Provider description plus editorial categorisation; not independent certification."
+      },
+      "publication": {
+        "status": "provisional_listing",
+        "featured": false,
+        "maintenance_status": "not_verified",
+        "next_review_due": "2027-03-05"
+      },
+      "links": {
+        "primary_url": "https://web.iitd.ac.in/~jay/publications/Energise23_UHIE.pdf",
+        "common_shade_next_step": "/plan/"
+      },
+      "field_provenance": {
+        "provider_facts_source_ids": [
+          "re2_hvi_iitd"
+        ],
+        "editorial_fields": [
+          "decision_tags",
+          "user_roles",
+          "limitations",
+          "links.common_shade_next_step"
+        ],
+        "unknown_fields": [
+          "access.licence"
+        ]
+      },
+      "follow_up_checks": [
+        "Check whether the method has been applied by a city.",
+        "Look for a peer-reviewed version."
+      ]
+    },
+    {
+      "origin": "external",
+      "id": "climate_shift_index",
+      "name": "Climate Shift Index",
+      "provider": "Climate Central",
+      "resource_type": "data_portal",
+      "decision_tags": [
+        "understand_future_heat",
+        "check_warnings"
+      ],
+      "user_roles": [
+        "researcher",
+        "ngo",
+        "city"
+      ],
+      "summary": "A daily estimate of how much climate change made local temperatures more likely, with reports on heat in India and elsewhere.",
+      "inputs": [
+        "None; the provider publishes the index."
+      ],
+      "outputs": [
+        "Daily index values and maps; event reports (as described)."
+      ],
+      "geography": {
+        "country_codes": [],
+        "scope": "global",
+        "asia_applicability": "editorial_relevance_not_local_validation",
+        "local_validation_countries": [],
+        "spatial_scale": "Global maps; city and country reports"
+      },
+      "time_horizons": [
+        "operational",
+        "historical"
+      ],
+      "heat_metrics": [
+        "air_temperature"
+      ],
+      "method_summary": "An attribution index published by the provider; its method notes are on the provider's site and were not reviewed here.",
+      "limitations": [
+        "Says how much more likely a temperature was, not how dangerous it was for people.",
+        "Not a warning: warnings stay with national weather services.",
+        "An attribution estimate carries model uncertainty."
+      ],
+      "src": [
+        "re2_csi_cc"
+      ],
+      "url": "https://www.climatecentral.org/climate-shift-index",
+      "next": "/how-heat-became-visible/",
+      "unknown": [
+        "access.licence"
+      ],
+      "access": {
+        "mode": "public_read",
+        "registration_required": null,
+        "price_amount": null,
+        "currency": null,
+        "licence": null,
+        "licence_status": "not_verified",
+        "rehosting_allowed": null
+      },
+      "follow": [
+        "Read and summarise the published method notes.",
+        "Check the licence for reuse of maps."
+      ],
+      "technical": {
+        "api_status": "not_checked",
+        "api_docs_url": null,
+        "integration_mode": "link_out",
+        "live_execution_tested": false
+      },
+      "evidence": {
+        "review_depth": "source_page_reviewed",
+        "reviewed_on": "2026-12-05",
+        "local_validation_status": "not_assessed",
+        "source_ids": [
+          "re2_csi_cc"
+        ],
+        "classification_basis": "Provider description plus editorial categorisation; not independent certification."
+      },
+      "publication": {
+        "status": "provisional_listing",
+        "featured": false,
+        "maintenance_status": "not_verified",
+        "next_review_due": "2027-03-05"
+      },
+      "links": {
+        "primary_url": "https://www.climatecentral.org/climate-shift-index",
+        "common_shade_next_step": "/how-heat-became-visible/"
+      },
+      "field_provenance": {
+        "provider_facts_source_ids": [
+          "re2_csi_cc"
+        ],
+        "editorial_fields": [
+          "decision_tags",
+          "user_roles",
+          "limitations",
+          "links.common_shade_next_step"
+        ],
+        "unknown_fields": [
+          "access.licence"
+        ]
+      },
+      "follow_up_checks": [
+        "Read and summarise the published method notes.",
+        "Check the licence for reuse of maps."
+      ]
+    },
+    {
+      "origin": "external",
+      "id": "niua_heat_resilient_cities_framework",
+      "name": "Heat Resilient Cities Framework (NIUA Climate Centre for Cities)",
+      "provider": "National Institute of Urban Affairs",
+      "resource_type": "guidance",
+      "decision_tags": [
+        "plan_response",
+        "design_cooling"
+      ],
+      "user_roles": [
+        "city"
+      ],
+      "summary": "A framework for Indian cities planning their response to heat.",
+      "inputs": [
+        "Not documented on the page checked."
+      ],
+      "outputs": [
+        "Guidance for city heat planning (as described)."
+      ],
+      "geography": {
+        "country_codes": [
+          "IN"
+        ],
+        "scope": "country_specific",
+        "asia_applicability": "explicit_geographic_coverage",
+        "local_validation_countries": [],
+        "spatial_scale": "Indian cities"
+      },
+      "time_horizons": [
+        "planning"
+      ],
+      "heat_metrics": [
+        "not_applicable"
+      ],
+      "method_summary": "Provider description only; the framework document itself was not reviewed here.",
+      "limitations": [
+        "Only the provider's page naming the framework was checked; the document was not read.",
+        "How cities have used it was not found."
+      ],
+      "src": [
+        "re2_niua_ccube"
+      ],
+      "url": "https://niua.in/c-cube",
+      "next": "/resources/heat-action-plans/india/",
+      "unknown": [
+        "access.mode",
+        "access.licence",
+        "inputs"
+      ],
+      "follow": [
+        "Find and read the framework document.",
+        "Look for cities that report using it."
+      ],
+      "access": {
+        "mode": "unknown",
+        "registration_required": null,
+        "price_amount": null,
+        "currency": null,
+        "licence": null,
+        "licence_status": "not_verified",
+        "rehosting_allowed": null
+      },
+      "technical": {
+        "api_status": "not_checked",
+        "api_docs_url": null,
+        "integration_mode": "link_out",
+        "live_execution_tested": false
+      },
+      "evidence": {
+        "review_depth": "source_page_reviewed",
+        "reviewed_on": "2026-12-05",
+        "local_validation_status": "not_assessed",
+        "source_ids": [
+          "re2_niua_ccube"
+        ],
+        "classification_basis": "Provider description plus editorial categorisation; not independent certification."
+      },
+      "publication": {
+        "status": "provisional_listing",
+        "featured": false,
+        "maintenance_status": "not_verified",
+        "next_review_due": "2027-03-05"
+      },
+      "links": {
+        "primary_url": "https://niua.in/c-cube",
+        "common_shade_next_step": "/resources/heat-action-plans/india/"
+      },
+      "field_provenance": {
+        "provider_facts_source_ids": [
+          "re2_niua_ccube"
+        ],
+        "editorial_fields": [
+          "decision_tags",
+          "user_roles",
+          "limitations",
+          "links.common_shade_next_step"
+        ],
+        "unknown_fields": [
+          "access.mode",
+          "access.licence",
+          "inputs"
+        ]
+      },
+      "follow_up_checks": [
+        "Find and read the framework document.",
+        "Look for cities that report using it."
+      ]
     }
   ],
   "maintenance": {

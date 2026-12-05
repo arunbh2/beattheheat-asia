@@ -13596,7 +13596,7 @@
   "changed": "2026-11-28"
  },
  "/actions/": {
-  "hash": "46d81d7f4cf082a3",
+  "hash": "cb5ee76bfb9f5d48",
   "changed": "2026-12-05"
  },
  "/approach/": {
@@ -13820,8 +13820,8 @@
   "changed": "2026-12-02"
  },
  "/evidence-map/": {
-  "hash": "4796a735d091bddf",
-  "changed": "2026-12-04"
+  "hash": "f83dd14837787318",
+  "changed": "2026-12-05"
  },
  "/evidence/": {
   "hash": "d2ecedfb1580cad5",
@@ -13840,11 +13840,11 @@
   "changed": "2026-12-04"
  },
  "/for-ai/": {
-  "hash": "d2a02e1e75ae58d3",
+  "hash": "25b8786dab7c7fb6",
   "changed": "2026-12-05"
  },
  "/fund/": {
-  "hash": "c6958162aabcd855",
+  "hash": "afd0b56713d6d474",
   "changed": "2026-12-05"
  },
  "/glossary/": {
@@ -13852,7 +13852,7 @@
   "changed": "2026-11-29"
  },
  "/growing/": {
-  "hash": "04c278e62b323878",
+  "hash": "287ac234d8105ec3",
   "changed": "2026-12-05"
  },
  "/guide/": {
@@ -14656,7 +14656,7 @@
   "changed": "2026-12-05"
  },
  "/heat-economy/money/": {
-  "hash": "c361ff3918123656",
+  "hash": "fceefdce35caa5d3",
   "changed": "2026-12-05"
  },
  "/heat-economy/money/careers/": {
@@ -14684,20 +14684,20 @@
   "changed": "2026-12-05"
  },
  "/heat-futures/": {
-  "hash": "065abd2dbfa0aa19",
-  "changed": "2026-11-30"
+  "hash": "3a24bca3626e1bb8",
+  "changed": "2026-12-05"
  },
  "/heat-health-and-equity/": {
   "hash": "9e3e09147c6a7bc4",
   "changed": "2026-11-30"
  },
  "/heat-network/": {
-  "hash": "fd75665f15416dbf",
+  "hash": "46c5ff90329408b3",
   "changed": "2026-12-05"
  },
  "/heat-tools/": {
-  "hash": "f31c4175f95cf6f5",
-  "changed": "2026-11-28"
+  "hash": "4fb1f5ece04a85bc",
+  "changed": "2026-12-05"
  },
  "/heat-tools/artpark_heat_forecast/": {
   "hash": "8d46263f038fb21c",
@@ -14734,6 +14734,14 @@
  "/heat-tools/chirts_era5/": {
   "hash": "b36a7adc080c4166",
   "changed": "2026-11-17"
+ },
+ "/heat-tools/climate_shift_index/": {
+  "hash": "19735904f6b392a9",
+  "changed": "2026-12-05"
+ },
+ "/heat-tools/cooling_singapore_duct/": {
+  "hash": "5e30484cc396f4cd",
+  "changed": "2026-12-05"
  },
  "/heat-tools/cs_build/": {
   "hash": "ea02ee431a18510c",
@@ -14779,6 +14787,10 @@
   "hash": "2bf1f99674371345",
   "changed": "2026-11-28"
  },
+ "/heat-tools/iitd_heat_vulnerability_zones/": {
+  "hash": "bc920db62c1b74ff",
+  "changed": "2026-12-05"
+ },
  "/heat-tools/imd/": {
   "hash": "62b829a131994446",
   "changed": "2026-11-26"
@@ -14794,6 +14806,10 @@
  "/heat-tools/niosh/": {
   "hash": "b513fd4643bda32e",
   "changed": "2026-10-01"
+ },
+ "/heat-tools/niua_heat_resilient_cities_framework/": {
+  "hash": "6360191f8956f4ac",
+  "changed": "2026-12-05"
  },
  "/heat-tools/noaa_enso/": {
   "hash": "9b4ea35c52d9f23f",
@@ -15328,7 +15344,7 @@
   "changed": "2026-11-26"
  },
  "/opportunities/": {
-  "hash": "dec3708e7214c5ac",
+  "hash": "25045f60356d4b87",
   "changed": "2026-12-05"
  },
  "/opportunities/car-clasp-associate-india/": {
@@ -15404,7 +15420,7 @@
   "changed": "2026-12-05"
  },
  "/opportunities/coverage/": {
-  "hash": "418d251e222a9e44",
+  "hash": "c9981456ac29d871",
   "changed": "2026-12-05"
  },
  "/opportunities/opp-apcrda-district-cooling-seed-road-2026/": {
@@ -15488,7 +15504,7 @@
   "changed": "2026-10-01"
  },
  "/paths/funder/": {
-  "hash": "6b182c0aa72fc4f7",
+  "hash": "4aecc10fdf940458",
   "changed": "2026-12-05"
  },
  "/paths/health/": {
@@ -15500,8 +15516,8 @@
   "changed": "2026-10-31"
  },
  "/paths/research/": {
-  "hash": "3ad69b7a305db37c",
-  "changed": "2026-11-30"
+  "hash": "4547f29f0c4ede21",
+  "changed": "2026-12-05"
  },
  "/paying-for-protection/": {
   "hash": "573fd916653fc2d7",
@@ -15764,11 +15780,11 @@
   "changed": "2026-11-19"
  },
  "/signals/": {
-  "hash": "b12c219393c8d58c",
+  "hash": "fd2277c9fd0a8033",
   "changed": "2026-12-05"
  },
  "/signals/all/": {
-  "hash": "aa68a521f7a1658e",
+  "hash": "249a6a89316d039e",
   "changed": "2026-12-05"
  },
  "/social-protection/": {
@@ -15780,7 +15796,7 @@
   "changed": "2026-11-30"
  },
  "/sources/": {
-  "hash": "8f2d171e922cca67",
+  "hash": "4a1bd6e32bb43170",
   "changed": "2026-12-05"
  },
  "/sources/open-data/": {
@@ -15788,8 +15804,8 @@
   "changed": "2026-12-04"
  },
  "/the-web/": {
-  "hash": "368ba1e55ebaeb72",
-  "changed": "2026-11-30"
+  "hash": "394cbe4bade14cb1",
+  "changed": "2026-12-05"
  },
  "/together/": {
   "hash": "75f693b786ade955",

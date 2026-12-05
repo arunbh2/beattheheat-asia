@@ -5984,6 +5984,38 @@
    "feed": null,
    "funder_id": null,
    "notes": ""
+  },
+  {
+   "id": "prayas",
+   "name": "Prayas (Energy Group)",
+   "aliases": [],
+   "domain": "energy.prayaspune.org",
+   "domain_source": "network record's own link",
+   "domain_confirmed": false,
+   "careers": null,
+   "procurement": null,
+   "grants": null,
+   "research": null,
+   "ats": null,
+   "feed": null,
+   "funder_id": null,
+   "notes": ""
+  },
+  {
+   "id": "iitkharagpur",
+   "name": "Indian Institute of Technology Kharagpur",
+   "aliases": [],
+   "domain": null,
+   "domain_source": "network record links to a third-party page; no domain yet",
+   "domain_confirmed": false,
+   "careers": null,
+   "procurement": null,
+   "grants": null,
+   "research": null,
+   "ats": null,
+   "feed": null,
+   "funder_id": null,
+   "notes": ""
   }
  ]
 }

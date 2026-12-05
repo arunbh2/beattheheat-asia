@@ -1,15 +1,15 @@
 ---
 title: "Evidence map"
 url: https://beattheheat.asia/evidence-map/
-updated: 2026-12-04
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
-> How sure we are, cycle by cycle: 153 studies graded by kind, where evidence looks stronger than the funding we traced, and 46 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 153 studies graded by kind, where evidence looks stronger than the funding we traced, and 47 questions nobody has answered yet.
 
 What is still unknown?
 
-46 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
+47 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
 
 **Read first:** [Questions nobody has answered yet](#questions) · [Stronger evidence, little funding traced](#stronger)
 
@@ -19,7 +19,7 @@ What is still unknown?
 
 How sure are we, and what is still unknown?
 
-Every study graded by kind, cycle by cycle, and 46 questions nobody has answered yet.
+Every study graded by kind, cycle by cycle, and 47 questions nobody has answered yet.
 
 **Read first:** [Questions nobody has answered yet](#questions)
 
@@ -1357,6 +1357,18 @@ Opened 30 November 2026. [How the commons is growing](https://beattheheat.asia/g
 **What could answer it (our suggestion)**: Add the Washington Group short questions to one district's heat-illness surveillance and compare who is counted before and after.
 
 **Scale**: Illustrative: one or two districts, one season
+
+- The reactive-spending loop · Uncertain
+
+### Have heat action plans beyond Ahmedabad changed how many people fall ill or die in hot weather?
+
+Opened 5 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+
+**What we have**: An evaluation of Ahmedabad's first heat action plan found fewer all-cause deaths on hot days after it began. A 2025 study of eight Indian cities' plans found heat framed mainly as a short disaster event, a framing its authors see as a barrier to plans that answer local conditions; no comparable health evaluation was found for those cities. [The studies](#ev-reactive)
+
+**What could answer it (our suggestion)**: Compare deaths and hospital visits on hot days before and after a plan in several cities, with similar cities that have no plan yet.
+
+**Scale**: Illustrative: three to five cities, five summers of records
 
 - The reactive-spending loop · Uncertain
 

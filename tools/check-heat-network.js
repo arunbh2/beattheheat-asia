@@ -3,7 +3,7 @@
 "use strict";
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), N = require("../heat-network/network-core.js");
-let bad = 0; const ok = m => console.log("  ok  ", m), no = m => { bad++; console.log("  FAIL", m); };
+let bad = 0, html4; const ok = m => console.log("  ok  ", m), no = m => { bad++; console.log("  FAIL", m); };
 const J = f => JSON.parse(fs.readFileSync(path.join(ROOT, f), "utf8"));
 const ORGS = J("data/core/ORGANISATIONS.json"), F = J("data/core/ORG_FACETS.json"), SIDE = J("data/core/ORG_SIDE.json"), LEVERS = new Set(J("data/core/LEVERS.json").map(v => v.id));
 const FIX = "Run node research/2026-11/heat-network/apply.js (reviewed corrections go in facets-edits.json beside it).";
@@ -35,7 +35,7 @@ const FIX = "Run node research/2026-11/heat-network/apply.js (reviewed correctio
   badUrl.length ? no(`links that are not https addresses: ${badUrl.join(", ")}`) : ok("every link is an https address");
   // known pairs are listed for the site owner's decision (research/2026-11/heat-network/BUILD_BRIEF.md, section 7); a new one fails
   const KNOWN = new Set(["ahmedabad|ahmedabadmunicipalcorpor", "htparekh|htparekhfoundation", "icicilombard|icicilombardgeneralinsur", "imd|indiameteorologicaldepar", "komida|komida2", "pagasa|pagasa2", "cept|ceptuniversity", "smu|singaporemanagementunive", "brac|bracuniversityjamespgran", "iclei|icleilocalgovernmentsfor", "ghhin|ghhinsea", "heatwatch|heatwatchfoundation", "helpage|helpageindia", "homenet|homenetsouthasia", "coolcoalition|unenvironmentprogramme",
-    "atecf|ateenterprises" /* two different bodies with a shared name */].map(p => p.split("|").sort().join("|")));
+    "iitdelhi|iitkharagpur" /* two different institutes */, "atecf|ateenterprises" /* two different bodies with a shared name */].map(p => p.split("|").sort().join("|")));
   const key = n => N.norm(n).replace(/\b(the|of|and|for|with|india|philippines|indonesia|limited|ltd)\b/g, " ").replace(/\s+/g, " ").trim().split(" ").slice(0, 3).join(" "), seen = {}, twins = [];
   ORGS.forEach(o => { const k = key(o.name); if (seen[k] && !KNOWN.has([seen[k], o.id].sort().join("|"))) twins.push(`${seen[k]} and ${o.id}`); else seen[k] = seen[k] || o.id; });
   twins.length ? no(`organisations that may be listed twice: ${twins.join("; ")}. Merge them (with the owner's yes) or add the pair to KNOWN in this check.`) : ok("no new pair of organisations shares a name");
@@ -43,9 +43,9 @@ const FIX = "Run node research/2026-11/heat-network/apply.js (reviewed correctio
 // 3. the page: every organisation is a row with the data the filters read, and reads the same without the script
 {
   const html = fs.readFileSync(path.join(ROOT, "heat-network/index.html"), "utf8");
-  const rows = [...html.matchAll(/<li class="hn-card" id="org-([^"]+)" data-c="([^"]*)" data-s="([^"]*)" data-p="([^"]*)" data-t="([^"]*)" data-l="([^"]*)">/g)];
+  const rows = [...html.matchAll(/<li class="hn-card" id="org-([^"]+)" data-c="([^"]*)" data-s="([^"]*)" data-p="([^"]*)" data-t="([^"]*)" data-l="([^"]*)" data-f="([^"]*)">/g)];
   rows.length === ORGS.length ? ok(`the page lists all ${ORGS.length} organisations as rows`) : no(`the page has ${rows.length} rows for ${ORGS.length} organisations. Run node tools/build-static.js.`);
-  const off = rows.filter(r => { const f = F[r[1]]; return !f || r[2] !== f.countries.join(" ") || r[3] !== f.scale || r[4] !== SIDE[r[1]] || r[5] !== f.type; }).map(r => r[1]);
+  const off = rows.filter(r => { const f = F[r[1]]; return !f || r[2] !== f.countries.join(" ") || r[3] !== f.scale || r[4] !== SIDE[r[1]] || r[5] !== f.type || r[7] !== N.focusOf(ORGS.find(o => o.id === r[1]).name + " " + ORGS.find(o => o.id === r[1]).does).join(" "); }).map(r => r[1]);
   off.length ? no(`rows whose filter data differs from the data files: ${off.slice(0, 8).join(", ")}. Run node tools/build-static.js.`) : ok("every row carries the place, part and kind from the data");
   /<form id="hn-form"[^>]* hidden>/.test(html) ? ok("the filter form stays hidden until the script is ready, so no dead controls show without it") : no("the filter form is not hidden by default (tools/build-heat-network.js)");
   ["global", "asia", "research", "ground", "cooling", "finance", "lending", "funders"].every(id => html.includes(`<h2 id="${id}">`)) ? ok("the eight group anchors still land") : no("a group anchor (#global, #asia ...) is missing from the page");
@@ -56,7 +56,7 @@ const FIX = "Run node research/2026-11/heat-network/apply.js (reviewed correctio
 }
 // 4. the filter rules, on the real data
 {
-  const R = ORGS.map(o => { const f = F[o.id]; return { c: f.countries, s: f.scale, p: SIDE[o.id], t: f.type, l: o.levers || [], h: N.norm(o.name + " " + o.does) }; });
+  const R = ORGS.map(o => { const f = F[o.id]; return { c: f.countries, s: f.scale, p: SIDE[o.id], t: f.type, l: o.levers || [], f: N.focusOf(o.name + " " + o.does), h: N.norm(o.name + " " + o.does) }; });
   const S = o => Object.assign(N.emptyState(), o), eq = (a, b, m) => a === b ? ok(m) : no(`${m}: expected ${b}, got ${a}`);
   eq(N.count(R, S({})), ORGS.length, "no filter shows every organisation");
   eq(N.count(R, S({ country: "BD" })), ORGS.filter(o => F[o.id].countries.includes("BD")).length, "a country shows only listings that name it");
@@ -64,7 +64,11 @@ const FIX = "Run node research/2026-11/heat-network/apply.js (reviewed correctio
   eq(N.count(R, S({ country: "BD", wide: true })), ORGS.filter(o => F[o.id].countries.includes("BD")).length + wide, "asking for regional and global bodies adds exactly those");
   eq(N.count(R, S({ country: "BD", part: "demand", type: "weather" })), ORGS.filter(o => F[o.id].countries.includes("BD") && SIDE[o.id] === "demand" && F[o.id].type === "weather").length, "filters narrow together (AND)");
   eq(N.count(R, S({ country: "MM" })), ORGS.filter(o => F[o.id].countries.includes("MM")).length, "a country with nothing listed gives an empty result, not a loosened one");
-  const round = S({ country: "IN", action: "heatrules", part: "supply", type: "ngo", q: "heat workers", wide: true });
+  eq(N.count(R, S({ focus: "health" })), R.filter(r => r.f.includes("health")).length, "a focus shows only listings whose own words carry it");
+  N.FOCUS.every(f => R.some(r => r.f.includes(f[0]))) ? ok("every focus matches at least one listing") : no("a focus in network-core.js FOCUS matches no listing; correct its keywords");
+  html4 = fs.readFileSync(path.join(ROOT, "heat-network/index.html"), "utf8");
+  html4.includes(N.FOCUS_NOTE) && fs.readFileSync(path.join(ROOT, "llms-full.txt"), "utf8").includes(N.FOCUS_NOTE) ? ok("the focus is labelled an editorial reading on the page and in llms-full.txt") : no("the focus note (network-core.js FOCUS_NOTE) is missing from the page or llms-full.txt. Run node tools/build-static.js.");
+  const round = S({ country: "IN", action: "heatrules", part: "supply", type: "ngo", focus: "work", q: "heat workers", wide: true });
   JSON.stringify(N.parseState(N.toQuery(round))) === JSON.stringify(round) ? ok("a filter state survives a trip through the address") : no("a filter state changes when written to the address and read back (network-core.js parseState, toQuery)");
   const junk = N.parseState("?country=XX&part=boss&type=<script>&action=../x&wide=1");
   JSON.stringify(junk) === JSON.stringify(N.emptyState()) ? ok("unknown values in an address are dropped") : no("an address with unknown values is not reduced to the empty state");

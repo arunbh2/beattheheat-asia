@@ -12,7 +12,7 @@ const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), N = require("../heat-network/network-core.js");
 const TEXT = {
   inclusion: "Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.",
-  how: "Choose a place, an action, a part played or a kind of organisation to narrow the list. A place is where the listed work is, as each listing describes it; it is not where an organisation has its office. The list shows what this site has found so far, so a short list for a place describes this list, not that place.",
+  how: "Choose a place, an action, a part played, a kind of organisation or a focus of the work to narrow the list. A place is where the listed work is, as each listing describes it; it is not where an organisation has its office. The list shows what this site has found so far, so a short list for a place describes this list, not that place.",
   linkNote: d => `Every link was opened by an automated check on ${d}. A listing says so where its link did not answer, where the site turned the check away, or where the link opens only a homepage.`
 };
 const DATE = d => { const [y, m, dd] = d.split("-").map(Number); return `${dd} ${["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][m - 1]} ${y}`; };
@@ -39,6 +39,7 @@ function body({ D, esc, ext, V }) {
     <label class="hn-field">Action <select name="action"><option value="">Any action</option>${usedLevers.map(v => opt(v.id, v.title)).join("")}</select></label>
     <label class="hn-field">Part played <select name="part"><option value="">Any part</option>${D.ORG_SIDES.map(x => opt(x.id, x.name)).join("")}</select></label>
     <label class="hn-field">Kind of organisation <select name="type"><option value="">Any kind</option>${usedTypes.map(t => opt(t[0], t[1])).join("")}</select></label>
+    <label class="hn-field">Focus of the work <select name="focus" aria-describedby="hn-focus-note"><option value="">Any focus</option>${N.FOCUS.map(f => opt(f[0], f[1])).join("")}</select></label>
     <label class="hn-field hn-field--q">Search names and descriptions <input type="search" name="q" maxlength="80" autocomplete="off" enterkeyhint="search"></label>
     <button type="button" class="hn-btn" id="hn-clear">Clear filters</button>
   </form>
@@ -49,10 +50,12 @@ function body({ D, esc, ext, V }) {
   ${form}
   <details class="hn-read"><summary>How to read a listing</summary>
     <p>${esc(sidesIntro)}</p>
-    <p>${esc(TEXT.linkNote(lastCheck(F)))}</p></details>
+    <p>${esc(TEXT.linkNote(lastCheck(F)))}</p>
+    <p id="hn-focus-note">${esc(N.FOCUS_NOTE)}</p></details>
   <p class="meta"><a href="/heat-network/heat-network.csv" download>Download the whole list as a spreadsheet (CSV)</a>. Something missing or out of date? <a href="/join/">Tell us</a> or see <a href="/corrections/">corrections</a>.</p>
   <div id="hn-list">`;
-  const m = [sidesIntro, TEXT.how, TEXT.linkNote(lastCheck(F))];
+  const m = [sidesIntro, TEXT.how, TEXT.linkNote(lastCheck(F)), N.FOCUS_NOTE];
+  const fo = o => N.focusOf(o.name + " " + o.does);
   // open listings on /opportunities/ (tools/build-opportunities.js), counted per organisation; a listing is not a partnership
   const OPEN = {}; { const OH = require("../opportunities/hub-core.js"), now = new Date().toISOString().slice(0, 10);
     require("./build-opportunities.js").items().filter(it => it.network_id && !OH.isArchived(it, now)).forEach(it => { OPEN[it.network_id] = (OPEN[it.network_id] || 0) + 1; }); }
@@ -61,18 +64,18 @@ function body({ D, esc, ext, V }) {
     h += `<section class="hn-group"><h2 id="${r.id}">${esc(r.name)}</h2><ul class="hn-cards">${os.map(o => {
       const f = F[o.id], side = sideOf(o.id), acts = (o.levers || []).filter(l => lever[l]);
       const tag = linkTag(f);
-      return `<li class="hn-card" id="org-${esc(o.id)}" data-c="${f.countries.join(" ")}" data-s="${f.scale}" data-p="${esc(side.id || "")}" data-t="${f.type}" data-l="${acts.join(" ")}">${ext(o.url, o.name)} <span class="meta">(${esc(side.name || "")})</span>: ${esc(o.does)}
-        <span class="hn-tags"><span>${esc(N.TYPE[f.type])}</span><span>${esc(N.placeWords(f))}</span>${tag ? `<span class="hn-tag--link">${esc(tag)}</span>` : ""}</span>${acts.length ? `
+      return `<li class="hn-card" id="org-${esc(o.id)}" data-c="${f.countries.join(" ")}" data-s="${f.scale}" data-p="${esc(side.id || "")}" data-t="${f.type}" data-l="${acts.join(" ")}" data-f="${fo(o).join(" ")}">${ext(o.url, o.name)} <span class="meta">(${esc(side.name || "")})</span>: ${esc(o.does)}
+        <span class="hn-tags"><span>${esc(N.TYPE[f.type])}</span><span>${esc(N.placeWords(f))}</span>${fo(o).map(k => `<span class="hn-tag--focus">${esc(N.FOCUS_W[k])}</span>`).join("")}${tag ? `<span class="hn-tag--link">${esc(tag)}</span>` : ""}</span>${acts.length ? `
         <span class="hn-acts">Works on: ${acts.map(l => `<a href="/actions/#${esc(l)}">${esc(lever[l])}</a>`).join(", ")}</span>` : ""}${OPEN[o.id] ? `
         <span class="hn-acts"><a href="/opportunities/?org=${esc(o.id)}&amp;rel=all">Open opportunities listed on Common Shade (${OPEN[o.id]})</a></span>` : ""}</li>`; }).join("")}</ul></section>`;
-    m.push(`### ${r.name}`, ...os.map(o => { const f = F[o.id]; return `- ${o.name} (${sideOf(o.id).name}; ${N.TYPE[f.type]}; ${N.placeWords(f)}): ${o.does} (${o.url})`; }));
+    m.push(`### ${r.name}`, ...os.map(o => { const f = F[o.id]; const fw = fo(o).map(k => N.FOCUS_W[k]); return `- ${o.name} (${sideOf(o.id).name}; ${N.TYPE[f.type]}; ${N.placeWords(f)}${fw.length ? "; focus: " + fw.join(", ") : ""}): ${o.does} (${o.url})`; }));
   });
   h += `</div>
   <script src="/heat-network/network-core.js?v=${V}" defer></script>
   <script src="/heat-network/network.js?v=${V}" defer></script>`;
   const roleName = id => (D.ORG_ROLES.find(r => r.id === id) || {}).name || "";
-  const rows = [["Organisation", "Side", "Group on the site", "Kind of organisation", "Countries of the listed work", "Scale of the listed work", "What it does", "Levers it works on", "Link", "What the link shows", "Link last answered a check"],
-    ...D.ORGANISATIONS.map(o => { const f = F[o.id]; return [o.name, sideOf(o.id).name || "", roleName(o.role), N.TYPE[f.type], f.countries.map(c => N.COUNTRY[c]).join("; "), N.SCALE[f.scale], o.does, (o.levers || []).map(l => lever[l]).filter(Boolean).join("; "), o.url,
+  const rows = [["Organisation", "Side", "Group on the site", "Kind of organisation", "Countries of the listed work", "Scale of the listed work", "Focus of the work (editorial reading by keyword)", "What it does", "Levers it works on", "Link", "What the link shows", "Link last answered a check"],
+    ...D.ORGANISATIONS.map(o => { const f = F[o.id]; return [o.name, sideOf(o.id).name || "", roleName(o.role), N.TYPE[f.type], f.countries.map(c => N.COUNTRY[c]).join("; "), N.SCALE[f.scale], fo(o).map(k => N.FOCUS_W[k]).join("; "), o.does, (o.levers || []).map(l => lever[l]).filter(Boolean).join("; "), o.url,
       { work: "A page about the work", home: "The organisation's homepage", third: "A page by someone else" }[f.link], f.checked || (f.linkStatus === "blocked" ? "site turned the check away" : "did not answer")]; })];
   const csv = "﻿" + rows.map(r => r.map(N.csvCell).join(",")).join("\r\n") + "\r\n";
   return { h, m, csv };

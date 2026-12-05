@@ -27,6 +27,7 @@ None recorded yet.
 
 WATCH FOR
 - In laboratory trials with older adults, fans slightly cooled the body in hot, humid air but raised body temperature in very hot, dry air. These were short trials, not homes. [https://pmc.ncbi.nlm.nih.gov/articles/PMC12308431/]
+- Studies disagree on when fans stop helping. A 2021 model of 108 cities found fans alone would often have worsened heat stress in northern India and Pakistan, where heat is dry. A 2024 review argues that above 35 °C fans do too little to lower body temperature, especially for older adults. Neither is a trial in homes. [https://europepmc.org/article/MED/34119011] [https://www.sydney.edu.au/news-opinion/news/2021/06/11/air-conditioning-unnecessary-in-majority-of-heatwave-conditions-.html] [https://europepmc.org/article/MED/38580427]
 
 VICIOUS CYCLES IT COULD HELP INTERRUPT
 - The energy-poverty trap: People who can’t afford to cool fall ill. Illness brings debt, and debt puts cooling even further out of reach.
@@ -38,6 +39,9 @@ GUIDES
 
 SOURCES
 - Chaseling et al., 2025: older adults' responses to fan use in heat extremes (PMC12308431): https://pmc.ncbi.nlm.nih.gov/articles/PMC12308431/
+- Jay et al., 2021: electric fan use for cooling during hot weather, a biophysical modelling study (The Lancet Planetary Health): https://europepmc.org/article/MED/34119011
+- The University of Sydney, 2021: air conditioning unnecessary in majority of heatwave conditions globally: https://www.sydney.edu.au/news-opinion/news/2021/06/11/air-conditioning-unnecessary-in-majority-of-heatwave-conditions-.html
+- Meade et al., 2024: a critical review of electric fans as a personal cooling intervention (The Lancet Planetary Health): https://europepmc.org/article/MED/38580427
 - Sustainable Energy for All, 2023: Chilling Prospects: Global Access to Cooling Gaps 2023: https://www.seforall.org/our-work/research-analysis/chilling-prospects-series/chilling-prospects-global-access-to-cooling-gaps-2023
 - Sustainable Energy for All: Chilling Prospects Special: Gender and Access to Cooling: https://www.seforall.org/our-work/research-analysis/chilling-prospects-series/chilling-prospects-special-gender
 - National Institute of Urban Affairs, Climate Centre for Cities (C-Cube), 2026: Heat Resilient Cities Framework: cooling access treated as a public service and a question of energy justice, including for tenants and informal settlements (pp. 8-9): https://niua.in/publication-details/Heat_Resilient_Cities_Framework

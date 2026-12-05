@@ -1,7 +1,7 @@
 ---
 title: "Heat futures: 2035–2050"
 url: https://beattheheat.asia/heat-futures/
-updated: 2026-11-30
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
@@ -271,6 +271,8 @@ Cooling and water only help when power holds.
 **Who acts**: utilities, city government, national government
 
 **Watch for**: In laboratory trials with older adults, fans slightly cooled the body in hot, humid air but raised body temperature in very hot, dry air. These were short trials, not homes.
+
+**Watch for**: Studies disagree on when fans stop helping. A 2021 model of 108 cities found fans alone would often have worsened heat stress in northern India and Pakistan, where heat is dry. A 2024 review argues that above 35 °C fans do too little to lower body temperature, especially for older adults. Neither is a trial in homes.
 
 **Evidence**: [Examples and sources on Actions](https://beattheheat.asia/actions/#affordablecool)
 

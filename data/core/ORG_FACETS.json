@@ -372,5 +372,7 @@
  "iitdelhi": {"countries":["IN"],"basis":"edit","type":"research","scale":"subnational","link":"work","checked":"2026-12-05"},
  "adpc": {"countries":[],"type":"multilateral","scale":"regional","link":"work","checked":"2026-12-05"},
  "manilaobservatory": {"countries":["PH"],"basis":"edit","type":"research","scale":"city","link":"third","checked":"2026-12-05"},
- "elrha": {"countries":["PK"],"basis":"edit","type":"funder","scale":"country","link":"third","checked":"2026-12-05"}
+ "elrha": {"countries":["PK"],"basis":"edit","type":"funder","scale":"country","link":"third","checked":"2026-12-05"},
+ "prayas": {"countries":["IN"],"basis":"edit","type":"research","scale":"country","link":"work","checked":"2026-12-05"},
+ "iitkharagpur": {"countries":["IN"],"basis":"edit","type":"research","scale":"country","link":"third","year":2024,"checked":"2026-12-05"}
 }

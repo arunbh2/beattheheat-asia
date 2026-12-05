@@ -559,6 +559,38 @@
     }
    }
   ],
+  "https://wellcome.org/insights/articles/climate-health-funders-coalition-awards-225-million-first-year-accelerate": [
+   {
+    "kind": "content",
+    "batch": "2026-12-research-ecosystem-2",
+    "checked": "2026-12-05",
+    "status": "OK",
+    "terms": {
+     "225 million": true
+    },
+    "passages": {
+     "225 million": "…Contact us Close search Search Search Hide Search Close search and menu Press release Climate & Health Funders Coalition awards $225 million in first year to accelerate solutions that will improve health and save lives One year after launching at COP30, the coalition's…"
+    }
+   }
+  ],
+  "https://wellcome.org/insights/articles/global-philanthropies-commit-300-million-accelerate-solutions-climate-and-health": [
+   {
+    "kind": "content",
+    "batch": "2026-12-research-ecosystem-2",
+    "checked": "2026-12-05",
+    "status": "OK",
+    "terms": {
+     "300 million": true,
+     "extreme heat": true,
+     "Climate and Health Funders Coalition": true
+    },
+    "passages": {
+     "300 million": "…Media queries Contact us Close search Search Search Hide Search Close search and menu Press release Global philanthropies commit $300 million to accelerate solutions on climate and health Over 35 leading philanthropies unite to address the escalating public health crisis…",
+     "extreme heat": "The immediate focus for the first $300 million will be to accelerate solutions, innovations, policies and research on extreme heat, air pollution and climate-sensitive infectious diseases.",
+     "Climate and Health Funders Coalition": "…page Share with Email Share with LinkedIn Share with Bluesky Share with X Share with Facebook 13 November 2025 8-minute read The Climate and Health Funders Coalition has committed an initial $300 million for integrated action to tackle both the causes of climate change and its consequences for…"
+    }
+   }
+  ],
   "https://wellcome.org/our-priorities/climate-and-health/extreme-heat/pregnancy": [
    {
     "kind": "content",

@@ -371,4 +371,6 @@
 "iitdelhi":{"countries":["IN"],"basis":"text","scale":"subnational","type":"research","link":"work"},
 "adpc":{"countries":[],"scale":"regional","type":"government","link":"work"},
 "manilaobservatory":{"countries":["PH"],"basis":"text","scale":"country","type":"weather","link":"work"},
-"elrha":{"countries":["PK"],"basis":"text","scale":"country","type":"funder","link":"work"}}
+"elrha":{"countries":["PK"],"basis":"text","scale":"country","type":"funder","link":"work"},
+"prayas":{"countries":["IN"],"basis":"text","scale":"country","type":"research","link":"work"},
+"iitkharagpur":{"countries":["IN"],"basis":"text","scale":"country","type":"research","link":"third","year":2024}}

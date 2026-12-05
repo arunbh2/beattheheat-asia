@@ -37,18 +37,18 @@
     "city_profiles": 22,
     "country_snapshots": 7,
     "heatwaves": 10,
-    "sources": 2537,
+    "sources": 2542,
     "studies_graded": 153,
-    "learning_questions": 46,
+    "learning_questions": 47,
     "solutions": 131,
     "heat_action_plans_verified": 147,
     "schemes": 98,
     "financial_instruments": 36,
     "businesses": 192,
     "funders": 78,
-    "organisations": 374,
-    "signals": 33,
-    "commitments_tracked": 21
+    "organisations": 376,
+    "signals": 34,
+    "commitments_tracked": 22
   },
   "evidence_labels": {
     "known": "Measured in a study, or set out in an official record.",
@@ -59,7 +59,7 @@
   "why_it_helps_you": [
     {
       "title": "You can check it instead of trusting it.",
-      "text": "2,537 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back."
+      "text": "2,542 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back."
     },
     {
       "title": "It says how sure it is.",
@@ -67,7 +67,7 @@
     },
     {
       "title": "Gaps are marked, not filled.",
-      "text": "Where the research found nothing, the site says so, and 46 learning questions are listed as not yet answered. An honest \"nobody has measured this yet\" is more useful than a confident guess."
+      "text": "Where the research found nothing, the site says so, and 47 learning questions are listed as not yet answered. An honest \"nobody has measured this yet\" is more useful than a confident guess."
     },
     {
       "title": "It is open and light.",

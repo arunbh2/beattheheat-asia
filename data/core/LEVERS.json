@@ -634,6 +634,23 @@
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12308431/"
           }
         ]
+      },
+      {
+        "text": "Studies disagree on when fans stop helping. A 2021 model of 108 cities found fans alone would often have worsened heat stress in northern India and Pakistan, where heat is dry. A 2024 review argues that above 35 °C fans do too little to lower body temperature, especially for older adults. Neither is a trial in homes.",
+        "sources": [
+          {
+            "label": "Jay et al., 2021: electric fan use for cooling during hot weather, a biophysical modelling study (The Lancet Planetary Health)",
+            "url": "https://europepmc.org/article/MED/34119011"
+          },
+          {
+            "label": "The University of Sydney, 2021: air conditioning unnecessary in majority of heatwave conditions globally",
+            "url": "https://www.sydney.edu.au/news-opinion/news/2021/06/11/air-conditioning-unnecessary-in-majority-of-heatwave-conditions-.html"
+          },
+          {
+            "label": "Meade et al., 2024: a critical review of electric fans as a personal cooling intervention (The Lancet Planetary Health)",
+            "url": "https://europepmc.org/article/MED/38580427"
+          }
+        ]
       }
     ]
   },
