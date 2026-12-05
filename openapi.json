@@ -1065,21 +1065,8 @@
                   ]
                 },
                 "example": {
-                  "updated": "2026-12-04T21:00:37.996Z",
-                  "keepDays": 14,
-                  "sources": [
-                    {
-                      "name": "regional news outlets",
-                      "ok": true,
-                      "found": 522
-                    },
-                    {
-                      "name": "GDELT Project",
-                      "ok": false,
-                      "found": 0,
-                      "error": "fetch failed: UND_ERR_CONNECT_TIMEOUT"
-                    }
-                  ]
+                  "updated": "2026-12-05T08:04:55.576Z",
+                  "keepDays": 14
                 }
               }
             }

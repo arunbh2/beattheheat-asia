@@ -17,7 +17,7 @@ Jobs, individual consultancies, fellowships and research posts for people; grant
 
 [Jobs and consultancies5 open now · Paid roles and individual consultancies, each linked to the employer's own listing.](?view=jobs)[Funding and RFPs6 open now · Grants, research calls, tenders and challenges for organisations.](?view=funding)[Fellowships and research5 open now · Fellowships, studentships, internships, research posts and research funding calls.](?view=research)
 
-Checked 204 of 367 network organisations in the latest review cycle (28 November 2026). [How complete is this?](#coverage)
+Checked 204 of 367 network organisations in the latest review cycle (28 November 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
 
 16 open opportunities with direct or related heat relevance; 4 more at heat-network organisations; 14 in the archive.
 
@@ -1122,23 +1122,6 @@ Conflicting informationThe IKI page lists Medium Grants 2026 as closed; secondar
 
 [View official listing](https://www.international-climate-initiative.com/en/find-funding/medium-grants/)
 [Share on WhatsApp](https://wa.me/?text=IKI%20Medium%20Grants%202026%2C%20International%20Climate%20Initiative%20(IKI)%0ALocation%3A%20One%20or%20two%20ODA-eligible%20countries%20in%20the%20Global%20South.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fopp-iki-medium-2026%2F)
-
-## How complete is this?
-
-Listings are not exhaustive. Common Shade checks the public opportunity pages of every organisation in its heat network, plus a few official feeds; many organisations publish on portals that need a login or JavaScript, which a person reviews by hand.
-
-- **4** Checked; relevant opportunities found
-- **200** Checked; none found in the reviewed sources
-- **90** Manual review required
-- **40** Login or access blocked
-- **33** Source unavailable
-- **367** organisations in the heat network in all
-
-The latest review cycle is the seven days to 28 November 2026; pages were read from 28 November 2026. An organisation's coverage status says whether its pages were read in this review cycle. It is separate from how fresh each listing is: every listing carries its own "Source checked" date. "None found" means none in the pages reviewed, not that the organisation has no opportunities anywhere.
-
-[Every organisation in the heat network and what was found in this review cycle](https://beattheheat.asia/opportunities/coverage/) · [as data (JSON)](https://beattheheat.asia/opportunities/coverage.json)
-
-How this list is kept up to date: a sweep of every network organisation's public pages is scheduled from a GitHub workflow, a seventh of the network each day; each run opens a review pull request, and a person adds or updates a listing only after its official page passes the source check. Deadlines are recalculated every time the site is built and in your browser as you read.
 
 ## How to read these
 

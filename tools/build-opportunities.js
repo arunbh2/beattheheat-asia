@@ -108,7 +108,7 @@ module.exports = function buildOpportunities({ page, write, V }) {
   const used = (f) => [...new Set(all.flatMap(f))].filter(Boolean);
   const css = `\n  <link rel="stylesheet" href="/opportunities/opportunities.css?v=${V}">`;
   const data = `<script>window.OPPDATA=${JSON.stringify({ items: all, built: now }).replace(/</g, "\\u003c")};</script><script src="/heat-economy/funding-core.js?v=${V}"></script><script src="/opportunities/hub-core.js?v=${V}"></script><script src="/opportunities/hub.js?v=${V}"></script>`;
-  const covLine = `Checked ${cov.checked} of ${cov.total} network organisations in the latest review cycle${cov.from ? ` (${fmt(cov.from)}${cov.to && cov.to !== cov.from ? ` to ${fmt(cov.to)}` : ""})` : ""}. <a href="#coverage">How complete is this?</a>`;
+  const covLine = `Checked ${cov.checked} of ${cov.total} network organisations in the latest review cycle${cov.from ? ` (${fmt(cov.from)}${cov.to && cov.to !== cov.from ? ` to ${fmt(cov.to)}` : ""})` : ""}. <a href="/opportunities/coverage/">How complete is this?</a>`;
   const SL = Object.keys(H.LIFE).map(k => [k, H.LIFE[k]]);
   const filters = `<form class="fo-filters op-filters" role="search" onsubmit="return false" aria-label="Filter opportunities" data-js hidden>
       <label class="fo-f fo-f--q"><span>Search</span><input type="search" data-f="q" placeholder="Title, organisation, topic or place"></label>
@@ -132,12 +132,6 @@ module.exports = function buildOpportunities({ page, write, V }) {
   const covRows = H => cov.rows.slice().sort((a, b) => a.name.localeCompare(b.name));
   const ORDER = ["found", "candidates", "none", "manual", "blocked", "unavailable", "unchecked"];
   const sweep = require("./opportunities-sweep.js");
-  const covSection = `<section class="cty-s op-cov" id="coverage" aria-labelledby="cov-h"><h2 id="cov-h">${escH(T.coverage.h)}</h2>
-      <p>${escH(T.coverage.note)}</p>
-      <ul class="op-covlist">${ORDER.filter(k => cov.by[k]).map(k => `<li><b>${cov.by[k]}</b> ${escH(sweep.STATUS[k])}</li>`).join("")}<li><b>${cov.total}</b> organisations in the heat network in all</li></ul>
-      <p class="fo-sub">${cov.from ? `The latest review cycle is the seven days to ${escH(fmt(cov.to))}; pages were read from ${escH(fmt(cov.from))}.` : "No review cycle has run yet."} ${escH(T.coverage.statusNote)} ${escH(T.coverage.none)}</p>
-      <p><a href="/opportunities/coverage/">Every organisation in the heat network and what was found in this review cycle</a> · <a href="/opportunities/coverage.json">as data (JSON)</a></p>
-      <p class="fo-sub">${escH(T.refresh)}</p></section>`;
   const body = `<header class="pg-hero"><div class="container"><p class="eyebrow">Opportunities</p><h1 class="pg-h1">${escH(T.h)}</h1><p class="pg-lede">${escH(T.lede)}</p></div></header>
   <div class="container op">
     <p class="op-sub">${escH(T.sub)}</p>
@@ -152,7 +146,6 @@ module.exports = function buildOpportunities({ page, write, V }) {
     </section>
     <section class="cty-s" id="archive" aria-labelledby="arch-h"><h2 id="arch-h">Archive</h2><p class="fo-sub">Listings whose deadline has passed, or that the provider closed or withdrew. Kept for the record; not open.</p>
       <div class="op-list" data-list data-archive>${arch.map(it => card(it, now)).join("\n") || "<p>Nothing in the archive yet.</p>"}</div></section>
-    ${covSection}
     <section class="cty-s" id="read" aria-labelledby="read-h"><h2 id="read-h">How to read these</h2>
       <ul class="he-list"><li><b>${escH(H.REL.direct)}.</b> ${escH(H.REL_NOTE.direct)}</li><li><b>${escH(H.REL.related)}.</b> ${escH(H.REL_NOTE.related)}</li><li><b>${escH(H.REL.network)}.</b> ${escH(H.REL_NOTE.network)} ${escH(T.networkNote)}</li></ul>
       <ul class="he-list">${T.rules.map(r => `<li>${escH(r)}</li>`).join("")}</ul>
