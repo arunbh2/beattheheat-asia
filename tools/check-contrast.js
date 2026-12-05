@@ -48,14 +48,14 @@ const unopened = [];   // pages that did not load: a stopped server must fail th
       if (!bg) {   // gradient or image: hide the text, screenshot its box, take the most common colour
         try {
           const el = p.locator(`[data-cc-id="${e.id}"]`);
-          await p.evaluate(() => { if (!document.getElementById("cc-hide")) { const st = document.createElement("style"); st.id = "cc-hide"; st.textContent = "[data-cc-sampling]::before,[data-cc-sampling]::after,[data-cc-sampling] *{visibility:hidden!important}"; document.head.appendChild(st); } });
-          await el.evaluate(n => { n.dataset.ccColor = n.style.color; n.style.color = "transparent"; n.dataset.ccSampling = "1"; });
-          const buf = await el.screenshot({ timeout: 3000 }); await el.evaluate(n => { n.style.color = n.dataset.ccColor; delete n.dataset.ccSampling; });
+          await p.evaluate(() => { if (!document.getElementById("cc-hide")) { const st = document.createElement("style"); st.id = "cc-hide"; st.textContent = "[data-cc-sampling]::before,[data-cc-sampling]::after,[data-cc-sampling] *{visibility:hidden!important}html[data-cc-over] .ticker,html[data-cc-over] .csn,html[data-cc-over] .journey-bar{visibility:hidden!important}"; document.head.appendChild(st); } });
+          await el.evaluate(n => { n.dataset.ccColor = n.style.color; n.style.color = "transparent"; n.dataset.ccSampling = "1"; if (!n.closest(".ticker,.csn")) document.documentElement.dataset.ccOver = "1"; });   // the sticky ticker and header are hidden too, or a label scrolled under them is measured against them
+          const buf = await el.screenshot({ timeout: 3000 }); await el.evaluate(n => { n.style.color = n.dataset.ccColor; delete n.dataset.ccSampling; delete document.documentElement.dataset.ccOver; });
           bg = await p.evaluate(async b64 => { const img = new Image(); img.src = "data:image/png;base64," + b64; await img.decode(); const cv = document.createElement("canvas"); cv.width = img.width; cv.height = img.height;
             const x = cv.getContext("2d"); x.drawImage(img, 0, 0); const d = x.getImageData(0, 0, cv.width, cv.height).data, m = {}; let best = null, bn = 0;
             for (let i = 0; i < d.length; i += 16) { const k = (d[i] >> 3) + "," + (d[i + 1] >> 3) + "," + (d[i + 2] >> 3); m[k] = (m[k] || 0) + 1; if (m[k] > bn) { bn = m[k]; best = [d[i], d[i + 1], d[i + 2]]; } } return best; }, buf.toString("base64"));
           sampled++;
-        } catch (err) { continue; }
+        } catch (err) { await p.evaluate(() => { delete document.documentElement.dataset.ccOver; }).catch(() => {}); continue; }
       }
       if (!bg) continue;
       const f = [0, 1, 2].map(i => e.fc[i] * e.fc[3] + bg[i] * (1 - e.fc[3])), cr = ratio(f, bg); measured++;
