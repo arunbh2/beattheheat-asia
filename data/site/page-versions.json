@@ -13583,6 +13583,10 @@
   "hash": "d5658f8b69d51edf",
   "changed": "2026-10-31"
  },
+ "/a-livable-future/": {
+  "hash": "6bfc3b427c860c68",
+  "changed": "2026-10-01"
+ },
  "/a-night-in-the-heat/": {
   "hash": "4268392086a1313b",
   "changed": "2026-11-07"
@@ -13592,11 +13596,11 @@
   "changed": "2026-12-04"
  },
  "/act/": {
-  "hash": "9d5d3f687036c74f",
-  "changed": "2026-11-28"
+  "hash": "a1e17a0ab76ea3d9",
+  "changed": "2026-12-05"
  },
  "/actions/": {
-  "hash": "cb5ee76bfb9f5d48",
+  "hash": "9b92fd51e491f90c",
   "changed": "2026-12-05"
  },
  "/approach/": {
@@ -13824,8 +13828,8 @@
   "changed": "2026-12-05"
  },
  "/evidence/": {
-  "hash": "d2ecedfb1580cad5",
-  "changed": "2026-11-28"
+  "hash": "37338276eb7b9d1d",
+  "changed": "2026-12-05"
  },
  "/factory-heat/": {
   "hash": "6fe1691bd0ad423d",
@@ -13852,7 +13856,7 @@
   "changed": "2026-11-29"
  },
  "/growing/": {
-  "hash": "0a2d4743f28a3e69",
+  "hash": "671b8adb437ee58d",
   "changed": "2026-12-05"
  },
  "/guide/": {
@@ -14694,6 +14698,10 @@
  "/heat-network/": {
   "hash": "46c5ff90329408b3",
   "changed": "2026-12-05"
+ },
+ "/heat-risk-assessment/": {
+  "hash": "3ca6826237ae97a3",
+  "changed": "2026-10-01"
  },
  "/heat-tools/": {
   "hash": "4fb1f5ece04a85bc",
@@ -15784,7 +15792,7 @@
   "changed": "2026-12-05"
  },
  "/signals/all/": {
-  "hash": "249a6a89316d039e",
+  "hash": "d542bba6a3b90c21",
   "changed": "2026-12-05"
  },
  "/social-protection/": {

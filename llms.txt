@@ -69,6 +69,8 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [Living Knowledge](https://beattheheat.asia/living-knowledge/index.md): documented local, traditional and vernacular practices for living with heat in South and Southeast Asia, each with its evidence, climate fit, limits and what it takes to keep it usable; JSON data
 - [Heat Opportunities](https://beattheheat.asia/opportunities/index.md): one searchable hub for jobs, consultancies, fellowships, grants, research calls and tenders on extreme heat, with heat relevance explained, deadlines as published, coverage of the heat network, an Atom feed and JSON data
 - [Country snapshots](https://beattheheat.asia/countries/index.md): Bangladesh, India, Indonesia, Nepal, the Philippines, Sri Lanka and Thailand
+- [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/index.md): the World Bank's 2026 report on heat, jobs and growth in South Asia's cities, read for action: findings with their limits, fifteen interventions mapped to Common Shade, where to start, and the studies behind it
+- [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/index.md): three levels of city heat risk assessment from a World Bank technical note, with the questions and methods for heat hazard, health, work and infrastructure, and where to start on Common Shade
 - [The Lancet Countdown 2026, for extreme heat in Asia](https://beattheheat.asia/lancet-countdown-2026/index.md): the 2026 report's heat findings in plain language, what they mean for cities, health workers, employers, communities, funders and governments, the gaps in the evidence, and all 397 references
 - [How heat is reported](https://beattheheat.asia/how-heat-is-reported/index.md): how 101 news articles on extreme heat in South and Southeast Asia (2018–2026), in two collections, follow protection: an explorer with each reviewed article's reporting trail, examples, comparisons and a question kit; records as CSV and JSON
 - [Sources and references](https://beattheheat.asia/sources/index.md): every source the site cites, including every headline from Heat in the news
@@ -173,9 +175,11 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [Heat inside factories](https://beattheheat.asia/factory-heat/index.md): Sources, protection and an intervention library, with garment factories as the worked example; first published 2026-11-19
 - [Heat in markets and street vending](https://beattheheat.asia/market-heat/index.md): Stalls, porters, toilets and shade: a market plan by time of day, an intervention library and a worksheet; first published 2026-11-28
 - [Heat from field to factory](https://beattheheat.asia/cotton-and-heat/index.md): Cotton from field to gin: who can stop work in the heat, and who pays for protection; first published 2026-11-20
+- [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/index.md): Three levels of assessment, the questions to ask about heat, health, work and infrastructure, and the methods that answer them; first published 2026-12-05
 - [El Niño and smaller cities](https://beattheheat.asia/el-nino-and-cities/index.md): What a smaller Indian city can prepare before its hot season, and how to check people got relief; first published 2026-11-18
 - [The Heat Assembly](https://beattheheat.asia/heat-assembly/index.md): A game for one person or a group: who could use heat protection, and why; first published 2026-11-16
 - [Heat Opportunities](https://beattheheat.asia/opportunities/index.md): Jobs, consultancies, fellowships, grants and tenders on extreme heat, with deadlines as published; first published 2026-11-28
+- [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/index.md): The World Bank's 2026 report on heat and jobs in South Asia's cities: findings, its interventions and where to start; first published 2026-12-05
 
 ## Machine-readable files
 

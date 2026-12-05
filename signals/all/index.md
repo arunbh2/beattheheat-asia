@@ -964,10 +964,11 @@ What to watchA finding, not a commitment: watch whether city budgets in South As
 Sources and review
 
 - [World Bank, 2026: A livable future: protecting jobs and growth from extreme heat in South Asia's cities](https://www.worldbank.org/en/region/sar/publication/a-livable-future-protecting-jobs-and-growth-from-extreme-heat-in-south-asia-s-cities) Originalchecked 5 December 2026
+- [World Bank, 2026: A Livable Future: Protecting Jobs and Growth from Extreme Heat in South Asia's Cities (full report, PDF)](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf) Originalchecked 5 December 2026
 
 ReviewRecord last reviewed 16 November 2026. Sources last checked 5 December 2026. Next review due 16 May 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
-Explore on Common Shade[Green, cool cities](https://beattheheat.asia/actions/#greencity)[Heat-safe work](https://beattheheat.asia/actions/#heatrules)[Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/)
+Explore on Common Shade[Green, cool cities](https://beattheheat.asia/actions/#greencity)[Heat-safe work](https://beattheheat.asia/actions/#heatrules)[Heat action plans](https://beattheheat.asia/actions/#hap)[Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/)
 
 CommitmentLatest development 15 July 2026
 

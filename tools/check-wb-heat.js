@@ -25,9 +25,9 @@ ok(!missing.length, `every study listed in tools/wb-heat-text.js is staged${miss
 // each page shows exactly the lines that passed
 const lf = read("a-livable-future/index.html"), tn = read("heat-risk-assessment/index.html");
 const txt = h => h.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&#39;|&rsquo;/g, "'").replace(/&quot;/g, '"').replace(/\s+/g, " ");
-const LFt = txt(lf), TNt = txt(tn);
+const LFt = txt(lf), TNt = txt(tn), LFi = txt(lf.replace(/<\/?(b|i|q)>/g, ""));   // inline tags dropped, so "<b>works</b>," reads "works,"
 for (const f of T.FINDINGS) ok(T.ok(f) === LFt.includes(f.label), `finding "${f.fig}" ${T.ok(f) ? "shows (its terms were found)" : "is held back (terms not found)"}`, BUILD);
-for (const c of [...T.DONE, ...T.SCHEMES]) { const s = T.strip(c.text).slice(0, 60); ok(T.ok(c) === LFt.includes(s), `"${s}..." ${T.ok(c) ? "shows" : "is held back"}`, BUILD); }
+for (const c of [...T.DONE, ...T.SCHEMES]) { const s = T.strip(c.text).slice(0, 60); ok(T.ok(c) === LFi.includes(s), `"${s}..." ${T.ok(c) ? "shows" : "is held back"}`, BUILD); }
 for (const q of T.QUESTIONS) ok(T.ok(q) === TNt.includes(q.q), `question "${q.q.slice(0, 50)}..." ${T.ok(q) ? "shows" : "is held back"}`, BUILD);
 const listed = T.STUDIES.filter(([id]) => G.passed(id)), unlisted = T.STUDIES.filter(([id]) => !G.passed(id));
 ok(listed.every(([id]) => lf.includes(G.get(id).url)) && unlisted.every(([id]) => !lf.includes(G.get(id).url)),

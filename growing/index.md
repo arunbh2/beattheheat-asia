@@ -5,7 +5,7 @@ updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 131 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 132 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-131 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 11 connections documented and 19 questions opened. Beneath them, 1,127 works the commons draws on carry a publication date, and 809 are still being dated.
+132 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 12 connections documented and 19 questions opened. Beneath them, 1,127 works the commons draws on carry a publication date, and 809 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -127,6 +127,34 @@ See for yourself:
 [Sources and references](https://beattheheat.asia/sources/)[Evidence map](https://beattheheat.asia/evidence-map/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=An%20index%20of%20an%20Ahmedabad%20institute's%20newsletter%20issues%20on%20extreme%20heat&ref=g-aidmi-corpus-1#way-share)
+
+Connection documented · Institutions and plans
+
+### Two World Bank reports on urban heat in South Asia, read for the people who act on them
+
+Added 5 December 2026 · Reports read and their sources checked 5 December 2026
+
+Why it matters our readingCity officials and ministries can see what the reports find, with what each figure is not, which of the proposed interventions Common Shade already covers, where the reports suggest starting, and how a city team can assess its own heat risk step by step.
+
+- South and Southeast Asia
+
+ReviewBoth reports and the studies they cite were opened and their terms checked; a line shows only when every term it rests on was found. 39 checked · 29 confirmed · 10 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** What would a city commissioner or a finance ministry take from these reports, and where could they start on Common Shade?
+- **The search.** 39 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 29 confirmed, and 10 could not be (6 blocked automated reading, 1 did not respond, 3 did not show the expected text).
+
+- **What is still open.** The cited studies whose pages could not be read automatically, held back until they can be checked.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-wb-heat//link-check.json)
+
+[Read it for action](https://beattheheat.asia/a-livable-future/)
+[Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Two%20World%20Bank%20reports%20on%20urban%20heat%20in%20South%20Asia%2C%20read%20for%20the%20people%20who%20act%20on%20them&ref=g-wb-heat-1#way-share)
 
 Question advanced · Evidence
 

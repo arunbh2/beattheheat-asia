@@ -1,7 +1,7 @@
 ---
 title: "Act"
 url: https://beattheheat.asia/act/
-updated: 2026-11-28
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
@@ -38,6 +38,7 @@ One place each, in depth: a plan of the place, a library of measures with what t
 ## Also in Act
 
 - [Cooling optionsWhat to build where people areOn the path for: Employers](https://beattheheat.asia/cooling-options/)
+- [Assessing a city's heat riskThree levels of assessment, the questions to ask about heat, health, work and infrastructure, and the methods that answer them](https://beattheheat.asia/heat-risk-assessment/)
 - [El Niño and smaller citiesWhat a smaller Indian city can prepare before its hot season, and how to check people got relief](https://beattheheat.asia/el-nino-and-cities/)
 - [Make it work togetherAgree who does what in one placeOn the path for: Communities](https://beattheheat.asia/together/)
 - [A night in the heatCare and health through a hot night and a clinic visitOn the path for: Health](https://beattheheat.asia/a-night-in-the-heat/)

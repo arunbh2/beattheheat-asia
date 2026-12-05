@@ -1000,10 +1000,11 @@
    "summary": "The World Bank's report A Livable Future, published on 29 July 2026, finds extreme heat emerging as a major threat to jobs, productivity and growth across South Asia, and sets out how cities can protect them.",
    "who": "World Bank",
    "places": ["region"],
-   "levers": ["greencity","heatrules"],
+   "levers": ["greencity","heatrules","hap"],
    "next": "A finding, not a commitment: watch whether city budgets in South Asia take up the report's measures.",
    "sources": [
-    {"id":"world-bank","type":"original","label":"World Bank, 2026: A livable future: protecting jobs and growth from extreme heat in South Asia's cities","url":"https://www.worldbank.org/en/region/sar/publication/a-livable-future-protecting-jobs-and-growth-from-extreme-heat-in-south-asia-s-cities"}
+    {"id":"world-bank","type":"original","label":"World Bank, 2026: A livable future: protecting jobs and growth from extreme heat in South Asia's cities","url":"https://www.worldbank.org/en/region/sar/publication/a-livable-future-protecting-jobs-and-growth-from-extreme-heat-in-south-asia-s-cities"},
+    {"id":"wb-lf","type":"original","label":"World Bank, 2026: A Livable Future: Protecting Jobs and Growth from Extreme Heat in South Asia's Cities (full report, PDF)","url":"https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf"}
    ],
    "where": "South Asia",
    "populations": ["workers"],
