@@ -153,7 +153,7 @@
    "The International Charter": true
   },
   "https://www.federalregister.gov/documents/2024/08/30/2024-14824/heat-injury-and-illness-prevention-in-outdoor-and-indoor-work-settings": {
-   "Heat injury and illness prevention in": false
+   "Heat injury and illness prevention in": true
   },
   "https://www.undrr.org/news/silent-killer-we-need-better-risk-governance-beat-extreme-heat-gp-2025": {
    "The silent killer": false
@@ -165,7 +165,7 @@
    "Artificial intelligence for smart cities": true
   },
   "https://ssdma.nic.in/Uploads/PdfFiles/SIKKIM%20PDNA.pdf": {
-   "Post Disaster Needs Assessment": false
+   "Post Disaster Needs Assessment": true
   },
   "https://hagertyconsulting.com/climate-change-and-healthcare-the-crucial-need-for-continuity-of-operations-planning/": {
    "Climate change and healthcare": true
@@ -267,7 +267,7 @@
    "2024 was India’s hottest year since": true
   },
   "https://www.business-standard.com/india-news/assam-floods-top-points-red-alert-in-state-death-toll-rises-to-52-124070500393_1.html": {
-   "Assam floods top points": false
+   "Assam floods top points": true
   },
   "https://myanmar-now.org/mm/news/63845/?tztc=1": {
    "The World Bank estimates the earthquake": false
@@ -291,7 +291,7 @@
    "Estimating the economic benefits of Investment": true
   },
   "https://doi.org/10.3390/rs17060968": {
-   "Dual effects of marine heatwaves on": false
+   "Dual effects of marine heatwaves on": true
   },
   "https://ian.umces.edu/blog/seas-on-the-rise-extreme-flooding-impacts/": {
    "Seas on the Rise": true
@@ -339,7 +339,7 @@
    "Assessment of urban heat island vulnerability": false
   },
   "https://doi.org/10.1126/science.ads2659": {
-   "The Sikkim flood of October 2023": true
+   "The Sikkim flood of October 2023": false
   },
   "https://www.savethechildren.net/news/mongolias-extreme-winter-52-million-livestock-dead-children-miss-out-school": {
    "Mongolia’s extreme winter": false
@@ -369,7 +369,7 @@
    "How are Indian cities adapting to": true
   },
   "https://www.reuters.com/world/asia-pacific/pakistan-temperatures-cross-52-c-heatwave-2024-05-27/": {
-   "Pakistan temperatures cross 52 C in": false
+   "Pakistan temperatures cross 52 C in": true
   },
   "https://doi.org/10.54302/mausam.v75i2.6196": {
    "Unprecedented hot weather diagnosis in India": true
@@ -378,7 +378,7 @@
    "An era of extreme heat": true
   },
   "https://energy.sustainability-directory.com/term/heat-resilience/": {
-   "Heat Resilience": false
+   "Heat Resilience": true
   },
   "https://www.climateimpactstracker.com/2025-heatwave-in-southeast-asia/": {
    "The 2025 Heatwave in Southeast Asia": true
@@ -453,7 +453,7 @@
    "Earthquake Situation Report": false
   },
   "https://www.undrr.org/publication/global-assessment-report-disaster-risk-reduction-2019": {
-   "Global Assessment Report on Disaster Risk": false
+   "Global Assessment Report on Disaster Risk": true
   },
   "https://www.undrr.org/media/91954/download?startDownload=20251002": {
    "Global status of multi-hazard early warning": false
@@ -462,16 +462,16 @@
    "Resilient infrastructure": false
   },
   "https://www.undrr.org/news/g20-issues-its-first-ministerial-declaration-disaster-risk-reduction": {
-   "G20 issues its first Ministerial Declaration": false
+   "G20 issues its first Ministerial Declaration": true
   },
   "https://mcr2030.undrr.org/resources/openmcr": {
    "Making Cities Resilient (MCR) 2030": false
   },
   "https://www.undrr.org/implementing-sendai-framework/what-sendai-framework": {
-   "What is the Sendai Framework for": false
+   "What is the Sendai Framework for": true
   },
   "https://urban-leds.org/thane-and-nagpur-advance-on-climate-resilience-planning-with-completion-of-climate-risk-and-vulnerability-assessments/": {
-   "Thane and Nagpur advance on climate": false
+   "Thane and Nagpur advance on climate": true
   },
   "https://doi.org/10.1016/j.nhres.2025.04.005": {
    "Preliminary analysis of the July 30": false
@@ -483,13 +483,13 @@
    "Evaluating cost benefits from a heat": true
   },
   "https://openknowledge.worldbank.org/entities/publication/6358e3a7-11be-593d-8bfc-9756f57e889e": {
-   "Inclusion Matters for Resilience in South": false
+   "Inclusion Matters for Resilience in South": true
   },
   "https://www.worldclimatefoundation.org/post/it-is-smart-but-is-it-resilient-how-smart-cities-are-confronting-the-resilience-challenge": {
    "It is Smart, but is it": true
   },
   "https://seakc.meteoinfo.ru/en/": {
-   "North Eurasia Climate Centre": false
+   "North Eurasia Climate Centre": true
   },
   "https://doi.org/10.18356/9789263113740": {
    "State of the Climate in the": false
@@ -505,6 +505,50 @@
   },
   "https://doi.org/10.1038/s41586-024-08545-z": {
    "Community estimate of global glacier mass": true
+  },
+  "https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download": {
+   "the fastest growing climate-related hazards are driven by extreme heat": true,
+   "The year 2024 was the hottest on record globally": true,
+   "around 33 million people affected": true,
+   "many schools closing": true,
+   "roughly 550 fatalities": true,
+   "A heat index of 35°C and above counts as severe heat stress": true,
+   "At 41°C, prolonged exposure represents extreme danger": true,
+   "the current policy approach to heat hazards across the Asia-Pacific region is mostly short-term and reactive": true,
+   "local cumulative excess heat during a sequence of unusually hot days and nights": true,
+   "The UHI effect could add an additional 2°C to 7°C": true,
+   "a study in Bandung, Indonesia, found a temperature difference of up to 7°C": true,
+   "Higher-income areas usually lie in cooler, greener neighbourhoods": true,
+   "it is the informal and lower-income settlements that are more exposed to extreme heat": true,
+   "urban parks may effectively exclude certain groups, such as women": true,
+   "from 3.75 million to over 8.1 million full-time job equivalents": true,
+   "surveys of urban informal workers in nine Asian countries": true,
+   "rickshaw drivers, street vendors and delivery riders": true,
+   "reproductive and menstrual complications": true,
+   "Many cases go unrecognized or untreated, especially among migrant and informal workers": true,
+   "unrecognized or misclassified": true,
+   "is projected to more than triple by 2050": true,
+   "the efficiency drops by around 0.5 per cent": true,
+   "parts of northern India experienced brownouts": true,
+   "hospital cooling failures and disrupted vaccine storage": true,
+   "Only 54 per cent of global meteorological services issue warnings for extreme temperatures": true,
+   "expanding heat-health warning systems in just 57 countries could save approximately 100,000 lives each year": true,
+   "introduced in 2013 in the Indian city of Ahmedabad": true,
+   "1,190 heat-related deaths annually": true,
+   "a six-day advance forecast utilized a heat index and forecast-based financing": true,
+   "hydration campaigns, targeted public messaging and the activation of cooling centres": true,
+   "Prioritize low-regret actions": true,
+   "The framework takes health protection as the starting point": true,
+   "Health-centric standard steps": true,
+   "This includes remunerated provisions for rest-shade-water": true,
+   "Climate-responsive social protection with income and non-income support triggered by heat indices": true,
+   "Heat resilience does not require a new siloed fund": true,
+   "an anticipatory window that is released automatically when heat thresholds are reached": true,
+   "0.49 per cent of regional GDP": true,
+   "who was reached, how quickly, what losses were avoided, what health gains were achieved and whether benefits were equitably shared": true,
+   "Scale-up climate-resilient and inclusive social protection schemes": true,
+   "Establish cross-border green cooling corridors": true,
+   "Regional Space Applications Programme (RESAP)": true
   }
  },
  "https://www.unescap.org/sites/default/d8files/kp/images/ESCAP-2025-FS-Rising-heat-rising-risk.pdf": "FAIL",
@@ -544,7 +588,7 @@
  "https://reliefweb.int/report/iran-islamic-republic/iran-floods-update-media-windy-echo-daily-flash-24-april-2024": "OK",
  "https://emergency.copernicus.eu/": "OK",
  "https://disasterscharter.org": "OK",
- "https://www.federalregister.gov/documents/2024/08/30/2024-14824/heat-injury-and-illness-prevention-in-outdoor-and-indoor-work-settings": "REDIRECT",
+ "https://www.federalregister.gov/documents/2024/08/30/2024-14824/heat-injury-and-illness-prevention-in-outdoor-and-indoor-work-settings": "OK",
  "https://www.undrr.org/news/silent-killer-we-need-better-risk-governance-beat-extreme-heat-gp-2025": "BLOCKED",
  "https://doi.org/10.4060/cb3673en": "REDIRECT",
  "https://blogs.worldbank.org/en/opendata/artificial-intelligence-smart-cities-insights-ho-chi-minh-city-s-spatial-development": "OK",
@@ -619,7 +663,7 @@
  "https://www.reuters.com/world/asia-pacific/pakistan-temperatures-cross-52-c-heatwave-2024-05-27/": "BLOCKED",
  "https://doi.org/10.54302/mausam.v75i2.6196": "REDIRECT",
  "https://www.unescap.org/blog/era-extreme-heat-regional-solutions-melting-glaciers": "OK",
- "https://energy.sustainability-directory.com/term/heat-resilience/": "BLOCKED",
+ "https://energy.sustainability-directory.com/term/heat-resilience/": "OK",
  "https://www.climateimpactstracker.com/2025-heatwave-in-southeast-asia/": "REDIRECT",
  "https://www.researchgate.net/publication/383213207_Utilization_Of_Smart_City_Technology_And_Artificial_Intelligence_AI_For_The_Progress_Of_Jakarta": "BLOCKED",
  "https://www.antarcticglaciers.org/glaciers-and-climate/glacier-hazards/increasing-risk-of-glacial-lake-outburst-floods/": "OK",
@@ -661,5 +705,6 @@
  "https://community.wmo.int/en/activity-areas/urban/urban-heat-island": "OK",
  "https://wmo.int/media/news/who-wmo-climate-and-health-programme-strengthened": "OK",
  "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/en/099043202092327355": "OK",
- "https://doi.org/10.1038/s41586-024-08545-z": "REDIRECT"
+ "https://doi.org/10.1038/s41586-024-08545-z": "REDIRECT",
+ "https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download": "OK"
 }
