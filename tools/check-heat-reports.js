@@ -25,14 +25,20 @@ ok(!unstaged.length, `every printed reference is staged here or in an earlier ba
 
 // each page shows exactly the lines that passed
 const txt = h => h.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&#39;|&rsquo;/g, "'").replace(/&quot;/g, '"').replace(/\s+/g, " ");
-const lanH = read(`${T.LAN.slug}/index.html`), coolH = read(`${T.COOL.slug}/index.html`), lan = txt(lanH), cool = txt(coolH);
+const lanH = read(`${T.LAN.slug}/index.html`), coolH = read(`${T.COOL.slug}/index.html`), econH = read(`${T.ECON.slug}/index.html`), lan = txt(lanH), cool = txt(coolH), econ = txt(econH);
 const mis = (list, t) => list.filter(c => T.ok(c) !== t.includes(c.text.slice(0, 70)));
 const m1 = mis(T.ALL_LAN(), lan), m2 = mis(T.ALL_COOL().filter(c => c.text), cool);
 ok(!m1.length, `/${T.LAN.slug}/ shows exactly the lines whose terms were found (${T.gate(T.ALL_LAN()).shown.length} shown)${m1.length ? `; wrong: ${m1[0].text.slice(0, 50)}` : ""}`, BUILD);
 ok(!m2.length, `/${T.COOL.slug}/ shows exactly the lines whose terms were found (${T.gate(T.ALL_COOL()).shown.length} shown)${m2.length ? `; wrong: ${m2[0].text.slice(0, 50)}` : ""}`, BUILD);
 
+const m3 = mis(T.ALL_ECON(), econ);
+ok(!m3.length, `/${T.ECON.slug}/ shows exactly the lines whose terms were found (${T.gate(T.ALL_ECON()).shown.length} shown)${m3.length ? `; wrong: ${m3[0].text.slice(0, 50)}` : ""}`, BUILD);
+const hub = read("paying-when-heat-strikes/insurance/index.html");
+ok(T.ok(T.ECON_INS[1]) === hub.includes(`id="wef-2025"`), "the insurance hub points to the reading exactly when its line passed", BUILD);
+ok(fs.existsSync(path.join(ROOT, "data/inbox/2026-12-heat-reports-2/sources.json")) && ["hr2-wef-ins", "hr2-wef-story", "hr2-mck-2026", "hr2-mck-2020"].every(id => G.get(id)), "the second set is staged in data/inbox/2026-12-heat-reports-2/", "node research/2026-12/heat-reports/stage-2.js");
+
 // every reference listed, linked only once checked
-for (const [w, h] of [["lancet", lanH], ["cooling", coolH]]) {
+for (const [w, h] of [["lancet", lanH], ["cooling", coolH], ["wef", econH]]) {
   const R = T.references(w), items = [...h.matchAll(/<li id="ref-(\d+)"[^>]*>([\s\S]*?)<\/li>/g)];
   ok(items.length === R.length, `${w}: all ${R.length} printed references are listed`, BUILD);
   const wrong = R.filter((r, i) => !items[i] || (r.status === "checked") !== items[i][2].includes(`href="${r.url}"`));
@@ -40,15 +46,15 @@ for (const [w, h] of [["lancet", lanH], ["cooling", coolH]]) {
 }
 
 // links, stylesheet, llms, menu
-const links = [...(lanH + coolH).matchAll(/href="(\/[^"#?]*)/g)].map(m => m[1]).filter(u => !/\.(css|js|json|xml|png|jpg|svg|txt|md|csv)$/.test(u));
+const links = [...(lanH + coolH + econH).matchAll(/href="(\/[^"#?]*)/g)].map(m => m[1]).filter(u => !/\.(css|js|json|xml|png|jpg|svg|txt|md|csv)$/.test(u));
 const broken = [...new Set(links)].filter(u => !fs.existsSync(path.join(ROOT, u.replace(/^\//, ""), "index.html")) && !fs.existsSync(path.join(ROOT, u.replace(/^\//, ""))));
 ok(!broken.length, `every Common Shade link on both pages resolves${broken.length ? ` (broken: ${broken.join(", ")})` : ""}`, "fix the link in tools/heat-reports-text.js");
-ok(/wb-heat\.css\?v=\d+/.test(lanH) && /wb-heat\.css\?v=\d+/.test(coolH), "both pages link the shared stylesheet with the cache version", BUILD);
+ok([lanH, coolH, econH].every(h => /wb-heat\.css\?v=\d+/.test(h)), "all three pages link the shared stylesheet with the cache version", BUILD);
 const full = read("llms-full.txt"), llms = read("llms.txt"), nav = read("data/site/nav.json");
-ok(full.includes(`## ${T.LAN.title}`) && full.includes(`## ${T.COOL.title}`) && full.includes(T.COOL_READING), "llms-full.txt carries both pages from the shared words", BUILD);
+ok(full.includes(`## ${T.LAN.title}`) && full.includes(`## ${T.COOL.title}`) && full.includes(`## ${T.ECON.title}`) && full.includes(T.COOL_READING), "llms-full.txt carries all three pages from the shared words", BUILD);
 const first = T.gate(T.LAN_KEY).shown[0]; ok(!first || (full.includes(first.text) && lan.includes(first.text)), "a key message reads the same on the page and in llms-full.txt", BUILD);
-ok(llms.includes(T.LAN.title) && llms.includes(T.COOL.title), "llms.txt lists both pages", BUILD);
-ok(nav.includes(`"/${T.LAN.slug}/"`) && nav.includes(`"/${T.COOL.slug}/"`), "both pages are in the menu (data/site/nav.json)", "add them to data/site/nav.json");
+ok(llms.includes(T.LAN.title) && llms.includes(T.COOL.title) && llms.includes(T.ECON.title), "llms.txt lists all three pages", BUILD);
+ok(nav.includes(`"/${T.LAN.slug}/"`) && nav.includes(`"/${T.COOL.slug}/"`) && nav.includes(`"/${T.ECON.slug}/"`), "all three pages are in the menu (data/site/nav.json)", "add them to data/site/nav.json");
 
 // the GFDRR Signals record cites the staged report
 const sig = JSON.parse(read("data/site/signals.json")), rec = (sig.signals || []).find(r => r.id === "sig-gfdrr-annual-report-2025");

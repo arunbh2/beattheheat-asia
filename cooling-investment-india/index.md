@@ -1,7 +1,7 @@
 ---
 title: "Cooling India, read for action"
 url: https://beattheheat.asia/cooling-investment-india/
-updated: 2026-10-01
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
@@ -34,15 +34,15 @@ Read beside the low share of homes with air conditioning, the report's emphasis 
 
 The report draws on government plans, industry studies and research. A reference is linked once its source opened and its title was found there; the rest wait for a link or a further check. 2 of 125 are checked so far.
 
-Opened and checked: 2 · Not yet confirmed: 46 · No link found: 77
+Opened and checked: 2 · Not yet confirmed: 53 · No link found: 70
 
 - Climate risk and response: Physical hazards and socioeconomic impacts. Will India get too hot to work? McKinsey Global Institute 2020 · No link found
-- Climate Change 2021: The Physical Science Basis 2021 · No link found
+- Climate Change 2021: The Physical Science Basis 2021 · Not yet confirmed
 - G20 Climate Risk Atlas 2021 · Not yet confirmed
 - Spring Never Came to India This Year 2022 · No link found
 - India Cooling Action Plan 2019 · No link found
 - [Global, regional, and national burden of mortality associated with non-optimal ambient temperatures from 2000 to 2019: a three-stage modelling study](https://doi.org/10.1016/S2542-5196(21)00081-4) 2021 · Opened and checked
-- Working on a warmer planet: The impact of heat stress on labour productivity and decent work 2019 · No link found
+- Working on a warmer planet: The impact of heat stress on labour productivity and decent work 2019 · Not yet confirmed
 - [Increased labor losses and decreased adaptation potential in a warmer world](https://doi.org/10.1038/s41467-021-27328-y) 2021 · Opened and checked
 - Cold chains and the demographic dividend 2015 · No link found
 - Space Cooling 2022 · Not yet confirmed
@@ -54,7 +54,7 @@ Opened and checked: 2 · Not yet confirmed: 46 · No link found: 77
 - Cabinet approves PLI Scheme to 10 key Sectors for Enhancing - India’s Manufacturing Capabilities and Enhancing Exports – Atmanirbhar Bharat 2020 · Not yet confirmed
 - District Energy in Cities Initiative: National District Cooling Potential Study for India 2021 · No link found
 - Core principles for successfully implementing and upscaling Nature-based Solutions 2019 · Not yet confirmed
-- Nature-based Solutions to address global societal challenges 2016 · No link found
+- Nature-based Solutions to address global societal challenges 2016 · Not yet confirmed
 - Taking Action for Urban Nature: Business Model Catalogue, NATURVATION Guide 2019 · No link found
 - All India Cold-chain Infrastructure (Capacity Assessment of Status & Gap) 2015 · Not yet confirmed
 - Cold Chain Opportunities in India: The Perishables Sector Perspective 2018 · Not yet confirmed
@@ -71,7 +71,7 @@ Opened and checked: 2 · Not yet confirmed: 46 · No link found: 77
 - Building back better: How climate-friendly cooling can support a clean, resilientCOVID-19 recovery 2020 · No link found
 - India Third Biennial Update Report to The United Nations Framework Convention on Climate Change 2021 · No link found
 - Developing cost-effective and low- carbon options to meet India’s space cooling demand in urban residential buildings through 2050 2020 · No link found
-- Evaluation of the impact of the surrounding urban morphology on building energy consumption 2011 · No link found
+- Evaluation of the impact of the surrounding urban morphology on building energy consumption 2011 · Not yet confirmed
 - Not passing on passive cooling: how philanthropy can help accelerate passive cooling solutions and their climate benefits 2021 · No link found
 - Growth of Electricity Sector in India from 1947-2020 2020 · No link found
 - India Energy Security Scenarios Version 2.0 2015 · No link found
@@ -85,10 +85,10 @@ Opened and checked: 2 · Not yet confirmed: 46 · No link found: 77
 - Interview with Mr 2018 · Not yet confirmed
 - Trigeneration: Catalysing Decarbonisation & Energy Efficiency 2020 · Not yet confirmed
 - The promise of trigeneration 2019 · No link found
-- Global trends in urban electricity demands for cooling and heating 2017 · No link found
+- Global trends in urban electricity demands for cooling and heating 2017 · Not yet confirmed
 - Defining Overheating Evidence Review 2015 · No link found
 - Reducing Urban Heat Islands: Compendium of Strategies, United States Environmental Protection Agency 2008 · No link found
-- Cooling the cities—a review of reflective and green roof mitigation technologies to fight heat island and improve comfort in urban environments 2014 · No link found
+- Cooling the cities - a review of reflective and green roof mitigation technologies to fight heat island and improve comfort in urban environments 2014 · Not yet confirmed
 - Beating the Heat: A Sustainable Cooling Handbook for Cities 2021 · No link found
 - To Reduce Heat Stress, Indore Develops Cool Roof Technology 2014 · Not yet confirmed
 - Cool Roofs for Cool Delhi, 2011 2011 · No link found
@@ -125,7 +125,7 @@ Opened and checked: 2 · Not yet confirmed: 46 · No link found: 77
 - Sub-Mission on Agricultural Mechanisation: Operational Guidelines 2020 · No link found
 - Cooling as a Service facilitating resilient agriculture and crops in India 2020 · Not yet confirmed
 - Seventeenth Report of the Standing Committee on Agriculture, Animal Husbandry, and Food Processing 2021 · Not yet confirmed
-- Renewable energy for sustainable development in India:current status, future prospects, challenges, employment, and investment opportunities 2020 · No link found
+- Renewable energy for sustainable development in India:current status, future prospects, challenges, employment, and investment opportunities 2020 · Not yet confirmed
 - DBT-BIRAC supported start up Blackfrog Technologies: Supporting the Lastmile Delivery of Vaccines 2021 · No link found
 - IRCON’s CSR initiative under COVID-19 Vaccination Program by providing Cold Chain equipments 2021 · No link found
 - Evaluating Market Response to the Appliance Standards and Labelling 2015 · No link found

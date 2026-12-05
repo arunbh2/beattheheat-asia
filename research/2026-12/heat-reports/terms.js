@@ -87,6 +87,14 @@ module.exports = {
     "percent of households own refrigerators",
   ],
   cooling_pr: ["1.6 trillion", "3.7 million jobs", "2040"],
+  // World Economic Forum with Allianz, January 2025: Insuring Against Extreme Heat: Navigating Risks in a Warming World
+  wef_insurance: ["489,000", "$2.4 trillion in productivity losses annually by 2030", "only 9% in India", "46,000 informal female workers", "Triggered by specific high temperatures in three states in India", "Though parametric insurance presents many benefits, it has limits", "more frequent payouts", "lack of awareness of the potential benefits of parametric solutions", "reduce the number of people killed by natural disasters by 76% since the 1970s", "43% increase in mortality", "air conditioner loans before an expected heatwave", "subsidized access to privately owned cool spaces", "insurance protection gap", "cooling stations, shared water tanks and shaded workspaces"],
+  // World Economic Forum story with the Asian Development Bank, 17 June 2026: Extreme heat is the next big economic risk for Asia and the Pacific
+  wef_story: ["almost twice as fast as the global average", "60% seeing an increase in unpaid labour", "Around 75% of its workers", "13 million jobs across ASEAN", "Solar panels lose efficiency above 25", "62% of cooling-related emissions", "Urban Heat and Health (HEAT) Toolkit", "In Jakarta"],
+  // McKinsey Global Institute, February 2026 (first in Mint): Addressing India's climate adaptation gap
+  mck_2026: ["about $13 billion a year on climate adaptation", "about $125 per person", "Nearly 80% of the spending would address heat stress and drought", "seven times its cost", "only one-quarter of the required amount", "average duration of debilitating heat stress", "early warning systems could help urban outdoor workers"],
+  // McKinsey Global Institute, 2020: Will India get too hot to work? (case study, Climate risk and response)
+  mck_2020: ["160-200 million", "5 percent chance of being exposed to a lethal heat wave", "approximately 15 percent by 2030", "$150-250 billion", "capital costs of up to $110 billion", "maximum air temperatures have not increased", "shifting work hours may entail"],
   // World Bank, 2026: GFDRR Annual Report 2025: Bringing Resilience to Scale
   gfdrr: [
     "GFDRR was moved to the World Bank's Infrastructure Vertical in 2025",

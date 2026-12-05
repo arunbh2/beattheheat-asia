@@ -18,6 +18,7 @@ const CSS = `.wbh-h3{font-family:var(--font-body);font-weight:700;font-size:var(
 .wbh .cs-card ul{padding-left:18px}
 .wbh .hub-grid{margin-top:12px}
 .wbh .br-ex li+li{margin-top:8px}
+.wbh q.hr-t::before,.wbh q.hr-t::after{content:none}
 `;
 
 module.exports = function build({ page, write, esc, ROOT }) {

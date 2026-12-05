@@ -8585,15 +8585,15 @@ See what we are learning, what is changing, and how it connects to protection fr
 
 ### How the work behind the commons grew
 
-Dated by the publication date of the work Common Shade draws on (1127 of 1961 works dated; 809 have no established date yet, 25 only an "online by" date; 486 links to organisations are counted apart and never dated). Common Shade began gathering this work in October 2026; the dates below are when the work was published, not when it was added.
+Dated by the publication date of the work Common Shade draws on (1128 of 1961 works dated; 808 have no established date yet, 25 only an "online by" date; 486 links to organisations are counted apart and never dated). Common Shade began gathering this work in October 2026; the dates below are when the work was published, not when it was added.
 
 - Before 2024: 473 works. Financing: 81; Institutions and plans: 64; Practical measures: 102; Experience: 23; Evidence: 203.
 
-- 2024: 197 works published (94 with a known month), 670 in all by the end of the period. Financing: 118; Institutions and plans: 90; Practical measures: 138; Experience: 44; Evidence: 280.
+- 2024: 198 works published (95 with a known month), 671 in all by the end of the period. Financing: 118; Institutions and plans: 90; Practical measures: 139; Experience: 44; Evidence: 280.
 
-- 2025: 210 works published (123 with a known month), 880 in all by the end of the period. Financing: 173; Institutions and plans: 118; Practical measures: 186; Experience: 69; Evidence: 334.
+- 2025: 210 works published (123 with a known month), 881 in all by the end of the period. Financing: 173; Institutions and plans: 118; Practical measures: 187; Experience: 69; Evidence: 334.
 
-- 2026 so far: 247 works published (143 with a known month), 1127 in all by the end of the period. Financing: 230; Institutions and plans: 138; Practical measures: 251; Experience: 98; Evidence: 410.
+- 2026 so far: 247 works published (143 with a known month), 1128 in all by the end of the period. Financing: 230; Institutions and plans: 138; Practical measures: 252; Experience: 98; Evidence: 410.
 
 ### Changes, newest first
 
@@ -10058,6 +10058,15 @@ Limits:
 - The report dates from November 2022; programmes it names may have changed since.
 - Lines on this page are Common Shade's reading of the report; its own wording decides.
 References checked (2 of 125): Global, regional, and national burden of mortality associated with non-optimal ambient temperatures from 2000 to 2019: a three-stage modelling study (2021) https://doi.org/10.1016/S2542-5196(21)00081-4; Increased labor losses and decreased adaptation potential in a warmer world (2021) https://doi.org/10.1038/s41467-021-27328-y
+## Heat as an economic risk, read for action
+https://beattheheat.asia/heat-economic-risk/
+Four documents from the worlds of insurance, development finance and consulting read heat as a risk to jobs, budgets and insurability: a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute studies of India. What each finds, in its own frame, and where the gaps lie.
+Limits:
+- These are estimates from an industry forum and a consultancy, built on their own models and scenarios; they are not peer-reviewed studies, and Common Shade has not re-run them.
+- Figures stay in their document's frame and year, in US dollars as given; they are never added together or converted.
+- A projection of risk is not a forecast of what will happen; the 2020 study's figures assume no targeted adaptation.
+- Where a story reports another body's figure (the International Labour Organization, the World Meteorological Organization), the original is that body's.
+Endnotes of the insurance report checked (0 of 74): 
 
 ## Disability and extreme heat
 
