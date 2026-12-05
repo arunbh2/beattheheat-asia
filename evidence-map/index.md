@@ -5,7 +5,7 @@ updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
-> How sure we are, cycle by cycle: 153 studies graded by kind, where evidence looks stronger than the funding we traced, and 48 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 155 studies graded by kind, where evidence looks stronger than the funding we traced, and 48 questions nobody has answered yet.
 
 What is still unknown?
 
@@ -35,7 +35,7 @@ A map of what the evidence shows firmly, what it suggests, and what nobody has m
 
 ## Cycle by cycle
 
-21 vicious cycles, 153 studies. 12 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
+21 vicious cycles, 155 studies. 12 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
 
 - **Peer-reviewed
 - **Modelled or projected
@@ -372,8 +372,8 @@ Open question: [How many heat deaths go uncounted, and which ways of counting cl
 [See this cycle on the map](https://beattheheat.asia/#loop-invisible)
 
 The overwhelmed-clinic loopEvidence emerging
-***A******************************A**A**********A**A**A**A**A**A**A*
-29 studies · 28 peer-reviewed · 10 from the region
+***A******************************A**A******A******A**A**A**A**A**A**A*
+30 studies · 29 peer-reviewed · 11 from the region
 
 Heat illness floods clinics. Overwhelmed clinics treat people later, and more cases become severe.
 
@@ -439,6 +439,9 @@ Its limit: Cross-sectional; cold climate province.
 - Peer-reviewed **[Crisis affected people with intellectual disabilities: experiences of conflict, natural hazard related disaster, and public health emergencies](https://pmc.ncbi.nlm.nih.gov/articles/PMC13381846/)** Rohwerder et al., Frontiers in Psychiatry, 2026 · global · Sample: reviewed literature
 A review finds little research focused on people with intellectual disabilities in crises, and describes disproportionate impacts and disrupted support before, during and after them. **What was measured:** service use and access **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use
 Its limit: Crises broadly, not heat.
+- Peer-reviewed **[Effects of Extreme Temperatures on Mortality and Hospitalization in Ho Chi Minh City, Vietnam](https://doi.org/10.3390/ijerph16030432)** Dang et al., International Journal of Environmental Research and Public Health, 2019 · Ho Chi Minh City, Viet Nam ·
+In a time-series study of Viet Nam's most populous city, heatwaves significantly raised the risk of death from all causes studied; their effect on hospital admissions was significant only for older people and people with respiratory diseases. **Effect:** heatwave main effect on hospitalisation: relative risk 1.28 for older people and 1.3 (95% CI 1.19 to 1.42) for respiratory diseases **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Evidence from the place studied
+Its limit: One city and its records; a time-series association, not a measure of individual exposure.
 - Modelled or projected **[PM2.5-Associated Premature Mortality Attributable to Hot-And-Polluted Episodes and the Inequality Between the Global North and South](https://pmc.ncbi.nlm.nih.gov/articles/PMC12070252/)** Huang et al., GeoHealth, 2025 · global, with country estimates · Sample: not applicable (gridded data)
 Days that are both hot and polluted became more frequent worldwide from 1990 to 2019. The authors estimate about 694,000 deaths linked to fine particles on those days, around 80% of them in the Global South, with India carrying by far the largest burden among the most affected countries. **Effect:** 694,440 deaths (95% CI 687,996 to 715,311) **What was measured:** clinical health outcome **Kind of result:** modelled result **How far it travels:** Evidence from the place studied
 Its limit: Modelled from reanalysis and a derived response function; it does not test whether a joint warning protects people better.
@@ -693,8 +696,8 @@ Open question: [Does a practical cooling package for workers' dormitories improv
 [See this cycle on the map](https://beattheheat.asia/#loop-sleep)
 
 The poverty–heat trapWell established
-*A****A******A**A**A**A**A**A**A**A**A**A*
-15 studies · 10 peer-reviewed · 12 from the region
+*A****A******A**A**A**A**A**A**A**A**A**A**A*
+16 studies · 11 peer-reviewed · 13 from the region
 
 People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable.
 
@@ -714,6 +717,9 @@ Its limit: A projection to 2030 at about 1.5 °C of warming.
 Its limit: Potential hours and income at risk, not hours actually lost.
 - Official and agency **[An Unsustainable Life: the impact of heat on health and the economy of Bangladesh](https://www.worldbank.org/en/news/press-release/2025/09/16/bangladesh-faces-health-and-economic-risks-from-rising-temperature-world-bank)** World Bank, 2025 · Bangladesh · National survey and model
 Its limit: Combines survey and modelling; the money value is an upper estimate.
+- Peer-reviewed **[Effects of occupational heat exposure on female brick workers in West Bengal, India](https://doi.org/10.3402/gha.v7.21923)** Sett et al., Global Health Action, 2014 · brickfields in West Bengal, India · Sample: 120 women (questionnaire); 40 (cardiac strain and walking speed)
+Over eight months in brickfields, women moulding bricks showed higher cardiac strain on hotter days; women carrying bricks slowed their walking to cope, and so lost part of their piece-rate earnings. **Effect:** about 2% of productivity lost for every degree of temperature rise; weekly productivity fell linearly above a maximum air temperature of 34.9°C **What was measured:** income or productivity **Kind of result:** measured result **How far it travels:** Evidence from the place studied
+Its limit: A small sample in one district's brickfields; productivity from weekly records, not wages paid.
 - Peer-reviewed **[Association between Ambient Temperature and Severe Diarrhoea in the National Capital Region, Philippines](https://pmc.ncbi.nlm.nih.gov/articles/PMC8346076/)** Chua et al., International Journal of Environmental Research and Public Health, 2021 · three districts of the National Capital Region (Philippines) · Sample: 12 years of weekly cases
 In Metro Manila, deaths from severe diarrhoea were 53% higher in the hottest weeks than at the minimum-risk temperature, and hospital admissions with dehydration 27% higher. **Effect:** 53.3% (95% CI 29.4% to 81.7%); 27.1% (0.7% to 60.4%) **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Evidence from the place studied
 Its limit: Ecological weekly data; water supply and sanitation were not measured, so how much they offset the risk is unknown.
@@ -1398,7 +1404,7 @@ Know of a study that answers one of these, or a better question? [Tell us](https
 
 This map keeps growing. Each week, a harvest asks open research services for new studies on heat and health, passive cooling and heat finance in South and Southeast Asia: Europe PMC (which includes PubMed and preprints), Crossref (including SSRN, World Bank and ADB papers), arXiv, OpenAlex (including university repositories), the World Bank’s document library and WHO’s repository. Studies set in the region that report new data are queued, with their sample size, place, climate zone, effect size, unit cost and shortcomings copied from the abstract where the abstract states them.
 
-Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 81 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
+Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 83 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
 
 - **[Heat action plans in eight Indian cities: Knowledge gaps & opportunities for intersectoral heat governance](https://pmc.ncbi.nlm.nih.gov/articles/PMC12744582/)** Peer-reviewed study · eight Indian cities · [The reactive-spending loop](#ev-reactive) · 2026-12-pmc-frontiers
 - **[Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality](https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/)** Peer-reviewed study · Ahmedabad, India · [The reactive-spending loop](#ev-reactive), [The invisible-deaths loop](#ev-invisible) · 2026-12-pmc-frontiers

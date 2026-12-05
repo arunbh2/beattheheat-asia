@@ -93,16 +93,16 @@ Read beside the low share of homes with air conditioning, the report's emphasis 
 
 ## Every reference, checked one by one
 
-The report draws on government plans, industry studies and research. A reference is linked once its source opened and its title was found there; the rest wait for a link or a further check. 21 of 125 are checked so far.
+The report draws on government plans, industry studies and research. A reference is linked once its source opened and its title was found there; the rest wait for a link or a further check. 22 of 125 are checked so far.
 
-Opened and checked: 21 · Not yet confirmed: 34 · No link found: 70
+Opened and checked: 22 · Not yet confirmed: 33 · No link found: 70
 
 - Climate risk and response: Physical hazards and socioeconomic impacts. Will India get too hot to work? McKinsey Global Institute 2020 · No link found
 - Climate Change 2021: The Physical Science Basis 2021 · Not yet confirmed
 - [G20 Climate Risk Atlas](https://doi.org/10.25424/cmcc/g20_climaterisk) 2021 · Opened and checked
 - Spring Never Came to India This Year 2022 · No link found
 - India Cooling Action Plan 2019 · No link found
-- Global, regional, and national burden of mortality associated with non-optimal ambient temperatures from 2000 to 2019: a three-stage modelling study 2021 · Not yet confirmed
+- [Global, regional, and national burden of mortality associated with non-optimal ambient temperatures from 2000 to 2019: a three-stage modelling study](https://pubmed.ncbi.nlm.nih.gov/34245712/) 2021 · Opened and checked
 - Working on a warmer planet: The impact of heat stress on labour productivity and decent work 2019 · Not yet confirmed
 - [Increased labor losses and decreased adaptation potential in a warmer world](https://doi.org/10.1038/s41467-021-27328-y) 2021 · Opened and checked
 - Cold chains and the demographic dividend 2015 · No link found

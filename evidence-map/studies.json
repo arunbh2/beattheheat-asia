@@ -1221,6 +1221,20 @@
   {
    "cycle": "clinic",
    "cycle_name": "The overwhelmed-clinic loop",
+   "title": "Effects of Extreme Temperatures on Mortality and Hospitalization in Ho Chi Minh City, Vietnam",
+   "by": "Dang et al., International Journal of Environmental Research and Public Health",
+   "year": "2019",
+   "kind": "Peer-reviewed",
+   "grade": "peer",
+   "from_region": "yes",
+   "where": "Ho Chi Minh City, Viet Nam",
+   "url": "https://doi.org/10.3390/ijerph16030432",
+   "limit": "One city and its records; a time-series association, not a measure of individual exposure.",
+   "bib": "@misc{dang2019,\n  title = {Effects of Extreme Temperatures on Mortality and Hospitalization in Ho Chi Minh City, Vietnam},\n  author = {{Dang et al., International Journal of Environmental Research and Public Health}},\n  year = {2019},\n  howpublished = {\\url{https://doi.org/10.3390/ijerph16030432}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The overwhelmed-clinic loop}\n}"
+  },
+  {
+   "cycle": "clinic",
+   "cycle_name": "The overwhelmed-clinic loop",
    "title": "PM2.5-Associated Premature Mortality Attributable to Hot-And-Polluted Episodes and the Inequality Between the Global North and South",
    "by": "Huang et al., GeoHealth",
    "year": "2025",
@@ -2029,6 +2043,20 @@
    "url": "https://www.worldbank.org/en/news/press-release/2025/09/16/bangladesh-faces-health-and-economic-risks-from-rising-temperature-world-bank",
    "limit": "Combines survey and modelling; the money value is an upper estimate.",
    "bib": "@misc{world2025,\n  title = {An Unsustainable Life: the impact of heat on health and the economy of Bangladesh},\n  author = {{World Bank}},\n  year = {2025},\n  howpublished = {\\url{https://www.worldbank.org/en/news/press-release/2025/09/16/bangladesh-faces-health-and-economic-risks-from-rising-temperature-world-bank}},\n  note = {Official and agency. Listed on Common Shade's evidence map: The poverty–heat trap}\n}"
+  },
+  {
+   "cycle": "poverty",
+   "cycle_name": "The poverty–heat trap",
+   "title": "Effects of occupational heat exposure on female brick workers in West Bengal, India",
+   "by": "Sett et al., Global Health Action",
+   "year": "2014",
+   "kind": "Peer-reviewed",
+   "grade": "peer",
+   "from_region": "yes",
+   "where": "brickfields in West Bengal, India",
+   "url": "https://doi.org/10.3402/gha.v7.21923",
+   "limit": "A small sample in one district's brickfields; productivity from weekly records, not wages paid.",
+   "bib": "@misc{sett2014,\n  title = {Effects of occupational heat exposure on female brick workers in West Bengal, India},\n  author = {{Sett et al., Global Health Action}},\n  year = {2014},\n  howpublished = {\\url{https://doi.org/10.3402/gha.v7.21923}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The poverty–heat trap}\n}"
   },
   {
    "cycle": "poverty",
