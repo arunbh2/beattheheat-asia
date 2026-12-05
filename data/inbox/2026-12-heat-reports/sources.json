@@ -230,7 +230,13 @@
   "cite": {
    "title": "Mortality risk attributable to high and low ambient temperature: a multicountry observational study",
    "year": 2015
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Mortality risk attributable to high and low ambient temperature: a multicountry observational study.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/s0140-6736(14)62114-0"
  },
  {
   "type": "source",
@@ -261,7 +267,13 @@
   "cite": {
    "title": "Heatwaves and hospitalizations due to hyperthermia in defined climate regions in the conterminous USA",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Heatwaves and hospitalizations due to hyperthermia in defined climate regions in the conterminous USA.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1007/s10661-019-7412-5"
  },
  {
   "type": "source",
@@ -278,6 +290,11 @@
   "cite": {
    "title": "All-cause and cause-specific risk of emergency transport attributable to temperature: a nationwide study",
    "year": 2015
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -295,7 +312,13 @@
   "cite": {
    "title": "New approach to identifying proper thresholds for a heat warning system using health risk increments",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "New approach to identifying proper thresholds for a heat warning system using health risk increments.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/j.envres.2018.12.059"
  },
  {
   "type": "source",
@@ -312,7 +335,13 @@
   "cite": {
    "title": "Cardiorespiratory effects of heatwaves: a systematic review and meta-analysis of global epidemiological evidence",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Cardiorespiratory effects of heatwaves: A systematic review and meta-analysis of global epidemiological evidence.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/j.envres.2019.108610"
  },
  {
   "type": "source",
@@ -329,7 +358,13 @@
   "cite": {
    "title": "Associations between high ambient temperatures and heat waves with mental health outcomes: a systematic review",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Associations between high ambient temperatures and heat waves with mental health outcomes: a systematic review.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/j.puhe.2018.06.008"
  },
  {
   "type": "source",
@@ -346,7 +381,13 @@
   "cite": {
    "title": "Temperature exposure during pregnancy and birth outcomes: an updated systematic review of epidemiological evidence",
    "year": 2017
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Temperature exposure during pregnancy and birth outcomes: An updated systematic review of epidemiological evidence.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/j.envpol.2017.02.066"
  },
  {
   "type": "source",
@@ -363,7 +404,13 @@
   "cite": {
    "title": "Degrees and dollars– health costs associated with suboptimal ambient temperature exposure",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Degrees and dollars - Health costs associated with suboptimal ambient temperature exposure.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/j.scitotenv.2019.04.398"
  },
  {
   "type": "source",
@@ -380,7 +427,13 @@
   "cite": {
    "title": "Effects of extreme temperatures on mortality and hospitalization in Ho Chi Minh City, Vietnam",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Effects of Extreme Temperatures on Mortality and Hospitalization in Ho Chi Minh City, Vietnam.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.3390/ijerph16030432"
  },
  {
   "type": "source",
@@ -397,7 +450,13 @@
   "cite": {
    "title": "Impact of heatwave on mortality under different heatwave definitions: a systematic review and meta-analysis",
    "year": 2016
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Impact of heatwave on mortality under different heatwave definitions: A systematic review and meta-analysis.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/j.envint.2016.02.007"
  },
  {
   "type": "source",
@@ -414,7 +473,13 @@
   "cite": {
    "title": "The effect of heat waves on mortality in susceptible groups: a cohort study of a mediterranean and a northern European city",
    "year": 2015
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "The effect of heat waves on mortality in susceptible groups: a cohort study of a mediterranean and a northern European City.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1186/s12940-015-0012-0"
  },
  {
   "type": "source",
@@ -431,7 +496,13 @@
   "cite": {
    "title": "Heat waves and cause-specific mortality at all ages",
    "year": 2011
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Heat waves and cause-specific mortality at all ages.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1097/ede.0b013e31823031c5"
  },
  {
   "type": "source",
@@ -448,7 +519,13 @@
   "cite": {
    "title": "Not so little differences: variation in hot weather risk to young children in New York City",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Not so little differences: variation in hot weather risk to young children in New York City.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/j.puhe.2018.06.004"
  },
  {
   "type": "source",
@@ -465,7 +542,13 @@
   "cite": {
    "title": "Impact of heat on mortality and morbidity in low and middle income countries: a review of the epidemiological evidence and considerations for future research",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Impact of heat on mortality and morbidity in low and middle income countries: A review of the epidemiological evidence and considerations for future research.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/j.envres.2019.01.010"
  },
  {
   "type": "source",
@@ -482,7 +565,13 @@
   "cite": {
    "title": "Climate change 2013: the physical science basis",
    "year": 2013
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Climate Change 2013 – The Physical Science Basis",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1017/cbo9781107415324"
  },
  {
   "type": "source",
@@ -527,7 +616,13 @@
   "cite": {
    "title": "Concurrent 2018 hot extremes across Northern Hemisphere due to human-induced climate change",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Concurrent 2018 Hot Extremes Across Northern Hemisphere Due to Human-Induced Climate Change.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1029/2019ef001189"
  },
  {
   "type": "source",
@@ -544,7 +639,13 @@
   "cite": {
    "title": "The July 2018 high temperature event in Japan could not have happened without human-induced global warming",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "The July 2018 High Temperature Event in Japan Could Not Have Happened without Human-Induced Global Warming",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.2151/sola.15a-002"
  },
  {
   "type": "source",
@@ -561,7 +662,13 @@
   "cite": {
    "title": "Quantifying excess deaths related to heatwaves under climate change scenarios: a multicountry time series modelling study",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Quantifying excess deaths related to heatwaves under climate change scenarios: A multicountry time series modelling study.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1371/journal.pmed.1002629"
  },
  {
   "type": "source",
@@ -578,7 +685,13 @@
   "cite": {
    "title": "Health risks of warming of 1·5°C, 2°C, and higher, above pre-industrial temperatures",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Health risks of warming of 1.5 °C, 2 °C, and higher, above pre-industrial temperatures",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1088/1748-9326/aac4bd"
  },
  {
   "type": "source",
@@ -595,6 +708,11 @@
   "cite": {
    "title": "Adaptation to climate change: a comparative analysis of modeling methods for heatrelated mortality",
    "year": 2017
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -612,7 +730,13 @@
   "cite": {
    "title": "Thermometry, calorimetry, and mean body temperature during heat stress",
    "year": 2013
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Thermometry, calorimetry, and mean body temperature during heat stress.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1002/cphy.c130011"
  },
  {
   "type": "source",
@@ -629,7 +753,13 @@
   "cite": {
    "title": "Interoception and autonomic nervous system reflexes thermoregulation",
    "year": 2013
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Interoception and autonomic nervous system reflexes thermoregulation.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/b978-0-444-53491-0.00007-9"
  },
  {
   "type": "source",
@@ -646,7 +776,13 @@
   "cite": {
    "title": "Cardiovascular aspects of human thermoregulation",
    "year": 1983
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Cardiovascular aspects of human thermoregulation.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1161/01.res.52.4.367"
  },
  {
   "type": "source",
@@ -663,7 +799,13 @@
   "cite": {
    "title": "Cardiovascular function in the heat-stressed human",
    "year": 2010
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Cardiovascular function in the heat-stressed human.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1111/j.1748-1716.2010.02119.x"
  },
  {
   "type": "source",
@@ -680,6 +822,11 @@
   "cite": {
    "title": "Physiology, myocardial oxygen demand",
    "year": 2019
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -697,7 +844,13 @@
   "cite": {
    "title": "Effects of air temperature on climate-sensitive mortality and morbidity outcomes in the elderly; a systematic review and meta-analysis of epidemiological evidence",
    "year": 2016
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Effects of Air Temperature on Climate-Sensitive Mortality and Morbidity Outcomes in the Elderly; a Systematic Review and Meta-analysis of Epidemiological Evidence.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/j.ebiom.2016.02.034"
  },
  {
   "type": "source",
@@ -714,7 +867,13 @@
   "cite": {
    "title": "Cause-specific risk of hospital admission related to extreme heat in older adults",
    "year": 2014
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Cause-specific risk of hospital admission related to extreme heat in older adults.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1001/jama.2014.15715"
  },
  {
   "type": "source",
@@ -731,7 +890,13 @@
   "cite": {
    "title": "Summer temperature variability and long-term survival among elderly people with chronic disease",
    "year": 2012
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Summer temperature variability and long-term survival among elderly people with chronic disease.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1073/pnas.1113070109"
  },
  {
   "type": "source",
@@ -748,7 +913,13 @@
   "cite": {
    "title": "Altered thermoregulatory responses in heart failure patients exercising in the heat",
    "year": 2016
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Altered thermoregulatory responses in heart failure patients exercising in the heat.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.14814/phy2.13022"
  },
  {
   "type": "source",
@@ -765,7 +936,13 @@
   "cite": {
    "title": "Thermoeffector responses at a fixed rate of heat production in heart failure patients",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Thermoeffector Responses at a Fixed Rate of Heat Production in Heart Failure Patients.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1249/mss.0000000000001455"
  },
  {
   "type": "source",
@@ -782,6 +959,11 @@
   "cite": {
    "title": "Global, regional, and national burden of cardiovascular diseases for 10 causes, 1990 to 2015",
    "year": 1990
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -799,6 +981,11 @@
   "cite": {
    "title": "Dehydration markedly impairs cardiovascular function in hyperthermic endurance athletes during exercise",
    "year": 1985
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -816,7 +1003,13 @@
   "cite": {
    "title": "Mechanisms by which dehydration may lead to chronic kidney disease",
    "year": 2015
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Mechanisms by Which Dehydration May Lead to Chronic Kidney Disease",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1159/000381239"
  },
  {
   "type": "source",
@@ -833,7 +1026,13 @@
   "cite": {
    "title": "Climate change and the emergent epidemic of CKD from heat stress in rural communities: the case for heat stress nephropathy",
    "year": 2016
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Climate Change and the Emergent Epidemic of CKD from Heat Stress in Rural Communities: The Case for Heat Stress Nephropathy.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.2215/cjn.13841215"
  },
  {
   "type": "source",
@@ -850,7 +1049,13 @@
   "cite": {
    "title": "Cardiovascular outcomes and all-cause mortality: exploring the interaction between CKD and cardiovascular disease",
    "year": 2006
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Cardiovascular outcomes and all-cause mortality: exploring the interaction between CKD and cardiovascular disease.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1053/j.ajkd.2006.05.021"
  },
  {
   "type": "source",
@@ -867,7 +1072,13 @@
   "cite": {
    "title": "Heat stress, dehydration, and kidney function in sugarcane cutters in El Salvador—a cross-shift study of workers at risk of Mesoamerican nephropathy",
    "year": 2015
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Heat stress, dehydration, and kidney function in sugarcane cutters in El Salvador--A cross-shift study of workers at risk of Mesoamerican nephropathy.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/j.envres.2015.07.007"
  },
  {
   "type": "source",
@@ -884,7 +1095,13 @@
   "cite": {
    "title": "Heat stroke",
    "year": 2015
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Heat Stroke",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/b978-1-4557-0306-7.00149-5"
  },
  {
   "type": "source",
@@ -901,7 +1118,13 @@
   "cite": {
    "title": "Components and mechanisms of thermal hyperpnea",
    "year": 2006
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Components and mechanisms of thermal hyperpnea",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1152/japplphysiol.00210.2006"
  },
  {
   "type": "source",
@@ -918,7 +1141,13 @@
   "cite": {
    "title": "The effects of air pollution and temperature on COPD",
    "year": 2016
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "The Effects of Air Pollution and Temperature on COPD",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.3109/15412555.2015.1089846"
  },
  {
   "type": "source",
@@ -935,6 +1164,11 @@
   "cite": {
    "title": "Heat stroke; a clinicopathologic study of 125 fatal cases",
    "year": 1946
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -952,6 +1186,11 @@
   "cite": {
    "title": "Near-fatal heat stroke during the 1995 heat wave in Chicago",
    "year": 1995
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -969,7 +1208,13 @@
   "cite": {
    "title": "Prior heat illness hospitalization and risk of early death",
    "year": 2007
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Prior heat illness hospitalization and risk of early death.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/j.envres.2007.01.003"
  },
  {
   "type": "source",
@@ -986,7 +1231,13 @@
   "cite": {
    "title": "Ambient temperature and mortality from unintentional cocaine overdose",
    "year": 1998
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Ambient temperature and mortality from unintentional cocaine overdose.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1001/jama.279.22.1795"
  },
  {
   "type": "source",
@@ -1003,7 +1254,13 @@
   "cite": {
    "title": "Heat-related deaths during the July 1995 heat wave in Chicago",
    "year": 1995
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Heat-related deaths during the July 1995 heat wave in Chicago.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1056/nejm199607113350203"
  },
  {
   "type": "source",
@@ -1020,7 +1277,13 @@
   "cite": {
    "title": "Health effects of hot weather: from awareness of risk factors to effective health protection",
    "year": 2010
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Health effects of hot weather: from awareness of risk factors to effective health protection.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/s0140-6736(09)61711-6"
  },
  {
   "type": "source",
@@ -1037,7 +1300,13 @@
   "cite": {
    "title": "Drug-induced hyperhidrosis and hypohidrosis",
    "year": 2008
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Drug-Induced Hyperhidrosis and Hypohidrosis",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.2165/00002018-200831020-00002"
  },
  {
   "type": "source",
@@ -1054,7 +1323,13 @@
   "cite": {
    "title": "Pathophysiology of brain edema and cell changes following hyperthermic brain injury",
    "year": 1998
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Pathophysiology of brain edema and cell changes following hyperthermic brain injury.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/s0079-6123(08)62043-9"
  },
  {
   "type": "source",
@@ -1071,6 +1346,11 @@
   "cite": {
    "title": "Cerebral vascular control and metabolism in heat stress",
    "year": 2011
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -1088,7 +1368,13 @@
   "cite": {
    "title": "Chronic kidney disease: global dimension and perspectives",
    "year": 2013
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Chronic kidney disease: global dimension and perspectives.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/s0140-6736(13)60687-x"
  },
  {
   "type": "source",
@@ -1105,7 +1391,13 @@
   "cite": {
    "title": "Renal fibrosis: new insights into the pathogenesis and therapeutics",
    "year": 2006
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Renal fibrosis: New insights into the pathogenesis and therapeutics",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1038/sj.ki.5000054"
  },
  {
   "type": "source",
@@ -1122,7 +1414,13 @@
   "cite": {
    "title": "Update on mechanisms of ischemic acute kidney injury",
    "year": 2006
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Update on mechanisms of ischemic acute kidney injury.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1681/asn.2006010017"
  },
  {
   "type": "source",
@@ -1139,7 +1437,13 @@
   "cite": {
    "title": "Chronic kidney disease and cardiovascular risk: epidemiology, mechanisms, and prevention",
    "year": 2013
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Chronic kidney disease and cardiovascular risk: epidemiology, mechanisms, and prevention",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/s0140-6736(13)60595-4"
  },
  {
   "type": "source",
@@ -1156,7 +1460,13 @@
   "cite": {
    "title": "Body temperature regulation in diabetes",
    "year": 2016
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Body temperature regulation in diabetes.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1080/23328940.2015.1131506"
  },
  {
   "type": "source",
@@ -1173,7 +1483,13 @@
   "cite": {
    "title": "Ad libitum water consumption off-sets the thermal and cardiovascular strain exacerbated by dehydration during a 3-h simulated heatwave",
    "year": 2020
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Ad libitum water consumption off-sets the thermal and cardiovascular strain exacerbated by dehydration during a 3-h simulated heatwave.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1007/s00421-019-04283-7"
  },
  {
   "type": "source",
@@ -1190,7 +1506,13 @@
   "cite": {
    "title": "Heat stroke",
    "year": 2011
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Heat Stroke",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1007/springerreference_300884"
  },
  {
   "type": "source",
@@ -1207,7 +1529,13 @@
   "cite": {
    "title": "The rate-pressure product as an index of myocardial oxygen consumption during exercise in patients with angina pectoris",
    "year": 1978
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "The rate-pressure product as an index of myocardial oxygen consumption during exercise in patients with angina pectoris.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1161/01.cir.57.3.549"
  },
  {
   "type": "source",
@@ -1224,7 +1552,13 @@
   "cite": {
    "title": "The impact of heat waves on children’s health: a systematic review",
    "year": 2014
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "The impact of heat waves on children’s health: a systematic review",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1007/s00484-013-0655-x"
  },
  {
   "type": "source",
@@ -1241,7 +1575,13 @@
   "cite": {
    "title": "Thermoregulation during heat exposure of young children compared to their mothers",
    "year": 1995
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Thermoregulation during heat exposure of young children compared to their mothers.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1007/bf00964108"
  },
  {
   "type": "source",
@@ -1258,7 +1598,13 @@
   "cite": {
    "title": "Daily average temperature and mortality among the elderly: a meta-analysis and systematic review of epidemiological evidence",
    "year": 2012
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Daily average temperature and mortality among the elderly: a meta-analysis and systematic review of epidemiological evidence.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1007/s00484-011-0497-3"
  },
  {
   "type": "source",
@@ -1275,7 +1621,13 @@
   "cite": {
    "title": "Nonuniform, age-related decrements in regional sweating and skin blood flow",
    "year": 2013
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Nonuniform, age-related decrements in regional sweating and skin blood flow.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1152/ajpregu.00290.2013"
  },
  {
   "type": "source",
@@ -1292,7 +1644,13 @@
   "cite": {
    "title": "Cocaine’s appetite for fat and the consequences on body weight",
    "year": 2015
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Cocaine’s appetite for fat and the consequences on body weight",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.3109/00952990.2014.966196"
  },
  {
   "type": "source",
@@ -1309,6 +1667,11 @@
   "cite": {
    "title": "Mechanism of cocaineinduced hyperthermia in humans",
    "year": 2002
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -1326,7 +1689,13 @@
   "cite": {
    "title": "Heat tolerance following diuretic induced dehydration",
    "year": 1976
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Heat tolerance following diuretic induced dehydration",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1249/00005768-197600840-00008"
  },
  {
   "type": "source",
@@ -1343,7 +1712,13 @@
   "cite": {
    "title": "Thermoregulatory, cardiovascular, and psychophysical response to alcohol in men in 40 degrees C water",
    "year": 1992
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Thermoregulatory, cardiovascular, and psychophysical response to alcohol in men in 40 degrees C water",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1152/jappl.1992.72.6.2099"
  },
  {
   "type": "source",
@@ -1360,7 +1735,13 @@
   "cite": {
    "title": "Effects of alcohol on thermoregulation during mild heat exposure in humans",
    "year": 2005
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Effects of alcohol on thermoregulation during mild heat exposure in humans",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/j.alcohol.2005.09.002"
  },
  {
   "type": "source",
@@ -1377,7 +1758,13 @@
   "cite": {
    "title": "Effects of ethanol on thermoregulation",
    "year": 1983
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Effects of ethanol on thermoregulation.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/0163-7258(83)90018-9"
  },
  {
   "type": "source",
@@ -1394,6 +1781,11 @@
   "cite": {
    "title": "The alcohol hangover",
    "year": 2000
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -1411,7 +1803,13 @@
   "cite": {
    "title": "Decision-making deficits, linked to a dysfunctional ventromedial prefrontal cortex, revealed in alcohol and stimulant abusers",
    "year": 2001
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Decision-making deficits, linked to a dysfunctional ventromedial prefrontal cortex, revealed in alcohol and stimulant abusers",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/s0028-3932(00)00136-6"
  },
  {
   "type": "source",
@@ -1428,7 +1826,13 @@
   "cite": {
    "title": "Sudden death in young soldiers. High incidence of syncope prior to death",
    "year": 1988
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Sudden death in young soldiers. High incidence of syncope prior to death.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1378/chest.93.2.345"
  },
  {
   "type": "source",
@@ -1445,7 +1849,13 @@
   "cite": {
    "title": "Human temperature regulation when given the opportunity to behave",
    "year": 2013
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Human temperature regulation when given the opportunity to behave.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1007/s00421-012-2544-0"
  },
  {
   "type": "source",
@@ -1462,7 +1872,13 @@
   "cite": {
    "title": "Mechanisms and controllers of eccrine sweating in humans",
    "year": 2010
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Mechanisms and controllers of eccrine sweating in humans",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.2741/s94"
  },
  {
   "type": "source",
@@ -1479,7 +1895,13 @@
   "cite": {
    "title": "The effect of heat waves on mental health in a temperate Australian city",
    "year": 2008
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "The effect of heat waves on mental health in a temperate Australian city.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1289/ehp.11339"
  },
  {
   "type": "source",
@@ -1496,7 +1918,13 @@
   "cite": {
    "title": "Independent influence of spinal cord injury level on thermoregulation during exercise",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Independent Influence of Spinal Cord Injury Level on Thermoregulation during Exercise",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1249/mss.0000000000001978"
  },
  {
   "type": "source",
@@ -1513,7 +1941,13 @@
   "cite": {
    "title": "A good night’s sleep and the habit of net use: perceptions of risk and reasons for bed net use in Bukoba and Zanzibar",
    "year": 2013
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "A good night’s sleep and the habit of net use: perceptions of risk and reasons for bed net use in Bukoba and Zanzibar",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1186/1475-2875-12-203"
  },
  {
   "type": "source",
@@ -1530,7 +1964,13 @@
   "cite": {
    "title": "Reported reasons for not using a mosquito net when one is available: a review of the published literature",
    "year": 2011
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Reported reasons for not using a mosquito net when one is available: a review of the published literature.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1186/1475-2875-10-83"
  },
  {
   "type": "source",
@@ -1547,6 +1987,11 @@
   "cite": {
    "title": "Hyperthermia deaths among children in parked vehicles: an analysis of 231 fatalities in the United States, 1999–2007",
    "year": 1999
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -1564,7 +2009,13 @@
   "cite": {
    "title": "Simplicity lacks robustness when projecting heat-health outcomes in a changing climate",
    "year": 2020
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Simplicity lacks robustness when projecting heat-health outcomes in a changing climate.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1038/s41467-020-19994-1"
  },
  {
   "type": "source",
@@ -1581,6 +2032,11 @@
   "cite": {
    "title": "Life-threatening events during endurance sports. Is heat stroke more prevalent than arrhythmic death? J Am Coll Cardiol 2014; 64: 463–69",
    "year": 2014
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -1598,7 +2054,13 @@
   "cite": {
    "title": "Heat balance when wearing protective clothing",
    "year": 1999
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Heat balance when wearing protective clothing.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1093/annhyg/43.5.289"
  },
  {
   "type": "source",
@@ -1615,7 +2077,13 @@
   "cite": {
    "title": "Activity modification in heat: critical assessment of guidelines across athletic, occupational, and military settings in the USA",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Activity modification in heat: critical assessment of guidelines across athletic, occupational, and military settings in the USA",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1007/s00484-019-01673-6"
  },
  {
   "type": "source",
@@ -1632,6 +2100,11 @@
   "cite": {
    "title": "The epidemiology and management of exertional heat illnesses in high school sports during the 2012/2013–2016/2017 academic years",
    "year": 2012
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -1649,7 +2122,13 @@
   "cite": {
    "title": "The last Summer Olympics? Climate change, health, and work outdoors",
    "year": 2016
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "The last Summer Olympics? Climate change, health, and work outdoors.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/s0140-6736(16)31335-6"
  },
  {
   "type": "source",
@@ -1666,6 +2145,11 @@
   "cite": {
    "title": "Amputees",
    "year": 2014
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -1683,7 +2167,13 @@
   "cite": {
    "title": "Infographic. Thermoregulatory impairment in athletes with a spinal cord injury",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Infographic. Thermoregulatory impairment in athletes with a spinal cord injury.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1136/bjsports-2018-099853"
  },
  {
   "type": "source",
@@ -1700,7 +2190,13 @@
   "cite": {
    "title": "Heat-related issues and practical applications for Paralympic athletes at Tokyo 2020",
    "year": 2020
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Heat-related issues and practical applications for Paralympic athletes at Tokyo 2020.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1080/23328940.2019.1617030"
  },
  {
   "type": "source",
@@ -1717,6 +2213,11 @@
   "cite": {
    "title": "Thermoregulation in multiple sclerosis",
    "year": 1985
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -1734,7 +2235,13 @@
   "cite": {
    "title": "Australian community sport extreme heat policies: limitations and opportunities for improvement",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Australian community sport extreme heat policies: Limitations and opportunities for improvement",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/j.jsams.2018.01.003"
  },
  {
   "type": "source",
@@ -1751,7 +2258,13 @@
   "cite": {
    "title": "Wet-bulb globe temperature (WBGT)—its history and its limitations",
    "year": 2008
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Wet-bulb globe temperature (WBGT)--its history and its limitations.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/j.jsams.2007.07.003"
  },
  {
   "type": "source",
@@ -1782,6 +2295,11 @@
   "cite": {
    "title": "Thermal indices and thermophysiological modeling for heat stress",
    "year": 2011
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -1799,7 +2317,13 @@
   "cite": {
    "title": "Maximum skin wettedness following aerobic training with and without heat acclimation",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Maximum Skin Wettedness after Aerobic Training with and without Heat Acclimation",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1249/mss.0000000000001439"
  },
  {
   "type": "source",
@@ -1816,7 +2340,13 @@
   "cite": {
    "title": "Running economy, not aerobic fitness, independently alters thermoregulatory responses during treadmill running",
    "year": 2014
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Running economy, not aerobic fitness, independently alters thermoregulatory responses during treadmill running.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1152/japplphysiol.00665.2014"
  },
  {
   "type": "source",
@@ -1833,7 +2363,13 @@
   "cite": {
    "title": "Climate change may alter human physical activity patterns",
    "year": 2017
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Climate change may alter human physical activity patterns",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1038/s41562-017-0097"
  },
  {
   "type": "source",
@@ -1850,7 +2386,13 @@
   "cite": {
    "title": "Physical activity levels of older community-dwelling adults are influenced by summer weather variables",
    "year": 2009
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Physical activity levels of older community-dwelling adults are influenced by summer weather variables.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1139/h09-004"
  },
  {
   "type": "source",
@@ -1867,7 +2409,13 @@
   "cite": {
    "title": "What effect will a few degrees of climate change have on human heat balance? Implications for human activity",
    "year": 2011
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "What effect will a few degrees of climate change have on human heat balance? Implications for human activity.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1007/s00484-010-0320-6"
  },
  {
   "type": "source",
@@ -1898,7 +2446,13 @@
   "cite": {
    "title": "Metabolic energy cost of workers in agriculture, construction, manufacturing, tourism, and transportation industries",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Metabolic energy cost of workers in agriculture, construction, manufacturing, tourism, and transportation industries.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.2486/indhealth.2018-0075"
  },
  {
   "type": "source",
@@ -1915,7 +2469,13 @@
   "cite": {
    "title": "Time-motion analysis as a novel approach for evaluating the impact of environmental heat exposure on labor loss in agriculture workers",
    "year": 2017
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Time-motion analysis as a novel approach for evaluating the impact of environmental heat exposure on labor loss in agriculture workers",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1080/23328940.2017.1338210"
  },
  {
   "type": "source",
@@ -1932,7 +2492,13 @@
   "cite": {
    "title": "Prolonged self-paced exercise in the heat—environmental factors affecting performance",
    "year": 2016
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Prolonged self-paced exercise in the heat - environmental factors affecting performance.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1080/23328940.2016.1216257"
  },
  {
   "type": "source",
@@ -1949,7 +2515,13 @@
   "cite": {
    "title": "Heat stress causes substantial labour productivity loss in Australia",
    "year": 2015
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Heat stress causes substantial labour productivity loss in Australia",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1038/nclimate2623"
  },
  {
   "type": "source",
@@ -1966,7 +2538,13 @@
   "cite": {
    "title": "Heatwave and workrelated injuries and illnesses in Adelaide, Australia: a case-crossover analysis using the Excess Heat Factor (EHF) as a universal heatwave index",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Heatwave and work-related injuries and illnesses in Adelaide, Australia: a case-crossover analysis using the Excess Heat Factor (EHF) as a universal heatwave index",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1007/s00420-018-1376-6"
  },
  {
   "type": "source",
@@ -1983,7 +2561,13 @@
   "cite": {
    "title": "An evaluation of the physiological strain experienced by electrical utility workers in North America",
    "year": 2015
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "An Evaluation of the Physiological Strain Experienced by Electrical Utility Workers in North America.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1080/15459624.2015.1043054"
  },
  {
   "type": "source",
@@ -2000,6 +2584,11 @@
   "cite": {
    "title": "Performance in the heatphysiological factors of importance for hyperthermia-induced fatigue",
    "year": 2014
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -2017,7 +2606,13 @@
   "cite": {
    "title": "Performance in complex motor tasks deteriorates in hyperthermic humans",
    "year": 2017
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Performance in complex motor tasks deteriorates in hyperthermic humans",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1080/23328940.2017.1368877"
  },
  {
   "type": "source",
@@ -2034,7 +2629,13 @@
   "cite": {
    "title": "Suppression of cognitive function in hyperthermia; from the viewpoint of executive and inhibitive cognitive processing",
    "year": 2017
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Suppression of cognitive function in hyperthermia; From the viewpoint of executive and inhibitive cognitive processing.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1038/srep43528"
  },
  {
   "type": "source",
@@ -2051,7 +2652,13 @@
   "cite": {
    "title": "Workers’ health and productivity under occupational heat strain: a systematic review and meta-analysis",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Workers' health and productivity under occupational heat strain: a systematic review and meta-analysis",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/s2542-5196(18)30237-7"
  },
  {
   "type": "source",
@@ -2068,7 +2675,13 @@
   "cite": {
    "title": "High prevalence of hypohydration in occupations with heat stress-perspectives for performance in combined cognitive and motor tasks",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "High prevalence of hypohydration in occupations with heat stress-Perspectives for performance in combined cognitive and motor tasks.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1371/journal.pone.0205321"
  },
  {
   "type": "source",
@@ -2085,7 +2698,13 @@
   "cite": {
    "title": "Interaction between indoor occupational heat stress and environmental temperature elevations during heat waves",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Interaction between Indoor Occupational Heat Stress and Environmental Temperature Elevations during Heat Waves",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1175/wcas-d-19-0024.1"
  },
  {
   "type": "source",
@@ -2102,7 +2721,13 @@
   "cite": {
    "title": "Two decades of urban climate research: a review of turbulence, exchanges of energy and water, and the urban heat island",
    "year": 2003
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Two decades of urban climate research: a review of turbulence, exchanges of energy and water, and the urban heat island",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1002/joc.859"
  },
  {
   "type": "source",
@@ -2119,6 +2744,11 @@
   "cite": {
    "title": "Is the urban heat island intensity relevant for heat mitigation studies? Urban Clim 2020; 31: 100541",
    "year": 2020
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -2136,7 +2766,13 @@
   "cite": {
    "title": "Urban heat island intensity and spatial variability by synoptic weather type in the northeast US",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Urban heat island intensity and spatial variability by synoptic weather type in the northeast U.S.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/j.uclim.2017.09.001"
  },
  {
   "type": "source",
@@ -2153,7 +2789,13 @@
   "cite": {
    "title": "Impacts of urban albedo increase on local air temperature at daily–annual time scales: model results and synthesis of previous work",
    "year": 2010
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Impacts of Urban Albedo Increase on Local Air Temperature at Daily–Annual Time Scales: Model Results and Synthesis of Previous Work",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1175/2010jamc2356.1"
  },
  {
   "type": "source",
@@ -2170,7 +2812,13 @@
   "cite": {
    "title": "Interaction between urban microclimate and electric air-conditioning energy consumption during high temperature season",
    "year": 2014
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Interaction between urban microclimate and electric air-conditioning energy consumption during high temperature season",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/j.apenergy.2013.11.057"
  },
  {
   "type": "source",
@@ -2187,7 +2835,13 @@
   "cite": {
    "title": "Contribution of air conditioning adoption to future energy use under global warming",
    "year": 2015
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Contribution of air conditioning adoption to future energy use under global warming.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1073/pnas.1423558112"
  },
  {
   "type": "source",
@@ -2204,7 +2858,13 @@
   "cite": {
    "title": "On the prediction of air and pollutant exchange rates in street canyons of different aspect ratios using large-eddy simulation",
    "year": 2005
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "On the prediction of air and pollutant exchange rates in street canyons of different aspect ratios using large-eddy simulation",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/j.atmosenv.2004.08.036"
  },
  {
   "type": "source",
@@ -2221,7 +2881,13 @@
   "cite": {
    "title": "Strategic guidelines for street canyon geometry to achieve sustainable street air quality",
    "year": 2001
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Strategic guidelines for street canyon geometry to achieve sustainable street air quality",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/s1352-2310(01)00212-6"
  },
  {
   "type": "source",
@@ -2238,6 +2904,11 @@
   "cite": {
    "title": "Mortality related to air pollution with the Moscow heat wave and wildfire of 2010",
    "year": 2010
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -2255,7 +2926,13 @@
   "cite": {
    "title": "The human core of the shared socioeconomic pathways: population scenarios by age, sex and level of education for all countries to 2100",
    "year": 2017
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "The human core of the shared socioeconomic pathways: Population scenarios by age, sex and level of education for all countries to 2100.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/j.gloenvcha.2014.06.004"
  },
  {
   "type": "source",
@@ -2272,7 +2949,13 @@
   "cite": {
    "title": "The urban heat island: implications for health in a changing environment",
    "year": 2017
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "The Urban Heat Island: Implications for Health in a Changing Environment",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1007/s40572-017-0150-3"
  },
  {
   "type": "source",
@@ -2289,7 +2972,13 @@
   "cite": {
    "title": "Rising temperatures, human health, and the role of adaptation",
    "year": 2015
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Rising Temperatures, Human Health, and the Role of Adaptation",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1007/s40641-015-0016-4"
  },
  {
   "type": "source",
@@ -2306,7 +2995,13 @@
   "cite": {
    "title": "Half a degree and rapid socioeconomic development matter for heatwave risk",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Half a degree and rapid socioeconomic development matter for heatwave risk",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1038/s41467-018-08070-4"
  },
  {
   "type": "source",
@@ -2323,6 +3018,11 @@
   "cite": {
    "title": "Changes in climate extremes and their impacts on the natural physical environment",
    "year": 2012
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -2340,6 +3040,11 @@
   "cite": {
    "title": "Impacts of 1·5°C global warming on natural and human systems",
    "year": 2018
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -2357,7 +3062,13 @@
   "cite": {
    "title": "State-of-the-art global models underestimate impacts from climate extremes",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "State-of-the-art global models underestimate impacts from climate extremes.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1038/s41467-019-08745-6"
  },
  {
   "type": "source",
@@ -2374,7 +3085,13 @@
   "cite": {
    "title": "Increasing mitigation ambition to meet the Paris Agreement’s temperature goal avoids substantial heat-related mortality in US cities",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Increasing mitigation ambition to meet the Paris Agreement’s temperature goal avoids substantial heat-related mortality in U.S. cities",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1126/sciadv.aau4373"
  },
  {
   "type": "source",
@@ -2391,7 +3108,13 @@
   "cite": {
    "title": "Extreme heat-related mortality avoided under Paris Agreement goals",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Extreme heat-related mortality avoided under Paris Agreement goals.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1038/s41558-018-0210-1"
  },
  {
   "type": "source",
@@ -2408,7 +3131,13 @@
   "cite": {
    "title": "A multi-country analysis on potential adaptive mechanisms to cold and heat in a changing climate",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "A multi-country analysis on potential adaptive mechanisms to cold and heat in a changing climate",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/j.envint.2017.11.006"
  },
  {
   "type": "source",
@@ -2425,7 +3154,13 @@
   "cite": {
    "title": "Global exposure and vulnerability to multi-sector development and climate change hotspots",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Global exposure and vulnerability to multi-sector development and climate change hotspots",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1088/1748-9326/aabf45"
  },
  {
   "type": "source",
@@ -2442,7 +3177,13 @@
   "cite": {
    "title": "Assessing ozone-related health impacts under a changing climate",
    "year": 2004
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Assessing ozone-related health impacts under a changing climate.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1289/ehp.7163"
  },
  {
   "type": "source",
@@ -2459,7 +3200,13 @@
   "cite": {
    "title": "Santa Ana winds of Southern California impact PM2.5 with and without smoke from wildfires",
    "year": 2020
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Santa Ana Winds of Southern California Impact PM2.5 With and Without Smoke From Wildfires.",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1029/2019gh000225"
  },
  {
   "type": "source",
@@ -2490,6 +3237,11 @@
   "cite": {
    "title": "Climate risk and response: Physical hazards and socioeconomic impacts. Will India get too hot to work? McKinsey Global Institute",
    "year": 2020
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -2507,7 +3259,13 @@
   "cite": {
    "title": "Climate Change 2021: The Physical Science Basis",
    "year": 2021
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Climate Change 2021 - The Physical Science Basis",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1163/9789004322714_cclc_2021-0258-876"
  },
  {
   "type": "source",
@@ -2538,6 +3296,11 @@
   "cite": {
    "title": "Spring Never Came to India This Year",
    "year": 2022
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -2555,6 +3318,11 @@
   "cite": {
    "title": "India Cooling Action Plan",
    "year": 2019
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -2572,7 +3340,13 @@
   "cite": {
    "title": "Working on a warmer planet: The impact of heat stress on labour productivity and decent work",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Working on a WARMER planet The impact of heat stress on labour productivity  and decent work",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1163/9789004322714_cclc_2019-0196-546"
  },
  {
   "type": "source",
@@ -2589,6 +3363,11 @@
   "cite": {
    "title": "Cold chains and the demographic dividend",
    "year": 2015
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -2662,6 +3441,11 @@
   "cite": {
    "title": "Climate Investment Opportunities in South Asia: An IFC Analysis",
    "year": 2017
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -2679,6 +3463,11 @@
   "cite": {
    "title": "Jobs, Growth and Sustainability: A New Social Contract for India’s Recovery",
    "year": 2020
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -2710,6 +3499,11 @@
   "cite": {
    "title": "District Energy in Cities Initiative: National District Cooling Potential Study for India",
    "year": 2021
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -2741,7 +3535,13 @@
   "cite": {
    "title": "Nature-based Solutions to address global societal challenges",
    "year": 2016
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Nature-based solutions to address global societal challenges",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.2305/iucn.ch.2016.13.en"
  },
  {
   "type": "source",
@@ -2758,6 +3558,11 @@
   "cite": {
    "title": "Taking Action for Urban Nature: Business Model Catalogue, NATURVATION Guide",
    "year": 2019
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -2803,6 +3608,11 @@
   "cite": {
    "title": "Cold Chain Technologies - Transforming Food Supply Chains",
    "year": 2017
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -2820,6 +3630,11 @@
   "cite": {
    "title": "Strategy Document: discussion on Cold-chain Development",
    "year": 2016
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -2837,6 +3652,11 @@
   "cite": {
    "title": "India’s UJALLA Story",
    "year": null
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -2868,6 +3688,11 @@
   "cite": {
    "title": "India Passenger Car Air Conditioners Market By Vehicle Type (Hatchback, MUV, Sedan & CUV), By Technology (Automatic & Manual/Semi-Automatic), By Compressor Type (Variable Displacement & Fixed Displacement), Competition Forecast & Opportunities, 2023",
    "year": 2018
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -2885,6 +3710,11 @@
   "cite": {
    "title": "Demand Analysis for Cooling by Sector in India in 2027",
    "year": 2018
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -2916,6 +3746,11 @@
   "cite": {
    "title": "Jal Jeevan Mission: 52% rural households covered, tap water mission in key phase",
    "year": 2022
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -2947,6 +3782,11 @@
   "cite": {
    "title": "Building back better: How climate-friendly cooling can support a clean, resilientCOVID-19 recovery",
    "year": 2020
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -2964,6 +3804,11 @@
   "cite": {
    "title": "India Third Biennial Update Report to The United Nations Framework Convention on Climate Change",
    "year": 2021
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -2981,6 +3826,11 @@
   "cite": {
    "title": "Developing cost-effective and low- carbon options to meet India’s space cooling demand in urban residential buildings through 2050",
    "year": 2020
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -2998,7 +3848,13 @@
   "cite": {
    "title": "Evaluation of the impact of the surrounding urban morphology on building energy consumption",
    "year": 2011
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Evaluation of the impact of the surrounding urban morphology on building energy consumption",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/j.solener.2010.11.002"
  },
  {
   "type": "source",
@@ -3015,6 +3871,11 @@
   "cite": {
    "title": "Not passing on passive cooling: how philanthropy can help accelerate passive cooling solutions and their climate benefits",
    "year": 2021
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3032,6 +3893,11 @@
   "cite": {
    "title": "Growth of Electricity Sector in India from 1947-2020",
    "year": 2020
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3049,6 +3915,11 @@
   "cite": {
    "title": "India Energy Security Scenarios Version 2.0",
    "year": 2015
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3066,6 +3937,11 @@
   "cite": {
    "title": "Energy Conservation Building Code",
    "year": 2017
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3097,6 +3973,11 @@
   "cite": {
    "title": "India Cooling Action Plan: Operationalizing Space Cooling Recommendations",
    "year": 2021
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3114,6 +3995,11 @@
   "cite": {
    "title": "State Energy Efficiency Index 2020",
    "year": 2021
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3131,6 +4017,11 @@
   "cite": {
    "title": "Roadmap to fast track adoption and implementation of Energy Conservation Building Code (ECBC) at the urban and local level",
    "year": 2017
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3148,6 +4039,11 @@
   "cite": {
    "title": "Mainstreaming Super-Efficient Appliances in India",
    "year": 2019
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3193,6 +4089,11 @@
   "cite": {
    "title": "The promise of trigeneration",
    "year": 2019
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3210,7 +4111,13 @@
   "cite": {
    "title": "Global trends in urban electricity demands for cooling and heating",
    "year": 2017
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Global trends in urban electricity demands for cooling and heating",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/j.energy.2017.03.095"
  },
  {
   "type": "source",
@@ -3227,6 +4134,11 @@
   "cite": {
    "title": "Defining Overheating Evidence Review",
    "year": 2015
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3244,6 +4156,11 @@
   "cite": {
    "title": "Reducing Urban Heat Islands: Compendium of Strategies, United States Environmental Protection Agency",
    "year": 2008
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3261,7 +4178,13 @@
   "cite": {
    "title": "Cooling the cities—a review of reflective and green roof mitigation technologies to fight heat island and improve comfort in urban environments",
    "year": 2014
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Cooling the cities – A review of reflective and green roof mitigation technologies to fight heat island and improve comfort in urban environments",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1016/j.solener.2012.07.003"
  },
  {
   "type": "source",
@@ -3278,6 +4201,11 @@
   "cite": {
    "title": "Beating the Heat: A Sustainable Cooling Handbook for Cities",
    "year": 2021
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3309,6 +4237,11 @@
   "cite": {
    "title": "Cool Roofs for Cool Delhi, 2011",
    "year": 2011
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3340,6 +4273,11 @@
   "cite": {
    "title": "New Cool Roof Programs in India – Hyderabad (Part 1)",
    "year": 2019
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3357,6 +4295,11 @@
   "cite": {
    "title": "Cities, Nature and Innovation: New Directions",
    "year": 2020
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3416,6 +4359,11 @@
   "cite": {
    "title": "Market Assessment for Super-Efficient Air Conditioners",
    "year": 2021
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3447,6 +4395,11 @@
   "cite": {
    "title": "4 lakh jobs, Rs 7,920 crore investment: The perks of PLI for white goods",
    "year": 2021
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3464,6 +4417,11 @@
   "cite": {
    "title": "NCEEP will help EESL in building a strong ESCO market",
    "year": 2021
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3495,6 +4453,11 @@
   "cite": {
    "title": "Rapid Assessment of five Indian Cities, Thane",
    "year": 2017
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3526,6 +4489,11 @@
   "cite": {
    "title": "Cities Action on Efficient, Climate Friendly Cooling",
    "year": 2019
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3585,6 +4553,11 @@
   "cite": {
    "title": "Special Report on Climate Change and Land",
    "year": 2019
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3602,6 +4575,11 @@
   "cite": {
    "title": "The Food Wastage & Cold Storage Infrastructure Relationship in India: Developing Realistic Solutions",
    "year": 2015
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3647,6 +4625,11 @@
   "cite": {
    "title": "Cold Chain Development for Fruits & Vegetables in India",
    "year": 2016
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3664,6 +4647,11 @@
   "cite": {
    "title": "Awareness Program on Cold-chain Schemes",
    "year": null
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3709,6 +4697,11 @@
   "cite": {
    "title": "Cold Chain Energy Efficiency in India: Analysis of Energy Efficiency Opportunities in Packhouses",
    "year": 2022
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3740,6 +4733,11 @@
   "cite": {
    "title": "Haryana to set up 200 pack-houses for vegetables and fruits",
    "year": 2020
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3771,6 +4769,11 @@
   "cite": {
    "title": "Gramin Agricultural Markets: Two years on, just 6% haats upgraded",
    "year": 2021
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3788,6 +4791,11 @@
   "cite": {
    "title": "Sub-Mission on Agricultural Mechanisation: Operational Guidelines",
    "year": 2020
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-05"
   }
  },
  {
@@ -3833,7 +4841,13 @@
   "cite": {
    "title": "Renewable energy for sustainable development in India:current status, future prospects, challenges, employment, and investment opportunities",
    "year": 2020
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Renewable energy for sustainable development in India: current status, future prospects, challenges, employment, and investment opportunities",
+   "on": "2026-12-05"
+  },
+  "url": "https://doi.org/10.1186/s13705-019-0232-1"
  },
  {
   "type": "source",
