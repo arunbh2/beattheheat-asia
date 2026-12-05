@@ -3,7 +3,7 @@
 One Cloudflare Worker that serves the site's own data, read-only:
 
 - REST at `/v1/*`, described by OpenAPI 3.1 at `/v1/openapi.json`
-- a stateless remote MCP server at `/mcp` (Streamable HTTP, `createMcpHandler` from `agents/mcp/server`), with seven read-only tools
+- a stateless remote MCP server at `/mcp` (Streamable HTTP, `createMcpHandler` from `agents/mcp/server`), with eight read-only tools
 
 The Worker has no database, accounts, keys, Durable Objects or logs of what is asked. The site owner approved this exception to the "GitHub Pages only" and "no new dependencies" rules in December 2026. The exception covers this folder only, the free Workers plan, and the packages pinned in `package.json`.
 

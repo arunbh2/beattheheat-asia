@@ -98,15 +98,23 @@ const LC = path.join(ROOT, "research", "2026-10", "lancet-countdown-2026", "refe
 if (fs.existsSync(LC)) JSON.parse(fs.readFileSync(LC, "utf8")).forEach(r => add(r.link, r.cite, "lancet", "Lancet Countdown 2026, in plain language", r.n, { no: r.n >= 1 ? r.n : null, scholar: !r.url }));
 
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+// AIDMI's Southasiadisasters.net heat issues: their own group, in issue order, rendered with AIDMI's credit and quotes
+// (tools/aidmi-corpus-text.js holds the words, shared with the Evidence map, llms-full.txt and the partner API)
+const AIDMI = require("./aidmi-corpus-text.js");
+AIDMI.issues().forEach((issue, order) => {
+  const k = norm(issue.url), had = items.get(k);
+  items.set(k, { url: issue.url, label: issue.label, kinds: new Set(["aidmi"]), where: had ? had.where : new Set(), order, aidmi: issue });
+});
 const all = [...items.values()].map(it => ({ ...it, label: it.label || domainOf(it.url), domain: domainOf(it.url),
-  kind: ["lancet", "media", "news", "ref", "data"].find(k => it.kinds.has(k)) || "org" }));
+  kind: ["aidmi", "lancet", "media", "news", "ref", "data"].find(k => it.kinds.has(k)) || "org" }));
 const sortKey = s => s.toLowerCase().replace(/^(the|a|an)\s+/, "").replace(/[^a-z0-9]/g, "");
-all.sort((a, b) => (a.kind === b.kind && (a.kind === "lancet" || a.kind === "news" || a.kind === "media") ? (a.order ?? 0) - (b.order ?? 0) : sortKey(a.label).localeCompare(sortKey(b.label))));
+all.sort((a, b) => (a.kind === b.kind && (a.kind === "lancet" || a.kind === "news" || a.kind === "media" || a.kind === "aidmi") ? (a.order ?? 0) - (b.order ?? 0) : sortKey(a.label).localeCompare(sortKey(b.label))));
 const GROUPS = [
   { id: "news", short: "from Heat in the news", kind: "news", h: "Heat in the news", p: "Every headline and new paper that has appeared on Heat in the news, newest first. The live page shows the latest two weeks of news and four months of research; this list keeps them all. Headlines are the outlets’ own; listing one is not an endorsement of its framing." },
   { id: "media", short: "news articles on heat, 2018–2026", kind: "media", h: "How heat is reported: a bibliography", p: "News articles on extreme heat in South and Southeast Asia, read on How heat is reported: 71 from a curated bibliography (2018 to 2026, newest first), then 32 from a pilot review in ten languages, each opened and checked in October 2026. Several are syndicated columns or wire stories. Headlines are the outlets’ own; listing one is not an endorsement of its framing." },
   { id: "lancet", short: "from the Lancet Countdown 2026", kind: "lancet", h: "The Lancet Countdown 2026 and its references", p: "The 2026 report of the Lancet Countdown on health and climate change, its appendix, and every reference it cites, numbered as in the report. Where a reference has no web address, the link searches for it on Google Scholar." },
   { id: "research", short: "research, reports and guidance", kind: "ref", h: "Research, reports and guidance", p: "Papers, reports, guidance, news and datasets cited as evidence anywhere on the site." },
+  { id: "aidmi", short: AIDMI.SHORT, kind: "aidmi", h: AIDMI.TITLE, p: `${AIDMI.INTRO} ${AIDMI.LIMITS} ${AIDMI.RIGHTS}` },
   { id: "organisations", short: "organisations", kind: "org", h: "Organisations in the heat network", p: "Organisations working on extreme heat, as listed in The heat network. Listing one does not imply its partnership, affiliation or endorsement." },
   { id: "data", short: "live data services", kind: "data", h: "Live data and tools behind the site", p: "Services the site reads from as you use it." }
 ];
@@ -164,7 +172,7 @@ ${GROUPS.map(g => `      <section class="refs__group" id="${g.id}" aria-labelled
         <h2 id="${g.id}-h">${esc(g.h)} <span class="refs__n">${counts[g.kind]}</span></h2>
         <p class="refs__note">${esc(g.p)}</p>
         <ul class="refs__list refs__list--${g.kind}">
-${all.filter(x => x.kind === g.kind).map(x => "          " + li(x)).join("\n")}
+${all.filter(x => x.kind === g.kind).map(x => "          " + (x.aidmi ? AIDMI.sourcesLi(x.aidmi, esc) : li(x))).join("\n")}
         </ul>
       </section>`).join("\n")}
       <p class="refs__none" id="refs-none" hidden>No source matches that search.</p>
@@ -193,4 +201,4 @@ ${all.filter(x => x.kind === g.kind).map(x => "          " + li(x)).join("\n")}
 fs.mkdirSync(path.join(ROOT, "sources"), { recursive: true });
 fs.writeFileSync(path.join(ROOT, "sources", "index.html"), html);
 require("./site-counts.js")({ sources: total, newsSources: counts.news || 0 });
-console.log(`sources: ${total} (${counts.ref} references, ${counts.news || 0} from the news, ${counts.media || 0} media articles, ${counts.lancet || 0} Lancet Countdown, ${counts.org} organisations, ${counts.data} data)`);
+console.log(`sources: ${total} (${counts.ref} references, ${counts.aidmi || 0} AIDMI heat issues, ${counts.news || 0} from the news, ${counts.media || 0} media articles, ${counts.lancet || 0} Lancet Countdown, ${counts.org} organisations, ${counts.data} data)`);

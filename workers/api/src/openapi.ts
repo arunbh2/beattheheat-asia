@@ -43,6 +43,11 @@ export function openapi(base: string = C.API) {
       "/v1/basis-risk": op("basisRisk", "Hottest-day trigger levels and station-versus-grid basis risk", [q("country", "Country name"), q("city", "City id or name"), ...PAGE], "A page of city records"),
       "/v1/actions": op("practicalActions", "Practical actions for one setting", [
         { name: "setting", in: "query", required: true, description: "Setting", schema: { type: "string", enum: C.ACTION_SETTINGS } }, q("audience", "Who acts or is protected")], "The setting's problems and action cards"),
+      "/v1/aidmi-corpus": op("searchAidmiCorpus", "AIDMI's Southasiadisasters.net issues on heat (an index; credit AIDMI and link the issue)", [
+        q("q", "Words to match in the title, description, quotes, places, themes and tags"),
+        q("theme", "An editorial theme", { type: "string", enum: C.AIDMI.vocab.themes }),
+        q("intervention", "A topic the issue returns to, matched by keyword", { type: "string", enum: C.AIDMI.vocab.interventions }),
+        q("group", "A group the issue returns to, matched by keyword", { type: "string", enum: C.AIDMI.vocab.groups }), ...PAGE], "A page of issues, each with credit, aidmi.org links and short quotes"),
       "/v1/openapi.json": { get: { operationId: "openapi", summary: "This document", responses: { "200": { description: "OpenAPI 3.1 document", content: { "application/json": { schema: { type: "object" } } } } } } }
     },
     components: {

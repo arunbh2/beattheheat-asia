@@ -12,3 +12,7 @@ media/mapguide/*.music.wav
 
 # State of the field draft previews (tools/build-sof.js): never published
 research/sof-preview/
+
+# AIDMI PDFs downloaded by kg/harvest (copyright AIDMI; never committed)
+kg/raw_pdfs/
+__pycache__/

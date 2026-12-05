@@ -30,7 +30,8 @@ const R = [
     "Part O", "midday work ban", "Ward-level heat mapping", "AHEAD is a proposed program",
     "Bangladesh, Bhutan, India, the Maldives, Nepal, and Sri Lanka", "44 percent of commuters", "44 percent of public facilities",
     "3.0 percent of annual working hours", "Designate a lead agency", "minimum heat mortality surveillance", "14.7 percent increase in mortality",
-    "risk recognition", "Extreme Heat Risk Governance Framework", "four times as many as today", "cardiac or renal failure"]),
+    "risk recognition", "Extreme Heat Risk Governance Framework", "four times as many as today", "cardiac or renal failure",
+    "star labeling", "cross-ventilation"]),
   S("lf-es", "A Livable Future: executive summary", "World Bank", 2026, LF_ES, [
     "31 million full-time jobs", "520 million people", "15 priority interventions", "2,380 lives", "US$50 for every US$1", "Act This Season"]),
   S("tn", "Urban Heat: Assessing Risks and Identifying Interventions (Technical Note)", "World Bank (City Climate Finance Gap Fund)", 2026, TN, [

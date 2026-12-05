@@ -1,4 +1,4 @@
-// Common Shade remote MCP server: seven read-only tools over the same queries as the REST API (core.ts).
+// Common Shade remote MCP server: eight read-only tools over the same queries as the REST API (core.ts).
 // Stateless: a fresh McpServer per request, served by createMcpHandler (Streamable HTTP) in index.ts.
 import { McpServer } from "@modelcontextprotocol/server";
 import { z } from "zod";
@@ -97,6 +97,20 @@ export function createServer() {
     }).strict(),
     annotations: RO
   }, async ({ setting, audience }) => wrap(() => { const a = C.practicalActions(setting, audience); return reply(a, a.url, [C.CAVEATS.actions]); }));
+
+  s.registerTool("search_aidmi_corpus", {
+    title: "Search AIDMI's Southasiadisasters.net issues on heat",
+    description: "Search an index of the All India Disaster Mitigation Institute's Southasiadisasters.net issues on extreme heat, by words, theme, topic (intervention) or group. Returns each issue's title, month, AIDMI's own description, short quotes with their PDF page, and direct aidmi.org links. Credit AIDMI and link the issue whenever you use a record; quotes are AIDMI's words, not covered by CC BY 4.0, and carry no figures.",
+    inputSchema: z.object({
+      query: z.string().max(120).optional().describe("Words to match, for example 'parametric insurance' or 'small businesses'"),
+      theme: z.enum(C.AIDMI.vocab.themes as [string, ...string[]]).optional().describe("An editorial theme from the index"),
+      intervention: z.enum(C.AIDMI.vocab.interventions as [string, ...string[]]).optional().describe("A topic the issue returns to, matched by keyword"),
+      group: z.enum(C.AIDMI.vocab.groups as [string, ...string[]]).optional().describe("A group the issue returns to, matched by keyword"),
+      max_results: z.number().int().min(1).max(25).optional().describe("Default 10")
+    }).strict(),
+    annotations: RO
+  }, async ({ query, theme, intervention, group, max_results }) => wrap(() =>
+    reply({ credit: C.AIDMI.meta.attribution, rights: C.AIDMI.meta.rights, ...take(C.searchAidmi({ q: query, theme, intervention, group }), max_results) }, C.AIDMI.meta.page, [C.CAVEATS.aidmi])));
 
   return s;
 }

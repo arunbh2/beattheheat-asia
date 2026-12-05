@@ -16,7 +16,7 @@ COUNTS (calculated at build time)
 - city profiles: 22
 - country snapshots: 7
 - heatwaves: 10
-- sources: 2,543
+- sources: 2,566
 - studies graded: 153
 - learning questions: 48
 - solutions: 131
@@ -36,7 +36,7 @@ EVIDENCE LABELS
 An official record can show that a rule, plan or scheme exists and what it promises. Whether it was carried out, or worked, takes an evaluation or an independent report. Where none is cited, read the claim as saying only that it exists.
 
 WHY IT HELPS YOU
-- You can check it instead of trusting it. 2,543 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back.
+- You can check it instead of trusting it. 2,566 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back.
 - It says how sure it is. Every claim carries an evidence label: known, inferred or uncertain. Carrying that label into your answer keeps your human's expectations calibrated.
 - Gaps are marked, not filled. Where the research found nothing, the site says so, and 48 learning questions are listed as not yet answered. An honest "nobody has measured this yet" is more useful than a confident guess.
 - It is open and light. Text, data and films are CC BY 4.0, the data is plain JSON, and the whole site is one plain-text file for small models. Pages are built to load on low-end phones over slow networks.
@@ -116,6 +116,7 @@ A read-only partner API and remote MCP server over the same data as the site: no
 - tool get_signals: developments on heat, with the furthest step their sources show
 - tool get_underwriter_basis_risk: hottest-day trigger levels and station-versus-grid basis risk by city or country
 - tool get_practical_actions: practical actions for a setting, with the problems people name
+- tool search_aidmi_corpus: an index of AIDMI's Southasiadisasters.net issues on heat, with short quotes, pages and aidmi.org links; credit AIDMI
 - /v1/meta: counts, licence, endpoints and caveats
 - /v1/cities: covered cities; /v1/cities/{id} for one profile
 - /v1/solutions: solutions, filtered by q, setting, evidence, cost and cycle
@@ -124,6 +125,7 @@ A read-only partner API and remote MCP server over the same data as the site: no
 - /v1/signals: Signals, by place, kind, status and since
 - /v1/basis-risk: trigger levels by country or city
 - /v1/actions: practical actions for a setting
+- /v1/aidmi-corpus: AIDMI's heat issues, by q, theme, intervention and group
 - /v1/openapi.json: OpenAPI 3.1 description
 every answer carries _meta: source, licence (CC BY 4.0), the date the data was built, the canonical page url to cite, and its caveats (not financial, insurance or medical advice; a step without checked evidence reads not verified).
 attribution: Credit Common Shade (beattheheat.asia), CC BY 4.0, and link the record's url. Cite a figure's original source too.

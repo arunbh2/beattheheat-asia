@@ -17,6 +17,7 @@ export const CAVEATS = {
   solutions: "An evidence label describes the strongest source found for a solution, not proof that it protects people everywhere. Costs keep their own currency, year and rate; they are not quotes.",
   haps: "A listing shows that a plan document was found and its link checked. It is not an assessment of the plan or of how it was carried out.",
   actions: "Options to discuss locally, not instructions. Each card's status describes its evidence.",
+  aidmi: "AIDMI's Southasiadisasters.net issues, indexed by Common Shade: a practitioner newsletter, not peer-reviewed or graded. Quotes and descriptions are AIDMI's words, credited and not covered by CC BY 4.0; credit AIDMI and link the issue. Quotes carry no figures. Topics and groups are keyword matches, not reviewed by a person.",
   city_live: "Live heat stress (WBGT) is estimated in the reader's browser from Open-Meteo on the city page and is not stored; air quality (PM2.5) is not part of Common Shade's data."
 };
 
@@ -154,4 +155,21 @@ export function practicalActions(setting: string, audience?: string) {
   if (!s) throw new ApiError(400, `No practical-actions setting '${setting}'`, `Settings: ${ACTION_SETTINGS.join(", ")}. Markets are covered by solutions (setting=markets) rather than a practical-actions setting.`);
   const cards = audience ? s.cards.filter((c: any) => c.who.some((w: string) => norm(w).includes(norm(audience))) || matches(audience, c.protects, c.suits)) : s.cards;
   return { ...s, cards, audience: audience || null, audience_matched: audience ? cards.length : null };
+}
+
+// ---- AIDMI's Southasiadisasters.net heat issues (an index; every record carries AIDMI's credit) ----
+export const AIDMI = data.aidmi;
+export function searchAidmi(f: { q?: string; theme?: string; intervention?: string; group?: string }) {
+  const V = AIDMI.vocab;
+  for (const [k, list] of [["theme", V.themes], ["intervention", V.interventions], ["group", V.groups]] as const) {
+    const v = (f as any)[k]; if (v && !list.includes(norm(v))) throw new ApiError(400, `${k} must be one of ${list.join(", ")}`);
+  }
+  const w = words(f.q);
+  const rows = AIDMI.issues.filter((i: any) =>
+    (!f.theme || i.themes.includes(norm(f.theme))) && (!f.intervention || i.interventions.includes(norm(f.intervention))) &&
+    (!f.group || i.groups.includes(norm(f.group))) &&
+    matches(f.q, i.title, i.summary, i.places, i.themes, i.interventions, i.groups, i.quotes.map((q: any) => q.text)));
+  // issues whose title holds every word come first, then newest first
+  const inTitle = (i: any) => w.length > 0 && w.every(x => norm(i.title).includes(x));
+  return rows.sort((a: any, b: any) => Number(inTitle(b)) - Number(inTitle(a)) || String(b.date).localeCompare(String(a.date)));
 }

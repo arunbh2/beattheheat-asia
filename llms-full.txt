@@ -8581,7 +8581,7 @@ Public schemes that could cushion a household through a hot season, in 6 countri
 
 https://beattheheat.asia/growing/
 
-See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 130 changes are recorded since 23 October 2026, 5 of them corrections or revised interpretations and 19 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
+See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 131 changes are recorded since 23 October 2026, 5 of them corrections or revised interpretations and 19 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
 
 ### How the work behind the commons grew
 
@@ -8602,6 +8602,8 @@ Dated by the publication date of the work Common Shade draws on (1127 of 1961 wo
 - Connection documented: Research focus on the heat network, four tools, a funders' coalition and a question on heat plans. Added 5 December 2026 · Filter, tools, signal and learning question added 5 December 2026. Why it matters (our reading): The heat network can now be narrowed by the focus of each listing's work, read from its own words. The Tool Finder gains four tools, Signals follows a funders' coalition that names extreme heat, two studies that disagree on fans in dry heat sit side by side, and the learning agenda asks whether heat plans beyond Ahmedabad changed health. Places: South and Southeast Asia. Review: Each claim rests on a source page that opened on the source check and held every word it rests on; two claims that did not pass are listed in dropped-after-check.json and left out. Next: Browse the network by focus https://beattheheat.asia/heat-network/. What it took to add this: The question: Which of the research ecosystem report's six proposals can rest on checked sources, and where does each belong on the site? 19 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 17 confirmed, and 2 could not be (1 blocked automated reading, 1 did not respond). Still open: A question on basis risk in parametric insurance, and the infrastructure coalition's heat work, wait for sources that pass the check.
 
 - Connection documented: A small-business heat insurance pilot, school guidance in four languages, and cotton farmers' heatwaves. Added 5 December 2026 · Product, card, finding and learning question added 5 December 2026. Why it matters (our reading): An Ahmedabad institute's 2026 heat insurance pilot for small businesses now appears among heat insurance products, with what was not disclosed said plainly. Schools gain a card on heat guidance in the languages families read, the cotton page adds what farmers in Gujarat and Maharashtra report, and the learning agenda asks which plan measures were designed for heat. Places: India. Review: Each claim rests on a page that opened on the source check and held the exact phrase it rests on; the dossier that pointed to them was used as a lead only. Next: See heat insurance products https://beattheheat.asia/paying-when-heat-strikes/insurance/products/. What it took to add this: The question: Which of an institute's heat programmes and publications can rest on its own checked pages, and where does each belong on the site? 14 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 14 confirmed. Still open: Articles inside its newsletter issues on small towns, early finance, infrastructure and homes, each needing its own check.
+
+- Connection documented: An index of an Ahmedabad institute's newsletter issues on extreme heat. Added 5 December 2026 · Newsletter issues indexed 5 December 2026. Why it matters (our reading): Practitioner writing on heat from South Asia, spread across years of newsletter issues, can now be found in one place, each issue with its own description, two quoted sentences with their page and a link to the original. It is also searchable through the partner API, with the publisher credited on every answer. Places: India, South and Southeast Asia. Review: Each issue page and PDF was read once; names, figures and quotes that read wrongly out of context were left out, and every month was matched to the PDF's running header. Next: See the issues https://beattheheat.asia/sources/#aidmi. What it took to add this: The question: How can a practitioner newsletter's heat issues be easy to find without republishing them or presenting them as graded evidence? Still open: The articles inside each issue, which would each need their own source check before any claim reaches a page.
 
 - Question advanced: Power cuts in hot weather. Added 1 December 2026 · Question advanced 1 December 2026. Why it matters (our reading): After a typhoon cut power in hot weather in Tokyo, heat-illness ambulance transports about doubled for up to six days; a US model found a blackout during a heat wave more than doubled estimated heat deaths. Neither study is from a hot, low-water spell in South or Southeast Asia. Places: South and Southeast Asia. People: Older people. Review: Moved by studies found in their sources by the content check; the question stays open.. Next: Open questions https://beattheheat.asia/evidence-map/. Connections: The energy–water loop (from the site's records): The question sits on this cycle.
 
@@ -9661,6 +9663,268 @@ Source: World Meteorological Organization, Severe Weather Information Centre (CA
 
 No heat warning from a service in the region was in force in the register at the last check.
 
+
+## Southasiadisasters.net on extreme heat: AIDMI's issues, indexed
+
+https://beattheheat.asia/sources/#aidmi · data: https://beattheheat.asia/data/static/aidmi_heat_corpus_kg.json
+
+The All India Disaster Mitigation Institute (AIDMI), in Ahmedabad, publishes Southasiadisasters.net. Its issues on extreme heat gather short articles by many contributors, mostly on South Asia. Common Shade indexes them so they are easier to find: each record links to the issue on AIDMI's site, with AIDMI's own description and two sentences quoted from inside the issue, with the page.
+
+How to read it: A practitioner newsletter, not peer-reviewed research, and not graded on the Evidence map. Each issue gathers many authors, so a quote describes the issue, not a checked finding. Figures are left out of the quotes on purpose: read them in the issue itself. Topics and groups are matched by keyword in each issue's text, listed when they recur at least three times, and have not been reviewed by a person. Places and themes are an editorial index.
+
+Rights: The issues are copyright AIDMI and stay on aidmi.org. Titles, descriptions and quotes are AIDMI's words, quoted with credit, and are not covered by Common Shade's CC BY licence; the index itself (fields, tags and structure) is shared under CC BY 4.0. Credit AIDMI and link the issue whenever a record is used.
+
+### Issue 235: Indo-Afro Lessons on Extreme Heat, Health, and Livelihood Actions (October 2026)
+Issue: https://aidmi.org/indo-afro-lessons-on-extreme-heat-health-and-livelihood-actions/ · PDF: https://aidmi.org/wp-content/uploads/2026/11/235-Snet-Indo-Afro-Lessons-on-Extreme-Heat.pdf
+Places: India, South Asia, Africa. Themes (editorial): Health systems, Livelihoods, South-South exchange, Urban resilience.
+AIDMI's description: "It brings together experiences from India and Africa on how communities, women workers, small businesses, humanitarian actors, and public institutions are responding to the growing challenges of extreme heat."
+From the issue, page 2: "India has made progress in satellite monitoring, heat alerts, forest fire warnings, cyclone early warning systems, and Heat Action Plans."
+From the issue, page 3: "India's experience with Heat Action Plans, early warning systems, and disaster risk governance can complement Africa's experience in community-led adaptation, local innovation, and climate resilience."
+Topics it returns to (by keyword): Early warning and heat alerts, Heat action plans, Cool roofs and passive cooling, Nature-based cooling.
+Groups it returns to (by keyword): Women and care, Small businesses, Farmers and rural households, Outdoor workers, Children and schools, Informal settlements.
+Related on Common Shade: https://beattheheat.asia/signals/, https://beattheheat.asia/evidence-map/, https://beattheheat.asia/who-is-at-risk/
+Credit: All India Disaster Mitigation Institute (AIDMI), Southasiadisasters.net.
+
+### Issue 234: Local Innovation to Global Action for Heat, Health, and Livelihoods: Resilience Starts at Home (September 2026)
+Issue: https://aidmi.org/local-innovation-to-global-action-for-heat-health-and-livelihoods-resilience-starts-at-home/ · PDF: https://aidmi.org/wp-content/uploads/2026/10/Snet-234-Local-Innovation-to-Global-Action_IDDRR-1.pdf
+Places: India, South Asia. Themes (editorial): Home based workers, Household cooling, Health systems, Livelihoods.
+AIDMI's description: "The latest issue of southasiadisasters.net focuses on “Local Innovation to Global Action for Heat, Health, and Livelihoods: Resilience Starts at Home.”"
+From the issue, page 2: "Across the sun-scorched landscapes of the Global South, and particularly within the dense urban expanses of India, extreme heat has mutated from a seasonal discomfort into a relentless, slow-onset catastrophe."
+From the issue, page 3: "India’s National Disaster Management Authority (NDMA) has progressively strengthened its national approach to heatwave management, moving from emergency response towards preparedness, mitigation, and longer-term resilience."
+Topics it returns to (by keyword): Heat action plans, Cool roofs and passive cooling, Early warning and heat alerts, Nature-based cooling.
+Groups it returns to (by keyword): Women and care, Small businesses, Outdoor workers, Children and schools.
+Related on Common Shade: https://beattheheat.asia/a-night-in-the-heat/, https://beattheheat.asia/practical-actions/, https://beattheheat.asia/evidence-map/
+Credit: All India Disaster Mitigation Institute (AIDMI), Southasiadisasters.net.
+
+### Issue 233: Extreme Heat is a Slow-Onset and Unequal Urban Disaster (August 2026)
+Issue: https://aidmi.org/extreme-heat-is-a-slow-onset-and-unequal-urban-disaster/ · PDF: https://aidmi.org/wp-content/uploads/2026/09/233-Snet-Extreme-Heat-and-Urban-Disaster-3.pdf
+Places: India, Ahmedabad, South Asia. Themes (editorial): Heat justice, Mental health, Mobility workforce, Social investment, Outdoor workers.
+AIDMI's description: "The latest issue of Southasiadisasters.net focuses on “Extreme Heat is a Slow-Onset and Unequal Urban Disaster.” The issue highlights how extreme heat creates unequal risks for outdoor workers, small businesses, and low-income communities. Extreme heat is no longer only a seasonal weather concern."
+From the issue, page 2: "With limited access to cooling, healthcare, financial protection, decision-making, extreme heat is increasingly becoming not only a climate challenge, but also a gender and development challenge."
+From the issue, page 6: "As cities develop Heat Action Plans and urban resilience strategies, communities most affected by climate stress must not remain excluded from decision-making processes."
+Topics it returns to (by keyword): Heat action plans, Early warning and heat alerts, Cooling centres and shaded spaces.
+Groups it returns to (by keyword): Women and care, Informal settlements, Outdoor workers, Children and schools, Small businesses.
+Related on Common Shade: https://beattheheat.asia/cities/ahmedabad/, https://beattheheat.asia/who-is-at-risk/, https://beattheheat.asia/fund/
+Credit: All India Disaster Mitigation Institute (AIDMI), Southasiadisasters.net.
+
+### Issue 232: Heat-Resilient Infrastructure: Lessons from Emerging Global Experience (July 2026)
+Issue: https://aidmi.org/heat-resilient-infrastructure-lessons-from-emerging-global-experience/ · PDF: https://aidmi.org/wp-content/uploads/2026/08/232-Snet-Heat-Resilient-Infrastructure.pdf
+Places: India, Global. Themes (editorial): Critical infrastructure, Water systems, Power grid, Hospitals, Markets.
+AIDMI's description: "This issue brings together field experiences, policy perspectives, community voices, and practical lessons on how infrastructure can better protect people from rising extreme heat."
+From the issue, page 4: "Green-blue infrastructure can not only help with cooling hotter areas, but it would also support disaster risk reduction and provide additional societal benefits such as biodiversity, cleaner air, and human well-being."
+From the issue, page 5: "Across South Asia and beyond, prolonged and intensifying heatwaves are exposing a profound gap in how we understand and respond to slow-onset crises, particularly in urban environments."
+Topics it returns to (by keyword): Heat action plans, Early warning and heat alerts, Nature-based cooling, Cooling centres and shaded spaces, Schools and heat, Disaster funds and anticipatory finance, Cool roofs and passive cooling.
+Groups it returns to (by keyword): Women and care, Outdoor workers, Children and schools, Informal settlements, Small businesses.
+Related on Common Shade: https://beattheheat.asia/a-city-under-strain/, https://beattheheat.asia/solutions/, https://beattheheat.asia/evidence-map/
+Credit: All India Disaster Mitigation Institute (AIDMI), Southasiadisasters.net.
+
+### Issue 231: Early Warning! Early Action! Early Finance? (April 2026)
+Issue: https://aidmi.org/early-warning-early-action-early-finance/ · PDF: https://aidmi.org/wp-content/uploads/2026/05/231-Snet-Early-Warning-Early-Action-Early-Finance.pdf
+Places: India, South Asia. Themes (editorial): Early warning, Anticipatory finance, Forecast based financing.
+AIDMI's description: "The All India Disaster Mitigation Institute (AIDMI), with support from the Risk-informed Early Action Partnership (REAP), is pleased to announce the release of the latest issue of Southasiadisasters.net titled “Early Warning! Early Action! Early Finance?”"
+From the issue, page 2: "Extreme heat, floods, and other hazards are no longer isolated events—they are shaping everyday risks for health, livelihoods, and local economies."
+From the issue, page 3: "When hazards such as extreme heat are predictable, the persistence of loss signals gaps in preparedness, coordination, and timely action rather than inevitability."
+Topics it returns to (by keyword): Early warning and heat alerts, Heat action plans.
+Groups it returns to (by keyword): Small businesses, Women and care.
+Related on Common Shade: https://beattheheat.asia/finance/, https://beattheheat.asia/paying-when-heat-strikes/, https://beattheheat.asia/signals/
+Credit: All India Disaster Mitigation Institute (AIDMI), Southasiadisasters.net.
+
+### Issue 228: Small Heat Resilience Measures: Big Impact in Small Towns and on Small Businesses in India (January 2026)
+Issue: https://aidmi.org/small-heat-resilience-measures-big-impact-in-small-towns-and-on-small-businesses-in-india/ · PDF: https://aidmi.org/wp-content/uploads/2026/02/228-Snet-Small-Heat-Resilience-Measures.pdf
+Places: India. Themes (editorial): Small towns, Small businesses, MSMEs, Low cost cooling.
+AIDMI's description: "Extreme heat is now a daily livelihood risk for small businesses in India’s small towns."
+From the issue, page 3: "The UNDRR has been instrumental in reframing extreme heat from a seasonal inconvenience into a systemic risk that requires early, people-centred action."
+From the issue, page 4: "As it is socioculturally typical for the mother to take care of her children throughout the day, street vendors’ children are especially vulnerable to the realities of extreme heat during the workday."
+Topics it returns to (by keyword): Heat action plans, Nature-based cooling, Cooling centres and shaded spaces, Early warning and heat alerts, Cool roofs and passive cooling.
+Groups it returns to (by keyword): Small businesses, Outdoor workers, Women and care, Children and schools, Informal settlements.
+Related on Common Shade: https://beattheheat.asia/solutions/, https://beattheheat.asia/practical-actions/, https://beattheheat.asia/fund/
+Credit: All India Disaster Mitigation Institute (AIDMI), Southasiadisasters.net.
+
+### Issue 227: Towards Climate and Extreme Heat Resilience: Lessons from African and Asian Communities (December 2025)
+Issue: https://aidmi.org/towards-climate-and-extreme-heat-resilience-lessons-from-african-and-asian-communities/ · PDF: https://aidmi.org/wp-content/uploads/2025/12/227-Snet-Towardds-Climate-and-Extreme-Heat-Resiliencce.pdf
+Places: South Asia, Africa. Themes (editorial): Community resilience, Locally led adaptation, South-South exchange.
+AIDMI's description: "The latest issue of Southasiadisasters.net brings together powerful insights from Africa and Asia on how communities are confronting climate change and extreme heat."
+From the issue, page 4: "The study found that extreme heat consistently reduces productivity, increases fatigue, disrupts food practices, and raises household expenses on water and cooling."
+From the issue, page 19: "Rising sea levels, cyclones, tidal surges, floods, salinity, and extreme heat are severely affecting their lives and livelihoods."
+Topics it returns to (by keyword): Early warning and heat alerts, Nature-based cooling.
+Groups it returns to (by keyword): Women and care, Children and schools, Farmers and rural households, Small businesses.
+Related on Common Shade: https://beattheheat.asia/evidence-map/, https://beattheheat.asia/solutions/
+Credit: All India Disaster Mitigation Institute (AIDMI), Southasiadisasters.net.
+
+### Issue 226: From Heatwaves to Cooling Futures: Maharashtra's Leadership in Climate Action in India (November 2025)
+Issue: https://aidmi.org/from-heatwaves-to-cooling-futures-maharashtras-leadership-in-climate-action-in-india/ · PDF: https://aidmi.org/wp-content/uploads/2025/11/226-Snet_Extreme-Heat_Maharashtra.pdf
+Places: India, Mumbai. Themes (editorial): State governance, Heat action plans, Cooling futures.
+AIDMI's description: "As one of India’s most heat-exposed states, Maharashtra is at the frontline of rising temperatures, urban heat islands, and climate-linked livelihood risks."
+From the issue, page 2: "From the cotton belts of Jalgaon and Beed to the dense urban wards of Nagpur and Mumbai, the impact of extreme heat is no longer episodic—it is structural and accelerating each year."
+From the issue, page 3: "Together, NDMA–GoM initiatives are creating a robust framework for anticipating, managing, and reducing the growing impacts of extreme heat across the state."
+Topics it returns to (by keyword): Cool roofs and passive cooling, Heat action plans, Early warning and heat alerts, Nature-based cooling, Schools and heat.
+Groups it returns to (by keyword): Farmers and rural households, Informal settlements, Women and care, Children and schools, Outdoor workers, Small businesses.
+Related on Common Shade: https://beattheheat.asia/cities/mumbai/, https://beattheheat.asia/plan/, https://beattheheat.asia/signals/
+Credit: All India Disaster Mitigation Institute (AIDMI), Southasiadisasters.net.
+
+### Issue 224: Nature-Based Cooling Solutions for Cities (September 2025)
+Issue: https://aidmi.org/nature-based-cooling-solutions-for-cities/ · PDF: https://aidmi.org/wp-content/uploads/2025/09/224-Snet-Nature-Based-Cooling-Solutions-for-Cities.pdf
+Places: India, South Asia. Themes (editorial): Nature based solutions, Urban greening, Urban cooling.
+AIDMI's description: "As cities across South Asia face rising heatwaves and the growing burden of urban heat islands, this special issue brings together global, regional, and local experiences to explore nature-based solutions (NbS) for urban cooling."
+From the issue, page 2: "Heatwaves are no longer occasional disruptions; they have become recurring crises - threatening lives, straining infrastructure, and undermining local economies."
+From the issue, page 3: "Heatwaves, droughts, floods, and cyclones now threaten both urban ecosystems and vulnerable livelihoods."
+Topics it returns to (by keyword): Nature-based cooling, Cool roofs and passive cooling, Early warning and heat alerts, Heat action plans.
+Groups it returns to (by keyword): Children and schools, Farmers and rural households, Women and care, Informal settlements, Outdoor workers.
+Related on Common Shade: https://beattheheat.asia/solutions/, https://beattheheat.asia/cities/
+Credit: All India Disaster Mitigation Institute (AIDMI), Southasiadisasters.net.
+
+### Issue 223: Coastal Disasters with a Focus on Extreme Heat: Perspectives from South Asia (August 2025)
+Issue: https://aidmi.org/coastal-disasters-with-a-focus-on-extreme-heat-perspectives-from-south-asia/ · PDF: https://aidmi.org/wp-content/uploads/2025/08/223-Snet-Coastal-Disasters-with-a-focus-on-Extreme-Heat.pdf
+Places: India, Bangladesh, Sri Lanka, South Asia. Themes (editorial): Humid heat, Wet-bulb, Coastal cities, Compound hazards.
+AIDMI's description: "South Asia’s coastal regions—spanning Bangladesh, India, Sri Lanka, the Maldives, and Pakistan—are facing the dual and intensifying threats of coastal disasters and extreme heat."
+From the issue, page 2: "Extreme heat, once considered a challenge for inland areas, now scorches the coasts— compounding vulnerabilities already entrenched in poverty, social inequality, gender disparity, and ecosystem degradation."
+From the issue, page 3: "This study examines how social inequalities shape heat stress vulnerability through a sociological lens, analysing differential impacts across gender, class, and age lines."
+Topics it returns to (by keyword): Early warning and heat alerts.
+Groups it returns to (by keyword): Women and care, Children and schools, Farmers and rural households, Informal settlements.
+Related on Common Shade: https://beattheheat.asia/cities/chennai/, https://beattheheat.asia/cities/colombo/, https://beattheheat.asia/cities/kolkata/
+Credit: All India Disaster Mitigation Institute (AIDMI), Southasiadisasters.net.
+
+### Issue 222: Heat as Humanitarian Crisis: What Local Organisations Are Doing (July 2025)
+Issue: https://aidmi.org/heat-as-humanitarian-crisis-what-local-organisations-are-doing/ · PDF: https://aidmi.org/wp-content/uploads/2025/07/222-Snet-Heat-as-Humanitarian-Crisis.pdf
+Places: India, South Asia. Themes (editorial): Humanitarian action, Local NGOs, Community response.
+AIDMI's description: "The issue of Southasiadisasters.net on “Heat as Humanitarian Crisis: What Local Organisations Are Doing” brings powerful insights into one of the fastest-growing humanitarian threats of our time—extreme heat."
+From the issue, page 2: "Unlike floods, earthquakes, or storms, heatwaves do not leave behind visible destruction."
+From the issue, page 3: "Communities affected by extreme heat must make the most of their local environment."
+Topics it returns to (by keyword): Early warning and heat alerts, Heat action plans, Cool roofs and passive cooling, Schools and heat, Cooling centres and shaded spaces, Nature-based cooling.
+Groups it returns to (by keyword): Women and care, Children and schools, Small businesses, Outdoor workers, Farmers and rural households, Informal settlements.
+Related on Common Shade: https://beattheheat.asia/heat-network/, https://beattheheat.asia/practical-actions/
+Credit: All India Disaster Mitigation Institute (AIDMI), Southasiadisasters.net.
+
+### Issue 220: Urgency of Urban Heat Adaptation (May 2025)
+Issue: https://aidmi.org/urgency-of-urban-heat-adaptation-2/ · PDF: https://aidmi.org/wp-content/uploads/2025/05/220-Snet-Urgency-of-Urban-Heat-Adaptation.pdf
+Places: India, South Asia. Themes (editorial): Urban adaptation, Informal settlements, Urban planning.
+AIDMI's description: "As climate change intensifies, South Asian cities are facing a growing crisis: extreme urban heat. The latest issue of Southasiadisasters.net , titled “Urgency of Urban Heat Adaptation”, brings together cutting-edge research, field insights, and policy innovations from across the region to address this challenge."
+From the issue, page 2: "An opportunity for cities to act towards extreme heat and sustainable cooling exists through becoming signatories for the subnational Global Cooling Pledge."
+From the issue, page 3: "As climate change intensifies, extreme heat events are becoming more frequent and severe, posing serious risks to life, livelihoods, public health, infrastructure, and overall urban livability."
+Topics it returns to (by keyword): Early warning and heat alerts, Heat action plans, Cool roofs and passive cooling, Nature-based cooling, Cooling centres and shaded spaces.
+Groups it returns to (by keyword): Outdoor workers, Women and care, Small businesses, Farmers and rural households, Informal settlements, Children and schools.
+Related on Common Shade: https://beattheheat.asia/cities/, https://beattheheat.asia/plan/
+Credit: All India Disaster Mitigation Institute (AIDMI), Southasiadisasters.net.
+
+### Issue 219: Harnessing Collective Knowledge: Advancing Adaptation Research and Action through Tracking, Learning, and Sharing Around Extreme Heat (April 2025)
+Issue: https://aidmi.org/harnessing-collective-knowledge-advancing-adaptation-research-and-action-through-tracking-learning-and-sharing-around-extreme-heat/ · PDF: https://aidmi.org/wp-content/uploads/2025/04/219-Harnessing-Collective-Knowledge.pdf
+Places: India, South Asia. Themes (editorial): Knowledge equality, Monitoring evaluation, Tracking learning.
+AIDMI's description: "Extreme heat is no longer a distant threat—it’s an everyday challenge for millions across South Asia. This issue brings together diverse voices from across South Asia, showcasing how communities, governments, and institutions tackle extreme heat’s escalating impacts."
+From the issue, page 2: "It brings together stories, ideas, and practical lessons from across the region on how communities and institutions are responding to extreme heat."
+From the issue, page 3: "This summer, Transitions Research led the TLS programme, bringing together organisations from Bangladesh to Indonesia for a dynamic exchange of strategies to adapt to the growing impacts of extreme heat."
+Topics it returns to (by keyword): Heat action plans, Early warning and heat alerts, Cool roofs and passive cooling.
+Groups it returns to (by keyword): Women and care, Farmers and rural households, Small businesses.
+Related on Common Shade: https://beattheheat.asia/evidence-map/, https://beattheheat.asia/sources/
+Credit: All India Disaster Mitigation Institute (AIDMI), Southasiadisasters.net.
+
+### Issue 218: Parametric Insurance Solutions for All (March 2025)
+Issue: https://aidmi.org/wp-content/uploads/2025/03/218-Parametric-Insurance-Solutions-for-All.pdf
+Places: India, South Asia. Themes (editorial): Parametric insurance, Afat Vimo, Gig workers, Women informal workers, Risk transfer.
+From the issue, page 2: "Our teams work in the field with vulnerable populations including extreme heat-affected people, to explore the ideas of risk identification and pooling, and how best to devise ways in which their lives can be made less vulnerable."
+From the issue, page 3: "This gap underscores the importance of pioneering solutions like parametric insurance, which is emerging as a pivotal tool for disaster risk management."
+Topics it returns to (by keyword): Heat insurance (parametric and micro-insurance), Early warning and heat alerts.
+Groups it returns to (by keyword): Women and care, Farmers and rural households, Outdoor workers, Small businesses.
+Related on Common Shade: https://beattheheat.asia/paying-when-heat-strikes/, https://beattheheat.asia/finance/, https://beattheheat.asia/a-week-in-the-heat/
+Credit: All India Disaster Mitigation Institute (AIDMI), Southasiadisasters.net.
+
+### Issue 217: Key Action Areas for Addressing Extreme Heat in the Asia-Pacific: Lessons from Regional Platforms (March 2025)
+Issue: https://aidmi.org/key-action-areas-for-addressing-extreme-heat-in-the-asia-pacific-lessons-from-regional-platforms/ · PDF: https://aidmi.org/wp-content/uploads/2025/03/217-Extreme-Heat-in-the-Asia-Pacific.pdf
+Places: South Asia, Southeast Asia, Asia-Pacific. Themes (editorial): Regional governance, Asia-Pacific platforms, Policy coordination.
+AIDMI's description: "Extreme heat is an escalating climate risk in the Asia-Pacific, posing serious threats to lives, livelihoods, and ecosystems. As global temperatures rise, heatwaves have become more intense, amplifying the need for urgent, coordinated action."
+From the issue, page 2: "As extreme heat becomes the “new normal,” urgent and coordinated action is necessary to protect vulnerable populations across the Asia-Pacific region."
+From the issue, page 3: "Extreme heat has become one of the most severe climate-related threats facing Asia this century."
+Topics it returns to (by keyword): Early warning and heat alerts, Nature-based cooling, Cooling centres and shaded spaces, Heat action plans.
+Groups it returns to (by keyword): Children and schools, Women and care, Outdoor workers, Farmers and rural households.
+Related on Common Shade: https://beattheheat.asia/signals/, https://beattheheat.asia/countries/
+Credit: All India Disaster Mitigation Institute (AIDMI), Southasiadisasters.net.
+
+### Issue 214: Evaluating Extreme Heat Projects and Programmes: Key Lessons (October 2024)
+Issue: https://aidmi.org/evaluating-extreme-heat-projects-and-programmes-key-lessons/ · PDF: https://aidmi.org/wp-content/uploads/2024/12/214-Evaluating-Extreme-Heat-Projects-and-Programmes_Key-Lessons.pdf
+Places: India, South Asia. Themes (editorial): Monitoring evaluation, HAP evaluation, Accountability.
+AIDMI's description: "As 2024 sets new temperature records, this issue of Southasiadisaster.net titled “Evaluating Extreme Heat Projects and Programmes: Key Lessons” provides a deep dive into the growing system-wide risks posed by extreme heat and the innovative strategies being implemented to combat it."
+From the issue, page 2: "The interesting range of articles, drawn from across South Asia and beyond, calls for continued evaluation of interventions tackling extreme heat so that lessons can be learned to improve planning and response."
+From the issue, page 3: "Existing Heat Action Plans (HAPs) often lack adequate funding, local adaptation, and targeted protection for vulnerable populations."
+Topics it returns to (by keyword): Heat action plans, Early warning and heat alerts, Schools and heat, Nature-based cooling.
+Groups it returns to (by keyword): Farmers and rural households, Outdoor workers, Children and schools, Women and care, Small businesses.
+Related on Common Shade: https://beattheheat.asia/evidence-map/, https://beattheheat.asia/plan/
+Credit: All India Disaster Mitigation Institute (AIDMI), Southasiadisasters.net.
+
+### Issue 213: Accelerating Extreme Heat Responses: Perspectives from India (August 2024)
+Issue: https://aidmi.org/accelerating-extreme-heat-responses-perspectives-from-india/ · PDF: https://aidmi.org/wp-content/uploads/2024/09/213-Accelerating-Extreme-Heat-Responses.pdf
+Places: India. Themes (editorial): Heat action plans, India policy, Governance.
+AIDMI's description: "This issue of Southasiadisasters.net titled “Accelerating Extreme Heat Responses: Perspectives from India” focuses on the critical challenge of extreme heat and heatwaves in India."
+From the issue, page 2: "Extreme heat stands out as one of the most pressing, fast-growing climate challenges, affecting billions worldwide."
+From the issue, page 3: "While commendable efforts have been made to address this growing concern, our approach to heatwave preparedness needs a critical reassessment."
+Topics it returns to (by keyword): Early warning and heat alerts, Heat action plans, Cooling centres and shaded spaces.
+Groups it returns to (by keyword): Farmers and rural households, Women and care, Children and schools, Outdoor workers, Informal settlements, Small businesses.
+Related on Common Shade: https://beattheheat.asia/countries/, https://beattheheat.asia/plan/
+Credit: All India Disaster Mitigation Institute (AIDMI), Southasiadisasters.net.
+
+### Issue 212: Extreme Heat Adaptation and Mitigation Programming: Lessons from the Affected Population (July 2024)
+Issue: https://aidmi.org/extreme-heat-adaptation-and-mitigation-programming-lessons-from-the-affected-population/ · PDF: https://aidmi.org/wp-content/uploads/2024/08/212-Extreme-Heat-Adaptation-and-Mitigation-Programming.pdf
+Places: India, South Asia. Themes (editorial): Lived experience, Affected communities, Locally led adaptation.
+AIDMI's description: "The latest issue of Southasiadisasters.net focuses on the crucial topic of “Extreme Heat Adaptation and Mitigation Programming: Lessons from the Affected Population”."
+From the issue, page 2: "More and more, over the years, data is shared including data on extreme heat early warnings, loss of life, response needs, and a lot of guidance notes and frameworks such as how to make a Heat Action Plan."
+From the issue, page 3: "Timeliness of warnings and adequate preparedness measures will also help in shielding against the loss and damage of heatwaves on the various sectors of the economy."
+Topics it returns to (by keyword): Heat action plans, Early warning and heat alerts, Nature-based cooling, Cool roofs and passive cooling.
+Groups it returns to (by keyword): Women and care, Informal settlements, Outdoor workers, Children and schools, Farmers and rural households.
+Related on Common Shade: https://beattheheat.asia/who-is-at-risk/, https://beattheheat.asia/practical-actions/
+Credit: All India Disaster Mitigation Institute (AIDMI), Southasiadisasters.net.
+
+### Issue 210: Heatwave Deaths Are Avoidable (May 2024)
+Issue: https://aidmi.org/heatwave-deaths-are-avoidable/ · PDF: https://aidmi.org/wp-content/uploads/2024/05/Snet-210-Heatwave-Deaths-Are-Avoidable.pdf
+Places: India, South Asia. Themes (editorial): Avoidable deaths, Mortality tracking, Public health.
+AIDMI's description: "This issue of Southasiadisasters.net is titled ‘Heatwave Deaths Are Avoidable’ and highlights the fact that we know enough about how to avoid heatwave-caused death. It is up to us now to act. And that is what each of the contributors is saying in this publication."
+From the issue, page 2: "We also know from the efforts of the National Disaster Management Authority (NDMA) of India how best to reduce and avoid direct heatwave-related economic losses that lead to deprivation and deaths."
+From the issue, page 3: "The articles bring forth the debilitating impact of heatwaves on health, livelihood, critical infrastructure and ecosystems across time, space and scale."
+Topics it returns to (by keyword): Early warning and heat alerts, Heat action plans, Cool roofs and passive cooling, Cooling centres and shaded spaces, Nature-based cooling.
+Groups it returns to (by keyword): Farmers and rural households, Women and care, Children and schools, Informal settlements, Outdoor workers.
+Related on Common Shade: https://beattheheat.asia/who-is-at-risk/, https://beattheheat.asia/evidence-map/
+Credit: All India Disaster Mitigation Institute (AIDMI), Southasiadisasters.net.
+
+### Issue 209: Urgency of Heatwave Risk Management (March 2024)
+Issue: https://aidmi.org/urgency-of-heatwave-risk-management/ · PDF: https://aidmi.org/wp-content/uploads/2024/03/209-Urgency-of-Heatwave-Risk-Management.pdf
+Places: India, Bangladesh, South Asia. Themes (editorial): Heat governance, Green cooling, Energy inequality, University training.
+AIDMI's description: "This issue of Southasiadisasters.net is titled the ‘Urgency of Heatwave Risk Management’. Heatwaves are not only here to stay but will accelerate in their frequency, severity, loss and damage, at all levels."
+From the issue, page 2: "It is also important to be reminded that the increased incidence of extreme heat is not a ‘natural disaster’, but a consequence of the human activities that have led to climate change."
+From the issue, page 3: "Heatwaves cause an unduly adverse impact on the livelihoods, health, and quality of life of the informal sector workers, especially women."
+Topics it returns to (by keyword): Heat action plans, Early warning and heat alerts.
+Groups it returns to (by keyword): Women and care, Children and schools, Outdoor workers, Farmers and rural households.
+Related on Common Shade: https://beattheheat.asia/understand/, https://beattheheat.asia/solutions/
+Credit: All India Disaster Mitigation Institute (AIDMI), Southasiadisasters.net.
+
+### Issue 204: Building Adaptation and Resilience to Heatwaves (January 2023)
+Issue: https://aidmi.org/building-adaptation-and-resilience-to-heat-waves1/ · PDF: https://aidmi.org/wp-content/uploads/2023/04/204-Building-Adaptation-and-Resilience-to-Heat-Waves.pdf
+Places: India, South Asia. Themes (editorial): Heatwave adaptation, Resilience planning.
+AIDMI's description: "The Southasiadisasters.net titled “Building Adaptation and Resilience to Heatwaves” present the timely need for the mainstream implementation of adaptation strategies against extreme heat, especially in the sprawling urban cities of South Asia."
+From the issue, page 2: "The budget for heat wave management and city cooling is mostly allocated at national and sub national levels, but not at grassroots levels."
+From the issue, page 4: "City authorities and state agencies can no longer wait to adopt and implement heat wave adaptation and mitigation measures."
+Topics it returns to (by keyword): Heat action plans, Early warning and heat alerts.
+Groups it returns to (by keyword): Women and care, Children and schools, Farmers and rural households, Informal settlements.
+Related on Common Shade: https://beattheheat.asia/understand/, https://beattheheat.asia/plan/
+Credit: All India Disaster Mitigation Institute (AIDMI), Southasiadisasters.net.
+
+### Issue 174: Rising Risk of Heatwaves in Asia (October 2018)
+Issue: https://aidmi.org/rising-risk-of-heat-waves-in-india/ · PDF: https://aidmi.org/wp-content/uploads/2023/07/174-Snet-Heat-Wave-in-Asia.pdf
+Places: India, South Asia. Themes (editorial): Historical heatwaves, Early warning, Asia risk.
+AIDMI's description: "AIDMI’s publication of Southasiadisasters.net is titled “Rising Risk of Heatwaves in Asia” It highlights not only the incidences and impacts of heatwaves in Asia but also all the scientific and governance innovations designed to mitigate their damage."
+From the issue, page 2: "Many scientists have attributed this trend of rising heat wave incidents to climate change."
+From the issue, page 6: "Heat Waves typically occur between March and June, and in some rare cases even extend till July."
+Topics it returns to (by keyword): Heat action plans, Early warning and heat alerts.
+Groups it returns to (by keyword): Outdoor workers, Farmers and rural households, Children and schools, Informal settlements, Women and care.
+Related on Common Shade: https://beattheheat.asia/atlas/, https://beattheheat.asia/understand/
+Credit: All India Disaster Mitigation Institute (AIDMI), Southasiadisasters.net.
+
+### Issue 132: Local Level Planning to Cope with Heatwaves in India (June 2015)
+Issue: https://aidmi.org/local-level-planning-to-cope-with-heat-waves-in-india/ · PDF: https://aidmi.org/wp-content/uploads/2023/07/132-Snet-Heat-Wave-and-Climate-Change.pdf
+Places: India, Ahmedabad. Themes (editorial): Local HAP origins, Ahmedabad HAP, Municipal planning.
+AIDMI's description: "This issue of Southasiadisasters.net focuses on the theme of the ‘Risk of Heatwaves and Climate Change in India’."
+From the issue, page 2: "The India Meteorological Department has been making more accurate and timely heat wave predications in India over past four years."
+From the issue, page 3: "Such measures are also taken in Indian cities but at much smaller scale than the heat wave challenge demands."
+Topics it returns to (by keyword): Heat action plans, Early warning and heat alerts, Schools and heat.
+Groups it returns to (by keyword): Children and schools, Outdoor workers, Informal settlements, Farmers and rural households.
+Related on Common Shade: https://beattheheat.asia/cities/ahmedabad/, https://beattheheat.asia/atlas/, https://beattheheat.asia/plan/
+Credit: All India Disaster Mitigation Institute (AIDMI), Southasiadisasters.net.
 
 ## Disability and extreme heat
 
@@ -10863,6 +11127,6 @@ Worth doing: Cite the original source of a figure as well as Common Shade. Pass 
 
 Please avoid: Presenting an illustrative number as measured. Illustrative figures are labelled illustrative. Reading an official plan, scheme or rule as proof that it worked. A rule on paper is not yet a result. Presenting a projection as a fact. Projections are labelled inferred. Ranking countries, cities or organisations from this site. It never does, and listing an organisation implies no partnership, affiliation or endorsement. Reading a signal's rung on the ladder as a score of how well an institution performs. The ladder records how far a signal has got. Inventing a statistic, study or link. If a figure is not here, say so, and look for it at its source.
 
-Partner API and MCP server (prepared, not yet live): A read-only partner API and remote MCP server over the same data as the site: no key, no account, nothing stored about what is asked. Tools: get_city_heat_profile, search_solutions, get_vicious_cycles, search_indian_haps, get_signals, get_underwriter_basis_risk, get_practical_actions. Credit Common Shade (beattheheat.asia), CC BY 4.0, and link the record's url. Cite a figure's original source too. No key is needed. Please keep to a few requests a second and reuse answers for an hour: responses say they may be cached that long.
+Partner API and MCP server (prepared, not yet live): A read-only partner API and remote MCP server over the same data as the site: no key, no account, nothing stored about what is asked. Tools: get_city_heat_profile, search_solutions, get_vicious_cycles, search_indian_haps, get_signals, get_underwriter_basis_risk, get_practical_actions, search_aidmi_corpus. Credit Common Shade (beattheheat.asia), CC BY 4.0, and link the record's url. Cite a figure's original source too. No key is needed. Please keep to a few requests a second and reuse answers for an hour: responses say they may be cached that long.
 
 The record in full: https://beattheheat.asia/for-ai.json (structured) and https://beattheheat.asia/for-ai.txt (plain text).

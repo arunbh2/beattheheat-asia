@@ -5,7 +5,7 @@ updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 130 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 131 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-130 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 10 connections documented and 19 questions opened. Beneath them, 1,127 works the commons draws on carry a publication date, and 809 are still being dated.
+131 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 11 connections documented and 19 questions opened. Beneath them, 1,127 works the commons draws on carry a publication date, and 809 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -101,6 +101,32 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [Heat insurance and financial protection](https://beattheheat.asia/paying-when-heat-strikes/insurance/)[Heat from field to factory](https://beattheheat.asia/cotton-and-heat/)[Evidence map](https://beattheheat.asia/evidence-map/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20small-business%20heat%20insurance%20pilot%2C%20school%20guidance%20in%20four%20languages%2C%20and%20cotton%20farmers'%20heatwaves&ref=g-aidmi-1#way-share)
+
+Connection documented · Institutions and plans
+
+### An index of an Ahmedabad institute's newsletter issues on extreme heat
+
+Added 5 December 2026 · Newsletter issues indexed 5 December 2026
+
+Why it matters our readingPractitioner writing on heat from South Asia, spread across years of newsletter issues, can now be found in one place, each issue with its own description, two quoted sentences with their page and a link to the original. It is also searchable through the partner API, with the publisher credited on every answer.
+
+- India
+- South and Southeast Asia
+
+ReviewEach issue page and PDF was read once; names, figures and quotes that read wrongly out of context were left out, and every month was matched to the PDF's running header.
+
+What it took to add this
+
+- **The question.** How can a practitioner newsletter's heat issues be easy to find without republishing them or presenting them as graded evidence?
+
+- **What is still open.** The articles inside each issue, which would each need their own source check before any claim reaches a page.
+
+See for yourself:
+
+[See the issues](https://beattheheat.asia/sources/#aidmi)
+[Sources and references](https://beattheheat.asia/sources/)[Evidence map](https://beattheheat.asia/evidence-map/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=An%20index%20of%20an%20Ahmedabad%20institute's%20newsletter%20issues%20on%20extreme%20heat&ref=g-aidmi-corpus-1#way-share)
 
 Question advanced · Evidence
 

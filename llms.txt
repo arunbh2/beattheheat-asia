@@ -72,6 +72,7 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [The Lancet Countdown 2026, for extreme heat in Asia](https://beattheheat.asia/lancet-countdown-2026/index.md): the 2026 report's heat findings in plain language, what they mean for cities, health workers, employers, communities, funders and governments, the gaps in the evidence, and all 397 references
 - [How heat is reported](https://beattheheat.asia/how-heat-is-reported/index.md): how 101 news articles on extreme heat in South and Southeast Asia (2018–2026), in two collections, follow protection: an explorer with each reviewed article's reporting trail, examples, comparisons and a question kit; records as CSV and JSON
 - [Sources and references](https://beattheheat.asia/sources/index.md): every source the site cites, including every headline from Heat in the news
+- [Southasiadisasters.net on extreme heat: AIDMI's issues, indexed](https://beattheheat.asia/sources/index.md): an index of the All India Disaster Mitigation Institute's issues on extreme heat, each with AIDMI's description, short quotes with their page and aidmi.org links; JSON data (also in llms-full.txt)
 
 ## Printable one-pagers
 
@@ -139,7 +140,7 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 
 ## Everything the site covers: the evidence
 
-- [2,543 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
+- [2,566 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
 - [153 studies graded](https://beattheheat.asia/evidence-map/index.md): cycle by cycle, on the evidence map
 - [48 learning questions](https://beattheheat.asia/evidence-map/index.md): nobody has answered yet
 - [397 report references](https://beattheheat.asia/lancet-countdown-2026/index.md): the Lancet Countdown 2026, in plain language
@@ -190,4 +191,4 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 
 ## Optional
 
-- [The whole site in one file](https://beattheheat.asia/llms-full.txt): every page above as plain text, for reading in one go (about 1.7 MB)
+- [The whole site in one file](https://beattheheat.asia/llms-full.txt): every page above as plain text, for reading in one go (about 1.8 MB)

@@ -123,6 +123,19 @@ describe("address", () => {
   });
 });
 
+describe("REST /v1/aidmi-corpus", () => {
+  it("searches, filters, credits AIDMI and links aidmi.org", async () => {
+    const { r, j } = await body("/v1/aidmi-corpus?q=parametric%20insurance"); envelope(r, j);
+    expect(j.results[0].issue_number).toBe(218); expect(j.credit).toMatch(/AIDMI/); expect(j._meta.url).toBe("https://beattheheat.asia/sources/#aidmi");
+    const sb = await body("/v1/aidmi-corpus?q=small%20businesses"); expect(sb.j.results[0].issue_number).toBe(228);
+    const all = await body("/v1/aidmi-corpus?limit=100"); expect(all.j.total).toBeGreaterThan(20);
+    for (const i of all.j.results) { expect(i.url).toMatch(/^https:\/\/aidmi\.org\//); expect(i.credit).toMatch(/AIDMI/); }
+    const t = await body("/v1/aidmi-corpus?intervention=heat_action_plan&limit=100");
+    expect(t.j.total).toBeGreaterThan(0); for (const i of t.j.results) expect(i.interventions).toContain("heat_action_plan");
+    const bad = await body("/v1/aidmi-corpus?group=astronauts"); envelope(bad.r, bad.j, 400); expect(bad.j.error.message).toMatch(/group must be one of/);
+  });
+});
+
 describe("MCP /mcp", () => {
   const rpc = async (method: string, params: object = {}, id = 1) => {
     const r = await get("/mcp", { method: "POST", headers: { "content-type": "application/json", accept: "application/json, text/event-stream", "mcp-protocol-version": "2025-06-18" }, body: JSON.stringify({ jsonrpc: "2.0", id, method, params }) });
@@ -138,10 +151,10 @@ describe("MCP /mcp", () => {
     const m = await rpc("initialize", { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "test", version: "1" } });
     expect(m.result.serverInfo.name).toBe("common-shade"); expect(m.result.capabilities.tools).toBeTruthy();
   });
-  it("tools/list: seven read-only tools with strict schemas", async () => {
+  it("tools/list: eight read-only tools with strict schemas", async () => {
     const m = await rpc("tools/list");
     const names = m.result.tools.map((t: any) => t.name).sort();
-    expect(names).toEqual(["get_city_heat_profile", "get_practical_actions", "get_signals", "get_underwriter_basis_risk", "get_vicious_cycles", "search_indian_haps", "search_solutions"]);
+    expect(names).toEqual(["get_city_heat_profile", "get_practical_actions", "get_signals", "get_underwriter_basis_risk", "get_vicious_cycles", "search_aidmi_corpus", "search_indian_haps", "search_solutions"]);
     for (const t of m.result.tools) { expect(t.annotations.readOnlyHint).toBe(true); expect(t.inputSchema.additionalProperties).toBe(false); }
   });
   it("tools/call: every tool answers with _meta and citation URLs", async () => {
@@ -155,6 +168,24 @@ describe("MCP /mcp", () => {
     const sig = parsed(await call("get_signals", { place: "Singapore", limit: 3 })); expect(sig._meta.caveats.join(" ")).toMatch(/not verified/);
     const br = parsed(await call("get_underwriter_basis_risk", { city_or_country: "Bangladesh" })); expect(br.method.disclaimer).toMatch(/quote/);
     const act = parsed(await call("get_practical_actions", { setting: "schools" })); expect(act.id).toBe("schools");
+  });
+  it("search_aidmi_corpus: issue 218 for parametric insurance, issue 228 for small businesses, credit and aidmi.org links", async () => {
+    const credited = (res: any) => {
+      expect(res.credit).toMatch(/All India Disaster Mitigation Institute \(AIDMI\)/); expect(res.rights).toMatch(/not covered by Common Shade's CC BY licence/);
+      expect(res._meta.caveats.join(" ")).toMatch(/credit AIDMI/);
+      for (const i of res.results) {
+        expect(i.credit).toMatch(/^All India Disaster Mitigation Institute \(AIDMI\)/); expect(i.url).toMatch(/^https:\/\/aidmi\.org\//);
+        if (i.pdf_url) expect(i.pdf_url).toMatch(/^https:\/\/aidmi\.org\/.+\.pdf$/);
+        for (const q of i.quotes) { expect(q.source_url).toMatch(/^https:\/\/aidmi\.org\//); expect(q.pdf_page).toBeGreaterThan(1); expect(q.text).not.toMatch(/\d/); }
+      }
+    };
+    const p = parsed(await call("search_aidmi_corpus", { query: "parametric insurance" })); credited(p);
+    expect(p.results[0].issue_number).toBe(218); expect(p.results[0].pdf_url).toBe("https://aidmi.org/wp-content/uploads/2025/03/218-Parametric-Insurance-Solutions-for-All.pdf");
+    const b = parsed(await call("search_aidmi_corpus", { query: "small businesses" })); credited(b);
+    expect(b.results[0].issue_number).toBe(228); expect(b.results[0].url).toBe("https://aidmi.org/small-heat-resilience-measures-big-impact-in-small-towns-and-on-small-businesses-in-india/");
+    const g = parsed(await call("search_aidmi_corpus", { group: "small_businesses", max_results: 25 })); credited(g);
+    expect(g.results.map((i: any) => i.issue_number)).toContain(228);
+    const bad = await rpc("tools/call", { name: "search_aidmi_corpus", arguments: { intervention: "magic" } }); expect(bad.error || bad.result.isError).toBeTruthy();
   });
   it("tools/call: bad input is a tool error, not a crash", async () => {
     const miss = await call("get_city_heat_profile", { city: "Atlantis" }); expect(miss.isError).toBe(true); expect(miss.content[0].text).toMatch(/Known cities/);
