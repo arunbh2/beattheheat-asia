@@ -662,7 +662,7 @@
    {
     "kind": "content",
     "batch": "2026-11-enso-update",
-    "checked": "2026-11-26",
+    "checked": "2026-12-02",
     "status": "OK",
     "terms": {
      "El Niño": true,
@@ -868,7 +868,7 @@
    {
     "kind": "content",
     "batch": "2026-11-enso-update",
-    "checked": "2026-11-26",
+    "checked": "2026-12-02",
     "status": "OK",
     "terms": {
      "DIAGNOSTIC DISCUSSION": true,
@@ -1353,7 +1353,7 @@
    {
     "kind": "content",
     "batch": "2026-11-enso-update",
-    "checked": "2026-11-26",
+    "checked": "2026-12-02",
     "status": "OK",
     "terms": {
      "Strategic Preparedness and Response Plan": true,
@@ -1381,7 +1381,7 @@
    {
     "kind": "content",
     "batch": "2026-11-funding-opps",
-    "checked": "2026-11-22",
+    "checked": "2026-12-05",
     "status": "OK",
     "terms": {
      "extreme heat": true,
@@ -1402,6 +1402,20 @@
    }
   ],
   "https://www.worldweatherattribution.org/climate-change-exposes-hundreds-of-millions-to-longer-and-deadlier-pre-monsoon-heat-in-south-asia/": [
+   {
+    "kind": "content",
+    "batch": "2026-12-research-ecosystem",
+    "checked": "2026-12-05",
+    "status": "OK",
+    "terms": {
+     "South Asia": true,
+     "pre-monsoon": true
+    },
+    "passages": {
+     "South Asia": "This means that people in India, Pakistan, and across South Asia are now facing a much longer period of extreme heat, with the risk of intense dry heat in the earlier months compounded by humid heat during the pre-monsoon period, as a result of human-induced climate change.",
+     "pre-monsoon": "This means that people in India, Pakistan, and across South Asia are now facing a much longer period of extreme heat, with the risk of intense dry heat in the earlier months compounded by humid heat during the pre-monsoon period, as a result of human-induced climate change."
+    }
+   },
    {
     "kind": "link",
     "batch": "research/2026-11/go-live",

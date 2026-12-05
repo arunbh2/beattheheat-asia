@@ -541,5 +541,86 @@
   "type": "city",
   "scale": "city",
   "why": "its listed work is in India (city heat ecosystem research, November 2026)"
+ },
+ "brac": {
+  "countries": [
+   "BD"
+  ],
+  "why": "the checked policy brief is about heat exposure in Dhaka (the earlier India tag came from the domain of a partner's press release)"
+ },
+ "agakhanuniversity": {
+  "countries": [
+   "PK"
+  ],
+  "why": "the checked project page places the work in Karachi"
+ },
+ "nushrpc": {
+  "countries": [
+   "BN",
+   "KH",
+   "ID",
+   "LA",
+   "MY",
+   "MM",
+   "PH",
+   "SG",
+   "TH",
+   "TL",
+   "VN"
+  ],
+  "scale": "regional",
+  "why": "it hosts the Southeast Asia hub, whose checked page lists these focus countries (the earlier Singapore-only tag came from the domain)"
+ },
+ "icimod": {
+  "countries": [],
+  "scale": "regional",
+  "why": "the earlier India tag came from a news site's domain; ICIMOD's own checked page describes work across the Hindu Kush Himalaya"
+ },
+ "wwa": {
+  "countries": [],
+  "scale": "regional",
+  "type": "research",
+  "why": "the checked study covers South Asia as a region"
+ },
+ "climatecentral": {
+  "countries": [
+   "IN"
+  ],
+  "type": "research",
+  "why": "the checked report is about heat in India"
+ },
+ "mccnetwork": {
+  "countries": [],
+  "scale": "global",
+  "type": "network",
+  "why": "a research network by its own name; its checked page describes locations in many countries"
+ },
+ "iitdelhi": {
+  "countries": [
+   "IN"
+  ],
+  "type": "research",
+  "why": "an Indian institute; the checked paper studies an Indian city"
+ },
+ "adpc": {
+  "countries": [],
+  "scale": "regional",
+  "type": "multilateral",
+  "why": "a regional centre; the checked page covers urban heat across the region"
+ },
+ "manilaobservatory": {
+  "countries": [
+   "PH"
+  ],
+  "scale": "city",
+  "type": "research",
+  "why": "the checked paper studies Metro Manila"
+ },
+ "elrha": {
+  "countries": [
+   "PK"
+  ],
+  "type": "funder",
+  "why": "the checked page names the Karachi project it funded"
  }
 }

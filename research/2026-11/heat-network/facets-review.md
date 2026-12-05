@@ -14,7 +14,7 @@ Rows where the record's own words did not settle the draft. Decisions go in `fac
 | cornellgli | Cornell Global Labor Institute | BD VN KH | multi-country | research | type from its group |
 | irri | International Rice Research Institute (IRRI) | PH | country | research | type from its group |
 | icddrb | icddr,b | BD | country | research | type from its group |
-| brac | BRAC James P Grant School of Public Health | IN | country | research | type from its group |
+| brac | BRAC James P Grant School of Public Health | BD | country | research | type from its group |
 | iiser | IISER Pune | IN | country | research | type from its group |
 | iied | International Institute for Environment and Development (IIED) | BD | country | research | type from its group |
 | usyd | Heat and Health Research Centre, University of Sydney | BD | country | research | type from its group |
@@ -180,7 +180,7 @@ Rows where the record's own words did not settle the draft. Decisions go in `fac
 | localinitiativesforbiodi | Local Initiatives for Biodiversity, Research and Development (LI-BIRD) | - | unstated | ngo | no place named; type from its group |
 | youthinnovationlab | Youth Innovation Lab | - | unstated | ngo | no place named; type from its group |
 | ukmetoffice | UK Met Office | NP | country | research | type from its group |
-| agakhanuniversity | Aga Khan University | - | unstated | research | no place named; type from its group |
+| agakhanuniversity | Aga Khan University | PK | country | research | type from its group |
 | nationalbuildingresearch | National Building Research Organisation, Sri Lanka | LK | country | research | type from its group |
 | mdecinssansfrontiressout | Médecins Sans Frontières: South Asia | LK | country | ngo | type from its group |
 | ashden | Ashden | - | unstated | funder | no place named; type from its group |
@@ -253,3 +253,9 @@ Rows where the record's own words did not settle the draft. Decisions go in `fac
 | iwmbangladesh | Institute of Water Modelling, Bangladesh | BD | country | research | type from its group |
 | asci | Administrative Staff College of India (ASCI) | IN | country | research | type from its group |
 | iiith | IIIT Hyderabad | IN | country | research | type from its group |
+| wwa | World Weather Attribution | - | regional | research | type from its group |
+| climatecentral | Climate Central | IN | country | research | type from its group |
+| mccnetwork | Multi-Country Multi-City (MCC) Collaborative Research Network | - | unstated | network | no place named |
+| iitdelhi | Indian Institute of Technology Delhi (urban heat vulnerability research) | IN | subnational | research | type from its group |
+| adpc | Asian Disaster Preparedness Center (ADPC) | - | regional | government | type from its group |
+| elrha | Elrha | PK | country | funder | type from its group |

@@ -322,12 +322,15 @@
   ]
  },
  "agakhanuniversity": {
-  "was": "https://www.aku.edu",
-  "url": "https://www.aku.edu/ighd/research-programmes/Pages/assessing-heat-adaptation.aspx",
-  "checked": "2026-11-17",
+  "was": "https://www.aku.edu/ighd/research-programmes/Pages/assessing-heat-adaptation.aspx",
+  "url": "https://www.aku.edu/cete/Pages/heat.aspx",
+  "checked": "2026-12-05",
   "found": [
-   "heat"
-  ]
+   "Heat Emergency Awareness and Treatment",
+   "Karachi"
+  ],
+  "wasDoes": "Develops heat education and locally led city heat action plans.",
+  "does": "Runs the Heat Emergency Awareness and Treatment project in Karachi, and develops heat education and locally led city heat action plans."
  },
  "sindhintegratedemergency": {
   "was": "https://siehs.org",
@@ -504,5 +507,95 @@
   "found": [
    "desert coolers"
   ]
+ },
+ "brac": {
+  "was": "https://www.ceew.in/sites/default/files/ceew-sfc-nrdc-unescap-brac-jpgsph-ghhin-countries-synthesis-press-release.pdf",
+  "url": "https://resource.bracjpgsph.org/assets/front/pdf/resource/policy-brief/Policy-Brief-Tackling-Heat-Exposure-in-Dhaka.pdf",
+  "checked": "2026-12-05",
+  "found": [
+   "Dhaka",
+   "heat"
+  ],
+  "wasDoes": "Part of a South Asian partnership with CEEW, NRDC, UN ESCAP and the Global Heat Health Information Network assessing heat-health action across countries.",
+  "does": "Studies heat exposure in Dhaka, including where the city's hottest neighbourhoods are, and is part of a South Asian partnership assessing heat-health action across countries."
+ },
+ "wwa": {
+  "was": "",
+  "url": "https://www.worldweatherattribution.org/climate-change-exposes-hundreds-of-millions-to-longer-and-deadlier-pre-monsoon-heat-in-south-asia/",
+  "checked": "2026-12-05",
+  "found": [
+   "South Asia",
+   "pre-monsoon"
+  ],
+  "wasDoes": "",
+  "does": "Runs rapid studies of how far climate change altered particular heatwaves, including pre-monsoon heat in South Asia."
+ },
+ "climatecentral": {
+  "was": "",
+  "url": "https://www.climatecentral.org/report/csi-india-june-2023",
+  "checked": "2026-12-05",
+  "found": [
+   "Climate Shift Index",
+   "India"
+  ],
+  "wasDoes": "",
+  "does": "Publishes the Climate Shift Index, a daily estimate of how much climate change made local temperatures more likely, with reports on heat in India."
+ },
+ "mccnetwork": {
+  "was": "",
+  "url": "https://mccstudy.lshtm.ac.uk/",
+  "checked": "2026-12-05",
+  "found": [
+   "Multi-Country Multi-City",
+   "climate"
+  ],
+  "wasDoes": "",
+  "does": "An international research network that pools data on climate, environmental stressors and health from locations in many countries, used to study how heat affects health and deaths."
+ },
+ "iitdelhi": {
+  "was": "",
+  "url": "https://web.iitd.ac.in/~jay/publications/Energise23_UHIE.pdf",
+  "checked": "2026-12-05",
+  "found": [
+   "heat vulnerability"
+  ],
+  "wasDoes": "",
+  "does": "Researchers set out a method for finding the zones of a city with the highest urban heat vulnerability, so cooling can be aimed where it is needed.",
+  "link": "work"
+ },
+ "adpc": {
+  "was": "",
+  "url": "https://www.adpc.net/urbanheat",
+  "checked": "2026-12-05",
+  "found": [
+   "heat"
+  ],
+  "wasDoes": "",
+  "does": "Works with Southeast Asian cities and governments on urban heat, including a flagship report on urban heat resilience linking science, policy and design."
+ },
+ "manilaobservatory": {
+  "was": "",
+  "url": "https://www.mdpi.com/2073-4433/13/10/1658/htm",
+  "checked": "2026-12-05",
+  "found": [
+   "Manila Observatory",
+   "heat index"
+  ],
+  "wasDoes": "",
+  "does": "Researchers modelled Metro Manila's urban heat island and heat index during a hot spell, showing where heat built up by day and stayed high at night.",
+  "link": "third"
+ },
+ "elrha": {
+  "was": "",
+  "url": "https://www.aku.edu/cete/Pages/heat.aspx",
+  "checked": "2026-12-05",
+  "found": [
+   "Elrha",
+   "Heat Emergency Awareness and Treatment",
+   "Karachi"
+  ],
+  "wasDoes": "",
+  "does": "Funded the Heat Emergency Awareness and Treatment project led by Aga Khan University in Karachi.",
+  "link": "third"
  }
 }

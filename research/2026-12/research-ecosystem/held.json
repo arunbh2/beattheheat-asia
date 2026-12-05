@@ -1,0 +1,33 @@
+[
+ {
+  "id": "iitkharagpur",
+  "url": "https://wri-india.org/perspectives/when-heat-and-smog-team-up-indias-hidden-summer-air-crisis",
+  "missing": [
+   "IIT Kharagpur",
+   "ozone"
+  ]
+ },
+ {
+  "id": "iiscces",
+  "url": "https://wgbis.ces.iisc.ac.in/energy/paper/Bangalore_heatisland",
+  "missing": [
+   "heat island",
+   "Bangalore"
+  ]
+ },
+ {
+  "id": "prayas",
+  "url": "https://energy.prayaspune.org/our-work/article-and-blog/space-conditioning-focus-on-fans-and-air-coolers-for-efficiency",
+  "missing": [
+   "air coolers"
+  ]
+ },
+ {
+  "id": "cdri",
+  "url": "https://preventionweb.net/quick/92764",
+  "missing": [
+   "extreme heat",
+   "public transport"
+  ]
+ }
+]

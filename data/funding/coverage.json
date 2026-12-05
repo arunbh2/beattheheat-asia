@@ -7882,7 +7882,141 @@
    "identity_ok": true,
    "candidates": 0,
    "notes": []
+  },
+  "manilaobservatory": {
+   "cycle": "2026-11-28",
+   "status": "manual",
+   "attempted": "2026-12-05",
+   "last_success": null,
+   "last_success_status": null,
+   "pages": [],
+   "candidates": 0,
+   "notes": [
+    "No official domain recorded: the network record points to a third-party page."
+   ]
+  },
+  "climatecentral": {
+   "cycle": "2026-11-28",
+   "status": "blocked",
+   "attempted": "2026-12-05",
+   "last_success": null,
+   "last_success_status": null,
+   "pages": [],
+   "candidates": 0,
+   "notes": [
+    "Homepage refused automated reading (HTTP 403)."
+   ]
+  },
+  "mccnetwork": {
+   "cycle": "2026-11-28",
+   "status": "blocked",
+   "attempted": "2026-12-05",
+   "last_success": null,
+   "last_success_status": null,
+   "pages": [],
+   "candidates": 0,
+   "notes": [
+    "Homepage refused automated reading (HTTP 403)."
+   ]
+  },
+  "iitdelhi": {
+   "cycle": "2026-11-28",
+   "status": "manual",
+   "attempted": "2026-12-05",
+   "last_success": null,
+   "last_success_status": null,
+   "pages": [],
+   "identity": "homepage did not name indian, technology, delhi",
+   "identity_ok": false,
+   "candidates": 0,
+   "notes": [
+    "No careers, procurement or grants page found from the homepage; needs a person to look.",
+    "Identity not confirmed: homepage did not name indian, technology, delhi."
+   ]
+  },
+  "adpc": {
+   "cycle": "2026-11-28",
+   "status": "none",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
+   "last_success_status": "none",
+   "pages": [
+    {
+     "url": "https://www.adpc.net/ver25/vacancies-index.asp",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://www.adpc.net/ver25/procurement-notice.asp",
+     "status": "read",
+     "http": 200
+    }
+   ],
+   "identity": "names \"ADPC\"",
+   "identity_ok": true,
+   "candidates": 0,
+   "notes": []
+  },
+  "wwa": {
+   "cycle": "2026-11-28",
+   "status": "manual",
+   "attempted": "2026-12-05",
+   "last_success": null,
+   "last_success_status": null,
+   "pages": [],
+   "identity": "names world, weather, attribution",
+   "identity_ok": true,
+   "candidates": 0,
+   "notes": [
+    "No careers, procurement or grants page found from the homepage; needs a person to look."
+   ]
+  },
+  "elrha": {
+   "cycle": "2026-11-28",
+   "status": "manual",
+   "attempted": "2026-12-05",
+   "last_success": null,
+   "last_success_status": null,
+   "pages": [
+    {
+     "url": "https://www.aku.edu/careers/Pages/home.aspx",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://www.aku.edu/admissions/fees-and-funding/Pages/home.aspx",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://www.aku.edu/research/grants/Pages/home.aspx",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://www.aku.edu/supportus/giving/Pages/home.aspx",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://www.aku.edu/vacancies/Pages/search-jobs.aspx",
+     "status": "read",
+     "http": 200,
+     "ats": "https://aku.taleo.net/careersection/ex/joblist.ftl?lang=en"
+    },
+    {
+     "url": "https://www.aku.edu/careers/iip/Pages/home.aspx",
+     "status": "blocked",
+     "http": 401
+    }
+   ],
+   "identity": "homepage did not name elrha",
+   "identity_ok": false,
+   "candidates": 0,
+   "notes": [
+    "Identity not confirmed: homepage did not name elrha."
+   ]
   }
  },
- "updated": "2026-11-28"
+ "updated": "2026-12-05"
 }

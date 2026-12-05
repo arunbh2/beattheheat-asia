@@ -5,8 +5,15 @@
   <link href="https://beattheheat.asia/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://beattheheat.asia/growing/" rel="alternate" type="text/html"/>
   <id>https://beattheheat.asia/</id>
-  <updated>2026-12-01T00:00:00Z</updated>
+  <updated>2026-12-05T00:00:00Z</updated>
   <rights>CC BY 4.0</rights>
+  <entry>
+    <title>The heat network: research bodies added, and places corrected</title>
+    <link href="https://beattheheat.asia/growing/#g-research-ecosystem-1" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-research-ecosystem-1</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Research bodies that study heat in the region now appear in the heat network, among them attribution, climate-health and urban heat research groups, a regional disaster centre and a funder. Four listings now show where their work is, read from their own pages rather than from a web address.</summary>
+  </entry>
   <entry>
     <title>Power cuts in hot weather</title>
     <link href="https://beattheheat.asia/growing/#g-q-outage-heat-2026-12-01" rel="alternate" type="text/html"/>
@@ -209,12 +216,5 @@
     <id>https://beattheheat.asia/growing/#g-heat-economy-waves</id>
     <updated>2026-11-29T00:00:00Z</updated>
     <summary>Where heat's costs land now covers work and earnings, firms, households, energy, water, health and care, food, markets, infrastructure, public budgets, finance and insurance, the wider economy and the market for protection, each record from a checked source.</summary>
-  </entry>
-  <entry>
-    <title>Work it through: heat's costs in your own figures</title>
-    <link href="https://beattheheat.asia/growing/#g-heat-economy-tools" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-heat-economy-tools</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <summary>Five tools for working through your own figures: what rest costs and who carries it, a household's hot season, what a heat plan costs to run each year, an employer's ledger, and the routes money can take. Country and city pages now show where heat's costs land there, and the records can be downloaded.</summary>
   </entry>
 </feed>

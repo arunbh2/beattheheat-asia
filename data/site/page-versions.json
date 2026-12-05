@@ -13840,11 +13840,11 @@
   "changed": "2026-12-04"
  },
  "/for-ai/": {
-  "hash": "668cb479aa7e239c",
+  "hash": "d2a02e1e75ae58d3",
   "changed": "2026-12-05"
  },
  "/fund/": {
-  "hash": "fb1430de80b13dbb",
+  "hash": "c6958162aabcd855",
   "changed": "2026-12-05"
  },
  "/glossary/": {
@@ -13852,7 +13852,7 @@
   "changed": "2026-11-29"
  },
  "/growing/": {
-  "hash": "5f5906f889f30787",
+  "hash": "04c278e62b323878",
   "changed": "2026-12-05"
  },
  "/guide/": {
@@ -14692,7 +14692,7 @@
   "changed": "2026-11-30"
  },
  "/heat-network/": {
-  "hash": "916489905ebf79e3",
+  "hash": "fd75665f15416dbf",
   "changed": "2026-12-05"
  },
  "/heat-tools/": {
@@ -15328,7 +15328,7 @@
   "changed": "2026-11-26"
  },
  "/opportunities/": {
-  "hash": "08dfee825831a2d1",
+  "hash": "dec3708e7214c5ac",
   "changed": "2026-12-05"
  },
  "/opportunities/car-clasp-associate-india/": {
@@ -15404,8 +15404,8 @@
   "changed": "2026-12-05"
  },
  "/opportunities/coverage/": {
-  "hash": "4ee6c590b8b7205c",
-  "changed": "2026-10-01"
+  "hash": "418d251e222a9e44",
+  "changed": "2026-12-05"
  },
  "/opportunities/opp-apcrda-district-cooling-seed-road-2026/": {
   "hash": "a5446e9e3670ef13",
@@ -15488,8 +15488,8 @@
   "changed": "2026-10-01"
  },
  "/paths/funder/": {
-  "hash": "36408e99da3f8f59",
-  "changed": "2026-11-30"
+  "hash": "6b182c0aa72fc4f7",
+  "changed": "2026-12-05"
  },
  "/paths/health/": {
   "hash": "7515e4902dde7982",
@@ -15764,12 +15764,12 @@
   "changed": "2026-11-19"
  },
  "/signals/": {
-  "hash": "fb30ac7d5bb3e183",
+  "hash": "b12c219393c8d58c",
   "changed": "2026-12-05"
  },
  "/signals/all/": {
-  "hash": "cbddd9123b81bf72",
-  "changed": "2026-12-01"
+  "hash": "aa68a521f7a1658e",
+  "changed": "2026-12-05"
  },
  "/social-protection/": {
   "hash": "ca9216e510189631",
@@ -15780,7 +15780,7 @@
   "changed": "2026-11-30"
  },
  "/sources/": {
-  "hash": "2c127f1bbf82259a",
+  "hash": "8f2d171e922cca67",
   "changed": "2026-12-05"
  },
  "/sources/open-data/": {

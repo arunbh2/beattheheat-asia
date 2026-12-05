@@ -21,7 +21,7 @@ function ser(v, ind = "") { // same layout as tools/build-data.js
   if (v && typeof v === "object") { const ks = Object.keys(v); if (!ks.length) return "{}"; return "{\n" + ks.map(k => next + JSON.stringify(k) + ": " + ser(v[k], next)).join(",\n") + "\n" + ind + "}"; }
   return JSON.stringify(v);
 }
-const check = J(path.join(INBOX, "link-check.json"));
+const LC = J(path.join(INBOX, "link-check.json")), check = LC._terms || {};
 const day = (() => { try { return cp.execFileSync("git", ["log", "-1", "--format=%cs", "--", path.join(INBOX, "link-check.json")], { cwd: ROOT }).toString().trim(); } catch (e) { return ""; } })() || new Date().toISOString().slice(0, 10);
 const ORGS = J(path.join(CORE, "ORGANISATIONS.json")), SIDE = J(path.join(CORE, "ORG_SIDE.json"));
 const edits = J(path.join(HN, "facets-edits.json")), deeper = J(path.join(HN, "depth-applied.json"));
@@ -45,4 +45,5 @@ fs.writeFileSync(path.join(HN, "facets-edits.json"), JSON.stringify(edits, null,
 fs.writeFileSync(path.join(HN, "depth-applied.json"), JSON.stringify(deeper, null, 1) + "\n");
 fs.writeFileSync(path.join(HERE, "held.json"), JSON.stringify(held, null, 1) + "\n");
 console.log(`applied ${done.length}: ${done.join(", ")}\nheld ${held.length}${held.length ? ": " + held.map(h => `${h.id} (${h.missing.join("; ")})`).join(", ") : ""}`);
-cp.execFileSync("node", [path.join(HN, "apply.js")], { stdio: "inherit", cwd: ROOT });
+const LINKDAY = cp.execFileSync("git", ["log", "-1", "--format=%cs", "--", path.join(HN, "url-check.json")], { cwd: ROOT }).toString().trim();
+cp.execFileSync("node", [path.join(HN, "apply.js"), LINKDAY], { stdio: "inherit", cwd: ROOT });

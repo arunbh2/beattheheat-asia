@@ -6273,6 +6273,12 @@
    "how": "label"
   },
   {
+   "url": "https://mccstudy.lshtm.ac.uk/",
+   "label": "Multi-Country Multi-City (MCC) Collaborative Research Network",
+   "root": "institutions",
+   "org": true
+  },
+  {
    "url": "https://mcr2030.undrr.org/publication/urban-heat-risk-management-resource-package",
    "label": "MCR2030, Urban Heat Risk Management Resource Package, 2025",
    "root": "institutions",
@@ -8460,6 +8466,12 @@
    "org": true
   },
   {
+   "url": "https://resource.bracjpgsph.org/assets/front/pdf/resource/policy-brief/Policy-Brief-Tackling-Heat-Exposure-in-Dhaka.pdf",
+   "label": "BRAC James P Grant School of Public Health",
+   "root": "institutions",
+   "org": true
+  },
+  {
    "url": "https://resourcecentre.savethechildren.net/document/ensuring-access-to-social-security-allowances-in-nepal-guidance-for-local-governments-on-developing-and-implementing-a-standard-operating-procedure",
    "label": "Save the Children, 2026: ensuring access to social security allowances in Nepal, guidance for local governments",
    "root": "evidence",
@@ -9720,6 +9732,12 @@
    "how": "url"
   },
   {
+   "url": "https://web.iitd.ac.in/~jay/publications/Energise23_UHIE.pdf",
+   "label": "Indian Institute of Technology Delhi (urban heat vulnerability research)",
+   "root": "institutions",
+   "org": true
+  },
+  {
    "url": "https://web.uaf.edu.pk/UploadFiles/UAFAnualReport/4381f032-04fb-4a85-9f2d-8e0adc426a54.pdf",
    "label": "Higher Education Commission, Pakistan",
    "root": "institutions",
@@ -10101,6 +10119,12 @@
    "org": true
   },
   {
+   "url": "https://www.adpc.net/urbanheat",
+   "label": "Asian Disaster Preparedness Center (ADPC)",
+   "root": "institutions",
+   "org": true
+  },
+  {
    "url": "https://www.aeaweb.org/doi/10.1257/pol.20180612",
    "label": "Park, Goodman, Hurwitz and Smith, American Economic Journal: Economic Policy, 2020",
    "root": "practical",
@@ -10150,12 +10174,6 @@
   },
   {
    "url": "https://www.aku.edu/cete/Pages/heat.aspx",
-   "label": "AKU heat education and Sindh city planning",
-   "root": "institutions",
-   "org": true
-  },
-  {
-   "url": "https://www.aku.edu/ighd/research-programmes/Pages/assessing-heat-adaptation.aspx",
    "label": "Aga Khan University",
    "root": "institutions",
    "org": true
@@ -11043,12 +11061,6 @@
    "how": "label"
   },
   {
-   "url": "https://www.ceew.in/sites/default/files/ceew-sfc-nrdc-unescap-brac-jpgsph-ghhin-countries-synthesis-press-release.pdf",
-   "label": "BRAC James P Grant School of Public Health",
-   "root": "institutions",
-   "org": true
-  },
-  {
    "url": "https://www.ceew.in/sites/default/files/ceew-thriving-warming-world-climate-intelligence-extreme-heat.pdf",
    "label": "Thriving in a Warming World: climate intelligence for extreme heat",
    "root": "practical",
@@ -11290,6 +11302,12 @@
    "date": "2026",
    "precision": "year",
    "how": "label"
+  },
+  {
+   "url": "https://www.climatecentral.org/report/csi-india-june-2023",
+   "label": "Climate Central",
+   "root": "institutions",
+   "org": true
   },
   {
    "url": "https://www.climatecentre.org",
@@ -14155,6 +14173,12 @@
    "label": "Jareemit and Srivanit, market shade and tree canopy field trial",
    "root": "practical",
    "org": false
+  },
+  {
+   "url": "https://www.mdpi.com/2073-4433/13/10/1658/htm",
+   "label": "Manila Observatory",
+   "root": "institutions",
+   "org": true
   },
   {
    "url": "https://www.mdpi.com/2571-8797/3/1/11",
