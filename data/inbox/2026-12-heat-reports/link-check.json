@@ -1,0 +1,669 @@
+{
+ "_terms": {
+  "https://doi.org/10.1016/S0140-6736(21)01208-3": {
+   "Almost half of the global population and more than 1 billion workers are exposed to high heat episodes": true,
+   "about a third of all exposed workers have negative health effects": true,
+   "excess deaths and many heat-related health risks are preventable": true,
+   "physiological limits related to heat tolerance (survival) will be reached regularly": true,
+   "Urban temperatures are further enhanced by anthropogenic heat": true,
+   "adverse pregnancy outcomes": true,
+   "motor-cognitive performances": true
+  },
+  "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(21)01208-3/fulltext": {
+   "People are unnecessarily suffering and dying in the heat": true,
+   "The physiological limits of heat tolerance are finite": true,
+   "all-cause cardio": true,
+   "primary cause of death during heatwaves": true,
+   "two to three-times greater risk of death": true,
+   "hot temperatures are the leading barrier to overnight mosquito-net use": true,
+   "productivity begins to decline at around 20°C": true,
+   "Workers following a ": true,
+   "externally dictated pace": true,
+   "Rest breaks that lower metabolic heat production": true,
+   "temperature thresholds for the suspension of play are inadvisable": true,
+   "The urban heat island is amplified at night": true,
+   "intra-urban heat intensities are more predictive": true,
+   "positive feedback spiral": true,
+   "missing information from Africa and parts of Asia": true,
+   "living alone": true,
+   "confined to bed": true,
+   "447 million workers": true,
+   "outdoor workers in Mesoamerica, India": true,
+   "1-in-20-year annual hottest day could become a 1-in-2-year event": true,
+   "Heat action plans that incorporate early warning and response systems are essential": true,
+   "paraplegia and tetraplegia": true,
+   "Infants could be at a higher risk": true,
+   "underestimate the risk of heat stress for people directly exposed to the sun": true,
+   "pre-existing mental health condition": true
+  },
+  "https://documents1.worldbank.org/curated/en/099920011222212474/pdf/P15743300f4cc10380b9f6051f8e7ed1147.pdf": {
+   "only 8 percent of Indian households own air-conditioning units": true,
+   "between US$260 and US$500": true,
+   "two-thirds of the population live on less": true,
+   "380 million people": true,
+   "34 million of the projected 80 million global job losses": false,
+   "101 billion hours": true,
+   "740,000 excess deaths": false,
+   "only 4 percent of fresh produce": true,
+   "US$13 billion": true,
+   "percent of vaccines due to broken cold chains": true,
+   "US$313 million a year": true,
+   "by up to 25 percent by 2037-38": true,
+   "eight key clustered": true,
+   "US$1.5 trillion by 2040": true,
+   "US$1.25 trillion": true,
+   "US$228 billion": true,
+   "new homes required to be built annually": true,
+   "peak electricity demand in 2050": true,
+   "from a base of 0.2 million technicians in 2017": true,
+   "over 200 million tons of carbon dioxide": true,
+   "Pradhan Mantri Awas Yojna": true,
+   "20-30 percent less power": true,
+   "about 60-80 percent, when compared to": true,
+   "Mainstreaming passive cooling measures in urban planning": true,
+   "US$29 billion by 2038": true,
+   "1.7 million jobs": true,
+   "gap of 3.27 million metric ton": true,
+   "77 mtCO2e annually by 2038": true,
+   "US$8 billion": true,
+   "reduction potential of 14 mtCO2e": true,
+   "31 percent from a BAU scenario by 2038": true,
+   "to 950 million units": true,
+   "20 terawatt hours": true,
+   "Thermal comfort is not a luxury but a human right for all": false,
+   "Iora Ecological Solutions": true,
+   "rarely, if ever, exceeds 32°C": true,
+   "living laboratories": true,
+   "brushless direct current": true,
+   "cool roofs": true,
+   "Nature-based Solutions": true,
+   "percent of households own refrigerators": true
+  },
+  "https://openknowledge.worldbank.org/bitstreams/404a7569-d53b-5a29-9b3f-3c56bf067312/download": {
+   "only 8 percent of Indian households own air-conditioning units": false,
+   "between US$260 and US$500": false,
+   "two-thirds of the population live on less": false,
+   "380 million people": false,
+   "34 million of the projected 80 million global job losses": false,
+   "101 billion hours": false,
+   "740,000 excess deaths": false,
+   "only 4 percent of fresh produce": false,
+   "US$13 billion": false,
+   "percent of vaccines due to broken cold chains": false,
+   "US$313 million a year": false,
+   "by up to 25 percent by 2037-38": false,
+   "eight key clustered": false,
+   "US$1.5 trillion by 2040": false,
+   "US$1.25 trillion": false,
+   "US$228 billion": false,
+   "new homes required to be built annually": false,
+   "peak electricity demand in 2050": false,
+   "from a base of 0.2 million technicians in 2017": false,
+   "over 200 million tons of carbon dioxide": false,
+   "Pradhan Mantri Awas Yojna": false,
+   "20-30 percent less power": false,
+   "about 60-80 percent, when compared to": false,
+   "Mainstreaming passive cooling measures in urban planning": false,
+   "US$29 billion by 2038": false,
+   "1.7 million jobs": false,
+   "gap of 3.27 million metric ton": false,
+   "77 mtCO2e annually by 2038": false,
+   "US$8 billion": false,
+   "reduction potential of 14 mtCO2e": false,
+   "31 percent from a BAU scenario by 2038": false,
+   "to 950 million units": false,
+   "20 terawatt hours": false,
+   "Thermal comfort is not a luxury but a human right for all": false,
+   "Iora Ecological Solutions": false,
+   "rarely, if ever, exceeds 32°C": false,
+   "living laboratories": false,
+   "brushless direct current": false,
+   "cool roofs": false,
+   "Nature-based Solutions": false,
+   "percent of households own refrigerators": false
+  },
+  "https://www.worldbank.org/en/news/press-release/2022/11/30/a-greener-cooling-pathway-can-create-a-1-6-trillion-investment-opportunity-in-india-says-world-bank-report": {
+   "2040": true,
+   "1.6 trillion": true,
+   "3.7 million jobs": true
+  },
+  "https://documents1.worldbank.org/curated/en/099926202112641624/pdf/IDU-65ff2bac-3dd7-46c6-9b15-9c295206a4db.pdf": {
+   "GFDRR was moved to the World Bank's Infrastructure Vertical in 2025": true,
+   "from heatwave alerting and response systems to urban cooling initiatives": true,
+   "scaling up its support for work on extreme heat resilience": true,
+   "In Surat, GFDRR supported a pioneering community": true,
+   "combined satellite data with citizen observations": true,
+   "Bangkok Metropolitan Administration": true,
+   "expanding cooling corridors and shelters": true,
+   "heat resilience in schools": true,
+   "328 grants": true,
+   "$8.67 billion": true,
+   "over 100 countries": true,
+   "heat action plans in India": true,
+   "address heatwave impacts on transport systems": true,
+   "Bringing Resilience to Scale": true
+  },
+  "https://www.gfdrr.org/en/publication/annual-report-2025": {
+   "Annual Report 2025": true
+  },
+  "https://doi.org/10.1016/s0140-6736(14)62114-0": {
+   "Mortality risk attributable to high and": true
+  },
+  "https://www.cdc.gov/nceh/features/trackingheat/index.html": {
+   "CDC’s tracking network in action": false
+  },
+  "https://doi.org/10.1007/s10661-019-7412-5": {
+   "Heatwaves and hospitalizations due to hyperthermia": false
+  },
+  "https://doi.org/10.1016/j.envres.2018.12.059": {
+   "New approach to identifying proper thresholds": true
+  },
+  "https://doi.org/10.1016/j.envres.2019.108610": {
+   "a systematic review and meta-analysis of": true
+  },
+  "https://doi.org/10.1016/j.puhe.2018.06.008": {
+   "Associations between high ambient temperatures and": true
+  },
+  "https://doi.org/10.1016/j.envpol.2017.02.066": {
+   "Temperature exposure during pregnancy and birth": true
+  },
+  "https://doi.org/10.1016/j.scitotenv.2019.04.398": {
+   "health costs associated with suboptimal ambient": true
+  },
+  "https://doi.org/10.3390/ijerph16030432": {
+   "of extreme temperatures on mortality and": true
+  },
+  "https://doi.org/10.1016/j.envint.2016.02.007": {
+   "Impact of heatwave on mortality under": true
+  },
+  "https://doi.org/10.1186/s12940-015-0012-0": {
+   "a cohort study of a mediterranean": true
+  },
+  "https://doi.org/10.1097/ede.0b013e31823031c5": {
+   "mortality at all ages": true
+  },
+  "https://doi.org/10.1016/j.puhe.2018.06.004": {
+   "variation in hot weather risk to": true
+  },
+  "https://doi.org/10.1016/j.envres.2019.01.010": {
+   "Impact of heat on mortality and": true
+  },
+  "https://doi.org/10.1017/cbo9781107415324": {
+   "the physical science basis": true
+  },
+  "https://www.worldweatherattribution.org/human-contribution-tothe-record-breaking-july-2019-heat-wave-in-western-europe/": {
+   "Human contribution to the record-breaking July": false
+  },
+  "https://www.worldweatherattribution.org/siberianheatwave-of-2020-almost-impossible-without-climate-change/": {
+   "Prolonged Siberian heat of 2020": false
+  },
+  "https://doi.org/10.1029/2019ef001189": {
+   "Concurrent 2018 hot extremes across Northern": true
+  },
+  "https://doi.org/10.2151/sola.15a-002": {
+   "The July 2018 high temperature event": true
+  },
+  "https://doi.org/10.1371/journal.pmed.1002629": {
+   "Quantifying excess deaths related to heatwaves": true
+  },
+  "https://doi.org/10.1088/1748-9326/aac4bd": {
+   "Health risks of warming of 1·5°C": false
+  },
+  "https://doi.org/10.1002/cphy.c130011": {
+   "and mean body temperature during heat": true
+  },
+  "https://doi.org/10.1016/b978-0-444-53491-0.00007-9": {
+   "Interoception and autonomic nervous system": true
+  },
+  "https://doi.org/10.1161/01.res.52.4.367": {
+   "Cardiovascular aspects of human thermoregulation": false
+  },
+  "https://doi.org/10.1111/j.1748-1716.2010.02119.x": {
+   "Cardiovascular function in the heat-stressed human": true
+  },
+  "https://doi.org/10.1016/j.ebiom.2016.02.034": {
+   "of air temperature on climate-sensitive mortality": true
+  },
+  "https://doi.org/10.1001/jama.2014.15715": {
+   "risk of hospital admission related to": false
+  },
+  "https://doi.org/10.1073/pnas.1113070109": {
+   "Summer temperature variability and long-term survival": true
+  },
+  "https://doi.org/10.14814/phy2.13022": {
+   "Altered thermoregulatory responses in heart failure": true
+  },
+  "https://doi.org/10.1249/mss.0000000000001455": {
+   "rate of heat production in heart": true
+  },
+  "https://doi.org/10.1159/000381239": {
+   "Mechanisms by which dehydration may lead": true
+  },
+  "https://doi.org/10.2215/cjn.13841215": {
+   "Climate change and the emergent epidemic": true
+  },
+  "https://doi.org/10.1053/j.ajkd.2006.05.021": {
+   "exploring the interaction between CKD and": true
+  },
+  "https://doi.org/10.1016/j.envres.2015.07.007": {
+   "a cross-shift study of workers at": true
+  },
+  "https://doi.org/10.1016/b978-1-4557-0306-7.00149-5": {
+   "Heat stroke": false
+  },
+  "https://doi.org/10.1152/japplphysiol.00210.2006": {
+   "Components and mechanisms of thermal hyperpnea": true
+  },
+  "https://doi.org/10.3109/15412555.2015.1089846": {
+   "of air pollution and temperature on": true
+  },
+  "https://doi.org/10.1016/j.envres.2007.01.003": {
+   "Prior heat illness hospitalization and risk": true
+  },
+  "https://doi.org/10.1001/jama.279.22.1795": {
+   "Ambient temperature and mortality from unintentional": true
+  },
+  "https://doi.org/10.1056/nejm199607113350203": {
+   "Heat-related deaths during the July 1995": true
+  },
+  "https://doi.org/10.1016/s0140-6736(09)61711-6": {
+   "from awareness of risk factors to": true
+  },
+  "https://doi.org/10.2165/00002018-200831020-00002": {
+   "Drug-induced hyperhidrosis and hypohidrosis": true
+  },
+  "https://doi.org/10.1016/s0079-6123(08)62043-9": {
+   "Pathophysiology of brain edema and cell": true
+  },
+  "https://doi.org/10.1016/s0140-6736(13)60687-x": {
+   "global dimension and perspectives": true
+  },
+  "https://doi.org/10.1038/sj.ki.5000054": {
+   "new insights into the pathogenesis and": true
+  },
+  "https://doi.org/10.1681/asn.2006010017": {
+   "Update on mechanisms of ischemic acute": true
+  },
+  "https://doi.org/10.1016/s0140-6736(13)60595-4": {
+   "Chronic kidney disease and cardiovascular risk": true
+  },
+  "https://doi.org/10.1080/23328940.2015.1131506": {
+   "Body temperature regulation in diabetes": true
+  },
+  "https://doi.org/10.1007/s00421-019-04283-7": {
+   "the thermal and cardiovascular strain exacerbated": true
+  },
+  "https://doi.org/10.1007/springerreference_300884": {
+   "Heat stroke": false
+  },
+  "https://doi.org/10.1161/01.cir.57.3.549": {
+   "The rate-pressure product as an index": true
+  },
+  "https://doi.org/10.1007/s00484-013-0655-x": {
+   "The impact of heat waves on": true
+  },
+  "https://doi.org/10.1007/bf00964108": {
+   "Thermoregulation during heat exposure of young": true
+  },
+  "https://doi.org/10.1007/s00484-011-0497-3": {
+   "Daily average temperature and mortality among": true
+  },
+  "https://doi.org/10.1152/ajpregu.00290.2013": {
+   "age-related decrements in regional sweating and": true
+  },
+  "https://doi.org/10.3109/00952990.2014.966196": {
+   "Cocaine’s appetite for fat and the": true
+  },
+  "https://doi.org/10.1249/00005768-197600840-00008": {
+   "Heat tolerance following diuretic induced dehydration": true
+  },
+  "https://doi.org/10.1152/jappl.1992.72.6.2099": {
+   "and psychophysical response to alcohol in": true
+  },
+  "https://doi.org/10.1016/j.alcohol.2005.09.002": {
+   "of alcohol on thermoregulation during mild": true
+  },
+  "https://doi.org/10.1016/0163-7258(83)90018-9": {
+   "of ethanol on thermoregulation": true
+  },
+  "https://doi.org/10.1016/s0028-3932(00)00136-6": {
+   "linked to a dysfunctional ventromedial prefrontal": true
+  },
+  "https://doi.org/10.1378/chest.93.2.345": {
+   "High incidence of syncope prior to": true
+  },
+  "https://doi.org/10.1007/s00421-012-2544-0": {
+   "Human temperature regulation when given the": true
+  },
+  "https://doi.org/10.2741/s94": {
+   "Mechanisms and controllers of eccrine sweating": true
+  },
+  "https://doi.org/10.1289/ehp.11339": {
+   "of heat waves on mental health": true
+  },
+  "https://doi.org/10.1249/mss.0000000000001978": {
+   "of spinal cord injury level on": true
+  },
+  "https://doi.org/10.1186/1475-2875-12-203": {
+   "perceptions of risk and reasons for": true
+  },
+  "https://doi.org/10.1186/1475-2875-10-83": {
+   "Reported reasons for not using a": true
+  },
+  "https://doi.org/10.1038/s41467-020-19994-1": {
+   "Simplicity lacks robustness when projecting heat-health": true
+  },
+  "https://doi.org/10.1093/annhyg/43.5.289": {
+   "Heat balance when wearing protective clothing": false
+  },
+  "https://doi.org/10.1007/s00484-019-01673-6": {
+   "critical assessment of guidelines across athletic": true
+  },
+  "https://doi.org/10.1016/s0140-6736(16)31335-6": {
+   "The last Summer Olympics": true
+  },
+  "https://doi.org/10.1136/bjsports-2018-099853": {
+   "Thermoregulatory impairment in athletes with a": true
+  },
+  "https://doi.org/10.1080/23328940.2019.1617030": {
+   "Heat-related issues and practical applications for": true
+  },
+  "https://doi.org/10.1016/j.jsams.2018.01.003": {
+   "Australian community sport extreme heat policies": true
+  },
+  "https://doi.org/10.1016/j.jsams.2007.07.003": {
+   "its history and its limitations": true
+  },
+  "https://doi.org/10.1136/bjsports-2020-102920": {
+   "There is no ‘Swiss Army Knife’": true
+  },
+  "https://doi.org/10.1249/mss.0000000000001439": {
+   "Maximum skin wettedness following aerobic training": false
+  },
+  "https://doi.org/10.1152/japplphysiol.00665.2014": {
+   "independently alters thermoregulatory responses during treadmill": true
+  },
+  "https://doi.org/10.1038/s41562-017-0097": {
+   "Climate change may alter human physical": true
+  },
+  "https://doi.org/10.1139/h09-004": {
+   "Physical activity levels of older community-dwelling": true
+  },
+  "https://doi.org/10.1007/s00484-010-0320-6": {
+   "will a few degrees of climate": true
+  },
+  "https://www.ilo.org/global/publications/books/WCMS_711919/lang--en/index.htm": {
+   "of heat stress on productivity and": true
+  },
+  "https://doi.org/10.2486/indhealth.2018-0075": {
+   "Metabolic energy cost of workers in": true
+  },
+  "https://doi.org/10.1080/23328940.2017.1338210": {
+   "Time-motion analysis as a novel approach": true
+  },
+  "https://doi.org/10.1080/23328940.2016.1216257": {
+   "Prolonged self-paced exercise in the heat": true
+  },
+  "https://doi.org/10.1038/nclimate2623": {
+   "Heat stress causes substantial labour productivity": false
+  },
+  "https://doi.org/10.1007/s00420-018-1376-6": {
+   "Heatwave and workrelated injuries and illnesses": false
+  },
+  "https://doi.org/10.1080/15459624.2015.1043054": {
+   "An evaluation of the physiological strain": true
+  },
+  "https://doi.org/10.1080/23328940.2017.1368877": {
+   "Performance in complex motor tasks deteriorates": true
+  },
+  "https://doi.org/10.1038/srep43528": {
+   "from the viewpoint of executive and": true
+  },
+  "https://doi.org/10.1016/s2542-5196(18)30237-7": {
+   "Workers’ health and productivity under occupational": true
+  },
+  "https://doi.org/10.1371/journal.pone.0205321": {
+   "High prevalence of hypohydration in occupations": true
+  },
+  "https://doi.org/10.1175/wcas-d-19-0024.1": {
+   "Interaction between indoor occupational heat stress": true
+  },
+  "https://doi.org/10.1002/joc.859": {
+   "Two decades of urban climate research": false
+  },
+  "https://doi.org/10.1016/j.uclim.2017.09.001": {
+   "Urban heat island intensity and spatial": false
+  },
+  "https://doi.org/10.1175/2010jamc2356.1": {
+   "Impacts of urban albedo increase on": false
+  },
+  "https://doi.org/10.1016/j.apenergy.2013.11.057": {
+   "Interaction between urban microclimate and electric": false
+  },
+  "https://doi.org/10.1073/pnas.1423558112": {
+   "Contribution of air conditioning adoption to": true
+  },
+  "https://doi.org/10.1016/j.atmosenv.2004.08.036": {
+   "On the prediction of air and": false
+  },
+  "https://doi.org/10.1016/s1352-2310(01)00212-6": {
+   "Strategic guidelines for street canyon geometry": false
+  },
+  "https://doi.org/10.1016/j.gloenvcha.2014.06.004": {
+   "sex and level of education for": true
+  },
+  "https://doi.org/10.1007/s40572-017-0150-3": {
+   "implications for health in a changing": true
+  },
+  "https://doi.org/10.1007/s40641-015-0016-4": {
+   "and the role of adaptation": false
+  },
+  "https://doi.org/10.1038/s41467-018-08070-4": {
+   "Half a degree and rapid socioeconomic": true
+  },
+  "https://doi.org/10.1038/s41467-019-08745-6": {
+   "State-of-the-art global models underestimate impacts from": true
+  },
+  "https://doi.org/10.1126/sciadv.aau4373": {
+   "Increasing mitigation ambition to meet the": true
+  },
+  "https://doi.org/10.1038/s41558-018-0210-1": {
+   "Extreme heat-related mortality avoided under Paris": true
+  },
+  "https://doi.org/10.1016/j.envint.2017.11.006": {
+   "A multi-country analysis on potential adaptive": true
+  },
+  "https://doi.org/10.1088/1748-9326/aabf45": {
+   "Global exposure and vulnerability to multi-sector": true
+  },
+  "https://doi.org/10.1289/ehp.7163": {
+   "Assessing ozone-related health impacts under a": true
+  },
+  "https://doi.org/10.1029/2019gh000225": {
+   "Santa Ana winds of Southern California": true
+  },
+  "https://www.un.org/development/desa/en/news/population/2018-revision-of-world-urbanization-prospects.html": {
+   "68% of the world population projected": true
+  },
+  "https://doi.org/10.1163/9789004322714_cclc_2021-0258-876": {
+   "The Physical Science Basis": false
+  },
+  "https://doi.org/10.25424/cmcc/g20_climaterisk": {
+   "G20 Climate Risk Atlas": true
+  },
+  "https://doi.org/10.1163/9789004322714_cclc_2019-0196-546": {
+   "The impact of heat stress on": false
+  },
+  "https://www.iea.org/reports/space-cooling": {
+   "Space Cooling": false
+  },
+  "https://pib.gov.in/PressReleaseIframePage.asp": {
+   "Press Release by Ministry of Environment": false
+  },
+  "https://www.rediff.com/business/column/neelkanth-mishra-india-must-build-10-millionhouses-a-year/20211223.htm": {
+   "India Must Build 10 Million Houses": false
+  },
+  "https://www.iea.org/reports/the-future-of-cooling": {
+   "The Future of Cooling": true
+  },
+  "https://pib.gov.in/PressReleasePage.asp": {
+   "Cabinet approves PLI Scheme to 10": false
+  },
+  "https://doi.org/10.1016/j.envsci.2019.04.014": {
+   "Core principles for successfully implementing and": false
+  },
+  "https://doi.org/10.2305/iucn.ch.2016.13.en": {
+   "Nature-based Solutions to address global societal": true
+  },
+  "https://www.nccd.gov.in/PDF/CCSG_Final%20Report_Web.pdf": {
+   "Capacity Assessment of Status & Gap": false
+  },
+  "https://aspirecircle.org/wp-content/uploads/2022/01/Cold-Chain-ICEAGRI.pdf": {
+   "Cold Chain Opportunities in India": false
+  },
+  "https://www.alliedmarketresearch.com/india-automotive-hvac-market": {
+   "Allied Market Research": false
+  },
+  "https://eeslindia.org/en/ourujala/NewDelhi:AllianceforanEnergyEfficientEconomy": {
+   "Unnat Jyoti by": false
+  },
+  "https://coolcoalition.org/sustainable-cooling-is-a-super-cool-idea-for-india/": {
+   "Sustainable Cooling is a Super Cool": true
+  }
+ },
+ "https://doi.org/10.1016/S0140-6736(21)01208-3": "REDIRECT",
+ "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(21)01208-3/fulltext": "BLOCKED",
+ "https://documents1.worldbank.org/curated/en/099920011222212474/pdf/P15743300f4cc10380b9f6051f8e7ed1147.pdf": "OK",
+ "https://openknowledge.worldbank.org/bitstreams/404a7569-d53b-5a29-9b3f-3c56bf067312/download": "BLOCKED",
+ "https://www.worldbank.org/en/news/press-release/2022/11/30/a-greener-cooling-pathway-can-create-a-1-6-trillion-investment-opportunity-in-india-says-world-bank-report": "OK",
+ "https://documents1.worldbank.org/curated/en/099926202112641624/pdf/IDU-65ff2bac-3dd7-46c6-9b15-9c295206a4db.pdf": "OK",
+ "https://www.gfdrr.org/en/publication/annual-report-2025": "OK",
+ "https://doi.org/10.1016/s0140-6736(14)62114-0": "REDIRECT",
+ "https://www.cdc.gov/nceh/features/trackingheat/index.html": "BLOCKED",
+ "https://doi.org/10.1007/s10661-019-7412-5": "REDIRECT",
+ "https://doi.org/10.1016/j.envres.2018.12.059": "REDIRECT",
+ "https://doi.org/10.1016/j.envres.2019.108610": "REDIRECT",
+ "https://doi.org/10.1016/j.puhe.2018.06.008": "REDIRECT",
+ "https://doi.org/10.1016/j.envpol.2017.02.066": "REDIRECT",
+ "https://doi.org/10.1016/j.scitotenv.2019.04.398": "REDIRECT",
+ "https://doi.org/10.3390/ijerph16030432": "BLOCKED",
+ "https://doi.org/10.1016/j.envint.2016.02.007": "REDIRECT",
+ "https://doi.org/10.1186/s12940-015-0012-0": "REDIRECT",
+ "https://doi.org/10.1097/ede.0b013e31823031c5": "BLOCKED",
+ "https://doi.org/10.1016/j.puhe.2018.06.004": "REDIRECT",
+ "https://doi.org/10.1016/j.envres.2019.01.010": "REDIRECT",
+ "https://doi.org/10.1017/cbo9781107415324": "REDIRECT",
+ "https://www.worldweatherattribution.org/human-contribution-tothe-record-breaking-july-2019-heat-wave-in-western-europe/": "FAIL",
+ "https://www.worldweatherattribution.org/siberianheatwave-of-2020-almost-impossible-without-climate-change/": "FAIL",
+ "https://doi.org/10.1029/2019ef001189": "BLOCKED",
+ "https://doi.org/10.2151/sola.15a-002": "REDIRECT",
+ "https://doi.org/10.1371/journal.pmed.1002629": "REDIRECT",
+ "https://doi.org/10.1088/1748-9326/aac4bd": "REDIRECT",
+ "https://doi.org/10.1002/cphy.c130011": "BLOCKED",
+ "https://doi.org/10.1016/b978-0-444-53491-0.00007-9": "REDIRECT",
+ "https://doi.org/10.1161/01.res.52.4.367": "BLOCKED",
+ "https://doi.org/10.1111/j.1748-1716.2010.02119.x": "BLOCKED",
+ "https://doi.org/10.1016/j.ebiom.2016.02.034": "REDIRECT",
+ "https://doi.org/10.1001/jama.2014.15715": "BLOCKED",
+ "https://doi.org/10.1073/pnas.1113070109": "BLOCKED",
+ "https://doi.org/10.14814/phy2.13022": "BLOCKED",
+ "https://doi.org/10.1249/mss.0000000000001455": "REDIRECT",
+ "https://doi.org/10.1159/000381239": "BLOCKED",
+ "https://doi.org/10.2215/cjn.13841215": "REDIRECT",
+ "https://doi.org/10.1053/j.ajkd.2006.05.021": "REDIRECT",
+ "https://doi.org/10.1016/j.envres.2015.07.007": "REDIRECT",
+ "https://doi.org/10.1016/b978-1-4557-0306-7.00149-5": "REDIRECT",
+ "https://doi.org/10.1152/japplphysiol.00210.2006": "BLOCKED",
+ "https://doi.org/10.3109/15412555.2015.1089846": "BLOCKED",
+ "https://doi.org/10.1016/j.envres.2007.01.003": "REDIRECT",
+ "https://doi.org/10.1001/jama.279.22.1795": "BLOCKED",
+ "https://doi.org/10.1056/nejm199607113350203": "BLOCKED",
+ "https://doi.org/10.1016/s0140-6736(09)61711-6": "REDIRECT",
+ "https://doi.org/10.2165/00002018-200831020-00002": "REDIRECT",
+ "https://doi.org/10.1016/s0079-6123(08)62043-9": "REDIRECT",
+ "https://doi.org/10.1016/s0140-6736(13)60687-x": "REDIRECT",
+ "https://doi.org/10.1038/sj.ki.5000054": "REDIRECT",
+ "https://doi.org/10.1681/asn.2006010017": "REDIRECT",
+ "https://doi.org/10.1016/s0140-6736(13)60595-4": "REDIRECT",
+ "https://doi.org/10.1080/23328940.2015.1131506": "BLOCKED",
+ "https://doi.org/10.1007/s00421-019-04283-7": "REDIRECT",
+ "https://doi.org/10.1007/springerreference_300884": "FAIL",
+ "https://doi.org/10.1161/01.cir.57.3.549": "BLOCKED",
+ "https://doi.org/10.1007/s00484-013-0655-x": "REDIRECT",
+ "https://doi.org/10.1007/bf00964108": "REDIRECT",
+ "https://doi.org/10.1007/s00484-011-0497-3": "REDIRECT",
+ "https://doi.org/10.1152/ajpregu.00290.2013": "BLOCKED",
+ "https://doi.org/10.3109/00952990.2014.966196": "BLOCKED",
+ "https://doi.org/10.1249/00005768-197600840-00008": "FAIL",
+ "https://doi.org/10.1152/jappl.1992.72.6.2099": "BLOCKED",
+ "https://doi.org/10.1016/j.alcohol.2005.09.002": "REDIRECT",
+ "https://doi.org/10.1016/0163-7258(83)90018-9": "REDIRECT",
+ "https://doi.org/10.1016/s0028-3932(00)00136-6": "REDIRECT",
+ "https://doi.org/10.1378/chest.93.2.345": "REDIRECT",
+ "https://doi.org/10.1007/s00421-012-2544-0": "REDIRECT",
+ "https://doi.org/10.2741/s94": "REDIRECT",
+ "https://doi.org/10.1289/ehp.11339": "BLOCKED",
+ "https://doi.org/10.1249/mss.0000000000001978": "REDIRECT",
+ "https://doi.org/10.1186/1475-2875-12-203": "REDIRECT",
+ "https://doi.org/10.1186/1475-2875-10-83": "REDIRECT",
+ "https://doi.org/10.1038/s41467-020-19994-1": "REDIRECT",
+ "https://doi.org/10.1093/annhyg/43.5.289": "BLOCKED",
+ "https://doi.org/10.1007/s00484-019-01673-6": "REDIRECT",
+ "https://doi.org/10.1016/s0140-6736(16)31335-6": "REDIRECT",
+ "https://doi.org/10.1136/bjsports-2018-099853": "BLOCKED",
+ "https://doi.org/10.1080/23328940.2019.1617030": "BLOCKED",
+ "https://doi.org/10.1016/j.jsams.2018.01.003": "REDIRECT",
+ "https://doi.org/10.1016/j.jsams.2007.07.003": "REDIRECT",
+ "https://doi.org/10.1136/bjsports-2020-102920": "BLOCKED",
+ "https://doi.org/10.1249/mss.0000000000001439": "REDIRECT",
+ "https://doi.org/10.1152/japplphysiol.00665.2014": "BLOCKED",
+ "https://doi.org/10.1038/s41562-017-0097": "REDIRECT",
+ "https://doi.org/10.1139/h09-004": "BLOCKED",
+ "https://doi.org/10.1007/s00484-010-0320-6": "REDIRECT",
+ "https://www.ilo.org/global/publications/books/WCMS_711919/lang--en/index.htm": "OK",
+ "https://doi.org/10.2486/indhealth.2018-0075": "REDIRECT",
+ "https://doi.org/10.1080/23328940.2017.1338210": "BLOCKED",
+ "https://doi.org/10.1080/23328940.2016.1216257": "BLOCKED",
+ "https://doi.org/10.1038/nclimate2623": "REDIRECT",
+ "https://doi.org/10.1007/s00420-018-1376-6": "REDIRECT",
+ "https://doi.org/10.1080/15459624.2015.1043054": "BLOCKED",
+ "https://doi.org/10.1080/23328940.2017.1368877": "BLOCKED",
+ "https://doi.org/10.1038/srep43528": "REDIRECT",
+ "https://doi.org/10.1016/s2542-5196(18)30237-7": "REDIRECT",
+ "https://doi.org/10.1371/journal.pone.0205321": "REDIRECT",
+ "https://doi.org/10.1175/wcas-d-19-0024.1": "FAIL",
+ "https://doi.org/10.1002/joc.859": "BLOCKED",
+ "https://doi.org/10.1016/j.uclim.2017.09.001": "REDIRECT",
+ "https://doi.org/10.1175/2010jamc2356.1": "FAIL",
+ "https://doi.org/10.1016/j.apenergy.2013.11.057": "REDIRECT",
+ "https://doi.org/10.1073/pnas.1423558112": "BLOCKED",
+ "https://doi.org/10.1016/j.atmosenv.2004.08.036": "REDIRECT",
+ "https://doi.org/10.1016/s1352-2310(01)00212-6": "REDIRECT",
+ "https://doi.org/10.1016/j.gloenvcha.2014.06.004": "REDIRECT",
+ "https://doi.org/10.1007/s40572-017-0150-3": "REDIRECT",
+ "https://doi.org/10.1007/s40641-015-0016-4": "REDIRECT",
+ "https://doi.org/10.1038/s41467-018-08070-4": "REDIRECT",
+ "https://doi.org/10.1038/s41467-019-08745-6": "REDIRECT",
+ "https://doi.org/10.1126/sciadv.aau4373": "BLOCKED",
+ "https://doi.org/10.1038/s41558-018-0210-1": "REDIRECT",
+ "https://doi.org/10.1016/j.envint.2017.11.006": "REDIRECT",
+ "https://doi.org/10.1088/1748-9326/aabf45": "REDIRECT",
+ "https://doi.org/10.1289/ehp.7163": "BLOCKED",
+ "https://doi.org/10.1029/2019gh000225": "BLOCKED",
+ "https://www.un.org/development/desa/en/news/population/2018-revision-of-world-urbanization-prospects.html": "OK",
+ "https://doi.org/10.1163/9789004322714_cclc_2021-0258-876": "REDIRECT",
+ "https://doi.org/10.25424/cmcc/g20_climaterisk": "REDIRECT",
+ "https://doi.org/10.1163/9789004322714_cclc_2019-0196-546": "REDIRECT",
+ "https://www.iea.org/reports/space-cooling": "BLOCKED",
+ "https://pib.gov.in/PressReleaseIframePage.asp": "REDIRECT",
+ "https://www.rediff.com/business/column/neelkanth-mishra-india-must-build-10-millionhouses-a-year/20211223.htm": "FAIL",
+ "https://www.iea.org/reports/the-future-of-cooling": "BLOCKED",
+ "https://pib.gov.in/PressReleasePage.asp": "FAIL",
+ "https://doi.org/10.1016/j.envsci.2019.04.014": "REDIRECT",
+ "https://doi.org/10.2305/iucn.ch.2016.13.en": "REDIRECT",
+ "https://www.nccd.gov.in/PDF/CCSG_Final%20Report_Web.pdf": "OK",
+ "https://aspirecircle.org/wp-content/uploads/2022/01/Cold-Chain-ICEAGRI.pdf": "FAIL",
+ "https://www.alliedmarketresearch.com/india-automotive-hvac-market": "BLOCKED",
+ "https://eeslindia.org/en/ourujala/NewDelhi:AllianceforanEnergyEfficientEconomy": "FAIL",
+ "https://coolcoalition.org/sustainable-cooling-is-a-super-cool-idea-for-india/": "BLOCKED"
+}
