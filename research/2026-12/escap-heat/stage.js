@@ -19,7 +19,7 @@ const T = require(path.join(ROOT, "tools", "heat-reports-text.js"));
 const NOTE = "Staged from a report the owner shared on 5 December 2026 (ESCAP's Asia-Pacific Disaster Report 2025, Rising Heat, Rising Risk) and every entry of its bibliography, to check each opens and holds these terms before the site uses it. Not published from the inbox.";
 
 const REPORTS = [
-  { id: "esc-report", title: "Rising Heat, Rising Risk: Policy Pathways for Regional Resilience (Asia-Pacific Disaster Report 2025)", publisher: "United Nations Economic and Social Commission for Asia and the Pacific (ESCAP)", year: 2025, url: "https://www.unescap.org/sites/default/d8files/kp/images/ESCAP-2025-FS-Rising-heat-rising-risk.pdf", kind: "Report", expect: T.ESC_TERMS() },
+  { id: "esc-report", title: "Rising Heat, Rising Risk: Policy Pathways for Regional Resilience (Asia-Pacific Disaster Report 2025)", publisher: "United Nations Economic and Social Commission for Asia and the Pacific (ESCAP)", year: 2025, url: "https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download", kind: "Report", expect: T.ESC_TERMS() },
   { id: "esc-page", title: "Rising heat, rising risk: policy pathways for regional resilience (publication page)", publisher: "United Nations Economic and Social Commission for Asia and the Pacific (ESCAP)", year: 2025, url: T.ESC.page, kind: "Publication page", expect: ["Rising heat, rising risk"] },
 ].map(r => Object.assign({ type: "source" }, r, { note: NOTE }));
 

@@ -5,7 +5,7 @@
   "title": "Rising Heat, Rising Risk: Policy Pathways for Regional Resilience (Asia-Pacific Disaster Report 2025)",
   "publisher": "United Nations Economic and Social Commission for Asia and the Pacific (ESCAP)",
   "year": 2025,
-  "url": "https://www.unescap.org/sites/default/d8files/kp/images/ESCAP-2025-FS-Rising-heat-rising-risk.pdf",
+  "url": "https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download",
   "kind": "Report",
   "expect": [
    "the fastest growing climate-related hazards are driven by extreme heat",
@@ -83,12 +83,12 @@
    "title": "Quantifying the cooling effect for urban park microclimate: An analysis of peltophorum pterocarpum species in KLCC park, Kuala Lumpur, Malaysia",
    "year": 2024
   },
+  "url": "https://doi.org/10.21837/pm.v22i34.1653",
   "resolved": {
    "via": "Crossref",
    "matched": "QUANTIFYING THE COOLING EFFECT FOR URBAN PARK MICROCLIMATE: AN ANALYSIS OF PELTOPHORUM PTEROCARPUM SPECIES IN KLCC PARK, KUALA LUMPUR, MALAYSIA",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.21837/pm.v22i34.1653"
+  }
  },
  {
   "type": "source",
@@ -239,12 +239,12 @@
    "title": "Humidity’s role in heat-related health outcomes: A heated debate",
    "year": 2023
   },
+  "url": "https://doi.org/10.1289/ehp11807",
   "resolved": {
    "via": "Crossref",
    "matched": "Humidity’s Role in Heat-Related Health Outcomes: A Heated Debate",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.1289/ehp11807"
+  }
  },
  {
   "type": "source",
@@ -262,12 +262,12 @@
    "title": "Relation between elevated ambient temperature and mortality: A review of the epidemiologic evidence",
    "year": 2002
   },
+  "url": "https://doi.org/10.1093/epirev/mxf007",
   "resolved": {
    "via": "Crossref",
    "matched": "Relation between Elevated Ambient Temperature and Mortality: A Review of the Epidemiologic Evidence",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.1093/epirev/mxf007"
+  }
  },
  {
   "type": "source",
@@ -329,12 +329,12 @@
    "title": "Preventing heat-related deaths: The urgent need for a global early warning system for heat",
    "year": 2024
   },
+  "url": "https://doi.org/10.1371/journal.pclm.0000437",
   "resolved": {
    "via": "Crossref",
    "matched": "Preventing heat-related deaths: The urgent need for a global early warning system for heat",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.1371/journal.pclm.0000437"
+  }
  },
  {
   "type": "source",
@@ -352,12 +352,12 @@
    "title": "Extreme temperature events in Kazakhstan and their impacts on public health and energy demand",
    "year": 2024
   },
+  "url": "https://doi.org/10.1002/gch2.202400207",
   "resolved": {
    "via": "Crossref",
    "matched": "Extreme Temperature Events in Kazakhstan and Their Impacts on Public Health and Energy Demand",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.1002/gch2.202400207"
+  }
  },
  {
   "type": "source",
@@ -420,12 +420,12 @@
    "title": "Marine heatwave events strengthen the intensity of tropical cyclones",
    "year": 2024
   },
+  "url": "https://doi.org/10.1038/s43247-024-01239-4",
   "resolved": {
    "via": "Crossref",
    "matched": "Marine heatwave events strengthen the intensity of tropical cyclones",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.1038/s43247-024-01239-4"
+  }
  },
  {
   "type": "source",
@@ -548,12 +548,12 @@
    "title": "A successful heat wave prevention in Ahmedabad calls for segregated health record: Highlights from existing Heat Action Plan",
    "year": 2022
   },
+  "url": "https://doi.org/10.4209/aaqr.220300",
   "resolved": {
    "via": "Crossref",
    "matched": "A Successful Heat Wave Prevention in Ahmedabad Calls for Segregated Health Record: Highlights from Existing Heat Action Plan",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.4209/aaqr.220300"
+  }
  },
  {
   "type": "source",
@@ -571,12 +571,12 @@
    "title": "Impacts of climate change and heat stress on farmworkers’ health: A scoping review",
    "year": 2022
   },
+  "url": "https://doi.org/10.3389/fpubh.2022.782811",
   "resolved": {
    "via": "Crossref",
    "matched": "Impacts of Climate Change and Heat Stress on Farmworkers' Health: A Scoping Review",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.3389/fpubh.2022.782811"
+  }
  },
  {
   "type": "source",
@@ -609,12 +609,12 @@
    "title": "Heat impacts on human health in the Western Pacific Region: An umbrella review",
    "year": 2024
   },
+  "url": "https://doi.org/10.1016/j.lanwpc.2023.100952",
   "resolved": {
    "via": "Crossref",
    "matched": "Heat impacts on human health in the Western Pacific Region: an umbrella review",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.1016/j.lanwpc.2023.100952"
+  }
  },
  {
   "type": "source",
@@ -729,12 +729,12 @@
    "title": "The Impact of Disasters and Crises on Agriculture and Food Security: 2021",
    "year": 2021
   },
+  "url": "https://doi.org/10.4060/cb3673en",
   "resolved": {
    "via": "Crossref",
    "matched": "The impact of disasters and crises on agriculture and food security: 2021",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.4060/cb3673en"
+  }
  },
  {
   "type": "source",
@@ -797,12 +797,12 @@
    "title": "Lifelines: The Resilient Infrastructure Opportunity",
    "year": 2019
   },
+  "url": "https://doi.org/10.1596/978-1-4648-1430-3",
   "resolved": {
    "via": "Crossref",
    "matched": "Lifelines: The Resilient Infrastructure Opportunity",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.1596/978-1-4648-1430-3"
+  }
  },
  {
   "type": "source",
@@ -820,12 +820,12 @@
    "title": "Urban household adaptation to extreme heatwaves: Health impacts, socio-economic disparities and sustainable strategies in Rajshahi",
    "year": 2024
   },
+  "url": "https://doi.org/10.1007/s43621-024-00697-2",
   "resolved": {
    "via": "Crossref",
    "matched": "Urban household adaptation to extreme heatwaves: health impacts, socio-economic disparities and sustainable strategies in Rajshahi",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.1007/s43621-024-00697-2"
+  }
  },
  {
   "type": "source",
@@ -916,12 +916,12 @@
    "title": "Net Zero by 2050",
    "year": 2021
   },
+  "url": "https://doi.org/10.1787/c8328405-en",
   "resolved": {
    "via": "Crossref",
    "matched": "Net Zero by 2050",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.1787/c8328405-en"
+  }
  },
  {
   "type": "source",
@@ -1109,12 +1109,12 @@
    "title": "Climate change and human health: Estimating avoidable deaths and disease",
    "year": 2005
   },
+  "url": "https://doi.org/10.1111/j.1539-6924.2005.00688.x",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Climate change and human health: estimating avoidable deaths and disease.",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.1111/j.1539-6924.2005.00688.x"
+  }
  },
  {
   "type": "source",
@@ -1147,12 +1147,12 @@
    "title": "Factors Influencing urban heat island in Surabaya, Indonesia",
    "year": 2016
   },
+  "url": "https://doi.org/10.1016/j.scs.2016.07.006",
   "resolved": {
    "via": "Crossref",
    "matched": "Factors influencing urban heat island in Surabaya, Indonesia",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.1016/j.scs.2016.07.006"
+  }
  },
  {
   "type": "source",
@@ -1185,12 +1185,12 @@
    "title": "Bending the curve of terrestrial biodiversity needs an integrated strategy",
    "year": 2020
   },
+  "url": "https://doi.org/10.1038/s41586-020-2705-y",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Bending the curve of terrestrial biodiversity needs an integrated strategy.",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.1038/s41586-020-2705-y"
+  }
  },
  {
   "type": "source",
@@ -1223,12 +1223,12 @@
    "title": "Targeted, integrated, and prepared policy packages to address the urban heat in Korea",
    "year": 2024
   },
+  "url": "https://doi.org/10.1596/42583",
   "resolved": {
    "via": "Crossref",
    "matched": "Targeted, Integrated, and Prepared Policy Packages to Address the Urban Heat in Korea: Policy Brief",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.1596/42583"
+  }
  },
  {
   "type": "source",
@@ -1283,12 +1283,12 @@
    "title": "Impacts of warming on outdoor worker well-being in the tropics and adaptation options",
    "year": 2024
   },
+  "url": "https://doi.org/10.1016/j.oneear.2024.02.001",
   "resolved": {
    "via": "Crossref",
    "matched": "Impacts of warming on outdoor worker well-being in the tropics and adaptation options",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.1016/j.oneear.2024.02.001"
+  }
  },
  {
   "type": "source",
@@ -1431,12 +1431,12 @@
    "title": "The impact of humidity on Australia’s operational heatwave services",
    "year": 2022
   },
+  "url": "https://doi.org/10.1016/j.cliser.2022.100315",
   "resolved": {
    "via": "Crossref",
    "matched": "The impact of humidity on Australia’s operational heatwave services",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.1016/j.cliser.2022.100315"
+  }
  },
  {
   "type": "source",
@@ -1454,12 +1454,12 @@
    "title": "Projection of heat-related health effects under climate change scenarios in Asia: A systematic review",
    "year": 2025
   },
+  "url": "https://doi.org/10.17576/mh.2025.2001.01",
   "resolved": {
    "via": "Crossref",
    "matched": "Projection of Heat-Related Health Effects Under Climate Change Scenarios in Asia: A Systematic Review",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.17576/mh.2025.2001.01"
+  }
  },
  {
   "type": "source",
@@ -1559,12 +1559,12 @@
    "title": "Dual effects of marine heatwaves on typhoon intensity and associated heat dissipation",
    "year": 2025
   },
+  "url": "https://doi.org/10.3390/rs17060968",
   "resolved": {
    "via": "Crossref",
    "matched": "Dual Effects of Marine Heatwaves on Typhoon Intensity and Associated Heat Dissipation",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.3390/rs17060968"
+  }
  },
  {
   "type": "source",
@@ -1627,12 +1627,12 @@
    "title": "Adapting to climate change through anticipatory action: The potential use of weather-based early warnings",
    "year": 2022
   },
+  "url": "https://doi.org/10.1016/j.wace.2022.100508",
   "resolved": {
    "via": "Crossref",
    "matched": "Adapting to climate change through anticipatory action: The potential use of weather-based early warnings",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.1016/j.wace.2022.100508"
+  }
  },
  {
   "type": "source",
@@ -1680,12 +1680,12 @@
    "title": "Heatwave and risk of hospitalization: A multi-province study in Vietnam",
    "year": 2017
   },
+  "url": "https://doi.org/10.1016/j.envpol.2016.10.008",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Heatwave and risk of hospitalization: A multi-province study in Vietnam.",
    "on": "2026-12-05"
   },
-  "url": "https://doi.org/10.1016/j.envpol.2016.10.008",
   "archive": "https://web.archive.org/web/20261205171146/https://www.sciencedirect.com/science/article/pii/S0269749116316220?via%3Dihub"
  },
  {
@@ -1830,12 +1830,12 @@
    "title": "Assessment of urban heat island vulnerability using sustainability-focused framework: A case study of Thailand’s Bangkok Metropolis",
    "year": 2024
   },
+  "url": "https://doi.org/10.1016/j.crsust.2024.100262",
   "resolved": {
    "via": "Crossref",
    "matched": "Assessment of urban heat Island vulnerability using sustainability-focused framework: A case study of Thailand's Bangkok Metropolis",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.1016/j.crsust.2024.100262"
+  }
  },
  {
   "type": "source",
@@ -1853,12 +1853,12 @@
    "title": "The Sikkim flood of October 2023: Drivers, causes, and impacts of a multihazard cascade",
    "year": 2025
   },
+  "url": "https://doi.org/10.1126/science.ads2659",
   "resolved": {
    "via": "Europe PMC",
    "matched": "The Sikkim flood of October 2023: Drivers, causes, and impacts of a multihazard cascade.",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.1126/science.ads2659"
+  }
  },
  {
   "type": "source",
@@ -1921,12 +1921,12 @@
    "title": "Heatwaves in South Asia: Characterization, consequences on human health, and adaptation strategies",
    "year": 2022
   },
+  "url": "https://doi.org/10.3390/atmos13050734",
   "resolved": {
    "via": "Crossref",
    "matched": "Heatwaves in South Asia: Characterization, Consequences on Human Health, and Adaptation Strategies",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.3390/atmos13050734"
+  }
  },
  {
   "type": "source",
@@ -1966,12 +1966,12 @@
    "title": "The agricultural economic value of weather forecasting in China",
    "year": 2022
   },
+  "url": "https://doi.org/10.3390/su142417026",
   "resolved": {
    "via": "Crossref",
    "matched": "The Agricultural Economic Value of Weather Forecasting in China",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.3390/su142417026"
+  }
  },
  {
   "type": "source",
@@ -2034,12 +2034,12 @@
    "title": "How are Indian cities adapting to extreme heat? Insights on heat risk governance and incremental adaptation from ten urban Heat Action Plans",
    "year": 2024
   },
+  "url": "https://doi.org/10.1371/journal.pclm.0000484",
   "resolved": {
    "via": "Crossref",
    "matched": "How are Indian cities adapting to extreme heat? Insights on heat risk governance and incremental adaptation from ten urban Heat Action Plans",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.1371/journal.pclm.0000484"
+  }
  },
  {
   "type": "source",
@@ -2072,12 +2072,12 @@
    "title": "Unprecedented hot weather diagnosis in India during March-April 2022",
    "year": 2024
   },
+  "url": "https://doi.org/10.54302/mausam.v75i2.6196",
   "resolved": {
    "via": "Crossref",
    "matched": "Unprecedented hot weather diagnosis in India during March-April 2022",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.54302/mausam.v75i2.6196"
+  }
  },
  {
   "type": "source",
@@ -2311,12 +2311,12 @@
    "title": "Ready for the Dry Years: Building Resilience to Drought in South-East Asia",
    "year": 2020
   },
+  "url": "https://doi.org/10.18356/adcaf1d0-en",
   "resolved": {
    "via": "Crossref",
    "matched": "Ready for the Dry Years: Building Resilience to Drought in South-East Asia",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.18356/adcaf1d0-en"
+  }
  },
  {
   "type": "source",
@@ -2682,12 +2682,12 @@
    "title": "Preliminary analysis of the July 30, 2024, Wayanad landslide disaster in India: Causes and impacts",
    "year": 2025
   },
+  "url": "https://doi.org/10.1016/j.nhres.2025.04.005",
   "resolved": {
    "via": "Crossref",
    "matched": "Preliminary analysis of the July 30, 2024, Wayanad landslide disaster in India: Causes and impacts",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.1016/j.nhres.2025.04.005"
+  }
  },
  {
   "type": "source",
@@ -2719,12 +2719,12 @@
    "title": "Evaluating cost benefits from a heat health warning system in Adelaide, South Australia",
    "year": 2022
   },
+  "url": "https://doi.org/10.1111/1753-6405.13194",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Evaluating cost benefits from a heat health warning system in Adelaide, South Australia.",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.1111/1753-6405.13194"
+  }
  },
  {
   "type": "source",
@@ -2787,12 +2787,12 @@
    "title": "State of the Climate in the South-West Pacific 2024",
    "year": 2025
   },
+  "url": "https://doi.org/10.18356/9789263113740",
   "resolved": {
    "via": "Crossref",
    "matched": "State of the Climate in the South-West Pacific 2024",
    "on": "2026-12-05"
-  },
-  "url": "https://doi.org/10.18356/9789263113740"
+  }
  },
  {
   "type": "source",
@@ -2855,12 +2855,12 @@
    "title": "Community estimate of global glacier mass changes from 2000 to 2023",
    "year": 2025
   },
+  "url": "https://doi.org/10.1038/s41586-024-08545-z",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Community estimate of global glacier mass changes from 2000 to 2023.",
    "on": "2026-12-05"
   },
-  "url": "https://doi.org/10.1038/s41586-024-08545-z",
   "archive": "https://web.archive.org/web/20261205172454/https://www.nature.com/articles/s41586-024-08545-z"
  }
 ]
