@@ -131,6 +131,34 @@
     }
    }
   ],
+  "https://documents1.worldbank.org/curated/en/099926202112641624/pdf/IDU-65ff2bac-3dd7-46c6-9b15-9c295206a4db.pdf": [
+   {
+    "kind": "content",
+    "batch": "2026-12-heat-reports",
+    "checked": "2026-12-05",
+    "status": "OK",
+    "terms": {
+     "GFDRR was moved to the World Bank's Infrastructure Vertical in 2025": true,
+     "from heatwave alerting and response systems to urban cooling initiatives": true,
+     "scaling up its support for work on extreme heat resilience": true,
+     "In Surat, GFDRR supported a pioneering community": true,
+     "combined satellite data with citizen observations": true,
+     "Bangkok Metropolitan Administration": true,
+     "expanding cooling corridors and shelters": true,
+     "heat resilience in schools": true,
+     "328 grants": true,
+     "$8.67 billion": true,
+     "over 100 countries": true,
+     "heat action plans in India": true,
+     "address heatwave impacts on transport systems": true,
+     "Bringing Resilience to Scale": true
+    },
+    "passages": {
+     "scaling up its support for work on extreme heat resilience": "GFDRR has been scaling up its support for work on extreme heat resilience, a growing challenge for cities and infrastructure systems worldwide, heightened by climate change.",
+     "address heatwave impacts on transport systems": "As an example, GFDRR is supporting the Transport Global Department to better embed resilience into country implementation of road standards and address heatwave impacts on transport systems."
+    }
+   }
+  ],
   "https://en.mae.gov.vn/94-of-outdoor-workers-report-heatrelated-health-problems-undp-report-9432.htm": [
    {
     "kind": "content",

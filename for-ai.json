@@ -38,7 +38,7 @@
     "country_snapshots": 7,
     "heatwaves": 10,
     "sources": 2566,
-    "studies_graded": 153,
+    "studies_graded": 156,
     "learning_questions": 48,
     "solutions": 131,
     "heat_action_plans_verified": 147,
@@ -47,7 +47,7 @@
     "businesses": 192,
     "funders": 78,
     "organisations": 376,
-    "signals": 34,
+    "signals": 35,
     "commitments_tracked": 22
   },
   "evidence_labels": {

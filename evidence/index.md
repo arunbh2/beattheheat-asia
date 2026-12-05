@@ -29,6 +29,7 @@ What the evidence says, how sure we are, and where every claim comes from.
 ## Also in News and evidence
 
 - [How Common Shade sees heatThe ideas and standards behind the site](https://beattheheat.asia/approach/)
+- [How heat harms health, read for actionThe Lancet's 2021 review: the body, who carries more risk, work, sport and cities, with every reference checked](https://beattheheat.asia/heat-health-risks/)
 - [A Livable Future, read for actionThe World Bank's 2026 report on heat and jobs in South Asia's cities: findings, its interventions and where to start](https://beattheheat.asia/a-livable-future/)
 - [Heat and the health of mothers, children and mindsAn evidence brief: known, inferred, uncertain, and five open questions](https://beattheheat.asia/briefs/heat-mothers-children-minds/)
 - [Printable one-pagersBriefs for officials, partners and funders](https://beattheheat.asia/print/)

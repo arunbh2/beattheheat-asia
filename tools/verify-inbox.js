@@ -85,7 +85,10 @@ function around(body, nb, terms) {
       const prevFound = links._terms[r.url] && Object.values(links._terms[r.url]).some(Boolean);
       // RECHECK (a pattern of source ids, e.g. "src-fo-nrdc-.*") reads those again even when done: listings closing soon are re-read
       const recheck = process.env.RECHECK && new RegExp("^(?:" + process.env.RECHECK + ")$").test(r.id);
-      if (process.env.FORCE !== "1" && !recheck && r.archive && prevFound && excerpts[r.id]) { console.log(`done     ${r.id}  (checked in an earlier run)`); continue; }
+      // a source whose every term was found is done too, with or without an archived copy: re-reading it only risks a
+      // passing bot wall or timeout erasing what the source itself showed (a recheck still reads it again)
+      const prevAll = links._terms[r.url] && Object.keys(links._terms[r.url]).length && Object.values(links._terms[r.url]).every(Boolean);
+      if (process.env.FORCE !== "1" && !recheck && ((r.archive && prevFound) || prevAll) && excerpts[r.id]) { console.log(`done     ${r.id}  (checked in an earlier run)`); continue; }
       const page = await get(r.url);
       const status = page.ok ? (new URL(page.url).host !== new URL(r.url).host ? "REDIRECT" : "OK") : [401, 403, 429, 999].includes(page.status) ? "BLOCKED" : "FAIL";
       links[r.url] = status;

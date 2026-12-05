@@ -534,7 +534,7 @@ Read with the [El Niño watch](#el-nino-watch) above, which shows the latest off
 
 Explore on Common Shade[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)[Heat action plans](https://beattheheat.asia/actions/#hap)
 
-Showing the 8 newest of 34 records. [See all 34 records on one page](https://beattheheat.asia/signals/all/)
+Showing the 8 newest of 35 records. [See all 35 records on one page](https://beattheheat.asia/signals/all/)
 
 Older records, newest first. Each opens here with its evidence; without JavaScript, on the page of every record.
 
@@ -559,6 +559,7 @@ Older records, newest first. Each opens here with its evidence; without JavaScri
 - [Bangkok's heat plan opens 304 cooling centres](https://beattheheat.asia/signals/all/#sig-bangkok-heat-plan-2026) Commitment · latest development 2026
 - [The presidency's health theme: Dynamic and Resilient Health Systems](https://beattheheat.asia/signals/all/#sig-cop31-health-theme-2026) Commitment · latest development 2026
 - [Warming will overshoot 1.5 °C: the Emissions Gap Report 2026](https://beattheheat.asia/signals/all/#sig-emissions-gap-2026) Finding · latest development 2026
+- [GFDRR moves into the World Bank's infrastructure work and scales up support on extreme heat](https://beattheheat.asia/signals/all/#sig-gfdrr-annual-report-2025) Finding · latest development 2026
 - [The Extreme Heat Risk Governance Framework is piloted in Cambodia, Barbados and Senegal](https://beattheheat.asia/signals/all/#sig-heat-governance-pilots-2026) Commitment · latest development 2026
 - [Maharashtra sets up a Centre of Excellence for heat resilience and sustainable cooling](https://beattheheat.asia/signals/all/#sig-maharashtra-heat-coe) Commitment · latest development 2026
 - [India's Heat Resilient Cities Framework](https://beattheheat.asia/signals/all/#sig-niua-heat-resilient-cities-2026) Guidance · latest development 2026
@@ -571,7 +572,7 @@ Where the commitments stand
 
 ## From promise to proof, deliverable by deliverable
 
-Of 33 deliverables in 22 commitments tracked here, among 34 records in all (22 commitments, 2 gatherings, 9 findings, 1 guidance). This is a selection of developments the site has checked, not a census of the region.
+Of 33 deliverables in 22 commitments tracked here, among 35 records in all (22 commitments, 2 gatherings, 10 findings, 1 guidance). This is a selection of developments the site has checked, not a census of the region.
 
 - 9
 **Announced** Said in public. A weak signal on its own: announcements happen whether or not anything follows. 1 of these rests on secondary reports only.
@@ -596,7 +597,7 @@ Records tracked here for each place, in alphabetical order, and when the weekly 
 
 - [2 Bangladesh](https://beattheheat.asia/signals/?place=bangladesh)Searched 21 November 2026
 - [1 Cambodia](https://beattheheat.asia/signals/?place=cambodia)Searched 21 November 2026
-- [6 India](https://beattheheat.asia/signals/?place=india)Searched 21 November 2026
+- [7 India](https://beattheheat.asia/signals/?place=india)Searched 21 November 2026
 - [1 Indonesia](https://beattheheat.asia/signals/?place=indonesia)Searched 21 November 2026
 - [0 Lao PDR](https://beattheheat.asia/signals/?place=lao)Searched 21 November 2026
 - [0 Malaysia](https://beattheheat.asia/signals/?place=malaysia)Searched 21 November 2026
@@ -606,7 +607,7 @@ Records tracked here for each place, in alphabetical order, and when the weekly 
 - [1 Philippines](https://beattheheat.asia/signals/?place=philippines)Searched 21 November 2026
 - [2 Singapore](https://beattheheat.asia/signals/?place=singapore)Searched 21 November 2026
 - [0 Sri Lanka](https://beattheheat.asia/signals/?place=sri-lanka)Searched 21 November 2026
-- [3 Thailand](https://beattheheat.asia/signals/?place=thailand)Searched 21 November 2026
+- [4 Thailand](https://beattheheat.asia/signals/?place=thailand)Searched 21 November 2026
 - [0 Viet Nam](https://beattheheat.asia/signals/?place=viet-nam)Searched 21 November 2026
 
 - [21 Region-wide](https://beattheheat.asia/signals/?place=region)Searched 21 November 2026

@@ -94,6 +94,10 @@ Every step can delay or block a payment. A payout approved by an insurer is not 
 - Complaints and resolution
 - Renewal and evaluation
 
+Read beside this
+
+The report is clear that parametric insurance has limits: products can become financially unsustainable as payouts grow more frequent, and awareness of how they work is still low. The World Economic Forum's 2025 report on insuring against extreme heat is read, with its limits and every endnote checked, in [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/).
+
 ## What has been documented so far
 
 48 product versions: 27 direct extreme-heat insurance, 16 adjacent climate insurance or risk transfer, and 4 proposed concepts. By status: 14 active, 2 pilot, 1 paused, 12 ended, 14 unclear.

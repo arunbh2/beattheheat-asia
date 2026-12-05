@@ -141,6 +141,14 @@
       "skillPath": "skills/12-by-problem-type/motion-sickness/SKILL.md",
       "computedHash": "35f02b3aaaa932093e43b106148e133207bb2a843f43966edd9c32bedd85afb4"
     },
+    "nudge": {
+      "source": "https://shiftnudge.com/skill",
+      "version": "1.0",
+      "sourceType": "upload",
+      "note": "Shared by the owner on 5 December 2026; installed unchanged with its notice (Studio MDS licence: share unchanged, with the notice and the link).",
+      "skillPath": "SKILL.md",
+      "computedHash": "dd493c02ea7b42feab8e996e1b1d8dd3bc4fab7d5f336f872afa92e1664a2451"
+    },
     "pick-ui-library": {
       "source": "emilkowalski/skills",
       "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
