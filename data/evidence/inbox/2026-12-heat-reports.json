@@ -38,9 +38,29 @@
     "effect_size": "about 2% of productivity lost for every degree of temperature rise; weekly productivity fell linearly above a maximum air temperature of 34.9°C",
     "finding": "Over eight months in brickfields, women moulding bricks showed higher cardiac strain on hotter days; women carrying bricks slowed their walking to cope, and so lost part of their piece-rate earnings.",
     "limit": "A small sample in one district's brickfields; productivity from weekly records, not wages paid.",
-    "outcome": "income or productivity",
+    "outcome": "physiological strain, income and financial security",
     "result_kind": "measured result",
     "transfer": "local"
+   }
+  },
+  {
+   "id": "hr-esc-118",
+   "decision": "accept",
+   "title": "How are Indian cities adapting to extreme heat? Insights on heat risk governance and incremental adaptation from ten urban Heat Action Plans",
+   "url": "https://doi.org/10.1371/journal.pclm.0000484",
+   "first_author": "Singh et al.",
+   "venue": "PLOS Climate",
+   "date": "2024",
+   "review": {
+    "cycle": "reactive",
+    "grade": "peer",
+    "where": "ten Indian cities with Heat Action Plans",
+    "sample_size": "ten Heat Action Plans; 25 in-depth interviews with plan designers, funders and implementers",
+    "finding": "A review of ten city Heat Action Plans and 25 interviews finds heat planning in Indian cities largely incremental: governance, capacities and finance carry the institutional thinness of climate governance and a hangover of relief-oriented disaster management, and actions such as water kiosks and awareness campaigns are rarely joined by system-wide measures such as heat-resilient building codes.",
+    "limit": "A document review and interviews; describes plans and governance, not health outcomes.",
+    "outcome": "institutional uptake and sustained operation",
+    "result_kind": "author interpretation",
+    "transfer": "comparable"
    }
   }
  ]
