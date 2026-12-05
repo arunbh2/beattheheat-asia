@@ -913,6 +913,8 @@
  },
  "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52025PC0081": null,
  "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52025PC0545": null,
+ "https://europepmc.org/article/MED/34119011": null,
+ "https://europepmc.org/article/MED/38580427": null,
  "https://expert.ubd.edu.bn/en/publications/field-measurement-on-the-model-of-green-facade-systems-and-its-ef-2/": {
   "date": "2020",
   "how": "meta"
@@ -2066,6 +2068,10 @@
  },
  "https://www.downtoearth.org.in/climate-change/heatwaves-in-india-could-soon-break-human-survivability-limit-says-world-bank-analysis-86431": {
   "date": "2022-12-07",
+  "how": "meta"
+ },
+ "https://www.downtoearth.org.in/climate-change/heatwaves-may-have-driven-ozone-exposure-linked-to-26500-deaths-in-india-in-2024-finds-iit-study": {
+  "date": "2026-06-16",
   "how": "meta"
  },
  "https://www.downtoearth.org.in/climate-change/india-updates-disaster-list-to-include-heatwaves-and-lightning-after-finance-commission-push": {
