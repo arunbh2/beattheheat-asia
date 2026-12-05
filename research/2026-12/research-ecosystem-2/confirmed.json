@@ -1,0 +1,144 @@
+[
+ {
+  "id": "c-tool-duct",
+  "where": "heat tools",
+  "sources": [
+   {
+    "key": "duct-nus",
+    "label": "National University of Singapore: Cooling Singapore 2.0: Digital Urban Climate Twin",
+    "url": "https://fass.nus.edu.sg/srn/2024/01/08/cooling-singapore-2-0-digital-urban-climate-twin/"
+   }
+  ]
+ },
+ {
+  "id": "c-tool-hvi",
+  "where": "heat tools",
+  "sources": [
+   {
+    "key": "hvi-iitd",
+    "label": "IIT Delhi: Identifying the high urban heat vulnerability zones of a city",
+    "url": "https://web.iitd.ac.in/~jay/publications/Energise23_UHIE.pdf"
+   }
+  ]
+ },
+ {
+  "id": "c-tool-csi",
+  "where": "heat tools",
+  "sources": [
+   {
+    "key": "csi-cc",
+    "label": "Climate Central: Climate Shift Index",
+    "url": "https://www.climatecentral.org/climate-shift-index"
+   }
+  ]
+ },
+ {
+  "id": "c-tool-niua",
+  "where": "heat tools",
+  "sources": [
+   {
+    "key": "niua-ccube",
+    "label": "National Institute of Urban Affairs: Climate Centre for Cities",
+    "url": "https://niua.in/c-cube"
+   }
+  ]
+ },
+ {
+  "id": "c-ozone",
+  "where": "map: smog",
+  "sources": [
+   {
+    "key": "oz-dte",
+    "label": "Down To Earth: Heatwaves may have driven ozone exposure linked to 26,500 deaths in India in 2024, finds IIT study, 2026",
+    "url": "https://www.downtoearth.org.in/climate-change/heatwaves-may-have-driven-ozone-exposure-linked-to-26500-deaths-in-india-in-2024-finds-iit-study"
+   }
+  ]
+ },
+ {
+  "id": "c-fan-model",
+  "where": "lever watch: affordablecool",
+  "sources": [
+   {
+    "key": "fan-jay2021",
+    "label": "The Lancet Planetary Health (abstract via Europe PMC): Electric fan use for cooling during hot weather: a biophysical modelling study, 2021",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34119011%20AND%20SRC:MED&resultType=core&format=json"
+   },
+   {
+    "key": "fan-usyd2021",
+    "label": "The University of Sydney: Air conditioning unnecessary in majority of heatwave conditions, 2021",
+    "url": "https://www.sydney.edu.au/news-opinion/news/2021/06/11/air-conditioning-unnecessary-in-majority-of-heatwave-conditions-.html"
+   }
+  ]
+ },
+ {
+  "id": "c-fan-review",
+  "where": "lever watch: affordablecool",
+  "sources": [
+   {
+    "key": "fan-meade2024",
+    "label": "The Lancet Planetary Health (abstract via Europe PMC): A critical review of the effectiveness of electric fans as a personal cooling intervention in hot weather and heatwaves, 2024",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38580427%20AND%20SRC:MED&resultType=core&format=json"
+   }
+  ]
+ },
+ {
+  "id": "c-q-hap",
+  "where": "learning agenda",
+  "sources": [
+   {
+    "key": "hap-ahd-eval",
+    "label": "Journal of Environmental and Public Health: Building resilience to climate change: pilot evaluation of the impact of India's first heat action plan on all-cause mortality, 2018",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6236972/fullTextXML"
+   },
+   {
+    "key": "hap-8cities",
+    "label": "Indian Journal of Medical Research: Heat action plans in eight Indian cities",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12744582/fullTextXML"
+   }
+  ]
+ },
+ {
+  "id": "c-chfc",
+  "where": "signals",
+  "sources": [
+   {
+    "key": "chfc-launch",
+    "label": "Wellcome: Global philanthropies commit $300 million to accelerate solutions on climate and health, 2025",
+    "url": "https://wellcome.org/insights/articles/global-philanthropies-commit-300-million-accelerate-solutions-climate-and-health"
+   }
+  ]
+ },
+ {
+  "id": "c-chfc-awards",
+  "where": "signals",
+  "sources": [
+   {
+    "key": "chfc-awards",
+    "label": "Wellcome: Climate and Health Funders Coalition awards $225 million in its first year, 2026",
+    "url": "https://wellcome.org/insights/articles/climate-health-funders-coalition-awards-225-million-first-year-accelerate"
+   }
+  ]
+ },
+ {
+  "id": "c-hn-prayas",
+  "where": "heat network",
+  "sources": [
+   {
+    "key": "hn-prayas",
+    "label": "Prayas (Energy Group): Space conditioning: focus on fans and air coolers for efficiency",
+    "url": "https://energy.prayaspune.org/our-work/article-and-blog/space-conditioning-focus-on-fans-and-air-coolers-for-efficiency"
+   }
+  ]
+ },
+ {
+  "id": "c-hn-iitkgp",
+  "where": "heat network",
+  "sources": [
+   {
+    "key": "oz-dte",
+    "label": "Down To Earth: Heatwaves may have driven ozone exposure linked to 26,500 deaths in India in 2024, finds IIT study, 2026",
+    "url": "https://www.downtoearth.org.in/climate-change/heatwaves-may-have-driven-ozone-exposure-linked-to-26500-deaths-in-india-in-2024-finds-iit-study"
+   }
+  ]
+ }
+]

@@ -257,7 +257,7 @@
     {
       "url": "https://beattheheat.asia/cotton-and-heat/",
       "markdown": "https://beattheheat.asia/cotton-and-heat/index.md",
-      "updated": "2026-11-20"
+      "updated": "2026-12-05"
     },
     {
       "url": "https://beattheheat.asia/countries/",
@@ -312,7 +312,7 @@
     {
       "url": "https://beattheheat.asia/evidence-map/",
       "markdown": "https://beattheheat.asia/evidence-map/index.md",
-      "updated": "2026-12-04"
+      "updated": "2026-12-05"
     },
     {
       "url": "https://beattheheat.asia/evidence/",
@@ -1382,7 +1382,7 @@
     {
       "url": "https://beattheheat.asia/heat-futures/",
       "markdown": "https://beattheheat.asia/heat-futures/index.md",
-      "updated": "2026-11-30"
+      "updated": "2026-12-05"
     },
     {
       "url": "https://beattheheat.asia/heat-health-and-equity/",
@@ -1397,7 +1397,7 @@
     {
       "url": "https://beattheheat.asia/heat-tools/",
       "markdown": "https://beattheheat.asia/heat-tools/index.md",
-      "updated": "2026-11-28"
+      "updated": "2026-12-05"
     },
     {
       "url": "https://beattheheat.asia/heat-tools/artpark_heat_forecast/",
@@ -1443,6 +1443,16 @@
       "url": "https://beattheheat.asia/heat-tools/chirts_era5/",
       "markdown": "https://beattheheat.asia/heat-tools/chirts_era5/index.md",
       "updated": "2026-11-17"
+    },
+    {
+      "url": "https://beattheheat.asia/heat-tools/climate_shift_index/",
+      "markdown": "https://beattheheat.asia/heat-tools/climate_shift_index/index.md",
+      "updated": "2026-12-05"
+    },
+    {
+      "url": "https://beattheheat.asia/heat-tools/cooling_singapore_duct/",
+      "markdown": "https://beattheheat.asia/heat-tools/cooling_singapore_duct/index.md",
+      "updated": "2026-12-05"
     },
     {
       "url": "https://beattheheat.asia/heat-tools/cs_build/",
@@ -1500,6 +1510,11 @@
       "updated": "2026-11-28"
     },
     {
+      "url": "https://beattheheat.asia/heat-tools/iitd_heat_vulnerability_zones/",
+      "markdown": "https://beattheheat.asia/heat-tools/iitd_heat_vulnerability_zones/index.md",
+      "updated": "2026-12-05"
+    },
+    {
       "url": "https://beattheheat.asia/heat-tools/imd/",
       "markdown": "https://beattheheat.asia/heat-tools/imd/index.md",
       "updated": "2026-11-26"
@@ -1518,6 +1533,11 @@
       "url": "https://beattheheat.asia/heat-tools/niosh/",
       "markdown": "https://beattheheat.asia/heat-tools/niosh/index.md",
       "updated": "2026-10-01"
+    },
+    {
+      "url": "https://beattheheat.asia/heat-tools/niua_heat_resilient_cities_framework/",
+      "markdown": "https://beattheheat.asia/heat-tools/niua_heat_resilient_cities_framework/index.md",
+      "updated": "2026-12-05"
     },
     {
       "url": "https://beattheheat.asia/heat-tools/noaa_enso/",
@@ -2402,7 +2422,7 @@
     {
       "url": "https://beattheheat.asia/paths/research/",
       "markdown": "https://beattheheat.asia/paths/research/index.md",
-      "updated": "2026-11-30"
+      "updated": "2026-12-05"
     },
     {
       "url": "https://beattheheat.asia/paying-for-protection/",
@@ -2417,7 +2437,7 @@
     {
       "url": "https://beattheheat.asia/paying-when-heat-strikes/insurance/",
       "markdown": "https://beattheheat.asia/paying-when-heat-strikes/insurance/index.md",
-      "updated": "2026-12-04"
+      "updated": "2026-12-05"
     },
     {
       "url": "https://beattheheat.asia/paying-when-heat-strikes/insurance/city-records/",
@@ -2427,7 +2447,7 @@
     {
       "url": "https://beattheheat.asia/paying-when-heat-strikes/insurance/evidence/",
       "markdown": "https://beattheheat.asia/paying-when-heat-strikes/insurance/evidence/index.md",
-      "updated": "2026-12-04"
+      "updated": "2026-12-05"
     },
     {
       "url": "https://beattheheat.asia/paying-when-heat-strikes/insurance/how-it-works/",
@@ -2442,7 +2462,7 @@
     {
       "url": "https://beattheheat.asia/paying-when-heat-strikes/insurance/products/",
       "markdown": "https://beattheheat.asia/paying-when-heat-strikes/insurance/products/index.md",
-      "updated": "2026-12-04"
+      "updated": "2026-12-05"
     },
     {
       "url": "https://beattheheat.asia/paying-when-heat-strikes/insurance/tools/",
@@ -2457,7 +2477,7 @@
     {
       "url": "https://beattheheat.asia/practical-actions/",
       "markdown": "https://beattheheat.asia/practical-actions/index.md",
-      "updated": "2026-11-30"
+      "updated": "2026-12-05"
     },
     {
       "url": "https://beattheheat.asia/practical/",
@@ -2762,7 +2782,7 @@
     {
       "url": "https://beattheheat.asia/the-web/",
       "markdown": "https://beattheheat.asia/the-web/index.md",
-      "updated": "2026-11-30"
+      "updated": "2026-12-05"
     },
     {
       "url": "https://beattheheat.asia/together/",

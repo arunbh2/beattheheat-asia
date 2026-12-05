@@ -1,6 +1,7 @@
 http://pfigshare-u-files.s3.amazonaws.com/10206825/GuidetoDimensionsDataApproach.pdf
 https://acmfcms.assistasia.org/uploads/FOR_UPLOADING_Phase_2_m_A_Rs_Guide_c2cb0ec348.pdf
 https://adore.ifrc.org/Download.aspx?FileId=827319
+https://aidmi.org/heatwave-preparedness/
 https://airqualitynews.com/news/health-news/heatwaves-drive-dangerous-ozone-pollution-across-india/
 https://apagrisnet.gov.in/Tender/CropIns2025.pdf
 https://api.policyindex.ai/demo/loksabha_2026-08-03_ji4qva__lsapps_loksabhaquestions_annex_188_AU2541_Ql0SOe.pdf
@@ -300,6 +301,8 @@ https://eshram.gov.in/Schemes
 https://eshram.gov.in/faqs
 https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52025PC0081
 https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52025PC0545
+https://europepmc.org/article/MED/34119011
+https://europepmc.org/article/MED/38580427
 https://extranet.who.int/e-spar/
 https://extranet.who.int/prequal/immunization-devices/e003-refrigerators-and-freezers
 https://faolex.fao.org/docs/pdf/cam219294.pdf

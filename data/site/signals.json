@@ -1139,6 +1139,43 @@
     {"date":"2026-07-15","stage":"announced","note":"Described as planned by the Commissioner at the launch"},
     {"date":"2026-07-15","stage":"funded","note":"Announced by Bengaluru South City Corporation at the Collective's launch"}
    ]
+  },
+  {
+   "id": "sig-climate-health-funders-coalition-2025",
+   "group": "year",
+   "kind": "commitment",
+   "date": "2025-11-13",
+   "title": "A climate and health funders coalition that names extreme heat",
+   "summary": "Announced on 13 November 2025: a coalition of philanthropies commits $300 million over three years to solutions on climate and health, naming extreme heat among its priorities. On 9 November 2026 it reported $225 million awarded in its first year. How much reaches heat work in South and Southeast Asia is not stated.",
+   "who": "The Climate and Health Funders Coalition (philanthropies including The Rockefeller Foundation and Wellcome)",
+   "places": ["global"],
+   "levers": ["hap","countdeaths"],
+   "stage": "funded",
+   "history": [
+    {"date":"2025-11-13","stage":"funded","note":"$300 million announced over three years"},
+    {"date":"2026-11-09","stage":"funded","note":"$225 million reported as awarded in the first year"}
+   ],
+   "next": "Grants for heat work in South and Southeast Asia named in the coalition's reporting.",
+   "sources": [
+    {"id":"chfc-launch","type":"original","label":"Wellcome, 2025: global philanthropies commit $300 million to accelerate solutions on climate and health","url":"https://wellcome.org/insights/articles/global-philanthropies-commit-300-million-accelerate-solutions-climate-and-health"},
+    {"id":"chfc-awards","type":"original","label":"Wellcome, 2026: Climate and Health Funders Coalition awards $225 million in first year","url":"https://wellcome.org/insights/articles/climate-health-funders-coalition-awards-225-million-first-year-accelerate"}
+   ],
+   "where": "Global",
+   "relevance": {"basis":"explicit"},
+   "deliverables": [
+    {
+     "id": "d-fund",
+     "what": "A $300 million climate and health fund over three years",
+     "type": "funding",
+     "milestones": [
+      {"id":"m-announced","step":"funding-announced","date":"2025-11-13","note":"$300 million announced over three years","amount":{"disclosed":true,"currency":"USD","value":"300 million"},"evidence":[{"source":"chfc-launch","establishes":"The coalition's launch announcement gives the $300 million commitment and names extreme heat.","terms":["300 million","extreme heat"]}]},
+      {"id":"m-committed","step":"funding-committed","date":"2026-11-09","note":"$225 million reported as awarded in the first year","amount":{"disclosed":true,"currency":"USD","value":"225 million"},"evidence":[{"source":"chfc-awards","establishes":"The coalition's first-year report gives $225 million awarded.","terms":["225 million"]}]}
+     ],
+     "unknown": ["How much of the money is for heat: not stated","How much is for South and Southeast Asia: not stated","Money paid out and spent: not verified"],
+     "next": "Grants for heat work in South and Southeast Asia named in the coalition's reporting."
+    }
+   ],
+   "review": {"reviewed":"2026-12-05","due":"2027-03-05"}
   }
  ]
 }

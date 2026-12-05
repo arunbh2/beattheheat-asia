@@ -1,0 +1,17 @@
+[
+ {
+  "id": "c-q-basis",
+  "where": "learning agenda",
+  "missing": [
+   "basis-dte: \"basis risk\""
+  ]
+ },
+ {
+  "id": "c-hn-cdri",
+  "where": "heat network",
+  "missing": [
+   "hn-cdri: \"extreme heat\"",
+   "hn-cdri: \"public transport\""
+  ]
+ }
+]

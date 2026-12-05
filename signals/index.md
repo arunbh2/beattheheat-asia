@@ -24,7 +24,7 @@ Steps dated in the last 45 days, newest first: when each happened, not when Comm
 - 16 November 2026Announced[A country-led, voluntary roadmap on heat resilience and sustainable cooling](#sig-cop31-cooling-ministerial-2026--d-roadmap--m-backed)Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial
 - 9 November 2026New finding[2026 will be one of the four warmest years on record](#sig-wmo-state-of-climate-2026)
 
-6 more dated in the same 45 days are in the records below.
+7 more dated in the same 45 days are in the records below.
 
 ### Coming up
 
@@ -355,6 +355,74 @@ Read by script from this record's own summary and its derived stage. Progress is
 
 Explore on Common Shade[Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool)[Cool by design](https://beattheheat.asia/actions/#coolbydesign)[Heat action plans](https://beattheheat.asia/actions/#hap)[Paying for protection](https://beattheheat.asia/paying-for-protection/)
 
+CommitmentLatest development 9 November 2026
+
+### [A climate and health funders coalition that names extreme heat](#sig-climate-health-funders-coalition-2025)
+
+The Climate and Health Funders Coalition (philanthropies including The Rockefeller Foundation and Wellcome) Global
+
+Announced on 13 November 2025: a coalition of philanthropies commits $300 million over three years to solutions on climate and health, naming extreme heat among its priorities. On 9 November 2026 it reported $225 million awarded in its first year. How much reaches heat work in South and Southeast Asia is not stated.
+
+What is tracked (1 deliverable)
+
+#### A $300 million climate and health fund over three years Funding
+
+- FundedFunding committed, 9 November 2026: original checked
+
+Announced: no separate evidence recorded. Delivered: not verified in the sources checked. No evaluation found. Adopted: not tracked for this kind of deliverable.
+
+Next step, as the sources describe itGrants for heat work in South and Southeast Asia named in the coalition's reporting. Commitment made by The Climate and Health Funders Coalition (philanthropies including The Rockefeller Foundation and Wellcome).
+
+Evidence, history and what is not known
+
+#### A $300 million climate and health fund over three years
+
+Dated path, as far as the evidence showsFunding announced 13 November 2025 Funding committed 9 November 2026
+
+- 13 November 2025 **Funding announced** USD 300 million. $300 million announced over three years
+
+- [Wellcome, 2025: global philanthropies commit $300 million to accelerate solutions on climate and health](https://wellcome.org/insights/articles/global-philanthropies-commit-300-million-accelerate-solutions-climate-and-health) Original
+The coalition's launch announcement gives the $300 million commitment and names extreme heat. original checked: checked 5 December 2026 for “300 million”, “extreme heat”From the checked pageThe immediate focus for the first $300 million will be to accelerate solutions, innovations, policies and research on extreme heat, air pollution and climate-sensitive infectious diseases.
+
+- 9 November 2026 **Funding committed** USD 225 million. $225 million reported as awarded in the first year
+
+- [Wellcome, 2026: Climate and Health Funders Coalition awards $225 million in first year](https://wellcome.org/insights/articles/climate-health-funders-coalition-awards-225-million-first-year-accelerate) Original
+The coalition's first-year report gives $225 million awarded. original checked: checked 5 December 2026 for “225 million”From the checked page…Contact us Close search Search Search Hide Search Close search and menu Press release Climate & Health Funders Coalition awards $225 million in first year to accelerate solutions that will improve health and save lives One year after launching at COP30, the coalition's…
+
+Not known yet
+
+- How much of the money is for heat: not stated
+- How much is for South and Southeast Asia: not stated
+- Money paid out and spent: not verified
+
+What would change this recordGrants for heat work in South and Southeast Asia named in the coalition's reporting.
+
+ReviewRecord last reviewed 5 December 2026. Sources last checked 5 December 2026. Next review due 5 March 2027. [What a review covers](#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: Global
+
+**Type of protection**: Warning and response systems
+
+**Equity provisions**: Not assessed
+
+**Who delivers**: The Climate and Health Funders Coalition (philanthropies including The Rockefeller Foundation and Wellcome)
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: Committed
+
+**Implementation stage**: Not assessed
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[Heat action plans](https://beattheheat.asia/actions/#hap)[Count every heat death](https://beattheheat.asia/actions/#countdeaths)[Paying for protection](https://beattheheat.asia/paying-for-protection/)
+
 Gathering[COP31 watch](#cop31)Latest development 9 November 2026
 
 ### [COP31 opens in Antalya](#sig-cop31-2026)
@@ -466,30 +534,11 @@ Read with the [El Niño watch](#el-nino-watch) above, which shows the latest off
 
 Explore on Common Shade[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)[Heat action plans](https://beattheheat.asia/actions/#hap)
 
-Finding[COP31 watch](#cop31)Latest development 9 November 2026
-
-### [2026 will be one of the four warmest years on record](#sig-wmo-state-of-climate-2026)
-
-World Meteorological Organization Global
-
-WMO's State of the Climate Update 2026, released as COP31 opened, finds that the past 12 years have each been the warmest on record and the past four the top four. The global average surface temperature for January to September 2026 was about 1.47 °C above the pre-industrial average. In early November the EU's Copernicus service said 2026 is most likely to be the second-hottest year on record. It estimates that 146.5 million people in India were exposed to extreme heat in an April 2026 heatwave, and that the number of countries reporting multi-hazard early warning systems rose from 56 in 2015 to 136 in 2025.
-
-What to watchA finding, not a commitment: watch whether heat plans and budgets are sized for the heat these years now bring, not the heat people remember.
-
-Sources and review
-
-- [WMO, 2026: State of the climate in 2026 gives new meaning to phrase 'off the charts'](https://wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts) Originalchecked 2 December 2026
-- [WMO: State of the Climate Update for COP31](https://wmo.int/resources/publication-series/state-of-climate-update-cop/state-of-climate-update-cop31) Originalchecked 9 November 2026
-- [AFP via The Korea Times, 2026: 2026 most likely to be second-hottest year on record](https://www.koreatimes.co.kr/world/20261106/2026-most-likely-to-be-second-hottest-year-on-record-eu-monitor) Secondarychecked 9 November 2026
-
-ReviewRecord last reviewed 17 November 2026. Sources last checked 2 December 2026. Next review due 27 November 2026. [What a review covers](#sg-method)
-
-Explore on Common Shade[Heat action plans](https://beattheheat.asia/actions/#hap)[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)
-
-Showing the 8 newest of 33 records. [See all 33 records on one page](https://beattheheat.asia/signals/all/)
+Showing the 8 newest of 34 records. [See all 34 records on one page](https://beattheheat.asia/signals/all/)
 
 Older records, newest first. Each opens here with its evidence; without JavaScript, on the page of every record.
 
+- [2026 will be one of the four warmest years on record](https://beattheheat.asia/signals/all/#sig-wmo-state-of-climate-2026) Finding · latest development 9 November 2026
 - [WHO responds to El Niño's health risks at Grade 3](https://beattheheat.asia/signals/all/#sig-who-el-nino-response-2026) Commitment · latest development November 2026
 - [The Antalya Compact for Energy Efficient Buildings opens for endorsement](https://beattheheat.asia/signals/all/#sig-cop31-antalya-compact-2026) Commitment · latest development 29 October 2026
 - [The Philippines issues guidelines on heat stress at work and on compensation for heat illness](https://beattheheat.asia/signals/all/#sig-philippines-heat-stress-advisories-2026) Commitment · latest development 27 October 2026
@@ -522,13 +571,13 @@ Where the commitments stand
 
 ## From promise to proof, deliverable by deliverable
 
-Of 32 deliverables in 21 commitments tracked here, among 33 records in all (21 commitments, 2 gatherings, 9 findings, 1 guidance). This is a selection of developments the site has checked, not a census of the region.
+Of 33 deliverables in 22 commitments tracked here, among 34 records in all (22 commitments, 2 gatherings, 9 findings, 1 guidance). This is a selection of developments the site has checked, not a census of the region.
 
 - 9
 **Announced** Said in public. A weak signal on its own: announcements happen whether or not anything follows. 1 of these rests on secondary reports only.
 - 13
 **Adopted** Made formal: a plan approved, a rule changed, an office set up. 3 of these rest on secondary reports only. 1 not verified by a content check.
-- 7
+- 8
 **Funded** Money committed to it, whether or not the amount is public. 4 of these rest on secondary reports only.
 - 3
 **Delivered** Something exists that people can use: a service open, a guide published, money paid out. 1 of these rests on secondary reports only.

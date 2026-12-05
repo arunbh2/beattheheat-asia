@@ -1,0 +1,16 @@
+{
+ "about": "Claims from the AIDMI dossier the owner shared (5 December 2026), each written from the checked page's own text and resting on terms verify-sources.yml found (batch 2026-12-aidmi). gate.js writes confirmed.json; apply.js uses only confirmed claims. The shape matches research/2026-11/cotton-heat/claims.json so the cotton page can read it.",
+ "sources": [
+  { "key": "iied-cotton", "publisher": "IIED and AIDMI", "year": 2024, "title": "Building resilience for cotton farmers in India: evidence from Gujarat and Maharashtra", "url": "https://www.iied.org/sites/default/files/pdfs/2024-11/22481IIED.pdf" },
+  { "key": "sb-cop31", "publisher": "AIDMI", "year": 2026, "title": "Protecting small businesses from extreme heat: a priority for COP31", "url": "https://aidmi.org/protecting-small-businesses-from-extreme-heat-a-priority-for-cop31/" },
+  { "key": "schools", "publisher": "AIDMI", "year": 2024, "title": "Heatwave guidelines for schools", "url": "https://aidmi.org/heatwave-preparedness/" },
+  { "key": "hap-blog", "publisher": "NRDC India, published by AIDMI", "year": 2026, "title": "Urban heat action plans: progress, gaps and priorities for protecting vulnerable groups of India", "url": "https://aidmi.org/blog/urban-heat-action-plans-progress-gaps-and-priorities-for-protecting-vulnerable-groups-of-india/" }
+ ],
+ "claims": [
+  { "id": "c-aidmi-cotton-heatwaves", "text": "In a survey of cotton farmers in Gujarat and Maharashtra, nearly 90% reported heatwaves every year or every one to three years, and heatwaves were often linked to crop losses.", "rests_on": [["iied-cotton", "nearly 90%"], ["iied-cotton", "heatwaves"], ["iied-cotton", "crop losses"]] },
+  { "id": "c-aidmi-sb-pilot", "text": "In 2026 AIDMI ran a heat-linked insurance pilot for small businesses in five Indian locations, with payouts triggered in May.", "rests_on": [["sb-cop31", "heat-linked insurance pilot for small businesses across five Indian locations"], ["sb-cop31", "payouts triggered in May"]] },
+  { "id": "c-aidmi-sb-limit", "text": "AIDMI writes that insurance cannot replace shade, water, safer working hours, warnings and low-cost cooling.", "rests_on": [["sb-cop31", "Insurance cannot replace these measures"]] },
+  { "id": "c-aidmi-schools", "text": "India's heatwave guidelines for schools, redesigned and translated by AIDMI into Gujarati, Hindi, Marathi and Punjabi, with English.", "rests_on": [["schools", "Heatwave Guidelines for Schools"], ["schools", "translated into local languages"], ["schools", "Gujarati"], ["schools", "Punjabi"]] },
+  { "id": "c-aidmi-hap-incidental", "text": "A 2026 analysis by NRDC India argues that most heat action plans lean on heat-incidental measures, folded in from other civic programmes, rather than heat-intentional ones.", "rests_on": [["hap-blog", "a heat-intentional measure and a heat-incidental one"], ["hap-blog", "most HAPs lean heavily on the latter"], ["hap-blog", "NRDC India"]] }
+ ]
+}

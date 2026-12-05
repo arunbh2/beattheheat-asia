@@ -6640,6 +6640,121 @@
    "public": true,
    "evidence_check": "content-checked claims (verify-sources.yml)",
    "origin": "research/2026-12/heat-insurance/wave-b/records.json"
+  },
+  {
+   "id": "prod-aidmi-smallbiz-heat-2026",
+   "name": "AIDMI heat-linked insurance pilot for small businesses, 2026",
+   "version": "2026 pilot",
+   "status": "pilot",
+   "category": "direct-heat",
+   "countries": [
+    "India"
+   ],
+   "area": "Five locations in India (not named on the page read)",
+   "target_group": "Small businesses",
+   "hazard": "Extreme heat (predefined heat conditions)",
+   "loss": "not disclosed",
+   "riskfin_id": null,
+   "partners": [
+    {
+     "name": "All India Disaster Mitigation Institute (AIDMI)",
+     "role": "implementer"
+    }
+   ],
+   "contract": {
+    "trigger": "not disclosed",
+    "payout": "not disclosed",
+    "risk_period": "not disclosed",
+    "premium": "not disclosed",
+    "insurer": "not disclosed",
+    "coverage_period": "not disclosed",
+    "payout_curve": "not disclosed",
+    "premium_payer": "not disclosed"
+   },
+   "data": {
+    "index": "not disclosed",
+    "source": "not disclosed",
+    "dataset": "not disclosed",
+    "variable": "not disclosed"
+   },
+   "delivery": {
+    "channel": "AIDMI",
+    "enrolment": "AIDMI"
+   },
+   "finance": {
+    "premium_payer": "not disclosed"
+   },
+   "results": {
+    "enrolled": "not disclosed",
+    "payouts": [],
+    "evidence_kind": "provider-reported",
+    "outcomes": "Payouts triggered in May 2026, as AIDMI reports"
+   },
+   "limits": [
+    "AIDMI describes the pilot in a short advocacy note; it gives no trigger, payout amounts, premium, insurer or number of businesses covered.",
+    "A payout shows the contract worked as written, not that businesses were better off.",
+    "AIDMI itself writes that insurance cannot replace shade, drinking water, safer working hours, warnings and low-cost cooling."
+   ],
+   "claims": [
+    {
+     "id": "c-aidmi26-status",
+     "field": "status",
+     "text": "AIDMI describes a heat-linked insurance pilot for small businesses that it operated in 2026.",
+     "source": "src-aidmi-sb-cop31",
+     "terms": [
+      "heat-linked insurance pilot for small businesses across five Indian locations"
+     ]
+    },
+    {
+     "id": "c-aidmi26-area",
+     "field": "area",
+     "text": "The pilot ran across five Indian locations.",
+     "source": "src-aidmi-sb-cop31",
+     "terms": [
+      "heat-linked insurance pilot for small businesses across five Indian locations"
+     ]
+    },
+    {
+     "id": "c-aidmi26-impl",
+     "field": "partners",
+     "text": "AIDMI operated the pilot.",
+     "source": "src-aidmi-sb-cop31",
+     "terms": [
+      "heat-linked insurance pilot for small businesses across five Indian locations"
+     ]
+    },
+    {
+     "id": "c-aidmi26-payouts",
+     "field": "results.payouts",
+     "text": "Payouts were triggered in May 2026.",
+     "source": "src-aidmi-sb-cop31",
+     "terms": [
+      "payouts triggered in May"
+     ]
+    },
+    {
+     "id": "c-aidmi26-limit",
+     "field": "limits",
+     "text": "AIDMI writes that insurance cannot replace prevention measures such as shade, water and safer working hours.",
+     "source": "src-aidmi-sb-cop31",
+     "terms": [
+      "Insurance cannot replace these measures"
+     ]
+    }
+   ],
+   "aliases": [],
+   "sources": [
+    {
+     "id": "src-aidmi-sb-cop31",
+     "url": "https://aidmi.org/protecting-small-businesses-from-extreme-heat-a-priority-for-cop31/",
+     "label": "Protecting small businesses from extreme heat: a priority for COP31, AIDMI, 2026"
+    }
+   ],
+   "claims_checked": 5,
+   "claims_held": [],
+   "public": true,
+   "evidence_check": "content-checked claims (verify-sources.yml)",
+   "origin": "research/2026-12/heat-insurance/wave-c/records.json"
   }
  ],
  "organisations": [
@@ -7126,6 +7241,26 @@
      "source": "hi-b-chirts-era5",
      "terms": [
       "data set of daily maximum and minimum temperatures, heat index, and wet bulb globe temperature which we refer to as CHIRTS-ERA5"
+     ]
+    }
+   ],
+   "public": true
+  },
+  {
+   "id": "org-aidmi",
+   "name": "All India Disaster Mitigation Institute (AIDMI)",
+   "kind": "implementer",
+   "countries": [
+    "India"
+   ],
+   "url": "https://aidmi.org/protecting-small-businesses-from-extreme-heat-a-priority-for-cop31/",
+   "riskfin_actor": "not applicable",
+   "claims": [
+    {
+     "text": "AIDMI operated a heat-linked insurance pilot for small businesses across five Indian locations in 2026, as it reports.",
+     "source": "src-aidmi-sb-cop31",
+     "terms": [
+      "heat-linked insurance pilot for small businesses across five Indian locations"
      ]
     }
    ],

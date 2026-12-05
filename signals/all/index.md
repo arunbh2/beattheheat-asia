@@ -5,7 +5,7 @@ updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
-> All 33 records on Signals, newest first, on one page.
+> All 34 records on Signals, newest first, on one page.
 
 Signals
 
@@ -329,6 +329,74 @@ Health and equity reach
 Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
 
 Explore on Common Shade[Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool)[Cool by design](https://beattheheat.asia/actions/#coolbydesign)[Heat action plans](https://beattheheat.asia/actions/#hap)[Paying for protection](https://beattheheat.asia/paying-for-protection/)
+
+CommitmentLatest development 9 November 2026
+
+### [A climate and health funders coalition that names extreme heat](https://beattheheat.asia/signals/#sig-climate-health-funders-coalition-2025)
+
+The Climate and Health Funders Coalition (philanthropies including The Rockefeller Foundation and Wellcome) Global
+
+Announced on 13 November 2025: a coalition of philanthropies commits $300 million over three years to solutions on climate and health, naming extreme heat among its priorities. On 9 November 2026 it reported $225 million awarded in its first year. How much reaches heat work in South and Southeast Asia is not stated.
+
+What is tracked (1 deliverable)
+
+#### A $300 million climate and health fund over three years Funding
+
+- FundedFunding committed, 9 November 2026: original checked
+
+Announced: no separate evidence recorded. Delivered: not verified in the sources checked. No evaluation found. Adopted: not tracked for this kind of deliverable.
+
+Next step, as the sources describe itGrants for heat work in South and Southeast Asia named in the coalition's reporting. Commitment made by The Climate and Health Funders Coalition (philanthropies including The Rockefeller Foundation and Wellcome).
+
+Evidence, history and what is not known
+
+#### A $300 million climate and health fund over three years
+
+Dated path, as far as the evidence showsFunding announced 13 November 2025 Funding committed 9 November 2026
+
+- 13 November 2025 **Funding announced** USD 300 million. $300 million announced over three years
+
+- [Wellcome, 2025: global philanthropies commit $300 million to accelerate solutions on climate and health](https://wellcome.org/insights/articles/global-philanthropies-commit-300-million-accelerate-solutions-climate-and-health) Original
+The coalition's launch announcement gives the $300 million commitment and names extreme heat. original checked: checked 5 December 2026 for “300 million”, “extreme heat”From the checked pageThe immediate focus for the first $300 million will be to accelerate solutions, innovations, policies and research on extreme heat, air pollution and climate-sensitive infectious diseases.
+
+- 9 November 2026 **Funding committed** USD 225 million. $225 million reported as awarded in the first year
+
+- [Wellcome, 2026: Climate and Health Funders Coalition awards $225 million in first year](https://wellcome.org/insights/articles/climate-health-funders-coalition-awards-225-million-first-year-accelerate) Original
+The coalition's first-year report gives $225 million awarded. original checked: checked 5 December 2026 for “225 million”From the checked page…Contact us Close search Search Search Hide Search Close search and menu Press release Climate & Health Funders Coalition awards $225 million in first year to accelerate solutions that will improve health and save lives One year after launching at COP30, the coalition's…
+
+Not known yet
+
+- How much of the money is for heat: not stated
+- How much is for South and Southeast Asia: not stated
+- Money paid out and spent: not verified
+
+What would change this recordGrants for heat work in South and Southeast Asia named in the coalition's reporting.
+
+ReviewRecord last reviewed 5 December 2026. Sources last checked 5 December 2026. Next review due 5 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: Global
+
+**Type of protection**: Warning and response systems
+
+**Equity provisions**: Not assessed
+
+**Who delivers**: The Climate and Health Funders Coalition (philanthropies including The Rockefeller Foundation and Wellcome)
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: Committed
+
+**Implementation stage**: Not assessed
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[Heat action plans](https://beattheheat.asia/actions/#hap)[Count every heat death](https://beattheheat.asia/actions/#countdeaths)[Paying for protection](https://beattheheat.asia/paying-for-protection/)
 
 Gathering[COP31 watch](https://beattheheat.asia/signals/#cop31)Latest development 9 November 2026
 

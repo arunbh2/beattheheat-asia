@@ -35,7 +35,42 @@ Near-duplicate records found while checking (kept as they are, since content is 
   need its own original source checked before it reaches a page, and several mix study scopes; the report itself warns
   that GDP-loss figures are not comparable across studies.
 
-## Proposals held for later batches (each needs checked sources first)
+## The six proposals, as carried out in wave 2 (5 December 2026)
+
+Sources: `research/2026-12/research-ecosystem-2/` (claims.js, gate.js, apply.js), batch `2026-12-research-ecosystem-2`.
+12 of 14 claims passed; the two that did not are listed in `dropped-after-check.json` and left out.
+
+1. **Research focus on the heat network.** A "Focus of the work" filter (climate, weather and urban heat; public
+   health; work and the body; buildings, cities and cooling; policy and governance), read by keyword from each
+   listing's own name and words (`FOCUS` in `heat-network/network-core.js`). Labelled on the page, in the spreadsheet
+   and in llms-full.txt as an editorial reading not reviewed record by record; a listing can carry several or none.
+2. **Tool Finder.** Four provisional listings (`research/2026-11/heat-tools/additions-research-ecosystem.json`):
+   Cooling Singapore's Digital Urban Climate Twin, the IIT Delhi heat vulnerability zoning method, the Climate Shift
+   Index and NIUA's Heat Resilient Cities Framework (only the page naming it was checked, and the listing says so).
+   Not added: the Sydney heat-risk tools and an occupational heat risk screening tool ("O-HRII"), since no page naming
+   them as tools was found.
+3. **Heat and ozone.** No new vicious cycle: a cycle needs a path back to heat, and ozone harms health without one.
+   Instead the existing "Smoke, smog and ozone" consequence gains a second source (Down To Earth's report of the IIT
+   Kharagpur study in npj Clean Air), and IIT Kharagpur joins the heat network. The report's 26,500 figure is not used:
+   it counts deaths linked to ozone exposure in a heatwave year, not heat deaths.
+4. **Cooling by climate.** A second "Watch for" line on affordable cooling sets two sources that disagree side by
+   side: a 2021 modelling study (fans alone would often have worsened heat stress in northern India and Pakistan) and
+   a 2024 review (fans do too little above 35 °C, especially for older adults). The solutions library already has a
+   dry and humid filter.
+5. **Research gaps.** Checked against the learning agenda first: cooling-centre outcomes, surveillance and mental
+   health were already there (q-cool-space-after, q-cool-refuge-access, q-uncounted, q-heat-suicide). One question
+   added: q-hap-outcomes (health evaluations of heat action plans beyond Ahmedabad). A basis-risk question was not
+   added, since its source did not pass the check; the insurance pages already explain basis risk. Domestic research
+   capacity is not a study question and is not added.
+6. **Funders.** The South Asia initiative was already a Signals record (sig-south-asia-climate-health-desk-2026). The
+   Climate and Health Funders Coalition is now one: $300 million announced on 13 November 2025, $225 million reported
+   as awarded on 9 November 2026, with how much reaches heat work in the region marked unknown. The $11.5 million figure
+   for the South Asia initiative appeared in one outlet only and is not used.
+
+Heat network retries: Prayas passed (with the page's own spelling "air-cooler") and is added; CDRI's page did not
+hold the terms and stays out.
+
+## The proposals as first held (kept for the record)
 
 1. A "research focus" facet on the heat network (climate and urban heat, public health, work and physiology, built
    environment and cooling, governance and policy), read from each record's own words.

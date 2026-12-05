@@ -28,8 +28,21 @@
   const isWide = f => !f.countries.length && (f.scale === "regional" || f.scale === "global");
   const placeWords = f => f.countries.length ? f.countries.map(c => COUNTRY[c] || c).join(", ") : SCALE[f.scale] || "";
 
-  const KEYS = ["country", "action", "part", "type", "q", "wide"];
-  function emptyState() { return { country: "", action: "", part: "", type: "", q: "", wide: false }; }
+  // focus of the listed work: an editorial reading of each listing's own words (its name and what it does), by keyword.
+  // A listing can carry several, or none; nothing here says how much or how well an organisation works on a topic.
+  const FOCUS = [
+    ["climate", "Climate, weather and urban heat", /\b(climate|weather|forecast\w*|meteorolog\w*|monsoon|heat ?islands?|attribution|temperatures?|warnings?)\b/],
+    ["health", "Public health", /\b(health\w*|hospitals?|clinics?|clinical|mortality|deaths?|diseases?|medic\w*|epidemiolog\w*|illness\w*)\b/],
+    ["work", "Work and the body", /\b(workers?|labou?r|occupational|workplaces?|physiolog\w*|employ\w*|jobs?)\b/],
+    ["built", "Buildings, cities and cooling", /\b(cool\w*|buildings?|housing|homes?|roofs?|architect\w*|urban (planning|design)|trees?|shade|green\w*|air condition\w*|fans?|infrastructure)\b/],
+    ["governance", "Policy and governance", /\b(polic(y|ies)|action plans?|governance|government\w*|regulat\w*|laws?|standards?|rules?|legislat\w*)\b/]
+  ];
+  const FOCUS_W = Object.fromEntries(FOCUS.map(f => [f[0], f[1]]));
+  const FOCUS_NOTE = "Focus is an editorial reading of each listing's own words, matched by keyword and not reviewed record by record. A listing can carry several focuses or none, and a focus says nothing about how much or how well an organisation works on it.";
+  const focusOf = text => { const t = norm(text); return FOCUS.filter(f => f[2].test(t)).map(f => f[0]); };
+
+  const KEYS = ["country", "action", "part", "type", "focus", "q", "wide"];
+  function emptyState() { return { country: "", action: "", part: "", type: "", focus: "", q: "", wide: false }; }
   // the address is the state. Unknown values are dropped, so a stale or mistyped link still opens the full list.
   function parseState(search, known) {
     const p = new URLSearchParams(String(search || "").replace(/^\?/, "")), s = emptyState(), k = known || {};
@@ -37,17 +50,18 @@
     const a = p.get("action") || ""; if (!k.actions || k.actions.includes(a)) s.action = /^[a-z0-9_-]{1,40}$/.test(a) ? a : "";
     const pt = p.get("part") || ""; if (["demand", "supply", "platform"].includes(pt)) s.part = pt;
     const t = p.get("type") || ""; if (TYPE[t]) s.type = t;
+    const fo = p.get("focus") || ""; if (FOCUS_W[fo]) s.focus = fo;
     s.q = (p.get("q") || "").slice(0, 80).trim();
     s.wide = p.get("wide") === "1" && IN_REGION.has(s.country);
     return s;
   }
   function toQuery(s) {
     const p = new URLSearchParams();
-    ["country", "action", "part", "type", "q"].forEach(k => { if (s[k]) p.set(k, s[k]); });
+    ["country", "action", "part", "type", "focus", "q"].forEach(k => { if (s[k]) p.set(k, s[k]); });
     if (s.wide && IN_REGION.has(s.country)) p.set("wide", "1");
     const q = p.toString(); return q ? "?" + q : "";
   }
-  // r: { c: [codes], s: scale, p: part, t: type, l: [lever ids], h: text to search }
+  // r: { c: [codes], s: scale, p: part, t: type, l: [lever ids], f: [focus keys], h: text to search }
   function placeMatch(r, s) {
     if (!s.country) return true;
     if (s.country === WIDE) return isWide({ countries: r.c, scale: r.s });
@@ -60,12 +74,13 @@
     if (s.action && !r.l.includes(s.action)) return false;
     if (s.part && r.p !== s.part) return false;
     if (s.type && r.t !== s.type) return false;
+    if (s.focus && !(r.f || []).includes(s.focus)) return false;
     if (s.q) { const h = r.h, words = norm(s.q).split(" ").filter(Boolean); if (!words.every(w => h.includes(w))) return false; }
     return true;
   }
   const count = (records, s) => records.filter(r => test(r, s)).length;
-  const active = s => ["country", "action", "part", "type", "q"].filter(k => s[k]);
+  const active = s => ["country", "action", "part", "type", "focus", "q"].filter(k => s[k]);
   const csvCell = v => { let t = String(v == null ? "" : v); if (/^[=+\-@\t\r]/.test(t)) t = "'" + t; return /[",\r\n]/.test(t) ? `"${t.replace(/"/g, '""')}"` : t; };
 
-  return { REGION, BEYOND, COUNTRY, IN_REGION, SCALE, TYPE, TYPES, LINK, PLACE_EXTRA, WIDE, BEYOND_V, NONE, KEYS, esc, norm, isWide, placeWords, emptyState, parseState, toQuery, placeMatch, test, count, active, csvCell };
+  return { REGION, BEYOND, COUNTRY, IN_REGION, SCALE, TYPE, TYPES, LINK, PLACE_EXTRA, FOCUS, FOCUS_W, FOCUS_NOTE, focusOf, WIDE, BEYOND_V, NONE, KEYS, esc, norm, isWide, placeWords, emptyState, parseState, toQuery, placeMatch, test, count, active, csvCell };
 }));

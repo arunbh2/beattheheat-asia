@@ -228,6 +228,16 @@
     "history": [{ "date": "2026-11-30", "status": "open", "note": "Opened on the learning agenda" }],
     "q": "Do heat illness and death records in the region record disability, and what changes when they use the Washington Group questions?",
     "have": "South Korean records show higher heat-illness risk for registered persons with disabilities; rapid surveys during the pandemic rarely used standard disability questions; no record in the region was found that counts disability in heat.",
-    "could": "Add the Washington Group short questions to one district's heat-illness surveillance and compare who is counted before and after.", "scale": "Illustrative: one or two districts, one season" }
+    "could": "Add the Washington Group short questions to one district's heat-illness surveillance and compare who is counted before and after.", "scale": "Illustrative: one or two districts, one season" },
+  { "id": "q-hap-outcomes", "loop": "reactive", "status": "open",
+    "history": [{ "date": "2026-12-05", "status": "open", "note": "Opened on the learning agenda" }],
+    "q": "Have heat action plans beyond Ahmedabad changed how many people fall ill or die in hot weather?",
+    "have": "An evaluation of Ahmedabad's first heat action plan found fewer all-cause deaths on hot days after it began. A 2025 study of eight Indian cities' plans found heat framed mainly as a short disaster event, a framing its authors see as a barrier to plans that answer local conditions; no comparable health evaluation was found for those cities.",
+    "could": "Compare deaths and hospital visits on hot days before and after a plan in several cities, with similar cities that have no plan yet.", "scale": "Illustrative: three to five cities, five summers of records" },
+  { "id": "q-hap-intentional", "loop": "reactive", "status": "open",
+    "history": [{ "date": "2026-12-05", "status": "open", "note": "Opened on the learning agenda" }],
+    "q": "Which measures in heat action plans were designed for heat, and do they reach the people most exposed more than measures folded in from other programmes?",
+    "have": "A 2026 analysis by NRDC India argues that most plans lean on heat-incidental measures, such as tree planting, water kiosks and shade built for other reasons, rather than measures designed around who bears the heat. No study comparing who each kind reaches was found.",
+    "could": "Sort each measure in a few cities' plans by whether it was designed for heat, then compare who it reached in one hot season.", "scale": "Illustrative: three cities, one hot season" }
  ]
 }

@@ -1,0 +1,124 @@
+{
+ "wave": "c",
+ "note": "Heat insurance research wave C (5 December 2026): AIDMI's 2026 heat-linked insurance pilot for small businesses, from the AIDMI dossier the owner shared. The dossier is discovery only; every value that is not \"not disclosed\" or \"not found\" rests on a claim whose terms verify-sources.yml found on AIDMI's own page (batch 2026-12-aidmi, staged by research/2026-12/aidmi/stage.js). Payouts are what the provider reports, not proof of benefit.",
+ "searched": "AIDMI's COP31 note on small businesses and extreme heat; no contract terms, premium, insurer or index were published on the page read.",
+ "organisations": [
+  {
+   "id": "org-aidmi",
+   "name": "All India Disaster Mitigation Institute (AIDMI)",
+   "kind": "implementer",
+   "countries": [
+    "India"
+   ],
+   "url": "https://aidmi.org/protecting-small-businesses-from-extreme-heat-a-priority-for-cop31/",
+   "riskfin_actor": "not applicable",
+   "claims": [
+    {
+     "text": "AIDMI operated a heat-linked insurance pilot for small businesses across five Indian locations in 2026, as it reports.",
+     "source": "src-aidmi-sb-cop31",
+     "terms": [
+      "heat-linked insurance pilot for small businesses across five Indian locations"
+     ]
+    }
+   ]
+  }
+ ],
+ "products": [
+  {
+   "id": "prod-aidmi-smallbiz-heat-2026",
+   "name": "AIDMI heat-linked insurance pilot for small businesses, 2026",
+   "version": "2026 pilot",
+   "status": "pilot",
+   "category": "direct-heat",
+   "countries": [
+    "India"
+   ],
+   "area": "Five locations in India (not named on the page read)",
+   "target_group": "Small businesses",
+   "hazard": "Extreme heat (predefined heat conditions)",
+   "loss": "not disclosed",
+   "riskfin_id": "not applicable",
+   "partners": [
+    {
+     "org": "org-aidmi",
+     "role": "implementer",
+     "claim": "c-aidmi26-impl"
+    }
+   ],
+   "contract": {
+    "trigger": "not disclosed",
+    "payout": "not disclosed",
+    "risk_period": "not disclosed",
+    "premium": "not disclosed",
+    "insurer": "not disclosed"
+   },
+   "data": {
+    "index": "not disclosed",
+    "source": "not disclosed"
+   },
+   "delivery": {
+    "channel": "AIDMI"
+   },
+   "finance": {
+    "premium_payer": "not disclosed"
+   },
+   "results": {
+    "enrolled": "not disclosed",
+    "payouts": "Payouts triggered in May 2026, as AIDMI reports",
+    "evidence_kind": "provider-reported"
+   },
+   "limits": [
+    "AIDMI describes the pilot in a short advocacy note; it gives no trigger, payout amounts, premium, insurer or number of businesses covered.",
+    "A payout shows the contract worked as written, not that businesses were better off.",
+    "AIDMI itself writes that insurance cannot replace shade, drinking water, safer working hours, warnings and low-cost cooling."
+   ],
+   "claims": [
+    {
+     "id": "c-aidmi26-status",
+     "field": "status",
+     "text": "AIDMI describes a heat-linked insurance pilot for small businesses that it operated in 2026.",
+     "source": "src-aidmi-sb-cop31",
+     "terms": [
+      "heat-linked insurance pilot for small businesses across five Indian locations"
+     ]
+    },
+    {
+     "id": "c-aidmi26-area",
+     "field": "area",
+     "text": "The pilot ran across five Indian locations.",
+     "source": "src-aidmi-sb-cop31",
+     "terms": [
+      "heat-linked insurance pilot for small businesses across five Indian locations"
+     ]
+    },
+    {
+     "id": "c-aidmi26-impl",
+     "field": "partners",
+     "text": "AIDMI operated the pilot.",
+     "source": "src-aidmi-sb-cop31",
+     "terms": [
+      "heat-linked insurance pilot for small businesses across five Indian locations"
+     ]
+    },
+    {
+     "id": "c-aidmi26-payouts",
+     "field": "results.payouts",
+     "text": "Payouts were triggered in May 2026.",
+     "source": "src-aidmi-sb-cop31",
+     "terms": [
+      "payouts triggered in May"
+     ]
+    },
+    {
+     "id": "c-aidmi26-limit",
+     "field": "limits",
+     "text": "AIDMI writes that insurance cannot replace prevention measures such as shade, water and safer working hours.",
+     "source": "src-aidmi-sb-cop31",
+     "terms": [
+      "Insurance cannot replace these measures"
+     ]
+    }
+   ]
+  }
+ ]
+}

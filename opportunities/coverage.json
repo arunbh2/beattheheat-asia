@@ -3,13 +3,13 @@
  "cycle": "2026-11-29 to 2026-12-05",
  "from": "2026-12-05",
  "to": "2026-12-05",
- "total": 374,
- "checked": 1,
+ "total": 376,
+ "checked": 2,
  "by": {
   "unchecked": 367,
-  "manual": 4,
+  "manual": 5,
   "blocked": 2,
-  "none": 1
+  "none": 2
  },
  "organisations": [
   {
@@ -2626,6 +2626,20 @@
   {
    "id": "elrha",
    "name": "Elrha",
+   "status": "manual",
+   "attempted": "2026-12-05",
+   "last_success": null
+  },
+  {
+   "id": "prayas",
+   "name": "Prayas (Energy Group)",
+   "status": "none",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05"
+  },
+  {
+   "id": "iitkharagpur",
+   "name": "Indian Institute of Technology Kharagpur",
    "status": "manual",
    "attempted": "2026-12-05",
    "last_success": null

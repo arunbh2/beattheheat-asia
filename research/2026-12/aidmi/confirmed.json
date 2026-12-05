@@ -1,0 +1,32 @@
+[
+ {
+  "id": "c-aidmi-cotton-heatwaves",
+  "sources": [
+   "iied-cotton"
+  ]
+ },
+ {
+  "id": "c-aidmi-sb-pilot",
+  "sources": [
+   "sb-cop31"
+  ]
+ },
+ {
+  "id": "c-aidmi-sb-limit",
+  "sources": [
+   "sb-cop31"
+  ]
+ },
+ {
+  "id": "c-aidmi-schools",
+  "sources": [
+   "schools"
+  ]
+ },
+ {
+  "id": "c-aidmi-hap-incidental",
+  "sources": [
+   "hap-blog"
+  ]
+ }
+]

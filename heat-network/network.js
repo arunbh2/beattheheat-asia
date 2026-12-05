@@ -9,7 +9,7 @@
   var cards = [].slice.call(list.querySelectorAll(".hn-card")), groups = [].slice.call(list.querySelectorAll(".hn-group"));
   var split = function (s) { return s ? s.split(" ") : []; };
   // one small record per row, read from the row itself, so the script holds no second copy of the data
-  var R = cards.map(function (li) { var d = li.dataset; return { el: li, c: split(d.c), s: d.s, p: d.p, t: d.t, l: split(d.l), h: null }; });
+  var R = cards.map(function (li) { var d = li.dataset; return { el: li, c: split(d.c), s: d.s, p: d.p, t: d.t, l: split(d.l), f: split(d.f), h: null }; });
   var actions = [].map.call(form.elements.action.options, function (o) { return o.value; }).filter(Boolean);
   var S = N.parseState(location.search, { actions: actions });
   // with no filter chosen, each group opens on its first few rows and a button for the rest, so the page is a short
@@ -25,9 +25,9 @@
   var plural = function (n) { return n + (n === 1 ? " organisation" : " organisations"); };
   var track = function (n) { try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "heat-network-" + n, title: "Heat network: " + n, event: true }); } catch (e) {} };
 
-  function toForm() { ["country", "action", "part", "type", "q"].forEach(function (k) { form.elements[k].value = S[k]; }); }
+  function toForm() { ["country", "action", "part", "type", "focus", "q"].forEach(function (k) { form.elements[k].value = S[k]; }); }
   function fromForm() {
-    var s = N.emptyState(); ["country", "action", "part", "type"].forEach(function (k) { s[k] = form.elements[k].value; });
+    var s = N.emptyState(); ["country", "action", "part", "type", "focus"].forEach(function (k) { s[k] = form.elements[k].value; });
     s.q = form.elements.q.value; s.wide = S.wide && s.country === S.country;
     return N.parseState(N.toQuery(s), { actions: actions });   // one trip through the address rules, so the form never holds a state the address cannot
   }
@@ -57,7 +57,7 @@
     if (!n) {
       // say what removing each filter would show; nothing is loosened by itself
       var tries = on.map(function (k) { var u = JSON.parse(JSON.stringify(S)); u[k] = ""; if (k === "country") u.wide = false; return [k, N.count(R, u)]; }).filter(function (x) { return x[1] > 0; });
-      var label = { country: "the place", action: "the action", part: "the part played", type: "the kind of organisation", q: "the search words" };
+      var label = { country: "the place", action: "the action", part: "the part played", type: "the kind of organisation", focus: "the focus", q: "the search words" };
       html += '<div class="hn-empty"><p><b>Not found yet.</b> This list holds what Common Shade has found so far, so a gap here describes the list, not the place or the field.</p>' +
         (tries.length ? "<p>Without one filter:</p><ul>" + tries.map(function (x) { return '<li><button type="button" class="hn-link" data-drop="' + x[0] + '">Remove ' + label[x[0]] + "</button> " + plural(x[1]) + "</li>"; }).join("") + "</ul>" : "") +
         '<p>Know an organisation doing this work? <a href="/join/">Tell us</a>.</p></div>';

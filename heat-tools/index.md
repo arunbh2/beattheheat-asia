@@ -1,7 +1,7 @@
 ---
 title: "Heat Tool Finder: which heat tool fits your decision"
 url: https://beattheheat.asia/heat-tools/
-updated: 2026-11-28
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
@@ -21,9 +21,9 @@ A navigation and comparison service. Inclusion is not endorsement or certificati
 
 Reading a seasonal El Niño signal? A probability for the Pacific is not a heatwave forecast for a city: [El Niño and India's smaller cities](https://beattheheat.asia/el-nino-and-cities/#outlook) explains what it can and cannot tell a municipality, with the latest dated outlooks and a route to your own district's warning. How El Niño reaches Asia, region by region: [El Niño and heat in Asia](https://beattheheat.asia/el-nino/).
 
-26 outside resources and 5 Common Shade pages, in groups by how they apply.
+30 outside resources and 5 Common Shade pages, in groups by how they apply.
 
-### Country services and assessments 12
+### Country services and assessments 15
 
 Named coverage of one country. Coverage is not local validation.
 
@@ -107,6 +107,22 @@ Public description reviewed · 2026-11-10
 
 [View profile](https://beattheheat.asia/heat-tools/ceew/)
 
+Tool: modellingSource description found; further checks needed
+
+#### [Cooling Singapore Digital Urban Climate Twin](https://beattheheat.asia/heat-tools/cooling_singapore_duct/)
+
+Cooling Singapore
+
+**Helps you:** design cooler places; understand future heat; decide where to focus. A digital twin of Singapore's urban climate, for testing how design choices change urban heat.
+
+Country specific: Singapore · Singapore, city scale · Access terms not verified
+
+**Important limit:** Built for Singapore; using it elsewhere would need new data and new models.
+
+Public description reviewed · 2026-12-05
+
+[View profile](https://beattheheat.asia/heat-tools/cooling_singapore_duct/)
+
 Tool: planning workbookSource description found; further checks needed
 
 #### [DEFT: Ecosystem-based Adaptation Feasibility Tool (Bengaluru)](https://beattheheat.asia/heat-tools/cstep_deft/)
@@ -122,6 +138,22 @@ Country specific: India · Bengaluru and Bangalore Urban District; described as 
 Public description reviewed · 2026-11-28
 
 [View profile](https://beattheheat.asia/heat-tools/cstep_deft/)
+
+GuidanceSource description found; further checks needed
+
+#### [Heat Resilient Cities Framework (NIUA Climate Centre for Cities)](https://beattheheat.asia/heat-tools/niua_heat_resilient_cities_framework/)
+
+National Institute of Urban Affairs
+
+**Helps you:** build a heat response; design cooler places. A framework for Indian cities planning their response to heat.
+
+Country specific: India · Indian cities · Access terms not verified
+
+**Important limit:** Only the provider's page naming the framework was checked; the document was not read.
+
+Public description reviewed · 2026-12-05
+
+[View profile](https://beattheheat.asia/heat-tools/niua_heat_resilient_cities_framework/)
 
 GuidanceSource description found; further checks needed
 
@@ -219,7 +251,23 @@ Public description reviewed · 2026-11-10
 
 [View profile](https://beattheheat.asia/heat-tools/sg/)
 
-### Broader tools to assess locally 11
+AssessmentSource description found; further checks needed
+
+#### [Urban heat vulnerability zoning method](https://beattheheat.asia/heat-tools/iitd_heat_vulnerability_zones/)
+
+IIT Delhi researchers
+
+**Helps you:** decide where to focus; analyse heat exposure; check who protection misses. A published method for finding a city's most heat-vulnerable zones.
+
+Country specific: India · One Indian city, zone level · Free to read
+
+**Important limit:** A method in a paper, not a ready tool; applying it needs local data and skills.
+
+Public description reviewed · 2026-12-05
+
+[View profile](https://beattheheat.asia/heat-tools/iitd_heat_vulnerability_zones/)
+
+### Broader tools to assess locally 12
 
 Global or multi-region coverage. Not validated for a particular place in Asia: check it against local conditions.
 
@@ -254,6 +302,22 @@ Global · High-resolution grid · Free to read
 Public description reviewed · 2026-11-17
 
 [View profile](https://beattheheat.asia/heat-tools/chirts_era5/)
+
+Dataset: data portalSource description found; further checks needed
+
+#### [Climate Shift Index](https://beattheheat.asia/heat-tools/climate_shift_index/)
+
+Climate Central
+
+**Helps you:** understand future heat; check official warnings. A daily estimate of how much climate change made local temperatures more likely, with reports on heat in India and elsewhere.
+
+Global · Global maps; city and country reports · Free to read
+
+**Important limit:** Says how much more likely a temperature was, not how dangerous it was for people.
+
+Public description reviewed · 2026-12-05
+
+[View profile](https://beattheheat.asia/heat-tools/climate_shift_index/)
 
 Tool: modellingPublic documentation reviewed
 
@@ -796,7 +860,7 @@ Illustrative workflow, by decision horizon; not an official procedure
 
 ## How this catalogue works
 
-It lists 27 outside resources and 5 Common Shade pages, researched up to 2026-11-10. That number describes this starter catalogue only, not the size of the field or how well heat protection works.
+It lists 31 outside resources and 5 Common Shade pages, researched up to 2026-11-10. That number describes this starter catalogue only, not the size of the field or how well heat protection works.
 
 **Public description reviewed**: The provider's public description was read.
 

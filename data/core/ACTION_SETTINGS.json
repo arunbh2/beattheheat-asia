@@ -600,6 +600,27 @@
         "lever": "keepinschool"
       },
       {
+        "id": "schoolguide",
+        "status": "guidance",
+        "horizon": "before",
+        "title": "Heat guidance in the languages families read",
+        "what": "Put national heat guidance for schools into the local languages of teachers, parents and pupils, and share it before the hot season.",
+        "protects": "Pupils, teachers and the parents who decide whether children travel in the heat.",
+        "suits": "Education departments, school boards and the organisations that work with them.",
+        "who": ["schools","nat","community"],
+        "running": "Translation once, then a check each season that the guidance still matches the national version.",
+        "evidence": {
+          "text": "India's heatwave guidelines for schools have been redesigned and translated into Gujarati, Hindi, Marathi and Punjabi, with English, by an Ahmedabad-based institute.",
+          "source": {
+            "label": "All India Disaster Mitigation Institute (AIDMI): heatwave guidelines for schools",
+            "url": "https://aidmi.org/heatwave-preparedness/"
+          }
+        },
+        "stops": "Guidance that reaches head teachers but not parents, or that arrives after the heat.",
+        "worksIf": ["It is in the languages people read at home","Schools receive it before the hot season"],
+        "lever": "keepinschool"
+      },
+      {
         "id": "play",
         "status": "measured",
         "horizon": "years",

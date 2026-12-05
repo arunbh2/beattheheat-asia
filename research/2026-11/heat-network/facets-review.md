@@ -259,3 +259,5 @@ Rows where the record's own words did not settle the draft. Decisions go in `fac
 | iitdelhi | Indian Institute of Technology Delhi (urban heat vulnerability research) | IN | subnational | research | type from its group |
 | adpc | Asian Disaster Preparedness Center (ADPC) | - | regional | government | type from its group |
 | elrha | Elrha | PK | country | funder | type from its group |
+| prayas | Prayas (Energy Group) | IN | country | research | type from its group |
+| iitkharagpur | Indian Institute of Technology Kharagpur | IN | country | research | type from its group |

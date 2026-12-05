@@ -1,11 +1,11 @@
 ---
 title: "Practical actions against extreme heat, by setting | Common Shade"
 url: https://beattheheat.asia/practical-actions/
-updated: 2026-11-30
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
-> 34 practical actions against extreme heat in workplaces, homes, schools, health facilities, markets and neighbourhoods, and what municipalities can do before summer. Each answers eight questions: what to do, who it protects, where it suits, who acts, what it takes to run, the evidence, what could stop it, and what it only works with.
+> 35 practical actions against extreme heat in workplaces, homes, schools, health facilities, markets and neighbourhoods, and what municipalities can do before summer. Each answers eight questions: what to do, who it protects, where it suits, who acts, what it takes to run, the evidence, what could stop it, and what it only works with.
 
 How do clinics prepare?
 
@@ -31,7 +31,7 @@ Water, shade, rest and cooler hours, with what each depends on.
 
 **Watch: What you can do this season** · 0:19 · narrated, with captions
 
-34 practical actions against extreme heat in workplaces, homes, schools, health facilities, markets and neighbourhoods, and what municipalities can do before summer. Each answers eight questions: what to do, who it protects, where it suits, who acts, what it takes to run, the evidence, what could stop it, and what it only works with.
+35 practical actions against extreme heat in workplaces, homes, schools, health facilities, markets and neighbourhoods, and what municipalities can do before summer. Each answers eight questions: what to do, who it protects, where it suits, who acts, what it takes to run, the evidence, what could stop it, and what it only works with.
 
 [Open the interactive practical actions](https://beattheheat.asia/practical/)
 Before summer 2027
@@ -343,6 +343,19 @@ Evidence: Reported, not evaluated · During the heat
 - **Evidence:** Bangladesh closed schools for about 33 million children in its April 2024 heatwave, and Cambodia cut the school day by two hours. [NBC News, 2024](https://www.nbcnews.com/news/world/schools-close-extreme-heat-philippines-bangladesh-asia-rcna149485)
 - **What could stop it:** Closing schools with no plan for learning, and decisions made on the day.
 - **Works only if:** Triggers are agreed before the season; There is a plan to make up lost learning.
+
+### Heat guidance in the languages families read
+
+Evidence: Official guidance or data · Before the season
+
+- **What to do:** Put national heat guidance for schools into the local languages of teachers, parents and pupils, and share it before the hot season.
+- **Who it protects:** Pupils, teachers and the parents who decide whether children travel in the heat.
+- **Where it suits:** Education departments, school boards and the organisations that work with them.
+- **Who acts:** Schools and education authorities, National governments, Community and civil society groups
+- **Running and upkeep:** Translation once, then a check each season that the guidance still matches the national version.
+- **Evidence:** India's heatwave guidelines for schools have been redesigned and translated into Gujarati, Hindi, Marathi and Punjabi, with English, by an Ahmedabad-based institute. [All India Disaster Mitigation Institute (AIDMI): heatwave guidelines for schools](https://aidmi.org/heatwave-preparedness/)
+- **What could stop it:** Guidance that reaches head teachers but not parents, or that arrives after the heat.
+- **Works only if:** It is in the languages people read at home; Schools receive it before the hot season.
 
 ### Shaded play space
 

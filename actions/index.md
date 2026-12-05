@@ -266,7 +266,7 @@ Sources: [Scientific Reports, 2025: widespread heat stress will become the norm 
 
 [See it on the map](https://beattheheat.asia/#break-hap) · [Who works on this](https://beattheheat.asia/heat-network/?action=hap)
 
-Moving now [59 Belém Adaptation Indicators to measure progress on adaptation](https://beattheheat.asia/signals/#sig-belem-adaptation-indicators-2025) (Adopted, original checked, 22 November 2026); [COP31 lets the Adaptation Fund receive a share of carbon-market proceeds](https://beattheheat.asia/signals/#sig-cop31-adaptation-fund-2026) (Adopted, reported, 22 November 2026) · [All 22 on Signals](https://beattheheat.asia/signals/?lever=hap)
+Moving now [59 Belém Adaptation Indicators to measure progress on adaptation](https://beattheheat.asia/signals/#sig-belem-adaptation-indicators-2025) (Adopted, original checked, 22 November 2026); [COP31 lets the Adaptation Fund receive a share of carbon-market proceeds](https://beattheheat.asia/signals/#sig-cop31-adaptation-fund-2026) (Adopted, reported, 22 November 2026) · [All 23 on Signals](https://beattheheat.asia/signals/?lever=hap)
 
 ## Heat-ready health services
 
@@ -399,6 +399,10 @@ Cuts the link: Can’t afford to keep cool → Heatstroke and heat exhaustion. H
 
 Sources: [Chaseling et al., 2025: older adults' responses to fan use in heat extremes (PMC12308431)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12308431/)
 
+**Watch for:** Studies disagree on when fans stop helping. A 2021 model of 108 cities found fans alone would often have worsened heat stress in northern India and Pakistan, where heat is dry. A 2024 review argues that above 35 °C fans do too little to lower body temperature, especially for older adults. Neither is a trial in homes.
+
+Sources: [Jay et al., 2021: electric fan use for cooling during hot weather, a biophysical modelling study (The Lancet Planetary Health)](https://europepmc.org/article/MED/34119011) · [The University of Sydney, 2021: air conditioning unnecessary in majority of heatwave conditions globally](https://www.sydney.edu.au/news-opinion/news/2021/06/11/air-conditioning-unnecessary-in-majority-of-heatwave-conditions-.html) · [Meade et al., 2024: a critical review of electric fans as a personal cooling intervention (The Lancet Planetary Health)](https://europepmc.org/article/MED/38580427)
+
 ### Practical guides
 
 - [Chilling Prospects: Global Access to Cooling Gaps 2023](https://www.seforall.org/our-work/research-analysis/chilling-prospects-series/chilling-prospects-global-access-to-cooling-gaps-2023) Sustainable Energy for All, 2023
@@ -485,7 +489,7 @@ Sources: [WHO, 2026: climate change country profile, Timor-Leste](https://cdn.wh
 
 [See it on the map](https://beattheheat.asia/#break-countdeaths) · [Who works on this](https://beattheheat.asia/heat-network/?action=countdeaths)
 
-Moving now [59 Belém Adaptation Indicators to measure progress on adaptation](https://beattheheat.asia/signals/#sig-belem-adaptation-indicators-2025) (Adopted, original checked, 22 November 2026); [The presidency's health theme: Dynamic and Resilient Health Systems](https://beattheheat.asia/signals/#sig-cop31-health-theme-2026) (Announced, original checked, 2026)
+Moving now [59 Belém Adaptation Indicators to measure progress on adaptation](https://beattheheat.asia/signals/#sig-belem-adaptation-indicators-2025) (Adopted, original checked, 22 November 2026); [A climate and health funders coalition that names extreme heat](https://beattheheat.asia/signals/#sig-climate-health-funders-coalition-2025) (Funded, original checked, 9 November 2026) · [All 3 on Signals](https://beattheheat.asia/signals/?lever=countdeaths)
 
 ## Cooling centres and check-ins
 

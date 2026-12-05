@@ -28,7 +28,7 @@ Where money for protection comes from, where it reaches, and what to ask before 
 ## Also in Fund and build
 
 - [Businesses192 businesses offering protectionOn the path for: Employers](https://beattheheat.asia/heat-economy/businesses/)
-- [The heat network374 organisations already at workOn the path for: Communities](https://beattheheat.asia/heat-network/)
+- [The heat network376 organisations already at workOn the path for: Communities](https://beattheheat.asia/heat-network/)
 - [Paying for protection, as textCases and instruments in plain text](https://beattheheat.asia/paying-for-protection/)
 
 ## Paths through this group

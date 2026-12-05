@@ -1,0 +1,254 @@
+[
+ {
+  "id": "src-re2-duct-nus",
+  "type": "source",
+  "title": "Cooling Singapore 2.0: Digital Urban Climate Twin",
+  "publisher": "National University of Singapore",
+  "url": "https://fass.nus.edu.sg/srn/2024/01/08/cooling-singapore-2-0-digital-urban-climate-twin/",
+  "expect": [
+   "Digital Urban Climate Twin",
+   "Cooling Singapore"
+  ],
+  "note": "Staged for the research ecosystem wave 2; nothing is published from the inbox.",
+  "archive": "https://web.archive.org/web/20260608134626/https://fass.nus.edu.sg/srn/2024/01/08/cooling-singapore-2-0-digital-urban-climate-twin/"
+ },
+ {
+  "id": "src-re2-duct-sec",
+  "type": "source",
+  "title": "Cooling Singapore",
+  "publisher": "Singapore-ETH Centre",
+  "url": "https://sec.ethz.ch/research/cs.html",
+  "expect": [
+   "Cooling Singapore"
+  ],
+  "note": "Staged for the research ecosystem wave 2; nothing is published from the inbox.",
+  "archive": "https://web.archive.org/web/20261202234631/https://sec.ethz.ch/research/cs.html"
+ },
+ {
+  "id": "src-re2-hvi-iitd",
+  "type": "source",
+  "title": "Identifying the high urban heat vulnerability zones of a city",
+  "publisher": "IIT Delhi",
+  "url": "https://web.iitd.ac.in/~jay/publications/Energise23_UHIE.pdf",
+  "expect": [
+   "heat vulnerability",
+   "zones"
+  ],
+  "note": "Staged for the research ecosystem wave 2; nothing is published from the inbox.",
+  "archive": "https://web.archive.org/web/20251115193829/https://web.iitd.ac.in/~jay/publications/Energise23_UHIE.pdf"
+ },
+ {
+  "id": "src-re2-csi-cc",
+  "type": "source",
+  "title": "Climate Shift Index",
+  "publisher": "Climate Central",
+  "url": "https://www.climatecentral.org/climate-shift-index",
+  "expect": [
+   "Climate Shift Index"
+  ],
+  "note": "Staged for the research ecosystem wave 2; nothing is published from the inbox.",
+  "archive": "https://web.archive.org/web/20261130171601/https://www.climatecentral.org/climate-shift-index"
+ },
+ {
+  "id": "src-re2-csi-india",
+  "type": "source",
+  "title": "Climate Shift Index report: India, June 2023",
+  "publisher": "Climate Central",
+  "url": "https://www.climatecentral.org/report/csi-india-june-2023",
+  "expect": [
+   "Climate Shift Index",
+   "India"
+  ],
+  "note": "Staged for the research ecosystem wave 2; nothing is published from the inbox.",
+  "archive": "https://web.archive.org/web/20260905163953/https://www.climatecentral.org/report/csi-india-june-2023"
+ },
+ {
+  "id": "src-re2-niua-ccube",
+  "type": "source",
+  "title": "Climate Centre for Cities",
+  "publisher": "National Institute of Urban Affairs",
+  "url": "https://niua.in/c-cube",
+  "expect": [
+   "Heat Resilient Cities Framework",
+   "Climate Centre for Cities"
+  ],
+  "note": "Staged for the research ecosystem wave 2; nothing is published from the inbox.",
+  "archive": "https://web.archive.org/web/20261103134506/https://www.niua.in/c-cube/"
+ },
+ {
+  "id": "src-re2-oz-dte",
+  "type": "source",
+  "title": "Heatwaves may have driven ozone exposure linked to 26,500 deaths in India in 2024, finds IIT study",
+  "publisher": "Down To Earth",
+  "year": 2026,
+  "url": "https://www.downtoearth.org.in/climate-change/heatwaves-may-have-driven-ozone-exposure-linked-to-26500-deaths-in-india-in-2024-finds-iit-study",
+  "expect": [
+   "IIT Kharagpur",
+   "ozone",
+   "npj Clean Air"
+  ],
+  "note": "Staged for the research ecosystem wave 2; nothing is published from the inbox.",
+  "archive": "https://web.archive.org/web/20260719085919/https://www.downtoearth.org.in/climate-change/heatwaves-may-have-driven-ozone-exposure-linked-to-26500-deaths-in-india-in-2024-finds-iit-study"
+ },
+ {
+  "id": "src-re2-oz-scidev",
+  "type": "source",
+  "title": "Surface ozone compounds heatwave deaths in India: study",
+  "publisher": "SciDev.Net",
+  "year": 2026,
+  "url": "https://www.scidev.net/global/news/surface-ozone-compounds-heatwave-deaths-in-india-study/",
+  "expect": [
+   "ozone",
+   "heatwave"
+  ],
+  "note": "Staged for the research ecosystem wave 2; nothing is published from the inbox.",
+  "archive": "https://web.archive.org/web/20261205090510/https://www.scidev.net/global/news/surface-ozone-compounds-heatwave-deaths-in-india-study/"
+ },
+ {
+  "id": "src-re2-fan-jay2021",
+  "type": "source",
+  "title": "Electric fan use for cooling during hot weather: a biophysical modelling study",
+  "publisher": "The Lancet Planetary Health (abstract via Europe PMC)",
+  "year": 2021,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34119011%20AND%20SRC:MED&resultType=core&format=json",
+  "expect": [
+   "fan",
+   "humidity"
+  ],
+  "note": "Staged for the research ecosystem wave 2; nothing is published from the inbox.",
+  "archive": "https://web.archive.org/web/20261205090552/https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34119011%20AND%20SRC:MED&resultType=core&format=json"
+ },
+ {
+  "id": "src-re2-fan-usyd2021",
+  "type": "source",
+  "title": "Air conditioning unnecessary in majority of heatwave conditions",
+  "publisher": "The University of Sydney",
+  "year": 2021,
+  "url": "https://www.sydney.edu.au/news-opinion/news/2021/06/11/air-conditioning-unnecessary-in-majority-of-heatwave-conditions-.html",
+  "expect": [
+   "fan",
+   "Pakistan"
+  ],
+  "note": "Staged for the research ecosystem wave 2; nothing is published from the inbox.",
+  "archive": "https://web.archive.org/web/20260610190846/https://www.sydney.edu.au/news-opinion/news/2021/06/11/air-conditioning-unnecessary-in-majority-of-heatwave-conditions-.html"
+ },
+ {
+  "id": "src-re2-fan-meade2024",
+  "type": "source",
+  "title": "A critical review of the effectiveness of electric fans as a personal cooling intervention in hot weather and heatwaves",
+  "publisher": "The Lancet Planetary Health (abstract via Europe PMC)",
+  "year": 2024,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38580427%20AND%20SRC:MED&resultType=core&format=json",
+  "expect": [
+   "fan",
+   "skin"
+  ],
+  "note": "Staged for the research ecosystem wave 2; nothing is published from the inbox.",
+  "archive": "https://web.archive.org/web/20261205090626/https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38580427%20AND%20SRC:MED&resultType=core&format=json"
+ },
+ {
+  "id": "src-re2-hap-ahd-eval",
+  "type": "source",
+  "title": "Building resilience to climate change: pilot evaluation of the impact of India's first heat action plan on all-cause mortality",
+  "publisher": "Journal of Environmental and Public Health",
+  "year": 2018,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6236972/fullTextXML",
+  "expect": [
+   "heat action plan",
+   "mortality",
+   "Ahmedabad"
+  ],
+  "note": "Staged for the research ecosystem wave 2; nothing is published from the inbox."
+ },
+ {
+  "id": "src-re2-hap-8cities",
+  "type": "source",
+  "title": "Heat action plans in eight Indian cities",
+  "publisher": "Indian Journal of Medical Research",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12744582/fullTextXML",
+  "expect": [
+   "heat action plan"
+  ],
+  "note": "Staged for the research ecosystem wave 2; nothing is published from the inbox."
+ },
+ {
+  "id": "src-re2-basis-dte",
+  "type": "source",
+  "title": "Can parametric insurance really put a price on extreme heat and protect India's informal workers?",
+  "publisher": "Down To Earth",
+  "url": "https://www.downtoearth.org.in/climate-change/can-parametric-insurance-really-put-a-price-on-extreme-heat-and-protect-indias-informal-workers-from-its-growing-economic-toll",
+  "expect": [
+   "basis risk",
+   "SEWA"
+  ],
+  "note": "Staged for the research ecosystem wave 2; nothing is published from the inbox.",
+  "archive": "https://web.archive.org/web/20260627224113/https://www.downtoearth.org.in/climate-change/can-parametric-insurance-really-put-a-price-on-extreme-heat-and-protect-indias-informal-workers-from-its-growing-economic-toll"
+ },
+ {
+  "id": "src-re2-chfc-launch",
+  "type": "source",
+  "title": "Global philanthropies commit $300 million to accelerate solutions on climate and health",
+  "publisher": "Wellcome",
+  "year": 2025,
+  "url": "https://wellcome.org/insights/articles/global-philanthropies-commit-300-million-accelerate-solutions-climate-and-health",
+  "expect": [
+   "300 million",
+   "extreme heat",
+   "Climate and Health Funders Coalition"
+  ],
+  "note": "Staged for the research ecosystem wave 2; nothing is published from the inbox.",
+  "archive": "https://web.archive.org/web/20261118092918/https://wellcome.org/insights/articles/global-philanthropies-commit-300-million-accelerate-solutions-climate-and-health"
+ },
+ {
+  "id": "src-re2-chfc-awards",
+  "type": "source",
+  "title": "Climate and Health Funders Coalition awards $225 million in its first year",
+  "publisher": "Wellcome",
+  "year": 2026,
+  "url": "https://wellcome.org/insights/articles/climate-health-funders-coalition-awards-225-million-first-year-accelerate",
+  "expect": [
+   "225 million"
+  ],
+  "note": "Staged for the research ecosystem wave 2; nothing is published from the inbox."
+ },
+ {
+  "id": "src-re2-chfc-rf",
+  "type": "source",
+  "title": "Global philanthropies commit $300 million to accelerate solutions on climate and health",
+  "publisher": "The Rockefeller Foundation",
+  "year": 2025,
+  "url": "https://www.rockefellerfoundation.org/news/global-philanthropies-commit-300-million-to-accelerate-solutions-on-climate-and-health/",
+  "expect": [
+   "300 million",
+   "extreme heat"
+  ],
+  "note": "Staged for the research ecosystem wave 2; nothing is published from the inbox.",
+  "archive": "https://web.archive.org/web/20260612020312/https://www.rockefellerfoundation.org/news/global-philanthropies-commit-300-million-to-accelerate-solutions-on-climate-and-health/"
+ },
+ {
+  "id": "src-re2-hn-prayas",
+  "type": "source",
+  "title": "Space conditioning: focus on fans and air coolers for efficiency",
+  "publisher": "Prayas (Energy Group)",
+  "url": "https://energy.prayaspune.org/our-work/article-and-blog/space-conditioning-focus-on-fans-and-air-coolers-for-efficiency",
+  "expect": [
+   "fans",
+   "air-cooler",
+   "Uttar Pradesh"
+  ],
+  "note": "Staged for the research ecosystem wave 2; nothing is published from the inbox.",
+  "archive": "https://web.archive.org/web/20260309052345/https://energy.prayaspune.org/our-work/article-and-blog/space-conditioning-focus-on-fans-and-air-coolers-for-efficiency"
+ },
+ {
+  "id": "src-re2-hn-cdri",
+  "type": "source",
+  "title": "Community of practice for extreme heat management in public transport systems",
+  "publisher": "PreventionWeb",
+  "url": "https://www.preventionweb.net/quick/92764",
+  "expect": [
+   "extreme heat",
+   "public transport"
+  ],
+  "note": "Staged for the research ecosystem wave 2; nothing is published from the inbox."
+ }
+]

@@ -1,0 +1,116 @@
+{
+ "_terms": {
+  "https://aidmi.org/protecting-small-businesses-from-extreme-heat-a-priority-for-cop31/": {
+   "small business": true,
+   "extreme heat": true,
+   "insurance": true,
+   "payout": true,
+   "COP31": true,
+   "locations": true,
+   "heat-linked insurance pilot for small businesses across five Indian locations": true,
+   "payouts triggered in May": true,
+   "Insurance cannot replace these measures": true
+  },
+  "https://aidmi.org/call-for-quotations-cool-roof-coating-at-shelter-home-akola-maharashtra/": {
+   "cool roof": true,
+   "Akola": true,
+   "shelter": true,
+   "quotation": true,
+   "last date": true
+  },
+  "https://aidmi.org/heatwave-preparedness/": {
+   "heatwave": true,
+   "school": true,
+   "Gujarati": true,
+   "Hindi": true,
+   "Marathi": true,
+   "Punjabi": true,
+   "translated into local languages": true,
+   "Heatwave Guidelines for Schools": true
+  },
+  "https://aidmi.org/small-heat-resilience-measures-big-impact-in-small-towns-and-on-small-businesses-in-india/": {
+   "small towns": true,
+   "small businesses": true,
+   "heat": true
+  },
+  "https://aidmi.org/local-innovation-to-global-action-for-heat-health-and-livelihoods-resilience-starts-at-home/": {
+   "home": true,
+   "heat": true,
+   "livelihood": true,
+   "workplace": false
+  },
+  "https://aidmi.org/early-warning-early-action-early-finance/": {
+   "early warning": true,
+   "early action": true,
+   "finance": true,
+   "heat": true
+  },
+  "https://aidmi.org/heat-resilient-infrastructure-lessons-from-emerging-global-experience/": {
+   "infrastructure": true,
+   "heat": true,
+   "hospitals": true,
+   "power": true
+  },
+  "https://aidmi.org/blog/urban-heat-action-plans-progress-gaps-and-priorities-for-protecting-vulnerable-groups-of-india/": {
+   "heat action plan": true,
+   "vulnerable": true,
+   "street vendors": true,
+   "intentional": true,
+   "incidental": true,
+   "Finance Commission": true,
+   "a heat-intentional measure and a heat-incidental one": true,
+   "most HAPs lean heavily on the latter": true,
+   "NRDC India": true
+  },
+  "https://aidmi.org/indo-afro-lessons-on-extreme-heat-health-and-livelihood-actions/": {
+   "Africa": true,
+   "extreme heat": true,
+   "Ghana": true,
+   "livelihood": true
+  },
+  "https://aidmi.org/extreme-heat-cooling-recommendations-for-action-for-cop31-implementation/": {
+   "COP31": true,
+   "cooling": true,
+   "informal": true,
+   "recommendations": true
+  },
+  "https://reliefweb.int/report/india/extreme-heat-slow-onset-and-unequal-urban-disaster-southasiadisastersnet-issue-no233-august-2026": {
+   "slow-onset": true,
+   "unequal": true,
+   "outdoor workers": true,
+   "small businesses": true
+  },
+  "https://aidmi.org/wp-content/uploads/2025/03/218-Parametric-Insurance-Solutions-for-All.pdf": {
+   "parametric": true,
+   "extreme heat": true,
+   "SEWA": true,
+   "payouts": true
+  },
+  "https://www.iied.org/sites/default/files/pdfs/2024-11/22481IIED.pdf": {
+   "cotton": true,
+   "heatwaves": true,
+   "nearly 90%": true,
+   "Gujarat": true,
+   "Maharashtra": true,
+   "crop losses": true
+  },
+  "https://aidmi.org/key-resources-on-extreme-heat-cooling/": {
+   "extreme heat": true,
+   "southasiadisasters.net": true
+  }
+ },
+ "https://aidmi.org/protecting-small-businesses-from-extreme-heat-a-priority-for-cop31/": "OK",
+ "https://aidmi.org/call-for-quotations-cool-roof-coating-at-shelter-home-akola-maharashtra/": "OK",
+ "https://aidmi.org/heatwave-preparedness/": "OK",
+ "https://aidmi.org/small-heat-resilience-measures-big-impact-in-small-towns-and-on-small-businesses-in-india/": "OK",
+ "https://aidmi.org/local-innovation-to-global-action-for-heat-health-and-livelihoods-resilience-starts-at-home/": "OK",
+ "https://aidmi.org/early-warning-early-action-early-finance/": "OK",
+ "https://aidmi.org/heat-resilient-infrastructure-lessons-from-emerging-global-experience/": "OK",
+ "https://aidmi.org/blog/urban-heat-action-plans-progress-gaps-and-priorities-for-protecting-vulnerable-groups-of-india/": "OK",
+ "https://aidmi.org/indo-afro-lessons-on-extreme-heat-health-and-livelihood-actions/": "OK",
+ "https://aidmi.org/extreme-heat-cooling-recommendations-for-action-for-cop31-implementation/": "OK",
+ "https://reliefweb.int/report/india/extreme-heat-slow-onset-and-unequal-urban-disaster-southasiadisastersnet-issue-no233-august-2026": "OK",
+ "https://aidmi.org/wp-content/uploads/2025/03/218-Parametric-Insurance-Solutions-for-All.pdf": "OK",
+ "https://www.iied.org/sites/default/files/pdfs/2024-11/22481IIED.pdf": "OK",
+ "https://aidmi.org/key-resources-on-extreme-heat-cooling/": "OK"
+}

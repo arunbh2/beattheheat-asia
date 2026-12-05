@@ -1,7 +1,7 @@
 ---
 title: "Heat insurance products documented so far: Heat insurance"
 url: https://beattheheat.asia/paying-when-heat-strikes/insurance/products/
-updated: 2026-12-04
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
@@ -47,8 +47,9 @@ Product | Where | Status | For | Trigger | Threshold | Coverage period | Premium
 [VimoSEWA parametric extreme heat insurance, revised policy](#prod-vimosewa-heat-v2) | India | unknown | Women from the informal sector, aged 18 to 75 | not disclosed | not found | not disclosed | not disclosed | not disclosed | not found | not found |
 [HomeNet Thailand extreme heat insurance pilot for informal economy workers](#prod-homenet-th-2026) | Thailand | pilot | Informal economy workers: home-based workers, domestic workers, market vendors and motorcycle taxi drivers | not disclosed | not found | May to July 2026 | Workers contribute 100 baht; the remainder is not disclosed | not disclosed | not found | not found |
 [Digitally sold parametric heat cover from a private insurer in India (insurer not named in the source)](#prod-in-digital-retail-heat) | India | unknown | not disclosed | 38°C in April 2026 for one Pune location | not found | not disclosed | not disclosed | not disclosed | not found | not found |
+[AIDMI heat-linked insurance pilot for small businesses, 2026](#prod-aidmi-smallbiz-heat-2026) | India | pilot | Small businesses | not disclosed | not found | not disclosed | not disclosed | not disclosed | not found | not found |
 
-## Direct extreme-heat insurance 26
+## Direct extreme-heat insurance 27
 
 - AXA Hong Kong Heatwave Parametric Insurance, launch design
 
@@ -2368,6 +2369,92 @@ Who pays, and results
 **Limits and basis risk:** The analysis, reported by Down To Earth, finds the amounts appear insufficient to offset the economic losses linked to extreme heat. The insurer is not named in the source, so this record cannot yet be linked to a riskfin scheme.
 
 Sources: [Can parametric insurance really put a price on extreme heat and protect India's informal workers from its growing economic toll?, Down To Earth, 2026](https://www.downtoearth.org.in/climate-change/can-parametric-insurance-really-put-a-price-on-extreme-heat-and-protect-indias-informal-workers-from-its-growing-economic-toll)
+
+- AIDMI heat-linked insurance pilot for small businesses, 2026
+
+India Status: pilot content-checked claims (verify-sources.yml)
+
+**Who it is for:** Small businesses. **What it covers:** Extreme heat (predefined heat conditions)
+
+**Partners, as recorded:** All India Disaster Mitigation Institute (AIDMI) (implementer)
+
+The contract
+
+**Insurer**: not disclosed
+
+**Policyholder**: not found
+
+**Beneficiary**: not found
+
+**Who pays the premium**: not disclosed
+
+**Premium**: not disclosed
+
+**Sum insured or limit**: not found
+
+**Coverage period**: not disclosed
+
+**Trigger**: not disclosed
+
+**Threshold and duration**: not found
+
+**Payout structure**: not disclosed
+
+**Limits**: not found
+
+**Exclusions**: not found
+
+**How a claim or notice works**: not found
+
+The data that settle it
+
+**Dataset**: not disclosed
+
+**Variable**: not disclosed
+
+**Geography or resolution**: not found
+
+**Who calculates**: not found
+
+**Who verifies**: not found
+
+**Publication delay**: not found
+
+**Fallback source**: not found
+
+How money reaches people
+
+**Enrolment**: AIDMI
+
+**Payment pathway**: not found
+
+**Did it pay?**: not found
+
+**Observed payment time**: not found
+
+**Complaints and redress**: not found
+
+Who pays, and results
+
+**Premium support**: not found
+
+**Funders**: not found
+
+**Risk capacity**: not found
+
+**Renewal and continuity**: not found
+
+**Enrolled**: not disclosed
+
+**Seasons with no payment**: not found
+
+**Outcomes**: Payouts triggered in May 2026, as AIDMI reports
+
+**Kind of evidence**: provider-reported
+
+**Limits and basis risk:** AIDMI describes the pilot in a short advocacy note; it gives no trigger, payout amounts, premium, insurer or number of businesses covered. A payout shows the contract worked as written, not that businesses were better off. AIDMI itself writes that insurance cannot replace shade, drinking water, safer working hours, warnings and low-cost cooling.
+
+Sources: [Protecting small businesses from extreme heat: a priority for COP31, AIDMI, 2026](https://aidmi.org/protecting-small-businesses-from-extreme-heat-a-priority-for-cop31/)
 
 ## Adjacent climate insurance and risk transfer 16
 
