@@ -365,5 +365,12 @@
   "iiith": "supply",
   "ghmc": "demand",
   "maudtelangana": "demand",
-  "kolkatamunicipalcorp": "demand"
+  "kolkatamunicipalcorp": "demand",
+  "wwa": "supply",
+  "climatecentral": "supply",
+  "mccnetwork": "supply",
+  "iitdelhi": "supply",
+  "adpc": "platform",
+  "manilaobservatory": "supply",
+  "elrha": "platform"
 }

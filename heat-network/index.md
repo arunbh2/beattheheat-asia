@@ -5,7 +5,7 @@ updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
-> 367 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
+> 374 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
 
 Who could we work with?
 
@@ -21,7 +21,7 @@ Organisations already at work, by the part they play.
 
 **Watch: The heat network** · 0:32 · narrated, captions in the picture
 
-367 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
+374 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
 
 [Open the interactive network](https://beattheheat.asia/#network)
 
@@ -31,7 +31,7 @@ How to read a listing
 
 Each organisation is marked with its main side in a heat alliance. Demand: Holds the need or the duty to protect people: governments and public agencies, employers, and organisations of the workers and communities affected. Supply: Provides what protection needs: technology, services and delivery on the ground, insurance, lending and grants, research and data. Platform: Connects demand and supply: networks, alliances and conveners, and the bodies that set shared rules or standards for a market. Many play more than one part; this is the main one.
 
-Every link was opened by an automated check on 17 November 2026. A listing says so where its link did not answer, where the site turned the check away, or where the link opens only a homepage.
+Every link was opened by an automated check on 5 December 2026. A listing says so where its link did not answer, where the site turned the check away, or where the link opens only a homepage.
 
 [Download the whole list as a spreadsheet (CSV)](https://beattheheat.asia/heat-network/heat-network.csv). Something missing or out of date? [Tell us](https://beattheheat.asia/join/) or see [corrections](https://beattheheat.asia/corrections/).
 
@@ -184,7 +184,7 @@ Works on: [Keep children in school](https://beattheheat.asia/actions/#keepinscho
 Red Cross or Red CrescentBangladeshLink opens a page by someone else
 Works on: [Anticipatory action](https://beattheheat.asia/actions/#anticipatory), [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres)
 - [ICIMOD](https://www.downtoearth.org.in/climate-change/existing-solutions-could-slash-soot-emissions-by-80-by-2030-icimod) (Platform): Monitors the Himalaya’s snow and ice, and helps brick kilns switch to cleaner technology that cuts the soot darkening the glaciers.
-UN or multilateral bodyIndiaLink opens a page by someone else
+UN or multilateral bodyAcross the regionLink opens a page by someone else
 Works on: [Cut black carbon](https://beattheheat.asia/actions/#blackcarbon)
 - [Asian Development Bank](https://www.preventionweb.net/publication/beating-heat-investing-pro-poor-solutions-urban-resilience) (Supply): Supports heat resilience in Asian cities, including technical assistance on heat stress among women and girls in Bangladesh, Cambodia, Pakistan, Sri Lanka and Tajikistan. Its 2026 report on the heat crisis in Thailand and Southeast Asia calls for mobilising public and private finance, and proposes a heat action plan for Thailand.
 UN or multilateral bodyBangladesh, Pakistan, Sri Lanka, Thailand, CambodiaLink not confirmed: the site turned the check away
@@ -374,6 +374,9 @@ Government bodyIndia
 Works on: [Cool by design](https://beattheheat.asia/actions/#coolbydesign), [Heat-safe work](https://beattheheat.asia/actions/#heatrules)
 - [Kolkata Municipal Corporation](https://cdn.cseindia.org/attachments/0.91719500_1772510583_kolkata-va.pdf) (Demand): The city corporation whose area a Centre for Science and Environment assessment mapped for severe heat zones. No city heat action plan was found.
 City or district governmentIndia
+- [Asian Disaster Preparedness Center (ADPC)](https://www.adpc.net/urbanheat) (Platform): Works with Southeast Asian cities and governments on urban heat, including a flagship report on urban heat resilience linking science, policy and design.
+UN or multilateral bodyAcross the region
+Works on: [Heat action plans](https://beattheheat.asia/actions/#hap), [Green, cool cities](https://beattheheat.asia/actions/#greencity)
 
 ## Research and evidence
 
@@ -384,7 +387,7 @@ Works on: [Heat action plans](https://beattheheat.asia/actions/#hap), [Heat-read
 Research bodyPlace not stated in the listing
 Works on: [Count every heat death](https://beattheheat.asia/actions/#countdeaths)
 - [NUS Heat Resilience & Performance Centre](https://medicine.nus.edu.sg/newsletters/issue54/dossier/nus-centre-designated-southeast-asia-hub-for-global-heat-health-info-exchange) (Platform): Hosts the Southeast Asia Hub of the Global Heat Health Information Network, bringing governments and partners together on heat and health.
-Research bodySingapore
+Research bodyBrunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, Philippines, Singapore, Thailand, Timor-Leste, Viet Nam
 Works on: [Heat action plans](https://beattheheat.asia/actions/#hap), [Heat-safe work](https://beattheheat.asia/actions/#heatrules)
 - [Cornell Global Labor Institute](https://www.ilr.cornell.edu/global-labor-institute/higher-ground-fashions-climate-breakdown) (Supply): With Schroders, mapped heat and flood risk in garment hubs including Dhaka, Hanoi, Ho Chi Minh City and Phnom Penh, and found few fashion brands require heat protection in their supplier codes.
 Research bodyBangladesh, Viet Nam, Cambodia
@@ -395,8 +398,8 @@ Works on: [Crop insurance and fair credit](https://beattheheat.asia/actions/#far
 - [icddr,b](https://www.rockefellerfoundation.org/perspective/who-owns-the-response-to-heat-in-bangladesh-everyone-does/) (Supply): Works with Bangladesh’s Department of Agricultural Extension and others on HeatShield, which helps farmers cope with extreme heat.
 Research bodyBangladeshLink opens a page by someone else
 Works on: [Heat-safe work](https://beattheheat.asia/actions/#heatrules)
-- [BRAC James P Grant School of Public Health](https://www.ceew.in/sites/default/files/ceew-sfc-nrdc-unescap-brac-jpgsph-ghhin-countries-synthesis-press-release.pdf) (Supply): Part of a South Asian partnership with CEEW, NRDC, UN ESCAP and the Global Heat Health Information Network assessing heat-health action across countries.
-Research bodyIndia
+- [BRAC James P Grant School of Public Health](https://resource.bracjpgsph.org/assets/front/pdf/resource/policy-brief/Policy-Brief-Tackling-Heat-Exposure-in-Dhaka.pdf) (Supply): Studies heat exposure in Dhaka, including where the city's hottest neighbourhoods are, and is part of a South Asian partnership assessing heat-health action across countries.
+Research bodyBangladesh
 Works on: [Heat action plans](https://beattheheat.asia/actions/#hap)
 - [IISER Pune](https://wmo.int/node/38332) (Supply): Leads the South Asia Scientific Research Consortium on how heat affects different populations, with Rockefeller Foundation support.
 Research bodyIndia
@@ -500,8 +503,8 @@ Works on: [Heat action plans](https://beattheheat.asia/actions/#hap), [Heat-safe
 - [UK Met Office](https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2022/southern-asian-heatwave-attribution-study-2022) (Supply): Serves as a technical partner to Nepal’s RAIN anticipatory-action programme.
 Weather serviceNepal
 Works on: [Anticipatory action](https://beattheheat.asia/actions/#anticipatory), [Heat action plans](https://beattheheat.asia/actions/#hap)
-- [Aga Khan University](https://www.aku.edu/ighd/research-programmes/Pages/assessing-heat-adaptation.aspx) (Supply): Develops heat education and locally led city heat action plans.
-Research bodyPlace not stated in the listing
+- [Aga Khan University](https://www.aku.edu/cete/Pages/heat.aspx) (Supply): Runs the Heat Emergency Awareness and Treatment project in Karachi, and develops heat education and locally led city heat action plans.
+Research bodyPakistan
 Works on: [Heat action plans](https://beattheheat.asia/actions/#hap), [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)
 - [National Building Research Organisation, Sri Lanka](https://www.nbro.gov.lk) (Supply): Contributed expertise to a heat-stress and air-quality coordination session.
 Research bodySri LankaLink opens the homepage only
@@ -585,6 +588,21 @@ Works on: [Cool by design](https://beattheheat.asia/actions/#coolbydesign), [Coo
 - [IIIT Hyderabad](https://www.nrdc.org/bio/anjali-jaiswal/keeping-it-cool-models-city-cool-roof-programs) (Supply): A partner on Hyderabad's 2017 cool roof pilot and the state cool roof policy; tests roof materials over several years.
 Research bodyIndia
 Works on: [Cool by design](https://beattheheat.asia/actions/#coolbydesign)
+- [World Weather Attribution](https://www.worldweatherattribution.org/climate-change-exposes-hundreds-of-millions-to-longer-and-deadlier-pre-monsoon-heat-in-south-asia/) (Supply): Runs rapid studies of how far climate change altered particular heatwaves, including pre-monsoon heat in South Asia.
+Research bodyAcross the region
+Works on: [Count every heat death](https://beattheheat.asia/actions/#countdeaths)
+- [Climate Central](https://www.climatecentral.org/report/csi-india-june-2023) (Supply): Publishes the Climate Shift Index, a daily estimate of how much climate change made local temperatures more likely, with reports on heat in India.
+Research bodyIndia
+Works on: [Anticipatory action](https://beattheheat.asia/actions/#anticipatory)
+- [Multi-Country Multi-City (MCC) Collaborative Research Network](https://mccstudy.lshtm.ac.uk/) (Supply): An international research network that pools data on climate, environmental stressors and health from locations in many countries, used to study how heat affects health and deaths.
+Network or allianceGlobalLink opens the homepage only
+Works on: [Count every heat death](https://beattheheat.asia/actions/#countdeaths)
+- [Indian Institute of Technology Delhi (urban heat vulnerability research)](https://web.iitd.ac.in/~jay/publications/Energise23_UHIE.pdf) (Supply): Researchers set out a method for finding the zones of a city with the highest urban heat vulnerability, so cooling can be aimed where it is needed.
+Research bodyIndia
+Works on: [Green, cool cities](https://beattheheat.asia/actions/#greencity), [Heat action plans](https://beattheheat.asia/actions/#hap)
+- [Manila Observatory](https://www.mdpi.com/2073-4433/13/10/1658/htm) (Supply): Researchers modelled Metro Manila's urban heat island and heat index during a hot spell, showing where heat built up by day and stayed high at night.
+Research bodyPhilippinesLink opens a page by someone else
+Works on: [Green, cool cities](https://beattheheat.asia/actions/#greencity), [Cool nights and support](https://beattheheat.asia/actions/#coolnights)
 
 ## Working on the ground
 
@@ -1123,6 +1141,8 @@ Works on: [Anticipatory action](https://beattheheat.asia/actions/#anticipatory),
 - [International Union for Conservation of Nature (IUCN)](https://cstep.in/projects/developing-an-ecosystem-based-adaptation-feasibility-tool-deft/) (Supply): Supports CSTEP's Ecosystem-based Adaptation Feasibility Tool (DEFT) for Bengaluru, which is to map heatwave and flood risk, through the Global EbA Fund.
 FunderIndia
 Works on: [Green, cool cities](https://beattheheat.asia/actions/#greencity)
+- [Elrha](https://www.aku.edu/cete/Pages/heat.aspx) (Platform): Funded the Heat Emergency Awareness and Treatment project led by Aga Khan University in Karachi.
+FunderPakistanLink opens a page by someone else
 
 ---
 Human edition: https://beattheheat.asia/heat-network/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

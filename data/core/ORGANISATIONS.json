@@ -259,8 +259,8 @@
     "id": "brac",
     "role": "research",
     "name": "BRAC James P Grant School of Public Health",
-    "url": "https://www.ceew.in/sites/default/files/ceew-sfc-nrdc-unescap-brac-jpgsph-ghhin-countries-synthesis-press-release.pdf",
-    "does": "Part of a South Asian partnership with CEEW, NRDC, UN ESCAP and the Global Heat Health Information Network assessing heat-health action across countries.",
+    "url": "https://resource.bracjpgsph.org/assets/front/pdf/resource/policy-brief/Policy-Brief-Tackling-Heat-Exposure-in-Dhaka.pdf",
+    "does": "Studies heat exposure in Dhaka, including where the city's hottest neighbourhoods are, and is part of a South Asian partnership assessing heat-health action across countries.",
     "levers": ["hap"]
   },
   {
@@ -1939,8 +1939,8 @@
     "id": "agakhanuniversity",
     "role": "research",
     "name": "Aga Khan University",
-    "url": "https://www.aku.edu/ighd/research-programmes/Pages/assessing-heat-adaptation.aspx",
-    "does": "Develops heat education and locally led city heat action plans.",
+    "url": "https://www.aku.edu/cete/Pages/heat.aspx",
+    "does": "Runs the Heat Emergency Awareness and Treatment project in Karachi, and develops heat education and locally led city heat action plans.",
     "levers": ["hap","readyclinics"]
   },
   {
@@ -2693,7 +2693,7 @@
     "name": "ARTPARK (AI & Robotics Technology Park, IISc)",
     "url": "https://www.artpark.in/about/programs/social-impact",
     "does": "Builds sub-district heat-risk predictions up to seven days ahead with the Government of Karnataka's disaster monitoring centre, disaster management authority and health department. A founding member of the Bengaluru Heat Collective.",
-    "levers": ["anticipatory", "hap"]
+    "levers": ["anticipatory","hap"]
   },
   {
     "id": "socratus",
@@ -2709,7 +2709,7 @@
     "name": "Sensing Local",
     "url": "https://citizenmatters.in/cooling-kits-help-bengaluru-workers-combat-heat-stress/",
     "does": "With Hasiru Dala and C40 Cities, piloted cooling kits for 202 outdoor public workers in Bengaluru in April 2026; part of the city's ward climate plan working group.",
-    "levers": ["heatrules", "greencity"]
+    "levers": ["heatrules","greencity"]
   },
   {
     "id": "baf",
@@ -2725,7 +2725,7 @@
     "name": "Greater Bengaluru Authority",
     "url": "https://india.mongabay.com/2026/03/ward-level-plans-bring-climate-action-closer-to-communities/",
     "does": "Bengaluru's city-wide authority over five city corporations since September 2025. Its Climate Action Cell leads ward-level climate action plans, and a cooling centre for outdoor workers ran in one of its facilities in 2026.",
-    "levers": ["hap", "greencity"]
+    "levers": ["hap","greencity"]
   },
   {
     "id": "ksndmc",
@@ -2741,7 +2741,7 @@
     "name": "Bengaluru Heat Collective",
     "url": "https://wri-india.org/media/eleven-organisations-launch-bengaluru-heat-collective-city-records-its-highest-july",
     "does": "A collective of 11 organisations launched in Bengaluru on 15 July 2026 to advance coordinated action on rising urban heat. Its priorities for an initial phase are heat mapping and data, cooling infrastructure, relief for vulnerable communities and ward-level microplanning. Its sources name no secretariat or lead organisation.",
-    "levers": ["hap", "coolingcentres", "heatrules"]
+    "levers": ["hap","coolingcentres","heatrules"]
   },
   {
     "id": "khpt",
@@ -2773,7 +2773,7 @@
     "name": "Bengaluru North City Corporation",
     "url": "https://wri-india.org/media/eleven-organisations-launch-bengaluru-heat-collective-city-records-its-highest-july",
     "does": "Submitted Bengaluru's proposal under NIUA's Building Heat Resilient Cities pilot and described ₹5 crore allocated for heat resilience, ₹1 crore of it for vulnerable populations such as outdoor informal workers, with roof coating demonstrations planned on its buildings (July 2026). No sanction order or installation was found reported.",
-    "levers": ["heatbudget", "coolbydesign"]
+    "levers": ["heatbudget","coolbydesign"]
   },
   {
     "id": "bengalurusouthcitycorp",
@@ -2781,7 +2781,7 @@
     "name": "Bengaluru South City Corporation",
     "url": "https://wri-india.org/media/eleven-organisations-launch-bengaluru-heat-collective-city-records-its-highest-july",
     "does": "Announced ₹2 crore for phased implementation of the Begur Ward Climate Action Plan, including heat proofing of buildings, blue-green schools and groundwater recharge, as a starting point rather than a final budget (July 2026).",
-    "levers": ["heatbudget", "greencity"]
+    "levers": ["heatbudget","greencity"]
   },
   {
     "id": "bengalurucentralcitycorp",
@@ -2821,7 +2821,7 @@
     "name": "International Forum for Environment, Sustainability and Technology (iFOREST)",
     "url": "https://ommcomnews.com/odisha-news/bhubaneswar-launches-action-plan-to-beat-rising-heat-and-cooling-demands/",
     "does": "Developed Bhubaneswar's Integrated Heat and Cooling Action Plan (2025) with the city corporation and the Singapore-ETH Centre.",
-    "levers": ["hap", "coolbydesign", "greencity"]
+    "levers": ["hap","coolbydesign","greencity"]
   },
   {
     "id": "bhubaneswarmunicipalcorp",
@@ -2829,7 +2829,7 @@
     "name": "Bhubaneswar Municipal Corporation",
     "url": "https://odishatv.in/news/odisha/bhubaneswar-to-face-extreme-heat-sevenfold-rise-in-ac-demand-by-2050-bmc-unveils-action-plan-271303",
     "does": "Launched the city's first Integrated Heat and Cooling Action Plan in September 2025, covering greening in all wards and the state's energy building codes.",
-    "levers": ["hap", "greencity", "coolbydesign"]
+    "levers": ["hap","greencity","coolbydesign"]
   },
   {
     "id": "greaterchennaicorp",
@@ -2837,7 +2837,7 @@
     "name": "Greater Chennai Corporation",
     "url": "https://www.dtnext.in/news/chennai/gcc-partners-with-ceew-to-boost-citys-extreme-heat-resilience",
     "does": "Expanding cool roofs to 55 schools with the TN Green Climate Company and UNEP, and signed an agreement with CEEW (July 2026) to plan heat projects in vulnerable wards.",
-    "levers": ["coolbydesign", "keepinschool", "hap"]
+    "levers": ["coolbydesign","keepinschool","hap"]
   },
   {
     "id": "tngcc",
@@ -2845,7 +2845,7 @@
     "name": "TN Green Climate Company (Tamil Nadu)",
     "url": "https://www.dtnext.in/news/chennai/chennai-corporation-expands-cool-roof-initiative-to-55-schools-2",
     "does": "The Tamil Nadu company through which cool roofs are being applied to 55 Chennai schools with UNEP, under the TN Climate Change Mission.",
-    "levers": ["coolbydesign", "keepinschool"]
+    "levers": ["coolbydesign","keepinschool"]
   },
   {
     "id": "cse",
@@ -2853,7 +2853,7 @@
     "name": "Centre for Science and Environment (CSE)",
     "url": "https://www.downtoearth.org.in/climate-change/no-time-and-money-to-cool-delhis-vulnerable-seek-priority-relief-from-rising-heat",
     "does": "Analyses urban heat stress ward by ward: in Delhi it found almost 76 per cent of the city facing heat stress in summer (2015 to 2024), and it has mapped heat zones in Kolkata.",
-    "levers": ["hap", "coolhousing"]
+    "levers": ["hap","coolhousing"]
   },
   {
     "id": "greenpeaceindia",
@@ -2861,7 +2861,7 @@
     "name": "Greenpeace India",
     "url": "https://www.greenpeace.org/india/en/press/16737/new-report-by-greenpeace-india-and-national-hawkers-federation-reveals-harsh-heatwave-toll-on-street-vendors/",
     "does": "Surveyed over 700 Delhi street vendors on heatwaves with the National Hawkers Federation, and asked the Delhi Heat Action Plan's authority to consult outdoor workers.",
-    "levers": ["hap", "socialprotection"]
+    "levers": ["hap","socialprotection"]
   },
   {
     "id": "nationalhawkersfed",
@@ -2901,7 +2901,7 @@
     "name": "Administrative Staff College of India (ASCI)",
     "url": "https://www.nrdc.org/bio/prima-madan/telangana-announces-groundbreaking-cool-roof-policy",
     "does": "A partner on Hyderabad's 2017 cool roof pilot and on the Telangana Cool Roofs Policy 2023-2028.",
-    "levers": ["coolbydesign", "coolhousing"]
+    "levers": ["coolbydesign","coolhousing"]
   },
   {
     "id": "iiith",
@@ -2917,7 +2917,7 @@
     "name": "Greater Hyderabad Municipal Corporation (GHMC)",
     "url": "https://www.deccanchronicle.com/southern-states/telangana/ghmc-rolls-out-summer-heatwave-plan-1952197",
     "does": "Ran a cool roof pilot in 2017; each summer acts under Telangana's heatwave plan, with drinking water kiosks, medical camps at construction sites and heat warnings on junction screens (2026).",
-    "levers": ["hap", "coolbydesign", "readyclinics"]
+    "levers": ["hap","coolbydesign","readyclinics"]
   },
   {
     "id": "maudtelangana",
@@ -2925,7 +2925,7 @@
     "name": "Municipal Administration and Urban Development Department, Telangana",
     "url": "https://www.nrdc.org/bio/prima-madan/telangana-announces-groundbreaking-cool-roof-policy",
     "does": "Leads the Telangana Cool Roofs Policy 2023-2028, with a target of 300 square kilometres of cool roofs and a rule in building permits.",
-    "levers": ["coolbydesign", "heatrules"]
+    "levers": ["coolbydesign","heatrules"]
   },
   {
     "id": "kolkatamunicipalcorp",
@@ -2933,6 +2933,62 @@
     "name": "Kolkata Municipal Corporation",
     "url": "https://cdn.cseindia.org/attachments/0.91719500_1772510583_kolkata-va.pdf",
     "does": "The city corporation whose area a Centre for Science and Environment assessment mapped for severe heat zones. No city heat action plan was found.",
+    "levers": []
+  },
+  {
+    "id": "wwa",
+    "role": "research",
+    "name": "World Weather Attribution",
+    "url": "https://www.worldweatherattribution.org/climate-change-exposes-hundreds-of-millions-to-longer-and-deadlier-pre-monsoon-heat-in-south-asia/",
+    "does": "Runs rapid studies of how far climate change altered particular heatwaves, including pre-monsoon heat in South Asia.",
+    "levers": ["countdeaths"]
+  },
+  {
+    "id": "climatecentral",
+    "role": "research",
+    "name": "Climate Central",
+    "url": "https://www.climatecentral.org/report/csi-india-june-2023",
+    "does": "Publishes the Climate Shift Index, a daily estimate of how much climate change made local temperatures more likely, with reports on heat in India.",
+    "levers": ["anticipatory"]
+  },
+  {
+    "id": "mccnetwork",
+    "role": "research",
+    "name": "Multi-Country Multi-City (MCC) Collaborative Research Network",
+    "url": "https://mccstudy.lshtm.ac.uk/",
+    "does": "An international research network that pools data on climate, environmental stressors and health from locations in many countries, used to study how heat affects health and deaths.",
+    "levers": ["countdeaths"]
+  },
+  {
+    "id": "iitdelhi",
+    "role": "research",
+    "name": "Indian Institute of Technology Delhi (urban heat vulnerability research)",
+    "url": "https://web.iitd.ac.in/~jay/publications/Energise23_UHIE.pdf",
+    "does": "Researchers set out a method for finding the zones of a city with the highest urban heat vulnerability, so cooling can be aimed where it is needed.",
+    "levers": ["greencity","hap"]
+  },
+  {
+    "id": "adpc",
+    "role": "asia",
+    "name": "Asian Disaster Preparedness Center (ADPC)",
+    "url": "https://www.adpc.net/urbanheat",
+    "does": "Works with Southeast Asian cities and governments on urban heat, including a flagship report on urban heat resilience linking science, policy and design.",
+    "levers": ["hap","greencity"]
+  },
+  {
+    "id": "manilaobservatory",
+    "role": "research",
+    "name": "Manila Observatory",
+    "url": "https://www.mdpi.com/2073-4433/13/10/1658/htm",
+    "does": "Researchers modelled Metro Manila's urban heat island and heat index during a hot spell, showing where heat built up by day and stayed high at night.",
+    "levers": ["greencity","coolnights"]
+  },
+  {
+    "id": "elrha",
+    "role": "funders",
+    "name": "Elrha",
+    "url": "https://www.aku.edu/cete/Pages/heat.aspx",
+    "does": "Funded the Heat Emergency Awareness and Treatment project led by Aga Khan University in Karachi.",
     "levers": []
   }
 ]

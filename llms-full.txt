@@ -2752,13 +2752,13 @@ From interviews with city officials in October and November 2024 and published m
 
 ## Organisations working on extreme heat
 
-367 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
+374 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
 
 Each organisation is marked with its main side in a heat alliance. Demand: Holds the need or the duty to protect people: governments and public agencies, employers, and organisations of the workers and communities affected. Supply: Provides what protection needs: technology, services and delivery on the ground, insurance, lending and grants, research and data. Platform: Connects demand and supply: networks, alliances and conveners, and the bodies that set shared rules or standards for a market. Many play more than one part; this is the main one.
 
 Choose a place, an action, a part played or a kind of organisation to narrow the list. A place is where the listed work is, as each listing describes it; it is not where an organisation has its office. The list shows what this site has found so far, so a short list for a place describes this list, not that place.
 
-Every link was opened by an automated check on 17 November 2026. A listing says so where its link did not answer, where the site turned the check away, or where the link opens only a homepage.
+Every link was opened by an automated check on 5 December 2026. A listing says so where its link did not answer, where the site turned the check away, or where the link opens only a homepage.
 
 ### Global networks and organisations
 
@@ -2858,7 +2858,7 @@ Every link was opened by an automated check on 17 November 2026. A listing says 
 
 - Bangladesh Red Crescent Society (Supply; Red Cross or Red Crescent; Bangladesh): Runs an early action protocol for heat, first activated in April 2024 during Dhaka’s longest recorded heatwave. (https://www.atachcommunity.com/our-impact/case-studies/bangladesh-early-action-protocol-for-heat-events/)
 
-- ICIMOD (Platform; UN or multilateral body; India): Monitors the Himalaya’s snow and ice, and helps brick kilns switch to cleaner technology that cuts the soot darkening the glaciers. (https://www.downtoearth.org.in/climate-change/existing-solutions-could-slash-soot-emissions-by-80-by-2030-icimod)
+- ICIMOD (Platform; UN or multilateral body; Across the region): Monitors the Himalaya’s snow and ice, and helps brick kilns switch to cleaner technology that cuts the soot darkening the glaciers. (https://www.downtoearth.org.in/climate-change/existing-solutions-could-slash-soot-emissions-by-80-by-2030-icimod)
 
 - Asian Development Bank (Supply; UN or multilateral body; Bangladesh, Pakistan, Sri Lanka, Thailand, Cambodia): Supports heat resilience in Asian cities, including technical assistance on heat stress among women and girls in Bangladesh, Cambodia, Pakistan, Sri Lanka and Tajikistan. Its 2026 report on the heat crisis in Thailand and Southeast Asia calls for mobilising public and private finance, and proposes a heat action plan for Thailand. (https://www.preventionweb.net/publication/beating-heat-investing-pro-poor-solutions-urban-resilience)
 
@@ -2986,13 +2986,15 @@ Every link was opened by an automated check on 17 November 2026. A listing says 
 
 - Kolkata Municipal Corporation (Demand; City or district government; India): The city corporation whose area a Centre for Science and Environment assessment mapped for severe heat zones. No city heat action plan was found. (https://cdn.cseindia.org/attachments/0.91719500_1772510583_kolkata-va.pdf)
 
+- Asian Disaster Preparedness Center (ADPC) (Platform; UN or multilateral body; Across the region): Works with Southeast Asian cities and governments on urban heat, including a flagship report on urban heat resilience linking science, policy and design. (https://www.adpc.net/urbanheat)
+
 ### Research and evidence
 
 - Council on Energy, Environment and Water (CEEW) (Supply; Research body; India, Bangladesh, Nepal, Bhutan): Assessed heat risk in all 734 districts of India in 2025, finding 57% of districts, home to three in four Indians, at high or very high risk. Its 2026 heat-health reports for the GHHIN South Asia hub cover India, Nepal, Bangladesh and Bhutan, and it helped Thane build its heat action plan. (https://www.ceew.in/publications?field_focus_area_tid=All&field_pub_type_tid=All&field_authors_target_id_selective=All&title=heat)
 
 - Lancet Countdown (Supply; Research body; Place not stated in the listing): Tracks heat deaths, lost working hours and other health impacts of climate change every year. (https://doi.org/10.1016/S0140-6736(24)01822-1)
 
-- NUS Heat Resilience & Performance Centre (Platform; Research body; Singapore): Hosts the Southeast Asia Hub of the Global Heat Health Information Network, bringing governments and partners together on heat and health. (https://medicine.nus.edu.sg/newsletters/issue54/dossier/nus-centre-designated-southeast-asia-hub-for-global-heat-health-info-exchange)
+- NUS Heat Resilience & Performance Centre (Platform; Research body; Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, Philippines, Singapore, Thailand, Timor-Leste, Viet Nam): Hosts the Southeast Asia Hub of the Global Heat Health Information Network, bringing governments and partners together on heat and health. (https://medicine.nus.edu.sg/newsletters/issue54/dossier/nus-centre-designated-southeast-asia-hub-for-global-heat-health-info-exchange)
 
 - Cornell Global Labor Institute (Supply; Research body; Bangladesh, Viet Nam, Cambodia): With Schroders, mapped heat and flood risk in garment hubs including Dhaka, Hanoi, Ho Chi Minh City and Phnom Penh, and found few fashion brands require heat protection in their supplier codes. (https://www.ilr.cornell.edu/global-labor-institute/higher-ground-fashions-climate-breakdown)
 
@@ -3000,7 +3002,7 @@ Every link was opened by an automated check on 17 November 2026. A listing says 
 
 - icddr,b (Supply; Research body; Bangladesh): Works with Bangladesh’s Department of Agricultural Extension and others on HeatShield, which helps farmers cope with extreme heat. (https://www.rockefellerfoundation.org/perspective/who-owns-the-response-to-heat-in-bangladesh-everyone-does/)
 
-- BRAC James P Grant School of Public Health (Supply; Research body; India): Part of a South Asian partnership with CEEW, NRDC, UN ESCAP and the Global Heat Health Information Network assessing heat-health action across countries. (https://www.ceew.in/sites/default/files/ceew-sfc-nrdc-unescap-brac-jpgsph-ghhin-countries-synthesis-press-release.pdf)
+- BRAC James P Grant School of Public Health (Supply; Research body; Bangladesh): Studies heat exposure in Dhaka, including where the city's hottest neighbourhoods are, and is part of a South Asian partnership assessing heat-health action across countries. (https://resource.bracjpgsph.org/assets/front/pdf/resource/policy-brief/Policy-Brief-Tackling-Heat-Exposure-in-Dhaka.pdf)
 
 - IISER Pune (Supply; Research body; India): Leads the South Asia Scientific Research Consortium on how heat affects different populations, with Rockefeller Foundation support. (https://wmo.int/node/38332)
 
@@ -3072,7 +3074,7 @@ Every link was opened by an automated check on 17 November 2026. A listing says 
 
 - UK Met Office (Supply; Weather service; Nepal): Serves as a technical partner to Nepal’s RAIN anticipatory-action programme. (https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2022/southern-asian-heatwave-attribution-study-2022)
 
-- Aga Khan University (Supply; Research body; Place not stated in the listing): Develops heat education and locally led city heat action plans. (https://www.aku.edu/ighd/research-programmes/Pages/assessing-heat-adaptation.aspx)
+- Aga Khan University (Supply; Research body; Pakistan): Runs the Heat Emergency Awareness and Treatment project in Karachi, and develops heat education and locally led city heat action plans. (https://www.aku.edu/cete/Pages/heat.aspx)
 
 - National Building Research Organisation, Sri Lanka (Supply; Research body; Sri Lanka): Contributed expertise to a heat-stress and air-quality coordination session. (https://www.nbro.gov.lk)
 
@@ -3129,6 +3131,16 @@ Every link was opened by an automated check on 17 November 2026. A listing says 
 - Administrative Staff College of India (ASCI) (Supply; Research body; India): A partner on Hyderabad's 2017 cool roof pilot and on the Telangana Cool Roofs Policy 2023-2028. (https://www.nrdc.org/bio/prima-madan/telangana-announces-groundbreaking-cool-roof-policy)
 
 - IIIT Hyderabad (Supply; Research body; India): A partner on Hyderabad's 2017 cool roof pilot and the state cool roof policy; tests roof materials over several years. (https://www.nrdc.org/bio/anjali-jaiswal/keeping-it-cool-models-city-cool-roof-programs)
+
+- World Weather Attribution (Supply; Research body; Across the region): Runs rapid studies of how far climate change altered particular heatwaves, including pre-monsoon heat in South Asia. (https://www.worldweatherattribution.org/climate-change-exposes-hundreds-of-millions-to-longer-and-deadlier-pre-monsoon-heat-in-south-asia/)
+
+- Climate Central (Supply; Research body; India): Publishes the Climate Shift Index, a daily estimate of how much climate change made local temperatures more likely, with reports on heat in India. (https://www.climatecentral.org/report/csi-india-june-2023)
+
+- Multi-Country Multi-City (MCC) Collaborative Research Network (Supply; Network or alliance; Global): An international research network that pools data on climate, environmental stressors and health from locations in many countries, used to study how heat affects health and deaths. (https://mccstudy.lshtm.ac.uk/)
+
+- Indian Institute of Technology Delhi (urban heat vulnerability research) (Supply; Research body; India): Researchers set out a method for finding the zones of a city with the highest urban heat vulnerability, so cooling can be aimed where it is needed. (https://web.iitd.ac.in/~jay/publications/Energise23_UHIE.pdf)
+
+- Manila Observatory (Supply; Research body; Philippines): Researchers modelled Metro Manila's urban heat island and heat index during a hot spell, showing where heat built up by day and stayed high at night. (https://www.mdpi.com/2073-4433/13/10/1658/htm)
 
 ### Working on the ground
 
@@ -3509,6 +3521,8 @@ Every link was opened by an automated check on 17 November 2026. A listing says 
 - Global Environment Facility (Supply; Funder; Place not stated in the listing): Backs the Nature for Cooling Challenge through a grant. (https://www.thegef.org)
 
 - International Union for Conservation of Nature (IUCN) (Supply; Funder; India): Supports CSTEP's Ecosystem-based Adaptation Feasibility Tool (DEFT) for Bengaluru, which is to map heatwave and flood risk, through the Global EbA Fund. (https://cstep.in/projects/developing-an-ecosystem-based-adaptation-feasibility-tool-deft/)
+
+- Elrha (Platform; Funder; Pakistan): Funded the Heat Emergency Awareness and Treatment project led by Aga Khan University in Karachi. (https://www.aku.edu/cete/Pages/heat.aspx)
 
 ## Extreme heat in 22 Asian cities
 
@@ -8537,11 +8551,11 @@ Public schemes that could cushion a household through a hot season, in 6 countri
 
 https://beattheheat.asia/growing/
 
-See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 127 changes are recorded since 23 October 2026, 5 of them corrections or revised interpretations and 19 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
+See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 128 changes are recorded since 23 October 2026, 5 of them corrections or revised interpretations and 19 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
 
 ### How the work behind the commons grew
 
-Dated by the publication date of the work Common Shade draws on (1123 of 1956 works dated; 808 have no established date yet, 25 only an "online by" date; 481 links to organisations are counted apart and never dated). Common Shade began gathering this work in October 2026; the dates below are when the work was published, not when it was added.
+Dated by the publication date of the work Common Shade draws on (1123 of 1956 works dated; 808 have no established date yet, 25 only an "online by" date; 485 links to organisations are counted apart and never dated). Common Shade began gathering this work in October 2026; the dates below are when the work was published, not when it was added.
 
 - Before 2024: 471 works. Financing: 81; Institutions and plans: 64; Practical measures: 100; Experience: 23; Evidence: 203.
 
@@ -8552,6 +8566,8 @@ Dated by the publication date of the work Common Shade draws on (1123 of 1956 wo
 - 2026 so far: 246 works published (142 with a known month), 1123 in all by the end of the period. Financing: 230; Institutions and plans: 138; Practical measures: 248; Experience: 98; Evidence: 409.
 
 ### Changes, newest first
+
+- Connection documented: The heat network: research bodies added, and places corrected. Added 5 December 2026 · Organisations added and places corrected 5 December 2026. Why it matters (our reading): Research bodies that study heat in the region now appear in the heat network, among them attribution, climate-health and urban heat research groups, a regional disaster centre and a funder. Four listings now show where their work is, read from their own pages rather than from a web address. Places: South and Southeast Asia. Review: Each page opened on the source check and held every word it rests on; pages that did not open or did not hold them were left out and are listed in held.json. Next: Browse the network https://beattheheat.asia/heat-network/. What it took to add this: The question: Which research bodies working on heat in South and Southeast Asia are missing from the heat network, and are any places wrong? 15 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 11 confirmed, and 3 could not be (1 blocked automated reading, 2 did not respond). Still open: Several research bodies whose pages turned away the checker, and listings that appear twice under different names.
 
 - Question advanced: Power cuts in hot weather. Added 1 December 2026 · Question advanced 1 December 2026. Why it matters (our reading): After a typhoon cut power in hot weather in Tokyo, heat-illness ambulance transports about doubled for up to six days; a US model found a blackout during a heat wave more than doubled estimated heat deaths. Neither study is from a hot, low-water spell in South or Southeast Asia. Places: South and Southeast Asia. People: Older people. Review: Moved by studies found in their sources by the content check; the question stays open.. Next: Open questions https://beattheheat.asia/evidence-map/. Connections: The energy–water loop (from the site's records): The question sits on this cycle.
 
@@ -9261,7 +9277,7 @@ Find work, research and funding opportunities to help protect people from extrem
 
 https://beattheheat.asia/opportunities/ · feed https://beattheheat.asia/opportunities/feed.xml · data https://beattheheat.asia/opportunities/opportunities.json · coverage https://beattheheat.asia/opportunities/coverage.json
 
-Coverage: checked 204 of 367 heat network organisations in review cycle 2026-11-22 to 2026-11-28. "None found" means none in the pages reviewed, not that the organisation has no opportunities anywhere.
+Coverage: checked 1 of 374 heat network organisations in review cycle 2026-11-29 to 2026-12-05. "None found" means none in the pages reviewed, not that the organisation has no opportunities anywhere.
 
 Open (direct or related heat relevance):
 - Nexa Lighthouse: Transition to Scale funding for climate and health innovation in Asia and the Pacific, Grand Challenges Canada (Grant or funding call; Direct heat relevance). Projects implemented in eligible countries in Asia and the Pacific, listed in Appendix B of the funding opportunity.. Open; deadline: 8 December 2026, 14:00 ET. https://beattheheat.asia/opportunities/opp-gcc-nexa-lighthouse-2026/

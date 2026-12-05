@@ -5,7 +5,7 @@ updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 127 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 128 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,11 +13,38 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-127 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 7 connections documented and 19 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
+128 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 8 connections documented and 19 questions opened. Beneath them, 1,123 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
 ## Updates, newest first
+
+Connection documented · Institutions and plans
+
+### The heat network: research bodies added, and places corrected
+
+Added 5 December 2026 · Organisations added and places corrected 5 December 2026
+
+Why it matters our readingResearch bodies that study heat in the region now appear in the heat network, among them attribution, climate-health and urban heat research groups, a regional disaster centre and a funder. Four listings now show where their work is, read from their own pages rather than from a web address.
+
+- South and Southeast Asia
+
+ReviewEach page opened on the source check and held every word it rests on; pages that did not open or did not hold them were left out and are listed in held.json. 15 checked · 11 confirmed · 3 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** Which research bodies working on heat in South and Southeast Asia are missing from the heat network, and are any places wrong?
+- **The search.** 15 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 11 confirmed, and 3 could not be (1 blocked automated reading, 2 did not respond).
+
+- **What is still open.** Several research bodies whose pages turned away the checker, and listings that appear twice under different names.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-research-ecosystem/link-check.json)
+
+[Browse the network](https://beattheheat.asia/heat-network/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20heat%20network%3A%20research%20bodies%20added%2C%20and%20places%20corrected&ref=g-research-ecosystem-1#way-share)
 
 Question advanced · Evidence
 
@@ -4008,7 +4035,7 @@ Steps toward protection this year: [Bangkok opens 304 cooling centres](https://b
 - Institutions and plans138
 - Financing230
 
-Not yet dated: 808 works whose records carry no date, and 25 known only to have been online by a certain date. 481 links to organisations are counted apart and never dated. History before October 2026 is reconstructed only from these publication dates; Common Shade's own record of changes begins on 23 October 2026.
+Not yet dated: 808 works whose records carry no date, and 25 known only to have been online by a certain date. 485 links to organisations are counted apart and never dated. History before October 2026 is reconstructed only from these publication dates; Common Shade's own record of changes begins on 23 October 2026.
 
 ## What we've revised
 
