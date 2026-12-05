@@ -1,0 +1,3 @@
+# 2026-12-heat-reports
+
+Three reports the owner shared on 5 December 2026 (The Lancet's 2021 review of heat and health risks, the World Bank's 2022 report on climate investment in India's cooling sector, and the GFDRR Annual Report 2025) and every reference the first two print, staged by `research/2026-12/heat-reports/stage.js` and checked by `verify-sources.yml` (`month: 2026-12-heat-reports`). References printed without a link are linked by `tools/resolve-citations.js` only where Europe PMC or Crossref holds the same title and year. Not published from here; a line reaches the site only when the terms it rests on were found.
