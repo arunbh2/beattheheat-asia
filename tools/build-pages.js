@@ -702,27 +702,42 @@ require("./build-heat-insurance.js")({ page, write, esc, hero, V });   // /payin
 require("./build-open-data.js")({ page, write, esc, hero, V });   // /sources/open-data/: the keyless open-data feeds in data/live/
 
 // ---- the search index: pages, places, cycles, glossary terms, heatwaves and organisations ----
+// One record per address: places, paths and section hubs are added first with their own group, and the page walk skips any
+// address already present. Profile pages of a family (businesses, tools, local practices, opportunities) get their own group
+// and a lower weight than guides, so "insurance" finds the insurance guide before an insurer's profile.
+const SNIP = 140;
+const snip = d => { d = String(d || "").replace(/\s+/g, " ").trim(); if (d.length <= SNIP) return d; const cut = d.slice(0, SNIP - 1); return cut.slice(0, Math.max(cut.lastIndexOf(" "), SNIP * 0.6)).replace(/[\s,;:.\-]+$/, "") + "…"; };
+const LK_PAGES = new Set(["compare", "conditions", "coverage", "fit", "method", "for", "family"]);
+function family(u) {
+  const m = u.split("/").filter(Boolean);
+  if (m[0] === "heat-economy" && m[1] === "businesses" && m.length === 3) return ["Businesses", 1, "business company"];
+  if (m[0] === "heat-tools" && m.length === 2) return ["Tools", 1.5, "tool"];
+  if (m[0] === "opportunities" && m.length === 2) return ["Opportunities", 1, "opportunity job call"];
+  if (m[0] === "living-knowledge" && ((m.length === 2 && !LK_PAGES.has(m[1])) || (m[1] === "family" && m.length === 3))) return ["Local practices", 1.5, "practice local"];
+  return null;
+}
 function searchIndex() {
   const out = [], seen = new Set();
-  const add = (u, t, d, g, w = 0, k = "") => { if (seen.has(u + t)) return; seen.add(u + t); out.push({ u, t, d: String(d || "").slice(0, 140), g, w, k }); };
+  const add = (u, t, d, g, w = 0, k = "") => { if (seen.has(u)) return; seen.add(u); out.push({ u, t, d: snip(d), g, w, k }); };
+  NAVJ.groups.forEach(g => add(g.hub, g.h, g.intro, "Pages", 3.5));
+  D.LIVE_CITIES.forEach(c => { const p = D.CITY_PROFILES.find(x => x.id === c.id); add(`/cities/${c.id}/`, `${c.name}, ${c.country}`, p ? p.tagline : "", "Places", 3.25, "city plans cycles"); });
+  PATHS.paths.forEach(p => add(`/paths/${p.id}/`, `Path: ${p.label}`, p.card, "Paths by role", 3, "path role"));
   const walk = dir => fs.readdirSync(dir, { withFileTypes: true }).forEach(e => {
     if (e.isDirectory() && !e.name.startsWith(".") && !/^(node_modules|\.git|research|tools|data|media|images|feeds|print|docs)$/.test(e.name)) walk(path.join(dir, e.name));
     else if (e.name === "index.html") {
       const s = fs.readFileSync(path.join(dir, e.name), "utf8"), u = "/" + path.relative(ROOT, dir).split(path.sep).join("/") + (dir === ROOT ? "" : "/");
       const t = (s.match(/<title>([\s\S]*?)<\/title>/) || [, ""])[1].replace(/\s*[·|]\s*Common Shade\s*$/, "").replace(/&amp;/g, "&").trim();
       const d = (s.match(/name="description" content="([^"]*)"/) || [, ""])[1].replace(/&amp;/g, "&").replace(/&quot;/g, '"');
-      const g = NAV.groupOf(u.replace(/^\/$/, "/"));
-      add(u.replace(/\/+/g, "/"), t, d, "Pages", 3, g ? g.h : "");
+      const g = NAV.groupOf(u.replace(/^\/$/, "/")), uu = u.replace(/\/+/g, "/"), f = family(uu);
+      if (f) add(uu, t, d, f[0], f[1], f[2]); else add(uu, t, d, "Pages", 3, g ? g.h : "");
     } });
   walk(ROOT);
-  D.LIVE_CITIES.forEach(c => { const p = D.CITY_PROFILES.find(x => x.id === c.id); add(`/cities/${c.id}/`, `${c.name}, ${c.country}`, p ? p.tagline : "", "Places", 2.5, "city"); });
+  ["passive", "active", "policy_and_finance"].forEach(f => { const j = JSON.parse(fs.readFileSync(path.join(ROOT, `research/2026-10/${f}_solutions.json`), "utf8")); (j[`${f}_solutions`] || j).forEach(x => add(`/solutions/#${x.id}`, x.name, x.mechanism, "Solutions", 2, `solution cooling ${x.family || ""} ${(x.settings || []).join(" ")}`.replace(/_/g, " "))); });
   D.LOOPS.forEach(l => add(`/loops/#${l.id}`, l.name, l.summary || l.desc || "", "Vicious cycles", 2, "cycle loop"));
   D.GLOSSARY.forEach(g => add(`/glossary/#${g.id}`, g.term, g.text, "Glossary", 2, "term definition"));
   D.HEATWAVES.forEach(h => add(`/heatwaves/#${h.id}`, h.title || h.place, `${h.when || ""} ${h.place || ""}`.trim(), "Heatwaves", 1.5, "heatwave"));
   (D.HEAT_VISIBILITY ? D.HEAT_VISIBILITY.events : []).forEach(e => add(`/how-heat-became-visible/#${e.id}`, e.title, `${e.date.slice(0, 4)} ${e.place || ""}`.trim(), "How heat became visible", 1, "event"));
   D.ORGANISATIONS.forEach(o => add(`/heat-network/#org-${o.id}`, o.name, o.does || "", "Organisations", 1, "organisation"));
-  NAVJ.groups.forEach(g => add(g.hub, g.h, g.intro, "Pages", 3.5));
-  PATHS.paths.forEach(p => add(`/paths/${p.id}/`, `Path: ${p.label}`, p.card, "Paths by role", 3, "path role"));
   fs.writeFileSync(path.join(ROOT, "search-index.json"), JSON.stringify(out));
   return out.length;
 }

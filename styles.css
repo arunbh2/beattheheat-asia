@@ -13,6 +13,11 @@
    - Canvas       #FAF7F2  off-white           (the page)
    ========================================================== */
 
+/* While Anton is still loading, titles are set in a common sans scaled to Anton's narrower width (Anton runs about 72% of
+   Arial's width), so a title keeps its line breaks when Anton arrives and the page below it does not jump. Body text
+   does the same for Hanken Grotesk, which runs about 2% wider than Arial. */
+@font-face { font-family: "Anton fallback"; src: local("Arial"), local("ArialMT"), local("Roboto"), local("Roboto-Regular"), local("Liberation Sans"), local("Helvetica"); size-adjust: 72.5%; }
+@font-face { font-family: "Hanken fallback"; src: local("Arial"), local("ArialMT"), local("Roboto"), local("Roboto-Regular"), local("Liberation Sans"), local("Helvetica"); size-adjust: 102%; }
 :root {
   --ink: #16202B;
   --red: var(--ember);
@@ -28,8 +33,8 @@
   --grey-500: #5E6570;
   --grey-700: #39424D;
 
-  --font-display: "Anton", "Impact", "Arial Narrow", sans-serif;
-  --font-body: "Hanken Grotesk", "Segoe UI", Roboto, Arial, sans-serif;
+  --font-display: "Anton", "Anton fallback", "Impact", "Arial Narrow", sans-serif;
+  --font-body: "Hanken Grotesk", "Hanken fallback", "Segoe UI", Roboto, Arial, sans-serif;
   --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
   --break: #17703A;          /* what breaks a cycle: forest green, read at a glance as 'fixed' */
   --break-50: #E8F3EB; --break-deep: #0F5229;
@@ -2085,6 +2090,8 @@ html:has(> body > .ticker:not([hidden])) { --tk-h: 34px; }
 .ticker__dot { width: 8px; height: 8px; border-radius: 50%; background: #E0442B; box-shadow: 0 0 0 3px rgba(224,68,43,.25); }
 .ticker__view { flex: 1; min-width: 0; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent); mask-image: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent); }
 .ticker__track { display: flex; width: max-content; animation: ticker var(--ticker-dur, 60s) linear infinite; }
+.ticker__pause[hidden] { display: none; }
+.ticker__wait { margin: 0; padding-left: 4px; color: #C9CED6; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 /* pauses with its Pause button or keyboard focus. Not on hover: the band is where a desktop pointer rests after using the
    browser's tabs or address bar, which kept it still; and on touch screens a tap leaves :hover stuck */
 .ticker.is-paused .ticker__track, .ticker:has(:focus-visible) .ticker__track { animation-play-state: paused; }
@@ -3988,7 +3995,7 @@ html.jn-js .jn-panel[hidden],html.jn-js .jn-panel-hint[hidden]{display:none}
 /* chapter bands: each act opens with its number, its name and its question, in one quiet band; the section after it carries the act's one headline */
 .act{padding:var(--sp-7) 0 var(--sp-5);background:var(--canvas);border-top:1px solid var(--line);scroll-margin-top:72px}
 .act__in{max-width:var(--max)}   /* the same left edge as every section */
-.act__k{display:flex;align-items:center;gap:var(--sp-3);margin:0 0 var(--sp-2);font-size:var(--fs-12);font-weight:700;letter-spacing: var(--label-track);text-transform:uppercase;color:var(--tone-ink)}
+.act__k{display:flex;flex-wrap:wrap;align-items:center;gap:var(--sp-2) var(--sp-3);margin:0 0 var(--sp-2);font-size:var(--fs-12);font-weight:700;letter-spacing: var(--label-track);text-transform:uppercase;color:var(--tone-ink)}
 .act__k span{display:inline-grid;place-items:center;padding:3px 10px;border-radius:999px;background:var(--ink);color:var(--canvas);letter-spacing:.08em}
 .act__h{margin:0;font-family:var(--font-body);font-weight:700;font-size:clamp(var(--fs-22),1.1rem + .6vw,var(--fs-28));line-height: 1.15;color:var(--ink);max-width:34ch;text-wrap:balance}
 .act__p{margin:var(--sp-2) 0 0;max-width:62ch;font-size:var(--fs-16);line-height:1.55;color:var(--grey-700)}

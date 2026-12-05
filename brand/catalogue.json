@@ -199,14 +199,14 @@
  "fonts": [
   {
    "name": "Anton",
-   "stack": "\"Anton\", \"Impact\", \"Arial Narrow\", sans-serif",
+   "stack": "\"Anton\", \"Anton fallback\", \"Impact\", \"Arial Narrow\", sans-serif",
    "role": "Display: page titles, the homepage’s story headings and the name in the logo, in capitals.",
    "source": "https://fonts.google.com/specimen/Anton",
    "licence": "SIL Open Font License 1.1"
   },
   {
    "name": "Hanken Grotesk",
-   "stack": "\"Hanken Grotesk\", \"Segoe UI\", Roboto, Arial, sans-serif",
+   "stack": "\"Hanken Grotesk\", \"Hanken fallback\", \"Segoe UI\", Roboto, Arial, sans-serif",
    "role": "Body and interface: text, headings, buttons and labels.",
    "source": "https://fonts.google.com/specimen/Hanken+Grotesk",
    "licence": "SIL Open Font License 1.1"

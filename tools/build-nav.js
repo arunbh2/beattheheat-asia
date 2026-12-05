@@ -9,14 +9,15 @@ const SHARE = require("./share-text.js");
 const ROOT = path.join(__dirname, "..");
 // the live ticker: same look as the home page's, with its rules copied from styles.css so it also works on the light text pages
 const STYLES = fs.readFileSync(path.join(ROOT, "styles.css"), "utf8");
-const TICKER_CSS = ".ticker{--canvas:#FAF7F2;--orange:#F26430;--gutter:clamp(16px,3.5vw,40px);font-family:\"Hanken Grotesk\",\"Segoe UI\",Roboto,Arial,sans-serif;line-height:1.4}" +
+const TICKER_CSS = ".ticker{--canvas:#FAF7F2;--orange:#F26430;--gutter:clamp(16px,3.5vw,40px);font-family:\"Hanken Grotesk\",\"Hanken fallback\",\"Segoe UI\",Roboto,Arial,sans-serif;line-height:1.4}" +
   (STYLES.match(/\/\* live temperature ticker, above the header \*\/[\s\S]*?\.ticker__lv--2 \{[^}]*\}/) || [""])[0];
 const V = (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [, "1"])[1];
 const TICKER = `<div class="ticker" id="cs-ticker" role="region" aria-label="Live temperatures in Asian cities" hidden>
   <a class="ticker__k" href="/#heat-now"><span class="ticker__dot" aria-hidden="true"></span>Live</a>
-  <div class="ticker__view"><div class="ticker__track" id="cs-ticker-track"></div></div>
-  <button type="button" class="ticker__pause" id="cs-ticker-pause" aria-pressed="false">Pause</button>
+  <div class="ticker__view"><p class="ticker__wait" data-ticker-wait>Reading live temperatures…</p><div class="ticker__track" id="cs-ticker-track"></div></div>
+  <button type="button" class="ticker__pause" id="cs-ticker-pause" aria-pressed="false" hidden>Pause</button>
 </div>
+<script>/* the ticker holds its line from the first paint when the page can fetch readings, so nothing below it moves when they arrive */if(window.fetch&&window.Promise)document.getElementById("cs-ticker").hidden=false</script>
 `;
 const NOSCRIPT = `<noscript><style>.csn__gb,.csn__tools{display:none!important}.csn__gl{display:inline-flex;align-items:center;height:40px;padding:0 14px;font-weight:700}@media (max-width:960px){.csn__main{display:block!important;flex:1 0 100%;height:auto}.csn__groups{flex-wrap:wrap;height:auto}.csn__groups>li{height:auto}}</style></noscript>`;
 const UPDATED = new Date().toLocaleDateString("en-GB", { month: "long", year: "numeric" });
@@ -130,7 +131,7 @@ const later = srcs => `<script>addEventListener("load",function(){setTimeout(fun
 function applyHome() {
   const file = path.join(ROOT, "index.html");
   // keep the header's place: the old header the first time, the marker of our own header after that
-  let html = fs.readFileSync(file, "utf8").replace(/<!--csn--><header class="csn"[\s\S]*?<\/header><!--\/csn-->/, "<!--csn-header-->")
+  let html = fs.readFileSync(file, "utf8").replace(/<!--csn--><header class="csn"[\s\S]*?<\/header>(?:<script>[\s\S]*?<\/script>)?<!--\/csn-->/, "<!--csn-header-->")
     ;
   const share = SHARE.resolve("/", html); SHARED.push(share);
   html = SHARE.stripSocial(html.replace(/<!--csn-->[\s\S]*?<!--\/csn-->\n?/g, ""));

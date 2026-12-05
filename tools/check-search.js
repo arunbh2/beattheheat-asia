@@ -1,0 +1,50 @@
+#!/usr/bin/env node
+// Common Shade: site search (search-index.json, written by searchIndex() in tools/build-pages.js, and the search dialog in
+// tools/site-nav.js). Runs the ranking code exactly as shipped (read from the built homepage) against the real index and
+// checks: one record per address, no hidden folders, each family in its own group, word-boundary snippets, the guide or
+// place a reader means ranked first for known queries, a typo still finding results, and the dialog's accessibility wiring.
+"use strict";
+const fs = require("fs"), path = require("path"), vm = require("vm");
+const ROOT = path.join(__dirname, ".."), read = p => fs.readFileSync(path.join(ROOT, p), "utf8");
+let fails = 0; const ok = (c, m) => { console.log(`  ${c ? "ok  " : "FAIL"} ${m}`); if (!c) fails++; };
+
+const idx = JSON.parse(read("search-index.json"));
+const count = {}; idx.forEach(x => { count[x.u] = (count[x.u] || 0) + 1; });
+const dupes = Object.keys(count).filter(u => count[u] > 1);
+ok(!dupes.length, `one record per address (${idx.length} records${dupes.length ? `; twice: ${dupes.slice(0, 5).join(", ")}` : ""}) - fix in searchIndex() in tools/build-pages.js`);
+const hidden = idx.filter(x => /(^|\/)\.|node_modules|worktrees/.test(x.u.split("#")[0]));
+ok(!hidden.length, `no hidden folders, worktrees or node_modules in the index${hidden.length ? `: ${hidden[0].u}` : ""}`);
+const wrongGroup = idx.filter(x => (/^\/heat-economy\/businesses\/[^/]+\/$/.test(x.u) && x.g !== "Businesses") || (/^\/cities\/[^/]+\/$/.test(x.u) && x.g !== "Places"));
+ok(!wrongGroup.length, `business profiles sit under Businesses and city pages under Places${wrongGroup.length ? `: ${wrongGroup[0].u} is ${wrongGroup[0].g}` : ""}`);
+ok(idx.some(x => x.g === "Solutions" && /^\/solutions\/#/.test(x.u)), "solutions are searchable, each linking to its card");
+const cut = idx.filter(x => x.d.length > 140 || (x.d.endsWith("…") && /\w…$/.test(x.d) && x.d.length < 60));
+ok(!cut.length, `snippets keep to 140 characters and end on a whole word with an ellipsis${cut.length ? `: ${cut[0].u}` : ""}`);
+
+// the ranking code as shipped
+const html = read("index.html");
+const a = html.indexOf("var norm=function"), b = html.indexOf("function run(){");
+ok(a > -1 && b > a, "the search ranking code is on the built page");
+const ctx = {}; vm.createContext(ctx);
+vm.runInContext(html.slice(a, b) + ";this.norm=norm;this.score=score;this.near=near;", ctx);
+const search = q => {
+  const w = ctx.norm(q).split(/\s+/).filter(Boolean), hay = x => ctx.norm(x.t + " " + x.d + " " + (x.k || ""));
+  let hits = ctx.score(w, idx.filter(x => { const h = hay(x); return w.every(v => h.includes(v)); }));
+  if (!hits.length) hits = ctx.score(w, idx.filter(x => { const h = hay(x); return w.every(v => h.includes(v) || ctx.near(v, h)); }));
+  return hits.map(h => h[1]);
+};
+const first = (q, u) => { const r = search(q); ok(r.length && r[0].u === u, `"${q}" ranks ${u} first${r.length && r[0].u !== u ? ` (got ${r[0].u})` : ""}`); };
+first("insurance", "/paying-when-heat-strikes/insurance/");
+first("Ahmedabad", "/cities/ahmedabad/");
+first("disability", "/heat-and-disability/");
+const typo = search("insurnce");
+ok(typo.length > 0 && typo[0].u.startsWith("/paying-when-heat-strikes/"), `a typo ("insurnce") still finds the insurance guide${typo.length ? "" : " (no results)"}`);
+ok(search("zzqx").length === 0, "nonsense finds nothing (typo tolerance stays narrow)");
+const roofs = search("cool roofs").slice(0, 3);
+ok(roofs.every(x => x.g !== "Businesses"), `"cool roofs" leads with guidance, not company profiles (${roofs.map(x => x.g).join(", ")})`);
+
+// the dialog's accessibility wiring
+const nav = read("tools/site-nav.js");
+ok(/id="csn-q"[^>]*role="combobox"[^>]*aria-controls="csn-res"/.test(nav) && /aria-activedescendant/.test(nav) && /role="option" id="csn-o/.test(nav), "search input is a combobox that names the selected result to screen readers (aria-activedescendant)");
+ok(/id="csn-chips"/.test(nav) && /<button type="button">Ahmedabad<\/button>/.test(nav), "starter queries show when the box is empty");
+console.log(fails ? `\n${fails} check(s) failed` : "\nsearch: all checks passed");
+process.exit(fails ? 1 : 0);

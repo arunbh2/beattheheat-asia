@@ -4,6 +4,8 @@
 // local server: python3 -m http.server 8765, then
 //   node tools/check-contrast.js [--base http://localhost:8765] [--list]
 // Fails, naming page, element and ratio, on any text below AA. The map's drawn labels, hidden text and print are out of scope.
+// The pop-ups (the invitation and the exit card) are set to rest, as in check-targets.js: they fade in at a moment the
+// check cannot predict and would be measured half-drawn.
 "use strict";
 const fs = require("fs"), path = require("path");
 const { chromium } = require("playwright");
@@ -15,7 +17,7 @@ const ratio = (x, y) => { const p = lum(x), q = lum(y); return (Math.max(p, q) +
 const unopened = [];   // pages that did not load: a stopped server must fail the check, never pass it with nothing measured
 (async () => {
   const b = await chromium.launch(), c = await b.newContext({ viewport: { width: 390, height: 844 }, reducedMotion: "reduce" });
-  await c.addInitScript(() => { try { sessionStorage.setItem("cs-invite-seen", "1"); } catch (e) {} });
+  await c.addInitScript(() => { try { sessionStorage.setItem("cs-invite-seen", "1"); sessionStorage.setItem("cs-exit-rest", "1"); } catch (e) {} });
   const p = await c.newPage(), fails = []; let measured = 0, sampled = 0;
   for (const u of urls) {
     try { await p.goto(BASE + u, { waitUntil: "load", timeout: 30000 }); await p.waitForTimeout(150); } catch (e) { unopened.push(u); continue; }
@@ -46,14 +48,15 @@ const unopened = [];   // pages that did not load: a stopped server must fail th
       if (!bg) {   // gradient or image: hide the text, screenshot its box, take the most common colour
         try {
           const el = p.locator(`[data-cc-id="${e.id}"]`);
-          await p.evaluate(() => { if (!document.getElementById("cc-hide")) { const st = document.createElement("style"); st.id = "cc-hide"; st.textContent = "[data-cc-sampling]::before,[data-cc-sampling]::after,[data-cc-sampling] *{visibility:hidden!important}"; document.head.appendChild(st); } });
-          await el.evaluate(n => { n.dataset.ccColor = n.style.color; n.style.color = "transparent"; n.dataset.ccSampling = "1"; });
-          const buf = await el.screenshot({ timeout: 3000 }); await el.evaluate(n => { n.style.color = n.dataset.ccColor; delete n.dataset.ccSampling; });
+          await p.evaluate(() => { if (!document.getElementById("cc-hide")) { const st = document.createElement("style"); st.id = "cc-hide"; st.textContent = "[data-cc-sampling]::before,[data-cc-sampling]::after,[data-cc-sampling] *{visibility:hidden!important}html[data-cc-over] .ticker,html[data-cc-over] .csn,html[data-cc-over] .journey-bar{visibility:hidden!important}"; document.head.appendChild(st); } });
+          await el.evaluate(n => { n.dataset.ccColor = n.style.color; n.style.color = "transparent"; n.dataset.ccSampling = "1"; if (!n.closest(".ticker,.csn")) document.documentElement.dataset.ccOver = "1"; });   // the sticky ticker and header are hidden too, or a label scrolled under them is measured against them
+          await el.scrollIntoViewIfNeeded({ timeout: 3000 }); await p.waitForTimeout(120);   // let sections that draw as they come into view settle, or the box moves under the screenshot
+          const buf = await el.screenshot({ timeout: 3000 }); await el.evaluate(n => { n.style.color = n.dataset.ccColor; delete n.dataset.ccSampling; delete document.documentElement.dataset.ccOver; });
           bg = await p.evaluate(async b64 => { const img = new Image(); img.src = "data:image/png;base64," + b64; await img.decode(); const cv = document.createElement("canvas"); cv.width = img.width; cv.height = img.height;
             const x = cv.getContext("2d"); x.drawImage(img, 0, 0); const d = x.getImageData(0, 0, cv.width, cv.height).data, m = {}; let best = null, bn = 0;
             for (let i = 0; i < d.length; i += 16) { const k = (d[i] >> 3) + "," + (d[i + 1] >> 3) + "," + (d[i + 2] >> 3); m[k] = (m[k] || 0) + 1; if (m[k] > bn) { bn = m[k]; best = [d[i], d[i + 1], d[i + 2]]; } } return best; }, buf.toString("base64"));
           sampled++;
-        } catch (err) { continue; }
+        } catch (err) { await p.evaluate(() => { delete document.documentElement.dataset.ccOver; }).catch(() => {}); continue; }
       }
       if (!bg) continue;
       const f = [0, 1, 2].map(i => e.fc[i] * e.fc[3] + bg[i] * (1 - e.fc[3])), cr = ratio(f, bg); measured++;

@@ -95,7 +95,7 @@ function header(pathname, title) {
       <button type="button" class="csn__burger" aria-expanded="false" aria-controls="csn-sheet"><span class="csn__bars" aria-hidden="true"><i></i><i></i><i></i></span>Menu</button>
     </div>
   </div>
-  ${c.length > 1 ? `<nav class="csn__crumbs" aria-label="You are here"><ol>${c.map(([u, t], i) => i === c.length - 1 ? `<li aria-current="page">${esc(t)}</li>` : `<li><a href="${u}">${esc(t)}</a></li>`).join("")}</ol></nav>` : ""}
+  ${c.length > 1 ? `<nav class="csn__crumbs" aria-label="You are here"><ol>${c.map(([u, t], i) => i === c.length - 1 ? `<li aria-current="page">${esc(t)}</li>` : `<li><a href="${u}">${esc(t)}</a></li>`).join("")}</ol></nav><script>${NOTE_JS}</script>` : ""}
   <div class="csn__pathbar" data-csn-pathbar hidden></div>
   <div class="csn__sheet" id="csn-sheet" role="region" aria-label="Menu" hidden>
     <div class="csn__sheet-tools"><a class="csn__btn csn__btn--wide csn__btn--signals" href="/signals/">${SIGI} Signals: which way heat policy is moving</a><a class="csn__btn csn__btn--wide csn__btn--map" href="/#explore">${MAPI} Open the map</a><button type="button" class="csn__btn csn__btn--wide" data-csn-search>${LENS} Search the site</button><button type="button" class="csn__btn csn__btn--wide csn__btn--warm" data-csn-paths>Start here: choose a path by role</button></div>
@@ -105,9 +105,9 @@ function header(pathname, title) {
       <li>${more(g, cur, "csn__more--sheet")}</li>
       <li><a class="csn__hub" href="${g.hub}">Everything in ${esc(g.h)} <span aria-hidden="true">→</span></a></li></ul></details>`).join("\n    ")}
   </div>
-  <dialog class="csn-d" id="csn-search-d" aria-label="Search the site"><form method="dialog" class="csn-d__bar"><label class="csn-vh" for="csn-q">Search the site</label>${LENS}<input id="csn-q" type="search" placeholder="Search: a city, a term, a solution, a funder…" autocomplete="off"><button class="csn-d__x" aria-label="Close search">Esc</button></form><p class="csn-d__hint" id="csn-hint">Pages, places, cycles and the glossary. Use ↑ ↓ and Enter.</p><ul class="csn-d__res" id="csn-res" role="listbox" aria-label="Results"></ul></dialog>
+  <dialog class="csn-d" id="csn-search-d" aria-label="Search the site"><form method="dialog" class="csn-d__bar"><label class="csn-vh" for="csn-q">Search the site</label>${LENS}<input id="csn-q" type="search" role="combobox" aria-controls="csn-res" aria-expanded="false" aria-autocomplete="list" placeholder="Search: a city, a term, a solution, a funder…" autocomplete="off"><button class="csn-d__x" aria-label="Close search">Esc</button></form><p class="csn-d__hint" id="csn-hint">Guides, places, cycles, the glossary, tools, local practices and businesses. Use ↑ ↓ and Enter.</p><div class="csn-d__chips" id="csn-chips"><span>Try</span><button type="button">Ahmedabad</button><button type="button">Insurance</button><button type="button">Cool roofs</button><button type="button">Disability</button><button type="button">Signals</button></div><ul class="csn-d__res" id="csn-res" role="listbox" aria-label="Results"></ul></dialog>
   <dialog class="csn-d csn-d--paths" id="csn-paths-d" aria-labelledby="csn-paths-h" aria-label="Start here: choose a path"><form method="dialog"><button class="csn-d__x csn-d__x--top" aria-label="Close">Close</button></form><div id="csn-paths-body"></div></dialog>
-</header>`;
+</header>${c.length > 1 ? "" : `<script>${NOTE_JS}</script>`}`;
 }
 
 // the full card on a page that is a stop on a path, shown only to readers on that path
@@ -132,6 +132,14 @@ function pathCards(pathname) {
 const BRIEFS_DIR = path.join(__dirname, "..", "data", "site", "briefs");
 const BRIEF = fs.existsSync(BRIEFS_DIR) ? (fs.readdirSync(BRIEFS_DIR).filter(f => /^\d{4}-\d{2}\.json$/.test(f) && JSON.parse(fs.readFileSync(path.join(BRIEFS_DIR, f), "utf8")).status !== "draft").sort().pop() || "").replace(".json", "") : "";
 const BRIEF_LABEL = BRIEF ? new Date(BRIEF + "-01T00:00:00Z").toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" }) : "";
+// the "updated since your last visit" and State of the field notes, decided while the page is still being read in (just
+// after the crumbs, or after the header where a page has none), so the notice is in place before anything below it is
+// drawn and the page never jumps down when it appears. The menu script at the end of the page wires its buttons.
+const NOTE_JS = `(function(){try{var h=location.pathname,v=JSON.parse(localStorage.getItem("cs-visits")||"{}")||{},l=v[h],c=document.body.getAttribute("data-changed")||"",n=[],b=${JSON.stringify(BRIEF)},r;
+if(l&&c&&c>l)n.push('<span>Updated since your last visit</span><a href="/whats-new/">See what changed this month</a>');
+try{r=sessionStorage.getItem("cs-brief-rest")}catch(e){}
+if(b&&!r&&h!=="/whats-new/")n.push('<span>New: the ${BRIEF_LABEL} State of the field</span><a href="/whats-new/" data-csn-briefread>Read it</a><button type="button" data-csn-dismiss>Not now</button>');
+if(!n.length)return;var d=document.createElement("div");d.className="csn-new";d.setAttribute("role","status");d.innerHTML=n.join(" ");var s=document.currentScript;s.parentNode.insertBefore(d,s)}catch(e){}})()`;
 // one next step after any page: the next page in its menu group, or the group's hub
 function nextOf(pathname) {
   const g = groupOf(pathname); if (!g) return ["/paths/", "Find a short path for your role"];
@@ -172,14 +180,15 @@ function footer(pathname, title, updated) {
 }
 
 const CSS = `html:has(.csn){scroll-padding-top:calc(var(--csn-h,64px) + var(--tk-h,0px) + 16px)}
-.csn,.csf,.csn-d,.csp{--ink:#16202B;--ink2:#39424D;--grey:#5E6570;--canvas:#FAF7F2;--sand:#F2E7D9;--line:#E6DFD4;--orange:#F26430;--ember:#B8401A;--green:#17703A;font-family:"Hanken Grotesk","Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);line-height:1.4}
+.csn,.csf,.csn-d,.csp{--ink:#16202B;--ink2:#39424D;--grey:#5E6570;--canvas:#FAF7F2;--sand:#F2E7D9;--line:#E6DFD4;--orange:#F26430;--ember:#B8401A;--green:#17703A;font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);line-height:1.4}
+.csn[tabindex="-1"]:focus{outline:none}
 .csn{position:sticky;top:var(--tk-h,0px);z-index:60;margin:0!important;padding:0!important;max-width:none!important;display:block!important;background:rgba(250,247,242,.96);border-bottom:1px solid var(--line);-webkit-backdrop-filter:saturate(1.2) blur(10px);backdrop-filter:saturate(1.2) blur(10px)}
 .csn a,.csf a,.csn-d a,.csp a{color:var(--ink);margin:0}
 :where(.csn,.csn-d,.csf,.csp) button{font:inherit;color:inherit;cursor:pointer}
 .csn__in{max-width:1280px;margin:0 auto;padding:0 clamp(16px,3vw,32px);min-height:64px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;transition:min-height .2s ease}
 .csn--slim .csn__in{min-height:56px}
 .csn--wrap .csn__in{padding-top:8px;padding-bottom:8px}
-.csn__home{display:inline-flex;align-items:center;gap:10px;min-height:44px;flex-shrink:0;font-family:Anton,Impact,"Arial Narrow",sans-serif;font-size:1.18rem;letter-spacing:.06em;text-decoration:none;white-space:nowrap;margin-right:clamp(8px,2vw,28px)!important}
+.csn__home{display:inline-flex;align-items:center;gap:10px;min-height:44px;flex-shrink:0;font-family:Anton,"Anton fallback",Impact,"Arial Narrow",sans-serif;font-size:1.18rem;letter-spacing:.06em;text-decoration:none;white-space:nowrap;margin-right:clamp(8px,2vw,28px)!important}
 .csn__mark{width:30px;height:23px;color:var(--ink);flex:none}
 .csn__main{flex:1;min-width:0;height:100%}
 .csn__groups{list-style:none;margin:0;padding:0;display:flex;align-items:center;gap:2px;height:100%}
@@ -223,7 +232,7 @@ const CSS = `html:has(.csn){scroll-padding-top:calc(var(--csn-h,64px) + var(--tk
 .csn__lead{display:flex;flex-direction:column;gap:10px;padding:24px;border-radius:18px;background:var(--ink);color:var(--canvas)!important;text-decoration:none;min-height:200px;position:relative;overflow:hidden}
 .csn__lead::before{content:"";position:absolute;right:-40px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(242,100,48,.35),transparent 70%)}
 .csn__lead .csn__k{color:#F6A27C}
-.csn__lead b{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;font-size:1.7rem;letter-spacing:.02em;line-height:1.05;text-transform:uppercase}
+.csn__lead b{font-family:Anton,"Anton fallback",Impact,"Arial Narrow",sans-serif;font-weight:400;font-size:1.7rem;letter-spacing:.02em;line-height:1.05;text-transform:uppercase}
 .csn__lead span{color:rgba(250,247,242,.85);font-size:.95rem}
 .csn__go{margin-top:auto;color:#F6A27C!important;font-weight:700}
 .csn__lead:hover .csn__go{text-decoration:underline}
@@ -252,7 +261,7 @@ const CSS = `html:has(.csn){scroll-padding-top:calc(var(--csn-h,64px) + var(--tk
 .csn__sheet:not([hidden]){animation:csn-in .2s ease-out}
 .csn__sheet-tools{display:grid;gap:10px;margin-bottom:14px}
 .csn__acc{border-bottom:1px solid var(--line)}
-.csn__acc summary{list-style:none;display:flex;align-items:center;justify-content:space-between;min-height:58px;font-family:Anton,Impact,"Arial Narrow",sans-serif;font-size:1.35rem;letter-spacing:.03em;text-transform:uppercase;cursor:pointer}
+.csn__acc summary{list-style:none;display:flex;align-items:center;justify-content:space-between;min-height:58px;font-family:Anton,"Anton fallback",Impact,"Arial Narrow",sans-serif;font-size:1.35rem;letter-spacing:.03em;text-transform:uppercase;cursor:pointer}
 .csn__acc summary::-webkit-details-marker{display:none}
 .csn__acc[open] summary .csn__chev{transform:rotate(180deg)}
 .csn__acc ul{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:2px}
@@ -272,6 +281,7 @@ const CSS = `html:has(.csn){scroll-padding-top:calc(var(--csn-h,64px) + var(--tk
 .csn-d__bar:focus-within{box-shadow:inset 0 -2px 0 var(--orange)}
 .csn-d__x{border:1px solid var(--line);background:var(--canvas);border-radius:8px;padding:5px 9px;font-size:.78rem!important;font-weight:700;color:var(--grey)}
 .csn-d__hint{margin:0;padding:10px 20px;font-size:.82rem;color:var(--grey)}
+.csn-d__chips{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:0 20px 12px}.csn-d__chips[hidden]{display:none}.csn-d__chips span{font-size:.75rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--grey)}.csn-d__chips button{min-height:32px;padding:4px 12px;border:1px solid var(--line,#ddd);border-radius:999px;background:#fff;color:inherit;font:inherit;font-size:.85rem;cursor:pointer}.csn-d__chips button:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
 .csn-d__res{list-style:none;margin:0;padding:0 10px 14px;overflow-y:auto}
 .csn-d__res li[role=presentation]{padding:12px 10px 4px;font-size:.68rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--ember)}
 .csn-d__res a{display:flex;flex-direction:column;gap:2px;padding:10px 12px;border-radius:10px;text-decoration:none}
@@ -280,7 +290,7 @@ const CSS = `html:has(.csn){scroll-padding-top:calc(var(--csn-h,64px) + var(--tk
 .csn-d--paths{width:min(880px,calc(100vw - 32px))}
 .csn-d--paths form{position:absolute;right:16px;top:16px;margin:0}
 #csn-paths-body{padding:28px clamp(18px,4vw,36px) 30px;overflow-y:auto}
-.csn-d__h{margin:0 0 6px;font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;font-size:2rem;letter-spacing:.02em;text-transform:uppercase;line-height:1.05}
+.csn-d__h{margin:0 0 6px;font-family:Anton,"Anton fallback",Impact,"Arial Narrow",sans-serif;font-weight:400;font-size:2rem;letter-spacing:.02em;text-transform:uppercase;line-height:1.05}
 .csn-d__p{margin:0 0 20px;color:var(--ink2);max-width:60ch}
 .csn-d__cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
 .csn-d__card{display:flex;flex-direction:column;gap:6px;text-align:left;padding:16px 18px;border:1.5px solid var(--line);border-radius:16px;background:#fff}
@@ -295,7 +305,7 @@ const CSS = `html:has(.csn){scroll-padding-top:calc(var(--csn-h,64px) + var(--tk
 .csp{margin:12px auto 16px;max-width:1240px;padding:14px 20px;border-radius:18px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--orange);box-shadow:0 18px 40px -30px rgba(22,32,43,.4)}
 .csp p{margin:0 0 8px!important}
 .csp__k{font-size:.72rem!important;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--ember)}
-.csp__q{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-size:1.2rem!important;line-height:1.15;text-transform:uppercase;letter-spacing:.02em}
+.csp__q{font-family:Anton,"Anton fallback",Impact,"Arial Narrow",sans-serif;font-size:1.2rem!important;line-height:1.15;text-transform:uppercase;letter-spacing:.02em}
 .csp__why{color:var(--ink2);max-width:70ch}
 .csp__read a,.csp__do a{font-weight:700;text-decoration-line:underline;text-decoration-thickness:2px;text-decoration-color:var(--orange);text-underline-offset:3px}
 .csp__next{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:8px 0 0!important;padding-top:10px;border-top:1px solid var(--line)}
@@ -311,7 +321,7 @@ const CSS = `html:has(.csn){scroll-padding-top:calc(var(--csn-h,64px) + var(--tk
 .csf ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 .csf__in{max-width:1280px;margin:0 auto;padding:36px clamp(16px,3vw,32px) 32px}
 .csf__top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;padding-bottom:20px;margin-bottom:22px;border-bottom:1px solid rgba(250,247,242,.18);font-size:.9rem;color:#C9C2B6}
-.csf__home{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-size:1.25rem;letter-spacing:.06em}
+.csf__home{font-family:Anton,"Anton fallback",Impact,"Arial Narrow",sans-serif;font-size:1.25rem;letter-spacing:.06em}
 .csf__up{margin-left:auto;font-weight:700}
 .csf__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:24px 32px}
 .csf li{font-size:.9rem}.csf a[aria-current]{font-weight:800;text-decoration-line:underline;text-decoration-thickness:2px;text-decoration-color:var(--orange)}
@@ -346,30 +356,30 @@ html{-webkit-tap-highlight-color:transparent}button,[role=button],summary,label{
 @media (pointer:coarse){input:not([type=checkbox]):not([type=radio]):not([type=range]),select,textarea{font-size:16px!important}}
 @media (prefers-reduced-motion:reduce){.csn__panel,.csn__sheet,.csn-d[open]{animation:none}.csn__in,.csn__chev{transition:none}}
 /* the calm ending, the "changed since" note, the one-minute check, a composite person, where this happens */
-.cse{padding:clamp(40px,7vw,80px) clamp(16px,4vw,32px);background:linear-gradient(180deg,rgba(250,247,242,0),#F3EEE7 40%);text-align:center;font-family:"Hanken Grotesk","Segoe UI",Roboto,Arial,sans-serif;color:#16202B}
+.cse{padding:clamp(40px,7vw,80px) clamp(16px,4vw,32px);background:linear-gradient(180deg,rgba(250,247,242,0),#F3EEE7 40%);text-align:center;font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif;color:#16202B}
 .cse__in{max-width:640px;margin:0 auto}.cse__mark{width:96px;height:32px;color:#16202B;margin:0 auto 10px;display:block}
 .cse__k{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#3F4650;margin:14px 0 4px}
-.cse__t{font-family:Anton,Impact,"Arial Narrow",sans-serif;text-transform:uppercase;font-size:clamp(1.3rem,1rem + 1.4vw,1.9rem);line-height:1.1;margin:0 0 6px}
+.cse__t{font-family:Anton,"Anton fallback",Impact,"Arial Narrow",sans-serif;text-transform:uppercase;font-size:clamp(1.3rem,1rem + 1.4vw,1.9rem);line-height:1.1;margin:0 0 6px}
 .cse__q{margin:0 auto;font-family:Newsreader,Georgia,serif;font-size:clamp(1.05rem,.95rem + .5vw,1.3rem);line-height:1.5;color:#39424D;max-width:56ch}
 .cse__acts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 18px;margin:22px 0 6px;align-items:center}
 .cs-sh{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 16px;font:inherit;font-weight:700;font-size:.875rem;line-height:1.2;cursor:pointer;border-radius:999px;border:1px solid currentColor;background:transparent;color:inherit;-webkit-tap-highlight-color:transparent;touch-action:manipulation}.cs-sh[hidden]{display:none}.cs-sh svg{width:18px;height:18px;flex:none}.cs-sh:focus-visible{outline:3px solid #F26430;outline-offset:2px}
 .cs-sh--end{font-size:1rem;background:#16202B;color:#FAF7F2;border-color:#16202B;min-height:44px}
 @media (hover:hover) and (pointer:fine){.cs-sh--top:hover{background:rgba(127,127,127,.12)}.cs-sh--end:hover{background:#2A3644}}
-.cs-sh-top{margin:12px 0 14px!important;padding:0!important;max-width:none!important;font-family:"Hanken Grotesk","Segoe UI",Roboto,Arial,sans-serif;font-size:1rem;line-height:1.4}.cs-sh-top:has(.cs-sh[hidden]){display:none}
+.cs-sh-top{margin:12px 0 14px!important;padding:0!important;max-width:none!important;font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif;font-size:1rem;line-height:1.4}.cs-sh-top:has(.cs-sh[hidden]){display:none}
 nav.tools .cs-sh{background:#fff;color:#16202B;border:2px solid #16202B}
 .cs-sh-off{display:block;flex:1 0 100%;margin-top:6px;font-size:.875rem}
-.cs-sh-home{display:flex;justify-content:center;padding:32px 16px;background:#FAF7F2;color:#16202B;font-family:"Hanken Grotesk","Segoe UI",Roboto,Arial,sans-serif}
+.cs-sh-home{display:flex;justify-content:center;padding:32px 16px;background:#FAF7F2;color:#16202B;font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif}
 .cse__next{font-weight:700;color:#16202B;text-decoration-line:underline;text-decoration-thickness:2px;text-decoration-color:#F26430;text-underline-offset:4px}
 .cse__rest{font-size:.88rem;color:#5E6570;margin:12px 0 0}
-.csn-new{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;max-width:1240px;margin:8px auto 0;padding:0 clamp(16px,3.5vw,40px);font-family:"Hanken Grotesk","Segoe UI",Roboto,Arial,sans-serif;font-size:.86rem}
+.csn-new{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;max-width:1240px;margin:8px auto 0;padding:0 clamp(16px,3.5vw,40px);font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif;font-size:.86rem}
 .csn-new span{display:inline-flex;align-items:center;gap:6px;background:#E8F3EC;color:#174d34;border-radius:999px;padding:4px 12px;font-weight:600}
 .csn-new span::before{content:"";width:7px;height:7px;border-radius:50%;background:#1f6f4a}
 .csn-new a{color:#16202B;text-underline-offset:3px;text-decoration-color:#F26430}
 .csn-new button{font:inherit;font-size:.8rem;background:none;border:0;color:#7A6F63;cursor:pointer;text-decoration:underline}
 .csn__canopy{transform-box:fill-box;transform-origin:center;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
-.cs-tip{position:fixed;z-index:80;pointer-events:none;background:#16202B;color:#FAF7F2;font:600 .8rem/1.3 "Hanken Grotesk","Segoe UI",Roboto,Arial,sans-serif;padding:6px 10px;border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,.18);opacity:0;transform:translateY(4px);transition:opacity .15s,transform .15s}
+.cs-tip{position:fixed;z-index:80;pointer-events:none;background:#16202B;color:#FAF7F2;font:600 .8rem/1.3 "Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif;padding:6px 10px;border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,.18);opacity:0;transform:translateY(4px);transition:opacity .15s,transform .15s}
 .cs-tip.is-on{opacity:1;transform:none}.cs-tip small{display:block;font-weight:400;color:#C9CED6;font-size:.7rem}
-.cs-check{margin:28px 0;padding:18px 20px;border-radius:14px;background:#fff;border:1px solid #E6DFD4;font-family:"Hanken Grotesk","Segoe UI",Roboto,Arial,sans-serif}
+.cs-check{margin:28px 0;padding:18px 20px;border-radius:14px;background:#fff;border:1px solid #E6DFD4;font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif}
 .cs-check__q{font-weight:700;margin:0 0 10px}.cs-check__acts{display:flex;flex-wrap:wrap;gap:8px}
 .cs-check button{font:inherit;font-weight:600;cursor:pointer;border-radius:999px;padding:7px 16px;border:1.5px solid #16202B;background:#fff;color:#16202B}
 .cs-check button.is-main{background:#16202B;color:#FAF7F2}
@@ -444,6 +454,11 @@ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){ask
 if(window.ResizeObserver){new ResizeObserver(function(){if(IN.clientWidth!==lastW)ask()}).observe(IN)}else addEventListener("resize",function(){ask()});
 if(ST&&window.MutationObserver)new MutationObserver(function(){ask(true)}).observe(ST,{childList:true,subtree:true,characterData:true});
 })();
+/* back to top: #top is the sticky header, which the browser counts as already on screen, so the link would not move.
+   Scroll to the very top instead, and put keyboard focus on the header so the next Tab continues from there */
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href="#top"]');if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();
+ var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;try{scrollTo({top:0,behavior:rm?"auto":"smooth"})}catch(x){scrollTo(0,0)}
+ if(!H.hasAttribute("tabindex"))H.setAttribute("tabindex","-1");try{H.focus({preventScroll:true})}catch(x){H.focus()}});
 /* slimmer header once the reader scrolls */
 var slim=function(){H.classList.toggle("csn--slim",scrollY>40)};addEventListener("scroll",slim,{passive:true});slim();
 /* menu panels: one open at a time; Escape, a click outside or leaving the panel closes it */
@@ -477,18 +492,25 @@ if(sheet)sheet.addEventListener("click",function(e){if(e.target.closest("a"))she
 if(sheet)sheet.addEventListener("keydown",function(e){if(e.key!=="Tab"||e.shiftKey)return;var f=[].filter.call(sheet.querySelectorAll("a[href],button,summary"),function(x){var d=x.closest("details:not([open])");return x.offsetParent&&(!d||x.parentNode===d)});if(f.length&&document.activeElement===f[f.length-1]){e.preventDefault();bur.focus()}});
 /* search: the index loads the first time it is opened */
 var sd=$("#csn-search-d"),q=$("#csn-q"),res=$("#csn-res"),idx=null,sel=-1;
-function openSearch(fast){if(!sd||!sd.showModal)return location.href="/sources/";sheetSet(false);close(false,true);sd.classList.toggle("csn-d--instant",fast===true);sd.showModal();q.value="";q.focus();res.innerHTML="";sel=-1;
+function openSearch(fast){if(!sd||!sd.showModal)return location.href="/sources/";sheetSet(false);close(false,true);sd.classList.toggle("csn-d--instant",fast===true);sd.showModal();q.value="";q.focus();res.innerHTML="";sel=-1;q.removeAttribute("aria-activedescendant");q.setAttribute("aria-expanded","false");if(chips)chips.hidden=false;
  if(!idx)fetch("/search-index.json").then(function(r){return r.json()}).then(function(j){idx=j;run()}).catch(function(){$("#csn-hint").textContent="Search could not load. Try the menu."})}
 $$("[data-csn-search]").forEach(function(b){b.addEventListener("click",function(){openSearch(false)})});
 document.addEventListener("keydown",function(e){var t=e.target;if(e.key==="/"&&!e.metaKey&&!e.ctrlKey&&!(t.isContentEditable||/INPUT|TEXTAREA|SELECT/.test(t.tagName))){e.preventDefault();openSearch(true)}});
 var norm=function(s){return s.toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g,"")};
-function run(){if(!idx)return;var w=norm(q.value).split(/\\s+/).filter(Boolean);sel=-1;if(!w.length){res.innerHTML="";return}
- var hits=idx.filter(function(x){var h=norm(x.t+" "+x.d+" "+(x.k||""));return w.every(function(v){return h.indexOf(v)>-1})})
-  .map(function(x){var s=0,t=norm(x.t);w.forEach(function(v){if(t.indexOf(v)===0)s+=3;else if(t.indexOf(v)>-1)s+=2});return[s+(x.w||0),x]}).sort(function(a,b){return b[0]-a[0]}).slice(0,24);
- var groups={},order=[];hits.forEach(function(h){var x=h[1];if(!groups[x.g]){groups[x.g]=[];order.push(x.g)}if(groups[x.g].length<8)groups[x.g].push(x)});
- res.innerHTML=hits.length?order.map(function(g){return'<li role="presentation">'+esc(g)+'</li>'+groups[g].map(function(x){return'<li><a role="option" aria-selected="false" href="'+esc(x.u)+'"><b>'+esc(x.t)+'</b><small>'+esc(x.d)+'</small></a></li>'}).join("")}).join(""):'<li role="presentation">Nothing found. Try fewer words, or a place name.</li>'}
+function lev(a,b,m){if(Math.abs(a.length-b.length)>m)return m+1;var p=[],i,j;for(j=0;j<=b.length;j++)p[j]=j;for(i=1;i<=a.length;i++){var c=[i],lo=i;for(j=1;j<=b.length;j++){c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));if(c[j]<lo)lo=c[j]}if(lo>m)return m+1;p=c}return p[b.length]}
+function near(v,h){var m=v.length>=8?2:v.length>=5?1:0;if(!m)return false;var t=h.split(/[^a-z0-9]+/);for(var i=0;i<t.length;i++)if(t[i].length>=v.length-m&&lev(v,t[i],m)<=m)return true;return false}
+function depth(u){return u.split("#")[0].split("/").filter(Boolean).length+(u.indexOf("#")>-1?1:0)}
+function score(w,list){return list.map(function(x){var s=0,t=norm(x.t),k=norm(x.k||"");w.forEach(function(v){if(t.indexOf(v)===0)s+=3;else if(t.indexOf(v)>-1)s+=2;else if(k.indexOf(v)>-1||near(v,t))s+=1});return[(1+s)*(x.w||1),x]}).sort(function(a,b){return b[0]-a[0]||depth(a[1].u)-depth(b[1].u)}).slice(0,24)}
+function run(){if(!idx)return;var w=norm(q.value).split(/\\s+/).filter(Boolean);sel=-1;q.removeAttribute("aria-activedescendant");if(chips)chips.hidden=!!w.length;if(!w.length){res.innerHTML="";q.setAttribute("aria-expanded","false");return}
+ var hay=function(x){return norm(x.t+" "+x.d+" "+(x.k||""))},close=false;
+ var hits=score(w,idx.filter(function(x){var h=hay(x);return w.every(function(v){return h.indexOf(v)>-1})}));
+ if(!hits.length){hits=score(w,idx.filter(function(x){var h=hay(x);return w.every(function(v){return h.indexOf(v)>-1||near(v,h)})}));close=hits.length>0}
+ var groups={},order=[],n=0;hits.forEach(function(h){var x=h[1];if(!groups[x.g]){groups[x.g]=[];order.push(x.g)}if(groups[x.g].length<8)groups[x.g].push(x)});
+ res.innerHTML=hits.length?(close?'<li role="presentation" class="csn-d__close">Close spellings</li>':'')+order.map(function(g){return'<li role="presentation">'+esc(g)+'</li>'+groups[g].map(function(x){return'<li><a role="option" id="csn-o'+(n++)+'" aria-selected="false" href="'+esc(x.u)+'"><b>'+esc(x.t)+'</b><small>'+esc(x.d)+'</small></a></li>'}).join("")}).join(""):'<li role="presentation">Nothing found. Try fewer words, or a place name.</li>';
+ q.setAttribute("aria-expanded",String(hits.length>0))}
+var chips=$("#csn-chips");if(chips)$$("button",chips).forEach(function(c){c.addEventListener("click",function(){q.value=c.textContent;run();q.focus()})});
 if(q){q.addEventListener("input",run);q.addEventListener("keydown",function(e){if(e.key==="Escape"){e.preventDefault();sd.close();return}var a=$$("a",res);if(!a.length)return;
- if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();sel=(sel+(e.key==="ArrowDown"?1:a.length-1))%a.length;a.forEach(function(x,i){x.setAttribute("aria-selected",String(i===sel))});a[sel].scrollIntoView({block:"nearest"})}
+ if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();sel=(sel+(e.key==="ArrowDown"?1:a.length-1))%a.length;a.forEach(function(x,i){x.setAttribute("aria-selected",String(i===sel))});q.setAttribute("aria-activedescendant",a[sel].id);a[sel].scrollIntoView({block:"nearest"})}
  else if(e.key==="Enter"){e.preventDefault();location.href=(a[sel]||a[0]).href}})}
 /* paths by role */
 var pd=$("#csn-paths-d"),body=$("#csn-paths-body"),here=location.pathname;
@@ -516,16 +538,12 @@ function load(k,d){try{var v=JSON.parse(localStorage.getItem(k)||"null");return 
 function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 var today=new Date().toISOString().slice(0,10);
 /* changed since your last visit, and a new monthly brief */
-(function(){var visits=load("cs-visits",{}),last=visits[here],changed=document.body.getAttribute("data-changed")||"",notes=[];
- if(last&&changed&&changed>last)notes.push('<span>Updated since your last visit</span><a href="/whats-new/">See what changed this month</a>');
- var brief=${JSON.stringify(BRIEF)};
+(function(){var visits=load("cs-visits",{}),brief=${JSON.stringify(BRIEF)};
  /* the monthly brief: on every page of every visit (site owner's choice), resting for the rest of a visit once answered */
- var briefRest;try{briefRest=sessionStorage.getItem("cs-brief-rest")}catch(e){}
- if(brief&&!briefRest&&here!=="/whats-new/")notes.push('<span>New: the ${BRIEF_LABEL} State of the field</span><a href="/whats-new/" data-csn-briefread>Read it</a><button type="button" data-csn-dismiss>Not now</button>');
  if(here==="/whats-new/"&&brief)save("cs-brief-seen",brief);
  visits[here]=today;save("cs-visits",visits);
- if(!notes.length)return;var bar=document.createElement("div");bar.className="csn-new";bar.setAttribute("role","status");bar.innerHTML=notes.join(" ");
- var crumbs=$(".csn__crumbs")||H;crumbs.parentNode.insertBefore(bar,crumbs.nextSibling);
+ /* the notice itself is put in place while the page is read in (NOTE_JS), so it never pushes the page down; here it is only wired */
+ var bar=$(".csn-new");if(!bar)return;
  function rest(){save("cs-brief-seen",brief);try{sessionStorage.setItem("cs-brief-rest","1")}catch(e){}}
  var d=$("[data-csn-dismiss]",bar);if(d)d.addEventListener("click",function(){rest();bar.remove()});var r=$("[data-csn-briefread]",bar);if(r)r.addEventListener("click",rest)})();
 /* the canopy in the logo widens a little with each stop of a path you walk */

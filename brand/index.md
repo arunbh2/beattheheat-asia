@@ -1,7 +1,7 @@
 ---
 title: "Brand & Media"
 url: https://beattheheat.asia/brand/
-updated: 2026-11-30
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
@@ -108,8 +108,8 @@ Read from the site’s own style sheet, so these values are the ones in use. The
 
 ### Fonts
 
-- COMMON SHADE**Anton**Display: page titles, the homepage’s story headings and the name in the logo, in capitals.Stack: "Anton", "Impact", "Arial Narrow", sans-serif [Anton on Google Fonts](https://fonts.google.com/specimen/Anton)
-- Shade held up together**Hanken Grotesk**Body and interface: text, headings, buttons and labels.Stack: "Hanken Grotesk", "Segoe UI", Roboto, Arial, sans-serif [Hanken Grotesk on Google Fonts](https://fonts.google.com/specimen/Hanken+Grotesk)
+- COMMON SHADE**Anton**Display: page titles, the homepage’s story headings and the name in the logo, in capitals.Stack: "Anton", "Anton fallback", "Impact", "Arial Narrow", sans-serif [Anton on Google Fonts](https://fonts.google.com/specimen/Anton)
+- Shade held up together**Hanken Grotesk**Body and interface: text, headings, buttons and labels.Stack: "Hanken Grotesk", "Hanken fallback", "Segoe UI", Roboto, Arial, sans-serif [Hanken Grotesk on Google Fonts](https://fonts.google.com/specimen/Hanken+Grotesk)
 - Shade held up together**Newsreader**Editorial: ledes and quotes, not headings.Stack: "Newsreader", Georgia, "Times New Roman", serif [Newsreader on Google Fonts](https://fonts.google.com/specimen/Newsreader)
 
 All three are free under the [SIL Open Font License 1.1](https://openfontlicense.org/). Get them from Google Fonts; they are not included in the pack.
