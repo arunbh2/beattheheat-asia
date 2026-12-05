@@ -138,14 +138,14 @@ Why it matters our readingCity officials and ministries can see what the reports
 
 - South and Southeast Asia
 
-ReviewBoth reports and the studies they cite were opened and their terms checked; a line shows only when every term it rests on was found. 39 checked · 29 confirmed · 10 not confirmed, each recorded.
+ReviewBoth reports and the studies they cite were opened and their terms checked; a line shows only when every term it rests on was found. 39 checked · 32 confirmed · 7 not confirmed, each recorded.
 
 What it took to add this
 
 - **The question.** What would a city commissioner or a finance ministry take from these reports, and where could they start on Common Shade?
 - **The search.** 39 sources were gathered for checking.
 
-- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 29 confirmed, and 10 could not be (6 blocked automated reading, 1 did not respond, 3 did not show the expected text).
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 32 confirmed, and 7 could not be (3 blocked automated reading, 1 did not respond, 3 did not show the expected text).
 
 - **What is still open.** The cited studies whose pages could not be read automatically, held back until they can be checked.
 

@@ -1,7 +1,7 @@
 ---
 title: "A Livable Future, read for action"
 url: https://beattheheat.asia/a-livable-future/
-updated: 2026-10-01
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
@@ -238,6 +238,13 @@ Heat is largely missing from the records they act on: deaths filed under other c
 - Health surveillance that makes the toll visible: daily deaths rising above a city's usual level during a heatwave are the most direct signal.
 - A yearly cycle: prepare before each season, protect the most exposed during heatwaves, review after it ends.
 
+### Regulators
+
+Most of the region's mid-century cities are not yet built, so standards adopted now set how hot buildings and equipment run for decades.
+
+- Passive design in building codes: reflective roofs, cross-ventilation and limits on solar heat gain, enforced through permits.
+- Minimum energy performance standards and star labels for air conditioners, fans, air coolers and refrigerators, tightened over time; India's standards-and-labelling programme is the regional model the report names.
+
 ### Firms and financiers
 
 The report describes heat as one of the largest investment opportunities in the developing world.
@@ -267,6 +274,8 @@ Studies and data the two reports cite, each opened and checked before it is list
 - [Greatly enhanced risk to humans as a consequence of empirically determined lower moist heat stress tolerance](https://doi.org/10.1073/pnas.2305427120) Proceedings of the National Academy of Sciences, 2023 · Lower limits of human heat tolerance
 - [An adaptability limit to climate change due to heat stress](https://doi.org/10.1073/pnas.0913352107) Proceedings of the National Academy of Sciences, 2010 · A physical limit to adapting to heat
 - [Extreme heat exposure in the first 1,000 days: implications for childhood stunting in Bangladesh](https://doi.org/10.1016/j.puhe.2025.02.002) Public Health, 2025 · Heat in the first 1,000 days and childhood stunting in Bangladesh
+- [Heat stress and adverse pregnancy outcome: prospective cohort study](https://doi.org/10.1111/1471-0528.17680) BJOG, 2024 · Heat stress in pregnancy (India)
+- [Association between heat and air pollution exposure in pregnancy and preterm birth in low- and middle-income countries](https://doi.org/10.1136/bmjpo-2025-003428) BMJ Paediatrics Open, 2025 · Heat, air pollution and preterm birth
 - [Impact of ambient heat exposure on pregnancy outcomes in low- and middle-income countries](https://doi.org/10.1177/17455057241291271) Women's Health, 2024 · Heat and pregnancy outcomes in low- and middle-income countries
 - [Effects of heat exposure on the thermoregulatory responses of young children](https://doi.org/10.1016/j.jtherbio.2023.103507) Journal of Thermal Biology, 2023 · How young children's bodies respond to heat
 - [The 2025 report of the Lancet Countdown on health and climate change](https://doi.org/10.1016/S0140-6736(25)01919-1) The Lancet, 2025 · The Lancet Countdown, 2025
@@ -284,6 +293,7 @@ Studies and data the two reports cite, each opened and checked before it is list
 - [Evidence of the impacts of climate extremes on power system outages in India](https://egusphere.copernicus.org/preprints/2024/egusphere-2024-3176/) EGUsphere (preprint), 2024 · Climate extremes and power outages in India (preprint)
 - [Strengthening health systems preparedness for heat related illnesses (HRI) in India](https://ncdc.mohfw.gov.in/uploads/pdf/heat9.pdf) National Centre for Disease Control, India, 2023 · India's health-system preparedness for heat-related illness
 - [National Guideline on Heat-Related Illness (Bangladesh)](https://heathealth.info/resources/national-guideline-on-heat-related-illness-bangladesh/) Ministry of Health and Family Welfare, Bangladesh (via the Global Heat Health Information Network), 2024 · Bangladesh's national guideline on heat-related illness
+- [Extreme heat compounds vulnerabilities in low income neighbourhoods](https://india.mongabay.com/2024/06/extreme-heat-compounds-vulnerabilities-in-low-income-neighbourhoods-delhi-ncr/) Mongabay India, 2024 · Heat in low-income neighbourhoods of Delhi NCR (news)
 
 ## Limits
 
