@@ -1,7 +1,7 @@
 ---
 title: "XDI (Cross Dependency Initiative): heat warnings and data"
 url: https://beattheheat.asia/heat-economy/businesses/xdi/
-updated: 2026-11-30
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 

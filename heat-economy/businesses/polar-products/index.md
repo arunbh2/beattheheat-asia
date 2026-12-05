@@ -1,7 +1,7 @@
 ---
 title: "Polar Products - body cooling: cooling for workers"
 url: https://beattheheat.asia/heat-economy/businesses/polar-products/
-updated: 2026-10-01
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 

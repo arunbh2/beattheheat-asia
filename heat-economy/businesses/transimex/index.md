@@ -1,7 +1,7 @@
 ---
 title: "Transimex - cold storage: cold storage for food and medicine"
 url: https://beattheheat.asia/heat-economy/businesses/transimex/
-updated: 2026-10-01
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 

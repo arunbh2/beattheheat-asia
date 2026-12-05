@@ -1,7 +1,7 @@
 ---
 title: "Pidilite Industries - Dr. Fixit Roofseal: cool roofs"
 url: https://beattheheat.asia/heat-economy/businesses/pidilite/
-updated: 2026-11-30
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 

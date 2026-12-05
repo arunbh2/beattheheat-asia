@@ -1,7 +1,7 @@
 ---
 title: "Funding and support for protection from heat"
 url: https://beattheheat.asia/heat-economy/money/
-updated: 2026-12-01
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
@@ -22,8 +22,8 @@ The funding landscape and how each programme can be reached, open calls and care
 
 Who funds work relevant to extreme heat in South and Southeast Asia, through which programmes, and how each can be reached. A funder is not an open call: most of these programmes are not accepting applications today, and several are reached only through an accredited entity, a government nomination, a consortium or an invitation.
 
-[Open calls and tenders4 verified open now, with the archive of earlier rounds](https://beattheheat.asia/heat-economy/money/opportunities/)
-[Careers18 listings, 10 verified open](https://beattheheat.asia/heat-economy/money/careers/)
+[Open calls and tenders4 verified open now, with the archive of earlier rounds](https://beattheheat.asia/opportunities/?view=funding)
+[Careers18 listings, 10 verified open](https://beattheheat.asia/opportunities/?view=jobs)
 [What needs funding?Where this dataset has verified support, and where it has little](#needs)
 
 Each programme shows its access route, who can receive money, what kind of money it is, and how its remit connects to heat. The connection is labelled by how direct it is.
@@ -112,7 +112,7 @@ Pilots and demonstrations, Policy and institutional capacity
 
 #### Calls and rounds
 
-- [IKI Medium Grants 2026](https://beattheheat.asia/heat-economy/money/opportunities/#opp-iki-medium-2026) · Closed
+- [IKI Medium Grants 2026](https://beattheheat.asia/opportunities/opp-iki-medium-2026/) · Closed
 
 Health and equity reach
 
@@ -392,7 +392,7 @@ Research and evidence
 
 #### Calls and rounds
 
-- [Horizon Europe: integrating climate-related exposures into the human exposome (HORIZON-HLTH-2027-01-ENVHLTH-02)](https://beattheheat.asia/heat-economy/money/opportunities/#opp-he-envhlth-02-2027) · Upcoming
+- [Horizon Europe: integrating climate-related exposures into the human exposome (HORIZON-HLTH-2027-01-ENVHLTH-02)](https://beattheheat.asia/opportunities/opp-he-envhlth-02-2027/) · Upcoming
 
 Health and equity reach
 
@@ -508,7 +508,7 @@ Scaling and replication, Pilots and demonstrations
 
 #### Calls and rounds
 
-- [Nexa Lighthouse: Transition to Scale funding for climate and health innovation in Asia and the Pacific](https://beattheheat.asia/heat-economy/money/opportunities/#opp-gcc-nexa-lighthouse-2026) · Open
+- [Nexa Lighthouse: Transition to Scale funding for climate and health innovation in Asia and the Pacific](https://beattheheat.asia/opportunities/opp-gcc-nexa-lighthouse-2026/) · Open
 
 Health and equity reach
 
@@ -913,7 +913,7 @@ Pilots and demonstrations, Scaling and replication
 
 #### Calls and rounds
 
-- [GRP Innovation Challenge 2026](https://beattheheat.asia/heat-economy/money/opportunities/#opp-grp-2026) · Closed
+- [GRP Innovation Challenge 2026](https://beattheheat.asia/opportunities/opp-grp-2026/) · Closed
 
 Health and equity reach
 
@@ -969,7 +969,7 @@ Pilots and demonstrations
 
 #### Calls and rounds
 
-- [UNICEF Venture Fund: funding frontier climate tech for children's health](https://beattheheat.asia/heat-economy/money/opportunities/#opp-unicef-climate-health-2026) · Closed
+- [UNICEF Venture Fund: funding frontier climate tech for children's health](https://beattheheat.asia/opportunities/opp-unicef-climate-health-2026/) · Closed
 
 Health and equity reach
 
@@ -1137,7 +1137,7 @@ Community organising and participation, Pilots and demonstrations
 
 #### Calls and rounds
 
-- [IKI Small Grants: eighth call](https://beattheheat.asia/heat-economy/money/opportunities/#opp-iki-small-2026) · Open
+- [IKI Small Grants: eighth call](https://beattheheat.asia/opportunities/opp-iki-small-2026/) · Open
 
 Health and equity reach
 
@@ -1305,7 +1305,7 @@ Policy and institutional capacity
 
 #### Calls and rounds
 
-- [GCF Readiness support: proposals accepted at any time, recommended by 31 March 2027](https://beattheheat.asia/heat-economy/money/opportunities/#opp-gcf-readiness-2027) · Rolling
+- [GCF Readiness support: proposals accepted at any time, recommended by 31 March 2027](https://beattheheat.asia/opportunities/opp-gcf-readiness-2027/) · Rolling
 
 Health and equity reach
 
@@ -1361,7 +1361,7 @@ Pilots and demonstrations
 
 #### Calls and rounds
 
-- [Global EbA Fund: small-size grants, eighth call](https://beattheheat.asia/heat-economy/money/opportunities/#opp-global-eba-small-2026) · Closed
+- [Global EbA Fund: small-size grants, eighth call](https://beattheheat.asia/opportunities/opp-global-eba-small-2026/) · Closed
 
 Health and equity reach
 
@@ -1473,7 +1473,7 @@ Policy and institutional capacity, Pilots and demonstrations
 
 #### Calls and rounds
 
-- [Beat the Heat in Cities: expression of interest for countries and cities](https://beattheheat.asia/heat-economy/money/opportunities/#opp-cool-bth-eoi) · Status unknown
+- [Beat the Heat in Cities: expression of interest for countries and cities](https://beattheheat.asia/opportunities/opp-cool-bth-eoi/) · Status unknown
 
 #### On Signals
 

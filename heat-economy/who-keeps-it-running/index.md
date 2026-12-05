@@ -1,7 +1,7 @@
 ---
 title: "Who keeps it running"
 url: https://beattheheat.asia/heat-economy/who-keeps-it-running/
-updated: 2026-11-29
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 

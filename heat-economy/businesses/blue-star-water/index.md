@@ -1,7 +1,7 @@
 ---
 title: "Blue Star - water coolers: drinking water in the heat"
 url: https://beattheheat.asia/heat-economy/businesses/blue-star-water/
-updated: 2026-10-01
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 

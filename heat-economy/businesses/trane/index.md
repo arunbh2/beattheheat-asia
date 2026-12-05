@@ -1,7 +1,7 @@
 ---
 title: "Trane - India commercial HVAC: efficient air conditioning"
 url: https://beattheheat.asia/heat-economy/businesses/trane/
-updated: 2026-11-30
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 

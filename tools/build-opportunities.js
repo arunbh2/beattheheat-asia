@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 // Common Shade: /opportunities/ ("Heat Opportunities"), one hub for jobs, individual consultancies, fellowships, research
-// posts, grants, research calls, tenders and challenges. It reads the same records as /heat-economy/money/careers/ and
-// /heat-economy/money/opportunities/ (data/funding/careers.json and opportunities.json, through tools/funding-model.js,
+// posts, grants, research calls, tenders and challenges. It reads the funding records
+// (data/funding/careers.json and opportunities.json, through tools/funding-model.js,
 // which publishes a record only when its core facts passed the source check), so there is one canonical record per listing.
+// The older open calls and careers pages hand over to its views (tools/moved.js), so no listing appears twice.
 // It writes:
 //   - /opportunities/                 the hub: views, filters (state in the address), cards with every listing, the coverage note
 //   - /opportunities/<id>/            one page per listing, with share and print, and JobPosting data only where it fits
@@ -14,6 +15,7 @@
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia";
 const M = require("./funding-model.js"), H = require("../opportunities/hub-core.js"), T = require("./opportunities-text.js");
+const FT = require("./funding-text.js");   // the reading notes the older open calls and careers pages carried
 const C = require("../heat-economy/funding-core.js");
 const today = () => new Date().toISOString().slice(0, 10);
 const escH = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -154,7 +156,10 @@ module.exports = function buildOpportunities({ page, write, V }) {
     <section class="cty-s" id="read" aria-labelledby="read-h"><h2 id="read-h">How to read these</h2>
       <ul class="he-list"><li><b>${escH(H.REL.direct)}.</b> ${escH(H.REL_NOTE.direct)}</li><li><b>${escH(H.REL.related)}.</b> ${escH(H.REL_NOTE.related)}</li><li><b>${escH(H.REL.network)}.</b> ${escH(H.REL_NOTE.network)} ${escH(T.networkNote)}</li></ul>
       <ul class="he-list">${T.rules.map(r => `<li>${escH(r)}</li>`).join("")}</ul>
-      <p class="he-note">${escH(T.apply)} ${escH(T.trust)} <a href="/corrections/">Corrections</a>. Also on Common Shade: <a href="/heat-economy/money/">the funding landscape</a> · <a href="/heat-economy/money/opportunities/">open calls and tenders</a> · <a href="/heat-economy/money/careers/">careers</a> · <a href="/heat-network/">the heat network</a>.</p></section>
+      <h3 class="he-shelf">What kind of thing it is</h3>
+      <ul class="he-list">${[...FT.OPP.distinctions.slice(0, 4), FT.CAR.rules[2]].map(r => `<li>${escH(r)}</li>`).join("")}</ul>
+      <p class="he-note">Every record as a spreadsheet: <a href="/heat-economy/data/funding-opportunities.csv" download>calls and tenders (CSV)</a> · <a href="/heat-economy/data/careers.csv" download>jobs, consultancies and fellowships (CSV)</a>.</p>
+      <p class="he-note">${escH(T.apply)} ${escH(T.trust)} <a href="/corrections/">Corrections</a>. Also on Common Shade: <a href="/heat-economy/money/">the funding landscape</a> · <a href="/heat-network/">the heat network</a>.</p></section>
   </div>${data}`;
   write("opportunities", page("opportunities", T.title, `${T.lede} ${main.length} open with direct or related heat relevance, each checked against its official listing.`, body, css));
   // the full coverage table on its own page, so the hub stays light

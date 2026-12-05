@@ -1,7 +1,7 @@
 ---
 title: "Nielsen-Kellerman - Kestrel heat instruments: heat sensors"
 url: https://beattheheat.asia/heat-economy/businesses/kestrel/
-updated: 2026-11-30
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 

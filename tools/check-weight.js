@@ -28,7 +28,7 @@ const pages = [];
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     if (e.name.startsWith(".") || e.name === "node_modules" || e.name === "research" || e.name === "tools") continue;
     const p = path.join(dir, e.name);
-    if (e.isDirectory()) walk(p); else if (e.name === "index.html") pages.push(p);
+    if (e.isDirectory()) walk(p); else if (e.name === "index.html" && !require("./moved.js").isMoved(path.relative(ROOT, p))) pages.push(p);
   }
 })(ROOT);
 

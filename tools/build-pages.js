@@ -721,10 +721,14 @@ function searchIndex() {
   const add = (u, t, d, g, w = 0, k = "") => { if (seen.has(u)) return; seen.add(u); out.push({ u, t, d: snip(d), g, w, k }); };
   NAVJ.groups.forEach(g => add(g.hub, g.h, g.intro, "Pages", 3.5));
   D.LIVE_CITIES.forEach(c => { const p = D.CITY_PROFILES.find(x => x.id === c.id); add(`/cities/${c.id}/`, `${c.name}, ${c.country}`, p ? p.tagline : "", "Places", 3.25, "city plans cycles"); });
+  // the one place for jobs, consultancies, fellowships, grants, calls and tenders: a reader's everyday words find it first
+  { const f = path.join(ROOT, "opportunities", "index.html"), s = fs.existsSync(f) ? fs.readFileSync(f, "utf8") : "";
+    if (s) add("/opportunities/", "Heat Opportunities", (s.match(/name="description" content="([^"]*)"/) || [, ""])[1].replace(/&amp;/g, "&").replace(/&quot;/g, '"'), "Pages", 3.5,
+      "jobs careers vacancies consultancies fellowships internships phd studentships grants funding calls tenders rfp procurement"); }
   PATHS.paths.forEach(p => add(`/paths/${p.id}/`, `Path: ${p.label}`, p.card, "Paths by role", 3, "path role"));
   const walk = dir => fs.readdirSync(dir, { withFileTypes: true }).forEach(e => {
     if (e.isDirectory() && !e.name.startsWith(".") && !/^(node_modules|\.git|research|tools|data|media|images|feeds|print|docs)$/.test(e.name)) walk(path.join(dir, e.name));
-    else if (e.name === "index.html") {
+    else if (e.name === "index.html" && !require("./moved.js").isMoved(path.relative(ROOT, dir))) {
       const s = fs.readFileSync(path.join(dir, e.name), "utf8"), u = "/" + path.relative(ROOT, dir).split(path.sep).join("/") + (dir === ROOT ? "" : "/");
       const t = (s.match(/<title>([\s\S]*?)<\/title>/) || [, ""])[1].replace(/\s*[·|]\s*Common Shade\s*$/, "").replace(/&amp;/g, "&").trim();
       const d = (s.match(/name="description" content="([^"]*)"/) || [, ""])[1].replace(/&amp;/g, "&").replace(/&quot;/g, '"');

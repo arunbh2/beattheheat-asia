@@ -63,7 +63,8 @@
       '<p class="ch-note">' + esc(W.noLevel) + ' ' + esc(W.not) + ' Official warnings: ' + ext(C.warn.url, C.warn.label) + '.</p>' +
       '<p class="ch-src">Updated ' + new Date(d.at).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }) + ' your time. ' + C.credit + '</p>';
   }
-  if (navigator.onLine === false) { say("You appear to be offline, so today’s readings cannot load."); return; }
+  // always try: navigator.onLine can read false on a working connection (some phones, WebViews and VPNs), so it only
+  // chooses the words once a request has actually failed
   box.innerHTML = '<p class="ch-msg" aria-busy="true">Loading today’s readings…</p>';
-  load().then(render, function () { say("Live data could not be loaded just now."); });
+  load().then(render, function () { say(navigator.onLine === false ? "You appear to be offline, so today’s readings cannot load." : "Live data could not be loaded just now."); });
 })();

@@ -1,7 +1,7 @@
 ---
 title: "Berger Paints India - Roof Kool & Seal: cool roofs"
 url: https://beattheheat.asia/heat-economy/businesses/berger/
-updated: 2026-11-30
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 

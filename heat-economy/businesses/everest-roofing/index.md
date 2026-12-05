@@ -1,7 +1,7 @@
 ---
 title: "Everest Industries - cool roofing: cool roofs"
 url: https://beattheheat.asia/heat-economy/businesses/everest-roofing/
-updated: 2026-10-01
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 

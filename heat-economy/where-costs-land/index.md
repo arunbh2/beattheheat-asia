@@ -1,7 +1,7 @@
 ---
 title: "Where heat's costs land"
 url: https://beattheheat.asia/heat-economy/where-costs-land/
-updated: 2026-11-30
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 

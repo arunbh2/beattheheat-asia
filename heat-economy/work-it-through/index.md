@@ -1,7 +1,7 @@
 ---
 title: "Work it through"
 url: https://beattheheat.asia/heat-economy/work-it-through/
-updated: 2026-11-29
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 

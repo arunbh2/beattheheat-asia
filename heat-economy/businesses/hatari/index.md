@@ -1,7 +1,7 @@
 ---
 title: "Hatari: efficient fans"
 url: https://beattheheat.asia/heat-economy/businesses/hatari/
-updated: 2026-10-01
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 

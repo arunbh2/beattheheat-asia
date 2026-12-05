@@ -62,7 +62,7 @@ imgs.length ? no(`${imgs.length} home-page image(s) have no alt attribute`) : ok
   if (html.length) probs.push(`${html.length} link(s) to HTML pages rather than their Markdown copies, e.g. ${html[0]} (llmsTidy in build-agent-files.js rewrites them when the twin exists)`);
   if (gone.length) probs.push(`${gone.length} link(s) to files that do not exist, e.g. ${gone[0]}`);
   probs.length ? probs.slice(0, 8).forEach(p => no(`llms.txt: ${p}`)) : ok(`llms.txt follows the llms.txt format: ${heads.length} sections, ${links.length} links, Markdown copies, Optional last`);
-  const noDesc = ["index.html", "the-web/index.html", "heat-economy/money/careers/index.html", "for-ai/index.html"].filter(f => has(f) && !/<link rel="describedby"[^>]*href="\/llms\.txt"/.test(read(f)));
+  const noDesc = ["index.html", "the-web/index.html", "opportunities/index.html", "for-ai/index.html"].filter(f => has(f) && !/<link rel="describedby"[^>]*href="\/llms\.txt"/.test(read(f)));
   noDesc.length ? no(`pages without rel="describedby" to /llms.txt: ${noDesc.join(", ")}. Run node tools/build-static.js.`) : ok('pages name /llms.txt with rel="describedby"');
 }
 console.log(bad ? `agent files check: ${bad} failing` : "agent files check passed");

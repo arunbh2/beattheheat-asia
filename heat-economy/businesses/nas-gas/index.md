@@ -1,7 +1,7 @@
 ---
 title: "Nas Gas - air and water coolers: evaporative coolers"
 url: https://beattheheat.asia/heat-economy/businesses/nas-gas/
-updated: 2026-10-01
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 

@@ -50,7 +50,7 @@ const list = [];
   for (const e of fs.readdirSync(path.join(ROOT, d), { withFileTypes: true })) {
     const r = d ? d + "/" + e.name : e.name;
     if (e.isDirectory()) { if (!/^\.|^(node_modules|research|tools|docs|images|media|feeds|data)$/.test(e.name) || d) { if (!/^\./.test(e.name) && e.name !== "node_modules") walk(r); } }
-    else if (e.name === "index.html") list.push(r);
+    else if (e.name === "index.html" && !require("./moved.js").isMoved(r)) list.push(r);   // hand-overs to moved pages carry no share panel
   }
 })("");
 const sitemap = fs.existsSync(path.join(ROOT, "sitemap.xml")) ? read("sitemap.xml") : "";

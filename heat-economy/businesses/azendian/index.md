@@ -1,7 +1,7 @@
 ---
 title: "Azendian Solutions: power for cooling"
 url: https://beattheheat.asia/heat-economy/businesses/azendian/
-updated: 2026-11-30
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
