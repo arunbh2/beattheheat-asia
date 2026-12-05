@@ -6,7 +6,10 @@
    "insurance": true,
    "payout": true,
    "COP31": true,
-   "locations": true
+   "locations": true,
+   "heat-linked insurance pilot for small businesses across five Indian locations": true,
+   "payouts triggered in May": true,
+   "Insurance cannot replace these measures": true
   },
   "https://aidmi.org/call-for-quotations-cool-roof-coating-at-shelter-home-akola-maharashtra/": {
    "cool roof": true,
@@ -21,7 +24,9 @@
    "Gujarati": true,
    "Hindi": true,
    "Marathi": true,
-   "Punjabi": true
+   "Punjabi": true,
+   "translated into local languages": true,
+   "Heatwave Guidelines for Schools": true
   },
   "https://aidmi.org/small-heat-resilience-measures-big-impact-in-small-towns-and-on-small-businesses-in-india/": {
    "small towns": true,
@@ -52,7 +57,10 @@
    "street vendors": true,
    "intentional": true,
    "incidental": true,
-   "Finance Commission": true
+   "Finance Commission": true,
+   "a heat-intentional measure and a heat-incidental one": true,
+   "most HAPs lean heavily on the latter": true,
+   "NRDC India": true
   },
   "https://aidmi.org/indo-afro-lessons-on-extreme-heat-health-and-livelihood-actions/": {
    "Africa": true,
@@ -83,7 +91,8 @@
    "heatwaves": true,
    "nearly 90%": true,
    "Gujarat": true,
-   "Maharashtra": true
+   "Maharashtra": true,
+   "crop losses": true
   },
   "https://aidmi.org/key-resources-on-extreme-heat-cooling/": {
    "extreme heat": true,
