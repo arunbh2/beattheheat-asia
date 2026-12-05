@@ -355,10 +355,12 @@
   "archive": "",
   "title": "Redirecting",
   "found": {
-   "health costs associated with suboptimal ambient": false
+   "health costs associated with suboptimal ambient": true
   },
-  "around": [],
-  "opening": "Redirecting"
+  "around": [
+   "Redirecting Degrees and dollars - Health costs associated with suboptimal ambient temperature exposure. Liu Y, Saha S, Hoppe BO, Convertino M. The Science of the total environment 2019 2019-04-29 2019-04-29 Suboptimal ambient temperature exposure significantly affects public health. Previous studies have primarily focused on risk assessment, with few examining the health outcomes from an economic perspective. To inform environmental health policies, we estimated the economic costs of health outcomes associated with suboptimal temperature in the Minneapolis/St. Paul Twin Cities Metropolitan Area. We used a distributed lag nonlinear model to estimate attributable fractions/cases for mortality, emergency department visits, and emergency hospitalizations at various suboptimal temperature levels. The analyses were stratified by age group (i.e., youth (0-19 years), adult (20-64 years), and senior (65+ years)). We considered bo"
+  ],
+  "opening": "Redirecting Degrees and dollars - Health costs associated with suboptimal ambient temperature exposure. Liu Y, Saha S, Hoppe BO, Convertino M. The Science of the total environment 2019 2019-04-29 2019-04-29 Suboptimal ambient temperature exposure significantly affects public health. Previous studies have primarily focused on risk assessment, with few examining the health outcomes from an economic perspective. To inform environmental health policies, we estimated the economic costs of health outcomes associated with suboptimal temperature in the Minneapolis/St. Paul Twin Cities Metropolitan Area. We used a distributed lag nonlinear model to estimate attributable fractions/cases for mortality, emergency department visits, and emergency hospitalizations at various suboptimal temperature levels. The analyses were stratified by age group (i.e., youth (0-19 years), adult (20-64 years), and senior (65+ years)). We considered both direct medical costs and loss of productivity during economic cost assessment. Results show that youth have a large number of temperature-related emergency department visits, while seniors have large numbers of temperature-related mortality and emergency hospitalizations. Exposures to extremely low and high temperatures lead to $2.70 billion [95% empirical confidence interval (eCI): $1.91 billion, $3.48 billion] (costs are all based on 2016 USD value) economic costs annually. Moderately and extremely low and high temperature leads to $9.40 billion [eCI: $6."
  },
  "hr-lan-10": {
   "url": "https://doi.org/10.3390/ijerph16030432",
@@ -444,10 +446,12 @@
   "archive": "https://web.archive.org/web/20261205143955/https://www.sciencedirect.com/science/article/pii/S0013935119300106?via%3Dihub",
   "title": "Redirecting",
   "found": {
-   "Impact of heat on mortality and": false
+   "Impact of heat on mortality and": true
   },
-  "around": [],
-  "opening": "Redirecting"
+  "around": [
+   "Redirecting Impact of heat on mortality and morbidity in low and middle income countries: A review of the epidemiological evidence and considerations for future research. Green H, Bailey J, Schwarz L, Vanos J, Ebi K, Benmarhnia T. Environmental research 2019 2019-01-11 2019-01-11 Heat waves and high air temperature are associated with increased morbidity and mortality. However, the majority of research conducted on this topic is focused on high income areas of the world. Although heat waves have the most severe impacts on vulnerable populations, relatively few studies have studied their impacts in low and middle income countries (LMICs). The aim of this paper is to review the existing evidence in the literature on the impact of heat on human health in LMICs. We identified peer-reviewed epidemiologic studies published in English between January 1980 and August 2018 investigating potential association"
+  ],
+  "opening": "Redirecting Impact of heat on mortality and morbidity in low and middle income countries: A review of the epidemiological evidence and considerations for future research. Green H, Bailey J, Schwarz L, Vanos J, Ebi K, Benmarhnia T. Environmental research 2019 2019-01-11 2019-01-11 Heat waves and high air temperature are associated with increased morbidity and mortality. However, the majority of research conducted on this topic is focused on high income areas of the world. Although heat waves have the most severe impacts on vulnerable populations, relatively few studies have studied their impacts in low and middle income countries (LMICs). The aim of this paper is to review the existing evidence in the literature on the impact of heat on human health in LMICs. We identified peer-reviewed epidemiologic studies published in English between January 1980 and August 2018 investigating potential associations between high ambient temperature or heat waves and mortality or morbidity. We selected studies according to the following criteria: quantitative studies that used primary and/or secondary data and report effect estimates where ambient temperature or heat waves are the main exposure of interest in relation to human morbidity or mortality within LMICs. Of the total 146 studies selected, eighty-two were conducted in China, nine in other countries of East Asia and the Pacific, twelve in South Asia, ten in Sub-Saharan Africa, eight in the Middle East and North Africa, and seven in eac"
  },
  "hr-lan-16": {
   "url": "https://doi.org/10.1017/cbo9781107415324",
@@ -574,10 +578,12 @@
   "archive": "",
   "title": "Redirecting",
   "found": {
-   "Interoception and autonomic nervous system": false
+   "Interoception and autonomic nervous system": true
   },
-  "around": [],
-  "opening": "Redirecting"
+  "around": [
+   "Redirecting Interoception and autonomic nervous system reflexes thermoregulation. Fealey RD. Handbook of clinical neurology 2013 2013-01-01 Important conceptual changes concerning human thermoregulation have occurred in the last decade. While the hypothalamus maintains its central role in sensing core temperature and providing connectivity to orchestrate heat loss and cold defense autonomic neuronal mechanisms, it is now regarded as one of multiple, independent thermoeffector pathways that control core body temperature. Recent research in primate central and peripheral thermosensitivity has emphasized the importance of temperature-activated transient receptor potential (TRP) channels and afferent neuronal pathways from peripheral thermosensors that are activated by unique combinations of core and shell temperature. The interoceptive aspects of behavioral thermoregulation have been emphasized includi"
+  ],
+  "opening": "Redirecting Interoception and autonomic nervous system reflexes thermoregulation. Fealey RD. Handbook of clinical neurology 2013 2013-01-01 Important conceptual changes concerning human thermoregulation have occurred in the last decade. While the hypothalamus maintains its central role in sensing core temperature and providing connectivity to orchestrate heat loss and cold defense autonomic neuronal mechanisms, it is now regarded as one of multiple, independent thermoeffector pathways that control core body temperature. Recent research in primate central and peripheral thermosensitivity has emphasized the importance of temperature-activated transient receptor potential (TRP) channels and afferent neuronal pathways from peripheral thermosensors that are activated by unique combinations of core and shell temperature. The interoceptive aspects of behavioral thermoregulation have been emphasized including the primary importance of shell (skin) temperature, the concept of thermal discomfort and the important contribution of orbitofrontal, insular, somatosensory, and amygdala cortical regions deployed to anticipate and avoid thermal stress. Clinical testing of human thermoregulation requires afferent stimuli to activate the independent thermoeffector loops while monitoring an efferent response. Patterns of sweat gland activation, amount of sweat produced, and areas of anhidrosis demonstrated by the thermoregulatory and axon reflex sweat testing provide diagnostic information about "
  },
  "hr-lan-28": {
   "url": "https://doi.org/10.1161/01.res.52.4.367",
@@ -587,10 +593,12 @@
   "archive": "",
   "title": "",
   "found": {
-   "Cardiovascular aspects of human thermoregulation": false
+   "Cardiovascular aspects of human thermoregulation": true
   },
-  "around": [],
-  "opening": ""
+  "around": [
+   " Cardiovascular aspects of human thermoregulation. Rowell LB. Circulation research 1983 1983-04-01"
+  ],
+  "opening": " Cardiovascular aspects of human thermoregulation. Rowell LB. Circulation research 1983 1983-04-01"
  },
  "hr-lan-29": {
   "url": "https://doi.org/10.1111/j.1748-1716.2010.02119.x",
@@ -600,10 +608,12 @@
   "archive": "https://web.archive.org/web/20261205153413/https://doi.org/10.1111/j.1748-1716.2010.02119.x",
   "title": "",
   "found": {
-   "Cardiovascular function in the heat-stressed human": false
+   "Cardiovascular function in the heat-stressed human": true
   },
-  "around": [],
-  "opening": ""
+  "around": [
+   " Cardiovascular function in the heat-stressed human. Crandall CG, González-Alonso J. Acta physiologica (Oxford, England) 2010 2010-03-24 2010-03-24 Heat stress, whether passive (i.e. exposure to elevated environmental temperatures) or via exercise, results in pronounced cardiovascular adjustments that are necessary for adequate temperature regulation as well as perfusion of the exercising muscle, heart and brain. The available data suggest that generally during passive heat stress baroreflex control of heart rate and sympathetic nerve activity are unchanged, while baroreflex control of systemic vascular resistance may be impaired perhaps due to attenuated vasoconstrictor responsiveness of the cutaneous circulation. Heat stress improves left ventricular systolic function, evidenced by increased cardiac contractility, thereby maintaining stroke volume despite large reductions in ventricular"
+  ],
+  "opening": " Cardiovascular function in the heat-stressed human. Crandall CG, González-Alonso J. Acta physiologica (Oxford, England) 2010 2010-03-24 2010-03-24 Heat stress, whether passive (i.e. exposure to elevated environmental temperatures) or via exercise, results in pronounced cardiovascular adjustments that are necessary for adequate temperature regulation as well as perfusion of the exercising muscle, heart and brain. The available data suggest that generally during passive heat stress baroreflex control of heart rate and sympathetic nerve activity are unchanged, while baroreflex control of systemic vascular resistance may be impaired perhaps due to attenuated vasoconstrictor responsiveness of the cutaneous circulation. Heat stress improves left ventricular systolic function, evidenced by increased cardiac contractility, thereby maintaining stroke volume despite large reductions in ventricular filling pressures. Heat stress-induced reductions in cerebral perfusion likely contribute to the recognized effect of this thermal condition in reducing orthostatic tolerance, although the mechanism(s) by which this occurs is not completely understood. The combination of intense whole-body exercise and environmental heat stress or dehydration-induced hyperthermia results in significant cardiovascular strain prior to exhaustion, which is characterized by reductions in cardiac output, stroke volume, arterial pressure and blood flow to the brain, skin and exercising muscle. These alterations in"
  },
  "hr-lan-31": {
   "url": "https://doi.org/10.1016/j.ebiom.2016.02.034",
@@ -613,10 +623,12 @@
   "archive": "",
   "title": "Redirecting",
   "found": {
-   "of air temperature on climate-sensitive mortality": false
+   "of air temperature on climate-sensitive mortality": true
   },
-  "around": [],
-  "opening": "Redirecting"
+  "around": [
+   "Redirecting Effects of Air Temperature on Climate-Sensitive Mortality and Morbidity Outcomes in the Elderly; a Systematic Review and Meta-analysis of Epidemiological Evidence. Bunker A, Wildenhain J, Vandenbergh A, Henschke N, Rocklöv J, Hajat S, Sauerborn R. EBioMedicine 2016 2016-02-23 2016-02-23  Introduction Climate change and rapid population ageing are significant public health challenges. Understanding which health problems are affected by temperature is important for preventing heat and cold-related deaths and illnesses, particularly in the elderly. Here we present a systematic review and meta-analysis on the effects of ambient hot and cold temperature (excluding heat/cold wave only studies) on elderly (65+ years) mortality and morbidity. Methods Time-series or case-crossover studies comprising cause-specific cases of elderly mortality (n=3,933,398) or morbidity (n=12,157,782) were pooled to obtain "
+  ],
+  "opening": "Redirecting Effects of Air Temperature on Climate-Sensitive Mortality and Morbidity Outcomes in the Elderly; a Systematic Review and Meta-analysis of Epidemiological Evidence. Bunker A, Wildenhain J, Vandenbergh A, Henschke N, Rocklöv J, Hajat S, Sauerborn R. EBioMedicine 2016 2016-02-23 2016-02-23  Introduction Climate change and rapid population ageing are significant public health challenges. Understanding which health problems are affected by temperature is important for preventing heat and cold-related deaths and illnesses, particularly in the elderly. Here we present a systematic review and meta-analysis on the effects of ambient hot and cold temperature (excluding heat/cold wave only studies) on elderly (65+ years) mortality and morbidity. Methods Time-series or case-crossover studies comprising cause-specific cases of elderly mortality (n=3,933,398) or morbidity (n=12,157,782) were pooled to obtain a percent change (%) in risk for temperature exposure on cause-specific disease outcomes using a random-effects meta-analysis. Results A 1°C temperature rise increased cardiovascular (3.44%, 95% CI 3.10-3.78), respiratory (3.60%, 3.18-4.02), and cerebrovascular (1.40%, 0.06-2.75) mortality. A 1°C temperature reduction increased respiratory (2.90%, 1.84-3.97) and cardiovascular (1.66%, 1.19-2.14) mortality. The greatest risk was associated with cold-induced pneumonia (6.89%, 20-12.99) and respiratory morbidity (4.93% 1.54-8.44). A 1°C temperature rise increased cardiovascula"
  },
  "hr-lan-32": {
   "url": "https://doi.org/10.1001/jama.2014.15715",
@@ -716,10 +728,12 @@
   "archive": "",
   "title": "Redirecting",
   "found": {
-   "exploring the interaction between CKD and": false
+   "exploring the interaction between CKD and": true
   },
-  "around": [],
-  "opening": "Redirecting"
+  "around": [
+   "Redirecting Cardiovascular outcomes and all-cause mortality: exploring the interaction between CKD and cardiovascular disease. Weiner DE, Tabatabai S, Tighiouart H, Elsayed E, Bansal N, Griffith J, Salem DN, Levey AS, Sarnak MJ. American journal of kidney diseases : the official journal of the National Kidney Foundation 2006 2006-09-01  Background Chronic kidney disease (CKD) is a risk factor for cardiovascular disease (CVD). Concurrently, CVD may promote CKD, resulting in a vicious cycle. We evaluated this hypothesis by exploring whether CKD and CVD have an additive or synergistic effect on future cardiovascular and mortality outcomes. Methods Patients were pooled from 4 community-based studies: Atherosclerosis Risk in Communities, Framingham Heart, Framingham Offspring, and Cardiovascular Health Study. CKD is defined by an estimated glomerular filtration rate less than 60 mL/min/1.73 m(2) ( Results The study population included 26,147 individual"
+  ],
+  "opening": "Redirecting Cardiovascular outcomes and all-cause mortality: exploring the interaction between CKD and cardiovascular disease. Weiner DE, Tabatabai S, Tighiouart H, Elsayed E, Bansal N, Griffith J, Salem DN, Levey AS, Sarnak MJ. American journal of kidney diseases : the official journal of the National Kidney Foundation 2006 2006-09-01  Background Chronic kidney disease (CKD) is a risk factor for cardiovascular disease (CVD). Concurrently, CVD may promote CKD, resulting in a vicious cycle. We evaluated this hypothesis by exploring whether CKD and CVD have an additive or synergistic effect on future cardiovascular and mortality outcomes. Methods Patients were pooled from 4 community-based studies: Atherosclerosis Risk in Communities, Framingham Heart, Framingham Offspring, and Cardiovascular Health Study. CKD is defined by an estimated glomerular filtration rate less than 60 mL/min/1.73 m(2) ( Results The study population included 26,147 individuals. During 10 years, 4% (n = 2,927) of individuals with no CKD or CVD developed the primary outcome, 33% (n = 518) with only CKD, 37% (n = 1,260) with only CVD, and 66% (n = 459) with both. Both CKD (hazard ratio [HR], 1.26; 95% confidence interval [CI], 1.16 to 1.35; P  Conclusion CKD and CVD are both strong independent risk factors for adverse cardiovascular and mortality outcomes in the general population. Although individuals with both risk factors are at extremely high risk, there does not appear to be a synergistic effect of CKD"
  },
  "hr-lan-41": {
   "url": "https://doi.org/10.1016/j.envres.2015.07.007",
@@ -1160,10 +1174,12 @@
   "archive": "",
   "title": "Client Challenge",
   "found": {
-   "Human temperature regulation when given the": false
+   "Human temperature regulation when given the": true
   },
-  "around": [],
-  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
+  "around": [
+   "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. Human temperature regulation when given the opportunity to behave. Schlader ZJ, Perry BG, Jusoh MR, Hodges LD, Stannard SR, Mündel T. European journal of applied physiology 2013 2012-11-23 2012-11-23 This study aimed to test the primary hypotheses that human thermoregulatory behavior is: (1) initiated before changes in rectal or esophageal temperatures; and (2) accompanied by indiscernible differences in sweating or shivering. This was achieved by placing nine, healthy, males in a situation where they were free to move between a cold (~8 °C) and a hot (~46 °C) environment. Upon behaving [i.e., move from cold to hot (C→H) or from hot to cold (H→C)], skin, rectal, and esophageal temperatures, indices of cutaneous vasomotor tone, metabolism and evaporation, and local and whole-body thermal discomfort were recorded. Rectal temperatures were similar at H→C (37.1 ± 0.2 °C) and C→H (37.1 ± 0.2 "
+  ],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. Human temperature regulation when given the opportunity to behave. Schlader ZJ, Perry BG, Jusoh MR, Hodges LD, Stannard SR, Mündel T. European journal of applied physiology 2013 2012-11-23 2012-11-23 This study aimed to test the primary hypotheses that human thermoregulatory behavior is: (1) initiated before changes in rectal or esophageal temperatures; and (2) accompanied by indiscernible differences in sweating or shivering. This was achieved by placing nine, healthy, males in a situation where they were free to move between a cold (~8 °C) and a hot (~46 °C) environment. Upon behaving [i.e., move from cold to hot (C→H) or from hot to cold (H→C)], skin, rectal, and esophageal temperatures, indices of cutaneous vasomotor tone, metabolism and evaporation, and local and whole-body thermal discomfort were recorded. Rectal temperatures were similar at H→C (37.1 ± 0.2 °C) and C→H (37.1 ± 0.2 °C); yet esophageal temperatures were higher at C→H (36.9 ± 0.2 vs. 36.8 ± 0.2 °C). Skin temperature (C→H, 28.4 ± 0.9 vs. H→C, 35.0 ± 0.6 °C) and vasomotor tone were drastically different upon the decision to behave. Metabolic heat production was lower at H→C (79 ± 10 W/m(2)) than at C→H (101 ± 20 W/m(2)), yet there were no statistical differences in evaporative heat los"
  },
  "hr-lan-77": {
   "url": "https://doi.org/10.2741/s94",
@@ -1260,7 +1276,7 @@
   "status": "BLOCKED",
   "http": 403,
   "checked": "2026-12-05",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261205184208/https://doi.org/10.1093/annhyg/43.5.289",
   "title": "",
   "found": {
    "Heat balance when wearing protective clothing": false
@@ -1378,7 +1394,7 @@
   "status": "REDIRECT",
   "http": 200,
   "checked": "2026-12-05",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261205154903/https://www.ovid.com/jnls/acsm-msse/abstract/10.1249/mss.0000000000001439~maximum-skin-wettedness-after-aerobic-training-with-and?redirectionsource=fulltextview",
   "title": "Maximum Skin Wettedness after Aerobic Training... : Medicine &amp; Science in Sports &amp; Exercise",
   "found": {
    "Maximum skin wettedness following aerobic training": false
@@ -1586,10 +1602,12 @@
   "archive": "",
   "title": "Redirecting",
   "found": {
-   "Workers’ health and productivity under occupational": false
+   "Workers’ health and productivity under occupational": true
   },
-  "around": [],
-  "opening": "Redirecting"
+  "around": [
+   "Redirecting Workers' health and productivity under occupational heat strain: a systematic review and meta-analysis. Flouris AD, Dinas PC, Ioannou LG, Nybo L, Havenith G, Kenny GP, Kjellstrom T. The Lancet. Planetary health 2018 2018-12-01  Background Occupational heat strain (ie, the effect of environmental heat stress on the body) directly threatens workers' ability to live healthy and productive lives. We estimated the effects of occupational heat strain on workers' health and productivity outcomes. Methods Following PRISMA guidelines for this systematic review and meta-analysis, we searched PubMed and Embase from database inception to Feb 5, 2018, for relevant studies in any labour environment and at any level of occupational heat strain. No restrictions on language, workers' health status, or study design were applied. Occupational heat strain was defined using international health and safety gu"
+  ],
+  "opening": "Redirecting Workers' health and productivity under occupational heat strain: a systematic review and meta-analysis. Flouris AD, Dinas PC, Ioannou LG, Nybo L, Havenith G, Kenny GP, Kjellstrom T. The Lancet. Planetary health 2018 2018-12-01  Background Occupational heat strain (ie, the effect of environmental heat stress on the body) directly threatens workers' ability to live healthy and productive lives. We estimated the effects of occupational heat strain on workers' health and productivity outcomes. Methods Following PRISMA guidelines for this systematic review and meta-analysis, we searched PubMed and Embase from database inception to Feb 5, 2018, for relevant studies in any labour environment and at any level of occupational heat strain. No restrictions on language, workers' health status, or study design were applied. Occupational heat strain was defined using international health and safety guidelines and standards. We excluded studies that calculated effects using simulations or statistical models instead of actual measurements, and any grey literature. Risk of bias, data extraction, and sensitivity analysis were performed by two independent investigators. Six random-effects meta-analyses estimated the prevalence of occupational heat strain, kidney disease or acute kidney injury, productivity loss, core temperature, change in urine specific gravity, and odds of occupational heat strain occurring during or at the end of a work shift in heat stress conditions. The review"
  },
  "hr-lan-114": {
   "url": "https://doi.org/10.1371/journal.pone.0205321",
@@ -1744,10 +1762,12 @@
   "archive": "",
   "title": "Client Challenge",
   "found": {
-   "implications for health in a changing": false
+   "implications for health in a changing": true
   },
-  "around": [],
-  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
+  "around": [
+   "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. The Urban Heat Island: Implications for Health in a Changing Environment. Heaviside C, Macintyre H, Vardoulakis S. Current environmental health reports 2017 2017-09-01  Purpose of review The Urban Heat Island (UHI) is a well-studied phenomenon, whereby urban areas are generally warmer than surrounding suburban and rural areas. The most direct effect on health from the UHI is due to heat risk, which is exacerbated in urban areas, particularly during heat waves. However, there may be health benefits from warming during colder months. This review highlights recent attempts to quantitatively estimate the health impacts of the UHI and estimations of the health benefits of UHI mitigation measures. Recent findings Climate change, increasing urbanisation and an ageing population in much of the world, is likely to increase the risks to health from the UHI, particularly from heat exposure. Studies have shown increased h"
+  ],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. The Urban Heat Island: Implications for Health in a Changing Environment. Heaviside C, Macintyre H, Vardoulakis S. Current environmental health reports 2017 2017-09-01  Purpose of review The Urban Heat Island (UHI) is a well-studied phenomenon, whereby urban areas are generally warmer than surrounding suburban and rural areas. The most direct effect on health from the UHI is due to heat risk, which is exacerbated in urban areas, particularly during heat waves. However, there may be health benefits from warming during colder months. This review highlights recent attempts to quantitatively estimate the health impacts of the UHI and estimations of the health benefits of UHI mitigation measures. Recent findings Climate change, increasing urbanisation and an ageing population in much of the world, is likely to increase the risks to health from the UHI, particularly from heat exposure. Studies have shown increased health risks in urban populations compared with rural or suburban populations in hot weather and a disproportionate impact on more vulnerable social groups. Estimations of the impacts of various mitigation techniques suggest that a range of measures could reduce health impacts from heat and bring other benefits to health and wellbeing. The impact of"
  },
  "hr-lan-127": {
   "url": "https://doi.org/10.1007/s40641-015-0016-4",
@@ -2003,16 +2023,16 @@
  },
  "hr-cool-16": {
   "url": "https://pib.gov.in/PressReleasePage.asp",
-  "status": "REDIRECT",
-  "http": 200,
+  "status": "FAIL",
+  "http": 404,
   "checked": "2026-12-05",
   "archive": "https://web.archive.org/web/20221225185246/https://www.pib.gov.in/PressReleasePage.asp",
-  "title": "Untitled Page",
+  "title": "",
   "found": {
    "Cabinet approves PLI Scheme to 10": false
   },
   "around": [],
-  "opening": "Untitled Page The Page you have requested is not available at present. Sorry for your Inconvenience. Click here to go back If the problem persists, please contact admin."
+  "opening": ""
  },
  "hr-cool-18": {
   "url": "https://doi.org/10.1016/j.envsci.2019.04.014",
@@ -2207,7 +2227,7 @@
   "status": "BLOCKED",
   "http": 403,
   "checked": "2026-12-05",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261205190131/https://www.preventionweb.net/news/india-keeping-it-cool-models-city-cool-roofprograms",
   "title": "",
   "found": {
    "Models for city cool roof programs": false
@@ -2459,7 +2479,7 @@
    "Seventeenth Report of the Standing Committee": false
   },
   "around": [],
-  "opening": " 33 STANDING COMMITTEE ON AGRICULTURE, ANIMAL HUSBANDRY AND FOOD PROCESSING (2021-2022) SEVENTEENTH LOK SABHA MINISTRY OF FOOD PROCESSING INDUSTRIES 'DEMANDS FOR GRANTS (2021-22)' {Action Taken by the Government on the Observations/ Recommendations contained in the Twenty Sixth Report (Seventeenth Lok Sabha) of the Standing Committee on Agriculture (2020-21)} THIRTY THIRD REPORT LOK SABHA SECRETARIAT NEW DELHI December 2021/Agrahayana,1943 (Saka) 1 THIRTY THIRD REPORT STANDING COMMITTEE ON AGRICULTURE, ANIMAL HUSBANDRY AND FOOD PROCESSING (2021-2022) (SEVENTEENTH LOK SABHA) MINISTRY OF FOOD PROCESSING INDUSTRIES 'DEMANDS FOR GRANTS (2021-22)' {Action Taken by the Government on the Observations/ Recommendations contained in the Twenty Sixth Report (Seventeenth Lok Sabha) of the Standing Committee on Agriculture (2020-21)} Presented to Lok Sabha on 14.12.2021 Laid on the Table of Rajya Sabha on 14.12.2021 LOK SABHA SECRETARIAT NEW DELHI ….December 2021/…. Agrahayana,1943 (Saka) COA No. 432 © 2021 By Lok Sabha Secretariat Published under Rule 382 of the Rules of Procedure and Conduct of Business in Lok Sabha (Sixteenth Edition) and Printed by Lok Sabha Secretariat. CONTENTS> PAGE COMPOSITION OF THE COMMITTEE (2021-22)…………………………………………..(iii) INTRODUCTION………………………………………………………………………………...(v) CHAPTER I Report ……………………………………………………………………..1 CHAPTER II Observations/Recommendations which have been accepted by the Government …………………………………….9 CHAPTER III Observations/Recommendations which"
+  "opening": ""
  },
  "hr-cool-90": {
   "url": "https://doi.org/10.1186/s13705-019-0232-1",
@@ -2581,7 +2601,7 @@
   "status": "BLOCKED",
   "http": 403,
   "checked": "2026-12-05",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261205160847/https://www.ccacoalition.org/en/news/greenautomobile-air-conditioner-technology-demonstration-project",
   "title": "",
   "found": {
    "Green Automobile Air Conditioner Technology Demonstration": false
