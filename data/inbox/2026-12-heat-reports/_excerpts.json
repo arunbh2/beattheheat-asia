@@ -263,7 +263,7 @@
    "CDC’s tracking network in action": false
   },
   "around": [],
-  "opening": " Tracking in Action: Extreme Heat | Environmental Health Features Skip directly to site content Skip directly to search Español | Other Languages Centers for Disease Control and Prevention. CDC twenty four seven. Saving Lives, Protecting People Centers for Disease Control and Prevention. CDC twenty four seven. Saving Lives, Protecting People Search Submit National Center for Environmental Health Tracking in Action: Extreme Heat Español (Spanish) Print Minus Related Pages Extremely hot weather can make you sick. Stay cool, stay hydrated, and stay informed to protect yourself. The Tracking Network provides data and tools that you can use to see how extreme heat may affect your health. CDC’s Environmental Public Health Tracking Network (Tracking Network) is a dynamic surveillance system that provides information and data about environmental hazards and the health problems that may be related to them. It presents what we know about where environmental hazards exist, where exposures happen, and how targeted action can protect health, reduce illness, and save lives. The Tracking Network is a unique resource that brings together environmental and health information that cannot be found, or is hard to find, anywhere else. Extreme Heat and Your Health Extreme heat events, or heat waves, are one of the leading causes of weather-related deaths in the United States. When temperatures rise in the summer, extremely hot weather can cause sickness or even death. Heat stress is heat-related i"
+  "opening": ""
  },
  "hr-lan-3": {
   "url": "https://doi.org/10.1007/s10661-019-7412-5",
@@ -273,10 +273,12 @@
   "archive": "",
   "title": "Client Challenge",
   "found": {
-   "Heatwaves and hospitalizations due to hyperthermia": false
+   "Heatwaves and hospitalizations due to hyperthermia": true
   },
-  "around": [],
-  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
+  "around": [
+   "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. Heatwaves and hospitalizations due to hyperthermia in defined climate regions in the conterminous USA. Liss A, Naumova EN. Environmental monitoring and assessment 2019 2019-06-28 2019-06-28 Heatwaves are one of the deadliest natural disasters that occur annually with thousands of people seeking medical attention. The spatio-temporal synchronization between peaks in disease manifestation and high temperature provides important insights into the seasonal timing of the heatwave and the response it may cause with respect to emergence, severity, and duration. The objectives of this study are to examine the association between hospitalizations due to heat stroke in older adults and heat in the United States (US) and explore synchronization with respect to heatwave sequence, time of arrival, and regional climate. Three large data sets were utilized: daily hospitalization records of the US elder"
+  ],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. Heatwaves and hospitalizations due to hyperthermia in defined climate regions in the conterminous USA. Liss A, Naumova EN. Environmental monitoring and assessment 2019 2019-06-28 2019-06-28 Heatwaves are one of the deadliest natural disasters that occur annually with thousands of people seeking medical attention. The spatio-temporal synchronization between peaks in disease manifestation and high temperature provides important insights into the seasonal timing of the heatwave and the response it may cause with respect to emergence, severity, and duration. The objectives of this study are to examine the association between hospitalizations due to heat stroke in older adults and heat in the United States (US) and explore synchronization with respect to heatwave sequence, time of arrival, and regional climate. Three large data sets were utilized: daily hospitalization records of the US elderly between 1991 and 2006, annual demographic summaries on Medicare beneficiaries maintained by the Centers for Medicare and Medicaid Services (CMS), and nationwide daily meteorological observations. We modeled seasonal fluctuations in health outcomes, such as the timing and intensity of the seasonal peak in hospitalizations using refined harmonic GLM for eight climatical"
  },
  "hr-lan-5": {
   "url": "https://doi.org/10.1016/j.envres.2018.12.059",
@@ -584,10 +586,12 @@
   "archive": "",
   "title": "",
   "found": {
-   "Cardiovascular aspects of human thermoregulation": false
+   "Cardiovascular aspects of human thermoregulation": true
   },
-  "around": [],
-  "opening": ""
+  "around": [
+   " Cardiovascular aspects of human thermoregulation. Rowell LB. Circulation research 1983 1983-04-01"
+  ],
+  "opening": " Cardiovascular aspects of human thermoregulation. Rowell LB. Circulation research 1983 1983-04-01"
  },
  "hr-lan-29": {
   "url": "https://doi.org/10.1111/j.1748-1716.2010.02119.x",
@@ -627,17 +631,19 @@
   "archive": "",
   "title": "",
   "found": {
-   "risk of hospital admission related to": false
+   "risk of hospital admission related to": true
   },
-  "around": [],
-  "opening": ""
+  "around": [
+   " Cause-specific risk of hospital admission related to extreme heat in older adults. Bobb JF, Obermeyer Z, Wang Y, Dominici F. JAMA 2014 2014-12-01  Importance Heat exposure is known to have a complex set of physiological effects on multiple organ systems, but current understanding of the health effects is mostly based on studies investigating a small number of prespecified health outcomes such as cardiovascular and respiratory diseases. Objectives To identify possible causes of hospital admissions during extreme heat events and to estimate their risks using historical data. Design, setting, and population Matched analysis of time series data describing daily hospital admissions of Medicare enrollees (23.7 million fee-for-service beneficiaries [aged ≥65 years] per year; 85% of all Medicare enrollees) for the period 1999 to 2010 in 1943 counties in the United States with at least 5 summers of near-complet"
+  ],
+  "opening": " Cause-specific risk of hospital admission related to extreme heat in older adults. Bobb JF, Obermeyer Z, Wang Y, Dominici F. JAMA 2014 2014-12-01  Importance Heat exposure is known to have a complex set of physiological effects on multiple organ systems, but current understanding of the health effects is mostly based on studies investigating a small number of prespecified health outcomes such as cardiovascular and respiratory diseases. Objectives To identify possible causes of hospital admissions during extreme heat events and to estimate their risks using historical data. Design, setting, and population Matched analysis of time series data describing daily hospital admissions of Medicare enrollees (23.7 million fee-for-service beneficiaries [aged ≥65 years] per year; 85% of all Medicare enrollees) for the period 1999 to 2010 in 1943 counties in the United States with at least 5 summers of near-complete (>95%) daily temperature data. Exposures Heat wave periods, defined as 2 or more consecutive days with temperatures exceeding the 99th percentile of county-specific daily temperatures, matched to non-heat wave periods by county and week. Main outcomes and measures Daily cause-specific hospitalization rates by principal discharge diagnosis codes, grouped into 283 disease categories using a validated approach. Results Risks of hospitalization for fluid and electrolyte disorders, renal failure, urinary tract infection, septicemia, and heat stroke were statistically significantly"
  },
  "hr-lan-33": {
   "url": "https://doi.org/10.1073/pnas.1113070109",
   "status": "BLOCKED",
   "http": 403,
   "checked": "2026-12-05",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261205144651/https://doi.org/10.1073/pnas.1113070109",
   "title": "",
   "found": {
    "Summer temperature variability and long-term survival": true
@@ -652,7 +658,7 @@
   "status": "BLOCKED",
   "http": 403,
   "checked": "2026-12-05",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261205144654/https://doi.org/10.14814/phy2.13022",
   "title": "",
   "found": {
    "Altered thermoregulatory responses in heart failure": true
@@ -682,7 +688,7 @@
   "status": "BLOCKED",
   "http": 403,
   "checked": "2026-12-05",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261205144818/https://doi.org/10.1159/000381239",
   "title": "",
   "found": {
    "Mechanisms by which dehydration may lead": true
@@ -785,7 +791,7 @@
   "status": "REDIRECT",
   "http": 200,
   "checked": "2026-12-05",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261205153807/https://www.sciencedirect.com/science/article/pii/S0013935107000163?via%3Dihub",
   "title": "Redirecting",
   "found": {
    "Prior heat illness hospitalization and risk": true
@@ -800,7 +806,7 @@
   "status": "BLOCKED",
   "http": 403,
   "checked": "2026-12-05",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261205145102/https://doi.org/10.1001/jama.279.22.1795",
   "title": "",
   "found": {
    "Ambient temperature and mortality from unintentional": true
@@ -978,7 +984,7 @@
   "status": "BLOCKED",
   "http": 403,
   "checked": "2026-12-05",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261205145822/https://doi.org/10.1161/01.cir.57.3.549",
   "title": "",
   "found": {
    "The rate-pressure product as an index": true
@@ -1188,7 +1194,7 @@
   "status": "BLOCKED",
   "http": 403,
   "checked": "2026-12-05",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261205150317/https://doi.org/10.1289/ehp.11339",
   "title": "",
   "found": {
    "of heat waves on mental health": true
@@ -1366,7 +1372,7 @@
   "status": "BLOCKED",
   "http": 403,
   "checked": "2026-12-05",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261205150722/https://doi.org/10.1136/bjsports-2020-102920",
   "title": "",
   "found": {
    "There is no ‘Swiss Army Knife’": true
@@ -1394,7 +1400,7 @@
   "status": "BLOCKED",
   "http": 403,
   "checked": "2026-12-05",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261205150750/https://doi.org/10.1152/japplphysiol.00665.2014",
   "title": "",
   "found": {
    "independently alters thermoregulatory responses during treadmill": true
@@ -1425,7 +1431,7 @@
   "status": "BLOCKED",
   "http": 403,
   "checked": "2026-12-05",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261205150943/https://doi.org/10.1139/h09-004",
   "title": "",
   "found": {
    "Physical activity levels of older community-dwelling": true
@@ -1541,7 +1547,7 @@
   "status": "BLOCKED",
   "http": 403,
   "checked": "2026-12-05",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261205151135/https://doi.org/10.1080/15459624.2015.1043054",
   "title": "",
   "found": {
    "An evaluation of the physiological strain": true
@@ -1635,7 +1641,7 @@
   "status": "BLOCKED",
   "http": 403,
   "checked": "2026-12-05",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261205151359/https://doi.org/10.1002/joc.859",
   "title": "",
   "found": {
    "Two decades of urban climate research": false
@@ -1861,7 +1867,7 @@
   "status": "BLOCKED",
   "http": 403,
   "checked": "2026-12-05",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261205151950/https://doi.org/10.1289/ehp.7163",
   "title": "",
   "found": {
    "Assessing ozone-related health impacts under a": true
@@ -1953,23 +1959,25 @@
   "archive": "https://web.archive.org/web/20230705010513/https://www.iea.org/reports/space-cooling",
   "title": "",
   "found": {
-   "Space Cooling": false
+   "Space Cooling": true
   },
-  "around": [],
-  "opening": ""
+  "around": [
+   "rrow News and commentaries circle-arrow Events circle-arrow Podcasts circle-arrow About IEA Mission Membership Structure History Global engagement Energy security Technology collaboration Data and statistics International collaborations Training News and commentaries All news and commentaries Events All events Podcasts All podcasts Search Bag 1 User Profile Search Sign In Flyout close Email * Error Password * Forgot password? Error Checkbox Remember me Sign in Sign in Create an account Create a free IEA account to download our reports or subcribe to a paid service. Join for free Join for free Space Cooling Subsector More efforts needed Tracking report — September 2022 Authors and contributors License CC BY 4.0 Authors and contributors Close dialog Lead authors Chiara Delmastro Rafael Martinez-Gordon Contributors Kevin Lane Martin Husek Cite Share Space Cooling Close Side navigation Abstract CO2 emissions Energy Activity Technology deployment Innovation Supporting infrastructure Policy International collaboration Private-sector strategies Recommendations for policy makers Recommendations for the private sector Acknowledgements Cite report Close dialog IEA (2022), Space Cooling , IEA, Paris https://www.iea.org/reports/space-cooling, License: CC BY 4.0 Copy to clipboard Share this report Close dialog Share on Twitter Twitter Share on Facebook Facebook Share on LinkedIn LinkedIn Share on Email Email Share on Print Print About this report Energy consumption for space cooling has more than tripled since 1990, with significant implications for electricity grids. 2021 was one of the seven warmest years on record. In addition, the past seven years have been the hottest ever recorded . Space cooling demand experienced the highest annual growth among all buildings end uses in 2021 and accounted for nearly 16% of buildings sector final electricity consumption (about 2 000 TWh). As the planet warms, ensuring that cooling needs are met equitably is of primary importance. Efficiency standards are a key measure to avoid the lock-in of inefficient air-conditioning units in coming decades, together with passive, nature-based and alternative solutions to air conditioners (which need to be prioritised where possible to mitigate the growth in demand for active technologies), and improved design of buildings and districts. While highly efficient air-conditioning units are available on the market, most efficiency standards – and consequently the units purchased by consumers – have two-to-three times lower efficiencies than the ones of best available technologies. To be in line with the NZE Scenario, the average efficiency rating of new AC units would need to increase at least 50% by 2030 in all markets. CO2 emissions Although space cooling equipment performance is improving continuously and electricity production is becoming less carbon-intensive, indirect CO 2 emissions from space cooling are increasing rapidly – more than doubling to nearly 1 Gt between 1990 and 2021. In the Net Zero Emissions by 2050 Scenario, indirect CO 2 emissions associated with space cooling demand by 2030 fall to about one-third of those in 2021, with a decrease in emissions intensity per unit six times faster than over the past decade. Additional greenhouse gas emissions from space cooling are associated with refrigerant leakage (with a global warming potential [GWP] up to thousands of times higher than CO 2 ). The Kigali Amendment to the Montreal Protocol, adopted in 2016, regulates the use of hydrofluorocarbon (HFC) refrigerants to cut their consumption and production by more than 80% by 2047. Progress on efficiency and power sector decarbonisation are not enough to curb the growth of emissions associated with rising space cooling demand CO2 emissions from, and emissions intensity of, air conditioning in the Net Zero Scenario, 2000-2030 Open expand Energy Energy demand for space cooling has risen at an average pace of 4% per year since 2000, twice as quickly as for lighting or water heating. The number of units in operation has more than doubled since 2000, reaching over 2.2 billion units in 2021. Higher energy consumption for space cooling particularly affects peak electricity demand, especially during hot days when equipment is used at full capacity. Globally, space cooling energy demand rose over 6.5% in 2021, with growth close to 8-9% in Asia Pacific and Europe. Causes of growth vary across countries, but increased appliance ownership and rising temperatures are the main drivers. The global average efficiency of air conditioners purchased by consumers has improved steadily in recent years. However, without moving towards the best available products, and improving the performance of the buildings in which they operate and their surroundings, electricity demand for space cooling in buildings could increase by as much as 40% globally by 2030. To get on track with the Net Zero Scenario, the average efficiency rating of new air conditioners would need to increase at least 50% by 2030 in all markets. Space cooling energy consumption is on the rise and 2021 saw the largest annual increase in demand of the past decade Final energy consumption for space cooling by region and number of space cooling equipment units in operation in the Net Zero Scenario, 2000-2030 Open expand Activity Buildings floor area has increased by more than 60% in the past two decades and is set to increase by another 20% over this decade, adding a total floor surface area of nearly 45 billion m 2 . These floor area additions will mostly happen in regions that need space cooling. More than half of floor area additions are in regions with hot climates and mostly lack buildings energy codes covering the entire building sector. Incorporating cooling-oriented design strategies into buildings energy codes and local planning, including passive and nature-based solutions, will be essential to reduce cooling needs and reduce the risk of heat islands in expanding urban areas while temperature rise. In the Net Zero Scenario, useful energy intensity (cooling service demand per square metre) declines by about 30% in 2030 compared with 2021. Floor area growth is set to occur mainly in areas of the world with a high need for space cooling Buildings floor area and cooling degree days index in the Net Zero Scenario, 2000-2030 Open expand Technology deployment Heatwaves and other extreme weather events are increasingly frequent and severe . In June and early July 2022 record-breaking temperatures were seen in Europe, North Africa, the Middle East and Asia . In the United Kingdom 40°C was exceeded for the first time , and an intense heat wave was recorded in the United States in late July. Despite increasing deployment globally, the penetration of space cooling solutions and air-conditioning equipment is not equally distributed across the globe. In particular, the people needing space cooling the most are often the ones with less access to air conditioning or alternative space cooling solutions. For example, only around 5% of households in sub-Saharan Africa are equipped with an air-conditioning unit, roughly 10% in India and Indonesia, and around 30% in Mexico and Brazil. This compares with more than 85% in Japan, Korea and the United States respectively. Globally, one in seven people (1.2 billion in total) in poor rural and urban areas are estimated to be at high risk due to a lack of access to cooling . Rising temperatures, together with a growing population, urbanisation and improved living standards, are driving a sharp increase in the adoption rate of air conditioning, which is expected to jump from 35% of the global population today to nearly 45% in 2030. Affordability and accessibility of sustainable cooling solutions (passive and active), in particular in the areas where it is needed, will be critical for human health and productivity and for reducing the impact of growing cooling demand. While the range of available space cooling technologies broadens, there are still significant gaps in equipment information, access and affordability Share of population living in a hot climate, 2021, and penetration of air conditioners, 2000-2021 Open expand Innovation Data from air-conditioning product registries indicate that the units with the highest efficiency in some markets can be twice as efficient as the average unit sold – often at comparable prices, yet their deployment lags behind. Achieving the best available energy efficiency during partial-load operation is an important area of ongoing research. In addition, advanced vapour compression cycles – currently under demonstration – have improved design by integrating refrigerant control systems, sensors, renewable energy sources and combining the technology with others (membranes, evaporative cooling). In addition, they operate with low-GWP refrigerants . "
+  ],
+  "opening": " Space Cooling – Analysis - IEA IEA Close Search Submit IEA Skip navigation Countries Find out about the world, a region, or a country All countries circle-arrow Explore world circle-arrow Member countries Australia Austria Belgium Canada Czech Republic Denmark Estonia Finland France Germany Greece Hungary Ireland Italy Japan Korea Lithuania Luxembourg Mexico New Zealand Norway Poland Portugal Slovak Republic Spain Sweden Switzerland The Netherlands Türkiye United Kingdom United States Accession countries Chile Colombia Israel Latvia Association countries Argentina Brazil China Egypt India Indonesia Kenya Morocco Senegal Singapore South Africa Thailand Ukraine Fuels & technologies Find out about a fuel, a technology or a sector All fuels and technologies circle-arrow Fuels Coal Electricity Gas Nuclear Oil Renewables Technologies Aluminium Appliances & equipment Aviation Bioenergy Building envelopes Carbon capture, utilisation and storage Cement Chemicals Cooling Data centres & networks Demand response Electric vehicles Energy storage Fuel economy Heat pumps Heating Hydrogen Hydropower International shipping Iron & steel Lighting Methane abatement Other renewables Pulp & paper Rail Smart grids Solar Trucks & buses Wind Analysis Explore the full range of IEA's unique analysis Reports circle-arrow Flagship analysis Energy Technology Perspectives Global Energy Crisis Global Energy Transitions Stocktake Net Zero Emissions Oil Market Report Russia s War on Ukraine Saving Energy Tra"
  },
  "hr-cool-11": {
   "url": "https://pib.gov.in/PressReleaseIframePage.asp",
-  "status": "REDIRECT",
-  "http": 200,
+  "status": "FAIL",
+  "http": 404,
   "checked": "2026-12-05",
   "archive": "https://web.archive.org/web/20251108220543/https://www.pib.gov.in/PressReleaseIframePage.asp?",
-  "title": "Untitled Page",
+  "title": "",
   "found": {
    "Press Release by Ministry of Environment": false
   },
   "around": [],
-  "opening": "Untitled Page The Page you have requested is not available at present. Sorry for your Inconvenience. Click here to go back If the problem persists, please contact admin."
+  "opening": " Untitled Page The Page you have requested is not available at present. Sorry for your Inconvenience. Click here to go back If the problem persists, please contact admin."
  },
  "hr-cool-12": {
   "url": "https://www.rediff.com/business/column/neelkanth-mishra-india-must-build-10-millionhouses-a-year/20211223.htm",
@@ -2012,7 +2020,7 @@
    "Cabinet approves PLI Scheme to 10": false
   },
   "around": [],
-  "opening": " Untitled Page The Page you have requested is not available at present. Sorry for your Inconvenience. Click here to go back If the problem persists, please contact admin."
+  "opening": ""
  },
  "hr-cool-18": {
   "url": "https://doi.org/10.1016/j.envsci.2019.04.014",
@@ -2053,7 +2061,7 @@
    "Capacity Assessment of Status & Gap": false
   },
   "around": [],
-  "opening": "NCCD"
+  "opening": "NCCD NCCD"
  },
  "hr-cool-22": {
   "url": "https://aspirecircle.org/wp-content/uploads/2022/01/Cold-Chain-ICEAGRI.pdf",
@@ -2108,5 +2116,522 @@
    " Sustainable Cooling is a Super Cool Idea for India - Cool Coalition Arabic Chinese English French Russian Spanish About Overview Governance Working Groups Partners Global Cooling Pledge Pilot Projects Cambodia India Viet Nam Nature for Cool Cities Challenge Middle East and Africa Beat the Heat Implementation Drive EPIC News Events News Stories Events Get Involved Who Can Join How to join Media Contact Meet the Team Contact Home 21 December 2020 Sustainable Cooling is a Super Cool Idea for India Published by Irene on 12/21/2020 Categories Cooling around the world Home News News Tags --> --> \"As I reflect on completing five years at Alliance for an Energy Efficient Economy (AEEE), one of the early bets that the organisation decided to make was how big and important cooling and refrigeration is going to become in India’s and indeed world’s pursuit of sustainable development. It culminated in AEEE playing a leading knowledge partner’s role in the publication of Govt of India’s India Cooling Action Plan last year which has spurred a host of activities that bodes well for the Indian people, country and the environment. Here is more than five year old blog that I wrote on LinkedIn to highlight the issue that is even more important and relevant today.\" Satish Kumar, AEEE President Ask any building energy professional about the top thre"
   ],
   "opening": " Sustainable Cooling is a Super Cool Idea for India - Cool Coalition Arabic Chinese English French Russian Spanish About Overview Governance Working Groups Partners Global Cooling Pledge Pilot Projects Cambodia India Viet Nam Nature for Cool Cities Challenge Middle East and Africa Beat the Heat Implementation Drive EPIC News Events News Stories Events Get Involved Who Can Join How to join Media Contact Meet the Team Contact Home 21 December 2020 Sustainable Cooling is a Super Cool Idea for India Published by Irene on 12/21/2020 Categories Cooling around the world Home News News Tags --> --> \"As I reflect on completing five years at Alliance for an Energy Efficient Economy (AEEE), one of the early bets that the organisation decided to make was how big and important cooling and refrigeration is going to become in India’s and indeed world’s pursuit of sustainable development. It culminated in AEEE playing a leading knowledge partner’s role in the publication of Govt of India’s India Cooling Action Plan last year which has spurred a host of activities that bodes well for the Indian people, country and the environment. Here is more than five year old blog that I wrote on LinkedIn to highlight the issue that is even more important and relevant today.\" Satish Kumar, AEEE President Ask any building energy professional about the top three issues that the Indian building sector is likely to face by 2047 and air-conditioning demand is likely to appear in most responses. This article is "
+ },
+ "hr-cool-36": {
+  "url": "https://doi.org/10.1016/j.solener.2010.11.002",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-05",
+  "archive": "",
+  "title": "Redirecting",
+  "found": {
+   "Evaluation of the impact of the": false
+  },
+  "around": [],
+  "opening": "Redirecting"
+ },
+ "hr-cool-41": {
+  "url": "https://www.energy.gov/eere/wap/weatherization-assistance-program",
+  "status": "OK",
+  "http": 200,
+  "checked": "2026-12-05",
+  "archive": "https://web.archive.org/web/20230103150719/https://www.energy.gov/eere/wap/weatherization-assistance-program",
+  "title": "Weatherization Assistance Program | Department of Energy",
+  "found": {
+   "Weatherisation Assistance Program": false
+  },
+  "around": [],
+  "opening": "Weatherization Assistance Program | Department of Energy Skip to main content An official website of the United States government Here's how you know Here's how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock Locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. Policy & Priorities Main Menu Policy & Priorities View all Policy & Priorities Increase American Energy Production Expanding domestic energy resources to support national needs and economic growth. Energy Innovation Driving research and development to shape the future of energy systems and technologies. Energy Exports Supporting global energy markets through U.S. energy production and trade. Affordable Energy for Consumers Promoting access to reliable and cost-effective energy for households and businesses. Strategic Petroleum Reserve (SPR) Managing emergency fuel reserves to support national energy security. Nuclear Security Maintaining the safety, security, and effectiveness of the nation’s nuclear deterrent. Nuclear Energy Advancing nuclear technologies to support energy, security, and innovation goals. Energy Reliability Ensuring consistent and dependable energy delivery across the nation. Energy Infrastructure Strengthening and modernizing the systems that produce, deliver, and store energy. Leadership & Organi"
+ },
+ "hr-cool-47": {
+  "url": "https://powerline.net.in/2018/10/19/interview-saurabh-kumar-2/",
+  "status": "OK",
+  "http": 200,
+  "checked": "2026-12-05",
+  "archive": "https://web.archive.org/web/20230607194205/https://powerline.net.in/2018/10/19/interview-saurabh-kumar-2/",
+  "title": "Interview with Saurabh Kumar: “EESL is in a strong position today to transform the market for trigeneration”",
+  "found": {
+   "Interview with Mr": false
+  },
+  "around": [],
+  "opening": "Interview with Saurabh Kumar: “EESL is in a strong position today to transform the market for trigeneration” Advertisment Ezine Archive 25 Years of Power Line 25th Anniversary Edition Power Line Rewind Subscribe Advertise About Us Contact Us 0 Bookmarks Profile Log Out Subscribe News Reforms and Regulations Central Sector State Sector Private Sector Projects & Ventures International News Specials Perspective EXPERT OPINION Forum Generation Transmission Distribution Renewables Infocus Grid Modernisation & Strengthening Metering Billing & Collection Energy Management and Efficiency IT & OT Integration Water Management Transmission Infrastructure Renewable Energy Power Generation Substations Coal-based Power Generation Power Distribution in India Wind Power In India Diesel Engines & Gensets Special Section Electric Vehicles Renewable Energy Coal-based Power Generation HVDC Technology Towers and Structures BTG Equipment Ash Management & Handling Substations & Switchgear Grid Modernisation & Strengthening Environmental Solutions for Power Plants Hydro Power in India Quality of Power in India Cables & Conductors More... Insulators Microgrids Smart Grids in India Substation Automation Solar Power Companies Finance Regulation Transtech Transtech India 2026 TransTech India 2025 TransTech India 2024 More Editorial Smart Grids Knowledge Bank Industrial Power People Industry Speak Company Release White Papers Power Data Power Data Power Trading Sponsored Content Photo Gallery Videos Webi"
+ },
+ "hr-cool-48": {
+  "url": "https://www.powergen-india.com/live-webinar-trigeneration-catalysingdecarbonisation-energy-efficiency",
+  "status": "FAIL",
+  "http": 400,
+  "checked": "2026-12-05",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Catalysing Decarbonisation & Energy": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "hr-cool-50": {
+  "url": "https://doi.org/10.1016/j.energy.2017.03.095",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-05",
+  "archive": "",
+  "title": "Redirecting",
+  "found": {
+   "Global trends in urban electricity demands": false
+  },
+  "around": [],
+  "opening": "Redirecting"
+ },
+ "hr-cool-53": {
+  "url": "https://doi.org/10.1016/j.solener.2012.07.003",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-05",
+  "archive": "",
+  "title": "Redirecting",
+  "found": {
+   "heat island and improve comfort in": false
+  },
+  "around": [],
+  "opening": "Redirecting"
+ },
+ "hr-cool-55": {
+  "url": "https://www.rockefellerfoundation.org/blog/reduce-heat-stress-indoredevelops-cool/",
+  "status": "FAIL",
+  "http": 404,
+  "checked": "2026-12-05",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Indore Develops Cool Roof Technology": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "hr-cool-57": {
+  "url": "https://www.preventionweb.net/news/india-keeping-it-cool-models-city-cool-roofprograms",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-05",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Models for city cool roof programs": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "hr-cool-60": {
+  "url": "https://scroll.in/article/967946/indias-programme-to-create-200-urban-forests-has-seen-no-progressin-fouryears",
+  "status": "OK",
+  "http": 200,
+  "checked": "2026-12-05",
+  "archive": "",
+  "title": "India’s programme to create 200 urban forests has seen no progress in four years",
+  "found": {
+   "India’s programme to create 200 urban": true
+  },
+  "around": [
+   "s repeal of anti-conversion law: Report 5 Delimitation: SC refuses to restrain 7 Rajya Sabha MPs who switched from AAP to BJP from voting 6 ‘Maatrubhumi: May War Rest In Peace’ review: Salman Khan brings an ‘It’s done, bro’ vibe to conflict 7 13 writers, activists return honours over NCP(SP)’s support for delimitation bill 8 ‘Dalimb’ review: An unconvincing thriller about a missing child and a fugitive madman 9 ‘Maatrubhumi’ film producers move SC against HC order barring song 10 Is the middle-class being taxed unfairly? A former Finance Secretary has answers in his new book urban development India’s programme to create 200 urban forests has seen no progress in four years But Pune’s Warje forest and Delhi’s Aravalli park offer good models for growth. Neeta Lal Jul 20, 2020 07:30 pm Share Share on Facebook Share on X Share on LinkedIn Share on BlueSky Share on Threads Share on Reddit Copy Link Email Print Add Scroll on Google iOS App Android App Existing green spaces, like Mumbai s Aarey Colony, are also under threat of indiscriminate development. | Wikimedia Commons During the virtual celebration of World Environment Day on June 5, Prakash Javadekar, India’s Minister for Environment, Forests and Climate Change, launched the Nagar Van project. The scheme aims to create urban forest cover in 200 cities across the country in the next five years. Oddly enough, in 2016 Javadekar launched the exact same scheme at a commemorative function at the Sanjay Gandhi National Park in Boriva",
+   "India’s programme to create 200 urban forests has seen no progress in four years Become A Member Gift Membership Gift Membership Gift Membership Sign In Become A Member Home Common Ground The Latest Members-Only Video Eco India The Reel Magazine Trending Trending Review: The real stars of ‘Eetha’ are behind the scenes Nandini Ramnath Green energy push is crowding Maharashtra’s Western Ghats with pumped storage projects Lisann Dias Why aren’t Hindi speakers outraged that their vote will be worth half that of a South Indian’s? Shoaib Daniyal Karnataka Cabinet approves repeal of anti-conversion law: Report Scroll Staff Delimitation: SC refuses to restrain 7 Rajya Sabha MPs who switched from AAP to BJP from voting Scroll Staff ‘Maatrubhumi: May War Rest In Peace’ review: Salman Khan brings an ‘It’s done, bro’ vibe to conflict Nandini Ramnath 13 writers, activists return honours over NCP(SP)’"
+  ],
+  "opening": "India’s programme to create 200 urban forests has seen no progress in four years Become A Member Gift Membership Gift Membership Gift Membership Sign In Become A Member Home Common Ground The Latest Members-Only Video Eco India The Reel Magazine Trending Trending Review: The real stars of ‘Eetha’ are behind the scenes Nandini Ramnath Green energy push is crowding Maharashtra’s Western Ghats with pumped storage projects Lisann Dias Why aren’t Hindi speakers outraged that their vote will be worth half that of a South Indian’s? Shoaib Daniyal Karnataka Cabinet approves repeal of anti-conversion law: Report Scroll Staff Delimitation: SC refuses to restrain 7 Rajya Sabha MPs who switched from AAP to BJP from voting Scroll Staff ‘Maatrubhumi: May War Rest In Peace’ review: Salman Khan brings an ‘It’s done, bro’ vibe to conflict Nandini Ramnath 13 writers, activists return honours over NCP(SP)’s support for delimitation bill Scroll Staff ‘Dalimb’ review: An unconvincing thriller about a missing child and a fugitive madman Scroll Staff ‘Maatrubhumi’ film producers move SC against HC order barring song Scroll Staff Is the middle-class being taxed unfairly? A former Finance Secretary has answers in his new book Subhash Chandra Garg ‘O Saathi Re’ review: A lot is said and little is clear as a marriage is tested by infidelity Udita Jhunjhunwala Harsh Mander: Beards and skull caps have become targets for hate, violence in India Harsh Mander We Need Your Help Scroll has produced award-winn"
+ },
+ "hr-cool-61": {
+  "url": "https://www.nrdc.org/sites/default/files/ahmedabad-heataction-plan-2018.pdf",
+  "status": "FAIL",
+  "http": 404,
+  "checked": "2026-12-05",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Guide to extreme heat planning in": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "hr-cool-62": {
+  "url": "https://ndma.gov.in/sites/default/files/2020-08/heatwave-report-dec2019.pdf",
+  "status": "FAIL",
+  "http": "UND_ERR_CONNECT_TIMEOUT",
+  "checked": "2026-12-05",
+  "archive": "https://web.archive.org/web/20250502174344/https://www.ndma.gov.in/sites/default/files/2020-08/heatwave-report-dec2019.pdf",
+  "title": "",
+  "found": {
+   "Mitigation & Management of Heat Wave": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "hr-cool-64": {
+  "url": "https://www.frost.com/wp-content/uploads/2018/09/Dynamics-of-the-Indian-Fan-Market_EDT.pdf",
+  "status": "OK",
+  "http": 200,
+  "checked": "2026-12-05",
+  "archive": "https://web.archive.org/web/20240916172833/https://www.frost.com/wp-content/uploads/2018/09/Dynamics-of-the-Indian-Fan-Market_EDT.pdf",
+  "title": "",
+  "found": {
+   "Dynamics of the Indian Fan Market": true
+  },
+  "around": [
+   "Dynamics of the Indian Fan Market Final Report July 2018 Introduction This report talks about the current size and segmentation of the fan market in India. It highlights the market growth till FY22. It gives product and price segmentations of the fan market in FY17 and FY22. Major drivers, restraints, trends, and market share analysis are also covered. Geography India Base Year FY17 Forecast FY18-FY22 Price Segmentation Ceiling Fans Product Segmentation Table, Wall, and Pedestal Fans Others (Domestic Exhaust and Industrial) Economy • Less than INR 1,500 Standard • INR 1,500 – INR 2,499 Premium • INR 2,500 and above 2 Indian Fan Market—Market Size Indian Fan Market Size and Forecast (INR Cr) 12,900 11,420 10,110 CAGR (FY12-17): 10.97% CAGR (FY 17-22): 13.01% 4,160 4,620 5,120 FY12 FY13 FY14 5,690 FY15 6,310 FY16 7,000 FY17 7,910 FY18 8,940 FY19 FY20 FY21 FY22 • India is a tropical country"
+  ],
+  "opening": "Dynamics of the Indian Fan Market Final Report July 2018 Introduction This report talks about the current size and segmentation of the fan market in India. It highlights the market growth till FY22. It gives product and price segmentations of the fan market in FY17 and FY22. Major drivers, restraints, trends, and market share analysis are also covered. Geography India Base Year FY17 Forecast FY18-FY22 Price Segmentation Ceiling Fans Product Segmentation Table, Wall, and Pedestal Fans Others (Domestic Exhaust and Industrial) Economy • Less than INR 1,500 Standard • INR 1,500 – INR 2,499 Premium • INR 2,500 and above 2 Indian Fan Market—Market Size Indian Fan Market Size and Forecast (INR Cr) 12,900 11,420 10,110 CAGR (FY12-17): 10.97% CAGR (FY 17-22): 13.01% 4,160 4,620 5,120 FY12 FY13 FY14 5,690 FY15 6,310 FY16 7,000 FY17 7,910 FY18 8,940 FY19 FY20 FY21 FY22 • India is a tropical country making fans a necessity. Thus, the fan industry in India is well-established and has shown significant growth over the years. • The industry grew at 9% CAGR from FY12-FY17 to reach a size of ~55 million in FY17. • Profit realizations increased only 3.0-3.5% annually in the last 2 years due to a parallel rise in raw material prices. • However, going forward, realizations for the sector are due to increase substantially as share of premium fans rise from current 6-8% levels to more than 15-20% over the next 3-5 years. Source: Frost & Sullivan Analysis 3 Growth Drivers and Market Trends Drivers "
+ },
+ "hr-cool-67": {
+  "url": "https://www.tabreed.ae/news/tabreed-partners-ifc-expansion-india/",
+  "status": "OK",
+  "http": 200,
+  "checked": "2026-12-05",
+  "archive": "https://web.archive.org/web/20241015090508/https://www.tabreed.ae/news/tabreed-partners-ifc-expansion-india/",
+  "title": "Tabreed Partners with IFC for Expansion in India | tabreed",
+  "found": {
+   "Tabreed Partners with IFC for Expansion": true
+  },
+  "around": [
+   "Tabreed Partners with IFC for Expansion in India | tabreed Skip to main content --> عربي search search Main navigation Who We Are What We Do Investor Relations Overview Financials Shares Governance Fixed Income Sustainability & ESG Secondary Menu Careers Customers Media Suppliers Contact Us Overview Financials Shares Governance Fixed Income west Back calendar_month December 20, 2021 Tabreed Partners with IFC for Expansion in India Abu Dhabi, UAE, 20 December 2021 : National Central Cooling Company PJSC (DFM: Tabreed) has finalised a significant strategic partnership with the International Finance Corporation (IFC), a member of the World Bank Group and the largest global development institution focused on the private sector in emerging markets. Since its establishment in 1956, IFC has invested more than $321 billion in emerging markets. The partnership will include ownership of Tabreed India, currently a wholly owned subsidiary of Tabreed, being transferred to a new holding company established in Singapore to be jointly owned by Tabreed (75%) and IFC (25%). The holding company will be established with initial equity commitments from the partners of US$100 million with a mandate to invest in projects of up to approximately $400 million over the next five years, target"
+  ],
+  "opening": "Tabreed Partners with IFC for Expansion in India | tabreed Skip to main content --> عربي search search Main navigation Who We Are What We Do Investor Relations Overview Financials Shares Governance Fixed Income Sustainability & ESG Secondary Menu Careers Customers Media Suppliers Contact Us Overview Financials Shares Governance Fixed Income west Back calendar_month December 20, 2021 Tabreed Partners with IFC for Expansion in India Abu Dhabi, UAE, 20 December 2021 : National Central Cooling Company PJSC (DFM: Tabreed) has finalised a significant strategic partnership with the International Finance Corporation (IFC), a member of the World Bank Group and the largest global development institution focused on the private sector in emerging markets. Since its establishment in 1956, IFC has invested more than $321 billion in emerging markets. The partnership will include ownership of Tabreed India, currently a wholly owned subsidiary of Tabreed, being transferred to a new holding company established in Singapore to be jointly owned by Tabreed (75%) and IFC (25%). The holding company will be established with initial equity commitments from the partners of US$100 million with a mandate to invest in projects of up to approximately $400 million over the next five years, targeting a portfolio of approximately 100,000 refrigeration tonnes (RT) servicing industrial, commercial and retail developments across India. IFC and Tabreed have agreed investment eligibility criteria which include ro"
+ },
+ "hr-cool-69": {
+  "url": "https://www.thehindu.com/business/eesl-gail-ink-trigeneration-project-mou/article31742394.ece",
+  "status": "OK",
+  "http": 200,
+  "checked": "2026-12-05",
+  "archive": "https://web.archive.org/web/20221208181302/https://www.thehindu.com/business/eesl-gail-ink-trigeneration-project-mou/article31742394.ece",
+  "title": "EESL, GAIL ink trigeneration project MoU - The Hindu",
+  "found": {
+   "GAIL ink trigeneration project MoU": true
+  },
+  "around": [
+   "he week, reviews, excerpts, new titles and features. SEE ALL NEWSLETTERS Children Elections SECTION Elections Assam Kerala Puducherry Tamil Nadu West Bengal Food SECTION Food Dining Features Guides Recipes Environment Real Estate Agriculture Brandhub SECTION Brandhub PR Release Connect with us The Hindu Best Places to Work Weather News December 5, 2026 e-Paper Search for topics, people, articles... India World Sport Entertainment Data Health Opinion Science Premium Videos Podcast Photos Visual Stories Specials TH Explains eBooks TH Games Newsletters Lit For Life The Huddle Home Business EESL, GAIL ink trigeneration project MoU Published - June 03, 2020 10:59 pm IST - MUMBAI Special Correspondent READ LATER SEE ALL Remove GAIL (India) Ltd. and Energy Efficiency Services Ltd. (EESL) have signed a memorandum of understanding (MoU) for cooperation in development of trigeneration projects in India. The MoU aims at building a closer strategic partnership between the two companies by jointly exploring business opportunities in trigeneration business segment in India. Trigeneration or combined cooling, heat and power (CCHP) typically involves natural gas-fired generators to produce electricity. The waste heat from flue gas is recovered to produce hot water/ steam which in turn is used for heating purposes and also in absorption chillers for cooling. GAIL and EESL shall jointly undertake studies and if found viable, an equal joint venture will be incorporated for undertak ing trigener",
+   "EESL, GAIL ink trigeneration project MoU - The Hindu You are logged in Loading... LOGOUT You don’t have any Active Subscription. Subscribe now Subscribed with another email? Logout and Login with that one. Your active subscription(s) Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription Products you've access to Additional Subscription Benefits eBooks Webinars Newsletters Games Monthly Digest Account Settings Go to My Account Bookmarks Manage Subscriptions Need help with your subscription? customersupport@thehindu.co.in 1800 102 1878 Weather News December 5, 2026 e-Paper LOGIN Account eBooks Subscribe Search Live Now News SECTION News India World States Cities TOPICS Israel-US strikes on Iran Delimitation Ground Zero Spotlight NEWSLETTER The View From India Looking at World Affairs from the Indian perspective. SEE ALL NEWSLETTERS"
+  ],
+  "opening": "EESL, GAIL ink trigeneration project MoU - The Hindu You are logged in Loading... LOGOUT You don’t have any Active Subscription. Subscribe now Subscribed with another email? Logout and Login with that one. Your active subscription(s) Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription Products you've access to Additional Subscription Benefits eBooks Webinars Newsletters Games Monthly Digest Account Settings Go to My Account Bookmarks Manage Subscriptions Need help with your subscription? customersupport@thehindu.co.in 1800 102 1878 Weather News December 5, 2026 e-Paper LOGIN Account eBooks Subscribe Search Live Now News SECTION News India World States Cities TOPICS Israel-US strikes on Iran Delimitation Ground Zero Spotlight NEWSLETTER The View From India Looking at World Affairs from the Indian perspective. SEE ALL NEWSLETTERS States Cities Entertainment SECTION Entertainment Art Dance Movies Music Reviews Theatre NEWSLETTER First Day First Show News and reviews from the world of cinema and streaming. SEE ALL NEWSLETTERS Opinion SECTION Opinion Editorial Cartoon Columns Comment Interview Lead Letters Open Page Corrections & Clarifications Business SECTION Business Agri-Business Economy Industry Markets Budget Sport SECTION Sport Cricket Football Hockey Tennis Athletics Motorsport Races Other Sports TOPICS Between Wickets Technology SECTION Technology Gadgets Internet NEWSLETTER Today s Cache Your download of "
+ },
+ "hr-cool-71": {
+  "url": "https://terrepolicycentre.com/Warje-Urban-Forestry.asp",
+  "status": "FAIL",
+  "http": 404,
+  "checked": "2026-12-05",
+  "archive": "https://web.archive.org/web/20230324033504/https://terrepolicycentre.com/Warje-Urban-Forestry.asp",
+  "title": "",
+  "found": {
+   "Warje Urban Forestry": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "hr-cool-72": {
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1658114",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-05",
+  "archive": "https://web.archive.org/web/20241209211913/https://pib.gov.in/PressReleasePage.aspx?PRID=1658114",
+  "title": "Press Release Page | Press Information Bureau",
+  "found": {
+   "Cold Storage Facilities in the Country": true
+  },
+  "around": [
+   " 180 611831 28 Sikkim 2 2100 29 Tamil Nadu 183 382683 30 Telangana 74 410905 31 Tripura 14 46354 32 Uttar Pradesh 2406 14714235 33 Uttrakhand 55 191314 34 West Bengal 514 5947311 8186 37425097 (Source: Directorate of Marketing and Inspection (DMI) upto 2009, National Horticulture Board (NHB), National Horticulture Mission (NHM), Horticulture Mission for North East & Himalayan (HMNEH) & Ministry of Food Processing Industries (MoFPI)) ****** (Release ID: 1658114) Visitor Counter : 21601 Read this release in: Assamese , Tamil Share -- words | -- min read Ministry of Agriculture & Farmers Welfare Cold Storage Facilities in the Country Posted On: 23 SEP 2020 1:46PM by PIB Delhi As per available information, there are 8186 number of cold storages with capacity of 374.25 Lakh MT is available in the country for storing perishable horticulture produce like fruits and vegetables. State/UT wise details of cold storage is at Annexure I. The information regarding capacity utilization, real time data regarding availability, cost etc on cold storage facilities for farmers and traders etc. is not centrally maintained by the Ministry. There is no real-time monitoring System. A study on All India Cold-chain Infrastructure Capacity (AICIC-2015) carried out by NABARD Consultancy Service (NABCONS) assessed requirement of 350 lakh MT capacity of cold storage for perishable fruits and vegetables. Currently, there is 374.25 Lakh MT capacity of cold storages is available in the country. Government is",
+   "Press Release Page | Press Information Bureau Ministry of Agriculture & Farmers Welfare Cold Storage Facilities in the Country Posted On: 23 SEP 2020 1:46PM by PIB Delhi As per available information, there are 8186 number of cold storages with capacity of 374.25 Lakh MT is available in the country for storing perishable horticulture produce like fruits and vegetables. State/UT wise details of cold storage is at Annexure I. The information regarding capacity utilization, real time data regarding availability, cost etc on cold storage facilities for farmers and traders etc. is not centrally maintained by the Ministry. There is no real-time monitoring System. A study on All India Cold-chain Infrastructure Capacity (AICIC-2015) carried out by NABARD Consultancy Service (NABCONS) assessed requirement of 350 lakh MT capacity of cold storage for perishable fruits and vegetables. Currently, there is 374.25 Lakh MT capacity of cold storages is available in the country. Government is"
+  ],
+  "opening": "Press Release Page | Press Information Bureau Ministry of Agriculture & Farmers Welfare Cold Storage Facilities in the Country Posted On: 23 SEP 2020 1:46PM by PIB Delhi As per available information, there are 8186 number of cold storages with capacity of 374.25 Lakh MT is available in the country for storing perishable horticulture produce like fruits and vegetables. State/UT wise details of cold storage is at Annexure I. The information regarding capacity utilization, real time data regarding availability, cost etc on cold storage facilities for farmers and traders etc. is not centrally maintained by the Ministry. There is no real-time monitoring System. A study on All India Cold-chain Infrastructure Capacity (AICIC-2015) carried out by NABARD Consultancy Service (NABCONS) assessed requirement of 350 lakh MT capacity of cold storage for perishable fruits and vegetables. Currently, there is 374.25 Lakh MT capacity of cold storages is available in the country. Government is implementing following schemes under which financial assistance is provided for setting up of cold storages throughout the country to bridge the gap between availability and required cold storage capacity: Mission for Integrated Development of Horticulture (MIDH): Department of Agriculture Cooperation & Farmers Welfare is implementing Mission for Integrated Development of Horticulture (MIDH) under which financial assistance is provided for various horticulture activities including setting up of cold storag"
+ },
+ "hr-cool-73": {
+  "url": "http://nccd.gov.in/PDF/ComprehensiveNote.pdf",
+  "status": "FAIL",
+  "http": "ECONNREFUSED",
+  "checked": "2026-12-05",
+  "archive": "https://web.archive.org/web/20221209071309/https://nccd.gov.in/PDF/ComprehensiveNote.pdf",
+  "title": "",
+  "found": {
+   "Comprehensive Note on Creation and Management": true
+  },
+  "around": [
+   " Comprehensive Note on Creation and Management of Cold Chain Infrastructure for Agriculture & Allied Sectors 1. Availability of Cold Storages Cold Storage development in India from the year 2004 to 2012 is shown in table given below. Year Previous Years 2004 2007 2009 2010 2011 2012# No. of Cold Storages 2607 Installed Capacity In lakh MT (Cumulative) 54.02 4748 5316 5381 5837 6156 6307 195.52 233.34 244.50* 269.03@ 286.82@ 301.10 Source: * Directorate of Marketing and Inspection upto 2009 @ includes only NHB and NHM assisted cold storages during 2009-10 and 2010-11 # As on 01.09.2012 Of the 300.05 lakh MT cold storage capacity, nearly 140.00 lakh MT has been created between 2000 – 2011 on account of interventions by National Horticulture Board (NHB), National Horticulture Mission (NHM), Horticulture Mission on North East and Himalayan States (HMNEH), Agricultural and Processed Food Produ"
+  ],
+  "opening": " Comprehensive Note on Creation and Management of Cold Chain Infrastructure for Agriculture & Allied Sectors 1. Availability of Cold Storages Cold Storage development in India from the year 2004 to 2012 is shown in table given below. Year Previous Years 2004 2007 2009 2010 2011 2012# No. of Cold Storages 2607 Installed Capacity In lakh MT (Cumulative) 54.02 4748 5316 5381 5837 6156 6307 195.52 233.34 244.50* 269.03@ 286.82@ 301.10 Source: * Directorate of Marketing and Inspection upto 2009 @ includes only NHB and NHM assisted cold storages during 2009-10 and 2010-11 # As on 01.09.2012 Of the 300.05 lakh MT cold storage capacity, nearly 140.00 lakh MT has been created between 2000 – 2011 on account of interventions by National Horticulture Board (NHB), National Horticulture Mission (NHM), Horticulture Mission on North East and Himalayan States (HMNEH), Agricultural and Processed Food Products Export Development and Authority (APEDA), Ministry of Food Processing Industries (MoFPI) and Department of Animal Husbandry and fisheries (DAHD). Agency wise details of Cold Storages/CA/MA Infrastructure created (2009-12)* Name of Number of New Cold Capacity created Govt. Subsidy Scheme Storages/CA/MA ( lakh MT) (Rs. in crore) infrastructure NHM 4,51 24.35 3,25.91 NHB 5,28 28.28 1,64.08 HMNEH 9 0.41 7.35 NCDC 5 0.22 3.19 MoFPI 49 2.32 1,46.71 APEDA 24 0.02 12.09 Total 1,066 55.60 6,59.33 *up to 31.03.2012 1 2. Requirement scenario National Spot Exchange (NSE) undertook a study in December"
+ },
+ "hr-cool-76": {
+  "url": "https://www.medicalbuyer.co.in/india-begins-augmenting-its-cold-chain-capacity/",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-05",
+  "archive": "https://web.archive.org/web/20221208204819/https://www.medicalbuyer.co.in/india-begins-augmenting-its-cold-chain-capacity/",
+  "title": "",
+  "found": {
+   "India begins augmenting its cold chain": true
+  },
+  "around": [
+   "and Reagents LIFE SCIENCES Industry DNA Sequencers Electrophoresis Flow Cytometers HPLC Systems Mass Spectrometers Microarry Systems Thermal Cyclers Others Blood Banks Blood Gas Electrolyte Biomedical Refrigerators and Freezers Blood Bank Centrifuges Blood Cell Separators Blood Collection Equipment & Devices Daily News Headlines of The Day Company News International Circuit Trends Editor’s Desk Editorials MB’s Take Perspective Buyers Speak Industry Speaks Reports Buyer’s Guide MedTech In Vitro Diagnostics Life Sciences Device & Utilities Blood Bank Archive Videos COVID-19 Headlines of The Day India begins augmenting its cold chain capacity October 30, 2020 From the lab to the jab, the much awaited Covid-19 vaccine would need continuous sterile refrigeration to remain potent and safe. Hence, both government and private sector players have begun to ramp up capacities in this area. Experts and industry are divided on their assessment of India’s cold chain capabilities. While some feel that India already has a robust cold chain, thanks to its universal immunisation programme (UIP), others say that existing pharma cold chain capacities may not be adequate. The availability of power in the hinterland is also a concern. According to rough estimates, nearly 3 billion people in developing countries will miss out on the Covid-19 vaccine as they live in locations which lack adequate temperature-controlled storage for a mass vaccination campaign. Mapping India’s cold chain capabilities A",
+   " India begins augmenting its cold chain capacity - Medical Buyer MedTech Industry Anesthesia Equipment Blood Gas Electrolyte Cath Labs CT Scanners Defibrilators Dialysis Equipment ECG Equipment Endoscopy Equipment Infusion Pumps MRI Equipment Neonatal Equipment Nuclear Medicine Equipment OR Equipment Oxygen Concentrators Patient Monitoring Equipment SDB Equipment Ultrasound Equipment Ventilators X-ray Equipment Devices & Utilities IVD Industry Biochemistry Instruments and Reagents Coagulation Instruments and Reagents Hematology Instruments and Reagents Immunochemistry Instruments and Reagents Laboratory Watch Microbiology Instruments and Reagents Molecular Diagnostics Urinalysis Instruments and Reagents Life Sciences Industry DNA Sequencers Electrophoresis Flow Cytometers HPLC Systems Mass Spectrometers Microarry Systems Thermal Cyclers Others Blood Banks Biomedical Refrigerators and Freezers Blood Bank Centrifuges Blood Cell Separators Blood Collection Equipment & Devices Plasma Agitator Daily News Headlines of The Day Company News International Circuit Trends Editor’s Desk Editorial MB’s Take Perspective Buyers Speak Industry Speaks Buyer’s Guide 2021 MedTech 2021 In Vitro Diagnostics 2021 Devices & Utilities 2021 Blood Bank 2021 Life Sciences Reports Archive COVID-19 Videos Management Editorial Team Contact Us Disclaimer Connect with us Medical Buyer India begins augmenting its cold chain capacity PM Modi to dedicate 3 national Ayush institutes to nation on Dec 11 India will make significant investment in R D for future pandemic NATHEALTH seeks rationalisation of GST for healthcare sector India could experience heatwaves that break human survivability limit Three super specialty hospitals to come up in Hyderabad AP minister seeks Centre’s financial support for 17 new medical colleges MedTech manufacturers seek a flat 12% GST on medical devices Winter session: 16 Bills on govt agenda; Cong to seek discussion on China Health ministry’s eSanjeevani records 8 crore teleconsultations Blackstone, Manipal, Max, Sheares, among potential buyers of stake in KIMS Kerala government to upgrade Tata Covid hospital at Kasargod After AIIMS, hackers attacked top medical body website 6K times Azim Premji Foundation enters healthcare India to leverage "
+  ],
+  "opening": " India begins augmenting its cold chain capacity - Medical Buyer MedTech Industry Anesthesia Equipment Blood Gas Electrolyte Cath Labs CT Scanners Defibrilators Dialysis Equipment ECG Equipment Endoscopy Equipment Infusion Pumps MRI Equipment Neonatal Equipment Nuclear Medicine Equipment OR Equipment Oxygen Concentrators Patient Monitoring Equipment SDB Equipment Ultrasound Equipment Ventilators X-ray Equipment Devices & Utilities IVD Industry Biochemistry Instruments and Reagents Coagulation Instruments and Reagents Hematology Instruments and Reagents Immunochemistry Instruments and Reagents Laboratory Watch Microbiology Instruments and Reagents Molecular Diagnostics Urinalysis Instruments and Reagents Life Sciences Industry DNA Sequencers Electrophoresis Flow Cytometers HPLC Systems Mass Spectrometers Microarry Systems Thermal Cyclers Others Blood Banks Biomedical Refrigerators and Freezers Blood Bank Centrifuges Blood Cell Separators Blood Collection Equipment & Devices Plasma Agitator Daily News Headlines of The Day Company News International Circuit Trends Editor’s Desk Editorial MB’s Take Perspective Buyers Speak Industry Speaks Buyer’s Guide 2021 MedTech 2021 In Vitro Diagnostics 2021 Devices & Utilities 2021 Blood Bank 2021 Life Sciences Reports Archive COVID-19 Videos Management Editorial Team Contact Us Disclaimer Connect with us Medical Buyer India begins augmenting its cold chain capacity PM Modi to dedicate 3 national Ayush institutes to nation on Dec 11 India wi"
+ },
+ "hr-cool-77": {
+  "url": "https://www.itln.in/building-agile-and-scalable-pharma-cold-chain-logistics",
+  "status": "OK",
+  "http": 200,
+  "checked": "2026-12-05",
+  "archive": "https://web.archive.org/web/20251112050743/https://www.itln.in/building-agile-and-scalable-pharma-cold-chain-logistics",
+  "title": "Building agile and scalable pharma cold chain",
+  "found": {
+   "Building agile and scalable pharma cold": true
+  },
+  "around": [
+   "Building agile and scalable pharma cold chain Advertisment Digital Copy Newsletter Events Login --> --> 0 Bookmarks Profile Log Out Subscribe Latest News Aviation Railway Road Shipping People Technology Warehousing Pharma E-Commerce Automobile Latest News Aviation Railway Road Shipping People Technology Warehousing Pharma E-Commerce Automobile Authors Powered by : Logistics Building agile and scalable pharma cold chain Indian pharma cold chain players are extremely positive about the growth of their industry due to innovations in pharma manufacturing and the degree of demand this brings to the table. However, they are also agnostic about the shortcomings and challenges in the present temp-controlled supply chain. by Libin Chacko Kurian by Libin Chacko Kurian 26 May 2021 12:44 IST Link copied! Copy failed! Indian pharma cold chain players are extremely positive about the growth of their industry due to innovations in pharma manufacturing and the degree of demand this brings to the table. However, they are also agnostic about the shortcomings and challenges in the present temp-controlled supply chain. Stimulated by the Covid-19 pandemic, Indian temperature-controlled logistics is going through a generational change. Moving away from the traditional fragmented"
+  ],
+  "opening": "Building agile and scalable pharma cold chain Advertisment Digital Copy Newsletter Events Login --> --> 0 Bookmarks Profile Log Out Subscribe Latest News Aviation Railway Road Shipping People Technology Warehousing Pharma E-Commerce Automobile Latest News Aviation Railway Road Shipping People Technology Warehousing Pharma E-Commerce Automobile Authors Powered by : Logistics Building agile and scalable pharma cold chain Indian pharma cold chain players are extremely positive about the growth of their industry due to innovations in pharma manufacturing and the degree of demand this brings to the table. However, they are also agnostic about the shortcomings and challenges in the present temp-controlled supply chain. by Libin Chacko Kurian by Libin Chacko Kurian 26 May 2021 12:44 IST Link copied! Copy failed! Indian pharma cold chain players are extremely positive about the growth of their industry due to innovations in pharma manufacturing and the degree of demand this brings to the table. However, they are also agnostic about the shortcomings and challenges in the present temp-controlled supply chain. Stimulated by the Covid-19 pandemic, Indian temperature-controlled logistics is going through a generational change. Moving away from the traditional fragmented cold storages, India is well-positioned to achieve much more organised, integrated modern cold chain facilities across its geography. However, the Covid-19 pandemic has also shown the shortcomings in the Indian cold chain "
+ },
+ "hr-cool-80": {
+  "url": "https://www.business-standard.com/article/economy-policy/cold-storage-capacity-expands-rs-21-000-crore-investment-lined-up-by-2023-119032200623_1.htm",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-05",
+  "archive": "",
+  "title": "",
+  "found": {
+   "000 crore investment lined up by": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "hr-cool-81": {
+  "url": "https://www.nccd.gov.in/PDF/E&Y-Report-Reefer-Transport.pdf",
+  "status": "OK",
+  "http": 200,
+  "checked": "2026-12-05",
+  "archive": "https://web.archive.org/web/20251212011609/https://nccd.gov.in/PDF/E&Y-Report-Reefer-Transport.pdf",
+  "title": "NCCD",
+  "found": {
+   "bottlenecks and solutions": false
+  },
+  "around": [],
+  "opening": "NCCD NCCD"
+ },
+ "hr-cool-83": {
+  "url": "https://shaktifoundation.in/wp-content/uploads/2019/04/Cold-chain-in-India-Report.pdf",
+  "status": "OK",
+  "http": 200,
+  "checked": "2026-12-05",
+  "archive": "https://web.archive.org/web/20221208172955/https://shaktifoundation.in/wp-content/uploads/2019/04/Cold-chain-in-India-Report.pdf",
+  "title": "",
+  "found": {
+   "Promoting Clean and Energy": true
+  },
+  "around": [
+   "Prof. Toby Peters, Shakti Sustainable Energy Foundation and MP Ensystems Advisory Pvt. Ltd. PROJECT TEAM Shakti Sustainable Energy Foundation: Mr. Shubhashish Dey, Ms. Chetna Nagpal and Ms. Nandini Sharma University of Birmingham: Prof. Toby Peters MP Ensystems Advisory Pvt. Ltd.: Dr. Mahesh Patankar, Dr. Roshni Udyavar Yehuda, Mr. Chinmay Chattbar, Mr. Shirish Deshpande, Ms. Ira Prem, and Ms. Smitha Lobo Partner organizations: NABCONS: Mr. Samrat Mukherjee and Mr. AmareshDey ACR Project Consultants Pvt. Ltd.: Mr. Arvind Surange, Ms. Aditi Surange, Mr. Harshal Surange MPEnsystems, et al 2019. Promoting Clean and Energy Efficient Col-Chain in India, MP Ensystems, Shakti Sustainable Energy Foundation and University of Birmingham (2019) PROMOTING CLEAN AND ENERGY EFFICIENT COLD-CHAIN IN INDIA | 5 FOREWORD BY Toby Peters and Pawanexh Kohli Professor Pawanexh Kohli, CEO & Advisor, National Centre for Cold-chain Development and Visiting Professor, Post-harvest logistics, University of Birmingham, and Toby Peters, Professor in Cold Economy, University of Birmingham T oday compared with the start of the 1960s, India now harvests 40 times as much tomato; 14 times more potato; 8 times more wheat; three times as much in poultry and meat, 13 times more fish; 8 times more milk, and almost 40 times more eggs. India’s food production has massively outpaced population growth which grew 2.8 times from 461 million in 1961. In India, despite sufficient and surplus production, under-nutrition prevails and hunger is not eradicated. An underlying problem is that historically we have correlated population (or demand), with food production ",
+   "value to the customer; and must achieve this with minimum environmental impact. However, here is the conundrum. While food lost in the delivery chain is avoidable through use of technology, cold-chain itself is an energy intensive application, often relying on diesel for off-grid and on-vehicle cooling. Any indiscriminate use of technology can lead to undesired hazards. Future development must harness the portfolio of renewable energy resources, new thermally-focused energy systems, innovative thermal management; not merely focus on optimising its existing fuel or electricity consumption. 6 | PROMOTING CLEAN AND ENERGY EFFICIENT COLD-CHAIN IN INDIA How to use the integrated components of storage and transport for cross-geography access or distance-price arbitrage, time-arbitrage or even cross-seasonal trading becomes as important as the physical infrastructure to flow of food from farm to fork. Within this, the infrastructure is only half the solution. Equally important is, the flow of key information from wholesaler, retailer or consumer to producer – from fork to farm - which can help shape time of planting and harvest as well as choice of produce to grow. This will drive resource conscious robust business models and viable financing models to underpin the investment in clean cold-chain. But whereas the cold-chain will morph over time, driven by market demand, the motivation for specific interventions should not simply be to accelerate deployment, but also address the challenge outlined above: the need to deliver market connectivity in an environmentally sustainable way. We welcome the opportunity to be associated and involved in this study by Shakti Foundation to explore how India can build out clean cold-chains. PROMOTING CLEAN AND ENERGY EFFICIENT COLD-CHAIN IN INDIA | 7 PREFACE BY Krishan Dhawan CEO, Shakti Sustainable Energy Foundation T he Government of India (GoI) has placed substantial emphasis on increasing farmers’ income by 2022 through productivity gains. In 2016, the GoI launched ‘Operation Green’ to support agri-logistics, food processing units and food producer organizations. Developing “cold chains” is one of the key measures under “Operation Green” to arrest food loss from the farm gate to consumers. Cold-chains are expected to proliferate rapidly in India during the next few years through a combination of market and policy driven efforts. According to India’s Cooling Action Plan, under a business-as-usual scenario, the energy consumption and greenhouse gas emissions from cold-chains is likely to increase manifold by 2037. But unplanned investments in the cold-chain sector can cre",
+   "nal Centre for Cold-chain Development National Institution for Transforming India Nationally Determined Contribution Ozone Depleting Potential Ozone Depleting Substances Phase Change Material Quick Serving Restaurants Refrigerated Transport Small Farmer’Agri-Business Consortium, Haryana System for Low Temperature Strength, Weakness, Opportunity and Threats University of Birmingham Vapour Absorption Machines Vapor Compression Cycle Variable Frequency Drive Vapour Heat Treatment World Resources Institute Zero energy cool chambers NOTE: Currency equivalence considered in the report: 1 US $ = `70 PROMOTING CLEAN AND ENERGY EFFICIENT COLD-CHAIN IN INDIA | 9 CONTENTS 1: About this Study 11 1.1 Goals and Objectives 11 1.2 Methodology 11 1.3 Structure of the Report 13 2: Context of Cold-Chains in India 15 2.1 Background 15 2.2 Indian Agriculture Scenario and Food Wastage 15 2.3 Doubling Farmers’ Income 16 2.4 What is a Cold-Chain? 18 2.5 Gaps in Existing Cold-chain 22 2.6 Existing Cooling Technologies in Cold-Chain 23 2.7 Support from Government 27 3: Business-As-Usual of Cold-Chains 31 3.1 Empirical Evidence from Haryana 31 3.2 Understanding Cold-Chain through Case Studies 33 3.3 SWOT Analysis of existing Business Models 35 4: Technology Horizons 41 4.1 Energy Efficient and Clean Cold-Chain 41 4.2 Technology Horizons 41 4.3 Technology Assessment Methodology 52 5: New Business Propositions and Recommendations 55 5.1 Recommendations and Proposed business models 55 5.2 Develop Living Laboratories 58 5.3 Training and development 59 5.4 Facilitate Hackathons 62 5.5 Recommended government action to support clean cold-chain implementation 62 6: References 65 Annexure 69 A. List of Technology Providers/ Consultants and Related Institutions 69 B. Specific Terminologies Related to Cold-Chain 70 C. Commonly Used Refrigerants Along with Their Environmental Impacts 73 D. Model Cold-chain Facility - Pack House with 250 MT Cold Storage 74 E. Existing Agricultural Applications 84 F. Stakeholders Consultation 86 G. Imparting Knowledge on High-value Products 111 10 | PROMOTING CLEAN AND ENERGY EFFICIENT COLD-CHAIN IN INDIA LIST OF TABLES Table 1: Post-Harvest Infrastructure Protocols for Selected Products and list of Products Selected 20 Table 2: Energy Demand throughout a typical vegetable chain 21 Table 3: Cold-chain Infrastructure gap 23 Table 4: Theoretical relationship between temperature, respiration rate and deterioration rate of a non-chilling sensitive fresh commodity 24 Table 5: Key characteristics of different cooling technologies 24 Table 6: Non-mechanical technologies available for cooling at small and large scale 27 Table 7: Schemes from the Central Government and the Government of Haryana 28 Table 8: SWOT analysis of various types of existing business models 40 Table 9: Clean Cold-chain technologies 43 Table 10: List of Technology Providers/ Consultants and Related Institutions 69 Table 11: Definitions and used in the sector 70 Table 1",
+   "ual (BAU) scenario 31 Figure 10: Schematic diagram of the cold-chain 42 Figure 11: Technology Assessment Methodology 52 Figure 12: Business Proposition 1 56 Figure 13: Business Proposition 2 57 Figure 14: Training and Development for Clean Cold-Chain Network Diagram 61 Figure 15: New Business Propositions 62 Figure 16: Network of organizations and their roles 76 LIST OF BOXES Box 1: Food Loss and Food Waste 17 Box 2: Macro-economic linkages – Malnutrition and Farmer Poverty 19 Box 3: FPO Model & Clean Cold-Chain 77 Box 4: Imparting Knowledge on High-value Products – the Case of Elle Farms 111 PROMOTING CLEAN AND ENERGY EFFICIENT COLD-CHAIN IN INDIA | 11 1. ABOUT THIS STUDY 1.1 Goals and Objectives T his report is an assessment of clean cold-chain in India, it reviews existing technologies and their use, energy consumption, use of renewable energy, and Global Warming Potential (GWP) of refrigerants used. The report brings together the policy, finance and technology-innovation attributes of the evolving cold-chain in India in order to provide strong evidence and recommendations. The study aimed to develop a vision for clean cold-chain and identify the actions and innovations required to make technologies affordable, financeable and implementable by the small and large implementation partners from warehousing, haulage and bulk-processing/storage. The project has sought the active support and expertise of various organizations ranging from government agencies, institutions and bu"
+  ],
+  "opening": "PROMOTING CLEAN AND ENERGY EFFICIENT COLD-CHAIN IN INDIA APRIL - 2019 PROMOTING CLEAN AND ENERGY EFFICIENT COLD-CHAIN IN INDIA PROMOTING CLEAN AND ENERGY EFFICIENT COLD-CHAIN IN INDIA | 3 ACKNOWLEDGEMENT T he project team acknowledges inputs provided by several individuals from different stakeholder groups. Particularly, we acknowledge inputs from Mr. Jagmohan Singh, Optimal Agro Producer Company Ltd., Ambala, Haryana; Mr. Satbir Singh, Crown Fruits and Vegetables Producer Company Ltd., Kurukshetra, Haryana representing Farmers’ Producers’ Organizations in Haryana and Mr. Vilas Shinde of Sahydri Farms in Maharashtra. We acknowledge inputs from private sector fruits and vegetables value-chain providers that included Mr. Binwant Nain, AHA LLB, Shahbad, Haryana; Ms. Seema Gulati, Elle Farms/ Mushrooms, Karnal, Haryana, Saravjeet Singh, FreshproAgri Solutions Pvt. Ltd., Kurukshetra, Haryana; Mr. V.P. Patil and Dr. Homaji Bhangale, Jain Farm Fresh, Jalgaon, Maharashtra. Above-mentioned individuals contributed to the case studies documented in this report. This report benefitted a lot from the insights provided by Mr. Pawanexh Kohli - CEO and Chief Advisor, National Cold-chain Development (NCCD) whose thought-leadership has been useful to our team’s exploration. We also thank Mr. Gyanesh Bharati- Jt. Secretary (Ex), Ministry of Environment, Forests and Climate Change (MOEF-CC) and Mr. Ajay Bakre, Director General at the Bureau of Energy Efficiency. We also thank Government of Harya"
+ },
+ "hr-cool-85": {
+  "url": "https://pib.gov.in/PressReleseDetailm.asp",
+  "status": "FAIL",
+  "http": 404,
+  "checked": "2026-12-05",
+  "archive": "https://web.archive.org/web/20240709005404/https://www.pib.gov.in/PressReleseDetailm.asp",
+  "title": "",
+  "found": {
+   "Development of Agricultural Marketing Infrastructure": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "hr-cool-88": {
+  "url": "https://www.caas-initiative.org/news/cooling-as-a-service-facilitatingresilient-agriculture-and-crops-in-india/",
+  "status": "FAIL",
+  "http": 404,
+  "checked": "2026-12-05",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Cooling as a Service facilitating resilient": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "hr-cool-89": {
+  "url": "http://164.100.47.193/lsscommittee/Agriculture,%20Animal%20Husbandry%20and%20Food%20Processing/17_Agriculture_Animal_Husbandry_and_Food_Processing_33.pdf",
+  "status": "FAIL",
+  "http": "UND_ERR_CONNECT_TIMEOUT",
+  "checked": "2026-12-05",
+  "archive": "https://web.archive.org/web/20220803195224/http://164.100.47.193/lsscommittee/Agriculture,%20Animal%20Husbandry%20and%20Food%20Processing/17_Agriculture_Animal_Husbandry_and_Food_Processing_33.pdf",
+  "title": "",
+  "found": {
+   "Seventeenth Report of the Standing Committee": false
+  },
+  "around": [],
+  "opening": " 33 STANDING COMMITTEE ON AGRICULTURE, ANIMAL HUSBANDRY AND FOOD PROCESSING (2021-2022) SEVENTEENTH LOK SABHA MINISTRY OF FOOD PROCESSING INDUSTRIES 'DEMANDS FOR GRANTS (2021-22)' {Action Taken by the Government on the Observations/ Recommendations contained in the Twenty Sixth Report (Seventeenth Lok Sabha) of the Standing Committee on Agriculture (2020-21)} THIRTY THIRD REPORT LOK SABHA SECRETARIAT NEW DELHI December 2021/Agrahayana,1943 (Saka) 1 THIRTY THIRD REPORT STANDING COMMITTEE ON AGRICULTURE, ANIMAL HUSBANDRY AND FOOD PROCESSING (2021-2022) (SEVENTEENTH LOK SABHA) MINISTRY OF FOOD PROCESSING INDUSTRIES 'DEMANDS FOR GRANTS (2021-22)' {Action Taken by the Government on the Observations/ Recommendations contained in the Twenty Sixth Report (Seventeenth Lok Sabha) of the Standing Committee on Agriculture (2020-21)} Presented to Lok Sabha on 14.12.2021 Laid on the Table of Rajya Sabha on 14.12.2021 LOK SABHA SECRETARIAT NEW DELHI ….December 2021/…. Agrahayana,1943 (Saka) COA No. 432 © 2021 By Lok Sabha Secretariat Published under Rule 382 of the Rules of Procedure and Conduct of Business in Lok Sabha (Sixteenth Edition) and Printed by Lok Sabha Secretariat. CONTENTS> PAGE COMPOSITION OF THE COMMITTEE (2021-22)…………………………………………..(iii) INTRODUCTION………………………………………………………………………………...(v) CHAPTER I Report ……………………………………………………………………..1 CHAPTER II Observations/Recommendations which have been accepted by the Government …………………………………….9 CHAPTER III Observations/Recommendations which"
+ },
+ "hr-cool-90": {
+  "url": "https://doi.org/10.1186/s13705-019-0232-1",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-05",
+  "archive": "https://web.archive.org/web/20261205160802/https://link.springer.com/article/10.1186/s13705-019-0232-1",
+  "title": "Client Challenge",
+  "found": {
+   "Renewable energy for sustainable development in": true
+  },
+  "around": [
+   "gard to jurisdictional claims in published maps and institutional affiliations. Rights and permissions Open Access This article is distributed under the terms of the Creative Commons Attribution 4.0 International License ( http://creativecommons.org/licenses/by/4.0/ ), which permits unrestricted use, distribution, and reproduction in any medium, provided you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. Reprints and permissions About this article Cite this article Kumar. J, C.R., Majid, M.A. Renewable energy for sustainable development in India: current status, future prospects, challenges, employment, and investment opportunities. Energ Sustain Soc 10 , 2 (2020). https://doi.org/10.1186/s13705-019-0232-1 Download citation Received : 15 September 2018 Accepted : 27 November 2019 Published : 07 January 2020 Version of record : 07 January 2020 DOI : https://doi.org/10.1186/s13705-019-0232-1 Share this article Anyone you share the following link with will be able to read this content: Get shareable link Sorry, a shareable link is not currently available for this article. Copy shareable link to clipboard Provided by the Springer Nature SharedIt content-sharing initiative Keywords India Sustainable Renewable energy Achievements Initiatives Barriers Recommendations Investment Employment Developers Policymakers Investors Profiles M. A. Majid View author profile Advertisement Search",
+   "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. Renewable energy for sustainable development in India: current status, future prospects, challenges, employment, and investment opportunities | Energy, Sustainability and Society | Springer Nature Link Skip to main content Advertisement BMC journals have moved to Springer Nature Link. Learn more about website changes. Log in Menu Find a journal Publish with us Track your research Search Saved research Cart Home Energy, Sustainability and Society Article Renewable energy for sustainable development in India: current status, future prospects, challenges, employment, and investment opportunities Review Open access Published: 07 January 2020 Volume 10 , article number 2 ( 2020 ) Cite this article You have full access to this open access article Download PDF Save article View saved research Energy, Sustainability and Society Aims and scope Submit manuscript Renewable energy for sustainable development in India: current status, future prospects, challenges, employment, and investment opportunities Download PDF Charles Rajesh Kumar. J ORCID: orcid.org/0000-0003-2354-6463 1 & M. A. Majid 1 502k Accesses 971 Citations 88 Altmetric 12 Mentions Explore all metrics Abstract The primary objective for deploying renewable energy in India is to advance economic development, improve energy security, improve access to energy, and mitigate climate change. Sustainable development is possible by use of sustainable energy and by ensuring access to affordable, reliable, sustainable, and modern energy for citizens. Strong government support and the increasingly opportune economic situation have pushed India to be one of the top leaders in the world’s most attractive renewable energy markets. The government has designed policies, programs, and a liberal enviro"
+  ],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. Renewable energy for sustainable development in India: current status, future prospects, challenges, employment, and investment opportunities | Energy, Sustainability and Society | Springer Nature Link Skip to main content Advertisement BMC journals have moved to Springer Nature Link. Learn more about website changes. Log in Menu Find a journal Publish with us Track your research Search Saved research Cart Home Energy, Sustainability and Society Article Renewable energy for sustainable development in India: current status, future prospects, challenges, employment, and investment opportunities Review Open access Published: 07 January 2020 Volume 10 , article number 2 ( 2020 ) Cite this article You have full access to this open access article Download PDF Save article View saved research Energy, Sustainability and Society Aims and scope Submit manuscript Renewable energy for sustainable development in India: current status, future prospects, challenges, employment, and investment opportunities Download PDF Charles Rajesh Kumar. J ORCID: orcid.org/0000-0003-2354-6463 1 & M. A. Majid 1 502k Accesses 971 Citations 88 Altmetric 12 Mentions Explore all metrics Abstract The primary objective for deploying renewable energy in India is to advance economic develop"
+ },
+ "hr-cool-103": {
+  "url": "https://nccd.gov.in/PDF/NCCD%20training%20-%20March%202021.pdf",
+  "status": "OK",
+  "http": 200,
+  "checked": "2026-12-05",
+  "archive": "https://web.archive.org/web/20231210202437/http://nccd.gov.in/PDF/NCCD%20training%20-%20March%202021.pdf",
+  "title": "NCCD",
+  "found": {
+   "NCCD Entrepreneur Development and Skill Training": true
+  },
+  "around": [
+   "NCCD Training Calendar NCCD Entrepreneur Development and Skill Training for Ripening Chamber (Online) Period: Month of March, 2021 # City State Contact Details for Registration Date Ms Purnima Rawat, ICE 2nd March 2021 Email: purnima@i2iconsulting.biz Tel: 9999659865 /9899862848 2 Gwalior Madhya Pradesh Ms Purnima Rawat, ICE 2nd March 2021 Email: purnima@i2iconsulting.biz Tel: 9999659865 /9899862848 3 Meerut Uttar Pradesh Ms Purnima Rawat, ICE 3rd March 2021 Email: purnima@i2iconsulting.biz Tel: 9999659865 /9899862848 4 Hisar Haryana Ms Purnima Rawat, ICE 4th March 2021 Email: purnima@i2iconsulting.biz Tel: 9999659865 /9899862848 5 Meerut Uttar Pradesh Ms Purnima Rawat, ICE 5th March 2021 Email: purnima@i2iconsulting.biz Tel: 9999659865 /9899862848 6 Meerut Uttar Pradesh Ms Purnima Rawat, ICE 5th March 2021 Email: purnima@i2iconsulting.biz Tel: 9999659865 /9899862848 7 Theni Tamil Nadu Ms Purnima Rawat, ICE 6t"
+  ],
+  "opening": "NCCD Training Calendar NCCD Entrepreneur Development and Skill Training for Ripening Chamber (Online) Period: Month of March, 2021 # City State Contact Details for Registration Date Ms Purnima Rawat, ICE 2nd March 2021 Email: purnima@i2iconsulting.biz Tel: 9999659865 /9899862848 2 Gwalior Madhya Pradesh Ms Purnima Rawat, ICE 2nd March 2021 Email: purnima@i2iconsulting.biz Tel: 9999659865 /9899862848 3 Meerut Uttar Pradesh Ms Purnima Rawat, ICE 3rd March 2021 Email: purnima@i2iconsulting.biz Tel: 9999659865 /9899862848 4 Hisar Haryana Ms Purnima Rawat, ICE 4th March 2021 Email: purnima@i2iconsulting.biz Tel: 9999659865 /9899862848 5 Meerut Uttar Pradesh Ms Purnima Rawat, ICE 5th March 2021 Email: purnima@i2iconsulting.biz Tel: 9999659865 /9899862848 6 Meerut Uttar Pradesh Ms Purnima Rawat, ICE 5th March 2021 Email: purnima@i2iconsulting.biz Tel: 9999659865 /9899862848 7 Theni Tamil Nadu Ms Purnima Rawat, ICE 6th March 2021 Email: purnima@i2iconsulting.biz Tel: 9999659865 /9899862848 8 Coimbatore Tamil Nadu Ms Purnima Rawat, ICE 7th March 2021 Email: purnima@i2iconsulting.biz Tel: 9999659865 /9899862848 9 Churiajeetgarh Rajasthan Ms Purnima Rawat, ICE 8th March 2021 Email: purnima@i2iconsulting.biz Tel: 9999659865 /9899862848 10 Mumbai Maharashtra Ms Purnima Rawat, ICE 8th March 2021 Email: purnima@i2iconsulting.biz Tel: 9999659865 /9899862848 11 Mumbai Maharashtra Ms Purnima Rawat, ICE 9th March 2021 Email: purnima@i2iconsulting.biz Tel: 9999659865 /9899862848 12 Chennai Tamil"
+ },
+ "hr-cool-104": {
+  "url": "https://www.innovationpolicyplatform.org/www.innovationpolicyplatform.org/system/files/8-Storage%20Solutions_Agri_2pg_Aug/index.pdf",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-05",
+  "archive": "https://web.archive.org/web/20190920165441/https://www.innovationpolicyplatform.org/www.innovationpolicyplatform.org/system/files/8-Storage%20Solutions_Agri_2pg_Aug/index.pdf",
+  "title": "XoilacZ - Xem trực tiếp bóng đá HD - Link Xoilac TV Hôm nay",
+  "found": {
+   "Inclusive Innovations": true
+  },
+  "around": [
+   "include rural businesses and co-operatives such as dairies, horticulture companies and agri-export companies, it focuses is on the jobs created by these clients. The larger enterprises, particularly those that have scaled significantly, focus on technological innovation to increase customer experience and improve operational efficiency. SLCM established a centralized management information system that provides real-time information on the multi-location holdings of customers. It has also devised its own Standard Operating Practices (SOP) that brings down wastage during storage. This series on Inclusive Innovations explores business models that improve the lives of those living in extreme poverty. Editors are Elaine Tinsley and Natalia Agapitova. Researched and developed by Intellecap. August 2017",
+   "ều là ý kiến cá nhân của khách hàng, không có liên quan gì với web chúng tôi. Tất cả thông tin mà web chúng tôi cung cấp chỉ mang tính chất tham khảo, xin quý khách chú ý tuân thủ pháp luật của nước sở tại, không được phép sử dụng thông tin của chúng tôi để tiến hành hoạt động phi pháp. Nếu không, quý khách sẽ phải hoàn toàn chịu trách nhiệm trước pháp luật. Web chúng tôi sẽ không chịu bất kì trách nhiệm nào. Đơn vị chủ quản: 8XBET Nhà cái uy tín số 1 Châu Á - Đối tác chính thức của CLB Manchester City. Copyright © 2020 Xoilac TV, All rights reserved. Live Hot BLV Xoilac Kết quả Xem thêm INCLUSIVE INNOVATIONS Providing Affordable Storage Solutions HIGHLIGHTS • Annual post-harvest food losses are as high as 30 percent of the total produce in Sub-Saharan Africa. • Enterprises provide affordable post-harvest storage solutions, both on-farm and near transportation hubs. • Innovations include centralized management information systems to help track real-time information on the multi-location holdings of customers and solar power in cold-storage solutions to save electricity and diesel costs. Development Challenge Salahaldeen Nadir / World Bank In developing countries, significant post-harvest losses from farm to depot are caused due to financial and structural limitations in harvesting, storage, packing, and transportation. Further, challenges in institutional and regulatory frameworks, market mechanisms, and climatic conditions also contribute to food spoilage. A major drawb"
+  ],
+  "opening": "XoilacZ - Xem trực tiếp bóng đá HD - Link Xoilac TV Hôm nay Trang Chủ Lịch Thi Đấu Highlight Xem Lại Bảng Xếp Hạng Tỷ Lệ Kèo KQBD Livescore Cẩm Nang Tuyển Dụng LIVESCORE LIVES Top nhà cái Cược 8xbet Top nhà cái CƯỢC 8XBET Trang chủ Lịch Thi Đấu Xem Lại Highlight Bảng Xếp Hạng Tỷ Lệ Kèo Bongdalu Vip Kết quả bóng đá Livescore Tin Tức Mới Nhất Soi kèo Tuyển Dụng Top nhà cái XoilacZ - Xem Trực tiếp XoilacTV HD - Link Xoilac TV mới nhất hôm nay Bóng đá Live Bóng rổ Live Tennis Live Cầu lông Live Bóng chuyền Live Esports Live LIVESCORE LIVES GIẢI ĐẤU CHÍNH 39 Trận Hot 61 BLV Xoilacz 139 Hôm nay 49 Ngày mai 230 Tất cả 552 Tất cả giải đấu Chọn giải đấu Tất cả giải đấu 552 Ngoại Hạng Anh 9 La Liga 8 Bundesliga 8 Serie A 8 Ligue 1 8 UEFA Champions League 18 FA Cup 3 V.League 1 4 Hạng Nhất Anh 15 VĐQG Bồ Đào Nha 8 MLS_Nhà Nghề Mỹ 4 Ngoại Hạng Nga 5 Australia A-League 2 J1 League 4 K League 1 3 VĐQG Argentina 2 VĐQG Mexico 2 AFC Champions League Elite 8 VĐQG Hà Lan 8 AFC Champions League 2 2 VĐQG Ả-rập Xê-út 2 La Liga 2 10 VĐQG Thổ Nhĩ Kỳ 6 Bundesliga 2 4 Ngoại Hạng Đan Mạch 6 VĐQG Na Uy 7 VĐQG Thụy Sĩ 6 Hilux Revo Thai League 4 VĐQG Indonesia 5 Ngoại hạng Ai Cập 4 VĐQG Hy Lạp 7 VĐQG Áo 5 CAF Africa Cup of Nations 1 Hạng 2 Ý 9 Hạng Nhất Croatia 1 Ngoại Hạng Scotland 3 Albanian Super league 2 Antigua Barbuda Premier Division 2 Aruba Division Di Honor 4 Azerbaijan First Division 1 Bangladesh Federation Cup 3 Belgian Cup 6 Brazilian Cup 1 CAF Champions League 2 CAF U17 Championship 6 Centra"
+ },
+ "hr-cool-105": {
+  "url": "https://www.nationalskillsnetwork.in/rac-service-technician-skills-training/",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-05",
+  "archive": "https://web.archive.org/web/20260712112757/https://nationalskillsnetwork.in/rac-service-technician-skills-training/",
+  "title": "Skill India invests 40 crores to skill 100000 RAC Service Technician under PMKVY",
+  "found": {
+   "National Skill Network": false
+  },
+  "around": [],
+  "opening": "Skill India invests 40 crores to skill 100000 RAC Service Technician under PMKVY Home Conversations Industry Conversations All Conversations Perspectives Education Higher Education School Education Emerging Technologies AI Skills and Education Government Initiatives Industry Industrial Training Institutes (ITIs) NEP 2020 Skill Training News Latest Updates News Archives CSR and ESG in Skill Education Skill Development e-Magazine NSN PDF Newsletter Archives Videos Explainers Panel Discussions Student Stories Video Conversations Resources Apprenticeship e-Books Resources Success Stories Events Workshops About us Our Team Our Clients Our Services Privacy Policy No Result View All Result Home Conversations Industry Conversations All Conversations Perspectives Education Higher Education School Education Emerging Technologies AI Skills and Education Government Initiatives Industry Industrial Training Institutes (ITIs) NEP 2020 Skill Training News Latest Updates News Archives Skill Development e-Magazine NSN PDF Newsletter Archives Resources Apprenticeship e-Books Download Page Resources Success Stories Events Workshops About us Our Team Our Clients Our Services Privacy Policy No Result View All Result Home Perspectives Government Skill India invests Rs. 40 crores to skill 100000 RAC Service Technician under PMKVY by Team NSN August 3, 2018 Reading Time: 5 mins read A A A A Reset 2 In an inter-ministry partnership to promote skill development , Ministry of Skill Development and Entre"
+ },
+ "hr-cool-106": {
+  "url": "https://www.ceew.in/publications/safety-upskilling-and-good-servicing-practices-cooling-0",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-05",
+  "archive": "https://web.archive.org/web/20241112161344/https://www.ceew.in/publications/safety-upskilling-and-good-servicing-practices-cooling-0",
+  "title": "",
+  "found": {
+   "Standardising Training for Refrigeration and Air-Condition": true
+  },
+  "around": [
+   "inable Finance Technology Futures Circular Economy Climate Resilience International Cooperation Special Initiatives CEEW Centre for Energy Finance Powering Livelihoods UP State Office Emerging Economies Our Story Meet our Team Join our Events Media Room Work with Us Contact Us Donate Publications Blogs Council on Energy, Environment and Water Integrated | International | Independent Toggle navigation Research Our Story Meet our Team Join our Events Media Room Work with Us Contact Us Donate Publications Blogs Close Search Issue Brief Safety, Upskilling, and Good Servicing Practices for Cooling Standardising Training for Refrigeration and Air-Condition Technicians Apurupa Gorthi, Vaibhav Chaturvedi July 2020 | Sustainable Cooling Suggested citation: Gorthi, Apurupa, Shikha Bhasin, and Vaibhav Chaturvedi . 2020. Safety, Upskilling, and Good Servicing Practices for Cooling: Standardising Training for Refrigeration and Air-conditioning Technicians. New Delhi: Council on Energy, Environment and Water. Download PDF Overview This issue brief explores how India’s refrigeration and air-conditioning (RAC) servicing sector can standardise training curricula by adopting a common code, the National Occupational Standards (NOS). The India Cooling Action Plan (ICAP) has identified the standardisation of training and a skill certification as two immediate steps to be taken for developing the servicing sector. The brief proposes four priority areas for framing NOSs for training programmes. It also undertakes a first-of-its-kind assessment of five chosen government training programmes. It evaluates whether these programmes have included the four priority areas in their curricula for RAC service technicians. Furthermore, it offers policy recommendations for the standardisa"
+  ],
+  "opening": " --> Standardising Training for Refrigeration and AC Technicians in India Topics --> Transformations Low-Carbon Economy Energy Transitions Power Markets Industrial Sustainability Sustainable Livelihoods Quality of life Clean Air Sustainable Water Sustainable Food Systems Sustainable Cooling Sustainable Mobility Enablers Sustainable Finance Technology Futures Circular Economy Climate Resilience International Cooperation Special Initiatives CEEW Centre for Energy Finance Powering Livelihoods UP State Office Emerging Economies Research Low-carbon Economy Energy Transitions Power Markets Industrial Sustainability Sustainable Livelihoods Clean Air Sustainable Water Sustainable Food Systems Sustainable Cooling Sustainable Mobility Sustainable Finance Technology Futures Circular Economy Climate Resilience International Cooperation Special Initiatives CEEW Centre for Energy Finance Powering Livelihoods UP State Office Emerging Economies Our Story Meet our Team Join our Events Media Room Work with Us Contact Us Donate Publications Blogs Council on Energy, Environment and Water Integrated | International | Independent Toggle navigation Research Our Story Meet our Team Join our Events Media Room Work with Us Contact Us Donate Publications Blogs Close Search Issue Brief Safety, Upskilling, and Good Servicing Practices for Cooling Standardising Training for Refrigeration and Air-Condition Technicians Apurupa Gorthi, Vaibhav Chaturvedi July 2020 | Sustainable Cooling Suggested citation: Go"
+ },
+ "hr-cool-107": {
+  "url": "https://www.teriin.org/sites/default/files/2020-12/MAC-pb.pdf",
+  "status": "OK",
+  "http": 200,
+  "checked": "2026-12-05",
+  "archive": "https://web.archive.org/web/20260613095356/https://www.teriin.org/sites/default/files/2020-12/MAC-pb.pdf",
+  "title": "",
+  "found": {
+   "Challenges and Opportunities for Sustainable Cooling": true
+  },
+  "around": [
+   "ief is prepared by The Energy and Resources Institute (TERI) after carefully analysing and processing the data and the information collected from primary and secondary sources. All opinions expressed, as well as omissions and eventual errors are the responsibility of the author alone. For more information Centre of Global Environment Research, TERI, Darbari Seth Block, IHC Complex, Lodhi Road, New Delhi 110 003, India | Tel.: +91 11 2468 2100 or 2468 2111 | Fax: +91 11 2468 2144 or 2468 2145 Email: pmc@teri.res.in | Web: www.teriin.org 2 ∞ Mobile Air Conditioning (MAC) A technology landscape, challenges and opportunities for sustainable cooling CONTENTS Abbreviations and acronyms.......................................................................................................................4 Introduction ................................................................................................................................................... 5 History of Mobile Air Conditioning. ........................................................................................................... 7 Landscape of India’s Mobile Air Conditioning......................................................................................... 7 Mobile Air Conditioning – An Overview...................................................................................................8 Mobile Air Conditioning – Process Description...............................................................",
+   "AC Heating, ventilation, and air conditioning ICAP India Cooling Action Plan kg kilogram kW kilowatt MAC Mobile air conditioning MP Montreal Protocol NREL National Renewable Energy Laboratory ODP Ozone depleting potential ODS Ozone depleting substances OT–AD Orifice Tube – Accumulator Dryer SIAM Society of Indian Automobile Manufacturers SL-MAC Secondary Loop Mobile Air Conditioning TERI The Energy and Resources Institute TXV-RD Thermostatic expansion valve – receiver dryer VDC Variable Displacement Compressors ηn Volumetric Efficiency 4 ∞ Mobile Air Conditioning (MAC) A technology landscape, challenges and opportunities for sustainable cooling INTRODUCTION Today, we drive our automobiles with more controlled climatic conditions and comfort levels that are provided by the Mobile Air Conditioning (MAC), commonly known as car or vehicle A/C system. With the unprecedented growth of the automobile sector and the prevailing hot and humid climatic conditions, the MAC system entails worthy of global attention due to its significant energy consumption, increasing fuel costs, refrigerant usage, and its associated greenhouse gas (GHG) emissions. Cooling in the transport sector currently accounts for about 31% of total GHG emissions, despite all cooling applications consuming only 25% of the energy used. Concentrating to the environmental effects associated with the cooling sector, on January 1, 2019, the Kigali Amendment to the Montreal Protocol, which aims for the phase-down of hydrof",
+   "to Indian context, and technology status. The paper also presents key perspectives pertaining to MAC from the Indian Cooling Action Plan (ICAP), India’s strategic action plan on cooling over the next 20 years. A comprehensive representation of technology status, opportunities and future developments with MAC system, along with refrigerant landscape and its transition prospects and challenges are outlined for policy practitioners, technology experts, and relevant stakeholders in strategizing the measures towards sustainable cooling. ∞ 5 6 ∞ Mobile Air Conditioning (MAC) A technology landscape, challenges and opportunities for sustainable cooling HISTORY OF MOBILE AIR CONDITIONING The early decade of 19th century laid the foundation of the modern air conditioning systems when Wills Carrier, a junior engineer, devised a commercial refrigeration machine to remove the humidity that was gumming up pages at the East Williamsburg Printing section of Brooklyn [2]. The practice of using air conditioning was slowly adopted in residential buildings and commercial space in the early 1920s. The concept of thermal comfort during driving was influenced by the introduction of closed-body automobiles in 1908. The need for thermal comfort and safety during driving in varied climatic conditions generated the interest in mobile air conditioning. customized 0.37 kW Kelvinator refrigeration unit powered by a 1.1 kW gasoline engine [3]. The mass production of commercial air conditioned cars was outp",
+   "ERVIEW The fuel economy ‘mileage’ is the most important consideration for consumers in India while purchasing a vehicle. The vehicle’s mileage is influenced by its technology, design, engine capacity, air-conditioning system, driving conducts, etc. The air conditioning system is widely regarded as a single largest auxiliary load in an automobile. In 2007, a research study conducted by The Energy and Resources Institute (TERI) and National Renewable Energy Laboratory (NREL) showed that the air conditioning system in a car is responsible 8 ∞ Mobile Air Conditioning (MAC) A technology landscape, challenges and opportunities for sustainable cooling for 19.4% of the vehicle fuel consumption in India [8]. The study also highlighted that from 2010, most of the cars produced in India are equipped with factory installed air conditioning systems. A series of environmental impact got activated with the increase in vehicle sales and capacity in the last decade. The persistent consumption of additional gasoline (petrol), diesel, and gas to power the compressor and its lifetime load whether it is ON/ OFF in vehicles leaves a large carbon footprint in the atmosphere. Fueling to it, the inefficient and obsolete mobile air conditioning technology practices and high Global Warming Potential (GWP) refrigerants further propel the vehicular greenhouse gas emissions associated with excessive fuel consumption and refrigerant leakages (system leakages, accidents, losses at service and scrap). Underl",
+   " been improved to weigh about 4–7 kg currently • Global market share: (i) Reciprocating compressor (about 80%); (ii) Scroll and Rotary compressor (20%) • It is a typical cross-flow heat exchanger which de-superheats, condenses the high temperature and high pressure refrigerant gas with cooler ambient air flowing on the fin side. • It rejects heat gained by refrigerant from the evaporator, compressor, and engine compartment lines. • Historical development of condenser: Tube and fin ➞ Serpentine ➞ Parallel flow ➞ Parallel flow / RD [13] 10 ∞ Mobile Air Conditioning (MAC) A technology landscape, challenges and opportunities for sustainable cooling TECHNOLOGY LANDSCAPING The compressor is considered as the heart of the MAC system, which is driven by drive belt from the engine. The research study conducted by Jungwoo Lee et al.[14] concluded that the compressor is the most important component, consuming 77–89% of fuel utilized for cooling in a MAC system. This is followed by other components in the order of blower (6–12%), cooling fan (4–10%), and clutch (0.7–2%). The results explicitly stress that advanced and efficient compressor with periodic maintenance is required to reduce its auxiliary load and associated fuel consumptions. Shah [12] collated the comparative analysis of various compressors used in an MAC system, represented in Table 2. Table 2: Comparative analysis of various compressors used in MAC system Compressor types Parameters Unit Fixed displacement compressor VDC, ",
+   "erant transition occurred during the early 1990s with zero ODP (Ozone Depleting Potential) R134a (HFC134a) replacing the conventional R12 in developed nations and subsequently in developing nations during the 2000s. In contrast, the R134a relatively possesses higher Global Warming Potential of 1,430 aggregating the greenhouse gas emissions levels in the atmosphere and warming the earth’s temperature. Over the years, several alternative refrigerants, as listed in Table 3, have been evaluated for the substitution of high GWP R134a [12]. 12 ∞ Mobile Air Conditioning (MAC) A technology landscape, challenges and opportunities for sustainable cooling Table 3: Alternative refrigerants for MAC system Refrigerant Outline GWP Flammability Toxicity R1234yf • An unsaturated fluorinated hydrocarbon, HFO-1234yf, looked to be the best drop-in refrigerant replacing R134a • The ODP is zero, as it does not contain any chlorine and relatively negligible GWP • The molecular weight is slightly higher than R134a, so it requires more charge • Mildly flammable, but significantly less than R152a and R32 • It offers equivalent or lower toxicity compared to R134a and R12 • European countries, the USA, and Japan have already switched over to R1234yf from R134a in 2014 • High upfront cost: 20x more than R134a 4 2 A1 CO2 • As a refrigerant it traces history back in 1847, in the process of ice making • Non-flammable, non-HFC natural fluid with low GWP of 1 • Eliminates the process of recycle of refrigerant"
+  ],
+  "opening": "Discussion Paper THE ENERGY AND RESOURCES INSTITUTE December, 2020 Creating Innovative Solutions for a Sustainable Future Mobile Air Conditioning (MAC) A technology landscape, challenges and opportunities for sustainable cooling Shanmuganathan K • Manjeet Singh Alliance for Susutainable Habitat, Energy Efficiency and Thermal Comfort for All © COPYRIGHT The material in this publication is copyrighted. Content from this paper may be used for non-commercial purposes, provided it is attributed to the source. Enquiries concerning reproduction should be sent to the address: The Energy and Resources Institute (TERI) Darbari Seth Block, India Habitat Centre, Lodhi Road, New Delhi – 110 003, India Authors Mr. Shanmuganathan K, Associate Fellow and Mr. Manjeet Singh, Associate Fellow, Centre for Global Environment Research, The Energy and Resources Institute (TERI) Reviewers Mr. I V Rao, Senior Visiting Fellow, Transport & Urban Governance, TERI Mr. Karan Mangotra, Associate Director, Earth Sciences and Climate Change, TERI (Now with UN Environment Programme) Acknowledgements We are grateful to Professor R Saravanan, Department of Refrigeration and Air Conditioning, College of Engineering-Guindy, Anna University, Chennai; Mr. Somnath Sen, Head – Technical Centre, Subros Ltd.; Dr. Nitin Karwa, Technical Leader – Stationary Refrigeration, Honeywell India Technology Center, Gurgaon; Mr. Pramod Kumar, Asst. General Manager, Design & Development, Calsonic Kansei Motherson Auto Products Pvt."
+ },
+ "hr-cool-112": {
+  "url": "https://iea.blob.core.windows.net/assets/425608f4-4368-42ca-8faa-568d241ce7ea/Cooling_on_the_Move.pdf",
+  "status": "OK",
+  "http": 200,
+  "checked": "2026-12-05",
+  "archive": "https://web.archive.org/web/20260219133138/https://iea.blob.core.windows.net/assets/425608f4-4368-42ca-8faa-568d241ce7ea/Cooling_on_the_Move.pdf",
+  "title": "",
+  "found": {
+   "The future of air conditioning in": true
+  },
+  "around": [
+   "rent types of alternative cooling refrigerants, and their potential impact on global warming. These two analyses are combined to develop a scenario of high efficiency and low global warming potential. The report’s analysis is based on a study of the literature and makes use of the IEA’s Mobility Model, which provides insights into the current and expected future stock of road vehicles. 2 IEA. All rights reserved. Finally, the report explores the role government policy can play in supporting the development and installation of more efficient mobile air conditioning systems. Cooling on the Move The future of air conditioning in vehicles Highlights • Air conditioners in passenger cars, vans, buses and freight trucks – collectively known as mobile air conditioning (MAC) – consume almost 2 million barrels of oil equivalent per day (Mboe/d). • Greenhouse gas (GHG) emissions from MAC stand at around 420 million tonnes of CO2 equivalent (MtCO2-eq), more than 1% of global energy-related CO2 emissions. Energy consumption is responsible for around 70% of these emissions, while GHG emissions from refrigerant leakage account for 30%. • The proportion of annual vehicle fuel consumption used by MAC varies by country, ranging between 3% in colder climates and 20% in hotter climates. Though over shorter timescales, MAC can peak at over 40% in warm climates and congested traffic. For electric vehicles, MAC can reduce driving range by up to 50% on hot and humid days. • Without further policy in",
+   "rovements in energy efficiency could limit energy consumption to 2.8 Mboe/d. With low-global warming potential (GWP) refrigerants included in this scenario and partial electrification of the vehicle fleet, GHG emissions by 2050 would be 20% lower than today at 320 MtCO2-eq. • Policy will play a critical role in limiting growth in emissions from MAC. MAC energy consumption could be included in existing fuel economy standards, expanded vehicle testing methods and/or minimum performance standards for specific air-conditioning components. 3 IEA. All rights reserved. Highlights Cooling on the Move The future of air conditioning in vehicles Executive summary Executive summary Air conditioners in passenger cars, vans, buses and freight trucks – collectively known as mobile air conditioning (MAC) – currently consume over 1.8 million barrels of oil equivalent per day (Mboe/d). This represents more than 1.5% of current global oil consumption. Estimates from the literature reveal that around 6% of the annual global energy consumed by cars is used for MAC, varying by country between about 3% and 20% depending on climate, driving patterns and traffic congestion. It can peak at over 40% in warm climates and congested traffic. This equates to around 1.2 Mboe/d consumed by MAC units in cars alone, with other road vehicles adding another 0.6 Mboe/d. For electric vehicles, MAC can reduce driving range by up to 50% on hot and humid days. In 2015 total carbon emissions from MAC amounted to appro",
+   "ns 4 IEA. All rights reserved. Alternative refrigerants already available on the market would eliminate most direct emissions from MAC. Historically CFC-12 was the most common refrigerant used in MAC, a chlorofluorocarbon ozone-depleting substance (ODS) with a global warming (GWP) 10 200 times that of CO2, and high ozone depleting potential (ODP). Since the adoption of the Montreal Protocol, this has shifted globally to the hydrofluorocarbon HFC-134a, with no ODP but still a high and unsustainable GWP 1 300 times that of CO2. Alternatives with no ODP and low GWP now exist. Cooling on the Move The future of air conditioning in vehicles Executive summary could come from decarbonising vehicle fuel supply and through greater electrification of the vehicle stock, especially if coupled with low-carbon electricity. Significant GHG emission reductions are therefore available from the use of more efficient MAC and switching to low-GWP refrigerants. Governments have an essential role in ensuring GHG emissions from MAC are limited. No country currently has a policy of directly regulating the energy efficiency of MAC. However, several countries award efficiency bonus credits to manufacturers for the inclusion of energyefficient MAC technologies, which can be used towards meeting their efficiency or fuel-related carbon emissions targets. The use of this approach could be extended; though ideally, the energy consumption and energy efficiency of MAC systems within vehicles would be identifi",
+   ". For limiting refrigerant emissions, the European Union, Japan and Canada have introduced restrictions on the maximum GWP of the refrigerants used in MAC, while the United States encourages the same low-GWP technology with credits toward carbon emission reductions. The wider use of limits on the allowable GWP of refrigerants in MAC would dramatically reduce the direct GHG emissions from refrigerants globally. 5 IEA. All rights reserved. Further research is needed to provide more robust estimates of GHG emissions from MAC equipment, and extended to go beyond road vehicles. Cooling on the Move The future of air conditioning in vehicles Analysis Analysis Introduction The global population is travelling further and more frequently, with the total number of passenger kilometres expected to more than double by 2050 (IEA, 2019a). The energy consumed for this relates not only to motive power, but also increasingly to creating a comfortable environment inside the vehicle by air conditioning. This report examines the impacts of mobile air conditioning (MAC) in road vehicles, specifically the expected increase in energy use and greenhouse gas (GHG) emissions should countries not take further action to address MAC. It compares this against a scenario where countries take comprehensive action to reduce the impacts of MAC. The growing use of MAC – and other auxiliary equipment – may also partly explain the growing gap between tested fuel consumption and actual fuel consumption on the road",
+   "2015. MAC systems work by using power to remove heat and moisture from the air inside the vehicle by transferring it outside. Most cars make use of a direct expansion vapour-compression cycle in which heat is extracted from the cabin via an evaporator using a refrigerant, and is then transferred to the ambient (outdoor) air via a condenser. The pressure of the compression cycle causes the refrigerant to condense back to a liquid, lowering the temperature of the refrigerant and beginning the cycle again (Blumberg et al., 2019). 6 IEA. All rights reserved. How does MAC work? Cooling on the Move The future of air conditioning in vehicles Analysis The power capacity of modern MAC units in cars and vans ranges between 2 and 5 kilowatts (kW) (Farrington and Rugh, 2000), where electrical components represent 20-30% of the energy they consume and mechanical components 70-80% (Nielsen, Uddheim and Dalenbäck, 2016). The typical size of MAC units in cars is around 4 kW. This is comparable to the size of a standard room air conditioner in many countries, although the volume of air cooled in a typical car is considerably smaller. Part of this is explained by the need for rapid removal of heat from vehicles on hot days, although this also means units are generally oversized, which affects their energy consumption. While running, MAC typically uses between 3% and 50% of the vehicle’s fuel consumption, depending on the outside temperature and driving conditions (Haniu and Matsuura, 2013). Ho",
+   "s between 60 g and 100 g of refrigerant per year (EC, 2007a). Buses require a larger charge and have much higher leakage rates, as much as 2.4 kg per year (EC, 2007b). Other studies have used different leakage rates for manufacturing, stock and disposal (Gschrey et al., 2011; Velders et al., 2015; EC, 2011). Drivers of MAC impacts  Climate, including cooling degree days (CDDs) and relative humidity.  Penetration of MAC in the vehicle fleet and vehicle design (e.g. window size and vehicle colour). 7 IEA. All rights reserved. The main drivers of GHG emissions from MAC are: Cooling on the Move The future of air conditioning in vehicles Analysis  The refrigerant used in, and energy efficiency of, the MAC technology.  Travel patterns and traffic congestion (requiring more cooling per trip if congested). Climate conditions Climatic conditions, including local temperatures and humidity, influence the overall need for MAC. CDDs and the relative heat index (which takes into account humidity) are widely used to predict cooling loads and are a useful indicator of potential MAC demand (see annex, “Cooling Degree Days”). A degree day measures how cold or warm a given location is, comparing the mean of high and low outdoor temperatures recorded each day to a standard temperature (18°C in this study). Penetration of MAC in the vehicle fleet and vehicle design MAC is becoming ubiquitous across the road vehicle fleet, affecting total energy consumption. The MAC installation rate in the fl"
+  ],
+  "opening": "Cooling on the Move The future of air conditioning in vehicles September 2019 Cooling on the Move The future of air conditioning in vehicles Abstract Abstract Air conditioners in passenger cars, vans, buses and freight trucks – collectively known as mobile air conditioning – consume large amounts of energy. The fuel they use and their leaks of refrigerant are also responsible for a significant amount of greenhouse gas emissions. This report explores the current global energy consumption from mobile air conditioning systems, along with the resulting greenhouse gas emissions from the energy consumption and the leaking refrigerants. With no further policy action, energy use from mobile air conditioning may almost triple to over 5.7 million barrels of oil equivalent per day by 2050. At the same time, annual combined emissions from energy consumption and refrigerant leakage could more than triple to 1 300 million tons of CO2 equivalent. The report provides a summary review of the technical opportunities for improving the efficiency of mobile air conditioning. This is complemented with a review of the different types of alternative cooling refrigerants, and their potential impact on global warming. These two analyses are combined to develop a scenario of high efficiency and low global warming potential. The report’s analysis is based on a study of the literature and makes use of the IEA’s Mobility Model, which provides insights into the current and expected future stock of road veh"
+ },
+ "hr-cool-113": {
+  "url": "https://www.ccacoalition.org/en/news/greenautomobile-air-conditioner-technology-demonstration-project",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-05",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Green Automobile Air Conditioner Technology Demonstration": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "hr-cool-114": {
+  "url": "https://news.railanalysis.com/optimizing-quality-of-indoor-air-inmetro-trains/",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-05",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Optimizing Quality of Indoor Air in": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "hr-cool-117": {
+  "url": "https://www.industryarc.com/Report/18273/india-ammonia-refrigerantmarket.htm",
+  "status": "OK",
+  "http": 200,
+  "checked": "2026-12-05",
+  "archive": "",
+  "title": "India Ammonia Refrigerant Market | IndustryARC",
+  "found": {
+   "India Ammonia Refrigerant Market - Forecast": false
+  },
+  "around": [],
+  "opening": "India Ammonia Refrigerant Market | IndustryARC US: +1 518 282 4727 India: +91 40 6817 0000 Contact us Login search person description search keyboard search Menu close Get in touch call US +1 518 282 4727 call India +91 40 6817 0000 download Sample Request person Login home Home menu_book Market Reports expand_more category Browse by Industry agriculture Agriculture directions_car Automotive science Chemicals and Materials battery_charging_full Energy and Power restaurant Food and Beverage memory Information and Communications Technology medical_services Lifesciences and Healthcare devices Electronics directions_car Automation and Instrumentation shopping_bag Consumer Products and Services flight Aerospace and Defense analytics Education 17,962 reports · 12 verticals · since 2014 Discounted Reports sell View all Reports arrow_forward sell Offers trending_up Trending strategy Consulting expand_more corporate_fare Consulting practices record_voice_over Voice of the Customer (VOC) bar_chart Trade, Pricing & Market-Entry Analysis local_shipping Distributor & Supplier Analysis search Competitive Intelligence analytics Market Sizing & Forecast Modelling science Custom Research Strategic advisory - fixed-fee scoping Scope a project description Consulting hub arrow_forward local_library Knowledge Store expand_more Explore hub Industry Topic Clusters campaign Press Releases article Articles smart_display Webinars file_download White Papers info About expand_more business About Company"
+ },
+ "hr-cool-122": {
+  "url": "https://pib.gov.in/newsite/printrelease.asp",
+  "status": "FAIL",
+  "http": 404,
+  "checked": "2026-12-05",
+  "archive": "https://web.archive.org/web/20251206191835/https://www.pib.gov.in/newsite/PrintRelease.asp",
+  "title": "",
+  "found": {
+   "Environment Ministry announces major initiative for": false
+  },
+  "around": [],
+  "opening": ""
  }
 }
