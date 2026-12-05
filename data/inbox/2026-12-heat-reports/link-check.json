@@ -41,9 +41,11 @@
    "between US$260 and US$500": true,
    "two-thirds of the population live on less": true,
    "380 million people": true,
-   "34 million of the projected 80 million global job losses": false,
+   "India may account for 34 million of": true,
+   "80 million global job losses": true,
    "101 billion hours": true,
-   "740,000 excess deaths": false,
+   "nearly 740,000": true,
+   "excess deaths in India annually": true,
    "only 4 percent of fresh produce": true,
    "US$13 billion": true,
    "percent of vaccines due to broken cold chains": true,
@@ -70,7 +72,8 @@
    "31 percent from a BAU scenario by 2038": true,
    "to 950 million units": true,
    "20 terawatt hours": true,
-   "Thermal comfort is not a luxury but a human right for all": false,
+   "Thermal comfort is not": true,
+   "a luxury but a human right for all": true,
    "Iora Ecological Solutions": true,
    "rarely, if ever, exceeds 32°C": true,
    "living laboratories": true,
@@ -84,9 +87,11 @@
    "between US$260 and US$500": false,
    "two-thirds of the population live on less": false,
    "380 million people": false,
-   "34 million of the projected 80 million global job losses": false,
+   "India may account for 34 million of": false,
+   "80 million global job losses": false,
    "101 billion hours": false,
-   "740,000 excess deaths": false,
+   "nearly 740,000": false,
+   "excess deaths in India annually": false,
    "only 4 percent of fresh produce": false,
    "US$13 billion": false,
    "percent of vaccines due to broken cold chains": false,
@@ -113,7 +118,8 @@
    "31 percent from a BAU scenario by 2038": false,
    "to 950 million units": false,
    "20 terawatt hours": false,
-   "Thermal comfort is not a luxury but a human right for all": false,
+   "Thermal comfort is not": false,
+   "a luxury but a human right for all": false,
    "Iora Ecological Solutions": false,
    "rarely, if ever, exceeds 32°C": false,
    "living laboratories": false,
@@ -168,7 +174,7 @@
    "Temperature exposure during pregnancy and birth": true
   },
   "https://doi.org/10.1016/j.scitotenv.2019.04.398": {
-   "health costs associated with suboptimal ambient": true
+   "health costs associated with suboptimal ambient": false
   },
   "https://doi.org/10.3390/ijerph16030432": {
    "of extreme temperatures on mortality and": true
@@ -186,7 +192,7 @@
    "variation in hot weather risk to": true
   },
   "https://doi.org/10.1016/j.envres.2019.01.010": {
-   "Impact of heat on mortality and": true
+   "Impact of heat on mortality and": false
   },
   "https://doi.org/10.1017/cbo9781107415324": {
    "the physical science basis": true
@@ -213,16 +219,16 @@
    "and mean body temperature during heat": true
   },
   "https://doi.org/10.1016/b978-0-444-53491-0.00007-9": {
-   "Interoception and autonomic nervous system": true
+   "Interoception and autonomic nervous system": false
   },
   "https://doi.org/10.1161/01.res.52.4.367": {
-   "Cardiovascular aspects of human thermoregulation": true
+   "Cardiovascular aspects of human thermoregulation": false
   },
   "https://doi.org/10.1111/j.1748-1716.2010.02119.x": {
-   "Cardiovascular function in the heat-stressed human": true
+   "Cardiovascular function in the heat-stressed human": false
   },
   "https://doi.org/10.1016/j.ebiom.2016.02.034": {
-   "of air temperature on climate-sensitive mortality": true
+   "of air temperature on climate-sensitive mortality": false
   },
   "https://doi.org/10.1001/jama.2014.15715": {
    "risk of hospital admission related to": true
@@ -243,7 +249,7 @@
    "Climate change and the emergent epidemic": true
   },
   "https://doi.org/10.1053/j.ajkd.2006.05.021": {
-   "exploring the interaction between CKD and": true
+   "exploring the interaction between CKD and": false
   },
   "https://doi.org/10.1016/j.envres.2015.07.007": {
    "a cross-shift study of workers at": true
@@ -333,7 +339,7 @@
    "High incidence of syncope prior to": true
   },
   "https://doi.org/10.1007/s00421-012-2544-0": {
-   "Human temperature regulation when given the": true
+   "Human temperature regulation when given the": false
   },
   "https://doi.org/10.2741/s94": {
    "Mechanisms and controllers of eccrine sweating": true
@@ -420,7 +426,7 @@
    "from the viewpoint of executive and": true
   },
   "https://doi.org/10.1016/s2542-5196(18)30237-7": {
-   "Workers’ health and productivity under occupational": true
+   "Workers’ health and productivity under occupational": false
   },
   "https://doi.org/10.1371/journal.pone.0205321": {
    "High prevalence of hypohydration in occupations": true
@@ -435,7 +441,7 @@
    "Urban heat island intensity and spatial": false
   },
   "https://doi.org/10.1175/2010jamc2356.1": {
-   "Impacts of urban albedo increase on": false
+   "Impacts of urban albedo increase on": true
   },
   "https://doi.org/10.1016/j.apenergy.2013.11.057": {
    "Interaction between urban microclimate and electric": false
@@ -453,7 +459,7 @@
    "sex and level of education for": true
   },
   "https://doi.org/10.1007/s40572-017-0150-3": {
-   "implications for health in a changing": true
+   "implications for health in a changing": false
   },
   "https://doi.org/10.1007/s40641-015-0016-4": {
    "and the role of adaptation": false
@@ -522,7 +528,7 @@
    "Cold Chain Opportunities in India": false
   },
   "https://www.alliedmarketresearch.com/india-automotive-hvac-market": {
-   "Allied Market Research": false
+   "Allied Market Research": true
   },
   "https://eeslindia.org/en/ourujala/NewDelhi:AllianceforanEnergyEfficientEconomy": {
    "Unnat Jyoti by": false
@@ -766,7 +772,7 @@
  "https://pib.gov.in/PressReleaseIframePage.asp": "FAIL",
  "https://www.rediff.com/business/column/neelkanth-mishra-india-must-build-10-millionhouses-a-year/20211223.htm": "FAIL",
  "https://www.iea.org/reports/the-future-of-cooling": "BLOCKED",
- "https://pib.gov.in/PressReleasePage.asp": "FAIL",
+ "https://pib.gov.in/PressReleasePage.asp": "REDIRECT",
  "https://doi.org/10.1016/j.envsci.2019.04.014": "REDIRECT",
  "https://doi.org/10.2305/iucn.ch.2016.13.en": "REDIRECT",
  "https://www.nccd.gov.in/PDF/CCSG_Final%20Report_Web.pdf": "OK",
