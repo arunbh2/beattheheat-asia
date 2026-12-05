@@ -1,7 +1,7 @@
 ---
 title: "ICICI Lombard - Heat Index Cover: heat insurance"
 url: https://beattheheat.asia/heat-economy/businesses/icici/
-updated: 2026-11-30
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 

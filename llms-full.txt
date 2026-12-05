@@ -9180,7 +9180,7 @@ This year's signals already on Common Shade, each with the source the site check
 
 Who funds work relevant to extreme heat in South and Southeast Asia, through which programmes, and how each can be reached. A funder is not an open call: most of these programmes are not accepting applications today, and several are reached only through an accredited entity, a government nomination, a consortium or an invitation.
 
-Open calls and tenders: https://beattheheat.asia/heat-economy/money/opportunities/ · Careers: https://beattheheat.asia/heat-economy/money/careers/ · Programmes: https://beattheheat.asia/heat-economy/money/#landscape
+Open calls and tenders: https://beattheheat.asia/opportunities/?view=funding · Careers: https://beattheheat.asia/opportunities/?view=jobs · Programmes: https://beattheheat.asia/heat-economy/money/#landscape
 
 Status rules: application status (upcoming, open, deadline day, rolling, closed, withdrawn, unknown) and verification (verified, review due, source unavailable, conflicting information) are separate; 'verified open' needs both. A future deadline does not prove a call is open; no deadline does not mean rolling.
 

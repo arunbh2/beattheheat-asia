@@ -33,7 +33,7 @@ const SKIP = new Set(["node_modules", ".git", "research", "tools", "docs", "imag
 function pages(dir, out = []) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     if (e.isDirectory() && !(dir === ROOT && SKIP.has(e.name)) && !(e.name === "node_modules" || e.name === ".git")) pages(path.join(dir, e.name), out);
-    else if (e.name === "index.html" && dir !== ROOT) out.push(path.join(dir, e.name));
+    else if (e.name === "index.html" && dir !== ROOT && !require("./moved.js").isMoved(path.relative(ROOT, dir))) out.push(path.join(dir, e.name));   // hand-overs (tools/moved.js) stay bare
   }
   return out;
 }

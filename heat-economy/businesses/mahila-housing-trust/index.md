@@ -1,7 +1,7 @@
 ---
 title: "Mahila Housing Trust - cool roofs: cool roofs"
 url: https://beattheheat.asia/heat-economy/businesses/mahila-housing-trust/
-updated: 2026-10-01
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 

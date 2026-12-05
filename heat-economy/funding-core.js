@@ -1,5 +1,5 @@
 /* Common Shade: funding, opportunities and careers, the shared rules. One file, read by the builder
-   (tools/build-funding.js), the page script (heat-economy/money/funding.js), the weekly harvest (tools/funding-harvest.js)
+   (tools/build-funding.js), Heat Opportunities (opportunities/hub-core.js), the weekly harvest (tools/funding-harvest.js)
    and the check (tools/check-funding.js), so the pages, the filters, the exports and the tests never disagree.
 
    Two statuses are kept apart (data/funding/README.md, "Status and freshness rules"):

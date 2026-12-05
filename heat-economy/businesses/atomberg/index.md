@@ -1,7 +1,7 @@
 ---
 title: "Atomberg Technologies - fans: efficient fans"
 url: https://beattheheat.asia/heat-economy/businesses/atomberg/
-updated: 2026-11-30
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 

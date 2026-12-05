@@ -1,7 +1,7 @@
 ---
 title: "V-KOOL window films: cooler building design"
 url: https://beattheheat.asia/heat-economy/businesses/v-kool/
-updated: 2026-10-01
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 

@@ -107,20 +107,28 @@ const AGG = /fundsforngos|developmentaid|linkedin|opportunitydesk|opportunitiesf
 Object.values(M.SRC).forEach(s => ok(!AGG.test(s.url), `source ${s.key} is an aggregator or social post (${s.url}); use the primary page`));
 
 // ---- the pages ----
-const OP = read("heat-economy/money/opportunities/index.html"), CA = read("heat-economy/money/careers/index.html"), MO = read("heat-economy/money/index.html");
+// The open calls and careers lists live in Heat Opportunities (/opportunities/, checked in full by check-opportunities.js);
+// the old addresses are hand-overs (tools/moved.js), so no listing appears twice and old links still land.
+const MO = read("heat-economy/money/index.html"), HUB = read("opportunities/index.html");
+const MV = require("./moved.js"), HC = require("../opportunities/hub-core.js");
 ok(MO.includes('id="landscape"') && MO.includes('id="needs"'), "money page: the landscape and what-needs-funding sections");
 ["investors", "programmes", "deals", "where"].forEach(a => ok(MO.includes(`id="${a}"`), `money page: the existing #${a} anchor is kept`));
-ok(OP.includes('data-fund="opportunities"') && OP.includes("window.FUNDDATA") && OP.includes("/heat-economy/funding-core.js"), "open calls page: data and scripts");
-ok(CA.includes('data-fund="careers"') && CA.includes(require("./funding-text.js").CAR.lede), "careers page: data and the field-building line");
-ok(!/Apply now/i.test(MO + OP + CA), "no 'Apply now' anywhere");
-M.OPP.forEach(o => ok(OP.includes(`id="${o.id}"`), `open calls page lists ${o.id}`));
-M.CAR.forEach(c => ok(CA.includes(`id="${c.id}"`), `careers page lists ${c.id}`));
-ok(/role="status" aria-live="polite"/.test(OP) && /role="status" aria-live="polite"/.test(CA), "result counts are announced");
-ok(read("heat-economy/data/funding-opportunities.csv").startsWith("﻿") && read("heat-economy/data/careers.csv").startsWith("﻿"), "CSV downloads exist");
-const SCRIPT = read("heat-economy/money/funding.js");
-ok(/r\.remote_countries/.test(SCRIPT) && /has\(r\.countries, s\.loc\)/.test(SCRIPT), "careers filter: a remote role passes a location only where the listing allows that country");
-ok(/localStorage/.test(SCRIPT) && /try \{/.test(SCRIPT), "shortlist uses browser storage, guarded for blocked storage");
-ok(/excluded/.test(SCRIPT) && /Show them anyway|showall/.test(SCRIPT + OP), "eligibility exclusions are counted and can be shown, never silently hidden");
+ok(!/heat-economy\/money\/(opportunities|careers)\//.test(MO), "money page links to Heat Opportunities, not to the old open calls or careers addresses");
+Object.entries(MV.MOVED).forEach(([rel, [to]]) => {
+  const f = rel + "index.html", h = fs.existsSync(path.join(ROOT, f)) ? read(f) : "";
+  ok(h.includes(`http-equiv="refresh" content="0; url=${to}"`) && h.includes(`href="${to}"`) && /name="robots" content="noindex/.test(h), `${rel} hands over to ${to} (refresh, plain link and noindex)`);
+  ok(!/<header class="csn"|data-fund=/.test(h), `${rel} is a bare hand-over, not a second copy of the list`);
+});
+const OPH = read("heat-economy/money/opportunities/index.html"), CAH = read("heat-economy/money/careers/index.html");
+M.OPP.forEach(o => ok(OPH.includes(`"${o.id}"`) && fs.existsSync(path.join(ROOT, "opportunities", o.id, "index.html")), `an old #${o.id} link reaches /opportunities/${o.id}/`));
+M.CAR.filter(c => HC.ROLE_CAT[c.role]).forEach(c => ok(CAH.includes(`"${c.id}"`) && fs.existsSync(path.join(ROOT, "opportunities", c.id, "index.html")), `an old #${c.id} link reaches /opportunities/${c.id}/`));
+ok(!/Apply now/i.test(MO + HUB), "no 'Apply now' anywhere");
+ok(/role="status" aria-live="polite"/.test(HUB), "result counts are announced");
+const FT = require("./funding-text.js");
+[...FT.OPP.distinctions.slice(0, 4), FT.CAR.rules[2]].forEach(x => ok(HUB.includes(x.replace(/&/g, "&amp;").replace(/"/g, "&quot;")), `the hub keeps the reading note: ${x.slice(0, 50)}`));
+ok(read("heat-economy/data/funding-opportunities.csv").startsWith("\uFEFF") && read("heat-economy/data/careers.csv").startsWith("\uFEFF"), "CSV downloads exist");
+ok(HUB.includes("/heat-economy/data/funding-opportunities.csv") && HUB.includes("/heat-economy/data/careers.csv"), "the hub links both CSV downloads");
+ok(/if \(s\.country && !it\.countries\.includes\(s\.country\)\) return false/.test(fs.readFileSync(path.join(ROOT, "opportunities", "hub-core.js"), "utf8")), "a listing (remote ones included) passes a country filter only where it names that country");
 
 if (fails.length) { console.log(fails.map(f => "  FAIL " + f).join("\n")); process.exit(1); }
 console.log(`funding check passed: ${M.PROG.length} programmes, ${M.OPP.length} calls and tenders, ${M.CAR.length} careers published (${M.held.length} held back); status, freshness, matching, CSV and page fixtures pass`);

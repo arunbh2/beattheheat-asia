@@ -1,7 +1,7 @@
 ---
 title: "Gree Indonesia: efficient air conditioning"
 url: https://beattheheat.asia/heat-economy/businesses/gree-id/
-updated: 2026-10-01
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 

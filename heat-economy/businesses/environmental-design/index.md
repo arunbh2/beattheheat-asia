@@ -1,7 +1,7 @@
 ---
 title: "Environmental Design Solutions: cooler building design"
 url: https://beattheheat.asia/heat-economy/businesses/environmental-design/
-updated: 2026-10-01
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 

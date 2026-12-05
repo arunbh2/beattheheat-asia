@@ -1026,7 +1026,17 @@ How this list is kept up to date: a sweep of every network organisation's public
 - Remote does not mean open to applicants everywhere: where a listing limits where people can work from, the card says so.
 - A listing here does not make an organisation a Common Shade partner, and Common Shade does not recommend or rank any opportunity.
 
-Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply. Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://beattheheat.asia/corrections/). Also on Common Shade: [the funding landscape](https://beattheheat.asia/heat-economy/money/) · [open calls and tenders](https://beattheheat.asia/heat-economy/money/opportunities/) · [careers](https://beattheheat.asia/heat-economy/money/careers/) · [the heat network](https://beattheheat.asia/heat-network/).
+### What kind of thing it is
+
+- A procurement contract is not a grant: a tender buys a service, and the buyer sets the terms.
+- An individual consultancy is not an organisational tender.
+- Equity and loans are not grants.
+- A programme budget is not the amount one applicant can receive.
+- A university job, a funded PhD, a fellowship, an internship, an individual consultancy and a fee-charging course are different things and are labelled as such.
+
+Every record as a spreadsheet: [calls and tenders (CSV)](https://beattheheat.asia/heat-economy/data/funding-opportunities.csv) · [jobs, consultancies and fellowships (CSV)](https://beattheheat.asia/heat-economy/data/careers.csv).
+
+Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply. Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://beattheheat.asia/corrections/). Also on Common Shade: [the funding landscape](https://beattheheat.asia/heat-economy/money/) · [the heat network](https://beattheheat.asia/heat-network/).
 
 ---
 Human edition: https://beattheheat.asia/opportunities/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

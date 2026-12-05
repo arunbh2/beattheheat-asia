@@ -1,7 +1,7 @@
 ---
 title: "Panasonic - India AC business: efficient air conditioning"
 url: https://beattheheat.asia/heat-economy/businesses/panasonic/
-updated: 2026-11-30
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
