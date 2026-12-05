@@ -37,7 +37,7 @@ cd workers/api
 npm install --legacy-peer-deps   # first time only
 npm test                          # every /v1 route, the OpenAPI document, MCP initialize, tools/list and tools/call
 npm run dev                       # http://127.0.0.1:8787/v1/meta and /mcp
-npx wrangler deploy               # needs a free Cloudflare account (npx wrangler login first)
+npm run deploy                    # rebuilds the bundle, then deploys; needs a free Cloudflare account (npx wrangler login first)
 ```
 
 From the repository root, `node tools/check-api.js` (part of `check-all`) checks several things:
@@ -50,8 +50,16 @@ From the repository root, `node tools/check-api.js` (part of `check-all`) checks
 
 ## Going live
 
-1. Run `npx wrangler deploy`. The Worker answers at `common-shade-api.<account>.workers.dev`.
-2. Optional: to serve it at `api.beattheheat.asia`, the domain's DNS has to be on Cloudflare. Then uncomment `routes` in `wrangler.toml` and deploy again. Until then, the workers.dev address works, so set that address in `data/site/api.json`.
+The simplest route needs nothing installed: the **Deploy partner API** workflow (`.github/workflows/deploy-api.yml`).
+
+1. Make a free Cloudflare account. Open Workers & Pages once; if it asks you to choose a workers.dev subdomain, choose one.
+2. Copy the Account ID shown under Workers & Pages. Make a token: profile, My Profile, API Tokens, Create Token, the "Edit Cloudflare Workers" template.
+3. In the GitHub repository, Settings, Secrets and variables, Actions, add `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
+4. Actions, Deploy partner API, Run workflow. It tests, deploys, checks `/v1/meta` and the MCP tool list, and writes the address in the run summary.
+
+From your own computer instead: `npm install --legacy-peer-deps`, `npx wrangler login`, `npm run deploy` (not `npx wrangler deploy`, which skips building the data bundle). The Worker answers at `common-shade-api.<subdomain>.workers.dev`, and every answer names the address it was reached at, so no second deploy is needed.
+
+Optional: to serve it at `api.beattheheat.asia`, the domain's DNS has to be on Cloudflare (it is with another registrar today). Then uncomment `routes` in `wrangler.toml` and deploy again. Until then, set the workers.dev address in `data/site/api.json`.
 3. Check that `/v1/meta` and an MCP `tools/list` answer at the address.
 4. Set `"live": true` and `"confirmed": "YYYY-MM-DD"` in `data/site/api.json`, then rebuild. /for-ai/ and /privacy/ then show the address and the setup lines.
 

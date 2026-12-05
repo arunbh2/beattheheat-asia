@@ -4,6 +4,7 @@
 import B from "./data/bundle.json";
 
 export const SITE = "https://beattheheat.asia";
+// the planned custom address; answers use the address they were reached at (index.ts), so a workers.dev deploy is right too
 export const API = "https://api.beattheheat.asia";
 export const SOURCE = "Common Shade (beattheheat.asia)";
 export const LICENSE = "CC BY 4.0";

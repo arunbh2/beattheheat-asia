@@ -1,0 +1,81 @@
+# Deploys the partner API and MCP server (workers/api/) to Cloudflare's free Workers plan, only when someone presses
+# "Run workflow" in the Actions tab. It needs two repository secrets, set once by the site owner:
+#   CLOUDFLARE_API_TOKEN   a token made from Cloudflare's "Edit Cloudflare Workers" template
+#   CLOUDFLARE_ACCOUNT_ID  the Account ID shown in Cloudflare under Workers & Pages
+# It rebuilds the data bundle from the site's own files, runs the Worker's tests, deploys, then checks that /v1/meta and
+# the MCP tool list answer at the new address and writes that address in the run summary. It commits nothing back.
+name: Deploy partner API
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: deploy-api
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: workers/api
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+      - name: Check the two Cloudflare secrets are set
+        env:
+          TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          missing=""
+          [ -n "$TOKEN" ] || missing="$missing CLOUDFLARE_API_TOKEN"
+          [ -n "$ACCOUNT" ] || missing="$missing CLOUDFLARE_ACCOUNT_ID"
+          if [ -n "$missing" ]; then
+            echo "::error::Missing repository secret(s):$missing. Add them in Settings > Secrets and variables > Actions > New repository secret, then run this again."
+            exit 1
+          fi
+      - name: Install the Worker's pinned packages
+        run: npm ci --legacy-peer-deps
+      - name: Test (rebuilds the data bundle first)
+        run: npm test
+      - name: Deploy to Cloudflare
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          set -o pipefail
+          if ! npm run deploy 2>&1 | tee deploy.log; then
+            if grep -qi "workers.dev subdomain\|register a workers.dev" deploy.log; then
+              echo "::error::This Cloudflare account has no workers.dev subdomain yet. In Cloudflare, open Workers & Pages once and choose a subdomain when asked, then run this again."
+            elif grep -qi "authentication\|10000\|not authorized\|Unauthorized" deploy.log; then
+              echo "::error::Cloudflare refused the token. Make a new one from the 'Edit Cloudflare Workers' template, replace the CLOUDFLARE_API_TOKEN secret, then run this again."
+            else
+              echo "::error::The deploy failed; the lines above say why."
+            fi
+            exit 1
+          fi
+          url=$(grep -oE 'https://[a-zA-Z0-9.-]+\.workers\.dev' deploy.log | head -1)
+          [ -n "$url" ] || { echo "::error::Deployed, but no workers.dev address was printed. Find it in Cloudflare under Workers & Pages > common-shade-api."; exit 1; }
+          echo "API_URL=$url" >> "$GITHUB_ENV"
+      - name: Check it answers
+        run: |
+          sleep 10
+          meta=$(curl -fsS --retry 5 --retry-delay 5 --retry-all-errors "$API_URL/v1/meta")
+          echo "$meta" | node -e 'const j=JSON.parse(require("fs").readFileSync(0,"utf8")); if(!j.counts||!j._meta) process.exit(1); console.log("meta ok:", JSON.stringify(j.counts))'
+          tools=$(curl -fsS --retry 3 --retry-delay 5 -X POST "$API_URL/mcp" \
+            -H "content-type: application/json" -H "accept: application/json, text/event-stream" -H "mcp-protocol-version: 2025-06-18" \
+            -d '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}')
+          n=$(echo "$tools" | sed -n 's/^data: //p;/^{/p' | head -1 | node -e 'const j=JSON.parse(require("fs").readFileSync(0,"utf8")); console.log(j.result.tools.length)')
+          echo "MCP tools: $n"
+          [ "$n" -gt 0 ]
+          {
+            echo "## The partner API is answering"
+            echo ""
+            echo "- REST: $API_URL/v1/meta"
+            echo "- MCP: $API_URL/mcp ($n tools)"
+            echo "- OpenAPI: $API_URL/v1/openapi.json"
+            echo ""
+            echo "Next: send this address to Claude, or set it in data/site/api.json with \"live\": true and today's date in \"confirmed\", then rebuild. /for-ai/ and /privacy/ show the address only then."
+          } >> "$GITHUB_STEP_SUMMARY"

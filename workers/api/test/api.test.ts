@@ -111,6 +111,18 @@ describe("OpenAPI", () => {
   });
 });
 
+describe("address", () => {
+  it("answers with the address it was reached at, so a workers.dev deploy points to itself", async () => {
+    const dev = "https://common-shade-api.example.workers.dev";
+    const call = (p: string) => (exports as any).default.fetch(new Request(dev + p, { redirect: "manual" })) as Promise<Response>;
+    const m = await (await call("/v1/meta")).json() as any;
+    expect(m.mcp).toBe(`${dev}/mcp`); expect(m.openapi).toBe(`${dev}/v1/openapi.json`);
+    const o = await (await call("/v1/openapi.json")).json() as any;
+    expect(o.servers[0].url).toBe(dev);
+    const r = await call("/"); expect(r.status).toBe(302); expect(r.headers.get("location")).toBe(`${dev}/v1/meta`);
+  });
+});
+
 describe("MCP /mcp", () => {
   const rpc = async (method: string, params: object = {}, id = 1) => {
     const r = await get("/mcp", { method: "POST", headers: { "content-type": "application/json", accept: "application/json, text/event-stream", "mcp-protocol-version": "2025-06-18" }, body: JSON.stringify({ jsonrpc: "2.0", id, method, params }) });
