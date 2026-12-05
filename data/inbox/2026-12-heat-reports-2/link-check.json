@@ -1,0 +1,558 @@
+{
+ "_terms": {
+  "https://reports.weforum.org/docs/WEF_Insuring_Against_Extreme_Heat_Navigating_Risks_in_a_Warming_World_2025.pdf": {
+   "489,000": true,
+   "$2.4 trillion in productivity losses annually by 2030": true,
+   "only 9% in India": true,
+   "46,000 informal female workers": true,
+   "Triggered by specific high temperatures in three states in India": true,
+   "Though parametric insurance presents many benefits, it has limits": true,
+   "more frequent payouts": true,
+   "lack of awareness of the potential benefits of parametric solutions": true,
+   "reduce the number of people killed by natural disasters by 76% since the 1970s": true,
+   "43% increase in mortality": true,
+   "air conditioner loans before an expected heatwave": true,
+   "subsidized access to privately owned cool spaces": true,
+   "insurance protection gap": true,
+   "cooling stations, shared water tanks and shaded workspaces": true
+  },
+  "https://www.weforum.org/stories/climate-action-and-waste-reduction/extreme-heat-economic-risk-asia-pacific": {
+   "almost twice as fast as the global average": true,
+   "60% seeing an increase in unpaid labour": true,
+   "Around 75% of its workers": true,
+   "13 million jobs across ASEAN": true,
+   "Solar panels lose efficiency above 25": true,
+   "62% of cooling-related emissions": true,
+   "Urban Heat and Health (HEAT) Toolkit": true,
+   "In Jakarta": true
+  },
+  "https://www.mckinsey.com/mgi/media-center/addressing-indias-climate-adaptation-gap": {
+   "about $13 billion a year on climate adaptation": true,
+   "about $125 per person": true,
+   "Nearly 80% of the spending would address heat stress and drought": true,
+   "seven times its cost": true,
+   "only one-quarter of the required amount": true,
+   "average duration of debilitating heat stress": true,
+   "early warning systems could help urban outdoor workers": true
+  },
+  "https://www.mckinsey.com/mgi/our-research/advancing-adaptation-mapping-costs-from-cooling-to-coastal-defenses": {
+   "Advancing adaptation": true
+  },
+  "https://www.mckinsey.com/~/media/mckinsey/business%20functions/sustainability/our%20insights/will%20india%20get%20too%20hot%20to%20work/will-india-get%20too-hot-to-work-vf.pdf": {
+   "160-200 million": true,
+   "5 percent chance of being exposed to a lethal heat wave": true,
+   "approximately 15 percent by 2030": true,
+   "$150-250 billion": true,
+   "capital costs of up to $110 billion": true,
+   "maximum air temperatures have not increased": true,
+   "shifting work hours may entail": true
+  },
+  "https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026106-print-pdf.pdf": {
+   "storms, floods, droughts, and heatwaves significantly reduce growth on impact": false,
+   "storms or heatwaves reducing growth by ~0.5pp": false,
+   "contemporaneous growth impact of storms and heatwaves has attenuated": false,
+   "would lower growth by ~1.14pp": false,
+   "advanced economies seem less harmed": false,
+   "About 68% of years see at least one heatwave": false,
+   "increased air-conditioning penetration": false,
+   "may not trigger formal emergency declarations": false,
+   "196 countries over the period 1970": false
+  },
+  "https://www.imf.org/en/publications/wp/issues/2026/06/05/the-growth-effects-of-natural-disasters-evidence-from-a-novel-global-dataset-over-1970-2023-576571": {
+   "storms, floods, droughts, and heatwaves significantly reduce growth on impact": false,
+   "storms or heatwaves reducing growth by ~0.5pp": false,
+   "contemporaneous growth impact of storms and heatwaves has attenuated": false
+  },
+  "https://doi.org/10.5089/9798229049689.001": {
+   "storms, floods, droughts, and heatwaves significantly reduce growth on impact": false,
+   "storms or heatwaves reducing growth by ~0.5pp": false,
+   "contemporaneous growth impact of storms and heatwaves has attenuated": false
+  },
+  "https://imf.org/-/media/Files/Publications/WP/2024/English/wpiea2024202-print-pdf.ashx": {
+   "by about 0.8 percentage points": false,
+   "hotter spring and summer temperatures reduce growth in real value-added of manufacturing": false,
+   "most significantly, of agriculture": false,
+   "larger and more persistent than the positive effect of a warmer winter": false,
+   "seasonal temperature is a better approximation of weather than annual temperature": false,
+   "which could affect labor productivity": false
+  },
+  "https://ideas.repec.org/p/imf/imfwpa/2026-106.html": {
+   "storms, floods, droughts, and heatwaves significantly reduce growth on impact": true,
+   "storms or heatwaves reducing growth by ~0.5pp": true,
+   "contemporaneous growth impact of storms and heatwaves has attenuated": true,
+   "196 countries over the period 1970": true
+  },
+  "https://ideas.repec.org/p/imf/imfwpa/2024-202.html": {
+   "hotter spring and summer temperatures reduce growth in real value-added of manufacturing": true,
+   "most significantly, of agriculture": true,
+   "larger and more persistent than the positive effect of a warmer winter": true
+  },
+  "https://www.dni.gov/files/ODNI/documents/assessments/NIE_Climate_Change_and_National_Security.pdf": {
+   "growing risk of conflict over water and migration": false,
+   "unilaterally test and deploy large-scale solar geoengineering": false,
+   "Increasing Challenges to US National Security Through 2040": false
+  },
+  "https://www.govinfo.gov/content/pkg/GOVPUB-D110-PURL-gpo216189/pdf/GOVPUB-D110-PURL-gpo216189.pdf": {
+   "frames climate change from the perspective of soldiers": true,
+   "livestock also suffer from heat stress": true,
+   "Implications for the Military": true
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/29020264/": {
+   "Examining the association between apparent temperature": true
+  },
+  "https://www.uschamber.com/security/the-preparedness-payoff-the-economic-benefits-of-investing-in-climate-resilience": {
+   "The Economic benefits of Investing in": true
+  },
+  "https://www.climatecentral.org/report/climate-change-and-the-escalation-of-global-extreme-heat": {
+   "Climate change and the escalation of": true
+  },
+  "https://apnews.com/article/hajj-heat-deaths-mecca-saudi-arabia-pilgrimage-9f97aae1032b14ada29bbea7108195d3": {
+   "many of them after walking in": false
+  },
+  "https://wmo.int/news/media-centre/un-secretary-general-issues-call-action-extreme-heat-0": {
+   "UN Secretary-General issues call to action": true
+  },
+  "https://www.scientificamerican.com/article/extreme-heat-is-deadlier-than-hurricanes-floods-and-tornadoes-combined/": {
+   "Extreme Heat Is Deadlier Than Hurricanes": true
+  },
+  "https://www.swissre.com/institute/research/sonar/sonar2024.html": {
+   "New emerging risk insights": true
+  },
+  "https://www.nytimes.com/interactive/2022/11/18/world/middleeast/extreme-heat.html#:~:text=By%202050%2C%20nearly%20half%20the,and%20the%20University%20of%20Washington": {
+   "Extreme Heat Will Change Us": false
+  },
+  "https://www.nytimes.com/2021/04/22/climate/climate-change-economy.html#:~:text=483-,Climate%20Change%20Could%20Cut%20World%20Economy%20by%20%2423%20Trillion%20in,and%20invests%20its%20mammoth%20portfolios": {
+   "Climate Change Could Cut the World": false
+  },
+  "https://www.atlanticcouncil.org/content-series/the-big-story/heat-is-killing-us-and-the-economy-too/": {
+   "Heat is killing us": true
+  },
+  "https://www.nytimes.com/2023/11/01/business/economy/panama-canal-drought-shipping.html": {
+   "Drought saps the Panama Canal": false
+  },
+  "https://www.theguardian.com/uk-news/2022/jul/20/heatwave-led-to-london-firefighters-busiest-day-since-second-world-war": {
+   "busiest day since second world war": false
+  },
+  "https://www.bbc.com/news/uk-england-london-62162687": {
+   "Hammersmith Bridge wrapped in foil during": true
+  },
+  "https://www.genevaassociation.org/publication/climate-change-and-environment-health-and-demography/climate-change-what-does-future": {
+   "What does the future hold for": true
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/34245712/": {
+   "and national burden of mortality associated": true
+  },
+  "https://doi.org/10.1080/23328940.2022.2044739": {
+   "Indicators to assess physiological heat strain": true
+  },
+  "https://www.weather.gov/news/211009-WBGT": {
+   "How and when to use it": true
+  },
+  "https://www.ilo.org/resource/news/climate-change-creates-cocktail-serious-health-hazards-70-cent-worlds": {
+   "of serious health hazards for 70": true
+  },
+  "https://www.osha.gov/heat-exposure#:~:text=Millions%20of%20U.S.%20workers%20are,have%20suffered%20heat%2Drelated%20illnesses": {
+   "Working in Outdoor and Indoor Heat": true
+  },
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3703840/": {
+   "Secondhand smoke exposure is associated with": true
+  },
+  "https://www.thelancet.com/journals/lanplh/article/PIIS2542-5196(21)00170-4/fulltext": {
+   "Effects of climate change on combined": true
+  },
+  "https://www.weforum.org/publications/quantifying-the-impact-of-climate-change-on-human-health/": {
+   "Quantifying the Impact of Climate Change": true
+  },
+  "https://www.bermudareinsurancemagazine.com/convergence-risk-modelling-not-fit-for-purpose": {
+   "not fit for purpose": true
+  },
+  "https://www.verisk.com/company/newsroom/insurance-industry-faces-average-annual-natural-catastrophe-losses-of-$133b-a-new-high-according-to-verisk-report/": {
+   "Insurance Industry Faces Average Annual Natural": true
+  },
+  "https://www.americanprogress.org/article/4-principles-for-addressing-climate-risks-in-the-insurance-industry/": {
+   "4 Principles for Addressing Climate Risks": true
+  },
+  "https://theconversation.com/climate-change-wildfire-risk-has-grown-nearly-everywhere-but-we-can-still-influence-where-and-how-fires-strike-185465": {
+   "but we can still influence where": true
+  },
+  "https://www.axios.com/2023/06/06/climate-change-homeowners-insurance-state-farm-california-florida": {
+   "Climate Change Hits the Insurance Industry": true
+  },
+  "https://www.sfchronicle.com/california/article/california-florida-home-insurance-19798573.php": {
+   "but rates are still cheap compared": true
+  },
+  "https://newsroom.statefarm.com/state-farm-in-california-understanding-the-issues/": {
+   "State Farm in California": false
+  },
+  "https://www.npr.org/2023/06/14/1182238344/californias-wildfire-risk-is-so-high-and-costly-some-insurers-are-leaving-the-st": {
+   "s wildfire risk is so high": true
+  },
+  "https://lci.ca.gov/news/2023/12-21.html#:~:text=In%20the%20first%20round%2C%20California,partnerships%20serving%20predominantly%20Disadvantaged%20Communities": {
+   "California Awards $21.7 Million to Bolster": true
+  },
+  "https://legiscan.com/CA/text/SB219/id/3020334": {
+   "California Senate Bill 219": true
+  },
+  "https://content.naic.org/article/california-department-insurance-protecting-communities-preserving-nature-and-building-resiliency": {
+   "Preserving Nature and Building Resiliency": false
+  },
+  "https://www.insurancebusinessmag.com/au/news/property/soaring-premiums-push-1-6-million-aussie-households-into-insurance-crisis-502802.aspx#:~:text=Regions%20facing%20insurance%20affordability%20issues,high%20flood%20and%20cyclone%20risks": {
+   "Soaring premiums push 1.6 million Aussie": true
+  },
+  "https://www.mckinsey.com/industries/financial-services/our-insights/global-insurance-report-2023-navigating-asias-evolving-market": {
+   "Global Insurance Report 2023": false
+  },
+  "https://www.swissre.com/risk-knowledge/mitigating-climate-risk/natcat-protection-gap-infographic.html#/country/India": {
+   "How big is the protection gap": true
+  },
+  "https://www.swissre.com/dam/jcr:577c79d6-b015-41fd-9eee-47927efb2136/sigma-resilience-index-2024.pdf": {
+   "but More is Needed": true
+  },
+  "https://www.marsh.com/en/services/parametrics.html": {
+   "Parametrics": true
+  },
+  "https://corporatesolutions.swissre.com/insights/knowledge/what_is_parametric_insurance.html": {
+   "What is parametric insurance": true
+  },
+  "https://www.axa.com.hk/en/article/axa-launches-pioneering-heatwave-parametric-insurance": {
+   "AXA Launches Pioneering Heatwave Parametric Insurance": true
+  },
+  "https://www.swissre.com/reinsurance/property-and-casualty/solutions/property-solutions/catnet/catnet-wildfire-underwriting-accuracy.html": {
+   "Redefining wildfire underwriting": true
+  },
+  "https://doi.org/10.1038/s41467-022-31979-w": {
+   "Climate risk assessment needs urgent improvement": true
+  },
+  "https://www.marshmclennan.com/news-events/2024/may/marsh-mclennan-launches-ai-powered-solution-to-transform-supply-chain-risk-management.html": {
+   "Marsh McLennan Launches AI-Powered Solution to": true
+  },
+  "https://www.un.org/en/climate-resilience-and-insurance": {
+   "Climate resilience and insurance": false
+  },
+  "https://www.sciencedirect.com/science/article/pii/S0925753521002393": {
+   "Assessing occupational risk of heat stress": false
+  },
+  "https://www.eiopa.europa.eu/leveraging-insurance-shore-europes-climate-resilience-2024-09-03_en": {
+   "Leveraging insurance to shore up Europe": true
+  },
+  "https://www.weforum.org/agenda/2022/03/un-extreme-weather-warning-systems-2030/": {
+   "UN calls for extreme weather warning": false
+  },
+  "https://www.weforum.org/agenda/2024/07/early-warning-systems-parametric-insurance-climate-resilience-africa/": {
+   "How early warning systems and parametric": false
+  },
+  "https://www.un.org/en/climatechange/early-warnings-for-all": {
+   "Early warnings for all": true
+  },
+  "https://wmo.int/media/news/greater-investment-climate-services-health-needed-escalating-challenges": {
+   "Greater Investment in climate services for": true
+  },
+  "https://fas.org/accelerator/extreme-heat-policy-challenge/": {
+   "Hot Policy Ideas to Tackle the": true
+  },
+  "https://wsroc.com.au/projects/project-turn-down-the-heat/greater-sydney-heat-taskforce": {
+   "Greater Sydney Heat Taskforce": true
+  },
+  "https://www.nytimes.com/2024/05/21/climate/india-extreme-heat.html": {
+   "How India is Coping with Extreme": false
+  },
+  "https://www.nrdc.org/sites/default/files/2023-12/cool-roofs-policy-factsheet-20231207.pdf": {
+   "s First State-wide Cool Roof Policy": true
+  },
+  "https://www.newindianexpress.com/states/odisha/2024/Apr/26/aiims-bhubaneswar-opens-heat-stroke-unit": {
+   "AIIMS-Bhubaneswar opens heat stroke unit": true
+  },
+  "https://www.nrdc.org/bio/vijay-limaye/workshop-accelerates-heat-preparedness-action-india": {
+   "Workshop Accelerates Heat Preparedness Action in": true
+  },
+  "https://divisionofresearch.kaiserpermanente.org/blog/2022/03/18/green-space-health-care-costs/": {
+   "Neighborhood green space tied to lower": true
+  },
+  "https://www.weforum.org/publications/biodivercities-by-2030-transforming-cities-relationship-with-nature/": {
+   "BiodiverCities by 2030": false
+  },
+  "https://www.un.org/en/desa/around-25-billion-more-people-will-be-living-cities-2050-projects-new-un-report": {
+   "Around 2.5 billion more people will": true
+  },
+  "https://www.epa.gov/heatislands/learn-about-heat-islands": {
+   "Learn About Heat Islands": false
+  },
+  "https://www.marshmclennan.com/content/dam/mmc-web/insights/publications/2023/februarymarshmclennanstayingabovewater.pdf": {
+   "A systemic response to rising flood": false
+  },
+  "https://doi.org/10.1016/j.ecolecon.2019.106487": {
+   "Financing coastal resilience by combining nature-": false
+  },
+  "https://www.researchgate.net/publication/51769835_Paying_for_Ecosystem_Services-Promise_and_Peril": {
+   "Paying for Ecosystem Services": false
+  },
+  "https://www.npr.org/2024/06/18/nx-s1-5003785/extreme-heat-disaster-fema-climate": {
+   "t extreme heat considered a disaster": true
+  },
+  "https://library.wmo.int/viewer/68500/download?file=1335_WMO-Climate-services-Health_en.pdf&type=pdf&navigator=1": {
+   "2023 State of Climate Services": false
+  },
+  "https://www.scientificamerican.com/article/u-s-deaths-from-heat-are-dangerously-undercounted/": {
+   "U.S. deaths from heat are dangerously": true
+  },
+  "https://www.wri.org/insights/private-sector-climate-adaptation-finance#:~:text=While%20adaptation%20finance%20can%20come,more%20resilient%20is%20not%20included": {
+   "What It Takes to Attract Private": true
+  },
+  "https://unfccc.int/topics/adaptation-and-resilience/resources/S-N/CCRIF": {
+   "The Caribbean Catastrophe Risk Insurance Facility": true
+  },
+  "https://www.latimes.com/business/story/2024-12-13/california-home-insurance-catastrophe-modeling-insurance-commissioner-laraa": {
+   "California issues landmark rules to improve": true
+  },
+  "https://www.arup.com/news/madrid-suffers-most-extreme-urban-heat-island-hot-spot--new-international-survey-shows/": {
+   "Madrid suffers most extreme urban heat": true
+  },
+  "https://www.zurich.com/media/magazine/2024/madrids-battle-against-extreme-heat": {
+   "How Zurich has been helping enhance": false
+  },
+  "https://www.whitehouse.gov/briefing-room/statements-releases/2024/07/02/fact-sheet-president-biden-announces-new-actions-to-protect-workers-and-communities-from-extreme-weather/.TheWorldEconomicForum,committedtoimprovingthestateoftheworld,istheInternationalOrganizationforPublic-PrivateCooperation.TheForumengagestheforemostpolitical,businessandotherleadersofsocietytoshapeglobal,regionalandindustryagendas.WorldEconomicForum91–93routedelaCapiteCH-1223Cologny/GenevaSwitzerlandTel.:+41(0)228691212Fax:+41(0)227862744contact@weforum.orgwww.weforum.org": {
+   "President Biden Announces New Actions to": false
+  },
+  "https://doi.org/10.1257/mac.20230042": {
+   "Estimating Macrofiscal Effects of Climate Shocks": false
+  },
+  "https://doi.org/10.1093/reep/rez004": {
+   "A Review of Models and Empirical": false
+  },
+  "https://doi.org/10.1162/rest_a_00413": {
+   "Catastrophic Natural Disasters and Economic Growth": false
+  },
+  "https://doi.org/10.1002/wcc.81": {
+   "Drought Under Global Warming": false
+  },
+  "https://doi.org/10.2139/ssrn.2348054": {
+   "The Growth Effects of Natural Disasters": false
+  },
+  "https://doi.org/10.1016/j.worlddev.2021.105745": {
+   "The Economic Impact of Weather Anomalies": false
+  },
+  "https://doi.org/10.1257/0002828053828518": {
+   "Estimation and Inference of Impulse Responses": false
+  },
+  "https://doi.org/10.5089/9781513514598.001.a001": {
+   "Long-term Macroeconomic Effects of Climate Change": false
+  },
+  "https://doi.org/10.1016/j.gloenvcha.2014.02.006": {
+   "Natural Disasters and Economic Growth": false
+  },
+  "https://doi.org/10.1016/j.worlddev.2012.03.002": {
+   "Natural Disasters and Growth": true
+  },
+  "https://doi.org/10.1093/ooec/odac010": {
+   "Climate Change and Economic Activity": false
+  },
+  "https://doi.org/10.1038/s41598-019-52277-4": {
+   "Frequency of Extreme Precipitation Increases Extensively": true
+  },
+  "https://doi.org/10.5089/9798229001939.001.a001": {
+   "Understanding the macroeconomic effects of natural": false
+  },
+  "https://doi.org/10.1016/j.jdeveco.2008.02.005": {
+   "The Macroeconomic Consequences of Disasters": false
+  },
+  "https://doi.org/10.3386/w33714": {
+   "A New International Macroeconomic Dataset": true
+  },
+  "https://doi.org/10.1175/jcli-d-12-00383.1": {
+   "On the Measurement of Heat Waves": false
+  },
+  "https://doi.org/10.1016/j.jdeveco.2006.11.001": {
+   "Are External Shocks Responsible for the": false
+  },
+  "https://doi.org/10.1093/ei/40.4.664": {
+   "Do Natural Disasters Promote Long-Run Growth": false
+  },
+  "https://doi.org/10.1002/wcc.147": {
+   "Indices for Monitoring Changes in Extremes": false
+  },
+  "https://doi.org/10.5089/9781484363027.001.a001": {
+   "The Effects of Weather Shocks on": false
+  },
+  "https://doi.org/10.5089/9798400217203.001.a001": {
+   "Estimating Macro-Fiscal Effects of Climate Shocks": false
+  },
+  "https://doi.org/10.1257/jep.32.4.33": {
+   "Quantifying Economic Damages from Climate Change": false
+  },
+  "https://doi.org/10.5089/9781475535495.001.a001": {
+   "The macroeconomic effects of El Niño": false
+  },
+  "https://doi.org/10.1016/j.strueco.2023.05.009": {
+   "A Review of Climate Econometrics Analysis": false
+  },
+  "https://doi.org/10.1111/jmcb.12574": {
+   "A panel analysis of the United": false
+  },
+  "https://doi.org/10.2139/ssrn.4724174": {
+   "The Dynamic Effects of Weather Shocks": false
+  },
+  "https://doi.org/10.1257/mac.4.3.66": {
+   "Evidence from the Last Half Century": false
+  },
+  "https://doi.org/10.3386/w19578": {
+   "What Do We Learn from the": true
+  },
+  "https://doi.org/10.3386/w24072": {
+   "The Marginal Product of Climate": true
+  },
+  "https://doi.org/10.1257/aer.97.1.354": {
+   "evidence from agricultural output and random": false
+  },
+  "https://doi.org/10.1016/j.wace.2015.08.001": {
+   "Effect on plant growth and development": false
+  },
+  "https://doi.org/10.1007/s10584-019-02441-6": {
+   "The impact of weather on economic": false
+  },
+  "https://doi.org/10.1016/j.jeem.2020.102360": {
+   "The impact of climate conditions on": false
+  },
+  "https://doi.org/10.1007/s10640-018-0262-8": {
+   "Climate and Total Factor Productivity": false
+  },
+  "https://doi.org/10.1093/reep/rey007": {
+   "Measuring Climate Adaptation": false
+  },
+  "https://doi.org/10.1016/j.jeem.2021.102445": {
+   "Implications for Climate Change Damages": false
+  },
+  "https://doi.org/10.5089/9798400244780.001.a001": {
+   "Impact of Seasonal Temperature on Employment": false
+  },
+  "https://doi.org/10.2139/ssrn.4882247": {
+   "Is Workplace Temperature a Valuable Job": false
+  },
+  "https://doi.org/10.1093/oxfordjournals.jae.a020932": {
+   "Sources of Slow Growth in African": false
+  }
+ },
+ "https://reports.weforum.org/docs/WEF_Insuring_Against_Extreme_Heat_Navigating_Risks_in_a_Warming_World_2025.pdf": "OK",
+ "https://www.weforum.org/stories/climate-action-and-waste-reduction/extreme-heat-economic-risk-asia-pacific": "BLOCKED",
+ "https://www.mckinsey.com/mgi/media-center/addressing-indias-climate-adaptation-gap": "FAIL",
+ "https://www.mckinsey.com/mgi/our-research/advancing-adaptation-mapping-costs-from-cooling-to-coastal-defenses": "FAIL",
+ "https://www.mckinsey.com/~/media/mckinsey/business%20functions/sustainability/our%20insights/will%20india%20get%20too%20hot%20to%20work/will-india-get%20too-hot-to-work-vf.pdf": "FAIL",
+ "https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026106-print-pdf.pdf": "BLOCKED",
+ "https://www.imf.org/en/publications/wp/issues/2026/06/05/the-growth-effects-of-natural-disasters-evidence-from-a-novel-global-dataset-over-1970-2023-576571": "BLOCKED",
+ "https://doi.org/10.5089/9798229049689.001": "FAIL",
+ "https://imf.org/-/media/Files/Publications/WP/2024/English/wpiea2024202-print-pdf.ashx": "BLOCKED",
+ "https://ideas.repec.org/p/imf/imfwpa/2026-106.html": "OK",
+ "https://ideas.repec.org/p/imf/imfwpa/2024-202.html": "OK",
+ "https://www.dni.gov/files/ODNI/documents/assessments/NIE_Climate_Change_and_National_Security.pdf": "BLOCKED",
+ "https://www.govinfo.gov/content/pkg/GOVPUB-D110-PURL-gpo216189/pdf/GOVPUB-D110-PURL-gpo216189.pdf": "OK",
+ "https://pubmed.ncbi.nlm.nih.gov/29020264/": "OK",
+ "https://www.uschamber.com/security/the-preparedness-payoff-the-economic-benefits-of-investing-in-climate-resilience": "OK",
+ "https://www.climatecentral.org/report/climate-change-and-the-escalation-of-global-extreme-heat": "OK",
+ "https://apnews.com/article/hajj-heat-deaths-mecca-saudi-arabia-pilgrimage-9f97aae1032b14ada29bbea7108195d3": "BLOCKED",
+ "https://wmo.int/news/media-centre/un-secretary-general-issues-call-action-extreme-heat-0": "OK",
+ "https://www.scientificamerican.com/article/extreme-heat-is-deadlier-than-hurricanes-floods-and-tornadoes-combined/": "OK",
+ "https://www.swissre.com/institute/research/sonar/sonar2024.html": "OK",
+ "https://www.nytimes.com/interactive/2022/11/18/world/middleeast/extreme-heat.html#:~:text=By%202050%2C%20nearly%20half%20the,and%20the%20University%20of%20Washington": "BLOCKED",
+ "https://www.nytimes.com/2021/04/22/climate/climate-change-economy.html#:~:text=483-,Climate%20Change%20Could%20Cut%20World%20Economy%20by%20%2423%20Trillion%20in,and%20invests%20its%20mammoth%20portfolios": "BLOCKED",
+ "https://www.atlanticcouncil.org/content-series/the-big-story/heat-is-killing-us-and-the-economy-too/": "OK",
+ "https://www.nytimes.com/2023/11/01/business/economy/panama-canal-drought-shipping.html": "BLOCKED",
+ "https://www.theguardian.com/uk-news/2022/jul/20/heatwave-led-to-london-firefighters-busiest-day-since-second-world-war": "BLOCKED",
+ "https://www.bbc.com/news/uk-england-london-62162687": "OK",
+ "https://www.genevaassociation.org/publication/climate-change-and-environment-health-and-demography/climate-change-what-does-future": "BLOCKED",
+ "https://pubmed.ncbi.nlm.nih.gov/34245712/": "OK",
+ "https://doi.org/10.1080/23328940.2022.2044739": "BLOCKED",
+ "https://www.weather.gov/news/211009-WBGT": "OK",
+ "https://www.ilo.org/resource/news/climate-change-creates-cocktail-serious-health-hazards-70-cent-worlds": "OK",
+ "https://www.osha.gov/heat-exposure#:~:text=Millions%20of%20U.S.%20workers%20are,have%20suffered%20heat%2Drelated%20illnesses": "OK",
+ "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3703840/": "REDIRECT",
+ "https://www.thelancet.com/journals/lanplh/article/PIIS2542-5196(21)00170-4/fulltext": "BLOCKED",
+ "https://www.weforum.org/publications/quantifying-the-impact-of-climate-change-on-human-health/": "BLOCKED",
+ "https://www.bermudareinsurancemagazine.com/convergence-risk-modelling-not-fit-for-purpose": "OK",
+ "https://www.verisk.com/company/newsroom/insurance-industry-faces-average-annual-natural-catastrophe-losses-of-$133b-a-new-high-according-to-verisk-report/": "OK",
+ "https://www.americanprogress.org/article/4-principles-for-addressing-climate-risks-in-the-insurance-industry/": "BLOCKED",
+ "https://theconversation.com/climate-change-wildfire-risk-has-grown-nearly-everywhere-but-we-can-still-influence-where-and-how-fires-strike-185465": "OK",
+ "https://www.axios.com/2023/06/06/climate-change-homeowners-insurance-state-farm-california-florida": "BLOCKED",
+ "https://www.sfchronicle.com/california/article/california-florida-home-insurance-19798573.php": "OK",
+ "https://newsroom.statefarm.com/state-farm-in-california-understanding-the-issues/": "BLOCKED",
+ "https://www.npr.org/2023/06/14/1182238344/californias-wildfire-risk-is-so-high-and-costly-some-insurers-are-leaving-the-st": "BLOCKED",
+ "https://lci.ca.gov/news/2023/12-21.html#:~:text=In%20the%20first%20round%2C%20California,partnerships%20serving%20predominantly%20Disadvantaged%20Communities": "OK",
+ "https://legiscan.com/CA/text/SB219/id/3020334": "BLOCKED",
+ "https://content.naic.org/article/california-department-insurance-protecting-communities-preserving-nature-and-building-resiliency": "BLOCKED",
+ "https://www.insurancebusinessmag.com/au/news/property/soaring-premiums-push-1-6-million-aussie-households-into-insurance-crisis-502802.aspx#:~:text=Regions%20facing%20insurance%20affordability%20issues,high%20flood%20and%20cyclone%20risks": "OK",
+ "https://www.mckinsey.com/industries/financial-services/our-insights/global-insurance-report-2023-navigating-asias-evolving-market": "FAIL",
+ "https://www.swissre.com/risk-knowledge/mitigating-climate-risk/natcat-protection-gap-infographic.html#/country/India": "FAIL",
+ "https://www.swissre.com/dam/jcr:577c79d6-b015-41fd-9eee-47927efb2136/sigma-resilience-index-2024.pdf": "OK",
+ "https://www.marsh.com/en/services/parametrics.html": "OK",
+ "https://corporatesolutions.swissre.com/insights/knowledge/what_is_parametric_insurance.html": "OK",
+ "https://www.axa.com.hk/en/article/axa-launches-pioneering-heatwave-parametric-insurance": "OK",
+ "https://www.swissre.com/reinsurance/property-and-casualty/solutions/property-solutions/catnet/catnet-wildfire-underwriting-accuracy.html": "OK",
+ "https://doi.org/10.1038/s41467-022-31979-w": "REDIRECT",
+ "https://www.marshmclennan.com/news-events/2024/may/marsh-mclennan-launches-ai-powered-solution-to-transform-supply-chain-risk-management.html": "REDIRECT",
+ "https://www.un.org/en/climate-resilience-and-insurance": "FAIL",
+ "https://www.sciencedirect.com/science/article/pii/S0925753521002393": "BLOCKED",
+ "https://www.eiopa.europa.eu/leveraging-insurance-shore-europes-climate-resilience-2024-09-03_en": "OK",
+ "https://www.weforum.org/agenda/2022/03/un-extreme-weather-warning-systems-2030/": "BLOCKED",
+ "https://www.weforum.org/agenda/2024/07/early-warning-systems-parametric-insurance-climate-resilience-africa/": "BLOCKED",
+ "https://www.un.org/en/climatechange/early-warnings-for-all": "OK",
+ "https://wmo.int/media/news/greater-investment-climate-services-health-needed-escalating-challenges": "OK",
+ "https://fas.org/accelerator/extreme-heat-policy-challenge/": "OK",
+ "https://wsroc.com.au/projects/project-turn-down-the-heat/greater-sydney-heat-taskforce": "OK",
+ "https://www.nytimes.com/2024/05/21/climate/india-extreme-heat.html": "BLOCKED",
+ "https://www.nrdc.org/sites/default/files/2023-12/cool-roofs-policy-factsheet-20231207.pdf": "OK",
+ "https://www.newindianexpress.com/states/odisha/2024/Apr/26/aiims-bhubaneswar-opens-heat-stroke-unit": "OK",
+ "https://www.nrdc.org/bio/vijay-limaye/workshop-accelerates-heat-preparedness-action-india": "OK",
+ "https://divisionofresearch.kaiserpermanente.org/blog/2022/03/18/green-space-health-care-costs/": "OK",
+ "https://www.weforum.org/publications/biodivercities-by-2030-transforming-cities-relationship-with-nature/": "BLOCKED",
+ "https://www.un.org/en/desa/around-25-billion-more-people-will-be-living-cities-2050-projects-new-un-report": "OK",
+ "https://www.epa.gov/heatislands/learn-about-heat-islands": "OK",
+ "https://www.marshmclennan.com/content/dam/mmc-web/insights/publications/2023/februarymarshmclennanstayingabovewater.pdf": "FAIL",
+ "https://doi.org/10.1016/j.ecolecon.2019.106487": "REDIRECT",
+ "https://www.researchgate.net/publication/51769835_Paying_for_Ecosystem_Services-Promise_and_Peril": "BLOCKED",
+ "https://www.npr.org/2024/06/18/nx-s1-5003785/extreme-heat-disaster-fema-climate": "OK",
+ "https://library.wmo.int/viewer/68500/download?file=1335_WMO-Climate-services-Health_en.pdf&type=pdf&navigator=1": "OK",
+ "https://www.scientificamerican.com/article/u-s-deaths-from-heat-are-dangerously-undercounted/": "OK",
+ "https://www.wri.org/insights/private-sector-climate-adaptation-finance#:~:text=While%20adaptation%20finance%20can%20come,more%20resilient%20is%20not%20included": "OK",
+ "https://unfccc.int/topics/adaptation-and-resilience/resources/S-N/CCRIF": "OK",
+ "https://www.latimes.com/business/story/2024-12-13/california-home-insurance-catastrophe-modeling-insurance-commissioner-laraa": "OK",
+ "https://www.arup.com/news/madrid-suffers-most-extreme-urban-heat-island-hot-spot--new-international-survey-shows/": "OK",
+ "https://www.zurich.com/media/magazine/2024/madrids-battle-against-extreme-heat": "OK",
+ "https://www.whitehouse.gov/briefing-room/statements-releases/2024/07/02/fact-sheet-president-biden-announces-new-actions-to-protect-workers-and-communities-from-extreme-weather/.TheWorldEconomicForum,committedtoimprovingthestateoftheworld,istheInternationalOrganizationforPublic-PrivateCooperation.TheForumengagestheforemostpolitical,businessandotherleadersofsocietytoshapeglobal,regionalandindustryagendas.WorldEconomicForum91–93routedelaCapiteCH-1223Cologny/GenevaSwitzerlandTel.:+41(0)228691212Fax:+41(0)227862744contact@weforum.orgwww.weforum.org": "FAIL",
+ "https://doi.org/10.1257/mac.20230042": "BLOCKED",
+ "https://doi.org/10.1093/reep/rez004": "BLOCKED",
+ "https://doi.org/10.1162/rest_a_00413": "BLOCKED",
+ "https://doi.org/10.1002/wcc.81": "BLOCKED",
+ "https://doi.org/10.2139/ssrn.2348054": "BLOCKED",
+ "https://doi.org/10.1016/j.worlddev.2021.105745": "REDIRECT",
+ "https://doi.org/10.1257/0002828053828518": "BLOCKED",
+ "https://doi.org/10.5089/9781513514598.001.a001": "FAIL",
+ "https://doi.org/10.1016/j.gloenvcha.2014.02.006": "REDIRECT",
+ "https://doi.org/10.1016/j.worlddev.2012.03.002": "REDIRECT",
+ "https://doi.org/10.1093/ooec/odac010": "BLOCKED",
+ "https://doi.org/10.1038/s41598-019-52277-4": "REDIRECT",
+ "https://doi.org/10.5089/9798229001939.001.a001": "FAIL",
+ "https://doi.org/10.1016/j.jdeveco.2008.02.005": "REDIRECT",
+ "https://doi.org/10.3386/w33714": "REDIRECT",
+ "https://doi.org/10.1175/jcli-d-12-00383.1": "FAIL",
+ "https://doi.org/10.1016/j.jdeveco.2006.11.001": "REDIRECT",
+ "https://doi.org/10.1093/ei/40.4.664": "BLOCKED",
+ "https://doi.org/10.1002/wcc.147": "BLOCKED",
+ "https://doi.org/10.5089/9781484363027.001.a001": "FAIL",
+ "https://doi.org/10.5089/9798400217203.001.a001": "FAIL",
+ "https://doi.org/10.1257/jep.32.4.33": "BLOCKED",
+ "https://doi.org/10.5089/9781475535495.001.a001": "FAIL",
+ "https://doi.org/10.1016/j.strueco.2023.05.009": "REDIRECT",
+ "https://doi.org/10.1111/jmcb.12574": "BLOCKED",
+ "https://doi.org/10.2139/ssrn.4724174": "BLOCKED",
+ "https://doi.org/10.1257/mac.4.3.66": "BLOCKED",
+ "https://doi.org/10.3386/w19578": "REDIRECT",
+ "https://doi.org/10.3386/w24072": "REDIRECT",
+ "https://doi.org/10.1257/aer.97.1.354": "BLOCKED",
+ "https://doi.org/10.1016/j.wace.2015.08.001": "REDIRECT",
+ "https://doi.org/10.1007/s10584-019-02441-6": "REDIRECT",
+ "https://doi.org/10.1016/j.jeem.2020.102360": "REDIRECT",
+ "https://doi.org/10.1007/s10640-018-0262-8": "REDIRECT",
+ "https://doi.org/10.1093/reep/rey007": "BLOCKED",
+ "https://doi.org/10.1016/j.jeem.2021.102445": "REDIRECT",
+ "https://doi.org/10.5089/9798400244780.001.a001": "FAIL",
+ "https://doi.org/10.2139/ssrn.4882247": "BLOCKED",
+ "https://doi.org/10.1093/oxfordjournals.jae.a020932": "BLOCKED"
+}
