@@ -166,6 +166,36 @@
  },
  {
   "type": "source",
+  "id": "hr2-nie-2021",
+  "title": "Climate Change and International Responses Increasing Challenges to US National Security Through 2040 (National Intelligence Estimate)",
+  "publisher": "US National Intelligence Council",
+  "year": 2021,
+  "url": "https://www.dni.gov/files/ODNI/documents/assessments/NIE_Climate_Change_and_National_Security.pdf",
+  "kind": "Government assessment",
+  "expect": [
+   "growing risk of conflict over water and migration",
+   "unilaterally test and deploy large-scale solar geoengineering",
+   "Increasing Challenges to US National Security Through 2040"
+  ],
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hr2-army-2022",
+  "title": "Climate Change and National Security: Implications for the Military",
+  "publisher": "Army University Press",
+  "year": 2022,
+  "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D110-PURL-gpo216189/pdf/GOVPUB-D110-PURL-gpo216189.pdf",
+  "kind": "Book",
+  "expect": [
+   "frames climate change from the perspective of soldiers",
+   "livestock also suffer from heat stress",
+   "Implications for the Military"
+  ],
+  "note": "Staged from documents the owner shared on 5 December 2026 (a World Economic Forum report on insuring against extreme heat, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India) and the endnotes of the first, to check each opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
   "id": "hr-wef-1",
   "title": "Examining the association between apparent temperature and mental health-related emergency room visits in California",
   "publisher": "World Economic Forum, 2025, endnote 1",

@@ -190,6 +190,12 @@ const ECON_INS = [
   C("It describes public-private ideas beyond insurance itself: air conditioner loans before an expected heatwave, subsidised access to privately owned cool spaces, and cooling stations, shared water tanks and shaded workspaces.", ["air conditioner loans before an expected heatwave", "subsidized access to privately owned cool spaces", "cooling stations, shared water tanks and shaded workspaces"], S.ins),
   C("It recalls that India's first heat action plan followed a 2010 heatwave in Ahmedabad that brought a 43% increase in mortality.", ["43% increase in mortality"], S.ins),
 ];
+// how security institutions read the same warming: one labelled note, the documents' framing not adopted
+const SECURITY = [
+  C("A 2021 US National Intelligence Estimate assesses a growing risk of conflict over water and migration as temperatures rise, particularly after 2030, and a growing chance that a country will unilaterally test and deploy large-scale solar geoengineering.", ["growing risk of conflict over water and migration", "unilaterally test and deploy large-scale solar geoengineering"], ["hr2-nie-2021"]),
+  C("A 2022 Army University Press book reads climate change for military readers, noting among wider pressures that heat stress strikes livestock and food production as well as people.", ["frames climate change from the perspective of soldiers", "livestock also suffer from heat stress"], ["hr2-army-2022"]),
+];
+const SECURITY_NOTE = "Security institutions are another audience reading the same warming. These documents say little about heat itself, and Common Shade does not adopt their framing of countries as risks; they are noted here so readers know how heat enters those conversations.";
 const ECON_LINKS = [["/paying-when-heat-strikes/insurance/", "Heat insurance and financial protection"], ["/heat-economy/where-costs-land/", "Where heat's costs land"], ["/a-livable-future/", "A Livable Future, read for action"], ["/cooling-investment-india/", "Cooling India, read for action"], ["/wet-bulb-wall/", "The wet-bulb wall"], ["/rest-without-losing-income/", "Rest without losing income"]];
 const ECON_LIMITS = [
   "These are estimates from an industry forum, a consultancy and IMF staff, built on their own models and scenarios. IMF working papers are research in progress, in their authors' views; none of these documents is a peer-reviewed study, and Common Shade has not re-run them.",
@@ -221,7 +227,7 @@ const STATUS = { checked: "Opened and checked", "not confirmed": "Not yet confir
 
 function gate(list) { const shown = [], held = []; list.forEach(c => (ok(c) ? shown : held).push(c)); return { shown, held }; }
 const ALL_LAN = () => [...LAN_KEY, ...LAN_BODY, ...LAN_WHO, ...LAN_WORK, ...LAN_SPORT, ...LAN_CITY, ...LAN_FUTURE];
-const ALL_ECON = () => [...ECON_WORLD, ...ECON_GROWTH, ...ECON_ASIA, ...ECON_INDIA, ...ECON_INS];
+const ALL_ECON = () => [...ECON_WORLD, ...ECON_GROWTH, ...ECON_ASIA, ...ECON_INDIA, ...ECON_INS, ...SECURITY];
 const ALL_COOL = () => [...COOL_WHY, ...COOL_CHAIN, ...COOL_ICAP, ...COOL_SECTORS.flatMap(s => [...s.lines, ...s.figs]), COOL_EIGHT, COOL_LAB, COOL_PR];
 function heldBack() { return [...ALL_LAN(), ...ALL_COOL(), ...ALL_ECON(), ...GFDRR].filter(c => !ok(c)).map(c => `${c.src[0]}: ${c.terms.join(" + ")}`); }
 const strip = s => s.replace(/<[^>]+>/g, "");
@@ -246,6 +252,7 @@ function md(site = SITE) {
     `References checked (${count("cooling")}): ${rl("cooling")}`,
     "", `## ${ECON.title}`, `${site}/${ECON.slug}/`, ECON.lede,
     ...sec("The world, as the insurance report finds:", ECON_WORLD), ...sec("What heat does to growth (IMF working papers):", ECON_GROWTH), ...sec("Asia and the Pacific:", ECON_ASIA), ...sec("India:", ECON_INDIA), ...sec("Insurance, and what sits beside it:", ECON_INS),
+    ...(gate(SECURITY).shown.length ? ["How security institutions read it (a labelled note, their framing not adopted):", ...gate(SECURITY).shown.map(c => `- ${c.text}`), SECURITY_NOTE] : []),
     "Limits:", ...ECON_LIMITS.map(t => `- ${t}`),
     `Endnotes of the insurance report checked (${count("wef")}): ${rl("wef")}`,
     `References of the two IMF working papers checked (${count("imf")}): ${rl("imf")}`].filter(Boolean).join("\n");
@@ -257,6 +264,6 @@ function hubNote(esc) {
   return `<div class="cs-note cs-note--watch" id="wef-2025"><p class="cs-note__label">Read beside this</p><p>${esc(c.text)} The World Economic Forum's 2025 report on insuring against extreme heat is read, with its limits and every endnote checked, in <a href="/${ECON.slug}/">${esc(ECON.title)}</a>.</p></div>`;
 }
 
-module.exports = { hubNote, ECON, DOCS, ECON_WORLD, ECON_GROWTH, ECON_ASIA, ECON_INDIA, ECON_INS, ECON_LINKS, ECON_LIMITS, ALL_ECON, SITE, LAN, COOL, S, ok, via, gate, strip, heldBack, md, references, STATUS,
+module.exports = { SECURITY, SECURITY_NOTE, hubNote, ECON, DOCS, ECON_WORLD, ECON_GROWTH, ECON_ASIA, ECON_INDIA, ECON_INS, ECON_LINKS, ECON_LIMITS, ALL_ECON, SITE, LAN, COOL, S, ok, via, gate, strip, heldBack, md, references, STATUS,
   LAN_KEY, LAN_BODY, LAN_WHO, LAN_WORK, LAN_SPORT, LAN_CITY, LAN_FUTURE, LAN_READING, LAN_LIMITS,
   COOL_WHY, COOL_CHAIN, COOL_ICAP, COOL_SECTORS, COOL_EIGHT, COOL_LAB, COOL_PR, COOL_READING, COOL_LINKS, COOL_LIMITS, GFDRR, ALL_LAN, ALL_COOL };

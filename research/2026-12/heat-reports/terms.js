@@ -100,6 +100,10 @@ module.exports = {
   imf_2026: ["storms, floods, droughts, and heatwaves significantly reduce growth on impact", "storms or heatwaves reducing growth by ~0.5pp", "contemporaneous growth impact of storms and heatwaves has attenuated", "would lower growth by ~1.14pp", "advanced economies seem less harmed", "About 68% of years see at least one heatwave", "increased air-conditioning penetration", "may not trigger formal emergency declarations", "196 countries over the period 1970"],
   // IMF Working Paper 2024/202 (September 2024): Rising Temperature, Nuanced Effects: Evidence from Seasonal and Sectoral Data
   imf_2024: ["by about 0.8 percentage points", "hotter spring and summer temperatures reduce growth in real value-added of manufacturing", "larger and more persistent than the positive effect of a warmer winter", "seasonal temperature is a better approximation of weather than annual temperature", "which could affect labor productivity"],
+  // US National Intelligence Council, 2021: Climate Change and International Responses Increasing Challenges to US National Security Through 2040
+  nie: ["growing risk of conflict over water and migration", "unilaterally test and deploy large-scale solar geoengineering", "Increasing Challenges to US National Security Through 2040"],
+  // Army University Press, 2022: Climate Change and National Security: Implications for the Military
+  army: ["frames climate change from the perspective of soldiers", "livestock also suffer from heat stress", "Implications for the Military"],
   // World Bank, 2026: GFDRR Annual Report 2025: Bringing Resilience to Scale
   gfdrr: [
     "GFDRR was moved to the World Bank's Infrastructure Vertical in 2025",

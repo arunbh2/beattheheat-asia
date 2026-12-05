@@ -104,6 +104,9 @@ module.exports = function build({ page, write, esc, ROOT }) {
     ${section("asia", "Asia and the Pacific", "From the World Economic Forum story written with the Asian Development Bank.", T.ECON_ASIA)}
     ${section("india", "India: lethal heat, lost work and the adaptation gap", "From the McKinsey Global Institute's 2020 case study and its 2026 article on adaptation costs.", T.ECON_INDIA)}
     ${section("insurance", "Insurance, and what sits beside it", "Insurance pays after a loss; the report sets it beside early warning and public-private measures that lower the loss in the first place.", T.ECON_INS)}
+    ${T.gate(T.SECURITY).shown.length ? `<section class="br-s" id="security"><h2>How security institutions read it</h2>
+      <div class="cs-note cs-note--limit"><p class="cs-note__label">A labelled note: their framing, not Common Shade's</p><ul>${T.gate(T.SECURITY).shown.map(c => `<li>${esc(c.text)}</li>`).join("")}</ul><p>${esc(T.SECURITY_NOTE)}</p>
+      <p class="sol-note">${[["hr2-nie-2021", "National Intelligence Estimate (2021, PDF)"], ["hr2-army-2022", "Army University Press (2022, PDF)"]].filter(([id]) => T.gate(T.SECURITY).shown.some(c => c.src.includes(id))).map(([id, l]) => ext(G.get(id).url, esc(l))).join(" · ")}</p></div></section>` : ""}
     <section class="br-s" id="go"><h2>Where to go from here</h2><p>${T.ECON_LINKS.map(link).join(" · ")}</p></section>
     <section class="br-s" id="limits"><h2>Limits</h2><div class="cs-note cs-note--limit"><p class="cs-note__label">How to read these figures</p><ul>${T.ECON_LIMITS.map(t => `<li>${esc(t)}</li>`).join("")}</ul></div></section>
     ${refsSection("wef", "The insurance report's endnotes, each with its own check (an endnote repeating an earlier one is listed once).")}

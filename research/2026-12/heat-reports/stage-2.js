@@ -7,8 +7,9 @@
 //   - McKinsey Global Institute, 2020: Will India get too hot to work? (its footnotes print no links and are not staged)
 //   - IMF Working Papers 2026/106 and 2024/202 (shared later the same day), and every reference they print with its title in
 //     quotation marks (refs-imf.json; a few printed without quotation marks are not parsed)
-// Not staged, by choice: a 2021 US National Intelligence Estimate on climate and security and a 2022 Army University Press book
-// on climate and the military. Both say little about heat itself and frame countries as security risks; see README.md.
+//   - a 2021 US National Intelligence Estimate on climate and security and a 2022 Army University Press book on climate and the
+//     military, staged for a short labelled note only (the owner asked for them to be reflected): they say little about heat
+//     itself and frame countries as security risks, which the site does not adopt.
 // Each endnote's expected term is a run of words from its own title, so a pass says the source exists as cited.
 // An endnote already staged in an earlier batch is cited by that id, never staged again.
 // .github/workflows/verify-sources.yml with month 2026-12-heat-reports-2 checks everything.
@@ -30,6 +31,8 @@ const REPORTS = [
   { id: "hr2-imf-2026-page", title: "The Growth Effects of Natural Disasters: Evidence From A Novel Global Dataset Over 1970-2023 (publication page)", publisher: "International Monetary Fund", year: 2026, url: "https://www.imf.org/en/publications/wp/issues/2026/06/05/the-growth-effects-of-natural-disasters-evidence-from-a-novel-global-dataset-over-1970-2023-576571", kind: "Working paper", expect: T.imf_2026_abstract },
   { id: "hr2-imf-2026-doi", title: "The Growth Effects of Natural Disasters (IMF Working Paper 2026/106, DOI record)", publisher: "International Monetary Fund", year: 2026, url: "https://doi.org/10.5089/9798229049689.001", kind: "Working paper", expect: T.imf_2026_abstract },
   { id: "hr2-imf-2024", title: "Rising Temperature, Nuanced Effects: Evidence from Seasonal and Sectoral Data (IMF Working Paper 2024/202)", publisher: "International Monetary Fund", year: 2024, url: "https://imf.org/-/media/Files/Publications/WP/2024/English/wpiea2024202-print-pdf.ashx", kind: "Working paper", expect: T.imf_2024 },
+  { id: "hr2-nie-2021", title: "Climate Change and International Responses Increasing Challenges to US National Security Through 2040 (National Intelligence Estimate)", publisher: "US National Intelligence Council", year: 2021, url: "https://www.dni.gov/files/ODNI/documents/assessments/NIE_Climate_Change_and_National_Security.pdf", kind: "Government assessment", expect: T.nie },
+  { id: "hr2-army-2022", title: "Climate Change and National Security: Implications for the Military", publisher: "Army University Press", year: 2022, url: "https://www.govinfo.gov/content/pkg/GOVPUB-D110-PURL-gpo216189/pdf/GOVPUB-D110-PURL-gpo216189.pdf", kind: "Book", expect: T.army },
 ].map(r => Object.assign({ type: "source" }, r, { note: NOTE }));
 
 const key = s => String(s || "").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, " ").trim();
@@ -77,5 +80,5 @@ const out = R.map(s => { const p = P.get(s.id); return p ? Object.assign({}, s, 
   .map(s => Object.fromEntries(Object.entries(s).filter(([, v]) => v !== undefined && v !== null)));
 const ids = new Set(); out.forEach(s => { if (ids.has(s.id)) throw new Error("duplicate id " + s.id); ids.add(s.id); });
 fs.writeFileSync(prevF, JSON.stringify(out, null, 1) + "\n");
-fs.writeFileSync(path.join(OUT, "README.md"), `# ${BATCH}\n\nDocuments the owner shared on 5 December 2026 (the World Economic Forum's January 2025 report Insuring Against Extreme Heat with its endnotes, a June 2026 World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India), staged by \`research/2026-12/heat-reports/stage-2.js\` and checked by \`verify-sources.yml\` (\`month: ${BATCH}\`). Not published from here; a line reaches the site only when the terms it rests on were found.\n\nNot staged, by choice: a 2021 US National Intelligence Estimate on climate change and national security, and a 2022 Army University Press book on climate change and the military. Both were read; they say little about heat itself, and their framing of countries as security risks sits outside the site's humble, no-ranking voice.\n`);
+fs.writeFileSync(path.join(OUT, "README.md"), `# ${BATCH}\n\nDocuments the owner shared on 5 December 2026 (the World Economic Forum's January 2025 report Insuring Against Extreme Heat with its endnotes, a June 2026 World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute pieces on India), staged by \`research/2026-12/heat-reports/stage-2.js\` and checked by \`verify-sources.yml\` (\`month: ${BATCH}\`). Not published from here; a line reaches the site only when the terms it rests on were found.\n\nA 2021 US National Intelligence Estimate on climate change and national security and a 2022 Army University Press book on climate change and the military are staged for one short labelled note only: they say little about heat itself, and the site does not adopt their framing of countries as security risks.\n`);
 console.log(`staged ${out.length} sources in data/inbox/${BATCH}/ (${REPORTS.length} documents, ${out.length - REPORTS.length} endnotes; ${refs.filter(r => r.reuse).length} endnotes reuse an earlier id)`);
