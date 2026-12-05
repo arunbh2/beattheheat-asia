@@ -9,7 +9,7 @@
 "use strict";
 const fs = require("fs"), path = require("path");
 const T = require("./cotton-heat-text.js");
-const BATCHES = ["cotton-heat", "factory-heat", "agri-heat"].map(b => path.join(__dirname, "..", "research", "2026-11", b));
+const BATCHES = ["cotton-heat", "factory-heat", "agri-heat"].map(b => path.join(__dirname, "..", "research", "2026-11", b)).concat([path.join(__dirname, "..", "research", "2026-12", "aidmi")]);
 const PUBLIC = { trial: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618560/" };
 
 function load() {
