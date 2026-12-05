@@ -50,7 +50,9 @@
    "risk recognition": true,
    "Extreme Heat Risk Governance Framework": true,
    "four times as many as today": true,
-   "cardiac or renal failure": true
+   "cardiac or renal failure": true,
+   "star labeling": true,
+   "cross-ventilation": true
   },
   "https://documents.worldbank.org/curated/en/099072426044527771/pdf/P500527-473664dc-60c0-4af1-9332-06edaf43e35a.pdf": {
    "31 million full-time jobs": true,
@@ -126,12 +128,12 @@
    "Bangladesh": true
   },
   "https://doi.org/10.1111/1471-0528.17680": {
-   "heat stress": false,
-   "pregnancy": false
+   "heat stress": true,
+   "pregnancy": true
   },
   "https://doi.org/10.1136/bmjpo-2025-003428": {
-   "preterm birth": false,
-   "air pollution": false
+   "preterm birth": true,
+   "air pollution": true
   },
   "https://doi.org/10.1177/17455057241291271": {
    "pregnancy outcomes": true,
@@ -215,8 +217,8 @@
    "parametric": false
   },
   "https://india.mongabay.com/2024/06/extreme-heat-compounds-vulnerabilities-in-low-income-neighbourhoods-delhi-ncr/": {
-   "heat": false,
-   "low income": false
+   "heat": true,
+   "low income": true
   },
   "https://coilink.org/20.500.12592/99rmnr1": {
    "AHEAD": false
