@@ -1,7 +1,7 @@
 ---
 title: "Associate, India Program (CLASP)"
 url: https://beattheheat.asia/opportunities/car-clasp-associate-india/
-updated: 2026-10-01
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
@@ -23,7 +23,7 @@ JobFor individualsHeat-network organisationUntil filled (as stated)Verified
 
 **Pay**: Not disclosed. The listing says competitive compensation commensurate with experience.
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 **Experience**: Three to four years of professional experience in energy efficiency, clean energy or energy in India.
 
@@ -38,7 +38,7 @@ JobFor individualsHeat-network organisationUntil filled (as stated)Verified
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
-**Source checked:** 28 November 2026 · [CLASP: Associate, India Program](https://www.clasp.ngo/associate-india-program/)
+**Source checked:** 5 December 2026 · [CLASP: Associate, India Program](https://www.clasp.ngo/associate-india-program/)
 
 ## Related on Common Shade
 

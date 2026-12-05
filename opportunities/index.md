@@ -5,7 +5,7 @@ updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
-> Find work, research and funding opportunities to help protect people from extreme heat. 15 open with direct or related heat relevance, each checked against its official listing.
+> Find work, research and funding opportunities to help protect people from extreme heat. 16 open with direct or related heat relevance, each checked against its official listing.
 
 Opportunities
 
@@ -15,11 +15,11 @@ Find work, research and funding opportunities to help protect people from extrem
 
 Jobs, individual consultancies, fellowships and research posts for people; grants, research calls, tenders and challenges for organisations. Each links to the official listing, says why it matters for heat, and shows when its source was last checked.
 
-[Jobs and consultancies5 open now · Paid roles and individual consultancies, each linked to the employer's own listing.](?view=jobs)[Funding and RFPs5 open now · Grants, research calls, tenders and challenges for organisations.](?view=funding)[Fellowships and research5 open now · Fellowships, studentships, internships, research posts and research funding calls.](?view=research)
+[Jobs and consultancies5 open now · Paid roles and individual consultancies, each linked to the employer's own listing.](?view=jobs)[Funding and RFPs6 open now · Grants, research calls, tenders and challenges for organisations.](?view=funding)[Fellowships and research5 open now · Fellowships, studentships, internships, research posts and research funding calls.](?view=research)
 
 Checked 204 of 367 network organisations in the latest review cycle (28 November 2026). [How complete is this?](#coverage)
 
-15 open opportunities with direct or related heat relevance; 4 more at heat-network organisations; 11 in the archive.
+16 open opportunities with direct or related heat relevance; 4 more at heat-network organisations; 14 in the archive.
 
 Grant or funding callFor organisationsDirect heat relevanceOpenVerified
 
@@ -35,7 +35,7 @@ Grand Challenges Canada
 
 **Funding**: USD 250,000 to USD 2,000,000 per award
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -66,7 +66,7 @@ Individual consultancyFor individualsDirect heat relevanceOpenVerified
 
 **Pay**: Not disclosed. The listing says competitive compensation aligned with qualifications, experience and scope.
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -103,7 +103,7 @@ Individual consultancyFor individualsDirect heat relevanceOpenVerified
 
 **Pay**: Not disclosed. The listing says competitive compensation aligned with qualifications, experience and scope.
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -126,6 +126,39 @@ Eligibility and source details
 [View official listing](https://www.nrdcindia.org/jobdetail/Senior-Analyst-Consultant-CEHSC)
 [Share on WhatsApp](https://wa.me/?text=Senior%20Analyst%20(Consultant)%20-%20Centre%20of%20Excellence%20for%20Heat%20Resilience%20and%20Sustainable%20Cooling%20(CEHSC)%2C%20NRDC%20India%0ALocation%3A%20Mumbai%2C%20Maharashtra%2C%20India.%20The%20listing%20also%20asks%20for%20the%20ability%20to%20work%20based%20in%20Mumbai%20or%20Nagpur%2C%20prefers%20candidates%20based%20in%20Maharashtra%20and%20in%20Mumbai%2C%20and%20mentions%20about%2020-30%25%20travel.%0ADeadline%3A%2011%20December%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nrdcin-cehsc-senior-analyst-2026%2F)
 
+Consulting RFP or tenderFor organisationsRelated to heat resilienceOpenVerified
+
+### [APCRDA tender: district cooling system for business entities along Seed Access Road, Amaravati (PPP)](https://beattheheat.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/)
+
+Amaravati Capital Region Development Authority (APCRDA)
+
+**Location**: Amaravati, Andhra Pradesh, India.
+
+**Why this is relevant to heat**: District cooling supplies chilled water to cool buildings; the notice names cooling, not heat or health.
+
+**Deadline**: 15 December 2026 (cut-off time not published)As published: “Tender/Auction Valid up to 15/12/2026”
+
+**Funding**: Not published
+
+**Source checked**: 5 December 2026
+
+Eligibility and source details
+
+**Experience**: Not stated
+
+**Contract or duration**: Not stated
+
+**Who can apply and from where**: Bidders through APCRDA's procurement; eligibility is set in the tender document.
+
+**How to apply**: As described on the official listing.
+
+**Reference**: 38/MAU61-USI0HB(OTH)/206/2026-CEAG
+
+**Sources**: [Amaravati Capital Region Development Authority (APCRDA): APCRDA tenders: Development of District Cooling System for Business Entities along Seed Access Road in Amaravati (PPP)](https://crda.ap.gov.in/apcrdav2/views/NotificationsView.aspx)
+
+[View official listing](https://crda.ap.gov.in/apcrdav2/views/NotificationsView.aspx)
+[Share on WhatsApp](https://wa.me/?text=APCRDA%20tender%3A%20district%20cooling%20system%20for%20business%20entities%20along%20Seed%20Access%20Road%2C%20Amaravati%20(PPP)%2C%20Amaravati%20Capital%20Region%20Development%20Authority%20(APCRDA)%0ALocation%3A%20Amaravati%2C%20Andhra%20Pradesh%2C%20India.%0ADeadline%3A%2015%20December%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fopp-apcrda-district-cooling-seed-road-2026%2F)
+
 Partnership or support callFor organisationsDirect heat relevanceOpenVerified
 
 ### [Open call: share traditional and cultural heat management practices (Southeast Asia)](https://beattheheat.asia/opportunities/opp-ghhinsea-heritage-practices-2026/)
@@ -140,7 +173,7 @@ Partnership or support callFor organisationsDirect heat relevanceOpenVerified
 
 **Funding**: No payment or funding: an unpaid contribution
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -173,7 +206,7 @@ JobFor individualsHeat-network organisationOpenVerified
 
 **Pay**: Not disclosed.
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -206,7 +239,7 @@ Harvard Global Health Institute
 
 **Pay**: Not disclosed
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -237,7 +270,7 @@ Green Climate Fund
 
 **Funding**: Not published
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -268,7 +301,7 @@ National University of Singapore
 
 **Pay**: Not disclosed
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -299,7 +332,7 @@ JobFor individualsHeat-network organisationUntil filled (as stated)Verified
 
 **Pay**: Not disclosed. The listing says competitive compensation commensurate with experience.
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -330,7 +363,7 @@ Partnership or support callFor organisationsDirect heat relevanceStatus unclearV
 
 **Funding**: Not published
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -361,7 +394,7 @@ Individual consultancyFor individualsRelated to heat resilienceStatus unclearVer
 
 **Pay**: Not disclosed.
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -396,7 +429,7 @@ European Commission
 
 **Funding**: Not published
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -431,7 +464,7 @@ GIZ
 
 **Funding**: EUR 60,000 to EUR 200,000 per award
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -462,7 +495,7 @@ National University of Singapore
 
 **Pay**: Not disclosed
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -493,7 +526,7 @@ JobFor individualsHeat-network organisationStatus unclearVerified
 
 **Pay**: Not disclosed.
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -524,7 +557,7 @@ National University of Singapore
 
 **Pay**: Not disclosed
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -555,7 +588,7 @@ National University of Singapore
 
 **Pay**: Not disclosed
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -588,7 +621,7 @@ National University of Singapore
 
 **Pay**: Not disclosed
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -619,7 +652,7 @@ National University of Singapore
 
 **Pay**: Not disclosed
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -654,7 +687,7 @@ JobFor individualsHeat-network organisationDeadline passedVerified
 
 **Pay**: Not disclosed.
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -685,7 +718,7 @@ Individual consultancyFor individualsRelated to heat resilienceDeadline passedVe
 
 **Pay**: Not disclosed
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -718,7 +751,7 @@ JobFor individualsDirect heat relevanceDeadline passedVerified
 
 **Pay**: Not disclosed.
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -753,7 +786,7 @@ Individual consultancyFor individualsDirect heat relevanceDeadline passedVerifie
 
 **Pay**: Not disclosed
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -786,7 +819,7 @@ Consulting RFP or tenderFor organisationsDirect heat relevanceDeadline passedVer
 
 **Funding**: Not published
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -807,6 +840,37 @@ Eligibility and source details
 
 Grant or funding callFor organisationsHeat-network organisationDeadline passedVerified
 
+### [Commonwealth Foundation open grants call 2026 to 2027](https://beattheheat.asia/opportunities/opp-cwf-2026/)
+
+Commonwealth Foundation
+
+**Location**: Eligible Commonwealth member countries (see the Foundation's eligible countries list); a project is implemented at least in the applicant's country of registration.
+
+**Why this is relevant to heat**: Civil society work on heat could fit the climate and environmental justice priority.
+
+**Deadline**: 26 October 2026, 13:00 GMTAs published: “1pm GMT on 26 October 2026”
+
+**Funding**: Not published
+
+**Source checked**: 5 December 2026
+
+Eligibility and source details
+
+**Experience**: Not stated
+
+**Contract or duration**: Not stated
+
+**Who can apply and from where**: Not-for-profit organisations and collectives registered in eligible Commonwealth member countries.
+
+**How to apply**: As described on the official listing.
+
+**Sources**: [Commonwealth Foundation: Open grants call](https://commonwealthfoundation.com/grants/annual/)
+
+[View official listing](https://commonwealthfoundation.com/grants/annual/)
+[Share on WhatsApp](https://wa.me/?text=Commonwealth%20Foundation%20open%20grants%20call%202026%20to%202027%2C%20Commonwealth%20Foundation%0ALocation%3A%20Eligible%20Commonwealth%20member%20countries%20(see%20the%20Foundation's%20eligible%20countries%20list)%3B%20a%20project%20is%20implemented%20at%20least%20in%20the%20applicant's%20country%20of%20registration.%0ADeadline%3A%2026%20October%202026%2C%2013%3A00%20GMT%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fopp-cwf-2026%2F)
+
+Grant or funding callFor organisationsHeat-network organisationDeadline passedVerified
+
 ### [Global EbA Fund: small-size grants, eighth call](https://beattheheat.asia/opportunities/opp-global-eba-small-2026/)
 
 [IUCN](https://beattheheat.asia/heat-network/#org-iucn)
@@ -819,7 +883,7 @@ Grant or funding callFor organisationsHeat-network organisationDeadline passedVe
 
 **Funding**: Up to USD 250,000 per award
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -850,7 +914,7 @@ Individual consultancyFor individualsDirect heat relevanceDeadline passedVerifie
 
 **Pay**: Not disclosed
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -869,6 +933,70 @@ Eligibility and source details
 
 Consulting RFP or tenderFor organisationsDirect heat relevanceDeadline passedVerified
 
+### [UNDP request for proposals: heat stress, urban governance and gendered livelihood risks for women informal workers (Asia and the Pacific)](https://beattheheat.asia/opportunities/opp-undp-brc-women-heat-2026/)
+
+[UNDP](https://beattheheat.asia/heat-network/#org-undp)
+
+**Location**: Asia and the Pacific.
+
+**Why this is relevant to heat**: Heat stress among women informal workers is the subject.
+
+**Deadline**: 23 September 2026, 06:00 EDTAs published: “23-Sep-2026 06:00 (GMT -4.00)”
+
+**Funding**: Not published
+
+**Source checked**: 5 December 2026
+
+Eligibility and source details
+
+**Experience**: Not stated
+
+**Contract or duration**: Not stated
+
+**Who can apply and from where**: Qualified bidders responding through the UN Global Marketplace.
+
+**How to apply**: As described on the official listing.
+
+**Reference**: UNDP-BRC-00239,1
+
+**Sources**: [UNDP Bangkok Regional Hub via UN Global Marketplace: RFP: Heat Stress, Urban Governance & Gendered Livelihood Risks for Women (Asia and the Pacific)](https://www.ungm.org/Public/Notice/313737)
+
+[View official listing](https://www.ungm.org/Public/Notice/313737)
+[Share on WhatsApp](https://wa.me/?text=UNDP%20request%20for%20proposals%3A%20heat%20stress%2C%20urban%20governance%20and%20gendered%20livelihood%20risks%20for%20women%20informal%20workers%20(Asia%20and%20the%20Pacific)%2C%20UNDP%0ALocation%3A%20Asia%20and%20the%20Pacific.%0ADeadline%3A%2023%20September%202026%2C%2006%3A00%20EDT%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fopp-undp-brc-women-heat-2026%2F)
+
+Consulting RFP or tenderFor organisationsDirect heat relevanceDeadline passedVerified
+
+### [C40 request for proposals: integrating heat actions into Mumbai's healthcare operations, with a cooling centre implementation guide](https://beattheheat.asia/opportunities/opp-c40-mumbai-heat-health-2026/)
+
+[C40 Cities](https://beattheheat.asia/heat-network/#org-c40)
+
+**Location**: Mumbai, India.
+
+**Why this is relevant to heat**: Heat actions in health care and cooling centres are the subject.
+
+**Deadline**: 17 August 2026 (cut-off time not published)As published: “Deadline for receiving Offers: 17 August 2026”
+
+**Funding**: Not published
+
+**Source checked**: 5 December 2026
+
+Eligibility and source details
+
+**Experience**: Not stated
+
+**Contract or duration**: Not stated
+
+**Who can apply and from where**: Firms submitting offers to C40; a maximum budget of USD 65,000 including taxes.
+
+**How to apply**: As described on the official listing.
+
+**Sources**: [C40 Cities Climate Leadership Group: Request for Proposals: Integrating Heat Actions into Mumbai's Healthcare Operations](https://www.c40.org/wp-content/uploads/2026/07/RfP-Heat-Health-protocols-for-Mumbai.pdf)
+
+[View official listing](https://www.c40.org/wp-content/uploads/2026/07/RfP-Heat-Health-protocols-for-Mumbai.pdf)
+[Share on WhatsApp](https://wa.me/?text=C40%20request%20for%20proposals%3A%20integrating%20heat%20actions%20into%20Mumbai's%20healthcare%20operations%2C%20with%20a%20cooling%20centre%20implementation%20guide%2C%20C40%20Cities%0ALocation%3A%20Mumbai%2C%20India.%0ADeadline%3A%2017%20August%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fopp-c40-mumbai-heat-health-2026%2F)
+
+Consulting RFP or tenderFor organisationsDirect heat relevanceDeadline passedVerified
+
 ### [UNDP India RFP-050-IND-2026: workplan for a 'heat-smart' city and a digital heat-resilience toolkit](https://beattheheat.asia/opportunities/opp-undp-ind-heatsmart-2026/)
 
 [UNDP](https://beattheheat.asia/heat-network/#org-undp)
@@ -881,7 +1009,7 @@ Consulting RFP or tenderFor organisationsDirect heat relevanceDeadline passedVer
 
 **Funding**: Not published
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -914,7 +1042,7 @@ Innovation challenge or prizeFor organisationsHeat-network organisationDeadline 
 
 **Funding**: Not published
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -945,7 +1073,7 @@ Grant or funding callFor organisationsDirect heat relevanceDeadline passedVerifi
 
 **Funding**: Up to USD 100,000 per award
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 
@@ -976,7 +1104,7 @@ International Climate Initiative (IKI)
 
 **Funding**: EUR 300,000 to EUR 800,000 per award
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 Eligibility and source details
 

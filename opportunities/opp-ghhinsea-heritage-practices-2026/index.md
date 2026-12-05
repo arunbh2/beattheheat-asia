@@ -1,7 +1,7 @@
 ---
 title: "Open call: share traditional and cultural heat management practices (Southeast Asia) (Global Heat Health Information Network (GHHIN) Southeast Asia Hub)"
 url: https://beattheheat.asia/opportunities/opp-ghhinsea-heritage-practices-2026/
-updated: 2026-10-01
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
@@ -25,7 +25,7 @@ Community members, practitioners and knowledge-holders are invited to contribute
 
 **Funding**: No payment or funding: an unpaid contribution
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 **Experience**: Not stated
 
@@ -42,7 +42,7 @@ From the listing: “heat management practices”
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
-**Source checked:** 28 November 2026 · [Global Heat Health Information Network (GHHIN) Southeast Asia Hub: New Regional Initiative Documenting Traditional & Cultural Practices of Heat Management in Southeast Asia](https://heathealth.info/news/new-regional-initiative-documenting-traditional-cultural-practices-of-heat-management-in-southeast-asia/)
+**Source checked:** 5 December 2026 · [Global Heat Health Information Network (GHHIN) Southeast Asia Hub: New Regional Initiative Documenting Traditional & Cultural Practices of Heat Management in Southeast Asia](https://heathealth.info/news/new-regional-initiative-documenting-traditional-cultural-practices-of-heat-management-in-southeast-asia/)
 
 ## Related on Common Shade
 

@@ -1,7 +1,7 @@
 ---
 title: "Climate Resilience Associate (2 positions) (NRDC India)"
 url: https://beattheheat.asia/opportunities/car-nrdcin-climate-resilience-assoc-2026/
-updated: 2026-10-01
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
@@ -23,7 +23,7 @@ JobFor individualsDirect heat relevanceDeadline passedVerified
 
 **Pay**: Not disclosed.
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 **Experience**: 1-3 years related experience.
 
@@ -44,7 +44,7 @@ Not openThe deadline day has ended everywhere. This listing is kept in the archi
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
-**Source checked:** 28 November 2026 · [NRDC India: Climate Resilience Associate (2 positions)](https://www.nrdcindia.org/jobdetail/Climate-resilience-associate)
+**Source checked:** 5 December 2026 · [NRDC India: Climate Resilience Associate (2 positions)](https://www.nrdcindia.org/jobdetail/Climate-resilience-associate)
 
 ## Related on Common Shade
 

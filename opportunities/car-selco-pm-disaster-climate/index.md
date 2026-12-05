@@ -1,7 +1,7 @@
 ---
 title: "Program Manager - Disaster & Climate Resilience (SELCO Foundation)"
 url: https://beattheheat.asia/opportunities/car-selco-pm-disaster-climate/
-updated: 2026-10-01
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
@@ -23,7 +23,7 @@ JobFor individualsHeat-network organisationStatus unclearVerified
 
 **Pay**: Not disclosed.
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 **Experience**: 6 to 7 years of relevant professional experience in disaster risk reduction, climate adaptation or livelihoods.
 
@@ -38,7 +38,7 @@ JobFor individualsHeat-network organisationStatus unclearVerified
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
-**Source checked:** 28 November 2026 · [SELCO Foundation: Program Manager - Disaster & Climate Resilience](https://selcofoundation.org/careers/program-manager-disaster-climate-resilience/)
+**Source checked:** 5 December 2026 · [SELCO Foundation: Program Manager - Disaster & Climate Resilience](https://selcofoundation.org/careers/program-manager-disaster-climate-resilience/)
 
 ## Related on Common Shade
 

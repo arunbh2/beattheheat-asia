@@ -1077,6 +1077,216 @@
      "18 December 2026"
     ]
    ]
+  },
+  {
+   "asia": true,
+   "deadline_history": [],
+   "topics": [
+    "cooling",
+    "municipal"
+   ],
+   "activities": [
+    "infrastructure"
+   ],
+   "id": "opp-apcrda-district-cooling-seed-road-2026",
+   "title": "APCRDA tender: district cooling system for business entities along Seed Access Road, Amaravati (PPP)",
+   "org": "org-apcrda",
+   "round": "2026",
+   "type": "tender",
+   "instrument": "contract",
+   "purpose": {
+    "text": "Development of a district cooling system for business entities along Seed Access Road in Amaravati, Andhra Pradesh, on a public-private partnership basis.",
+    "src": "apcrda-dcs-seed-road",
+    "term": "District Cooling System for Business Entities"
+   },
+   "relevance": {
+    "label": "related",
+    "why": "District cooling supplies chilled water to cool buildings; the notice names cooling, not heat or health."
+   },
+   "eligibility": {
+    "text": "Bidders through APCRDA's procurement; eligibility is set in the tender document.",
+    "src": "apcrda-dcs-seed-road",
+    "term": "Public Private Partnership",
+    "applicants": [
+     "company",
+     "consultancy"
+    ]
+   },
+   "geography": {
+    "text": "Amaravati, Andhra Pradesh, India.",
+    "src": "apcrda-dcs-seed-road",
+    "term": "Seed Access Road",
+    "countries": [
+     "IN"
+    ]
+   },
+   "deadlines": [
+    {
+     "stage": "Tender",
+     "date": "2026-12-15",
+     "wording": "Tender/Auction Valid up to 15/12/2026",
+     "src": "apcrda-dcs-seed-road",
+     "term": "15/12/2026"
+    }
+   ],
+   "stated_status": "open",
+   "official_url": "https://crda.ap.gov.in/apcrdav2/views/NotificationsView.aspx",
+   "access": [
+    "procurement"
+   ],
+   "core": [
+    [
+     "apcrda-dcs-seed-road",
+     "Seed Access Road"
+    ],
+    [
+     "apcrda-dcs-seed-road",
+     "District Cooling System for Business Entities"
+    ]
+   ],
+   "reference": "38/MAU61-USI0HB(OTH)/206/2026-CEAG"
+  },
+  {
+   "asia": true,
+   "deadline_history": [],
+   "topics": [
+    "work",
+    "inclusion",
+    "municipal"
+   ],
+   "activities": [
+    "research"
+   ],
+   "id": "opp-undp-brc-women-heat-2026",
+   "title": "UNDP request for proposals: heat stress, urban governance and gendered livelihood risks for women informal workers (Asia and the Pacific)",
+   "org": "org-undp",
+   "round": "2026",
+   "type": "rfp",
+   "instrument": "contract",
+   "purpose": {
+    "text": "A regional study of how heat stress affects women informal workers, with urban governance and gendered livelihood risks.",
+    "src": "ungm-undp-brc-women-heat",
+    "term": "women informal workers"
+   },
+   "relevance": {
+    "label": "explicit",
+    "why": "Heat stress among women informal workers is the subject."
+   },
+   "eligibility": {
+    "text": "Qualified bidders responding through the UN Global Marketplace.",
+    "src": "ungm-undp-brc-women-heat",
+    "term": "UNDP-BRC-00239",
+    "applicants": [
+     "consultancy",
+     "research",
+     "company"
+    ]
+   },
+   "geography": {
+    "text": "Asia and the Pacific.",
+    "src": "ungm-undp-brc-women-heat",
+    "term": "Heat Stress",
+    "countries": [
+     "TH",
+     "VN"
+    ]
+   },
+   "deadlines": [
+    {
+     "stage": "Proposal",
+     "date": "2026-09-23",
+     "time": "06:00",
+     "tz": "EDT",
+     "wording": "23-Sep-2026 06:00 (GMT -4.00)",
+     "src": "ungm-undp-brc-women-heat",
+     "term": "23-Sep-2026"
+    }
+   ],
+   "stated_status": "closed",
+   "official_url": "https://www.ungm.org/Public/Notice/313737",
+   "access": [
+    "procurement"
+   ],
+   "core": [
+    [
+     "ungm-undp-brc-women-heat",
+     "Heat Stress"
+    ],
+    [
+     "ungm-undp-brc-women-heat",
+     "women informal workers"
+    ]
+   ],
+   "reference": "UNDP-BRC-00239,1"
+  },
+  {
+   "asia": true,
+   "deadline_history": [],
+   "topics": [
+    "health",
+    "work"
+   ],
+   "activities": [
+    "policy"
+   ],
+   "id": "opp-c40-mumbai-heat-health-2026",
+   "title": "C40 request for proposals: integrating heat actions into Mumbai's healthcare operations, with a cooling centre implementation guide",
+   "org": null,
+   "employer": "C40 Cities",
+   "network_id": "c40",
+   "round": "2026",
+   "type": "rfp",
+   "instrument": "contract",
+   "purpose": {
+    "text": "Integrating heat actions into Mumbai's healthcare operations, including a cooling centre implementation guide.",
+    "src": "c40-mumbai-heat-health-rfp",
+    "term": "Integrating Heat Actions into Mumbai"
+   },
+   "relevance": {
+    "label": "explicit",
+    "why": "Heat actions in health care and cooling centres are the subject."
+   },
+   "eligibility": {
+    "text": "Firms submitting offers to C40; a maximum budget of USD 65,000 including taxes.",
+    "src": "c40-mumbai-heat-health-rfp",
+    "term": "USD 65,000",
+    "applicants": [
+     "consultancy",
+     "company"
+    ]
+   },
+   "geography": {
+    "text": "Mumbai, India.",
+    "src": "c40-mumbai-heat-health-rfp",
+    "term": "Integrating Heat Actions into Mumbai",
+    "countries": [
+     "IN"
+    ]
+   },
+   "deadlines": [
+    {
+     "stage": "Offers",
+     "date": "2026-08-17",
+     "wording": "Deadline for receiving Offers: 17 August 2026",
+     "src": "c40-mumbai-heat-health-rfp",
+     "term": "17 August 2026"
+    }
+   ],
+   "stated_status": "closed",
+   "official_url": "https://www.c40.org/wp-content/uploads/2026/07/RfP-Heat-Health-protocols-for-Mumbai.pdf",
+   "access": [
+    "procurement"
+   ],
+   "core": [
+    [
+     "c40-mumbai-heat-health-rfp",
+     "Integrating Heat Actions into Mumbai"
+    ],
+    [
+     "c40-mumbai-heat-health-rfp",
+     "Cooling centre implementation guide"
+    ]
+   ]
   }
  ]
 }

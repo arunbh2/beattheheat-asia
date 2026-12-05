@@ -1,7 +1,7 @@
 ---
 title: "Director of Program (NRDC India)"
 url: https://beattheheat.asia/opportunities/car-nrdcin-director-program-2026/
-updated: 2026-12-01
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
@@ -23,7 +23,7 @@ JobFor individualsHeat-network organisationDeadline passedVerified
 
 **Pay**: Not disclosed.
 
-**Source checked**: 28 November 2026
+**Source checked**: 5 December 2026
 
 **Experience**: Senior
 
@@ -40,7 +40,7 @@ Not openThe deadline day has ended everywhere. This listing is kept in the archi
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
-**Source checked:** 28 November 2026 · [NRDC India: Director of Program](https://www.nrdcindia.org/jobdetail/Director-of-program) · [NRDC India: Careers](https://www.nrdcindia.org/careers)
+**Source checked:** 5 December 2026 · [NRDC India: Director of Program](https://www.nrdcindia.org/jobdetail/Director-of-program) · [NRDC India: Careers](https://www.nrdcindia.org/careers)
 
 ## Related on Common Shade
 

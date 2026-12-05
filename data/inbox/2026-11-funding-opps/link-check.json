@@ -204,9 +204,9 @@
    "heatwave": false
   },
   "https://www.ifrc.org/happening-now/emergency-appeals/disaster-response-emergency-fund-dref": {
-   "DREF": false,
-   "National Societies": false,
-   "anticipatory": false
+   "DREF": true,
+   "National Societies": true,
+   "anticipatory": true
   },
   "https://www.unicef.org/innovation/call-for-application-climate-and-health-2026": {
    "climate": true,
@@ -255,10 +255,10 @@
    "medium-size": true
   },
   "https://commonwealthfoundation.com/grants/annual/": {
-   "26 October 2026": false,
-   "Climate and environmental justice": false,
-   "Collective Action": false,
-   "Individual Organisation": false
+   "26 October 2026": true,
+   "Climate and environmental justice": true,
+   "Collective Action": true,
+   "Individual Organisation": true
   },
   "https://www.toyotafound.or.jp/english/grant/international/": {
    "International Grant Program": true,
@@ -418,9 +418,9 @@
   "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/": {
    "2026": true,
    "GSMA": true,
-   "apply": true,
+   "apply": false,
    "applications": true,
-   "closed": true
+   "closed": false
   },
   "https://www.globalinnovation.fund/what-we-do": {
    "2026": true,
@@ -479,9 +479,9 @@
    "closed": true
   },
   "https://10across.org/10xprize/": {
-   "2026": false,
-   "PRIZE": false,
-   "apply": false,
+   "2026": true,
+   "PRIZE": true,
+   "apply": true,
    "applications": false,
    "closed": false
   },
@@ -522,7 +522,7 @@
    "2026": true,
    "Project": true,
    "heat": true,
-   "Last date": false
+   "Last date": true
   },
   "https://unhabitat.org/join-us": {
    "Consultant": false,
@@ -663,6 +663,24 @@
    "community members, practitioners and knowledge-holders": true,
    "public repository": true,
    "Share your community": true
+  },
+  "https://crda.ap.gov.in/apcrdav2/views/NotificationsView.aspx": {
+   "Seed Access Road": true,
+   "District Cooling System for Business Entities": true,
+   "Public Private Partnership": true,
+   "15/12/2026": true
+  },
+  "https://www.ungm.org/Public/Notice/313737": {
+   "UNDP-BRC-00239": true,
+   "Heat Stress": true,
+   "women informal workers": true,
+   "23-Sep-2026": true
+  },
+  "https://www.c40.org/wp-content/uploads/2026/07/RfP-Heat-Health-protocols-for-Mumbai.pdf": {
+   "Integrating Heat Actions into Mumbai": true,
+   "Cooling centre implementation guide": true,
+   "17 August 2026": true,
+   "USD 65,000": true
   }
  },
  "https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/": "OK",
@@ -763,5 +781,8 @@
  "https://selcofoundation.org/careers/consultant-project-architect-be-for-health/": "OK",
  "https://selcofoundation.org/careers/program-manager-disaster-climate-resilience/": "OK",
  "https://www.clasp.ngo/associate-india-program/": "OK",
- "https://heathealth.info/news/new-regional-initiative-documenting-traditional-cultural-practices-of-heat-management-in-southeast-asia/": "OK"
+ "https://heathealth.info/news/new-regional-initiative-documenting-traditional-cultural-practices-of-heat-management-in-southeast-asia/": "OK",
+ "https://crda.ap.gov.in/apcrdav2/views/NotificationsView.aspx": "OK",
+ "https://www.ungm.org/Public/Notice/313737": "OK",
+ "https://www.c40.org/wp-content/uploads/2026/07/RfP-Heat-Health-protocols-for-Mumbai.pdf": "BLOCKED"
 }
