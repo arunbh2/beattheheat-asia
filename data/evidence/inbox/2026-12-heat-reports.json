@@ -1,0 +1,47 @@
+{
+ "week": "2026-12-heat-reports",
+ "note": "Studies set in South and Southeast Asia that the reports shared on 5 December 2026 cite (The Lancet's 2021 review of heat and health risks, the World Bank's 2022 report on India's cooling sector, and later ESCAP's Asia-Pacific Disaster Report 2025), each with its source checked in its batch in data/inbox/; findings written from the study's own abstract; reviewed in a Claude Code session; merging the pull request is the sign-off. No expert has reviewed these entries.",
+ "candidates": [
+  {
+   "id": "hr-lan-10",
+   "decision": "accept",
+   "title": "Effects of Extreme Temperatures on Mortality and Hospitalization in Ho Chi Minh City, Vietnam",
+   "url": "https://doi.org/10.3390/ijerph16030432",
+   "first_author": "Dang et al.",
+   "venue": "International Journal of Environmental Research and Public Health",
+   "date": "2019",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "Ho Chi Minh City, Viet Nam",
+    "effect_size": "heatwave main effect on hospitalisation: relative risk 1.28 for older people and 1.3 (95% CI 1.19 to 1.42) for respiratory diseases",
+    "finding": "In a time-series study of Viet Nam's most populous city, heatwaves significantly raised the risk of death from all causes studied; their effect on hospital admissions was significant only for older people and people with respiratory diseases.",
+    "limit": "One city and its records; a time-series association, not a measure of individual exposure.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "src-lk-wb-brickfields",
+   "decision": "accept",
+   "title": "Effects of occupational heat exposure on female brick workers in West Bengal, India",
+   "url": "https://doi.org/10.3402/gha.v7.21923",
+   "first_author": "Sett et al.",
+   "venue": "Global Health Action",
+   "date": "2014",
+   "review": {
+    "cycle": "poverty",
+    "grade": "peer",
+    "where": "brickfields in West Bengal, India",
+    "sample_size": "120 women (questionnaire); 40 (cardiac strain and walking speed)",
+    "effect_size": "about 2% of productivity lost for every degree of temperature rise; weekly productivity fell linearly above a maximum air temperature of 34.9°C",
+    "finding": "Over eight months in brickfields, women moulding bricks showed higher cardiac strain on hotter days; women carrying bricks slowed their walking to cope, and so lost part of their piece-rate earnings.",
+    "limit": "A small sample in one district's brickfields; productivity from weekly records, not wages paid.",
+    "outcome": "income or productivity",
+    "result_kind": "measured result",
+    "transfer": "local"
+   }
+  }
+ ]
+}

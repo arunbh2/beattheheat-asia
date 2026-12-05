@@ -93,20 +93,20 @@ Read beside the low share of homes with air conditioning, the report's emphasis 
 
 ## Every reference, checked one by one
 
-The report draws on government plans, industry studies and research. A reference is linked once its source opened and its title was found there; the rest wait for a link or a further check. 6 of 125 are checked so far.
+The report draws on government plans, industry studies and research. A reference is linked once its source opened and its title was found there; the rest wait for a link or a further check. 21 of 125 are checked so far.
 
-Opened and checked: 6 · Not yet confirmed: 49 · No link found: 70
+Opened and checked: 21 · Not yet confirmed: 34 · No link found: 70
 
 - Climate risk and response: Physical hazards and socioeconomic impacts. Will India get too hot to work? McKinsey Global Institute 2020 · No link found
 - Climate Change 2021: The Physical Science Basis 2021 · Not yet confirmed
 - [G20 Climate Risk Atlas](https://doi.org/10.25424/cmcc/g20_climaterisk) 2021 · Opened and checked
 - Spring Never Came to India This Year 2022 · No link found
 - India Cooling Action Plan 2019 · No link found
-- [Global, regional, and national burden of mortality associated with non-optimal ambient temperatures from 2000 to 2019: a three-stage modelling study](https://doi.org/10.1016/S2542-5196(21)00081-4) 2021 · Opened and checked
+- Global, regional, and national burden of mortality associated with non-optimal ambient temperatures from 2000 to 2019: a three-stage modelling study 2021 · Not yet confirmed
 - Working on a warmer planet: The impact of heat stress on labour productivity and decent work 2019 · Not yet confirmed
 - [Increased labor losses and decreased adaptation potential in a warmer world](https://doi.org/10.1038/s41467-021-27328-y) 2021 · Opened and checked
 - Cold chains and the demographic dividend 2015 · No link found
-- Space Cooling 2022 · Not yet confirmed
+- [Space Cooling](https://www.iea.org/reports/space-cooling) 2022 · Opened and checked
 - India Cooling Action Plan Launched: Press Release by Ministry of Environment, Forest and Climate Change 2019 · Not yet confirmed
 - India Must Build 10 Million Houses A Year 2021 · Not yet confirmed
 - [The Future of Cooling: Opportunities for energy-efficient air conditioning](https://www.iea.org/reports/the-future-of-cooling) 2018 · Opened and checked
@@ -156,37 +156,37 @@ Opened and checked: 6 · Not yet confirmed: 49 · No link found: 70
 - India-Keeping it cool, Models for city cool roof programs 2018 · Not yet confirmed
 - New Cool Roof Programs in India – Hyderabad (Part 1) 2019 · No link found
 - Cities, Nature and Innovation: New Directions 2020 · No link found
-- India’s programme to create 200 urban forests has seen no progress in four years: https://scroll.in/ article/967946/indias-programme-to-create- 200-urban-forests-has-seen-no-progress in- fouryears#:~:text=During%20the%20virtual%20 celebration%20of,in%20the%20next%20 five%20years 2020 · Not yet confirmed
+- [India’s programme to create 200 urban forests has seen no progress in four years: https://scroll.in/ article/967946/indias-programme-to-create- 200-urban-forests-has-seen-no-progress in- fouryears#:~:text=During%20the%20virtual%20 celebration%20of,in%20the%20next%20 five%20years](https://scroll.in/article/967946/indias-programme-to-create-200-urban-forests-has-seen-no-progressin-fouryears) 2020 · Opened and checked
 - Ahmedabad Heat Action Plan: Guide to extreme heat planning in Ahmedabad, India 2016 · Not yet confirmed
 - National Workshop on “Preparedness, Mitigation & Management of Heat Wave 2020” 2019 · Not yet confirmed
 - Market Assessment for Super-Efficient Air Conditioners 2021 · No link found
-- Dynamics of the Indian Fan Market 2018 · Not yet confirmed
+- [Dynamics of the Indian Fan Market](https://www.frost.com/wp-content/uploads/2018/09/Dynamics-of-the-Indian-Fan-Market_EDT.pdf) 2018 · Opened and checked
 - 4 lakh jobs, Rs 7,920 crore investment: The perks of PLI for white goods 2021 · No link found
 - NCEEP will help EESL in building a strong ESCO market 2021 · No link found
-- Tabreed Partners with IFC for Expansion in India 2021 · Not yet confirmed
+- [Tabreed Partners with IFC for Expansion in India](https://www.tabreed.ae/news/tabreed-partners-ifc-expansion-india/) 2021 · Opened and checked
 - Rapid Assessment of five Indian Cities, Thane 2017 · No link found
-- EESL, GAIL ink trigeneration project MoU 2020 · Not yet confirmed
+- [EESL, GAIL ink trigeneration project MoU](https://www.thehindu.com/business/eesl-gail-ink-trigeneration-project-mou/article31742394.ece) 2020 · Opened and checked
 - Cities Action on Efficient, Climate Friendly Cooling 2019 · No link found
 - Warje Urban Forestry n.d. · Not yet confirmed
-- Cold Storage Facilities in the Country 2020 · Not yet confirmed
-- Comprehensive Note on Creation and Management of Cold Chain Infrastructure for Agriculture & Allied Sectors n.d. · Not yet confirmed
+- [Cold Storage Facilities in the Country](https://pib.gov.in/PressReleasePage.aspx?PRID=1658114) 2020 · Opened and checked
+- [Comprehensive Note on Creation and Management of Cold Chain Infrastructure for Agriculture & Allied Sectors](http://nccd.gov.in/PDF/ComprehensiveNote.pdf) n.d. · Opened and checked
 - Special Report on Climate Change and Land 2019 · No link found
 - The Food Wastage & Cold Storage Infrastructure Relationship in India: Developing Realistic Solutions 2015 · No link found
-- India begins augmenting its cold chain capacity 2020 · Not yet confirmed
-- Building agile and scalable pharma cold chain 2021 · Not yet confirmed
+- [India begins augmenting its cold chain capacity](https://www.medicalbuyer.co.in/india-begins-augmenting-its-cold-chain-capacity/) 2020 · Opened and checked
+- [Building agile and scalable pharma cold chain](https://www.itln.in/building-agile-and-scalable-pharma-cold-chain-logistics) 2021 · Opened and checked
 - Cold Chain Development for Fruits & Vegetables in India 2016 · No link found
 - Awareness Program on Cold-chain Schemes n.d. · No link found
 - Cold storage capacity expands, Rs 21,000 crore investment lined up by 2023 2019 · Not yet confirmed
 - Refrigerated transportation: bottlenecks and solutions 2013 · Not yet confirmed
 - Cold Chain Energy Efficiency in India: Analysis of Energy Efficiency Opportunities in Packhouses 2022 · No link found
-- Promoting Clean and Energy Efficient Cold-Chain in India 2019 · Not yet confirmed
+- [Promoting Clean and Energy Efficient Cold-Chain in India](https://shaktifoundation.in/wp-content/uploads/2019/04/Cold-chain-in-India-Report.pdf) 2019 · Opened and checked
 - Haryana to set up 200 pack-houses for vegetables and fruits 2020 · No link found
 - Development of Agricultural Marketing Infrastructure 2020 · Not yet confirmed
 - Gramin Agricultural Markets: Two years on, just 6% haats upgraded 2021 · No link found
 - Sub-Mission on Agricultural Mechanisation: Operational Guidelines 2020 · No link found
 - Cooling as a Service facilitating resilient agriculture and crops in India 2020 · Not yet confirmed
 - Seventeenth Report of the Standing Committee on Agriculture, Animal Husbandry, and Food Processing 2021 · Not yet confirmed
-- Renewable energy for sustainable development in India:current status, future prospects, challenges, employment, and investment opportunities 2020 · Not yet confirmed
+- [Renewable energy for sustainable development in India:current status, future prospects, challenges, employment, and investment opportunities](https://doi.org/10.1186/s13705-019-0232-1) 2020 · Opened and checked
 - DBT-BIRAC supported start up Blackfrog Technologies: Supporting the Lastmile Delivery of Vaccines 2021 · No link found
 - IRCON’s CSR initiative under COVID-19 Vaccination Program by providing Cold Chain equipments 2021 · No link found
 - Evaluating Market Response to the Appliance Standards and Labelling 2015 · No link found
@@ -199,16 +199,16 @@ Opened and checked: 6 · Not yet confirmed: 49 · No link found: 70
 - Railways mode of Transport for Cross-regional Trade of Perishable Agri- produce 2017 · No link found
 - Kisan Rail a Boon for Farmers 2021 · No link found
 - Multimodal Logistics 2015 · No link found
-- NCCD Entrepreneur Development and Skill Training for Ripening Chamber Training Calendar 2021 · Not yet confirmed
-- Inclusive Innovations: Providing Affordable Storage Solutions 2017 · Not yet confirmed
+- [NCCD Entrepreneur Development and Skill Training for Ripening Chamber Training Calendar](https://nccd.gov.in/PDF/NCCD%20training%20-%20March%202021.pdf) 2021 · Opened and checked
+- [Inclusive Innovations: Providing Affordable Storage Solutions](https://www.innovationpolicyplatform.org/www.innovationpolicyplatform.org/system/files/8-Storage%20Solutions_Agri_2pg_Aug/index.pdf) 2017 · Opened and checked
 - National Skill Network 2018 · Not yet confirmed
-- Safety, Upskilling, and Good Servicing Practices for Cooling: Standardising Training for Refrigeration and Air-Condition Technicians 2020 · Not yet confirmed
-- Mobile Air Conditioning (MAC): A Technology Landscape, Challenges and Opportunities for Sustainable Cooling 2020 · Not yet confirmed
+- [Safety, Upskilling, and Good Servicing Practices for Cooling: Standardising Training for Refrigeration and Air-Condition Technicians](https://www.ceew.in/publications/safety-upskilling-and-good-servicing-practices-cooling-0) 2020 · Opened and checked
+- [Mobile Air Conditioning (MAC): A Technology Landscape, Challenges and Opportunities for Sustainable Cooling](https://www.teriin.org/sites/default/files/2020-12/MAC-pb.pdf) 2020 · Opened and checked
 - Mobile Cooling: Assessment of Challenges and Options 2020 · No link found
 - Mobile Air Conditioning: The Life-Cycle costs and greenhouse-gas benefits of switching to alternative refrigerants and improving system efficiencies 2019 · No link found
 - Transforming India’s Mobility: A Perspective 2018 · No link found
 - India’s Fuel Economy Benchmarks: How to make them work for an energy-efficient and climate-secure world 2021 · No link found
-- Cooling on the Move: The future of air conditioning in vehicles 2019 · Not yet confirmed
+- [Cooling on the Move: The future of air conditioning in vehicles](https://iea.blob.core.windows.net/assets/425608f4-4368-42ca-8faa-568d241ce7ea/Cooling_on_the_Move.pdf) 2019 · Opened and checked
 - Green Automobile Air Conditioner Technology Demonstration Project .Retrieved from Climate and Clean Air Coalition:https://www.ccacoalition.org/en/news/ greenautomobile-air-conditioner-technology- demonstration-project 2019 · Not yet confirmed
 - Optimizing Quality of Indoor Air in Metro Trains 2021 · Not yet confirmed
 - The Montreal Protocol: India’s Success Story 2021 · No link found

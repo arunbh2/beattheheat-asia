@@ -78,13 +78,13 @@ Common Shade's reading, not the paper's
 
 ## Every reference, checked one by one
 
-The paper cites studies from many countries and fields. A reference is linked once its source opened and its title was found there; the rest wait for a link or a further check. 96 of 138 are checked so far.
+The paper cites studies from many countries and fields. A reference is linked once its source opened and its title was found there; the rest wait for a link or a further check. 99 of 138 are checked so far.
 
-Opened and checked: 96 · Not yet confirmed: 21 · No link found: 21
+Opened and checked: 99 · Not yet confirmed: 18 · No link found: 21
 
 - [Mortality risk attributable to high and low ambient temperature: a multicountry observational study](https://doi.org/10.1016/s0140-6736(14)62114-0) 2015 · Opened and checked
 - CDC’s tracking network in action: extreme heat 2019 · Not yet confirmed
-- Heatwaves and hospitalizations due to hyperthermia in defined climate regions in the conterminous USA 2019 · Not yet confirmed
+- [Heatwaves and hospitalizations due to hyperthermia in defined climate regions in the conterminous USA](https://doi.org/10.1007/s10661-019-7412-5) 2019 · Opened and checked
 - All-cause and cause-specific risk of emergency transport attributable to temperature: a nationwide study 2015 · No link found
 - [New approach to identifying proper thresholds for a heat warning system using health risk increments](https://doi.org/10.1016/j.envres.2018.12.059) 2019 · Opened and checked
 - [Cardiorespiratory effects of heatwaves: a systematic review and meta-analysis of global epidemiological evidence](https://doi.org/10.1016/j.envres.2019.108610) 2019 · Opened and checked
@@ -109,11 +109,11 @@ Opened and checked: 96 · Not yet confirmed: 21 · No link found: 21
 - [Reducing the health effects of hot weather and heat extremes: from personal cooling strategies to green cities](https://pubmed.ncbi.nlm.nih.gov/34419206/) 2021 · Opened and checked
 - [Thermometry, calorimetry, and mean body temperature during heat stress](https://doi.org/10.1002/cphy.c130011) 2013 · Opened and checked
 - [Interoception and autonomic nervous system reflexes thermoregulation](https://doi.org/10.1016/b978-0-444-53491-0.00007-9) 2013 · Opened and checked
-- Cardiovascular aspects of human thermoregulation 1983 · Not yet confirmed
+- [Cardiovascular aspects of human thermoregulation](https://doi.org/10.1161/01.res.52.4.367) 1983 · Opened and checked
 - [Cardiovascular function in the heat-stressed human](https://doi.org/10.1111/j.1748-1716.2010.02119.x) 2010 · Opened and checked
 - Physiology, myocardial oxygen demand 2019 · No link found
 - [Effects of air temperature on climate-sensitive mortality and morbidity outcomes in the elderly; a systematic review and meta-analysis of epidemiological evidence](https://doi.org/10.1016/j.ebiom.2016.02.034) 2016 · Opened and checked
-- Cause-specific risk of hospital admission related to extreme heat in older adults 2014 · Not yet confirmed
+- [Cause-specific risk of hospital admission related to extreme heat in older adults](https://doi.org/10.1001/jama.2014.15715) 2014 · Opened and checked
 - [Summer temperature variability and long-term survival among elderly people with chronic disease](https://doi.org/10.1073/pnas.1113070109) 2012 · Opened and checked
 - [Altered thermoregulatory responses in heart failure patients exercising in the heat](https://doi.org/10.14814/phy2.13022) 2016 · Opened and checked
 - [Thermoeffector responses at a fixed rate of heat production in heart failure patients](https://doi.org/10.1249/mss.0000000000001455) 2018 · Opened and checked
