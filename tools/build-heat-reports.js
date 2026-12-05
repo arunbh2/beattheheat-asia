@@ -1,6 +1,8 @@
-// Builds two pages from reports the owner shared on 5 December 2026, with words from tools/heat-reports-text.js:
+// Builds four pages from reports the owner shared on 5 December 2026, with words from tools/heat-reports-text.js:
 //   /heat-health-risks/          The Lancet's 2021 review of heat and health risks, read for action
 //   /cooling-investment-india/   The World Bank's 2022 report on India's cooling sector, read for action
+//   /heat-economic-risk/         insurance, IMF and McKinsey documents on heat as an economic risk, read for action
+//   /rising-heat-rising-risk/    ESCAP's Asia-Pacific Disaster Report 2025, read for action (batch 2026-12-escap-heat)
 // Every line rests on terms verify-sources.yml found (batch 2026-12-heat-reports); lines without them are left out and
 // named. Each page ends with every reference its report prints and that reference's own check; a reference is linked
 // only once its source passed. Reuses the World Bank heat pages' stylesheet (tools/build-wb-heat.js), so styles.css and
@@ -114,7 +116,35 @@ module.exports = function build({ page, write, esc, ROOT }) {
   </article>`;
   write(T.ECON.slug, page(T.ECON.slug, T.ECON.title, T.ECON.desc, econ, HEAD));
 
+  // ---------- /rising-heat-rising-risk/ ----------
+  const esr = G.get("esc-report");
+  const escap = `
+  <article class="container br wbh">
+    <header class="br-head"><p class="eyebrow">Read for action · ESCAP, Asia-Pacific Disaster Report 2025</p>
+      <h1 class="pg-h1">${esc(T.ESC.title)}</h1>
+      <p class="pg-lede">${esc(T.ESC.lede)}</p>
+      <p class="br-meta">The report: ${esr ? ext(esr.url, `<i>${esc(T.ESC.report)}</i> (PDF)`) : `<i>${esc(T.ESC.report)}</i>`}, ${esc(T.ESC.by)} · ${ext(T.ESC.page, "publication page")}</p>
+    </header>
+    <nav class="br-s" aria-label="On this page"><ul class="sol-bar">
+      <li><a href="#key">Key findings</a></li><li><a href="#cities">Cities</a></li><li><a href="#work">Work and health</a></li><li><a href="#power">Power</a></li><li><a href="#warnings">Warnings and plans</a></li>
+      <li><a href="#framework">The framework and the money</a></li><li><a href="#reading">A reading</a></li><li><a href="#limits">Limits</a></li><li><a href="#references">Bibliography</a></li></ul></nav>
+    ${section("key", "Key findings", "", T.ESC_KEY)}
+    ${section("cities", "Heat in cities, and who it reaches", "", T.ESC_CITY)}
+    ${section("work", "Work and health", "", T.ESC_WORK)}
+    ${section("power", "Power: demand up, supply down", "", T.ESC_POWER)}
+    ${section("warnings", "Warnings, and plans that work", "", T.ESC_WARN)}
+    ${section("framework", "The framework it proposes, and how to pay for it", "The report's proposals, in its frame.", T.ESC_PLAN)}
+    ${T.gate(T.ESC_INIT).shown.length ? `<section class="br-s" id="initiatives"><h2>Three initiatives ESCAP proposes</h2>
+      <div class="cs-note cs-note--watch"><p class="cs-note__label">Proposals, not programmes under way</p>${list(T.gate(T.ESC_INIT).shown)}</div></section>` : ""}
+    <section class="br-s" id="reading"><h2>A reading for the people who act on it</h2>
+      <div class="cs-note cs-note--example"><p class="cs-note__label">Common Shade's reading, not the report's</p>
+      <ul>${T.ESC_READING.map(([t, l]) => `<li>${esc(t)} <span class="sol-note">${l.map(link).join(" · ")}</span></li>`).join("")}</ul></div></section>
+    <section class="br-s" id="limits"><h2>Limits</h2><div class="cs-note cs-note--limit"><p class="cs-note__label">How to read these figures</p><ul>${T.ESC_LIMITS.map(t => `<li>${esc(t)}</li>`).join("")}</ul></div></section>
+    ${refsSection("escap", "The report's bibliography as printed: research, United Nations and government documents, and news reports. An entry already checked for another page keeps that check.").replace("Every reference, checked", "Every bibliography entry, checked")}
+  </article>`;
+  write(T.ESC.slug, page(T.ESC.slug, T.ESC.title, T.ESC.desc, escap, HEAD));
+
   const c = w => T.references(w).filter(r => r.status === "checked").length;
-  console.log(`  ${T.LAN.slug}: ${T.gate(T.ALL_LAN()).shown.length} lines, ${c("lancet")} references checked; ${T.COOL.slug}: ${T.gate(T.ALL_COOL()).shown.length} lines, ${c("cooling")} references checked; ${T.ECON.slug}: ${T.gate(T.ALL_ECON()).shown.length} lines, ${c("wef")} endnotes checked${held.length ? `; held back until their terms are found: ${held.length}` : ""}`);
+  console.log(`  ${T.LAN.slug}: ${T.gate(T.ALL_LAN()).shown.length} lines, ${c("lancet")} references checked; ${T.COOL.slug}: ${T.gate(T.ALL_COOL()).shown.length} lines, ${c("cooling")} references checked; ${T.ECON.slug}: ${T.gate(T.ALL_ECON()).shown.length} lines, ${c("wef")} endnotes checked; ${T.ESC.slug}: ${T.gate(T.ALL_ESC()).shown.length} lines, ${c("escap")} bibliography entries checked${held.length ? `; held back until their terms are found: ${held.length}` : ""}`);
   return { held };
 };

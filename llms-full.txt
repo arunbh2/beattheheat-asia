@@ -10068,6 +10068,23 @@ Limits:
 - Where a story reports another body's figure (the International Labour Organization, the World Meteorological Organization), the original is that body's.
 Endnotes of the insurance report checked (0 of 74): 
 References of the two IMF working papers checked (1 of 51): Heatwaves and Health: Guidance on Warning System Development (2015) https://cdn.who.int/media/docs/default-source/climate-change/heat-waves-and-health---guidance-on-warning-system-development.pdf?download=true&sfvrsn=e4813084_2
+## Rising heat across Asia and the Pacific, read for action
+https://beattheheat.asia/rising-heat-rising-risk/ · the report: Rising Heat, Rising Risk: Policy Pathways for Regional Resilience, United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), Asia-Pacific Disaster Report 2025, https://www.unescap.org/kp/2025/rising-heat-rising-risk-policy-pathways-regional-resilience
+The 2025 Asia-Pacific Disaster Report from the United Nations regional commission reads heat as the region's fastest growing climate hazard and asks governments to move from short-term relief to planned, financed protection. What it finds on cities, health, work, power and warnings, the framework it proposes, and every source in its bibliography, each checked.
+A reading (Common Shade's, not the report's):
+- The report's equity-first social protection, paid rest, shade and water triggered by a heat index, is the question Common Shade follows from the worker's side: what lets a person stop work without losing the day's pay. See: Rest without losing income https://beattheheat.asia/rest-without-losing-income/; Who could help a household through a hot season https://beattheheat.asia/social-protection/
+- Its anticipatory window, money released when a threshold is crossed, sits beside the parametric products and their limits read elsewhere on the site, where a payout is a contract term, not proof of protection. See: Heat insurance and financial protection https://beattheheat.asia/paying-when-heat-strikes/insurance/; Heat as an economic risk, read for action https://beattheheat.asia/heat-economic-risk/
+- The gaps it names inside cities (a 7°C spread across one city, parks some people cannot use) are what a city heat assessment and its own records can show neighbourhood by neighbourhood. See: Assessing a city's heat risk https://beattheheat.asia/heat-risk-assessment/; Cities https://beattheheat.asia/cities/
+- Its standard clinical steps during heat alerts, and protocols for persons with disabilities and older persons, connect to what the evidence shows about barriers rather than bodies alone. See: Disability and extreme heat https://beattheheat.asia/heat-and-disability/; How heat harms health, read for action https://beattheheat.asia/heat-health-risks/
+- Its emphasis on heat action plans that link warnings to pre-agreed, financed actions can be read beside the archive of India's plans and the site's planning workbook. See: India heat action plan archive https://beattheheat.asia/resources/heat-action-plans/india/; Plan a response https://beattheheat.asia/plan/
+Limits:
+- The report's projections use the high-emissions scenario SSP5-8.5 as a worst case, as disaster risk planning often does; it says so, and the futures it describes are not forecasts.
+- Disaster counts for 2024 come from EM-DAT, which records reported events; deaths from heat are widely under-counted, as the report itself notes.
+- The report scores and orders countries and subregions on several indices. Common Shade does not repeat those orders: they describe modelled exposure, not how any place or government is doing.
+- Its heat index is a measure of how hot it feels in the shade; it is not the same as wet-bulb globe temperature, which counts sun and wind, and no single threshold fits every body.
+- The three ESCAP initiatives are proposals, not programmes under way.
+- Some sources in the bibliography are news reports, blogs or organisation pages; a checked link shows the source exists as cited, not that it is peer-reviewed.
+Bibliography checked (3 of 173): Climate Change 2022 – Impacts, Adaptation and Vulnerability: Working Group II Contribution to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change (2023) https://www.unccd.int/resources/unccd-library/climate-change-2022-impacts-adaptation-and-vulnerability; United Nations Secretary-General’s Call to Action on Extreme Heat (2024) https://www.un.org/en/climatechange/extreme-heat; Heat and health (2024) https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health
 
 ## Disability and extreme heat
 

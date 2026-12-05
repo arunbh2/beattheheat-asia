@@ -213,10 +213,77 @@ const GFDRR = [
   C("It funded a method to assess heat risk in schools and work on heatwave impacts on transport systems.", ["heat resilience in schools", "address heatwave impacts on transport systems"], S.gf),
 ];
 
+
+// ================= Rising Heat, Rising Risk (ESCAP's Asia-Pacific Disaster Report 2025, shared the same day) =================
+const ESC = { slug: "rising-heat-rising-risk", title: "Rising heat across Asia and the Pacific, read for action",
+  report: "Rising Heat, Rising Risk: Policy Pathways for Regional Resilience", by: "United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), Asia-Pacific Disaster Report 2025",
+  page: "https://www.unescap.org/kp/2025/rising-heat-rising-risk-policy-pathways-regional-resilience",
+  lede: "The 2025 Asia-Pacific Disaster Report from the United Nations regional commission reads heat as the region's fastest growing climate hazard and asks governments to move from short-term relief to planned, financed protection. What it finds on cities, health, work, power and warnings, the framework it proposes, and every source in its bibliography, each checked.",
+  desc: "ESCAP's Asia-Pacific Disaster Report 2025, Rising Heat, Rising Risk, read for action: cities, health, work, power and warnings, a regional heat-resilience framework and how to pay for it, with each figure in its own frame and every bibliography entry checked." };
+S.esc = ["esc-report"];
+const ESC_KEY = [
+  C("The report finds that the fastest growing climate-related hazards in Asia and the Pacific are driven by extreme heat, and that 2024 was the hottest year on record globally.", ["the fastest growing climate-related hazards are driven by extreme heat", "The year 2024 was the hottest on record globally"], S.esc),
+  C("Counting disasters in 2024 from the EM-DAT database, the event that affected the most people in the region was the April-May heatwave in Bangladesh, with around 33 million people affected and many schools closed; heatwaves in India and Pakistan followed among the deadliest events, with around 700 and roughly 550 deaths.", ["around 33 million people affected", "many schools closing", "roughly 550 fatalities"], S.esc),
+  C("It measures future heat with the heat index, how hot it feels once humidity is counted: 35°C and above counts as severe heat stress, and at 41°C prolonged exposure makes heatstroke likely.", ["A heat index of 35°C and above counts as severe heat stress", "At 41°C, prolonged exposure represents extreme danger"], S.esc),
+  C("Its central finding on policy: responses across the region have mostly been short-term and reactive, issuing warnings, counting the toll and giving some relief, and these do little to change the conditions that make heat dangerous.", ["the current policy approach to heat hazards across the Asia-Pacific region is mostly short-term and reactive"], S.esc),
+  C("It notes that heatwaves are now defined, in the approach WMO and WHO promote, as local cumulative excess heat during a sequence of unusually hot days and nights.", ["local cumulative excess heat during a sequence of unusually hot days and nights"], S.esc),
+];
+const ESC_CITY = [
+  C("Urban heat islands could add a further 2°C to 7°C in many Asian cities, on top of global warming, as asphalt, concrete and the lack of green cover hold heat.", ["The UHI effect could add an additional 2°C to 7°C"], S.esc),
+  C("Heat is not shared evenly within a city: a study in Bandung, Indonesia, found up to 7°C between the hottest and coolest neighbourhoods, and higher-income areas usually lie in cooler, greener places.", ["a study in Bandung, Indonesia, found a temperature difference of up to 7°C", "Higher-income areas usually lie in cooler, greener neighbourhoods"], S.esc),
+  C("Informal and lower-income settlements are more exposed, and green space does not reach everyone equally: for cultural or safety reasons, urban parks may in practice exclude groups such as women.", ["it is the informal and lower-income settlements that are more exposed to extreme heat", "urban parks may effectively exclude certain groups, such as women"], S.esc),
+];
+const ESC_WORK = [
+  C("Across Asia and the Pacific, working hours lost to heat stress are projected to more than double between 1995 and 2030, from 3.75 million to over 8.1 million full-time job equivalents.", ["from 3.75 million to over 8.1 million full-time job equivalents"], S.esc),
+  C("A systematic review of surveys of urban informal workers in nine Asian countries found construction workers, rickshaw drivers, street vendors and delivery riders at growing risk with little protection or policy response.", ["surveys of urban informal workers in nine Asian countries", "rickshaw drivers, street vendors and delivery riders"], S.esc),
+  C("Workers in construction, agriculture, transport and informal sectors report fatigue, dehydration, rashes, and reproductive and menstrual complications.", ["reproductive and menstrual complications"], S.esc),
+  C("Heat illness often goes unrecognised or untreated among migrant and informal workers, and heat deaths may be misclassified, with only the immediate medical cause recorded.", ["Many cases go unrecognized or untreated, especially among migrant and informal workers", "unrecognized or misclassified"], S.esc),
+];
+const ESC_POWER = [
+  C("Heat raises demand for power and lowers supply at once: if left unchecked, energy use for air conditioning is projected to more than triple by 2050, while hot air lowers the efficiency of power plants, lines and solar panels (about 0.5% less solar efficiency for each 1°C).", ["is projected to more than triple by 2050", "the efficiency drops by around 0.5 per cent"], S.esc),
+  C("In 2024 parts of northern India had brownouts as peak demand overwhelmed the grid during heat alerts; during the 2023 Pacific heat event some island communities reported hospital cooling failures and disrupted vaccine storage.", ["parts of northern India experienced brownouts", "hospital cooling failures and disrupted vaccine storage"], S.esc),
+];
+const ESC_WARN = [
+  C("Only 54% of meteorological services worldwide issue warnings for extreme temperatures, and fewer give alerts for heatwaves or thermal stress.", ["Only 54 per cent of global meteorological services issue warnings for extreme temperatures"], S.esc),
+  C("The report cites an estimate that expanding heat-health warning systems in 57 countries could save about 100,000 lives a year.", ["expanding heat-health warning systems in just 57 countries could save approximately 100,000 lives each year"], S.esc),
+  C("It names Ahmedabad's heat action plan, introduced in 2013, as averting an estimated 1,190 heat-related deaths a year in the city.", ["introduced in 2013 in the Indian city of Ahmedabad", "1,190 heat-related deaths annually"], S.esc),
+  C("In Viet Nam in 2018, a six-day advance forecast using a heat index released humanitarian and government funds before the heat, opening cooling centres and buses in hotspots identified in advance.", ["a six-day advance forecast utilized a heat index and forecast-based financing"], S.esc),
+  C("Many life-saving measures are simple and low-cost when prepared in advance, the report says: hydration campaigns, targeted public messages and opening cooling centres. It puts low-regret actions first, such as alerts in local languages, mapped cooling centres, worker protection and school timetables, before advanced analytics.", ["hydration campaigns, targeted public messaging and the activation of cooling centres", "Prioritize low-regret actions"], S.esc),
+];
+const ESC_PLAN = [
+  C("It proposes a regional heat-resilience framework that starts from health protection: heat-ready multi-hazard early warning as a shared service, standard clinical steps for hospitals and clinics during heat alerts, planning for cascading risks, equity-first social protection, and integrated financing.", ["The framework takes health protection as the starting point", "Health-centric standard steps"], S.esc),
+  C("Equity-first social protection, in the report's words, means support triggered by heat indices, including paid provisions for rest, shade and water, flexible working hours, and protocols for women, older persons, children, persons with disabilities, migrants and outdoor workers.", ["This includes remunerated provisions for rest-shade-water", "Climate-responsive social protection with income and non-income support triggered by heat indices"], S.esc),
+  C("On money, it argues that heat resilience needs no new separate fund: it belongs inside existing adaptation, disaster risk reduction, development and social protection budgets, with an anticipatory window released automatically when heat thresholds are reached, such as small contingency budgets, shock-responsive social protection and parametric insurance that pays when a heat index is exceeded.", ["Heat resilience does not require a new siloed fund", "an anticipatory window that is released automatically when heat thresholds are reached"], S.esc),
+  C("As a benchmark carried over from its 2023 report, it puts the cost of transformative adaptation at about 0.49% of regional GDP.", ["0.49 per cent of regional GDP"], S.esc),
+  C("To track progress it suggests a simple scorecard: who was reached, how quickly, what losses were avoided, what health gains were achieved and whether benefits were shared fairly.", ["who was reached, how quickly, what losses were avoided, what health gains were achieved and whether benefits were equitably shared"], S.esc),
+];
+const ESC_INIT = [
+  C("Regional guidelines, policy analysis and tools for heat-ready social protection, giving income and non-income support, especially to poor people in dense urban areas.", ["Scale-up climate-resilient and inclusive social protection schemes"], S.esc),
+  C("Cross-border green cooling corridors in North-East Asia, through the subregional environmental cooperation programme (NEASPEC).", ["Establish cross-border green cooling corridors"], S.esc),
+  C("Sharing Earth observation data and expertise through its Regional Space Applications Programme (RESAP) to map heat exposure, vulnerability and urban heat islands for early warning.", ["Regional Space Applications Programme (RESAP)"], S.esc),
+];
+const ESC_READING = [
+  ["The report's equity-first social protection, paid rest, shade and water triggered by a heat index, is the question Common Shade follows from the worker's side: what lets a person stop work without losing the day's pay.", [["/rest-without-losing-income/", "Rest without losing income"], ["/social-protection/", "Who could help a household through a hot season"]]],
+  ["Its anticipatory window, money released when a threshold is crossed, sits beside the parametric products and their limits read elsewhere on the site, where a payout is a contract term, not proof of protection.", [["/paying-when-heat-strikes/insurance/", "Heat insurance and financial protection"], ["/heat-economic-risk/", "Heat as an economic risk, read for action"]]],
+  ["The gaps it names inside cities (a 7°C spread across one city, parks some people cannot use) are what a city heat assessment and its own records can show neighbourhood by neighbourhood.", [["/heat-risk-assessment/", "Assessing a city's heat risk"], ["/cities/", "Cities"]]],
+  ["Its standard clinical steps during heat alerts, and protocols for persons with disabilities and older persons, connect to what the evidence shows about barriers rather than bodies alone.", [["/heat-and-disability/", "Disability and extreme heat"], ["/heat-health-risks/", "How heat harms health, read for action"]]],
+  ["Its emphasis on heat action plans that link warnings to pre-agreed, financed actions can be read beside the archive of India's plans and the site's planning workbook.", [["/resources/heat-action-plans/india/", "India heat action plan archive"], ["/plan/", "Plan a response"]]],
+];
+const ESC_LIMITS = [
+  "The report's projections use the high-emissions scenario SSP5-8.5 as a worst case, as disaster risk planning often does; it says so, and the futures it describes are not forecasts.",
+  "Disaster counts for 2024 come from EM-DAT, which records reported events; deaths from heat are widely under-counted, as the report itself notes.",
+  "The report scores and orders countries and subregions on several indices. Common Shade does not repeat those orders: they describe modelled exposure, not how any place or government is doing.",
+  "Its heat index is a measure of how hot it feels in the shade; it is not the same as wet-bulb globe temperature, which counts sun and wind, and no single threshold fits every body.",
+  "The three ESCAP initiatives are proposals, not programmes under way.",
+  "Some sources in the bibliography are news reports, blogs or organisation pages; a checked link shows the source exists as cited, not that it is peer-reviewed.",
+];
+const ALL_ESC = () => [...ESC_KEY, ...ESC_CITY, ...ESC_WORK, ...ESC_POWER, ...ESC_WARN, ...ESC_PLAN, ...ESC_INIT];
+const ESC_TERMS = () => [...new Set(ALL_ESC().flatMap(c => c.terms))];
+
 // ================= references as printed, each with its own check =================
-const refs = file => JSON.parse(fs.readFileSync(path.join(DIR, file), "utf8"));
+const refs = file => JSON.parse(fs.readFileSync(path.join(file === "refs-escap.json" ? path.join(DIR, "..", "escap-heat") : DIR, file), "utf8"));
 function references(which) {
-  const [file, prefix] = { lancet: ["refs-lancet.json", "hr-lan-"], cooling: ["refs-cooling.json", "hr-cool-"], wef: ["refs-wef.json", "hr-wef-"], imf: ["refs-imf.json", ""] }[which];
+  const [file, prefix] = { lancet: ["refs-lancet.json", "hr-lan-"], cooling: ["refs-cooling.json", "hr-cool-"], wef: ["refs-wef.json", "hr-wef-"], imf: ["refs-imf.json", ""], escap: ["refs-escap.json", "hr-esc-"] }[which];
   return refs(file).map((r, i) => {
     const id = r.reuse || (which === "imf" ? `hr-${r.paper}-${r.n}` : prefix + r.n), s = G.get(id);
     const status = !s ? "not staged" : G.passed(id) ? "checked" : (s.url ? "not confirmed" : "no link found");
@@ -229,7 +296,7 @@ function gate(list) { const shown = [], held = []; list.forEach(c => (ok(c) ? sh
 const ALL_LAN = () => [...LAN_KEY, ...LAN_BODY, ...LAN_WHO, ...LAN_WORK, ...LAN_SPORT, ...LAN_CITY, ...LAN_FUTURE];
 const ALL_ECON = () => [...ECON_WORLD, ...ECON_GROWTH, ...ECON_ASIA, ...ECON_INDIA, ...ECON_INS, ...SECURITY];
 const ALL_COOL = () => [...COOL_WHY, ...COOL_CHAIN, ...COOL_ICAP, ...COOL_SECTORS.flatMap(s => [...s.lines, ...s.figs]), COOL_EIGHT, COOL_LAB, COOL_PR];
-function heldBack() { return [...ALL_LAN(), ...ALL_COOL(), ...ALL_ECON(), ...GFDRR].filter(c => !ok(c)).map(c => `${c.src[0]}: ${c.terms.join(" + ")}`); }
+function heldBack() { return [...ALL_LAN(), ...ALL_COOL(), ...ALL_ECON(), ...GFDRR, ...ALL_ESC()].filter(c => !ok(c)).map(c => `${c.src[0]}: ${c.terms.join(" + ")}`); }
 const strip = s => s.replace(/<[^>]+>/g, "");
 
 // llms-full.txt
@@ -255,7 +322,13 @@ function md(site = SITE) {
     ...(gate(SECURITY).shown.length ? ["How security institutions read it (a labelled note, their framing not adopted):", ...gate(SECURITY).shown.map(c => `- ${c.text}`), SECURITY_NOTE] : []),
     "Limits:", ...ECON_LIMITS.map(t => `- ${t}`),
     `Endnotes of the insurance report checked (${count("wef")}): ${rl("wef")}`,
-    `References of the two IMF working papers checked (${count("imf")}): ${rl("imf")}`].filter(Boolean).join("\n");
+    `References of the two IMF working papers checked (${count("imf")}): ${rl("imf")}`,
+    "", `## ${ESC.title}`, `${site}/${ESC.slug}/ · the report: ${ESC.report}, ${ESC.by}, ${ESC.page}`, ESC.lede,
+    ...sec("Key findings:", ESC_KEY), ...sec("Cities:", ESC_CITY), ...sec("Work and health:", ESC_WORK), ...sec("Power:", ESC_POWER), ...sec("Warnings and plans that work:", ESC_WARN),
+    ...sec("The framework it proposes, and how to pay for it:", ESC_PLAN), ...sec("Three initiatives ESCAP proposes (proposals, not programmes under way):", ESC_INIT),
+    "A reading (Common Shade's, not the report's):", ...ESC_READING.map(([t, l]) => `- ${t} See: ${l.map(([u, x]) => `${x} ${site}${u}`).join("; ")}`),
+    "Limits:", ...ESC_LIMITS.map(t => `- ${t}`),
+    `Bibliography checked (${count("escap")}): ${rl("escap")}`].filter(Boolean).join("\n");
 }
 
 // a pointer on the insurance hub (/paying-when-heat-strikes/insurance/), shown only once its line passed
@@ -264,6 +337,6 @@ function hubNote(esc) {
   return `<div class="cs-note cs-note--watch" id="wef-2025"><p class="cs-note__label">Read beside this</p><p>${esc(c.text)} The World Economic Forum's 2025 report on insuring against extreme heat is read, with its limits and every endnote checked, in <a href="/${ECON.slug}/">${esc(ECON.title)}</a>.</p></div>`;
 }
 
-module.exports = { SECURITY, SECURITY_NOTE, hubNote, ECON, DOCS, ECON_WORLD, ECON_GROWTH, ECON_ASIA, ECON_INDIA, ECON_INS, ECON_LINKS, ECON_LIMITS, ALL_ECON, SITE, LAN, COOL, S, ok, via, gate, strip, heldBack, md, references, STATUS,
+module.exports = { ESC, ESC_KEY, ESC_CITY, ESC_WORK, ESC_POWER, ESC_WARN, ESC_PLAN, ESC_INIT, ESC_READING, ESC_LIMITS, ALL_ESC, ESC_TERMS, SECURITY, SECURITY_NOTE, hubNote, ECON, DOCS, ECON_WORLD, ECON_GROWTH, ECON_ASIA, ECON_INDIA, ECON_INS, ECON_LINKS, ECON_LIMITS, ALL_ECON, SITE, LAN, COOL, S, ok, via, gate, strip, heldBack, md, references, STATUS,
   LAN_KEY, LAN_BODY, LAN_WHO, LAN_WORK, LAN_SPORT, LAN_CITY, LAN_FUTURE, LAN_READING, LAN_LIMITS,
   COOL_WHY, COOL_CHAIN, COOL_ICAP, COOL_SECTORS, COOL_EIGHT, COOL_LAB, COOL_PR, COOL_READING, COOL_LINKS, COOL_LIMITS, GFDRR, ALL_LAN, ALL_COOL };

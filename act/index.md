@@ -39,6 +39,7 @@ One place each, in depth: a plan of the place, a library of measures with what t
 
 - [Cooling optionsWhat to build where people areOn the path for: Employers](https://beattheheat.asia/cooling-options/)
 - [Heat as an economic risk, read for actionInsurance, IMF, development finance and consulting studies on what heat costs to growth, in Asia and India, each figure in its own frame](https://beattheheat.asia/heat-economic-risk/)
+- [Rising heat across Asia and the Pacific, read for actionThe UN regional commission's 2025 disaster report on heat: cities, work, power, warnings, and a framework and financing for heat resilience](https://beattheheat.asia/rising-heat-rising-risk/)
 - [Cooling India, read for actionThe World Bank's 2022 report on India's cooling sector: who has cooling, the national plan and eight investment opportunities](https://beattheheat.asia/cooling-investment-india/)
 - [Assessing a city's heat riskThree levels of assessment, the questions to ask about heat, health, work and infrastructure, and the methods that answer them](https://beattheheat.asia/heat-risk-assessment/)
 - [El Niño and smaller citiesWhat a smaller Indian city can prepare before its hot season, and how to check people got relief](https://beattheheat.asia/el-nino-and-cities/)

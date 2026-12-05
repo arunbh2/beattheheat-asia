@@ -13596,7 +13596,7 @@
   "changed": "2026-12-04"
  },
  "/act/": {
-  "hash": "998d4a761cb68025",
+  "hash": "1d49c6ae63385bdd",
   "changed": "2026-12-05"
  },
  "/actions/": {
@@ -15794,6 +15794,10 @@
  "/rest-without-losing-income/": {
   "hash": "0571bd114ad03164",
   "changed": "2026-11-30"
+ },
+ "/rising-heat-rising-risk/": {
+  "hash": "1b9037d588d07b5a",
+  "changed": "2026-10-01"
  },
  "/shared-heat/": {
   "hash": "26b9450abb59d932",
