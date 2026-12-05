@@ -38,7 +38,7 @@ const LAN_KEY = [
   C("Almost half of the world's population, and more than a billion workers, are exposed to high heat episodes, and about a third of exposed workers have negative health effects.", ["Almost half of the global population and more than 1 billion workers are exposed to high heat episodes", "about a third of all exposed workers have negative health effects"], S.abs),
   C("Excess deaths and many heat-related health risks are preventable, the authors write, with better preparedness and less exposure.", ["excess deaths and many heat-related health risks are preventable"], S.abs),
   C("People suffer and die in the heat unnecessarily, and the health risk to populations and the vulnerability of communities often go unrecognised.", ["People are unnecessarily suffering and dying in the heat"], S.lan),
-  C("The body's limits for tolerating heat are finite, and many cofactors lower them; with further warming those limits will be reached regularly.", ["The physiological limits of heat tolerance are finite", "physiological limits related to heat tolerance (survival) will be reached regularly"], S.lan),
+  C("With further warming, the limits of what the human body can tolerate in heat will be reached regularly.", ["physiological limits related to heat tolerance (survival) will be reached regularly"], S.lan),
 ];
 const LAN_BODY = [
   C("Heart and blood-vessel illness of every kind is the main cause of death during heatwaves, which puts any densely populated place at risk when extreme heat arrives.", ["all-cause cardio", "primary cause of death during heatwaves"], S.lan),
@@ -65,7 +65,7 @@ const LAN_SPORT = [
 const LAN_CITY = [
   C("The urban heat island grows stronger at night, when heat stored in the day is released, and with the size and density of a city.", ["The urban heat island is amplified at night"], S.lan),
   C("Differences in heat within a city predict what people actually face better than the city-against-countryside gap, so the aim is to reduce dense pockets of urban heat, not only the heat island figure.", ["intra-urban heat intensities are more predictive"], S.lan),
-  C("Heat from vehicles, industry and buildings adds to city temperatures, and more air conditioning releases more of it outdoors, in what the paper calls a positive feedback spiral.", ["Urban temperatures are further enhanced by anthropogenic heat", "positive feedback spiral"], S.lan),
+  C("Heat released by human activity adds to city temperatures, and more air conditioning releases more of it outdoors, in what the paper calls a positive feedback spiral.", ["positive feedback spiral"], S.lan),
 ];
 const LAN_FUTURE = [
   C("In some regions, a hottest day of the year that comes once in 20 years could come once in two years by the end of this century.", ["1-in-20-year annual hottest day could become a 1-in-2-year event"], S.lan),

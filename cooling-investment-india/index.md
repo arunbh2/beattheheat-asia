@@ -19,7 +19,9 @@ The report: [Climate Investment Opportunities in India's Cooling Sector (PDF)](h
 
 - Only 8 percent of Indian households own an air conditioner, according to analysis in the India Cooling Action Plan, and a unit can cost between US$260 and US$500 in a country where two-thirds of people live on less than US$2 a day.
 - Up to 75 percent of India's workforce, about 380 million people, depend on work exposed to heat.
+- By 2030, India may account for 34 million of the 80 million jobs' worth of work projected to be lost worldwide to heat stress.
 - A study the report cites found more than 101 billion hours of heavy labour lost in India each year to heat exposure.
+- A study the report cites attributes nearly 740,000 excess deaths a year in India to abnormal hot and cold temperatures.
 - India's wet-bulb temperature during the worst heatwaves rarely, if ever, exceeds 32°C today, the report notes, while humid heat is rising.
 
 ## Cold chains: food and vaccines
@@ -30,6 +32,7 @@ The report: [Climate Investment Opportunities in India's Cooling Sector (PDF)](h
 ## The India Cooling Action Plan
 
 - The India Cooling Action Plan (2019) aims to provide sustainable cooling and thermal comfort for all, including a cut in cooling demand across sectors of up to 25 percent by 2037-38.
+- The report puts it plainly: "Thermal comfort is not a luxury but a human right for all."
 
 ## Eight opportunities in four sectors
 
@@ -93,9 +96,9 @@ Read beside the low share of homes with air conditioning, the report's emphasis 
 
 ## Every reference, checked one by one
 
-The report draws on government plans, industry studies and research. A reference is linked once its source opened and its title was found there; the rest wait for a link or a further check. 22 of 125 are checked so far.
+The report draws on government plans, industry studies and research. A reference is linked once its source opened and its title was found there; the rest wait for a link or a further check. 23 of 125 are checked so far.
 
-Opened and checked: 22 · Not yet confirmed: 33 · No link found: 70
+Opened and checked: 23 · Not yet confirmed: 32 · No link found: 70
 
 - Climate risk and response: Physical hazards and socioeconomic impacts. Will India get too hot to work? McKinsey Global Institute 2020 · No link found
 - Climate Change 2021: The Physical Science Basis 2021 · Not yet confirmed
@@ -122,7 +125,7 @@ Opened and checked: 22 · Not yet confirmed: 33 · No link found: 70
 - Cold Chain Technologies - Transforming Food Supply Chains 2017 · No link found
 - Strategy Document: discussion on Cold-chain Development 2016 · No link found
 - India’s UJALLA Story n.d. · No link found
-- Allied Market Research 2019 · Not yet confirmed
+- [Allied Market Research](https://www.alliedmarketresearch.com/india-automotive-hvac-market) 2019 · Opened and checked
 - India Passenger Car Air Conditioners Market By Vehicle Type (Hatchback, MUV, Sedan & CUV), By Technology (Automatic & Manual/Semi-Automatic), By Compressor Type (Variable Displacement & Fixed Displacement), Competition Forecast & Opportunities, 2023 2018 · No link found
 - Demand Analysis for Cooling by Sector in India in 2027 2018 · No link found
 - Unnat Jyoti by Affordable LED for All n.d. · Not yet confirmed
