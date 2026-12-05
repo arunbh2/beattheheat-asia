@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Bangkok: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/bangkok/
-updated: 2026-11-30
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
@@ -232,6 +232,7 @@ Developments in Thailand tracked on Signals, newest first, with the furthest ste
 - [Support for the Southeast Asia Heat Health Hub's next stage](https://beattheheat.asia/signals/#sig-sea-heat-health-hub-2026) Funded, original checked · latest development 8 October 2026
 - [The first Global Heat Forum, in Bangkok](https://beattheheat.asia/signals/#sig-global-heat-forum-2026) Gathering · latest development 6 October 2026
 - [Bangkok's heat plan opens 304 cooling centres](https://beattheheat.asia/signals/#sig-bangkok-heat-plan-2026) Delivered, original checked · latest development 2026
+- [GFDRR moves into the World Bank's infrastructure work and scales up support on extreme heat](https://beattheheat.asia/signals/#sig-gfdrr-annual-report-2025) Finding · latest development 2026
 
 [On Signals, with the evidence](https://beattheheat.asia/signals/?place=thailand) · [21 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 

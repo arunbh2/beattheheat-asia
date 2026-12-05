@@ -8871,7 +8871,7 @@ Which way heat policy, finance, research and practice are moving in South and So
 
 A count shows what this site has checked, not what has happened. Each deliverable is counted once, at the furthest step it has any evidence for; evidence at one step does not show the steps before it. Missing evidence means not verified, never failed. The ladder records how far a promise has got, never how well an institution performs, and it says nothing about places or institutions not shown.
 
-Of 33 deliverables in 22 commitments tracked here, among 34 records in all (22 commitments, 2 gatherings, 9 findings, 1 guidance). This is a selection of developments the site has checked, not a census of the region.
+Of 33 deliverables in 22 commitments tracked here, among 35 records in all (22 commitments, 2 gatherings, 10 findings, 1 guidance). This is a selection of developments the site has checked, not a census of the region.
 
 Overview, by the furthest step each deliverable has evidence for: Announced 9 (1 on secondary reports only); Adopted 13 (3 on secondary reports only); Funded 8 (4 on secondary reports only); Delivered 3 (1 on secondary reports only); Evaluated 0.
 
@@ -9200,6 +9200,11 @@ This year's signals already on Common Shade, each with the source the site check
     What would change this record: The pilots' results published, and what Cambodia's pilot shows for Southeast Asia.
   Review: record last reviewed 16 November 2026; next review due 16 February 2027.
   Sources: World Meteorological Organization, 2026: New framework and toolkit strengthens extreme heat governance (original) https://wmo.int/media/news/new-framework-and-toolkit-strengthens-extreme-heat-governance
+
+- GFDRR moves into the World Bank's infrastructure work and scales up support on extreme heat [sig-gfdrr-annual-report-2025] (Finding; Surat, India; Bangkok, Thailand; global; latest development 2026). The GFDRR Annual Report 2025 says the facility moved into the World Bank's Infrastructure Vertical in 2025 and is scaling up support for extreme heat resilience, from heatwave alerting to urban cooling. It describes community heat mapping in Surat, an urban heat risk study with the Bangkok Metropolitan Administration, and new work on heat in schools and on transport.
+  What to watch: A report on the facility's own work, not a commitment: watch whether the Bangkok roadmap and the schools method reach budgets and buildings.
+  Review: record last reviewed 5 December 2026; next review due 5 June 2027.
+  Sources: World Bank, 2026: GFDRR Annual Report 2025: Bringing Resilience to Scale (PDF) (original) https://documents1.worldbank.org/curated/en/099926202112641624/pdf/IDU-65ff2bac-3dd7-46c6-9b15-9c295206a4db.pdf
 
 - Maharashtra sets up a Centre of Excellence for heat resilience and sustainable cooling [sig-maharashtra-heat-coe] (Commitment; Maharashtra, India; latest development 2026). Maharashtra has set up a Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC). The state disaster management authority's own site describes it as hosted within the Relief and Rehabilitation Department, and NRDC's 2026 review reports that it is to sit within the planned State Institute of Disaster Management.
   Deliverable [d-coe]: The Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC) (Office or body). Steps: Announced: Announced, 2026: reported; Adopted: Adopted, 2026: original checked; Funded: Not verified in the sources checked; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
@@ -10028,6 +10033,31 @@ Questions, methods and where to start:
 - Infrastructure: How were key infrastructure assets affected in past heatwaves? Methods: Review of infrastructure operator data; key informant interviews. On Common Shade: Who keeps it running https://beattheheat.asia/heat-economy/who-keeps-it-running/
 - Infrastructure: What is the impact and likelihood of heat damage to the city's infrastructure in future? Methods: Infrastructure risk assessment (the relevant fields of engineering). On Common Shade: Not covered on Common Shade yet.
 Limits: The note offers methods, not a standard, and describes cities as examples. Where Common Shade suggests a starting point, that is the site's own reading: its data are city-wide or modelled and do not replace a local assessment.
+
+## How heat harms health, read for action
+https://beattheheat.asia/heat-health-risks/ · the paper: https://doi.org/10.1016/S0140-6736(21)01208-3
+The first paper of The Lancet's 2021 series on heat and health, read for the people who act on it: how heat harms the body, who carries more of the risk, what it means for work, sport and cities, what the future holds, and every study the paper rests on.
+A reading for South and Southeast Asia (Common Shade's, not the paper's):
+- The paper's gap in Asian data is the region's own gap: counting heat deaths and illness where they happen is a first step. See: Count every heat death https://beattheheat.asia/actions/#countdeaths; Evidence map https://beattheheat.asia/evidence-map/
+- Work set by someone else's pace, paid by the piece, is common across the region's farms, kilns, factories and building sites. See: Heat inside factories https://beattheheat.asia/factory-heat/; Rest without losing income https://beattheheat.asia/rest-without-losing-income/
+- The night-time heat island and dense pockets of urban heat point to the neighbourhood, not the city average. See: City pages https://beattheheat.asia/cities/; Assessing a city's heat risk https://beattheheat.asia/heat-risk-assessment/
+- Risk that rises with living alone, being confined to bed or living with a disability depends on care and on barriers around a person, which others can change. See: Disability and extreme heat https://beattheheat.asia/heat-and-disability/; Care through heat https://beattheheat.asia/care-through-heat/
+- An estimated heat index that leaves out the sun reads low for people in the open; local measurements and their limits matter. See: The wet-bulb wall https://beattheheat.asia/wet-bulb-wall/; Heat Tool Finder https://beattheheat.asia/heat-tools/
+Limits:
+- This is a review of studies from many countries; few of them were set in South or Southeast Asia, as the paper itself notes.
+- The paper is general guidance on risk, not personal medical advice. No single temperature threshold suits everyone.
+- Lines on this page are Common Shade's reading of the paper, with short quotes; the paper's own wording decides.
+References checked (3 of 138): Reducing the health effects of hot weather and heat extremes: from personal cooling strategies to green cities (2021) https://pubmed.ncbi.nlm.nih.gov/34419206/; Excess mortality related to the August 2003 heat wave in France (2003) https://doi.org/10.1007/s00420-006-0089-4; Effects of occupational heat exposure on female brick workers in West Bengal, India (2014) https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3914028/fullTextXML
+## Cooling India, read for action
+https://beattheheat.asia/cooling-investment-india/ · the report: https://openknowledge.worldbank.org/handle/10986/38340
+The World Bank's 2022 report on climate investment in India's cooling sector, read for the people who act on it: why cooling decides health, work and food, the goals India set itself, the eight opportunities the report identifies, what each figure is and is not, and every study it cites.
+Common Shade's reading: Read beside the low share of homes with air conditioning, the report's emphasis on thermal comfort in affordable housing, passive design in planning and efficient fans points to protection that reaches most households first. That is Common Shade's reading: the report's own figures are by sector, and it does not set a share of households that will still lack air conditioning in 2040.
+Limits:
+- An investment opportunity is a market estimate, not money committed or spent; the report's figures are for 2038 or 2040 and rest on its own scenarios.
+- Figures are in US dollars as the report gives them, never converted or added together across sectors.
+- The report dates from November 2022; programmes it names may have changed since.
+- Lines on this page are Common Shade's reading of the report; its own wording decides.
+References checked (2 of 125): Global, regional, and national burden of mortality associated with non-optimal ambient temperatures from 2000 to 2019: a three-stage modelling study (2021) https://doi.org/10.1016/S2542-5196(21)00081-4; Increased labor losses and decreased adaptation potential in a warmer world (2021) https://doi.org/10.1038/s41467-021-27328-y
 
 ## Disability and extreme heat
 

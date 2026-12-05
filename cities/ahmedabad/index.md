@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Ahmedabad: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/ahmedabad/
-updated: 2026-11-30
+updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
@@ -213,9 +213,9 @@ Developments in India tracked on Signals, newest first, with the furthest step e
 - [India adds heatwaves to its notified natural calamities](https://beattheheat.asia/signals/#sig-india-heatwave-calamity-2026) Adopted, not verified · latest development August 2026
 - [Bengaluru's city corporations announce first heat resilience money](https://beattheheat.asia/signals/#sig-bengaluru-heat-resilience-2026) Funded, reported · latest development 15 July 2026
 - [April's pre-monsoon heatwave was made three times more likely](https://beattheheat.asia/signals/#sig-south-asia-pre-monsoon-2026) Finding · latest development May 2026
-- [Maharashtra sets up a Centre of Excellence for heat resilience and sustainable cooling](https://beattheheat.asia/signals/#sig-maharashtra-heat-coe) Adopted, original checked · latest development 2026
+- [GFDRR moves into the World Bank's infrastructure work and scales up support on extreme heat](https://beattheheat.asia/signals/#sig-gfdrr-annual-report-2025) Finding · latest development 2026
 
-[All 6 for India on Signals](https://beattheheat.asia/signals/?place=india) · [21 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[All 7 for India on Signals](https://beattheheat.asia/signals/?place=india) · [21 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ---
 Human edition: https://beattheheat.asia/cities/ahmedabad/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

@@ -26,7 +26,7 @@ COUNTS (calculated at build time)
 - businesses: 192
 - funders: 78
 - organisations: 376
-- signals: 34
+- signals: 35
 - commitments tracked: 22
 
 EVIDENCE LABELS

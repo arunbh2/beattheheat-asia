@@ -677,6 +677,8 @@ require("./build-brief-health.js")({ page, write, esc, D, ROOT });
 require("./build-brief-social-security.js")({ page, write, esc, ROOT });
 // ---- The World Bank's 2026 urban heat reports, read for action, and the city assessment guide (tools/build-wb-heat.js) ----
 require("./build-wb-heat.js")({ page, write, esc, ROOT });
+// ---- The Lancet's 2021 heat and health review and the World Bank's 2022 India cooling report, read for action (tools/build-heat-reports.js) ----
+require("./build-heat-reports.js")({ page, write, esc, ROOT });
 require("./build-intersections.js")({ page, write, esc, V, D });
 require("./build-visibility.js")({ page, write, esc, hero, V, D });
 require("./build-el-nino.js")({ page, write, esc, hero, V });

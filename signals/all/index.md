@@ -5,7 +5,7 @@ updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
-> All 34 records on Signals, newest first, on one page.
+> All 35 records on Signals, newest first, on one page.
 
 Signals
 
@@ -1668,6 +1668,24 @@ Sources and review
 ReviewRecord last reviewed 16 November 2026. Sources last checked 9 November 2026. Next review due 27 November 2026. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Explore on Common Shade[Heat action plans](https://beattheheat.asia/actions/#hap)[Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget)
+
+FindingLatest development 2026
+
+### [GFDRR moves into the World Bank's infrastructure work and scales up support on extreme heat](https://beattheheat.asia/signals/#sig-gfdrr-annual-report-2025)
+
+World Bank (Global Facility for Disaster Reduction and Recovery) Surat, India; Bangkok, Thailand; global
+
+The GFDRR Annual Report 2025 says the facility moved into the World Bank's Infrastructure Vertical in 2025 and is scaling up support for extreme heat resilience, from heatwave alerting to urban cooling. It describes community heat mapping in Surat, an urban heat risk study with the Bangkok Metropolitan Administration, and new work on heat in schools and on transport.
+
+What to watchA report on the facility's own work, not a commitment: watch whether the Bangkok roadmap and the schools method reach budgets and buildings.
+
+Sources and review
+
+- [World Bank, 2026: GFDRR Annual Report 2025: Bringing Resilience to Scale (PDF)](https://documents1.worldbank.org/curated/en/099926202112641624/pdf/IDU-65ff2bac-3dd7-46c6-9b15-9c295206a4db.pdf) Originalno check record in this repository
+
+ReviewRecord last reviewed 5 December 2026. Sources last checked never. Next review due 5 June 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Explore on Common Shade[India](https://beattheheat.asia/countries/india/)[Thailand](https://beattheheat.asia/countries/thailand/)[Heat action plans](https://beattheheat.asia/actions/#hap)[Cool by design](https://beattheheat.asia/actions/#coolbydesign)
 
 CommitmentLatest development 2026
 

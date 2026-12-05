@@ -237,7 +237,10 @@
    "url": "https://aidmi.org/heatwave-preparedness/",
    "label": "All India Disaster Mitigation Institute (AIDMI): heatwave guidelines for schools",
    "root": "practical",
-   "org": false
+   "org": false,
+   "date": "2024-05-25",
+   "precision": "day",
+   "how": "meta"
   },
   {
    "url": "https://aidmi.org/key-resources-on-extreme-heat-cooling/",

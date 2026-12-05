@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-132 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 12 connections documented and 19 questions opened. Beneath them, 1,127 works the commons draws on carry a publication date, and 809 are still being dated.
+132 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 12 connections documented and 19 questions opened. Beneath them, 1,128 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -4111,41 +4111,41 @@ Common Shade began gathering in October 2026. The work it draws on is much older
 
 - 2024
 
-197 works published, 94 of them with a known month; 670 in all by the end of the year. 25 of the verified Indian heat action plans carry this year.
+198 works published, 95 of them with a known month; 671 in all by the end of the year. 25 of the verified Indian heat action plans carry this year.
 
 Steps toward protection this year: [Nepal adopts a national plan of action on heat waves](https://beattheheat.asia/atlas/); [Thane plans ward by ward](https://beattheheat.asia/atlas/); [Tamil Nadu builds a state-wide heat network](https://beattheheat.asia/atlas/).
 
 - Evidence280
 - Experience44
-- Practical measures138
+- Practical measures139
 - Institutions and plans90
 - Financing118
 
 - 2025
 
-210 works published, 123 of them with a known month; 880 in all by the end of the year. 24 of the verified Indian heat action plans carry this year.
+210 works published, 123 of them with a known month; 881 in all by the end of the year. 24 of the verified Indian heat action plans carry this year.
 
 Steps toward protection this year: [Delhi launches its 2025 Heat Action Plan](https://beattheheat.asia/atlas/); [Bangladesh’s first urban heatwave action plan, for Narayanganj](https://beattheheat.asia/atlas/).
 
 - Evidence334
 - Experience69
-- Practical measures186
+- Practical measures187
 - Institutions and plans118
 - Financing173
 
 - 2026 so far
 
-247 works published, 143 of them with a known month; 1,127 in all by the end of the year. 13 of the verified Indian heat action plans carry this year.
+247 works published, 143 of them with a known month; 1,128 in all by the end of the year. 13 of the verified Indian heat action plans carry this year.
 
 Steps toward protection this year: [Bangkok opens 304 cooling centres](https://beattheheat.asia/atlas/); [The first Global Heat Forum, in Bangkok](https://beattheheat.asia/atlas/).
 
 - Evidence410
 - Experience98
-- Practical measures251
+- Practical measures252
 - Institutions and plans138
 - Financing230
 
-Not yet dated: 809 works whose records carry no date, and 25 known only to have been online by a certain date. 486 links to organisations are counted apart and never dated. History before October 2026 is reconstructed only from these publication dates; Common Shade's own record of changes begins on 23 October 2026.
+Not yet dated: 808 works whose records carry no date, and 25 known only to have been online by a certain date. 486 links to organisations are counted apart and never dated. History before October 2026 is reconstructed only from these publication dates; Common Shade's own record of changes begins on 23 October 2026.
 
 ## What we've revised
 

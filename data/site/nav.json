@@ -29,6 +29,7 @@
      ["/build/", "Build protection", "Assemble actions for one place, or sketch a portfolio", 1],
      ["/heat-tools/", "Find a heat tool", "Which heat tool fits the decision in front of you: compare what each needs, gives and cannot tell you", 1],
      ["/cooling-options/", "Cooling options", "What to build where people are", 2],
+     ["/cooling-investment-india/", "Cooling India, read for action", "The World Bank's 2022 report on India's cooling sector: who has cooling, the national plan and eight investment opportunities", 2],
      ["/factory-heat/", "Heat inside factories", "Sources, protection and an intervention library, with garment factories as the worked example", 2],
      ["/market-heat/", "Heat in markets and street vending", "Stalls, porters, toilets and shade: a market plan by time of day, an intervention library and a worksheet", 2],
      ["/cotton-and-heat/", "Heat from field to factory", "Cotton from field to gin: who can stop work in the heat, and who pays for protection", 2],
@@ -77,6 +78,7 @@
      ["/sources/", "Sources and references", "Every source the site cites, searchable", 1],
      ["/glossary/", "Glossary", "{glossaryTerms} terms, {glossaryFilms} with a short film", 1],
      ["/approach/", "How Common Shade sees heat", "The ideas and standards behind the site", 2],
+     ["/heat-health-risks/", "How heat harms health, read for action", "The Lancet's 2021 review: the body, who carries more risk, work, sport and cities, with every reference checked", 2],
      ["/a-livable-future/", "A Livable Future, read for action", "The World Bank's 2026 report on heat and jobs in South Asia's cities: findings, its interventions and where to start", 2],
      ["/briefs/heat-mothers-children-minds/", "Heat and the health of mothers, children and minds", "An evidence brief: known, inferred, uncertain, and five open questions", 2],
      ["/print/", "Printable one-pagers", "Briefs for officials, partners and funders", 2],
@@ -91,6 +93,6 @@
  "names": {
   "/resources/": "Resources", "/resources/heat-action-plans/": "Heat action plans", "/resources/heat-action-plans/india/": "India",
   "/heat-economy/businesses/": "Businesses", "/heat-economy/money/": "Funders and funding", "/opportunities/": "Heat Opportunities", "/living-knowledge/": "Living Knowledge", "/heat-economy/opportunities/": "Ideas", "/heat-economy/conditions/": "Questions to ask", "/heat-economy/flows/": "Follow the money",
-  "/heat-assembly/": "The Heat Assembly", "/el-nino/": "El Niño and heat in Asia", "/understand/": "Understand heat", "/act/": "Act", "/fund/": "Fund and build", "/evidence/": "News and evidence", "/paths/": "Paths by role", "/corrections/": "Corrections", "/evidence-map/": "Evidence map", "/who-holds-it/": "Who holds it up", "/build/": "Build protection", "/heat-tools/": "Heat Tool Finder", "/a-livable-future/": "A Livable Future, read for action", "/heat-risk-assessment/": "Assessing a city's heat risk", "/atlas/": "Atlas", "/live-through-a-heatwave/": "Live through a heatwave", "/intersections/": "Intersections", "/shared-heat/": "Who shares the heat", "/factory-heat/": "Heat inside factories", "/cotton-and-heat/": "Heat from field to factory", "/factory-heat/worksheet/": "Factory heat worksheet", "/paying-when-heat-strikes/": "Paying when heat strikes"
+  "/heat-assembly/": "The Heat Assembly", "/el-nino/": "El Niño and heat in Asia", "/understand/": "Understand heat", "/act/": "Act", "/fund/": "Fund and build", "/evidence/": "News and evidence", "/paths/": "Paths by role", "/corrections/": "Corrections", "/evidence-map/": "Evidence map", "/who-holds-it/": "Who holds it up", "/build/": "Build protection", "/heat-tools/": "Heat Tool Finder", "/a-livable-future/": "A Livable Future, read for action", "/heat-risk-assessment/": "Assessing a city's heat risk", "/heat-health-risks/": "How heat harms health, read for action", "/cooling-investment-india/": "Cooling India, read for action", "/atlas/": "Atlas", "/live-through-a-heatwave/": "Live through a heatwave", "/intersections/": "Intersections", "/shared-heat/": "Who shares the heat", "/factory-heat/": "Heat inside factories", "/cotton-and-heat/": "Heat from field to factory", "/factory-heat/worksheet/": "Factory heat worksheet", "/paying-when-heat-strikes/": "Paying when heat strikes"
  }
 }

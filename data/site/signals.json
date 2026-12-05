@@ -992,6 +992,24 @@
    "review": {"reviewed":"2026-11-16","due":"2027-05-16"}
   },
   {
+   "id": "sig-gfdrr-annual-report-2025",
+   "group": "year",
+   "kind": "finding",
+   "date": "2026",
+   "title": "GFDRR moves into the World Bank's infrastructure work and scales up support on extreme heat",
+   "summary": "The GFDRR Annual Report 2025 says the facility moved into the World Bank's Infrastructure Vertical in 2025 and is scaling up support for extreme heat resilience, from heatwave alerting to urban cooling. It describes community heat mapping in Surat, an urban heat risk study with the Bangkok Metropolitan Administration, and new work on heat in schools and on transport.",
+   "who": "World Bank (Global Facility for Disaster Reduction and Recovery)",
+   "places": ["india","thailand"],
+   "levers": ["hap","coolbydesign"],
+   "next": "A report on the facility's own work, not a commitment: watch whether the Bangkok roadmap and the schools method reach budgets and buildings.",
+   "sources": [
+    {"id":"hr-gfdrr","type":"original","label":"World Bank, 2026: GFDRR Annual Report 2025: Bringing Resilience to Scale (PDF)","url":"https://documents1.worldbank.org/curated/en/099926202112641624/pdf/IDU-65ff2bac-3dd7-46c6-9b15-9c295206a4db.pdf"}
+   ],
+   "where": "Surat, India; Bangkok, Thailand; global",
+   "relevance": {"basis":"explicit"},
+   "review": {"reviewed":"2026-12-05","due":"2027-06-05"}
+  },
+  {
    "id": "sig-world-bank-livable-future-2026",
    "group": "year",
    "kind": "finding",
