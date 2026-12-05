@@ -5,7 +5,7 @@ updated: 2026-12-05
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 132 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 133 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-132 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 12 connections documented and 19 questions opened. Beneath them, 1,128 works the commons draws on carry a publication date, and 808 are still being dated.
+133 changes recorded since 23 October 2026: 5 corrections or revised interpretations, 13 connections documented and 19 questions opened. Beneath them, 1,128 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -155,6 +155,35 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Two%20World%20Bank%20reports%20on%20urban%20heat%20in%20South%20Asia%2C%20read%20for%20the%20people%20who%20act%20on%20them&ref=g-wb-heat-1#way-share)
+
+Connection documented · Institutions and plans
+
+### Four readings of major reports on heat, health, cooling, economic risk and regional resilience
+
+Added 5 December 2026 · Reports read and their references checked 5 December 2026
+
+Why it matters our readingHealth workers, city officials, ministries and funders can see what each report finds and what each figure is not, with every reference the reports print listed beside its own source check, and a link to where Common Shade already covers each action.
+
+- South and Southeast Asia
+- India
+
+ReviewEach report and every reference it prints was staged and checked; a line shows only when every term it rests on was found, and lines whose source could not be read stay held back. 262 checked · 110 confirmed · 61 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** How can long reports on heat be read for the people who act on them, without repeating more than their sources confirm?
+- **The search.** 262 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 110 confirmed, and 61 could not be (10 blocked automated reading, 20 did not respond, 31 did not show the expected text).
+
+- **What is still open.** Two IMF working papers and a 2021 security assessment could not be read from the checker, so the lines resting on them stay held back.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-heat-reports//link-check.json)
+
+[Read the regional report](https://beattheheat.asia/rising-heat-rising-risk/)
+[How heat harms health, read for action](https://beattheheat.asia/heat-health-risks/)[Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/)[Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Four%20readings%20of%20major%20reports%20on%20heat%2C%20health%2C%20cooling%2C%20economic%20risk%20and%20regional%20resilience&ref=g-heat-reports-1#way-share)
 
 Question advanced · Evidence
 

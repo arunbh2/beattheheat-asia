@@ -1681,9 +1681,9 @@ What to watchA report on the facility's own work, not a commitment: watch whethe
 
 Sources and review
 
-- [World Bank, 2026: GFDRR Annual Report 2025: Bringing Resilience to Scale (PDF)](https://documents1.worldbank.org/curated/en/099926202112641624/pdf/IDU-65ff2bac-3dd7-46c6-9b15-9c295206a4db.pdf) Originalno check record in this repository
+- [World Bank, 2026: GFDRR Annual Report 2025: Bringing Resilience to Scale (PDF)](https://documents1.worldbank.org/curated/en/099926202112641624/pdf/IDU-65ff2bac-3dd7-46c6-9b15-9c295206a4db.pdf) Originalchecked 5 December 2026
 
-ReviewRecord last reviewed 5 December 2026. Sources last checked never. Next review due 5 June 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+ReviewRecord last reviewed 5 December 2026. Sources last checked 5 December 2026. Next review due 5 June 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Explore on Common Shade[India](https://beattheheat.asia/countries/india/)[Thailand](https://beattheheat.asia/countries/thailand/)[Heat action plans](https://beattheheat.asia/actions/#hap)[Cool by design](https://beattheheat.asia/actions/#coolbydesign)
 
