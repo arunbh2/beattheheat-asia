@@ -952,6 +952,32 @@
      "UNEP"
     ]
    ]
+  },
+  {
+   "id": "org-apcrda",
+   "name": "Amaravati Capital Region Development Authority (APCRDA)",
+   "aliases": [
+    "APCRDA"
+   ],
+   "type": "public-funder",
+   "website": "https://crda.ap.gov.in/",
+   "remit": {
+    "text": "Issues procurement notices for Amaravati, Andhra Pradesh, including district cooling under public-private partnership.",
+    "src": "apcrda-dcs-seed-road",
+    "term": "Public Private Partnership"
+   },
+   "instruments": [
+    "contract"
+   ],
+   "access": [
+    "procurement"
+   ],
+   "core": [
+    [
+     "apcrda-dcs-seed-road",
+     "Public Private Partnership"
+    ]
+   ]
   }
  ]
 }
