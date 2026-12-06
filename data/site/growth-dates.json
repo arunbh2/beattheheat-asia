@@ -5470,9 +5470,9 @@
    "label": "India Energy & Climate Center, UC Berkeley, 2026: Beating the Heat: How Air Conditioner Efficiency Standards Help India Avert Power Shortages and Cut Consumer Bills",
    "root": "evidence",
    "org": false,
-   "date": "2026",
-   "precision": "year",
-   "how": "label"
+   "date": "2026-05-23",
+   "precision": "day",
+   "how": "meta"
   },
   {
    "url": "https://ieefa.org/sites/default/files/2025-07/Meeting%20India%E2%80%99s%20Peak%20Power%20Demand%20with%20Clean%20Energy_0.pdf",
@@ -6027,7 +6027,7 @@
    "org": false,
    "date": "2022",
    "precision": "year",
-   "how": "label"
+   "how": "meta"
   },
   {
    "url": "https://kathmandupost.com/money/2026/07/30/extreme-heat-threatens-nepal-s-economy-as-warming-accelerates",
@@ -11397,7 +11397,10 @@
    "url": "https://www.cimmyt.org/blogs/wheat-versus-heat/",
    "label": "Wheat Versus Heat",
    "root": "evidence",
-   "org": false
+   "org": false,
+   "date": "2022-05-20",
+   "precision": "day",
+   "how": "meta"
   },
   {
    "url": "https://www.cimmyt.org/projects/heat-stress-tolerant-maize-for-asia/",
@@ -11428,9 +11431,9 @@
    "label": "CLASP, 2025: India Raises AC Efficiency Amid Growing Demand",
    "root": "practical",
    "org": false,
-   "date": "2025",
-   "precision": "year",
-   "how": "label"
+   "date": "2025-11-13",
+   "precision": "day",
+   "how": "meta"
   },
   {
    "url": "https://www.clasp.ngo/about/insights/making-efficient-affordable-fans-the-standard-in-india/",
@@ -12450,7 +12453,7 @@
    "org": false,
    "date": "2024",
    "precision": "year",
-   "how": "label"
+   "how": "meta"
   },
   {
    "url": "https://www.frontiersin.org/journals/human-dynamics/articles/10.3389/fhumd.2023.1237515/full",
@@ -13534,9 +13537,9 @@
    "label": "International Institute for Environment and Development, 2026: Too Hot to Work, Too Poor to Rest: Extreme Heat Costing Indian Workers Billions in Lost Wages",
    "root": "evidence",
    "org": false,
-   "date": "2026",
-   "precision": "year",
-   "how": "label"
+   "date": "2026-07-20",
+   "precision": "day",
+   "how": "meta"
   },
   {
    "url": "https://www.iied.org/node/83215",

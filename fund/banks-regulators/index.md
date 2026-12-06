@@ -99,7 +99,7 @@ The other lenses on money: [Public finance and procurement](https://beattheheat.
 
 ## The documents, checked one by one
 
-Every document behind this page, with its kind. A document is linked once it opened and its own words were found there. 19 of 26 are checked so far; the list is also [open data](https://beattheheat.asia/data/static/finance-and-banking-sources.json).
+Every document behind this page, with its kind. A document is linked once it opened and its own words were found there. 20 of 26 are checked so far; the list is also [open data](https://beattheheat.asia/data/static/finance-and-banking-sources.json).
 
 - [Circular Letter No. 2015-53: Parametric MicroAgri Insurance Rules](https://www.insurance.gov.ph/wp-content/uploads/2022/11/CL2015_53.pdf) Insurance Commission (Republic of the Philippines) · 2015 · Official · Opened and checked
 - Sustainable Finance Policy for Banks and Financial Institutions (SFD Circular No. 03, Oct 2023) Bangladesh Bank (Sustainable Finance Department) · 2023 · Official · Not yet confirmed: could not be checked automatically
@@ -121,7 +121,7 @@ Every document behind this page, with its kind. A document is linked once it ope
 - [Micro Matters — Macro View FY2024-25](https://mfinindia.org/assets/upload_image/publications/Studies/MFIN%20Micro%20Matter%20-%20Macro%20View%202024-25.pdf) Microfinance Institutions Network (MFIN) · 2025 · Independent · Opened and checked
 - [Master Directions — Priority Sector Lending (PSL) – Targets and Classification Directions, 2025 (updated Sep 2026)](https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12799) Reserve Bank of India (RBI) · 2025 · Official · Opened and checked
 - [Commercial Banks — Climate Finance and Management of Climate Change Risks Directions, 2025 (updated Oct 2026)](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13138) Reserve Bank of India (RBI) · 2025 · Official · Opened and checked
-- FSD Circular No. 01 of 2025: Binding Climate Stress Testing Guidelines State Bank of Pakistan (SBP) · 2025 · Official · Not yet confirmed: could not be checked automatically
+- [FSD Circular No. 01 of 2025: Binding Climate Stress Testing Guidelines](https://www.sbp.org.pk/circulars/fsd-circular-no-01-of-2025) State Bank of Pakistan (SBP) · 2025 · Official · Opened and checked
 - [SEWA's Journey Towards Climate Resilience (2025-26 Multi-Peril Parametric Review)](https://www.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final_1.pdf) International Labour Organization (ILO) & SEWA · 2026 · Multilateral or industry · Opened and checked
 - [Mahila Housing Trust — The Earthshot Prize 2026 Finalist Profile](https://earthshotprize.org/winners-finalists/mahila-housing-trust/) Mahila Housing Trust (MHT) / The Earthshot Prize · 2026 · Independent · Opened and checked
 - [Guidelines on Environmental Risk Management — Transition Planning (Banks, Insurers & Asset Managers)](https://www.mas.gov.sg/news/media-releases/2026/guidelines-on-transition-planning) Monetary Authority of Singapore (MAS) · 2026 · Official · Opened and checked

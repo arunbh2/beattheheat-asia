@@ -341,7 +341,6 @@ https://icp.adb.org/economies/results/2021ICP_Economy%20results_IND.pdf
 https://icrier.org/pdf/Policy_Brief_20.pdf
 https://icrisat.org/assets/Flyers/Thematic-Flyers/Crop-Improvement.pdf
 https://iea.blob.core.windows.net/assets/3179f7f8-01f6-4dd6-bffa-c9f7b73f1dc9/KeyQuestionsonEnergyandAI.pdf
-https://iecc.gspp.berkeley.edu/resources/reports/beating-the-heat-ac-efficiency-standards/
 https://iieta.org/node/19733
 https://iihs.co.in/publication/evaluating-indoor-thermal-resilience-of-passive-and-low-power-cooling-shelters-for-outdoor-workers-in-india/
 https://iitb.ac.in/research-highlight/choosing-wall-materials-cooler-homes-using-computational-methods
@@ -366,7 +365,6 @@ https://jamanetwork.com/journals/jama/fullarticle/2825091
 https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2836908
 https://jansahasfoundation.org/
 https://journals.sagepub.com/doi/10.1177/00219096241230486
-https://jvas.in/article/effect-of-seasonal-variation-in-temperature-humidity-index-on-milk-production-and-its-composition-in-murrah-buffaloes/
 https://ke.linkedin.com/company/inspirafarms
 https://kestrelinstruments.com/kestrel-5400-heat-stress-tracker
 https://khind.com.my/
@@ -654,9 +652,7 @@ https://www.cgap.org/research/publication/built-to-adapt-inclusive-financial-ins
 https://www.cgdev.org/blog/uk-aid-cuts-now-deeper-us-after-congress-pushes-back
 https://www.cgiar.org/news-events/news/beyond-irrigation-scaling-grid-connected-solar-power-sustainable-groundwater-use
 https://www.cgiar.org/news-events/news/seeds-of-change-farmer-responses-to-varietal-replacement-and-crop-diversification-in-odisha-india
-https://www.cimmyt.org/blogs/wheat-versus-heat/
 https://www.cityofphoenix.org/administration/departments/streets/initiatives/pavement-maintenance/cool-pavement-program.html
-https://www.clasp.ngo/about/insights/india-raises-ac-efficiency-amid-growing-demand/
 https://www.clearvisionventures.com/
 https://www.cliclavoro.gov.it/tutele-e-sostegno-al-reddito/trattamenti-di-sostegno-al-reddito/cassa-integrazione-guadagni-ordinari
 https://www.climate-x.com/
@@ -716,7 +712,6 @@ https://www.fmo.nl/
 https://www.fmo.nl/project-detail/61962
 https://www.fossilfueltreaty.org/conference
 https://www.frd.gov.mm/page-sub-categories/4
-https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2024.1440671/full
 https://www.geoboundaries.org/api.html
 https://www.giftgujarat.in/infrastructure/dcs
 https://www.giz.de/de/downloads/giz2022-en-proklima-raising-ambition-in-ndcs-through-holistic-mitigation-approaches-in-the-cooling-sector.pdf
@@ -777,7 +772,6 @@ https://www.ifc.org/en/pressroom/2019/new-ifc-study-details-environmental-econom
 https://www.ifrc.org/appeal/bangladesh-heatwave-eap-mdrbd032
 https://www.ifrc.org/appeals?disaster_type%5B0%5D=42&page=1
 https://www.ifrc.org/happening-now/emergencies/anticipatory-pillar-dref
-https://www.iied.org/extreme-heat-costing-indian-workers-billions-lost-wages
 https://www.iieta.org/download/file/fid/4326
 https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@arabstates/@ro-beirut/documents/legaldocument/wcms_794551.pdf
 https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@arabstates/@ro-beirut/documents/publication/wcms_723545.pdf
