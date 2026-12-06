@@ -9,7 +9,7 @@
    "2": "Multilateral, industry or company report: a development bank, the IMF or ILO, a rating agency, a reinsurer or a bank's own disclosure",
    "3": "Independent research: a university, a think tank, an association or the press"
   },
-  "records": 36
+  "records": 37
  },
  "sources": [
   {
@@ -466,6 +466,19 @@
    "page": "https://beattheheat.asia/fund/banks-regulators/",
    "url": "https://www.mas.gov.sg/news/media-releases/2026/guidelines-on-transition-planning",
    "check": "checked"
+  },
+  {
+   "id": "fin-2026-mongabay-banks-heat-commentary",
+   "title": "India’s banks are sitting on a heat risk they have barely begun to price",
+   "institution": "Mongabay India (commentary)",
+   "place": "IN",
+   "year": 2026,
+   "date": "2026-06-29",
+   "kind": "Independent",
+   "tier": 3,
+   "page": "https://beattheheat.asia/fund/banks-regulators/",
+   "url": "https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/",
+   "check": "not confirmed"
   },
   {
    "id": "fin-2026-ojk-cbra-crms",

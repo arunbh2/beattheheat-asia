@@ -156,12 +156,16 @@ BR.SECTIONS = [
       ["such as heat waves, typhoons, floods and bushfires", "heat waves could have wide-ranging economic effects", "bottom-up climate stress test modelling approach in 2022"], "fin-2024-uob-sustainability"),
     C("Bank Negara Malaysia's methodology suggests institutions may study the correlation between near-surface air temperature, heat waves and mortality rates.",
       ["correlation between near-surface air temperature, heat waves, and mortality rates"], "fin-2024-bnm-crst-methodology"),
+    C("A 2026 commentary in Mongabay India, whose views are its author's, reports that Union Bank of India now treats heat as one of 13 key climate hazards, and describes the draft climate risk disclosure directions as requiring banks to map and stress-test heat exposure.",
+      ["now treats heat as one of 13 key climate hazards", "Draft Climate Risk Disclosure directions compel banks to map and stress-test heat exposure"], "fin-2026-mongabay-banks-heat-commentary"),
   ] },
   { id: "microfinance", h: "Microfinance: heat in the repayment story", lede: "In India's microfinance sector, heat appears in the industry's own account of a hard year, beside other causes.", list: [
     C("The Microfinance Industry Network's 2025 review describes 2024-25 as a year of challenge, citing a combination of heatwave and other pressures, and notes the long and extreme heatwave of the year's first quarter.",
       ["A combination of heatwave", "long and extreme heatwave during the first quarter of FY 2024-25"], "fin-2025-mfin-micro-matters"),
     C("CRISIL Ratings attributes a fall in average monthly collection efficiency to about 96% in the first quarter to a blend of factors that includes elections and an intense heat wave.",
       ["elections and intense heat wave", "collection efficiency dropping to ~96%"], "fin-2024-crisil-mfi-heat"),
+    C("The same commentary reports that approximately 60% of India's ₹3.81 trillion microfinance portfolio is in agriculture and allied activities, and that the borrowers most exposed to heat stress include microfinance clients, agricultural households and gold-loan borrowers.",
+      ["Approximately 60%", "₹3.81 trillion microfinance portfolio is concentrated in agriculture and allied activities", "most exposed to heat stress include microfinance clients, agricultural households, gold-loan borrowers"], "fin-2026-mongabay-banks-heat-commentary"),
   ] },
   { id: "prices", h: "Heat, food prices and monetary policy", lede: "Central bank research now traces heat into food prices, the part of inflation that weighs most on poorer households.", list: [
     C("A one-unit increase in temperature deviation adds 2.60 to the momentum of India's vegetable prices, against 0.07 for rainfall, an RBI Bulletin study estimates.",
@@ -184,7 +188,7 @@ BR.SECTIONS = [
 ];
 BR.READING = [
   ["In the supervisory documents read here, heat is often named among physical risks, but the exercises that turn risk into numbers mostly model floods and cyclones. A hot season that cuts earnings for weeks does not look like a flood on a balance sheet.", [["/#loops", "Vicious cycles"], ["/heat-economy/where-costs-land/", "Where heat's costs land"]]],
-  ["Heat reaches lenders through borrowers' working hours, health and stock. The industry reviews read here name heat beside elections and debt stress, so its own share in missed repayments is not separated out.", [["/rest-without-losing-income/", "Rest without losing income"], ["/who-is-at-risk/", "Who is at risk"]]],
+  ["Heat reaches lenders through borrowers' working hours, health and stock. The industry reviews read here name heat beside elections and debt stress, so its own share in missed repayments is not separated out.", [["/finance/#fin-lenders", "When heat reaches lenders, a short film"], ["/rest-without-losing-income/", "Rest without losing income"], ["/who-is-at-risk/", "Who is at risk"]]],
   ["The lenders closest to people living with heat, small banks, cooperatives and microfinance institutions, sit partly outside the climate rules read here. That is where a heat shock is felt first.", [["/paying-when-heat-strikes/", "Paying when heat strikes"], ["/social-protection/", "Who could help a household through a hot season"]]],
   ["Rules for parametric insurance already exist in the region. Whether a payout reaches a worker in time, and matches the heat that stopped their work, depends on the trigger and the data behind it.", [["/paying-when-heat-strikes/insurance/", "Heat insurance and financial protection"], ["/paying-when-heat-strikes/insurance/how-it-works/", "How it works"]]],
 ];

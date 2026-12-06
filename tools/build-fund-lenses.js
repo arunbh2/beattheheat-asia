@@ -13,8 +13,10 @@ const LISTS = [["finance-and-banking-sources", "Private capital, central banks, 
 
 // every document on the owner's lists, with its kind and its check: "checked" (it opened and its own words were found)
 // or "not confirmed" (it could not be checked automatically)
+// plus the documents added after those lists (added-sources.json, each naming the list it joins)
 function documents(ROOT) {
-  return LISTS.flatMap(([f]) => { const j = JSON.parse(fs.readFileSync(path.join(ROOT, "research", "2026-12", "fund-lenses", `${f}-as-shared.json`), "utf8")); return (j.sources || j).map(s => Object.assign({ list: f }, s)); })
+  const dir = path.join(ROOT, "research", "2026-12", "fund-lenses"), added = JSON.parse(fs.readFileSync(path.join(dir, "added-sources.json"), "utf8")).sources;
+  return LISTS.flatMap(([f]) => { const j = JSON.parse(fs.readFileSync(path.join(dir, `${f}-as-shared.json`), "utf8")); return (j.sources || j).map(s => Object.assign({ list: f }, s)); }).concat(added)
     .map(s => { const sid = T.id(s.id), g = G.get(sid);
       const status = g && (G.passed(sid) || G.found(sid, (g.expect || []).slice(0, 1))) ? "checked" : "not confirmed";
       const page = s.target_page || "/fund/public-finance/";

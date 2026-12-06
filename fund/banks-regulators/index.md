@@ -75,7 +75,7 @@ Some instruments that reach people facing heat already exist. Each is described 
 Common Shade's reading, not the documents'
 
 - In the supervisory documents read here, heat is often named among physical risks, but the exercises that turn risk into numbers mostly model floods and cyclones. A hot season that cuts earnings for weeks does not look like a flood on a balance sheet. [Vicious cycles](https://beattheheat.asia/#loops) · [Where heat's costs land](https://beattheheat.asia/heat-economy/where-costs-land/)
-- Heat reaches lenders through borrowers' working hours, health and stock. The industry reviews read here name heat beside elections and debt stress, so its own share in missed repayments is not separated out. [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/) · [Who is at risk](https://beattheheat.asia/who-is-at-risk/)
+- Heat reaches lenders through borrowers' working hours, health and stock. The industry reviews read here name heat beside elections and debt stress, so its own share in missed repayments is not separated out. [When heat reaches lenders, a short film](https://beattheheat.asia/finance/#fin-lenders) · [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/) · [Who is at risk](https://beattheheat.asia/who-is-at-risk/)
 - The lenders closest to people living with heat, small banks, cooperatives and microfinance institutions, sit partly outside the climate rules read here. That is where a heat shock is felt first. [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) · [Who could help a household through a hot season](https://beattheheat.asia/social-protection/)
 - Rules for parametric insurance already exist in the region. Whether a payout reaches a worker in time, and matches the heat that stopped their work, depends on the trigger and the data behind it. [Heat insurance and financial protection](https://beattheheat.asia/paying-when-heat-strikes/insurance/) · [How it works](https://beattheheat.asia/paying-when-heat-strikes/insurance/how-it-works/)
 
@@ -99,7 +99,7 @@ The other lenses on money: [Public finance and procurement](https://beattheheat.
 
 ## The documents, checked one by one
 
-Every document behind this page, with its kind. A document is linked once it opened and its own words were found there. 19 of 25 are checked so far; the list is also [open data](https://beattheheat.asia/data/static/finance-and-banking-sources.json).
+Every document behind this page, with its kind. A document is linked once it opened and its own words were found there. 19 of 26 are checked so far; the list is also [open data](https://beattheheat.asia/data/static/finance-and-banking-sources.json).
 
 - [Circular Letter No. 2015-53: Parametric MicroAgri Insurance Rules](https://www.insurance.gov.ph/wp-content/uploads/2022/11/CL2015_53.pdf) Insurance Commission (Republic of the Philippines) · 2015 · Official · Opened and checked
 - Sustainable Finance Policy for Banks and Financial Institutions (SFD Circular No. 03, Oct 2023) Bangladesh Bank (Sustainable Finance Department) · 2023 · Official · Not yet confirmed: could not be checked automatically
@@ -125,6 +125,7 @@ Every document behind this page, with its kind. A document is linked once it ope
 - [SEWA's Journey Towards Climate Resilience (2025-26 Multi-Peril Parametric Review)](https://www.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final_1.pdf) International Labour Organization (ILO) & SEWA · 2026 · Multilateral or industry · Opened and checked
 - [Mahila Housing Trust — The Earthshot Prize 2026 Finalist Profile](https://earthshotprize.org/winners-finalists/mahila-housing-trust/) Mahila Housing Trust (MHT) / The Earthshot Prize · 2026 · Independent · Opened and checked
 - [Guidelines on Environmental Risk Management — Transition Planning (Banks, Insurers & Asset Managers)](https://www.mas.gov.sg/news/media-releases/2026/guidelines-on-transition-planning) Monetary Authority of Singapore (MAS) · 2026 · Official · Opened and checked
+- India’s banks are sitting on a heat risk they have barely begun to price Mongabay India (commentary) · 2026 · Independent · Not yet confirmed: could not be checked automatically
 - [Climate Risk and Banking Resilience Assessment (CBRA 2026) & CRMS Banking Guideline 2026](https://ojk.go.id/en/Publikasi/Roadmap-dan-Pedoman/Perbankan/Pages/Climate-Risk-and-Banking-Resilience-Assessment-2026.aspx) Otoritas Jasa Keuangan (OJK, Indonesia) · 2026 · Official · Opened and checked
 
 ---

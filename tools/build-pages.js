@@ -11,7 +11,7 @@ const PATHS = NAV.PATHS;
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const V = (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [, "1"])[1];
 const ctx = {}; vm.createContext(ctx);
-vm.runInContext(fs.readFileSync(path.join(ROOT, "data.js"), "utf8") + ";this.D={GLOSSARY,LOOPS,LIVE_CITIES,HEATWAVES,ORGANISATIONS,ORG_ROLES,SYSTEMS,EVIDENCE,LEVERS,PACKAGES,INSTITUTIONS,ACTION_SETTINGS,ACTION_HORIZONS,EVIDENCE_STATUS,LOOP_GROUPS,CITY_HAP,LIVE_NOTE,AT_RISK,CONSEQUENCES,LOOP_STAKES}", ctx);
+vm.runInContext(fs.readFileSync(path.join(ROOT, "data.js"), "utf8") + ";this.D={FINANCE,GLOSSARY,LOOPS,LIVE_CITIES,HEATWAVES,ORGANISATIONS,ORG_ROLES,SYSTEMS,EVIDENCE,LEVERS,PACKAGES,INSTITUTIONS,ACTION_SETTINGS,ACTION_HORIZONS,EVIDENCE_STATUS,LOOP_GROUPS,CITY_HAP,LIVE_NOTE,AT_RISK,CONSEQUENCES,LOOP_STAKES}", ctx);
 const D = Object.assign(ctx.D, require("./data-blocks.js")());   // plus build-only blocks (not in data.js)
 // published knowledge-base records (data/kb), so each month's verified research reaches the pages that draw it
 const KB_DIR = path.join(ROOT, "data", "kb");
@@ -747,6 +747,9 @@ function searchIndex() {
       "fund/private-capital": "private capital investors investment private equity venture capital REIT CaaS cooling as a service district cooling cold chain cat bonds catastrophe bonds reinsurance blended finance guarantees" };
     FL.PAGES.forEach(p => add(`/${p.slug}/`, p.title, p.desc, "Pages", 3.5, KW[p.slug]));
     add("/understand/#lenses", FL.LENSES.h, FL.LENSES.lede, "Pages", 3, "institutional lenses system lenses power defence treasury banks investors fund cooling food"); }
+  // "When heat reaches lenders" on /finance/, found by the words of its own citation (FINANCE.lenders.source), so its author and outlet lead there
+  if (D.FINANCE && D.FINANCE.lenders) { const L = D.FINANCE.lenders;
+    add("/finance/#fin-lenders", L.title, L.intro, "Pages", 3, `lenders banks microfinance loan repayments collections heat risk ${L.source.label.replace(/,\s*/g, " ")}`); }
   // the two system lenses in Understand (tools/system-lenses-text.js)
   { const SL = require("./system-lenses-text.js"), KW = {
       "understand/cooling-trap": "cooling trap air conditioner AC BLDC ceiling fans ISEER MEPS CSPF star rating Kigali refrigerants HFC R-290 R-32 cool roof passive cooling district cooling peak demand grid technicians servicing EESL",

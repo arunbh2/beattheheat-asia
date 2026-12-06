@@ -86,5 +86,19 @@ const own = T.PAGES.flatMap(p => [p.title, p.lede, p.desc, p.TABLE.h, p.TABLE.le
 ok(!/—|\bshould\b|\bmust\b/i.test(own), "no em dashes, should or must in the pages' own words", TXT);
 ok(!/\b(best|worst(?!-case)|strongest|weakest|frontrunners?|leading|lagging|largest|best-in-class|top \d+|highest-leverage)\b/i.test(own), "no ranking words", TXT);
 
+// documents added after the owner's two lists (research/2026-12/fund-lenses/added-sources.json) reach their page, the open data and the batch
+{ const added = JSON.parse(fs.readFileSync(path.join(ROOT, "research", "2026-12", "fund-lenses", "added-sources.json"), "utf8")).sources;
+  const staged = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "inbox", "2026-12-fund-lenses", "sources.json"), "utf8"));
+  for (const d of added) {
+    const page = fs.readFileSync(path.join(ROOT, d.target_page.replace(/^\//, ""), "index.html"), "utf8");
+    const open = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "static", `${d.list}.json`), "utf8")).sources;
+    ok(page.includes(d.title.replace(/&/g, "&amp;")), `added document listed on ${d.target_page}: ${d.id}`, "tools/build-fund-lenses.js documents() reads added-sources.json");
+    ok(open.some(r => r.id === d.id), `added document in data/static/${d.list}.json: ${d.id}`);
+    ok(staged.some(r => r.id === d.id), `added document staged for the source check: ${d.id}`, "run node research/2026-12/fund-lenses/stage.js");
+  } }
+// the lenders section on /finance/ is found by its own citation (searchIndex() in tools/build-pages.js)
+{ const idx = JSON.parse(fs.readFileSync(path.join(ROOT, "search-index.json"), "utf8")), e = idx.find(x => x.u === "/finance/#fin-lenders");
+  ok(e && /Mongabay/.test(e.k), "search finds 'When heat reaches lenders' by its citation", "add FINANCE to D in tools/build-pages.js"); }
+
 console.log(fails ? `\n${fails} failed` : "\nfund lenses: all checks passed");
 process.exit(fails ? 1 : 0);
