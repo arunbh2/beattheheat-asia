@@ -1,6 +1,6 @@
 # Akola, Nanded and Jalgaon, with El Niño preparation, and a heat news section on every city page
 
-**Implementation brief, written for the agent that will carry it out. Status: drafted on 6 December 2026, waiting for the owner's go-ahead. Nothing in it is built yet.**
+**Implementation brief, written for the agent that will carry it out. Status: approved by the owner on 6 December 2026 (decisions in section 7); in progress.**
 
 ---
 
@@ -97,9 +97,12 @@ Words for this section live in a new `tools/el-nino-city-text.js` (shared with l
 5. The city news fetcher, a probe workflow for regional feeds, then the section on all 25 city pages.
 6. Checks, docs (a CLAUDE.md section), growth entry, share records, one pull request per phase.
 
-## 7. Stop and ask the owner
-- Adding the three to Heat futures or the wet-bulb wall.
+## 7. Decided by the owner (6 December 2026)
+- Akola, Nanded and Jalgaon join Heat futures and the wet-bulb wall, and so do the other cities not yet in either: every covered city joins both.
+- A city whose checked record is thin is published thin, saying plainly what was not found.
+- City headlines load from raw.githubusercontent.com rather than the site itself; /privacy/ says so in the same pull request.
+- The three briefs run as three separate pieces of work, cities first, so the open data panels and decision tools are built from the start against places with thin evidence.
+
+## 8. Still stop and ask the owner
 - Any regional feed whose terms of use are unclear, and any feed that needs a key or an account.
-- Showing headlines served from raw.githubusercontent.com rather than the site's own origin (a privacy page change).
-- A city whose checked record is so thin that a page would mostly say "Not found yet": publish as a thin page, or hold it.
 - Machine translation of headlines (not planned).
