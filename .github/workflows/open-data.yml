@@ -1,5 +1,5 @@
 # Refreshes the keyless open-data feeds in data/live/ (tools/open-data/run.js): official heat warnings from the WMO register
-# every six hours, and the health, work, electricity and sunshine baselines on the first of each month. No account, key or
+# every six hours (with OpenStreetMap counts for any city not read in the last 20 days, a few at a time), and the health, work, electricity and sunshine baselines on the first of each month. No account, key or
 # package is used. A failed fetch keeps the last good copy, marked stale. /sources/open-data/ reads the warnings file in the
 # browser, so a new warning shows without a rebuild; the tables and country blocks pick up the monthly figures at the next build.
 name: Open data feeds
@@ -33,7 +33,7 @@ jobs:
           SCHEDULE: ${{ github.event.schedule }}
         run: |
           if [ -n "$FEEDS_IN" ]; then node tools/open-data/run.js $FEEDS_IN
-          elif [ "$SCHEDULE" = "41 */6 * * *" ]; then node tools/open-data/run.js wmo-warnings
+          elif [ "$SCHEDULE" = "41 */6 * * *" ]; then node tools/open-data/run.js wmo-warnings osm-places
           else node tools/open-data/run.js; fi
       - name: Commit the feeds if they changed
         run: |
