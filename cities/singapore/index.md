@@ -223,7 +223,7 @@ Developments in Singapore tracked on Signals, newest first, with the furthest st
 - [Singapore's buildings and the energy efficiency target](https://beattheheat.asia/signals/#sig-singapore-bca-efficiency-2026) Finding · latest development 2026
 - [Singapore extends most climate reporting timelines](https://beattheheat.asia/signals/#sig-singapore-climate-reporting-timelines-2025) Adopted, original checked · latest development August 2025
 
-[On Signals, with the evidence](https://beattheheat.asia/signals/?place=singapore) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[All 5 for Singapore on Signals](https://beattheheat.asia/signals/?place=singapore) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ---
 Human edition: https://beattheheat.asia/cities/singapore/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

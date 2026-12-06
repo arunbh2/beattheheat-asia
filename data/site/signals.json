@@ -1982,6 +1982,45 @@
    "history": [
     {"date":"2026","stage":"announced","note":"Named in the Special Representative's terms of reference"}
    ]
+  },
+  {
+   "group": "year",
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"},
+   "id": "sig-singapore-platform-workers-act-2025",
+   "kind": "guidance",
+   "date": "2025",
+   "title": "Singapore's Platform Workers Act brings work injury compensation to platform workers",
+   "summary": "Singapore's Ministry of Manpower sets out what the Platform Workers Act covers, including work injury compensation for platform workers, many of whom ride and deliver outdoors in the heat.",
+   "who": "Ministry of Manpower, Singapore",
+   "places": ["singapore"],
+   "levers": ["heatrules"],
+   "topics": ["labour"],
+   "where": "Singapore",
+   "next": "Guidance on the Act: watch whether heat-related illness at work is reported and compensated under it.",
+   "relevance": {"basis":"interpreted","note":"Work injury compensation can cover heat-related illness at work; the checked terms do not name heat."},
+   "read": "/act/workplace-heat-law/#beyond",
+   "sources": [
+    {"id":"src","type":"original","label":"Ministry of Manpower, Singapore, Platform Workers Act: what it covers","url":"https://www.mom.gov.sg/employment-practices/platform-workers-act/what-it-covers"}
+   ]
+  },
+  {
+   "group": "year",
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"},
+   "id": "sig-bangladesh-climate-budget-2025",
+   "kind": "finding",
+   "date": "2025",
+   "title": "Bangladesh's climate budget report names heat-related diseases",
+   "summary": "Bangladesh's climate budget report for 2025-26 records BDT 41,208.97 crore designated specifically for climate-related initiatives, and names extreme heat and cold-related diseases among the risks. A climate tag on the budget is not money for heat alone.",
+   "who": "Finance Division, Ministry of Finance, Bangladesh",
+   "places": ["bangladesh"],
+   "levers": ["heatcash"],
+   "where": "Bangladesh",
+   "next": "A finding, not a commitment: watch whether spending on heat is reported as spent, and on what.",
+   "relevance": {"basis":"explicit"},
+   "read": "/fund/public-finance/",
+   "sources": [
+    {"id":"src","type":"original","label":"Finance Division, Ministry of Finance, Bangladesh, Climate Financing for Sustainable Development: Budget Report 2025-26 (8th Edition)","url":"https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/4/c8f5d5d0-3c86-4325-9a90-90821aef088d.pdf"}
+   ]
   }
  ]
 }

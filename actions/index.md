@@ -322,7 +322,7 @@ Illustrative drawing of the watch-out above: an outdoor cleaner sweeping in the 
 
 [See it on the map](https://beattheheat.asia/#break-heatrules) · [Who works on this](https://beattheheat.asia/heat-network/?action=heatrules)
 
-Moving now [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026) (Adopted, original checked, 1 December 2026); [The Philippines issues guidelines on heat stress at work and on compensation for heat illness](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) (Adopted, reported, 27 October 2026) · [All 12 on Signals](https://beattheheat.asia/signals/?lever=heatrules)
+Moving now [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026) (Adopted, original checked, 1 December 2026); [The Philippines issues guidelines on heat stress at work and on compensation for heat illness](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) (Adopted, reported, 27 October 2026) · [All 13 on Signals](https://beattheheat.asia/signals/?lever=heatrules)
 
 ## Income protection in heatwaves
 
@@ -352,7 +352,7 @@ Sources: [CGAP, 2026: Confronting the climate and health nexus: lessons from SEW
 
 [See it on the map](https://beattheheat.asia/#break-heatcash) · [Who works on this](https://beattheheat.asia/heat-network/?action=heatcash)
 
-Moving now [The Philippines issues guidelines on heat stress at work and on compensation for heat illness](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) (Adopted, reported, 27 October 2026); [India lists heatwaves among notified disasters](https://beattheheat.asia/signals/#sig-india-heatwave-notified-disaster-2026) (Adopted, original checked, 4 August 2026) · [All 5 on Signals](https://beattheheat.asia/signals/?lever=heatcash)
+Moving now [The Philippines issues guidelines on heat stress at work and on compensation for heat illness](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) (Adopted, reported, 27 October 2026); [India lists heatwaves among notified disasters](https://beattheheat.asia/signals/#sig-india-heatwave-notified-disaster-2026) (Adopted, original checked, 4 August 2026) · [All 6 on Signals](https://beattheheat.asia/signals/?lever=heatcash)
 
 ## Social protection floors
 

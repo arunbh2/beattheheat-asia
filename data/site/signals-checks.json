@@ -515,6 +515,22 @@
     "status": "OK"
    }
   ],
+  "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/4/c8f5d5d0-3c86-4325-9a90-90821aef088d.pdf": [
+   {
+    "kind": "content",
+    "batch": "2026-12-fund-lenses",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "BDT 41,208.97 crore (BDT 412.09 billion) is designated specifically for climate-related initiatives": true,
+     "extreme heat and cold-related diseases": true
+    },
+    "passages": {
+     "BDT 41,208.97 crore (BDT 412.09 billion) is designated specifically for climate-related initiatives": "Chapter III highlights that a total of BDT 4,09,299.69 crore (BDT 4,093.00 billion) has been allocated to climate-relevant 25 Ministries and Divisions in FY 2025-26, of which BDT 41,208.97 crore (BDT 412.09 billion) is designated specifically for climate-related initiatives.",
+     "extreme heat and cold-related diseases": "The direct impact will be an increased incidence of water and vector-borne diseases, extreme heat and cold-related diseases, and malnutrition.5 Indirect climate change impacts will be visible in the increase of seasonal distribution of some allergic dis…"
+    }
+   }
+  ],
   "https://ojk.go.id/en/Publikasi/Roadmap-dan-Pedoman/Perbankan/Pages/Climate-Risk-and-Banking-Resilience-Assessment-2026.aspx": [
    {
     "kind": "content",
@@ -1597,6 +1613,25 @@
      "20 million": "…addressing both extreme heat and sustainable cooling through the Global Heat Resilience and Sustainable Cooling Roadmap Over US$ 20 million in new support announced to accelerate sustainable cooling, strengthen heat resilience and implement the Global Cooling Pledge.",
      "Cool Coalition": "This includes working with UNEP Cool Coalition and over 200 international partners to help shape the Global Heat Resilience & Sustainable Cooling Roadmap.\" At the ministerial,…",
      "Global Cooling Pledge": "…dmap Over US$ 20 million in new support announced to accelerate sustainable cooling, strengthen heat resilience and implement the Global Cooling Pledge."
+    }
+   }
+  ],
+  "https://www.mom.gov.sg/employment-practices/platform-workers-act/what-it-covers": [
+   {
+    "kind": "content",
+    "batch": "2026-12-esg-workplace",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "work injury compensation": true,
+     "platform workers": true,
+     "Work Injury Compensation": true,
+     "delivery": false
+    },
+    "passages": {
+     "work injury compensation": "From 1 January 2025, there are new protections for platform workers covering work injury compensation, CPF contributions, and representation rights.",
+     "platform workers": "Platform Workers Act: what it covers You are using a version of browser which will not be supported after 27 May 2018.",
+     "Work Injury Compensation": "From 1 January 2025, there are new protections for platform workers covering work injury compensation, CPF contributions, and representation rights."
     }
    }
   ],

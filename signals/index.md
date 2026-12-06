@@ -525,7 +525,7 @@ Read by script from this record's own summary and its derived stage. Progress is
 
 Explore on Common Shade[Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)[Heat action plans](https://beattheheat.asia/actions/#hap)
 
-Showing the 8 newest of 64 records. [See all 64 records on one page](https://beattheheat.asia/signals/all/)
+Showing the 8 newest of 66 records. [See all 66 records on one page](https://beattheheat.asia/signals/all/)
 
 Older records, newest first. Each opens here with its evidence; without JavaScript, on the page of every record.
 
@@ -580,9 +580,11 @@ Older records, newest first. Each opens here with its evidence; without JavaScri
 - [Viet Nam's National Cooling Action Plan](https://beattheheat.asia/signals/all/#sig-vn-cooling-plan-2025) Commitment · latest development August 2025
 - [Delhi's rebate for efficient air conditioners and fans](https://beattheheat.asia/signals/all/#sig-delhi-ac-rebate-2025) Commitment · latest development June 2025
 - [India eases BRSR Core value-chain reporting](https://beattheheat.asia/signals/all/#sig-sebi-brsr-core-value-chain-2025) Commitment · latest development March 2025
+- [Bangladesh's climate budget report names heat-related diseases](https://beattheheat.asia/signals/all/#sig-bangladesh-climate-budget-2025) Finding · latest development 2025
 - [A district cooling roadmap for India](https://beattheheat.asia/signals/all/#sig-bee-district-cooling-roadmap-2025) Guidance · latest development 2025
 - [India's tighter air conditioner standards and the peak](https://beattheheat.asia/signals/all/#sig-clasp-india-ac-standards-2025) Finding · latest development 2025
 - [Temperature moves India's vegetable prices more than rain](https://beattheheat.asia/signals/all/#sig-rbi-vegetable-prices-2025) Finding · latest development 2025
+- [Singapore's Platform Workers Act brings work injury compensation to platform workers](https://beattheheat.asia/signals/all/#sig-singapore-platform-workers-act-2025) Guidance · latest development 2025
 - [A passive-first path for the world's cooling](https://beattheheat.asia/signals/all/#sig-unep-global-cooling-watch-2025) Finding · latest development 2025
 - [Debt, storage and wheat sold below the support price](https://beattheheat.asia/signals/all/#sig-wheat-distress-sales-2025) Finding · latest development 2025
 
@@ -592,7 +594,7 @@ Where the commitments stand
 
 ## From promise to proof, deliverable by deliverable
 
-Of 46 deliverables in 34 commitments tracked here, among 64 records in all (34 commitments, 2 gatherings, 22 findings, 6 guidances). This is a selection of developments the site has checked, not a census of the region.
+Of 46 deliverables in 34 commitments tracked here, among 66 records in all (34 commitments, 2 gatherings, 23 findings, 7 guidances). This is a selection of developments the site has checked, not a census of the region.
 
 - 12
 **Announced** Said in public. A weak signal on its own: announcements happen whether or not anything follows. 1 of these rests on secondary reports only.
@@ -615,7 +617,7 @@ Commitment Something an institution has promised or started; it climbs the ladde
 
 Records tracked here for each place, in alphabetical order, and when the weekly search of public feeds last looked for new developments. A low number describes the records kept here, not what a place is doing.
 
-- [2 Bangladesh](https://beattheheat.asia/signals/?place=bangladesh)Searched 21 November 2026
+- [3 Bangladesh](https://beattheheat.asia/signals/?place=bangladesh)Searched 21 November 2026
 - [2 Cambodia](https://beattheheat.asia/signals/?place=cambodia)Searched 21 November 2026
 - [24 India](https://beattheheat.asia/signals/?place=india)Searched 21 November 2026
 - [2 Indonesia](https://beattheheat.asia/signals/?place=indonesia)Searched 21 November 2026
@@ -625,7 +627,7 @@ Records tracked here for each place, in alphabetical order, and when the weekly 
 - [0 Nepal](https://beattheheat.asia/signals/?place=nepal)Searched 21 November 2026
 - [0 Pakistan](https://beattheheat.asia/signals/?place=pakistan)Searched 21 November 2026
 - [2 Philippines](https://beattheheat.asia/signals/?place=philippines)Searched 21 November 2026
-- [4 Singapore](https://beattheheat.asia/signals/?place=singapore)Searched 21 November 2026
+- [5 Singapore](https://beattheheat.asia/signals/?place=singapore)Searched 21 November 2026
 - [0 Sri Lanka](https://beattheheat.asia/signals/?place=sri-lanka)Searched 21 November 2026
 - [4 Thailand](https://beattheheat.asia/signals/?place=thailand)Searched 21 November 2026
 - [1 Viet Nam](https://beattheheat.asia/signals/?place=viet-nam)Searched 21 November 2026

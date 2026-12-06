@@ -114,13 +114,25 @@ add({ id: "sig-uk-climate-security-five-eyes-2026", kind: "commitment", date: "2
     milestones: [{ id: "m-announced", step: "announced", date: "2026", note: "Named in the Special Representative's terms of reference", evidence: [ev("src", "The terms of reference name the assessment and exercise.", ["Five Eyes joint threat assessment and scenario exercise", "cascading security consequences across multiple countries and regions"])] }],
     unknown: ["Whether the assessment has been carried out or published: not found in the sources checked"], next: "The assessment carried out." }] });
 
+add({ id: "sig-singapore-platform-workers-act-2025", kind: "guidance", date: "2025", title: "Singapore's Platform Workers Act brings work injury compensation to platform workers",
+  summary: "Singapore's Ministry of Manpower sets out what the Platform Workers Act covers, including work injury compensation for platform workers, many of whom ride and deliver outdoors in the heat.",
+  who: "Ministry of Manpower, Singapore", places: ["singapore"], levers: ["heatrules"], topics: ["labour"], where: "Singapore",
+  next: "Guidance on the Act: watch whether heat-related illness at work is reported and compensated under it.",
+  relevance: interp("Work injury compensation can cover heat-related illness at work; the checked terms do not name heat."), read: "/act/workplace-heat-law/#beyond",
+  sources: [src("ew-sg-pwa")], _terms: { src: ["work injury compensation", "platform workers"] } });
+add({ id: "sig-bangladesh-climate-budget-2025", kind: "finding", date: "2025", title: "Bangladesh's climate budget report names heat-related diseases",
+  summary: "Bangladesh's climate budget report for 2025-26 records BDT 41,208.97 crore designated specifically for climate-related initiatives, and names extreme heat and cold-related diseases among the risks. A climate tag on the budget is not money for heat alone.",
+  who: "Finance Division, Ministry of Finance, Bangladesh", places: ["bangladesh"], levers: ["heatcash"], where: "Bangladesh",
+  next: "A finding, not a commitment: watch whether spending on heat is reported as spent, and on what.", relevance: { basis: "explicit" }, read: "/fund/public-finance/",
+  sources: [src("pub-2025-bd-mof-climate-budget")], _terms: { src: ["BDT 41,208.97 crore (BDT 412.09 billion) is designated specifically for climate-related initiatives", "extreme heat and cold-related diseases"] } });
+
 const problems = [];
 for (const r of R) {
   const bykey = Object.fromEntries(r.sources.map(s => [s.id, s._sid]));
   const need = r._terms ? Object.entries(r._terms) : (r.deliverables || []).flatMap(d => d.milestones.flatMap(m => m.evidence.map(e => [e.source, e.terms])));
   need.forEach(([k, t]) => { if (!G.found(bykey[k], t)) problems.push(`${r.id}: terms not all found on ${bykey[k]}`); });
   delete r._terms; r.sources.forEach(s => delete s._sid);
-  if (!r.topics.length) delete r.topics;
+  if (!(r.topics || []).length) delete r.topics;
 }
 if (problems.length) { console.error("Nothing written:\n- " + problems.join("\n- ")); process.exit(1); }
 let added = 0, updated = 0;

@@ -5,7 +5,7 @@ updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
-> All 64 records on Signals, newest first, on one page.
+> All 66 records on Signals, newest first, on one page.
 
 Signals
 
@@ -2962,6 +2962,24 @@ Read by script from this record's own summary and its derived stage. Progress is
 
 Explore on Common Shade[Read beside it](https://beattheheat.asia/understand/corporate-esg/#rules)[India](https://beattheheat.asia/countries/india/)[Heat-safe work](https://beattheheat.asia/actions/#heatrules)
 
+FindingLatest development 2025
+
+### [Bangladesh's climate budget report names heat-related diseases](https://beattheheat.asia/signals/#sig-bangladesh-climate-budget-2025)
+
+Finance Division, Ministry of Finance, Bangladesh Bangladesh
+
+Bangladesh's climate budget report for 2025-26 records BDT 41,208.97 crore designated specifically for climate-related initiatives, and names extreme heat and cold-related diseases among the risks. A climate tag on the budget is not money for heat alone.
+
+What to watchA finding, not a commitment: watch whether spending on heat is reported as spent, and on what.
+
+Sources and review
+
+- [Finance Division, Ministry of Finance, Bangladesh, Climate Financing for Sustainable Development: Budget Report 2025-26 (8th Edition)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/4/c8f5d5d0-3c86-4325-9a90-90821aef088d.pdf) Originalchecked 6 December 2026
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Explore on Common Shade[Read beside it](https://beattheheat.asia/fund/public-finance/)[Bangladesh](https://beattheheat.asia/countries/bangladesh/)[Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash)
+
 GuidanceLatest development 2025
 
 ### [A district cooling roadmap for India](https://beattheheat.asia/signals/#sig-bee-district-cooling-roadmap-2025)
@@ -3015,6 +3033,26 @@ Sources and review
 ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Explore on Common Shade[Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/#prices)[India](https://beattheheat.asia/countries/india/)[Social protection floors](https://beattheheat.asia/actions/#socialprotection)[Shared cold rooms and storage at the farm gate](https://beattheheat.asia/actions/#farmgatecold)
+
+GuidanceLatest development 2025
+
+### [Singapore's Platform Workers Act brings work injury compensation to platform workers](https://beattheheat.asia/signals/#sig-singapore-platform-workers-act-2025)
+
+Ministry of Manpower, Singapore Singapore
+
+Singapore's Ministry of Manpower sets out what the Platform Workers Act covers, including work injury compensation for platform workers, many of whom ride and deliver outdoors in the heat.
+
+Heat link: Common Shade's reading Work injury compensation can cover heat-related illness at work; the checked terms do not name heat.
+
+What to watchGuidance on the Act: watch whether heat-related illness at work is reported and compensated under it.
+
+Sources and review
+
+- [Ministry of Manpower, Singapore, Platform Workers Act: what it covers](https://www.mom.gov.sg/employment-practices/platform-workers-act/what-it-covers) Originalopened 6 December 2026; not every expected term was found
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Explore on Common Shade[Read beside it](https://beattheheat.asia/act/workplace-heat-law/#beyond)[Heat-safe work](https://beattheheat.asia/actions/#heatrules)
 
 FindingLatest development 2025
 
