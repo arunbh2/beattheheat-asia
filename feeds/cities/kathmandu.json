@@ -1,0 +1,16 @@
+{
+ "id": "kathmandu",
+ "name": "Kathmandu",
+ "country": "Nepal",
+ "names": [
+  "Kathmandu",
+  "काठमाडौं"
+ ],
+ "keepDays": 14,
+ "updated": "2026-12-06T11:10:11.745Z",
+ "sources": {
+  "feed": "Common Shade's heat news feed and archive, matched by city name",
+  "gdelt": "The GDELT Project's DOC 2.0 API, asked about a group of cities in turn"
+ },
+ "items": []
+}

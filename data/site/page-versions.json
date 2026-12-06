@@ -13648,7 +13648,7 @@
   "changed": "2026-12-06"
  },
  "/cities/ahmedabad/": {
-  "hash": "1ce1ed2c71e448ff",
+  "hash": "663048ceea8b95a8",
   "changed": "2026-12-06"
  },
  "/cities/ahmedabad/who-is-doing-what/": {
@@ -13656,15 +13656,15 @@
   "changed": "2026-11-28"
  },
  "/cities/akola/": {
-  "hash": "40d34a70394e95a2",
-  "changed": "2026-10-01"
+  "hash": "39d09169f897dc5b",
+  "changed": "2026-12-06"
  },
  "/cities/bangkok/": {
-  "hash": "6aefa2566b2fb0f7",
+  "hash": "80fb2fcc382b3cc3",
   "changed": "2026-12-06"
  },
  "/cities/bengaluru/": {
-  "hash": "0aa4f10ff808a864",
+  "hash": "776c74c9dd25881d",
   "changed": "2026-12-06"
  },
  "/cities/bengaluru/who-is-doing-what/": {
@@ -13672,7 +13672,7 @@
   "changed": "2026-11-30"
  },
  "/cities/bhubaneswar/": {
-  "hash": "845fe457fa943702",
+  "hash": "f4d4377f00dba4c0",
   "changed": "2026-12-06"
  },
  "/cities/bhubaneswar/who-is-doing-what/": {
@@ -13680,11 +13680,11 @@
   "changed": "2026-11-28"
  },
  "/cities/chattogram/": {
-  "hash": "25794c7d5f17de08",
+  "hash": "6f466f519ebc7fc0",
   "changed": "2026-12-06"
  },
  "/cities/chennai/": {
-  "hash": "66ade3d5dfcfa313",
+  "hash": "d3d04c6591e5d804",
   "changed": "2026-12-06"
  },
  "/cities/chennai/who-is-doing-what/": {
@@ -13692,15 +13692,15 @@
   "changed": "2026-11-28"
  },
  "/cities/chiangmai/": {
-  "hash": "bb2d65dbf68fa6cb",
+  "hash": "e48cfc20037ae17e",
   "changed": "2026-12-06"
  },
  "/cities/colombo/": {
-  "hash": "06309350a1bd2ed3",
+  "hash": "6c57287444e84fa8",
   "changed": "2026-12-06"
  },
  "/cities/delhi/": {
-  "hash": "7c34a1da0981be7f",
+  "hash": "d1525e5811f2c39e",
   "changed": "2026-12-06"
  },
  "/cities/delhi/who-is-doing-what/": {
@@ -13708,7 +13708,7 @@
   "changed": "2026-11-28"
  },
  "/cities/dhaka/": {
-  "hash": "2197d1fc24048a6f",
+  "hash": "b139c6ecd4d6c30d",
   "changed": "2026-12-06"
  },
  "/cities/dhaka/who-is-doing-what/": {
@@ -13716,15 +13716,15 @@
   "changed": "2026-11-28"
  },
  "/cities/hanoi/": {
-  "hash": "af749a33b51aba15",
+  "hash": "cb85d18b599e617d",
   "changed": "2026-12-06"
  },
  "/cities/hochiminh/": {
-  "hash": "fdf5d182ce125b43",
+  "hash": "bfbfa67a2d3b4696",
   "changed": "2026-12-06"
  },
  "/cities/hyderabad/": {
-  "hash": "51d883a739dc4aff",
+  "hash": "367f5fe6c502d187",
   "changed": "2026-12-06"
  },
  "/cities/hyderabad/who-is-doing-what/": {
@@ -13732,15 +13732,15 @@
   "changed": "2026-11-28"
  },
  "/cities/jakarta/": {
-  "hash": "affba81ea0c4ee4f",
+  "hash": "9b0fa6edc957ddde",
   "changed": "2026-12-06"
  },
  "/cities/jalgaon/": {
-  "hash": "e72927ef7c63003e",
-  "changed": "2026-10-01"
+  "hash": "80c105e2bfb77756",
+  "changed": "2026-12-06"
  },
  "/cities/kathmandu/": {
-  "hash": "8675a2d62f7842bf",
+  "hash": "18d4f70a949d3ef0",
   "changed": "2026-12-06"
  },
  "/cities/kathmandu/who-is-doing-what/": {
@@ -13748,7 +13748,7 @@
   "changed": "2026-11-28"
  },
  "/cities/kolkata/": {
-  "hash": "7ae6e244ab90819d",
+  "hash": "c7041015f0ecc50e",
   "changed": "2026-12-06"
  },
  "/cities/kolkata/who-is-doing-what/": {
@@ -13756,11 +13756,11 @@
   "changed": "2026-11-28"
  },
  "/cities/manila/": {
-  "hash": "6e9cbc6e671d1d13",
+  "hash": "a01dbe11382efd47",
   "changed": "2026-12-06"
  },
  "/cities/mumbai/": {
-  "hash": "44da03fb4a9b40a6",
+  "hash": "e6e1e4ddcba9527b",
   "changed": "2026-12-06"
  },
  "/cities/mumbai/who-is-doing-what/": {
@@ -13768,23 +13768,23 @@
   "changed": "2026-11-28"
  },
  "/cities/nanded/": {
-  "hash": "43b335773ee68084",
-  "changed": "2026-10-01"
+  "hash": "45f88892947129b2",
+  "changed": "2026-12-06"
  },
  "/cities/phnompenh/": {
-  "hash": "a3eb47b2f9f0b283",
+  "hash": "a3c252e2cd64cc50",
   "changed": "2026-12-06"
  },
  "/cities/quezoncity/": {
-  "hash": "b081dfa2aca11cac",
+  "hash": "d13ecfcfd50cbf00",
   "changed": "2026-12-06"
  },
  "/cities/singapore/": {
-  "hash": "35ff828785f0b6ee",
+  "hash": "a0b0ea83446937b6",
   "changed": "2026-12-06"
  },
  "/cities/surabaya/": {
-  "hash": "4f359c3237451f16",
+  "hash": "c1c692d0153aec49",
   "changed": "2026-12-06"
  },
  "/cooling-investment-india/": {
@@ -15820,8 +15820,8 @@
   "changed": "2026-12-06"
  },
  "/privacy/": {
-  "hash": "15ff7699ac067100",
-  "changed": "2026-12-04"
+  "hash": "d5d663658ec132b2",
+  "changed": "2026-12-06"
  },
  "/resources/": {
   "hash": "a08671d2bf20c1da",

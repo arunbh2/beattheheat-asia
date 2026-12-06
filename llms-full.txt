@@ -3758,6 +3758,10 @@ What a checked study says heat costs here: No checked estimate found yet for thi
 
 What could be done: This hot season: Cool nights and support; Cooling centres and check-ins. Over the next few years: Green, cool cities; Keep city trees alive; Count every heat death; Efficient air conditioners within reach. Over a decade: Cool by design
 
+Heat and El Niño in the news: Singapore (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Singapore and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: Meteorological Service Singapore https://www.weather.gov.sg/
 
 - The sleepless-nights loop: Singapore has averaged 76 warm nights a year over four decades; by 2100 they could come on most nights.
@@ -3793,6 +3797,10 @@ Caveat: A single station shows how one site has changed against its own past. Ea
 What a checked study says heat costs here: Heat deaths, about 593 a year, cost up to 0.7% of the city’s economy: more than its 2020 public health budget. (Park and Rubinyi, World Bank working paper, 2026, https://openknowledge.worldbank.org/entities/publication/d8ba6f53-d778-47d2-b4a6-37dff7db2466/full)
 
 What could be done: This hot season: Heat-safe work; Cool nights and support. Over the next few years: Green without pushing people out; Income protection in heatwaves; Social protection floors; Dedicated heat budgets; Anticipatory action
+
+Heat and El Niño in the news: Bangkok (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Bangkok and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
 Inside the city: districts side by side: 50 districts, each with estimated residents, the share aged 65 and over, hospitals mapped in OpenStreetMap, built-up share and park area share, side by side and never ranked. Data: https://beattheheat.asia/data/city-districts/bangkok.json. Limits: Residents are modelled estimates from WorldPop, not counts, and can differ widely from registration figures, partly because many people live in a city without being registered there. The model's spread of people within the city may overstate some districts and understate others, including the dense old centre. Please read each figure as a rough order of size. The age mix is modelled from wider-area statistics, so differences between districts may be smoother or sharper than in reality. Shares are rounded to whole numbers. Hospitals are those OpenStreetMap volunteers have mapped so far, not every hospital that exists. Clinics are left out: far more exist than are mapped, so a count would mostly measure mapping. Park area counts only land mapped as parks in OpenStreetMap, as a share of each district's area. It leaves out farmland, orchards, temple grounds, canal-side trees and private gardens, so it is not a measure of all green space. Built-up ground is the share of land mapped as built-up in ESA WorldCover (2021, 10 m), built from Copernicus Sentinel satellite data. Figures use the district outlines named below, a population grid of about 100 m and a land grid of about 50 m, so small districts carry more error. Today's heat-stress estimate above is for the city as a whole: the weather model's grid is wider than a district, so no district-level daily heat is shown.
 
@@ -3832,6 +3840,10 @@ What a checked study says heat costs here: No checked estimate found yet for thi
 
 What could be done: Over the next few years: Clean, efficient cooling; Backup power for water. Over a decade: Power that doesn’t need water
 
+Heat and El Niño in the news: Hanoi (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Hanoi and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: National Centre for Hydro-Meteorological Forecasting https://nchmf.gov.vn/
 
 - The energy–water loop: In May and June 2023 heat drove demand up as hydropower reservoirs ran low; blackouts in the north cost about US$1.4 billion.
@@ -3863,6 +3875,10 @@ Caveat: A single station shows how one site has changed against its own past. Ea
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
 What could be done: This hot season: Keep children in school. Over the next few years: Green, cool cities; Crop insurance and fair credit; Efficient air conditioners within reach; Heat-tolerant seed that farmers can get and want. Over a decade: Cool by design
+
+Heat and El Niño in the news: Manila (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Manila and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: PAGASA heat index https://www.pagasa.dost.gov.ph/weather/heat-index
 
@@ -3897,6 +3913,10 @@ Caveat: A single station shows how one site has changed against its own past. Ea
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
 What could be done: Over the next few years: Clean, efficient cooling; Fire-smart landscapes; Keep city trees alive. Over a decade: Deep emission cuts
+
+Heat and El Niño in the news: Jakarta (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Jakarta and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
 Inside the city: districts side by side: 5 districts, each with estimated residents, the share aged 65 and over, hospitals mapped in OpenStreetMap, built-up share and park area share, side by side and never ranked. Data: https://beattheheat.asia/data/city-districts/jakarta.json. Limits: Residents are modelled estimates from WorldPop, not counts, and can differ widely from registration figures, partly because many people live in a city without being registered there. The model's spread of people within the city may overstate some districts and understate others, including the dense old centre. Please read each figure as a rough order of size. The age mix is modelled from wider-area statistics, so differences between districts may be smoother or sharper than in reality. Shares are rounded to whole numbers. Hospitals are those OpenStreetMap volunteers have mapped so far, not every hospital that exists. Clinics are left out: far more exist than are mapped, so a count would mostly measure mapping. Park area counts only land mapped as parks in OpenStreetMap, as a share of each district's area. It leaves out farmland, orchards, temple grounds, canal-side trees and private gardens, so it is not a measure of all green space. Built-up ground is the share of land mapped as built-up in ESA WorldCover (2021, 10 m), built from Copernicus Sentinel satellite data. Figures use the district outlines named below, a population grid of about 1 km and a land grid of about 50 m, so small districts carry more error. Today's heat-stress estimate above is for the city as a whole: the weather model's grid is wider than a district, so no district-level daily heat is shown.
 
@@ -3934,6 +3954,10 @@ What a checked study says heat costs here: No checked estimate found yet for thi
 
 What could be done: This hot season: Cooling centres and check-ins. Over the next few years: Keep city trees alive; Smart irrigation and groundwater rules; Count every heat death; Heat-smart lending
 
+Heat and El Niño in the news: Delhi (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Delhi and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Inside the city: districts side by side: 11 districts, each with estimated residents, the share aged 65 and over, hospitals mapped in OpenStreetMap, built-up share and park area share, side by side and never ranked. Data: https://beattheheat.asia/data/city-districts/delhi.json. Limits: Residents are modelled estimates from WorldPop, not counts, and can differ widely from registration figures, partly because many people live in a city without being registered there. The model's spread of people within the city may overstate some districts and understate others, including the dense old centre. Please read each figure as a rough order of size. The age mix is modelled from wider-area statistics, so differences between districts may be smoother or sharper than in reality. Shares are rounded to whole numbers. Hospitals are those OpenStreetMap volunteers have mapped so far, not every hospital that exists. Clinics are left out: far more exist than are mapped, so a count would mostly measure mapping. Park area counts only land mapped as parks in OpenStreetMap, as a share of each district's area. It leaves out farmland, orchards, temple grounds, canal-side trees and private gardens, so it is not a measure of all green space. Built-up ground is the share of land mapped as built-up in ESA WorldCover (2021, 10 m), built from Copernicus Sentinel satellite data. Figures use the district outlines named below, a population grid of about 1 km and a land grid of about 50 m, so small districts carry more error. Today's heat-stress estimate above is for the city as a whole: the weather model's grid is wider than a district, so no district-level daily heat is shown.
 
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
@@ -3966,6 +3990,10 @@ What a checked study says heat costs here: No checked estimate found yet for thi
 
 What could be done: This hot season: Heat-safe work; Free care for heat illness; Keep children in school. Over the next few years: Income protection in heatwaves; Social protection floors; Affordable cooling for the poorest. Over a decade: Cool, affordable housing
 
+Heat and El Niño in the news: Dhaka (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Dhaka and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: Bangladesh Meteorological Department https://www.bmd.gov.bd/
 
 - The poverty–heat trap: Heat-related illness cost Bangladesh 250 million workdays in 2024, worth up to US$1.78 billion.
@@ -3995,6 +4023,10 @@ Heat over time, 1991 to 2025: No checked station record found yet for this city.
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
 What could be done: This hot season: Heat-safe work; Free care for heat illness. Over the next few years: Cut black carbon. Over a decade: Deep emission cuts
+
+Heat and El Niño in the news: Kathmandu (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Kathmandu and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: Department of Hydrology and Meteorology https://www.mfd.gov.np/
 
@@ -4030,6 +4062,10 @@ What a checked study says heat costs here: No checked estimate found yet for thi
 
 What could be done: This hot season: Free care for heat illness; Cool nights and support; Cooling centres and check-ins. Over the next few years: Affordable cooling for the poorest; Count every heat death
 
+Heat and El Niño in the news: Mumbai (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Mumbai and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
 - The sleepless-nights loop: Mumbai gained 15 very warm nights a summer over the last decade.
@@ -4057,6 +4093,10 @@ Heat over time, 1991 to 2025: No checked station record found yet for this city.
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
 What could be done: This hot season: Heat action plans; Heat-ready health services; Heat-safe work; Cooling centres and check-ins. Over the next few years: Income protection in heatwaves; Social protection floors; Count every heat death
+
+Heat and El Niño in the news: Ahmedabad (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Ahmedabad and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
@@ -4086,6 +4126,10 @@ What a checked study says heat costs here: No checked estimate found yet for thi
 
 What could be done: This hot season: Heat-safe work. Over the next few years: Green, cool cities; Income protection in heatwaves; Social protection floors; Efficient air conditioners within reach. Over a decade: Cool by design
 
+Heat and El Niño in the news: Colombo (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Colombo and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: Department of Meteorology, Sri Lanka https://www.meteo.gov.lk/
 
 - The cooling trap: A University of Colombo study found a pronounced urban heat island, as green space gives way to concrete and asphalt.
@@ -4109,6 +4153,10 @@ Heat over time, 1991 to 2025: No checked station record found yet for this city.
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
 What could be done: This hot season: Heat-safe work; Keep children in school. Over the next few years: Green, cool cities; Income protection in heatwaves; Social protection floors; Efficient air conditioners within reach. Over a decade: Cool by design
+
+Heat and El Niño in the news: Phnom Penh (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Phnom Penh and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
 Inside the city: districts side by side: 12 districts, each with estimated residents, the share aged 65 and over, hospitals mapped in OpenStreetMap, built-up share and park area share, side by side and never ranked. Data: https://beattheheat.asia/data/city-districts/phnompenh.json. Limits: Residents are modelled estimates from WorldPop, not counts, and can differ widely from registration figures, partly because many people live in a city without being registered there. The model's spread of people within the city may overstate some districts and understate others, including the dense old centre. Please read each figure as a rough order of size. The age mix is modelled from wider-area statistics, so differences between districts may be smoother or sharper than in reality. Shares are rounded to whole numbers. Hospitals are those OpenStreetMap volunteers have mapped so far, not every hospital that exists. Clinics are left out: far more exist than are mapped, so a count would mostly measure mapping. Park area counts only land mapped as parks in OpenStreetMap, as a share of each district's area. It leaves out farmland, orchards, temple grounds, canal-side trees and private gardens, so it is not a measure of all green space. Built-up ground is the share of land mapped as built-up in ESA WorldCover (2021, 10 m), built from Copernicus Sentinel satellite data. Figures use the district outlines named below, a population grid of about 100 m and a land grid of about 50 m, so small districts carry more error. Today's heat-stress estimate above is for the city as a whole: the weather model's grid is wider than a district, so no district-level daily heat is shown.
 
@@ -4146,6 +4194,10 @@ What a checked study says heat costs here: No checked estimate found yet for thi
 
 What could be done: This hot season: Heat-safe work; Cooling centres and check-ins. Over the next few years: Income protection in heatwaves; Social protection floors; Count every heat death
 
+Heat and El Niño in the news: Kolkata (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Kolkata and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
 - The invisible-deaths loop: Kolkata’s daily average heat index usually runs 6 to 12 °C above the air temperature, but India’s heatwave criteria leave out humidity, so the danger of humid heat goes unreported.
@@ -4179,6 +4231,10 @@ Caveat: A single station shows how one site has changed against its own past. Ea
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
 What could be done: This hot season: Heat action plans; Heat-ready health services; Heat-safe work; Cool nights and support. Over the next few years: Income protection in heatwaves; Social protection floors
+
+Heat and El Niño in the news: Chennai (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Chennai and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
@@ -4216,6 +4272,10 @@ What a checked study says heat costs here: No checked estimate found yet for thi
 
 What could be done: This hot season: Heat-safe work; Keep children in school. Over the next few years: Income protection in heatwaves; Social protection floors
 
+Heat and El Niño in the news: Hyderabad (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Hyderabad and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
 - The poverty–heat trap: During heat alerts, Telangana’s plan moves outdoor work out of the hours from 12 noon to 3 pm.
@@ -4249,6 +4309,10 @@ Caveat: A single station shows how one site has changed against its own past. Ea
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
 What could be done: This hot season: Heat action plans; Heat-ready health services. Over the next few years: Keep city trees alive
+
+Heat and El Niño in the news: Bengaluru (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Bengaluru and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
@@ -4284,6 +4348,10 @@ What a checked study says heat costs here: No checked estimate found yet for thi
 
 What could be done: This hot season: Heat-safe work. Over the next few years: Green, cool cities; Income protection in heatwaves; Social protection floors; Efficient air conditioners within reach. Over a decade: Cool by design
 
+Heat and El Niño in the news: Bhubaneswar (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Bhubaneswar and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
 - The cooling trap: The city’s heat and cooling plan expects demand for air conditioning to rise sevenfold by 2050.
@@ -4318,6 +4386,10 @@ What a checked study says heat costs here: No checked estimate found yet for thi
 
 What could be done: This hot season: Heat-safe work. Over the next few years: Keep city trees alive; Income protection in heatwaves; Social protection floors
 
+Heat and El Niño in the news: Ho Chi Minh City (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Ho Chi Minh City and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Inside the city: districts side by side: 24 districts, each with estimated residents, the share aged 65 and over, hospitals mapped in OpenStreetMap, built-up share and park area share, side by side and never ranked. Data: https://beattheheat.asia/data/city-districts/hochiminh.json. Limits: Residents are modelled estimates from WorldPop, not counts, and can differ widely from registration figures, partly because many people live in a city without being registered there. The model's spread of people within the city may overstate some districts and understate others, including the dense old centre. Please read each figure as a rough order of size. The age mix is modelled from wider-area statistics, so differences between districts may be smoother or sharper than in reality. Shares are rounded to whole numbers. Hospitals are those OpenStreetMap volunteers have mapped so far, not every hospital that exists. Clinics are left out: far more exist than are mapped, so a count would mostly measure mapping. Park area counts only land mapped as parks in OpenStreetMap, as a share of each district's area. It leaves out farmland, orchards, temple grounds, canal-side trees and private gardens, so it is not a measure of all green space. Built-up ground is the share of land mapped as built-up in ESA WorldCover (2021, 10 m), built from Copernicus Sentinel satellite data. Figures use the district outlines named below, a population grid of about 100 m and a land grid of about 50 m, so small districts carry more error. Today's heat-stress estimate above is for the city as a whole: the weather model's grid is wider than a district, so no district-level daily heat is shown.
 
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: National Centre for Hydro-Meteorological Forecasting https://nchmf.gov.vn/
@@ -4344,6 +4416,10 @@ What a checked study says heat costs here: No checked estimate found yet for thi
 
 What could be done: This hot season: Heat action plans; Heat-ready health services; Free care for heat illness. Over the next few years: Affordable cooling for the poorest
 
+Heat and El Niño in the news: Chattogram (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Chattogram and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: Bangladesh Meteorological Department https://www.bmd.gov.bd/
 
 - The overwhelmed-clinic loop: A mild heatwave in April 2024 brought a rise in fever, cough and diarrhoea, seen in private clinics and the medicine ward of Chittagong Medical College Hospital.
@@ -4368,6 +4444,10 @@ What a checked study says heat costs here: No checked estimate found yet for thi
 
 What could be done: Over the next few years: Keep city trees alive; Green without pushing people out
 
+Heat and El Niño in the news: Surabaya (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Surabaya and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: BMKG https://www.bmkg.go.id/
 
 - The dying-green loop: The city added public parks where others added buildings, and has seen cooling, economic and creative benefits.
@@ -4391,6 +4471,10 @@ Heat over time, 1991 to 2025: No checked station record found yet for this city.
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
 What could be done: This hot season: Free care for heat illness. Over the next few years: Backup power for water; Affordable cooling for the poorest. Over a decade: Power that doesn’t need water
+
+Heat and El Niño in the news: Quezon City (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Quezon City and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: PAGASA heat index https://www.pagasa.dost.gov.ph/weather/heat-index
 
@@ -4423,6 +4507,10 @@ Caveat: A single station shows how one site has changed against its own past. Ea
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
 What could be done: Over the next few years: Fire-smart landscapes. Over a decade: Deep emission cuts
+
+Heat and El Niño in the news: Chiang Mai (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Chiang Mai and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: Thai Meteorological Department https://www.tmd.go.th/
 
@@ -4482,6 +4570,10 @@ IMD releases its seasonal outlooks for the hot season between March and May. (Na
 
 El Niño is context for preparing months ahead, never the trigger for local action: act on IMD's district warnings and the local plan.
 
+Heat and El Niño in the news: Akola (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Akola and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
 - The overwhelmed-clinic loop: In May 2026 more than 350 cases of heatstroke and heat-related illness were reported across Akola and Amravati, with outdoor workers among the worst affected.
@@ -4540,6 +4632,10 @@ IMD releases its seasonal outlooks for the hot season between March and May. (Na
 
 El Niño is context for preparing months ahead, never the trigger for local action: act on IMD's district warnings and the local plan.
 
+Heat and El Niño in the news: Nanded (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Nanded and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
 - The groundwater loop: In May 2024 around 35 lakes in Nanded district had dried up completely and 114 villages faced water scarcity, after low rainfall the year before.
@@ -4597,6 +4693,10 @@ The India Meteorological Department publishes district-wise warnings, and its re
 IMD releases its seasonal outlooks for the hot season between March and May. (Natural Resources Defense Council (NRDC): Extreme Heat in India: A Review of the Evolving Policy and Practice Landscape, 2026 https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf)
 
 El Niño is context for preparing months ahead, never the trigger for local action: act on IMD's district warnings and the local plan.
+
+Heat and El Niño in the news: Jalgaon (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Jalgaon and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 

@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Jalgaon: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/jalgaon/
-updated: 2026-10-01
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -96,6 +96,18 @@ Questions drawn from the lines above, for city and district teams, health worker
 - IMD releases its seasonal outlooks for the hot season between March and May. Source: [Natural Resources Defense Council (NRDC): Extreme Heat in India: A Review of the Evolving Policy and Practice Landscape, 2026](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf)
 
 El Niño is context for preparing months ahead, never the trigger for local action: act on IMD's district warnings and the local plan. [The full guide for India's smaller cities](https://beattheheat.asia/el-nino-and-cities/).
+
+## Heat and El Niño in the news: Jalgaon
+
+Headlines that name Jalgaon and speak of heat or El Niño, in English or the city's own language, as each outlet published them. Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.
+
+Not found yet: no headline in the last two weeks names Jalgaon and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
+List last changed 2026-12-06. Checked every six hours. [All heat news](https://beattheheat.asia/news/).
+
+How headlines are found
+
+From Common Shade's heat news feed and the GDELT Project, matched by the city's name, older names and its name in its own script, with headlines framed around politics or conflict left out.
 
 ## Vicious cycles the evidence ties to Jalgaon
 

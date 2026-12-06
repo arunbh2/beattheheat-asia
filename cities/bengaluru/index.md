@@ -119,6 +119,18 @@ Actions that break the vicious cycles tied to this city, grouped by how soon the
 
 **Over the next few years:** [Keep city trees alive](https://beattheheat.asia/actions/#keepgreen)
 
+## Heat and El Niño in the news: Bengaluru
+
+Headlines that name Bengaluru and speak of heat or El Niño, in English or the city's own language, as each outlet published them. Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.
+
+Not found yet: no headline in the last two weeks names Bengaluru and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
+List last changed 2026-12-06. Checked every six hours. [All heat news](https://beattheheat.asia/news/).
+
+How headlines are found
+
+From Common Shade's heat news feed and the GDELT Project, matched by the city's name, older names and its name in its own script, with headlines framed around politics or conflict left out.
+
 ## Vicious cycles the evidence ties to Bengaluru
 
 ### [The dying-green loop](https://beattheheat.asia/loops/#deadgreen)
