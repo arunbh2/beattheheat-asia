@@ -201,9 +201,9 @@
    "Odisha": true
   },
   "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/35384/PAK35384%20Eng.pdf": {
-   "Ventilation and temperature": false,
-   "ventilation": false,
-   "temperature": false
+   "Ventilation and temperature": true,
+   "ventilation": true,
+   "temperature": true
   },
   "https://mccibd.org/wp-content/uploads/2021/09/Bangladesh-Labour-Act-2006_English-Upto-2018.pdf": {
    "Ventilation and temperature": true,
@@ -235,6 +235,17 @@
    "Malaysia": true,
    "SOCSO": true,
    "social security": true
+  },
+  "https://vnniosh.vn/en/microclimate-permissible-value-of-microclimate-in-the-workplace/": {
+   "microclimate": true,
+   "permissible": true,
+   "QCVN 26:2016/BYT": false,
+   "workplace": true
+  },
+  "https://vertexhseservices.com/storage/2022/09/Pakistan-Factories-Act-1934.pdf": {
+   "Ventilation and temperature": false,
+   "ventilation": false,
+   "temperature": false
   }
  },
  "https://www.sebi.gov.in/legal/circulars/jul-2023/brsr-core-framework-for-assurance-and-esg-disclosures-for-value-chain_73854.html": "OK",
@@ -265,5 +276,7 @@
  "https://files.isec.pt/DOCUMENTOS/SERVICOS/BIBLIO/Documentos%20de%20acesso%20remoto/ISO_7243_2017.pdf": "OK",
  "https://www.ilo.org/sites/default/files/2026-06/ILC114-Instrument%20C.193-EN.pdf": "OK",
  "https://www.mom.gov.sg/employment-practices/platform-workers-act/what-it-covers": "OK",
- "https://www.isis.org.my/wp-content/uploads/2026/07/Gig-Workers-Bill-Malaysia_090726_online.pdf": "OK"
+ "https://www.isis.org.my/wp-content/uploads/2026/07/Gig-Workers-Bill-Malaysia_090726_online.pdf": "OK",
+ "https://vnniosh.vn/en/microclimate-permissible-value-of-microclimate-in-the-workplace/": "OK",
+ "https://vertexhseservices.com/storage/2022/09/Pakistan-Factories-Act-1934.pdf": "OK"
 }
