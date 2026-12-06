@@ -1,5 +1,5 @@
 {
- "about": "Inventory for Phase 1 of briefs/new-pages-100x-prompt.md, written by research/2026-12/new-pages-100x/baseline.js. Counted, never typed. Kinds of document are an editorial reading of what each address holds.",
+ "about": "Inventory for Phases 1 and 2 of briefs/new-pages-100x-prompt.md, written by research/2026-12/new-pages-100x/baseline.js. Counted, never typed. Kinds of document are an editorial reading of what each address holds.",
  "written": "2026-12-06",
  "pages": [
   {
@@ -15,7 +15,8 @@
      "summary": 1
     }
    },
-   "after_phase_1": {
+   "phase": 1,
+   "after_pass": {
     "shown": 18,
     "held": 0,
     "rests_on": {
@@ -79,7 +80,8 @@
      "copy": 3
     }
    },
-   "after_phase_1": {
+   "phase": 1,
+   "after_pass": {
     "shown": 28,
     "held": 3,
     "rests_on": {
@@ -163,92 +165,92 @@
     {
      "country": "Bangladesh",
      "first_published": true,
-     "after_phase_1": true
+     "after_pass": true
     },
     {
      "country": "Bhutan",
      "first_published": false,
-     "after_phase_1": false
+     "after_pass": false
     },
     {
      "country": "Brunei",
      "first_published": false,
-     "after_phase_1": false
+     "after_pass": false
     },
     {
      "country": "Cambodia",
      "first_published": false,
-     "after_phase_1": true
+     "after_pass": true
     },
     {
      "country": "India",
      "first_published": false,
-     "after_phase_1": true
+     "after_pass": true
     },
     {
      "country": "Indonesia",
      "first_published": true,
-     "after_phase_1": true
+     "after_pass": true
     },
     {
      "country": "Laos",
      "first_published": false,
-     "after_phase_1": false
+     "after_pass": false
     },
     {
      "country": "Malaysia",
      "first_published": true,
-     "after_phase_1": true
+     "after_pass": true
     },
     {
      "country": "Maldives",
      "first_published": false,
-     "after_phase_1": false
+     "after_pass": false
     },
     {
      "country": "Myanmar",
      "first_published": false,
-     "after_phase_1": true
+     "after_pass": true
     },
     {
      "country": "Nepal",
      "first_published": false,
-     "after_phase_1": true
+     "after_pass": true
     },
     {
      "country": "Pakistan",
      "first_published": true,
-     "after_phase_1": true
+     "after_pass": true
     },
     {
      "country": "Philippines",
      "first_published": true,
-     "after_phase_1": true
+     "after_pass": true
     },
     {
      "country": "Singapore",
      "first_published": true,
-     "after_phase_1": true
+     "after_pass": true
     },
     {
      "country": "Sri Lanka",
      "first_published": false,
-     "after_phase_1": true
+     "after_pass": true
     },
     {
      "country": "Thailand",
      "first_published": true,
-     "after_phase_1": true
+     "after_pass": true
     },
     {
      "country": "Timor-Leste",
      "first_published": false,
-     "after_phase_1": false
+     "after_pass": false
     },
     {
      "country": "Viet Nam",
      "first_published": true,
-     "after_phase_1": true
+     "after_pass": true
     }
    ],
    "open_leads": [
@@ -277,6 +279,241 @@
      "title": "Workplace heat stress (questions and answers)"
     }
    ]
+  },
+  {
+   "slug": "fund/public-finance",
+   "title": "Public finance and extreme heat: what budgets show, and what they do not yet see",
+   "lines": 26,
+   "first_published": {
+    "shown": 25,
+    "held": 0,
+    "rests_on": {
+     "primary": 22,
+     "page": 1,
+     "copy": 2
+    }
+   },
+   "phase": 2,
+   "after_pass": {
+    "shown": 26,
+    "held": 0,
+    "rests_on": {
+     "primary": 23,
+     "page": 1,
+     "copy": 2
+    },
+    "held_lines": []
+   },
+   "sources": {
+    "primary": [
+     "cool-2026-eesl-corporate-presentation",
+     "nx-sg-cfhp",
+     "pub-2024-iki-amaravati-dcs",
+     "pub-2025-bd-mof-climate-budget",
+     "pub-2025-tib-bd-climate-governance",
+     "pub-2025-wb-16fc-drm-review",
+     "pub-2025-wb-ph-ccet-audit",
+     "pub-2026-bmc-climate-budget",
+     "pub-2026-cbga-greenpeace-budget",
+     "pub-2026-in-16fc-explanatory-memo",
+     "pub-2026-in-16fc-vol1",
+     "pub-2026-in-labour-advisory",
+     "pub-2026-in-lok-sabha-q2541",
+     "pub-2026-prayas-heat-notification",
+     "pub-2026-wb-livable-future"
+    ],
+    "page": [
+     "pub-2026-sg-bca-ee-study"
+    ],
+    "copy": [
+     "pub-2025-vn-ncap",
+     "pub-2026-imf-sri-lanka-eff"
+    ]
+   },
+   "open_leads": [
+    {
+     "id": "pub-2026-cbga-greenpeace-budget",
+     "kind": "Policy, plan or guidance",
+     "who": "CBGA, Greenpeace India & BARC Trust, 2026",
+     "title": "Standing the Heat: An Analysis of Heatwave Financing in India's Union Budget"
+    },
+    {
+     "id": "pub-2026-in-budget-common-cooling",
+     "kind": "Policy, plan or guidance",
+     "who": "Ministry of Finance / PIB, Government of India, 2026",
+     "title": "Union Budget 2026-27: Scheme Supporting States in Common Cooling Systems"
+    },
+    {
+     "id": "pub-2025-sg-climate-vouchers",
+     "kind": "Policy, plan or guidance",
+     "who": "National Environment Agency (NEA) & PUB, Singapore, 2025",
+     "title": "Climate Friendly Households Programme (S$400 Climate Vouchers, valid to Dec 2027)"
+    },
+    {
+     "id": "pub-2025-id-nap",
+     "kind": "Policy, plan or guidance",
+     "who": "Government of Indonesia, 2025",
+     "title": "National Adaptation Plan (NAP) of Indonesia (2025)"
+    },
+    {
+     "id": "pub-2026-prayas-heat-notification",
+     "kind": "Policy, plan or guidance",
+     "who": "Prayas (Energy Group), 2026",
+     "title": "Turning Intent into Action: Operationalising the Notification of Heatwaves as a Disaster"
+    }
+   ]
+  },
+  {
+   "slug": "fund/banks-regulators",
+   "title": "Banks, microfinance and regulators: how financial supervision sees extreme heat",
+   "lines": 26,
+   "first_published": {
+    "shown": 22,
+    "held": 2,
+    "rests_on": {
+     "page": 2,
+     "primary": 16,
+     "summary": 4
+    }
+   },
+   "phase": 2,
+   "after_pass": {
+    "shown": 22,
+    "held": 2,
+    "rests_on": {
+     "primary": 18,
+     "page": 1,
+     "summary": 3
+    },
+    "held_lines": [
+     {
+      "source": "fin-2025-bb-climate-risk-guideline",
+      "terms": [
+       "cyclones, flooding, droughts, heat stress",
+       "physical risks (e.g., floods, cyclones, heatwaves)",
+       "impair asset quality, reduce collateral values"
+      ]
+     },
+     {
+      "source": "fin-2023-bb-sfd-policy",
+      "terms": [
+       "Heat and temperature management",
+       "Air ventilation and circulation efficiency",
+       "Sustainable Finance target is 20% of total loan disbursement",
+       "Refinance Scheme for Environment Friendly Products/Projects/Initiatives (BDT 04 billion)"
+      ]
+     }
+    ]
+   },
+   "sources": {
+    "primary": [
+     "agri-2025-rbi-vegetable-inflation",
+     "agri-2026-cetex-india-food-inflation",
+     "fin-2015-ph-ic-cl53-microagri",
+     "fin-2023-bb-sfd-policy",
+     "fin-2024-bnm-crst-methodology",
+     "fin-2024-bot-annual-report",
+     "fin-2024-crisil-mfi-heat",
+     "fin-2024-gcf-sidbi-fp241",
+     "fin-2024-rbi-climate-vast",
+     "fin-2024-uob-sustainability",
+     "fin-2025-bb-climate-risk-guideline",
+     "fin-2025-mfin-micro-matters",
+     "fin-2025-rbi-climate-master-directions",
+     "fin-2025-rbi-psl-master-directions",
+     "fin-2026-ilo-sewa-resilience",
+     "nx-bcbs-framework",
+     "nx-irdai-rsso"
+    ],
+    "page": [
+     "fin-2025-bcbs-voluntary-disclosure",
+     "fin-2026-ojk-cbra-crms"
+    ],
+    "summary": [
+     "fin-2025-irdai-rsso-circular",
+     "fin-2026-earthshot-mht",
+     "fin-2026-mongabay-banks-heat-commentary"
+    ]
+   },
+   "open_leads": [
+    {
+     "id": "fin-2026-mas-transition-planning",
+     "kind": "Policy, plan or guidance",
+     "who": "Monetary Authority of Singapore (MAS), 2026",
+     "title": "Guidelines on Environmental Risk Management — Transition Planning (Banks, Insurers & Asset Managers)"
+    },
+    {
+     "id": "fin-2025-bcbs-voluntary-disclosure",
+     "kind": "Policy, plan or guidance",
+     "who": "Basel Committee on Banking Supervision (BCBS / BIS), 2025",
+     "title": "A framework for the voluntary disclosure of climate-related financial risks"
+    },
+    {
+     "id": "nx-bcbs-framework",
+     "kind": "Policy, plan or guidance",
+     "who": "Basel Committee on Banking Supervision, 2025",
+     "title": "A framework for the voluntary disclosure of climate-related financial risks (13 June 2025)"
+    },
+    {
+     "id": "nx-irdai-rsso",
+     "kind": "Law, regulation or standard",
+     "who": "Insurance Regulatory and Development Authority of India, 2025",
+     "title": "Master Circular on Rural, Social Sector and Motor Third Party Obligations, 2025 (IRDAI/NL/CIR/RSS/85/07/2025)"
+    },
+    {
+     "id": "fin-2025-irdai-rsso-circular",
+     "kind": "Law, regulation or standard",
+     "who": "Insurance Regulatory and Development Authority of India (IRDAI), 2025",
+     "title": "Master Circular on Rural, Social Sector and Motor Third Party Obligations, 2025 (Ref: IRDAI/NL/CIR/RSS/85/07/2025)"
+    }
+   ]
+  },
+  {
+   "slug": "fund/private-capital",
+   "title": "Private capital and extreme heat: what investors price, and what they cannot yet see",
+   "lines": 16,
+   "first_published": {
+    "shown": 16,
+    "held": 0,
+    "rests_on": {
+     "page": 2,
+     "summary": 1,
+     "primary": 13
+    }
+   },
+   "phase": 2,
+   "after_pass": {
+    "shown": 16,
+    "held": 0,
+    "rests_on": {
+     "page": 2,
+     "summary": 1,
+     "primary": 13
+    },
+    "held_lines": []
+   },
+   "sources": {
+    "page": [
+     "fin-2024-adb-ifcap",
+     "fin-2025-adb-ventures-fund-2"
+    ],
+    "summary": [
+     "fin-2025-celcius-series-b"
+    ],
+    "primary": [
+     "agri-2024-wb-esmap-offgrid-cooling",
+     "cool-2025-bee-dcs-roadmap",
+     "fin-2024-gcf-avaana-sap037",
+     "fin-2024-gic-sp-reit-heat",
+     "fin-2024-ifc-tabreed-asia",
+     "fin-2025-actis-bbp-acquisition",
+     "fin-2025-pidg-august-energy-sea",
+     "fin-2026-cornell-gli-garments",
+     "hi-a-sr-women-workers",
+     "pub-2026-wb-livable-future"
+    ]
+   },
+   "open_leads": []
   }
  ]
 }

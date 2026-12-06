@@ -18,11 +18,18 @@ const plain = h => h.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&#
 ok(!T.ok({ text: "", terms: ["a term no document holds 0xC0FFEE"], src: ["fin-2024-rbi-climate-vast"] }), "a line whose term was not found is held back", "keep ok() in tools/fund-lenses-text.js going through G.found");
 ok(!T.ok({ text: "", terms: ["heat"], src: ["no-such-source"] }), "a line citing a source that is not staged is held back");
 ok(!T.ok({ text: "", terms: [], src: ["fin-2024-rbi-climate-vast"] }), "a line that names no term is held back");
+// a primary-text line replaces the line it names (over) only once its own terms are found; until then the earlier line stays
+{ const old = { text: "old", terms: ["Taken"], src: ["fin-2024-rbi-climate-vast"], key: "k", over: null }, okNew = { text: "new", terms: G.get("fin-2024-rbi-climate-vast") ? G.get("fin-2024-rbi-climate-vast").expect.slice(0, 1) : [], src: ["fin-2024-rbi-climate-vast"], key: null, over: "k" };
+  const heldNew = Object.assign({}, okNew, { terms: ["a term no document holds 0xC0FFEE"] }), oldOk = Object.assign({}, old, { terms: okNew.terms });
+  ok(T.ok(okNew) && T.gate([oldOk, okNew]).shown.map(c => c.text).join() === "new" && !T.gate([oldOk, okNew]).held.length, "a passing primary-text line replaces the line it names", "keep gate() in tools/fund-lenses-text.js dropping a line whose key a passing over names");
+  ok(T.gate([oldOk, heldNew]).shown.map(c => c.text).join() === "old", "a primary-text line whose terms were not found leaves the earlier line in place", "keep gate() replacing only on a passing over"); }
+const KEYS = T.EVERY().filter(c => c.key).map(c => c.key);
+ok(new Set(KEYS).size === KEYS.length && T.EVERY().filter(c => c.over).every(c => KEYS.includes(c.over)), "every replacing line names an existing line, and keys are unique", TXT);
 
 // staging: every document on both lists, every line's terms
 const D = B.documents(ROOT);
 const staged = JSON.parse(read("data/inbox/2026-12-fund-lenses/sources.json")), byId = new Map(staged.map(s => [s.id, s]));
-const lost = D.filter(d => !(T.ALIAS[d.id] ? G.get(T.ALIAS[d.id]) : byId.has(d.id)));
+const lost = D.filter(d => !(T.ALIAS[d.id] ? G.get(T.ALIAS[d.id]) : d.id.startsWith("nx-") ? G.get(d.id) : byId.has(d.id)));
 ok(!lost.length, `every document on the two lists is staged, or kept under its earlier id (${D.length})${lost.length ? `; missing: ${lost.map(d => d.id).join(", ")}` : ""}`, STAGE);
 const unstaged = T.EVERY().filter(c => c.src.every(s => { const g = G.get(s); return !g || !c.terms.every(t => (g.expect || []).includes(t)); }));
 ok(!unstaged.length, `every line's terms are staged with its source${unstaged.length ? `; not: ${unstaged[0].text.slice(0, 50)}` : ""}`, STAGE);
@@ -32,7 +39,7 @@ for (const p of T.PAGES) {
   const f = `${p.slug}/index.html`;
   if (!fs.existsSync(path.join(ROOT, f))) { ok(false, `/${p.slug}/ is built`, BUILD); continue; }
   const H = read(f), txt = plain(H);
-  const wrong = T.ALL(p).filter(c => T.ok(c) !== txt.includes(c.text.slice(0, 70)));
+  const shownL = T.gate(T.ALL(p)).shown, wrong = T.ALL(p).filter(c => shownL.includes(c) !== txt.includes(c.text));
   ok(!wrong.length, `/${p.slug}/ shows exactly the lines whose terms were found (${T.gate(T.ALL(p)).shown.length} of ${T.ALL(p).length})${wrong.length ? `; wrong: ${wrong[0].text.slice(0, 50)}` : ""}`, BUILD);
   const docs = D.filter(d => d.page === `/${p.slug}/`), bad = docs.filter(d => (d.status === "checked") !== H.includes(`href="${d.url.replace(/&/g, "&amp;")}"`));
   ok(docs.length > 0 && !bad.length, `/${p.slug}/ lists its ${docs.length} documents and links each exactly when it is checked${bad.length ? `; wrong: ${bad[0].id}` : ""}`, BUILD);

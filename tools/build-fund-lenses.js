@@ -15,6 +15,9 @@ const LISTS = [["finance-and-banking-sources", "Private capital, central banks, 
 // or "not confirmed" (it could not be checked automatically)
 // plus the documents added after those lists (added-sources.json, each naming the list it joins)
 function documents(ROOT) {
+  return withPrimaries(base(ROOT), primaries(T, d => d.page === "/fund/public-finance/" ? "public-finance-sources" : "finance-and-banking-sources"));
+}
+function base(ROOT) {
   const dir = path.join(ROOT, "research", "2026-12", "fund-lenses"), added = JSON.parse(fs.readFileSync(path.join(dir, "added-sources.json"), "utf8")).sources;
   return LISTS.flatMap(([f]) => { const j = JSON.parse(fs.readFileSync(path.join(dir, `${f}-as-shared.json`), "utf8")); return (j.sources || j).map(s => Object.assign({ list: f }, s)); }).concat(added)
     .map(s => { const sid = T.id(s.id), g = G.get(sid);
@@ -22,6 +25,25 @@ function documents(ROOT) {
       const page = s.target_page || "/fund/public-finance/";
       return { id: s.id, sid, title: s.title, institution: s.institution, place: s.country_or_bloc, year: s.year, date: s.date, tier: s.tier, page, list: s.list, url: (g && g.url) || s.url, status }; })
     .sort((a, b) => a.year - b.year || a.institution.localeCompare(b.institution));
+}
+// the primary texts staged in Phase 2 of briefs/new-pages-100x-prompt.md (ids starting nx-) that a line cites: the
+// document itself, read where a line rested on a summary or publication page, listed with its kind and its own check
+// (a probe no line rests on is not listed). Shared with the system lenses; listOf names the open data list each joins.
+function primaries(Tm, listOf) {
+  const ids = [...new Set(Tm.EVERY().flatMap(c => c.src).filter(s => s.startsWith("nx-")))];
+  return ids.map(sid => { const g = G.get(sid); if (!g) return null;
+    const lines = Tm.EVERY().filter(c => c.src.includes(sid)), page = g.page || `/${Tm.PAGES.find(p => Tm.ALL(p).some(c => c.src.includes(sid))).slug}/`;
+    const status = lines.some(c => G.found(sid, c.terms)) ? "checked" : "not confirmed";
+    const d = { id: sid, sid, title: g.title, institution: g.publisher, place: "", year: g.year, date: "", tier: g.tier || 1, page, url: g.url, status };
+    return Object.assign(d, { list: listOf(d) }); }).filter(Boolean);
+}
+// a primary text at an address already on the lists is that same document: it is listed once, under its first record,
+// checked if either check found its words
+function withPrimaries(D, P) {
+  const out = D.slice();
+  P.forEach(p => { const same = out.find(d => d.url.replace(/\/$/, "") === p.url.replace(/\/$/, ""));
+    if (same) { if (p.status === "checked") same.status = "checked"; } else out.push(p); });
+  return out.sort((a, b) => a.year - b.year || a.institution.localeCompare(b.institution));
 }
 
 const CSS = `.fl-pill{display:inline-block;min-height:32px;max-width:100%;padding:6px 12px;line-height:1.4;overflow-wrap:normal;word-break:normal;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:var(--fs-12);font-weight:700;letter-spacing:var(--label-track);text-transform:uppercase;color:var(--grey-700);text-decoration:none}
@@ -42,7 +64,7 @@ function lensPages(T, D, o, { page, write, esc, ROOT, HEAD }) {
   const SIBS = [...T.PAGES, ...(o.also || [])].map(p => `/${p.slug}/`);
   const link = ([u, t]) => { if (!SIBS.includes(u.split("#")[0]) && !exists(u)) throw new Error(`lenses: link to a page that does not exist: ${u}`); return `<a href="${esc(u)}">${esc(t)}</a>`; };
   const ext = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${t}<span class="visually-hidden"> (opens in a new tab)</span></a>`;
-  const src = c => { const sid = T.via(c), d = D.find(x => x.sid === sid), g = G.get(sid);
+  const src = c => { const sid = T.via(c), g = G.get(sid), d = D.find(x => x.sid === sid) || (g && D.find(x => x.url === g.url));
     if (d) return `<span class="sol-note">${ext(d.url, esc(`${d.institution}, ${d.year}`))} · <span class="fl-tier">${esc(T.TIER_SHORT[d.tier])}</span></span>`;
     return g ? `<span class="sol-note">${ext(g.url, esc(`${g.publisher || g.title}, ${g.year || ""}`.replace(/, $/, "")))}</span>` : ""; };
   const STATUS = { checked: "Opened and checked", "not confirmed": "Not yet confirmed: could not be checked automatically" };
@@ -123,4 +145,6 @@ module.exports.lensesHtml = function (esc) {
 };
 module.exports.documents = documents;
 module.exports.lensPages = lensPages;
+module.exports.primaries = primaries;
+module.exports.withPrimaries = withPrimaries;
 module.exports.CSS = CSS;

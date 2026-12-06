@@ -1,43 +1,6 @@
 [
  {
   "type": "source",
-  "id": "nx-bb-climate-guide-ar",
-  "title": "Guideline on Climate-related Financial Risk Management (Bangladesh Bank circular, 6 November 2025), archived copy",
-  "publisher": "Bangladesh Bank (Internet Archive copy)",
-  "year": 2025,
-  "kind": "official",
-  "doc": "copy",
-  "tier": 1,
-  "page": "/fund/banks-regulators/",
-  "url": "https://web.archive.org/web/20251113102529id_/https://www.bb.org.bd/mediaroom/circulars/gbcrd/nov062025sfd01e.pdf",
-  "expect": [
-   "cyclones, flooding, droughts, heat stress",
-   "physical risks (e.g., floods, cyclones, heatwaves)",
-   "impair asset quality, reduce collateral values"
-  ],
-  "note": "Staged for Phase 2 of the newest pages, 100x: the primary text behind a line on a /fund/ lens page, or a lead probed for heat, checked before the site uses it. Not published from the inbox."
- },
- {
-  "type": "source",
-  "id": "nx-bb-sfd-ar",
-  "title": "Sustainable Finance Policy for Banks and Financial Institutions (Bangladesh Bank circular, 22 October 2023), archived copy",
-  "publisher": "Bangladesh Bank (Internet Archive copy)",
-  "year": 2023,
-  "kind": "official",
-  "doc": "copy",
-  "tier": 1,
-  "page": "/fund/banks-regulators/",
-  "url": "https://web.archive.org/web/20260511174013id_/https://www.bb.org.bd/mediaroom/circulars/gbcrd/oct222023sfd03new.pdf",
-  "expect": [
-   "Heat and temperature management",
-   "Air ventilation and circulation efficiency",
-   "Sustainable Finance target is 20% of total loan disbursement",
-   "Refinance Scheme for Environment Friendly Products/Projects/Initiatives (BDT 04 billion)"
-  ],
-  "note": "Staged for Phase 2 of the newest pages, 100x: the primary text behind a line on a /fund/ lens page, or a lead probed for heat, checked before the site uses it. Not published from the inbox."
- },
- {
-  "type": "source",
   "id": "nx-bcbs-framework",
   "title": "A framework for the voluntary disclosure of climate-related financial risks (13 June 2025)",
   "publisher": "Basel Committee on Banking Supervision",

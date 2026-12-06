@@ -30,7 +30,12 @@ function index() { // url -> staged source, across every batch
   if (INDEX) return INDEX; INDEX = new Map();
   for (const b of fs.readdirSync(path.join(ROOT, "data/inbox")).sort()) { const f = path.join(ROOT, "data/inbox", b, "sources.json"); if (!fs.existsSync(f)) continue;
     let list; try { list = JSON.parse(fs.readFileSync(f, "utf8")); } catch { continue; }
-    for (const s of Array.isArray(list) ? list : []) if (s && s.url && !INDEX.has(s.url)) INDEX.set(s.url, s); }
+    for (const s of Array.isArray(list) ? list : []) if (s && s.url && !INDEX.has(s.url) && !String(s.id).startsWith("nx-")) INDEX.set(s.url, s); }
+  // a primary text re-staged in the 100x pass (ids starting nx-) is indexed only at an address no earlier record holds, so
+  // a document keeps the record, title and lead outcome it was first published with
+  for (const b of fs.readdirSync(path.join(ROOT, "data/inbox")).sort()) { const f = path.join(ROOT, "data/inbox", b, "sources.json"); if (!fs.existsSync(f)) continue;
+    let list; try { list = JSON.parse(fs.readFileSync(f, "utf8")); } catch { continue; }
+    for (const s of Array.isArray(list) ? list : []) if (s && s.url && !INDEX.has(s.url) && String(s.id).startsWith("nx-")) INDEX.set(s.url, s); }
   return INDEX;
 }
 // kinds, read from the title, publisher and the staged kind (first match wins)

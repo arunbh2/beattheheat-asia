@@ -1,5 +1,5 @@
 {
- "about": "Leads behind /understand/corporate-esg/ and /act/workplace-heat-law/ examined in Phase 1 of briefs/new-pages-100x-prompt.md, and why no Signals record was written. The rule (the owner's choice, 6 December 2026): a record only where heat is in the document's own text. Read by tools/new-reads.js --leads, which shows each examined lead with its outcome.",
+ "about": "Leads behind the newest pages examined in Phases 1 and 2 of briefs/new-pages-100x-prompt.md, and why no Signals record was written. The rule (the owner's choice, 6 December 2026): a record only where heat is in the document's own text. Read by tools/new-reads.js --leads, which shows each examined lead with its outcome. The financial regulators' leads are in research/2026-12/signals-regulators/outcome.json.",
  "checked": "2026-12-06",
  "leads": [
   {
@@ -15,6 +15,41 @@
    "outcome": "guidance, not a commitment",
    "note": "WHO's questions and answers on workplace heat stress are guidance: they describe risks and Occupational Heat Action Programmes, but commit no government or employer to a dated step. Signals follows commitments, so no record.",
    "next": "None: kept as guidance on the page."
+  },
+  {
+   "id": "pub-2026-in-budget-common-cooling",
+   "probe": "nx-in-budget-pib",
+   "outcome": "not about heat: an industrial utility",
+   "note": "The press release at the address on the shared list (staged as nx-in-budget-pib) is about Chemical Parks announced in the Union Budget 2026-27. The cooling it names is a 'Common cooling system and distribution network' among the shared utilities of a chemical park, process cooling for industry, not protection of people from heat. The shared title, 'Scheme Supporting States in Common Cooling Systems', was not found in the text read. No record and no line.",
+   "next": "None, unless the budget documents themselves name a cooling scheme for people; the Budget speech did not open from here."
+  },
+  {
+   "id": "pub-2025-sg-climate-vouchers",
+   "probe": "nx-sg-cfhp",
+   "outcome": "read, heat not named: household efficiency vouchers",
+   "note": "The programme page (staged as nx-sg-cfhp) describes Climate Vouchers of $400 per eligible household for 12 types of energy- and water-efficient appliances and fittings, valid until 31 December 2027. It does not name heat or cooling. The public finance page now carries one line from it, under buying efficient appliances at public scale. No record: heat is not in the text read, and the programme was launched in 2020.",
+   "next": "Read the list of eligible appliances (the resident guide) for fans and air conditioners."
+  },
+  {
+   "id": "pub-2025-id-nap",
+   "probe": "nx-id-nap",
+   "outcome": "plan names heat; its heat measures not yet read",
+   "note": "The source check found heatwave, heat wave, extreme heat, heat stress and temperature in Indonesia's National Adaptation Plan 2026-2030 (staged as nx-id-nap; it opened on the second run). The plan's own measures were not read from here (the file does not open in this session), so no line is written and no record: a record needs a dated commitment on heat, read in the plan's own words.",
+   "next": "Read the adaptation actions (chapter 5) and the health annex for a heat measure with a lead agency and a date, then propose a Signals record through a research batch."
+  },
+  {
+   "id": "pub-2026-cbga-greenpeace-budget",
+   "probe": "pub-2026-cbga-greenpeace-budget",
+   "outcome": "analysis, not a commitment",
+   "note": "The budget analysis is the primary text itself and its lines on the public finance page passed. It tracks money across Union schemes and reports that India has no dedicated national budget framework for heat; it commits no government to a dated step, so Signals has nothing to follow.",
+   "next": "None: kept as analysis on the page."
+  },
+  {
+   "id": "pub-2026-prayas-heat-notification",
+   "probe": "pub-2026-prayas-heat-notification",
+   "outcome": "analysis, not a commitment",
+   "note": "Prayas's article is the primary text itself and its lines passed. It analyses how notifying heatwaves as a disaster could be put into practice; the commitment it discusses (heatwaves among notified calamities) is already on the page from the Ministry of Home Affairs' answer in Parliament. No separate record.",
+   "next": "None: kept as analysis on the page."
   }
  ]
 }

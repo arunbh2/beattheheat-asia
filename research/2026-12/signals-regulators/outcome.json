@@ -1,27 +1,27 @@
 {
- "about": "What the probe batch 2026-12-signals-regulators found in each financial regulator's document, and why no Signals record was written. The rule (the owner's choice, 6 December 2026): a record only where heat is in the document's own text. Read by tools/new-reads.js --leads, which shows each examined lead with its outcome.",
+ "about": "What the probe batch 2026-12-signals-regulators found in each financial regulator's document, and why no Signals record was written. The rule (the owner's choice, 6 December 2026): a record only where heat is in the document's own text. Read by tools/new-reads.js --leads, which shows each examined lead with its outcome. Updated in Phase 2 of briefs/new-pages-100x-prompt.md, when the documents themselves were read (batch 2026-12-100x-fund).",
  "checked": "2026-12-06",
  "leads": [
   {
    "id": "fin-2026-mas-transition-planning",
-   "probe": "sr-mas-transition",
-   "outcome": "physical risk named, heat not named",
-   "note": "The media release of 5 March 2026 names physical risks and transition risks from climate change; no heat wording (extreme heat, heatwave, heat stress, temperature) was found. The three Guidelines themselves were not read. No record: heat is not in the text read.",
-   "next": "Stage the three Guidelines (PDFs on mas.gov.sg) and probe them for heat."
+   "probe": "nx-mas-tp-banks",
+   "outcome": "guidelines read, physical risk named, heat not named",
+   "note": "The banks' Guidelines themselves (March 2026, staged as nx-mas-tp-banks in batch 2026-12-100x-fund) were read in the source check: they name physical risk, and no heat or temperature wording was found. The guidelines for insurers and asset managers were not read. No record: heat is not in the text read.",
+   "next": "Read the insurers' and asset managers' guidelines for heat when they are reachable."
   },
   {
    "id": "fin-2025-bcbs-voluntary-disclosure",
-   "probe": "sr-bcbs-disclosure",
-   "outcome": "full text not read",
-   "note": "The address is the publication page; it names climate-related financial risks and voluntary disclosure, but neither physical risk nor heat. The 19-page framework was not read. No record.",
-   "next": "Stage the framework PDF on bis.org and probe it for physical risk and heat."
+   "probe": "nx-bcbs-framework",
+   "outcome": "framework read, physical risk named, heat not named",
+   "note": "The framework itself (13 June 2025, staged as nx-bcbs-framework) asks banks to describe the chronic and acute events they select, giving flooding, subsidence, coastal erosion, rising sea levels, hurricanes and wildfires as examples, and leaves the regions subject to physical risk to national supervisors. No heat or temperature wording was found. The page now reads the framework itself. No record: heat is not in the text read, and the framework is voluntary.",
+   "next": "Read national supervisors' adoption of the framework for the hazards they name."
   },
   {
    "id": "fin-2025-irdai-rsso-circular",
-   "probe": "sr-irdai-rsso",
-   "outcome": "full text not read",
-   "note": "The address is a third-party summary of the circular; it covers rural and social sector obligations (Gram Panchayat coverage targets), with no heat, weather or parametric wording found. The circular on irdai.gov.in was not read. No record.",
-   "next": "Stage the circular from irdai.gov.in and probe it for weather, parametric and heat."
+   "probe": "nx-irdai-rsso",
+   "outcome": "circular read, heat not named",
+   "note": "The circular itself (IRDAI/NL/CIR/RSS/85/07/2025, 25 July 2025, staged as nx-irdai-rsso) was read on irdai.gov.in: insurers together cover 25,000 gram panchayats in 2025-26 and 50,000 in 2026-27, toward full saturation, and capture village codes when they underwrite. No parametric, weather or heatwave wording was found. The page now reads the circular itself. No record: heat is not in the text read.",
+   "next": "None for heat in this circular; watch whether a later circular counts weather or parametric cover toward the rural obligation."
   }
  ]
 }

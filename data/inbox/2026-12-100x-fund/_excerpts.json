@@ -1,35 +1,4 @@
 {
- "nx-bb-climate-guide-ar": {
-  "url": "https://web.archive.org/web/20251113102529id_/https://www.bb.org.bd/mediaroom/circulars/gbcrd/nov062025sfd01e.pdf",
-  "status": "OK",
-  "http": 200,
-  "checked": "2026-12-06",
-  "archive": "",
-  "title": "",
-  "found": {
-   "cyclones, flooding, droughts, heat stress": false,
-   "physical risks (e.g., floods, cyclones, heatwaves)": false,
-   "impair asset quality, reduce collateral values": false
-  },
-  "around": [],
-  "opening": "This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 462683188214084305 ."
- },
- "nx-bb-sfd-ar": {
-  "url": "https://web.archive.org/web/20260511174013id_/https://www.bb.org.bd/mediaroom/circulars/gbcrd/oct222023sfd03new.pdf",
-  "status": "OK",
-  "http": 200,
-  "checked": "2026-12-06",
-  "archive": "",
-  "title": "",
-  "found": {
-   "Heat and temperature management": false,
-   "Air ventilation and circulation efficiency": false,
-   "Sustainable Finance target is 20% of total loan disbursement": false,
-   "Refinance Scheme for Environment Friendly Products/Projects/Initiatives (BDT 04 billion)": false
-  },
-  "around": [],
-  "opening": "This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 10812410397311639446."
- },
  "nx-bcbs-framework": {
   "url": "https://www.bis.org/publications/framework-voluntary-disclosure-climate-related-financial-risks.pdf",
   "status": "OK",

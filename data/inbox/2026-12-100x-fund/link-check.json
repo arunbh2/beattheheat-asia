@@ -1,16 +1,5 @@
 {
  "_terms": {
-  "https://web.archive.org/web/20251113102529id_/https://www.bb.org.bd/mediaroom/circulars/gbcrd/nov062025sfd01e.pdf": {
-   "cyclones, flooding, droughts, heat stress": false,
-   "physical risks (e.g., floods, cyclones, heatwaves)": false,
-   "impair asset quality, reduce collateral values": false
-  },
-  "https://web.archive.org/web/20260511174013id_/https://www.bb.org.bd/mediaroom/circulars/gbcrd/oct222023sfd03new.pdf": {
-   "Heat and temperature management": false,
-   "Air ventilation and circulation efficiency": false,
-   "Sustainable Finance target is 20% of total loan disbursement": false,
-   "Refinance Scheme for Environment Friendly Products/Projects/Initiatives (BDT 04 billion)": false
-  },
   "https://www.bis.org/publications/framework-voluntary-disclosure-climate-related-financial-risks.pdf": {
    "A framework for the voluntary disclosure of climate-related financial risks": true,
    "flooding, subsidence, coastal erosion, rising sea levels, hurricanes and wildfires": true,
