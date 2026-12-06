@@ -6373,6 +6373,88 @@
     "/cities/akola/#el-nino"
    ],
    "links": []
+  },
+  {
+   "id": "g-open-maps-1",
+   "kind": "tool",
+   "root": "evidence",
+   "added": "2026-12-06",
+   "pr": 436,
+   "title": "What open maps show, and miss, on every city page",
+   "why": "District and city teams can see where drinking water, toilets, shelters, parks and clinics are marked in OpenStreetMap near their city centre, where the map is still blank, and how to add what is missing before the hot season.",
+   "places": [
+    "india"
+   ],
+   "people": [],
+   "topics": [],
+   "event": {
+    "what": "Counts of five kinds of place tagged in OpenStreetMap within 5 km of each covered city's centre, on each city's own page, with a way to add what is missing",
+    "date": "2026-12-06"
+   },
+   "review": "A count describes the map, not the city; there is no tag for cooling centres, so none are counted; cities are never set side by side",
+   "effort": {
+    "asked": "What do open maps show near each covered city, and where are they blank?",
+    "inbox": "research/2026-12/page-open-data/",
+    "open": "Tagging depends on who has mapped a place; a tag says nothing about whether a place is open, free or working."
+   },
+   "pages": [
+    [
+     "/cities/akola/",
+     "Akola"
+    ],
+    [
+     "/sources/open-data/",
+     "Open data feeds"
+    ]
+   ],
+   "action": [
+    "See what open maps show near Akola",
+    "/cities/akola/#open-map"
+   ],
+   "links": []
+  },
+  {
+   "id": "g-water-pulse-1",
+   "kind": "tool",
+   "root": "evidence",
+   "added": "2026-12-06",
+   "pr": 436,
+   "title": "Compound heat and water stress: modelled water figures on every city page and in the partner API",
+   "why": "City teams can see how wet or dry the land around their city has been lately (rain, drying power, soil moisture, river flow), beside any local report of water supply, and AI agents can read the same figures with a citation.",
+   "places": [
+    "india"
+   ],
+   "people": [],
+   "topics": [],
+   "event": {
+    "what": "A daily water pulse for every covered city at /v1/water/pulse.json, a card on each city page, and two read-only tools in the partner API",
+    "date": "2026-12-06"
+   },
+   "review": "Figures only: modelled for one grid point, never a stress level or a ranking; a missing figure reads Not available, never 0; local reports wait for a partner to confirm",
+   "effort": {
+    "asked": "How wet or dry has the land around each covered city been lately, and what do local reports say about water supply?",
+    "inbox": "data/inbox/2026-12-water-pulse/",
+    "open": "The longer-term baseline (Aqueduct, surface water, JMP) is planned; no local report has been confirmed yet; the reservoir notes for Akola and Jalgaon are held until their source opens with the terms found."
+   },
+   "pages": [
+    [
+     "/cities/akola/#water-pulse",
+     "Akola"
+    ],
+    [
+     "/cities/jalgaon/#water-pulse",
+     "Jalgaon"
+    ],
+    [
+     "/for-ai/",
+     "For AI agents"
+    ]
+   ],
+   "action": [
+    "Read the water figures for Jalgaon",
+    "/cities/jalgaon/#water-pulse"
+   ],
+   "links": []
   }
  ]
 }

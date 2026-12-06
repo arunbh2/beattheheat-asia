@@ -57,6 +57,20 @@
     <summary>City and district teams in Maharashtra's dry interior can read what the record shows for their city, what El Niño has meant for heat in India and the questions to settle before the hot season; readers in every covered city can see heat and El Niño in their local news, and every city is now in Heat futures and on the wet-bulb wall.</summary>
   </entry>
   <entry>
+    <title>What open maps show, and miss, on every city page</title>
+    <link href="https://beattheheat.asia/growing/#g-open-maps-1" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-open-maps-1</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>District and city teams can see where drinking water, toilets, shelters, parks and clinics are marked in OpenStreetMap near their city centre, where the map is still blank, and how to add what is missing before the hot season.</summary>
+  </entry>
+  <entry>
+    <title>Compound heat and water stress: modelled water figures on every city page and in the partner API</title>
+    <link href="https://beattheheat.asia/growing/#g-water-pulse-1" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-water-pulse-1</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>City teams can see how wet or dry the land around their city has been lately (rain, drying power, soil moisture, river flow), beside any local report of water supply, and AI agents can read the same figures with a citation.</summary>
+  </entry>
+  <entry>
     <title>The heat network: research bodies added, and places corrected</title>
     <link href="https://beattheheat.asia/growing/#g-research-ecosystem-1" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-research-ecosystem-1</id>
@@ -202,19 +216,5 @@
     <id>https://beattheheat.asia/growing/#g-q-kidney-persist-2026-11-30</id>
     <updated>2026-11-30T00:00:00Z</updated>
     <summary>A Thai cohort linked prolonged heat at work with later kidney disease in men, while a review argues the cause is still unproven.</summary>
-  </entry>
-  <entry>
-    <title>Nutrition and heat in pregnancy</title>
-    <link href="https://beattheheat.asia/growing/#g-q-pregnancy-heat-2026-11-30" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-q-pregnancy-heat-2026-11-30</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>In Thatta, Pakistan, heat-linked growth restriction was partly weaker among women given nutrition supplements before pregnancy.</summary>
-  </entry>
-  <entry>
-    <title>Drought, heat and partner violence</title>
-    <link href="https://beattheheat.asia/growing/#g-q-heat-ipv-2026-11-30" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-q-heat-ipv-2026-11-30</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>Across 42 low- and middle-income countries, drought and extreme heat were associated with more reported partner violence; why remains untested.</summary>
   </entry>
 </feed>

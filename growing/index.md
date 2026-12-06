@@ -5,7 +5,7 @@ updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 140 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 142 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-140 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+142 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -213,6 +213,59 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [Akola](https://beattheheat.asia/cities/akola/)[Nanded](https://beattheheat.asia/cities/nanded/)[Jalgaon](https://beattheheat.asia/cities/jalgaon/)[Heat futures](https://beattheheat.asia/heat-futures/)[The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Akola%2C%20Nanded%20and%20Jalgaon%20join%20the%20city%20pages%2C%20with%20El%20Ni%C3%B1o%20preparation%20and%20heat%20news%20for%20every%20city&ref=g-maharashtra-cities-1#way-share)
+
+Tool improved · Evidence
+
+### What open maps show, and miss, on every city page
+
+Added 6 December 2026 · Counts of five kinds of place tagged in OpenStreetMap within 5 km of each covered city's centre, on each city's own page, with a way to add what is missing 6 December 2026
+
+Why it matters our readingDistrict and city teams can see where drinking water, toilets, shelters, parks and clinics are marked in OpenStreetMap near their city centre, where the map is still blank, and how to add what is missing before the hot season.
+
+- India
+
+ReviewA count describes the map, not the city; there is no tag for cooling centres, so none are counted; cities are never set side by side.
+
+What it took to add this
+
+- **The question.** What do open maps show near each covered city, and where are they blank?
+
+- **What is still open.** Tagging depends on who has mapped a place; a tag says nothing about whether a place is open, free or working.
+
+See for yourself:
+
+[See what open maps show near Akola](https://beattheheat.asia/cities/akola/#open-map)
+[Akola](https://beattheheat.asia/cities/akola/)[Open data feeds](https://beattheheat.asia/sources/open-data/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=What%20open%20maps%20show%2C%20and%20miss%2C%20on%20every%20city%20page&ref=g-open-maps-1#way-share)
+
+Tool improved · Evidence
+
+### Compound heat and water stress: modelled water figures on every city page and in the partner API
+
+Added 6 December 2026 · A daily water pulse for every covered city at /v1/water/pulse.json, a card on each city page, and two read-only tools in the partner API 6 December 2026
+
+Why it matters our readingCity teams can see how wet or dry the land around their city has been lately (rain, drying power, soil moisture, river flow), beside any local report of water supply, and AI agents can read the same figures with a citation.
+
+- India
+
+ReviewFigures only: modelled for one grid point, never a stress level or a ranking; a missing figure reads Not available, never 0; local reports wait for a partner to confirm. 4 checked · 2 confirmed · 2 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** How wet or dry has the land around each covered city been lately, and what do local reports say about water supply?
+- **The search.** 4 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 2 confirmed, and 2 could not be (1 did not respond, 1 did not show the expected text).
+
+- **What is still open.** The longer-term baseline (Aqueduct, surface water, JMP) is planned; no local report has been confirmed yet; the reservoir notes for Akola and Jalgaon are held until their source opens with the terms found.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-water-pulse//link-check.json)
+
+[Read the water figures for Jalgaon](https://beattheheat.asia/cities/jalgaon/#water-pulse)
+[Akola](https://beattheheat.asia/cities/akola/#water-pulse)[For AI agents](https://beattheheat.asia/for-ai/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Compound%20heat%20and%20water%20stress%3A%20modelled%20water%20figures%20on%20every%20city%20page%20and%20in%20the%20partner%20API&ref=g-water-pulse-1#way-share)
 
 Connection documented · Institutions and plans
 
