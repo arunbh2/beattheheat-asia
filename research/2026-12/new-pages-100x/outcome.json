@@ -1,5 +1,5 @@
 {
- "about": "Leads behind the newest pages examined in Phases 1 and 2 (the money pages, the system lenses and Heat and security) of briefs/new-pages-100x-prompt.md, and why no Signals record was written. The rule (the owner's choice, 6 December 2026): a record only where heat is in the document's own text. Read by tools/new-reads.js --leads, which shows each examined lead with its outcome. The financial regulators' leads are in research/2026-12/signals-regulators/outcome.json.",
+ "about": "Leads behind the newest pages examined in Phases 1 and 2 (the money pages, the system lenses, Heat and security and the report pages) of briefs/new-pages-100x-prompt.md, and why no Signals record was written. The rule (the owner's choice, 6 December 2026): a record only where heat is in the document's own text. Read by tools/new-reads.js --leads, which shows each examined lead with its outcome. The financial regulators' leads are in research/2026-12/signals-regulators/outcome.json.",
  "checked": "2026-12-06",
  "leads": [
   {
@@ -71,6 +71,13 @@
    "outcome": "report, not a commitment",
    "note": "ESCAP's Asia-Pacific Disaster Report 2025 is read on /rising-heat-rising-risk/ and /heat-and-security/; its heat lines passed. Its three ESCAP initiatives are labelled proposals on the page. It commits no government to a dated step. No record.",
    "next": "None: kept as a report on the page; an initiative becomes a record only once a government or ESCAP adopts it with a date."
+  },
+  {
+   "id": "src-he-who-heat",
+   "probe": "src-he-who-heat",
+   "outcome": "guidance, not a commitment",
+   "note": "WHO's fact sheet on climate change, heat and health describes health risks and what helps; it commits no government to a dated step. Signals follows commitments, so no record. Its lines on /rising-heat-rising-risk/ are kept as guidance.",
+   "next": "None: kept as guidance on the page."
   }
  ]
 }

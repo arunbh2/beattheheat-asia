@@ -91,7 +91,7 @@ module.exports = function build({ page, write, esc, ROOT }) {
 
 
   // ---------- /heat-economic-risk/ ----------
-  const docLine = d => { const r = G.get(d.now && G.passed(d.now) ? d.now : d.id); // now: the document at its current address, once it opened return r ? `<li>${ext(r.url, `<i>${esc(d.name)}</i>`)} <span class="sol-note">${esc(d.by)}</span></li>` : ""; };
+  /* d.now: the document at its current address, linked once it opened */ const docLine = d => { const r = G.get(d.now && G.passed(d.now) ? d.now : d.id); return r ? `<li>${ext(r.url, `<i>${esc(d.name)}</i>`)} <span class="sol-note">${esc(d.by)}</span></li>` : ""; };
   const econ = `
   <article class="container br wbh">
     <header class="br-head"><p class="eyebrow">Read for action · insurance, development finance and consulting</p>

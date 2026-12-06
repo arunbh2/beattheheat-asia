@@ -167,7 +167,102 @@ Sources by kind of document:
 
 Open leads (`node tools/new-reads.js --leads`): sec-2025-india-rs-q926 (Government of India, Ministry of Defence (Rajya Sabha), 2025); sec-2025-australia-senate-oni (Parliament of Australia (Senate Environment & Communications Committee), 2025); esc-report (United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), 2025).
 
+## A Livable Future, read for action (/a-livable-future/)
+
+Primary-text pass: Phase 2.
+
+- Lines written: 36.
+- As first published: 36 shown, 0 held back; the shown lines rest on 36 primary text.
+- With the primary-text pass: 36 shown, 0 held back, 0 replaced by a line read from the primary text; the shown lines rest on 36 primary text. A line read from the primary text replaces the summary's line only once its own terms are found.
+
+Sources by kind of document:
+
+- Primary text (1): wb-lf
+
+Open leads (`node tools/new-reads.js --leads`): none.
+
+## Assessing a city's heat risk (/heat-risk-assessment/)
+
+Primary-text pass: Phase 2.
+
+- Lines written: 21.
+- As first published: 21 shown, 0 held back; the shown lines rest on 21 primary text.
+- With the primary-text pass: 21 shown, 0 held back, 0 replaced by a line read from the primary text; the shown lines rest on 21 primary text. A line read from the primary text replaces the summary's line only once its own terms are found.
+
+Sources by kind of document:
+
+- Primary text (1): wb-tn
+
+Open leads (`node tools/new-reads.js --leads`): none.
+
+## How heat harms health, read for action (/heat-health-risks/)
+
+Primary-text pass: Phase 2.
+
+- Lines written: 24.
+- As first published: 24 shown, 0 held back; the shown lines rest on 24 primary text.
+- With the primary-text pass: 24 shown, 0 held back, 0 replaced by a line read from the primary text; the shown lines rest on 24 primary text. A line read from the primary text replaces the summary's line only once its own terms are found.
+
+Sources by kind of document:
+
+- Primary text (2): hr-lancet, hr-lancet-full
+
+Open leads (`node tools/new-reads.js --leads`): none.
+
+## Cooling India, read for action (/cooling-investment-india/)
+
+Primary-text pass: Phase 2.
+
+- Lines written: 27.
+- As first published: 27 shown, 0 held back; the shown lines rest on 26 primary text, 1 publication page.
+- With the primary-text pass: 27 shown, 0 held back, 0 replaced by a line read from the primary text; the shown lines rest on 26 primary text, 1 publication page. A line read from the primary text replaces the summary's line only once its own terms are found.
+
+Sources by kind of document:
+
+- Primary text (1): hr-cooling
+- Copy of the primary text (1): hr-cooling-okr
+- Publication page (1): hr-cooling-pr
+
+Open leads (`node tools/new-reads.js --leads`): none.
+
+## Heat as an economic risk, read for action (/heat-economic-risk/)
+
+Primary-text pass: Phase 2.
+
+- Lines written: 28.
+- As first published: 23 shown, 5 held back; the shown lines rest on 11 primary text, 9 publication page, 3 someone else's summary.
+- With the primary-text pass: 24 shown, 4 held back, 0 replaced by a line read from the primary text; the shown lines rest on 13 primary text, 9 publication page, 2 someone else's summary. A line read from the primary text replaces the summary's line only once its own terms are found.
+
+Sources by kind of document:
+
+- Primary text (8): hr2-army-2022, hr2-imf-2024, hr2-imf-2026, hr2-mck-2020, hr2-nie-2021, hr2-wef-ins, nx-imf-2024, nx-imf-2026
+- Publication page (4): hr2-imf-2026-doi, hr2-imf-2026-page, hr2-mck-2026, hr2-wef-story
+- Someone else's summary (2): hr2-imf-2024-repec, hr2-imf-2026-repec
+
+Held back until their terms are found:
+
+- hr2-imf-2026: would lower growth by ~1.14pp + advanced economies seem less harmed
+- hr2-imf-2026: About 68% of years see at least one heatwave + may not trigger formal emergency declarations
+- hr2-imf-2026: contemporaneous growth impact of storms and heatwaves has attenuated + increased air-conditioning penetration
+- hr2-nie-2021: growing risk of conflict over water and migration + unilaterally test and deploy large-scale solar geoengineering
+
+Open leads (`node tools/new-reads.js --leads`): none.
+
+## Rising heat across Asia and the Pacific, read for action (/rising-heat-rising-risk/)
+
+Primary-text pass: Phase 2.
+
+- Lines written: 27.
+- As first published: 27 shown, 0 held back; the shown lines rest on 27 primary text.
+- With the primary-text pass: 27 shown, 0 held back, 0 replaced by a line read from the primary text; the shown lines rest on 27 primary text. A line read from the primary text replaces the summary's line only once its own terms are found.
+
+Sources by kind of document:
+
+- Primary text (1): esc-report
+
+Open leads (`node tools/new-reads.js --leads`): esc-report (United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), 2025); src-he-who-heat (World Health Organization, 2026).
+
 ## Not yet counted
 
 - Reader questions (research step 4: the four reader groups' questions mapped to each page) come with the decision tools in Phase 3.
-- The report pages join this inventory in the rest of Phase 2.
+- Phase 2 covers every page in this inventory; Phases 3 to 5 add no pages to it.

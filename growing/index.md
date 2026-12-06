@@ -5,7 +5,7 @@ updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 145 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 146 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-145 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+146 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -354,6 +354,31 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia](https://beattheheat.asia/understand/cooling-trap/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20system%20lenses%2C%20read%20from%20the%20primary%20texts&ref=g-100x-systems-1#way-share)
+
+Evidence added · Institutions and plans
+
+### The report pages, checked against the reports where they now live
+
+Added 6 December 2026 · Report pages' sources checked at their current addresses, with lead outcomes 6 December 2026
+
+Why it matters our readingThe report pages already read each report itself. The IMF had moved both working papers read on the heat economic risk page, so the 2024 paper was read again at its current address: its line on hotter springs and farm output now shows, and its link works again.
+
+ReviewA line shows only once its own terms are found; the line's words did not change; nothing here is economic advice. 2 checked · 1 confirmed · 1 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** Do the report pages still rest on the reports themselves, at addresses that open?
+- **The search.** 2 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 1 confirmed, and 1 could not be (1 blocked automated reading).
+
+- **What is still open.** The IMF's 2026 paper refuses GitHub's runners at its current address and has no archived copy yet, so its three lines stay held; the 2021 US National Intelligence Estimate opens from here but not from the runners.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-100x-reports//link-check.json)
+
+[Read heat as an economic risk](https://beattheheat.asia/heat-economic-risk/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20report%20pages%2C%20checked%20against%20the%20reports%20where%20they%20now%20live&ref=g-100x-reports-1#way-share)
 
 Connection documented · Institutions and plans
 

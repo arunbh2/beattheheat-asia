@@ -691,6 +691,240 @@
      "title": "Rising Heat, Rising Risk: Policy Pathways for Regional Resilience (Asia-Pacific Disaster Report 2025)"
     }
    ]
+  },
+  {
+   "slug": "a-livable-future",
+   "title": "A Livable Future, read for action",
+   "lines": 36,
+   "first_published": {
+    "shown": 36,
+    "held": 0,
+    "rests_on": {
+     "primary": 36
+    }
+   },
+   "phase": 2,
+   "after_pass": {
+    "shown": 36,
+    "held": 0,
+    "rests_on": {
+     "primary": 36
+    },
+    "held_lines": []
+   },
+   "sources": {
+    "primary": [
+     "wb-lf"
+    ]
+   },
+   "open_leads": []
+  },
+  {
+   "slug": "heat-risk-assessment",
+   "title": "Assessing a city's heat risk",
+   "lines": 21,
+   "first_published": {
+    "shown": 21,
+    "held": 0,
+    "rests_on": {
+     "primary": 21
+    }
+   },
+   "phase": 2,
+   "after_pass": {
+    "shown": 21,
+    "held": 0,
+    "rests_on": {
+     "primary": 21
+    },
+    "held_lines": []
+   },
+   "sources": {
+    "primary": [
+     "wb-tn"
+    ]
+   },
+   "open_leads": []
+  },
+  {
+   "slug": "heat-health-risks",
+   "title": "How heat harms health, read for action",
+   "lines": 24,
+   "first_published": {
+    "shown": 24,
+    "held": 0,
+    "rests_on": {
+     "primary": 24
+    }
+   },
+   "phase": 2,
+   "after_pass": {
+    "shown": 24,
+    "held": 0,
+    "rests_on": {
+     "primary": 24
+    },
+    "held_lines": []
+   },
+   "sources": {
+    "primary": [
+     "hr-lancet",
+     "hr-lancet-full"
+    ]
+   },
+   "open_leads": []
+  },
+  {
+   "slug": "cooling-investment-india",
+   "title": "Cooling India, read for action",
+   "lines": 27,
+   "first_published": {
+    "shown": 27,
+    "held": 0,
+    "rests_on": {
+     "primary": 26,
+     "page": 1
+    }
+   },
+   "phase": 2,
+   "after_pass": {
+    "shown": 27,
+    "held": 0,
+    "rests_on": {
+     "primary": 26,
+     "page": 1
+    },
+    "held_lines": []
+   },
+   "sources": {
+    "primary": [
+     "hr-cooling"
+    ],
+    "copy": [
+     "hr-cooling-okr"
+    ],
+    "page": [
+     "hr-cooling-pr"
+    ]
+   },
+   "open_leads": []
+  },
+  {
+   "slug": "heat-economic-risk",
+   "title": "Heat as an economic risk, read for action",
+   "lines": 28,
+   "first_published": {
+    "shown": 23,
+    "held": 5,
+    "rests_on": {
+     "primary": 11,
+     "summary": 3,
+     "page": 9
+    }
+   },
+   "phase": 2,
+   "after_pass": {
+    "shown": 24,
+    "held": 4,
+    "rests_on": {
+     "primary": 13,
+     "summary": 2,
+     "page": 9
+    },
+    "held_lines": [
+     {
+      "source": "hr2-imf-2026",
+      "terms": [
+       "would lower growth by ~1.14pp",
+       "advanced economies seem less harmed"
+      ]
+     },
+     {
+      "source": "hr2-imf-2026",
+      "terms": [
+       "About 68% of years see at least one heatwave",
+       "may not trigger formal emergency declarations"
+      ]
+     },
+     {
+      "source": "hr2-imf-2026",
+      "terms": [
+       "contemporaneous growth impact of storms and heatwaves has attenuated",
+       "increased air-conditioning penetration"
+      ]
+     },
+     {
+      "source": "hr2-nie-2021",
+      "terms": [
+       "growing risk of conflict over water and migration",
+       "unilaterally test and deploy large-scale solar geoengineering"
+      ]
+     }
+    ]
+   },
+   "sources": {
+    "primary": [
+     "hr2-army-2022",
+     "hr2-imf-2024",
+     "hr2-imf-2026",
+     "hr2-mck-2020",
+     "hr2-nie-2021",
+     "hr2-wef-ins",
+     "nx-imf-2024",
+     "nx-imf-2026"
+    ],
+    "page": [
+     "hr2-imf-2026-doi",
+     "hr2-imf-2026-page",
+     "hr2-mck-2026",
+     "hr2-wef-story"
+    ],
+    "summary": [
+     "hr2-imf-2024-repec",
+     "hr2-imf-2026-repec"
+    ]
+   },
+   "open_leads": []
+  },
+  {
+   "slug": "rising-heat-rising-risk",
+   "title": "Rising heat across Asia and the Pacific, read for action",
+   "lines": 27,
+   "first_published": {
+    "shown": 27,
+    "held": 0,
+    "rests_on": {
+     "primary": 27
+    }
+   },
+   "phase": 2,
+   "after_pass": {
+    "shown": 27,
+    "held": 0,
+    "rests_on": {
+     "primary": 27
+    },
+    "held_lines": []
+   },
+   "sources": {
+    "primary": [
+     "esc-report"
+    ]
+   },
+   "open_leads": [
+    {
+     "id": "esc-report",
+     "kind": "Policy, plan or guidance",
+     "who": "United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), 2025",
+     "title": "Rising Heat, Rising Risk: Policy Pathways for Regional Resilience (Asia-Pacific Disaster Report 2025)"
+    },
+    {
+     "id": "src-he-who-heat",
+     "kind": "Policy, plan or guidance",
+     "who": "World Health Organization, 2026",
+     "title": "Climate change, heat and health (fact sheet)"
+    }
+   ]
   }
  ]
 }

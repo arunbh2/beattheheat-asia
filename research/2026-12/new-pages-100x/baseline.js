@@ -10,6 +10,11 @@ const fs = require("fs"), path = require("path"), { execFileSync } = require("ch
 const ROOT = path.join(__dirname, "..", "..", ".."), G = require("../../../tools/source-gate.js");
 const T = require("../../../tools/esg-workplace-text.js"), F = require("../../../tools/fund-lenses-text.js");
 const S = require("../../../tools/system-lenses-text.js"), H = require("../../../tools/heat-security-text.js");
+const RT = require("../../../tools/heat-reports-text.js"), W = require("../../../tools/wb-heat-text.js");
+// the World Bank pages name one source per line (a string) and gate with ok(); read them through the same shape
+const WL = c => Object.assign({}, c, { src: [c.src], orig: c });
+const WM = { gate: list => { const shown = [], held = []; list.forEach(c => (W.ok(c.orig || c) ? shown : held).push(c)); return { shown, held }; }, via: c => c.src[0] };
+const W_ALL = () => [...W.FINDINGS, ...W.DONE, W.INTERVENTIONS_CLAIM, W.CLUSTER_CLAIM, W.TENURE, W.DIMENSIONS_CLAIM, ...W.SCHEMES, ...W.READERS.map(r => r.claim).filter(Boolean), ...W.MARKET, W.ELSEWHERE, ...W.LIMITS, W.LEVELS_CLAIM, W.PRELIM_Q_CLAIM, W.CHANNELS, ...W.PROCESS, ...W.QUESTIONS].map(WL);
 
 // the kind of each document, an editorial reading of what the address holds: the primary text itself (a law,
 // regulation, official notice, report or study), a copy of it hosted elsewhere, an official programme's guide to the law,
@@ -31,7 +36,10 @@ const DOC = {
   // the system lenses and Heat and security (Phase 2b): an organisation's own news post or programme page about its own
   // work is read as the primary text for what it says it did; these are the rest
   "agri-2026-iied-informal-wages-kidney": "page", "cool-2026-iecc-berkeley-india-ac": "page", "cool-2025-clasp-india-iseer-2026": "page",
-  "agri-2024-nsu-poultry-roof-paint": "page", "cool-2026-iea-india-night-cooling": "primary"
+  "agri-2024-nsu-poultry-roof-paint": "page", "cool-2026-iea-india-night-cooling": "primary",
+  // the report pages (Phase 2c): publication pages, records and press releases beside the reports themselves
+  "hr-cooling-pr": "page", "hr2-imf-2026-page": "page", "hr2-imf-2026-doi": "page", "hr2-imf-2026-repec": "summary", "hr2-imf-2024-repec": "summary",
+  "hr-cooling-okr": "copy", "hr2-wef-story": "page", "hr2-mck-2026": "page"
 };
 const KIND = { primary: "Primary text", copy: "Copy of the primary text", guide: "Official programme's guide", page: "Publication page", summary: "Someone else's summary" };
 const doc = (id, P) => (G.get(id) || {}).doc || DOC[id] || (P && P.primaryByDefault ? "primary" : "unclassified");
@@ -47,7 +55,11 @@ const PAGES = [
   ...F.PAGES.map(p => ({ slug: p.slug, title: p.title, sections: [{ list: p.TABLE.rows }, ...p.SECTIONS], M: F, primaryByDefault: true, phase: 2 })),
   // Phase 2b: the system lenses and Heat and security
   ...S.PAGES.map(p => ({ slug: p.slug, title: p.title, sections: [{ list: p.TABLE.rows }, ...p.SECTIONS], M: S, primaryByDefault: true, phase: 2 })),
-  { slug: H.PAGE.slug, title: H.PAGE.title, sections: H.SECTIONS, M: H, primaryByDefault: true, phase: 2 }
+  { slug: H.PAGE.slug, title: H.PAGE.title, sections: H.SECTIONS, M: H, primaryByDefault: true, phase: 2 },
+  // Phase 2c: the report pages, each read from its report (a line resting on a report's publication page counts as page)
+  { slug: W.LF.slug, title: W.LF.title, sections: [{ list: W_ALL().filter(c => c.src[0] === W.LF.src) }], M: WM, primaryByDefault: true, phase: 2 },
+  { slug: W.TN.slug, title: W.TN.title, sections: [{ list: W_ALL().filter(c => c.src[0] === W.TN.src) }], M: WM, primaryByDefault: true, phase: 2 },
+  ...[[RT.LAN, RT.ALL_LAN], [RT.COOL, RT.ALL_COOL], [RT.ECON, RT.ALL_ECON], [RT.ESC, RT.ALL_ESC]].map(([P, all]) => ({ slug: P.slug, title: P.title, sections: [{ list: all() }], M: RT, primaryByDefault: true, phase: 2 }))
 ].map(P => Object.assign({ M: T, phase: 1 }, P));
 // the lines as first published: no replacing line, and each line read only through its first-published sources
 const first = list => list.filter(c => !c.over && !c.src.every(s => s.startsWith("nx-"))).map(c => Object.assign({}, c, { src: c.src.filter(s => !s.startsWith("nx-")) }));
@@ -87,6 +99,6 @@ for (const p of pages) {
     `| Country | As first published | With the primary-text pass |`, `| --- | --- | --- |`, ...p.countries.map(c => `| ${c.country} | ${c.first_published ? "yes" : "no"} | ${c.after_pass ? "yes" : "no"} |`), "");
   md.push(`Open leads (\`node tools/new-reads.js --leads\`): ${p.open_leads.length ? p.open_leads.map(l => `${l.id} (${l.who})`).join("; ") : "none"}.`, "");
 }
-md.push(`## Not yet counted`, "", `- Reader questions (research step 4: the four reader groups' questions mapped to each page) come with the decision tools in Phase 3.`, `- The report pages join this inventory in the rest of Phase 2.`, "");
+md.push(`## Not yet counted`, "", `- Reader questions (research step 4: the four reader groups' questions mapped to each page) come with the decision tools in Phase 3.`, `- Phase 2 covers every page in this inventory; Phases 3 to 5 add no pages to it.`, "");
 fs.writeFileSync(path.join(__dirname, "BASELINE.md"), md.join("\n"));
 console.log(pages.map(p => `${p.slug}: ${p.first_published.shown} lines shown as first published, ${p.after_pass.shown} of ${p.lines} with the primary-text pass`).join("\n"));

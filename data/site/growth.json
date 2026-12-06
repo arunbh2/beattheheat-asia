@@ -6576,6 +6576,39 @@
     "/understand/food-and-agriculture/"
    ],
    "links": []
+  },
+  {
+   "id": "g-100x-reports-1",
+   "kind": "evidence",
+   "root": "institutions",
+   "added": "2026-12-06",
+   "pr": 440,
+   "title": "The report pages, checked against the reports where they now live",
+   "why": "The report pages already read each report itself. The IMF had moved both working papers read on the heat economic risk page, so the 2024 paper was read again at its current address: its line on hotter springs and farm output now shows, and its link works again.",
+   "places": [],
+   "people": [],
+   "topics": [],
+   "event": {
+    "what": "Report pages' sources checked at their current addresses, with lead outcomes",
+    "date": "2026-12-06"
+   },
+   "review": "A line shows only once its own terms are found; the line's words did not change; nothing here is economic advice",
+   "effort": {
+    "asked": "Do the report pages still rest on the reports themselves, at addresses that open?",
+    "inbox": "data/inbox/2026-12-100x-reports/",
+    "open": "The IMF's 2026 paper refuses GitHub's runners at its current address and has no archived copy yet, so its three lines stay held; the 2021 US National Intelligence Estimate opens from here but not from the runners."
+   },
+   "pages": [
+    [
+     "/heat-economic-risk/",
+     "Heat as an economic risk, read for action"
+    ]
+   ],
+   "action": [
+    "Read heat as an economic risk",
+    "/heat-economic-risk/"
+   ],
+   "links": []
   }
  ]
 }
