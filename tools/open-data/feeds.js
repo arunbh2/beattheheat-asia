@@ -101,13 +101,13 @@ const FEEDS = {
     licence: "Open Database Licence (ODbL) 1.0; © OpenStreetMap contributors", cadence: "monthly",
     coverage: "Counts what volunteers and local mappers have tagged within 5 km of each city's centre, not what exists: tagging depends on who has mapped a place, so a low count describes the map, not the city. There is no agreed tag for cooling centres, so none are counted, and a tag says nothing about whether a place is open, free, working or reachable. Each city appears on its own page only, never side by side.",
     async fetch(get) {
-      // one city at a time, gently: one question per city (five counts), three public servers in turn, a ten-minute budget.
+      // one city at a time, gently: one question per city (five counts), the main public server twice, then two others, a ten-minute budget.
       // Cities never read come first, then the oldest; a city read in the last 20 days is skipped, so the six-hourly run
       // fills gaps a few cities at a time and asks nothing once every city is fresh. A city not reached keeps its last counts.
       const R = 5000, rows = [], HOSTS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter", "https://overpass.kumi.systems/api/interpreter"];
       let prev = []; try { prev = JSON.parse(require("fs").readFileSync(require("path").join(__dirname, "..", "..", "data", "live", "osm-places.json"), "utf8")).data || []; } catch (e) { /* first run */ }
       const until = Date.now() + 10 * 60e3, FRESH = 20 * 864e5, last = id => { const r = prev.find(x => x.city === id); return r ? Date.parse(r.map_as_of) || 0 : -1; };
-      const ask = async q => { for (const h of HOSTS) { try { const j = await get(h + "?data=" + encodeURIComponent(q), "json", 1); const e = (j.elements || []).filter(x => x.type === "count"); if (e.length === OSM_TAGS.length && e.every(x => Number.isFinite(Number(x.tags.total)))) return { n: e.map(x => Number(x.tags.total)), base: (j.osm3s || {}).timestamp_osm_base }; console.log(`  ${new URL(h).host}: ${e.length} of ${OSM_TAGS.length} counts; ${String(j.remark || "no remark").slice(0, 120)}`); } catch (e) { console.log(`  ${new URL(h).host}: ${String(e.message).slice(0, 80)}`); } } return null; };
+      const ask = async q => { for (const h of [HOSTS[0], ...HOSTS]) { if (h === HOSTS[0]) await new Promise(res => setTimeout(res, 5000)); try { const j = await get(h + "?data=" + encodeURIComponent(q), "json", 1); const e = (j.elements || []).filter(x => x.type === "count"); if (e.length === OSM_TAGS.length && e.every(x => Number.isFinite(Number(x.tags.total)))) return { n: e.map(x => Number(x.tags.total)), base: (j.osm3s || {}).timestamp_osm_base }; console.log(`  ${new URL(h).host}: ${e.length} of ${OSM_TAGS.length} counts; ${String(j.remark || "no remark").slice(0, 120)}`); } catch (e) { console.log(`  ${new URL(h).host}: ${String(e.message).slice(0, 80)}`); } } return null; };
       const cities = require("../../data/core/LIVE_CITIES.json"), order = cities.slice().sort((a, b) => last(a.id) - last(b.id)), got = {};
       for (const c of order) {
         if (Date.now() - last(c.id) < FRESH) continue;
