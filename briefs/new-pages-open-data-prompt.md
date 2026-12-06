@@ -64,6 +64,12 @@ So the question is: **which open, keyless datasets and APIs would let each page 
 - Each panel handles loading (build time, so none), stale data (shown with its date), missing country ("Not reported in this source"), and an empty source.
 - A short "Data used here" list under the sources, linking `/sources/open-data/`.
 
+### Thin records first (decided 6 December 2026; the owner left it to judgement)
+- Every city-level feed (Open-Meteo cooling degree days and working hours above a WBGT estimate, OpenStreetMap tags, GHSL urban centres, NASA POWER at foodshed points) covers every city in `LIVE_CITIES` from its first run, Akola, Nanded and Jalgaon included, and is built and checked against those three first, because their records are the thinnest.
+- On those city pages a panel sits beside the record, never in place of it: an open figure is labelled modelled or tagged and dated, and never fills a "Not found yet" line about what the sources say (a modelled count of hot hours is not a finding that heat reaches outdoor workers).
+- Country panels show India's figures on the three city pages with the line "These figures are for India as a whole, not for [city]".
+- `tools/check-page-data.js` fails if any covered city is missing from a city-level feed, or if a thin-record line changes because a panel was added.
+
 ## 6. Checks
 - Extend `tools/check-open-data.js`: each new feed has source, licence, cadence and limits; last-good behaviour on a failed fetch; nothing written when only the time changes.
 - A new `tools/check-page-data.js`: each panel shows only feeds that exist, keeps each figure's year, sorts countries alphabetically, and carries the "what it is not" line.
