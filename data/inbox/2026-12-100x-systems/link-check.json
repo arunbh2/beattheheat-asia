@@ -1,0 +1,29 @@
+{
+ "_terms": {
+  "https://www.iied.org/sites/default/files/pdfs/2026-07/22750iied.pdf": {
+   "survey of 538 informal worker households across three heat-exposed cities": true,
+   "Agra, Ajmer and Delhi": true,
+   "18.7% of workers reported symptoms consistent with AKI": true,
+   "15.59 billion workdays and US$78.02 billion in lost wages each year": true,
+   "close to 2% of GDP": true
+  },
+  "https://iecc.gspp.berkeley.edu/wp-content/uploads/2026/05/IECC-Beating-the-Heat-AC-Efficiency-Report-May26.pdf": {
+   "AC-driven peak demand could reach 120 GW by 2030 and 180 GW by 2035": true,
+   "Even with all under-construction generation and storage projects online, power shortages are expected as early as 2028": true
+  },
+  "https://api.crossref.org/works/10.3126/jdse.v9i01.70609": {
+   "Heat accumulation was significantly reduced by coating corrugated-iron sheets with red rust-proofing": true,
+   "Painting the poultry sheds with red rust-proof paint could be a viable mitigation measure": true
+  },
+  "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/CRA48P/Report": {
+   "Climate Risk Assessment": true,
+   "heat": false,
+   "heatwave": false,
+   "extreme heat": false
+  }
+ },
+ "https://www.iied.org/sites/default/files/pdfs/2026-07/22750iied.pdf": "OK",
+ "https://iecc.gspp.berkeley.edu/wp-content/uploads/2026/05/IECC-Beating-the-Heat-AC-Efficiency-Report-May26.pdf": "OK",
+ "https://api.crossref.org/works/10.3126/jdse.v9i01.70609": "OK",
+ "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/CRA48P/Report": "OK"
+}

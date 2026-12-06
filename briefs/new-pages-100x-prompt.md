@@ -1,6 +1,6 @@
 # The newest pages, 100x
 
-**Implementation brief, written for the agent that will carry it out. Status: drafted on 6 December 2026; the owner said go on 6 December 2026. Phase 1 (workplace and corporate pages) is done, and Phase 2 has done the money pages: see `research/2026-12/new-pages-100x/BASELINE.md`. The systems and report pages of Phase 2, and Phases 3 to 5, are not started.**
+**Implementation brief, written for the agent that will carry it out. Status: drafted on 6 December 2026; the owner said go on 6 December 2026. Phase 1 (workplace and corporate pages) is done, and Phase 2 has done the money pages and the systems pages (the cooling and food lenses and Heat and security): see `research/2026-12/new-pages-100x/BASELINE.md`. The report pages of Phase 2, and Phases 3 to 5, are not started.**
 
 ---
 

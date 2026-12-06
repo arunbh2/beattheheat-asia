@@ -5,7 +5,7 @@ updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 144 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 145 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-144 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+145 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -325,6 +325,35 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [Public finance and procurement](https://beattheheat.asia/fund/public-finance/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20money%20lenses%2C%20read%20from%20the%20primary%20texts&ref=g-100x-money-1#way-share)
+
+Evidence added · Institutions and plans
+
+### The system lenses, read from the primary texts
+
+Added 6 December 2026 · Primary texts read for the cooling trap, the food system lens and Heat and security, with lead outcomes 6 December 2026
+
+Why it matters our readingLines on the cooling and food lenses that rested on a news post or a publication page now rest on the IIED report and the UC Berkeley working paper themselves, the poultry roof study shows from its registered abstract, and a line that said households reported acute kidney injury now gives the report's own words: workers reporting symptoms consistent with it.
+
+- India
+- Bangladesh
+
+ReviewA line read from the primary text replaces the earlier line only once its own terms are found; a changed meaning is logged on /corrections/; no Signals record without heat in the document's own text. 4 checked · 4 confirmed.
+
+What it took to add this
+
+- **The question.** What do the reports and studies behind the system lenses say in their own words, where the pages first rested on summaries?
+- **The search.** 4 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 4 confirmed.
+
+- **What is still open.** The IEA commentary on night-time demand refuses GitHub's runners, and no Ministry of Power release was found for the 270.82 GW peak, so that line stays held; the Australian Senate committee's chapters were not read.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-100x-systems//link-check.json)
+
+[Read how heat reaches the food system](https://beattheheat.asia/understand/food-and-agriculture/)
+[The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia](https://beattheheat.asia/understand/cooling-trap/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20system%20lenses%2C%20read%20from%20the%20primary%20texts&ref=g-100x-systems-1#way-share)
 
 Connection documented · Institutions and plans
 

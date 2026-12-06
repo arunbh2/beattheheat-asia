@@ -514,6 +514,183 @@
     ]
    },
    "open_leads": []
+  },
+  {
+   "slug": "understand/cooling-trap",
+   "title": "The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia",
+   "lines": 23,
+   "first_published": {
+    "shown": 21,
+    "held": 1,
+    "rests_on": {
+     "primary": 18,
+     "page": 2,
+     "copy": 1
+    }
+   },
+   "phase": 2,
+   "after_pass": {
+    "shown": 21,
+    "held": 1,
+    "rests_on": {
+     "primary": 19,
+     "page": 1,
+     "copy": 1
+    },
+    "held_lines": [
+     {
+      "source": "cool-2026-iea-india-night-cooling",
+      "terms": [
+       "270 GW"
+      ]
+     }
+    ]
+   },
+   "sources": {
+    "primary": [
+     "cool-2019-moefcc-icap",
+     "cool-2023-unep-clasp-sea-dumping",
+     "cool-2024-th-dede-meps",
+     "cool-2024-wb-ifc-cooler-finance",
+     "cool-2025-bee-dcs-roadmap",
+     "cool-2025-ceew-ac-technician-skilling",
+     "cool-2025-derc-tpddl-dsm",
+     "cool-2025-ieefa-india-peak-power",
+     "cool-2025-unep-global-cooling-watch",
+     "cool-2025-voltas-annual-report",
+     "cool-2025-wb-cooler-bangkok",
+     "cool-2026-ace-asean-gpp-rac",
+     "cool-2026-eesl-corporate-presentation",
+     "cool-2026-iea-india-night-cooling",
+     "cool-2026-niti-buildings-netzero",
+     "hr-cooling",
+     "nx-iecc-ac-paper",
+     "src-gl-l3-s13"
+    ],
+    "page": [
+     "cool-2025-clasp-india-iseer-2026",
+     "cool-2026-iecc-berkeley-india-ac"
+    ],
+    "copy": [
+     "pub-2025-vn-ncap"
+    ]
+   },
+   "open_leads": []
+  },
+  {
+   "slug": "understand/food-and-agriculture",
+   "title": "From seed to plate: extreme heat across South and Southeast Asia's food system",
+   "lines": 34,
+   "first_published": {
+    "shown": 30,
+    "held": 1,
+    "rests_on": {
+     "primary": 28,
+     "page": 2
+    }
+   },
+   "phase": 2,
+   "after_pass": {
+    "shown": 31,
+    "held": 0,
+    "rests_on": {
+     "primary": 30,
+     "copy": 1
+    },
+    "held_lines": []
+   },
+   "sources": {
+    "primary": [
+     "agri-2022-cimmyt-wheat-vs-heat",
+     "agri-2022-icar-crida-heatwave",
+     "agri-2022-jvas-murrah-buffalo-thi",
+     "agri-2022-usda-fas-india-wheat",
+     "agri-2024-adb-climate-report",
+     "agri-2024-frontiers-bd-aquaculture",
+     "agri-2024-icrier-post-harvest-loss",
+     "agri-2024-mrc-mekong-fisheries",
+     "agri-2024-preethi-rwbcis-maharashtra",
+     "agri-2024-wb-esmap-offgrid-cooling",
+     "agri-2025-cgiar-odisha-seeds",
+     "agri-2025-giz-hp-solar-cold-storage",
+     "agri-2025-icrisat-dryland-crops",
+     "agri-2025-nccd-cold-chain-transition",
+     "agri-2025-rbi-vegetable-inflation",
+     "agri-2026-cetex-india-food-inflation",
+     "agri-2026-fao-cambodia-asis",
+     "agri-2026-fao-wmo-extreme-heat",
+     "agri-2026-irri-hybrid-rice",
+     "agri-2026-lok-sabha-q25-pmfby",
+     "agri-2026-unep-india-cold-chain",
+     "nx-iied-too-hot"
+    ],
+    "page": [
+     "agri-2024-nsu-poultry-roof-paint",
+     "agri-2026-iied-informal-wages-kidney"
+    ],
+    "copy": [
+     "nx-nsu-poultry-abstract"
+    ]
+   },
+   "open_leads": []
+  },
+  {
+   "slug": "heat-and-security",
+   "title": "Heat and security: what defence documents see, and what they miss",
+   "lines": 19,
+   "first_published": {
+    "shown": 19,
+    "held": 0,
+    "rests_on": {
+     "primary": 19
+    }
+   },
+   "phase": 2,
+   "after_pass": {
+    "shown": 19,
+    "held": 0,
+    "rests_on": {
+     "primary": 19
+    },
+    "held_lines": []
+   },
+   "sources": {
+    "primary": [
+     "sec-2021-odni-nie",
+     "sec-2021-uk-ir",
+     "sec-2022-uscc-china-energy",
+     "sec-2023-eu-nexus",
+     "sec-2023-singapore-hrpc",
+     "sec-2024-dod-cap",
+     "sec-2024-india-pib-heatclothing",
+     "sec-2024-nato-impact",
+     "sec-2025-germany-nike",
+     "sec-2025-india-rs-q926",
+     "sec-2025-netherlands-nctv",
+     "sec-2026-uk-five-eyes-tor",
+     "src-hi-vecellio2022"
+    ]
+   },
+   "open_leads": [
+    {
+     "id": "sec-2025-india-rs-q926",
+     "kind": "Policy, plan or guidance",
+     "who": "Government of India, Ministry of Defence (Rajya Sabha), 2025",
+     "title": "Rajya Sabha Unstarred Question No. 926 on Climate & Defence Readiness"
+    },
+    {
+     "id": "sec-2025-australia-senate-oni",
+     "kind": "Policy, plan or guidance",
+     "who": "Parliament of Australia (Senate Environment & Communications Committee), 2025",
+     "title": "Senate Inquiry Report: Climate Risk Assessment"
+    },
+    {
+     "id": "esc-report",
+     "kind": "Policy, plan or guidance",
+     "who": "United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), 2025",
+     "title": "Rising Heat, Rising Risk: Policy Pathways for Regional Resilience (Asia-Pacific Disaster Report 2025)"
+    }
+   ]
   }
  ]
 }

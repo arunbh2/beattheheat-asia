@@ -1,7 +1,7 @@
 ---
 title: "State of the field: November 2026"
 url: https://beattheheat.asia/whats-new/2026-11/
-updated: 2026-12-04
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 

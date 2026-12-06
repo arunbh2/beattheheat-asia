@@ -1333,7 +1333,7 @@ FindingLatest development July 2026
 
 International Institute for Environment and Development India
 
-IIED surveyed 538 informal worker households in three Indian cities; nearly a fifth (18.7%) reported symptoms of acute kidney injury. Extrapolated nationally, heat's cost in lost wages is estimated at US$78 billion, equivalent to 1.99% of India's GDP in 2024, IIED finds.
+IIED's survey of 538 informal worker households across three heat-exposed cities, Agra, Ajmer and Delhi, found that 18.7% of workers reported symptoms consistent with acute kidney injury (a symptom survey, not a diagnosis). Extrapolated nationally, heat exposure costs India's informal workforce 15.59 billion workdays and US$78.02 billion in lost wages each year, close to 2% of GDP, IIED estimates.
 
 What to watchA finding, not a commitment: watch whether heat rules and income support reach informal workers.
 

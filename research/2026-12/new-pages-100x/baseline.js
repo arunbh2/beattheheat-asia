@@ -9,6 +9,7 @@
 const fs = require("fs"), path = require("path"), { execFileSync } = require("child_process");
 const ROOT = path.join(__dirname, "..", "..", ".."), G = require("../../../tools/source-gate.js");
 const T = require("../../../tools/esg-workplace-text.js"), F = require("../../../tools/fund-lenses-text.js");
+const S = require("../../../tools/system-lenses-text.js"), H = require("../../../tools/heat-security-text.js");
 
 // the kind of each document, an editorial reading of what the address holds: the primary text itself (a law,
 // regulation, official notice, report or study), a copy of it hosted elsewhere, an official programme's guide to the law,
@@ -26,7 +27,11 @@ const DOC = {
   // the Fund lenses (Phase 2a): the documents that are not the primary text itself; every other document they cite is
   "fin-2025-bcbs-voluntary-disclosure": "page", "fin-2025-irdai-rsso-circular": "summary", "fin-2026-mongabay-banks-heat-commentary": "summary",
   "fin-2025-celcius-series-b": "summary", "fin-2026-earthshot-mht": "summary", "fin-2026-ojk-cbra-crms": "page", "pub-2026-sg-bca-ee-study": "page",
-  "fin-2025-adb-ventures-fund-2": "page", "fin-2024-adb-ifcap": "page", "pub-2026-imf-sri-lanka-eff": "copy", "pub-2025-vn-ncap": "copy"
+  "fin-2025-adb-ventures-fund-2": "page", "fin-2024-adb-ifcap": "page", "pub-2026-imf-sri-lanka-eff": "copy", "pub-2025-vn-ncap": "copy",
+  // the system lenses and Heat and security (Phase 2b): an organisation's own news post or programme page about its own
+  // work is read as the primary text for what it says it did; these are the rest
+  "agri-2026-iied-informal-wages-kidney": "page", "cool-2026-iecc-berkeley-india-ac": "page", "cool-2025-clasp-india-iseer-2026": "page",
+  "agri-2024-nsu-poultry-roof-paint": "page", "cool-2026-iea-india-night-cooling": "primary"
 };
 const KIND = { primary: "Primary text", copy: "Copy of the primary text", guide: "Official programme's guide", page: "Publication page", summary: "Someone else's summary" };
 const doc = (id, P) => (G.get(id) || {}).doc || DOC[id] || (P && P.primaryByDefault ? "primary" : "unclassified");
@@ -39,7 +44,10 @@ const PAGES = [
   { slug: T.ESG.slug, title: T.ESG.title, sections: T.ESG_SECTIONS },
   { slug: T.LAW.slug, title: T.LAW.title, sections: T.LAW_SECTIONS, countries: true },
   // Phase 2a: the Fund lenses, each page's table rows counted as lines
-  ...F.PAGES.map(p => ({ slug: p.slug, title: p.title, sections: [{ list: p.TABLE.rows }, ...p.SECTIONS], M: F, primaryByDefault: true, phase: 2 }))
+  ...F.PAGES.map(p => ({ slug: p.slug, title: p.title, sections: [{ list: p.TABLE.rows }, ...p.SECTIONS], M: F, primaryByDefault: true, phase: 2 })),
+  // Phase 2b: the system lenses and Heat and security
+  ...S.PAGES.map(p => ({ slug: p.slug, title: p.title, sections: [{ list: p.TABLE.rows }, ...p.SECTIONS], M: S, primaryByDefault: true, phase: 2 })),
+  { slug: H.PAGE.slug, title: H.PAGE.title, sections: H.SECTIONS, M: H, primaryByDefault: true, phase: 2 }
 ].map(P => Object.assign({ M: T, phase: 1 }, P));
 // the lines as first published: no replacing line, and each line read only through its first-published sources
 const first = list => list.filter(c => !c.over && !c.src.every(s => s.startsWith("nx-"))).map(c => Object.assign({}, c, { src: c.src.filter(s => !s.startsWith("nx-")) }));
@@ -79,6 +87,6 @@ for (const p of pages) {
     `| Country | As first published | With the primary-text pass |`, `| --- | --- | --- |`, ...p.countries.map(c => `| ${c.country} | ${c.first_published ? "yes" : "no"} | ${c.after_pass ? "yes" : "no"} |`), "");
   md.push(`Open leads (\`node tools/new-reads.js --leads\`): ${p.open_leads.length ? p.open_leads.map(l => `${l.id} (${l.who})`).join("; ") : "none"}.`, "");
 }
-md.push(`## Not yet counted`, "", `- Reader questions (research step 4: the four reader groups' questions mapped to each page) come with the decision tools in Phase 3.`, `- The systems and report pages join this inventory in the rest of Phase 2.`, "");
+md.push(`## Not yet counted`, "", `- Reader questions (research step 4: the four reader groups' questions mapped to each page) come with the decision tools in Phase 3.`, `- The report pages join this inventory in the rest of Phase 2.`, "");
 fs.writeFileSync(path.join(__dirname, "BASELINE.md"), md.join("\n"));
 console.log(pages.map(p => `${p.slug}: ${p.first_published.shown} lines shown as first published, ${p.after_pass.shown} of ${p.lines} with the primary-text pass`).join("\n"));
