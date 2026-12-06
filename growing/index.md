@@ -5,7 +5,7 @@ updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 138 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 140 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-138 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 13 connections documented and 19 questions opened. Beneath them, 1,157 works the commons draws on carry a publication date, and 808 are still being dated.
+140 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -157,6 +157,62 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Corporate%20ESG%20and%20workplace%20heat%20law%2C%20read%20side%20by%20side&ref=g-esg-workplace-1#way-share)
+
+Connection documented · Institutions and plans
+
+### The laws, rules and reports behind the newest pages, on News and Signals
+
+Added 6 December 2026 · A list of the documents behind the newest sections on /news/, and new Signals records on workplace heat rules, corporate reporting, disaster finance and cooling 6 December 2026
+
+Why it matters our readingReaders who follow the news can see the laws, regulations, policies and reports the newest sections read, and follow the commitments among them step by step on Signals.
+
+- South and Southeast Asia
+
+ReviewA document is listed only once it opened in the source check with its words found; each Signals record stands on terms the check found. 31 checked · 26 confirmed · 5 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** Which laws, rules, policies and reports do the newest sections rest on, and which of them are commitments worth following?
+- **The search.** 31 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 26 confirmed, and 5 could not be (2 blocked automated reading, 3 did not show the expected text).
+
+- **What is still open.** Documents that could not be checked automatically are not listed.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-esg-workplace//link-check.json)
+
+[Follow the commitments on Signals](https://beattheheat.asia/signals/)
+[Behind the newest pages](https://beattheheat.asia/news/#new-reads)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20laws%2C%20rules%20and%20reports%20behind%20the%20newest%20pages%2C%20on%20News%20and%20Signals&ref=g-news-reads-1#way-share)
+
+Evidence added · Evidence
+
+### Akola, Nanded and Jalgaon join the city pages, with El Niño preparation and heat news for every city
+
+Added 6 December 2026 · Three city pages for Akola, Nanded and Jalgaon with an El Niño section each, a heat and El Niño news section on every city page, and every city in Heat futures and on the wet-bulb wall 6 December 2026
+
+Why it matters our readingCity and district teams in Maharashtra's dry interior can read what the record shows for their city, what El Niño has meant for heat in India and the questions to settle before the hot season; readers in every covered city can see heat and El Niño in their local news, and every city is now in Heat futures and on the wet-bulb wall.
+
+- India
+
+ReviewEach city line rests on a source the content check opened with its terms found; El Niño lines rest on confirmed claims; headlines are shown as published, never translated, and describe the news sources, not the city. 86 checked · 81 confirmed · 5 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** What does the record show about heat in Akola, Nanded and Jalgaon, and what is worth preparing before an El Niño hot season?
+- **The search.** 86 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 81 confirmed, and 5 could not be (3 did not respond, 2 did not show the expected text).
+
+- **What is still open.** No weather station near the three cities has enough complete years for a station history; the regional background is shown instead.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-city-heat//link-check.json)
+
+[Read the El Niño section for Akola](https://beattheheat.asia/cities/akola/#el-nino)
+[Akola](https://beattheheat.asia/cities/akola/)[Nanded](https://beattheheat.asia/cities/nanded/)[Jalgaon](https://beattheheat.asia/cities/jalgaon/)[Heat futures](https://beattheheat.asia/heat-futures/)[The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Akola%2C%20Nanded%20and%20Jalgaon%20join%20the%20city%20pages%2C%20with%20El%20Ni%C3%B1o%20preparation%20and%20heat%20news%20for%20every%20city&ref=g-maharashtra-cities-1#way-share)
 
 Connection documented · Institutions and plans
 
@@ -2682,14 +2738,14 @@ Why it matters our readingEach city page now shows an estimated heat stress (WBG
 - Heat action plans
 - Heat-safe work
 
-ReviewThe method, its limits and the data sources each opened with every term found; on the day of the check the estimate for Singapore read higher than every measured station, as the method's own caveats lead one to expect in cloud. 71 checked · 62 confirmed · 9 not confirmed, each recorded.
+ReviewThe method, its limits and the data sources each opened with every term found; on the day of the check the estimate for Singapore read higher than every measured station, as the method's own caveats lead one to expect in cloud. 86 checked · 81 confirmed · 5 not confirmed, each recorded.
 
 What it took to add this
 
 - **The question.** How hot will it feel to work outdoors in this city today and over the next three days, and what is that based on?
-- **The search.** 71 sources were gathered for checking.
+- **The search.** 86 sources were gathered for checking.
 
-- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 62 confirmed, and 9 could not be (2 blocked automated reading, 3 did not respond, 4 did not show the expected text).
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 81 confirmed, and 5 could not be (3 did not respond, 2 did not show the expected text).
 - **What we set aside.** 34 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Whether a fuller method that also uses sun and wind can be added without a new service.
@@ -2718,15 +2774,15 @@ Why it matters our readingKolkata, Chennai, Hyderabad, Bengaluru and Bhubaneswar
 - Workers in heat-exposed jobs
 - Heat action plans
 
-Review27 sources staged and opened; 21 passed with every term found and only those are cited; six failed or were blocked and nothing rests on them. 71 checked · 62 confirmed · 9 not confirmed, each recorded.
+Review27 sources staged and opened; 21 passed with every term found and only those are cited; six failed or were blocked and nothing rests on them. 86 checked · 81 confirmed · 5 not confirmed, each recorded.
 
 What it took to add this
 
 - **The question.** What is heat doing in India's big cities beyond Delhi, Mumbai and Ahmedabad, and what plans are in place?
-- **The search.** 71 sources were gathered for checking.
+- **The search.** 86 sources were gathered for checking.
 
-- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 62 confirmed, and 9 could not be (2 blocked automated reading, 3 did not respond, 4 did not show the expected text).
-- **What we set aside.** 12 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 81 confirmed, and 5 could not be (3 did not respond, 2 did not show the expected text).
+- **What we set aside.** 15 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Whether Kolkata, Chennai and Hyderabad publish city heat action plans of their own.
 
@@ -2754,15 +2810,15 @@ Why it matters our readingHo Chi Minh City, Chattogram, Surabaya, Quezon City an
 - Workers in heat-exposed jobs
 - Heat action plans
 
-Review24 sources staged and opened; 18 passed with every term found and only those are cited; six failed or were blocked and nothing rests on them. 71 checked · 62 confirmed · 9 not confirmed, each recorded.
+Review24 sources staged and opened; 18 passed with every term found and only those are cited; six failed or were blocked and nothing rests on them. 86 checked · 81 confirmed · 5 not confirmed, each recorded.
 
 What it took to add this
 
 - **The question.** What is heat doing in big cities beyond the capitals, and what plans are in place?
-- **The search.** 71 sources were gathered for checking.
+- **The search.** 86 sources were gathered for checking.
 
-- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 62 confirmed, and 9 could not be (2 blocked automated reading, 3 did not respond, 4 did not show the expected text).
-- **What we set aside.** 12 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 81 confirmed, and 5 could not be (3 did not respond, 2 did not show the expected text).
+- **What we set aside.** 15 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Whether Quezon City's heat action team publishes a city heat action plan, and whether Chiang Mai's haze plans come to cover heat.
 
@@ -2792,14 +2848,14 @@ Why it matters our readingEvery city page now says what a checked study finds he
 - Heat action plans
 - Cool by design
 
-ReviewDistrict outlines, WorldPop, ESA WorldCover and OpenStreetMap read by a job anyone can rerun; district areas add up to within half a percent of Bangkok's area; an independent review led to clinics being left out and stronger wording on modelled residents and park area. 71 checked · 62 confirmed · 9 not confirmed, each recorded.
+ReviewDistrict outlines, WorldPop, ESA WorldCover and OpenStreetMap read by a job anyone can rerun; district areas add up to within half a percent of Bangkok's area; an independent review led to clinics being left out and stronger wording on modelled residents and park area. 86 checked · 81 confirmed · 5 not confirmed, each recorded.
 
 What it took to add this
 
 - **The question.** Inside a city, where do many people, and many older people, live with little park space, much built-up ground and few hospitals nearby?
-- **The search.** 71 sources were gathered for checking.
+- **The search.** 86 sources were gathered for checking.
 
-- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 62 confirmed, and 9 could not be (2 blocked automated reading, 3 did not respond, 4 did not show the expected text).
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 81 confirmed, and 5 could not be (3 did not respond, 2 did not show the expected text).
 - **What we set aside.** 34 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Hanoi is held back until its city and district outlines line up; which other cities have open outlines good enough to repeat this.
@@ -2871,14 +2927,14 @@ Why it matters our readingThe Bangkok and Kolkata pages now show how each city's
 - Anticipatory action
 - Cool by design
 
-ReviewDaily station records read from NOAA by a job anyone can rerun; years with too many missing days are left out as gaps; an independent review set the completeness rules and led to the regional model being shown only as background, because it leaves out the city's own heat. 71 checked · 62 confirmed · 9 not confirmed, each recorded.
+ReviewDaily station records read from NOAA by a job anyone can rerun; years with too many missing days are left out as gaps; an independent review set the completeness rules and led to the regional model being shown only as background, because it leaves out the city's own heat. 86 checked · 81 confirmed · 5 not confirmed, each recorded.
 
 What it took to add this
 
 - **The question.** Has this city's own heat changed over the past thirty years, by a measure a reader can check?
-- **The search.** 71 sources were gathered for checking.
+- **The search.** 86 sources were gathered for checking.
 
-- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 62 confirmed, and 9 could not be (2 blocked automated reading, 3 did not respond, 4 did not show the expected text).
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 81 confirmed, and 5 could not be (3 did not respond, 2 did not show the expected text).
 - **What we set aside.** 34 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Which other cities have a station record complete enough to repeat this.
@@ -2914,14 +2970,14 @@ Why it matters our readingEvery city page now carries Heat over time: from a wea
 - Anticipatory action
 - Cool by design
 
-ReviewDaily station records read from NOAA by a job anyone can rerun; an independent review set the check for changes at the station, and that check led to a correction on the Bangkok page. 71 checked · 62 confirmed · 9 not confirmed, each recorded.
+ReviewDaily station records read from NOAA by a job anyone can rerun; an independent review set the check for changes at the station, and that check led to a correction on the Bangkok page. 86 checked · 81 confirmed · 5 not confirmed, each recorded.
 
 What it took to add this
 
 - **The question.** Which cities have a station record long and steady enough to show how their heat has changed?
-- **The search.** 71 sources were gathered for checking.
+- **The search.** 86 sources were gathered for checking.
 
-- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 62 confirmed, and 9 could not be (2 blocked automated reading, 3 did not respond, 4 did not show the expected text).
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 81 confirmed, and 5 could not be (3 did not respond, 2 did not show the expected text).
 - **What we set aside.** 34 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Records for Ahmedabad, Chattogram, Colombo, Dhaka, Kathmandu, Phnom Penh, Quezon City and Surabaya; whether national weather services publish longer series than NOAA holds.
@@ -4269,48 +4325,48 @@ Common Shade began gathering in October 2026. The work it draws on is much older
 
 - Before 2024
 
-480 works published before 2024 form the roots the commons stands on.
+482 works published before 2024 form the roots the commons stands on.
 
 - Evidence210
-- Experience23
+- Experience25
 - Practical measures102
 - Institutions and plans64
 - Financing81
 
 - 2024
 
-202 works published, 96 of them with a known month; 682 in all by the end of the year. 25 of the verified Indian heat action plans carry this year.
+205 works published, 96 of them with a known month; 687 in all by the end of the year. 25 of the verified Indian heat action plans carry this year.
 
 Steps toward protection this year: [Nepal adopts a national plan of action on heat waves](https://beattheheat.asia/atlas/); [Thane plans ward by ward](https://beattheheat.asia/atlas/); [Tamil Nadu builds a state-wide heat network](https://beattheheat.asia/atlas/).
 
 - Evidence290
-- Experience44
+- Experience50
 - Practical measures140
-- Institutions and plans90
+- Institutions and plans89
 - Financing118
 
 - 2025
 
-220 works published, 126 of them with a known month; 902 in all by the end of the year. 24 of the verified Indian heat action plans carry this year.
+220 works published, 126 of them with a known month; 907 in all by the end of the year. 24 of the verified Indian heat action plans carry this year.
 
 Steps toward protection this year: [Delhi launches its 2025 Heat Action Plan](https://beattheheat.asia/atlas/); [Bangladesh’s first urban heatwave action plan, for Narayanganj](https://beattheheat.asia/atlas/).
 
 - Evidence349
-- Experience69
+- Experience75
 - Practical measures193
-- Institutions and plans118
+- Institutions and plans117
 - Financing173
 
 - 2026 so far
 
-255 works published, 148 of them with a known month; 1,157 in all by the end of the year. 13 of the verified Indian heat action plans carry this year.
+259 works published, 148 of them with a known month; 1,166 in all by the end of the year. 13 of the verified Indian heat action plans carry this year.
 
 Steps toward protection this year: [Bangkok opens 304 cooling centres](https://beattheheat.asia/atlas/); [The first Global Heat Forum, in Bangkok](https://beattheheat.asia/atlas/).
 
 - Evidence431
-- Experience98
+- Experience109
 - Practical measures260
-- Institutions and plans138
+- Institutions and plans136
 - Financing230
 
 Not yet dated: 808 works whose records carry no date, and 25 known only to have been online by a certain date. 486 links to organisations are counted apart and never dated. History before October 2026 is reconstructed only from these publication dates; Common Shade's own record of changes begins on 23 October 2026.

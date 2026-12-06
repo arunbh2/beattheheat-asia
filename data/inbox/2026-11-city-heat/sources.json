@@ -625,7 +625,8 @@
    "heat",
    "Ho Chi Minh"
   ],
-  "note": "Staged for the city heat briefing to check the page opens and holds these terms before the site uses it. Not published from the inbox."
+  "note": "Staged for the city heat briefing to check the page opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261206105629/https://www.thegpsc.org/sites/gpsc/files/1._vietnam.pdf"
  },
  {
   "id": "ch-ctg-ds",
@@ -929,6 +930,253 @@
   "archive": "https://web.archive.org/web/20260915030943/https://www.chiangraitimes.com/weather/northern-thailand-temperature-expected-to-exceed-42c/"
  },
  {
+  "id": "ch-mh-sdma",
+  "type": "source",
+  "step": 2,
+  "title": "Heat wave action plan",
+  "publisher": "Maharashtra State Disaster Management Authority",
+  "year": 2024,
+  "url": "https://sdma.maharashtra.gov.in/en/heat-wave-action-plan/",
+  "kind": "Government page",
+  "expect": [
+   "Maharashtra State Heat Action Plan 2024",
+   "Vidarbha, Marathwada, and Khandesh",
+   "15 districts"
+  ],
+  "note": "Staged for the city heat briefing to check the page opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260811232555/https://sdma.maharashtra.gov.in/en/heat-wave-action-plan/"
+ },
+ {
+  "id": "ch-mh-plan",
+  "type": "source",
+  "step": 2,
+  "title": "Maharashtra State Heat Action Plan 2024 (Marathi)",
+  "publisher": "Government of Maharashtra",
+  "year": 2024,
+  "url": "https://cdnbbsr.s3waas.gov.in/s36143cc48107351648de16d8367dc5db4/uploads/2025/03/20250313742462885.pdf",
+  "kind": "Government plan",
+  "expect": [
+   "2024",
+   "अकोला",
+   "नांदेड"
+  ],
+  "note": "Staged for the city heat briefing to check the page opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260516030251/https://cdnbbsr.s3waas.gov.in/s36143cc48107351648de16d8367dc5db4/uploads/2025/03/20250313742462885.pdf"
+ },
+ {
+  "id": "ch-mh-rmc-nagpur",
+  "type": "source",
+  "step": 2,
+  "title": "Regional Meteorological Centre, Nagpur",
+  "publisher": "India Meteorological Department",
+  "year": 2026,
+  "url": "https://mausam.imd.gov.in/nagpur/",
+  "kind": "Government page",
+  "expect": [
+   "Nagpur"
+  ],
+  "note": "Staged for the city heat briefing to check the page opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260608015554/https://mausam.imd.gov.in/nagpur/"
+ },
+ {
+  "id": "ch-akl-orange",
+  "type": "source",
+  "step": 2,
+  "title": "Maharashtra: IMD issues orange alert for Akola, Amravati, Wardha amid rising temperatures",
+  "publisher": "News On AIR (All India Radio)",
+  "year": 2026,
+  "url": "https://www.newsonair.gov.in/maharashtra-imd-issues-orange-alert-for-akola-amravati-wardha-amid-rising-temperatures/",
+  "kind": "News report",
+  "expect": [
+   "Akola",
+   "46.9",
+   "Orange alert"
+  ],
+  "note": "Staged for the city heat briefing to check the page opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260426153237/https://www.newsonair.gov.in/maharashtra-imd-issues-orange-alert-for-akola-amravati-wardha-amid-rising-temperatures/"
+ },
+ {
+  "id": "ch-akl-144",
+  "type": "source",
+  "step": 2,
+  "title": "Maharashtra heat wave: Section 144 imposed in Akola district amid heat stroke risk",
+  "publisher": "Free Press Journal",
+  "year": 2024,
+  "url": "https://www.freepressjournal.in/mumbai/maharashtra-heat-wave-section-144-imposed-in-akola-district-amid-heat-stroke-risk",
+  "kind": "News report",
+  "expect": [
+   "Section 144",
+   "47.2"
+  ],
+  "note": "Staged for the city heat briefing to check the page opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20240917183738/https://www.freepressjournal.in/mumbai/maharashtra-heat-wave-section-144-imposed-in-akola-district-amid-heat-stroke-risk"
+ },
+ {
+  "id": "ch-akl-cases",
+  "type": "source",
+  "step": 2,
+  "title": "Heatwave in Vidarbha: heatstroke cases in Akola and Amravati as temperatures cross 45C",
+  "publisher": "NewsX",
+  "year": 2026,
+  "url": "https://www.newsx.com/regionals/heatwave-horror-in-vidarbha-over-350-heatstroke-cases-in-akola-amravati-labourer-dies-as-temperatures-cross-45c-217292/",
+  "kind": "News report",
+  "expect": [
+   "350",
+   "Akola",
+   "outdoor workers"
+  ],
+  "note": "Staged for the city heat briefing to check the page opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260512074459/https://www.newsx.com/regionals/heatwave-horror-in-vidarbha-over-350-heatstroke-cases-in-akola-amravati-labourer-dies-as-temperatures-cross-45c-217292/"
+ },
+ {
+  "id": "ch-akl-sop",
+  "type": "source",
+  "step": 2,
+  "title": "Maharashtra heatwave alert: government issues advisory as Akola hits 44°C",
+  "publisher": "Lokmat Times",
+  "year": 2026,
+  "url": "https://www.lokmattimes.com/maharashtra/maharashtra-heatwave-alert-government-issues-advisory-as-akola-hits-44degc-amravati-438degc-solapur-432degc-a525/",
+  "kind": "News report",
+  "expect": [
+   "Standard Operating Procedures",
+   "15 high heat-risk districts"
+  ],
+  "note": "Staged for the city heat briefing to check the page opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260516081642/https://www.lokmattimes.com/maharashtra/maharashtra-heatwave-alert-government-issues-advisory-as-akola-hits-44degc-amravati-438degc-solapur-432degc-a525/"
+ },
+ {
+  "id": "ch-ned-nrdc",
+  "type": "source",
+  "step": 2,
+  "title": "Lessons from the heart of India: protecting local communities from deadly heat waves",
+  "publisher": "NRDC",
+  "year": 2016,
+  "url": "https://www.nrdc.org/experts/anjali-jaiswal/lessons-heart-india-protecting-local-communities-deadly-heat-waves",
+  "kind": "Report or study",
+  "expect": [
+   "Nanded",
+   "Jalgaon",
+   "2016"
+  ],
+  "note": "Staged for the city heat briefing to check the page opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20210226145322/https://www.nrdc.org/experts/anjali-jaiswal/lessons-heart-india-protecting-local-communities-deadly-heat-waves"
+ },
+ {
+  "id": "ch-ned-2016",
+  "type": "source",
+  "step": 2,
+  "title": "Maharashtra set for action plan to tackle heat wave impact",
+  "publisher": "India Environment Portal (from The Times of India)",
+  "year": 2016,
+  "url": "https://www.indiaenvironmentportal.org.in/news-clippings/maharashtra-set-for-action-plan-to-tackle-heat-wave-impact",
+  "kind": "News report",
+  "expect": [
+   "Nanded",
+   "heat action plan"
+  ],
+  "note": "Staged for the city heat briefing to check the page opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261206105733/https://www.indiaenvironmentportal.org.in/news-clippings/maharashtra-set-for-action-plan-to-tackle-heat-wave-impact/"
+ },
+ {
+  "id": "ch-ned-lakes",
+  "type": "source",
+  "step": 2,
+  "title": "Water crisis deepens in Nanded district as lakes dry up and dams reach critical levels",
+  "publisher": "Free Press Journal",
+  "year": 2024,
+  "url": "https://www.freepressjournal.in/pune/water-crisis-deepens-in-nanded-district-as-lakes-dry-up-and-dams-reach-critical-levels",
+  "kind": "News report",
+  "expect": [
+   "35 lakes",
+   "Nanded"
+  ],
+  "note": "Staged for the city heat briefing to check the page opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20240901153547/https://www.freepressjournal.in/pune/water-crisis-deepens-in-nanded-district-as-lakes-dry-up-and-dams-reach-critical-levels"
+ },
+ {
+  "id": "ch-ned-villages",
+  "type": "source",
+  "step": 2,
+  "title": "Water scarcity grips Nanded district: 114 villages affected",
+  "publisher": "Free Press Journal",
+  "year": 2024,
+  "url": "https://www.freepressjournal.in/pune/water-scarcity-grips-nanded-district-114-villages-affected",
+  "kind": "News report",
+  "expect": [
+   "114 Villages",
+   "Nanded"
+  ],
+  "note": "Staged for the city heat briefing to check the page opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20240925091810/https://www.freepressjournal.in/pune/water-scarcity-grips-nanded-district-114-villages-affected"
+ },
+ {
+  "id": "ch-jlg-cap",
+  "type": "source",
+  "step": 2,
+  "title": "Jalgaon Climate Action Plan",
+  "publisher": "Jalgaon City Municipal Corporation and Mahila Housing Trust",
+  "year": 2026,
+  "url": "https://www.mahilahousingtrust.org/wp-content/uploads/2026/08/Jalgaon_CAP_14082026pdf.pdf",
+  "kind": "Government plan",
+  "expect": [
+   "Jalgaon",
+   "Heat Action Plan",
+   "40°C",
+   "informal settlements",
+   "general board"
+  ],
+  "note": "Staged for the city heat briefing to check the page opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261119035436/https://www.mahilahousingtrust.org/wp-content/uploads/2026/08/Jalgaon_CAP_14082026pdf.pdf"
+ },
+ {
+  "id": "ch-jlg-cap-page",
+  "type": "source",
+  "step": 2,
+  "title": "Jalgaon Climate Action Plan (knowledge hub page)",
+  "publisher": "Mahila Housing Trust",
+  "year": 2026,
+  "url": "https://www.mahilahousingtrust.org/knowledgehub/jalgaon-climate-action-plan/",
+  "kind": "Government page",
+  "expect": [
+   "Jalgaon",
+   "Climate Action Plan"
+  ],
+  "note": "Staged for the city heat briefing to check the page opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261119035410/https://www.mahilahousingtrust.org/knowledgehub/jalgaon-climate-action-plan/"
+ },
+ {
+  "id": "ch-jlg-46",
+  "type": "source",
+  "step": 2,
+  "title": "Jalgaon: mercury touches 46°C as extreme heat empties streets across city",
+  "publisher": "Free Press Journal",
+  "year": 2026,
+  "url": "https://www.freepressjournal.in/pune/jalgaon-mercury-touches-46c-as-extreme-heat-empties-streets-across-city",
+  "kind": "News report",
+  "expect": [
+   "46 degrees",
+   "banana"
+  ],
+  "note": "Staged for the city heat briefing to check the page opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260514192222/https://www.freepressjournal.in/pune/jalgaon-mercury-touches-46c-as-extreme-heat-empties-streets-across-city"
+ },
+ {
+  "id": "ch-jlg-illness",
+  "type": "source",
+  "step": 2,
+  "title": "Jalgaon: rising temperatures trigger increase in heatstroke deaths",
+  "publisher": "Free Press Journal",
+  "year": 2026,
+  "url": "https://www.freepressjournal.in/pune/jalgaon-rising-temperatures-trigger-increase-in-heatstroke-deaths-city-continues-to-reel-under-46c-heat",
+  "kind": "News report",
+  "expect": [
+   "Jalgaon",
+   "heat-related illnesses"
+  ],
+  "note": "Staged for the city heat briefing to check the page opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260515022248/https://www.freepressjournal.in/pune/jalgaon-rising-temperatures-trigger-increase-in-heatstroke-deaths-city-continues-to-reel-under-46c-heat"
+ },
+ {
   "id": "ch-m-sg-shade",
   "type": "source",
   "step": 5,
@@ -1004,7 +1252,8 @@
    "street trees",
    "Bangalore"
   ],
-  "note": "Staged for the city heat briefing to check the page opens and holds these terms before the site uses it. Not published from the inbox."
+  "note": "Staged for the city heat briefing to check the page opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261206105810/https://www.sciencedirect.com/science/article/pii/S1618866713000289?via%3Dihub"
  },
  {
   "id": "ch-m-blr-trees-atree",

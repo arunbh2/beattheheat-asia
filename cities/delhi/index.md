@@ -121,6 +121,18 @@ Actions that break the vicious cycles tied to this city, grouped by how soon the
 
 **Over the next few years:** [Keep city trees alive](https://beattheheat.asia/actions/#keepgreen) · [Smart irrigation and groundwater rules](https://beattheheat.asia/actions/#irrigate) (watch for side effects) · [Count every heat death](https://beattheheat.asia/actions/#countdeaths) · [Heat-smart lending](https://beattheheat.asia/actions/#heatlending)
 
+## Heat and El Niño in the news: Delhi
+
+Headlines that name Delhi and speak of heat or El Niño, in English or the city's own language, as each outlet published them. Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.
+
+Not found yet: no headline in the last two weeks names Delhi and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
+List last changed 2026-12-06. Checked every six hours. [All heat news](https://beattheheat.asia/news/).
+
+How headlines are found
+
+From Common Shade's heat news feed and the GDELT Project, matched by the city's name, older names and its name in its own script, with headlines framed around politics or conflict left out.
+
 ## Inside the city: districts side by side
 
 Where many people, and many older people, live with little park space, much built-up ground and few hospitals nearby. Each measure sits beside the others, marked above or below the city's middle district; nothing is ranked or scored, and the table can be sorted by any column.
@@ -304,11 +316,11 @@ No record names this city; these are listed for India as a whole. Companies desc
 Developments in India tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
 - [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
+- [India lists heatwaves among notified disasters](https://beattheheat.asia/signals/#sig-india-heatwave-notified-disaster-2026) Adopted, original checked · latest development 4 August 2026
 - [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) Delivered, original checked · latest development August 2026
 - [India adds heatwaves to its notified natural calamities](https://beattheheat.asia/signals/#sig-india-heatwave-calamity-2026) Adopted, not verified · latest development August 2026
-- [Bengaluru's city corporations announce first heat resilience money](https://beattheheat.asia/signals/#sig-bengaluru-heat-resilience-2026) Funded, reported · latest development 15 July 2026
 
-[All 19 for India on Signals](https://beattheheat.asia/signals/?place=india) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[All 24 for India on Signals](https://beattheheat.asia/signals/?place=india) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ---
 Human edition: https://beattheheat.asia/cities/delhi/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

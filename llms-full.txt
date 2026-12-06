@@ -3714,9 +3714,9 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - Elrha (Platform; Funder; Pakistan): Funded the Heat Emergency Awareness and Treatment project led by Aga Khan University in Karachi. (https://www.aku.edu/cete/Pages/heat.aspx)
 
-## Extreme heat in 22 Asian cities
+## Extreme heat in 25 Asian cities
 
-What extreme heat is doing in 22 Asian cities: whether each has a heat plan, the vicious cycles the evidence ties to it, who is hit hardest and who is already at work.
+What extreme heat is doing in 25 Asian cities: whether each has a heat plan, the vicious cycles the evidence ties to it, who is hit hardest and who is already at work.
 
 City deep dive: Ahmedabad: who is doing what about heat? (https://beattheheat.asia/cities/ahmedabad/who-is-doing-what/).
 
@@ -3758,6 +3758,10 @@ What a checked study says heat costs here: No checked estimate found yet for thi
 
 What could be done: This hot season: Cool nights and support; Cooling centres and check-ins. Over the next few years: Green, cool cities; Keep city trees alive; Count every heat death; Efficient air conditioners within reach. Over a decade: Cool by design
 
+Heat and El Niño in the news: Singapore (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Singapore and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: Meteorological Service Singapore https://www.weather.gov.sg/
 
 - The sleepless-nights loop: Singapore has averaged 76 warm nights a year over four decades; by 2100 they could come on most nights.
@@ -3793,6 +3797,10 @@ Caveat: A single station shows how one site has changed against its own past. Ea
 What a checked study says heat costs here: Heat deaths, about 593 a year, cost up to 0.7% of the city’s economy: more than its 2020 public health budget. (Park and Rubinyi, World Bank working paper, 2026, https://openknowledge.worldbank.org/entities/publication/d8ba6f53-d778-47d2-b4a6-37dff7db2466/full)
 
 What could be done: This hot season: Heat-safe work; Cool nights and support. Over the next few years: Green without pushing people out; Income protection in heatwaves; Social protection floors; Dedicated heat budgets; Anticipatory action
+
+Heat and El Niño in the news: Bangkok (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Bangkok and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
 Inside the city: districts side by side: 50 districts, each with estimated residents, the share aged 65 and over, hospitals mapped in OpenStreetMap, built-up share and park area share, side by side and never ranked. Data: https://beattheheat.asia/data/city-districts/bangkok.json. Limits: Residents are modelled estimates from WorldPop, not counts, and can differ widely from registration figures, partly because many people live in a city without being registered there. The model's spread of people within the city may overstate some districts and understate others, including the dense old centre. Please read each figure as a rough order of size. The age mix is modelled from wider-area statistics, so differences between districts may be smoother or sharper than in reality. Shares are rounded to whole numbers. Hospitals are those OpenStreetMap volunteers have mapped so far, not every hospital that exists. Clinics are left out: far more exist than are mapped, so a count would mostly measure mapping. Park area counts only land mapped as parks in OpenStreetMap, as a share of each district's area. It leaves out farmland, orchards, temple grounds, canal-side trees and private gardens, so it is not a measure of all green space. Built-up ground is the share of land mapped as built-up in ESA WorldCover (2021, 10 m), built from Copernicus Sentinel satellite data. Figures use the district outlines named below, a population grid of about 100 m and a land grid of about 50 m, so small districts carry more error. Today's heat-stress estimate above is for the city as a whole: the weather model's grid is wider than a district, so no district-level daily heat is shown.
 
@@ -3832,6 +3840,10 @@ What a checked study says heat costs here: No checked estimate found yet for thi
 
 What could be done: Over the next few years: Clean, efficient cooling; Backup power for water. Over a decade: Power that doesn’t need water
 
+Heat and El Niño in the news: Hanoi (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Hanoi and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: National Centre for Hydro-Meteorological Forecasting https://nchmf.gov.vn/
 
 - The energy–water loop: In May and June 2023 heat drove demand up as hydropower reservoirs ran low; blackouts in the north cost about US$1.4 billion.
@@ -3863,6 +3875,10 @@ Caveat: A single station shows how one site has changed against its own past. Ea
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
 What could be done: This hot season: Keep children in school. Over the next few years: Green, cool cities; Crop insurance and fair credit; Efficient air conditioners within reach; Heat-tolerant seed that farmers can get and want. Over a decade: Cool by design
+
+Heat and El Niño in the news: Manila (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Manila and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: PAGASA heat index https://www.pagasa.dost.gov.ph/weather/heat-index
 
@@ -3897,6 +3913,10 @@ Caveat: A single station shows how one site has changed against its own past. Ea
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
 What could be done: Over the next few years: Clean, efficient cooling; Fire-smart landscapes; Keep city trees alive. Over a decade: Deep emission cuts
+
+Heat and El Niño in the news: Jakarta (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Jakarta and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
 Inside the city: districts side by side: 5 districts, each with estimated residents, the share aged 65 and over, hospitals mapped in OpenStreetMap, built-up share and park area share, side by side and never ranked. Data: https://beattheheat.asia/data/city-districts/jakarta.json. Limits: Residents are modelled estimates from WorldPop, not counts, and can differ widely from registration figures, partly because many people live in a city without being registered there. The model's spread of people within the city may overstate some districts and understate others, including the dense old centre. Please read each figure as a rough order of size. The age mix is modelled from wider-area statistics, so differences between districts may be smoother or sharper than in reality. Shares are rounded to whole numbers. Hospitals are those OpenStreetMap volunteers have mapped so far, not every hospital that exists. Clinics are left out: far more exist than are mapped, so a count would mostly measure mapping. Park area counts only land mapped as parks in OpenStreetMap, as a share of each district's area. It leaves out farmland, orchards, temple grounds, canal-side trees and private gardens, so it is not a measure of all green space. Built-up ground is the share of land mapped as built-up in ESA WorldCover (2021, 10 m), built from Copernicus Sentinel satellite data. Figures use the district outlines named below, a population grid of about 1 km and a land grid of about 50 m, so small districts carry more error. Today's heat-stress estimate above is for the city as a whole: the weather model's grid is wider than a district, so no district-level daily heat is shown.
 
@@ -3934,6 +3954,10 @@ What a checked study says heat costs here: No checked estimate found yet for thi
 
 What could be done: This hot season: Cooling centres and check-ins. Over the next few years: Keep city trees alive; Smart irrigation and groundwater rules; Count every heat death; Heat-smart lending
 
+Heat and El Niño in the news: Delhi (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Delhi and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Inside the city: districts side by side: 11 districts, each with estimated residents, the share aged 65 and over, hospitals mapped in OpenStreetMap, built-up share and park area share, side by side and never ranked. Data: https://beattheheat.asia/data/city-districts/delhi.json. Limits: Residents are modelled estimates from WorldPop, not counts, and can differ widely from registration figures, partly because many people live in a city without being registered there. The model's spread of people within the city may overstate some districts and understate others, including the dense old centre. Please read each figure as a rough order of size. The age mix is modelled from wider-area statistics, so differences between districts may be smoother or sharper than in reality. Shares are rounded to whole numbers. Hospitals are those OpenStreetMap volunteers have mapped so far, not every hospital that exists. Clinics are left out: far more exist than are mapped, so a count would mostly measure mapping. Park area counts only land mapped as parks in OpenStreetMap, as a share of each district's area. It leaves out farmland, orchards, temple grounds, canal-side trees and private gardens, so it is not a measure of all green space. Built-up ground is the share of land mapped as built-up in ESA WorldCover (2021, 10 m), built from Copernicus Sentinel satellite data. Figures use the district outlines named below, a population grid of about 1 km and a land grid of about 50 m, so small districts carry more error. Today's heat-stress estimate above is for the city as a whole: the weather model's grid is wider than a district, so no district-level daily heat is shown.
 
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
@@ -3966,6 +3990,10 @@ What a checked study says heat costs here: No checked estimate found yet for thi
 
 What could be done: This hot season: Heat-safe work; Free care for heat illness; Keep children in school. Over the next few years: Income protection in heatwaves; Social protection floors; Affordable cooling for the poorest. Over a decade: Cool, affordable housing
 
+Heat and El Niño in the news: Dhaka (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Dhaka and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: Bangladesh Meteorological Department https://www.bmd.gov.bd/
 
 - The poverty–heat trap: Heat-related illness cost Bangladesh 250 million workdays in 2024, worth up to US$1.78 billion.
@@ -3995,6 +4023,10 @@ Heat over time, 1991 to 2025: No checked station record found yet for this city.
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
 What could be done: This hot season: Heat-safe work; Free care for heat illness. Over the next few years: Cut black carbon. Over a decade: Deep emission cuts
+
+Heat and El Niño in the news: Kathmandu (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Kathmandu and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: Department of Hydrology and Meteorology https://www.mfd.gov.np/
 
@@ -4030,6 +4062,10 @@ What a checked study says heat costs here: No checked estimate found yet for thi
 
 What could be done: This hot season: Free care for heat illness; Cool nights and support; Cooling centres and check-ins. Over the next few years: Affordable cooling for the poorest; Count every heat death
 
+Heat and El Niño in the news: Mumbai (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Mumbai and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
 - The sleepless-nights loop: Mumbai gained 15 very warm nights a summer over the last decade.
@@ -4057,6 +4093,10 @@ Heat over time, 1991 to 2025: No checked station record found yet for this city.
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
 What could be done: This hot season: Heat action plans; Heat-ready health services; Heat-safe work; Cooling centres and check-ins. Over the next few years: Income protection in heatwaves; Social protection floors; Count every heat death
+
+Heat and El Niño in the news: Ahmedabad (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Ahmedabad and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
@@ -4086,6 +4126,10 @@ What a checked study says heat costs here: No checked estimate found yet for thi
 
 What could be done: This hot season: Heat-safe work. Over the next few years: Green, cool cities; Income protection in heatwaves; Social protection floors; Efficient air conditioners within reach. Over a decade: Cool by design
 
+Heat and El Niño in the news: Colombo (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Colombo and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: Department of Meteorology, Sri Lanka https://www.meteo.gov.lk/
 
 - The cooling trap: A University of Colombo study found a pronounced urban heat island, as green space gives way to concrete and asphalt.
@@ -4109,6 +4153,10 @@ Heat over time, 1991 to 2025: No checked station record found yet for this city.
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
 What could be done: This hot season: Heat-safe work; Keep children in school. Over the next few years: Green, cool cities; Income protection in heatwaves; Social protection floors; Efficient air conditioners within reach. Over a decade: Cool by design
+
+Heat and El Niño in the news: Phnom Penh (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Phnom Penh and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
 Inside the city: districts side by side: 12 districts, each with estimated residents, the share aged 65 and over, hospitals mapped in OpenStreetMap, built-up share and park area share, side by side and never ranked. Data: https://beattheheat.asia/data/city-districts/phnompenh.json. Limits: Residents are modelled estimates from WorldPop, not counts, and can differ widely from registration figures, partly because many people live in a city without being registered there. The model's spread of people within the city may overstate some districts and understate others, including the dense old centre. Please read each figure as a rough order of size. The age mix is modelled from wider-area statistics, so differences between districts may be smoother or sharper than in reality. Shares are rounded to whole numbers. Hospitals are those OpenStreetMap volunteers have mapped so far, not every hospital that exists. Clinics are left out: far more exist than are mapped, so a count would mostly measure mapping. Park area counts only land mapped as parks in OpenStreetMap, as a share of each district's area. It leaves out farmland, orchards, temple grounds, canal-side trees and private gardens, so it is not a measure of all green space. Built-up ground is the share of land mapped as built-up in ESA WorldCover (2021, 10 m), built from Copernicus Sentinel satellite data. Figures use the district outlines named below, a population grid of about 100 m and a land grid of about 50 m, so small districts carry more error. Today's heat-stress estimate above is for the city as a whole: the weather model's grid is wider than a district, so no district-level daily heat is shown.
 
@@ -4146,6 +4194,10 @@ What a checked study says heat costs here: No checked estimate found yet for thi
 
 What could be done: This hot season: Heat-safe work; Cooling centres and check-ins. Over the next few years: Income protection in heatwaves; Social protection floors; Count every heat death
 
+Heat and El Niño in the news: Kolkata (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Kolkata and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
 - The invisible-deaths loop: Kolkata’s daily average heat index usually runs 6 to 12 °C above the air temperature, but India’s heatwave criteria leave out humidity, so the danger of humid heat goes unreported.
@@ -4179,6 +4231,10 @@ Caveat: A single station shows how one site has changed against its own past. Ea
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
 What could be done: This hot season: Heat action plans; Heat-ready health services; Heat-safe work; Cool nights and support. Over the next few years: Income protection in heatwaves; Social protection floors
+
+Heat and El Niño in the news: Chennai (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Chennai and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
@@ -4216,6 +4272,10 @@ What a checked study says heat costs here: No checked estimate found yet for thi
 
 What could be done: This hot season: Heat-safe work; Keep children in school. Over the next few years: Income protection in heatwaves; Social protection floors
 
+Heat and El Niño in the news: Hyderabad (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Hyderabad and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
 - The poverty–heat trap: During heat alerts, Telangana’s plan moves outdoor work out of the hours from 12 noon to 3 pm.
@@ -4249,6 +4309,10 @@ Caveat: A single station shows how one site has changed against its own past. Ea
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
 What could be done: This hot season: Heat action plans; Heat-ready health services. Over the next few years: Keep city trees alive
+
+Heat and El Niño in the news: Bengaluru (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Bengaluru and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
@@ -4284,6 +4348,10 @@ What a checked study says heat costs here: No checked estimate found yet for thi
 
 What could be done: This hot season: Heat-safe work. Over the next few years: Green, cool cities; Income protection in heatwaves; Social protection floors; Efficient air conditioners within reach. Over a decade: Cool by design
 
+Heat and El Niño in the news: Bhubaneswar (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Bhubaneswar and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
 - The cooling trap: The city’s heat and cooling plan expects demand for air conditioning to rise sevenfold by 2050.
@@ -4318,6 +4386,10 @@ What a checked study says heat costs here: No checked estimate found yet for thi
 
 What could be done: This hot season: Heat-safe work. Over the next few years: Keep city trees alive; Income protection in heatwaves; Social protection floors
 
+Heat and El Niño in the news: Ho Chi Minh City (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Ho Chi Minh City and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Inside the city: districts side by side: 24 districts, each with estimated residents, the share aged 65 and over, hospitals mapped in OpenStreetMap, built-up share and park area share, side by side and never ranked. Data: https://beattheheat.asia/data/city-districts/hochiminh.json. Limits: Residents are modelled estimates from WorldPop, not counts, and can differ widely from registration figures, partly because many people live in a city without being registered there. The model's spread of people within the city may overstate some districts and understate others, including the dense old centre. Please read each figure as a rough order of size. The age mix is modelled from wider-area statistics, so differences between districts may be smoother or sharper than in reality. Shares are rounded to whole numbers. Hospitals are those OpenStreetMap volunteers have mapped so far, not every hospital that exists. Clinics are left out: far more exist than are mapped, so a count would mostly measure mapping. Park area counts only land mapped as parks in OpenStreetMap, as a share of each district's area. It leaves out farmland, orchards, temple grounds, canal-side trees and private gardens, so it is not a measure of all green space. Built-up ground is the share of land mapped as built-up in ESA WorldCover (2021, 10 m), built from Copernicus Sentinel satellite data. Figures use the district outlines named below, a population grid of about 100 m and a land grid of about 50 m, so small districts carry more error. Today's heat-stress estimate above is for the city as a whole: the weather model's grid is wider than a district, so no district-level daily heat is shown.
 
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: National Centre for Hydro-Meteorological Forecasting https://nchmf.gov.vn/
@@ -4344,6 +4416,10 @@ What a checked study says heat costs here: No checked estimate found yet for thi
 
 What could be done: This hot season: Heat action plans; Heat-ready health services; Free care for heat illness. Over the next few years: Affordable cooling for the poorest
 
+Heat and El Niño in the news: Chattogram (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Chattogram and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: Bangladesh Meteorological Department https://www.bmd.gov.bd/
 
 - The overwhelmed-clinic loop: A mild heatwave in April 2024 brought a rise in fever, cough and diarrhoea, seen in private clinics and the medicine ward of Chittagong Medical College Hospital.
@@ -4368,6 +4444,10 @@ What a checked study says heat costs here: No checked estimate found yet for thi
 
 What could be done: Over the next few years: Keep city trees alive; Green without pushing people out
 
+Heat and El Niño in the news: Surabaya (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Surabaya and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: BMKG https://www.bmkg.go.id/
 
 - The dying-green loop: The city added public parks where others added buildings, and has seen cooling, economic and creative benefits.
@@ -4391,6 +4471,10 @@ Heat over time, 1991 to 2025: No checked station record found yet for this city.
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
 What could be done: This hot season: Free care for heat illness. Over the next few years: Backup power for water; Affordable cooling for the poorest. Over a decade: Power that doesn’t need water
+
+Heat and El Niño in the news: Quezon City (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Quezon City and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: PAGASA heat index https://www.pagasa.dost.gov.ph/weather/heat-index
 
@@ -4424,6 +4508,10 @@ What a checked study says heat costs here: No checked estimate found yet for thi
 
 What could be done: Over the next few years: Fire-smart landscapes. Over a decade: Deep emission cuts
 
+Heat and El Niño in the news: Chiang Mai (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Chiang Mai and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: Thai Meteorological Department https://www.tmd.go.th/
 
 - The wildfire loop: In April 2026 Chiang Mai moved towards a disaster declaration after four days of soaring PM2.5; health advice in the hottest weeks covers both heat and haze.
@@ -4433,6 +4521,200 @@ Who heat hits hardest: Older people; Workers in heat-exposed jobs
 Already at work: Not found yet: the heat network lists no organisation whose work is in this city. This describes the list, not the city.
 
 Page: https://beattheheat.asia/cities/chiangmai/
+
+### Akola, India
+
+A town in Vidarbha's dry interior, where summer heat above 45 °C brings orange alerts and heat stroke cases.
+
+Heat action plan (No published city heat plan found): No city heat action plan for Akola was found in the sources read. Akola is among the districts named in the Maharashtra State Heat Action Plan 2024, which covers 15 districts across Vidarbha, Marathwada and Khandesh. In April 2026 the state government issued standard operating procedures for its 15 high heat-risk districts. In May 2024, as temperatures rose, the district administration imposed orders under Section 144, citing the risk of heat stroke. Sources: Maharashtra State Disaster Management Authority, 2024: Heat wave action plan https://sdma.maharashtra.gov.in/en/heat-wave-action-plan/; Government of Maharashtra, 2024: Maharashtra State Heat Action Plan 2024 (Marathi) https://cdnbbsr.s3waas.gov.in/s36143cc48107351648de16d8367dc5db4/uploads/2025/03/20250313742462885.pdf; Lokmat Times, 2026: Maharashtra heatwave alert: government issues advisory as Akola hits 44°C https://www.lokmattimes.com/maharashtra/maharashtra-heatwave-alert-government-issues-advisory-as-akola-hits-44degc-amravati-438degc-solapur-432degc-a525/; Free Press Journal, 2024: Maharashtra heat wave: Section 144 imposed in Akola district amid heat stroke risk https://www.freepressjournal.in/mumbai/maharashtra-heat-wave-section-144-imposed-in-akola-district-amid-heat-stroke-risk
+
+Heat over time, 1991 to 2025: No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
+
+What a checked study says heat costs here: No checked estimate found yet for this city.
+
+What could be done: This hot season: Heat action plans; Heat-ready health services
+
+#### Preparing for El Niño in Akola
+
+El Niño Advisory: A strong-to-very strong El Niño is likely through January to March 2027 (a greater than 79% chance), before it begins to weaken in early 2027.
+
+A Pacific probability is not any town's chance of a heatwave, water shortage or flood.
+
+The World Meteorological Organization says the strength of an El Niño does not by itself determine how severe its impacts are in any one country. (World Meteorological Organization: El Niño set to become very strong, raising risks of extreme weather into 2027, 2026 https://wmo.int/news/media-centre/el-nino-set-become-very-strong-raising-risks-of-extreme-weather-2027)
+
+In India's records for 1961 to 2013, most years with above-normal heatwave activity in April to June followed El Niño events; the same study also links heatwaves to the Indian Ocean and to dry soils. (Rohini, Rajeevan and Srivastava (open access, PMC): On the Variability and Increasing Trends of Heat Waves over India (Scientific Reports, 2016), 2016 https://pmc.ncbi.nlm.nih.gov/articles/PMC4872222/)
+
+India's Ministry of Earth Sciences says El Niño has historically been associated with weaker summer monsoon rainfall over parts of the country, but is not the sole determinant. (Press Information Bureau, Ministry of Earth Sciences, India: Earth Sciences Minister explains El Nino and its Monsoon impact in Lok Sabha reply, 2026 https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294888&lang=1&reg=3)
+
+Akola has seen temperatures of 46.9 °C under an orange alert for severe heatwave conditions (April 2026), and 47.2 °C in 2019. (News On AIR (All India Radio), 2026: Maharashtra: IMD issues orange alert for Akola, Amravati, Wardha amid rising temperatures https://www.newsonair.gov.in/maharashtra-imd-issues-orange-alert-for-akola-amravati-wardha-amid-rising-temperatures/; Free Press Journal, 2024: Maharashtra heat wave: Section 144 imposed in Akola district amid heat stroke risk https://www.freepressjournal.in/mumbai/maharashtra-heat-wave-section-144-imposed-in-akola-district-amid-heat-stroke-risk)
+
+In May 2026 more than 350 cases of heatstroke and heat-related illness were reported across Akola and Amravati, with outdoor workers among the worst affected. (NewsX, 2026: Heatwave in Vidarbha: heatstroke cases in Akola and Amravati as temperatures cross 45C https://www.newsx.com/regionals/heatwave-horror-in-vidarbha-over-350-heatstroke-cases-in-akola-amravati-labourer-dies-as-temperatures-cross-45c-217292/)
+
+In April 2026 the state government issued standard operating procedures for its 15 high heat-risk districts. (Lokmat Times, 2026: Maharashtra heatwave alert: government issues advisory as Akola hits 44°C https://www.lokmattimes.com/maharashtra/maharashtra-heatwave-alert-government-issues-advisory-as-akola-hits-44degc-amravati-438degc-solapur-432degc-a525/)
+
+Maharashtra's State Heat Action Plan 2024 names Vidarbha, Marathwada and Khandesh as the most vulnerable regions and 15 districts as high-risk, and includes cooling centres and reserved hospital beds. (Maharashtra State Disaster Management Authority: Heat Wave Action Plan, 2025 https://sdma.maharashtra.gov.in/en/heat-wave-action-plan/)
+
+The National Centre for Disease Control's advisory for summer 2026 asked state health departments to report heatstroke cases and deaths daily from 1 March, to consider public cooling and drinking water, and to use local death records for local warning thresholds. (National Centre for Disease Control, Ministry of Health and Family Welfare: Advisory for State Health Departments for Summer 2026, 2026 https://ncdc.mohfw.gov.in/uploads/pdf/4.%20Heat%20wave%20advisory%20for%20State%20Health%20department_2026.pdf)
+
+The National Disaster Management Authority's 2025 guidelines for cooling centres cover site selection in high-risk areas, retrofitting, and operations and maintenance. (National Disaster Management Authority, India (in the GHHIN library): Guidelines for Cooling Centers, 2025 https://heathealth.info/wp-content/uploads/NDMA-Cooling-centre-guidelines.pdf; Natural Resources Defense Council (NRDC): Extreme Heat in India: A Review of the Evolving Policy and Practice Landscape, 2026 https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf)
+
+What to check before the hot season (Common Shade's reading):
+
+- Whether the district's standard operating procedures name who opens cooling centres and reserves hospital beds, and from which date, before temperatures pass 45 °C.
+
+- How heatstroke cases are counted from 1 March, and whether those counts reach the people planning for outdoor workers.
+
+- Whether work hours for outdoor workers can shift on orange and red alert days, and who pays for the hours lost.
+
+The India Meteorological Department publishes district-wise warnings, and its regional centres in Nagpur and Mumbai publish forecasts for Maharashtra. (India Meteorological Department: District-wise warnings, 2026 https://mausam.imd.gov.in/responsive/districtWiseWarningGIS.php; India Meteorological Department: Regional Meteorological Centre, Nagpur, 2026 https://mausam.imd.gov.in/nagpur/; India Meteorological Department: Regional Meteorological Centre, Mumbai, 2026 https://mausam.imd.gov.in/mumbai/)
+
+IMD releases its seasonal outlooks for the hot season between March and May. (Natural Resources Defense Council (NRDC): Extreme Heat in India: A Review of the Evolving Policy and Practice Landscape, 2026 https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf)
+
+El Niño is context for preparing months ahead, never the trigger for local action: act on IMD's district warnings and the local plan.
+
+Heat and El Niño in the news: Akola (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Akola and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
+Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
+
+- The overwhelmed-clinic loop: In May 2026 more than 350 cases of heatstroke and heat-related illness were reported across Akola and Amravati, with outdoor workers among the worst affected.
+
+Who heat hits hardest: Workers in heat-exposed jobs
+
+Already at work: Not found yet: the heat network lists no organisation whose work is in this city. This describes the list, not the city.
+
+Page: https://beattheheat.asia/cities/akola/
+
+### Nanded, India
+
+A Marathwada city where summer heat arrives as lakes and dams run low.
+
+Heat action plan (No published city heat plan found): No current city heat action plan for Nanded was found in the sources read. In March 2016 a heat action plan was launched for Nagpur and neighbouring cities and districts, Nanded among them; whether it is still in use was not found. Nanded is among the districts named in the Maharashtra State Heat Action Plan 2024. Sources: NRDC, 2016: Lessons from the heart of India: protecting local communities from deadly heat waves https://www.nrdc.org/experts/anjali-jaiswal/lessons-heart-india-protecting-local-communities-deadly-heat-waves; India Environment Portal (from The Times of India), 2016: Maharashtra set for action plan to tackle heat wave impact https://www.indiaenvironmentportal.org.in/news-clippings/maharashtra-set-for-action-plan-to-tackle-heat-wave-impact; Maharashtra State Disaster Management Authority, 2024: Heat wave action plan https://sdma.maharashtra.gov.in/en/heat-wave-action-plan/; Government of Maharashtra, 2024: Maharashtra State Heat Action Plan 2024 (Marathi) https://cdnbbsr.s3waas.gov.in/s36143cc48107351648de16d8367dc5db4/uploads/2025/03/20250313742462885.pdf
+
+Heat over time, 1991 to 2025: No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
+
+What a checked study says heat costs here: No checked estimate found yet for this city.
+
+What could be done: Over the next few years: Smart irrigation and groundwater rules
+
+#### Preparing for El Niño in Nanded
+
+El Niño Advisory: A strong-to-very strong El Niño is likely through January to March 2027 (a greater than 79% chance), before it begins to weaken in early 2027.
+
+A Pacific probability is not any town's chance of a heatwave, water shortage or flood.
+
+The World Meteorological Organization says the strength of an El Niño does not by itself determine how severe its impacts are in any one country. (World Meteorological Organization: El Niño set to become very strong, raising risks of extreme weather into 2027, 2026 https://wmo.int/news/media-centre/el-nino-set-become-very-strong-raising-risks-of-extreme-weather-2027)
+
+In India's records for 1961 to 2013, most years with above-normal heatwave activity in April to June followed El Niño events; the same study also links heatwaves to the Indian Ocean and to dry soils. (Rohini, Rajeevan and Srivastava (open access, PMC): On the Variability and Increasing Trends of Heat Waves over India (Scientific Reports, 2016), 2016 https://pmc.ncbi.nlm.nih.gov/articles/PMC4872222/)
+
+India's Ministry of Earth Sciences says El Niño has historically been associated with weaker summer monsoon rainfall over parts of the country, but is not the sole determinant. (Press Information Bureau, Ministry of Earth Sciences, India: Earth Sciences Minister explains El Nino and its Monsoon impact in Lok Sabha reply, 2026 https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294888&lang=1&reg=3)
+
+In May 2024 around 35 lakes in Nanded district had dried up completely and 114 villages faced water scarcity, after low rainfall the year before. (Free Press Journal, 2024: Water crisis deepens in Nanded district as lakes dry up and dams reach critical levels https://www.freepressjournal.in/pune/water-crisis-deepens-in-nanded-district-as-lakes-dry-up-and-dams-reach-critical-levels; Free Press Journal, 2024: Water scarcity grips Nanded district: 114 villages affected https://www.freepressjournal.in/pune/water-scarcity-grips-nanded-district-114-villages-affected)
+
+In March 2016 a heat action plan was launched for Nagpur and neighbouring cities and districts, Nanded among them; whether it is still in use was not found. (NRDC, 2016: Lessons from the heart of India: protecting local communities from deadly heat waves https://www.nrdc.org/experts/anjali-jaiswal/lessons-heart-india-protecting-local-communities-deadly-heat-waves)
+
+Rainfall over India in the 2026 southwest monsoon was 87% of its long period average. (India Meteorological Department: Extended range forecast and observed features, 1 October 2026, 2026 https://mausam.imd.gov.in/Forecast/marquee_data/extended_1790851278.pdf)
+
+IMD recorded very heavy rainfall over Marathwada in the 24 hours to the morning of 30 September 2026. (India Meteorological Department: Press release, 30 September 2026, 2026 https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2030-09-2026.pdf)
+
+The National Institute of Urban Affairs notes that informal settlements face higher exposure to heat, flooding and water scarcity, and that smaller towns often have limited resources and capacities. (National Institute of Urban Affairs, Climate Centre for Cities: Cities and Climate Fundamentals Primer: Learning Note 1, 2026 https://niua.in/intranet/sites/default/files/publications/Module%201_Cities%20and%20Climate%20Primer_Learning%20Note.pdf.pdf)
+
+The National Centre for Disease Control's advisory for summer 2026 asked state health departments to report heatstroke cases and deaths daily from 1 March, to consider public cooling and drinking water, and to use local death records for local warning thresholds. (National Centre for Disease Control, Ministry of Health and Family Welfare: Advisory for State Health Departments for Summer 2026, 2026 https://ncdc.mohfw.gov.in/uploads/pdf/4.%20Heat%20wave%20advisory%20for%20State%20Health%20department_2026.pdf)
+
+What to check before the hot season (Common Shade's reading):
+
+- How full the reservoirs and lakes that serve the city are at the end of the monsoon, and what the water plan is if the hot season starts with low stocks.
+
+- Whether drinking water points and tanker routes are mapped to the wards and villages that ran short in earlier hot seasons.
+
+- Whether the 2016 heat action plan is still in use, and who holds it now.
+
+The India Meteorological Department publishes district-wise warnings, and its regional centres in Nagpur and Mumbai publish forecasts for Maharashtra. (India Meteorological Department: District-wise warnings, 2026 https://mausam.imd.gov.in/responsive/districtWiseWarningGIS.php; India Meteorological Department: Regional Meteorological Centre, Nagpur, 2026 https://mausam.imd.gov.in/nagpur/; India Meteorological Department: Regional Meteorological Centre, Mumbai, 2026 https://mausam.imd.gov.in/mumbai/)
+
+IMD releases its seasonal outlooks for the hot season between March and May. (Natural Resources Defense Council (NRDC): Extreme Heat in India: A Review of the Evolving Policy and Practice Landscape, 2026 https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf)
+
+El Niño is context for preparing months ahead, never the trigger for local action: act on IMD's district warnings and the local plan.
+
+Heat and El Niño in the news: Nanded (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Nanded and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
+Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
+
+- The groundwater loop: In May 2024 around 35 lakes in Nanded district had dried up completely and 114 villages faced water scarcity, after low rainfall the year before.
+
+Who heat hits hardest: Not found yet in the sources read for this city.
+
+Already at work: Not found yet: the heat network lists no organisation whose work is in this city. This describes the list, not the city.
+
+Page: https://beattheheat.asia/cities/nanded/
+
+### Jalgaon, India
+
+A Khandesh city whose new climate action plan proposes passing a heat action plan.
+
+Heat action plan (Parts in place, no full plan found): The Jalgaon Climate Action Plan, published in August 2026 by the Jalgaon City Municipal Corporation with Mahila Housing Trust, recommends that the city formulate an urban heat action plan and pass it through the municipal general board. It records a rise in the number of days above 40 °C. In 2016 Jalgaon was among the places named for heat action plans modelled on Nagpur's. Sources: Jalgaon City Municipal Corporation and Mahila Housing Trust, 2026: Jalgaon Climate Action Plan https://www.mahilahousingtrust.org/wp-content/uploads/2026/08/Jalgaon_CAP_14082026pdf.pdf; NRDC, 2016: Lessons from the heart of India: protecting local communities from deadly heat waves https://www.nrdc.org/experts/anjali-jaiswal/lessons-heart-india-protecting-local-communities-deadly-heat-waves
+
+Heat over time, 1991 to 2025: No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
+
+What a checked study says heat costs here: No checked estimate found yet for this city.
+
+What could be done: This hot season: Heat action plans; Heat-ready health services. Over the next few years: Crop insurance and fair credit; Heat-tolerant seed that farmers can get and want
+
+#### Preparing for El Niño in Jalgaon
+
+El Niño Advisory: A strong-to-very strong El Niño is likely through January to March 2027 (a greater than 79% chance), before it begins to weaken in early 2027.
+
+A Pacific probability is not any town's chance of a heatwave, water shortage or flood.
+
+The World Meteorological Organization says the strength of an El Niño does not by itself determine how severe its impacts are in any one country. (World Meteorological Organization: El Niño set to become very strong, raising risks of extreme weather into 2027, 2026 https://wmo.int/news/media-centre/el-nino-set-become-very-strong-raising-risks-of-extreme-weather-2027)
+
+In India's records for 1961 to 2013, most years with above-normal heatwave activity in April to June followed El Niño events; the same study also links heatwaves to the Indian Ocean and to dry soils. (Rohini, Rajeevan and Srivastava (open access, PMC): On the Variability and Increasing Trends of Heat Waves over India (Scientific Reports, 2016), 2016 https://pmc.ncbi.nlm.nih.gov/articles/PMC4872222/)
+
+India's Ministry of Earth Sciences says El Niño has historically been associated with weaker summer monsoon rainfall over parts of the country, but is not the sole determinant. (Press Information Bureau, Ministry of Earth Sciences, India: Earth Sciences Minister explains El Nino and its Monsoon impact in Lok Sabha reply, 2026 https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294888&lang=1&reg=3)
+
+The Jalgaon Climate Action Plan (August 2026) recommends that the city formulate an urban heat action plan and pass it through the municipal general board, and records a rise in the number of days above 40 °C. (Jalgaon City Municipal Corporation and Mahila Housing Trust, 2026: Jalgaon Climate Action Plan https://www.mahilahousingtrust.org/wp-content/uploads/2026/08/Jalgaon_CAP_14082026pdf.pdf)
+
+In May 2026, with temperatures at 46 °C, local reports described damage to banana crops and rising heat-related illnesses and deaths in Jalgaon. (Free Press Journal, 2026: Jalgaon: mercury touches 46°C as extreme heat empties streets across city https://www.freepressjournal.in/pune/jalgaon-mercury-touches-46c-as-extreme-heat-empties-streets-across-city; Free Press Journal, 2026: Jalgaon: rising temperatures trigger increase in heatstroke deaths https://www.freepressjournal.in/pune/jalgaon-rising-temperatures-trigger-increase-in-heatstroke-deaths-city-continues-to-reel-under-46c-heat)
+
+The climate action plan names informal settlements among the places heat reaches first. (Jalgaon City Municipal Corporation and Mahila Housing Trust, 2026: Jalgaon Climate Action Plan https://www.mahilahousingtrust.org/wp-content/uploads/2026/08/Jalgaon_CAP_14082026pdf.pdf)
+
+Maharashtra's State Heat Action Plan 2024 names Vidarbha, Marathwada and Khandesh as the most vulnerable regions and 15 districts as high-risk, and includes cooling centres and reserved hospital beds. (Maharashtra State Disaster Management Authority: Heat Wave Action Plan, 2025 https://sdma.maharashtra.gov.in/en/heat-wave-action-plan/)
+
+The National Institute of Urban Affairs notes that informal settlements face higher exposure to heat, flooding and water scarcity, and that smaller towns often have limited resources and capacities. (National Institute of Urban Affairs, Climate Centre for Cities: Cities and Climate Fundamentals Primer: Learning Note 1, 2026 https://niua.in/intranet/sites/default/files/publications/Module%201_Cities%20and%20Climate%20Primer_Learning%20Note.pdf.pdf)
+
+The National Disaster Management Authority's 2025 guidelines for cooling centres cover site selection in high-risk areas, retrofitting, and operations and maintenance. (National Disaster Management Authority, India (in the GHHIN library): Guidelines for Cooling Centers, 2025 https://heathealth.info/wp-content/uploads/NDMA-Cooling-centre-guidelines.pdf; Natural Resources Defense Council (NRDC): Extreme Heat in India: A Review of the Evolving Policy and Practice Landscape, 2026 https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf)
+
+What to check before the hot season (Common Shade's reading):
+
+- Whether the heat action plan the climate action plan recommends can be passed by the general board before the next hot season, and who leads it.
+
+- Which informal settlements have shade, drinking water and a cooling centre within reach, as the cooling centre guidelines describe.
+
+- What banana growers and farm workers are told when an alert is issued, and through whom.
+
+The India Meteorological Department publishes district-wise warnings, and its regional centres in Nagpur and Mumbai publish forecasts for Maharashtra. (India Meteorological Department: District-wise warnings, 2026 https://mausam.imd.gov.in/responsive/districtWiseWarningGIS.php; India Meteorological Department: Regional Meteorological Centre, Nagpur, 2026 https://mausam.imd.gov.in/nagpur/; India Meteorological Department: Regional Meteorological Centre, Mumbai, 2026 https://mausam.imd.gov.in/mumbai/)
+
+IMD releases its seasonal outlooks for the hot season between March and May. (Natural Resources Defense Council (NRDC): Extreme Heat in India: A Review of the Evolving Policy and Practice Landscape, 2026 https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf)
+
+El Niño is context for preparing months ahead, never the trigger for local action: act on IMD's district warnings and the local plan.
+
+Heat and El Niño in the news: Jalgaon (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
+
+Not found yet: no headline in the last two weeks names Jalgaon and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
+Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
+
+- The overwhelmed-clinic loop: In May 2026, with temperatures at 46 °C, local reports described heat-related illnesses and deaths as rising in Jalgaon.
+
+- The farm-debt loop: The same heat damaged banana crops around the city, local reports said.
+
+Who heat hits hardest: People in informal settlements
+
+Already at work: Mahila Housing Trust
+
+Page: https://beattheheat.asia/cities/jalgaon/
 
 ## Heatwaves that shaped South and Southeast Asia, 1998 to 2026
 
@@ -6203,6 +6485,8 @@ Cities differ in when heat arrives, how humid it is, where water comes from, whi
 - If short, intense rain can flood routes or public sites during an otherwise dry period: Which sites or access routes may fail, which alternative location is usable, and who decides when to switch? Information you may already hold: Last monsoon's waterlogging complaints, the drain-cleaning schedule, the district disaster plan, residents' knowledge of which lanes flood.
 
 None of these rows needs a new vulnerability assessment before the first meeting. Start with what the municipal body, the clinic and the local organisation already know, and write down what is missing.
+
+Worked through for three cities in Maharashtra's dry interior, each with what its own record shows and the questions to settle before the hot season: Akola (https://beattheheat.asia/cities/akola/#el-nino), Nanded (https://beattheheat.asia/cities/nanded/#el-nino), Jalgaon (https://beattheheat.asia/cities/jalgaon/#el-nino).
 
 ### Six linked risks
 
@@ -8761,19 +9045,19 @@ Public schemes that could cushion a household through a hot season, in 6 countri
 
 https://beattheheat.asia/growing/
 
-See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 138 changes are recorded since 23 October 2026, 10 of them corrections or revised interpretations and 19 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
+See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 140 changes are recorded since 23 October 2026, 10 of them corrections or revised interpretations and 19 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
 
 ### How the work behind the commons grew
 
-Dated by the publication date of the work Common Shade draws on (1157 of 1990 works dated; 808 have no established date yet, 25 only an "online by" date; 486 links to organisations are counted apart and never dated). Common Shade began gathering this work in October 2026; the dates below are when the work was published, not when it was added.
+Dated by the publication date of the work Common Shade draws on (1166 of 1999 works dated; 808 have no established date yet, 25 only an "online by" date; 486 links to organisations are counted apart and never dated). Common Shade began gathering this work in October 2026; the dates below are when the work was published, not when it was added.
 
-- Before 2024: 480 works. Financing: 81; Institutions and plans: 64; Practical measures: 102; Experience: 23; Evidence: 210.
+- Before 2024: 482 works. Financing: 81; Institutions and plans: 64; Practical measures: 102; Experience: 25; Evidence: 210.
 
-- 2024: 202 works published (96 with a known month), 682 in all by the end of the period. Financing: 118; Institutions and plans: 90; Practical measures: 140; Experience: 44; Evidence: 290.
+- 2024: 205 works published (96 with a known month), 687 in all by the end of the period. Financing: 118; Institutions and plans: 89; Practical measures: 140; Experience: 50; Evidence: 290.
 
-- 2025: 220 works published (126 with a known month), 902 in all by the end of the period. Financing: 173; Institutions and plans: 118; Practical measures: 193; Experience: 69; Evidence: 349.
+- 2025: 220 works published (126 with a known month), 907 in all by the end of the period. Financing: 173; Institutions and plans: 117; Practical measures: 193; Experience: 75; Evidence: 349.
 
-- 2026 so far: 255 works published (148 with a known month), 1157 in all by the end of the period. Financing: 230; Institutions and plans: 138; Practical measures: 260; Experience: 98; Evidence: 431.
+- 2026 so far: 259 works published (148 with a known month), 1166 in all by the end of the period. Financing: 230; Institutions and plans: 136; Practical measures: 260; Experience: 109; Evidence: 431.
 
 ### Changes, newest first
 
@@ -8786,6 +9070,10 @@ Dated by the publication date of the work Common Shade draws on (1157 of 1990 wo
 - Interpretation revised: The map tells the cooling and food stories itself. Added 6 December 2026 · Two cycles, two routes and four actions added to the map from checked sources 6 December 2026. Why it matters (our reading): City officials, farm and food organisations, energy planners and funders can follow on the map how cheap air conditioners heat the street, how a missing store turns a harvest into a distress sale, and where four new actions break those cycles, with dated developments on Signals beside each. Places: South and Southeast Asia. Review: Every new link, cycle and action rests on sources whose terms the source check found; one link with no affordability source was left out. Next: Follow the household squeeze https://beattheheat.asia/#route-squeeze4. What it took to add this: The question: Can the map itself show how cooling markets and the food system carry extreme heat, and where those cycles can be broken? 2 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 2 confirmed. Still open: The storage gap is marked as emerging evidence.
 
 - Interpretation revised: Corporate ESG and workplace heat law, read side by side. Added 6 December 2026 · A plain-English ESG briefing in Understand and a workplace heat law guide in Act 6 December 2026. Why it matters (our reading): Unions, city officials, funders and researchers can see what companies are asked to report about heat, and what employers are required to do at work, country by country, with the gaps each leaves for workers beyond the payroll. Places: South and Southeast Asia. Review: Every line rests on a source whose terms the source check found; the audit of named companies in the shared briefing was left out. Next: Read what the rules require at work https://beattheheat.asia/act/workplace-heat-law/. What it took to add this: The question: What are companies asked to report about heat, and what does workplace law require of employers when heat becomes dangerous? 31 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 26 confirmed, and 5 could not be (2 blocked automated reading, 3 did not show the expected text). Still open: Lines whose sources could not be checked automatically are held back.
+
+- Connection documented: The laws, rules and reports behind the newest pages, on News and Signals. Added 6 December 2026 · A list of the documents behind the newest sections on /news/, and new Signals records on workplace heat rules, corporate reporting, disaster finance and cooling 6 December 2026. Why it matters (our reading): Readers who follow the news can see the laws, regulations, policies and reports the newest sections read, and follow the commitments among them step by step on Signals. Places: South and Southeast Asia. Review: A document is listed only once it opened in the source check with its words found; each Signals record stands on terms the check found. Next: Follow the commitments on Signals https://beattheheat.asia/signals/. What it took to add this: The question: Which laws, rules, policies and reports do the newest sections rest on, and which of them are commitments worth following? 31 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 26 confirmed, and 5 could not be (2 blocked automated reading, 3 did not show the expected text). Still open: Documents that could not be checked automatically are not listed.
+
+- Evidence added: Akola, Nanded and Jalgaon join the city pages, with El Niño preparation and heat news for every city. Added 6 December 2026 · Three city pages for Akola, Nanded and Jalgaon with an El Niño section each, a heat and El Niño news section on every city page, and every city in Heat futures and on the wet-bulb wall 6 December 2026. Why it matters (our reading): City and district teams in Maharashtra's dry interior can read what the record shows for their city, what El Niño has meant for heat in India and the questions to settle before the hot season; readers in every covered city can see heat and El Niño in their local news, and every city is now in Heat futures and on the wet-bulb wall. Places: India. Review: Each city line rests on a source the content check opened with its terms found; El Niño lines rest on confirmed claims; headlines are shown as published, never translated, and describe the news sources, not the city. Next: Read the El Niño section for Akola https://beattheheat.asia/cities/akola/#el-nino. What it took to add this: The question: What does the record show about heat in Akola, Nanded and Jalgaon, and what is worth preparing before an El Niño hot season? 86 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 81 confirmed, and 5 could not be (3 did not respond, 2 did not show the expected text). Still open: No weather station near the three cities has enough complete years for a station history; the regional background is shown instead.
 
 - Connection documented: The heat network: research bodies added, and places corrected. Added 5 December 2026 · Organisations added and places corrected 5 December 2026. Why it matters (our reading): Research bodies that study heat in the region now appear in the heat network, among them attribution, climate-health and urban heat research groups, a regional disaster centre and a funder. Four listings now show where their work is, read from their own pages rather than from a web address. Places: South and Southeast Asia. Review: Each page opened on the source check and held every word it rests on; pages that did not open or did not hold them were left out and are listed in held.json. Next: Browse the network https://beattheheat.asia/heat-network/. What it took to add this: The question: Which research bodies working on heat in South and Southeast Asia are missing from the heat network, and are any places wrong? 15 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 11 confirmed, and 3 could not be (1 blocked automated reading, 2 did not respond). Still open: Several research bodies whose pages turned away the checker, and listings that appear twice under different names.
 
@@ -8949,19 +9237,19 @@ Dated by the publication date of the work Common Shade draws on (1157 of 1990 wo
 
 - Evidence added: COP31, second check-in: a compact on cooler, more efficient buildings. Added 15 November 2026 · COP31 check-in 15 November 2026. Why it matters (our reading): The COP31 Presidency's Antalya Compact for Energy Efficient Buildings joins the COP31 watch at its first rung, announced, as it is open for countries to endorse. Its actions include the electrification of heating and cooling. Places: South and Southeast Asia. Topics: Cool by design, Clean, efficient cooling. Review: Five sources staged; three passed the source check at the COP31 Presidency, LexisNexis and UNEP; two pages blocked the check and nothing rests on them. Next: Read the COP31 watch https://beattheheat.asia/signals/#cop31. Connections: Cool by design (from the site's records): The Compact's building codes and renovation bear on how hot homes and workplaces get. What it took to add this: The question: What has COP31 added on heat since the first check-in, confirmed at the source? 5 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 3 confirmed, and 2 could not be (2 blocked automated reading). 10 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason. Still open: Which countries endorse the Compact, and what the Cooling Ministerial on 16 November agrees.
 
-- Tool improved: Heat today and the next three days on every city page. Added 15 November 2026 · City heat estimate added 15 November 2026. Why it matters (our reading): Each city page now shows an estimated heat stress (WBGT) for now and a daily peak for four days, from forecast temperature and humidity, with the method's limits stated beside it and the official warning service one tap away. Places: South and Southeast Asia. People: Workers in heat-exposed jobs. Topics: Heat action plans, Heat-safe work. Review: The method, its limits and the data sources each opened with every term found; on the day of the check the estimate for Singapore read higher than every measured station, as the method's own caveats lead one to expect in cloud. Next: See a city https://beattheheat.asia/cities/bangkok/#heat-today. Connections: Heat-safe work (our reading): Rules for heat at work are usually set in WBGT, the measure the estimate approximates. What it took to add this: The question: How hot will it feel to work outdoors in this city today and over the next three days, and what is that based on? 71 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 62 confirmed, and 9 could not be (2 blocked automated reading, 3 did not respond, 4 did not show the expected text). 34 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason. Still open: Whether a fuller method that also uses sun and wind can be added without a new service.
+- Tool improved: Heat today and the next three days on every city page. Added 15 November 2026 · City heat estimate added 15 November 2026. Why it matters (our reading): Each city page now shows an estimated heat stress (WBGT) for now and a daily peak for four days, from forecast temperature and humidity, with the method's limits stated beside it and the official warning service one tap away. Places: South and Southeast Asia. People: Workers in heat-exposed jobs. Topics: Heat action plans, Heat-safe work. Review: The method, its limits and the data sources each opened with every term found; on the day of the check the estimate for Singapore read higher than every measured station, as the method's own caveats lead one to expect in cloud. Next: See a city https://beattheheat.asia/cities/bangkok/#heat-today. Connections: Heat-safe work (our reading): Rules for heat at work are usually set in WBGT, the measure the estimate approximates. What it took to add this: The question: How hot will it feel to work outdoors in this city today and over the next three days, and what is that based on? 86 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 81 confirmed, and 5 could not be (3 did not respond, 2 did not show the expected text). 34 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason. Still open: Whether a fuller method that also uses sun and wind can be added without a new service.
 
-- Evidence added: Five more Indian cities, Kolkata first. Added 15 November 2026 · City pages added 15 November 2026. Why it matters (our reading): Kolkata, Chennai, Hyderabad, Bengaluru and Bhubaneswar now have city pages: each with its heat plan status as a checked document shows it, the vicious cycles the evidence ties to it, today's heat-stress estimate and, where the city has no plan of its own, a link to its state's plans. Places: India. People: Workers in heat-exposed jobs. Topics: Heat action plans. Review: 27 sources staged and opened; 21 passed with every term found and only those are cited; six failed or were blocked and nothing rests on them. Next: Read Kolkata https://beattheheat.asia/cities/kolkata/. Connections: Heat action plans (from the site's records): Each new city's page records where its heat plan stands. What it took to add this: The question: What is heat doing in India's big cities beyond Delhi, Mumbai and Ahmedabad, and what plans are in place? 71 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 62 confirmed, and 9 could not be (2 blocked automated reading, 3 did not respond, 4 did not show the expected text). 12 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason. Still open: Whether Kolkata, Chennai and Hyderabad publish city heat action plans of their own.
+- Evidence added: Five more Indian cities, Kolkata first. Added 15 November 2026 · City pages added 15 November 2026. Why it matters (our reading): Kolkata, Chennai, Hyderabad, Bengaluru and Bhubaneswar now have city pages: each with its heat plan status as a checked document shows it, the vicious cycles the evidence ties to it, today's heat-stress estimate and, where the city has no plan of its own, a link to its state's plans. Places: India. People: Workers in heat-exposed jobs. Topics: Heat action plans. Review: 27 sources staged and opened; 21 passed with every term found and only those are cited; six failed or were blocked and nothing rests on them. Next: Read Kolkata https://beattheheat.asia/cities/kolkata/. Connections: Heat action plans (from the site's records): Each new city's page records where its heat plan stands. What it took to add this: The question: What is heat doing in India's big cities beyond Delhi, Mumbai and Ahmedabad, and what plans are in place? 86 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 81 confirmed, and 5 could not be (3 did not respond, 2 did not show the expected text). 15 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason. Still open: Whether Kolkata, Chennai and Hyderabad publish city heat action plans of their own.
 
-- Evidence added: Five more cities across Southeast Asia and Bangladesh, Ho Chi Minh City first. Added 15 November 2026 · City pages added 15 November 2026. Why it matters (our reading): Ho Chi Minh City, Chattogram, Surabaya, Quezon City and Chiang Mai now have city pages, each with its heat plan status as a checked document shows it, the vicious cycles the evidence ties to it and today's heat-stress estimate. Places: South and Southeast Asia. People: Workers in heat-exposed jobs. Topics: Heat action plans. Review: 24 sources staged and opened; 18 passed with every term found and only those are cited; six failed or were blocked and nothing rests on them. Next: Read Ho Chi Minh City https://beattheheat.asia/cities/hochiminh/. Connections: Heat action plans (from the site's records): Each new city's page records where its heat plan stands. What it took to add this: The question: What is heat doing in big cities beyond the capitals, and what plans are in place? 71 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 62 confirmed, and 9 could not be (2 blocked automated reading, 3 did not respond, 4 did not show the expected text). 12 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason. Still open: Whether Quezon City's heat action team publishes a city heat action plan, and whether Chiang Mai's haze plans come to cover heat.
+- Evidence added: Five more cities across Southeast Asia and Bangladesh, Ho Chi Minh City first. Added 15 November 2026 · City pages added 15 November 2026. Why it matters (our reading): Ho Chi Minh City, Chattogram, Surabaya, Quezon City and Chiang Mai now have city pages, each with its heat plan status as a checked document shows it, the vicious cycles the evidence ties to it and today's heat-stress estimate. Places: South and Southeast Asia. People: Workers in heat-exposed jobs. Topics: Heat action plans. Review: 24 sources staged and opened; 18 passed with every term found and only those are cited; six failed or were blocked and nothing rests on them. Next: Read Ho Chi Minh City https://beattheheat.asia/cities/hochiminh/. Connections: Heat action plans (from the site's records): Each new city's page records where its heat plan stands. What it took to add this: The question: What is heat doing in big cities beyond the capitals, and what plans are in place? 86 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 81 confirmed, and 5 could not be (3 did not respond, 2 did not show the expected text). 15 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason. Still open: Whether Quezon City's heat action team publishes a city heat action plan, and whether Chiang Mai's haze plans come to cover heat.
 
-- Tool improved: A heat briefing on every city page, and districts side by side in five cities. Added 15 November 2026 · City briefing and district picture added 15 November 2026. Why it matters (our reading): Every city page now says what a checked study finds heat costs there, or that no checked estimate has been found yet, and lists the actions that could break its vicious cycles by how soon they could act; Bangkok, Delhi, Jakarta, Phnom Penh and Ho Chi Minh City also show their districts side by side, from modelled residents and ages to mapped hospitals, built-up ground and park area, with each figure's limits beside it. Places: South and Southeast Asia, Thailand. People: Older people. Topics: Heat action plans, Cool by design. Review: District outlines, WorldPop, ESA WorldCover and OpenStreetMap read by a job anyone can rerun; district areas add up to within half a percent of Bangkok's area; an independent review led to clinics being left out and stronger wording on modelled residents and park area. Next: See Bangkok's districts https://beattheheat.asia/cities/bangkok/#districts. Connections: Cool by design (our reading): Built-up ground and park area are what cooler design changes. What it took to add this: The question: Inside a city, where do many people, and many older people, live with little park space, much built-up ground and few hospitals nearby? 71 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 62 confirmed, and 9 could not be (2 blocked automated reading, 3 did not respond, 4 did not show the expected text). 34 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason. Still open: Hanoi is held back until its city and district outlines line up; which other cities have open outlines good enough to repeat this.
+- Tool improved: A heat briefing on every city page, and districts side by side in five cities. Added 15 November 2026 · City briefing and district picture added 15 November 2026. Why it matters (our reading): Every city page now says what a checked study finds heat costs there, or that no checked estimate has been found yet, and lists the actions that could break its vicious cycles by how soon they could act; Bangkok, Delhi, Jakarta, Phnom Penh and Ho Chi Minh City also show their districts side by side, from modelled residents and ages to mapped hospitals, built-up ground and park area, with each figure's limits beside it. Places: South and Southeast Asia, Thailand. People: Older people. Topics: Heat action plans, Cool by design. Review: District outlines, WorldPop, ESA WorldCover and OpenStreetMap read by a job anyone can rerun; district areas add up to within half a percent of Bangkok's area; an independent review led to clinics being left out and stronger wording on modelled residents and park area. Next: See Bangkok's districts https://beattheheat.asia/cities/bangkok/#districts. Connections: Cool by design (our reading): Built-up ground and park area are what cooler design changes. What it took to add this: The question: Inside a city, where do many people, and many older people, live with little park space, much built-up ground and few hospitals nearby? 86 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 81 confirmed, and 5 could not be (3 did not respond, 2 did not show the expected text). 34 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason. Still open: Hanoi is held back until its city and district outlines line up; which other cities have open outlines good enough to repeat this.
 
 - Connection documented: New signals from Asia on heat at work, and lessons on heat insurance on the map. Added 15 November 2026 · Signals added 15 November 2026. Why it matters (our reading): Signals now follow Singapore's mandatory heat measures, the Philippines' new heat stress and compensation guidelines, South Korea's first emergency heatwave warning, a survey of outdoor workers in Viet Nam and the World Bank's report on heat in South Asia's cities. Income protection on the map now notes two lessons from India's first heat insurance for informal women workers. Places: South and Southeast Asia, Singapore. People: Workers in heat-exposed jobs. Topics: Heat-safe work, Income protection in heatwaves. Review: Every source opened by a check with its terms found, in the same batch as the policy brief. Next: See the signals https://beattheheat.asia/signals/. Connections: Heat-safe work (from the site's records): Three of the new signals are rules for heat-safe work. Income protection in heatwaves (from the site's records): The new Watch for notes sit on income protection in heatwaves. What it took to add this: The question: Which commitments and findings on heat at work in Asia could the site follow? 47 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 37 confirmed, and 10 could not be (5 blocked automated reading, 5 did not show the expected text). 3 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason. Still open: Whether each commitment moves up the ladder.
 
-- Tool improved: Heat over time on the Bangkok and Kolkata pages. Added 15 November 2026 · Heat over time added 15 November 2026. Why it matters (our reading): The Bangkok and Kolkata pages now show how each city's own weather station record has changed since 1991: nights and days in the hottest tenth for that place, and the hottest day of each year, with a trend only where a test finds one and a regional model line beside it for context. Cities without a long enough station record show no trend. Places: Thailand, India. People: Older people, Workers in heat-exposed jobs. Topics: Anticipatory action, Cool by design. Review: Daily station records read from NOAA by a job anyone can rerun; years with too many missing days are left out as gaps; an independent review set the completeness rules and led to the regional model being shown only as background, because it leaves out the city's own heat. Next: See Bangkok's heat over time https://beattheheat.asia/cities/bangkok/#history. Connections: Anticipatory action (our reading): More warm nights and hot days are what early warning is planned around. What it took to add this: The question: Has this city's own heat changed over the past thirty years, by a measure a reader can check? 71 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 62 confirmed, and 9 could not be (2 blocked automated reading, 3 did not respond, 4 did not show the expected text). 34 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason. Still open: Which other cities have a station record complete enough to repeat this.
+- Tool improved: Heat over time on the Bangkok and Kolkata pages. Added 15 November 2026 · Heat over time added 15 November 2026. Why it matters (our reading): The Bangkok and Kolkata pages now show how each city's own weather station record has changed since 1991: nights and days in the hottest tenth for that place, and the hottest day of each year, with a trend only where a test finds one and a regional model line beside it for context. Cities without a long enough station record show no trend. Places: Thailand, India. People: Older people, Workers in heat-exposed jobs. Topics: Anticipatory action, Cool by design. Review: Daily station records read from NOAA by a job anyone can rerun; years with too many missing days are left out as gaps; an independent review set the completeness rules and led to the regional model being shown only as background, because it leaves out the city's own heat. Next: See Bangkok's heat over time https://beattheheat.asia/cities/bangkok/#history. Connections: Anticipatory action (our reading): More warm nights and hot days are what early warning is planned around. What it took to add this: The question: Has this city's own heat changed over the past thirty years, by a measure a reader can check? 86 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 81 confirmed, and 5 could not be (3 did not respond, 2 did not show the expected text). 34 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason. Still open: Which other cities have a station record complete enough to repeat this.
 
-- Tool improved: Heat over time on every city page, with a check for changes at the station. Added 15 November 2026 · Heat over time extended 15 November 2026. Why it matters (our reading): Every city page now carries Heat over time: from a weather station record near the centre where one is complete enough, and otherwise saying that no station record complete enough has been found yet. A new check compares each station with the regional model and withdraws a trend where the record shifts in a way that points to a change at the station, so a move or new instruments is not shown as a change in the weather. Places: South and Southeast Asia, India, Thailand, Philippines, Indonesia, Singapore. People: Older people, Workers in heat-exposed jobs. Topics: Anticipatory action, Cool by design. Review: Daily station records read from NOAA by a job anyone can rerun; an independent review set the check for changes at the station, and that check led to a correction on the Bangkok page. Next: See the cities https://beattheheat.asia/cities/. Connections: Anticipatory action (our reading): More warm nights and hot days are what early warning is planned around. What it took to add this: The question: Which cities have a station record long and steady enough to show how their heat has changed? 71 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 62 confirmed, and 9 could not be (2 blocked automated reading, 3 did not respond, 4 did not show the expected text). 34 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason. Still open: Records for Ahmedabad, Chattogram, Colombo, Dhaka, Kathmandu, Phnom Penh, Quezon City and Surabaya; whether national weather services publish longer series than NOAA holds.
+- Tool improved: Heat over time on every city page, with a check for changes at the station. Added 15 November 2026 · Heat over time extended 15 November 2026. Why it matters (our reading): Every city page now carries Heat over time: from a weather station record near the centre where one is complete enough, and otherwise saying that no station record complete enough has been found yet. A new check compares each station with the regional model and withdraws a trend where the record shifts in a way that points to a change at the station, so a move or new instruments is not shown as a change in the weather. Places: South and Southeast Asia, India, Thailand, Philippines, Indonesia, Singapore. People: Older people, Workers in heat-exposed jobs. Topics: Anticipatory action, Cool by design. Review: Daily station records read from NOAA by a job anyone can rerun; an independent review set the check for changes at the station, and that check led to a correction on the Bangkok page. Next: See the cities https://beattheheat.asia/cities/. Connections: Anticipatory action (our reading): More warm nights and hot days are what early warning is planned around. What it took to add this: The question: Which cities have a station record long and steady enough to show how their heat has changed? 86 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 81 confirmed, and 5 could not be (3 did not respond, 2 did not show the expected text). 34 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason. Still open: Records for Ahmedabad, Chattogram, Colombo, Dhaka, Kathmandu, Phnom Penh, Quezon City and Surabaya; whether national weather services publish longer series than NOAA holds.
 
 - Tool improved: The heat network can be narrowed by place, action and part played. Added 14 November 2026 · Finder added to the list 14 November 2026. Why it matters (our reading): A reader can now ask who works on one action in one place, and each listing says what kind of body it is, where its listed work is and whether its link answered a check. Where nothing is listed for a place, the page says not found yet. Places: South and Southeast Asia. Review: Places are read from each listing’s own words, with reviewed corrections kept beside them; every link was opened by a check and those that did not answer are listed, not rewritten; nothing is ranked. Next: Find who works where https://beattheheat.asia/heat-network/. Connections: Heat network (our reading): The finder is on the heat network page.
 
@@ -9063,9 +9351,9 @@ Which way heat policy, finance, research and practice are moving in South and So
 
 A count shows what this site has checked, not what has happened. Each deliverable is counted once, at the furthest step it has any evidence for; evidence at one step does not show the steps before it. Missing evidence means not verified, never failed. The ladder records how far a promise has got, never how well an institution performs, and it says nothing about places or institutions not shown.
 
-Of 39 deliverables in 27 commitments tracked here, among 53 records in all (27 commitments, 2 gatherings, 20 findings, 4 guidances). This is a selection of developments the site has checked, not a census of the region.
+Of 46 deliverables in 34 commitments tracked here, among 66 records in all (34 commitments, 2 gatherings, 23 findings, 7 guidances). This is a selection of developments the site has checked, not a census of the region.
 
-Overview, by the furthest step each deliverable has evidence for: Announced 11 (1 on secondary reports only); Adopted 15 (3 on secondary reports only); Funded 8 (4 on secondary reports only); Delivered 5 (1 on secondary reports only); Evaluated 0.
+Overview, by the furthest step each deliverable has evidence for: Announced 12 (1 on secondary reports only); Adopted 21 (5 on secondary reports only); Funded 8 (4 on secondary reports only); Delivered 5 (1 on secondary reports only); Evaluated 0.
 
 Evidence states: Checked against an original source; Reported by secondary sources; original not checked; Not verified: no source passed a content check.
 
@@ -9287,6 +9575,15 @@ This year's signals already on Common Shade, each with the source the site check
   Review: record last reviewed 16 November 2026; next review due 2 December 2026.
   Sources: Ministry of Manpower, Singapore, 2026: Enhancements to heat stress framework (from 1 December 2026) (original) https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework; Rajah & Tann Asia, 2026: Heat stress management framework to be enhanced from 1 December 2026 (secondary) https://www.rajahtannasia.com/viewpoints/heat-stress-management-framework-to-be-enhanced-from-1-december-2026/
 
+- India lists heatwaves among notified disasters [sig-india-heatwave-notified-disaster-2026] (Commitment; India; latest development 4 August 2026). India's Sixteenth Finance Commission recommended including heatwaves and lightning among national disasters, and in August 2026 the Ministry of Home Affairs told Parliament it has included them in the list of notified natural calamities, with heat wave mitigation projects eligible under the disaster mitigation funds.
+  Deliverable [d-listing]: Heatwaves listed among notified disasters for disaster response and mitigation funds (Rule or guideline). Steps: Announced: Announced, 2026: original checked; Adopted: Adopted, 4 August 2026: original checked; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
+    2026 Announced: Recommended by the Sixteenth Finance Commission. Evidence: Sixteenth Finance Commission, Government of India, Report of the Sixteenth Finance Commission, Volume I (original; original checked): The Commission's report records the recommendation.
+    4 August 2026 Adopted: Ministry of Home Affairs answer in the Lok Sabha. Evidence: Ministry of Home Affairs, Government of India (Lok Sabha), Lok Sabha Unstarred Question No. 2541: Declaring Heatwaves as a Natural Disaster (4 Aug 2026) (original; original checked): The answer records the listing and the eligibility of mitigation projects.
+    Not known yet: Money released or spent on heat under the funds: not found in the sources checked.
+    What would change this record: Funds released for heat.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: Sixteenth Finance Commission, Government of India, Report of the Sixteenth Finance Commission, Volume I (original) https://www.indiabudget.gov.in/doc/16fcvol1.pdf; Ministry of Home Affairs, Government of India (Lok Sabha), Lok Sabha Unstarred Question No. 2541: Declaring Heatwaves as a Natural Disaster (4 Aug 2026) (original) https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2541_Ql0SOe.pdf?source=lsapps
+
 - India adds heatwaves to its notified natural calamities [sig-india-heatwave-calamity-2026] (Commitment; India; latest development August 2026). In August 2026 India added heatwaves to its notified natural calamities, so national and state disaster response funds can pay for heatwave relief. Before, states could spend only up to 10% of their response fund on locally declared disasters such as heat. Heat mitigation projects are funded separately, from disaster mitigation funds.
   Deliverable [d-calamity]: Heatwaves added to India's notified natural calamities, so disaster response funds can pay for heatwave relief (Rule or guideline). Steps: Announced: Not verified in the sources checked; Adopted: Adopted, August 2026: not verified; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
     August 2026 Adopted: A rule change, reported from a reply in India's Lok Sabha. Evidence: Down To Earth, 2026: India updates disaster list to include heatwaves and lightning (secondary; not verified): Reports the change, citing a reply in the Lok Sabha.
@@ -9360,6 +9657,15 @@ This year's signals already on Common Shade, each with the source the site check
   Review: record last reviewed 6 December 2026; next review due 6 March 2027.
   Sources: CETEx, London School of Economics, Rain, Shine and Rising Prices: Climate-Related Drivers of Food Inflation in India (original) https://cetex.org/wp-content/uploads/2026/06/Climate-related-drivers-food-inflation-India.pdf
 
+- A Convention on decent work in the platform economy [sig-ilo-platform-economy-convention-2026] (Commitment; Global; latest development June 2026). The International Labour Conference adopted a Convention on decent work in the platform economy (No. 193), with a part on occupational safety and health for digital platform workers.
+  Heat link (Common Shade's reading): The Convention covers occupational safety and health for platform workers, who often work outdoors in heat; heat is not named in the checked terms.
+  Deliverable [d-convention]: An international labour standard for the platform economy (Rule or guideline). Steps: Announced: Not verified in the sources checked; Adopted: Adopted, June 2026: original checked; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
+    June 2026 Adopted: Adopted by the International Labour Conference. Evidence: International Labour Organization, Convention concerning decent work in the platform economy (C193) (original; original checked): The adopted text covers occupational safety and health for digital platform workers.
+    Not known yet: Ratifications so far: not found in the sources checked.
+    What would change this record: First ratifications.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: International Labour Organization, Convention concerning decent work in the platform economy (C193) (original) https://www.ilo.org/sites/default/files/2026-06/ILC114-Instrument%20C.193-EN.pdf
+
 - April's pre-monsoon heatwave was made three times more likely [sig-south-asia-pre-monsoon-2026] (Finding; India and South Asia; latest development May 2026). Fifteen days of heat in late April 2026 pushed India's electricity demand to a record and brought farm drought to more than a million square kilometres. Scientists found climate change made it three times more likely, and that April heat like this now returns about every five years.
   What to watch: A finding, not a commitment: watch whether plans are sized to heat that now returns about every five years.
   Review: record last reviewed 16 November 2026; next review due 16 May 2027.
@@ -9369,6 +9675,11 @@ This year's signals already on Common Shade, each with the source the site check
   What to watch: A finding, not a commitment: watch whether heat plans name farming districts and farm workers.
   Review: record last reviewed 6 December 2026; next review due 6 March 2027.
   Sources: FAO and World Meteorological Organization, Extreme Heat and Agriculture — FAO-WMO Joint Report (original) https://www.un.org/climatesecuritymechanism/sites/default/files/2026-05/FAO-WMO-Extreme-Heat-Report-2026_en.pdf
+
+- India's labour ministry issues a nationwide heatwave advisory for workers [sig-india-labour-heatwave-advisory-2026] (Guidance; India; latest development 28 April 2026). India's Ministry of Labour and Employment issued a nationwide heatwave advisory to protect workers and labourers, including provision for rest areas and cooling of work places.
+  What to watch: Guidance, not a rule: watch for state rules under the labour codes that turn it into binding duties.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: Ministry of Labour & Employment, Government of India, Nationwide Heatwave Advisory to Protect Workers and Labourers (28 April 2026) (original) https://www.pib.gov.in/PressReleasePage.aspx?PRID=2256186&reg=3&lang=1
 
 - Haryana's first cold-chain development policy [sig-haryana-cold-chain-policy-2026] (Commitment; Haryana and Bihar, India; latest development April 2026). Haryana adopted its first cold-chain development policy, and a proposed USD 320 million risk-sharing facility with SIDBI would support cold chains and packhouses, UNEP's Cool Coalition reports. A net zero packhouse planned with the Mithila dairy union in Bihar is designed to handle 40 MT a day in two 8-hour shifts.
   Heat link (Common Shade's reading): Cold chains keep food and incomes through hot seasons; the policy's own heat wording was not checked.
@@ -9408,6 +9719,14 @@ This year's signals already on Common Shade, each with the source the site check
   Review: record last reviewed 16 November 2026; next review due 16 February 2027.
   Sources: Ministry of Sustainability and the Environment, Singapore: Committee of Supply 2026 (original) https://www.mse.gov.sg/latest-news/speech-by-sms-janil-puthucheary-committee-of-supply-2026/
 
+- Odisha bars outdoor labour in the hottest hours [sig-odisha-midday-outdoor-work-2026] (Commitment; Odisha, India; latest development March 2026). During the March 2026 heatwave, Odisha's government barred outdoor labour work from 11 am to 3 pm, a news report records.
+  Deliverable [d-order]: An order moving outdoor labour out of the hottest hours (Rule or guideline). Steps: Announced: Not verified in the sources checked; Adopted: Adopted, March 2026: reported; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
+    March 2026 Adopted: Order reported in the heatwave. Evidence: The New Indian Express, Odisha heatwave: state government bars outdoor labour work from 11 am to 3 pm (secondary; reported): The report records the order and its hours.
+    Not known yet: Enforcement, and whether pay was protected: not found in the sources checked.
+    What would change this record: Enforcement reported.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: The New Indian Express, Odisha heatwave: state government bars outdoor labour work from 11 am to 3 pm (secondary) https://www.newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm
+
 - A South Asia climate-health desk and a heat research consortium [sig-south-asia-climate-health-desk-2026] (Commitment; South Asia; latest development 20 February 2026). Announced on 20 February 2026: The Rockefeller Foundation and Wellcome fund a South Asia Climate-Health Desk under the WHO-WMO Climate and Health Joint Programme, and a South Asia Scientific Research Consortium, through a Rockefeller grant to IISER Pune, to develop tailored heat-risk thresholds. Amounts were not disclosed.
   Deliverable [d-desk]: A South Asia Climate-Health Desk under the WHO-WMO Climate and Health Joint Programme (Funding). Steps: Announced: Not verified in the sources checked; Funded: Funding announced, 20 February 2026: reported; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
     20 February 2026 Funding announced: Funding announced; amounts not disclosed. Evidence: WMO, 2026: new initiatives launched to address extreme heat in South Asia (secondary; reported): WMO reports the desk among new initiatives on extreme heat in South Asia.
@@ -9419,6 +9738,15 @@ This year's signals already on Common Shade, each with the source the site check
     What would change this record: The consortium's first published research.
   Review: record last reviewed 16 November 2026; next review due 16 February 2027.
   Sources: WMO, 2026: new initiatives launched to address extreme heat in South Asia (secondary) https://wmo.int/media/news/new-initiatives-launched-address-extreme-heat-south-asia
+
+- The EU narrows its corporate due diligence directive [sig-eu-omnibus-csddd-2026] (Commitment; European Union, with effects on Asian suppliers; latest development February 2026). The EU's Omnibus I package narrowed the due diligence directive to EU companies with over 5,000 employees and over EUR 1.5 billion in global net turnover, removed an EU-wide civil liability regime, capped penalties at 3% of turnover and moved application to 2029, a law firm's summary records.
+  Heat link (Common Shade's reading): Due diligence on adverse impacts can reach heat in suppliers' workplaces; the summary does not name heat.
+  Deliverable [d-directive]: An amended corporate sustainability due diligence directive (Rule or guideline). Steps: Announced: Not verified in the sources checked; Adopted: Adopted, February 2026: reported; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
+    February 2026 Adopted: Omnibus I concluded. Evidence: Clifford Chance, Omnibus I: the European Union concludes CSDDD and CSRD reforms (secondary; reported): The summary records the amended scope, liability, penalties and timing.
+    Not known yet: How companies in scope will treat heat in their chains: not found in the sources checked.
+    What would change this record: Application in 2029.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: Clifford Chance, Omnibus I: the European Union concludes CSDDD and CSRD reforms (secondary) https://www.cliffordchance.com/insights/resources/blogs/business-and-human-rights-insights/2026/02/omnibus-i-the-european-union-concludes-csddd-and-csrd-reforms.html
 
 - Bangkok's heat plan opens 304 cooling centres [sig-bangkok-heat-plan-2026] (Commitment; Bangkok, Thailand; latest development 2026). For the 2026 hot season Bangkok opened 304 cooling centres in schools, health centres and district offices. The city's own Urban Heat Management Action Plan for 2026 has 22 indicators, and a 2026 financing strategy with UNDP costs it at about THB 146 million to set up and THB 10.8 million a year to run, noting that running costs are not always covered.
   Deliverable [d-plan]: Bangkok's Urban Heat Management Action Plan for 2026 (Plan). Steps: Announced: Not verified in the sources checked; Adopted: Adopted, 2026: original checked; Funded: Not verified in the sources checked; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
@@ -9479,6 +9807,32 @@ This year's signals already on Common Shade, each with the source the site check
   Review: record last reviewed 6 December 2026; next review due 6 March 2027.
   Sources: India Energy & Climate Center (IECC), UC Berkeley, Beating the Heat: How Air Conditioner Efficiency Standards Help India Avert Power Shortages and Cut Consumer Bills (original) https://iecc.gspp.berkeley.edu/resources/reports/beating-the-heat-ac-efficiency-standards/
 
+- Indonesia's bank climate risk assessment [sig-ojk-climate-risk-banking-2026] (Guidance; Indonesia; latest development 2026). Indonesia's financial services authority runs a Climate Risk and Banking Resilience Assessment (CBRA) of banks' resilience against transition and physical risks.
+  Heat link (Common Shade's reading): Physical risks include extreme heat; the checked terms do not name heat.
+  What to watch: Guidance, not a commitment: watch whether heat appears among the physical risks banks are tested on.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: Otoritas Jasa Keuangan (OJK, Indonesia), Climate Risk and Banking Resilience Assessment (CBRA 2026) & CRMS Banking Guideline 2026 (original) https://ojk.go.id/en/Publikasi/Roadmap-dan-Pedoman/Perbankan/Pages/Climate-Risk-and-Banking-Resilience-Assessment-2026.aspx
+
+- Mumbai's climate budget names urban heat among five key risks [sig-mumbai-climate-budget-2026] (Finding; Mumbai, India; latest development 2026). Mumbai's climate budget report for 2026-27 identifies an estimated ₹20,730.04 crore as climate-aligned, and names urban heat among five key climate risks. Climate-aligned spending is a tag on the budget, not money for heat alone.
+  What to watch: Whether spending tagged for heat is reported as spent, and on what.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: Brihanmumbai Municipal Corporation (BMC), Mumbai Climate Budget Report FY 2026-27 (original) https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Environment/Docs/English_CB%20FY%202026-27.pdf
+
+- Singapore's buildings and the energy efficiency target [sig-singapore-bca-efficiency-2026] (Finding; Singapore; latest development 2026). Singapore's Building and Construction Authority reports that buildings have achieved a 72% improvement in energy efficiency from 2005 levels, and that more than 40 buildings have adopted advanced cooling technologies.
+  Heat link (Common Shade's reading): Cooling is most of a tropical building's energy use; the checked terms do not name heat.
+  What to watch: A finding, not a commitment: watch whether efficient cooling reaches homes and workplaces beyond large buildings.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: Building and Construction Authority (BCA), Singapore, New BCA Study Confirms 80% Energy Efficiency Target is Within Reach for Built Environment (original) https://www1.bca.gov.sg/resources/newsroom/new-bca-study-confirms-80--energy-efficiency-target-is-within-reach-for-singapore-s-built-environment-sector/
+
+- A Five Eyes assessment of cascading climate security risks [sig-uk-climate-security-five-eyes-2026] (Commitment; Global; latest development 2026). The terms of reference of the United Kingdom's Special Representative for Climate Security include supporting a Five Eyes joint threat assessment and scenario exercise on climate impacts with cascading security consequences across countries and regions.
+  Heat link (Common Shade's reading): Cascading climate impacts include extreme heat; the checked terms do not name heat.
+  Deliverable [d-assessment]: A joint threat assessment and scenario exercise (Platform or initiative). Steps: Announced: Announced, 2026: original checked; Adopted: Not verified in the sources checked; Funded: Not verified in the sources checked; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
+    2026 Announced: Named in the Special Representative's terms of reference. Evidence: UK Government, UK Special Representative for Climate Security: Terms of Reference (original; original checked): The terms of reference name the assessment and exercise.
+    Not known yet: Whether the assessment has been carried out or published: not found in the sources checked.
+    What would change this record: The assessment carried out.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: UK Government, UK Special Representative for Climate Security: Terms of Reference (original) https://www.gov.uk/government/publications/uk-special-representative-for-climate-security-terms-of-reference/uk-special-representative-for-climate-security-terms-of-reference
+
 - A climate and health funders coalition that names extreme heat [sig-climate-health-funders-coalition-2025] (Commitment; Global; latest development 9 November 2026). Announced on 13 November 2025: a coalition of philanthropies commits $300 million over three years to solutions on climate and health, naming extreme heat among its priorities. On 9 November 2026 it reported $225 million awarded in its first year. How much reaches heat work in South and Southeast Asia is not stated.
   Deliverable [d-fund]: A $300 million climate and health fund over three years (Funding). Steps: Announced: Not verified in the sources checked; Funded: Funding committed, 9 November 2026: original checked; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
     13 November 2025 Funding announced: $300 million announced over three years. Evidence: Wellcome, 2025: global philanthropies commit $300 million to accelerate solutions on climate and health (original; original checked): The coalition's launch announcement gives the $300 million commitment and names extreme heat.
@@ -9516,6 +9870,15 @@ This year's signals already on Common Shade, each with the source the site check
   Review: record last reviewed 6 December 2026; next review due 6 March 2027.
   Sources: Government of Viet Nam & Energy Transition Partnership, Vietnam National Cooling Action Plan (NCAP) Summary (original) https://www.energytransitionpartnership.org/wp-content/uploads/2025/08/NCAP_Final_National-Cooling-Action-Plan-Summary_EN.pdf
 
+- Singapore extends most climate reporting timelines [sig-singapore-climate-reporting-timelines-2025] (Commitment; Singapore; latest development August 2025). Singapore's company and exchange regulators extended most climate reporting timelines; all listed companies continue to report Scope 1 and 2 emissions, while Straits Times Index constituents continue with ISSB-based climate disclosures.
+  Heat link (Common Shade's reading): ISSB-based disclosures include physical climate risks such as heat; the announcement does not name heat.
+  Deliverable [d-timelines]: Revised timelines for climate reporting by listed companies (Framework or indicators). Steps: Announced: Not verified in the sources checked; Adopted: Adopted, August 2025: original checked; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
+    August 2025 Adopted: Announced by the regulators. Evidence: Accounting and Corporate Regulatory Authority and SGX RegCo, Singapore, Extended timelines for most climate reporting requirements to support companies (original; original checked): The announcement sets the extended timelines and what continues.
+    Not known yet: Disclosures of heat risk under the rules: not found in the sources checked.
+    What would change this record: First reports under the revised timelines.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: Accounting and Corporate Regulatory Authority and SGX RegCo, Singapore, Extended timelines for most climate reporting requirements to support companies (original) https://www.acra.gov.sg/news-events/news-announcements/887/
+
 - Delhi's rebate for efficient air conditioners and fans [sig-delhi-ac-rebate-2025] (Commitment; Delhi, India; latest development June 2025). Delhi's electricity regulator approved a scheme for Tata Power-DDL customers to replace air conditioners below 5 stars and buy efficient BLDC fans, estimating savings of 815 kWh a year for each air conditioner and 141 kWh a year for each fan.
   Heat link (Common Shade's reading): Efficient units draw less at the hot-weather peak and cost less to run; the order's own heat wording was not checked.
   Deliverable [d-scheme]: A replacement and rebate scheme for 5-star air conditioners and BLDC fans (Service). Steps: Announced: Not verified in the sources checked; Adopted: Adopted, June 2025: original checked; Funded: Not verified in the sources checked; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
@@ -9524,6 +9887,15 @@ This year's signals already on Common Shade, each with the source the site check
     What would change this record: Uptake reported.
   Review: record last reviewed 6 December 2026; next review due 6 March 2027.
   Sources: Delhi Electricity Regulatory Commission (DERC), Order in Petition No. 64/2024: Tata Power-DDL Replacement Scheme for Non-5 Star ACs and BLDC Fans (original) https://www.derc.gov.in/sites/default/files/Order%20in%20Petition%20No.%2064_2024%20-%2018.06.2025.pdf
+
+- India eases BRSR Core value-chain reporting [sig-sebi-brsr-core-value-chain-2025] (Commitment; India; latest development March 2025). India's securities regulator allowed an assessment or assurance of BRSR Core and made ESG disclosures for the value chain apply to the 250 largest listed entities on a voluntary basis from FY 2025-26.
+  Heat link (Common Shade's reading): Value-chain reporting is where heat in suppliers' workplaces could become visible; the circular does not name heat.
+  Deliverable [d-circular]: Changes to BRSR Core assurance and value-chain disclosures (Framework or indicators). Steps: Announced: Not verified in the sources checked; Adopted: Adopted, March 2025: original checked; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
+    March 2025 Adopted: Circular issued. Evidence: Securities and Exchange Board of India, Measures to facilitate ease of doing business with respect to framework for assurance or assessment, ESG disclosures for value chain (original; original checked): The circular sets assessment or assurance and voluntary value-chain disclosures.
+    Not known yet: How many companies report value-chain disclosures voluntarily: not found in the sources checked.
+    What would change this record: Uptake reported.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: Securities and Exchange Board of India, Measures to facilitate ease of doing business with respect to framework for assurance or assessment, ESG disclosures for value chain (original) https://www.sebi.gov.in/sebi_data/attachdocs/mar-2025/1743159419610.pdf
 
 - India's tighter air conditioner standards and the peak [sig-clasp-india-ac-standards-2025] (Finding; India; latest development 2025). By 2030, India's new air conditioner efficiency standards could reduce peak electricity load by 8–10 GW, CLASP estimates.
   What to watch: A finding, not a commitment: watch the standard's effective date and how the market shifts.
@@ -9550,6 +9922,17 @@ This year's signals already on Common Shade, each with the source the site check
   What to watch: Guidance, not a commitment: watch for cities that adopt district cooling in plans or rules.
   Review: record last reviewed 6 December 2026; next review due 6 March 2027.
   Sources: Bureau of Energy Efficiency (BEE) & GIZ India, District Cooling Roadmap for India: Outlining Strategies for Scaling Shared Cooling Infrastructure (original) https://beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf
+
+- Singapore's Platform Workers Act brings work injury compensation to platform workers [sig-singapore-platform-workers-act-2025] (Guidance; Singapore; latest development 2025). Singapore's Ministry of Manpower sets out what the Platform Workers Act covers, including work injury compensation for platform workers, many of whom ride and deliver outdoors in the heat.
+  Heat link (Common Shade's reading): Work injury compensation can cover heat-related illness at work; the checked terms do not name heat.
+  What to watch: Guidance on the Act: watch whether heat-related illness at work is reported and compensated under it.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: Ministry of Manpower, Singapore, Platform Workers Act: what it covers (original) https://www.mom.gov.sg/employment-practices/platform-workers-act/what-it-covers
+
+- Bangladesh's climate budget report names heat-related diseases [sig-bangladesh-climate-budget-2025] (Finding; Bangladesh; latest development 2025). Bangladesh's climate budget report for 2025-26 records BDT 41,208.97 crore designated specifically for climate-related initiatives, and names extreme heat and cold-related diseases among the risks. A climate tag on the budget is not money for heat alone.
+  What to watch: A finding, not a commitment: watch whether spending on heat is reported as spent, and on what.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: Finance Division, Ministry of Finance, Bangladesh, Climate Financing for Sustainable Development: Budget Report 2025-26 (8th Edition) (original) https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/4/c8f5d5d0-3c86-4325-9a90-90821aef088d.pdf
 
 ## Funding, open calls and careers
 
@@ -9845,13 +10228,16 @@ Exploratory open-data figures only. Not actuarial pricing, not insurance or fina
 - Dhaka (Bangladesh). Grid: one in 2 years 36.7 °C, one in 5 37.8 °C, one in 10 38.3 °C (30 years). Recent years passing the one-in-five level: 3 of 5 (2021, 2023, 2024). No nearby station passed the completeness rules, so only the grid record is shown.
 - Phnom Penh (Cambodia). Grid: one in 2 years 37.8 °C, one in 5 38.8 °C, one in 10 39.1 °C (30 years). Recent years passing the one-in-five level: 0 of 5. No nearby station passed the completeness rules, so only the grid record is shown.
 - Ahmedabad (India). Grid: one in 2 years 42.8 °C, one in 5 43.9 °C, one in 10 44.8 °C (30 years). Recent years passing the one-in-five level: 1 of 5 (2024). No nearby station passed the completeness rules, so only the grid record is shown.
+- Akola (India). Grid: one in 2 years 43.4 °C, one in 5 44.2 °C, one in 10 44.7 °C (30 years). Recent years passing the one-in-five level: 0 of 5. No nearby station passed the completeness rules, so only the grid record is shown.
 - Bengaluru (India). Grid: one in 2 years 35.7 °C, one in 5 36.1 °C, one in 10 36.8 °C (30 years). Recent years passing the one-in-five level: 2 of 5 (2022, 2024). Station BANGALORE, IN, 1 km from the centre, 29 of 35 years complete: one in 2 years 37.2 °C, one in 5 38.0 °C, one in 10 38.4 °C (27 years). Recent years passing the one-in-five level: 1 of 2 (2023). Station minus grid on the hottest day: mean +1.8 °C, 95th percentile of the gap 3.5 °C (29 years). Of 10 years in which either passed its one-in-five level, both did in 1.
 - Bhubaneswar (India). Grid: one in 2 years 40.8 °C, one in 5 42.7 °C, one in 10 43.4 °C (30 years). Recent years passing the one-in-five level: 0 of 5. Station BHUBANESHWAR, IN, 6 km from the centre, 30 of 35 years complete: one in 2 years 43.6 °C, one in 5 45.6 °C, one in 10 46.3 °C (27 years). Recent years passing the one-in-five level: 0 of 3. Station minus grid on the hottest day: mean +2.5 °C, 95th percentile of the gap 4.6 °C (30 years). Of 7 years in which either passed its one-in-five level, both did in 4.
 - Chennai (India). Grid: one in 2 years 39.8 °C, one in 5 40.6 °C, one in 10 40.8 °C (30 years). Recent years passing the one-in-five level: 0 of 5. Station CHENNAI INTERNATIONAL, IN: The station's daytime record shows a step change around 2006, so its hottest days are not compared with the grid or used for levels.
 - Delhi (India). Grid: one in 2 years 44.7 °C, one in 5 45.4 °C, one in 10 45.9 °C (30 years). Recent years passing the one-in-five level: 1 of 5 (2024). Station SAFDARJUNG, IN: The station's daytime record shows a step change around 2012, so its hottest days are not compared with the grid or used for levels.
 - Hyderabad (India). Grid: one in 2 years 41.1 °C, one in 5 41.7 °C, one in 10 42.1 °C (30 years). Recent years passing the one-in-five level: 1 of 5 (2024). Station BEGUMPET AIRPORT, IN: The station's daytime record shows a step change around 2006, so its hottest days are not compared with the grid or used for levels.
+- Jalgaon (India). Grid: one in 2 years 43.3 °C, one in 5 44.1 °C, one in 10 45.0 °C (30 years). Recent years passing the one-in-five level: 1 of 5 (2022). No nearby station passed the completeness rules, so only the grid record is shown.
 - Kolkata (India). Grid: one in 2 years 39.4 °C, one in 5 40.9 °C, one in 10 41.4 °C (30 years). Recent years passing the one-in-five level: 1 of 5 (2024). Station NETAJI SUBHASH CHANDRA BOSE INTERNATIONAL, IN, 13 km from the centre, 32 of 35 years complete: one in 2 years 40.2 °C, one in 5 41.3 °C, one in 10 42.0 °C (29 years). Recent years passing the one-in-five level: 1 of 3 (2023). Station minus grid on the hottest day: mean +1.1 °C, 95th percentile of the gap 3.0 °C (32 years). Of 11 years in which either passed its one-in-five level, both did in 1.
 - Mumbai (India). Grid: one in 2 years 37.1 °C, one in 5 37.9 °C, one in 10 38.2 °C (30 years). Recent years passing the one-in-five level: 2 of 5 (2022, 2024). Station CHHATRAPATI SHIVAJI INTERNATIONAL, IN, 2 km from the centre, 33 of 35 years complete: one in 2 years 39.5 °C, one in 5 41.0 °C, one in 10 41.0 °C (30 years). Recent years passing the one-in-five level: 0 of 3. Station minus grid on the hottest day: mean +2.4 °C, 95th percentile of the gap 4.2 °C (33 years). Of 9 years in which either passed its one-in-five level, both did in 0.
+- Nanded (India). Grid: one in 2 years 43.3 °C, one in 5 43.9 °C, one in 10 44.3 °C (30 years). Recent years passing the one-in-five level: 0 of 5. No nearby station passed the completeness rules, so only the grid record is shown.
 - Jakarta (Indonesia). Grid: one in 2 years 33.1 °C, one in 5 34.0 °C, one in 10 34.1 °C (30 years). Recent years passing the one-in-five level: 1 of 5 (2023). Station SOEKARNO HATTA INTERNATIONAL, ID, 23 km from the centre, 30 of 35 years complete: one in 2 years 35.6 °C, one in 5 36.9 °C, one in 10 37.4 °C (27 years). Recent years passing the one-in-five level: 1 of 3 (2023). Station minus grid on the hottest day: mean +2.8 °C, 95th percentile of the gap 6.3 °C (30 years). Of 7 years in which either passed its one-in-five level, both did in 2.
 - Surabaya (Indonesia). Grid: one in 2 years 35.0 °C, one in 5 35.9 °C, one in 10 36.2 °C (30 years). Recent years passing the one-in-five level: 1 of 5 (2023). No nearby station passed the completeness rules, so only the grid record is shown.
 - Kathmandu (Nepal). Grid: one in 2 years 29.6 °C, one in 5 30.5 °C, one in 10 30.8 °C (30 years). Recent years passing the one-in-five level: 1 of 5 (2024). No nearby station passed the completeness rules, so only the grid record is shown.
@@ -10658,6 +11044,139 @@ Limits:
 - This overview is not exhaustive and is weighted to documents in English. A line appears only where the source's own words were found.
 - Some lines rest on summaries by law firms or news outlets rather than the legal text itself; each names its source.
 - Countries are not compared or ranked, and no rule here is a measure of a country's protection in practice.
+
+## Behind the newest pages: reports, laws, policies and briefings
+
+The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 6 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. A document listed here was read for a page; being listed is not an endorsement, and not every claim in it was checked. (https://beattheheat.asia/news/#new-reads)
+
+### Understand
+
+Read on: [Disability and extreme heat](https://beattheheat.asia/heat-and-disability/), [Heat and security: what defence documents see, and what they miss](https://beattheheat.asia/heat-and-security/), [The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia](https://beattheheat.asia/understand/cooling-trap/), [Corporate ESG and supply chains: who counts heat?](https://beattheheat.asia/understand/corporate-esg/), [From seed to plate: extreme heat across South and Southeast Asia's food system](https://beattheheat.asia/understand/food-and-agriculture/)
+
+- [Accord pilot assesses heat stress risks at garment factories in Bangladesh and Pakistan](https://internationalaccord.org/accord-pilot-heat-stress-risks-garment-factories-bangladesh-pakistan/): Report or briefing, International Accord for Health and Safety in the Textile and Garment Industry, 2026
+- [Adaptation and Resilience Bonds: market study](https://www.aiib.org/en/projects/details/2026/_download/Multicountry/AIIB-Adaptation-and-Resilience-Bonds-vFF.pdf): Report or briefing, Asian Infrastructure Investment Bank, 2026
+- [Beating the Heat: How Air Conditioner Efficiency Standards Help India Avert Power Shortages and Cut Consumer Bills](https://iecc.gspp.berkeley.edu/resources/reports/beating-the-heat-ac-efficiency-standards/): Report or briefing, India Energy & Climate Center (IECC), UC Berkeley, 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-iecc-india-ac-peak-2026
+- [Climate stress as a caregiving crisis for mothers of children with disabilities in Tamil Nadu, India](https://www.frontiersin.org/journals/environmental-health/articles/10.3389/fenvh.2026.1877880/full): Report or briefing, Frontiers in Environmental Health, 2026
+- [Confronting the climate and health nexus: lessons from SEWA](https://www.cgap.org/research/publication/confronting-climate-and-health-nexus-lessons-self-employed-womens-association): Report or briefing, CGAP, 2026
+- [Corporate sustainability due diligence](https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en): Report or briefing, European Commission, 2026
+- [Disclosure 2026](https://www.cdp.net/en/disclosure-2026): Report or briefing, CDP, 2026
+- [Extreme Heat and Agriculture — FAO-WMO Joint Report](https://www.un.org/climatesecuritymechanism/sites/default/files/2026-05/FAO-WMO-Extreme-Heat-Report-2026_en.pdf): Report or briefing, FAO & World Meteorological Organization (WMO), 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-fao-wmo-extreme-heat-agriculture-2026
+- [Extreme weather and sanitation in Bangladesh: a mixed-methods study of lived experiences of people with disabilities](https://pmc.ncbi.nlm.nih.gov/articles/PMC12997332/): Report or briefing, The Lancet Regional Health - Southeast Asia, 2026
+- [Heatwaves as Invisible Disasters: Disability, Climate Justice, and Urban and Peri-Urban Risk Reduction in Bangladesh](https://link.springer.com/article/10.1007/s13753-026-00778-y): Study, Kibria et al., 2026
+- [LÜKEX 26: Gemeinsam gegen die Folgen von Hitze und Dürre](https://www.bundeswehr.de/de/auftrag/uebungen/luekex-laender-ressortuebergreifende-krisenmanagementuebung/gegen-folgen-hitze-duerre-6169838): Report or briefing, German Bundeswehr / Federal Office of Civil Protection (BBK), 2026
+- [Mandatory Energy Improvement (MEI) Regime](https://www1.bca.gov.sg/sustainability/legislation-on-environmental-sustainability-for-buildings/existing-buildings/mandatory-energy-improvement-mei-regime/): Report or briefing, Building and Construction Authority (BCA), Singapore, 2026
+- [Omnibus I: the European Union concludes CSDDD and CSRD reforms](https://www.cliffordchance.com/insights/resources/blogs/business-and-human-rights-insights/2026/02/omnibus-i-the-european-union-concludes-csddd-and-csrd-reforms.html): Law, regulation or standard, Clifford Chance, 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-eu-omnibus-csddd-2026
+- [Preventing heat-related illness in people with severe and persistent mental illness: a quality improvement educational intervention](https://pmc.ncbi.nlm.nih.gov/articles/PMC13520974/): Study, The Journal of Climate Change and Health, 2026
+- [Scaling Up Investment in Clean and Efficient Cold-Chain in India (Project Brief)](https://coolcoalition.org/download/file/394b93ab-35d8-4603-a4c8-d7cc461aa870%3Ffilename%3DUNEP-Project%20Brief-29042026%20%282%29.pdf): Report or briefing, UNEP Cool Coalition, 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-haryana-cold-chain-policy-2026
+- [Scenarios Towards Viksit Bharat and Net Zero: Sectoral Insights — Buildings](https://www.niti.gov.in/sites/default/files/2026-02/Scenarios-Towards-Viksit-Bharat-and-Net-Zero-Sectoral-Insights-Buildings.pdf): Report or briefing, NITI Aayog, Government of India, 2026
+- [Starred Question No. 25: Pending Claims of PMFBY (July 2026)](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS25_tpFUNy.pdf?source=lsapps): Policy, plan or guidance, Lok Sabha / Ministry of Agriculture & Farmers Welfare, India, 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-pmfby-pending-claims-2026
+- [The Washington Group Short Set on Functioning (WG-SS)](https://www.washingtongroup-disability.com/question-sets/wg-short-set-on-functioning-wg-ss/): Report or briefing, Washington Group on Disability Statistics, 2026
+- [Too Hot to Ignore: Extreme Heat in Garment Supply Chains](https://bhr.stern.nyu.edu/publication/too-hot-to-ignore-extreme-heat-in-garment-supply-chains/): Report or briefing, NYU Stern Center for Business and Human Rights, 2026
+- [Too Hot to Work, Too Poor to Rest: Extreme Heat Costing Indian Workers Billions in Lost Wages](https://www.iied.org/extreme-heat-costing-indian-workers-billions-lost-wages): Report or briefing, International Institute for Environment and Development (IIED), 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-iied-heat-wages-kidney-2026
+- [Transforming ASEAN's Room Air-Conditioner Market Through Green Public Procurement (Policy Brief No. 9)](https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Transforming%20ASEAN%E2%80%99s%20Room%20Air-Conditioner%20Market%20through%20Green%20Public%20Procurement_NWJsYdaMRRkCOfkeT7F6n00Nt07Gagztc4TQO4UK.pdf): Policy, plan or guidance, ASEAN Centre for Energy (ACE), 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-ace-asean-ac-green-procurement-2026
+- [UK Special Representative for Climate Security: Terms of Reference](https://www.gov.uk/government/publications/uk-special-representative-for-climate-security-terms-of-reference/uk-special-representative-for-climate-security-terms-of-reference): Policy, plan or guidance, UK Government, 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-uk-climate-security-five-eyes-2026
+- [When El Niño Brings Drought, Every Minute Counts (Cambodia ASIS Early Warning)](https://www.fao.org/newsroom/story/when-el-nino-brings-drought-every-minute-counts/en): Report or briefing, FAO, 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-fao-cambodia-drought-advisories-2026
+- [Affordable Access to Solar Powered Cold Storages](https://snrd-asia.org/wp-content/uploads/2025/07/Affordable-Access-to-Solar-Powered-Cold-Storages.pdf): Report or briefing, GIZ / SNRD Asia, 2025
+- [Australia's National Climate Risk Assessment Report 2025](https://unfccc.int/sites/default/files/resource/Australia_National_Climate_Risk_Assessment_Report_2025.pdf): Report or briefing, Australian Climate Service / Commonwealth of Australia, 2025
+- [Crop Improvement Thematic Portfolio: Dryland Climate-Resilient Varieties](https://icrisat.org/assets/Flyers/Thematic-Flyers/Crop-Improvement.pdf): Report or briefing, ICRISAT, 2025
+- [Energy Transition in Cold Chain Sector in India](https://nccd.gov.in/uploads/ET_in_cold_chain_sector_in_India_v8_3bfe3b8148.pdf): Report or briefing, National Centre for Cold Chain Development (NCCD), India, 2025
+- [Estimates of Climatic Parameters and Bovine Milk Production Across Seasons in Haryana](https://www.luvas.edu.in/haryana-veterinarian/download/june-2025/4.pdf): Report or briefing, LUVAS Haryana (Haryana Veterinarian), 2025
+- [Evacuation and Transportation Barriers Among Vulnerable Populations in Natural Hazard-Related Disasters: A Scoping Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12652914/): Study, International Journal of Environmental Research and Public Health, 2025
+- [Extended timelines for most climate reporting requirements to support companies](https://www.acra.gov.sg/news-events/news-announcements/887/): Report or briefing, Accounting and Corporate Regulatory Authority and SGX RegCo, Singapore, 2025; Followed on Signals: https://beattheheat.asia/signals/#sig-singapore-climate-reporting-timelines-2025
+- [Formalising India's AC Technician Training and Certification for Climate-Resilient Servicing](https://www.ceew.in/sites/default/files/ceew-building-resilience-in-room-air-conditioning-sector.pdf): Report or briefing, Council on Energy, Environment and Water (CEEW), 2025
+- [Global Cooling Watch 2025: The Free Degrees — How Sustainable, Passive-First Cooling Can Save Lives, Money and Food](https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf): Report or briefing, UNEP & Cool Coalition, 2025; Followed on Signals: https://beattheheat.asia/signals/#sig-unep-global-cooling-watch-2025
+- [India Raises AC Efficiency Amid Growing Demand](https://www.clasp.ngo/about/insights/india-raises-ac-efficiency-amid-growing-demand/): Report or briefing, CLASP, 2025; Followed on Signals: https://beattheheat.asia/signals/#sig-clasp-india-ac-standards-2025
+- [Measures to facilitate ease of doing business with respect to framework for assurance or assessment, ESG disclosures for value chain](https://www.sebi.gov.in/sebi_data/attachdocs/mar-2025/1743159419610.pdf): Policy, plan or guidance, Securities and Exchange Board of India, 2025; Followed on Signals: https://beattheheat.asia/signals/#sig-sebi-brsr-core-value-chain-2025
+- [Meeting India's Peak Power Demand with Clean Energy](https://ieefa.org/sites/default/files/2025-07/Meeting%20India%E2%80%99s%20Peak%20Power%20Demand%20with%20Clean%20Energy_0.pdf): Report or briefing, Institute for Energy Economics and Financial Analysis (IEEFA), 2025
+- [National Interdisciplinary Climate Risk Assessment (NiKE)](https://metis.unibw.de/assets/pdf/National_Interdisciplinary_Climate_Risk_Assessment.pdf): Report or briefing, German Federal Foreign Office, BND, Metis Institute & PIK, 2025
+- [NDRI Annual Report 2025](https://ndri.res.in/sites/default/files/NDRI%20AR-2025.pdf): Report or briefing, ICAR-National Dairy Research Institute (NDRI), 2025
+- [Order in Petition No. 64/2024: Tata Power-DDL Replacement Scheme for Non-5 Star ACs and BLDC Fans](https://www.derc.gov.in/sites/default/files/Order%20in%20Petition%20No.%2064_2024%20-%2018.06.2025.pdf): Report or briefing, Delhi Electricity Regulatory Commission (DERC), 2025; Followed on Signals: https://beattheheat.asia/signals/#sig-delhi-ac-rebate-2025
+- [Rajya Sabha Unstarred Question No. 926 on Climate & Defence Readiness](https://sansad.in/getFile/annex/268/AU926_ibKvaZ.pdf?source=pqars): Policy, plan or guidance, Government of India, Ministry of Defence (Rajya Sabha), 2025
+- [Rising Heat, Rising Risk: Policy Pathways for Regional Resilience (Asia-Pacific Disaster Report 2025)](https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download): Policy, plan or guidance, United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), 2025
+- [Seeds of Change: Farmer Responses to Varietal Replacement and Crop Diversification in Odisha, India](https://www.cgiar.org/news-events/news/seeds-of-change-farmer-responses-to-varietal-replacement-and-crop-diversification-in-odisha-india): Report or briefing, CGIAR Initiative on Market Intelligence, 2025
+- [Senate Inquiry Report: Climate Risk Assessment](https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/CRA48P/Report): Policy, plan or guidance, Parliament of Australia (Senate Environment & Communications Committee), 2025
+- [Shaping a Cooler Bangkok: Tackling Urban Heat for a More Livable City](https://documents1.worldbank.org/curated/en/099032525024532810/pdf/P181082-9cc5dd2a-bc60-49ed-a145-c3a8621dc1f4.pdf): Report or briefing, World Bank, 2025
+- [Sustainability-linked finance: a lever for firm-level resilience innovation (Working Paper 429)](https://www.lse.ac.uk/granthaminstitute/wp-content/uploads/2025/09/working-paper-429-Resendiz-et-al.pdf): Report or briefing, Grantham Research Institute, LSE, 2025
+- [Temporal variation in the association between heatwave and mortality from mental disorders: population-based evidence from a megacity of China](https://pmc.ncbi.nlm.nih.gov/articles/PMC12319355/): Study, Journal of Global Health, 2025
+- [The Critical National Infrastructure Threat Landscape](https://english.nctv.nl/site/binaries/site-content/collections/documents/2025/11/14/the-critical-national-infrastructure-threat-landscape/84346-NCTV-Dreigingsbeeld+Vitale+Infrastructuur-ENG_TG-UA+def.pdf): Report or briefing, Netherlands National Coordinator for Security and Counterterrorism (NCTV), 2025
+- [The Heat is On: how heat stress impacts the apparel industry, jobs, and worker health](https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf): Report or briefing, Cornell Global Labor Institute and IFC, with ILO Better Work, 2025
+- [Voltas Limited Annual Report 2024-2025](https://www.voltas.in/file-uploads/financial-snapshot/Annual-reports/VoltasAnnualReport2024-2025.pdf): Report or briefing, Voltas Limited, 2025
+
+### Act
+
+Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asia/act/workplace-heat-law/), [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/), [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/), [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
+
+- [Climate change, heat and health (fact sheet)](https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health): Policy, plan or guidance, World Health Organization, 2026
+- [Confronting the climate and health nexus: lessons from SEWA (case study)](https://www.cgap.org/sites/default/files/publications/Case%20Study_SEWA_Final.pdf): Report or briefing, CGAP, 2026
+- [Convention concerning decent work in the platform economy (C193)](https://www.ilo.org/sites/default/files/2026-06/ILC114-Instrument%20C.193-EN.pdf): Law, regulation or standard, International Labour Organization, 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-ilo-platform-economy-convention-2026
+- [DOLE releases advisory on safety protocols during El Nino](https://www.newswatchplus.ph/2026/10/28/dole-releases-advisory-on-safety-protocols-during-el-nino/): Policy, plan or guidance, NewsWatch Plus, 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026
+- [DOLE sets compensation rules for heat-related illnesses](https://tribune.net.ph/2026/10/24/dole-sets-compensation-rules-for-heat-related-illnesses): Law, regulation or standard, Daily Tribune, 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026
+- [Enhancements to heat stress framework (from 1 December 2026)](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework): Policy, plan or guidance, Ministry of Manpower, Singapore, 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026
+- [Malaysia's Gig Workers Act](https://www.isis.org.my/wp-content/uploads/2026/07/Gig-Workers-Bill-Malaysia_090726_online.pdf): Law, regulation or standard, Institute of Strategic and International Studies (ISIS) Malaysia, 2026
+- [Occupational Safety and Health in Malaysia: what every SME needs to know](https://www.ktp.com.my/blog/osh-2024/22oct26): Report or briefing, KTP Consulting, 2026
+- [Odisha heatwave: state government bars outdoor labour work from 11 am to 3 pm](https://www.newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm): News or commentary, The New Indian Express, 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-odisha-midday-outdoor-work-2026
+- [Thailand amends requirements on heat, noise and lighting](https://enviliance.com/regions/southeast-asia/th/report_5312): Report or briefing, Enviliance ASIA, 2026
+- [Too Hot to Handle? Legal Realities of Workplace Heat Stress](https://www.rajahtannasia.com/viewpoints/too-hot-to-handle-legal-realities-of-workplace-heat-stress/): Report or briefing, Rajah & Tann Asia, 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-my-heat-stress-employer-liability-2026
+- [Urban Heat: Assessing Risks and Identifying Interventions (Technical Note)](https://documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf): Report or briefing, World Bank (City Climate Finance Gap Fund), 2026
+- [Climate change and workplace heat stress (WHO and WMO, reported by UN News)](https://news.un.org/en/story/2025/08/1165704): News or commentary, UN News, 2025
+- [Platform Workers Act: what it covers](https://www.mom.gov.sg/employment-practices/platform-workers-act/what-it-covers): Law, regulation or standard, Ministry of Manpower, Singapore, 2025; Followed on Signals: https://beattheheat.asia/signals/#sig-singapore-platform-workers-act-2025
+- [Workplace heat stress (questions and answers)](https://www.who.int/news-room/questions-and-answers/item/workplace-heat-stress): Policy, plan or guidance, World Health Organization, 2025
+
+### Fund
+
+Read on: [Banks, microfinance and regulators: how financial supervision sees extreme heat](https://beattheheat.asia/fund/banks-regulators/), [Private capital and extreme heat: what investors price, and what they cannot yet see](https://beattheheat.asia/fund/private-capital/), [Public finance and extreme heat: what budgets show, and what they do not yet see](https://beattheheat.asia/fund/public-finance/), [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/)
+
+- [A Livable Future: Protecting Jobs and Growth from Extreme Heat in South Asia's Cities](https://documents1.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf): Report or briefing, World Bank, 2026
+- [Climate Risk and Banking Resilience Assessment (CBRA 2026) & CRMS Banking Guideline 2026](https://ojk.go.id/en/Publikasi/Roadmap-dan-Pedoman/Perbankan/Pages/Climate-Risk-and-Banking-Resilience-Assessment-2026.aspx): Policy, plan or guidance, Otoritas Jasa Keuangan (OJK, Indonesia), 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-ojk-climate-risk-banking-2026
+- [EESL Corporate Presentation (27 August 2026)](https://events.development.asia/system/files/materials/2026/09/05-eesl-corporate-presentation_27082026_0.pdf): Report or briefing, Energy Efficiency Services Limited (EESL), 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026
+- [Explanatory Memorandum on the Recommendations of the Sixteenth Finance Commission (2026-31)](https://www.indiabudget.gov.in/doc/16fc.pdf): Report or briefing, Ministry of Finance, Government of India, 2026
+- [Guidelines on Environmental Risk Management — Transition Planning (Banks, Insurers & Asset Managers)](https://www.mas.gov.sg/news/media-releases/2026/guidelines-on-transition-planning): Policy, plan or guidance, Monetary Authority of Singapore (MAS), 2026
+- [India’s banks are sitting on a heat risk they have barely begun to price](https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/): News or commentary, Mongabay India (commentary), 2026
+- [Lok Sabha Unstarred Question No. 2541: Declaring Heatwaves as a Natural Disaster (4 Aug 2026)](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2541_Ql0SOe.pdf?source=lsapps): Policy, plan or guidance, Ministry of Home Affairs, Government of India (Lok Sabha), 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-india-heatwave-notified-disaster-2026
+- [Mahila Housing Trust — The Earthshot Prize 2026 Finalist Profile](https://earthshotprize.org/winners-finalists/mahila-housing-trust/): Report or briefing, Mahila Housing Trust (MHT) / The Earthshot Prize, 2026
+- [Mumbai Climate Budget Report FY 2026-27](https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Environment/Docs/English_CB%20FY%202026-27.pdf): Policy, plan or guidance, Brihanmumbai Municipal Corporation (BMC), 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-mumbai-climate-budget-2026
+- [New BCA Study Confirms 80% Energy Efficiency Target is Within Reach for Built Environment](https://www1.bca.gov.sg/resources/newsroom/new-bca-study-confirms-80--energy-efficiency-target-is-within-reach-for-singapore-s-built-environment-sector/): Report or briefing, Building and Construction Authority (BCA), Singapore, 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-singapore-bca-efficiency-2026
+- [Rain, Shine and Rising Prices: Climate-Related Drivers of Food Inflation in India](https://cetex.org/wp-content/uploads/2026/06/Climate-related-drivers-food-inflation-India.pdf): Report or briefing, CETEx / London School of Economics (LSE), 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-cetex-india-food-inflation-2026
+- [Report of the Sixteenth Finance Commission, Volume I](https://www.indiabudget.gov.in/doc/16fcvol1.pdf): Report or briefing, Sixteenth Finance Commission, Government of India, 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-india-heatwave-notified-disaster-2026
+- [SEWA's Journey Towards Climate Resilience (2025-26 Multi-Peril Parametric Review)](https://www.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final_1.pdf): Report or briefing, International Labour Organization (ILO) & SEWA, 2026
+- [Six Seasons, Four Summers: Extreme Heat and Garment Factory Adaptation in Bangladesh](https://www.ilr.cornell.edu/sites/default/files-d8/2026-09/gli-six-seasons-four-summers-executive-summary-sep-2026.pdf): Report or briefing, Cornell Global Labor Institute (GLI) & Schroders, 2026
+- [Sri Lanka: Combined Fifth and Sixth Reviews Under the Extended Fund Facility (PR26/172)](https://www.adb.org/sites/default/files/project-documents/56281/56281-002-ld-1180826-en.pdf): Report or briefing, International Monetary Fund (IMF) / ADB Repository, 2026
+- [Standing the Heat: An Analysis of Heatwave Financing in India's Union Budget](https://www.greenpeace.org/static/planet4-india-stateless/2026/06/50f1c296-standing-the-heat-budget-report.pdf): Policy, plan or guidance, CBGA, Greenpeace India & BARC Trust, 2026
+- [Turning Intent into Action: Operationalising the Notification of Heatwaves as a Disaster](https://energy.prayaspune.org/our-work/article-and-blog/heat-notification-implications): Policy, plan or guidance, Prayas (Energy Group), 2026
+- [Union Budget 2026-27: Scheme Supporting States in Common Cooling Systems](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2222931): Policy, plan or guidance, Ministry of Finance / PIB, Government of India, 2026
+- [A framework for the voluntary disclosure of climate-related financial risks](https://www.bis.org/publications/framework-the-voluntary-disclosure-climate-related-financial-risks): Policy, plan or guidance, Basel Committee on Banking Supervision (BCBS / BIS), 2025
+- [Actis acquires leading Asia cooling systems energy efficiency provider bbp](https://www.act.is/2025/07/22/actis-acquires-leading-asia-cooling-systems-energy-efficiency-provider-bbp/): Report or briefing, Actis, 2025
+- [ADB Ventures Investment Fund 2 (VIF2, $47M first close)](https://www.adb.org/what-we-do/funds/adb-ventures-investment-fund-2): Report or briefing, Asian Development Bank (ADB Ventures), 2025
+- [Application Paper on the Supervision of Climate-Related Risks in the Insurance Sector](https://www.iais.org/2025/04/iais-publishes-comprehensive-application-paper-on-the-supervision-of-climate-related-risks-in-the-insurance-sector/): Report or briefing, International Association of Insurance Supervisors (IAIS), 2025
+- [Assessment of Philippines Climate Change Expenditure Tagging (CCET) and COA Audit Reforms](https://documents1.worldbank.org/curated/en/099042925122526939/pdf/BOSIB-248d4871-e13f-4206-9814-4c6f91d43c96.pdf): Report or briefing, World Bank, 2025
+- [Celcius Logistics raises INR 250 Crore Series B to expand Indian cold-chain network](https://www.biospectrumindia.com/public/news/16/26081/celcius-logistics-raises-rs-250-cr-in-series-b-funding-to-expand-cold-chain-network.html): Report or briefing, Celcius Logistics (Eurazeo / Omnivore), 2025
+- [Climate Financing for Sustainable Development: Budget Report 2025-26 (8th Edition)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/4/c8f5d5d0-3c86-4325-9a90-90821aef088d.pdf): Policy, plan or guidance, Finance Division, Ministry of Finance, Bangladesh, 2025; Followed on Signals: https://beattheheat.asia/signals/#sig-bangladesh-climate-budget-2025
+- [Climate Friendly Households Programme (S$400 Climate Vouchers, valid to Dec 2027)](https://www.climate-friendly-households.gov.sg/about/): Policy, plan or guidance, National Environment Agency (NEA) & PUB, Singapore, 2025
+- [Commercial Banks — Climate Finance and Management of Climate Change Risks Directions, 2025 (updated Oct 2026)](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13138): Report or briefing, Reserve Bank of India (RBI), 2025
+- [Disaster Risk Management Financing in India Review (Technical Paper for 16th FC)](https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/studies/commission/DRM%20Financing%20in%20India%20Review%20by%20WB.pdf): Report or briefing, World Bank (for 16th Finance Commission), 2025
+- [District Cooling Roadmap for India: Outlining Strategies for Scaling Shared Cooling Infrastructure](https://beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf): Policy, plan or guidance, Bureau of Energy Efficiency (BEE) & GIZ India, 2025; Followed on Signals: https://beattheheat.asia/signals/#sig-bee-district-cooling-roadmap-2025
+- [Executive Summary on Climate Finance Governance in Bangladesh](https://www.ti-bangladesh.org/images/2025/report/cfg/Executive-Summary-on-Climate-Finance-Governance-in-Bangladesh-En.pdf): Report or briefing, Transparency International Bangladesh (TIB), 2025
+- [Impact of Weather Anomalies on Vegetable Prices in India](https://rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=23390): Report or briefing, Reserve Bank of India (RBI Bulletin), 2025; Followed on Signals: https://beattheheat.asia/signals/#sig-rbi-vegetable-prices-2025
+- [Insurance-Linked Securities (ILS) Market Report (as of April 1, 2025)](https://www.ajg.com/gallagherre/news-and-insights/insurance-linked-securities/): Report or briefing, Gallagher Re / Gallagher Securities, 2025
+- [Insuring Against Extreme Heat: Navigating Risks in a Warming World](https://reports.weforum.org/docs/WEF_Insuring_Against_Extreme_Heat_Navigating_Risks_in_a_Warming_World_2025.pdf): Report or briefing, World Economic Forum, with Allianz, 2025
+- [Master Circular on Rural, Social Sector and Motor Third Party Obligations, 2025 (Ref: IRDAI/NL/CIR/RSS/85/07/2025)](https://teamleaseregtech.com/updates/article/45000/master-circular-on-rural-social-sector-and-motor-third-party-obligatio/): Law, regulation or standard, Insurance Regulatory and Development Authority of India (IRDAI), 2025
+- [Master Directions — Priority Sector Lending (PSL) – Targets and Classification Directions, 2025 (updated Sep 2026)](https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12799): Report or briefing, Reserve Bank of India (RBI), 2025
+- [Micro Matters — Macro View FY2024-25](https://mfinindia.org/assets/upload_image/publications/Studies/MFIN%20Micro%20Matter%20-%20Macro%20View%202024-25.pdf): Report or briefing, Microfinance Institutions Network (MFIN), 2025
+- [National Adaptation Plan (NAP) of Indonesia (2025)](https://unfccc.int/sites/default/files/resource/NAP_Indonesia__2025__.pdf): Policy, plan or guidance, Government of Indonesia, 2025
+- [PIDG and August Energy $30M Southeast Asia EaaS/CaaS Platform (expanded with $25M India commitment in Dec 2026)](https://pidg.org/pidg-august-energy-30-million-platform-eaas/): Report or briefing, Private Infrastructure Development Group (PIDG) & August Energy, 2025
+- [Vietnam National Cooling Action Plan (NCAP) Summary](https://www.energytransitionpartnership.org/wp-content/uploads/2025/08/NCAP_Final_National-Cooling-Action-Plan-Summary_EN.pdf): Policy, plan or guidance, Government of Viet Nam & Energy Transition Partnership, 2025; Followed on Signals: https://beattheheat.asia/signals/#sig-vn-cooling-plan-2025
+
+### Evidence
+
+Read on: [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/), [How heat harms health, read for action](https://beattheheat.asia/heat-health-risks/)
+
+- [A livable future: protecting jobs and growth from extreme heat in South Asia's cities](https://www.worldbank.org/en/region/sar/publication/a-livable-future-protecting-jobs-and-growth-from-extreme-heat-in-south-asia-s-cities): Report or briefing, World Bank, 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-world-bank-livable-future-2026
+- [A Livable Future: Protecting Jobs and Growth from Extreme Heat in South Asia's Cities](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf): Report or briefing, World Bank, 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-world-bank-livable-future-2026
+- [Effects of occupational heat exposure on female brick workers in West Bengal, India](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3914028/fullTextXML): Report or briefing, Global Health Action (Taylor & Francis), 2026
+- [Quantifying the impact of heat stress on labor productivity in outdoor workplaces in southern India amid a changing climate](https://doi.org/10.1038/s41598-026-41807-6): Study, Scientific Reports, 2026
+- [Extreme heat exposure in the first 1,000 days: implications for childhood stunting in Bangladesh](https://doi.org/10.1016/j.puhe.2025.02.002): Study, Public Health, 2025
+- [The 2025 report of the Lancet Countdown on health and climate change](https://doi.org/10.1016/S0140-6736(25)01919-1): Report or briefing, The Lancet, 2025
+
 
 ## Institutional and system lenses: how power sees extreme heat
 https://beattheheat.asia/understand/#lenses

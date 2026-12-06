@@ -5,7 +5,7 @@ updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
-> All 53 records on Signals, newest first, on one page.
+> All 66 records on Signals, newest first, on one page.
 
 Signals
 
@@ -913,6 +913,73 @@ ReviewRecord last reviewed 19 November 2026. Sources last checked 20 November 20
 
 Explore on Common Shade[Heat-safe pregnancy and newborn care](https://beattheheat.asia/actions/#maternalheat)[Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)
 
+CommitmentLatest development 4 August 2026
+
+### [India lists heatwaves among notified disasters](https://beattheheat.asia/signals/#sig-india-heatwave-notified-disaster-2026)
+
+Sixteenth Finance Commission and Ministry of Home Affairs, India India
+
+India's Sixteenth Finance Commission recommended including heatwaves and lightning among national disasters, and in August 2026 the Ministry of Home Affairs told Parliament it has included them in the list of notified natural calamities, with heat wave mitigation projects eligible under the disaster mitigation funds.
+
+What is tracked (1 deliverable)
+
+#### Heatwaves listed among notified disasters for disaster response and mitigation funds Rule or guideline
+
+- AnnouncedAnnounced, 2026: original checked
+- AdoptedAdopted, 4 August 2026: original checked
+
+Delivered: not verified in the sources checked. No evaluation found. Funded: not tracked for this kind of deliverable.
+
+Next step, as the sources describe itFunds released for heat. Commitment made by Sixteenth Finance Commission and Ministry of Home Affairs, India.
+
+Evidence, history and what is not known
+
+#### Heatwaves listed among notified disasters for disaster response and mitigation funds
+
+Dated path, as far as the evidence showsAnnounced 2026 Adopted 4 August 2026
+
+- 2026 **Announced**. Recommended by the Sixteenth Finance Commission
+
+- [Sixteenth Finance Commission, Government of India, Report of the Sixteenth Finance Commission, Volume I](https://www.indiabudget.gov.in/doc/16fcvol1.pdf) Original
+The Commission's report records the recommendation. original checked: checked 6 December 2026 for “we have recommended the inclusion of heatwaves and lightning among the national disasters”From the checked pageFinally, in response to requests from various 28 Chapter 2: Issues and Approaches stakeholders and recognizing the existence of sound evidence, we have recommended the inclusion of heatwaves and lightning among the national disasters.
+
+- 4 August 2026 **Adopted**. Ministry of Home Affairs answer in the Lok Sabha
+
+- [Ministry of Home Affairs, Government of India (Lok Sabha), Lok Sabha Unstarred Question No. 2541: Declaring Heatwaves as a Natural Disaster (4 Aug 2026)](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2541_Ql0SOe.pdf?source=lsapps) Original
+The answer records the listing and the eligibility of mitigation projects. original checked: checked 6 December 2026 for “Ministry of Home Affairs has included heatwaves and lightning in the list of notified natural calamities”, “Heat Wave Mitigation Projects are eligible under the Disaster Mitigation Funds”From the checked pageBased on these recommendations, the Ministry of Home Affairs has included heatwaves and lightning in the list of notified natural calamities under the Operational Guidelines for Administration of the State Disaster Response Fund (SDRF) and National Disaster Response Fun…
+
+Not known yet
+
+- Money released or spent on heat under the funds: not found in the sources checked
+
+What would change this recordFunds released for heat.
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: India
+
+**Type of protection**: Earnings or social protection
+
+**Equity provisions**: Not assessed
+
+**Who delivers**: Sixteenth Finance Commission and Ministry of Home Affairs, India
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Approved or adopted
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[Read beside it](https://beattheheat.asia/fund/public-finance/)[India](https://beattheheat.asia/countries/india/)[Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash)
+
 CommitmentLatest development August 2026
 
 ### [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026)
@@ -1316,6 +1383,67 @@ ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026
 
 Explore on Common Shade[Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/#prices)[India](https://beattheheat.asia/countries/india/)[Social protection floors](https://beattheheat.asia/actions/#socialprotection)
 
+CommitmentLatest development June 2026
+
+### [A Convention on decent work in the platform economy](https://beattheheat.asia/signals/#sig-ilo-platform-economy-convention-2026)
+
+International Labour Organization Global
+
+The International Labour Conference adopted a Convention on decent work in the platform economy (No. 193), with a part on occupational safety and health for digital platform workers.
+
+Heat link: Common Shade's reading The Convention covers occupational safety and health for platform workers, who often work outdoors in heat; heat is not named in the checked terms.
+
+What is tracked (1 deliverable)
+
+#### An international labour standard for the platform economy Rule or guideline
+
+- AdoptedAdopted, June 2026: original checked
+
+Announced: no separate evidence recorded. Delivered: not verified in the sources checked. No evaluation found. Funded: not tracked for this kind of deliverable.
+
+Next step, as the sources describe itFirst ratifications. Commitment made by International Labour Organization.
+
+Evidence, history and what is not known
+
+#### An international labour standard for the platform economy
+
+- June 2026 **Adopted**. Adopted by the International Labour Conference
+
+- [International Labour Organization, Convention concerning decent work in the platform economy (C193)](https://www.ilo.org/sites/default/files/2026-06/ILC114-Instrument%20C.193-EN.pdf) Original
+The adopted text covers occupational safety and health for digital platform workers. original checked: checked 6 December 2026 for “platform economy”, “occupational safety and health”, “platform workers”From the checked pageOccupational safety and health Article 4 1.
+
+Not known yet
+
+- Ratifications so far: not found in the sources checked
+
+What would change this recordFirst ratifications.
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: Global
+
+**Type of protection**: Workplace heat protection
+
+**Equity provisions**: Not assessed
+
+**Who delivers**: International Labour Organization
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Approved or adopted
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[Read beside it](https://beattheheat.asia/act/workplace-heat-law/#beyond)[Heat-safe work](https://beattheheat.asia/actions/#heatrules)
+
 FindingLatest development June 2026
 
 ### [Nearly all outdoor workers surveyed in Viet Nam's two largest cities report heat-related health problems](https://beattheheat.asia/signals/#sig-viet-nam-outdoor-workers-2026)
@@ -1370,6 +1498,24 @@ Sources and review
 ReviewRecord last reviewed 16 November 2026. Sources last checked 5 December 2026. Next review due 16 May 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Explore on Common Shade[India](https://beattheheat.asia/countries/india/)[Heat action plans](https://beattheheat.asia/actions/#hap)[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)
+
+GuidanceLatest development 28 April 2026
+
+### [India's labour ministry issues a nationwide heatwave advisory for workers](https://beattheheat.asia/signals/#sig-india-labour-heatwave-advisory-2026)
+
+Ministry of Labour and Employment, India India
+
+India's Ministry of Labour and Employment issued a nationwide heatwave advisory to protect workers and labourers, including provision for rest areas and cooling of work places.
+
+What to watchGuidance, not a rule: watch for state rules under the labour codes that turn it into binding duties.
+
+Sources and review
+
+- [Ministry of Labour & Employment, Government of India, Nationwide Heatwave Advisory to Protect Workers and Labourers (28 April 2026)](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2256186&reg=3&lang=1) Originalchecked 6 December 2026
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Explore on Common Shade[Read beside it](https://beattheheat.asia/act/workplace-heat-law/#south-asia)[India](https://beattheheat.asia/countries/india/)[Heat-safe work](https://beattheheat.asia/actions/#heatrules)
 
 CommitmentLatest development April 2026
 
@@ -1513,6 +1659,65 @@ Health and equity reach
 Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
 
 Explore on Common Shade[Bangladesh](https://beattheheat.asia/countries/bangladesh/)[Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)[Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget)
+
+CommitmentLatest development March 2026
+
+### [Odisha bars outdoor labour in the hottest hours](https://beattheheat.asia/signals/#sig-odisha-midday-outdoor-work-2026)
+
+Government of Odisha Odisha, India
+
+During the March 2026 heatwave, Odisha's government barred outdoor labour work from 11 am to 3 pm, a news report records.
+
+What is tracked (1 deliverable)
+
+#### An order moving outdoor labour out of the hottest hours Rule or guideline
+
+- AdoptedAdopted, March 2026: reported
+
+Announced: no separate evidence recorded. Delivered: not verified in the sources checked. No evaluation found. Funded: not tracked for this kind of deliverable.
+
+Next step, as the sources describe itEnforcement reported. Commitment made by Government of Odisha.
+
+Evidence, history and what is not known
+
+#### An order moving outdoor labour out of the hottest hours
+
+- March 2026 **Adopted**. Order reported in the heatwave
+
+- [The New Indian Express, Odisha heatwave: state government bars outdoor labour work from 11 am to 3 pm](https://www.newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm) Secondary
+The report records the order and its hours. reported: checked 6 December 2026 for “11 am to 3 pm”, “outdoor labour”, “Odisha”From the checked page…month onwards, the state government on Monday announced restriction in outdoor work for workers and labourers for four hours from 11 am to 3 pm, with effect from April 1.
+
+Not known yet
+
+- Enforcement, and whether pay was protected: not found in the sources checked
+
+What would change this recordEnforcement reported.
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: Odisha, India
+
+**Type of protection**: Workplace heat protection
+
+**Equity provisions**: Not assessed
+
+**Who delivers**: Government of Odisha
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Approved or adopted
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[Read beside it](https://beattheheat.asia/act/workplace-heat-law/#south-asia)[India](https://beattheheat.asia/countries/india/)[Heat-safe work](https://beattheheat.asia/actions/#heatrules)
 
 CommitmentLatest development March 2026
 
@@ -1711,6 +1916,67 @@ Health and equity reach
 Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
 
 Explore on Common Shade[Heat action plans](https://beattheheat.asia/actions/#hap)[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)[Paying for protection](https://beattheheat.asia/paying-for-protection/)
+
+CommitmentLatest development February 2026
+
+### [The EU narrows its corporate due diligence directive](https://beattheheat.asia/signals/#sig-eu-omnibus-csddd-2026)
+
+European Union European Union, with effects on Asian suppliers
+
+The EU's Omnibus I package narrowed the due diligence directive to EU companies with over 5,000 employees and over EUR 1.5 billion in global net turnover, removed an EU-wide civil liability regime, capped penalties at 3% of turnover and moved application to 2029, a law firm's summary records.
+
+Heat link: Common Shade's reading Due diligence on adverse impacts can reach heat in suppliers' workplaces; the summary does not name heat.
+
+What is tracked (1 deliverable)
+
+#### An amended corporate sustainability due diligence directive Rule or guideline
+
+- AdoptedAdopted, February 2026: reported
+
+Announced: no separate evidence recorded. Delivered: not verified in the sources checked. No evaluation found. Funded: not tracked for this kind of deliverable.
+
+Next step, as the sources describe itApplication in 2029. Commitment made by European Union.
+
+Evidence, history and what is not known
+
+#### An amended corporate sustainability due diligence directive
+
+- February 2026 **Adopted**. Omnibus I concluded
+
+- [Clifford Chance, Omnibus I: the European Union concludes CSDDD and CSRD reforms](https://www.cliffordchance.com/insights/resources/blogs/business-and-human-rights-insights/2026/02/omnibus-i-the-european-union-concludes-csddd-and-csrd-reforms.html) Secondary
+The summary records the amended scope, liability, penalties and timing. reported: checked 6 December 2026 for “Omnibus I”, “5,000 employees”, “EUR 1.5 billion”, “civil liability”, “3%”, “2029”From the checked page…f the CSDDD Agreed amended scope of the CSDDD EU companies Over 1,000 employees and Over EUR 450 million global net turnover Over 5,000 employees and Over EUR 1.5 billion global net turnover Non‑EU companies Over EUR 450 million net turnover in the EU Over EUR 1.5 billion ne…
+
+Not known yet
+
+- How companies in scope will treat heat in their chains: not found in the sources checked
+
+What would change this recordApplication in 2029.
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: European Union, with effects on Asian suppliers
+
+**Type of protection**: Workplace heat protection
+
+**Equity provisions**: Not assessed
+
+**Who delivers**: European Union
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Approved or adopted
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[Read beside it](https://beattheheat.asia/understand/corporate-esg/#rules)[Heat-safe work](https://beattheheat.asia/actions/#heatrules)
 
 Finding[COP31 watch](https://beattheheat.asia/signals/#cop31)Latest development 2026
 
@@ -2173,6 +2439,24 @@ Read by script from this record's own summary and its derived stage. Progress is
 
 Explore on Common Shade[India](https://beattheheat.asia/countries/india/)[Heat action plans](https://beattheheat.asia/actions/#hap)[Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool)
 
+FindingLatest development 2026
+
+### [Mumbai's climate budget names urban heat among five key risks](https://beattheheat.asia/signals/#sig-mumbai-climate-budget-2026)
+
+Brihanmumbai Municipal Corporation Mumbai, India
+
+Mumbai's climate budget report for 2026-27 identifies an estimated ₹20,730.04 crore as climate-aligned, and names urban heat among five key climate risks. Climate-aligned spending is a tag on the budget, not money for heat alone.
+
+What to watchWhether spending tagged for heat is reported as spent, and on what.
+
+Sources and review
+
+- [Brihanmumbai Municipal Corporation (BMC), Mumbai Climate Budget Report FY 2026-27](https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Environment/Docs/English_CB%20FY%202026-27.pdf) Originalchecked 6 December 2026
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Explore on Common Shade[Read beside it](https://beattheheat.asia/fund/public-finance/)[India](https://beattheheat.asia/countries/india/)[Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash)
+
 GuidanceLatest development 2026
 
 ### [India's Heat Resilient Cities Framework](https://beattheheat.asia/signals/#sig-niua-heat-resilient-cities-2026)
@@ -2190,6 +2474,107 @@ Sources and review
 ReviewRecord last reviewed 16 November 2026. Sources last checked never. Next review due 16 May 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Explore on Common Shade[India](https://beattheheat.asia/countries/india/)[Heat action plans](https://beattheheat.asia/actions/#hap)[Cool by design](https://beattheheat.asia/actions/#coolbydesign)
+
+GuidanceLatest development 2026
+
+### [Indonesia's bank climate risk assessment](https://beattheheat.asia/signals/#sig-ojk-climate-risk-banking-2026)
+
+Otoritas Jasa Keuangan (OJK) Indonesia
+
+Indonesia's financial services authority runs a Climate Risk and Banking Resilience Assessment (CBRA) of banks' resilience against transition and physical risks.
+
+Heat link: Common Shade's reading Physical risks include extreme heat; the checked terms do not name heat.
+
+What to watchGuidance, not a commitment: watch whether heat appears among the physical risks banks are tested on.
+
+Sources and review
+
+- [Otoritas Jasa Keuangan (OJK, Indonesia), Climate Risk and Banking Resilience Assessment (CBRA 2026) & CRMS Banking Guideline 2026](https://ojk.go.id/en/Publikasi/Roadmap-dan-Pedoman/Perbankan/Pages/Climate-Risk-and-Banking-Resilience-Assessment-2026.aspx) Originalchecked 6 December 2026
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Explore on Common Shade[Read beside it](https://beattheheat.asia/fund/banks-regulators/)[Indonesia](https://beattheheat.asia/countries/indonesia/)[Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash)
+
+FindingLatest development 2026
+
+### [Singapore's buildings and the energy efficiency target](https://beattheheat.asia/signals/#sig-singapore-bca-efficiency-2026)
+
+Building and Construction Authority, Singapore Singapore
+
+Singapore's Building and Construction Authority reports that buildings have achieved a 72% improvement in energy efficiency from 2005 levels, and that more than 40 buildings have adopted advanced cooling technologies.
+
+Heat link: Common Shade's reading Cooling is most of a tropical building's energy use; the checked terms do not name heat.
+
+What to watchA finding, not a commitment: watch whether efficient cooling reaches homes and workplaces beyond large buildings.
+
+Sources and review
+
+- [Building and Construction Authority (BCA), Singapore, New BCA Study Confirms 80% Energy Efficiency Target is Within Reach for Built Environment](https://www1.bca.gov.sg/resources/newsroom/new-bca-study-confirms-80--energy-efficiency-target-is-within-reach-for-singapore-s-built-environment-sector/) Originalchecked 6 December 2026
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Explore on Common Shade[The cooling trap](https://beattheheat.asia/understand/cooling-trap/)[Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac)[Cool by design](https://beattheheat.asia/actions/#coolbydesign)
+
+CommitmentLatest development 2026
+
+### [A Five Eyes assessment of cascading climate security risks](https://beattheheat.asia/signals/#sig-uk-climate-security-five-eyes-2026)
+
+Government of the United Kingdom Global
+
+The terms of reference of the United Kingdom's Special Representative for Climate Security include supporting a Five Eyes joint threat assessment and scenario exercise on climate impacts with cascading security consequences across countries and regions.
+
+Heat link: Common Shade's reading Cascading climate impacts include extreme heat; the checked terms do not name heat.
+
+What is tracked (1 deliverable)
+
+#### A joint threat assessment and scenario exercise Platform or initiative
+
+- AnnouncedAnnounced, 2026: original checked
+
+Adopted, Funded and Delivered: not verified in the sources checked. No evaluation found.
+
+Next step, as the sources describe itThe assessment carried out. Commitment made by Government of the United Kingdom.
+
+Evidence, history and what is not known
+
+#### A joint threat assessment and scenario exercise
+
+- 2026 **Announced**. Named in the Special Representative's terms of reference
+
+- [UK Government, UK Special Representative for Climate Security: Terms of Reference](https://www.gov.uk/government/publications/uk-special-representative-for-climate-security-terms-of-reference/uk-special-representative-for-climate-security-terms-of-reference) Original
+The terms of reference name the assessment and exercise. original checked: checked 6 December 2026 for “Five Eyes joint threat assessment and scenario exercise”, “cascading security consequences across multiple countries and regions”From the checked page…isk (e.g. food systems, water stress, melting ice/permafrost, critical supply chains) where climate and nature impacts could have cascading security consequences across multiple countries and regions, focussing on material threats where national security communities can engage and drive action. ii.
+
+Not known yet
+
+- Whether the assessment has been carried out or published: not found in the sources checked
+
+What would change this recordThe assessment carried out.
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: Global
+
+**Type of protection**: Warning and response systems
+
+**Equity provisions**: Not assessed
+
+**Who delivers**: Government of the United Kingdom
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Announced (proposed)
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[Read beside it](https://beattheheat.asia/heat-and-security/)[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)
 
 CommitmentLatest development November 2025
 
@@ -2337,6 +2722,67 @@ Explore on Common Shade[Bangladesh](https://beattheheat.asia/countries/banglades
 
 CommitmentLatest development August 2025
 
+### [Singapore extends most climate reporting timelines](https://beattheheat.asia/signals/#sig-singapore-climate-reporting-timelines-2025)
+
+Accounting and Corporate Regulatory Authority and SGX RegCo Singapore
+
+Singapore's company and exchange regulators extended most climate reporting timelines; all listed companies continue to report Scope 1 and 2 emissions, while Straits Times Index constituents continue with ISSB-based climate disclosures.
+
+Heat link: Common Shade's reading ISSB-based disclosures include physical climate risks such as heat; the announcement does not name heat.
+
+What is tracked (1 deliverable)
+
+#### Revised timelines for climate reporting by listed companies Framework or indicators
+
+- AdoptedAdopted, August 2025: original checked
+
+Announced: no separate evidence recorded. Delivered: not verified in the sources checked. No evaluation found. Funded: not tracked for this kind of deliverable.
+
+Next step, as the sources describe itFirst reports under the revised timelines. Commitment made by Accounting and Corporate Regulatory Authority and SGX RegCo.
+
+Evidence, history and what is not known
+
+#### Revised timelines for climate reporting by listed companies
+
+- August 2025 **Adopted**. Announced by the regulators
+
+- [Accounting and Corporate Regulatory Authority and SGX RegCo, Singapore, Extended timelines for most climate reporting requirements to support companies](https://www.acra.gov.sg/news-events/news-announcements/887/) Original
+The announcement sets the extended timelines and what continues. original checked: checked 6 December 2026 for “Extended Timelines”, “Scope 1 and 2”, “STI”, “ISSB”From the checked pageAll listed companies will continue to report Scope 1 and 2 greenhouse gas (GHG) emissions from the financial year (FY) commencing on or after 1 January 2025, while Straits Times Index (STI…
+
+Not known yet
+
+- Disclosures of heat risk under the rules: not found in the sources checked
+
+What would change this recordFirst reports under the revised timelines.
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: Singapore
+
+**Type of protection**: Workplace heat protection
+
+**Equity provisions**: Not assessed
+
+**Who delivers**: Accounting and Corporate Regulatory Authority and SGX RegCo
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Approved or adopted
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[Read beside it](https://beattheheat.asia/understand/corporate-esg/#rules)[Heat-safe work](https://beattheheat.asia/actions/#heatrules)
+
+CommitmentLatest development August 2025
+
 ### [Viet Nam's National Cooling Action Plan](https://beattheheat.asia/signals/#sig-vn-cooling-plan-2025)
 
 Government of Viet Nam Viet Nam
@@ -2455,6 +2901,85 @@ Read by script from this record's own summary and its derived stage. Progress is
 
 Explore on Common Shade[The cooling trap](https://beattheheat.asia/understand/cooling-trap/#standards)[India](https://beattheheat.asia/countries/india/)[Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac)[Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool)
 
+CommitmentLatest development March 2025
+
+### [India eases BRSR Core value-chain reporting](https://beattheheat.asia/signals/#sig-sebi-brsr-core-value-chain-2025)
+
+Securities and Exchange Board of India India
+
+India's securities regulator allowed an assessment or assurance of BRSR Core and made ESG disclosures for the value chain apply to the 250 largest listed entities on a voluntary basis from FY 2025-26.
+
+Heat link: Common Shade's reading Value-chain reporting is where heat in suppliers' workplaces could become visible; the circular does not name heat.
+
+What is tracked (1 deliverable)
+
+#### Changes to BRSR Core assurance and value-chain disclosures Framework or indicators
+
+- AdoptedAdopted, March 2025: original checked
+
+Announced: no separate evidence recorded. Delivered: not verified in the sources checked. No evaluation found. Funded: not tracked for this kind of deliverable.
+
+Next step, as the sources describe itUptake reported. Commitment made by Securities and Exchange Board of India.
+
+Evidence, history and what is not known
+
+#### Changes to BRSR Core assurance and value-chain disclosures
+
+- March 2025 **Adopted**. Circular issued
+
+- [Securities and Exchange Board of India, Measures to facilitate ease of doing business with respect to framework for assurance or assessment, ESG disclosures for value chain](https://www.sebi.gov.in/sebi_data/attachdocs/mar-2025/1743159419610.pdf) Original
+The circular sets assessment or assurance and voluntary value-chain disclosures. original checked: checked 6 December 2026 for “assurance or assessment”, “top 250”, “voluntary basis”From the checked page…l the recognized Stock Exchanges Dear Sir/Madam, Sub: Measures to facilitate ease of doing business with respect to framework for assurance or assessment, ESG disclosures for value chain, and introduction of voluntary disclosure on green credits.
+
+Not known yet
+
+- How many companies report value-chain disclosures voluntarily: not found in the sources checked
+
+What would change this recordUptake reported.
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: India
+
+**Type of protection**: Workplace heat protection
+
+**Equity provisions**: Not assessed
+
+**Who delivers**: Securities and Exchange Board of India
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Approved or adopted
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[Read beside it](https://beattheheat.asia/understand/corporate-esg/#rules)[India](https://beattheheat.asia/countries/india/)[Heat-safe work](https://beattheheat.asia/actions/#heatrules)
+
+FindingLatest development 2025
+
+### [Bangladesh's climate budget report names heat-related diseases](https://beattheheat.asia/signals/#sig-bangladesh-climate-budget-2025)
+
+Finance Division, Ministry of Finance, Bangladesh Bangladesh
+
+Bangladesh's climate budget report for 2025-26 records BDT 41,208.97 crore designated specifically for climate-related initiatives, and names extreme heat and cold-related diseases among the risks. A climate tag on the budget is not money for heat alone.
+
+What to watchA finding, not a commitment: watch whether spending on heat is reported as spent, and on what.
+
+Sources and review
+
+- [Finance Division, Ministry of Finance, Bangladesh, Climate Financing for Sustainable Development: Budget Report 2025-26 (8th Edition)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/4/c8f5d5d0-3c86-4325-9a90-90821aef088d.pdf) Originalchecked 6 December 2026
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Explore on Common Shade[Read beside it](https://beattheheat.asia/fund/public-finance/)[Bangladesh](https://beattheheat.asia/countries/bangladesh/)[Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash)
+
 GuidanceLatest development 2025
 
 ### [A district cooling roadmap for India](https://beattheheat.asia/signals/#sig-bee-district-cooling-roadmap-2025)
@@ -2508,6 +3033,26 @@ Sources and review
 ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Explore on Common Shade[Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/#prices)[India](https://beattheheat.asia/countries/india/)[Social protection floors](https://beattheheat.asia/actions/#socialprotection)[Shared cold rooms and storage at the farm gate](https://beattheheat.asia/actions/#farmgatecold)
+
+GuidanceLatest development 2025
+
+### [Singapore's Platform Workers Act brings work injury compensation to platform workers](https://beattheheat.asia/signals/#sig-singapore-platform-workers-act-2025)
+
+Ministry of Manpower, Singapore Singapore
+
+Singapore's Ministry of Manpower sets out what the Platform Workers Act covers, including work injury compensation for platform workers, many of whom ride and deliver outdoors in the heat.
+
+Heat link: Common Shade's reading Work injury compensation can cover heat-related illness at work; the checked terms do not name heat.
+
+What to watchGuidance on the Act: watch whether heat-related illness at work is reported and compensated under it.
+
+Sources and review
+
+- [Ministry of Manpower, Singapore, Platform Workers Act: what it covers](https://www.mom.gov.sg/employment-practices/platform-workers-act/what-it-covers) Originalopened 6 December 2026; not every expected term was found
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Explore on Common Shade[Read beside it](https://beattheheat.asia/act/workplace-heat-law/#beyond)[Heat-safe work](https://beattheheat.asia/actions/#heatrules)
 
 FindingLatest development 2025
 

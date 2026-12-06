@@ -10,7 +10,9 @@ let bad = 0; const ok = (c, m) => { console.log(c ? "  ok  " : "  FAIL", m); if 
 const now = new Date(), pad = n => String(n).padStart(2, "0");
 const localIso = off => { const d = new Date(now.getTime() + off * 1000); return `${d.getUTCFullYear()}-${pad(d.getUTCMonth() + 1)}-${pad(d.getUTCDate())}T${pad(d.getUTCHours())}:${pad(Math.floor(d.getUTCMinutes() / 15) * 15)}`; };
 const rec = (t, rh, off, tz) => ({ utc_offset_seconds: off, timezone: tz, timezone_abbreviation: "TEST", current_units: { temperature_2m: "°C", relative_humidity_2m: "%" }, current: { time: localIso(off), temperature_2m: t, relative_humidity_2m: rh, surface_pressure: 1005 } });
-const SYNTH = [rec(31, 70, 19800, "Asia/Kolkata"), rec(22, 40, 19800, "Asia/Kolkata"), rec(30, 80, 21600, "Asia/Dhaka"), { utc_offset_seconds: 25200, current: { time: localIso(25200), temperature_2m: null, relative_humidity_2m: 75 } }, rec(32, 66, 25200, "Asia/Bangkok"), rec(31.5, 68, 28800, "Asia/Manila")];
+// one synthetic record per city, in the page's order (country, then name): Mumbai at 31 °C and 70%, Jakarta missing
+const CITY_ORDER = require("../data/core/LIVE_CITIES.json").slice().sort((a, b) => a.country.localeCompare(b.country) || a.name.localeCompare(b.name)).map(c => c.id);
+const SYNTH = CITY_ORDER.map((id, i) => id === "mumbai" ? rec(31, 70, 19800, "Asia/Kolkata") : id === "jakarta" ? { utc_offset_seconds: 25200, current: { time: localIso(25200), temperature_2m: null, relative_humidity_2m: 75 } } : rec(24 + (i % 8), 40 + (i * 3) % 45, 19800, "Asia/Kolkata"));
 
 (async () => {
   const b = await chromium.launch(), errs = [];
@@ -31,9 +33,9 @@ const SYNTH = [rec(31, 70, 19800, "Asia/Kolkata"), rec(22, 40, 19800, "Asia/Kolk
   await p.mouse.move(box.x + box.width / 2, box.y + box.height / 2); await p.mouse.down(); await p.mouse.move(box.x - 60, box.y + 80, { steps: 5 }); await p.mouse.up();
   ok(!/34\.5 °C/.test(await p.textContent("[data-out=t]")), "dragging the marker changes the scenario");
   await p.waitForSelector(".wbw-cb");
-  ok((await p.$$(".wbw-cb")).length === 6, "all six cities are listed, including one with no data");
-  ok(/Not available/.test(await p.textContent(".wbw-cl li:nth-child(4)")) && (await p.$$(".wbw-cm")).length === 5, "a city with a missing value is listed but not plotted, and its value is not zero");
-  await p.click(".wbw-cl li:nth-child(1) .wbw-cb");
+  ok((await p.$$(".wbw-cb")).length === CITY_ORDER.length, `all ${CITY_ORDER.length} cities are listed, including one with no data`);
+  ok(/Not available/.test(await p.textContent(`.wbw-cl li:nth-child(${CITY_ORDER.indexOf("jakarta") + 1})`)) && (await p.$$(".wbw-cm")).length === CITY_ORDER.length - 1, "a city with a missing value is listed but not plotted, and its value is not zero");
+  await p.click(`.wbw-cl li:nth-child(${CITY_ORDER.indexOf("mumbai") + 1}) .wbw-cb`);
   ok(/Modelled current conditions from Open-Meteo/.test(await p.textContent("[data-wbw-city]")) && /UTC/.test(await p.textContent("[data-wbw-city]")), "choosing a city shows it is modelled, with local and UTC time");
   const before = await p.$eval('.wbw-cm[data-city="mumbai"] path', e => e.getAttribute("d"));
   await p.click("[data-wbw-city] .wbw-btn");
@@ -62,7 +64,7 @@ const SYNTH = [rec(31, 70, 19800, "Asia/Kolkata"), rec(22, 40, 19800, "Asia/Kolk
   const c2 = await b.newContext({ viewport: { width: 390, height: 800 } });
   await c2.route(/api\.open-meteo\.com/, r2 => r2.abort());
   const f = await open("/wet-bulb-wall/", c2); await f.waitForSelector(".wbw-cb");
-  ok((await f.$$(".wbw-cb")).length === 6 && /could not be reached/.test(await f.textContent("[data-wbw-cities]")) && (await f.$$(".wbw-cm")).length === 0, "a failed request lists every city as unavailable and plots none");
+  ok((await f.$$(".wbw-cb")).length === CITY_ORDER.length && /could not be reached/.test(await f.textContent("[data-wbw-cities]")) && (await f.$$(".wbw-cm")).length === 0, "a failed request lists every city as unavailable and plots none");
   await f.fill("#wbw-rhn", "70"); await f.press("#wbw-rhn", "Enter");
   ok(/30\.1 °C/.test(await f.textContent("[data-out=tw]")), "the simulator keeps working when the weather fails");
   await c2.close();
@@ -79,7 +81,7 @@ const SYNTH = [rec(31, 70, 19800, "Asia/Kolkata"), rec(22, 40, 19800, "Asia/Kolk
   await h.click('label.hf-opt:has(input[name="sc"][value="ssp370"])');
   ok(await pchart() === p1 && await chart() !== c0, "changing the emissions path leaves the protection chart untouched");
   ok(/PROJECTED/.test(await chart()) && /ILLUSTRATIVE/.test(await pchart()), "each chart carries its evidence label");
-  await h.click('label.hf-opt:has(input[name="city"][value="manila"])'); await h.click('label.hf-opt:has(input[name="ind"][value="tr26"])');
+  await h.selectOption("#hf-city", "manila"); await h.click('label.hf-opt:has(input[name="ind"][value="tr26"])');
   ok(/Manila/.test(await h.textContent("[data-hf-say]")) && /grid cell centred at 14.5°N, 121°E/.test(await h.textContent("[data-hf-geo]")), "choosing a city redraws the interpretation and names its grid cell");
   await h.fill("#hf-later", "2040"); await h.dispatchEvent("#hf-later", "input");
   ok(/more years each/.test(await h.textContent("[data-hf-delay]")) && /Starts 2040/.test(await pchart()), "a later start adds years without protection and is drawn as its own line");
@@ -93,10 +95,10 @@ const SYNTH = [rec(31, 70, 19800, "Asia/Kolkata"), rec(22, 40, 19800, "Asia/Kolk
   ok(await h.isVisible(".hf-printhead") && /PROJECTED/.test(await h.textContent(".hf-printhead")) && /ILLUSTRATIVE/.test(await h.textContent(".hf-printhead")), "the print view carries the selections and both evidence labels");
   await h.close();
   const hb = await open(`/heat-futures/?${new URLSearchParams(hl.split("?")[1])}`);
-  ok(/Restored from a shared link/.test(await hb.textContent("[data-hf-restored]")) && await hb.$eval('input[name="city"][value="manila"]', e => e.checked), "a shared link restores the view");
+  ok(/Restored from a shared link/.test(await hb.textContent("[data-hf-restored]")) && await hb.$eval("#hf-city", e => e.value === "manila"), "a shared link restores the view");
   await hb.close();
   const hm = await open("/heat-futures/?city=paris&pace=999");
-  ok(/not valid/.test(await hm.textContent("[data-hf-restored]")) && await hm.$eval('input[name="city"][value="delhi"]', e => e.checked), "malformed link values fall back to defaults and are named");
+  ok(/not valid/.test(await hm.textContent("[data-hf-restored]")) && await hm.$eval("#hf-city", e => e.value === "delhi"), "malformed link values fall back to defaults and are named");
   await hm.close();
   // keyboard: radios and sliders work without a pointer
   const k = await open("/heat-futures/");

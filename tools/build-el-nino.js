@@ -94,6 +94,7 @@ module.exports = function elNino({ page, write, esc, hero, V }) {
       <tbody>${T.ADAPT.rows.map(r => `<tr id="adapt-${esc(r.id)}"><th scope="row">${esc(r.if)}</th><td data-label="The decision to make">${esc(r.decide)}</td><td data-label="Information you may already hold">${esc(r.know)}</td></tr>`).join("")}</tbody></table></div>
     <p>For cooling spaces, ${ext(SRC["ndma-cc"].url, "NDMA's guidelines for cooling centres")} cover site selection, retrofitting, and operations and maintenance.</p>
     <p>${esc(T.ADAPT.close)}</p>
+    ${require("./el-nino-city-text.js").workedHtml(esc)}
     ${srcFold(T.ADAPT.rows.flatMap(r => r.claims || []))}
     ${related([["/practical-actions/#summer", "Before summer: for municipalities", "the practical action cards for this season"], ["/resources/heat-action-plans/india/", "India heat action plan archive", "your state's and district's plans"], ["/heat-tools/", "Heat Tool Finder", "which tool fits the decision in front of you"]])}
   </section>

@@ -1,5 +1,6 @@
 # Refreshes feeds/news.json (heat headlines from South and Southeast Asia, via regional news outlets' RSS feeds and the GDELT Project) every six hours.
-# Also refreshes feeds/research.json, a snapshot of new research from Europe PMC (the page's fallback).
+# Also refreshes feeds/cities/<id>.json (headlines that name each covered city, read by city pages from raw.githubusercontent.com)
+# and feeds/research.json, a snapshot of new research from Europe PMC (the page's fallback).
 # The site reads the file from raw.githubusercontent.com, so a new headline shows without a site rebuild.
 # Every item is also kept in feeds/archive.json and listed on /sources/, so nothing cited disappears when it rolls off the feed.
 name: Heat news feed
@@ -22,6 +23,8 @@ jobs:
         with:
           node-version: 22
       - run: node tools/fetch-news.js
+      - name: Headlines about heat or El Niño that name each covered city (feeds/cities/<id>.json)
+        run: node tools/fetch-city-news.js
       - run: node tools/fetch-research.js
       - run: node tools/archive-news.js
       - run: node tools/news-status.js

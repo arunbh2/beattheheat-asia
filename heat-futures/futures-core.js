@@ -32,7 +32,7 @@
   function valid(p) { for (var k in LIM) { var v = p[k]; if (typeof v !== "number" || !isFinite(v) || v !== Math.round(v) || v < LIM[k][0] || v > LIM[k][1]) return false; } return true; }
 
   // the address: only known names and whole numbers inside their ranges survive; anything else falls back to defaults
-  var ENUM = { city: ["mumbai", "delhi", "dhaka", "jakarta", "bangkok", "manila"], ind: ["hd35", "tr26", "txx"], sc: ["ssp126", "ssp245", "ssp370"], per: ["2020-2039", "2040-2059"], path: ["reactive", "uneven", "early"] };
+  var ENUM = { city: ["singapore", "bangkok", "hanoi", "manila", "jakarta", "delhi", "dhaka", "kathmandu", "mumbai", "ahmedabad", "colombo", "phnompenh", "kolkata", "chennai", "hyderabad", "bengaluru", "bhubaneswar", "hochiminh", "chattogram", "surabaya", "quezoncity", "chiangmai", "akola", "nanded", "jalgaon"], ind: ["hd35", "tr26", "txx"], sc: ["ssp126", "ssp245", "ssp370"], per: ["2020-2039", "2040-2059"], path: ["reactive", "uneven", "early"] };
   var DEF = { city: "delhi", ind: "hd35", sc: "ssp245", per: "2040-2059", path: "uneven" };
   function fromQuery(q) {
     var s = Object.assign({}, DEF), bad = [];
@@ -51,7 +51,7 @@
   var esc = function (s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); };
   var IND = {
     hd35: { name: "Hot days", unit: "days a year", def: "Days a year with a daily maximum temperature of 35 °C or more (the dataset's file says “35 degC and higher”)", kind: "A fixed meteorological threshold, not a health limit", lo: 0, hi: 200, step: 50, dp: 0 },
-    tr26: { name: "Hot nights", unit: "nights a year", def: "Nights a year with a daily minimum temperature above 26 °C", kind: "A fixed meteorological threshold, not a health limit", lo: 0, hi: 360, step: 60, dp: 0 },
+    tr26: { name: "Hot nights", unit: "nights a year", def: "Nights a year with a daily minimum temperature above 26 °C", kind: "A fixed meteorological threshold, not a health limit", lo: 0, hi: 366, step: 60, dp: 0 },
     txx: { name: "Hottest day of the year", unit: "°C", def: "The highest daily maximum temperature in a year, averaged over the 20-year period", kind: "A statistic of the hottest day, not a forecast for any year", lo: 30, hi: 50, step: 5, dp: 1 }
   };
   var SCN = { ssp126: { name: "Lower emissions", tech: "SSP1-2.6", mark: "circle" }, ssp245: { name: "Intermediate emissions", tech: "SSP2-4.5", mark: "square" }, ssp370: { name: "Higher emissions", tech: "SSP3-7.0", mark: "triangle" } };

@@ -502,11 +502,11 @@ const SNAP_SLUG = { Bangladesh: "bangladesh", India: "india", Indonesia: "indone
     h += `<h2 id="${cp.id}"><a href="/cities/${cp.id}/">${esc(c.name)}, ${esc(c.country)}</a></h2><p>${esc(cp.tagline)}</p><p class="meta">Heat plan: ${esc(status)}. Cycles tied to it: ${esc(loops.map(x => x.l.name).join(", "))}.</p>`;
     const body = `<a class="cs-where" href="/atlas/#city-${cp.id}">${PIN}Where this happens: ${esc(c.name)} on the Atlas <span aria-hidden="true">→</span></a>${cp.heat ? `<p><strong>Heat type:</strong> ${esc(cp.heat)} <a href="/glossary/#dryhumid">Dry heat and humid heat, explained</a>.</p>` : ""}<h2>Heat action plan: ${esc(status)}</h2><p>${esc(cp.hap.text)}</p><p class="src">Sources: ${cp.hap.sources.map(s => ext(s.url, s.label)).join(" · ")}</p>
       ${cityHeat(c)}<p>The week’s forecast is on <a href="/#city-${cp.id}">the interactive map</a>. ${D.LIVE_FINGERPRINT ? `How much climate change shaped today’s heat: ${ext(D.LIVE_FINGERPRINT.map.url, D.LIVE_FINGERPRINT.map.label)}.` : ""}</p>
-      ${cityHistory(c).html}${cityBrief(cp).html}${cityDistricts(c).html}
+      ${cityHistory(c).html}${cityBrief(cp).html}${require("./el-nino-city-text.js").html(cp.id, esc, ext)}${require("./city-news-text.js").html(c, esc)}<script>window.CN_WORDS=${JSON.stringify(require("./city-news-text.js").words()).replace(/</g, "\\u003c")};</script><script src="/cities/city-news.js?v=${CHV}" defer></script>${cityDistricts(c).html}
       <h2>Vicious cycles the evidence ties to ${esc(c.name)}</h2>${loops.map(x => `<h3><a href="/loops/#${x.l.id}">${esc(x.l.name)}</a></h3><p>${esc(x.why)}${x.src ? ` <span class="src">Source: ${ext(x.src.url, x.src.label)}</span>` : ""}</p><p class="meta">${esc(x.l.summary)} <a href="/#loop-${x.l.id}">Follow it on the map</a>.</p>`).join("")}
       ${checkFor("city-" + cp.id, c.name)}
       ${recentFor(["city-" + cp.id, "country-" + (SNAP_SLUG[c.country] || c.country.toLowerCase().replace(/\s+/g, "-"))])}
-      <h2>Who heat hits hardest here</h2><ul>${risks.map(g => `<li><a href="/who-is-at-risk/#${g.id}">${esc(g.name)}</a></li>`).join("")}</ul>
+      <h2>Who heat hits hardest here</h2>${risks.length ? `<ul>${risks.map(g => `<li><a href="/who-is-at-risk/#${g.id}">${esc(g.name)}</a></li>`).join("")}</ul>` : `<p>Not found yet: the sources read for ${esc(c.name)} do not yet say which groups heat reaches first. This describes the record, not the city. <a href="/who-is-at-risk/">Who is at risk, across the region</a>.</p>`}
       ${c.country === "India" ? (n => n ? `<h2>Heat action plans on file</h2><p>${n} ${n === 1 ? "document" : "documents"} for ${esc(c.name)} in the <a href="/resources/heat-action-plans/india/?q=${encodeURIComponent(c.name)}">India heat action plan archive</a>, with a link to each PDF.</p>` : hapState(c))(hapFor(c.name).length) : ""}
       ${exs.length ? `<h2>A worked plan to learn from</h2>${exs.map(x => `<p><a href="/worked-plans/#${x.id}">${esc(x.title)}</a> (${esc(x.place)}, ${esc(x.year)})</p>`).join("")}` : ""}
       ${ecoOf(cp.id) ? `<p class="cs-note cs-note--example"><span class="cs-note__label">City deep dive</span><a href="${ecoOf(cp.id).url}">${esc(ecoOf(cp.id).title)}</a>: the organisations, activities, tools, announced money and open questions, each checked against its source.</p>` : ""}<h2 id="orgs">Already at work here</h2>${orgs.length ? `<ul>${orgs.map(o => `<li>${ext(o.url, o.name)}: ${esc(o.does)}</li>`).join("")}</ul>` : `<p>Not found yet: the heat network lists no organisation whose work is in this city. This describes the list, not the city. <a href="/heat-network/">The heat network</a></p>`}<p class="meta">Listing does not imply partnership, affiliation or endorsement.</p>
@@ -516,8 +516,8 @@ const SNAP_SLUG = { Bangladesh: "bangladesh", India: "india", Indonesia: "indone
     CITY_PAGES.push(cpPage);
     out[cpPage.slug] = page(cpPage, cIntro, body, [{ "@context": "https://schema.org", "@type": "City", name: c.name, containedInPlace: { "@type": "Country", name: c.country },
       geo: { "@type": "GeoCoordinates", latitude: c.lat, longitude: c.lon }, url }]);
-    m.push(`### ${c.name}, ${c.country}`, cp.tagline, `Heat action plan (${status}): ${cp.hap.text} Sources: ${cp.hap.sources.map(s => `${s.label} ${s.url}`).join("; ")}`, ...cityHistory(c).md, ...cityBrief(cp).md, ...cityDistricts(c).md, `${D.LIVE_WBGT.title}: the page shows ${D.LIVE_WBGT.name.toLowerCase()} now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: ${c.warn.label} ${c.warn.url}`,
-      ...loops.map(x => `- ${x.l.name}: ${x.why}`), `Who heat hits hardest: ${risks.map(g => g.name).join("; ")}`, ...(ecoOf(cp.id) ? [`City deep dive: ${ecoOf(cp.id).title} (${SITE}${ecoOf(cp.id).url}).`] : []), `Already at work: ${orgs.length ? orgs.map(o => o.name).join("; ") : "Not found yet: the heat network lists no organisation whose work is in this city. This describes the list, not the city."}`, `Page: ${url}`);
+    m.push(`### ${c.name}, ${c.country}`, cp.tagline, `Heat action plan (${status}): ${cp.hap.text} Sources: ${cp.hap.sources.map(s => `${s.label} ${s.url}`).join("; ")}`, ...cityHistory(c).md, ...cityBrief(cp).md, ...require("./el-nino-city-text.js").md(cp.id), ...require("./city-news-text.js").md(c), ...cityDistricts(c).md, `${D.LIVE_WBGT.title}: the page shows ${D.LIVE_WBGT.name.toLowerCase()} now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: ${c.warn.label} ${c.warn.url}`,
+      ...loops.map(x => `- ${x.l.name}: ${x.why}`), `Who heat hits hardest: ${risks.length ? risks.map(g => g.name).join("; ") : "Not found yet in the sources read for this city."}`, ...(ecoOf(cp.id) ? [`City deep dive: ${ecoOf(cp.id).title} (${SITE}${ecoOf(cp.id).url}).`] : []), `Already at work: ${orgs.length ? orgs.map(o => o.name).join("; ") : "Not found yet: the heat network lists no organisation whose work is in this city. This describes the list, not the city."}`, `Page: ${url}`);
   });
   out[p.slug] = page(p, intro, h); md.push(m.join("\n\n"));
   // the homepage city view loads this only when a reader nears it (script.js, loadProfiles)
@@ -633,6 +633,7 @@ md.push(require("./wb-heat-text.js").md(SITE));
 md.push(require("./heat-reports-text.js").md(SITE));
 md.push(require("./heat-security-text.js").md(SITE));
 md.push(require("./esg-workplace-text.js").md(SITE));
+md.push(require("./new-reads.js").md(SITE));
 { const FL = require("./fund-lenses-text.js"); md.push(FL.lensesMd(SITE)); FL.PAGES.forEach(p => md.push(FL.md(p, SITE))); }
 { const SL = require("./system-lenses-text.js"); SL.PAGES.forEach(p => md.push(SL.md(p, SITE))); }
 md.push(require("./build-disability-heat.js").md(SITE));
@@ -728,7 +729,7 @@ require("./build-print")().then(list => {
   console.log("Wrote", list.length, "printable one-pagers");
   // last of all, once every page exists: one navigation on every page
   require("./build-ticker.js");
-  require("./growth-dates.js"); require("./news-status.js"); require("./build-pages.js"); require("./build-everything.js")({ llms: true }); require("./build-nav.js")(); require("./shorts/embed.js"); require("./explainers/embed.js");
+  require("./growth-dates.js"); require("./news-status.js"); require("./build-pages.js"); require("./new-reads.js").fill(esc); require("./build-everything.js")({ llms: true }); require("./build-nav.js")(); require("./shorts/embed.js"); require("./explainers/embed.js");
   // the sitemap lists every page that exists, so new sections never go missing from search engines
   {
     const urls = [], skip = /^(tools|media|node_modules|research|data|images|feeds|\.git|\.github|\.claude|\.agents)$/;

@@ -54,6 +54,18 @@ Actions that break the vicious cycles tied to this city, grouped by how soon the
 
 **Over the next few years:** [Keep city trees alive](https://beattheheat.asia/actions/#keepgreen) · [Green without pushing people out](https://beattheheat.asia/actions/#fairgreen)
 
+## Heat and El Niño in the news: Surabaya
+
+Headlines that name Surabaya and speak of heat or El Niño, in English or the city's own language, as each outlet published them. Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.
+
+Not found yet: no headline in the last two weeks names Surabaya and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
+List last changed 2026-12-06. Checked every six hours. [All heat news](https://beattheheat.asia/news/).
+
+How headlines are found
+
+From Common Shade's heat news feed and the GDELT Project, matched by the city's name, older names and its name in its own script, with headlines framed around politics or conflict left out.
+
 ## Vicious cycles the evidence ties to Surabaya
 
 ### [The dying-green loop](https://beattheheat.asia/loops/#deadgreen)
@@ -126,6 +138,7 @@ No record names this city; these are listed for Indonesia as a whole. Companies 
 Developments in Indonesia tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
 - [Support for the Southeast Asia Heat Health Hub's next stage](https://beattheheat.asia/signals/#sig-sea-heat-health-hub-2026) Funded, original checked · latest development 8 October 2026
+- [Indonesia's bank climate risk assessment](https://beattheheat.asia/signals/#sig-ojk-climate-risk-banking-2026) Guidance · latest development 2026
 
 [On Signals, with the evidence](https://beattheheat.asia/signals/?place=indonesia) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 

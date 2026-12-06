@@ -20,7 +20,7 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [Worked plans](https://beattheheat.asia/worked-plans/index.md): Worked heat action plans from Asia
 - [Glossary](https://beattheheat.asia/glossary/index.md): Plain-language glossary of extreme heat
 - [Heat network](https://beattheheat.asia/heat-network/index.md): Organisations working on extreme heat
-- [Cities](https://beattheheat.asia/cities/index.md): Extreme heat in 22 Asian cities
+- [Cities](https://beattheheat.asia/cities/index.md): Extreme heat in 25 Asian cities
 - [Heatwaves](https://beattheheat.asia/heatwaves/index.md): Heatwaves that shaped South and Southeast Asia, 1998 to 2026
 - [Practical actions](https://beattheheat.asia/practical-actions/index.md): Practical actions against extreme heat, by setting
 - [Paying for protection](https://beattheheat.asia/paying-for-protection/index.md): Paying for heat protection: who pays, how money arrives, and whether it lasts
@@ -49,6 +49,9 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [Surabaya](https://beattheheat.asia/cities/surabaya/index.md): Extreme heat in Surabaya: plans, cycles and who is at work
 - [Quezon City](https://beattheheat.asia/cities/quezoncity/index.md): Extreme heat in Quezon City: plans, cycles and who is at work
 - [Chiang Mai](https://beattheheat.asia/cities/chiangmai/index.md): Extreme heat in Chiang Mai: plans, cycles and who is at work
+- [Akola](https://beattheheat.asia/cities/akola/index.md): Extreme heat in Akola: plans, cycles and who is at work
+- [Nanded](https://beattheheat.asia/cities/nanded/index.md): Extreme heat in Nanded: plans, cycles and who is at work
+- [Jalgaon](https://beattheheat.asia/cities/jalgaon/index.md): Extreme heat in Jalgaon: plans, cycles and who is at work
 
 ## How heat became visible
 
@@ -119,6 +122,9 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [Extreme heat in Surabaya](https://beattheheat.asia/print/city-surabaya/index.md)
 - [Extreme heat in Quezon City](https://beattheheat.asia/print/city-quezoncity/index.md)
 - [Extreme heat in Chiang Mai](https://beattheheat.asia/print/city-chiangmai/index.md)
+- [Extreme heat in Akola](https://beattheheat.asia/print/city-akola/index.md)
+- [Extreme heat in Nanded](https://beattheheat.asia/print/city-nanded/index.md)
+- [Extreme heat in Jalgaon](https://beattheheat.asia/print/city-jalgaon/index.md)
 - [Lessons from Asia’s heatwaves, 1998–2026](https://beattheheat.asia/print/heatwaves/index.md)
 - [Paying for heat protection](https://beattheheat.asia/print/paying-for-protection/index.md)
 - [One setting, protected before the heat](https://beattheheat.asia/print/el-nino-worksheet/index.md)
@@ -150,12 +156,12 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 ## Everything the site covers: understand heat
 
 - [92 consequences mapped](https://beattheheat.asia/index.md): with 22 vicious cycles and 37 ways to break them
-- [22 city profiles](https://beattheheat.asia/cities/index.md): and 7 country snapshots
+- [25 city profiles](https://beattheheat.asia/cities/index.md): and 7 country snapshots
 - [10 heatwaves](https://beattheheat.asia/heatwaves/index.md): that shaped South and Southeast Asia
 
 ## Everything the site covers: the evidence
 
-- [2,663 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
+- [2,713 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
 - [162 studies graded](https://beattheheat.asia/evidence-map/index.md): cycle by cycle, on the evidence map
 - [52 learning questions](https://beattheheat.asia/evidence-map/index.md): nobody has answered yet
 - [397 report references](https://beattheheat.asia/lancet-countdown-2026/index.md): the Lancet Countdown 2026, in plain language
@@ -184,8 +190,8 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [Care that continues through heat](https://beattheheat.asia/care-through-heat/index.md): Who takes on care when services close in a heat wave; first published 2026-11-27
 - [Disability and extreme heat](https://beattheheat.asia/heat-and-disability/index.md): Eight pathways where heat meets barriers, and who can change each; first published 2026-11-30
 - [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/index.md): What makes advice to stop working possible to follow; first published 2026-11-27
-- [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/index.md): How heat and humidity together limit the body’s ability to cool, with six cities’ latest weather; first published 2026-11-27
-- [Heat futures: 2035–2050](https://beattheheat.asia/heat-futures/index.md): Projected hot days and nights near six cities, beside who could be protected; first published 2026-11-27
+- [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/index.md): How heat and humidity together limit the body’s ability to cool, with  cities’ latest weather; first published 2026-11-27
+- [Heat futures: 2035–2050](https://beattheheat.asia/heat-futures/index.md): Projected hot days and nights near  cities, beside who could be protected; first published 2026-11-27
 - [El Niño and heat in Asia](https://beattheheat.asia/el-nino/index.md): How a Pacific pattern can shift heat and rain across Asia, and how to read the outlook; first published 2026-11-19
 - [Who shares the heat](https://beattheheat.asia/shared-heat/index.md): How a hot day ties lives together, and what makes protection last: one market through a season; first published 2026-11-19
 - [Living Knowledge](https://beattheheat.asia/living-knowledge/index.md): Local and traditional practices for living with heat, with evidence and limits; first published 2026-11-28
@@ -220,4 +226,4 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 
 ## Optional
 
-- [The whole site in one file](https://beattheheat.asia/llms-full.txt): every page above as plain text, for reading in one go (about 2 MB)
+- [The whole site in one file](https://beattheheat.asia/llms-full.txt): every page above as plain text, for reading in one go (about 2.1 MB)

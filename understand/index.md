@@ -43,9 +43,9 @@ Defence ministries, treasuries, central banks and investors each read heat throu
 - [Care that continues through heat New since the November 2026 editionWho takes on care when services close in a heat wave](https://beattheheat.asia/care-through-heat/)
 - [Disability and extreme heat New since the November 2026 editionEight pathways where heat meets barriers, and who can change each](https://beattheheat.asia/heat-and-disability/)
 - [Rest without losing income New since the November 2026 editionWhat makes advice to stop working possible to follow](https://beattheheat.asia/rest-without-losing-income/)
-- [CitiesHeat, plans and cycles in 22 citiesOn the path for: Funders, City teams](https://beattheheat.asia/cities/)
-- [The wet-bulb wall New since the November 2026 editionHow heat and humidity together limit the body’s ability to cool, with six cities’ latest weather](https://beattheheat.asia/wet-bulb-wall/)
-- [Heat futures: 2035–2050 New since the November 2026 editionProjected hot days and nights near six cities, beside who could be protected](https://beattheheat.asia/heat-futures/)
+- [CitiesHeat, plans and cycles in 25 citiesOn the path for: Funders, City teams](https://beattheheat.asia/cities/)
+- [The wet-bulb wall New since the November 2026 editionHow heat and humidity together limit the body’s ability to cool, with 25 cities’ latest weather](https://beattheheat.asia/wet-bulb-wall/)
+- [Heat futures: 2035–2050 New since the November 2026 editionProjected hot days and nights near 25 cities, beside who could be protected](https://beattheheat.asia/heat-futures/)
 - [Countries7 national snapshots: plans, rules and moneyOn the path for: National](https://beattheheat.asia/countries/)
 - [Atlas of Asia’s heatHeatwaves since 1998 and the plans that followed, on a map](https://beattheheat.asia/atlas/)
 - [Heatwaves that shaped Asia10 heatwaves, 1998 to 2026, and what changed after](https://beattheheat.asia/heatwaves/)
@@ -56,7 +56,7 @@ Defence ministries, treasuries, central banks and investors each read heat throu
 - [A day in a heatwaveEight hours, seven places across Asia](https://beattheheat.asia/#day)
 - [The web of heatEvery consequence, system by system, as textOn the path for: Research](https://beattheheat.asia/the-web/)
 - [Vicious cyclesEach cycle, its evidence and what breaks it, as text](https://beattheheat.asia/loops/)
-- [Heat right nowLive readings for 22 cities](https://beattheheat.asia/#heat-now)
+- [Heat right nowLive readings for 25 cities](https://beattheheat.asia/#heat-now)
 
 ## Paths through this group
 

@@ -1,5 +1,5 @@
 // Common Shade: the city weather behind /wet-bulb-wall/, kept apart from the calculation and the page.
-// One request to Open-Meteo's forecast API for all six cities (current temperature_2m, relative_humidity_2m and
+// One request to Open-Meteo's forecast API for all the cities (current temperature_2m, relative_humidity_2m and
 // surface_pressure), made when a reader opens the page, never per slider movement, and kept in the browser for 15
 // minutes. Open-Meteo's "current" values are modelled (its weather models, updated every 15 minutes), not a station
 // observation, and the page says so. Temperature and humidity always come from the same response, place and time.

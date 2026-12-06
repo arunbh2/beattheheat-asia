@@ -269,6 +269,20 @@
    "url": "https://beattheheat.asia/signals/#sig-clinicians-heat-pregnancy-2026"
   },
   {
+   "id": "sig-india-heatwave-notified-disaster-2026",
+   "title": "India lists heatwaves among notified disasters",
+   "kind": "Commitment",
+   "who": "Sixteenth Finance Commission and Ministry of Home Affairs, India",
+   "where": "India",
+   "places": "india",
+   "latest_development": "2026-08-04",
+   "furthest_step_with_evidence": "Adopted",
+   "evidence_for_that_step": "Checked against an original source",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-india-heatwave-notified-disaster-2026"
+  },
+  {
    "id": "sig-eesl-efficient-appliances-2026",
    "title": "EESL's efficient fans and air conditioners",
    "kind": "Commitment",
@@ -395,6 +409,20 @@
    "url": "https://beattheheat.asia/signals/#sig-cetex-india-food-inflation-2026"
   },
   {
+   "id": "sig-ilo-platform-economy-convention-2026",
+   "title": "A Convention on decent work in the platform economy",
+   "kind": "Commitment",
+   "who": "International Labour Organization",
+   "where": "Global",
+   "places": "global",
+   "latest_development": "2026-06",
+   "furthest_step_with_evidence": "Adopted",
+   "evidence_for_that_step": "Checked against an original source",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-ilo-platform-economy-convention-2026"
+  },
+  {
    "id": "sig-viet-nam-outdoor-workers-2026",
    "title": "Nearly all outdoor workers surveyed in Viet Nam's two largest cities report heat-related health problems",
    "kind": "Finding",
@@ -437,6 +465,20 @@
    "url": "https://beattheheat.asia/signals/#sig-south-asia-pre-monsoon-2026"
   },
   {
+   "id": "sig-india-labour-heatwave-advisory-2026",
+   "title": "India's labour ministry issues a nationwide heatwave advisory for workers",
+   "kind": "Guidance",
+   "who": "Ministry of Labour and Employment, India",
+   "where": "India",
+   "places": "india",
+   "latest_development": "2026-04-28",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-india-labour-heatwave-advisory-2026"
+  },
+  {
    "id": "sig-haryana-cold-chain-policy-2026",
    "title": "Haryana's first cold-chain development policy",
    "kind": "Commitment",
@@ -465,6 +507,20 @@
    "url": "https://beattheheat.asia/signals/#sig-bangladesh-hnap-2026"
   },
   {
+   "id": "sig-odisha-midday-outdoor-work-2026",
+   "title": "Odisha bars outdoor labour in the hottest hours",
+   "kind": "Commitment",
+   "who": "Government of Odisha",
+   "where": "Odisha, India",
+   "places": "india",
+   "latest_development": "2026-03",
+   "furthest_step_with_evidence": "Adopted",
+   "evidence_for_that_step": "Reported by secondary sources; original not checked",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-odisha-midday-outdoor-work-2026"
+  },
+  {
    "id": "sig-singapore-heat-office-2026",
    "title": "Singapore sets up a Heat Resilience Policy Office and funds heat research",
    "kind": "Commitment",
@@ -491,6 +547,20 @@
    "next_scheduled_step": "",
    "review_due": "2027-02-16",
    "url": "https://beattheheat.asia/signals/#sig-south-asia-climate-health-desk-2026"
+  },
+  {
+   "id": "sig-eu-omnibus-csddd-2026",
+   "title": "The EU narrows its corporate due diligence directive",
+   "kind": "Commitment",
+   "who": "European Union",
+   "where": "European Union, with effects on Asian suppliers",
+   "places": "global",
+   "latest_development": "2026-02",
+   "furthest_step_with_evidence": "Adopted",
+   "evidence_for_that_step": "Reported by secondary sources; original not checked",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-eu-omnibus-csddd-2026"
   },
   {
    "id": "sig-adaptation-gap-2026",
@@ -619,6 +689,20 @@
    "url": "https://beattheheat.asia/signals/#sig-maharashtra-heat-coe"
   },
   {
+   "id": "sig-mumbai-climate-budget-2026",
+   "title": "Mumbai's climate budget names urban heat among five key risks",
+   "kind": "Finding",
+   "who": "Brihanmumbai Municipal Corporation",
+   "where": "Mumbai, India",
+   "places": "india",
+   "latest_development": "2026",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-mumbai-climate-budget-2026"
+  },
+  {
    "id": "sig-niua-heat-resilient-cities-2026",
    "title": "India's Heat Resilient Cities Framework",
    "kind": "Guidance",
@@ -631,6 +715,48 @@
    "next_scheduled_step": "",
    "review_due": "2027-05-16",
    "url": "https://beattheheat.asia/signals/#sig-niua-heat-resilient-cities-2026"
+  },
+  {
+   "id": "sig-ojk-climate-risk-banking-2026",
+   "title": "Indonesia's bank climate risk assessment",
+   "kind": "Guidance",
+   "who": "Otoritas Jasa Keuangan (OJK)",
+   "where": "Indonesia",
+   "places": "indonesia",
+   "latest_development": "2026",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-ojk-climate-risk-banking-2026"
+  },
+  {
+   "id": "sig-singapore-bca-efficiency-2026",
+   "title": "Singapore's buildings and the energy efficiency target",
+   "kind": "Finding",
+   "who": "Building and Construction Authority, Singapore",
+   "where": "Singapore",
+   "places": "singapore",
+   "latest_development": "2026",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-singapore-bca-efficiency-2026"
+  },
+  {
+   "id": "sig-uk-climate-security-five-eyes-2026",
+   "title": "A Five Eyes assessment of cascading climate security risks",
+   "kind": "Commitment",
+   "who": "Government of the United Kingdom",
+   "where": "Global",
+   "places": "global",
+   "latest_development": "2026",
+   "furthest_step_with_evidence": "Announced",
+   "evidence_for_that_step": "Checked against an original source",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-uk-climate-security-five-eyes-2026"
   },
   {
    "id": "sig-tamil-nadu-heat-resilience-centre",
@@ -661,6 +787,20 @@
    "url": "https://beattheheat.asia/signals/#sig-narayanganj-hap"
   },
   {
+   "id": "sig-singapore-climate-reporting-timelines-2025",
+   "title": "Singapore extends most climate reporting timelines",
+   "kind": "Commitment",
+   "who": "Accounting and Corporate Regulatory Authority and SGX RegCo",
+   "where": "Singapore",
+   "places": "singapore",
+   "latest_development": "2025-08",
+   "furthest_step_with_evidence": "Adopted",
+   "evidence_for_that_step": "Checked against an original source",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-singapore-climate-reporting-timelines-2025"
+  },
+  {
    "id": "sig-vn-cooling-plan-2025",
    "title": "Viet Nam's National Cooling Action Plan",
    "kind": "Commitment",
@@ -687,6 +827,34 @@
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
    "url": "https://beattheheat.asia/signals/#sig-delhi-ac-rebate-2025"
+  },
+  {
+   "id": "sig-sebi-brsr-core-value-chain-2025",
+   "title": "India eases BRSR Core value-chain reporting",
+   "kind": "Commitment",
+   "who": "Securities and Exchange Board of India",
+   "where": "India",
+   "places": "india",
+   "latest_development": "2025-03",
+   "furthest_step_with_evidence": "Adopted",
+   "evidence_for_that_step": "Checked against an original source",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-sebi-brsr-core-value-chain-2025"
+  },
+  {
+   "id": "sig-bangladesh-climate-budget-2025",
+   "title": "Bangladesh's climate budget report names heat-related diseases",
+   "kind": "Finding",
+   "who": "Finance Division, Ministry of Finance, Bangladesh",
+   "where": "Bangladesh",
+   "places": "bangladesh",
+   "latest_development": "2025",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-bangladesh-climate-budget-2025"
   },
   {
    "id": "sig-bee-district-cooling-roadmap-2025",
@@ -729,6 +897,20 @@
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
    "url": "https://beattheheat.asia/signals/#sig-rbi-vegetable-prices-2025"
+  },
+  {
+   "id": "sig-singapore-platform-workers-act-2025",
+   "title": "Singapore's Platform Workers Act brings work injury compensation to platform workers",
+   "kind": "Guidance",
+   "who": "Ministry of Manpower, Singapore",
+   "where": "Singapore",
+   "places": "singapore",
+   "latest_development": "2025",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-singapore-platform-workers-act-2025"
   },
   {
    "id": "sig-unep-global-cooling-watch-2025",

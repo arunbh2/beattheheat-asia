@@ -1,0 +1,27 @@
+{
+ "about": "What the probe batch 2026-12-signals-regulators found in each financial regulator's document, and why no Signals record was written. The rule (the owner's choice, 6 December 2026): a record only where heat is in the document's own text. Read by tools/new-reads.js --leads, which shows each examined lead with its outcome.",
+ "checked": "2026-12-06",
+ "leads": [
+  {
+   "id": "fin-2026-mas-transition-planning",
+   "probe": "sr-mas-transition",
+   "outcome": "physical risk named, heat not named",
+   "note": "The media release of 5 March 2026 names physical risks and transition risks from climate change; no heat wording (extreme heat, heatwave, heat stress, temperature) was found. The three Guidelines themselves were not read. No record: heat is not in the text read.",
+   "next": "Stage the three Guidelines (PDFs on mas.gov.sg) and probe them for heat."
+  },
+  {
+   "id": "fin-2025-bcbs-voluntary-disclosure",
+   "probe": "sr-bcbs-disclosure",
+   "outcome": "full text not read",
+   "note": "The address is the publication page; it names climate-related financial risks and voluntary disclosure, but neither physical risk nor heat. The 19-page framework was not read. No record.",
+   "next": "Stage the framework PDF on bis.org and probe it for physical risk and heat."
+  },
+  {
+   "id": "fin-2025-irdai-rsso-circular",
+   "probe": "sr-irdai-rsso",
+   "outcome": "full text not read",
+   "note": "The address is a third-party summary of the circular; it covers rural and social sector obligations (Gram Panchayat coverage targets), with no heat, weather or parametric wording found. The circular on irdai.gov.in was not read. No record.",
+   "next": "Stage the circular from irdai.gov.in and probe it for weather, parametric and heat."
+  }
+ ]
+}

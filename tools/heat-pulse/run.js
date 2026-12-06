@@ -29,7 +29,7 @@ const THEMES = {
   water_and_place: /\b(water (shortage|crisis|supply)|tankers?|drought|trees?|shade|roofs?|slums?|settlements?)\b/i
 };
 // other names a headline may use for a covered city
-const ALIASES = { bengaluru: ["Bangalore"], chattogram: ["Chittagong"], hochiminh: ["Saigon", "HCMC"], kolkata: ["Calcutta"], mumbai: ["Bombay"], delhi: ["New Delhi"] };
+const { ALIASES } = require("../city-names.js");
 
 const MIN_FOR_PERCENT = 20;
 const sleep = ms => new Promise(r => setTimeout(r, ms));

@@ -398,7 +398,7 @@ module.exports = { PROTECT, PROTECT_Q, PROMO, promo, promoMd, SLUG, TITLE, SHORT
       "### Four protections that keep working", PROTECT.intro, `The question: ${PROTECT.question}`,
       ...PROTECT.items.flatMap(x => [`#### ${x.t}`, ...PROTECT_Q.map(([k, q]) => `- ${q}: ${x[k]}`), ...(x.respite ? [`- Respite for the public: ${x.respite}`] : []), ...(x.evidence ? [`- Evidence: ${x.evidence}`] : [])]),
       "### What a seasonal signal can and cannot tell a city", `Can: ${SIGNAL.can.text}`, `Cannot: ${SIGNAL.cannot}`, SIGNAL.apart,
-      "### Adapt this to your city", ADAPT.intro, ...ADAPT.rows.map(r => `- If ${r.if.charAt(0).toLowerCase() + r.if.slice(1)}: ${r.decide} Information you may already hold: ${r.know}`), ADAPT.close,
+      "### Adapt this to your city", ADAPT.intro, ...ADAPT.rows.map(r => `- If ${r.if.charAt(0).toLowerCase() + r.if.slice(1)}: ${r.decide} Information you may already hold: ${r.know}`), ADAPT.close, require("./el-nino-city-text.js").workedMd(SITE),
       "### Six linked risks", ...RISKS.map(r => `- ${r.risk} (${r.label}). Evidence and its limit: ${r.evidence} How it becomes harm: ${r.harm} What to check locally: ${r.check}`),
       ...SCENARIOS.map(x => `- ${x.label}: ${x.title}. ${x.text}`),
       "### Your warning route", ROUTE.intro, ...ROUTE.steps.map((x, i) => `${i + 1}. ${x.t}: ${x.d}${x.link ? s(x.link) : x.href ? ` (${SITE}${x.href})` : ""}`), ROUTE.health,

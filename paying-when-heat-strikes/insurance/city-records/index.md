@@ -1,7 +1,7 @@
 ---
 title: "Trigger levels and basis risk, city by city: Heat insurance"
 url: https://beattheheat.asia/paying-when-heat-strikes/insurance/city-records/
-updated: 2026-10-01
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -35,7 +35,7 @@ Each city here has two records of its hottest day each year: a modelled grid (ER
 
 ## The cities
 
-Country 22 cities shown
+Country 25 cities shown
 
 Hottest day of the year: levels from 1991 to 2020, recent years from 2021 to 2025
 City | Grid: 1 in 2 / 5 / 10 years | Grid: recent years passing 1 in 5 | Station | Station: 1 in 2 / 5 / 10 years | Station: recent years passing 1 in 5 | Station minus grid | Agreement on 1-in-5 years |
@@ -64,6 +64,13 @@ None passed the rules |
 [Ahmedabad](https://beattheheat.asia/cities/ahmedabad/)
 India |
 42.8 °C · 43.9 °C · 44.8 °C | 1 of 5 (2024) |
+None passed the rules |
+- | - |
+- |
+- |
+[Akola](https://beattheheat.asia/cities/akola/)
+India |
+43.4 °C · 44.2 °C · 44.7 °C | 0 of 5 |
 None passed the rules |
 - | - |
 - |
@@ -108,6 +115,13 @@ BEGUMPET AIRPORT, IN
 Not used: step change around 2006 | - |
 - |
 - |
+[Jalgaon](https://beattheheat.asia/cities/jalgaon/)
+India |
+43.3 °C · 44.1 °C · 45.0 °C | 1 of 5 (2022) |
+None passed the rules |
+- | - |
+- |
+- |
 [Kolkata](https://beattheheat.asia/cities/kolkata/)
 India |
 39.4 °C · 40.9 °C · 41.4 °C | 1 of 5 (2024) |
@@ -124,6 +138,13 @@ CHHATRAPATI SHIVAJI INTERNATIONAL, IN
 39.5 °C · 41.0 °C · 41.0 °C | 0 of 3 |
 +2.4 °C on average; 95% of years within 4.2 °C (33 years) |
 Both in 0 of 9 years (station only 2, grid only 7) |
+[Nanded](https://beattheheat.asia/cities/nanded/)
+India |
+43.3 °C · 43.9 °C · 44.3 °C | 0 of 5 |
+None passed the rules |
+- | - |
+- |
+- |
 [Jakarta](https://beattheheat.asia/cities/jakarta/)
 Indonesia |
 33.1 °C · 34.0 °C · 34.1 °C | 1 of 5 (2023) |

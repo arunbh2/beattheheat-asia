@@ -1,5 +1,5 @@
 // Common Shade: /heat-futures/, "2035–2050: Futures we can still shape". Two panels kept apart:
-//   climate (projected): the World Bank CCKP CMIP6 0.25-degree climatologies for the grid cell nearest each of six
+//   climate (projected): the World Bank CCKP CMIP6 0.25-degree climatologies for the grid cell nearest each covered
 //     cities, read from data/site/heat-futures.json (research/2026-11/heat-futures/extract.py), never edited by hand
 //   protection (illustrative): a transparent coverage model (heat-futures/futures-core.js) with editable assumptions
 // Rendered here with the default view, the full data table, the register of sources and assumptions and the method, so
@@ -15,11 +15,19 @@ module.exports = function heatFutures({ page, write, esc, hero, V }) {
   const ok = k => HS.passed(k), S = k => HS.src(k);
   const ext = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${t}<span class="visually-hidden"> (opens in a new tab)</span></a>`;
   const CITIES = F.ENUM.city, sel = F.DEF, P0 = F.PATHWAYS[sel.path];
+  // every covered city (the owner's decision, 6 December 2026), grouped by country, alphabetical, never ranked
+  const LIVE = JSON.parse(require("fs").readFileSync(require("path").join(__dirname, "..", "data", "core", "LIVE_CITIES.json"), "utf8"));
+  const countryOf = Object.fromEntries(LIVE.map(c => [c.id, c.country]));
+  const GROUPS = [...new Set(CITIES.map(c => countryOf[c]))].sort().map(co => [co, CITIES.filter(c => countryOf[c] === co).sort((a, b) => D.cities[a].name.localeCompare(D.cities[b].name))]);
+  const cityPick = `<div class="hf-pick hf-city"><label for="hf-city"><b>City</b> <small>one grid cell near the centre</small></label><select id="hf-city" name="city">${GROUPS.map(([co, ids]) => `<optgroup label="${esc(co)}">${ids.map(c => `<option value="${c}"${c === sel.city ? " selected" : ""}>${esc(D.cities[c].name)}</option>`).join("")}</optgroup>`).join("")}</select></div>`;
   const radios = (name, items, cur, label) => `<fieldset class="hf-pick"><legend>${label}</legend><div>${items.map(([v, t, sub]) => `<label class="hf-opt"><input type="radio" name="${name}" value="${v}"${v === cur ? " checked" : ""}><span><b>${esc(t)}</b>${sub ? `<small>${esc(sub)}</small>` : ""}</span></label>`).join("")}</div></fieldset>`;
   const geo = c => { const r = D.cities[c]; return `the 0.25° grid cell centred at ${Math.abs(r.cell.lat)}°${r.cell.lat < 0 ? "S" : "N"}, ${r.cell.lon}°E, ${r.cell.km_from_centre} km from the city centre point`; };
   const f = (ind, v) => F.IND[ind].dp ? v.toFixed(1) : String(Math.round(v));
   const cell = (ind, v) => `${f(ind, v.median)} <small>(${f(ind, v.p10)}–${f(ind, v.p90)})</small>`;
-  const table = `<table class="hf-table"><caption>Projected values, grid cell nearest each city: models' median, with the 10th to 90th percentile in brackets</caption><thead><tr><th scope="col">City and indicator</th><th scope="col">1995–2014 model reference</th>${["2020-2039", "2040-2059"].flatMap(p => ["ssp126", "ssp245", "ssp370"].map(s => `<th scope="col">${F.SCN[s].tech}, ${p.replace("-", "–")}</th>`)).join("")}</tr></thead><tbody>${CITIES.flatMap(c => F.ENUM.ind.map(i => { const v = D.cities[c].values[i]; return `<tr><th scope="row">${esc(D.cities[c].name)}: ${esc(F.IND[i].name)} (${esc(F.IND[i].unit)})</th><td>${cell(i, v.historical["1995-2014"])}</td>${["2020-2039", "2040-2059"].flatMap(p => ["ssp126", "ssp245", "ssp370"].map(s => `<td>${cell(i, v[s][p])}</td>`)).join("")}</tr>`; })).join("")}</tbody></table>`;
+  const head = `<thead><tr><th scope="col">City and indicator</th><th scope="col">1995–2014 model reference</th>${["2020-2039", "2040-2059"].flatMap(p => ["ssp126", "ssp245", "ssp370"].map(s => `<th scope="col">${F.SCN[s].tech}, ${p.replace("-", "–")}</th>`)).join("")}</tr></thead>`;
+  const rows = ids => ids.flatMap(c => F.ENUM.ind.map(i => { const v = D.cities[c].values[i]; return `<tr><th scope="row">${esc(D.cities[c].name)}: ${esc(F.IND[i].name)} (${esc(F.IND[i].unit)})</th><td>${cell(i, v.historical["1995-2014"])}</td>${["2020-2039", "2040-2059"].flatMap(p => ["ssp126", "ssp245", "ssp370"].map(s => `<td>${cell(i, v[s][p])}</td>`)).join("")}</tr>`; })).join("");
+  // one table per country, each folded and scrolling sideways in its own region on a phone
+  const table = GROUPS.map(([co, ids]) => `<details class="hf-det hf-tg"><summary>${esc(co)}: ${ids.map(c => esc(D.cities[c].name)).join(", ")}</summary><div class="hf-tablewrap" role="region" aria-label="Projected values, ${esc(co)}" tabindex="0"><table class="hf-table"><caption>Projected values, grid cell nearest each city in ${esc(co)}: models' median, with the 10th to 90th percentile in brackets</caption>${head}<tbody>${rows(ids)}</tbody></table></div></details>`).join("");
 
   const slider = (k, label, unit, help) => `<div class="hf-ctl"><label for="hf-${k}">${label} <output data-o="${k}">${P0[k]}${unit}</output></label><input type="range" id="hf-${k}" data-p="${k}" min="${F.LIM[k][0]}" max="${F.LIM[k][1]}" step="1" value="${P0[k]}"><small>${help}</small></div>`;
   const d0 = F.delay(Object.assign({}, P0), 2035);
@@ -67,7 +75,7 @@ module.exports = function heatFutures({ page, write, esc, hero, V }) {
       <h2 class="hub-h" id="hf-cl-h">What could a hot season feel like here by mid-century?</h2>
       <p class="hub-p"><span class="hf-tag hf-tag--proj">Projected</span> Choose a city, a measure, an emissions path and a period. These settings change only the climate panel.</p>
       <form class="hf-form" data-hf-climate onsubmit="return false">
-        ${radios("city", CITIES.map(c => [c, D.cities[c].name]), sel.city, "City (one grid cell near the centre)")}
+        ${cityPick}
         ${radios("ind", F.ENUM.ind.map(i => [i, F.IND[i].name, F.IND[i].unit]), sel.ind, "Measure")}
         ${radios("sc", F.ENUM.sc.map(s => [s, F.SCN[s].name, F.SCN[s].tech]), sel.sc, "Emissions path")}
         ${radios("per", F.ENUM.per.map(p => [p, F.PER[p].split(":")[0], F.PER[p].split(": ")[1]]), sel.per, "Period")}
@@ -76,7 +84,7 @@ module.exports = function heatFutures({ page, write, esc, hero, V }) {
         <figcaption><span class="hf-tag hf-tag--proj">Projected</span> <span data-hf-def>${esc(F.IND[sel.ind].def)}. ${esc(F.IND[sel.ind].kind)}.</span> Geography: <span data-hf-geo>${geo(sel.city)}</span>. Source: World Bank CCKP, CMIP6 0.25° multi-model ensemble.</figcaption></figure>
       <h3 class="hf-h3">What changes in this view?</h3>
       <div class="hf-say" data-hf-say>${F.interpret(D, sel.city, sel.ind, sel.sc, sel.per).map(s => `<p>${esc(s)}</p>`).join("")}</div>
-      <details class="hf-det"><summary>All projected values as a table</summary>${table}</details>
+      <h3 class="hf-tables-h">All projected values, country by country</h3>${table}
     </section>
 
     <section class="hf-panel hf-panel--ill" id="protection" aria-labelledby="hf-pr-h">
@@ -144,7 +152,7 @@ module.exports = function heatFutures({ page, write, esc, hero, V }) {
     </section>
   </div>
   <script>window.HF=${JSON.stringify(D.cities).replace(/</g, "\\u003c")};</script>`;
-  write(SLUG, page(SLUG, "Heat futures: 2035–2050", "Projected hot days, hot nights and hottest days around 2030 and 2050 near six Asian cities under three emissions paths, beside an illustrative panel on how the timing and reach of protection change who is covered.", body,
+  write(SLUG, page(SLUG, "Heat futures: 2035–2050", `Projected hot days, hot nights and hottest days around 2030 and 2050 near ${CITIES.length} Asian cities under three emissions paths, beside an illustrative panel on how the timing and reach of protection change who is covered.`, body,
     `\n  <link rel="stylesheet" href="/heat-futures/hf.css?v=${V}"><script src="/heat-futures/futures-core.js?v=${V}" defer></script><script src="/heat-futures/hf.js?v=${V}" defer></script>`));
   console.log(`heat futures: ${CITIES.length} cities, ${F.ENUM.ind.length} indicators, ${F.ENUM.sc.length} scenarios, 2 periods; sources ${["cckp", "ipcc-spm"].map(k => k + (ok(k) ? " ok" : " pending")).join(", ")}`);
 };

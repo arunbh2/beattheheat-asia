@@ -1,7 +1,7 @@
 // Common Shade: /privacy/, "Privacy and terms". What the site does and does not do with a visitor's data, in plain words,
 // and the terms of reuse. Facts here restate what the code does: choices stay in the browser (localStorage, the URL),
 // cookieless counts (GoatCounter), live temperature from Open-Meteo and data.gov.sg, fonts from Google Fonts, recent papers
-// from Europe PMC on /news/ (news.js, a fixed search), the Microsoft Forms embed on /join/, and the partner API and MCP
+// from Europe PMC on /news/ (news.js, a fixed search), city headlines from raw.githubusercontent.com (cities/city-news.js), the Microsoft Forms embed on /join/, and the partner API and MCP
 // server on Cloudflare Workers (workers/api/, status in data/site/api.json). If any of those change,
 // change this page in the same pull request.
 // The same terms are written as /terms-of-use.md by tools/build-agent-files.js. Called by build-pages.js.
@@ -18,6 +18,7 @@ module.exports = function privacy({ page, write, esc, hero }) {
       ${row("Page counts", "A cookieless counter (GoatCounter) records that a page was opened and, in broad terms, the kind of screen and where the visit came from. It uses no cookies, builds no profile and does not follow people between sites.")}
       ${row("Live temperature", "The live temperature strip, the homepage city view, each city page and the wet-bulb wall ask Open-Meteo, and for Singapore data.gov.sg, for the current weather and the next few days’ forecast of a city. Those services see the request, as any website does.")}
       ${row("Fonts", "Fonts load from Google Fonts. Google sees the request for them.")}
+      ${row("City headlines", "Each city page asks raw.githubusercontent.com, GitHub's server for the site's own files, for the latest headlines about heat or El Niño that name the city, when you scroll near that section. GitHub sees the request, as any website does. Nothing you type is sent. If it does not reply, the page asks the site itself, and otherwise keeps the copy saved when the page was built.")}
       ${row("Recent research", "Heat in the news asks Europe PMC, an open archive of research papers, for papers on heat in Asia from the last few months. The search is set by the page, so nothing you type is sent. Europe PMC sees the request, as any website does. The answer is kept in your browser for six hours, and if Europe PMC does not reply, the page shows a copy saved on the site.")}
       ${row("Sharing a page", "The Share this page panel loads no WhatsApp, LinkedIn or other social-media code. Only when you press WhatsApp or Open LinkedIn does your browser open that service, with the page link (and, for WhatsApp, your message) for you to send yourself; nothing is posted for you. Copying uses your own clipboard. The message is not stored or sent to Common Shade; if the cookieless counter is on, it records only which share button was pressed and on which page.")}
       ${row("The join form", "The form on the Help build Common Shade page is a Microsoft Forms embed. Anything typed into it goes to Microsoft Forms under its own terms, and nowhere else.")}

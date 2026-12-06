@@ -883,7 +883,8 @@
     }
    ],
    "reading": {"changed":"Heat stress measures for outdoor work, including drinking water, move from advice to requirements, announced on 28 August 2026 to apply from 1 December 2026.","matters":"A requirement, rather than advice, can give workers, worker organisations and inspectors a common standard to refer to.","decisions":"How employers prepare before 1 December; how worker organisations explain the new duties; what inspections cover.","uncertain":"How compliance will be inspected and reported, and how far the measures reach subcontracted and migrant workers, are not assessed in this record.","examine":"Inspection or enforcement reports after 1 December 2026, and the legal text that sets the duties.","reviewed":"2026-11-16"},
-   "review": {"reviewed":"2026-11-16","due":"2026-12-02"}
+   "review": {"reviewed":"2026-11-16","due":"2026-12-02"},
+   "topics": ["labour"]
   },
   {
    "id": "sig-philippines-heat-stress-advisories-2026",
@@ -932,7 +933,8 @@
      "next": "The technical review's recommendation, and compensation claims for heat illness being filed and paid."
     }
    ],
-   "review": {"reviewed":"2026-11-16","due":"2027-02-16"}
+   "review": {"reviewed":"2026-11-16","due":"2027-02-16"},
+   "topics": ["labour"]
   },
   {
    "id": "sig-korea-heat-emergency-warning-2026",
@@ -1629,6 +1631,7 @@
   },
   {
    "group": "year",
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"},
    "id": "sig-my-heat-stress-employer-liability-2026",
    "kind": "guidance",
    "date": "2026-09-24",
@@ -1644,8 +1647,380 @@
    "read": "/act/workplace-heat-law/#malaysia",
    "sources": [
     {"id":"src","type":"secondary","label":"Rajah & Tann Asia, Too Hot to Handle? Legal Realities of Workplace Heat Stress","url":"https://www.rajahtannasia.com/viewpoints/too-hot-to-handle-legal-realities-of-workplace-heat-stress/"}
+   ]
+  },
+  {
+   "group": "year",
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"},
+   "id": "sig-india-labour-heatwave-advisory-2026",
+   "kind": "guidance",
+   "date": "2026-04-28",
+   "title": "India's labour ministry issues a nationwide heatwave advisory for workers",
+   "summary": "India's Ministry of Labour and Employment issued a nationwide heatwave advisory to protect workers and labourers, including provision for rest areas and cooling of work places.",
+   "who": "Ministry of Labour and Employment, India",
+   "places": ["india"],
+   "levers": ["heatrules"],
+   "topics": ["labour"],
+   "next": "Guidance, not a rule: watch for state rules under the labour codes that turn it into binding duties.",
+   "where": "India",
+   "relevance": {"basis":"explicit"},
+   "read": "/act/workplace-heat-law/#south-asia",
+   "sources": [
+    {"id":"src","type":"original","label":"Ministry of Labour & Employment, Government of India, Nationwide Heatwave Advisory to Protect Workers and Labourers (28 April 2026)","url":"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2256186&reg=3&lang=1"}
+   ]
+  },
+  {
+   "group": "year",
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"},
+   "id": "sig-odisha-midday-outdoor-work-2026",
+   "kind": "commitment",
+   "date": "2026-03",
+   "title": "Odisha bars outdoor labour in the hottest hours",
+   "summary": "During the March 2026 heatwave, Odisha's government barred outdoor labour work from 11 am to 3 pm, a news report records.",
+   "who": "Government of Odisha",
+   "places": ["india"],
+   "levers": ["heatrules"],
+   "topics": ["labour"],
+   "where": "Odisha, India",
+   "next": "Delivered: how the order was enforced, and whether workers lost pay for the hours.",
+   "relevance": {"basis":"explicit"},
+   "read": "/act/workplace-heat-law/#south-asia",
+   "sources": [
+    {"id":"src","type":"secondary","label":"The New Indian Express, Odisha heatwave: state government bars outdoor labour work from 11 am to 3 pm","url":"https://www.newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm"}
    ],
-   "review": {"reviewed":"2026-12-06","due":"2027-03-06"}
+   "deliverables": [
+    {
+     "id": "d-order",
+     "what": "An order moving outdoor labour out of the hottest hours",
+     "type": "rule",
+     "milestones": [
+      {"id":"m-adopted","step":"adopted","date":"2026-03","note":"Order reported in the heatwave","evidence":[{"source":"src","establishes":"The report records the order and its hours.","terms":["11 am to 3 pm","outdoor labour","Odisha"]}]}
+     ],
+     "unknown": ["Enforcement, and whether pay was protected: not found in the sources checked"],
+     "next": "Enforcement reported."
+    }
+   ],
+   "stage": "adopted",
+   "history": [
+    {"date":"2026-03","stage":"adopted","note":"Order reported in the heatwave"}
+   ]
+  },
+  {
+   "group": "year",
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"},
+   "id": "sig-ilo-platform-economy-convention-2026",
+   "kind": "commitment",
+   "date": "2026-06",
+   "title": "A Convention on decent work in the platform economy",
+   "summary": "The International Labour Conference adopted a Convention on decent work in the platform economy (No. 193), with a part on occupational safety and health for digital platform workers.",
+   "who": "International Labour Organization",
+   "places": ["global"],
+   "levers": ["heatrules"],
+   "topics": ["labour"],
+   "where": "Global",
+   "next": "Ratifications, then national laws that cover platform workers' safety in heat.",
+   "relevance": {"basis":"interpreted","note":"The Convention covers occupational safety and health for platform workers, who often work outdoors in heat; heat is not named in the checked terms."},
+   "read": "/act/workplace-heat-law/#beyond",
+   "sources": [
+    {"id":"src","type":"original","label":"International Labour Organization, Convention concerning decent work in the platform economy (C193)","url":"https://www.ilo.org/sites/default/files/2026-06/ILC114-Instrument%20C.193-EN.pdf"}
+   ],
+   "deliverables": [
+    {
+     "id": "d-convention",
+     "what": "An international labour standard for the platform economy",
+     "type": "rule",
+     "milestones": [
+      {"id":"m-adopted","step":"adopted","date":"2026-06","note":"Adopted by the International Labour Conference","evidence":[{"source":"src","establishes":"The adopted text covers occupational safety and health for digital platform workers.","terms":["platform economy","occupational safety and health","platform workers"]}]}
+     ],
+     "unknown": ["Ratifications so far: not found in the sources checked"],
+     "next": "First ratifications."
+    }
+   ],
+   "stage": "adopted",
+   "history": [
+    {"date":"2026-06","stage":"adopted","note":"Adopted by the International Labour Conference"}
+   ]
+  },
+  {
+   "group": "year",
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"},
+   "id": "sig-india-heatwave-notified-disaster-2026",
+   "kind": "commitment",
+   "date": "2026-08-04",
+   "title": "India lists heatwaves among notified disasters",
+   "summary": "India's Sixteenth Finance Commission recommended including heatwaves and lightning among national disasters, and in August 2026 the Ministry of Home Affairs told Parliament it has included them in the list of notified natural calamities, with heat wave mitigation projects eligible under the disaster mitigation funds.",
+   "who": "Sixteenth Finance Commission and Ministry of Home Affairs, India",
+   "places": ["india"],
+   "levers": ["heatcash"],
+   "topics": ["labour"],
+   "where": "India",
+   "next": "Funded and delivered: state disaster funds spent on heat relief and mitigation.",
+   "relevance": {"basis":"explicit"},
+   "read": "/fund/public-finance/",
+   "sources": [
+    {"id":"fc","type":"original","label":"Sixteenth Finance Commission, Government of India, Report of the Sixteenth Finance Commission, Volume I","url":"https://www.indiabudget.gov.in/doc/16fcvol1.pdf"},
+    {"id":"ls","type":"original","label":"Ministry of Home Affairs, Government of India (Lok Sabha), Lok Sabha Unstarred Question No. 2541: Declaring Heatwaves as a Natural Disaster (4 Aug 2026)","url":"https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2541_Ql0SOe.pdf?source=lsapps"}
+   ],
+   "deliverables": [
+    {
+     "id": "d-listing",
+     "what": "Heatwaves listed among notified disasters for disaster response and mitigation funds",
+     "type": "rule",
+     "milestones": [
+      {"id":"m-announced","step":"announced","date":"2026","note":"Recommended by the Sixteenth Finance Commission","evidence":[{"source":"fc","establishes":"The Commission's report records the recommendation.","terms":["we have recommended the inclusion of heatwaves and lightning among the national disasters"]}]},
+      {"id":"m-adopted","step":"adopted","date":"2026-08-04","note":"Ministry of Home Affairs answer in the Lok Sabha","evidence":[{"source":"ls","establishes":"The answer records the listing and the eligibility of mitigation projects.","terms":["Ministry of Home Affairs has included heatwaves and lightning in the list of notified natural calamities","Heat Wave Mitigation Projects are eligible under the Disaster Mitigation Funds"]}]}
+     ],
+     "unknown": ["Money released or spent on heat under the funds: not found in the sources checked"],
+     "next": "Funds released for heat."
+    }
+   ],
+   "stage": "adopted",
+   "history": [
+    {"date":"2026","stage":"announced","note":"Recommended by the Sixteenth Finance Commission"},
+    {"date":"2026-08-04","stage":"adopted","note":"Ministry of Home Affairs answer in the Lok Sabha"}
+   ]
+  },
+  {
+   "group": "year",
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"},
+   "id": "sig-sebi-brsr-core-value-chain-2025",
+   "kind": "commitment",
+   "date": "2025-03",
+   "title": "India eases BRSR Core value-chain reporting",
+   "summary": "India's securities regulator allowed an assessment or assurance of BRSR Core and made ESG disclosures for the value chain apply to the 250 largest listed entities on a voluntary basis from FY 2025-26.",
+   "who": "Securities and Exchange Board of India",
+   "places": ["india"],
+   "levers": ["heatrules"],
+   "topics": ["esg"],
+   "where": "India",
+   "next": "Whether heat, injuries from heat or supplier conditions in heat appear in future BRSR Core indicators.",
+   "relevance": {"basis":"interpreted","note":"Value-chain reporting is where heat in suppliers' workplaces could become visible; the circular does not name heat."},
+   "read": "/understand/corporate-esg/#rules",
+   "sources": [
+    {"id":"src","type":"original","label":"Securities and Exchange Board of India, Measures to facilitate ease of doing business with respect to framework for assurance or assessment, ESG disclosures for value chain","url":"https://www.sebi.gov.in/sebi_data/attachdocs/mar-2025/1743159419610.pdf"}
+   ],
+   "deliverables": [
+    {
+     "id": "d-circular",
+     "what": "Changes to BRSR Core assurance and value-chain disclosures",
+     "type": "framework",
+     "milestones": [
+      {"id":"m-adopted","step":"adopted","date":"2025-03","note":"Circular issued","evidence":[{"source":"src","establishes":"The circular sets assessment or assurance and voluntary value-chain disclosures.","terms":["assurance or assessment","top 250","voluntary basis"]}]}
+     ],
+     "unknown": ["How many companies report value-chain disclosures voluntarily: not found in the sources checked"],
+     "next": "Uptake reported."
+    }
+   ],
+   "stage": "adopted",
+   "history": [
+    {"date":"2025-03","stage":"adopted","note":"Circular issued"}
+   ]
+  },
+  {
+   "group": "year",
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"},
+   "id": "sig-singapore-climate-reporting-timelines-2025",
+   "kind": "commitment",
+   "date": "2025-08",
+   "title": "Singapore extends most climate reporting timelines",
+   "summary": "Singapore's company and exchange regulators extended most climate reporting timelines; all listed companies continue to report Scope 1 and 2 emissions, while Straits Times Index constituents continue with ISSB-based climate disclosures.",
+   "who": "Accounting and Corporate Regulatory Authority and SGX RegCo",
+   "places": ["singapore"],
+   "levers": ["heatrules"],
+   "topics": ["esg"],
+   "where": "Singapore",
+   "next": "Whether physical climate risk, heat included, is reported under the ISSB-based disclosures.",
+   "relevance": {"basis":"interpreted","note":"ISSB-based disclosures include physical climate risks such as heat; the announcement does not name heat."},
+   "read": "/understand/corporate-esg/#rules",
+   "sources": [
+    {"id":"src","type":"original","label":"Accounting and Corporate Regulatory Authority and SGX RegCo, Singapore, Extended timelines for most climate reporting requirements to support companies","url":"https://www.acra.gov.sg/news-events/news-announcements/887/"}
+   ],
+   "deliverables": [
+    {
+     "id": "d-timelines",
+     "what": "Revised timelines for climate reporting by listed companies",
+     "type": "framework",
+     "milestones": [
+      {"id":"m-adopted","step":"adopted","date":"2025-08","note":"Announced by the regulators","evidence":[{"source":"src","establishes":"The announcement sets the extended timelines and what continues.","terms":["Extended Timelines","Scope 1 and 2","STI","ISSB"]}]}
+     ],
+     "unknown": ["Disclosures of heat risk under the rules: not found in the sources checked"],
+     "next": "First reports under the revised timelines."
+    }
+   ],
+   "stage": "adopted",
+   "history": [
+    {"date":"2025-08","stage":"adopted","note":"Announced by the regulators"}
+   ]
+  },
+  {
+   "group": "year",
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"},
+   "id": "sig-eu-omnibus-csddd-2026",
+   "kind": "commitment",
+   "date": "2026-02",
+   "title": "The EU narrows its corporate due diligence directive",
+   "summary": "The EU's Omnibus I package narrowed the due diligence directive to EU companies with over 5,000 employees and over EUR 1.5 billion in global net turnover, removed an EU-wide civil liability regime, capped penalties at 3% of turnover and moved application to 2029, a law firm's summary records.",
+   "who": "European Union",
+   "places": ["global"],
+   "levers": ["heatrules"],
+   "topics": ["esg"],
+   "where": "European Union, with effects on Asian suppliers",
+   "next": "Effective in 2029: watch how companies in scope cover heat in suppliers' workplaces in Asia.",
+   "relevance": {"basis":"interpreted","note":"Due diligence on adverse impacts can reach heat in suppliers' workplaces; the summary does not name heat."},
+   "read": "/understand/corporate-esg/#rules",
+   "sources": [
+    {"id":"src","type":"secondary","label":"Clifford Chance, Omnibus I: the European Union concludes CSDDD and CSRD reforms","url":"https://www.cliffordchance.com/insights/resources/blogs/business-and-human-rights-insights/2026/02/omnibus-i-the-european-union-concludes-csddd-and-csrd-reforms.html"}
+   ],
+   "deliverables": [
+    {
+     "id": "d-directive",
+     "what": "An amended corporate sustainability due diligence directive",
+     "type": "rule",
+     "milestones": [
+      {"id":"m-adopted","step":"adopted","date":"2026-02","note":"Omnibus I concluded","evidence":[{"source":"src","establishes":"The summary records the amended scope, liability, penalties and timing.","terms":["Omnibus I","5,000 employees","EUR 1.5 billion","civil liability","3%","2029"]}]}
+     ],
+     "unknown": ["How companies in scope will treat heat in their chains: not found in the sources checked"],
+     "next": "Application in 2029."
+    }
+   ],
+   "stage": "adopted",
+   "history": [
+    {"date":"2026-02","stage":"adopted","note":"Omnibus I concluded"}
+   ]
+  },
+  {
+   "group": "year",
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"},
+   "id": "sig-ojk-climate-risk-banking-2026",
+   "kind": "guidance",
+   "date": "2026",
+   "title": "Indonesia's bank climate risk assessment",
+   "summary": "Indonesia's financial services authority runs a Climate Risk and Banking Resilience Assessment (CBRA) of banks' resilience against transition and physical risks.",
+   "who": "Otoritas Jasa Keuangan (OJK)",
+   "places": ["indonesia"],
+   "levers": ["heatcash"],
+   "topics": ["esg"],
+   "where": "Indonesia",
+   "next": "Guidance, not a commitment: watch whether heat appears among the physical risks banks are tested on.",
+   "relevance": {"basis":"interpreted","note":"Physical risks include extreme heat; the checked terms do not name heat."},
+   "read": "/fund/banks-regulators/",
+   "sources": [
+    {"id":"src","type":"original","label":"Otoritas Jasa Keuangan (OJK, Indonesia), Climate Risk and Banking Resilience Assessment (CBRA 2026) & CRMS Banking Guideline 2026","url":"https://ojk.go.id/en/Publikasi/Roadmap-dan-Pedoman/Perbankan/Pages/Climate-Risk-and-Banking-Resilience-Assessment-2026.aspx"}
+   ]
+  },
+  {
+   "group": "year",
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"},
+   "id": "sig-mumbai-climate-budget-2026",
+   "kind": "finding",
+   "date": "2026",
+   "title": "Mumbai's climate budget names urban heat among five key risks",
+   "summary": "Mumbai's climate budget report for 2026-27 identifies an estimated ₹20,730.04 crore as climate-aligned, and names urban heat among five key climate risks. Climate-aligned spending is a tag on the budget, not money for heat alone.",
+   "who": "Brihanmumbai Municipal Corporation",
+   "places": ["india"],
+   "levers": ["heatcash"],
+   "topics": ["labour"],
+   "where": "Mumbai, India",
+   "next": "Whether spending tagged for heat is reported as spent, and on what.",
+   "relevance": {"basis":"explicit"},
+   "read": "/fund/public-finance/",
+   "sources": [
+    {"id":"src","type":"original","label":"Brihanmumbai Municipal Corporation (BMC), Mumbai Climate Budget Report FY 2026-27","url":"https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Environment/Docs/English_CB%20FY%202026-27.pdf"}
+   ]
+  },
+  {
+   "group": "year",
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"},
+   "id": "sig-singapore-bca-efficiency-2026",
+   "kind": "finding",
+   "date": "2026",
+   "title": "Singapore's buildings and the energy efficiency target",
+   "summary": "Singapore's Building and Construction Authority reports that buildings have achieved a 72% improvement in energy efficiency from 2005 levels, and that more than 40 buildings have adopted advanced cooling technologies.",
+   "who": "Building and Construction Authority, Singapore",
+   "places": ["singapore"],
+   "levers": ["efficientac","coolbydesign"],
+   "topics": ["cooling"],
+   "where": "Singapore",
+   "next": "A finding, not a commitment: watch whether efficient cooling reaches homes and workplaces beyond large buildings.",
+   "relevance": {"basis":"interpreted","note":"Cooling is most of a tropical building's energy use; the checked terms do not name heat."},
+   "read": "/understand/cooling-trap/",
+   "sources": [
+    {"id":"src","type":"original","label":"Building and Construction Authority (BCA), Singapore, New BCA Study Confirms 80% Energy Efficiency Target is Within Reach for Built Environment","url":"https://www1.bca.gov.sg/resources/newsroom/new-bca-study-confirms-80--energy-efficiency-target-is-within-reach-for-singapore-s-built-environment-sector/"}
+   ]
+  },
+  {
+   "group": "year",
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"},
+   "id": "sig-uk-climate-security-five-eyes-2026",
+   "kind": "commitment",
+   "date": "2026",
+   "title": "A Five Eyes assessment of cascading climate security risks",
+   "summary": "The terms of reference of the United Kingdom's Special Representative for Climate Security include supporting a Five Eyes joint threat assessment and scenario exercise on climate impacts with cascading security consequences across countries and regions.",
+   "who": "Government of the United Kingdom",
+   "places": ["global"],
+   "levers": ["anticipatory"],
+   "where": "Global",
+   "next": "Whether the assessment is published, and whether it looks at heat and the people who live with it.",
+   "relevance": {"basis":"interpreted","note":"Cascading climate impacts include extreme heat; the checked terms do not name heat."},
+   "read": "/heat-and-security/",
+   "sources": [
+    {"id":"src","type":"original","label":"UK Government, UK Special Representative for Climate Security: Terms of Reference","url":"https://www.gov.uk/government/publications/uk-special-representative-for-climate-security-terms-of-reference/uk-special-representative-for-climate-security-terms-of-reference"}
+   ],
+   "deliverables": [
+    {
+     "id": "d-assessment",
+     "what": "A joint threat assessment and scenario exercise",
+     "type": "platform",
+     "milestones": [
+      {"id":"m-announced","step":"announced","date":"2026","note":"Named in the Special Representative's terms of reference","evidence":[{"source":"src","establishes":"The terms of reference name the assessment and exercise.","terms":["Five Eyes joint threat assessment and scenario exercise","cascading security consequences across multiple countries and regions"]}]}
+     ],
+     "unknown": ["Whether the assessment has been carried out or published: not found in the sources checked"],
+     "next": "The assessment carried out."
+    }
+   ],
+   "stage": "announced",
+   "history": [
+    {"date":"2026","stage":"announced","note":"Named in the Special Representative's terms of reference"}
+   ]
+  },
+  {
+   "group": "year",
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"},
+   "id": "sig-singapore-platform-workers-act-2025",
+   "kind": "guidance",
+   "date": "2025",
+   "title": "Singapore's Platform Workers Act brings work injury compensation to platform workers",
+   "summary": "Singapore's Ministry of Manpower sets out what the Platform Workers Act covers, including work injury compensation for platform workers, many of whom ride and deliver outdoors in the heat.",
+   "who": "Ministry of Manpower, Singapore",
+   "places": ["singapore"],
+   "levers": ["heatrules"],
+   "topics": ["labour"],
+   "where": "Singapore",
+   "next": "Guidance on the Act: watch whether heat-related illness at work is reported and compensated under it.",
+   "relevance": {"basis":"interpreted","note":"Work injury compensation can cover heat-related illness at work; the checked terms do not name heat."},
+   "read": "/act/workplace-heat-law/#beyond",
+   "sources": [
+    {"id":"src","type":"original","label":"Ministry of Manpower, Singapore, Platform Workers Act: what it covers","url":"https://www.mom.gov.sg/employment-practices/platform-workers-act/what-it-covers"}
+   ]
+  },
+  {
+   "group": "year",
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"},
+   "id": "sig-bangladesh-climate-budget-2025",
+   "kind": "finding",
+   "date": "2025",
+   "title": "Bangladesh's climate budget report names heat-related diseases",
+   "summary": "Bangladesh's climate budget report for 2025-26 records BDT 41,208.97 crore designated specifically for climate-related initiatives, and names extreme heat and cold-related diseases among the risks. A climate tag on the budget is not money for heat alone.",
+   "who": "Finance Division, Ministry of Finance, Bangladesh",
+   "places": ["bangladesh"],
+   "levers": ["heatcash"],
+   "where": "Bangladesh",
+   "next": "A finding, not a commitment: watch whether spending on heat is reported as spent, and on what.",
+   "relevance": {"basis":"explicit"},
+   "read": "/fund/public-finance/",
+   "sources": [
+    {"id":"src","type":"original","label":"Finance Division, Ministry of Finance, Bangladesh, Climate Financing for Sustainable Development: Budget Report 2025-26 (8th Edition)","url":"https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/4/c8f5d5d0-3c86-4325-9a90-90821aef088d.pdf"}
+   ]
   }
  ]
 }

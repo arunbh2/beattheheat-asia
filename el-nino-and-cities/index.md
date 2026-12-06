@@ -1,7 +1,7 @@
 ---
 title: "El Niño and India's smaller cities: preparing for summer 2027"
 url: https://beattheheat.asia/el-nino-and-cities/
-updated: 2026-11-30
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -254,6 +254,8 @@ Short, intense rain can flood routes or public sites during an otherwise dry per
 For cooling spaces, [NDMA's guidelines for cooling centres](https://heathealth.info/wp-content/uploads/NDMA-Cooling-centre-guidelines.pdf) cover site selection, retrofitting, and operations and maintenance.
 
 None of these rows needs a new vulnerability assessment before the first meeting. Start with what the municipal body, the clinic and the local organisation already know, and write down what is missing.
+
+Worked through for three cities in Maharashtra's dry interior, each with what its own record shows and the questions to settle before the hot season: [Akola](https://beattheheat.asia/cities/akola/#el-nino), [Nanded](https://beattheheat.asia/cities/nanded/#el-nino), [Jalgaon](https://beattheheat.asia/cities/jalgaon/#el-nino).
 
 - [Before summer: for municipalitiesthe practical action cards for this season
 

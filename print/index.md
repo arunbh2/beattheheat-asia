@@ -59,6 +59,9 @@ Single A4 pages from the map, for meetings, briefings and noticeboards. Each one
 - [Extreme heat in Surabaya](https://beattheheat.asia/print/city-surabaya/)City officials, partners and funders
 - [Extreme heat in Quezon City](https://beattheheat.asia/print/city-quezoncity/)City officials, partners and funders
 - [Extreme heat in Chiang Mai](https://beattheheat.asia/print/city-chiangmai/)City officials, partners and funders
+- [Extreme heat in Akola](https://beattheheat.asia/print/city-akola/)City officials, partners and funders
+- [Extreme heat in Nanded](https://beattheheat.asia/print/city-nanded/)City officials, partners and funders
+- [Extreme heat in Jalgaon](https://beattheheat.asia/print/city-jalgaon/)City officials, partners and funders
 
 ## Cooling options, by place
 

@@ -6283,6 +6283,96 @@
     "/act/workplace-heat-law/"
    ],
    "links": []
+  },
+  {
+   "id": "g-news-reads-1",
+   "kind": "connection",
+   "root": "institutions",
+   "added": "2026-12-06",
+   "pr": 434,
+   "title": "The laws, rules and reports behind the newest pages, on News and Signals",
+   "why": "Readers who follow the news can see the laws, regulations, policies and reports the newest sections read, and follow the commitments among them step by step on Signals.",
+   "places": [
+    "region"
+   ],
+   "people": [],
+   "topics": [],
+   "event": {
+    "what": "A list of the documents behind the newest sections on /news/, and new Signals records on workplace heat rules, corporate reporting, disaster finance and cooling",
+    "date": "2026-12-06"
+   },
+   "review": "A document is listed only once it opened in the source check with its words found; each Signals record stands on terms the check found",
+   "effort": {
+    "asked": "Which laws, rules, policies and reports do the newest sections rest on, and which of them are commitments worth following?",
+    "inbox": "data/inbox/2026-12-esg-workplace/",
+    "open": "Documents that could not be checked automatically are not listed."
+   },
+   "pages": [
+    [
+     "/news/#new-reads",
+     "Behind the newest pages"
+    ],
+    [
+     "/signals/",
+     "Signals"
+    ]
+   ],
+   "action": [
+    "Follow the commitments on Signals",
+    "/signals/"
+   ],
+   "links": []
+  },
+  {
+   "id": "g-maharashtra-cities-1",
+   "kind": "evidence",
+   "root": "evidence",
+   "added": "2026-12-06",
+   "pr": 434,
+   "title": "Akola, Nanded and Jalgaon join the city pages, with El Niño preparation and heat news for every city",
+   "why": "City and district teams in Maharashtra's dry interior can read what the record shows for their city, what El Niño has meant for heat in India and the questions to settle before the hot season; readers in every covered city can see heat and El Niño in their local news, and every city is now in Heat futures and on the wet-bulb wall.",
+   "places": [
+    "india"
+   ],
+   "people": [],
+   "topics": [],
+   "event": {
+    "what": "Three city pages for Akola, Nanded and Jalgaon with an El Niño section each, a heat and El Niño news section on every city page, and every city in Heat futures and on the wet-bulb wall",
+    "date": "2026-12-06"
+   },
+   "review": "Each city line rests on a source the content check opened with its terms found; El Niño lines rest on confirmed claims; headlines are shown as published, never translated, and describe the news sources, not the city",
+   "effort": {
+    "asked": "What does the record show about heat in Akola, Nanded and Jalgaon, and what is worth preparing before an El Niño hot season?",
+    "inbox": "data/inbox/2026-11-city-heat/",
+    "open": "No weather station near the three cities has enough complete years for a station history; the regional background is shown instead."
+   },
+   "pages": [
+    [
+     "/cities/akola/",
+     "Akola"
+    ],
+    [
+     "/cities/nanded/",
+     "Nanded"
+    ],
+    [
+     "/cities/jalgaon/",
+     "Jalgaon"
+    ],
+    [
+     "/heat-futures/",
+     "Heat futures"
+    ],
+    [
+     "/wet-bulb-wall/",
+     "The wet-bulb wall"
+    ]
+   ],
+   "action": [
+    "Read the El Niño section for Akola",
+    "/cities/akola/#el-nino"
+   ],
+   "links": []
   }
  ]
 }

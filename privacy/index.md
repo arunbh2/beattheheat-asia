@@ -1,7 +1,7 @@
 ---
 title: "Privacy and terms"
 url: https://beattheheat.asia/privacy/
-updated: 2026-12-04
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -24,6 +24,8 @@ There are no accounts and no sign-up. What you choose on the site, such as a map
 **Live temperature**: The live temperature strip, the homepage city view, each city page and the wet-bulb wall ask Open-Meteo, and for Singapore data.gov.sg, for the current weather and the next few days’ forecast of a city. Those services see the request, as any website does.
 
 **Fonts**: Fonts load from Google Fonts. Google sees the request for them.
+
+**City headlines**: Each city page asks raw.githubusercontent.com, GitHub's server for the site's own files, for the latest headlines about heat or El Niño that name the city, when you scroll near that section. GitHub sees the request, as any website does. Nothing you type is sent. If it does not reply, the page asks the site itself, and otherwise keeps the copy saved when the page was built.
 
 **Recent research**: Heat in the news asks Europe PMC, an open archive of research papers, for papers on heat in Asia from the last few months. The search is set by the page, so nothing you type is sent. Europe PMC sees the request, as any website does. The answer is kept in your browser for six hours, and if Europe PMC does not reply, the page shows a copy saved on the site.
 

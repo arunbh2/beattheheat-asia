@@ -60,6 +60,18 @@ Actions that break the vicious cycles tied to this city, grouped by how soon the
 
 **Over a decade:** [Cool, affordable housing](https://beattheheat.asia/actions/#coolhousing) (watch for side effects)
 
+## Heat and El Niño in the news: Dhaka
+
+Headlines that name Dhaka and speak of heat or El Niño, in English or the city's own language, as each outlet published them. Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.
+
+Not found yet: no headline in the last two weeks names Dhaka and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
+List last changed 2026-12-06. Checked every six hours. [All heat news](https://beattheheat.asia/news/).
+
+How headlines are found
+
+From Common Shade's heat news feed and the GDELT Project, matched by the city's name, older names and its name in its own script, with headlines framed around politics or conflict left out.
+
 ## Vicious cycles the evidence ties to Dhaka
 
 ### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
@@ -160,6 +172,7 @@ Developments in Bangladesh tracked on Signals, newest first, with the furthest s
 
 - [Bangladesh adopts its Health National Adaptation Plan](https://beattheheat.asia/signals/#sig-bangladesh-hnap-2026) Adopted, original checked · latest development 31 March 2026
 - [Bangladesh's first urban heatwave action plan, for Narayanganj](https://beattheheat.asia/signals/#sig-narayanganj-hap) Adopted, original checked · latest development 22 September 2025
+- [Bangladesh's climate budget report names heat-related diseases](https://beattheheat.asia/signals/#sig-bangladesh-climate-budget-2025) Finding · latest development 2025
 
 [On Signals, with the evidence](https://beattheheat.asia/signals/?place=bangladesh) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
