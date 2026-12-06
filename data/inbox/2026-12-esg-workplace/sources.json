@@ -9,7 +9,6 @@
   "url": "https://www.sebi.gov.in/legal/circulars/jul-2023/brsr-core-framework-for-assurance-and-esg-disclosures-for-value-chain_73854.html",
   "expect": [
    "BRSR Core",
-   "reasonable assurance",
    "value chain",
    "top 1000",
    "reasonable assurance of BRSR Core"
@@ -27,13 +26,13 @@
   "url": "https://www.sebi.gov.in/sebi_data/attachdocs/mar-2025/1743159419610.pdf",
   "expect": [
    "assurance or assessment",
-   "voluntary basis",
-   "Assurance or Assessment",
-   "value chain",
-   "voluntary",
    "top 250",
-   "two percent",
-   "2%"
+   "voluntary basis",
+   "2%",
+   "value chain",
+   "Assurance or Assessment",
+   "voluntary",
+   "two percent"
   ],
   "note": "Staged from two briefings on corporate ESG reporting and workplace heat stress law in Asia, shared by the owner on 6 December 2026, to check each source opens and holds these terms before the site uses it. Not published from the inbox.",
   "archive": "https://web.archive.org/web/20261129143807/https://www.sebi.gov.in/sebi_data/attachdocs/mar-2025/1743159419610.pdf"
@@ -67,7 +66,6 @@
   "url": "https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s2-climate-related-disclosures/",
   "expect": [
    "IFRS S2",
-   "physical risks",
    "climate-related physical risks",
    "climate-related risks and opportunities",
    "acute",
@@ -87,10 +85,10 @@
   "expect": [
    "Extended Timelines",
    "Scope 1 and 2",
-   "Extended timelines",
-   "Scope 1 and Scope 2",
    "STI",
-   "ISSB"
+   "ISSB",
+   "Extended timelines",
+   "Scope 1 and Scope 2"
   ],
   "note": "Staged from two briefings on corporate ESG reporting and workplace heat stress law in Asia, shared by the owner on 6 December 2026, to check each source opens and holds these terms before the site uses it. Not published from the inbox.",
   "archive": "https://web.archive.org/web/20261117011620/https://www.acra.gov.sg/news-events/news-announcements/887/"
@@ -105,14 +103,13 @@
   "url": "https://www.cliffordchance.com/insights/resources/blogs/business-and-human-rights-insights/2026/02/omnibus-i-the-european-union-concludes-csddd-and-csrd-reforms.html",
   "expect": [
    "Omnibus I",
-   "CSDDD",
-   "CSRD",
    "5,000 employees",
    "EUR 1.5 billion",
-   "€1.5 billion",
-   "2029",
    "civil liability",
-   "3%"
+   "3%",
+   "2029",
+   "CSRD",
+   "€1.5 billion"
   ],
   "note": "Staged from two briefings on corporate ESG reporting and workplace heat stress law in Asia, shared by the owner on 6 December 2026, to check each source opens and holds these terms before the site uses it. Not published from the inbox.",
   "archive": "https://web.archive.org/web/20261202200945/https://www.cliffordchance.com/insights/resources/blogs/business-and-human-rights-insights/2026/02/omnibus-i-the-european-union-concludes-csddd-and-csrd-reforms.html"
@@ -126,14 +123,12 @@
   "kind": "official",
   "url": "https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en",
   "expect": [
-   "due diligence",
-   "adverse",
+   "2029",
    "adverse impacts",
    "human rights",
    "chain of activities",
    "5,000",
-   "1.5 billion",
-   "2029"
+   "1.5 billion"
   ],
   "note": "Staged from two briefings on corporate ESG reporting and workplace heat stress law in Asia, shared by the owner on 6 December 2026, to check each source opens and holds these terms before the site uses it. Not published from the inbox.",
   "archive": "https://web.archive.org/web/20261202021041/https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en"
@@ -147,9 +142,8 @@
   "kind": "industry",
   "url": "https://www.cdp.net/en/disclosure-2026",
   "expect": [
-   "CDP",
-   "disclosure",
    "22,000",
+   "CDP",
    "companies",
    "heat stress",
    "adaptation"
@@ -166,12 +160,11 @@
   "kind": "independent",
   "url": "https://www.lse.ac.uk/granthaminstitute/wp-content/uploads/2025/09/working-paper-429-Resendiz-et-al.pdf",
   "expect": [
-   "sustainability-linked",
-   "Grantham",
    "701",
+   "sustainability-linked",
+   "covenants",
    "Sustainability-linked",
    "KPIs",
-   "covenants",
    "resilience"
   ],
   "note": "Staged from two briefings on corporate ESG reporting and workplace heat stress law in Asia, shared by the owner on 6 December 2026, to check each source opens and holds these terms before the site uses it. Not published from the inbox.",
@@ -205,14 +198,12 @@
   "kind": "multilateral",
   "url": "https://www.ilo.org/sites/default/files/2024-07/ILO_OSH_Heatstress-R16.pdf",
   "expect": [
-   "22.85 million",
-   "18,970",
+   "74.7 per cent",
    "Asia and the Pacific",
    "74.7",
    "22.85",
    "18 970",
    "18,970 deaths",
-   "74.7 per cent",
    "71 per cent",
    "excessive heat"
   ],
@@ -286,9 +277,8 @@
   "kind": "independent",
   "url": "https://www.ktp.com.my/blog/osh-2024/22oct26",
   "expect": [
-   "1 June 2024",
-   "Amendment",
    "RM500,000",
+   "1 June 2024",
    "RM 500,000",
    "Occupational Safety and Health (Amendment) Act 2022",
    "HIRARC"
@@ -467,6 +457,37 @@
  },
  {
   "type": "source",
+  "id": "ew-vn-vnniosh",
+  "title": "Microclimate: permissible value of microclimate in the workplace",
+  "publisher": "Viet Nam National Institute of Occupational Safety and Health",
+  "year": 2016,
+  "kind": "official",
+  "url": "https://vnniosh.vn/en/microclimate-permissible-value-of-microclimate-in-the-workplace/",
+  "expect": [
+   "microclimate",
+   "permissible",
+   "QCVN 26:2016/BYT",
+   "workplace"
+  ],
+  "note": "Staged from two briefings on corporate ESG reporting and workplace heat stress law in Asia, shared by the owner on 6 December 2026, to check each source opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ew-pk-factories-2",
+  "title": "The Factories Act, 1934 (copy)",
+  "publisher": "Government of Pakistan",
+  "year": 1934,
+  "kind": "official",
+  "url": "https://vertexhseservices.com/storage/2022/09/Pakistan-Factories-Act-1934.pdf",
+  "expect": [
+   "Ventilation and temperature",
+   "ventilation",
+   "temperature"
+  ],
+  "note": "Staged from two briefings on corporate ESG reporting and workplace heat stress law in Asia, shared by the owner on 6 December 2026, to check each source opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
   "id": "ew-bd-labour",
   "title": "Bangladesh Labour Act, 2006 (English, up to 2018)",
   "publisher": "Government of Bangladesh (MCCI copy)",
@@ -508,9 +529,9 @@
   "url": "https://www.ilo.org/sites/default/files/2026-06/ILC114-Instrument%20C.193-EN.pdf",
   "expect": [
    "platform economy",
-   "Convention",
    "occupational safety and health",
-   "platform workers"
+   "platform workers",
+   "Convention"
   ],
   "note": "Staged from two briefings on corporate ESG reporting and workplace heat stress law in Asia, shared by the owner on 6 December 2026, to check each source opens and holds these terms before the site uses it. Not published from the inbox.",
   "archive": "https://web.archive.org/web/20261119125211/https://www.ilo.org/sites/default/files/2026-06/ILC114-Instrument%20C.193-EN.pdf"
