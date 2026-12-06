@@ -9,9 +9,9 @@
   "coverage_note": "Counts what volunteers and local mappers have tagged within 5 km of each city's centre, not what exists: tagging depends on who has mapped a place, so a low count describes the map, not the city. There is no agreed tag for cooling centres, so none are counted, and a tag says nothing about whether a place is open, free, working or reachable. Each city appears on its own page only, never side by side.",
   "status": "ok",
   "stale": false,
-  "fetched_at": "2026-12-06T13:17:47Z",
-  "checked_at": "2026-12-06T13:17:47Z",
-  "record_count": 2
+  "fetched_at": "2026-12-06T13:24:22Z",
+  "checked_at": "2026-12-06T13:24:22Z",
+  "record_count": 11
  },
  "kinds": [
   {
@@ -42,6 +42,22 @@
  ],
  "data": [
   {
+   "city": "manila",
+   "name": "Manila",
+   "country": "Philippines",
+   "lat": 14.6,
+   "lon": 120.98,
+   "radius_km": 5,
+   "map_as_of": "2026-12-06",
+   "counts": {
+    "drinking_water": 16,
+    "toilets": 123,
+    "shelter": 55,
+    "park": 116,
+    "health": 152
+   }
+  },
+  {
    "city": "jakarta",
    "name": "Jakarta",
    "country": "Indonesia",
@@ -58,6 +74,86 @@
    }
   },
   {
+   "city": "delhi",
+   "name": "Delhi",
+   "country": "India",
+   "lat": 28.61,
+   "lon": 77.21,
+   "radius_km": 5,
+   "map_as_of": "2026-12-06",
+   "counts": {
+    "drinking_water": 51,
+    "toilets": 351,
+    "shelter": 72,
+    "park": 389,
+    "health": 111
+   }
+  },
+  {
+   "city": "mumbai",
+   "name": "Mumbai",
+   "country": "India",
+   "lat": 19.08,
+   "lon": 72.88,
+   "radius_km": 5,
+   "map_as_of": "2026-12-06",
+   "counts": {
+    "drinking_water": 11,
+    "toilets": 56,
+    "shelter": 7,
+    "park": 201,
+    "health": 371
+   }
+  },
+  {
+   "city": "ahmedabad",
+   "name": "Ahmedabad",
+   "country": "India",
+   "lat": 23.02,
+   "lon": 72.57,
+   "radius_km": 5,
+   "map_as_of": "2026-12-06",
+   "counts": {
+    "drinking_water": 1,
+    "toilets": 29,
+    "shelter": 1,
+    "park": 80,
+    "health": 451
+   }
+  },
+  {
+   "city": "colombo",
+   "name": "Colombo",
+   "country": "Sri Lanka",
+   "lat": 6.93,
+   "lon": 79.86,
+   "radius_km": 5,
+   "map_as_of": "2026-12-06",
+   "counts": {
+    "drinking_water": 7,
+    "toilets": 27,
+    "shelter": 15,
+    "park": 36,
+    "health": 61
+   }
+  },
+  {
+   "city": "chennai",
+   "name": "Chennai",
+   "country": "India",
+   "lat": 13.08,
+   "lon": 80.27,
+   "radius_km": 5,
+   "map_as_of": "2026-12-06",
+   "counts": {
+    "drinking_water": 15,
+    "toilets": 50,
+    "shelter": 57,
+    "park": 111,
+    "health": 332
+   }
+  },
+  {
    "city": "hyderabad",
    "name": "Hyderabad",
    "country": "India",
@@ -71,6 +167,54 @@
     "shelter": 0,
     "park": 306,
     "health": 356
+   }
+  },
+  {
+   "city": "bengaluru",
+   "name": "Bengaluru",
+   "country": "India",
+   "lat": 12.97,
+   "lon": 77.59,
+   "radius_km": 5,
+   "map_as_of": "2026-12-06",
+   "counts": {
+    "drinking_water": 55,
+    "toilets": 214,
+    "shelter": 65,
+    "park": 256,
+    "health": 529
+   }
+  },
+  {
+   "city": "hochiminh",
+   "name": "Ho Chi Minh City",
+   "country": "Vietnam",
+   "lat": 10.82,
+   "lon": 106.63,
+   "radius_km": 5,
+   "map_as_of": "2026-12-06",
+   "counts": {
+    "drinking_water": 4,
+    "toilets": 18,
+    "shelter": 46,
+    "park": 132,
+    "health": 30
+   }
+  },
+  {
+   "city": "chattogram",
+   "name": "Chattogram",
+   "country": "Bangladesh",
+   "lat": 22.36,
+   "lon": 91.78,
+   "radius_km": 5,
+   "map_as_of": "2026-12-06",
+   "counts": {
+    "drinking_water": 2,
+    "toilets": 11,
+    "shelter": 9,
+    "park": 26,
+    "health": 66
    }
   }
  ]
