@@ -150,6 +150,34 @@
    "why_no_basis": "No nearby station passed the completeness rules, so only the grid record is shown."
   },
   {
+   "id": "akola",
+   "name": "Akola",
+   "country": "India",
+   "lat": 20.7,
+   "lon": 77,
+   "grid": {
+    "source": "Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)",
+    "licence": "CC BY 4.0",
+    "model": "era5_land",
+    "lat": 20.7,
+    "lon": 77,
+    "levels": {
+     "years": 30,
+     "in2": 43.4,
+     "in5": 44.2,
+     "in10": 44.7,
+     "recent": {
+      "valid": 5,
+      "passed": 0,
+      "years": []
+     }
+    }
+   },
+   "station": null,
+   "basis": null,
+   "why_no_basis": "No nearby station passed the completeness rules, so only the grid record is shown."
+  },
+  {
    "id": "bengaluru",
    "name": "Bengaluru",
    "country": "India",
@@ -394,6 +422,36 @@
    "why_no_basis": "The station's daytime record shows a step change around 2006, so its hottest days are not compared with the grid or used for levels."
   },
   {
+   "id": "jalgaon",
+   "name": "Jalgaon",
+   "country": "India",
+   "lat": 21,
+   "lon": 75.56,
+   "grid": {
+    "source": "Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)",
+    "licence": "CC BY 4.0",
+    "model": "era5_land",
+    "lat": 21,
+    "lon": 75.6,
+    "levels": {
+     "years": 30,
+     "in2": 43.3,
+     "in5": 44.1,
+     "in10": 45,
+     "recent": {
+      "valid": 5,
+      "passed": 1,
+      "years": [
+       2022
+      ]
+     }
+    }
+   },
+   "station": null,
+   "basis": null,
+   "why_no_basis": "No nearby station passed the completeness rules, so only the grid record is shown."
+  },
+  {
    "id": "kolkata",
    "name": "Kolkata",
    "country": "India",
@@ -517,6 +575,34 @@
     }
    },
    "why_no_basis": ""
+  },
+  {
+   "id": "nanded",
+   "name": "Nanded",
+   "country": "India",
+   "lat": 19.15,
+   "lon": 77.31,
+   "grid": {
+    "source": "Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)",
+    "licence": "CC BY 4.0",
+    "model": "era5_land",
+    "lat": 19.2,
+    "lon": 77.3,
+    "levels": {
+     "years": 30,
+     "in2": 43.3,
+     "in5": 43.9,
+     "in10": 44.3,
+     "recent": {
+      "valid": 5,
+      "passed": 0,
+      "years": []
+     }
+    }
+   },
+   "station": null,
+   "basis": null,
+   "why_no_basis": "No nearby station passed the completeness rules, so only the grid record is shown."
   },
   {
    "id": "jakarta",

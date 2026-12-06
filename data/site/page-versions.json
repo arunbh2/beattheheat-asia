@@ -13604,7 +13604,7 @@
   "changed": "2026-12-06"
  },
  "/actions/": {
-  "hash": "84f2aba4da568aba",
+  "hash": "05e5b7486e6a3116",
   "changed": "2026-12-06"
  },
  "/approach/": {
@@ -13656,7 +13656,7 @@
   "changed": "2026-11-28"
  },
  "/cities/akola/": {
-  "hash": "39d09169f897dc5b",
+  "hash": "177d18b55ba829e3",
   "changed": "2026-12-06"
  },
  "/cities/bangkok/": {
@@ -13736,7 +13736,7 @@
   "changed": "2026-12-06"
  },
  "/cities/jalgaon/": {
-  "hash": "80c105e2bfb77756",
+  "hash": "b0a9daa23ba01909",
   "changed": "2026-12-06"
  },
  "/cities/kathmandu/": {
@@ -13768,7 +13768,7 @@
   "changed": "2026-11-28"
  },
  "/cities/nanded/": {
-  "hash": "45f88892947129b2",
+  "hash": "05f6ee64e43d3c42",
   "changed": "2026-12-06"
  },
  "/cities/phnompenh/": {
@@ -13908,7 +13908,7 @@
   "changed": "2026-12-06"
  },
  "/heat-assembly/": {
-  "hash": "4f2247864f08bb20",
+  "hash": "f02b54e669a7c266",
   "changed": "2026-12-06"
  },
  "/heat-economic-risk/": {
@@ -14740,7 +14740,7 @@
   "changed": "2026-12-05"
  },
  "/heat-network/": {
-  "hash": "8dd779dbaeac1d9e",
+  "hash": "e9e0b9676e19602b",
   "changed": "2026-12-06"
  },
  "/heat-risk-assessment/": {
@@ -14924,7 +14924,7 @@
   "changed": "2026-11-26"
  },
  "/live-through-a-heatwave/": {
-  "hash": "5d64b98f4b05c488",
+  "hash": "d916f999b0288138",
   "changed": "2026-12-06"
  },
  "/living-knowledge/": {
@@ -15584,8 +15584,8 @@
   "changed": "2026-12-05"
  },
  "/paying-when-heat-strikes/insurance/city-records/": {
-  "hash": "c5d46e971ee4d3c9",
-  "changed": "2026-10-01"
+  "hash": "01f0dd1416d3b4c8",
+  "changed": "2026-12-06"
  },
  "/paying-when-heat-strikes/insurance/evidence/": {
   "hash": "45969639699cedc3",
@@ -15848,7 +15848,7 @@
   "changed": "2026-11-19"
  },
  "/signals/": {
-  "hash": "0e37e10a1ec0f188",
+  "hash": "bdc72a78a352ed00",
   "changed": "2026-12-06"
  },
  "/signals/all/": {
