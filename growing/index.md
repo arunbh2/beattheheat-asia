@@ -5,7 +5,7 @@ updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 134 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 135 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-134 changes recorded since 23 October 2026: 6 corrections or revised interpretations, 13 connections documented and 19 questions opened. Beneath them, 1,128 works the commons draws on carry a publication date, and 808 are still being dated.
+135 changes recorded since 23 October 2026: 7 corrections or revised interpretations, 13 connections documented and 19 questions opened. Beneath them, 1,128 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -45,6 +45,34 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [Read the page](https://beattheheat.asia/heat-and-security/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=How%20defence%20and%20intelligence%20documents%20read%20extreme%20heat%2C%20and%20what%20they%20do%20not%20yet%20see&ref=g-heat-security-1#way-share)
+
+Interpretation revised · Institutions and plans
+
+### Three lenses on money: how treasuries, supervisors and investors read extreme heat
+
+Added 6 December 2026 · Public finance, banking and investment documents read and checked 6 December 2026
+
+Why it matters our readingFinance officials, supervisors, lenders and funders can see how public budgets, banking rules and private capital describe heat in their own checked words, beside a labelled reading of what those models do not yet see about informal workers, small towns and households.
+
+- South and Southeast Asia
+
+ReviewEach document on the owner's two lists was staged and checked; a line or table row shows only when every term it rests on was found, and draft figures that did not match their sources were left out. 65 checked · 46 confirmed · 19 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** How do finance ministries, central banks and regulators, and private investors see extreme heat, and what do their models miss about ordinary people?
+- **The search.** 65 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 46 confirmed, and 19 could not be (7 blocked automated reading, 4 did not respond, 8 did not show the expected text).
+
+- **What is still open.** Some documents could not be confirmed automatically, and no line rests on them.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-fund-lenses//link-check.json)
+
+[Read the lenses](https://beattheheat.asia/understand/#lenses)
+[Public finance and extreme heat: what budgets show, and what they do not yet see](https://beattheheat.asia/fund/public-finance/)[Banks, microfinance and regulators: how financial supervision sees extreme heat](https://beattheheat.asia/fund/banks-regulators/)[Private capital and extreme heat: what investors price, and what they cannot yet see](https://beattheheat.asia/fund/private-capital/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Three%20lenses%20on%20money%3A%20how%20treasuries%2C%20supervisors%20and%20investors%20read%20extreme%20heat&ref=g-fund-lenses-1#way-share)
 
 Connection documented · Institutions and plans
 
@@ -4208,6 +4236,7 @@ Not yet dated: 808 works whose records carry no date, and 25 known only to have 
 Corrections and changed readings are part of how the commons learns. Each one says what changed and why.
 
 - [How defence and intelligence documents read extreme heat, and what they do not yet see](#g-heat-security-1) Interpretation revised · 6 December 2026
+- [Three lenses on money: how treasuries, supervisors and investors read extreme heat](#g-fund-lenses-1) Interpretation revised · 6 December 2026
 - [Correction: what cooling centres and fans can and cannot do](#g-correction-cooling) Correction published · 7 November 2026
 - [Watch for: documented side effects of actions that otherwise help](#g-watch-outs) Interpretation revised · 7 November 2026
 - [A rule on paper is no longer read as a result](#g-official-not-effect) Correction published · 7 November 2026
