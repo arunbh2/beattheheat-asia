@@ -1,7 +1,7 @@
 ---
 title: "Heat as an economic risk, read for action"
 url: https://beattheheat.asia/heat-economic-risk/
-updated: 2026-12-05
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -19,7 +19,7 @@ Six documents from insurance, development finance, economics and consulting read
 - [Extreme heat is the next big economic risk for Asia and the Pacific. Resilience is key](https://www.weforum.org/stories/climate-action-and-waste-reduction/extreme-heat-economic-risk-asia-pacific) World Economic Forum story, written with the Asian Development Bank, June 2026
 - [Will India get too hot to work?](https://www.mckinsey.com/~/media/mckinsey/business%20functions/sustainability/our%20insights/will%20india%20get%20too%20hot%20to%20work/will-india-get%20too-hot-to-work-vf.pdf) McKinsey Global Institute, 2020
 - [The Growth Effects of Natural Disasters: Evidence From A Novel Global Dataset Over 1970-2023](https://www.imf.org/en/publications/wp/issues/2026/06/05/the-growth-effects-of-natural-disasters-evidence-from-a-novel-global-dataset-over-1970-2023-576571) IMF Working Paper 2026/106, June 2026 (the authors' views, not necessarily the IMF's)
-- [Rising Temperature, Nuanced Effects: Evidence from Seasonal and Sectoral Data](https://imf.org/-/media/Files/Publications/WP/2024/English/wpiea2024202-print-pdf.ashx) IMF Working Paper 2024/202, September 2024 (the authors' views, not necessarily the IMF's)
+- [Rising Temperature, Nuanced Effects: Evidence from Seasonal and Sectoral Data](https://www.imf.org/-/media/files/publications/wp/2024/english/wpiea2024202-print-pdf.pdf) IMF Working Paper 2024/202, September 2024 (the authors' views, not necessarily the IMF's)
 - [Addressing India's climate adaptation gap](https://www.mckinsey.com/mgi/media-center/addressing-indias-climate-adaptation-gap) McKinsey Global Institute, February 2026 (first published in Mint), drawing on its December 2025 report Advancing adaptation
 
 ## The world, as the insurance report finds
@@ -34,6 +34,7 @@ From two IMF working papers, which describe research in progress in their author
 - Across 196 countries from 1970 to 2023, storms, floods, droughts and heatwaves each reduce GDP growth in the year they strike, by roughly 0.1 to 0.2 percentage points on average, with the largest effects in emerging markets and developing economies, an IMF working paper finds.
 - Severe events cost far more: a once-in-100-year heatwave is associated with growth about 0.5 percentage points lower, and the loss is often not made up quickly.
 - A second IMF working paper reads temperature by season: in emerging markets and developing economies, hotter springs and summers slow growth in manufacturing and, above all, agriculture.
+- A spring 1°C hotter lowers year-on-year agricultural growth by about 0.8 percentage points in the same season, and the harm of a hot spring is larger and lasts longer than the benefit of a warmer winter.
 
 ## Asia and the Pacific
 

@@ -28,7 +28,9 @@ const COOL = { slug: "cooling-investment-india", title: "Cooling India, read for
 // sources a line may rest on: the first that holds every term decides
 const S = { lan: ["hr-lancet-full", "hr-lancet"], abs: ["hr-lancet", "hr-lancet-full"], cool: ["hr-cooling", "hr-cooling-okr"], pr: ["hr-cooling-pr"], gf: ["hr-gfdrr"],
   ins: ["hr2-wef-ins"], story: ["hr2-wef-story"], m26: ["hr2-mck-2026"], m20: ["hr2-mck-2020"],
-  imf26: ["hr2-imf-2026", "hr2-imf-2026-page", "hr2-imf-2026-doi", "hr2-imf-2026-repec"], imf26f: ["hr2-imf-2026"], imf24: ["hr2-imf-2024", "hr2-imf-2024-repec"] };
+  imf26: ["hr2-imf-2026", "nx-imf-2026", "hr2-imf-2026-page", "hr2-imf-2026-doi", "hr2-imf-2026-repec"], imf26f: ["hr2-imf-2026", "nx-imf-2026"], imf24: ["hr2-imf-2024", "nx-imf-2024", "hr2-imf-2024-repec"] };
+// nx-: the IMF moved both papers' full texts; the same terms are staged at their current addresses
+// (research/2026-12/new-pages-100x/stage-reports.js), so a line held until the full text opened can rest on either copy
 const C = (text, terms, src) => ({ text, terms, src });
 const via = c => c.src.find(id => G.found(id, c.terms)) || "";
 const ok = c => !!via(c);
@@ -152,7 +154,7 @@ const DOCS = { ins: { id: "hr2-wef-ins", name: "Insuring Against Extreme Heat: N
   story: { id: "hr2-wef-story", name: "Extreme heat is the next big economic risk for Asia and the Pacific. Resilience is key", by: "World Economic Forum story, written with the Asian Development Bank, June 2026" },
   m20: { id: "hr2-mck-2020", name: "Will India get too hot to work?", by: "McKinsey Global Institute, 2020" },
   imf26: { id: "hr2-imf-2026-page", name: "The Growth Effects of Natural Disasters: Evidence From A Novel Global Dataset Over 1970-2023", by: "IMF Working Paper 2026/106, June 2026 (the authors' views, not necessarily the IMF's)" },
-  imf24: { id: "hr2-imf-2024", name: "Rising Temperature, Nuanced Effects: Evidence from Seasonal and Sectoral Data", by: "IMF Working Paper 2024/202, September 2024 (the authors' views, not necessarily the IMF's)" },
+  imf24: { id: "hr2-imf-2024", now: "nx-imf-2024", name: "Rising Temperature, Nuanced Effects: Evidence from Seasonal and Sectoral Data", by: "IMF Working Paper 2024/202, September 2024 (the authors' views, not necessarily the IMF's)" },
   m26: { id: "hr2-mck-2026", name: "Addressing India's climate adaptation gap", by: "McKinsey Global Institute, February 2026 (first published in Mint), drawing on its December 2025 report Advancing adaptation", also: "hr2-mgi-adapt" } };
 const ECON_WORLD = [
   C("An estimated 489,000 people die from extreme heat each year, the report says, and heat is projected to cause $2.4 trillion in productivity losses a year by 2030.", ["489,000", "$2.4 trillion in productivity losses annually by 2030"], S.ins),

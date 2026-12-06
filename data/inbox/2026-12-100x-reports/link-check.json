@@ -1,0 +1,25 @@
+{
+ "_terms": {
+  "https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026106-source-pdf.pdf": {
+   "storms, floods, droughts, and heatwaves significantly reduce growth on impact": false,
+   "storms or heatwaves reducing growth by ~0.5pp": false,
+   "contemporaneous growth impact of storms and heatwaves has attenuated": false,
+   "would lower growth by ~1.14pp": false,
+   "advanced economies seem less harmed": false,
+   "About 68% of years see at least one heatwave": false,
+   "increased air-conditioning penetration": false,
+   "may not trigger formal emergency declarations": false,
+   "196 countries over the period 1970": false
+  },
+  "https://www.imf.org/-/media/files/publications/wp/2024/english/wpiea2024202-print-pdf.pdf": {
+   "by about 0.8 percentage points": true,
+   "hotter spring and summer temperatures reduce growth in real value-added of manufacturing": true,
+   "most significantly, of agriculture": true,
+   "larger and more persistent than the positive effect of a warmer winter": true,
+   "seasonal temperature is a better approximation of weather than annual temperature": true,
+   "which could affect labor productivity": true
+  }
+ },
+ "https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026106-source-pdf.pdf": "BLOCKED",
+ "https://www.imf.org/-/media/files/publications/wp/2024/english/wpiea2024202-print-pdf.pdf": "BLOCKED"
+}
