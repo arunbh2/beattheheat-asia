@@ -1,0 +1,356 @@
+{
+ "about": "Inventory for Phase 1 of briefs/new-pages-100x-prompt.md, written by research/2026-12/new-pages-100x/baseline.js. Counted, never typed. Kinds of document are an editorial reading of what each address holds.",
+ "written": "2026-12-06",
+ "pages": [
+  {
+   "slug": "understand/corporate-esg",
+   "title": "Corporate ESG and supply chains: who counts heat?",
+   "lines": 20,
+   "first_published": {
+    "shown": 18,
+    "held": 0,
+    "rests_on": {
+     "primary": 12,
+     "page": 5,
+     "summary": 1
+    }
+   },
+   "after_phase_1": {
+    "shown": 18,
+    "held": 2,
+    "rests_on": {
+     "primary": 12,
+     "page": 5,
+     "summary": 1
+    },
+    "held_lines": [
+     {
+      "source": "nx-eu-2026-470",
+      "terms": [
+       "of 24 February 2026",
+       "5 000 employees",
+       "1 500 000 000",
+       "Union-wide liability regime",
+       "effective access to justice",
+       "3 % of the net worldwide turnover",
+       "transition plan for climate change",
+       "26 July 2029"
+      ]
+     },
+     {
+      "source": "nx-nyu-report",
+      "terms": [
+       "India Field Research Trip 2025",
+       "Require temperature and humidity monitoring",
+       "purchasing practices that intensify heat exposure",
+       "sharing the costs of adaptation with suppliers"
+      ]
+     }
+    ]
+   },
+   "sources": {
+    "primary": [
+     "ew-acra-2025",
+     "ew-aiib-ar",
+     "ew-ilo-2024",
+     "ew-lse-wp429",
+     "ew-sebi-2023",
+     "ew-sebi-2025",
+     "ew-sebi-brsr-format",
+     "fin-2026-ilo-sewa-resilience",
+     "nx-eu-2026-470",
+     "nx-eu-2026-470-oj",
+     "nx-nyu-report",
+     "pub-2026-wb-livable-future",
+     "src-fh-heat-is-on"
+    ],
+    "page": [
+     "ew-accord-pilot",
+     "ew-cdp-2026",
+     "ew-eu-csddd",
+     "ew-ifrs-s2",
+     "ew-nyu-too-hot"
+    ],
+    "summary": [
+     "ew-eu-omnibus"
+    ]
+   },
+   "open_leads": []
+  },
+  {
+   "slug": "act/workplace-heat-law",
+   "title": "Workplace heat law in Asia: a practical guide",
+   "lines": 34,
+   "first_published": {
+    "shown": 21,
+    "held": 4,
+    "rests_on": {
+     "primary": 10,
+     "summary": 8,
+     "copy": 3
+    }
+   },
+   "after_phase_1": {
+    "shown": 21,
+    "held": 13,
+    "rests_on": {
+     "primary": 10,
+     "summary": 8,
+     "copy": 3
+    },
+    "held_lines": [
+     {
+      "source": "nx-my-a1648",
+      "terms": [
+       "fifty thousand",
+       "five hundred thousand",
+       "Duty to conduct and implement risk assessment"
+      ]
+     },
+     {
+      "source": "nx-my-pub128",
+      "terms": [
+       "appoints 1 June 2024 as the date on which the Act comes into operation",
+       "Act A1648"
+      ]
+     },
+     {
+      "source": "ew-ph-la20",
+      "terms": [
+       "Labor Advisory No. 20",
+       "Heat Stress"
+      ]
+     },
+     {
+      "source": "ew-ph-la19",
+      "terms": [
+       "Employees' Compensation",
+       "Heat-Related Illnesses"
+      ]
+     },
+     {
+      "source": "ew-vn-qcvn",
+      "terms": [
+       "QCVN 26:2016/BYT",
+       "microclimate"
+      ]
+     },
+     {
+      "source": "nx-th-measure",
+      "terms": [
+       "heat, noise and lighting measurement",
+       "31 January 2022"
+      ]
+     },
+     {
+      "source": "nx-th-2559",
+      "terms": [
+       "B.E.2559 (2016)",
+       "appropriate working environment related to heat, noise and lighting",
+       "not to exceed standard"
+      ]
+     },
+     {
+      "source": "nx-kh-bw-guide",
+      "terms": [
+       "temperature in the workplace is reasonable",
+       "thermometers in the workplace",
+       "PRAKAS 125/01"
+      ]
+     },
+     {
+      "source": "nx-mm-osh",
+      "terms": [
+       "Occupational Safety and Health Law",
+       "illumination, temperature"
+      ]
+     },
+     {
+      "source": "ew-in-taxmann",
+      "terms": [
+       "21 November 2025",
+       "Occupational Safety, Health and Working Conditions Code"
+      ]
+     },
+     {
+      "source": "nx-np-labour",
+      "terms": [
+       "formulate and implement a policy on safety and health",
+       "To make safe environment for work by making appropriate safety and health arrangements"
+      ]
+     },
+     {
+      "source": "nx-lk-factories",
+      "terms": [
+       "securing and maintaining a reasonable temperature in each workroom",
+       "prescribe a standard of reasonable temperature",
+       "direct that thermometers shall be provided"
+      ]
+     },
+     {
+      "source": "nx-ilo-gig-872",
+      "terms": [
+       "Part IX OCCUPATIONAL SAFETY AND HEALTH",
+       "shall supervise the compliance of obligations by contracting entities and gig workers",
+       "In force"
+      ]
+     }
+    ]
+   },
+   "sources": {
+    "primary": [
+     "ew-id-permenaker",
+     "ew-ilo-c193",
+     "ew-my-dosh-2016",
+     "ew-ph-la19",
+     "ew-ph-la20",
+     "ew-sg-pwa",
+     "ew-vn-vnniosh",
+     "hi-a-cgap-sewa",
+     "hx-a-sg-mom-rest",
+     "nx-in-osh-noti",
+     "nx-in-pib",
+     "nx-in-pib-copy",
+     "nx-lk-factories",
+     "nx-my-pub128",
+     "sp-singapore-s19",
+     "src-he-who-work",
+     "src-sg-mom-page"
+    ],
+    "summary": [
+     "csd9-ph-dole-comp",
+     "csd9-un-whowmo-2025",
+     "ew-in-odisha",
+     "ew-in-taxmann",
+     "ew-my-isis-gig",
+     "ew-my-ktp",
+     "ew-my-rajah",
+     "ew-th-enviliance",
+     "nx-th-2559",
+     "nx-th-measure",
+     "phla-newswatch"
+    ],
+    "copy": [
+     "ew-bd-labour",
+     "ew-iso-7243",
+     "ew-pk-factories",
+     "ew-pk-factories-2",
+     "ew-vn-qcvn",
+     "nx-ilo-gig-872",
+     "nx-mm-osh",
+     "nx-my-a1648",
+     "nx-np-labour"
+    ],
+    "guide": [
+     "nx-kh-bw-guide"
+    ]
+   },
+   "countries": [
+    {
+     "country": "Bangladesh",
+     "first_published": true,
+     "after_phase_1": true
+    },
+    {
+     "country": "Bhutan",
+     "first_published": false,
+     "after_phase_1": false
+    },
+    {
+     "country": "Brunei",
+     "first_published": false,
+     "after_phase_1": false
+    },
+    {
+     "country": "Cambodia",
+     "first_published": false,
+     "after_phase_1": false
+    },
+    {
+     "country": "India",
+     "first_published": false,
+     "after_phase_1": false
+    },
+    {
+     "country": "Indonesia",
+     "first_published": true,
+     "after_phase_1": true
+    },
+    {
+     "country": "Laos",
+     "first_published": false,
+     "after_phase_1": false
+    },
+    {
+     "country": "Malaysia",
+     "first_published": true,
+     "after_phase_1": true
+    },
+    {
+     "country": "Maldives",
+     "first_published": false,
+     "after_phase_1": false
+    },
+    {
+     "country": "Myanmar",
+     "first_published": false,
+     "after_phase_1": false
+    },
+    {
+     "country": "Nepal",
+     "first_published": false,
+     "after_phase_1": false
+    },
+    {
+     "country": "Pakistan",
+     "first_published": true,
+     "after_phase_1": true
+    },
+    {
+     "country": "Philippines",
+     "first_published": true,
+     "after_phase_1": true
+    },
+    {
+     "country": "Singapore",
+     "first_published": true,
+     "after_phase_1": true
+    },
+    {
+     "country": "Sri Lanka",
+     "first_published": false,
+     "after_phase_1": false
+    },
+    {
+     "country": "Thailand",
+     "first_published": true,
+     "after_phase_1": true
+    },
+    {
+     "country": "Timor-Leste",
+     "first_published": false,
+     "after_phase_1": false
+    },
+    {
+     "country": "Viet Nam",
+     "first_published": true,
+     "after_phase_1": true
+    }
+   ],
+   "open_leads": [
+    {
+     "id": "ew-my-isis-gig",
+     "kind": "Law, regulation or standard",
+     "who": "Institute of Strategic and International Studies (ISIS) Malaysia, 2026",
+     "title": "Malaysia's Gig Workers Act"
+    },
+    {
+     "id": "src-he-who-work",
+     "kind": "Policy, plan or guidance",
+     "who": "World Health Organization, 2025",
+     "title": "Workplace heat stress (questions and answers)"
+    }
+   ]
+  }
+ ]
+}

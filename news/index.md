@@ -30,7 +30,7 @@ How the region’s media covers heat, and what it leaves less visible: [How heat
 
 ## Behind the newest pages: reports, laws, policies and briefings
 
-The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 6 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 108 documents in all.
+The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 6 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 107 documents in all.
 
 **Understand** 48 documents
 
@@ -85,7 +85,7 @@ Read on: [Disability and extreme heat](https://beattheheat.asia/heat-and-disabil
 - [The Heat is On: how heat stress impacts the apparel industry, jobs, and worker health](https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf) Report or briefing · Cornell Global Labor Institute and IFC, with ILO Better Work · 2025
 - [Voltas Limited Annual Report 2024-2025](https://www.voltas.in/file-uploads/financial-snapshot/Annual-reports/VoltasAnnualReport2024-2025.pdf) Report or briefing · Voltas Limited · 2025
 
-**Act** 15 documents
+**Act** 14 documents
 
 Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asia/act/workplace-heat-law/) · [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/) · [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/) · [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
 
@@ -98,7 +98,6 @@ Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asi
 - [Malaysia's Gig Workers Act](https://www.isis.org.my/wp-content/uploads/2026/07/Gig-Workers-Bill-Malaysia_090726_online.pdf) Law, regulation or standard · Institute of Strategic and International Studies (ISIS) Malaysia · 2026
 - [Occupational Safety and Health in Malaysia: what every SME needs to know](https://www.ktp.com.my/blog/osh-2024/22oct26) Report or briefing · KTP Consulting · 2026
 - [Odisha heatwave: state government bars outdoor labour work from 11 am to 3 pm](https://www.newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm) News or commentary · The New Indian Express · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-odisha-midday-outdoor-work-2026)
-- [Thailand amends requirements on heat, noise and lighting](https://enviliance.com/regions/southeast-asia/th/report_5312) Report or briefing · Enviliance ASIA · 2026
 - [Too Hot to Handle? Legal Realities of Workplace Heat Stress](https://www.rajahtannasia.com/viewpoints/too-hot-to-handle-legal-realities-of-workplace-heat-stress/) Report or briefing · Rajah & Tann Asia · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-my-heat-stress-employer-liability-2026)
 - [Urban Heat: Assessing Risks and Identifying Interventions (Technical Note)](https://documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf) Report or briefing · World Bank (City Climate Finance Gap Fund) · 2026
 - [Climate change and workplace heat stress (WHO and WMO, reported by UN News)](https://news.un.org/en/story/2025/08/1165704) News or commentary · UN News · 2025

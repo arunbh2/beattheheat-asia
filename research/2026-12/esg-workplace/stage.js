@@ -85,7 +85,8 @@ const PROBE = {
 
 const need = T.termsBySource(), prevF = path.join(OUT, "sources.json");
 const prev = fs.existsSync(prevF) ? new Map(JSON.parse(fs.readFileSync(prevF, "utf8")).map(s => [s.id, s])) : new Map();
-const missing = Object.keys(need).filter(s => !SRC[s] && !Object.values(T.ALIAS).includes(s));
+// nx- sources are staged by research/2026-12/new-pages-100x/stage-esg-workplace.js (the primary texts, batch 2026-12-100x-esg-workplace)
+const missing = Object.keys(need).filter(s => !SRC[s] && !Object.values(T.ALIAS).includes(s) && !s.startsWith("nx-"));
 if (missing.length) throw new Error(`lines cite sources not staged here and not aliased: ${missing.join(", ")}`);
 const out = Object.entries(SRC).map(([id, [title, publisher, year, kind, url]]) => {
   const expect = [...new Set([...(need[id] || []), ...(PROBE[id] || [])])];

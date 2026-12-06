@@ -16,6 +16,8 @@ function documents(list) {
   return ids.map(sid => { const g = G.get(sid) || {}; const lines = list.filter(c => c.src.includes(sid));
     const status = lines.some(c => G.found(sid, c.terms)) ? "checked" : "not confirmed";
     return { sid, title: g.title || sid, publisher: g.publisher || "", year: g.year || "", url: g.url || "", status }; })
+    // one entry per address: a page staged twice (once for the first lines, once for the primary-text pass) is one document
+    .filter((d, i, all) => { const twin = all.find(x => x.url && x.url === d.url); return twin === d ? true : (twin.status = twin.status === "checked" || d.status === "checked" ? "checked" : twin.status, false); })
     .sort((a, b) => String(a.year).localeCompare(String(b.year)) || a.publisher.localeCompare(b.publisher));
 }
 const PRACTICAL = esc => `<p class="pa-start__alt">At work: what employers are required to do in heat, country by country, in <a href="/${T.LAW.slug}/">${esc(T.LAW.title.split(":")[0])}</a>.</p>`;

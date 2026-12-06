@@ -101,7 +101,7 @@ Read beside this: [Workplace heat law in Asia](https://beattheheat.asia/act/work
 
 ## The sources, checked one by one
 
-A source is linked once it opened and the words its lines rest on were found there. 16 of 16 are checked so far.
+A source is linked once it opened and the words its lines rest on were found there. 16 of 19 are checked so far.
 
 - [Business Responsibility and Sustainability Report format and guidance note](https://www.sebi.gov.in/sebi_data/commondocs/may-2021/Business%20responsibility%20and%20sustainability%20reporting%20by%20listed%20entitiesAnnexure2_p.PDF) Securities and Exchange Board of India · 2021 · Opened and checked
 - [IFRS S2 Climate-related Disclosures](https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s2-climate-related-disclosures/) IFRS Foundation · 2023 · Opened and checked
@@ -115,9 +115,12 @@ A source is linked once it opened and the words its lines rest on were found the
 - [Disclosure 2026](https://www.cdp.net/en/disclosure-2026) CDP · 2026 · Opened and checked
 - [Omnibus I: the European Union concludes CSDDD and CSRD reforms](https://www.cliffordchance.com/insights/resources/blogs/business-and-human-rights-insights/2026/02/omnibus-i-the-european-union-concludes-csddd-and-csrd-reforms.html) Clifford Chance · 2026 · Opened and checked
 - [Corporate sustainability due diligence](https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en) European Commission · 2026 · Opened and checked
+- Directive (EU) 2026/470 amending Directives 2006/43/EC, 2013/34/EU, (EU) 2022/2464 and (EU) 2024/1760 (Omnibus I), text as signed (PE-CONS 66/2/25 REV 2) European Parliament and Council of the European Union · 2026 · Not yet confirmed: could not be checked automatically
+- Directive (EU) 2026/470 (Official Journal) European Union · 2026 · Not yet confirmed: could not be checked automatically
 - [Accord pilot assesses heat stress risks at garment factories in Bangladesh and Pakistan](https://internationalaccord.org/accord-pilot-heat-stress-risks-garment-factories-bangladesh-pakistan/) International Accord for Health and Safety in the Textile and Garment Industry · 2026 · Opened and checked
 - [SEWA's Journey Towards Climate Resilience (2025-26 Multi-Peril Parametric Review)](https://www.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final_1.pdf) International Labour Organization (ILO) & SEWA · 2026 · Opened and checked
 - [Too Hot to Ignore: Extreme Heat in Garment Supply Chains](https://bhr.stern.nyu.edu/publication/too-hot-to-ignore-extreme-heat-in-garment-supply-chains/) NYU Stern Center for Business and Human Rights · 2026 · Opened and checked
+- Too Hot to Ignore: Extreme Heat in Garment Supply Chains (full report) NYU Stern Center for Business and Human Rights · 2026 · Not yet confirmed: could not be checked automatically
 - [A Livable Future: Protecting Jobs and Growth from Extreme Heat in South Asia's Cities](https://documents1.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf) World Bank · 2026 · Opened and checked
 
 ---

@@ -12183,11 +12183,11 @@ Malaysia:
 The Philippines:
 - In October 2026, the Philippines' labour department issued a labor advisory on preventing and managing heat stress at work, with steps tied to the heat index, including flexible work arrangements.
 - The department also set rules for compensating heat-related illnesses under the employees' compensation programme.
-Indonesia, Viet Nam and Thailand:
+Indonesia, Viet Nam, Thailand, Cambodia and Myanmar:
 - Indonesia's Minister of Manpower Regulation No. 5 of 2018 on occupational safety and health in the working environment sets heat exposure limits using a wet-bulb globe temperature index.
 - Viet Nam's national technical regulation on the microclimate, as published by the national institute of occupational safety and health, sets permissible values of the microclimate in the workplace.
 - Thailand has amended its workplace requirements on heat, noise and lighting.
-India, Pakistan and Bangladesh:
+India, Pakistan, Bangladesh, Nepal and Sri Lanka:
 - In March 2026, Odisha's government barred outdoor labour work from 11 am to 3 pm during the heatwave.
 - Pakistan's Factories Act, 1934 has a section on ventilation and temperature in factories.
 - Bangladesh's Labour Act, 2006 also has a section on ventilation and temperature.
@@ -12285,7 +12285,6 @@ Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asi
 - [Malaysia's Gig Workers Act](https://www.isis.org.my/wp-content/uploads/2026/07/Gig-Workers-Bill-Malaysia_090726_online.pdf): Law, regulation or standard, Institute of Strategic and International Studies (ISIS) Malaysia, 2026
 - [Occupational Safety and Health in Malaysia: what every SME needs to know](https://www.ktp.com.my/blog/osh-2024/22oct26): Report or briefing, KTP Consulting, 2026
 - [Odisha heatwave: state government bars outdoor labour work from 11 am to 3 pm](https://www.newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm): News or commentary, The New Indian Express, 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-odisha-midday-outdoor-work-2026
-- [Thailand amends requirements on heat, noise and lighting](https://enviliance.com/regions/southeast-asia/th/report_5312): Report or briefing, Enviliance ASIA, 2026
 - [Too Hot to Handle? Legal Realities of Workplace Heat Stress](https://www.rajahtannasia.com/viewpoints/too-hot-to-handle-legal-realities-of-workplace-heat-stress/): Report or briefing, Rajah & Tann Asia, 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-my-heat-stress-employer-liability-2026
 - [Urban Heat: Assessing Risks and Identifying Interventions (Technical Note)](https://documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf): Report or briefing, World Bank (City Climate Finance Gap Fund), 2026
 - [Climate change and workplace heat stress (WHO and WMO, reported by UN News)](https://news.un.org/en/story/2025/08/1165704): News or commentary, UN News, 2025
