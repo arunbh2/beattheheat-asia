@@ -1,0 +1,495 @@
+{
+ "_meta": {
+  "shared": "2026-12-06",
+  "note": "The annotated libraries of two briefings the owner shared: 'Extreme Heat ESG Governance Audit' and 'Asia Workplace Heat Stress Law'. Entries as extracted from the PDFs (long entries and URLs may be cut at the extraction width). The sources the pages use are staged by stage.js; the briefings' audit of named companies is not used on the site."
+ },
+ "esg_library": [
+  {
+   "n": 1,
+   "entry": "Securities and Exchange Board of India (SEBI) — March 28, 2025 — Measures to Facilitate Ease of Doing Business with Respect to Framework for Assurance or Assessment, ESG Disclosures for Value Chain, and Introduction of Voluntary D",
+   "url": "https://www.sebi.gov.in/sebi_data/attachdocs/mar-2025/1743159419610.pdf"
+  },
+  {
+   "n": 2,
+   "entry": "Securities and Exchange Board of India (SEBI) — July 12, 2023 — BRSR Core – Framework for Assurance and ESG Disclosures for Value Chain (Circular No. SEBI/HO/CFD/CFD-SEC-2/P/CIR/2023/122) ([Tier 1]). Establishes the 9-attribute BR",
+   "url": "https://www.sebi.gov.in/legal/circulars/jul-2023/brsr-core-framework-for-assurance-and-es"
+  },
+  {
+   "n": 3,
+   "entry": "Securities and Exchange Board of India (SEBI) — December 20, 2024 — Industry Standards on Reporting of BRSR Core (Circular No. SEBI/HO/CFD/CFD-PoD-1/P/CIR/2024/177) ([Tier 1]). Formalizes Industry Standards Forum (ISF) reporting s",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2024/industry-standards-on-reporting-of-brsr-co"
+  },
+  {
+   "n": 4,
+   "entry": "Accounting and Corporate Regulatory Authority (ACRA) & SGX RegCo (Singapore) — August 25, 2025 — Extended Timelines for Most Climate Reporting Requirements to Support Companies ([Tier 1]). Retains mandatory FY2025 Scope 1 and 2 re",
+   "url": "https://www.acra.gov.sg/news-events/news-announcements/887/"
+  },
+  {
+   "n": 5,
+   "entry": "Accounting and Corporate Regulatory Authority (ACRA) (Singapore) — July 27, 2026 — Sustainability Reporting and Assurance Requirements ([Tier 1]). Authoritative compliance matrix confirming Singapore's three-tier SGX listing struc",
+   "url": "https://www.acra.gov.sg/regulations/sustainability-reporting/requirements-timeline/"
+  },
+  {
+   "n": 6,
+   "entry": "IFRS Foundation / ISSB — June 2023 (Current 2026 Navigator) — IFRS S2 Climate-related Disclosures ([Tier 1]). Global baseline standard mandating disclosure of acute and chronic climate-related physical risks, scenario analysis, an",
+   "url": "https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s2-climate"
+  },
+  {
+   "n": 7,
+   "entry": "IFRS Foundation — July 10, 2026 — Jurisdictional Profile: Philippines (PFRS S1 and PFRS S2) ([Tier 1]). Confirms binding phased adoption of PFRS S1 and S2 for Philippine Stock Exchange listed entities: Tier 1 (>PHP 50B market cap)",
+   "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/phi"
+  },
+  {
+   "n": 8,
+   "entry": "IFRS Foundation — June 12, 2025 — Jurisdictional Profile: Sri Lanka (SLFRS S1 and SLFRS S2) ([Tier 1]). Details mandatory SLFRS S1/S2 rollout across Colombo Stock Exchange entities (Top 100 in 2025, all Main Board in 2026) and lar",
+   "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/sri"
+  },
+  {
+   "n": 9,
+   "entry": "European Commission — 2026 (Post-Omnibus I Update) — Corporate Sustainability Due Diligence Directive (CSDDD) ([Tier 1]). Official EU legal overview confirming Omnibus I thresholds (>=5,000 employees and >=€1.5B net turnover), ris",
+   "url": "https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-g"
+  },
+  {
+   "n": 10,
+   "entry": "Ministry of Manpower (MOM), Singapore — December 1, 2026 — Heat Stress Measures for Outdoor Work ([Tier 1]). Binding statutory WBGT heat-protection framework requiring hourly WBGT monitoring (calibrated on-site meters for construc",
+   "url": "https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work"
+  },
+  {
+   "n": 11,
+   "entry": "Ministry of Manpower (MOM), Singapore — August 28, 2026 — Enhancements to Heat Stress Framework ([Tier 1]). Official press release elevating four previously recommended outdoor heat measures—heat stress training, nearby cool drink",
+   "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stre"
+  },
+  {
+   "n": 12,
+   "entry": "Ministry of Manpower (Kemnaker), Republic of Indonesia — April 27, 2018 (In Force 2026) — Peraturan Menteri Ketenagakerjaan Nomor 5 Tahun 2018 tentang Keselamatan dan Kesehatan Kerja Lingkungan Kerja ([Tier 1]). Statutory Indonesi",
+   "url": "https://jdih.kemnaker.go.id/asset/data_puu/Permen_5_2018.pdf"
+  },
+  {
+   "n": 13,
+   "entry": "Vietnam National Institute of Occupational Safety and Health (VNNIOSH) / Ministry of Health — June 2016 (In Force 2026) — QCVN 26:2016/BYT: Microclimate – Permissible Value of Microclimate in the Workplace ([Tier 1]). Statutory Vi",
+   "url": "https://vnniosh.vn/en/microclimate-permissible-value-of-microclimate-in-the-workplace/"
+  },
+  {
+   "n": 14,
+   "entry": "Government of India (OSHWC Central Rules, 2026 via Lawspedia Statutory Repository) — May 8, 2026 — Rule 23 of the Occupational Safety, Health and Working Conditions (Central) Rules, 2026 (Notification G.S.R. 345(E)) ([Tier 1]). Re",
+   "url": "https://www.lawspedia.in/rule-23-of-the-occupational-safety-health-and-working-conditions"
+  },
+  {
+   "n": 15,
+   "entry": "Eternal Limited (formerly Zomato Limited) — July 28, 2026 — Business Responsibility and Sustainability Report FY 2025–26 (BSE Statutory Filing) ([Tier 1]). Statutory filing explicitly excluding delivery partners from Eternal's wor",
+   "url": "https://www.bseindia.com/XBRLFILES/BRSRPDFUploadDocument/BRSR_543320_2907"
+  },
+  {
+   "n": 16,
+   "entry": "Swiggy Limited — July 30, 2026 — Business Responsibility and Sustainability Report FY 2025–26 (BSE Statutory Filing) ([Tier 1]). Statutory filing mirroring Eternal's workforce carve-out (\"Delivery partners are value chain partners",
+   "url": "https://www.bseindia.com/XBRLFILES/BRSRPDFUploadDocument/BRSR_544285_3007"
+  },
+  {
+   "n": 17,
+   "entry": "Larsen & Toubro Limited (L&T) — 2026 — Integrated Report 2025–26 ([Tier 1]). Incorporates heat stress alongside flood and cyclone categories into project risk resilience and ties unit safety targets to performance-linked pay, whil",
+   "url": "https://investors.larsentoubro.com/pdf/2026/Integrated%20Report%202025-26.pdf"
+  },
+  {
+   "n": 18,
+   "entry": "Gamuda Berhad — 2026 — ESG Impact Report 2026: Performance Data Supplement ([Tier 1]). Demonstrates how an MSCI A/AA and FTSE4Good 4-star Malaysian infrastructure leader lists GRI 2-8 (\"Workers who are not employees\") as \"Not avai",
+   "url": "https://gamuda.listedcompany.com/misc/esg_impact_report_2026_performance_data_su"
+  },
+  {
+   "n": 19,
+   "entry": "NTPC Limited — July 2026 — Business Responsibility and Sustainability Report FY 2025–26 ([Tier 1]). TUV India reasonably assured statutory filing for India's largest power utility (89.1 GW), complementing FY2024–25 Air-Cooled Cond",
+   "url": "https://ntpc.co.in/sites/default/files/compliances-reports/NTPC_BRSR_FY%202025-26_30"
+  },
+  {
+   "n": 20,
+   "entry": "CapitaLand Investment Limited (CLI) — May 29, 2026 — Global Sustainability Report 2025 ([Tier 1]). Aligns Board oversight explicitly with IFRS S2 6(a) and anchors Asia's strongest real-estate cooling efficiency disclosures (passiv",
+   "url": "https://www.capitaland.com/content/dam/capitalandinvestment/sustainability/global-sustai"
+  },
+  {
+   "n": 21,
+   "entry": "Wilmar International Limited — May 26, 2026 — Sustainability Report 2025 ([Tier 1]). GRI-aligned agribusiness disclosure documenting USD 5.16 billion in sustainability-linked financing as of December 2025 while omitting plantation",
+   "url": "https://www.wilmar-international.com/docs/default-source/default-document-library/sustain"
+  },
+  {
+   "n": 22,
+   "entry": "Ayala Land, Inc. — April 23, 2026 — Sustainability-Linked Financing Program: Annual Monitoring Report (2024–2025) ([Tier 1]). Discloses the two environmental KPIs governing Ayala Land's IFC-backed SLL/SLB program (commercial GHG r",
+   "url": "https://ir.ayalaland.com.ph/wp-content/uploads/2026/04/Ayala-Land-Sustainability-Linked-"
+  },
+  {
+   "n": 1,
+   "entry": "International Labour Organization (ILO) — July 25, 2024 — Heat at Work: Implications for Safety and Health – A Global Review of the Science, Policy and Practice ([Tier 2]). Establishes the regional epidemiological baseline: 74.7%",
+   "url": "https://www.ilo.org/sites/default/files/2024-07/ILO_OSH_Heatstress-R16.pdf"
+  },
+  {
+   "n": 2,
+   "entry": "International Labour Organization (ILO) — June 2026 — SEWA's Journey Towards Climate Resilience: Building Climate Resilience for Informal Women Workers with Parametric Insurance and the Climate Welfare Facility, 2023–2025 ([Tier 2",
+   "url": "https://www.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate"
+  },
+  {
+   "n": 3,
+   "entry": "World Bank — July 28, 2026 — Extreme Heat Puts South Asia's Jobs and Growth at Risk (Press Release for A Livable Future) ([Tier 2]). Projects that around 520 million people across South Asia could experience at least one month of",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/07/28/extreme-heat-puts-south-a"
+  },
+  {
+   "n": 4,
+   "entry": "Asian Development Bank (ADB) — June 2026 — The Increasing Impacts of Heat in Thailand and Southeast Asia: Challenges and Emerging Solutions ([Tier 2]). Synthesizes regional macroeconomic heat exposure, citing USD 2.4 trillion in p",
+   "url": "https://www.adb.org/sites/default/files/publication/1155851/heat-crisis-thailand-southeast-a"
+  },
+  {
+   "n": 5,
+   "entry": "Asian Infrastructure Investment Bank (AIIB) — 2026 — Adaptation and Resilience Bonds ([Tier 2]). Quantifies the global adaptation finance shortfall: A&R use-of-proceeds represented only 5.6% (USD 83.6 billion) of USD 1.5 trillion",
+   "url": "https://www.aiib.org/en/projects/details/2026/_download/Multicountry/AIIB-Adaptation-and"
+  },
+  {
+   "n": 6,
+   "entry": "International Finance Corporation (IFC), Cornell GLI & ILO Better Work — October 31, 2025 — The Heat Is On: How Heat Stress Impacts the Apparel Industry, Jobs, and Worker Health ([Tier 2]). Documents >10% increases in >=35°C days",
+   "url": "https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf"
+  },
+  {
+   "n": 7,
+   "entry": "Global Reporting Initiative (GRI) — 2025 — GRI 102: Climate Change 2025 (Topic Standard) ([Tier 2]). Explicitly recognizes workers' and local communities' heat-related illness or disease as a reportable impact associated with phys",
+   "url": "https://www.globalreporting.org/media/rg4l23do/item-06-gri-topic-standard-for-climate-cha"
+  },
+  {
+   "n": 8,
+   "entry": "CDP — April 30, 2025 — CDP Full Corporate Scoring Methodology 2025: Climate Change ([Tier 2]). Details CDP's integrated corporate questionnaire scoring criteria, demonstrating heavy scoring weight on carbon inventories, targets, a",
+   "url": "https://assets.ctfassets.net/v7uy4j80khf8/3hLrhDWAPMGZLanyUd9eg4/6d113562548361"
+  },
+  {
+   "n": 9,
+   "entry": "CDP — 2026 — CDP Disclosure 2026: Cycle Overview and Alignment ([Tier 2]). Confirms over 22,000 disclosing companies representing nearly two-thirds of global market capitalization and outlines 2026 updates deepening alignment with",
+   "url": "https://www.cdp.net/en/disclosure-2026"
+  },
+  {
+   "n": 10,
+   "entry": "World Health Organization (WHO) / Kjellström et al. — Regional Reference (Active Policy Baseline) — Climate Change and Occupational Health in South-East Asia ([Tier 2]). Contrasts international hourly WBGT occupational limits (ISO",
+   "url": "https://iris.who.int/bitstreams/2a3d9907-ad65-4051-b3b2-255e5d644f6f/download"
+  },
+  {
+   "n": 11,
+   "entry": "Consultative Group to Assist the Poor (CGAP) — 2025 — Confronting the Climate and Health Nexus: Lessons from the Self-Employed Women's Association ([Tier 2]). Quantifies compound livelihood shocks from extreme heat in India, docum",
+   "url": "https://www.cgap.org/research/publication/confronting-climate-and-health-nexus-lessons-"
+  },
+  {
+   "n": 1,
+   "entry": "MSCI ESG Research — Current Methodology — MSCI ESG Ratings Methodology: Climate Change Vulnerability Key Issue ([Tier 3]). Confirms MSCI's dedicated physical-climate Key Issue is structured primarily around insurance underwriting",
+   "url": "https://www.msci.com/documents/1296102/34424357/MSCI%2BESG%2BRatings%2BMe"
+  },
+  {
+   "n": 2,
+   "entry": "S&P Global Sustainable1 — 2025 — Physical Risk Scores and Financial Impact Methodology ([Tier 3]). Documents CMIP6-based Tx90p and Tx50pAbsChg extreme-heat hazard modeling across >78,000 companies and >250 asset types, illustratin",
+   "url": "https://portal.s1.spglobal.com/survey/documents/SPG_S1_Physical_Risk_Methodology.p"
+  },
+  {
+   "n": 3,
+   "entry": "S&P Global Sustainable1 — August 2026 — Where Does the World Stand on ISSB Adoption? ([Tier 3]). Tracks global ISSB uptake as of July 22, 2026 (35 jurisdictions adopted, 11 planning adoption), including Bangladesh FRC adoption and",
+   "url": "https://www.spglobal.com/sustainable1/en/insights/research-reports/issb-q3-2026"
+  },
+  {
+   "n": 4,
+   "entry": "Morningstar Sustainalytics — Current Methodology (2025–2026) — Physical Climate Risk Metrics (PCRM) ([Tier 3]). Outlines Sustainalytics' XDI-powered bottom-up physical loss modeling across 12 million assets and 8 hazards (includin",
+   "url": "https://www.sustainalytics.com/investor-solutions/climate-solutions/physical-climate-risk-m"
+  },
+  {
+   "n": 5,
+   "entry": "Institutional Investors Group on Climate Change (IIGCC) — June 2026 — Physical Risk Data: An Ocean of Information, a Desert of Knowledge ([Tier 3]). Diagnoses why proliferating physical-risk datasets still fail to drive comparable",
+   "url": "https://www.iigcc.org/insights/physical-risk-data-an-ocean-of-information-a-desert-of-know"
+  },
+  {
+   "n": 6,
+   "entry": "LSE Grantham Research Institute on Climate Change and the Environment — September 2025 — Working Paper 429: Sustainability-Linked Finance – A Lever for Firm-Level Resilience Innovation ([Tier 3]). Audits 701 SLF instruments worth",
+   "url": "https://www.lse.ac.uk/granthaminstitute/wp-content/uploads/2025/09/working-paper-429-R"
+  },
+  {
+   "n": 7,
+   "entry": "Cornell University Global Labor Institute (GLI) & Schroders — September 13, 2023 — Higher Ground? Fashion's Climate Breakdown (Executive Summary) ([Tier 3]). Models heat and flood exposure across 32 apparel hubs, projecting a 22%",
+   "url": "https://www.ilr.cornell.edu/sites/default/files-d8/2023-09/Higher%20Ground%20Executive"
+  },
+  {
+   "n": 8,
+   "entry": "NYU Stern Center for Business and Human Rights — June 2026 — Too Hot to Ignore: Extreme Heat in Garment Supply Chains ([Tier 3]). Field audit of 10 Indian garment factories and global brand survey documenting peak-summer productiv",
+   "url": "https://bhr.stern.nyu.edu/publication/too-hot-to-ignore-extreme-heat-in-garment-supply-ch"
+  },
+  {
+   "n": 9,
+   "entry": "International Accord for Health and Safety in the Textile and Garment Industry — 2026 — Accord Pilot Assesses Heat Stress Risks at Garment Factories in Bangladesh and Pakistan ([Tier 3]). Documents portable 10-sensor WBGT monitori",
+   "url": "https://internationalaccord.org/accord-pilot-heat-stress-risks-garment-factories-banglades"
+  },
+  {
+   "n": 10,
+   "entry": "Fairwork India (IIIT-Bangalore & University of Oxford) — October 2024 — Fairwork India Ratings 2024: Labour Standards in the Platform Economy ([Tier 3]). Independent audit of 11 Indian gig platforms (440 worker interviews) scoring",
+   "url": "https://citapp.iiitb.ac.in/wp-content/uploads/2024/10/Fairwork-India-2024-Report.pdf"
+  },
+  {
+   "n": 11,
+   "entry": "Climate Rights International (CRI) — 2025 — My Body Is Burning: Extreme Heat and Labor Rights in Bangladesh ([Tier 3]). Primary worker testimony from Dhaka documenting 5–7 daily factory fainting episodes, contractor denial of wate",
+   "url": "https://cri.org/reports/my-body-is-burning-extreme-heat-and-labor-rights-in-bangladesh/"
+  },
+  {
+   "n": 12,
+   "entry": "Business & Human Rights Resource Centre (BHRRC) — May 2026 — Asia: Extreme Heat Leaves Workers Vulnerable to Heat-Related Illnesses, Impacting Health & Livelihoods of Millions Across the Region ([Tier 3]). Regional tracker documen",
+   "url": "https://www.business-humanrights.org/en/latest-news/asia-extreme-heat-leaves-workers-"
+  },
+  {
+   "n": 13,
+   "entry": "Council on Energy, Environment and Water (CEEW) — 2026 — Towards Climate-Resilient Indian Industries ([Tier 3]). Audits India's industrial resilience deficit, noting that SEBI BRSR fails to uniformly capture physical climate risk",
+   "url": "https://www.ceew.in/publications/towards-climate-resilient-indian-industries"
+  },
+  {
+   "n": 14,
+   "entry": "Clifford Chance — February 24, 2026 — Omnibus I – The European Union Concludes CSDDD and CSRD Reforms ([Tier 3]). Authoritative legal analysis of the finalized February 2026 EU Omnibus I text raising CSDDD thresholds to >5,000 emp",
+   "url": "https://www.cliffordchance.com/insights/resources/blogs/business-and-human-rights-insig"
+  },
+  {
+   "n": 15,
+   "entry": "Salata Institute for Climate and Sustainability, Harvard University — April 2026 — Critical Perspectives on Extreme Heat in India ([Tier 3]). Multi-disciplinary policy evaluation examining India's extreme heat governance gaps and",
+   "url": "https://salatainstitute.harvard.edu/wp-content/uploads/2026/04/April-2026-Critical-Perspec"
+  }
+ ],
+ "workplace_library": [
+  {
+   "n": 1,
+   "entry": "Ministry of Manpower (MOM), Singapore (2026). Heat Stress Measures for Outdoor Work [Tier 1]. Sets out Singapore's binding WBGT-tiered outdoor heat controls—including hourly WBGT monitoring, ≥7-day acclimatisation, mandatory 10-mi",
+   "url": "-"
+  },
+  {
+   "n": 2,
+   "entry": "Ministry of Manpower (MOM), Singapore (2026, August 28). MOM Enhances Heat Stress Protection for Workers Amid Rising Heat Risks [Tier 1]. Official press release announcing the elevation of heat stress training, nearby cool drinkin",
+   "url": "-"
+  },
+  {
+   "n": 3,
+   "entry": "Ministry of Manpower (MOM), Singapore (2026). FAQs on Heat Stress Measures for Outdoor Work [Tier 1]. Clarifies WSH Act enforcement (stop-work orders and composition fines), paid status of continuous 10-minute hourly rest breaks,",
+   "url": "-"
+  },
+  {
+   "n": 4,
+   "entry": "Ministry of Manpower (MOM) & Ministry of Health (MOH), Singapore (2025, November 28). MOM Circular No. MOM/OSHD/2025-07 / MOH Circular No. 79/2025: Updated List of Occupational Diseases [Tier 1]. Notifies medical practitioners and",
+   "url": "-"
+  },
+  {
+   "n": 5,
+   "entry": "Ministry of Manpower (MOM), Singapore (2025, December). Occupational Diseases under WSHA and WICA [Tier 1]. Publishes the harmonised Second Schedule categories effective 1 December 2025, explicitly confirming \"Diseases caused by e",
+   "url": "-"
+  },
+  {
+   "n": 6,
+   "entry": "Ministry of Manpower (MOM), Singapore (2025, January 27). Platform Workers Act: What It Covers [Tier 1]. Details statutory protections effective 1 January 2025 extending employee-equivalent WICA work injury compensation, CPF contr",
+   "url": "-"
+  },
+  {
+   "n": 7,
+   "entry": "Ministry of Manpower (MOM), Singapore (2026). WSH Act: Liabilities and Penalties [Tier 1]. Specifies statutory maximum penalties under the WSH Act, including S500,000 first-offence / S1 million repeat corporate fines, S500,000 + S",
+   "url": "-"
+  },
+  {
+   "n": 8,
+   "entry": "Parliament of Singapore (2026, October 7). Fifteenth Parliament of Singapore (First Session) Order Paper, Wednesday, 7 October 2026 [Tier 1]. Records Parliamentary Question No. 34 asking MOM how it will engage platform operators s",
+   "url": "-"
+  },
+  {
+   "n": 9,
+   "entry": "Department of Occupational Safety and Health (DOSH), Malaysia (2016). Guidelines on Heat Stress Management at Workplace [Tier 1]. Malaysia's authoritative technical compliance framework under OSHA 1994 s.15, establishing 6-paramet",
+   "url": "-"
+  },
+  {
+   "n": 10,
+   "entry": "Social Security Organisation (PERKESO / SOCSO), Malaysia (2026). Employment Injury Scheme (LINDUNG PEKERJA) [Tier 1]. Details statutory benefit rates (80% temporary / 90% permanent disablement up to RM 158.67 / RM 178.50 daily), r",
+   "url": "-"
+  },
+  {
+   "n": 11,
+   "entry": "Government of India, Ministry of Labour and Employment (2020, September; in force November 2025). The Occupational Safety, Health and Working Conditions Code, 2020 (No. 37 of 2020) [Tier 1]. Consolidates 13 central labour laws, se",
+   "url": "-"
+  },
+  {
+   "n": 12,
+   "entry": "Press Information Bureau (PIB), Government of India (2025, November; updated December 2026). Factsheet: Occupational Safety, Health and Working Conditions (OSH) Code, 2020 [Tier 1]. Summarizes statutory features following national",
+   "url": "-"
+  },
+  {
+   "n": 13,
+   "entry": "Ministry of Labour and Employment / PIB, Government of India (2026, April 28). Ministry of Labour & Employment Issues Nationwide Heatwave Advisory to Protect Workers and Labourers [Tier 1]. Issues central non-binding summer guidan",
+   "url": "-"
+  },
+  {
+   "n": 14,
+   "entry": "National Centre for Disease Control (NCDC), Ministry of Health and Family Welfare, India (2026). Public Health Advisory: Extreme Heat/Heatwave-2026 [Tier 1]. Details national heat-illness clinical danger signs, acclimatisation rec",
+   "url": "-"
+  },
+  {
+   "n": 15,
+   "entry": "Supreme Court of India (2025, July 29). Judgment in Civil Appeal Arising Out of Employee's Compensation Act, 1923 (Commuting Accidents & Notional Extension) [Tier 1]. Reaffirms liberal social-welfare interpretation of \"arising out",
+   "url": "-"
+  },
+  {
+   "n": 16,
+   "entry": "Government of Maharashtra, India (2026, June). Standard Operating Procedure (SOP) for Protecting Outdoor Informal Workers in Urban Centres During Heatwave Periods [Tier 1]. Operationalizes IMD colour-coded alerts across 15 high-ri",
+   "url": "-"
+  },
+  {
+   "n": 17,
+   "entry": "Ministry of Manpower (Kemnaker), Republic of Indonesia (2018, April 27). Peraturan Menteri Ketenagakerjaan Nomor 5 Tahun 2018 tentang Keselamatan dan Kesehatan Kerja Lingkungan Kerja [Tier 1]. Official JDIH gazette record for Indo",
+   "url": "-"
+  },
+  {
+   "n": 18,
+   "entry": "Audit Board of Indonesia (JDIH BPK) (2019, January 29). Peraturan Presiden Nomor 7 Tahun 2019 tentang Penyakit Akibat Kerja [Tier 1]. Codifies Indonesia's compensable Occupational Disease schedule under BPJS Ketenagakerjaan JKK—ex",
+   "url": "-"
+  },
+  {
+   "n": 19,
+   "entry": "Republic of Indonesia / ILO NATLEX (1970, January 12). Law No. 1 of 1970 Regarding Work Safety (English Translation) [Tier 1]. Foundational Indonesian OSH statute mandating safe temperatures, humidity, and air circulation across i",
+   "url": "-"
+  },
+  {
+   "n": 20,
+   "entry": "Thailand Institute of Occupational Safety and Health (TOSH) (2011). Occupational Safety, Health and Environment Act B.E. 2554 (2011) [Tier 1]. Primary Thai OSH statute extending equal employer safety duties to main contractors and",
+   "url": "-"
+  },
+  {
+   "n": 21,
+   "entry": "Socialist Republic of Vietnam / ILO NATLEX (2015). Law on Occupational Safety and Health (Law No. 84/2015/QH13) [Tier 1]. Establishes Vietnam's overarching OSH governance, paid right to refuse imminent danger (Article 6), employer",
+   "url": "-"
+  },
+  {
+   "n": 22,
+   "entry": "Ministry of Health, Vietnam / Ho Chi Minh City Export Processing and Industrial Zones Authority (HEPZA) (2016, June 30). Circular No. 26/2016/TT-BYT & QCVN 26:2016/BYT: National Technical Regulation on Microclimate — Permissible V",
+   "url": "-"
+  },
+  {
+   "n": 23,
+   "entry": "Vietnam Social Security (VSS) (2026, February). List of 35 Occupational Diseases Eligible for Social Insurance Benefits under Circular 60/2025/TT-BYT (Effective 15 February 2026) [Tier 1]. Confirms Vietnam's updated statutory list",
+   "url": "-"
+  },
+  {
+   "n": 24,
+   "entry": "Department of Labor and Employment (DOLE / OSHC), Philippines (2025, May). Department Order No. 252, Series of 2025: Revised Implementing Rules and Regulations of Republic Act No. 11058 [Tier 1]. Replaces D.O. 198-18 effective 16",
+   "url": "-"
+  },
+  {
+   "n": 25,
+   "entry": "Department of Labor and Employment (DOLE / Bureau of Working Conditions), Philippines (2026, October 27). Labor Advisory No. 20, Series of 2026: Guidelines on the Prevention and Management of Heat Stress During El Niño and Other P",
+   "url": "-"
+  },
+  {
+   "n": 26,
+   "entry": "Department of Labor and Employment (DOLE / Bureau of Working Conditions), Philippines (2026, October 23). Labor Advisory No. 19, Series of 2026: Guidelines on the Compensability of Heat Stress / Heat-Related Illnesses Under the Em",
+   "url": "-"
+  },
+  {
+   "n": 27,
+   "entry": "Department of Labor and Employment (DOLE / OSHC), Philippines (2023, April). Labor Advisory No. 08, Series of 2023: Safety and Health Measures to Prevent and Control Heat Stress at the Workplace [Tier 1]. Establishes baseline priv",
+   "url": "-"
+  },
+  {
+   "n": 28,
+   "entry": "Government of Sindh, Pakistan (via Centre for Labour Research) (2017). The Sindh Occupational Safety and Health Act, 2017 [Tier 1]. Pakistan's first post-devolution provincial OSH statute establishing general employer duties acros",
+   "url": "-"
+  },
+  {
+   "n": 29,
+   "entry": "National Disaster Management Authority (NDMA), Government of Pakistan (2026, April 27). Heatwave Conditions & Weather Update Advisory (F.2(E)/2026-NDMA) [Tier 1]. Issues federal disaster-management guidance ahead of May–June 2026",
+   "url": "-"
+  },
+  {
+   "n": 30,
+   "entry": "Government of Bangladesh (via MCCI) (2006, amended 2018). Bangladesh Labour Act, 2006 (English Consolidated Text) [Tier 1]. Foundational statutory text containing Section 52 (ventilation and comfortable temperature) and general wo",
+   "url": "-"
+  },
+  {
+   "n": 1,
+   "entry": "International Labour Organization (ILO) (2024, July). Heat at Work: Implications for Safety and Health — A Global Review of the Science, Policy and Practice [Tier 2]. Landmark global synthesis documenting 74.7% Asia-Pacific workfo",
+   "url": "-"
+  },
+  {
+   "n": 2,
+   "entry": "International Labour Organization (ILO) (2026, June 12). Decent Work in the Platform Economy Convention, 2026 (No. 193) [Tier 2]. First international labour convention governing digital labour platforms, covering formal and inform",
+   "url": "-"
+  },
+  {
+   "n": 3,
+   "entry": "International Labour Organization (ILO) (2026). SEWA's Journey Towards Climate Resilience: Building Climate Resilience for Informal Women Workers with Parametric Insurance and the Climate Welfare Facility, 2023–2025 [Tier 2]. Eval",
+   "url": "-"
+  },
+  {
+   "n": 4,
+   "entry": "World Health Organization (WHO) & World Meteorological Organization (WMO) (2025, August 22). Climate Change and Workplace Heat Stress: Technical Report and Guidance [Tier 2]. Synthesizes occupational physiology and policy guidance",
+   "url": "-"
+  },
+  {
+   "n": 5,
+   "entry": "International Organization for Standardization (ISO) (2017). ISO 7243:2017 — Ergonomics of the Thermal Environment: Assessment of Heat Stress Using the WBGT Index [Tier 2]. International technical benchmark defining \\text{WBGT}_{\\",
+   "url": "-"
+  },
+  {
+   "n": 6,
+   "entry": "American Conference of Governmental Industrial Hygienists (ACGIH) (2017). TLVs and BEIs: Heat Stress and Strain [Tier 2]. Technical basis for Malaysia's DOSH Guidelines and Indonesia's Permenaker 5/2018, detailing Action Limits (A",
+   "url": "-"
+  },
+  {
+   "n": 7,
+   "entry": "World Bank (2026). A Livable Future: Protecting Jobs and Growth from Extreme Heat in South Asia's Cities [Tier 2]. Quantifies urban heat-island amplification (up to 10°C hotter nights), 31 million full-time job equivalents lost an",
+   "url": "-"
+  },
+  {
+   "n": 8,
+   "entry": "Asian Development Bank (ADB) (2026). The Heat Crisis in Thailand and Southeast Asia [Tier 2]. Analyzes heat-driven productivity and utility-infrastructure risks across Southeast Asia, coupling labour-sector vulnerability with nati",
+   "url": "-"
+  },
+  {
+   "n": 9,
+   "entry": "Association of Southeast Asian Nations (ASEAN) (2026, November). ASEAN Guidelines on Occupational Safety and Health in the Informal Sector [Tier 2]. Documents the shared OSH exclusion of traditional informal workers (agriculture,",
+   "url": "-"
+  },
+  {
+   "n": 1,
+   "entry": "Rajah & Tann Asia (2026). Too Hot to Handle? Legal Realities of Workplace Heat Stress [Tier 3]. Comprehensive legal brief translating Malaysia's amended OSHA 1994 and DOSH 2016 Guidelines into practical HIRARC workflows, 1-hour pe",
+   "url": "-"
+  },
+  {
+   "n": 2,
+   "entry": "Mahanakorn Partners Group (2026). Thailand Issues New Notification on Occupational Safety: Rights, Duties, Warning Symbols and Safety Signs [Tier 3]. Analyzes Thailand's DLPW Notification effective 1 July 2026, which bars shifting",
+   "url": "-"
+  },
+  {
+   "n": 3,
+   "entry": "Cyril Amarchand Mangaldas (2020/2025). The Occupational Safety, Health and Working Conditions Code, 2020 [Tier 3]. Legal breakdown of India's consolidated OSHWC Code penalty matrix (INR 2–5 lakh fines, 50% victim compensation, Ins",
+   "url": "-"
+  },
+  {
+   "n": 4,
+   "entry": "Institute of Strategic & International Studies (ISIS) Malaysia (2026, July). Malaysia's Gig Workers Act 2025 (Act 872): Policy Paper [Tier 3]. Evaluates the Act's implementation from 31 March 2026, commending mandatory SOCSO SKSPS",
+   "url": "-"
+  },
+  {
+   "n": 5,
+   "entry": "Climate Rights International (CRI) (2025). My Body Is Burning: Extreme Heat and Labor Rights in Bangladesh [Tier 3]. Field investigation in Dhaka documenting daily factory faintings, restricted toilet and water access, half- or ze",
+   "url": "-"
+  },
+  {
+   "n": 6,
+   "entry": "International Institute for Environment and Development (IIED) (2026, August). No Escaping the Heat: Health and Economic Impacts of Heat Stress on Informal Workers in Urban Bangladesh [Tier 3]. Quantifies the 84.9% informal employ",
+   "url": "-"
+  },
+  {
+   "n": 7,
+   "entry": "HeatWatch India (2025). Breaking Point: Heat and the Garment Floor [Tier 3]. Factory-floor audit in India finding 73.3% of surveyed garment factories had metal or asbestos roofs, 78.3% of workers struggled to obtain toilet permiss",
+   "url": "-"
+  },
+  {
+   "n": 8,
+   "entry": "Venugopal, V. et al., Scientific Reports (PMC) (2026, March). Quantifying the Impact of Heat Stress on Labour Productivity in Outdoor Workplaces in Southern India Amid a Changing Climate [Tier 3]. Peer-reviewed study of 1,560 outd",
+   "url": "-"
+  },
+  {
+   "n": 9,
+   "entry": "Suraya, A. et al., Majalah Kedokteran Bandung (2025). Heat Stress Exposure and Chronic Kidney Disease in Indonesian Rayon Factory Workers [Tier 3]. Peer-reviewed occupational cohort study (n=675) identifying unsafe WBGT levels at",
+   "url": "-"
+  },
+  {
+   "n": 10,
+   "entry": "Pulitzer Center / Associated Press (2026, October). Pakistan's Factory Workers Swelter in Extreme Heat As Global Brands Fail on Safety Pledges [Tier 3]. Investigative report from Karachi garment factories supplying Zara, Mango, an",
+   "url": "-"
+  }
+ ]
+}
