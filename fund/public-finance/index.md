@@ -104,7 +104,7 @@ The other lenses on money: [Banks, microfinance and regulators](https://beattheh
 
 ## The documents, checked one by one
 
-Every document behind this page, with its kind. A document is linked once it opened and its own words were found there. 20 of 30 are checked so far; the list is also [open data](https://beattheheat.asia/data/static/public-finance-sources.json).
+Every document behind this page, with its kind. A document is linked once it opened and its own words were found there. 22 of 30 are checked so far; the list is also [open data](https://beattheheat.asia/data/static/public-finance-sources.json).
 
 - [How Is India Adapting to Heatwaves? An Assessment of Heat Action Plans](https://www.preventionweb.net/publication/how-india-adapting-heatwaves-assessment-heat-action-plans-insights-transformative) Centre for Policy Research (CPR) · 2023 · Independent · Opened and checked
 - COA Circular No. 2023-001: Audit Guidelines for CCET-Tagged Programs under the GAA Commission on Audit (COA), Republic of the Philippines · 2023 · Official · Not yet confirmed: could not be checked automatically
@@ -132,9 +132,9 @@ Every document behind this page, with its kind. A document is linked once it ope
 - [Lok Sabha Unstarred Question No. 2541: Declaring Heatwaves as a Natural Disaster (4 Aug 2026)](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2541_Ql0SOe.pdf?source=lsapps) Ministry of Home Affairs, Government of India (Lok Sabha) · 2026 · Official · Opened and checked
 - [Nationwide Heatwave Advisory to Protect Workers and Labourers (28 April 2026)](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2256186&reg=3&lang=1) Ministry of Labour & Employment, Government of India · 2026 · Official · Opened and checked
 - [Turning Intent into Action: Operationalising the Notification of Heatwaves as a Disaster](https://energy.prayaspune.org/our-work/article-and-blog/heat-notification-implications) Prayas (Energy Group) · 2026 · Independent · Opened and checked
-- SEADRIF and Philippine Treasury Launch Three-Year Nationwide Parametric Disaster Insurance (2 Dec 2026) SEADRIF & Philippine Bureau of the Treasury (via PreventionWeb) · 2026 · Multilateral or industry · Not yet confirmed: could not be checked automatically
+- [SEADRIF and Philippine Treasury Launch Three-Year Nationwide Parametric Disaster Insurance (2 Dec 2026)](https://www.preventionweb.net/news/seadrif-and-philippine-treasury-launch-nationwide-disaster-insurance-unlock-rapid-funding-and) SEADRIF & Philippine Bureau of the Treasury (via PreventionWeb) · 2026 · Multilateral or industry · Opened and checked
 - [Report of the Sixteenth Finance Commission, Volume I](https://www.indiabudget.gov.in/doc/16fcvol1.pdf) Sixteenth Finance Commission, Government of India · 2026 · Official · Opened and checked
-- Bangkok's Financing Strategy for Tackling Urban Heat Challenges (1 October 2026) UNDP Thailand & Bangkok Metropolitan Administration (BMA) · 2026 · Multilateral or industry · Not yet confirmed: could not be checked automatically
+- [Bangkok's Financing Strategy for Tackling Urban Heat Challenges (1 October 2026)](https://www.undp.org/thailand/publications/bangkok-financing-strategy-tackling-urban-heat) UNDP Thailand & Bangkok Metropolitan Administration (BMA) · 2026 · Multilateral or industry · Opened and checked
 - [A Livable Future: Protecting Jobs and Growth from Extreme Heat in South Asia's Cities](https://documents1.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf) World Bank · 2026 · Multilateral or industry · Opened and checked
 
 ---

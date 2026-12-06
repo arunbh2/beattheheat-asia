@@ -45,6 +45,7 @@ Banks increasingly describe physical climate risk; figures for heat-related loss
 
 - UOB's 2024 sustainability report lists heat waves among acute physical risks, notes that more frequent and severe heat waves could have wide-ranging economic effects, and describes a bottom-up climate stress test approach developed in 2022. [United Overseas Bank (UOB), 2024](https://www.uobgroup.com/investor-relations/assets/pdfs/investor/annual/uob-sustainability-report-2024.pdf) · Multilateral or industry
 - Bank Negara Malaysia's methodology suggests institutions may study the correlation between near-surface air temperature, heat waves and mortality rates. [Bank Negara Malaysia (BNM), 2024](https://www.bnm.gov.my/documents/20124/938039/CRST_Methodolgy_paper_V3.0.pdf) · Official
+- A 2026 commentary in Mongabay India, whose views are its author's, reports that Union Bank of India now treats heat as one of 13 key climate hazards, and describes the draft climate risk disclosure directions as requiring banks to map and stress-test heat exposure. [Mongabay India (commentary), 2026](https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/) · Independent
 
 ## Microfinance: heat in the repayment story
 
@@ -52,6 +53,7 @@ In India's microfinance sector, heat appears in the industry's own account of a 
 
 - The Microfinance Industry Network's 2025 review describes 2024-25 as a year of challenge, citing a combination of heatwave and other pressures, and notes the long and extreme heatwave of the year's first quarter. [Microfinance Institutions Network (MFIN), 2025](https://mfinindia.org/assets/upload_image/publications/Studies/MFIN%20Micro%20Matter%20-%20Macro%20View%202024-25.pdf) · Independent
 - CRISIL Ratings attributes a fall in average monthly collection efficiency to about 96% in the first quarter to a blend of factors that includes elections and an intense heat wave. [CRISIL Ratings, 2024](https://www.crisilratings.com/en/home/newsroom/press-releases/2024/09/for-mfis-asset-quality-hiccups-to-lift-credit-cost-curb-profitability.html) · Independent
+- The same commentary reports that approximately 60% of India's ₹3.81 trillion microfinance portfolio is in agriculture and allied activities, and that the borrowers most exposed to heat stress include microfinance clients, agricultural households and gold-loan borrowers. [Mongabay India (commentary), 2026](https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/) · Independent
 
 ## Heat, food prices and monetary policy
 
@@ -99,7 +101,7 @@ The other lenses on money: [Public finance and procurement](https://beattheheat.
 
 ## The documents, checked one by one
 
-Every document behind this page, with its kind. A document is linked once it opened and its own words were found there. 20 of 26 are checked so far; the list is also [open data](https://beattheheat.asia/data/static/finance-and-banking-sources.json).
+Every document behind this page, with its kind. A document is linked once it opened and its own words were found there. 21 of 26 are checked so far; the list is also [open data](https://beattheheat.asia/data/static/finance-and-banking-sources.json).
 
 - [Circular Letter No. 2015-53: Parametric MicroAgri Insurance Rules](https://www.insurance.gov.ph/wp-content/uploads/2022/11/CL2015_53.pdf) Insurance Commission (Republic of the Philippines) · 2015 · Official · Opened and checked
 - Sustainable Finance Policy for Banks and Financial Institutions (SFD Circular No. 03, Oct 2023) Bangladesh Bank (Sustainable Finance Department) · 2023 · Official · Not yet confirmed: could not be checked automatically
@@ -125,7 +127,7 @@ Every document behind this page, with its kind. A document is linked once it ope
 - [SEWA's Journey Towards Climate Resilience (2025-26 Multi-Peril Parametric Review)](https://www.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final_1.pdf) International Labour Organization (ILO) & SEWA · 2026 · Multilateral or industry · Opened and checked
 - [Mahila Housing Trust — The Earthshot Prize 2026 Finalist Profile](https://earthshotprize.org/winners-finalists/mahila-housing-trust/) Mahila Housing Trust (MHT) / The Earthshot Prize · 2026 · Independent · Opened and checked
 - [Guidelines on Environmental Risk Management — Transition Planning (Banks, Insurers & Asset Managers)](https://www.mas.gov.sg/news/media-releases/2026/guidelines-on-transition-planning) Monetary Authority of Singapore (MAS) · 2026 · Official · Opened and checked
-- India’s banks are sitting on a heat risk they have barely begun to price Mongabay India (commentary) · 2026 · Independent · Not yet confirmed: could not be checked automatically
+- [India’s banks are sitting on a heat risk they have barely begun to price](https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/) Mongabay India (commentary) · 2026 · Independent · Opened and checked
 - [Climate Risk and Banking Resilience Assessment (CBRA 2026) & CRMS Banking Guideline 2026](https://ojk.go.id/en/Publikasi/Roadmap-dan-Pedoman/Perbankan/Pages/Climate-Risk-and-Banking-Resilience-Assessment-2026.aspx) Otoritas Jasa Keuangan (OJK, Indonesia) · 2026 · Official · Opened and checked
 
 ---

@@ -5646,6 +5646,34 @@ For any measure, ask who paid to set it up, who pays to run it each season, and 
 
 Heat does not stop at the household. When people earn less in a heatwave, loan repayments slow, and the strain travels up to microfinance institutions and banks. A 2026 commentary sets out how, and what could help.
 
+- Heatwaves in 2025 reduced how much lenders collected in the June quarter across loan books that depend on field visits, with a similar squeeze projected for 2026 in northern and central India.
+
+- About 60% of India’s ₹3.81 trillion microfinance portfolio is in agriculture and allied activities, and eastern India, among the most climate-vulnerable regions, holds roughly a third of it.
+
+- The borrowers most exposed (microfinance clients, farming households, gold-loan borrowers and self-employed informal workers) are also the most financially vulnerable, because their income depends on outdoor work and moving around.
+
+- When collections slow, lenders face a cash crunch of their own and turn to costlier short-term funding; branch closures and fewer field visits in hot zones add to the strain.
+
+- The Reserve Bank of India now treats heatwaves as a prudential risk, and draft climate-risk disclosure directions ask banks to map and stress-test heat exposure, though compliance remains voluntary for some.
+
+- At least one large public-sector bank now counts heat among 13 key climate hazards and is building sector-by-sector vulnerability tools.
+
+What could help, in combination:
+
+- Parametric insurance: Payouts that arrive automatically when heat crosses a set threshold, so informal workers and smallholders have a buffer against lost income. SEWA’s heat cover for women informal workers is the leading Indian example.
+
+- Blended finance: Concessional or patient capital that takes early risk so commercial money can follow, for example into near-farm storage that cuts heat spoilage and lets farmers avoid distress sales.
+
+- Green and resilience bonds: Large, long-term capital for resilient public buildings, water and urban infrastructure; Indonesia’s sovereign Green Sukuk has raised over US$10 billion since 2018 for climate-resilient projects.
+
+- Shared heat-risk data: Standard, location-specific heat-risk information, such as the RBI’s Climate Risk Information System, so lenders can assess exposure without each building their own.
+
+- Lending tied to heat outcomes: Loan terms linked to measurable results such as lower indoor temperatures, lower peak power demand or more cool-roof coverage, rather than broad ESG scores.
+
+- City-level financing platforms: Pooling many small projects, such as cool roofs and efficient cooling for public buildings, into portfolios that banks and investors can finance, as municipal rooftop-solar bonds have done in Surat and New Delhi.
+
+The commentary’s central point: the financial system needs to move from financing vulnerability to financing resilience.
+
 Source: Mongabay India, commentary, 29 June 2026 https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/
 
 ### What has been tried
@@ -8751,7 +8779,7 @@ Dated by the publication date of the work Common Shade draws on (1157 of 1990 wo
 
 - Interpretation revised: How defence and intelligence documents read extreme heat, and what they do not yet see. Added 6 December 2026 · Defence and intelligence documents read and checked 6 December 2026. Why it matters (our reading): City officials, funders and researchers can see how security institutions describe heat in their own checked words, from troops and aircraft to power grids and cascading failure, beside a labelled reading of what those documents leave out about the people who live with heat every day. Places: South and Southeast Asia. Review: Each document on the owner's list was staged and checked; a line shows only when every term it rests on was found, and draft figures that did not match their sources were left out. Next: Read the page https://beattheheat.asia/heat-and-security/. What it took to add this: The question: How do defence and intelligence agencies see extreme heat, and what do their models miss about ordinary people? 25 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 22 confirmed, and 3 could not be (1 blocked automated reading, 1 did not respond, 1 did not show the expected text). Still open: Two documents could not be confirmed automatically, and no line rests on them.
 
-- Interpretation revised: Three lenses on money: how treasuries, supervisors and investors read extreme heat. Added 6 December 2026 · Public finance, banking and investment documents read and checked 6 December 2026. Why it matters (our reading): Finance officials, supervisors, lenders and funders can see how public budgets, banking rules and private capital describe heat in their own checked words, beside a labelled reading of what those models do not yet see about informal workers, small towns and households. Places: South and Southeast Asia. Review: Each document on the owner's two lists was staged and checked; a line or table row shows only when every term it rests on was found, and draft figures that did not match their sources were left out. Next: Read the lenses https://beattheheat.asia/understand/#lenses. What it took to add this: The question: How do finance ministries, central banks and regulators, and private investors see extreme heat, and what do their models miss about ordinary people? 66 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 48 confirmed, and 18 could not be (6 blocked automated reading, 5 did not respond, 7 did not show the expected text). Still open: Some documents could not be confirmed automatically, and no line rests on them.
+- Interpretation revised: Three lenses on money: how treasuries, supervisors and investors read extreme heat. Added 6 December 2026 · Public finance, banking and investment documents read and checked 6 December 2026. Why it matters (our reading): Finance officials, supervisors, lenders and funders can see how public budgets, banking rules and private capital describe heat in their own checked words, beside a labelled reading of what those models do not yet see about informal workers, small towns and households. Places: South and Southeast Asia. Review: Each document on the owner's two lists was staged and checked; a line or table row shows only when every term it rests on was found, and draft figures that did not match their sources were left out. Next: Read the lenses https://beattheheat.asia/understand/#lenses. What it took to add this: The question: How do finance ministries, central banks and regulators, and private investors see extreme heat, and what do their models miss about ordinary people? 66 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 51 confirmed, and 15 could not be (3 blocked automated reading, 5 did not respond, 7 did not show the expected text). Still open: Some documents could not be confirmed automatically, and no line rests on them.
 
 - Interpretation revised: Two system lenses: the cooling trap, and heat from seed to plate. Added 6 December 2026 · Cooling-market and food-system documents read and checked 6 December 2026. Why it matters (our reading): City officials, health workers, unions, farm and food organisations and funders can see how air-conditioner markets, standards and refrigerants, and crops, livestock, cold chains and food prices, meet extreme heat in the documents' own checked words, beside a labelled reading of who is left on the hot side. Places: South and Southeast Asia. Review: Each document on the owner's two lists was staged and checked; a line or table row shows only when every term it rests on was found, and draft figures with no matching source were left out. Next: Read the cooling trap https://beattheheat.asia/understand/cooling-trap/. What it took to add this: The question: How do cooling markets and the food system carry extreme heat across South and Southeast Asia, and who carries the cost? 56 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 48 confirmed, and 8 could not be (4 blocked automated reading, 2 did not respond, 2 did not show the expected text). Still open: Some documents could not be confirmed automatically, and no line rests on them.
 
@@ -10603,9 +10631,11 @@ What supervisors have written about heat:
 Banks' own disclosures:
 - UOB's 2024 sustainability report lists heat waves among acute physical risks, notes that more frequent and severe heat waves could have wide-ranging economic effects, and describes a bottom-up climate stress test approach developed in 2022.
 - Bank Negara Malaysia's methodology suggests institutions may study the correlation between near-surface air temperature, heat waves and mortality rates.
+- A 2026 commentary in Mongabay India, whose views are its author's, reports that Union Bank of India now treats heat as one of 13 key climate hazards, and describes the draft climate risk disclosure directions as requiring banks to map and stress-test heat exposure.
 Microfinance: heat in the repayment story:
 - The Microfinance Industry Network's 2025 review describes 2024-25 as a year of challenge, citing a combination of heatwave and other pressures, and notes the long and extreme heatwave of the year's first quarter.
 - CRISIL Ratings attributes a fall in average monthly collection efficiency to about 96% in the first quarter to a blend of factors that includes elections and an intense heat wave.
+- The same commentary reports that approximately 60% of India's ₹3.81 trillion microfinance portfolio is in agriculture and allied activities, and that the borrowers most exposed to heat stress include microfinance clients, agricultural households and gold-loan borrowers.
 Heat, food prices and monetary policy:
 - A one-unit increase in temperature deviation adds 2.60 to the momentum of India's vegetable prices, against 0.07 for rainfall, an RBI Bulletin study estimates.
 - Climate-related food price increases in India remain statistically significant for up to nine months, and temperature shocks produce a delayed but persistent rise in core inflation concentrated in urban markets, CETEx at LSE finds.
