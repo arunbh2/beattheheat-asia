@@ -101,15 +101,23 @@ const FEEDS = {
     licence: "Open Database Licence (ODbL) 1.0; © OpenStreetMap contributors", cadence: "monthly",
     coverage: "Counts what volunteers and local mappers have tagged within 5 km of each city's centre, not what exists: tagging depends on who has mapped a place, so a low count describes the map, not the city. There is no agreed tag for cooling centres, so none are counted, and a tag says nothing about whether a place is open, free, working or reachable. Each city appears on its own page only, never side by side.",
     async fetch(get) {
-      const R = 5000, rows = [];
+      // one city at a time, gently; a city whose read fails keeps its last counts, and a second public server is tried
+      const R = 5000, rows = [], HOSTS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter"];
+      let prev = []; try { prev = JSON.parse(require("fs").readFileSync(require("path").join(__dirname, "..", "..", "data", "live", "osm-places.json"), "utf8")).data || []; } catch (e) { /* first run */ }
       for (const c of require("../../data/core/LIVE_CITIES.json")) {
         const at = `(around:${R},${c.lat},${c.lon})`;
         const q = `[out:json][timeout:90];` + OSM_TAGS.map(t => `nwr${at}${t.q};out count;`).join("");
-        const j = await get("https://overpass-api.de/api/interpreter?data=" + encodeURIComponent(q), "json");
-        const n = (j.elements || []).filter(e => e.type === "count").map(e => Number((e.tags || {}).total));
-        if (n.length !== OSM_TAGS.length || n.some(x => !Number.isFinite(x))) continue;
-        rows.push({ city: c.id, name: c.name, country: c.country, lat: c.lat, lon: c.lon, radius_km: R / 1000, map_as_of: String((j.osm3s || {}).timestamp_osm_base || "").slice(0, 10), counts: Object.fromEntries(OSM_TAGS.map((t, i) => [t.id, n[i]])) });
-        await new Promise(res => setTimeout(res, 3000));
+        let row = null;
+        for (const h of HOSTS) {
+          try {
+            const j = await get(h + "?data=" + encodeURIComponent(q), "json");
+            const n = (j.elements || []).filter(e => e.type === "count").map(e => Number((e.tags || {}).total));
+            if (n.length === OSM_TAGS.length && n.every(Number.isFinite)) { row = { city: c.id, name: c.name, country: c.country, lat: c.lat, lon: c.lon, radius_km: R / 1000, map_as_of: String((j.osm3s || {}).timestamp_osm_base || "").slice(0, 10), counts: Object.fromEntries(OSM_TAGS.map((t, i) => [t.id, n[i]])) }; break; }
+          } catch (e) { console.log(`  ${c.id}: ${new URL(h).host}: ${e.message}`); }
+        }
+        if (!row) row = prev.find(r => r.city === c.id) || null;
+        if (row) rows.push(row);
+        await new Promise(res => setTimeout(res, 5000));
       }
       return { kinds: OSM_TAGS.map(({ id, label, tag }) => ({ id, label, tag })), data: rows };
     }
