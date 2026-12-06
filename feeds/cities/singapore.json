@@ -6,10 +6,19 @@
   "Singapore"
  ],
  "keepDays": 14,
- "updated": "2026-12-06T11:10:11.745Z",
+ "updated": "2026-12-06T20:44:13.732Z",
  "sources": {
   "feed": "Common Shade's heat news feed and archive, matched by city name",
   "gdelt": "The GDELT Project's DOC 2.0 API, asked about a group of cities in turn"
  },
- "items": []
+ "items": [
+  {
+   "title": "Singapore year - end winter unlikely to be affected by El Nino : Experts – Asia News Network",
+   "url": "https://asianews.network/singapores-year-end-winter-unlikely-to-be-affected-by-el-nino-experts/",
+   "domain": "asianews.network",
+   "date": "2026-11-30T05:30:00Z",
+   "lang": "English",
+   "via": "GDELT"
+  }
+ ]
 }

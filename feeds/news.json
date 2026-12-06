@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T07:51:24.248Z",
+ "updated": "2026-12-06T20:44:13.694Z",
  "keepDays": 14,
  "sources": [
   {
    "name": "regional news outlets",
    "ok": true,
-   "found": 513
+   "found": 512
   },
   {
    "name": "GDELT Project",
@@ -61,14 +61,6 @@
    "url": "https://newsinfo.inquirer.net/2345879/3-areas-hit-dangerous-heat-index-level-on-monday-pagasa",
    "domain": "newsinfo.inquirer.net",
    "date": "2026-11-23T20:48:09Z",
-   "place": "Philippines",
-   "via": "Inquirer"
-  },
-  {
-   "title": "Coron, Cuyo forecast to have ‘dangerous’ heat index on Nov. 22",
-   "url": "https://newsinfo.inquirer.net/2345114/cuyo-curon-in-palawan-heat-index-to-hit-dangerous-level-on-nov-22",
-   "domain": "newsinfo.inquirer.net",
-   "date": "2026-11-22T09:38:44Z",
    "place": "Philippines",
    "via": "Inquirer"
   }
