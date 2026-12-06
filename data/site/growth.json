@@ -6283,6 +6283,45 @@
     "/act/workplace-heat-law/"
    ],
    "links": []
+  },
+  {
+   "id": "g-news-reads-1",
+   "kind": "connection",
+   "root": "institutions",
+   "added": "2026-12-06",
+   "pr": 433,
+   "title": "The laws, rules and reports behind the newest pages, on News and Signals",
+   "why": "Readers who follow the news can see the laws, regulations, policies and reports the newest sections read, and follow the commitments among them step by step on Signals.",
+   "places": [
+    "region"
+   ],
+   "people": [],
+   "topics": [],
+   "event": {
+    "what": "A list of the documents behind the newest sections on /news/, and new Signals records on workplace heat rules, corporate reporting, disaster finance and cooling",
+    "date": "2026-12-06"
+   },
+   "review": "A document is listed only once it opened in the source check with its words found; each Signals record stands on terms the check found",
+   "effort": {
+    "asked": "Which laws, rules, policies and reports do the newest sections rest on, and which of them are commitments worth following?",
+    "inbox": "data/inbox/2026-12-esg-workplace/",
+    "open": "Documents that could not be checked automatically are not listed."
+   },
+   "pages": [
+    [
+     "/news/#new-reads",
+     "Behind the newest pages"
+    ],
+    [
+     "/signals/",
+     "Signals"
+    ]
+   ],
+   "action": [
+    "Follow the commitments on Signals",
+    "/signals/"
+   ],
+   "links": []
   }
  ]
 }

@@ -525,7 +525,7 @@ Read by script from this record's own summary and its derived stage. Progress is
 
 Explore on Common Shade[Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)[Heat action plans](https://beattheheat.asia/actions/#hap)
 
-Showing the 8 newest of 53 records. [See all 53 records on one page](https://beattheheat.asia/signals/all/)
+Showing the 8 newest of 64 records. [See all 64 records on one page](https://beattheheat.asia/signals/all/)
 
 Older records, newest first. Each opens here with its evidence; without JavaScript, on the page of every record.
 
@@ -539,6 +539,7 @@ Older records, newest first. Each opens here with its evidence; without JavaScri
 - [Only 35% of countries report health early warning systems for heat-related illness](https://beattheheat.asia/signals/all/#sig-ifrc-heat-warnings-2026) Finding · latest development October 2026
 - [Employers in Malaysia advised on heat stress at work](https://beattheheat.asia/signals/all/#sig-my-heat-stress-employer-liability-2026) Guidance · latest development 24 September 2026
 - [98% of surveyed maternity and newborn clinicians say they have cared for a pregnant woman they believe heat harmed](https://beattheheat.asia/signals/all/#sig-clinicians-heat-pregnancy-2026) Finding · latest development September 2026
+- [India lists heatwaves among notified disasters](https://beattheheat.asia/signals/all/#sig-india-heatwave-notified-disaster-2026) Commitment · latest development 4 August 2026
 - [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/all/#sig-eesl-efficient-appliances-2026) Commitment · latest development August 2026
 - [India adds heatwaves to its notified natural calamities](https://beattheheat.asia/signals/all/#sig-india-heatwave-calamity-2026) Commitment · latest development August 2026
 - [World Bank: extreme heat already costs jobs and growth in South Asia's cities](https://beattheheat.asia/signals/all/#sig-world-bank-livable-future-2026) Finding · latest development 29 July 2026
@@ -548,13 +549,17 @@ Older records, newest first. Each opens here with its evidence; without JavaScri
 - [Heat, lost wages and kidney symptoms among informal workers in India](https://beattheheat.asia/signals/all/#sig-iied-heat-wages-kidney-2026) Finding · latest development July 2026
 - [Crop insurance claims still pending](https://beattheheat.asia/signals/all/#sig-pmfby-pending-claims-2026) Finding · latest development July 2026
 - [Heat and food prices in India: effects that last for months](https://beattheheat.asia/signals/all/#sig-cetex-india-food-inflation-2026) Finding · latest development June 2026
+- [A Convention on decent work in the platform economy](https://beattheheat.asia/signals/all/#sig-ilo-platform-economy-convention-2026) Commitment · latest development June 2026
 - [Nearly all outdoor workers surveyed in Viet Nam's two largest cities report heat-related health problems](https://beattheheat.asia/signals/all/#sig-viet-nam-outdoor-workers-2026) Finding · latest development June 2026
 - [Extreme heat and agriculture: the FAO-WMO joint report](https://beattheheat.asia/signals/all/#sig-fao-wmo-extreme-heat-agriculture-2026) Finding · latest development May 2026
 - [April's pre-monsoon heatwave was made three times more likely](https://beattheheat.asia/signals/all/#sig-south-asia-pre-monsoon-2026) Finding · latest development May 2026
+- [India's labour ministry issues a nationwide heatwave advisory for workers](https://beattheheat.asia/signals/all/#sig-india-labour-heatwave-advisory-2026) Guidance · latest development 28 April 2026
 - [Haryana's first cold-chain development policy](https://beattheheat.asia/signals/all/#sig-haryana-cold-chain-policy-2026) Commitment · latest development April 2026
 - [Bangladesh adopts its Health National Adaptation Plan](https://beattheheat.asia/signals/all/#sig-bangladesh-hnap-2026) Commitment · latest development 31 March 2026
+- [Odisha bars outdoor labour in the hottest hours](https://beattheheat.asia/signals/all/#sig-odisha-midday-outdoor-work-2026) Commitment · latest development March 2026
 - [Singapore sets up a Heat Resilience Policy Office and funds heat research](https://beattheheat.asia/signals/all/#sig-singapore-heat-office-2026) Commitment · latest development March 2026
 - [A South Asia climate-health desk and a heat research consortium](https://beattheheat.asia/signals/all/#sig-south-asia-climate-health-desk-2026) Commitment · latest development 20 February 2026
+- [The EU narrows its corporate due diligence directive](https://beattheheat.asia/signals/all/#sig-eu-omnibus-csddd-2026) Commitment · latest development February 2026
 - [Adaptation finance covers a fraction of what is needed](https://beattheheat.asia/signals/all/#sig-adaptation-gap-2026) Finding · latest development 2026
 - [Bangkok's heat plan opens 304 cooling centres](https://beattheheat.asia/signals/all/#sig-bangkok-heat-plan-2026) Commitment · latest development 2026
 - [The presidency's health theme: Dynamic and Resilient Health Systems](https://beattheheat.asia/signals/all/#sig-cop31-health-theme-2026) Commitment · latest development 2026
@@ -564,11 +569,17 @@ Older records, newest first. Each opens here with its evidence; without JavaScri
 - [The Extreme Heat Risk Governance Framework is piloted in Cambodia, Barbados and Senegal](https://beattheheat.asia/signals/all/#sig-heat-governance-pilots-2026) Commitment · latest development 2026
 - [Air conditioners and India's coming peak](https://beattheheat.asia/signals/all/#sig-iecc-india-ac-peak-2026) Finding · latest development 2026
 - [Maharashtra sets up a Centre of Excellence for heat resilience and sustainable cooling](https://beattheheat.asia/signals/all/#sig-maharashtra-heat-coe) Commitment · latest development 2026
+- [Mumbai's climate budget names urban heat among five key risks](https://beattheheat.asia/signals/all/#sig-mumbai-climate-budget-2026) Finding · latest development 2026
 - [India's Heat Resilient Cities Framework](https://beattheheat.asia/signals/all/#sig-niua-heat-resilient-cities-2026) Guidance · latest development 2026
+- [Indonesia's bank climate risk assessment](https://beattheheat.asia/signals/all/#sig-ojk-climate-risk-banking-2026) Guidance · latest development 2026
+- [Singapore's buildings and the energy efficiency target](https://beattheheat.asia/signals/all/#sig-singapore-bca-efficiency-2026) Finding · latest development 2026
+- [A Five Eyes assessment of cascading climate security risks](https://beattheheat.asia/signals/all/#sig-uk-climate-security-five-eyes-2026) Commitment · latest development 2026
 - [Tamil Nadu and the UK set up a Heat Resilience Centre for the state](https://beattheheat.asia/signals/all/#sig-tamil-nadu-heat-resilience-centre) Commitment · latest development November 2025
 - [Bangladesh's first urban heatwave action plan, for Narayanganj](https://beattheheat.asia/signals/all/#sig-narayanganj-hap) Commitment · latest development 22 September 2025
+- [Singapore extends most climate reporting timelines](https://beattheheat.asia/signals/all/#sig-singapore-climate-reporting-timelines-2025) Commitment · latest development August 2025
 - [Viet Nam's National Cooling Action Plan](https://beattheheat.asia/signals/all/#sig-vn-cooling-plan-2025) Commitment · latest development August 2025
 - [Delhi's rebate for efficient air conditioners and fans](https://beattheheat.asia/signals/all/#sig-delhi-ac-rebate-2025) Commitment · latest development June 2025
+- [India eases BRSR Core value-chain reporting](https://beattheheat.asia/signals/all/#sig-sebi-brsr-core-value-chain-2025) Commitment · latest development March 2025
 - [A district cooling roadmap for India](https://beattheheat.asia/signals/all/#sig-bee-district-cooling-roadmap-2025) Guidance · latest development 2025
 - [India's tighter air conditioner standards and the peak](https://beattheheat.asia/signals/all/#sig-clasp-india-ac-standards-2025) Finding · latest development 2025
 - [Temperature moves India's vegetable prices more than rain](https://beattheheat.asia/signals/all/#sig-rbi-vegetable-prices-2025) Finding · latest development 2025
@@ -581,12 +592,12 @@ Where the commitments stand
 
 ## From promise to proof, deliverable by deliverable
 
-Of 39 deliverables in 27 commitments tracked here, among 53 records in all (27 commitments, 2 gatherings, 20 findings, 4 guidances). This is a selection of developments the site has checked, not a census of the region.
+Of 46 deliverables in 34 commitments tracked here, among 64 records in all (34 commitments, 2 gatherings, 22 findings, 6 guidances). This is a selection of developments the site has checked, not a census of the region.
 
-- 11
+- 12
 **Announced** Said in public. A weak signal on its own: announcements happen whether or not anything follows. 1 of these rests on secondary reports only.
-- 15
-**Adopted** Made formal: a plan approved, a rule changed, an office set up. 3 of these rest on secondary reports only. 1 not verified by a content check.
+- 21
+**Adopted** Made formal: a plan approved, a rule changed, an office set up. 5 of these rest on secondary reports only. 1 not verified by a content check.
 - 8
 **Funded** Money committed to it, whether or not the amount is public. 4 of these rest on secondary reports only.
 - 5
@@ -606,15 +617,15 @@ Records tracked here for each place, in alphabetical order, and when the weekly 
 
 - [2 Bangladesh](https://beattheheat.asia/signals/?place=bangladesh)Searched 21 November 2026
 - [2 Cambodia](https://beattheheat.asia/signals/?place=cambodia)Searched 21 November 2026
-- [19 India](https://beattheheat.asia/signals/?place=india)Searched 21 November 2026
-- [1 Indonesia](https://beattheheat.asia/signals/?place=indonesia)Searched 21 November 2026
+- [24 India](https://beattheheat.asia/signals/?place=india)Searched 21 November 2026
+- [2 Indonesia](https://beattheheat.asia/signals/?place=indonesia)Searched 21 November 2026
 - [0 Lao PDR](https://beattheheat.asia/signals/?place=lao)Searched 21 November 2026
 - [1 Malaysia](https://beattheheat.asia/signals/?place=malaysia)Searched 21 November 2026
 - [0 Myanmar](https://beattheheat.asia/signals/?place=myanmar)Searched 21 November 2026
 - [0 Nepal](https://beattheheat.asia/signals/?place=nepal)Searched 21 November 2026
 - [0 Pakistan](https://beattheheat.asia/signals/?place=pakistan)Searched 21 November 2026
 - [2 Philippines](https://beattheheat.asia/signals/?place=philippines)Searched 21 November 2026
-- [2 Singapore](https://beattheheat.asia/signals/?place=singapore)Searched 21 November 2026
+- [4 Singapore](https://beattheheat.asia/signals/?place=singapore)Searched 21 November 2026
 - [0 Sri Lanka](https://beattheheat.asia/signals/?place=sri-lanka)Searched 21 November 2026
 - [4 Thailand](https://beattheheat.asia/signals/?place=thailand)Searched 21 November 2026
 - [1 Viet Nam](https://beattheheat.asia/signals/?place=viet-nam)Searched 21 November 2026

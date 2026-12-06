@@ -633,6 +633,7 @@ md.push(require("./wb-heat-text.js").md(SITE));
 md.push(require("./heat-reports-text.js").md(SITE));
 md.push(require("./heat-security-text.js").md(SITE));
 md.push(require("./esg-workplace-text.js").md(SITE));
+md.push(require("./new-reads.js").md(SITE));
 { const FL = require("./fund-lenses-text.js"); md.push(FL.lensesMd(SITE)); FL.PAGES.forEach(p => md.push(FL.md(p, SITE))); }
 { const SL = require("./system-lenses-text.js"); SL.PAGES.forEach(p => md.push(SL.md(p, SITE))); }
 md.push(require("./build-disability-heat.js").md(SITE));
@@ -728,7 +729,7 @@ require("./build-print")().then(list => {
   console.log("Wrote", list.length, "printable one-pagers");
   // last of all, once every page exists: one navigation on every page
   require("./build-ticker.js");
-  require("./growth-dates.js"); require("./news-status.js"); require("./build-pages.js"); require("./build-everything.js")({ llms: true }); require("./build-nav.js")(); require("./shorts/embed.js"); require("./explainers/embed.js");
+  require("./growth-dates.js"); require("./news-status.js"); require("./build-pages.js"); require("./new-reads.js").fill(esc); require("./build-everything.js")({ llms: true }); require("./build-nav.js")(); require("./shorts/embed.js"); require("./explainers/embed.js");
   // the sitemap lists every page that exists, so new sections never go missing from search engines
   {
     const urls = [], skip = /^(tools|media|node_modules|research|data|images|feeds|\.git|\.github|\.claude|\.agents)$/;

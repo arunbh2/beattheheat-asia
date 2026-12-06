@@ -118,7 +118,7 @@ Sources: [Vellingiri et al., 2020: Combating Climate Change-induced Heat Stress:
 
 [See it on the map](https://beattheheat.asia/#break-coolbydesign) · [Who works on this](https://beattheheat.asia/heat-network/?action=coolbydesign)
 
-Moving now [Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial](https://beattheheat.asia/signals/#sig-cop31-cooling-ministerial-2026) (Funded, original checked, 16 November 2026); [The Antalya Compact for Energy Efficient Buildings opens for endorsement](https://beattheheat.asia/signals/#sig-cop31-antalya-compact-2026) (Announced, original checked, 29 October 2026) · [All 6 on Signals](https://beattheheat.asia/signals/?lever=coolbydesign)
+Moving now [Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial](https://beattheheat.asia/signals/#sig-cop31-cooling-ministerial-2026) (Funded, original checked, 16 November 2026); [The Antalya Compact for Energy Efficient Buildings opens for endorsement](https://beattheheat.asia/signals/#sig-cop31-antalya-compact-2026) (Announced, original checked, 29 October 2026) · [All 7 on Signals](https://beattheheat.asia/signals/?lever=coolbydesign)
 
 ## Green, cool cities
 
@@ -322,7 +322,7 @@ Illustrative drawing of the watch-out above: an outdoor cleaner sweeping in the 
 
 [See it on the map](https://beattheheat.asia/#break-heatrules) · [Who works on this](https://beattheheat.asia/heat-network/?action=heatrules)
 
-Moving now [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026) (Adopted, original checked, 1 December 2026); [The Philippines issues guidelines on heat stress at work and on compensation for heat illness](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) (Adopted, reported, 27 October 2026) · [All 6 on Signals](https://beattheheat.asia/signals/?lever=heatrules)
+Moving now [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026) (Adopted, original checked, 1 December 2026); [The Philippines issues guidelines on heat stress at work and on compensation for heat illness](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) (Adopted, reported, 27 October 2026) · [All 12 on Signals](https://beattheheat.asia/signals/?lever=heatrules)
 
 ## Income protection in heatwaves
 
@@ -352,7 +352,7 @@ Sources: [CGAP, 2026: Confronting the climate and health nexus: lessons from SEW
 
 [See it on the map](https://beattheheat.asia/#break-heatcash) · [Who works on this](https://beattheheat.asia/heat-network/?action=heatcash)
 
-Moving now [The Philippines issues guidelines on heat stress at work and on compensation for heat illness](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) (Adopted, reported, 27 October 2026); [Nearly all outdoor workers surveyed in Viet Nam's two largest cities report heat-related health problems](https://beattheheat.asia/signals/#sig-viet-nam-outdoor-workers-2026) (Finding, June 2026)
+Moving now [The Philippines issues guidelines on heat stress at work and on compensation for heat illness](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) (Adopted, reported, 27 October 2026); [India lists heatwaves among notified disasters](https://beattheheat.asia/signals/#sig-india-heatwave-notified-disaster-2026) (Adopted, original checked, 4 August 2026) · [All 5 on Signals](https://beattheheat.asia/signals/?lever=heatcash)
 
 ## Social protection floors
 
@@ -572,7 +572,7 @@ Sources: [Red Cross Red Crescent Climate Centre, 2024](https://www.climatecentre
 
 [See it on the map](https://beattheheat.asia/#break-anticipatory) · [Who works on this](https://beattheheat.asia/heat-network/?action=anticipatory)
 
-Moving now [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) (Finding, December 2026); [COP31 opens in Antalya](https://beattheheat.asia/signals/#sig-cop31-2026) (Gathering, 9 November 2026) · [All 14 on Signals](https://beattheheat.asia/signals/?lever=anticipatory)
+Moving now [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) (Finding, December 2026); [COP31 opens in Antalya](https://beattheheat.asia/signals/#sig-cop31-2026) (Gathering, 9 November 2026) · [All 15 on Signals](https://beattheheat.asia/signals/?lever=anticipatory)
 
 ## Heat-smart lending
 
@@ -683,7 +683,7 @@ Sources: [Energy Efficiency Services Limited, 2026: EESL Corporate Presentation 
 
 [See it on the map](https://beattheheat.asia/#break-efficientac)
 
-Moving now [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) (Delivered, original checked, August 2026); [Green public procurement for room air conditioners in ASEAN](https://beattheheat.asia/signals/#sig-ace-asean-ac-green-procurement-2026) (Guidance, July 2026) · [All 7 on Signals](https://beattheheat.asia/signals/?lever=efficientac)
+Moving now [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) (Delivered, original checked, August 2026); [Green public procurement for room air conditioners in ASEAN](https://beattheheat.asia/signals/#sig-ace-asean-ac-green-procurement-2026) (Guidance, July 2026) · [All 8 on Signals](https://beattheheat.asia/signals/?lever=efficientac)
 
 ## Heat-tolerant seed that farmers can get and want
 

@@ -98,10 +98,10 @@ Developments on Signals that bear on this lens, newest first, with the furthest 
 - [Green public procurement for room air conditioners in ASEAN](https://beattheheat.asia/signals/#sig-ace-asean-ac-green-procurement-2026) Guidance · latest development July 2026
 - [Haryana's first cold-chain development policy](https://beattheheat.asia/signals/#sig-haryana-cold-chain-policy-2026) Adopted, original checked · latest development April 2026
 - [Air conditioners and India's coming peak](https://beattheheat.asia/signals/#sig-iecc-india-ac-peak-2026) Finding · latest development 2026
+- [Singapore's buildings and the energy efficiency target](https://beattheheat.asia/signals/#sig-singapore-bca-efficiency-2026) Finding · latest development 2026
 - [Viet Nam's National Cooling Action Plan](https://beattheheat.asia/signals/#sig-vn-cooling-plan-2025) Announced, original checked · latest development August 2025
-- [Delhi's rebate for efficient air conditioners and fans](https://beattheheat.asia/signals/#sig-delhi-ac-rebate-2025) Adopted, original checked · latest development June 2025
 
-[All 9 on Signals](https://beattheheat.asia/signals/?topic=cooling)
+[All 10 on Signals](https://beattheheat.asia/signals/?topic=cooling)
 
 ## What these documents do not yet see
 

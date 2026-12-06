@@ -5,7 +5,7 @@ updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 138 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 139 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-138 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 13 connections documented and 19 questions opened. Beneath them, 1,157 works the commons draws on carry a publication date, and 808 are still being dated.
+139 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,157 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -157,6 +157,34 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Corporate%20ESG%20and%20workplace%20heat%20law%2C%20read%20side%20by%20side&ref=g-esg-workplace-1#way-share)
+
+Connection documented · Institutions and plans
+
+### The laws, rules and reports behind the newest pages, on News and Signals
+
+Added 6 December 2026 · A list of the documents behind the newest sections on /news/, and new Signals records on workplace heat rules, corporate reporting, disaster finance and cooling 6 December 2026
+
+Why it matters our readingReaders who follow the news can see the laws, regulations, policies and reports the newest sections read, and follow the commitments among them step by step on Signals.
+
+- South and Southeast Asia
+
+ReviewA document is listed only once it opened in the source check with its words found; each Signals record stands on terms the check found. 31 checked · 26 confirmed · 5 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** Which laws, rules, policies and reports do the newest sections rest on, and which of them are commitments worth following?
+- **The search.** 31 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 26 confirmed, and 5 could not be (2 blocked automated reading, 3 did not show the expected text).
+
+- **What is still open.** Documents that could not be checked automatically are not listed.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-esg-workplace//link-check.json)
+
+[Follow the commitments on Signals](https://beattheheat.asia/signals/)
+[Behind the newest pages](https://beattheheat.asia/news/#new-reads)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20laws%2C%20rules%20and%20reports%20behind%20the%20newest%20pages%2C%20on%20News%20and%20Signals&ref=g-news-reads-1#way-share)
 
 Connection documented · Institutions and plans
 

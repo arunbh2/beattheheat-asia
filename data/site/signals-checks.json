@@ -515,6 +515,21 @@
     "status": "OK"
    }
   ],
+  "https://ojk.go.id/en/Publikasi/Roadmap-dan-Pedoman/Perbankan/Pages/Climate-Risk-and-Banking-Resilience-Assessment-2026.aspx": [
+   {
+    "kind": "content",
+    "batch": "2026-12-fund-lenses",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "Climate Risk and Banking Resilience Assessment (CBRA)": true,
+     "resilience against transition and physical risks": true
+    },
+    "passages": {
+     "resilience against transition and physical risks": "CBRA publication reflects OJK's commitment in ensuring that the national banking actively partakes in campaigning for the low-carbon economy transformation in addition to enhancing resilience against transition and physical risks from climate changes."
+    }
+   }
+  ],
   "https://rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=23390": [
    {
     "kind": "content",
@@ -543,6 +558,27 @@
     "passages": {
      "(Rs. in crore)": "…rom 2021-22 to 2025-26 under PMFBY and RWBCIS in the States of Madhya Pradesh and Maharashtra (as on 30.06.2026) are given below: (Rs. in crore) State Claims Reported Claims Paid Claims Pending Madhya Pradesh 7,716.17 6,374.14 1,342.03 Maharashtra 27,513.15 27,289.82 223.24…"
     }
+   }
+  ],
+  "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2541_Ql0SOe.pdf?source=lsapps": [
+   {
+    "kind": "content",
+    "batch": "2026-12-fund-lenses",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "Ministry of Home Affairs has included heatwaves and lightning in the list of notified natural calamities": true,
+     "Heat Wave Mitigation Projects are eligible under the Disaster Mitigation Funds": true
+    },
+    "passages": {
+     "Ministry of Home Affairs has included heatwaves and lightning in the list of notified natural calamities": "Based on these recommendations, the Ministry of Home Affairs has included heatwaves and lightning in the list of notified natural calamities under the Operational Guidelines for Administration of the State Disaster Response Fund (SDRF) and National Disaster Response Fun…"
+    }
+   },
+   {
+    "kind": "link",
+    "batch": "research/2026-11/go-live",
+    "checked": "2026-11-07",
+    "status": "OK"
    }
   ],
   "https://sdma.maharashtra.gov.in/en/about/": [
@@ -1068,6 +1104,25 @@
     }
    }
   ],
+  "https://www.acra.gov.sg/news-events/news-announcements/887/": [
+   {
+    "kind": "content",
+    "batch": "2026-12-esg-workplace",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "Extended Timelines": true,
+     "Scope 1 and 2": true,
+     "Extended timelines": true,
+     "Scope 1 and Scope 2": false,
+     "STI": true,
+     "ISSB": true
+    },
+    "passages": {
+     "Scope 1 and 2": "All listed companies will continue to report Scope 1 and 2 greenhouse gas (GHG) emissions from the financial year (FY) commencing on or after 1 January 2025, while Straits Times Index (STI…"
+    }
+   }
+  ],
   "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya": [
    {
     "kind": "content",
@@ -1110,6 +1165,32 @@
     },
     "passages": {
      "peak electricity load by 8–10 GW": "By 2030, the new efficiency standards could reduce India’s peak electricity load by 8–10 GW, avoiding the need for more than 20 large coal power plants."
+    }
+   }
+  ],
+  "https://www.cliffordchance.com/insights/resources/blogs/business-and-human-rights-insights/2026/02/omnibus-i-the-european-union-concludes-csddd-and-csrd-reforms.html": [
+   {
+    "kind": "content",
+    "batch": "2026-12-esg-workplace",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "2029": true,
+     "Omnibus I": true,
+     "CSDDD": true,
+     "CSRD": true,
+     "5,000 employees": true,
+     "EUR 1.5 billion": true,
+     "€1.5 billion": false,
+     "civil liability": true,
+     "3%": true
+    },
+    "passages": {
+     "Omnibus I": "Background The Omnibus I package was first proposed on 26 February 2025, addressing proposed simplification amendments to the EU sustainability reporting and due diligence rules as well as the EU carbon border adjustment mechanism ( CBAM ).",
+     "CSDDD": "The CSDDD, as part of this set of rules, had been finalised, and passed into law less than a year earlier on 24 May 2024, after two years of prior negotiation between the EU institutions.",
+     "5,000 employees": "…f the CSDDD Agreed amended scope of the CSDDD EU companies Over 1,000 employees and Over EUR 450 million global net turnover Over 5,000 employees and Over EUR 1.5 billion global net turnover Non‑EU companies Over EUR 450 million net turnover in the EU Over EUR 1.5 billion ne…",
+     "EUR 1.5 billion": "…d scope of the CSDDD EU companies Over 1,000 employees and Over EUR 450 million global net turnover Over 5,000 employees and Over EUR 1.5 billion global net turnover Non‑EU companies Over EUR 450 million net turnover in the EU Over EUR 1.5 billion net turnover in the EU Comp…",
+     "civil liability": "CSDDD Significant changes have been made to the CSDDD, particularly in reducing its scope of application, the removal of any obligations regarding a climate transition plan, and the removal of an EU-wide civil liability regime."
     }
    }
   ],
@@ -1298,6 +1379,24 @@
     }
    }
   ],
+  "https://www.gov.uk/government/publications/uk-special-representative-for-climate-security-terms-of-reference/uk-special-representative-for-climate-security-terms-of-reference": [
+   {
+    "kind": "content",
+    "batch": "2026-12-heat-security",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "Special Representative for Climate Security": true,
+     "Five Eyes joint threat assessment and scenario exercise": true,
+     "cascading security consequences across multiple countries and regions": true
+    },
+    "passages": {
+     "Special Representative for Climate Security": "…OV.UK Search GOV.UK Search Search GOV.UK Search Home Environment Climate change and energy Climate change international action UK Special Representative for Climate Security: terms of reference Foreign, Commonwealth & Development Office Policy paper UK Special Representative for Climate Security: terms…",
+     "Five Eyes joint threat assessment and scenario exercise": "Support (with Joint Intelligence Organisation, Met Office and Defence Science and Technology Lab (DSTL)) Five Eyes joint threat assessment and scenario exercise on impacts of a near-term strategic risk (e.g. food systems, water stress, melting ice/permafrost, critical supply chains) where…",
+     "cascading security consequences across multiple countries and regions": "…isk (e.g. food systems, water stress, melting ice/permafrost, critical supply chains) where climate and nature impacts could have cascading security consequences across multiple countries and regions, focussing on material threats where national security communities can engage and drive action. ii."
+    }
+   }
+  ],
   "https://www.ifrc.org/sites/default/files/2026-10/IFRC%20COP31%20Call%20to%20Action.pdf": [
    {
     "kind": "content",
@@ -1340,6 +1439,42 @@
      "Nearly a fifth (18.7%) reported such symptoms": "Nearly a fifth (18.7%) reported such symptoms.",
      "US$78 billion in lost wages": "The nationwide cost of heat-related kidney problems, combined with employees’ reduced ability to work during heatwaves, is estimated to be US$78 billion in lost wages – equivalent to 1.99% of India’s GDP in 2024.",
      "equivalent to 1.99% of India": "The nationwide cost of heat-related kidney problems, combined with employees’ reduced ability to work during heatwaves, is estimated to be US$78 billion in lost wages – equivalent to 1.99% of India’s GDP in 2024."
+    }
+   }
+  ],
+  "https://www.ilo.org/sites/default/files/2026-06/ILC114-Instrument%20C.193-EN.pdf": [
+   {
+    "kind": "content",
+    "batch": "2026-12-esg-workplace",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "platform economy": true,
+     "Convention": true,
+     "occupational safety and health": true,
+     "platform workers": true
+    },
+    "passages": {
+     "platform economy": "193  Texts adopted International Labour Conference – 114th Session, Geneva, 2026 Convention concerning decent work in the platform economy (12 June 2026) The General Conference of the International Labour Organization, Having been convened in Geneva by the Governing B…",
+     "Convention": "193  Texts adopted International Labour Conference – 114th Session, Geneva, 2026 Convention concerning decent work in the platform economy (12 June 2026) The General Conference of the International Labour Organization, Ha…",
+     "occupational safety and health": "Occupational safety and health Article 4 1.",
+     "platform workers": "Remuneration does not include any compensation for expenses or other costs incurred by digital platform workers in carrying out their work."
+    }
+   }
+  ],
+  "https://www.indiabudget.gov.in/doc/16fcvol1.pdf": [
+   {
+    "kind": "content",
+    "batch": "2026-12-fund-lenses",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "we have recommended the inclusion of heatwaves and lightning among the national disasters": true,
+     "major head (MH) 2245": true
+    },
+    "passages": {
+     "we have recommended the inclusion of heatwaves and lightning among the national disasters": "Finally, in response to requests from various 28 Chapter 2: Issues and Approaches stakeholders and recognizing the existence of sound evidence, we have recommended the inclusion of heatwaves and lightning among the national disasters.",
+     "major head (MH) 2245": "For arriving at the figures related to expenditure on disaster relief, the States’ expenditure booked under major head (MH) 2245 for the period 2011‑2024 (excluding the COVID‑19 years of 2020‑21 and 2021‑2022) was taken."
     }
    }
   ],
@@ -1416,6 +1551,22 @@
     "terms": {
      "2035": true,
      "Antalya Compact": true
+    }
+   }
+  ],
+  "https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Environment/Docs/English_CB%20FY%202026-27.pdf": [
+   {
+    "kind": "content",
+    "batch": "2026-12-fund-lenses",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "an estimated ₹20,730.04 crore has been identified as climate-aligned": true,
+     "urban heat, urban flooding, air pollution, coastal risk, and landslides, are five key climate risks": true
+    },
+    "passages": {
+     "an estimated ₹20,730.04 crore has been identified as climate-aligned": "The BMC has allocated ₹48,164.28 crore towards capital expenditure, of which an estimated ₹20,730.04 crore has been identified as climate-aligned, which is 43.04% of the total capital expenditure budget.",
+     "urban heat, urban flooding, air pollution, coastal risk, and landslides, are five key climate risks": "In Mumbai, urban heat, urban flooding, air pollution, coastal risk, and landslides, are five key climate risks."
     }
    }
   ],
@@ -1509,6 +1660,26 @@
     }
    }
   ],
+  "https://www.newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm": [
+   {
+    "kind": "content",
+    "batch": "2026-12-esg-workplace",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "11 am to 3 pm": true,
+     "outdoor": true,
+     "11 am and 3 pm": true,
+     "outdoor labour": true,
+     "Odisha": true
+    },
+    "passages": {
+     "11 am to 3 pm": "…month onwards, the state government on Monday announced restriction in outdoor work for workers and labourers for four hours from 11 am to 3 pm, with effect from April 1.",
+     "outdoor": "…HUBANESWAR: With summer expected to turn harsher from next month onwards, the state government on Monday announced restriction in outdoor work for workers and labourers for four hours from 11 am to 3 pm, with effect from April 1.",
+     "11 am and 3 pm": "As per the department guideline, outdoor strenuous work will be restricted for labourers across all sectors between 11 am and 3 pm from April 1 to June 15 to protect them from heat-related problems, especially during heatwave conditions."
+    }
+   }
+  ],
   "https://www.newswatchplus.ph/2026/10/28/dole-releases-advisory-on-safety-protocols-during-el-nino/": [
    {
     "kind": "content",
@@ -1542,6 +1713,36 @@
      "Emissions Gap": "UNEP Emissions Gap report 2026 | PBL Netherlands Environmental Assessment Agency Skip to main content View the site in Dutch Nederlands PBL Netherla…",
      "overshoot": "…ove pre-industrial levels, urgent and stringent cuts to greenhouse emissions are needed to minimize the magnitude and duration of overshoot and return to 1.5°C by the end of the century, a new UNEP report finds.",
      "Point of Return": "The Emissions Gap Report 2026: The Point of Return looks at a ‘lowest possible’ 1.5°C overshoot scenario, in which peak warming by around the middle of the century is limited to 1.7-1.8°C and global temperature rise is returned to or below 1.5°C by 2100, with a 50 per cent chance."
+    }
+   }
+  ],
+  "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2256186&reg=3&lang=1": [
+   {
+    "kind": "content",
+    "batch": "2026-11-heat-network",
+    "checked": "2026-11-17",
+    "status": "OK",
+    "terms": {
+     "Heatwave": true,
+     "Labour": true
+    },
+    "passages": {
+     "Heatwave": "…ncouraged to undertake awareness campaigns at labour chowks and public places, along with display of posters and banners carrying heatwave safety messages and emergency contact details. /span> /span> /p> p style=\"margin-left:0cm; margin-right:0cm; text-align:justify\">…",
+     "Labour": "…ont-size:16px\">Special attention has been recommended for construction workers, brick kiln workers, daily wage earners and casual labourers."
+    }
+   },
+   {
+    "kind": "content",
+    "batch": "2026-12-fund-lenses",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "Issues Nationwide Heatwave Advisory to Protect Workers and Labourers": true,
+     "provision for rest areas and cooling of work places": true
+    },
+    "passages": {
+     "Issues Nationwide Heatwave Advisory to Protect Workers and Labourers": "…हिन्दी, Gujarati, Kannada, Malayalam Share -- words | -- min read Ministry of Labour & Employment Ministry of Labour & Employment Issues Nationwide Heatwave Advisory to Protect Workers and Labourers Posted On: 28 APR 2026 1:54PM by PIB Delhi The Ministry of Labour & Employment has issued advisories to all States/UTs and its at…",
+     "provision for rest areas and cooling of work places": "…e-scheduling of working hours for employees / workers in different sectors Ensuring adequate drinking water facilities and making provision for rest areas and cooling of work places Making provision for emergency ice packs and heat illness prevention material for working conditions requiring such facilities in…"
     }
    }
   ],
@@ -1586,6 +1787,32 @@
      "employers": "Legal Realities of Workplace Heat Stress 24 September 2026 Headnote: This Update examines employers’ legal obligations in respect of workplace heat stress in Malaysia, with particular reference to the DOSH Guidelines on Heat Stress Management at Workplace 2016.",
      "Malaysia": "Legal Realities of Workplace Heat Stress 24 September 2026 Headnote: This Update examines employers’ legal obligations in respect of workplace heat stress in Malaysia, with particular reference to the DOSH Guidelines on Heat Stress Management at Workplace 2016.",
      "HIRARC": "It sets out the structured HIRARC compliance framework – covering hazard identification, WBGT-based risk assessment, tiered control measures, record-keeping, and training – applicable across all industries, including corporate and service-sector settings with outdoor-facing roles."
+    }
+   }
+  ],
+  "https://www.sebi.gov.in/sebi_data/attachdocs/mar-2025/1743159419610.pdf": [
+   {
+    "kind": "content",
+    "batch": "2026-12-esg-workplace",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "assurance or assessment": true,
+     "voluntary basis": true,
+     "Assurance or Assessment": true,
+     "value chain": true,
+     "voluntary": true,
+     "top 250": true,
+     "two percent": false,
+     "2%": true
+    },
+    "passages": {
+     "assurance or assessment": "…l the recognized Stock Exchanges Dear Sir/Madam, Sub: Measures to facilitate ease of doing business with respect to framework for assurance or assessment, ESG disclosures for value chain, and introduction of voluntary disclosure on green credits.",
+     "voluntary basis": "Para 3.4.1 of the aforementioned master circular shall read as: “ESG disclosures for the value chain shall be applicable to the top 250 listed entities (by market capitalization), on a voluntary basis from FY 202526.” 3.13.",
+     "Assurance or Assessment": "…l the recognized Stock Exchanges Dear Sir/Madam, Sub: Measures to facilitate ease of doing business with respect to framework for assurance or assessment, ESG disclosures for value chain, and introduction of voluntary disclosure on green credits.",
+     "value chain": "In order to facilitate ease of doing business, provide additional time to listed entities and their value chain partners for setting up measurement and reporting systems and avoid unintended impact on small businesses in terms of cost and co…",
+     "voluntary": "Para 3.4.1 of the aforementioned master circular shall read as: “ESG disclosures for the value chain shall be applicable to the top 250 listed entities (by market capitalization), on a voluntary basis from FY 202526.” 3.13.",
+     "top 250": "…024 – 25 2025 – 26 2026 – 27 Applicability of BRSR Core to top listed entities (by market capitalization) Top 150 listed entities Top 250 listed entities Top 500 listed entities Top 1000 listed entities Page 2 of 4 3.7."
     }
    }
   ],
@@ -1879,6 +2106,22 @@
     "batch": "research/2026-11/go-live",
     "checked": "2026-11-07",
     "status": "OK"
+   }
+  ],
+  "https://www1.bca.gov.sg/resources/newsroom/new-bca-study-confirms-80--energy-efficiency-target-is-within-reach-for-singapore-s-built-environment-sector/": [
+   {
+    "kind": "content",
+    "batch": "2026-12-fund-lenses",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "achieved 72% improvement in energy efficiency from 2005 levels": true,
+     "More than 40 buildings in Singapore have adopted ACTs": true
+    },
+    "passages": {
+     "achieved 72% improvement in energy efficiency from 2005 levels": "…o have best-in-class buildings improve energy efficiency by 80% compared to 2005 levels by 2030, our best-in-class buildings have achieved 72% improvement in energy efficiency from 2005 levels thus far.",
+     "More than 40 buildings in Singapore have adopted ACTs": "More than 40 buildings in Singapore have adopted ACTs to date 3."
+    }
    }
   ]
  }
