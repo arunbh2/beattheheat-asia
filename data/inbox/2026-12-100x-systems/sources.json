@@ -1,0 +1,75 @@
+[
+ {
+  "type": "source",
+  "id": "nx-iied-too-hot",
+  "title": "Too hot to work, too poor to rest: quantifying the cost of heat-related loss and damage for India's informal workers (report)",
+  "publisher": "International Institute for Environment and Development (IIED)",
+  "year": 2026,
+  "kind": "independent",
+  "doc": "primary",
+  "tier": 3,
+  "page": "/understand/food-and-agriculture/",
+  "url": "https://www.iied.org/sites/default/files/pdfs/2026-07/22750iied.pdf",
+  "expect": [
+   "survey of 538 informal worker households across three heat-exposed cities",
+   "Agra, Ajmer and Delhi",
+   "18.7% of workers reported symptoms consistent with AKI",
+   "15.59 billion workdays and US$78.02 billion in lost wages each year",
+   "close to 2% of GDP"
+  ],
+  "note": "Staged for Phase 2 of the newest pages, 100x: the primary text behind a line on a system lens or /heat-and-security/, or a lead probed for heat, checked before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "nx-iecc-ac-paper",
+  "title": "Beating the heat: how air conditioner efficiency standards help India avert power shortages and cut consumer bills (working paper, May 2026)",
+  "publisher": "India Energy and Climate Center, UC Berkeley",
+  "year": 2026,
+  "kind": "independent",
+  "doc": "primary",
+  "tier": 3,
+  "page": "/understand/cooling-trap/",
+  "url": "https://iecc.gspp.berkeley.edu/wp-content/uploads/2026/05/IECC-Beating-the-Heat-AC-Efficiency-Report-May26.pdf",
+  "expect": [
+   "AC-driven peak demand could reach 120 GW by 2030 and 180 GW by 2035",
+   "Even with all under-construction generation and storage projects online, power shortages are expected as early as 2028"
+  ],
+  "note": "Staged for Phase 2 of the newest pages, 100x: the primary text behind a line on a system lens or /heat-and-security/, or a lead probed for heat, checked before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "nx-nsu-poultry-abstract",
+  "title": "Saving the Poultry Industry in Bangladesh: Appropriate Technology for Controlling the Ambient Temperature of Poultry Sheds with Corrugated-Iron Roof by Paint Coating (abstract as registered with Crossref)",
+  "publisher": "Journal of Development and Social Engineering, via Crossref",
+  "year": 2023,
+  "kind": "independent",
+  "doc": "copy",
+  "tier": 3,
+  "page": "/understand/food-and-agriculture/",
+  "url": "https://api.crossref.org/works/10.3126/jdse.v9i01.70609",
+  "expect": [
+   "Heat accumulation was significantly reduced by coating corrugated-iron sheets with red rust-proofing",
+   "Painting the poultry sheds with red rust-proof paint could be a viable mitigation measure"
+  ],
+  "note": "Staged for Phase 2 of the newest pages, 100x: the primary text behind a line on a system lens or /heat-and-security/, or a lead probed for heat, checked before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "nx-au-senate-cra",
+  "title": "Senate Environment and Communications References Committee: report on the climate risk assessment",
+  "publisher": "Parliament of Australia",
+  "year": 2025,
+  "kind": "official",
+  "doc": "primary",
+  "tier": 1,
+  "page": "/heat-and-security/",
+  "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/CRA48P/Report",
+  "expect": [
+   "Climate Risk Assessment",
+   "heat",
+   "heatwave",
+   "extreme heat"
+  ],
+  "note": "Staged for Phase 2 of the newest pages, 100x: the primary text behind a line on a system lens or /heat-and-security/, or a lead probed for heat, checked before the site uses it. Not published from the inbox."
+ }
+]

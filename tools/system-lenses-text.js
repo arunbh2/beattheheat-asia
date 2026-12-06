@@ -25,11 +25,17 @@ const ALIAS = {
   "agri-2025-cgap-sewa-nexus": "hn-cgap",
 };
 const id = s => ALIAS[s] || s;
-const C = (text, terms, src) => ({ text, terms, src: [].concat(src).map(id) });
-const R = (cells, text, terms, src) => Object.assign(C(text, terms, src), { cells });
+// o.key names a line; a line read from the primary text carries o.over, the key of the line it replaces once its own terms
+// are found (Phase 2 of briefs/new-pages-100x-prompt.md); until then the earlier line stays
+const C = (text, terms, src, o = {}) => ({ text, terms, src: [].concat(src).map(id), key: o.key || null, over: o.over || null });
+const R = (cells, text, terms, src, o) => Object.assign(C(text, terms, src, o), { cells });
 const via = c => c.src.find(s => G.found(s, c.terms)) || "";
 const ok = c => !!(c.terms.length && via(c));
-function gate(list) { const shown = [], held = []; list.forEach(c => (ok(c) ? shown : held).push(c)); return { shown, held }; }
+function gate(list) {
+  const gone = new Set(list.filter(c => c.over && ok(c)).map(c => c.over)), shown = [], held = [];
+  list.forEach(c => { if (c.key && gone.has(c.key)) return; (ok(c) ? shown : held).push(c); });
+  return { shown, held };
+}
 
 const TIERS = {
   1: "Official document: a ministry, regulator or standards body, a national research institute, a central bank, a UN technical agency, or a company's audited report",
@@ -77,7 +83,9 @@ CT.SECTIONS = [
     C("Even after solar hours, India's demand stayed high into the evening, with loads between 9 and 11 pm nearing 227 GW, and the grid remains heavily dependent on coal to meet the evening peak, IEEFA finds.",
       ["9–11PM loads nearing 227GW", "heavily dependent on coal to meet the evening peak"], "cool-2025-ieefa-india-peak-power"),
     C("Without policy intervention, demand driven by air conditioners could reach 120 GW by 2030, and power shortages are expected as early as 2028, UC Berkeley's India Energy and Climate Center warns.",
-      ["AC-driven peak demand could reach 120 GW by 2030", "power shortages are expected as early as 2028"], "cool-2026-iecc-berkeley-india-ac"),
+      ["AC-driven peak demand could reach 120 GW by 2030", "power shortages are expected as early as 2028"], "cool-2026-iecc-berkeley-india-ac", { key: "iecc" }),
+    C("Without policy intervention, demand driven by air conditioners could reach 120 GW by 2030 and 180 GW by 2035, and even with every generation and storage project now under construction online, power shortages are expected as early as 2028, a May 2026 working paper from UC Berkeley's India Energy and Climate Center estimates.",
+      ["AC-driven peak demand could reach 120 GW by 2030 and 180 GW by 2035", "Even with all under-construction generation and storage projects online, power shortages are expected as early as 2028"], "nx-iecc-ac-paper", { over: "iecc" }),
     C("India's Cooling Action Plan projects nationwide cooling demand to grow around 8 times by 2037-38 from its 2017-18 baseline.",
       ["projected to grow around 8 times by 2037-38"], "cool-2019-moefcc-icap"),
     C("Worldwide, installed cooling capacity could more than triple to 68 TW by 2050; a passive-first pathway would cut projected emissions by 64 per cent and bring US$17 trillion in electricity savings, UNEP's Global Cooling Watch estimates.",
@@ -152,7 +160,9 @@ FA.TABLE = { id: "parts", h: "The food system, from field to market", lede: "Eac
   R(["Poultry", "Hot tin sheds"], "The 2022 heat caused a drop in egg production and higher broiler deaths in India, ICAR-CRIDA reports.",
     ["drop in egg production and increased broiler mortality"], "agri-2022-icar-crida-heatwave"),
   R(["Poultry", "Roof coatings"], "A North South University experiment in Bangladesh tested red rust-proof paint on corrugated-iron poultry shed roofs to control the temperature inside.",
-    ["red rust-proof"], "agri-2024-nsu-poultry-roof-paint"),
+    ["red rust-proof"], "agri-2024-nsu-poultry-roof-paint", { key: "nsu" }),
+  R(["Poultry", "Roof coatings"], "An experiment in Bangladesh found that coating the corrugated-iron roof sheets of poultry sheds with red rust-proofing significantly reduced heat accumulation, and proposes the paint as a mitigation measure for poultry farms; it measured the sheets' surface temperatures, not the birds or the air inside a working shed.",
+    ["Heat accumulation was significantly reduced by coating corrugated-iron sheets with red rust-proofing", "Painting the poultry sheds with red rust-proof paint could be a viable mitigation measure"], "nx-nsu-poultry-abstract", { over: "nsu" }),
   R(["Aquaculture", "Warm water, low oxygen"], "Advisories for fish farmers in Bangladesh include using aerators and adding groundwater to balance pH, dissolved oxygen and water temperature, a study of climate forecasts finds.",
     ["use of aerator, adding ground water"], "agri-2024-frontiers-bd-aquaculture"),
   R(["Aquaculture", "Who depends on fish"], "More than 40 million people in the Lower Mekong Basin depend on or work in fisheries, the Mekong River Commission notes.",
@@ -171,9 +181,13 @@ FA.SECTIONS = [
     C("Agricultural workers were found to be 35 times more likely to die from occupational heat exposure than other workers.",
       ["(35 times) more likely to die from occupational heat exposure"], "agri-2026-fao-wmo-extreme-heat"),
     C("IIED surveyed 538 informal worker households in three Indian cities; nearly a fifth (18.7%) reported symptoms of acute kidney injury.",
-      ["surveyed 538 informal worker households in three Indian cities", "Nearly a fifth (18.7%) reported such symptoms"], "agri-2026-iied-informal-wages-kidney"),
+      ["surveyed 538 informal worker households in three Indian cities", "Nearly a fifth (18.7%) reported such symptoms"], "agri-2026-iied-informal-wages-kidney", { key: "iied-aki" }),
+    C("IIED's survey of 538 informal worker households across three heat-exposed cities, Agra, Ajmer and Delhi, found that 18.7% of workers reported symptoms consistent with acute kidney injury; a symptom survey, not a diagnosis.",
+      ["survey of 538 informal worker households across three heat-exposed cities", "Agra, Ajmer and Delhi", "18.7% of workers reported symptoms consistent with AKI"], "nx-iied-too-hot", { over: "iied-aki" }),
     C("Extrapolated nationally, heat's cost in lost wages is estimated at US$78 billion, equivalent to 1.99% of India's GDP in 2024, IIED finds.",
-      ["US$78 billion in lost wages", "equivalent to 1.99% of India"], "agri-2026-iied-informal-wages-kidney"),
+      ["US$78 billion in lost wages", "equivalent to 1.99% of India"], "agri-2026-iied-informal-wages-kidney", { key: "iied-wages" }),
+    C("Extrapolated nationally, heat exposure costs India's informal workforce 15.59 billion workdays and US$78.02 billion in lost wages each year, close to 2% of GDP, IIED estimates.",
+      ["15.59 billion workdays and US$78.02 billion in lost wages each year", "close to 2% of GDP"], "nx-iied-too-hot", { over: "iied-wages" }),
   ] },
   { id: "seeds", h: "Seeds, and why a good variety is not enough", lede: "Heat-tolerant varieties exist; whether farmers grow them depends on water, markets, taste and the seed system.", list: [
     C("Farmers in Odisha choosing rice look for medium slender grains, good straw quality and fewer broken grains, and for taste, market demand and cooking time, a CGIAR study of varietal change finds.",
@@ -266,9 +280,10 @@ const FOODSHED = {
 
 const ALL = p => [...p.TABLE.rows, ...p.SECTIONS.flatMap(s => s.list)];
 const EVERY = () => PAGES.flatMap(ALL);
-function heldBack(p) { return ALL(p).filter(c => !ok(c)).map(c => `${c.src[0]}: ${c.terms.join(" + ")}`); }
+function heldBack(p) { return gate(ALL(p)).held.map(c => `${c.src[0]}: ${c.terms.join(" + ")}`); }
 // the terms each staged source has to hold: lines here, and the lines on the Fund lenses that cite these documents
-function termsBySource() { const o = {}; [...EVERY(), ...F.EVERY()].forEach(c => c.src.forEach(s => { if (/^(cool|agri)-/.test(s)) (o[s] = o[s] || []).push(...c.terms); })); return o; }
+// own: only this module's lines, with the nx- primary texts (research/2026-12/new-pages-100x/stage-systems.js)
+function termsBySource(own) { const o = {}; [...EVERY(), ...(own ? [] : F.EVERY())].forEach(c => c.src.forEach(s => { if ((own ? /^nx-/ : /^(cool|agri)-/).test(s)) (o[s] = o[s] || []).push(...c.terms); })); return o; }
 
 function md(p, site = SITE) {
   const sec = s => { const l = gate(s.list).shown; return l.length ? [`${s.h}:`, ...l.map(c => `- ${c.text}`)] : []; };
