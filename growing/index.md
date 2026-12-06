@@ -5,7 +5,7 @@ updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 139 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 140 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-139 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+140 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -185,6 +185,34 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [Behind the newest pages](https://beattheheat.asia/news/#new-reads)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20laws%2C%20rules%20and%20reports%20behind%20the%20newest%20pages%2C%20on%20News%20and%20Signals&ref=g-news-reads-1#way-share)
+
+Evidence added · Evidence
+
+### Akola, Nanded and Jalgaon join the city pages, with El Niño preparation and heat news for every city
+
+Added 6 December 2026 · Three city pages for Akola, Nanded and Jalgaon with an El Niño section each, a heat and El Niño news section on every city page, and every city in Heat futures and on the wet-bulb wall 6 December 2026
+
+Why it matters our readingCity and district teams in Maharashtra's dry interior can read what the record shows for their city, what El Niño has meant for heat in India and the questions to settle before the hot season; readers in every covered city can see heat and El Niño in their local news, and every city is now in Heat futures and on the wet-bulb wall.
+
+- India
+
+ReviewEach city line rests on a source the content check opened with its terms found; El Niño lines rest on confirmed claims; headlines are shown as published, never translated, and describe the news sources, not the city. 86 checked · 81 confirmed · 5 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** What does the record show about heat in Akola, Nanded and Jalgaon, and what is worth preparing before an El Niño hot season?
+- **The search.** 86 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 81 confirmed, and 5 could not be (3 did not respond, 2 did not show the expected text).
+
+- **What is still open.** No weather station near the three cities has enough complete years for a station history; the regional background is shown instead.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-city-heat//link-check.json)
+
+[Read the El Niño section for Akola](https://beattheheat.asia/cities/akola/#el-nino)
+[Akola](https://beattheheat.asia/cities/akola/)[Nanded](https://beattheheat.asia/cities/nanded/)[Jalgaon](https://beattheheat.asia/cities/jalgaon/)[Heat futures](https://beattheheat.asia/heat-futures/)[The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Akola%2C%20Nanded%20and%20Jalgaon%20join%20the%20city%20pages%2C%20with%20El%20Ni%C3%B1o%20preparation%20and%20heat%20news%20for%20every%20city&ref=g-maharashtra-cities-1#way-share)
 
 Connection documented · Institutions and plans
 
