@@ -30,9 +30,9 @@ How the region’s media covers heat, and what it leaves less visible: [How heat
 
 ## Behind the newest pages: reports, laws, policies and briefings
 
-The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 6 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 108 documents in all.
+The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 6 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 113 documents in all.
 
-**Understand** 48 documents
+**Understand** 51 documents
 
 Read on: [Disability and extreme heat](https://beattheheat.asia/heat-and-disability/) · [Heat and security: what defence documents see, and what they miss](https://beattheheat.asia/heat-and-security/) · [The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia](https://beattheheat.asia/understand/cooling-trap/) · [Corporate ESG and supply chains: who counts heat?](https://beattheheat.asia/understand/corporate-esg/) · [From seed to plate: extreme heat across South and Southeast Asia's food system](https://beattheheat.asia/understand/food-and-agriculture/)
 
@@ -42,6 +42,8 @@ Read on: [Disability and extreme heat](https://beattheheat.asia/heat-and-disabil
 - [Climate stress as a caregiving crisis for mothers of children with disabilities in Tamil Nadu, India](https://www.frontiersin.org/journals/environmental-health/articles/10.3389/fenvh.2026.1877880/full) Report or briefing · Frontiers in Environmental Health · 2026
 - [Confronting the climate and health nexus: lessons from SEWA](https://www.cgap.org/research/publication/confronting-climate-and-health-nexus-lessons-self-employed-womens-association) Report or briefing · CGAP · 2026
 - [Corporate sustainability due diligence](https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en) Report or briefing · European Commission · 2026
+- [Directive (EU) 2026/470 (Official Journal)](https://eur-lex.europa.eu/eli/dir/2026/470/oj) Law, regulation or standard · European Union · 2026
+- [Directive (EU) 2026/470 amending Directives 2006/43/EC, 2013/34/EU, (EU) 2022/2464 and (EU) 2024/1760 (Omnibus I), text as signed (PE-CONS 66/2/25 REV 2)](https://data.consilium.europa.eu/doc/document/PE-66-2025-REV-2/en/pdf) Law, regulation or standard · European Parliament and Council of the European Union · 2026
 - [Disclosure 2026](https://www.cdp.net/en/disclosure-2026) Report or briefing · CDP · 2026
 - [Extreme Heat and Agriculture — FAO-WMO Joint Report](https://www.un.org/climatesecuritymechanism/sites/default/files/2026-05/FAO-WMO-Extreme-Heat-Report-2026_en.pdf) Report or briefing · FAO & World Meteorological Organization (WMO) · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-fao-wmo-extreme-heat-agriculture-2026)
 - [Extreme weather and sanitation in Bangladesh: a mixed-methods study of lived experiences of people with disabilities](https://pmc.ncbi.nlm.nih.gov/articles/PMC12997332/) Report or briefing · The Lancet Regional Health - Southeast Asia · 2026
@@ -55,6 +57,7 @@ Read on: [Disability and extreme heat](https://beattheheat.asia/heat-and-disabil
 - [Starred Question No. 25: Pending Claims of PMFBY (July 2026)](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS25_tpFUNy.pdf?source=lsapps) Policy, plan or guidance · Lok Sabha / Ministry of Agriculture & Farmers Welfare, India · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-pmfby-pending-claims-2026)
 - [The Washington Group Short Set on Functioning (WG-SS)](https://www.washingtongroup-disability.com/question-sets/wg-short-set-on-functioning-wg-ss/) Report or briefing · Washington Group on Disability Statistics · 2026
 - [Too Hot to Ignore: Extreme Heat in Garment Supply Chains](https://bhr.stern.nyu.edu/publication/too-hot-to-ignore-extreme-heat-in-garment-supply-chains/) Report or briefing · NYU Stern Center for Business and Human Rights · 2026
+- [Too Hot to Ignore: Extreme Heat in Garment Supply Chains (full report)](https://bhr.stern.nyu.edu/wp-content/uploads/2026/06/NYU-CBHR-Extreme-Heat-in-Garment-Suppy-Chains_FINAL-UPDATED-June-9.pdf) Report or briefing · NYU Stern Center for Business and Human Rights · 2026
 - [Too Hot to Work, Too Poor to Rest: Extreme Heat Costing Indian Workers Billions in Lost Wages](https://www.iied.org/extreme-heat-costing-indian-workers-billions-lost-wages) Report or briefing · International Institute for Environment and Development (IIED) · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-iied-heat-wages-kidney-2026)
 - [Transforming ASEAN's Room Air-Conditioner Market Through Green Public Procurement (Policy Brief No. 9)](https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Transforming%20ASEAN%E2%80%99s%20Room%20Air-Conditioner%20Market%20through%20Green%20Public%20Procurement_NWJsYdaMRRkCOfkeT7F6n00Nt07Gagztc4TQO4UK.pdf) Policy, plan or guidance · ASEAN Centre for Energy (ACE) · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-ace-asean-ac-green-procurement-2026)
 - [UK Special Representative for Climate Security: Terms of Reference](https://www.gov.uk/government/publications/uk-special-representative-for-climate-security-terms-of-reference/uk-special-representative-for-climate-security-terms-of-reference) Policy, plan or guidance · UK Government · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-uk-climate-security-five-eyes-2026)
@@ -85,7 +88,7 @@ Read on: [Disability and extreme heat](https://beattheheat.asia/heat-and-disabil
 - [The Heat is On: how heat stress impacts the apparel industry, jobs, and worker health](https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf) Report or briefing · Cornell Global Labor Institute and IFC, with ILO Better Work · 2025
 - [Voltas Limited Annual Report 2024-2025](https://www.voltas.in/file-uploads/financial-snapshot/Annual-reports/VoltasAnnualReport2024-2025.pdf) Report or briefing · Voltas Limited · 2025
 
-**Act** 15 documents
+**Act** 17 documents
 
 Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asia/act/workplace-heat-law/) · [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/) · [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/) · [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
 
@@ -95,13 +98,15 @@ Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asi
 - [DOLE releases advisory on safety protocols during El Nino](https://www.newswatchplus.ph/2026/10/28/dole-releases-advisory-on-safety-protocols-during-el-nino/) Policy, plan or guidance · NewsWatch Plus · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026)
 - [DOLE sets compensation rules for heat-related illnesses](https://tribune.net.ph/2026/10/24/dole-sets-compensation-rules-for-heat-related-illnesses) Law, regulation or standard · Daily Tribune · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026)
 - [Enhancements to heat stress framework (from 1 December 2026)](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework) Policy, plan or guidance · Ministry of Manpower, Singapore · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026)
+- [Gig Workers Act 2025 (Act 872), in the ILO database of platform work legislation](https://digitallabour.ilo.org/legislation/gig-workers-act-2025) Law, regulation or standard · International Labour Organization · 2026
 - [Malaysia's Gig Workers Act](https://www.isis.org.my/wp-content/uploads/2026/07/Gig-Workers-Bill-Malaysia_090726_online.pdf) Law, regulation or standard · Institute of Strategic and International Studies (ISIS) Malaysia · 2026
 - [Occupational Safety and Health in Malaysia: what every SME needs to know](https://www.ktp.com.my/blog/osh-2024/22oct26) Report or briefing · KTP Consulting · 2026
 - [Odisha heatwave: state government bars outdoor labour work from 11 am to 3 pm](https://www.newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm) News or commentary · The New Indian Express · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-odisha-midday-outdoor-work-2026)
-- [Thailand amends requirements on heat, noise and lighting](https://enviliance.com/regions/southeast-asia/th/report_5312) Report or briefing · Enviliance ASIA · 2026
+- [Thailand: occupational safety and health, heat](https://enviliance.com/regions/southeast-asia/th/th-osh/th-osh-heat) Report or briefing · Enviliance ASIA · 2026
 - [Too Hot to Handle? Legal Realities of Workplace Heat Stress](https://www.rajahtannasia.com/viewpoints/too-hot-to-handle-legal-realities-of-workplace-heat-stress/) Report or briefing · Rajah & Tann Asia · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-my-heat-stress-employer-liability-2026)
 - [Urban Heat: Assessing Risks and Identifying Interventions (Technical Note)](https://documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf) Report or briefing · World Bank (City Climate Finance Gap Fund) · 2026
 - [Climate change and workplace heat stress (WHO and WMO, reported by UN News)](https://news.un.org/en/story/2025/08/1165704) News or commentary · UN News · 2025
+- [Government of India announces implementation of four Labour Codes](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192463) Law, regulation or standard · Press Information Bureau, Ministry of Labour and Employment, India · 2025
 - [Platform Workers Act: what it covers](https://www.mom.gov.sg/employment-practices/platform-workers-act/what-it-covers) Law, regulation or standard · Ministry of Manpower, Singapore · 2025 · [Followed on Signals](https://beattheheat.asia/signals/#sig-singapore-platform-workers-act-2025)
 - [Workplace heat stress (questions and answers)](https://www.who.int/news-room/questions-and-answers/item/workplace-heat-stress) Policy, plan or guidance · World Health Organization · 2025
 

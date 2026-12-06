@@ -1,0 +1,20 @@
+{
+ "about": "Leads behind /understand/corporate-esg/ and /act/workplace-heat-law/ examined in Phase 1 of briefs/new-pages-100x-prompt.md, and why no Signals record was written. The rule (the owner's choice, 6 December 2026): a record only where heat is in the document's own text. Read by tools/new-reads.js --leads, which shows each examined lead with its outcome.",
+ "checked": "2026-12-06",
+ "leads": [
+  {
+   "id": "ew-my-isis-gig",
+   "probe": "nx-ilo-gig-872",
+   "outcome": "primary text read, heat not named",
+   "note": "Read in the Act's text as reproduced in the ILO database of platform work legislation (staged as nx-ilo-gig-872, which also probes for heat): Part IX on occupational safety and health has the Director General of Occupational Safety and Health supervise how contracting entities and gig workers meet their obligations. The word heat does not appear in the text read, and the ISIS paper uses it once, outside the Act. No record: heat is not in the text read. The page carries a line on Part IX once its terms are found.",
+   "next": "Read the regulations made under Part IX, once published, for heat or temperature."
+  },
+  {
+   "id": "src-he-who-work",
+   "probe": "src-he-who-work",
+   "outcome": "guidance, not a commitment",
+   "note": "WHO's questions and answers on workplace heat stress are guidance: they describe risks and Occupational Heat Action Programmes, but commit no government or employer to a dated step. Signals follows commitments, so no record.",
+   "next": "None: kept as guidance on the page."
+  }
+ ]
+}

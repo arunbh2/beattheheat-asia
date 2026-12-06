@@ -20,10 +20,16 @@ const ALIAS = {
   "ew-who-qa": "src-he-who-work", "ew-un-whowmo": "csd9-un-whowmo-2025",
 };
 const id = s => ALIAS[s] || s;
-const C = (text, terms, src) => ({ text, terms, src: [].concat(src).map(id) });
+// o.key names a line; o.over names the line it replaces once its own terms are confirmed (a line read from the primary
+// text takes the place of one read from a summary; until then the earlier line stays)
+const C = (text, terms, src, o = {}) => ({ text, terms, src: [].concat(src).map(id), key: o.key || null, over: o.over || null });
 const via = c => c.src.find(s => G.found(s, c.terms)) || "";
 const ok = c => !!(c.terms.length && via(c));
-function gate(list) { const shown = [], held = []; list.forEach(c => (ok(c) ? shown : held).push(c)); return { shown, held }; }
+function gate(list) {
+  const gone = new Set(list.filter(c => c.over && ok(c)).map(c => c.over)), shown = [], held = [];
+  list.forEach(c => { if (c.key && gone.has(c.key)) return; (ok(c) ? shown : held).push(c); });
+  return { shown, held };
+}
 
 const ESG = { slug: "understand/corporate-esg", title: "Corporate ESG and supply chains: who counts heat?",
   lede: "Companies now report on their environmental, social and governance record to regulators, raters and lenders. Most of that reporting was built to count carbon. Extreme heat asks a different question: how a company's sites, suppliers and workers keep going in the heat that is already here.",
@@ -60,7 +66,9 @@ const RULES = [
   C("In August 2025, Singapore's company regulator and exchange regulator extended the timelines for most climate reporting requirements: all listed companies continue to report Scope 1 and 2 emissions, while Straits Times Index (STI) constituents continue with ISSB-based climate disclosures.",
     ["Extended Timelines", "Scope 1 and 2", "STI", "ISSB"], "ew-acra-2025"),
   C("The European Union's Omnibus I package narrowed its due diligence directive (CSDDD) to EU companies with over 5,000 employees and over EUR 1.5 billion in global net turnover, removed an EU-wide civil liability regime, capped penalties at 3% of net worldwide turnover and moved application to 2029, a law firm's summary records.",
-    ["Omnibus I", "5,000 employees", "EUR 1.5 billion", "civil liability", "3%", "2029"], "ew-eu-omnibus"),
+    ["Omnibus I", "5,000 employees", "EUR 1.5 billion", "civil liability", "3%", "2029"], "ew-eu-omnibus", { key: "eu-omnibus" }),
+  C("The European Union's Omnibus I directive of 24 February 2026 narrowed its due diligence directive (CSDDD): it raised the thresholds to 5,000 employees and EUR 1.5 billion in turnover, removed the Union-wide liability regime while requiring Member States to ensure that victims of adverse impacts have effective access to justice, set the maximum penalty at 3% of net worldwide turnover, repealed the provisions on climate transition plans and moved application to 26 July 2029.",
+    ["of 24 February 2026", "5 000 employees", "1 500 000 000", "Union-wide liability regime", "effective access to justice", "3 % of the net worldwide turnover", "transition plan for climate change", "26 July 2029"], ["nx-eu-2026-470", "nx-eu-2026-470-oj"], { over: "eu-omnibus" }),
   C("The European Commission's page on the amended directive sets out that its rules apply from 2029 and concern adverse human rights and environmental impacts.",
     ["2029", "adverse impacts", "human rights"], "ew-eu-csddd"),
 ];
@@ -86,7 +94,9 @@ const CHAINS = [
   C("The International Accord, a health and safety agreement between garment brands and trade unions, ran a pilot assessing heat stress risks at garment factories in Bangladesh and Pakistan.",
     ["heat stress", "Pakistan"], "ew-accord-pilot"),
   C("A 2026 report from NYU Stern's Center for Business and Human Rights examines extreme heat in garment supply chains and what brands ask of their suppliers.",
-    ["Too Hot to Ignore", "garment"], "ew-nyu-too-hot"),
+    ["Too Hot to Ignore", "garment"], "ew-nyu-too-hot", { key: "nyu" }),
+  C("A 2026 report from NYU Stern's Center for Business and Human Rights, drawing on factory visits in India in 2025, recommends that apparel brands require suppliers to measure and log temperature and humidity, adjust purchasing practices that intensify heat exposure and share the costs of adaptation with suppliers.",
+    ["India Field Research Trip 2025", "Require temperature and humidity monitoring", "purchasing practices that intensify heat exposure", "sharing the costs of adaptation with suppliers"], "nx-nyu-report", { over: "nyu" }),
   C("SEWA's parametric heat cover for informal women workers reached 225,000 women across 34 districts; the ILO's review of the 2025-26 policy reports a loss ratio of about 71 per cent.",
     ["The product covered 225,000 informal women workers across 34 districts", "corresponding to a loss ratio of about 71 per cent"], "ew-ilo-sewa"),
 ];
@@ -104,7 +114,11 @@ const MY = [
   C("Malaysia's Department of Occupational Safety and Health publishes guidelines on managing heat stress at the workplace, based on the wet-bulb globe temperature (WBGT).",
     ["Heat Stress", "WBGT"], "ew-my-dosh-2016"),
   C("Under Malaysia's amended Occupational Safety and Health Act, the maximum fine for an employer under its general duties is up to RM500,000; before 1 June 2024 it was RM50,000, a consultancy's guide records.",
-    ["RM500,000", "1 June 2024"], "ew-my-ktp"),
+    ["RM500,000", "1 June 2024"], "ew-my-ktp", { key: "my-ktp" }),
+  C("Malaysia's Occupational Safety and Health (Amendment) Act 2022 raised the maximum fine under the general duties of employers and others from fifty thousand to five hundred thousand ringgit, and added a duty on every employer, self-employed person and principal to conduct a risk assessment and implement the controls it shows are needed.",
+    ["fifty thousand", "five hundred thousand", "Duty to conduct and implement risk assessment"], "nx-my-a1648", { over: "my-ktp" }),
+  C("The amended Act came into operation on 1 June 2024, by a notice in the Federal Government Gazette.",
+    ["appoints 1 June 2024 as the date on which the Act comes into operation", "Act A1648"], "nx-my-pub128"),
   C("A legal update from Rajah & Tann Asia sets out what Malaysia's Occupational Safety and Health Act 1994 means for employers managing heat stress.",
     ["Occupational Safety and Health Act 1994", "heat stress"], "ew-my-rajah"),
 ];
@@ -126,17 +140,29 @@ const ID_VN_TH = [
   C("Viet Nam's national technical regulation on the microclimate, as published by the national institute of occupational safety and health, sets permissible values of the microclimate in the workplace.",
     ["microclimate", "permissible"], "ew-vn-vnniosh"),
   C("Thailand has amended its workplace requirements on heat, noise and lighting.",
-    ["heat, noise and lighting"], "ew-th-enviliance"),
+    ["heat, noise and lighting"], "ew-th-enviliance", { key: "th-amend" }),
+  C("In January 2022, Thailand amended its requirements on how heat, noise and lighting at work are measured, an environmental compliance service records.",
+    ["heat, noise and lighting measurement", "31 January 2022"], "nx-th-measure", { over: "th-amend" }),
+  C("Thailand's Ministerial Regulation of B.E. 2559 (2016) on heat, light and noise requires employers to provide an appropriate working environment related to heat, noise and lighting, kept within the standards set by notification, the same service's summary records.",
+    ["B.E.2559 (2016)", "appropriate working environment related to heat, noise and lighting", "not to exceed standard"], "nx-th-2559"),
+  C("For Cambodia, the Better Work guide to the labour law for the garment industry records that employers have to keep the temperature in the workplace reasonable for employees and keep thermometers in the workplace to monitor it, citing ministry regulations.",
+    ["temperature in the workplace is reasonable", "thermometers in the workplace", "PRAKAS 125/01"], "nx-kh-bw-guide"),
+  C("Myanmar's Occupational Safety and Health Law, 2019 lets inspectors assess and record the impact of noise, illumination, temperature, dust, fumes and hazardous materials on the workplace environment, in an English translation of the law.",
+    ["Occupational Safety and Health Law", "illumination, temperature"], "nx-mm-osh"),
 ];
 const SOUTH = [
   C("India brought its four labour codes into force on 21 November 2025, among them the Occupational Safety, Health and Working Conditions Code, 2020.",
-    ["21 November 2025", "Occupational Safety, Health and Working Conditions Code"], "ew-in-taxmann"),
+    ["21st November 2025", "Occupational Safety, Health and Working Conditions Code"], ["nx-in-pib", "nx-in-pib-copy", "ew-in-taxmann"]),
   C("In March 2026, Odisha's government barred outdoor labour work from 11 am to 3 pm during the heatwave.",
     ["11 am to 3 pm", "outdoor"], "ew-in-odisha"),
   C("Pakistan's Factories Act, 1934 has a section on ventilation and temperature in factories.",
     ["Ventilation and temperature"], ["ew-pk-factories", "ew-pk-factories-2"]),
   C("Bangladesh's Labour Act, 2006 also has a section on ventilation and temperature.",
     ["Ventilation and temperature"], "ew-bd-labour"),
+  C("Nepal's Labour Act, 2017 requires employers to formulate and implement a policy on safety and health at the workplace, and to make a safe environment for work through appropriate safety and health arrangements.",
+    ["formulate and implement a policy on safety and health", "To make safe environment for work by making appropriate safety and health arrangements"], "nx-np-labour"),
+  C("Sri Lanka's Factories Ordinance requires effective provision for securing and maintaining a reasonable temperature in each workroom, and lets the Minister prescribe a standard of reasonable temperature and direct that thermometers be provided.",
+    ["securing and maintaining a reasonable temperature in each workroom", "prescribe a standard of reasonable temperature", "direct that thermometers shall be provided"], "nx-lk-factories"),
 ];
 // ---------- measuring heat at work ----------
 const MEASURE = [
@@ -152,7 +178,9 @@ const BEYOND = [
   C("Singapore's Platform Workers Act gives platform workers protections covering work injury compensation, among others.",
     ["work injury compensation", "platform workers"], "ew-sg-pwa"),
   C("A 2026 paper from ISIS Malaysia examines Malaysia's law on gig workers.",
-    ["Gig Workers"], "ew-my-isis-gig"),
+    ["Gig Workers"], "ew-my-isis-gig", { key: "my-gig" }),
+  C("Malaysia's Gig Workers Act 2025 has a part on occupational safety and health, under which the Director General of Occupational Safety and Health supervises how contracting entities and gig workers meet their obligations; the ILO's legislation database lists the Act as in force.",
+    ["Part IX OCCUPATIONAL SAFETY AND HEALTH", "shall supervise the compliance of obligations by contracting entities and gig workers", "In force"], "nx-ilo-gig-872", { over: "my-gig" }),
   C("A WHO and WMO report in 2025 estimated that 2.4 billion workers are exposed to excessive heat.",
     ["2.4 billion", "heat stress"], "ew-un-whowmo"),
 ];
@@ -170,8 +198,8 @@ const LAW_SECTIONS = [
   { id: "singapore", h: "Singapore", lede: "Binding measures for outdoor work, with checks and paid rest at high heat stress.", list: SG },
   { id: "malaysia", h: "Malaysia", lede: "A general duty of care across sectors, with heat stress guidelines.", list: MY },
   { id: "philippines", h: "The Philippines", lede: "Labor advisories tied to the heat index, and compensation for heat-related illness.", list: PH },
-  { id: "indonesia-viet-nam-thailand", h: "Indonesia, Viet Nam and Thailand", lede: "Numeric limits set in regulations and technical standards.", list: ID_VN_TH },
-  { id: "south-asia", h: "India, Pakistan and Bangladesh", lede: "General duties in labour and factory law, with advisories and local orders in heatwaves.", list: SOUTH },
+  { id: "indonesia-viet-nam-thailand", h: "Indonesia, Viet Nam, Thailand, Cambodia and Myanmar", lede: "Numeric limits set in regulations and technical standards, and general duties on workplace temperature.", list: ID_VN_TH },
+  { id: "south-asia", h: "India, Pakistan, Bangladesh, Nepal and Sri Lanka", lede: "General duties in labour and factory law, with advisories and local orders in heatwaves.", list: SOUTH },
   { id: "measure", h: "Measuring heat at work", lede: "A rule is only as good as the number it rests on.", list: MEASURE },
   { id: "beyond", h: "Workers beyond the payroll", lede: "Platform, contract and informal workers are often outside the employer duties that workplace law sets.", list: BEYOND },
   { id: "pay", h: "When work stops, who pays", lede: "A break that costs a day's pay is a break many workers cannot take.", list: PAY },

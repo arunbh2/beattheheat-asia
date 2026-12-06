@@ -54,7 +54,8 @@ Binding measures for outdoor work, with checks and paid rest at high heat stress
 A general duty of care across sectors, with heat stress guidelines.
 
 - Malaysia's Department of Occupational Safety and Health publishes guidelines on managing heat stress at the workplace, based on the wet-bulb globe temperature (WBGT). [Department of Occupational Safety and Health, Malaysia, 2016](https://dosh.gov.my/wp-content/uploads/2026/03/ve_gl_heat-stress-management-at-wplace-2016.pdf)
-- Under Malaysia's amended Occupational Safety and Health Act, the maximum fine for an employer under its general duties is up to RM500,000; before 1 June 2024 it was RM50,000, a consultancy's guide records. [KTP Consulting, 2026](https://www.ktp.com.my/blog/osh-2024/22oct26)
+- Malaysia's Occupational Safety and Health (Amendment) Act 2022 raised the maximum fine under the general duties of employers and others from fifty thousand to five hundred thousand ringgit, and added a duty on every employer, self-employed person and principal to conduct a risk assessment and implement the controls it shows are needed. [Parliament of Malaysia (copy hosted by Universiti Malaya), 2022](https://dentistry.um.edu.my/FOD/PICTURE/JKKP/MANUAL%20KESELAMATAN%20KESIHATAN%20PEKERJA%20DAN%20ALAM%20SEKITAR/Occupational%20Safety%20and%20Health%20Act%20(Amendment)%202022.pdf)
+- The amended Act came into operation on 1 June 2024, by a notice in the Federal Government Gazette. [Federal Government Gazette, Malaysia (DOSH copy), 2024](https://dosh.gov.my/wp-content/uploads/2024/10/Pemberitahuan-Tarikh-Kuat-Kuasa-Akta-A1648-PUB-128-2024.pdf)
 - A legal update from Rajah & Tann Asia sets out what Malaysia's Occupational Safety and Health Act 1994 means for employers managing heat stress. [Rajah & Tann Asia, 2026](https://www.rajahtannasia.com/viewpoints/too-hot-to-handle-legal-realities-of-workplace-heat-stress/)
 
 ## The Philippines
@@ -64,21 +65,27 @@ Labor advisories tied to the heat index, and compensation for heat-related illne
 - In October 2026, the Philippines' labour department issued a labor advisory on preventing and managing heat stress at work, with steps tied to the heat index, including flexible work arrangements. [NewsWatch Plus, 2026](https://www.newswatchplus.ph/2026/10/28/dole-releases-advisory-on-safety-protocols-during-el-nino/)
 - The department also set rules for compensating heat-related illnesses under the employees' compensation programme. [Daily Tribune, 2026](https://tribune.net.ph/2026/10/24/dole-sets-compensation-rules-for-heat-related-illnesses)
 
-## Indonesia, Viet Nam and Thailand
+## Indonesia, Viet Nam, Thailand, Cambodia and Myanmar
 
-Numeric limits set in regulations and technical standards.
+Numeric limits set in regulations and technical standards, and general duties on workplace temperature.
 
 - Indonesia's Minister of Manpower Regulation No. 5 of 2018 on occupational safety and health in the working environment sets heat exposure limits using a wet-bulb globe temperature index. [Ministry of Manpower, Indonesia, 2018](https://jdih.kemnaker.go.id/asset/data_puu/Permen_5_2018.pdf)
 - Viet Nam's national technical regulation on the microclimate, as published by the national institute of occupational safety and health, sets permissible values of the microclimate in the workplace. [Viet Nam National Institute of Occupational Safety and Health, 2016](https://vnniosh.vn/en/microclimate-permissible-value-of-microclimate-in-the-workplace/)
-- Thailand has amended its workplace requirements on heat, noise and lighting. [Enviliance ASIA, 2026](https://enviliance.com/regions/southeast-asia/th/report_5312)
+- In January 2022, Thailand amended its requirements on how heat, noise and lighting at work are measured, an environmental compliance service records.
+- Thailand's Ministerial Regulation of B.E. 2559 (2016) on heat, light and noise requires employers to provide an appropriate working environment related to heat, noise and lighting, kept within the standards set by notification, the same service's summary records. [Enviliance ASIA, 2026](https://enviliance.com/regions/southeast-asia/th/th-osh/th-osh-heat)
+- For Cambodia, the Better Work guide to the labour law for the garment industry records that employers have to keep the temperature in the workplace reasonable for employees and keep thermometers in the workplace to monitor it, citing ministry regulations. [Better Work (ILO and IFC), 2019](https://www.betterwork.org/wp-content/uploads/Cambodian-Labour-Law-Guide2019.pdf)
+- Myanmar's Occupational Safety and Health Law, 2019 lets inspectors assess and record the impact of noise, illumination, temperature, dust, fumes and hazardous materials on the workplace environment, in an English translation of the law. [Pyidaungsu Hluttaw, Myanmar (copy hosted by QHRM), 2019](https://qhrm.io/Myanmar-Labour-Law/14.The-Occupational%20-Safety-and-Health-Law-English.pdf)
 
-## India, Pakistan and Bangladesh
+## India, Pakistan, Bangladesh, Nepal and Sri Lanka
 
 General duties in labour and factory law, with advisories and local orders in heatwaves.
 
+- India brought its four labour codes into force on 21 November 2025, among them the Occupational Safety, Health and Working Conditions Code, 2020. [Press Information Bureau, Ministry of Labour and Employment, India, 2025](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192463)
 - In March 2026, Odisha's government barred outdoor labour work from 11 am to 3 pm during the heatwave. [The New Indian Express, 2026](https://www.newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm)
 - Pakistan's Factories Act, 1934 has a section on ventilation and temperature in factories. [Government of Pakistan (ILO NATLEX copy), 1934](https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/35384/PAK35384%20Eng.pdf)
 - Bangladesh's Labour Act, 2006 also has a section on ventilation and temperature. [Government of Bangladesh (MCCI copy), 2006](https://mccibd.org/wp-content/uploads/2021/09/Bangladesh-Labour-Act-2006_English-Upto-2018.pdf)
+- Nepal's Labour Act, 2017 requires employers to formulate and implement a policy on safety and health at the workplace, and to make a safe environment for work through appropriate safety and health arrangements. [Nepal Law Commission (FAOLEX copy), 2017](https://faolex.fao.org/docs/pdf/NEP225978.pdf)
+- Sri Lanka's Factories Ordinance requires effective provision for securing and maintaining a reasonable temperature in each workroom, and lets the Minister prescribe a standard of reasonable temperature and direct that thermometers be provided. [Department of Labour, Sri Lanka, 1942](https://labourdept.gov.lk/downloads/labour_code/42.pdf)
 
 ## Measuring heat at work
 
@@ -93,7 +100,7 @@ Platform, contract and informal workers are often outside the employer duties th
 
 - In 2026, the International Labour Conference adopted a Convention on decent work in the platform economy, with a part on occupational safety and health for digital platform workers. [International Labour Organization, 2026](https://www.ilo.org/sites/default/files/2026-06/ILC114-Instrument%20C.193-EN.pdf)
 - Singapore's Platform Workers Act gives platform workers protections covering work injury compensation, among others. [Ministry of Manpower, Singapore, 2025](https://www.mom.gov.sg/employment-practices/platform-workers-act/what-it-covers)
-- A 2026 paper from ISIS Malaysia examines Malaysia's law on gig workers. [Institute of Strategic and International Studies (ISIS) Malaysia, 2026](https://www.isis.org.my/wp-content/uploads/2026/07/Gig-Workers-Bill-Malaysia_090726_online.pdf)
+- Malaysia's Gig Workers Act 2025 has a part on occupational safety and health, under which the Director General of Occupational Safety and Health supervises how contracting entities and gig workers meet their obligations; the ILO's legislation database lists the Act as in force. [International Labour Organization, 2026](https://digitallabour.ilo.org/legislation/gig-workers-act-2025)
 - A WHO and WMO report in 2025 estimated that 2.4 billion workers are exposed to excessive heat. [UN News, 2025](https://news.un.org/en/story/2025/08/1165704)
 
 ## When work stops, who pays
@@ -129,18 +136,26 @@ Read beside this: [Corporate ESG and supply chains](https://beattheheat.asia/und
 
 ## The sources, checked one by one
 
-A source is linked once it opened and the words its lines rest on were found there. 21 of 26 are checked so far.
+A source is linked once it opened and the words its lines rest on were found there. 30 of 36 are checked so far.
 
 - The Factories Act, 1934 (copy) Government of Pakistan · 1934 · Not yet confirmed: could not be checked automatically
 - [The Factories Act, 1934](https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/35384/PAK35384%20Eng.pdf) Government of Pakistan (ILO NATLEX copy) · 1934 · Opened and checked
+- [Factories Ordinance (Labour Code of Sri Lanka)](https://labourdept.gov.lk/downloads/labour_code/42.pdf) Department of Labour, Sri Lanka · 1942 · Opened and checked
 - [Bangladesh Labour Act, 2006 (English, up to 2018)](https://mccibd.org/wp-content/uploads/2021/09/Bangladesh-Labour-Act-2006_English-Upto-2018.pdf) Government of Bangladesh (MCCI copy) · 2006 · Opened and checked
 - [Guidelines on heat stress management at workplace](https://dosh.gov.my/wp-content/uploads/2026/03/ve_gl_heat-stress-management-at-wplace-2016.pdf) Department of Occupational Safety and Health, Malaysia · 2016 · Opened and checked
 - QCVN 26:2016/BYT National technical regulation on microclimate: permissible values of microclimate in the workplace Ministry of Health, Viet Nam · 2016 · Not yet confirmed: could not be checked automatically
 - [Microclimate: permissible value of microclimate in the workplace](https://vnniosh.vn/en/microclimate-permissible-value-of-microclimate-in-the-workplace/) Viet Nam National Institute of Occupational Safety and Health · 2016 · Opened and checked
 - [ISO 7243:2017 Ergonomics of the thermal environment: assessment of heat stress using the WBGT index](https://files.isec.pt/DOCUMENTOS/SERVICOS/BIBLIO/Documentos%20de%20acesso%20remoto/ISO_7243_2017.pdf) International Organization for Standardization · 2017 · Opened and checked
+- [The Labour Act, 2017 (2074)](https://faolex.fao.org/docs/pdf/NEP225978.pdf) Nepal Law Commission (FAOLEX copy) · 2017 · Opened and checked
 - [Peraturan Menteri Ketenagakerjaan Nomor 5 Tahun 2018 tentang Keselamatan dan Kesehatan Kerja Lingkungan Kerja](https://jdih.kemnaker.go.id/asset/data_puu/Permen_5_2018.pdf) Ministry of Manpower, Indonesia · 2018 · Opened and checked
+- [Guide to the Cambodian Labour Law for the Garment Industry](https://www.betterwork.org/wp-content/uploads/Cambodian-Labour-Law-Guide2019.pdf) Better Work (ILO and IFC) · 2019 · Opened and checked
+- [The Occupational Safety and Health Law (Pyidaungsu Hluttaw Law No. 8, 2019), English translation](https://qhrm.io/Myanmar-Labour-Law/14.The-Occupational%20-Safety-and-Health-Law-English.pdf) Pyidaungsu Hluttaw, Myanmar (copy hosted by QHRM) · 2019 · Opened and checked
+- [Occupational Safety and Health (Amendment) Act 2022 (Act A1648)](https://dentistry.um.edu.my/FOD/PICTURE/JKKP/MANUAL%20KESELAMATAN%20KESIHATAN%20PEKERJA%20DAN%20ALAM%20SEKITAR/Occupational%20Safety%20and%20Health%20Act%20(Amendment)%202022.pdf) Parliament of Malaysia (copy hosted by Universiti Malaya) · 2022 · Opened and checked
+- [P.U. (B) 128: Occupational Safety and Health (Amendment) Act 2022, appointment of date of coming into operation](https://dosh.gov.my/wp-content/uploads/2024/10/Pemberitahuan-Tarikh-Kuat-Kuasa-Akta-A1648-PUB-128-2024.pdf) Federal Government Gazette, Malaysia (DOSH copy) · 2024 · Opened and checked
 - [Heat stress measures for outdoor work](https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work) Ministry of Manpower, Singapore · 2024 · Opened and checked
+- Government of India announces implementation of four Labour Codes (ministry copy) Ministry of Labour and Employment, India · 2025 · Not yet confirmed: could not be checked automatically
 - [Platform Workers Act: what it covers](https://www.mom.gov.sg/employment-practices/platform-workers-act/what-it-covers) Ministry of Manpower, Singapore · 2025 · Opened and checked
+- [Government of India announces implementation of four Labour Codes](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192463) Press Information Bureau, Ministry of Labour and Employment, India · 2025 · Opened and checked
 - Govt notifies enforcement of the Occupational Safety, Health and Working Conditions Code Taxmann · 2025 · Not yet confirmed: could not be checked automatically
 - [Climate change and workplace heat stress (WHO and WMO, reported by UN News)](https://news.un.org/en/story/2025/08/1165704) UN News · 2025 · Opened and checked
 - [Workplace heat stress (questions and answers)](https://www.who.int/news-room/questions-and-answers/item/workplace-heat-stress) World Health Organization · 2025 · Opened and checked
@@ -149,8 +164,10 @@ A source is linked once it opened and the words its lines rest on were found the
 - Labor Advisory No. 20, Series of 2026: Guidelines on the prevention and management of heat stress during El Niño and other periods of extreme heat Department of Labor and Employment, Philippines · 2026 · Not yet confirmed: could not be checked automatically
 - Labor Advisory No. 19, Series of 2026: Guidelines on the compensability of heat stress and heat-related illnesses under the Employees' Compensation Program Department of Labor and Employment, Philippines · 2026 · Not yet confirmed: could not be checked automatically
 - [Thailand amends requirements on heat, noise and lighting](https://enviliance.com/regions/southeast-asia/th/report_5312) Enviliance ASIA · 2026 · Opened and checked
+- [Thailand: occupational safety and health, heat](https://enviliance.com/regions/southeast-asia/th/th-osh/th-osh-heat) Enviliance ASIA · 2026 · Opened and checked
 - [Malaysia's Gig Workers Act](https://www.isis.org.my/wp-content/uploads/2026/07/Gig-Workers-Bill-Malaysia_090726_online.pdf) Institute of Strategic and International Studies (ISIS) Malaysia · 2026 · Opened and checked
 - [Convention concerning decent work in the platform economy (C193)](https://www.ilo.org/sites/default/files/2026-06/ILC114-Instrument%20C.193-EN.pdf) International Labour Organization · 2026 · Opened and checked
+- [Gig Workers Act 2025 (Act 872), in the ILO database of platform work legislation](https://digitallabour.ilo.org/legislation/gig-workers-act-2025) International Labour Organization · 2026 · Opened and checked
 - [Occupational Safety and Health in Malaysia: what every SME needs to know](https://www.ktp.com.my/blog/osh-2024/22oct26) KTP Consulting · 2026 · Opened and checked
 - [MOM Enhances Heat Stress Protection for Workers Amid Rising Heat Risks](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework) Ministry of Manpower · 2026 · Opened and checked
 - [FAQs on Heat stress measures for outdoor work](https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work/faqs-on-heat-stress-measures-for-outdoor-work) Ministry of Manpower, Singapore · 2026 · Opened and checked

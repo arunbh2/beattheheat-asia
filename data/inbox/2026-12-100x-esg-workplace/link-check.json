@@ -1,0 +1,126 @@
+{
+ "_terms": {
+  "https://data.consilium.europa.eu/doc/document/PE-66-2025-REV-2/en/pdf": {
+   "of 24 February 2026": true,
+   "5 000 employees": true,
+   "1 500 000 000": true,
+   "Union-wide liability regime": true,
+   "effective access to justice": true,
+   "3 % of the net worldwide turnover": true,
+   "transition plan for climate change": true,
+   "26 July 2029": true,
+   "heat": false,
+   "chain of activities": true
+  },
+  "https://eur-lex.europa.eu/eli/dir/2026/470/oj": {
+   "of 24 February 2026": true,
+   "5 000 employees": true,
+   "1 500 000 000": true,
+   "Union-wide liability regime": true,
+   "effective access to justice": true,
+   "3 % of the net worldwide turnover": true,
+   "transition plan for climate change": true,
+   "26 July 2029": true,
+   "2026/470": true
+  },
+  "https://bhr.stern.nyu.edu/wp-content/uploads/2026/06/NYU-CBHR-Extreme-Heat-in-Garment-Suppy-Chains_FINAL-UPDATED-June-9.pdf": {
+   "India Field Research Trip 2025": true,
+   "Require temperature and humidity monitoring": true,
+   "purchasing practices that intensify heat exposure": true,
+   "sharing the costs of adaptation with suppliers": true
+  },
+  "https://dentistry.um.edu.my/FOD/PICTURE/JKKP/MANUAL%20KESELAMATAN%20KESIHATAN%20PEKERJA%20DAN%20ALAM%20SEKITAR/Occupational%20Safety%20and%20Health%20Act%20(Amendment)%202022.pdf": {
+   "fifty thousand": true,
+   "five hundred thousand": true,
+   "Duty to conduct and implement risk assessment": true
+  },
+  "https://dosh.gov.my/wp-content/uploads/2024/10/Pemberitahuan-Tarikh-Kuat-Kuasa-Akta-A1648-PUB-128-2024.pdf": {
+   "appoints 1 June 2024 as the date on which the Act comes into operation": true,
+   "Act A1648": true
+  },
+  "https://digitallabour.ilo.org/legislation/gig-workers-act-2025": {
+   "Part IX OCCUPATIONAL SAFETY AND HEALTH": true,
+   "shall supervise the compliance of obligations by contracting entities and gig workers": true,
+   "In force": true,
+   "heat": false,
+   "Gig Workers Act 2025": true
+  },
+  "https://enviliance.com/regions/southeast-asia/th/report_5312": {
+   "heat, noise and lighting measurement": true,
+   "31 January 2022": true
+  },
+  "https://enviliance.com/regions/southeast-asia/th/th-osh/th-osh-heat": {
+   "B.E.2559 (2016)": true,
+   "appropriate working environment related to heat, noise and lighting": true,
+   "not to exceed standard": true
+  },
+  "https://www.betterwork.org/wp-content/uploads/Cambodian-Labour-Law-Guide2019.pdf": {
+   "temperature in the workplace is reasonable": true,
+   "thermometers in the workplace": true,
+   "PRAKAS 125/01": true
+  },
+  "https://qhrm.io/Myanmar-Labour-Law/14.The-Occupational%20-Safety-and-Health-Law-English.pdf": {
+   "Occupational Safety and Health Law": true,
+   "illumination, temperature": true,
+   "heat": false,
+   "Pyidaungsu Hluttaw Law No. 8": true
+  },
+  "https://faolex.fao.org/docs/pdf/NEP225978.pdf": {
+   "formulate and implement a policy on safety and health": true,
+   "To make safe environment for work by making appropriate safety and health arrangements": true,
+   "heat": false,
+   "temperature": false,
+   "Labour Act, 2017": true
+  },
+  "https://labourdept.gov.lk/downloads/labour_code/42.pdf": {
+   "securing and maintaining a reasonable temperature in each workroom": true,
+   "prescribe a standard of reasonable temperature": true,
+   "direct that thermometers shall be provided": true,
+   "Temperature": true,
+   "Ventilation": true
+  },
+  "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192463": {
+   "21 November 2025": false,
+   "Occupational Safety, Health and Working Conditions Code": true,
+   "21 NOV 2025": true,
+   "21st November 2025": true,
+   "21 November, 2025": false,
+   "Labour Codes": true,
+   "Occupational Safety, Health and Working Conditions Code, 2020": true,
+   "Occupational Safety, Health & Working Conditions Code": false
+  },
+  "https://labour.gov.in/sites/default/files/pib2192463.pdf": {
+   "21 November 2025": false,
+   "Occupational Safety, Health and Working Conditions Code": true,
+   "21 NOV 2025": true,
+   "21st November 2025": true,
+   "21 November, 2025": false,
+   "Labour Codes": true,
+   "Occupational Safety, Health and Working Conditions Code, 2020": true,
+   "Occupational Safety, Health & Working Conditions Code": false
+  },
+  "https://labour.gov.in/sites/default/files/e-noti-osh-1.pdf": {
+   "5321": true,
+   "21 November 2025": false,
+   "Occupational Safety, Health and Working Conditions Code": true,
+   "21st day of November, 2025": true,
+   "21st November, 2025": true,
+   "Occupational Safety, Health and Working Conditions Code, 2020": true
+  }
+ },
+ "https://data.consilium.europa.eu/doc/document/PE-66-2025-REV-2/en/pdf": "OK",
+ "https://eur-lex.europa.eu/eli/dir/2026/470/oj": "OK",
+ "https://bhr.stern.nyu.edu/wp-content/uploads/2026/06/NYU-CBHR-Extreme-Heat-in-Garment-Suppy-Chains_FINAL-UPDATED-June-9.pdf": "OK",
+ "https://dentistry.um.edu.my/FOD/PICTURE/JKKP/MANUAL%20KESELAMATAN%20KESIHATAN%20PEKERJA%20DAN%20ALAM%20SEKITAR/Occupational%20Safety%20and%20Health%20Act%20(Amendment)%202022.pdf": "OK",
+ "https://dosh.gov.my/wp-content/uploads/2024/10/Pemberitahuan-Tarikh-Kuat-Kuasa-Akta-A1648-PUB-128-2024.pdf": "OK",
+ "https://digitallabour.ilo.org/legislation/gig-workers-act-2025": "OK",
+ "https://enviliance.com/regions/southeast-asia/th/report_5312": "OK",
+ "https://enviliance.com/regions/southeast-asia/th/th-osh/th-osh-heat": "OK",
+ "https://www.betterwork.org/wp-content/uploads/Cambodian-Labour-Law-Guide2019.pdf": "OK",
+ "https://qhrm.io/Myanmar-Labour-Law/14.The-Occupational%20-Safety-and-Health-Law-English.pdf": "OK",
+ "https://faolex.fao.org/docs/pdf/NEP225978.pdf": "OK",
+ "https://labourdept.gov.lk/downloads/labour_code/42.pdf": "OK",
+ "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192463": "OK",
+ "https://labour.gov.in/sites/default/files/pib2192463.pdf": "FAIL",
+ "https://labour.gov.in/sites/default/files/e-noti-osh-1.pdf": "FAIL"
+}

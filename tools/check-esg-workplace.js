@@ -17,6 +17,12 @@ const BUILD = "node tools/build-static.js", STAGE = "node research/2026-12/esg-w
 ok(!T.ok(T.C("", ["a term no source holds 0xC0FFEE"], "ew-ilo-2024")), "a line whose term was not found is held back", "keep ok() in tools/esg-workplace-text.js going through G.found");
 ok(!T.ok(T.C("", ["heat"], "no-such-source")), "a line citing a source that is not staged is held back");
 ok(!T.ok(T.C("", [], "ew-ilo-2024")), "a line that names no term is held back");
+{ // a line read from the primary text replaces the summary's line only once its own terms are confirmed
+  const old = T.C("old", ["74.7 per cent"], "ew-ilo-2024", { key: "k" }), yes = T.C("new", ["74.7 per cent"], "ew-ilo-2024", { over: "k" }), no = T.C("new", ["0xC0FFEE"], "ew-ilo-2024", { over: "k" });
+  ok(T.gate([old, yes]).shown.map(c => c.text).join() === "new" && T.gate([old, no]).shown.map(c => c.text).join() === "old", "a primary-text line replaces the summary's line once confirmed, and not before", "keep over/key in gate() in tools/esg-workplace-text.js");
+  const keys = T.ALL().filter(c => c.key).map(c => c.key), overs = T.ALL().filter(c => c.over).map(c => c.over);
+  ok(overs.every(k => keys.includes(k)) && new Set(keys).size === keys.length, "every replacing line names an existing line, and keys are unique");
+}
 
 // staging: every line's source and terms
 const staged = JSON.parse(read("data/inbox/2026-12-esg-workplace/sources.json")), byId = new Map(staged.map(s => [s.id, s]));
@@ -29,7 +35,7 @@ const txtOf = H => H.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&#
 const pages = [[T.ESG, T.ESG_SECTIONS, T.NOT_INVEST, T.ESG_READING, T.ESG_PROPOSALS], [T.LAW, T.LAW_SECTIONS, T.NOT_LEGAL, T.LAW_READING, T.LAW_PROPOSALS]];
 for (const [P, secs, note, reading, props] of pages) {
   const H = read(`${P.slug}/index.html`), txt = txtOf(H), all = secs.flatMap(s => s.list);
-  const wrong = all.filter(c => T.ok(c) !== txt.includes(c.text.slice(0, 70)));
+  const on = new Set(T.gate(all).shown), wrong = all.filter(c => on.has(c) !== txt.includes(c.text.slice(0, 70)));
   ok(!wrong.length, `/${P.slug}/ shows exactly the lines whose terms were found (${T.gate(all).shown.length} of ${all.length})${wrong.length ? `; wrong: ${wrong[0].text.slice(0, 50)}` : ""}`, BUILD);
   const D = B.documents(all), bad = D.filter(d => (d.status === "checked") !== H.includes(`href="${d.url.replace(/&/g, "&amp;")}"`));
   ok(!bad.length, `/${P.slug}/ links each source exactly when it is checked (${D.filter(d => d.status === "checked").length} of ${D.length})${bad.length ? `; wrong: ${bad[0].sid}` : ""}`, BUILD);
