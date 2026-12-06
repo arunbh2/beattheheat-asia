@@ -1,0 +1,38 @@
+Common Shade evidence pack: Efficient air conditioners within reach
+Action · https://beattheheat.asia/actions/#efficientac · built 2026-12-06
+Licence: CC BY 4.0. Credit Common Shade and link to beattheheat.asia; cite each figure's original source too.
+
+HOW TO USE THIS PACK
+Load it into a notebook tool, or give it to an assistant and ask it to answer only from this pack and to name the source behind each point. An assistant can be wrong, even with a good pack in front of it. The sources in each pack are the authority: check any answer you rely on against them.
+Evidence labels used across Common Shade: known (measured in a study or set out in an official record), inferred (models and projections), uncertain (reports not yet confirmed).
+
+QUESTIONS TO START WITH
+- What is "Efficient air conditioners within reach", who would carry it out, and over what time?
+- Which vicious cycles could it help interrupt, and how?
+- What does it depend on to work, and what side effects are noted?
+- What examples does the pack give, and what do their sources show?
+- How would progress be measured?
+- What would I need to find out before proposing this in my place?
+
+CONTENT
+
+Efficient air conditioners within reach
+Minimum efficiency standards, public purchasing, rebates and replacement schemes make the efficient unit the one people buy, so a hot year sells fewer power-hungry units.
+Who could act: National governments, Utilities and energy regulators, International bodies.
+Over what time: years.
+How progress could be measured: Share of air conditioners sold that meet the highest efficiency level.
+
+EXAMPLE
+ASEAN's regional roadmap set an efficiency target that more than 400 models on the market already meet. Delhi's electricity regulator approved a rebate for 5-star air conditioners and efficient fans, estimating 815 kWh saved a year for each air conditioner, and CLASP estimates that India's new air conditioner standards could cut peak load by 8–10 GW by 2030. [https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Transforming%20ASEAN%E2%80%99s%20Room%20Air-Conditioner%20Market%20through%20Green%20Public%20Procurement_NWJsYdaMRRkCOfkeT7F6n00Nt07Gagztc4TQO4UK.pdf] [https://www.derc.gov.in/sites/default/files/Order%20in%20Petition%20No.%2064_2024%20-%2018.06.2025.pdf] [https://www.clasp.ngo/about/insights/india-raises-ac-efficiency-amid-growing-demand/]
+
+WATCH FOR
+- Reach can stay small: EESL reports 3,146 air conditioners sold under its super-efficient programme, beside 23.59 lakh efficient fans distributed. [https://events.development.asia/system/files/materials/2026/09/05-eesl-corporate-presentation_27082026_0.pdf]
+
+VICIOUS CYCLES IT COULD HELP INTERRUPT
+- The cooling trap: Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners.
+
+SOURCES
+- ASEAN Centre for Energy, 2026: Transforming ASEAN's Room Air-Conditioner Market Through Green Public Procurement (Policy Brief No. 9): https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Transforming%20ASEAN%E2%80%99s%20Room%20Air-Conditioner%20Market%20through%20Green%20Public%20Procurement_NWJsYdaMRRkCOfkeT7F6n00Nt07Gagztc4TQO4UK.pdf
+- Delhi Electricity Regulatory Commission, 2025: Order in Petition No. 64/2024: Tata Power-DDL Replacement Scheme for Non-5 Star ACs and BLDC Fans: https://www.derc.gov.in/sites/default/files/Order%20in%20Petition%20No.%2064_2024%20-%2018.06.2025.pdf
+- CLASP, 2025: India Raises AC Efficiency Amid Growing Demand: https://www.clasp.ngo/about/insights/india-raises-ac-efficiency-amid-growing-demand/
+- Energy Efficiency Services Limited, 2026: EESL Corporate Presentation (27 August 2026): https://events.development.asia/system/files/materials/2026/09/05-eesl-corporate-presentation_27082026_0.pdf

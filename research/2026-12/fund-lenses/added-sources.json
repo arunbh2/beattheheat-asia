@@ -1,0 +1,18 @@
+{
+ "about": "Documents added to the Fund lenses after the owner's two lists of 6 December 2026 (kept as shared beside this file). Same fields as those lists; read by stage.js and tools/build-fund-lenses.js. The owner asked for the commentary already cited on /finance/ under 'When heat reaches lenders' to be wired into /fund/banks-regulators/ (6 December 2026).",
+ "sources": [
+  {
+   "id": "fin-2026-mongabay-banks-heat-commentary",
+   "year": 2026,
+   "date": "2026-06-29",
+   "institution": "Mongabay India (commentary)",
+   "country_or_bloc": "IN",
+   "target_page": "/fund/banks-regulators/",
+   "tier": 3,
+   "list": "finance-and-banking-sources",
+   "title": "India’s banks are sitting on a heat risk they have barely begun to price",
+   "takeaway": "A commentary (the views are the author's) on how heat reaches Indian lenders through borrowers' earnings and collections, how supervision is beginning to name it, and a shift from financing vulnerability to financing resilience.",
+   "url": "https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/"
+  }
+ ]
+}

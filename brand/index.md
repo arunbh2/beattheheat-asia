@@ -1,7 +1,7 @@
 ---
 title: "Brand & Media"
 url: https://beattheheat.asia/brand/
-updated: 2026-12-05
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -1936,7 +1936,7 @@ Vicious cycles
 
 ### The cooling trap
 
-Air conditioning heats the street, and a hotter city needs even more air conditioning.
+Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners.
 
 0:41 · Captions: not stated
 

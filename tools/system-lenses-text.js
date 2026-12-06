@@ -225,6 +225,11 @@ FA.QUESTIONS = [
   { id: "q-rice-heat-adoption", loop: "farmdebt", q: "Are smallholders in Southeast Asia growing heat-tolerant rice, and what helps or holds back adoption?", have: "Breeding trials and variety releases; few records of what smallholders actually plant, or why.", could: "Follow variety use and the reasons behind it among smallholders over several seasons, beside seed supply and buyers.", scale: "Two or three countries, three seasons" },
 ];
 
+// what each lens touches on the systems map (ids in data/core; names and summaries are read from there at build time)
+CT.MAP = { cycles: ["cooling", "global", "energywater"], routes: ["nightpeak", "squeeze4"], levers: ["efficientac", "coolbydesign", "cleancool", "affordablecool"] };
+FA.MAP = { cycles: ["coldgap", "farmdebt", "pumping"], routes: ["field", "squeeze4"], levers: ["heatseed", "farmgatecold", "animalcool", "farmcredit"] };
+const MAP_WORDS = { h: "On the map", lede: "Where this lens meets the systems map: the cycles it feeds, the routes heat travels and the points where each can be interrupted. A cycle feeds itself; a route does not return to its start.",
+  moving: "Moving now in this field", movingLede: "Developments on Signals that bear on this lens, newest first, with the furthest step each has evidence for. A finding is not a commitment, and a scheduled date is not delivery." };
 const PAGES = [CT, FA];
 const LINKS = [["/heat-and-security/", "Heat and security"], ["/fund/public-finance/", "Public finance and procurement"], ["/fund/private-capital/", "Private capital and markets"], ["/understand/#lenses", "Institutional and system lenses"]];
 const LIMITS = [
@@ -239,6 +244,8 @@ const LOOP_READ = {
   cooling: [["/understand/cooling-trap/", "The cooling trap: markets, refrigerants and passive cooling"]],
   farmdebt: [["/understand/food-and-agriculture/", "From seed to plate: heat across the food system"]],
   squeeze: [["/understand/food-and-agriculture/#prices", "From a hot field to a city's prices"]],
+  coldgap: [["/understand/food-and-agriculture/#cold", "Cold chains and storage: the food lens"]],
+  energypoverty: [["/understand/cooling-trap/#markets", "Who can afford to run cooling: the cooling lens"]],
 };
 // the three cooling tiers, as the solutions library labels a cooling solution: an editorial sorting by the record's family
 // (building envelope, ventilation and materials; fans and evaporative coolers; compressor and network cooling)
@@ -254,6 +261,7 @@ const FOODSHED = {
   cities: ["bangkok", "delhi", "dhaka", "singapore"],
   text: "Much of a city's food is grown, cooled and carried from beyond its boundary, so heat in farming districts and the markets and vendors between can reach households here through prices and supply.",
   link: ["/understand/food-and-agriculture/", "From seed to plate: heat across the food system"],
+  route: ["/#route-squeeze4", "The household squeeze, on the map"],
 };
 
 const ALL = p => [...p.TABLE.rows, ...p.SECTIONS.flatMap(s => s.list)];
@@ -274,4 +282,4 @@ function md(p, site = SITE) {
     "Limits:", ...LIMITS.map(t => `- ${t}`)].join("\n");
 }
 
-module.exports = { PAGES, CT, FA, ALIAS, id, TIERS, TIER_SHORT, READ, LINKS, LIMITS, LOOP_READ, TIER_LABELS, tierOfSolution, TIER_NOTE, FOODSHED, ALL, EVERY, ok, via, gate, heldBack, termsBySource, md, SITE };
+module.exports = { MAP_WORDS, PAGES, CT, FA, ALIAS, id, TIERS, TIER_SHORT, READ, LINKS, LIMITS, LOOP_READ, TIER_LABELS, tierOfSolution, TIER_NOTE, FOODSHED, ALL, EVERY, ok, via, gate, heldBack, termsBySource, md, SITE };

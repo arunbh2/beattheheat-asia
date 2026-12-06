@@ -123,9 +123,9 @@ Actions that break the vicious cycles tied to this city, grouped by how soon the
 
 **This hot season:** [Cool nights and support](https://beattheheat.asia/actions/#coolnights) · [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres) (watch for side effects)
 
-**Over the next few years:** [Green, cool cities](https://beattheheat.asia/actions/#greencity) · [Keep city trees alive](https://beattheheat.asia/actions/#keepgreen) · [Count every heat death](https://beattheheat.asia/actions/#countdeaths)
+**Over the next few years:** [Green, cool cities](https://beattheheat.asia/actions/#greencity) · [Keep city trees alive](https://beattheheat.asia/actions/#keepgreen) · [Count every heat death](https://beattheheat.asia/actions/#countdeaths) · [Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac) (watch for side effects)
 
-**Over a decade:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign)
+**Over a decade:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign) (watch for side effects)
 
 ## Vicious cycles the evidence ties to Singapore
 
@@ -139,7 +139,7 @@ Hot nights wreck sleep. Poor sleep frays mental health, and stress makes sleep h
 
 The commercial centre has measured up to about 7 °C warmer than the outskirts on calm, clear nights. Source: [Cooling Singapore, citing Chow and Roth, 2006](https://www.thegpsc.org/sites/gpsc/files/cooling_singapore_-_digital_urban_climate_twin.pdf)
 
-Air conditioning heats the street, and a hotter city needs even more air conditioning. [Follow it on the map](https://beattheheat.asia/#loop-cooling).
+Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners. [Follow it on the map](https://beattheheat.asia/#loop-cooling).
 
 ### [The dying-green loop](https://beattheheat.asia/loops/#deadgreen)
 
@@ -208,7 +208,7 @@ Each record links to its source on Where heat's costs land; where a cost lands i
 
 No record names this city; these are listed for Singapore as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=sg) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 
-**Where the food comes from.** Much of a city's food is grown, cooled and carried from beyond its boundary, so heat in farming districts and the markets and vendors between can reach households here through prices and supply. [From seed to plate: heat across the food system](https://beattheheat.asia/understand/food-and-agriculture/) · [From a hot field to a city's prices](https://beattheheat.asia/understand/food-and-agriculture/#prices)
+**Where the food comes from.** Much of a city's food is grown, cooled and carried from beyond its boundary, so heat in farming districts and the markets and vendors between can reach households here through prices and supply. [From seed to plate: heat across the food system](https://beattheheat.asia/understand/food-and-agriculture/) · [From a hot field to a city's prices](https://beattheheat.asia/understand/food-and-agriculture/#prices) · [The household squeeze, on the map](https://beattheheat.asia/#route-squeeze4)
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Singapore: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=SG)
 

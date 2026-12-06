@@ -293,7 +293,7 @@ Each record links to its source on Where heat's costs land; where a cost lands i
 
 No record names this city; these are listed for India as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=in) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 
-**Where the food comes from.** Much of a city's food is grown, cooled and carried from beyond its boundary, so heat in farming districts and the markets and vendors between can reach households here through prices and supply. [From seed to plate: heat across the food system](https://beattheheat.asia/understand/food-and-agriculture/) · [From a hot field to a city's prices](https://beattheheat.asia/understand/food-and-agriculture/#prices)
+**Where the food comes from.** Much of a city's food is grown, cooled and carried from beyond its boundary, so heat in farming districts and the markets and vendors between can reach households here through prices and supply. [From seed to plate: heat across the food system](https://beattheheat.asia/understand/food-and-agriculture/) · [From a hot field to a city's prices](https://beattheheat.asia/understand/food-and-agriculture/#prices) · [The household squeeze, on the map](https://beattheheat.asia/#route-squeeze4)
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in India: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=IN)
 
@@ -304,11 +304,11 @@ No record names this city; these are listed for India as a whole. Companies desc
 Developments in India tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
 - [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
+- [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) Delivered, original checked · latest development August 2026
 - [India adds heatwaves to its notified natural calamities](https://beattheheat.asia/signals/#sig-india-heatwave-calamity-2026) Adopted, not verified · latest development August 2026
 - [Bengaluru's city corporations announce first heat resilience money](https://beattheheat.asia/signals/#sig-bengaluru-heat-resilience-2026) Funded, reported · latest development 15 July 2026
-- [Heat, lost wages and kidney symptoms among informal workers in India](https://beattheheat.asia/signals/#sig-iied-heat-wages-kidney-2026) Finding · latest development July 2026
 
-[All 11 for India on Signals](https://beattheheat.asia/signals/?place=india) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[All 19 for India on Signals](https://beattheheat.asia/signals/?place=india) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ---
 Human edition: https://beattheheat.asia/cities/delhi/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

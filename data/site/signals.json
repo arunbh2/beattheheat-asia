@@ -1205,7 +1205,7 @@
    "summary": "IRRI's heat-tolerant hybrid IR173374H recorded a 60% increase in grain yield per plant compared with Nagina 22, a known heat-tolerant variety, in its trials.",
    "who": "International Rice Research Institute",
    "places": ["india","philippines"],
-   "levers": ["anticipatory"],
+   "levers": ["anticipatory","heatseed"],
    "topics": ["food"],
    "next": "A finding from trials, not a release: watch for testing in farmers' fields and for seed reaching smallholders.",
    "sources": [
@@ -1225,7 +1225,7 @@
    "summary": "The ASEAN regional roadmap set a target equivalent to 6.09 Wh/Wh CSPF by 2025, and models meeting it are already available, with more than 400 qualifying models in several segments, the ASEAN Centre for Energy finds.",
    "who": "ASEAN Centre for Energy",
    "places": ["region"],
-   "levers": ["cleancool"],
+   "levers": ["cleancool","efficientac"],
    "topics": ["cooling"],
    "next": "Guidance, not a rule: watch whether governments write the level into their own purchasing.",
    "sources": [
@@ -1285,7 +1285,7 @@
    "summary": "The loss in global agricultural productivity attributable to heat stress since 1961 is estimated at 21 percent, equivalent to the elimination of seven years of productivity gains, FAO and WMO report. Crop losses from combined heatwaves and low rainfall were observed to be nearly triple, at 24.89 percent.",
    "who": "FAO and World Meteorological Organization",
    "places": ["global"],
-   "levers": ["anticipatory"],
+   "levers": ["anticipatory","heatseed","animalcool"],
    "topics": ["food"],
    "next": "A finding, not a commitment: watch whether heat plans name farming districts and farm workers.",
    "sources": [
@@ -1305,7 +1305,7 @@
    "summary": "Haryana adopted its first cold-chain development policy, and a proposed USD 320 million risk-sharing facility with SIDBI would support cold chains and packhouses, UNEP's Cool Coalition reports. A net zero packhouse planned with the Mithila dairy union in Bihar is designed to handle 40 MT a day in two 8-hour shifts.",
    "who": "Government of Haryana",
    "places": ["india"],
-   "levers": ["cleancool"],
+   "levers": ["cleancool","farmgatecold"],
    "topics": ["food","cooling"],
    "next": "Effective: the policy's schemes open to applicants, and the risk-sharing facility moves from proposed to committed.",
    "sources": [
@@ -1342,6 +1342,290 @@
     {"date":"2026-04","stage":"adopted","note":"Adopted, as UNEP's project brief reports"},
     {"date":"2026-04","stage":"announced","note":"Proposed, at USD 320 million"}
    ]
+  },
+  {
+   "group": "year",
+   "id": "sig-delhi-ac-rebate-2025",
+   "kind": "commitment",
+   "date": "2025-06",
+   "title": "Delhi's rebate for efficient air conditioners and fans",
+   "summary": "Delhi's electricity regulator approved a scheme for Tata Power-DDL customers to replace air conditioners below 5 stars and buy efficient BLDC fans, estimating savings of 815 kWh a year for each air conditioner and 141 kWh a year for each fan.",
+   "who": "Delhi Electricity Regulatory Commission",
+   "places": ["india"],
+   "levers": ["efficientac","affordablecool"],
+   "topics": ["cooling"],
+   "next": "Implementation observed: how many households replaced units, and which households.",
+   "where": "Delhi, India",
+   "relevance": {"basis":"interpreted","note":"Efficient units draw less at the hot-weather peak and cost less to run; the order's own heat wording was not checked."},
+   "read": "/understand/cooling-trap/#standards",
+   "deliverables": [
+    {
+     "id": "d-scheme",
+     "what": "A replacement and rebate scheme for 5-star air conditioners and BLDC fans",
+     "type": "service",
+     "milestones": [
+      {"id":"m-adopted","step":"adopted","date":"2025-06","note":"Approved by the regulator's order","evidence":[{"source":"src","establishes":"The order sets out the scheme and the savings it estimates for each appliance.","terms":["815 kWh/year for every BEE 5 Star rated Air Conditioner","141 kWh/year for every BLDC Fan"]}]}
+     ],
+     "unknown": ["How many units were replaced, and for which households: not found in the sources checked"],
+     "next": "Uptake reported."
+    }
+   ],
+   "sources": [
+    {"id":"src","type":"original","label":"Delhi Electricity Regulatory Commission (DERC), Order in Petition No. 64/2024: Tata Power-DDL Replacement Scheme for Non-5 Star ACs and BLDC Fans","url":"https://www.derc.gov.in/sites/default/files/Order%20in%20Petition%20No.%2064_2024%20-%2018.06.2025.pdf"}
+   ],
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"},
+   "stage": "adopted",
+   "history": [
+    {"date":"2025-06","stage":"adopted","note":"Approved by the regulator's order"}
+   ]
+  },
+  {
+   "group": "year",
+   "id": "sig-eesl-efficient-appliances-2026",
+   "kind": "commitment",
+   "date": "2026-08",
+   "title": "EESL's efficient fans and air conditioners",
+   "summary": "EESL reports 23.59 lakh energy-efficient fans distributed under its UJALA programme, beside 3,146 air conditioners sold under its super-efficient air conditioner programme.",
+   "who": "Energy Efficiency Services Limited",
+   "places": ["india"],
+   "levers": ["efficientac","affordablecool"],
+   "topics": ["cooling"],
+   "next": "Evaluated: whether the units reached households that could not otherwise afford efficient cooling.",
+   "where": "India",
+   "relevance": {"basis":"interpreted","note":"Efficient fans and air conditioners cut cooling bills and peak demand in hot weather; the programme's own heat wording was not checked."},
+   "read": "/understand/cooling-trap/#markets",
+   "deliverables": [
+    {
+     "id": "d-appliances",
+     "what": "Efficient fans and air conditioners sold through EESL programmes",
+     "type": "service",
+     "milestones": [
+      {"id":"m-partial","step":"delivered-partial","date":"2026-08","note":"Fans distributed and air conditioners sold, as EESL reports","evidence":[{"source":"src","establishes":"EESL's presentation reports the fans distributed and the air conditioners sold.","terms":["23.59 lakh Energy efficient fans distributed","3,146 nos. ACs sold"]}]}
+     ],
+     "unknown": ["Who bought them, and whether they replaced less efficient units: not found in the sources checked"],
+     "next": "An evaluation of who was reached."
+    }
+   ],
+   "sources": [
+    {"id":"src","type":"original","label":"Energy Efficiency Services Limited (EESL), EESL Corporate Presentation (27 August 2026)","url":"https://events.development.asia/system/files/materials/2026/09/05-eesl-corporate-presentation_27082026_0.pdf"}
+   ],
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"},
+   "stage": "delivered",
+   "history": [
+    {"date":"2026-08","stage":"delivered","note":"Fans distributed and air conditioners sold, as EESL reports"}
+   ]
+  },
+  {
+   "group": "year",
+   "id": "sig-vn-cooling-plan-2025",
+   "kind": "commitment",
+   "date": "2025-08",
+   "title": "Viet Nam's National Cooling Action Plan",
+   "summary": "Viet Nam's National Cooling Action Plan, summarised with the Energy Transition Partnership, records that the cooling sector consumed energy representing 25.2% of the country's total generated and purchased power.",
+   "who": "Government of Viet Nam",
+   "places": ["viet-nam"],
+   "levers": ["efficientac","cleancool"],
+   "topics": ["cooling"],
+   "next": "Adopted: the plan's formal approval, and its measures for efficient units and passive cooling.",
+   "where": "Viet Nam",
+   "relevance": {"basis":"explicit"},
+   "read": "/understand/cooling-trap/#standards",
+   "deliverables": [
+    {
+     "id": "d-plan",
+     "what": "A national cooling action plan",
+     "type": "plan",
+     "milestones": [
+      {"id":"m-announced","step":"announced","date":"2025-08","note":"Its summary published","evidence":[{"source":"src","establishes":"The published summary of the plan records cooling's share of Viet Nam's power.","terms":["representing 25.2% of Vietnam"]}]}
+     ],
+     "unknown": ["Formal adoption and its date: not found in the sources checked"],
+     "next": "Formal adoption."
+    }
+   ],
+   "sources": [
+    {"id":"src","type":"original","label":"Government of Viet Nam & Energy Transition Partnership, Vietnam National Cooling Action Plan (NCAP) Summary","url":"https://www.energytransitionpartnership.org/wp-content/uploads/2025/08/NCAP_Final_National-Cooling-Action-Plan-Summary_EN.pdf"}
+   ],
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"},
+   "stage": "announced",
+   "history": [
+    {"date":"2025-08","stage":"announced","note":"Its summary published"}
+   ]
+  },
+  {
+   "group": "year",
+   "id": "sig-fao-cambodia-drought-advisories-2026",
+   "kind": "commitment",
+   "date": "2026",
+   "title": "Planting advisories for Cambodia's farmers ahead of El Niño",
+   "summary": "FAO's satellite monitoring identified Cambodia as at high risk of severe drought in the 2026 El Niño, and its planting advisories reached over 4 000 farmers.",
+   "who": "FAO",
+   "places": ["cambodia"],
+   "levers": ["anticipatory","heatseed"],
+   "topics": ["food"],
+   "next": "Evaluated: whether farmers who received advisories lost less of the season.",
+   "where": "Cambodia",
+   "relevance": {"basis":"interpreted","note":"The advisories respond to El Niño drought risk, which comes with heat; heat is not named in the checked terms."},
+   "read": "/understand/food-and-agriculture/#farm",
+   "deliverables": [
+    {
+     "id": "d-advisories",
+     "what": "Planting advisories from satellite drought monitoring",
+     "type": "service",
+     "milestones": [
+      {"id":"m-partial","step":"delivered-partial","date":"2026","note":"Advisories reached farmers, as FAO reports","evidence":[{"source":"src","establishes":"FAO reports the drought-risk finding and how many farmers the advisories reached.","terms":["identified Cambodia as being at high risk of severe drought","over 4 000 farmers benefiting from these advisories"]}]}
+     ],
+     "unknown": ["What farmers did with the advice, and the season's outcome: not found in the sources checked"],
+     "next": "An evaluation of the season."
+    }
+   ],
+   "sources": [
+    {"id":"src","type":"original","label":"FAO, When El Niño Brings Drought, Every Minute Counts (Cambodia ASIS Early Warning)","url":"https://www.fao.org/newsroom/story/when-el-nino-brings-drought-every-minute-counts/en"}
+   ],
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"},
+   "stage": "delivered",
+   "history": [
+    {"date":"2026","stage":"delivered","note":"Advisories reached farmers, as FAO reports"}
+   ]
+  },
+  {
+   "group": "year",
+   "kind": "finding",
+   "relevance": {"basis":"explicit"},
+   "id": "sig-clasp-india-ac-standards-2025",
+   "date": "2025",
+   "title": "India's tighter air conditioner standards and the peak",
+   "summary": "By 2030, India's new air conditioner efficiency standards could reduce peak electricity load by 8–10 GW, CLASP estimates.",
+   "who": "CLASP",
+   "places": ["india"],
+   "levers": ["efficientac"],
+   "topics": ["cooling"],
+   "next": "A finding, not a commitment: watch the standard's effective date and how the market shifts.",
+   "where": "India",
+   "read": "/understand/cooling-trap/#standards",
+   "sources": [
+    {"id":"src","type":"original","label":"CLASP, India Raises AC Efficiency Amid Growing Demand","url":"https://www.clasp.ngo/about/insights/india-raises-ac-efficiency-amid-growing-demand/"}
+   ],
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"}
+  },
+  {
+   "group": "year",
+   "kind": "finding",
+   "relevance": {"basis":"explicit"},
+   "id": "sig-iecc-india-ac-peak-2026",
+   "date": "2026",
+   "title": "Air conditioners and India's coming peak",
+   "summary": "Without policy intervention, demand driven by air conditioners could reach 120 GW by 2030, and power shortages are expected as early as 2028, UC Berkeley's India Energy and Climate Center warns.",
+   "who": "India Energy and Climate Center, UC Berkeley",
+   "places": ["india"],
+   "levers": ["efficientac"],
+   "topics": ["cooling"],
+   "next": "A finding, not a commitment: watch whether efficiency standards are tightened on the timetable it models.",
+   "where": "India",
+   "read": "/understand/cooling-trap/#street",
+   "sources": [
+    {"id":"src","type":"original","label":"India Energy & Climate Center (IECC), UC Berkeley, Beating the Heat: How Air Conditioner Efficiency Standards Help India Avert Power Shortages and Cut Consumer Bills","url":"https://iecc.gspp.berkeley.edu/resources/reports/beating-the-heat-ac-efficiency-standards/"}
+   ],
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"}
+  },
+  {
+   "group": "year",
+   "kind": "finding",
+   "relevance": {"basis":"explicit"},
+   "id": "sig-unep-global-cooling-watch-2025",
+   "date": "2025",
+   "title": "A passive-first path for the world's cooling",
+   "summary": "Worldwide, installed cooling capacity could more than triple to 68 TW by 2050; a passive-first pathway would cut projected emissions by 64 per cent and bring US$17 trillion in electricity savings, UNEP's Global Cooling Watch estimates.",
+   "who": "UNEP and the Cool Coalition",
+   "places": ["global"],
+   "levers": ["coolbydesign","cleancool"],
+   "topics": ["cooling"],
+   "next": "A finding, not a commitment: watch for national cooling plans that adopt a passive-first order.",
+   "where": "Worldwide",
+   "read": "/understand/cooling-trap/#tiers",
+   "sources": [
+    {"id":"src","type":"original","label":"UNEP & Cool Coalition, Global Cooling Watch 2025: The Free Degrees — How Sustainable, Passive-First Cooling Can Save Lives, Money and Food","url":"https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf"}
+   ],
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"}
+  },
+  {
+   "group": "year",
+   "kind": "finding",
+   "relevance": {"basis":"explicit"},
+   "id": "sig-rbi-vegetable-prices-2025",
+   "date": "2025",
+   "title": "Temperature moves India's vegetable prices more than rain",
+   "summary": "A one-unit increase in temperature deviation adds 2.60 to the momentum of India's vegetable prices, against 0.07 for rainfall, an RBI Bulletin study estimates.",
+   "who": "Reserve Bank of India",
+   "places": ["india"],
+   "levers": ["socialprotection","farmgatecold"],
+   "topics": ["food"],
+   "next": "A finding, not a commitment: watch how food and monetary policy read heat.",
+   "where": "India",
+   "read": "/understand/food-and-agriculture/#prices",
+   "sources": [
+    {"id":"src","type":"original","label":"Reserve Bank of India (RBI Bulletin), Impact of Weather Anomalies on Vegetable Prices in India","url":"https://rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=23390"}
+   ],
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"}
+  },
+  {
+   "group": "year",
+   "kind": "finding",
+   "relevance": {"basis":"interpreted","note":"The answer names rainfall, drought and hailstorms, not heat; claim delays shape whether insurance helps after a heat-hit season."},
+   "id": "sig-pmfby-pending-claims-2026",
+   "date": "2026-07",
+   "title": "Crop insurance claims still pending",
+   "summary": "Answering in Parliament in July 2026, India's agriculture ministry listed Rs. 223.24 crore of PMFBY claims pending in Maharashtra, for crop damage caused by heavy rainfall, drought and hailstorms.",
+   "who": "Ministry of Agriculture and Farmers Welfare, India",
+   "places": ["india"],
+   "levers": ["farmcredit"],
+   "topics": ["food"],
+   "next": "A finding, not a commitment: watch whether pending claims are paid, and how quickly.",
+   "where": "Maharashtra, India",
+   "read": "/understand/food-and-agriculture/#insurance",
+   "sources": [
+    {"id":"src","type":"original","label":"Lok Sabha / Ministry of Agriculture & Farmers Welfare, India, Starred Question No. 25: Pending Claims of PMFBY (July 2026)","url":"https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS25_tpFUNy.pdf?source=lsapps"}
+   ],
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"}
+  },
+  {
+   "group": "year",
+   "kind": "finding",
+   "relevance": {"basis":"interpreted","note":"The study is about markets, not heat; heat-hit harvests and spoilage feed the same forced sales (the storage gap on the map)."},
+   "id": "sig-wheat-distress-sales-2025",
+   "date": "2025",
+   "title": "Debt, storage and wheat sold below the support price",
+   "summary": "In India's national survey data, wheat farmers indebted to moneylenders and other informal lenders were 2.6 percentage points less likely to sell at or above the support price, and distress sales went with significantly lower household incomes; the study points to warehousing and short-term credit.",
+   "who": "Indian Journal of Agricultural Economics",
+   "places": ["india"],
+   "levers": ["farmgatecold","farmcredit"],
+   "topics": ["food"],
+   "next": "A finding, not a commitment: watch for storage and credit schemes that reach small growers at harvest.",
+   "where": "India",
+   "read": "/understand/food-and-agriculture/#cold",
+   "sources": [
+    {"id":"src","type":"original","label":"Indian Journal of Agricultural Economics 80(3), Understanding Distress Sales in Indian Wheat Markets: An Empirical Analysis of Sub-MSP Transactions and Rural Welfare Implications","url":"https://www.isaeindia.com/view-pdf/469"}
+   ],
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"}
+  },
+  {
+   "group": "year",
+   "id": "sig-bee-district-cooling-roadmap-2025",
+   "kind": "guidance",
+   "date": "2025",
+   "title": "A district cooling roadmap for India",
+   "summary": "India's district cooling roadmap notes that room air conditioners have been estimated to account for 40-60% of peak electricity load during the hottest hours, and cites GIFT City's planned 180,000 TR as a proof of concept; planned capacity is not capacity in use.",
+   "who": "Bureau of Energy Efficiency and GIZ India",
+   "places": ["india"],
+   "levers": ["cleancool","efficientac"],
+   "topics": ["cooling"],
+   "next": "Guidance, not a commitment: watch for cities that adopt district cooling in plans or rules.",
+   "where": "India",
+   "relevance": {"basis":"explicit"},
+   "read": "/understand/cooling-trap/#tiers",
+   "sources": [
+    {"id":"src","type":"original","label":"Bureau of Energy Efficiency (BEE) & GIZ India, District Cooling Roadmap for India: Outlining Strategies for Scaling Shared Cooling Infrastructure","url":"https://beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf"}
+   ],
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"}
   }
  ]
 }

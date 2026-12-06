@@ -848,7 +848,7 @@
     state.story = key; state.step = 0; state.selected = null; state.inst = null;
     beforeFocus();
     renderStep();
-    setHash(loopById[key] ? "loop-" + key : "");
+    setHash(loopById[key] ? "loop-" + key : STORIES[key] ? "route-" + key : "");
   }
 
   function renderStep() {
@@ -1059,7 +1059,7 @@
       <div class="pkg-list">${[pkgById.now, ...PACKAGES].map(p => `<button class="pkg-btn" data-pkg="${p.id}"><strong>${esc(p.title)}</strong><small>${esc(p.text)}</small></button>`).join("")}<button class="pkg-btn pkg-btn--all" data-pkg="all"><strong>Everything at once</strong><small>All ${LEVERS.length} levers</small></button></div>
       ${groups}
       <h3 class="panel__h">Across systems</h3>
-      <ul class="loop-list">${Object.entries(STORIES).map(([k, s]) => `<li><button class="loop-btn loop-btn--story" data-story="${k}"><span class="loop-btn__name">${esc(s.title)}</span><span class="ev">${s.steps.length} steps</span></button></li>`).join("")}</ul>`;
+      <ul class="loop-list">${Object.entries(STORIES).map(([k, s]) => `<li><button class="loop-btn loop-btn--story" data-story="${k}"><span class="loop-btn__name">${esc(s.title)}</span><span class="ev">${s.kicker && s.kicker !== "Across systems" ? esc(s.kicker) + " · " : ""}${s.steps.length} steps</span></button></li>`).join("")}</ul>`;
   }
 
   const renderIntro = () => { panelBody.innerHTML = introHTML(false); };
@@ -2207,7 +2207,7 @@
     if (kind === "loop") {
       const l = loopById[id]; if (!l || !l.video) return null;
       const next = VIDEO_LOOPS[VIDEO_LOOPS.indexOf(l) + 1];
-      return { key: "loop:" + id, title: l.name, label: "vicious cycle", video: l.video, length: l.length, note: note(l.name, l.summary),
+      return { key: "loop:" + id, title: l.name, label: "vicious cycle", video: l.video, length: l.length, note: note(l.name, l.summary) + (l.film ? ` <span class="film__note-meta">${esc(l.film)}</span>` : ""),
         next: next && { key: "loop:" + next.id, title: next.name }, hash: "watch-loop-" + id, endK: "Vicious cycles", back: { label: "Walk through it on the map", act: "loop", id } };
     }
     if (kind === "day") {
@@ -3034,7 +3034,7 @@
   // so they add nothing to the first view of the homepage
   let CITIES = [], cityById = {}, profilesPromise = null, cityDrawn = false, cityWanted = null;
   function loadProfiles() {
-    if (!profilesPromise) profilesPromise = fetch("/cities/profiles.json?v=269").then(r => { if (!r.ok) throw new Error("profiles " + r.status); return r.json(); })
+    if (!profilesPromise) profilesPromise = fetch("/cities/profiles.json?v=270").then(r => { if (!r.ok) throw new Error("profiles " + r.status); return r.json(); })
       .then(list => { CITIES = Array.isArray(list) ? list.filter(p => LIVE.some(c => c.id === p.id)) : []; cityById = Object.fromEntries(CITIES.map(p => [p.id, p])); if (!CITIES.length) throw new Error("no profiles"); return CITIES; })
       .catch(e => { profilesPromise = null; throw e; });
     return profilesPromise;
@@ -3602,6 +3602,7 @@
     const hash = decodeURIComponent(location.hash.slice(1));
     if (byId[hash]) select(hash);
     else if (hash.startsWith("loop-") && loopById[hash.slice(5)]) startStory(hash.slice(5));
+    else if (hash.startsWith("route-") && STORIES[hash.slice(6)]) startStory(hash.slice(6));
     else if (hash.startsWith("break-") && leverById[hash.slice(6)]) selectLever(hash.slice(6));
     else if (hash.startsWith("who-") && instById[hash.slice(4)]) selectInstitution(hash.slice(4));
     else if (hash.startsWith("package-") && (pkgById[hash.slice(8)] || hash.slice(8) === "all")) applyPackage(hash.slice(8));

@@ -5,7 +5,7 @@ updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 136 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 137 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-136 changes recorded since 23 October 2026: 8 corrections or revised interpretations, 13 connections documented and 19 questions opened. Beneath them, 1,128 works the commons draws on carry a publication date, and 808 are still being dated.
+137 changes recorded since 23 October 2026: 9 corrections or revised interpretations, 13 connections documented and 19 questions opened. Beneath them, 1,157 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -56,14 +56,14 @@ Why it matters our readingFinance officials, supervisors, lenders and funders ca
 
 - South and Southeast Asia
 
-ReviewEach document on the owner's two lists was staged and checked; a line or table row shows only when every term it rests on was found, and draft figures that did not match their sources were left out. 65 checked · 46 confirmed · 19 not confirmed, each recorded.
+ReviewEach document on the owner's two lists was staged and checked; a line or table row shows only when every term it rests on was found, and draft figures that did not match their sources were left out. 66 checked · 48 confirmed · 18 not confirmed, each recorded.
 
 What it took to add this
 
 - **The question.** How do finance ministries, central banks and regulators, and private investors see extreme heat, and what do their models miss about ordinary people?
-- **The search.** 65 sources were gathered for checking.
+- **The search.** 66 sources were gathered for checking.
 
-- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 46 confirmed, and 19 could not be (7 blocked automated reading, 4 did not respond, 8 did not show the expected text).
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 48 confirmed, and 18 could not be (6 blocked automated reading, 5 did not respond, 7 did not show the expected text).
 
 - **What is still open.** Some documents could not be confirmed automatically, and no line rests on them.
 
@@ -101,6 +101,34 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [From seed to plate: extreme heat across the food system](https://beattheheat.asia/understand/food-and-agriculture/)[Institutional and system lenses: how power sees extreme heat](https://beattheheat.asia/understand/#lenses)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Two%20system%20lenses%3A%20the%20cooling%20trap%2C%20and%20heat%20from%20seed%20to%20plate&ref=g-system-lenses-1#way-share)
+
+Interpretation revised · Institutions and plans
+
+### The map tells the cooling and food stories itself
+
+Added 6 December 2026 · Two cycles, two routes and four actions added to the map from checked sources 6 December 2026
+
+Why it matters our readingCity officials, farm and food organisations, energy planners and funders can follow on the map how cheap air conditioners heat the street, how a missing store turns a harvest into a distress sale, and where four new actions break those cycles, with dated developments on Signals beside each.
+
+- South and Southeast Asia
+
+ReviewEvery new link, cycle and action rests on sources whose terms the source check found; one link with no affordability source was left out. 2 checked · 2 confirmed.
+
+What it took to add this
+
+- **The question.** Can the map itself show how cooling markets and the food system carry extreme heat, and where those cycles can be broken?
+- **The search.** 2 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 2 confirmed.
+
+- **What is still open.** The storage gap is marked as emerging evidence.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-map-cooling-food//link-check.json)
+
+[Follow the household squeeze](https://beattheheat.asia/#route-squeeze4)
+[The cooling trap, on the map](https://beattheheat.asia/#loop-cooling)[The storage gap, on the map](https://beattheheat.asia/#loop-coldgap)[Routes, not cycles](https://beattheheat.asia/loops/#routes)[Cooling on Signals](https://beattheheat.asia/signals/?topic=cooling)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20map%20tells%20the%20cooling%20and%20food%20stories%20itself&ref=g-map-cooling-food-1#way-share)
 
 Connection documented · Institutions and plans
 
@@ -4213,9 +4241,9 @@ Common Shade began gathering in October 2026. The work it draws on is much older
 
 - Before 2024
 
-473 works published before 2024 form the roots the commons stands on.
+480 works published before 2024 form the roots the commons stands on.
 
-- Evidence203
+- Evidence210
 - Experience23
 - Practical measures102
 - Institutions and plans64
@@ -4223,37 +4251,37 @@ Common Shade began gathering in October 2026. The work it draws on is much older
 
 - 2024
 
-198 works published, 95 of them with a known month; 671 in all by the end of the year. 25 of the verified Indian heat action plans carry this year.
+202 works published, 96 of them with a known month; 682 in all by the end of the year. 25 of the verified Indian heat action plans carry this year.
 
 Steps toward protection this year: [Nepal adopts a national plan of action on heat waves](https://beattheheat.asia/atlas/); [Thane plans ward by ward](https://beattheheat.asia/atlas/); [Tamil Nadu builds a state-wide heat network](https://beattheheat.asia/atlas/).
 
-- Evidence280
+- Evidence290
 - Experience44
-- Practical measures139
+- Practical measures140
 - Institutions and plans90
 - Financing118
 
 - 2025
 
-210 works published, 123 of them with a known month; 881 in all by the end of the year. 24 of the verified Indian heat action plans carry this year.
+220 works published, 126 of them with a known month; 902 in all by the end of the year. 24 of the verified Indian heat action plans carry this year.
 
 Steps toward protection this year: [Delhi launches its 2025 Heat Action Plan](https://beattheheat.asia/atlas/); [Bangladesh’s first urban heatwave action plan, for Narayanganj](https://beattheheat.asia/atlas/).
 
-- Evidence334
+- Evidence349
 - Experience69
-- Practical measures187
+- Practical measures193
 - Institutions and plans118
 - Financing173
 
 - 2026 so far
 
-247 works published, 143 of them with a known month; 1,128 in all by the end of the year. 13 of the verified Indian heat action plans carry this year.
+255 works published, 148 of them with a known month; 1,157 in all by the end of the year. 13 of the verified Indian heat action plans carry this year.
 
 Steps toward protection this year: [Bangkok opens 304 cooling centres](https://beattheheat.asia/atlas/); [The first Global Heat Forum, in Bangkok](https://beattheheat.asia/atlas/).
 
-- Evidence410
+- Evidence431
 - Experience98
-- Practical measures252
+- Practical measures260
 - Institutions and plans138
 - Financing230
 
@@ -4266,6 +4294,7 @@ Corrections and changed readings are part of how the commons learns. Each one sa
 - [How defence and intelligence documents read extreme heat, and what they do not yet see](#g-heat-security-1) Interpretation revised · 6 December 2026
 - [Three lenses on money: how treasuries, supervisors and investors read extreme heat](#g-fund-lenses-1) Interpretation revised · 6 December 2026
 - [Two system lenses: the cooling trap, and heat from seed to plate](#g-system-lenses-1) Interpretation revised · 6 December 2026
+- [The map tells the cooling and food stories itself](#g-map-cooling-food-1) Interpretation revised · 6 December 2026
 - [Correction: what cooling centres and fans can and cannot do](#g-correction-cooling) Correction published · 7 November 2026
 - [Watch for: documented side effects of actions that otherwise help](#g-watch-outs) Interpretation revised · 7 November 2026
 - [A rule on paper is no longer read as a result](#g-official-not-effect) Correction published · 7 November 2026

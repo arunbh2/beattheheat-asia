@@ -99,6 +99,34 @@ ok(topical.filter(s => s.read).every(s => s.sources.every(x => staged.some(y => 
 const LA = JSON.parse(read("data/site/learning.json")).questions;
 ok(T.PAGES.flatMap(p => p.QUESTIONS || []).every(q => LA.some(x => x.id === q.id && x.status && x.loop === q.loop)), "the open questions are on the learning agenda", "add them to data/site/learning.json");
 
+// the map tells the cooling and food stories (research/2026-12/map-cooling-food/): cycles close, routes run on real
+// links, every new lever and consequence rests on sources that passed, and the lens pages, loops page and city lines show it
+{
+  const core = f => JSON.parse(read(`data/core/${f}.json`)), LK = core("LINKS"), LO = core("LOOPS"), ST = core("STORIES"), LV = core("LEVERS"), CO = core("CONSEQUENCES");
+  const edge = new Set([...LK.map(l => l[0] + ">" + l[1]), ...CO.map(c => c.sys + ">" + c.id), ...core("SYSTEMS").map(s => "heat>" + s.id)]), MAPFIX = "rerun node research/2026-12/map-cooling-food/patch.js, then " + BUILD;
+  const closes = l => l.path.every((id, i) => edge.has(id + ">" + l.path[(i + 1) % l.path.length]));
+  for (const p of T.PAGES) {
+    ok(p.MAP.cycles.every(id => LO.some(l => l.id === id && closes(l))), `${p.short}: every cycle it names is on the map and closes on real links`, MAPFIX);
+    ok(p.MAP.routes.every(id => ST[id] && ST[id].steps.every(x => x.edges.every(([a, b]) => edge.has(a + ">" + b) || a === "heat"))), `${p.short}: every route it names runs on real links`, MAPFIX);
+    ok(p.MAP.levers.every(id => LV.some(v => v.id === id && edge.has(v.edge.join(">")))), `${p.short}: every lever it names sits on a real link`, MAPFIX);
+    const h = read(`${p.slug}/index.html`);
+    ok(/id="on-the-map"/.test(h) && p.MAP.cycles.every(id => h.includes(`href="/#loop-${id}"`)) && p.MAP.routes.every(id => h.includes(`href="/#route-${id}"`)), `${p.short}: "On the map" links its cycles and routes on the map`, BUILD);
+    ok(/id="moving"/.test(h) && /href="\/signals\/\?topic=/.test(h), `${p.short}: "Moving now in this field" lists Signals records with its topic`, BUILD);
+  }
+  const passedUrl = u => { const s = [...fs.readdirSync(path.join(ROOT, "data/inbox"))].flatMap(b => { try { return JSON.parse(read(`data/inbox/${b}/sources.json`)); } catch (e) { return []; } }).find(x => x && x.url === u); return !!(s && G.passed(s.id)) || !!(s && G.get(s.id) && G.get(s.id).opened); };
+  for (const id of ["efficientac", "heatseed", "farmgatecold", "animalcool"]) { const v = LV.find(x => x.id === id);
+    ok(v && v.measure && v.example && (v.watch || []).length && v.who.length, `lever ${id}: a measure, who acts, an example and a documented limit`, MAPFIX);
+    ok(v && [...v.exampleSources, ...v.watch.flatMap(w => w.sources)].every(x => passedUrl(x.url)), `lever ${id}: every example and watch-out source passed the check`, MAPFIX); }
+  for (const id of ["inefficientac", "distress"]) { const c = CO.find(x => x.id === id); ok(c && c.sources.length && c.sources.every(x => passedUrl(x.url)), `consequence ${id}: on the map, with sources that passed the check`, MAPFIX); }
+  ok(LO.find(l => l.id === "cooling").path.includes("inefficientac") && LV.find(v => v.id === "coolbydesign").edge.join(">") === "inefficientac>uhi", "the cooling trap runs through inefficient units, and cool by design still breaks it", MAPFIX);
+  ok(["squeeze4", "nightpeak"].every(id => ST[id] && ST[id].kicker === "A route, not a cycle"), "the new routes are labelled 'A route, not a cycle'", MAPFIX);
+  ok(/startsWith\("route-"\)/.test(read("script.js")) && /id="routes"/.test(read("loops/index.html")), "routes open from an address on the map and are listed on the loops page", BUILD);
+  ok(T.FOODSHED.cities.every(c => read(`cities/${c}/index.html`).includes(`href="${T.FOODSHED.route[0]}"`)), "the foodshed lines link the household squeeze", BUILD);
+  const SG = JSON.parse(read("data/site/signals.json")).signals, cov = JSON.parse(read("research/2026-12/map-cooling-food/signals-coverage.json")).documents;
+  ok(cov.filter(d => d.decision === "record").every(d => SG.some(s => s.id === d.record)), "every record the coverage audit names is on Signals", "node research/2026-12/map-cooling-food/signals.js");
+  ok(["efficientac", "heatseed", "farmgatecold", "animalcool"].every(l => SG.some(s => (s.levers || []).includes(l))), "each new lever is named on at least one Signals record (Moving now on /actions/)", "name it in research/2026-12/map-cooling-food/signals.js");
+}
+
 // voice: no em dashes, should or must; no ranking words
 const own = T.PAGES.flatMap(p => [p.title, p.lede, p.desc, p.TABLE.h, p.TABLE.lede, ...T.ALL(p).map(c => c.text), ...p.READING.map(([t]) => t), ...p.PROPOSALS, ...(p.QUESTIONS || []).flatMap(q => [q.q, q.have, q.could]), ...p.SECTIONS.flatMap(s => [s.h, s.lede])])
   .concat([...T.LIMITS, T.TIER_NOTE, T.FOODSHED.text]).join(" ");

@@ -104,9 +104,9 @@ The other lenses on money: [Banks, microfinance and regulators](https://beattheh
 
 ## The documents, checked one by one
 
-Every document behind this page, with its kind. A document is linked once it opened and its own words were found there. 19 of 30 are checked so far; the list is also [open data](https://beattheheat.asia/data/static/public-finance-sources.json).
+Every document behind this page, with its kind. A document is linked once it opened and its own words were found there. 20 of 30 are checked so far; the list is also [open data](https://beattheheat.asia/data/static/public-finance-sources.json).
 
-- How Is India Adapting to Heatwaves? An Assessment of Heat Action Plans Centre for Policy Research (CPR) · 2023 · Independent · Not yet confirmed: could not be checked automatically
+- [How Is India Adapting to Heatwaves? An Assessment of Heat Action Plans](https://www.preventionweb.net/publication/how-india-adapting-heatwaves-assessment-heat-action-plans-insights-transformative) Centre for Policy Research (CPR) · 2023 · Independent · Opened and checked
 - COA Circular No. 2023-001: Audit Guidelines for CCET-Tagged Programs under the GAA Commission on Audit (COA), Republic of the Philippines · 2023 · Official · Not yet confirmed: could not be checked automatically
 - Telangana State Cool Roof Policy 2023-2028 Government of Telangana (MA&UD Department) · 2023 · Official · Not yet confirmed: could not be checked automatically
 - Official Briefing on IMF Climate-PIMA (C-PIMA) Action Plan Planning Commission, Government of Pakistan · 2023 · Official · Not yet confirmed: could not be checked automatically

@@ -174,9 +174,11 @@ No record names this city; these are listed for Vietnam as a whole. Companies de
 
 ## What is moving here
 
-No development in Viet Nam is tracked on Signals yet. This describes the records kept here, not what is happening in Viet Nam.
+Developments in Viet Nam tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
-[22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+- [Viet Nam's National Cooling Action Plan](https://beattheheat.asia/signals/#sig-vn-cooling-plan-2025) Announced, original checked · latest development August 2025
+
+[On Signals, with the evidence](https://beattheheat.asia/signals/?place=viet-nam) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ---
 Human edition: https://beattheheat.asia/cities/hanoi/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

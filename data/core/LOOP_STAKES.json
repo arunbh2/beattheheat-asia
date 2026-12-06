@@ -235,5 +235,13 @@
     "by": "Swiss Re Institute sigma, reported by Global Reinsurance",
     "url": "https://www.globalreinsurance.com/home/swiss-re-sigma-protection-gap-laid-bare-as-asian-cat-losses-hit-65bn/1458440.article",
     "where": "Asia"
+  },
+  "coldgap": {
+    "kind": "cost",
+    "n": "2.6 points",
+    "text": "less likely to sell wheat at or above the support price, for farmers indebted to moneylenders and other informal lenders, in India's national survey data.",
+    "by": "Indian Journal of Agricultural Economics, 2025",
+    "url": "https://www.isaeindia.com/view-pdf/469",
+    "where": "India"
   }
 }

@@ -56,9 +56,9 @@ Actions that break the vicious cycles tied to this city, grouped by how soon the
 
 **This hot season:** [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (watch for side effects) · [Keep children in school](https://beattheheat.asia/actions/#keepinschool)
 
-**Over the next few years:** [Green, cool cities](https://beattheheat.asia/actions/#greencity) · [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) (watch for side effects) · [Social protection floors](https://beattheheat.asia/actions/#socialprotection)
+**Over the next few years:** [Green, cool cities](https://beattheheat.asia/actions/#greencity) · [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) (watch for side effects) · [Social protection floors](https://beattheheat.asia/actions/#socialprotection) · [Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac) (watch for side effects)
 
-**Over a decade:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign)
+**Over a decade:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign) (watch for side effects)
 
 ## Inside the city: districts side by side
 
@@ -84,7 +84,7 @@ Sources: [geoBoundaries district outlines (ADM2)](https://github.com/wmgeolab/ge
 
 UN ESCAP projects that the urban heat island could add 2 °C to 7 °C on top of global warming in Phnom Penh. Source: [UN ESCAP, Asia-Pacific Disaster Report 2025, reported by Asia News Network](https://asianews.network/?p=241501)
 
-Air conditioning heats the street, and a hotter city needs even more air conditioning. [Follow it on the map](https://beattheheat.asia/#loop-cooling).
+Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners. [Follow it on the map](https://beattheheat.asia/#loop-cooling).
 
 ### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
 
@@ -127,6 +127,7 @@ No business listed yet for Cambodia. Solar, water, cold storage and appliance bu
 
 Developments in Cambodia tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
+- [Planting advisories for Cambodia's farmers ahead of El Niño](https://beattheheat.asia/signals/#sig-fao-cambodia-drought-advisories-2026) Delivered, original checked · latest development 2026
 - [The Extreme Heat Risk Governance Framework is piloted in Cambodia, Barbados and Senegal](https://beattheheat.asia/signals/#sig-heat-governance-pilots-2026) Delivered, original checked · latest development 2026
 
 [On Signals, with the evidence](https://beattheheat.asia/signals/?place=cambodia) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)

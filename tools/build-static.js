@@ -211,13 +211,23 @@ const checkFor = (key, label) => `<aside class="cs-check" data-check="${key}" da
         ${(x => x ? `<p><strong>Solutions to try:</strong> ${x.note ? `${esc(x.note)} ` : ""}${x.items.map(i => `<a href="/solutions/#${i.id}">${esc(i.name)}</a> (${esc(i.why.replace(/\.$/, "").replace(/^./, c => c.toLowerCase()))})`).join("; ")}. A suggested match, not a measured effect on the cycle. <a href="/heat-economy/opportunities/#loop-${l.id}">Business ideas for this cycle</a>.</p>` : "")(D.LOOP_SOLUTIONS[l.id])}
         ${ev.length ? `<ul>${ev.map(e => `<li>${esc(e.finding)} ${ext(e.url, e.by)}${e.type ? `<br><span class="meta">${esc(e.type)} · ${esc(e.where)} · ${esc(e.scale)}. Limit: ${esc(e.limit)}</span>${e.reading ? `<br><span class="meta"><strong>Our reading:</strong> ${esc(e.reading)}</span>` : ""}` : ""}</li>`).join("")}</ul>` : ""}
         ${(x => x ? `<h4 id="${l.id}-shared">${esc(SH.LOOPS.label)}</h4><ul>${Object.keys(SH.LOOPS.heads).map(k => `<li><strong>${esc(SH.LOOPS.heads[k])}:</strong> ${esc(x[k])}</li>`).join("")}</ul><p class="meta">${esc(SH.LOOPS.note)} <a href="/${SH.SLUG}/">${esc(SH.INTRO.go[1])}</a>.</p>` : "")(SH.LOOPS.items[l.id])}
-        <p class="meta"><a href="/#loop-${l.id}">Follow it on the map</a>${l.video ? ` · <a href="/${l.video}">Watch the film (${esc(l.length)})</a>` : ""}</p>`;
+        <p class="meta"><a href="/#loop-${l.id}">Follow it on the map</a>${l.video ? ` · <a href="/${l.video}">Watch the film (${esc(l.length)})</a>${l.film ? ` <span>${esc(l.film)}</span>` : ""}` : ""}</p>`;
       m.push(`#### ${l.name}`, l.summary, `The cycle: ${l.path.map(name).join(" → ")} → back to the start.`,
         D.LOOP_STAKES[l.id] ? `${D.STAKES_LABEL[D.LOOP_STAKES[l.id].kind]} (${D.LOOP_STAKES[l.id].where}): ${D.LOOP_STAKES[l.id].n}. ${D.LOOP_STAKES[l.id].text} (${D.LOOP_STAKES[l.id].by}, ${D.LOOP_STAKES[l.id].url})` : `${D.STAKES_LABEL.none}.`,
         D.LOOP_STAKES[l.id] && D.LOOP_STAKES[l.id].sea ? `In Southeast Asia (${D.LOOP_STAKES[l.id].sea.where}): ${D.LOOP_STAKES[l.id].sea.n}. ${D.LOOP_STAKES[l.id].sea.text} (${D.LOOP_STAKES[l.id].sea.by}, ${D.LOOP_STAKES[l.id].sea.url})` : "", D.LOOP_PLACES[l.id] ? `Where it plays out: ${D.LOOP_PLACES[l.id]}` : "",
         lv.length ? `Where it breaks: ${lv.map(v => v.title).join(", ")}` : "", SH.LOOPS.items[l.id] ? `${SH.LOOPS.label} (${SH.LOOPS.note}) ${Object.keys(SH.LOOPS.heads).map(k => `${SH.LOOPS.heads[k]}: ${SH.LOOPS.items[l.id][k]}`).join(" ")}` : "", (r => r ? `Read the lens: ${r.map(([u, t]) => `${t} (${SITE}${u})`).join("; ")}` : "")(require("./system-lenses-text.js").LOOP_READ[l.id]), D.LOOP_SOLUTIONS[l.id] ? `Solutions to try (a suggested match, not a measured effect): ${D.LOOP_SOLUTIONS[l.id].items.map(i => `${i.name} (https://beattheheat.asia/solutions/#${i.id})`).join("; ")}` : "", ...ev.map(e => `- ${e.finding} (${e.by}, ${e.url})${e.type ? ` Type: ${e.type}. Where: ${e.where}. Scale: ${e.scale}. Limit: ${e.limit}${e.reading ? ` Our reading: ${e.reading}` : ""}` : ""}`));
     });
   });
+  // routes: chains of consequences that do not return to their start (STORIES in data/core), told on the map beside the cycles
+  {
+    const ST = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "core", "STORIES.json"), "utf8")), RI = "A route is a chain of consequences that does not come back to where it began, or several pressures arriving at one place at once. Forcing one into a cycle would misstate how the harm works.";
+    h += `<h2 id="routes">Routes, not cycles</h2><p>${esc(RI)}</p>`; m.push("### Routes, not cycles", RI);
+    Object.entries(ST).forEach(([id, r]) => {
+      const steps = r.steps.map(x => `<li><strong>${esc(x.title)}.</strong> ${esc(x.text)}</li>`).join("");
+      h += `<h3 id="route-${id}">${esc(r.title)}</h3><p class="meta">${esc(r.kicker === "Across systems" ? "A route across systems" : r.kicker)}</p><ol>${steps}</ol><p class="meta"><a href="/#route-${id}">Follow it on the map</a></p>`;
+      m.push(`#### ${r.title}`, ...r.steps.map((x, i) => `${i + 1}. ${x.title}. ${x.text}`));
+    });
+  }
   out[p.slug] = page(p, intro, h, [{ "@context": "https://schema.org", "@type": "ItemList", name: "Vicious cycles of extreme heat", numberOfItems: D.LOOPS.length,
     itemListElement: D.LOOPS.map((l, i) => ({ "@type": "ListItem", position: i + 1, name: l.name, description: l.summary, url: `${SITE}/loops/#${l.id}` })) }]);
   md.push(m.filter(Boolean).join("\n\n"));

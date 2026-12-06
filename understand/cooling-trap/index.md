@@ -1,7 +1,7 @@
 ---
 title: "The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia"
 url: https://beattheheat.asia/understand/cooling-trap/
-updated: 2026-10-01
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -67,6 +67,41 @@ Most private money in cooling follows air conditioners and large buildings; pass
 
 - Voltas, an Indian air conditioner maker, reported consolidated revenue from operations of ₹15,413 crores in 2024-25, according to its annual report. [Voltas Limited, 2025](https://www.voltas.in/file-uploads/financial-snapshot/Annual-reports/VoltasAnnualReport2024-2025.pdf) · Official
 - District cooling at GIFT City, Gandhinagar, has a planned capacity of 180,000 TR, which India's district cooling roadmap cites as a proof of concept; planned capacity is not capacity in use. [Bureau of Energy Efficiency (BEE) & GIZ India, 2025](https://beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf) · Official
+
+## On the map
+
+Where this lens meets the systems map: the cycles it feeds, the routes heat travels and the points where each can be interrupted. A cycle feeds itself; a route does not return to its start.
+
+### Cycles
+
+- [The cooling trap](https://beattheheat.asia/#loop-cooling) A cycle: Cooling demand peaks → Cheap, inefficient air conditioners → Urban heat islands, and round again. Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners.
+- [The global cooling loop](https://beattheheat.asia/#loop-global) A cycle: heat → energy → Cooling demand peaks → Emissions from cooling rise, and round again. Cooling powered by fossil fuels adds to the warming that makes us need more cooling.
+- [The energy–water loop](https://beattheheat.asia/#loop-energywater) A cycle: Power cuts and grid stress → Water shortages → Power plants cut output, and round again. Water systems need power and power plants need water. In a heatwave, each failure deepens the other.
+
+### Routes, not cycles
+
+- [From a shop counter to a night-time peak](https://beattheheat.asia/#route-nightpeak) A route, not a cycle, 3 steps. Where the grid cannot keep up, fans stop at home and clinics lose their cooling.
+- [The household squeeze](https://beattheheat.asia/#route-squeeze4) A route, not a cycle, 5 steps. Four pressures arrive in the same hot weeks; a household that can absorb one may not absorb four. That is why protection that reaches the household, not just one of its costs, matters.
+
+### Where it can break
+
+- [Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac) Breaks Cooling demand peaks → Cheap, inefficient air conditioners Watch for: Reach can stay small: EESL reports 3,146 air conditioners sold under its super-efficient programme, beside 23.59 lakh efficient fans distributed.
+- [Cool by design](https://beattheheat.asia/actions/#coolbydesign) Breaks Cheap, inefficient air conditioners → Urban heat islands Watch for: What works depends on the roof it goes on: in Ahmedabad's informal settlements, a translucent ventilation roof made homes hotter than plain tin and asbestos roofs, while an insulated modular roof kept them cooler.
+- [Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool) Breaks Cooling demand peaks → Emissions from cooling rise
+- [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool) Breaks Can’t afford to keep cool → Heatstroke and heat exhaustion Watch for: In laboratory trials with older adults, fans slightly cooled the body in hot, humid air but raised body temperature in very hot, dry air. These were short trials, not homes.
+
+## Moving now in this field
+
+Developments on Signals that bear on this lens, newest first, with the furthest step each has evidence for. A finding is not a commitment, and a scheduled date is not delivery.
+
+- [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) Delivered, original checked · latest development August 2026
+- [Green public procurement for room air conditioners in ASEAN](https://beattheheat.asia/signals/#sig-ace-asean-ac-green-procurement-2026) Guidance · latest development July 2026
+- [Haryana's first cold-chain development policy](https://beattheheat.asia/signals/#sig-haryana-cold-chain-policy-2026) Adopted, original checked · latest development April 2026
+- [Air conditioners and India's coming peak](https://beattheheat.asia/signals/#sig-iecc-india-ac-peak-2026) Finding · latest development 2026
+- [Viet Nam's National Cooling Action Plan](https://beattheheat.asia/signals/#sig-vn-cooling-plan-2025) Announced, original checked · latest development August 2025
+- [Delhi's rebate for efficient air conditioners and fans](https://beattheheat.asia/signals/#sig-delhi-ac-rebate-2025) Adopted, original checked · latest development June 2025
+
+[All 9 on Signals](https://beattheheat.asia/signals/?topic=cooling)
 
 ## What these documents do not yet see
 

@@ -118,9 +118,9 @@ Actions that break the vicious cycles tied to this city, grouped by how soon the
 
 **This hot season:** [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (watch for side effects)
 
-**Over the next few years:** [Green, cool cities](https://beattheheat.asia/actions/#greencity) · [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) (watch for side effects) · [Social protection floors](https://beattheheat.asia/actions/#socialprotection)
+**Over the next few years:** [Green, cool cities](https://beattheheat.asia/actions/#greencity) · [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) (watch for side effects) · [Social protection floors](https://beattheheat.asia/actions/#socialprotection) · [Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac) (watch for side effects)
 
-**Over a decade:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign)
+**Over a decade:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign) (watch for side effects)
 
 ## Vicious cycles the evidence ties to Bhubaneswar
 
@@ -128,7 +128,7 @@ Actions that break the vicious cycles tied to this city, grouped by how soon the
 
 The city’s heat and cooling plan expects demand for air conditioning to rise sevenfold by 2050. Source: [OdishaTV, 2025: Bhubaneswar Municipal Corporation unveils heat and cooling action plan](https://odishatv.in/news/odisha/bhubaneswar-to-face-extreme-heat-sevenfold-rise-in-ac-demand-by-2050-bmc-unveils-action-plan-271303)
 
-Air conditioning heats the street, and a hotter city needs even more air conditioning. [Follow it on the map](https://beattheheat.asia/#loop-cooling).
+Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners. [Follow it on the map](https://beattheheat.asia/#loop-cooling).
 
 ### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
 
@@ -256,11 +256,11 @@ No record names this city; these are listed for India as a whole. Companies desc
 Developments in India tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
 - [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
+- [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) Delivered, original checked · latest development August 2026
 - [India adds heatwaves to its notified natural calamities](https://beattheheat.asia/signals/#sig-india-heatwave-calamity-2026) Adopted, not verified · latest development August 2026
 - [Bengaluru's city corporations announce first heat resilience money](https://beattheheat.asia/signals/#sig-bengaluru-heat-resilience-2026) Funded, reported · latest development 15 July 2026
-- [Heat, lost wages and kidney symptoms among informal workers in India](https://beattheheat.asia/signals/#sig-iied-heat-wages-kidney-2026) Finding · latest development July 2026
 
-[All 11 for India on Signals](https://beattheheat.asia/signals/?place=india) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[All 19 for India on Signals](https://beattheheat.asia/signals/?place=india) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ---
 Human edition: https://beattheheat.asia/cities/bhubaneswar/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

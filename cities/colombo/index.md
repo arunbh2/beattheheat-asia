@@ -56,9 +56,9 @@ Actions that break the vicious cycles tied to this city, grouped by how soon the
 
 **This hot season:** [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (watch for side effects)
 
-**Over the next few years:** [Green, cool cities](https://beattheheat.asia/actions/#greencity) · [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) (watch for side effects) · [Social protection floors](https://beattheheat.asia/actions/#socialprotection)
+**Over the next few years:** [Green, cool cities](https://beattheheat.asia/actions/#greencity) · [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) (watch for side effects) · [Social protection floors](https://beattheheat.asia/actions/#socialprotection) · [Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac) (watch for side effects)
 
-**Over a decade:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign)
+**Over a decade:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign) (watch for side effects)
 
 ## Vicious cycles the evidence ties to Colombo
 
@@ -66,7 +66,7 @@ Actions that break the vicious cycles tied to this city, grouped by how soon the
 
 A University of Colombo study found a pronounced urban heat island, as green space gives way to concrete and asphalt. Source: [University of Colombo: urban heat island and green space in Colombo District](https://archive.cmb.ac.lk/handle/70130/8937)
 
-Air conditioning heats the street, and a hotter city needs even more air conditioning. [Follow it on the map](https://beattheheat.asia/#loop-cooling).
+Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners. [Follow it on the map](https://beattheheat.asia/#loop-cooling).
 
 ### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
 

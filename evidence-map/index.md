@@ -5,7 +5,7 @@ updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
-> How sure we are, cycle by cycle: 156 studies graded by kind, where evidence looks stronger than the funding we traced, and 52 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 162 studies graded by kind, where evidence looks stronger than the funding we traced, and 52 questions nobody has answered yet.
 
 What is still unknown?
 
@@ -35,7 +35,7 @@ A map of what the evidence shows firmly, what it suggests, and what nobody has m
 
 ## Cycle by cycle
 
-21 vicious cycles, 156 studies. 12 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
+22 vicious cycles, 162 studies. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
 
 - **Peer-reviewed
 - **Modelled or projected
@@ -45,6 +45,17 @@ A map of what the evidence shows firmly, what it suggests, and what nobody has m
 - *A*From South or Southeast Asia
 
 Every study on this map as data: [studies.csv](https://beattheheat.asia/evidence-map/studies.csv) · [studies.bib](https://beattheheat.asia/evidence-map/studies.bib) (BibTeX) · [studies.json](https://beattheheat.asia/evidence-map/studies.json).
+
+The storage gapEvidence emerging
+*A*
+1 study · 1 peer-reviewed · 1 from the region
+
+With no store to wait in and debts to repay, growers sell at harvest below the going price; selling low leaves less to repay, so the next harvest is sold in a hurry too.
+
+- Peer-reviewed **[Understanding Distress Sales in Indian Wheat Markets: An Empirical Analysis of Sub-MSP Transactions and Rural Welfare Implications](https://www.isaeindia.com/view-pdf/469)** Indian Journal of Agricultural Economics, 2025 · India · National sample survey data, 2012–13 and 2018–19
+Its limit: An association in survey data for wheat only; it does not show that debt causes the low price.
+
+[See this cycle on the map](https://beattheheat.asia/#loop-coldgap)
 
 The protection-gap loopEvidence emerging
 *A**A***
@@ -171,27 +182,6 @@ Open question: [How much learning do children lose in hot classrooms and heat cl
 
 [See this cycle on the map](https://beattheheat.asia/#loop-school)
 
-The farm-debt loopEvidence emerging
-*A**A**A*
-3 studies · 3 peer-reviewed · 3 from the region
-
-A failed harvest pushes farmers into debt. Debt leaves less for seed, water and fertiliser, so the next harvest fails more easily.
-
-**A wheat farmer before the harvest**A heatwave at the wrong moment shrinks the grain, and the harvest does not cover what he borrowed. With the loan still open, he buys less seed and fertiliser, and the next crop is more fragile.
-
-A composite, drawn from the evidence for this cycle. Not a real person.
-
-- Peer-reviewed **[Crop-damaging temperatures increase suicide rates in India](https://pmc.ncbi.nlm.nih.gov/articles/PMC5565417/)** Carleton, PNAS, 2017 · India · National, 1967–2013
-Its limit: An association that has been debated; it does not prove debt is the cause.
-- Peer-reviewed **[Extreme heat effects on wheat senescence in India](https://fsi.stanford.edu/node/26622)** Lobell, Sibley and Ortiz-Monasterio, Nature Climate Change, 2012 · Northern India · Wheat region, satellite records
-Its limit: About wheat only; it shows how models can miss losses.
-- Peer-reviewed **[Rice yields decline with higher night temperature from global warming](https://doi.org/10.1073/pnas.0403720101)** Peng et al., PNAS, 2004 · Los Baños, Philippines · One research farm, 1992–2003
-Its limit: One site; later studies find varied effects across regions.
-
-Open question: [When heat cuts a harvest, how often does debt follow, and what helps farmers recover?](#q-farm-debt)
-
-[See this cycle on the map](https://beattheheat.asia/#loop-farmdebt)
-
 The displacement loopEvidence emerging
 *A****A******A*
 6 studies · 4 peer-reviewed · 3 from the region
@@ -249,6 +239,33 @@ Its limit: Snowball sample of people fluent in English, Hindi or Tamil.
 Open question: [Which street trees in humid Asian cities survive repeated heatwaves, and what care keeps them alive?](#q-street-trees)
 
 [See this cycle on the map](https://beattheheat.asia/#loop-deadgreen)
+
+The farm-debt loopEvidence emerging
+*A**A**A****A**A*
+6 studies · 3 peer-reviewed · 5 from the region
+
+A failed harvest pushes farmers into debt. Debt leaves less for seed, water and fertiliser, so the next harvest fails more easily.
+
+**A wheat farmer before the harvest**A heatwave at the wrong moment shrinks the grain, and the harvest does not cover what he borrowed. With the loan still open, he buys less seed and fertiliser, and the next crop is more fragile.
+
+A composite, drawn from the evidence for this cycle. Not a real person.
+
+- Peer-reviewed **[Crop-damaging temperatures increase suicide rates in India](https://pmc.ncbi.nlm.nih.gov/articles/PMC5565417/)** Carleton, PNAS, 2017 · India · National, 1967–2013
+Its limit: An association that has been debated; it does not prove debt is the cause.
+- Peer-reviewed **[Extreme heat effects on wheat senescence in India](https://fsi.stanford.edu/node/26622)** Lobell, Sibley and Ortiz-Monasterio, Nature Climate Change, 2012 · Northern India · Wheat region, satellite records
+Its limit: About wheat only; it shows how models can miss losses.
+- Peer-reviewed **[Rice yields decline with higher night temperature from global warming](https://doi.org/10.1073/pnas.0403720101)** Peng et al., PNAS, 2004 · Los Baños, Philippines · One research farm, 1992–2003
+Its limit: One site; later studies find varied effects across regions.
+- Other studies and reports **[Extreme Heat and Agriculture — FAO-WMO Joint Report](https://www.un.org/climatesecuritymechanism/sites/default/files/2026-05/FAO-WMO-Extreme-Heat-Report-2026_en.pdf)** FAO and WMO, 2026 · Worldwide · Global, since 1961
+Its limit: A global estimate; it does not trace farm debt in South or Southeast Asia.
+- Other studies and reports **[Heat Wave 2022: Causes, Impacts and Way Forward for Indian Agriculture (Technical Bulletin No. 01/2022)](https://www.icar-crida.res.in/assets/img/Technicalblletins/Heat%20wave%202022%20-%20Causes%20Impacts%20and%20way%20forward%20for%20Indian%20Agriculture.pdf)** ICAR-CRIDA, 2022 · Bathinda and Faridkot, Punjab, India · District field observations, 2022 heatwave
+Its limit: Reported by the research body that promotes the technologies; not an independent evaluation.
+- Other studies and reports **[Wheat Versus Heat](https://www.cimmyt.org/blogs/wheat-versus-heat/)** CIMMYT, 2022 · North-Western Plains, India · Regional reading of the 2022 season
+Its limit: An expert reading of one season, not a measured trial.
+
+Open question: [When heat cuts a harvest, how often does debt follow, and what helps farmers recover?](#q-farm-debt)
+
+[See this cycle on the map](https://beattheheat.asia/#loop-farmdebt)
 
 The green-displacement loopEvidence emerging
 *****A******A**A*
@@ -609,10 +626,10 @@ Open question: [How much extra heat do people face when the power fails during a
 [See this cycle on the map](https://beattheheat.asia/#loop-energywater)
 
 The cooling trapWell established
-*****A**A**A**A**A**A**A**A**A*
-11 studies · 4 peer-reviewed · 9 from the region
+*****A**A**A**A**A**A**A**A**A**A**A*
+13 studies · 4 peer-reviewed · 11 from the region
 
-Air conditioning heats the street, and a hotter city needs even more air conditioning.
+Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners.
 
 **A street vendor in a dense neighbourhood**Air conditioners hum above her stall, blowing their heat into the lane where she works. The hotter the lane gets, the more of them switch on, and the afternoon becomes harder to bear.
 
@@ -626,6 +643,10 @@ Its limit: A projection to 2050 that assumes current trends.
 Its limit: Land surface temperature, not the air temperature people breathe; the two differ.
 - Peer-reviewed **[Cooling Singapore: digital urban climate twin](https://www.thegpsc.org/sites/gpsc/files/cooling_singapore_-_digital_urban_climate_twin.pdf)** Cooling Singapore, citing Chow and Roth, 2006 · Singapore · City-wide measurements
 Its limit: The 7 °C is a maximum on calm, clear nights, not a typical night.
+- Other studies and reports **[Pathways to Prevent Dumping of Climate-Harming Air Conditioners in Southeast Asia](https://ozone.unep.org/system/files/documents/Pathways-to-Prevent-Dumping-of-Climate-Harming-ACs-in-SEA-Sep-2023.pdf)** UNEP Ozone Secretariat and CLASP, 2023 · Six Southeast Asian markets · National sales data, 2021
+Its limit: Measures what was sold, not how units run or the heat they reject.
+- Modelled or projected **[Beating the Heat: How Air Conditioner Efficiency Standards Help India Avert Power Shortages and Cut Consumer Bills](https://iecc.gspp.berkeley.edu/resources/reports/beating-the-heat-ac-efficiency-standards/)** India Energy and Climate Center, UC Berkeley, 2026 · India · National projection to 2030
+Its limit: A projection that depends on its assumptions about sales and standards.
 - Modelled or projected **[Quantifying the impact of air conditioner waste heat on neighbourhood scale microclimate and building energy demand in hypothetical urban blocks](https://www.nature.com/articles/s41598-026-62477-4)** Verma et al., Scientific Reports, 2026 · Hypothetical blocks in Rajkot, India · Sample: 16 buildings, six condenser placements
 In a model of city blocks, condensers on outside walls warmed the street air and raised the buildings' cooling demand, closing the cooling loop on paper.
 Its limit: Hypothetical blocks and separate models, not measured in a real neighbourhood.
@@ -811,7 +832,7 @@ Measured or evaluated solutionsActionPieces of funding traced
 
 **0****Backup power for water****8**
 
-Not shown, because our library has no solution or funding for them yet: Deep emission cuts, Cut black carbon, Fire-smart landscapes, Power that doesn’t need water, Heat-safe pregnancy and newborn care, Mental health in heat plans, Violence prevention in heat planning, Safe water and rehydration for young children. [The solutions library](https://beattheheat.asia/solutions/) · [Follow the money](https://beattheheat.asia/heat-economy/flows/)
+Not shown, because our library has no solution or funding for them yet: Deep emission cuts, Cut black carbon, Fire-smart landscapes, Power that doesn’t need water, Heat-safe pregnancy and newborn care, Mental health in heat plans, Violence prevention in heat planning, Safe water and rehydration for young children, Efficient air conditioners within reach, Heat-tolerant seed that farmers can get and want, Shared cold rooms and storage at the farm gate, Shade, water and cooling for animals. [The solutions library](https://beattheheat.asia/solutions/) · [Follow the money](https://beattheheat.asia/heat-economy/flows/)
 
 ## Questions nobody has answered yet
 

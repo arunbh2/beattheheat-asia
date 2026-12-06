@@ -6197,6 +6197,53 @@
     "/understand/cooling-trap/"
    ],
    "links": []
+  },
+  {
+   "id": "g-map-cooling-food-1",
+   "kind": "interpretation",
+   "root": "institutions",
+   "added": "2026-12-06",
+   "pr": 430,
+   "title": "The map tells the cooling and food stories itself",
+   "why": "City officials, farm and food organisations, energy planners and funders can follow on the map how cheap air conditioners heat the street, how a missing store turns a harvest into a distress sale, and where four new actions break those cycles, with dated developments on Signals beside each.",
+   "places": [
+    "region"
+   ],
+   "people": [],
+   "topics": [],
+   "event": {
+    "what": "Two cycles, two routes and four actions added to the map from checked sources",
+    "date": "2026-12-06"
+   },
+   "review": "Every new link, cycle and action rests on sources whose terms the source check found; one link with no affordability source was left out",
+   "effort": {
+    "asked": "Can the map itself show how cooling markets and the food system carry extreme heat, and where those cycles can be broken?",
+    "inbox": "data/inbox/2026-12-map-cooling-food/",
+    "open": "The storage gap is marked as emerging evidence."
+   },
+   "pages": [
+    [
+     "/#loop-cooling",
+     "The cooling trap, on the map"
+    ],
+    [
+     "/#loop-coldgap",
+     "The storage gap, on the map"
+    ],
+    [
+     "/loops/#routes",
+     "Routes, not cycles"
+    ],
+    [
+     "/signals/?topic=cooling",
+     "Cooling on Signals"
+    ]
+   ],
+   "action": [
+    "Follow the household squeeze",
+    "/#route-squeeze4"
+   ],
+   "links": []
   }
  ]
 }

@@ -1,7 +1,7 @@
 ---
 title: "Plain-language glossary of extreme heat | Common Shade"
 url: https://beattheheat.asia/glossary/
-updated: 2026-11-29
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -129,7 +129,7 @@ licence: CC BY 4.0
 
 ****Adaptation finance gap****: The difference between what countries say they need to adapt to climate change and the money that arrives. Forty-eight countries put their health adaptation needs at about US$3.3 billion a year; international funding committed in 2024 covered about a third. [Watch the explainer (0:30)](https://beattheheat.asia/media/glossary/adaptfinance.mp4) Source: [The 2026 report of the Lancet Countdown on health and climate change](https://doi.org/10.1016/S0140-6736(26)01779-4)
 
-****Heat and credit****: How heat travels from wages to lenders: lost working hours mean missed repayments, and lenders face a cash crunch. About 60% of India’s ₹3.81 trillion microfinance portfolio is in farming and allied work. [Watch the explainer (0:32)](https://beattheheat.asia/media/glossary/heatcredit.mp4) Source: [Mongabay India commentary, June 2026](https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/)
+****Heat and credit****: How heat travels from wages to lenders: lost working hours mean missed repayments, and lenders face a cash crunch. About 60% of India’s ₹3.81 trillion microfinance portfolio is in farming and allied work. [Watch the explainer (0:32)](https://beattheheat.asia/media/glossary/heatcredit.mp4) Source: [Namita Vikas, commentary, Mongabay India, 29 June 2026](https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/)
 
 ## Cooling, land and systems
 

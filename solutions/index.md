@@ -2905,6 +2905,8 @@ Use storage-demand and local climate assessment before replicating the Gujarat c
 
 **Uncertain:** Published thermal-effect size, full lifecycle cost and sustained adoption at these individual sites were not verified.
 
+On the map, it can help break: [The storage gap](https://beattheheat.asia/#loop-coldgap)
+
 Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work)
 
 Wetted terracotta screen or water-wall modulePassive coolingDry heatReported, not evaluatedAir passing a wetted porous ceramic surface can lose sensible heat as water evaporates; the screen may also shade the opening.
@@ -7087,6 +7089,8 @@ Transfer mechanisms rather than copying equipment sizes, tariffs or reported out
 
 **Uncertain:** Independent thermal/food-loss/income effects, crop-specific operation, current fees, refrigerants and poorest-user affordability remain to verify.
 
+On the map, it can help break: [The storage gap](https://beattheheat.asia/#loop-coldgap)
+
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
 
 Validated cold transport: freeze-preventive vaccine carriersActive coolingDry and humid heatMeasured in a studyInsulation and a thermal-buffer liner separate vaccines from frozen packs, reducing accidental freezing while maintaining a transport cold chain.
@@ -10887,7 +10891,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The poverty–heat trap](https://beattheheat.asia/#loop-poverty) · [The heat credit squeeze](https://beattheheat.asia/#loop-squeeze) · [The farm-debt loop](https://beattheheat.asia/#loop-farmdebt)
+On the map, it can help break: [The poverty–heat trap](https://beattheheat.asia/#loop-poverty) · [The heat credit squeeze](https://beattheheat.asia/#loop-squeeze) · [The farm-debt loop](https://beattheheat.asia/#loop-farmdebt) · [The storage gap](https://beattheheat.asia/#loop-coldgap)
 
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Homes](https://beattheheat.asia/practical/#practical-homes)
 

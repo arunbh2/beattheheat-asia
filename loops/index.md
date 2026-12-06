@@ -5,11 +5,11 @@ updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
-> 21 vicious cycles in which extreme heat feeds itself, traps people or overwhelms institutions, with where each one plays out in Asia, the evidence, and the actions that could break it.
+> 22 vicious cycles in which extreme heat feeds itself, traps people or overwhelms institutions, with where each one plays out in Asia, the evidence, and the actions that could break it.
 
 # Vicious cycles of extreme heat, and where they can be broken
 
-21 vicious cycles in which extreme heat feeds itself, traps people or overwhelms institutions, with where each one plays out in Asia, the evidence, and the actions that could break it.
+22 vicious cycles in which extreme heat feeds itself, traps people or overwhelms institutions, with where each one plays out in Asia, the evidence, and the actions that could break it.
 
 [Open the cycles on the interactive map](https://beattheheat.asia/#loops)
 
@@ -123,19 +123,19 @@ Agency report, with projections · Global · Global assessment. Limit: Global pr
 
 ### The cooling trap
 
-Air conditioning heats the street, and a hotter city needs even more air conditioning.
+Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners.
 
 **A street vendor in a dense neighbourhood**Air conditioners hum above her stall, blowing their heat into the lane where she works. The hotter the lane gets, the more of them switch on, and the afternoon becomes harder to bear.
 
 A composite, drawn from the evidence for this cycle. Not a real person.
 
-The cycle: Cooling demand peaks → Urban heat islands → back to the start. Evidence: well established.
+The cycle: Cooling demand peaks → Cheap, inefficient air conditioners → Urban heat islands → back to the start. Evidence: well established.
 
 **What this cycle costs (Singapore):** Up to 7 °C. warmer: how much hotter Singapore’s commercial centre has measured than its outskirts on calm, clear nights. [Cooling Singapore, citing Chow and Roth, 2006](https://www.thegpsc.org/sites/gpsc/files/cooling_singapore_-_digital_urban_climate_twin.pdf)
 
 **Where it plays out:** Dense, high-rise city cores such as Hong Kong, Bangkok and Metro Manila.
 
-**Where it breaks:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign), [Green, cool cities](https://beattheheat.asia/actions/#greencity)
+**Where it breaks:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign), [Green, cool cities](https://beattheheat.asia/actions/#greencity), [Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac)
 
 **Read the lens:** [The cooling trap: markets, refrigerants and passive cooling](https://beattheheat.asia/understand/cooling-trap/)
 
@@ -150,8 +150,12 @@ Agency report, with projections · Global · Global energy model. Limit: A proje
 Government strategy · Chennai and Tamil Nadu, India · State-wide, satellite land surface temperature. Limit: Land surface temperature, not the air temperature people breathe; the two differ.
 - Singapore’s commercial centre has measured up to about 7 °C warmer than its outskirts on calm, clear nights. [Cooling Singapore, citing Chow and Roth, 2006](https://www.thegpsc.org/sites/gpsc/files/cooling_singapore_-_digital_urban_climate_twin.pdf)
 Research programme summary of a peer-reviewed study · Singapore · City-wide measurements. Limit: The 7 °C is a maximum on calm, clear nights, not a typical night.
+- 6.2 million low-efficiency room air conditioners were sold across six Southeast Asian markets in 2021, 74% of total sales. [UNEP Ozone Secretariat and CLASP, 2023](https://ozone.unep.org/system/files/documents/Pathways-to-Prevent-Dumping-of-Climate-Harming-ACs-in-SEA-Sep-2023.pdf)
+Market study · Six Southeast Asian markets · National sales data, 2021. Limit: Measures what was sold, not how units run or the heat they reject.
+- Without policy intervention, demand driven by air conditioners could reach 120 GW by 2030. [India Energy and Climate Center, UC Berkeley, 2026](https://iecc.gspp.berkeley.edu/resources/reports/beating-the-heat-ac-efficiency-standards/)
+Modelling study · India · National projection to 2030. Limit: A projection that depends on its assumptions about sales and standards.
 
-[Follow it on the map](https://beattheheat.asia/#loop-cooling) · [Watch the film (0:41)](https://beattheheat.asia/media/loops/cooling.mp4)
+[Follow it on the map](https://beattheheat.asia/#loop-cooling) · [Watch the film (0:41)](https://beattheheat.asia/media/loops/cooling.mp4) The film shows the cycle's core: air conditioning heats the street, and a hotter city needs more of it.
 
 ### The energy–water loop
 
@@ -371,6 +375,8 @@ The cycle: Can’t afford to keep cool → Heatstroke and heat exhaustion → Me
 
 **Money arranged before heat:** 2 kinds of insurance, pooled funds, credit and forecast-based finance name this cycle. [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) asks of each whether it paid, and when.
 
+**Read the lens:** [Who can afford to run cooling: the cooling lens](https://beattheheat.asia/understand/cooling-trap/#markets)
+
 **Solutions to try:** [Prevent heat-period electricity/water disconnection for inability to pay](https://beattheheat.asia/solutions/#nonphysical_utility_heat_protection) (stops electricity and water being cut off in a heatwave because a bill is unpaid); [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating) (cools the home without power, at low cost); [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan) (gives cooling for a fraction of the running cost); [On-bill financing and tariff-based cost recovery for efficient cooling](https://beattheheat.asia/solutions/#system_on_bill_finance) (spreads the cost of efficient cooling across bills, so poorer households can afford it). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-energypoverty).
 
 - 1.12 billion of the rural and urban poor are at high risk because they lack access to cooling. [Sustainable Energy for All, 2023](https://www.seforall.org/our-work/research-analysis/chilling-prospects-series/chilling-prospects-global-access-to-cooling-gaps-2023)
@@ -570,7 +576,7 @@ The cycle: Failing harvests → Farmers fall into debt → back to the start. Ev
 
 **Where it plays out:** Rain-fed farming districts of India, Pakistan and Bangladesh, where a failed season often means borrowing from moneylenders.
 
-**Where it breaks:** [Crop insurance and fair credit](https://beattheheat.asia/actions/#farmcredit)
+**Where it breaks:** [Crop insurance and fair credit](https://beattheheat.asia/actions/#farmcredit), [Heat-tolerant seed that farmers can get and want](https://beattheheat.asia/actions/#heatseed)
 
 **Money arranged before heat:** 2 kinds of insurance, pooled funds, credit and forecast-based finance name this cycle. [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) asks of each whether it paid, and when.
 
@@ -584,8 +590,35 @@ Peer-reviewed study · India · National, 1967–2013. Limit: An association tha
 Peer-reviewed study, satellite data · Northern India · Wheat region, satellite records. Limit: About wheat only; it shows how models can miss losses.
 - At the International Rice Research Institute’s farm in the Philippines, rice yields fell by about 10% for each 1 °C rise in growing-season night temperature, while daytime highs had little effect. [Peng et al., PNAS, 2004](https://doi.org/10.1073/pnas.0403720101)
 Peer-reviewed field study · Los Baños, Philippines · One research farm, 1992–2003. Limit: One site; later studies find varied effects across regions.
+- The loss in global agricultural productivity attributable to heat stress since 1961 is estimated at 21 percent, equivalent to seven years of productivity gains. [FAO and WMO, 2026](https://www.un.org/climatesecuritymechanism/sites/default/files/2026-05/FAO-WMO-Extreme-Heat-Report-2026_en.pdf)
+Joint report of UN agencies · Worldwide · Global, since 1961. Limit: A global estimate; it does not trace farm debt in South or Southeast Asia.
+- Resilient technologies such as timely sowing with a Happy Seeder could produce wheat yields up to 91-97% of the normal year under the 2022 heat. [ICAR-CRIDA, 2022](https://www.icar-crida.res.in/assets/img/Technicalblletins/Heat%20wave%202022%20-%20Causes%20Impacts%20and%20way%20forward%20for%20Indian%20Agriculture.pdf)
+Technical bulletin · Bathinda and Faridkot, Punjab, India · District field observations, 2022 heatwave. Limit: Reported by the research body that promotes the technologies; not an independent evaluation.
+- Late-sown wheat was likely most affected in 2022 even though many varieties carry heat tolerance. [CIMMYT, 2022](https://www.cimmyt.org/blogs/wheat-versus-heat/)
+Research institute note · North-Western Plains, India · Regional reading of the 2022 season. Limit: An expert reading of one season, not a measured trial.
 
 [Follow it on the map](https://beattheheat.asia/#loop-farmdebt) · [Watch the film (0:47)](https://beattheheat.asia/media/loops/farmdebt.mp4)
+
+### The storage gap
+
+With no store to wait in and debts to repay, growers sell at harvest below the going price; selling low leaves less to repay, so the next harvest is sold in a hurry too.
+
+The cycle: Farmers fall into debt → Harvests sold in distress → back to the start. Evidence: emerging (each link is evidenced; the full cycle less so).
+
+**What this cycle costs (India):** 2.6 points. less likely to sell wheat at or above the support price, for farmers indebted to moneylenders and other informal lenders, in India's national survey data. [Indian Journal of Agricultural Economics, 2025](https://www.isaeindia.com/view-pdf/469)
+
+**Where it plays out:** India's wheat markets, where national survey data from 2012–13 and 2018–19 record sales below the minimum support price.
+
+**Where it breaks:** [Shared cold rooms and storage at the farm gate](https://beattheheat.asia/actions/#farmgatecold)
+
+**Read the lens:** [Cold chains and storage: the food lens](https://beattheheat.asia/understand/food-and-agriculture/#cold)
+
+**Solutions to try:** [Shared solar-powered food cold rooms](https://beattheheat.asia/solutions/#active_solar_community_cold_room) (lets growers store produce and wait for a better price); [Brick-and-wet-sand zero-energy produce chamber](https://beattheheat.asia/solutions/#passive_brick_evaporative_chamber) (keeps produce fresh for days without power, so it need not be sold the same day); [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance) (pays out after a heat-hit season, so fewer growers borrow from moneylenders). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-coldgap).
+
+- Farmers indebted to moneylenders and other informal lenders were 2.6 percentage points less likely to sell at or above the support price, and distress sales went with significantly lower household incomes; the authors point to storage and short-term credit as ways out. [Indian Journal of Agricultural Economics, 2025](https://www.isaeindia.com/view-pdf/469)
+Peer-reviewed study · India · National sample survey data, 2012–13 and 2018–19. Limit: An association in survey data for wheat only; it does not show that debt causes the low price.
+
+[Follow it on the map](https://beattheheat.asia/#loop-coldgap)
 
 ## Loops inside institutions
 
@@ -691,6 +724,45 @@ Industry research report · Asia · Region-wide review. Limit: A qualitative ass
 **Our reading:** We read it as the cycle on the map: repeated heat losses squeeze incomes, cover becomes harder to afford, and more of the loss falls on households and public budgets.
 
 [Follow it on the map](https://beattheheat.asia/#loop-protection) · [Watch the film (0:52)](https://beattheheat.asia/media/loops/protection.mp4)
+
+## Routes, not cycles
+
+A route is a chain of consequences that does not come back to where it began, or several pressures arriving at one place at once. Forcing one into a cycle would misstate how the harm works.
+
+### From field to family
+
+A route across systems
+
+- **Heat reaches the land.** A hot spell arrives at the worst moment of the growing season.
+- **Soils dry, harvests fail.** Moisture is pulled from the ground just when crops need it most.
+- **The shock travels to the market.** Smaller harvests mean higher prices, felt by families far from the field.
+- **Children eat less, and learn less.** Hungry children struggle in class, and the loss follows them for life.
+- **Stopping work becomes impossible.** With food costing more, there is even less room to rest during the heat.
+- **And some don’t survive.** Working through the hottest hours, without rest, water or shade, can kill. From a dry field to a death that may never be counted as heat.
+
+[Follow it on the map](https://beattheheat.asia/#route-field)
+
+### The household squeeze
+
+A route, not a cycle
+
+- **Food costs more.** A hot season cuts harvests, and food prices climb in the markets where workers buy.
+- **Cooling costs more.** The same weeks bring the year's highest cooling bills.
+- **Treatment is paid out of pocket.** Someone falls ill in the heat, and the clinic bill is paid from savings or a loan.
+- **Wages stop.** Days too hot or too sick to work are days without pay.
+- **Four pressures, one household.** Four pressures arrive in the same hot weeks; a household that can absorb one may not absorb four. That is why protection that reaches the household, not just one of its costs, matters.
+
+[Follow it on the map](https://beattheheat.asia/#route-squeeze4)
+
+### From a shop counter to a night-time peak
+
+A route, not a cycle
+
+- **A hot week at the shop counter.** Heat drives sudden demand, and the cheapest, least efficient units sell most.
+- **The evening peak.** Millions of units switch on as people come home, keeping demand high after the sun has gone.
+- **When the grid gives way.** Where the grid cannot keep up, fans stop at home and clinics lose their cooling.
+
+[Follow it on the map](https://beattheheat.asia/#route-nightpeak)
 
 ---
 Human edition: https://beattheheat.asia/loops/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

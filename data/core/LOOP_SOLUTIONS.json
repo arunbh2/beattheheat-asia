@@ -638,5 +638,30 @@
         "why": "Opens public disaster funds to heat losses."
       }
     ]
+  },
+  "coldgap": {
+    "items": [
+      {
+        "id": "active_solar_community_cold_room",
+        "name": "Shared solar-powered food cold rooms",
+        "type": "active",
+        "ev": "reported",
+        "why": "Lets growers store produce and wait for a better price."
+      },
+      {
+        "id": "passive_brick_evaporative_chamber",
+        "name": "Brick-and-wet-sand zero-energy produce chamber",
+        "type": "passive",
+        "ev": "reported",
+        "why": "Keeps produce fresh for days without power, so it need not be sold the same day."
+      },
+      {
+        "id": "nonphysical_parametric_heat_insurance",
+        "name": "Parametric heat insurance for income shocks",
+        "type": "policy",
+        "ev": "reported",
+        "why": "Pays out after a heat-hit season, so fewer growers borrow from moneylenders."
+      }
+    ]
   }
 }

@@ -46,8 +46,9 @@
     "evidence": "established",
     "video": "media/loops/cooling.mp4",
     "length": "0:41",
-    "path": ["demand","uhi"],
-    "summary": "Air conditioning heats the street, and a hotter city needs even more air conditioning."
+    "path": ["demand","inefficientac","uhi"],
+    "summary": "Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners.",
+    "film": "The film shows the cycle's core: air conditioning heats the street, and a hotter city needs more of it."
   },
   {
     "id": "energywater",
@@ -178,6 +179,14 @@
     "length": "0:47",
     "path": ["harvests","farmdebt"],
     "summary": "A failed harvest pushes farmers into debt. Debt leaves less for seed, water and fertiliser, so the next harvest fails more easily."
+  },
+  {
+    "id": "coldgap",
+    "group": "people",
+    "name": "The storage gap",
+    "evidence": "emerging",
+    "path": ["farmdebt","distress"],
+    "summary": "With no store to wait in and debts to repay, growers sell at harvest below the going price; selling low leaves less to repay, so the next harvest is sold in a hurry too."
   },
   {
     "id": "invisible",

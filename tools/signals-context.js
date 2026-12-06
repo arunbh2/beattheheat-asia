@@ -60,4 +60,11 @@ function leverLine(esc, lever) {
   return `<p class="meta sg-ctx__lever"><span class="sg-ctx__k">Moving now</span> ${mine.slice(0, 2).map(r => `<a href="/signals/#${esc(r.s.id)}">${esc(r.s.title)}</a> <span>(${esc(standing(r.s))}, ${esc(SM.date(r.latest))})</span>`).join("; ")}${mine.length > 2 ? ` · <a href="/signals/?lever=${esc(lever)}">All ${mine.length} on Signals</a>` : ""}</p>`;
 }
 
-module.exports = { inject, leverLine, placeBlock, standing, NAME };
+// a lens page: records with this topic, newest first
+function topicRows(topic) { return ctx().rows.filter(r => (r.s.topics || []).includes(topic)); }
+function topicList(esc, topic, max = 6) {
+  const mine = topicRows(topic); if (!mine.length) return { n: 0, html: "" };
+  return { n: mine.length, html: `<ul class="sg-ctx__l">${mine.slice(0, max).map(r => item(esc, r)).join("")}</ul>` };
+}
+
+module.exports = { inject, leverLine, placeBlock, standing, topicList, topicRows, NAME };

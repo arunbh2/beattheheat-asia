@@ -1,7 +1,7 @@
 ---
 title: "Use Common Shade with your own AI"
 url: https://beattheheat.asia/use-with-ai/
-updated: 2026-11-17
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -33,7 +33,7 @@ Each country pack is the country snapshot, word for word: plans, warnings, rules
 - [Sri LankaEvidence pack, plain text](https://beattheheat.asia/packs/country-sri-lanka.txt)
 - [ThailandEvidence pack, plain text](https://beattheheat.asia/packs/country-thailand.txt)
 
-## Vicious cycles (21)
+## Vicious cycles (22)
 
 Each cycle pack holds the cycle, each link in it with its source, the studies behind it with the limits they state, and the actions that could interrupt it.
 
@@ -55,11 +55,12 @@ Each cycle pack holds the cycle, each link in it with its source, the studies be
 - [The green-displacement loopEvidence pack, plain text](https://beattheheat.asia/packs/cycle-greendisplace.txt)
 - [The heat credit squeezeEvidence pack, plain text](https://beattheheat.asia/packs/cycle-squeeze.txt)
 - [The farm-debt loopEvidence pack, plain text](https://beattheheat.asia/packs/cycle-farmdebt.txt)
+- [The storage gapEvidence pack, plain text](https://beattheheat.asia/packs/cycle-coldgap.txt)
 - [The invisible-deaths loopEvidence pack, plain text](https://beattheheat.asia/packs/cycle-invisible.txt)
 - [The reactive-spending loopEvidence pack, plain text](https://beattheheat.asia/packs/cycle-reactive.txt)
 - [The protection-gap loopEvidence pack, plain text](https://beattheheat.asia/packs/cycle-protection.txt)
 
-## Actions (33)
+## Actions (37)
 
 Each action pack holds what the action is, who acts, how it is measured, examples with sources, side effects to watch for, and the cycles it could interrupt.
 
@@ -96,6 +97,10 @@ Each action pack holds what the action is, who acts, how it is measured, example
 - [Mental health in heat plansEvidence pack, plain text](https://beattheheat.asia/packs/action-mindheat.txt)
 - [Violence prevention in heat planningEvidence pack, plain text](https://beattheheat.asia/packs/action-safeathome.txt)
 - [Safe water and rehydration for young childrenEvidence pack, plain text](https://beattheheat.asia/packs/action-childwater.txt)
+- [Efficient air conditioners within reachEvidence pack, plain text](https://beattheheat.asia/packs/action-efficientac.txt)
+- [Heat-tolerant seed that farmers can get and wantEvidence pack, plain text](https://beattheheat.asia/packs/action-heatseed.txt)
+- [Shared cold rooms and storage at the farm gateEvidence pack, plain text](https://beattheheat.asia/packs/action-farmgatecold.txt)
+- [Shade, water and cooling for animalsEvidence pack, plain text](https://beattheheat.asia/packs/action-animalcool.txt)
 
 ---
 Human edition: https://beattheheat.asia/use-with-ai/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

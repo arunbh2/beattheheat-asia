@@ -14,7 +14,7 @@ const ROOT = path.join(__dirname, "..", "..", "..");
 const BATCH = "2026-12-fund-lenses", OUT = path.join(ROOT, "data", "inbox", BATCH);
 const T = require("../../../tools/fund-lenses-text.js");
 const list = f => { const j = JSON.parse(fs.readFileSync(path.join(__dirname, f), "utf8")); return j.sources || j; };
-const SHARED = [...list("finance-and-banking-sources-as-shared.json"), ...list("public-finance-sources-as-shared.json")];
+const SHARED = [...list("finance-and-banking-sources-as-shared.json"), ...list("public-finance-sources-as-shared.json"), ...list("added-sources.json")];   // added-sources.json: documents added after the two lists
 const NOTE = "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox.";
 const KIND = { 1: "Official document", 2: "Multilateral, industry or company report", 3: "Independent research" };
 // a run of the title the document itself carries (the shared titles are paraphrased in places, so the run is short)

@@ -1,11 +1,11 @@
 ---
 title: "The web of extreme heat: every consequence, system by system | Common Shade"
 url: https://beattheheat.asia/the-web/
-updated: 2026-12-05
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
-> How extreme heat ripples through 10 systems: 90 consequences and the links between them, each with its evidence.
+> How extreme heat ripples through 10 systems: 92 consequences and the links between them, each with its evidence.
 
 How does one harm lead to another?
 
@@ -19,7 +19,7 @@ Every consequence of heat and every link between them, each with its evidence.
 
 **Watch: Heat is never one problem** · 0:18 · narrated, with captions
 
-How extreme heat ripples through 10 systems: 90 consequences and the links between them, each with its evidence.
+How extreme heat ripples through 10 systems: 92 consequences and the links between them, each with its evidence.
 
 [Open the interactive map](https://beattheheat.asia/#explore)
 
@@ -137,31 +137,31 @@ Crops, animals, fisheries and the people who work them all have heat limits. Cro
 
 ### Failing harvests
 
-Heat during flowering and grain-filling cuts yields of staple crops, even when there is enough rain. Smallholders farming on rain alone, with no irrigation or savings to fall back on, are hit first. Shocks can come one after another: in Pakistan in 2022, flood crop losses added to food pressures left by the summer's heat, though the heat did not cause the floods.
+Heat during flowering and grain-filling cuts yields of staple crops, even when there is enough rain. Smallholders farming on rain alone, with no irrigation or savings to fall back on, are hit first. Shocks can come one after another: in Pakistan in 2022, flood crop losses added to food pressures left by the summer's heat, though the heat did not cause the floods. Mid-March heat in 2022 cut India's wheat yields by 10-15 percent, and wheat exports were then banned. Crop losses from combined heatwaves and low rainfall were observed to be nearly triple, at 24.89 percent.
 
 Leads to: Food price spikes (Smaller harvests push up prices.); Farmers fall into debt (A failed season leaves farmers borrowing to eat and to replant.); Suicides rise (When heat ruins crops, farm incomes fall, and suicides rise in the growing season.); Learning suffers in hot classrooms (When heat cuts harvests and farm income, children's test results fall.); Hunger and malnutrition (A poor harvest leaves the households that already eat least eating less the following year.)
 
-Sources: [Lobell, Sibley and Ortiz-Monasterio, Nature Climate Change, 2012 (wheat in India)](https://fsi.stanford.edu/node/26622) · [Peng et al., PNAS, 2004 (rice in the Philippines)](https://doi.org/10.1073/pnas.0403720101) · [World Weather Attribution, 2022: extreme monsoon rainfall and flooding in Pakistan](https://www.worldweatherattribution.org/climate-change-likely-increased-extreme-monsoon-rainfall-flooding-highly-vulnerable-communities-in-pakistan/)
+Sources: [Lobell, Sibley and Ortiz-Monasterio, Nature Climate Change, 2012 (wheat in India)](https://fsi.stanford.edu/node/26622) · [Peng et al., PNAS, 2004 (rice in the Philippines)](https://doi.org/10.1073/pnas.0403720101) · [World Weather Attribution, 2022: extreme monsoon rainfall and flooding in Pakistan](https://www.worldweatherattribution.org/climate-change-likely-increased-extreme-monsoon-rainfall-flooding-highly-vulnerable-communities-in-pakistan/) · [USDA Foreign Agricultural Service, 2022: India — Extreme Temperatures Scorch Indian Wheat Production (GAIN Report IN2022-0045)](https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=India%20-%20Extreme%20Temperatures%20Scorch%20Indian%20Wheat%20Production_New%20Delhi_India_IN2022-0045) · [FAO & World Meteorological Organization, 2026: Extreme Heat and Agriculture — FAO-WMO Joint Report](https://www.un.org/climatesecuritymechanism/sites/default/files/2026-05/FAO-WMO-Extreme-Heat-Report-2026_en.pdf)
 
 [See it on the map](https://beattheheat.asia/#harvests)
 
 ### Livestock losses
 
-Heat-stressed animals eat less, produce less milk and eggs, fall ill and die.
+Heat-stressed animals eat less, produce less milk and eggs, fall ill and die. In India's 2022 heatwave, milk yields fell by up to 15%. In buffaloes, milk fat and protein fall as heat and humidity rise, not only the amount of milk.
 
 Leads to: Hunger and malnutrition (Less milk, eggs and meat for families who rely on them.)
 
-Sources: [Eco-Business: climate stress is trampling productivity in India’s livestock sector](https://eco-business.com/news/climate-stress-is-trampling-productivity-in-indias-vulnerable-livestock-sector)
+Sources: [Eco-Business: climate stress is trampling productivity in India’s livestock sector](https://eco-business.com/news/climate-stress-is-trampling-productivity-in-indias-vulnerable-livestock-sector) · [ICAR-CRIDA, 2022: Heat Wave 2022: Causes, Impacts and Way Forward for Indian Agriculture (Technical Bulletin No. 01/2022)](https://www.icar-crida.res.in/assets/img/Technicalblletins/Heat%20wave%202022%20-%20Causes%20Impacts%20and%20way%20forward%20for%20Indian%20Agriculture.pdf) · [Journal of Veterinary and Animal Sciences, 2022: Effect of Seasonal Variation in Temperature Humidity Index on Milk Production and Its Composition in Murrah Buffaloes](https://jvas.in/article/effect-of-seasonal-variation-in-temperature-humidity-index-on-milk-production-and-its-composition-in-murrah-buffaloes/)
 
 [See it on the map](https://beattheheat.asia/#livestock)
 
 ### Farmwork hours lost
 
-Farm labourers work in the open sun. In the hottest hours, work becomes dangerous or impossible. In Nepal's Tarai, measured heat at work was high, and starting earlier or changing clothing protected workers only in part.
+Farm labourers work in the open sun. In the hottest hours, work becomes dangerous or impossible. In Nepal's Tarai, measured heat at work was high, and starting earlier or changing clothing protected workers only in part. Agricultural workers were found to be 35 times more likely to die from occupational heat exposure than other workers. Heat's cost in lost wages in India is estimated at US$78 billion a year.
 
 Leads to: Failing harvests (Fields go untended in the hottest hours.); Lost work hours and wages (Farm labourers lose daily wages.)
 
-Sources: [International Labour Organization, 2019: agriculture bears 60% of working hours lost to heat](https://www.ilo.org/resource/news/increase-heat-stress-predicted-bring-productivity-loss-equivalent-80) · [Pradhan et al., Industrial Health, 2013: climate change and heat stress responses in the Tarai region of Nepal](https://www.jstage.jst.go.jp/article/indhealth/51/1/51_2012-0166/_article)
+Sources: [International Labour Organization, 2019: agriculture bears 60% of working hours lost to heat](https://www.ilo.org/resource/news/increase-heat-stress-predicted-bring-productivity-loss-equivalent-80) · [Pradhan et al., Industrial Health, 2013: climate change and heat stress responses in the Tarai region of Nepal](https://www.jstage.jst.go.jp/article/indhealth/51/1/51_2012-0166/_article) · [FAO & World Meteorological Organization, 2026: Extreme Heat and Agriculture — FAO-WMO Joint Report](https://www.un.org/climatesecuritymechanism/sites/default/files/2026-05/FAO-WMO-Extreme-Heat-Report-2026_en.pdf) · [International Institute for Environment and Development, 2026: Too Hot to Work, Too Poor to Rest: Extreme Heat Costing Indian Workers Billions in Lost Wages](https://www.iied.org/extreme-heat-costing-indian-workers-billions-lost-wages)
 
 [See it on the map](https://beattheheat.asia/#farmwork)
 
@@ -177,31 +177,31 @@ Sources: [Deutsch et al., Science, 2018, summarised by the University of Washing
 
 ### Fisheries decline
 
-As waters warm and reefs die, fish move away or decline, and catches fall. Coastal and riverside families who live from fishing lose food and income together.
+As waters warm and reefs die, fish move away or decline, and catches fall. Coastal and riverside families who live from fishing lose food and income together. More than 40 million people in the Lower Mekong Basin depend on or work in fisheries. Fish farmers in Bangladesh are advised to use aerators and add groundwater to keep ponds within safe limits.
 
 Leads to: Hunger and malnutrition (Coastal families lose a vital source of protein and income.)
 
-Sources: [Free et al., Science, 2019: warming has already cut fisheries productivity, by 15–35% in five regions including East Asian seas](https://www.climatechangepost.com/news/ocean-warming-already-decreased-global-marine-fisheries-production/)
+Sources: [Free et al., Science, 2019: warming has already cut fisheries productivity, by 15–35% in five regions including East Asian seas](https://www.climatechangepost.com/news/ocean-warming-already-decreased-global-marine-fisheries-production/) · [Mekong River Commission, 2024: Fisheries Research and Development in the Mekong Region](https://www.mrcmekong.org/wp-content/uploads/2024/08/Fisheries-research-and-development-in-the-Mekong-region.pdf) · [Frontiers in Climate, 2024: Climate Forecast Information and Decision Frameworks for Freshwater Aquaculture in Bangladesh](https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2024.1440671/full)
 
 [See it on the map](https://beattheheat.asia/#fisheries)
 
 ### Food spoils faster
 
-Without cool storage, more of every harvest rots between field and plate. Cold storage protects food only when the cold holds from farm to market; equipment alone does not show fewer losses.
+Without cool storage, more of every harvest rots between field and plate. Cold storage protects food only when the cold holds from farm to market; equipment alone does not show fewer losses. India loses about USD 18.5 billion of food after harvest every year, a national survey estimates.
 
-Leads to: Food price spikes (Losses after harvest push up prices.); Diarrhoea in young children (Food that spoils in the heat makes children ill.); Emissions from cooling rise (Food that rots carries an emissions cost of its own.)
+Leads to: Food price spikes (Losses after harvest push up prices.); Diarrhoea in young children (Food that spoils in the heat makes children ill.); Emissions from cooling rise (Food that rots carries an emissions cost of its own.); Harvests sold in distress (Produce that cannot be stored or cooled has to be sold at once, at whatever price is offered.)
 
-Sources: [UNEP and FAO, 2022: Sustainable Food Cold Chains (526 million tonnes of food lost for lack of refrigeration)](https://www.unep.org/resources/report/sustainable-food-cold-chains-opportunities-challenges-and-way-forward) · [UNEP and FAO, 2022: sustainable food cold chains (full report, download)](https://wedocs.unep.org/bitstreams/e3f8b701-b044-46b9-9deb-8afad6967607/download)
+Sources: [UNEP and FAO, 2022: Sustainable Food Cold Chains (526 million tonnes of food lost for lack of refrigeration)](https://www.unep.org/resources/report/sustainable-food-cold-chains-opportunities-challenges-and-way-forward) · [UNEP and FAO, 2022: sustainable food cold chains (full report, download)](https://wedocs.unep.org/bitstreams/e3f8b701-b044-46b9-9deb-8afad6967607/download) · [ICRIER, 2024: Reducing Post-Harvest Losses in Indian Agriculture — A Case Study of Selected Crops (Policy Brief 20)](https://icrier.org/pdf/Policy_Brief_20.pdf)
 
 [See it on the map](https://beattheheat.asia/#spoilage)
 
 ### Food price spikes
 
-Smaller harvests and losses push up prices, felt hardest by families who spend most of their income on food. A study with the European Central Bank found that hot extremes keep food inflation higher for about a year afterwards, and a 2025 study traced 16 food price shocks since 2022 to extreme weather.
+Smaller harvests and losses push up prices, felt hardest by families who spend most of their income on food. A study with the European Central Bank found that hot extremes keep food inflation higher for about a year afterwards, and a 2025 study traced 16 food price shocks since 2022 to extreme weather. In India, a one-unit rise in temperature deviation adds far more to vegetable price momentum than rainfall does. Climate-related food price rises in India stay significant for up to nine months.
 
 Leads to: Hunger and malnutrition (The poorest spend most of their income on food.); Informal workers can’t stop work (Higher prices make it even harder to stop working.)
 
-Sources: [Carbon Brief, 2025: 16 times extreme weather drove higher food prices (on Kotz et al., Environmental Research Letters)](https://www.carbonbrief.org/mapped-16-times-extreme-weather-drove-higher-food-prices-since-2022/) · [Inside Climate News, 2025: weather extremes are driving up food prices](https://insideclimatenews.org/news/21072025/weather-extremes-driving-up-food-prices/)
+Sources: [Carbon Brief, 2025: 16 times extreme weather drove higher food prices (on Kotz et al., Environmental Research Letters)](https://www.carbonbrief.org/mapped-16-times-extreme-weather-drove-higher-food-prices-since-2022/) · [Inside Climate News, 2025: weather extremes are driving up food prices](https://insideclimatenews.org/news/21072025/weather-extremes-driving-up-food-prices/) · [Reserve Bank of India (RBI Bulletin), 2025: Impact of Weather Anomalies on Vegetable Prices in India](https://rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=23390) · [CETEx / London School of Economics, 2026: Rain, Shine and Rising Prices: Climate-Related Drivers of Food Inflation in India](https://cetex.org/wp-content/uploads/2026/06/Climate-related-drivers-food-inflation-India.pdf)
 
 [See it on the map](https://beattheheat.asia/#prices)
 
@@ -219,11 +219,21 @@ Sources: [Lancet Countdown 2024, summarised by Wellcome: heatwaves and droughts 
 
 After a failed season, farmers borrow at high interest or sell livestock, land and seed to get by.
 
-Leads to: Failing harvests (Indebted farmers cut back on seed, water and fertiliser, so the next harvest fails more easily.); Forced migration (When debts can’t be repaid, families leave the land to look for work.); Loan repayments slip (Failed harvests leave farm loans unpaid.)
+Leads to: Failing harvests (Indebted farmers cut back on seed, water and fertiliser, so the next harvest fails more easily.); Forced migration (When debts can’t be repaid, families leave the land to look for work.); Loan repayments slip (Failed harvests leave farm loans unpaid.); Harvests sold in distress (Growers who owe moneylenders are more often pushed to sell at harvest, below the support price.)
 
 Sources: [Carleton, PNAS, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5565417/) · [King’s College London, 2023: microfinance and climate shocks in Cambodia](https://www.kcl.ac.uk/news/new-study-finds-that-microfinance-is-exacerbating-climate-precarity-and-harm-in-cambodia)
 
 [See it on the map](https://beattheheat.asia/#farmdebt)
+
+### Harvests sold in distress
+
+Without storage near the farm, or cash to wait, growers sell at once, below the going price. In India's wheat markets, distress sales go with significantly lower household incomes, and farmers indebted to moneylenders and other informal lenders are less likely to get the support price.
+
+Leads to: Farmers fall into debt (Selling below the going price leaves households earning less, so debts are harder to clear.)
+
+Sources: [Indian Journal of Agricultural Economics 80(3), 2025: Understanding Distress Sales in Indian Wheat Markets: An Empirical Analysis of Sub-MSP Transactions and Rural Welfare Implications](https://www.isaeindia.com/view-pdf/469) · [National Centre for Cold Chain Development, India, 2025: Energy Transition in Cold Chain Sector in India](https://nccd.gov.in/uploads/ET_in_cold_chain_sector_in_India_v8_3bfe3b8148.pdf)
+
+[See it on the map](https://beattheheat.asia/#distress)
 
 ## Water
 
@@ -315,21 +325,21 @@ Heat drives up demand for cooling while cutting the ability of power plants and 
 
 ### Cooling demand peaks
 
-As temperatures climb, so does the demand for fans and air conditioning, pushing electricity use to new peaks. Air conditioners push their heat outside: in a model of city blocks in Rajkot, condensers on outside walls could warm the street air by more than 1 °C and raise cooling demand further.
+As temperatures climb, so does the demand for fans and air conditioning, pushing electricity use to new peaks. Air conditioners push their heat outside: in a model of city blocks in Rajkot, condensers on outside walls could warm the street air by more than 1 °C and raise cooling demand further. India's Cooling Action Plan projects cooling demand to grow around 8 times by 2037-38 from 2017-18. Electricity demand from room air conditioners in ASEAN is projected to grow from 193 TWh in 2025 to 304 TWh in 2040.
 
-Leads to: Power cuts and grid stress (Peak demand pushes grids to the limit.); Emissions from cooling rise (Most cooling still runs on fossil-fuelled power.); Urban heat islands (Air conditioners pump heat outdoors, warming the streets around them.); Can’t afford to keep cool (Higher bills push poor households into energy poverty.)
+Leads to: Power cuts and grid stress (Peak demand pushes grids to the limit.); Emissions from cooling rise (Most cooling still runs on fossil-fuelled power.); Urban heat islands (Air conditioners pump heat outdoors, warming the streets around them.); Can’t afford to keep cool (Higher bills push poor households into energy poverty.); Cheap, inefficient air conditioners (When heat drives sudden demand, the cheapest, least efficient units sell most.)
 
-Sources: [International Energy Agency, 2018: The Future of Cooling](https://www.iea.org/reports/the-future-of-cooling) · [International Energy Agency: The Future of Cooling in Southeast Asia](https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia) · [Verma et al., Scientific Reports, 2026: air conditioner waste heat in hypothetical urban blocks, Rajkot](https://www.nature.com/articles/s41598-026-62477-4)
+Sources: [International Energy Agency, 2018: The Future of Cooling](https://www.iea.org/reports/the-future-of-cooling) · [International Energy Agency: The Future of Cooling in Southeast Asia](https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia) · [Verma et al., Scientific Reports, 2026: air conditioner waste heat in hypothetical urban blocks, Rajkot](https://www.nature.com/articles/s41598-026-62477-4) · [Ministry of Environment, Forest and Climate Change (MoEFCC), India, 2019: India Cooling Action Plan (ICAP)](https://ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf) · [ASEAN Centre for Energy, 2026: Transforming ASEAN's Room Air-Conditioner Market Through Green Public Procurement (Policy Brief No. 9)](https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Transforming%20ASEAN%E2%80%99s%20Room%20Air-Conditioner%20Market%20through%20Green%20Public%20Procurement_NWJsYdaMRRkCOfkeT7F6n00Nt07Gagztc4TQO4UK.pdf)
 
 [See it on the map](https://beattheheat.asia/#demand)
 
 ### Power cuts and grid stress
 
-Peak demand and heat-stressed lines and transformers push grids to the edge. Outages switch off cooling when it matters most. Heat and low water can strike the grid together: in northern Viet Nam in June 2023, heat drove demand up while low reservoirs left only 23.7% of hydropower capacity available, with plant and transmission problems adding to the strain.
+Peak demand and heat-stressed lines and transformers push grids to the edge. Outages switch off cooling when it matters most. Heat and low water can strike the grid together: in northern Viet Nam in June 2023, heat drove demand up while low reservoirs left only 23.7% of hydropower capacity available, with plant and transmission problems adding to the strain. Room air conditioners have been estimated at 40-60% of India's peak load in the hottest hours. Demand stays high into the evening, when the grid leans on coal.
 
 Leads to: Diesel generators run longer (Outages drive those who can afford it to diesel.); Cold chains break (Without power, fridges for food and vaccines fail.); Health systems overwhelmed (Hospitals and clinics lose cooling and equipment when the power fails.); Water shortages (Without power, pumps and treatment plants stop.); Phone and data networks fail (Phone masts and networks fail when the power does.); Small businesses close (Shops and workshops lose power and stock.); Homes that trap heat (When the power fails, fans stop and a hot home has no way to cool down.)
 
-Sources: [World Bank estimate, reported by AFP via The Manila Times, 2023: Vietnam’s heat-driven power crisis](https://manilatimes.net/2023/08/12/business/foreign-business/power-crisis-cost-vietnam-14b-wb/1904920/amp) · [Vietnam Electricity, 7 June 2023: power supply in the hot season](https://en.evn.com.vn/d6/news/Ministry-of-Industry-and-Trade-informs-about-power-supply-situation-in-hot-season-66-163-3527.aspx)
+Sources: [World Bank estimate, reported by AFP via The Manila Times, 2023: Vietnam’s heat-driven power crisis](https://manilatimes.net/2023/08/12/business/foreign-business/power-crisis-cost-vietnam-14b-wb/1904920/amp) · [Vietnam Electricity, 7 June 2023: power supply in the hot season](https://en.evn.com.vn/d6/news/Ministry-of-Industry-and-Trade-informs-about-power-supply-situation-in-hot-season-66-163-3527.aspx) · [Bureau of Energy Efficiency & GIZ India, 2025: District Cooling Roadmap for India: Outlining Strategies for Scaling Shared Cooling Infrastructure](https://beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf) · [Institute for Energy Economics and Financial Analysis, 2025: Meeting India's Peak Power Demand with Clean Energy](https://ieefa.org/sites/default/files/2025-07/Meeting%20India%E2%80%99s%20Peak%20Power%20Demand%20with%20Clean%20Energy_0.pdf)
 
 [See it on the map](https://beattheheat.asia/#power)
 
@@ -375,23 +385,33 @@ Sources: [International Energy Agency, 2018: The Future of Cooling](https://www.
 
 ### Can’t afford to keep cool
 
-For the poorest households, fans, cooling and electricity bills are out of reach. In Delhi, low-income households used little more electricity on hot days, which the researchers read as a sign of few ways to cool.
+For the poorest households, fans, cooling and electricity bills are out of reach. In Delhi, low-income households used little more electricity on hot days, which the researchers read as a sign of few ways to cool. Only 8 percent of Indian households own an air conditioner.
 
 Leads to: Heatstroke and heat exhaustion (With no way to cool down at home, heat builds up in the body.); Homes that trap heat (Without affordable cooling or backup power, a household has fewer ways to bring indoor heat down.)
 
-Sources: [Sustainable Energy for All, 2023: Chilling Prospects](https://www.seforall.org/our-work/research-analysis/chilling-prospects-series/chilling-prospects-global-access-to-cooling-gaps-2023) · [Harish et al., 2020: impact of temperature on electricity demand in Delhi and Indian states](https://cprindia.org/journalarticles/impact-of-temperature-on-electricity-demand-evidence-from-delhi-and-indian-states/)
+Sources: [Sustainable Energy for All, 2023: Chilling Prospects](https://www.seforall.org/our-work/research-analysis/chilling-prospects-series/chilling-prospects-global-access-to-cooling-gaps-2023) · [Harish et al., 2020: impact of temperature on electricity demand in Delhi and Indian states](https://cprindia.org/journalarticles/impact-of-temperature-on-electricity-demand-evidence-from-delhi-and-indian-states/) · [World Bank, 2022: Climate Investment Opportunities in India's Cooling Sector](https://documents1.worldbank.org/curated/en/099920011222212474/pdf/P15743300f4cc10380b9f6051f8e7ed1147.pdf)
 
 [See it on the map](https://beattheheat.asia/#energypoverty)
 
 ### Cold chains break
 
-Without reliable power, fridges for food, medicines and vaccines fail.
+Without reliable power, fridges for food, medicines and vaccines fail. India recorded 249 packhouses in 2015, against far larger bulk storage built for a few crops. Haryana adopted its first cold-chain development policy in 2026.
 
 Leads to: Food spoils faster (Food rots without refrigeration.); Infectious diseases spread (Spoiled vaccines leave people unprotected.)
 
-Sources: [UNEP and FAO, 2022: Sustainable Food Cold Chains](https://www.unep.org/resources/report/sustainable-food-cold-chains-opportunities-challenges-and-way-forward)
+Sources: [UNEP and FAO, 2022: Sustainable Food Cold Chains](https://www.unep.org/resources/report/sustainable-food-cold-chains-opportunities-challenges-and-way-forward) · [National Centre for Cold Chain Development, India, 2025: Energy Transition in Cold Chain Sector in India](https://nccd.gov.in/uploads/ET_in_cold_chain_sector_in_India_v8_3bfe3b8148.pdf) · [UNEP Cool Coalition, 2026: Scaling Up Investment in Clean and Efficient Cold-Chain in India (Project Brief)](https://coolcoalition.org/download/file/394b93ab-35d8-4603-a4c8-d7cc461aa870%3Ffilename%3DUNEP-Project%20Brief-29042026%20%282%29.pdf)
 
 [See it on the map](https://beattheheat.asia/#coldchain)
+
+### Cheap, inefficient air conditioners
+
+When heat drives sudden demand, buyers facing high prices often choose the least efficient units, which draw more power for the same cooling. In 2021, low-efficiency units were 74% of room air conditioner sales across six Southeast Asian markets.
+
+Leads to: Power cuts and grid stress (Inefficient units draw more at the peak, late into the evening after the sun has gone.); Can’t afford to keep cool (Inefficient units cost more to run, month after month.); Urban heat islands (Every unit pumps its heat outdoors, and at night that heat stays in the street.)
+
+Sources: [UNEP Ozone Secretariat & CLASP, 2023: Pathways to Prevent Dumping of Climate-Harming Air Conditioners in Southeast Asia](https://ozone.unep.org/system/files/documents/Pathways-to-Prevent-Dumping-of-Climate-Harming-ACs-in-SEA-Sep-2023.pdf) · [India Energy & Climate Center, UC Berkeley, 2026: Beating the Heat: How Air Conditioner Efficiency Standards Help India Avert Power Shortages and Cut Consumer Bills](https://iecc.gspp.berkeley.edu/resources/reports/beating-the-heat-ac-efficiency-standards/)
+
+[See it on the map](https://beattheheat.asia/#inefficientac)
 
 ## Cities and infrastructure
 

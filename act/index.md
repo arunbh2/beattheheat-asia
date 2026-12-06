@@ -50,7 +50,7 @@ One place each, in depth: a plan of the place, a library of measures with what t
 - [Who could help a householdPublic schemes that could cushion a hot season, country by country](https://beattheheat.asia/social-protection/)
 - [Heat-ready social securityA policy brief: how social security could cushion lost work in the heat, with examples from Asia](https://beattheheat.asia/briefs/heat-ready-social-security/)
 - [Practical actions, as textEvery action card in plain textOn the path for: Health, Employers](https://beattheheat.asia/practical-actions/)
-- [Actions that break the cyclesThe 33 levers, as text](https://beattheheat.asia/actions/)
+- [Actions that break the cyclesThe 37 levers, as text](https://beattheheat.asia/actions/)
 
 ## Paths through this group
 

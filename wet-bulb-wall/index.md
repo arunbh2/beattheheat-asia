@@ -1,7 +1,7 @@
 ---
 title: "The wet-bulb wall"
 url: https://beattheheat.asia/wet-bulb-wall/
-updated: 2026-11-30
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -122,7 +122,7 @@ Some changes alter the conditions; others decide whether people can use them. No
 
 Shade, less radiant heat and cooler indoor space change the conditions themselves.
 
-- [Cool by design](https://beattheheat.asia/actions/#coolbydesign)Shading, ventilation, reflective roofs and efficient cooling cut the need for air conditioning, and the waste heat it dumps outside.
+- [Cool by design](https://beattheheat.asia/actions/#coolbydesign)Shading, ventilation, reflective roofs and efficient cooling cut the need for air conditioning, and the waste heat it dumps outside.**Watch for:** What works depends on the roof it goes on: in Ahmedabad's informal settlements, a translucent ventilation roof made homes hotter than plain tin and asbestos roofs, while an insulated modular roof kept them cooler.
 - [Green, cool cities](https://beattheheat.asia/actions/#greencity)Trees, water, cool roofs and cool pavements lower city temperatures and flatten peak demand.
 - [Cool, affordable housing](https://beattheheat.asia/actions/#coolhousing)Upgrading informal settlements with ventilation, shade and cool roofs, and planning homes for people who arrive.**Watch for:** In 16 Ahmedabad homes compared over one week, most roof treatments lowered daytime indoor heat, but one coating left rooms hotter than untreated roofs. Designs differ, and night-time effects were not measured.
 

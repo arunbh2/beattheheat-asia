@@ -1,7 +1,7 @@
 ---
 title: "Heat futures: 2035–2050"
 url: https://beattheheat.asia/heat-futures/
-updated: 2026-12-05
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -193,6 +193,8 @@ Shade and cooler surfaces lower the heat people meet.
 **Intended benefit**: Shading, ventilation, reflective roofs and efficient cooling cut the need for air conditioning, and the waste heat it dumps outside.
 
 **Who acts**: city government, national government
+
+**Watch for**: What works depends on the roof it goes on: in Ahmedabad's informal settlements, a translucent ventilation roof made homes hotter than plain tin and asbestos roofs, while an insulated modular roof kept them cooler.
 
 **Evidence**: [Examples and sources on Actions](https://beattheheat.asia/actions/#coolbydesign)
 

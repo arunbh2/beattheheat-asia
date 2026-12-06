@@ -8,6 +8,7 @@
 "use strict";
 const fs = require("fs"), path = require("path");
 const T = require("./system-lenses-text.js"), G = require("./source-gate.js"), FL = require("./build-fund-lenses.js");
+const SC = require("./signals-context.js");
 const LISTS = [["cooling-trap-sources", "Cooling markets, refrigerants and passive cooling"], ["food-and-agriculture-sources", "Extreme heat in the food system: seeds, livestock, cold chains and food prices"]];
 
 function documents(ROOT) {
@@ -18,11 +19,31 @@ function documents(ROOT) {
     .sort((a, b) => a.year - b.year || a.institution.localeCompare(b.institution));
 }
 
+// "On the map": the cycles, routes and levers a lens touches, named from data/core so the words match the map
+function onMap(p, esc, ROOT) {
+  const core = f => JSON.parse(fs.readFileSync(path.join(ROOT, "data", "core", f + ".json"), "utf8"));
+  const L = core("LOOPS"), S = core("STORIES"), V = core("LEVERS"), C = core("CONSEQUENCES");
+  const name = id => { const c = C.find(x => x.id === id); return c ? c.label.replace(/\n/g, " ") : id; };
+  const need = (x, kind, id) => { if (!x) throw new Error(`system lenses: ${p.slug} names ${kind} "${id}", which is not on the map`); return x; };
+  const cyc = p.MAP.cycles.map(id => need(L.find(l => l.id === id), "cycle", id)).map(l => `<li><a href="/#loop-${esc(l.id)}"><b>${esc(l.name)}</b></a> <span class="sol-note">A cycle${l.evidence === "emerging" ? ", evidence emerging" : ""}: ${esc(l.path.map(name).join(" → "))}, and round again.</span> ${esc(l.summary)}</li>`).join("");
+  const rts = p.MAP.routes.map(id => [id, need(S[id], "route", id)]).map(([id, r]) => `<li><a href="/#route-${esc(id)}"><b>${esc(r.title)}</b></a> <span class="sol-note">${esc(r.kicker === "Across systems" ? "A route across systems" : r.kicker)}, ${r.steps.length} steps.</span> ${esc(r.steps[r.steps.length - 1].text)}</li>`).join("");
+  const lev = p.MAP.levers.map(id => need(V.find(v => v.id === id), "lever", id)).map(v => `<li><a href="/actions/#${esc(v.id)}"><b>${esc(v.title)}</b></a> <span class="sol-note">Breaks ${esc(name(v.edge[0]))} → ${esc(name(v.edge[1]))}</span>${(v.watch || []).length ? ` <span class="sol-note">Watch for: ${esc(v.watch[0].text)}</span>` : ""}</li>`).join("");
+  return `<section class="br-s" id="on-the-map"><h2>${esc(T.MAP_WORDS.h)}</h2><p class="br-lede">${esc(T.MAP_WORDS.lede)}</p>
+      <h3>Cycles</h3><ul class="br-ex">${cyc}</ul><h3>Routes, not cycles</h3><ul class="br-ex">${rts}</ul><h3>Where it can break</h3><ul class="br-ex">${lev}</ul></section>`;
+}
+// "Moving now in this field": Signals records with the lens's topic, read at each build
+function moving(p, esc) {
+  const topic = p.tag.toLowerCase(), t = SC.topicList(esc, topic);
+  return `<section class="br-s" id="moving"><h2>${esc(T.MAP_WORDS.moving)}</h2><p class="br-lede">${esc(T.MAP_WORDS.movingLede)}</p>${t.n ? t.html : `<p>No development on this topic is tracked on Signals yet.</p>`}
+      <p><a href="/signals/?topic=${esc(topic)}">${t.n > 6 ? `All ${t.n} on Signals` : "On Signals, with the evidence"}</a></p></section>`;
+}
+
 module.exports = function build({ page, write, esc, ROOT }) {
   const V = (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [, "1"])[1];
   const HEAD = `<link rel="stylesheet" href="/a-livable-future/wb-heat.css?v=${V}"><link rel="stylesheet" href="/fund/fund-lenses.css?v=${V}">`;
   const D = documents(ROOT);
-  const out = FL.lensPages(T, D, { section: "Understand", sibs: "The other system lenses", data: "cooling-trap-sources", also: require("./fund-lenses-text.js").PAGES }, { page, write, esc, ROOT, HEAD });
+  const out = FL.lensPages(T, D, { section: "Understand", sibs: "The other system lenses", data: "cooling-trap-sources", also: require("./fund-lenses-text.js").PAGES,
+    extraNav: p => [["on-the-map", T.MAP_WORDS.h], ["moving", T.MAP_WORDS.moving]], extra: p => onMap(p, esc, ROOT) + moving(p, esc) }, { page, write, esc, ROOT, HEAD });
   fs.mkdirSync(path.join(ROOT, "data", "static"), { recursive: true });
   for (const [f, name] of LISTS) {
     const rows = D.filter(d => d.list === f).map(d => ({ id: d.id, title: d.title, institution: d.institution, place: d.place, year: d.year, date: d.date, kind: T.TIER_SHORT[d.tier], tier: d.tier, page: `${T.SITE}${d.page}`, url: d.url, check: d.status }));
@@ -40,7 +61,7 @@ module.exports.context = function (ROOT, esc = x => String(x).replace(/&/g, "&am
   for (const c of F.cities) {
     const file = path.join(ROOT, "cities", c, "index.html"); if (!fs.existsSync(file)) continue;
     let h = fs.readFileSync(file, "utf8").replace(/\n?\s*<!--fs-ctx-->[\s\S]*?<!--\/fs-ctx-->/, ""); const at = h.lastIndexOf("</main>"); if (at < 0) continue;
-    const block = `\n  <!--fs-ctx--><section class="container hub" aria-label="Where the food comes from"><p class="hub-p"><b>Where the food comes from.</b> ${esc(F.text)} <a href="${F.link[0]}">${esc(F.link[1])}</a> · <a href="/understand/food-and-agriculture/#prices">From a hot field to a city's prices</a></p></section><!--/fs-ctx-->`;
+    const block = `\n  <!--fs-ctx--><section class="container hub" aria-label="Where the food comes from"><p class="hub-p"><b>Where the food comes from.</b> ${esc(F.text)} <a href="${F.link[0]}">${esc(F.link[1])}</a> · <a href="/understand/food-and-agriculture/#prices">From a hot field to a city's prices</a> · <a href="${F.route[0]}">${esc(F.route[1])}</a></p></section><!--/fs-ctx-->`;
     fs.writeFileSync(file, h.slice(0, at) + block + "\n" + h.slice(at)); done.push(c);
   }
   return done;

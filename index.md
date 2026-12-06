@@ -142,11 +142,11 @@ Heat rarely does one thing. Here is the whole web, every link sourced, and the v
 
 **Systems mapped**: 10
 
-**Consequences mapped**: 90
+**Consequences mapped**: 92
 
-**Vicious cycles**: 21
+**Vicious cycles**: 22
 
-**Places to break them**: 33
+**Places to break them**: 37
 
 **Institutions holding levers**: 14
 
@@ -157,10 +157,10 @@ systems it pushes on. Tap a system, above or on the map, to see what heat does t
 Map tools who can act, break the loops, follow a path from one harm to another
 
 Show where loops break
-Show all 102 cross-system links
+Show all 103 cross-system links
 
 Break the loops
-**0** of 21 vicious cycles these actions could help interrupt
+**0** of 22 vicious cycles these actions could help interrupt
 
 Choose a package, or turn on “Show where loops break”, click any break marker on the map and switch it on. This is an illustrative systems map: real effect depends on reach, quality and how long an action lasts. [How this map works](#method)
 
@@ -201,8 +201,8 @@ The same heatwave is an inconvenience for some and a catastrophe for others: in 
 
 Breaking the cycles
 
-## 21 vicious cycles.
-33 ways to break them.
+## 22 vicious cycles.
+37 ways to break them.
 
 Each feeds itself, but every loop has weak links: points where one well-placed action stops the cycle from feeding itself. The strongest levers break several loops at once, and the pressure points are where many loops meet.
 

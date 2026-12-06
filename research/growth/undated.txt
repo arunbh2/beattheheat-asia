@@ -6,11 +6,13 @@ https://apagrisnet.gov.in/Tender/CropIns2025.pdf
 https://api.policyindex.ai/demo/loksabha_2026-08-03_ji4qva__lsapps_loksabhaquestions_annex_188_AU2541_Ql0SOe.pdf
 https://api.worldbank.org/v2/country/IND/indicator/PA.NUS.FCRF?format=json&date=2017:2025
 https://app.powerbi.com/view?r=eyJrIjoiZTMyNTVkNDMtZmZmMy00YTI2LWJkYjktYjA4MjJmMDg5ZTg4IiwidCI6ImVhYTZiZTU0LTQ2ODctNDBjNC05ODI3LWMwNDRiZDhlOGQzYyIsImMiOjl9
+https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=India%20-%20Extreme%20Temperatures%20Scorch%20Indian%20Wheat%20Production_New%20Delhi_India_IN2022-0045
 https://arafund.com/
 https://asianews.network/?p=241501
 https://asianews.network/?p=269961
 https://assets.exemplars.health/fd9a20fb-4386-00b3-39a1-1737868b44b7/d4b76902-0381-4d15-9661-9b2e06b58682/10%20National%20Family%20Health%20Survey%205%2020192021.pdf
 https://atalamritabhiyan.assam.gov.in/information-services/pmjay-package-master
+https://beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf
 https://beeindia.gov.in/show_content.php?lang=1&level=1&lid=322&ls_id=198
 https://beeindia.gov.in/show_content.php?lang=1&level=2&lid=328&ls_id=202
 https://bell-lab.yale.edu/publications/association-ambient-temperature-prevalence-intimate-partner-violence-among-partnered
@@ -48,6 +50,7 @@ https://coldspace.id/
 https://commerzventures.com/
 https://commons.wikimedia.org/w/index.php?curid=99654507
 https://confluence.ecmwf.int/spaces/CKB/pages/340759409/UTCI%2B-%2BUser%2BGuide
+https://coolcoalition.org/download/file/394b93ab-35d8-4603-a4c8-d7cc461aa870%3Ffilename%3DUNEP-Project%20Brief-29042026%20%282%29.pdf
 https://coolcoalition.org/projects/nature-cooling-challenge
 https://cprindia.org/journalarticles/impact-of-temperature-on-electricity-demand-evidence-from-delhi-and-indian-states/
 https://csi.climatecentral.org/
@@ -78,8 +81,10 @@ https://docs.wfp.org/api/documents/WFP-0000166065/download/
 https://docs.wfp.org/api/documents/WFP-0000173712/download/
 https://documents1.worldbank.org/curated/en/099021925113581657/pdf/P1766171d407e20f21adde1ba735b9a8b83.pdf
 https://documents1.worldbank.org/curated/en/099043025065088914/pdf/P163924-1198a26c-a8fd-4623-ad86-016c71b2cd43.pdf
+https://documents1.worldbank.org/curated/en/099053124150533090/pdf/P174321194a3b10131a1ee1c550a837e664.pdf
 https://documents1.worldbank.org/curated/en/099091725124033734/pdf/P177125-641b5ff4-ff19-426d-a7d0-6002f7a7f192.pdf
 https://documents1.worldbank.org/curated/en/099111024033034518/pdf/P168901-70ed6ce2-aaea-42b2-afab-8484b7b75125.pdf
+https://documents1.worldbank.org/curated/en/099920011222212474/pdf/P15743300f4cc10380b9f6051f8e7ed1147.pdf
 https://documents1.worldbank.org/curated/en/131281601358070522/pdf/Primer-for-Space-Cooling.pdf
 https://documents1.worldbank.org/curated/en/579641590038388922/pdf/Adaptive-Social-Protection-Building-Resilience-to-Shocks.pdf
 https://documents1.worldbank.org/curated/en/600081624863743116/pdf/The-Philippines-Parametric-Catastrophe-Risk-Insurance-Program-Pilot-Lessons-Learned.pdf
@@ -333,6 +338,8 @@ https://heatisland.lbl.gov/index.php/projects/cool-walls
 https://historicengland.org.uk/images-books/publications/adapting-historic-buildings-energy-carbon-efficiency-advice-note-18/case-study-cooling-country-house/
 https://hpsdma.nic.in/WriteReadData/LINKS/re592f2d85-6e6f-4241-a34a-d51def32677d.pdf
 https://icp.adb.org/economies/results/2021ICP_Economy%20results_IND.pdf
+https://icrier.org/pdf/Policy_Brief_20.pdf
+https://icrisat.org/assets/Flyers/Thematic-Flyers/Crop-Improvement.pdf
 https://iea.blob.core.windows.net/assets/3179f7f8-01f6-4dd6-bffa-c9f7b73f1dc9/KeyQuestionsonEnergyandAI.pdf
 https://iieta.org/node/19733
 https://iihs.co.in/publication/evaluating-indoor-thermal-resilience-of-passive-and-low-power-cooling-shelters-for-outdoor-workers-in-india/
@@ -389,6 +396,7 @@ https://mohfw.gov.in/press-info/7538
 https://mse.gov.sg/latest-news/press-release-heat-stress-advisory
 https://msrgy.rajasthan.gov.in/Home/ordersAndCirculars
 https://nabventures.in/
+https://nccd.gov.in/uploads/ET_in_cold_chain_sector_in_India_v8_3bfe3b8148.pdf
 https://ncdc.mohfw.gov.in/
 https://ncdc.mohfw.gov.in/includes/About/CentresAndDivision/CEOH.php
 https://ncdc.mohfw.gov.in/uploads/pdf/6.%20Health%20Impact%20of%20Heat_Heat%20Related%20Illnesses.pdf
@@ -432,6 +440,7 @@ https://orca.cardiff.ac.uk/id/eprint/186594/1/sustainability-18-03876.pdf
 https://orientelectric.com/
 https://oto.detik.com/berita/d-7965233/umr-jakarta-lewat-segini-upah-ojol-yang-narik-6-jam-hari
 https://ozone.unep.org/kigali-amendment-overview
+https://ozone.unep.org/system/files/documents/Pathways-to-Prevent-Dumping-of-Climate-Harming-ACs-in-SEA-Sep-2023.pdf
 https://ozonecell.nic.in/home-page/india-cooling-action-plan/
 https://ozonecell.nic.in/home-page/resource-informations/reports-publications/india-cooling-action-plan/
 https://paxel.co/id/home
@@ -482,6 +491,7 @@ https://pubmed.ncbi.nlm.nih.gov/41541765/
 https://pubmed.ncbi.nlm.nih.gov/42005567/
 https://pubmed.ncbi.nlm.nih.gov/8649494/
 https://rbi.org.in/
+https://rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=23390
 https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10478
 https://reetech.com.vn/
 https://research.dial.uclouvain.be/bitstreams/831fbd10-e3bc-4823-bd97-361b400aacca/download
@@ -506,6 +516,7 @@ https://soe.mof.gov.la/
 https://spc.tn.gov.in/wp-content/uploads/Heat_Mitigation_Strategy.pdf
 https://startnetwork.org/disaster-risk-financing-pakistan
 https://startnetwork.org/funds/start-ready/activations/act-00000167
+https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Transforming%20ASEAN%E2%80%99s%20Room%20Air-Conditioner%20Market%20through%20Green%20Public%20Procurement_NWJsYdaMRRkCOfkeT7F6n00Nt07Gagztc4TQO4UK.pdf
 https://superfan.in/
 https://superkul.id/
 https://support.tomorrow.io/hc/en-us/articles/38449597664532-Wet-Bulb-Globe-Temperature-WBGT-Premium-Layer
@@ -640,6 +651,7 @@ https://www.ceew.in/sites/default/files/ceew-thriving-warming-world-climate-inte
 https://www.cgap.org/research/publication/built-to-adapt-inclusive-financial-institutions-in-changing-climate
 https://www.cgdev.org/blog/uk-aid-cuts-now-deeper-us-after-congress-pushes-back
 https://www.cgiar.org/news-events/news/beyond-irrigation-scaling-grid-connected-solar-power-sustainable-groundwater-use
+https://www.cgiar.org/news-events/news/seeds-of-change-farmer-responses-to-varietal-replacement-and-crop-diversification-in-odisha-india
 https://www.cityofphoenix.org/administration/departments/streets/initiatives/pavement-maintenance/cool-pavement-program.html
 https://www.clearvisionventures.com/
 https://www.cliclavoro.gov.it/tutele-e-sostegno-al-reddito/trattamenti-di-sostegno-al-reddito/cassa-integrazione-guadagni-ordinari
@@ -667,6 +679,7 @@ https://www.cseindia.org/urban-heat-stress-Kolkata.pdf
 https://www.dawlance.com.pk/air-conditioners
 https://www.dbm.gov.ph/index.php/calamity-and-quick-response-funds
 https://www.dbm.gov.ph/wp-content/uploads/e-Fund_Releases/NDRRMF2026/NDRRMF-Status-as-of-February-28-2026.pdf
+https://www.derc.gov.in/sites/default/files/Order%20in%20Petition%20No.%2064_2024%20-%2018.06.2025.pdf
 https://www.dfc.gov/
 https://www.dfc.gov/sites/default/files/media/documents/9000116166.pdf
 https://www.dfc.gov/sites/default/files/media/documents/DFC_AnnualReport_2024_final_508.pdf
@@ -726,6 +739,7 @@ https://www.hse.gov.uk/temperature/thermal/index.htm
 https://www.i2cool.com/
 https://www.iadb.org/en/how-we-can-work-together/public-sector/financing-offerings/contingent-credit-facility-natural-disaster-and-public-health-emergencies
 https://www.ibisa.network/en
+https://www.icar-crida.res.in/assets/img/Technicalblletins/Heat%20wave%202022%20-%20Causes%20Impacts%20and%20way%20forward%20for%20Indian%20Agriculture.pdf
 https://www.icicilombard.com/
 https://www.icicilombard.com/about-us
 https://www.icicilombard.com/docs/default-source/esg/icici-lombard-esg-report-fy2025.pdf
@@ -776,6 +790,8 @@ https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-8/
 https://www.ipcc.ch/report/ar6/wg2/downloads/outreach/IPCC_AR6_WGII_FactSheet_Biodiversity.pdf
 https://www.irena.org/News/pressreleases/2025/Jul/91-Percent-of-New-Renewable-Projects-Now-Cheaper-Than-Fossil-Fuels-Alternatives
 https://www.irena.org/News/pressreleases/2026/Jan/Renewables-Jobs-See-First-Slowdown-Amid-Global-Deployment-Growth
+https://www.irri.org/news-and-events/news/irri-develops-promising-heat-tolerant-rice-hybrids-el-nino-raises-production
+https://www.isaeindia.com/view-pdf/469
 https://www.johnsoncontrols.com/hvac-equipment
 https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf
 https://www.jstage.jst.go.jp/article/jea/22/3/22_JE20110082/_pdf/-char/en

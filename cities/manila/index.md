@@ -123,9 +123,9 @@ Actions that break the vicious cycles tied to this city, grouped by how soon the
 
 **This hot season:** [Keep children in school](https://beattheheat.asia/actions/#keepinschool)
 
-**Over the next few years:** [Green, cool cities](https://beattheheat.asia/actions/#greencity) · [Crop insurance and fair credit](https://beattheheat.asia/actions/#farmcredit)
+**Over the next few years:** [Green, cool cities](https://beattheheat.asia/actions/#greencity) · [Crop insurance and fair credit](https://beattheheat.asia/actions/#farmcredit) · [Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac) (watch for side effects) · [Heat-tolerant seed that farmers can get and want](https://beattheheat.asia/actions/#heatseed) (watch for side effects)
 
-**Over a decade:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign)
+**Over a decade:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign) (watch for side effects)
 
 ## Vicious cycles the evidence ties to Manila
 
@@ -139,7 +139,7 @@ Children pulled out of school earn less as adults, and poorer families pull more
 
 One of the dense, high-rise city cores where air-conditioner waste heat adds to the night. Source: [Salamanca et al., Journal of Geophysical Research, 2014 (summary by Arizona State University)](https://news.asu.edu/content/excess-heat-air-conditioners-causes-higher-nighttime-temperatures)
 
-Air conditioning heats the street, and a hotter city needs even more air conditioning. [Follow it on the map](https://beattheheat.asia/#loop-cooling).
+Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners. [Follow it on the map](https://beattheheat.asia/#loop-cooling).
 
 ### [The farm-debt loop](https://beattheheat.asia/loops/#farmdebt)
 
