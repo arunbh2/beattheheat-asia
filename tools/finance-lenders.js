@@ -10,7 +10,7 @@ const KEY = s => String(s).replace(/\s+/g, " ").trim().split(" ").slice(0, 5).jo
 const FACTS = {
   "Heatwaves in 2025 reduced how": ["Heatwaves in 2025 reduced lender collection efficiency in the June quarter", "due to extreme heat across northern and central India"],
   "About 60% of India’s ₹3.81": ["Approximately 60%", "trillion microfinance portfolio is concentrated in agriculture and allied activities", "accounts for roughly one-third of the total portfolio"],
-  "The borrowers most exposed (microfinance": ["microfinance clients, agricultural households, gold-loan borrowers", "They also happen to be the most financially vulnerable", "given that their incomes depend heavily on physical mobility and outdoor labour"],
+  "The borrowers most exposed (microfinance": ["borrower segments most exposed to heat stress", "agricultural households, gold-loan borrowers and self-employed workers in the informal economy", "They also happen to be the most financially vulnerable", "given that their incomes depend heavily on physical mobility and outdoor labour"],
   "When collections slow, lenders face": ["When collection slows, lenders themselves face a cash crunch", "It forces banks to seek costlier short-term funding", "Branch closures, staff limitations in high-heat zones", "fewer site visits"],
   "The Reserve Bank of India": ["now treats heatwaves as a prudential risk", "compel banks to map and stress-test heat exposure across credit", "compliance remains voluntary for some"],
   "At least one large public-sector": ["now treats heat as one of 13 key climate hazards", "along with sector-wise vulnerability assessment tools"],

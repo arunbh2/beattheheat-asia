@@ -165,7 +165,7 @@ BR.SECTIONS = [
     C("CRISIL Ratings attributes a fall in average monthly collection efficiency to about 96% in the first quarter to a blend of factors that includes elections and an intense heat wave.",
       ["elections and intense heat wave", "collection efficiency dropping to ~96%"], "fin-2024-crisil-mfi-heat"),
     C("The same commentary reports that approximately 60% of India's ₹3.81 trillion microfinance portfolio is in agriculture and allied activities, and that the borrowers most exposed to heat stress include microfinance clients, agricultural households and gold-loan borrowers.",
-      ["Approximately 60%", "₹3.81 trillion microfinance portfolio is concentrated in agriculture and allied activities", "most exposed to heat stress include microfinance clients, agricultural households, gold-loan borrowers"], "fin-2026-mongabay-banks-heat-commentary"),
+      ["Approximately 60%", "₹3.81 trillion microfinance portfolio is concentrated in agriculture and allied activities", "borrower segments most exposed to heat stress", "agricultural households, gold-loan borrowers and self-employed workers in the informal economy"], "fin-2026-mongabay-banks-heat-commentary"),
   ] },
   { id: "prices", h: "Heat, food prices and monetary policy", lede: "Central bank research now traces heat into food prices, the part of inflation that weighs most on poorer households.", list: [
     C("A one-unit increase in temperature deviation adds 2.60 to the momentum of India's vegetable prices, against 0.07 for rainfall, an RBI Bulletin study estimates.",
