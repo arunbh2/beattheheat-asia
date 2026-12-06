@@ -1,0 +1,16 @@
+{
+ "_terms": {
+  "https://news.asu.edu/content/excess-heat-air-conditioners-causes-higher-nighttime-temperatures": {
+   "increased the mean air temperature by more than 1 degree Celsius": true,
+   "additional demands for air conditioning": true
+  },
+  "https://www.isaeindia.com/view-pdf/469": {
+   "lack of on-farm storage infrastructure": true,
+   "2.6 percentage points less likely to sell at or above the MSP": true,
+   "significantly lower household income": true,
+   "warehousing can reduce the compulsion to sell immediately": true
+  }
+ },
+ "https://news.asu.edu/content/excess-heat-air-conditioners-causes-higher-nighttime-temperatures": "OK",
+ "https://www.isaeindia.com/view-pdf/469": "OK"
+}
