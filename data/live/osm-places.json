@@ -9,9 +9,9 @@
   "coverage_note": "Counts what volunteers and local mappers have tagged within 5 km of each city's centre, not what exists: tagging depends on who has mapped a place, so a low count describes the map, not the city. There is no agreed tag for cooling centres, so none are counted, and a tag says nothing about whether a place is open, free, working or reachable. Each city appears on its own page only, never side by side.",
   "status": "ok",
   "stale": false,
-  "fetched_at": "2026-12-06T13:24:22Z",
-  "checked_at": "2026-12-06T13:24:22Z",
-  "record_count": 11
+  "fetched_at": "2026-12-06T13:35:09Z",
+  "checked_at": "2026-12-06T13:35:09Z",
+  "record_count": 21
  },
  "kinds": [
   {
@@ -41,6 +41,38 @@
   }
  ],
  "data": [
+  {
+   "city": "singapore",
+   "name": "Singapore",
+   "country": "Singapore",
+   "lat": 1.35,
+   "lon": 103.82,
+   "radius_km": 5,
+   "map_as_of": "2026-12-06",
+   "counts": {
+    "drinking_water": 33,
+    "toilets": 76,
+    "shelter": 306,
+    "park": 123,
+    "health": 78
+   }
+  },
+  {
+   "city": "bangkok",
+   "name": "Bangkok",
+   "country": "Thailand",
+   "lat": 13.75,
+   "lon": 100.5,
+   "radius_km": 5,
+   "map_as_of": "2026-12-06",
+   "counts": {
+    "drinking_water": 141,
+    "toilets": 210,
+    "shelter": 140,
+    "park": 88,
+    "health": 97
+   }
+  },
   {
    "city": "manila",
    "name": "Manila",
@@ -87,6 +119,38 @@
     "shelter": 72,
     "park": 389,
     "health": 111
+   }
+  },
+  {
+   "city": "dhaka",
+   "name": "Dhaka",
+   "country": "Bangladesh",
+   "lat": 23.81,
+   "lon": 90.41,
+   "radius_km": 5,
+   "map_as_of": "2026-12-06",
+   "counts": {
+    "drinking_water": 454,
+    "toilets": 383,
+    "shelter": 6,
+    "park": 84,
+    "health": 177
+   }
+  },
+  {
+   "city": "kathmandu",
+   "name": "Kathmandu",
+   "country": "Nepal",
+   "lat": 27.72,
+   "lon": 85.32,
+   "radius_km": 5,
+   "map_as_of": "2026-12-06",
+   "counts": {
+    "drinking_water": 91,
+    "toilets": 152,
+    "shelter": 39,
+    "park": 175,
+    "health": 419
    }
   },
   {
@@ -138,6 +202,38 @@
    }
   },
   {
+   "city": "phnompenh",
+   "name": "Phnom Penh",
+   "country": "Cambodia",
+   "lat": 11.56,
+   "lon": 104.92,
+   "radius_km": 5,
+   "map_as_of": "2026-12-06",
+   "counts": {
+    "drinking_water": 6,
+    "toilets": 39,
+    "shelter": 0,
+    "park": 52,
+    "health": 162
+   }
+  },
+  {
+   "city": "kolkata",
+   "name": "Kolkata",
+   "country": "India",
+   "lat": 22.57,
+   "lon": 88.36,
+   "radius_km": 5,
+   "map_as_of": "2026-12-06",
+   "counts": {
+    "drinking_water": 25,
+    "toilets": 39,
+    "shelter": 4,
+    "park": 194,
+    "health": 190
+   }
+  },
+  {
    "city": "chennai",
    "name": "Chennai",
    "country": "India",
@@ -186,6 +282,22 @@
    }
   },
   {
+   "city": "bhubaneswar",
+   "name": "Bhubaneswar",
+   "country": "India",
+   "lat": 20.3,
+   "lon": 85.82,
+   "radius_km": 5,
+   "map_as_of": "2026-12-06",
+   "counts": {
+    "drinking_water": 4,
+    "toilets": 12,
+    "shelter": 0,
+    "park": 106,
+    "health": 121
+   }
+  },
+  {
    "city": "hochiminh",
    "name": "Ho Chi Minh City",
    "country": "Vietnam",
@@ -215,6 +327,54 @@
     "shelter": 9,
     "park": 26,
     "health": 66
+   }
+  },
+  {
+   "city": "surabaya",
+   "name": "Surabaya",
+   "country": "Indonesia",
+   "lat": -7.25,
+   "lon": 112.75,
+   "radius_km": 5,
+   "map_as_of": "2026-12-06",
+   "counts": {
+    "drinking_water": 0,
+    "toilets": 20,
+    "shelter": 1,
+    "park": 129,
+    "health": 182
+   }
+  },
+  {
+   "city": "chiangmai",
+   "name": "Chiang Mai",
+   "country": "Thailand",
+   "lat": 18.79,
+   "lon": 98.98,
+   "radius_km": 5,
+   "map_as_of": "2026-12-06",
+   "counts": {
+    "drinking_water": 74,
+    "toilets": 163,
+    "shelter": 29,
+    "park": 94,
+    "health": 83
+   }
+  },
+  {
+   "city": "akola",
+   "name": "Akola",
+   "country": "India",
+   "lat": 20.7,
+   "lon": 77,
+   "radius_km": 5,
+   "map_as_of": "2026-12-06",
+   "counts": {
+    "drinking_water": 0,
+    "toilets": 1,
+    "shelter": 0,
+    "park": 5,
+    "health": 150
    }
   }
  ]
