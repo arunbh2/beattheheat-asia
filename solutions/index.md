@@ -1,7 +1,7 @@
 ---
 title: "Solutions library"
 url: https://beattheheat.asia/solutions/
-updated: 2026-11-30
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -46,7 +46,7 @@ One provision at a time. Read from each record’s own wording. “Not yet asses
 
 Ways to keep heat out or let it escape with little or no energy: roofs, shade, walls, air flow, trees, water and design.
 
-Solar-reflective roof coatingsPassive coolingDry and humid heatMeasured in a studyReflect more incoming sunlight, reducing absorbed solar heat and heat conducted through the roof.
+Solar-reflective roof coatingsPassive coolingDry and humid heatMeasured in a studyPassive envelopeReflect more incoming sunlight, reducing absorbed solar heat and heat conducted through the roof.
 
 #### How it works
 
@@ -89,6 +89,8 @@ Proposed: building owner or public-facility budget; grants/subsidies where occup
 #### Fairness and risks
 
 Screen who can access the roof and who bears work-at-height risk. Include tenants and women doing home-based work; avoid treating coating as proof a home is safe.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -145,7 +147,7 @@ On the map, it can help break: [The global cooling loop](https://beattheheat.asi
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
-Reflective single-ply roof membranesPassive coolingDry and humid heatMeasured in a studyA light, solar-reflective sheet forms the exposed roof surface and reduces solar absorption; seams and attachment provide the waterproofing system.
+Reflective single-ply roof membranesPassive coolingDry and humid heatMeasured in a studyPassive envelopeA light, solar-reflective sheet forms the exposed roof surface and reduces solar absorption; seams and attachment provide the waterproofing system.
 
 #### How it works
 
@@ -188,6 +190,8 @@ Proposed: building owner or public-facility budget; grants/subsidies where occup
 #### Fairness and risks
 
 Screen affordability, landlord consent, wind/fire compliance and plastic waste. No water-based cooling or operational refrigerant is inherent to the membrane.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -242,7 +246,7 @@ Check roof assembly, occupation schedule, sun exposure, humidity, night temperat
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
-Bulk roof insulation, including beneath metal sheetsPassive coolingDry and humid heatOfficial guidance or dataLow-conductivity material slows conductive heat flow through the roof.
+Bulk roof insulation, including beneath metal sheetsPassive coolingDry and humid heatOfficial guidance or dataPassive envelopeLow-conductivity material slows conductive heat flow through the roof.
 
 #### How it works
 
@@ -283,6 +287,8 @@ Proposed: building owner or public-facility budget; grants/subsidies where occup
 #### Fairness and risks
 
 Screen foam blowing-agent/emissions information, fire behaviour, installation exposure, waste and moisture. Check affordability and permission rather than assuming tenants can modify a roof.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -332,7 +338,7 @@ Check roof assembly, occupation schedule, sun exposure, humidity, night temperat
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
-Secondary or false ceiling with an air gapPassive coolingDry and humid heatMeasured in a studyA secondary ceiling separates occupants from the hot roof and creates an intervening air layer.
+Secondary or false ceiling with an air gapPassive coolingDry and humid heatMeasured in a studyPassive envelopeA secondary ceiling separates occupants from the hot roof and creates an intervening air layer.
 
 #### How it works
 
@@ -374,6 +380,8 @@ Proposed: building owner or public-facility budget; grants/subsidies where occup
 #### Fairness and risks
 
 Screen fire safety and avoid presenting exposed Thermocol as a universal DIY recommendation. Consider renters, home-based workers and accessibility during installation.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -424,7 +432,7 @@ Check roof assembly, occupation schedule, sun exposure, humidity, night temperat
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
-Low-emissivity radiant barrier beneath roof or ceilingPassive coolingDry and humid heatOfficial guidance or dataA low-emissivity facing reduces radiant heat exchange across an adjacent air space.
+Low-emissivity radiant barrier beneath roof or ceilingPassive coolingDry and humid heatOfficial guidance or dataPassive envelopeA low-emissivity facing reduces radiant heat exchange across an adjacent air space.
 
 #### How it works
 
@@ -465,6 +473,8 @@ Proposed: building owner or public-facility budget; grants/subsidies where occup
 #### Fairness and risks
 
 Conductive foil is an electrical hazard if badly installed. Screen access and retrofit affordability; this is not a safe-working-temperature guarantee.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -513,7 +523,7 @@ Check roof assembly, occupation schedule, sun exposure, humidity, night temperat
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
-Ventilated double-skin roofPassive coolingDry and humid heatOfficial guidance or dataAn outer roof intercepts sunlight while an open cavity allows wind/buoyancy to remove some heat before it reaches the inner roof.
+Ventilated double-skin roofPassive coolingDry and humid heatOfficial guidance or dataPassive envelopeAn outer roof intercepts sunlight while an open cavity allows wind/buoyancy to remove some heat before it reaches the inner roof.
 
 #### How it works
 
@@ -554,6 +564,8 @@ Proposed: building owner or public-facility budget; grants/subsidies where occup
 #### Fairness and risks
 
 Check cyclone exposure, pests, birds, fire breaks and access. Do not transfer model-cell temperature changes to occupied housing.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -602,7 +614,7 @@ Check roof assembly, occupation schedule, sun exposure, humidity, night temperat
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
-Independent over-roof shade, including ventilated PV shadePassive coolingDry and humid heatSimulation or testAn elevated canopy intercepts solar radiation before it reaches the original roof.
+Independent over-roof shade, including ventilated PV shadePassive coolingDry and humid heatSimulation or testPassive envelopeAn elevated canopy intercepts solar radiation before it reaches the original roof.
 
 #### How it works
 
@@ -643,6 +655,8 @@ Proposed: building owner or public-facility budget; grants/subsidies where occup
 #### Fairness and risks
 
 Ask who owns roof space and who receives electricity/thermal benefits. Consider maintenance access, waste and possible hot upper surfaces; no zero-impact claim.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -693,7 +707,7 @@ On the map, it can help break: [The displacement loop](https://beattheheat.asia/
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
-Vegetated or green roofPassive coolingDry and humid heatMeasured in a studyPlants shade the roof, while growing substrate changes heat flow and evapotranspiration uses available water.
+Vegetated or green roofPassive coolingDry and humid heatMeasured in a studyPassive envelopePlants shade the roof, while growing substrate changes heat flow and evapotranspiration uses available water.
 
 #### How it works
 
@@ -735,6 +749,8 @@ Proposed: building owner or public-facility budget; grants/subsidies where occup
 #### Fairness and risks
 
 Screen water competition, roof access, mosquito/pest management, safe drainage and who benefits. Roof greening does not justify tenant displacement or rent increases.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -789,7 +805,7 @@ Check roof assembly, occupation schedule, sun exposure, humidity, night temperat
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
-White reflective tiles or china-mosaic roof finishPassive coolingDry and humid heatReported, not evaluatedA reflective tile/mosaic finish reduces solar absorption at the roof surface.
+White reflective tiles or china-mosaic roof finishPassive coolingDry and humid heatReported, not evaluatedPassive envelopeA reflective tile/mosaic finish reduces solar absorption at the roof surface.
 
 #### How it works
 
@@ -832,6 +848,8 @@ Proposed: building owner or public-facility budget; grants/subsidies where occup
 #### Fairness and risks
 
 Screen slip/glare/maintenance issues and whether structural upgrading excludes the poorest roofs; do not disturb asbestos or promise equivalent benefit on every roof.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -883,7 +901,7 @@ Check roof assembly, occupation schedule, sun exposure, humidity, night temperat
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
-Solar-reflective/light-coloured exterior wallsPassive coolingDry and humid heatMeasured in a studyHigher solar reflectance reduces absorbed sunlight and subsequent wall heat storage.
+Solar-reflective/light-coloured exterior wallsPassive coolingDry and humid heatMeasured in a studyPassive envelopeHigher solar reflectance reduces absorbed sunlight and subsequent wall heat storage.
 
 #### How it works
 
@@ -924,6 +942,8 @@ Proposed options: property owner, public housing/education budget, employer or g
 #### Fairness and risks
 
 Assess affordability, tenant rights, gendered use of rooms and controls, disability access, privacy, fire escape and safe installation. No refrigerant is needed for the passive component; embodied impacts and disposal still require assessment. Check glare and reflected solar exposure to neighbours or pedestrians before whitening walls.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -974,7 +994,7 @@ Transfer the mechanism, not the reported effect size: check orientation, glazing
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics)
 
-Fixed window overhangs/chajjas and side finsPassive coolingDry and humid heatMeasured in a studyA projecting shade intercepts sunlight before it reaches the glazing.
+Fixed window overhangs/chajjas and side finsPassive coolingDry and humid heatMeasured in a studyPassive envelopeA projecting shade intercepts sunlight before it reaches the glazing.
 
 #### How it works
 
@@ -1015,6 +1035,8 @@ Proposed options: property owner, public housing/education budget, employer or g
 #### Fairness and risks
 
 Assess affordability, tenant rights, gendered use of rooms and controls, disability access, privacy, fire escape and safe installation. No refrigerant is needed for the passive component; embodied impacts and disposal still require assessment.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -1070,7 +1092,7 @@ Transfer the mechanism, not the reported effect size: check orientation, glazing
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics)
 
-External louvers, including manually adjustable systemsPassive coolingDry and humid heatReported, not evaluatedSlats block incident sun while allowing some light and air through gaps; manual adjustment changes the shading angle.
+External louvers, including manually adjustable systemsPassive coolingDry and humid heatReported, not evaluatedPassive envelopeSlats block incident sun while allowing some light and air through gaps; manual adjustment changes the shading angle.
 
 #### How it works
 
@@ -1113,6 +1135,8 @@ Proposed options: property owner, public housing/education budget, employer or g
 #### Fairness and risks
 
 Assess affordability, tenant rights, gendered use of rooms and controls, disability access, privacy, fire escape and safe installation. No refrigerant is needed for the passive component; embodied impacts and disposal still require assessment.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -1164,7 +1188,7 @@ Transfer the mechanism, not the reported effect size: check orientation, glazing
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics)
 
-External fabric awningsPassive coolingDry and humid heatReported, not evaluatedAn exterior fabric canopy shades openings or adjacent occupied space before sunlight reaches people or glass.
+External fabric awningsPassive coolingDry and humid heatReported, not evaluatedPassive envelopeAn exterior fabric canopy shades openings or adjacent occupied space before sunlight reaches people or glass.
 
 #### How it works
 
@@ -1207,6 +1231,8 @@ Proposed options: property owner, public housing/education budget, employer or g
 #### Fairness and risks
 
 Assess affordability, tenant rights, gendered use of rooms and controls, disability access, privacy, fire escape and safe installation. No refrigerant is needed for the passive component; embodied impacts and disposal still require assessment.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -1261,7 +1287,7 @@ Transfer the mechanism, not the reported effect size: check orientation, glazing
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
 
-External jaali/perforated screensPassive coolingDry and humid heatMeasured in a studyA perforated second skin intercepts solar radiation while its openings mediate daylight, view and air passage.
+External jaali/perforated screensPassive coolingDry and humid heatMeasured in a studyPassive envelopeA perforated second skin intercepts solar radiation while its openings mediate daylight, view and air passage.
 
 #### How it works
 
@@ -1302,6 +1328,8 @@ Proposed options: property owner, public housing/education budget, employer or g
 #### Fairness and risks
 
 Assess affordability, tenant rights, gendered use of rooms and controls, disability access, privacy, fire escape and safe installation. No refrigerant is needed for the passive component; embodied impacts and disposal still require assessment.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -1352,7 +1380,7 @@ Transfer the mechanism, not the reported effect size: check orientation, glazing
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics)
 
-Exterior fabric roller screensPassive coolingDry and humid heatMeasured in a studyFabric outside the window intercepts solar gain before it reaches the glass; rolling it away restores view and light when shade is unnecessary.
+Exterior fabric roller screensPassive coolingDry and humid heatMeasured in a studyPassive envelopeFabric outside the window intercepts solar gain before it reaches the glass; rolling it away restores view and light when shade is unnecessary.
 
 #### How it works
 
@@ -1395,6 +1423,8 @@ Proposed options: property owner, public housing/education budget, employer or g
 #### Fairness and risks
 
 Assess affordability, tenant rights, gendered use of rooms and controls, disability access, privacy, fire escape and safe installation. No refrigerant is needed for the passive component; embodied impacts and disposal still require assessment.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -1450,7 +1480,7 @@ Transfer the mechanism, not the reported effect size: check orientation, glazing
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics)
 
-Operable exterior shuttersPassive coolingDry and humid heatMeasured in a studyClosing an exterior shutter blocks solar gain; an insulating shutter also changes window heat transfer.
+Operable exterior shuttersPassive coolingDry and humid heatMeasured in a studyPassive envelopeClosing an exterior shutter blocks solar gain; an insulating shutter also changes window heat transfer.
 
 #### How it works
 
@@ -1491,6 +1521,8 @@ Proposed options: property owner, public housing/education budget, employer or g
 #### Fairness and risks
 
 Assess affordability, tenant rights, gendered use of rooms and controls, disability access, privacy, fire escape and safe installation. No refrigerant is needed for the passive component; embodied impacts and disposal still require assessment.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -1541,7 +1573,7 @@ Transfer the mechanism, not the reported effect size: check orientation, glazing
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics)
 
-Solar-control retrofit window filmsPassive coolingDry and humid heatMeasured in a studyA film changes how glass transmits, reflects and absorbs sunlight.
+Solar-control retrofit window filmsPassive coolingDry and humid heatMeasured in a studyPassive envelopeA film changes how glass transmits, reflects and absorbs sunlight.
 
 #### How it works
 
@@ -1583,6 +1615,8 @@ Proposed options: property owner, public housing/education budget, employer or g
 #### Fairness and risks
 
 Assess affordability, tenant rights, gendered use of rooms and controls, disability access, privacy, fire escape and safe installation. No refrigerant is needed for the passive component; embodied impacts and disposal still require assessment.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -1634,7 +1668,7 @@ Transfer the mechanism, not the reported effect size: check orientation, glazing
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics)
 
-Solar-control low-e glazing and secondary-glazing retrofitsPassive coolingDry and humid heatMeasured in a studyGlazing selection changes solar transmission and long-wave heat exchange; a secondary pane adds a thermal barrier.
+Solar-control low-e glazing and secondary-glazing retrofitsPassive coolingDry and humid heatMeasured in a studyPassive envelopeGlazing selection changes solar transmission and long-wave heat exchange; a secondary pane adds a thermal barrier.
 
 #### How it works
 
@@ -1675,6 +1709,8 @@ Proposed options: property owner, public housing/education budget, employer or g
 #### Fairness and risks
 
 Assess affordability, tenant rights, gendered use of rooms and controls, disability access, privacy, fire escape and safe installation. No refrigerant is needed for the passive component; embodied impacts and disposal still require assessment.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -1725,7 +1761,7 @@ Transfer the mechanism, not the reported effect size: check orientation, glazing
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics)
 
-Climate-responsive window area and placementPassive coolingDry and humid heatMeasured in a studyWindow area and orientation change solar exposure, while openable area affects ventilation potential.
+Climate-responsive window area and placementPassive coolingDry and humid heatMeasured in a studyPassive envelopeWindow area and orientation change solar exposure, while openable area affects ventilation potential.
 
 #### How it works
 
@@ -1762,6 +1798,8 @@ Proposed options: property owner, public housing/education budget, employer or g
 #### Fairness and risks
 
 Assess affordability, tenant rights, gendered use of rooms and controls, disability access, privacy, fire escape and safe installation. No refrigerant is needed for the passive component; embodied impacts and disposal still require assessment.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -1807,7 +1845,7 @@ Transfer the mechanism, not the reported effect size: check orientation, glazing
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics)
 
-Climbing-plant green facades and trellisesPassive coolingDry and humid heatMeasured in a studyFoliage shades the facade; evapotranspiration and the air layer alter heat and moisture exchange.
+Climbing-plant green facades and trellisesPassive coolingDry and humid heatMeasured in a studyPassive envelopeFoliage shades the facade; evapotranspiration and the air layer alter heat and moisture exchange.
 
 #### How it works
 
@@ -1849,6 +1887,8 @@ Proposed options: property owner, public housing/education budget, employer or g
 #### Fairness and risks
 
 Check water demand, drought mortality, wet-wall detailing, species suitability, pests, safe pruning and public/tenant access. Ask whether improvements could increase rents or displace users; displacement was not measured in the cited facade studies.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -1904,7 +1944,7 @@ Transfer the mechanism, not the reported effect size: check orientation, glazing
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics)
 
-Cross ventilation through connected openingsPassive coolingDry and humid heatMeasured in a studyWind pressure differences move air between openings on different sides; when incoming air is favourable it removes indoor heat and provides air movement.
+Cross ventilation through connected openingsPassive coolingDry and humid heatMeasured in a studyPassive envelopeWind pressure differences move air between openings on different sides; when incoming air is favourable it removes indoor heat and provides air movement.
 
 #### How it works
 
@@ -1945,6 +1985,8 @@ Proposed: building owner or public facility budget, with grant support where nee
 #### Fairness and risks
 
 Check privacy, security and accessible controls; opening a door would ideally not be a condition of protection for women or vulnerable residents. No direct water or refrigerant requirement for manual openings; later fan assistance uses electricity. Displacement and rent effects were not evaluated.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -2002,7 +2044,7 @@ Transfer the airflow principle, not an Australian building budget or a Malaysian
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools)
 
-Stack ventilation with high and low openingsPassive coolingDry and humid heatMeasured in a studyA vertical temperature and density difference can make warm air exit high openings and draw replacement air through lower inlets.
+Stack ventilation with high and low openingsPassive coolingDry and humid heatMeasured in a studyPassive envelopeA vertical temperature and density difference can make warm air exit high openings and draw replacement air through lower inlets.
 
 #### How it works
 
@@ -2043,6 +2085,8 @@ Proposed: building owner or public facility budget, with grant support where nee
 #### Fairness and risks
 
 Check who can reach high controls, insect protection and privacy. A shaft reading is not an occupied-zone cooling guarantee. No deliberate water use or refrigerant, but embodied material and possible later fan use remain. Rent/displacement impacts not studied.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -2098,7 +2142,7 @@ Use a full airflow and fire-safety design; do not transfer a single air-well vel
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools)
 
-Windcatchers / badgirs / barjeelPassive coolingDry and humid heatMeasured in a studyA roof-level tower captures wind pressure and directs air through a building, sometimes combining wind and buoyancy.
+Windcatchers / badgirs / barjeelPassive coolingDry and humid heatMeasured in a studyPassive envelopeA roof-level tower captures wind pressure and directs air through a building, sometimes combining wind and buoyancy.
 
 #### How it works
 
@@ -2139,6 +2183,8 @@ Proposed: building owner or public facility budget, with grant support where nee
 #### Fairness and risks
 
 Check dust/smoke ingress, insects, noise, accessible controls and maintenance access. Gender/privacy and landlord permission need local consultation. No direct water/refrigerant in dry operation; wet variants add water and hygiene obligations.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -2195,7 +2241,7 @@ Hyderabad user findings caution against transferring historical form without mat
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools)
 
-Courtyards and open air wellsPassive coolingDry and humid heatMeasured in a studyAn internal open space can provide shade, access to air and a route for air exchange; its geometry and openings determine whether it ventilates or instead traps heat.
+Courtyards and open air wellsPassive coolingDry and humid heatMeasured in a studyPassive envelopeAn internal open space can provide shade, access to air and a route for air exchange; its geometry and openings determine whether it ventilates or instead traps heat.
 
 #### How it works
 
@@ -2236,6 +2282,8 @@ Proposed: building owner or public facility budget, with grant support where nee
 #### Fairness and risks
 
 Check step-free access, usable shared space, safety and who controls it. Vegetation or water features add maintenance/water costs and would ideally avoid displacing residents. Integrated high-cost institutional landscaping is not an affordability example.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -2290,7 +2338,7 @@ Treat a court as a building-specific design decision, not a universal retrofit o
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools)
 
-Earth–air tunnels / buried-air heat exchangersPassive coolingDry and humid heatMeasured in a studyIncoming air exchanges heat with cooler ground through buried ducts before entering a building.
+Earth–air tunnels / buried-air heat exchangersPassive coolingDry and humid heatMeasured in a studyPassive envelopeIncoming air exchanges heat with cooler ground through buried ducts before entering a building.
 
 #### How it works
 
@@ -2331,6 +2379,8 @@ Proposed: building owner or public facility budget, with grant support where nee
 #### Fairness and risks
 
 Assess mould/condensation, cleanability, flood contamination and electricity affordability. Proposed household access requires land/tenure permission. No refrigerant; dry exchange needs no evaporative water, but wet-soil hybrids may add irrigation demand.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -2380,7 +2430,7 @@ The Biskra air-temperature difference is device inlet/outlet, not an indoor redu
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools)
 
-Night flushing / night-purge ventilationPassive coolingDry and humid heatOfficial guidance or dataWhen outdoor air is cooler than the building, opening suitable flow paths can remove stored heat at night.
+Night flushing / night-purge ventilationPassive coolingDry and humid heatOfficial guidance or dataPassive envelopeWhen outdoor air is cooler than the building, opening suitable flow paths can remove stored heat at night.
 
 #### How it works
 
@@ -2421,6 +2471,8 @@ Proposed: building owner or public facility budget, with grant support where nee
 #### Fairness and risks
 
 Night opening would ideally avoid trading cooling for privacy or safety. Check people who cannot operate controls independently and whether care work increases. No deliberate water/refrigerant for manual purge; powered variants add energy and noise.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -2474,7 +2526,7 @@ On the map, it can help break: [The sleepless-nights loop](https://beattheheat.a
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools)
 
-Shaded thermal mass with a heat-rejection strategyPassive coolingDry heatOfficial guidance or dataDense materials absorb and release heat slowly, reducing or delaying temperature swings.
+Shaded thermal mass with a heat-rejection strategyPassive coolingDry heatOfficial guidance or dataPassive envelopeDense materials absorb and release heat slowly, reducing or delaying temperature swings.
 
 #### How it works
 
@@ -2515,6 +2567,8 @@ Proposed: building owner or public facility budget, with grant support where nee
 #### Fairness and risks
 
 Do not recommend costly heavy reconstruction as a low-cost retrofit. Check night heat burden, displacement during works, accessible space and who bears embodied-carbon/capital costs. No intrinsic refrigerant/water, but coupled systems may use both.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -2571,7 +2625,7 @@ Transfer storage/discharge logic rather than Australian design costs. The Jodhpu
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools)
 
-Raised-floor buildings and open breezewaysPassive coolingDry and humid heatOfficial guidance or dataElevation and a narrow/open layout can reduce wind obstruction and create routes for air to move around and through occupied areas.
+Raised-floor buildings and open breezewaysPassive coolingDry and humid heatOfficial guidance or dataPassive envelopeElevation and a narrow/open layout can reduce wind obstruction and create routes for air to move around and through occupied areas.
 
 #### How it works
 
@@ -2612,6 +2666,8 @@ Proposed: building owner or public facility budget, with grant support where nee
 #### Fairness and risks
 
 Check step-free access, fall risk, disability access, safe underfloor use and rent/displacement during rebuilding. Elevation is not a flood-safe certification. No intrinsic refrigerant or water; supplementary fans/AC remain powered.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -2946,7 +3002,7 @@ Require local wet-bulb/climate testing, measured outlet and occupied-zone condit
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
 
-Compressed-earth block envelope with designed insulation and heat releasePassive coolingDry and humid heatMeasured in a studyEarth walls provide thermal storage and delay heat transfer; layer placement, insulation and ventilation determine whether stored heat is helpful.
+Compressed-earth block envelope with designed insulation and heat releasePassive coolingDry and humid heatMeasured in a studyPassive envelopeEarth walls provide thermal storage and delay heat transfer; layer placement, insulation and ventilation determine whether stored heat is helpful.
 
 #### How it works
 
@@ -2987,6 +3043,8 @@ Proposed, not committed: household or building owner for private installation; e
 #### Fairness and risks
 
 Assess rain/flood erosion, structural approval, transport and binder impacts, indoor space lost to wall thickness and labour safety. Do not market all earth housing as cool or low-cost; confirm women/disabled users can control ventilation safely.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -3036,7 +3094,7 @@ Hot-dry African test-building results cannot be transferred unchanged to hot-hum
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools)
 
-Engineered or plastered bamboo wall assemblyPassive coolingDry and humid heatMeasured in a studyThe complete wall assembly controls heat conduction and thermal delay; bamboo configuration, cavities, plaster and any insulation matter.
+Engineered or plastered bamboo wall assemblyPassive coolingDry and humid heatMeasured in a studyPassive envelopeThe complete wall assembly controls heat conduction and thermal delay; bamboo configuration, cavities, plaster and any insulation matter.
 
 #### How it works
 
@@ -3077,6 +3135,8 @@ Proposed, not committed: household or building owner for private installation; e
 #### Fairness and risks
 
 Check preservative exposure, fire egress, moisture damage and repair labour; do not assign lower cost or carbon without an assembly-specific assessment. Address tenure, disability-accessible layout and owner responsibility.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -3128,7 +3188,7 @@ Use the Indonesian specimen result only to guide assembly testing; winter Chines
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools)
 
-Bio-based phase-change thermal storage in wall panels (emerging)Passive coolingDry and humid heatSimulation or testA phase-change material absorbs heat while melting and releases it while solidifying.
+Bio-based phase-change thermal storage in wall panels (emerging)Passive coolingDry and humid heatSimulation or testPassive envelopeA phase-change material absorbs heat while melting and releases it while solidifying.
 
 #### How it works
 
@@ -3169,6 +3229,8 @@ Proposed, not committed: household or building owner for private installation; e
 #### Fairness and risks
 
 Assess fire performance, leakage, hygiene/pests, replacement cost and evening heat release; it is fairer when poor households do not pay for unproven gains. Disability/gender access and tenure are installation screening questions, not measured study outcomes.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -3217,7 +3279,7 @@ Do not generalise a highland two-day test to humid lowland bedrooms or claim bet
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work)
 
-Spectrally engineered daytime radiative-cooling paint (emerging)Passive coolingDry and humid heatReported, not evaluatedAn engineered coating strongly reflects sunlight while emitting thermal infrared toward the sky.
+Spectrally engineered daytime radiative-cooling paint (emerging)Passive coolingDry and humid heatReported, not evaluatedPassive envelopeAn engineered coating strongly reflects sunlight while emitting thermal infrared toward the sky.
 
 #### How it works
 
@@ -3258,6 +3320,8 @@ Proposed, not committed: household or building owner for private installation; e
 #### Fairness and risks
 
 Check glare, installation exposure, chemical/material lifecycle and disposal; no direct refrigerant/water use in the coating itself. Assess whether landlords pass costs to tenants without access to benefits. Do not treat laboratory scalability as proven affordability.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -3312,7 +3376,7 @@ Require hot-humid tests and inhabited-building measurements before copying dry o
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools)
 
-Passive radiative-cooling film or laminate (emerging)Passive coolingDry and humid heatReported, not evaluatedA solar-reflective, infrared-emitting film reduces solar absorption and radiates heat through the atmospheric window.
+Passive radiative-cooling film or laminate (emerging)Passive coolingDry and humid heatReported, not evaluatedPassive envelopeA solar-reflective, infrared-emitting film reduces solar absorption and radiates heat through the atmospheric window.
 
 #### How it works
 
@@ -3353,6 +3417,8 @@ Proposed, not committed: household or building owner for private installation; e
 #### Fairness and risks
 
 Assess glare, product toxicity/disposal, worker access and tenant cost recovery. Direct coating operation needs no refrigerant, pump or water; manufacturing burdens still require assessment.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -4892,7 +4958,7 @@ Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia
 
 Fans, coolers, air conditioning, cooling at scale, power during heat, and the rules that shape them. Each notes its energy, refrigerant and what happens in a power cut.
 
-Efficient BLDC ceiling fansActive coolingDry and humid heatMeasured in a studyAn efficient motor provides air movement with lower electrical losses than a less efficient design; the fan cools people through heat exchange rather than refrigerating the room.
+Efficient BLDC ceiling fansActive coolingDry and humid heatMeasured in a studyLow-energy activeAn efficient motor provides air movement with lower electrical losses than a less efficient design; the fan cools people through heat exchange rather than refrigerating the room.
 
 #### How it works
 
@@ -4955,6 +5021,8 @@ Possible owner, employer, public-building operator or subsidy programme; no comm
 #### Fairness and risks
 
 Check whether women, older people, people with disabilities and tenants can control airflow and access a cooler space. Do not substitute comfort for physiological protection or use a fan to justify higher workloads. Account for noise, guards and repair access.
+
+**Cooling tier: Low-energy active.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -5019,7 +5087,7 @@ On the map, it can help break: [The cooling trap](https://beattheheat.asia/#loop
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
 
-Efficient DC table/pedestal fans, including solar-home-system operationActive coolingDry and humid heatMeasured in a studyLocal air movement can be directed at occupied positions; efficient motors reduce power demand, while a solar/battery supply changes electricity access rather than the cooling mechanism.
+Efficient DC table/pedestal fans, including solar-home-system operationActive coolingDry and humid heatMeasured in a studyLow-energy activeLocal air movement can be directed at occupied positions; efficient motors reduce power demand, while a solar/battery supply changes electricity access rather than the cooling mechanism.
 
 #### How it works
 
@@ -5081,6 +5149,8 @@ Possible owner, employer, public-building operator or subsidy programme; no comm
 
 Check whether women, older people, people with disabilities and tenants can control airflow and access a cooler space. Do not substitute comfort for physiological protection or use a fan to justify higher workloads. Account for noise, guards and repair access.
 
+**Cooling tier: Low-energy active.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
+
 Can people actually use this?
 
 **Access requirements**: Air reaches the intended user, controls are accessible, and the heat-response plan provides another cooling route when fans are insufficient. More under “What makes it work”.
@@ -5141,7 +5211,7 @@ Hot-climate building and laboratory findings would ideally be matched to climate
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
 
-Coordinated fans and higher-setpoint air conditioningActive coolingDry and humid heatMeasured in a studyFans provide local air movement while AC removes heat and moisture; coordinated operation can reduce compressor demand when users remain adequately protected and comfortable.
+Coordinated fans and higher-setpoint air conditioningActive coolingDry and humid heatMeasured in a studyLow-energy activeFans provide local air movement while AC removes heat and moisture; coordinated operation can reduce compressor demand when users remain adequately protected and comfortable.
 
 #### How it works
 
@@ -5202,6 +5272,8 @@ Possible owner, employer, public-building operator or subsidy programme; no comm
 #### Fairness and risks
 
 Check whether women, older people, people with disabilities and tenants can control airflow and access a cooler space. Do not substitute comfort for physiological protection or use a fan to justify higher workloads. Account for noise, guards and repair access.
+
+**Cooling tier: Low-energy active.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -5265,7 +5337,7 @@ On the map, it can help break: [The cooling trap](https://beattheheat.asia/#loop
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
 
-Powered direct evaporative air coolerActive coolingDry heatMeasured in a studyA fan draws air through wet media; evaporating water removes sensible heat from that air and adds moisture.
+Powered direct evaporative air coolerActive coolingDry heatMeasured in a studyLow-energy activeA fan draws air through wet media; evaporating water removes sensible heat from that air and adds moisture.
 
 #### How it works
 
@@ -5327,6 +5399,8 @@ Proposed: owner/employer/public-facility budget; targeted public support or gran
 
 Screen water competition, tank hygiene, noise and accessibility. Do not assume comfort findings establish safety for heavy work, illness or vulnerable users.
 
+**Cooling tier: Low-energy active.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
+
 Can people actually use this?
 
 **Access requirements**: Adequate relief airflow, reliable safe water, clean pads/tank and climate-appropriate sizing. More under “What makes it work”.
@@ -5377,7 +5451,7 @@ Recheck hourly climate, building load, ventilation, occupancy, water/power suppl
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
-Indirect/dew-point evaporative coolingActive coolingDry heatMeasured in a studyWater evaporates in a separate working-air stream and cools supply air through a heat exchanger, avoiding direct moisture addition to that supply stream.
+Indirect/dew-point evaporative coolingActive coolingDry heatMeasured in a studyLow-energy activeWater evaporates in a separate working-air stream and cools supply air through a heat exchanger, avoiding direct moisture addition to that supply stream.
 
 #### How it works
 
@@ -5439,6 +5513,8 @@ Proposed: owner/employer/public-facility budget; targeted public support or gran
 
 Screen water quality/availability, separation of air streams and maintenance burden. Do not label two-stage indirect/direct output as humidity-free.
 
+**Cooling tier: Low-energy active.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
+
 Can people actually use this?
 
 **Access requirements**: Suitable hourly psychrometrics, maintained exchanger/pads, water supply and separate exhaust paths. More under “What makes it work”.
@@ -5493,7 +5569,7 @@ Recheck hourly climate, building load, ventilation, occupancy, water/power suppl
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
-Efficient variable-speed/inverter room air conditionerActive coolingDry and humid heatReported, not evaluatedA compressor-driven refrigerant circuit moves indoor heat outdoors.
+Efficient variable-speed/inverter room air conditionerActive coolingDry and humid heatReported, not evaluatedHigh-energy activeA compressor-driven refrigerant circuit moves indoor heat outdoors.
 
 #### How it works
 
@@ -5556,6 +5632,8 @@ Proposed: owner/employer/public-facility budget; targeted public support or gran
 #### Fairness and risks
 
 Screen landlord permission, inability to pay operating bills, noise, outdoor heat rejection and unequal access. Cooling capacity in kW is not electric demand.
+
+**Cooling tier: High-energy active.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -6068,7 +6146,7 @@ Recheck hourly climate, building load, ventilation, occupancy, water/power suppl
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
-District cooling networksActive coolingDry and humid heatOfficial guidance or dataA central plant supplies chilled water through insulated pipes to several buildings.
+District cooling networksActive coolingDry and humid heatOfficial guidance or dataHigh-energy activeA central plant supplies chilled water through insulated pipes to several buildings.
 
 #### How it works
 
@@ -6129,6 +6207,8 @@ Proposed: contracted building owners/public institutions pay capital or service 
 #### Fairness and risks
 
 Assess who can connect, who pays, tariff transparency, continuity for essential services, tenant protections, disability-accessible cooled spaces and gendered exposure. Building-level cooling does not automatically protect outdoor workers or neighbouring households. Check cooling-tower water demand and treatment, construction disruption, connection charges, monopoly/service-contract terms and access for unconnected settlements.
+
+**Cooling tier: High-energy active.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -6302,7 +6382,7 @@ Transfer the mechanism, not a published percentage. Reassess climate, occupancy,
 
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Homes](https://beattheheat.asia/practical/#practical-homes) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
-Solar-PV-supported compressor air conditioningActive coolingDry and humid heatReported, not evaluatedPV generates electricity for an AC compressor or chiller.
+Solar-PV-supported compressor air conditioningActive coolingDry and humid heatReported, not evaluatedHigh-energy activePV generates electricity for an AC compressor or chiller.
 
 #### How it works
 
@@ -6363,6 +6443,8 @@ Proposed: contracted building owners/public institutions pay capital or service 
 #### Fairness and risks
 
 Assess who can connect, who pays, tariff transparency, continuity for essential services, tenant protections, disability-accessible cooled spaces and gendered exposure. Building-level cooling does not automatically protect outdoor workers or neighbouring households. Screen roof rights, structure, shading, battery replacement/waste if used, trained propane servicing and fire-safety compliance. Do not treat solar as free cooling for low-income users.
+
+**Cooling tier: High-energy active.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 

@@ -1195,6 +1195,153 @@
     }
    ],
    "review": {"reviewed":"2026-12-05","due":"2027-03-05"}
+  },
+  {
+   "id": "sig-irri-heat-tolerant-hybrid-rice-2026",
+   "group": "year",
+   "kind": "finding",
+   "date": "2026-12",
+   "title": "A heat-tolerant hybrid rice line in IRRI's trials",
+   "summary": "IRRI's heat-tolerant hybrid IR173374H recorded a 60% increase in grain yield per plant compared with Nagina 22, a known heat-tolerant variety, in its trials.",
+   "who": "International Rice Research Institute",
+   "places": ["india","philippines"],
+   "levers": ["anticipatory"],
+   "topics": ["food"],
+   "next": "A finding from trials, not a release: watch for testing in farmers' fields and for seed reaching smallholders.",
+   "sources": [
+    {"id":"src","type":"original","label":"International Rice Research Institute, IRRI Develops Promising Heat-Tolerant Rice Hybrids as El Niño Raises Production Risks","url":"https://www.irri.org/news-and-events/news/irri-develops-promising-heat-tolerant-rice-hybrids-el-nino-raises-production"}
+   ],
+   "where": "India and the Philippines (trials)",
+   "relevance": {"basis":"explicit"},
+   "read": "/understand/food-and-agriculture/#parts",
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"}
+  },
+  {
+   "id": "sig-ace-asean-ac-green-procurement-2026",
+   "group": "year",
+   "kind": "guidance",
+   "date": "2026-07",
+   "title": "Green public procurement for room air conditioners in ASEAN",
+   "summary": "The ASEAN regional roadmap set a target equivalent to 6.09 Wh/Wh CSPF by 2025, and models meeting it are already available, with more than 400 qualifying models in several segments, the ASEAN Centre for Energy finds.",
+   "who": "ASEAN Centre for Energy",
+   "places": ["region"],
+   "levers": ["cleancool"],
+   "topics": ["cooling"],
+   "next": "Guidance, not a rule: watch whether governments write the level into their own purchasing.",
+   "sources": [
+    {"id":"src","type":"original","label":"ASEAN Centre for Energy, Transforming ASEAN's Room Air-Conditioner Market Through Green Public Procurement (Policy Brief No. 9)","url":"https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Transforming%20ASEAN%E2%80%99s%20Room%20Air-Conditioner%20Market%20through%20Green%20Public%20Procurement_NWJsYdaMRRkCOfkeT7F6n00Nt07Gagztc4TQO4UK.pdf"}
+   ],
+   "where": "ASEAN",
+   "relevance": {"basis":"explicit"},
+   "read": "/understand/cooling-trap/#standards",
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"}
+  },
+  {
+   "id": "sig-iied-heat-wages-kidney-2026",
+   "group": "year",
+   "kind": "finding",
+   "date": "2026-07",
+   "title": "Heat, lost wages and kidney symptoms among informal workers in India",
+   "summary": "IIED surveyed 538 informal worker households in three Indian cities; nearly a fifth (18.7%) reported symptoms of acute kidney injury. Extrapolated nationally, heat's cost in lost wages is estimated at US$78 billion, equivalent to 1.99% of India's GDP in 2024, IIED finds.",
+   "who": "International Institute for Environment and Development",
+   "places": ["india"],
+   "levers": ["heatrules","socialprotection"],
+   "topics": ["food"],
+   "next": "A finding, not a commitment: watch whether heat rules and income support reach informal workers.",
+   "sources": [
+    {"id":"src","type":"original","label":"International Institute for Environment and Development, Too Hot to Work, Too Poor to Rest: Extreme Heat Costing Indian Workers Billions in Lost Wages","url":"https://www.iied.org/extreme-heat-costing-indian-workers-billions-lost-wages"}
+   ],
+   "where": "India",
+   "relevance": {"basis":"explicit"},
+   "read": "/understand/food-and-agriculture/#farm",
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"}
+  },
+  {
+   "id": "sig-cetex-india-food-inflation-2026",
+   "group": "year",
+   "kind": "finding",
+   "date": "2026-06",
+   "title": "Heat and food prices in India: effects that last for months",
+   "summary": "Climate-related food price increases in India remain statistically significant for up to nine months, and temperature shocks produce a delayed but persistent rise in core inflation concentrated in urban markets, CETEx at LSE finds.",
+   "who": "CETEx, London School of Economics",
+   "places": ["india"],
+   "levers": ["socialprotection"],
+   "topics": ["food"],
+   "next": "A finding, not a commitment: watch how monetary and food policy read heat shocks.",
+   "sources": [
+    {"id":"src","type":"original","label":"CETEx, London School of Economics, Rain, Shine and Rising Prices: Climate-Related Drivers of Food Inflation in India","url":"https://cetex.org/wp-content/uploads/2026/06/Climate-related-drivers-food-inflation-India.pdf"}
+   ],
+   "where": "India",
+   "relevance": {"basis":"explicit"},
+   "read": "/understand/food-and-agriculture/#prices",
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"}
+  },
+  {
+   "id": "sig-fao-wmo-extreme-heat-agriculture-2026",
+   "group": "year",
+   "kind": "finding",
+   "date": "2026-05",
+   "title": "Extreme heat and agriculture: the FAO-WMO joint report",
+   "summary": "The loss in global agricultural productivity attributable to heat stress since 1961 is estimated at 21 percent, equivalent to the elimination of seven years of productivity gains, FAO and WMO report. Crop losses from combined heatwaves and low rainfall were observed to be nearly triple, at 24.89 percent.",
+   "who": "FAO and World Meteorological Organization",
+   "places": ["global"],
+   "levers": ["anticipatory"],
+   "topics": ["food"],
+   "next": "A finding, not a commitment: watch whether heat plans name farming districts and farm workers.",
+   "sources": [
+    {"id":"src","type":"original","label":"FAO and World Meteorological Organization, Extreme Heat and Agriculture — FAO-WMO Joint Report","url":"https://www.un.org/climatesecuritymechanism/sites/default/files/2026-05/FAO-WMO-Extreme-Heat-Report-2026_en.pdf"}
+   ],
+   "where": "Global",
+   "relevance": {"basis":"explicit"},
+   "read": "/understand/food-and-agriculture/#farm",
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"}
+  },
+  {
+   "id": "sig-haryana-cold-chain-policy-2026",
+   "group": "year",
+   "kind": "commitment",
+   "date": "2026-04",
+   "title": "Haryana's first cold-chain development policy",
+   "summary": "Haryana adopted its first cold-chain development policy, and a proposed USD 320 million risk-sharing facility with SIDBI would support cold chains and packhouses, UNEP's Cool Coalition reports. A net zero packhouse planned with the Mithila dairy union in Bihar is designed to handle 40 MT a day in two 8-hour shifts.",
+   "who": "Government of Haryana",
+   "places": ["india"],
+   "levers": ["cleancool"],
+   "topics": ["food","cooling"],
+   "next": "Effective: the policy's schemes open to applicants, and the risk-sharing facility moves from proposed to committed.",
+   "sources": [
+    {"id":"src","type":"original","label":"UNEP Cool Coalition, Scaling Up Investment in Clean and Efficient Cold-Chain in India (Project Brief)","url":"https://coolcoalition.org/download/file/394b93ab-35d8-4603-a4c8-d7cc461aa870%3Ffilename%3DUNEP-Project%20Brief-29042026%20%282%29.pdf"}
+   ],
+   "where": "Haryana and Bihar, India",
+   "relevance": {"basis":"interpreted","note":"Cold chains keep food and incomes through hot seasons; the policy's own heat wording was not checked."},
+   "read": "/understand/food-and-agriculture/#cold",
+   "deliverables": [
+    {
+     "id": "d-policy",
+     "what": "A cold-chain development policy for Haryana",
+     "type": "plan",
+     "milestones": [
+      {"id":"m-adopted","step":"adopted","date":"2026-04","note":"Adopted, as UNEP's project brief reports","evidence":[{"source":"src","establishes":"UNEP's brief reports that Haryana adopted its first cold-chain development policy.","terms":["State of Haryana adopts its first ever cold-chain development policy"]}]}
+     ],
+     "unknown": ["When its schemes open, and to whom: not found in the sources checked"],
+     "next": "Its schemes open to applicants."
+    },
+    {
+     "id": "d-facility",
+     "what": "A risk-sharing financing facility with SIDBI for cold chains",
+     "type": "funding",
+     "milestones": [
+      {"id":"m-proposed","step":"announced","date":"2026-04","note":"Proposed, at USD 320 million","evidence":[{"source":"src","establishes":"UNEP's brief describes the facility as proposed.","terms":["Proposed risk-sharing financing facility (USD 320 million)"]}]}
+     ],
+     "unknown": ["Money committed or disbursed: not found in the sources checked"],
+     "next": "Funding committed."
+    }
+   ],
+   "review": {"reviewed":"2026-12-06","due":"2027-03-06"},
+   "stage": "adopted",
+   "history": [
+    {"date":"2026-04","stage":"adopted","note":"Adopted, as UNEP's project brief reports"},
+    {"date":"2026-04","stage":"announced","note":"Proposed, at USD 320 million"}
+   ]
   }
  ]
 }

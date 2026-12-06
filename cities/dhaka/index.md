@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Dhaka: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/dhaka/
-updated: 2026-11-30
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -148,6 +148,8 @@ Each record links to its source on Where heat's costs land; where a cost lands i
 
 No record names this city; these are listed for Bangladesh as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=bd) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 
+**Where the food comes from.** Much of a city's food is grown, cooled and carried from beyond its boundary, so heat in farming districts and the markets and vendors between can reach households here through prices and supply. [From seed to plate: heat across the food system](https://beattheheat.asia/understand/food-and-agriculture/) · [From a hot field to a city's prices](https://beattheheat.asia/understand/food-and-agriculture/#prices)
+
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Bangladesh: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=BD)
 
 **Who is already working here.** Organisations whose listed heat work is in Bangladesh, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=BD)
@@ -159,7 +161,7 @@ Developments in Bangladesh tracked on Signals, newest first, with the furthest s
 - [Bangladesh adopts its Health National Adaptation Plan](https://beattheheat.asia/signals/#sig-bangladesh-hnap-2026) Adopted, original checked · latest development 31 March 2026
 - [Bangladesh's first urban heatwave action plan, for Narayanganj](https://beattheheat.asia/signals/#sig-narayanganj-hap) Adopted, original checked · latest development 22 September 2025
 
-[On Signals, with the evidence](https://beattheheat.asia/signals/?place=bangladesh) · [21 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[On Signals, with the evidence](https://beattheheat.asia/signals/?place=bangladesh) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ---
 Human edition: https://beattheheat.asia/cities/dhaka/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

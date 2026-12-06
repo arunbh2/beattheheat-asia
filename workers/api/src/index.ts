@@ -20,7 +20,7 @@ const fail = (status: number, message: string, hint?: string) =>
 
 const mcp = createMcpHandler(() => createServer(), { route: "/mcp", allowedOriginHostnames: "*" });
 
-const ENDPOINTS = ["/v1/meta", "/v1/cities", "/v1/cities/{id}", "/v1/solutions", "/v1/cycles", "/v1/cycles/{id}", "/v1/haps", "/v1/signals", "/v1/basis-risk", "/v1/actions", "/v1/aidmi-corpus", "/v1/finance-sources", "/v1/openapi.json", "/mcp"];
+const ENDPOINTS = ["/v1/meta", "/v1/cities", "/v1/cities/{id}", "/v1/solutions", "/v1/cycles", "/v1/cycles/{id}", "/v1/haps", "/v1/signals", "/v1/basis-risk", "/v1/actions", "/v1/aidmi-corpus", "/v1/system-lens-sources", "/v1/finance-sources", "/v1/openapi.json", "/mcp"];
 
 function route(url: URL): Response {
   const g = (k: string) => url.searchParams.get(k) || undefined;
@@ -46,6 +46,9 @@ function route(url: URL): Response {
       break;
     case "finance-sources":
       if (!id) return send(pg(C.searchFinanceSources({ q: g("q"), page: g("page"), kind: g("kind"), check: g("check"), place: g("place") })), `${C.SITE}/sources/#fund-lenses`, [C.CAVEATS.finance]);
+      break;
+    case "system-lens-sources":
+      if (!id) return send(pg(C.searchLensSources({ q: g("q"), page: g("page"), kind: g("kind"), check: g("check"), place: g("place") })), `${C.SITE}/sources/#system-lenses`, [C.CAVEATS.lenses]);
       break;
     case "actions":
       if (!id) {

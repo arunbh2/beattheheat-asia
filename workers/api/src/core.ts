@@ -18,6 +18,7 @@ export const CAVEATS = {
   haps: "A listing shows that a plan document was found and its link checked. It is not an assessment of the plan or of how it was carried out.",
   actions: "Options to discuss locally, not instructions. Each card's status describes its evidence.",
   aidmi: "AIDMI's Southasiadisasters.net issues, indexed by Common Shade: a practitioner newsletter, not peer-reviewed or graded. Quotes and descriptions are AIDMI's words, credited and not covered by CC BY 4.0; credit AIDMI and link the issue. Quotes carry no figures. Topics and groups are keyword matches, not reviewed by a person.",
+  lenses: "An index of documents read on Common Shade's system lenses (the cooling trap; food, seeds and cold chains), with each document's check: 'checked' means it opened and its own words were found, not that Common Shade endorses it. Not advice on products, crops, prices or investment.",
   finance: "An index of documents read on Common Shade's Fund lenses, with each document's check: 'checked' means it opened and its own words were found, not that Common Shade endorses it. Not financial, regulatory or investment advice.",
   city_live: "Live heat stress (WBGT) is estimated in the reader's browser from Open-Meteo on the city page and is not stored; air quality (PM2.5) is not part of Common Shade's data."
 };
@@ -171,6 +172,19 @@ export function searchFinanceSources(f: { q?: string; page?: string; kind?: stri
   return (data.finance_sources || []).filter((s: any) =>
     (!f.page || s.page.endsWith(`/fund/${norm(f.page)}/`)) && (!f.kind || s.tier === KIND_TIER[norm(f.kind)]) &&
     (!f.check || s.check === norm(f.check)) && (!f.place || norm(s.place) === norm(f.place)) &&
+    matches(f.q, s.title, s.institution, s.place, s.kind))
+    .sort((a: any, b: any) => String(b.date || b.year).localeCompare(String(a.date || a.year)));
+}
+
+export const LENS_PAGES = ["cooling-trap", "food-and-agriculture"];
+// documents read on the two system lenses in Understand: the cooling trap, and food, seeds and cold chains
+export function searchLensSources(f: { q?: string; page?: string; kind?: string; check?: string; place?: string }) {
+  if (f.page && !LENS_PAGES.includes(norm(f.page))) throw new ApiError(400, `page must be one of ${LENS_PAGES.join(", ")}`);
+  if (f.kind && !FINANCE_KINDS.includes(norm(f.kind))) throw new ApiError(400, `kind must be one of ${FINANCE_KINDS.join(", ")}`);
+  if (f.check && !["checked", "not confirmed"].includes(norm(f.check))) throw new ApiError(400, "check must be 'checked' or 'not confirmed'");
+  return (data.lens_sources || []).filter((s: any) =>
+    (!f.page || s.page.endsWith(`/understand/${norm(f.page)}/`)) && (!f.kind || s.tier === KIND_TIER[norm(f.kind)]) &&
+    (!f.check || s.check === norm(f.check)) && (!f.place || norm(s.place).split(/\s*\/\s*/).includes(norm(f.place)) || norm(s.place) === norm(f.place)) &&
     matches(f.q, s.title, s.institution, s.place, s.kind))
     .sort((a: any, b: any) => String(b.date || b.year).localeCompare(String(a.date || a.year)));
 }

@@ -31,6 +31,44 @@
     }
    }
   ],
+  "https://cetex.org/wp-content/uploads/2026/06/Climate-related-drivers-food-inflation-India.pdf": [
+   {
+    "kind": "content",
+    "batch": "2026-12-system-lenses",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "remain statistically significant for up to nine months": true,
+     "persistent rise in core inflation that is concentrated in urban markets": true,
+     "incorporating climate resilience into its Priority Sector Lending framework": true
+    },
+    "passages": {
+     "remain statistically significant for up to nine months": "These increases remain statistically significant for up to nine months.",
+     "persistent rise in core inflation that is concentrated in urban markets": "Temperature shocks produce a delayed but persistent rise in core inflation that is concentrated in urban markets and continues for up to 12 months.",
+     "incorporating climate resilience into its Priority Sector Lending framework": "The RBI could complement such efforts by explicitly incorporating climate resilience into its Priority Sector Lending framework, aiming to direct concessional credit towards adaptation investment."
+    }
+   }
+  ],
+  "https://coolcoalition.org/download/file/394b93ab-35d8-4603-a4c8-d7cc461aa870%3Ffilename%3DUNEP-Project%20Brief-29042026%20%282%29.pdf": [
+   {
+    "kind": "content",
+    "batch": "2026-12-system-lenses",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "State of Haryana adopts its first ever cold-chain development policy": true,
+     "Proposed risk-sharing financing facility (USD 320 million)": true,
+     "Mithila": true,
+     "Designed to handle 40 MT/day in two 8-hour shifts": true
+    },
+    "passages": {
+     "State of Haryana adopts its first ever cold-chain development policy": "…CAP Operationalisation y MoU between UNEP and Department of Horticulture Haryana, to support sustainable cold chain development y State of Haryana adopts its first ever cold-chain development policy y Cold chain guidelines for litchi and mango y Workshops on sustainable packhouses for Farmer Producer Organisations (FPO), servi…",
+     "Proposed risk-sharing financing facility (USD 320 million)": "…of Horticulture (DoH), Bihar in incorporating new business models for packhouse tendering - DBLOT, DBOOT, participatory models y Proposed risk-sharing financing facility (USD 320 million) along with SIDBI for DoH, Haryana’s JICAsupported programme for cold-chain/packhouses y State of Bihar accepts plan for its first…",
+     "Mithila": "…d implementation y Guided DoH, Bihar with models for government-owned packhouses – DBLOT, DBOOT, participatory O&M model y Guided Mithila Vegetable Union in developing a DPR for its integrated packhouse in Darbhanga, Bihar y Reference for cold y Supported mango chain…",
+     "Designed to handle 40 MT/day in two 8-hour shifts": "Designed to handle 40 MT/day in two 8-hour shifts, it accommodates current production and projected growth over the next decade."
+    }
+   }
+  ],
   "https://cop31.tr/news-detail/cop31-launches-antalya-compact-for-energy-efficient-buildings": [
    {
     "kind": "content",
@@ -485,6 +523,24 @@
     "batch": "research/2026-11/go-live",
     "checked": "2026-11-07",
     "status": "OK"
+   }
+  ],
+  "https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Transforming%20ASEAN%E2%80%99s%20Room%20Air-Conditioner%20Market%20through%20Green%20Public%20Procurement_NWJsYdaMRRkCOfkeT7F6n00Nt07Gagztc4TQO4UK.pdf": [
+   {
+    "kind": "content",
+    "batch": "2026-12-system-lenses",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "set a target equivalent to 6.09 Wh/Wh CSPF by 2025": true,
+     "more than 400 qualifying models in several segments": true,
+     "from 193 TWh in 2025 to 304 TWh in 2040": true
+    },
+    "passages": {
+     "set a target equivalent to 6.09 Wh/Wh CSPF by 2025": "…s plan to align RAC MEPS with Recommendations for Updating the ASEAN Regional Policy Roadmap on Energy Efficient Air Conditioners set a target equivalent to 6.09 Wh/Wh CSPF by 2025. [5] The update 6.09 Wh/Wh CSPF by 2030.[6].",
+     "more than 400 qualifying models in several segments": "High-efficiency air conditioners exceeding 6.09 Wh/Wh CSPF, the regional MEPS target, are available across all cooling capacity groups, with more than 400 qualifying models in several segments.",
+     "from 193 TWh in 2025 to 304 TWh in 2040": "The 8th ASEAN Energy Outlook projected the room air conditioner’s electricity demand to grow by around 58% from 193 TWh in 2025 to 304 TWh in 2040. [1] Improving cooling efficiency could not only moderate pressure on power systems but also translate into lower operating costs for end users."
+    }
    }
   ],
   "https://thailand.go.th/issue-focus-detail/bangkok-launches-304-cooling-centers-to-combat-extreme-heat": [
@@ -1128,6 +1184,40 @@
     }
    }
   ],
+  "https://www.iied.org/extreme-heat-costing-indian-workers-billions-lost-wages": [
+   {
+    "kind": "content",
+    "batch": "2026-12-system-lenses",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "surveyed 538 informal worker households in three Indian cities": true,
+     "Nearly a fifth (18.7%) reported such symptoms": true,
+     "US$78 billion in lost wages": true,
+     "equivalent to 1.99% of India": true
+    },
+    "passages": {
+     "surveyed 538 informal worker households in three Indian cities": "Too hot to work, too poor to rest: health and economic impacts of heat stress on informal workers in urban India Publication, 20 July 2026 Key points IIED and partners surveyed 538 informal worker households in three Indian cities: Ajmer, Delhi and Agra.",
+     "Nearly a fifth (18.7%) reported such symptoms": "Nearly a fifth (18.7%) reported such symptoms.",
+     "US$78 billion in lost wages": "The nationwide cost of heat-related kidney problems, combined with employees’ reduced ability to work during heatwaves, is estimated to be US$78 billion in lost wages – equivalent to 1.99% of India’s GDP in 2024.",
+     "equivalent to 1.99% of India": "The nationwide cost of heat-related kidney problems, combined with employees’ reduced ability to work during heatwaves, is estimated to be US$78 billion in lost wages – equivalent to 1.99% of India’s GDP in 2024."
+    }
+   }
+  ],
+  "https://www.irri.org/news-and-events/news/irri-develops-promising-heat-tolerant-rice-hybrids-el-nino-raises-production": [
+   {
+    "kind": "content",
+    "batch": "2026-12-system-lenses",
+    "checked": "2026-12-06",
+    "status": "BLOCKED",
+    "terms": {
+     "IR173374H, recorded a 60% increase in grain yield per plant": true
+    },
+    "passages": {
+     "IR173374H, recorded a 60% increase in grain yield per plant": "One of the hybrids, IR173374H, recorded a 60% increase in grain yield per plant compared with Nagina 22 (N22), a known heat-tolerant rice variety used as a reference in the trials."
+    }
+   }
+  ],
   "https://www.koreajoongangdaily.com/korea/no-relief-even-after-dark-record-tropical-nights-add-to-koreas-heat-crisis/12810767": [
    {
     "kind": "content",
@@ -1341,6 +1431,26 @@
     },
     "passages": {
      "break": "Hyundai Engineering & Construction rewards workers for taking breaks in designated rest areas, while Lotte E&C uses an Internet of Things-based monitoring system at about 80 construction sites to measure perceived temperatures every five minutes and classify heat risks into five levels."
+    }
+   }
+  ],
+  "https://www.un.org/climatesecuritymechanism/sites/default/files/2026-05/FAO-WMO-Extreme-Heat-Report-2026_en.pdf": [
+   {
+    "kind": "content",
+    "batch": "2026-12-system-lenses",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "heat stress since 1961 is estimated at 21 percent": true,
+     "equivalent to the elimination of seven years of global productivity gains": true,
+     "nearly triple at 24.89 percent": true,
+     "(35 times) more likely to die from occupational heat exposure": true
+    },
+    "passages": {
+     "heat stress since 1961 is estimated at 21 percent": "The overall loss in total factor productivity in agriculture (the relative contributions from land, labour and capital) to heat stress since 1961 is estimated at 21 percent, equivalent to the elimination of seven years of global productivity gains (You et al., 2025).",
+     "equivalent to the elimination of seven years of global productivity gains": "The overall loss in total factor productivity in agriculture (the relative contributions from land, labour and capital) to heat stress since 1961 is estimated at 21 percent, equivalent to the elimination of seven years of global productivity gains (You et al., 2025).",
+     "nearly triple at 24.89 percent": "In comparison to the effects from high temperatures alone (extreme degree days), with observed yield losses of 9 percent in affected regions, losses from combined heatwaves and low precipitation were observed to be nearly triple at 24.89 percent (Xiao et al., 2025).",
+     "(35 times) more likely to die from occupational heat exposure": "In terms of mortality, agricultural workers were found to be 3 400 percent (35 times) more likely to die from occupational heat exposure than other workers, according to an analysis in the United States of America (El Khayat et al., 2022; Gubernot et al., 2015)."
     }
    }
   ],

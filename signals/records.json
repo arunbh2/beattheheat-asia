@@ -31,6 +31,20 @@
    "url": "https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026"
   },
   {
+   "id": "sig-irri-heat-tolerant-hybrid-rice-2026",
+   "title": "A heat-tolerant hybrid rice line in IRRI's trials",
+   "kind": "Finding",
+   "who": "International Rice Research Institute",
+   "where": "India and the Philippines (trials)",
+   "places": "india; philippines",
+   "latest_development": "2026-12",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026"
+  },
+  {
    "id": "sig-belem-adaptation-indicators-2025",
    "title": "59 Belém Adaptation Indicators to measure progress on adaptation",
    "kind": "Commitment",
@@ -297,6 +311,48 @@
    "url": "https://beattheheat.asia/signals/#sig-korea-heat-emergency-warning-2026"
   },
   {
+   "id": "sig-ace-asean-ac-green-procurement-2026",
+   "title": "Green public procurement for room air conditioners in ASEAN",
+   "kind": "Guidance",
+   "who": "ASEAN Centre for Energy",
+   "where": "ASEAN",
+   "places": "region",
+   "latest_development": "2026-07",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-ace-asean-ac-green-procurement-2026"
+  },
+  {
+   "id": "sig-iied-heat-wages-kidney-2026",
+   "title": "Heat, lost wages and kidney symptoms among informal workers in India",
+   "kind": "Finding",
+   "who": "International Institute for Environment and Development",
+   "where": "India",
+   "places": "india",
+   "latest_development": "2026-07",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-iied-heat-wages-kidney-2026"
+  },
+  {
+   "id": "sig-cetex-india-food-inflation-2026",
+   "title": "Heat and food prices in India: effects that last for months",
+   "kind": "Finding",
+   "who": "CETEx, London School of Economics",
+   "where": "India",
+   "places": "india",
+   "latest_development": "2026-06",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-cetex-india-food-inflation-2026"
+  },
+  {
    "id": "sig-viet-nam-outdoor-workers-2026",
    "title": "Nearly all outdoor workers surveyed in Viet Nam's two largest cities report heat-related health problems",
    "kind": "Finding",
@@ -311,6 +367,20 @@
    "url": "https://beattheheat.asia/signals/#sig-viet-nam-outdoor-workers-2026"
   },
   {
+   "id": "sig-fao-wmo-extreme-heat-agriculture-2026",
+   "title": "Extreme heat and agriculture: the FAO-WMO joint report",
+   "kind": "Finding",
+   "who": "FAO and World Meteorological Organization",
+   "where": "Global",
+   "places": "global",
+   "latest_development": "2026-05",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-fao-wmo-extreme-heat-agriculture-2026"
+  },
+  {
    "id": "sig-south-asia-pre-monsoon-2026",
    "title": "April's pre-monsoon heatwave was made three times more likely",
    "kind": "Finding",
@@ -323,6 +393,20 @@
    "next_scheduled_step": "",
    "review_due": "2027-05-16",
    "url": "https://beattheheat.asia/signals/#sig-south-asia-pre-monsoon-2026"
+  },
+  {
+   "id": "sig-haryana-cold-chain-policy-2026",
+   "title": "Haryana's first cold-chain development policy",
+   "kind": "Commitment",
+   "who": "Government of Haryana",
+   "where": "Haryana and Bihar, India",
+   "places": "india",
+   "latest_development": "2026-04",
+   "furthest_step_with_evidence": "Adopted",
+   "evidence_for_that_step": "Checked against an original source",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-haryana-cold-chain-policy-2026"
   },
   {
    "id": "sig-bangladesh-hnap-2026",

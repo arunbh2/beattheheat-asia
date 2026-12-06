@@ -9,7 +9,7 @@
   if (!form || !list || !window.URLSearchParams) return;
   var cards = [].slice.call(list.querySelectorAll(".sg-card")), status = form.querySelector(".sg-status");
   var total = +list.getAttribute("data-total") || cards.length, moreUrl = list.getAttribute("data-more") || "", waiting = null, moreLink = document.getElementById("sg-morelink");
-  var KEY = "cs-signals-saved", FIELDS = ["q", "place", "kind", "lever", "pop", "rung", "state", "recent", "due"];
+  var KEY = "cs-signals-saved", FIELDS = ["q", "place", "kind", "lever", "topic", "pop", "rung", "state", "recent", "due"];
   var today = new Date(), iso = function (d) { return d.toISOString().slice(0, 10); };
   var dayKey = function (s) { return String(s || "").padEnd(10, "-"); };
   var shift = function (n) { var d = new Date(today); d.setDate(d.getDate() + n); return iso(d); };
@@ -76,6 +76,7 @@
     if (s.place && !has(c, "data-places", s.place)) return false;
     if (s.kind && c.getAttribute("data-kind") !== s.kind) return false;
     if (s.lever && !has(c, "data-levers", s.lever)) return false;
+    if (s.topic && !has(c, "data-topics", s.topic)) return false;
     if (s.pop && !has(c, "data-pops", s.pop)) return false;
     if (s.rung && !has(c, "data-rungs", s.rung)) return false;
     if (s.state && !has(c, "data-states", s.state)) return false;

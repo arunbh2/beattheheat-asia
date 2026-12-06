@@ -13,33 +13,36 @@ Understand heat
 
 What extreme heat does, where, to whom, and how one harm leads to the next.
 
-[Start withThe mapEvery consequence of heat, how each leads to the next, and where the cycles can break.Open](https://beattheheat.asia/#explore)
+[Start withSystems and consequencesEvery consequence of heat, how each leads to the next, and where the cycles can break.Open](https://beattheheat.asia/#explore)
 
 ## The core pages
 
-- [Breaking the cycles21 vicious cycles, and where they can be cut](https://beattheheat.asia/#loops)
-- [Who heat hits hardestSame heatwave, different barriersOn the path for: Health, Communities](https://beattheheat.asia/who-is-at-risk/)
-- [Institutional lensesHow defence, treasuries, banks and investors see heat, and what each does not yet see](https://beattheheat.asia/understand/#lenses)
-- [CitiesHeat, plans and cycles in 22 citiesOn the path for: Funders, City teams](https://beattheheat.asia/cities/)
+- [Vicious cycles and break points21 vicious cycles, and where they can be cut](https://beattheheat.asia/#loops)
+- [The cooling trap New since the November 2026 editionAir conditioners, refrigerants, grids and passive cooling, and who the market leaves out](https://beattheheat.asia/understand/cooling-trap/)
+- [Food, seeds and cold chains New since the November 2026 editionHow heat moves from seed to farm to market to a household’s budget](https://beattheheat.asia/understand/food-and-agriculture/)
+- [Heat and security New since the November 2026 editionWhat defence and intelligence documents see in heat, and what they miss](https://beattheheat.asia/heat-and-security/)
 
-## Institutional lenses: how power sees extreme heat
+## Institutional and system lenses: how power sees extreme heat
 
-Defence ministries, treasuries, central banks and investors each read heat through their own models. These pages read their documents in their own checked words, then ask what each lens does not yet see about the people who live with heat.
+Defence ministries, treasuries, central banks and investors each read heat through their own models, and cooling markets and food systems carry heat in their own ways. These pages read the documents in their own checked words, then ask what each lens does not yet see about the people who live with heat.
 
-- [Intelligence and defenceWhat defence and intelligence documents see about heat, and what they miss.](https://beattheheat.asia/heat-and-security/)
+- [The cooling trapHow air conditioners, refrigerants, power grids and passive cooling work together, and who the market leaves out.](https://beattheheat.asia/understand/cooling-trap/)
+- [Food, seeds and cold chainsHow heat moves from seed to farm to market to a household's budget, and where that chain has been broken.](https://beattheheat.asia/understand/food-and-agriculture/)
+- [Heat and securityWhat defence and intelligence documents see about heat, and what they miss.](https://beattheheat.asia/heat-and-security/)
 - [Public finance and procurementWhat budgets, finance commissions and audits show about heat, and who they do not yet reach.In Fund](https://beattheheat.asia/fund/public-finance/)
 - [Banks, microfinance and regulatorsHow financial supervision and lenders see heat, and where the last mile is outside the frame.In Fund](https://beattheheat.asia/fund/banks-regulators/)
 - [Private capital and marketsWhat investors price, where capital is moving, and what markets cannot yet see.In Fund](https://beattheheat.asia/fund/private-capital/)
 
-Next: Agriculture, seeds and cold chains. A fifth lens, in preparation.
-
 ## Also in Understand heat
 
+- [Who heat hits hardestSame heatwave, different barriersOn the path for: Health, Communities](https://beattheheat.asia/who-is-at-risk/)
+- [Institutional and system lensesSix lenses: security, cooling, food, budgets, banks and investors, and what each does not yet see](https://beattheheat.asia/understand/#lenses)
 - [Heat, health and the ability to act New since the November 2026 editionWho can use protection, what makes it possible, and who is left out](https://beattheheat.asia/heat-health-and-equity/)
 - [When home is also the workplace New since the November 2026 editionHeat where people earn, cook, care and sleep](https://beattheheat.asia/home-is-also-the-workplace/)
 - [Care that continues through heat New since the November 2026 editionWho takes on care when services close in a heat wave](https://beattheheat.asia/care-through-heat/)
 - [Disability and extreme heat New since the November 2026 editionEight pathways where heat meets barriers, and who can change each](https://beattheheat.asia/heat-and-disability/)
 - [Rest without losing income New since the November 2026 editionWhat makes advice to stop working possible to follow](https://beattheheat.asia/rest-without-losing-income/)
+- [CitiesHeat, plans and cycles in 22 citiesOn the path for: Funders, City teams](https://beattheheat.asia/cities/)
 - [The wet-bulb wall New since the November 2026 editionHow heat and humidity together limit the body’s ability to cool, with six cities’ latest weather](https://beattheheat.asia/wet-bulb-wall/)
 - [Heat futures: 2035–2050 New since the November 2026 editionProjected hot days and nights near six cities, beside who could be protected](https://beattheheat.asia/heat-futures/)
 - [Countries7 national snapshots: plans, rules and moneyOn the path for: National](https://beattheheat.asia/countries/)
@@ -52,7 +55,6 @@ Next: Agriculture, seeds and cold chains. A fifth lens, in preparation.
 - [A day in a heatwaveEight hours, seven places across Asia](https://beattheheat.asia/#day)
 - [The web of heatEvery consequence, system by system, as textOn the path for: Research](https://beattheheat.asia/the-web/)
 - [Vicious cyclesEach cycle, its evidence and what breaks it, as text](https://beattheheat.asia/loops/)
-- [Heat and security New since the November 2026 editionWhat defence and intelligence documents see in heat, and what they miss](https://beattheheat.asia/heat-and-security/)
 - [Heat right nowLive readings for 22 cities](https://beattheheat.asia/#heat-now)
 
 ## Paths through this group

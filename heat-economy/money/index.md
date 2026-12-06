@@ -1,7 +1,7 @@
 ---
 title: "Funding and support for protection from heat"
 url: https://beattheheat.asia/heat-economy/money/
-updated: 2026-12-05
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -1706,7 +1706,7 @@ The kinds of work heat protection needs, and how many records in this curated da
 
 ## Health and equity reach
 
-Within the records tracked by Common Shade: 29 funding programmes and 22 policy commitments on Signals. A record can sit under more than one kind of protection, so the counts do not add up to a total, and no money is summed: the records do not track amounts in a way that can be compared. Being absent here does not mean no funding exists.
+Within the records tracked by Common Shade: 29 funding programmes and 23 policy commitments on Signals. A record can sit under more than one kind of protection, so the counts do not add up to a total, and no money is summed: the records do not track amounts in a way that can be compared. Being absent here does not mean no funding exists.
 
 Records by the kind of protection they name (a record can count more than once)Kind of protection | Funding programmes | Policy commitments |
 Care-service continuity | 1 | 0 |

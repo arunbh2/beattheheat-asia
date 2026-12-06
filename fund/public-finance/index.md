@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > How ministries of finance, finance commissions, cities and audits in South and Southeast Asia budget and buy for extreme heat, line by line in their own checked words, with Common Shade's reading of who public budgets do not yet reach, labelled proposals and every document with its check.
 
-[Understand Institutional lenses](https://beattheheat.asia/understand/#lenses)
+[Understand Institutional and system lenses](https://beattheheat.asia/understand/#lenses)
 
 Fund · Public finance and procurement
 
@@ -64,6 +64,7 @@ Where subsidies meet budget limits, public buyers shape markets through concessi
 - Andhra Pradesh tendered district cooling for its government complex in 2018 as a 32-year public-private concession for 20,000 RT; Tabreed was selected and the concession was signed in 2019. [IKI India & Andhra Pradesh Energy Transition Partners, 2024](https://iki-india.com/public/uploads/resources_attachments/1727691362_Amaravati%20DCS%20Report_web.pdf) · Independent
 - Tabreed committed to design the system for a 50% reduction in electricity demand for cooling. [IKI India & Andhra Pradesh Energy Transition Partners, 2024](https://iki-india.com/public/uploads/resources_attachments/1727691362_Amaravati%20DCS%20Report_web.pdf) · Independent
 - The same document records a 32-year concession, secured in 2023, for 125,000 RT of district cooling at Hyderabad. [IKI India & Andhra Pradesh Energy Transition Partners, 2024](https://iki-india.com/public/uploads/resources_attachments/1727691362_Amaravati%20DCS%20Report_web.pdf) · Independent
+- EESL's E-NIRMAN offers a package of energy-efficient appliances for new PMAY homes, under an agreement for 5 lakh houses in Andhra Pradesh; its super-efficient air conditioner programme records 3,146 air conditioners sold. Bundling efficiency into public housing reaches households that buying one appliance at a time does not. [Energy Efficiency Services Limited (EESL), 2026](https://events.development.asia/system/files/materials/2026/09/05-eesl-corporate-presentation_27082026_0.pdf)
 
 ## Who public budgets reach, and who they do not yet reach
 
@@ -99,7 +100,7 @@ Options the documents point to. None is tested here, and none is a recommendatio
 - Figures stay in their source's frame and currency: an allocation is not spending, a target is not an outcome, a fund's size is not money reaching people, and none is added to another or converted.
 - Places, institutions, funds and companies are not compared or ranked, and no document is a measure of a country's preparedness.
 
-The other lenses on money: [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/) · [Private capital and markets](https://beattheheat.asia/fund/private-capital/) · Read beside this: [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) · [Heat Opportunities](https://beattheheat.asia/opportunities/) · [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/) · [Institutional lenses](https://beattheheat.asia/understand/#lenses)
+The other lenses on money: [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/) · [Private capital and markets](https://beattheheat.asia/fund/private-capital/) · Read beside this: [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) · [Heat Opportunities](https://beattheheat.asia/opportunities/) · [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/) · [Institutional and system lenses](https://beattheheat.asia/understand/#lenses)
 
 ## The documents, checked one by one
 

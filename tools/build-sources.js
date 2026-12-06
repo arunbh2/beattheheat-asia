@@ -114,16 +114,26 @@ FUNDL.forEach((d, order) => {
   where.add(FUNDT.PAGES.find(p => `/${p.slug}/` === d.page).short);
   items.set(k, { url: d.url, label: d.title, kinds: new Set(["fund"]), where, order, meta: [d.institution, d.year, FUNDT.TIER_SHORT[d.tier]].join(" · ") });
 });
+// the documents read on the two system lenses in Understand (tools/build-system-lenses.js), the same way: checked only, one
+// entry per address; a document already listed in another group stays there and gains the lens it is read on
+const SYSL = require("./build-system-lenses.js").documents(ROOT).filter(d => d.status === "checked");
+const SYST = require("./system-lenses-text.js");
+SYSL.forEach((d, order) => {
+  const k = norm(d.url), had = items.get(k), where = had ? had.where : new Set();
+  where.add(SYST.PAGES.find(p => `/${p.slug}/` === d.page).short);
+  items.set(k, had ? Object.assign(had, { where }) : { url: d.url, label: d.title, kinds: new Set(["sys"]), where, order, meta: [d.institution, d.year, SYST.TIER_SHORT[d.tier]].join(" · ") });
+});
 const all = [...items.values()].map(it => ({ ...it, label: it.label || domainOf(it.url), domain: domainOf(it.url),
-  kind: ["aidmi", "lancet", "media", "news", "fund", "ref", "data"].find(k => it.kinds.has(k)) || "org" }));
+  kind: ["aidmi", "lancet", "media", "news", "fund", "sys", "ref", "data"].find(k => it.kinds.has(k)) || "org" }));
 const sortKey = s => s.toLowerCase().replace(/^(the|a|an)\s+/, "").replace(/[^a-z0-9]/g, "");
-all.sort((a, b) => (a.kind === b.kind && (a.kind === "lancet" || a.kind === "news" || a.kind === "media" || a.kind === "aidmi" || a.kind === "fund") ? (a.order ?? 0) - (b.order ?? 0) : sortKey(a.label).localeCompare(sortKey(b.label))));
+all.sort((a, b) => (a.kind === b.kind && (a.kind === "lancet" || a.kind === "news" || a.kind === "media" || a.kind === "aidmi" || a.kind === "fund" || a.kind === "sys") ? (a.order ?? 0) - (b.order ?? 0) : sortKey(a.label).localeCompare(sortKey(b.label))));
 const GROUPS = [
   { id: "news", short: "from Heat in the news", kind: "news", h: "Heat in the news", p: "Every headline and new paper that has appeared on Heat in the news, newest first. The live page shows the latest two weeks of news and four months of research; this list keeps them all. Headlines are the outlets’ own; listing one is not an endorsement of its framing." },
   { id: "media", short: "news articles on heat, 2018–2026", kind: "media", h: "How heat is reported: a bibliography", p: "News articles on extreme heat in South and Southeast Asia, read on How heat is reported: 71 from a curated bibliography (2018 to 2026, newest first), then 32 from a pilot review in ten languages, each opened and checked in October 2026. Several are syndicated columns or wire stories. Headlines are the outlets’ own; listing one is not an endorsement of its framing." },
   { id: "lancet", short: "from the Lancet Countdown 2026", kind: "lancet", h: "The Lancet Countdown 2026 and its references", p: "The 2026 report of the Lancet Countdown on health and climate change, its appendix, and every reference it cites, numbered as in the report. Where a reference has no web address, the link searches for it on Google Scholar." },
   { id: "research", short: "research, reports and guidance", kind: "ref", h: "Research, reports and guidance", p: "Papers, reports, guidance, news and datasets cited as evidence anywhere on the site." },
   { id: "fund-lenses", short: "on public finance, banks and private capital", kind: "fund", h: "Public finance, banks, regulators and private capital", p: "Budgets, finance commission reports, regulators' circulars, development finance records and investors' studies read on the three Fund lenses: Public finance and procurement, Banks, microfinance and regulators, and Private capital and markets. Listed here once each document opened and its own words were found; each lens page lists every document, checked or not, with the full list as open data." },
+  { id: "system-lenses", short: "on cooling markets and the food system", kind: "sys", h: "Cooling markets, refrigerants and the food system", p: "Standards, market studies, energy outlooks, crop and livestock research, cold-chain briefs and food-price studies read on the two system lenses in Understand: The cooling trap, and Food, seeds and cold chains. Listed here once each document opened and its own words were found; a document already listed in another group stays there. Each lens page lists every document, checked or not, with the full list as open data." },
   { id: "aidmi", short: AIDMI.SHORT, kind: "aidmi", h: AIDMI.TITLE, p: `${AIDMI.INTRO} ${AIDMI.LIMITS} ${AIDMI.RIGHTS}` },
   { id: "organisations", short: "organisations", kind: "org", h: "Organisations in the heat network", p: "Organisations working on extreme heat, as listed in The heat network. Listing one does not imply its partnership, affiliation or endorsement." },
   { id: "data", short: "live data services", kind: "data", h: "Live data and tools behind the site", p: "Services the site reads from as you use it." }

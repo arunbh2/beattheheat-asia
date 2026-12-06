@@ -238,6 +238,26 @@
     "history": [{ "date": "2026-12-05", "status": "open", "note": "Opened on the learning agenda" }],
     "q": "Which measures in heat action plans were designed for heat, and do they reach the people most exposed more than measures folded in from other programmes?",
     "have": "A 2026 analysis by NRDC India argues that most plans lean on heat-incidental measures, such as tree planting, water kiosks and shade built for other reasons, rather than measures designed around who bears the heat. No study comparing who each kind reaches was found.",
-    "could": "Sort each measure in a few cities' plans by whether it was designed for heat, then compare who it reached in one hot season.", "scale": "Illustrative: three cities, one hot season" }
+    "could": "Sort each measure in a few cities' plans by whether it was designed for heat, then compare who it reached in one hot season.", "scale": "Illustrative: three cities, one hot season" },
+  { "id": "q-cool-roof-ageing", "loop": "cooling", "status": "open",
+    "history": [{ "date": "2026-12-06", "status": "open", "note": "Opened on the learning agenda" }],
+    "q": "How well do cool roofs keep their reflectance after two or more monsoons in South and Southeast Asia?",
+    "have": "Laboratory ratings and short field trials; studies of how coatings age come mostly from other climates.",
+    "could": "Measure the same roofs' reflectance and indoor temperatures over several monsoon seasons, on tin, asbestos and concrete.", "scale": "Two or three cities, three seasons" },
+  { "id": "q-cool-dealer-margins", "loop": "cooling", "status": "open",
+    "history": [{ "date": "2026-12-06", "status": "open", "note": "Opened on the learning agenda" }],
+    "q": "What do sellers earn on lower-efficiency air conditioners compared with higher-efficiency ones, and how does that shape what buyers are offered?",
+    "have": "Market sales data by efficiency; dealer margins and commissions are not published.",
+    "could": "Survey retail margins and what buyers are shown, by efficiency level, in a few markets.", "scale": "Two countries, one season" },
+  { "id": "q-cool-refrigerant-leaks", "loop": "cooling", "status": "open",
+    "history": [{ "date": "2026-12-06", "status": "open", "note": "Opened on the learning agenda" }],
+    "q": "How much refrigerant escapes from air conditioners during informal servicing?",
+    "have": "Estimates from technician surveys and modelled leak rates, not field measurement.",
+    "could": "Measure refrigerant loss at servicing visits, with technicians, across formal and informal servicing.", "scale": "One country, a sample of servicing visits" },
+  { "id": "q-rice-heat-adoption", "loop": "farmdebt", "status": "open",
+    "history": [{ "date": "2026-12-06", "status": "open", "note": "Opened on the learning agenda" }],
+    "q": "Are smallholders in Southeast Asia growing heat-tolerant rice, and what helps or holds back adoption?",
+    "have": "Breeding trials and variety releases; few records of what smallholders actually plant, or why.",
+    "could": "Follow variety use and the reasons behind it among smallholders over several seasons, beside seed supply and buyers.", "scale": "Two or three countries, three seasons" }
  ]
 }

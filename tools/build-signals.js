@@ -83,6 +83,7 @@ function render(esc, ctx) {
   const lastChecked = s => (s.sources || []).map(x => { const c = SM.sourceCheck(x.url, ctx.CHECKS); return (c.content[0] || c.link[0] || {}).checked; }).filter(Boolean).sort().pop();
   const related = s => {
     const L = [];
+    if (s.read) { const sl = require("./system-lenses-text.js").PAGES.find(x => s.read.startsWith(`/${x.slug}/`)); L.push(`<a href="${e(s.read)}">${e(sl ? sl.short : "Read beside it")}</a>`); }
     for (const p of s.places || []) if (ctx.countries.has(p)) L.push(`<a href="/countries/${e(p)}/">${e(PLACE[p] || p)}</a>`);
     for (const l of s.levers || []) L.push(`<a href="/actions/#${e(l)}">${e(ctx.levers[l] || l)}</a>`);
     if ((s.deliverables || []).some(d => d.type === "funding")) L.push(`<a href="/paying-for-protection/">Paying for protection</a>`);
@@ -97,7 +98,7 @@ function render(esc, ctx) {
     const ds = s.deliverables || [], rungs = new Set(), states = new Set();
     for (const d of ds) for (const c of SM.checklist(d, s, ctx.CHECKS, ctx.today)) if (/confirmed|reported|unverified/.test(c.status)) { rungs.add(c.rung); states.add(c.status); }
     const nextMs = up.find(u => u.kind === "milestone"), checked = lastChecked(s);
-    return `<article class="sg-card sg-card--${s.kind}" id="${e(s.id)}" data-kind="${e(s.kind)}" data-group="${e(s.group)}" data-places="${e((s.places || []).join(" "))}" data-levers="${e((s.levers || []).join(" "))}" data-pops="${e((s.populations || []).join(" "))}" data-latest="${e(latest)}" data-due="${e((s.review || {}).due || "")}" data-up="${e(nextMs ? nextMs.date : "")}" data-rungs="${[...rungs].join(" ")}" data-states="${[...states].join(" ")}">
+    return `<article class="sg-card sg-card--${s.kind}" id="${e(s.id)}" data-kind="${e(s.kind)}" data-group="${e(s.group)}" data-places="${e((s.places || []).join(" "))}" data-levers="${e((s.levers || []).join(" "))}" data-topics="${e((s.topics || []).join(" "))}" data-pops="${e((s.populations || []).join(" "))}" data-latest="${e(latest)}" data-due="${e((s.review || {}).due || "")}" data-up="${e(nextMs ? nextMs.date : "")}" data-rungs="${[...rungs].join(" ")}" data-states="${[...states].join(" ")}">
       <p class="sg-meta"><span class="sg-kind sg-kind--${s.kind}">${e(k.label)}</span>${s.group === "cop31" ? `<a class="sg-tag sg-tag--watch" href="#cop31">COP31 watch</a>` : ""}<span class="sg-meta__d">Latest development ${time(latest)}</span></p>
       <h3 class="sg-h"><a href="#${e(s.id)}">${e(s.title)}</a></h3>
       <p class="sg-who">${e(s.who)} <span aria-hidden="true">·</span> ${e(s.where)}</p>
@@ -159,6 +160,7 @@ module.exports = function signals({ page, write, esc, hero }) {
   const opt = (v, l) => `<option value="${e(v)}">${e(l)}</option>`;
   const placesUsed = [...new Set([...D.signals.flatMap(s => s.places || []), ...Object.keys(require("./signals-harvest.js").PLACES)])].sort((a, b) => a === "region" ? -1 : b === "region" ? 1 : (PLACE[a] || a).localeCompare(PLACE[b] || b)).filter((p, i, a) => a.indexOf(p) === i);
   const leversUsed = [...new Set(D.signals.flatMap(s => s.levers || []))].sort((a, b) => (ctx.levers[a] || a).localeCompare(ctx.levers[b] || b));
+  const topicsUsed = Object.keys(T.TOPICS).filter(t => D.signals.some(s => (s.topics || []).includes(t)));
   const popsUsed = [...new Set(D.signals.flatMap(s => s.populations || []))];
   // where records are: every place the weekly harvest searches, alphabetical (never ranked), with its records here and
   // when the harvest last searched it; a zero describes the records kept here, not the place (tools/signals-harvest.js)
@@ -185,6 +187,7 @@ module.exports = function signals({ page, write, esc, hero }) {
         <label class="sg-f"><span>Place</span><select name="place">${opt("", "Any place")}${placesUsed.map(p => opt(p, PLACE[p] || (require("./signals-context.js").NAME[p] || p).replace(/^the /, ""))).join("")}</select></label>
         <label class="sg-f"><span>Kind</span><select name="kind">${opt("", "Any kind")}${D.kinds.map(k => opt(k.id, k.label)).join("")}</select></label>
         <label class="sg-f"><span>Action it touches</span><select name="lever">${opt("", "Any action")}${leversUsed.map(l => opt(l, ctx.levers[l] || l)).join("")}</select></label>
+        ${topicsUsed.length ? `<label class="sg-f"><span>Topic</span><select name="topic">${opt("", "Any topic")}${topicsUsed.map(t => opt(t, T.TOPICS[t])).join("")}</select></label>` : ""}
         ${popsUsed.length ? `<label class="sg-f"><span>People</span><select name="pop">${opt("", "Anyone")}${popsUsed.map(p => opt(p, ctx.people[p] || p)).join("")}</select></label>` : ""}
         <label class="sg-f"><span>Step with evidence</span><select name="rung">${opt("", "Any step")}${SM.RUNGS.map(r => opt(r, SM.RUNG_LABEL[r])).join("")}</select></label>
         <label class="sg-f"><span>Evidence</span><select name="state">${opt("", "Any")}${["confirmed", "reported", "unverified"].map(s => opt(s, SM.STATE[s].label)).join("")}</select></label>

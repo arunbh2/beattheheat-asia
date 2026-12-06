@@ -44,6 +44,8 @@ const ENDPOINTS = [
   ["/sources/", "every source the site cites, searchable", "HTML"],
   ["/data/static/public-finance-sources.json", "the documents read on Public finance and procurement, each with its kind and check", "JSON"],
   ["/data/static/finance-and-banking-sources.json", "the documents read on Banks, microfinance and regulators and on Private capital and markets, each with its kind and check", "JSON"],
+  ["/data/static/cooling-trap-sources.json", "the documents read on The cooling trap (air-conditioner markets, standards, refrigerants, passive cooling), each with its kind and check", "JSON"],
+  ["/data/static/food-and-agriculture-sources.json", "the documents read on Food, seeds and cold chains, each with its kind and check", "JSON"],
   ["/data/core/LOOPS.json", "the vicious cycles", "JSON"],
   ["/data/core/CONSEQUENCES.json", "the consequences of heat", "JSON"],
   ["/data/core/LINKS.json", "every link between consequences", "JSON"],
@@ -74,13 +76,14 @@ const API_TOOLS = [
   ["get_underwriter_basis_risk", "hottest-day trigger levels and station-versus-grid basis risk by city or country"],
   ["get_practical_actions", "practical actions for a setting, with the problems people name"],
   ["search_aidmi_corpus", "an index of AIDMI's Southasiadisasters.net issues on heat, with short quotes, pages and aidmi.org links; credit AIDMI"],
-  ["search_finance_sources", "the documents read on the three Fund lenses (public finance, banks and regulators, private capital), with each document's kind and check"]
+  ["search_finance_sources", "the documents read on the three Fund lenses (public finance, banks and regulators, private capital), with each document's kind and check"],
+  ["search_system_lens_sources", "the documents read on the two system lenses (the cooling trap; food, seeds and cold chains), with each document's kind and check"]
 ];
 const API_ROUTES = [
   ["/v1/meta", "counts, licence, endpoints and caveats"], ["/v1/cities", "covered cities; /v1/cities/{id} for one profile"],
   ["/v1/solutions", "solutions, filtered by q, setting, evidence, cost and cycle"], ["/v1/cycles", "vicious cycles; /v1/cycles/{id} for one"],
   ["/v1/haps", "India heat action plans, by state and q"], ["/v1/signals", "Signals, by place, kind, status and since"],
-  ["/v1/basis-risk", "trigger levels by country or city"], ["/v1/actions", "practical actions for a setting"], ["/v1/aidmi-corpus", "AIDMI's heat issues, by q, theme, intervention and group"], ["/v1/finance-sources", "documents on public finance, banks and private capital for heat, by q, page, kind and check"], ["/v1/openapi.json", "OpenAPI 3.1 description"]
+  ["/v1/basis-risk", "trigger levels by country or city"], ["/v1/actions", "practical actions for a setting"], ["/v1/aidmi-corpus", "AIDMI's heat issues, by q, theme, intervention and group"], ["/v1/finance-sources", "documents on public finance, banks and private capital for heat, by q, page, kind and check"], ["/v1/system-lens-sources", "documents on cooling markets and the food system under heat, by q, page, kind, check and place"], ["/v1/openapi.json", "OpenAPI 3.1 description"]
 ];
 function api() {
   const a = API_STATUS, live = a.live === true && /^\d{4}-\d{2}-\d{2}$/.test(a.confirmed || "");

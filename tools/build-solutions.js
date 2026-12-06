@@ -15,6 +15,7 @@ const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&am
 const T = x => x == null ? "" : typeof x === "string" ? x : x.text || x.result || x.risk || x.logic || "";
 const ext = (u, l) => live(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l || u)}<span class="visually-hidden"> (opens in a new tab)</span>&nbsp;<span aria-hidden="true">↗</span></a>` : "";
 const EQ = require("./equity-taxonomy.js");
+const SL = require("./system-lenses-text.js");
 const RANK = ["evaluated", "measured", "guidance", "reported", "test", "concept"];
 const tag = s => D.EVIDENCE_STATUS[s] ? `<span class="ev-tag ev-tag--${s}" title="${esc(D.EVIDENCE_STATUS[s].text)}">${esc(D.EVIDENCE_STATUS[s].name)}</span>` : "";
 const inst = id => (D.INSTITUTIONS.find(i => i.id === id) || {}).name || id;
@@ -160,7 +161,7 @@ function card(rec, lib) {
   const usePanel = `<details class="sol-use" id="${esc(rec.id)}-use"><summary>Can people actually use this?</summary><dl class="sol-usedl">${useRows.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>
         <h5>Equity and access, from this record’s own wording</h5><ul class="sol-eq">${eqList}</ul><p class="sol-note">Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.</p></details>`;
   return { id: rec.id, best, html: `<details class="sol" id="${esc(rec.id)}" data-type="${lib.type}" data-eqi="${eqIds("includes")}" data-eqr="${eqIds("requires")}" data-settings="${esc(settings.join(" "))}" data-clim="${esc(cl.join(" "))}" data-best="${best}" data-q="${esc(q)}">
-      <summary><span class="sol-h">${esc(rec.name)}</span><span class="sol-tags"><span class="sol-type sol-type--${lib.type}">${esc(lib.label)}</span>${climLabel(cl) ? `<span class="sol-clim">${esc(climLabel(cl))}</span>` : ""}${tag(best)}</span><span class="sol-sum">${esc(mech.split(/(?<=\.)\s/)[0])}</span></summary>
+      <summary><span class="sol-h">${esc(rec.name)}</span><span class="sol-tags"><span class="sol-type sol-type--${lib.type}">${esc(lib.label)}</span>${climLabel(cl) ? `<span class="sol-clim">${esc(climLabel(cl))}</span>` : ""}${tag(best)}${(t => t ? `<span class="sol-clim" data-tier="${t.id}">${esc(t.label)}</span>` : "")(SL.tierOfSolution(rec))}</span><span class="sol-sum">${esc(mech.split(/(?<=\.)\s/)[0])}</span></summary>
       <div class="sol-body">
         ${field("How it works", para(rec, rec.mechanism))}
         ${field("Dry or humid heat", rec.suits ? `<p><b>${esc(climLabel(cl) || "")}</b>${climLabel(cl) ? ". " : ""}${esc(rec.suits.reason || (typeof rec.suits === "string" ? rec.suits : ""))}</p>` : "")}
@@ -173,6 +174,7 @@ function card(rec, lib) {
         ${field("Who acts", (rec.who_acts || []).length ? `<p>${esc(rec.who_acts.map(inst).join(", "))}. <span class="sol-note">Suggested, not commitments.</span></p>` : "")}
         ${field("Who pays", para(rec, rec.who_pays))}
         ${field("Fairness and risks", para(rec, rec.equity_and_risks))}
+        ${(t => t ? `<p class="sol-go"><b>Cooling tier: ${esc(t.label)}.</b> ${esc(SL.TIER_NOTE)} <a href="/understand/cooling-trap/#tiers">The three tiers of cooling</a></p>` : "")(SL.tierOfSolution(rec))}
         ${usePanel}
         ${field("Where it has been tried", ex ? `<ul class="sol-ul">${ex}</ul>` : "")}
         ${field("Evidence", ev ? `<ul class="sol-ul">${ev}</ul>` : "")}

@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > How asset owners, infrastructure and venture investors, development finance and reinsurers see extreme heat in South and Southeast Asia, line by line in their own checked words, with Common Shade's reading of what markets do not yet see, labelled proposals and every document with its check.
 
-[Understand Institutional lenses](https://beattheheat.asia/understand/#lenses)
+[Understand Institutional and system lenses](https://beattheheat.asia/understand/#lenses)
 
 Fund · Private capital and markets
 
@@ -54,6 +54,13 @@ Reinsurance has begun to reach people facing heat through parametric cover, pair
 - In 2024, 92% of the 50,000 workers enrolled in a women's climate shock insurance initiative with SEWA received insurance payments after extreme heat, Swiss Re reports. [Swiss Re, Climate Resilience for All (CRA) & SEWA, 2024](https://www.swissre.com/our-business/public-sector-solutions/insights/financial-solutions-for-women-workers-india.html) · Multilateral or industry
 - The workers in that initiative earn an average of three dollars a day. [Swiss Re, Climate Resilience for All (CRA) & SEWA, 2024](https://www.swissre.com/our-business/public-sector-solutions/insights/financial-solutions-for-women-workers-india.html) · Multilateral or industry
 
+## Shared cooling and cooling at the farm gate
+
+Planned capacity and proven business models are not the same thing; the documents say where each stands.
+
+- District cooling at GIFT City, Gandhinagar, has a planned capacity of 180,000 TR, which India's district cooling roadmap cites as a proof of concept; planned capacity is not capacity in use. [Bureau of Energy Efficiency (BEE) & GIZ India, 2025](https://beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf)
+- For off-grid farm and rural cooling, the World Bank's energy programme notes that some technologies are still emerging and unproven in many markets, and points to working capital finance for suppliers among the ways to reach small farmers. [World Bank ESMAP, 2024](https://documents1.worldbank.org/curated/en/099053124150533090/pdf/P174321194a3b10131a1ee1c550a837e664.pdf)
+
 ## What these documents do not yet see
 
 Common Shade's reading, not the documents'
@@ -78,7 +85,7 @@ Options the documents point to. None is tested here, and none is a recommendatio
 - Figures stay in their source's frame and currency: an allocation is not spending, a target is not an outcome, a fund's size is not money reaching people, and none is added to another or converted.
 - Places, institutions, funds and companies are not compared or ranked, and no document is a measure of a country's preparedness.
 
-The other lenses on money: [Public finance and procurement](https://beattheheat.asia/fund/public-finance/) · [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/) · Read beside this: [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) · [Heat Opportunities](https://beattheheat.asia/opportunities/) · [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/) · [Institutional lenses](https://beattheheat.asia/understand/#lenses)
+The other lenses on money: [Public finance and procurement](https://beattheheat.asia/fund/public-finance/) · [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/) · Read beside this: [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) · [Heat Opportunities](https://beattheheat.asia/opportunities/) · [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/) · [Institutional and system lenses](https://beattheheat.asia/understand/#lenses)
 
 ## The documents, checked one by one
 

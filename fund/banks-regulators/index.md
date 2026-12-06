@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > How central banks, banks, microfinance institutions and insurance regulators in South and Southeast Asia treat extreme heat, line by line in their own checked words, with instruments already working, Common Shade's reading of what supervision does not yet see, labelled proposals and every document with its check.
 
-[Understand Institutional lenses](https://beattheheat.asia/understand/#lenses)
+[Understand Institutional and system lenses](https://beattheheat.asia/understand/#lenses)
 
 Fund · Banks, microfinance and regulators
 
@@ -53,6 +53,14 @@ In India's microfinance sector, heat appears in the industry's own account of a 
 - The Microfinance Industry Network's 2025 review describes 2024-25 as a year of challenge, citing a combination of heatwave and other pressures, and notes the long and extreme heatwave of the year's first quarter. [Microfinance Institutions Network (MFIN), 2025](https://mfinindia.org/assets/upload_image/publications/Studies/MFIN%20Micro%20Matter%20-%20Macro%20View%202024-25.pdf) · Independent
 - CRISIL Ratings attributes a fall in average monthly collection efficiency to about 96% in the first quarter to a blend of factors that includes elections and an intense heat wave. [CRISIL Ratings, 2024](https://www.crisilratings.com/en/home/newsroom/press-releases/2024/09/for-mfis-asset-quality-hiccups-to-lift-credit-cost-curb-profitability.html) · Independent
 
+## Heat, food prices and monetary policy
+
+Central bank research now traces heat into food prices, the part of inflation that weighs most on poorer households.
+
+- A one-unit increase in temperature deviation adds 2.60 to the momentum of India's vegetable prices, against 0.07 for rainfall, an RBI Bulletin study estimates. [Reserve Bank of India (RBI Bulletin), 2025](https://rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=23390)
+- Climate-related food price increases in India remain statistically significant for up to nine months, and temperature shocks produce a delayed but persistent rise in core inflation concentrated in urban markets, CETEx at LSE finds. [CETEx / London School of Economics (LSE), 2026](https://cetex.org/wp-content/uploads/2026/06/Climate-related-drivers-food-inflation-India.pdf)
+- The same study suggests the RBI could explicitly incorporate climate resilience into its Priority Sector Lending framework, to direct concessional credit towards adaptation. [CETEx / London School of Economics (LSE), 2026](https://cetex.org/wp-content/uploads/2026/06/Climate-related-drivers-food-inflation-India.pdf)
+
 ## Instruments already working
 
 Some instruments that reach people facing heat already exist. Each is described as its own record shows.
@@ -87,7 +95,7 @@ Options the documents point to. None is tested here, and none is a recommendatio
 - Figures stay in their source's frame and currency: an allocation is not spending, a target is not an outcome, a fund's size is not money reaching people, and none is added to another or converted.
 - Places, institutions, funds and companies are not compared or ranked, and no document is a measure of a country's preparedness.
 
-The other lenses on money: [Public finance and procurement](https://beattheheat.asia/fund/public-finance/) · [Private capital and markets](https://beattheheat.asia/fund/private-capital/) · Read beside this: [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) · [Heat Opportunities](https://beattheheat.asia/opportunities/) · [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/) · [Institutional lenses](https://beattheheat.asia/understand/#lenses)
+The other lenses on money: [Public finance and procurement](https://beattheheat.asia/fund/public-finance/) · [Private capital and markets](https://beattheheat.asia/fund/private-capital/) · Read beside this: [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) · [Heat Opportunities](https://beattheheat.asia/opportunities/) · [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/) · [Institutional and system lenses](https://beattheheat.asia/understand/#lenses)
 
 ## The documents, checked one by one
 

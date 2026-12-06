@@ -1,11 +1,11 @@
 ---
 title: "Signals: every record"
 url: https://beattheheat.asia/signals/all/
-updated: 2026-12-05
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
-> All 35 records on Signals, newest first, on one page.
+> All 41 records on Signals, newest first, on one page.
 
 Signals
 
@@ -95,6 +95,24 @@ Common Shade's reading Interpretation
 Interpretation by Common Shade, reviewed 16 November 2026, drawn only from the record above. It does not describe anyone's circumstances and is not an invitation to apply or partner.
 
 Explore on Common Shade[Heat-safe work](https://beattheheat.asia/actions/#heatrules)[Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/)
+
+FindingLatest development December 2026
+
+### [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026)
+
+International Rice Research Institute India and the Philippines (trials)
+
+IRRI's heat-tolerant hybrid IR173374H recorded a 60% increase in grain yield per plant compared with Nagina 22, a known heat-tolerant variety, in its trials.
+
+What to watchA finding from trials, not a release: watch for testing in farmers' fields and for seed reaching smallholders.
+
+Sources and review
+
+- [International Rice Research Institute, IRRI Develops Promising Heat-Tolerant Rice Hybrids as El Niño Raises Production Risks](https://www.irri.org/news-and-events/news/irri-develops-promising-heat-tolerant-rice-hybrids-el-nino-raises-production) Originalno check record in this repository
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked never. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Explore on Common Shade[Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/#parts)[India](https://beattheheat.asia/countries/india/)[Philippines](https://beattheheat.asia/countries/philippines/)[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)
 
 Commitment[COP31 watch](https://beattheheat.asia/signals/#cop31)Latest development 22 November 2026
 
@@ -1145,6 +1163,60 @@ Read by script from this record's own summary and its derived stage. Progress is
 
 Explore on Common Shade[Heat-safe work](https://beattheheat.asia/actions/#heatrules)[Cool nights and support](https://beattheheat.asia/actions/#coolnights)[Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/)
 
+GuidanceLatest development July 2026
+
+### [Green public procurement for room air conditioners in ASEAN](https://beattheheat.asia/signals/#sig-ace-asean-ac-green-procurement-2026)
+
+ASEAN Centre for Energy ASEAN
+
+The ASEAN regional roadmap set a target equivalent to 6.09 Wh/Wh CSPF by 2025, and models meeting it are already available, with more than 400 qualifying models in several segments, the ASEAN Centre for Energy finds.
+
+What to watchGuidance, not a rule: watch whether governments write the level into their own purchasing.
+
+Sources and review
+
+- [ASEAN Centre for Energy, Transforming ASEAN's Room Air-Conditioner Market Through Green Public Procurement (Policy Brief No. 9)](https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Transforming%20ASEAN%E2%80%99s%20Room%20Air-Conditioner%20Market%20through%20Green%20Public%20Procurement_NWJsYdaMRRkCOfkeT7F6n00Nt07Gagztc4TQO4UK.pdf) Originalchecked 6 December 2026
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Explore on Common Shade[The cooling trap](https://beattheheat.asia/understand/cooling-trap/#standards)[Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool)
+
+FindingLatest development July 2026
+
+### [Heat, lost wages and kidney symptoms among informal workers in India](https://beattheheat.asia/signals/#sig-iied-heat-wages-kidney-2026)
+
+International Institute for Environment and Development India
+
+IIED surveyed 538 informal worker households in three Indian cities; nearly a fifth (18.7%) reported symptoms of acute kidney injury. Extrapolated nationally, heat's cost in lost wages is estimated at US$78 billion, equivalent to 1.99% of India's GDP in 2024, IIED finds.
+
+What to watchA finding, not a commitment: watch whether heat rules and income support reach informal workers.
+
+Sources and review
+
+- [International Institute for Environment and Development, Too Hot to Work, Too Poor to Rest: Extreme Heat Costing Indian Workers Billions in Lost Wages](https://www.iied.org/extreme-heat-costing-indian-workers-billions-lost-wages) Originalchecked 6 December 2026
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Explore on Common Shade[Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/#farm)[India](https://beattheheat.asia/countries/india/)[Heat-safe work](https://beattheheat.asia/actions/#heatrules)[Social protection floors](https://beattheheat.asia/actions/#socialprotection)
+
+FindingLatest development June 2026
+
+### [Heat and food prices in India: effects that last for months](https://beattheheat.asia/signals/#sig-cetex-india-food-inflation-2026)
+
+CETEx, London School of Economics India
+
+Climate-related food price increases in India remain statistically significant for up to nine months, and temperature shocks produce a delayed but persistent rise in core inflation concentrated in urban markets, CETEx at LSE finds.
+
+What to watchA finding, not a commitment: watch how monetary and food policy read heat shocks.
+
+Sources and review
+
+- [CETEx, London School of Economics, Rain, Shine and Rising Prices: Climate-Related Drivers of Food Inflation in India](https://cetex.org/wp-content/uploads/2026/06/Climate-related-drivers-food-inflation-India.pdf) Originalchecked 6 December 2026
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Explore on Common Shade[Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/#prices)[India](https://beattheheat.asia/countries/india/)[Social protection floors](https://beattheheat.asia/actions/#socialprotection)
+
 FindingLatest development June 2026
 
 ### [Nearly all outdoor workers surveyed in Viet Nam's two largest cities report heat-related health problems](https://beattheheat.asia/signals/#sig-viet-nam-outdoor-workers-2026)
@@ -1165,6 +1237,24 @@ Explore on Common Shade[Social protection floors](https://beattheheat.asia/actio
 
 FindingLatest development May 2026
 
+### [Extreme heat and agriculture: the FAO-WMO joint report](https://beattheheat.asia/signals/#sig-fao-wmo-extreme-heat-agriculture-2026)
+
+FAO and World Meteorological Organization Global
+
+The loss in global agricultural productivity attributable to heat stress since 1961 is estimated at 21 percent, equivalent to the elimination of seven years of productivity gains, FAO and WMO report. Crop losses from combined heatwaves and low rainfall were observed to be nearly triple, at 24.89 percent.
+
+What to watchA finding, not a commitment: watch whether heat plans name farming districts and farm workers.
+
+Sources and review
+
+- [FAO and World Meteorological Organization, Extreme Heat and Agriculture — FAO-WMO Joint Report](https://www.un.org/climatesecuritymechanism/sites/default/files/2026-05/FAO-WMO-Extreme-Heat-Report-2026_en.pdf) Originalchecked 6 December 2026
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Explore on Common Shade[Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/#farm)[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)
+
+FindingLatest development May 2026
+
 ### [April's pre-monsoon heatwave was made three times more likely](https://beattheheat.asia/signals/#sig-south-asia-pre-monsoon-2026)
 
 World Weather Attribution India and South Asia
@@ -1181,6 +1271,88 @@ Sources and review
 ReviewRecord last reviewed 16 November 2026. Sources last checked 5 December 2026. Next review due 16 May 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Explore on Common Shade[India](https://beattheheat.asia/countries/india/)[Heat action plans](https://beattheheat.asia/actions/#hap)[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)
+
+CommitmentLatest development April 2026
+
+### [Haryana's first cold-chain development policy](https://beattheheat.asia/signals/#sig-haryana-cold-chain-policy-2026)
+
+Government of Haryana Haryana and Bihar, India
+
+Haryana adopted its first cold-chain development policy, and a proposed USD 320 million risk-sharing facility with SIDBI would support cold chains and packhouses, UNEP's Cool Coalition reports. A net zero packhouse planned with the Mithila dairy union in Bihar is designed to handle 40 MT a day in two 8-hour shifts.
+
+Heat link: Common Shade's reading Cold chains keep food and incomes through hot seasons; the policy's own heat wording was not checked.
+
+What is tracked (2 deliverables)
+
+#### A cold-chain development policy for Haryana Plan
+
+- AdoptedAdopted, April 2026: original checked
+
+Announced: no separate evidence recorded. Funded and Delivered: not verified in the sources checked. No evaluation found.
+
+Next step, as the sources describe itIts schemes open to applicants. Commitment made by Government of Haryana.
+
+#### A risk-sharing financing facility with SIDBI for cold chains Funding
+
+- AnnouncedAnnounced, April 2026: original checked
+
+Funded and Delivered: not verified in the sources checked. No evaluation found. Adopted: not tracked for this kind of deliverable.
+
+Next step, as the sources describe itFunding committed. Commitment made by Government of Haryana.
+
+Evidence, history and what is not known
+
+#### A cold-chain development policy for Haryana
+
+- April 2026 **Adopted**. Adopted, as UNEP's project brief reports
+
+- [UNEP Cool Coalition, Scaling Up Investment in Clean and Efficient Cold-Chain in India (Project Brief)](https://coolcoalition.org/download/file/394b93ab-35d8-4603-a4c8-d7cc461aa870%3Ffilename%3DUNEP-Project%20Brief-29042026%20%282%29.pdf) Original
+UNEP's brief reports that Haryana adopted its first cold-chain development policy. original checked: checked 6 December 2026 for “State of Haryana adopts its first ever cold-chain development policy”From the checked page…CAP Operationalisation y MoU between UNEP and Department of Horticulture Haryana, to support sustainable cold chain development y State of Haryana adopts its first ever cold-chain development policy y Cold chain guidelines for litchi and mango y Workshops on sustainable packhouses for Farmer Producer Organisations (FPO), servi…
+
+Not known yet
+
+- When its schemes open, and to whom: not found in the sources checked
+
+What would change this recordIts schemes open to applicants.
+
+#### A risk-sharing financing facility with SIDBI for cold chains
+
+- April 2026 **Announced**. Proposed, at USD 320 million
+
+- [UNEP Cool Coalition, Scaling Up Investment in Clean and Efficient Cold-Chain in India (Project Brief)](https://coolcoalition.org/download/file/394b93ab-35d8-4603-a4c8-d7cc461aa870%3Ffilename%3DUNEP-Project%20Brief-29042026%20%282%29.pdf) Original
+UNEP's brief describes the facility as proposed. original checked: checked 6 December 2026 for “Proposed risk-sharing financing facility (USD 320 million)”From the checked page…of Horticulture (DoH), Bihar in incorporating new business models for packhouse tendering - DBLOT, DBOOT, participatory models y Proposed risk-sharing financing facility (USD 320 million) along with SIDBI for DoH, Haryana’s JICAsupported programme for cold-chain/packhouses y State of Bihar accepts plan for its first…
+
+Not known yet
+
+- Money committed or disbursed: not found in the sources checked
+
+What would change this recordFunding committed.
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: Haryana and Bihar, India
+
+**Type of protection**: Other or unclear
+
+**Equity provisions**: Not assessed
+
+**Who delivers**: Government of Haryana
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Approved or adopted
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/#cold)[India](https://beattheheat.asia/countries/india/)[Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool)[Paying for protection](https://beattheheat.asia/paying-for-protection/)
 
 CommitmentLatest development 31 March 2026
 

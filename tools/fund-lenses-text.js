@@ -91,6 +91,8 @@ PF.SECTIONS = [
       ["deliver 50% electricity demand reduction for cooling"], "pub-2024-iki-amaravati-dcs"),
     C("The same document records a 32-year concession, secured in 2023, for 125,000 RT of district cooling at Hyderabad.",
       ["32-year concession to develop", "125,000 RT"], "pub-2024-iki-amaravati-dcs"),
+    C("EESL's E-NIRMAN offers a package of energy-efficient appliances for new PMAY homes, under an agreement for 5 lakh houses in Andhra Pradesh; its super-efficient air conditioner programme records 3,146 air conditioners sold. Bundling efficiency into public housing reaches households that buying one appliance at a time does not.",
+      ["Modern Appliances for New PMAY Homes", "(5 Lac Houses)", "3,146 nos. ACs sold"], "cool-2026-eesl-corporate-presentation"),
   ] },
   { id: "missed", h: "Who public budgets reach, and who they do not yet reach", lede: "Heat costs fall hardest where public money is thinnest.", list: [
     C("The World Bank's A Livable Future reports that informal workers' earnings fall about 40 percent during a heatwave.",
@@ -161,6 +163,14 @@ BR.SECTIONS = [
     C("CRISIL Ratings attributes a fall in average monthly collection efficiency to about 96% in the first quarter to a blend of factors that includes elections and an intense heat wave.",
       ["elections and intense heat wave", "collection efficiency dropping to ~96%"], "fin-2024-crisil-mfi-heat"),
   ] },
+  { id: "prices", h: "Heat, food prices and monetary policy", lede: "Central bank research now traces heat into food prices, the part of inflation that weighs most on poorer households.", list: [
+    C("A one-unit increase in temperature deviation adds 2.60 to the momentum of India's vegetable prices, against 0.07 for rainfall, an RBI Bulletin study estimates.",
+      ["add 0.07 and 2.60, respectively, to the CPI-Vegetables momentum"], "agri-2025-rbi-vegetable-inflation"),
+    C("Climate-related food price increases in India remain statistically significant for up to nine months, and temperature shocks produce a delayed but persistent rise in core inflation concentrated in urban markets, CETEx at LSE finds.",
+      ["remain statistically significant for up to nine months", "persistent rise in core inflation that is concentrated in urban markets"], "agri-2026-cetex-india-food-inflation"),
+    C("The same study suggests the RBI could explicitly incorporate climate resilience into its Priority Sector Lending framework, to direct concessional credit towards adaptation.",
+      ["incorporating climate resilience into its Priority Sector Lending framework"], "agri-2026-cetex-india-food-inflation"),
+  ] },
   { id: "working", h: "Instruments already working", lede: "Some instruments that reach people facing heat already exist. Each is described as its own record shows.", list: [
     C("SEWA's heat and excessive rainfall cover, assessed by the ILO, covered 21,000 members from April 2025 to April 2026, with weekly heat phases, a premium of ₹633 (US$ 7.44) per member and payouts at a loss ratio of about 71 per cent.",
       ["covered 21,000 members from 25 April 2025 to 24 April 2026", "The premium was ₹633 (US$ 7.44) per member", "corresponding to a loss ratio of about 71 per cent"], "fin-2026-ilo-sewa-resilience"),
@@ -228,6 +238,12 @@ PC.SECTIONS = [
     C("The workers in that initiative earn an average of three dollars a day.",
       ["earning an average of three dollars per day"], "fin-2024-swissre-sewa-payout"),
   ] },
+  { id: "shared-cooling", h: "Shared cooling and cooling at the farm gate", lede: "Planned capacity and proven business models are not the same thing; the documents say where each stands.", list: [
+    C("District cooling at GIFT City, Gandhinagar, has a planned capacity of 180,000 TR, which India's district cooling roadmap cites as a proof of concept; planned capacity is not capacity in use.",
+      ["planned capacity of 180,000 TR"], "cool-2025-bee-dcs-roadmap"),
+    C("For off-grid farm and rural cooling, the World Bank's energy programme notes that some technologies are still emerging and unproven in many markets, and points to working capital finance for suppliers among the ways to reach small farmers.",
+      ["still emerging and unproven in many markets", "working capital finance to suppliers"], "agri-2024-wb-esmap-offgrid-cooling"),
+  ] },
 ];
 PC.READING = [
   ["Capital moves where heat threatens a contract: a building's power bill, a cold store's spoiled stock, a factory's lost output. Losses that fall in homes and informal work, a worker's lost day or a clinic visit, produce no cash flow to finance against.", [["/heat-economy/where-costs-land/", "Where heat's costs land"], ["/heat-economy/businesses/", "Businesses offering protection from heat"]]],
@@ -242,7 +258,7 @@ PC.PROPOSALS = [
 ];
 
 const PAGES = [PF, BR, PC];
-const LINKS = [["/paying-when-heat-strikes/", "Paying when heat strikes"], ["/opportunities/", "Heat Opportunities"], ["/heat-economic-risk/", "Heat as an economic risk, read for action"], ["/understand/#lenses", "Institutional lenses"]];
+const LINKS = [["/paying-when-heat-strikes/", "Paying when heat strikes"], ["/opportunities/", "Heat Opportunities"], ["/heat-economic-risk/", "Heat as an economic risk, read for action"], ["/understand/#lenses", "Institutional and system lenses"]];
 const LIMITS = [
   "This is a reading of published documents, not a survey of what institutions do. Much budgeting, lending and risk work is not public.",
   "This collection is not exhaustive, and it is weighted to documents in English. A line appears only where the document's own words were found.",
@@ -252,15 +268,16 @@ const LIMITS = [
 
 // ---------- the lenses: Understand's bridge to the institutional readings ----------
 const LENSES = {
-  id: "lenses", h: "Institutional lenses: how power sees extreme heat",
-  lede: "Defence ministries, treasuries, central banks and investors each read heat through their own models. These pages read their documents in their own checked words, then ask what each lens does not yet see about the people who live with heat.",
+  id: "lenses", h: "Institutional and system lenses: how power sees extreme heat",
+  lede: "Defence ministries, treasuries, central banks and investors each read heat through their own models, and cooling markets and food systems carry heat in their own ways. These pages read the documents in their own checked words, then ask what each lens does not yet see about the people who live with heat.",
   cards: [
-    { u: "/heat-and-security/", t: "Intelligence and defence", d: "What defence and intelligence documents see about heat, and what they miss." },
+    { u: "/understand/cooling-trap/", t: "The cooling trap", d: "How air conditioners, refrigerants, power grids and passive cooling work together, and who the market leaves out." },
+    { u: "/understand/food-and-agriculture/", t: "Food, seeds and cold chains", d: "How heat moves from seed to farm to market to a household's budget, and where that chain has been broken." },
+    { u: "/heat-and-security/", t: "Heat and security", d: "What defence and intelligence documents see about heat, and what they miss." },
     { u: "/fund/public-finance/", t: "Public finance and procurement", d: "What budgets, finance commissions and audits show about heat, and who they do not yet reach.", tag: "Fund" },
     { u: "/fund/banks-regulators/", t: "Banks, microfinance and regulators", d: "How financial supervision and lenders see heat, and where the last mile is outside the frame.", tag: "Fund" },
     { u: "/fund/private-capital/", t: "Private capital and markets", d: "What investors price, where capital is moving, and what markets cannot yet see.", tag: "Fund" },
   ],
-  next: { t: "Agriculture, seeds and cold chains", d: "A fifth lens, in preparation." },
 };
 
 const ALL = p => [...p.TABLE.rows, ...p.SECTIONS.flatMap(s => s.list)];
@@ -281,7 +298,7 @@ function md(p, site = SITE) {
     "Limits:", ...LIMITS.map(t => `- ${t}`)].join("\n");
 }
 function lensesMd(site = SITE) {
-  return [`## ${LENSES.h}`, `${site}/understand/#lenses`, LENSES.lede, ...LENSES.cards.map(c => `- ${c.t}: ${c.d} ${site}${c.u}`), `- ${LENSES.next.t}: ${LENSES.next.d}`].join("\n");
+  return [`## ${LENSES.h}`, `${site}/understand/#lenses`, LENSES.lede, ...LENSES.cards.map(c => `- ${c.t}: ${c.d} ${site}${c.u}`)].join("\n");
 }
 
 module.exports = { PAGES, PF, BR, PC, ALIAS, id, TIERS, TIER_SHORT, READ, LINKS, LIMITS, LENSES, ALL, EVERY, ok, via, gate, heldBack, termsBySource, tierOf, md, lensesMd, SITE };

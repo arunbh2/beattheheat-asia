@@ -686,6 +686,8 @@ require("./build-heat-reports.js")({ page, write, esc, ROOT });
 require("./build-heat-security.js")({ page, write, esc, ROOT });
 // ---- The Institutional Lenses on money: public finance, banks and regulators, private capital (tools/build-fund-lenses.js) ----
 require("./build-fund-lenses.js")({ page, write, esc, ROOT });
+// ---- The system lenses in Understand: the cooling trap, and the food system (tools/build-system-lenses.js) ----
+require("./build-system-lenses.js")({ page, write, esc, ROOT });
 require("./build-intersections.js")({ page, write, esc, V, D });
 require("./build-visibility.js")({ page, write, esc, hero, V, D });
 require("./build-el-nino.js")({ page, write, esc, hero, V });
@@ -744,7 +746,12 @@ function searchIndex() {
       "fund/banks-regulators": "central banks bank regulator supervisor RBI BNM SBP OJK MAS BOT IRDAI Bangladesh Bank Basel stress test MFI microfinance PSL priority sector lending parametric insurance",
       "fund/private-capital": "private capital investors investment private equity venture capital REIT CaaS cooling as a service district cooling cold chain cat bonds catastrophe bonds reinsurance blended finance guarantees" };
     FL.PAGES.forEach(p => add(`/${p.slug}/`, p.title, p.desc, "Pages", 3.5, KW[p.slug]));
-    add("/understand/#lenses", FL.LENSES.h, FL.LENSES.lede, "Pages", 3, "institutional lenses power defence treasury banks investors fund"); }
+    add("/understand/#lenses", FL.LENSES.h, FL.LENSES.lede, "Pages", 3, "institutional lenses system lenses power defence treasury banks investors fund cooling food"); }
+  // the two system lenses in Understand (tools/system-lenses-text.js)
+  { const SL = require("./system-lenses-text.js"), KW = {
+      "understand/cooling-trap": "cooling trap air conditioner AC BLDC ceiling fans ISEER MEPS CSPF star rating Kigali refrigerants HFC R-290 R-32 cool roof passive cooling district cooling peak demand grid technicians servicing EESL",
+      "understand/food-and-agriculture": "food agriculture farming wheat rice pulses dairy milk poultry aquaculture fish cold chain packhouse post-harvest loss PMFBY RWBCIS crop insurance food inflation food prices sticky seeds heat-tolerant varieties seed replacement El Niño farm workers" };
+    SL.PAGES.forEach(p => add(`/${p.slug}/`, p.title, p.desc, "Pages", 3.5, KW[p.slug])); }
   PATHS.paths.forEach(p => add(`/paths/${p.id}/`, `Path: ${p.label}`, p.card, "Paths by role", 3, "path role"));
   const walk = dir => fs.readdirSync(dir, { withFileTypes: true }).forEach(e => {
     if (e.isDirectory() && !e.name.startsWith(".") && !/^(node_modules|\.git|research|tools|data|media|images|feeds|print|docs)$/.test(e.name)) walk(path.join(dir, e.name));

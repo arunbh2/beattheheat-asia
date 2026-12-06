@@ -51,6 +51,7 @@ const CT = {
   desc: "How air conditioning markets, efficiency standards, refrigerants, power grids and passive cooling interact across South and Southeast Asia, line by line in the documents' own checked words, with three tiers of cooling, Common Shade's reading of who the market leaves out, labelled proposals, open questions and every document with its check.",
 };
 CT.TABLE = { id: "tiers", h: "Three tiers of cooling", lede: "Cooling comes in three tiers: the building itself, low-energy active cooling, and high-energy active cooling. Each row is one document and what it shows about a tier. A tier is a way of sorting, not a ranking.",
+  go: [["/solutions/#passive_cool_roof_coating", "Solar-reflective roof coatings"], ["/solutions/#passive_roof_bulk_insulation", "Roof insulation"], ["/solutions/#active_bldc_ceiling_fan", "Efficient ceiling fans"], ["/solutions/#active_direct_evaporative_cooler", "Evaporative coolers"], ["/solutions/#active_efficient_inverter_room_ac", "Efficient room air conditioners"], ["/solutions/#system_district_cooling", "District cooling"]],
   cols: ["Tier", "What it includes", "What the document shows"], rows: [
   R(["Passive envelope", "Cool roofs, insulation, shade, ventilation"], "Passive measures account for about 10 percent of the market for cooling solutions in developing economies, according to the World Bank and IFC.",
     ["10 percent of the market for cooling solutions"], "cool-2024-wb-ifc-cooler-finance"),
@@ -129,7 +130,8 @@ const FA = {
   lede: "Heat reaches a city's plate long before the city's own heatwave: in a wheat field in March, a dairy shed at night, a fish pond short of oxygen, a packhouse that was never built. Read in their own checked words, agricultural research, central bank studies, market records and field evaluations show how heat moves from seed to farm to market to a household's budget, and where that chain has been broken.",
   desc: "How extreme heat moves through South and Southeast Asia's food system, from seeds, crops, livestock and fish ponds to cold chains, farm debt, food prices and city households, line by line in the documents' own checked words, with Common Shade's reading, labelled proposals, open questions and every document with its check.",
 };
-FA.TABLE = { id: "parts", h: "Seven parts of the food system", lede: "Each row is one document and what it shows about one part of the food system. Parts are listed from field to market; none is compared with another.",
+FA.TABLE = { id: "parts", h: "The food system, from field to market", lede: "Each row is one document and what it shows about one part of the food system. Parts are listed from field to market; none is compared with another.",
+  go: [["/solutions/#passive_livestock_shade_structures", "Shade shelters for livestock"], ["/solutions/#passive_mobile_farmworker_shade", "Shaded rest for farm workers"], ["/solutions/#passive_crop_shade_nets", "Shade nets for crops"], ["/solutions/#passive_organic_soil_mulch", "Mulch for cooler root zones"], ["/solutions/#passive_crop_agroforestry", "Shade-tree agroforestry"], ["/living-knowledge/", "Local practices for heat"]],
   cols: ["Part", "Where heat bites", "What the document shows"], rows: [
   R(["Wheat", "Heat at grain filling, in spring"], "Mid-March 2022 heat cut India's wheat yields by 10-15 percent, the US Department of Agriculture reported, and on 13 May 2022 the Indian government announced a ban on wheat exports.",
     ["Yields are 10-15 percent down", "announced a ban on wheat exports"], "agri-2022-usda-fas-india-wheat"),
@@ -179,7 +181,8 @@ FA.SECTIONS = [
     C("ICRISAT's heat-tolerant, high-yielding chickpea ICCV 92944 has been released in India, Myanmar and Bangladesh, among others.",
       ["ICCV 92944 was released in India"], "agri-2025-icrisat-dryland-crops"),
   ] },
-  { id: "cold", h: "Cold chains at the farm gate", lede: "Cooling near the farm decides whether a harvest is sold or spoiled, and who can afford it.", list: [
+  { id: "cold", h: "Cold chains at the farm gate", lede: "Cooling near the farm decides whether a harvest is sold or spoiled, and who can afford it.",
+    go: [["/solutions/#active_solar_community_cold_room", "Shared solar cold rooms"], ["/solutions/#passive_brick_evaporative_chamber", "Zero-energy brick chambers"], ["/solutions/#passive_clay_pot_produce", "Clay pot coolers"]], list: [
     C("Off-grid solar refrigerators larger than 400 litres cost about US$1,240–3,800, and some off-grid cold-chain technologies are still emerging and unproven in many markets, the World Bank's energy programme notes.",
       ["1,240–3,800", "still emerging and unproven in many markets"], "agri-2024-wb-esmap-offgrid-cooling"),
     C("Haryana adopted its first cold-chain development policy, and a proposed USD 320 million risk-sharing facility with SIDBI would support cold chains and packhouses, UNEP's Cool Coalition reports.",
@@ -237,17 +240,18 @@ const LOOP_READ = {
   farmdebt: [["/understand/food-and-agriculture/", "From seed to plate: heat across the food system"]],
   squeeze: [["/understand/food-and-agriculture/#prices", "From a hot field to a city's prices"]],
 };
-// the three cooling tiers, as the solutions library labels a cooling solution: an editorial sorting by the record's own words
+// the three cooling tiers, as the solutions library labels a cooling solution: an editorial sorting by the record's family
+// (building envelope, ventilation and materials; fans and evaporative coolers; compressor and network cooling)
 const TIER_LABELS = [
-  ["passive", "Passive envelope", /\b(cool roof|roof coating|reflective|insulat|shad(e|ing)|ventilat|green roof|false ceiling|modroof|white paint|passive)/i],
-  ["low", "Low-energy active", /\b(ceiling fan|bldc|evaporative|cooler\b|fan\b|fans\b|mist)/i],
-  ["high", "High-energy active", /\b(air[- ]condition|district cooling|chiller|heat pump)/i],
+  ["passive", "Passive envelope", r => /^(building_envelope_roofs|Building envelope|ventilation_and_thermal_storage|materials)/.test(r.family || "")],
+  ["low", "Low-energy active", r => /^(Fans and fan-assisted cooling|evaporative_air_cooling)$/.test(r.family || "")],
+  ["high", "High-energy active", r => r.family === "vapour_compression_cooling" || /^(system_district_cooling|active_pv_powered_ac)$/.test(r.id || "")],
 ];
-const tierOfSolution = text => { const t = TIER_LABELS.find(([, , re]) => re.test(text)); return t ? { id: t[0], label: t[1] } : null; };
+const tierOfSolution = rec => { const t = TIER_LABELS.find(([, , f]) => f(rec || {})); return t ? { id: t[0], label: t[1] } : null; };
 const TIER_NOTE = "Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on.";
 // a foodshed line on city pages: the city's food comes from beyond its boundary
 const FOODSHED = {
-  cities: ["delhi", "dhaka", "bangkok", "singapore", "ho-chi-minh-city"],
+  cities: ["bangkok", "delhi", "dhaka", "singapore"],
   text: "Much of a city's food is grown, cooled and carried from beyond its boundary, so heat in farming districts and the markets and vendors between can reach households here through prices and supply.",
   link: ["/understand/food-and-agriculture/", "From seed to plate: heat across the food system"],
 };

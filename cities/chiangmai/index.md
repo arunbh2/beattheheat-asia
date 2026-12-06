@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Chiang Mai: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/chiangmai/
-updated: 2026-12-05
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -184,7 +184,7 @@ Developments in Thailand tracked on Signals, newest first, with the furthest ste
 - [Bangkok's heat plan opens 304 cooling centres](https://beattheheat.asia/signals/#sig-bangkok-heat-plan-2026) Delivered, original checked · latest development 2026
 - [GFDRR moves into the World Bank's infrastructure work and scales up support on extreme heat](https://beattheheat.asia/signals/#sig-gfdrr-annual-report-2025) Finding · latest development 2026
 
-[On Signals, with the evidence](https://beattheheat.asia/signals/?place=thailand) · [21 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[On Signals, with the evidence](https://beattheheat.asia/signals/?place=thailand) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ---
 Human edition: https://beattheheat.asia/cities/chiangmai/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

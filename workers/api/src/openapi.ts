@@ -54,6 +54,12 @@ export function openapi(base: string = C.API) {
         q("kind", "Kind of document", { type: "string", enum: C.FINANCE_KINDS }),
         q("check", "checked or not confirmed", { type: "string", enum: ["checked", "not confirmed"] }),
         q("place", "Place code as in the lists, for example IN, BD, PH"), ...PAGE], "A page of documents, each with its link and check"),
+      "/v1/system-lens-sources": op("searchSystemLensSources", "Documents read on the system lenses: the cooling trap, and food, seeds and cold chains", [
+        q("q", "Words to match in the title, institution or place"),
+        q("page", "The lens page", { type: "string", enum: C.LENS_PAGES }),
+        q("kind", "Kind of document", { type: "string", enum: C.FINANCE_KINDS }),
+        q("check", "checked or not confirmed", { type: "string", enum: ["checked", "not confirmed"] }),
+        q("place", "Place code as in the lists, for example IN, BD, ASEAN"), ...PAGE], "A page of documents, each with its link and check"),
       "/v1/openapi.json": { get: { operationId: "openapi", summary: "This document", responses: { "200": { description: "OpenAPI 3.1 document", content: { "application/json": { schema: { type: "object" } } } } } } }
     },
     components: {
