@@ -19,8 +19,19 @@ What extreme heat does, where, to whom, and how one harm leads to the next.
 
 - [Breaking the cycles21 vicious cycles, and where they can be cut](https://beattheheat.asia/#loops)
 - [Who heat hits hardestSame heatwave, different barriersOn the path for: Health, Communities](https://beattheheat.asia/who-is-at-risk/)
+- [Institutional lensesHow defence, treasuries, banks and investors see heat, and what each does not yet see](https://beattheheat.asia/understand/#lenses)
 - [CitiesHeat, plans and cycles in 22 citiesOn the path for: Funders, City teams](https://beattheheat.asia/cities/)
-- [Countries7 national snapshots: plans, rules and moneyOn the path for: National](https://beattheheat.asia/countries/)
+
+## Institutional lenses: how power sees extreme heat
+
+Defence ministries, treasuries, central banks and investors each read heat through their own models. These pages read their documents in their own checked words, then ask what each lens does not yet see about the people who live with heat.
+
+- [Intelligence and defenceWhat defence and intelligence documents see about heat, and what they miss.](https://beattheheat.asia/heat-and-security/)
+- [Public finance and procurementWhat budgets, finance commissions and audits show about heat, and who they do not yet reach.In Fund](https://beattheheat.asia/fund/public-finance/)
+- [Banks, microfinance and regulatorsHow financial supervision and lenders see heat, and where the last mile is outside the frame.In Fund](https://beattheheat.asia/fund/banks-regulators/)
+- [Private capital and marketsWhat investors price, where capital is moving, and what markets cannot yet see.In Fund](https://beattheheat.asia/fund/private-capital/)
+
+Next: Agriculture, seeds and cold chains. A fifth lens, in preparation.
 
 ## Also in Understand heat
 
@@ -31,6 +42,7 @@ What extreme heat does, where, to whom, and how one harm leads to the next.
 - [Rest without losing income New since the November 2026 editionWhat makes advice to stop working possible to follow](https://beattheheat.asia/rest-without-losing-income/)
 - [The wet-bulb wall New since the November 2026 editionHow heat and humidity together limit the body’s ability to cool, with six cities’ latest weather](https://beattheheat.asia/wet-bulb-wall/)
 - [Heat futures: 2035–2050 New since the November 2026 editionProjected hot days and nights near six cities, beside who could be protected](https://beattheheat.asia/heat-futures/)
+- [Countries7 national snapshots: plans, rules and moneyOn the path for: National](https://beattheheat.asia/countries/)
 - [Atlas of Asia’s heatHeatwaves since 1998 and the plans that followed, on a map](https://beattheheat.asia/atlas/)
 - [Heatwaves that shaped Asia10 heatwaves, 1998 to 2026, and what changed after](https://beattheheat.asia/heatwaves/)
 - [El Niño and heat in Asia New since the November 2026 editionHow a Pacific pattern can shift heat and rain across Asia, and how to read the outlook](https://beattheheat.asia/el-nino/)

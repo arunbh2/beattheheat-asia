@@ -123,6 +123,18 @@ describe("address", () => {
   });
 });
 
+describe("REST /v1/finance-sources", () => {
+  it("lists the Fund lens documents, filters by page, kind and check, and refuses unknown values", async () => {
+    const { r, j } = await body("/v1/finance-sources?limit=100"); envelope(r, j);
+    expect(j.total).toBeGreaterThan(50); expect(j._meta.url).toBe("https://beattheheat.asia/sources/#fund-lenses");
+    for (const s of j.results) { expect(s.url).toMatch(/^https?:\/\//); expect(["checked", "not confirmed"]).toContain(s.check); expect(s.page).toMatch(/^https:\/\/beattheheat\.asia\/fund\//); expect(s.takeaway).toBeUndefined(); }
+    const pf = await body("/v1/finance-sources?page=public-finance&limit=100"); for (const s of pf.j.results) expect(s.page).toMatch(/\/fund\/public-finance\/$/);
+    const off = await body("/v1/finance-sources?kind=official&limit=100"); for (const s of off.j.results) expect(s.tier).toBe(1);
+    const q = await body("/v1/finance-sources?q=Finance%20Commission"); expect(q.j.total).toBeGreaterThan(0);
+    const bad = await body("/v1/finance-sources?page=moon"); envelope(bad.r, bad.j, 400); expect(bad.j.error.message).toMatch(/page must be one of/);
+  });
+});
+
 describe("REST /v1/aidmi-corpus", () => {
   it("searches, filters, credits AIDMI and links aidmi.org", async () => {
     const { r, j } = await body("/v1/aidmi-corpus?q=parametric%20insurance"); envelope(r, j);
@@ -151,10 +163,10 @@ describe("MCP /mcp", () => {
     const m = await rpc("initialize", { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "test", version: "1" } });
     expect(m.result.serverInfo.name).toBe("common-shade"); expect(m.result.capabilities.tools).toBeTruthy();
   });
-  it("tools/list: eight read-only tools with strict schemas", async () => {
+  it("tools/list: nine read-only tools with strict schemas", async () => {
     const m = await rpc("tools/list");
     const names = m.result.tools.map((t: any) => t.name).sort();
-    expect(names).toEqual(["get_city_heat_profile", "get_practical_actions", "get_signals", "get_underwriter_basis_risk", "get_vicious_cycles", "search_aidmi_corpus", "search_indian_haps", "search_solutions"]);
+    expect(names).toEqual(["get_city_heat_profile", "get_practical_actions", "get_signals", "get_underwriter_basis_risk", "get_vicious_cycles", "search_aidmi_corpus", "search_finance_sources", "search_indian_haps", "search_solutions"]);
     for (const t of m.result.tools) { expect(t.annotations.readOnlyHint).toBe(true); expect(t.inputSchema.additionalProperties).toBe(false); }
   });
   it("tools/call: every tool answers with _meta and citation URLs", async () => {
@@ -168,6 +180,12 @@ describe("MCP /mcp", () => {
     const sig = parsed(await call("get_signals", { place: "Singapore", limit: 3 })); expect(sig._meta.caveats.join(" ")).toMatch(/not verified/);
     const br = parsed(await call("get_underwriter_basis_risk", { city_or_country: "Bangladesh" })); expect(br.method.disclaimer).toMatch(/quote/);
     const act = parsed(await call("get_practical_actions", { setting: "schools" })); expect(act.id).toBe("schools");
+  });
+  it("search_finance_sources: the Fund lens documents with their check, filtered by page", async () => {
+    const p = parsed(await call("search_finance_sources", { page: "banks-regulators", max_results: 25 }));
+    expect(p.total).toBeGreaterThan(10); expect(p._meta.caveats.join(" ")).toMatch(/not financial/i);
+    for (const s of p.results) expect(s.page).toMatch(/\/fund\/banks-regulators\/$/);
+    const bad = await rpc("tools/call", { name: "search_finance_sources", arguments: { kind: "rumour" } }); expect(bad.error || bad.result.isError).toBeTruthy();
   });
   it("search_aidmi_corpus: issue 218 for parametric insurance, issue 228 for small businesses, credit and aidmi.org links", async () => {
     const credited = (res: any) => {

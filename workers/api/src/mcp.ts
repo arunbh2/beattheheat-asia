@@ -1,4 +1,4 @@
-// Common Shade remote MCP server: eight read-only tools over the same queries as the REST API (core.ts).
+// Common Shade remote MCP server: nine read-only tools over the same queries as the REST API (core.ts).
 // Stateless: a fresh McpServer per request, served by createMcpHandler (Streamable HTTP) in index.ts.
 import { McpServer } from "@modelcontextprotocol/server";
 import { z } from "zod";
@@ -111,6 +111,21 @@ export function createServer() {
     annotations: RO
   }, async ({ query, theme, intervention, group, max_results }) => wrap(() =>
     reply({ credit: C.AIDMI.meta.attribution, rights: C.AIDMI.meta.rights, ...take(C.searchAidmi({ q: query, theme, intervention, group }), max_results) }, C.AIDMI.meta.page, [C.CAVEATS.aidmi])));
+
+  s.registerTool("search_finance_sources", {
+    title: "Search documents on public finance, banks and private capital for heat",
+    description: "Search the documents read on Common Shade's three Fund lenses (public finance and procurement; banks, microfinance and regulators; private capital and markets) for extreme heat in South and Southeast Asia: budgets, finance commission reports, regulators' circulars, development finance records and investors' studies. Returns each document's title, institution, place, year, kind (official, multilateral or industry, independent), the lens page that reads it, its link and its check.",
+    inputSchema: z.object({
+      query: z.string().max(120).optional().describe("Words to match, for example 'SDRF', 'stress test' or 'district cooling'"),
+      page: z.enum(C.FINANCE_PAGES as [string, ...string[]]).optional().describe("The lens page"),
+      kind: z.enum(C.FINANCE_KINDS as [string, ...string[]]).optional().describe("official, multilateral (or industry) or independent"),
+      check: z.enum(["checked", "not confirmed"]).optional().describe("Only documents whose own words were found ('checked'), or the rest"),
+      place: z.string().max(12).optional().describe("A place code as in the lists, for example IN, BD, PH, Global"),
+      max_results: z.number().int().min(1).max(25).optional().describe("Default 10")
+    }).strict(),
+    annotations: RO
+  }, async ({ query, page, kind, check, place, max_results }) => wrap(() =>
+    reply(take(C.searchFinanceSources({ q: query, page, kind, check, place }), max_results), `${C.SITE}/sources/#fund-lenses`, [C.CAVEATS.finance])));
 
   return s;
 }

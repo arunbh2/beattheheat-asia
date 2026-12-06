@@ -1,0 +1,328 @@
+{
+ "_terms": {
+  "https://www.insurance.gov.ph/wp-content/uploads/2022/11/CL2015_53.pdf": {
+   "Temperature (degrees Celcius)": true,
+   "Relative humidity (percentage)": true,
+   "fallback mechanism to determine the trigger": true,
+   "claims shall be payable within ten (10) working days": true
+  },
+  "https://www.mckinsey.com/capabilities/sustainability/our-insights/will-india-get-too-hot-to-work": {
+   "Will India get too hot to work": true
+  },
+  "https://www.esmap.org/news/world-bank-mobilizes-usd157-million-clean-cooling-green-climate-fund": {
+   "Financing Sustainable Cooling": false
+  },
+  "https://www.bb.org.bd/mediaroom/circulars/gbcrd/oct222023sfd03new.pdf": {
+   "Heat and temperature management": false,
+   "Air ventilation and circulation efficiency": false,
+   "Sustainable Finance target is 20% of total loan disbursement": false,
+   "Refinance Scheme for Environment Friendly Products/Projects/Initiatives (BDT 04 billion)": false
+  },
+  "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=22327": {
+   "floods, heatwaves, landslides, storms, and wildfires": true,
+   "chosen physical risk hazards, i.e., Flood and Cyclone": true
+  },
+  "https://disclosures.ifc.org/project-detail/SII/44700/tabreed-district-cooling-company": {
+   "equity investment of US$25 million by IFC for a 25% stake in a District Cooling Company": true,
+   "around 90,000 refrigeration tons (RT) of cooling capacity": true
+  },
+  "https://www.bnm.gov.my/documents/20124/938039/CRST_Methodolgy_paper_V3.0.pdf": {
+   "heatwaves, landslides, floods, wildfires and storms": true,
+   "repayment ability, collateral value, or loan recovery": true,
+   "probability of default (e.g., loss of income)": true,
+   "correlation between near-surface air temperature, heat waves, and mortality rates": true
+  },
+  "https://www.greenclimate.fund/portfolio/projects/sap037": {
+   "SAP037: Avaana Sustainability Fund": true,
+   "Under implementation": true
+  },
+  "https://www.greenclimate.fund/portfolio/projects/fp241": {
+   "Financing Mitigation and Adaptation Projects (FMAP) in Indian MSMEs": true
+  },
+  "https://www.gic.com.sg/thinkspace/sustainability/integrating-climate-adaptation-into-physical-risk-models/": {
+   "could cost up to US$559 billion by 2050": true,
+   "28% of real estate asset value in the S&P Global REIT Index": true,
+   "89% of S&P REIT Index constituent assets will be materially exposed to extreme heat": true
+  },
+  "https://www.crisilratings.com/en/home/newsroom/press-releases/2024/09/for-mfis-asset-quality-hiccups-to-lift-credit-cost-curb-profitability.html": {
+   "elections and intense heat wave": true,
+   "collection efficiency dropping to ~96%": true
+  },
+  "https://www.adb.org/what-we-do/funds/ifcap": {
+   "For every $1 of guarantees, ADB will be able to accelerate up to $5": true
+  },
+  "https://www.ngfs.net/system/files/import/ngfs/media/2024/11/20/ngfs_climate_scenarios_technical_documentation.pdf": {
+   "NGFS Phase V Long-Term": false
+  },
+  "https://onlinelibrary.wiley.com/doi/full/10.3982/ECTA19127": {
+   "Randomized Evaluation of Guaranteed": false
+  },
+  "https://www.uobgroup.com/investor-relations/assets/pdfs/investor/annual/uob-sustainability-report-2024.pdf": {
+   "such as heat waves, typhoons, floods and bushfires": true,
+   "heat waves could have wide-ranging economic effects": true,
+   "bottom-up climate stress test modelling approach in 2022": true
+  },
+  "https://www.bot.or.th/content/dam/bot/documents/en/research-and-publications/reports/annual-report/AnnualReport_2024Eng.pdf": {
+   "initial pilot test in 2024 focused on physical risk and involved 11 banks": true,
+   "severe and sudden major flooding in 2030": true
+  },
+  "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12799": {
+   "Total Priority Sector 40 per cent of ANBC": true,
+   "categories under priority sector are as follows": true
+  },
+  "https://www.iais.org/2025/04/iais-publishes-comprehensive-application-paper-on-the-supervision-of-climate-related-risks-in-the-insurance-sector/": {
+   "Application Paper on the": true
+  },
+  "https://www.ajg.com/gallagherre/news-and-insights/insurance-linked-securities/": {
+   "Insurance-Linked Securities": true
+  },
+  "https://www.biospectrumindia.com/public/news/16/26081/celcius-logistics-raises-rs-250-cr-in-series-b-funding-to-expand-cold-chain-network.html": {
+   "Celcius Logistics raises Rs 250 Cr in Series B funding to expand cold chain network": true
+  },
+  "https://www.bis.org/publications/framework-the-voluntary-disclosure-climate-related-financial-risks": {
+   "A framework for the voluntary disclosure of climate-related financial risks": true
+  },
+  "https://mfinindia.org/assets/upload_image/publications/Studies/MFIN%20Micro%20Matter%20-%20Macro%20View%202024-25.pdf": {
+   "A combination of heatwave": true,
+   "long and extreme heatwave during the first quarter of FY 2024-25": true
+  },
+  "https://www.act.is/2025/07/22/actis-acquires-leading-asia-cooling-systems-energy-efficiency-provider-bbp/": {
+   "Actis acquires": true,
+   "more than 400,000 RT of cooling systems optimised across 9 markets": true,
+   "Space cooling typically consumes up to 60%": true
+  },
+  "https://teamleaseregtech.com/updates/article/45000/master-circular-on-rural-social-sector-and-motor-third-party-obligatio/": {
+   "collectively cover 25,000 GPs": true,
+   "the target increases to 50,000 GPs": true
+  },
+  "https://www.bb.org.bd/mediaroom/circulars/gbcrd/nov062025sfd01e.pdf": {
+   "cyclones, flooding, droughts, heat stress": false,
+   "physical risks (e.g., floods, cyclones, heatwaves)": false,
+   "impair asset quality, reduce collateral values": false
+  },
+  "https://asean.org/asean-taxonomy-board-releases-complete-version-of-asean-taxonomy-for-sustainable-finance/": {
+   "ASEAN Taxonomy for Sustainable": true
+  },
+  "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13138": {
+   "other than Small Finance Banks, Payment Banks, and Local Area Banks": true
+  },
+  "https://www.sbp.org.pk/circulars/fsd-circular-no-01-of-2025": {
+   "FSD Circular No. 01": false
+  },
+  "https://pidg.org/pidg-august-energy-30-million-platform-eaas/": {
+   "PIDG and August Energy launch USD 30 million platform": true,
+   "energy-as-a-service across Southeast Asia": true
+  },
+  "https://www.adb.org/what-we-do/funds/adb-ventures-investment-fund-2": {
+   "invests in early-stage, technology-driven companies that enhance climate resilience": true,
+   "up to $4 million per investment": true,
+   "mobilize at least $200 million in private capital": true
+  },
+  "https://www.mas.gov.sg/news/media-releases/2026/guidelines-on-transition-planning": {
+   "Guidelines on Environmental Risk": true
+  },
+  "https://www.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final_1.pdf": {
+   "covered 21,000 members from 25 April 2025 to 24 April 2026": true,
+   "The premium was ₹633 (US$ 7.44) per member": true,
+   "corresponding to a loss ratio of about 71 per cent": true,
+   "The product covered 225,000 informal women workers across 34 districts": true,
+   "A cyclone layer was added for 51,000 members": true,
+   "yielding a loss ratio of approximately 2.27 per cent": true
+  },
+  "https://ojk.go.id/en/Publikasi/Roadmap-dan-Pedoman/Perbankan/Pages/Climate-Risk-and-Banking-Resilience-Assessment-2026.aspx": {
+   "Climate Risk and Banking Resilience Assessment (CBRA)": true,
+   "resilience against transition and physical risks": true
+  },
+  "https://www.ilr.cornell.edu/sites/default/files-d8/2026-09/gli-six-seasons-four-summers-executive-summary-sep-2026.pdf": {
+   "associated with an average 4.1% loss in": true,
+   "USD 239 million in capital expenditure": true,
+   "the average payback period is 4.4 years": true
+  },
+  "https://earthshotprize.org/winners-finalists/mahila-housing-trust/": {
+   "The Earthshot Prize 2026 Finalist": true,
+   "lower indoor temperatures by up to 5°C": true,
+   "49,000 women across Delhi and Gujarat have received this insurance": true
+  },
+  "https://www.preventionweb.net/publication/how-india-adapting-heatwaves-assessment-heat-action-plans-insights-transformative": {
+   "How Is India Adapting": false
+  },
+  "https://www.coa.gov.ph/wpfd_file/coa-circular-no-2023-001-april-18-2023/": {
+   "COA Circular No. 2023-001": false
+  },
+  "https://telangana.gov.in/wp-content/uploads/2023/05/Telangana-Cool-Roof-Policy-2023-2028.pdf": {
+   "Telangana State Cool Roof": false
+  },
+  "https://pc.gov.pk/web/press/get_press/1108": {
+   "Official Briefing on IMF": false
+  },
+  "https://iki-india.com/public/uploads/resources_attachments/1727691362_Amaravati%20DCS%20Report_web.pdf": {
+   "32-year public-private partnership (PPP) concession, targeting a capacity of 20,000 RT": true,
+   "concession was signed in 2019": true,
+   "deliver 50% electricity demand reduction for cooling": true,
+   "32-year concession to develop": true,
+   "125,000 RT": true
+  },
+  "https://www.reach.gov.sg/latest-happenings/public-consultations/2024/proposed-changes-to-mees-for-water-cooled-chilled-water-systems-used-for-space-cooling-in-new-industrial-facilities/": {
+   "Aligned 0.63 kW/RT MEES": false
+  },
+  "https://documents1.worldbank.org/curated/en/099042925122526939/pdf/BOSIB-248d4871-e13f-4206-9814-4c6f91d43c96.pdf": {
+   "local climate budget tagging was introduced in 2015": true
+  },
+  "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/4/c8f5d5d0-3c86-4325-9a90-90821aef088d.pdf": {
+   "BDT 41,208.97 crore (BDT 412.09 billion) is designated specifically for climate-related initiatives": true,
+   "extreme heat and cold-related diseases": true
+  },
+  "https://www.ti-bangladesh.org/images/2025/report/cfg/Executive-Summary-on-Climate-Finance-Governance-in-Bangladesh-En.pdf": {
+   "21 out of 51 (41.2 percent were extended": true,
+   "average duration increasing from 1,958 to 2,978 days": true,
+   "Data on 891 projects under the Bangladesh Climate Change Trust": true
+  },
+  "https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/studies/commission/DRM%20Financing%20in%20India%20Review%20by%20WB.pdf": {
+   "around 23.8% of funds have been utilized, as on 31st March 2024": true
+  },
+  "https://www.energytransitionpartnership.org/wp-content/uploads/2025/08/NCAP_Final_National-Cooling-Action-Plan-Summary_EN.pdf": {
+   "71.38 TWh": true,
+   "representing 25.2% of Vietnam": true,
+   "Emissions to double by 2050": true
+  },
+  "https://unfccc.int/sites/default/files/resource/BB1.3T_indonesia.pdf": {
+   "Indonesia Climate Budget Tagging": false
+  },
+  "https://www.elibrary.imf.org/display/book/9798400294105/9798400294105.pdf": {
+   "C-PIMA Handbook": false
+  },
+  "https://unfccc.int/sites/default/files/resource/NAP_Indonesia__2025__.pdf": {
+   "National Adaptation Plan": true
+  },
+  "https://www.climate-friendly-households.gov.sg/about/": {
+   "Climate Friendly Households Programme": true
+  },
+  "https://www.indiabudget.gov.in/doc/16fc.pdf": {
+   "corpus of ₹2,04,401 crore for State Disaster Response Fund": true,
+   "₹79,406 crore for award period 2026-27 to 2030-31": true
+  },
+  "https://www.indiabudget.gov.in/doc/16fcvol1.pdf": {
+   "we have recommended the inclusion of heatwaves and lightning among the national disasters": true,
+   "major head (MH) 2245": true
+  },
+  "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2222931": {
+   "Chemical Parks": true
+  },
+  "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2256186&reg=3&lang=1": {
+   "Issues Nationwide Heatwave Advisory to Protect Workers and Labourers": true,
+   "provision for rest areas and cooling of work places": true
+  },
+  "https://www.adb.org/sites/default/files/project-documents/56281/56281-002-ld-1180826-en.pdf": {
+   "about US$695 million": true,
+   "restoring fuel and electricity cost-recovery pricing were met": true
+  },
+  "https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Environment/Docs/English_CB%20FY%202026-27.pdf": {
+   "an estimated ₹20,730.04 crore has been identified as climate-aligned": true,
+   "urban heat, urban flooding, air pollution, coastal risk, and landslides, are five key climate risks": true
+  },
+  "https://www.greenpeace.org/static/planet4-india-stateless/2026/06/50f1c296-standing-the-heat-budget-report.pdf": {
+   "tracked across 130 schemes": true,
+   "around 10% is allocated to schemes identified as directly relevant": true,
+   "India currently has no dedicated national budget framework or financial scheme": true
+  },
+  "https://ddm.andamannicobar.gov.in/docs/guidelines_sdrf.pdf": {
+   "Operational Guidelines for Administration": false
+  },
+  "https://documents1.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf": {
+   "earnings fall about 40 percent during a heatwave": true,
+   "almost 250 million people live in informal housing that provides essentially no protection from heat": true,
+   "Heat early warning systems have a": true,
+   "cost ratio of 50:1 in Indian cities": true,
+   "erasing the equivalent of 31 million full-time jobs a year in South Asia": true,
+   "projected to exceed US$600 billion a year by 2050": true,
+   "US$1.6 trillion opportunity by 2040": true
+  },
+  "https://www1.bca.gov.sg/resources/newsroom/new-bca-study-confirms-80--energy-efficiency-target-is-within-reach-for-singapore-s-built-environment-sector/": {
+   "achieved 72% improvement in energy efficiency from 2005 levels": true,
+   "More than 40 buildings in Singapore have adopted ACTs": true
+  },
+  "https://niccdies.climate.gov.ph/climate-finance/climate-change-expenditure-tagging": {
+   "NICCDIES National and Local": false
+  },
+  "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2541_Ql0SOe.pdf?source=lsapps": {
+   "Ministry of Home Affairs has included heatwaves and lightning in the list of notified natural calamities": true,
+   "Heat Wave Mitigation Projects are eligible under the Disaster Mitigation Funds": true
+  },
+  "https://www.undp.org/thailand/publications/bangkok-financing-strategy-tackling-urban-heat": {
+   "Bangkok's Financing Strategy for": false
+  },
+  "https://energy.prayaspune.org/our-work/article-and-blog/heat-notification-implications": {
+   "interplay of humidity, warm nights, and prolonged exposure to heat": true,
+   "A singular focus on heatwave thresholds stands to disregard": true,
+   "reduce the incomes of informal workers by up to 16%": true
+  },
+  "https://www.preventionweb.net/news/seadrif-and-philippine-treasury-launch-nationwide-disaster-insurance-unlock-rapid-funding-and": {
+   "SEADRIF and Philippine Treasury": false
+  }
+ },
+ "https://www.insurance.gov.ph/wp-content/uploads/2022/11/CL2015_53.pdf": "OK",
+ "https://www.mckinsey.com/capabilities/sustainability/our-insights/will-india-get-too-hot-to-work": "FAIL",
+ "https://www.esmap.org/news/world-bank-mobilizes-usd157-million-clean-cooling-green-climate-fund": "OK",
+ "https://www.bb.org.bd/mediaroom/circulars/gbcrd/oct222023sfd03new.pdf": "OK",
+ "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=22327": "OK",
+ "https://disclosures.ifc.org/project-detail/SII/44700/tabreed-district-cooling-company": "OK",
+ "https://www.bnm.gov.my/documents/20124/938039/CRST_Methodolgy_paper_V3.0.pdf": "OK",
+ "https://www.greenclimate.fund/portfolio/projects/sap037": "OK",
+ "https://www.greenclimate.fund/portfolio/projects/fp241": "OK",
+ "https://www.gic.com.sg/thinkspace/sustainability/integrating-climate-adaptation-into-physical-risk-models/": "OK",
+ "https://www.crisilratings.com/en/home/newsroom/press-releases/2024/09/for-mfis-asset-quality-hiccups-to-lift-credit-cost-curb-profitability.html": "OK",
+ "https://www.adb.org/what-we-do/funds/ifcap": "OK",
+ "https://www.ngfs.net/system/files/import/ngfs/media/2024/11/20/ngfs_climate_scenarios_technical_documentation.pdf": "BLOCKED",
+ "https://onlinelibrary.wiley.com/doi/full/10.3982/ECTA19127": "BLOCKED",
+ "https://www.uobgroup.com/investor-relations/assets/pdfs/investor/annual/uob-sustainability-report-2024.pdf": "OK",
+ "https://www.bot.or.th/content/dam/bot/documents/en/research-and-publications/reports/annual-report/AnnualReport_2024Eng.pdf": "OK",
+ "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12799": "OK",
+ "https://www.iais.org/2025/04/iais-publishes-comprehensive-application-paper-on-the-supervision-of-climate-related-risks-in-the-insurance-sector/": "OK",
+ "https://www.ajg.com/gallagherre/news-and-insights/insurance-linked-securities/": "OK",
+ "https://www.biospectrumindia.com/public/news/16/26081/celcius-logistics-raises-rs-250-cr-in-series-b-funding-to-expand-cold-chain-network.html": "OK",
+ "https://www.bis.org/publications/framework-the-voluntary-disclosure-climate-related-financial-risks": "OK",
+ "https://mfinindia.org/assets/upload_image/publications/Studies/MFIN%20Micro%20Matter%20-%20Macro%20View%202024-25.pdf": "OK",
+ "https://www.act.is/2025/07/22/actis-acquires-leading-asia-cooling-systems-energy-efficiency-provider-bbp/": "OK",
+ "https://teamleaseregtech.com/updates/article/45000/master-circular-on-rural-social-sector-and-motor-third-party-obligatio/": "OK",
+ "https://www.bb.org.bd/mediaroom/circulars/gbcrd/nov062025sfd01e.pdf": "OK",
+ "https://asean.org/asean-taxonomy-board-releases-complete-version-of-asean-taxonomy-for-sustainable-finance/": "FAIL",
+ "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13138": "OK",
+ "https://www.sbp.org.pk/circulars/fsd-circular-no-01-of-2025": "BLOCKED",
+ "https://pidg.org/pidg-august-energy-30-million-platform-eaas/": "OK",
+ "https://www.adb.org/what-we-do/funds/adb-ventures-investment-fund-2": "OK",
+ "https://www.mas.gov.sg/news/media-releases/2026/guidelines-on-transition-planning": "OK",
+ "https://www.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final_1.pdf": "OK",
+ "https://ojk.go.id/en/Publikasi/Roadmap-dan-Pedoman/Perbankan/Pages/Climate-Risk-and-Banking-Resilience-Assessment-2026.aspx": "OK",
+ "https://www.ilr.cornell.edu/sites/default/files-d8/2026-09/gli-six-seasons-four-summers-executive-summary-sep-2026.pdf": "OK",
+ "https://earthshotprize.org/winners-finalists/mahila-housing-trust/": "OK",
+ "https://www.preventionweb.net/publication/how-india-adapting-heatwaves-assessment-heat-action-plans-insights-transformative": "BLOCKED",
+ "https://www.coa.gov.ph/wpfd_file/coa-circular-no-2023-001-april-18-2023/": "BLOCKED",
+ "https://telangana.gov.in/wp-content/uploads/2023/05/Telangana-Cool-Roof-Policy-2023-2028.pdf": "OK",
+ "https://pc.gov.pk/web/press/get_press/1108": "FAIL",
+ "https://iki-india.com/public/uploads/resources_attachments/1727691362_Amaravati%20DCS%20Report_web.pdf": "OK",
+ "https://www.reach.gov.sg/latest-happenings/public-consultations/2024/proposed-changes-to-mees-for-water-cooled-chilled-water-systems-used-for-space-cooling-in-new-industrial-facilities/": "OK",
+ "https://documents1.worldbank.org/curated/en/099042925122526939/pdf/BOSIB-248d4871-e13f-4206-9814-4c6f91d43c96.pdf": "OK",
+ "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/4/c8f5d5d0-3c86-4325-9a90-90821aef088d.pdf": "OK",
+ "https://www.ti-bangladesh.org/images/2025/report/cfg/Executive-Summary-on-Climate-Finance-Governance-in-Bangladesh-En.pdf": "OK",
+ "https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/studies/commission/DRM%20Financing%20in%20India%20Review%20by%20WB.pdf": "OK",
+ "https://www.energytransitionpartnership.org/wp-content/uploads/2025/08/NCAP_Final_National-Cooling-Action-Plan-Summary_EN.pdf": "OK",
+ "https://unfccc.int/sites/default/files/resource/BB1.3T_indonesia.pdf": "OK",
+ "https://www.elibrary.imf.org/display/book/9798400294105/9798400294105.pdf": "FAIL",
+ "https://unfccc.int/sites/default/files/resource/NAP_Indonesia__2025__.pdf": "OK",
+ "https://www.climate-friendly-households.gov.sg/about/": "OK",
+ "https://www.indiabudget.gov.in/doc/16fc.pdf": "OK",
+ "https://www.indiabudget.gov.in/doc/16fcvol1.pdf": "OK",
+ "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2222931": "OK",
+ "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2256186&reg=3&lang=1": "OK",
+ "https://www.adb.org/sites/default/files/project-documents/56281/56281-002-ld-1180826-en.pdf": "OK",
+ "https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Environment/Docs/English_CB%20FY%202026-27.pdf": "OK",
+ "https://www.greenpeace.org/static/planet4-india-stateless/2026/06/50f1c296-standing-the-heat-budget-report.pdf": "OK",
+ "https://ddm.andamannicobar.gov.in/docs/guidelines_sdrf.pdf": "OK",
+ "https://documents1.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf": "OK",
+ "https://www1.bca.gov.sg/resources/newsroom/new-bca-study-confirms-80--energy-efficiency-target-is-within-reach-for-singapore-s-built-environment-sector/": "OK",
+ "https://niccdies.climate.gov.ph/climate-finance/climate-change-expenditure-tagging": "OK",
+ "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2541_Ql0SOe.pdf?source=lsapps": "OK",
+ "https://www.undp.org/thailand/publications/bangkok-financing-strategy-tackling-urban-heat": "BLOCKED",
+ "https://energy.prayaspune.org/our-work/article-and-blog/heat-notification-implications": "OK",
+ "https://www.preventionweb.net/news/seadrif-and-philippine-treasury-launch-nationwide-disaster-insurance-unlock-rapid-funding-and": "BLOCKED"
+}

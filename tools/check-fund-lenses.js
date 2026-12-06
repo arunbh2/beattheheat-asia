@@ -1,0 +1,88 @@
+#!/usr/bin/env node
+// Common Shade: the three Fund lenses (/fund/public-finance/, /fund/banks-regulators/, /fund/private-capital/, built by
+// tools/build-fund-lenses.js from tools/fund-lenses-text.js) and the lenses grid on /understand/. Checks that a line or
+// table row shows only when verify-sources.yml found every term it rests on (batch 2026-12-fund-lenses), that every
+// document on the owner's lists is staged here or kept under its earlier id and linked only once checked, that tables
+// are accessible, that the pages link each other, Paying when heat strikes and the lenses grid, that the grid has its
+// four cards, that the menu holds them, that llms-full.txt carries the same words, that the open data slices stay
+// under 100 KB without the shared summaries, that search holds one record each, and the voice.
+"use strict";
+const fs = require("fs"), path = require("path");
+const ROOT = path.join(__dirname, ".."), read = p => fs.readFileSync(path.join(ROOT, p), "utf8");
+const T = require("./fund-lenses-text.js"), G = require("./source-gate.js"), B = require("./build-fund-lenses.js");
+let fails = 0; const ok = (c, m, fix) => { console.log(`  ${c ? "ok  " : "FAIL"} ${m}${c || !fix ? "" : `\n       fix: ${fix}`}`); if (!c) fails++; };
+const BUILD = "node tools/build-static.js", STAGE = "node research/2026-12/fund-lenses/stage.js", TXT = "reword in tools/fund-lenses-text.js";
+const plain = h => h.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&#39;|&rsquo;/g, "'").replace(/&quot;/g, '"').replace(/\s+/g, " ");
+
+// the gate on fixtures
+ok(!T.ok({ text: "", terms: ["a term no document holds 0xC0FFEE"], src: ["fin-2024-rbi-climate-vast"] }), "a line whose term was not found is held back", "keep ok() in tools/fund-lenses-text.js going through G.found");
+ok(!T.ok({ text: "", terms: ["heat"], src: ["no-such-source"] }), "a line citing a source that is not staged is held back");
+ok(!T.ok({ text: "", terms: [], src: ["fin-2024-rbi-climate-vast"] }), "a line that names no term is held back");
+
+// staging: every document on both lists, every line's terms
+const D = B.documents(ROOT);
+const staged = JSON.parse(read("data/inbox/2026-12-fund-lenses/sources.json")), byId = new Map(staged.map(s => [s.id, s]));
+const lost = D.filter(d => !(T.ALIAS[d.id] ? G.get(T.ALIAS[d.id]) : byId.has(d.id)));
+ok(!lost.length, `every document on the two lists is staged, or kept under its earlier id (${D.length})${lost.length ? `; missing: ${lost.map(d => d.id).join(", ")}` : ""}`, STAGE);
+const unstaged = T.EVERY().filter(c => c.src.every(s => { const g = G.get(s); return !g || !c.terms.every(t => (g.expect || []).includes(t)); }));
+ok(!unstaged.length, `every line's terms are staged with its source${unstaged.length ? `; not: ${unstaged[0].text.slice(0, 50)}` : ""}`, STAGE);
+const urls = D.map(d => d.url.replace(/\/$/, "")); ok(new Set(urls).size === urls.length, "no document appears twice in the lists (by address)", "remove the duplicate from the shared list copy");
+
+for (const p of T.PAGES) {
+  const f = `${p.slug}/index.html`;
+  if (!fs.existsSync(path.join(ROOT, f))) { ok(false, `/${p.slug}/ is built`, BUILD); continue; }
+  const H = read(f), txt = plain(H);
+  const wrong = T.ALL(p).filter(c => T.ok(c) !== txt.includes(c.text.slice(0, 70)));
+  ok(!wrong.length, `/${p.slug}/ shows exactly the lines whose terms were found (${T.gate(T.ALL(p)).shown.length} of ${T.ALL(p).length})${wrong.length ? `; wrong: ${wrong[0].text.slice(0, 50)}` : ""}`, BUILD);
+  const docs = D.filter(d => d.page === `/${p.slug}/`), bad = docs.filter(d => (d.status === "checked") !== H.includes(`href="${d.url.replace(/&/g, "&amp;")}"`));
+  ok(docs.length > 0 && !bad.length, `/${p.slug}/ lists its ${docs.length} documents and links each exactly when it is checked${bad.length ? `; wrong: ${bad[0].id}` : ""}`, BUILD);
+  ok(H.includes("Common Shade's reading, not the documents'") && p.READING.every(([t]) => txt.includes(t.slice(0, 60))), `/${p.slug}/ shows the reading whole and labelled as Common Shade's`, BUILD);
+  ok(H.includes("Proposals, not findings") && p.PROPOSALS.every(t => txt.includes(t.slice(0, 60))), `/${p.slug}/ labels its proposals`, BUILD);
+  ok(txt.includes(T.READ.advice.slice(0, 60)) && [1, 2, 3].every(k => txt.includes(T.TIERS[k].slice(0, 50))), `/${p.slug}/ carries the note on reading, the three kinds of document and the not-advice line`, BUILD);
+  ok(H.includes('href="/understand/#lenses"') && /class="fl-pill"/.test(H), `/${p.slug}/ has the pill back to Understand's lenses`, BUILD);
+  ok(T.PAGES.filter(x => x !== p).every(x => H.includes(`href="/${x.slug}/"`)) && H.includes('href="/paying-when-heat-strikes/"'), `/${p.slug}/ links the other two lenses and Paying when heat strikes`, BUILD);
+  const tables = [...H.matchAll(/<table[\s\S]*?<\/table>/g)].map(m => m[0]), wraps = (H.match(/<div class="br-tablewrap" role="region" aria-label="[^"]+" tabindex="0">/g) || []).length;
+  ok(tables.every(t => /<th scope="col">/.test(t) && !/<th(?! scope="col")[ >]/.test(t)) && wraps === tables.length, `/${p.slug}/ tables have column headers with scope and a labelled, focusable scrolling region (${tables.length})`, BUILD);
+  ok(!/google\.com\/search/.test(H), `/${p.slug}/ has no search-engine links in place of pages`, "link the page itself");
+}
+
+// links resolve
+const links = [...T.PAGES.flatMap(p => p.READING.flatMap(([, l]) => l)), ...T.LINKS, ...T.LENSES.cards.map(c => [c.u])].map(([u]) => u.split("#")[0]).filter(u => u !== "/");
+const dead = [...new Set(links)].filter(u => !fs.existsSync(path.join(ROOT, u.replace(/^\//, ""), "index.html")));
+ok(!dead.length, `every Common Shade link resolves${dead.length ? `; not: ${dead.join(", ")}` : ""}`, "point the link at a published page");
+
+// the lenses grid on /understand/
+const U = read("understand/index.html");
+ok(U.includes(`id="${T.LENSES.id}"`) && T.LENSES.cards.every(c => U.includes(`href="${c.u}"`)), `/understand/ carries the lenses grid with its ${T.LENSES.cards.length} cards`, BUILD);
+ok(T.LENSES.cards.length === 4 && T.LENSES.cards.filter(c => c.tag === "Fund").length === 3, "the grid has four cards, three of them tagged as Fund pages", "keep LENSES.cards at four; a fifth lens replaces LENSES.next");
+ok(!fs.existsSync(path.join(ROOT, "understand", "public-finance")) && !fs.existsSync(path.join(ROOT, "understand", "banks-regulators")) && !fs.existsSync(path.join(ROOT, "understand", "private-capital")), "no copies of the Fund pages under /understand/", "link the /fund/ pages from the grid instead");
+
+// the menu
+const nav = JSON.parse(read("data/site/nav.json")), fund = nav.groups.find(g => g.hub === "/fund/"), und = nav.groups.find(g => g.hub === "/understand/");
+const five = fund ? [fund.lead[0], ...fund.items.filter(i => i[3] === 1).map(i => i[0])] : [];
+ok(JSON.stringify(five) === JSON.stringify(["/paying-when-heat-strikes/", "/fund/public-finance/", "/fund/banks-regulators/", "/fund/private-capital/", "/opportunities/"]), "the Fund menu is Paying when heat strikes, the three lenses and Heat Opportunities", "set the Fund group's lead and tier 1 items in data/site/nav.json");
+ok(!!und && und.items.some(i => i[0] === "/understand/#lenses" && i[3] === 1), "the Understand menu links the lenses grid", "add /understand/#lenses as a tier 1 item of the Understand group");
+
+// llms, search, share, data
+const L = read("llms-full.txt");
+const lw = T.PAGES.flatMap(p => T.gate(T.ALL(p)).shown).filter(c => !L.includes(c.text));
+ok(T.PAGES.every(p => L.includes(`## ${p.title}`) && p.READING.every(([t]) => L.includes(t))) && L.includes(`## ${T.LENSES.h}`) && !lw.length, "llms-full.txt carries the lenses, each page's lines and reading word for word", BUILD);
+ok(T.PAGES.every(p => read("llms.txt").includes(`/${p.slug}/`)), "llms.txt lists the three pages", BUILD);
+const S = JSON.parse(read("search-index.json")), rec = u => (S.items || S).filter(x => x.u === u);
+ok(T.PAGES.every(p => rec(`/${p.slug}/`).length === 1) && rec("/understand/#lenses").length === 1, "search holds one record for each page and for the lenses grid", BUILD);
+ok(["SDRF", "PFMS", "RBI", "IRDAI", "CaaS", "cat bonds", "16th Finance Commission"].every(k => (S.items || S).some(x => (x.k || "").includes(k))), "search finds the pages by the words people use (SDRF, PFMS, RBI, IRDAI, CaaS, cat bonds, the 16th Finance Commission)", "add them to KW in tools/build-pages.js");
+const share = read("data/site/share.json"); ok(T.PAGES.every(p => share.includes(`"/${p.slug}/"`)), "each page has its share message", "add it to data/site/share.json");
+for (const f of ["public-finance-sources", "finance-and-banking-sources"]) {
+  const fp = path.join(ROOT, "data", "static", `${f}.json`), ex = fs.existsSync(fp), j = ex ? JSON.parse(fs.readFileSync(fp, "utf8")) : { sources: [] };
+  ok(ex && fs.statSync(fp).size < 100 * 1024 && j.sources.length > 0 && j.sources.every(s => !("takeaway" in s) && s.url && s.check), `data/static/${f}.json is under 100 KB, with links and checks and without the shared summaries`, BUILD);
+}
+const SRC = read("sources/index.html"); ok(SRC.includes('id="fund-lenses"'), "/sources/ has a group for the documents read on the lenses", BUILD);
+
+// voice: no em dashes, should or must; no ranking words; no named people
+const own = T.PAGES.flatMap(p => [p.title, p.lede, p.desc, p.TABLE.h, p.TABLE.lede, ...T.ALL(p).map(c => c.text), ...p.READING.map(([t]) => t), ...p.PROPOSALS, ...p.SECTIONS.flatMap(s => [s.h, s.lede])])
+  .concat([T.READ.body, T.READ.advice, ...T.LIMITS, T.LENSES.h, T.LENSES.lede, ...T.LENSES.cards.map(c => c.d)]).join(" ");
+ok(!/—|\bshould\b|\bmust\b/i.test(own), "no em dashes, should or must in the pages' own words", TXT);
+ok(!/\b(best|worst(?!-case)|strongest|weakest|frontrunners?|leading|lagging|largest|best-in-class|top \d+|highest-leverage)\b/i.test(own), "no ranking words", TXT);
+
+console.log(fails ? `\n${fails} failed` : "\nfund lenses: all checks passed");
+process.exit(fails ? 1 : 0);

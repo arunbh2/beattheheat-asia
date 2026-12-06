@@ -1,7 +1,7 @@
 ---
 title: "Paying when heat strikes"
 url: https://beattheheat.asia/paying-when-heat-strikes/
-updated: 2026-12-04
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -5739,6 +5739,8 @@ Everything on this page, free under CC BY 4.0. Money stays in its kind, the thre
 - [Who takes partactors.csv](https://beattheheat.asia/paying-when-heat-strikes/data/actors.csv)
 - [Ways to measure heat for a triggertriggers.csv](https://beattheheat.asia/paying-when-heat-strikes/data/triggers.csv)
 - [Every source, with its link checksources.csv](https://beattheheat.asia/paying-when-heat-strikes/data/sources.csv)
+
+The documents read on the three lenses on money, each with its kind and check: [public finance](https://beattheheat.asia/data/static/public-finance-sources.json) · [banks, regulators and private capital](https://beattheheat.asia/data/static/finance-and-banking-sources.json). Read them on [Public finance and procurement](https://beattheheat.asia/fund/public-finance/), [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/) and [Private capital and markets](https://beattheheat.asia/fund/private-capital/).
 
 Common Shade. *Paying when heat strikes: heat risk finance in South and Southeast Asia.* beattheheat.asia/paying-when-heat-strikes/. Checked 31 October 2026. CC BY 4.0.
 

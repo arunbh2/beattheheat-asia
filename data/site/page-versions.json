@@ -13848,11 +13848,23 @@
   "changed": "2026-12-04"
  },
  "/for-ai/": {
-  "hash": "830b2b2de8c22210",
+  "hash": "1bdef472e2335015",
   "changed": "2026-12-06"
  },
  "/fund/": {
-  "hash": "d0cbeda6f6480dd3",
+  "hash": "5b026f2cca461fdb",
+  "changed": "2026-12-06"
+ },
+ "/fund/banks-regulators/": {
+  "hash": "fc960e1adcb96fa3",
+  "changed": "2026-12-06"
+ },
+ "/fund/private-capital/": {
+  "hash": "43cad73a20747778",
+  "changed": "2026-12-06"
+ },
+ "/fund/public-finance/": {
+  "hash": "38a1c8adfe4d20d9",
   "changed": "2026-12-06"
  },
  "/glossary/": {
@@ -13860,7 +13872,7 @@
   "changed": "2026-11-29"
  },
  "/growing/": {
-  "hash": "094ac14053f65eba",
+  "hash": "30c0cfc17d4d614b",
   "changed": "2026-12-06"
  },
  "/guide/": {
@@ -15548,8 +15560,8 @@
   "changed": "2026-11-29"
  },
  "/paying-when-heat-strikes/": {
-  "hash": "234aff971bb7fdbf",
-  "changed": "2026-12-04"
+  "hash": "b81c8df30e4dd0d1",
+  "changed": "2026-12-06"
  },
  "/paying-when-heat-strikes/insurance/": {
   "hash": "13aad7c6fdeaf1b4",
@@ -15824,7 +15836,7 @@
   "changed": "2026-11-30"
  },
  "/sources/": {
-  "hash": "da1c39cb9d6748e5",
+  "hash": "6f5f54455b4446a0",
   "changed": "2026-12-06"
  },
  "/sources/open-data/": {
@@ -15840,7 +15852,7 @@
   "changed": "2026-11-26"
  },
  "/understand/": {
-  "hash": "e0e6128a5b906eae",
+  "hash": "35a94d1010ceda01",
   "changed": "2026-12-06"
  },
  "/use-with-ai/": {

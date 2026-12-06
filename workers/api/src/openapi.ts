@@ -48,6 +48,12 @@ export function openapi(base: string = C.API) {
         q("theme", "An editorial theme", { type: "string", enum: C.AIDMI.vocab.themes }),
         q("intervention", "A topic the issue returns to, matched by keyword", { type: "string", enum: C.AIDMI.vocab.interventions }),
         q("group", "A group the issue returns to, matched by keyword", { type: "string", enum: C.AIDMI.vocab.groups }), ...PAGE], "A page of issues, each with credit, aidmi.org links and short quotes"),
+      "/v1/finance-sources": op("searchFinanceSources", "Documents read on the Fund lenses: public finance, banks and regulators, private capital", [
+        q("q", "Words to match in the title, institution or place"),
+        q("page", "The lens page", { type: "string", enum: C.FINANCE_PAGES }),
+        q("kind", "Kind of document", { type: "string", enum: C.FINANCE_KINDS }),
+        q("check", "checked or not confirmed", { type: "string", enum: ["checked", "not confirmed"] }),
+        q("place", "Place code as in the lists, for example IN, BD, PH"), ...PAGE], "A page of documents, each with its link and check"),
       "/v1/openapi.json": { get: { operationId: "openapi", summary: "This document", responses: { "200": { description: "OpenAPI 3.1 document", content: { "application/json": { schema: { type: "object" } } } } } } }
     },
     components: {

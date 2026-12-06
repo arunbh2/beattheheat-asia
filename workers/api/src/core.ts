@@ -18,6 +18,7 @@ export const CAVEATS = {
   haps: "A listing shows that a plan document was found and its link checked. It is not an assessment of the plan or of how it was carried out.",
   actions: "Options to discuss locally, not instructions. Each card's status describes its evidence.",
   aidmi: "AIDMI's Southasiadisasters.net issues, indexed by Common Shade: a practitioner newsletter, not peer-reviewed or graded. Quotes and descriptions are AIDMI's words, credited and not covered by CC BY 4.0; credit AIDMI and link the issue. Quotes carry no figures. Topics and groups are keyword matches, not reviewed by a person.",
+  finance: "An index of documents read on Common Shade's Fund lenses, with each document's check: 'checked' means it opened and its own words were found, not that Common Shade endorses it. Not financial, regulatory or investment advice.",
   city_live: "Live heat stress (WBGT) is estimated in the reader's browser from Open-Meteo on the city page and is not stored; air quality (PM2.5) is not part of Common Shade's data."
 };
 
@@ -159,6 +160,21 @@ export function practicalActions(setting: string, audience?: string) {
 
 // ---- AIDMI's Southasiadisasters.net heat issues (an index; every record carries AIDMI's credit) ----
 export const AIDMI = data.aidmi;
+export const FINANCE_PAGES = ["public-finance", "banks-regulators", "private-capital"];
+export const FINANCE_KINDS = ["official", "multilateral", "independent"];
+const KIND_TIER: Record<string, number> = { official: 1, multilateral: 2, independent: 3 };
+// documents read on the Fund lenses: public finance, banks and regulators, private capital
+export function searchFinanceSources(f: { q?: string; page?: string; kind?: string; check?: string; place?: string }) {
+  if (f.page && !FINANCE_PAGES.includes(norm(f.page))) throw new ApiError(400, `page must be one of ${FINANCE_PAGES.join(", ")}`);
+  if (f.kind && !FINANCE_KINDS.includes(norm(f.kind))) throw new ApiError(400, `kind must be one of ${FINANCE_KINDS.join(", ")}`);
+  if (f.check && !["checked", "not confirmed"].includes(norm(f.check))) throw new ApiError(400, "check must be 'checked' or 'not confirmed'");
+  return (data.finance_sources || []).filter((s: any) =>
+    (!f.page || s.page.endsWith(`/fund/${norm(f.page)}/`)) && (!f.kind || s.tier === KIND_TIER[norm(f.kind)]) &&
+    (!f.check || s.check === norm(f.check)) && (!f.place || norm(s.place) === norm(f.place)) &&
+    matches(f.q, s.title, s.institution, s.place, s.kind))
+    .sort((a: any, b: any) => String(b.date || b.year).localeCompare(String(a.date || a.year)));
+}
+
 export function searchAidmi(f: { q?: string; theme?: string; intervention?: string; group?: string }) {
   const V = AIDMI.vocab;
   for (const [k, list] of [["theme", V.themes], ["intervention", V.interventions], ["group", V.groups]] as const) {

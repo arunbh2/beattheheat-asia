@@ -1,0 +1,351 @@
+{
+  "_meta": {
+    "dataset": "Common Shade — Public Finance, Treasury Architecture & Procurement for Extreme Heat Resilience in South and Southeast Asia (2022-2026)",
+    "target_page": "/fund/public-finance/",
+    "verified_on": "2026-12-06",
+    "license": "CC BY 4.0 (bibliographic index and summaries; linked official documents remain with their issuing institutions)",
+    "source_tiers": {
+      "1": "Official Finance Ministry budget, Finance Commission report, Treasury circular, or statutory code",
+      "2": "Multilateral public-finance review (World Bank, IMF, ADB, UNDP, ILO, SEADRIF)",
+      "3": "Independent fiscal think tank, budget audit, or technical procurement assessment"
+    },
+    "ocr_cleanups_applied": [
+      "Stripped [span_131] OCR artifact from World Bank Philippines CCET/COA report URL",
+      "Stripped [span_206] OCR artifact from Transparency International Bangladesh Climate Finance Governance URL",
+      "Repaired PDF line-wrap breaks across all 30 primary URLs"
+    ],
+    "record_count": 30
+  },
+  "sources": [
+    {
+      "id": "pub-2023-cpr-hap-audit",
+      "year": 2023,
+      "date": "2023-03",
+      "institution": "Centre for Policy Research (CPR)",
+      "country_or_bloc": "IN",
+      "tier": 3,
+      "title": "How Is India Adapting to Heatwaves? An Assessment of Heat Action Plans",
+      "takeaway": "Audit of 37 Indian HAPs across 18 states: only 11 discussed funding (8 relied on departmental self-allocation), just 3 of 37 (8.1%) identified dedicated funding, and zero cited statutory legal authority.",
+      "url": "https://www.preventionweb.net/publication/how-india-adapting-heatwaves-assessment-heat-action-plans-insights-transformative"
+    },
+    {
+      "id": "pub-2023-ph-coa-circular-2023-001",
+      "year": 2023,
+      "date": "2023-04",
+      "institution": "Commission on Audit (COA), Republic of the Philippines",
+      "country_or_bloc": "PH",
+      "tier": 1,
+      "title": "COA Circular No. 2023-001: Audit Guidelines for CCET-Tagged Programs under the GAA",
+      "takeaway": "Sets Southeast Asia's benchmark for moving Climate Change Expenditure Tagging (CCET) from self-reported estimates to binding supreme-audit verification.",
+      "url": "https://www.coa.gov.ph/wpfd_file/coa-circular-no-2023-001-april-18-2023/"
+    },
+    {
+      "id": "pub-2023-telangana-cool-roof",
+      "year": 2023,
+      "date": "2023-05",
+      "institution": "Government of Telangana (MA&UD Department)",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "Telangana State Cool Roof Policy 2023-2028",
+      "takeaway": "India's first statutory state cool-roof mandate enforced via the TS-bPASS occupancy-certificate portal (plots >600 sq yds, commercial, govt), targeting 300 sq km and 600 GWh/yr savings.",
+      "url": "https://telangana.gov.in/wp-content/uploads/2023/05/Telangana-Cool-Roof-Policy-2023-2028.pdf"
+    },
+    {
+      "id": "pub-2023-pk-planning-cpima",
+      "year": 2023,
+      "date": "2023-11",
+      "institution": "Planning Commission, Government of Pakistan",
+      "country_or_bloc": "PK",
+      "tier": 1,
+      "title": "Official Briefing on IMF Climate-PIMA (C-PIMA) Action Plan",
+      "takeaway": "Documents Pakistan's reform track to align federal PSDP capital budgeting with IMF C-PIMA standards amid severe fiscal austerity.",
+      "url": "https://pc.gov.pk/web/press/get_press/1108"
+    },
+    {
+      "id": "pub-2024-iki-amaravati-dcs",
+      "year": 2024,
+      "date": "2024-09",
+      "institution": "IKI India & Andhra Pradesh Energy Transition Partners",
+      "country_or_bloc": "IN",
+      "tier": 3,
+      "title": "Amaravati District Cooling System & Andhra Pradesh Cooling Transition Report",
+      "takeaway": "Documents India's first PPP district-cooling BOOT concession (20,000 RT, up to 50% energy & 40% peak-power savings, 350M litres/yr potable water saved) and 475,000 RT statewide potential.",
+      "url": "https://iki-india.com/public/uploads/resources_attachments/1727691362_Amaravati%20DCS%20Report_web.pdf"
+    },
+    {
+      "id": "pub-2025-sg-nea-mees-chiller",
+      "year": 2025,
+      "date": "2025-04",
+      "institution": "National Environment Agency (NEA), Singapore",
+      "country_or_bloc": "SG",
+      "tier": 1,
+      "title": "Aligned 0.63 kW/RT MEES for Industrial Water-Cooled Chilled Water Systems (effective 1 April 2026)",
+      "takeaway": "Legislates a mandatory 0.63 kW/RT chiller efficiency floor harmonized with BCA's commercial code, paired with EDB REG-E grants for early CAPEX.",
+      "url": "https://www.reach.gov.sg/latest-happenings/public-consultations/2024/proposed-changes-to-mees-for-water-cooled-chilled-water-systems-used-for-space-cooling-in-new-industrial-facilities/"
+    },
+    {
+      "id": "pub-2025-wb-ph-ccet-audit",
+      "year": 2025,
+      "date": "2025-04",
+      "institution": "World Bank",
+      "country_or_bloc": "PH",
+      "tier": 2,
+      "title": "Assessment of Philippines Climate Change Expenditure Tagging (CCET) and COA Audit Reforms",
+      "takeaway": "Evaluates how Philippines' CCET Helpdesk and COA Circular 2023-001 strengthen sub-national climate budget integrity (cleaned URL).",
+      "url": "https://documents1.worldbank.org/curated/en/099042925122526939/pdf/BOSIB-248d4871-e13f-4206-9814-4c6f91d43c96.pdf"
+    },
+    {
+      "id": "pub-2025-bd-mof-climate-budget",
+      "year": 2025,
+      "date": "2025-06",
+      "institution": "Finance Division, Ministry of Finance, Bangladesh",
+      "country_or_bloc": "BD",
+      "tier": 1,
+      "title": "Climate Financing for Sustainable Development: Budget Report 2025-26 (8th Edition)",
+      "takeaway": "Tracks BDT 41,208.97 crore (0.66% of GDP) across 25 ministries via iBAS++—South Asia's most consistent national climate budget report, though lacking explicit urban heat sub-codes.",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/4/c8f5d5d0-3c86-4325-9a90-90821aef088d.pdf"
+    },
+    {
+      "id": "pub-2025-tib-bd-climate-governance",
+      "year": 2025,
+      "date": "2025-06",
+      "institution": "Transparency International Bangladesh (TIB)",
+      "country_or_bloc": "BD",
+      "tier": 3,
+      "title": "Executive Summary on Climate Finance Governance in Bangladesh",
+      "takeaway": "Audits 891 BCCT projects: exposes 57.6% NAP shortfall, <1% Gender Action Plan funding, and 41.2% delay rate (+1,020 days avg) on foreign climate projects (cleaned URL).",
+      "url": "https://www.ti-bangladesh.org/images/2025/report/cfg/Executive-Summary-on-Climate-Finance-Governance-in-Bangladesh-En.pdf"
+    },
+    {
+      "id": "pub-2025-wb-16fc-drm-review",
+      "year": 2025,
+      "date": "2025-07",
+      "institution": "World Bank (for 16th Finance Commission)",
+      "country_or_bloc": "IN",
+      "tier": 2,
+      "title": "Disaster Risk Management Financing in India Review (Technical Paper for 16th FC)",
+      "takeaway": "Documents >90% SDRF utilization (FY21-24) vs. just 23.8% SDMF mitigation utilization through March 2024 due to late operational guidelines and weak state project pipelines.",
+      "url": "https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/studies/commission/DRM%20Financing%20in%20India%20Review%20by%20WB.pdf"
+    },
+    {
+      "id": "pub-2025-vn-ncap",
+      "year": 2025,
+      "date": "2025-08",
+      "institution": "Government of Viet Nam & Energy Transition Partnership",
+      "country_or_bloc": "VN",
+      "tier": 1,
+      "title": "Vietnam National Cooling Action Plan (NCAP) Summary",
+      "takeaway": "Quantifies cooling at 71.38 TWh (25.2% of Vietnam's 2022 power), projecting AC load to nearly double by 2030 and reach 203.21 TWh total cooling energy by 2050.",
+      "url": "https://www.energytransitionpartnership.org/wp-content/uploads/2025/08/NCAP_Final_National-Cooling-Action-Plan-Summary_EN.pdf"
+    },
+    {
+      "id": "pub-2025-id-mof-cbt-unfccc",
+      "year": 2025,
+      "date": "2025-09",
+      "institution": "Ministry of Finance, Republic of Indonesia",
+      "country_or_bloc": "ID",
+      "tier": 1,
+      "title": "Indonesia Climate Budget Tagging (2018-2024) and BPDLH Financing Architecture",
+      "takeaway": "Reports average $4.7B/yr (3% of APBN; 54.4% adaptation) under Indonesia's CBT alongside BPDLH's sub-national forestry/disaster financing architecture.",
+      "url": "https://unfccc.int/sites/default/files/resource/BB1.3T_indonesia.pdf"
+    },
+    {
+      "id": "pub-2025-imf-cpima-handbook",
+      "year": 2025,
+      "date": "2025-11",
+      "institution": "International Monetary Fund (IMF)",
+      "country_or_bloc": "Global / Asia",
+      "tier": 2,
+      "title": "C-PIMA Handbook: Climate-Public Investment Management Assessment",
+      "takeaway": "Standardizes the IMF's five-pillar Climate-PIMA diagnostic linking public investment governance and climate budget tagging to concessional RSF financing.",
+      "url": "https://www.elibrary.imf.org/display/book/9798400294105/9798400294105.pdf"
+    },
+    {
+      "id": "pub-2025-id-nap",
+      "year": 2025,
+      "date": "2025-11",
+      "institution": "Government of Indonesia",
+      "country_or_bloc": "ID",
+      "tier": 1,
+      "title": "National Adaptation Plan (NAP) of Indonesia (2025)",
+      "takeaway": "Links MoF Climate Budget Tagging and BPDLH transfers to emerging climate-triggered social cash transfers via Indonesia's national welfare registry (DTKS).",
+      "url": "https://unfccc.int/sites/default/files/resource/NAP_Indonesia__2025__.pdf"
+    },
+    {
+      "id": "pub-2025-sg-climate-vouchers",
+      "year": 2025,
+      "date": "2025-12",
+      "institution": "National Environment Agency (NEA) & PUB, Singapore",
+      "country_or_bloc": "SG",
+      "tier": 1,
+      "title": "Climate Friendly Households Programme (S$400 Climate Vouchers, valid to Dec 2027)",
+      "takeaway": "Direct digital household vouchers for efficient cooling/appliances across HDB and private homes; highlights shared-address limits for multi-tenant units.",
+      "url": "https://www.climate-friendly-households.gov.sg/about/"
+    },
+    {
+      "id": "pub-2026-in-16fc-explanatory-memo",
+      "year": 2026,
+      "date": "2026-02",
+      "institution": "Ministry of Finance, Government of India",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "Explanatory Memorandum on the Recommendations of the Sixteenth Finance Commission (2026-31)",
+      "takeaway": "Formally accepts the ₹2,04,401 crore five-year state disaster corpus (SDRF/SDMF) and tied Urban Local Body grants (50% water/sanitation) through FY 2030-31.",
+      "url": "https://www.indiabudget.gov.in/doc/16fc.pdf"
+    },
+    {
+      "id": "pub-2026-in-16fc-vol1",
+      "year": 2026,
+      "date": "2026-02",
+      "institution": "Sixteenth Finance Commission, Government of India",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "Report of the Sixteenth Finance Commission, Volume I",
+      "takeaway": "Recommends adding heatwaves and lightning to India's nationally notified natural calamities list and sets the ₹2,83,807 crore five-year disaster financing baseline.",
+      "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
+    },
+    {
+      "id": "pub-2026-in-budget-common-cooling",
+      "year": 2026,
+      "date": "2026-02",
+      "institution": "Ministry of Finance / PIB, Government of India",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "Union Budget 2026-27: Scheme Supporting States in Common Cooling Systems",
+      "takeaway": "Announces federal support for states establishing shared/common cooling systems and distribution networks across industrial and urban zones.",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2222931"
+    },
+    {
+      "id": "pub-2026-in-labour-advisory",
+      "year": 2026,
+      "date": "2026-04",
+      "institution": "Ministry of Labour & Employment, Government of India",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "Nationwide Heatwave Advisory to Protect Workers and Labourers (28 April 2026)",
+      "takeaway": "Confirms federal occupational heat protection remains non-binding guidance (rest breaks, hydration, ice packs) without an attached wage-loss compensation budget.",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2256186&reg=3&lang=1"
+    },
+    {
+      "id": "pub-2026-imf-sri-lanka-eff",
+      "year": 2026,
+      "date": "2026-05",
+      "institution": "International Monetary Fund (IMF) / ADB Repository",
+      "country_or_bloc": "LK",
+      "tier": 2,
+      "title": "Sri Lanka: Combined Fifth and Sixth Reviews Under the Extended Fund Facility (PR26/172)",
+      "takeaway": "Unlocks $695M tranche contingent on cost-recovery fuel and electricity pricing, illustrating how sovereign debt restructuring constrains heat-linked utility subsidies.",
+      "url": "https://www.adb.org/sites/default/files/project-documents/56281/56281-002-ld-1180826-en.pdf"
+    },
+    {
+      "id": "pub-2026-bmc-climate-budget",
+      "year": 2026,
+      "date": "2026-06",
+      "institution": "Brihanmumbai Municipal Corporation (BMC)",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "Mumbai Climate Budget Report FY 2026-27",
+      "takeaway": "India's first municipal climate budget expands climate-aligned capex to ₹20,730 crore (43% of ₹48,164.28 cr capital outlay), explicitly flagging urban heat alongside floods.",
+      "url": "https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Environment/Docs/English_CB%20FY%202026-27.pdf"
+    },
+    {
+      "id": "pub-2026-cbga-greenpeace-budget",
+      "year": 2026,
+      "date": "2026-06",
+      "institution": "CBGA, Greenpeace India & BARC Trust",
+      "country_or_bloc": "IN",
+      "tier": 3,
+      "title": "Standing the Heat: An Analysis of Heatwave Financing in India's Union Budget",
+      "takeaway": "Seven-year audit (FY20-27, 130 schemes, 16 ministries): zero dedicated national heat budget, only ~10% of ₹8.57L cr directly heat-relevant, and zero Labour Ministry heat scheme.",
+      "url": "https://www.greenpeace.org/static/planet4-india-stateless/2026/06/50f1c296-standing-the-heat-budget-report.pdf"
+    },
+    {
+      "id": "pub-2026-mha-sdrf-guidelines",
+      "year": 2026,
+      "date": "2026-06",
+      "institution": "Ministry of Home Affairs (Disaster Management Division), India",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "Operational Guidelines for Administration of SDRF and NDRF (2026-27 to 2030-31)",
+      "takeaway": "Codifies 80:20 SDRF/SDMF firewall (prohibiting reallocation), mandatory PFMS-State Treasury integration, 15-day direct transfers, and calamity-wise Major Head 2245 accounting.",
+      "url": "https://ddm.andamannicobar.gov.in/docs/guidelines_sdrf.pdf"
+    },
+    {
+      "id": "pub-2026-wb-livable-future",
+      "year": 2026,
+      "date": "2026-07",
+      "institution": "World Bank",
+      "country_or_bloc": "South Asia",
+      "tier": 2,
+      "title": "A Livable Future: Protecting Jobs and Growth from Extreme Heat in South Asia's Cities",
+      "takeaway": "Quantifies 31M annual full-time jobs lost, ~40% informal heatwave income drops, >10°C nighttime UHI, 50:1 ROI on heat early warning, and India's $1.6T cooling opportunity by 2040.",
+      "url": "https://documents1.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf"
+    },
+    {
+      "id": "pub-2026-sg-bca-ee-study",
+      "year": 2026,
+      "date": "2026-07",
+      "institution": "Building and Construction Authority (BCA), Singapore",
+      "country_or_bloc": "SG",
+      "tier": 1,
+      "title": "New BCA Study Confirms 80% Energy Efficiency Target is Within Reach for Built Environment",
+      "takeaway": "Documents 72% energy-efficiency gains over 2005 baselines in best-in-class buildings and >40 buildings cutting energy up to 50% via Alternative Cooling Technologies.",
+      "url": "https://www1.bca.gov.sg/resources/newsroom/new-bca-study-confirms-80--energy-efficiency-target-is-within-reach-for-singapore-s-built-environment-sector/"
+    },
+    {
+      "id": "pub-2026-ph-ccc-ccet-portal",
+      "year": 2026,
+      "date": "2026-07",
+      "institution": "Climate Change Commission (CCC), Republic of the Philippines",
+      "country_or_bloc": "PH",
+      "tier": 1,
+      "title": "NICCDIES National and Local CCET Compliance Portal (updated 31 July 2026)",
+      "takeaway": "Official compliance portal linking LGU Annual Investment Programs (AIPs) and 5% LDRRMF allocations to DBM budget reviews and COA audits.",
+      "url": "https://niccdies.climate.gov.ph/climate-finance/climate-change-expenditure-tagging"
+    },
+    {
+      "id": "pub-2026-in-lok-sabha-q2541",
+      "year": 2026,
+      "date": "2026-08",
+      "institution": "Ministry of Home Affairs, Government of India (Lok Sabha)",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "Lok Sabha Unstarred Question No. 2541: Declaring Heatwaves as a Natural Disaster (4 Aug 2026)",
+      "takeaway": "Formal parliamentary confirmation that heatwaves and lightning are nationally notified natural calamities (12 to 14 categories), lifting the 10% state-specific SDRF cap.",
+      "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2541_Ql0SOe.pdf?source=lsapps"
+    },
+    {
+      "id": "pub-2026-undp-bma-bangkok",
+      "year": 2026,
+      "date": "2026-10",
+      "institution": "UNDP Thailand & Bangkok Metropolitan Administration (BMA)",
+      "country_or_bloc": "TH",
+      "tier": 2,
+      "title": "Bangkok's Financing Strategy for Tackling Urban Heat Challenges (1 October 2026)",
+      "takeaway": "Maps municipal, grant, concessional, and private financing for Bangkok's 2026 Urban Heat Plan while pinpointing costing and project-preparation bottlenecks.",
+      "url": "https://www.undp.org/thailand/publications/bangkok-financing-strategy-tackling-urban-heat"
+    },
+    {
+      "id": "pub-2026-prayas-heat-notification",
+      "year": 2026,
+      "date": "2026-11",
+      "institution": "Prayas (Energy Group)",
+      "country_or_bloc": "IN",
+      "tier": 3,
+      "title": "Turning Intent into Action: Operationalising the Notification of Heatwaves as a Disaster",
+      "takeaway": "Post-August 2026 operational analysis showing why SDRF/SDMF must address sub-threshold humid heat, warm nights, and informal income drops (up to 16% per 1°C rise).",
+      "url": "https://energy.prayaspune.org/our-work/article-and-blog/heat-notification-implications"
+    },
+    {
+      "id": "pub-2026-seadrif-ph-parametric",
+      "year": 2026,
+      "date": "2026-12",
+      "institution": "SEADRIF & Philippine Bureau of the Treasury (via PreventionWeb)",
+      "country_or_bloc": "PH / ASEAN",
+      "tier": 2,
+      "title": "SEADRIF and Philippine Treasury Launch Three-Year Nationwide Parametric Disaster Insurance (2 Dec 2026)",
+      "takeaway": "Confirms operational regional sovereign parametric risk pooling in Southeast Asia, creating institutional rails that can later integrate heatwave triggers.",
+      "url": "https://www.preventionweb.net/news/seadrif-and-philippine-treasury-launch-nationwide-disaster-insurance-unlock-rapid-funding-and"
+    }
+  ]
+}

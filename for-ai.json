@@ -37,7 +37,7 @@
     "city_profiles": 22,
     "country_snapshots": 7,
     "heatwaves": 10,
-    "sources": 2567,
+    "sources": 2611,
     "studies_graded": 156,
     "learning_questions": 48,
     "solutions": 131,
@@ -59,7 +59,7 @@
   "why_it_helps_you": [
     {
       "title": "You can check it instead of trusting it.",
-      "text": "2,567 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back."
+      "text": "2,611 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back."
     },
     {
       "title": "It says how sure it is.",
@@ -252,6 +252,18 @@
       "format": "HTML"
     },
     {
+      "url": "https://beattheheat.asia/data/static/public-finance-sources.json",
+      "path": "/data/static/public-finance-sources.json",
+      "what": "the documents read on Public finance and procurement, each with its kind and check",
+      "format": "JSON"
+    },
+    {
+      "url": "https://beattheheat.asia/data/static/finance-and-banking-sources.json",
+      "path": "/data/static/finance-and-banking-sources.json",
+      "what": "the documents read on Banks, microfinance and regulators and on Private capital and markets, each with its kind and check",
+      "format": "JSON"
+    },
+    {
       "url": "https://beattheheat.asia/data/core/LOOPS.json",
       "path": "/data/core/LOOPS.json",
       "what": "the vicious cycles",
@@ -383,6 +395,10 @@
       {
         "name": "search_aidmi_corpus",
         "what": "an index of AIDMI's Southasiadisasters.net issues on heat, with short quotes, pages and aidmi.org links; credit AIDMI"
+      },
+      {
+        "name": "search_finance_sources",
+        "what": "the documents read on the three Fund lenses (public finance, banks and regulators, private capital), with each document's kind and check"
       }
     ],
     "rest_routes": [
@@ -421,6 +437,10 @@
       {
         "route": "/v1/aidmi-corpus",
         "what": "AIDMI's heat issues, by q, theme, intervention and group"
+      },
+      {
+        "route": "/v1/finance-sources",
+        "what": "documents on public finance, banks and private capital for heat, by q, page, kind and check"
       },
       {
         "route": "/v1/openapi.json",

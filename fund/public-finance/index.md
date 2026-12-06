@@ -1,0 +1,140 @@
+---
+title: "Public finance and extreme heat: what budgets show, and what they do not yet see"
+url: https://beattheheat.asia/fund/public-finance/
+updated: 2026-12-06
+licence: CC BY 4.0
+---
+
+> How ministries of finance, finance commissions, cities and audits in South and Southeast Asia budget and buy for extreme heat, line by line in their own checked words, with Common Shade's reading of who public budgets do not yet reach, labelled proposals and every document with its check.
+
+[Understand Institutional lenses](https://beattheheat.asia/understand/#lenses)
+
+Fund · Public finance and procurement
+
+# Public finance and extreme heat: what budgets show, and what they do not yet see
+
+Heat reaches treasuries in two ways: through relief and power bills when it strikes, and through the money that could prepare for it. Read in their own words, budgets, finance commissions and audits across South and Southeast Asia show where heat has entered public finance, where it sits inside wider disaster and climate lines, and how money moves, or waits, between a fund and a ward.
+
+How to read these pages
+
+Each line rests on one document, named beside it with its kind: official documents, multilateral, industry or company reports, and independent research. A rule is described as binding only where its own words make it so. A line appears only where the document's own words were found. A document that does not mention heat is not a sign that an institution ignores it: much risk work and spending is not published, and what is missing from public papers may still happen inside institutions.
+
+- Official: Official document: a budget, a finance commission report, a regulator's circular or rules, a standard-setter's framework, or a project record
+- Multilateral or industry: Multilateral, industry or company report: a development bank, the IMF or ILO, a rating agency, a reinsurer or a bank's own disclosure
+- Independent: Independent research: a university, a think tank, an association or the press
+
+**Not advice.** These pages read published documents for understanding. They are not financial, legal, regulatory, credit or investment advice, and nothing here is an offer, a rating or a recommendation to buy, lend or insure.
+
+## Where heat sits in public finance, place by place
+
+Each row is one document and what it shows. Places are listed alphabetically; a missing place means no line from it passed the check yet, not that nothing happens there.
+
+· Official |
+**India** | Sixteenth Finance Commission, 2026 to 2031 | Recommends adding heatwaves and lightning to the national list of disasters. [Sixteenth Finance Commission, Government of India, 2026](https://www.indiabudget.gov.in/doc/16fcvol1.pdf) · Official |
+**India** | Explanatory memorandum on the Commission's report | Records a recommended corpus of ₹2,04,401 crore for the State Disaster Response and Mitigation Funds together, and ₹79,406 crore for the national funds, for 2026-27 to 2030-31. [Ministry of Finance, Government of India, 2026](https://www.indiabudget.gov.in/doc/16fc.pdf) · Official |
+**India** | Answer in Parliament, August 2026 | The Ministry of Home Affairs has included heatwaves and lightning in the list of notified natural calamities, and heat wave mitigation projects are eligible under the disaster mitigation funds. [Ministry of Home Affairs, Government of India (Lok Sabha), 2026](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2541_Ql0SOe.pdf?source=lsapps) · Official |
+**India (Mumbai)** | Municipal climate budget, 2026-27 | An estimated ₹20,730.04 crore of the city's capital expenditure is identified as climate-aligned, and urban heat is named among the city's five key climate risks. [Brihanmumbai Municipal Corporation (BMC), 2026](https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Environment/Docs/English_CB%20FY%202026-27.pdf) · Official |
+**Philippines** | Local climate budget tagging | A joint circular of the budget department, the Climate Change Commission and the local government department introduced local climate budget tagging in 2015, so local governments can code climate-related programmes and projects. [World Bank, 2025](https://documents1.worldbank.org/curated/en/099042925122526939/pdf/BOSIB-248d4871-e13f-4206-9814-4c6f91d43c96.pdf) · Multilateral or industry |
+**Singapore** | Building energy efficiency | The buildings authority reports that its highest-performing buildings have reached a 72% improvement in energy efficiency from 2005 levels, against an 80% target for 2030, and that more than 40 buildings have adopted alternative cooling technologies. [Building and Construction Authority (BCA), Singapore, 2026](https://www1.bca.gov.sg/resources/newsroom/new-bca-study-confirms-80--energy-efficiency-target-is-within-reach-for-singapore-s-built-environment-sector/) · Official |
+**Sri Lanka** | IMF programme review, 2026 | The review gives access to about US$695 million and records that prior actions on restoring fuel and electricity cost-recovery pricing were met. [International Monetary Fund (IMF) / ADB Repository, 2026](https://www.adb.org/sites/default/files/project-documents/56281/56281-002-ld-1180826-en.pdf) · Multilateral or industry |
+**Viet Nam** | National Cooling Action Plan, 2025 | Cooling used 71.38 TWh, 25.2% of the country's generated and purchased power, and the plan expects the sector's emissions to double by 2050. [Government of Viet Nam & Energy Transition Partnership, 2025](https://www.energytransitionpartnership.org/wp-content/uploads/2025/08/NCAP_Final_National-Cooling-Action-Plan-Summary_EN.pdf) · Official |
+
+## India: heat enters the disaster funds, and the question of spending
+
+Naming heat as a disaster opens money for relief and for preparation. How fast the preparation money moves is a separate question.
+
+- A World Bank review prepared for the Commission found that around 23.8% of the State Disaster Mitigation Fund allocated in the previous award period had been used by 31 March 2024. [World Bank (for 16th Finance Commission), 2025](https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/studies/commission/DRM%20Financing%20in%20India%20Review%20by%20WB.pdf) · Multilateral or industry
+- The Commission read States' spending on disaster relief from what they booked under major head 2245 of their accounts, the line that makes relief spending visible. [Sixteenth Finance Commission, Government of India, 2026](https://www.indiabudget.gov.in/doc/16fcvol1.pdf) · Official
+- A 2026 study by the Centre for Budget and Governance Accountability with Greenpeace India tracked ₹8.57 lakh crore across 130 Union schemes and found around 10% allocated to schemes directly relevant to heat. [CBGA, Greenpeace India & BARC Trust, 2026](https://www.greenpeace.org/static/planet4-india-stateless/2026/06/50f1c296-standing-the-heat-budget-report.pdf) · Independent
+- The same study reports that India has no dedicated national budget framework or scheme focused only on heat. [CBGA, Greenpeace India & BARC Trust, 2026](https://www.greenpeace.org/static/planet4-india-stateless/2026/06/50f1c296-standing-the-heat-budget-report.pdf) · Independent
+- Prayas notes that heat stress comes from humidity, warm nights and long exposure, not maximum daytime temperature alone, and that a singular focus on heatwave thresholds can miss it. [Prayas (Energy Group), 2026](https://energy.prayaspune.org/our-work/article-and-blog/heat-notification-implications) · Independent
+- It cites studies suggesting that a 1 °C rise in mean temperature can reduce the incomes of informal workers by up to 16%. [Prayas (Energy Group), 2026](https://energy.prayaspune.org/our-work/article-and-blog/heat-notification-implications) · Independent
+
+## From allocation to delivery
+
+Money allocated is not money spent. Audits and reviews show where it slows.
+
+- Transparency International Bangladesh's 2025 study of climate finance found that 21 of 51 internationally funded projects it examined were extended, with their average duration rising from 1,958 to 2,978 days. [Transparency International Bangladesh (TIB), 2025](https://www.ti-bangladesh.org/images/2025/report/cfg/Executive-Summary-on-Climate-Finance-Governance-in-Bangladesh-En.pdf) · Independent
+- The same study examined 891 projects under the Bangladesh Climate Change Trust. [Transparency International Bangladesh (TIB), 2025](https://www.ti-bangladesh.org/images/2025/report/cfg/Executive-Summary-on-Climate-Finance-Governance-in-Bangladesh-En.pdf) · Independent
+
+## Buying cooling at public scale
+
+Where subsidies meet budget limits, public buyers shape markets through concessions, codes and their own buildings.
+
+- Andhra Pradesh tendered district cooling for its government complex in 2018 as a 32-year public-private concession for 20,000 RT; Tabreed was selected and the concession was signed in 2019. [IKI India & Andhra Pradesh Energy Transition Partners, 2024](https://iki-india.com/public/uploads/resources_attachments/1727691362_Amaravati%20DCS%20Report_web.pdf) · Independent
+- Tabreed committed to design the system for a 50% reduction in electricity demand for cooling. [IKI India & Andhra Pradesh Energy Transition Partners, 2024](https://iki-india.com/public/uploads/resources_attachments/1727691362_Amaravati%20DCS%20Report_web.pdf) · Independent
+- The same document records a 32-year concession, secured in 2023, for 125,000 RT of district cooling at Hyderabad. [IKI India & Andhra Pradesh Energy Transition Partners, 2024](https://iki-india.com/public/uploads/resources_attachments/1727691362_Amaravati%20DCS%20Report_web.pdf) · Independent
+
+## Who public budgets reach, and who they do not yet reach
+
+Heat costs fall hardest where public money is thinnest.
+
+- The World Bank's A Livable Future reports that informal workers' earnings fall about 40 percent during a heatwave. [World Bank, 2026](https://documents1.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf) · Multilateral or industry
+- It finds that almost 250 million people across South Asia live in informal housing that provides essentially no protection from heat. [World Bank, 2026](https://documents1.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf) · Multilateral or industry
+- It reports that heat early warning systems have a benefit-cost ratio of 50:1 in Indian cities. [World Bank, 2026](https://documents1.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf) · Multilateral or industry
+- In April 2026 India's Ministry of Labour and Employment issued a nationwide heatwave advisory for workers, setting out measures such as rescheduled working hours, drinking water, rest areas and cooling of workplaces. [Ministry of Labour & Employment, Government of India, 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2256186&reg=3&lang=1) · Official
+
+## What these documents do not yet see
+
+Common Shade's reading, not the documents'
+
+- In the budgets read here, heat mostly sits inside wider lines: disaster relief, climate tags, power subsidies. Naming heat as a disaster makes relief possible; a line that tracks what is spent on preparing for heat, from allocation to delivery, is harder to find. [Plan a heat response](https://beattheheat.asia/plan/) · [Where heat's costs land](https://beattheheat.asia/heat-economy/where-costs-land/)
+- Relief money moves when a disaster is declared. Preparation money, for cool roofs, shade, shelters and warnings, depends on projects being ready and audit rules being clear, which is where local governments say they need help. [Solutions library](https://beattheheat.asia/solutions/) · [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/)
+- Most of the people heat harms most are outside the budget lines read here: informal and outdoor workers, tenants in informal settlements, small towns without credit ratings, rural clinics, persons with disabilities and the women who carry care through hot weeks. [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/) · [Disability and extreme heat](https://beattheheat.asia/heat-and-disability/) · [Care through heat](https://beattheheat.asia/care-through-heat/)
+- Heat pushes power demand up just as it pushes earnings down, so treasuries feel it on both sides: in the cost of keeping power on, and in the incomes and taxes that fall. [Heat as an economic risk](https://beattheheat.asia/heat-economic-risk/) · [Who could help a household through a hot season](https://beattheheat.asia/social-protection/)
+
+## Proposals, not findings
+
+Options the documents point to. None is tested here, and none is a recommendation.
+
+- A heat or cooling sub-code inside the financial management systems treasuries already run, so spending on preparation can be followed from allocation to delivery.
+- Ready-made project designs for heat mitigation that local governments can adapt, so mitigation windows can be spent without fear of audit findings.
+- Public buildings, schools and clinics as first buyers of passive cooling and efficient fans and chillers, with codes linked to building permits.
+- Moving part of emergency spending toward arrangements agreed before the heat: early warning, targeted cooling support for households and co-funded wage protection for informal workers.
+
+## Limits
+
+- This is a reading of published documents, not a survey of what institutions do. Much budgeting, lending and risk work is not public.
+- This collection is not exhaustive, and it is weighted to documents in English. A line appears only where the document's own words were found.
+- Figures stay in their source's frame and currency: an allocation is not spending, a target is not an outcome, a fund's size is not money reaching people, and none is added to another or converted.
+- Places, institutions, funds and companies are not compared or ranked, and no document is a measure of a country's preparedness.
+
+The other lenses on money: [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/) · [Private capital and markets](https://beattheheat.asia/fund/private-capital/) · Read beside this: [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) · [Heat Opportunities](https://beattheheat.asia/opportunities/) · [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/) · [Institutional lenses](https://beattheheat.asia/understand/#lenses)
+
+## The documents, checked one by one
+
+Every document behind this page, with its kind. A document is linked once it opened and its own words were found there. 19 of 30 are checked so far; the list is also [open data](https://beattheheat.asia/data/static/public-finance-sources.json).
+
+- How Is India Adapting to Heatwaves? An Assessment of Heat Action Plans Centre for Policy Research (CPR) · 2023 · Independent · Not yet confirmed: could not be checked automatically
+- COA Circular No. 2023-001: Audit Guidelines for CCET-Tagged Programs under the GAA Commission on Audit (COA), Republic of the Philippines · 2023 · Official · Not yet confirmed: could not be checked automatically
+- Telangana State Cool Roof Policy 2023-2028 Government of Telangana (MA&UD Department) · 2023 · Official · Not yet confirmed: could not be checked automatically
+- Official Briefing on IMF Climate-PIMA (C-PIMA) Action Plan Planning Commission, Government of Pakistan · 2023 · Official · Not yet confirmed: could not be checked automatically
+- [Amaravati District Cooling System & Andhra Pradesh Cooling Transition Report](https://iki-india.com/public/uploads/resources_attachments/1727691362_Amaravati%20DCS%20Report_web.pdf) IKI India & Andhra Pradesh Energy Transition Partners · 2024 · Independent · Opened and checked
+- [Climate Financing for Sustainable Development: Budget Report 2025-26 (8th Edition)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/4/c8f5d5d0-3c86-4325-9a90-90821aef088d.pdf) Finance Division, Ministry of Finance, Bangladesh · 2025 · Official · Opened and checked
+- [National Adaptation Plan (NAP) of Indonesia (2025)](https://unfccc.int/sites/default/files/resource/NAP_Indonesia__2025__.pdf) Government of Indonesia · 2025 · Official · Opened and checked
+- [Vietnam National Cooling Action Plan (NCAP) Summary](https://www.energytransitionpartnership.org/wp-content/uploads/2025/08/NCAP_Final_National-Cooling-Action-Plan-Summary_EN.pdf) Government of Viet Nam & Energy Transition Partnership · 2025 · Official · Opened and checked
+- C-PIMA Handbook: Climate-Public Investment Management Assessment International Monetary Fund (IMF) · 2025 · Multilateral or industry · Not yet confirmed: could not be checked automatically
+- Indonesia Climate Budget Tagging (2018-2024) and BPDLH Financing Architecture Ministry of Finance, Republic of Indonesia · 2025 · Official · Not yet confirmed: could not be checked automatically
+- [Climate Friendly Households Programme (S$400 Climate Vouchers, valid to Dec 2027)](https://www.climate-friendly-households.gov.sg/about/) National Environment Agency (NEA) & PUB, Singapore · 2025 · Official · Opened and checked
+- Aligned 0.63 kW/RT MEES for Industrial Water-Cooled Chilled Water Systems (effective 1 April 2026) National Environment Agency (NEA), Singapore · 2025 · Official · Not yet confirmed: could not be checked automatically
+- [Executive Summary on Climate Finance Governance in Bangladesh](https://www.ti-bangladesh.org/images/2025/report/cfg/Executive-Summary-on-Climate-Finance-Governance-in-Bangladesh-En.pdf) Transparency International Bangladesh (TIB) · 2025 · Independent · Opened and checked
+- [Assessment of Philippines Climate Change Expenditure Tagging (CCET) and COA Audit Reforms](https://documents1.worldbank.org/curated/en/099042925122526939/pdf/BOSIB-248d4871-e13f-4206-9814-4c6f91d43c96.pdf) World Bank · 2025 · Multilateral or industry · Opened and checked
+- [Disaster Risk Management Financing in India Review (Technical Paper for 16th FC)](https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/studies/commission/DRM%20Financing%20in%20India%20Review%20by%20WB.pdf) World Bank (for 16th Finance Commission) · 2025 · Multilateral or industry · Opened and checked
+- [Mumbai Climate Budget Report FY 2026-27](https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Environment/Docs/English_CB%20FY%202026-27.pdf) Brihanmumbai Municipal Corporation (BMC) · 2026 · Official · Opened and checked
+- [New BCA Study Confirms 80% Energy Efficiency Target is Within Reach for Built Environment](https://www1.bca.gov.sg/resources/newsroom/new-bca-study-confirms-80--energy-efficiency-target-is-within-reach-for-singapore-s-built-environment-sector/) Building and Construction Authority (BCA), Singapore · 2026 · Official · Opened and checked
+- [Standing the Heat: An Analysis of Heatwave Financing in India's Union Budget](https://www.greenpeace.org/static/planet4-india-stateless/2026/06/50f1c296-standing-the-heat-budget-report.pdf) CBGA, Greenpeace India & BARC Trust · 2026 · Independent · Opened and checked
+- NICCDIES National and Local CCET Compliance Portal (updated 31 July 2026) Climate Change Commission (CCC), Republic of the Philippines · 2026 · Official · Not yet confirmed: could not be checked automatically
+- [Sri Lanka: Combined Fifth and Sixth Reviews Under the Extended Fund Facility (PR26/172)](https://www.adb.org/sites/default/files/project-documents/56281/56281-002-ld-1180826-en.pdf) International Monetary Fund (IMF) / ADB Repository · 2026 · Multilateral or industry · Opened and checked
+- [Union Budget 2026-27: Scheme Supporting States in Common Cooling Systems](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2222931) Ministry of Finance / PIB, Government of India · 2026 · Official · Opened and checked
+- [Explanatory Memorandum on the Recommendations of the Sixteenth Finance Commission (2026-31)](https://www.indiabudget.gov.in/doc/16fc.pdf) Ministry of Finance, Government of India · 2026 · Official · Opened and checked
+- Operational Guidelines for Administration of SDRF and NDRF (2026-27 to 2030-31) Ministry of Home Affairs (Disaster Management Division), India · 2026 · Official · Not yet confirmed: could not be checked automatically
+- [Lok Sabha Unstarred Question No. 2541: Declaring Heatwaves as a Natural Disaster (4 Aug 2026)](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2541_Ql0SOe.pdf?source=lsapps) Ministry of Home Affairs, Government of India (Lok Sabha) · 2026 · Official · Opened and checked
+- [Nationwide Heatwave Advisory to Protect Workers and Labourers (28 April 2026)](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2256186&reg=3&lang=1) Ministry of Labour & Employment, Government of India · 2026 · Official · Opened and checked
+- [Turning Intent into Action: Operationalising the Notification of Heatwaves as a Disaster](https://energy.prayaspune.org/our-work/article-and-blog/heat-notification-implications) Prayas (Energy Group) · 2026 · Independent · Opened and checked
+- SEADRIF and Philippine Treasury Launch Three-Year Nationwide Parametric Disaster Insurance (2 Dec 2026) SEADRIF & Philippine Bureau of the Treasury (via PreventionWeb) · 2026 · Multilateral or industry · Not yet confirmed: could not be checked automatically
+- [Report of the Sixteenth Finance Commission, Volume I](https://www.indiabudget.gov.in/doc/16fcvol1.pdf) Sixteenth Finance Commission, Government of India · 2026 · Official · Opened and checked
+- Bangkok's Financing Strategy for Tackling Urban Heat Challenges (1 October 2026) UNDP Thailand & Bangkok Metropolitan Administration (BMA) · 2026 · Multilateral or industry · Not yet confirmed: could not be checked automatically
+- [A Livable Future: Protecting Jobs and Growth from Extreme Heat in South Asia's Cities](https://documents1.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf) World Bank · 2026 · Multilateral or industry · Opened and checked
+
+---
+Human edition: https://beattheheat.asia/fund/public-finance/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
