@@ -60,7 +60,7 @@
    "Refinance Scheme for Environment Friendly Products/Projects/Initiatives (BDT 04 billion)": false
   },
   "around": [],
-  "opening": "This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 2165770901006934006 . This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 10812410397311639446."
+  "opening": "This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 2165770900994374868 . This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 10812410397311639446."
  },
  "fin-2024-rbi-climate-vast": {
   "url": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=22327",
@@ -405,7 +405,7 @@
    "impair asset quality, reduce collateral values": false
   },
   "around": [],
-  "opening": "This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 2165770901006986518 . This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 462683188214084305 ."
+  "opening": "This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 2165770900136934229 . This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 462683188214084305 ."
  },
  "fin-2025-asean-taxonomy-v4": {
   "url": "https://asean.org/asean-taxonomy-board-releases-complete-version-of-asean-taxonomy-for-sustainable-finance/",
@@ -593,7 +593,7 @@
   "status": "BLOCKED",
   "http": 403,
   "checked": "2026-12-06",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261206064015/https://www.coa.gov.ph/wpfd_file/coa-circular-no-2023-001-april-18-2023/",
   "title": "",
   "found": {
    "COA Circular No. 2023-001": false
@@ -603,16 +603,16 @@
  },
  "pub-2023-telangana-cool-roof": {
   "url": "https://telangana.gov.in/wp-content/uploads/2023/05/Telangana-Cool-Roof-Policy-2023-2028.pdf",
-  "status": "OK",
-  "http": 200,
+  "status": "FAIL",
+  "http": "timeout",
   "checked": "2026-12-06",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261206064048/https://telangana.gov.in/wp-content/uploads/2023/05/Telangana-Cool-Roof-Policy-2023-2028.pdf",
   "title": "",
   "found": {
    "Telangana State Cool Roof": false
   },
   "around": [],
-  "opening": "SOLAR\u0001REFLECTANCE The\u0001Fraction\u0001of\u0001 solar\u0001energy\u0001that\u0001is\u0001 reflected\u0001by\u0001the\u0001roof THERMAL\u0001EMITTANCE The\u0001Relative\u0001ability of\u0001the\u0001roof\u0001surface to\u0001radiate\u0001heat Some\u0001Heat\u0001is\u0001absorbed by\u0001the\u0001roof\u0001and\u0001 transferred\u0001into\u0001the\u0001building\u0001 SOLAR\u0001ENERGY HEATS\u0001THE ROOF\u0001SURFACE"
+  "opening": " SOLAR\u0001REFLECTANCE The\u0001Fraction\u0001of\u0001 solar\u0001energy\u0001that\u0001is\u0001 reflected\u0001by\u0001the\u0001roof THERMAL\u0001EMITTANCE The\u0001Relative\u0001ability of\u0001the\u0001roof\u0001surface to\u0001radiate\u0001heat Some\u0001Heat\u0001is\u0001absorbed by\u0001the\u0001roof\u0001and\u0001 transferred\u0001into\u0001the\u0001building\u0001 SOLAR\u0001ENERGY HEATS\u0001THE ROOF\u0001SURFACE"
  },
  "pub-2023-pk-planning-cpima": {
   "url": "https://pc.gov.pk/web/press/get_press/1108",
@@ -625,7 +625,7 @@
    "Official Briefing on IMF": false
   },
   "around": [],
-  "opening": ""
+  "opening": " Ministry of Planning,Development & Special Initiatives --> Downloads | Public Complaints | Newsletter | Employees Welfare | PPMI | GB | Public Notice | Career | Trainings | Publications | Pensioner Cell | Telephone Directory | Contact Us --> --> Ministry of Planning Development & Special Initiatives ABOUT Senior Management The Ministry Organogram Composition of CDWP Legislation Acts Ordinance Rules Draft Legislation Notifications Circulars Draft for discussion Development Hub New Initiatives Development Awards Pakistan Innovation Fund (PIF) Champions of Reforms Uplift of 20 Poorest Districts Gender Unit 5E's Framework Technical Support Technical Matters Economic Matters PPRA Active Tenders All Tenders Sector Wise Organization Wise Tenders History All Tenders Sector Wise Organization Wise Training Need Assessment Form PSDP+ Registration Guidelines For Registration ECO RPC 33 RPC 32 RPC RPC LOGIN CPEC SDGs Deworming Initiative PIDE Projects Intelligent Project Automation System Completed Projects PSDP Projects Minister's Youth Initiatives Policies Draft Policies Archive Policies Policies and Plans Bilateral Agreements Data and Statistics Data Statistics Resource Center Trainings Foreign Trainings Local Trainings Downloads Pc-Form Pensioner Cell HEC Digital Library Publications Blog MEDIA CELL Minister's Talks Speeches Presentations/Transcript Videos PodCasts Twitter Space mhGAP Guide SpokesPerson Profile Overseas Facilitation Officer Press releases Pictures Videos Event Galler"
  },
  "pub-2024-iki-amaravati-dcs": {
   "url": "https://iki-india.com/public/uploads/resources_attachments/1727691362_Amaravati%20DCS%20Report_web.pdf",
@@ -655,7 +655,7 @@
   "status": "OK",
   "http": 200,
   "checked": "2026-12-06",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261206064624/https://www.reach.gov.sg/latest-happenings/public-consultations/2024/proposed-changes-to-mees-for-water-cooled-chilled-water-systems-used-for-space-cooling-in-new-industrial-facilities/",
   "title": "Proposed changes to MEES for water-cooled chilled water systems used for space cooling in new industrial facilities | REACH (Reaching Everyone for Active Citizenry @ Home)",
   "found": {
    "Aligned 0.63 kW/RT MEES": false
@@ -751,7 +751,7 @@
   "status": "OK",
   "http": 200,
   "checked": "2026-12-06",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261206064645/https://unfccc.int/sites/default/files/resource/BB1.3T_indonesia.pdf",
   "title": "",
   "found": {
    "Indonesia Climate Budget Tagging": false
