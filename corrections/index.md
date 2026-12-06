@@ -35,6 +35,14 @@ The page changes, the change is listed below, and older figures are kept as supe
 
 ## What we have corrected
 
+- 6 December 2026 · From seed to plate: extreme heat in the food system (what heat takes from farms), Signals: heat, lost wages and kidney symptoms among informal workers in India
+
+**What was wrong.** A line said nearly a fifth of the informal worker households IIED surveyed in three Indian cities reported symptoms of acute kidney injury. IIED's report says 18.7% of workers reported symptoms consistent with acute kidney injury: a symptom survey of workers, not a diagnosis, and not a count of households.
+
+**What changed.** The line now gives the report's own words, names the three cities (Agra, Ajmer and Delhi) and says it is a symptom survey, not a diagnosis. The Signals record says the same. The line on lost wages now gives the report's figures, 15.59 billion workdays and US$78.02 billion a year, close to 2% of GDP.
+
+We are sorry. A symptom is not a diagnosis, and readers weighing kidney harm from heat deserve the study's own care with that difference.
+
 - 6 December 2026 · Workplace heat law in Asia: a practical guide (Thailand)
 
 **What was wrong.** A line said Thailand had amended its workplace requirements on heat, noise and lighting. The source it rested on describes an amendment to how heat, noise and lighting at work are measured.

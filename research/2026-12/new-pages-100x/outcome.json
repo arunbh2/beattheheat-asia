@@ -1,5 +1,5 @@
 {
- "about": "Leads behind the newest pages examined in Phases 1 and 2 of briefs/new-pages-100x-prompt.md, and why no Signals record was written. The rule (the owner's choice, 6 December 2026): a record only where heat is in the document's own text. Read by tools/new-reads.js --leads, which shows each examined lead with its outcome. The financial regulators' leads are in research/2026-12/signals-regulators/outcome.json.",
+ "about": "Leads behind the newest pages examined in Phases 1 and 2 (the money pages, the system lenses and Heat and security) of briefs/new-pages-100x-prompt.md, and why no Signals record was written. The rule (the owner's choice, 6 December 2026): a record only where heat is in the document's own text. Read by tools/new-reads.js --leads, which shows each examined lead with its outcome. The financial regulators' leads are in research/2026-12/signals-regulators/outcome.json.",
  "checked": "2026-12-06",
  "leads": [
   {
@@ -50,6 +50,27 @@
    "outcome": "analysis, not a commitment",
    "note": "Prayas's article is the primary text itself and its lines passed. It analyses how notifying heatwaves as a disaster could be put into practice; the commitment it discusses (heatwaves among notified calamities) is already on the page from the Ministry of Home Affairs' answer in Parliament. No separate record.",
    "next": "None: kept as analysis on the page."
+  },
+  {
+   "id": "sec-2025-india-rs-q926",
+   "probe": "sec-2025-india-rs-q926",
+   "outcome": "answer read, heat not singled out",
+   "note": "The Ministry of Defence's written answer in the Rajya Sabha (July 2025) says weather analysis is part of every mission plan and that climate change challenges platforms and personnel in hostile weather at sea. It does not single out heat, and it commits to no dated step on heat. The page says so in its line. No record.",
+   "next": "None, unless a later answer names heat."
+  },
+  {
+   "id": "sec-2025-australia-senate-oni",
+   "probe": "nx-au-senate-cra",
+   "outcome": "report page read, heat not named",
+   "note": "The committee's report page (staged as nx-au-senate-cra) opened; the probe found the inquiry's name but not heat, heatwave or extreme heat. A committee report recommends to government and commits no one to a dated step, so Signals has nothing to follow. No line rests on it.",
+   "next": "Read the report's chapters for heat, and the government's response once tabled."
+  },
+  {
+   "id": "esc-report",
+   "probe": "esc-report",
+   "outcome": "report, not a commitment",
+   "note": "ESCAP's Asia-Pacific Disaster Report 2025 is read on /rising-heat-rising-risk/ and /heat-and-security/; its heat lines passed. Its three ESCAP initiatives are labelled proposals on the page. It commits no government to a dated step. No record.",
+   "next": "None: kept as a report on the page; an initiative becomes a record only once a government or ESCAP adopts it with a date."
   }
  ]
 }

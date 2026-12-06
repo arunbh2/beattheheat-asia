@@ -12,6 +12,9 @@ const SC = require("./signals-context.js");
 const LISTS = [["cooling-trap-sources", "Cooling markets, refrigerants and passive cooling"], ["food-and-agriculture-sources", "Extreme heat in the food system: seeds, livestock, cold chains and food prices"]];
 
 function documents(ROOT) {
+  return FL.withPrimaries(base(ROOT), FL.primaries(T, d => d.page === "/understand/cooling-trap/" ? "cooling-trap-sources" : "food-and-agriculture-sources"));
+}
+function base(ROOT) {
   return LISTS.flatMap(([f]) => { const j = JSON.parse(fs.readFileSync(path.join(ROOT, "research", "2026-12", "system-lenses", `${f}-as-shared.json`), "utf8")); return j.sources.map(s => Object.assign({ list: f, page: j._meta.target_page }, s)); })
     .map(s => { const sid = T.id(s.id), g = G.get(sid);
       const status = g && (G.passed(sid) || G.found(sid, (g.expect || []).slice(0, 1))) ? "checked" : "not confirmed";

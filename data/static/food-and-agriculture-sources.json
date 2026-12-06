@@ -9,7 +9,7 @@
    "2": "Multilateral or research-network report: a development bank, a UN programme, an intergovernmental centre or a CGIAR or international institute synthesis",
    "3": "Independent research: a peer-reviewed study, a field evaluation, a university or a think tank"
   },
-  "records": 32
+  "records": 34
  },
  "sources": [
   {
@@ -75,6 +75,19 @@
    "tier": 2,
    "page": "https://beattheheat.asia/understand/food-and-agriculture/",
    "url": "https://documents1.worldbank.org/curated/en/099920011222212474/pdf/P15743300f4cc10380b9f6051f8e7ed1147.pdf",
+   "check": "checked"
+  },
+  {
+   "id": "nx-nsu-poultry-abstract",
+   "title": "Saving the Poultry Industry in Bangladesh: Appropriate Technology for Controlling the Ambient Temperature of Poultry Sheds with Corrugated-Iron Roof by Paint Coating (abstract as registered with Crossref)",
+   "institution": "Journal of Development and Social Engineering, via Crossref",
+   "place": "",
+   "year": 2023,
+   "date": "",
+   "kind": "Independent",
+   "tier": 3,
+   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "url": "https://api.crossref.org/works/10.3126/jdse.v9i01.70609",
    "check": "checked"
   },
   {
@@ -387,6 +400,19 @@
    "tier": 2,
    "page": "https://beattheheat.asia/understand/food-and-agriculture/",
    "url": "https://www.iied.org/extreme-heat-costing-indian-workers-billions-lost-wages",
+   "check": "checked"
+  },
+  {
+   "id": "nx-iied-too-hot",
+   "title": "Too hot to work, too poor to rest: quantifying the cost of heat-related loss and damage for India's informal workers (report)",
+   "institution": "International Institute for Environment and Development (IIED)",
+   "place": "",
+   "year": 2026,
+   "date": "",
+   "kind": "Independent",
+   "tier": 3,
+   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "url": "https://www.iied.org/sites/default/files/pdfs/2026-07/22750iied.pdf",
    "check": "checked"
   },
   {

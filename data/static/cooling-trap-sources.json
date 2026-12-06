@@ -9,7 +9,7 @@
    "2": "Multilateral or research-network report: a development bank, a UN programme, an intergovernmental centre or a CGIAR or international institute synthesis",
    "3": "Independent research: a peer-reviewed study, a field evaluation, a university or a think tank"
   },
-  "records": 30
+  "records": 31
  },
  "sources": [
   {
@@ -374,6 +374,19 @@
    "tier": 3,
    "page": "https://beattheheat.asia/understand/cooling-trap/",
    "url": "https://iecc.gspp.berkeley.edu/resources/reports/beating-the-heat-ac-efficiency-standards/",
+   "check": "checked"
+  },
+  {
+   "id": "nx-iecc-ac-paper",
+   "title": "Beating the heat: how air conditioner efficiency standards help India avert power shortages and cut consumer bills (working paper, May 2026)",
+   "institution": "India Energy and Climate Center, UC Berkeley",
+   "place": "",
+   "year": 2026,
+   "date": "",
+   "kind": "Independent",
+   "tier": 3,
+   "page": "https://beattheheat.asia/understand/cooling-trap/",
+   "url": "https://iecc.gspp.berkeley.edu/wp-content/uploads/2026/05/IECC-Beating-the-Heat-AC-Efficiency-Report-May26.pdf",
    "check": "checked"
   },
   {

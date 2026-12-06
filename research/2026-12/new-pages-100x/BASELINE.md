@@ -117,7 +117,57 @@ Sources by kind of document:
 
 Open leads (`node tools/new-reads.js --leads`): none.
 
+## The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia (/understand/cooling-trap/)
+
+Primary-text pass: Phase 2.
+
+- Lines written: 23.
+- As first published: 21 shown, 1 held back; the shown lines rest on 18 primary text, 2 publication page, 1 copy of the primary text.
+- With the primary-text pass: 21 shown, 1 held back, 1 replaced by a line read from the primary text; the shown lines rest on 19 primary text, 1 publication page, 1 copy of the primary text. A line read from the primary text replaces the summary's line only once its own terms are found.
+
+Sources by kind of document:
+
+- Primary text (18): cool-2019-moefcc-icap, cool-2023-unep-clasp-sea-dumping, cool-2024-th-dede-meps, cool-2024-wb-ifc-cooler-finance, cool-2025-bee-dcs-roadmap, cool-2025-ceew-ac-technician-skilling, cool-2025-derc-tpddl-dsm, cool-2025-ieefa-india-peak-power, cool-2025-unep-global-cooling-watch, cool-2025-voltas-annual-report, cool-2025-wb-cooler-bangkok, cool-2026-ace-asean-gpp-rac, cool-2026-eesl-corporate-presentation, cool-2026-iea-india-night-cooling, cool-2026-niti-buildings-netzero, hr-cooling, nx-iecc-ac-paper, src-gl-l3-s13
+- Publication page (2): cool-2025-clasp-india-iseer-2026, cool-2026-iecc-berkeley-india-ac
+- Copy of the primary text (1): pub-2025-vn-ncap
+
+Held back until their terms are found:
+
+- cool-2026-iea-india-night-cooling: 270 GW
+
+Open leads (`node tools/new-reads.js --leads`): none.
+
+## From seed to plate: extreme heat across South and Southeast Asia's food system (/understand/food-and-agriculture/)
+
+Primary-text pass: Phase 2.
+
+- Lines written: 34.
+- As first published: 30 shown, 1 held back; the shown lines rest on 28 primary text, 2 publication page.
+- With the primary-text pass: 31 shown, 0 held back, 3 replaced by a line read from the primary text; the shown lines rest on 30 primary text, 1 copy of the primary text. A line read from the primary text replaces the summary's line only once its own terms are found.
+
+Sources by kind of document:
+
+- Primary text (22): agri-2022-cimmyt-wheat-vs-heat, agri-2022-icar-crida-heatwave, agri-2022-jvas-murrah-buffalo-thi, agri-2022-usda-fas-india-wheat, agri-2024-adb-climate-report, agri-2024-frontiers-bd-aquaculture, agri-2024-icrier-post-harvest-loss, agri-2024-mrc-mekong-fisheries, agri-2024-preethi-rwbcis-maharashtra, agri-2024-wb-esmap-offgrid-cooling, agri-2025-cgiar-odisha-seeds, agri-2025-giz-hp-solar-cold-storage, agri-2025-icrisat-dryland-crops, agri-2025-nccd-cold-chain-transition, agri-2025-rbi-vegetable-inflation, agri-2026-cetex-india-food-inflation, agri-2026-fao-cambodia-asis, agri-2026-fao-wmo-extreme-heat, agri-2026-irri-hybrid-rice, agri-2026-lok-sabha-q25-pmfby, agri-2026-unep-india-cold-chain, nx-iied-too-hot
+- Publication page (2): agri-2024-nsu-poultry-roof-paint, agri-2026-iied-informal-wages-kidney
+- Copy of the primary text (1): nx-nsu-poultry-abstract
+
+Open leads (`node tools/new-reads.js --leads`): none.
+
+## Heat and security: what defence documents see, and what they miss (/heat-and-security/)
+
+Primary-text pass: Phase 2.
+
+- Lines written: 19.
+- As first published: 19 shown, 0 held back; the shown lines rest on 19 primary text.
+- With the primary-text pass: 19 shown, 0 held back, 0 replaced by a line read from the primary text; the shown lines rest on 19 primary text. A line read from the primary text replaces the summary's line only once its own terms are found.
+
+Sources by kind of document:
+
+- Primary text (13): sec-2021-odni-nie, sec-2021-uk-ir, sec-2022-uscc-china-energy, sec-2023-eu-nexus, sec-2023-singapore-hrpc, sec-2024-dod-cap, sec-2024-india-pib-heatclothing, sec-2024-nato-impact, sec-2025-germany-nike, sec-2025-india-rs-q926, sec-2025-netherlands-nctv, sec-2026-uk-five-eyes-tor, src-hi-vecellio2022
+
+Open leads (`node tools/new-reads.js --leads`): sec-2025-india-rs-q926 (Government of India, Ministry of Defence (Rajya Sabha), 2025); sec-2025-australia-senate-oni (Parliament of Australia (Senate Environment & Communications Committee), 2025); esc-report (United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), 2025).
+
 ## Not yet counted
 
 - Reader questions (research step 4: the four reader groups' questions mapped to each page) come with the decision tools in Phase 3.
-- The systems and report pages join this inventory in the rest of Phase 2.
+- The report pages join this inventory in the rest of Phase 2.
