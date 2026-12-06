@@ -35,7 +35,8 @@ const PAGES = [
   { slug: T.ESG.slug, title: T.ESG.title, sections: T.ESG_SECTIONS },
   { slug: T.LAW.slug, title: T.LAW.title, sections: T.LAW_SECTIONS, countries: true }
 ];
-const first = list => list.filter(c => !c.over && !c.src.every(s => s.startsWith("nx-")));
+// the lines as first published: no replacing line, and each line read only through its first-published sources
+const first = list => list.filter(c => !c.over && !c.src.every(s => s.startsWith("nx-"))).map(c => Object.assign({}, c, { src: c.src.filter(s => !s.startsWith("nx-")) }));
 function count(P) {
   const all = P.sections.flatMap(s => s.list), was = T.gate(first(all)).shown, now = T.gate(all).shown;
   const ids = [...new Set(all.flatMap(c => c.src))], by = {};
@@ -65,7 +66,7 @@ for (const p of pages) {
   md.push(`## ${p.title} (/${p.slug}/)`, "",
     `- Lines written: ${p.lines}.`,
     `- As first published: ${p.first_published.shown} shown, ${p.first_published.held} held back; the shown lines rest on ${kinds(p.first_published.rests_on)}.`,
-    `- With the primary-text pass: ${p.after_phase_1.shown} shown, ${p.after_phase_1.held} held back; the shown lines rest on ${kinds(p.after_phase_1.rests_on)}. A line read from the primary text replaces the summary's line only once its own terms are found.`, "",
+    `- With the primary-text pass: ${p.after_phase_1.shown} shown, ${p.after_phase_1.held} held back, ${p.lines - p.after_phase_1.shown - p.after_phase_1.held} replaced by a line read from the primary text; the shown lines rest on ${kinds(p.after_phase_1.rests_on)}. A line read from the primary text replaces the summary's line only once its own terms are found.`, "",
     `Sources by kind of document:`, "", ...Object.entries(p.sources).map(([k, v]) => `- ${KIND[k] || k} (${v.length}): ${v.join(", ")}`), "");
   if (p.after_phase_1.held_lines.length) md.push(`Held back until their terms are found:`, "", ...p.after_phase_1.held_lines.map(h => `- ${h.source}: ${h.terms.join(" + ")}`), "");
   if (p.countries) md.push(`Covered countries with a row (the countries the open data reads, alphabetical; a missing row describes this page, not the country):`, "",

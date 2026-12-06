@@ -38,7 +38,7 @@ const SRC = {
 const PROBE = {
   "nx-in-pib": ["21 NOV 2025", "21st November 2025", "21 November, 2025", "Labour Codes", "Occupational Safety, Health and Working Conditions Code, 2020", "Occupational Safety, Health & Working Conditions Code"],
   "nx-in-pib-copy": ["21 NOV 2025", "21st November 2025", "21 November, 2025", "Labour Codes", "Occupational Safety, Health and Working Conditions Code, 2020", "Occupational Safety, Health & Working Conditions Code"],
-  "nx-in-osh-noti": ["21st day of November, 2025", "21st November, 2025", "5321", "Occupational Safety, Health and Working Conditions Code, 2020"],
+  "nx-in-osh-noti": ["21st day of November, 2025", "21st November, 2025", "5321", "Occupational Safety, Health and Working Conditions Code, 2020", "21 November 2025"],
   "nx-eu-2026-470": ["heat", "chain of activities"],
   "nx-eu-2026-470-oj": ["2026/470", "26 July 2029"],
   "nx-ilo-gig-872": ["heat", "Gig Workers Act 2025"],

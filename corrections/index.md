@@ -1,7 +1,7 @@
 ---
 title: "Corrections"
 url: https://beattheheat.asia/corrections/
-updated: 2026-11-26
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -34,6 +34,14 @@ The page changes, the change is listed below, and older figures are kept as supe
 [Suggest a correction](https://beattheheat.asia/join/#join-form)
 
 ## What we have corrected
+
+- 6 December 2026 · Workplace heat law in Asia: a practical guide (Thailand)
+
+**What was wrong.** A line said Thailand had amended its workplace requirements on heat, noise and lighting. The source it rested on describes an amendment to how heat, noise and lighting at work are measured.
+
+**What changed.** The line now says that in January 2022 Thailand amended its requirements on how heat, noise and lighting at work are measured. A second line, from the same service's summary, describes the 2016 regulation that sets the requirements themselves.
+
+We are sorry. People read these lines to understand what the law asks of them, and a change to measurement is not a change to the limits.
 
 - 26 November 2026 · Signals: El Niño set to bring more heat into 2027, Watch Common Shade grow
 

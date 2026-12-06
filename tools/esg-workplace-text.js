@@ -152,7 +152,7 @@ const ID_VN_TH = [
 ];
 const SOUTH = [
   C("India brought its four labour codes into force on 21 November 2025, among them the Occupational Safety, Health and Working Conditions Code, 2020.",
-    ["21 November 2025", "Occupational Safety, Health and Working Conditions Code"], ["ew-in-taxmann", "nx-in-pib", "nx-in-pib-copy", "nx-in-osh-noti"]),
+    ["21st November 2025", "Occupational Safety, Health and Working Conditions Code"], ["nx-in-pib", "nx-in-pib-copy", "ew-in-taxmann"]),
   C("In March 2026, Odisha's government barred outdoor labour work from 11 am to 3 pm during the heatwave.",
     ["11 am to 3 pm", "outdoor"], "ew-in-odisha"),
   C("Pakistan's Factories Act, 1934 has a section on ventilation and temperature in factories.",

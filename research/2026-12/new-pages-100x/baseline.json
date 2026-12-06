@@ -17,36 +17,12 @@
    },
    "after_phase_1": {
     "shown": 18,
-    "held": 2,
+    "held": 0,
     "rests_on": {
-     "primary": 12,
-     "page": 5,
-     "summary": 1
+     "primary": 14,
+     "page": 4
     },
-    "held_lines": [
-     {
-      "source": "nx-eu-2026-470",
-      "terms": [
-       "of 24 February 2026",
-       "5 000 employees",
-       "1 500 000 000",
-       "Union-wide liability regime",
-       "effective access to justice",
-       "3 % of the net worldwide turnover",
-       "transition plan for climate change",
-       "26 July 2029"
-      ]
-     },
-     {
-      "source": "nx-nyu-report",
-      "terms": [
-       "India Field Research Trip 2025",
-       "Require temperature and humidity monitoring",
-       "purchasing practices that intensify heat exposure",
-       "sharing the costs of adaptation with suppliers"
-      ]
-     }
-    ]
+    "held_lines": []
    },
    "sources": {
     "primary": [
@@ -75,7 +51,20 @@
      "ew-eu-omnibus"
     ]
    },
-   "open_leads": []
+   "open_leads": [
+    {
+     "id": "nx-eu-2026-470",
+     "kind": "Law, regulation or standard",
+     "who": "European Parliament and Council of the European Union, 2026",
+     "title": "Directive (EU) 2026/470 amending Directives 2006/43/EC, 2013/34/EU, (EU) 2022/2464 and (EU) 2024/1760 (Omnibus I), text as signed (PE-CONS 66/2/25 REV 2)"
+    },
+    {
+     "id": "nx-eu-2026-470-oj",
+     "kind": "Law, regulation or standard",
+     "who": "European Union, 2026",
+     "title": "Directive (EU) 2026/470 (Official Journal)"
+    }
+   ]
   },
   {
    "slug": "act/workplace-heat-law",
@@ -91,29 +80,15 @@
     }
    },
    "after_phase_1": {
-    "shown": 21,
-    "held": 13,
+    "shown": 28,
+    "held": 3,
     "rests_on": {
-     "primary": 10,
-     "summary": 8,
-     "copy": 3
+     "primary": 13,
+     "copy": 7,
+     "summary": 7,
+     "guide": 1
     },
     "held_lines": [
-     {
-      "source": "nx-my-a1648",
-      "terms": [
-       "fifty thousand",
-       "five hundred thousand",
-       "Duty to conduct and implement risk assessment"
-      ]
-     },
-     {
-      "source": "nx-my-pub128",
-      "terms": [
-       "appoints 1 June 2024 as the date on which the Act comes into operation",
-       "Act A1648"
-      ]
-     },
      {
       "source": "ew-ph-la20",
       "terms": [
@@ -134,66 +109,6 @@
        "QCVN 26:2016/BYT",
        "microclimate"
       ]
-     },
-     {
-      "source": "nx-th-measure",
-      "terms": [
-       "heat, noise and lighting measurement",
-       "31 January 2022"
-      ]
-     },
-     {
-      "source": "nx-th-2559",
-      "terms": [
-       "B.E.2559 (2016)",
-       "appropriate working environment related to heat, noise and lighting",
-       "not to exceed standard"
-      ]
-     },
-     {
-      "source": "nx-kh-bw-guide",
-      "terms": [
-       "temperature in the workplace is reasonable",
-       "thermometers in the workplace",
-       "PRAKAS 125/01"
-      ]
-     },
-     {
-      "source": "nx-mm-osh",
-      "terms": [
-       "Occupational Safety and Health Law",
-       "illumination, temperature"
-      ]
-     },
-     {
-      "source": "ew-in-taxmann",
-      "terms": [
-       "21 November 2025",
-       "Occupational Safety, Health and Working Conditions Code"
-      ]
-     },
-     {
-      "source": "nx-np-labour",
-      "terms": [
-       "formulate and implement a policy on safety and health",
-       "To make safe environment for work by making appropriate safety and health arrangements"
-      ]
-     },
-     {
-      "source": "nx-lk-factories",
-      "terms": [
-       "securing and maintaining a reasonable temperature in each workroom",
-       "prescribe a standard of reasonable temperature",
-       "direct that thermometers shall be provided"
-      ]
-     },
-     {
-      "source": "nx-ilo-gig-872",
-      "terms": [
-       "Part IX OCCUPATIONAL SAFETY AND HEALTH",
-       "shall supervise the compliance of obligations by contracting entities and gig workers",
-       "In force"
-      ]
      }
     ]
    },
@@ -208,7 +123,6 @@
      "ew-vn-vnniosh",
      "hi-a-cgap-sewa",
      "hx-a-sg-mom-rest",
-     "nx-in-osh-noti",
      "nx-in-pib",
      "nx-in-pib-copy",
      "nx-lk-factories",
@@ -264,12 +178,12 @@
     {
      "country": "Cambodia",
      "first_published": false,
-     "after_phase_1": false
+     "after_phase_1": true
     },
     {
      "country": "India",
      "first_published": false,
-     "after_phase_1": false
+     "after_phase_1": true
     },
     {
      "country": "Indonesia",
@@ -294,12 +208,12 @@
     {
      "country": "Myanmar",
      "first_published": false,
-     "after_phase_1": false
+     "after_phase_1": true
     },
     {
      "country": "Nepal",
      "first_published": false,
-     "after_phase_1": false
+     "after_phase_1": true
     },
     {
      "country": "Pakistan",
@@ -319,7 +233,7 @@
     {
      "country": "Sri Lanka",
      "first_published": false,
-     "after_phase_1": false
+     "after_phase_1": true
     },
     {
      "country": "Thailand",
@@ -339,10 +253,22 @@
    ],
    "open_leads": [
     {
+     "id": "nx-ilo-gig-872",
+     "kind": "Law, regulation or standard",
+     "who": "International Labour Organization, 2026",
+     "title": "Gig Workers Act 2025 (Act 872), in the ILO database of platform work legislation"
+    },
+    {
      "id": "ew-my-isis-gig",
      "kind": "Law, regulation or standard",
      "who": "Institute of Strategic and International Studies (ISIS) Malaysia, 2026",
      "title": "Malaysia's Gig Workers Act"
+    },
+    {
+     "id": "nx-in-pib",
+     "kind": "Law, regulation or standard",
+     "who": "Press Information Bureau, Ministry of Labour and Employment, India, 2025",
+     "title": "Government of India announces implementation of four Labour Codes"
     },
     {
      "id": "src-he-who-work",
