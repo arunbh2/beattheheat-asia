@@ -7,8 +7,12 @@
   "year": 2026,
   "kind": "official",
   "url": "https://open-meteo.com/en/license",
-  "expect": ["CC BY 4.0", "Copernicus"],
-  "note": "Staged for the water pulse (December 2026) to check the licence and attribution named beside the modelled figures on city pages and in /v1/water/pulse.json. Not published from the inbox."
+  "expect": [
+   "CC BY 4.0",
+   "Copernicus"
+  ],
+  "note": "Staged for the water pulse (December 2026) to check the licence and attribution named beside the modelled figures on city pages and in /v1/water/pulse.json. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261203224127/https://open-meteo.com/en/license"
  },
  {
   "type": "source",
@@ -18,8 +22,12 @@
   "year": 2026,
   "kind": "official",
   "url": "https://open-meteo.com/en/docs/flood-api",
-  "expect": ["GloFAS", "river discharge"],
-  "note": "Staged for the water pulse (December 2026): the river discharge figure comes from this API. Not published from the inbox."
+  "expect": [
+   "GloFAS",
+   "river discharge"
+  ],
+  "note": "Staged for the water pulse (December 2026): the river discharge figure comes from this API. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261127053616/https://open-meteo.com/en/docs/flood-api"
  },
  {
   "type": "source",
@@ -29,8 +37,11 @@
   "year": 2026,
   "kind": "official",
   "url": "https://open-meteo.com/en/docs/historical-weather-api",
-  "expect": ["ERA5-Land"],
-  "note": "Staged for the water pulse (December 2026): soil moisture comes from this API. Not published from the inbox."
+  "expect": [
+   "ERA5-Land"
+  ],
+  "note": "Staged for the water pulse (December 2026): soil moisture comes from this API. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261204013614/https://open-meteo.com/en/docs/historical-weather-api"
  },
  {
   "type": "source",
@@ -40,7 +51,11 @@
   "year": 2026,
   "kind": "official",
   "url": "https://wrd.maharashtra.gov.in/",
-  "expect": ["Katepurna", "Hatnur"],
-  "note": "Staged for the water pulse (December 2026) to test the reservoir notes in the owner's starter configuration (Akola: Katepurna, Wan and Morna; Jalgaon: Hatnur and Girna). A note reaches a page only if its terms are found. Not published from the inbox."
+  "expect": [
+   "Katepurna",
+   "Hatnur"
+  ],
+  "note": "Staged for the water pulse (December 2026) to test the reservoir notes in the owner's starter configuration (Akola: Katepurna, Wan and Morna; Jalgaon: Hatnur and Girna). A note reaches a page only if its terms are found. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20250501222406/https://wrd.maharashtra.gov.in/"
  }
 ]
