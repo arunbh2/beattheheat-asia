@@ -257,7 +257,7 @@
    "reduce the incomes of informal workers by up to 16%": true
   },
   "https://www.preventionweb.net/news/seadrif-and-philippine-treasury-launch-nationwide-disaster-insurance-unlock-rapid-funding-and": {
-   "SEADRIF and Philippine Treasury": false
+   "SEADRIF and Philippine Treasury": true
   },
   "https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/": {
    "now treats heat as one of 13 key climate hazards": true,
@@ -296,7 +296,7 @@
  },
  "https://www.insurance.gov.ph/wp-content/uploads/2022/11/CL2015_53.pdf": "OK",
  "https://www.mckinsey.com/capabilities/sustainability/our-insights/will-india-get-too-hot-to-work": "FAIL",
- "https://www.esmap.org/news/world-bank-mobilizes-usd157-million-clean-cooling-green-climate-fund": "OK",
+ "https://www.esmap.org/news/world-bank-mobilizes-usd157-million-clean-cooling-green-climate-fund": "BLOCKED",
  "https://www.bb.org.bd/mediaroom/circulars/gbcrd/oct222023sfd03new.pdf": "OK",
  "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=22327": "OK",
  "https://disclosures.ifc.org/project-detail/SII/44700/tabreed-district-cooling-company": "OK",
@@ -306,7 +306,7 @@
  "https://www.gic.com.sg/thinkspace/sustainability/integrating-climate-adaptation-into-physical-risk-models/": "OK",
  "https://www.crisilratings.com/en/home/newsroom/press-releases/2024/09/for-mfis-asset-quality-hiccups-to-lift-credit-cost-curb-profitability.html": "OK",
  "https://www.adb.org/what-we-do/funds/ifcap": "OK",
- "https://www.ngfs.net/system/files/import/ngfs/media/2024/11/20/ngfs_climate_scenarios_technical_documentation.pdf": "BLOCKED",
+ "https://www.ngfs.net/system/files/import/ngfs/media/2024/11/20/ngfs_climate_scenarios_technical_documentation.pdf": "OK",
  "https://onlinelibrary.wiley.com/doi/full/10.3982/ECTA19127": "BLOCKED",
  "https://www.uobgroup.com/investor-relations/assets/pdfs/investor/annual/uob-sustainability-report-2024.pdf": "OK",
  "https://www.bot.or.th/content/dam/bot/documents/en/research-and-publications/reports/annual-report/AnnualReport_2024Eng.pdf": "OK",
@@ -331,7 +331,7 @@
  "https://earthshotprize.org/winners-finalists/mahila-housing-trust/": "OK",
  "https://www.preventionweb.net/publication/how-india-adapting-heatwaves-assessment-heat-action-plans-insights-transformative": "BLOCKED",
  "https://www.coa.gov.ph/wpfd_file/coa-circular-no-2023-001-april-18-2023/": "BLOCKED",
- "https://telangana.gov.in/wp-content/uploads/2023/05/Telangana-Cool-Roof-Policy-2023-2028.pdf": "OK",
+ "https://telangana.gov.in/wp-content/uploads/2023/05/Telangana-Cool-Roof-Policy-2023-2028.pdf": "FAIL",
  "https://pc.gov.pk/web/press/get_press/1108": "FAIL",
  "https://iki-india.com/public/uploads/resources_attachments/1727691362_Amaravati%20DCS%20Report_web.pdf": "OK",
  "https://www.reach.gov.sg/latest-happenings/public-consultations/2024/proposed-changes-to-mees-for-water-cooled-chilled-water-systems-used-for-space-cooling-in-new-industrial-facilities/": "OK",

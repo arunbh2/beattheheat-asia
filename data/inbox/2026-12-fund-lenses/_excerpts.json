@@ -35,16 +35,16 @@
  },
  "fin-2023-wb-gcf-cooling-facility": {
   "url": "https://www.esmap.org/news/world-bank-mobilizes-usd157-million-clean-cooling-green-climate-fund",
-  "status": "OK",
-  "http": 200,
+  "status": "BLOCKED",
+  "http": 403,
   "checked": "2026-12-06",
   "archive": "https://web.archive.org/web/20261206042540/https://www.esmap.org/news/world-bank-mobilizes-usd157-million-clean-cooling-green-climate-fund",
-  "title": "World Bank Mobilizes $157 Million for Clean Cooling from the Green Climate Fund | ESMAP | ESMAP",
+  "title": "",
   "found": {
    "Financing Sustainable Cooling": false
   },
   "around": [],
-  "opening": "World Bank Mobilizes $157 Million for Clean Cooling from the Green Climate Fund | ESMAP | ESMAP Skip to main content Main navigation About ESMAP Workstreams Portfolio Donors & Partnerships News & Events CONTACT US user cicle User account menu Clear Cache Log in Energy Solutions Back Energy Solutions Floating Solar Utility-Scale Solar Offshore Wind Hydropower Geothermal Off-Grid Solar Clean Hydrogen Energy Storage Clean Cooling Mini Grids Floating Solar Floating solar supports sustainable development by enabling clean power generation while reducing pressure on land resources. Utility-Scale Solar Solar is the fastest-growing source of electricity, meeting most of the increase in global demand. Offshore Wind Offshore wind supports long‑term climate targets by providing utility‑scale renewable energy that can anchor a clean power mix alongside solar, onshore wind, hydro, and storage. Hydropower Hydropower provides clean and reliable electricity to communities, including in rural and remote areas. Geothermal As a renewable energy source, geothermal generates power continuously, unlike weather-dependent solar and wind. Off-Grid Solar Off-grid solar delivers electricity through standalone, solar-powered products, offering a rapidly deployable and affordable offering for people without reliable grid access. Clean Hydrogen Clean hydrogen encompasses both green hydrogen based on renewable energy and hydrogen derived from fossil fuel coupled with carbon capture technology. Energy Stora"
+  "opening": " World Bank Mobilizes $157 Million for Clean Cooling from the Green Climate Fund | ESMAP | ESMAP Skip to main content Main navigation About ESMAP Workstreams Portfolio Donors & Partnerships News & Events CONTACT US user cicle User account menu Clear Cache Log in Energy Solutions Back Energy Solutions Floating Solar Utility-Scale Solar Offshore Wind Hydropower Geothermal Off-Grid Solar Clean Hydrogen Energy Storage Clean Cooling Mini Grids Floating Solar Floating solar supports sustainable development by enabling clean power generation while reducing pressure on land resources. Utility-Scale Solar Solar is the fastest-growing source of electricity, meeting most of the increase in global demand. Offshore Wind Offshore wind supports long‑term climate targets by providing utility‑scale renewable energy that can anchor a clean power mix alongside solar, onshore wind, hydro, and storage. Hydropower Hydropower provides clean and reliable electricity to communities, including in rural and remote areas. Geothermal As a renewable energy source, geothermal generates power continuously, unlike weather-dependent solar and wind. Off-Grid Solar Off-grid solar delivers electricity through standalone, solar-powered products, offering a rapidly deployable and affordable offering for people without reliable grid access. Clean Hydrogen Clean hydrogen encompasses both green hydrogen based on renewable energy and hydrogen derived from fossil fuel coupled with carbon capture technology. Energy Stor"
  },
  "fin-2023-bb-sfd-policy": {
   "url": "https://www.bb.org.bd/mediaroom/circulars/gbcrd/oct222023sfd03new.pdf",
@@ -60,7 +60,7 @@
    "Refinance Scheme for Environment Friendly Products/Projects/Initiatives (BDT 04 billion)": false
   },
   "around": [],
-  "opening": "This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 2165770901023055475 ."
+  "opening": "This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 2165770901024957041 . This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 10812410397311639446."
  },
  "fin-2024-rbi-climate-vast": {
   "url": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=22327",
@@ -202,8 +202,8 @@
  },
  "fin-2024-ngfs-phase5": {
   "url": "https://www.ngfs.net/system/files/import/ngfs/media/2024/11/20/ngfs_climate_scenarios_technical_documentation.pdf",
-  "status": "BLOCKED",
-  "http": 403,
+  "status": "OK",
+  "http": 200,
   "checked": "2026-12-06",
   "archive": "https://web.archive.org/web/20250914021456/https://www.ngfs.net/system/files/import/ngfs/media/2024/11/20/ngfs_climate_scenarios_technical_documentation.pdf",
   "title": "",
@@ -211,7 +211,7 @@
    "NGFS Phase V Long-Term": false
   },
   "around": [],
-  "opening": " NGFS Climate Scenarios Technical Documentation V5.0 November 2024 Contents Acknowledgements 3 Executive Summary 5 Introduction 6 Module 1: High-level overview 1. Introduction 2. NGFS scenario narratives 3. NGFS modelling approach Box: MAGICC: A reduced complexity Earth system model 7 Module 2: IAM – REMIND-MAgPIE 1. Non-technical summary 2. Overview of model scope and methods 3. Key model inputs 41 41 44 56 Module 3: IAM – MESSAGE-GLOBIOM 1. Non-technical summary 2. Overview of model scope and methods 3. Key model inputs 4. Key model outputs 5. What is new in the 2024 edition? 60 60 61 66 80 80 Module 4: IAM – GCAM 1. Non-technical summary 2. What is new in the 2024 edition of scenarios? 3. Overview of model scope and methods 4. Key model inputs 5. Key model outputs 83 83 84 84 89 96 Module 5: Chronic physical risks and damage function 1. Non-technical summary 2. Macro-economic damage estimates 3. Chronic damages in post-processing and sources of uncertainty 4. Scenarios with integrated transition and physical risks 101 101 103 106 106 Module 6: Acute physical risks 1. Non-technical summary 2. Modelling of acute physical risk hazards 3. Modelling of acute risk macroeconomic effects (NiGEM) 4. Stochastic Implementation 110 110 110 127 130 Module 7: Country-level downscaling 1. Non-technical summary 2. Overview of method 3. Key inputs 4. Key outputs 5. What is new in the 2024 edition? 135 135 136 138 144 147 7 16 23 38 Module 8: NiGEM 1. Non-technical summary 2. Introduction t"
+  "opening": "NGFS Climate Scenarios Technical Documentation V5.0 November 2024 Contents Acknowledgements 3 Executive Summary 5 Introduction 6 Module 1: High-level overview 1. Introduction 2. NGFS scenario narratives 3. NGFS modelling approach Box: MAGICC: A reduced complexity Earth system model 7 Module 2: IAM – REMIND-MAgPIE 1. Non-technical summary 2. Overview of model scope and methods 3. Key model inputs 41 41 44 56 Module 3: IAM – MESSAGE-GLOBIOM 1. Non-technical summary 2. Overview of model scope and methods 3. Key model inputs 4. Key model outputs 5. What is new in the 2024 edition? 60 60 61 66 80 80 Module 4: IAM – GCAM 1. Non-technical summary 2. What is new in the 2024 edition of scenarios? 3. Overview of model scope and methods 4. Key model inputs 5. Key model outputs 83 83 84 84 89 96 Module 5: Chronic physical risks and damage function 1. Non-technical summary 2. Macro-economic damage estimates 3. Chronic damages in post-processing and sources of uncertainty 4. Scenarios with integrated transition and physical risks 101 101 103 106 106 Module 6: Acute physical risks 1. Non-technical summary 2. Modelling of acute physical risk hazards 3. Modelling of acute risk macroeconomic effects (NiGEM) 4. Stochastic Implementation 110 110 110 127 130 Module 7: Country-level downscaling 1. Non-technical summary 2. Overview of method 3. Key inputs 4. Key outputs 5. What is new in the 2024 edition? 135 135 136 138 144 147 7 16 23 38 Module 8: NiGEM 1. Non-technical summary 2. Introduction to"
  },
  "fin-2024-brac-econometrica": {
   "url": "https://onlinelibrary.wiley.com/doi/full/10.3982/ECTA19127",
@@ -405,7 +405,7 @@
    "impair asset quality, reduce collateral values": false
   },
   "around": [],
-  "opening": "This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 2165770900157255794 . This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 462683188214084305 ."
+  "opening": "This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 2165770900144894069 . This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 462683188214084305 ."
  },
  "fin-2025-asean-taxonomy-v4": {
   "url": "https://asean.org/asean-taxonomy-board-releases-complete-version-of-asean-taxonomy-for-sustainable-finance/",
@@ -603,8 +603,8 @@
  },
  "pub-2023-telangana-cool-roof": {
   "url": "https://telangana.gov.in/wp-content/uploads/2023/05/Telangana-Cool-Roof-Policy-2023-2028.pdf",
-  "status": "OK",
-  "http": 200,
+  "status": "FAIL",
+  "http": "timeout",
   "checked": "2026-12-06",
   "archive": "https://web.archive.org/web/20261206064048/https://telangana.gov.in/wp-content/uploads/2023/05/Telangana-Cool-Roof-Policy-2023-2028.pdf",
   "title": "",
@@ -612,12 +612,12 @@
    "Telangana State Cool Roof": false
   },
   "around": [],
-  "opening": "SOLAR\u0001REFLECTANCE The\u0001Fraction\u0001of\u0001 solar\u0001energy\u0001that\u0001is\u0001 reflected\u0001by\u0001the\u0001roof THERMAL\u0001EMITTANCE The\u0001Relative\u0001ability of\u0001the\u0001roof\u0001surface to\u0001radiate\u0001heat Some\u0001Heat\u0001is\u0001absorbed by\u0001the\u0001roof\u0001and\u0001 transferred\u0001into\u0001the\u0001building\u0001 SOLAR\u0001ENERGY HEATS\u0001THE ROOF\u0001SURFACE SOLAR\u0001REFLECTANCE The\u0001Fraction\u0001of\u0001 solar\u0001energy\u0001that\u0001is\u0001 reflected\u0001by\u0001the\u0001roof THERMAL\u0001EMITTANCE The\u0001Relative\u0001ability of\u0001the\u0001roof\u0001surface to\u0001radiate\u0001heat Some\u0001Heat\u0001is\u0001absorbed by\u0001the\u0001roof\u0001and\u0001 transferred\u0001into\u0001the\u0001building\u0001 SOLAR\u0001ENERGY HEATS\u0001THE ROOF\u0001SURFACE"
+  "opening": " SOLAR\u0001REFLECTANCE The\u0001Fraction\u0001of\u0001 solar\u0001energy\u0001that\u0001is\u0001 reflected\u0001by\u0001the\u0001roof THERMAL\u0001EMITTANCE The\u0001Relative\u0001ability of\u0001the\u0001roof\u0001surface to\u0001radiate\u0001heat Some\u0001Heat\u0001is\u0001absorbed by\u0001the\u0001roof\u0001and\u0001 transferred\u0001into\u0001the\u0001building\u0001 SOLAR\u0001ENERGY HEATS\u0001THE ROOF\u0001SURFACE"
  },
  "pub-2023-pk-planning-cpima": {
   "url": "https://pc.gov.pk/web/press/get_press/1108",
   "status": "FAIL",
-  "http": "ETIMEDOUT",
+  "http": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
   "checked": "2026-12-06",
   "archive": "https://web.archive.org/web/20250606085816/https://pc.gov.pk/web/press/get_press/1108",
   "title": "",
@@ -625,7 +625,7 @@
    "Official Briefing on IMF": false
   },
   "around": [],
-  "opening": ""
+  "opening": " Ministry of Planning,Development & Special Initiatives --> Downloads | Public Complaints | Newsletter | Employees Welfare | PPMI | GB | Public Notice | Career | Trainings | Publications | Pensioner Cell | Telephone Directory | Contact Us --> --> Ministry of Planning Development & Special Initiatives ABOUT Senior Management The Ministry Organogram Composition of CDWP Legislation Acts Ordinance Rules Draft Legislation Notifications Circulars Draft for discussion Development Hub New Initiatives Development Awards Pakistan Innovation Fund (PIF) Champions of Reforms Uplift of 20 Poorest Districts Gender Unit 5E's Framework Technical Support Technical Matters Economic Matters PPRA Active Tenders All Tenders Sector Wise Organization Wise Tenders History All Tenders Sector Wise Organization Wise Training Need Assessment Form PSDP+ Registration Guidelines For Registration ECO RPC 33 RPC 32 RPC RPC LOGIN CPEC SDGs Deworming Initiative PIDE Projects Intelligent Project Automation System Completed Projects PSDP Projects Minister's Youth Initiatives Policies Draft Policies Archive Policies Policies and Plans Bilateral Agreements Data and Statistics Data Statistics Resource Center Trainings Foreign Trainings Local Trainings Downloads Pc-Form Pensioner Cell HEC Digital Library Publications Blog MEDIA CELL Minister's Talks Speeches Presentations/Transcript Videos PodCasts Twitter Space mhGAP Guide SpokesPerson Profile Overseas Facilitation Officer Press releases Pictures Videos Event Galler"
  },
  "pub-2024-iki-amaravati-dcs": {
   "url": "https://iki-india.com/public/uploads/resources_attachments/1727691362_Amaravati%20DCS%20Report_web.pdf",
@@ -1048,13 +1048,15 @@
   "status": "BLOCKED",
   "http": 403,
   "checked": "2026-12-06",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261206073939/https://www.preventionweb.net/news/seadrif-and-philippine-treasury-launch-nationwide-disaster-insurance-unlock-rapid-funding-and",
   "title": "",
   "found": {
-   "SEADRIF and Philippine Treasury": false
+   "SEADRIF and Philippine Treasury": true
   },
-  "around": [],
-  "opening": ""
+  "around": [
+   " Philippines: SEADRIF and Treasury launch nationwide disaster insurance | PreventionWeb Skip to main content My account Navigation loading… Home Update Show survey prompt Your experience on PreventionWeb Please help us improve PreventionWeb by taking this brief survey. Your input will allow us to better serve the needs of the DRR community. See the survey × 30 November 2026 SEADRIF and Philippine Treasury launch nationwide disaster insurance to unlock rapid funding and protect public finances Source(s): InsuResilience Solutions Fund Upload your content The Bureau of the Treasury (BTr) of the Republic of the Philippines and the Southeast Asia Disaster Risk Insurance Facility (SEADRIF) have launched a three-year nationwide disaster insurance policy to provide rapid, pre-arranged funding after natural disasters and protect public finances. This marks the next evolution of the government’s flagship programme for sovereign risk transfer, the National Indemnity Insurance Program (NIIP). The development of this insurance solution was supported with co-financing by the InsuResilience Solutions Fund (ISF). In parallel, SEADRIF and the United Nations World Food Programme (WFP) have launched a three-year impact-based disaster risk insurance policy in the Philippines a"
+  ],
+  "opening": " Philippines: SEADRIF and Treasury launch nationwide disaster insurance | PreventionWeb Skip to main content My account Navigation loading… Home Update Show survey prompt Your experience on PreventionWeb Please help us improve PreventionWeb by taking this brief survey. Your input will allow us to better serve the needs of the DRR community. See the survey × 30 November 2026 SEADRIF and Philippine Treasury launch nationwide disaster insurance to unlock rapid funding and protect public finances Source(s): InsuResilience Solutions Fund Upload your content The Bureau of the Treasury (BTr) of the Republic of the Philippines and the Southeast Asia Disaster Risk Insurance Facility (SEADRIF) have launched a three-year nationwide disaster insurance policy to provide rapid, pre-arranged funding after natural disasters and protect public finances. This marks the next evolution of the government’s flagship programme for sovereign risk transfer, the National Indemnity Insurance Program (NIIP). The development of this insurance solution was supported with co-financing by the InsuResilience Solutions Fund (ISF). In parallel, SEADRIF and the United Nations World Food Programme (WFP) have launched a three-year impact-based disaster risk insurance policy in the Philippines adding a dedicated layer of protection to support vulnerable households through national social protection programmes when disasters trigger payouts. Together, the policies provide complementary financial protection for both"
  },
  "fin-2026-mongabay-banks-heat-commentary": {
   "url": "https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/",
