@@ -1,0 +1,302 @@
+{
+  "_meta": {
+    "dataset": "Common Shade — Global Intelligence & Defence Assessments of Extreme Heat (2020-2026)",
+    "target_page": "/heat-and-security/",
+    "verified_on": "2026-12-05",
+    "license": "CC BY 4.0 (bibliographic index and summaries; linked official documents remain with their issuing agencies)",
+    "source_tiers": {
+      "1": "Official declassified / Defense / Government document",
+      "2": "Multilateral / NATO / UN assessment",
+      "3": "Independent security think tank / Peer-reviewed physiology"
+    },
+    "record_count": 26
+  },
+  "sources": [
+    {
+      "id": "sec-2020-eu-roadmap",
+      "year": 2020,
+      "date": "2020-11",
+      "agency": "European External Action Service (EEAS) / Council of the EU",
+      "country_or_bloc": "EU",
+      "tier": 1,
+      "title": "Climate Change and Defence Roadmap",
+      "takeaway": "Establishes the EU framework for integrating climate into CSDP operations, capabilities, equipment, and defence cooperation.",
+      "url": "https://www.eeas.europa.eu/eeas/towards-climate-proof-security-and-defence-policy-roadmap-eu-action_und_en"
+    },
+    {
+      "id": "sec-2021-nic-gt2040",
+      "year": 2021,
+      "date": "2021-03",
+      "agency": "U.S. National Intelligence Council (NIC)",
+      "country_or_bloc": "US",
+      "tier": 1,
+      "title": "Global Trends 2040: A More Contested World",
+      "takeaway": "Explicitly links prolonged extreme heat to reduced military training days, HADR diversion, uninhabitability beyond 2040, and South Asian rural-to-urban informal settlement growth including Dhaka.",
+      "url": "https://www.dni.gov/files/ODNI/documents/assessments/GlobalTrends_2040.pdf"
+    },
+    {
+      "id": "sec-2021-uk-ir",
+      "year": 2021,
+      "date": "2021-03",
+      "agency": "UK Cabinet Office / HM Government",
+      "country_or_bloc": "UK",
+      "tier": 1,
+      "title": "Global Britain in a Competitive Age: The Integrated Review of Security, Defence, Development and Foreign Policy",
+      "takeaway": "Elevated climate change to a core international security priority alongside an Indo-Pacific tilt and GBP 11.6B in International Climate Finance.",
+      "url": "https://assets.publishing.service.gov.uk/media/60644e4bd3bf7f0c91eababd/Global_Britain_in_a_Competitive_Age-_the_Integrated_Review_of_Security__Defence__Development_and_Foreign_Policy.pdf"
+    },
+    {
+      "id": "sec-2021-odni-nie",
+      "year": 2021,
+      "date": "2021-10",
+      "agency": "U.S. Office of the Director of National Intelligence (ODNI / NIC)",
+      "country_or_bloc": "US",
+      "tier": 1,
+      "title": "National Intelligence Estimate: Climate Change and International Responses Increasing Challenges to US National Security Through 2040 (NIC-NIE-2021-10030-A)",
+      "takeaway": "Flags thermoelectric cooling-water stress, 11 countries of concern (including India and Pakistan, omitting Bangladesh), glacier-fed Indus sensitivity, and post-2030 unilateral solar geoengineering risk.",
+      "url": "https://archive.dni.gov/files/ODNI/documents/assessments/NIE_Climate_Change_and_National_Security.pdf"
+    },
+    {
+      "id": "sec-2021-dod-dcra",
+      "year": 2021,
+      "date": "2021-10",
+      "agency": "U.S. Department of Defense",
+      "country_or_bloc": "US",
+      "tier": 1,
+      "title": "Department of Defense Climate Risk Analysis (DCRA)",
+      "takeaway": "Maps extreme heat and weather hazards onto military missions, installations, readiness, and supply chains; region-specific annexes were redacted as CUI.",
+      "url": "https://media.defense.gov/2021/Oct/21/2002877353/-1/-1/0/DOD-CLIMATE-RISK-ANALYSIS-FINAL.PDF"
+    },
+    {
+      "id": "sec-2021-unsc-s990",
+      "year": 2021,
+      "date": "2021-12",
+      "agency": "United Nations Security Council",
+      "country_or_bloc": "UN",
+      "tier": 2,
+      "title": "Draft Resolution S/2021/990 and 8926th Meeting Record (SC/14732) on Climate-Related Security Risks",
+      "takeaway": "Co-sponsored by 113 states but defeated by a Russian veto, with India voting no and China abstaining—codifying the Global North/South divide on UNSC climate securitization.",
+      "url": "https://press.un.org/en/2021/sc14732.doc.htm"
+    },
+    {
+      "id": "sec-2022-france-climat",
+      "year": 2022,
+      "date": "2022-04",
+      "agency": "French Ministry for the Armed Forces (Ministère des Armées)",
+      "country_or_bloc": "FR",
+      "tier": 1,
+      "title": "Stratégie Climat et Défense",
+      "takeaway": "Mandates anticipation, force adaptation, and energy resilience; French defence foresight highlights helicopter take-off constraints above ~45°C.",
+      "url": "https://www.defense.gouv.fr/ministere/politique-defense/strategie-climat-defense"
+    },
+    {
+      "id": "sec-2022-japan-mod",
+      "year": 2022,
+      "date": "2022-08",
+      "agency": "Japan Ministry of Defense",
+      "country_or_bloc": "JP",
+      "tier": 1,
+      "title": "Ministry of Defense Response Strategy on Climate Change",
+      "takeaway": "Assesses heat and disaster risks to JSDF personnel health, coastal bases, and HADR tempo; mandates energy-independent green bases and Indo-Pacific/ASEAN cooperation.",
+      "url": "https://www.mod.go.jp/j/policy/agenda/meeting/kikouhendou/pdf/taishosenryaku_202208_e.pdf"
+    },
+    {
+      "id": "sec-2022-uscc-china-energy",
+      "year": 2022,
+      "date": "2022-11",
+      "agency": "U.S.-China Economic and Security Review Commission (USCC)",
+      "country_or_bloc": "US",
+      "tier": 1,
+      "title": "2022 Report to Congress — Chapter 2, Section 3: China's Energy Plans and Practices",
+      "takeaway": "Documents how China's August 2022 heatwave (45°C) and drought cut Sichuan hydropower by >50% and triggered industrial power rationing across at least 19 provinces.",
+      "url": "https://www.uscc.gov/sites/default/files/2022-11/Chapter_2_Section_3--Chinas_Energy_Plans_and_Practices.pdf"
+    },
+    {
+      "id": "sec-2023-singapore-hrpc",
+      "year": 2023,
+      "date": "2023-01",
+      "agency": "Singapore Ministry of Defence (MINDEF / SAF)",
+      "country_or_bloc": "SG",
+      "tier": 1,
+      "title": "Heat Resilience and Performance Centre (HRPC) Fact Sheet",
+      "takeaway": "Asia's most operationally mature military heat-readiness programme, integrating surveillance, physiological prediction, acclimatization, and cooling infrastructure.",
+      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/11jan23_fs/"
+    },
+    {
+      "id": "sec-2023-eu-nexus",
+      "year": 2023,
+      "date": "2023-06",
+      "agency": "European Commission & High Representative (EEAS)",
+      "country_or_bloc": "EU",
+      "tier": 2,
+      "title": "Joint Communication: A New Outlook on the Climate and Security Nexus (JOIN(2023) 19 final)",
+      "takeaway": "Links heatwaves and extreme weather to 21.5M annual displacements since 2008, tasks SatCen on climate-security data, and invokes the precautionary principle on solar geoengineering (SRM).",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52023JC0019"
+    },
+    {
+      "id": "sec-2023-canada-dnd",
+      "year": 2023,
+      "date": "2023-11",
+      "agency": "Canada Department of National Defence / CAF",
+      "country_or_bloc": "CA",
+      "tier": 1,
+      "title": "Defence Climate and Sustainability Strategy 2023–2027",
+      "takeaway": "Tasks Canadian Forces Intelligence Command with climate intelligence and anchors Canada's role as Framework Nation for NATO CCASCOE in Montreal.",
+      "url": "https://www.canada.ca/en/department-national-defence/corporate/reports-publications/defence-climate-and-sustainability-strategy-2023-2027.html"
+    },
+    {
+      "id": "sec-2024-us-isab",
+      "year": 2024,
+      "date": "2024-03",
+      "agency": "U.S. Department of State International Security Advisory Board (ISAB)",
+      "country_or_bloc": "US",
+      "tier": 1,
+      "title": "ISAB Report on New Security Challenges",
+      "takeaway": "Recommends mobilizing traditional arms-control bureaus and diplomatic instruments to govern solar geoengineering security and proliferation risks.",
+      "url": "https://www.state.gov/wp-content/uploads/2024/03/ISAB-Report-on-New-Security-Challenges_Final.pdf"
+    },
+    {
+      "id": "sec-2024-nato-impact",
+      "year": 2024,
+      "date": "2024-07",
+      "agency": "North Atlantic Treaty Organization (NATO)",
+      "country_or_bloc": "NATO",
+      "tier": 2,
+      "title": "NATO Climate Change and Security Impact Assessment 2024",
+      "takeaway": "Documents 50°C outdoor/60°C indoor operational extremes, severe aircraft take-off weight losses at 40°C, a 4.8x projected rise in >35°C black-flag halts, and >40°C hot-day surges across South and Southeast Asia.",
+      "url": "https://www.nato.int/content/dam/nato/webready/documents/publications-and-reports/2024-Climate-Security-Impact-en.pdf"
+    },
+    {
+      "id": "sec-2024-uk-gst7",
+      "year": 2024,
+      "date": "2024-09",
+      "agency": "UK Ministry of Defence (DCDC / Defence Futures)",
+      "country_or_bloc": "UK",
+      "tier": 1,
+      "title": "Global Strategic Trends: Out to 2055 (Seventh Edition, updated March 2026)",
+      "takeaway": "Non-policy foresight volume modelling heatwaves, water stress, falling yields, and uninhabitability as core structural drivers through 2055.",
+      "url": "https://www.gov.uk/government/publications/global-strategic-trends-out-to-2055"
+    },
+    {
+      "id": "sec-2024-dod-cap",
+      "year": 2024,
+      "date": "2024-09",
+      "agency": "U.S. Department of Defense",
+      "country_or_bloc": "US",
+      "tier": 1,
+      "title": "Department of Defense 2024–2027 Climate Adaptation Plan",
+      "takeaway": "Mandated heat training modifications and DCAT risk screening across 1.9M personnel and 24.6M acres; implementation later curtailed under 2025 federal rollbacks.",
+      "url": "https://www.sustainability.gov/pdfs/dod-2024-cap.pdf"
+    },
+    {
+      "id": "sec-2024-india-pib-heatclothing",
+      "year": 2024,
+      "date": "2024-12",
+      "agency": "India Ministry of Defence / Press Information Bureau (PIB)",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "Agreement on Extreme Heat Protective Clothing",
+      "takeaway": "Documents concrete Indian defence technology investment in extreme-heat personnel protection, distinct from a unified national climate-security doctrine.",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2086250&lang=2&reg=48"
+    },
+    {
+      "id": "sec-2025-germany-nike",
+      "year": 2025,
+      "date": "2025-02",
+      "agency": "German Federal Foreign Office, BND, Metis Institute & PIK",
+      "country_or_bloc": "DE",
+      "tier": 1,
+      "title": "National Interdisciplinary Climate Risk Assessment (NiKE)",
+      "takeaway": "Second nation globally to publish an intelligence-backed climate risk assessment; flags faster-than-expected lethal wet-bulb zones, 1/3 global wheat water scarcity by 2040, and SRM conflict risk, while omitting South Asia.",
+      "url": "https://metis.unibw.de/assets/pdf/National_Interdisciplinary_Climate_Risk_Assessment.pdf"
+    },
+    {
+      "id": "sec-2025-india-rs-q926",
+      "year": 2025,
+      "date": "2025-07",
+      "agency": "Government of India, Ministry of Defence (Rajya Sabha)",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "Rajya Sabha Unstarred Question No. 926 on Climate & Defence Readiness",
+      "takeaway": "Confirms official MoD consideration of meteorological and climate factors across strategic, operational, and tactical planning and adverse-weather platform induction.",
+      "url": "https://sansad.in/getFile/annex/268/AU926_ibKvaZ.pdf?source=pqars"
+    },
+    {
+      "id": "sec-2025-australia-ncra",
+      "year": 2025,
+      "date": "2025-09",
+      "agency": "Australian Climate Service / Commonwealth of Australia",
+      "country_or_bloc": "AU",
+      "tier": 1,
+      "title": "Australia's National Climate Risk Assessment Report 2025",
+      "takeaway": "Projects A$611B in property losses by 2050, escalating outdoor-worker heat hazards, and 15% household insurance stress; separate from the still-classified ONI offshore security report.",
+      "url": "https://unfccc.int/sites/default/files/resource/Australia_National_Climate_Risk_Assessment_Report_2025.pdf"
+    },
+    {
+      "id": "sec-2025-netherlands-nctv",
+      "year": 2025,
+      "date": "2025-11",
+      "agency": "Netherlands National Coordinator for Security and Counterterrorism (NCTV)",
+      "country_or_bloc": "NL",
+      "tier": 1,
+      "title": "The Critical National Infrastructure Threat Landscape",
+      "takeaway": "Places extreme weather alongside cyber and hostile state actors as a structural trigger for chain-reaction failures across electricity, water, transport, and digital networks.",
+      "url": "https://english.nctv.nl/site/binaries/site-content/collections/documents/2025/11/14/the-critical-national-infrastructure-threat-landscape/84346-NCTV-Dreigingsbeeld+Vitale+Infrastructuur-ENG_TG-UA+def.pdf"
+    },
+    {
+      "id": "sec-2025-unescap-apdr",
+      "year": 2025,
+      "date": "2025-11",
+      "agency": "UN Economic and Social Commission for Asia and the Pacific (UN-ESCAP)",
+      "country_or_bloc": "ASIA_PACIFIC",
+      "tier": 2,
+      "title": "Asia-Pacific Disaster Report 2025: Rising Heat, Rising Risk",
+      "takeaway": "Maps how record-breaking heatwaves are reshaping Asia-Pacific riskscapes and calls for proactive, locally funded heat-risk governance.",
+      "url": "https://repository.unescap.org/items/7937ad24-14e7-4cf6-8306-9cc03596da6d"
+    },
+    {
+      "id": "sec-2025-australia-senate-oni",
+      "year": 2025,
+      "date": "2025-12",
+      "agency": "Parliament of Australia (Senate Environment & Communications Committee)",
+      "country_or_bloc": "AU",
+      "tier": 1,
+      "title": "Senate Inquiry Report: Climate Risk Assessment",
+      "takeaway": "Formally confirms ONI's December 2022 offshore climate-security report remains classified and recommends tabling a declassified version.",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/CRA48P/Report"
+    },
+    {
+      "id": "sec-2026-uk-five-eyes-tor",
+      "year": 2026,
+      "date": "2026-01",
+      "agency": "UK Government",
+      "country_or_bloc": "UK",
+      "tier": 1,
+      "title": "UK Special Representative for Climate Security: Terms of Reference",
+      "takeaway": "Calls for JIO, Met Office, and DSTL to co-lead a Five Eyes joint threat assessment and cascading climate-risk scenario exercise across food, water, and critical supply chains.",
+      "url": "https://www.gov.uk/government/publications/uk-special-representative-for-climate-security-terms-of-reference/uk-special-representative-for-climate-security-terms-of-reference"
+    },
+    {
+      "id": "sec-2026-germany-lukex26",
+      "year": 2026,
+      "date": "2026-11",
+      "agency": "German Bundeswehr / Federal Office of Civil Protection (BBK)",
+      "country_or_bloc": "DE",
+      "tier": 1,
+      "title": "LÜKEX 26: Gemeinsam gegen die Folgen von Hitze und Dürre",
+      "takeaway": "National whole-of-government crisis exercise testing a 6-year drought plus weeks of 45°C heat cascading across water, food prices, hospitals, transport, and military movement.",
+      "url": "https://www.bundeswehr.de/de/auftrag/uebungen/luekex-laender-ressortuebergreifende-krisenmanagementuebung/gegen-folgen-hitze-duerre-6169838"
+    },
+    {
+      "id": "sec-2026-aspi-lethal-humidity",
+      "year": 2026,
+      "date": "2026-01",
+      "agency": "Australian Strategic Policy Institute (ASPI, Robert Glasser)",
+      "country_or_bloc": "AU",
+      "tier": 3,
+      "title": "Lethal Humidity and the Systemic Risks of Climate Change",
+      "takeaway": "Independent security analysis examining Indonesia and Indo-Pacific humid-heat cascading risks across energy, water, food, and state capacity (not official Australian doctrine).",
+      "url": "https://www.aspi.org.au/report/lethal-humidity-and-the-systemic-risks-of-climate-change/"
+    }
+  ]
+}
