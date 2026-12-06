@@ -32,7 +32,7 @@ ok(P.merge(old, JSON.parse(JSON.stringify(old)), null, "t") === null, "fixture: 
 
 // ---- the collector and workflow ----
 const src = read("tools/heat-pulse/run.js"), wf = read(".github/workflows/heat-pulse.yml");
-ok(!/require\("(?!fs"|path")[^"]+"\)/.test(src.replace(/require\("\.\/[^"]+"\)/g, "")) && !/api[_-]?key|token|secret|oauth/i.test(src.replace(/needs (registered OAuth access|a key)|account, key or package|no account, key|Data API needs a key/gi, "")), "collector: plain fetch, no package, no key or token");
+ok(!/require\("(?!fs"|path")[^"]+"\)/.test(src.replace(/require\("\.\.?\/[^"]+"\)/g, "")) && !/api[_-]?key|token|secret|oauth/i.test(src.replace(/needs (registered OAuth access|a key)|account, key or package|no account, key|Data API needs a key/gi, "")), "collector: plain fetch, no package, no key or token");
 ok(/node tools\/heat-pulse\/run\.js/.test(wf) && /git add data\/live\/heat-pulse\.json/.test(wf) && !/secrets\./.test(wf) && /actions\/checkout@[0-9a-f]{40}/.test(wf) && /actions\/setup-node@[0-9a-f]{40}/.test(wf), "workflow: runs the collector, commits only its file, uses no secret, pins actions by commit");
 ok(/group: open-data/.test(wf), "workflow: shares the open-data concurrency group, so the two never push at once");
 ok(/LIVE_CITIES\.json/.test(src) && !/subreddit|youtube\.com\/|googleapis/i.test(src), "cities come from data/core/LIVE_CITIES.json; no Reddit or YouTube calls");
