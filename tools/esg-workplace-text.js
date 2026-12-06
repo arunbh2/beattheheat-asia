@@ -1,0 +1,244 @@
+// Common Shade: two linked pages from two briefings the owner shared on 6 December 2026 (research/2026-12/esg-workplace/):
+//   /understand/corporate-esg/   "Corporate ESG and supply chains: who counts heat?" (Understand, tier 2)
+//   /act/workplace-heat-law/     "Workplace heat law in Asia: a practical guide" (Act, tier 2)
+// One module holds the words both pages (tools/build-esg-workplace.js) and llms-full.txt share, so they never differ.
+// Every fact line names the staged source it rests on and the exact terms verify-sources.yml has to find there (batch
+// data/inbox/2026-12-esg-workplace/, staged by research/2026-12/esg-workplace/stage.js from termsBySource() below); a
+// line whose terms were not all found is left out and named in the build output. A source already checked in an earlier
+// batch keeps its id (ALIAS). The plain-English explainers and the readings are Common Shade's, labelled; proposals are
+// labelled proposals; nothing is legal, financial or investment advice; no company, country or firm is ranked or
+// scored, and no person is named. The briefings' audit of named companies is not repeated.
+"use strict";
+const G = require("./source-gate.js");
+const SITE = "https://beattheheat.asia";
+
+// a source already checked in an earlier batch keeps that id
+const ALIAS = {
+  "ew-mom-2026-release": "sp-singapore-s19", "ew-mom-faq": "hx-a-sg-mom-rest", "ew-mom-page": "src-sg-mom-page",
+  "ew-heat-is-on": "src-fh-heat-is-on", "ew-ilo-sewa": "fin-2026-ilo-sewa-resilience", "ew-cgap-sewa": "hi-a-cgap-sewa",
+  "ew-wb-livable": "pub-2026-wb-livable-future", "ew-ph-newswatch": "phla-newswatch", "ew-ph-comp": "csd9-ph-dole-comp",
+  "ew-who-qa": "src-he-who-work", "ew-un-whowmo": "csd9-un-whowmo-2025",
+};
+const id = s => ALIAS[s] || s;
+const C = (text, terms, src) => ({ text, terms, src: [].concat(src).map(id) });
+const via = c => c.src.find(s => G.found(s, c.terms)) || "";
+const ok = c => !!(c.terms.length && via(c));
+function gate(list) { const shown = [], held = []; list.forEach(c => (ok(c) ? shown : held).push(c)); return { shown, held }; }
+
+const ESG = { slug: "understand/corporate-esg", title: "Corporate ESG and supply chains: who counts heat?",
+  lede: "Companies now report on their environmental, social and governance record to regulators, raters and lenders. Most of that reporting was built to count carbon. Extreme heat asks a different question: how a company's sites, suppliers and workers keep going in the heat that is already here.",
+  desc: "A plain-English guide to corporate ESG reporting and extreme heat in Asia: what ESG means, why carbon-only reporting misses heat, the rules that now ask for numbers (India's BRSR Core, IFRS S2, the EU after Omnibus I, Singapore), what raters and lenders look at, and where heat lands in supply chains, in checked sources." };
+const LAW = { slug: "act/workplace-heat-law", title: "Workplace heat law in Asia: a practical guide",
+  lede: "When heat becomes dangerous at work, the law in each country decides who has to act, what has to be measured and who pays when work stops. This guide sets out what the rules say, in their own checked words, and what they do not yet reach.",
+  desc: "A general overview of workplace heat stress law in South and Southeast Asia: binding heat limits, general duties and advisories, how heat is measured (WBGT and the heat index), platform and contract workers, compensation and pay, in checked sources. Not legal advice." };
+
+// ---------- the notes at the top of each page ----------
+const NOT_INVEST = "Nothing on this page is investment, financial or legal advice, and nothing here rates a company, a security, a fund or a country. It explains how reporting and law treat heat, so that readers can ask better questions.";
+const NOT_LEGAL = "This page is a general legal and policy overview for information only. It is not legal advice, and nothing on it is investment or financial advice. Laws change, and how they apply depends on the workplace, the sector and the facts. Consult qualified local counsel before acting on anything here.";
+
+// ---------- ESG in plain English, from first principles (Common Shade's explainer, no figures) ----------
+const PRIMER = [
+  ["What ESG is", "ESG stands for environmental, social and governance. It is the set of questions investors, lenders, raters and regulators ask a company beyond its profits. Environmental: what the company does to the planet, and what the planet does to the company. Social: how it treats the people who work for it, in its supply chain and around its sites. Governance: who decides, who is accountable, and whether the board sees the risks."],
+  ["The carbon-only blind spot", "Most corporate climate reporting counts emissions: Scope 1 from a company's own sites and vehicles, Scope 2 from the electricity it buys, and Scope 3 from its suppliers and customers. That is mitigation, slowing future warming. Heat is mostly about adaptation: surviving the warming already here. A report can describe emissions in detail and still say little about the heat its workers and sites face this summer."],
+  ["Why heat is where E, S and G meet", "Heat is environmental (machines overheat, grids strain, cooling costs rise), social (people work in it, often contract, gig or piece-rate workers, who lose pay when they stop) and governance (it falls between departments: the sustainability team counts carbon, the safety team counts injuries, the buyers set deadlines). When no one owns the whole picture, the board may not see it."],
+  ["What is starting to change", "A few rules now ask companies for numbers about their workforce, their value chains and physical climate risk, and some workplace laws now set binding heat controls. The sections below set out what each one says, in checked sources, and what it does not yet ask."],
+  ["Why it matters for Common Shade's readers", "For a city official, a union, a health worker or a funder, corporate reporting is one more place where heat can become visible, or stay hidden. Knowing what companies are asked, and not asked, helps people ask for what would protect workers and keep services running."],
+];
+
+// ---------- ESG: the rules that ask for numbers ----------
+const RULES = [
+  C("In July 2023, India's securities regulator issued BRSR Core, a framework for the assurance of key sustainability disclosures by listed companies and for ESG disclosures for their value chains.",
+    ["BRSR Core", "value chain"], "ew-sebi-2023"),
+  C("In March 2025, it allowed either an assessment or assurance of BRSR Core, and made ESG disclosures for the value chain apply to the 250 largest listed entities by market capitalisation, on a voluntary basis, from FY 2025-26.",
+    ["assurance or assessment", "top 250", "voluntary basis"], "ew-sebi-2025"),
+  C("For this purpose, the value chain covers the top upstream and downstream partners that each make up 2% or more of a company's purchases or sales by value.",
+    ["2%", "value chain"], "ew-sebi-2025"),
+  C("India's BRSR reporting format asks companies for safety-related incidents among employees and workers, such as the lost time injury frequency rate and high consequence work-related injuries.",
+    ["Lost Time Injury Frequency Rate", "High consequence work-related injury"], "ew-sebi-brsr-format"),
+  C("IFRS S2, the climate standard of the International Sustainability Standards Board, asks companies to disclose climate-related risks and opportunities, including climate-related physical risks.",
+    ["IFRS S2", "climate-related physical risks", "climate-related risks and opportunities"], "ew-ifrs-s2"),
+  C("In August 2025, Singapore's company regulator and exchange regulator extended the timelines for most climate reporting requirements: all listed companies continue to report Scope 1 and 2 emissions, while Straits Times Index (STI) constituents continue with ISSB-based climate disclosures.",
+    ["Extended Timelines", "Scope 1 and 2", "STI", "ISSB"], "ew-acra-2025"),
+  C("The European Union's Omnibus I package narrowed its due diligence directive (CSDDD) to EU companies with over 5,000 employees and over EUR 1.5 billion in global net turnover, removed an EU-wide civil liability regime, capped penalties at 3% of net worldwide turnover and moved application to 2029, a law firm's summary records.",
+    ["Omnibus I", "5,000 employees", "EUR 1.5 billion", "civil liability", "3%", "2029"], "ew-eu-omnibus"),
+  C("The European Commission's page on the amended directive sets out that its rules apply from 2029 and concern adverse human rights and environmental impacts.",
+    ["2029", "adverse impacts", "human rights"], "ew-eu-csddd"),
+];
+// ---------- ESG: what raters and lenders look at ----------
+const MARKETS = [
+  C("Over 22,000 companies disclosed through CDP in 2025, CDP reports: one of the main channels through which companies tell investors and customers about climate risk.",
+    ["22,000", "CDP"], "ew-cdp-2026"),
+  C("A 2025 working paper from the Grantham Research Institute at LSE studies 701 sustainability-linked finance instruments, in which a loan's or bond's pricing is tied to targets, and compares the topics companies report on with those written into pricing covenants.",
+    ["701", "sustainability-linked", "covenants"], "ew-lse-wp429"),
+  C("A 2026 market study for the Asian Infrastructure Investment Bank looks at bonds that raise money for adaptation and resilience.",
+    ["Adaptation and Resilience", "bonds"], "ew-aiib-ar"),
+];
+// ---------- ESG: where heat lands in supply chains ----------
+const CHAINS = [
+  C("Exposure in Asia and the Pacific, at 74.7 per cent of the workforce, is above the global average.",
+    ["74.7 per cent", "Asia and the Pacific"], "ew-ilo-2024"),
+  C("The same report finds that Asia and the Pacific has the highest share of workers exposed to excessive heat.",
+    ["Asia and the Pacific", "74.7"], "ew-ilo-2024"),
+  C("The World Bank's 2026 report on heat in South Asia's cities finds that earnings fall about 40 percent during a heatwave.",
+    ["earnings fall about 40 percent during a heatwave"], "ew-wb-livable"),
+  C("The Heat is On, by Cornell's Global Labor Institute and IFC with ILO Better Work, points to allowances in production schedules, so that heat breaks come without penalty or loss of income.",
+    ["allowances in production schedules", "without penalty or loss of income"], "ew-heat-is-on"),
+  C("The International Accord, a health and safety agreement between garment brands and trade unions, ran a pilot assessing heat stress risks at garment factories in Bangladesh and Pakistan.",
+    ["heat stress", "Pakistan"], "ew-accord-pilot"),
+  C("A 2026 report from NYU Stern's Center for Business and Human Rights examines extreme heat in garment supply chains and what brands ask of their suppliers.",
+    ["Too Hot to Ignore", "garment"], "ew-nyu-too-hot"),
+  C("SEWA's parametric heat cover for informal women workers reached 225,000 women across 34 districts; the ILO's review of the 2025-26 policy reports a loss ratio of about 71 per cent.",
+    ["The product covered 225,000 informal women workers across 34 districts", "corresponding to a loss ratio of about 71 per cent"], "ew-ilo-sewa"),
+];
+
+// ---------- workplace law, country by country ----------
+const SG = [
+  C("Singapore's Ministry of Manpower announced on 28 August 2026 enhanced heat stress measures for outdoor work from 1 December 2026, including training.",
+    ["1 December 2026", "28 August 2026", "training"], "ew-mom-2026-release"),
+  C("Its guidance asks employers, at high heat stress levels, to give workers doing heavy physical work a minimum rest break of 10 minutes every hour, counted as paid working hours.",
+    ["considered paid working hours", "a minimum rest break of 10 minutes is required every hour"], "ew-mom-faq"),
+  C("The guidance also requires employers to acclimatise workers new to Singapore or back from long leave over at least 7 days, and to monitor WBGT every hour, with meters on site at shipyards and larger construction sites.",
+    ["7 days", "shipyards"], "ew-mom-page"),
+];
+const MY = [
+  C("Malaysia's Department of Occupational Safety and Health publishes guidelines on managing heat stress at the workplace, based on the wet-bulb globe temperature (WBGT).",
+    ["Heat Stress", "WBGT"], "ew-my-dosh-2016"),
+  C("Under Malaysia's amended Occupational Safety and Health Act, the maximum fine for an employer under its general duties is up to RM500,000; before 1 June 2024 it was RM50,000, a consultancy's guide records.",
+    ["RM500,000", "1 June 2024"], "ew-my-ktp"),
+  C("A legal update from Rajah & Tann Asia sets out what Malaysia's Occupational Safety and Health Act 1994 means for employers managing heat stress.",
+    ["Occupational Safety and Health Act 1994", "heat stress"], "ew-my-rajah"),
+];
+const PH = [
+  C("In October 2026, the Philippines' labour department issued a labor advisory on preventing and managing heat stress at work, with steps tied to the heat index, including flexible work arrangements.",
+    ["heat index", "flexible work"], "ew-ph-newswatch"),
+  C("Labor Advisory No. 20, Series of 2026, sets guidelines on preventing and managing heat stress during El Niño and other periods of extreme heat.",
+    ["Labor Advisory No. 20", "Heat Stress"], "ew-ph-la20"),
+  C("The department also set rules for compensating heat-related illnesses under the employees' compensation programme.",
+    ["heat", "compensation"], "ew-ph-comp"),
+  C("Labor Advisory No. 19, Series of 2026, sets guidelines on when heat stress and heat-related illnesses are compensable under the Employees' Compensation Program.",
+    ["Employees' Compensation", "Heat-Related Illnesses"], "ew-ph-la19"),
+];
+const ID_VN_TH = [
+  C("Indonesia's Minister of Manpower Regulation No. 5 of 2018 on occupational safety and health in the working environment sets heat exposure limits using a wet-bulb globe temperature index.",
+    ["Indeks Suhu Basah dan Bola", "Nomor 5 Tahun 2018"], "ew-id-permenaker"),
+  C("Viet Nam's national technical regulation QCVN 26:2016/BYT sets permissible values for the microclimate in the workplace.",
+    ["QCVN 26:2016/BYT", "microclimate"], "ew-vn-qcvn"),
+  C("Viet Nam's national technical regulation on the microclimate, as published by the national institute of occupational safety and health, sets permissible values of the microclimate in the workplace.",
+    ["microclimate", "permissible"], "ew-vn-vnniosh"),
+  C("Thailand has amended its workplace requirements on heat, noise and lighting.",
+    ["heat, noise and lighting"], "ew-th-enviliance"),
+];
+const SOUTH = [
+  C("India brought its four labour codes into force on 21 November 2025, among them the Occupational Safety, Health and Working Conditions Code, 2020.",
+    ["21 November 2025", "Occupational Safety, Health and Working Conditions Code"], "ew-in-taxmann"),
+  C("In March 2026, Odisha's government barred outdoor labour work from 11 am to 3 pm during the heatwave.",
+    ["11 am to 3 pm", "outdoor"], "ew-in-odisha"),
+  C("Pakistan's Factories Act, 1934 has a section on ventilation and temperature in factories.",
+    ["Ventilation and temperature"], ["ew-pk-factories", "ew-pk-factories-2"]),
+  C("Bangladesh's Labour Act, 2006 also has a section on ventilation and temperature.",
+    ["Ventilation and temperature"], "ew-bd-labour"),
+];
+// ---------- measuring heat at work ----------
+const MEASURE = [
+  C("ISO 7243 sets out how to assess heat stress at work with the wet-bulb globe temperature (WBGT) index, which combines the natural wet-bulb temperature, the globe temperature and, outdoors, the air temperature.",
+    ["7243", "globe temperature"], "ew-iso-7243"),
+  C("WHO describes workplace heat stress and the value of Occupational Heat Action Programmes, and notes that pregnant women and older workers are among those at higher risk.",
+    ["Occupational Heat Action Programmes", "pregnant women", "older workers"], "ew-who-qa"),
+];
+// ---------- workers beyond the payroll ----------
+const BEYOND = [
+  C("In 2026, the International Labour Conference adopted a Convention on decent work in the platform economy, with a part on occupational safety and health for digital platform workers.",
+    ["platform economy", "occupational safety and health", "platform workers"], "ew-ilo-c193"),
+  C("Singapore's Platform Workers Act gives platform workers protections covering work injury compensation, among others.",
+    ["work injury compensation", "platform workers"], "ew-sg-pwa"),
+  C("A 2026 paper from ISIS Malaysia examines Malaysia's law on gig workers.",
+    ["Gig Workers"], "ew-my-isis-gig"),
+  C("A WHO and WMO report in 2025 estimated that 2.4 billion workers are exposed to excessive heat.",
+    ["2.4 billion", "heat stress"], "ew-un-whowmo"),
+];
+const PAY = [
+  C("SEWA's parametric heat cover pays out to informal women workers when temperatures pass a set trigger; CGAP's case study notes that the trigger might not match the losses each person has.",
+    ["the predefined trigger event might not align with the actual losses incurred by individuals"], "ew-cgap-sewa"),
+];
+
+const ESG_SECTIONS = [
+  { id: "rules", h: "The rules that ask for numbers", lede: "Securities regulators and standard setters decide what listed companies report. A few now ask about workforce safety, value chains and physical climate risk.", list: RULES },
+  { id: "markets", h: "What raters and lenders look at", lede: "Raters, disclosure platforms and lenders turn reports into scores, prices and loan terms.", list: MARKETS },
+  { id: "chains", h: "Where heat lands in supply chains", lede: "Much of the heat a company's business depends on is felt in factories, fields, warehouses and streets it does not own.", list: CHAINS },
+];
+const LAW_SECTIONS = [
+  { id: "singapore", h: "Singapore", lede: "Binding measures for outdoor work, with checks and paid rest at high heat stress.", list: SG },
+  { id: "malaysia", h: "Malaysia", lede: "A general duty of care across sectors, with heat stress guidelines.", list: MY },
+  { id: "philippines", h: "The Philippines", lede: "Labor advisories tied to the heat index, and compensation for heat-related illness.", list: PH },
+  { id: "indonesia-viet-nam-thailand", h: "Indonesia, Viet Nam and Thailand", lede: "Numeric limits set in regulations and technical standards.", list: ID_VN_TH },
+  { id: "south-asia", h: "India, Pakistan and Bangladesh", lede: "General duties in labour and factory law, with advisories and local orders in heatwaves.", list: SOUTH },
+  { id: "measure", h: "Measuring heat at work", lede: "A rule is only as good as the number it rests on.", list: MEASURE },
+  { id: "beyond", h: "Workers beyond the payroll", lede: "Platform, contract and informal workers are often outside the employer duties that workplace law sets.", list: BEYOND },
+  { id: "pay", h: "When work stops, who pays", lede: "A break that costs a day's pay is a break many workers cannot take.", list: PAY },
+];
+
+// ---------- Common Shade's explainers on the law page (labelled, no figures) ----------
+const KINDS = [
+  ["A binding numeric limit", "A rule that names a heat level, usually in WBGT, and what has to happen above it: rest, shade, water, or stopping work."],
+  ["A general duty", "A law that requires employers to keep work safe as far as practicable, without naming a heat level. Courts and inspectors decide what that means for heat."],
+  ["A guideline or advisory", "Official advice on what to do in hot weather. It helps employers act and inspectors judge, but on its own it may not be enforceable."],
+  ["A local order", "A city or state order in a heatwave, such as moving outdoor working hours away from the middle of the day."],
+];
+const HEAT_INDEX = "The heat index and WBGT are different numbers. The heat index combines air temperature and humidity in the shade. WBGT also counts sun, radiant heat and wind, which is why workplace standards use it. A rule tied to the heat index can read lower than the heat a worker in the sun is under.";
+
+// ---------- readings (Common Shade's, labelled, links only, no new claims) ----------
+const ESG_READING = [
+  ["In the reporting formats read here, injuries are reported by kind and severity, not by cause. Heat illness can sit inside those totals without being named.", [["/act/workplace-heat-law/", "Workplace heat law in Asia"]]],
+  ["Contract, gig and piece-rate workers are often outside a company's own workforce figures, yet they carry much of the heat its business depends on.", [["/heat-economy/where-costs-land/", "Where heat's costs land"], ["/rest-without-losing-income/", "Rest without losing income"]]],
+  ["Two common summaries need care. The EU's due diligence directive was narrowed by Omnibus I in 2026 and applies to fewer companies, later. India's value-chain disclosures under BRSR Core became voluntary in March 2025, so supplier checks are not required by that rule.", [["/fund/banks-regulators/", "Banks and regulators"]]],
+  ["Physical risk tools often map hazards to assets: a factory, a warehouse, a port. The people inside those buildings, and their pay when work stops, are a different question.", [["/fund/private-capital/", "Private capital and heat"], ["/paying-when-heat-strikes/insurance/", "Heat insurance"]]],
+];
+const LAW_READING = [
+  ["Most rules protect people with an employer. Platform, contract, home-based and informal workers, who are most of the workforce in much of South Asia, are often reached only by advisories.", [["/home-is-also-the-workplace/", "Home is also the workplace"], ["/rest-without-losing-income/", "Rest without losing income"]]],
+  ["A rest break protects health; pay during the break decides whether people take it.", [["/paying-when-heat-strikes/insurance/", "Heat insurance and financial protection"]]],
+  ["Limits are set for healthy adults doing standard work. Older workers, pregnant women and persons with disabilities may need protection at lower levels.", [["/heat-and-disability/", "Disability and extreme heat"], ["/wet-bulb-wall/", "The wet-bulb wall"]]],
+  ["Heat illness that is not recorded as work-related does not reach compensation, and does not show in company reports either.", [["/understand/corporate-esg/", "Corporate ESG and supply chains"]]],
+];
+// ---------- proposals (labelled: discussed, not adopted by any regulator) ----------
+const ESG_PROPOSALS = [
+  "A heat module in sustainability reporting, such as hours lost to heat, heat illness recorded as work-related and spending on cooling, for workers on the payroll and beyond it.",
+  "Heat metrics in guidance on physical climate risk, so that workforce exposure is read beside exposure of assets.",
+  "Buyers sharing the cost of cooling with suppliers, and heat targets in sustainability-linked loans.",
+];
+const LAW_PROPOSALS = [
+  "Binding standards anchored in WBGT where only general duties apply today.",
+  "Paid heat breaks, with parametric wage protection for workers paid by the piece or the day.",
+  "Heatstroke and heat-related kidney injury treated as presumed work-related for outdoor and hot-indoor work.",
+];
+const ESG_LIMITS = [
+  "This is a reading of published rules, standards and studies, not an audit of any company. Companies are not compared, rated or named.",
+  "Rules change fast. Dates and scopes are as the sources state them; a later change may not show here yet.",
+  "Figures stay in their source's frame and are never added together.",
+];
+const LAW_LIMITS = [
+  "This overview is not exhaustive and is weighted to documents in English. A line appears only where the source's own words were found.",
+  "Some lines rest on summaries by law firms or news outlets rather than the legal text itself; each names its source.",
+  "Countries are not compared or ranked, and no rule here is a measure of a country's protection in practice.",
+];
+const ESG_LINKS = [["/act/workplace-heat-law/", "Workplace heat law in Asia"], ["/heat-and-security/", "Heat and security"], ["/fund/banks-regulators/", "Banks and regulators"], ["/fund/private-capital/", "Private capital and heat"], ["/understand/cooling-trap/", "The cooling trap"], ["/heat-economy/where-costs-land/", "Where heat's costs land"]];
+const LAW_LINKS = [["/understand/corporate-esg/", "Corporate ESG and supply chains"], ["/heat-and-security/", "Heat and security (wet-bulb and WBGT)"], ["/actions/", "Practical actions"], ["/solutions/", "Solutions library"], ["/signals/", "Signals"]];
+
+const ALL_ESG = () => ESG_SECTIONS.flatMap(s => s.list), ALL_LAW = () => LAW_SECTIONS.flatMap(s => s.list);
+const ALL = () => [...ALL_ESG(), ...ALL_LAW()];
+function heldBack() { return ALL().filter(c => !ok(c)).map(c => `${c.src[0]}: ${c.terms.join(" + ")}`); }
+// the terms each staged source has to hold, for the stage script
+function termsBySource() { const o = {}; ALL().forEach(c => c.src.forEach(s => { (o[s] = o[s] || []).push(...c.terms); })); Object.keys(o).forEach(k => { o[k] = [...new Set(o[k])]; }); return o; }
+
+function md(site = SITE) {
+  const sec = s => { const sh = gate(s.list).shown; return sh.length ? [`${s.h}:`, ...sh.map(c => `- ${c.text}`)] : []; };
+  const read = r => r.map(([t, l]) => `- ${t} See: ${l.map(([u, x]) => `${x} ${site}${u}`).join("; ")}`);
+  return [`## ${ESG.title}`, `${site}/${ESG.slug}/`, ESG.lede, NOT_INVEST, "ESG in plain English (Common Shade's explainer):", ...PRIMER.map(([h, t]) => `- ${h}: ${t}`),
+    ...ESG_SECTIONS.flatMap(sec), "What reporting does not yet see (Common Shade's reading):", ...read(ESG_READING),
+    "Proposals under discussion (not adopted by any regulator):", ...ESG_PROPOSALS.map(t => `- ${t}`), "Limits:", ...ESG_LIMITS.map(t => `- ${t}`),
+    "", `## ${LAW.title}`, `${site}/${LAW.slug}/`, LAW.lede, NOT_LEGAL, "Four kinds of rule (Common Shade's explainer):", ...KINDS.map(([h, t]) => `- ${h}: ${t}`), HEAT_INDEX,
+    ...LAW_SECTIONS.flatMap(sec), "What these rules do not yet reach (Common Shade's reading):", ...read(LAW_READING),
+    "Proposals under discussion (not adopted law):", ...LAW_PROPOSALS.map(t => `- ${t}`), "Limits:", ...LAW_LIMITS.map(t => `- ${t}`)].join("\n");
+}
+
+module.exports = { ESG, LAW, ALIAS, id, C, ok, via, gate, NOT_INVEST, NOT_LEGAL, PRIMER, KINDS, HEAT_INDEX, ESG_SECTIONS, LAW_SECTIONS,
+  ESG_READING, LAW_READING, ESG_PROPOSALS, LAW_PROPOSALS, ESG_LIMITS, LAW_LIMITS, ESG_LINKS, LAW_LINKS, ALL, ALL_ESG, ALL_LAW, heldBack, termsBySource, md, SITE };

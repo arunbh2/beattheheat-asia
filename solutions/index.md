@@ -28,6 +28,8 @@ Passive cooling, active cooling, and the plans, rules and money that make protec
 
 **How to read this.** It is a rapid evidence map, not a ranking. The label on each solution is the strongest kind of evidence we found for it, not a score. A label describes the evidence, not how good the solution is. Most solutions have not been independently evaluated for health or income effects; each one says what is known, what is inferred and what is uncertain.
 
+**At work.** What employers are required to do in heat, country by country: [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/).
+
 Search
 
 Setting

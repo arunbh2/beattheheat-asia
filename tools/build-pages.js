@@ -682,6 +682,8 @@ require("./build-brief-social-security.js")({ page, write, esc, ROOT });
 require("./build-wb-heat.js")({ page, write, esc, ROOT });
 // ---- The Lancet's 2021 heat and health review and the World Bank's 2022 India cooling report, read for action (tools/build-heat-reports.js) ----
 require("./build-heat-reports.js")({ page, write, esc, ROOT });
+// ---- Corporate ESG and workplace heat law (tools/build-esg-workplace.js) (before Heat and security, which links to them) ----
+require("./build-esg-workplace.js")({ page, write, esc, ROOT });
 // ---- Heat and security: what defence and intelligence documents see, and what they miss (tools/build-heat-security.js) ----
 require("./build-heat-security.js")({ page, write, esc, ROOT });
 // ---- The Institutional Lenses on money: public finance, banks and regulators, private capital (tools/build-fund-lenses.js) ----

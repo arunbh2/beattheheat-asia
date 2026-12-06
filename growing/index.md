@@ -5,7 +5,7 @@ updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 137 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 138 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-137 changes recorded since 23 October 2026: 9 corrections or revised interpretations, 13 connections documented and 19 questions opened. Beneath them, 1,157 works the commons draws on carry a publication date, and 808 are still being dated.
+138 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 13 connections documented and 19 questions opened. Beneath them, 1,157 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -129,6 +129,34 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [The cooling trap, on the map](https://beattheheat.asia/#loop-cooling)[The storage gap, on the map](https://beattheheat.asia/#loop-coldgap)[Routes, not cycles](https://beattheheat.asia/loops/#routes)[Cooling on Signals](https://beattheheat.asia/signals/?topic=cooling)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20map%20tells%20the%20cooling%20and%20food%20stories%20itself&ref=g-map-cooling-food-1#way-share)
+
+Interpretation revised · Institutions and plans
+
+### Corporate ESG and workplace heat law, read side by side
+
+Added 6 December 2026 · A plain-English ESG briefing in Understand and a workplace heat law guide in Act 6 December 2026
+
+Why it matters our readingUnions, city officials, funders and researchers can see what companies are asked to report about heat, and what employers are required to do at work, country by country, with the gaps each leaves for workers beyond the payroll.
+
+- South and Southeast Asia
+
+ReviewEvery line rests on a source whose terms the source check found; the audit of named companies in the shared briefing was left out. 31 checked · 26 confirmed · 5 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** What are companies asked to report about heat, and what does workplace law require of employers when heat becomes dangerous?
+- **The search.** 31 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 26 confirmed, and 5 could not be (2 blocked automated reading, 3 did not show the expected text).
+
+- **What is still open.** Lines whose sources could not be checked automatically are held back.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-esg-workplace//link-check.json)
+
+[Read what the rules require at work](https://beattheheat.asia/act/workplace-heat-law/)
+[Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Corporate%20ESG%20and%20workplace%20heat%20law%2C%20read%20side%20by%20side&ref=g-esg-workplace-1#way-share)
 
 Connection documented · Institutions and plans
 
@@ -4295,6 +4323,7 @@ Corrections and changed readings are part of how the commons learns. Each one sa
 - [Three lenses on money: how treasuries, supervisors and investors read extreme heat](#g-fund-lenses-1) Interpretation revised · 6 December 2026
 - [Two system lenses: the cooling trap, and heat from seed to plate](#g-system-lenses-1) Interpretation revised · 6 December 2026
 - [The map tells the cooling and food stories itself](#g-map-cooling-food-1) Interpretation revised · 6 December 2026
+- [Corporate ESG and workplace heat law, read side by side](#g-esg-workplace-1) Interpretation revised · 6 December 2026
 - [Correction: what cooling centres and fans can and cannot do](#g-correction-cooling) Correction published · 7 November 2026
 - [Watch for: documented side effects of actions that otherwise help](#g-watch-outs) Interpretation revised · 7 November 2026
 - [A rule on paper is no longer read as a result](#g-official-not-effect) Correction published · 7 November 2026

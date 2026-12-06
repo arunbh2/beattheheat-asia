@@ -262,7 +262,7 @@ PC.PROPOSALS = [
 ];
 
 const PAGES = [PF, BR, PC];
-const LINKS = [["/paying-when-heat-strikes/", "Paying when heat strikes"], ["/opportunities/", "Heat Opportunities"], ["/heat-economic-risk/", "Heat as an economic risk, read for action"], ["/understand/#lenses", "Institutional and system lenses"]];
+const LINKS = [["/paying-when-heat-strikes/", "Paying when heat strikes"], ["/opportunities/", "Heat Opportunities"], ["/heat-economic-risk/", "Heat as an economic risk, read for action"], ["/understand/#lenses", "Institutional and system lenses"], ["/understand/corporate-esg/", "Corporate ESG and supply chains"]];
 const LIMITS = [
   "This is a reading of published documents, not a survey of what institutions do. Much budgeting, lending and risk work is not public.",
   "This collection is not exhaustive, and it is weighted to documents in English. A line appears only where the document's own words were found.",

@@ -34,6 +34,7 @@ One place each, in depth: a plan of the place, a library of measures with what t
 
 - [Living Knowledge New since the November 2026 editionLocal and traditional practices for living with heat, with evidence and limits](https://beattheheat.asia/living-knowledge/)
 - [Build protectionAssemble actions for one place, or sketch a portfolioOn the path for: Funders, City teams](https://beattheheat.asia/build/)
+- [Workplace heat law in Asia New since the November 2026 editionWhat employers are required to do in heat, country by country, and who the rules do not yet reach. Not legal advice](https://beattheheat.asia/act/workplace-heat-law/)
 - [Cooling optionsWhat to build where people areOn the path for: Employers](https://beattheheat.asia/cooling-options/)
 - [Rising heat across Asia and the Pacific, read for action New since the November 2026 editionThe UN regional commission's 2025 disaster report on heat: cities, work, power, warnings, and a framework and financing for heat resilience](https://beattheheat.asia/rising-heat-rising-risk/)
 - [Cooling India, read for action New since the November 2026 editionThe World Bank's 2022 report on India's cooling sector: who has cooling, the national plan and eight investment opportunities](https://beattheheat.asia/cooling-investment-india/)

@@ -1561,6 +1561,34 @@
     }
    }
   ],
+  "https://www.rajahtannasia.com/viewpoints/too-hot-to-handle-legal-realities-of-workplace-heat-stress/": [
+   {
+    "kind": "content",
+    "batch": "2026-12-esg-workplace",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "Occupational Safety and Health Act 1994": true,
+     "heat stress": true,
+     "24 September 2026": true,
+     "24 Sep 2026": false,
+     "September 24, 2026": false,
+     "OSHA 1994": false,
+     "OSHA": true,
+     "employers": true,
+     "Malaysia": true,
+     "HIRARC": true,
+     "WBGT": true
+    },
+    "passages": {
+     "heat stress": "Legal Realities of Workplace Heat Stress 24 September 2026 Headnote: This Update examines employers’ legal obligations in respect of workplace heat stress in Malaysia, with particular reference to the DOSH Guidelines on Heat Stress Management at Workplace 2016.",
+     "24 September 2026": "Legal Realities of Workplace Heat Stress 24 September 2026 Headnote: This Update examines employers’ legal obligations in respect of workplace heat stress in Malaysia, with particular reference to the DOSH Guidelines on Heat Stress Management at Workplace 2016.",
+     "employers": "Legal Realities of Workplace Heat Stress 24 September 2026 Headnote: This Update examines employers’ legal obligations in respect of workplace heat stress in Malaysia, with particular reference to the DOSH Guidelines on Heat Stress Management at Workplace 2016.",
+     "Malaysia": "Legal Realities of Workplace Heat Stress 24 September 2026 Headnote: This Update examines employers’ legal obligations in respect of workplace heat stress in Malaysia, with particular reference to the DOSH Guidelines on Heat Stress Management at Workplace 2016.",
+     "HIRARC": "It sets out the structured HIRARC compliance framework – covering hazard identification, WBGT-based risk assessment, tiered control measures, record-keeping, and training – applicable across all industries, including corporate and service-sector settings with outdoor-facing roles."
+    }
+   }
+  ],
   "https://www.sunstar.com.ph/cebu/dole-workers-who-fall-ill-from-heat-amid-el-ni%C3%B1o-may-qualify-for-benefits": [
    {
     "kind": "content",

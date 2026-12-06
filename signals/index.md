@@ -525,7 +525,7 @@ Read by script from this record's own summary and its derived stage. Progress is
 
 Explore on Common Shade[Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)[Heat action plans](https://beattheheat.asia/actions/#hap)
 
-Showing the 8 newest of 52 records. [See all 52 records on one page](https://beattheheat.asia/signals/all/)
+Showing the 8 newest of 53 records. [See all 53 records on one page](https://beattheheat.asia/signals/all/)
 
 Older records, newest first. Each opens here with its evidence; without JavaScript, on the page of every record.
 
@@ -537,6 +537,7 @@ Older records, newest first. Each opens here with its evidence; without JavaScri
 - [Support for the Southeast Asia Heat Health Hub's next stage](https://beattheheat.asia/signals/all/#sig-sea-heat-health-hub-2026) Commitment · latest development 8 October 2026
 - [The first Global Heat Forum, in Bangkok](https://beattheheat.asia/signals/all/#sig-global-heat-forum-2026) Gathering · latest development 6 October 2026
 - [Only 35% of countries report health early warning systems for heat-related illness](https://beattheheat.asia/signals/all/#sig-ifrc-heat-warnings-2026) Finding · latest development October 2026
+- [Employers in Malaysia advised on heat stress at work](https://beattheheat.asia/signals/all/#sig-my-heat-stress-employer-liability-2026) Guidance · latest development 24 September 2026
 - [98% of surveyed maternity and newborn clinicians say they have cared for a pregnant woman they believe heat harmed](https://beattheheat.asia/signals/all/#sig-clinicians-heat-pregnancy-2026) Finding · latest development September 2026
 - [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/all/#sig-eesl-efficient-appliances-2026) Commitment · latest development August 2026
 - [India adds heatwaves to its notified natural calamities](https://beattheheat.asia/signals/all/#sig-india-heatwave-calamity-2026) Commitment · latest development August 2026
@@ -580,7 +581,7 @@ Where the commitments stand
 
 ## From promise to proof, deliverable by deliverable
 
-Of 39 deliverables in 27 commitments tracked here, among 52 records in all (27 commitments, 2 gatherings, 20 findings, 3 guidances). This is a selection of developments the site has checked, not a census of the region.
+Of 39 deliverables in 27 commitments tracked here, among 53 records in all (27 commitments, 2 gatherings, 20 findings, 4 guidances). This is a selection of developments the site has checked, not a census of the region.
 
 - 11
 **Announced** Said in public. A weak signal on its own: announcements happen whether or not anything follows. 1 of these rests on secondary reports only.
@@ -608,7 +609,7 @@ Records tracked here for each place, in alphabetical order, and when the weekly 
 - [19 India](https://beattheheat.asia/signals/?place=india)Searched 21 November 2026
 - [1 Indonesia](https://beattheheat.asia/signals/?place=indonesia)Searched 21 November 2026
 - [0 Lao PDR](https://beattheheat.asia/signals/?place=lao)Searched 21 November 2026
-- [0 Malaysia](https://beattheheat.asia/signals/?place=malaysia)Searched 21 November 2026
+- [1 Malaysia](https://beattheheat.asia/signals/?place=malaysia)Searched 21 November 2026
 - [0 Myanmar](https://beattheheat.asia/signals/?place=myanmar)Searched 21 November 2026
 - [0 Nepal](https://beattheheat.asia/signals/?place=nepal)Searched 21 November 2026
 - [0 Pakistan](https://beattheheat.asia/signals/?place=pakistan)Searched 21 November 2026

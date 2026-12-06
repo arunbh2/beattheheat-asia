@@ -1,0 +1,282 @@
+{
+ "_terms": {
+  "https://www.sebi.gov.in/legal/circulars/jul-2023/brsr-core-framework-for-assurance-and-esg-disclosures-for-value-chain_73854.html": {
+   "BRSR Core": true,
+   "reasonable assurance": false,
+   "value chain": true,
+   "top 1000": false,
+   "reasonable assurance of BRSR Core": false
+  },
+  "https://www.sebi.gov.in/sebi_data/attachdocs/mar-2025/1743159419610.pdf": {
+   "assurance or assessment": true,
+   "voluntary basis": true,
+   "Assurance or Assessment": true,
+   "value chain": true,
+   "voluntary": true,
+   "top 250": true,
+   "two percent": false,
+   "2%": true
+  },
+  "https://www.sebi.gov.in/sebi_data/commondocs/may-2021/Business%20responsibility%20and%20sustainability%20reporting%20by%20listed%20entitiesAnnexure2_p.PDF": {
+   "Lost Time Injury Frequency Rate": true,
+   "High consequence work-related injury": true,
+   "safety related incidents": false,
+   "Lost Time Injury Frequency Rate (LTIFR)": true,
+   "work-related injury": true,
+   "Workers": true
+  },
+  "https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s2-climate-related-disclosures/": {
+   "IFRS S2": true,
+   "physical risks": true,
+   "climate-related physical risks": true,
+   "climate-related risks and opportunities": true,
+   "acute": false,
+   "chronic": false
+  },
+  "https://www.acra.gov.sg/news-events/news-announcements/887/": {
+   "Extended Timelines": true,
+   "Scope 1 and 2": true,
+   "Extended timelines": true,
+   "Scope 1 and Scope 2": false,
+   "STI": true,
+   "ISSB": true
+  },
+  "https://www.cliffordchance.com/insights/resources/blogs/business-and-human-rights-insights/2026/02/omnibus-i-the-european-union-concludes-csddd-and-csrd-reforms.html": {
+   "2029": true,
+   "Omnibus I": true,
+   "CSDDD": true,
+   "CSRD": true,
+   "5,000 employees": true,
+   "EUR 1.5 billion": true,
+   "€1.5 billion": false,
+   "civil liability": true,
+   "3%": true
+  },
+  "https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en": {
+   "2029": true,
+   "due diligence": true,
+   "adverse": true,
+   "adverse impacts": true,
+   "human rights": true,
+   "chain of activities": false,
+   "5,000": false,
+   "1.5 billion": true
+  },
+  "https://www.cdp.net/en/disclosure-2026": {
+   "CDP": true,
+   "disclosure": true,
+   "22,000": true,
+   "companies": true,
+   "heat stress": false,
+   "adaptation": false
+  },
+  "https://www.lse.ac.uk/granthaminstitute/wp-content/uploads/2025/09/working-paper-429-Resendiz-et-al.pdf": {
+   "701": true,
+   "sustainability-linked": true,
+   "Grantham": true,
+   "Sustainability-linked": true,
+   "KPIs": true,
+   "covenants": true,
+   "resilience": true
+  },
+  "https://www.aiib.org/en/projects/details/2026/_download/Multicountry/AIIB-Adaptation-and-Resilience-Bonds-vFF.pdf": {
+   "Adaptation and Resilience": true,
+   "bonds": true,
+   "adaptation and resilience": true,
+   "5.6%": true,
+   "USD 1.5 trillion": false,
+   "use of proceeds": true
+  },
+  "https://www.ilo.org/sites/default/files/2024-07/ILO_OSH_Heatstress-R16.pdf": {
+   "22.85 million": true,
+   "18,970": true,
+   "Asia and the Pacific": true,
+   "74.7": true,
+   "22.85": true,
+   "18 970": false,
+   "18,970 deaths": true,
+   "74.7 per cent": true,
+   "71 per cent": true,
+   "excessive heat": true
+  },
+  "https://internationalaccord.org/accord-pilot-heat-stress-risks-garment-factories-bangladesh-pakistan/": {
+   "heat stress": true,
+   "Pakistan": true,
+   "Bangladesh": true,
+   "heat stress risks": true,
+   "pilot": true,
+   "garment factories": true
+  },
+  "https://bhr.stern.nyu.edu/publication/too-hot-to-ignore-extreme-heat-in-garment-supply-chains/": {
+   "Too Hot to Ignore": true,
+   "garment": true,
+   "extreme heat": true,
+   "supply chains": true,
+   "brands": true,
+   "suppliers": true
+  },
+  "https://dosh.gov.my/wp-content/uploads/2026/03/ve_gl_heat-stress-management-at-wplace-2016.pdf": {
+   "Heat Stress": true,
+   "WBGT": true,
+   "HEAT STRESS": true,
+   "Wet Bulb Globe Temperature": true,
+   "workplace": true,
+   "acclimatization": false,
+   "acclimatisation": true
+  },
+  "https://www.ktp.com.my/blog/osh-2024/22oct26": {
+   "1 June 2024": true,
+   "Amendment": true,
+   "RM500,000": true,
+   "RM 500,000": false,
+   "Occupational Safety and Health (Amendment) Act 2022": true,
+   "HIRARC": true
+  },
+  "https://www.rajahtannasia.com/viewpoints/too-hot-to-handle-legal-realities-of-workplace-heat-stress/": {
+   "Occupational Safety and Health Act 1994": true,
+   "heat stress": true,
+   "24 September 2026": true,
+   "24 Sep 2026": false,
+   "September 24, 2026": false,
+   "OSHA 1994": false,
+   "OSHA": true,
+   "employers": true,
+   "Malaysia": true,
+   "HIRARC": true,
+   "WBGT": true
+  },
+  "https://bwc.dole.gov.ph/wp-content/uploads/2026/10/Labor-Advisory-No.-20-26-Guidelines-on-the-Prevention-and-Management-of-Heat-Stress-During-El-Nino-and-Other-Periods-of-Extreme-Heat.pdf": {
+   "Labor Advisory No. 20": false,
+   "Heat Stress": false,
+   "LABOR ADVISORY NO. 20": false,
+   "heat index": false,
+   "Heat Index": false,
+   "El Niño": false,
+   "riders": false
+  },
+  "https://bwc.dole.gov.ph/wp-content/uploads/2026/10/LA-19-26-Guidelines-on-the-Compensability-of-Heat-Stress-Heat-Related-Illnesses-Under-the-Employees-Compensation-Program-During-El-Nino-Other-Periods-of-Extreme-Heat.pdf": {
+   "Employees' Compensation": false,
+   "Heat-Related Illnesses": false,
+   "LABOR ADVISORY NO. 19": false,
+   "compensable": false,
+   "Employees' Compensation Program": false,
+   "heat stroke": false,
+   "heatstroke": false
+  },
+  "https://jdih.kemnaker.go.id/asset/data_puu/Permen_5_2018.pdf": {
+   "Indeks Suhu Basah dan Bola": true,
+   "Nomor 5 Tahun 2018": true,
+   "ISBB": true,
+   "iklim kerja": true,
+   "NOMOR 5 TAHUN 2018": true
+  },
+  "https://aigavn.com.vn/wp-content/uploads/2021/06/26_2016_TT-BYT_ON-NATIONAL-TECHNICAL-REGULATION-ON-MICROCLIMATE-PERMISSIBLE-VALUE-OF-MICROCLIMATE-IN-THEWORKPLACE-E.pdf": {
+   "QCVN 26:2016/BYT": false,
+   "microclimate": false,
+   "QCVN 26:2016": false,
+   "MICROCLIMATE": false,
+   "permissible": false,
+   "workplace": false
+  },
+  "https://enviliance.com/regions/southeast-asia/th/report_5312": {
+   "heat, noise and lighting": true,
+   "heat": true,
+   "noise": true,
+   "lighting": true,
+   "WBGT": false,
+   "Thailand": true
+  },
+  "https://www.taxmann.com/post/blog/govt-notifies-enforcement-of-occupational-safety-health-working-conditions-code": {
+   "21 November 2025": false,
+   "Occupational Safety, Health and Working Conditions Code": false,
+   "21st November 2025": false,
+   "Occupational Safety, Health and Working Conditions Code, 2020": false,
+   "Labour Codes": false
+  },
+  "https://www.newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm": {
+   "11 am to 3 pm": true,
+   "outdoor": true,
+   "11 am and 3 pm": true,
+   "outdoor labour": true,
+   "Odisha": true
+  },
+  "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/35384/PAK35384%20Eng.pdf": {
+   "Ventilation and temperature": true,
+   "ventilation": true,
+   "temperature": true
+  },
+  "https://mccibd.org/wp-content/uploads/2021/09/Bangladesh-Labour-Act-2006_English-Upto-2018.pdf": {
+   "Ventilation and temperature": true,
+   "ventilation": true,
+   "temperature": true
+  },
+  "https://files.isec.pt/DOCUMENTOS/SERVICOS/BIBLIO/Documentos%20de%20acesso%20remoto/ISO_7243_2017.pdf": {
+   "7243": true,
+   "globe temperature": true,
+   "WBGT": true,
+   "natural wet-bulb temperature": true,
+   "metabolic rate": true
+  },
+  "https://www.ilo.org/sites/default/files/2026-06/ILC114-Instrument%20C.193-EN.pdf": {
+   "platform economy": true,
+   "Convention": true,
+   "occupational safety and health": true,
+   "platform workers": true
+  },
+  "https://www.mom.gov.sg/employment-practices/platform-workers-act/what-it-covers": {
+   "work injury compensation": true,
+   "platform workers": true,
+   "Work Injury Compensation": true,
+   "delivery": false
+  },
+  "https://www.isis.org.my/wp-content/uploads/2026/07/Gig-Workers-Bill-Malaysia_090726_online.pdf": {
+   "Gig Workers": true,
+   "Gig Workers Act": true,
+   "Malaysia": true,
+   "SOCSO": true,
+   "social security": true
+  },
+  "https://vnniosh.vn/en/microclimate-permissible-value-of-microclimate-in-the-workplace/": {
+   "microclimate": true,
+   "permissible": true,
+   "QCVN 26:2016/BYT": false,
+   "workplace": true
+  },
+  "https://vertexhseservices.com/storage/2022/09/Pakistan-Factories-Act-1934.pdf": {
+   "Ventilation and temperature": false,
+   "ventilation": false,
+   "temperature": false
+  }
+ },
+ "https://www.sebi.gov.in/legal/circulars/jul-2023/brsr-core-framework-for-assurance-and-esg-disclosures-for-value-chain_73854.html": "OK",
+ "https://www.sebi.gov.in/sebi_data/attachdocs/mar-2025/1743159419610.pdf": "OK",
+ "https://www.sebi.gov.in/sebi_data/commondocs/may-2021/Business%20responsibility%20and%20sustainability%20reporting%20by%20listed%20entitiesAnnexure2_p.PDF": "OK",
+ "https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s2-climate-related-disclosures/": "OK",
+ "https://www.acra.gov.sg/news-events/news-announcements/887/": "OK",
+ "https://www.cliffordchance.com/insights/resources/blogs/business-and-human-rights-insights/2026/02/omnibus-i-the-european-union-concludes-csddd-and-csrd-reforms.html": "OK",
+ "https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en": "OK",
+ "https://www.cdp.net/en/disclosure-2026": "OK",
+ "https://www.lse.ac.uk/granthaminstitute/wp-content/uploads/2025/09/working-paper-429-Resendiz-et-al.pdf": "OK",
+ "https://www.aiib.org/en/projects/details/2026/_download/Multicountry/AIIB-Adaptation-and-Resilience-Bonds-vFF.pdf": "OK",
+ "https://www.ilo.org/sites/default/files/2024-07/ILO_OSH_Heatstress-R16.pdf": "OK",
+ "https://internationalaccord.org/accord-pilot-heat-stress-risks-garment-factories-bangladesh-pakistan/": "OK",
+ "https://bhr.stern.nyu.edu/publication/too-hot-to-ignore-extreme-heat-in-garment-supply-chains/": "OK",
+ "https://dosh.gov.my/wp-content/uploads/2026/03/ve_gl_heat-stress-management-at-wplace-2016.pdf": "OK",
+ "https://www.ktp.com.my/blog/osh-2024/22oct26": "OK",
+ "https://www.rajahtannasia.com/viewpoints/too-hot-to-handle-legal-realities-of-workplace-heat-stress/": "OK",
+ "https://bwc.dole.gov.ph/wp-content/uploads/2026/10/Labor-Advisory-No.-20-26-Guidelines-on-the-Prevention-and-Management-of-Heat-Stress-During-El-Nino-and-Other-Periods-of-Extreme-Heat.pdf": "BLOCKED",
+ "https://bwc.dole.gov.ph/wp-content/uploads/2026/10/LA-19-26-Guidelines-on-the-Compensability-of-Heat-Stress-Heat-Related-Illnesses-Under-the-Employees-Compensation-Program-During-El-Nino-Other-Periods-of-Extreme-Heat.pdf": "BLOCKED",
+ "https://jdih.kemnaker.go.id/asset/data_puu/Permen_5_2018.pdf": "OK",
+ "https://aigavn.com.vn/wp-content/uploads/2021/06/26_2016_TT-BYT_ON-NATIONAL-TECHNICAL-REGULATION-ON-MICROCLIMATE-PERMISSIBLE-VALUE-OF-MICROCLIMATE-IN-THEWORKPLACE-E.pdf": "OK",
+ "https://enviliance.com/regions/southeast-asia/th/report_5312": "OK",
+ "https://www.taxmann.com/post/blog/govt-notifies-enforcement-of-occupational-safety-health-working-conditions-code": "OK",
+ "https://www.newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm": "OK",
+ "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/35384/PAK35384%20Eng.pdf": "BLOCKED",
+ "https://mccibd.org/wp-content/uploads/2021/09/Bangladesh-Labour-Act-2006_English-Upto-2018.pdf": "OK",
+ "https://files.isec.pt/DOCUMENTOS/SERVICOS/BIBLIO/Documentos%20de%20acesso%20remoto/ISO_7243_2017.pdf": "OK",
+ "https://www.ilo.org/sites/default/files/2026-06/ILC114-Instrument%20C.193-EN.pdf": "OK",
+ "https://www.mom.gov.sg/employment-practices/platform-workers-act/what-it-covers": "OK",
+ "https://www.isis.org.my/wp-content/uploads/2026/07/Gig-Workers-Bill-Malaysia_090726_online.pdf": "OK",
+ "https://vnniosh.vn/en/microclimate-permissible-value-of-microclimate-in-the-workplace/": "OK",
+ "https://vertexhseservices.com/storage/2022/09/Pakistan-Factories-Act-1934.pdf": "OK"
+}
