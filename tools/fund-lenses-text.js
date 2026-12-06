@@ -15,12 +15,19 @@ const SITE = "https://beattheheat.asia";
 // a document on the owner's lists already checked in an earlier batch keeps that id
 const ALIAS = { "fin-2024-swissre-sewa-payout": "hi-a-sr-women-workers" };
 const id = s => ALIAS[s] || s;
-const C = (text, terms, src) => ({ text, terms, src: [].concat(src).map(id) });
+// o.key names a line; o.over names the line a primary-text line replaces, once its own terms are found (the pattern of
+// tools/esg-workplace-text.js, Phase 2 of briefs/new-pages-100x-prompt.md); until then the earlier line stays
+const C = (text, terms, src, o = {}) => ({ text, terms, src: [].concat(src).map(id), key: o.key || null, over: o.over || null });
 // a table row: cells the site writes, then the line (the last cell) with its gate
-const R = (cells, text, terms, src) => Object.assign(C(text, terms, src), { cells });
+const R = (cells, text, terms, src, o) => Object.assign(C(text, terms, src, o), { cells });
 const via = c => c.src.find(s => G.found(s, c.terms)) || "";
 const ok = c => !!(c.terms.length && via(c));
-function gate(list) { const shown = [], held = []; list.forEach(c => (ok(c) ? shown : held).push(c)); return { shown, held }; }
+// a line named by a passing primary-text line (over) is replaced, so it is neither shown nor held
+function gate(list) {
+  const gone = new Set(list.filter(c => c.over && ok(c)).map(c => c.over)), shown = [], held = [];
+  list.forEach(c => { if (c.key && gone.has(c.key)) return; (ok(c) ? shown : held).push(c); });
+  return { shown, held };
+}
 
 // the three kinds of document, shown beside every line (the tiers in the shared lists)
 const TIERS = {
@@ -93,6 +100,8 @@ PF.SECTIONS = [
       ["32-year concession to develop", "125,000 RT"], "pub-2024-iki-amaravati-dcs"),
     C("EESL's E-NIRMAN offers a package of energy-efficient appliances for new PMAY homes, under an agreement for 5 lakh houses in Andhra Pradesh; its super-efficient air conditioner programme records 3,146 air conditioners sold. Bundling efficiency into public housing reaches households that buying one appliance at a time does not.",
       ["Modern Appliances for New PMAY Homes", "(5 Lac Houses)", "3,146 nos. ACs sold"], "cool-2026-eesl-corporate-presentation"),
+    C("Singapore's Climate Friendly Households Programme, a joint initiative of the National Environment Agency and PUB, lets eligible households claim a total of $400 (Singapore dollars) in Climate Vouchers towards 12 types of energy- and water-efficient appliances and fittings; the vouchers are valid until 31 December 2027.",
+      ["joint initiative by NEA and PUB", "can claim a total of $400 worth of Climate Vouchers", "12 types of energy- and water-efficient appliances and fittings", "The Climate Vouchers are valid until 31 December 2027"], "nx-sg-cfhp"),
   ] },
   { id: "missed", h: "Who public budgets reach, and who they do not yet reach", lede: "Heat costs fall hardest where public money is thinnest.", list: [
     C("The World Bank's A Livable Future reports that informal workers' earnings fall about 40 percent during a heatwave.",
@@ -132,7 +141,9 @@ BR.TABLE = { id: "supervisors", h: "What supervisors have written about heat", l
   R(["Bangladesh", "Bangladesh Bank, sustainable finance policy, 2023"], "Lists heat and temperature management, and air ventilation and circulation efficiency, among eligible activities; records a sustainable finance target of 20% of total loan disbursement and a BDT 4 billion refinance scheme for environment-friendly products.",
     ["Heat and temperature management", "Air ventilation and circulation efficiency", "Sustainable Finance target is 20% of total loan disbursement", "Refinance Scheme for Environment Friendly Products/Projects/Initiatives (BDT 04 billion)"], "fin-2023-bb-sfd-policy"),
   R(["Global", "Basel Committee on Banking Supervision, 2025"], "Published a framework for the voluntary disclosure of climate-related financial risks.",
-    ["A framework for the voluntary disclosure of climate-related financial risks"], "fin-2025-bcbs-voluntary-disclosure"),
+    ["A framework for the voluntary disclosure of climate-related financial risks"], "fin-2025-bcbs-voluntary-disclosure", { key: "bcbs" }),
+  R(["Global", "Basel Committee on Banking Supervision, framework, June 2025"], "Its framework for the voluntary disclosure of climate-related financial risks asks banks to describe the chronic and acute events they select, giving flooding, subsidence, coastal erosion, rising sea levels, hurricanes and wildfires as examples, and leaves the regions subject to physical risk to national supervisors.",
+    ["A framework for the voluntary disclosure of climate-related financial risks", "flooding, subsidence, coastal erosion, rising sea levels, hurricanes and wildfires", "are as determined by national supervisors at a jurisdictional level"], "nx-bcbs-framework", { over: "bcbs" }),
   R(["India", "Reserve Bank of India, climate stress test, 2024"], "Frames heatwaves among acute physical risks, but the hazards chosen for the banks' exercise were flood and cyclone.",
     ["floods, heatwaves, landslides, storms, and wildfires", "chosen physical risk hazards, i.e., Flood and Cyclone"], "fin-2024-rbi-climate-vast"),
   R(["India", "Reserve Bank of India, climate directions, 2025"], "For the purpose of these directions, commercial banks exclude small finance banks, payment banks and local area banks.",
@@ -140,7 +151,9 @@ BR.TABLE = { id: "supervisors", h: "What supervisors have written about heat", l
   R(["India", "Reserve Bank of India, priority sector lending directions"], "Sets a total priority sector target of 40 per cent of adjusted net bank credit, across categories including agriculture, small enterprises, housing, social infrastructure and renewable energy.",
     ["Total Priority Sector 40 per cent of ANBC", "categories under priority sector are as follows"], "fin-2025-rbi-psl-master-directions"),
   R(["India", "IRDAI, rural and social sector obligations"], "Insurers together are to cover 25,000 gram panchayats in 2025-26, rising to 50,000 in 2026-27.",
-    ["collectively cover 25,000 GPs", "the target increases to 50,000 GPs"], "fin-2025-irdai-rsso-circular"),
+    ["collectively cover 25,000 GPs", "the target increases to 50,000 GPs"], "fin-2025-irdai-rsso-circular", { key: "irdai" }),
+  R(["India", "IRDAI, master circular on rural, social sector and motor third party obligations, July 2025"], "The 2025 master circular has insurers together cover 25,000 gram panchayats in 2025-26 and 50,000 in 2026-27, working toward full saturation of each gram panchayat, and are to capture each village's local government code when they underwrite, to measure the rural obligation.",
+    ["IRDAI/NL/CIR/RSS/85/07/2025", "2025-26 25000", "2026-27 50000", "full saturation of the Gram Panchayat", "capture Village LGD Code at underwriting level"], "nx-irdai-rsso", { over: "irdai" }),
   R(["Indonesia", "OJK, Climate Risk and Banking Resilience Assessment, 2026"], "Released to strengthen the banking sector's resilience against transition and physical risks from climate change.",
     ["Climate Risk and Banking Resilience Assessment (CBRA)", "resilience against transition and physical risks"], "fin-2026-ojk-cbra-crms"),
   R(["Malaysia", "Bank Negara Malaysia, climate risk stress test methodology, 2024"], "Names heatwaves among acute physical risks, asks banks to assess quantitatively how climate risk could change borrowers' repayment ability, collateral value or loan recovery, and notes that households' probability of default can rise through loss of income.",
@@ -286,7 +299,7 @@ const LENSES = {
 
 const ALL = p => [...p.TABLE.rows, ...p.SECTIONS.flatMap(s => s.list)];
 const EVERY = () => PAGES.flatMap(ALL);
-function heldBack(p) { return ALL(p).filter(c => !ok(c)).map(c => `${c.src[0]}: ${c.terms.join(" + ")}`); }
+function heldBack(p) { return gate(ALL(p)).held.map(c => `${c.src[0]}: ${c.terms.join(" + ")}`); }
 // the terms each staged source has to hold, for the stage script
 function termsBySource() { const o = {}; EVERY().forEach(c => c.src.forEach(s => { (o[s] = o[s] || []).push(...c.terms); })); return o; }
 const tierOf = (sid, docs) => { const d = docs.find(x => x.sid === sid); return d ? d.tier : 0; };

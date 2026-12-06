@@ -6496,6 +6496,46 @@
     "/act/workplace-heat-law/"
    ],
    "links": []
+  },
+  {
+   "id": "g-100x-money-1",
+   "kind": "evidence",
+   "root": "institutions",
+   "added": "2026-12-06",
+   "pr": 438,
+   "title": "The money lenses, read from the primary texts",
+   "why": "Lines on the banks and regulators page that rested on a publication page or a compliance summary now rest on the Basel Committee's framework and IRDAI's own circular, the public finance page adds Singapore's household efficiency vouchers from the programme itself, and each lead the pages raised now says what its own document holds about heat.",
+   "places": [
+    "india",
+    "singapore"
+   ],
+   "people": [],
+   "topics": [],
+   "event": {
+    "what": "Primary texts read for the three Fund lenses, with lead outcomes for regulators, treasuries and planners",
+    "date": "2026-12-06"
+   },
+   "review": "A line read from the primary text replaces the earlier line only once its own terms are found; nothing here is financial or regulatory advice; institutions are not compared",
+   "effort": {
+    "asked": "What do the regulators' and treasuries' documents themselves say, where the money pages first rested on summaries?",
+    "inbox": "data/inbox/2026-12-100x-fund/",
+    "open": "Bangladesh Bank's two circulars show GitHub's runners a robot check, so their rows stay held; Indonesia's adaptation plan names heat, but its measures are not yet read; MAS's guidelines for insurers and asset managers were not read."
+   },
+   "pages": [
+    [
+     "/fund/banks-regulators/",
+     "Banks, microfinance and regulators"
+    ],
+    [
+     "/fund/public-finance/",
+     "Public finance and procurement"
+    ]
+   ],
+   "action": [
+    "Read how financial supervision sees heat",
+    "/fund/banks-regulators/"
+   ],
+   "links": []
   }
  ]
 }

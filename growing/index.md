@@ -5,7 +5,7 @@ updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 143 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 144 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-143 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+144 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -296,6 +296,35 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Workplace%20heat%20law%20and%20corporate%20ESG%2C%20read%20from%20the%20primary%20texts&ref=g-100x-law-1#way-share)
+
+Evidence added · Institutions and plans
+
+### The money lenses, read from the primary texts
+
+Added 6 December 2026 · Primary texts read for the three Fund lenses, with lead outcomes for regulators, treasuries and planners 6 December 2026
+
+Why it matters our readingLines on the banks and regulators page that rested on a publication page or a compliance summary now rest on the Basel Committee's framework and IRDAI's own circular, the public finance page adds Singapore's household efficiency vouchers from the programme itself, and each lead the pages raised now says what its own document holds about heat.
+
+- India
+- Singapore
+
+ReviewA line read from the primary text replaces the earlier line only once its own terms are found; nothing here is financial or regulatory advice; institutions are not compared. 6 checked · 6 confirmed · 2 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** What do the regulators' and treasuries' documents themselves say, where the money pages first rested on summaries?
+- **The search.** 6 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 6 confirmed, and 2 could not be (2 did not show the expected text).
+
+- **What is still open.** Bangladesh Bank's two circulars show GitHub's runners a robot check, so their rows stay held; Indonesia's adaptation plan names heat, but its measures are not yet read; MAS's guidelines for insurers and asset managers were not read.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-100x-fund//link-check.json)
+
+[Read how financial supervision sees heat](https://beattheheat.asia/fund/banks-regulators/)
+[Public finance and procurement](https://beattheheat.asia/fund/public-finance/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20money%20lenses%2C%20read%20from%20the%20primary%20texts&ref=g-100x-money-1#way-share)
 
 Connection documented · Institutions and plans
 

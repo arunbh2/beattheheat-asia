@@ -9,7 +9,7 @@
    "2": "Multilateral, industry or company report: a development bank, the IMF or ILO, a rating agency, a reinsurer or a bank's own disclosure",
    "3": "Independent research: a university, a think tank, an association or the press"
   },
-  "records": 37
+  "records": 39
  },
  "sources": [
   {
@@ -286,6 +286,19 @@
    "check": "not confirmed"
   },
   {
+   "id": "nx-bcbs-framework",
+   "title": "A framework for the voluntary disclosure of climate-related financial risks (13 June 2025)",
+   "institution": "Basel Committee on Banking Supervision",
+   "place": "",
+   "year": 2025,
+   "date": "",
+   "kind": "Official",
+   "tier": 1,
+   "page": "https://beattheheat.asia/fund/banks-regulators/",
+   "url": "https://www.bis.org/publications/framework-voluntary-disclosure-climate-related-financial-risks.pdf",
+   "check": "checked"
+  },
+  {
    "id": "fin-2025-bcbs-voluntary-disclosure",
    "title": "A framework for the voluntary disclosure of climate-related financial risks",
    "institution": "Basel Committee on Banking Supervision (BCBS / BIS)",
@@ -322,6 +335,19 @@
    "tier": 2,
    "page": "https://beattheheat.asia/fund/private-capital/",
    "url": "https://www.ajg.com/gallagherre/news-and-insights/insurance-linked-securities/",
+   "check": "checked"
+  },
+  {
+   "id": "nx-irdai-rsso",
+   "title": "Master Circular on Rural, Social Sector and Motor Third Party Obligations, 2025 (IRDAI/NL/CIR/RSS/85/07/2025)",
+   "institution": "Insurance Regulatory and Development Authority of India",
+   "place": "",
+   "year": 2025,
+   "date": "",
+   "kind": "Official",
+   "tier": 1,
+   "page": "https://beattheheat.asia/fund/banks-regulators/",
+   "url": "https://irdai.gov.in/documents/37343/365525/%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A5%80%E0%A4%A3%2C+%E0%A4%B8%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%9C%E0%A4%BF%E0%A4%95+%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%87%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%94%E0%A4%B0+%E0%A4%AE%E0%A5%8B%E0%A4%9F%E0%A4%B0+%E0%A4%85%E0%A4%A8%E0%A5%8D%E0%A4%AF+%E0%A4%AA%E0%A4%95%E0%A5%8D%E0%A4%B7+%E0%A4%A6%E0%A4%BE%E0%A4%AF%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B5%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AE%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%B0+%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+_+Master+Circular+on+Rural%2C+Social+Sector+and+Motor+Third+Party+Obligations.pdf/22343683-1b1b-8b6b-55f7-f80317a4cad8?version=1.0&t=1753450439575&download=true",
    "check": "checked"
   },
   {

@@ -8,7 +8,7 @@
 "use strict";
 const fs = require("fs"), path = require("path"), { execFileSync } = require("child_process");
 const ROOT = path.join(__dirname, "..", "..", ".."), G = require("../../../tools/source-gate.js");
-const T = require("../../../tools/esg-workplace-text.js");
+const T = require("../../../tools/esg-workplace-text.js"), F = require("../../../tools/fund-lenses-text.js");
 
 // the kind of each document, an editorial reading of what the address holds: the primary text itself (a law,
 // regulation, official notice, report or study), a copy of it hosted elsewhere, an official programme's guide to the law,
@@ -22,10 +22,14 @@ const DOC = {
   "phla-newswatch": "summary", "ew-ph-la20": "primary", "csd9-ph-dole-comp": "summary", "ew-ph-la19": "primary", "ew-id-permenaker": "primary", "ew-vn-qcvn": "copy",
   "ew-vn-vnniosh": "primary", "ew-th-enviliance": "summary", "ew-in-taxmann": "summary", "ew-in-odisha": "summary", "ew-pk-factories": "copy", "ew-pk-factories-2": "copy",
   "ew-bd-labour": "copy", "ew-iso-7243": "copy", "src-he-who-work": "primary", "ew-ilo-c193": "primary", "ew-sg-pwa": "primary", "ew-my-isis-gig": "summary",
-  "csd9-un-whowmo-2025": "summary", "hi-a-cgap-sewa": "primary"
+  "csd9-un-whowmo-2025": "summary", "hi-a-cgap-sewa": "primary",
+  // the Fund lenses (Phase 2a): the documents that are not the primary text itself; every other document they cite is
+  "fin-2025-bcbs-voluntary-disclosure": "page", "fin-2025-irdai-rsso-circular": "summary", "fin-2026-mongabay-banks-heat-commentary": "summary",
+  "fin-2025-celcius-series-b": "summary", "fin-2026-earthshot-mht": "summary", "fin-2026-ojk-cbra-crms": "page", "pub-2026-sg-bca-ee-study": "page",
+  "fin-2025-adb-ventures-fund-2": "page", "fin-2024-adb-ifcap": "page", "pub-2026-imf-sri-lanka-eff": "copy", "pub-2025-vn-ncap": "copy"
 };
 const KIND = { primary: "Primary text", copy: "Copy of the primary text", guide: "Official programme's guide", page: "Publication page", summary: "Someone else's summary" };
-const doc = id => (G.get(id) || {}).doc || DOC[id] || "unclassified";
+const doc = (id, P) => (G.get(id) || {}).doc || DOC[id] || (P && P.primaryByDefault ? "primary" : "unclassified");
 // countries the site's open data reads (tools/open-data/regions.json warning_countries), named as the law page names them
 const R = JSON.parse(fs.readFileSync(path.join(ROOT, "tools/open-data/regions.json"), "utf8"));
 const NAME = { Vietnam: "Viet Nam", Philippines: "Philippines" };
@@ -33,22 +37,24 @@ const COUNTRIES = R.warning_countries.map(c => NAME[c.name] || c.name).sort((a, 
 
 const PAGES = [
   { slug: T.ESG.slug, title: T.ESG.title, sections: T.ESG_SECTIONS },
-  { slug: T.LAW.slug, title: T.LAW.title, sections: T.LAW_SECTIONS, countries: true }
-];
+  { slug: T.LAW.slug, title: T.LAW.title, sections: T.LAW_SECTIONS, countries: true },
+  // Phase 2a: the Fund lenses, each page's table rows counted as lines
+  ...F.PAGES.map(p => ({ slug: p.slug, title: p.title, sections: [{ list: p.TABLE.rows }, ...p.SECTIONS], M: F, primaryByDefault: true, phase: 2 }))
+].map(P => Object.assign({ M: T, phase: 1 }, P));
 // the lines as first published: no replacing line, and each line read only through its first-published sources
 const first = list => list.filter(c => !c.over && !c.src.every(s => s.startsWith("nx-"))).map(c => Object.assign({}, c, { src: c.src.filter(s => !s.startsWith("nx-")) }));
 function count(P) {
-  const all = P.sections.flatMap(s => s.list), was = T.gate(first(all)).shown, now = T.gate(all).shown;
+  const M = P.M, all = P.sections.flatMap(s => s.list), was = M.gate(first(all)).shown, now = M.gate(all).shown;
   const ids = [...new Set(all.flatMap(c => c.src))], by = {};
-  ids.forEach(id => { const k = doc(id); (by[k] = by[k] || []).push(id); });
-  const restsOn = list => { const o = {}; list.forEach(c => { const k = doc(T.via(c)); o[k] = (o[k] || 0) + 1; }); return o; };
+  ids.forEach(id => { const k = doc(id, P); (by[k] = by[k] || []).push(id); });
+  const restsOn = list => { const o = {}; list.forEach(c => { const k = doc(M.via(c), P); o[k] = (o[k] || 0) + 1; }); return o; };
   const out = { slug: P.slug, title: P.title, lines: all.length, first_published: { shown: was.length, held: first(all).length - was.length, rests_on: restsOn(was) },
-    after_phase_1: { shown: now.length, held: T.gate(all).held.length, rests_on: restsOn(now), held_lines: T.gate(all).held.map(c => ({ source: c.src[0], terms: c.terms })) },
+    phase: P.phase, after_pass: { shown: now.length, held: M.gate(all).held.length, rests_on: restsOn(now), held_lines: M.gate(all).held.map(c => ({ source: c.src[0], terms: c.terms })) },
     sources: Object.fromEntries(Object.entries(by).map(([k, v]) => [k, v.sort()])) };
   if (P.countries) {
     const txt = list => list.map(c => c.text).join(" ");
     const has = (list, n) => new RegExp(`\\b${n}\\b`).test(txt(list));
-    out.countries = COUNTRIES.map(n => ({ country: n, first_published: has(was, n), after_phase_1: has(now, n) }));
+    out.countries = COUNTRIES.map(n => ({ country: n, first_published: has(was, n), after_pass: has(now, n) }));
   }
   return out;
 }
@@ -56,23 +62,23 @@ let leads = ""; // tools/new-reads.js --leads, read as text
 try { leads = execFileSync(process.execPath, [path.join(ROOT, "tools/new-reads.js"), "--leads"], { encoding: "utf8" }); } catch (e) { leads = ""; }
 const leadFor = slug => leads.split("\n").filter(l => l.includes(`/${slug}/`)).map(l => l.replace(/^- /, "").split(" | ")).map(p => ({ id: p[0], kind: p[1], who: p[2], title: p[3] }));
 const pages = PAGES.map(P => Object.assign(count(P), { open_leads: leadFor(P.slug) }));
-const data = { about: "Inventory for Phase 1 of briefs/new-pages-100x-prompt.md, written by research/2026-12/new-pages-100x/baseline.js. Counted, never typed. Kinds of document are an editorial reading of what each address holds.", written: new Date().toISOString().slice(0, 10), pages };
+const data = { about: "Inventory for Phases 1 and 2 of briefs/new-pages-100x-prompt.md, written by research/2026-12/new-pages-100x/baseline.js. Counted, never typed. Kinds of document are an editorial reading of what each address holds.", written: new Date().toISOString().slice(0, 10), pages };
 fs.writeFileSync(path.join(__dirname, "baseline.json"), JSON.stringify(data, null, 1) + "\n");
 
 const kinds = o => Object.entries(o).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${n} ${KIND[k] ? KIND[k].toLowerCase() : k}`).join(", ") || "none";
-const md = [`# The newest pages, 100x: baseline (Phase 1)`, "",
+const md = [`# The newest pages, 100x: baseline (Phases 1 and 2)`, "",
   `Written by \`research/2026-12/new-pages-100x/baseline.js\` from the text modules, the staged batches and their source checks; rerun it after each check. Counted, never typed. The kind of each document is an editorial reading of what its address holds (${Object.values(KIND).join("; ")}).`, ""];
 for (const p of pages) {
-  md.push(`## ${p.title} (/${p.slug}/)`, "",
+  md.push(`## ${p.title} (/${p.slug}/)`, "", `Primary-text pass: Phase ${p.phase}.`, "",
     `- Lines written: ${p.lines}.`,
     `- As first published: ${p.first_published.shown} shown, ${p.first_published.held} held back; the shown lines rest on ${kinds(p.first_published.rests_on)}.`,
-    `- With the primary-text pass: ${p.after_phase_1.shown} shown, ${p.after_phase_1.held} held back, ${p.lines - p.after_phase_1.shown - p.after_phase_1.held} replaced by a line read from the primary text; the shown lines rest on ${kinds(p.after_phase_1.rests_on)}. A line read from the primary text replaces the summary's line only once its own terms are found.`, "",
+    `- With the primary-text pass: ${p.after_pass.shown} shown, ${p.after_pass.held} held back, ${p.lines - p.after_pass.shown - p.after_pass.held} replaced by a line read from the primary text; the shown lines rest on ${kinds(p.after_pass.rests_on)}. A line read from the primary text replaces the summary's line only once its own terms are found.`, "",
     `Sources by kind of document:`, "", ...Object.entries(p.sources).map(([k, v]) => `- ${KIND[k] || k} (${v.length}): ${v.join(", ")}`), "");
-  if (p.after_phase_1.held_lines.length) md.push(`Held back until their terms are found:`, "", ...p.after_phase_1.held_lines.map(h => `- ${h.source}: ${h.terms.join(" + ")}`), "");
+  if (p.after_pass.held_lines.length) md.push(`Held back until their terms are found:`, "", ...p.after_pass.held_lines.map(h => `- ${h.source}: ${h.terms.join(" + ")}`), "");
   if (p.countries) md.push(`Covered countries with a row (the countries the open data reads, alphabetical; a missing row describes this page, not the country):`, "",
-    `| Country | As first published | With the primary-text pass |`, `| --- | --- | --- |`, ...p.countries.map(c => `| ${c.country} | ${c.first_published ? "yes" : "no"} | ${c.after_phase_1 ? "yes" : "no"} |`), "");
+    `| Country | As first published | With the primary-text pass |`, `| --- | --- | --- |`, ...p.countries.map(c => `| ${c.country} | ${c.first_published ? "yes" : "no"} | ${c.after_pass ? "yes" : "no"} |`), "");
   md.push(`Open leads (\`node tools/new-reads.js --leads\`): ${p.open_leads.length ? p.open_leads.map(l => `${l.id} (${l.who})`).join("; ") : "none"}.`, "");
 }
-md.push(`## Not yet counted`, "", `- Reader questions (research step 4: the four reader groups' questions mapped to each page) come with the decision tools in Phase 3.`, `- The money, systems and report pages join this inventory in Phase 2.`, "");
+md.push(`## Not yet counted`, "", `- Reader questions (research step 4: the four reader groups' questions mapped to each page) come with the decision tools in Phase 3.`, `- The systems and report pages join this inventory in the rest of Phase 2.`, "");
 fs.writeFileSync(path.join(__dirname, "BASELINE.md"), md.join("\n"));
-console.log(pages.map(p => `${p.slug}: ${p.first_published.shown} lines shown as first published, ${p.after_phase_1.shown} of ${p.lines} with the primary-text pass`).join("\n"));
+console.log(pages.map(p => `${p.slug}: ${p.first_published.shown} lines shown as first published, ${p.after_pass.shown} of ${p.lines} with the primary-text pass`).join("\n"));
