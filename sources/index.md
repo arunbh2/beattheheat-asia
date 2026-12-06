@@ -5,7 +5,7 @@ updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
-> Every paper, report, dataset and organisation cited on Common Shade, in one list you can search: 2695 sources, each with where it is used on the site.
+> Every paper, report, dataset and organisation cited on Common Shade, in one list you can search: 2702 sources, each with where it is used on the site.
 
 Where does every claim come from?
 
@@ -38,6 +38,8 @@ Every headline and new paper that has appeared on Heat in the news, newest first
 
 - [A brief self-report scale for screening heat illness risk in heat-exposed young men: development and multicentre validation in China](https://europepmc.org/article/PMC/PMC13830292)Qiu Y et al. · Frontiers in public health · 4 Dec 2026 · europepmc.orgUsed on: Heat in the news: new research
 
+- [Climate-linked heat deaths rise 36% since Paris Agreement](https://www.hindustantimes.com/india-news/climatelinked-heat-deaths-rise-36-since-paris-agreement-india-also-affected-lancet-101793153952423.html)Hindustan Times · India · 28 Oct 2026 · hindustantimes.comUsed on: Heat in the news: headlines · Lancet Countdown 2026, in plain language
+
 - [Heat Force: A new operational 0–10 scale for environmental heat stress](https://europepmc.org/article/PMC/PMC13826080)Pereira Marghidan C et al. · Temperature: Multidisciplinary Biomedical Journal · 3 Dec 2026 · europepmc.orgUsed on: Heat in the news: new research
 
 - [The impact of a polyphenol rich sugarcane extract nutrition intervention on bacterial DNA in plasma in response to exertional-heat stress](https://europepmc.org/article/PMC/PMC13828565)Henningsen K et al. · Frontiers in nutrition · 3 Dec 2026 · europepmc.orgUsed on: Heat in the news: new research
@@ -48,6 +50,8 @@ Every headline and new paper that has appeared on Heat in the news, newest first
 
 - [Effects of Dietary Intact and Fermented Green Cumin, <i>Cuminum cyminum</i>, on Growth Performance, Antioxidant Responses, and Heat Stress Resistance in Common Carp, <i>Cyprinus carpio</i>](https://doi.org/10.1155/anu/7738136)Hoseini SM et al. · Aquaculture nutrition · 1 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
+- [India among top countries with highest heatwave exposure for infants, older adults](https://www.thehindu.com/sci-tech/energy-and-environment/india-among-top-countries-with-highest-heatwave-exposure-for-infants-older-adults-report/article71634194.ece)The Hindu · India · 28 Oct 2026 · thehindu.comUsed on: Heat in the news: headlines · Lancet Countdown 2026, in plain language
+
 - [P-1409. Association of Residential Greenness and Ambient Temperature With Pulmonary Cryptococcosis in HIV-Negative Adults: A Propensity Score-Matched Case-Control Study](https://europepmc.org/article/PMC/PMC13829786)Open forum infectious diseases · 1 Dec 2026 · europepmc.orgUsed on: Heat in the news: new research
 
 - [Dangerous heat index hits 3 areas on Monday, Nov. 30](https://newsinfo.inquirer.net/2349690/dangerous-heat-index-hits-3-areas-on-monday-nov-30)Inquirer · Philippines · 30 Nov 2026 · newsinfo.inquirer.netUsed on: Heat in the news: headlines
@@ -57,10 +61,6 @@ Every headline and new paper that has appeared on Heat in the news, newest first
 - [Techno-Economic Assessment of Ambient-Temperature Hydrometallurgical Processing of Spent Lithium-Ion Batteries as a Secondary Resource in Bangladesh and Australia](https://doi.org/10.20944/preprints202611.2722.v1)Qadir MR et al. · Preprint · preprint · 26 Nov 2026 · doi.orgUsed on: Heat in the news: new research
 
 - [5 areas reach danger-level heat index amid El Niño on Nov. 25](https://newsinfo.inquirer.net/2347145/5-areas-reach-danger-level-heat-index-amid-el-nino-on-nov-25)Inquirer · Philippines · 25 Nov 2026 · newsinfo.inquirer.netUsed on: Heat in the news: headlines
-
-- [India among top countries with highest heatwave exposure for infants, older adults](https://www.thehindu.com/sci-tech/energy-and-environment/india-among-top-countries-with-highest-heatwave-exposure-for-infants-older-adults-report/article71634194.ece)The Hindu · India · 28 Oct 2026 · thehindu.comUsed on: Heat in the news: headlines · Lancet Countdown 2026, in plain language
-
-- [Climate-linked heat deaths rise 36% since Paris Agreement](https://www.hindustantimes.com/india-news/climatelinked-heat-deaths-rise-36-since-paris-agreement-india-also-affected-lancet-101793153952423.html)Hindustan Times · India · 28 Oct 2026 · hindustantimes.comUsed on: Heat in the news: headlines · Lancet Countdown 2026, in plain language
 
 - [Study reveals rising ‘double threat’ of wildfire smoke and heatwaves in Indonesia](https://news.mongabay.com/2026/11/study-reveals-rising-double-threat-of-wildfire-smoke-and-heatwaves-in-indonesia/)Mongabay · Indonesia · 25 Nov 2026 · news.mongabay.comUsed on: Heat in the news: headlines
 
@@ -648,37 +648,67 @@ The 2026 report of the Lancet Countdown on health and climate change, its append
 
 - 23[The 2024 report of the Lancet Countdown on health and climate change](https://doi.org/10.1016/S0140-6736(24)01822-1)doi.orgUsed on: Actions · Lancet Countdown 2026, in plain language · The heat network
 
+- 8[European Environment Agency (2026). The EU has cut its greenhouse gas emissions by 40% since 1990.](https://www.eea.europa.eu/en/newsroom/news/the-eu-has-cut-its-greenhouse-gas-emissions-by-40-since-1990)eea.europa.euUsed on: Lancet Countdown 2026, in plain language
+
+- 10[Freire-González J, Padilla Rosa E, Raymond JL (2024). World economies’ progress in decoupling from CO2 emissions. Sci Rep 14: 20480.](https://scholar.google.com/scholar?q=Freire-Gonz%C3%A1lez%20J%2C%20Padilla%20Rosa%20E%2C%20Raymond%20JL.%20World%20economies%E2%80%99%20progress%20in%20decoupling%20from%20CO2%20emissions.%20Sci%20Rep%2014%3A%2020480.)search on Google ScholarUsed on: Lancet Countdown 2026, in plain language
+
+- 36[Lara TG (2025). Risk of financial fallout may deter Argentina from leaving Paris Agreement. Climate Home News.](https://www.climatechangenews.com/2025/02/28/risk-of-financial-fallout-may-deter-argentina-from-leaving-paris-agreement/)climatechangenews.comUsed on: Lancet Countdown 2026, in plain language
+
+- 37[European Commission (2025). Proposal for a directive of the European Parliament and of the Council (COM(2025) 81).](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52025PC0081)eur-lex.europa.euUsed on: Lancet Countdown 2026, in plain language
+
+- 38[European Commission (2025). Proposal for a regulation of the European Parliament and of the Council (COM(2025) 545).](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52025PC0545)eur-lex.europa.euUsed on: Lancet Countdown 2026, in plain language
+
+- 39[Jones S (2024). Government to reverse oil and gas exploration ban. New Zealand Government.](https://www.beehive.govt.nz/release/government-reverse-oil-and-gas-exploration-ban)beehive.govt.nzUsed on: Lancet Countdown 2026, in plain language
+
+- 40[EPBC Act Public Portal (2026). Gas Supply Security Project: decision on approval of action.](https://epbcpublicportal.environment.gov.au/all-referrals/project-referral-summary/?id=9ec043ea-b73d-eb11-9650-005056842ad1)epbcpublicportal.environment.gov.auUsed on: Lancet Countdown 2026, in plain language
+
 - 2[Neira M, Campbell-Lendrum D (2015). New climate change agreement a historic win for human health. WHO.](https://www.who.int/news-room/commentaries/detail/new-climate-change-agreement-a-historic-win-for-human-health)who.intUsed on: Lancet Countdown 2026, in plain language
 
 - 3[IRENA (2025). 91% of new renewable projects now cheaper than fossil fuels alternatives.](https://www.irena.org/News/pressreleases/2025/Jul/91-Percent-of-New-Renewable-Projects-Now-Cheaper-Than-Fossil-Fuels-Alternatives)irena.orgUsed on: Lancet Countdown 2026, in plain language
 
-- 5[Ember (2026). Open data and policy analysis for a clean, electrified energy future.](https://ember-energy.org/data/#all)ember-energy.orgUsed on: Lancet Countdown 2026, in plain language
-
-- 8[European Environment Agency (2026). The EU has cut its greenhouse gas emissions by 40% since 1990.](https://www.eea.europa.eu/en/newsroom/news/the-eu-has-cut-its-greenhouse-gas-emissions-by-40-since-1990)eea.europa.euUsed on: Lancet Countdown 2026, in plain language
-
-- 9[IEA (2024). Clean energy is boosting economic growth.](https://www.iea.org/commentaries/clean-energy-is-boosting-economic-growth)iea.orgUsed on: Lancet Countdown 2026, in plain language
-
-- 11[International Court of Justice (2025). Obligations of States in respect of Climate Change.](https://www.icj-cij.org/case/187)icj-cij.orgUsed on: Lancet Countdown 2026, in plain language
+- 4[IRENA (2025). Renewable power generation costs in 2024.](https://scholar.google.com/scholar?q=IRENA.%20Renewable%20power%20generation%20costs%20in%202024.)search on Google ScholarUsed on: Lancet Countdown 2026, in plain language
 
 - 14[Bevacqua E, Fischer E, Sillmann J, et al. (2026). Moderate global warming does not rule out extreme global climate outcomes. Nature 651: 946–953.](https://doi.org/10.1038/s41586-026-10237-9)doi.orgUsed on: Lancet Countdown 2026, in plain language
 
-- 16[Goessling HF, Rackow T, Jung T (2025). Recent global temperature surge intensified by record-low planetary albedo. Science.](https://scholar.google.com/scholar?q=Goessling%20HF%2C%20Rackow%20T%2C%20Jung%20T.%20Recent%20global%20temperature%20surge%20intensified%20by%20record-low%20planetary%20albedo.%20Science.)search on Google ScholarUsed on: Lancet Countdown 2026, in plain language
+- 15[Nature Climate Change (2025). Sinking carbon sinks. Nat Clim Chang 15: 905.](https://doi.org/10.1038/s41558-025-02440-9)doi.orgUsed on: Lancet Countdown 2026, in plain language
+
+- 20[Romanello M, McGushin A, Di Napoli C, et al. (2021). The 2021 report of the Lancet Countdown: code red for a healthy future. Lancet 398: 1619–1662.](https://doi.org/10.1016/S0140-6736(21)01787-6)doi.orgUsed on: Lancet Countdown 2026, in plain language
+
+- 22[Romanello M, Di Napoli C, Drummond P, et al. (2022). The 2022 report of the Lancet Countdown: health at the mercy of fossil fuels. Lancet 400: 1619–1654.](https://doi.org/10.1016/S0140-6736(22)01540-9)doi.orgUsed on: Lancet Countdown 2026, in plain language
+
+- 25[Romanello M, di Napoli C, Green C, et al. (2023). The 2023 report of the Lancet Countdown: the imperative for a health-centred response in a world facing irreversible harms. Lancet 402: 2346–2394.](https://doi.org/10.1016/S0140-6736(23)01859-7)doi.orgUsed on: Lancet Countdown 2026, in plain language
 
 - [technical appendix](https://www.thelancet.com/cms/10.1016/S0140-6736(26)01779-4/attachment/f1638b7e-8037-4f1d-a407-81e006e8bd17/mmc6.pdf)thelancet.comUsed on: Lancet Countdown 2026, in plain language
 
-- 1[UNFCCC (2015). Paris Agreement to the United Nations Framework Convention on Climate Change.](https://scholar.google.com/scholar?q=Paris+Agreement+to+the+United+Nations+Framework+Convention+on+Climate+Change)search on Google ScholarUsed on: Lancet Countdown 2026, in plain language
-
-- 4[IRENA (2025). Renewable power generation costs in 2024.](https://scholar.google.com/scholar?q=IRENA.%20Renewable%20power%20generation%20costs%20in%202024.)search on Google ScholarUsed on: Lancet Countdown 2026, in plain language
+- 5[Ember (2026). Open data and policy analysis for a clean, electrified energy future.](https://ember-energy.org/data/#all)ember-energy.orgUsed on: Lancet Countdown 2026, in plain language
 
 - 6[Carbon Brief (2026). Analysis: China’s CO2 emissions have now been ‘flat or falling’ for 21 months.](https://www.carbonbrief.org/analysis-chinas-co2-emissions-have-now-been-flat-or-falling-for-21-months/)carbonbrief.orgUsed on: Lancet Countdown 2026, in plain language
 
 - 7[UK Department for Energy Security and Net Zero (2024). UK first major economy to halve emissions.](https://www.gov.uk/government/news/uk-first-major-economy-to-halve-emissions)gov.ukUsed on: Lancet Countdown 2026, in plain language
 
-- 10[Freire-González J, Padilla Rosa E, Raymond JL (2024). World economies’ progress in decoupling from CO2 emissions. Sci Rep 14: 20480.](https://scholar.google.com/scholar?q=Freire-Gonz%C3%A1lez%20J%2C%20Padilla%20Rosa%20E%2C%20Raymond%20JL.%20World%20economies%E2%80%99%20progress%20in%20decoupling%20from%20CO2%20emissions.%20Sci%20Rep%2014%3A%2020480.)search on Google ScholarUsed on: Lancet Countdown 2026, in plain language
+- 9[IEA (2024). Clean energy is boosting economic growth.](https://www.iea.org/commentaries/clean-energy-is-boosting-economic-growth)iea.orgUsed on: Lancet Countdown 2026, in plain language
+
+- 11[International Court of Justice (2025). Obligations of States in respect of Climate Change.](https://www.icj-cij.org/case/187)icj-cij.orgUsed on: Lancet Countdown 2026, in plain language
+
+- 16[Goessling HF, Rackow T, Jung T (2025). Recent global temperature surge intensified by record-low planetary albedo. Science.](https://scholar.google.com/scholar?q=Goessling%20HF%2C%20Rackow%20T%2C%20Jung%20T.%20Recent%20global%20temperature%20surge%20intensified%20by%20record-low%20planetary%20albedo.%20Science.)search on Google ScholarUsed on: Lancet Countdown 2026, in plain language
+
+- 41[UNEP (2025). Emissions Gap Report 2025.](https://www.unep.org/resources/emissions-gap-report-2025)unep.orgUsed on: Lancet Countdown 2026, in plain language
+
+- 1[UNFCCC (2015). Paris Agreement to the United Nations Framework Convention on Climate Change.](https://scholar.google.com/scholar?q=Paris+Agreement+to+the+United+Nations+Framework+Convention+on+Climate+Change)search on Google ScholarUsed on: Lancet Countdown 2026, in plain language
+
+- 42[UNFCCC Global Climate Action (2025). Net Zero Banking Alliance (NZBA).](https://climateaction.unfccc.int/Initiatives?id=Net_Zero_Banking_Alliance)climateaction.unfccc.intUsed on: Lancet Countdown 2026, in plain language
+
+- 43[UNHCR (2022). Ukraine: refugee data.](https://www.unhcr.org/where-we-work/countries/ukraine)unhcr.orgUsed on: Lancet Countdown 2026, in plain language
+
+- 44[IEA (2026). 2026 energy crisis policy response tracker.](https://www.iea.org/data-and-statistics/data-tools/2026-energy-crisis-policy-response-tracker)iea.orgUsed on: Lancet Countdown 2026, in plain language
+
+- 45[Gabbatiss J (2026). How 60 nations have responded to the global energy crisis. Carbon Brief.](https://www.carbonbrief.org/iran-war-analysis-how-60-nations-have-responded-to-the-global-energy-crisis/)carbonbrief.orgUsed on: Lancet Countdown 2026, in plain language
+
+- 46[The Guardian (2026). Big oil reaping huge war windfall from consumers, analysis finds.](https://www.theguardian.com/environment/2026/apr/15/big-oil-huge-war-windfall-consumers)theguardian.comUsed on: Lancet Countdown 2026, in plain language
+
+- 47[Fossil Fuel Treaty Initiative (2026). The Road to Santa Marta: securing a global framework to end the fossil fuel era.](https://www.fossilfueltreaty.org/conference)fossilfueltreaty.orgUsed on: Lancet Countdown 2026, in plain language
 
 - 12[UN News (2026). General Assembly backs historic World Court climate crisis ruling.](https://news.un.org/en/story/2026/05/1167561)news.un.orgUsed on: Lancet Countdown 2026, in plain language
-
-- 15[Nature Climate Change (2025). Sinking carbon sinks. Nat Clim Chang 15: 905.](https://doi.org/10.1038/s41558-025-02440-9)doi.orgUsed on: Lancet Countdown 2026, in plain language
 
 - 17[WMO (2026). WMO confirms 2025 was one of warmest years on record.](https://wmo.int/news/media-centre/wmo-confirms-2025-was-one-of-warmest-years-record)wmo.intUsed on: Lancet Countdown 2026, in plain language
 
@@ -686,13 +716,7 @@ The 2026 report of the Lancet Countdown on health and climate change, its append
 
 - 19[Watts N, Amann M, Arnell N, et al. (2021). The 2020 report of The Lancet Countdown on health and climate change: responding to converging crises. Lancet 397: 129–170.](https://doi.org/10.1016/S0140-6736(20)32290-X)doi.orgUsed on: Lancet Countdown 2026, in plain language
 
-- 20[Romanello M, McGushin A, Di Napoli C, et al. (2021). The 2021 report of the Lancet Countdown: code red for a healthy future. Lancet 398: 1619–1662.](https://doi.org/10.1016/S0140-6736(21)01787-6)doi.orgUsed on: Lancet Countdown 2026, in plain language
-
-- 22[Romanello M, Di Napoli C, Drummond P, et al. (2022). The 2022 report of the Lancet Countdown: health at the mercy of fossil fuels. Lancet 400: 1619–1654.](https://doi.org/10.1016/S0140-6736(22)01540-9)doi.orgUsed on: Lancet Countdown 2026, in plain language
-
 - 24[Watts N, Amann M, Arnell N, et al. (2018). The 2018 report of the Lancet Countdown: shaping the health of nations for centuries to come. Lancet 392: 2479–2514.](https://doi.org/10.1016/S0140-6736(18)32594-7)doi.orgUsed on: Lancet Countdown 2026, in plain language
-
-- 25[Romanello M, di Napoli C, Green C, et al. (2023). The 2023 report of the Lancet Countdown: the imperative for a health-centred response in a world facing irreversible harms. Lancet 402: 2346–2394.](https://doi.org/10.1016/S0140-6736(23)01859-7)doi.orgUsed on: Lancet Countdown 2026, in plain language
 
 - 26[Watts N, Amann M, Arnell N, et al. (2019). The 2019 report of The Lancet Countdown: ensuring that the health of a child born today is not defined by a changing climate. Lancet 394: 1836–1878.](https://doi.org/10.1016/S0140-6736(19)32596-6)doi.orgUsed on: Lancet Countdown 2026, in plain language
 
@@ -713,30 +737,6 @@ The 2026 report of the Lancet Countdown on health and climate change, its append
 - 34[Romanello M, Beggs PJ, Cai W, et al. (2025). From crisis to opportunity: a united response to attacks on climate action. Lancet 405: 1647–1650.](https://doi.org/10.1016/S0140-6736(25)00777-9)doi.orgUsed on: Lancet Countdown 2026, in plain language
 
 - 35[Nature Climate Change (2025). Data under duress. Nat Clim Chang 15: 337.](https://doi.org/10.1038/s41558-025-02323-z)doi.orgUsed on: Lancet Countdown 2026, in plain language
-
-- 36[Lara TG (2025). Risk of financial fallout may deter Argentina from leaving Paris Agreement. Climate Home News.](https://www.climatechangenews.com/2025/02/28/risk-of-financial-fallout-may-deter-argentina-from-leaving-paris-agreement/)climatechangenews.comUsed on: Lancet Countdown 2026, in plain language
-
-- 37[European Commission (2025). Proposal for a directive of the European Parliament and of the Council (COM(2025) 81).](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52025PC0081)eur-lex.europa.euUsed on: Lancet Countdown 2026, in plain language
-
-- 38[European Commission (2025). Proposal for a regulation of the European Parliament and of the Council (COM(2025) 545).](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52025PC0545)eur-lex.europa.euUsed on: Lancet Countdown 2026, in plain language
-
-- 39[Jones S (2024). Government to reverse oil and gas exploration ban. New Zealand Government.](https://www.beehive.govt.nz/release/government-reverse-oil-and-gas-exploration-ban)beehive.govt.nzUsed on: Lancet Countdown 2026, in plain language
-
-- 40[EPBC Act Public Portal (2026). Gas Supply Security Project: decision on approval of action.](https://epbcpublicportal.environment.gov.au/all-referrals/project-referral-summary/?id=9ec043ea-b73d-eb11-9650-005056842ad1)epbcpublicportal.environment.gov.auUsed on: Lancet Countdown 2026, in plain language
-
-- 41[UNEP (2025). Emissions Gap Report 2025.](https://www.unep.org/resources/emissions-gap-report-2025)unep.orgUsed on: Lancet Countdown 2026, in plain language
-
-- 42[UNFCCC Global Climate Action (2025). Net Zero Banking Alliance (NZBA).](https://climateaction.unfccc.int/Initiatives?id=Net_Zero_Banking_Alliance)climateaction.unfccc.intUsed on: Lancet Countdown 2026, in plain language
-
-- 43[UNHCR (2022). Ukraine: refugee data.](https://www.unhcr.org/where-we-work/countries/ukraine)unhcr.orgUsed on: Lancet Countdown 2026, in plain language
-
-- 44[IEA (2026). 2026 energy crisis policy response tracker.](https://www.iea.org/data-and-statistics/data-tools/2026-energy-crisis-policy-response-tracker)iea.orgUsed on: Lancet Countdown 2026, in plain language
-
-- 45[Gabbatiss J (2026). How 60 nations have responded to the global energy crisis. Carbon Brief.](https://www.carbonbrief.org/iran-war-analysis-how-60-nations-have-responded-to-the-global-energy-crisis/)carbonbrief.orgUsed on: Lancet Countdown 2026, in plain language
-
-- 46[The Guardian (2026). Big oil reaping huge war windfall from consumers, analysis finds.](https://www.theguardian.com/environment/2026/apr/15/big-oil-huge-war-windfall-consumers)theguardian.comUsed on: Lancet Countdown 2026, in plain language
-
-- 47[Fossil Fuel Treaty Initiative (2026). The Road to Santa Marta: securing a global framework to end the fossil fuel era.](https://www.fossilfueltreaty.org/conference)fossilfueltreaty.orgUsed on: Lancet Countdown 2026, in plain language
 
 - 48[United Nations (2026). UN80 Initiative.](https://www.un.org/un80-initiative/en)un.orgUsed on: Lancet Countdown 2026, in plain language
 
@@ -1426,7 +1426,7 @@ The 2026 report of the Lancet Countdown on health and climate change, its append
 
 - 397[United Nations (2025). Counting what counts: a compass of progress for people and planet. High-level expert group on beyond GDP.](https://www.un.org/sites/un2.un.org/files/high-level_expert_group_on_beyond_gdp_final_report.pdf)un.orgUsed on: Lancet Countdown 2026, in plain language
 
-## Research, reports and guidance 1605
+## Research, reports and guidance 1613
 
 Papers, reports, guidance, news and datasets cited as evidence anywhere on the site.
 
@@ -1556,37 +1556,17 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [APN: high temperatures and work-related injuries in Guangzhou, China](https://www.apn-gcr.org/publication/does-hot-weather-affect-work-related-injury-a-case-crossover-study-in-guangzhou-china/)apn-gcr.orgUsed on: The web
 
-- [AR6 Synthesis Report: Climate Change 2023](https://www.ipcc.ch/report/ar6/syr/)ipcc.chUsed on: Actions
-
-- [Arab News, 2024: heatwave and election workers’ deaths](https://www.arabnews.com/node/2521366/amp)arabnews.comUsed on: The web
-
 - [Are hotspots and frequencies of heat waves changing over time? &nbsp;](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0300070)journals.plos.orgUsed on: Bangladesh snapshot
 
 - [Arizona regulator summer disconnection protection &nbsp;](https://www.azcc.gov/news/home/2026/06/02/acc-reminds-ratepayers-of-summer-utility-disconnection-moratorium--utility-bill-assistance-programs)azcc.govUsed on: Solutions library
 
-- [Arizona State University, 2020](https://news.asu.edu/20200505-discoveries-street-smarts-required-heat-mitigation)news.asu.eduUsed on: Cooling options
-
-- [ASEAN Centre for Energy, 2026: Transforming ASEAN's Room Air-Conditioner Market Through Green Public Procurement (Policy Brief No. 9)](https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Transforming%20ASEAN%E2%80%99s%20Room%20Air-Conditioner%20Market%20through%20Green%20Public%20Procurement_NWJsYdaMRRkCOfkeT7F6n00Nt07Gagztc4TQO4UK.pdf)storage.googleapis.comUsed on: Actions · Heat in the news · The cooling trap · The web
-
 - [Ashtekar et al.: construction-worker cooling garment &nbsp;](https://pubmed.ncbi.nlm.nih.gov/30303042/)pubmed.ncbi.nlm.nih.govUsed on: Solutions library
-
-- [Asian Development Bank, ICP 2021 results for India](https://icp.adb.org/economies/results/2021ICP_Economy%20results_IND.pdf)icp.adb.orgUsed on: Cooling options
-
-- [Asia News Network, 2026: Bangladesh’s mobile signals weaken as blackouts spread](https://asianews.network/?p=269961)asianews.networkUsed on: Glossary · The web
-
-- [Asian Institute of Technology](https://ait.ac.th)ait.ac.thUsed on: Thailand snapshot · The heat network
-
-- [Asia-Pacific Network for Global Change Research (APN)](https://www.apn-gcr.org/wp-content/uploads/2025/11/CBA2021-07SY-Magotra-Final-Report-_APN.docx-1.pdf)apn-gcr.orgUsed on: Sri Lanka snapshot · The heat network
 
 - [ATACH Bangladesh heat EAP case &nbsp;](https://www.atachcommunity.com/our-impact/case-studies/case-study/bangladesh-early-action-protocol-for-heat-events/)atachcommunity.comUsed on: Solutions library
 
 - [Australian Government YourHome: insulation &nbsp;](https://www.yourhome.gov.au/passive-design/insulation)yourhome.gov.auUsed on: Solutions library
 
 - [Australian Government YourHome: passive cooling &nbsp;](https://www.yourhome.gov.au/passive-design/passive-cooling)yourhome.gov.auUsed on: Solutions library
-
-- [Australian Government Your Home: Thermal mass &nbsp;](https://www.yourhome.gov.au/passive-design/thermal-mass)yourhome.gov.auUsed on: Solutions library
-
-- [Australian Government Your Home: Ventilation and airtightness &nbsp;](https://www.yourhome.gov.au/passive-design/ventilation-airtightness)yourhome.gov.auUsed on: Solutions library
 
 - [Australia's National Climate Risk Assessment Report 2025](https://unfccc.int/sites/default/files/resource/Australia_National_Climate_Risk_Assessment_Report_2025.pdf)unfccc.intUsed on: Heat in the news
 
@@ -1666,8 +1646,6 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [CaaS initiative case: 7000 AMK Singapore &nbsp;](https://www.caas-initiative.org/wp-content/uploads/2020/12/CaseStudy_Kaer-1.pdf)caas-initiative.orgUsed on: Solutions library
 
-- [Cabinet decision on El Niño coordination committees &nbsp;](https://www.cabinetoffice.gov.lk/cab/index.php?Itemid=49&amp;dID=14029&amp;id=16&amp;lang=en&amp;option=com_content&amp;view=article)cabinetoffice.gov.lkUsed on: Sri Lanka snapshot
-
 - [Cahyadi et al., 2020: Cumulative Impacts of Conditional Cash Transfer Programs: Experimental Evidence from Indonesia](https://swlb1.aeaweb.org/articles?id=10.1257/pol.20190245)swlb1.aeaweb.orgUsed on: Who could help a household through a hot season
 
 - [California energy agencies summer reliability update &nbsp;](https://www.energy.ca.gov/news/2025-05/california-energy-leaders-report-progress-grid-reliability-ahead-summer-2025)energy.ca.govUsed on: Solutions library
@@ -1704,17 +1682,11 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Centre for Science and Environment, 2022](https://www.cseindia.org/urban-heat-stress-Kolkata.pdf)cseindia.orgUsed on: Your city
 
-- [Chandra et al., roof insulation experiment, Sri Lanka &nbsp;](https://link.springer.com/article/10.1007/s40095-019-0308-x)link.springer.comUsed on: Solutions library
-
 - [Chan et al.: hybrid vest during Hong Kong rest breaks &nbsp;](https://pubmed.ncbi.nlm.nih.gov/29074022/)pubmed.ncbi.nlm.nih.govUsed on: Solutions library
 
 - [Chaseling et al., JAMA Network Open 2025 fan trial secondary analysis &nbsp;](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2836908)jamanetwork.comUsed on: Solutions library
 
-- [Chaudhary and Sharmin: Jaipur Jaali simulations &nbsp;](https://orca.cardiff.ac.uk/id/eprint/186594/1/sustainability-18-03876.pdf)orca.cardiff.ac.ukUsed on: Solutions library
-
 - [Chea et al., BMC Public Health, 2025](https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-025-22787-0)bmcpublichealth.biomedcentral.comUsed on: A week in the heat · Find practical actions · Weather, work and the person · Your city
-
-- [Chen et al., four roof surfaces, Shenzhen &nbsp;](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2019JD031972)agupubs.onlinelibrary.wiley.comUsed on: Solutions library
 
 - [Chen et al., in-use permeable sidewalk, Taipei &nbsp;](https://ntut.elsevierpure.com/en/publications/field-temperature-performances-of-in-use-permeable-sidewalks-and-/)ntut.elsevierpure.comUsed on: Solutions library
 
@@ -1731,8 +1703,6 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [City of Phoenix, Cool Pavement Program &nbsp;](https://www.cityofphoenix.org/administration/departments/streets/initiatives/pavement-maintenance/cool-pavement-program.html)cityofphoenix.orgUsed on: Solutions library
 
 - [CLASP off-grid fan customer survey, Bangladesh 2020 &nbsp;](https://www.clasp.ngo/research/all/the-socio-economic-impact-of-super-efficient-fans-in-bangladesh/)clasp.ngoUsed on: Solutions library
-
-- [Clay pot coolers: Mali report 2016–2021 &nbsp;](https://d-lab.mit.edu/sites/default/files/inline-files/MIT%20D-Lab%20Clay%20Pot%20Cooler%20Report%202016-2021%2020230113.pdf)d-lab.mit.eduUsed on: Solutions library
 
 - [Climate Action Network South Asia, 2025: Kolkata Climate Action Plan released for stakeholder consultation](https://cansouthasia.net/kolkata-climate-action-plan-kcap-released-for-stakeholder-consultation/)cansouthasia.netUsed on: Your city
 
@@ -1754,6 +1724,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Climate Change and Land - Summary for Policymakers](https://wedocs.unep.org/bitstreams/8ef0970c-06fc-45fc-818e-78aebd997c1a/download)wedocs.unep.orgUsed on: How heat became visible
 
+- [Climate change and workplace heat stress (WHO and WMO, reported by UN News)](https://news.un.org/en/story/2025/08/1165704)news.un.orgUsed on: Heat in the news
+
 - [Climate change made heatwaves in India and Pakistan "30 times more likely"](https://wmo.int/media/news/climate-change-made-heatwaves-india-and-pakistan-30-times-more-likely)wmo.intUsed on: How heat became visible
 
 - [Climate Change: The IPCC 1990 and 1992 Assessments](https://wedocs.unep.org/items/e58f3806-61a3-4d01-9913-a78e3c549da6)wedocs.unep.orgUsed on: How heat became visible
@@ -1762,21 +1734,25 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Climate Resilience Center Chief Heat Officer programme &nbsp;](https://onebillionresilient.org/project/chief-heat-officers/)onebillionresilient.orgUsed on: Solutions library
 
+- [Climate stress as a caregiving crisis for mothers of children with disabilities in Tamil Nadu, India](https://www.frontiersin.org/journals/environmental-health/articles/10.3389/fenvh.2026.1877880/full)frontiersin.orgUsed on: Heat in the news · The heat economy
+
 - [ColdHubs Mile 12 International Market project announcement &nbsp;](https://coldhubs.com/2021/04/19/2021-4-19-coldhubs-limited-unveils-in-mile-12-international-market/)coldhubs.comUsed on: Solutions library
 
 - [ColdHubs solution description &nbsp;](https://coldhubs.com/our-solution/)coldhubs.comUsed on: Solutions library · The heat economy: businesses · The heat economy: what makes markets work
 
 - [Community Self Reliance Centre Nepal &nbsp;](https://csrcnepal.org/)csrcnepal.orgUsed on: Nepal snapshot
 
-- [CoolAnt: Binary facade prototype, New Delhi &nbsp;](https://www.coolant.co/gallery-facade-hs/binaryfacade)coolant.coUsed on: Solutions library
+- [Confronting the climate and health nexus: lessons from SEWA (case study)](https://www.cgap.org/sites/default/files/publications/Case%20Study_SEWA_Final.pdf)cgap.orgUsed on: Heat in the news
 
-- [CoolAnt: Lucknow IISF installation &nbsp;](https://www.coolant.co/gallery-facade-hs/lucknow-iisf)coolant.coUsed on: Solutions library
+- [Convention concerning decent work in the platform economy (C193)](https://www.ilo.org/sites/default/files/2026-06/ILC114-Instrument%20C.193-EN.pdf)ilo.orgUsed on: Heat in the news
 
 - [COP28 UAE Declaration on climate and health](https://www.who.int/publications/m/item/cop28-uae-declaration-on-climate-and-health)who.intUsed on: How heat became visible
 
 - [COP30 Health Day](https://www.who.int/news-room/events/detail/2025/11/13/default-calendar/cop30-health-day)who.intUsed on: How heat became visible
 
 - [Copernicus Climate Change Service / ECMWF, 2018: ERA5 hourly data on single levels from 1940 to present](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=overview)cds.climate.copernicus.euUsed on: Who could help a household through a hot season
+
+- [Corporate sustainability due diligence](https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en)commission.europa.euUsed on: Heat in the news
 
 - [cpd.org.bd](https://cpd.org.bd/resources/2026/06/CPD-Budget-Analysis-FY2027.pdf)cpd.org.bdUsed on: Who could help a household through a hot season
 
@@ -1796,13 +1772,17 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Das and Somanathan, 2024: Heat causes large earnings losses for informal-sector workers in India](https://heathealth.info/wp-content/uploads/Das_2024_Environ._Res._Lett._19_124019.pdf)heathealth.infoUsed on: Who could help a household through a hot season
 
-- [Das et al.: MgO–PVDF radiative paint &nbsp;](https://advanced.onlinelibrary.wiley.com/doi/10.1002/admt.202301174)advanced.onlinelibrary.wiley.comUsed on: Solutions library
+- [data.go.th](https://data.go.th/th/dataset/sso-total-insured-persons)data.go.thUsed on: Who could help a household through a hot season
+
+- [data.go.th](https://data.go.th/th/dataset/sso-insured-section-40)data.go.thUsed on: Who could help a household through a hot season
 
 - [Deadly heat waves projected in the densely populated agricultural regions of South Asia](https://pubmed.ncbi.nlm.nih.gov/28782036/)pubmed.ncbi.nlm.nih.govUsed on: How heat became visible
 
 - [de Bont et al., Indian multi-city heat mortality study &nbsp;](https://scholars.mssm.edu/en/publications/impact-of-heatwaves-on-all-cause-mortality-in-india-a-comprehensi/)scholars.mssm.eduUsed on: Solutions library
 
 - [Dehghan et al.: PCM vest climatic-chamber trial &nbsp;](https://pubmed.ncbi.nlm.nih.gov/27500168/)pubmed.ncbi.nlm.nih.govUsed on: Solutions library
+
+- [Department of Agricultural Extension, 2026: เกษตรฯ เผย 3 สิ่ง เกษตรกรควรทำ เพื่อรับการช่วยเหลือ เมื่อประสบภัยพิบัติด้านพืช](https://doaenews.doae.go.th/archives/31902)doaenews.doae.go.thUsed on: Who could help a household through a hot season
 
 - [Department of Disaster Management and Civil Defence, West Bengal: Action plan on heat wave](https://heathealth.info/wp-content/uploads/Action-plan-heat-Wave-West-Bengal-.pdf)heathealth.infoUsed on: Your city
 
@@ -1812,11 +1792,11 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Department of Labour and Occupational Safety &nbsp;](https://dolos.gov.np/)dolos.gov.npUsed on: Nepal snapshot
 
-- [Department of Labour Industrial Safety Division &nbsp;](https://labourdept.gov.lk/)labourdept.gov.lkUsed on: Sri Lanka snapshot
-
 - [Department of National ID and Civil Registration: प्राय सोधिने प्रश्नहरु : सामाजिक सुरक्षा](https://www.donidcr.gov.np/pages/mostly-asked-questions--social-security-4/)donidcr.gov.npUsed on: Who could help a household through a hot season
 
 - [Department of National ID and Civil Registration: Social Security Allowance Rate](https://donidcr.gov.np/pages/social-security-allowance-rate/)donidcr.gov.npUsed on: Who could help a household through a hot season
+
+- [Department of Older Persons: การรับเบี้ยผู้สูงอายุ](https://dop.go.th/th/faq/view=967)dop.go.thUsed on: Who could help a household through a hot season
 
 - [detikOto](https://oto.detik.com/berita/d-7965233/umr-jakarta-lewat-segini-upah-ojol-yang-narik-6-jam-hari)oto.detik.comUsed on: A week in the heat
 
@@ -1836,9 +1816,13 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Disaster Risk Reduction and Management Act 2017 &nbsp;](https://faolex.fao.org/docs/pdf/NEP228597.pdf)faolex.fao.orgUsed on: Nepal snapshot
 
+- [Disclosure 2026](https://www.cdp.net/en/disclosure-2026)cdp.netUsed on: Heat in the news
+
 - [Diurnal asymmetry in heat stress intensification across Bangladesh, 1985–2024 &nbsp;](https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0000848)journals.plos.orgUsed on: Bangladesh snapshot
 
 - [djsn.go.id](https://djsn.go.id/berita/peluncuran-program-nadi-jkn-untuk-menjaga-keaktifan-kepersertaan)djsn.go.idUsed on: Who could help a household through a hot season
+
+- [DOLE sets compensation rules for heat-related illnesses](https://tribune.net.ph/2026/10/24/dole-sets-compensation-rules-for-heat-related-illnesses)tribune.net.phUsed on: Heat in the news
 
 - [Down To Earth, 2025](https://www.downtoearth.org.in/climate-change/beyond-the-thermometer-bengalurus-race-to-modernise-ignored-climate-now-its-residents-are-paying-the-price)downtoearth.org.inUsed on: Your city
 
@@ -1860,6 +1844,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [EESL Mart product FAQ &nbsp;](https://eeslmart.in/faq)eeslmart.inUsed on: Solutions library
 
+- [Effects of occupational heat exposure on female brick workers in West Bengal, India](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3914028/fullTextXML)ebi.ac.ukUsed on: Heat in the news
+
 - [Efficiency for Access/CLASP Pakistan fan testing &nbsp;](https://efficiencyforaccess.org/updates/off-grid-fan-quality-testing-in-pakistan/)efficiencyforaccess.orgUsed on: Solutions library
 
 - [EMA/SP thermal-storage pilot announcement and existing tank demand response &nbsp;](https://www.spgroup.com.sg/about-us/media-resources/news-and-media-releases/EMA-and-SP-Group-to-pilot-thermal-energy-storage-system-at-electricity-substation)spgroup.com.sgUsed on: Solutions library
@@ -1868,19 +1854,23 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Encyclopaedia Britannica: India–Pakistan heat wave of 2015](https://www.britannica.com/print/article/2028529)britannica.comUsed on: Heatwaves that shaped Asia
 
-- [Energy Efficiency Building Code of Sri Lanka &nbsp;](https://www.energy.gov.lk/images/resources/downloads/energy-efficiency-building-code.pdf)energy.gov.lkUsed on: Sri Lanka snapshot
-
 - [Enterprise Singapore, 2026: Enterprise Financing Scheme – SME Working Capital Loan](https://www.enterprisesg.gov.sg/financial-support/enterprise-financing-scheme---sme-working-capital)enterprisesg.gov.sgUsed on: Who could help a household through a hot season
 
 - [ESMAP Primer for Space Cooling &nbsp;](https://documents1.worldbank.org/curated/en/131281601358070522/pdf/Primer-for-Space-Cooling.pdf)documents1.worldbank.orgUsed on: Solutions library
+
+- [Estimates of Climatic Parameters and Bovine Milk Production Across Seasons in Haryana](https://www.luvas.edu.in/haryana-veterinarian/download/june-2025/4.pdf)luvas.edu.inUsed on: Food, seeds and cold chains · Heat in the news
 
 - [ETH/Singapore 3for2 demonstrator &nbsp;](https://systems.arch.ethz.ch/3for2-beyond-efficiency)systems.arch.ethz.chUsed on: Solutions library
 
 - [EU Building Energy Efficiency in Nepal project &nbsp;](https://international-partnerships.ec.europa.eu/policies/programming/projects/building-energy-efficiency-nepal-been_en)international-partnerships.ec.europa.euUsed on: Nepal snapshot
 
+- [Evacuation and Transportation Barriers Among Vulnerable Populations in Natural Hazard-Related Disasters: A Scoping Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12652914/)pmc.ncbi.nlm.nih.govUsed on: Heat in the news
+
 - [Evaluating the 35°C wet-bulb temperature adaptability threshold for young, healthy subjects (PSU HEAT Project)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8799385/)pmc.ncbi.nlm.nih.govUsed on: How heat became visible
 
 - [Exploring outdoor workers’ knowledge, attitudes, practices, and perceived risks of heatwaves in Nepal](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0329557)journals.plos.orgUsed on: Nepal snapshot · Who could help a household through a hot season
+
+- [Extended timelines for most climate reporting requirements to support companies](https://www.acra.gov.sg/news-events/news-announcements/887/)acra.gov.sgUsed on: Heat in the news
 
 - [External window shading load analysis, Erbil &nbsp;](https://pmc.ncbi.nlm.nih.gov/articles/PMC12749944/)pmc.ncbi.nlm.nih.govUsed on: Solutions library
 
@@ -1890,7 +1880,7 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Extreme heat is not just a climate problem - Khulna &nbsp;](https://practicalaction.org/news-stories/extreme-heat-not-just-climate-problem/)practicalaction.orgUsed on: Bangladesh snapshot
 
-- [Factories Ordinance - primary legal text mirrored by EFC &nbsp;](https://employers.lk/wp-content/uploads/2021/03/1_Factories-Ordinance-No.-45-of-1942.pdf)employers.lkUsed on: Sri Lanka snapshot
+- [Extreme weather and sanitation in Bangladesh: a mixed-methods study of lived experiences of people with disabilities](https://pmc.ncbi.nlm.nih.gov/articles/PMC12997332/)pmc.ncbi.nlm.nih.govUsed on: Heat in the news · The heat economy
 
 - [FAO: food loss and waste in fish value chains, Sri Lanka](https://www.fao.org/flw-in-fish-value-chains/projects/sri-lanka/multidimensional-solutions-strategy/en)fao.orgUsed on: A week in the heat
 
@@ -1906,13 +1896,13 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [First global forum for heat and health](https://www.preventionweb.net/event/first-global-forum-heat-and-health)preventionweb.netUsed on: How heat became visible
 
+- [Formalising India's AC Technician Training and Certification for Climate-Resilient Servicing](https://www.ceew.in/sites/default/files/ceew-building-resilience-in-room-air-conditioning-sector.pdf)ceew.inUsed on: Heat in the news · The cooling trap
+
 - [France voluntary communal heat-vulnerability register &nbsp;](https://www.service-public.gouv.fr/particuliers/actualites/A14978)service-public.gouv.frUsed on: Solutions library
 
 - [Fritz, 2022: Temperature and non-communicable diseases: Evidence from Indonesia's primary health care system](https://onlinelibrary.wiley.com/doi/10.1002/hec.4590)onlinelibrary.wiley.comUsed on: Who could help a household through a hot season
 
 - [geoBoundaries: Archival & Programmatic Access](https://www.geoboundaries.org/api.html)geoboundaries.orgUsed on: Who could help a household through a hot season
-
-- [GFDRR Annual Report 2025: Bringing Resilience to Scale](https://documents1.worldbank.org/curated/en/099926202112641624/pdf/IDU-65ff2bac-3dd7-46c6-9b15-9c295206a4db.pdf)documents1.worldbank.orgUsed on: Heat in the news
 
 - [GGGI account of forthcoming NAP and financing preparation &nbsp;](https://gggi.org/sri-lanka-lays-the-groundwork-for-investment-ready-climate-action-with-new-national-adaptation-plan/)gggi.orgUsed on: Sri Lanka snapshot
 
@@ -1940,6 +1930,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Global Cooling Pledge participant register and commitments &nbsp;](https://www.cop28.com/en/global-cooling-pledge-for-cop28)cop28.comUsed on: Nepal snapshot
 
+- [Global Cooling Watch 2025: The Free Degrees — How Sustainable, Passive-First Cooling Can Save Lives, Money and Food](https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf)uncclearn.orgUsed on: Heat in the news · The cooling trap
+
 - [Global goal on adaptation](https://unfccc.int/topics/adaptation-and-resilience/workstreams/gga?trk=article-ssr-frontend-pulse_little-text-block)unfccc.intUsed on: How heat became visible
 
 - [Government of India, 2026: Cabinet approves continuation of the National Social Assistance Programme for five years from 2026-27 to 2030-31](https://www.pmindia.gov.in/en/news_updates/cabinet-approves-continuation-of-the-national-social-assistance-programme-for-five-years-from-2026-27-to-2030-31/?comment=disable)pmindia.gov.inUsed on: Who could help a household through a hot season
@@ -1950,19 +1942,17 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Government of India, ICAP launch &nbsp;](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1568328&amp;lang=2&amp;reg=48)pib.gov.inUsed on: Solutions library
 
+- [Government of Singapore, 2026: Managing Cost of Living in Singapore](https://www.gov.sg/features/cost-of-living/)gov.sgUsed on: Who could help a household through a hot season
+
 - [Government of Telangana, issued orders register &nbsp;](https://buildnow.telangana.gov.in/go-and-act/)buildnow.telangana.gov.inUsed on: Solutions library
 
 - [Government of Thailand, 2026](https://thailand.go.th/issue-focus-detail/bangkok-launches-304-cooling-centers-to-combat-extreme-heat)thailand.go.thUsed on: Your city
 
+- [Government Public Relations Department, 2026: Launch of Nationwide Disaster Insurance Program Effective 1 October 2026](https://thailand.prd.go.th/en/content/category/detail/id/48/iid/547200)thailand.prd.go.thUsed on: Who could help a household through a hot season
+
 - [Greenpeace India: inside India’s first community-led early warning system for informal workers](https://www.greenpeace.org/india/en/story/18953/beyond-the-forecast-inside-indias-first-community-led-early-warning-system-for-extreme-weather-for-informal-workers/)greenpeace.orgUsed on: Find practical actions
 
-- [The Growth Effects of Natural Disasters: Evidence From A Novel Global Dataset Over 1970-2023 (IMF Working Paper 2026/106, RePEc record with abstract)](https://ideas.repec.org/p/imf/imfwpa/2026-106.html)ideas.repec.orgUsed on: Heat in the news
-
 - [Guidelines launched to protect children and pregnant women from heat stress &nbsp;](https://www.unicef.org/bangladesh/en/press-releases/new-guidelines-launched-protect-children-and-pregnant-women-heat-stress-bangladesh)unicef.orgUsed on: Bangladesh snapshot
-
-- [Guo et al.: Experimental investigation of convective heat transfer for night ventilation &nbsp;](https://vbn.aau.dk/en/publications/experimental-investigation-of-convective-heat-transfer-for-night--2/)vbn.aau.dkUsed on: Solutions library
-
-- [Hamdi et al.: Experimental study of earth-to-air heat exchanger in arid zone &nbsp;](https://www.iieta.org/download/file/fid/4326)iieta.orgUsed on: Solutions library
 
 - [The Hans India, 2025: Telangana rolls out Heatwave Action Plan 2025](https://www.thehansindia.com/telangana/telangana-rolls-out-heatwave-action-plan-2025-967782)thehansindia.comUsed on: Your city
 
@@ -1977,6 +1967,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [Hasan et al., 2024: The effectiveness of a government-sponsored health protection scheme in reducing financial risks for the below-poverty-line population in Bangladesh](https://bura.brunel.ac.uk/bitstream/2438/30215/1/FullText.pdf)bura.brunel.ac.ukUsed on: Who could help a household through a hot season
 
 - [Health Insurance Board registration assistants](https://hib.gov.np/faq/)hib.gov.npUsed on: Who could help a household through a hot season
+
+- [HealthServe: Casework & Social Services](https://healthserve.org.sg/casework-social-services/)healthserve.org.sgUsed on: Who could help a household through a hot season
 
 - [Heat causes large earnings losses for informal-sector workers in India](https://doi.org/10.1088/1748-9326/ad7da4)doi.orgUsed on: Who could help a household through a hot season
 
@@ -1996,29 +1988,23 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Heatwaves and Health: Guidance on Warning-System Development](https://cdn.who.int/media/docs/default-source/climate-change/heat-waves-and-health---guidance-on-warning-system-development.pdf?download=true&sfvrsn=e4813084_2)cdn.who.intUsed on: How heat became visible
 
-- [Hecht et al.: existing Singapore vertical greenery field research &nbsp;](https://research-portal.uu.nl/en/publications/rocks-and-walls-biodiversity-and-temperature-regulation-of-natura/)research-portal.uu.nlUsed on: Solutions library
-
-- [Hedayat et al.: Wind flow patterns in ancient wind catchers, Mortaz house &nbsp;](https://www.magiran.com/paper/2134226/wind-flow-patterns-in-ancient-wind-catchers-of-yazd-based-on-a-long-term-measurement-case-study-mortaz-house?lang=en)magiran.comUsed on: Solutions library
-
-- [Hema et al. accepted manuscript &nbsp;](https://research.dial.uclouvain.be/bitstreams/831fbd10-e3bc-4823-bd97-361b400aacca/download)research.dial.uclouvain.beUsed on: Solutions library
-
-- [Hema et al.: compressed-earth wall experiment &nbsp;](https://research.dial.uclouvain.be/entities/publication/8792b0ab-c5ce-4be2-bd7e-33b3e6ed3b59)research.dial.uclouvain.beUsed on: Solutions library
-
 - [Hess et al., Ahmedabad HAP mortality study &nbsp;](https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/)pmc.ncbi.nlm.nih.govUsed on: Solutions library
 
 - [The Himalayan Times](https://thehimalayantimes.com/health/health-insurance-board-clarifies-opd-limit-total-coverage-unchanged)thehimalayantimes.comUsed on: A week in the heat
 
-- [Historic England: Cooling a country house &nbsp;](https://historicengland.org.uk/images-books/publications/adapting-historic-buildings-energy-carbon-efficiency-advice-note-18/case-study-cooling-country-house/)historicengland.org.ukUsed on: Solutions library
+- [HomeNet International, 2026: HomeNet Thailand Runs a Pilot Extreme Heat Insurance Project for Informal Economy Workers](https://www.homenetinternational.org/homenet-thailand-runs-a-pilot-extreme-heat-insurance-project-for-informal-economy-workers/)homenetinternational.orgUsed on: Who could help a household through a hot season
+
+- [How Extreme Heat is Reshaping Women's Lives in Thailand](https://www.prudentialplc.com/en/sustainability-social-impact/prudence-foundation/news-and-publications/How-Extreme-Heat-is-Reshaping-Womens-Lives-in-Thailand/)prudentialplc.comUsed on: Who could help a household through a hot season
 
 - [HSE Thermal comfort: environmental and personal factors &nbsp;](https://www.hse.gov.uk/temperature/thermal/index.htm)hse.gov.ukUsed on: Solutions library
 
 - [hub.worldpop.org](https://hub.worldpop.org/geodata/summary?id=81578)hub.worldpop.orgUsed on: Who could help a household through a hot season
 
+- [hub.worldpop.org](https://hub.worldpop.org/geodata/summary?id=50547)hub.worldpop.orgUsed on: Who could help a household through a hot season
+
 - [Human Health](https://www-iam.nies.go.jp/aim/india0210/cc_papers/ipccreports/climate_change_2001/working_group2/WG2_09.pdf)www-iam.nies.go.jpUsed on: How heat became visible
 
 - [Humanity Insured: MHT heat coverage support &nbsp;](https://humanityinsured.org/stories/mahila-housing-trust/)humanityinsured.orgUsed on: Solutions library
-
-- [IBPSA 2021 Jaali thermal/visual optimisation study &nbsp;](https://publications.ibpsa.org/conference/paper/?id=bs2021_30453)publications.ibpsa.orgUsed on: Solutions library
 
 - [IDEAS, via Databoks, 2025](https://databoks.katadata.co.id/en/employment/statistics/682bff44af745/how-much-do-online-motorcycle-taxi-drivers-earn-daily-in-jabodetabek)databoks.katadata.co.idUsed on: A week in the heat
 
@@ -2029,8 +2015,6 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [IHRR heat anticipatory-action institutionalisation study &nbsp;](https://ihrr.org.np/project/Capacities,%20Gaps%20and%20Opportunities%20in%20Institutionalization%20of%20Heat%20Anticipatory%20Action%20in%20Nepal)ihrr.org.npUsed on: Nepal snapshot
 
 - [IIED, 2026](https://www.iied.org/sites/default/files/pdfs/2026-02/22697iied.pdf)iied.orgUsed on: Cooling options
-
-- [IIT Bombay research account: wall-material CFD &nbsp;](https://iitb.ac.in/research-highlight/choosing-wall-materials-cooler-homes-using-computational-methods)iitb.ac.inUsed on: Solutions library
 
 - [ILO explanation of Qatar heat legislation &nbsp;](https://www.ilo.org/resource/news/new-legislation-qatar-provides-greater-protection-workers-heat-stress)ilo.orgUsed on: Solutions library
 
@@ -2064,8 +2048,6 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Insuring Against Extreme Heat: A Randomised Evaluation](https://www.povertyactionlab.org/initiative-project/insuring-against-extreme-heat-randomised-evaluation)povertyactionlab.orgUsed on: Who could help a household through a hot season
 
-- [Insuring Against Extreme Heat: Navigating Risks in a Warming World](https://reports.weforum.org/docs/WEF_Insuring_Against_Extreme_Heat_Navigating_Risks_in_a_Warming_World_2025.pdf)reports.weforum.orgUsed on: Heat in the news
-
 - [International Federation of Red Cross and Red Crescent Societies &nbsp;](https://www.ifrc.org/)ifrc.orgUsed on: Nepal snapshot · Philippines snapshot
 
 - [International Federation of Red Cross and Red Crescent Societies / Nepal Red Cross Society, 2025: Simplified Early Action Protocol: Nepal | Urban Heatwave](https://go-api.ifrc.org/api/downloadfile/93851/sEAP2025NP02_MDRNP020)go-api.ifrc.orgUsed on: Who could help a household through a hot season
@@ -2083,8 +2065,6 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [Jareemit and Srivanit, market shade and tree canopy field trial &nbsp;](https://www.mdpi.com/2071-1050/14/8/4653)mdpi.comUsed on: Solutions library
 
 - [jdih.kemensos.go.id](https://jdih.kemensos.go.id/detail/keputusan-menteri-sosial-republik-indonesia-nomor-33huk2026-wt8GReCOMq)jdih.kemensos.go.idUsed on: Who could help a household through a hot season
-
-- [Joshi et al., Indore overhang heat-balance analysis &nbsp;](https://nopr.niscpr.res.in/handle/123456789/60741)nopr.niscpr.res.inUsed on: Solutions library
 
 - [J-PAL: Enrolling Informal Sector Workers in National Health Insurance in Indonesia](https://www.povertyactionlab.org/evaluation/enrolling-informal-sector-workers-national-health-insurance-indonesia)povertyactionlab.orgUsed on: Who could help a household through a hot season
 
@@ -2118,10 +2098,6 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Lawin and Zakaria, small-scale roof field study &nbsp;](https://periodical.uthm.edu.my/index.php/rtcebe/article/view/5894)periodical.uthm.edu.myUsed on: Solutions library
 
-- [LBNL Cool Walls research programme &nbsp;](https://heatisland.lbl.gov/index.php/projects/cool-walls)heatisland.lbl.govUsed on: Solutions library
-
-- [Leng et al.: Field Investigation of Indoor Thermal Performance in Malaysia Air-Welled Terraced House &nbsp;](https://ijbes.utm.my/index.php/ijbes/article/view/388)ijbes.utm.myUsed on: Solutions library
-
 - [Li et al., Singapore radiant/all-air crossover study &nbsp;](https://collaborate.princeton.edu/en/publications/comparison-of-the-environmental-energy-and-thermal-comfort-perfor/)collaborate.princeton.eduUsed on: Solutions library
 
 - [Lin et al., Street spatial structure, Taipei &nbsp;](https://www.mdpi.com/1999-4907/15/12/2221)mdpi.comUsed on: Solutions library
@@ -2136,6 +2112,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Living with Heat in Nepal - report &nbsp;](https://www.ceew.in/sites/default/files/ceew-nepal-warming-world-heat-health-action.pdf)ceew.inUsed on: Nepal snapshot
 
+- [LÜKEX 26: Gemeinsam gegen die Folgen von Hitze und Dürre](https://www.bundeswehr.de/de/auftrag/uebungen/luekex-laender-ressortuebergreifende-krisenmanagementuebung/gegen-folgen-hitze-duerre-6169838)bundeswehr.deUsed on: Heat in the news
+
 - [Locally Led Adaptation Framework dissemination &nbsp;](https://www.undp.org/bangladesh/press-releases/locally-led-adaptation-framework-launched-boost-climate-resilience)undp.orgUsed on: Bangladesh snapshot
 
 - [Madhesh public-school heat perception study &nbsp;](https://www.mercycorps.org/sites/default/files/2025-05/heat-study-final-report-jun-2025.pdf)mercycorps.orgUsed on: Nepal snapshot
@@ -2147,6 +2125,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [Malay Mail (AFP), 2024](https://www.malaymail.com/news/money/2024/03/17/vietnam-faces-us3b-annual-crop-losses-from-rising-saltwater-levels/124009)malaymail.comUsed on: A week in the heat
 
 - [Manavvi and Milosevic, Chasing cool, Roorkee &nbsp;](https://research.wur.nl/en/publications/chasing-cool-unveiling-the-influence-of-green-blue-features-on-ou/)research.wur.nlUsed on: Solutions library
+
+- [Mandatory Energy Improvement (MEI) Regime](https://www1.bca.gov.sg/sustainability/legislation-on-environmental-sustainability-for-buildings/existing-buildings/mandatory-energy-improvement-mei-regime/)www1.bca.gov.sgUsed on: Heat in the news · The cooling trap
 
 - [Manila Bulletin, 2024](https://mb.com.ph/2024/3/31/dep-ed-confirms-suspension-of-classes-in-several-areas-due-to-severe-heat)mb.com.phUsed on: A week in the heat
 
@@ -2176,8 +2156,6 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Miami-Dade FY2024–25 adopted budget, RER &nbsp;](https://www.miamidade.gov/resources/budget/adopted/fy2024-25/regulatory-and-economic-resources.pdf)miamidade.govUsed on: Solutions library
 
-- [Microsphere-polymer radiative-cooling film experiment &nbsp;](https://link.springer.com/article/10.1186/s43074-025-00198-z)link.springer.comUsed on: Solutions library
-
 - [The Migration Story](https://themigrationstory.com/?p=19496)themigrationstory.comUsed on: Find practical actions
 
 - [Miller et al., Energy and Buildings 2021 field study &nbsp;](https://acris.aalto.fi/ws/portalfiles/portal/67401543/ENG_Miller_et_al_Cooling_energy_savings_Energy_and_Buildings.pdf)acris.aalto.fiUsed on: Solutions library
@@ -2192,6 +2170,12 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Ministry of Fisheries, 2023 (the original notice is no longer online)](https://www.fisheries.gov.lk/)fisheries.gov.lkUsed on: A week in the heat
 
+- [Ministry of Health, 2024: Managing medical bills](https://www.moh.gov.sg/managing-expenses/keeping-healthcare-affordable/managing-medical-bills/)moh.gov.sgUsed on: Who could help a household through a hot season
+
+- [Ministry of Health, 2025: Community Health Assist Scheme (CHAS)](https://www.moh.gov.sg/managing-expenses/schemes-and-subsidies/chas/)moh.gov.sgUsed on: Who could help a household through a hot season
+
+- [Ministry of Health, 2026: MediShield Life Benefits](https://www.moh.gov.sg/managing-expenses/schemes-and-subsidies/medishield-life/medishield-life-benefits/)moh.gov.sgUsed on: Who could help a household through a hot season
+
 - [Ministry of Health and Family Welfare, 2026: Steps taken to Strengthen Public Healthcare in Rural Areas](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292343&lang=2&reg=48)pib.gov.inUsed on: Who could help a household through a hot season
 
 - [Ministry of Health and Family Welfare, 2026: Update on Ayushman Bharat Pradhan Mantri Jan Arogya Yojna (AB PM-JAY)](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290627&lang=1&reg=22)pib.gov.inUsed on: Who could help a household through a hot season
@@ -2201,6 +2185,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [Ministry of Health and Population / Department of Health Services &nbsp;](https://mohp.gov.np/)mohp.gov.npUsed on: Nepal snapshot
 
 - [Ministry of Home Affairs: Disaster Management Division](https://www.mha.gov.in/index.php/disaster-management-division)mha.gov.inUsed on: Who could help a household through a hot season
+
+- [Ministry of Labour, 2026: Over 500,000 Section 40 Insured Persons Rejoice Following Labour Minister’s Drive to Enhance Social Security Benefits Aligned with Current Economic Conditions: Outpatient Medical Compensation Increased from 50 to 200 Baht/Visit; Maximum Income Compensation for Disability Cases Raised from 1,000 to 3,000 Baht](https://www.mol.go.th/en/news/over-500000-section-40-insured-persons-rejoice-following-labour-ministers-drive-to-enhance-social-security-benefits-aligned-with-current-economic-conditions-outpatient-medical-compensation-increased-from-50-to-200-baht-visit-maximum-income-compensation-for-disability-cases-raised-from-1000-to-3000-baht)mol.go.thUsed on: Who could help a household through a hot season
 
 - [Ministry of Labour and Employment, 2025: Pradhan Mantri Shram Yogi Maan-dhan (PM-SYM)](https://www.labour.gov.in/static/uploads/2025/06/2e7e01b90e6358cb82f396615fc87a94.pdf)labour.gov.inUsed on: Who could help a household through a hot season
 
@@ -2216,9 +2202,13 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Ministry of Manpower, 2026: Enhanced Primary Care Plan brings healthcare closer to migrant workers while lowering or maintaining costs for almost all employers](https://www.mom.gov.sg/newsroom/press-releases/2026/0806-enhanced-primary-care-plan-appointment-of-new-aos)mom.gov.sgUsed on: Who could help a household through a hot season
 
-- [Ministry of Manpower, 2026: MOM Enhances Heat Stress Protection for Workers Amid Rising Heat Risks](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework)mom.gov.sgUsed on: Solutions library · The heat economy: what makes markets work · Who could help a household through a hot season
+- [Ministry of Manpower, 2026: MOM Enhances Heat Stress Protection for Workers Amid Rising Heat Risks](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework)mom.gov.sgUsed on: Heat in the news · Solutions library · The heat economy: what makes markets work · Who could help a household through a hot season
 
 - [Ministry of Manpower: FAQs on Heat stress measures for outdoor work](https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work/faqs-on-heat-stress-measures-for-outdoor-work)mom.gov.sgUsed on: Solutions library · Who could help a household through a hot season
+
+- [Ministry of Manpower: Getting primary care services under the Primary Care Plan (PCP)](https://www.mom.gov.sg/primary-care-plan/getting-primary-care-services)mom.gov.sgUsed on: Who could help a household through a hot season
+
+- [Ministry of Manpower: Silver Support Scheme](https://www.mom.gov.sg/employment-practices/silver-support-scheme)mom.gov.sgUsed on: Who could help a household through a hot season
 
 - [Ministry of Manpower: Types of compensation under WICA](https://www.mom.gov.sg/workplace-safety-and-health/work-injury-compensation/types-of-compensation)mom.gov.sgUsed on: Who could help a household through a hot season
 
@@ -2234,16 +2224,6 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Ministry of State Secretariat, 2026: Pastikan Tepat Sasaran, Pemerintah Salurkan Bansos kepada Lebih dari 18 Juta KPM](https://www.setneg.go.id/baca/index/pastikan_tepat_sasaran_pemerintah_salurkan_bansos_kepada_lebih_dari_18_juta_kpm)setneg.go.idUsed on: Who could help a household through a hot season
 
-- [MIT D-Lab: brick cooling chambers &nbsp;](https://d-lab.mit.edu/research/evaporative-cooling-vegetable-preservation/brick-cooling-chambers)d-lab.mit.eduUsed on: Solutions library
-
-- [MIT D-Lab: dissemination in rural Uganda &nbsp;](https://d-lab.mit.edu/news-blog/blog/disseminating-evaporative-cooling-technologies-rural-uganda)d-lab.mit.eduUsed on: Solutions library
-
-- [MIT D-Lab: piloting in western India &nbsp;](https://d-lab.mit.edu/news-blog/blog/piloting-evaporative-cooling-technologies-western-india)d-lab.mit.eduUsed on: Solutions library
-
-- [MIT D-Lab/World Vegetable Center evaluation, Mali &nbsp;](https://d-lab.mit.edu/resources/publications/evaporative-cooling-technologies-improved-vegetable-storage-mali)d-lab.mit.eduUsed on: Solutions library
-
-- [Mittal Institute/MNIT Jaipur radiant-barrier project account &nbsp;](https://mittalsouthasiainstitute.harvard.edu/2025/11/ultra-low-cost-solutions-for-overheating-and-sleep-disruption/)mittalsouthasiainstitute.harvard.eduUsed on: Solutions library
-
 - [MNIT/ISHRAE EvapCal design tool &nbsp;](https://mnit.ac.in/cee/downloads/EvapCal_MNIT.pdf)mnit.ac.inUsed on: Solutions library
 
 - [Mongabay, 2026](https://news.mongabay.com/short-article/2026/05/climate-change-triples-chance-of-deadly-2026-south-asia-pre-monsoon-heatwave-report/)news.mongabay.comUsed on: Heatwaves that shaped Asia
@@ -2254,15 +2234,17 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Mothership, 2024](https://mothership.sg/2024/04/bangkok-feels-like-52-c/)mothership.sgUsed on: A week in the heat
 
-- [Muna et al., Bangladesh clinic false-ceiling modelling &nbsp;](https://link.springer.com/article/10.1007/s43937-026-00196-7)link.springer.comUsed on: Solutions library
+- [The Heat is On: how heat stress impacts the apparel industry, jobs, and worker health](https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf)betterwork.orgUsed on: Heat in the news
+
+- [Malaysia's Gig Workers Act](https://www.isis.org.my/wp-content/uploads/2026/07/Gig-Workers-Bill-Malaysia_090726_online.pdf)isis.org.myUsed on: Heat in the news
+
+- [Measures to facilitate ease of doing business with respect to framework for assurance or assessment, ESG disclosures for value chain](https://www.sebi.gov.in/sebi_data/attachdocs/mar-2025/1743159419610.pdf)sebi.gov.inUsed on: Heat in the news
 
 - [NASA Earth Observatory, 2016](https://earthobservatory.nasa.gov/NaturalHazards/view.php?id=87981)earthobservatory.nasa.govUsed on: Heatwaves that shaped Asia
 
 - [National Adaptation Plan of Bangladesh 2023–2050 &nbsp;](https://www.undp.org/bangladesh/publications/national-adaptation-plan-bangladesh-2023-2050)undp.orgUsed on: Bangladesh snapshot
 
 - [National Committee for Sub-National Democratic Development](https://library.ncdd.gov.kh/detail/17224/download)library.ncdd.gov.khUsed on: Your city
-
-- [National Cooling Policy - ministry draft &nbsp;](https://env.gov.lk/web/images/news/NCP_final_draft.pdf)env.gov.lkUsed on: Sri Lanka snapshot
 
 - [National Disaster Risk Reduction and Management Authority &nbsp;](https://ndrrma.gov.np/)ndrrma.gov.npUsed on: Nepal snapshot
 
@@ -2274,11 +2256,11 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [National University of Singapore Medicine, 2024: Heat stress causes lower fertility, productivity and reduced cognitive capacity: Project HeatSafe](https://medicine.nus.edu.sg/news/heat-stress-causes-lower-fertility-productivity-and-reduced-cognitive-capacity-project-heatsafe/)medicine.nus.edu.sgUsed on: Who could help a household through a hot season
 
-- [Nazir et al.: Windcatchers as a Green Ventilation Device, Hyderabad &nbsp;](https://journals.sagepub.com/doi/10.1177/00219096241230486)journals.sagepub.comUsed on: Solutions library
-
 - [NCDC heat-death/autopsy guidance &nbsp;](https://ncdc.mohfw.gov.in/uploads/resource/1769333120_Autopsy-Findings-in-Heat-Related-Deaths_March24_NPCCHH.pdf)ncdc.mohfw.gov.inUsed on: Solutions library
 
 - [NDC Implementation Plan 2021–2030 &nbsp;](https://env.gov.lk/web/images/pdf/policies/Final_NDC_IP_-_10072023.pdf)env.gov.lkUsed on: Sri Lanka snapshot
+
+- [NDRI Annual Report 2025](https://ndri.res.in/sites/default/files/NDRI%20AR-2025.pdf)ndri.res.inUsed on: Food, seeds and cold chains · Heat in the news
 
 - [NDRRMA national heatwave action plan 2024 &nbsp;](https://dpnet.org.np/uploads/files/heatwave_eng_webpublish%202026-01-20%2005-39-23.pdf)dpnet.org.npUsed on: Nepal snapshot
 
@@ -2300,11 +2282,11 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [New South Asia Heat and Health Hub launched to strengthen regional response to extreme heat](https://heathealth.info/news/south-asia-hub-launched/)heathealth.infoUsed on: How heat became visible
 
-- [Nguyen et al., green facade on Hanoi tube house &nbsp;](https://jfde.eu/index.php/jfde/article/view/183)jfde.euUsed on: Solutions library
-
 - [nha.gov.in](https://nha.gov.in/img/resources/English_FAQs_related_to_the_benefits_for_senior_citizens.pdf)nha.gov.inUsed on: Who could help a household through a hot season
 
 - [NHAI heatwave workforce protocols &nbsp;](https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&amp;reg=48&amp;relid=288341)pib.gov.inUsed on: Solutions library
+
+- [nhso.gdcatalog.go.th](https://nhso.gdcatalog.go.th/en/dataset/dataset-rg_13_01)nhso.gdcatalog.go.thUsed on: Who could help a household through a hot season
 
 - [NIOSH Heat Safety Tool App and WBGT limitations &nbsp;](https://www.cdc.gov/niosh/heat-stress/communication-resources/app.html)cdc.govUsed on: Solutions library
 
@@ -2320,17 +2302,19 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [NRCS/municipal anticipatory action in Nepalgunj &nbsp;](https://redcross.eu/projects/how-the-nepal-red-cross-society-and-communities-in-nepalgunj-are-getting-ahead-of-extreme-heat)redcross.euUsed on: Nepal snapshot
 
-- [NRDC/ASCI/IIIT-H cool-roof FAQ &nbsp;](https://www.nrdc.org/sites/default/files/india-cool-roofs-faq-20200527.pdf)nrdc.orgUsed on: Solutions library
-
-- [NRDC: Keeping It Cool, July 2019 programme factsheet &nbsp;](https://www.nrdc.org/sites/default/files/keeping-it-cool-roofs-india-fs.pdf)nrdc.orgUsed on: Solutions library
-
 - [nsds.bbs.gov.bd](https://nsds.bbs.gov.bd/storage/files/1/Publications/BBS_Preliminary_Census_2022.pdf)nsds.bbs.gov.bdUsed on: Who could help a household through a hot season
 
 - [NYC Comptroller Brooklyn library preparedness audit &nbsp;](https://comptroller.nyc.gov/wp-content/uploads/2025/07/SR24-082A.pdf)comptroller.nyc.govUsed on: Solutions library
 
 - [NYC DHS round-the-clock outreach &nbsp;](https://www.nyc.gov/site/dhs/outreach/street-outreach.page)nyc.govUsed on: Solutions library
 
+- [Occupational Safety and Health in Malaysia: what every SME needs to know](https://www.ktp.com.my/blog/osh-2024/22oct26)ktp.com.myUsed on: Heat in the news
+
 - [O’Connor et al., JAMA2024 fan crossover trial &nbsp;](https://jamanetwork.com/journals/jama/fullarticle/2825091)jamanetwork.comUsed on: Solutions library
+
+- [Odisha heatwave: state government bars outdoor labour work from 11 am to 3 pm](https://www.newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm)newindianexpress.comUsed on: Heat in the news
+
+- [Omnibus I: the European Union concludes CSDDD and CSRD reforms](https://www.cliffordchance.com/insights/resources/blogs/business-and-human-rights-insights/2026/02/omnibus-i-the-european-union-concludes-csddd-and-csrd-reforms.html)cliffordchance.comUsed on: Heat in the news
 
 - [Opening address at GHHIN Southeast Asia Heat Health Forum - SMS Koh Poh Koon](https://www.mse.gov.sg/latest-news/opening-address-by-sms-koh-poh-koon-ghhin-heat-health-forum/)mse.gov.sgUsed on: How heat became visible
 
@@ -2339,8 +2323,6 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [PATH field evaluation of freeze-preventive vaccine carriers &nbsp;](https://media.path.org/documents/Phase_2_Report._FPVC_Project._Nepal.pdf)media.path.orgUsed on: Solutions library
 
 - [Pattaya Mail, 2025](https://www.pattayamail.com/news/thai-government-expands-social-security-section-40-benefits-for-over-500000-informal-workers-533510)pattayamail.comUsed on: A week in the heat
-
-- [Pawar et al., Singapore window-film simulation &nbsp;](https://portal.fis.tum.de/en/publications/impact-of-solar-insulation-film-on-the-cooling-load-of-an-office-/)portal.fis.tum.deUsed on: Solutions library
 
 - [PDMA Sindh heatwave SOP2025, NDMA Pakistan host &nbsp;](https://www.ndma.gov.pk/storage/guidelines/March2025/tlhzTl9tvzQvvkrSjFnj.pdf)ndma.gov.pkUsed on: Solutions library
 
@@ -2366,11 +2348,9 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Plan of Action for Risk Reduction and Response on Measures for Protection from Heat Wave 2024](https://dpnet.org.np/public/uploads/files/heatwave_eng_webpublish%202026-01-20%2005-39-23.pdf)dpnet.org.npUsed on: How heat became visible
 
-- [PNNL-30536: exterior fabric shades field study &nbsp;](https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-30536.pdf)pnnl.govUsed on: Solutions library
+- [Platform Workers Act: what it covers](https://www.mom.gov.sg/employment-practices/platform-workers-act/what-it-covers)mom.gov.sgUsed on: Heat in the news
 
 - [PNNL air-conditioning system guidance &nbsp;](https://basc.pnnl.gov/resource-guides/air-conditioning?existing_homes=602)basc.pnnl.govUsed on: Solutions library
-
-- [PNNL guidance: window attachments for solar control &nbsp;](https://basc.pnnl.gov/resource-guides/window-attachments-solar-control-and-energy-efficiency)basc.pnnl.govUsed on: Solutions library
 
 - [PNNL/US DOE evaporative-cooling technical guidance &nbsp;](https://basc.pnnl.gov/resource-guides/evaporative-cooling-systems)basc.pnnl.govUsed on: Solutions library
 
@@ -2382,6 +2362,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Press Information Bureau, 2026: Pradhan Mantri Fasal Bima Yojana](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2304549&lang=1&reg=48)pib.gov.inUsed on: Who could help a household through a hot season
 
+- [Preventing heat-related illness in people with severe and persistent mental illness: a quality improvement educational intervention](https://pmc.ncbi.nlm.nih.gov/articles/PMC13520974/)pmc.ncbi.nlm.nih.govUsed on: Heat in the news
+
 - [Priority indicators to monitor the impact of heat exposure on maternal, newborn and child health](https://www.who.int/publications/i/item/9789240125063)who.intUsed on: How heat became visible
 
 - [Projects and Studies](https://heathealth.info/projects/)heathealth.infoUsed on: How heat became visible
@@ -2390,11 +2372,7 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [PUB, Drainage improvement and ABC Waters at Sungei Tampines &nbsp;](https://www.pub.gov.sg/Resources/News-Room/PressReleases/2022/08/Drainage-Improvement-Works-ABC-Waters-at-Sungei-Tampines)pub.gov.sgUsed on: Solutions library
 
-- [Purdue research account and reproduced paper abstract &nbsp;](https://stories.purdue.edu/the-whitest-paint-is-here-and-its-the-coolest-literally/)stories.purdue.eduUsed on: Solutions library
-
 - [Qatar Ministerial Decision17/2021, English text hosted by ILO &nbsp;](https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@arabstates/@ro-beirut/documents/legaldocument/wcms_794551.pdf)ilo.orgUsed on: Solutions library
-
-- [Quantifying the impact of heat stress on labor productivity in outdoor workplaces in southern India amid a changing climate](https://doi.org/10.1038/s41598-026-41807-6)doi.orgUsed on: Heat in the news
 
 - [Quezon City Government](https://quezoncity.gov.ph/qc-beefs-up-action-vs-extreme-heat-designates-chief-heat-action-officers/)quezoncity.gov.phUsed on: Philippines snapshot · Your city
 
@@ -2424,8 +2402,6 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Rising Heat, Rising Risk: Policy Pathways for Regional Resilience (Asia-Pacific Disaster Report 2025)](https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download)repository.unescap.orgUsed on: Heat in the news
 
-- [Risnandar and Wonorahardjo: plastered bamboo wall &nbsp;](https://knepublishing.com/index.php/Kne-Social/article/download/4975/9960)knepublishing.comUsed on: Solutions library
-
 - [RMI Global Cooling Prize testing report &nbsp;](https://rmi.org/wp-content/uploads/dlm_uploads/2021/04/GlobalCoolingPrize_SolvingtheCoolingDilemma.pdf)rmi.orgUsed on: Solutions library
 
 - [RMIT University Vietnam, 2026](https://www.rmit.edu.vn/news/all-news/2026/oct/a-new-heat-map-helps-vietnam-prepare-cities-for-a-warmer-future)rmit.edu.vnUsed on: Your city
@@ -2433,8 +2409,6 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [The Rockefeller Foundation Announces Support for the India Extreme Heat Income Insurance Initiative as Part of the Global Climate Resilience Fund for Women](https://www.rockefellerfoundation.org/news/the-rockefeller-foundation-announces-support-for-the-india-extreme-heat-income-insurance-initiative-as-part-of-the-global-climate-resilience-fund-for-women/)rockefellerfoundation.orgUsed on: How heat became visible
 
 - [Rockefeller Foundation case study, 2024](https://www.rockefellerfoundation.org/wp-content/uploads/2024/09/Heatwaves-in-Dhaka-Case-Study.pdf)rockefellerfoundation.orgUsed on: A week in the heat
-
-- [Rossi et al., solar awning experiment &nbsp;](https://research.unipg.it/handle/11391/1474606)research.unipg.itUsed on: Solutions library
 
 - [Sanz-Mas et al., Community use and perceptions of schoolyard climate shelters &nbsp;](https://www.ssph-journal.org/journals/international-journal-of-public-health/articles/10.3389/ijph.2025.1608083/full)ssph-journal.orgUsed on: Solutions library
 
@@ -2444,11 +2418,11 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [SBSTA/IPCC Summary Report on Unpacking the new scientific knowledge and key findings in the Working Group II contribution to the Sixth Assessment report: Impacts, Adaptation and Vulnerability](https://unfccc.int/sites/default/files/resource/Final_Summary%20Report_IPCC%20WG2_06.10.2022.pdf)unfccc.intUsed on: How heat became visible
 
+- [Scenarios Towards Viksit Bharat and Net Zero: Sectoral Insights — Buildings](https://www.niti.gov.in/sites/default/files/2026-02/Scenarios-Towards-Viksit-Bharat-and-Net-Zero-Sectoral-Insights-Buildings.pdf)niti.gov.inUsed on: Heat in the news · The cooling trap
+
 - [Schneider et al., reflective pavement field study, Phoenix &nbsp;](https://www.nature.com/articles/s41467-023-36972-5)nature.comUsed on: Solutions library
 
 - [SEADRIF, 2025: lessons from Laos](https://seadrif.org/wp-content/uploads/2025/11/IDF_Case_Study_SEADRIF_Laos_2025.pdf)seadrif.orgUsed on: Paying for protection
-
-- [SEforALL programme account: Bangladesh and Indonesia &nbsp;](https://www.seforall.org/stories-of-success/the-power-of-passive-solutions-in-bangladesh-and-indonesia)seforall.orgUsed on: Solutions library
 
 - [SELCO climate-responsive Aradeshanahalli PHC &nbsp;](https://selcofoundation.org/empowering-primary-care-through-innovation-a-climate-responsive-phc-model-in-karnataka/)selcofoundation.orgUsed on: Solutions library
 
@@ -2464,8 +2438,6 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Seoul Metropolitan Government: climate shelters &nbsp;](https://english.seoul.go.kr/climate-shelters-to-keep-you-safe-during-freezes-and-heat-waves/)english.seoul.go.krUsed on: Solutions library
 
-- [Shan et al.: bamboo-steel composite walls &nbsp;](https://onlinelibrary.wiley.com/doi/10.1155/2020/8854156)onlinelibrary.wiley.comUsed on: Solutions library
-
 - [Siddharthanagar Municipality &nbsp;](https://siddharthanagarmun.gov.np/)siddharthanagarmun.gov.npUsed on: Nepal snapshot
 
 - [Singapore Department of Statistics, 2021: Resident Population by Planning Area/Subzone of Residence, Age Group and Sex (Census of Population 2020)](https://data.gov.sg/datasets/d_d95ae740c0f8961a0b10435836660ce0/view)data.gov.sgUsed on: Who could help a household through a hot season
@@ -2474,15 +2446,15 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Singapore NEA MELS/MEPS implementation page &nbsp;](https://www.nea.gov.sg/our-services/climate-change-energy-efficiency/energy-efficiency/household-sector/about-mandatory-energy-labelling-and-minimum-energy-performance-standards)nea.gov.sgUsed on: Solutions library · The heat economy: what makes markets work
 
+- [Shaping a Cooler Bangkok: Tackling Urban Heat for a More Livable City](https://documents1.worldbank.org/curated/en/099032525024532810/pdf/P181082-9cc5dd2a-bc60-49ed-a145-c3a8621dc1f4.pdf)documents1.worldbank.orgUsed on: Heat in the news · The cooling trap
+
 - [Six Seasons, Four Summers: how to solve fashion’s high heat problem &nbsp;](https://www.ilr.cornell.edu/sites/default/files-d8/2026-09/gli-six-seasons-four-summers-report-sep-2026-final.pdf)ilr.cornell.eduUsed on: Bangladesh snapshot
 
 - [Skonieski et al., Jersey cows in silvopasture, 2021 &nbsp;](https://pubmed.ncbi.nlm.nih.gov/33742260/)pubmed.ncbi.nlm.nih.govUsed on: Solutions library
 
-- [SLSEA introducing standards &nbsp;](https://www.energy.gov.lk/en/energy-management/introducing-standards)energy.gov.lkUsed on: Sri Lanka snapshot
-
 - [Social Security Fund: अनौपचारिक क्षेत्र सामाजिक सुरक्षा योजना](https://www.ssf.gov.np/list/operating-schemes/informal-sector-scheme)ssf.gov.npUsed on: Who could help a household through a hot season
 
-- [Somasundaram et al., tropical low-e secondary-glazing test and model (article mirror) &nbsp;](https://psecommunity.org/wp-content/plugins/wpor/includes/file/2303/LAPSE-2023.22785-1v1.pdf)psecommunity.orgUsed on: Solutions library
+- [Social Security Office, 2026: สิทธิกรณีสงเคราะห์บุตร](https://www.sso.go.th/wpr/main/service/%E0%B8%81%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%B8%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A1_detail_detail_1_125_694/234_234)sso.go.thUsed on: Who could help a household through a hot season
 
 - [The South First, 2026](https://thesouthfirst.com/health/how-chennai-is-racing-to-build-heatstroke-wards-as-temperature-soars/)thesouthfirst.comUsed on: Your city
 
@@ -2496,15 +2468,13 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [SP/PUB demand-response release &nbsp;](https://www.spgroup.com.sg/about-us/media-resources/news-and-media-releases/PUB-the-first-government-agency-to-participate-in-demand-response-programme--partners-SP-Group-to-bolster-grid-resilience)spgroup.com.sgUsed on: Solutions library
 
-- [Sri Lanka Disaster Management Act No.13 of 2005 &nbsp;](https://www.dmc.gov.lk/images/DM_Act_English.pdf)dmc.gov.lkUsed on: Sri Lanka snapshot
-
-- [Sri Lanka National Anticipatory Action Roadmap 2026–2030 launch &nbsp;](https://www.defence.lk/Article/view_article/29132)defence.lkUsed on: Sri Lanka snapshot
-
 - [Sri Lanka NDC 3.0, 2026–2035 &nbsp;](https://unfccc.int/sites/default/files/2025-09/Sri%20Lankas%20Nationally%20Determined%20Contributions%203.0%20%282026-2035%29%20submitted%2022.09.2025%20%281%29.pdf)unfccc.intUsed on: Sri Lanka snapshot
 
 - [The Star, 2026](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/01/chiang-mai-set-for-disaster-declaration-after-four-days-of-soaring-pm25-levels)thestar.com.myUsed on: Your city
 
 - [The Star, 2026: Chiangmai set for 40 deg C days](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/05/03/thailands-chiangmai-set-for-40-deg-c-days-while-heavy-rainfall-expected-in-phuket-krabi)thestar.com.myUsed on: Your city
+
+- [Starred Question No. 25: Pending Claims of PMFBY (July 2026)](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS25_tpFUNy.pdf?source=lsapps)sansad.inUsed on: Food, seeds and cold chains · Heat in the news
 
 - [Start Fund Bangladesh B060 anticipation of heatwave &nbsp;](https://startnetwork.org/impact/start-fund/alerts/b060-bangladesh-anticipation-heatwave)startnetwork.orgUsed on: Bangladesh snapshot
 
@@ -2512,15 +2482,13 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Strengthening heat governance in Khulna &nbsp;](https://practicalaction.org/knowledge-centre/resources/strengthening-heat-governance-in-khulna-bangladesh/)practicalaction.orgUsed on: Bangladesh snapshot
 
-- [Studio Naqshbandi: Sri Aurobindo Integral Life Centre, Surat &nbsp;](https://www.mona-naqshbandi.auroville.org/projects/sri-aurobindo-integral-life-centre-(sailc))mona-naqshbandi.auroville.orgUsed on: Solutions library
-
 - [Sultana et al., mulch and soil temperature, Assam, 2026 &nbsp;](https://journal.agrimetassociation.org/index.php/jam/article/view/3061)journal.agrimetassociation.orgUsed on: Solutions library
 
 - [Summary for Policy Makers of the new Special Report on Extremes (SREX) approved by IPCC](https://www.preventionweb.net/news/summary-policy-makers-new-special-report-extremes-srex-approved-ipcc)preventionweb.netUsed on: How heat became visible
 
 - [Summary on the IPCC Special Report on the Ocean and Cryosphere in a Changing Climate (SROCC)](https://cambodia-kh.afd.fr/en/ressources/summary-ipcc-special-report-ocean-and-cryosphere-changing-climate-srocc)cambodia-kh.afd.frUsed on: How heat became visible
 
-- [Suryandono et al., aluminium mini-louvers experiment &nbsp;](https://jurnal.ubl.ac.id/index.php/ja/article/view/3389)jurnal.ubl.ac.idUsed on: Solutions library
+- [Sustainability-linked finance: a lever for firm-level resilience innovation (Working Paper 429)](https://www.lse.ac.uk/granthaminstitute/wp-content/uploads/2025/09/working-paper-429-Resendiz-et-al.pdf)lse.ac.ukUsed on: Heat in the news
 
 - [Sustainable Energy for All and the Kigali Cooling Efficiency Program, via PreventionWeb, 2021](https://www.preventionweb.net/news/cool-roofs-help-reduce-heatwave-impacts-bangladesh-and-indonesia)preventionweb.netUsed on: Find practical actions
 
@@ -2528,25 +2496,29 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Tata Power/MCGM pumping demand flexibility pilot &nbsp;](https://www.tatapower.com/news-and-media/media-releases/tata-power-joins-hands-with-mcgm-for-a-unique-demand-flexibility-program-powered-by-solar-energy)tatapower.comUsed on: Solutions library
 
-- [Teixeira et al., solar films in three Lisbon offices (author article mirror) &nbsp;](https://psecommunity.org/wp-content/plugins/wpor/includes/file/2304/LAPSE-2023.30051-1v1.pdf)psecommunity.orgUsed on: Solutions library
-
 - [Telangana Today: Telangana rolls out heatwave action plan](https://telanganatoday.com/telangana-rolls-out-heatwave-action-plan-schools-to-implement-water-bells-cooling-centres-set-up)telanganatoday.comUsed on: Your city
+
+- [Temporal variation in the association between heatwave and mortality from mental disorders: population-based evidence from a megacity of China](https://pmc.ncbi.nlm.nih.gov/articles/PMC12319355/)pmc.ncbi.nlm.nih.govUsed on: Heat in the news
 
 - [Tetzlaff et al.: personal cooling-garment systematic review &nbsp;](https://onlinelibrary.wiley.com/doi/full/10.1002/ajim.23672)onlinelibrary.wiley.comUsed on: Solutions library
 
 - [Tewari et al., evaporatively cooled Jaipur offices &nbsp;](https://www.academia.edu/117778626/Advancing_building_bioclimatic_design_charts_for_the_use_of_evaporative_cooling_in_the_composite_climate_of_India)academia.eduUsed on: Solutions library
 
+- [Thailand amends requirements on heat, noise and lighting](https://enviliance.com/regions/southeast-asia/th/report_5312)enviliance.comUsed on: Heat in the news
+
 - [Tokizawa et al.: liquid vest under protective clothing &nbsp;](https://www.jstage.jst.go.jp/article/indhealth/58/1/58_2018-0182/_article)jstage.jst.go.jpUsed on: Solutions library
 
 - [Tokizawa: wetted inner clothing with ventilation garment &nbsp;](https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2023.1122504/full)frontiersin.orgUsed on: Solutions library
+
+- [Too Hot to Handle? Legal Realities of Workplace Heat Stress](https://www.rajahtannasia.com/viewpoints/too-hot-to-handle-legal-realities-of-workplace-heat-stress/)rajahtannasia.comUsed on: Heat in the news
+
+- [Too Hot to Ignore: Extreme Heat in Garment Supply Chains](https://bhr.stern.nyu.edu/publication/too-hot-to-ignore-extreme-heat-in-garment-supply-chains/)bhr.stern.nyu.eduUsed on: Heat in the news
 
 - [The Tribune, 8 June 2003](https://www.tribuneindia.com/2003/20030608/main6.htm)tribuneindia.comUsed on: Heatwaves that shaped Asia
 
 - [The Tribune (PTI), 2024: 110 deaths, 40,000 suspected heatstroke cases](https://www.tribuneindia.com/news/india/india-reports-110-deaths-40-000-heatstroke-cases-this-summer-632500/amp)tribuneindia.comUsed on: Heatwaves that shaped Asia
 
 - [Triwanto et al., coffee agroforestry microclimate, Pujon 2024 &nbsp;](https://irjems.org/irjems-v3i2p109.html)irjems.orgUsed on: Solutions library
-
-- [Tuck et al.: Affordable retrofitting of Malaysian terrace house, Tokyo City University &nbsp;](https://research.tcu.ac.jp/en/publications/affordable-retrofitting-methods-to-achieve-thermal-comfort-for-a-/)research.tcu.ac.jpUsed on: Solutions library
 
 - [Tuoi Tre News, 2020](https://tuoitrenews.vn/news/society/20200229/water-scarcity-hits-vietnams-mekong-delta-due-to-serious-salt-intrusion/53219.html)tuoitrenews.vnUsed on: A week in the heat
 
@@ -2558,11 +2530,13 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [UK Met Office &nbsp;](https://www.metoffice.gov.uk/)metoffice.gov.ukUsed on: Nepal snapshot
 
+- [UK Special Representative for Climate Security: Terms of Reference](https://www.gov.uk/government/publications/uk-special-representative-for-climate-security-terms-of-reference/uk-special-representative-for-climate-security-terms-of-reference)gov.ukUsed on: Heat in the news
+
+- [The UN calls for urgent action on extreme heat &nbsp;](https://wmo.int/media/news/un-secretary-general-issues-call-action-extreme-heat-0)wmo.intUsed on: Home page
+
 - [UNDP Bangladesh, National Cooling Plan publication &nbsp;](https://www.undp.org/bangladesh/publications/bangladesh-national-cooling-plan-implementation-montreal-protocol)undp.orgUsed on: Solutions library
 
 - [UNDP/MINAE refrigerant destruction system, Costa Rica &nbsp;](https://www.undp.org/es/costa-rica/comunicados-de-prensa/pais-es-tercero-en-latinoamerica-en-contar-con-sistema-de-destruccion-de-gases-refrigerantes)undp.orgUsed on: Solutions library
-
-- [UNDP summary of National Cooling Action Plans &nbsp;](https://www.undp.org/publications/summary-national-cooling-action-plans-ncaps)undp.orgUsed on: Sri Lanka snapshot
 
 - [UNDP Zimbabwe last-mile solar health infrastructure &nbsp;](https://www.undp.org/zimbabwe/blog/last-mile-good-business-smart-infrastructure-every-place-zimbabwe)undp.orgUsed on: Solutions library
 
@@ -2588,6 +2562,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [UN Global Marketplace notice, 2024](https://www.ungm.org/Public/Notice/246332)ungm.orgUsed on: A week in the heat
 
+- [UNICEF, 2024](https://www.unicef.org/press-releases/almost-half-billion-children-live-areas-experiencing-least-twice-many-extremely-hot)unicef.orgUsed on: Home page
+
 - [UNICEF Akha boat clinic solar direct-drive refrigeration &nbsp;](https://www.unicef.org/india/stories/akha-boat-hope)unicef.orgUsed on: Solutions library
 
 - [UNICEF Ceegbah clinic solar direct-drive refrigerator &nbsp;](https://www.unicef.org/liberia/stories/unicefs-solar-direct-drive-vaccine-refrigerator-revolutionizes-immunization-liberia)unicef.orgUsed on: Solutions library
@@ -2607,8 +2583,6 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [United Nations Framework Convention on Climate Change](https://unfccc.int/resource/docs/convkp/conveng.pdf)unfccc.intUsed on: How heat became visible
 
 - [United Nations Secretary-General calls for global action on extreme heat](https://www.who.int/news/item/25-07-2024-united-nations-secretary-general-calls-for-global-action-on-extreme-heat)who.intUsed on: How heat became visible
-
-- [Universitas Indonesia: coconut-oil PCM bamboo wall experiment &nbsp;](https://scholar.ui.ac.id/en/publications/thermal-performance-of-bio-based-phase-change-material-encapsulat/)scholar.ui.ac.idUsed on: Solutions library
 
 - [University of Colombo: urban heat island and green space in Colombo District](https://archive.cmb.ac.lk/handle/70130/8937)archive.cmb.ac.lkUsed on: Your city
 
@@ -2630,9 +2604,9 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [US ESTCP radiative-film demonstration project &nbsp;](https://serdp-estcp.mil/projects/details/4fe69e7b-7412-4579-b761-3c514f4a0e6f)serdp-estcp.milUsed on: Solutions library
 
-- [Vasquez et al.: four Santiago green screen facades &nbsp;](https://jfde.eu/index.php/jfde/article/view/205)jfde.euUsed on: Solutions library
+- [AR6 Synthesis Report: Climate Change 2023](https://www.ipcc.ch/report/ar6/syr/)ipcc.chUsed on: Actions
 
-- [Ventilated grass-tray test, Bangkok &nbsp;](https://www.iieta.org/journals/ijht/paper/10.18280/ijht.440112)iieta.orgUsed on: Solutions library
+- [Arab News, 2024: heatwave and election workers’ deaths](https://www.arabnews.com/node/2521366/amp)arabnews.comUsed on: The web
 
 - [Arashi - own website &nbsp;](https://www.arashi.co.id/)arashi.co.idUsed on: The heat economy: businesses
 
@@ -2660,7 +2634,11 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Arçelik Hitachi Home Appliances Sales (Thailand) Ltd. &nbsp;](https://www.hitachi-homeappliances.com/th-en/products/air-conditioners/)hitachi-homeappliances.comUsed on: Thailand snapshot
 
+- [Arizona State University, 2020](https://news.asu.edu/20200505-discoveries-street-smarts-required-heat-mitigation)news.asu.eduUsed on: Cooling options
+
 - [Aruwa Capital Management &nbsp;](https://aruwacapital.com/)aruwacapital.comUsed on: The heat economy: money and support
+
+- [ASEAN Centre for Energy, 2026: Transforming ASEAN's Room Air-Conditioner Market Through Green Public Procurement (Policy Brief No. 9)](https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Transforming%20ASEAN%E2%80%99s%20Room%20Air-Conditioner%20Market%20through%20Green%20Public%20Procurement_NWJsYdaMRRkCOfkeT7F6n00Nt07Gagztc4TQO4UK.pdf)storage.googleapis.comUsed on: Actions · Heat in the news · The cooling trap · The web
 
 - [ASEAN mARs Guide Version 1 &nbsp;](https://acmfcms.assistasia.org/uploads/FOR_UPLOADING_Phase_2_m_A_Rs_Guide_c2cb0ec348.pdf)acmfcms.assistasia.orgUsed on: The heat economy: what makes markets work
 
@@ -2668,11 +2646,21 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Asian Agri Fire Free Village 2024–2025 &nbsp;](https://www.asianagri.com/en/media-publications/press-release/asian-agri-holds-fire-readiness-drill-in-anticipation-of-dry-season-and-signs-mou-for-fire-free-village-programme-2024-2025/)asianagri.comUsed on: The heat economy: what could come up
 
+- [Asian Development Bank, ICP 2021 results for India](https://icp.adb.org/economies/results/2021ICP_Economy%20results_IND.pdf)icp.adb.orgUsed on: Cooling options
+
 - [Asian Development Bank &nbsp;](https://www.adb.org/)adb.orgUsed on: Thailand snapshot · The heat economy: money and support
+
+- [Asia News Network, 2026: Bangladesh’s mobile signals weaken as blackouts spread](https://asianews.network/?p=269961)asianews.networkUsed on: Glossary · The web
 
 - [Asian Infrastructure Investment Bank &nbsp;](https://www.aiib.org/en/what-we-do/Climate-Focused-Policy-Based-Financing/index.html)aiib.orgUsed on: The heat economy: money and support
 
+- [Asian Institute of Technology](https://ait.ac.th)ait.ac.thUsed on: Thailand snapshot · The heat network
+
 - [Asian Paints - original source &nbsp;](https://www.asianpaints.com/waterproofing-products/smartcare-damp-proof-ultra.html)asianpaints.comUsed on: The heat economy: businesses
+
+- [Asia-Pacific Network for Global Change Research (APN)](https://www.apn-gcr.org/wp-content/uploads/2025/11/CBA2021-07SY-Magotra-Final-Report-_APN.docx-1.pdf)apn-gcr.orgUsed on: Sri Lanka snapshot · The heat network
+
+- [Chen et al., four roof surfaces, Shenzhen &nbsp;](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2019JD031972)agupubs.onlinelibrary.wiley.comUsed on: Solutions library
 
 - [Atal Bhujal Yojana: India’s scheme for community-led groundwater management](https://www.ceew.in/publications/atal-bhujal-yojana-scheme-for-sustainable-participatory-groundwater-resources-management)ceew.inUsed on: Actions
 
@@ -2683,6 +2671,10 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [Aung et al., 2026: heat-related health impacts in ASEAN countries, a scoping review](https://researchprofiles.canberra.edu.au/en/publications/heat-related-health-impacts-in-asean-countries-a-scoping-review/)researchprofiles.canberra.edu.auUsed on: The web
 
 - [Aurassure - own website &nbsp;](https://aurassure.com/weather-and-climate-intelligence/)aurassure.comUsed on: The heat economy: businesses
+
+- [Australian Government Your Home: Thermal mass &nbsp;](https://www.yourhome.gov.au/passive-design/thermal-mass)yourhome.gov.auUsed on: Solutions library
+
+- [Australian Government Your Home: Ventilation and airtightness &nbsp;](https://www.yourhome.gov.au/passive-design/ventilation-airtightness)yourhome.gov.auUsed on: Solutions library
 
 - [Autopsy findings in heat-related deaths: guidance for recording heat as a cause](https://heathealth.info/resources/autopsy-findings-in-heat-related-deaths/)heathealth.infoUsed on: Actions
 
@@ -2772,83 +2764,23 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [CAAP heat preparations and Tuguegarao exposure &nbsp;](https://www.caap.gov.ph/%F0%9D%90%82%F0%9D%90%80%F0%9D%90%80%F0%9D%90%8F-%F0%9D%90%94%F0%9D%90%AB%F0%9D%90%A0%F0%9D%90%9E%F0%9D%90%AC-%F0%9D%90%93%F0%9D%90%AB%F0%9D%90%9A%F0%9D%90%AF%F0%9D%90%9E%F0%9D%90%A5%F0%9D%90%9E/)caap.gov.phUsed on: Philippines snapshot
 
+- [Cabinet decision on El Niño coordination committees &nbsp;](https://www.cabinetoffice.gov.lk/cab/index.php?Itemid=49&amp;dID=14029&amp;id=16&amp;lang=en&amp;option=com_content&amp;view=article)cabinetoffice.gov.lkUsed on: Sri Lanka snapshot
+
 - [Cambodia National Cooling Action Plan &nbsp;](https://faolex.fao.org/docs/pdf/cam219294.pdf)faolex.fao.orgUsed on: The heat economy: what makes markets work
 
-- [Carrier &nbsp;](https://www.carrier.com/)carrier.comUsed on: The heat economy: money and support
-
-- [Catalyst Fund &nbsp;](https://www.thecatalystfund.com/)thecatalystfund.comUsed on: The heat economy: money and support
-
-- [CEI Africa &nbsp;](https://cei-africa.com/)cei-africa.comUsed on: The heat economy: money and support
-
-- [CERF &nbsp;](https://www.unicef.org/nepal/central-emergency-response-fund-anticipatory-action)unicef.orgUsed on: The heat economy: money and support
-
 - [CGIAR/IWMI solar irrigation and groundwater &nbsp;](https://www.cgiar.org/news-events/news/beyond-irrigation-scaling-grid-connected-solar-power-sustainable-groundwater-use)cgiar.orgUsed on: The heat economy: what could come up
-
-- [Check institutional eligibility: Adaptation Fund locally led adaptation (single-country grants)](https://www.adaptation-fund.org/apply-funding/locally-led-adaptation/lla-single-country-grants/)adaptation-fund.orgUsed on: The heat economy: money and support
-
-- [Check institutional eligibility: ADB technical assistance: Investing in Resilience to Extreme Heat (59391-001)](https://www.adb.org/projects/59391-001/main)adb.orgUsed on: The heat economy: money and support
-
-- [Check institutional eligibility: APN Collaborative Regional Research (CRRP) and Scientific Capacity Development (CAPaBLE)](https://www.apn-gcr.org/opportunities/calls-for-proposals/)apn-gcr.orgUsed on: The heat economy: money and support
-
-- [Check institutional eligibility: Beat the Heat in Cities](https://coolcoalition.org/pilot-projects/beat-the-heat-in-cities)coolcoalition.orgUsed on: The heat economy: money and support
-
-- [Check institutional eligibility: Climate Adaptation and Resilience (CLARE)](https://idrc-crdi.ca/en/initiative/climate-adaptation-and-resilience-clare)idrc-crdi.caUsed on: The heat economy: money and support
-
-- [Check institutional eligibility: Community Resilience Partnership Program Trust Fund](https://www.adb.org/what-we-do/funds/community-resilience-partnership-program-trust-fund)adb.orgUsed on: The heat economy: money and support
-
-- [Check institutional eligibility: GCF funding through accredited entities](https://www.greenclimate.fund/partners/accredited-entities)greenclimate.fundUsed on: The heat economy: money and support
-
-- [Check institutional eligibility: GCF Readiness and Preparatory Support](https://www.greenclimate.fund/readiness)greenclimate.fundUsed on: The heat economy: money and support
-
-- [Check institutional eligibility: Horizon Europe Cluster 1: Health (environment and health topics)](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-ENVHLTH-02)ec.europa.euUsed on: The heat economy: money and support
-
-- [Check institutional eligibility: IKI Medium Grants](https://www.international-climate-initiative.com/en/find-funding/medium-grants/)international-climate-initiative.comUsed on: The heat economy: money and support
-
-- [Check institutional eligibility: Wellcome Climate Impacts Awards](https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2)wellcome.orgUsed on: The heat economy: money and support
 
 - [CLASP Bangladesh retailer field study 2019 &nbsp;](https://www.clasp.ngo/research/all/the-appliance-market-in-bangladesh/)clasp.ngoUsed on: The heat economy: what makes markets work
 
 - [CLASP Global LEAP RBF monitoring and verification &nbsp;](https://www.clasp.ngo/rfps/global-leaprbf-appliance-monitoring-verification/)clasp.ngoUsed on: The heat economy: what makes markets work
 
-- [Clearvision Ventures &nbsp;](https://www.clearvisionventures.com/)clearvisionventures.comUsed on: The heat economy: money and support
-
-- [Climate Investment &nbsp;](https://www.climateinvestment.com/)climateinvestment.comUsed on: The heat economy: money and support
-
-- [Climate Pitch &nbsp;](https://climatepitch.org/)climatepitch.orgUsed on: The heat economy: money and support
-
-- [Climate Venture Lab / Climate Lab &nbsp;](https://www.prosperglobalventures.com/climate-lab)prosperglobalventures.comUsed on: The heat economy: money and support
-
 - [CODI Baan Mankong &nbsp;](https://en.codi.or.th/baan-mankong-city-wide-upgrading/)en.codi.or.thUsed on: The heat economy: what could come up · The heat economy: what makes markets work
-
-- [CommerzVentures &nbsp;](https://commerzventures.com/)commerzventures.comUsed on: The heat economy: money and support
-
-- [Coolar - own website &nbsp;](https://coolar.co/)coolar.coUsed on: The heat economy: businesses
-
-- [Coolfinity about - original source &nbsp;](https://coolfinity.com/about-us/)coolfinity.comUsed on: The heat economy: businesses
-
-- [Cooling Cambodia’s Pepper - People in Need (PIN) UK &nbsp;](https://challenges.adb.org/en/challenges/genderandheat/pages/challenge-results?lang=en)challenges.adb.orgUsed on: The heat economy: money and support
-
-- [Descartes Underwriting - own website &nbsp;](https://descartesunderwriting.com/)descartesunderwriting.comUsed on: The heat economy: businesses
 
 - [Devidayal Solar PAYG finance &nbsp;](https://ddsolar.in/paygo-finance/)ddsolar.inUsed on: The heat economy: what makes markets work
 
 - [DFC Ecozen public information summary &nbsp;](https://www.dfc.gov/sites/default/files/media/documents/9000116166.pdf)dfc.govUsed on: The heat economy: what makes markets work
 
-- [Drop Access / VacciBox &nbsp;](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/digital-grantees-portfolio/drop-access-limited/)gsma.comUsed on: The heat economy: money and support
-
-- [Dulas - original source &nbsp;](https://dulas.org.uk/solar-refrigeration-for-hiv-aids-programmes-in-nigeriasolar/)dulas.org.ukUsed on: The heat economy: businesses
-
-- [The Earthshot Prize &nbsp;](https://earthshotprize.org/)earthshotprize.orgUsed on: The heat economy: money and support
-
-- [The Earthshot Prize &nbsp;](https://earthshotprize.org/news/five-winners-of-the-2024-earthshot-prize-are-unveiled-in-cape-town/)earthshotprize.orgUsed on: The heat economy: money and support
-
 - [EESL building energy ESCO partnerships 2021 &nbsp;](https://eeslindia.org/wp-content/uploads/2021/02/Press%20Release%20-%20EESL%20is%20looking%20to%20partner%20with%20private%20sector%20ESCOs%20to%20scale%20up%20its%20BEEP%5B42%5D.pdf)eeslindia.orgUsed on: The heat economy: what could come up · The heat economy: what makes markets work
-
-- [Efficiency for Access Research and Development Fund &nbsp;](https://efficiencyforaccess.org/rd-fund/about-the-rd-fund/)efficiencyforaccess.orgUsed on: The heat economy: money and support
-
-- [Endo Enterprises &nbsp;](https://temasekfoundation.org.sg/news/media-releases/metha8-and-yama-win-s-1m-each-to-scale-methanol-to-power-and-carbon-capture-technologies-at-asia-s-largest-crowdsourcing-platform-for-climate-solutions)temasekfoundation.org.sgUsed on: The heat economy: money and support
-
-- [EnVentil &nbsp;](https://www.linkedin.com/posts/enventil_keep-cool-innovation-challenge-heat-action-activity-7470786577711976448-80el)linkedin.comUsed on: The heat economy: money and support
 
 - [FAO soil organic cover guidance &nbsp;](https://www.fao.org/conservation-agriculture/in-practice/soil-organic-cover/en/)fao.orgUsed on: The heat economy: what could come up
 
@@ -2876,6 +2808,20 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Shell Foundation cooling dividend &nbsp;](https://shellfoundation.org/insight-report/the-cooling-dividend/)shellfoundation.orgUsed on: The heat economy: what could come up
 
+- [Source &nbsp;](https://www.fmo.nl/project-detail/61962)fmo.nlUsed on: The heat economy: money and support
+
+- [Source &nbsp;](https://www.ecozensolutions.com/news/climate-smart-deep-tech-company-ecozen-raises-25-million.html)ecozensolutions.comUsed on: The heat economy: money and support
+
+- [Source &nbsp;](https://impactfund.dk/wp-content/uploads/2024/05/final-interactive-ar-2023.pdf)impactfund.dkUsed on: The heat economy: money and support
+
+- [Source &nbsp;](https://www.thegef.org/projects-operations/projects/10370)thegef.orgUsed on: The heat economy: money and support
+
+- [Source &nbsp;](https://bluefrontierac.com/breakthrough-energy-ventures-leads-20m-series-a-for-blue-frontiers-game-changing-sustainable-energy-storing-air-conditioning/)bluefrontierac.comUsed on: The heat economy: money and support
+
+- [Source &nbsp;](https://aruwacapital.com/wp-content/uploads/2022/03/Koolboks-Press-Release_vF.pdf)aruwacapital.comUsed on: The heat economy: money and support
+
+- [Source &nbsp;](https://melaventures.in/press-release/leading-cold-chain-solution-provider-tessol-raises-inr-7-5-cr-from-mela-ventures/)melaventures.inUsed on: The heat economy: money and support
+
 - [Source &nbsp;](https://www.jupiterintel.com/blog/jupiter-announces-54-million-in-new-funding)jupiterintel.comUsed on: The heat economy: money and support
 
 - [Source &nbsp;](https://www.prnewswire.com/in/news-releases/adb-ventures-announces-its-first-two-investments-882262035.html)prnewswire.comUsed on: The heat economy: money and support
@@ -2902,21 +2848,59 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [UNICEF offline learning &nbsp;](https://www.unicef.org/learningpassport/offline-learning)unicef.orgUsed on: The heat economy: what could come up
 
+- [Carrier &nbsp;](https://www.carrier.com/)carrier.comUsed on: The heat economy: money and support
+
 - [Carrier - original source &nbsp;](https://www.carrier.com/commercial/en/in/)carrier.comUsed on: The heat economy: businesses
 
 - [Carrier Philippines - own website &nbsp;](https://www.carrier.com.ph/)carrier.com.phUsed on: The heat economy: businesses
 
+- [Catalyst Fund &nbsp;](https://www.thecatalystfund.com/)thecatalystfund.comUsed on: The heat economy: money and support
+
 - [CCC People’s Survival Fund &nbsp;](https://climate.gov.ph/peoples-survival-fund)climate.gov.phUsed on: Philippines snapshot
+
+- [CEI Africa &nbsp;](https://cei-africa.com/)cei-africa.comUsed on: The heat economy: money and support
+
+- [CERF &nbsp;](https://www.unicef.org/nepal/central-emergency-response-fund-anticipatory-action)unicef.orgUsed on: The heat economy: money and support
+
+- [Check institutional eligibility: Adaptation Fund locally led adaptation (single-country grants)](https://www.adaptation-fund.org/apply-funding/locally-led-adaptation/lla-single-country-grants/)adaptation-fund.orgUsed on: The heat economy: money and support
+
+- [Check institutional eligibility: ADB technical assistance: Investing in Resilience to Extreme Heat (59391-001)](https://www.adb.org/projects/59391-001/main)adb.orgUsed on: The heat economy: money and support
+
+- [Check institutional eligibility: APN Collaborative Regional Research (CRRP) and Scientific Capacity Development (CAPaBLE)](https://www.apn-gcr.org/opportunities/calls-for-proposals/)apn-gcr.orgUsed on: The heat economy: money and support
+
+- [Check institutional eligibility: Beat the Heat in Cities](https://coolcoalition.org/pilot-projects/beat-the-heat-in-cities)coolcoalition.orgUsed on: The heat economy: money and support
+
+- [Check institutional eligibility: Climate Adaptation and Resilience (CLARE)](https://idrc-crdi.ca/en/initiative/climate-adaptation-and-resilience-clare)idrc-crdi.caUsed on: The heat economy: money and support
+
+- [Check institutional eligibility: Community Resilience Partnership Program Trust Fund](https://www.adb.org/what-we-do/funds/community-resilience-partnership-program-trust-fund)adb.orgUsed on: The heat economy: money and support
+
+- [Check institutional eligibility: GCF funding through accredited entities](https://www.greenclimate.fund/partners/accredited-entities)greenclimate.fundUsed on: The heat economy: money and support
+
+- [Check institutional eligibility: GCF Readiness and Preparatory Support](https://www.greenclimate.fund/readiness)greenclimate.fundUsed on: The heat economy: money and support
+
+- [Check institutional eligibility: Horizon Europe Cluster 1: Health (environment and health topics)](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-ENVHLTH-02)ec.europa.euUsed on: The heat economy: money and support
+
+- [Check institutional eligibility: IKI Medium Grants](https://www.international-climate-initiative.com/en/find-funding/medium-grants/)international-climate-initiative.comUsed on: The heat economy: money and support
+
+- [Check institutional eligibility: Wellcome Climate Impacts Awards](https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2)wellcome.orgUsed on: The heat economy: money and support
 
 - [Chennai City Heat Action Plan 2025 &nbsp;](https://beta-tnsmart.rimes.int/assets/ActionPlan_District/HAP_dist_pdfs/Updated_HAP_Chennai.pdf)beta-tnsmart.rimes.intUsed on: India snapshot
 
 - [Chiang Mai public-health heat warning &nbsp;](https://radiochiangmai.prd.go.th/th/content/category/detail/id/57/iid/485432)radiochiangmai.prd.go.thUsed on: Thailand snapshot
 
+- [Clearvision Ventures &nbsp;](https://www.clearvisionventures.com/)clearvisionventures.comUsed on: The heat economy: money and support
+
 - [Climate Change Commission &nbsp;](https://climate.gov.ph/)climate.gov.phUsed on: Philippines snapshot
+
+- [Climate Investment &nbsp;](https://www.climateinvestment.com/)climateinvestment.comUsed on: The heat economy: money and support
+
+- [Climate Pitch &nbsp;](https://climatepitch.org/)climatepitch.orgUsed on: The heat economy: money and support
 
 - [Climate Resilient City Action Plan: Nagpur &nbsp;](https://www.mahascac.in/uploads/reports/ClimateResilientCityActionPlanNagpur.pdf)mahascac.inUsed on: India snapshot
 
 - [Climate Resilient Integrated Water Management Project &nbsp;](https://www.undp.org/srilanka/projects/integrated-water-management-project)undp.orgUsed on: Sri Lanka snapshot
+
+- [Climate Venture Lab / Climate Lab &nbsp;](https://www.prosperglobalventures.com/climate-lab)prosperglobalventures.comUsed on: The heat economy: money and support
 
 - [ClimateWorks Foundation &nbsp;](https://www.climateworks.org/)climateworks.orgUsed on: Indonesia snapshot
 
@@ -2932,11 +2916,19 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [ColdStar Logistics - own website &nbsp;](https://coldstarlogistics.com/industries/ambient-transport-and-logistics-service/)coldstarlogistics.comUsed on: The heat economy: businesses
 
+- [CommerzVentures &nbsp;](https://commerzventures.com/)commerzventures.comUsed on: The heat economy: money and support
+
 - [CoolAnt - original source &nbsp;](https://www.coolant.co/)coolant.coUsed on: The heat economy: businesses
+
+- [Coolar - own website &nbsp;](https://coolar.co/)coolar.coUsed on: The heat economy: businesses
 
 - [Coolcore - own website &nbsp;](https://coolcore.com/en-us/resources/heat-stress)coolcore.comUsed on: The heat economy: businesses
 
 - [CoolCrop - original source &nbsp;](https://coolcrop.in/)coolcrop.inUsed on: The heat economy: businesses · The heat economy: money and support
+
+- [Coolfinity about - original source &nbsp;](https://coolfinity.com/about-us/)coolfinity.comUsed on: The heat economy: businesses
+
+- [Cooling Cambodia’s Pepper - People in Need (PIN) UK &nbsp;](https://challenges.adb.org/en/challenges/genderandheat/pages/challenge-results?lang=en)challenges.adb.orgUsed on: The heat economy: money and support
 
 - [Cooling Innovation Fund successor account &nbsp;](https://mitigation-action.org/news/cooling-innovation-fund-delegation-shares-funds-progress-with-the-nama-facility-as-part-of-study-trip/)mitigation-action.orgUsed on: Thailand snapshot
 
@@ -2976,6 +2968,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Department of Labor and Employment &nbsp;](https://dole.gov.ph/)dole.gov.phUsed on: Philippines snapshot
 
+- [Department of Labour Industrial Safety Division &nbsp;](https://labourdept.gov.lk/)labourdept.gov.lkUsed on: Sri Lanka snapshot
+
 - [Department of Labour Protection and Welfare legal resource page &nbsp;](https://osh.labour.go.th/ร้อน-แสง-เสียง-2559/)osh.labour.go.thUsed on: Thailand snapshot
 
 - [Department of Labour Protection and Welfare &nbsp;](https://osh.labour.go.th/)osh.labour.go.thUsed on: Thailand snapshot
@@ -2983,6 +2977,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [Department of Public Works and Highways &nbsp;](https://www.dpwh.gov.ph/)dpwh.gov.phUsed on: Philippines snapshot
 
 - [DepEd Division circulation of memorandum 064 2026 &nbsp;](https://www.depedsanpablo.com/deped-memorandum-no-064-s-2026-anticipatory-action-preparedness-and-protective-measures-for-the-2026-2027-super-el-nino/)depedsanpablo.comUsed on: Philippines snapshot
+
+- [Descartes Underwriting - own website &nbsp;](https://descartesunderwriting.com/)descartesunderwriting.comUsed on: The heat economy: businesses
 
 - [Desiccant Rotors International - own website &nbsp;](https://www.drirotors.com/)drirotors.comUsed on: The heat economy: businesses
 
@@ -3010,9 +3006,19 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [DrFixit heat-reflective coatings - original source &nbsp;](https://www.drfixit.co.in/search/results?q=Roofseal)drfixit.co.inUsed on: The heat economy: businesses
 
+- [Drop Access / VacciBox &nbsp;](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/digital-grantees-portfolio/drop-access-limited/)gsma.comUsed on: The heat economy: money and support
+
 - [Dry Zone regional drought workshop field visit &nbsp;](https://www.undp.org/srilanka/press-releases/participants-south-asian-regional-workshop-drought-risk-and-mitigation-engage-exposure-visit-dry-zone-sri-lanka)undp.orgUsed on: Sri Lanka snapshot
 
+- [Dulas - original source &nbsp;](https://dulas.org.uk/solar-refrigeration-for-hiv-aids-programmes-in-nigeriasolar/)dulas.org.ukUsed on: The heat economy: businesses
+
 - [Dulux roof - original source &nbsp;](https://www.dulux.com.sg/en/products/dulux-weathershield-roof)dulux.com.sgUsed on: The heat economy: businesses
+
+- [The Earthshot Prize &nbsp;](https://earthshotprize.org/)earthshotprize.orgUsed on: The heat economy: money and support
+
+- [The Earthshot Prize &nbsp;](https://earthshotprize.org/news/five-winners-of-the-2024-earthshot-prize-are-unveiled-in-cape-town/)earthshotprize.orgUsed on: The heat economy: money and support
+
+- [Efficiency for Access Research and Development Fund &nbsp;](https://efficiencyforaccess.org/rd-fund/about-the-rd-fund/)efficiencyforaccess.orgUsed on: The heat economy: money and support
 
 - [EGAT current consumer and certified-product route &nbsp;](https://labelno5.egat.co.th/)labelno5.egat.co.thUsed on: Thailand snapshot
 
@@ -3020,7 +3026,13 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Electricity Generating Authority of Thailand &nbsp;](https://www.egat.co.th/)egat.co.thUsed on: Thailand snapshot
 
+- [Endo Enterprises &nbsp;](https://temasekfoundation.org.sg/news/media-releases/metha8-and-yama-win-s-1m-each-to-scale-methanol-to-power-and-carbon-capture-technologies-at-asia-s-largest-crowdsourcing-platform-for-climate-solutions)temasekfoundation.org.sgUsed on: The heat economy: money and support
+
+- [Energy Efficiency Building Code of Sri Lanka &nbsp;](https://www.energy.gov.lk/images/resources/downloads/energy-efficiency-building-code.pdf)energy.gov.lkUsed on: Sri Lanka snapshot
+
 - [ENGIE - original source &nbsp;](https://www.engie-sea.com/)engie-sea.comUsed on: The heat economy: businesses
+
+- [EnVentil &nbsp;](https://www.linkedin.com/posts/enventil_keep-cool-innovation-challenge-heat-action-activity-7470786577711976448-80el)linkedin.comUsed on: The heat economy: money and support
 
 - [Environmental and Occupational Health Practice, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC12188113/)pmc.ncbi.nlm.nih.govUsed on: The heat economy
 
@@ -3048,6 +3060,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Facility for Low Carbon Technology Deployment - Innovation Challenge &nbsp;](https://india.un.org/en/200833-interview-soumalya-mukherjee)india.un.orgUsed on: The heat economy: money and support
 
+- [Factories Ordinance - primary legal text mirrored by EFC &nbsp;](https://employers.lk/wp-content/uploads/2021/03/1_Factories-Ordinance-No.-45-of-1942.pdf)employers.lkUsed on: Sri Lanka snapshot
+
 - [Fair Labor Association &nbsp;](https://www.fairlabor.org/)fairlabor.orgUsed on: Indonesia snapshot
 
 - [Fanco - own website &nbsp;](https://fanco.com.sg/)fanco.com.sgUsed on: The heat economy: businesses
@@ -3055,8 +3069,6 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [FMO &nbsp;](https://www.fmo.nl/)fmo.nlUsed on: The heat economy: money and support
 
 - [FreshBox - own website &nbsp;](https://www.freshbox.co.ke/)freshbox.co.keUsed on: The heat economy: businesses
-
-- [Frontiers in Environmental Health, 2026](https://www.frontiersin.org/journals/environmental-health/articles/10.3389/fenvh.2026.1877880/full)frontiersin.orgUsed on: The heat economy
 
 - [Frontiers in Public Health, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328437/)pmc.ncbi.nlm.nih.govUsed on: The heat economy
 
@@ -3242,8 +3254,6 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Kuchofuku - own website &nbsp;](https://9229.co.jp/lp/evaporative-cooling/)9229.co.jpUsed on: The heat economy: businesses
 
-- [The Lancet Regional Health - Southeast Asia, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC12997332/)pmc.ncbi.nlm.nih.govUsed on: The heat economy
-
 - [LG - original source &nbsp;](https://www.lg.com/in/air-conditioners/)lg.comUsed on: The heat economy: businesses
 
 - [The Liveability Challenge - Cool Earth and cooling participants &nbsp;](https://www.theliveabilitychallenge.org/)theliveabilitychallenge.orgUsed on: The heat economy: money and support
@@ -3347,6 +3357,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [Nagakawa - own website &nbsp;](https://nagakawa.com.vn/dieu-hoa-thuong-mai)nagakawa.com.vnUsed on: The heat economy: businesses
 
 - [Nas Gas - own website &nbsp;](https://nasgas.com/)nasgas.comUsed on: The heat economy: businesses
+
+- [National Cooling Policy - ministry draft &nbsp;](https://env.gov.lk/web/images/news/NCP_final_draft.pdf)env.gov.lkUsed on: Sri Lanka snapshot
 
 - [National green-building assessment regulation &nbsp;](https://peraturan.bpk.go.id/Details/217002/permen-pupr-no-21-tahun-2021)peraturan.bpk.go.idUsed on: Indonesia snapshot
 
@@ -3526,6 +3538,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [SkyCool Systems - original source &nbsp;](https://www.skycoolsystems.com/)skycoolsystems.comUsed on: The heat economy: businesses · The heat economy: money and support
 
+- [SLSEA introducing standards &nbsp;](https://www.energy.gov.lk/en/energy-management/introducing-standards)energy.gov.lkUsed on: Sri Lanka snapshot
+
 - [SLYCAN heat stress/gender-sensitive planning - Colombo fieldwork &nbsp;](https://www.slycantrust.org/post/heat-stress-management-and-gender-sensitive-heat-adaptation-plans-in-sri-lanka-data-collection-in-colombo)slycantrust.orgUsed on: Sri Lanka snapshot
 
 - [Smart Joules company publication: KIMS Thane cooling, 2026 - original source &nbsp;](https://www.linkedin.com/posts/smartjoules_bw-healthcare-awards-x-kims-hospital-thane-activity-7464988451843751936-Tk6E)linkedin.comUsed on: The heat economy: businesses
@@ -3576,21 +3590,11 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Source &nbsp;](https://www.eda.admin.ch/deza/en/home/projekte/projekte.html/content/dezaprojects/SDC/en/2023/7F11234/phase1)eda.admin.chUsed on: The heat economy: money and support
 
-- [Source &nbsp;](https://www.fmo.nl/project-detail/61962)fmo.nlUsed on: The heat economy: money and support
-
-- [Source &nbsp;](https://www.ecozensolutions.com/news/climate-smart-deep-tech-company-ecozen-raises-25-million.html)ecozensolutions.comUsed on: The heat economy: money and support
-
-- [Source &nbsp;](https://impactfund.dk/wp-content/uploads/2024/05/final-interactive-ar-2023.pdf)impactfund.dkUsed on: The heat economy: money and support
-
-- [Source &nbsp;](https://www.thegef.org/projects-operations/projects/10370)thegef.orgUsed on: The heat economy: money and support
-
-- [Source &nbsp;](https://bluefrontierac.com/breakthrough-energy-ventures-leads-20m-series-a-for-blue-frontiers-game-changing-sustainable-energy-storing-air-conditioning/)bluefrontierac.comUsed on: The heat economy: money and support
-
-- [Source &nbsp;](https://aruwacapital.com/wp-content/uploads/2022/03/Koolboks-Press-Release_vF.pdf)aruwacapital.comUsed on: The heat economy: money and support
-
-- [Source &nbsp;](https://melaventures.in/press-release/leading-cold-chain-solution-provider-tessol-raises-inr-7-5-cr-from-mela-ventures/)melaventures.inUsed on: The heat economy: money and support
-
 - [SPACECOOL - original source &nbsp;](https://spacecool.jp/en/)spacecool.jpUsed on: The heat economy: businesses · The heat economy: money and support
+
+- [Sri Lanka Disaster Management Act No.13 of 2005 &nbsp;](https://www.dmc.gov.lk/images/DM_Act_English.pdf)dmc.gov.lkUsed on: Sri Lanka snapshot
+
+- [Sri Lanka National Anticipatory Action Roadmap 2026–2030 launch &nbsp;](https://www.defence.lk/Article/view_article/29132)defence.lkUsed on: Sri Lanka snapshot
 
 - [SSM - Population Health, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7212179/)pmc.ncbi.nlm.nih.govUsed on: The heat economy
 
@@ -3679,6 +3683,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [UNDP Digital Cooling Project &nbsp;](https://www.undp.org/srilanka/projects/digital-monitoring-management-enhance-energy-efficiency)undp.orgUsed on: Sri Lanka snapshot
 
 - [UNDP NAP submission and planning systems account &nbsp;](https://www.undp.org/indonesia/blog/national-adaptation-plan-nap-2025-2030-pathway-toward-2035-integrated-and-inclusive-approach-accelerate-resilience-against-climate)undp.orgUsed on: Indonesia snapshot
+
+- [UNDP summary of National Cooling Action Plans &nbsp;](https://www.undp.org/publications/summary-national-cooling-action-plans-ncaps)undp.orgUsed on: Sri Lanka snapshot
 
 - [UNDP Thailand &nbsp;](https://www.undp.org/thailand)undp.orgUsed on: Thailand snapshot
 
@@ -3770,7 +3776,11 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [CGIAR Initiative on Market Intelligence, 2025: Seeds of Change: Farmer Responses to Varietal Replacement and Crop Diversification in Odisha, India](https://www.cgiar.org/news-events/news/seeds-of-change-farmer-responses-to-varietal-replacement-and-crop-diversification-in-odisha-india)cgiar.orgUsed on: Actions · Food, seeds and cold chains · Heat in the news
 
+- [Chandra et al., roof insulation experiment, Sri Lanka &nbsp;](https://link.springer.com/article/10.1007/s40095-019-0308-x)link.springer.comUsed on: Solutions library
+
 - [Chaseling et al., 2025: older adults' responses to fan use in heat extremes (PMC12308431)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12308431/)pmc.ncbi.nlm.nih.govUsed on: Actions
+
+- [Chaudhary and Sharmin: Jaipur Jaali simulations &nbsp;](https://orca.cardiff.ac.uk/id/eprint/186594/1/sustainability-18-03876.pdf)orca.cardiff.ac.ukUsed on: Solutions library
 
 - [Chea et al., BMC Public Health, 2025: heat stress among women garment workers in Cambodia, cool and hot months](https://link.springer.com/article/10.1186/s12889-025-22787-0)link.springer.comUsed on: The web · Who heat hits hardest
 
@@ -3793,6 +3803,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [Citizen Matters: water access a daily struggle for Bengaluru’s slum dwellers](https://citizenmatters.in/water-shortage-in-slums-low-income-households-80074)citizenmatters.inUsed on: The web
 
 - [CLASP, 2025: India Raises AC Efficiency Amid Growing Demand](https://www.clasp.ngo/about/insights/india-raises-ac-efficiency-amid-growing-demand/)clasp.ngoUsed on: Actions · Heat in the news · The cooling trap
+
+- [Clay pot coolers: Mali report 2016–2021 &nbsp;](https://d-lab.mit.edu/sites/default/files/inline-files/MIT%20D-Lab%20Clay%20Pot%20Cooler%20Report%202016-2021%2020230113.pdf)d-lab.mit.eduUsed on: Solutions library
 
 - [Clean Cooling Collaborative’s three goals, summarised by Philanthropy Asia Alliance](https://philanthropyasiaalliance.org/our-impact/climate---nature/calls-to-action/clean-cooling-collaborative)philanthropyasiaalliance.orgUsed on: Cooling options
 
@@ -3818,17 +3830,17 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Coffel, Thompson and Horton, Climatic Change, 2017, via NASA: rising temperatures and aircraft take-off](https://ntrs.nasa.gov/citations/20170007349)ntrs.nasa.govUsed on: The web
 
-- [Confronting the climate and health nexus: lessons from the Self-Employed Women’s Association (SEWA)](https://www.cgap.org/research/publication/confronting-climate-and-health-nexus-lessons-self-employed-womens-association)cgap.orgUsed on: Actions · Food, seeds and cold chains · Solutions library · The heat economy: what could come up · The heat economy: what makes markets work · The heat network
+- [Confronting the climate and health nexus: lessons from the Self-Employed Women’s Association (SEWA)](https://www.cgap.org/research/publication/confronting-climate-and-health-nexus-lessons-self-employed-womens-association)cgap.orgUsed on: Actions · Food, seeds and cold chains · Heat in the news · Solutions library · The heat economy: what could come up · The heat economy: what makes markets work · The heat network
 
 - [Context, 2024: India’s hospitals adapt to killer heat](https://www.context.news/climate-risks/ice-baths-and-ventilators-indias-hospitals-adapt-to-killer-heat)context.newsUsed on: A week in the heat · Find practical actions · Glossary · The web · Who heat hits hardest
 
-- [Convention concerning decent work in the platform economy (C193)](https://www.ilo.org/sites/default/files/2026-06/ILC114-Instrument%20C.193-EN.pdf)ilo.orgUsed on: Heat in the news
+- [CoolAnt: Binary facade prototype, New Delhi &nbsp;](https://www.coolant.co/gallery-facade-hs/binaryfacade)coolant.coUsed on: Solutions library
+
+- [CoolAnt: Lucknow IISF installation &nbsp;](https://www.coolant.co/gallery-facade-hs/lucknow-iisf)coolant.coUsed on: Solutions library
 
 - [Cooling Singapore, citing Chow and Roth, 2006](https://www.thegpsc.org/sites/gpsc/files/cooling_singapore_-_digital_urban_climate_twin.pdf)thegpsc.orgUsed on: Actions · Plan a response · The cooling trap · The web · Vicious cycles · Your city
 
 - [Cornell Global Labor Institute](https://www.ilr.cornell.edu/global-labor-institute/higher-ground-fashions-climate-breakdown)ilr.cornell.eduUsed on: The heat network · Who heat hits hardest
-
-- [Corporate sustainability due diligence](https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en)commission.europa.euUsed on: Heat in the news
 
 - [The Cost of Fire: An Economic Analysis of Indonesia’s 2015 Fire Crisis](https://documents1.worldbank.org/curated/en/776101467990969768/pdf/103668-BRI-Cost-of-Fires-Knowledge-Note-PUBLIC-ADD-NEW-SERIES-Indonesia-Sustainable-Landscapes-Knowledge-Note.pdf)documents1.worldbank.orgUsed on: Actions · Glossary · Vicious cycles · Your city
 
@@ -3836,9 +3848,7 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [DanChurchAid](https://www.danchurchaid.org)danchurchaid.orgUsed on: Nepal snapshot · The heat network
 
-- [data.go.th](https://data.go.th/th/dataset/sso-total-insured-persons)data.go.thUsed on: Who could help a household through a hot season
-
-- [data.go.th](https://data.go.th/th/dataset/sso-insured-section-40)data.go.thUsed on: Who could help a household through a hot season
+- [Das et al.: MgO–PVDF radiative paint &nbsp;](https://advanced.onlinelibrary.wiley.com/doi/10.1002/admt.202301174)advanced.onlinelibrary.wiley.comUsed on: Solutions library
 
 - [Dearman et al., UKHSA, 2025: public health effectiveness of cooling centres, a systematic review](https://researchportal.ukhsa.gov.uk/en/publications/public-health-effectiveness-of-cooling-centres-during-periods-of-/)researchportal.ukhsa.gov.ukUsed on: Actions
 
@@ -3846,11 +3856,7 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Delhi Electricity Regulatory Commission, 2025: Order in Petition No. 64/2024: Tata Power-DDL Replacement Scheme for Non-5 Star ACs and BLDC Fans](https://www.derc.gov.in/sites/default/files/Order%20in%20Petition%20No.%2064_2024%20-%2018.06.2025.pdf)derc.gov.inUsed on: Actions · Heat in the news · The cooling trap
 
-- [Department of Agricultural Extension, 2026: เกษตรฯ เผย 3 สิ่ง เกษตรกรควรทำ เพื่อรับการช่วยเหลือ เมื่อประสบภัยพิบัติด้านพืช](https://doaenews.doae.go.th/archives/31902)doaenews.doae.go.thUsed on: Who could help a household through a hot season
-
 - [Department of Hydrology and Meteorology, Nepal](https://dhm.gov.np/climate-services/heat-and-cold-wave-monitoring)dhm.gov.npUsed on: Nepal snapshot · The heat network
-
-- [Department of Older Persons: การรับเบี้ยผู้สูงอายุ](https://dop.go.th/th/faq/view=967)dop.go.thUsed on: Who could help a household through a hot season
 
 - [Deshpande et al., 2023: heat exposure among adult women in rural Tamil Nadu (PMC10785747)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10785747/)pmc.ncbi.nlm.nih.govUsed on: The heat economy · The web · Who heat hits hardest
 
@@ -3861,8 +3867,6 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [Dhaka hospital records, PLOS Global Public Health, 2024: heatwaves and diarrhoea admissions in children under 5](https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0003629)journals.plos.orgUsed on: The web · Who heat hits hardest
 
 - [Dhangadhi Sub-Metropolitan City](https://dhangadhimun.gov.np)dhangadhimun.gov.npUsed on: Nepal snapshot · The heat network
-
-- [Disclosure 2026](https://www.cdp.net/en/disclosure-2026)cdp.netUsed on: Heat in the news
 
 - [DOEN Foundation](https://efficiencyforaccess.org/updates/global-leap-awards-announces-winners-and-finalists-of-the-2022-off-grid-cold-chain-challenge/)efficiencyforaccess.orgUsed on: The heat economy: money and support · The heat network
 
@@ -3890,13 +3894,9 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Esperon-Rodriguez et al., Nature Climate Change, 2022: climate change increases global risk to urban forests](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf)vibrantcitieslab.comUsed on: Actions · Glossary · The web · Vicious cycles · Your city
 
-- [Estimates of Climatic Parameters and Bovine Milk Production Across Seasons in Haryana](https://www.luvas.edu.in/haryana-veterinarian/download/june-2025/4.pdf)luvas.edu.inUsed on: Food, seeds and cold chains · Heat in the news
-
 - [European Climate Adaptation Platform: evaluating the Dutch heatwave plan](https://climate-adapt.eea.europa.eu/en/metadata/case-studies/evaluating-the-effectiveness-of-the-dutch-national-heatwave-plan)climate-adapt.eea.europa.euUsed on: Plan a response
 
 - [Excess heat from air conditioners causes higher nighttime temperatures](https://news.asu.edu/content/excess-heat-air-conditioners-causes-higher-nighttime-temperatures)news.asu.eduUsed on: Actions · Your city
-
-- [Extended timelines for most climate reporting requirements to support companies](https://www.acra.gov.sg/news-events/news-announcements/887/)acra.gov.sgUsed on: Heat in the news
 
 - [Extreme heat forces school closures across Asia, affecting millions of students](https://www.nbcnews.com/news/world/schools-close-extreme-heat-philippines-bangladesh-asia-rcna149485)nbcnews.comUsed on: Actions · Find practical actions · Glossary · Heatwaves that shaped Asia · Plan a response · Your city
 
@@ -3905,8 +3905,6 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [FAO, 2024: heat stress widens the income gap between rural women and men](https://www.fao.org/newsroom/detail/fao-report--heatwaves-and-floods-affect-rural-women-and-men-differently--widen-income-gap)fao.orgUsed on: A day in a heatwave · The web · Who heat hits hardest
 
 - [FAO & World Meteorological Organization, 2026: Extreme Heat and Agriculture — FAO-WMO Joint Report](https://www.un.org/climatesecuritymechanism/sites/default/files/2026-05/FAO-WMO-Extreme-Heat-Report-2026_en.pdf)un.orgUsed on: Actions · Food, seeds and cold chains · Heat in the news · The web
-
-- [Formalising India's AC Technician Training and Certification for Climate-Resilient Servicing](https://www.ceew.in/sites/default/files/ceew-building-resilience-in-room-air-conditioning-sector.pdf)ceew.inUsed on: Heat in the news · The cooling trap
 
 - [Free et al., Science, 2019: warming has already cut fisheries productivity, by 15–35% in five regions including East Asian seas](https://www.climatechangepost.com/news/ocean-warming-already-decreased-global-marine-fisheries-production/)climatechangepost.comUsed on: The web
 
@@ -3928,8 +3926,6 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [GIZ / SNRD Asia, 2025: Affordable Access to Solar Powered Cold Storages](https://snrd-asia.org/wp-content/uploads/2025/07/Affordable-Access-to-Solar-Powered-Cold-Storages.pdf)snrd-asia.orgUsed on: Actions · Food, seeds and cold chains · Heat in the news
 
-- [Global Cooling Watch 2025: The Free Degrees — How Sustainable, Passive-First Cooling Can Save Lives, Money and Food](https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf)uncclearn.orgUsed on: Heat in the news · The cooling trap
-
 - [Global Environment Facility](https://www.thegef.org)thegef.orgUsed on: The heat economy: money and support · The heat network
 
 - [Global Heat Health Information Network: Heat Action Plan for Thane City 2024](https://heathealth.info/resources/heat-action-plan-for-thane-city-2024/)heathealth.infoUsed on: Plan a response
@@ -3939,10 +3935,6 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [Global Shield against Climate Risks in Pakistan: pre-arranged finance for climate shocks](https://www.undp.org/pakistan/projects/global-shield-against-climate-risks)undp.orgUsed on: Actions
 
 - [GMA News on PAGASA’s heat index levels](https://www.gmanetwork.com/regionaltv/news/113664/authorities-underscore-protection-as-heat-from-sun-gets-more-intense/story/)gmanetwork.comUsed on: Plan a response
-
-- [Government of Singapore, 2026: Managing Cost of Living in Singapore](https://www.gov.sg/features/cost-of-living/)gov.sgUsed on: Who could help a household through a hot season
-
-- [Government Public Relations Department, 2026: Launch of Nationwide Disaster Insurance Program Effective 1 October 2026](https://thailand.prd.go.th/en/content/category/detail/id/48/iid/547200)thailand.prd.go.thUsed on: Who could help a household through a hot season
 
 - [Gree Electric Appliances](https://global.gree.com)global.gree.comUsed on: The heat economy: businesses · The heat economy: money and support · The heat network
 
@@ -3956,6 +3948,10 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Guidelines for Cooling Centers: site selection in high-risk areas, retrofitting existing buildings, ventilation and cooling design, and operations and maintenance](https://heathealth.info/wp-content/uploads/NDMA-Cooling-centre-guidelines.pdf)heathealth.infoUsed on: Actions
 
+- [Guo et al.: Experimental investigation of convective heat transfer for night ventilation &nbsp;](https://vbn.aau.dk/en/publications/experimental-investigation-of-convective-heat-transfer-for-night--2/)vbn.aau.dkUsed on: Solutions library
+
+- [Hamdi et al.: Experimental study of earth-to-air heat exchanger in arid zone &nbsp;](https://www.iieta.org/download/file/fid/4326)iieta.orgUsed on: Solutions library
+
 - [Hammond et al., Nature Communications, 2022: a hotter-drought fingerprint for tree die-off](https://doi.org/10.1038/s41467-022-29289-2)doi.orgUsed on: The web
 
 - [Hansen et al., chapter 10 in Nature-Based Solutions for Cities, 2023: more than 500 of 870 new trees died in a Berlin park](https://doi.org/10.4337/9781800376762)doi.orgUsed on: Actions · Cooling options · Find practical actions · Glossary · The web · market explorer
@@ -3967,8 +3963,6 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [Hasanuddin University](https://www.unhas.ac.id)unhas.ac.idUsed on: Indonesia snapshot · The heat network
 
 - [HDB: cool paint pilot in Tampines, 2021](https://www.hdb.gov.sg/about-us/news-and-publications/press-releases/07082021-JOINT-HDB-TC-Cool-Paint-Pilot-Project)hdb.gov.sgUsed on: Cooling options
-
-- [HealthServe: Casework & Social Services](https://healthserve.org.sg/casework-social-services/)healthserve.org.sgUsed on: Who could help a household through a hot season
 
 - [HealthServe: Need help or advice EN](https://help.healthserve.org.sg/need-help-or-advice/)help.healthserve.org.sgUsed on: The heat network · Who could help a household through a hot season
 
@@ -3986,9 +3980,17 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Heatwaves and health: guidance on warning-system development](https://heathealth.info/resources/heatwaves-and-health-guidance-on-warning-system-development/)heathealth.infoUsed on: Actions
 
-- [The Hitavada, 11 May 2026](https://www.thehitavada.com//Encyc/2026/5/11/green-nets-at-city-squares-relief-measure-or-another-half-planned-half-planned-civic-experiment.html)thehitavada.comUsed on: Cooling options · Find practical actions
+- [Hecht et al.: existing Singapore vertical greenery field research &nbsp;](https://research-portal.uu.nl/en/publications/rocks-and-walls-biodiversity-and-temperature-regulation-of-natura/)research-portal.uu.nlUsed on: Solutions library
 
-- [HomeNet International, 2026: HomeNet Thailand Runs a Pilot Extreme Heat Insurance Project for Informal Economy Workers](https://www.homenetinternational.org/homenet-thailand-runs-a-pilot-extreme-heat-insurance-project-for-informal-economy-workers/)homenetinternational.orgUsed on: Who could help a household through a hot season
+- [Hedayat et al.: Wind flow patterns in ancient wind catchers, Mortaz house &nbsp;](https://www.magiran.com/paper/2134226/wind-flow-patterns-in-ancient-wind-catchers-of-yazd-based-on-a-long-term-measurement-case-study-mortaz-house?lang=en)magiran.comUsed on: Solutions library
+
+- [Hema et al. accepted manuscript &nbsp;](https://research.dial.uclouvain.be/bitstreams/831fbd10-e3bc-4823-bd97-361b400aacca/download)research.dial.uclouvain.beUsed on: Solutions library
+
+- [Hema et al.: compressed-earth wall experiment &nbsp;](https://research.dial.uclouvain.be/entities/publication/8792b0ab-c5ce-4be2-bd7e-33b3e6ed3b59)research.dial.uclouvain.beUsed on: Solutions library
+
+- [Historic England: Cooling a country house &nbsp;](https://historicengland.org.uk/images-books/publications/adapting-historic-buildings-energy-carbon-efficiency-advice-note-18/case-study-cooling-country-house/)historicengland.org.ukUsed on: Solutions library
+
+- [The Hitavada, 11 May 2026](https://www.thehitavada.com//Encyc/2026/5/11/green-nets-at-city-squares-relief-measure-or-another-half-planned-half-planned-civic-experiment.html)thehitavada.comUsed on: Cooling options · Find practical actions
 
 - [HomeNet Thailand](https://www.wiego.org/research-library-publications/climate-change-and-heat-stress-impacts-bangkok-thailand/)wiego.orgUsed on: Thailand snapshot · The heat network
 
@@ -4000,13 +4002,11 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [How Extreme Heat is Impacting India: district-level heat risk for all 734 districts, to target plans](https://www.ceew.in/sites/default/files/ceew-how-extreme-heat-is-impacting-india-final-web-file.pdf)ceew.inUsed on: Actions · Vicious cycles · Your city
 
-- [How Extreme Heat is Reshaping Women's Lives in Thailand](https://www.prudentialplc.com/en/sustainability-social-impact/prudence-foundation/news-and-publications/How-Extreme-Heat-is-Reshaping-Womens-Lives-in-Thailand/)prudentialplc.comUsed on: Who could help a household through a hot season
-
 - [How summer heat affects health, and how to keep cool, including cooling homes at night](https://www.who.int/europe/news/item/23-06-2025-how-summer-heat-impacts-health-and-how-to--keepcool)who.intUsed on: Actions
 
 - [HRD Asia: 78 worksites found non-compliant](https://www.hcamag.com/asia/specialisation/employment-law/more-than-75-worksites-found-non-compliant-with-singapores-enhanced-heat-stress-measures-report/499570)hcamag.comUsed on: A week in the heat · Actions · Plan a response
 
-- [hub.worldpop.org](https://hub.worldpop.org/geodata/summary?id=50547)hub.worldpop.orgUsed on: Who could help a household through a hot season
+- [IBPSA 2021 Jaali thermal/visual optimisation study &nbsp;](https://publications.ibpsa.org/conference/paper/?id=bs2021_30453)publications.ibpsa.orgUsed on: Solutions library
 
 - [ICAR-CRIDA, 2022: Heat Wave 2022: Causes, Impacts and Way Forward for Indian Agriculture (Technical Bulletin No. 01/2022)](https://www.icar-crida.res.in/assets/img/Technicalblletins/Heat%20wave%202022%20-%20Causes%20Impacts%20and%20way%20forward%20for%20Indian%20Agriculture.pdf)icar-crida.res.inUsed on: Actions · Food, seeds and cold chains · The web
 
@@ -4024,6 +4024,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [IIED, 2026: health and economic impacts of heat on informal workers in urban Bangladesh](https://www.iied.org/sites/default/files/pdfs/2026-08/22755iied.pdf)iied.orgUsed on: Bangladesh snapshot · The web
 
+- [IIT Bombay research account: wall-material CFD &nbsp;](https://iitb.ac.in/research-highlight/choosing-wall-materials-cooler-homes-using-computational-methods)iitb.ac.inUsed on: Solutions library
+
 - [ILO, 2026: impacts of heat stress on jobs and productivity in the Maldives](https://www.ilo.org/sites/default/files/2026-10/MALDIVES_Study_Oct27.pdf)ilo.orgUsed on: The web
 
 - [Inclusive finance and extreme heat: how small loans and parametric insurance can help people through deadly heatwaves](https://centerforfinancialinclusion.org/inclusive-finance-and-extreme-heat-how-small-loans-and-parametric-insurance-can-help-vulnerable-populations-manage-through-deadly-heat-waves)centerforfinancialinclusion.orgUsed on: Actions · The heat network
@@ -4040,7 +4042,7 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Indian Institute for Human Settlements (IIHS)](https://iihs.co.in/publication/evaluating-indoor-thermal-resilience-of-passive-and-low-power-cooling-shelters-for-outdoor-workers-in-india/)iihs.co.inUsed on: Solutions library · The heat network
 
-- [Indian Journal of Agricultural Economics 80(3), 2025: Understanding Distress Sales in Indian Wheat Markets: An Empirical Analysis of Sub-MSP Transactions and Rural Welfare Implications](https://www.isaeindia.com/view-pdf/469)isaeindia.comUsed on: Actions · Heat in the news · The web · Vicious cycles
+- [Indian Journal of Agricultural Economics 80(3), 2025: Understanding Distress Sales in Indian Wheat Markets: An Empirical Analysis of Sub-MSP Transactions and Rural Welfare Implications](https://www.isaeindia.com/view-pdf/469)isaeindia.comUsed on: Actions · The web · Vicious cycles
 
 - [India updates disaster list to include heatwaves and lightning after Finance Commission push](https://www.downtoearth.org.in/climate-change/india-updates-disaster-list-to-include-heatwaves-and-lightning-after-finance-commission-push)downtoearth.org.inUsed on: Actions · Why action stalls
 
@@ -4051,6 +4053,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [Institute for Energy Economics and Financial Analysis, 2025: Meeting India's Peak Power Demand with Clean Energy](https://ieefa.org/sites/default/files/2025-07/Meeting%20India%E2%80%99s%20Peak%20Power%20Demand%20with%20Clean%20Energy_0.pdf)ieefa.orgUsed on: Heat in the news · The cooling trap · The web
 
 - [Institutionalisation of Climate Actions (Learning Note 4): a climate checklist for every project before approval, which asks whether it will increase flood or heat risk](https://niua.in/publication-details/Institutionalisation_of_Climate_Actions)niua.inUsed on: Actions
+
+- [Insuring Against Extreme Heat: Navigating Risks in a Warming World](https://reports.weforum.org/docs/WEF_Insuring_Against_Extreme_Heat_Navigating_Risks_in_a_Warming_World_2025.pdf)reports.weforum.orgUsed on: Heat in the news
 
 - [International Energy Agency, 2018: The Future of Cooling](https://www.iea.org/reports/the-future-of-cooling)iea.orgUsed on: Actions · The heat network · The web · Vicious cycles
 
@@ -4064,7 +4068,7 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [International Rice Research Institute, 2026: IRRI Develops Promising Heat-Tolerant Rice Hybrids as El Niño Raises Production Risks](https://www.irri.org/news-and-events/news/irri-develops-promising-heat-tolerant-rice-hybrids-el-nino-raises-production)irri.orgUsed on: Actions · Food, seeds and cold chains
 
-- [Interviews with people with disabilities in three Bangladesh locations, International Journal of Disaster Risk Science, 2026](https://link.springer.com/article/10.1007/s13753-026-00778-y)link.springer.comUsed on: The web · Who heat hits hardest
+- [Interviews with people with disabilities in three Bangladesh locations, International Journal of Disaster Risk Science, 2026](https://link.springer.com/article/10.1007/s13753-026-00778-y)link.springer.comUsed on: Heat in the news · The web · Who heat hits hardest
 
 - [IPCC, AR6 Working Group II fact sheet: biodiversity, 2022](https://www.ipcc.ch/report/ar6/wg2/downloads/outreach/IPCC_AR6_WGII_FactSheet_Biodiversity.pdf)ipcc.chUsed on: The web
 
@@ -4080,6 +4084,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Jones et al., World Bank Policy Research Working Paper 10960, 2024](https://ideas.repec.org/p/wbk/wbrwps/10960.html)ideas.repec.orgUsed on: Cooling options
 
+- [Joshi et al., Indore overhang heat-balance analysis &nbsp;](https://nopr.niscpr.res.in/handle/123456789/60741)nopr.niscpr.res.inUsed on: Solutions library
+
 - [Journal of Veterinary and Animal Sciences, 2022: Effect of Seasonal Variation in Temperature Humidity Index on Milk Production and Its Composition in Murrah Buffaloes](https://jvas.in/article/effect-of-seasonal-variation-in-temperature-humidity-index-on-milk-production-and-its-composition-in-murrah-buffaloes/)jvas.inUsed on: Actions · Food, seeds and cold chains · The web
 
 - [Ken Research: Philippines cool roof market](https://www.kenresearch.com/philippines-cool-roof-market)kenresearch.comUsed on: Cooling options
@@ -4094,13 +4100,17 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Lancet Countdown 2024, summarised by Wellcome: heatwaves and droughts linked to 151 million more people facing food insecurity](https://wellcome.org/insights/articles/wellcome-responds-2024-report-lancet-countdown-health-and-climate-change)wellcome.orgUsed on: The web
 
+- [LBNL Cool Walls research programme &nbsp;](https://heatisland.lbl.gov/index.php/projects/cool-walls)heatisland.lbl.govUsed on: Solutions library
+
 - [Learning Interrupted: global snapshot of climate-related school disruptions](https://www.unicef.org/reports/learning-interrupted)unicef.orgUsed on: Actions
 
 - [Lee et al., 2020: heat stress among health workers in India and Singapore during COVID-19](https://heathealth.info/wp-content/uploads/Lee-et-al.-2020-Heat-Stress-and-Thermal-Perception-amongst-Healthcare-Workers-during-the-COVID-19-Pandemic-in-India-and-Singapore.pdf)heathealth.infoUsed on: The web
 
-- [The lived experiences of vulnerable populations in the context of extreme heat: five cities in Nepal and Bangladesh](https://www.climatecentre.org/publications/17312/the-lived-experiences-of-vulnerable-populations-in-the-context-of-extreme-heat-a-comprehensive-narrative-report-based-on-survey-data-from-five-cities-in-nepal-and-bangladesh/)climatecentre.orgUsed on: Actions · Your city
+- [Leng et al.: Field Investigation of Indoor Thermal Performance in Malaysia Air-Welled Terraced House &nbsp;](https://ijbes.utm.my/index.php/ijbes/article/view/388)ijbes.utm.myUsed on: Solutions library
 
-- [LÜKEX 26: Gemeinsam gegen die Folgen von Hitze und Dürre](https://www.bundeswehr.de/de/auftrag/uebungen/luekex-laender-ressortuebergreifende-krisenmanagementuebung/gegen-folgen-hitze-duerre-6169838)bundeswehr.deUsed on: Heat in the news
+- [A livable future: protecting jobs and growth from extreme heat in South Asia's cities](https://www.worldbank.org/en/region/sar/publication/a-livable-future-protecting-jobs-and-growth-from-extreme-heat-in-south-asia-s-cities)worldbank.orgUsed on: Heat in the news · The heat network
+
+- [The lived experiences of vulnerable populations in the context of extreme heat: five cities in Nepal and Bangladesh](https://www.climatecentre.org/publications/17312/the-lived-experiences-of-vulnerable-populations-in-the-context-of-extreme-heat-a-comprehensive-narrative-report-based-on-survey-data-from-five-cities-in-nepal-and-bangladesh/)climatecentre.orgUsed on: Actions · Your city
 
 - [Lobell, Sibley and Ortiz-Monasterio, Nature Climate Change, 2012 (wheat in India)](https://fsi.stanford.edu/node/26622)fsi.stanford.eduUsed on: Actions · The web
 
@@ -4114,17 +4124,11 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Malay Mail: Singapore’s heatwave response plan, 2025](https://www.malaymail.com/news/singapore/2025/03/20/singapore-rolls-out-cooling-measures-as-heatwave-response-plan-unveiled/170163)malaymail.comUsed on: Plan a response · Your city
 
-- [Malaysia's Gig Workers Act](https://www.isis.org.my/wp-content/uploads/2026/07/Gig-Workers-Bill-Malaysia_090726_online.pdf)isis.org.myUsed on: Heat in the news
-
-- [Mandatory Energy Improvement (MEI) Regime](https://www1.bca.gov.sg/sustainability/legislation-on-environmental-sustainability-for-buildings/existing-buildings/mandatory-energy-improvement-mei-regime/)www1.bca.gov.sgUsed on: Heat in the news · The cooling trap
-
 - [Master Direction: Relief measures by banks in areas affected by natural calamities](https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10478)rbi.org.inUsed on: Actions · The heat network
 
 - [Masuda et al., 2021: warming from tropical deforestation reduces worker productivity (PMC7952402)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7952402/)pmc.ncbi.nlm.nih.govUsed on: The web · Who heat hits hardest
 
 - [Meade et al., 2024: a critical review of electric fans as a personal cooling intervention (The Lancet Planetary Health)](https://europepmc.org/article/MED/38580427)europepmc.orgUsed on: Actions
-
-- [Measures to facilitate ease of doing business with respect to framework for assurance or assessment, ESG disclosures for value chain](https://www.sebi.gov.in/sebi_data/attachdocs/mar-2025/1743159419610.pdf)sebi.gov.inUsed on: Heat in the news
 
 - [Mekong River Commission, 2024: Fisheries Research and Development in the Mekong Region](https://www.mrcmekong.org/wp-content/uploads/2024/08/Fisheries-research-and-development-in-the-Mekong-region.pdf)mrcmekong.orgUsed on: Food, seeds and cold chains · The web
 
@@ -4134,31 +4138,21 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Microfinance debt in Cambodia](https://www.hrw.org/report/2025/09/24/debt-traps/predatory-microfinance-loans-and-exploitation-of-cambodias-indigenous)hrw.orgUsed on: Actions · Vicious cycles
 
+- [Microsphere-polymer radiative-cooling film experiment &nbsp;](https://link.springer.com/article/10.1186/s43074-025-00198-z)link.springer.comUsed on: Solutions library
+
 - [Migrant workers in Singapore, 2023 (PMC10329802)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10329802/)pmc.ncbi.nlm.nih.govUsed on: The web
 
 - [Ministry of Environment, Forest and Climate Change (MoEFCC), India, 2019: India Cooling Action Plan (ICAP)](https://ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf)ozonecell.nic.inUsed on: The cooling trap · The web
 
 - [Ministry of Environment, Indonesia](https://kemenlh.go.id)kemenlh.go.idUsed on: Indonesia snapshot · The heat network
 
-- [Ministry of Health, 2024: Managing medical bills](https://www.moh.gov.sg/managing-expenses/keeping-healthcare-affordable/managing-medical-bills/)moh.gov.sgUsed on: Who could help a household through a hot season
-
-- [Ministry of Health, 2025: Community Health Assist Scheme (CHAS)](https://www.moh.gov.sg/managing-expenses/schemes-and-subsidies/chas/)moh.gov.sgUsed on: Who could help a household through a hot season
-
-- [Ministry of Health, 2026: MediShield Life Benefits](https://www.moh.gov.sg/managing-expenses/schemes-and-subsidies/medishield-life/medishield-life-benefits/)moh.gov.sgUsed on: Who could help a household through a hot season
-
 - [Ministry of Health and Family Welfare, reply in India’s Rajya Sabha, 6 August 2024](https://rsdebate.nic.in/bitstream/123456789/750681/1/PQ_265_06082024_U1693_p358_p362.pdf)rsdebate.nic.inUsed on: Actions · Find practical actions · Glossary · The web · Vicious cycles · Your city
 
 - [Ministry of Health, Singapore: MediFund](https://www.moh.gov.sg/managing-expenses/schemes-and-subsidies/medifund/)moh.gov.sgUsed on: Actions · Who could help a household through a hot season
 
-- [Ministry of Labour, 2026: Over 500,000 Section 40 Insured Persons Rejoice Following Labour Minister’s Drive to Enhance Social Security Benefits Aligned with Current Economic Conditions: Outpatient Medical Compensation Increased from 50 to 200 Baht/Visit; Maximum Income Compensation for Disability Cases Raised from 1,000 to 3,000 Baht](https://www.mol.go.th/en/news/over-500000-section-40-insured-persons-rejoice-following-labour-ministers-drive-to-enhance-social-security-benefits-aligned-with-current-economic-conditions-outpatient-medical-compensation-increased-from-50-to-200-baht-visit-maximum-income-compensation-for-disability-cases-raised-from-1000-to-3000-baht)mol.go.thUsed on: Who could help a household through a hot season
-
-- [Ministry of Manpower: Getting primary care services under the Primary Care Plan (PCP)](https://www.mom.gov.sg/primary-care-plan/getting-primary-care-services)mom.gov.sgUsed on: Who could help a household through a hot season
-
 - [Ministry of Manpower: heat stress measures for outdoor work](https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work)mom.gov.sgUsed on: A week in the heat · Plan a response · Solutions library · The heat economy: what makes markets work
 
 - [Ministry of Manpower: revised heat stress framework, 2024](https://www.mom.gov.sg/newsroom/press-releases/2024/0906-revised-framework-to-guide-employers-and-protect-outdoor-workers-against-heat-stress)mom.gov.sgUsed on: Actions · Plan a response
-
-- [Ministry of Manpower: Silver Support Scheme](https://www.mom.gov.sg/employment-practices/silver-support-scheme)mom.gov.sgUsed on: Who could help a household through a hot season
 
 - [Ministry of Sustainability and the Environment: Heat Stress Advisory, 2023](https://www.mse.gov.sg/latest-news/press-release-heat-stress-advisory/)mse.gov.sgUsed on: Plan a response
 
@@ -4168,9 +4162,21 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Mishra et al., 2020: moist heat stress extremes in India enhanced by irrigation](https://impact.ornl.gov/en/publications/moist-heat-stress-extremes-in-india-enhanced-by-irrigation/)impact.ornl.govUsed on: Actions · The web
 
+- [MIT D-Lab: brick cooling chambers &nbsp;](https://d-lab.mit.edu/research/evaporative-cooling-vegetable-preservation/brick-cooling-chambers)d-lab.mit.eduUsed on: Solutions library
+
+- [MIT D-Lab: dissemination in rural Uganda &nbsp;](https://d-lab.mit.edu/news-blog/blog/disseminating-evaporative-cooling-technologies-rural-uganda)d-lab.mit.eduUsed on: Solutions library
+
+- [MIT D-Lab: piloting in western India &nbsp;](https://d-lab.mit.edu/news-blog/blog/piloting-evaporative-cooling-technologies-western-india)d-lab.mit.eduUsed on: Solutions library
+
+- [MIT D-Lab/World Vegetable Center evaluation, Mali &nbsp;](https://d-lab.mit.edu/resources/publications/evaporative-cooling-technologies-improved-vegetable-storage-mali)d-lab.mit.eduUsed on: Solutions library
+
+- [Mittal Institute/MNIT Jaipur radiant-barrier project account &nbsp;](https://mittalsouthasiainstitute.harvard.edu/2025/11/ultra-low-cost-solutions-for-overheating-and-sleep-disruption/)mittalsouthasiainstitute.harvard.eduUsed on: Solutions library
+
 - [Mongabay, 2024](https://news.mongabay.com/2024/09/bangkok-turns-to-urban-forests-to-beat-worsening-floods/)news.mongabay.comUsed on: Cooling options
 
 - [Mongabay India, 2023: Assam farmers grow paddy for wild elephants](https://india.mongabay.com/2023/09/video-farmers-grow-paddy-for-wild-elephants-in-assam-to-reduce-conflicts/)india.mongabay.comUsed on: The web
+
+- [Muna et al., Bangladesh clinic false-ceiling modelling &nbsp;](https://link.springer.com/article/10.1007/s43937-026-00196-7)link.springer.comUsed on: Solutions library
 
 - [Narayanganj City Corporation: Heat Action Plan, 2025](https://southasia.iclei.org/wp-content/uploads/2026/02/Heat-Action-Plan_Narayanganj_Final_9th-Sept_2025_compressed.pdf)southasia.iclei.orgUsed on: Actions · Bangladesh snapshot
 
@@ -4188,15 +4194,15 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Nature-Based Solutions to Climate Change Adaptation in Urban Areas](https://doi.org/10.1007/978-3-319-56091-5)doi.orgUsed on: Actions · Cooling options
 
-- [NDRI Annual Report 2025](https://ndri.res.in/sites/default/files/NDRI%20AR-2025.pdf)ndri.res.inUsed on: Food, seeds and cold chains · Heat in the news
+- [Nazir et al.: Windcatchers as a Green Ventilation Device, Hyderabad &nbsp;](https://journals.sagepub.com/doi/10.1177/00219096241230486)journals.sagepub.comUsed on: Solutions library
 
 - [Network Rail: buckled rails in summer heat](https://www.networkrail.co.uk/running-the-railway/looking-after-the-railway/delays-explained/buckled-rail-and-summer-heat)networkrail.co.ukUsed on: Glossary · The web
 
 - [The News Minute](https://www.thenewsminute.com/tamil-nadu/chennai-civic-body-ramps-up-pond-restoration-rainwater-harvesting-parks-ahead-of-monsoon)thenewsminute.comUsed on: Cooling options
 
-- [NewsWatch Plus, 2026: DOLE releases advisory on safety protocols during El Niño (reports Labor Advisory No. 20)](https://www.newswatchplus.ph/2026/10/28/dole-releases-advisory-on-safety-protocols-during-el-nino/)newswatchplus.phUsed on: Plan a response
+- [NewsWatch Plus, 2026: DOLE releases advisory on safety protocols during El Niño (reports Labor Advisory No. 20)](https://www.newswatchplus.ph/2026/10/28/dole-releases-advisory-on-safety-protocols-during-el-nino/)newswatchplus.phUsed on: Heat in the news · Plan a response
 
-- [nhso.gdcatalog.go.th](https://nhso.gdcatalog.go.th/en/dataset/dataset-rg_13_01)nhso.gdcatalog.go.thUsed on: Who could help a household through a hot season
+- [Nguyen et al., green facade on Hanoi tube house &nbsp;](https://jfde.eu/index.php/jfde/article/view/183)jfde.euUsed on: Solutions library
 
 - [NIUA Climate Centre for Cities, 2026: Heat Resilient Cities Framework, p. 8, citing WIEGO's statistical profile of informal workers in India](https://niua.in/publication-details/Heat_Resilient_Cities_Framework)niua.inUsed on: Actions · Glossary · Plan a response · The web
 
@@ -4208,21 +4214,19 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [NRDC, 2026: Extreme Heat in India, a review of the evolving policy and practice landscape](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf)nrdcindia.orgUsed on: Actions · Cooling options · The heat network
 
+- [NRDC/ASCI/IIIT-H cool-roof FAQ &nbsp;](https://www.nrdc.org/sites/default/files/india-cool-roofs-faq-20200527.pdf)nrdc.orgUsed on: Solutions library
+
 - [NRDC: community-led cool roofs in four Indian cities](https://www.nrdc.org/bio/anjali-jaiswal/cool-roofs-community-led-initiatives-four-indian-cities)nrdc.orgUsed on: Cooling options
+
+- [NRDC: Keeping It Cool, July 2019 programme factsheet &nbsp;](https://www.nrdc.org/sites/default/files/keeping-it-cool-roofs-india-fs.pdf)nrdc.orgUsed on: Solutions library
 
 - [NRDC: Telangana announces a groundbreaking cool roof policy](https://www.nrdc.org/bio/prima-madan/telangana-announces-groundbreaking-cool-roof-policy)nrdc.orgUsed on: Actions · The heat network
 
 - [NRDC: the plan’s components and cool roofs](https://www.nrdc.org/press-releases/ahmedabads-pioneering-plan-now-shielding-millions-killer-heat)nrdc.orgUsed on: Make it work together · Plan a response
 
-- [Occupational Safety and Health in Malaysia: what every SME needs to know](https://www.ktp.com.my/blog/osh-2024/22oct26)ktp.com.myUsed on: Heat in the news
-
-- [Odisha heatwave: state government bars outdoor labour work from 11 am to 3 pm](https://www.newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm)newindianexpress.comUsed on: Heat in the news
-
 - [OECD Economics Department, Working Paper No. 1828, 2024](https://doi.org/10.1787/19d94638-en)doi.orgUsed on: Actions · Glossary · Home page · The web · Weather, work and the person · Who heat hits hardest · Why action stalls
 
 - [Older people and family members in Chiang Rai, Thailand, 2023 (PubMed 37372754)](https://pubmed.ncbi.nlm.nih.gov/37372754/)pubmed.ncbi.nlm.nih.govUsed on: The web · Who heat hits hardest
-
-- [Omnibus I: the European Union concludes CSDDD and CSRD reforms](https://www.cliffordchance.com/insights/resources/blogs/business-and-human-rights-insights/2026/02/omnibus-i-the-european-union-concludes-csddd-and-csrd-reforms.html)cliffordchance.comUsed on: Heat in the news
 
 - [Orissa Post, 2024: heat cut showroom footfall](https://www.orissapost.com/passenger-vehicle-retail-sales-dip-7-in-june-as-heatwave-curtails-showroom-visits/amp/)orissapost.comUsed on: Actions · The web
 
@@ -4238,6 +4242,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Park, Goodman, Hurwitz and Smith, American Economic Journal: Economic Policy, 2020](https://www.aeaweb.org/doi/10.1257/pol.20180612)aeaweb.orgUsed on: Actions · Find practical actions · The web
 
+- [Pawar et al., Singapore window-film simulation &nbsp;](https://portal.fis.tum.de/en/publications/impact-of-solar-insulation-film-on-the-cooling-load-of-an-office-/)portal.fis.tum.deUsed on: Solutions library
+
 - [Peng et al., PNAS, 2004 (rice in the Philippines)](https://doi.org/10.1073/pnas.0403720101)doi.orgUsed on: Actions · Glossary · The heat network · The web · Vicious cycles · Who heat hits hardest · Your city
 
 - [Philanthropy Asia Alliance](https://www.eco-business.com/press-releases/philanthropy-asia-alliance-supports-southeast-asia-heat-health-hub-to-scale-coordinated-action-on-extreme-heat/)eco-business.comUsed on: The heat economy: money and support · The heat network
@@ -4248,7 +4254,9 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Pilot evaluation of the impact of India’s first heat action plan on all-cause mortality](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)ncbi.nlm.nih.govUsed on: Actions · Find practical actions · Glossary · Heatwaves that shaped Asia · Plan a response · Vicious cycles · Your city
 
-- [Platform Workers Act: what it covers](https://www.mom.gov.sg/employment-practices/platform-workers-act/what-it-covers)mom.gov.sgUsed on: Heat in the news
+- [PNNL-30536: exterior fabric shades field study &nbsp;](https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-30536.pdf)pnnl.govUsed on: Solutions library
+
+- [PNNL guidance: window attachments for solar control &nbsp;](https://basc.pnnl.gov/resource-guides/window-attachments-solar-control-and-energy-efficiency)basc.pnnl.govUsed on: Solutions library
 
 - [The Policy Edge, summarising the OECD Development Centre, 2026](https://www.policyedge.in/p/oecd-finds-informal-workers-face-unequal-risks-from-heat-automation-and-ageing)policyedge.inUsed on: Glossary · How heat is reported
 
@@ -4261,6 +4269,10 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [Pradhan et al., Industrial Health, 2013: climate change and heat stress responses in the Tarai region of Nepal](https://www.jstage.jst.go.jp/article/indhealth/51/1/51_2012-0166/_article)jstage.jst.go.jpUsed on: The web
 
 - [Pradhan Mantri Fasal Bima Yojana, India’s national crop insurance scheme](https://pmfby.gov.in/)pmfby.gov.inUsed on: Actions
+
+- [Purdue research account and reproduced paper abstract &nbsp;](https://stories.purdue.edu/the-whitest-paint-is-here-and-its-the-coolest-literally/)stories.purdue.eduUsed on: Solutions library
+
+- [Quantifying the impact of heat stress on labor productivity in outdoor workplaces in southern India amid a changing climate](https://doi.org/10.1038/s41598-026-41807-6)doi.orgUsed on: Heat in the news
 
 - [Quezon City Government](https://quezoncity.gov.ph/quezon-city-joins-global-effort-vs-deadly-extreme-heat/)quezoncity.gov.phUsed on: Philippines snapshot · The heat network
 
@@ -4276,30 +4288,6 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Rekha et al., BJOG, 2023: occupational heat and pregnancy outcomes in 800 women workers, Tamil Nadu](https://pubmed.ncbi.nlm.nih.gov/37814395/)pubmed.ncbi.nlm.nih.govUsed on: The web · Who heat hits hardest
 
-- [Scenarios Towards Viksit Bharat and Net Zero: Sectoral Insights — Buildings](https://www.niti.gov.in/sites/default/files/2026-02/Scenarios-Towards-Viksit-Bharat-and-Net-Zero-Sectoral-Insights-Buildings.pdf)niti.gov.inUsed on: Heat in the news · The cooling trap
-
-- [Shaping a Cooler Bangkok: Tackling Urban Heat for a More Livable City](https://documents1.worldbank.org/curated/en/099032525024532810/pdf/P181082-9cc5dd2a-bc60-49ed-a145-c3a8621dc1f4.pdf)documents1.worldbank.orgUsed on: Heat in the news · The cooling trap
-
-- [Social Security Office, 2026: สิทธิกรณีสงเคราะห์บุตร](https://www.sso.go.th/wpr/main/service/%E0%B8%81%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%B8%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A1_detail_detail_1_125_694/234_234)sso.go.thUsed on: Who could help a household through a hot season
-
-- [Nationwide Heatwave Advisory to Protect Workers and Labourers (28 April 2026)](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2256186&amp;reg=3&amp;lang=1)pib.gov.inUsed on: Heat in the news
-
-- [Starred Question No. 25: Pending Claims of PMFBY (July 2026)](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS25_tpFUNy.pdf?source=lsapps)sansad.inUsed on: Food, seeds and cold chains · Heat in the news
-
-- [Sustainability-linked finance: a lever for firm-level resilience innovation (Working Paper 429)](https://www.lse.ac.uk/granthaminstitute/wp-content/uploads/2025/09/working-paper-429-Resendiz-et-al.pdf)lse.ac.ukUsed on: Heat in the news
-
-- [Thailand amends requirements on heat, noise and lighting](https://enviliance.com/regions/southeast-asia/th/report_5312)enviliance.comUsed on: Heat in the news
-
-- [Too Hot to Handle? Legal Realities of Workplace Heat Stress](https://www.rajahtannasia.com/viewpoints/too-hot-to-handle-legal-realities-of-workplace-heat-stress/)rajahtannasia.comUsed on: Heat in the news
-
-- [Too Hot to Ignore: Extreme Heat in Garment Supply Chains](https://bhr.stern.nyu.edu/publication/too-hot-to-ignore-extreme-heat-in-garment-supply-chains/)bhr.stern.nyu.eduUsed on: Heat in the news
-
-- [UK Special Representative for Climate Security: Terms of Reference](https://www.gov.uk/government/publications/uk-special-representative-for-climate-security-terms-of-reference/uk-special-representative-for-climate-security-terms-of-reference)gov.ukUsed on: Heat in the news
-
-- [The UN calls for urgent action on extreme heat &nbsp;](https://wmo.int/media/news/un-secretary-general-issues-call-action-extreme-heat-0)wmo.intUsed on: Home page
-
-- [UNICEF, 2024](https://www.unicef.org/press-releases/almost-half-billion-children-live-areas-experiencing-least-twice-many-extremely-hot)unicef.orgUsed on: Home page
-
 - [Reserve Bank of India (RBI Bulletin), 2025: Impact of Weather Anomalies on Vegetable Prices in India](https://rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=23390)rbi.org.inUsed on: Food, seeds and cold chains · Heat in the news · The web
 
 - [Resilient Urban Futures](https://doi.org/10.1007/978-3-030-63131-4)doi.orgUsed on: Cooling options
@@ -4310,11 +4298,15 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Review in International Journal of Environmental Research and Public Health, 2022: cyanobacteria gain the advantage above 20 °C](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9223187/)ncbi.nlm.nih.govUsed on: The web
 
+- [Risnandar and Wonorahardjo: plastered bamboo wall &nbsp;](https://knepublishing.com/index.php/Kne-Social/article/download/4975/9960)knepublishing.comUsed on: Solutions library
+
 - [Robine et al., Comptes Rendus Biologies, 2008: death toll exceeded 70,000 in Europe in summer 2003](https://comptes-rendus.academie-sciences.fr/biologies/articles/en/10.1016/j.crvi.2007.12.001/)comptes-rendus.academie-sciences.frUsed on: The web
 
 - [Rockefeller Foundation: who owns the response to heat in Bangladesh?](https://www.rockefellerfoundation.org/perspective/who-owns-the-response-to-heat-in-bangladesh-everyone-does/)rockefellerfoundation.orgUsed on: Make it work together · The heat network
 
 - [Rodell, Velicogna and Famiglietti, Nature, 2009](https://www.nature.com/articles/nature08238)nature.comUsed on: Actions · The web · Vicious cycles · Your city
+
+- [Rossi et al., solar awning experiment &nbsp;](https://research.unipg.it/handle/11391/1474606)research.unipg.itUsed on: Solutions library
 
 - [Sa-Dhan, reported by Business Standard, 2024](https://www.business-standard.com/finance/news/micro-loan-asset-quality-deteriorates-in-april-june-quarter-sa-dhan-124082700721_1.html)business-standard.comUsed on: Actions · The web
 
@@ -4330,6 +4322,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Seasonal flexible microcredit in Bangladesh: repayment adjusted to the lean season did not raise default](https://www.ide.go.jp/English/Publish/Reports/Dp/460.html)ide.go.jpUsed on: Actions
 
+- [SEforALL programme account: Bangladesh and Indonesia &nbsp;](https://www.seforall.org/stories-of-success/the-power-of-passive-solutions-in-bangladesh-and-indonesia)seforall.orgUsed on: Solutions library
+
 - [Self Employed Women’s Association (SEWA)](https://www.swissre.com/our-business/public-sector-solutions/insights/parametric-structure-for-sewa-in-south-east-asia.html)swissre.comUsed on: Paying for protection · The heat economy: money and support · The heat network
 
 - [Selvaraj, Farooqui and Karan, BMJ Open, 2018](https://bmjopen.bmj.com/content/8/5/e018020)bmjopen.bmj.comUsed on: Actions · The web · Vicious cycles
@@ -4340,9 +4334,13 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Shakti Foundation](https://onebillionresilient.org/2023/05/03/bushra-afreen-dhaka-chief-heat-officer/)onebillionresilient.orgUsed on: Glossary · How heat became visible · Plan a response · The heat network · Your city
 
+- [Shan et al.: bamboo-steel composite walls &nbsp;](https://onlinelibrary.wiley.com/doi/10.1155/2020/8854156)onlinelibrary.wiley.comUsed on: Solutions library
+
 - [Singapore Ministry of Manpower, 2023](https://www.mom.gov.sg/newsroom/press-releases/2023/1024-enhanced-measures-to-reduce-heat-stress-for-outdoor-workers)mom.gov.sgUsed on: Actions · Glossary · How heat became visible · Plan a response · The heat network
 
 - [Singapore’s Third National Climate Change Study (V3)](https://www.nea.gov.sg/media/news/news/index/latest-climate-projections-for-singapore-show-intensifying-urban-heat-and-more-wet-dry-extremes)nea.gov.sgUsed on: Actions · Vicious cycles · Your city
+
+- [Somasundaram et al., tropical low-e secondary-glazing test and model (article mirror) &nbsp;](https://psecommunity.org/wp-content/plugins/wpor/includes/file/2303/LAPSE-2023.22785-1v1.pdf)psecommunity.orgUsed on: Solutions library
 
 - [SP district cooling - original source &nbsp;](https://www.spgroup.com.sg/sustainable-energy-solutions/district-cooling-and-heating)spgroup.com.sgUsed on: The heat economy: businesses · The heat network
 
@@ -4351,6 +4349,10 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [Stainier et al., NBER working paper, 2025: hot weather, undernutrition and adaptation in rural India](https://www.nber.org/system/files/working_papers/w34047/w34047.pdf)nber.orgUsed on: The web
 
 - [Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act, 2014, on FAOLEX](https://faolex.fao.org/docs/pdf/ind194977.pdf)faolex.fao.orgUsed on: Cooling options
+
+- [Studio Naqshbandi: Sri Aurobindo Integral Life Centre, Surat &nbsp;](https://www.mona-naqshbandi.auroville.org/projects/sri-aurobindo-integral-life-centre-(sailc))mona-naqshbandi.auroville.orgUsed on: Solutions library
+
+- [Suryandono et al., aluminium mini-louvers experiment &nbsp;](https://jurnal.ubl.ac.id/index.php/ja/article/view/3389)jurnal.ubl.ac.idUsed on: Solutions library
 
 - [Sustainable Energy for All, 2023: Chilling Prospects](https://www.seforall.org/our-work/research-analysis/chilling-prospects-series/chilling-prospects-global-access-to-cooling-gaps-2023)seforall.orgUsed on: Actions · Find practical actions · The heat network · The web · Vicious cycles
 
@@ -4369,6 +4371,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [Tawatsupa et al., BMJ Open, 2012: heat stress, health and wellbeing in a national cohort of Thai adults](https://bmjopen.bmj.com/content/bmjopen/2/6/e001396.full.pdf)bmjopen.bmj.comUsed on: The web
 
 - [Tawatsupa et al., Journal of Epidemiology, 2012: occupational heat and kidney disease in the Thai Cohort Study](https://www.jstage.jst.go.jp/article/jea/22/3/22_JE20110082/_pdf/-char/en)jstage.jst.go.jpUsed on: The web
+
+- [Teixeira et al., solar films in three Lisbon offices (author article mirror) &nbsp;](https://psecommunity.org/wp-content/plugins/wpor/includes/file/2304/LAPSE-2023.30051-1v1.pdf)psecommunity.orgUsed on: Solutions library
 
 - [Telangana Cool Roof Policy coverage, 2023: about ₹300 per m²](https://www.ap7am.com/en/63616/telangana-launches-cool-roof-policy-to-reduce-heat-stress)ap7am.comUsed on: Cooling options
 
@@ -4391,6 +4395,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [Transient Workers Count Too (TWC2)](https://twc2.org.sg/helping-workers-in-need/)twc2.org.sgUsed on: The heat network · Who could help a household through a hot season
 
 - [Tropical glaciers on Puncak Jaya close to extinction](https://tc.copernicus.org/articles/19/6629/2025/)tc.copernicus.orgUsed on: Actions · Glossary · Vicious cycles
+
+- [Tuck et al.: Affordable retrofitting of Malaysian terrace house, Tokyo City University &nbsp;](https://research.tcu.ac.jp/en/publications/affordable-retrofitting-methods-to-achieve-thermal-comfort-for-a-/)research.tcu.ac.jpUsed on: Solutions library
 
 - [Ufaira and others, Frontiers in Human Dynamics, 2023](https://www.frontiersin.org/journals/human-dynamics/articles/10.3389/fhumd.2023.1237515/full)frontiersin.orgUsed on: A day in a heatwave · Who heat hits hardest
 
@@ -4434,6 +4440,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Universitas Indonesia](https://www.ui.ac.id)ui.ac.idUsed on: Indonesia snapshot · The heat network
 
+- [Universitas Indonesia: coconut-oil PCM bamboo wall experiment &nbsp;](https://scholar.ui.ac.id/en/publications/thermal-performance-of-bio-based-phase-change-material-encapsulat/)scholar.ui.ac.idUsed on: Solutions library
+
 - [The University of Sydney, 2021: air conditioning unnecessary in majority of heatwave conditions globally](https://www.sydney.edu.au/news-opinion/news/2021/06/11/air-conditioning-unnecessary-in-majority-of-heatwave-conditions-.html)sydney.edu.auUsed on: Actions
 
 - [UN Office for Disaster Risk Reduction (UNDRR)](https://www.undrr.org/our-work/extreme-heat-resilience)undrr.orgUsed on: Make it work together · The heat network
@@ -4456,9 +4464,13 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Vasilakopoulou et al., PLOS Climate, 2025: cumulative urban heat and learning, a systematic review](https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0000618)journals.plos.orgUsed on: The web
 
+- [Vasquez et al.: four Santiago green screen facades &nbsp;](https://jfde.eu/index.php/jfde/article/view/205)jfde.euUsed on: Solutions library
+
 - [Vecellio et al., Journal of Applied Physiology, 2022, summarised by Penn State](https://psu.edu/news/research/story/humans-cant-endure-temperatures-and-humidities-high-previously-thought)psu.eduUsed on: Glossary
 
 - [Vellingiri et al., 2020: Combating Climate Change-induced Heat Stress: Assessing Cool Roofs and Its Impact on the Indoor Ambient Temperature of the Households in the Urban Slums of Ahmedabad](https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/)pmc.ncbi.nlm.nih.govUsed on: Actions · Cooling options · The cooling trap
+
+- [Ventilated grass-tray test, Bangkok &nbsp;](https://www.iieta.org/journals/ijht/paper/10.18280/ijht.440112)iieta.orgUsed on: Solutions library
 
 - [Venugopal et al., Global Health Action, 2016](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5025522/)ncbi.nlm.nih.govUsed on: The heat economy · Who heat hits hardest
 
@@ -4488,6 +4500,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Warm Weather Advisory issued 25 April 2026 &nbsp;](https://www.dmc.gov.lk/images/dmcreports/Warm_Weather_Advisory_at_1530hrs_on_25__1777112500.pdf)dmc.gov.lkUsed on: Sri Lanka snapshot
 
+- [The Washington Group Short Set on Functioning (WG-SS)](https://www.washingtongroup-disability.com/question-sets/wg-short-set-on-functioning-wg-ss/)washingtongroup-disability.comUsed on: Heat in the news
+
 - [Washington RCW54.16.285 heat-alert utility protections &nbsp;](https://app.leg.wa.gov/RCW/default.aspx?cite=54.16.285)app.leg.wa.govUsed on: Solutions library
 
 - [Wee and Lee, Pharmacological Reviews (summary by NUS Medicine, 2023)](https://medicine.nus.edu.sg/news/medications-for-chronic-diseases-affect-the-bodys-ability-to-regulate-body-temperature-keep-cool)medicine.nus.edu.sgUsed on: Weather, work and the person
@@ -4514,7 +4528,7 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [WHO, 2026: climate change country profile, Timor-Leste](https://cdn.who.int/media/docs/default-source/searo/hsd/country-profiles/tls-climate-change-cf-2026.pdf?download=true&sfvrsn=131a4a74_3)cdn.who.intUsed on: Actions · The web
 
-- [WHO, 2026: Heat and health, fact sheet](https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health)who.intUsed on: Solutions library · Who heat hits hardest
+- [WHO, 2026: Heat and health, fact sheet](https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health)who.intUsed on: Heat in the news · Solutions library · Who heat hits hardest
 
 - [WHO Bangladesh, Dengue Situation Report 10, 30 October 2023](https://www.who.int/bangladesh/about-us/publications/m/item/dengue-situation-report-10-30-october-2023)who.intUsed on: The web
 
@@ -4543,6 +4557,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [Worker-facing Bangkok heat guide &nbsp;](https://www.wiego.org/advocacy-worker-education-resources/working-under-heat/)wiego.orgUsed on: Thailand snapshot
 
 - [Workplace health and safety under climate stress in Sri Lankan apparel SMEs &nbsp;](https://pmc.ncbi.nlm.nih.gov/articles/PMC12903649/)pmc.ncbi.nlm.nih.govUsed on: Sri Lanka snapshot
+
+- [Workplace heat stress (questions and answers)](https://www.who.int/news-room/questions-and-answers/item/workplace-heat-stress)who.intUsed on: Heat in the news
 
 - [Workplace maximum heat-level standard BS2082 - official publication record &nbsp;](https://dolos.gov.np/content/25/maximum-heat-levels--standards--for-workplaces--2082/)dolos.gov.npUsed on: Nepal snapshot
 
@@ -4648,15 +4664,45 @@ Budgets, finance commission reports, regulators' circulars, development finance 
 
 - [ADB Ventures Investment Fund 2 (VIF2, $47M first close)](https://www.adb.org/what-we-do/funds/adb-ventures-investment-fund-2)Asian Development Bank (ADB Ventures) · 2025 · Multilateral or industry · adb.orgUsed on: Heat in the news · Private capital and markets
 
-- [A framework for the voluntary disclosure of climate-related financial risks](https://www.bis.org/publications/framework-the-voluntary-disclosure-climate-related-financial-risks)Basel Committee on Banking Supervision (BCBS / BIS) · 2025 · Official · bis.orgUsed on: Banks, microfinance and regulators · Heat in the news
-
 - [Celcius Logistics raises INR 250 Crore Series B to expand Indian cold-chain network](https://www.biospectrumindia.com/public/news/16/26081/celcius-logistics-raises-rs-250-cr-in-series-b-funding-to-expand-cold-chain-network.html)Celcius Logistics (Eurazeo / Omnivore) · 2025 · Independent · biospectrumindia.comUsed on: Heat in the news · Private capital and markets
 
 - [Climate Financing for Sustainable Development: Budget Report 2025-26 (8th Edition)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/4/c8f5d5d0-3c86-4325-9a90-90821aef088d.pdf)Finance Division, Ministry of Finance, Bangladesh · 2025 · Official · objectstorage.ap-dcc-gazipur-1.oraclecloud15.comUsed on: Heat in the news · Public finance and procurement
 
+- [Climate Risk and Banking Resilience Assessment (CBRA 2026) & CRMS Banking Guideline 2026](https://ojk.go.id/en/Publikasi/Roadmap-dan-Pedoman/Perbankan/Pages/Climate-Risk-and-Banking-Resilience-Assessment-2026.aspx)Otoritas Jasa Keuangan (OJK, Indonesia) · 2026 · Official · ojk.go.idUsed on: Banks, microfinance and regulators · Heat in the news
+
+- [Explanatory Memorandum on the Recommendations of the Sixteenth Finance Commission (2026-31)](https://www.indiabudget.gov.in/doc/16fc.pdf)Ministry of Finance, Government of India · 2026 · Official · indiabudget.gov.inUsed on: Heat in the news · Public finance and procurement
+
+- [A framework for the voluntary disclosure of climate-related financial risks](https://www.bis.org/publications/framework-the-voluntary-disclosure-climate-related-financial-risks)Basel Committee on Banking Supervision (BCBS / BIS) · 2025 · Official · bis.orgUsed on: Banks, microfinance and regulators · Heat in the news
+
 - [Insurance-Linked Securities (ILS) Market Report (as of April 1, 2025)](https://www.ajg.com/gallagherre/news-and-insights/insurance-linked-securities/)Gallagher Re / Gallagher Securities · 2025 · Multilateral or industry · ajg.comUsed on: Heat in the news · Private capital and markets
 
 - [National Adaptation Plan (NAP) of Indonesia (2025)](https://unfccc.int/sites/default/files/resource/NAP_Indonesia__2025__.pdf)Government of Indonesia · 2025 · Official · unfccc.intUsed on: Heat in the news · Public finance and procurement
+
+- [Mumbai Climate Budget Report FY 2026-27](https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Environment/Docs/English_CB%20FY%202026-27.pdf)Brihanmumbai Municipal Corporation (BMC) · 2026 · Official · mcgm.gov.inUsed on: Heat in the news · Public finance and procurement
+
+- [Lok Sabha Unstarred Question No. 2541: Declaring Heatwaves as a Natural Disaster (4 Aug 2026)](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2541_Ql0SOe.pdf?source=lsapps)Ministry of Home Affairs, Government of India (Lok Sabha) · 2026 · Official · sansad.inUsed on: Heat in the news · Public finance and procurement · Solutions library
+
+- [Guidelines on Environmental Risk Management — Transition Planning (Banks, Insurers & Asset Managers)](https://www.mas.gov.sg/news/media-releases/2026/guidelines-on-transition-planning)Monetary Authority of Singapore (MAS) · 2026 · Official · mas.gov.sgUsed on: Banks, microfinance and regulators · Heat in the news
+
+- [Mahila Housing Trust — The Earthshot Prize 2026 Finalist Profile](https://earthshotprize.org/winners-finalists/mahila-housing-trust/)Mahila Housing Trust (MHT) / The Earthshot Prize · 2026 · Independent · earthshotprize.orgUsed on: Banks, microfinance and regulators · Heat in the news · The heat economy: what could come up
+
+- [A Livable Future: Protecting Jobs and Growth from Extreme Heat in South Asia's Cities](https://documents1.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)World Bank · 2026 · Multilateral or industry · documents1.worldbank.orgUsed on: Heat in the news · Public finance and procurement
+
+- [New BCA Study Confirms 80% Energy Efficiency Target is Within Reach for Built Environment](https://www1.bca.gov.sg/resources/newsroom/new-bca-study-confirms-80--energy-efficiency-target-is-within-reach-for-singapore-s-built-environment-sector/)Building and Construction Authority (BCA), Singapore · 2026 · Official · www1.bca.gov.sgUsed on: Heat in the news · Public finance and procurement
+
+- [Report of the Sixteenth Finance Commission, Volume I](https://www.indiabudget.gov.in/doc/16fcvol1.pdf)Sixteenth Finance Commission, Government of India · 2026 · Official · indiabudget.gov.inUsed on: Heat in the news · Public finance and procurement
+
+- [Six Seasons, Four Summers: Extreme Heat and Garment Factory Adaptation in Bangladesh](https://www.ilr.cornell.edu/sites/default/files-d8/2026-09/gli-six-seasons-four-summers-executive-summary-sep-2026.pdf)Cornell Global Labor Institute (GLI) & Schroders · 2026 · Independent · ilr.cornell.eduUsed on: Heat in the news · Private capital and markets
+
+- [SEWA's Journey Towards Climate Resilience (2025-26 Multi-Peril Parametric Review)](https://www.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final_1.pdf)International Labour Organization (ILO) & SEWA · 2026 · Multilateral or industry · ilo.orgUsed on: Banks, microfinance and regulators · Heat in the news
+
+- [Standing the Heat: An Analysis of Heatwave Financing in India's Union Budget](https://www.greenpeace.org/static/planet4-india-stateless/2026/06/50f1c296-standing-the-heat-budget-report.pdf)CBGA, Greenpeace India & BARC Trust · 2026 · Independent · greenpeace.orgUsed on: Heat in the news · Public finance and procurement
+
+- [Sri Lanka: Combined Fifth and Sixth Reviews Under the Extended Fund Facility (PR26/172)](https://www.adb.org/sites/default/files/project-documents/56281/56281-002-ld-1180826-en.pdf)International Monetary Fund (IMF) / ADB Repository · 2026 · Multilateral or industry · adb.orgUsed on: Heat in the news · Public finance and procurement
+
+- [Union Budget 2026-27: Scheme Supporting States in Common Cooling Systems](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2222931)Ministry of Finance / PIB, Government of India · 2026 · Official · pib.gov.inUsed on: Heat in the news · Public finance and procurement
+
+- [Turning Intent into Action: Operationalising the Notification of Heatwaves as a Disaster](https://energy.prayaspune.org/our-work/article-and-blog/heat-notification-implications)Prayas (Energy Group) · 2026 · Independent · energy.prayaspune.orgUsed on: Heat in the news · Public finance and procurement
 
 - [Vietnam National Cooling Action Plan (NCAP) Summary](https://www.energytransitionpartnership.org/wp-content/uploads/2025/08/NCAP_Final_National-Cooling-Action-Plan-Summary_EN.pdf)Government of Viet Nam & Energy Transition Partnership · 2025 · Official · energytransitionpartnership.orgUsed on: Heat in the news · Public finance and procurement · The cooling trap
 
@@ -4682,9 +4728,9 @@ Budgets, finance commission reports, regulators' circulars, development finance 
 
 - [Circular Letter No. 2015-53: Parametric MicroAgri Insurance Rules](https://www.insurance.gov.ph/wp-content/uploads/2022/11/CL2015_53.pdf)Insurance Commission (Republic of the Philippines) · 2015 · Official · insurance.gov.phUsed on: Banks, microfinance and regulators
 
-- [Extreme heat triggers novel payout for over 46,000 at-risk workers in India](https://www.swissre.com/our-business/public-sector-solutions/insights/financial-solutions-for-women-workers-india.html)Swiss Re, Climate Resilience for All (CRA) & SEWA · 2024 · Multilateral or industry · swissre.comUsed on: Private capital and markets · The heat economy: what could come up
-
 - [IFC Project Disclosure #44700: Tabreed District Cooling Company (Tabreed Asia)](https://disclosures.ifc.org/project-detail/SII/44700/tabreed-district-cooling-company)International Finance Corporation (IFC) · 2024 · Official · disclosures.ifc.orgUsed on: Private capital and markets · The heat economy: money and support
+
+- [Extreme heat triggers novel payout for over 46,000 at-risk workers in India](https://www.swissre.com/our-business/public-sector-solutions/insights/financial-solutions-for-women-workers-india.html)Swiss Re, Climate Resilience for All (CRA) & SEWA · 2024 · Multilateral or industry · swissre.comUsed on: Private capital and markets · The heat economy: what could come up
 
 - [Will India get too hot to work?](https://www.mckinsey.com/capabilities/sustainability/our-insights/will-india-get-too-hot-to-work)McKinsey Global Institute (MGI) · 2020 · Independent · mckinsey.comUsed on: Private capital and markets
 
@@ -4718,39 +4764,9 @@ Budgets, finance commission reports, regulators' circulars, development finance 
 
 - [Disaster Risk Management Financing in India Review (Technical Paper for 16th FC)](https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/studies/commission/DRM%20Financing%20in%20India%20Review%20by%20WB.pdf)World Bank (for 16th Finance Commission) · 2025 · Multilateral or industry · fincomindia.nic.inUsed on: Heat in the news · Public finance and procurement
 
-- [Climate Risk and Banking Resilience Assessment (CBRA 2026) & CRMS Banking Guideline 2026](https://ojk.go.id/en/Publikasi/Roadmap-dan-Pedoman/Perbankan/Pages/Climate-Risk-and-Banking-Resilience-Assessment-2026.aspx)Otoritas Jasa Keuangan (OJK, Indonesia) · 2026 · Official · ojk.go.idUsed on: Banks, microfinance and regulators · Heat in the news
-
-- [Explanatory Memorandum on the Recommendations of the Sixteenth Finance Commission (2026-31)](https://www.indiabudget.gov.in/doc/16fc.pdf)Ministry of Finance, Government of India · 2026 · Official · indiabudget.gov.inUsed on: Heat in the news · Public finance and procurement
-
-- [Guidelines on Environmental Risk Management — Transition Planning (Banks, Insurers & Asset Managers)](https://www.mas.gov.sg/news/media-releases/2026/guidelines-on-transition-planning)Monetary Authority of Singapore (MAS) · 2026 · Official · mas.gov.sgUsed on: Banks, microfinance and regulators · Heat in the news
-
 - [India’s banks are sitting on a heat risk they have barely begun to price](https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/)Mongabay India (commentary) · 2026 · Independent · india.mongabay.comUsed on: Banks, microfinance and regulators · Glossary · Heat in the news · Paying for protection
 
-- [A Livable Future: Protecting Jobs and Growth from Extreme Heat in South Asia's Cities](https://documents1.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)World Bank · 2026 · Multilateral or industry · documents1.worldbank.orgUsed on: Heat in the news · Public finance and procurement
-
-- [Mumbai Climate Budget Report FY 2026-27](https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Environment/Docs/English_CB%20FY%202026-27.pdf)Brihanmumbai Municipal Corporation (BMC) · 2026 · Official · mcgm.gov.inUsed on: Heat in the news · Public finance and procurement
-
 - [Nationwide Heatwave Advisory to Protect Workers and Labourers (28 April 2026)](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2256186&reg=3&lang=1)Ministry of Labour & Employment, Government of India · 2026 · Official · pib.gov.inUsed on: Public finance and procurement · The heat network
-
-- [New BCA Study Confirms 80% Energy Efficiency Target is Within Reach for Built Environment](https://www1.bca.gov.sg/resources/newsroom/new-bca-study-confirms-80--energy-efficiency-target-is-within-reach-for-singapore-s-built-environment-sector/)Building and Construction Authority (BCA), Singapore · 2026 · Official · www1.bca.gov.sgUsed on: Heat in the news · Public finance and procurement
-
-- [Standing the Heat: An Analysis of Heatwave Financing in India's Union Budget](https://www.greenpeace.org/static/planet4-india-stateless/2026/06/50f1c296-standing-the-heat-budget-report.pdf)CBGA, Greenpeace India & BARC Trust · 2026 · Independent · greenpeace.orgUsed on: Heat in the news · Public finance and procurement
-
-- [Six Seasons, Four Summers: Extreme Heat and Garment Factory Adaptation in Bangladesh](https://www.ilr.cornell.edu/sites/default/files-d8/2026-09/gli-six-seasons-four-summers-executive-summary-sep-2026.pdf)Cornell Global Labor Institute (GLI) & Schroders · 2026 · Independent · ilr.cornell.eduUsed on: Heat in the news · Private capital and markets
-
-- [SEWA's Journey Towards Climate Resilience (2025-26 Multi-Peril Parametric Review)](https://www.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final_1.pdf)International Labour Organization (ILO) & SEWA · 2026 · Multilateral or industry · ilo.orgUsed on: Banks, microfinance and regulators · Heat in the news
-
-- [Sri Lanka: Combined Fifth and Sixth Reviews Under the Extended Fund Facility (PR26/172)](https://www.adb.org/sites/default/files/project-documents/56281/56281-002-ld-1180826-en.pdf)International Monetary Fund (IMF) / ADB Repository · 2026 · Multilateral or industry · adb.orgUsed on: Heat in the news · Public finance and procurement
-
-- [Mahila Housing Trust — The Earthshot Prize 2026 Finalist Profile](https://earthshotprize.org/winners-finalists/mahila-housing-trust/)Mahila Housing Trust (MHT) / The Earthshot Prize · 2026 · Independent · earthshotprize.orgUsed on: Banks, microfinance and regulators · Heat in the news · The heat economy: what could come up
-
-- [Lok Sabha Unstarred Question No. 2541: Declaring Heatwaves as a Natural Disaster (4 Aug 2026)](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2541_Ql0SOe.pdf?source=lsapps)Ministry of Home Affairs, Government of India (Lok Sabha) · 2026 · Official · sansad.inUsed on: Heat in the news · Public finance and procurement · Solutions library
-
-- [Union Budget 2026-27: Scheme Supporting States in Common Cooling Systems](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2222931)Ministry of Finance / PIB, Government of India · 2026 · Official · pib.gov.inUsed on: Heat in the news · Public finance and procurement
-
-- [Turning Intent into Action: Operationalising the Notification of Heatwaves as a Disaster](https://energy.prayaspune.org/our-work/article-and-blog/heat-notification-implications)Prayas (Energy Group) · 2026 · Independent · energy.prayaspune.orgUsed on: Heat in the news · Public finance and procurement
-
-- [Report of the Sixteenth Finance Commission, Volume I](https://www.indiabudget.gov.in/doc/16fcvol1.pdf)Sixteenth Finance Commission, Government of India · 2026 · Official · indiabudget.gov.inUsed on: Heat in the news · Public finance and procurement
 
 ## Cooling markets, refrigerants and the food system 10
 
@@ -4826,7 +4842,7 @@ The All India Disaster Mitigation Institute (AIDMI), in Ahmedabad, publishes Sou
 
 - [Issue 132: Local Level Planning to Cope with Heatwaves in India](https://aidmi.org/local-level-planning-to-cope-with-heat-waves-in-india/)June 2015 · India, Ahmedabad · [PDF, https://beattheheat.asia/cities/ahmedabad/,https://beattheheat.asia/atlas/,https://beattheheat.asia/plan/ pages](https://aidmi.org/wp-content/uploads/2023/07/132-Snet-Heat-Wave-and-Climate-Change.pdf) · aidmi.orgAIDMI's description: This issue of Southasiadisasters.net focuses on the theme of the ‘Risk of Heatwaves and Climate Change in India’.From the issue, page 2: The India Meteorological Department has been making more accurate and timely heat wave predications in India over past four years.Topics it returns to (by keyword): Heat action plans · Early warning and heat alerts · Schools and heatCredit: All India Disaster Mitigation Institute (AIDMI), Southasiadisasters.net
 
-## Organisations in the heat network 287
+## Organisations in the heat network 286
 
 Organisations working on extreme heat, as listed in The heat network. Listing one does not imply its partnership, affiliation or endorsement.
 
@@ -5395,8 +5411,6 @@ Organisations working on extreme heat, as listed in The heat network. Listing on
 - [Woodwell Climate Research Center](https://www.woodwellclimate.org/whrc-hosts-timely-discussion-of-extreme-heat-and-steps-towards-climate-justice/)woodwellclimate.orgUsed on: The heat network
 
 - [Workplace Safety and Health Council, Singapore](https://www.tal.sg/wshc)tal.sgUsed on: The heat network
-
-- [World Bank](https://www.worldbank.org/en/region/sar/publication/a-livable-future-protecting-jobs-and-growth-from-extreme-heat-in-south-asia-s-cities)worldbank.orgUsed on: The heat network
 
 - [WRI India](https://india.mongabay.com/2025/04/safeguarding-indian-cities-from-heat-in-conversation-with-sudeshna-chatterjee-interview/)india.mongabay.comUsed on: The heat network
 

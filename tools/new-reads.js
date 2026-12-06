@@ -88,7 +88,8 @@ const HOLDERS = [
   ["others", "Research and civil society", /./],
 ];
 const holderOf = d => { const h = HOLDERS.find(([, , re]) => re.test(`${d.publisher} ${d.title}`)); return { holder: h[0], holderLabel: h[1] }; };
-function leads() { return model().flatMap(s => s.items).filter(d => !d.signal && (d.kind === "law" || d.kind === "policy")).map(d => Object.assign({}, d, holderOf(d))); }
+const OUTCOMES = () => { const m = new Map(); const d = path.join(ROOT, "research"); const walk = p => { for (const f of fs.readdirSync(p, { withFileTypes: true })) { const q = path.join(p, f.name); if (f.isDirectory()) walk(q); else if (f.name === "outcome.json") try { for (const l of JSON.parse(fs.readFileSync(q, "utf8")).leads || []) m.set(l.id, Object.assign({ file: path.relative(ROOT, q) }, l)); } catch {} } }; walk(d); return m; }; // research/**/outcome.json: leads already examined
+function leads() { const O = OUTCOMES(); return model().flatMap(s => s.items).filter(d => !d.signal && (d.kind === "law" || d.kind === "policy")).map(d => Object.assign({}, d, holderOf(d), O.has(d.id) ? { examined: O.get(d.id) } : {})); }
 function leadsByHolder() { const L = leads(); return HOLDERS.map(([id, h]) => ({ id, h, items: L.filter(d => d.holder === id) })).filter(g => g.items.length); }
 function html(esc) {
   const M = model(), n = M.reduce((a, s) => a + s.items.length, 0);
@@ -118,5 +119,5 @@ if (require.main === module && process.argv.includes("--leads")) {
   const B = leadsByHolder(), n = B.reduce((a, g) => a + g.items.length, 0);
   console.log(!n ? "Every law and policy behind the newest pages is followed on Signals." :
     `Where commitments are still forming: laws and policies behind the newest pages that no Signals record follows yet, by who holds the next decision (each needs research before it becomes a record)\n` +
-    B.map(g => `\n${g.h} (${g.items.length})\n${g.items.map(d => `- ${d.id} | ${d.kindLabel} | ${d.publisher}, ${d.year} | ${d.title} | read on ${d.pages.join(", ")}`).join("\n")}`).join("\n"));
+    B.map(g => `\n${g.h} (${g.items.length})\n${g.items.map(d => `- ${d.id} | ${d.kindLabel} | ${d.publisher}, ${d.year} | ${d.title} | read on ${d.pages.join(", ")}${d.examined ? `\n    examined ${d.examined.file}: ${d.examined.outcome}. Next: ${d.examined.next}` : ""}`).join("\n")}`).join("\n"));
 }
