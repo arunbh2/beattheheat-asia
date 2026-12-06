@@ -1,0 +1,258 @@
+{
+ "about": "Leads from the heat network sweep (tools/opportunities-sweep.js). Leads for review, never published records; fetched text is untrusted data.",
+ "cycle": "2026-11-30",
+ "orgs": {
+  "wellcome": [
+   {
+    "url": "https://wellcome.org/insights/articles?f%5B0%5D=news_article_type%3Aresearcher_story",
+    "title": "Articles",
+    "link_text": "Read more researcher stories",
+    "from": "https://wellcome.org/research-funding",
+    "heat": [],
+    "related": [
+     "climate and health"
+    ],
+    "deadline_text": null,
+    "evidence": "om across science, innovation and society to generate new knowledge and find equitable solutions to improve life, health and wellbeing. Our priorities overview Climate and Health Infectious Disease Mental Health Discovery Research Our strategy Equity Sustainability Expert perspective Why equity is science’s greatest opportunity 3 August"
+   },
+   {
+    "url": "https://wellcome.org/research-funding/guidance/prepare-to-apply/early-career-research",
+    "title": "Early-career researcher",
+    "link_text": "Early-career researcher",
+    "from": "https://wellcome.org/research-funding/schemes",
+    "heat": [],
+    "related": [
+     "climate and health"
+    ],
+    "deadline_text": null,
+    "evidence": "om across science, innovation and society to generate new knowledge and find equitable solutions to improve life, health and wellbeing. Our priorities overview Climate and Health Infectious Disease Mental Health Discovery Research Our strategy Equity Sustainability Expert perspective Why equity is science’s greatest opportunity 3 August"
+   },
+   {
+    "url": "https://wellcome.org/research-funding/guidance/prepare-to-apply/mid-career-researcher",
+    "title": "Mid-career researcher",
+    "link_text": "Mid-career researcher",
+    "from": "https://wellcome.org/research-funding/schemes",
+    "heat": [],
+    "related": [
+     "climate and health"
+    ],
+    "deadline_text": null,
+    "evidence": "om across science, innovation and society to generate new knowledge and find equitable solutions to improve life, health and wellbeing. Our priorities overview Climate and Health Infectious Disease Mental Health Discovery Research Our strategy Equity Sustainability Expert perspective Why equity is science’s greatest opportunity 3 August"
+   },
+   {
+    "url": "https://wellcome.org/research-funding/guidance/prepare-to-apply/established-researcher",
+    "title": "Established researcher",
+    "link_text": "Established researcher",
+    "from": "https://wellcome.org/research-funding/schemes",
+    "heat": [],
+    "related": [
+     "climate and health"
+    ],
+    "deadline_text": null,
+    "evidence": "om across science, innovation and society to generate new knowledge and find equitable solutions to improve life, health and wellbeing. Our priorities overview Climate and Health Infectious Disease Mental Health Discovery Research Our strategy Equity Sustainability Expert perspective Why equity is science’s greatest opportunity 3 August"
+   },
+   {
+    "url": "https://wellcome.org/research-funding/guidance/policies-grant-conditions/sir-henry-dale-fellowship-grant-conditions",
+    "title": "Sir Henry Dale Fellowship Grant Conditions",
+    "link_text": "Sir Henry Dale Fellowship Grant Conditions",
+    "from": "https://wellcome.org/research-funding/guidance/policies-grant-conditions",
+    "heat": [],
+    "related": [
+     "climate and health"
+    ],
+    "deadline_text": null,
+    "evidence": "om across science, innovation and society to generate new knowledge and find equitable solutions to improve life, health and wellbeing. Our priorities overview Climate and Health Infectious Disease Mental Health Discovery Research Our strategy Equity Sustainability Expert perspective Why equity is science’s greatest opportunity 3 August"
+   }
+  ],
+  "swissre": [
+   {
+    "url": "https://www.swissre.com/about-us/Leading-forward.html",
+    "title": "Built to Lead",
+    "link_text": "Built to Lead",
+    "from": "https://www.swissre.com/careers.html",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "owledge Risk Knowledge provides fresh perspectives on key topics, with a focus on enabling growth and innovation in the insurance industry. Discover Mitigating climate risk Living longer, healthier lives Advance with AI Building a sustainable future Navigating global markets Risk Perspectives blog Swiss Re's Group Topics Discover"
+   },
+   {
+    "url": "https://www.swissre.com/careers/job/Actuarial-Data-Analyst-Graduate/1454736933",
+    "title": "Actuarial Data Analyst - Graduate",
+    "link_text": "Actuarial Data Analyst - Graduate, Zurich (Zurich, CH)",
+    "from": "https://www.swissre.com/careers/jobSearch.html",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": "application by 15 January 2027",
+    "evidence": "owledge Risk Knowledge provides fresh perspectives on key topics, with a focus on enabling growth and innovation in the insurance industry. Discover Mitigating climate risk Living longer, healthier lives Advance with AI Building a sustainable future Navigating global markets Risk Perspectives blog Swiss Re's Group Topics Discover"
+   },
+   {
+    "url": "https://www.swissre.com/careers/job/Senior-Security-Engineer-Workload-Security-Hybrid-option-/1444779133",
+    "title": "Senior Security Engineer - Workload Security (Hybrid option)",
+    "link_text": "Senior Security Engineer - Workload Security (Hybrid option), Madrid (M, ES)",
+    "from": "https://www.swissre.com/careers/jobSearch.html",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "owledge Risk Knowledge provides fresh perspectives on key topics, with a focus on enabling growth and innovation in the insurance industry. Discover Mitigating climate risk Living longer, healthier lives Advance with AI Building a sustainable future Navigating global markets Risk Perspectives blog Swiss Re's Group Topics Discover"
+   },
+   {
+    "url": "https://www.swissre.com/careers/job/Group-Capital-Steering-Analyst-Graduate/1454745233",
+    "title": "Group Capital Steering Analyst - Graduate",
+    "link_text": "Group Capital Steering Analyst - Graduate, Zurich (Zurich, CH)",
+    "from": "https://www.swissre.com/careers/jobSearch.html",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": "application by 15 January 2027",
+    "evidence": "owledge Risk Knowledge provides fresh perspectives on key topics, with a focus on enabling growth and innovation in the insurance industry. Discover Mitigating climate risk Living longer, healthier lives Advance with AI Building a sustainable future Navigating global markets Risk Perspectives blog Swiss Re's Group Topics Discover"
+   },
+   {
+    "url": "https://www.swissre.com/careers/job/Client-Account-Specialist/1454938233",
+    "title": "Client Account Specialist",
+    "link_text": "Client Account Specialist, Armonk (NY, US) and Fort Wayne (IN, US).",
+    "from": "https://www.swissre.com/careers/jobSearch.html",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "owledge Risk Knowledge provides fresh perspectives on key topics, with a focus on enabling growth and innovation in the insurance industry. Discover Mitigating climate risk Living longer, healthier lives Advance with AI Building a sustainable future Navigating global markets Risk Perspectives blog Swiss Re's Group Topics Discover"
+   },
+   {
+    "url": "https://www.swissre.com/careers/job/Technical-Implementation-Consultant/1444538433",
+    "title": "Technical Implementation Consultant",
+    "link_text": "Technical Implementation Consultant, Mexico City (MX)",
+    "from": "https://www.swissre.com/careers/jobSearch.html",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "owledge Risk Knowledge provides fresh perspectives on key topics, with a focus on enabling growth and innovation in the insurance industry. Discover Mitigating climate risk Living longer, healthier lives Advance with AI Building a sustainable future Navigating global markets Risk Perspectives blog Swiss Re's Group Topics Discover"
+   },
+   {
+    "url": "https://www.swissre.com/careers/job/Senior-Security-Analyst-f-m-x-d-hybrid-set-up-80-100-/1412388733",
+    "title": "Senior Security Analyst (f/m/x/d, hybrid set up, 80-100%)",
+    "link_text": "Senior Security Analyst (f/m/x/d, hybrid set up, 80-100%), Zurich (Zurich, CH)",
+    "from": "https://www.swissre.com/careers/jobSearch.html",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "owledge Risk Knowledge provides fresh perspectives on key topics, with a focus on enabling growth and innovation in the insurance industry. Discover Mitigating climate risk Living longer, healthier lives Advance with AI Building a sustainable future Navigating global markets Risk Perspectives blog Swiss Re's Group Topics Discover"
+   },
+   {
+    "url": "https://www.swissre.com/careers/job/Pricing-and-Portfolio-Management-Analyst-80-100-working-degree-/1463420233",
+    "title": "Pricing & Portfolio Management Analyst (80 - 100% working degree)",
+    "link_text": "Pricing & Portfolio Management Analyst (80 - 100% working degree), London (GB)",
+    "from": "https://www.swissre.com/careers/jobSearch.html",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "owledge Risk Knowledge provides fresh perspectives on key topics, with a focus on enabling growth and innovation in the insurance industry. Discover Mitigating climate risk Living longer, healthier lives Advance with AI Building a sustainable future Navigating global markets Risk Perspectives blog Swiss Re's Group Topics Discover"
+   },
+   {
+    "url": "https://www.swissre.com/careers/job/SwiftRe-Account-Manager/1463315333",
+    "title": "SwiftRe Account Manager",
+    "link_text": "SwiftRe Account Manager, Singapore (SG)",
+    "from": "https://www.swissre.com/careers/jobSearch.html",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "owledge Risk Knowledge provides fresh perspectives on key topics, with a focus on enabling growth and innovation in the insurance industry. Discover Mitigating climate risk Living longer, healthier lives Advance with AI Building a sustainable future Navigating global markets Risk Perspectives blog Swiss Re's Group Topics Discover"
+   },
+   {
+    "url": "https://www.swissre.com/careers/job/Analytics-Engineer/1463315033",
+    "title": "Analytics Engineer",
+    "link_text": "Analytics Engineer, Bratislava (SK)",
+    "from": "https://www.swissre.com/careers/jobSearch.html",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "owledge Risk Knowledge provides fresh perspectives on key topics, with a focus on enabling growth and innovation in the insurance industry. Discover Mitigating climate risk Living longer, healthier lives Advance with AI Building a sustainable future Navigating global markets Risk Perspectives blog Swiss Re's Group Topics Discover"
+   },
+   {
+    "url": "https://www.swissre.com/careers/job/Application-Engineer-III/1454163333",
+    "title": "Application Engineer III",
+    "link_text": "Application Engineer III, Hyderabad (TG, IN)",
+    "from": "https://www.swissre.com/careers/jobSearch.html",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "owledge Risk Knowledge provides fresh perspectives on key topics, with a focus on enabling growth and innovation in the insurance industry. Discover Mitigating climate risk Living longer, healthier lives Advance with AI Building a sustainable future Navigating global markets Risk Perspectives blog Swiss Re's Group Topics Discover"
+   },
+   {
+    "url": "https://www.swissre.com/careers/job/Senior-Databricks-Platform-Engineer/1444236633",
+    "title": "Senior Databricks Platform Engineer",
+    "link_text": "Senior Databricks Platform Engineer, Hyderabad (TG, IN)",
+    "from": "https://www.swissre.com/careers/jobSearch.html",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "owledge Risk Knowledge provides fresh perspectives on key topics, with a focus on enabling growth and innovation in the insurance industry. Discover Mitigating climate risk Living longer, healthier lives Advance with AI Building a sustainable future Navigating global markets Risk Perspectives blog Swiss Re's Group Topics Discover"
+   }
+  ],
+  "yayasanpetronas": [
+   {
+    "url": "https://www.yayasanpetronas.com.my/request-for-quotation/",
+    "title": "Sourcing Exercise for Establishment of Price Agreement 2026",
+    "link_text": "Request for Quotation",
+    "from": "https://www.yayasanpetronas.com.my/careers/",
+    "heat": [],
+    "related": [
+     "disaster risk"
+    ],
+    "deadline_text": "Submission Deadline : 13 April 2026",
+    "evidence": "s Media Releases Annual Reports Archived Stories Access for Impact Proposal Calls Request for Proposal: One Million Trees Request for Proposal: Community-Based Disaster Risk Management (CBDRM) Request for Proposal: Implementation of Climate Education Programme (Regenerative Living Lab) Request for Quotation Grant Calls Donation Par"
+   }
+  ],
+  "indianinstituteofpublich": [
+   {
+    "url": "https://iiphg.edu.in/director/",
+    "title": "Director ",
+    "link_text": "Director",
+    "from": "https://iiphg.edu.in/scholarships-and-fellowships/",
+    "heat": [
+     "heat wave",
+     "heat health"
+    ],
+    "related": [],
+    "deadline_text": null,
+    "evidence": "ies & Working Papers Conference Papers Journal Articles Reports and Periodicals Webinar & Presentation IIPHG Newsletter Unnat Bharat Abhiyan Covid19 Activities Heat Wave Videos Tender Work With Us Work With Us About US About IIPHG Acts, Accreditation, Ranking & Recognition Dignitaries messages and appreciation RTI Donors Dr. Ni"
+   },
+   {
+    "url": "https://iiphg.edu.in/associate-fellow-of-industrial-health/",
+    "title": "Associate  Fellow  of  Industrial  Health ",
+    "link_text": "Associate Fellow of Industrial Health",
+    "from": "https://iiphg.edu.in/scholarships-and-fellowships/",
+    "heat": [
+     "heat wave",
+     "heat health"
+    ],
+    "related": [
+     "occupational health"
+    ],
+    "deadline_text": "Last date for receipt of application is 15th February 2023",
+    "evidence": "ies & Working Papers Conference Papers Journal Articles Reports and Periodicals Webinar & Presentation IIPHG Newsletter Unnat Bharat Abhiyan Covid19 Activities Heat Wave Videos Tender Work With Us Work With Us About US About IIPHG Acts, Accreditation, Ranking & Recognition Dignitaries messages and appreciation RTI Donors Dr. Ni"
+   }
+  ]
+ }
+}
