@@ -107,7 +107,7 @@
    "other than Small Finance Banks, Payment Banks, and Local Area Banks": true
   },
   "https://www.sbp.org.pk/circulars/fsd-circular-no-01-of-2025": {
-   "FSD Circular No. 01": false
+   "FSD Circular No. 01": true
   },
   "https://pidg.org/pidg-august-energy-30-million-platform-eaas/": {
    "PIDG and August Energy launch USD 30 million platform": true,
@@ -144,7 +144,7 @@
    "49,000 women across Delhi and Gujarat have received this insurance": true
   },
   "https://www.preventionweb.net/publication/how-india-adapting-heatwaves-assessment-heat-action-plans-insights-transformative": {
-   "How Is India Adapting": false
+   "How Is India Adapting": true
   },
   "https://www.coa.gov.ph/wpfd_file/coa-circular-no-2023-001-april-18-2023/": {
    "COA Circular No. 2023-001": false
@@ -258,6 +258,13 @@
   },
   "https://www.preventionweb.net/news/seadrif-and-philippine-treasury-launch-nationwide-disaster-insurance-unlock-rapid-funding-and": {
    "SEADRIF and Philippine Treasury": false
+  },
+  "https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/": {
+   "now treats heat as one of 13 key climate hazards": false,
+   "Draft Climate Risk Disclosure directions compel banks to map and stress-test heat exposure": false,
+   "Approximately 60%": false,
+   "₹3.81 trillion microfinance portfolio is concentrated in agriculture and allied activities": false,
+   "most exposed to heat stress include microfinance clients, agricultural households, gold-loan borrowers": false
   }
  },
  "https://www.insurance.gov.ph/wp-content/uploads/2022/11/CL2015_53.pdf": "OK",
@@ -324,5 +331,6 @@
  "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2541_Ql0SOe.pdf?source=lsapps": "OK",
  "https://www.undp.org/thailand/publications/bangkok-financing-strategy-tackling-urban-heat": "BLOCKED",
  "https://energy.prayaspune.org/our-work/article-and-blog/heat-notification-implications": "OK",
- "https://www.preventionweb.net/news/seadrif-and-philippine-treasury-launch-nationwide-disaster-insurance-unlock-rapid-funding-and": "BLOCKED"
+ "https://www.preventionweb.net/news/seadrif-and-philippine-treasury-launch-nationwide-disaster-insurance-unlock-rapid-funding-and": "BLOCKED",
+ "https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/": "BLOCKED"
 }
