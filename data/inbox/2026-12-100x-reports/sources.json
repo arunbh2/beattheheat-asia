@@ -1,0 +1,45 @@
+[
+ {
+  "type": "source",
+  "id": "nx-imf-2026",
+  "title": "The Growth Effects of Natural Disasters: Evidence From A Novel Global Dataset Over 1970-2023 (IMF Working Paper 2026/106, full text at its current address)",
+  "publisher": "International Monetary Fund",
+  "year": 2026,
+  "kind": "Working paper",
+  "doc": "primary",
+  "page": "/heat-economic-risk/",
+  "url": "https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026106-source-pdf.pdf",
+  "expect": [
+   "storms, floods, droughts, and heatwaves significantly reduce growth on impact",
+   "storms or heatwaves reducing growth by ~0.5pp",
+   "contemporaneous growth impact of storms and heatwaves has attenuated",
+   "would lower growth by ~1.14pp",
+   "advanced economies seem less harmed",
+   "About 68% of years see at least one heatwave",
+   "increased air-conditioning penetration",
+   "may not trigger formal emergency declarations",
+   "196 countries over the period 1970"
+  ],
+  "note": "Staged for Phase 2 of the newest pages, 100x: a report's full text at its current address, behind a line on a report page, checked before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "nx-imf-2024",
+  "title": "Rising Temperature, Nuanced Effects: Evidence from Seasonal and Sectoral Data (IMF Working Paper 2024/202, full text at its current address)",
+  "publisher": "International Monetary Fund",
+  "year": 2024,
+  "kind": "Working paper",
+  "doc": "primary",
+  "page": "/heat-economic-risk/",
+  "url": "https://www.imf.org/-/media/files/publications/wp/2024/english/wpiea2024202-print-pdf.pdf",
+  "expect": [
+   "by about 0.8 percentage points",
+   "hotter spring and summer temperatures reduce growth in real value-added of manufacturing",
+   "most significantly, of agriculture",
+   "larger and more persistent than the positive effect of a warmer winter",
+   "seasonal temperature is a better approximation of weather than annual temperature",
+   "which could affect labor productivity"
+  ],
+  "note": "Staged for Phase 2 of the newest pages, 100x: a report's full text at its current address, behind a line on a report page, checked before the site uses it. Not published from the inbox."
+ }
+]
