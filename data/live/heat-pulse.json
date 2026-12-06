@@ -16,17 +16,17 @@
   "method": "Last 7 complete days (UTC) against the 7 before; no percentage change is given when the earlier week has fewer than 20 views or articles. Cities are matched by name and older names (Bangalore, Chittagong, Saigon, Calcutta, Bombay); countries by the feed's place tag or the name. Themes are counted from English headlines with fixed word lists in tools/heat-pulse/run.js; a headline can touch several themes, and non-English headlines rarely match.",
   "status": "ok",
   "stale": false,
-  "fetched_at": "2026-12-04T22:19:20Z",
-  "checked_at": "2026-12-04T22:19:20Z"
+  "fetched_at": "2026-12-06T11:06:48Z",
+  "checked_at": "2026-12-06T11:06:48Z"
  },
  "period": {
-  "last_7_days": "2026-11-27 to 2026-12-03",
-  "previous_7_days": "2026-11-20 to 2026-11-26"
+  "last_7_days": "2026-11-29 to 2026-12-05",
+  "previous_7_days": "2026-11-22 to 2026-11-28"
  },
  "news_feed": {
   "headlines_last_7_days": 2,
-  "headlines_previous_7_days": 6,
-  "regional_items_seen_last_fetch": 522,
+  "headlines_previous_7_days": 5,
+  "regional_items_seen_last_fetch": 513,
   "note": "Everything the site's heat news feed gathered in each week. A city or country with none is not in the feed's headlines; it does not mean there was no heat or no news."
  },
  "news_by_city": [
@@ -36,6 +36,23 @@
    "country": "India",
    "names_matched": [
     "Ahmedabad"
+   ],
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
+  },
+  {
+   "id": "akola",
+   "name": "Akola",
+   "country": "India",
+   "names_matched": [
+    "Akola"
    ],
    "last_7_days": 0,
    "previous_7_days": 0,
@@ -274,6 +291,23 @@
    }
   },
   {
+   "id": "jalgaon",
+   "name": "Jalgaon",
+   "country": "India",
+   "names_matched": [
+    "Jalgaon"
+   ],
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
+  },
+  {
    "id": "kathmandu",
    "name": "Kathmandu",
    "country": "Nepal",
@@ -332,6 +366,23 @@
    "names_matched": [
     "Mumbai",
     "Bombay"
+   ],
+   "last_7_days": 0,
+   "previous_7_days": 0,
+   "change_percent": null,
+   "headlines_by_theme": {
+    "power_and_cooling": 0,
+    "health": 0,
+    "work_and_school": 0,
+    "water_and_place": 0
+   }
+  },
+  {
+   "id": "nanded",
+   "name": "Nanded",
+   "country": "India",
+   "names_matched": [
+    "Nanded"
    ],
    "last_7_days": 0,
    "previous_7_days": 0,
@@ -476,7 +527,7 @@
   {
    "country": "Philippines",
    "last_7_days": 1,
-   "previous_7_days": 5,
+   "previous_7_days": 4,
    "change_percent": null,
    "headlines_by_theme": {
     "power_and_cooling": 0,
@@ -544,9 +595,9 @@
     "Wet-bulb_temperature",
     "Oral_rehydration_therapy"
    ],
-   "last_7_days": 4642,
-   "previous_7_days": 4317,
-   "change_percent": 7.5
+   "last_7_days": 4791,
+   "previous_7_days": 4287,
+   "change_percent": 11.8
   },
   {
    "language": "bn",
@@ -557,7 +608,7 @@
     "হিট_স্ট্রোক"
    ],
    "last_7_days": 4,
-   "previous_7_days": 9,
+   "previous_7_days": 8,
    "change_percent": null
   },
   {
@@ -574,7 +625,7 @@
     "मौखिक_पुनर्जलीकरण_चिकित्सा",
     "लू_लगना"
    ],
-   "last_7_days": 3,
+   "last_7_days": 2,
    "previous_7_days": 10,
    "change_percent": null
   },
@@ -586,9 +637,9 @@
     "Oralit",
     "Sengatan_panas"
    ],
-   "last_7_days": 44,
-   "previous_7_days": 31,
-   "change_percent": 41.9
+   "last_7_days": 54,
+   "previous_7_days": 32,
+   "change_percent": 68.8
   },
   {
    "language": "km",
@@ -609,7 +660,7 @@
     "उष्माघात"
    ],
    "last_7_days": 1,
-   "previous_7_days": 0,
+   "previous_7_days": 1,
    "change_percent": null
   },
   {
@@ -619,7 +670,7 @@
     "ग्रीष्मलहर",
     "पुनर्जलीकरण_चिकित्सा"
    ],
-   "last_7_days": 2,
+   "last_7_days": 3,
    "previous_7_days": 5,
    "change_percent": null
   },
@@ -630,8 +681,8 @@
     "ଓଆରଟି",
     "ଅଂଶୁଘାତ"
    ],
-   "last_7_days": 7,
-   "previous_7_days": 6,
+   "last_7_days": 4,
+   "previous_7_days": 5,
    "change_percent": null
   },
   {
@@ -640,8 +691,8 @@
    "articles": [
     "මුඛ_ප්‍රතිසජලන_ළවණය"
    ],
-   "last_7_days": 3,
-   "previous_7_days": 7,
+   "last_7_days": 1,
+   "previous_7_days": 9,
    "change_percent": null
   },
   {
@@ -650,8 +701,8 @@
    "articles": [
     "வாய்வழி_நீரேற்ற_சிகிச்சை"
    ],
-   "last_7_days": 5,
-   "previous_7_days": 7,
+   "last_7_days": 3,
+   "previous_7_days": 8,
    "change_percent": null
   },
   {
@@ -661,8 +712,8 @@
     "ఓరల్_రీహైడ్రేషన్_థెరపీ",
     "వడదెబ్బ"
    ],
-   "last_7_days": 4,
-   "previous_7_days": 5,
+   "last_7_days": 5,
+   "previous_7_days": 4,
    "change_percent": null
   },
   {
@@ -673,8 +724,8 @@
     "การรักษาด้วยการให้สารน้ำทางปาก",
     "โรคลมเหตุร้อน"
    ],
-   "last_7_days": 8,
-   "previous_7_days": 9,
+   "last_7_days": 16,
+   "previous_7_days": 8,
    "change_percent": null
   },
   {
@@ -684,8 +735,8 @@
     "Matinding_init",
     "Istrok_sa_init"
    ],
-   "last_7_days": 3,
-   "previous_7_days": 6,
+   "last_7_days": 6,
+   "previous_7_days": 4,
    "change_percent": null
   },
   {
@@ -696,8 +747,8 @@
     "Liệu_pháp_bù_dịch_qua_đường_uống",
     "Sốc_nhiệt"
    ],
-   "last_7_days": 20,
-   "previous_7_days": 8,
+   "last_7_days": 18,
+   "previous_7_days": 12,
    "change_percent": null
   }
  ]
