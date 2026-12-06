@@ -9,9 +9,9 @@
   "coverage_note": "Counts what volunteers and local mappers have tagged within 5 km of each city's centre, not what exists: tagging depends on who has mapped a place, so a low count describes the map, not the city. There is no agreed tag for cooling centres, so none are counted, and a tag says nothing about whether a place is open, free, working or reachable. Each city appears on its own page only, never side by side.",
   "status": "ok",
   "stale": false,
-  "fetched_at": "2026-12-06T13:35:09Z",
-  "checked_at": "2026-12-06T13:35:09Z",
-  "record_count": 21
+  "fetched_at": "2026-12-06T13:46:53Z",
+  "checked_at": "2026-12-06T13:46:53Z",
+  "record_count": 25
  },
  "kinds": [
   {
@@ -74,6 +74,22 @@
    }
   },
   {
+   "city": "hanoi",
+   "name": "Hanoi",
+   "country": "Vietnam",
+   "lat": 21.03,
+   "lon": 105.85,
+   "radius_km": 5,
+   "map_as_of": "2026-12-06",
+   "counts": {
+    "drinking_water": 19,
+    "toilets": 122,
+    "shelter": 31,
+    "park": 136,
+    "health": 127
+   }
+  },
+  {
    "city": "manila",
    "name": "Manila",
    "country": "Philippines",
@@ -96,7 +112,7 @@
    "lat": -6.21,
    "lon": 106.85,
    "radius_km": 5,
-   "map_as_of": "2026-07-28",
+   "map_as_of": "2026-07-24",
    "counts": {
     "drinking_water": 7,
     "toilets": 26,
@@ -346,6 +362,22 @@
    }
   },
   {
+   "city": "quezoncity",
+   "name": "Quezon City",
+   "country": "Philippines",
+   "lat": 14.68,
+   "lon": 121.04,
+   "radius_km": 5,
+   "map_as_of": "2026-06-01",
+   "counts": {
+    "drinking_water": 6,
+    "toilets": 76,
+    "shelter": 62,
+    "park": 86,
+    "health": 95
+   }
+  },
+  {
    "city": "chiangmai",
    "name": "Chiang Mai",
    "country": "Thailand",
@@ -375,6 +407,38 @@
     "shelter": 0,
     "park": 5,
     "health": 150
+   }
+  },
+  {
+   "city": "nanded",
+   "name": "Nanded",
+   "country": "India",
+   "lat": 19.15,
+   "lon": 77.31,
+   "radius_km": 5,
+   "map_as_of": "2026-12-06",
+   "counts": {
+    "drinking_water": 0,
+    "toilets": 2,
+    "shelter": 0,
+    "park": 4,
+    "health": 175
+   }
+  },
+  {
+   "city": "jalgaon",
+   "name": "Jalgaon",
+   "country": "India",
+   "lat": 21,
+   "lon": 75.56,
+   "radius_km": 5,
+   "map_as_of": "2026-12-06",
+   "counts": {
+    "drinking_water": 0,
+    "toilets": 1,
+    "shelter": 0,
+    "park": 5,
+    "health": 178
    }
   }
  ]
