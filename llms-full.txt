@@ -10258,6 +10258,141 @@ Limits:
 - Figures stay in their source's frame: a temperature recorded at one mission, an estimate cited from another body, a drop in one province's output. None is added to another or read as a trend for the region.
 - Agencies are not compared or ranked, and no document is a measure of a country's preparedness.
 
+## Institutional lenses: how power sees extreme heat
+https://beattheheat.asia/understand/#lenses
+Defence ministries, treasuries, central banks and investors each read heat through their own models. These pages read their documents in their own checked words, then ask what each lens does not yet see about the people who live with heat.
+- Intelligence and defence: What defence and intelligence documents see about heat, and what they miss. https://beattheheat.asia/heat-and-security/
+- Public finance and procurement: What budgets, finance commissions and audits show about heat, and who they do not yet reach. https://beattheheat.asia/fund/public-finance/
+- Banks, microfinance and regulators: How financial supervision and lenders see heat, and where the last mile is outside the frame. https://beattheheat.asia/fund/banks-regulators/
+- Private capital and markets: What investors price, where capital is moving, and what markets cannot yet see. https://beattheheat.asia/fund/private-capital/
+- Agriculture, seeds and cold chains: A fifth lens, in preparation.
+
+## Public finance and extreme heat: what budgets show, and what they do not yet see
+https://beattheheat.asia/fund/public-finance/
+Heat reaches treasuries in two ways: through relief and power bills when it strikes, and through the money that could prepare for it. Read in their own words, budgets, finance commissions and audits across South and Southeast Asia show where heat has entered public finance, where it sits inside wider disaster and climate lines, and how money moves, or waits, between a fund and a ward.
+These pages read published documents for understanding. They are not financial, legal, regulatory, credit or investment advice, and nothing here is an offer, a rating or a recommendation to buy, lend or insure.
+Where heat sits in public finance, place by place:
+- Bangladesh, Climate budget report, Finance Division, 2025-26: Of the money allocated to the ministries and divisions it counts as climate-relevant, BDT 41,208.97 crore is designated specifically for climate-related initiatives. Heat appears among the health impacts the report describes, not as a budget line.
+- India, Sixteenth Finance Commission, 2026 to 2031: Recommends adding heatwaves and lightning to the national list of disasters.
+- India, Explanatory memorandum on the Commission's report: Records a recommended corpus of ₹2,04,401 crore for the State Disaster Response and Mitigation Funds together, and ₹79,406 crore for the national funds, for 2026-27 to 2030-31.
+- India, Answer in Parliament, August 2026: The Ministry of Home Affairs has included heatwaves and lightning in the list of notified natural calamities, and heat wave mitigation projects are eligible under the disaster mitigation funds.
+- India (Mumbai), Municipal climate budget, 2026-27: An estimated ₹20,730.04 crore of the city's capital expenditure is identified as climate-aligned, and urban heat is named among the city's five key climate risks.
+- Philippines, Local climate budget tagging: A joint circular of the budget department, the Climate Change Commission and the local government department introduced local climate budget tagging in 2015, so local governments can code climate-related programmes and projects.
+- Singapore, Building energy efficiency: The buildings authority reports that its highest-performing buildings have reached a 72% improvement in energy efficiency from 2005 levels, against an 80% target for 2030, and that more than 40 buildings have adopted alternative cooling technologies.
+- Sri Lanka, IMF programme review, 2026: The review gives access to about US$695 million and records that prior actions on restoring fuel and electricity cost-recovery pricing were met.
+- Viet Nam, National Cooling Action Plan, 2025: Cooling used 71.38 TWh, 25.2% of the country's generated and purchased power, and the plan expects the sector's emissions to double by 2050.
+India: heat enters the disaster funds, and the question of spending:
+- A World Bank review prepared for the Commission found that around 23.8% of the State Disaster Mitigation Fund allocated in the previous award period had been used by 31 March 2024.
+- The Commission read States' spending on disaster relief from what they booked under major head 2245 of their accounts, the line that makes relief spending visible.
+- A 2026 study by the Centre for Budget and Governance Accountability with Greenpeace India tracked ₹8.57 lakh crore across 130 Union schemes and found around 10% allocated to schemes directly relevant to heat.
+- The same study reports that India has no dedicated national budget framework or scheme focused only on heat.
+- Prayas notes that heat stress comes from humidity, warm nights and long exposure, not maximum daytime temperature alone, and that a singular focus on heatwave thresholds can miss it.
+- It cites studies suggesting that a 1 °C rise in mean temperature can reduce the incomes of informal workers by up to 16%.
+From allocation to delivery:
+- Transparency International Bangladesh's 2025 study of climate finance found that 21 of 51 internationally funded projects it examined were extended, with their average duration rising from 1,958 to 2,978 days.
+- The same study examined 891 projects under the Bangladesh Climate Change Trust.
+Buying cooling at public scale:
+- Andhra Pradesh tendered district cooling for its government complex in 2018 as a 32-year public-private concession for 20,000 RT; Tabreed was selected and the concession was signed in 2019.
+- Tabreed committed to design the system for a 50% reduction in electricity demand for cooling.
+- The same document records a 32-year concession, secured in 2023, for 125,000 RT of district cooling at Hyderabad.
+Who public budgets reach, and who they do not yet reach:
+- The World Bank's A Livable Future reports that informal workers' earnings fall about 40 percent during a heatwave.
+- It finds that almost 250 million people across South Asia live in informal housing that provides essentially no protection from heat.
+- It reports that heat early warning systems have a benefit-cost ratio of 50:1 in Indian cities.
+- In April 2026 India's Ministry of Labour and Employment issued a nationwide heatwave advisory for workers, setting out measures such as rescheduled working hours, drinking water, rest areas and cooling of workplaces.
+What these documents do not yet see (Common Shade's reading, not the documents'):
+- In the budgets read here, heat mostly sits inside wider lines: disaster relief, climate tags, power subsidies. Naming heat as a disaster makes relief possible; a line that tracks what is spent on preparing for heat, from allocation to delivery, is harder to find. See: Plan a heat response https://beattheheat.asia/plan/; Where heat's costs land https://beattheheat.asia/heat-economy/where-costs-land/
+- Relief money moves when a disaster is declared. Preparation money, for cool roofs, shade, shelters and warnings, depends on projects being ready and audit rules being clear, which is where local governments say they need help. See: Solutions library https://beattheheat.asia/solutions/; Who keeps it running https://beattheheat.asia/heat-economy/who-keeps-it-running/
+- Most of the people heat harms most are outside the budget lines read here: informal and outdoor workers, tenants in informal settlements, small towns without credit ratings, rural clinics, persons with disabilities and the women who carry care through hot weeks. See: Rest without losing income https://beattheheat.asia/rest-without-losing-income/; Disability and extreme heat https://beattheheat.asia/heat-and-disability/; Care through heat https://beattheheat.asia/care-through-heat/
+- Heat pushes power demand up just as it pushes earnings down, so treasuries feel it on both sides: in the cost of keeping power on, and in the incomes and taxes that fall. See: Heat as an economic risk https://beattheheat.asia/heat-economic-risk/; Who could help a household through a hot season https://beattheheat.asia/social-protection/
+Proposals, not findings (options the documents point to, not tested here):
+- A heat or cooling sub-code inside the financial management systems treasuries already run, so spending on preparation can be followed from allocation to delivery.
+- Ready-made project designs for heat mitigation that local governments can adapt, so mitigation windows can be spent without fear of audit findings.
+- Public buildings, schools and clinics as first buyers of passive cooling and efficient fans and chillers, with codes linked to building permits.
+- Moving part of emergency spending toward arrangements agreed before the heat: early warning, targeted cooling support for households and co-funded wage protection for informal workers.
+Limits:
+- This is a reading of published documents, not a survey of what institutions do. Much budgeting, lending and risk work is not public.
+- This collection is not exhaustive, and it is weighted to documents in English. A line appears only where the document's own words were found.
+- Figures stay in their source's frame and currency: an allocation is not spending, a target is not an outcome, a fund's size is not money reaching people, and none is added to another or converted.
+- Places, institutions, funds and companies are not compared or ranked, and no document is a measure of a country's preparedness.
+
+## Banks, microfinance and regulators: how financial supervision sees extreme heat
+https://beattheheat.asia/fund/banks-regulators/
+Heat reaches a loan before it reaches a balance sheet: a hot week cuts a borrower's earnings, and repayments follow. Read in their own words, the circulars, stress tests, insurance rules and industry reviews across South and Southeast Asia show where heat has entered financial supervision, where it sits beside floods and cyclones, and where the last mile of credit is still outside the frame.
+These pages read published documents for understanding. They are not financial, legal, regulatory, credit or investment advice, and nothing here is an offer, a rating or a recommendation to buy, lend or insure.
+What supervisors have written about heat:
+- Global, Basel Committee on Banking Supervision, 2025: Published a framework for the voluntary disclosure of climate-related financial risks.
+- India, Reserve Bank of India, climate stress test, 2024: Frames heatwaves among acute physical risks, but the hazards chosen for the banks' exercise were flood and cyclone.
+- India, Reserve Bank of India, climate directions, 2025: For the purpose of these directions, commercial banks exclude small finance banks, payment banks and local area banks.
+- India, Reserve Bank of India, priority sector lending directions: Sets a total priority sector target of 40 per cent of adjusted net bank credit, across categories including agriculture, small enterprises, housing, social infrastructure and renewable energy.
+- India, IRDAI, rural and social sector obligations: Insurers together are to cover 25,000 gram panchayats in 2025-26, rising to 50,000 in 2026-27.
+- Indonesia, OJK, Climate Risk and Banking Resilience Assessment, 2026: Released to strengthen the banking sector's resilience against transition and physical risks from climate change.
+- Malaysia, Bank Negara Malaysia, climate risk stress test methodology, 2024: Names heatwaves among acute physical risks, asks banks to assess quantitatively how climate risk could change borrowers' repayment ability, collateral value or loan recovery, and notes that households' probability of default can rise through loss of income.
+- Philippines, Insurance Commission, Circular Letter 2015-53: Its rules for parametric microinsurance allow triggers built on temperature and relative humidity, require a fallback mechanism if the primary data source fails, and require claims to be paid within ten working days of a complete submission.
+- Thailand, Bank of Thailand, annual report, 2024: Its first pilot test in 2024 focused on physical risk with 11 banks, preparing for a scenario of severe and sudden major flooding in 2030.
+Banks' own disclosures:
+- UOB's 2024 sustainability report lists heat waves among acute physical risks, notes that more frequent and severe heat waves could have wide-ranging economic effects, and describes a bottom-up climate stress test approach developed in 2022.
+- Bank Negara Malaysia's methodology suggests institutions may study the correlation between near-surface air temperature, heat waves and mortality rates.
+Microfinance: heat in the repayment story:
+- The Microfinance Industry Network's 2025 review describes 2024-25 as a year of challenge, citing a combination of heatwave and other pressures, and notes the long and extreme heatwave of the year's first quarter.
+- CRISIL Ratings attributes a fall in average monthly collection efficiency to about 96% in the first quarter to a blend of factors that includes elections and an intense heat wave.
+Instruments already working:
+- SEWA's heat and excessive rainfall cover, assessed by the ILO, covered 21,000 members from April 2025 to April 2026, with weekly heat phases, a premium of ₹633 (US$ 7.44) per member and payouts at a loss ratio of about 71 per cent.
+- Its heat and cyclone cover reached 225,000 informal women workers across 34 districts; the cyclone layer, added for 51,000 members, paid out at a loss ratio of about 2.27 per cent.
+- Mahila Housing Trust, a 2026 Earthshot Prize finalist, uses reflective roof coatings that can lower indoor temperatures by up to 5°C, and 49,000 women across Delhi and Gujarat have received its parametric heat insurance.
+- The Green Climate Fund's FP241 finances mitigation and adaptation projects in Indian small and medium enterprises.
+What these documents do not yet see (Common Shade's reading, not the documents'):
+- In the supervisory documents read here, heat is often named among physical risks, but the exercises that turn risk into numbers mostly model floods and cyclones. A hot season that cuts earnings for weeks does not look like a flood on a balance sheet. See: Vicious cycles https://beattheheat.asia/#loops; Where heat's costs land https://beattheheat.asia/heat-economy/where-costs-land/
+- Heat reaches lenders through borrowers' working hours, health and stock. The industry reviews read here name heat beside elections and debt stress, so its own share in missed repayments is not separated out. See: Rest without losing income https://beattheheat.asia/rest-without-losing-income/; Who is at risk https://beattheheat.asia/who-is-at-risk/
+- The lenders closest to people living with heat, small banks, cooperatives and microfinance institutions, sit partly outside the climate rules read here. That is where a heat shock is felt first. See: Paying when heat strikes https://beattheheat.asia/paying-when-heat-strikes/; Who could help a household through a hot season https://beattheheat.asia/social-protection/
+- Rules for parametric insurance already exist in the region. Whether a payout reaches a worker in time, and matches the heat that stopped their work, depends on the trigger and the data behind it. See: Heat insurance and financial protection https://beattheheat.asia/paying-when-heat-strikes/insurance/; How it works https://beattheheat.asia/paying-when-heat-strikes/insurance/how-it-works/
+Proposals, not findings (options the documents point to, not tested here):
+- A heat module inside existing climate stress tests that turns local temperature, humidity and lost working hours into borrower cash-flow shocks, and lets verified cooling investments reduce stressed losses.
+- Naming heat adaptation and passive cooling as eligible inside existing priority lending and green finance categories.
+- Counting parametric heat and wage cover, with independent data and prompt payouts, toward existing rural and social insurance obligations.
+- An agreed approach for short repayment deferrals when a verified heat trigger fires, so lenders closest to borrowers do not carry the shock alone.
+Limits:
+- This is a reading of published documents, not a survey of what institutions do. Much budgeting, lending and risk work is not public.
+- This collection is not exhaustive, and it is weighted to documents in English. A line appears only where the document's own words were found.
+- Figures stay in their source's frame and currency: an allocation is not spending, a target is not an outcome, a fund's size is not money reaching people, and none is added to another or converted.
+- Places, institutions, funds and companies are not compared or ranked, and no document is a measure of a country's preparedness.
+
+## Private capital and extreme heat: what investors price, and what they cannot yet see
+https://beattheheat.asia/fund/private-capital/
+Private money already moves where heat threatens contracted cash flows: district cooling, cold chains, efficient buildings. Read in their own words, investors' studies, deal records and development finance documents show where capital is going, what it measures, and why the losses heat causes in homes and informal work remain hard to finance.
+These pages read published documents for understanding. They are not financial, legal, regulatory, credit or investment advice, and nothing here is an offer, a rating or a recommendation to buy, lend or insure.
+Where capital is moving:
+- Climate venture capital, ADB Ventures Investment Fund 2: Invests in early-stage, technology-driven companies that enhance climate resilience, up to $4 million per investment, and aims to mobilise at least $200 million in private capital through co-investments.
+- Cold chains, Celcius Logistics, Series B, 2025: Raised Rs 250 crore in Series B funding to expand its cold chain network.
+- Cooling efficiency, Actis and bbp, 2025: Actis acquired bbp, which reports more than 400,000 refrigeration tons of cooling systems optimised across 9 markets and says space cooling typically uses up to 60% of an asset's energy in Asia.
+- District cooling, IFC and Tabreed Asia: IFC's project record describes an equity investment of US$25 million for a 25% stake in a district cooling company, to deploy around 90,000 refrigeration tons of cooling in India and other Asian markets.
+- Energy as a service, PIDG and August Energy, 2025: Launched a USD 30 million platform for decarbonisation through energy-as-a-service across Southeast Asia.
+- Guarantees, ADB IF-CAP: For every $1 of guarantees, ADB says it can accelerate up to $5 of climate finance, for mitigation and adaptation.
+- Sustainability fund, Green Climate Fund, SAP037: The Green Climate Fund supports the Avaana Sustainability Fund, a cross-cutting project under implementation.
+Where investors' models already see heat:
+- A 2024 study by S&P Global, published with GIC, estimates that physical climate risks could cost up to US$559 billion by 2050, 28% of the real estate asset value in the S&P Global REIT Index, under a medium-high scenario.
+- It estimates that 89% of the index's assets will be materially exposed to extreme heat by the 2050s.
+- Cornell's Global Labor Institute found heat stress associated with an average 4.1% loss in working-time productivity in the Bangladeshi garment factories it studied, and estimated USD 239 million in capital expenditure to remediate high heat stress across the export industry, with an average payback of 4.4 years in its worst-case scenario.
+- The World Bank's A Livable Future estimates that extreme heat already erases the equivalent of 31 million full-time jobs a year in South Asia.
+- It projects the sustainable cooling market across developing economies to exceed US$600 billion a year by 2050, with India alone an estimated US$1.6 trillion opportunity by 2040.
+Insurance and risk transfer:
+- In 2024, 92% of the 50,000 workers enrolled in a women's climate shock insurance initiative with SEWA received insurance payments after extreme heat, Swiss Re reports.
+- The workers in that initiative earn an average of three dollars a day.
+What these documents do not yet see (Common Shade's reading, not the documents'):
+- Capital moves where heat threatens a contract: a building's power bill, a cold store's spoiled stock, a factory's lost output. Losses that fall in homes and informal work, a worker's lost day or a clinic visit, produce no cash flow to finance against. See: Where heat's costs land https://beattheheat.asia/heat-economy/where-costs-land/; Businesses offering protection from heat https://beattheheat.asia/heat-economy/businesses/
+- Even where cooling pays for itself within a few years, smaller suppliers may lack long-term local-currency loans, and the buyers who would gain from cooler factories are rarely the ones asked to pay. See: Market heat https://beattheheat.asia/market-heat/; Who keeps it running https://beattheheat.asia/heat-economy/who-keeps-it-running/
+- Cooling bought without passive design and clean power can push heat and peak demand onto the streets and homes around it. What protects one building is not always what protects a neighbourhood. See: Solutions library https://beattheheat.asia/solutions/; Cooling India, read for action https://beattheheat.asia/cooling-investment-india/
+- Concessional and public money often takes the first risk so private money can follow. Where it does, who benefits, and who keeps the protection running, is worth asking each time. See: Heat Opportunities https://beattheheat.asia/opportunities/; Money for heat resilience https://beattheheat.asia/heat-economy/money/
+Proposals, not findings (options the documents point to, not tested here):
+- First-loss and guarantee capital from public and development funders to make smaller cooling and retrofit loans bankable.
+- Aggregating many small retrofits into one portfolio, through utilities or cooling-as-a-service contracts, so they reach the size investors look for.
+- Risk pools that pair parametric wage protection with physical passive cooling, so a payout and a cooler home arrive together.
+Limits:
+- This is a reading of published documents, not a survey of what institutions do. Much budgeting, lending and risk work is not public.
+- This collection is not exhaustive, and it is weighted to documents in English. A line appears only where the document's own words were found.
+- Figures stay in their source's frame and currency: an allocation is not spending, a target is not an outcome, a fund's size is not money reaching people, and none is added to another or converted.
+- Places, institutions, funds and companies are not compared or ranked, and no document is a measure of a country's preparedness.
+
 ## Disability and extreme heat
 
 What has to be true for a person with a disability to get through a heat wave, and who has to make it true.
@@ -11459,6 +11594,6 @@ Worth doing: Cite the original source of a figure as well as Common Shade. Pass 
 
 Please avoid: Presenting an illustrative number as measured. Illustrative figures are labelled illustrative. Reading an official plan, scheme or rule as proof that it worked. A rule on paper is not yet a result. Presenting a projection as a fact. Projections are labelled inferred. Ranking countries, cities or organisations from this site. It never does, and listing an organisation implies no partnership, affiliation or endorsement. Reading a signal's rung on the ladder as a score of how well an institution performs. The ladder records how far a signal has got. Inventing a statistic, study or link. If a figure is not here, say so, and look for it at its source.
 
-Partner API and MCP server (prepared, not yet live): A read-only partner API and remote MCP server over the same data as the site: no key, no account, nothing stored about what is asked. Tools: get_city_heat_profile, search_solutions, get_vicious_cycles, search_indian_haps, get_signals, get_underwriter_basis_risk, get_practical_actions, search_aidmi_corpus. Credit Common Shade (beattheheat.asia), CC BY 4.0, and link the record's url. Cite a figure's original source too. No key is needed. Please keep to a few requests a second and reuse answers for an hour: responses say they may be cached that long.
+Partner API and MCP server (prepared, not yet live): A read-only partner API and remote MCP server over the same data as the site: no key, no account, nothing stored about what is asked. Tools: get_city_heat_profile, search_solutions, get_vicious_cycles, search_indian_haps, get_signals, get_underwriter_basis_risk, get_practical_actions, search_aidmi_corpus, search_finance_sources. Credit Common Shade (beattheheat.asia), CC BY 4.0, and link the record's url. Cite a figure's original source too. No key is needed. Please keep to a few requests a second and reuse answers for an hour: responses say they may be cached that long.
 
 The record in full: https://beattheheat.asia/for-ai.json (structured) and https://beattheheat.asia/for-ai.txt (plain text).

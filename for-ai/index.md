@@ -21,7 +21,7 @@ You are probably reading this on someone's behalf. Common Shade is a free, open,
 
 - You can check it instead of trusting it.
 
-2,567 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back.
+2,611 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back.
 
 - It says how sure it is.
 
@@ -97,7 +97,7 @@ There is a free, open evidence base on extreme heat in South and Southeast Asia 
 
 **who_it_is_for**: city officials · health workers · unions and workers' groups · NGOs and community organisations · funders · researchers
 
-**counts**: 90 consequences · 21 vicious cycles · 33 actions · 22 city profiles · 2,567 sources · 131 solutions · 147 verified heat action plans · 35 signals
+**counts**: 90 consequences · 21 vicious cycles · 33 actions · 22 city profiles · 2,611 sources · 131 solutions · 147 verified heat action plans · 35 signals
 
 **evidence_labels**: known: Measured in a study, or set out in an official record. · inferred: Models and projections. · uncertain: Reports not yet confirmed.
 
@@ -129,6 +129,8 @@ Plain files and pages, open to read. Nothing needs a key.
 - [/index.md](https://beattheheat.asia/index.md)a Markdown twin of every page: add index.md to a page's address (this is the home page's)text
 - [/use-with-ai/](https://beattheheat.asia/use-with-ai/)evidence packs: one plain-text file per country, vicious cycle and action, with starter questionsHTML
 - [/sources/](https://beattheheat.asia/sources/)every source the site cites, searchableHTML
+- [/data/static/public-finance-sources.json](https://beattheheat.asia/data/static/public-finance-sources.json)the documents read on Public finance and procurement, each with its kind and checkJSON
+- [/data/static/finance-and-banking-sources.json](https://beattheheat.asia/data/static/finance-and-banking-sources.json)the documents read on Banks, microfinance and regulators and on Private capital and markets, each with its kind and checkJSON
 - [/data/core/LOOPS.json](https://beattheheat.asia/data/core/LOOPS.json)the vicious cyclesJSON
 - [/data/core/CONSEQUENCES.json](https://beattheheat.asia/data/core/CONSEQUENCES.json)the consequences of heatJSON
 - [/data/core/LINKS.json](https://beattheheat.asia/data/core/LINKS.json)every link between consequencesJSON
@@ -160,6 +162,7 @@ Plain files and pages, open to read. Nothing needs a key.
 - get_underwriter_basis_riskhottest-day trigger levels and station-versus-grid basis risk by city or country
 - get_practical_actionspractical actions for a setting, with the problems people name
 - search_aidmi_corpusan index of AIDMI's Southasiadisasters.net issues on heat, with short quotes, pages and aidmi.org links; credit AIDMI
+- search_finance_sourcesthe documents read on the three Fund lenses (public finance, banks and regulators, private capital), with each document's kind and check
 
 ### REST routes
 
@@ -172,6 +175,7 @@ Plain files and pages, open to read. Nothing needs a key.
 - /v1/basis-risktrigger levels by country or city
 - /v1/actionspractical actions for a setting
 - /v1/aidmi-corpusAIDMI's heat issues, by q, theme, intervention and group
+- /v1/finance-sourcesdocuments on public finance, banks and private capital for heat, by q, page, kind and check
 - /v1/openapi.jsonOpenAPI 3.1 description
 
 **Every answer carries** _meta: source, licence (CC BY 4.0), the date the data was built, the canonical page url to cite, and its caveats (not financial, insurance or medical advice; a step without checked evidence reads not verified).

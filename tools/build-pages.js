@@ -69,6 +69,7 @@ for (const g of NAVJ.groups) {
       <a class="hub-lead" href="${g.lead[0]}"><span class="eyebrow">Start with</span><b>${esc(g.lead[1])}</b><span>${esc(fillCounts(g.lead[2]))}</span><span class="hub-go">Open <span aria-hidden="true">→</span></span></a>
       <h2 class="hub-h">The core pages</h2>
       <ul class="hub-grid">${g.items.filter(i => i[3] === 1).map(card).join("")}</ul>
+      ${g.hub === "/understand/" ? require("./build-fund-lenses.js").lensesHtml(esc) : ""}
       ${guides.length ? `<h2 class="hub-h" id="by-setting">${esc(SG.H.plan)}</h2><p class="hub-p">One place each, in depth: a plan of the place, a library of measures with what the evidence shows for each, and what is not known.</p><ul class="hub-grid">${guides.map(card).join("")}</ul>` : ""}
       ${also.length ? `<h2 class="hub-h">Also in ${esc(g.h)}</h2><ul class="hub-grid hub-grid--quiet">${also.map(card).join("")}</ul>` : ""}
       ${onPaths.length ? `<h2 class="hub-h">Paths through this group</h2><p class="hub-p">Short, guided routes for each kind of reader. Choose one, and the site points you to your next stop.</p><ul class="hub-paths">${onPaths.map(p => `<li><a href="/paths/${p.id}/"><b>${esc(p.label)}</b><span>${esc(p.card)}</span></a></li>`).join("")}</ul>` : ""}
@@ -662,6 +663,7 @@ fs.writeFileSync(path.join(ROOT, "404.html"), page("", "Page not found", "This p
       <p class="eyebrow">Open to everyone</p><h2 class="hub-h" id="data-h">The data, to download and reuse</h2>
       <p class="hub-p">Everything on this page, free under CC BY 4.0. Money stays in its kind, the three triggers stay apart, and every source carries the result of our link check.</p>
       <ul class="rf-dl"><li><a href="/${SLUG}/data/heat-risk-finance.json" download><b>Everything, as one file</b><span>heat-risk-finance.json</span></a></li>${FILES.map(([f, , t]) => `<li><a href="/${SLUG}/data/${f}" download><b>${esc(t)}</b><span>${f}</span></a></li>`).join("")}</ul>
+      <p class="hub-p">The documents read on the three lenses on money, each with its kind and check: <a href="/data/static/public-finance-sources.json" download>public finance</a> · <a href="/data/static/finance-and-banking-sources.json" download>banks, regulators and private capital</a>. Read them on <a href="/fund/public-finance/">Public finance and procurement</a>, <a href="/fund/banks-regulators/">Banks, microfinance and regulators</a> and <a href="/fund/private-capital/">Private capital and markets</a>.</p>
       <blockquote class="cite-box">Common Shade. <i>Paying when heat strikes: heat risk finance in South and Southeast Asia.</i> beattheheat.asia/${SLUG}/. Checked ${esc(new Date(RF.checked + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }))}. CC BY 4.0.</blockquote>
       <p class="rf-disc">${esc(RF.disclaimer)} Figures are as reported by their sources on the date checked; amounts are in the currency reported, with a US dollar figure only where the source gave one.</p>
       <p class="hub-p">Something here wrong, out of date or unfair? We would be grateful to <a href="/corrections/">hear it</a>, and we will correct it in the open.</p>
@@ -682,6 +684,8 @@ require("./build-wb-heat.js")({ page, write, esc, ROOT });
 require("./build-heat-reports.js")({ page, write, esc, ROOT });
 // ---- Heat and security: what defence and intelligence documents see, and what they miss (tools/build-heat-security.js) ----
 require("./build-heat-security.js")({ page, write, esc, ROOT });
+// ---- The Institutional Lenses on money: public finance, banks and regulators, private capital (tools/build-fund-lenses.js) ----
+require("./build-fund-lenses.js")({ page, write, esc, ROOT });
 require("./build-intersections.js")({ page, write, esc, V, D });
 require("./build-visibility.js")({ page, write, esc, hero, V, D });
 require("./build-el-nino.js")({ page, write, esc, hero, V });
@@ -734,6 +738,13 @@ function searchIndex() {
   { const f = path.join(ROOT, "opportunities", "index.html"), s = fs.existsSync(f) ? fs.readFileSync(f, "utf8") : "";
     if (s) add("/opportunities/", "Heat Opportunities", (s.match(/name="description" content="([^"]*)"/) || [, ""])[1].replace(/&amp;/g, "&").replace(/&quot;/g, '"'), "Pages", 3.5,
       "jobs careers vacancies consultancies fellowships internships phd studentships grants funding calls tenders rfp procurement"); }
+  // the three Fund lenses, with the words people search for them by (tools/fund-lenses-text.js)
+  { const FL = require("./fund-lenses-text.js"), KW = {
+      "fund/public-finance": "public finance budget treasury ministry of finance 16th Finance Commission sixteenth finance commission SDRF SDMF NDRF PFMS major head 2245 procurement tender cool roof district cooling EESL climate budget tagging CCET LDRRMF audit",
+      "fund/banks-regulators": "central banks bank regulator supervisor RBI BNM SBP OJK MAS BOT IRDAI Bangladesh Bank Basel stress test MFI microfinance PSL priority sector lending parametric insurance",
+      "fund/private-capital": "private capital investors investment private equity venture capital REIT CaaS cooling as a service district cooling cold chain cat bonds catastrophe bonds reinsurance blended finance guarantees" };
+    FL.PAGES.forEach(p => add(`/${p.slug}/`, p.title, p.desc, "Pages", 3.5, KW[p.slug]));
+    add("/understand/#lenses", FL.LENSES.h, FL.LENSES.lede, "Pages", 3, "institutional lenses power defence treasury banks investors fund"); }
   PATHS.paths.forEach(p => add(`/paths/${p.id}/`, `Path: ${p.label}`, p.card, "Paths by role", 3, "path role"));
   const walk = dir => fs.readdirSync(dir, { withFileTypes: true }).forEach(e => {
     if (e.isDirectory() && !e.name.startsWith(".") && !/^(node_modules|\.git|research|tools|data|media|images|feeds|print|docs)$/.test(e.name)) walk(path.join(dir, e.name));

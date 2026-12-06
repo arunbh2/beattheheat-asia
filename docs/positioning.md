@@ -47,15 +47,18 @@ systems to who is exposed, what works and its limits, who can pay, and which ins
   build: `data/site/counts.json` (corrected: the brief named `data/stats.json`, which does not exist).
 - **Search** ranks guides and syntheses above directories of businesses and organisations.
 
-## 4. Lenses not yet built
-"Private capital and markets", "Banks, microfinance and regulators" and "Continuity of essential services" have no pages
-yet (/heat-and-security/ is a first reading toward the last). Each needs its own research batch and source check before it is a page or a menu item. Until then the nearest pages
-are /heat-economic-risk/, /paying-when-heat-strikes/insurance/, /heat-economy/money/ and /a-city-under-strain/.
+## 4. Lenses
+Built (6 December 2026): Intelligence and defence (/heat-and-security/, Understand), and three lenses on money in the Fund
+section, /fund/public-finance/, /fund/banks-regulators/ and /fund/private-capital/, each read from its own checked batch.
+Understand's hub carries one grid of the four at /understand/#lenses, linked from the Understand menu, so each lens has one
+home and no copy. Not yet built: "Agriculture, seeds and cold chains" (shown on the grid as in preparation) and
+"Continuity of essential services" (/a-city-under-strain/ is the nearest page). Each needs its own research batch and
+source check before it is a page or a menu item.
 
 ## 5. Open and accessible
 - Static first; text and data CC BY 4.0, code MIT. A major dataset or reading has JSON or CSV downloads, an `index.md`
   twin and a section in llms-full.txt.
-- **Partner API and MCP server (corrected):** prepared in `workers/api/` with eight read-only tools, **not yet live**.
+- **Partner API and MCP server (corrected):** prepared in `workers/api/` with nine read-only tools, **not yet live**.
   No page says it is live, or that others run on it, until `data/site/api.json` has `live: true` with a confirmed date.
 - **Accessibility (corrected):** WCAG 2.2 AA, the site's existing target (2.1 in the brief): keyboard access, polite live
   regions for filter results, AA contrast, skip links, 24px tap targets, and a table or text twin for every map or chart.

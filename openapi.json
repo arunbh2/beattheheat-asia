@@ -515,6 +515,58 @@
         }
       }
     },
+    "/data/static/public-finance-sources.json": {
+      "get": {
+        "operationId": "getDataStaticPublicFinanceSourcesJson",
+        "summary": "the documents read on Public finance and procurement, each with its kind and check",
+        "description": "the documents read on Public finance and procurement, each with its kind and check. A plain static file: no key, no login.",
+        "tags": [
+          "data"
+        ],
+        "responses": {
+          "200": {
+            "description": "The file.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": [
+                    "object",
+                    "array"
+                  ]
+                },
+                "example": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/static/finance-and-banking-sources.json": {
+      "get": {
+        "operationId": "getDataStaticFinanceAndBankingSourcesJson",
+        "summary": "the documents read on Banks, microfinance and regulators and on Private capital and markets, each with its kind and check",
+        "description": "the documents read on Banks, microfinance and regulators and on Private capital and markets, each with its kind and check. A plain static file: no key, no login.",
+        "tags": [
+          "data"
+        ],
+        "responses": {
+          "200": {
+            "description": "The file.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": [
+                    "object",
+                    "array"
+                  ]
+                },
+                "example": {}
+              }
+            }
+          }
+        }
+      }
+    },
     "/data/core/LOOPS.json": {
       "get": {
         "operationId": "getDataCoreLOOPSJson",

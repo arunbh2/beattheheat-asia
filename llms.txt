@@ -73,6 +73,10 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [How heat harms health, read for action](https://beattheheat.asia/heat-health-risks/index.md): The Lancet's 2021 review of heat and health risks in plain language (the body, who carries more risk, work, sport, cities, the future), a reading for South and Southeast Asia, and every reference with its own check
 - [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/index.md): a World Economic Forum report on insuring against extreme heat, two IMF working papers on heat and growth, an Asia-Pacific story with the Asian Development Bank and two McKinsey studies of India, read for action with each figure in its own frame, limits and every endnote checked
 - [Heat and security: what defence documents see, and what they miss](https://beattheheat.asia/heat-and-security/index.md): what defence and intelligence documents say about extreme heat (troops, aircraft, power grids, cascading failure, displacement), in their own checked words, with a labelled reading of what they do not yet see about ordinary people and every document with its check
+- [Public finance and extreme heat](https://beattheheat.asia/fund/public-finance/index.md): what budgets, finance commissions and audits in South and Southeast Asia show about heat, in their own checked words, with a labelled reading of who public budgets do not yet reach
+- [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/index.md): how central banks, lenders and insurance rules see heat, in their own checked words, with instruments already working and a labelled reading
+- [Private capital and extreme heat](https://beattheheat.asia/fund/private-capital/index.md): what investors price and where capital is moving on heat, in their own checked words, with a labelled reading of what markets do not yet see
+- [Institutional lenses](https://beattheheat.asia/understand/index.md): how defence, treasuries, banks and investors see extreme heat, one page each
 - [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/index.md): ESCAP's Asia-Pacific Disaster Report 2025 on extreme heat, read for action: cities, work and health, power, warnings and heat action plans, a regional heat-resilience framework and how to pay for it, limits, and every bibliography entry with its own check
 - [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/index.md): the World Bank's 2022 report on India's cooling sector: who has cooling, cold chains, the India Cooling Action Plan, eight investment opportunities with figures in the report's frame, and every reference with its own check
 - [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/index.md): three levels of city heat risk assessment from a World Bank technical note, with the questions and methods for heat hazard, health, work and infrastructure, and where to start on Common Shade
@@ -147,7 +151,7 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 
 ## Everything the site covers: the evidence
 
-- [2,567 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
+- [2,611 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
 - [156 studies graded](https://beattheheat.asia/evidence-map/index.md): cycle by cycle, on the evidence map
 - [48 learning questions](https://beattheheat.asia/evidence-map/index.md): nobody has answered yet
 - [397 report references](https://beattheheat.asia/lancet-countdown-2026/index.md): the Lancet Countdown 2026, in plain language
@@ -186,6 +190,9 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/index.md): Three levels of assessment, the questions to ask about heat, health, work and infrastructure, and the methods that answer them; first published 2026-12-05
 - [El Niño and smaller cities](https://beattheheat.asia/el-nino-and-cities/index.md): What a smaller Indian city can prepare before its hot season, and how to check people got relief; first published 2026-11-18
 - [The Heat Assembly](https://beattheheat.asia/heat-assembly/index.md): A game for one person or a group: who could use heat protection, and why; first published 2026-11-16
+- [Public finance and procurement](https://beattheheat.asia/fund/public-finance/index.md): What budgets, finance commissions and audits show about heat, and who they do not yet reach; first published 2026-12-06
+- [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/index.md): How central banks, lenders and insurance rules see heat, and where the last mile sits; first published 2026-12-06
+- [Private capital and markets](https://beattheheat.asia/fund/private-capital/index.md): What investors price, where capital is moving, and what markets cannot yet see; first published 2026-12-06
 - [Heat Opportunities](https://beattheheat.asia/opportunities/index.md): Jobs, consultancies, fellowships, grants and tenders on extreme heat, with deadlines as published; first published 2026-11-28
 - [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/index.md): Insurance, IMF, development finance and consulting studies on what heat costs to growth, in Asia and India, each figure in its own frame; first published 2026-12-05
 - [How heat harms health, read for action](https://beattheheat.asia/heat-health-risks/index.md): The Lancet's 2021 review: the body, who carries more risk, work, sport and cities, with every reference checked; first published 2026-12-05
