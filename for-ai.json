@@ -276,6 +276,12 @@
       "format": "JSON"
     },
     {
+      "url": "https://beattheheat.asia/v1/water/pulse.json",
+      "path": "/v1/water/pulse.json",
+      "what": "the water pulse: modelled rain, drying power, soil moisture and river flow for every covered city, read daily, with local reports and data credits; figures only, never ranked",
+      "format": "JSON"
+    },
+    {
       "url": "https://beattheheat.asia/data/core/LOOPS.json",
       "path": "/data/core/LOOPS.json",
       "what": "the vicious cycles",

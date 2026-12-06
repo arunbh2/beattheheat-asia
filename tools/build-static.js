@@ -134,6 +134,7 @@ function page(p, intro, body, extraLd) {
     .lede{font-size:1.1rem;color:#39424D}
     .src,.meta{font-size:.85rem;color:#5E6570}
     .cta{display:inline-block;margin:14px 0;padding:10px 18px;border-radius:999px;background:#F26430;color:#16202B;font-weight:800;text-decoration:none}
+    .wp-num{font-variant-numeric:tabular-nums}.wp-na{color:#39424D}
     .en-promo{max-width:46rem;margin:22px 0;padding:20px;background:#fff;border:1px solid #E6DFD4;border-radius:12px}
     .en-promo .cs-note__label{display:block;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#39424D}
     .en-promo__h{font-size:1.375rem;font-weight:700;line-height:1.15;margin:4px 0 6px}.en-promo p{margin:0 0 12px}.en-promo p:last-child{margin:0}

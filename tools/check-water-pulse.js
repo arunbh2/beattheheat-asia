@@ -46,7 +46,7 @@ const LIVE = JSON.parse(read("data/core/LIVE_CITIES.json")), esc = s => String(s
   ok(/wp-num/.test(h) && /No local report yet/.test(h) && /Not yet added/.test(h) && T.ATTRIBUTION.every(a => h.includes(esc(a.text))), "the card handles an empty baseline and no local report, and credits every source");
   const hist = T.html({ id: "akola", name: "Akola" }, esc, { attribution: [], cities: [Object.assign({}, P.cities[0], { local_ground_truth: { status: "partner_curated", last_verified: "2026-01-01", ttl_days: 30, partner_org: "Example office", spatial_scope: "district", source_url: "https://example.org/" } })] });
   ok(/Historical reference/.test(hist) && /Reported by Example office/.test(hist) && /Area: district/.test(hist), "an old report reads as a historical reference, with its partner, area and source");
-  ok(/\.wp-num\s*\{\s*font-variant-numeric:\s*tabular-nums/.test(read("styles.css")), "figures use tabular numbers");
+  ok(/\.wp-num\{font-variant-numeric:tabular-nums\}/.test(read("cities/akola/index.html")), "figures use tabular numbers (the city page's own stylesheet)");
   for (const c of LIVE) {
     const page = has(`cities/${c.id}/index.html`) ? read(`cities/${c.id}/index.html`) : "";
     ok((page.match(/id="water-pulse"/g) || []).length === 1, `/cities/${c.id}/ carries one water pulse card`);

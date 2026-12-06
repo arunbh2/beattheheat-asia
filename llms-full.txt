@@ -3766,7 +3766,17 @@ Not found yet: no headline in the last two weeks names Singapore and speaks of h
 
 Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Singapore has been lately, beside any local report of water supply.
 
-Not available.
+- Rain in the last 30 days: 391.7 mm (Modelled for one point; showers vary from street to street.)
+
+- Reference evapotranspiration, last 7 days: 25.6 mm (How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.)
+
+- Highest vapour pressure deficit, last 7 days: 2.34 kPa (How dry the air was at its driest hour; higher means faster drying of soil and plants.)
+
+- Soil moisture in the top metre: 0.482 m³/m³ (Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.)
+
+- River flow at the nearest model river cell: 6.11 m³/s (The nearest cell in a global river model, which may not be the river a city draws its water from.)
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
 
 What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
 
@@ -3842,7 +3852,17 @@ Not found yet: no headline in the last two weeks names Bangkok and speaks of hea
 
 Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Bangkok has been lately, beside any local report of water supply.
 
-Not available.
+- Rain in the last 30 days: 50 mm (Modelled for one point; showers vary from street to street.)
+
+- Reference evapotranspiration, last 7 days: 29.1 mm (How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.)
+
+- Highest vapour pressure deficit, last 7 days: 3.43 kPa (How dry the air was at its driest hour; higher means faster drying of soil and plants.)
+
+- Soil moisture in the top metre: 0.319 m³/m³ (Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.)
+
+- River flow at the nearest model river cell: 0.05 m³/s (The nearest cell in a global river model, which may not be the river a city draws its water from.)
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
 
 What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
 
@@ -3920,7 +3940,17 @@ Not found yet: no headline in the last two weeks names Hanoi and speaks of heat 
 
 Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Hanoi has been lately, beside any local report of water supply.
 
-Not available.
+- Rain in the last 30 days: 118.7 mm (Modelled for one point; showers vary from street to street.)
+
+- Reference evapotranspiration, last 7 days: 17.3 mm (How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.)
+
+- Highest vapour pressure deficit, last 7 days: 1.8 kPa (How dry the air was at its driest hour; higher means faster drying of soil and plants.)
+
+- Soil moisture in the top metre: 0.351 m³/m³ (Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.)
+
+- River flow at the nearest model river cell: 0.22 m³/s (The nearest cell in a global river model, which may not be the river a city draws its water from.)
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
 
 What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
 
@@ -3934,7 +3964,17 @@ Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/l
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Hanoi. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Hanoi have not been read yet. They are read once a month.
+- Drinking water points: 19 (amenity=drinking_water or water_point)
+
+- Public toilets: 122 (amenity=toilets)
+
+- Shelters: 31 (amenity=shelter)
+
+- Parks: 136 (leisure=park)
+
+- Hospitals and clinics: 127 (amenity=hospital or clinic)
+
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -3982,7 +4022,17 @@ Not found yet: no headline in the last two weeks names Manila and speaks of heat
 
 Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Manila has been lately, beside any local report of water supply.
 
-Not available.
+- Rain in the last 30 days: 115.1 mm (Modelled for one point; showers vary from street to street.)
+
+- Reference evapotranspiration, last 7 days: 23.7 mm (How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.)
+
+- Highest vapour pressure deficit, last 7 days: 2.9 kPa (How dry the air was at its driest hour; higher means faster drying of soil and plants.)
+
+- Soil moisture in the top metre: 0.304 m³/m³ (Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.)
+
+- River flow at the nearest model river cell: 62.1 m³/s (The nearest cell in a global river model, which may not be the river a city draws its water from.)
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
 
 What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
 
@@ -4056,7 +4106,17 @@ Not found yet: no headline in the last two weeks names Jakarta and speaks of hea
 
 Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Jakarta has been lately, beside any local report of water supply.
 
-Not available.
+- Rain in the last 30 days: 203.5 mm (Modelled for one point; showers vary from street to street.)
+
+- Reference evapotranspiration, last 7 days: 28.9 mm (How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.)
+
+- Highest vapour pressure deficit, last 7 days: 2.54 kPa (How dry the air was at its driest hour; higher means faster drying of soil and plants.)
+
+- Soil moisture in the top metre: 0.22 m³/m³ (Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.)
+
+- River flow at the nearest model river cell: 4.6 m³/s (The nearest cell in a global river model, which may not be the river a city draws its water from.)
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
 
 What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
 
@@ -4080,7 +4140,7 @@ Places that volunteers and local mappers have tagged in OpenStreetMap within 5 k
 
 - Hospitals and clinics: 410 (amenity=hospital or clinic)
 
-Map as of 28 July 2026, within 5 km of the centre.
+Map as of 24 July 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4132,7 +4192,17 @@ Not found yet: no headline in the last two weeks names Delhi and speaks of heat 
 
 Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Delhi has been lately, beside any local report of water supply.
 
-Not available.
+- Rain in the last 30 days: 0 mm (Modelled for one point; showers vary from street to street.)
+
+- Reference evapotranspiration, last 7 days: 14.6 mm (How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.)
+
+- Highest vapour pressure deficit, last 7 days: 1.39 kPa (How dry the air was at its driest hour; higher means faster drying of soil and plants.)
+
+- Soil moisture in the top metre: 0.309 m³/m³ (Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.)
+
+- River flow at the nearest model river cell: 147.59 m³/s (The nearest cell in a global river model, which may not be the river a city draws its water from.)
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
 
 What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
 
@@ -4204,7 +4274,17 @@ Not found yet: no headline in the last two weeks names Dhaka and speaks of heat 
 
 Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Dhaka has been lately, beside any local report of water supply.
 
-Not available.
+- Rain in the last 30 days: 56.2 mm (Modelled for one point; showers vary from street to street.)
+
+- Reference evapotranspiration, last 7 days: 22.4 mm (How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.)
+
+- Highest vapour pressure deficit, last 7 days: 2.46 kPa (How dry the air was at its driest hour; higher means faster drying of soil and plants.)
+
+- Soil moisture in the top metre: 0.273 m³/m³ (Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.)
+
+- River flow at the nearest model river cell: 11.65 m³/s (The nearest cell in a global river model, which may not be the river a city draws its water from.)
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
 
 What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
 
@@ -4274,7 +4354,17 @@ Not found yet: no headline in the last two weeks names Kathmandu and speaks of h
 
 Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Kathmandu has been lately, beside any local report of water supply.
 
-Not available.
+- Rain in the last 30 days: 3.5 mm (Modelled for one point; showers vary from street to street.)
+
+- Reference evapotranspiration, last 7 days: 15.9 mm (How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.)
+
+- Highest vapour pressure deficit, last 7 days: 1.42 kPa (How dry the air was at its driest hour; higher means faster drying of soil and plants.)
+
+- Soil moisture in the top metre: 0.286 m³/m³ (Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.)
+
+- River flow at the nearest model river cell: 0.03 m³/s (The nearest cell in a global river model, which may not be the river a city draws its water from.)
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
 
 What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
 
@@ -4348,7 +4438,17 @@ Not found yet: no headline in the last two weeks names Mumbai and speaks of heat
 
 Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Mumbai has been lately, beside any local report of water supply.
 
-Not available.
+- Rain in the last 30 days: 0 mm (Modelled for one point; showers vary from street to street.)
+
+- Reference evapotranspiration, last 7 days: 29 mm (How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.)
+
+- Highest vapour pressure deficit, last 7 days: 4.06 kPa (How dry the air was at its driest hour; higher means faster drying of soil and plants.)
+
+- Soil moisture in the top metre: 0.237 m³/m³ (Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.)
+
+- River flow at the nearest model river cell: 0.87 m³/s (The nearest cell in a global river model, which may not be the river a city draws its water from.)
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
 
 What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
 
@@ -4416,7 +4516,17 @@ Not found yet: no headline in the last two weeks names Ahmedabad and speaks of h
 
 Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Ahmedabad has been lately, beside any local report of water supply.
 
-Not available.
+- Rain in the last 30 days: 0 mm (Modelled for one point; showers vary from street to street.)
+
+- Reference evapotranspiration, last 7 days: 31 mm (How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.)
+
+- Highest vapour pressure deficit, last 7 days: 3.52 kPa (How dry the air was at its driest hour; higher means faster drying of soil and plants.)
+
+- Soil moisture in the top metre: 0.22 m³/m³ (Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.)
+
+- River flow at the nearest model river cell: 1.12 m³/s (The nearest cell in a global river model, which may not be the river a city draws its water from.)
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
 
 What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
 
@@ -4484,7 +4594,17 @@ Not found yet: no headline in the last two weeks names Colombo and speaks of hea
 
 Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Colombo has been lately, beside any local report of water supply.
 
-Not available.
+- Rain in the last 30 days: 288.7 mm (Modelled for one point; showers vary from street to street.)
+
+- Reference evapotranspiration, last 7 days: 27.3 mm (How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.)
+
+- Highest vapour pressure deficit, last 7 days: 2.48 kPa (How dry the air was at its driest hour; higher means faster drying of soil and plants.)
+
+- Soil moisture in the top metre: 0.269 m³/m³ (Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.)
+
+- River flow at the nearest model river cell: 280.84 m³/s (The nearest cell in a global river model, which may not be the river a city draws its water from.)
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
 
 What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
 
@@ -4548,7 +4668,17 @@ Not found yet: no headline in the last two weeks names Phnom Penh and speaks of 
 
 Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Phnom Penh has been lately, beside any local report of water supply.
 
-Not available.
+- Rain in the last 30 days: 84.6 mm (Modelled for one point; showers vary from street to street.)
+
+- Reference evapotranspiration, last 7 days: 30.6 mm (How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.)
+
+- Highest vapour pressure deficit, last 7 days: 2.84 kPa (How dry the air was at its driest hour; higher means faster drying of soil and plants.)
+
+- Soil moisture in the top metre: 0.296 m³/m³ (Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.)
+
+- River flow at the nearest model river cell: 0.12 m³/s (The nearest cell in a global river model, which may not be the river a city draws its water from.)
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
 
 What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
 
@@ -4624,7 +4754,17 @@ Not found yet: no headline in the last two weeks names Kolkata and speaks of hea
 
 Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Kolkata has been lately, beside any local report of water supply.
 
-Not available.
+- Rain in the last 30 days: 110.5 mm (Modelled for one point; showers vary from street to street.)
+
+- Reference evapotranspiration, last 7 days: 21.3 mm (How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.)
+
+- Highest vapour pressure deficit, last 7 days: 2.04 kPa (How dry the air was at its driest hour; higher means faster drying of soil and plants.)
+
+- Soil moisture in the top metre: 0.312 m³/m³ (Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.)
+
+- River flow at the nearest model river cell: 5.47 m³/s (The nearest cell in a global river model, which may not be the river a city draws its water from.)
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
 
 What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
 
@@ -4698,7 +4838,17 @@ Not found yet: no headline in the last two weeks names Chennai and speaks of hea
 
 Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Chennai has been lately, beside any local report of water supply.
 
-Not available.
+- Rain in the last 30 days: 81.4 mm (Modelled for one point; showers vary from street to street.)
+
+- Reference evapotranspiration, last 7 days: 30.1 mm (How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.)
+
+- Highest vapour pressure deficit, last 7 days: 1.93 kPa (How dry the air was at its driest hour; higher means faster drying of soil and plants.)
+
+- Soil moisture in the top metre: 0.24 m³/m³ (Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.)
+
+- River flow at the nearest model river cell: Not available (The nearest cell in a global river model, which may not be the river a city draws its water from.)
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
 
 What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
 
@@ -4774,7 +4924,17 @@ Not found yet: no headline in the last two weeks names Hyderabad and speaks of h
 
 Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Hyderabad has been lately, beside any local report of water supply.
 
-Not available.
+- Rain in the last 30 days: 7.4 mm (Modelled for one point; showers vary from street to street.)
+
+- Reference evapotranspiration, last 7 days: 25.4 mm (How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.)
+
+- Highest vapour pressure deficit, last 7 days: 2.54 kPa (How dry the air was at its driest hour; higher means faster drying of soil and plants.)
+
+- Soil moisture in the top metre: 0.189 m³/m³ (Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.)
+
+- River flow at the nearest model river cell: 7.57 m³/s (The nearest cell in a global river model, which may not be the river a city draws its water from.)
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
 
 What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
 
@@ -4848,7 +5008,17 @@ Not found yet: no headline in the last two weeks names Bengaluru and speaks of h
 
 Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Bengaluru has been lately, beside any local report of water supply.
 
-Not available.
+- Rain in the last 30 days: 29.1 mm (Modelled for one point; showers vary from street to street.)
+
+- Reference evapotranspiration, last 7 days: 29.7 mm (How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.)
+
+- Highest vapour pressure deficit, last 7 days: 2.76 kPa (How dry the air was at its driest hour; higher means faster drying of soil and plants.)
+
+- Soil moisture in the top metre: 0.292 m³/m³ (Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.)
+
+- River flow at the nearest model river cell: 0.58 m³/s (The nearest cell in a global river model, which may not be the river a city draws its water from.)
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
 
 What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
 
@@ -4922,7 +5092,17 @@ Not found yet: no headline in the last two weeks names Bhubaneswar and speaks of
 
 Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Bhubaneswar has been lately, beside any local report of water supply.
 
-Not available.
+- Rain in the last 30 days: 79.7 mm (Modelled for one point; showers vary from street to street.)
+
+- Reference evapotranspiration, last 7 days: 21.6 mm (How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.)
+
+- Highest vapour pressure deficit, last 7 days: 1.91 kPa (How dry the air was at its driest hour; higher means faster drying of soil and plants.)
+
+- Soil moisture in the top metre: 0.332 m³/m³ (Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.)
+
+- River flow at the nearest model river cell: 2.76 m³/s (The nearest cell in a global river model, which may not be the river a city draws its water from.)
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
 
 What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
 
@@ -4996,7 +5176,17 @@ Not found yet: no headline in the last two weeks names Ho Chi Minh City and spea
 
 Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Ho Chi Minh City has been lately, beside any local report of water supply.
 
-Not available.
+- Rain in the last 30 days: 69.4 mm (Modelled for one point; showers vary from street to street.)
+
+- Reference evapotranspiration, last 7 days: 28.3 mm (How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.)
+
+- Highest vapour pressure deficit, last 7 days: 2.9 kPa (How dry the air was at its driest hour; higher means faster drying of soil and plants.)
+
+- Soil moisture in the top metre: 0.351 m³/m³ (Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.)
+
+- River flow at the nearest model river cell: 0.51 m³/s (The nearest cell in a global river model, which may not be the river a city draws its water from.)
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
 
 What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
 
@@ -5062,7 +5252,17 @@ Not found yet: no headline in the last two weeks names Chattogram and speaks of 
 
 Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Chattogram has been lately, beside any local report of water supply.
 
-Not available.
+- Rain in the last 30 days: 68.6 mm (Modelled for one point; showers vary from street to street.)
+
+- Reference evapotranspiration, last 7 days: 23.4 mm (How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.)
+
+- Highest vapour pressure deficit, last 7 days: 2.27 kPa (How dry the air was at its driest hour; higher means faster drying of soil and plants.)
+
+- Soil moisture in the top metre: 0.246 m³/m³ (Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.)
+
+- River flow at the nearest model river cell: 0.16 m³/s (The nearest cell in a global river model, which may not be the river a city draws its water from.)
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
 
 What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
 
@@ -5126,7 +5326,17 @@ Not found yet: no headline in the last two weeks names Surabaya and speaks of he
 
 Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Surabaya has been lately, beside any local report of water supply.
 
-Not available.
+- Rain in the last 30 days: 133.9 mm (Modelled for one point; showers vary from street to street.)
+
+- Reference evapotranspiration, last 7 days: 36.7 mm (How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.)
+
+- Highest vapour pressure deficit, last 7 days: 3.55 kPa (How dry the air was at its driest hour; higher means faster drying of soil and plants.)
+
+- Soil moisture in the top metre: 0.12 m³/m³ (Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.)
+
+- River flow at the nearest model river cell: Not available (The nearest cell in a global river model, which may not be the river a city draws its water from.)
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
 
 What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
 
@@ -5190,7 +5400,17 @@ Not found yet: no headline in the last two weeks names Quezon City and speaks of
 
 Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Quezon City has been lately, beside any local report of water supply.
 
-Not available.
+- Rain in the last 30 days: 128.1 mm (Modelled for one point; showers vary from street to street.)
+
+- Reference evapotranspiration, last 7 days: 22.6 mm (How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.)
+
+- Highest vapour pressure deficit, last 7 days: 3.09 kPa (How dry the air was at its driest hour; higher means faster drying of soil and plants.)
+
+- Soil moisture in the top metre: 0.305 m³/m³ (Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.)
+
+- River flow at the nearest model river cell: 1.2 m³/s (The nearest cell in a global river model, which may not be the river a city draws its water from.)
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
 
 What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
 
@@ -5204,7 +5424,17 @@ Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/l
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Quezon City. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Quezon City have not been read yet. They are read once a month.
+- Drinking water points: 6 (amenity=drinking_water or water_point)
+
+- Public toilets: 76 (amenity=toilets)
+
+- Shelters: 62 (amenity=shelter)
+
+- Parks: 86 (leisure=park)
+
+- Hospitals and clinics: 95 (amenity=hospital or clinic)
+
+Map as of 1 June 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -5252,7 +5482,17 @@ Not found yet: no headline in the last two weeks names Chiang Mai and speaks of 
 
 Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Chiang Mai has been lately, beside any local report of water supply.
 
-Not available.
+- Rain in the last 30 days: 86.2 mm (Modelled for one point; showers vary from street to street.)
+
+- Reference evapotranspiration, last 7 days: 24.8 mm (How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.)
+
+- Highest vapour pressure deficit, last 7 days: 2.39 kPa (How dry the air was at its driest hour; higher means faster drying of soil and plants.)
+
+- Soil moisture in the top metre: 0.338 m³/m³ (Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.)
+
+- River flow at the nearest model river cell: 0.01 m³/s (The nearest cell in a global river model, which may not be the river a city draws its water from.)
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
 
 What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
 
@@ -5354,7 +5594,17 @@ Not found yet: no headline in the last two weeks names Akola and speaks of heat 
 
 Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Akola has been lately, beside any local report of water supply.
 
-Not available.
+- Rain in the last 30 days: 0 mm (Modelled for one point; showers vary from street to street.)
+
+- Reference evapotranspiration, last 7 days: 28.9 mm (How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.)
+
+- Highest vapour pressure deficit, last 7 days: 3.12 kPa (How dry the air was at its driest hour; higher means faster drying of soil and plants.)
+
+- Soil moisture in the top metre: 0.385 m³/m³ (Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.)
+
+- River flow at the nearest model river cell: 0.07 m³/s (The nearest cell in a global river model, which may not be the river a city draws its water from.)
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
 
 What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
 
@@ -5454,7 +5704,17 @@ Not found yet: no headline in the last two weeks names Nanded and speaks of heat
 
 Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Nanded has been lately, beside any local report of water supply.
 
-Not available.
+- Rain in the last 30 days: 1.5 mm (Modelled for one point; showers vary from street to street.)
+
+- Reference evapotranspiration, last 7 days: 27.7 mm (How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.)
+
+- Highest vapour pressure deficit, last 7 days: 2.9 kPa (How dry the air was at its driest hour; higher means faster drying of soil and plants.)
+
+- Soil moisture in the top metre: 0.304 m³/m³ (Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.)
+
+- River flow at the nearest model river cell: 92.97 m³/s (The nearest cell in a global river model, which may not be the river a city draws its water from.)
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
 
 What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
 
@@ -5468,7 +5728,17 @@ Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/l
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Nanded. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Nanded have not been read yet. They are read once a month.
+- Drinking water points: 0 (amenity=drinking_water or water_point)
+
+- Public toilets: 2 (amenity=toilets)
+
+- Shelters: 0 (amenity=shelter)
+
+- Parks: 4 (leisure=park)
+
+- Hospitals and clinics: 175 (amenity=hospital or clinic)
+
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -5546,7 +5816,17 @@ Not found yet: no headline in the last two weeks names Jalgaon and speaks of hea
 
 Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Jalgaon has been lately, beside any local report of water supply.
 
-Not available.
+- Rain in the last 30 days: 0 mm (Modelled for one point; showers vary from street to street.)
+
+- Reference evapotranspiration, last 7 days: 30 mm (How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.)
+
+- Highest vapour pressure deficit, last 7 days: 3.04 kPa (How dry the air was at its driest hour; higher means faster drying of soil and plants.)
+
+- Soil moisture in the top metre: 0.403 m³/m³ (Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.)
+
+- River flow at the nearest model river cell: 0.01 m³/s (The nearest cell in a global river model, which may not be the river a city draws its water from.)
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
 
 What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
 
@@ -5560,7 +5840,17 @@ Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/l
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Jalgaon. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Jalgaon have not been read yet. They are read once a month.
+- Drinking water points: 0 (amenity=drinking_water or water_point)
+
+- Public toilets: 1 (amenity=toilets)
+
+- Shelters: 0 (amenity=shelter)
+
+- Parks: 5 (leisure=park)
+
+- Hospitals and clinics: 178 (amenity=hospital or clinic)
+
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 

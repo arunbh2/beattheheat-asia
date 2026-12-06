@@ -133,6 +133,7 @@ Plain files and pages, open to read. Nothing needs a key.
 - [/data/static/finance-and-banking-sources.json](https://beattheheat.asia/data/static/finance-and-banking-sources.json)the documents read on Banks, microfinance and regulators and on Private capital and markets, each with its kind and checkJSON
 - [/data/static/cooling-trap-sources.json](https://beattheheat.asia/data/static/cooling-trap-sources.json)the documents read on The cooling trap (air-conditioner markets, standards, refrigerants, passive cooling), each with its kind and checkJSON
 - [/data/static/food-and-agriculture-sources.json](https://beattheheat.asia/data/static/food-and-agriculture-sources.json)the documents read on Food, seeds and cold chains, each with its kind and checkJSON
+- [/v1/water/pulse.json](https://beattheheat.asia/v1/water/pulse.json)the water pulse: modelled rain, drying power, soil moisture and river flow for every covered city, read daily, with local reports and data credits; figures only, never rankedJSON
 - [/data/core/LOOPS.json](https://beattheheat.asia/data/core/LOOPS.json)the vicious cyclesJSON
 - [/data/core/CONSEQUENCES.json](https://beattheheat.asia/data/core/CONSEQUENCES.json)the consequences of heatJSON
 - [/data/core/LINKS.json](https://beattheheat.asia/data/core/LINKS.json)every link between consequencesJSON
