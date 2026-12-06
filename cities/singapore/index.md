@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Singapore: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/singapore/
-updated: 2026-12-01
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -208,6 +208,8 @@ Each record links to its source on Where heat's costs land; where a cost lands i
 
 No record names this city; these are listed for Singapore as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=sg) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 
+**Where the food comes from.** Much of a city's food is grown, cooled and carried from beyond its boundary, so heat in farming districts and the markets and vendors between can reach households here through prices and supply. [From seed to plate: heat across the food system](https://beattheheat.asia/understand/food-and-agriculture/) · [From a hot field to a city's prices](https://beattheheat.asia/understand/food-and-agriculture/#prices)
+
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Singapore: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=SG)
 
 **Who is already working here.** Organisations whose listed heat work is in Singapore, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=SG)
@@ -219,7 +221,7 @@ Developments in Singapore tracked on Signals, newest first, with the furthest st
 - [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026) Adopted, original checked · latest development 1 December 2026
 - [Singapore sets up a Heat Resilience Policy Office and funds heat research](https://beattheheat.asia/signals/#sig-singapore-heat-office-2026) Funded, original checked · latest development March 2026
 
-[On Signals, with the evidence](https://beattheheat.asia/signals/?place=singapore) · [21 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[On Signals, with the evidence](https://beattheheat.asia/signals/?place=singapore) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ---
 Human edition: https://beattheheat.asia/cities/singapore/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

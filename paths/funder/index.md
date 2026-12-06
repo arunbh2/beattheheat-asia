@@ -1,7 +1,7 @@
 ---
 title: "Funders and philanthropy: a path through Common Shade"
 url: https://beattheheat.asia/paths/funder/
-updated: 2026-12-05
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -39,7 +39,7 @@ Where support could matter most, what works, and who could carry it to people.
 
 ## [What is still unknown?](https://beattheheat.asia/evidence-map/)
 
-48 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
+52 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
 
 **Read first:** [Questions nobody has answered yet](https://beattheheat.asia/evidence-map/#questions) · [Stronger evidence, little funding traced](https://beattheheat.asia/evidence-map/#stronger)
 

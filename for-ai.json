@@ -37,9 +37,9 @@
     "city_profiles": 22,
     "country_snapshots": 7,
     "heatwaves": 10,
-    "sources": 2611,
+    "sources": 2659,
     "studies_graded": 156,
-    "learning_questions": 48,
+    "learning_questions": 52,
     "solutions": 131,
     "heat_action_plans_verified": 147,
     "schemes": 98,
@@ -47,8 +47,8 @@
     "businesses": 192,
     "funders": 78,
     "organisations": 376,
-    "signals": 35,
-    "commitments_tracked": 22
+    "signals": 41,
+    "commitments_tracked": 23
   },
   "evidence_labels": {
     "known": "Measured in a study, or set out in an official record.",
@@ -59,7 +59,7 @@
   "why_it_helps_you": [
     {
       "title": "You can check it instead of trusting it.",
-      "text": "2,611 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back."
+      "text": "2,659 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back."
     },
     {
       "title": "It says how sure it is.",
@@ -67,7 +67,7 @@
     },
     {
       "title": "Gaps are marked, not filled.",
-      "text": "Where the research found nothing, the site says so, and 48 learning questions are listed as not yet answered. An honest \"nobody has measured this yet\" is more useful than a confident guess."
+      "text": "Where the research found nothing, the site says so, and 52 learning questions are listed as not yet answered. An honest \"nobody has measured this yet\" is more useful than a confident guess."
     },
     {
       "title": "It is open and light.",
@@ -264,6 +264,18 @@
       "format": "JSON"
     },
     {
+      "url": "https://beattheheat.asia/data/static/cooling-trap-sources.json",
+      "path": "/data/static/cooling-trap-sources.json",
+      "what": "the documents read on The cooling trap (air-conditioner markets, standards, refrigerants, passive cooling), each with its kind and check",
+      "format": "JSON"
+    },
+    {
+      "url": "https://beattheheat.asia/data/static/food-and-agriculture-sources.json",
+      "path": "/data/static/food-and-agriculture-sources.json",
+      "what": "the documents read on Food, seeds and cold chains, each with its kind and check",
+      "format": "JSON"
+    },
+    {
       "url": "https://beattheheat.asia/data/core/LOOPS.json",
       "path": "/data/core/LOOPS.json",
       "what": "the vicious cycles",
@@ -399,6 +411,10 @@
       {
         "name": "search_finance_sources",
         "what": "the documents read on the three Fund lenses (public finance, banks and regulators, private capital), with each document's kind and check"
+      },
+      {
+        "name": "search_system_lens_sources",
+        "what": "the documents read on the two system lenses (the cooling trap; food, seeds and cold chains), with each document's kind and check"
       }
     ],
     "rest_routes": [
@@ -441,6 +457,10 @@
       {
         "route": "/v1/finance-sources",
         "what": "documents on public finance, banks and private capital for heat, by q, page, kind and check"
+      },
+      {
+        "route": "/v1/system-lens-sources",
+        "what": "documents on cooling markets and the food system under heat, by q, page, kind, check and place"
       },
       {
         "route": "/v1/openapi.json",

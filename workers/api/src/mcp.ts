@@ -127,5 +127,20 @@ export function createServer() {
   }, async ({ query, page, kind, check, place, max_results }) => wrap(() =>
     reply(take(C.searchFinanceSources({ q: query, page, kind, check, place }), max_results), `${C.SITE}/sources/#fund-lenses`, [C.CAVEATS.finance])));
 
+  s.registerTool("search_system_lens_sources", {
+    title: "Search documents on cooling markets and the food system under heat",
+    description: "Search the documents read on Common Shade's two system lenses for extreme heat in South and Southeast Asia: the cooling trap (air-conditioner markets, efficiency standards, refrigerants, passive cooling) and food, seeds and cold chains (crops, livestock, fisheries, cold chains, food prices, crop insurance). Returns each document's title, institution, place, year, kind (official, multilateral or industry, independent), the lens page that reads it, its link and its check.",
+    inputSchema: z.object({
+      query: z.string().max(120).optional().describe("Words to match, for example 'MEPS', 'cold chain' or 'rice'"),
+      page: z.enum(C.LENS_PAGES as [string, ...string[]]).optional().describe("The lens page"),
+      kind: z.enum(C.FINANCE_KINDS as [string, ...string[]]).optional().describe("official, multilateral (or industry) or independent"),
+      check: z.enum(["checked", "not confirmed"]).optional().describe("Only documents whose own words were found ('checked'), or the rest"),
+      place: z.string().max(24).optional().describe("A place code as in the lists, for example IN, BD, ASEAN, Global"),
+      max_results: z.number().int().min(1).max(25).optional().describe("Default 10")
+    }).strict(),
+    annotations: RO
+  }, async ({ query, page, kind, check, place, max_results }) => wrap(() =>
+    reply(take(C.searchLensSources({ q: query, page, kind, check, place }), max_results), `${C.SITE}/sources/#system-lenses`, [C.CAVEATS.lenses])));
+
   return s;
 }

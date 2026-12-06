@@ -123,6 +123,17 @@ describe("address", () => {
   });
 });
 
+describe("REST /v1/system-lens-sources", () => {
+  it("lists the cooling trap and food lens documents, filters by page, kind and words, and refuses an unknown page", async () => {
+    const { r, j } = await body("/v1/system-lens-sources?limit=100"); envelope(r, j);
+    expect(j.total).toBeGreaterThan(30); for (const s of j.results) { expect(s.url).toMatch(/^https?:\/\//); expect(["checked", "not confirmed"]).toContain(s.check); expect(s).not.toHaveProperty("takeaway"); }
+    const ct = await body("/v1/system-lens-sources?page=cooling-trap&limit=100"); for (const s of ct.j.results) expect(s.page).toMatch(/\/understand\/cooling-trap\/$/);
+    const off = await body("/v1/system-lens-sources?kind=official&limit=100"); for (const s of off.j.results) expect(s.tier).toBe(1);
+    const q = await body("/v1/system-lens-sources?q=rice"); expect(q.j.total).toBeGreaterThan(0);
+    const bad = await body("/v1/system-lens-sources?page=moon"); envelope(bad.r, bad.j, 400); expect(bad.j.error.message).toMatch(/page must be one of/);
+  });
+});
+
 describe("REST /v1/finance-sources", () => {
   it("lists the Fund lens documents, filters by page, kind and check, and refuses unknown values", async () => {
     const { r, j } = await body("/v1/finance-sources?limit=100"); envelope(r, j);
@@ -163,10 +174,10 @@ describe("MCP /mcp", () => {
     const m = await rpc("initialize", { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "test", version: "1" } });
     expect(m.result.serverInfo.name).toBe("common-shade"); expect(m.result.capabilities.tools).toBeTruthy();
   });
-  it("tools/list: nine read-only tools with strict schemas", async () => {
+  it("tools/list: ten read-only tools with strict schemas", async () => {
     const m = await rpc("tools/list");
     const names = m.result.tools.map((t: any) => t.name).sort();
-    expect(names).toEqual(["get_city_heat_profile", "get_practical_actions", "get_signals", "get_underwriter_basis_risk", "get_vicious_cycles", "search_aidmi_corpus", "search_finance_sources", "search_indian_haps", "search_solutions"]);
+    expect(names).toEqual(["get_city_heat_profile", "get_practical_actions", "get_signals", "get_underwriter_basis_risk", "get_vicious_cycles", "search_aidmi_corpus", "search_finance_sources", "search_indian_haps", "search_solutions", "search_system_lens_sources"]);
     for (const t of m.result.tools) { expect(t.annotations.readOnlyHint).toBe(true); expect(t.inputSchema.additionalProperties).toBe(false); }
   });
   it("tools/call: every tool answers with _meta and citation URLs", async () => {
@@ -186,6 +197,12 @@ describe("MCP /mcp", () => {
     expect(p.total).toBeGreaterThan(10); expect(p._meta.caveats.join(" ")).toMatch(/not financial/i);
     for (const s of p.results) expect(s.page).toMatch(/\/fund\/banks-regulators\/$/);
     const bad = await rpc("tools/call", { name: "search_finance_sources", arguments: { kind: "rumour" } }); expect(bad.error || bad.result.isError).toBeTruthy();
+  });
+  it("search_system_lens_sources: the cooling and food lens documents with their check, filtered by page", async () => {
+    const p = parsed(await call("search_system_lens_sources", { page: "food-and-agriculture", max_results: 25 }));
+    expect(p.total).toBeGreaterThan(10); expect(p._meta.caveats.join(" ")).toMatch(/not advice/i);
+    for (const s of p.results) expect(s.page).toMatch(/\/understand\/food-and-agriculture\/$/);
+    const bad = await rpc("tools/call", { name: "search_system_lens_sources", arguments: { page: "moon" } }); expect(bad.error || bad.result.isError).toBeTruthy();
   });
   it("search_aidmi_corpus: issue 218 for parametric insurance, issue 228 for small businesses, credit and aidmi.org links", async () => {
     const credited = (res: any) => {

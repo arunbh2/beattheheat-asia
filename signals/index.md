@@ -1,7 +1,7 @@
 ---
 title: "Signals: which way heat policy is moving"
 url: https://beattheheat.asia/signals/
-updated: 2026-12-05
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -120,6 +120,24 @@ Common Shade's reading Interpretation
 Interpretation by Common Shade, reviewed 16 November 2026, drawn only from the record above. It does not describe anyone's circumstances and is not an invitation to apply or partner.
 
 Explore on Common Shade[Heat-safe work](https://beattheheat.asia/actions/#heatrules)[Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/)
+
+FindingLatest development December 2026
+
+### [A heat-tolerant hybrid rice line in IRRI's trials](#sig-irri-heat-tolerant-hybrid-rice-2026)
+
+International Rice Research Institute India and the Philippines (trials)
+
+IRRI's heat-tolerant hybrid IR173374H recorded a 60% increase in grain yield per plant compared with Nagina 22, a known heat-tolerant variety, in its trials.
+
+What to watchA finding from trials, not a release: watch for testing in farmers' fields and for seed reaching smallholders.
+
+Sources and review
+
+- [International Rice Research Institute, IRRI Develops Promising Heat-Tolerant Rice Hybrids as El Niño Raises Production Risks](https://www.irri.org/news-and-events/news/irri-develops-promising-heat-tolerant-rice-hybrids-el-nino-raises-production) Originalno check record in this repository
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked never. Next review due 6 March 2027. [What a review covers](#sg-method)
+
+Explore on Common Shade[Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/#parts)[India](https://beattheheat.asia/countries/india/)[Philippines](https://beattheheat.asia/countries/philippines/)[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)
 
 Commitment[COP31 watch](#cop31)Latest development 22 November 2026
 
@@ -507,37 +525,11 @@ Read by script from this record's own summary and its derived stage. Progress is
 
 Explore on Common Shade[Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)[Heat action plans](https://beattheheat.asia/actions/#hap)
 
-Finding[COP31 watch](#cop31)Latest development 9 November 2026
-
-### [El Niño set to bring more heat into 2027](#sig-el-nino-2026-2027)
-
-World Meteorological Organization Global
-
-By mid-August 2026 El Niño had become firmly established. WMO's State of the Climate release says it has been intensifying since August and is expected to be the strongest on record by December. That is a forecast, not an observed record: NOAA's discussion of 12 November 2026 put the chance of a historic event (a three-month RONI of +2.5 °C or more) at about 60% for October to December 2026 and for November 2026 to January 2027. WMO calls El Niño a risk multiplier for health and writes that WHO has, for the first time, classified the anticipated health impacts as a health emergency. WHO's own plan describes a Grade 3 response, its internal grading of its operational response; no declaration of a public health emergency under the International Health Regulations was found.
-
-What to watchEarly warnings and heat plans ready for the 2027 hot season, above all in Southeast Asia, where El Niño and warming broke records in April 2016.
-
-Sources and review
-
-- [WMO, 2026: State of the climate in 2026 gives new meaning to phrase 'off the charts'](https://wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts) Originalchecked 2 December 2026
-- [WMO: El Niño/La Niña Update, August 2026](https://wmo.int/node/38928) Originalchecked 9 November 2026
-- [NOAA Climate Prediction Center, 12 November 2026: ENSO Diagnostic Discussion (archived copy)](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_nov2026/ensodisc.pdf) Originalchecked 2 December 2026
-- [WHO, 2026: Global Preparedness and Response to El Niño-Related Public Health Risks and Emergencies, Strategic Preparedness and Response Plan](https://www.who.int/publications/m/item/who-global-preparedness-and-response-to-el-nino-related-public-health-risks-and-emergencies-strategic-preparedness-and-response-plan) Originalchecked 2 December 2026
-
-Corrected by Common Shade
-
-- 26 November 2026 An earlier summary said, without qualification, that El Niño was expected to be the strongest on record by December and that WHO had classified its anticipated health impacts as a health emergency. Both are WMO's words. The first is a forecast, now shown beside NOAA's estimate of a historic event; the second is now set beside WHO's own description of a Grade 3 response, an internal operational grading rather than a declaration under the International Health Regulations. [Corrections](https://beattheheat.asia/corrections/)
-
-ReviewRecord last reviewed 26 November 2026. Sources last checked 2 December 2026. Next review due 11 December 2026. [What a review covers](#sg-method)
-
-Read with the [El Niño watch](#el-nino-watch) above, which shows the latest official bulletin, and the explainer [El Niño and heat in Asia](https://beattheheat.asia/el-nino/).
-
-Explore on Common Shade[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)[Heat action plans](https://beattheheat.asia/actions/#hap)
-
-Showing the 8 newest of 35 records. [See all 35 records on one page](https://beattheheat.asia/signals/all/)
+Showing the 8 newest of 41 records. [See all 41 records on one page](https://beattheheat.asia/signals/all/)
 
 Older records, newest first. Each opens here with its evidence; without JavaScript, on the page of every record.
 
+- [El Niño set to bring more heat into 2027](https://beattheheat.asia/signals/all/#sig-el-nino-2026-2027) Finding · latest development 9 November 2026
 - [2026 will be one of the four warmest years on record](https://beattheheat.asia/signals/all/#sig-wmo-state-of-climate-2026) Finding · latest development 9 November 2026
 - [WHO responds to El Niño's health risks at Grade 3](https://beattheheat.asia/signals/all/#sig-who-el-nino-response-2026) Commitment · latest development November 2026
 - [The Antalya Compact for Energy Efficient Buildings opens for endorsement](https://beattheheat.asia/signals/all/#sig-cop31-antalya-compact-2026) Commitment · latest development 29 October 2026
@@ -550,8 +542,13 @@ Older records, newest first. Each opens here with its evidence; without JavaScri
 - [World Bank: extreme heat already costs jobs and growth in South Asia's cities](https://beattheheat.asia/signals/all/#sig-world-bank-livable-future-2026) Finding · latest development 29 July 2026
 - [Bengaluru's city corporations announce first heat resilience money](https://beattheheat.asia/signals/all/#sig-bengaluru-heat-resilience-2026) Commitment · latest development 15 July 2026
 - [South Korea issues its first emergency heatwave warning under a new rating system](https://beattheheat.asia/signals/all/#sig-korea-heat-emergency-warning-2026) Commitment · latest development 12 July 2026
+- [Green public procurement for room air conditioners in ASEAN](https://beattheheat.asia/signals/all/#sig-ace-asean-ac-green-procurement-2026) Guidance · latest development July 2026
+- [Heat, lost wages and kidney symptoms among informal workers in India](https://beattheheat.asia/signals/all/#sig-iied-heat-wages-kidney-2026) Finding · latest development July 2026
+- [Heat and food prices in India: effects that last for months](https://beattheheat.asia/signals/all/#sig-cetex-india-food-inflation-2026) Finding · latest development June 2026
 - [Nearly all outdoor workers surveyed in Viet Nam's two largest cities report heat-related health problems](https://beattheheat.asia/signals/all/#sig-viet-nam-outdoor-workers-2026) Finding · latest development June 2026
+- [Extreme heat and agriculture: the FAO-WMO joint report](https://beattheheat.asia/signals/all/#sig-fao-wmo-extreme-heat-agriculture-2026) Finding · latest development May 2026
 - [April's pre-monsoon heatwave was made three times more likely](https://beattheheat.asia/signals/all/#sig-south-asia-pre-monsoon-2026) Finding · latest development May 2026
+- [Haryana's first cold-chain development policy](https://beattheheat.asia/signals/all/#sig-haryana-cold-chain-policy-2026) Commitment · latest development April 2026
 - [Bangladesh adopts its Health National Adaptation Plan](https://beattheheat.asia/signals/all/#sig-bangladesh-hnap-2026) Commitment · latest development 31 March 2026
 - [Singapore sets up a Heat Resilience Policy Office and funds heat research](https://beattheheat.asia/signals/all/#sig-singapore-heat-office-2026) Commitment · latest development March 2026
 - [A South Asia climate-health desk and a heat research consortium](https://beattheheat.asia/signals/all/#sig-south-asia-climate-health-desk-2026) Commitment · latest development 20 February 2026
@@ -572,11 +569,11 @@ Where the commitments stand
 
 ## From promise to proof, deliverable by deliverable
 
-Of 33 deliverables in 22 commitments tracked here, among 35 records in all (22 commitments, 2 gatherings, 10 findings, 1 guidance). This is a selection of developments the site has checked, not a census of the region.
+Of 35 deliverables in 23 commitments tracked here, among 41 records in all (23 commitments, 2 gatherings, 14 findings, 2 guidances). This is a selection of developments the site has checked, not a census of the region.
 
-- 9
+- 10
 **Announced** Said in public. A weak signal on its own: announcements happen whether or not anything follows. 1 of these rests on secondary reports only.
-- 13
+- 14
 **Adopted** Made formal: a plan approved, a rule changed, an office set up. 3 of these rest on secondary reports only. 1 not verified by a content check.
 - 8
 **Funded** Money committed to it, whether or not the amount is public. 4 of these rest on secondary reports only.
@@ -597,20 +594,20 @@ Records tracked here for each place, in alphabetical order, and when the weekly 
 
 - [2 Bangladesh](https://beattheheat.asia/signals/?place=bangladesh)Searched 21 November 2026
 - [1 Cambodia](https://beattheheat.asia/signals/?place=cambodia)Searched 21 November 2026
-- [7 India](https://beattheheat.asia/signals/?place=india)Searched 21 November 2026
+- [11 India](https://beattheheat.asia/signals/?place=india)Searched 21 November 2026
 - [1 Indonesia](https://beattheheat.asia/signals/?place=indonesia)Searched 21 November 2026
 - [0 Lao PDR](https://beattheheat.asia/signals/?place=lao)Searched 21 November 2026
 - [0 Malaysia](https://beattheheat.asia/signals/?place=malaysia)Searched 21 November 2026
 - [0 Myanmar](https://beattheheat.asia/signals/?place=myanmar)Searched 21 November 2026
 - [0 Nepal](https://beattheheat.asia/signals/?place=nepal)Searched 21 November 2026
 - [0 Pakistan](https://beattheheat.asia/signals/?place=pakistan)Searched 21 November 2026
-- [1 Philippines](https://beattheheat.asia/signals/?place=philippines)Searched 21 November 2026
+- [2 Philippines](https://beattheheat.asia/signals/?place=philippines)Searched 21 November 2026
 - [2 Singapore](https://beattheheat.asia/signals/?place=singapore)Searched 21 November 2026
 - [0 Sri Lanka](https://beattheheat.asia/signals/?place=sri-lanka)Searched 21 November 2026
 - [4 Thailand](https://beattheheat.asia/signals/?place=thailand)Searched 21 November 2026
 - [0 Viet Nam](https://beattheheat.asia/signals/?place=viet-nam)Searched 21 November 2026
 
-- [21 Region-wide](https://beattheheat.asia/signals/?place=region)Searched 21 November 2026
+- [22 Region-wide](https://beattheheat.asia/signals/?place=region)Searched 21 November 2026
 
 Questions to bring to a commitmentAn announcement is a start, not protection. These questions help read one; the record shows only what its evidence shows.
 

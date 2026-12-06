@@ -6154,6 +6154,49 @@
     "/understand/#lenses"
    ],
    "links": []
+  },
+  {
+   "id": "g-system-lenses-1",
+   "kind": "interpretation",
+   "root": "institutions",
+   "added": "2026-12-06",
+   "pr": 429,
+   "title": "Two system lenses: the cooling trap, and heat from seed to plate",
+   "why": "City officials, health workers, unions, farm and food organisations and funders can see how air-conditioner markets, standards and refrigerants, and crops, livestock, cold chains and food prices, meet extreme heat in the documents' own checked words, beside a labelled reading of who is left on the hot side.",
+   "places": [
+    "region"
+   ],
+   "people": [],
+   "topics": [],
+   "event": {
+    "what": "Cooling-market and food-system documents read and checked",
+    "date": "2026-12-06"
+   },
+   "review": "Each document on the owner's two lists was staged and checked; a line or table row shows only when every term it rests on was found, and draft figures with no matching source were left out",
+   "effort": {
+    "asked": "How do cooling markets and the food system carry extreme heat across South and Southeast Asia, and who carries the cost?",
+    "inbox": "data/inbox/2026-12-system-lenses/",
+    "open": "Some documents could not be confirmed automatically, and no line rests on them."
+   },
+   "pages": [
+    [
+     "/understand/cooling-trap/",
+     "The cooling trap: air conditioners, refrigerants and passive cooling"
+    ],
+    [
+     "/understand/food-and-agriculture/",
+     "From seed to plate: extreme heat across the food system"
+    ],
+    [
+     "/understand/#lenses",
+     "Institutional and system lenses: how power sees extreme heat"
+    ]
+   ],
+   "action": [
+    "Read the cooling trap",
+    "/understand/cooling-trap/"
+   ],
+   "links": []
   }
  ]
 }

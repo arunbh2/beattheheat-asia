@@ -1,0 +1,141 @@
+---
+title: "The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia"
+url: https://beattheheat.asia/understand/cooling-trap/
+updated: 2026-10-01
+licence: CC BY 4.0
+---
+
+> How air conditioning markets, efficiency standards, refrigerants, power grids and passive cooling interact across South and Southeast Asia, line by line in the documents' own checked words, with three tiers of cooling, Common Shade's reading of who the market leaves out, labelled proposals, open questions and every document with its check.
+
+[Understand Institutional and system lenses](https://beattheheat.asia/understand/#lenses)
+
+Understand · The cooling trap
+
+# The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia
+
+An air conditioner cools one room and pushes its heat into the street outside, while most households in the region have none. Read in their own checked words, efficiency standards, utility orders, market audits and field trials show how cooling markets, refrigerants, power grids and building materials work together, and why passive and low-energy cooling reach the many people an air conditioner does not.
+
+How to read these pages
+
+Each line rests on one document, named beside it with its kind: official documents, multilateral or research-network reports, and independent research. A figure stays in the document's own frame: a projection is not a measurement, a trial is not a programme, and a company's own figure is marked as its own. A line appears only where the document's own words were found. A document that does not mention heat is not a sign that an institution ignores it.
+
+- Official: Official document: a ministry, regulator or standards body, a national research institute, a central bank, a UN technical agency, or a company's audited report
+- Multilateral or industry: Multilateral or research-network report: a development bank, a UN programme, an intergovernmental centre or a CGIAR or international institute synthesis
+- Independent: Independent research: a peer-reviewed study, a field evaluation, a university or a think tank
+
+**Not advice.** These pages read published documents for understanding. They are not agronomic, veterinary, engineering, medical or investment advice: a variety, a coating or a cooling system that worked in one place may not suit another, and local advice comes first.
+
+## Three tiers of cooling
+
+Cooling comes in three tiers: the building itself, low-energy active cooling, and high-energy active cooling. Each row is one document and what it shows about a tier. A tier is a way of sorting, not a ranking.
+
+· Multilateral or industry |
+**Passive envelope** | Roof trials in informal settlements | In a field study in Ahmedabad's informal settlements, a translucent Airlite ventilation roof made homes hotter than plain tin and asbestos roofs, while an insulated modular roof kept them cooler: what works depends on the roof it goes on. [IIPH-Gandhinagar & Mahila Housing Sewa Trust (MHT) / PMC, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/) · Independent |
+**Low-energy active** | Efficient fans, coolers, higher thermostat settings | Delhi's electricity regulator approved a rebate scheme for 5-star air conditioners and BLDC fans, estimating savings of 815 kWh a year for each air conditioner and 141 kWh a year for each fan. [Delhi Electricity Regulatory Commission (DERC), 2025](https://www.derc.gov.in/sites/default/files/Order%20in%20Petition%20No.%2064_2024%20-%2018.06.2025.pdf) · Official |
+**Low-energy active** | Bulk procurement of efficient appliances | EESL reports 23.59 lakh energy-efficient fans distributed under its UJALA programme, beside 3,146 air conditioners sold under its super-efficient air conditioner programme. [Energy Efficiency Services Limited (EESL), 2026](https://events.development.asia/system/files/materials/2026/09/05-eesl-corporate-presentation_27082026_0.pdf) · Official |
+**High-energy active** | Room air conditioners, chillers, district cooling | Room air conditioners have been estimated to account for 40-60% of peak electricity load during the hottest hours, India's district cooling roadmap notes. [Bureau of Energy Efficiency (BEE) & GIZ India, 2025](https://beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf) · Official |
+**High-energy active** | Who owns an air conditioner | Only 8 percent of Indian households own air-conditioning units, the World Bank's 2022 report on India's cooling sector notes. [World Bank, 2022](https://documents1.worldbank.org/curated/en/099920011222212474/pdf/P15743300f4cc10380b9f6051f8e7ed1147.pdf) · Multilateral or industry |
+**High-energy active** | What is sold | In 2021, 6.2 million low-efficiency room air conditioners were sold across six Southeast Asian markets, 74% of total sales; in Indonesia, low-efficiency units were 97% of the market. [UNEP Ozone Secretariat & CLASP, 2023](https://ozone.unep.org/system/files/documents/Pathways-to-Prevent-Dumping-of-Climate-Harming-ACs-in-SEA-Sep-2023.pdf) · Multilateral or industry |
+
+Where Common Shade covers it: [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating) · [Roof insulation](https://beattheheat.asia/solutions/#passive_roof_bulk_insulation) · [Efficient ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan) · [Evaporative coolers](https://beattheheat.asia/solutions/#active_direct_evaporative_cooler) · [Efficient room air conditioners](https://beattheheat.asia/solutions/#active_efficient_inverter_room_ac) · [District cooling](https://beattheheat.asia/solutions/#system_district_cooling)
+
+## Heat pushed into the street and the night
+
+Cooling demand peaks after sunset, when solar output has stopped and people most need to sleep.
+
+- Nighttime temperatures in some dense Bangkok neighbourhoods reach up to 6°C higher than in outlying green rural areas, the World Bank finds. [World Bank, 2025](https://documents1.worldbank.org/curated/en/099032525024532810/pdf/P181082-9cc5dd2a-bc60-49ed-a145-c3a8621dc1f4.pdf) · Multilateral or industry
+- Even after solar hours, India's demand stayed high into the evening, with loads between 9 and 11 pm nearing 227 GW, and the grid remains heavily dependent on coal to meet the evening peak, IEEFA finds. [Institute for Energy Economics and Financial Analysis (IEEFA), 2025](https://ieefa.org/sites/default/files/2025-07/Meeting%20India%E2%80%99s%20Peak%20Power%20Demand%20with%20Clean%20Energy_0.pdf) · Independent
+- Without policy intervention, demand driven by air conditioners could reach 120 GW by 2030, and power shortages are expected as early as 2028, UC Berkeley's India Energy and Climate Center warns. [India Energy & Climate Center (IECC), UC Berkeley, 2026](https://iecc.gspp.berkeley.edu/resources/reports/beating-the-heat-ac-efficiency-standards/) · Independent
+- India's Cooling Action Plan projects nationwide cooling demand to grow around 8 times by 2037-38 from its 2017-18 baseline. [Ministry of Environment, Forest and Climate Change (MoEFCC), India, 2019](https://ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf) · Official
+- Worldwide, installed cooling capacity could more than triple to 68 TW by 2050; a passive-first pathway would cut projected emissions by 64 per cent and bring US$17 trillion in electricity savings, UNEP's Global Cooling Watch estimates. [UNEP & Cool Coalition, 2025](https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf) · Multilateral or industry
+
+## Standards, refrigerants and servicing
+
+Efficiency is set by standards, decided at the shop counter and kept or lost in servicing.
+
+- By 2030, India's new air conditioner efficiency standards could reduce peak electricity load by 8–10 GW, CLASP estimates. [CLASP, 2025](https://www.clasp.ngo/about/insights/india-raises-ac-efficiency-amid-growing-demand/) · Independent
+- The ASEAN regional roadmap set a target equivalent to 6.09 Wh/Wh CSPF by 2025, and models meeting it are already available, with more than 400 qualifying models in several segments, the ASEAN Centre for Energy finds. [ASEAN Centre for Energy (ACE), 2026](https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Transforming%20ASEAN%E2%80%99s%20Room%20Air-Conditioner%20Market%20through%20Green%20Public%20Procurement_NWJsYdaMRRkCOfkeT7F6n00Nt07Gagztc4TQO4UK.pdf) · Multilateral or industry
+- Electricity demand from room air conditioners in ASEAN is projected to grow from 193 TWh in 2025 to 304 TWh in 2040. [ASEAN Centre for Energy (ACE), 2026](https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Transforming%20ASEAN%E2%80%99s%20Room%20Air-Conditioner%20Market%20through%20Green%20Public%20Procurement_NWJsYdaMRRkCOfkeT7F6n00Nt07Gagztc4TQO4UK.pdf) · Multilateral or industry
+- Viet Nam's cooling sector consumed energy representing 25.2% of the country's total generated and purchased power, its National Cooling Action Plan records. [Government of Viet Nam & Energy Transition Partnership (ETP/UNOPS), 2025](https://www.energytransitionpartnership.org/wp-content/uploads/2025/08/NCAP_Final_National-Cooling-Action-Plan-Summary_EN.pdf) · Multilateral or industry
+- Thailand subsidised 70% of equipment and installation costs to replace cooling equipment in 284 hospitals. [DEDE, Ministry of Energy, Thailand (via UNEP U4E), 2024](https://united4efficiency.org/wp-content/uploads/2024/11/1-DEDE-Financial-Incentive-for-EE-Thailand.pdf) · Official
+- India's Eco-Niwas Samhita 2024 is the Energy Conservation and Sustainable Building Code for residential buildings, linked to the country's net zero pathways for buildings. [NITI Aayog, Government of India, 2026](https://www.niti.gov.in/sites/default/files/2026-02/Scenarios-Towards-Viksit-Bharat-and-Net-Zero-Sectoral-Insights-Buildings.pdf) · Official
+- India's demand for skilled air conditioner technicians will rise from 0.37 million in 2022-23 to around 2 million by 2036-37, as the stock of room air conditioners grows to around 345 million, CEEW estimates. [Council on Energy, Environment and Water (CEEW), 2025](https://www.ceew.in/sites/default/files/ceew-building-resilience-in-room-air-conditioning-sector.pdf) · Independent
+
+## Where money in cooling goes
+
+Most private money in cooling follows air conditioners and large buildings; passive cooling and shared systems are smaller markets.
+
+- Voltas, an Indian air conditioner maker, reported consolidated revenue from operations of ₹15,413 crores in 2024-25, according to its annual report. [Voltas Limited, 2025](https://www.voltas.in/file-uploads/financial-snapshot/Annual-reports/VoltasAnnualReport2024-2025.pdf) · Official
+- District cooling at GIFT City, Gandhinagar, has a planned capacity of 180,000 TR, which India's district cooling roadmap cites as a proof of concept; planned capacity is not capacity in use. [Bureau of Energy Efficiency (BEE) & GIZ India, 2025](https://beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf) · Official
+
+## What these documents do not yet see
+
+Common Shade's reading, not the documents'
+
+- An air conditioner protects one room and moves its heat outside. Where most households have none, the people who carry the extra street heat and the hotter nights are the ones least able to escape them. [The cooling trap, as a vicious cycle](https://beattheheat.asia/loops/#cooling) · [Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/)
+- Rated efficiency is decided at the shop counter and kept or lost in servicing. Buyers paying cash upfront, and technicians paid by the call, decide how much of a standard reaches the grid. [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/) · [Businesses offering protection from heat](https://beattheheat.asia/heat-economy/businesses/)
+- Passive cooling depends on the roof it goes on: a coating that helps on concrete may do little on thin tin, and a skylight can make a room hotter. Field trials where people live matter more than laboratory figures. [Solutions library](https://beattheheat.asia/solutions/) · [When home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)
+- The evening peak ties cooling to the power system and to sleep: a hot night is when solar has stopped, when bills climb and when bodies need to recover. [How heat harms health](https://beattheheat.asia/heat-health-risks/) · [Private capital and markets](https://beattheheat.asia/fund/private-capital/)
+
+## Proposals, not findings
+
+Options the documents point to. None is tested here, and none is a recommendation.
+
+- Repayment for efficient fans and air conditioners through the electricity bill, so tenants and households without savings are not shut out by the upfront price.
+- Efficiency standards announced years ahead, with tests at the higher outdoor temperatures the region now reaches, and efficiency filters in public procurement.
+- Cool roof rules for public housing, schools and clinics, with checks of how a roof's reflectance holds after monsoons and recoating planned and funded, for example through women's collectives.
+
+## Open questions
+
+What the documents read here do not yet measure. Each question is also on the [learning agenda](https://beattheheat.asia/evidence-map/#learning), with what could answer it.
+
+- How well do cool roofs keep their reflectance after two or more monsoons in South and Southeast Asia? What there is: Laboratory ratings and short field trials; studies of how coatings age come mostly from other climates.
+- What do sellers earn on lower-efficiency air conditioners compared with higher-efficiency ones, and how does that shape what buyers are offered? What there is: Market sales data by efficiency; dealer margins and commissions are not published.
+- How much refrigerant escapes from air conditioners during informal servicing? What there is: Estimates from technician surveys and modelled leak rates, not field measurement.
+
+## Limits
+
+- This is a reading of published documents, not a survey of what farmers, firms or governments do. Much of what happens is not published.
+- This collection is not exhaustive, and it is weighted to documents in English and to India. A line appears only where the document's own words were found.
+- Figures stay in their source's frame: a trial is not a programme, a projection is not a measurement, a planned capacity is not capacity in use, and none is added to another or converted.
+- Countries, companies, varieties and technologies are not compared or ranked, and no document is a measure of a country's preparedness.
+
+The other system lenses: [Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/) · Read beside this: [Heat and security](https://beattheheat.asia/heat-and-security/) · [Public finance and procurement](https://beattheheat.asia/fund/public-finance/) · [Private capital and markets](https://beattheheat.asia/fund/private-capital/) · [Institutional and system lenses](https://beattheheat.asia/understand/#lenses)
+
+## The documents, checked one by one
+
+Every document behind this page, with its kind. A document is linked once it opened and its own words were found there. 24 of 30 are checked so far; the list is also [open data](https://beattheheat.asia/data/static/cooling-trap-sources.json).
+
+- [Effects of Natural Soiling and Weathering on Cool Roof Energy Savings for Dormitory Buildings in Chinese Cities with Hot Summers](https://escholarship.org/content/qt9tt1x923/qt9tt1x923.pdf) Lawrence Berkeley National Laboratory (LBNL) / Solar Energy Materials · 2019 · Independent · Opened and checked
+- [India Cooling Action Plan (ICAP)](https://ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf) Ministry of Environment, Forest and Climate Change (MoEFCC), India · 2019 · Official · Opened and checked
+- [Combating Climate Change-Induced Heat Stress: Assessing Cool Roofs and Its Impact on the Indoor Ambient Temperature of Households in the Urban Slums of Ahmedabad](https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/) IIPH-Gandhinagar & Mahila Housing Sewa Trust (MHT) / PMC · 2020 · Independent · Opened and checked
+- [Cooling Singapore: Digital Urban Climate Twin](https://www.thegpsc.org/sites/gpsc/files/cooling_singapore_-_digital_urban_climate_twin.pdf) Cooling Singapore / ETH Zurich & SEC (via World Bank GPSC) · 2021 · Independent · Opened and checked
+- [Business Model for Scaling Up Super-Efficient Appliances: A Deep Dive on Ceiling Fans in India](https://www.ceew.in/publications/business-model-to-scale-up-energy-efficient-appliances-ceiling-fans-india) Council on Energy, Environment and Water (CEEW) · 2022 · Independent · Opened and checked
+- [Chilling Prospects: Tracking Sustainable Cooling for All 2022](https://www.seforall.org/system/files/2022-07/seforall-chilling-prospects-2022.pdf) Sustainable Energy for All (SEforALL) · 2022 · Multilateral or industry · Opened and checked
+- [Perceptions of Refrigeration and Air-Conditioning Service Technicians on India Cooling Action Plan](https://www.ceew.in/publications/india-cooling-action-plan-and-air-conditioning-service-sector-perceptions) Council on Energy, Environment and Water (CEEW) · 2023 · Independent · Opened and checked
+- Telangana Cool Roof Policy 2023-2028 (G.O.Ms.No.50) Government of Telangana (MA&UD Department) · 2023 · Official · Not yet confirmed: could not be checked automatically
+- [Pathways to Prevent Dumping of Climate-Harming Air Conditioners in Southeast Asia](https://ozone.unep.org/system/files/documents/Pathways-to-Prevent-Dumping-of-Climate-Harming-ACs-in-SEA-Sep-2023.pdf) UNEP Ozone Secretariat & CLASP · 2023 · Multilateral or industry · Opened and checked
+- [Leveraging Financial Incentives to Support the Implementation of the ASEAN Regional Roadmap: MEPS for RACs in Thailand](https://united4efficiency.org/wp-content/uploads/2024/11/1-DEDE-Financial-Incentive-for-EE-Thailand.pdf) DEDE, Ministry of Energy, Thailand (via UNEP U4E) · 2024 · Official · Opened and checked
+- Pakistan Energy Labels for Room Air Conditioners Regulations, 2023 (S.R.O. 413(I)/2024) National Energy Efficiency and Conservation Authority (NEECA), Pakistan · 2024 · Official · Not yet confirmed: could not be checked automatically
+- [Cooler Finance: Mobilizing Investment for Sustainable Cooling in Developing Economies](https://documents1.worldbank.org/curated/en/099551509262413283/pdf/IDU1ecda3db0107e6148ec186fb1f47df38d81c4.pdf) World Bank & International Finance Corporation (IFC) · 2024 · Multilateral or industry · Opened and checked
+- [District Cooling Roadmap for India: Outlining Strategies for Scaling Shared Cooling Infrastructure](https://beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf) Bureau of Energy Efficiency (BEE) & GIZ India · 2025 · Official · Opened and checked
+- Draft BEE (Particulars and Manner of their Display on Labels) Repeal Regulations, 2025 Bureau of Energy Efficiency (BEE), India · 2025 · Official · Not yet confirmed: could not be checked automatically
+- Gazette Notification Amending Star Rating Levels for Water-Cooled and Air-Cooled Chillers (IS 16590) Bureau of Energy Efficiency (BEE), India · 2025 · Official · Not yet confirmed: could not be checked automatically
+- [India Raises AC Efficiency Amid Growing Demand](https://www.clasp.ngo/about/insights/india-raises-ac-efficiency-amid-growing-demand/) CLASP · 2025 · Independent · Opened and checked
+- [Formalising India's AC Technician Training and Certification for Climate-Resilient Servicing](https://www.ceew.in/sites/default/files/ceew-building-resilience-in-room-air-conditioning-sector.pdf) Council on Energy, Environment and Water (CEEW) · 2025 · Independent · Opened and checked
+- [Order in Petition No. 64/2024: Tata Power-DDL Replacement Scheme for Non-5 Star ACs and BLDC Fans](https://www.derc.gov.in/sites/default/files/Order%20in%20Petition%20No.%2064_2024%20-%2018.06.2025.pdf) Delhi Electricity Regulatory Commission (DERC) · 2025 · Official · Opened and checked
+- [Viet Nam National Cooling Action Plan (NCAP) Summary](https://www.energytransitionpartnership.org/wp-content/uploads/2025/08/NCAP_Final_National-Cooling-Action-Plan-Summary_EN.pdf) Government of Viet Nam & Energy Transition Partnership (ETP/UNOPS) · 2025 · Multilateral or industry · Opened and checked
+- [Meeting India's Peak Power Demand with Clean Energy](https://ieefa.org/sites/default/files/2025-07/Meeting%20India%E2%80%99s%20Peak%20Power%20Demand%20with%20Clean%20Energy_0.pdf) Institute for Energy Economics and Financial Analysis (IEEFA) · 2025 · Independent · Opened and checked
+- Aligned 0.63 kW/RT MEES for Water-Cooled Chilled Water Systems in New Industrial Facilities (effective 1 Apr 2026) National Environment Agency (NEA), Singapore · 2025 · Official · Not yet confirmed: could not be checked automatically
+- [Global Cooling Watch 2025: The Free Degrees — How Sustainable, Passive-First Cooling Can Save Lives, Money and Food](https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf) UNEP & Cool Coalition · 2025 · Multilateral or industry · Opened and checked
+- [Voltas Limited Annual Report 2024-2025](https://www.voltas.in/file-uploads/financial-snapshot/Annual-reports/VoltasAnnualReport2024-2025.pdf) Voltas Limited · 2025 · Official · Opened and checked
+- [Shaping a Cooler Bangkok: Tackling Urban Heat for a More Livable City](https://documents1.worldbank.org/curated/en/099032525024532810/pdf/P181082-9cc5dd2a-bc60-49ed-a145-c3a8621dc1f4.pdf) World Bank · 2025 · Multilateral or industry · Opened and checked
+- [Transforming ASEAN's Room Air-Conditioner Market Through Green Public Procurement (Policy Brief No. 9)](https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Transforming%20ASEAN%E2%80%99s%20Room%20Air-Conditioner%20Market%20through%20Green%20Public%20Procurement_NWJsYdaMRRkCOfkeT7F6n00Nt07Gagztc4TQO4UK.pdf) ASEAN Centre for Energy (ACE) · 2026 · Multilateral or industry · Opened and checked
+- [Mandatory Energy Improvement (MEI) Regime](https://www1.bca.gov.sg/sustainability/legislation-on-environmental-sustainability-for-buildings/existing-buildings/mandatory-energy-improvement-mei-regime/) Building and Construction Authority (BCA), Singapore · 2026 · Official · Opened and checked
+- [EESL Corporate Presentation (27 August 2026)](https://events.development.asia/system/files/materials/2026/09/05-eesl-corporate-presentation_27082026_0.pdf) Energy Efficiency Services Limited (EESL) · 2026 · Official · Opened and checked
+- [Beating the Heat: How Air Conditioner Efficiency Standards Help India Avert Power Shortages and Cut Consumer Bills](https://iecc.gspp.berkeley.edu/resources/reports/beating-the-heat-ac-efficiency-standards/) India Energy & Climate Center (IECC), UC Berkeley · 2026 · Independent · Opened and checked
+- India's Electricity Demand Grows at Night: Managing Rising Cooling Demand International Energy Agency (IEA) · 2026 · Multilateral or industry · Not yet confirmed: could not be checked automatically
+- [Scenarios Towards Viksit Bharat and Net Zero: Sectoral Insights — Buildings](https://www.niti.gov.in/sites/default/files/2026-02/Scenarios-Towards-Viksit-Bharat-and-Net-Zero-Sectoral-Insights-Buildings.pdf) NITI Aayog, Government of India · 2026 · Official · Opened and checked
+
+---
+Human edition: https://beattheheat.asia/understand/cooling-trap/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

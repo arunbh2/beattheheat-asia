@@ -22,7 +22,7 @@ function documents(ROOT) {
     .sort((a, b) => a.year - b.year || a.institution.localeCompare(b.institution));
 }
 
-const CSS = `.fl-pill{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:var(--fs-12);font-weight:700;letter-spacing:var(--label-track);text-transform:uppercase;color:var(--grey-700);text-decoration:none}
+const CSS = `.fl-pill{display:inline-block;min-height:32px;max-width:100%;padding:6px 12px;line-height:1.4;overflow-wrap:normal;word-break:normal;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:var(--fs-12);font-weight:700;letter-spacing:var(--label-track);text-transform:uppercase;color:var(--grey-700);text-decoration:none}
 .fl-pill:hover,.fl-pill:focus-visible{border-color:var(--line-strong);color:var(--ink)}
 .fl-read{margin-top:16px}
 .fl-tier{font-size:var(--fs-12);font-weight:700;letter-spacing:var(--label-track);text-transform:uppercase;color:var(--grey-700)}
@@ -31,37 +31,35 @@ const CSS = `.fl-pill{display:inline-flex;align-items:center;gap:6px;min-height:
 @media (max-width:640px){.fl-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.fl-table tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}.fl-table td{display:block;padding:2px 0;border:0}.fl-table td:last-child{min-width:0}.fl-table td[data-label]::before{content:attr(data-label) ": ";font-size:var(--fs-12);font-weight:700;letter-spacing:var(--label-track);text-transform:uppercase;color:var(--grey-700)}}
 `;
 
-module.exports = function build({ page, write, esc, ROOT }) {
-  const V = (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [, "1"])[1];
-  fs.mkdirSync(path.join(ROOT, "fund"), { recursive: true });
-  fs.writeFileSync(path.join(ROOT, "fund", "fund-lenses.css"), CSS);
-  const HEAD = `<link rel="stylesheet" href="/a-livable-future/wb-heat.css?v=${V}"><link rel="stylesheet" href="/fund/fund-lenses.css?v=${V}">`;
+// one lens page per record in T.PAGES, shared by the Fund lenses and the system lenses in Understand
+// (tools/build-system-lenses.js): o.section (the eyebrow's section), o.sibs (label for the sibling lenses), o.data (the
+// open data file a page's documents are in)
+function lensPages(T, D, o, { page, write, esc, ROOT, HEAD }) {
   const exists = u => { const p = u.split("#")[0].replace(/^\//, ""); return !p || fs.existsSync(path.join(ROOT, p, "index.html")) || fs.existsSync(path.join(ROOT, p)); };
-  // the three lens pages are written in this same pass, so a link to a sibling is allowed before it exists
-  const SIBS = T.PAGES.map(p => `/${p.slug}/`);
-  const link = ([u, t]) => { if (!SIBS.includes(u) && !exists(u)) throw new Error(`fund-lenses: link to a page that does not exist: ${u}`); return `<a href="${esc(u)}">${esc(t)}</a>`; };
+  // the lens pages are written in this same pass, so a link to a sibling (or to the other set of lenses) is allowed before it exists
+  const SIBS = [...T.PAGES, ...(o.also || [])].map(p => `/${p.slug}/`);
+  const link = ([u, t]) => { if (!SIBS.includes(u.split("#")[0]) && !exists(u)) throw new Error(`lenses: link to a page that does not exist: ${u}`); return `<a href="${esc(u)}">${esc(t)}</a>`; };
   const ext = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${t}<span class="visually-hidden"> (opens in a new tab)</span></a>`;
-  const D = documents(ROOT);
   const src = c => { const sid = T.via(c), d = D.find(x => x.sid === sid), g = G.get(sid);
     if (d) return `<span class="sol-note">${ext(d.url, esc(`${d.institution}, ${d.year}`))} · <span class="fl-tier">${esc(T.TIER_SHORT[d.tier])}</span></span>`;
     return g ? `<span class="sol-note">${ext(g.url, esc(`${g.publisher || g.title}, ${g.year || ""}`.replace(/, $/, "")))}</span>` : ""; };
   const STATUS = { checked: "Opened and checked", "not confirmed": "Not yet confirmed: could not be checked automatically" };
   const out = [];
-
   for (const p of T.PAGES) {
     const rows = T.gate(p.TABLE.rows).shown, secs = p.SECTIONS.filter(s => T.gate(s.list).shown.length);
     const docs = D.filter(d => d.page === `/${p.slug}/`), n = s => docs.filter(d => d.status === s).length;
-    const section = s => { const sh = T.gate(s.list).shown; return `<section class="br-s" id="${s.id}"><h2>${esc(s.h)}</h2><p class="br-lede">${esc(s.lede)}</p><ul class="br-ex">${sh.map(c => `<li>${esc(c.text)} ${src(c)}</li>`).join("")}</ul></section>`; };
+    const go = s => (s.go || []).length ? `<p class="sol-go">Where Common Shade covers it: ${s.go.map(link).join(" · ")}</p>` : "";
+    const section = s => { const sh = T.gate(s.list).shown; return `<section class="br-s" id="${s.id}"><h2>${esc(s.h)}</h2><p class="br-lede">${esc(s.lede)}</p><ul class="br-ex">${sh.map(c => `<li>${esc(c.text)} ${src(c)}</li>`).join("")}</ul>${go(s)}</section>`; };
     const table = rows.length ? `<section class="br-s" id="${p.TABLE.id}"><h2>${esc(p.TABLE.h)}</h2><p class="br-lede">${esc(p.TABLE.lede)}</p>
       <div class="br-tablewrap" role="region" aria-label="${esc(p.TABLE.h)}" tabindex="0"><table class="br-table fl-table"><caption class="visually-hidden">${esc(p.TABLE.h)}</caption>
         <thead><tr>${p.TABLE.cols.map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead>
-        <tbody>${rows.map(r => `<tr>${r.cells.map((c, i) => `<td data-label="${esc(p.TABLE.cols[i])}">${i ? esc(c) : `<b>${esc(c)}</b>`}</td>`).join("")}<td data-label="${esc(p.TABLE.cols[2])}">${esc(r.text)} ${src(r)}</td></tr>`).join("")}</tbody></table></div></section>` : "";
+        <tbody>${rows.map(r => `<tr>${r.cells.map((c, i) => `<td data-label="${esc(p.TABLE.cols[i])}">${i ? esc(c) : `<b>${esc(c)}</b>`}</td>`).join("")}<td data-label="${esc(p.TABLE.cols[2])}">${esc(r.text)} ${src(r)}</td></tr>`).join("")}</tbody></table></div>${go(p.TABLE)}</section>` : "";
     const sibs = T.PAGES.filter(x => x !== p);
-    const nav = [...(rows.length ? [[p.TABLE.id, p.TABLE.h.split(",")[0]]] : []), ...secs.map(s => [s.id, s.h.split(/[,:]/)[0]]), ["reading", "What these documents do not yet see"], ["proposals", "Proposals"], ["limits", "Limits"], ["documents", "The documents"]];
+    const nav = [...(rows.length ? [[p.TABLE.id, p.TABLE.h.split(",")[0]]] : []), ...secs.map(s => [s.id, s.h.split(/[,:]/)[0]]), ["reading", "What these documents do not yet see"], ["proposals", "Proposals"], ...(p.QUESTIONS ? [["questions", "Open questions"]] : []), ["limits", "Limits"], ["documents", "The documents"]];
     const html = `
   <article class="container br wbh">
-    <header class="br-head"><p><a class="fl-pill" href="/understand/#lenses">Understand <span aria-hidden="true">·</span> Institutional lenses</a></p>
-      <p class="eyebrow">Fund · ${esc(p.short)}</p>
+    <header class="br-head"><p><a class="fl-pill" href="/understand/#lenses">Understand <span aria-hidden="true">·</span> Institutional and system lenses</a></p>
+      <p class="eyebrow">${esc(o.section)} · ${esc(p.short)}</p>
       <h1 class="pg-h1">${esc(p.title)}</h1>
       <p class="pg-lede">${esc(p.lede)}</p>
     </header>
@@ -77,10 +75,12 @@ module.exports = function build({ page, write, esc, ROOT }) {
       <ul>${p.READING.map(([t, l]) => `<li>${esc(t)} <span class="sol-note">${l.map(link).join(" · ")}</span></li>`).join("")}</ul></div></section>
     <section class="br-s" id="proposals"><h2>Proposals, not findings</h2><p class="br-lede">Options the documents point to. None is tested here, and none is a recommendation.</p>
       <ul>${p.PROPOSALS.map(t => `<li>${esc(t)}</li>`).join("")}</ul></section>
+    ${p.QUESTIONS ? `<section class="br-s" id="questions"><h2>Open questions</h2><p class="br-lede">What the documents read here do not yet measure. Each question is also on the <a href="/evidence-map/#learning">learning agenda</a>, with what could answer it.</p>
+      <ul>${p.QUESTIONS.map(q => `<li id="${q.id}">${esc(q.q)} <span class="sol-note">What there is: ${esc(q.have)}</span></li>`).join("")}</ul></section>` : ""}
     <section class="br-s" id="limits"><h2>Limits</h2><ul>${T.LIMITS.map(t => `<li>${esc(t)}</li>`).join("")}</ul>
-      <p class="sol-note fl-sibs">The other lenses on money: ${sibs.map(x => link([`/${x.slug}/`, x.short])).join(" · ")} · Read beside this: ${T.LINKS.map(link).join(" · ")}</p></section>
+      <p class="sol-note fl-sibs">${esc(o.sibs)}: ${sibs.map(x => link([`/${x.slug}/`, x.short])).join(" · ")} · Read beside this: ${T.LINKS.map(link).join(" · ")}</p></section>
     <section class="br-s" id="documents"><h2>The documents, checked one by one</h2>
-      <p class="br-lede">Every document behind this page, with its kind. A document is linked once it opened and its own words were found there. ${n("checked")} of ${docs.length} are checked so far; the list is also <a href="/data/static/${docs[0] ? docs[0].list : "public-finance-sources"}.json">open data</a>.</p>
+      <p class="br-lede">Every document behind this page, with its kind. A document is linked once it opened and its own words were found there. ${n("checked")} of ${docs.length} are checked so far; the list is also <a href="/data/static/${docs[0] ? docs[0].list : o.data}.json">open data</a>.</p>
       <ol class="refs__list">${docs.map(d => `<li>${d.status === "checked" ? ext(d.url, esc(d.title)) : `<q class="hr-t">${esc(d.title)}</q>`} <span class="sol-note">${esc(d.institution)} · ${d.year} · ${esc(T.TIER_SHORT[d.tier])} · ${esc(STATUS[d.status])}</span></li>`).join("")}</ol></section>
   </article>`;
     write(p.slug, page(p.slug, p.title, p.desc, html, HEAD));
@@ -88,6 +88,17 @@ module.exports = function build({ page, write, esc, ROOT }) {
     console.log(`  /${p.slug}/: ${T.gate(T.ALL(p)).shown.length} of ${T.ALL(p).length} lines, ${n("checked")} of ${docs.length} documents checked${held.length ? `; held back until their terms are found: ${held.join(" | ")}` : ""}`);
     out.push({ slug: p.slug, held, documents: docs });
   }
+
+  return out;
+}
+
+module.exports = function build({ page, write, esc, ROOT }) {
+  const V = (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [, "1"])[1];
+  fs.mkdirSync(path.join(ROOT, "fund"), { recursive: true });
+  fs.writeFileSync(path.join(ROOT, "fund", "fund-lenses.css"), CSS);
+  const HEAD = `<link rel="stylesheet" href="/a-livable-future/wb-heat.css?v=${V}"><link rel="stylesheet" href="/fund/fund-lenses.css?v=${V}">`;
+  const D = documents(ROOT);
+  const out = lensPages(T, D, { section: "Fund", sibs: "The other lenses on money", data: "public-finance-sources", also: require("./system-lenses-text.js").PAGES }, { page, write, esc, ROOT, HEAD });
 
   // the two source lists as open data: bibliographic fields and the check, not the shared summaries (unchecked claims)
   fs.mkdirSync(path.join(ROOT, "data", "static"), { recursive: true });
@@ -105,7 +116,8 @@ module.exports = function build({ page, write, esc, ROOT }) {
 module.exports.lensesHtml = function (esc) {
   const L = T.LENSES;
   return `<h2 class="hub-h" id="${L.id}">${esc(L.h)}</h2><p class="hub-p">${esc(L.lede)}</p>
-      <ul class="hub-grid">${L.cards.map(c => `<li><a class="hub-card" href="${c.u}"><b>${esc(c.t)}</b><span>${esc(c.d)}</span>${c.tag ? `<small>In ${esc(c.tag)} <span aria-hidden="true">↗</span></small>` : ""}</a></li>`).join("")}</ul>
-      <p class="hub-p sol-note">Next: ${esc(L.next.t)}. ${esc(L.next.d)}</p>`;
+      <ul class="hub-grid">${L.cards.map(c => `<li><a class="hub-card" href="${c.u}"><b>${esc(c.t)}</b><span>${esc(c.d)}</span>${c.tag ? `<small>In ${esc(c.tag)} <span aria-hidden="true">↗</span></small>` : ""}</a></li>`).join("")}</ul>`;
 };
 module.exports.documents = documents;
+module.exports.lensPages = lensPages;
+module.exports.CSS = CSS;

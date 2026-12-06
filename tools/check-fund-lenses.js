@@ -4,7 +4,7 @@
 // table row shows only when verify-sources.yml found every term it rests on (batch 2026-12-fund-lenses), that every
 // document on the owner's lists is staged here or kept under its earlier id and linked only once checked, that tables
 // are accessible, that the pages link each other, Paying when heat strikes and the lenses grid, that the grid has its
-// four cards, that the menu holds them, that llms-full.txt carries the same words, that the open data slices stay
+// six cards, that the menus hold them, that llms-full.txt carries the same words, that the open data slices stay
 // under 100 KB without the shared summaries, that search holds one record each, and the voice.
 "use strict";
 const fs = require("fs"), path = require("path");
@@ -54,14 +54,16 @@ ok(!dead.length, `every Common Shade link resolves${dead.length ? `; not: ${dead
 // the lenses grid on /understand/
 const U = read("understand/index.html");
 ok(U.includes(`id="${T.LENSES.id}"`) && T.LENSES.cards.every(c => U.includes(`href="${c.u}"`)), `/understand/ carries the lenses grid with its ${T.LENSES.cards.length} cards`, BUILD);
-ok(T.LENSES.cards.length === 4 && T.LENSES.cards.filter(c => c.tag === "Fund").length === 3, "the grid has four cards, three of them tagged as Fund pages", "keep LENSES.cards at four; a fifth lens replaces LENSES.next");
+ok(T.LENSES.cards.length === 6 && T.LENSES.cards.filter(c => c.tag === "Fund").length === 3 && new Set(T.LENSES.cards.map(c => c.u)).size === 6, "the grid has six cards, three of them tagged as Fund pages, with no route twice", "keep LENSES.cards at the three Understand lenses and the three Fund lenses");
 ok(!fs.existsSync(path.join(ROOT, "understand", "public-finance")) && !fs.existsSync(path.join(ROOT, "understand", "banks-regulators")) && !fs.existsSync(path.join(ROOT, "understand", "private-capital")), "no copies of the Fund pages under /understand/", "link the /fund/ pages from the grid instead");
 
 // the menu
 const nav = JSON.parse(read("data/site/nav.json")), fund = nav.groups.find(g => g.hub === "/fund/"), und = nav.groups.find(g => g.hub === "/understand/");
 const five = fund ? [fund.lead[0], ...fund.items.filter(i => i[3] === 1).map(i => i[0])] : [];
 ok(JSON.stringify(five) === JSON.stringify(["/paying-when-heat-strikes/", "/fund/public-finance/", "/fund/banks-regulators/", "/fund/private-capital/", "/opportunities/"]), "the Fund menu is Paying when heat strikes, the three lenses and Heat Opportunities", "set the Fund group's lead and tier 1 items in data/site/nav.json");
-ok(!!und && und.items.some(i => i[0] === "/understand/#lenses" && i[3] === 1), "the Understand menu links the lenses grid", "add /understand/#lenses as a tier 1 item of the Understand group");
+const ufive = und ? [und.lead[0], ...und.items.filter(i => i[3] === 1).map(i => i[0])] : [];
+ok(JSON.stringify(ufive) === JSON.stringify(["/#explore", "/#loops", "/understand/cooling-trap/", "/understand/food-and-agriculture/", "/heat-and-security/"]), "the Understand menu is Systems and consequences, Vicious cycles and break points, The cooling trap, Food, seeds and cold chains, and Heat and security", "set the Understand group's lead and tier 1 items in data/site/nav.json");
+ok(!!und && und.items.some(i => i[0] === "/understand/#lenses"), "the Understand hub still lists the lenses grid", "keep /understand/#lenses as a tier 2 item of the Understand group");
 
 // llms, search, share, data
 const L = read("llms-full.txt");

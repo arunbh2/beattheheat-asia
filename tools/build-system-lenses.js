@@ -1,0 +1,49 @@
+// Builds the two system lenses in the Understand section, /understand/cooling-trap/ and /understand/food-and-agriculture/,
+// from tools/system-lenses-text.js: line by line in the documents' own checked words (batch 2026-12-system-lenses), a
+// table per page whose rows carry the same gate, Common Shade's labelled reading, labelled proposals, open questions,
+// limits, and every document on the owner's lists with its kind and its own check (linked only once it passed). The page
+// shape is the Fund lenses' (lensPages() in tools/build-fund-lenses.js, which also writes the shared stylesheet). Also
+// writes the two source lists as open data in /data/static/ (bibliographic fields and check status only). Called by
+// tools/build-pages.js after build-fund-lenses.js.
+"use strict";
+const fs = require("fs"), path = require("path");
+const T = require("./system-lenses-text.js"), G = require("./source-gate.js"), FL = require("./build-fund-lenses.js");
+const LISTS = [["cooling-trap-sources", "Cooling markets, refrigerants and passive cooling"], ["food-and-agriculture-sources", "Extreme heat in the food system: seeds, livestock, cold chains and food prices"]];
+
+function documents(ROOT) {
+  return LISTS.flatMap(([f]) => { const j = JSON.parse(fs.readFileSync(path.join(ROOT, "research", "2026-12", "system-lenses", `${f}-as-shared.json`), "utf8")); return j.sources.map(s => Object.assign({ list: f, page: j._meta.target_page }, s)); })
+    .map(s => { const sid = T.id(s.id), g = G.get(sid);
+      const status = g && (G.passed(sid) || G.found(sid, (g.expect || []).slice(0, 1))) ? "checked" : "not confirmed";
+      return { id: s.id, sid, title: s.title, institution: s.institution, place: s.country_or_bloc, year: s.year, date: s.date, tier: s.tier, page: s.page, list: s.list, url: (g && g.url) || s.url, status }; })
+    .sort((a, b) => a.year - b.year || a.institution.localeCompare(b.institution));
+}
+
+module.exports = function build({ page, write, esc, ROOT }) {
+  const V = (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [, "1"])[1];
+  const HEAD = `<link rel="stylesheet" href="/a-livable-future/wb-heat.css?v=${V}"><link rel="stylesheet" href="/fund/fund-lenses.css?v=${V}">`;
+  const D = documents(ROOT);
+  const out = FL.lensPages(T, D, { section: "Understand", sibs: "The other system lenses", data: "cooling-trap-sources", also: require("./fund-lenses-text.js").PAGES }, { page, write, esc, ROOT, HEAD });
+  fs.mkdirSync(path.join(ROOT, "data", "static"), { recursive: true });
+  for (const [f, name] of LISTS) {
+    const rows = D.filter(d => d.list === f).map(d => ({ id: d.id, title: d.title, institution: d.institution, place: d.place, year: d.year, date: d.date, kind: T.TIER_SHORT[d.tier], tier: d.tier, page: `${T.SITE}${d.page}`, url: d.url, check: d.status }));
+    const body = { _meta: { name: `Common Shade: ${name} in South and Southeast Asia, documents read`, licence: "CC BY 4.0 for this index; each document remains with its issuing institution", source: `${T.SITE}/sources/#system-lenses`, check: "checked = the document opened and its own words were found by Common Shade's source check; not confirmed = it could not be checked automatically. A summary of each document is not included: a page line appears only where the document's own words were found.", tiers: T.TIERS, records: rows.length }, sources: rows };
+    const txt = JSON.stringify(body, null, 1) + "\n";
+    if (Buffer.byteLength(txt) > 100 * 1024) throw new Error(`system-lenses: data/static/${f}.json is over 100 KB`);
+    fs.writeFileSync(path.join(ROOT, "data", "static", `${f}.json`), txt);
+  }
+  return out;
+};
+// "Where this city's food comes from" on the city pages FOODSHED names (between <!--fs-ctx--> markers, safe to rerun),
+// called at the end of tools/build-static.js once the city pages exist
+module.exports.context = function (ROOT, esc = x => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;")) {
+  const F = T.FOODSHED, done = [];
+  for (const c of F.cities) {
+    const file = path.join(ROOT, "cities", c, "index.html"); if (!fs.existsSync(file)) continue;
+    let h = fs.readFileSync(file, "utf8").replace(/\n?\s*<!--fs-ctx-->[\s\S]*?<!--\/fs-ctx-->/, ""); const at = h.lastIndexOf("</main>"); if (at < 0) continue;
+    const block = `\n  <!--fs-ctx--><section class="container hub" aria-label="Where the food comes from"><p class="hub-p"><b>Where the food comes from.</b> ${esc(F.text)} <a href="${F.link[0]}">${esc(F.link[1])}</a> · <a href="/understand/food-and-agriculture/#prices">From a hot field to a city's prices</a></p></section><!--/fs-ctx-->`;
+    fs.writeFileSync(file, h.slice(0, at) + block + "\n" + h.slice(at)); done.push(c);
+  }
+  return done;
+};
+module.exports.documents = documents;
+module.exports.LISTS = LISTS;

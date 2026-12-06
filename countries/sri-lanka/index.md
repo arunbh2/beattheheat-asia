@@ -1,7 +1,7 @@
 ---
 title: "Sri Lanka: heat country snapshot"
 url: https://beattheheat.asia/countries/sri-lanka/
-updated: 2026-12-04
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -579,7 +579,7 @@ Companies describe their own products; being listed is not a recommendation. A s
 
 No development in Sri Lanka is tracked on Signals yet. This describes the records kept here, not what is happening in Sri Lanka.
 
-[21 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ---
 Human edition: https://beattheheat.asia/countries/sri-lanka/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

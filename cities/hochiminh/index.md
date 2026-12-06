@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Ho Chi Minh City: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/hochiminh/
-updated: 2026-11-30
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -195,7 +195,7 @@ No record names this city; these are listed for Vietnam as a whole. Companies de
 
 No development in Viet Nam is tracked on Signals yet. This describes the records kept here, not what is happening in Viet Nam.
 
-[21 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ---
 Human edition: https://beattheheat.asia/cities/hochiminh/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

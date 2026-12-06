@@ -567,6 +567,58 @@
         }
       }
     },
+    "/data/static/cooling-trap-sources.json": {
+      "get": {
+        "operationId": "getDataStaticCoolingTrapSourcesJson",
+        "summary": "the documents read on The cooling trap (air-conditioner markets, standards, refrigerants, passive cooling), each with its kind and check",
+        "description": "the documents read on The cooling trap (air-conditioner markets, standards, refrigerants, passive cooling), each with its kind and check. A plain static file: no key, no login.",
+        "tags": [
+          "data"
+        ],
+        "responses": {
+          "200": {
+            "description": "The file.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": [
+                    "object",
+                    "array"
+                  ]
+                },
+                "example": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/static/food-and-agriculture-sources.json": {
+      "get": {
+        "operationId": "getDataStaticFoodAndAgricultureSourcesJson",
+        "summary": "the documents read on Food, seeds and cold chains, each with its kind and check",
+        "description": "the documents read on Food, seeds and cold chains, each with its kind and check. A plain static file: no key, no login.",
+        "tags": [
+          "data"
+        ],
+        "responses": {
+          "200": {
+            "description": "The file.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": [
+                    "object",
+                    "array"
+                  ]
+                },
+                "example": {}
+              }
+            }
+          }
+        }
+      }
+    },
     "/data/core/LOOPS.json": {
       "get": {
         "operationId": "getDataCoreLOOPSJson",

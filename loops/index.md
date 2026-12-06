@@ -1,7 +1,7 @@
 ---
 title: "Vicious cycles of extreme heat, and where they can be broken | Common Shade"
 url: https://beattheheat.asia/loops/
-updated: 2026-11-30
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -136,6 +136,8 @@ The cycle: Cooling demand peaks → Urban heat islands → back to the start. Ev
 **Where it plays out:** Dense, high-rise city cores such as Hong Kong, Bangkok and Metro Manila.
 
 **Where it breaks:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign), [Green, cool cities](https://beattheheat.asia/actions/#greencity)
+
+**Read the lens:** [The cooling trap: markets, refrigerants and passive cooling](https://beattheheat.asia/understand/cooling-trap/)
 
 **Solutions to try:** [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating) (keeps rooms cooler without power, so less air conditioning runs); [Street trees and retained mature canopy](https://beattheheat.asia/solutions/#passive_street_trees) (shades and cools the street the air conditioners heat); [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan) (gives comfort for a fraction of the power and waste heat of air conditioning); [Coordinated fans and higher-setpoint air conditioning](https://beattheheat.asia/solutions/#active_fan_assisted_ac_control) (lets air conditioning run at a higher setting with a fan, cutting its load). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-cooling).
 
@@ -534,6 +536,8 @@ The cycle: Small businesses close → Loan repayments slip → Borrowing costs r
 
 **Money arranged before heat:** 2 kinds of insurance, pooled funds, credit and forecast-based finance name this cycle. [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) asks of each whether it paid, and when.
 
+**Read the lens:** [From a hot field to a city's prices](https://beattheheat.asia/understand/food-and-agriculture/#prices)
+
 **Solutions to try:** [Heat-relevant housing and cooling credit with technical appraisal](https://beattheheat.asia/solutions/#nonphysical_heat_smart_lending) (offers credit for cooling and heat-proofing, with a check that it will work); [Public shade structures, sails and market/queue canopies](https://beattheheat.asia/solutions/#passive_public_shade_structures) (shades markets and queues, so customers keep coming); [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance) (pays out when heat crosses a set level, so repayments are not missed); [A fallback funding layer when an index misses real harm](https://beattheheat.asia/solutions/#nonphysical_basis_risk_fallback) (covers the harm an index misses, so a missed payout does not become default). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-squeeze).
 
 - Across 2.7 million firms in 23 advanced economies, heat cut the productivity of small firms while medium and large firms showed no loss, and the largest grew revenue about 0.6 points faster than small firms after hot years. Losses lasted up to two years. Restaurants and hotels were hit hard, partly through lower demand. [OECD Economics Department, Working Paper No. 1828, 2024](https://doi.org/10.1787/19d94638-en)
@@ -569,6 +573,8 @@ The cycle: Failing harvests → Farmers fall into debt → back to the start. Ev
 **Where it breaks:** [Crop insurance and fair credit](https://beattheheat.asia/actions/#farmcredit)
 
 **Money arranged before heat:** 2 kinds of insurance, pooled funds, credit and forecast-based finance name this cycle. [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) asks of each whether it paid, and when.
+
+**Read the lens:** [From seed to plate: heat across the food system](https://beattheheat.asia/understand/food-and-agriculture/)
 
 **Solutions to try:** [Shade-net structures for crop microclimate protection](https://beattheheat.asia/solutions/#passive_crop_shade_nets) (protects crops from heat damage); [Organic residue mulch for cooler crop root zones](https://beattheheat.asia/solutions/#passive_organic_soil_mulch) (keeps crop roots cooler and moist); [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance) (pays out after a heat-hit season, so farmers need not borrow for seed); [Pre-agreed heat anticipatory action and forecast finance](https://beattheheat.asia/solutions/#nonphysical_forecast_based_finance) (releases money before the damage, while it can still protect the harvest). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-farmdebt).
 

@@ -1034,6 +1034,8 @@ Where it plays out: Dense, high-rise city cores such as Hong Kong, Bangkok and M
 
 Where it breaks: Cool by design, Green, cool cities
 
+Read the lens: The cooling trap: markets, refrigerants and passive cooling (https://beattheheat.asia/understand/cooling-trap/)
+
 Solutions to try (a suggested match, not a measured effect): Solar-reflective roof coatings (https://beattheheat.asia/solutions/#passive_cool_roof_coating); Street trees and retained mature canopy (https://beattheheat.asia/solutions/#passive_street_trees); Efficient BLDC ceiling fans (https://beattheheat.asia/solutions/#active_bldc_ceiling_fan); Coordinated fans and higher-setpoint air conditioning (https://beattheheat.asia/solutions/#active_fan_assisted_ac_control)
 
 - In a Phoenix heatwave, waste heat from air conditioners raised night-time air temperatures by more than 1 °C in parts of the city. (Salamanca et al., Journal of Geophysical Research, 2014 (summary by Arizona State University), https://news.asu.edu/content/excess-heat-air-conditioners-causes-higher-nighttime-temperatures) Type: Peer-reviewed modelling study. Where: Phoenix, United States. Scale: One city, simulated heatwave. Limit: A desert city outside Asia; the size of the effect in humid Asian cities is not measured here. Our reading: We use it for the mechanism, not the number: waste heat from cooling warms the street outside.
@@ -1302,6 +1304,8 @@ Where it plays out: Market towns and city high streets in heat-exposed districts
 
 Where it breaks: Heat-smart lending
 
+Read the lens: From a hot field to a city's prices (https://beattheheat.asia/understand/food-and-agriculture/#prices)
+
 Solutions to try (a suggested match, not a measured effect): Heat-relevant housing and cooling credit with technical appraisal (https://beattheheat.asia/solutions/#nonphysical_heat_smart_lending); Public shade structures, sails and market/queue canopies (https://beattheheat.asia/solutions/#passive_public_shade_structures); Parametric heat insurance for income shocks (https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance); A fallback funding layer when an index misses real harm (https://beattheheat.asia/solutions/#nonphysical_basis_risk_fallback)
 
 - Across 2.7 million firms in 23 advanced economies, heat cut the productivity of small firms while medium and large firms showed no loss, and the largest grew revenue about 0.6 points faster than small firms after hot years. Losses lasted up to two years. Restaurants and hotels were hit hard, partly through lower demand. (OECD Economics Department, Working Paper No. 1828, 2024, https://doi.org/10.1787/19d94638-en) Type: Working paper. Where: 23 advanced economies. Scale: 2.7 million firms. Limit: Rich economies; small informal firms in Asia are not covered.
@@ -1327,6 +1331,8 @@ What this cycle costs (Philippines): −10%. rice yield for each 1 °C rise in g
 Where it plays out: Rain-fed farming districts of India, Pakistan and Bangladesh, where a failed season often means borrowing from moneylenders.
 
 Where it breaks: Crop insurance and fair credit
+
+Read the lens: From seed to plate: heat across the food system (https://beattheheat.asia/understand/food-and-agriculture/)
 
 Solutions to try (a suggested match, not a measured effect): Shade-net structures for crop microclimate protection (https://beattheheat.asia/solutions/#passive_crop_shade_nets); Organic residue mulch for cooler crop root zones (https://beattheheat.asia/solutions/#passive_organic_soil_mulch); Parametric heat insurance for income shocks (https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance); Pre-agreed heat anticipatory action and forecast finance (https://beattheheat.asia/solutions/#nonphysical_forecast_based_finance)
 
@@ -8581,7 +8587,7 @@ Public schemes that could cushion a household through a hot season, in 6 countri
 
 https://beattheheat.asia/growing/
 
-See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 135 changes are recorded since 23 October 2026, 7 of them corrections or revised interpretations and 19 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
+See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 136 changes are recorded since 23 October 2026, 8 of them corrections or revised interpretations and 19 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
 
 ### How the work behind the commons grew
 
@@ -8600,6 +8606,8 @@ Dated by the publication date of the work Common Shade draws on (1128 of 1961 wo
 - Interpretation revised: How defence and intelligence documents read extreme heat, and what they do not yet see. Added 6 December 2026 · Defence and intelligence documents read and checked 6 December 2026. Why it matters (our reading): City officials, funders and researchers can see how security institutions describe heat in their own checked words, from troops and aircraft to power grids and cascading failure, beside a labelled reading of what those documents leave out about the people who live with heat every day. Places: South and Southeast Asia. Review: Each document on the owner's list was staged and checked; a line shows only when every term it rests on was found, and draft figures that did not match their sources were left out. Next: Read the page https://beattheheat.asia/heat-and-security/. What it took to add this: The question: How do defence and intelligence agencies see extreme heat, and what do their models miss about ordinary people? 25 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 22 confirmed, and 3 could not be (1 blocked automated reading, 1 did not respond, 1 did not show the expected text). Still open: Two documents could not be confirmed automatically, and no line rests on them.
 
 - Interpretation revised: Three lenses on money: how treasuries, supervisors and investors read extreme heat. Added 6 December 2026 · Public finance, banking and investment documents read and checked 6 December 2026. Why it matters (our reading): Finance officials, supervisors, lenders and funders can see how public budgets, banking rules and private capital describe heat in their own checked words, beside a labelled reading of what those models do not yet see about informal workers, small towns and households. Places: South and Southeast Asia. Review: Each document on the owner's two lists was staged and checked; a line or table row shows only when every term it rests on was found, and draft figures that did not match their sources were left out. Next: Read the lenses https://beattheheat.asia/understand/#lenses. What it took to add this: The question: How do finance ministries, central banks and regulators, and private investors see extreme heat, and what do their models miss about ordinary people? 65 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 46 confirmed, and 19 could not be (7 blocked automated reading, 4 did not respond, 8 did not show the expected text). Still open: Some documents could not be confirmed automatically, and no line rests on them.
+
+- Interpretation revised: Two system lenses: the cooling trap, and heat from seed to plate. Added 6 December 2026 · Cooling-market and food-system documents read and checked 6 December 2026. Why it matters (our reading): City officials, health workers, unions, farm and food organisations and funders can see how air-conditioner markets, standards and refrigerants, and crops, livestock, cold chains and food prices, meet extreme heat in the documents' own checked words, beside a labelled reading of who is left on the hot side. Places: South and Southeast Asia. Review: Each document on the owner's two lists was staged and checked; a line or table row shows only when every term it rests on was found, and draft figures with no matching source were left out. Next: Read the cooling trap https://beattheheat.asia/understand/cooling-trap/. What it took to add this: The question: How do cooling markets and the food system carry extreme heat across South and Southeast Asia, and who carries the cost? 56 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 48 confirmed, and 8 could not be (4 blocked automated reading, 2 did not respond, 2 did not show the expected text). Still open: Some documents could not be confirmed automatically, and no line rests on them.
 
 - Connection documented: The heat network: research bodies added, and places corrected. Added 5 December 2026 · Organisations added and places corrected 5 December 2026. Why it matters (our reading): Research bodies that study heat in the region now appear in the heat network, among them attribution, climate-health and urban heat research groups, a regional disaster centre and a funder. Four listings now show where their work is, read from their own pages rather than from a web address. Places: South and Southeast Asia. Review: Each page opened on the source check and held every word it rests on; pages that did not open or did not hold them were left out and are listed in held.json. Next: Browse the network https://beattheheat.asia/heat-network/. What it took to add this: The question: Which research bodies working on heat in South and Southeast Asia are missing from the heat network, and are any places wrong? 15 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 11 confirmed, and 3 could not be (1 blocked automated reading, 2 did not respond). Still open: Several research bodies whose pages turned away the checker, and listings that appear twice under different names.
 
@@ -8841,7 +8849,7 @@ Dated by the publication date of the work Common Shade draws on (1128 of 1961 wo
 
 - Interpretation revised: Describing what we could see, never what someone did not do. Added 31 October 2026 · Wording revised across the site 31 October 2026. Why it matters (our reading): A gap in a record is not proof that nothing happened. The site now says what it could find and where it looked, so an absence reads as a question rather than a judgement. Places: South and Southeast Asia. Topics: The invisible-deaths loop. Review: Editorial revision, enforced by the voice check. Next: See how facts are checked https://beattheheat.asia/approach/. Connections: Approach (our reading): The approach page explains how the site words what it cannot confirm.
 
-- Question opened: A learning agenda: the questions the evidence has not yet answered (47 questions). Added 31 October 2026 · Questions drawn from the limits studies state: dates vary; each source shows its own. Why it matters (our reading): Naming what nobody knows yet is as useful as summarising what is known. Each question sits beside the cycle it belongs to, with a study that could answer it. Places: South and Southeast Asia. People: Workers in heat-exposed jobs, Older people, Pregnant women, babies and young children. Topics: The overwhelmed-clinic loop, The invisible-deaths loop. Review: Each question restates limits its cited studies give themselves; designs are our suggestions. Next: See the open questions https://beattheheat.asia/evidence-map/. Connections: The overwhelmed-clinic loop (from the site's records): One question asks how much of the load on clinics in a heatwave is heat illness.
+- Question opened: A learning agenda: the questions the evidence has not yet answered (51 questions). Added 31 October 2026 · Questions drawn from the limits studies state: dates vary; each source shows its own. Why it matters (our reading): Naming what nobody knows yet is as useful as summarising what is known. Each question sits beside the cycle it belongs to, with a study that could answer it. Places: South and Southeast Asia. People: Workers in heat-exposed jobs, Older people, Pregnant women, babies and young children. Topics: The overwhelmed-clinic loop, The invisible-deaths loop. Review: Each question restates limits its cited studies give themselves; designs are our suggestions. Next: See the open questions https://beattheheat.asia/evidence-map/. Connections: The overwhelmed-clinic loop (from the site's records): One question asks how much of the load on clinics in a heatwave is heat illness.
 
 - Evidence added: Paying when heat strikes: insurance, pools, credit and forecast funds. Added 31 October 2026 · Instruments and payouts documented: dates vary; each source shows its own. Why it matters (our reading): Whether a payout arrived, and when, matters more than whether a product exists. This section follows what is documented about each instrument paying out. Places: South and Southeast Asia. People: Workers in heat-exposed jobs, Smallholder and rainfed farming households, Women whose livelihoods are held back by unequal access. Topics: Income protection in heatwaves, Shared risk pools, Anticipatory action. Review: Every link checked and archived. Next: Read the evidence on payouts https://beattheheat.asia/paying-when-heat-strikes/. Connections: Anticipatory action (from the site's records): Forecast-based funds are one of the instruments followed. What it took to add this: The question: Which financial instruments pay out when heat strikes in Asia, and is there a record that they did? 256 links were gathered. Each link was opened: 216 answered, 28 blocked automated reading, and 12 could not be reached. Still open: For many instruments, no public record yet shows a payout reaching people.
 
@@ -8877,9 +8885,9 @@ Which way heat policy, finance, research and practice are moving in South and So
 
 A count shows what this site has checked, not what has happened. Each deliverable is counted once, at the furthest step it has any evidence for; evidence at one step does not show the steps before it. Missing evidence means not verified, never failed. The ladder records how far a promise has got, never how well an institution performs, and it says nothing about places or institutions not shown.
 
-Of 33 deliverables in 22 commitments tracked here, among 35 records in all (22 commitments, 2 gatherings, 10 findings, 1 guidance). This is a selection of developments the site has checked, not a census of the region.
+Of 35 deliverables in 23 commitments tracked here, among 41 records in all (23 commitments, 2 gatherings, 14 findings, 2 guidances). This is a selection of developments the site has checked, not a census of the region.
 
-Overview, by the furthest step each deliverable has evidence for: Announced 9 (1 on secondary reports only); Adopted 13 (3 on secondary reports only); Funded 8 (4 on secondary reports only); Delivered 3 (1 on secondary reports only); Evaluated 0.
+Overview, by the furthest step each deliverable has evidence for: Announced 10 (1 on secondary reports only); Adopted 14 (3 on secondary reports only); Funded 8 (4 on secondary reports only); Delivered 3 (1 on secondary reports only); Evaluated 0.
 
 Evidence states: Checked against an original source; Reported by secondary sources; original not checked; Not verified: no source passed a content check.
 
@@ -9055,6 +9063,11 @@ Closing synthesis: COP31 closed on 22 November without the presidency's cover de
 
 This year's signals already on Common Shade, each with the source the site checked.
 
+- A heat-tolerant hybrid rice line in IRRI's trials [sig-irri-heat-tolerant-hybrid-rice-2026] (Finding; India and the Philippines (trials); latest development December 2026). IRRI's heat-tolerant hybrid IR173374H recorded a 60% increase in grain yield per plant compared with Nagina 22, a known heat-tolerant variety, in its trials.
+  What to watch: A finding from trials, not a release: watch for testing in farmers' fields and for seed reaching smallholders.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: International Rice Research Institute, IRRI Develops Promising Heat-Tolerant Rice Hybrids as El Niño Raises Production Risks (original) https://www.irri.org/news-and-events/news/irri-develops-promising-heat-tolerant-rice-hybrids-el-nino-raises-production
+
 - The Philippines issues guidelines on heat stress at work and on compensation for heat illness [sig-philippines-heat-stress-advisories-2026] (Commitment; Philippines; latest development 27 October 2026). In October 2026 the Department of Labor and Employment issued a labour advisory setting out steps for employers as the heat index rises during El Niño and other periods of extreme heat, and a second advisory on when heat-related illness at work may be compensated.
   Deliverable [d-guidelines]: Labour advisory on preventing and managing heat stress at work (Rule or guideline). Steps: Announced: Not verified in the sources checked; Adopted: Adopted, 27 October 2026: reported; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
     27 October 2026 Adopted: Workplace heat stress guidelines issued. Evidence: Daily Tribune, 2026: DOLE issues workplace heat stress guidelines (secondary; reported): Reports the Department of Labor and Employment issuing a labour advisory on heat stress. | NewsWatch Plus, 2026: DOLE releases advisory on safety protocols during El Niño (secondary; reported): Reports Labor Advisory No. 20, released on 27 October: employers document hazard and risk assessments, follow heat index forecasts, and take steps that rise with four heat index levels, with flexible work arrangements at the danger level and a re-evaluation of tasks at extreme danger.
@@ -9129,15 +9142,48 @@ This year's signals already on Common Shade, each with the source the site check
   Review: record last reviewed 28 November 2026; next review due 28 February 2027.
   Sources: WRI India, 2026: Eleven organisations launch Bengaluru Heat Collective (secondary) https://wri-india.org/media/eleven-organisations-launch-bengaluru-heat-collective-city-records-its-highest-july; The Chenab Times, 2026: Bengaluru Heat Collective launched to combat rising temperatures (secondary) https://thechenabtimes.com/2026/07/15/bengaluru-launches-heat-collective-to-combat-rising-urban-temperatures/; WRI India partner update on Rainmatter Grove, 2026: Launch of the Bengaluru Heat Collective (secondary) https://grove.rainmatter.org/raw/4976/12
 
+- Green public procurement for room air conditioners in ASEAN [sig-ace-asean-ac-green-procurement-2026] (Guidance; ASEAN; latest development July 2026). The ASEAN regional roadmap set a target equivalent to 6.09 Wh/Wh CSPF by 2025, and models meeting it are already available, with more than 400 qualifying models in several segments, the ASEAN Centre for Energy finds.
+  What to watch: Guidance, not a rule: watch whether governments write the level into their own purchasing.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: ASEAN Centre for Energy, Transforming ASEAN's Room Air-Conditioner Market Through Green Public Procurement (Policy Brief No. 9) (original) https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Transforming%20ASEAN%E2%80%99s%20Room%20Air-Conditioner%20Market%20through%20Green%20Public%20Procurement_NWJsYdaMRRkCOfkeT7F6n00Nt07Gagztc4TQO4UK.pdf
+
+- Heat, lost wages and kidney symptoms among informal workers in India [sig-iied-heat-wages-kidney-2026] (Finding; India; latest development July 2026). IIED surveyed 538 informal worker households in three Indian cities; nearly a fifth (18.7%) reported symptoms of acute kidney injury. Extrapolated nationally, heat's cost in lost wages is estimated at US$78 billion, equivalent to 1.99% of India's GDP in 2024, IIED finds.
+  What to watch: A finding, not a commitment: watch whether heat rules and income support reach informal workers.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: International Institute for Environment and Development, Too Hot to Work, Too Poor to Rest: Extreme Heat Costing Indian Workers Billions in Lost Wages (original) https://www.iied.org/extreme-heat-costing-indian-workers-billions-lost-wages
+
 - Nearly all outdoor workers surveyed in Viet Nam's two largest cities report heat-related health problems [sig-viet-nam-outdoor-workers-2026] (Finding; Hanoi and Ho Chi Minh City, Viet Nam; latest development June 2026). A 2026 study with UNDP surveyed 734 outdoor workers in Hanoi and Ho Chi Minh City; 94% reported at least one heat-related health problem while working during heatwaves.
   What to watch: A finding, not a commitment: watch whether Viet Nam's labour and social protection rules add heat, as the study suggests.
   Review: record last reviewed 16 November 2026; next review due 16 May 2027.
   Sources: Ministry of Agriculture and Environment, Viet Nam, 2026: 94% of outdoor workers report heat-related health problems: UNDP report (secondary) https://en.mae.gov.vn/94-of-outdoor-workers-report-heatrelated-health-problems-undp-report-9432.htm
 
+- Heat and food prices in India: effects that last for months [sig-cetex-india-food-inflation-2026] (Finding; India; latest development June 2026). Climate-related food price increases in India remain statistically significant for up to nine months, and temperature shocks produce a delayed but persistent rise in core inflation concentrated in urban markets, CETEx at LSE finds.
+  What to watch: A finding, not a commitment: watch how monetary and food policy read heat shocks.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: CETEx, London School of Economics, Rain, Shine and Rising Prices: Climate-Related Drivers of Food Inflation in India (original) https://cetex.org/wp-content/uploads/2026/06/Climate-related-drivers-food-inflation-India.pdf
+
 - April's pre-monsoon heatwave was made three times more likely [sig-south-asia-pre-monsoon-2026] (Finding; India and South Asia; latest development May 2026). Fifteen days of heat in late April 2026 pushed India's electricity demand to a record and brought farm drought to more than a million square kilometres. Scientists found climate change made it three times more likely, and that April heat like this now returns about every five years.
   What to watch: A finding, not a commitment: watch whether plans are sized to heat that now returns about every five years.
   Review: record last reviewed 16 November 2026; next review due 16 May 2027.
   Sources: World Weather Attribution, 2026 (original) https://www.worldweatherattribution.org/climate-change-exposes-hundreds-of-millions-to-longer-and-deadlier-pre-monsoon-heat-in-south-asia/; Mongabay, 2026 (secondary) https://news.mongabay.com/short-article/2026/05/climate-change-triples-chance-of-deadly-2026-south-asia-pre-monsoon-heatwave-report/
+
+- Extreme heat and agriculture: the FAO-WMO joint report [sig-fao-wmo-extreme-heat-agriculture-2026] (Finding; Global; latest development May 2026). The loss in global agricultural productivity attributable to heat stress since 1961 is estimated at 21 percent, equivalent to the elimination of seven years of productivity gains, FAO and WMO report. Crop losses from combined heatwaves and low rainfall were observed to be nearly triple, at 24.89 percent.
+  What to watch: A finding, not a commitment: watch whether heat plans name farming districts and farm workers.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: FAO and World Meteorological Organization, Extreme Heat and Agriculture — FAO-WMO Joint Report (original) https://www.un.org/climatesecuritymechanism/sites/default/files/2026-05/FAO-WMO-Extreme-Heat-Report-2026_en.pdf
+
+- Haryana's first cold-chain development policy [sig-haryana-cold-chain-policy-2026] (Commitment; Haryana and Bihar, India; latest development April 2026). Haryana adopted its first cold-chain development policy, and a proposed USD 320 million risk-sharing facility with SIDBI would support cold chains and packhouses, UNEP's Cool Coalition reports. A net zero packhouse planned with the Mithila dairy union in Bihar is designed to handle 40 MT a day in two 8-hour shifts.
+  Heat link (Common Shade's reading): Cold chains keep food and incomes through hot seasons; the policy's own heat wording was not checked.
+  Deliverable [d-policy]: A cold-chain development policy for Haryana (Plan). Steps: Announced: Not verified in the sources checked; Adopted: Adopted, April 2026: original checked; Funded: Not verified in the sources checked; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
+    April 2026 Adopted: Adopted, as UNEP's project brief reports. Evidence: UNEP Cool Coalition, Scaling Up Investment in Clean and Efficient Cold-Chain in India (Project Brief) (original; original checked): UNEP's brief reports that Haryana adopted its first cold-chain development policy.
+    Not known yet: When its schemes open, and to whom: not found in the sources checked.
+    What would change this record: Its schemes open to applicants.
+  Deliverable [d-facility]: A risk-sharing financing facility with SIDBI for cold chains (Funding). Steps: Announced: Announced, April 2026: original checked; Funded: Not verified in the sources checked; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
+    April 2026 Announced: Proposed, at USD 320 million. Evidence: UNEP Cool Coalition, Scaling Up Investment in Clean and Efficient Cold-Chain in India (Project Brief) (original; original checked): UNEP's brief describes the facility as proposed.
+    Not known yet: Money committed or disbursed: not found in the sources checked.
+    What would change this record: Funding committed.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: UNEP Cool Coalition, Scaling Up Investment in Clean and Efficient Cold-Chain in India (Project Brief) (original) https://coolcoalition.org/download/file/394b93ab-35d8-4603-a4c8-d7cc461aa870%3Ffilename%3DUNEP-Project%20Brief-29042026%20%282%29.pdf
 
 - Bangladesh adopts its Health National Adaptation Plan [sig-bangladesh-hnap-2026] (Commitment; Bangladesh; latest development 31 March 2026). Bangladesh adopted its Health National Adaptation Plan 2026. It estimates about US$1.4 billion is needed over five years, and plans to draw on public budgets through a climate fiscal framework and on international climate funds such as the Adaptation Fund and the GCF.
   Deliverable [d-plan]: Bangladesh's Health National Adaptation Plan 2026 (Plan). Steps: Announced: Not verified in the sources checked; Adopted: Adopted, 31 March 2026: original checked; Funded: Not verified in the sources checked; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
@@ -10260,14 +10306,15 @@ Limits:
 - Figures stay in their source's frame: a temperature recorded at one mission, an estimate cited from another body, a drop in one province's output. None is added to another or read as a trend for the region.
 - Agencies are not compared or ranked, and no document is a measure of a country's preparedness.
 
-## Institutional lenses: how power sees extreme heat
+## Institutional and system lenses: how power sees extreme heat
 https://beattheheat.asia/understand/#lenses
-Defence ministries, treasuries, central banks and investors each read heat through their own models. These pages read their documents in their own checked words, then ask what each lens does not yet see about the people who live with heat.
-- Intelligence and defence: What defence and intelligence documents see about heat, and what they miss. https://beattheheat.asia/heat-and-security/
+Defence ministries, treasuries, central banks and investors each read heat through their own models, and cooling markets and food systems carry heat in their own ways. These pages read the documents in their own checked words, then ask what each lens does not yet see about the people who live with heat.
+- The cooling trap: How air conditioners, refrigerants, power grids and passive cooling work together, and who the market leaves out. https://beattheheat.asia/understand/cooling-trap/
+- Food, seeds and cold chains: How heat moves from seed to farm to market to a household's budget, and where that chain has been broken. https://beattheheat.asia/understand/food-and-agriculture/
+- Heat and security: What defence and intelligence documents see about heat, and what they miss. https://beattheheat.asia/heat-and-security/
 - Public finance and procurement: What budgets, finance commissions and audits show about heat, and who they do not yet reach. https://beattheheat.asia/fund/public-finance/
 - Banks, microfinance and regulators: How financial supervision and lenders see heat, and where the last mile is outside the frame. https://beattheheat.asia/fund/banks-regulators/
 - Private capital and markets: What investors price, where capital is moving, and what markets cannot yet see. https://beattheheat.asia/fund/private-capital/
-- Agriculture, seeds and cold chains: A fifth lens, in preparation.
 
 ## Public finance and extreme heat: what budgets show, and what they do not yet see
 https://beattheheat.asia/fund/public-finance/
@@ -10297,6 +10344,7 @@ Buying cooling at public scale:
 - Andhra Pradesh tendered district cooling for its government complex in 2018 as a 32-year public-private concession for 20,000 RT; Tabreed was selected and the concession was signed in 2019.
 - Tabreed committed to design the system for a 50% reduction in electricity demand for cooling.
 - The same document records a 32-year concession, secured in 2023, for 125,000 RT of district cooling at Hyderabad.
+- EESL's E-NIRMAN offers a package of energy-efficient appliances for new PMAY homes, under an agreement for 5 lakh houses in Andhra Pradesh; its super-efficient air conditioner programme records 3,146 air conditioners sold. Bundling efficiency into public housing reaches households that buying one appliance at a time does not.
 Who public budgets reach, and who they do not yet reach:
 - The World Bank's A Livable Future reports that informal workers' earnings fall about 40 percent during a heatwave.
 - It finds that almost 250 million people across South Asia live in informal housing that provides essentially no protection from heat.
@@ -10338,6 +10386,10 @@ Banks' own disclosures:
 Microfinance: heat in the repayment story:
 - The Microfinance Industry Network's 2025 review describes 2024-25 as a year of challenge, citing a combination of heatwave and other pressures, and notes the long and extreme heatwave of the year's first quarter.
 - CRISIL Ratings attributes a fall in average monthly collection efficiency to about 96% in the first quarter to a blend of factors that includes elections and an intense heat wave.
+Heat, food prices and monetary policy:
+- A one-unit increase in temperature deviation adds 2.60 to the momentum of India's vegetable prices, against 0.07 for rainfall, an RBI Bulletin study estimates.
+- Climate-related food price increases in India remain statistically significant for up to nine months, and temperature shocks produce a delayed but persistent rise in core inflation concentrated in urban markets, CETEx at LSE finds.
+- The same study suggests the RBI could explicitly incorporate climate resilience into its Priority Sector Lending framework, to direct concessional credit towards adaptation.
 Instruments already working:
 - SEWA's heat and excessive rainfall cover, assessed by the ILO, covered 21,000 members from April 2025 to April 2026, with weekly heat phases, a premium of ₹633 (US$ 7.44) per member and payouts at a loss ratio of about 71 per cent.
 - Its heat and cyclone cover reached 225,000 informal women workers across 34 districts; the cyclone layer, added for 51,000 members, paid out at a loss ratio of about 2.27 per cent.
@@ -10380,6 +10432,9 @@ Where investors' models already see heat:
 Insurance and risk transfer:
 - In 2024, 92% of the 50,000 workers enrolled in a women's climate shock insurance initiative with SEWA received insurance payments after extreme heat, Swiss Re reports.
 - The workers in that initiative earn an average of three dollars a day.
+Shared cooling and cooling at the farm gate:
+- District cooling at GIFT City, Gandhinagar, has a planned capacity of 180,000 TR, which India's district cooling roadmap cites as a proof of concept; planned capacity is not capacity in use.
+- For off-grid farm and rural cooling, the World Bank's energy programme notes that some technologies are still emerging and unproven in many markets, and points to working capital finance for suppliers among the ways to reach small farmers.
 What these documents do not yet see (Common Shade's reading, not the documents'):
 - Capital moves where heat threatens a contract: a building's power bill, a cold store's spoiled stock, a factory's lost output. Losses that fall in homes and informal work, a worker's lost day or a clinic visit, produce no cash flow to finance against. See: Where heat's costs land https://beattheheat.asia/heat-economy/where-costs-land/; Businesses offering protection from heat https://beattheheat.asia/heat-economy/businesses/
 - Even where cooling pays for itself within a few years, smaller suppliers may lack long-term local-currency loans, and the buyers who would gain from cooler factories are rarely the ones asked to pay. See: Market heat https://beattheheat.asia/market-heat/; Who keeps it running https://beattheheat.asia/heat-economy/who-keeps-it-running/
@@ -10394,6 +10449,112 @@ Limits:
 - This collection is not exhaustive, and it is weighted to documents in English. A line appears only where the document's own words were found.
 - Figures stay in their source's frame and currency: an allocation is not spending, a target is not an outcome, a fund's size is not money reaching people, and none is added to another or converted.
 - Places, institutions, funds and companies are not compared or ranked, and no document is a measure of a country's preparedness.
+
+## The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia
+https://beattheheat.asia/understand/cooling-trap/
+An air conditioner cools one room and pushes its heat into the street outside, while most households in the region have none. Read in their own checked words, efficiency standards, utility orders, market audits and field trials show how cooling markets, refrigerants, power grids and building materials work together, and why passive and low-energy cooling reach the many people an air conditioner does not.
+These pages read published documents for understanding. They are not agronomic, veterinary, engineering, medical or investment advice: a variety, a coating or a cooling system that worked in one place may not suit another, and local advice comes first.
+Three tiers of cooling:
+- Passive envelope, Cool roofs, insulation, shade, ventilation: Passive measures account for about 10 percent of the market for cooling solutions in developing economies, according to the World Bank and IFC.
+- Passive envelope, Roof trials in informal settlements: In a field study in Ahmedabad's informal settlements, a translucent Airlite ventilation roof made homes hotter than plain tin and asbestos roofs, while an insulated modular roof kept them cooler: what works depends on the roof it goes on.
+- Low-energy active, Efficient fans, coolers, higher thermostat settings: Delhi's electricity regulator approved a rebate scheme for 5-star air conditioners and BLDC fans, estimating savings of 815 kWh a year for each air conditioner and 141 kWh a year for each fan.
+- Low-energy active, Bulk procurement of efficient appliances: EESL reports 23.59 lakh energy-efficient fans distributed under its UJALA programme, beside 3,146 air conditioners sold under its super-efficient air conditioner programme.
+- High-energy active, Room air conditioners, chillers, district cooling: Room air conditioners have been estimated to account for 40-60% of peak electricity load during the hottest hours, India's district cooling roadmap notes.
+- High-energy active, Who owns an air conditioner: Only 8 percent of Indian households own air-conditioning units, the World Bank's 2022 report on India's cooling sector notes.
+- High-energy active, What is sold: In 2021, 6.2 million low-efficiency room air conditioners were sold across six Southeast Asian markets, 74% of total sales; in Indonesia, low-efficiency units were 97% of the market.
+Heat pushed into the street and the night:
+- Nighttime temperatures in some dense Bangkok neighbourhoods reach up to 6°C higher than in outlying green rural areas, the World Bank finds.
+- Even after solar hours, India's demand stayed high into the evening, with loads between 9 and 11 pm nearing 227 GW, and the grid remains heavily dependent on coal to meet the evening peak, IEEFA finds.
+- Without policy intervention, demand driven by air conditioners could reach 120 GW by 2030, and power shortages are expected as early as 2028, UC Berkeley's India Energy and Climate Center warns.
+- India's Cooling Action Plan projects nationwide cooling demand to grow around 8 times by 2037-38 from its 2017-18 baseline.
+- Worldwide, installed cooling capacity could more than triple to 68 TW by 2050; a passive-first pathway would cut projected emissions by 64 per cent and bring US$17 trillion in electricity savings, UNEP's Global Cooling Watch estimates.
+Standards, refrigerants and servicing:
+- By 2030, India's new air conditioner efficiency standards could reduce peak electricity load by 8–10 GW, CLASP estimates.
+- The ASEAN regional roadmap set a target equivalent to 6.09 Wh/Wh CSPF by 2025, and models meeting it are already available, with more than 400 qualifying models in several segments, the ASEAN Centre for Energy finds.
+- Electricity demand from room air conditioners in ASEAN is projected to grow from 193 TWh in 2025 to 304 TWh in 2040.
+- Viet Nam's cooling sector consumed energy representing 25.2% of the country's total generated and purchased power, its National Cooling Action Plan records.
+- Thailand subsidised 70% of equipment and installation costs to replace cooling equipment in 284 hospitals.
+- India's Eco-Niwas Samhita 2024 is the Energy Conservation and Sustainable Building Code for residential buildings, linked to the country's net zero pathways for buildings.
+- India's demand for skilled air conditioner technicians will rise from 0.37 million in 2022-23 to around 2 million by 2036-37, as the stock of room air conditioners grows to around 345 million, CEEW estimates.
+Where money in cooling goes:
+- Voltas, an Indian air conditioner maker, reported consolidated revenue from operations of ₹15,413 crores in 2024-25, according to its annual report.
+- District cooling at GIFT City, Gandhinagar, has a planned capacity of 180,000 TR, which India's district cooling roadmap cites as a proof of concept; planned capacity is not capacity in use.
+What these documents do not yet see (Common Shade's reading, not the documents'):
+- An air conditioner protects one room and moves its heat outside. Where most households have none, the people who carry the extra street heat and the hotter nights are the ones least able to escape them. See: The cooling trap, as a vicious cycle https://beattheheat.asia/loops/#cooling; Who heat hits hardest https://beattheheat.asia/who-is-at-risk/
+- Rated efficiency is decided at the shop counter and kept or lost in servicing. Buyers paying cash upfront, and technicians paid by the call, decide how much of a standard reaches the grid. See: Cooling India, read for action https://beattheheat.asia/cooling-investment-india/; Businesses offering protection from heat https://beattheheat.asia/heat-economy/businesses/
+- Passive cooling depends on the roof it goes on: a coating that helps on concrete may do little on thin tin, and a skylight can make a room hotter. Field trials where people live matter more than laboratory figures. See: Solutions library https://beattheheat.asia/solutions/; When home is also the workplace https://beattheheat.asia/home-is-also-the-workplace/
+- The evening peak ties cooling to the power system and to sleep: a hot night is when solar has stopped, when bills climb and when bodies need to recover. See: How heat harms health https://beattheheat.asia/heat-health-risks/; Private capital and markets https://beattheheat.asia/fund/private-capital/
+Proposals, not findings (options the documents point to, not tested here):
+- Repayment for efficient fans and air conditioners through the electricity bill, so tenants and households without savings are not shut out by the upfront price.
+- Efficiency standards announced years ahead, with tests at the higher outdoor temperatures the region now reaches, and efficiency filters in public procurement.
+- Cool roof rules for public housing, schools and clinics, with checks of how a roof's reflectance holds after monsoons and recoating planned and funded, for example through women's collectives.
+Open questions (on the learning agenda):
+- How well do cool roofs keep their reflectance after two or more monsoons in South and Southeast Asia?
+- What do sellers earn on lower-efficiency air conditioners compared with higher-efficiency ones, and how does that shape what buyers are offered?
+- How much refrigerant escapes from air conditioners during informal servicing?
+Limits:
+- This is a reading of published documents, not a survey of what farmers, firms or governments do. Much of what happens is not published.
+- This collection is not exhaustive, and it is weighted to documents in English and to India. A line appears only where the document's own words were found.
+- Figures stay in their source's frame: a trial is not a programme, a projection is not a measurement, a planned capacity is not capacity in use, and none is added to another or converted.
+- Countries, companies, varieties and technologies are not compared or ranked, and no document is a measure of a country's preparedness.
+
+## From seed to plate: extreme heat across South and Southeast Asia's food system
+https://beattheheat.asia/understand/food-and-agriculture/
+Heat reaches a city's plate long before the city's own heatwave: in a wheat field in March, a dairy shed at night, a fish pond short of oxygen, a packhouse that was never built. Read in their own checked words, agricultural research, central bank studies, market records and field evaluations show how heat moves from seed to farm to market to a household's budget, and where that chain has been broken.
+These pages read published documents for understanding. They are not agronomic, veterinary, engineering, medical or investment advice: a variety, a coating or a cooling system that worked in one place may not suit another, and local advice comes first.
+The food system, from field to market:
+- Wheat, Heat at grain filling, in spring: Mid-March 2022 heat cut India's wheat yields by 10-15 percent, the US Department of Agriculture reported, and on 13 May 2022 the Indian government announced a ban on wheat exports.
+- Wheat, Late sowing: In India's North-Western Plains, late-sown wheat was likely most affected in 2022 even though many varieties carry heat tolerance, CIMMYT notes.
+- Wheat, Practices that held yields: In Bathinda and Faridkot, Punjab, resilient technologies such as timely sowing with a Happy Seeder could produce wheat yields up to 91-97% of the normal year under the 2022 heat, ICAR-CRIDA reports.
+- Rice, Heat at flowering: IRRI's heat-tolerant hybrid IR173374H recorded a 60% increase in grain yield per plant compared with Nagina 22, a known heat-tolerant variety, in its trials.
+- Rice, Planting dates in an El Niño year: FAO's satellite monitoring identified Cambodia as at high risk of severe drought in the 2026 El Niño, and its planting advisories reached over 4 000 farmers.
+- Pulses, Very hot days: ICRISAT developed ICPV 25444, a heat-tolerant pigeonpea that withstands temperatures of up to 45°C.
+- Dairy, Hot, humid days: In Murrah buffaloes, average milk production, milk fat, protein and solids-not-fat all decreased significantly between seasons as the temperature-humidity index rose, a veterinary study finds.
+- Dairy, Practices that held milk: In the 2022 heatwave, milk yields fell by up to 15%, and resilient technologies helped achieve milk production of 95% of a normal year, ICAR-CRIDA reports.
+- Poultry, Hot tin sheds: The 2022 heat caused a drop in egg production and higher broiler deaths in India, ICAR-CRIDA reports.
+- Aquaculture, Warm water, low oxygen: Advisories for fish farmers in Bangladesh include using aerators and adding groundwater to balance pH, dissolved oxygen and water temperature, a study of climate forecasts finds.
+- Aquaculture, Who depends on fish: More than 40 million people in the Lower Mekong Basin depend on or work in fisheries, the Mekong River Commission notes.
+- Cold chains, Food lost after harvest: India loses about Rs. 1.53 trillion (USD 18.5 billion) of food after harvest every year, a national survey cited by ICRIER estimates.
+- Cold chains, Packhouses near farms: India recorded 249 packhouses in 2015, the National Centre for Cold Chain Development notes, against far larger bulk storage built for a few crops.
+What heat takes from farms:
+- The loss in global agricultural productivity attributable to heat stress since 1961 is estimated at 21 percent, equivalent to the elimination of seven years of productivity gains, FAO and WMO report.
+- Crop losses from combined heatwaves and low rainfall were observed to be nearly triple, at 24.89 percent, FAO and WMO note.
+- Agricultural workers were found to be 35 times more likely to die from occupational heat exposure than other workers.
+- IIED surveyed 538 informal worker households in three Indian cities; nearly a fifth (18.7%) reported symptoms of acute kidney injury.
+- Extrapolated nationally, heat's cost in lost wages is estimated at US$78 billion, equivalent to 1.99% of India's GDP in 2024, IIED finds.
+Seeds, and why a good variety is not enough:
+- Farmers in Odisha choosing rice look for medium slender grains, good straw quality and fewer broken grains, and for taste, market demand and cooking time, a CGIAR study of varietal change finds.
+- ICRISAT's heat-tolerant, high-yielding chickpea ICCV 92944 has been released in India, Myanmar and Bangladesh, among others.
+Cold chains at the farm gate:
+- Off-grid solar refrigerators larger than 400 litres cost about US$1,240–3,800, and some off-grid cold-chain technologies are still emerging and unproven in many markets, the World Bank's energy programme notes.
+- Haryana adopted its first cold-chain development policy, and a proposed USD 320 million risk-sharing facility with SIDBI would support cold chains and packhouses, UNEP's Cool Coalition reports.
+- A net zero packhouse planned with the Mithila dairy union in Bihar is designed to handle 40 MT a day in two 8-hour shifts.
+- Solar cold rooms piloted with apple growers in Himachal Pradesh use thermal storage of at least 100 MJ, enough to precool a tonne of fruit from 30 to 10 °C, GIZ describes.
+From a hot field to a city's prices:
+- A one-unit increase in temperature deviation adds 2.60 to the momentum of India's vegetable prices, against 0.07 for rainfall, an RBI Bulletin study estimates.
+- Climate-related food price increases in India remain statistically significant for up to nine months, and temperature shocks produce a delayed but persistent rise in core inflation concentrated in urban markets, CETEx at LSE finds.
+- The same study suggests the RBI could explicitly incorporate climate resilience into its Priority Sector Lending framework.
+- Annual adaptation finance needs in Asia and the Pacific are estimated at between $102 billion and $431 billion, against about $34 billion of tracked adaptation finance committed in 2021–2022, ADB reports.
+Insurance and claims:
+- In a field study of weather-based crop insurance in Maharashtra, farmers ranked delay in getting the claim amount (46.66%) among their main constraints, and 73.33% said they lacked trust in the insurance companies.
+- Answering in Parliament in July 2026, the agriculture ministry listed Rs. 223.24 crore of PMFBY claims pending in Maharashtra, for crop damage caused by heavy rainfall, drought and hailstorms.
+What these documents do not yet see (Common Shade's reading, not the documents'):
+- A city's heat plan usually stops at its boundary, but its food does not. The heat that raises vegetable prices in a city may have struck a farming district weeks earlier, and a plan for a city's own heat may miss what its households pay for food. See: The farm-debt loop https://beattheheat.asia/loops/#farmdebt; Cities https://beattheheat.asia/cities/
+- A heat-tolerant seed is one part of a system: it needs water, a market that buys its grain, and a seed supply that reaches small farmers. Where those are missing, the variety stays in the trial plot. See: Living Knowledge: local practices https://beattheheat.asia/living-knowledge/; Solutions library https://beattheheat.asia/solutions/
+- Livestock, poultry and fish are often in the care of women and smallholders, and losses there rarely appear in crop insurance or disaster counts. See: Heat, health and the ability to act https://beattheheat.asia/heat-health-and-equity/; Heat insurance https://beattheheat.asia/paying-when-heat-strikes/insurance/
+- Cold storage built for a few bulk crops does not help a vegetable grower without a packhouse nearby. Who owns farm-gate cooling, and who keeps it running, decides who it serves. See: Who keeps it running https://beattheheat.asia/heat-economy/who-keeps-it-running/; Banks, microfinance and regulators https://beattheheat.asia/fund/banks-regulators/
+Proposals, not findings (options the documents point to, not tested here):
+- City heat plans that look out to the farming districts that feed the city: shaded markets, vendor cold storage and packhouses near farms, planned together.
+- Heat-tolerant seeds offered with what makes them work: early sowing, residue mulching, weather advisories and buyers for the grain.
+- Credit and guarantees aimed at farm-gate protection owned by producer groups: solar packhouses, refrigerated transport, shed cooling for dairy and poultry, and pond aeration.
+- Layered protection that pairs local weather data with parametric cover, cash and links to clinics, beside regional grain reserves that soften price shocks across borders.
+Open questions (on the learning agenda):
+- Are smallholders in Southeast Asia growing heat-tolerant rice, and what helps or holds back adoption?
+Limits:
+- This is a reading of published documents, not a survey of what farmers, firms or governments do. Much of what happens is not published.
+- This collection is not exhaustive, and it is weighted to documents in English and to India. A line appears only where the document's own words were found.
+- Figures stay in their source's frame: a trial is not a programme, a projection is not a measurement, a planned capacity is not capacity in use, and none is added to another or converted.
+- Countries, companies, varieties and technologies are not compared or ranked, and no document is a measure of a country's preparedness.
 
 ## Disability and extreme heat
 
@@ -11446,6 +11607,14 @@ What we have restates the limits the cited studies give themselves; what could a
 
 - Which measures in heat action plans were designed for heat, and do they reach the people most exposed more than measures folded in from other programmes? [open; open 2026-12-05] What we have: A 2026 analysis by NRDC India argues that most plans lean on heat-incidental measures, such as tree planting, water kiosks and shade built for other reasons, rather than measures designed around who bears the heat. No study comparing who each kind reaches was found. What could answer it: Sort each measure in a few cities' plans by whether it was designed for heat, then compare who it reached in one hot season. Scale: Illustrative: three cities, one hot season
 
+- How well do cool roofs keep their reflectance after two or more monsoons in South and Southeast Asia? [open; open 2026-12-06] What we have: Laboratory ratings and short field trials; studies of how coatings age come mostly from other climates. What could answer it: Measure the same roofs' reflectance and indoor temperatures over several monsoon seasons, on tin, asbestos and concrete. Scale: Two or three cities, three seasons
+
+- What do sellers earn on lower-efficiency air conditioners compared with higher-efficiency ones, and how does that shape what buyers are offered? [open; open 2026-12-06] What we have: Market sales data by efficiency; dealer margins and commissions are not published. What could answer it: Survey retail margins and what buyers are shown, by efficiency level, in a few markets. Scale: Two countries, one season
+
+- How much refrigerant escapes from air conditioners during informal servicing? [open; open 2026-12-06] What we have: Estimates from technician surveys and modelled leak rates, not field measurement. What could answer it: Measure refrigerant loss at servicing visits, with technicians, across formal and informal servicing. Scale: One country, a sample of servicing visits
+
+- Are smallholders in Southeast Asia growing heat-tolerant rice, and what helps or holds back adoption? [open; open 2026-12-06] What we have: Breeding trials and variety releases; few records of what smallholders actually plant, or why. What could answer it: Follow variety use and the reasons behind it among smallholders over several seasons, beside seed supply and buyers. Scale: Two or three countries, three seasons
+
 ## Heat Tool Finder
 
 https://beattheheat.asia/heat-tools/
@@ -11596,6 +11765,6 @@ Worth doing: Cite the original source of a figure as well as Common Shade. Pass 
 
 Please avoid: Presenting an illustrative number as measured. Illustrative figures are labelled illustrative. Reading an official plan, scheme or rule as proof that it worked. A rule on paper is not yet a result. Presenting a projection as a fact. Projections are labelled inferred. Ranking countries, cities or organisations from this site. It never does, and listing an organisation implies no partnership, affiliation or endorsement. Reading a signal's rung on the ladder as a score of how well an institution performs. The ladder records how far a signal has got. Inventing a statistic, study or link. If a figure is not here, say so, and look for it at its source.
 
-Partner API and MCP server (prepared, not yet live): A read-only partner API and remote MCP server over the same data as the site: no key, no account, nothing stored about what is asked. Tools: get_city_heat_profile, search_solutions, get_vicious_cycles, search_indian_haps, get_signals, get_underwriter_basis_risk, get_practical_actions, search_aidmi_corpus, search_finance_sources. Credit Common Shade (beattheheat.asia), CC BY 4.0, and link the record's url. Cite a figure's original source too. No key is needed. Please keep to a few requests a second and reuse answers for an hour: responses say they may be cached that long.
+Partner API and MCP server (prepared, not yet live): A read-only partner API and remote MCP server over the same data as the site: no key, no account, nothing stored about what is asked. Tools: get_city_heat_profile, search_solutions, get_vicious_cycles, search_indian_haps, get_signals, get_underwriter_basis_risk, get_practical_actions, search_aidmi_corpus, search_finance_sources, search_system_lens_sources. Credit Common Shade (beattheheat.asia), CC BY 4.0, and link the record's url. Cite a figure's original source too. No key is needed. Please keep to a few requests a second and reuse answers for an hour: responses say they may be cached that long.
 
 The record in full: https://beattheheat.asia/for-ai.json (structured) and https://beattheheat.asia/for-ai.txt (plain text).

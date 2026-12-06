@@ -1,7 +1,7 @@
 ---
 title: "Actions that break the vicious cycles of extreme heat | Common Shade"
 url: https://beattheheat.asia/actions/
-updated: 2026-12-05
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -52,7 +52,7 @@ Sources: [UNEP, reported by IISD: Kigali Amendment enters into force](https://sd
 
 [See it on the map](https://beattheheat.asia/#break-cleancool) · [Who works on this](https://beattheheat.asia/heat-network/?action=cleancool)
 
-Moving now [Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial](https://beattheheat.asia/signals/#sig-cop31-cooling-ministerial-2026) (Funded, original checked, 16 November 2026); [The Antalya Compact for Energy Efficient Buildings opens for endorsement](https://beattheheat.asia/signals/#sig-cop31-antalya-compact-2026) (Announced, original checked, 29 October 2026) · [All 3 on Signals](https://beattheheat.asia/signals/?lever=cleancool)
+Moving now [Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial](https://beattheheat.asia/signals/#sig-cop31-cooling-ministerial-2026) (Funded, original checked, 16 November 2026); [The Antalya Compact for Energy Efficient Buildings opens for endorsement](https://beattheheat.asia/signals/#sig-cop31-antalya-compact-2026) (Announced, original checked, 29 October 2026) · [All 5 on Signals](https://beattheheat.asia/signals/?lever=cleancool)
 
 ## Keep water in the soil
 
@@ -316,7 +316,7 @@ Illustrative drawing of the watch-out above: an outdoor cleaner sweeping in the 
 
 [See it on the map](https://beattheheat.asia/#break-heatrules) · [Who works on this](https://beattheheat.asia/heat-network/?action=heatrules)
 
-Moving now [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026) (Adopted, original checked, 1 December 2026); [The Philippines issues guidelines on heat stress at work and on compensation for heat illness](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) (Adopted, reported, 27 October 2026) · [All 4 on Signals](https://beattheheat.asia/signals/?lever=heatrules)
+Moving now [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026) (Adopted, original checked, 1 December 2026); [The Philippines issues guidelines on heat stress at work and on compensation for heat illness](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) (Adopted, reported, 27 October 2026) · [All 5 on Signals](https://beattheheat.asia/signals/?lever=heatrules)
 
 ## Income protection in heatwaves
 
@@ -366,7 +366,7 @@ Sources: [Anticipation Hub: shock-responsive social protection simulation for an
 
 [See it on the map](https://beattheheat.asia/#break-socialprotection) · [Who works on this](https://beattheheat.asia/heat-network/?action=socialprotection)
 
-Moving now [Only 35% of countries report health early warning systems for heat-related illness](https://beattheheat.asia/signals/#sig-ifrc-heat-warnings-2026) (Finding, October 2026); [Nearly all outdoor workers surveyed in Viet Nam's two largest cities report heat-related health problems](https://beattheheat.asia/signals/#sig-viet-nam-outdoor-workers-2026) (Finding, June 2026)
+Moving now [Only 35% of countries report health early warning systems for heat-related illness](https://beattheheat.asia/signals/#sig-ifrc-heat-warnings-2026) (Finding, October 2026); [Heat, lost wages and kidney symptoms among informal workers in India](https://beattheheat.asia/signals/#sig-iied-heat-wages-kidney-2026) (Finding, July 2026) · [All 4 on Signals](https://beattheheat.asia/signals/?lever=socialprotection)
 
 ## Free care for heat illness
 
@@ -564,7 +564,7 @@ Sources: [Red Cross Red Crescent Climate Centre, 2024](https://www.climatecentre
 
 [See it on the map](https://beattheheat.asia/#break-anticipatory) · [Who works on this](https://beattheheat.asia/heat-network/?action=anticipatory)
 
-Moving now [COP31 opens in Antalya](https://beattheheat.asia/signals/#sig-cop31-2026) (Gathering, 9 November 2026); [El Niño set to bring more heat into 2027](https://beattheheat.asia/signals/#sig-el-nino-2026-2027) (Finding, 9 November 2026) · [All 11 on Signals](https://beattheheat.asia/signals/?lever=anticipatory)
+Moving now [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) (Finding, December 2026); [COP31 opens in Antalya](https://beattheheat.asia/signals/#sig-cop31-2026) (Gathering, 9 November 2026) · [All 13 on Signals](https://beattheheat.asia/signals/?lever=anticipatory)
 
 ## Heat-smart lending
 

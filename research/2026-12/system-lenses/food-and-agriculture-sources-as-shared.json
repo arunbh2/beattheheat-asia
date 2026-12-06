@@ -1,0 +1,376 @@
+{
+  "_meta": {
+    "dataset": "Common Shade — Extreme Heat and Asia's Agrifood System: Seeds, Livestock, Cold Chains & Urban Food Inflation (2022-2040)",
+    "target_page": "/understand/food-and-agriculture/",
+    "verified_on": "2026-12-06",
+    "license": "CC BY 4.0 (bibliographic index and summaries; linked official documents remain with their issuing institutions)",
+    "source_tiers": {
+      "1": "Official national ministry, ICAR, IRRI, CIMMYT, ICRISAT, FAO/WMO, RBI, Bangladesh Bank, or NCCD dataset",
+      "2": "Multilateral or CGIAR synthesis (World Bank, ADB, IFPRI, UNEP Cool Coalition, ILO, IIED, CGIAR)",
+      "3": "Peer-reviewed agronomy/econometrics, independent field evaluation, or verified industry/startup evaluation"
+    },
+    "ocr_cleanups_applied": [
+      "Normalized garbled IIED informal-worker wage-loss string to USD 151 outdoor / USD 89 indoor",
+      "Stripped [span_174] from ICAR-NDRI Annual Report 2025 URL",
+      "Stripped [span_248] from ResearchGate Bangladesh Aquaculture Review URL",
+      "Stripped [span_345] and [span_347] from Lok Sabha Starred Question No. 25 (PMFBY) URL",
+      "Stripped [span_338] from CETEx/LSE Food Inflation India URL",
+      "Repaired PDF line-wrap breaks across all 32 URLs"
+    ],
+    "record_count": 32
+  },
+  "sources": [
+    {
+      "id": "agri-2022-icar-crida-heatwave",
+      "year": 2022,
+      "date": "2022-05",
+      "institution": "ICAR-CRIDA",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "Heat Wave 2022: Causes, Impacts and Way Forward for Indian Agriculture (Technical Bulletin No. 01/2022)",
+      "takeaway": "Official NARS assessment showing NICRA packages (heat-tolerant wheat + Happy Seeder mulching) retained 91-97% of normal wheat yields in Punjab and 95% of normal milk yields under 2022 heat.",
+      "url": "https://www.icar-crida.res.in/assets/img/Technicalblletins/Heat%20wave%202022%20-%20Causes%20Impacts%20and%20way%20forward%20for%20Indian%20Agriculture.pdf"
+    },
+    {
+      "id": "agri-2022-cimmyt-wheat-vs-heat",
+      "year": 2022,
+      "date": "2022-05",
+      "institution": "CIMMYT",
+      "country_or_bloc": "IN / PK",
+      "tier": 1,
+      "title": "Wheat Versus Heat",
+      "takeaway": "Documents 15-20% losses in late-sown NWPZ Indian wheat even in heat-tolerant varieties during March 2022 heat alongside SPARCO's ~10% wheat shortfall estimate in Pakistan.",
+      "url": "https://www.cimmyt.org/blogs/wheat-versus-heat/"
+    },
+    {
+      "id": "agri-2022-usda-fas-india-wheat",
+      "year": 2022,
+      "date": "2022-05",
+      "institution": "USDA Foreign Agricultural Service",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "India — Extreme Temperatures Scorch Indian Wheat Production (GAIN Report IN2022-0045)",
+      "takeaway": "Estimates 10-15% wheat yield decline (localized 20-30% drops) from mid-March terminal heat, linking shriveled grain and weak procurement directly to India's May 2022 export ban.",
+      "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=India%20-%20Extreme%20Temperatures%20Scorch%20Indian%20Wheat%20Production_New%20Delhi_India_IN2022-0045"
+    },
+    {
+      "id": "agri-2022-jvas-murrah-buffalo-thi",
+      "year": 2022,
+      "date": "2022-06",
+      "institution": "Journal of Veterinary and Animal Sciences (JVAS)",
+      "country_or_bloc": "IN",
+      "tier": 3,
+      "title": "Effect of Seasonal Variation in Temperature Humidity Index on Milk Production and Its Composition in Murrah Buffaloes",
+      "takeaway": "Empirical study confirming elevated seasonal THI significantly reduces not only daily milk volume (p<0.05) but also milk fat, protein, and solids-not-fat (SNF) percentages.",
+      "url": "https://jvas.in/article/effect-of-seasonal-variation-in-temperature-humidity-index-on-milk-production-and-its-composition-in-murrah-buffaloes/"
+    },
+    {
+      "id": "agri-2022-wb-india-cooling-investment",
+      "year": 2022,
+      "date": "2022-11",
+      "institution": "World Bank",
+      "country_or_bloc": "IN",
+      "tier": 2,
+      "title": "Climate Investment Opportunities in India's Cooling Sector",
+      "takeaway": "Projects $1.6T sustainable cooling investment opportunity in India through 2040 and estimates closing cold-chain gaps via concessional finance could cut Indian food losses by ~76%.",
+      "url": "https://documents1.worldbank.org/curated/en/099920011222212474/pdf/P15743300f4cc10380b9f6051f8e7ed1147.pdf"
+    },
+    {
+      "id": "agri-2024-kotz-food-inflation",
+      "year": 2024,
+      "date": "2024-03",
+      "institution": "PIK / European Central Bank (Communications Earth & Environment)",
+      "country_or_bloc": "Global / Asia",
+      "tier": 3,
+      "title": "Global Warming and Heat Extremes to Enhance Inflationary Pressures",
+      "takeaway": "Unretracted March 2024 peer-reviewed analysis of 27,000+ CPI observations finding heatwaves drive persistent 12-month food inflation (+0.92 to +3.23 p.p./yr exogenous pressure by 2035).",
+      "url": "https://www.researchgate.net/publication/379152784_Global_warming_and_heat_extremes_to_enhance_inflationary_pressures"
+    },
+    {
+      "id": "agri-2024-icrier-post-harvest-loss",
+      "year": 2024,
+      "date": "2024-03",
+      "institution": "ICRIER",
+      "country_or_bloc": "IN",
+      "tier": 3,
+      "title": "Reducing Post-Harvest Losses in Indian Agriculture — A Case Study of Selected Crops (Policy Brief 20)",
+      "takeaway": "Cites 2020-2022 NABCONS national survey pegging India's annual post-harvest food losses at ₹1.53 trillion ($18.5B).",
+      "url": "https://icrier.org/pdf/Policy_Brief_20.pdf"
+    },
+    {
+      "id": "agri-2024-wb-esmap-offgrid-cooling",
+      "year": 2024,
+      "date": "2024-05",
+      "institution": "World Bank ESMAP",
+      "country_or_bloc": "Global / South Asia",
+      "tier": 2,
+      "title": "Sustainable Cooling in Off-Grid Rural Areas",
+      "takeaway": "Benchmarks off-grid solar DC fridges ($1,240-$3,800) and walk-in cold rooms (3-10 kWp) while cautioning that long-term rural CaaS commercial viability remains unproven.",
+      "url": "https://documents1.worldbank.org/curated/en/099053124150533090/pdf/P174321194a3b10131a1ee1c550a837e664.pdf"
+    },
+    {
+      "id": "agri-2024-irri-bangladesh-rice",
+      "year": 2024,
+      "date": "2024-06",
+      "institution": "International Rice Research Institute (IRRI)",
+      "country_or_bloc": "BD",
+      "tier": 1,
+      "title": "Heat-Tolerant Rice Varieties Promise Increased Yields in Bangladesh",
+      "takeaway": "Details BMZ-funded IRRI-BRRI heat-tolerant rice cultivars projected to curb up to 1.2M tonnes of annual Bangladesh paddy losses while highlighting private-sector dissemination gaps.",
+      "url": "https://www.irri.org/news-and-events/news/heat-tolerant-rice-varieties-promises-increased-yields-bangladesh"
+    },
+    {
+      "id": "agri-2024-ifpri-rice-export-ban",
+      "year": 2024,
+      "date": "2024-07",
+      "institution": "International Food Policy Research Institute (IFPRI)",
+      "country_or_bloc": "IN / South & SE Asia",
+      "tier": 2,
+      "title": "After a Year, India's Rice Export Restrictions Continue to Fuel High Prices",
+      "takeaway": "Tracks regional contagion from India's July 2023 non-basmati rice export ban, including a 26% jump in Nepal coarse rice and sharp spikes in Sri Lanka and Southeast Asia.",
+      "url": "https://www.ifpri.org/blog/after-a-year-indias-rice-export-restrictions-continue-to-fuel-high-prices/"
+    },
+    {
+      "id": "agri-2024-mrc-mekong-fisheries",
+      "year": 2024,
+      "date": "2024-08",
+      "institution": "Mekong River Commission (MRC)",
+      "country_or_bloc": "Mekong / ASEAN",
+      "tier": 2,
+      "title": "Fisheries Research and Development in the Mekong Region",
+      "takeaway": "Values Lower Mekong fisheries and aquaculture at ~$17B/yr (4.4 MMT) supporting >40M people amid escalating delta heatwaves and salinity intrusion.",
+      "url": "https://www.mrcmekong.org/wp-content/uploads/2024/08/Fisheries-research-and-development-in-the-Mekong-region.pdf"
+    },
+    {
+      "id": "agri-2024-adb-climate-report",
+      "year": 2024,
+      "date": "2024-10",
+      "institution": "Asian Development Bank (ADB)",
+      "country_or_bloc": "Asia-Pacific",
+      "tier": 2,
+      "title": "Asia-Pacific Climate Report 2024: Catalyzing Finance and Policy Solutions",
+      "takeaway": "Quantifies annual Asia-Pacific adaptation finance needs at $102-431B vs. $34B mobilized (2021-22) and models severe agricultural and labour GDP contractions under high warming.",
+      "url": "https://www.adb.org/sites/default/files/publication/1008086/asia-pacific-climate-report-2024.pdf"
+    },
+    {
+      "id": "agri-2024-nabard-nafis",
+      "year": 2024,
+      "date": "2024-10",
+      "institution": "PIB / NABARD",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "Strengthening Rural Population: Insights from the NAFIS 2021-22 Survey",
+      "takeaway": "Documents rural monthly expenditure rising 69.4% vs. 57.6% income growth, average landholdings shrinking 31% to 0.74 ha, and rural indebtedness reaching 52%.",
+      "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=153270&ModuleId=3&reg=3&lang=1"
+    },
+    {
+      "id": "agri-2024-preethi-rwbcis-maharashtra",
+      "year": 2024,
+      "date": "2024-11",
+      "institution": "IJAEES (Peer-Reviewed Field Evaluation)",
+      "country_or_bloc": "IN",
+      "tier": 3,
+      "title": "Constraints and Suggestions Faced by Beneficiary Farmers of RWBCIS in Maharashtra",
+      "takeaway": "Field evaluation of Nashik/Solapur orchard farmers documenting acute weather-station basis risk, 1-year payout delays vs. 45-day norms, and 73.3% insurer mistrust.",
+      "url": "https://www.extensionjournal.com/article/view/712/7-6-36"
+    },
+    {
+      "id": "agri-2024-nsu-poultry-roof-paint",
+      "year": 2024,
+      "date": "2024-12",
+      "institution": "North South University (Bangladesh)",
+      "country_or_bloc": "BD",
+      "tier": 3,
+      "title": "Saving the Poultry Industry in Bangladesh: Controlling Ambient Temperature of Corrugated-Iron Poultry Sheds by Paint Coating",
+      "takeaway": "Evaluates locally available red rust-proof/reflective roof paint as a low-cost heat-mitigation measure for smallholder corrugated-iron poultry sheds.",
+      "url": "https://nepjol.info/index.php/jdse/article/view/70609"
+    },
+    {
+      "id": "agri-2024-frontiers-bd-aquaculture",
+      "year": 2024,
+      "date": "2024-12",
+      "institution": "Frontiers in Climate",
+      "country_or_bloc": "BD",
+      "tier": 3,
+      "title": "Climate Forecast Information and Decision Frameworks for Freshwater Aquaculture in Bangladesh",
+      "takeaway": "Ranks Bangladesh Asia's second most vulnerable country for freshwater aquaculture and demonstrates 5-7 day heat advisories enabling aeration and groundwater exchange.",
+      "url": "https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2024.1440671/full"
+    },
+    {
+      "id": "agri-2025-cgiar-odisha-seeds",
+      "year": 2025,
+      "date": "2025-01",
+      "institution": "CGIAR Initiative on Market Intelligence",
+      "country_or_bloc": "IN",
+      "tier": 2,
+      "title": "Seeds of Change: Farmer Responses to Varietal Replacement and Crop Diversification in Odisha, India",
+      "takeaway": "Shows water scarcity, grain-shape market standards, straw value, and cooking taste—not seed release alone—govern smallholder adoption of new rice varieties.",
+      "url": "https://www.cgiar.org/news-events/news/seeds-of-change-farmer-responses-to-varietal-replacement-and-crop-diversification-in-odisha-india"
+    },
+    {
+      "id": "agri-2025-icrisat-dryland-crops",
+      "year": 2025,
+      "date": "2025-02",
+      "institution": "ICRISAT",
+      "country_or_bloc": "South Asia / Global",
+      "tier": 1,
+      "title": "Crop Improvement Thematic Portfolio: Dryland Climate-Resilient Varieties",
+      "takeaway": "Documents heat-tolerant pigeonpea ICPV 25444 (withstanding 45°C, 125-day maturity) and heat-tolerant chickpea ICCV 92944 deployed across India, Bangladesh, and Myanmar.",
+      "url": "https://icrisat.org/assets/Flyers/Thematic-Flyers/Crop-Improvement.pdf"
+    },
+    {
+      "id": "agri-2025-rbi-vegetable-inflation",
+      "year": 2025,
+      "date": "2025-05",
+      "institution": "Reserve Bank of India (RBI Bulletin)",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "Impact of Weather Anomalies on Vegetable Prices in India",
+      "takeaway": "VAR analysis (2014-2024) establishing that absolute temperature deviations Granger-cause Indian CPI vegetable inflation momentum (+2.60 p.p. per unit deviation vs. +0.07 for rainfall).",
+      "url": "https://rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=23390"
+    },
+    {
+      "id": "agri-2025-luvas-dairy-thi",
+      "year": 2025,
+      "date": "2025-06",
+      "institution": "LUVAS Haryana (Haryana Veterinarian)",
+      "country_or_bloc": "IN",
+      "tier": 3,
+      "title": "Estimates of Climatic Parameters and Bovine Milk Production Across Seasons in Haryana",
+      "takeaway": "Panel econometric study confirming humid rainy-season THI and heatwaves sharply depress bovine milk yields across crossbreds and buffaloes.",
+      "url": "https://www.luvas.edu.in/haryana-veterinarian/download/june-2025/4.pdf"
+    },
+    {
+      "id": "agri-2025-giz-hp-solar-cold-storage",
+      "year": 2025,
+      "date": "2025-07",
+      "institution": "GIZ / SNRD Asia",
+      "country_or_bloc": "IN",
+      "tier": 2,
+      "title": "Affordable Access to Solar Powered Cold Storages",
+      "takeaway": "Evaluates Himachal Pradesh apple CaaS pilots (100 MJ thermal storage precooling 1 MT from 30°C to 10°C) paired with solar sorting and grading to curb distress sales.",
+      "url": "https://snrd-asia.org/wp-content/uploads/2025/07/Affordable-Access-to-Solar-Powered-Cold-Storages.pdf"
+    },
+    {
+      "id": "agri-2025-nccd-cold-chain-transition",
+      "year": 2025,
+      "date": "2025-09",
+      "institution": "National Centre for Cold Chain Development (NCCD), India",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "Energy Transition in Cold Chain Sector in India",
+      "takeaway": "Technical baseline documenting India's cold-chain imbalance (bulk storage nearly built out vs. acute deficits in farm-gate packhouses and reefers) and clean-cooling pathways.",
+      "url": "https://nccd.gov.in/uploads/ET_in_cold_chain_sector_in_India_v8_3bfe3b8148.pdf"
+    },
+    {
+      "id": "agri-2025-icar-ndri-annual-report",
+      "year": 2025,
+      "date": "2025-10",
+      "institution": "ICAR-National Dairy Research Institute (NDRI)",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "NDRI Annual Report 2025",
+      "takeaway": "Documents national dairy genomic selection for THI-indexed heat-resilience traits alongside weekly farmer THI advisories (cleaned URL).",
+      "url": "https://ndri.res.in/sites/default/files/NDRI%20AR-2025.pdf"
+    },
+    {
+      "id": "agri-2025-iiwbr-wheat-advisory",
+      "year": 2025,
+      "date": "2025-11",
+      "institution": "ICAR-IIWBR",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "First Major Advisory for Wheat Sowings and Practices Across Zones of India (Crop Season 2025-26)",
+      "takeaway": "Prescribes early-sowing heat-escaping wheat varieties (DBW 187, DBW 327, PBW 826) paired with direct zero-till Happy Seeder sowing in paddy residue.",
+      "url": "https://iiwbr.org.in/wp-content/uploads/2025/11/Crop-advisoryEnglish-nov2025.pdf"
+    },
+    {
+      "id": "agri-2025-cgap-sewa-nexus",
+      "year": 2025,
+      "date": "2025-11",
+      "institution": "CGAP",
+      "country_or_bloc": "IN",
+      "tier": 2,
+      "title": "Confronting the Climate and Health Nexus: Lessons from the Self-Employed Women's Association",
+      "takeaway": "Documents 40-50% daily income drops for informal women workers on exceptionally hot days and evaluates layered savings, direct cash, and parametric insurance.",
+      "url": "https://www.cgap.org/research/publication/confronting-climate-and-health-nexus-lessons-self-employed-womens-association"
+    },
+    {
+      "id": "agri-2026-unep-india-cold-chain",
+      "year": 2026,
+      "date": "2026-04",
+      "institution": "UNEP Cool Coalition",
+      "country_or_bloc": "IN",
+      "tier": 2,
+      "title": "Scaling Up Investment in Clean and Efficient Cold-Chain in India (Project Brief)",
+      "takeaway": "Documents Haryana's first cold-chain policy ($320M SIDBI/JICA risk-sharing proposal) and Bihar's bankable 40 MT/day net-zero ammonia+solar Mithila packhouse.",
+      "url": "https://coolcoalition.org/download/file/394b93ab-35d8-4603-a4c8-d7cc461aa870%3Ffilename%3DUNEP-Project%20Brief-29042026%20%282%29.pdf"
+    },
+    {
+      "id": "agri-2026-fao-wmo-extreme-heat",
+      "year": 2026,
+      "date": "2026-05",
+      "institution": "FAO & World Meteorological Organization (WMO)",
+      "country_or_bloc": "Global / Asia",
+      "tier": 1,
+      "title": "Extreme Heat and Agriculture — FAO-WMO Joint Report",
+      "takeaway": "Establishes 21% global agricultural TFP loss since 1961, compound heat+drought tripling crop losses to 24.89%, 35x occupational heat mortality in agriculture, and 2-4x tropical livestock heat days by 2050.",
+      "url": "https://www.un.org/climatesecuritymechanism/sites/default/files/2026-05/FAO-WMO-Extreme-Heat-Report-2026_en.pdf"
+    },
+    {
+      "id": "agri-2026-cetex-india-food-inflation",
+      "year": 2026,
+      "date": "2026-06",
+      "institution": "CETEx / London School of Economics (LSE)",
+      "country_or_bloc": "IN",
+      "tier": 3,
+      "title": "Rain, Shine and Rising Prices: Climate-Related Drivers of Food Inflation in India",
+      "takeaway": "Finds climate-driven food-price shocks persist up to 9 months and spill into urban core inflation via storage/transport costs; recommends PSL climate-resilience integration (cleaned URL).",
+      "url": "https://cetex.org/wp-content/uploads/2026/06/Climate-related-drivers-food-inflation-India.pdf"
+    },
+    {
+      "id": "agri-2026-iied-informal-wages-kidney",
+      "year": 2026,
+      "date": "2026-07",
+      "institution": "International Institute for Environment and Development (IIED)",
+      "country_or_bloc": "IN",
+      "tier": 2,
+      "title": "Too Hot to Work, Too Poor to Rest: Extreme Heat Costing Indian Workers Billions in Lost Wages",
+      "takeaway": "Survey of 538 informal households finding 18.7% acute kidney injury symptoms, 24 lost outdoor days ($151/yr), 15 lost indoor days ($89/yr), and $78B/yr (1.99% of GDP) extrapolated national loss.",
+      "url": "https://www.iied.org/extreme-heat-costing-indian-workers-billions-lost-wages"
+    },
+    {
+      "id": "agri-2026-lok-sabha-q25-pmfby",
+      "year": 2026,
+      "date": "2026-07",
+      "institution": "Lok Sabha / Ministry of Agriculture & Farmers Welfare, India",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "Starred Question No. 25: Pending Claims of PMFBY (July 2026)",
+      "takeaway": "Discloses ₹223.24 crore in pending PMFBY/RWBCIS claims across Madhya Pradesh and Maharashtra out of ₹27,513.15 crore (2021-26) due to yield disputes and subsidy transfer delays (cleaned URL).",
+      "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS25_tpFUNy.pdf?source=lsapps"
+    },
+    {
+      "id": "agri-2026-fao-cambodia-asis",
+      "year": 2026,
+      "date": "2026-10",
+      "institution": "FAO",
+      "country_or_bloc": "KH",
+      "tier": 1,
+      "title": "When El Niño Brings Drought, Every Minute Counts (Cambodia ASIS Early Warning)",
+      "takeaway": "Shows FAO's satellite-based Agricultural Stress Index System (ASIS) reaching >4,000 Cambodian paddy farmers to adjust planting dates during 2026 El Niño heat.",
+      "url": "https://www.fao.org/newsroom/story/when-el-nino-brings-drought-every-minute-counts/en"
+    },
+    {
+      "id": "agri-2026-irri-hybrid-rice",
+      "year": 2026,
+      "date": "2026-12",
+      "institution": "International Rice Research Institute (IRRI)",
+      "country_or_bloc": "IN / PH / Asia",
+      "tier": 1,
+      "title": "IRRI Develops Promising Heat-Tolerant Rice Hybrids as El Niño Raises Production Risks",
+      "takeaway": "Unveils IR173374H, potentially the world's first high-yielding heat-tolerant hybrid rice entering national trials in India and the Philippines.",
+      "url": "https://www.irri.org/news-and-events/news/irri-develops-promising-heat-tolerant-rice-hybrids-el-nino-raises-production"
+    }
+  ]
+}

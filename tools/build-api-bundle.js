@@ -125,6 +125,7 @@ const actions = AS.map(s => ({
 const aidmi = require("./aidmi-corpus-text.js").apiRecords();
 
 // ---- documents read on the three Fund lenses: the two open source lists (tools/build-fund-lenses.js writes them) ----
+const lens_sources = ["cooling-trap-sources", "food-and-agriculture-sources"].flatMap(f => read(`data/static/${f}.json`).sources.map(s => Object.assign({ list: f }, s)));
 const finance_sources = ["finance-and-banking-sources", "public-finance-sources"].flatMap(f => read(`data/static/${f}.json`).sources.map(s => Object.assign({ list: f }, s)));
 
 const counts = read("data/site/counts.json");
@@ -134,10 +135,10 @@ const bundle = {
   counts: {
     cities: cities.length, solutions: solutions.length, cycles: cycles.length, consequences: consequences.length,
     break_points: levers.length, institutional_levers: institutions.length, haps: haps.length, signals: signals.length,
-    basis_risk_cities: basis_risk.length, action_settings: actions.length, aidmi_issues: aidmi.issues.length, finance_sources: finance_sources.length,
+    basis_risk_cities: basis_risk.length, action_settings: actions.length, aidmi_issues: aidmi.issues.length, finance_sources: finance_sources.length, lens_sources: lens_sources.length,
     site: { solutions: counts.solutions, loops: counts.loops, levers: counts.levers, hapVerified: counts.hapVerified, cities: counts.cities }
   },
-  cities, solutions, cycles, consequences, levers, institutions, links, haps, signals, signal_kinds: SG.kinds, basis_risk, basis_meta, actions, aidmi, finance_sources
+  cities, solutions, cycles, consequences, levers, institutions, links, haps, signals, signal_kinds: SG.kinds, basis_risk, basis_meta, actions, aidmi, finance_sources, lens_sources
 };
 const OUT = path.join(ROOT, "workers/api/src/data/bundle.json");
 fs.mkdirSync(path.dirname(OUT), { recursive: true });

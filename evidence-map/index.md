@@ -1,15 +1,15 @@
 ---
 title: "Evidence map"
 url: https://beattheheat.asia/evidence-map/
-updated: 2026-12-05
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
-> How sure we are, cycle by cycle: 156 studies graded by kind, where evidence looks stronger than the funding we traced, and 48 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 156 studies graded by kind, where evidence looks stronger than the funding we traced, and 52 questions nobody has answered yet.
 
 What is still unknown?
 
-48 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
+52 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
 
 **Read first:** [Questions nobody has answered yet](#questions) · [Stronger evidence, little funding traced](#stronger)
 
@@ -19,7 +19,7 @@ What is still unknown?
 
 How sure are we, and what is still unknown?
 
-Every study graded by kind, cycle by cycle, and 48 questions nobody has answered yet.
+Every study graded by kind, cycle by cycle, and 52 questions nobody has answered yet.
 
 **Read first:** [Questions nobody has answered yet](#questions)
 
@@ -1390,6 +1390,54 @@ Opened 5 December 2026. [How the commons is growing](https://beattheheat.asia/gr
 **What could answer it (our suggestion)**: Sort each measure in a few cities' plans by whether it was designed for heat, then compare who it reached in one hot season.
 
 **Scale**: Illustrative: three cities, one hot season
+
+- The cooling trap · Uncertain
+
+### How well do cool roofs keep their reflectance after two or more monsoons in South and Southeast Asia?
+
+Opened 6 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+
+**What we have**: Laboratory ratings and short field trials; studies of how coatings age come mostly from other climates. [The studies](#ev-cooling)
+
+**What could answer it (our suggestion)**: Measure the same roofs' reflectance and indoor temperatures over several monsoon seasons, on tin, asbestos and concrete.
+
+**Scale**: Two or three cities, three seasons
+
+- The cooling trap · Uncertain
+
+### What do sellers earn on lower-efficiency air conditioners compared with higher-efficiency ones, and how does that shape what buyers are offered?
+
+Opened 6 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+
+**What we have**: Market sales data by efficiency; dealer margins and commissions are not published. [The studies](#ev-cooling)
+
+**What could answer it (our suggestion)**: Survey retail margins and what buyers are shown, by efficiency level, in a few markets.
+
+**Scale**: Two countries, one season
+
+- The cooling trap · Uncertain
+
+### How much refrigerant escapes from air conditioners during informal servicing?
+
+Opened 6 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+
+**What we have**: Estimates from technician surveys and modelled leak rates, not field measurement. [The studies](#ev-cooling)
+
+**What could answer it (our suggestion)**: Measure refrigerant loss at servicing visits, with technicians, across formal and informal servicing.
+
+**Scale**: One country, a sample of servicing visits
+
+- The farm-debt loop · Uncertain
+
+### Are smallholders in Southeast Asia growing heat-tolerant rice, and what helps or holds back adoption?
+
+Opened 6 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+
+**What we have**: Breeding trials and variety releases; few records of what smallholders actually plant, or why. [The studies](#ev-farmdebt)
+
+**What could answer it (our suggestion)**: Follow variety use and the reasons behind it among smallholders over several seasons, beside seed supply and buyers.
+
+**Scale**: Two or three countries, three seasons
 
 - The reactive-spending loop · Uncertain
 
