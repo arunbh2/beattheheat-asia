@@ -38,6 +38,12 @@ function tableFor(key, D) {
   return { head: ["Country", ...ind.map(i => `${i.label} (${i.unit})`)], body: C.map(c => [c.name, ...ind.map(i => { const r = rows.find(x => x.iso3 === c.iso3 && x.series === i.code);
     return r ? `${fmt(r.value, i.unit)}${r.low != null ? ` <span class="hx-src">(range ${fmt(r.low, i.unit)} to ${fmt(r.high, i.unit)})</span>` : ""} <span class="hx-src">(${r.year})</span>` : "not found"; })]) };
 }
+// OpenStreetMap counts are read on each city's own page, never side by side: this lists the cities alphabetically
+function osmList(D, esc) {
+  const cities = require("../data/core/LIVE_CITIES.json").slice().sort((a, b) => a.name.localeCompare(b.name));
+  const has = new Set(((D && D.data) || []).map(r => r.city));
+  return `<p>Each city's counts are shown on its own page, with what they miss and how to add what is missing; they are not set side by side, because tagging differs from place to place.</p><ul class="he-list fo-cities">${cities.map(c => `<li><a href="/cities/${esc(c.id)}/#open-map">${esc(c.name)}</a>${has.has(c.id) ? "" : " (not read yet)"}</li>`).join("")}</ul>`;
+}
 function warningsHTML(D, esc) {
   if (!D) return `<p>Not yet fetched.</p>`;
   const list = D.data.length ? `<ul class="he-list">${D.data.map(w => `<li><b>${esc(w.country)}</b>: ${esc(w.headline || w.event)}${w.area ? ` (${esc(w.area)})` : ""}; until ${esc(w.expires || "not stated")}</li>`).join("")}</ul>`
@@ -51,11 +57,11 @@ module.exports = function buildOpenData({ page, write, esc, hero, V }) {
   const table = (k, D) => { const t = tableFor(k, D); return `<div class="fo-tablewrap" role="region" aria-label="${esc(FEEDS[k].title)}" tabindex="0"><table class="fo-table"><thead><tr>${t.head.map(h => `<th scope="col">${esc(h)}</th>`).join("")}</tr></thead><tbody>${t.body.map(r => `<tr><th scope="row">${esc(r[0])}</th>${r.slice(1).map((v, i) => `<td data-label="${esc(t.head[i + 1])}">${v}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`; };
   const sec = k => { const D = L[k], F = FEEDS[k];
     return `<section class="cty-s" id="${esc(k)}"><h2>${esc(F.title)}</h2><div class="cs-note cs-note--limit"><p class="cs-note__label">What it misses</p><p>${esc(F.coverage)}</p></div>
-      ${k === "wmo-warnings" ? `<div data-od-warnings aria-live="polite">${warningsHTML(D, esc)}</div>` : D ? table(k, D) : "<p>Not yet fetched.</p>"}${metaLine(k, D)}</section>`; };
+      ${k === "wmo-warnings" ? `<div data-od-warnings aria-live="polite">${warningsHTML(D, esc)}</div>` : k === "osm-places" ? osmList(D, esc) : D ? table(k, D) : "<p>Not yet fetched.</p>"}${metaLine(k, D)}</section>`; };
   const body = `${hero("Sources", esc(T.title), esc(T.lede))}
   <div class="container hx-ins"><section class="cty-s"><ul class="he-list">${T.rules.map(r => `<li>${esc(r)}</li>`).join("")}</ul>
-    <p><a href="#wmo-warnings">Heat warnings</a> · <a href="#who-gho">Health</a> · <a href="#ilostat-informal">Informal work</a> · <a href="#worldbank">Electricity, older people and cities</a> · <a href="#nasa-power">Sunshine by city</a> · <a href="/sources/">All sources</a></p></section>
-  ${["wmo-warnings", "who-gho", "ilostat-informal", "worldbank", "nasa-power"].map(sec).join("")}</div>`;
+    <p><a href="#wmo-warnings">Heat warnings</a> · <a href="#who-gho">Health</a> · <a href="#ilostat-informal">Informal work</a> · <a href="#worldbank">Electricity, older people and cities</a> · <a href="#nasa-power">Sunshine by city</a> · <a href="#osm-places">Open maps by city</a> · <a href="/sources/">All sources</a></p></section>
+  ${["wmo-warnings", "who-gho", "ilostat-informal", "worldbank", "nasa-power", "osm-places"].map(sec).join("")}</div>`;
   write("sources/open-data", page("sources/open-data", `${T.title}: Sources`, T.lede, body, `<script src="/sources/open-data/warnings.js?v=${V}" defer></script>`));
   console.log(`open data: ${Object.values(L).filter(Boolean).length} feeds (${Object.entries(L).filter(([, d]) => d && d._meta.stale).map(([k]) => k).join(", ") || "none"} stale)`);
 };

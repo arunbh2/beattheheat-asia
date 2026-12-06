@@ -139,6 +139,26 @@ How headlines are found
 
 From Common Shade's heat news feed and the GDELT Project, matched by the city's name, older names and its name in its own script, with headlines framed around politics or conflict left out.
 
+## What open maps show, and miss, in Manila
+
+Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Manila. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
+
+The open map counts for Manila have not been read yet. They are read once a month.
+
+What it misses
+
+A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
+
+### Add what is missing
+
+Anyone can add a drinking water point, a public toilet, a shelter or a clinic to OpenStreetMap with a free account. Mapping the wards that heat reaches first, before the hot season, makes the open map more useful to everyone who plans with it.
+
+- [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/14.6/120.98)
+- [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/)
+- [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
+
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
+
 ## Vicious cycles the evidence ties to Manila
 
 ### [The lost-schooling loop](https://beattheheat.asia/loops/#school)

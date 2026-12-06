@@ -4335,7 +4335,7 @@ Common Shade began gathering in October 2026. The work it draws on is much older
 
 - 2024
 
-205 works published, 96 of them with a known month; 687 in all by the end of the year. 25 of the verified Indian heat action plans carry this year.
+205 works published, 98 of them with a known month; 687 in all by the end of the year. 25 of the verified Indian heat action plans carry this year.
 
 Steps toward protection this year: [Nepal adopts a national plan of action on heat waves](https://beattheheat.asia/atlas/); [Thane plans ward by ward](https://beattheheat.asia/atlas/); [Tamil Nadu builds a state-wide heat network](https://beattheheat.asia/atlas/).
 
@@ -4359,7 +4359,7 @@ Steps toward protection this year: [Delhi launches its 2025 Heat Action Plan](ht
 
 - 2026 so far
 
-259 works published, 148 of them with a known month; 1,166 in all by the end of the year. 13 of the verified Indian heat action plans carry this year.
+259 works published, 152 of them with a known month; 1,166 in all by the end of the year. 13 of the verified Indian heat action plans carry this year.
 
 Steps toward protection this year: [Bangkok opens 304 cooling centres](https://beattheheat.asia/atlas/); [The first Global Heat Forum, in Bangkok](https://beattheheat.asia/atlas/).
 

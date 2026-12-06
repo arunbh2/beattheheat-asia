@@ -22,6 +22,14 @@ const WB = [
   { code: "SP.POP.65UP.TO.ZS", label: "Population aged 65 and over", unit: "% of population" },
   { code: "SP.URB.TOTL.IN.ZS", label: "Urban population", unit: "% of population" }
 ];
+// what the OpenStreetMap feed counts near each city centre (the tag as mappers write it; never a measure of provision)
+const OSM_TAGS = [
+  { id: "drinking_water", label: "Drinking water points", tag: "amenity=drinking_water or water_point", q: '[amenity~"^(drinking_water|water_point)$"]' },
+  { id: "toilets", label: "Public toilets", tag: "amenity=toilets", q: "[amenity=toilets]" },
+  { id: "shelter", label: "Shelters", tag: "amenity=shelter", q: "[amenity=shelter]" },
+  { id: "park", label: "Parks", tag: "leisure=park", q: "[leisure=park]" },
+  { id: "health", label: "Hospitals and clinics", tag: "amenity=hospital or clinic", q: '[amenity~"^(hospital|clinic)$"]' }
+];
 const ILO_SEX = { SEX_T: "Total", SEX_F: "Women", SEX_M: "Men" };
 
 const FEEDS = {
@@ -87,6 +95,25 @@ const FEEDS = {
       return { indicators: [{ code: "ALLSKY_SFC_SW_DWN", label: "Average daily solar energy reaching a flat surface", unit: "kWh/m²/day" }], data: rows };
     }
   },
+  "osm-places": {
+    title: "Places tagged in OpenStreetMap, by city",
+    source: "OpenStreetMap contributors, read through the Overpass API", url: "https://www.openstreetmap.org/copyright",
+    licence: "Open Database Licence (ODbL) 1.0; © OpenStreetMap contributors", cadence: "monthly",
+    coverage: "Counts what volunteers and local mappers have tagged within 5 km of each city's centre, not what exists: tagging depends on who has mapped a place, so a low count describes the map, not the city. There is no agreed tag for cooling centres, so none are counted, and a tag says nothing about whether a place is open, free, working or reachable. Each city appears on its own page only, never side by side.",
+    async fetch(get) {
+      const R = 5000, rows = [];
+      for (const c of require("../../data/core/LIVE_CITIES.json")) {
+        const at = `(around:${R},${c.lat},${c.lon})`;
+        const q = `[out:json][timeout:90];` + OSM_TAGS.map(t => `nwr${at}${t.q};out count;`).join("");
+        const j = await get("https://overpass-api.de/api/interpreter?data=" + encodeURIComponent(q), "json");
+        const n = (j.elements || []).filter(e => e.type === "count").map(e => Number((e.tags || {}).total));
+        if (n.length !== OSM_TAGS.length || n.some(x => !Number.isFinite(x))) continue;
+        rows.push({ city: c.id, name: c.name, country: c.country, lat: c.lat, lon: c.lon, radius_km: R / 1000, map_as_of: String((j.osm3s || {}).timestamp_osm_base || "").slice(0, 10), counts: Object.fromEntries(OSM_TAGS.map((t, i) => [t.id, n[i]])) });
+        await new Promise(res => setTimeout(res, 3000));
+      }
+      return { kinds: OSM_TAGS.map(({ id, label, tag }) => ({ id, label, tag })), data: rows };
+    }
+  },
   "wmo-warnings": {
     title: "Official heat warnings in the WMO register",
     source: "World Meteorological Organization, Severe Weather Information Centre (CAP warnings from national services)", url: "https://severeweather.wmo.int/",
@@ -102,4 +129,4 @@ const FEEDS = {
     }
   }
 };
-module.exports = { FEEDS, REGIONS, WHO, WB };
+module.exports = { OSM_TAGS, FEEDS, REGIONS, WHO, WB };

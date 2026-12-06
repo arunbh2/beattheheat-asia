@@ -134,6 +134,26 @@ How headlines are found
 
 From Common Shade's heat news feed and the GDELT Project, matched by the city's name, older names and its name in its own script, with headlines framed around politics or conflict left out.
 
+## What open maps show, and miss, in Ho Chi Minh City
+
+Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Ho Chi Minh City. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
+
+The open map counts for Ho Chi Minh City have not been read yet. They are read once a month.
+
+What it misses
+
+A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
+
+### Add what is missing
+
+Anyone can add a drinking water point, a public toilet, a shelter or a clinic to OpenStreetMap with a free account. Mapping the wards that heat reaches first, before the hot season, makes the open map more useful to everyone who plans with it.
+
+- [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/10.82/106.63)
+- [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/)
+- [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
+
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
+
 ## Inside the city: districts side by side
 
 Where many people, and many older people, live with little park space, much built-up ground and few hospitals nearby. Each measure sits beside the others, marked above or below the city's middle district; nothing is ranked or scored, and the table can be sorted by any column.
