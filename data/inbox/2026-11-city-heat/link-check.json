@@ -88,8 +88,8 @@
    "Hyderabad": false
   },
   "https://www.nrdc.org/press-releases/hyderabad-promotes-cool-roofs-protect-citizens-extreme-heat": {
-   "Hyderabad": false,
-   "cool roof": false
+   "Hyderabad": true,
+   "cool roof": true
   },
   "https://www.thehansindia.com/telangana/telangana-rolls-out-heatwave-action-plan-2025-967782": {
    "2025": true,
@@ -120,8 +120,8 @@
    "heat": true
   },
   "https://www.theweek.in/wire-updates/national/2025/09/02/ces10-od-heat-action-plan.html": {
-   "Integrated Heat and Cooling Action Plan": false,
-   "Bhubaneswar": false
+   "Integrated Heat and Cooling Action Plan": true,
+   "Bhubaneswar": true
   },
   "https://odishatv.in/news/odisha/bhubaneswar-to-face-extreme-heat-sevenfold-rise-in-ac-demand-by-2050-bmc-unveils-action-plan-271303": {
    "2050": true,
@@ -183,8 +183,8 @@
    "heat": true
   },
   "https://preparecenter.org/wp-content/uploads/2026/04/IFRC-RCCC-Heat-perception-report-Indonesia-Surabaya_V2.pdf": {
-   "93": false,
-   "Surabaya": false
+   "93": true,
+   "Surabaya": true
   },
   "https://www.bmkg.go.id/siaran-pers/cuaca-di-kota-semakin-panas-bmkg-ajak-generasi-muda-mitigasi-urban-heat-island": {
    "Surabaya": true,
@@ -203,8 +203,8 @@
    "Quezon City": true
   },
   "https://mb.com.ph/2026/06/03/qc-forms-heat-action-team-vs-climate-threats": {
-   "Heat Action Team": false,
-   "Heat Action Plan": false
+   "Heat Action Team": true,
+   "Heat Action Plan": true
   },
   "https://quezoncity.gov.ph/qcpl-libraries-as-cooling-centers/": {
    "cooling center": true,
@@ -251,8 +251,8 @@
    "1.69": true
   },
   "https://journals.ashs.org/downloadpdf/view/journals/hortsci/45/1/article-p83.pdf": {
-   "0.64": false,
-   "2.52": false
+   "0.64": true,
+   "2.52": true
   },
   "https://doi.org/10.1016/j.ufug.2013.03.002": {
    "street trees": false,
@@ -290,6 +290,73 @@
   "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels": {
    "ERA5": true,
    "reanalysis": true
+  },
+  "https://sdma.maharashtra.gov.in/en/heat-wave-action-plan/": {
+   "Maharashtra State Heat Action Plan 2024": true,
+   "Vidarbha, Marathwada, and Khandesh": true,
+   "15 districts": true
+  },
+  "https://cdnbbsr.s3waas.gov.in/s36143cc48107351648de16d8367dc5db4/uploads/2025/03/20250313742462885.pdf": {
+   "2024": true,
+   "अकोला": true,
+   "नांदेड": true
+  },
+  "https://mausam.imd.gov.in/nagpur/": {
+   "Nagpur": true
+  },
+  "https://www.newsonair.gov.in/maharashtra-imd-issues-orange-alert-for-akola-amravati-wardha-amid-rising-temperatures/": {
+   "Akola": true,
+   "46.9": true,
+   "Orange alert": true
+  },
+  "https://www.freepressjournal.in/mumbai/maharashtra-heat-wave-section-144-imposed-in-akola-district-amid-heat-stroke-risk": {
+   "Section 144": true,
+   "47.2": true
+  },
+  "https://www.newsx.com/regionals/heatwave-horror-in-vidarbha-over-350-heatstroke-cases-in-akola-amravati-labourer-dies-as-temperatures-cross-45c-217292/": {
+   "350": true,
+   "Akola": true,
+   "outdoor workers": true
+  },
+  "https://www.lokmattimes.com/maharashtra/maharashtra-heatwave-alert-government-issues-advisory-as-akola-hits-44degc-amravati-438degc-solapur-432degc-a525/": {
+   "Standard Operating Procedures": true,
+   "15 high heat-risk districts": true
+  },
+  "https://www.nrdc.org/experts/anjali-jaiswal/lessons-heart-india-protecting-local-communities-deadly-heat-waves": {
+   "2016": true,
+   "Nanded": true,
+   "Jalgaon": true
+  },
+  "https://www.indiaenvironmentportal.org.in/news-clippings/maharashtra-set-for-action-plan-to-tackle-heat-wave-impact": {
+   "Nanded": true,
+   "heat action plan": true
+  },
+  "https://www.freepressjournal.in/pune/water-crisis-deepens-in-nanded-district-as-lakes-dry-up-and-dams-reach-critical-levels": {
+   "35 lakes": true,
+   "Nanded": true
+  },
+  "https://www.freepressjournal.in/pune/water-scarcity-grips-nanded-district-114-villages-affected": {
+   "114 Villages": true,
+   "Nanded": true
+  },
+  "https://www.mahilahousingtrust.org/wp-content/uploads/2026/08/Jalgaon_CAP_14082026pdf.pdf": {
+   "Jalgaon": true,
+   "Heat Action Plan": true,
+   "40°C": true,
+   "informal settlements": true,
+   "general board": true
+  },
+  "https://www.mahilahousingtrust.org/knowledgehub/jalgaon-climate-action-plan/": {
+   "Jalgaon": true,
+   "Climate Action Plan": true
+  },
+  "https://www.freepressjournal.in/pune/jalgaon-mercury-touches-46c-as-extreme-heat-empties-streets-across-city": {
+   "46 degrees": true,
+   "banana": true
+  },
+  "https://www.freepressjournal.in/pune/jalgaon-rising-temperatures-trigger-increase-in-heatstroke-deaths-city-continues-to-reel-under-46c-heat": {
+   "Jalgaon": true,
+   "heat-related illnesses": true
   }
  },
  "http://www.bom.gov.au/info/thermal_stress/": "OK",
@@ -312,7 +379,7 @@
  "https://thesouthfirst.com/health/how-chennai-is-racing-to-build-heatstroke-wards-as-temperature-soars/": "OK",
  "https://thesouthfirst.com/tamilnadu/work-slows-but-survival-cannot-extreme-heat-drives-tamil-nadus-outdoor-labourers-to-brink/": "OK",
  "https://www.deccanherald.com/india/telangana-adopts-cool-roof-policy-to-reduce-heat-stress-in-buildings-1206440.html": "OK",
- "https://www.nrdc.org/press-releases/hyderabad-promotes-cool-roofs-protect-citizens-extreme-heat": "BLOCKED",
+ "https://www.nrdc.org/press-releases/hyderabad-promotes-cool-roofs-protect-citizens-extreme-heat": "OK",
  "https://www.thehansindia.com/telangana/telangana-rolls-out-heatwave-action-plan-2025-967782": "OK",
  "https://www.deccanchronicle.com/southern-states/telangana/ghmc-rolls-out-summer-heatwave-plan-1952197": "OK",
  "https://telanganatoday.com/telangana-rolls-out-heatwave-action-plan-schools-to-implement-water-bells-cooling-centres-set-up": "OK",
@@ -362,5 +429,20 @@
  "https://open-meteo.com/en/licence": "OK",
  "https://archive-api.open-meteo.com/v1/archive?latitude=13.75&longitude=100.5&start_date=2002-01-01&end_date=2025-12-31&daily=temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=auto&models=era5": "OK",
  "https://etccdi.pacificclimate.org/list_27_indices.shtml": "OK",
- "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels": "OK"
+ "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels": "OK",
+ "https://sdma.maharashtra.gov.in/en/heat-wave-action-plan/": "OK",
+ "https://cdnbbsr.s3waas.gov.in/s36143cc48107351648de16d8367dc5db4/uploads/2025/03/20250313742462885.pdf": "OK",
+ "https://mausam.imd.gov.in/nagpur/": "OK",
+ "https://www.newsonair.gov.in/maharashtra-imd-issues-orange-alert-for-akola-amravati-wardha-amid-rising-temperatures/": "REDIRECT",
+ "https://www.freepressjournal.in/mumbai/maharashtra-heat-wave-section-144-imposed-in-akola-district-amid-heat-stroke-risk": "OK",
+ "https://www.newsx.com/regionals/heatwave-horror-in-vidarbha-over-350-heatstroke-cases-in-akola-amravati-labourer-dies-as-temperatures-cross-45c-217292/": "OK",
+ "https://www.lokmattimes.com/maharashtra/maharashtra-heatwave-alert-government-issues-advisory-as-akola-hits-44degc-amravati-438degc-solapur-432degc-a525/": "OK",
+ "https://www.nrdc.org/experts/anjali-jaiswal/lessons-heart-india-protecting-local-communities-deadly-heat-waves": "OK",
+ "https://www.indiaenvironmentportal.org.in/news-clippings/maharashtra-set-for-action-plan-to-tackle-heat-wave-impact": "OK",
+ "https://www.freepressjournal.in/pune/water-crisis-deepens-in-nanded-district-as-lakes-dry-up-and-dams-reach-critical-levels": "OK",
+ "https://www.freepressjournal.in/pune/water-scarcity-grips-nanded-district-114-villages-affected": "OK",
+ "https://www.mahilahousingtrust.org/wp-content/uploads/2026/08/Jalgaon_CAP_14082026pdf.pdf": "OK",
+ "https://www.mahilahousingtrust.org/knowledgehub/jalgaon-climate-action-plan/": "OK",
+ "https://www.freepressjournal.in/pune/jalgaon-mercury-touches-46c-as-extreme-heat-empties-streets-across-city": "OK",
+ "https://www.freepressjournal.in/pune/jalgaon-rising-temperatures-trigger-increase-in-heatstroke-deaths-city-continues-to-reel-under-46c-heat": "OK"
 }
