@@ -1,0 +1,355 @@
+{
+  "_meta": {
+    "dataset": "Common Shade — Breaking the Cooling Trap: HVAC Markets, Refrigerants & Passive Resilience in South and Southeast Asia (2022-2026)",
+    "target_page": "/understand/cooling-trap/",
+    "verified_on": "2026-12-06",
+    "license": "CC BY 4.0 (bibliographic index and summaries; linked official documents remain with their issuing institutions)",
+    "source_tiers": {
+      "1": "Official government MEPS gazette, NCAP/ICAP filing, utility tariff order, or audited company annual report",
+      "2": "Multilateral or intergovernmental assessment (IEA, UNEP Cool Coalition, World Bank, IFC, ACE, SEforALL)",
+      "3": "Peer-reviewed field trial / building-physics study or independent cooling/energy think tank"
+    },
+    "ocr_cleanups_applied": [
+      "Removed visual_element_2 placeholder from prose",
+      "Stripped [span_298] from BEE District Cooling Roadmap URL",
+      "Stripped [span_281] from Singapore BCA 80% EE study URL",
+      "Stripped [span_366] from NITI Aayog Buildings Net-Zero URL",
+      "Stripped [span_90] from UC Berkeley IECC Beating the Heat URL",
+      "Stripped [span_138] from CEEW AC Service Sector Perceptions URL",
+      "Repaired PDF line-wrap breaks across all 30 URLs"
+    ],
+    "record_count": 30
+  },
+  "sources": [
+    {
+      "id": "cool-2019-moefcc-icap",
+      "year": 2019,
+      "date": "2019-03",
+      "institution": "Ministry of Environment, Forest and Climate Change (MoEFCC), India",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "India Cooling Action Plan (ICAP)",
+      "takeaway": "Foundational 20-year national framework projecting an eightfold surge in cooling demand by 2037-38 while targeting 20-25% cooling demand reduction and 25-40% cooling energy reduction.",
+      "url": "https://ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf"
+    },
+    {
+      "id": "cool-2019-lbnl-soiling-albedo",
+      "year": 2019,
+      "date": "2019-09",
+      "institution": "Lawrence Berkeley National Laboratory (LBNL) / Solar Energy Materials",
+      "country_or_bloc": "Asia / Global",
+      "tier": 3,
+      "title": "Effects of Natural Soiling and Weathering on Cool Roof Energy Savings for Dormitory Buildings in Chinese Cities with Hot Summers",
+      "takeaway": "Peer-reviewed natural-aging study demonstrating that soot, dust, and bio-growth degrade high-reflectance coatings to 0.45-0.62 albedo, lifting roof surface temperatures 7-12 K without washing/recoating.",
+      "url": "https://escholarship.org/content/qt9tt1x923/qt9tt1x923.pdf"
+    },
+    {
+      "id": "cool-2020-iiphg-mht-ahmedabad-slums",
+      "year": 2020,
+      "date": "2020-05",
+      "institution": "IIPH-Gandhinagar & Mahila Housing Sewa Trust (MHT) / PMC",
+      "country_or_bloc": "IN",
+      "tier": 3,
+      "title": "Combating Climate Change-Induced Heat Stress: Assessing Cool Roofs and Its Impact on the Indoor Ambient Temperature of Households in the Urban Slums of Ahmedabad",
+      "takeaway": "Peer-reviewed ANOVA slum field trial verifying indoor drops of 3.03°C (ModRoof), 2.38°C (Thermocol under asbestos), and 1.0-1.1°C (white paint on tin), while exposing a +2.66°C warming maladaptation from Airlite domes.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/"
+    },
+    {
+      "id": "cool-2021-cooling-singapore-eth",
+      "year": 2021,
+      "date": "2021-01",
+      "institution": "Cooling Singapore / ETH Zurich & SEC (via World Bank GPSC)",
+      "country_or_bloc": "SG",
+      "tier": 3,
+      "title": "Cooling Singapore: Digital Urban Climate Twin",
+      "takeaway": "Peer-reviewed WRF/BEM modeling quantifying that AC waste heat alone raises Singapore evening outdoor temperatures by up to 1.4°C, surpassing traffic (0.9°C) and power plants (0.4°C).",
+      "url": "https://www.thegpsc.org/sites/gpsc/files/cooling_singapore_-_digital_urban_climate_twin.pdf"
+    },
+    {
+      "id": "cool-2022-ceew-ceiling-fans",
+      "year": 2022,
+      "date": "2022-06",
+      "institution": "Council on Energy, Environment and Water (CEEW)",
+      "country_or_bloc": "IN",
+      "tier": 3,
+      "title": "Business Model for Scaling Up Super-Efficient Appliances: A Deep Dive on Ceiling Fans in India",
+      "takeaway": "Finds only ~3% of India's 410M+ installed residential ceiling fans are super-efficient; shows bulk procurement and GST reduction (18% to 5%) compressing prices below ₹2,000 could cut residential electricity 15%.",
+      "url": "https://www.ceew.in/publications/business-model-to-scale-up-energy-efficient-appliances-ceiling-fans-india"
+    },
+    {
+      "id": "cool-2022-seforall-chilling-prospects",
+      "year": 2022,
+      "date": "2022-07",
+      "institution": "Sustainable Energy for All (SEforALL)",
+      "country_or_bloc": "South & SE Asia",
+      "tier": 2,
+      "title": "Chilling Prospects: Tracking Sustainable Cooling for All 2022",
+      "takeaway": "Estimates up to 1.1 billion urban dwellers across South and Southeast Asia face severe cooling-access deficits.",
+      "url": "https://www.seforall.org/system/files/2022-07/seforall-chilling-prospects-2022.pdf"
+    },
+    {
+      "id": "cool-2023-telangana-cool-roof",
+      "year": 2023,
+      "date": "2023-05",
+      "institution": "Government of Telangana (MA&UD Department)",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "Telangana Cool Roof Policy 2023-2028 (G.O.Ms.No.50)",
+      "takeaway": "India's first binding state cool-roof mandate enforced via TS-bPASS Occupancy Certificates for government, commercial, and >=600 sq yd residential plots, targeting 300 sq km and 600 GWh/yr savings.",
+      "url": "https://telangana.gov.in/wp-content/uploads/2023/05/Telangana-Cool-Roof-Policy-2023-2028.pdf"
+    },
+    {
+      "id": "cool-2023-unep-clasp-sea-dumping",
+      "year": 2023,
+      "date": "2023-09",
+      "institution": "UNEP Ozone Secretariat & CLASP",
+      "country_or_bloc": "ASEAN",
+      "tier": 2,
+      "title": "Pathways to Prevent Dumping of Climate-Harming Air Conditioners in Southeast Asia",
+      "takeaway": "Audits 8.3M RAC sales across six SEA markets, documenting that multinational brands hold 89% share and at least 74% of 2021 sales (97% in Indonesia, 78% in Philippines vs. 21% in Singapore) were low-efficiency units.",
+      "url": "https://ozone.unep.org/system/files/documents/Pathways-to-Prevent-Dumping-of-Climate-Harming-ACs-in-SEA-Sep-2023.pdf"
+    },
+    {
+      "id": "cool-2023-ceew-technician-perceptions",
+      "year": 2023,
+      "date": "2023-10",
+      "institution": "Council on Energy, Environment and Water (CEEW)",
+      "country_or_bloc": "IN",
+      "tier": 3,
+      "title": "Perceptions of Refrigeration and Air-Conditioning Service Technicians on India Cooling Action Plan",
+      "takeaway": "Primary technician survey finding ~40% lack formal training, 98% of informal residential technicians earn <₹600/call, and 60% cite customer fee pressure blocking Good Servicing Practices (cleaned URL).",
+      "url": "https://www.ceew.in/publications/india-cooling-action-plan-and-air-conditioning-service-sector-perceptions"
+    },
+    {
+      "id": "cool-2024-neeca-pk-sro413",
+      "year": 2024,
+      "date": "2024-03",
+      "institution": "National Energy Efficiency and Conservation Authority (NEECA), Pakistan",
+      "country_or_bloc": "PK",
+      "tier": 1,
+      "title": "Pakistan Energy Labels for Room Air Conditioners Regulations, 2023 (S.R.O. 413(I)/2024)",
+      "takeaway": "Gazette regulation mandating CSPF-based energy labels and prohibiting non-MEPS compliant split RACs (<=10.5 kW) effective 20 March 2024.",
+      "url": "https://neeca.pk/neecagov/regulations/SRO413(I)-2024.pdf"
+    },
+    {
+      "id": "cool-2024-wb-ifc-cooler-finance",
+      "year": 2024,
+      "date": "2024-09",
+      "institution": "World Bank & International Finance Corporation (IFC)",
+      "country_or_bloc": "Global / South Asia",
+      "tier": 2,
+      "title": "Cooler Finance: Mobilizing Investment for Sustainable Cooling in Developing Economies",
+      "takeaway": "Estimates passive cooling accounts for only ~10% of the developing-economy cooling market while South Asia's cooling market is projected to quadruple.",
+      "url": "https://documents1.worldbank.org/curated/en/099551509262413283/pdf/IDU1ecda3db0107e6148ec186fb1f47df38d81c4.pdf"
+    },
+    {
+      "id": "cool-2024-th-dede-meps",
+      "year": 2024,
+      "date": "2024-11",
+      "institution": "DEDE, Ministry of Energy, Thailand (via UNEP U4E)",
+      "country_or_bloc": "TH",
+      "tier": 1,
+      "title": "Leveraging Financial Incentives to Support the Implementation of the ASEAN Regional Roadmap: MEPS for RACs in Thailand",
+      "takeaway": "Documents mandatory TIS 2134-2565 RAC standards, January 2024 EGAT Label No. 5 with Stars, and DEDE's 70% CAPEX retrofit grants across 284 public hospitals saving 87.8 GWh.",
+      "url": "https://united4efficiency.org/wp-content/uploads/2024/11/1-DEDE-Financial-Incentive-for-EE-Thailand.pdf"
+    },
+    {
+      "id": "cool-2025-bee-dcs-roadmap",
+      "year": 2025,
+      "date": "2025-01",
+      "institution": "Bureau of Energy Efficiency (BEE) & GIZ India",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "District Cooling Roadmap for India: Outlining Strategies for Scaling Shared Cooling Infrastructure",
+      "takeaway": "Documents room ACs driving 40-60% of peak urban electricity loads during hottest hours and diagnoses India's regulatory vacuum for district cooling (cleaned URL).",
+      "url": "https://beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf"
+    },
+    {
+      "id": "cool-2025-wb-cooler-bangkok",
+      "year": 2025,
+      "date": "2025-03",
+      "institution": "World Bank",
+      "country_or_bloc": "TH",
+      "tier": 2,
+      "title": "Shaping a Cooler Bangkok: Tackling Urban Heat for a More Livable City",
+      "takeaway": "Quantifies nighttime temperatures in dense Bangkok core districts up to 6°C hotter than outlying green areas, overlapping directly with low-income vulnerable populations.",
+      "url": "https://documents1.worldbank.org/curated/en/099032525024532810/pdf/P181082-9cc5dd2a-bc60-49ed-a145-c3a8621dc1f4.pdf"
+    },
+    {
+      "id": "cool-2025-sg-nea-chiller-mees",
+      "year": 2025,
+      "date": "2025-04",
+      "institution": "National Environment Agency (NEA), Singapore",
+      "country_or_bloc": "SG",
+      "tier": 1,
+      "title": "Aligned 0.63 kW/RT MEES for Water-Cooled Chilled Water Systems in New Industrial Facilities (effective 1 Apr 2026)",
+      "takeaway": "Harmonizes mandatory 0.63 kW/RT industrial space-cooling chiller efficiency floor with BCA commercial codes from 1 April 2026.",
+      "url": "https://www.reach.gov.sg/latest-happenings/public-consultations/2024/proposed-changes-to-mees-for-water-cooled-chilled-water-systems-used-for-space-cooling-in-new-industrial-facilities/"
+    },
+    {
+      "id": "cool-2025-voltas-annual-report",
+      "year": 2025,
+      "date": "2025-05",
+      "institution": "Voltas Limited",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "Voltas Limited Annual Report 2024-2025",
+      "takeaway": "Audited filing confirming India's No. 1 RAC brand posted ₹15,413 crore operating revenue and ₹1,191 crore PBT across 30,000+ touchpoints.",
+      "url": "https://www.voltas.in/file-uploads/financial-snapshot/Annual-reports/VoltasAnnualReport2024-2025.pdf"
+    },
+    {
+      "id": "cool-2025-derc-tpddl-dsm",
+      "year": 2025,
+      "date": "2025-06",
+      "institution": "Delhi Electricity Regulatory Commission (DERC)",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "Order in Petition No. 64/2024: Tata Power-DDL Replacement Scheme for Non-5 Star ACs and BLDC Fans",
+      "takeaway": "Approves 100% buyback rebates pegged to avoidable Average Power Purchase Cost (815 kWh/AC and 141 kWh/30W BLDC fan) with mandatory eco-friendly disposal.",
+      "url": "https://www.derc.gov.in/sites/default/files/Order%20in%20Petition%20No.%2064_2024%20-%2018.06.2025.pdf"
+    },
+    {
+      "id": "cool-2025-bee-labelling-gazette",
+      "year": 2025,
+      "date": "2025-07",
+      "institution": "Bureau of Energy Efficiency (BEE), India",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "Draft BEE (Particulars and Manner of their Display on Labels) Repeal Regulations, 2025",
+      "takeaway": "Updates India's mandatory Standards & Labelling architecture with QR-code verification across room ACs, chillers, and electric ceiling fans.",
+      "url": "https://egazette.gov.in/WriteReadData/2025/264679.pdf"
+    },
+    {
+      "id": "cool-2025-ieefa-india-peak-power",
+      "year": 2025,
+      "date": "2025-07",
+      "institution": "Institute for Energy Economics and Financial Analysis (IEEFA)",
+      "country_or_bloc": "IN",
+      "tier": 3,
+      "title": "Meeting India's Peak Power Demand with Clean Energy",
+      "takeaway": "Documents India's bifurcated dual load peaks (3 PM solar-served vs. 9-11 PM non-solar AC peak) forcing coal dispatch and evening wholesale price spikes.",
+      "url": "https://ieefa.org/sites/default/files/2025-07/Meeting%20India%E2%80%99s%20Peak%20Power%20Demand%20with%20Clean%20Energy_0.pdf"
+    },
+    {
+      "id": "cool-2025-vn-ncap",
+      "year": 2025,
+      "date": "2025-08",
+      "institution": "Government of Viet Nam & Energy Transition Partnership (ETP/UNOPS)",
+      "country_or_bloc": "VN",
+      "tier": 2,
+      "title": "Viet Nam National Cooling Action Plan (NCAP) Summary",
+      "takeaway": "Targets R-290 propane adoption (5% by 2030, 80% by 2050), 20% refrigerant recovery by 2030, and 80% HFC cuts by 2045 as cooling reaches 25.2% of power supply.",
+      "url": "https://www.energytransitionpartnership.org/wp-content/uploads/2025/08/NCAP_Final_National-Cooling-Action-Plan-Summary_EN.pdf"
+    },
+    {
+      "id": "cool-2025-unep-global-cooling-watch",
+      "year": 2025,
+      "date": "2025-11",
+      "institution": "UNEP & Cool Coalition",
+      "country_or_bloc": "Global",
+      "tier": 2,
+      "title": "Global Cooling Watch 2025: The Free Degrees — How Sustainable, Passive-First Cooling Can Save Lives, Money and Food",
+      "takeaway": "Projects global cooling capacity tripling from 22 TW to 68 TW by 2050; shows a passive-first Sustainable Cooling Pathway cuts emissions 64% (97% with clean grids) and saves $17 trillion in electricity.",
+      "url": "https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf"
+    },
+    {
+      "id": "cool-2025-ceew-ac-technician-skilling",
+      "year": 2025,
+      "date": "2025-11",
+      "institution": "Council on Energy, Environment and Water (CEEW)",
+      "country_or_bloc": "IN",
+      "tier": 3,
+      "title": "Formalising India's AC Technician Training and Certification for Climate-Resilient Servicing",
+      "takeaway": "Projects India's RAC stock reaching 345M by 2037 and 956M by 2047, requiring skilled A2L/A3 technicians to scale from 0.37M to 2.0M by 2037 (₹2,200 crore skilling need).",
+      "url": "https://www.ceew.in/sites/default/files/ceew-building-resilience-in-room-air-conditioning-sector.pdf"
+    },
+    {
+      "id": "cool-2025-clasp-india-iseer-2026",
+      "year": 2025,
+      "date": "2025-11",
+      "institution": "CLASP",
+      "country_or_bloc": "IN",
+      "tier": 3,
+      "title": "India Raises AC Efficiency Amid Growing Demand",
+      "takeaway": "Analyzes BEE Notification S.O. 3984(E) (Jan 2026 & Jan 2028 ISEER ratchets), projecting 8-10 GW peak load avoidance by 2030 and $12B/yr consumer savings.",
+      "url": "https://www.clasp.ngo/about/insights/india-raises-ac-efficiency-amid-growing-demand/"
+    },
+    {
+      "id": "cool-2025-bee-chiller-gazette",
+      "year": 2025,
+      "date": "2025-12",
+      "institution": "Bureau of Energy Efficiency (BEE), India",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "Gazette Notification Amending Star Rating Levels for Water-Cooled and Air-Cooled Chillers (IS 16590)",
+      "takeaway": "Mandates stricter revised ISEER star-rating bands for commercial chillers effective 1 July 2026 through 31 December 2029.",
+      "url": "https://egazette.gov.in/WriteReadData/2025/268959.pdf"
+    },
+    {
+      "id": "cool-2026-niti-buildings-netzero",
+      "year": 2026,
+      "date": "2026-02",
+      "institution": "NITI Aayog, Government of India",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "Scenarios Towards Viksit Bharat and Net Zero: Sectoral Insights — Buildings",
+      "takeaway": "Links BEE's consolidated ECSBC 2024 and Eco-Niwas Samhita 2024 building codes to India's residential and commercial cooling decarbonization pathways (cleaned URL).",
+      "url": "https://www.niti.gov.in/sites/default/files/2026-02/Scenarios-Towards-Viksit-Bharat-and-Net-Zero-Sectoral-Insights-Buildings.pdf"
+    },
+    {
+      "id": "cool-2026-iea-india-night-cooling",
+      "year": 2026,
+      "date": "2026-06",
+      "institution": "International Energy Agency (IEA)",
+      "country_or_bloc": "IN",
+      "tier": 2,
+      "title": "India's Electricity Demand Grows at Night: Managing Rising Cooling Demand",
+      "takeaway": "Quantifies India's peak demand surge past 270 GW in mid-May 2026, showing space cooling drives up to one-third of total demand on hot summer nights when solar PV is offline.",
+      "url": "https://www.iea.org/commentaries/india-s-electricity-demand-grows-at-night-managing-rising-cooling-demand"
+    },
+    {
+      "id": "cool-2026-iecc-berkeley-india-ac",
+      "year": 2026,
+      "date": "2026-06",
+      "institution": "India Energy & Climate Center (IECC), UC Berkeley",
+      "country_or_bloc": "IN",
+      "tier": 3,
+      "title": "Beating the Heat: How Air Conditioner Efficiency Standards Help India Avert Power Shortages and Cut Consumer Bills",
+      "takeaway": "Warns India's AC peak load (60-70 GW) will hit 120 GW by 2030 and risks 2028 shortages unless MEPS ratchets to ISEER 5.3 (2030) and 6.7 (2033), avoiding $80B in power infrastructure (cleaned URL).",
+      "url": "https://iecc.gspp.berkeley.edu/resources/reports/beating-the-heat-ac-efficiency-standards/"
+    },
+    {
+      "id": "cool-2026-ace-asean-gpp-rac",
+      "year": 2026,
+      "date": "2026-07",
+      "institution": "ASEAN Centre for Energy (ACE)",
+      "country_or_bloc": "ASEAN",
+      "tier": 2,
+      "title": "Transforming ASEAN's Room Air-Conditioner Market Through Green Public Procurement (Policy Brief No. 9)",
+      "takeaway": "Compiles verified June 2026 ASEAN-6 CSPF MEPS floors against the 6.09 Wh/Wh target, projects RAC demand rising to 304 TWh by 2040, and audits e-procurement readiness.",
+      "url": "https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Transforming%20ASEAN%E2%80%99s%20Room%20Air-Conditioner%20Market%20through%20Green%20Public%20Procurement_NWJsYdaMRRkCOfkeT7F6n00Nt07Gagztc4TQO4UK.pdf"
+    },
+    {
+      "id": "cool-2026-eesl-corporate-presentation",
+      "year": 2026,
+      "date": "2026-08",
+      "institution": "Energy Efficiency Services Limited (EESL)",
+      "country_or_bloc": "IN",
+      "tier": 1,
+      "title": "EESL Corporate Presentation (27 August 2026)",
+      "takeaway": "Official tally showing 36.87 crore LEDs and 23.59 lakh fans vs. only 3,146 Super-Efficient ACs sold—highlighting the stronger equity leverage of E-NIRMAN's ₹6,999 PMAY bundle (5 lakh Andhra Pradesh homes).",
+      "url": "https://events.development.asia/system/files/materials/2026/09/05-eesl-corporate-presentation_27082026_0.pdf"
+    },
+    {
+      "id": "cool-2026-sg-bca-mei-regime",
+      "year": 2026,
+      "date": "2026-09",
+      "institution": "Building and Construction Authority (BCA), Singapore",
+      "country_or_bloc": "SG",
+      "tier": 1,
+      "title": "Mandatory Energy Improvement (MEI) Regime",
+      "takeaway": "Details statutory mandate (effective 30 Sep 2025) compelling energy-intensive existing buildings >=5,000 m² GFA to audit and cut EUI by 10% within three years.",
+      "url": "https://www1.bca.gov.sg/sustainability/legislation-on-environmental-sustainability-for-buildings/existing-buildings/mandatory-energy-improvement-mei-regime/"
+    }
+  ]
+}
