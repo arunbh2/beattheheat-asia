@@ -91,6 +91,7 @@ Questions drawn from the lines above, for city and district teams, health worker
 - Whether the district's standard operating procedures name who opens cooling centres and reserves hospital beds, and from which date, before temperatures pass 45 °C.
 - How heatstroke cases are counted from 1 March, and whether those counts reach the people planning for outdoor workers.
 - Whether work hours for outdoor workers can shift on orange and red alert days, and who pays for the hours lost.
+- Whether the wards where heatstroke cases were reported last season have drinking water, shade and a cooling centre within reach, and whether open maps such as OpenStreetMap show them; the district holds the ward figures, and a ward missing from an open map may simply not have been mapped yet.
 
 ### Where warnings come from
 

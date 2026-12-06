@@ -48,6 +48,7 @@ const CITY = {
       "Whether the district's standard operating procedures name who opens cooling centres and reserves hospital beds, and from which date, before temperatures pass 45 °C.",
       "How heatstroke cases are counted from 1 March, and whether those counts reach the people planning for outdoor workers.",
       "Whether work hours for outdoor workers can shift on orange and red alert days, and who pays for the hours lost.",
+      "Whether the wards where heatstroke cases were reported last season have drinking water, shade and a cooling centre within reach, and whether open maps such as OpenStreetMap show them; the district holds the ward figures, and a ward missing from an open map may simply not have been mapped yet.",
     ],
   },
   nanded: {
@@ -59,7 +60,7 @@ const CITY = {
     shared: ["season", "marathwada", "smaller", "ncdc"],
     check: [
       "How full the reservoirs and lakes that serve the city are at the end of the monsoon, and what the water plan is if the hot season starts with low stocks.",
-      "Whether drinking water points and tanker routes are mapped to the wards and villages that ran short in earlier hot seasons.",
+      "Whether drinking water points and tanker routes are mapped to the wards and villages that ran short in earlier hot seasons, and whether open maps such as OpenStreetMap show those water points.",
       "Whether the 2016 heat action plan is still in use, and who holds it now.",
     ],
   },
@@ -74,6 +75,7 @@ const CITY = {
     check: [
       "Whether the heat action plan the climate action plan recommends can be passed by the general board before the next hot season, and who leads it.",
       "Which informal settlements have shade, drinking water and a cooling centre within reach, as the cooling centre guidelines describe.",
+      "Whether the wards where heat-related illnesses were reported last season have drinking water, shade and a cooling centre within reach, and whether open maps such as OpenStreetMap show them; the city holds the ward figures, and a ward missing from an open map may simply not have been mapped yet.",
       "What banana growers and farm workers are told when an alert is issued, and through whom.",
     ],
   },

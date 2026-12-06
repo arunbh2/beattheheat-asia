@@ -92,6 +92,7 @@ Questions drawn from the lines above, for city and district teams, health worker
 
 - Whether the heat action plan the climate action plan recommends can be passed by the general board before the next hot season, and who leads it.
 - Which informal settlements have shade, drinking water and a cooling centre within reach, as the cooling centre guidelines describe.
+- Whether the wards where heat-related illnesses were reported last season have drinking water, shade and a cooling centre within reach, and whether open maps such as OpenStreetMap show them; the city holds the ward figures, and a ward missing from an open map may simply not have been mapped yet.
 - What banana growers and farm workers are told when an alert is issued, and through whom.
 
 ### Where warnings come from

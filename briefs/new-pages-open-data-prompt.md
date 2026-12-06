@@ -33,7 +33,7 @@ So the question is: **which open, keyless datasets and APIs would let each page 
 |---|---|---|---|
 | Workplace heat law | ILO NORMLEX ratifications (C155, C187, C184 agriculture, C189 domestic work, C193 platform economy) | "Where this country stands on the conventions behind heat at work", dated, per country | Ratification is not national law or enforcement |
 | | ILOSTAT SDMX API (already used): occupational injuries, informal employment, hours, outdoor-heavy sectors' share of jobs | How many workers the rules may not reach | Already a feed; extend, do not duplicate |
-| | Open-Meteo archive (already used for city heat): hours above a WBGT estimate per month for covered cities | "How many working hours were hot enough to matter last season" | Estimate, labelled; no heat-stress level shown beside it (existing rule) |
+| | ~~Open-Meteo archive: hours above a WBGT estimate~~ | Dropped (6 December 2026): counting hours above a level shows a heat-stress level beside an estimate, which the city heat rules exclude, and each city page already carries 35 years of hot days and warm nights from ERA5-Land (`data/city-history/`) | - |
 | Corporate ESG | GLEIF LEI API | Which named entities in the page's sources exist as legal entities and where | No company is rated or compared |
 | | CDP open data portal (Socrata) | Whether disclosures that mention physical heat risk exist, by country, as published | Self-reported; count disclosures, never score them |
 | | World Bank Sovereign ESG data (API) | Country context for the "S" in ESG (labour, health) | Indicators are not ratings of a country |
@@ -65,8 +65,10 @@ So the question is: **which open, keyless datasets and APIs would let each page 
 - A short "Data used here" list under the sources, linking `/sources/open-data/`.
 
 ### Thin records first (decided 6 December 2026; the owner left it to judgement)
-- Every city-level feed (Open-Meteo cooling degree days and working hours above a WBGT estimate, OpenStreetMap tags, GHSL urban centres, NASA POWER at foodshed points) covers every city in `LIVE_CITIES` from its first run, Akola, Nanded and Jalgaon included, and is built and checked against those three first, because their records are the thinnest.
-- On those city pages a panel sits beside the record, never in place of it: an open figure is labelled modelled or tagged and dated, and never fills a "Not found yet" line about what the sources say (a modelled count of hot hours is not a finding that heat reaches outdoor workers).
+- Every city-level feed (OpenStreetMap tags, GHSL urban centres, NASA POWER at foodshed points) covers every city in `LIVE_CITIES` from its first run, Akola, Nanded and Jalgaon included, and is built and checked against those three first, because their records are the thinnest.
+- On those city pages a panel sits beside the record, never in place of it: an open figure is labelled modelled or tagged and dated, and never fills a "Not found yet" line about what the sources say (a modelled count of hot days is not a finding that heat reaches outdoor workers).
+- Open figures are never set beside reported cases (heatstroke counts and deaths) as a pair: side by side reads as cause and effect. Reported cases stay in the city's checked lines; an open figure sits in its own panel with what it is not.
+- First step (begun 6 December 2026): `research/2026-12/page-open-data/candidates.json`, `probe.js` and `.github/workflows/open-data-probe.yml` record what each candidate answers from GitHub's runners in `probes.json`. An answer is not a licence.
 - Country panels show India's figures on the three city pages with the line "These figures are for India as a whole, not for [city]".
 - `tools/check-page-data.js` fails if any covered city is missing from a city-level feed, or if a thin-record line changes because a panel was added.
 
