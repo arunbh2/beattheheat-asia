@@ -1,0 +1,61 @@
+{
+ "_meta": {
+  "feed": "osm-places",
+  "title": "Places tagged in OpenStreetMap, by city",
+  "source": "OpenStreetMap contributors, read through the Overpass API",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "Open Database Licence (ODbL) 1.0; © OpenStreetMap contributors",
+  "cadence": "monthly",
+  "coverage_note": "Counts what volunteers and local mappers have tagged within 5 km of each city's centre, not what exists: tagging depends on who has mapped a place, so a low count describes the map, not the city. There is no agreed tag for cooling centres, so none are counted, and a tag says nothing about whether a place is open, free, working or reachable. Each city appears on its own page only, never side by side.",
+  "status": "ok",
+  "stale": false,
+  "fetched_at": "2026-12-06T13:03:55Z",
+  "checked_at": "2026-12-06T13:03:55Z",
+  "record_count": 1
+ },
+ "kinds": [
+  {
+   "id": "drinking_water",
+   "label": "Drinking water points",
+   "tag": "amenity=drinking_water or water_point"
+  },
+  {
+   "id": "toilets",
+   "label": "Public toilets",
+   "tag": "amenity=toilets"
+  },
+  {
+   "id": "shelter",
+   "label": "Shelters",
+   "tag": "amenity=shelter"
+  },
+  {
+   "id": "park",
+   "label": "Parks",
+   "tag": "leisure=park"
+  },
+  {
+   "id": "health",
+   "label": "Hospitals and clinics",
+   "tag": "amenity=hospital or clinic"
+  }
+ ],
+ "data": [
+  {
+   "city": "hyderabad",
+   "name": "Hyderabad",
+   "country": "India",
+   "lat": 17.39,
+   "lon": 78.49,
+   "radius_km": 5,
+   "map_as_of": "2026-12-06",
+   "counts": {
+    "drinking_water": 4,
+    "toilets": 17,
+    "shelter": 0,
+    "park": 306,
+    "health": 356
+   }
+  }
+ ]
+}
