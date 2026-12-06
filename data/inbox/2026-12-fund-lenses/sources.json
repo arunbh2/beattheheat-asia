@@ -1,0 +1,911 @@
+[
+ {
+  "type": "source",
+  "id": "fin-2015-ph-ic-cl53-microagri",
+  "title": "Circular Letter No. 2015-53: Parametric MicroAgri Insurance Rules",
+  "publisher": "Insurance Commission (Republic of the Philippines)",
+  "year": 2015,
+  "kind": "Official document",
+  "url": "https://www.insurance.gov.ph/wp-content/uploads/2022/11/CL2015_53.pdf",
+  "expect": [
+   "Temperature (degrees Celcius)",
+   "Relative humidity (percentage)",
+   "fallback mechanism to determine the trigger",
+   "claims shall be payable within ten (10) working days"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2020-mckinsey-india-heat",
+  "title": "Will India get too hot to work?",
+  "publisher": "McKinsey Global Institute (MGI)",
+  "year": 2020,
+  "kind": "Independent research",
+  "url": "https://www.mckinsey.com/capabilities/sustainability/our-insights/will-india-get-too-hot-to-work",
+  "expect": [
+   "Will India get too hot to work"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2023-wb-gcf-cooling-facility",
+  "title": "Financing Sustainable Cooling: World Bank-GCF $880M Sustainable Cooling Facility",
+  "publisher": "World Bank (ESMAP) & Green Climate Fund (GCF)",
+  "year": 2023,
+  "kind": "Multilateral, industry or company report",
+  "url": "https://www.esmap.org/news/world-bank-mobilizes-usd157-million-clean-cooling-green-climate-fund",
+  "expect": [
+   "Financing Sustainable Cooling"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2023-bb-sfd-policy",
+  "title": "Sustainable Finance Policy for Banks and Financial Institutions (SFD Circular No. 03, Oct 2023)",
+  "publisher": "Bangladesh Bank (Sustainable Finance Department)",
+  "year": 2023,
+  "kind": "Official document",
+  "url": "https://www.bb.org.bd/mediaroom/circulars/gbcrd/oct222023sfd03new.pdf",
+  "expect": [
+   "Heat and temperature management",
+   "Air ventilation and circulation efficiency",
+   "Sustainable Finance target is 20% of total loan disbursement",
+   "Refinance Scheme for Environment Friendly Products/Projects/Initiatives (BDT 04 billion)"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2024-rbi-climate-vast",
+  "title": "RBI Bulletin Article: Climate VAST / Climate Stress Testing Pilot",
+  "publisher": "Reserve Bank of India (RBI)",
+  "year": 2024,
+  "kind": "Official document",
+  "url": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=22327",
+  "expect": [
+   "floods, heatwaves, landslides, storms, and wildfires",
+   "chosen physical risk hazards, i.e., Flood and Cyclone"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2024-ifc-tabreed-asia",
+  "title": "IFC Project Disclosure #44700: Tabreed District Cooling Company (Tabreed Asia)",
+  "publisher": "International Finance Corporation (IFC)",
+  "year": 2024,
+  "kind": "Official document",
+  "url": "https://disclosures.ifc.org/project-detail/SII/44700/tabreed-district-cooling-company",
+  "expect": [
+   "equity investment of US$25 million by IFC for a 25% stake in a District Cooling Company",
+   "around 90,000 refrigeration tons (RT) of cooling capacity"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2024-bnm-crst-methodology",
+  "title": "Climate Risk Stress Testing (CRST) Methodology Paper V3.0",
+  "publisher": "Bank Negara Malaysia (BNM)",
+  "year": 2024,
+  "kind": "Official document",
+  "url": "https://www.bnm.gov.my/documents/20124/938039/CRST_Methodolgy_paper_V3.0.pdf",
+  "expect": [
+   "heatwaves, landslides, floods, wildfires and storms",
+   "repayment ability, collateral value, or loan recovery",
+   "probability of default (e.g., loss of income)",
+   "correlation between near-surface air temperature, heat waves, and mortality rates"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2024-gcf-avaana-sap037",
+  "title": "SAP037: Avaana Sustainability Fund ($135M total; $24.5M GCF equity anchor)",
+  "publisher": "Green Climate Fund (GCF) & SIDBI",
+  "year": 2024,
+  "kind": "Official document",
+  "url": "https://www.greenclimate.fund/portfolio/projects/sap037",
+  "expect": [
+   "SAP037: Avaana Sustainability Fund",
+   "Under implementation"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2024-gcf-sidbi-fp241",
+  "title": "FP241: Financing Mitigation and Adaptation Projects (FMAP) in Indian MSMEs ($215.6M GCF)",
+  "publisher": "Green Climate Fund (GCF) & SIDBI",
+  "year": 2024,
+  "kind": "Official document",
+  "url": "https://www.greenclimate.fund/portfolio/projects/fp241",
+  "expect": [
+   "Financing Mitigation and Adaptation Projects (FMAP) in Indian MSMEs"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2024-gic-sp-reit-heat",
+  "title": "Integrating Climate Adaptation into Physical Risk Models",
+  "publisher": "GIC & S&P Global Sustainable1",
+  "year": 2024,
+  "kind": "Independent research",
+  "url": "https://www.gic.com.sg/thinkspace/sustainability/integrating-climate-adaptation-into-physical-risk-models/",
+  "expect": [
+   "could cost up to US$559 billion by 2050",
+   "28% of real estate asset value in the S&P Global REIT Index",
+   "89% of S&P REIT Index constituent assets will be materially exposed to extreme heat"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2024-crisil-mfi-heat",
+  "title": "For MFIs, asset-quality hiccups to lift credit cost, curb profitability",
+  "publisher": "CRISIL Ratings",
+  "year": 2024,
+  "kind": "Independent research",
+  "url": "https://www.crisilratings.com/en/home/newsroom/press-releases/2024/09/for-mfis-asset-quality-hiccups-to-lift-credit-cost-curb-profitability.html",
+  "expect": [
+   "elections and intense heat wave",
+   "collection efficiency dropping to ~96%"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2024-adb-ifcap",
+  "title": "Innovative Finance Facility for Climate in Asia and the Pacific (IF-CAP)",
+  "publisher": "Asian Development Bank (ADB)",
+  "year": 2024,
+  "kind": "Multilateral, industry or company report",
+  "url": "https://www.adb.org/what-we-do/funds/ifcap",
+  "expect": [
+   "For every $1 of guarantees, ADB will be able to accelerate up to $5"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2024-ngfs-phase5",
+  "title": "NGFS Phase V Long-Term Climate Scenarios Technical Documentation",
+  "publisher": "Network for Greening the Financial System (NGFS)",
+  "year": 2024,
+  "kind": "Official document",
+  "url": "https://www.ngfs.net/system/files/import/ngfs/media/2024/11/20/ngfs_climate_scenarios_technical_documentation.pdf",
+  "expect": [
+   "NGFS Phase V Long-Term"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2024-brac-econometrica",
+  "title": "Randomized Evaluation of Guaranteed Emergency Credit After Climate Shocks (Flood Precedent)",
+  "publisher": "BRAC / Econometrica",
+  "year": 2024,
+  "kind": "Independent research",
+  "url": "https://onlinelibrary.wiley.com/doi/full/10.3982/ECTA19127",
+  "expect": [
+   "Randomized Evaluation of Guaranteed"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2024-uob-sustainability",
+  "title": "UOB Sustainability Report 2024",
+  "publisher": "United Overseas Bank (UOB)",
+  "year": 2024,
+  "kind": "Multilateral, industry or company report",
+  "url": "https://www.uobgroup.com/investor-relations/assets/pdfs/investor/annual/uob-sustainability-report-2024.pdf",
+  "expect": [
+   "such as heat waves, typhoons, floods and bushfires",
+   "heat waves could have wide-ranging economic effects",
+   "bottom-up climate stress test modelling approach in 2022"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2024-bot-annual-report",
+  "title": "Bank of Thailand Annual Report 2024",
+  "publisher": "Bank of Thailand (BOT)",
+  "year": 2024,
+  "kind": "Official document",
+  "url": "https://www.bot.or.th/content/dam/bot/documents/en/research-and-publications/reports/annual-report/AnnualReport_2024Eng.pdf",
+  "expect": [
+   "initial pilot test in 2024 focused on physical risk and involved 11 banks",
+   "severe and sudden major flooding in 2030"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2025-rbi-psl-master-directions",
+  "title": "Master Directions — Priority Sector Lending (PSL) – Targets and Classification Directions, 2025 (updated Sep 2026)",
+  "publisher": "Reserve Bank of India (RBI)",
+  "year": 2025,
+  "kind": "Official document",
+  "url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12799",
+  "expect": [
+   "Total Priority Sector 40 per cent of ANBC",
+   "categories under priority sector are as follows"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2025-iais-application-paper",
+  "title": "Application Paper on the Supervision of Climate-Related Risks in the Insurance Sector",
+  "publisher": "International Association of Insurance Supervisors (IAIS)",
+  "year": 2025,
+  "kind": "Official document",
+  "url": "https://www.iais.org/2025/04/iais-publishes-comprehensive-application-paper-on-the-supervision-of-climate-related-risks-in-the-insurance-sector/",
+  "expect": [
+   "Application Paper on the"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2025-gallagherre-ils",
+  "title": "Insurance-Linked Securities (ILS) Market Report (as of April 1, 2025)",
+  "publisher": "Gallagher Re / Gallagher Securities",
+  "year": 2025,
+  "kind": "Multilateral, industry or company report",
+  "url": "https://www.ajg.com/gallagherre/news-and-insights/insurance-linked-securities/",
+  "expect": [
+   "Insurance-Linked Securities"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2025-celcius-series-b",
+  "title": "Celcius Logistics raises INR 250 Crore Series B to expand Indian cold-chain network",
+  "publisher": "Celcius Logistics (Eurazeo / Omnivore)",
+  "year": 2025,
+  "kind": "Independent research",
+  "url": "https://www.biospectrumindia.com/public/news/16/26081/celcius-logistics-raises-rs-250-cr-in-series-b-funding-to-expand-cold-chain-network.html",
+  "expect": [
+   "Celcius Logistics raises Rs 250 Cr in Series B funding to expand cold chain network"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2025-bcbs-voluntary-disclosure",
+  "title": "A framework for the voluntary disclosure of climate-related financial risks",
+  "publisher": "Basel Committee on Banking Supervision (BCBS / BIS)",
+  "year": 2025,
+  "kind": "Official document",
+  "url": "https://www.bis.org/publications/framework-the-voluntary-disclosure-climate-related-financial-risks",
+  "expect": [
+   "A framework for the voluntary disclosure of climate-related financial risks"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2025-mfin-micro-matters",
+  "title": "Micro Matters — Macro View FY2024-25",
+  "publisher": "Microfinance Institutions Network (MFIN)",
+  "year": 2025,
+  "kind": "Independent research",
+  "url": "https://mfinindia.org/assets/upload_image/publications/Studies/MFIN%20Micro%20Matter%20-%20Macro%20View%202024-25.pdf",
+  "expect": [
+   "A combination of heatwave",
+   "long and extreme heatwave during the first quarter of FY 2024-25"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2025-actis-bbp-acquisition",
+  "title": "Actis acquires leading Asia cooling systems energy efficiency provider bbp",
+  "publisher": "Actis",
+  "year": 2025,
+  "kind": "Official document",
+  "url": "https://www.act.is/2025/07/22/actis-acquires-leading-asia-cooling-systems-energy-efficiency-provider-bbp/",
+  "expect": [
+   "Actis acquires",
+   "more than 400,000 RT of cooling systems optimised across 9 markets",
+   "Space cooling typically consumes up to 60%"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2025-irdai-rsso-circular",
+  "title": "Master Circular on Rural, Social Sector and Motor Third Party Obligations, 2025 (Ref: IRDAI/NL/CIR/RSS/85/07/2025)",
+  "publisher": "Insurance Regulatory and Development Authority of India (IRDAI)",
+  "year": 2025,
+  "kind": "Official document",
+  "url": "https://teamleaseregtech.com/updates/article/45000/master-circular-on-rural-social-sector-and-motor-third-party-obligatio/",
+  "expect": [
+   "collectively cover 25,000 GPs",
+   "the target increases to 50,000 GPs"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2025-bb-climate-risk-guideline",
+  "title": "Climate Risk Management Guideline for Banks and Finance Companies (SFD Circular No. 01, Nov 2025)",
+  "publisher": "Bangladesh Bank",
+  "year": 2025,
+  "kind": "Official document",
+  "url": "https://www.bb.org.bd/mediaroom/circulars/gbcrd/nov062025sfd01e.pdf",
+  "expect": [
+   "cyclones, flooding, droughts, heat stress",
+   "physical risks (e.g., floods, cyclones, heatwaves)",
+   "impair asset quality, reduce collateral values"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2025-asean-taxonomy-v4",
+  "title": "ASEAN Taxonomy for Sustainable Finance Version 4 (Complete Sectoral Release)",
+  "publisher": "ASEAN Taxonomy Board",
+  "year": 2025,
+  "kind": "Official document",
+  "url": "https://asean.org/asean-taxonomy-board-releases-complete-version-of-asean-taxonomy-for-sustainable-finance/",
+  "expect": [
+   "ASEAN Taxonomy for Sustainable"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2025-rbi-climate-master-directions",
+  "title": "Commercial Banks — Climate Finance and Management of Climate Change Risks Directions, 2025 (updated Oct 2026)",
+  "publisher": "Reserve Bank of India (RBI)",
+  "year": 2025,
+  "kind": "Official document",
+  "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13138",
+  "expect": [
+   "other than Small Finance Banks, Payment Banks, and Local Area Banks"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2025-sbp-fsd-circular-01",
+  "title": "FSD Circular No. 01 of 2025: Binding Climate Stress Testing Guidelines",
+  "publisher": "State Bank of Pakistan (SBP)",
+  "year": 2025,
+  "kind": "Official document",
+  "url": "https://www.sbp.org.pk/circulars/fsd-circular-no-01-of-2025",
+  "expect": [
+   "FSD Circular No. 01"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2025-pidg-august-energy-sea",
+  "title": "PIDG and August Energy $30M Southeast Asia EaaS/CaaS Platform (expanded with $25M India commitment in Dec 2026)",
+  "publisher": "Private Infrastructure Development Group (PIDG) & August Energy",
+  "year": 2025,
+  "kind": "Official document",
+  "url": "https://pidg.org/pidg-august-energy-30-million-platform-eaas/",
+  "expect": [
+   "PIDG and August Energy launch USD 30 million platform",
+   "energy-as-a-service across Southeast Asia"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2025-adb-ventures-fund-2",
+  "title": "ADB Ventures Investment Fund 2 (VIF2, $47M first close)",
+  "publisher": "Asian Development Bank (ADB Ventures)",
+  "year": 2025,
+  "kind": "Multilateral, industry or company report",
+  "url": "https://www.adb.org/what-we-do/funds/adb-ventures-investment-fund-2",
+  "expect": [
+   "invests in early-stage, technology-driven companies that enhance climate resilience",
+   "up to $4 million per investment",
+   "mobilize at least $200 million in private capital"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2026-mas-transition-planning",
+  "title": "Guidelines on Environmental Risk Management — Transition Planning (Banks, Insurers & Asset Managers)",
+  "publisher": "Monetary Authority of Singapore (MAS)",
+  "year": 2026,
+  "kind": "Official document",
+  "url": "https://www.mas.gov.sg/news/media-releases/2026/guidelines-on-transition-planning",
+  "expect": [
+   "Guidelines on Environmental Risk"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2026-ilo-sewa-resilience",
+  "title": "SEWA's Journey Towards Climate Resilience (2025-26 Multi-Peril Parametric Review)",
+  "publisher": "International Labour Organization (ILO) & SEWA",
+  "year": 2026,
+  "kind": "Multilateral, industry or company report",
+  "url": "https://www.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final_1.pdf",
+  "expect": [
+   "covered 21,000 members from 25 April 2025 to 24 April 2026",
+   "The premium was ₹633 (US$ 7.44) per member",
+   "corresponding to a loss ratio of about 71 per cent",
+   "The product covered 225,000 informal women workers across 34 districts",
+   "A cyclone layer was added for 51,000 members",
+   "yielding a loss ratio of approximately 2.27 per cent"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2026-ojk-cbra-crms",
+  "title": "Climate Risk and Banking Resilience Assessment (CBRA 2026) & CRMS Banking Guideline 2026",
+  "publisher": "Otoritas Jasa Keuangan (OJK, Indonesia)",
+  "year": 2026,
+  "kind": "Official document",
+  "url": "https://ojk.go.id/en/Publikasi/Roadmap-dan-Pedoman/Perbankan/Pages/Climate-Risk-and-Banking-Resilience-Assessment-2026.aspx",
+  "expect": [
+   "Climate Risk and Banking Resilience Assessment (CBRA)",
+   "resilience against transition and physical risks"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2026-cornell-gli-garments",
+  "title": "Six Seasons, Four Summers: Extreme Heat and Garment Factory Adaptation in Bangladesh",
+  "publisher": "Cornell Global Labor Institute (GLI) & Schroders",
+  "year": 2026,
+  "kind": "Independent research",
+  "url": "https://www.ilr.cornell.edu/sites/default/files-d8/2026-09/gli-six-seasons-four-summers-executive-summary-sep-2026.pdf",
+  "expect": [
+   "associated with an average 4.1% loss in",
+   "USD 239 million in capital expenditure",
+   "the average payback period is 4.4 years"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fin-2026-earthshot-mht",
+  "title": "Mahila Housing Trust — The Earthshot Prize 2026 Finalist Profile",
+  "publisher": "Mahila Housing Trust (MHT) / The Earthshot Prize",
+  "year": 2026,
+  "kind": "Independent research",
+  "url": "https://earthshotprize.org/winners-finalists/mahila-housing-trust/",
+  "expect": [
+   "The Earthshot Prize 2026 Finalist",
+   "lower indoor temperatures by up to 5°C",
+   "49,000 women across Delhi and Gujarat have received this insurance"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2023-cpr-hap-audit",
+  "title": "How Is India Adapting to Heatwaves? An Assessment of Heat Action Plans",
+  "publisher": "Centre for Policy Research (CPR)",
+  "year": 2023,
+  "kind": "Independent research",
+  "url": "https://www.preventionweb.net/publication/how-india-adapting-heatwaves-assessment-heat-action-plans-insights-transformative",
+  "expect": [
+   "How Is India Adapting"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2023-ph-coa-circular-2023-001",
+  "title": "COA Circular No. 2023-001: Audit Guidelines for CCET-Tagged Programs under the GAA",
+  "publisher": "Commission on Audit (COA), Republic of the Philippines",
+  "year": 2023,
+  "kind": "Official document",
+  "url": "https://www.coa.gov.ph/wpfd_file/coa-circular-no-2023-001-april-18-2023/",
+  "expect": [
+   "COA Circular No. 2023-001"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2023-telangana-cool-roof",
+  "title": "Telangana State Cool Roof Policy 2023-2028",
+  "publisher": "Government of Telangana (MA&UD Department)",
+  "year": 2023,
+  "kind": "Official document",
+  "url": "https://telangana.gov.in/wp-content/uploads/2023/05/Telangana-Cool-Roof-Policy-2023-2028.pdf",
+  "expect": [
+   "Telangana State Cool Roof"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2023-pk-planning-cpima",
+  "title": "Official Briefing on IMF Climate-PIMA (C-PIMA) Action Plan",
+  "publisher": "Planning Commission, Government of Pakistan",
+  "year": 2023,
+  "kind": "Official document",
+  "url": "https://pc.gov.pk/web/press/get_press/1108",
+  "expect": [
+   "Official Briefing on IMF"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2024-iki-amaravati-dcs",
+  "title": "Amaravati District Cooling System & Andhra Pradesh Cooling Transition Report",
+  "publisher": "IKI India & Andhra Pradesh Energy Transition Partners",
+  "year": 2024,
+  "kind": "Independent research",
+  "url": "https://iki-india.com/public/uploads/resources_attachments/1727691362_Amaravati%20DCS%20Report_web.pdf",
+  "expect": [
+   "32-year public-private partnership (PPP) concession, targeting a capacity of 20,000 RT",
+   "concession was signed in 2019",
+   "deliver 50% electricity demand reduction for cooling",
+   "32-year concession to develop",
+   "125,000 RT"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2025-sg-nea-mees-chiller",
+  "title": "Aligned 0.63 kW/RT MEES for Industrial Water-Cooled Chilled Water Systems (effective 1 April 2026)",
+  "publisher": "National Environment Agency (NEA), Singapore",
+  "year": 2025,
+  "kind": "Official document",
+  "url": "https://www.reach.gov.sg/latest-happenings/public-consultations/2024/proposed-changes-to-mees-for-water-cooled-chilled-water-systems-used-for-space-cooling-in-new-industrial-facilities/",
+  "expect": [
+   "Aligned 0.63 kW/RT MEES"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2025-wb-ph-ccet-audit",
+  "title": "Assessment of Philippines Climate Change Expenditure Tagging (CCET) and COA Audit Reforms",
+  "publisher": "World Bank",
+  "year": 2025,
+  "kind": "Multilateral, industry or company report",
+  "url": "https://documents1.worldbank.org/curated/en/099042925122526939/pdf/BOSIB-248d4871-e13f-4206-9814-4c6f91d43c96.pdf",
+  "expect": [
+   "local climate budget tagging was introduced in 2015"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2025-bd-mof-climate-budget",
+  "title": "Climate Financing for Sustainable Development: Budget Report 2025-26 (8th Edition)",
+  "publisher": "Finance Division, Ministry of Finance, Bangladesh",
+  "year": 2025,
+  "kind": "Official document",
+  "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/4/c8f5d5d0-3c86-4325-9a90-90821aef088d.pdf",
+  "expect": [
+   "BDT 41,208.97 crore (BDT 412.09 billion) is designated specifically for climate-related initiatives",
+   "extreme heat and cold-related diseases"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2025-tib-bd-climate-governance",
+  "title": "Executive Summary on Climate Finance Governance in Bangladesh",
+  "publisher": "Transparency International Bangladesh (TIB)",
+  "year": 2025,
+  "kind": "Independent research",
+  "url": "https://www.ti-bangladesh.org/images/2025/report/cfg/Executive-Summary-on-Climate-Finance-Governance-in-Bangladesh-En.pdf",
+  "expect": [
+   "21 out of 51 (41.2 percent were extended",
+   "average duration increasing from 1,958 to 2,978 days",
+   "Data on 891 projects under the Bangladesh Climate Change Trust"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2025-wb-16fc-drm-review",
+  "title": "Disaster Risk Management Financing in India Review (Technical Paper for 16th FC)",
+  "publisher": "World Bank (for 16th Finance Commission)",
+  "year": 2025,
+  "kind": "Multilateral, industry or company report",
+  "url": "https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/studies/commission/DRM%20Financing%20in%20India%20Review%20by%20WB.pdf",
+  "expect": [
+   "around 23.8% of funds have been utilized, as on 31st March 2024"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2025-vn-ncap",
+  "title": "Vietnam National Cooling Action Plan (NCAP) Summary",
+  "publisher": "Government of Viet Nam & Energy Transition Partnership",
+  "year": 2025,
+  "kind": "Official document",
+  "url": "https://www.energytransitionpartnership.org/wp-content/uploads/2025/08/NCAP_Final_National-Cooling-Action-Plan-Summary_EN.pdf",
+  "expect": [
+   "71.38 TWh",
+   "representing 25.2% of Vietnam",
+   "Emissions to double by 2050"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2025-id-mof-cbt-unfccc",
+  "title": "Indonesia Climate Budget Tagging (2018-2024) and BPDLH Financing Architecture",
+  "publisher": "Ministry of Finance, Republic of Indonesia",
+  "year": 2025,
+  "kind": "Official document",
+  "url": "https://unfccc.int/sites/default/files/resource/BB1.3T_indonesia.pdf",
+  "expect": [
+   "Indonesia Climate Budget Tagging"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2025-imf-cpima-handbook",
+  "title": "C-PIMA Handbook: Climate-Public Investment Management Assessment",
+  "publisher": "International Monetary Fund (IMF)",
+  "year": 2025,
+  "kind": "Multilateral, industry or company report",
+  "url": "https://www.elibrary.imf.org/display/book/9798400294105/9798400294105.pdf",
+  "expect": [
+   "C-PIMA Handbook"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2025-id-nap",
+  "title": "National Adaptation Plan (NAP) of Indonesia (2025)",
+  "publisher": "Government of Indonesia",
+  "year": 2025,
+  "kind": "Official document",
+  "url": "https://unfccc.int/sites/default/files/resource/NAP_Indonesia__2025__.pdf",
+  "expect": [
+   "National Adaptation Plan"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2025-sg-climate-vouchers",
+  "title": "Climate Friendly Households Programme (S$400 Climate Vouchers, valid to Dec 2027)",
+  "publisher": "National Environment Agency (NEA) & PUB, Singapore",
+  "year": 2025,
+  "kind": "Official document",
+  "url": "https://www.climate-friendly-households.gov.sg/about/",
+  "expect": [
+   "Climate Friendly Households Programme"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2026-in-16fc-explanatory-memo",
+  "title": "Explanatory Memorandum on the Recommendations of the Sixteenth Finance Commission (2026-31)",
+  "publisher": "Ministry of Finance, Government of India",
+  "year": 2026,
+  "kind": "Official document",
+  "url": "https://www.indiabudget.gov.in/doc/16fc.pdf",
+  "expect": [
+   "corpus of ₹2,04,401 crore for State Disaster Response Fund",
+   "₹79,406 crore for award period 2026-27 to 2030-31"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2026-in-16fc-vol1",
+  "title": "Report of the Sixteenth Finance Commission, Volume I",
+  "publisher": "Sixteenth Finance Commission, Government of India",
+  "year": 2026,
+  "kind": "Official document",
+  "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf",
+  "expect": [
+   "we have recommended the inclusion of heatwaves and lightning among the national disasters",
+   "major head (MH) 2245"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2026-in-budget-common-cooling",
+  "title": "Union Budget 2026-27: Scheme Supporting States in Common Cooling Systems",
+  "publisher": "Ministry of Finance / PIB, Government of India",
+  "year": 2026,
+  "kind": "Official document",
+  "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2222931",
+  "expect": [
+   "Chemical Parks"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2026-in-labour-advisory",
+  "title": "Nationwide Heatwave Advisory to Protect Workers and Labourers (28 April 2026)",
+  "publisher": "Ministry of Labour & Employment, Government of India",
+  "year": 2026,
+  "kind": "Official document",
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2256186&reg=3&lang=1",
+  "expect": [
+   "Issues Nationwide Heatwave Advisory to Protect Workers and Labourers",
+   "provision for rest areas and cooling of work places"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2026-imf-sri-lanka-eff",
+  "title": "Sri Lanka: Combined Fifth and Sixth Reviews Under the Extended Fund Facility (PR26/172)",
+  "publisher": "International Monetary Fund (IMF) / ADB Repository",
+  "year": 2026,
+  "kind": "Multilateral, industry or company report",
+  "url": "https://www.adb.org/sites/default/files/project-documents/56281/56281-002-ld-1180826-en.pdf",
+  "expect": [
+   "about US$695 million",
+   "restoring fuel and electricity cost-recovery pricing were met"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2026-bmc-climate-budget",
+  "title": "Mumbai Climate Budget Report FY 2026-27",
+  "publisher": "Brihanmumbai Municipal Corporation (BMC)",
+  "year": 2026,
+  "kind": "Official document",
+  "url": "https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Environment/Docs/English_CB%20FY%202026-27.pdf",
+  "expect": [
+   "an estimated ₹20,730.04 crore has been identified as climate-aligned",
+   "urban heat, urban flooding, air pollution, coastal risk, and landslides, are five key climate risks"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2026-cbga-greenpeace-budget",
+  "title": "Standing the Heat: An Analysis of Heatwave Financing in India's Union Budget",
+  "publisher": "CBGA, Greenpeace India & BARC Trust",
+  "year": 2026,
+  "kind": "Independent research",
+  "url": "https://www.greenpeace.org/static/planet4-india-stateless/2026/06/50f1c296-standing-the-heat-budget-report.pdf",
+  "expect": [
+   "tracked across 130 schemes",
+   "around 10% is allocated to schemes identified as directly relevant",
+   "India currently has no dedicated national budget framework or financial scheme"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2026-mha-sdrf-guidelines",
+  "title": "Operational Guidelines for Administration of SDRF and NDRF (2026-27 to 2030-31)",
+  "publisher": "Ministry of Home Affairs (Disaster Management Division), India",
+  "year": 2026,
+  "kind": "Official document",
+  "url": "https://ddm.andamannicobar.gov.in/docs/guidelines_sdrf.pdf",
+  "expect": [
+   "Operational Guidelines for Administration"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2026-wb-livable-future",
+  "title": "A Livable Future: Protecting Jobs and Growth from Extreme Heat in South Asia's Cities",
+  "publisher": "World Bank",
+  "year": 2026,
+  "kind": "Multilateral, industry or company report",
+  "url": "https://documents1.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf",
+  "expect": [
+   "earnings fall about 40 percent during a heatwave",
+   "almost 250 million people live in informal housing that provides essentially no protection from heat",
+   "Heat early warning systems have a",
+   "cost ratio of 50:1 in Indian cities",
+   "erasing the equivalent of 31 million full-time jobs a year in South Asia",
+   "projected to exceed US$600 billion a year by 2050",
+   "US$1.6 trillion opportunity by 2040"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2026-sg-bca-ee-study",
+  "title": "New BCA Study Confirms 80% Energy Efficiency Target is Within Reach for Built Environment",
+  "publisher": "Building and Construction Authority (BCA), Singapore",
+  "year": 2026,
+  "kind": "Official document",
+  "url": "https://www1.bca.gov.sg/resources/newsroom/new-bca-study-confirms-80--energy-efficiency-target-is-within-reach-for-singapore-s-built-environment-sector/",
+  "expect": [
+   "achieved 72% improvement in energy efficiency from 2005 levels",
+   "More than 40 buildings in Singapore have adopted ACTs"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2026-ph-ccc-ccet-portal",
+  "title": "NICCDIES National and Local CCET Compliance Portal (updated 31 July 2026)",
+  "publisher": "Climate Change Commission (CCC), Republic of the Philippines",
+  "year": 2026,
+  "kind": "Official document",
+  "url": "https://niccdies.climate.gov.ph/climate-finance/climate-change-expenditure-tagging",
+  "expect": [
+   "NICCDIES National and Local"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2026-in-lok-sabha-q2541",
+  "title": "Lok Sabha Unstarred Question No. 2541: Declaring Heatwaves as a Natural Disaster (4 Aug 2026)",
+  "publisher": "Ministry of Home Affairs, Government of India (Lok Sabha)",
+  "year": 2026,
+  "kind": "Official document",
+  "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2541_Ql0SOe.pdf?source=lsapps",
+  "expect": [
+   "Ministry of Home Affairs has included heatwaves and lightning in the list of notified natural calamities",
+   "Heat Wave Mitigation Projects are eligible under the Disaster Mitigation Funds"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2026-undp-bma-bangkok",
+  "title": "Bangkok's Financing Strategy for Tackling Urban Heat Challenges (1 October 2026)",
+  "publisher": "UNDP Thailand & Bangkok Metropolitan Administration (BMA)",
+  "year": 2026,
+  "kind": "Multilateral, industry or company report",
+  "url": "https://www.undp.org/thailand/publications/bangkok-financing-strategy-tackling-urban-heat",
+  "expect": [
+   "Bangkok's Financing Strategy for"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2026-prayas-heat-notification",
+  "title": "Turning Intent into Action: Operationalising the Notification of Heatwaves as a Disaster",
+  "publisher": "Prayas (Energy Group)",
+  "year": 2026,
+  "kind": "Independent research",
+  "url": "https://energy.prayaspune.org/our-work/article-and-blog/heat-notification-implications",
+  "expect": [
+   "interplay of humidity, warm nights, and prolonged exposure to heat",
+   "A singular focus on heatwave thresholds stands to disregard",
+   "reduce the incomes of informal workers by up to 16%"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "pub-2026-seadrif-ph-parametric",
+  "title": "SEADRIF and Philippine Treasury Launch Three-Year Nationwide Parametric Disaster Insurance (2 Dec 2026)",
+  "publisher": "SEADRIF & Philippine Bureau of the Treasury (via PreventionWeb)",
+  "year": 2026,
+  "kind": "Multilateral, industry or company report",
+  "url": "https://www.preventionweb.net/news/seadrif-and-philippine-treasury-launch-nationwide-disaster-insurance-unlock-rapid-funding-and",
+  "expect": [
+   "SEADRIF and Philippine Treasury"
+  ],
+  "note": "Staged from source lists on how public finance, banks, regulators and private capital treat extreme heat, shared by the owner on 6 December 2026, to check each document opens and holds these terms before the site uses it. Not published from the inbox."
+ }
+]
