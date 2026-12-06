@@ -1,0 +1,46 @@
+[
+ {
+  "type": "source",
+  "id": "wp-openmeteo-licence",
+  "title": "Open-Meteo: licence and attribution",
+  "publisher": "Open-Meteo",
+  "year": 2026,
+  "kind": "official",
+  "url": "https://open-meteo.com/en/license",
+  "expect": ["CC BY 4.0", "Copernicus"],
+  "note": "Staged for the water pulse (December 2026) to check the licence and attribution named beside the modelled figures on city pages and in /v1/water/pulse.json. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "wp-openmeteo-flood",
+  "title": "Open-Meteo Global Flood API",
+  "publisher": "Open-Meteo",
+  "year": 2026,
+  "kind": "official",
+  "url": "https://open-meteo.com/en/docs/flood-api",
+  "expect": ["GloFAS", "river discharge"],
+  "note": "Staged for the water pulse (December 2026): the river discharge figure comes from this API. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "wp-openmeteo-historical",
+  "title": "Open-Meteo Historical Weather API",
+  "publisher": "Open-Meteo",
+  "year": 2026,
+  "kind": "official",
+  "url": "https://open-meteo.com/en/docs/historical-weather-api",
+  "expect": ["ERA5-Land"],
+  "note": "Staged for the water pulse (December 2026): soil moisture comes from this API. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "wp-mh-wrd",
+  "title": "Water Resources Department, Government of Maharashtra",
+  "publisher": "Government of Maharashtra",
+  "year": 2026,
+  "kind": "official",
+  "url": "https://wrd.maharashtra.gov.in/",
+  "expect": ["Katepurna", "Hatnur"],
+  "note": "Staged for the water pulse (December 2026) to test the reservoir notes in the owner's starter configuration (Akola: Katepurna, Wan and Morna; Jalgaon: Hatnur and Girna). A note reaches a page only if its terms are found. Not published from the inbox."
+ }
+]

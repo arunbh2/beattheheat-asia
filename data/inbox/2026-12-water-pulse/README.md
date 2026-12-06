@@ -1,0 +1,3 @@
+# 2026-12-water-pulse
+
+Sources behind the water pulse (`tools/water-pulse/`, `/v1/water/pulse.json`, the "Water during heat" card on city pages): the licence and the two Open-Meteo APIs whose modelled figures it shows, and the Maharashtra Water Resources Department site, which the owner's starter configuration names for the reservoir notes on Akola and Jalgaon. Checked with `verify-sources.yml` (`month: 2026-12-water-pulse`). A licence name shows only when its term was found; otherwise the card links the terms page. The reservoir notes stay out of `data/local_ground_truth.json` unless their terms are found (a home page rarely holds them).

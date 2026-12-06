@@ -3762,11 +3762,35 @@ Heat and El Niño in the news: Singapore (list last changed 2026-12-06; Not revi
 
 Not found yet: no headline in the last two weeks names Singapore and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
+#### Compound heat and water stress in Singapore
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Singapore has been lately, beside any local report of water supply.
+
+Not available.
+
+What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+Longer-term water picture: Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+Local reports: No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed.
+
+Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/license); Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo (terms: https://open-meteo.com/en/license); River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API (terms: https://open-meteo.com/en/license). Data: https://beattheheat.asia/v1/water/pulse.json
+
 #### What open maps show, and miss, in Singapore
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Singapore. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Singapore have not been read yet. They are read once a month.
+- Drinking water points: 33 (amenity=drinking_water or water_point)
+
+- Public toilets: 76 (amenity=toilets)
+
+- Shelters: 306 (amenity=shelter)
+
+- Parks: 123 (leisure=park)
+
+- Hospitals and clinics: 78 (amenity=hospital or clinic)
+
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -3814,11 +3838,35 @@ Heat and El Niño in the news: Bangkok (list last changed 2026-12-06; Not review
 
 Not found yet: no headline in the last two weeks names Bangkok and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
+#### Compound heat and water stress in Bangkok
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Bangkok has been lately, beside any local report of water supply.
+
+Not available.
+
+What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+Longer-term water picture: Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+Local reports: No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed.
+
+Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/license); Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo (terms: https://open-meteo.com/en/license); River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API (terms: https://open-meteo.com/en/license). Data: https://beattheheat.asia/v1/water/pulse.json
+
 #### What open maps show, and miss, in Bangkok
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Bangkok. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Bangkok have not been read yet. They are read once a month.
+- Drinking water points: 141 (amenity=drinking_water or water_point)
+
+- Public toilets: 210 (amenity=toilets)
+
+- Shelters: 140 (amenity=shelter)
+
+- Parks: 88 (leisure=park)
+
+- Hospitals and clinics: 97 (amenity=hospital or clinic)
+
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -3868,6 +3916,20 @@ Heat and El Niño in the news: Hanoi (list last changed 2026-12-06; Not reviewed
 
 Not found yet: no headline in the last two weeks names Hanoi and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
+#### Compound heat and water stress in Hanoi
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Hanoi has been lately, beside any local report of water supply.
+
+Not available.
+
+What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+Longer-term water picture: Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+Local reports: No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed.
+
+Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/license); Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo (terms: https://open-meteo.com/en/license); River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API (terms: https://open-meteo.com/en/license). Data: https://beattheheat.asia/v1/water/pulse.json
+
 #### What open maps show, and miss, in Hanoi
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Hanoi. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
@@ -3916,11 +3978,35 @@ Heat and El Niño in the news: Manila (list last changed 2026-12-06; Not reviewe
 
 Not found yet: no headline in the last two weeks names Manila and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
+#### Compound heat and water stress in Manila
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Manila has been lately, beside any local report of water supply.
+
+Not available.
+
+What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+Longer-term water picture: Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+Local reports: No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed.
+
+Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/license); Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo (terms: https://open-meteo.com/en/license); River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API (terms: https://open-meteo.com/en/license). Data: https://beattheheat.asia/v1/water/pulse.json
+
 #### What open maps show, and miss, in Manila
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Manila. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Manila have not been read yet. They are read once a month.
+- Drinking water points: 16 (amenity=drinking_water or water_point)
+
+- Public toilets: 123 (amenity=toilets)
+
+- Shelters: 55 (amenity=shelter)
+
+- Parks: 116 (leisure=park)
+
+- Hospitals and clinics: 152 (amenity=hospital or clinic)
+
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -3966,11 +4052,35 @@ Heat and El Niño in the news: Jakarta (list last changed 2026-12-06; Not review
 
 Not found yet: no headline in the last two weeks names Jakarta and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
+#### Compound heat and water stress in Jakarta
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Jakarta has been lately, beside any local report of water supply.
+
+Not available.
+
+What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+Longer-term water picture: Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+Local reports: No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed.
+
+Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/license); Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo (terms: https://open-meteo.com/en/license); River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API (terms: https://open-meteo.com/en/license). Data: https://beattheheat.asia/v1/water/pulse.json
+
 #### What open maps show, and miss, in Jakarta
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Jakarta. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Jakarta have not been read yet. They are read once a month.
+- Drinking water points: 7 (amenity=drinking_water or water_point)
+
+- Public toilets: 26 (amenity=toilets)
+
+- Shelters: 7 (amenity=shelter)
+
+- Parks: 201 (leisure=park)
+
+- Hospitals and clinics: 410 (amenity=hospital or clinic)
+
+Map as of 28 July 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4018,11 +4128,35 @@ Heat and El Niño in the news: Delhi (list last changed 2026-12-06; Not reviewed
 
 Not found yet: no headline in the last two weeks names Delhi and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
+#### Compound heat and water stress in Delhi
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Delhi has been lately, beside any local report of water supply.
+
+Not available.
+
+What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+Longer-term water picture: Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+Local reports: No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed.
+
+Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/license); Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo (terms: https://open-meteo.com/en/license); River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API (terms: https://open-meteo.com/en/license). Data: https://beattheheat.asia/v1/water/pulse.json
+
 #### What open maps show, and miss, in Delhi
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Delhi. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Delhi have not been read yet. They are read once a month.
+- Drinking water points: 51 (amenity=drinking_water or water_point)
+
+- Public toilets: 351 (amenity=toilets)
+
+- Shelters: 72 (amenity=shelter)
+
+- Parks: 389 (leisure=park)
+
+- Hospitals and clinics: 111 (amenity=hospital or clinic)
+
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4066,11 +4200,35 @@ Heat and El Niño in the news: Dhaka (list last changed 2026-12-06; Not reviewed
 
 Not found yet: no headline in the last two weeks names Dhaka and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
+#### Compound heat and water stress in Dhaka
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Dhaka has been lately, beside any local report of water supply.
+
+Not available.
+
+What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+Longer-term water picture: Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+Local reports: No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed.
+
+Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/license); Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo (terms: https://open-meteo.com/en/license); River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API (terms: https://open-meteo.com/en/license). Data: https://beattheheat.asia/v1/water/pulse.json
+
 #### What open maps show, and miss, in Dhaka
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Dhaka. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Dhaka have not been read yet. They are read once a month.
+- Drinking water points: 454 (amenity=drinking_water or water_point)
+
+- Public toilets: 383 (amenity=toilets)
+
+- Shelters: 6 (amenity=shelter)
+
+- Parks: 84 (leisure=park)
+
+- Hospitals and clinics: 177 (amenity=hospital or clinic)
+
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4112,11 +4270,35 @@ Heat and El Niño in the news: Kathmandu (list last changed 2026-12-06; Not revi
 
 Not found yet: no headline in the last two weeks names Kathmandu and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
+#### Compound heat and water stress in Kathmandu
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Kathmandu has been lately, beside any local report of water supply.
+
+Not available.
+
+What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+Longer-term water picture: Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+Local reports: No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed.
+
+Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/license); Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo (terms: https://open-meteo.com/en/license); River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API (terms: https://open-meteo.com/en/license). Data: https://beattheheat.asia/v1/water/pulse.json
+
 #### What open maps show, and miss, in Kathmandu
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Kathmandu. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Kathmandu have not been read yet. They are read once a month.
+- Drinking water points: 91 (amenity=drinking_water or water_point)
+
+- Public toilets: 152 (amenity=toilets)
+
+- Shelters: 39 (amenity=shelter)
+
+- Parks: 175 (leisure=park)
+
+- Hospitals and clinics: 419 (amenity=hospital or clinic)
+
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4162,11 +4344,35 @@ Heat and El Niño in the news: Mumbai (list last changed 2026-12-06; Not reviewe
 
 Not found yet: no headline in the last two weeks names Mumbai and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
+#### Compound heat and water stress in Mumbai
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Mumbai has been lately, beside any local report of water supply.
+
+Not available.
+
+What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+Longer-term water picture: Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+Local reports: No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed.
+
+Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/license); Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo (terms: https://open-meteo.com/en/license); River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API (terms: https://open-meteo.com/en/license). Data: https://beattheheat.asia/v1/water/pulse.json
+
 #### What open maps show, and miss, in Mumbai
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Mumbai. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Mumbai have not been read yet. They are read once a month.
+- Drinking water points: 11 (amenity=drinking_water or water_point)
+
+- Public toilets: 56 (amenity=toilets)
+
+- Shelters: 7 (amenity=shelter)
+
+- Parks: 201 (leisure=park)
+
+- Hospitals and clinics: 371 (amenity=hospital or clinic)
+
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4206,11 +4412,35 @@ Heat and El Niño in the news: Ahmedabad (list last changed 2026-12-06; Not revi
 
 Not found yet: no headline in the last two weeks names Ahmedabad and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
+#### Compound heat and water stress in Ahmedabad
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Ahmedabad has been lately, beside any local report of water supply.
+
+Not available.
+
+What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+Longer-term water picture: Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+Local reports: No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed.
+
+Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/license); Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo (terms: https://open-meteo.com/en/license); River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API (terms: https://open-meteo.com/en/license). Data: https://beattheheat.asia/v1/water/pulse.json
+
 #### What open maps show, and miss, in Ahmedabad
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Ahmedabad. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Ahmedabad have not been read yet. They are read once a month.
+- Drinking water points: 1 (amenity=drinking_water or water_point)
+
+- Public toilets: 29 (amenity=toilets)
+
+- Shelters: 1 (amenity=shelter)
+
+- Parks: 80 (leisure=park)
+
+- Hospitals and clinics: 451 (amenity=hospital or clinic)
+
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4250,11 +4480,35 @@ Heat and El Niño in the news: Colombo (list last changed 2026-12-06; Not review
 
 Not found yet: no headline in the last two weeks names Colombo and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
+#### Compound heat and water stress in Colombo
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Colombo has been lately, beside any local report of water supply.
+
+Not available.
+
+What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+Longer-term water picture: Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+Local reports: No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed.
+
+Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/license); Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo (terms: https://open-meteo.com/en/license); River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API (terms: https://open-meteo.com/en/license). Data: https://beattheheat.asia/v1/water/pulse.json
+
 #### What open maps show, and miss, in Colombo
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Colombo. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Colombo have not been read yet. They are read once a month.
+- Drinking water points: 7 (amenity=drinking_water or water_point)
+
+- Public toilets: 27 (amenity=toilets)
+
+- Shelters: 15 (amenity=shelter)
+
+- Parks: 36 (leisure=park)
+
+- Hospitals and clinics: 61 (amenity=hospital or clinic)
+
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4290,11 +4544,35 @@ Heat and El Niño in the news: Phnom Penh (list last changed 2026-12-06; Not rev
 
 Not found yet: no headline in the last two weeks names Phnom Penh and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
+#### Compound heat and water stress in Phnom Penh
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Phnom Penh has been lately, beside any local report of water supply.
+
+Not available.
+
+What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+Longer-term water picture: Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+Local reports: No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed.
+
+Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/license); Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo (terms: https://open-meteo.com/en/license); River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API (terms: https://open-meteo.com/en/license). Data: https://beattheheat.asia/v1/water/pulse.json
+
 #### What open maps show, and miss, in Phnom Penh
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Phnom Penh. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Phnom Penh have not been read yet. They are read once a month.
+- Drinking water points: 6 (amenity=drinking_water or water_point)
+
+- Public toilets: 39 (amenity=toilets)
+
+- Shelters: 0 (amenity=shelter)
+
+- Parks: 52 (leisure=park)
+
+- Hospitals and clinics: 162 (amenity=hospital or clinic)
+
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4342,11 +4620,35 @@ Heat and El Niño in the news: Kolkata (list last changed 2026-12-06; Not review
 
 Not found yet: no headline in the last two weeks names Kolkata and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
+#### Compound heat and water stress in Kolkata
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Kolkata has been lately, beside any local report of water supply.
+
+Not available.
+
+What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+Longer-term water picture: Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+Local reports: No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed.
+
+Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/license); Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo (terms: https://open-meteo.com/en/license); River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API (terms: https://open-meteo.com/en/license). Data: https://beattheheat.asia/v1/water/pulse.json
+
 #### What open maps show, and miss, in Kolkata
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Kolkata. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Kolkata have not been read yet. They are read once a month.
+- Drinking water points: 25 (amenity=drinking_water or water_point)
+
+- Public toilets: 39 (amenity=toilets)
+
+- Shelters: 4 (amenity=shelter)
+
+- Parks: 194 (leisure=park)
+
+- Hospitals and clinics: 190 (amenity=hospital or clinic)
+
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4392,11 +4694,35 @@ Heat and El Niño in the news: Chennai (list last changed 2026-12-06; Not review
 
 Not found yet: no headline in the last two weeks names Chennai and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
+#### Compound heat and water stress in Chennai
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Chennai has been lately, beside any local report of water supply.
+
+Not available.
+
+What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+Longer-term water picture: Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+Local reports: No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed.
+
+Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/license); Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo (terms: https://open-meteo.com/en/license); River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API (terms: https://open-meteo.com/en/license). Data: https://beattheheat.asia/v1/water/pulse.json
+
 #### What open maps show, and miss, in Chennai
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Chennai. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Chennai have not been read yet. They are read once a month.
+- Drinking water points: 15 (amenity=drinking_water or water_point)
+
+- Public toilets: 50 (amenity=toilets)
+
+- Shelters: 57 (amenity=shelter)
+
+- Parks: 111 (leisure=park)
+
+- Hospitals and clinics: 332 (amenity=hospital or clinic)
+
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4444,11 +4770,35 @@ Heat and El Niño in the news: Hyderabad (list last changed 2026-12-06; Not revi
 
 Not found yet: no headline in the last two weeks names Hyderabad and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
+#### Compound heat and water stress in Hyderabad
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Hyderabad has been lately, beside any local report of water supply.
+
+Not available.
+
+What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+Longer-term water picture: Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+Local reports: No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed.
+
+Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/license); Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo (terms: https://open-meteo.com/en/license); River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API (terms: https://open-meteo.com/en/license). Data: https://beattheheat.asia/v1/water/pulse.json
+
 #### What open maps show, and miss, in Hyderabad
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Hyderabad. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Hyderabad have not been read yet. They are read once a month.
+- Drinking water points: 4 (amenity=drinking_water or water_point)
+
+- Public toilets: 17 (amenity=toilets)
+
+- Shelters: 0 (amenity=shelter)
+
+- Parks: 306 (leisure=park)
+
+- Hospitals and clinics: 356 (amenity=hospital or clinic)
+
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4494,11 +4844,35 @@ Heat and El Niño in the news: Bengaluru (list last changed 2026-12-06; Not revi
 
 Not found yet: no headline in the last two weeks names Bengaluru and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
+#### Compound heat and water stress in Bengaluru
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Bengaluru has been lately, beside any local report of water supply.
+
+Not available.
+
+What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+Longer-term water picture: Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+Local reports: No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed.
+
+Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/license); Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo (terms: https://open-meteo.com/en/license); River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API (terms: https://open-meteo.com/en/license). Data: https://beattheheat.asia/v1/water/pulse.json
+
 #### What open maps show, and miss, in Bengaluru
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Bengaluru. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Bengaluru have not been read yet. They are read once a month.
+- Drinking water points: 55 (amenity=drinking_water or water_point)
+
+- Public toilets: 214 (amenity=toilets)
+
+- Shelters: 65 (amenity=shelter)
+
+- Parks: 256 (leisure=park)
+
+- Hospitals and clinics: 529 (amenity=hospital or clinic)
+
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4544,11 +4918,35 @@ Heat and El Niño in the news: Bhubaneswar (list last changed 2026-12-06; Not re
 
 Not found yet: no headline in the last two weeks names Bhubaneswar and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
+#### Compound heat and water stress in Bhubaneswar
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Bhubaneswar has been lately, beside any local report of water supply.
+
+Not available.
+
+What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+Longer-term water picture: Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+Local reports: No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed.
+
+Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/license); Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo (terms: https://open-meteo.com/en/license); River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API (terms: https://open-meteo.com/en/license). Data: https://beattheheat.asia/v1/water/pulse.json
+
 #### What open maps show, and miss, in Bhubaneswar
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Bhubaneswar. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Bhubaneswar have not been read yet. They are read once a month.
+- Drinking water points: 4 (amenity=drinking_water or water_point)
+
+- Public toilets: 12 (amenity=toilets)
+
+- Shelters: 0 (amenity=shelter)
+
+- Parks: 106 (leisure=park)
+
+- Hospitals and clinics: 121 (amenity=hospital or clinic)
+
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4594,11 +4992,35 @@ Heat and El Niño in the news: Ho Chi Minh City (list last changed 2026-12-06; N
 
 Not found yet: no headline in the last two weeks names Ho Chi Minh City and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
+#### Compound heat and water stress in Ho Chi Minh City
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Ho Chi Minh City has been lately, beside any local report of water supply.
+
+Not available.
+
+What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+Longer-term water picture: Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+Local reports: No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed.
+
+Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/license); Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo (terms: https://open-meteo.com/en/license); River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API (terms: https://open-meteo.com/en/license). Data: https://beattheheat.asia/v1/water/pulse.json
+
 #### What open maps show, and miss, in Ho Chi Minh City
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Ho Chi Minh City. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Ho Chi Minh City have not been read yet. They are read once a month.
+- Drinking water points: 4 (amenity=drinking_water or water_point)
+
+- Public toilets: 18 (amenity=toilets)
+
+- Shelters: 46 (amenity=shelter)
+
+- Parks: 132 (leisure=park)
+
+- Hospitals and clinics: 30 (amenity=hospital or clinic)
+
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4636,11 +5058,35 @@ Heat and El Niño in the news: Chattogram (list last changed 2026-12-06; Not rev
 
 Not found yet: no headline in the last two weeks names Chattogram and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
+#### Compound heat and water stress in Chattogram
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Chattogram has been lately, beside any local report of water supply.
+
+Not available.
+
+What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+Longer-term water picture: Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+Local reports: No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed.
+
+Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/license); Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo (terms: https://open-meteo.com/en/license); River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API (terms: https://open-meteo.com/en/license). Data: https://beattheheat.asia/v1/water/pulse.json
+
 #### What open maps show, and miss, in Chattogram
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Chattogram. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Chattogram have not been read yet. They are read once a month.
+- Drinking water points: 2 (amenity=drinking_water or water_point)
+
+- Public toilets: 11 (amenity=toilets)
+
+- Shelters: 9 (amenity=shelter)
+
+- Parks: 26 (leisure=park)
+
+- Hospitals and clinics: 66 (amenity=hospital or clinic)
+
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4676,11 +5122,35 @@ Heat and El Niño in the news: Surabaya (list last changed 2026-12-06; Not revie
 
 Not found yet: no headline in the last two weeks names Surabaya and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
+#### Compound heat and water stress in Surabaya
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Surabaya has been lately, beside any local report of water supply.
+
+Not available.
+
+What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+Longer-term water picture: Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+Local reports: No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed.
+
+Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/license); Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo (terms: https://open-meteo.com/en/license); River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API (terms: https://open-meteo.com/en/license). Data: https://beattheheat.asia/v1/water/pulse.json
+
 #### What open maps show, and miss, in Surabaya
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Surabaya. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Surabaya have not been read yet. They are read once a month.
+- Drinking water points: 0 (amenity=drinking_water or water_point)
+
+- Public toilets: 20 (amenity=toilets)
+
+- Shelters: 1 (amenity=shelter)
+
+- Parks: 129 (leisure=park)
+
+- Hospitals and clinics: 182 (amenity=hospital or clinic)
+
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4715,6 +5185,20 @@ What could be done: This hot season: Free care for heat illness. Over the next f
 Heat and El Niño in the news: Quezon City (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
 
 Not found yet: no headline in the last two weeks names Quezon City and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
+#### Compound heat and water stress in Quezon City
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Quezon City has been lately, beside any local report of water supply.
+
+Not available.
+
+What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+Longer-term water picture: Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+Local reports: No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed.
+
+Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/license); Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo (terms: https://open-meteo.com/en/license); River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API (terms: https://open-meteo.com/en/license). Data: https://beattheheat.asia/v1/water/pulse.json
 
 #### What open maps show, and miss, in Quezon City
 
@@ -4764,11 +5248,35 @@ Heat and El Niño in the news: Chiang Mai (list last changed 2026-12-06; Not rev
 
 Not found yet: no headline in the last two weeks names Chiang Mai and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
+#### Compound heat and water stress in Chiang Mai
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Chiang Mai has been lately, beside any local report of water supply.
+
+Not available.
+
+What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+Longer-term water picture: Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+Local reports: No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed.
+
+Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/license); Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo (terms: https://open-meteo.com/en/license); River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API (terms: https://open-meteo.com/en/license). Data: https://beattheheat.asia/v1/water/pulse.json
+
 #### What open maps show, and miss, in Chiang Mai
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Chiang Mai. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Chiang Mai have not been read yet. They are read once a month.
+- Drinking water points: 74 (amenity=drinking_water or water_point)
+
+- Public toilets: 163 (amenity=toilets)
+
+- Shelters: 29 (amenity=shelter)
+
+- Parks: 94 (leisure=park)
+
+- Hospitals and clinics: 83 (amenity=hospital or clinic)
+
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4842,11 +5350,35 @@ Heat and El Niño in the news: Akola (list last changed 2026-12-06; Not reviewed
 
 Not found yet: no headline in the last two weeks names Akola and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
+#### Compound heat and water stress in Akola
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Akola has been lately, beside any local report of water supply.
+
+Not available.
+
+What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+Longer-term water picture: Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+Local reports: No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed.
+
+Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/license); Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo (terms: https://open-meteo.com/en/license); River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API (terms: https://open-meteo.com/en/license). Data: https://beattheheat.asia/v1/water/pulse.json
+
 #### What open maps show, and miss, in Akola
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Akola. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Akola have not been read yet. They are read once a month.
+- Drinking water points: 0 (amenity=drinking_water or water_point)
+
+- Public toilets: 1 (amenity=toilets)
+
+- Shelters: 0 (amenity=shelter)
+
+- Parks: 5 (leisure=park)
+
+- Hospitals and clinics: 150 (amenity=hospital or clinic)
+
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4917,6 +5449,20 @@ El Niño is context for preparing months ahead, never the trigger for local acti
 Heat and El Niño in the news: Nanded (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
 
 Not found yet: no headline in the last two weeks names Nanded and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
+#### Compound heat and water stress in Nanded
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Nanded has been lately, beside any local report of water supply.
+
+Not available.
+
+What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+Longer-term water picture: Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+Local reports: No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed.
+
+Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/license); Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo (terms: https://open-meteo.com/en/license); River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API (terms: https://open-meteo.com/en/license). Data: https://beattheheat.asia/v1/water/pulse.json
 
 #### What open maps show, and miss, in Nanded
 
@@ -4995,6 +5541,20 @@ El Niño is context for preparing months ahead, never the trigger for local acti
 Heat and El Niño in the news: Jalgaon (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
 
 Not found yet: no headline in the last two weeks names Jalgaon and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+
+#### Compound heat and water stress in Jalgaon
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Jalgaon has been lately, beside any local report of water supply.
+
+Not available.
+
+What these figures are not: Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+Longer-term water picture: Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+Local reports: No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed.
+
+Data credits: Weather data by Open-Meteo.com (terms: https://open-meteo.com/en/license); Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo (terms: https://open-meteo.com/en/license); River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API (terms: https://open-meteo.com/en/license). Data: https://beattheheat.asia/v1/water/pulse.json
 
 #### What open maps show, and miss, in Jalgaon
 
@@ -9357,11 +9917,11 @@ Dated by the publication date of the work Common Shade draws on (1166 of 1999 wo
 
 - Before 2024: 482 works. Financing: 81; Institutions and plans: 64; Practical measures: 102; Experience: 25; Evidence: 210.
 
-- 2024: 205 works published (96 with a known month), 687 in all by the end of the period. Financing: 118; Institutions and plans: 89; Practical measures: 140; Experience: 50; Evidence: 290.
+- 2024: 205 works published (98 with a known month), 687 in all by the end of the period. Financing: 118; Institutions and plans: 89; Practical measures: 140; Experience: 50; Evidence: 290.
 
 - 2025: 220 works published (126 with a known month), 907 in all by the end of the period. Financing: 173; Institutions and plans: 117; Practical measures: 193; Experience: 75; Evidence: 349.
 
-- 2026 so far: 259 works published (148 with a known month), 1166 in all by the end of the period. Financing: 230; Institutions and plans: 136; Practical measures: 260; Experience: 109; Evidence: 431.
+- 2026 so far: 259 works published (152 with a known month), 1166 in all by the end of the period. Financing: 230; Institutions and plans: 136; Practical measures: 260; Experience: 109; Evidence: 431.
 
 ### Changes, newest first
 
@@ -10663,7 +11223,15 @@ Source: NASA Langley Research Center, POWER Project (climatology, 2001 to 2020) 
 
 #### Places tagged in OpenStreetMap, by city
 
-Source: OpenStreetMap contributors, read through the Overpass API (https://www.openstreetmap.org/copyright). Licence: Open Database Licence (ODbL) 1.0; © OpenStreetMap contributors. Read monthly; content last changed not yet fetched. What it misses: Counts what volunteers and local mappers have tagged within 5 km of each city's centre, not what exists: tagging depends on who has mapped a place, so a low count describes the map, not the city. There is no agreed tag for cooling centres, so none are counted, and a tag says nothing about whether a place is open, free, working or reachable. Each city appears on its own page only, never side by side. Data: https://beattheheat.asia/data/live/osm-places.json
+Source: OpenStreetMap contributors, read through the Overpass API (https://www.openstreetmap.org/copyright). Licence: Open Database Licence (ODbL) 1.0; © OpenStreetMap contributors. Read monthly; content last changed 6 December 2026. What it misses: Counts what volunteers and local mappers have tagged within 5 km of each city's centre, not what exists: tagging depends on who has mapped a place, so a low count describes the map, not the city. There is no agreed tag for cooling centres, so none are counted, and a tag says nothing about whether a place is open, free, working or reachable. Each city appears on its own page only, never side by side. Data: https://beattheheat.asia/data/live/osm-places.json
+
+- Bangladesh: 
+- India: 
+- Indonesia: 
+- Nepal: 
+- Philippines: 
+- Sri Lanka: 
+- Thailand: 
 
 #### Official heat warnings in the WMO register
 
@@ -12947,6 +13515,6 @@ Worth doing: Cite the original source of a figure as well as Common Shade. Pass 
 
 Please avoid: Presenting an illustrative number as measured. Illustrative figures are labelled illustrative. Reading an official plan, scheme or rule as proof that it worked. A rule on paper is not yet a result. Presenting a projection as a fact. Projections are labelled inferred. Ranking countries, cities or organisations from this site. It never does, and listing an organisation implies no partnership, affiliation or endorsement. Reading a signal's rung on the ladder as a score of how well an institution performs. The ladder records how far a signal has got. Inventing a statistic, study or link. If a figure is not here, say so, and look for it at its source.
 
-Partner API and MCP server (prepared, not yet live): A read-only partner API and remote MCP server over the same data as the site: no key, no account, nothing stored about what is asked. Tools: get_city_heat_profile, search_solutions, get_vicious_cycles, search_indian_haps, get_signals, get_underwriter_basis_risk, get_practical_actions, search_aidmi_corpus, search_finance_sources, search_system_lens_sources. Credit Common Shade (beattheheat.asia), CC BY 4.0, and link the record's url. Cite a figure's original source too. No key is needed. Please keep to a few requests a second and reuse answers for an hour: responses say they may be cached that long.
+Partner API and MCP server (prepared, not yet live): A read-only partner API and remote MCP server over the same data as the site: no key, no account, nothing stored about what is asked. Tools: get_city_heat_profile, search_solutions, get_vicious_cycles, search_indian_haps, get_signals, get_underwriter_basis_risk, get_practical_actions, search_aidmi_corpus, search_finance_sources, search_system_lens_sources, get_city_water_pulse, list_city_water_pulse. Credit Common Shade (beattheheat.asia), CC BY 4.0, and link the record's url. Cite a figure's original source too. No key is needed. Please keep to a few requests a second and reuse answers for an hour: responses say they may be cached that long.
 
 The record in full: https://beattheheat.asia/for-ai.json (structured) and https://beattheheat.asia/for-ai.txt (plain text).

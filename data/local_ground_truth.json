@@ -1,0 +1,14 @@
+{
+  "_meta": {
+    "title": "Local reports on water during heat, by city",
+    "schema": "One slot per city id. Every unknown is null, never 0. No personal details: no names, phone numbers or addresses. A report counts as active for ttl_days after last_verified, then reads as a historical reference. A partner is named only after confirming in writing; a note shows only once its source passed the source check.",
+    "spatial_scope": "urban_wards, city, district or province, as the report states it",
+    "licence": "CC BY 4.0, unless a report states its own",
+    "fields": ["status", "last_verified", "ttl_days", "partner_org", "evidence_type", "spatial_scope", "intermittent_supply_hrs_day", "tanker_price_local_per_kl", "tanker_currency", "tanker_wait_hrs", "clinic_wash_alert", "note", "source_url"]
+  },
+  "cities": {
+    "akola": { "status": "no_report", "last_verified": null, "ttl_days": 30, "partner_org": null, "evidence_type": null, "spatial_scope": null, "intermittent_supply_hrs_day": null, "tanker_price_local_per_kl": null, "tanker_currency": "INR", "tanker_wait_hrs": null, "clinic_wash_alert": null, "note": null, "source_url": null },
+    "jalgaon": { "status": "no_report", "last_verified": null, "ttl_days": 30, "partner_org": null, "evidence_type": null, "spatial_scope": null, "intermittent_supply_hrs_day": null, "tanker_price_local_per_kl": null, "tanker_currency": "INR", "tanker_wait_hrs": null, "clinic_wash_alert": null, "note": null, "source_url": null },
+    "nanded": { "status": "no_report", "last_verified": null, "ttl_days": 30, "partner_org": null, "evidence_type": null, "spatial_scope": null, "intermittent_supply_hrs_day": null, "tanker_price_local_per_kl": null, "tanker_currency": "INR", "tanker_wait_hrs": null, "clinic_wash_alert": null, "note": null, "source_url": null }
+  }
+}

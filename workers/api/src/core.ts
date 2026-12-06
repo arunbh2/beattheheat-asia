@@ -20,6 +20,7 @@ export const CAVEATS = {
   aidmi: "AIDMI's Southasiadisasters.net issues, indexed by Common Shade: a practitioner newsletter, not peer-reviewed or graded. Quotes and descriptions are AIDMI's words, credited and not covered by CC BY 4.0; credit AIDMI and link the issue. Quotes carry no figures. Topics and groups are keyword matches, not reviewed by a person.",
   lenses: "An index of documents read on Common Shade's system lenses (the cooling trap; food, seeds and cold chains), with each document's check: 'checked' means it opened and its own words were found, not that Common Shade endorses it. Not advice on products, crops, prices or investment.",
   finance: "An index of documents read on Common Shade's Fund lenses, with each document's check: 'checked' means it opened and its own words were found, not that Common Shade endorses it. Not financial, regulatory or investment advice.",
+  water: "Modelled figures for one grid point near each city centre, not measurements and not a reading of water supply in any ward or home. They are not a stress level, a forecast of shortage or a ranking of cities; cities are listed alphabetically. null means not available, never zero.",
   city_live: "Live heat stress (WBGT) is estimated in the reader's browser from Open-Meteo on the city page and is not stored; air quality (PM2.5) is not part of Common Shade's data."
 };
 
@@ -202,4 +203,47 @@ export function searchAidmi(f: { q?: string; theme?: string; intervention?: stri
   // issues whose title holds every word come first, then newest first
   const inTitle = (i: any) => w.length > 0 && w.every(x => norm(i.title).includes(x));
   return rows.sort((a: any, b: any) => Number(inTitle(b)) - Number(inTitle(a)) || String(b.date).localeCompare(String(a.date)));
+}
+
+
+// ---- the water pulse: /v1/water/pulse.json, written daily on GitHub by tools/water-pulse/run.js ----
+// Answers come from memory with no wait: the bundled copy, or a newer copy read from the site, refreshed at most hourly
+// in the background (refreshPulse, called with ctx.waitUntil in index.ts). Figures only, alphabetical, no tier or rank.
+export const CITATION = "Common Shade (beattheheat.asia), water pulse, CC BY 4.0";
+export const PULSE_URL = `${SITE}/v1/water/pulse.json`;
+let LIVE: { at: number; data: any } | null = null;
+export const pulse = (): any => (LIVE ? LIVE.data : data.water_pulse);
+export async function refreshPulse(): Promise<void> {
+  if (LIVE && Date.now() - LIVE.at < 3600e3) return;
+  try {
+    const r = await fetch(PULSE_URL, { signal: AbortSignal.timeout(3000), cf: { cacheTtl: 3600 } } as RequestInit);
+    if (!r.ok) return;
+    const j: any = await r.json();
+    if (j && Array.isArray(j.cities) && j.cities.length) LIVE = { at: Date.now(), data: j };
+  } catch { /* the bundled copy stays */ }
+}
+function needPulse() {
+  const P = pulse();
+  if (!P || !Array.isArray(P.cities)) throw new ApiError(503, "The water pulse has not been read yet", `It is read daily; see ${PULSE_URL}`);
+  return P;
+}
+// a local report's state is worked out on the day it is asked for: active within ttl_days of last_verified, then historical
+export function reportState(r: any, today = new Date().toISOString().slice(0, 10)) {
+  if (!r || r.status === "no_report" || !r.last_verified) return r ? { ...r, age_days: null, state: "no_report" } : null;
+  const age = Math.floor((Date.parse(today) - Date.parse(r.last_verified)) / 864e5);
+  return { ...r, age_days: age, state: age > r.ttl_days ? "historical_reference" : "active" };
+}
+const frame = (P: any) => ({ citation: CITATION, canonical_url: PULSE_URL, generated_at: P._meta.generated_at, content_changed: P._meta.content_changed, what_it_is_not: P._meta.what_it_is_not, fields: P._meta.fields, stale: P._meta.stale, attribution: P.attribution });
+export function cityWaterPulse(q: string) {
+  const P = needPulse(), k = norm(q);
+  const c = P.cities.find((x: any) => norm(x.city_id) === k || norm(x.name) === k);
+  if (!c) throw new ApiError(404, `No covered city '${q}'`, `City ids: ${P.cities.map((x: any) => x.city_id).join(", ")}`);
+  return { ...frame(P), city: { ...c, local_ground_truth: reportState(c.local_ground_truth) }, canonical_url: c.canonical_url };
+}
+export function listWaterPulse(country?: string) {
+  const P = needPulse(), k = norm(country);
+  const rows = P.cities.filter((c: any) => !k || norm(c.country) === k).slice().sort((a: any, b: any) => String(a.name).localeCompare(String(b.name)));
+  if (k && !rows.length) throw new ApiError(404, `No covered city in '${country}'`, `Countries: ${[...new Set(P.cities.map((c: any) => c.country))].sort().join(", ")}`);
+  return { ...frame(P), order: "alphabetical by city name; never ranked", total: rows.length,
+    cities: rows.map((c: any) => ({ city_id: c.city_id, name: c.name, country: c.country, canonical_url: c.canonical_url, live_pulse: c.live_pulse, local_report: reportState(c.local_ground_truth)?.state ?? null })) };
 }

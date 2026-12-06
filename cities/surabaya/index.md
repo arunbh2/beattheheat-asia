@@ -66,11 +66,39 @@ How headlines are found
 
 From Common Shade's heat news feed and the GDELT Project, matched by the city's name, older names and its name in its own script, with headlines framed around politics or conflict left out.
 
+## Compound heat and water stress in Surabaya
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Surabaya has been lately, beside any local report of water supply.
+
+### Modelled figures
+
+Not available.
+
+What these figures are not
+
+Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+### Longer-term water picture
+
+Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+### Local reports
+
+No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://beattheheat.asia/join/).
+
+Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://beattheheat.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/).
+
 ## What open maps show, and miss, in Surabaya
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Surabaya. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-The open map counts for Surabaya have not been read yet. They are read once a month.
+- Drinking water points: **0** (amenity=drinking_water or water_point)
+- Public toilets: **20** (amenity=toilets)
+- Shelters: **1** (amenity=shelter)
+- Parks: **129** (leisure=park)
+- Hospitals and clinics: **182** (amenity=hospital or clinic)
+
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses
 

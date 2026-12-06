@@ -20,7 +20,7 @@ const fail = (status: number, message: string, hint?: string) =>
 
 const mcp = createMcpHandler(() => createServer(), { route: "/mcp", allowedOriginHostnames: "*" });
 
-const ENDPOINTS = ["/v1/meta", "/v1/cities", "/v1/cities/{id}", "/v1/solutions", "/v1/cycles", "/v1/cycles/{id}", "/v1/haps", "/v1/signals", "/v1/basis-risk", "/v1/actions", "/v1/aidmi-corpus", "/v1/system-lens-sources", "/v1/finance-sources", "/v1/openapi.json", "/mcp"];
+const ENDPOINTS = ["/v1/meta", "/v1/cities", "/v1/cities/{id}", "/v1/solutions", "/v1/cycles", "/v1/cycles/{id}", "/v1/haps", "/v1/signals", "/v1/basis-risk", "/v1/actions", "/v1/aidmi-corpus", "/v1/system-lens-sources", "/v1/finance-sources", "/v1/water/pulse.json", "/v1/openapi.json", "/mcp"];
 
 function route(url: URL): Response {
   const g = (k: string) => url.searchParams.get(k) || undefined;
@@ -50,6 +50,10 @@ function route(url: URL): Response {
     case "system-lens-sources":
       if (!id) return send(pg(C.searchLensSources({ q: g("q"), page: g("page"), kind: g("kind"), check: g("check"), place: g("place") })), `${C.SITE}/sources/#system-lenses`, [C.CAVEATS.lenses]);
       break;
+    case "water":
+      // the daily file as written, from memory: the bundled copy or the hourly refresh
+      if (id === "pulse.json") { const P = C.pulse(); if (!P) throw new C.ApiError(503, "The water pulse has not been read yet", `It is read daily; see ${C.PULSE_URL}`); return json(P); }
+      break;
     case "actions":
       if (!id) {
         const s = g("setting");
@@ -64,6 +68,7 @@ function route(url: URL): Response {
 export default {
   async fetch(request: Request, env: unknown, ctx: ExecutionContext): Promise<Response> {
     const url = new URL(request.url);
+    ctx.waitUntil(C.refreshPulse());
     if (url.pathname === "/mcp") return mcp(request, env, ctx);
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: HEAD });
     if (request.method !== "GET" && request.method !== "HEAD") return fail(405, "This API is read-only: use GET");

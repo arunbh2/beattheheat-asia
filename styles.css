@@ -4895,3 +4895,6 @@ h1, h2, h3, h4, .pg-h1 { overflow-wrap: anywhere; }
 .eq-reach dt { font-size: var(--fs-12); font-weight: 700; letter-spacing: var(--label-track); text-transform: uppercase; color: var(--grey-700); }
 .eq-reach dd { margin: 0; font-size: var(--fs-14); line-height: 1.5; }
 .eq-sum-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--white); }
+/* Water pulse on city pages (tools/water-pulse-text.js): figures line up; a missing figure reads as text, never 0 */
+.wp-num { font-variant-numeric: tabular-nums; }
+.wp-na { color: var(--grey-700); }

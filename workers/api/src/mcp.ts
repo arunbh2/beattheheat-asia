@@ -1,4 +1,4 @@
-// Common Shade remote MCP server: nine read-only tools over the same queries as the REST API (core.ts).
+// Common Shade remote MCP server: twelve read-only tools over the same queries as the REST API (core.ts).
 // Stateless: a fresh McpServer per request, served by createMcpHandler (Streamable HTTP) in index.ts.
 import { McpServer } from "@modelcontextprotocol/server";
 import { z } from "zod";
@@ -141,6 +141,20 @@ export function createServer() {
     annotations: RO
   }, async ({ query, page, kind, check, place, max_results }) => wrap(() =>
     reply(take(C.searchLensSources({ q: query, page, kind, check, place }), max_results), `${C.SITE}/sources/#system-lenses`, [C.CAVEATS.lenses])));
+
+  s.registerTool("get_city_water_pulse", {
+    title: "Water figures for a covered city",
+    description: "Modelled water figures for one covered city in South or Southeast Asia, from Common Shade's daily water pulse: rain in the last 30 days, reference evapotranspiration over 7 days, the highest vapour pressure deficit over 7 days, soil moisture in the top metre and river flow at the nearest model river cell, each dated, with the longer-term baseline and any local report (active or historical). Figures only: no stress level or ranking. null means not available. Every answer carries citation and canonical_url.",
+    inputSchema: z.object({ city_id: z.string().min(2).max(60).describe("City id or name, for example 'akola', 'Jalgaon' or 'hochiminh'") }).strict(),
+    annotations: RO
+  }, async ({ city_id }) => wrap(() => { const r = C.cityWaterPulse(city_id); return reply(r, r.canonical_url, [C.CAVEATS.water]); }));
+
+  s.registerTool("list_city_water_pulse", {
+    title: "Water figures for every covered city",
+    description: "The water pulse for every covered city, or for the cities in one country, listed alphabetically by name and never ranked or filtered on a value: each city's modelled figures (30-day rain, 7-day reference evapotranspiration, highest vapour pressure deficit, soil moisture in the top metre, river flow at the nearest model river cell) with their dates, and whether a local report exists. Every answer carries citation and canonical_url.",
+    inputSchema: z.object({ country: z.string().max(40).optional().describe("Country name, for example 'India' or 'Viet Nam'") }).strict(),
+    annotations: RO
+  }, async ({ country }) => wrap(() => reply(C.listWaterPulse(country), C.PULSE_URL, [C.CAVEATS.water])));
 
   return s;
 }

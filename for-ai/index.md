@@ -166,6 +166,8 @@ Plain files and pages, open to read. Nothing needs a key.
 - search_aidmi_corpusan index of AIDMI's Southasiadisasters.net issues on heat, with short quotes, pages and aidmi.org links; credit AIDMI
 - search_finance_sourcesthe documents read on the three Fund lenses (public finance, banks and regulators, private capital), with each document's kind and check
 - search_system_lens_sourcesthe documents read on the two system lenses (the cooling trap; food, seeds and cold chains), with each document's kind and check
+- get_city_water_pulsemodelled water figures for one covered city (rain, drying power, soil moisture, river flow), dated, with any local report; figures only, with citation and canonical_url
+- list_city_water_pulsethe water pulse for every covered city, or one country's, alphabetical and never ranked, with citation and canonical_url
 
 ### REST routes
 
@@ -180,6 +182,7 @@ Plain files and pages, open to read. Nothing needs a key.
 - /v1/aidmi-corpusAIDMI's heat issues, by q, theme, intervention and group
 - /v1/finance-sourcesdocuments on public finance, banks and private capital for heat, by q, page, kind and check
 - /v1/system-lens-sourcesdocuments on cooling markets and the food system under heat, by q, page, kind, check and place
+- /v1/water/pulse.jsonthe daily water pulse for every covered city, figures only
 - /v1/openapi.jsonOpenAPI 3.1 description
 
 **Every answer carries** _meta: source, licence (CC BY 4.0), the date the data was built, the canonical page url to cite, and its caveats (not financial, insurance or medical advice; a step without checked evidence reads not verified).

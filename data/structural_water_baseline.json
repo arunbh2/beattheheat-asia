@@ -1,0 +1,12 @@
+{
+  "_meta": {
+    "title": "Structural water baseline, by city",
+    "schema": "Joined once a year. Each figure keeps its source, year and the area it describes (city, district, province or country); where no city-level figure exists, the district or province figure is used and named as such. Every unknown is null. Nothing is a score or a rank.",
+    "planned_sources": [
+      { "id": "aqueduct-4", "name": "WRI Aqueduct 4.0 global maps (baseline water stress, drought risk)", "licence": "CC BY 4.0", "url": "https://datasets.wri.org/datasets/aqueduct-global-maps-40-data", "area": "sub-basin", "status": "not yet joined" },
+      { "id": "jrc-gsw", "name": "EC JRC Global Surface Water Explorer v1.5 (surface water occurrence and change)", "licence": "Copernicus open data; credit EC JRC/Google", "url": "https://global-surface-water.appspot.com/download", "area": "grid", "status": "not yet joined" },
+      { "id": "jmp", "name": "WHO/UNICEF Joint Monitoring Programme (drinking water and sanitation service levels)", "licence": "see washdata.org", "url": "https://washdata.org/data", "area": "country, urban and rural", "status": "not yet joined" }
+    ]
+  },
+  "cities": {}
+}

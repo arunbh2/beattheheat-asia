@@ -60,10 +60,24 @@ export function openapi(base: string = C.API) {
         q("kind", "Kind of document", { type: "string", enum: C.FINANCE_KINDS }),
         q("check", "checked or not confirmed", { type: "string", enum: ["checked", "not confirmed"] }),
         q("place", "Place code as in the lists, for example IN, BD, ASEAN"), ...PAGE], "A page of documents, each with its link and check"),
+      "/v1/water/pulse.json": { get: { operationId: "getWaterPulse", summary: "The daily water pulse: modelled rain, drying power, soil moisture and river flow for every covered city, with local reports and data credits",
+        description: `${C.CAVEATS.water} Cite "${C.CITATION}" and link ${C.PULSE_URL}. Responses may be cached for an hour.`,
+        responses: { "200": { description: "The water pulse as written each day (alphabetical by city)", content: { "application/json": { schema: { $ref: "#/components/schemas/WaterPulse" } } } }, "503": { description: "Not read yet" } } } },
       "/v1/openapi.json": { get: { operationId: "openapi", summary: "This document", responses: { "200": { description: "OpenAPI 3.1 document", content: { "application/json": { schema: { type: "object" } } } } } } }
     },
     components: {
       schemas: {
+        WaterPulse: {
+          type: "object", required: ["_meta", "attribution", "cities"],
+          properties: {
+            _meta: { type: "object", properties: { citation: { type: "string" }, canonical_url: { type: "string", format: "uri" }, generated_at: { type: "string" }, content_changed: { type: ["string", "null"] }, what_it_is_not: { type: "string" }, stale: { type: "array", items: { type: "string" } } } },
+            attribution: { type: "array", items: { type: "object", properties: { text: { type: "string" }, url: { type: "string" }, licence: { type: ["string", "null"] }, terms: { type: "string" } } } },
+            cities: { type: "array", items: { type: "object", properties: {
+              city_id: { type: "string" }, name: { type: "string" }, country: { type: "string" }, canonical_url: { type: "string", format: "uri" },
+              live_pulse: { type: "object", properties: { precip_30d_mm: { type: ["number", "null"] }, et0_7d_mm: { type: ["number", "null"] }, vpd_max_kpa: { type: ["number", "null"] }, soil_moisture_0_100cm: { type: ["number", "null"] }, glofas_discharge_m3s: { type: ["number", "null"] } } },
+              structural_baseline: { type: ["object", "null"] }, local_ground_truth: { type: ["object", "null"] } } } }
+          }
+        },
         Meta: {
           type: "object", required: ["source", "license", "updated_at", "url"],
           properties: { source: { type: "string" }, license: { type: "string" }, updated_at: { type: "string" }, url: { type: "string", format: "uri" }, caveats: { type: "array", items: { type: "string" } } }
