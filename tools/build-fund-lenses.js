@@ -55,7 +55,7 @@ function lensPages(T, D, o, { page, write, esc, ROOT, HEAD }) {
         <thead><tr>${p.TABLE.cols.map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead>
         <tbody>${rows.map(r => `<tr>${r.cells.map((c, i) => `<td data-label="${esc(p.TABLE.cols[i])}">${i ? esc(c) : `<b>${esc(c)}</b>`}</td>`).join("")}<td data-label="${esc(p.TABLE.cols[2])}">${esc(r.text)} ${src(r)}</td></tr>`).join("")}</tbody></table></div>${go(p.TABLE)}</section>` : "";
     const sibs = T.PAGES.filter(x => x !== p);
-    const nav = [...(rows.length ? [[p.TABLE.id, p.TABLE.h.split(",")[0]]] : []), ...secs.map(s => [s.id, s.h.split(/[,:]/)[0]]), ["reading", "What these documents do not yet see"], ["proposals", "Proposals"], ...(p.QUESTIONS ? [["questions", "Open questions"]] : []), ["limits", "Limits"], ["documents", "The documents"]];
+    const nav = [...(rows.length ? [[p.TABLE.id, p.TABLE.h.split(",")[0]]] : []), ...secs.map(s => [s.id, s.h.split(/[,:]/)[0]]), ...(o.extraNav ? o.extraNav(p) : []), ["reading", "What these documents do not yet see"], ["proposals", "Proposals"], ...(p.QUESTIONS ? [["questions", "Open questions"]] : []), ["limits", "Limits"], ["documents", "The documents"]];
     const html = `
   <article class="container br wbh">
     <header class="br-head"><p><a class="fl-pill" href="/understand/#lenses">Understand <span aria-hidden="true">·</span> Institutional and system lenses</a></p>
@@ -70,6 +70,7 @@ function lensPages(T, D, o, { page, write, esc, ROOT, HEAD }) {
       <p><b>Not advice.</b> ${esc(T.READ.advice)}</p></aside>
     ${table}
     ${secs.map(section).join("")}
+    ${o.extra ? o.extra(p) : ""}
     <section class="br-s" id="reading"><h2>What these documents do not yet see</h2>
       <div class="cs-note cs-note--example"><p class="cs-note__label">Common Shade's reading, not the documents'</p>
       <ul>${p.READING.map(([t, l]) => `<li>${esc(t)} <span class="sol-note">${l.map(link).join(" · ")}</span></li>`).join("")}</ul></div></section>

@@ -52,7 +52,7 @@ Sources: [UNEP, reported by IISD: Kigali Amendment enters into force](https://sd
 
 [See it on the map](https://beattheheat.asia/#break-cleancool) · [Who works on this](https://beattheheat.asia/heat-network/?action=cleancool)
 
-Moving now [Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial](https://beattheheat.asia/signals/#sig-cop31-cooling-ministerial-2026) (Funded, original checked, 16 November 2026); [The Antalya Compact for Energy Efficient Buildings opens for endorsement](https://beattheheat.asia/signals/#sig-cop31-antalya-compact-2026) (Announced, original checked, 29 October 2026) · [All 5 on Signals](https://beattheheat.asia/signals/?lever=cleancool)
+Moving now [Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial](https://beattheheat.asia/signals/#sig-cop31-cooling-ministerial-2026) (Funded, original checked, 16 November 2026); [The Antalya Compact for Energy Efficient Buildings opens for endorsement](https://beattheheat.asia/signals/#sig-cop31-antalya-compact-2026) (Announced, original checked, 29 October 2026) · [All 8 on Signals](https://beattheheat.asia/signals/?lever=cleancool)
 
 ## Keep water in the soil
 
@@ -118,7 +118,7 @@ Sources: [Vellingiri et al., 2020: Combating Climate Change-induced Heat Stress:
 
 [See it on the map](https://beattheheat.asia/#break-coolbydesign) · [Who works on this](https://beattheheat.asia/heat-network/?action=coolbydesign)
 
-Moving now [Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial](https://beattheheat.asia/signals/#sig-cop31-cooling-ministerial-2026) (Funded, original checked, 16 November 2026); [The Antalya Compact for Energy Efficient Buildings opens for endorsement](https://beattheheat.asia/signals/#sig-cop31-antalya-compact-2026) (Announced, original checked, 29 October 2026) · [All 5 on Signals](https://beattheheat.asia/signals/?lever=coolbydesign)
+Moving now [Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial](https://beattheheat.asia/signals/#sig-cop31-cooling-ministerial-2026) (Funded, original checked, 16 November 2026); [The Antalya Compact for Energy Efficient Buildings opens for endorsement](https://beattheheat.asia/signals/#sig-cop31-antalya-compact-2026) (Announced, original checked, 29 October 2026) · [All 6 on Signals](https://beattheheat.asia/signals/?lever=coolbydesign)
 
 ## Green, cool cities
 
@@ -236,6 +236,8 @@ Cuts the link: Failing harvests → Farmers fall into debt. How soon it works: 1
 - [Pradhan Mantri Fasal Bima Yojana, India’s national crop insurance scheme](https://pmfby.gov.in/) Ministry of Agriculture and Farmers Welfare, India
 
 [See it on the map](https://beattheheat.asia/#break-farmcredit) · [Who works on this](https://beattheheat.asia/heat-network/?action=farmcredit)
+
+Moving now [Crop insurance claims still pending](https://beattheheat.asia/signals/#sig-pmfby-pending-claims-2026) (Finding, July 2026); [Debt, storage and wheat sold below the support price](https://beattheheat.asia/signals/#sig-wheat-distress-sales-2025) (Finding, 2025)
 
 ## Heat action plans
 
@@ -370,7 +372,7 @@ Sources: [Anticipation Hub: shock-responsive social protection simulation for an
 
 [See it on the map](https://beattheheat.asia/#break-socialprotection) · [Who works on this](https://beattheheat.asia/heat-network/?action=socialprotection)
 
-Moving now [Only 35% of countries report health early warning systems for heat-related illness](https://beattheheat.asia/signals/#sig-ifrc-heat-warnings-2026) (Finding, October 2026); [Heat, lost wages and kidney symptoms among informal workers in India](https://beattheheat.asia/signals/#sig-iied-heat-wages-kidney-2026) (Finding, July 2026) · [All 4 on Signals](https://beattheheat.asia/signals/?lever=socialprotection)
+Moving now [Only 35% of countries report health early warning systems for heat-related illness](https://beattheheat.asia/signals/#sig-ifrc-heat-warnings-2026) (Finding, October 2026); [Heat, lost wages and kidney symptoms among informal workers in India](https://beattheheat.asia/signals/#sig-iied-heat-wages-kidney-2026) (Finding, July 2026) · [All 5 on Signals](https://beattheheat.asia/signals/?lever=socialprotection)
 
 ## Free care for heat illness
 
@@ -414,6 +416,8 @@ Sources: [Jay et al., 2021: electric fan use for cooling during hot weather, a b
 - [Heat Resilient Cities Framework: cooling access treated as a public service and a question of energy justice, including for tenants and informal settlements (pp. 8-9)](https://niua.in/publication-details/Heat_Resilient_Cities_Framework) National Institute of Urban Affairs, Climate Centre for Cities (C-Cube), 2026
 
 [See it on the map](https://beattheheat.asia/#break-affordablecool) · [Who works on this](https://beattheheat.asia/heat-network/?action=affordablecool)
+
+Moving now [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) (Delivered, original checked, August 2026); [Delhi's rebate for efficient air conditioners and fans](https://beattheheat.asia/signals/#sig-delhi-ac-rebate-2025) (Adopted, original checked, June 2025)
 
 ## Cool, affordable housing
 
@@ -568,7 +572,7 @@ Sources: [Red Cross Red Crescent Climate Centre, 2024](https://www.climatecentre
 
 [See it on the map](https://beattheheat.asia/#break-anticipatory) · [Who works on this](https://beattheheat.asia/heat-network/?action=anticipatory)
 
-Moving now [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) (Finding, December 2026); [COP31 opens in Antalya](https://beattheheat.asia/signals/#sig-cop31-2026) (Gathering, 9 November 2026) · [All 13 on Signals](https://beattheheat.asia/signals/?lever=anticipatory)
+Moving now [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) (Finding, December 2026); [COP31 opens in Antalya](https://beattheheat.asia/signals/#sig-cop31-2026) (Gathering, 9 November 2026) · [All 14 on Signals](https://beattheheat.asia/signals/?lever=anticipatory)
 
 ## Heat-smart lending
 
@@ -679,6 +683,8 @@ Sources: [Energy Efficiency Services Limited, 2026: EESL Corporate Presentation 
 
 [See it on the map](https://beattheheat.asia/#break-efficientac)
 
+Moving now [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) (Delivered, original checked, August 2026); [Green public procurement for room air conditioners in ASEAN](https://beattheheat.asia/signals/#sig-ace-asean-ac-green-procurement-2026) (Guidance, July 2026) · [All 7 on Signals](https://beattheheat.asia/signals/?lever=efficientac)
+
 ## Heat-tolerant seed that farmers can get and want
 
 Heat-tolerant varieties, sold where farmers buy seed and bred for the grain, taste and market they want, help a harvest survive a hot spell without new borrowing.
@@ -701,6 +707,8 @@ Sources: [CGIAR Initiative on Market Intelligence, 2025: Seeds of Change: Farmer
 
 [See it on the map](https://beattheheat.asia/#break-heatseed)
 
+Moving now [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) (Finding, December 2026); [Extreme heat and agriculture: the FAO-WMO joint report](https://beattheheat.asia/signals/#sig-fao-wmo-extreme-heat-agriculture-2026) (Finding, May 2026) · [All 3 on Signals](https://beattheheat.asia/signals/?lever=heatseed)
+
 ## Shared cold rooms and storage at the farm gate
 
 Shared cold rooms, packhouses and credit against stored produce let growers wait for a fair price instead of selling at once to repay a loan.
@@ -719,6 +727,8 @@ Sources: [World Bank ESMAP, 2024: Sustainable Cooling in Off-Grid Rural Areas](h
 
 [See it on the map](https://beattheheat.asia/#break-farmgatecold)
 
+Moving now [Haryana's first cold-chain development policy](https://beattheheat.asia/signals/#sig-haryana-cold-chain-policy-2026) (Adopted, original checked, April 2026); [Temperature moves India's vegetable prices more than rain](https://beattheheat.asia/signals/#sig-rbi-vegetable-prices-2025) (Finding, 2025) · [All 3 on Signals](https://beattheheat.asia/signals/?lever=farmgatecold)
+
 ## Shade, water and cooling for animals
 
 Shade, drinking water, ventilation and cooler hours for feeding and work keep animals eating and producing through a heatwave, and keep milk, eggs and income flowing.
@@ -734,6 +744,8 @@ Sources: [ICAR-CRIDA, 2022: Heat Wave 2022: Causes, Impacts and Way Forward for 
 Sources: [Journal of Veterinary and Animal Sciences, 2022: Effect of Seasonal Variation in Temperature Humidity Index on Milk Production and Its Composition in Murrah Buffaloes](https://jvas.in/article/effect-of-seasonal-variation-in-temperature-humidity-index-on-milk-production-and-its-composition-in-murrah-buffaloes/)
 
 [See it on the map](https://beattheheat.asia/#break-animalcool)
+
+Moving now [Extreme heat and agriculture: the FAO-WMO joint report](https://beattheheat.asia/signals/#sig-fao-wmo-extreme-heat-agriculture-2026) (Finding, May 2026)
 
 ---
 Human edition: https://beattheheat.asia/actions/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

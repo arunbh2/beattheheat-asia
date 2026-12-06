@@ -255,6 +255,20 @@
    "url": "https://beattheheat.asia/signals/#sig-clinicians-heat-pregnancy-2026"
   },
   {
+   "id": "sig-eesl-efficient-appliances-2026",
+   "title": "EESL's efficient fans and air conditioners",
+   "kind": "Commitment",
+   "who": "Energy Efficiency Services Limited",
+   "where": "India",
+   "places": "india",
+   "latest_development": "2026-08",
+   "furthest_step_with_evidence": "Delivered",
+   "evidence_for_that_step": "Checked against an original source",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026"
+  },
+  {
    "id": "sig-india-heatwave-calamity-2026",
    "title": "India adds heatwaves to its notified natural calamities",
    "kind": "Commitment",
@@ -337,6 +351,20 @@
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
    "url": "https://beattheheat.asia/signals/#sig-iied-heat-wages-kidney-2026"
+  },
+  {
+   "id": "sig-pmfby-pending-claims-2026",
+   "title": "Crop insurance claims still pending",
+   "kind": "Finding",
+   "who": "Ministry of Agriculture and Farmers Welfare, India",
+   "where": "Maharashtra, India",
+   "places": "india",
+   "latest_development": "2026-07",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-pmfby-pending-claims-2026"
   },
   {
    "id": "sig-cetex-india-food-inflation-2026",
@@ -507,6 +535,20 @@
    "url": "https://beattheheat.asia/signals/#sig-emissions-gap-2026"
   },
   {
+   "id": "sig-fao-cambodia-drought-advisories-2026",
+   "title": "Planting advisories for Cambodia's farmers ahead of El Niño",
+   "kind": "Commitment",
+   "who": "FAO",
+   "where": "Cambodia",
+   "places": "cambodia",
+   "latest_development": "2026",
+   "furthest_step_with_evidence": "Delivered",
+   "evidence_for_that_step": "Checked against an original source",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-fao-cambodia-drought-advisories-2026"
+  },
+  {
    "id": "sig-gfdrr-annual-report-2025",
    "title": "GFDRR moves into the World Bank's infrastructure work and scales up support on extreme heat",
    "kind": "Finding",
@@ -533,6 +575,20 @@
    "next_scheduled_step": "",
    "review_due": "2027-02-16",
    "url": "https://beattheheat.asia/signals/#sig-heat-governance-pilots-2026"
+  },
+  {
+   "id": "sig-iecc-india-ac-peak-2026",
+   "title": "Air conditioners and India's coming peak",
+   "kind": "Finding",
+   "who": "India Energy and Climate Center, UC Berkeley",
+   "where": "India",
+   "places": "india",
+   "latest_development": "2026",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-iecc-india-ac-peak-2026"
   },
   {
    "id": "sig-maharashtra-heat-coe",
@@ -589,6 +645,104 @@
    "next_scheduled_step": "",
    "review_due": "2027-02-16",
    "url": "https://beattheheat.asia/signals/#sig-narayanganj-hap"
+  },
+  {
+   "id": "sig-vn-cooling-plan-2025",
+   "title": "Viet Nam's National Cooling Action Plan",
+   "kind": "Commitment",
+   "who": "Government of Viet Nam",
+   "where": "Viet Nam",
+   "places": "viet-nam",
+   "latest_development": "2025-08",
+   "furthest_step_with_evidence": "Announced",
+   "evidence_for_that_step": "Checked against an original source",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-vn-cooling-plan-2025"
+  },
+  {
+   "id": "sig-delhi-ac-rebate-2025",
+   "title": "Delhi's rebate for efficient air conditioners and fans",
+   "kind": "Commitment",
+   "who": "Delhi Electricity Regulatory Commission",
+   "where": "Delhi, India",
+   "places": "india",
+   "latest_development": "2025-06",
+   "furthest_step_with_evidence": "Adopted",
+   "evidence_for_that_step": "Checked against an original source",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-delhi-ac-rebate-2025"
+  },
+  {
+   "id": "sig-bee-district-cooling-roadmap-2025",
+   "title": "A district cooling roadmap for India",
+   "kind": "Guidance",
+   "who": "Bureau of Energy Efficiency and GIZ India",
+   "where": "India",
+   "places": "india",
+   "latest_development": "2025",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-bee-district-cooling-roadmap-2025"
+  },
+  {
+   "id": "sig-clasp-india-ac-standards-2025",
+   "title": "India's tighter air conditioner standards and the peak",
+   "kind": "Finding",
+   "who": "CLASP",
+   "where": "India",
+   "places": "india",
+   "latest_development": "2025",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-clasp-india-ac-standards-2025"
+  },
+  {
+   "id": "sig-rbi-vegetable-prices-2025",
+   "title": "Temperature moves India's vegetable prices more than rain",
+   "kind": "Finding",
+   "who": "Reserve Bank of India",
+   "where": "India",
+   "places": "india",
+   "latest_development": "2025",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-rbi-vegetable-prices-2025"
+  },
+  {
+   "id": "sig-unep-global-cooling-watch-2025",
+   "title": "A passive-first path for the world's cooling",
+   "kind": "Finding",
+   "who": "UNEP and the Cool Coalition",
+   "where": "Worldwide",
+   "places": "global",
+   "latest_development": "2025",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-unep-global-cooling-watch-2025"
+  },
+  {
+   "id": "sig-wheat-distress-sales-2025",
+   "title": "Debt, storage and wheat sold below the support price",
+   "kind": "Finding",
+   "who": "Indian Journal of Agricultural Economics",
+   "where": "India",
+   "places": "india",
+   "latest_development": "2025",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-06",
+   "url": "https://beattheheat.asia/signals/#sig-wheat-distress-sales-2025"
   }
  ]
 }

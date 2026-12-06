@@ -1,7 +1,7 @@
 ---
 title: "From seed to plate: extreme heat across South and Southeast Asia's food system"
 url: https://beattheheat.asia/understand/food-and-agriculture/
-updated: 2026-10-01
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -88,6 +88,41 @@ Crop insurance reaches many farmers, and its delays and data gaps are documented
 
 - In a field study of weather-based crop insurance in Maharashtra, farmers ranked delay in getting the claim amount (46.66%) among their main constraints, and 73.33% said they lacked trust in the insurance companies. [IJAEES (Peer-Reviewed Field Evaluation), 2024](https://www.extensionjournal.com/article/view/712/7-6-36) · Independent
 - Answering in Parliament in July 2026, the agriculture ministry listed Rs. 223.24 crore of PMFBY claims pending in Maharashtra, for crop damage caused by heavy rainfall, drought and hailstorms. [Lok Sabha / Ministry of Agriculture & Farmers Welfare, India, 2026](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS25_tpFUNy.pdf?source=lsapps) · Official
+
+## On the map
+
+Where this lens meets the systems map: the cycles it feeds, the routes heat travels and the points where each can be interrupted. A cycle feeds itself; a route does not return to its start.
+
+### Cycles
+
+- [The storage gap](https://beattheheat.asia/#loop-coldgap) A cycle, evidence emerging: Farmers fall into debt → Harvests sold in distress, and round again. With no store to wait in and debts to repay, growers sell at harvest below the going price; selling low leaves less to repay, so the next harvest is sold in a hurry too.
+- [The farm-debt loop](https://beattheheat.asia/#loop-farmdebt) A cycle, evidence emerging: Failing harvests → Farmers fall into debt, and round again. A failed harvest pushes farmers into debt. Debt leaves less for seed, water and fertiliser, so the next harvest fails more easily.
+- [The groundwater loop](https://beattheheat.asia/#loop-pumping) A cycle: Water shortages → Irrigation demand soars → Groundwater over-pumped, and round again. Dry fields need more water, so farmers pump harder, aquifers fall and the shortage deepens.
+
+### Routes, not cycles
+
+- [From field to family](https://beattheheat.asia/#route-field) A route across systems, 6 steps. Working through the hottest hours, without rest, water or shade, can kill. From a dry field to a death that may never be counted as heat.
+- [The household squeeze](https://beattheheat.asia/#route-squeeze4) A route, not a cycle, 5 steps. Four pressures arrive in the same hot weeks; a household that can absorb one may not absorb four. That is why protection that reaches the household, not just one of its costs, matters.
+
+### Where it can break
+
+- [Heat-tolerant seed that farmers can get and want](https://beattheheat.asia/actions/#heatseed) Breaks Farmers fall into debt → Failing harvests Watch for: Tolerance is not enough on its own: late-sown wheat was likely hit hardest in 2022 even though many varieties carry heat tolerance.
+- [Shared cold rooms and storage at the farm gate](https://beattheheat.asia/actions/#farmgatecold) Breaks Farmers fall into debt → Harvests sold in distress Watch for: Some off-grid cold-chain technologies are still emerging and unproven in many markets, and larger solar refrigerators cost about US$1,240–3,800.
+- [Shade, water and cooling for animals](https://beattheheat.asia/actions/#animalcool) Breaks Livestock losses → Hunger and malnutrition Watch for: Yield alone hides part of the loss: in Murrah buffaloes, milk fat, protein and solids-not-fat also fell as the temperature-humidity index rose.
+- [Crop insurance and fair credit](https://beattheheat.asia/actions/#farmcredit) Breaks Failing harvests → Farmers fall into debt
+
+## Moving now in this field
+
+Developments on Signals that bear on this lens, newest first, with the furthest step each has evidence for. A finding is not a commitment, and a scheduled date is not delivery.
+
+- [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
+- [Heat, lost wages and kidney symptoms among informal workers in India](https://beattheheat.asia/signals/#sig-iied-heat-wages-kidney-2026) Finding · latest development July 2026
+- [Crop insurance claims still pending](https://beattheheat.asia/signals/#sig-pmfby-pending-claims-2026) Finding · latest development July 2026
+- [Heat and food prices in India: effects that last for months](https://beattheheat.asia/signals/#sig-cetex-india-food-inflation-2026) Finding · latest development June 2026
+- [Extreme heat and agriculture: the FAO-WMO joint report](https://beattheheat.asia/signals/#sig-fao-wmo-extreme-heat-agriculture-2026) Finding · latest development May 2026
+- [Haryana's first cold-chain development policy](https://beattheheat.asia/signals/#sig-haryana-cold-chain-policy-2026) Adopted, original checked · latest development April 2026
+
+[All 9 on Signals](https://beattheheat.asia/signals/?topic=food)
 
 ## What these documents do not yet see
 

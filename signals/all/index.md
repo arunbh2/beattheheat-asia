@@ -5,7 +5,7 @@ updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
-> All 41 records on Signals, newest first, on one page.
+> All 52 records on Signals, newest first, on one page.
 
 Signals
 
@@ -112,7 +112,7 @@ Sources and review
 
 ReviewRecord last reviewed 6 December 2026. Sources last checked never. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
-Explore on Common Shade[Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/#parts)[India](https://beattheheat.asia/countries/india/)[Philippines](https://beattheheat.asia/countries/philippines/)[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)
+Explore on Common Shade[Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/#parts)[India](https://beattheheat.asia/countries/india/)[Philippines](https://beattheheat.asia/countries/philippines/)[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)[Heat-tolerant seed that farmers can get and want](https://beattheheat.asia/actions/#heatseed)
 
 Commitment[COP31 watch](https://beattheheat.asia/signals/#cop31)Latest development 22 November 2026
 
@@ -897,6 +897,67 @@ Explore on Common Shade[Heat-safe pregnancy and newborn care](https://beatthehea
 
 CommitmentLatest development August 2026
 
+### [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026)
+
+Energy Efficiency Services Limited India
+
+EESL reports 23.59 lakh energy-efficient fans distributed under its UJALA programme, beside 3,146 air conditioners sold under its super-efficient air conditioner programme.
+
+Heat link: Common Shade's reading Efficient fans and air conditioners cut cooling bills and peak demand in hot weather; the programme's own heat wording was not checked.
+
+What is tracked (1 deliverable)
+
+#### Efficient fans and air conditioners sold through EESL programmes Service
+
+- DeliveredPartly delivered, August 2026: original checked
+
+Announced, Adopted and Funded: no separate evidence recorded. No evaluation found.
+
+Next step, as the sources describe itAn evaluation of who was reached. Commitment made by Energy Efficiency Services Limited.
+
+Evidence, history and what is not known
+
+#### Efficient fans and air conditioners sold through EESL programmes
+
+- August 2026 **Partly delivered**. Fans distributed and air conditioners sold, as EESL reports
+
+- [Energy Efficiency Services Limited (EESL), EESL Corporate Presentation (27 August 2026)](https://events.development.asia/system/files/materials/2026/09/05-eesl-corporate-presentation_27082026_0.pdf) Original
+EESL's presentation reports the fans distributed and the air conditioners sold. original checked: checked 6 December 2026 for “23.59 lakh Energy efficient fans distributed”, “3,146 nos. ACs sold”
+
+Not known yet
+
+- Who bought them, and whether they replaced less efficient units: not found in the sources checked
+
+What would change this recordAn evaluation of who was reached.
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: India
+
+**Type of protection**: Household cooling
+
+**Equity provisions**: Not assessed
+
+**Who delivers**: Energy Efficiency Services Limited
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Reported delivered
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[The cooling trap](https://beattheheat.asia/understand/cooling-trap/#markets)[India](https://beattheheat.asia/countries/india/)[Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac)[Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool)
+
+CommitmentLatest development August 2026
+
 ### [India adds heatwaves to its notified natural calamities](https://beattheheat.asia/signals/#sig-india-heatwave-calamity-2026)
 
 Government of India India
@@ -1179,7 +1240,7 @@ Sources and review
 
 ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
-Explore on Common Shade[The cooling trap](https://beattheheat.asia/understand/cooling-trap/#standards)[Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool)
+Explore on Common Shade[The cooling trap](https://beattheheat.asia/understand/cooling-trap/#standards)[Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool)[Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac)
 
 FindingLatest development July 2026
 
@@ -1198,6 +1259,26 @@ Sources and review
 ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Explore on Common Shade[Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/#farm)[India](https://beattheheat.asia/countries/india/)[Heat-safe work](https://beattheheat.asia/actions/#heatrules)[Social protection floors](https://beattheheat.asia/actions/#socialprotection)
+
+FindingLatest development July 2026
+
+### [Crop insurance claims still pending](https://beattheheat.asia/signals/#sig-pmfby-pending-claims-2026)
+
+Ministry of Agriculture and Farmers Welfare, India Maharashtra, India
+
+Answering in Parliament in July 2026, India's agriculture ministry listed Rs. 223.24 crore of PMFBY claims pending in Maharashtra, for crop damage caused by heavy rainfall, drought and hailstorms.
+
+Heat link: Common Shade's reading The answer names rainfall, drought and hailstorms, not heat; claim delays shape whether insurance helps after a heat-hit season.
+
+What to watchA finding, not a commitment: watch whether pending claims are paid, and how quickly.
+
+Sources and review
+
+- [Lok Sabha / Ministry of Agriculture & Farmers Welfare, India, Starred Question No. 25: Pending Claims of PMFBY (July 2026)](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS25_tpFUNy.pdf?source=lsapps) Originalchecked 6 December 2026
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Explore on Common Shade[Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/#insurance)[India](https://beattheheat.asia/countries/india/)[Crop insurance and fair credit](https://beattheheat.asia/actions/#farmcredit)
 
 FindingLatest development June 2026
 
@@ -1251,7 +1332,7 @@ Sources and review
 
 ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
-Explore on Common Shade[Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/#farm)[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)
+Explore on Common Shade[Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/#farm)[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)[Heat-tolerant seed that farmers can get and want](https://beattheheat.asia/actions/#heatseed)[Shade, water and cooling for animals](https://beattheheat.asia/actions/#animalcool)
 
 FindingLatest development May 2026
 
@@ -1352,7 +1433,7 @@ Health and equity reach
 
 Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
 
-Explore on Common Shade[Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/#cold)[India](https://beattheheat.asia/countries/india/)[Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool)[Paying for protection](https://beattheheat.asia/paying-for-protection/)
+Explore on Common Shade[Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/#cold)[India](https://beattheheat.asia/countries/india/)[Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool)[Shared cold rooms and storage at the farm gate](https://beattheheat.asia/actions/#farmgatecold)[Paying for protection](https://beattheheat.asia/paying-for-protection/)
 
 CommitmentLatest development 31 March 2026
 
@@ -1841,6 +1922,67 @@ ReviewRecord last reviewed 16 November 2026. Sources last checked 9 November 202
 
 Explore on Common Shade[Heat action plans](https://beattheheat.asia/actions/#hap)[Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget)
 
+CommitmentLatest development 2026
+
+### [Planting advisories for Cambodia's farmers ahead of El Niño](https://beattheheat.asia/signals/#sig-fao-cambodia-drought-advisories-2026)
+
+FAO Cambodia
+
+FAO's satellite monitoring identified Cambodia as at high risk of severe drought in the 2026 El Niño, and its planting advisories reached over 4 000 farmers.
+
+Heat link: Common Shade's reading The advisories respond to El Niño drought risk, which comes with heat; heat is not named in the checked terms.
+
+What is tracked (1 deliverable)
+
+#### Planting advisories from satellite drought monitoring Service
+
+- DeliveredPartly delivered, 2026: original checked
+
+Announced, Adopted and Funded: no separate evidence recorded. No evaluation found.
+
+Next step, as the sources describe itAn evaluation of the season. Commitment made by FAO.
+
+Evidence, history and what is not known
+
+#### Planting advisories from satellite drought monitoring
+
+- 2026 **Partly delivered**. Advisories reached farmers, as FAO reports
+
+- [FAO, When El Niño Brings Drought, Every Minute Counts (Cambodia ASIS Early Warning)](https://www.fao.org/newsroom/story/when-el-nino-brings-drought-every-minute-counts/en) Original
+FAO reports the drought-risk finding and how many farmers the advisories reached. original checked: checked 6 December 2026 for “identified Cambodia as being at high risk of severe drought”, “over 4 000 farmers benefiting from these advisories”From the checked pageIn June 2026, the Food and Agriculture Organization of the United Nations (FAO), drawing on 41 years of satellite observations as part of its Agricultural Stress Index System (ASIS), identified Cambodia as being at high risk of severe drought during the El Niño cycle.
+
+Not known yet
+
+- What farmers did with the advice, and the season's outcome: not found in the sources checked
+
+What would change this recordAn evaluation of the season.
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: Cambodia
+
+**Type of protection**: Warning and response systems
+
+**Equity provisions**: Not assessed
+
+**Who delivers**: FAO
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Reported delivered
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/#farm)[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)[Heat-tolerant seed that farmers can get and want](https://beattheheat.asia/actions/#heatseed)
+
 FindingLatest development 2026
 
 ### [GFDRR moves into the World Bank's infrastructure work and scales up support on extreme heat](https://beattheheat.asia/signals/#sig-gfdrr-annual-report-2025)
@@ -1926,6 +2068,24 @@ Health and equity reach
 Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
 
 Explore on Common Shade[Heat action plans](https://beattheheat.asia/actions/#hap)[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)
+
+FindingLatest development 2026
+
+### [Air conditioners and India's coming peak](https://beattheheat.asia/signals/#sig-iecc-india-ac-peak-2026)
+
+India Energy and Climate Center, UC Berkeley India
+
+Without policy intervention, demand driven by air conditioners could reach 120 GW by 2030, and power shortages are expected as early as 2028, UC Berkeley's India Energy and Climate Center warns.
+
+What to watchA finding, not a commitment: watch whether efficiency standards are tightened on the timetable it models.
+
+Sources and review
+
+- [India Energy & Climate Center (IECC), UC Berkeley, Beating the Heat: How Air Conditioner Efficiency Standards Help India Avert Power Shortages and Cut Consumer Bills](https://iecc.gspp.berkeley.edu/resources/reports/beating-the-heat-ac-efficiency-standards/) Originalchecked 6 December 2026
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Explore on Common Shade[The cooling trap](https://beattheheat.asia/understand/cooling-trap/#street)[India](https://beattheheat.asia/countries/india/)[Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac)
 
 CommitmentLatest development 2026
 
@@ -2156,6 +2316,218 @@ Health and equity reach
 Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
 
 Explore on Common Shade[Bangladesh](https://beattheheat.asia/countries/bangladesh/)[Heat action plans](https://beattheheat.asia/actions/#hap)[Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres)
+
+CommitmentLatest development August 2025
+
+### [Viet Nam's National Cooling Action Plan](https://beattheheat.asia/signals/#sig-vn-cooling-plan-2025)
+
+Government of Viet Nam Viet Nam
+
+Viet Nam's National Cooling Action Plan, summarised with the Energy Transition Partnership, records that the cooling sector consumed energy representing 25.2% of the country's total generated and purchased power.
+
+What is tracked (1 deliverable)
+
+#### A national cooling action plan Plan
+
+- AnnouncedAnnounced, August 2025: original checked
+
+Adopted, Funded and Delivered: not verified in the sources checked. No evaluation found.
+
+Next step, as the sources describe itFormal adoption. Commitment made by Government of Viet Nam.
+
+Evidence, history and what is not known
+
+#### A national cooling action plan
+
+- August 2025 **Announced**. Its summary published
+
+- [Government of Viet Nam & Energy Transition Partnership, Vietnam National Cooling Action Plan (NCAP) Summary](https://www.energytransitionpartnership.org/wp-content/uploads/2025/08/NCAP_Final_National-Cooling-Action-Plan-Summary_EN.pdf) Original
+The published summary of the plan records cooling's share of Viet Nam's power. original checked: checked 6 December 2026 for “representing 25.2% of Vietnam”From the checked page…2018-2022, led by Residential and Commercial AC (7.6% annually). • Energy Consumption: 71.38 TWh (65.95 TWh electricity + fuel), representing 25.2% of Vietnam's total generated and purchased power. • Proportion of energy consumption of cooling sub-sectors in 2022: Industrial Refrigeratio…
+
+Not known yet
+
+- Formal adoption and its date: not found in the sources checked
+
+What would change this recordFormal adoption.
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: Viet Nam
+
+**Type of protection**: Other or unclear
+
+**Equity provisions**: Not assessed
+
+**Who delivers**: Government of Viet Nam
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Announced (proposed)
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[The cooling trap](https://beattheheat.asia/understand/cooling-trap/#standards)[Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac)[Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool)
+
+CommitmentLatest development June 2025
+
+### [Delhi's rebate for efficient air conditioners and fans](https://beattheheat.asia/signals/#sig-delhi-ac-rebate-2025)
+
+Delhi Electricity Regulatory Commission Delhi, India
+
+Delhi's electricity regulator approved a scheme for Tata Power-DDL customers to replace air conditioners below 5 stars and buy efficient BLDC fans, estimating savings of 815 kWh a year for each air conditioner and 141 kWh a year for each fan.
+
+Heat link: Common Shade's reading Efficient units draw less at the hot-weather peak and cost less to run; the order's own heat wording was not checked.
+
+What is tracked (1 deliverable)
+
+#### A replacement and rebate scheme for 5-star air conditioners and BLDC fans Service
+
+- AdoptedAdopted, June 2025: original checked
+
+Announced: no separate evidence recorded. Funded and Delivered: not verified in the sources checked. No evaluation found.
+
+Next step, as the sources describe itUptake reported. Commitment made by Delhi Electricity Regulatory Commission.
+
+Evidence, history and what is not known
+
+#### A replacement and rebate scheme for 5-star air conditioners and BLDC fans
+
+- June 2025 **Adopted**. Approved by the regulator's order
+
+- [Delhi Electricity Regulatory Commission (DERC), Order in Petition No. 64/2024: Tata Power-DDL Replacement Scheme for Non-5 Star ACs and BLDC Fans](https://www.derc.gov.in/sites/default/files/Order%20in%20Petition%20No.%2064_2024%20-%2018.06.2025.pdf) Original
+The order sets out the scheme and the savings it estimates for each appliance. original checked: checked 6 December 2026 for “815 kWh/year for every BEE 5 Star rated Air Conditioner”, “141 kWh/year for every BLDC Fan”From the checked pageBy implementing this scheme, it is expected to save deemed energy consumption by a conservative estimate of 815 kWh/year for every BEE 5 Star rated Air Conditioner and 141 kWh/year for every BLDC Fan.
+
+Not known yet
+
+- How many units were replaced, and for which households: not found in the sources checked
+
+What would change this recordUptake reported.
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: Delhi, India
+
+**Type of protection**: Household cooling
+
+**Equity provisions**: Not assessed
+
+**Who delivers**: Delhi Electricity Regulatory Commission
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Approved or adopted
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[The cooling trap](https://beattheheat.asia/understand/cooling-trap/#standards)[India](https://beattheheat.asia/countries/india/)[Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac)[Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool)
+
+GuidanceLatest development 2025
+
+### [A district cooling roadmap for India](https://beattheheat.asia/signals/#sig-bee-district-cooling-roadmap-2025)
+
+Bureau of Energy Efficiency and GIZ India India
+
+India's district cooling roadmap notes that room air conditioners have been estimated to account for 40-60% of peak electricity load during the hottest hours, and cites GIFT City's planned 180,000 TR as a proof of concept; planned capacity is not capacity in use.
+
+What to watchGuidance, not a commitment: watch for cities that adopt district cooling in plans or rules.
+
+Sources and review
+
+- [Bureau of Energy Efficiency (BEE) & GIZ India, District Cooling Roadmap for India: Outlining Strategies for Scaling Shared Cooling Infrastructure](https://beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf) Originalchecked 6 December 2026
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Explore on Common Shade[The cooling trap](https://beattheheat.asia/understand/cooling-trap/#tiers)[India](https://beattheheat.asia/countries/india/)[Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool)[Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac)
+
+FindingLatest development 2025
+
+### [India's tighter air conditioner standards and the peak](https://beattheheat.asia/signals/#sig-clasp-india-ac-standards-2025)
+
+CLASP India
+
+By 2030, India's new air conditioner efficiency standards could reduce peak electricity load by 8–10 GW, CLASP estimates.
+
+What to watchA finding, not a commitment: watch the standard's effective date and how the market shifts.
+
+Sources and review
+
+- [CLASP, India Raises AC Efficiency Amid Growing Demand](https://www.clasp.ngo/about/insights/india-raises-ac-efficiency-amid-growing-demand/) Originalchecked 6 December 2026
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Explore on Common Shade[The cooling trap](https://beattheheat.asia/understand/cooling-trap/#standards)[India](https://beattheheat.asia/countries/india/)[Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac)
+
+FindingLatest development 2025
+
+### [Temperature moves India's vegetable prices more than rain](https://beattheheat.asia/signals/#sig-rbi-vegetable-prices-2025)
+
+Reserve Bank of India India
+
+A one-unit increase in temperature deviation adds 2.60 to the momentum of India's vegetable prices, against 0.07 for rainfall, an RBI Bulletin study estimates.
+
+What to watchA finding, not a commitment: watch how food and monetary policy read heat.
+
+Sources and review
+
+- [Reserve Bank of India (RBI Bulletin), Impact of Weather Anomalies on Vegetable Prices in India](https://rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=23390) Originalchecked 6 December 2026
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Explore on Common Shade[Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/#prices)[India](https://beattheheat.asia/countries/india/)[Social protection floors](https://beattheheat.asia/actions/#socialprotection)[Shared cold rooms and storage at the farm gate](https://beattheheat.asia/actions/#farmgatecold)
+
+FindingLatest development 2025
+
+### [A passive-first path for the world's cooling](https://beattheheat.asia/signals/#sig-unep-global-cooling-watch-2025)
+
+UNEP and the Cool Coalition Worldwide
+
+Worldwide, installed cooling capacity could more than triple to 68 TW by 2050; a passive-first pathway would cut projected emissions by 64 per cent and bring US$17 trillion in electricity savings, UNEP's Global Cooling Watch estimates.
+
+What to watchA finding, not a commitment: watch for national cooling plans that adopt a passive-first order.
+
+Sources and review
+
+- [UNEP & Cool Coalition, Global Cooling Watch 2025: The Free Degrees — How Sustainable, Passive-First Cooling Can Save Lives, Money and Food](https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf) Originalchecked 6 December 2026
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Explore on Common Shade[The cooling trap](https://beattheheat.asia/understand/cooling-trap/#tiers)[Cool by design](https://beattheheat.asia/actions/#coolbydesign)[Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool)
+
+FindingLatest development 2025
+
+### [Debt, storage and wheat sold below the support price](https://beattheheat.asia/signals/#sig-wheat-distress-sales-2025)
+
+Indian Journal of Agricultural Economics India
+
+In India's national survey data, wheat farmers indebted to moneylenders and other informal lenders were 2.6 percentage points less likely to sell at or above the support price, and distress sales went with significantly lower household incomes; the study points to warehousing and short-term credit.
+
+Heat link: Common Shade's reading The study is about markets, not heat; heat-hit harvests and spoilage feed the same forced sales (the storage gap on the map).
+
+What to watchA finding, not a commitment: watch for storage and credit schemes that reach small growers at harvest.
+
+Sources and review
+
+- [Indian Journal of Agricultural Economics 80(3), Understanding Distress Sales in Indian Wheat Markets: An Empirical Analysis of Sub-MSP Transactions and Rural Welfare Implications](https://www.isaeindia.com/view-pdf/469) Originalchecked 6 December 2026
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Explore on Common Shade[Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/#cold)[India](https://beattheheat.asia/countries/india/)[Shared cold rooms and storage at the farm gate](https://beattheheat.asia/actions/#farmgatecold)[Crop insurance and fair credit](https://beattheheat.asia/actions/#farmcredit)
 
 [Back to Signals](https://beattheheat.asia/signals/), with what moved, the filters and the watches.
 

@@ -1,6 +1,6 @@
 # Let the map tell the cooling and food stories itself
 
-**Implementation brief, written for the agent that will carry it out. Status: awaiting the owner's approval (6 December 2026). Nothing below is built until the owner approves it, and the owner's answers to the four decisions in section 9 are part of that approval.**
+**Implementation brief, written for the agent that will carry it out. Status: approved by the owner on 6 December 2026 (decisions D1 to D4 as recommended) and built; what was added and left out is in `research/2026-12/map-cooling-food/ledger.md`.**
 
 ---
 

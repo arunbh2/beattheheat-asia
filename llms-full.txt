@@ -1252,6 +1252,8 @@ Where it plays out: Tin-roofed informal settlements in cities such as Dhaka, Kar
 
 Where it breaks: Free care for heat illness, Affordable cooling for the poorest
 
+Read the lens: Who can afford to run cooling: the cooling lens (https://beattheheat.asia/understand/cooling-trap/#markets)
+
 Solutions to try (a suggested match, not a measured effect): Prevent heat-period electricity/water disconnection for inability to pay (https://beattheheat.asia/solutions/#nonphysical_utility_heat_protection); Solar-reflective roof coatings (https://beattheheat.asia/solutions/#passive_cool_roof_coating); Efficient BLDC ceiling fans (https://beattheheat.asia/solutions/#active_bldc_ceiling_fan); On-bill financing and tariff-based cost recovery for efficient cooling (https://beattheheat.asia/solutions/#system_on_bill_finance)
 
 - 1.12 billion of the rural and urban poor are at high risk because they lack access to cooling. (Sustainable Energy for All, 2023, https://www.seforall.org/our-work/research-analysis/chilling-prospects-series/chilling-prospects-global-access-to-cooling-gaps-2023) Type: Agency report. Where: Global, with country estimates. Scale: Global model. Limit: Risk of lacking cooling, estimated from income, power and heat data, not a direct survey.
@@ -1420,6 +1422,8 @@ Where it plays out: India's wheat markets, where national survey data from 2012�
 
 Where it breaks: Shared cold rooms and storage at the farm gate
 
+Read the lens: Cold chains and storage: the food lens (https://beattheheat.asia/understand/food-and-agriculture/#cold)
+
 Solutions to try (a suggested match, not a measured effect): Shared solar-powered food cold rooms (https://beattheheat.asia/solutions/#active_solar_community_cold_room); Brick-and-wet-sand zero-energy produce chamber (https://beattheheat.asia/solutions/#passive_brick_evaporative_chamber); Parametric heat insurance for income shocks (https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance)
 
 - Farmers indebted to moneylenders and other informal lenders were 2.6 percentage points less likely to sell at or above the support price, and distress sales went with significantly lower household incomes; the authors point to storage and short-term credit as ways out. (Indian Journal of Agricultural Economics, 2025, https://www.isaeindia.com/view-pdf/469) Type: Peer-reviewed study. Where: India. Scale: National sample survey data, 2012–13 and 2018–19. Limit: An association in survey data for wheat only; it does not show that debt causes the low price.
@@ -1495,6 +1499,44 @@ Solutions to try (a suggested match, not a measured effect): Pooled pre-arranged
 - Only about 8% of Asia’s US$65 billion in natural catastrophe losses in 2025 was insured. The rest fell on households, businesses and governments. (Swiss Re Institute sigma, reported by Global Reinsurance, https://www.globalreinsurance.com/home/swiss-re-sigma-protection-gap-laid-bare-as-asian-cat-losses-hit-65bn/1458440.article) Type: Industry research, reported by the press. Where: Asia. Scale: Region-wide, 2025. Limit: Covers all natural catastrophes, not heat alone; heat losses are rarely insured at all.
 
 - In developing markets with low insurance cover, the protection gap is driven by unaffordable premiums, limited awareness and weak distribution, and heat’s drag on growth and household incomes could shrink the customer base further. (Global Asia Insurance Partnership, 2026, https://www.gaip.global/publications/physical-risks-on-the-insurance-industry/) Type: Industry research report. Where: Asia. Scale: Region-wide review. Limit: A qualitative assessment; it does not measure the whole cycle in any one place. Our reading: We read it as the cycle on the map: repeated heat losses squeeze incomes, cover becomes harder to afford, and more of the loss falls on households and public budgets.
+
+### Routes, not cycles
+
+A route is a chain of consequences that does not come back to where it began, or several pressures arriving at one place at once. Forcing one into a cycle would misstate how the harm works.
+
+#### From field to family
+
+1. Heat reaches the land. A hot spell arrives at the worst moment of the growing season.
+
+2. Soils dry, harvests fail. Moisture is pulled from the ground just when crops need it most.
+
+3. The shock travels to the market. Smaller harvests mean higher prices, felt by families far from the field.
+
+4. Children eat less, and learn less. Hungry children struggle in class, and the loss follows them for life.
+
+5. Stopping work becomes impossible. With food costing more, there is even less room to rest during the heat.
+
+6. And some don’t survive. Working through the hottest hours, without rest, water or shade, can kill. From a dry field to a death that may never be counted as heat.
+
+#### The household squeeze
+
+1. Food costs more. A hot season cuts harvests, and food prices climb in the markets where workers buy.
+
+2. Cooling costs more. The same weeks bring the year's highest cooling bills.
+
+3. Treatment is paid out of pocket. Someone falls ill in the heat, and the clinic bill is paid from savings or a loan.
+
+4. Wages stop. Days too hot or too sick to work are days without pay.
+
+5. Four pressures, one household. Four pressures arrive in the same hot weeks; a household that can absorb one may not absorb four. That is why protection that reaches the household, not just one of its costs, matters.
+
+#### From a shop counter to a night-time peak
+
+1. A hot week at the shop counter. Heat drives sudden demand, and the cheapest, least efficient units sell most.
+
+2. The evening peak. Millions of units switch on as people come home, keeping demand high after the sun has gone.
+
+3. When the grid gives way. Where the grid cannot keep up, fans stop at home and clinics lose their cooling.
 
 ## Actions that break the vicious cycles of extreme heat
 
@@ -8719,19 +8761,19 @@ Public schemes that could cushion a household through a hot season, in 6 countri
 
 https://beattheheat.asia/growing/
 
-See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 136 changes are recorded since 23 October 2026, 8 of them corrections or revised interpretations and 19 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
+See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 137 changes are recorded since 23 October 2026, 9 of them corrections or revised interpretations and 19 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
 
 ### How the work behind the commons grew
 
-Dated by the publication date of the work Common Shade draws on (1128 of 1961 works dated; 808 have no established date yet, 25 only an "online by" date; 486 links to organisations are counted apart and never dated). Common Shade began gathering this work in October 2026; the dates below are when the work was published, not when it was added.
+Dated by the publication date of the work Common Shade draws on (1156 of 1990 works dated; 809 have no established date yet, 25 only an "online by" date; 486 links to organisations are counted apart and never dated). Common Shade began gathering this work in October 2026; the dates below are when the work was published, not when it was added.
 
-- Before 2024: 473 works. Financing: 81; Institutions and plans: 64; Practical measures: 102; Experience: 23; Evidence: 203.
+- Before 2024: 479 works. Financing: 81; Institutions and plans: 64; Practical measures: 102; Experience: 23; Evidence: 209.
 
-- 2024: 198 works published (95 with a known month), 671 in all by the end of the period. Financing: 118; Institutions and plans: 90; Practical measures: 139; Experience: 44; Evidence: 280.
+- 2024: 202 works published (96 with a known month), 681 in all by the end of the period. Financing: 118; Institutions and plans: 90; Practical measures: 140; Experience: 44; Evidence: 289.
 
-- 2025: 210 works published (123 with a known month), 881 in all by the end of the period. Financing: 173; Institutions and plans: 118; Practical measures: 187; Experience: 69; Evidence: 334.
+- 2025: 220 works published (125 with a known month), 901 in all by the end of the period. Financing: 173; Institutions and plans: 118; Practical measures: 193; Experience: 69; Evidence: 348.
 
-- 2026 so far: 247 works published (143 with a known month), 1128 in all by the end of the period. Financing: 230; Institutions and plans: 138; Practical measures: 252; Experience: 98; Evidence: 410.
+- 2026 so far: 255 works published (146 with a known month), 1156 in all by the end of the period. Financing: 230; Institutions and plans: 138; Practical measures: 260; Experience: 98; Evidence: 430.
 
 ### Changes, newest first
 
@@ -8740,6 +8782,8 @@ Dated by the publication date of the work Common Shade draws on (1128 of 1961 wo
 - Interpretation revised: Three lenses on money: how treasuries, supervisors and investors read extreme heat. Added 6 December 2026 · Public finance, banking and investment documents read and checked 6 December 2026. Why it matters (our reading): Finance officials, supervisors, lenders and funders can see how public budgets, banking rules and private capital describe heat in their own checked words, beside a labelled reading of what those models do not yet see about informal workers, small towns and households. Places: South and Southeast Asia. Review: Each document on the owner's two lists was staged and checked; a line or table row shows only when every term it rests on was found, and draft figures that did not match their sources were left out. Next: Read the lenses https://beattheheat.asia/understand/#lenses. What it took to add this: The question: How do finance ministries, central banks and regulators, and private investors see extreme heat, and what do their models miss about ordinary people? 65 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 46 confirmed, and 19 could not be (7 blocked automated reading, 4 did not respond, 8 did not show the expected text). Still open: Some documents could not be confirmed automatically, and no line rests on them.
 
 - Interpretation revised: Two system lenses: the cooling trap, and heat from seed to plate. Added 6 December 2026 · Cooling-market and food-system documents read and checked 6 December 2026. Why it matters (our reading): City officials, health workers, unions, farm and food organisations and funders can see how air-conditioner markets, standards and refrigerants, and crops, livestock, cold chains and food prices, meet extreme heat in the documents' own checked words, beside a labelled reading of who is left on the hot side. Places: South and Southeast Asia. Review: Each document on the owner's two lists was staged and checked; a line or table row shows only when every term it rests on was found, and draft figures with no matching source were left out. Next: Read the cooling trap https://beattheheat.asia/understand/cooling-trap/. What it took to add this: The question: How do cooling markets and the food system carry extreme heat across South and Southeast Asia, and who carries the cost? 56 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 48 confirmed, and 8 could not be (4 blocked automated reading, 2 did not respond, 2 did not show the expected text). Still open: Some documents could not be confirmed automatically, and no line rests on them.
+
+- Interpretation revised: The map tells the cooling and food stories itself. Added 6 December 2026 · Two cycles, two routes and four actions added to the map from checked sources 6 December 2026. Why it matters (our reading): City officials, farm and food organisations, energy planners and funders can follow on the map how cheap air conditioners heat the street, how a missing store turns a harvest into a distress sale, and where four new actions break those cycles, with dated developments on Signals beside each. Places: South and Southeast Asia. Review: Every new link, cycle and action rests on sources whose terms the source check found; one link with no affordability source was left out. Next: Follow the household squeeze https://beattheheat.asia/#route-squeeze4. What it took to add this: The question: Can the map itself show how cooling markets and the food system carry extreme heat, and where those cycles can be broken? 2 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 2 confirmed. Still open: The storage gap is marked as emerging evidence.
 
 - Connection documented: The heat network: research bodies added, and places corrected. Added 5 December 2026 · Organisations added and places corrected 5 December 2026. Why it matters (our reading): Research bodies that study heat in the region now appear in the heat network, among them attribution, climate-health and urban heat research groups, a regional disaster centre and a funder. Four listings now show where their work is, read from their own pages rather than from a web address. Places: South and Southeast Asia. Review: Each page opened on the source check and held every word it rests on; pages that did not open or did not hold them were left out and are listed in held.json. Next: Browse the network https://beattheheat.asia/heat-network/. What it took to add this: The question: Which research bodies working on heat in South and Southeast Asia are missing from the heat network, and are any places wrong? 15 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 11 confirmed, and 3 could not be (1 blocked automated reading, 2 did not respond). Still open: Several research bodies whose pages turned away the checker, and listings that appear twice under different names.
 
@@ -9017,9 +9061,9 @@ Which way heat policy, finance, research and practice are moving in South and So
 
 A count shows what this site has checked, not what has happened. Each deliverable is counted once, at the furthest step it has any evidence for; evidence at one step does not show the steps before it. Missing evidence means not verified, never failed. The ladder records how far a promise has got, never how well an institution performs, and it says nothing about places or institutions not shown.
 
-Of 35 deliverables in 23 commitments tracked here, among 41 records in all (23 commitments, 2 gatherings, 14 findings, 2 guidances). This is a selection of developments the site has checked, not a census of the region.
+Of 39 deliverables in 27 commitments tracked here, among 52 records in all (27 commitments, 2 gatherings, 20 findings, 3 guidances). This is a selection of developments the site has checked, not a census of the region.
 
-Overview, by the furthest step each deliverable has evidence for: Announced 10 (1 on secondary reports only); Adopted 14 (3 on secondary reports only); Funded 8 (4 on secondary reports only); Delivered 3 (1 on secondary reports only); Evaluated 0.
+Overview, by the furthest step each deliverable has evidence for: Announced 11 (1 on secondary reports only); Adopted 15 (3 on secondary reports only); Funded 8 (4 on secondary reports only); Delivered 5 (1 on secondary reports only); Evaluated 0.
 
 Evidence states: Checked against an original source; Reported by secondary sources; original not checked; Not verified: no source passed a content check.
 
@@ -9245,6 +9289,15 @@ This year's signals already on Common Shade, each with the source the site check
   Review: record last reviewed 16 November 2026; next review due 16 February 2027.
   Sources: Down To Earth, 2026: India updates disaster list to include heatwaves and lightning (secondary) https://www.downtoearth.org.in/climate-change/india-updates-disaster-list-to-include-heatwaves-and-lightning-after-finance-commission-push
 
+- EESL's efficient fans and air conditioners [sig-eesl-efficient-appliances-2026] (Commitment; India; latest development August 2026). EESL reports 23.59 lakh energy-efficient fans distributed under its UJALA programme, beside 3,146 air conditioners sold under its super-efficient air conditioner programme.
+  Heat link (Common Shade's reading): Efficient fans and air conditioners cut cooling bills and peak demand in hot weather; the programme's own heat wording was not checked.
+  Deliverable [d-appliances]: Efficient fans and air conditioners sold through EESL programmes (Service). Steps: Announced: Not verified in the sources checked; Adopted: Not verified in the sources checked; Funded: Not verified in the sources checked; Delivered: Partly delivered, August 2026: original checked; Evaluated: No evaluation found in the sources checked.
+    August 2026 Partly delivered: Fans distributed and air conditioners sold, as EESL reports. Evidence: Energy Efficiency Services Limited (EESL), EESL Corporate Presentation (27 August 2026) (original; original checked): EESL's presentation reports the fans distributed and the air conditioners sold.
+    Not known yet: Who bought them, and whether they replaced less efficient units: not found in the sources checked.
+    What would change this record: An evaluation of who was reached.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: Energy Efficiency Services Limited (EESL), EESL Corporate Presentation (27 August 2026) (original) https://events.development.asia/system/files/materials/2026/09/05-eesl-corporate-presentation_27082026_0.pdf
+
 - World Bank: extreme heat already costs jobs and growth in South Asia's cities [sig-world-bank-livable-future-2026] (Finding; South Asia; latest development 29 July 2026). The World Bank's report A Livable Future, published on 29 July 2026, finds extreme heat emerging as a major threat to jobs, productivity and growth across South Asia, and sets out how cities can protect them.
   What to watch: A finding, not a commitment: watch whether city budgets in South Asia take up the report's measures.
   Review: record last reviewed 16 November 2026; next review due 16 May 2027.
@@ -9283,6 +9336,12 @@ This year's signals already on Common Shade, each with the source the site check
   What to watch: A finding, not a commitment: watch whether heat rules and income support reach informal workers.
   Review: record last reviewed 6 December 2026; next review due 6 March 2027.
   Sources: International Institute for Environment and Development, Too Hot to Work, Too Poor to Rest: Extreme Heat Costing Indian Workers Billions in Lost Wages (original) https://www.iied.org/extreme-heat-costing-indian-workers-billions-lost-wages
+
+- Crop insurance claims still pending [sig-pmfby-pending-claims-2026] (Finding; Maharashtra, India; latest development July 2026). Answering in Parliament in July 2026, India's agriculture ministry listed Rs. 223.24 crore of PMFBY claims pending in Maharashtra, for crop damage caused by heavy rainfall, drought and hailstorms.
+  Heat link (Common Shade's reading): The answer names rainfall, drought and hailstorms, not heat; claim delays shape whether insurance helps after a heat-hit season.
+  What to watch: A finding, not a commitment: watch whether pending claims are paid, and how quickly.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: Lok Sabha / Ministry of Agriculture & Farmers Welfare, India, Starred Question No. 25: Pending Claims of PMFBY (July 2026) (original) https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS25_tpFUNy.pdf?source=lsapps
 
 - Nearly all outdoor workers surveyed in Viet Nam's two largest cities report heat-related health problems [sig-viet-nam-outdoor-workers-2026] (Finding; Hanoi and Ho Chi Minh City, Viet Nam; latest development June 2026). A 2026 study with UNDP surveyed 734 outdoor workers in Hanoi and Ho Chi Minh City; 94% reported at least one heat-related health problem while working during heatwaves.
   What to watch: A finding, not a commitment: watch whether Viet Nam's labour and social protection rules add heat, as the study suggests.
@@ -9399,6 +9458,20 @@ This year's signals already on Common Shade, each with the source the site check
   Review: record last reviewed 18 November 2026; next review due 18 February 2027.
   Sources: Maharashtra State Disaster Management Authority: About CEHSC (original) https://sdma.maharashtra.gov.in/en/about/; NRDC, 2026: Extreme Heat in India, a review of the evolving policy and practice landscape (secondary) https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf
 
+- Planting advisories for Cambodia's farmers ahead of El Niño [sig-fao-cambodia-drought-advisories-2026] (Commitment; Cambodia; latest development 2026). FAO's satellite monitoring identified Cambodia as at high risk of severe drought in the 2026 El Niño, and its planting advisories reached over 4 000 farmers.
+  Heat link (Common Shade's reading): The advisories respond to El Niño drought risk, which comes with heat; heat is not named in the checked terms.
+  Deliverable [d-advisories]: Planting advisories from satellite drought monitoring (Service). Steps: Announced: Not verified in the sources checked; Adopted: Not verified in the sources checked; Funded: Not verified in the sources checked; Delivered: Partly delivered, 2026: original checked; Evaluated: No evaluation found in the sources checked.
+    2026 Partly delivered: Advisories reached farmers, as FAO reports. Evidence: FAO, When El Niño Brings Drought, Every Minute Counts (Cambodia ASIS Early Warning) (original; original checked): FAO reports the drought-risk finding and how many farmers the advisories reached.
+    Not known yet: What farmers did with the advice, and the season's outcome: not found in the sources checked.
+    What would change this record: An evaluation of the season.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: FAO, When El Niño Brings Drought, Every Minute Counts (Cambodia ASIS Early Warning) (original) https://www.fao.org/newsroom/story/when-el-nino-brings-drought-every-minute-counts/en
+
+- Air conditioners and India's coming peak [sig-iecc-india-ac-peak-2026] (Finding; India; latest development 2026). Without policy intervention, demand driven by air conditioners could reach 120 GW by 2030, and power shortages are expected as early as 2028, UC Berkeley's India Energy and Climate Center warns.
+  What to watch: A finding, not a commitment: watch whether efficiency standards are tightened on the timetable it models.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: India Energy & Climate Center (IECC), UC Berkeley, Beating the Heat: How Air Conditioner Efficiency Standards Help India Avert Power Shortages and Cut Consumer Bills (original) https://iecc.gspp.berkeley.edu/resources/reports/beating-the-heat-ac-efficiency-standards/
+
 - A climate and health funders coalition that names extreme heat [sig-climate-health-funders-coalition-2025] (Commitment; Global; latest development 9 November 2026). Announced on 13 November 2025: a coalition of philanthropies commits $300 million over three years to solutions on climate and health, naming extreme heat among its priorities. On 9 November 2026 it reported $225 million awarded in its first year. How much reaches heat work in South and Southeast Asia is not stated.
   Deliverable [d-fund]: A $300 million climate and health fund over three years (Funding). Steps: Announced: Not verified in the sources checked; Funded: Funding committed, 9 November 2026: original checked; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
     13 November 2025 Funding announced: $300 million announced over three years. Evidence: Wellcome, 2025: global philanthropies commit $300 million to accelerate solutions on climate and health (original; original checked): The coalition's launch announcement gives the $300 million commitment and names extreme heat.
@@ -9427,6 +9500,49 @@ This year's signals already on Common Shade, each with the source the site check
     What would change this record: A cooling centre named in the plan opening, with where and when.
   Review: record last reviewed 16 November 2026; next review due 16 February 2027.
   Sources: Narayanganj City Corporation: Heat Action Plan, 2025 (original) https://southasia.iclei.org/wp-content/uploads/2026/02/Heat-Action-Plan_Narayanganj_Final_9th-Sept_2025_compressed.pdf; Prothom Alo, 2026: Bangladesh's first urban heatwave action plan (secondary) https://en.prothomalo.com/environment/climate-change/qq8g2g85o8
+
+- Viet Nam's National Cooling Action Plan [sig-vn-cooling-plan-2025] (Commitment; Viet Nam; latest development August 2025). Viet Nam's National Cooling Action Plan, summarised with the Energy Transition Partnership, records that the cooling sector consumed energy representing 25.2% of the country's total generated and purchased power.
+  Deliverable [d-plan]: A national cooling action plan (Plan). Steps: Announced: Announced, August 2025: original checked; Adopted: Not verified in the sources checked; Funded: Not verified in the sources checked; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
+    August 2025 Announced: Its summary published. Evidence: Government of Viet Nam & Energy Transition Partnership, Vietnam National Cooling Action Plan (NCAP) Summary (original; original checked): The published summary of the plan records cooling's share of Viet Nam's power.
+    Not known yet: Formal adoption and its date: not found in the sources checked.
+    What would change this record: Formal adoption.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: Government of Viet Nam & Energy Transition Partnership, Vietnam National Cooling Action Plan (NCAP) Summary (original) https://www.energytransitionpartnership.org/wp-content/uploads/2025/08/NCAP_Final_National-Cooling-Action-Plan-Summary_EN.pdf
+
+- Delhi's rebate for efficient air conditioners and fans [sig-delhi-ac-rebate-2025] (Commitment; Delhi, India; latest development June 2025). Delhi's electricity regulator approved a scheme for Tata Power-DDL customers to replace air conditioners below 5 stars and buy efficient BLDC fans, estimating savings of 815 kWh a year for each air conditioner and 141 kWh a year for each fan.
+  Heat link (Common Shade's reading): Efficient units draw less at the hot-weather peak and cost less to run; the order's own heat wording was not checked.
+  Deliverable [d-scheme]: A replacement and rebate scheme for 5-star air conditioners and BLDC fans (Service). Steps: Announced: Not verified in the sources checked; Adopted: Adopted, June 2025: original checked; Funded: Not verified in the sources checked; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
+    June 2025 Adopted: Approved by the regulator's order. Evidence: Delhi Electricity Regulatory Commission (DERC), Order in Petition No. 64/2024: Tata Power-DDL Replacement Scheme for Non-5 Star ACs and BLDC Fans (original; original checked): The order sets out the scheme and the savings it estimates for each appliance.
+    Not known yet: How many units were replaced, and for which households: not found in the sources checked.
+    What would change this record: Uptake reported.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: Delhi Electricity Regulatory Commission (DERC), Order in Petition No. 64/2024: Tata Power-DDL Replacement Scheme for Non-5 Star ACs and BLDC Fans (original) https://www.derc.gov.in/sites/default/files/Order%20in%20Petition%20No.%2064_2024%20-%2018.06.2025.pdf
+
+- India's tighter air conditioner standards and the peak [sig-clasp-india-ac-standards-2025] (Finding; India; latest development 2025). By 2030, India's new air conditioner efficiency standards could reduce peak electricity load by 8–10 GW, CLASP estimates.
+  What to watch: A finding, not a commitment: watch the standard's effective date and how the market shifts.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: CLASP, India Raises AC Efficiency Amid Growing Demand (original) https://www.clasp.ngo/about/insights/india-raises-ac-efficiency-amid-growing-demand/
+
+- A passive-first path for the world's cooling [sig-unep-global-cooling-watch-2025] (Finding; Worldwide; latest development 2025). Worldwide, installed cooling capacity could more than triple to 68 TW by 2050; a passive-first pathway would cut projected emissions by 64 per cent and bring US$17 trillion in electricity savings, UNEP's Global Cooling Watch estimates.
+  What to watch: A finding, not a commitment: watch for national cooling plans that adopt a passive-first order.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: UNEP & Cool Coalition, Global Cooling Watch 2025: The Free Degrees — How Sustainable, Passive-First Cooling Can Save Lives, Money and Food (original) https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf
+
+- Temperature moves India's vegetable prices more than rain [sig-rbi-vegetable-prices-2025] (Finding; India; latest development 2025). A one-unit increase in temperature deviation adds 2.60 to the momentum of India's vegetable prices, against 0.07 for rainfall, an RBI Bulletin study estimates.
+  What to watch: A finding, not a commitment: watch how food and monetary policy read heat.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: Reserve Bank of India (RBI Bulletin), Impact of Weather Anomalies on Vegetable Prices in India (original) https://rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=23390
+
+- Debt, storage and wheat sold below the support price [sig-wheat-distress-sales-2025] (Finding; India; latest development 2025). In India's national survey data, wheat farmers indebted to moneylenders and other informal lenders were 2.6 percentage points less likely to sell at or above the support price, and distress sales went with significantly lower household incomes; the study points to warehousing and short-term credit.
+  Heat link (Common Shade's reading): The study is about markets, not heat; heat-hit harvests and spoilage feed the same forced sales (the storage gap on the map).
+  What to watch: A finding, not a commitment: watch for storage and credit schemes that reach small growers at harvest.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: Indian Journal of Agricultural Economics 80(3), Understanding Distress Sales in Indian Wheat Markets: An Empirical Analysis of Sub-MSP Transactions and Rural Welfare Implications (original) https://www.isaeindia.com/view-pdf/469
+
+- A district cooling roadmap for India [sig-bee-district-cooling-roadmap-2025] (Guidance; India; latest development 2025). India's district cooling roadmap notes that room air conditioners have been estimated to account for 40-60% of peak electricity load during the hottest hours, and cites GIFT City's planned 180,000 TR as a proof of concept; planned capacity is not capacity in use.
+  What to watch: Guidance, not a commitment: watch for cities that adopt district cooling in plans or rules.
+  Review: record last reviewed 6 December 2026; next review due 6 March 2027.
+  Sources: Bureau of Energy Efficiency (BEE) & GIZ India, District Cooling Roadmap for India: Outlining Strategies for Scaling Shared Cooling Infrastructure (original) https://beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf
 
 ## Funding, open calls and careers
 

@@ -848,7 +848,7 @@
     state.story = key; state.step = 0; state.selected = null; state.inst = null;
     beforeFocus();
     renderStep();
-    setHash(loopById[key] ? "loop-" + key : "");
+    setHash(loopById[key] ? "loop-" + key : STORIES[key] ? "route-" + key : "");
   }
 
   function renderStep() {
@@ -3602,6 +3602,7 @@
     const hash = decodeURIComponent(location.hash.slice(1));
     if (byId[hash]) select(hash);
     else if (hash.startsWith("loop-") && loopById[hash.slice(5)]) startStory(hash.slice(5));
+    else if (hash.startsWith("route-") && STORIES[hash.slice(6)]) startStory(hash.slice(6));
     else if (hash.startsWith("break-") && leverById[hash.slice(6)]) selectLever(hash.slice(6));
     else if (hash.startsWith("who-") && instById[hash.slice(4)]) selectInstitution(hash.slice(4));
     else if (hash.startsWith("package-") && (pkgById[hash.slice(8)] || hash.slice(8) === "all")) applyPackage(hash.slice(8));

@@ -1,6 +1,11 @@
 // Tests for the Common Shade partner API: every /v1 endpoint, the OpenAPI document and the MCP server over POST /mcp.
 import { exports } from "cloudflare:workers";
 import { describe, expect, it } from "vitest";
+import bundle from "../src/data/bundle.json";
+
+// counts come from the bundle the site builds, never typed: the map grows
+const B = bundle as any;
+const N = { cycles: B.cycles.length, consequences: B.consequences.length, break_points: B.levers.length, institutional_levers: B.institutions.length };
 
 const BASE = "https://api.beattheheat.asia";
 const get = (p: string, init?: RequestInit) => (exports as any).default.fetch(new Request(BASE + p, init)) as Promise<Response>;
@@ -19,7 +24,7 @@ function envelope(r: Response, j: any, status = 200) {
 describe("REST /v1", () => {
   it("meta: counts match the brief and the site", async () => {
     const { r, j } = await body("/v1/meta"); envelope(r, j);
-    expect(j.counts).toMatchObject({ cycles: 21, consequences: 90, break_points: 33, institutional_levers: 14 });
+    expect(j.counts).toMatchObject(N); expect(N.cycles).toBeGreaterThan(20);
     expect(j.counts.solutions).toBe(j.counts.site.solutions);
     expect(j.counts.haps).toBe(j.counts.site.hapVerified);
     expect(j.mcp).toBe(`${BASE}/mcp`);
@@ -49,7 +54,7 @@ describe("REST /v1", () => {
   });
   it("cycles: overview, one cycle, keyword search, 404", async () => {
     const { r, j } = await body("/v1/cycles"); envelope(r, j);
-    expect(j.counts).toEqual({ cycles: 21, consequences: 90, break_points: 33, institutional_levers: 14 });
+    expect(j.counts).toEqual(N);
     const one = await body("/v1/cycles/sleep"); envelope(one.r, one.j);
     expect(one.j.url).toBe("https://beattheheat.asia/loops/#sleep"); expect(Array.isArray(one.j.break_points)).toBe(true);
     const k = await body("/v1/cycles?q=water"); expect(k.j.cycles.length + k.j.consequences.length).toBeGreaterThan(0);
@@ -186,7 +191,7 @@ describe("MCP /mcp", () => {
     const sol = parsed(await call("search_solutions", { query: "roof", evidence_level: "measured", max_results: 3 }));
     expect(sol.results.length).toBeLessThanOrEqual(3); for (const s of sol.results) expect(s.url).toMatch(/\/solutions\/#/);
     const cyc = parsed(await call("get_vicious_cycles", { system_or_keyword: "sleep" })); expect(cyc.id).toBe("sleep");
-    const all = parsed(await call("get_vicious_cycles", {})); expect(all.counts.cycles).toBe(21);
+    const all = parsed(await call("get_vicious_cycles", {})); expect(all.counts.cycles).toBe(N.cycles);
     const hap = parsed(await call("search_indian_haps", { state: "Odisha", max_results: 2 })); expect(hap.total).toBeGreaterThan(0);
     const sig = parsed(await call("get_signals", { place: "Singapore", limit: 3 })); expect(sig._meta.caveats.join(" ")).toMatch(/not verified/);
     const br = parsed(await call("get_underwriter_basis_risk", { city_or_country: "Bangladesh" })); expect(br.method.disclaimer).toMatch(/quote/);

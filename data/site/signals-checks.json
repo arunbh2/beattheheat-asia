@@ -9,6 +9,22 @@
     "status": "OK"
    }
   ],
+  "https://beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf": [
+   {
+    "kind": "content",
+    "batch": "2026-12-system-lenses",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "40-60% of peak electricity load during the hottest hours": true,
+     "planned capacity of 180,000 TR": true
+    },
+    "passages": {
+     "40-60% of peak electricity load during the hottest hours": "Room air conditioners have been estimated to account for 40-60% of peak electricity load during the hottest hours, highlighting the critical need for innovative solutions to manage this demand.1 In this context, District Cooling Systems (DCS)…",
+     "planned capacity of 180,000 TR": "The successful implementation of DCS in GIFT City, Gandhinagar, which has a planned capacity of 180,000 TR, serves as a powerful proof-of-concept for this segment9."
+    }
+   }
+  ],
   "https://cdn.who.int/media/docs/default-source/climate-change/who-cop31-cch-brief.pdf": [
    {
     "kind": "content",
@@ -234,6 +250,20 @@
     }
    }
   ],
+  "https://events.development.asia/system/files/materials/2026/09/05-eesl-corporate-presentation_27082026_0.pdf": [
+   {
+    "kind": "content",
+    "batch": "2026-12-system-lenses",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "23.59 lakh Energy efficient fans distributed": true,
+     "3,146 nos. ACs sold": true,
+     "Modern Appliances for New PMAY Homes": true,
+     "(5 Lac Houses)": true
+    }
+   }
+  ],
   "https://grove.rainmatter.org/raw/4976/12": [
    {
     "kind": "content",
@@ -268,6 +298,21 @@
      "COP31": "From the moment planes land to when buses and trams pull into the Expo Centre grounds, COP31-themed slogans blanket the city.",
      "voluntary": "Resilient health systems are one of 10 priorities on Türkiye’s voluntary action agenda but, unlike electrification or waste, they have no numerical targets for 2035.",
      "participation": "But no countries announced their participation in the initiative as of Monday night."
+    }
+   }
+  ],
+  "https://iecc.gspp.berkeley.edu/resources/reports/beating-the-heat-ac-efficiency-standards/": [
+   {
+    "kind": "content",
+    "batch": "2026-12-system-lenses",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "AC-driven peak demand could reach 120 GW by 2030": true,
+     "power shortages are expected as early as 2028": true
+    },
+    "passages": {
+     "power shortages are expected as early as 2028": "Even with all under-construction generation and storage projects online, power shortages are expected as early as 2028."
     }
    }
   ],
@@ -468,6 +513,36 @@
     "batch": "research/2026-11/go-live",
     "checked": "2026-11-07",
     "status": "OK"
+   }
+  ],
+  "https://rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=23390": [
+   {
+    "kind": "content",
+    "batch": "2026-12-system-lenses",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "add 0.07 and 2.60, respectively, to the CPI-Vegetables momentum": true
+    },
+    "passages": {
+     "add 0.07 and 2.60, respectively, to the CPI-Vegetables momentum": "The regression estimates indicate that one-unit increase in rainfall and temperature deviations add 0.07 and 2.60, respectively, to the CPI-Vegetables momentum, on an average."
+    }
+   }
+  ],
+  "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS25_tpFUNy.pdf?source=lsapps": [
+   {
+    "kind": "content",
+    "batch": "2026-12-system-lenses",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "(Rs. in crore)": true,
+     "223.24": true,
+     "due to crop damage caused by heavy rainfall, drought, and hailstorms": true
+    },
+    "passages": {
+     "(Rs. in crore)": "…rom 2021-22 to 2025-26 under PMFBY and RWBCIS in the States of Madhya Pradesh and Maharashtra (as on 30.06.2026) are given below: (Rs. in crore) State Claims Reported Claims Paid Claims Pending Madhya Pradesh 7,716.17 6,374.14 1,342.03 Maharashtra 27,513.15 27,289.82 223.24…"
+    }
    }
   ],
   "https://sdma.maharashtra.gov.in/en/about/": [
@@ -1024,6 +1099,20 @@
     }
    }
   ],
+  "https://www.clasp.ngo/about/insights/india-raises-ac-efficiency-amid-growing-demand/": [
+   {
+    "kind": "content",
+    "batch": "2026-12-system-lenses",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "peak electricity load by 8–10 GW": true
+    },
+    "passages": {
+     "peak electricity load by 8–10 GW": "By 2030, the new efficiency standards could reduce India’s peak electricity load by 8–10 GW, avoiding the need for more than 20 large coal power plants."
+    }
+   }
+  ],
   "https://www.climateworks.org/press-release/global-heat-forum-gathers-600-leaders-to-scale-investment-for-extreme-heat-action/": [
    {
     "kind": "content",
@@ -1079,6 +1168,22 @@
      "DIAGNOSTIC DISCUSSION": "To receive an e-mail notification when the monthly ENSO Diagnostic Discussions are released, please send an e-mail message to: ncep.list.enso-update@noaa.gov.",
      "Advisory": "…TION (ENSO) DIAGNOSTIC DISCUSSION issued by CLIMATE PREDICTION CENTER/NCEP/NWS 12 November 2026 ENSO Alert System Status: El Niño Advisory Synopsis: El Niño continues to strengthen, with a strong-to-very strong El Niño likely through January-March 2027 (remaining grea…",
      "January-March 2027": "In summary, El Niño continues to strengthen, with a strong-to-very strong El Niño likely through January-March 2027 (remaining greater than a 79% chance)."
+    }
+   }
+  ],
+  "https://www.derc.gov.in/sites/default/files/Order%20in%20Petition%20No.%2064_2024%20-%2018.06.2025.pdf": [
+   {
+    "kind": "content",
+    "batch": "2026-12-system-lenses",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "815 kWh/year for every BEE 5 Star rated Air Conditioner": true,
+     "141 kWh/year for every BLDC Fan": true
+    },
+    "passages": {
+     "815 kWh/year for every BEE 5 Star rated Air Conditioner": "By implementing this scheme, it is expected to save deemed energy consumption by a conservative estimate of 815 kWh/year for every BEE 5 Star rated Air Conditioner and 141 kWh/year for every BLDC Fan.",
+     "141 kWh/year for every BLDC Fan": "By implementing this scheme, it is expected to save deemed energy consumption by a conservative estimate of 815 kWh/year for every BEE 5 Star rated Air Conditioner and 141 kWh/year for every BLDC Fan."
     }
    }
   ],
@@ -1159,6 +1264,40 @@
     "status": "OK"
    }
   ],
+  "https://www.energytransitionpartnership.org/wp-content/uploads/2025/08/NCAP_Final_National-Cooling-Action-Plan-Summary_EN.pdf": [
+   {
+    "kind": "content",
+    "batch": "2026-12-fund-lenses",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "71.38 TWh": true,
+     "representing 25.2% of Vietnam": true,
+     "Emissions to double by 2050": true
+    },
+    "passages": {
+     "71.38 TWh": "…ded at an average of 2.3% per year between 2018-2022, led by Residential and Commercial AC (7.6% annually). • Energy Consumption: 71.38 TWh (65.95 TWh electricity + fuel), representing 25.2% of Vietnam's total generated and purchased power. • Proportion of energy consu…",
+     "representing 25.2% of Vietnam": "…2018-2022, led by Residential and Commercial AC (7.6% annually). • Energy Consumption: 71.38 TWh (65.95 TWh electricity + fuel), representing 25.2% of Vietnam's total generated and purchased power. • Proportion of energy consumption of cooling sub-sectors in 2022: Industrial Refrigeratio…",
+     "Emissions to double by 2050": "…2022 emissions were indirect due to higher emission factors • HFCs dominate the sector, especially in Air Conditioning sector. • Emissions to double by 2050, with direct emissions reaching 93.24 MtCO₂e and indirect 19.06 MtCO₂e • HCFCs like R-22 and R-123 in Industrial Refrigeration an…"
+    }
+   }
+  ],
+  "https://www.fao.org/newsroom/story/when-el-nino-brings-drought-every-minute-counts/en": [
+   {
+    "kind": "content",
+    "batch": "2026-12-system-lenses",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "identified Cambodia as being at high risk of severe drought": true,
+     "over 4 000 farmers benefiting from these advisories": true
+    },
+    "passages": {
+     "identified Cambodia as being at high risk of severe drought": "In June 2026, the Food and Agriculture Organization of the United Nations (FAO), drawing on 41 years of satellite observations as part of its Agricultural Stress Index System (ASIS), identified Cambodia as being at high risk of severe drought during the El Niño cycle.",
+     "over 4 000 farmers benefiting from these advisories": "Through the FAO-GCF PEARL project, farmers like Sokhom Kha (pictured above) receive weather bulletins and practical advice, helping them plan their farming activities. ©FAO/Pisey Khun Sokhom is one of over 4 000 farmers benefiting from these advisories."
+    }
+   }
+  ],
   "https://www.ifrc.org/sites/default/files/2026-10/IFRC%20COP31%20Call%20to%20Action.pdf": [
    {
     "kind": "content",
@@ -1215,6 +1354,26 @@
     },
     "passages": {
      "IR173374H, recorded a 60% increase in grain yield per plant": "One of the hybrids, IR173374H, recorded a 60% increase in grain yield per plant compared with Nagina 22 (N22), a known heat-tolerant rice variety used as a reference in the trials."
+    }
+   }
+  ],
+  "https://www.isaeindia.com/view-pdf/469": [
+   {
+    "kind": "content",
+    "batch": "2026-12-map-cooling-food",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "lack of on-farm storage infrastructure": true,
+     "2.6 percentage points less likely to sell at or above the MSP": true,
+     "significantly lower household income": true,
+     "warehousing can reduce the compulsion to sell immediately": true
+    },
+    "passages": {
+     "lack of on-farm storage infrastructure": "This situation typically arises due to urgent cash needs, lack of on-farm storage infrastructure, poor access to regulated markets, weak bargaining power, and dependence on local intermediaries (Fafchamps & Hill, 2005; Bora et al., 2018; Dey & Singh, 2023).",
+     "2.6 percentage points less likely to sell at or above the MSP": "Farmers who are indebted and reliant on non-institutional credit sources, such as moneylenders, are 2.6 percentage points less likely to sell at or above the MSP (p 0.05).",
+     "significantly lower household income": "Economically, distress sales are associated with significantly lower household income, higher poverty incidence, and greater income inequality.",
+     "warehousing can reduce the compulsion to sell immediately": "Moreover, improving access to short-term credit and warehousing can reduce the compulsion to sell immediately at unfavourable prices."
     }
    }
   ],
@@ -1451,6 +1610,23 @@
      "equivalent to the elimination of seven years of global productivity gains": "The overall loss in total factor productivity in agriculture (the relative contributions from land, labour and capital) to heat stress since 1961 is estimated at 21 percent, equivalent to the elimination of seven years of global productivity gains (You et al., 2025).",
      "nearly triple at 24.89 percent": "In comparison to the effects from high temperatures alone (extreme degree days), with observed yield losses of 9 percent in affected regions, losses from combined heatwaves and low precipitation were observed to be nearly triple at 24.89 percent (Xiao et al., 2025).",
      "(35 times) more likely to die from occupational heat exposure": "In terms of mortality, agricultural workers were found to be 3 400 percent (35 times) more likely to die from occupational heat exposure than other workers, according to an analysis in the United States of America (El Khayat et al., 2022; Gubernot et al., 2015)."
+    }
+   }
+  ],
+  "https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf": [
+   {
+    "kind": "content",
+    "batch": "2026-12-system-lenses",
+    "checked": "2026-12-06",
+    "status": "OK",
+    "terms": {
+     "68 TW by 2050": true,
+     "cutting projected emissions by 64 per cent": true,
+     "US$17 trillion in electricity savings": true
+    },
+    "passages": {
+     "68 TW by 2050": "…intervention, the global installed capacity of cooling equipment could more than triple, rising from 22 terawatts (TW) in 2022 to 68 TW by 2050.",
+     "cutting projected emissions by 64 per cent": "Taken together, these measures define a Sustainable Cooling Pathway – cutting projected emissions by 64 per cent, protecting three billion more people from extreme heat, and saving up to US$43 trillion in cumulative energy and grid infrastructure costs by 2050."
     }
    }
   ],

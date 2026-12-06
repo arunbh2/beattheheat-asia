@@ -155,7 +155,7 @@ Market study · Six Southeast Asian markets · National sales data, 2021. Limit:
 - Without policy intervention, demand driven by air conditioners could reach 120 GW by 2030. [India Energy and Climate Center, UC Berkeley, 2026](https://iecc.gspp.berkeley.edu/resources/reports/beating-the-heat-ac-efficiency-standards/)
 Modelling study · India · National projection to 2030. Limit: A projection that depends on its assumptions about sales and standards.
 
-[Follow it on the map](https://beattheheat.asia/#loop-cooling) · [Watch the film (0:41)](https://beattheheat.asia/media/loops/cooling.mp4)
+[Follow it on the map](https://beattheheat.asia/#loop-cooling) · [Watch the film (0:41)](https://beattheheat.asia/media/loops/cooling.mp4) The film shows the cycle's core: air conditioning heats the street, and a hotter city needs more of it.
 
 ### The energy–water loop
 
@@ -374,6 +374,8 @@ The cycle: Can’t afford to keep cool → Heatstroke and heat exhaustion → Me
 **Where it breaks:** [Free care for heat illness](https://beattheheat.asia/actions/#freecare), [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool)
 
 **Money arranged before heat:** 2 kinds of insurance, pooled funds, credit and forecast-based finance name this cycle. [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) asks of each whether it paid, and when.
+
+**Read the lens:** [Who can afford to run cooling: the cooling lens](https://beattheheat.asia/understand/cooling-trap/#markets)
 
 **Solutions to try:** [Prevent heat-period electricity/water disconnection for inability to pay](https://beattheheat.asia/solutions/#nonphysical_utility_heat_protection) (stops electricity and water being cut off in a heatwave because a bill is unpaid); [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating) (cools the home without power, at low cost); [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan) (gives cooling for a fraction of the running cost); [On-bill financing and tariff-based cost recovery for efficient cooling](https://beattheheat.asia/solutions/#system_on_bill_finance) (spreads the cost of efficient cooling across bills, so poorer households can afford it). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-energypoverty).
 
@@ -609,6 +611,8 @@ The cycle: Farmers fall into debt → Harvests sold in distress → back to the 
 
 **Where it breaks:** [Shared cold rooms and storage at the farm gate](https://beattheheat.asia/actions/#farmgatecold)
 
+**Read the lens:** [Cold chains and storage: the food lens](https://beattheheat.asia/understand/food-and-agriculture/#cold)
+
 **Solutions to try:** [Shared solar-powered food cold rooms](https://beattheheat.asia/solutions/#active_solar_community_cold_room) (lets growers store produce and wait for a better price); [Brick-and-wet-sand zero-energy produce chamber](https://beattheheat.asia/solutions/#passive_brick_evaporative_chamber) (keeps produce fresh for days without power, so it need not be sold the same day); [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance) (pays out after a heat-hit season, so fewer growers borrow from moneylenders). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-coldgap).
 
 - Farmers indebted to moneylenders and other informal lenders were 2.6 percentage points less likely to sell at or above the support price, and distress sales went with significantly lower household incomes; the authors point to storage and short-term credit as ways out. [Indian Journal of Agricultural Economics, 2025](https://www.isaeindia.com/view-pdf/469)
@@ -720,6 +724,45 @@ Industry research report · Asia · Region-wide review. Limit: A qualitative ass
 **Our reading:** We read it as the cycle on the map: repeated heat losses squeeze incomes, cover becomes harder to afford, and more of the loss falls on households and public budgets.
 
 [Follow it on the map](https://beattheheat.asia/#loop-protection) · [Watch the film (0:52)](https://beattheheat.asia/media/loops/protection.mp4)
+
+## Routes, not cycles
+
+A route is a chain of consequences that does not come back to where it began, or several pressures arriving at one place at once. Forcing one into a cycle would misstate how the harm works.
+
+### From field to family
+
+A route across systems
+
+- **Heat reaches the land.** A hot spell arrives at the worst moment of the growing season.
+- **Soils dry, harvests fail.** Moisture is pulled from the ground just when crops need it most.
+- **The shock travels to the market.** Smaller harvests mean higher prices, felt by families far from the field.
+- **Children eat less, and learn less.** Hungry children struggle in class, and the loss follows them for life.
+- **Stopping work becomes impossible.** With food costing more, there is even less room to rest during the heat.
+- **And some don’t survive.** Working through the hottest hours, without rest, water or shade, can kill. From a dry field to a death that may never be counted as heat.
+
+[Follow it on the map](https://beattheheat.asia/#route-field)
+
+### The household squeeze
+
+A route, not a cycle
+
+- **Food costs more.** A hot season cuts harvests, and food prices climb in the markets where workers buy.
+- **Cooling costs more.** The same weeks bring the year's highest cooling bills.
+- **Treatment is paid out of pocket.** Someone falls ill in the heat, and the clinic bill is paid from savings or a loan.
+- **Wages stop.** Days too hot or too sick to work are days without pay.
+- **Four pressures, one household.** Four pressures arrive in the same hot weeks; a household that can absorb one may not absorb four. That is why protection that reaches the household, not just one of its costs, matters.
+
+[Follow it on the map](https://beattheheat.asia/#route-squeeze4)
+
+### From a shop counter to a night-time peak
+
+A route, not a cycle
+
+- **A hot week at the shop counter.** Heat drives sudden demand, and the cheapest, least efficient units sell most.
+- **The evening peak.** Millions of units switch on as people come home, keeping demand high after the sun has gone.
+- **When the grid gives way.** Where the grid cannot keep up, fans stop at home and clinics lose their cooling.
+
+[Follow it on the map](https://beattheheat.asia/#route-nightpeak)
 
 ---
 Human edition: https://beattheheat.asia/loops/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
