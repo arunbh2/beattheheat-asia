@@ -60,7 +60,7 @@
    "Refinance Scheme for Environment Friendly Products/Projects/Initiatives (BDT 04 billion)": false
   },
   "around": [],
-  "opening": "This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 2165770900994374868 . This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 10812410397311639446."
+  "opening": "This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 2165770901023055475 ."
  },
  "fin-2024-rbi-climate-vast": {
   "url": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=22327",
@@ -405,7 +405,7 @@
    "impair asset quality, reduce collateral values": false
   },
   "around": [],
-  "opening": "This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 2165770900136934229 . This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 462683188214084305 ."
+  "opening": "This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 2165770900157255794 . This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 462683188214084305 ."
  },
  "fin-2025-asean-taxonomy-v4": {
   "url": "https://asean.org/asean-taxonomy-board-releases-complete-version-of-asean-taxonomy-for-sustainable-finance/",
@@ -603,8 +603,8 @@
  },
  "pub-2023-telangana-cool-roof": {
   "url": "https://telangana.gov.in/wp-content/uploads/2023/05/Telangana-Cool-Roof-Policy-2023-2028.pdf",
-  "status": "FAIL",
-  "http": "timeout",
+  "status": "OK",
+  "http": 200,
   "checked": "2026-12-06",
   "archive": "https://web.archive.org/web/20261206064048/https://telangana.gov.in/wp-content/uploads/2023/05/Telangana-Cool-Roof-Policy-2023-2028.pdf",
   "title": "",
@@ -612,7 +612,7 @@
    "Telangana State Cool Roof": false
   },
   "around": [],
-  "opening": " SOLAR\u0001REFLECTANCE The\u0001Fraction\u0001of\u0001 solar\u0001energy\u0001that\u0001is\u0001 reflected\u0001by\u0001the\u0001roof THERMAL\u0001EMITTANCE The\u0001Relative\u0001ability of\u0001the\u0001roof\u0001surface to\u0001radiate\u0001heat Some\u0001Heat\u0001is\u0001absorbed by\u0001the\u0001roof\u0001and\u0001 transferred\u0001into\u0001the\u0001building\u0001 SOLAR\u0001ENERGY HEATS\u0001THE ROOF\u0001SURFACE"
+  "opening": "SOLAR\u0001REFLECTANCE The\u0001Fraction\u0001of\u0001 solar\u0001energy\u0001that\u0001is\u0001 reflected\u0001by\u0001the\u0001roof THERMAL\u0001EMITTANCE The\u0001Relative\u0001ability of\u0001the\u0001roof\u0001surface to\u0001radiate\u0001heat Some\u0001Heat\u0001is\u0001absorbed by\u0001the\u0001roof\u0001and\u0001 transferred\u0001into\u0001the\u0001building\u0001 SOLAR\u0001ENERGY HEATS\u0001THE ROOF\u0001SURFACE SOLAR\u0001REFLECTANCE The\u0001Fraction\u0001of\u0001 solar\u0001energy\u0001that\u0001is\u0001 reflected\u0001by\u0001the\u0001roof THERMAL\u0001EMITTANCE The\u0001Relative\u0001ability of\u0001the\u0001roof\u0001surface to\u0001radiate\u0001heat Some\u0001Heat\u0001is\u0001absorbed by\u0001the\u0001roof\u0001and\u0001 transferred\u0001into\u0001the\u0001building\u0001 SOLAR\u0001ENERGY HEATS\u0001THE ROOF\u0001SURFACE"
  },
  "pub-2023-pk-planning-cpima": {
   "url": "https://pc.gov.pk/web/press/get_press/1108",
@@ -625,7 +625,7 @@
    "Official Briefing on IMF": false
   },
   "around": [],
-  "opening": " Ministry of Planning,Development & Special Initiatives --> Downloads | Public Complaints | Newsletter | Employees Welfare | PPMI | GB | Public Notice | Career | Trainings | Publications | Pensioner Cell | Telephone Directory | Contact Us --> --> Ministry of Planning Development & Special Initiatives ABOUT Senior Management The Ministry Organogram Composition of CDWP Legislation Acts Ordinance Rules Draft Legislation Notifications Circulars Draft for discussion Development Hub New Initiatives Development Awards Pakistan Innovation Fund (PIF) Champions of Reforms Uplift of 20 Poorest Districts Gender Unit 5E's Framework Technical Support Technical Matters Economic Matters PPRA Active Tenders All Tenders Sector Wise Organization Wise Tenders History All Tenders Sector Wise Organization Wise Training Need Assessment Form PSDP+ Registration Guidelines For Registration ECO RPC 33 RPC 32 RPC RPC LOGIN CPEC SDGs Deworming Initiative PIDE Projects Intelligent Project Automation System Completed Projects PSDP Projects Minister's Youth Initiatives Policies Draft Policies Archive Policies Policies and Plans Bilateral Agreements Data and Statistics Data Statistics Resource Center Trainings Foreign Trainings Local Trainings Downloads Pc-Form Pensioner Cell HEC Digital Library Publications Blog MEDIA CELL Minister's Talks Speeches Presentations/Transcript Videos PodCasts Twitter Space mhGAP Guide SpokesPerson Profile Overseas Facilitation Officer Press releases Pictures Videos Event Galler"
+  "opening": ""
  },
  "pub-2024-iki-amaravati-dcs": {
   "url": "https://iki-india.com/public/uploads/resources_attachments/1727691362_Amaravati%20DCS%20Report_web.pdf",
@@ -932,13 +932,13 @@
   "status": "OK",
   "http": 200,
   "checked": "2026-12-06",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261206064706/https://ddm.andamannicobar.gov.in/docs/guidelines_sdrf.pdf",
   "title": "",
   "found": {
    "Operational Guidelines for Administration": false
   },
   "around": [],
-  "opening": ""
+  "opening": " "
  },
  "pub-2026-wb-livable-future": {
   "url": "https://documents1.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf",
@@ -987,7 +987,7 @@
   "status": "OK",
   "http": 200,
   "checked": "2026-12-06",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261206064730/https://niccdies.climate.gov.ph/climate-finance/climate-change-expenditure-tagging",
   "title": "Climate Change Expenditure Tagging | NICCDIES",
   "found": {
    "NICCDIES National and Local": false
@@ -1019,10 +1019,12 @@
   "archive": "https://web.archive.org/web/20261108171511/https://www.undp.org/thailand/publications/bangkok-financing-strategy-tackling-urban-heat",
   "title": "",
   "found": {
-   "Bangkok's Financing Strategy for": false
+   "Bangkok's Financing Strategy for": true
   },
-  "around": [],
-  "opening": ""
+  "around": [
+   "le Urban Heat (Thai) pdf (1.8 MB) Home Thailand Publications Bangkok s Financing Strategy For Tackling Urban Heat Challenges Bangkok s Financing Strategy for Tackling Urban Heat Challenges Download Bangkok s Financing Strategy for Tackling Urban Heat Challenges October 1, 2026 Extreme heat is already a reality in Bangkok. The city can already be 2–4°C hotter than surrounding areas and is projected to become the hottest major city in ASEAN by 2050, with consequences for public health, worker productivity and energy demand. Yet turning climate plans into funded projects remains a challenge. The Bangkok’s Financing Strategy for Tackling Urban Heat Challenges gives the city government a practical way forward. Co-developed with the Bangkok Metropolitan Administration (BMA), it supports the Bangkok Master Plan on Climate Change (2021–2030) and the BMA Urban Heat Management Action Plan (2026). It maps the financing options for urban heat adaptation, from city budgets and grants to concessional and private finance. It also sets out the steps BMA needs to take to make its projects investment-ready, including better data, clearer costing and stronger project preparation. The strategy, produced by the UNDP Climate Finance Network (CFN) with the support of the UK FCDO Climate Action for a Resilient Asia (CARA) programme, offers lessons for other cities in Asia and the Pacific facing rising urban heat. Document Type Publication Regions and Countries Asia & the Pacific Thailand Sustainable"
+  ],
+  "opening": " Bangkok s Financing Strategy for Tackling Urban Heat Challenges | United Nations Development Programme Skip to main content Thailand Global Search Nav toggle Who we are What we do Our Impact Get involved Locations Bangkok s Financial Strategy to Tackle Urban Heat (English) pdf (3.2 MB) Bangkok s Financial Strategy to Tackle Urban Heat (Thai) pdf (1.8 MB) Home Thailand Publications Bangkok s Financing Strategy For Tackling Urban Heat Challenges Bangkok s Financing Strategy for Tackling Urban Heat Challenges Download Bangkok s Financing Strategy for Tackling Urban Heat Challenges October 1, 2026 Extreme heat is already a reality in Bangkok. The city can already be 2–4°C hotter than surrounding areas and is projected to become the hottest major city in ASEAN by 2050, with consequences for public health, worker productivity and energy demand. Yet turning climate plans into funded projects remains a challenge. The Bangkok’s Financing Strategy for Tackling Urban Heat Challenges gives the city government a practical way forward. Co-developed with the Bangkok Metropolitan Administration (BMA), it supports the Bangkok Master Plan on Climate Change (2021–2030) and the BMA Urban Heat Management Action Plan (2026). It maps the financing options for urban heat adaptation, from city budgets and grants to concessional and private finance. It also sets out the steps BMA needs to take to make its projects investment-ready, including better data, clearer costing and stronger project preparati"
  },
  "pub-2026-prayas-heat-notification": {
   "url": "https://energy.prayaspune.org/our-work/article-and-blog/heat-notification-implications",
@@ -1059,16 +1061,45 @@
   "status": "BLOCKED",
   "http": 403,
   "checked": "2026-12-06",
-  "archive": "https://web.archive.org/web/20260711205630/https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/",
+  "archive": "https://web.archive.org/web/20261206072216/https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/",
   "title": "",
   "found": {
-   "now treats heat as one of 13 key climate hazards": false,
-   "Draft Climate Risk Disclosure directions compel banks to map and stress-test heat exposure": false,
-   "Approximately 60%": false,
-   "₹3.81 trillion microfinance portfolio is concentrated in agriculture and allied activities": false,
-   "most exposed to heat stress include microfinance clients, agricultural households, gold-loan borrowers": false
+   "now treats heat as one of 13 key climate hazards": true,
+   "Draft Climate Risk Disclosure directions compel banks to map and stress-test heat exposure": true,
+   "Approximately 60%": true,
+   "₹3.81 trillion microfinance portfolio is concentrated in agriculture and allied activities": true,
+   "most exposed to heat stress include microfinance clients, agricultural households, gold-loan borrowers": false,
+   "Heatwaves in 2025 reduced lender collection efficiency in the June quarter": true,
+   "due to extreme heat across northern and central India": true,
+   "trillion microfinance portfolio is concentrated in agriculture and allied activities": true,
+   "accounts for roughly one-third of the total portfolio": true,
+   "microfinance clients, agricultural households, gold-loan borrowers": false,
+   "They also happen to be the most financially vulnerable": true,
+   "given that their incomes depend heavily on physical mobility and outdoor labour": true,
+   "When collection slows, lenders themselves face a cash crunch": true,
+   "It forces banks to seek costlier short-term funding": true,
+   "Branch closures, staff limitations in high-heat zones": true,
+   "fewer site visits": true,
+   "now treats heatwaves as a prudential risk": true,
+   "compel banks to map and stress-test heat exposure across credit": true,
+   "compliance remains voluntary for some": true,
+   "along with sector-wise vulnerability assessment tools": true,
+   "triggers automatic payouts when temperatures cross": true,
+   "parametric heat insurance product, launched in 2023 for informal women workers": true,
+   "blended finance can be particularly useful in sectors where upfront costs are high": true,
+   "reduces exposure to heat-related crop deterioration": true,
+   "sovereign Green Sukuk programme has raised over $10 billion since 2018": true,
+   "RBI-Climate Risk Information System (RBI-CRIS)": true,
+   "which provides standardised meteorological, geospatial, and climate-risk data": true,
+   "reductions in indoor temperatures, cooling-energy demand, peak electricity loads": true,
+   "beyond broad ESG metrics toward measurable heat-resilience outcomes": true,
+   "city-level financing platforms capable of aggregating and financing portfolios": true,
+   "rooftop-solar bond initiatives in Surat and New Delhi": true,
+   "gradually shift from financing vulnerability to financing resilience": true
   },
-  "around": [],
-  "opening": ""
+  "around": [
+   "ming increasingly necessary to maintain the quality of their loan books. Taken together, extreme heat is now affecting how well banks recover loans, how easily they manage cash, how much it costs to run their operations, and how much they need to set aside for bad debts. As heatwaves become more frequent and severe, these pressures are likely to grow into a serious concern for the health of India’s financial system. Regulators are shifting, but not fast enough India’s financial regulators have begun to acknowledge that extreme heat is a material financial risk. The Reserve Bank of India (RBI) now treats heatwaves as a prudential risk , noting that physical climate stress affects borrowers’ repayment and banks’ own cash flows. The Draft Climate Risk Disclosure directions compel banks to map and stress-test heat exposure across credit, liquidity, and operations. However, compliance remains voluntary for some, and banks are still building the internal capacity to act on it. These are necessary actions; however, addressing heat risk requires coordinated action across regulation, lending, and financial innovation. Regulators need to move beyond treating climate as a disclosure issue and recognise it as a core financial risk. This can be done by mandating climate-risk reporting, requiring heatwave stress tests, and integrating their results into supervisory and capital-planning frameworks. Extreme heat is now affecting how well banks recover loans, how easily they manage cash, how much it costs to run their operations, and how much they need to set aside for bad debts. Representative image by Tricia Wang via Flickr ( CC BY-NC-SA 2.0 ). At the same time, banks need to systematically incorporate heat exposure into credit decisions by assessing borrower vulnerability based on location, sector, and business model. For example, the Union Bank of India now treats heat as one of 13 key climate hazards. So far, risk assessments for only droughts and floods have been conducted. However, now, to tackle heat as a material risk, the bank is building a comprehensive climate risk system over the next six to nine months, along with sector-wise vulnerability assessment tools. On the other hand, banks need to adapt operations through hybrid digital collection models, AI-enabled monitoring, UPI-based payments, and other technologies that reduce dependence on field-based interactions during extreme weather events. Risk-sharing instruments such as parametric insurance can further help absorb recurring heat-related shocks. Over the longer term, the financial system needs to gradually shift from financing vulnerability to financing resilience. This needs to be done by directing more capital towards cooling infrastructure, climate-resilient agriculture, adaptive urban systems, and climate-proofed livelihoods. Additionally, this needs to be supported by blended and green finance mechanisms, where appropriate. The instruments that work No single financing instrument is likely to address these challenges on its own. The evidence instead points to the need for a combination of approaches. This includes concessional grants and guarantees to reduce project risk for private investors. It also includes green and sustainability-linked bonds, credit lines and partnerships between governments and private players to fund resilience projects at scale. Within this broader mix, three instruments are particularly relevant. First, parametric insurance is the most urgently needed layer. It is particularly critical for informal workers and smallholder farmers with no buffer against heat-triggered income loss. SEWA’s parametric heat insurance product, launched in 2023 for informal women workers across Gujarat, Rajasthan, and Maharashtra, triggers automatic payouts when temperatures cross 40°C. By 2024, it covered 50,000 women across 22 districts. Scaling such interventions requires standardised heat-risk data, defined temperature triggers, and formal recognition of heatwaves in India’s notified disasters list, a step the 16th Finance Commission has recommended , but which is yet to be implemented. Second, blended finance can be particularly useful in sectors where upfront costs are high, and financial returns may take time to materialise. The International Finance Corporation (IFC)’s Inclusive Agri-tech Facility illustrates this approach. IFC deployed $12.8 million in equity in Arya.ag , a technology-led platform connecting Indian smallholders to near-farm storage, logistics, commodity finance, and market linkages, alongside British International Investment (BII), Proparco, and Swedfund, mobilising nearly $48 million in total towards climate-smart agricultural infrastructure across 21 states. The relevance to heat resilience is direct. Extreme heat increases post-harvest losses, accelerates spoilage, disrupts market access, and often forces farmers to sell immediately at distressed prices. Arya.ag’s storage and logistics infrastructure reduces exposure to heat-related crop deterioration, allows farmers to defer sales until market conditions improve, and helps stabilise farm incomes during heat-affected harvest periods. By absorbing higher risks and longer investment horizons, IFC helped crowd in commercial capital for infrastructure that reduces the economic losses associated with extreme heat. Third, green and resilience bonds, often combined with public-private partnership (PPP) structures are another set of instruments. Indonesia’s sovereign Green Sukuk programme has raised over $10 billion since 2018 to finance climate-resilient infrastructure, including public buildings, transport systems, water infrastructure, and urban resilience projects. While not designed exclusively for heat adaptation, many of these investments directly reduce exposure to extreme temperatures. Cooling-oriented public buildings, improved water systems that support urban cooling, and heat-resilient public infrastructure can reduce heat-related health risks, productivity losses, and service disruptions in densely populated urban areas. The significance of the Green Sukuk model lies in its ability to channel large volumes of institutional capital towards long-lived assets that strengthen resilience to extreme heat while delivering broader development benefits. Farmers in the Thar Desert. Extreme heat increases post-harvest losses, accelerates spoilage, disrupts market access, and often forces farmers to sell immediately at distressed prices. Representative image by Daniel Bachhuber via Flickr ( CC BY-NC-ND 2.0 ). The enabling infrastructure Scaling heat-resilience finance will require coordinated improvements in data infrastructure, financial incentives, and project delivery mechanisms. First, lenders need access to standardised and decision-useful heat-risk information. India’s RBI-Climate Risk Information System (RBI-CRIS) , which provides standardised meteorological, geospatial, and climate-risk data, offers a strong foundation for developing heat-risk assessment tools. By enabling location-specific analysis of asset exposure and resilience, such tools can reduce due diligence costs and improve the bankability of investments in resilient buildings, urban cooling systems, and other adaptation measures. Second, sustainability-linked finance needs to evolve beyond broad ESG metrics toward measurable heat-resilience outcomes. Loan pricing and financing terms can be linked to clearly defined performance indicators such as reductions in indoor temperatures, cooling-energy demand, peak electricity loads, or expansion of cool-roof coverage. Established green-building certification frameworks, including Leadership in Energy and Environmental Design (LEED), Indian Green Building Council (IGBC), and Green Rating for Integrated Habitat Assessment (GRIHA), can provide credible and verifiable benchmarks for monitoring these outcomes. Third, scaling investment will require city-level financing platforms capable of aggregating and financing portfolios of resilience projects. Under such models, Development Finance Institutions (DFIs) can provide concessional capital, guarantees, and technical assistance. On the other hand, municipalities develop pipelines of cooling-efficient buildings, cool roofs, and district-cooling projects. Banks and institutional investors can then finance these pre-vetted project portfolios through green bonds, sustainability-linked bonds, or pooled lending structures. Experience from municipal rooftop-solar bond initiatives in Surat and New Delhi demonstrates how aggregating smaller projects into larger investment vehicles can improve access to capital, reduce financing costs, and enhance scalability. Together, these measures can help create a more investable pipeline of heat-resilience projects and mobilise greater volumes of private capital toward climate adaptation in India. More fundamentally, they can reposition heat resilience from a growing source of financial risk to a viable investment opportunity. As heatwaves become more frequent, intense, and prolonged, the costs of delayed action will increasingly be reflected in weaker borrower repayment capacity, deteriorating asset quality, higher operating costs, and growing pressure on financial institutions. Building the enabling infrastructure for heat-resilience finance today is therefore increasingly a prerequisite for ma"
+  ],
+  "opening": " India s banks are sitting on a heat risk they have barely begun to price [Commentary] Features --> Videos Podcasts Specials Articles Shorts Subscribe English Español (Spanish) Français (French) Bahasa Indonesia (Indonesian) Brasil (Portuguese) India (English) हिंदी (Hindi) বাংলা (Bengali) Swahili Videos Podcasts Articles Short News Feature Stories The Latest Explore All About Team Contact Subscribe page Submissions Privacy Policy Terms of Use Advertising Wild Madagascar For Kids Mongabay.org Reforestation App Planetary Health Check Conservation Effectiveness Mongabay Data Studio India’s banks are sitting on a heat risk they have barely begun to price [Commentary] Namita Vikas 29 Jun 2026 India Climate Connections Comments Share article Share this article If you liked this story, share it with other people. Facebook Linkedin Threads Whatsapp Reddit Email Page link Extreme heat is disrupting loan repayments across India’s banking and microfinance sector, squeezing lenders’ cash flows and raising operating costs. Regulators are beginning to respond, but compliance remains voluntary. Scaling heat resilience finance will require a mix of parametric insurance, blended finance, and green bonds, supported by standardised heat risk data and city-level financing platforms to attract private capital. The views in the commentary are that of the author. See All Key Ideas Extreme heat is emerging as a material and measurable risk category for India’s banking and financial sector. Heatwave"
  }
 }
