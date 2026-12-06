@@ -31,14 +31,14 @@
   ],
   "counts": {
     "systems": 10,
-    "consequences": 90,
-    "vicious_cycles": 21,
-    "actions": 33,
+    "consequences": 92,
+    "vicious_cycles": 22,
+    "actions": 37,
     "city_profiles": 22,
     "country_snapshots": 7,
     "heatwaves": 10,
-    "sources": 2659,
-    "studies_graded": 156,
+    "sources": 2660,
+    "studies_graded": 162,
     "learning_questions": 52,
     "solutions": 131,
     "heat_action_plans_verified": 147,
@@ -59,7 +59,7 @@
   "why_it_helps_you": [
     {
       "title": "You can check it instead of trusting it.",
-      "text": "2,659 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back."
+      "text": "2,660 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back."
     },
     {
       "title": "It says how sure it is.",

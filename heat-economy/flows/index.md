@@ -1,7 +1,7 @@
 ---
 title: "Follow the money"
 url: https://beattheheat.asia/heat-economy/flows/
-updated: 2026-12-05
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -44,7 +44,7 @@ Our reading of each piece of funding, from its type and stage. This is inferred,
 
 Most of the funding we could trace is commercial growth for products with a paying customer. Fewer pieces take on risk, build evidence or build the field, and services such as paid rest or shared cool rooms rarely appear, because they are usually paid for from public budgets this trace does not cover.
 
-## Cycles we have not yet traced funding to 5
+## Cycles we have not yet traced funding to 6
 
 This may mean the money exists and we have not found it yet. If you know of funding for any of these, [please tell us](https://beattheheat.asia/corrections/).
 
@@ -53,6 +53,7 @@ This may mean the money exists and we have not found it yet. If you know of fund
 - [The wildfire loop](https://beattheheat.asia/#loop-fire)Heat dries forests into fuel. Fires release carbon and strip away the trees that cool the land.[Ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-fire)
 - [The groundwater loop](https://beattheheat.asia/#loop-pumping)Dry fields need more water, so farmers pump harder, aquifers fall and the shortage deepens.[Ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-pumping)
 - [The medical-debt trap](https://beattheheat.asia/#loop-debt)Treatment costs push families into debt. Debt removes any option to rest, and working through the heat brings more illness.[Ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-debt)
+- [The storage gap](https://beattheheat.asia/#loop-coldgap)With no store to wait in and debts to repay, growers sell at harvest below the going price; selling low leaves less to repay, so the next harvest is sold in a hurry too.[Ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-coldgap)
 
 ## The health thread
 

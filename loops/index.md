@@ -5,11 +5,11 @@ updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
-> 21 vicious cycles in which extreme heat feeds itself, traps people or overwhelms institutions, with where each one plays out in Asia, the evidence, and the actions that could break it.
+> 22 vicious cycles in which extreme heat feeds itself, traps people or overwhelms institutions, with where each one plays out in Asia, the evidence, and the actions that could break it.
 
 # Vicious cycles of extreme heat, and where they can be broken
 
-21 vicious cycles in which extreme heat feeds itself, traps people or overwhelms institutions, with where each one plays out in Asia, the evidence, and the actions that could break it.
+22 vicious cycles in which extreme heat feeds itself, traps people or overwhelms institutions, with where each one plays out in Asia, the evidence, and the actions that could break it.
 
 [Open the cycles on the interactive map](https://beattheheat.asia/#loops)
 
@@ -123,19 +123,19 @@ Agency report, with projections · Global · Global assessment. Limit: Global pr
 
 ### The cooling trap
 
-Air conditioning heats the street, and a hotter city needs even more air conditioning.
+Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners.
 
 **A street vendor in a dense neighbourhood**Air conditioners hum above her stall, blowing their heat into the lane where she works. The hotter the lane gets, the more of them switch on, and the afternoon becomes harder to bear.
 
 A composite, drawn from the evidence for this cycle. Not a real person.
 
-The cycle: Cooling demand peaks → Urban heat islands → back to the start. Evidence: well established.
+The cycle: Cooling demand peaks → Cheap, inefficient air conditioners → Urban heat islands → back to the start. Evidence: well established.
 
 **What this cycle costs (Singapore):** Up to 7 °C. warmer: how much hotter Singapore’s commercial centre has measured than its outskirts on calm, clear nights. [Cooling Singapore, citing Chow and Roth, 2006](https://www.thegpsc.org/sites/gpsc/files/cooling_singapore_-_digital_urban_climate_twin.pdf)
 
 **Where it plays out:** Dense, high-rise city cores such as Hong Kong, Bangkok and Metro Manila.
 
-**Where it breaks:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign), [Green, cool cities](https://beattheheat.asia/actions/#greencity)
+**Where it breaks:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign), [Green, cool cities](https://beattheheat.asia/actions/#greencity), [Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac)
 
 **Read the lens:** [The cooling trap: markets, refrigerants and passive cooling](https://beattheheat.asia/understand/cooling-trap/)
 
@@ -150,6 +150,10 @@ Agency report, with projections · Global · Global energy model. Limit: A proje
 Government strategy · Chennai and Tamil Nadu, India · State-wide, satellite land surface temperature. Limit: Land surface temperature, not the air temperature people breathe; the two differ.
 - Singapore’s commercial centre has measured up to about 7 °C warmer than its outskirts on calm, clear nights. [Cooling Singapore, citing Chow and Roth, 2006](https://www.thegpsc.org/sites/gpsc/files/cooling_singapore_-_digital_urban_climate_twin.pdf)
 Research programme summary of a peer-reviewed study · Singapore · City-wide measurements. Limit: The 7 °C is a maximum on calm, clear nights, not a typical night.
+- 6.2 million low-efficiency room air conditioners were sold across six Southeast Asian markets in 2021, 74% of total sales. [UNEP Ozone Secretariat and CLASP, 2023](https://ozone.unep.org/system/files/documents/Pathways-to-Prevent-Dumping-of-Climate-Harming-ACs-in-SEA-Sep-2023.pdf)
+Market study · Six Southeast Asian markets · National sales data, 2021. Limit: Measures what was sold, not how units run or the heat they reject.
+- Without policy intervention, demand driven by air conditioners could reach 120 GW by 2030. [India Energy and Climate Center, UC Berkeley, 2026](https://iecc.gspp.berkeley.edu/resources/reports/beating-the-heat-ac-efficiency-standards/)
+Modelling study · India · National projection to 2030. Limit: A projection that depends on its assumptions about sales and standards.
 
 [Follow it on the map](https://beattheheat.asia/#loop-cooling) · [Watch the film (0:41)](https://beattheheat.asia/media/loops/cooling.mp4)
 
@@ -570,7 +574,7 @@ The cycle: Failing harvests → Farmers fall into debt → back to the start. Ev
 
 **Where it plays out:** Rain-fed farming districts of India, Pakistan and Bangladesh, where a failed season often means borrowing from moneylenders.
 
-**Where it breaks:** [Crop insurance and fair credit](https://beattheheat.asia/actions/#farmcredit)
+**Where it breaks:** [Crop insurance and fair credit](https://beattheheat.asia/actions/#farmcredit), [Heat-tolerant seed that farmers can get and want](https://beattheheat.asia/actions/#heatseed)
 
 **Money arranged before heat:** 2 kinds of insurance, pooled funds, credit and forecast-based finance name this cycle. [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) asks of each whether it paid, and when.
 
@@ -584,8 +588,33 @@ Peer-reviewed study · India · National, 1967–2013. Limit: An association tha
 Peer-reviewed study, satellite data · Northern India · Wheat region, satellite records. Limit: About wheat only; it shows how models can miss losses.
 - At the International Rice Research Institute’s farm in the Philippines, rice yields fell by about 10% for each 1 °C rise in growing-season night temperature, while daytime highs had little effect. [Peng et al., PNAS, 2004](https://doi.org/10.1073/pnas.0403720101)
 Peer-reviewed field study · Los Baños, Philippines · One research farm, 1992–2003. Limit: One site; later studies find varied effects across regions.
+- The loss in global agricultural productivity attributable to heat stress since 1961 is estimated at 21 percent, equivalent to seven years of productivity gains. [FAO and WMO, 2026](https://www.un.org/climatesecuritymechanism/sites/default/files/2026-05/FAO-WMO-Extreme-Heat-Report-2026_en.pdf)
+Joint report of UN agencies · Worldwide · Global, since 1961. Limit: A global estimate; it does not trace farm debt in South or Southeast Asia.
+- Resilient technologies such as timely sowing with a Happy Seeder could produce wheat yields up to 91-97% of the normal year under the 2022 heat. [ICAR-CRIDA, 2022](https://www.icar-crida.res.in/assets/img/Technicalblletins/Heat%20wave%202022%20-%20Causes%20Impacts%20and%20way%20forward%20for%20Indian%20Agriculture.pdf)
+Technical bulletin · Bathinda and Faridkot, Punjab, India · District field observations, 2022 heatwave. Limit: Reported by the research body that promotes the technologies; not an independent evaluation.
+- Late-sown wheat was likely most affected in 2022 even though many varieties carry heat tolerance. [CIMMYT, 2022](https://www.cimmyt.org/blogs/wheat-versus-heat/)
+Research institute note · North-Western Plains, India · Regional reading of the 2022 season. Limit: An expert reading of one season, not a measured trial.
 
 [Follow it on the map](https://beattheheat.asia/#loop-farmdebt) · [Watch the film (0:47)](https://beattheheat.asia/media/loops/farmdebt.mp4)
+
+### The storage gap
+
+With no store to wait in and debts to repay, growers sell at harvest below the going price; selling low leaves less to repay, so the next harvest is sold in a hurry too.
+
+The cycle: Farmers fall into debt → Harvests sold in distress → back to the start. Evidence: emerging (each link is evidenced; the full cycle less so).
+
+**What this cycle costs (India):** 2.6 points. less likely to sell wheat at or above the support price, for farmers indebted to moneylenders and other informal lenders, in India's national survey data. [Indian Journal of Agricultural Economics, 2025](https://www.isaeindia.com/view-pdf/469)
+
+**Where it plays out:** India's wheat markets, where national survey data from 2012–13 and 2018–19 record sales below the minimum support price.
+
+**Where it breaks:** [Shared cold rooms and storage at the farm gate](https://beattheheat.asia/actions/#farmgatecold)
+
+**Solutions to try:** [Shared solar-powered food cold rooms](https://beattheheat.asia/solutions/#active_solar_community_cold_room) (lets growers store produce and wait for a better price); [Brick-and-wet-sand zero-energy produce chamber](https://beattheheat.asia/solutions/#passive_brick_evaporative_chamber) (keeps produce fresh for days without power, so it need not be sold the same day); [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance) (pays out after a heat-hit season, so fewer growers borrow from moneylenders). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-coldgap).
+
+- Farmers indebted to moneylenders and other informal lenders were 2.6 percentage points less likely to sell at or above the support price, and distress sales went with significantly lower household incomes; the authors point to storage and short-term credit as ways out. [Indian Journal of Agricultural Economics, 2025](https://www.isaeindia.com/view-pdf/469)
+Peer-reviewed study · India · National sample survey data, 2012–13 and 2018–19. Limit: An association in survey data for wheat only; it does not show that debt causes the low price.
+
+[Follow it on the map](https://beattheheat.asia/#loop-coldgap)
 
 ## Loops inside institutions
 

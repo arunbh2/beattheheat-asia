@@ -13596,11 +13596,11 @@
   "changed": "2026-12-04"
  },
  "/act/": {
-  "hash": "330dc2e024b075a1",
+  "hash": "8642f095173e18c2",
   "changed": "2026-12-06"
  },
  "/actions/": {
-  "hash": "52df3731c2061a1d",
+  "hash": "5937a04bd50eb44b",
   "changed": "2026-12-06"
  },
  "/approach/": {
@@ -13612,8 +13612,8 @@
   "changed": "2026-11-15"
  },
  "/brand/": {
-  "hash": "34c430d2726759b0",
-  "changed": "2026-12-05"
+  "hash": "d6d2f92419d757f3",
+  "changed": "2026-12-06"
  },
  "/briefs/": {
   "hash": "bda291fed3d1631c",
@@ -13636,8 +13636,8 @@
   "changed": "2026-11-30"
  },
  "/cite/": {
-  "hash": "635365c1016360bc",
-  "changed": "2026-12-01"
+  "hash": "a6bef3be1a45d9db",
+  "changed": "2026-12-06"
  },
  "/cities/": {
   "hash": "74c3e9a68b24bde8",
@@ -13664,7 +13664,7 @@
   "changed": "2026-11-30"
  },
  "/cities/bhubaneswar/": {
-  "hash": "f427c3d7ed7307ef",
+  "hash": "1dbf759715ea301f",
   "changed": "2026-12-06"
  },
  "/cities/bhubaneswar/who-is-doing-what/": {
@@ -13688,7 +13688,7 @@
   "changed": "2026-12-06"
  },
  "/cities/colombo/": {
-  "hash": "715b98816aff447b",
+  "hash": "06309350a1bd2ed3",
   "changed": "2026-12-06"
  },
  "/cities/delhi/": {
@@ -13744,7 +13744,7 @@
   "changed": "2026-11-28"
  },
  "/cities/manila/": {
-  "hash": "3e60d9f0f6c952fb",
+  "hash": "6e9cbc6e671d1d13",
   "changed": "2026-12-06"
  },
  "/cities/mumbai/": {
@@ -13756,7 +13756,7 @@
   "changed": "2026-11-28"
  },
  "/cities/phnompenh/": {
-  "hash": "a76e1a27a29edd3d",
+  "hash": "944acc0f37af2271",
   "changed": "2026-12-06"
  },
  "/cities/quezoncity/": {
@@ -13764,7 +13764,7 @@
   "changed": "2026-12-06"
  },
  "/cities/singapore/": {
-  "hash": "4a0a5e67ed577f9f",
+  "hash": "eb9905d8ec38b10e",
   "changed": "2026-12-06"
  },
  "/cities/surabaya/": {
@@ -13828,7 +13828,7 @@
   "changed": "2026-12-02"
  },
  "/evidence-map/": {
-  "hash": "399f13d2c4eb63ec",
+  "hash": "7a073d796aa5be95",
   "changed": "2026-12-06"
  },
  "/evidence/": {
@@ -13848,7 +13848,7 @@
   "changed": "2026-12-04"
  },
  "/for-ai/": {
-  "hash": "439c2126ff6d4557",
+  "hash": "4ff71f6e9eefd9d2",
   "changed": "2026-12-06"
  },
  "/fund/": {
@@ -13872,7 +13872,7 @@
   "changed": "2026-11-29"
  },
  "/growing/": {
-  "hash": "22a982dfc38a54c6",
+  "hash": "7ba577124e69ae7d",
   "changed": "2026-12-06"
  },
  "/guide/": {
@@ -13892,7 +13892,7 @@
   "changed": "2026-12-06"
  },
  "/heat-assembly/": {
-  "hash": "42477c72d852a63c",
+  "hash": "ad7ba7bde075f1d3",
   "changed": "2026-12-06"
  },
  "/heat-economic-risk/": {
@@ -14680,8 +14680,8 @@
   "changed": "2026-12-05"
  },
  "/heat-economy/flows/": {
-  "hash": "4cc7d20f79bb3d25",
-  "changed": "2026-12-05"
+  "hash": "8ef3ff4b53ae4e41",
+  "changed": "2026-12-06"
  },
  "/heat-economy/money/": {
   "hash": "34d1cb4420fa0521",
@@ -14696,8 +14696,8 @@
   "changed": "2026-12-05"
  },
  "/heat-economy/opportunities/": {
-  "hash": "bdf133ab6b8f435c",
-  "changed": "2026-12-05"
+  "hash": "1d13477648944ee8",
+  "changed": "2026-12-06"
  },
  "/heat-economy/where-costs-land/": {
   "hash": "c705641114ecb014",
@@ -14712,8 +14712,8 @@
   "changed": "2026-12-05"
  },
  "/heat-futures/": {
-  "hash": "3a24bca3626e1bb8",
-  "changed": "2026-12-05"
+  "hash": "8708d6a386e2b69d",
+  "changed": "2026-12-06"
  },
  "/heat-health-and-equity/": {
   "hash": "9e3e09147c6a7bc4",
@@ -14724,7 +14724,7 @@
   "changed": "2026-12-05"
  },
  "/heat-network/": {
-  "hash": "6ab7cd3d116939f4",
+  "hash": "0d788b2e44188cef",
   "changed": "2026-12-06"
  },
  "/heat-risk-assessment/": {
@@ -14908,7 +14908,7 @@
   "changed": "2026-11-26"
  },
  "/live-through-a-heatwave/": {
-  "hash": "ea309dc3fa2e118b",
+  "hash": "e092c5083fab0779",
   "changed": "2026-12-06"
  },
  "/living-knowledge/": {
@@ -15364,7 +15364,7 @@
   "changed": "2026-11-30"
  },
  "/loops/": {
-  "hash": "0691de15aafdc386",
+  "hash": "13a3afd9156152fd",
   "changed": "2026-12-06"
  },
  "/market-heat/": {
@@ -15820,7 +15820,7 @@
   "changed": "2026-11-19"
  },
  "/signals/": {
-  "hash": "4aaf158f682b776d",
+  "hash": "f28e95ff519393ef",
   "changed": "2026-12-06"
  },
  "/signals/all/": {
@@ -15832,11 +15832,11 @@
   "changed": "2026-11-30"
  },
  "/solutions/": {
-  "hash": "04c3039e83975337",
+  "hash": "a889e9555d5995c1",
   "changed": "2026-12-06"
  },
  "/sources/": {
-  "hash": "2a92c31c30d651c7",
+  "hash": "0dfeba722111aa4a",
   "changed": "2026-12-06"
  },
  "/sources/open-data/": {
@@ -15844,15 +15844,15 @@
   "changed": "2026-12-06"
  },
  "/the-web/": {
-  "hash": "394cbe4bade14cb1",
-  "changed": "2026-12-05"
+  "hash": "e221a1a3b86c09fe",
+  "changed": "2026-12-06"
  },
  "/together/": {
   "hash": "75f693b786ade955",
   "changed": "2026-11-26"
  },
  "/understand/": {
-  "hash": "720158c21c0df528",
+  "hash": "e1b42c84f51587f9",
   "changed": "2026-12-06"
  },
  "/understand/cooling-trap/": {
@@ -15864,12 +15864,12 @@
   "changed": "2026-10-01"
  },
  "/use-with-ai/": {
-  "hash": "b1b604513cefb53b",
-  "changed": "2026-11-17"
+  "hash": "6a0b73611039878b",
+  "changed": "2026-12-06"
  },
  "/wet-bulb-wall/": {
-  "hash": "be9abac663d853b1",
-  "changed": "2026-11-30"
+  "hash": "94d666dbda710fef",
+  "changed": "2026-12-06"
  },
  "/whats-new/": {
   "hash": "110209fe20849195",

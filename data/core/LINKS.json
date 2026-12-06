@@ -70,7 +70,7 @@
   ["demand","power","Peak demand pushes grids to the limit."],
   ["demand","emissions","Most cooling still runs on fossil-fuelled power."],
   ["emissions","heat","Emissions add to the warming that drives demand for cooling.","loop"],
-  ["demand","uhi","Air conditioners pump heat outdoors, warming the streets around them.","loop"],
+  ["demand","uhi","Air conditioners pump heat outdoors, warming the streets around them."],
   ["demand","energypoverty","Higher bills push poor households into energy poverty."],
   ["power","generators","Outages drive those who can afford it to diesel."],
   ["generators","emissions","Diesel adds still more emissions."],
@@ -290,5 +290,40 @@
     "Irrigated fields make the air more humid, so farmworkers can face more humid heat even as the air cools."
   ],
   ["spoilage","emissions","Food that rots carries an emissions cost of its own."],
-  ["forest","productivity","Where forest is cleared, outdoor workers face more heat and get less done."]
+  ["forest","productivity","Where forest is cleared, outdoor workers face more heat and get less done."],
+  [
+    "demand",
+    "inefficientac",
+    "When heat drives sudden demand, the cheapest, least efficient units sell most.",
+    "loop"
+  ],
+  [
+    "inefficientac",
+    "power",
+    "Inefficient units draw more at the peak, late into the evening after the sun has gone."
+  ],
+  ["inefficientac","energypoverty","Inefficient units cost more to run, month after month."],
+  [
+    "inefficientac",
+    "uhi",
+    "Every unit pumps its heat outdoors, and at night that heat stays in the street.",
+    "loop"
+  ],
+  [
+    "spoilage",
+    "distress",
+    "Produce that cannot be stored or cooled has to be sold at once, at whatever price is offered."
+  ],
+  [
+    "farmdebt",
+    "distress",
+    "Growers who owe moneylenders are more often pushed to sell at harvest, below the support price.",
+    "loop"
+  ],
+  [
+    "distress",
+    "farmdebt",
+    "Selling below the going price leaves households earning less, so debts are harder to clear.",
+    "loop"
+  ]
 ]

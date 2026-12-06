@@ -17,7 +17,7 @@ What extreme heat does, where, to whom, and how one harm leads to the next.
 
 ## The core pages
 
-- [Vicious cycles and break points21 vicious cycles, and where they can be cut](https://beattheheat.asia/#loops)
+- [Vicious cycles and break points22 vicious cycles, and where they can be cut](https://beattheheat.asia/#loops)
 - [The cooling trap New since the November 2026 editionAir conditioners, refrigerants, grids and passive cooling, and who the market leaves out](https://beattheheat.asia/understand/cooling-trap/)
 - [Food, seeds and cold chains New since the November 2026 editionHow heat moves from seed to farm to market to a household’s budget](https://beattheheat.asia/understand/food-and-agriculture/)
 - [Heat and security New since the November 2026 editionWhat defence and intelligence documents see in heat, and what they miss](https://beattheheat.asia/heat-and-security/)

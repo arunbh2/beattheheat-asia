@@ -103,7 +103,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "# Common Shade\n\n> An interactive systems map of extreme heat in Asia: how heat ripples through 10 systems and 90 consequences, the 21 vicious cycles that make it worse, the 33 actions that could break them, and the 14 kinds of institution that hold those levers. Every claim links to its source.\n\nIt is moving from beattheheat.asia to commonshade.asia, and was first published as BeatTheHeat.Asia. It is independent of the Beat the Heat initiative that UNEP's Cool Coalition runs with the COP30 Presidency.\n"
+                "example": "# Common Shade\n\n> An interactive systems map of extreme heat in Asia: how heat ripples through 10 systems and 92 consequences, the 22 vicious cycles that make it worse, the 37 actions that could break them, and the 14 kinds of institution that hold those levers. Every claim links to its source.\n\nIt is moving from beattheheat.asia to commonshade.asia, and was first published as BeatTheHeat.Asia. It is independent of the Beat the Heat initiative that UNEP's Cool Coalition runs with the COP30 Presidency.\n"
               }
             }
           }
@@ -126,7 +126,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "# Common Shade: the whole map as text\n\n> An interactive systems map of extreme heat in Asia: how heat ripples through 10 systems and 90 consequences, the 21 vicious cycles that make it worse, the 33 actions that could break them, and the 14 kinds of institution that hold those levers. Every claim links to its source.\n\nCommon Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisatio"
+                "example": "# Common Shade: the whole map as text\n\n> An interactive systems map of extreme heat in Asia: how heat ripples through 10 systems and 92 consequences, the 22 vicious cycles that make it worse, the 37 actions that could break them, and the 14 kinds of institution that hold those levers. Every claim links to its source.\n\nCommon Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisatio"
               }
             }
           }

@@ -1,0 +1,35 @@
+Common Shade evidence pack: Shade, water and cooling for animals
+Action · https://beattheheat.asia/actions/#animalcool · built 2026-12-06
+Licence: CC BY 4.0. Credit Common Shade and link to beattheheat.asia; cite each figure's original source too.
+
+HOW TO USE THIS PACK
+Load it into a notebook tool, or give it to an assistant and ask it to answer only from this pack and to name the source behind each point. An assistant can be wrong, even with a good pack in front of it. The sources in each pack are the authority: check any answer you rely on against them.
+Evidence labels used across Common Shade: known (measured in a study or set out in an official record), inferred (models and projections), uncertain (reports not yet confirmed).
+
+QUESTIONS TO START WITH
+- What is "Shade, water and cooling for animals", who would carry it out, and over what time?
+- Which vicious cycles could it help interrupt, and how?
+- What does it depend on to work, and what side effects are noted?
+- What examples does the pack give, and what do their sources show?
+- How would progress be measured?
+- What would I need to find out before proposing this in my place?
+
+CONTENT
+
+Shade, water and cooling for animals
+Shade, drinking water, ventilation and cooler hours for feeding and work keep animals eating and producing through a heatwave, and keep milk, eggs and income flowing.
+Who could act: Farmers’ organisations and agriculture agencies, Community and civil society groups.
+Over what time: season.
+How progress could be measured: Herds with shade, water and cooling through the hottest weeks.
+
+EXAMPLE
+In India's 2022 heatwave, milk yields fell by up to 15%, and resilient technologies helped achieve milk production of 95% of a normal year, ICAR-CRIDA reports. [https://www.icar-crida.res.in/assets/img/Technicalblletins/Heat%20wave%202022%20-%20Causes%20Impacts%20and%20way%20forward%20for%20Indian%20Agriculture.pdf]
+
+WATCH FOR
+- Yield alone hides part of the loss: in Murrah buffaloes, milk fat, protein and solids-not-fat also fell as the temperature-humidity index rose. [https://jvas.in/article/effect-of-seasonal-variation-in-temperature-humidity-index-on-milk-production-and-its-composition-in-murrah-buffaloes/]
+
+VICIOUS CYCLES IT COULD HELP INTERRUPT
+
+SOURCES
+- ICAR-CRIDA, 2022: Heat Wave 2022: Causes, Impacts and Way Forward for Indian Agriculture (Technical Bulletin No. 01/2022): https://www.icar-crida.res.in/assets/img/Technicalblletins/Heat%20wave%202022%20-%20Causes%20Impacts%20and%20way%20forward%20for%20Indian%20Agriculture.pdf
+- Journal of Veterinary and Animal Sciences, 2022: Effect of Seasonal Variation in Temperature Humidity Index on Milk Production and Its Composition in Murrah Buffaloes: https://jvas.in/article/effect-of-seasonal-variation-in-temperature-humidity-index-on-milk-production-and-its-composition-in-murrah-buffaloes/

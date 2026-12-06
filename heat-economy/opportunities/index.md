@@ -1,7 +1,7 @@
 ---
 title: "Ideas for businesses and services that protect people from heat"
 url: https://beattheheat.asia/heat-economy/opportunities/
-updated: 2026-12-05
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -246,7 +246,7 @@ An idea to explore and test locally, not a proven model. [See the cycle it helps
 
 ### [The cooling trap](https://beattheheat.asia/#loop-cooling)
 
-Air conditioning heats the street, and a hotter city needs even more air conditioning.
+Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners.
 
 Group buying to cool many small buildingsNeeds public or shared fundingA city or agency bundles many schools, clinics or homes into one contract, starting with shade and design, so suppliers can offer better prices.
 

@@ -49,5 +49,76 @@
         "text": "Working through the hottest hours, without rest, water or shade, can kill. From a dry field to a death that may never be counted as heat."
       }
     ]
+  },
+  "squeeze4": {
+    "title": "The household squeeze",
+    "kicker": "A route, not a cycle",
+    "steps": [
+      {
+        "edges": [
+          ["harvests","prices"],
+          ["prices","informal"]
+        ],
+        "title": "Food costs more",
+        "text": "A hot season cuts harvests, and food prices climb in the markets where workers buy."
+      },
+      {
+        "edges": [
+          ["demand","energypoverty"]
+        ],
+        "title": "Cooling costs more",
+        "text": "The same weeks bring the year's highest cooling bills."
+      },
+      {
+        "edges": [
+          ["heatstroke","debt"]
+        ],
+        "title": "Treatment is paid out of pocket",
+        "text": "Someone falls ill in the heat, and the clinic bill is paid from savings or a loan."
+      },
+      {
+        "edges": [
+          ["heatstroke","lost"]
+        ],
+        "title": "Wages stop",
+        "text": "Days too hot or too sick to work are days without pay."
+      },
+      {
+        "edges": [
+          ["lost","informal"],
+          ["debt","informal"]
+        ],
+        "title": "Four pressures, one household",
+        "text": "Four pressures arrive in the same hot weeks; a household that can absorb one may not absorb four. That is why protection that reaches the household, not just one of its costs, matters."
+      }
+    ]
+  },
+  "nightpeak": {
+    "title": "From a shop counter to a night-time peak",
+    "kicker": "A route, not a cycle",
+    "steps": [
+      {
+        "edges": [
+          ["demand","inefficientac"]
+        ],
+        "title": "A hot week at the shop counter",
+        "text": "Heat drives sudden demand, and the cheapest, least efficient units sell most."
+      },
+      {
+        "edges": [
+          ["inefficientac","power"]
+        ],
+        "title": "The evening peak",
+        "text": "Millions of units switch on as people come home, keeping demand high after the sun has gone."
+      },
+      {
+        "edges": [
+          ["power","homes"],
+          ["power","hsys"]
+        ],
+        "title": "When the grid gives way",
+        "text": "Where the grid cannot keep up, fans stop at home and clinics lose their cooling."
+      }
+    ]
   }
 }

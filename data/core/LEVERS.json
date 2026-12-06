@@ -93,7 +93,7 @@
   },
   {
     "id": "coolbydesign",
-    "edge": ["demand","uhi"],
+    "edge": ["inefficientac","uhi"],
     "title": "Cool by design",
     "who": ["city","nat"],
     "when": "decade",
@@ -131,6 +131,17 @@
       {
         "label": "NRDC, 2026: Extreme Heat in India, a review of the evolving policy and practice landscape",
         "url": "https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf"
+      }
+    ],
+    "watch": [
+      {
+        "text": "What works depends on the roof it goes on: in Ahmedabad's informal settlements, a translucent ventilation roof made homes hotter than plain tin and asbestos roofs, while an insulated modular roof kept them cooler.",
+        "sources": [
+          {
+            "label": "Vellingiri et al., 2020: Combating Climate Change-induced Heat Stress: Assessing Cool Roofs and Its Impact on the Indoor Ambient Temperature of the Households in the Urban Slums of Ahmedabad",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/"
+          }
+        ]
       }
     ]
   },
@@ -1058,6 +1069,143 @@
       {
         "label": "UNICEF, 2024: new guidelines launched to protect children and pregnant women from heat in Bangladesh",
         "url": "https://www.unicef.org/press-releases/new-guidelines-launched-protect-children-and-pregnant-women-heat-stress-bangladesh"
+      }
+    ]
+  },
+  {
+    "id": "efficientac",
+    "edge": ["demand","inefficientac"],
+    "title": "Efficient air conditioners within reach",
+    "who": ["nat","utilities","intl"],
+    "when": "years",
+    "measure": "Share of air conditioners sold that meet the highest efficiency level",
+    "text": "Minimum efficiency standards, public purchasing, rebates and replacement schemes make the efficient unit the one people buy, so a hot year sells fewer power-hungry units.",
+    "example": "ASEAN's regional roadmap set an efficiency target that more than 400 models on the market already meet. Delhi's electricity regulator approved a rebate for 5-star air conditioners and efficient fans, estimating 815 kWh saved a year for each air conditioner, and CLASP estimates that India's new air conditioner standards could cut peak load by 8–10 GW by 2030.",
+    "exampleSources": [
+      {
+        "label": "ASEAN Centre for Energy, 2026: Transforming ASEAN's Room Air-Conditioner Market Through Green Public Procurement (Policy Brief No. 9)",
+        "url": "https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Transforming%20ASEAN%E2%80%99s%20Room%20Air-Conditioner%20Market%20through%20Green%20Public%20Procurement_NWJsYdaMRRkCOfkeT7F6n00Nt07Gagztc4TQO4UK.pdf"
+      },
+      {
+        "label": "Delhi Electricity Regulatory Commission, 2025: Order in Petition No. 64/2024: Tata Power-DDL Replacement Scheme for Non-5 Star ACs and BLDC Fans",
+        "url": "https://www.derc.gov.in/sites/default/files/Order%20in%20Petition%20No.%2064_2024%20-%2018.06.2025.pdf"
+      },
+      {
+        "label": "CLASP, 2025: India Raises AC Efficiency Amid Growing Demand",
+        "url": "https://www.clasp.ngo/about/insights/india-raises-ac-efficiency-amid-growing-demand/"
+      }
+    ],
+    "watch": [
+      {
+        "text": "Reach can stay small: EESL reports 3,146 air conditioners sold under its super-efficient programme, beside 23.59 lakh efficient fans distributed.",
+        "sources": [
+          {
+            "label": "Energy Efficiency Services Limited, 2026: EESL Corporate Presentation (27 August 2026)",
+            "url": "https://events.development.asia/system/files/materials/2026/09/05-eesl-corporate-presentation_27082026_0.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "heatseed",
+    "edge": ["farmdebt","harvests"],
+    "title": "Heat-tolerant seed that farmers can get and want",
+    "who": ["agri","nat","intl"],
+    "when": "years",
+    "measure": "Area sown to heat-tolerant varieties that farmers chose and replanted",
+    "text": "Heat-tolerant varieties, sold where farmers buy seed and bred for the grain, taste and market they want, help a harvest survive a hot spell without new borrowing.",
+    "example": "IRRI's heat-tolerant hybrid IR173374H recorded 60% more grain per plant than a known heat-tolerant variety in trials, and ICRISAT's heat-tolerant chickpea ICCV 92944 has been released in India, Myanmar and Bangladesh.",
+    "exampleSources": [
+      {
+        "label": "International Rice Research Institute, 2026: IRRI Develops Promising Heat-Tolerant Rice Hybrids as El Niño Raises Production Risks",
+        "url": "https://www.irri.org/news-and-events/news/irri-develops-promising-heat-tolerant-rice-hybrids-el-nino-raises-production"
+      },
+      {
+        "label": "ICRISAT, 2025: Crop Improvement Thematic Portfolio: Dryland Climate-Resilient Varieties",
+        "url": "https://icrisat.org/assets/Flyers/Thematic-Flyers/Crop-Improvement.pdf"
+      }
+    ],
+    "watch": [
+      {
+        "text": "Tolerance is not enough on its own: late-sown wheat was likely hit hardest in 2022 even though many varieties carry heat tolerance.",
+        "sources": [
+          {
+            "label": "CIMMYT, 2022: Wheat Versus Heat",
+            "url": "https://www.cimmyt.org/blogs/wheat-versus-heat/"
+          }
+        ]
+      },
+      {
+        "text": "Farmers in Odisha choose rice on grain, straw, taste, market demand and cooking time, so a tolerant variety that misses these is unlikely to be grown.",
+        "sources": [
+          {
+            "label": "CGIAR Initiative on Market Intelligence, 2025: Seeds of Change: Farmer Responses to Varietal Replacement and Crop Diversification in Odisha, India",
+            "url": "https://www.cgiar.org/news-events/news/seeds-of-change-farmer-responses-to-varietal-replacement-and-crop-diversification-in-odisha-india"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "farmgatecold",
+    "edge": ["farmdebt","distress"],
+    "title": "Shared cold rooms and storage at the farm gate",
+    "who": ["agri","nat","funders"],
+    "when": "years",
+    "measure": "Growers within reach of shared cold storage or a packhouse",
+    "text": "Shared cold rooms, packhouses and credit against stored produce let growers wait for a fair price instead of selling at once to repay a loan.",
+    "example": "Solar cold rooms piloted with apple growers in Himachal Pradesh can precool a tonne of fruit from 30 to 10 °C; Haryana adopted its first cold-chain development policy; and a packhouse planned with the Mithila dairy union in Bihar is designed for 40 tonnes a day. A study of India's wheat markets finds that short-term credit and warehousing can reduce the compulsion to sell immediately.",
+    "exampleSources": [
+      {
+        "label": "GIZ / SNRD Asia, 2025: Affordable Access to Solar Powered Cold Storages",
+        "url": "https://snrd-asia.org/wp-content/uploads/2025/07/Affordable-Access-to-Solar-Powered-Cold-Storages.pdf"
+      },
+      {
+        "label": "UNEP Cool Coalition, 2026: Scaling Up Investment in Clean and Efficient Cold-Chain in India (Project Brief)",
+        "url": "https://coolcoalition.org/download/file/394b93ab-35d8-4603-a4c8-d7cc461aa870%3Ffilename%3DUNEP-Project%20Brief-29042026%20%282%29.pdf"
+      },
+      {
+        "label": "Indian Journal of Agricultural Economics 80(3), 2025: Understanding Distress Sales in Indian Wheat Markets: An Empirical Analysis of Sub-MSP Transactions and Rural Welfare Implications",
+        "url": "https://www.isaeindia.com/view-pdf/469"
+      }
+    ],
+    "watch": [
+      {
+        "text": "Some off-grid cold-chain technologies are still emerging and unproven in many markets, and larger solar refrigerators cost about US$1,240–3,800.",
+        "sources": [
+          {
+            "label": "World Bank ESMAP, 2024: Sustainable Cooling in Off-Grid Rural Areas",
+            "url": "https://documents1.worldbank.org/curated/en/099053124150533090/pdf/P174321194a3b10131a1ee1c550a837e664.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "animalcool",
+    "edge": ["livestock","hunger"],
+    "title": "Shade, water and cooling for animals",
+    "who": ["agri","community"],
+    "when": "season",
+    "measure": "Herds with shade, water and cooling through the hottest weeks",
+    "text": "Shade, drinking water, ventilation and cooler hours for feeding and work keep animals eating and producing through a heatwave, and keep milk, eggs and income flowing.",
+    "example": "In India's 2022 heatwave, milk yields fell by up to 15%, and resilient technologies helped achieve milk production of 95% of a normal year, ICAR-CRIDA reports.",
+    "exampleSources": [
+      {
+        "label": "ICAR-CRIDA, 2022: Heat Wave 2022: Causes, Impacts and Way Forward for Indian Agriculture (Technical Bulletin No. 01/2022)",
+        "url": "https://www.icar-crida.res.in/assets/img/Technicalblletins/Heat%20wave%202022%20-%20Causes%20Impacts%20and%20way%20forward%20for%20Indian%20Agriculture.pdf"
+      }
+    ],
+    "watch": [
+      {
+        "text": "Yield alone hides part of the loss: in Murrah buffaloes, milk fat, protein and solids-not-fat also fell as the temperature-humidity index rose.",
+        "sources": [
+          {
+            "label": "Journal of Veterinary and Animal Sciences, 2022: Effect of Seasonal Variation in Temperature Humidity Index on Milk Production and Its Composition in Murrah Buffaloes",
+            "url": "https://jvas.in/article/effect-of-seasonal-variation-in-temperature-humidity-index-on-milk-production-and-its-composition-in-murrah-buffaloes/"
+          }
+        ]
       }
     ]
   }

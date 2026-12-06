@@ -12,7 +12,7 @@
  "glossaryFilms": 85,
  "glossaryTerms": 91,
  "growthChanges": 136,
- "growthDated": 1128,
+ "growthDated": 1156,
  "growthRevised": 8,
  "hapVerified": 147,
  "heatTools": 31,
@@ -21,8 +21,8 @@
  "instruments": 36,
  "lancetReferences": 397,
  "learningQuestions": 52,
- "levers": 33,
- "loops": 21,
+ "levers": 37,
+ "loops": 22,
  "mediaArticles": 71,
  "mediaLanguages": 10,
  "mediaRecords": 101,
@@ -31,8 +31,8 @@
  "programmes": 24,
  "schemes": 98,
  "solutions": 131,
- "sources": 2659,
+ "sources": 2660,
  "spCountries": 6,
  "spSchemes": 55,
- "studies": 156
+ "studies": 162
 }

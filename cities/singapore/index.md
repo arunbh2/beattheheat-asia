@@ -123,9 +123,9 @@ Actions that break the vicious cycles tied to this city, grouped by how soon the
 
 **This hot season:** [Cool nights and support](https://beattheheat.asia/actions/#coolnights) · [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres) (watch for side effects)
 
-**Over the next few years:** [Green, cool cities](https://beattheheat.asia/actions/#greencity) · [Keep city trees alive](https://beattheheat.asia/actions/#keepgreen) · [Count every heat death](https://beattheheat.asia/actions/#countdeaths)
+**Over the next few years:** [Green, cool cities](https://beattheheat.asia/actions/#greencity) · [Keep city trees alive](https://beattheheat.asia/actions/#keepgreen) · [Count every heat death](https://beattheheat.asia/actions/#countdeaths) · [Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac) (watch for side effects)
 
-**Over a decade:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign)
+**Over a decade:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign) (watch for side effects)
 
 ## Vicious cycles the evidence ties to Singapore
 
@@ -139,7 +139,7 @@ Hot nights wreck sleep. Poor sleep frays mental health, and stress makes sleep h
 
 The commercial centre has measured up to about 7 °C warmer than the outskirts on calm, clear nights. Source: [Cooling Singapore, citing Chow and Roth, 2006](https://www.thegpsc.org/sites/gpsc/files/cooling_singapore_-_digital_urban_climate_twin.pdf)
 
-Air conditioning heats the street, and a hotter city needs even more air conditioning. [Follow it on the map](https://beattheheat.asia/#loop-cooling).
+Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners. [Follow it on the map](https://beattheheat.asia/#loop-cooling).
 
 ### [The dying-green loop](https://beattheheat.asia/loops/#deadgreen)
 

@@ -1,0 +1,39 @@
+Common Shade evidence pack: Heat-tolerant seed that farmers can get and want
+Action · https://beattheheat.asia/actions/#heatseed · built 2026-12-06
+Licence: CC BY 4.0. Credit Common Shade and link to beattheheat.asia; cite each figure's original source too.
+
+HOW TO USE THIS PACK
+Load it into a notebook tool, or give it to an assistant and ask it to answer only from this pack and to name the source behind each point. An assistant can be wrong, even with a good pack in front of it. The sources in each pack are the authority: check any answer you rely on against them.
+Evidence labels used across Common Shade: known (measured in a study or set out in an official record), inferred (models and projections), uncertain (reports not yet confirmed).
+
+QUESTIONS TO START WITH
+- What is "Heat-tolerant seed that farmers can get and want", who would carry it out, and over what time?
+- Which vicious cycles could it help interrupt, and how?
+- What does it depend on to work, and what side effects are noted?
+- What examples does the pack give, and what do their sources show?
+- How would progress be measured?
+- What would I need to find out before proposing this in my place?
+
+CONTENT
+
+Heat-tolerant seed that farmers can get and want
+Heat-tolerant varieties, sold where farmers buy seed and bred for the grain, taste and market they want, help a harvest survive a hot spell without new borrowing.
+Who could act: Farmers’ organisations and agriculture agencies, National governments, International bodies.
+Over what time: years.
+How progress could be measured: Area sown to heat-tolerant varieties that farmers chose and replanted.
+
+EXAMPLE
+IRRI's heat-tolerant hybrid IR173374H recorded 60% more grain per plant than a known heat-tolerant variety in trials, and ICRISAT's heat-tolerant chickpea ICCV 92944 has been released in India, Myanmar and Bangladesh. [https://www.irri.org/news-and-events/news/irri-develops-promising-heat-tolerant-rice-hybrids-el-nino-raises-production] [https://icrisat.org/assets/Flyers/Thematic-Flyers/Crop-Improvement.pdf]
+
+WATCH FOR
+- Tolerance is not enough on its own: late-sown wheat was likely hit hardest in 2022 even though many varieties carry heat tolerance. [https://www.cimmyt.org/blogs/wheat-versus-heat/]
+- Farmers in Odisha choose rice on grain, straw, taste, market demand and cooking time, so a tolerant variety that misses these is unlikely to be grown. [https://www.cgiar.org/news-events/news/seeds-of-change-farmer-responses-to-varietal-replacement-and-crop-diversification-in-odisha-india]
+
+VICIOUS CYCLES IT COULD HELP INTERRUPT
+- The farm-debt loop: A failed harvest pushes farmers into debt. Debt leaves less for seed, water and fertiliser, so the next harvest fails more easily.
+
+SOURCES
+- International Rice Research Institute, 2026: IRRI Develops Promising Heat-Tolerant Rice Hybrids as El Niño Raises Production Risks: https://www.irri.org/news-and-events/news/irri-develops-promising-heat-tolerant-rice-hybrids-el-nino-raises-production
+- ICRISAT, 2025: Crop Improvement Thematic Portfolio: Dryland Climate-Resilient Varieties: https://icrisat.org/assets/Flyers/Thematic-Flyers/Crop-Improvement.pdf
+- CIMMYT, 2022: Wheat Versus Heat: https://www.cimmyt.org/blogs/wheat-versus-heat/
+- CGIAR Initiative on Market Intelligence, 2025: Seeds of Change: Farmer Responses to Varietal Replacement and Crop Diversification in Odisha, India: https://www.cgiar.org/news-events/news/seeds-of-change-farmer-responses-to-varietal-replacement-and-crop-diversification-in-odisha-india

@@ -34,6 +34,8 @@ SOURCES
 SOURCES FOR THE CYCLES IT COULD HELP INTERRUPT
 - World Bank estimate, reported by AFP via The Manila Times, 2023: Vietnam’s heat-driven power crisis: https://manilatimes.net/2023/08/12/business/foreign-business/power-crisis-cost-vietnam-14b-wb/1904920/amp
 - Vietnam Electricity, 7 June 2023: power supply in the hot season: https://en.evn.com.vn/d6/news/Ministry-of-Industry-and-Trade-informs-about-power-supply-situation-in-hot-season-66-163-3527.aspx
+- Bureau of Energy Efficiency & GIZ India, 2025: District Cooling Roadmap for India: Outlining Strategies for Scaling Shared Cooling Infrastructure: https://beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf
+- Institute for Energy Economics and Financial Analysis, 2025: Meeting India's Peak Power Demand with Clean Energy: https://ieefa.org/sites/default/files/2025-07/Meeting%20India%E2%80%99s%20Peak%20Power%20Demand%20with%20Clean%20Energy_0.pdf
 - World Resources Institute: Day Zero lessons from Cape Town and Chennai: https://www.wri.org/insights/responding-day-zero-equitably-water-crisis-lessons-cape-town-and-chennai
 - UNICEF Viet Nam Humanitarian Situation Report No. 1, 27 April 2024 (drought): https://www.unicef.org/media/156076/file/Viet_Nam_Humanitarian_Situation_Report_No._01_%28drought%29_reporting_period__-27_April_2024.pdf
 - World Resources Institute, 2018: https://www.wri.org/insights/40-indias-thermal-power-plants-are-water-scarce-areas-threatening-shutdowns

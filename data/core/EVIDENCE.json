@@ -118,6 +118,26 @@
       "scale": "City-wide measurements",
       "limit": "The 7 °C is a maximum on calm, clear nights, not a typical night.",
       "finding": "Singapore’s commercial centre has measured up to about 7 °C warmer than its outskirts on calm, clear nights."
+    },
+    {
+      "by": "UNEP Ozone Secretariat and CLASP, 2023",
+      "title": "Pathways to Prevent Dumping of Climate-Harming Air Conditioners in Southeast Asia",
+      "url": "https://ozone.unep.org/system/files/documents/Pathways-to-Prevent-Dumping-of-Climate-Harming-ACs-in-SEA-Sep-2023.pdf",
+      "type": "Market study",
+      "where": "Six Southeast Asian markets",
+      "scale": "National sales data, 2021",
+      "limit": "Measures what was sold, not how units run or the heat they reject.",
+      "finding": "6.2 million low-efficiency room air conditioners were sold across six Southeast Asian markets in 2021, 74% of total sales."
+    },
+    {
+      "by": "India Energy and Climate Center, UC Berkeley, 2026",
+      "title": "Beating the Heat: How Air Conditioner Efficiency Standards Help India Avert Power Shortages and Cut Consumer Bills",
+      "url": "https://iecc.gspp.berkeley.edu/resources/reports/beating-the-heat-ac-efficiency-standards/",
+      "type": "Modelling study",
+      "where": "India",
+      "scale": "National projection to 2030",
+      "limit": "A projection that depends on its assumptions about sales and standards.",
+      "finding": "Without policy intervention, demand driven by air conditioners could reach 120 GW by 2030."
     }
   ],
   "energywater": [
@@ -581,6 +601,36 @@
       "scale": "One research farm, 1992–2003",
       "limit": "One site; later studies find varied effects across regions.",
       "finding": "At the International Rice Research Institute’s farm in the Philippines, rice yields fell by about 10% for each 1 °C rise in growing-season night temperature, while daytime highs had little effect."
+    },
+    {
+      "by": "FAO and WMO, 2026",
+      "title": "Extreme Heat and Agriculture — FAO-WMO Joint Report",
+      "url": "https://www.un.org/climatesecuritymechanism/sites/default/files/2026-05/FAO-WMO-Extreme-Heat-Report-2026_en.pdf",
+      "type": "Joint report of UN agencies",
+      "where": "Worldwide",
+      "scale": "Global, since 1961",
+      "limit": "A global estimate; it does not trace farm debt in South or Southeast Asia.",
+      "finding": "The loss in global agricultural productivity attributable to heat stress since 1961 is estimated at 21 percent, equivalent to seven years of productivity gains."
+    },
+    {
+      "by": "ICAR-CRIDA, 2022",
+      "title": "Heat Wave 2022: Causes, Impacts and Way Forward for Indian Agriculture (Technical Bulletin No. 01/2022)",
+      "url": "https://www.icar-crida.res.in/assets/img/Technicalblletins/Heat%20wave%202022%20-%20Causes%20Impacts%20and%20way%20forward%20for%20Indian%20Agriculture.pdf",
+      "type": "Technical bulletin",
+      "where": "Bathinda and Faridkot, Punjab, India",
+      "scale": "District field observations, 2022 heatwave",
+      "limit": "Reported by the research body that promotes the technologies; not an independent evaluation.",
+      "finding": "Resilient technologies such as timely sowing with a Happy Seeder could produce wheat yields up to 91-97% of the normal year under the 2022 heat."
+    },
+    {
+      "by": "CIMMYT, 2022",
+      "title": "Wheat Versus Heat",
+      "url": "https://www.cimmyt.org/blogs/wheat-versus-heat/",
+      "type": "Research institute note",
+      "where": "North-Western Plains, India",
+      "scale": "Regional reading of the 2022 season",
+      "limit": "An expert reading of one season, not a measured trial.",
+      "finding": "Late-sown wheat was likely most affected in 2022 even though many varieties carry heat tolerance."
     }
   ],
   "invisible": [
@@ -708,6 +758,18 @@
       "limit": "A qualitative assessment; it does not measure the whole cycle in any one place.",
       "reading": "We read it as the cycle on the map: repeated heat losses squeeze incomes, cover becomes harder to afford, and more of the loss falls on households and public budgets.",
       "finding": "In developing markets with low insurance cover, the protection gap is driven by unaffordable premiums, limited awareness and weak distribution, and heat’s drag on growth and household incomes could shrink the customer base further."
+    }
+  ],
+  "coldgap": [
+    {
+      "by": "Indian Journal of Agricultural Economics, 2025",
+      "title": "Understanding Distress Sales in Indian Wheat Markets: An Empirical Analysis of Sub-MSP Transactions and Rural Welfare Implications",
+      "url": "https://www.isaeindia.com/view-pdf/469",
+      "type": "Peer-reviewed study",
+      "where": "India",
+      "scale": "National sample survey data, 2012–13 and 2018–19",
+      "limit": "An association in survey data for wheat only; it does not show that debt causes the low price.",
+      "finding": "Farmers indebted to moneylenders and other informal lenders were 2.6 percentage points less likely to sell at or above the support price, and distress sales went with significantly lower household incomes; the authors point to storage and short-term credit as ways out."
     }
   ]
 }

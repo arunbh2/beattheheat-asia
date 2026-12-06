@@ -5,13 +5,13 @@ updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
-> 33 actions that cut a link in one or more vicious cycles of extreme heat: who can take each one, how soon it works, examples from Asia and practical guides.
+> 37 actions that cut a link in one or more vicious cycles of extreme heat: who can take each one, how soon it works, examples from Asia and practical guides.
 
 # Actions that break the vicious cycles of extreme heat
 
 **Watch: Cut one link, ease many cycles** · 0:22 · narrated, with captions
 
-33 actions that cut a link in one or more vicious cycles of extreme heat: who can take each one, how soon it works, examples from Asia and practical guides.
+37 actions that cut a link in one or more vicious cycles of extreme heat: who can take each one, how soon it works, examples from Asia and practical guides.
 
 [See the actions on the interactive map](https://beattheheat.asia/#package-all)
 
@@ -96,13 +96,17 @@ Cuts the link: Wildfires → Extreme heat. How soon it works: 1–3 years. Who c
 
 Shading, ventilation, reflective roofs and efficient cooling cut the need for air conditioning, and the waste heat it dumps outside.
 
-Cuts the link: Cooling demand peaks → Urban heat islands. How soon it works: A decade or more. Who can act: City and local governments, National governments. How to track it: New buildings meeting cooling standards.
+Cuts the link: Cheap, inefficient air conditioners → Urban heat islands. How soon it works: A decade or more. Who can act: City and local governments, National governments. How to track it: New buildings meeting cooling standards.
 
 **Could help interrupt:** [The cooling trap](https://beattheheat.asia/loops/#cooling)
 
 **In practice:** Amravati's Cool Roof Bylaws 2025 make high-reflectance roofs mandatory for new government and commercial buildings and for homes over 500 sq m. Tamil Nadu's Green Schools initiative put cool roof coatings on 300 government schools, lowering classroom temperatures during school hours from 31 °C to 27 °C.
 
 Sources: [NRDC, 2026: Extreme Heat in India, a review of the evolving policy and practice landscape](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf)
+
+**Watch for:** What works depends on the roof it goes on: in Ahmedabad's informal settlements, a translucent ventilation roof made homes hotter than plain tin and asbestos roofs, while an insulated modular roof kept them cooler.
+
+Sources: [Vellingiri et al., 2020: Combating Climate Change-induced Heat Stress: Assessing Cool Roofs and Its Impact on the Indoor Ambient Temperature of the Households in the Urban Slums of Ahmedabad](https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/)
 
 ### Practical guides
 
@@ -656,6 +660,80 @@ Cuts the link: Sanitation and hygiene fail → Diarrhoea in young children. How 
 Sources: [UNICEF, 2024: new guidelines launched to protect children and pregnant women from heat in Bangladesh](https://www.unicef.org/press-releases/new-guidelines-launched-protect-children-and-pregnant-women-heat-stress-bangladesh)
 
 [See it on the map](https://beattheheat.asia/#break-childwater)
+
+## Efficient air conditioners within reach
+
+Minimum efficiency standards, public purchasing, rebates and replacement schemes make the efficient unit the one people buy, so a hot year sells fewer power-hungry units.
+
+Cuts the link: Cooling demand peaks → Cheap, inefficient air conditioners. How soon it works: 1–3 years. Who can act: National governments, Utilities and energy regulators, International bodies. How to track it: Share of air conditioners sold that meet the highest efficiency level.
+
+**Could help interrupt:** [The cooling trap](https://beattheheat.asia/loops/#cooling)
+
+**In practice:** ASEAN's regional roadmap set an efficiency target that more than 400 models on the market already meet. Delhi's electricity regulator approved a rebate for 5-star air conditioners and efficient fans, estimating 815 kWh saved a year for each air conditioner, and CLASP estimates that India's new air conditioner standards could cut peak load by 8–10 GW by 2030.
+
+Sources: [ASEAN Centre for Energy, 2026: Transforming ASEAN's Room Air-Conditioner Market Through Green Public Procurement (Policy Brief No. 9)](https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Transforming%20ASEAN%E2%80%99s%20Room%20Air-Conditioner%20Market%20through%20Green%20Public%20Procurement_NWJsYdaMRRkCOfkeT7F6n00Nt07Gagztc4TQO4UK.pdf) · [Delhi Electricity Regulatory Commission, 2025: Order in Petition No. 64/2024: Tata Power-DDL Replacement Scheme for Non-5 Star ACs and BLDC Fans](https://www.derc.gov.in/sites/default/files/Order%20in%20Petition%20No.%2064_2024%20-%2018.06.2025.pdf) · [CLASP, 2025: India Raises AC Efficiency Amid Growing Demand](https://www.clasp.ngo/about/insights/india-raises-ac-efficiency-amid-growing-demand/)
+
+**Watch for:** Reach can stay small: EESL reports 3,146 air conditioners sold under its super-efficient programme, beside 23.59 lakh efficient fans distributed.
+
+Sources: [Energy Efficiency Services Limited, 2026: EESL Corporate Presentation (27 August 2026)](https://events.development.asia/system/files/materials/2026/09/05-eesl-corporate-presentation_27082026_0.pdf)
+
+[See it on the map](https://beattheheat.asia/#break-efficientac)
+
+## Heat-tolerant seed that farmers can get and want
+
+Heat-tolerant varieties, sold where farmers buy seed and bred for the grain, taste and market they want, help a harvest survive a hot spell without new borrowing.
+
+Cuts the link: Farmers fall into debt → Failing harvests. How soon it works: 1–3 years. Who can act: Farmers’ organisations and agriculture agencies, National governments, International bodies. How to track it: Area sown to heat-tolerant varieties that farmers chose and replanted.
+
+**Could help interrupt:** [The farm-debt loop](https://beattheheat.asia/loops/#farmdebt)
+
+**In practice:** IRRI's heat-tolerant hybrid IR173374H recorded 60% more grain per plant than a known heat-tolerant variety in trials, and ICRISAT's heat-tolerant chickpea ICCV 92944 has been released in India, Myanmar and Bangladesh.
+
+Sources: [International Rice Research Institute, 2026: IRRI Develops Promising Heat-Tolerant Rice Hybrids as El Niño Raises Production Risks](https://www.irri.org/news-and-events/news/irri-develops-promising-heat-tolerant-rice-hybrids-el-nino-raises-production) · [ICRISAT, 2025: Crop Improvement Thematic Portfolio: Dryland Climate-Resilient Varieties](https://icrisat.org/assets/Flyers/Thematic-Flyers/Crop-Improvement.pdf)
+
+**Watch for:** Tolerance is not enough on its own: late-sown wheat was likely hit hardest in 2022 even though many varieties carry heat tolerance.
+
+Sources: [CIMMYT, 2022: Wheat Versus Heat](https://www.cimmyt.org/blogs/wheat-versus-heat/)
+
+**Watch for:** Farmers in Odisha choose rice on grain, straw, taste, market demand and cooking time, so a tolerant variety that misses these is unlikely to be grown.
+
+Sources: [CGIAR Initiative on Market Intelligence, 2025: Seeds of Change: Farmer Responses to Varietal Replacement and Crop Diversification in Odisha, India](https://www.cgiar.org/news-events/news/seeds-of-change-farmer-responses-to-varietal-replacement-and-crop-diversification-in-odisha-india)
+
+[See it on the map](https://beattheheat.asia/#break-heatseed)
+
+## Shared cold rooms and storage at the farm gate
+
+Shared cold rooms, packhouses and credit against stored produce let growers wait for a fair price instead of selling at once to repay a loan.
+
+Cuts the link: Farmers fall into debt → Harvests sold in distress. How soon it works: 1–3 years. Who can act: Farmers’ organisations and agriculture agencies, National governments, Development banks, donors and climate funds. How to track it: Growers within reach of shared cold storage or a packhouse.
+
+**Could help interrupt:** [The storage gap](https://beattheheat.asia/loops/#coldgap)
+
+**In practice:** Solar cold rooms piloted with apple growers in Himachal Pradesh can precool a tonne of fruit from 30 to 10 °C; Haryana adopted its first cold-chain development policy; and a packhouse planned with the Mithila dairy union in Bihar is designed for 40 tonnes a day. A study of India's wheat markets finds that short-term credit and warehousing can reduce the compulsion to sell immediately.
+
+Sources: [GIZ / SNRD Asia, 2025: Affordable Access to Solar Powered Cold Storages](https://snrd-asia.org/wp-content/uploads/2025/07/Affordable-Access-to-Solar-Powered-Cold-Storages.pdf) · [UNEP Cool Coalition, 2026: Scaling Up Investment in Clean and Efficient Cold-Chain in India (Project Brief)](https://coolcoalition.org/download/file/394b93ab-35d8-4603-a4c8-d7cc461aa870%3Ffilename%3DUNEP-Project%20Brief-29042026%20%282%29.pdf) · [Indian Journal of Agricultural Economics 80(3), 2025: Understanding Distress Sales in Indian Wheat Markets: An Empirical Analysis of Sub-MSP Transactions and Rural Welfare Implications](https://www.isaeindia.com/view-pdf/469)
+
+**Watch for:** Some off-grid cold-chain technologies are still emerging and unproven in many markets, and larger solar refrigerators cost about US$1,240–3,800.
+
+Sources: [World Bank ESMAP, 2024: Sustainable Cooling in Off-Grid Rural Areas](https://documents1.worldbank.org/curated/en/099053124150533090/pdf/P174321194a3b10131a1ee1c550a837e664.pdf)
+
+[See it on the map](https://beattheheat.asia/#break-farmgatecold)
+
+## Shade, water and cooling for animals
+
+Shade, drinking water, ventilation and cooler hours for feeding and work keep animals eating and producing through a heatwave, and keep milk, eggs and income flowing.
+
+Cuts the link: Livestock losses → Hunger and malnutrition. How soon it works: Works this season. Who can act: Farmers’ organisations and agriculture agencies, Community and civil society groups. How to track it: Herds with shade, water and cooling through the hottest weeks.
+
+**In practice:** In India's 2022 heatwave, milk yields fell by up to 15%, and resilient technologies helped achieve milk production of 95% of a normal year, ICAR-CRIDA reports.
+
+Sources: [ICAR-CRIDA, 2022: Heat Wave 2022: Causes, Impacts and Way Forward for Indian Agriculture (Technical Bulletin No. 01/2022)](https://www.icar-crida.res.in/assets/img/Technicalblletins/Heat%20wave%202022%20-%20Causes%20Impacts%20and%20way%20forward%20for%20Indian%20Agriculture.pdf)
+
+**Watch for:** Yield alone hides part of the loss: in Murrah buffaloes, milk fat, protein and solids-not-fat also fell as the temperature-humidity index rose.
+
+Sources: [Journal of Veterinary and Animal Sciences, 2022: Effect of Seasonal Variation in Temperature Humidity Index on Milk Production and Its Composition in Murrah Buffaloes](https://jvas.in/article/effect-of-seasonal-variation-in-temperature-humidity-index-on-milk-production-and-its-composition-in-murrah-buffaloes/)
+
+[See it on the map](https://beattheheat.asia/#break-animalcool)
 
 ---
 Human edition: https://beattheheat.asia/actions/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
