@@ -76,7 +76,20 @@ function model() {
     .map(g => { g.items.sort((a, b) => b.year - a.year || a.title.localeCompare(b.title)); g.pageTitles = g.pages.sort().map(u => [u, pageTitle(u)]); return g; })
     .sort((a, b) => (order.indexOf(a.h) + 1 || 99) - (order.indexOf(b.h) + 1 || 99));
 }
-function leads() { return model().flatMap(s => s.items).filter(d => !d.signal && (d.kind === "law" || d.kind === "policy")); }
+// who holds the next decision on a lead, read from its publisher and title (first match wins; an editorial grouping for the
+// maintainer, never shown on a page)
+const HOLDERS = [
+  ["labour", "Labour ministries and employers", /\b(labour|labor|manpower|employment|occupational|workers?|gig|platform)\b/i],
+  ["regulators", "Financial regulators and supervisors", /\b(monetary authority|central bank|reserve bank|ojk|otoritas|sebi|securities|irdai|insurance regulat|basel|bcbs|bis\b|supervis|banks?\b)/i],
+  ["treasuries", "Treasuries and budget offices", /\b(ministry of finance|finance division|finance commission|treasury|budget)\b/i],
+  ["planners", "National and city planners", /\b(adaptation plan|action plan|nap\b|municipal|city|environment agency|climate vouchers|households programme|cooling)\b/i],
+  ["parliaments", "Parliaments and their committees", /\b(lok sabha|rajya sabha|parliament|senate|committee)\b/i],
+  ["international", "International bodies", /\b(world health organization|who\b|ilo\b|international labour|united nations|escap|wmo|world bank|unfccc)\b/i],
+  ["others", "Research and civil society", /./],
+];
+const holderOf = d => { const h = HOLDERS.find(([, , re]) => re.test(`${d.publisher} ${d.title}`)); return { holder: h[0], holderLabel: h[1] }; };
+function leads() { return model().flatMap(s => s.items).filter(d => !d.signal && (d.kind === "law" || d.kind === "policy")).map(d => Object.assign({}, d, holderOf(d))); }
+function leadsByHolder() { const L = leads(); return HOLDERS.map(([id, h]) => ({ id, h, items: L.filter(d => d.holder === id) })).filter(g => g.items.length); }
 function html(esc) {
   const M = model(), n = M.reduce((a, s) => a + s.items.length, 0);
   const ext = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}<span class="visually-hidden"> (opens in a new tab)</span></a>`;
@@ -93,14 +106,17 @@ function fill(esc) {
   const f = path.join(ROOT, "news/index.html"), src = fs.readFileSync(f, "utf8"), re = /<!--nr:reads-->[\s\S]*?<!--\/nr:reads-->/;
   if (!re.test(src)) throw new Error("news/index.html: no <!--nr:reads--> ... <!--/nr:reads--> markers (tools/new-reads.js)");
   const out = src.replace(re, () => `<!--nr:reads-->${html(esc)}<!--/nr:reads-->`); if (out !== src) fs.writeFileSync(f, out);
-  const M = model(); console.log(`  news: behind the newest pages, ${M.reduce((a, s) => a + s.items.length, 0)} documents in ${M.length} sections; ${leads().length} laws and policies not yet followed on Signals (node tools/new-reads.js --leads)`);
+  const M = model(); console.log(`  news: behind the newest pages, ${M.reduce((a, s) => a + s.items.length, 0)} documents in ${M.length} sections; ${leads().length} laws and policies not yet followed on Signals (${leadsByHolder().map(g => `${g.h.toLowerCase()} ${g.items.length}`).join(", ") || "none"}; node tools/new-reads.js --leads)`);
 }
 function md(SITE) {
   const M = model();
   return `## ${T.h}\n\n${T.lede(recent())} ${T.limit} (${SITE}/news/#new-reads)\n\n` + M.map(s => `### ${s.h}\n\nRead on: ${s.pageTitles.map(([u, t]) => `[${t}](${SITE}${u})`).join(", ")}\n\n` +
     s.items.map(d => `- [${d.title}](${d.url}): ${d.kindLabel}, ${d.publisher}, ${d.year}${d.signal ? `; ${T.signals}: ${SITE}/signals/#${d.signal.id}` : ""}`).join("\n")).join("\n\n") + "\n";
 }
-module.exports = { WINDOW, KINDS, T, recent, model, leads, html, fill, md };
+module.exports = { WINDOW, KINDS, HOLDERS, T, recent, model, leads, leadsByHolder, html, fill, md };
 if (require.main === module && process.argv.includes("--leads")) {
-  const L = leads(); console.log(L.length ? `Laws and policies behind the newest pages that no Signals record follows yet (each needs research before it becomes a record):\n${L.map(d => `- ${d.id} | ${d.kindLabel} | ${d.publisher}, ${d.year} | ${d.title} | read on ${d.pages.join(", ")}`).join("\n")}` : "Every law and policy behind the newest pages is followed on Signals.");
+  const B = leadsByHolder(), n = B.reduce((a, g) => a + g.items.length, 0);
+  console.log(!n ? "Every law and policy behind the newest pages is followed on Signals." :
+    `Where commitments are still forming: laws and policies behind the newest pages that no Signals record follows yet, by who holds the next decision (each needs research before it becomes a record)\n` +
+    B.map(g => `\n${g.h} (${g.items.length})\n${g.items.map(d => `- ${d.id} | ${d.kindLabel} | ${d.publisher}, ${d.year} | ${d.title} | read on ${d.pages.join(", ")}`).join("\n")}`).join("\n"));
 }

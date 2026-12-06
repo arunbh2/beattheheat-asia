@@ -26,6 +26,10 @@ ok(M.every(s => s.pages.every(u => block.includes(`href="${u}"`))), "each sectio
 const S = JSON.parse(read("data/site/signals.json")).signals, ids = new Set(S.map(r => r.id));
 ok(all.filter(d => d.signal).every(d => ids.has(d.signal.id)), "every 'Followed on Signals' link names a record that exists");
 ok(all.some(d => d.signal), "at least one document links the Signals record that follows it");
+const LB = N.leadsByHolder(), LL = N.leads();
+ok(LB.reduce((a, g) => a + g.items.length, 0) === LL.length && LL.every(d => N.HOLDERS.some(([k]) => k === d.holder)), "each lead for Signals sits under exactly one holder of the next decision");
+ok(LL.every(d => !d.signal) && LL.every(d => d.kind === "law" || d.kind === "policy"), "leads are laws and policies no Signals record follows yet");
+ok(!N.HOLDERS.some(([, h]) => block.includes(h)), "the grouping by holder stays with the maintainer, off the page");
 const L = read("llms-full.txt");
 ok(L.includes(`## ${N.T.h}`) && all.every(d => L.includes(`[${d.title}](${d.url})`)), "llms-full.txt carries the same list", BUILD);
 
