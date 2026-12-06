@@ -5,7 +5,7 @@ updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 142 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 143 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-142 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+143 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -266,6 +266,36 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [Akola](https://beattheheat.asia/cities/akola/#water-pulse)[For AI agents](https://beattheheat.asia/for-ai/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Compound%20heat%20and%20water%20stress%3A%20modelled%20water%20figures%20on%20every%20city%20page%20and%20in%20the%20partner%20API&ref=g-water-pulse-1#way-share)
+
+Evidence added · Institutions and plans
+
+### Workplace heat law and corporate ESG, read from the primary texts
+
+Added 6 December 2026 · Primary texts read for the workplace heat law guide and the corporate ESG page, with new country rows and one correction 6 December 2026
+
+Why it matters our readingLines that rested on summaries now rest on the laws, notices and reports themselves where those were found, and the workplace guide gains rows for Cambodia, India, Myanmar, Nepal and Sri Lanka, so readers there can see what their own rules say about heat at work.
+
+- India
+- Nepal
+- Sri Lanka
+
+ReviewA line read from the primary text replaces the summary only once its own terms are found; nothing here is legal advice; countries are not compared. 15 checked · 13 confirmed · 2 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** What do the laws and reports themselves say, where the pages first rested on summaries?
+- **The search.** 15 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 13 confirmed, and 2 could not be (2 did not respond).
+
+- **What is still open.** The Philippine advisories and Viet Nam technical regulation did not open in the check; the Odisha order and Thailand regulation are still read through summaries; Laos, Bhutan, Brunei, Maldives and Timor-Leste have no row yet.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-100x-esg-workplace//link-check.json)
+
+[Read the workplace heat law guide](https://beattheheat.asia/act/workplace-heat-law/)
+[Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Workplace%20heat%20law%20and%20corporate%20ESG%2C%20read%20from%20the%20primary%20texts&ref=g-100x-law-1#way-share)
 
 Connection documented · Institutions and plans
 
