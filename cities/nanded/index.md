@@ -89,7 +89,7 @@ Common Shade's reading
 Questions drawn from the lines above, for city and district teams, health workers and the groups they work with.
 
 - How full the reservoirs and lakes that serve the city are at the end of the monsoon, and what the water plan is if the hot season starts with low stocks.
-- Whether drinking water points and tanker routes are mapped to the wards and villages that ran short in earlier hot seasons.
+- Whether drinking water points and tanker routes are mapped to the wards and villages that ran short in earlier hot seasons, and whether open maps such as OpenStreetMap show those water points.
 - Whether the 2016 heat action plan is still in use, and who holds it now.
 
 ### Where warnings come from
