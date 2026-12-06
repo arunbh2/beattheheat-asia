@@ -22,6 +22,14 @@ const WB = [
   { code: "SP.POP.65UP.TO.ZS", label: "Population aged 65 and over", unit: "% of population" },
   { code: "SP.URB.TOTL.IN.ZS", label: "Urban population", unit: "% of population" }
 ];
+// what the OpenStreetMap feed counts near each city centre (the tag as mappers write it; never a measure of provision)
+const OSM_TAGS = [
+  { id: "drinking_water", label: "Drinking water points", tag: "amenity=drinking_water or water_point", q: '[amenity~"^(drinking_water|water_point)$"]' },
+  { id: "toilets", label: "Public toilets", tag: "amenity=toilets", q: "[amenity=toilets]" },
+  { id: "shelter", label: "Shelters", tag: "amenity=shelter", q: "[amenity=shelter]" },
+  { id: "park", label: "Parks", tag: "leisure=park", q: "[leisure=park]" },
+  { id: "health", label: "Hospitals and clinics", tag: "amenity=hospital or clinic", q: '[amenity~"^(hospital|clinic)$"]' }
+];
 const ILO_SEX = { SEX_T: "Total", SEX_F: "Women", SEX_M: "Men" };
 
 const FEEDS = {
@@ -87,6 +95,33 @@ const FEEDS = {
       return { indicators: [{ code: "ALLSKY_SFC_SW_DWN", label: "Average daily solar energy reaching a flat surface", unit: "kWh/m²/day" }], data: rows };
     }
   },
+  "osm-places": {
+    title: "Places tagged in OpenStreetMap, by city",
+    source: "OpenStreetMap contributors, read through the Overpass API", url: "https://www.openstreetmap.org/copyright",
+    licence: "Open Database Licence (ODbL) 1.0; © OpenStreetMap contributors", cadence: "monthly",
+    coverage: "Counts what volunteers and local mappers have tagged within 5 km of each city's centre, not what exists: tagging depends on who has mapped a place, so a low count describes the map, not the city. There is no agreed tag for cooling centres, so none are counted, and a tag says nothing about whether a place is open, free, working or reachable. Each city appears on its own page only, never side by side.",
+    async fetch(get) {
+      // one city at a time, gently: one question per city (five counts), the main public server twice, then two others, a ten-minute budget.
+      // Cities never read come first, then the oldest; a city read in the last 20 days is skipped, so the six-hourly run
+      // fills gaps a few cities at a time and asks nothing once every city is fresh. A city not reached keeps its last counts.
+      const R = 5000, rows = [], HOSTS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter", "https://overpass.kumi.systems/api/interpreter"];
+      let prev = []; try { prev = JSON.parse(require("fs").readFileSync(require("path").join(__dirname, "..", "..", "data", "live", "osm-places.json"), "utf8")).data || []; } catch (e) { /* first run */ }
+      const until = Date.now() + 10 * 60e3, FRESH = 20 * 864e5, last = id => { const r = prev.find(x => x.city === id); return r ? Date.parse(r.map_as_of) || 0 : -1; };
+      const ask = async q => { for (const h of [HOSTS[0], ...HOSTS]) { if (h === HOSTS[0]) await new Promise(res => setTimeout(res, 5000)); try { const j = await get(h + "?data=" + encodeURIComponent(q), "json", 1); const e = (j.elements || []).filter(x => x.type === "count"); if (e.length === OSM_TAGS.length && e.every(x => Number.isFinite(Number(x.tags.total)))) return { n: e.map(x => Number(x.tags.total)), base: (j.osm3s || {}).timestamp_osm_base }; console.log(`  ${new URL(h).host}: ${e.length} of ${OSM_TAGS.length} counts; ${String(j.remark || "no remark").slice(0, 120)}`); } catch (e) { console.log(`  ${new URL(h).host}: ${String(e.message).slice(0, 80)}`); } } return null; };
+      const cities = require("../../data/core/LIVE_CITIES.json"), order = cities.slice().sort((a, b) => last(a.id) - last(b.id)), got = {};
+      for (const c of order) {
+        if (Date.now() - last(c.id) < FRESH) continue;
+        if (Date.now() > until) { console.log(`  ${c.id}: not reached this time`); continue; }
+        const r = await ask(`[out:json][timeout:60];${OSM_TAGS.map(t => `nwr(around:${R},${c.lat},${c.lon})${t.q};out count;`).join("")}`);
+        if (r) got[c.id] = { city: c.id, name: c.name, country: c.country, lat: c.lat, lon: c.lon, radius_km: R / 1000, map_as_of: String(r.base || "").slice(0, 10), counts: Object.fromEntries(OSM_TAGS.map((t, i) => [t.id, r.n[i]])) };
+        else console.log(`  ${c.id}: not read this time`);
+        await new Promise(res => setTimeout(res, 3000));
+      }
+      for (const c of cities) { const row = got[c.id] || prev.find(r => r.city === c.id); if (row) rows.push(row); }
+      console.log(`  osm-places: ${Object.keys(got).length} cities read now, ${rows.length} of ${cities.length} with counts`);
+      return { kinds: OSM_TAGS.map(({ id, label, tag }) => ({ id, label, tag })), data: rows };
+    }
+  },
   "wmo-warnings": {
     title: "Official heat warnings in the WMO register",
     source: "World Meteorological Organization, Severe Weather Information Centre (CAP warnings from national services)", url: "https://severeweather.wmo.int/",
@@ -102,4 +137,4 @@ const FEEDS = {
     }
   }
 };
-module.exports = { FEEDS, REGIONS, WHO, WB };
+module.exports = { OSM_TAGS, FEEDS, REGIONS, WHO, WB };

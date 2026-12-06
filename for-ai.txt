@@ -93,6 +93,7 @@ ENDPOINTS
 - https://beattheheat.asia/data/static/finance-and-banking-sources.json (JSON): the documents read on Banks, microfinance and regulators and on Private capital and markets, each with its kind and check
 - https://beattheheat.asia/data/static/cooling-trap-sources.json (JSON): the documents read on The cooling trap (air-conditioner markets, standards, refrigerants, passive cooling), each with its kind and check
 - https://beattheheat.asia/data/static/food-and-agriculture-sources.json (JSON): the documents read on Food, seeds and cold chains, each with its kind and check
+- https://beattheheat.asia/v1/water/pulse.json (JSON): the water pulse: modelled rain, drying power, soil moisture and river flow for every covered city, read daily, with local reports and data credits; figures only, never ranked
 - https://beattheheat.asia/data/core/LOOPS.json (JSON): the vicious cycles
 - https://beattheheat.asia/data/core/CONSEQUENCES.json (JSON): the consequences of heat
 - https://beattheheat.asia/data/core/LINKS.json (JSON): every link between consequences
@@ -123,6 +124,8 @@ A read-only partner API and remote MCP server over the same data as the site: no
 - tool search_aidmi_corpus: an index of AIDMI's Southasiadisasters.net issues on heat, with short quotes, pages and aidmi.org links; credit AIDMI
 - tool search_finance_sources: the documents read on the three Fund lenses (public finance, banks and regulators, private capital), with each document's kind and check
 - tool search_system_lens_sources: the documents read on the two system lenses (the cooling trap; food, seeds and cold chains), with each document's kind and check
+- tool get_city_water_pulse: modelled water figures for one covered city (rain, drying power, soil moisture, river flow), dated, with any local report; figures only, with citation and canonical_url
+- tool list_city_water_pulse: the water pulse for every covered city, or one country's, alphabetical and never ranked, with citation and canonical_url
 - /v1/meta: counts, licence, endpoints and caveats
 - /v1/cities: covered cities; /v1/cities/{id} for one profile
 - /v1/solutions: solutions, filtered by q, setting, evidence, cost and cycle
@@ -134,6 +137,7 @@ A read-only partner API and remote MCP server over the same data as the site: no
 - /v1/aidmi-corpus: AIDMI's heat issues, by q, theme, intervention and group
 - /v1/finance-sources: documents on public finance, banks and private capital for heat, by q, page, kind and check
 - /v1/system-lens-sources: documents on cooling markets and the food system under heat, by q, page, kind, check and place
+- /v1/water/pulse.json: the daily water pulse for every covered city, figures only
 - /v1/openapi.json: OpenAPI 3.1 description
 every answer carries _meta: source, licence (CC BY 4.0), the date the data was built, the canonical page url to cite, and its caveats (not financial, insurance or medical advice; a step without checked evidence reads not verified).
 attribution: Credit Common Shade (beattheheat.asia), CC BY 4.0, and link the record's url. Cite a figure's original source too.

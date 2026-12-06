@@ -1,0 +1,22 @@
+{
+ "https://learnosm.org/en/beginner/": {
+  "status": "OK",
+  "code": 200,
+  "archive": ""
+ },
+ "https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water": {
+  "status": "OK",
+  "code": 200,
+  "archive": ""
+ },
+ "https://www.openstreetmap.org/copyright": {
+  "status": "OK",
+  "code": 200,
+  "archive": ""
+ },
+ "https://www.openstreetmap.org/edit": {
+  "status": "OK",
+  "code": 200,
+  "archive": ""
+ }
+}

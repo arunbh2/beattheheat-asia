@@ -17,7 +17,7 @@ for (const k of Object.keys(FEEDS)) {
   const m = D._meta || {};
   ok(["source", "licence", "url", "fetched_at", "coverage_note", "status"].every(x => m[x] != null && m[x] !== ""), `${k}: _meta names its source, licence, url, date, what it misses and status`);
   ok(Array.isArray(D.data) && (k === "wmo-warnings" || D.data.length), `${k}: holds its records (${(D.data || []).length})`);
-  ok(k === "nasa-power" || k === "wmo-warnings" || D.data.every(r => r.year && r.iso3), `${k}: every figure keeps its own year and country`);
+  ok(k === "nasa-power" || k === "wmo-warnings" || k === "osm-places" || D.data.every(r => r.year && r.iso3), `${k}: every figure keeps its own year and country`);
 }
 const src = read("tools/open-data/feeds.js") + read("tools/open-data/run.js");
 ok(!/api[_-]?key|apikey|token|secrets\./i.test(src), "no feed uses a key, token or secret");
@@ -56,5 +56,16 @@ ok(llms.includes(`### ${OD.T.title}`) && Object.keys(FEEDS).every(k => llms.incl
 const wf = read(".github/workflows/open-data.yml");
 ok(/node tools\/open-data\/run\.js/.test(wf) && /git add data\/live\//.test(wf) && !/secrets\./.test(wf), "the workflow runs the collector, commits only data/live and uses no secret");
 
+// ---- open maps on city pages (tools/open-map-text.js) ----
+{
+  const OM = require("./open-map-text.js"), LC = require("../data/core/LIVE_CITIES.json"), osm = L["osm-places"];
+  ok(LC.every(c => { const h = read(`cities/${c.id}/index.html`); return (h.match(/id="open-map"/g) || []).length === 1 && h.includes("openstreetmap.org/copyright") && h.includes("learnosm.org"); }), "every city page has one open-map panel with the licence credit and a way to add what is missing");
+  ok(/describes the map, not the city/.test(OM.W.limit) && /cooling centres/.test(OM.W.limit), "the panel says a count describes the map, not the city, and that cooling centres have no agreed tag");
+  ok(/not been read yet/.test(OM.html(LC[0], x => x, { data: [] })), "a city with no counts says they have not been read yet");
+  const sec = (page.split('id="osm-places"')[1] || "").split("</section>")[0];
+  ok(sec && !/<table/.test(sec) && LC.every(c => sec.includes(`/cities/${c.id}/#open-map`)), "the open data page links every city's own panel, with no side-by-side table");
+  ok(!osm || osm.data.every(r => r.radius_km && r.map_as_of && Object.values(r.counts).every(Number.isInteger)), "each city's counts keep their radius and the map's date");
+  ok(!/\b(should|must)\b|—/.test(Object.values(OM.W).filter(x => typeof x === "string").join(" ")), "voice: no should, must or em dash");
+}
 console.log(fails ? `\n${fails} check(s) failed` : `\nopen data: all checks passed (${Object.keys(FEEDS).length} feeds, ${Object.values(L).filter(d => d && d._meta.stale).length} stale)`);
 process.exit(fails ? 1 : 0);

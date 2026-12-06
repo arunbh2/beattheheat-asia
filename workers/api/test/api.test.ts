@@ -106,7 +106,7 @@ describe("OpenAPI", () => {
     expect(d.openapi).toBe("3.1.0"); expect(d.info.title).toBeTruthy(); expect(d.info.version).toBeTruthy();
     expect(d.info.license.identifier).toBe("CC-BY-4.0");
     const paths = Object.keys(d.paths);
-    for (const p of ["/v1/meta", "/v1/cities", "/v1/cities/{id}", "/v1/solutions", "/v1/cycles", "/v1/cycles/{id}", "/v1/haps", "/v1/signals", "/v1/basis-risk", "/v1/actions", "/v1/openapi.json"]) expect(paths).toContain(p);
+    for (const p of ["/v1/meta", "/v1/cities", "/v1/cities/{id}", "/v1/solutions", "/v1/cycles", "/v1/cycles/{id}", "/v1/haps", "/v1/signals", "/v1/basis-risk", "/v1/actions", "/v1/water/pulse.json", "/v1/openapi.json"]) expect(paths).toContain(p);
     const refs = JSON.stringify(d).match(/"\$ref":"#\/components\/[^"]+"/g) || [];
     for (const ref of refs) { const [, kind, name] = ref.match(/components\/(\w+)\/(\w+)/)!; expect(d.components[kind][name], ref).toBeTruthy(); }
     for (const [p, item] of Object.entries<any>(d.paths)) {
@@ -125,6 +125,35 @@ describe("address", () => {
     const o = await (await call("/v1/openapi.json")).json() as any;
     expect(o.servers[0].url).toBe(dev);
     const r = await call("/"); expect(r.status).toBe(302); expect(r.headers.get("location")).toBe(`${dev}/v1/meta`);
+  });
+});
+
+describe("water pulse", () => {
+  const P = B.water_pulse;
+  it("REST /v1/water/pulse.json: the daily file with credits, cached an hour, alphabetical, no tier", async () => {
+    const r = await get("/v1/water/pulse.json");
+    if (!P) { expect(r.status).toBe(503); return; }
+    expect(r.status).toBe(200); expect(r.headers.get("cache-control")).toBe("public, max-age=3600");
+    const j = await r.json() as any;
+    expect(j._meta.citation).toMatch(/Common Shade/); expect(j.attribution.length).toBeGreaterThan(0);
+    const names = j.cities.map((c: any) => c.name); expect(names).toEqual([...names].sort((a: string, b: string) => a.localeCompare(b)));
+    expect(JSON.stringify(j)).not.toMatch(/"[a-z_]*(tier|rank|score)[a-z_]*":/i);
+    for (const id of ["akola", "jalgaon", "nanded"]) expect(j.cities.some((c: any) => c.city_id === id)).toBe(true);
+  });
+  it("MCP: one city and the alphabetical list, each with citation and canonical_url", async () => {
+    const rpc = async (name: string, args: object) => {
+      const r = await get("/mcp", { method: "POST", headers: { "content-type": "application/json", accept: "application/json, text/event-stream", "mcp-protocol-version": "2025-06-18" }, body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "tools/call", params: { name, arguments: args } }) });
+      const t = await r.text(); const line = t.split("\n").find(l => l.startsWith("data:")); return JSON.parse(line ? line.slice(5) : t).result;
+    };
+    const one = await rpc("get_city_water_pulse", { city_id: "Akola" });
+    if (!P) { expect(one.isError).toBe(true); return; }
+    const a = JSON.parse(one.content[0].text);
+    expect(a.citation).toMatch(/Common Shade/); expect(a.canonical_url).toMatch(/\/cities\/akola\/#water-pulse$/); expect(a.city.city_id).toBe("akola");
+    expect(a.city.local_ground_truth.state).toBe("no_report");
+    const list = JSON.parse((await rpc("list_city_water_pulse", { country: "India" })).content[0].text);
+    expect(list.citation).toBeTruthy(); expect(list.canonical_url).toMatch(/\/v1\/water\/pulse\.json$/);
+    expect(list.cities.every((c: any) => c.country === "India")).toBe(true);
+    const missing = await rpc("get_city_water_pulse", { city_id: "Atlantis" }); expect(missing.isError).toBe(true);
   });
 });
 
@@ -179,10 +208,10 @@ describe("MCP /mcp", () => {
     const m = await rpc("initialize", { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "test", version: "1" } });
     expect(m.result.serverInfo.name).toBe("common-shade"); expect(m.result.capabilities.tools).toBeTruthy();
   });
-  it("tools/list: ten read-only tools with strict schemas", async () => {
+  it("tools/list: twelve read-only tools with strict schemas", async () => {
     const m = await rpc("tools/list");
     const names = m.result.tools.map((t: any) => t.name).sort();
-    expect(names).toEqual(["get_city_heat_profile", "get_practical_actions", "get_signals", "get_underwriter_basis_risk", "get_vicious_cycles", "search_aidmi_corpus", "search_finance_sources", "search_indian_haps", "search_solutions", "search_system_lens_sources"]);
+    expect(names).toEqual(["get_city_heat_profile", "get_city_water_pulse", "get_practical_actions", "get_signals", "get_underwriter_basis_risk", "get_vicious_cycles", "search_aidmi_corpus", "search_finance_sources", "search_indian_haps", "list_city_water_pulse", "search_solutions", "search_system_lens_sources"].sort());
     for (const t of m.result.tools) { expect(t.annotations.readOnlyHint).toBe(true); expect(t.inputSchema.additionalProperties).toBe(false); }
   });
   it("tools/call: every tool answers with _meta and citation URLs", async () => {

@@ -137,6 +137,60 @@ How headlines are found
 
 From Common Shade's heat news feed and the GDELT Project, matched by the city's name, older names and its name in its own script, with headlines framed around politics or conflict left out.
 
+## Compound heat and water stress in Mumbai
+
+Heat and dry spells often arrive together: rain stops, the air draws more water from soil and plants, and rivers run low. These modelled figures show how wet or dry the land around Mumbai has been lately, beside any local report of water supply.
+
+### Modelled figures
+
+- **Rain in the last 30 days:** 0 mm Modelled for one point; showers vary from street to street.
+- **Reference evapotranspiration, last 7 days:** 29 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- **Highest vapour pressure deficit, last 7 days:** 4.06 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
+- **Soil moisture in the top metre:** 0.237 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- **River flow at the nearest model river cell:** 0.87 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
+
+Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
+
+What these figures are not
+
+Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.
+
+### Longer-term water picture
+
+Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river basin), the JRC Global Surface Water Explorer and the WHO/UNICEF Joint Monitoring Programme. Where no city figure exists, the district or province figure will be used and named as such.
+
+### Local reports
+
+No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://beattheheat.asia/join/).
+
+Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://beattheheat.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/).
+
+## What open maps show, and miss, in Mumbai
+
+Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Mumbai. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
+
+- Drinking water points: **11** (amenity=drinking_water or water_point)
+- Public toilets: **56** (amenity=toilets)
+- Shelters: **7** (amenity=shelter)
+- Parks: **201** (leisure=park)
+- Hospitals and clinics: **371** (amenity=hospital or clinic)
+
+Map as of 6 December 2026, within 5 km of the centre.
+
+What it misses
+
+A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
+
+### Add what is missing
+
+Anyone can add a drinking water point, a public toilet, a shelter or a clinic to OpenStreetMap with a free account. Mapping the wards that heat reaches first, before the hot season, makes the open map more useful to everyone who plans with it.
+
+- [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/19.08/72.88)
+- [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/)
+- [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
+
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
+
 ## Vicious cycles the evidence ties to Mumbai
 
 ### [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep)

@@ -1,0 +1,43 @@
+# The water pulse (tools/water-pulse/run.js): modelled rain, drying power, soil moisture and river flow for every covered city,
+# read daily from Open-Meteo (no account or key) into /v1/water/pulse.json at the site root. A failed request keeps the last
+# good figures, marked stale; the file is written only when its content changed and never over 100 KB. City pages pick the
+# figures up at the next build; the partner API reads the same file.
+name: Water pulse
+on:
+  schedule:
+    - cron: "15 0 * * *"
+  workflow_dispatch:
+  # also when the collector or its inputs change, so a change is read at once
+  push:
+    paths:
+      - "tools/water-pulse/**"
+      - "tools/water-pulse-text.js"
+      - "data/local_ground_truth.json"
+      - "data/structural_water_baseline.json"
+permissions:
+  contents: write
+concurrency:
+  group: open-data
+  cancel-in-progress: false
+jobs:
+  pulse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+      - name: Read the water pulse
+        run: node tools/water-pulse/run.js
+      - name: Check the size and shape
+        run: |
+          node -e 'const f="v1/water/pulse.json",s=require("fs").statSync(f).size,j=JSON.parse(require("fs").readFileSync(f,"utf8"));if(s>=102400)throw new Error(f+" is "+s+" bytes, over 100 KB");if(!j.cities.length||!j.attribution.length)throw new Error("empty pulse");console.log(f,s,"bytes,",j.cities.length,"cities")'
+      - name: Commit the pulse if it changed
+        run: |
+          if git diff --quiet -- v1/water && [ -z "$(git ls-files --others --exclude-standard v1/water)" ]; then echo "No change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add v1/water/
+          git commit -m "Refresh the water pulse"
+          git push

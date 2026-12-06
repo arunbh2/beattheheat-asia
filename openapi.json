@@ -619,6 +619,32 @@
         }
       }
     },
+    "/v1/water/pulse.json": {
+      "get": {
+        "operationId": "getV1WaterPulseJson",
+        "summary": "the water pulse: modelled rain, drying power, soil moisture and river flow for every covered city, read daily, with local reports and data credits; figures only, never ranked",
+        "description": "the water pulse: modelled rain, drying power, soil moisture and river flow for every covered city, read daily, with local reports and data credits; figures only, never ranked. A plain static file: no key, no login.",
+        "tags": [
+          "data"
+        ],
+        "responses": {
+          "200": {
+            "description": "The file.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": [
+                    "object",
+                    "array"
+                  ]
+                },
+                "example": {}
+              }
+            }
+          }
+        }
+      }
+    },
     "/data/core/LOOPS.json": {
       "get": {
         "operationId": "getDataCoreLOOPSJson",

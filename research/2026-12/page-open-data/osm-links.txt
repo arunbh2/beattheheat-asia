@@ -1,0 +1,4 @@
+https://www.openstreetmap.org/copyright
+https://learnosm.org/en/beginner/
+https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water
+https://www.openstreetmap.org/edit

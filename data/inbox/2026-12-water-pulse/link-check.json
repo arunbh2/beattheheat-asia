@@ -1,0 +1,23 @@
+{
+ "_terms": {
+  "https://open-meteo.com/en/license": {
+   "CC BY 4.0": false,
+   "Copernicus": false
+  },
+  "https://open-meteo.com/en/docs/flood-api": {
+   "GloFAS": true,
+   "river discharge": true
+  },
+  "https://open-meteo.com/en/docs/historical-weather-api": {
+   "ERA5-Land": true
+  },
+  "https://wrd.maharashtra.gov.in/": {
+   "Katepurna": false,
+   "Hatnur": false
+  }
+ },
+ "https://open-meteo.com/en/license": "OK",
+ "https://open-meteo.com/en/docs/flood-api": "OK",
+ "https://open-meteo.com/en/docs/historical-weather-api": "OK",
+ "https://wrd.maharashtra.gov.in/": "FAIL"
+}

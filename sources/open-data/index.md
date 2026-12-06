@@ -18,7 +18,7 @@ Health, work, electricity and sunshine figures for the countries and cities Comm
 - Countries appear in alphabetical order. The figures are national or modelled context, not a measure of heat risk, and they are never ranked.
 - Each figure keeps its own year; years differ between countries and are never mixed into one total.
 
-[Heat warnings](#wmo-warnings) · [Health](#who-gho) · [Informal work](#ilostat-informal) · [Electricity, older people and cities](#worldbank) · [Sunshine by city](#nasa-power) · [All sources](https://beattheheat.asia/sources/)
+[Heat warnings](#wmo-warnings) · [Health](#who-gho) · [Informal work](#ilostat-informal) · [Electricity, older people and cities](#worldbank) · [Sunshine by city](#nasa-power) · [Open maps by city](#osm-places) · [All sources](https://beattheheat.asia/sources/)
 
 ## Official heat warnings in the WMO register
 
@@ -114,6 +114,42 @@ Hanoi | Vietnam | 3.74 | June (4.95) |
 Ho Chi Minh City | Vietnam | 5.2 | March (6.16) |
 
 Source: [NASA Langley Research Center, POWER Project (climatology, 2001 to 2020)](https://power.larc.nasa.gov/). Licence: Public domain (US Government work); NASA asks to be acknowledged. Read quarterly; content last changed 4 December 2026. [JSON](https://beattheheat.asia/data/live/nasa-power.json)
+
+## Places tagged in OpenStreetMap, by city
+
+What it misses
+
+Counts what volunteers and local mappers have tagged within 5 km of each city's centre, not what exists: tagging depends on who has mapped a place, so a low count describes the map, not the city. There is no agreed tag for cooling centres, so none are counted, and a tag says nothing about whether a place is open, free, working or reachable. Each city appears on its own page only, never side by side.
+
+Each city's counts are shown on its own page, with what they miss and how to add what is missing; they are not set side by side, because tagging differs from place to place.
+
+- [Ahmedabad](https://beattheheat.asia/cities/ahmedabad/#open-map)
+- [Akola](https://beattheheat.asia/cities/akola/#open-map)
+- [Bangkok](https://beattheheat.asia/cities/bangkok/#open-map)
+- [Bengaluru](https://beattheheat.asia/cities/bengaluru/#open-map)
+- [Bhubaneswar](https://beattheheat.asia/cities/bhubaneswar/#open-map)
+- [Chattogram](https://beattheheat.asia/cities/chattogram/#open-map)
+- [Chennai](https://beattheheat.asia/cities/chennai/#open-map)
+- [Chiang Mai](https://beattheheat.asia/cities/chiangmai/#open-map)
+- [Colombo](https://beattheheat.asia/cities/colombo/#open-map)
+- [Delhi](https://beattheheat.asia/cities/delhi/#open-map)
+- [Dhaka](https://beattheheat.asia/cities/dhaka/#open-map)
+- [Hanoi](https://beattheheat.asia/cities/hanoi/#open-map)
+- [Ho Chi Minh City](https://beattheheat.asia/cities/hochiminh/#open-map)
+- [Hyderabad](https://beattheheat.asia/cities/hyderabad/#open-map)
+- [Jakarta](https://beattheheat.asia/cities/jakarta/#open-map)
+- [Jalgaon](https://beattheheat.asia/cities/jalgaon/#open-map)
+- [Kathmandu](https://beattheheat.asia/cities/kathmandu/#open-map)
+- [Kolkata](https://beattheheat.asia/cities/kolkata/#open-map)
+- [Manila](https://beattheheat.asia/cities/manila/#open-map)
+- [Mumbai](https://beattheheat.asia/cities/mumbai/#open-map)
+- [Nanded](https://beattheheat.asia/cities/nanded/#open-map)
+- [Phnom Penh](https://beattheheat.asia/cities/phnompenh/#open-map)
+- [Quezon City](https://beattheheat.asia/cities/quezoncity/#open-map)
+- [Singapore](https://beattheheat.asia/cities/singapore/#open-map)
+- [Surabaya](https://beattheheat.asia/cities/surabaya/#open-map)
+
+Source: [OpenStreetMap contributors, read through the Overpass API](https://www.openstreetmap.org/copyright). Licence: Open Database Licence (ODbL) 1.0; © OpenStreetMap contributors. Read monthly; content last changed 6 December 2026. [JSON](https://beattheheat.asia/data/live/osm-places.json)
 
 ---
 Human edition: https://beattheheat.asia/sources/open-data/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

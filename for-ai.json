@@ -276,6 +276,12 @@
       "format": "JSON"
     },
     {
+      "url": "https://beattheheat.asia/v1/water/pulse.json",
+      "path": "/v1/water/pulse.json",
+      "what": "the water pulse: modelled rain, drying power, soil moisture and river flow for every covered city, read daily, with local reports and data credits; figures only, never ranked",
+      "format": "JSON"
+    },
+    {
       "url": "https://beattheheat.asia/data/core/LOOPS.json",
       "path": "/data/core/LOOPS.json",
       "what": "the vicious cycles",
@@ -415,6 +421,14 @@
       {
         "name": "search_system_lens_sources",
         "what": "the documents read on the two system lenses (the cooling trap; food, seeds and cold chains), with each document's kind and check"
+      },
+      {
+        "name": "get_city_water_pulse",
+        "what": "modelled water figures for one covered city (rain, drying power, soil moisture, river flow), dated, with any local report; figures only, with citation and canonical_url"
+      },
+      {
+        "name": "list_city_water_pulse",
+        "what": "the water pulse for every covered city, or one country's, alphabetical and never ranked, with citation and canonical_url"
       }
     ],
     "rest_routes": [
@@ -461,6 +475,10 @@
       {
         "route": "/v1/system-lens-sources",
         "what": "documents on cooling markets and the food system under heat, by q, page, kind, check and place"
+      },
+      {
+        "route": "/v1/water/pulse.json",
+        "what": "the daily water pulse for every covered city, figures only"
       },
       {
         "route": "/v1/openapi.json",

@@ -12451,36 +12451,36 @@
    "label": "Free Press Journal, 2024: Maharashtra heat wave: Section 144 imposed in Akola district amid heat stroke risk",
    "root": "experience",
    "org": false,
-   "date": "2024",
-   "precision": "year",
-   "how": "label"
+   "date": "2024-05-26",
+   "precision": "day",
+   "how": "meta"
   },
   {
    "url": "https://www.freepressjournal.in/pune/jalgaon-mercury-touches-46c-as-extreme-heat-empties-streets-across-city",
    "label": "Free Press Journal, 2026: Jalgaon: mercury touches 46°C as extreme heat empties streets across city",
    "root": "experience",
    "org": false,
-   "date": "2026",
-   "precision": "year",
-   "how": "label"
+   "date": "2026-05-12",
+   "precision": "day",
+   "how": "meta"
   },
   {
    "url": "https://www.freepressjournal.in/pune/jalgaon-rising-temperatures-trigger-increase-in-heatstroke-deaths-city-continues-to-reel-under-46c-heat",
    "label": "Free Press Journal, 2026: Jalgaon: rising temperatures trigger increase in heatstroke deaths",
    "root": "experience",
    "org": false,
-   "date": "2026",
-   "precision": "year",
-   "how": "label"
+   "date": "2026-05-14",
+   "precision": "day",
+   "how": "meta"
   },
   {
    "url": "https://www.freepressjournal.in/pune/water-crisis-deepens-in-nanded-district-as-lakes-dry-up-and-dams-reach-critical-levels",
    "label": "Free Press Journal, 2024: Water crisis deepens in Nanded district as lakes dry up and dams reach critical levels",
    "root": "experience",
    "org": false,
-   "date": "2024",
-   "precision": "year",
-   "how": "label"
+   "date": "2024-05-27",
+   "precision": "day",
+   "how": "meta"
   },
   {
    "url": "https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2022.874751/full",
@@ -14338,9 +14338,9 @@
    "label": "Lokmat Times, 2026: Maharashtra heatwave alert: government issues advisory as Akola hits 44°C",
    "root": "experience",
    "org": false,
-   "date": "2026",
-   "precision": "year",
-   "how": "label"
+   "date": "2026-04-15",
+   "precision": "day",
+   "how": "meta"
   },
   {
    "url": "https://www.lse.ac.uk/granthaminstitute/climate-change-laws-of-the-world-/",
@@ -15202,9 +15202,9 @@
    "label": "NewsX, 2026: Heatwave in Vidarbha: heatstroke cases in Akola and Amravati as temperatures cross 45C",
    "root": "experience",
    "org": false,
-   "date": "2026",
-   "precision": "year",
-   "how": "label"
+   "date": "2026-05-11",
+   "precision": "day",
+   "how": "meta"
   },
   {
    "url": "https://www.nia.gov.np/law/directive",
@@ -15301,9 +15301,9 @@
    "label": "NRDC, 2016: Lessons from the heart of India: protecting local communities from deadly heat waves",
    "root": "experience",
    "org": false,
-   "date": "2016",
-   "precision": "year",
-   "how": "label"
+   "date": "2016-06-14",
+   "precision": "day",
+   "how": "meta"
   },
   {
    "url": "https://www.nrdc.org/press-releases/ahmedabads-pioneering-plan-now-shielding-millions-killer-heat",
