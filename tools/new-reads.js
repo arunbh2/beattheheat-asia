@@ -94,13 +94,14 @@ function leadsByHolder() { const L = leads(); return HOLDERS.map(([id, h]) => ({
 function html(esc) {
   const M = model(), n = M.reduce((a, s) => a + s.items.length, 0);
   const ext = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}<span class="visually-hidden"> (opens in a new tab)</span></a>`;
-  return `<section class="news-reads" id="new-reads" aria-labelledby="new-reads-h">
+  // classes of the dark news page's own feeds (styles.css), so the list keeps AA contrast on var(--ink)
+  return `<section class="feeds news-reads" id="new-reads" aria-labelledby="new-reads-h">
         <h2 class="feed__h" id="new-reads-h">${esc(T.h)}</h2>
         <p class="news-page__kept">${esc(T.lede(recent()))} ${n} documents in all.</p>
-        ${M.map(s => `<details class="news-reads__sec" id="new-reads-${s.id}"><summary><strong>${esc(s.h)}</strong> <span class="sol-note">${s.items.length} documents</span></summary>
-          <p class="sol-note">Read on: ${s.pageTitles.map(([u, t]) => `<a href="${esc(u)}">${esc(t)}</a>`).join(" · ")}</p>
-          <ol class="refs__list">${s.items.map(d => `<li>${ext(d.url, d.title)} <span class="sol-note">${esc(d.kindLabel)} · ${esc(d.publisher)} · ${d.year}${d.signal ? ` · <a href="/signals/#${esc(d.signal.id)}">${esc(T.signals)}</a>` : ""}</span></li>`).join("")}</ol></details>`).join("\n        ")}
-        <p class="sol-note">${esc(T.limit)} <a href="/signals/">Signals</a> · <a href="/sources/">Every source</a></p>
+        ${M.map(s => `<details class="news-reads__sec" id="new-reads-${s.id}"><summary><strong>${esc(s.h)}</strong> <span class="feed__src">${s.items.length} documents</span></summary>
+          <p class="news-page__kept">Read on: ${s.pageTitles.map(([u, t]) => `<a href="${esc(u)}">${esc(t)}</a>`).join(" · ")}</p>
+          <ol class="feed__list">${s.items.map(d => `<li>${ext(d.url, d.title)} <span class="feed__src">${esc(d.kindLabel)} · ${esc(d.publisher)} · ${d.year}${d.signal ? ` · <a href="/signals/#${esc(d.signal.id)}">${esc(T.signals)}</a>` : ""}</span></li>`).join("")}</ol></details>`).join("\n        ")}
+        <p class="news-page__kept">${esc(T.limit)} <a href="/signals/">Signals</a> · <a href="/sources/">Every source</a></p>
       </section>`;
 }
 function fill(esc) {
