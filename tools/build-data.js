@@ -77,7 +77,10 @@ function build() {
   let out = HEADER;
   for (const m of manifest) {
     if (m.browser === false) continue;   // build-only: builders read it from data/core (tools/data-blocks.js); browsers never download it
-    const v = JSON.parse(fs.readFileSync(path.join(CORE, m.file), "utf8"));
+    let v = JSON.parse(fs.readFileSync(path.join(CORE, m.file), "utf8"));
+    // "When heat reaches lenders": each figure shows only once the source check found its terms (tools/finance-lenders.js)
+    if (m.name === "FINANCE") { const g = require("./finance-lenders.js").apply(v); v = g.F;
+      if (g.held.length && !process.env.QUIET_GATE) console.log(`FINANCE.lenders: held back until their terms are found: ${g.held.join(" | ")}`); }
     out += `const ${m.name} = ${JSON.stringify(v)};\n`;
   }
   return out;

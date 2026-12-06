@@ -250,7 +250,7 @@ A drawn guide walks through the map: extreme heat at the centre, the systems aro
 
 [Watch video](https://beattheheat.asia/media/mapguide/map-guide-16x9.mp4) [Read the related page](https://beattheheat.asia/#explore) [Captions file](https://beattheheat.asia/media/mapguide/map-guide.en.vtt)
 
-- 1:34
+- 1:35
 
 Films about the map
 
@@ -258,7 +258,7 @@ Films about the map
 
 Heat does not stop at the household. When people earn less in a heatwave, loan repayments slow, and the strain travels up to microfinance institutions and banks. A 2026 commentary sets out how, and what could help.
 
-1:34 · English · Captions file (English, WebVTT)
+1:35 · English · Captions file (English, WebVTT)
 
 [Watch video](https://beattheheat.asia/media/films/heat-and-lenders.mp4) [Read the related page](https://beattheheat.asia/paying-for-protection/) [Captions file](https://beattheheat.asia/media/films/heat-and-lenders.en.vtt)
 
@@ -2325,7 +2325,7 @@ All video links (179)
 - [Four heats in a home](https://beattheheat.asia/media/films/four-heats-in-a-home.mp4) · 1:25 · https://beattheheat.asia/media/films/four-heats-in-a-home.mp4
 - [Weather, work and the person](https://beattheheat.asia/media/films/weather-work-and-the-person.mp4) · 1:30 · https://beattheheat.asia/media/films/weather-work-and-the-person.mp4
 - [How to read the heat map](https://beattheheat.asia/media/mapguide/map-guide-16x9.mp4) · 1:19 · https://beattheheat.asia/media/mapguide/map-guide-16x9.mp4
-- [When heat reaches lenders](https://beattheheat.asia/media/films/heat-and-lenders.mp4) · 1:34 · https://beattheheat.asia/media/films/heat-and-lenders.mp4
+- [When heat reaches lenders](https://beattheheat.asia/media/films/heat-and-lenders.mp4) · 1:35 · https://beattheheat.asia/media/films/heat-and-lenders.mp4
 
 ### Page explainers
 

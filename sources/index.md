@@ -3694,6 +3694,8 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Mongabay India, 2023: Assam farmers grow paddy for wild elephants](https://india.mongabay.com/2023/09/video-farmers-grow-paddy-for-wild-elephants-in-assam-to-reduce-conflicts/)india.mongabay.comUsed on: The web
 
+- [Mongabay India, commentary, 29 June 2026](https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/)india.mongabay.comUsed on: Glossary · Paying for protection
+
 - [Mongabay India, July 2025](https://india.mongabay.com/2025/07/how-informal-workers-made-weather-warnings-more-effective-this-summer/)india.mongabay.comUsed on: Find practical actions
 
 - [More workers than ever are losing the fight against heat stress](https://www.ilo.org/resource/news/more-workers-ever-are-losing-fight-against-heat-stress)ilo.orgUsed on: How heat became visible
@@ -3701,8 +3703,6 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 - [Mothership, 2024](https://mothership.sg/2024/04/bangkok-feels-like-52-c/)mothership.sgUsed on: A week in the heat
 
 - [Muna et al., Bangladesh clinic false-ceiling modelling &nbsp;](https://link.springer.com/article/10.1007/s43937-026-00196-7)link.springer.comUsed on: Solutions library
-
-- [Namita Vikas, commentary, Mongabay India, 29 June 2026](https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/)india.mongabay.comUsed on: Glossary · Paying for protection
 
 - [Narayanganj City Corporation: Heat Action Plan, 2025](https://southasia.iclei.org/wp-content/uploads/2026/02/Heat-Action-Plan_Narayanganj_Final_9th-Sept_2025_compressed.pdf)southasia.iclei.orgUsed on: Actions · Bangladesh snapshot
 

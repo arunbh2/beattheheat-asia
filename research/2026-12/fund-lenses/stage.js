@@ -22,6 +22,8 @@ const titleRun = t => t.replace(/[“”"]/g, "").split(/[:(]/)[0].trim().split(
 // where the shared title differs from the document's own, a run the document is known to carry
 const TITLE = { "pub-2026-in-budget-common-cooling": "Chemical Parks", "fin-2020-mckinsey-india-heat": "Will India get too hot to work" };
 const need = T.termsBySource();
+// the lenders section on /paying-for-protection/ rests on the same commentary (tools/finance-lenders.js)
+{ const FL = require("../../../tools/finance-lenders.js"); need[FL.SRC] = [...new Set([...(need[FL.SRC] || []), ...FL.terms()])]; }
 const out = SHARED.filter(s => !T.ALIAS[s.id]).map(s => {
   const own = need[s.id] || [];
   const expect = [...new Set(own.length ? own : [TITLE[s.id] || titleRun(s.title)])];

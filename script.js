@@ -2775,11 +2775,10 @@
           <figure class="fin-lend__film"><video controls playsinline preload="none" poster="/${esc(F.lenders.video.poster)}" aria-label="${esc(F.lenders.title)}: a ${esc(F.lenders.video.length)} drawn film">
             <source src="/${esc(F.lenders.video.src)}" type="video/mp4"><track kind="captions" srclang="en" label="English" src="/${esc(F.lenders.video.captions)}" default></video>
             <figcaption>A drawn film, ${esc(F.lenders.video.length)}, narrated by a synthetic voice (Piper, trained on LibriTTS, CC BY 4.0), with captions. Based on ${extLink(F.lenders.source.url, F.lenders.source.label)}</figcaption></figure>
-          <div><p class="fin-lend__k">What the commentary sets out</p><ul class="fin-lend__facts">${F.lenders.facts.map(f => `<li>${esc(f)}</li>`).join("")}</ul></div>
+          ${F.lenders.facts.length ? `<div><p class="fin-lend__k">What the commentary sets out</p><ul class="fin-lend__facts">${F.lenders.facts.map(f => `<li>${esc(f)}</li>`).join("")}</ul></div>` : ""}
         </div>
-        <p class="fin-lend__k">What could help, in combination</p>
-        <ul class="fin-lend__helps">${F.lenders.helps.map(h => `<li><b>${esc(h.name)}</b>${esc(h.text)}</li>`).join("")}</ul>
-        <p class="fin-lend__shift">${esc(F.lenders.shift)}</p>
+        ${F.lenders.helps.length ? `<p class="fin-lend__k">What could help, in combination</p><ul class="fin-lend__helps">${F.lenders.helps.map(h => `<li><b>${esc(h.name)}</b>${esc(h.text)}</li>`).join("")}</ul>` : ""}
+        ${F.lenders.shift ? `<p class="fin-lend__shift">${esc(F.lenders.shift)}</p>` : ""}
         <p class="fin-note">${esc(F.lenders.note)} ${extLink(F.lenders.source.url, F.lenders.source.label)}</p>
       </section>` : ""}
       <h3 class="fin-h">What has been tried</h3>
@@ -3034,7 +3033,7 @@
   // so they add nothing to the first view of the homepage
   let CITIES = [], cityById = {}, profilesPromise = null, cityDrawn = false, cityWanted = null;
   function loadProfiles() {
-    if (!profilesPromise) profilesPromise = fetch("/cities/profiles.json?v=270").then(r => { if (!r.ok) throw new Error("profiles " + r.status); return r.json(); })
+    if (!profilesPromise) profilesPromise = fetch("/cities/profiles.json?v=271").then(r => { if (!r.ok) throw new Error("profiles " + r.status); return r.json(); })
       .then(list => { CITIES = Array.isArray(list) ? list.filter(p => LIVE.some(c => c.id === p.id)) : []; cityById = Object.fromEntries(CITIES.map(p => [p.id, p])); if (!CITIES.length) throw new Error("no profiles"); return CITIES; })
       .catch(e => { profilesPromise = null; throw e; });
     return profilesPromise;
