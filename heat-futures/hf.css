@@ -82,3 +82,10 @@
   .hf-panel { break-inside: avoid; }
   .hf-det { display: none; }
 }
+/* the city picker: every covered city, grouped by country (December 2026) */
+.hf-city { display: grid; gap: var(--sp-2); }
+.hf-city label { font-size: var(--fs-14); }
+.hf-city label small { font-size: var(--fs-12); color: var(--grey-700); font-weight: 400; }
+.hf-city select { min-height: 44px; max-width: 100%; padding: 4px var(--sp-3); border: 1px solid var(--line-strong); border-radius: var(--r-sm); background: var(--white); font: inherit; font-size: var(--fs-16); color: var(--ink); }
+.hf-city select:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+.hf-tablewrap { overflow-x: auto; }

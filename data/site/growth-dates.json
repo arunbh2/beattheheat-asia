@@ -1279,8 +1279,8 @@
   },
   {
    "url": "https://cdnbbsr.s3waas.gov.in/s36143cc48107351648de16d8367dc5db4/uploads/2025/03/20250313742462885.pdf",
-   "label": "Maharashtra State Heat Wave Action Plan",
-   "root": "institutions",
+   "label": "Government of Maharashtra, 2024: Maharashtra State Heat Action Plan 2024 (Marathi)",
+   "root": "experience",
    "org": false,
    "date": "2024",
    "precision": "year",
@@ -8871,6 +8871,15 @@
    "how": "url"
   },
   {
+   "url": "https://sdma.maharashtra.gov.in/en/heat-wave-action-plan/",
+   "label": "Maharashtra State Disaster Management Authority, 2024: Heat wave action plan",
+   "root": "experience",
+   "org": false,
+   "date": "2024",
+   "precision": "year",
+   "how": "label"
+  },
+  {
    "url": "https://seadrif.org",
    "label": "SEADRIF Insurance Company",
    "root": "institutions",
@@ -12438,6 +12447,42 @@
    "org": false
   },
   {
+   "url": "https://www.freepressjournal.in/mumbai/maharashtra-heat-wave-section-144-imposed-in-akola-district-amid-heat-stroke-risk",
+   "label": "Free Press Journal, 2024: Maharashtra heat wave: Section 144 imposed in Akola district amid heat stroke risk",
+   "root": "experience",
+   "org": false,
+   "date": "2024",
+   "precision": "year",
+   "how": "label"
+  },
+  {
+   "url": "https://www.freepressjournal.in/pune/jalgaon-mercury-touches-46c-as-extreme-heat-empties-streets-across-city",
+   "label": "Free Press Journal, 2026: Jalgaon: mercury touches 46°C as extreme heat empties streets across city",
+   "root": "experience",
+   "org": false,
+   "date": "2026",
+   "precision": "year",
+   "how": "label"
+  },
+  {
+   "url": "https://www.freepressjournal.in/pune/jalgaon-rising-temperatures-trigger-increase-in-heatstroke-deaths-city-continues-to-reel-under-46c-heat",
+   "label": "Free Press Journal, 2026: Jalgaon: rising temperatures trigger increase in heatstroke deaths",
+   "root": "experience",
+   "org": false,
+   "date": "2026",
+   "precision": "year",
+   "how": "label"
+  },
+  {
+   "url": "https://www.freepressjournal.in/pune/water-crisis-deepens-in-nanded-district-as-lakes-dry-up-and-dams-reach-critical-levels",
+   "label": "Free Press Journal, 2024: Water crisis deepens in Nanded district as lakes dry up and dams reach critical levels",
+   "root": "experience",
+   "org": false,
+   "date": "2024",
+   "precision": "year",
+   "how": "label"
+  },
+  {
    "url": "https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2022.874751/full",
    "label": "Mahadevia et al., 2020, reported in Frontiers in Built Environment, 2022",
    "root": "evidence",
@@ -13740,6 +13785,15 @@
    "how": "label"
   },
   {
+   "url": "https://www.indiaenvironmentportal.org.in/news-clippings/maharashtra-set-for-action-plan-to-tackle-heat-wave-impact",
+   "label": "India Environment Portal (from The Times of India), 2016: Maharashtra set for action plan to tackle heat wave impact",
+   "root": "experience",
+   "org": false,
+   "date": "2016",
+   "precision": "year",
+   "how": "label"
+  },
+  {
    "url": "https://www.indiaspend.com/h-library/gujarat-state-heatwave-action-plan2020-1.pdf",
    "label": "Gujarat State Action Plan: Prevention and Mitigation of Impacts of Heat Wave",
    "root": "institutions",
@@ -14280,6 +14334,15 @@
    "how": "meta"
   },
   {
+   "url": "https://www.lokmattimes.com/maharashtra/maharashtra-heatwave-alert-government-issues-advisory-as-akola-hits-44degc-amravati-438degc-solapur-432degc-a525/",
+   "label": "Lokmat Times, 2026: Maharashtra heatwave alert: government issues advisory as Akola hits 44°C",
+   "root": "experience",
+   "org": false,
+   "date": "2026",
+   "precision": "year",
+   "how": "label"
+  },
+  {
    "url": "https://www.lse.ac.uk/granthaminstitute/climate-change-laws-of-the-world-/",
    "label": "",
    "root": "evidence",
@@ -14362,8 +14425,8 @@
   },
   {
    "url": "https://www.mahilahousingtrust.org/wp-content/uploads/2026/08/Jalgaon_CAP_14082026pdf.pdf",
-   "label": "Jalgaon Climate Action Plan",
-   "root": "institutions",
+   "label": "Jalgaon City Municipal Corporation and Mahila Housing Trust, 2026: Jalgaon Climate Action Plan",
+   "root": "experience",
    "org": false,
    "date": "2026-08",
    "precision": "month",
@@ -15135,6 +15198,15 @@
    "how": "url"
   },
   {
+   "url": "https://www.newsx.com/regionals/heatwave-horror-in-vidarbha-over-350-heatstroke-cases-in-akola-amravati-labourer-dies-as-temperatures-cross-45c-217292/",
+   "label": "NewsX, 2026: Heatwave in Vidarbha: heatstroke cases in Akola and Amravati as temperatures cross 45C",
+   "root": "experience",
+   "org": false,
+   "date": "2026",
+   "precision": "year",
+   "how": "label"
+  },
+  {
    "url": "https://www.nia.gov.np/law/directive",
    "label": "",
    "root": "financing",
@@ -15223,6 +15295,15 @@
    "label": "NRDC: Telangana announces a groundbreaking cool roof policy",
    "root": "practical",
    "org": false
+  },
+  {
+   "url": "https://www.nrdc.org/experts/anjali-jaiswal/lessons-heart-india-protecting-local-communities-deadly-heat-waves",
+   "label": "NRDC, 2016: Lessons from the heart of India: protecting local communities from deadly heat waves",
+   "root": "experience",
+   "org": false,
+   "date": "2016",
+   "precision": "year",
+   "how": "label"
   },
   {
    "url": "https://www.nrdc.org/press-releases/ahmedabads-pioneering-plan-now-shielding-millions-killer-heat",

@@ -1,15 +1,15 @@
 ---
-title: "Extreme heat in 22 Asian cities | Common Shade"
+title: "Extreme heat in 25 Asian cities | Common Shade"
 url: https://beattheheat.asia/cities/
-updated: 2026-12-05
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
-> What extreme heat is doing in 22 Asian cities: whether each has a heat plan, the vicious cycles the evidence ties to it, who is hit hardest and who is already at work.
+> What extreme heat is doing in 25 Asian cities: whether each has a heat plan, the vicious cycles the evidence ties to it, who is hit hardest and who is already at work.
 
 Where is the need?
 
-22 cities and what heat is doing in each, with the plans already in place.
+25 cities and what heat is doing in each, with the plans already in place.
 
 **Read first:** [Dhaka](#dhaka) · [Delhi](#delhi)
 
@@ -19,17 +19,17 @@ Where is the need?
 
 What is heat doing in our city?
 
-22 city profiles: the kind of heat, the plan in place and the cycles at work.
+25 city profiles: the kind of heat, the plan in place and the cycles at work.
 
 **Then:** [See your country’s snapshot](https://beattheheat.asia/countries/)
 
 [Next stop: What happens to our power, water and clinics?](https://beattheheat.asia/a-city-under-strain/)
 
-# Extreme heat in 22 Asian cities
+# Extreme heat in 25 Asian cities
 
 **Watch: The first twelve cities** · 0:33 · narrated, captions in the picture
 
-What extreme heat is doing in 22 Asian cities: whether each has a heat plan, the vicious cycles the evidence ties to it, who is hit hardest and who is already at work.
+What extreme heat is doing in 25 Asian cities: whether each has a heat plan, the vicious cycles the evidence ties to it, who is hit hardest and who is already at work.
 
 [Open the interactive city view](https://beattheheat.asia/#city)
 City deep dive
@@ -243,6 +243,24 @@ Heat plan: Parts in place, no full plan found. Cycles tied to it: The energy-pov
 A northern Thai city where the hottest weeks of the year arrive with the haze season.
 
 Heat plan: No published city heat plan found. Cycles tied to it: The wildfire loop.
+
+## [Akola, India](https://beattheheat.asia/cities/akola/)
+
+A town in Vidarbha's dry interior, where summer heat above 45 °C brings orange alerts and heat stroke cases.
+
+Heat plan: No published city heat plan found. Cycles tied to it: The overwhelmed-clinic loop.
+
+## [Nanded, India](https://beattheheat.asia/cities/nanded/)
+
+A Marathwada city where summer heat arrives as lakes and dams run low.
+
+Heat plan: No published city heat plan found. Cycles tied to it: The groundwater loop.
+
+## [Jalgaon, India](https://beattheheat.asia/cities/jalgaon/)
+
+A Khandesh city whose new climate action plan proposes passing a heat action plan.
+
+Heat plan: Parts in place, no full plan found. Cycles tied to it: The overwhelmed-clinic loop, The farm-debt loop.
 
 ## Funding and opportunities
 

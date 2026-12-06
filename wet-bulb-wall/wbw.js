@@ -1,5 +1,5 @@
 // Common Shade: /wet-bulb-wall/ page script (tools/build-wet-bulb-wall.js). The hypothetical scenario, its controls and
-// marker, the six city markers and their details, guided explorations, overlays and the shareable link.
+// marker, the city markers and their details, guided explorations, overlays and the shareable link.
 // City records are never edited by the controls: exploring from a city copies its values into the separate scenario.
 (function () {
   "use strict";
@@ -100,7 +100,7 @@
 
   // ---- the cities ----
   var list = $("[data-wbw-cities]"), box = $("[data-wbw-city]"), layer = $(".wbw-cities");
-  var KEY = "cs-wbw-cities-v1", TTL = 15 * 60 * 1000;
+  var KEY = "cs-wbw-cities-v2", TTL = 15 * 60 * 1000;
   var fmt = function (r) {
     if (!r.validAt) return "";
     var o = { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", hour12: false };
@@ -120,7 +120,9 @@
       var t = el("text", { x: lx, y: ly, "text-anchor": anchor }); t.textContent = r.name + (state(r) === "stale" ? " (stale)" : ""); g.appendChild(t);
       layer.appendChild(g);
       var bb = t.getBBox(), hit = function (b2) { return placed.some(function (p2) { return !(b2.x + b2.width < p2.x || p2.x + p2.width < b2.x || b2.y + b2.height < p2.y || p2.y + p2.height < b2.y); }); };
-      for (var n = 0; n < 12 && hit(bb); n++) { ly += bb.height + 1; t.setAttribute("y", ly); bb = t.getBBox(); }
+      for (var n = 0; n < 3 && hit(bb); n++) { ly += bb.height + 1; t.setAttribute("y", ly); bb = t.getBBox(); }
+      // with many cities, a label that still collides is hidden (the picked city's always shows); the list below names every city
+      if (hit(bb) && !(picked && picked.id === r.id)) { g.removeChild(t); g.addEventListener("click", function (e) { e.stopPropagation(); pick(r.id); }); return; }
       placed.push({ x: bb.x - 2, y: bb.y - 1, width: bb.width + 4, height: bb.height + 2 });
       if (Math.abs(ly - (y + 4)) > 2) g.insertBefore(el("path", { class: "wbw-cm__lead", d: "M" + x + " " + y + "L" + (lx + (anchor === "end" ? 2 : -2)) + " " + (bb.y + bb.height / 2) }), t);
       g.addEventListener("click", function (e) { e.stopPropagation(); pick(r.id); });

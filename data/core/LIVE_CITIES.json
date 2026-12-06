@@ -249,5 +249,41 @@
       "label": "Thai Meteorological Department",
       "url": "https://www.tmd.go.th/"
     }
+  },
+  {
+    "id": "akola",
+    "name": "Akola",
+    "country": "India",
+    "state": "Maharashtra",
+    "lat": 20.7,
+    "lon": 77,
+    "warn": {
+      "label": "India Meteorological Department",
+      "url": "https://mausam.imd.gov.in/"
+    }
+  },
+  {
+    "id": "nanded",
+    "name": "Nanded",
+    "country": "India",
+    "state": "Maharashtra",
+    "lat": 19.15,
+    "lon": 77.31,
+    "warn": {
+      "label": "India Meteorological Department",
+      "url": "https://mausam.imd.gov.in/"
+    }
+  },
+  {
+    "id": "jalgaon",
+    "name": "Jalgaon",
+    "country": "India",
+    "state": "Maharashtra",
+    "lat": 21,
+    "lon": 75.56,
+    "warn": {
+      "label": "India Meteorological Department",
+      "url": "https://mausam.imd.gov.in/"
+    }
   }
 ]

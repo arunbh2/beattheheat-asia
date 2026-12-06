@@ -1,0 +1,144 @@
+---
+title: "Extreme heat in Nanded: plans, cycles and who is at work | Common Shade"
+url: https://beattheheat.asia/cities/nanded/
+updated: 2026-10-01
+licence: CC BY 4.0
+---
+
+> A Marathwada city where summer heat arrives as lakes and dams run low. Heat plan: no published city heat plan found.
+
+# Extreme heat in Nanded: plans, cycles and who is at work
+
+A Marathwada city where summer heat arrives as lakes and dams run low. Heat plan: no published city heat plan found.
+
+[Open the interactive map](https://beattheheat.asia/#explore)
+[Where this happens: Nanded on the Atlas](https://beattheheat.asia/atlas/#city-nanded)**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+
+## Heat action plan: No published city heat plan found
+
+No current city heat action plan for Nanded was found in the sources read. In March 2016 a heat action plan was launched for Nagpur and neighbouring cities and districts, Nanded among them; whether it is still in use was not found. Nanded is among the districts named in the Maharashtra State Heat Action Plan 2024.
+
+Sources: [NRDC, 2016: Lessons from the heart of India: protecting local communities from deadly heat waves](https://www.nrdc.org/experts/anjali-jaiswal/lessons-heart-india-protecting-local-communities-deadly-heat-waves) · [India Environment Portal (from The Times of India), 2016: Maharashtra set for action plan to tackle heat wave impact](https://www.indiaenvironmentportal.org.in/news-clippings/maharashtra-set-for-action-plan-to-tackle-heat-wave-impact) · [Maharashtra State Disaster Management Authority, 2024: Heat wave action plan](https://sdma.maharashtra.gov.in/en/heat-wave-action-plan/) · [Government of Maharashtra, 2024: Maharashtra State Heat Action Plan 2024 (Marathi)](https://cdnbbsr.s3waas.gov.in/s36143cc48107351648de16d8367dc5db4/uploads/2025/03/20250313742462885.pdf)
+
+## Heat today and the next three days
+
+Today’s readings and the three-day outlook load here with JavaScript on. Official warnings: [India Meteorological Department](https://mausam.imd.gov.in/).
+
+How the estimate is made
+
+Wet-bulb globe temperature (WBGT) is the heat-stress index used in international and national standards for heat at work.
+
+The figure here is our estimate for the city as a whole, calculated from forecast air temperature and humidity with the Australian Bureau of Meteorology's simplified formula. That formula assumes fairly strong sun and light wind, and leaves out changes in sun and wind. In cloudy or windy weather, and at night or early in the morning, it is likely to read higher than a measured value.
+
+It is not a measurement and not an official warning. No heat-stress level is shown beside the estimate: published WBGT levels are for measured values.
+
+Researchers comparing methods recommend a fuller calculation for outdoor work, which also uses sun and wind; this page does not use it yet.
+
+Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
+
+The week’s forecast is on [the interactive map](https://beattheheat.asia/#city-nanded). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+
+## What heat costs here, and what could be done
+
+### What a checked study says heat costs here
+
+No checked estimate found yet for this city.
+
+### What could be done
+
+Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+
+**Over the next few years:** [Smart irrigation and groundwater rules](https://beattheheat.asia/actions/#irrigate) (watch for side effects)
+
+El Niño, 2026 to 2027
+
+## Preparing for El Niño in Nanded
+
+What the outlook says, what El Niño has meant for heat in India, what the record shows for Nanded in Marathwada, and the questions worth settling before the hot season.
+
+### What the outlook says
+
+- El Niño Advisory: A strong-to-very strong El Niño is likely through January to March 2027 (a greater than 79% chance), before it begins to weaken in early 2027.
+- A Pacific probability is not any town's chance of a heatwave, water shortage or flood.
+- The World Meteorological Organization says the strength of an El Niño does not by itself determine how severe its impacts are in any one country. Source: [World Meteorological Organization: El Niño set to become very strong, raising risks of extreme weather into 2027, 2026](https://wmo.int/news/media-centre/el-nino-set-become-very-strong-raising-risks-of-extreme-weather-2027)
+
+NOAA Climate Prediction Center, ENSO Diagnostic Discussion, issued 12 November 2026; next scheduled 10 December 2026. [El Niño, explained, with the latest outlook](https://beattheheat.asia/el-nino/).
+
+### What El Niño has meant in India
+
+- In India's records for 1961 to 2013, most years with above-normal heatwave activity in April to June followed El Niño events; the same study also links heatwaves to the Indian Ocean and to dry soils. Source: [Rohini, Rajeevan and Srivastava (open access, PMC): On the Variability and Increasing Trends of Heat Waves over India (Scientific Reports, 2016), 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4872222/)
+- India's Ministry of Earth Sciences says El Niño has historically been associated with weaker summer monsoon rainfall over parts of the country, but is not the sole determinant. Source: [Press Information Bureau, Ministry of Earth Sciences, India: Earth Sciences Minister explains El Nino and its Monsoon impact in Lok Sabha reply, 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294888&lang=1&reg=3)
+
+### What the record shows for Nanded
+
+- In May 2024 around 35 lakes in Nanded district had dried up completely and 114 villages faced water scarcity, after low rainfall the year before. Sources: [Free Press Journal, 2024: Water crisis deepens in Nanded district as lakes dry up and dams reach critical levels](https://www.freepressjournal.in/pune/water-crisis-deepens-in-nanded-district-as-lakes-dry-up-and-dams-reach-critical-levels); [Free Press Journal, 2024: Water scarcity grips Nanded district: 114 villages affected](https://www.freepressjournal.in/pune/water-scarcity-grips-nanded-district-114-villages-affected)
+- In March 2016 a heat action plan was launched for Nagpur and neighbouring cities and districts, Nanded among them; whether it is still in use was not found. Source: [NRDC, 2016: Lessons from the heart of India: protecting local communities from deadly heat waves](https://www.nrdc.org/experts/anjali-jaiswal/lessons-heart-india-protecting-local-communities-deadly-heat-waves)
+- Rainfall over India in the 2026 southwest monsoon was 87% of its long period average. Source: [India Meteorological Department: Extended range forecast and observed features, 1 October 2026, 2026](https://mausam.imd.gov.in/Forecast/marquee_data/extended_1790851278.pdf)
+- IMD recorded very heavy rainfall over Marathwada in the 24 hours to the morning of 30 September 2026. Source: [India Meteorological Department: Press release, 30 September 2026, 2026](https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2030-09-2026.pdf)
+- The National Institute of Urban Affairs notes that informal settlements face higher exposure to heat, flooding and water scarcity, and that smaller towns often have limited resources and capacities. Source: [National Institute of Urban Affairs, Climate Centre for Cities: Cities and Climate Fundamentals Primer: Learning Note 1, 2026](https://niua.in/intranet/sites/default/files/publications/Module%201_Cities%20and%20Climate%20Primer_Learning%20Note.pdf.pdf)
+- The National Centre for Disease Control's advisory for summer 2026 asked state health departments to report heatstroke cases and deaths daily from 1 March, to consider public cooling and drinking water, and to use local death records for local warning thresholds. Source: [National Centre for Disease Control, Ministry of Health and Family Welfare: Advisory for State Health Departments for Summer 2026, 2026](https://ncdc.mohfw.gov.in/uploads/pdf/4.%20Heat%20wave%20advisory%20for%20State%20Health%20department_2026.pdf)
+
+Common Shade's reading
+
+### What to check before the hot season
+
+Questions drawn from the lines above, for city and district teams, health workers and the groups they work with.
+
+- How full the reservoirs and lakes that serve the city are at the end of the monsoon, and what the water plan is if the hot season starts with low stocks.
+- Whether drinking water points and tanker routes are mapped to the wards and villages that ran short in earlier hot seasons.
+- Whether the 2016 heat action plan is still in use, and who holds it now.
+
+### Where warnings come from
+
+- The India Meteorological Department publishes district-wise warnings, and its regional centres in Nagpur and Mumbai publish forecasts for Maharashtra. Sources: [India Meteorological Department: District-wise warnings, 2026](https://mausam.imd.gov.in/responsive/districtWiseWarningGIS.php); [India Meteorological Department: Regional Meteorological Centre, Nagpur, 2026](https://mausam.imd.gov.in/nagpur/); [India Meteorological Department: Regional Meteorological Centre, Mumbai, 2026](https://mausam.imd.gov.in/mumbai/)
+- IMD releases its seasonal outlooks for the hot season between March and May. Source: [Natural Resources Defense Council (NRDC): Extreme Heat in India: A Review of the Evolving Policy and Practice Landscape, 2026](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf)
+
+El Niño is context for preparing months ahead, never the trigger for local action: act on IMD's district warnings and the local plan. [The full guide for India's smaller cities](https://beattheheat.asia/el-nino-and-cities/).
+
+## Vicious cycles the evidence ties to Nanded
+
+### [The groundwater loop](https://beattheheat.asia/loops/#pumping)
+
+In May 2024 around 35 lakes in Nanded district had dried up completely and 114 villages faced water scarcity, after low rainfall the year before. Source: [Free Press Journal, 2024: Water crisis deepens in Nanded district as lakes dry up and dams reach critical levels](https://www.freepressjournal.in/pune/water-crisis-deepens-in-nanded-district-as-lakes-dry-up-and-dams-reach-critical-levels)
+
+Dry fields need more water, so farmers pump harder, aquifers fall and the shortage deepens. [Follow it on the map](https://beattheheat.asia/#loop-pumping).
+
+Does this page feel right for Nanded?
+
+If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+
+## Who heat hits hardest here
+
+Not found yet: the sources read for Nanded do not yet say which groups heat reaches first. This describes the record, not the city. [Who is at risk, across the region](https://beattheheat.asia/who-is-at-risk/).
+
+## Heat action plans on file
+
+The [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) has no verified document for Nanded itself yet. It holds 2 state-level plans for Maharashtra, which cover the city: [see the Maharashtra plans](https://beattheheat.asia/resources/heat-action-plans/india/?state=Maharashtra&level=state).
+
+## Already at work here
+
+Not found yet: the heat network lists no organisation whose work is in this city. This describes the list, not the city. [The heat network](https://beattheheat.asia/heat-network/)
+
+Listing does not imply partnership, affiliation or endorsement.
+
+## The national picture
+
+Plans and law, warnings, rules for heat at work, cooling, money and other cities in India: [the India country snapshot](https://beattheheat.asia/countries/india/).
+
+**Find tools for this decision.** Official warnings, heat risk and cooler places in India: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=IN)
+
+**Who is already working here.** Organisations whose listed heat work is in India, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=IN)
+
+## What is moving here
+
+Developments in India tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
+
+- [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
+- [India lists heatwaves among notified disasters](https://beattheheat.asia/signals/#sig-india-heatwave-notified-disaster-2026) Adopted, original checked · latest development 4 August 2026
+- [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) Delivered, original checked · latest development August 2026
+- [India adds heatwaves to its notified natural calamities](https://beattheheat.asia/signals/#sig-india-heatwave-calamity-2026) Adopted, not verified · latest development August 2026
+
+[All 24 for India on Signals](https://beattheheat.asia/signals/?place=india) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+---
+Human edition: https://beattheheat.asia/cities/nanded/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

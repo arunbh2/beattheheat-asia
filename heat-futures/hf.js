@@ -35,7 +35,7 @@
   function printsel() {
     $("[data-hf-printsel]").textContent = C[sel.city].name + " (" + geo(sel.city) + ") · " + F.IND[sel.ind].name + " (" + F.IND[sel.ind].unit + ") · " + F.SCN[sel.sc].name + " " + F.SCN[sel.sc].tech + " · " + F.PER[sel.per] + " · Protection: " + F.PATHWAYS[sel.path].name + ", start " + P.start + ", lead " + P.lead + " years, pace " + P.pace + " points a year, ceiling " + P.ceil + "%, reliability " + P.rel + "%, ability to use " + P.use + "%.";
   }
-  function setRadio(name, v) { var r = $('input[name="' + name + '"][value="' + v + '"]'); if (r) r.checked = true; }
+  function setRadio(name, v) { var sl = $('select[name="' + name + '"]'); if (sl) { sl.value = v; return; } var r = $('input[name="' + name + '"][value="' + v + '"]'); if (r) r.checked = true; }
   ["city", "ind", "sc", "per", "path"].forEach(function (k) { setRadio(k, sel[k]); });
   $("[data-hf-climate]").addEventListener("change", function (e) { if (!e.target.name) return; sel[e.target.name] = e.target.value; climate(); printsel(); });
   $("[data-hf-prot]").addEventListener("change", function (e) {

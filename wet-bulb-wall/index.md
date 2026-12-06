@@ -5,7 +5,7 @@ updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
-> Explore how heat and humidity together limit the body’s ability to cool: drag temperature and humidity across a wet-bulb chart and compare six Asian cities’ latest available weather.
+> Explore how heat and humidity together limit the body’s ability to cool: drag temperature and humidity across a wet-bulb chart and compare 25 Asian cities’ latest available weather.
 
 Heat and the body
 
@@ -34,7 +34,7 @@ Overlays are research references drawn only across the conditions each study tes
 
 You can also drag the “Your scenario” marker, or focus it and use the arrow keys (left and right change temperature by 0.5 °C, up and down change humidity by 1%).
 
-## Six cities: latest available weather
+## 25 cities: latest available weather
 
 Current modelled weather from Open-Meteo for one point in each city, requested when you open this page. Each city keeps its own local time. A model grid point does not describe every neighbourhood, home or workplace, and the weather outside is not the heat inside.
 
@@ -260,7 +260,7 @@ City weather: source, timing and limits
 
 **Source:** Open-Meteo’s forecast API ([Open-Meteo, 2026](https://open-meteo.com/en/docs)), current conditions for the coordinates the site uses for each city: air temperature at 2 m, relative humidity at 2 m and surface pressure, from one response, so temperature and humidity always share a place and a time. Open-Meteo builds these from weather models and updates them every 15 minutes: they are modelled, not a measurement at a station.
 
-**When:** one request for all six cities when you open the page, kept in your browser for 15 minutes; nothing is sent when you move the controls. **Fresh** means the model time is within the last hour. If a request fails, the last good values stay with their original time and a “stale” label; a city with no values stays in the list without a marker. Nothing missing becomes a zero.
+**When:** one request for all the cities when you open the page, kept in your browser for 15 minutes; nothing is sent when you move the controls. **Fresh** means the model time is within the last hour. If a request fails, the last good values stay with their original time and a “stale” label; a city with no values stays in the list without a marker. Nothing missing becomes a zero.
 
 **Privacy:** your browser asks Open-Meteo directly, as the city pages do; see [Privacy and terms](https://beattheheat.asia/privacy/).
 

@@ -1,6 +1,6 @@
 // Common Shade: /wet-bulb-wall/, "The wet-bulb wall". How heat and humidity together limit the body's ability to cool,
 // on a temperature-humidity chart shaded by calculated wet-bulb temperature, with a draggable hypothetical scenario,
-// six cities' latest available (modelled) weather, guided explorations, and what changes exposure and protection.
+// every covered city's latest available (modelled) weather, guided explorations, and what changes exposure and protection.
 // The chart, contours, method and evidence are rendered here, so they read without JavaScript; wet-bulb-wall/wbw.js
 // adds the markers and controls. Calculation: wet-bulb-wall/wetbulb-core.js. Weather: wet-bulb-wall/weather-adapter.js.
 // Evidence: data/inbox/2026-11-heat-interactives (a study reaches the page only when its source check passed);
@@ -50,7 +50,8 @@ module.exports = function wetBulbWall({ page, write, esc, hero, V }) {
   const ext = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${t}<span class="visually-hidden"> (opens in a new tab)</span></a>`;
   const cite = k => { const s = S(k); return s ? ext(s.url, `${esc(s.publisher.split(";")[0])}, ${s.year}`) : ""; };
   const wolfOk = ok("wolf2023"), sherOk = ok("sherwood2010");
-  const cities = ["mumbai", "delhi", "dhaka", "jakarta", "bangkok", "manila"].map(id => HS.data().LIVE_CITIES.find(c => c.id === id)).filter(Boolean).map(c => ({ id: c.id, name: c.name, country: c.country, lat: c.lat, lon: c.lon }));
+  // every covered city (the owner's decision, 6 December 2026), by country then name: alphabetical, never ranked
+  const cities = HS.data().LIVE_CITIES.slice().sort((a, b) => a.country.localeCompare(b.country) || a.name.localeCompare(b.name)).map(c => ({ id: c.id, name: c.name, country: c.country, lat: c.lat, lon: c.lon }));
 
   // the static chart (markers and the scenario are added by wbw.js)
   const bands = LEVELS.map((tw, i) => `<path d="${bandPath(tw)}" fill="${FILL[i + 1]}"/>`).join("");
@@ -135,7 +136,7 @@ module.exports = function wetBulbWall({ page, write, esc, hero, V }) {
     </section>
 
     <section class="wbw-sec" id="cities" aria-labelledby="wbw-cities-h">
-      <h2 class="hub-h" id="wbw-cities-h">Six cities: latest available weather</h2>
+      <h2 class="hub-h" id="wbw-cities-h">${cities.length} cities: latest available weather</h2>
       <p class="hub-p">Current modelled weather from Open-Meteo for one point in each city, requested when you open this page. Each city keeps its own local time. A model grid point does not describe every neighbourhood, home or workplace, and the weather outside is not the heat inside.</p>
       <div class="wbw-citylist" data-wbw-cities><p class="wbw-meta">Loading the latest available weather… (needs JavaScript; the simulator works without it)</p></div>
       <div class="wbw-city" data-wbw-city hidden></div>
@@ -187,7 +188,7 @@ module.exports = function wetBulbWall({ page, write, esc, hero, V }) {
       <details class="wbw-det"><summary>Contours as numbers</summary>${ctable}</details>
       <details class="wbw-det"><summary>City weather: source, timing and limits</summary>
         <p><b>Source:</b> Open-Meteo’s forecast API (${cite("openmeteo")}), current conditions for the coordinates the site uses for each city: air temperature at 2 m, relative humidity at 2 m and surface pressure, from one response, so temperature and humidity always share a place and a time. Open-Meteo builds these from weather models and updates them every 15 minutes: they are modelled, not a measurement at a station.</p>
-        <p><b>When:</b> one request for all six cities when you open the page, kept in your browser for 15 minutes; nothing is sent when you move the controls. <b>Fresh</b> means the model time is within the last hour. If a request fails, the last good values stay with their original time and a “stale” label; a city with no values stays in the list without a marker. Nothing missing becomes a zero.</p>
+        <p><b>When:</b> one request for all the cities when you open the page, kept in your browser for 15 minutes; nothing is sent when you move the controls. <b>Fresh</b> means the model time is within the last hour. If a request fails, the last good values stay with their original time and a “stale” label; a city with no values stays in the list without a marker. Nothing missing becomes a zero.</p>
         <p><b>Privacy:</b> your browser asks Open-Meteo directly, as the city pages do; see <a href="/privacy/">Privacy and terms</a>.</p>
       </details>
       <details class="wbw-det"><summary>Limits of this page</summary><ul>
@@ -201,7 +202,7 @@ module.exports = function wetBulbWall({ page, write, esc, hero, V }) {
     </section>
   </div>
   <script>window.WBW=${JSON.stringify(cfg).replace(/</g, "\\u003c")};</script>`;
-  write(SLUG, page(SLUG, "The wet-bulb wall", "Explore how heat and humidity together limit the body’s ability to cool: drag temperature and humidity across a wet-bulb chart and compare six Asian cities’ latest available weather.", body,
+  write(SLUG, page(SLUG, "The wet-bulb wall", `Explore how heat and humidity together limit the body’s ability to cool: drag temperature and humidity across a wet-bulb chart and compare ${cities.length} Asian cities’ latest available weather.`, body,
     `\n  <link rel="stylesheet" href="/wet-bulb-wall/wbw.css?v=${V}"><script src="/wet-bulb-wall/wetbulb-core.js?v=${V}" defer></script><script src="/wet-bulb-wall/weather-adapter.js?v=${V}" defer></script><script src="/wet-bulb-wall/wbw.js?v=${V}" defer></script>`));
   console.log(`wet-bulb wall: ${cities.length} cities, ${LEVELS.length} contours, overlays: ${wolfOk ? "Wolf 2023" : "Wolf 2023 held (source check)"}${sherOk ? ", Sherwood 2010" : ", Sherwood held"}`);
 };

@@ -2,7 +2,7 @@
 """Common Shade: extracts the climate projections behind /heat-futures/ from the World Bank Climate Change Knowledge
 Portal's CMIP6 0.25-degree collection (cmip6-x0.25), public bulk files on AWS (s3://wbg-cckp).
 
-For each of six cities it reads the ONE grid cell nearest the city centre (the coordinates the site already uses, in
+For each covered city it reads the ONE grid cell nearest the city centre (the coordinates the site already uses, in
 data.js LIVE_CITIES), or the nearest cell with data when that cell is sea, and records:
   indicators   hd35 (days with Tmax > 35 C), tr26 (nights with Tmin > 26 C), txx (hottest day of the year, C)
   periods      1995-2014 (historical model run, the reference), 2020-2039, 2040-2059 (20-year climatologies)
@@ -22,8 +22,9 @@ import netCDF4
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
 CACHE = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "research", "2026-11", "heat-futures", "_cache")
 BASE = "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25"
-CITIES = [("mumbai", "Mumbai", 19.08, 72.88), ("delhi", "Delhi", 28.61, 77.21), ("dhaka", "Dhaka", 23.81, 90.41),
-          ("jakarta", "Jakarta", -6.21, 106.85), ("bangkok", "Bangkok", 13.75, 100.5), ("manila", "Manila", 14.6, 120.98)]
+# every covered city (the owner's decision, 6 December 2026: all cities join Heat futures), at the coordinates the site
+# already uses (data/core/LIVE_CITIES.json), in that file's order
+CITIES = [(c["id"], c["name"], c["lat"], c["lon"]) for c in json.load(open(os.path.join(ROOT, "data", "core", "LIVE_CITIES.json")))]
 INDS = ["hd35", "tr26", "txx"]
 SCEN = ["ssp126", "ssp245", "ssp370"]
 FUT = ["2020-2039", "2040-2059"]

@@ -94,6 +94,8 @@ const W = {
   warnH: "Where warnings come from",
   limit: "El Niño is context for preparing months ahead, never the trigger for local action: act on IMD's district warnings and the local plan.",
   more: "The full guide for India's smaller cities",
+  // on /el-nino-and-cities/ ("Adapt this to your city"): the three city pages that work this guide through
+  worked: "Worked through for three cities in Maharashtra's dry interior, each with what its own record shows and the questions to settle before the hot season:",
 };
 
 const ids = Object.keys(CITY);
@@ -137,4 +139,7 @@ function md(id) {
     ...(m.check.length ? [`${W.checkH} (${W.checkLabel}):`, ...m.check.map(q => `- ${q}`)] : []), ...m.warn.map(s), W.limit];
 }
 
-module.exports = { ids, NAMES, W, SHARED, CITY, claimsUsed, model, html, md };
+const workedHtml = esc => `<p>${esc(W.worked)} ${ids.map(id => `<a href="/cities/${id}/#el-nino">${esc(NAMES[id])}</a>`).join(", ")}.</p>`;
+const workedMd = SITE => `${W.worked} ${ids.map(id => `${NAMES[id]} (${SITE}/cities/${id}/#el-nino)`).join(", ")}.`;
+
+module.exports = { workedHtml, workedMd, ids, NAMES, W, SHARED, CITY, claimsUsed, model, html, md };

@@ -4703,8 +4703,8 @@ a.sg-tag--watch { color: var(--ink); display: inline-flex; align-items: center; 
 .intro__wicked-acts a::after, .act-link::after, .act__quiet::after, .lrow__toggle::after, .foot-close__go::after, .act-exit p a::after { content: ""; position: absolute; inset: -10px -4px; }
 /* Stacked source and jump links: a 4px invisible layer above and below brings each to a 24px tap area without moving
    anything. Every summary is at least 24px tall. */
-.sol-src a, .sol-srcs a, .sol-ul a, .sol-f p a, .sol-jump a, .path-read a, .rf-src a, .evm-q dd a, .evm-studies a, .fl-u-go, .org__name a, .ep-flag a, .hv-t a, .he-breaks a, td > a { position: relative; }
-.sol-src a::after, .sol-srcs a::after, .sol-ul a::after, .sol-f p a::after, .sol-jump a::after, .path-read a::after, .rf-src a::after, .evm-q dd a::after, .evm-studies a::after, .fl-u-go::after, .org__name a::after, .ep-flag a::after, .hv-t a::after, .he-breaks a::after, td > a::after { content: ""; position: absolute; inset: -4px -2px; }
+.sol-src a, .sol-srcs a, .sol-ul a, .sol-f p a, .sol-jump a, .path-read a, .rf-src a, .evm-q dd a, .evm-studies a, .fl-u-go, .org__name a, .ep-flag a, .hv-t a, .he-breaks a, .news-reads .feed__list a, td > a { position: relative; }
+.sol-src a::after, .sol-srcs a::after, .sol-ul a::after, .sol-f p a::after, .sol-jump a::after, .path-read a::after, .rf-src a::after, .evm-q dd a::after, .evm-studies a::after, .fl-u-go::after, .org__name a::after, .ep-flag a::after, .hv-t a::after, .he-breaks a::after, .news-reads .feed__list a::after, td > a::after { content: ""; position: absolute; inset: -4px -2px; }
 summary { min-height: 24px; }
 /* policy briefs: region labels on examples (Asia, Elsewhere, Global), example lists, traps and the options table */
 .br-reg { display: inline-block; margin-right: 4px; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line); background: #fff; font-family: var(--font-body); font-size: var(--fs-12); font-weight: 700; letter-spacing: var(--label-track); text-transform: uppercase; color: var(--grey-700); vertical-align: 1px; }

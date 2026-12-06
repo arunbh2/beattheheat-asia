@@ -10,7 +10,9 @@ let bad = 0; const ok = (c, m) => { console.log(c ? "  ok  " : "  FAIL", m); if 
 const now = new Date(), pad = n => String(n).padStart(2, "0");
 const localIso = off => { const d = new Date(now.getTime() + off * 1000); return `${d.getUTCFullYear()}-${pad(d.getUTCMonth() + 1)}-${pad(d.getUTCDate())}T${pad(d.getUTCHours())}:${pad(Math.floor(d.getUTCMinutes() / 15) * 15)}`; };
 const rec = (t, rh, off, tz) => ({ utc_offset_seconds: off, timezone: tz, timezone_abbreviation: "TEST", current_units: { temperature_2m: "°C", relative_humidity_2m: "%" }, current: { time: localIso(off), temperature_2m: t, relative_humidity_2m: rh, surface_pressure: 1005 } });
-const SYNTH = [rec(31, 70, 19800, "Asia/Kolkata"), rec(22, 40, 19800, "Asia/Kolkata"), rec(30, 80, 21600, "Asia/Dhaka"), { utc_offset_seconds: 25200, current: { time: localIso(25200), temperature_2m: null, relative_humidity_2m: 75 } }, rec(32, 66, 25200, "Asia/Bangkok"), rec(31.5, 68, 28800, "Asia/Manila")];
+// one synthetic record per city, in the page's order (country, then name): Mumbai at 31 °C and 70%, Jakarta missing
+const CITY_ORDER = require("../data/core/LIVE_CITIES.json").slice().sort((a, b) => a.country.localeCompare(b.country) || a.name.localeCompare(b.name)).map(c => c.id);
+const SYNTH = CITY_ORDER.map((id, i) => id === "mumbai" ? rec(31, 70, 19800, "Asia/Kolkata") : id === "jakarta" ? { utc_offset_seconds: 25200, current: { time: localIso(25200), temperature_2m: null, relative_humidity_2m: 75 } } : rec(24 + (i % 8), 40 + (i * 3) % 45, 19800, "Asia/Kolkata"));
 
 (async () => {
   const b = await chromium.launch(), errs = [];
@@ -31,9 +33,9 @@ const SYNTH = [rec(31, 70, 19800, "Asia/Kolkata"), rec(22, 40, 19800, "Asia/Kolk
   await p.mouse.move(box.x + box.width / 2, box.y + box.height / 2); await p.mouse.down(); await p.mouse.move(box.x - 60, box.y + 80, { steps: 5 }); await p.mouse.up();
   ok(!/34\.5 °C/.test(await p.textContent("[data-out=t]")), "dragging the marker changes the scenario");
   await p.waitForSelector(".wbw-cb");
-  ok((await p.$$(".wbw-cb")).length === 6, "all six cities are listed, including one with no data");
-  ok(/Not available/.test(await p.textContent(".wbw-cl li:nth-child(4)")) && (await p.$$(".wbw-cm")).length === 5, "a city with a missing value is listed but not plotted, and its value is not zero");
-  await p.click(".wbw-cl li:nth-child(1) .wbw-cb");
+  ok((await p.$$(".wbw-cb")).length === CITY_ORDER.length, `all ${CITY_ORDER.length} cities are listed, including one with no data`);
+  ok(/Not available/.test(await p.textContent(`.wbw-cl li:nth-child(${CITY_ORDER.indexOf("jakarta") + 1})`)) && (await p.$$(".wbw-cm")).length === CITY_ORDER.length - 1, "a city with a missing value is listed but not plotted, and its value is not zero");
+  await p.click(`.wbw-cl li:nth-child(${CITY_ORDER.indexOf("mumbai") + 1}) .wbw-cb`);
   ok(/Modelled current conditions from Open-Meteo/.test(await p.textContent("[data-wbw-city]")) && /UTC/.test(await p.textContent("[data-wbw-city]")), "choosing a city shows it is modelled, with local and UTC time");
   const before = await p.$eval('.wbw-cm[data-city="mumbai"] path', e => e.getAttribute("d"));
   await p.click("[data-wbw-city] .wbw-btn");

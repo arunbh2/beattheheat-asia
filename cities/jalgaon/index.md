@@ -1,0 +1,152 @@
+---
+title: "Extreme heat in Jalgaon: plans, cycles and who is at work | Common Shade"
+url: https://beattheheat.asia/cities/jalgaon/
+updated: 2026-10-01
+licence: CC BY 4.0
+---
+
+> A Khandesh city whose new climate action plan proposes passing a heat action plan. Heat plan: parts in place, no full plan found.
+
+# Extreme heat in Jalgaon: plans, cycles and who is at work
+
+A Khandesh city whose new climate action plan proposes passing a heat action plan. Heat plan: parts in place, no full plan found.
+
+[Open the interactive map](https://beattheheat.asia/#explore)
+[Where this happens: Jalgaon on the Atlas](https://beattheheat.asia/atlas/#city-jalgaon)**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+
+## Heat action plan: Parts in place, no full plan found
+
+The Jalgaon Climate Action Plan, published in August 2026 by the Jalgaon City Municipal Corporation with Mahila Housing Trust, recommends that the city formulate an urban heat action plan and pass it through the municipal general board. It records a rise in the number of days above 40 °C. In 2016 Jalgaon was among the places named for heat action plans modelled on Nagpur's.
+
+Sources: [Jalgaon City Municipal Corporation and Mahila Housing Trust, 2026: Jalgaon Climate Action Plan](https://www.mahilahousingtrust.org/wp-content/uploads/2026/08/Jalgaon_CAP_14082026pdf.pdf) · [NRDC, 2016: Lessons from the heart of India: protecting local communities from deadly heat waves](https://www.nrdc.org/experts/anjali-jaiswal/lessons-heart-india-protecting-local-communities-deadly-heat-waves)
+
+## Heat today and the next three days
+
+Today’s readings and the three-day outlook load here with JavaScript on. Official warnings: [India Meteorological Department](https://mausam.imd.gov.in/).
+
+How the estimate is made
+
+Wet-bulb globe temperature (WBGT) is the heat-stress index used in international and national standards for heat at work.
+
+The figure here is our estimate for the city as a whole, calculated from forecast air temperature and humidity with the Australian Bureau of Meteorology's simplified formula. That formula assumes fairly strong sun and light wind, and leaves out changes in sun and wind. In cloudy or windy weather, and at night or early in the morning, it is likely to read higher than a measured value.
+
+It is not a measurement and not an official warning. No heat-stress level is shown beside the estimate: published WBGT levels are for measured values.
+
+Researchers comparing methods recommend a fuller calculation for outdoor work, which also uses sun and wind; this page does not use it yet.
+
+Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
+
+The week’s forecast is on [the interactive map](https://beattheheat.asia/#city-jalgaon). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+
+## What heat costs here, and what could be done
+
+### What a checked study says heat costs here
+
+No checked estimate found yet for this city.
+
+### What could be done
+
+Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+
+**This hot season:** [Heat action plans](https://beattheheat.asia/actions/#hap) (watch for side effects) · [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)
+
+**Over the next few years:** [Crop insurance and fair credit](https://beattheheat.asia/actions/#farmcredit) · [Heat-tolerant seed that farmers can get and want](https://beattheheat.asia/actions/#heatseed) (watch for side effects)
+
+El Niño, 2026 to 2027
+
+## Preparing for El Niño in Jalgaon
+
+What the outlook says, what El Niño has meant for heat in India, what the record shows for Jalgaon in Khandesh, and the questions worth settling before the hot season.
+
+### What the outlook says
+
+- El Niño Advisory: A strong-to-very strong El Niño is likely through January to March 2027 (a greater than 79% chance), before it begins to weaken in early 2027.
+- A Pacific probability is not any town's chance of a heatwave, water shortage or flood.
+- The World Meteorological Organization says the strength of an El Niño does not by itself determine how severe its impacts are in any one country. Source: [World Meteorological Organization: El Niño set to become very strong, raising risks of extreme weather into 2027, 2026](https://wmo.int/news/media-centre/el-nino-set-become-very-strong-raising-risks-of-extreme-weather-2027)
+
+NOAA Climate Prediction Center, ENSO Diagnostic Discussion, issued 12 November 2026; next scheduled 10 December 2026. [El Niño, explained, with the latest outlook](https://beattheheat.asia/el-nino/).
+
+### What El Niño has meant in India
+
+- In India's records for 1961 to 2013, most years with above-normal heatwave activity in April to June followed El Niño events; the same study also links heatwaves to the Indian Ocean and to dry soils. Source: [Rohini, Rajeevan and Srivastava (open access, PMC): On the Variability and Increasing Trends of Heat Waves over India (Scientific Reports, 2016), 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4872222/)
+- India's Ministry of Earth Sciences says El Niño has historically been associated with weaker summer monsoon rainfall over parts of the country, but is not the sole determinant. Source: [Press Information Bureau, Ministry of Earth Sciences, India: Earth Sciences Minister explains El Nino and its Monsoon impact in Lok Sabha reply, 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294888&lang=1&reg=3)
+
+### What the record shows for Jalgaon
+
+- The Jalgaon Climate Action Plan (August 2026) recommends that the city formulate an urban heat action plan and pass it through the municipal general board, and records a rise in the number of days above 40 °C. Source: [Jalgaon City Municipal Corporation and Mahila Housing Trust, 2026: Jalgaon Climate Action Plan](https://www.mahilahousingtrust.org/wp-content/uploads/2026/08/Jalgaon_CAP_14082026pdf.pdf)
+- In May 2026, with temperatures at 46 °C, local reports described damage to banana crops and rising heat-related illnesses and deaths in Jalgaon. Sources: [Free Press Journal, 2026: Jalgaon: mercury touches 46°C as extreme heat empties streets across city](https://www.freepressjournal.in/pune/jalgaon-mercury-touches-46c-as-extreme-heat-empties-streets-across-city); [Free Press Journal, 2026: Jalgaon: rising temperatures trigger increase in heatstroke deaths](https://www.freepressjournal.in/pune/jalgaon-rising-temperatures-trigger-increase-in-heatstroke-deaths-city-continues-to-reel-under-46c-heat)
+- The climate action plan names informal settlements among the places heat reaches first. Source: [Jalgaon City Municipal Corporation and Mahila Housing Trust, 2026: Jalgaon Climate Action Plan](https://www.mahilahousingtrust.org/wp-content/uploads/2026/08/Jalgaon_CAP_14082026pdf.pdf)
+- Maharashtra's State Heat Action Plan 2024 names Vidarbha, Marathwada and Khandesh as the most vulnerable regions and 15 districts as high-risk, and includes cooling centres and reserved hospital beds. Source: [Maharashtra State Disaster Management Authority: Heat Wave Action Plan, 2025](https://sdma.maharashtra.gov.in/en/heat-wave-action-plan/)
+- The National Institute of Urban Affairs notes that informal settlements face higher exposure to heat, flooding and water scarcity, and that smaller towns often have limited resources and capacities. Source: [National Institute of Urban Affairs, Climate Centre for Cities: Cities and Climate Fundamentals Primer: Learning Note 1, 2026](https://niua.in/intranet/sites/default/files/publications/Module%201_Cities%20and%20Climate%20Primer_Learning%20Note.pdf.pdf)
+- The National Disaster Management Authority's 2025 guidelines for cooling centres cover site selection in high-risk areas, retrofitting, and operations and maintenance. Sources: [National Disaster Management Authority, India (in the GHHIN library): Guidelines for Cooling Centers, 2025](https://heathealth.info/wp-content/uploads/NDMA-Cooling-centre-guidelines.pdf); [Natural Resources Defense Council (NRDC): Extreme Heat in India: A Review of the Evolving Policy and Practice Landscape, 2026](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf)
+
+Common Shade's reading
+
+### What to check before the hot season
+
+Questions drawn from the lines above, for city and district teams, health workers and the groups they work with.
+
+- Whether the heat action plan the climate action plan recommends can be passed by the general board before the next hot season, and who leads it.
+- Which informal settlements have shade, drinking water and a cooling centre within reach, as the cooling centre guidelines describe.
+- What banana growers and farm workers are told when an alert is issued, and through whom.
+
+### Where warnings come from
+
+- The India Meteorological Department publishes district-wise warnings, and its regional centres in Nagpur and Mumbai publish forecasts for Maharashtra. Sources: [India Meteorological Department: District-wise warnings, 2026](https://mausam.imd.gov.in/responsive/districtWiseWarningGIS.php); [India Meteorological Department: Regional Meteorological Centre, Nagpur, 2026](https://mausam.imd.gov.in/nagpur/); [India Meteorological Department: Regional Meteorological Centre, Mumbai, 2026](https://mausam.imd.gov.in/mumbai/)
+- IMD releases its seasonal outlooks for the hot season between March and May. Source: [Natural Resources Defense Council (NRDC): Extreme Heat in India: A Review of the Evolving Policy and Practice Landscape, 2026](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf)
+
+El Niño is context for preparing months ahead, never the trigger for local action: act on IMD's district warnings and the local plan. [The full guide for India's smaller cities](https://beattheheat.asia/el-nino-and-cities/).
+
+## Vicious cycles the evidence ties to Jalgaon
+
+### [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
+
+In May 2026, with temperatures at 46 °C, local reports described heat-related illnesses and deaths as rising in Jalgaon. Source: [Free Press Journal, 2026: Jalgaon: rising temperatures trigger increase in heatstroke deaths](https://www.freepressjournal.in/pune/jalgaon-rising-temperatures-trigger-increase-in-heatstroke-deaths-city-continues-to-reel-under-46c-heat)
+
+Heat illness floods clinics. Overwhelmed clinics treat people later, and more cases become severe. [Follow it on the map](https://beattheheat.asia/#loop-clinic).
+
+### [The farm-debt loop](https://beattheheat.asia/loops/#farmdebt)
+
+The same heat damaged banana crops around the city, local reports said. Source: [Free Press Journal, 2026: Jalgaon: mercury touches 46°C as extreme heat empties streets across city](https://www.freepressjournal.in/pune/jalgaon-mercury-touches-46c-as-extreme-heat-empties-streets-across-city)
+
+A failed harvest pushes farmers into debt. Debt leaves less for seed, water and fertiliser, so the next harvest fails more easily. [Follow it on the map](https://beattheheat.asia/#loop-farmdebt).
+
+Does this page feel right for Jalgaon?
+
+If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+
+## Who heat hits hardest here
+
+- [People in informal settlements](https://beattheheat.asia/who-is-at-risk/#settlements)
+
+## Heat action plans on file
+
+1 document for Jalgaon in the [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/?q=Jalgaon), with a link to each PDF.
+
+## Already at work here
+
+- [Mahila Housing Trust](https://citizenmatters.in/new-cool-roof-solutions-heat-in-informal-settlements/): Cools homes in informal settlements with reflective and modular roofs, and runs heat income insurance for women workers.
+
+Listing does not imply partnership, affiliation or endorsement.
+
+## The national picture
+
+Plans and law, warnings, rules for heat at work, cooling, money and other cities in India: [the India country snapshot](https://beattheheat.asia/countries/india/).
+
+**Find tools for this decision.** Official warnings, heat risk and cooler places in India: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=IN)
+
+**Who is already working here.** Organisations whose listed heat work is in India, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=IN)
+
+## What is moving here
+
+Developments in India tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
+
+- [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
+- [India lists heatwaves among notified disasters](https://beattheheat.asia/signals/#sig-india-heatwave-notified-disaster-2026) Adopted, original checked · latest development 4 August 2026
+- [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) Delivered, original checked · latest development August 2026
+- [India adds heatwaves to its notified natural calamities](https://beattheheat.asia/signals/#sig-india-heatwave-calamity-2026) Adopted, not verified · latest development August 2026
+
+[All 24 for India on Signals](https://beattheheat.asia/signals/?place=india) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+---
+Human edition: https://beattheheat.asia/cities/jalgaon/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
