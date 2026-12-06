@@ -1,0 +1,33 @@
+# Asks each open data candidate for the newest pages one small question from GitHub's runners
+# (research/2026-12/page-open-data/probe.js) and commits what came back, so a person can decide which to read and check
+# licences for. It publishes nothing and uses no secret. Runs when the candidate list changes on a session branch, or by hand.
+name: Open data probe
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["research/2026-12/page-open-data/candidates.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: open-data
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+      - name: Probe the candidates
+        run: node research/2026-12/page-open-data/probe.js
+      - name: Commit the results
+        run: |
+          if git diff --quiet -- research/2026-12/page-open-data && [ -z "$(git ls-files --others --exclude-standard research/2026-12/page-open-data)" ]; then echo "No change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/2026-12/page-open-data/
+          git commit -m "Open data probe results"
+          git push
