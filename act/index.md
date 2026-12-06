@@ -1,7 +1,7 @@
 ---
 title: "Act"
 url: https://beattheheat.asia/act/
-updated: 2026-12-05
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -18,36 +18,35 @@ What can be done, in which setting, by whom, and what keeps it working.
 ## The core pages
 
 - [Solutions library131 ways to protect people, with evidence, cost and limitsOn the path for: Funders](https://beattheheat.asia/solutions/)
-- [Living KnowledgeLocal and traditional practices for living with heat, with evidence and limits](https://beattheheat.asia/living-knowledge/)
-- [Build protectionAssemble actions for one place, or sketch a portfolioOn the path for: Funders, City teams](https://beattheheat.asia/build/)
 - [Find a heat toolWhich heat tool fits the decision in front of you: compare what each needs, gives and cannot tell you](https://beattheheat.asia/heat-tools/)
 - [Plan a responseA six-step workbook for a team or a workshopOn the path for: City teams, Health](https://beattheheat.asia/plan/)
-- [Worked plansHow places in Asia turned heat risk into a planOn the path for: City teams, National](https://beattheheat.asia/worked-plans/)
 - [India heat action plan archiveVerified plans and guidance from across India, searchable](https://beattheheat.asia/resources/heat-action-plans/india/)
-- [Who holds it upWho could permit, pay for, deliver and check each actionOn the path for: Funders](https://beattheheat.asia/who-holds-it/)
-- [Live through a heatwaveA night at home, a city under strain, a worker’s week](https://beattheheat.asia/live-through-a-heatwave/)
 
 ## Guides by setting
 
 One place each, in depth: a plan of the place, a library of measures with what the evidence shows for each, and what is not known.
 
-- [Heat inside factoriesSources, protection and an intervention library, with garment factories as the worked example](https://beattheheat.asia/factory-heat/)
-- [Heat in markets and street vendingStalls, porters, toilets and shade: a market plan by time of day, an intervention library and a worksheet](https://beattheheat.asia/market-heat/)
-- [Heat from field to factoryCotton from field to gin: who can stop work in the heat, and who pays for protection](https://beattheheat.asia/cotton-and-heat/)
+- [Heat inside factories New since the November 2026 editionSources, protection and an intervention library, with garment factories as the worked example](https://beattheheat.asia/factory-heat/)
+- [Heat in markets and street vending New since the November 2026 editionStalls, porters, toilets and shade: a market plan by time of day, an intervention library and a worksheet](https://beattheheat.asia/market-heat/)
+- [Heat from field to factory New since the November 2026 editionCotton from field to gin: who can stop work in the heat, and who pays for protection](https://beattheheat.asia/cotton-and-heat/)
 
 ## Also in Act
 
+- [Living Knowledge New since the November 2026 editionLocal and traditional practices for living with heat, with evidence and limits](https://beattheheat.asia/living-knowledge/)
+- [Build protectionAssemble actions for one place, or sketch a portfolioOn the path for: Funders, City teams](https://beattheheat.asia/build/)
 - [Cooling optionsWhat to build where people areOn the path for: Employers](https://beattheheat.asia/cooling-options/)
-- [Heat as an economic risk, read for actionInsurance, IMF, development finance and consulting studies on what heat costs to growth, in Asia and India, each figure in its own frame](https://beattheheat.asia/heat-economic-risk/)
-- [Rising heat across Asia and the Pacific, read for actionThe UN regional commission's 2025 disaster report on heat: cities, work, power, warnings, and a framework and financing for heat resilience](https://beattheheat.asia/rising-heat-rising-risk/)
-- [Cooling India, read for actionThe World Bank's 2022 report on India's cooling sector: who has cooling, the national plan and eight investment opportunities](https://beattheheat.asia/cooling-investment-india/)
-- [Assessing a city's heat riskThree levels of assessment, the questions to ask about heat, health, work and infrastructure, and the methods that answer them](https://beattheheat.asia/heat-risk-assessment/)
-- [El Niño and smaller citiesWhat a smaller Indian city can prepare before its hot season, and how to check people got relief](https://beattheheat.asia/el-nino-and-cities/)
+- [Rising heat across Asia and the Pacific, read for action New since the November 2026 editionThe UN regional commission's 2025 disaster report on heat: cities, work, power, warnings, and a framework and financing for heat resilience](https://beattheheat.asia/rising-heat-rising-risk/)
+- [Cooling India, read for action New since the November 2026 editionThe World Bank's 2022 report on India's cooling sector: who has cooling, the national plan and eight investment opportunities](https://beattheheat.asia/cooling-investment-india/)
+- [Assessing a city's heat risk New since the November 2026 editionThree levels of assessment, the questions to ask about heat, health, work and infrastructure, and the methods that answer them](https://beattheheat.asia/heat-risk-assessment/)
+- [Worked plansHow places in Asia turned heat risk into a planOn the path for: City teams, National](https://beattheheat.asia/worked-plans/)
+- [El Niño and smaller cities New since the November 2026 editionWhat a smaller Indian city can prepare before its hot season, and how to check people got relief](https://beattheheat.asia/el-nino-and-cities/)
+- [Who holds it upWho could permit, pay for, deliver and check each actionOn the path for: Funders](https://beattheheat.asia/who-holds-it/)
 - [Make it work togetherAgree who does what in one placeOn the path for: Communities](https://beattheheat.asia/together/)
+- [Live through a heatwaveA night at home, a city under strain, a worker’s week](https://beattheheat.asia/live-through-a-heatwave/)
 - [A night in the heatCare and health through a hot night and a clinic visitOn the path for: Health](https://beattheheat.asia/a-night-in-the-heat/)
 - [A city under strainPower, water, clinics and trees through a heatwaveOn the path for: City teams](https://beattheheat.asia/a-city-under-strain/)
 - [A week in the heatFollow one worker’s money through a heatwaveOn the path for: Employers](https://beattheheat.asia/a-week-in-the-heat/)
-- [The Heat AssemblyA game for one person or a group: who could use heat protection, and why](https://beattheheat.asia/heat-assembly/)
+- [The Heat Assembly New since the November 2026 editionA game for one person or a group: who could use heat protection, and why](https://beattheheat.asia/heat-assembly/)
 - [Who could help a householdPublic schemes that could cushion a hot season, country by country](https://beattheheat.asia/social-protection/)
 - [Heat-ready social securityA policy brief: how social security could cushion lost work in the heat, with examples from Asia](https://beattheheat.asia/briefs/heat-ready-social-security/)
 - [Practical actions, as textEvery action card in plain textOn the path for: Health, Employers](https://beattheheat.asia/practical-actions/)

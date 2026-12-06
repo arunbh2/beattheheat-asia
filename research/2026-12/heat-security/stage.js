@@ -46,7 +46,7 @@ const TITLE = {
 const need = T.termsBySource();
 const out = SHARED.filter(s => !T.ALIAS[s.id]).map(s => {
   const expect = [...new Set([...(TITLE[s.id] || []), ...(need[s.id] || [])])];
-  return { type: "source", id: s.id, title: s.title, publisher: s.agency, year: s.year, kind: { 1: "Government or defence document", 2: "Multilateral assessment", 3: "Independent research" }[s.tier], url: s.url, expect, note: NOTE };
+  return { type: "source", id: s.id, title: s.title, publisher: T.agency(s.agency), year: s.year, kind: { 1: "Government or defence document", 2: "Multilateral assessment", 3: "Independent research" }[s.tier], url: s.url, expect, note: NOTE };
 });
 const missing = Object.keys(need).filter(id => id.startsWith("sec-") && !out.some(s => s.id === id));
 // a document already checked in an earlier batch is not staged again (T.ALIAS)

@@ -18,6 +18,8 @@ const PAGE = { slug: "heat-and-security", title: "Heat and security: what defenc
 // a document on the owner's list already checked in an earlier batch keeps that id
 const ALIAS = { "sec-2025-unescap-apdr": "esc-report" };
 const id = s => ALIAS[s] || s;
+// an agency as the site names it: institutions only, never a person (the list named one author in brackets)
+const agency = a => a.replace(/\s*\(ASPI, [^)]*\)/, " (ASPI)");
 const C = (text, terms, src) => ({ text, terms, src: [].concat(src).map(id) });
 const via = c => c.src.find(s => G.found(s, c.terms)) || "";
 const ok = c => !!(c.terms.length && via(c));
@@ -106,4 +108,4 @@ function md(site = SITE) {
     FRAME, "Limits:", ...LIMITS.map(t => `- ${t}`)].join("\n");
 }
 
-module.exports = { PAGE, ALIAS, id, SECTIONS, BODY, KIT, GRID, WIDER, READING, FRAME, LIMITS, LINKS, ALL, ok, via, gate, heldBack, termsBySource, md, SITE };
+module.exports = { PAGE, ALIAS, id, agency, SECTIONS, BODY, KIT, GRID, WIDER, READING, FRAME, LIMITS, LINKS, ALL, ok, via, gate, heldBack, termsBySource, md, SITE };

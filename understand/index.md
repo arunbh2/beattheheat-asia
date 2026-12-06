@@ -1,7 +1,7 @@
 ---
 title: "Understand heat"
 url: https://beattheheat.asia/understand/
-updated: 2026-11-30
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -21,25 +21,26 @@ What extreme heat does, where, to whom, and how one harm leads to the next.
 - [Who heat hits hardestSame heatwave, different barriersOn the path for: Health, Communities](https://beattheheat.asia/who-is-at-risk/)
 - [CitiesHeat, plans and cycles in 22 citiesOn the path for: Funders, City teams](https://beattheheat.asia/cities/)
 - [Countries7 national snapshots: plans, rules and moneyOn the path for: National](https://beattheheat.asia/countries/)
-- [Atlas of Asia’s heatHeatwaves since 1998 and the plans that followed, on a map](https://beattheheat.asia/atlas/)
-- [IntersectionsSame heat, different lives: a note and a game](https://beattheheat.asia/intersections/)
 
 ## Also in Understand heat
 
-- [Heat, health and the ability to actWho can use protection, what makes it possible, and who is left out](https://beattheheat.asia/heat-health-and-equity/)
-- [When home is also the workplaceHeat where people earn, cook, care and sleep](https://beattheheat.asia/home-is-also-the-workplace/)
-- [Care that continues through heatWho takes on care when services close in a heat wave](https://beattheheat.asia/care-through-heat/)
-- [Disability and extreme heatEight pathways where heat meets barriers, and who can change each](https://beattheheat.asia/heat-and-disability/)
-- [Rest without losing incomeWhat makes advice to stop working possible to follow](https://beattheheat.asia/rest-without-losing-income/)
-- [The wet-bulb wallHow heat and humidity together limit the body’s ability to cool, with six cities’ latest weather](https://beattheheat.asia/wet-bulb-wall/)
-- [Heat futures: 2035–2050Projected hot days and nights near six cities, beside who could be protected](https://beattheheat.asia/heat-futures/)
+- [Heat, health and the ability to act New since the November 2026 editionWho can use protection, what makes it possible, and who is left out](https://beattheheat.asia/heat-health-and-equity/)
+- [When home is also the workplace New since the November 2026 editionHeat where people earn, cook, care and sleep](https://beattheheat.asia/home-is-also-the-workplace/)
+- [Care that continues through heat New since the November 2026 editionWho takes on care when services close in a heat wave](https://beattheheat.asia/care-through-heat/)
+- [Disability and extreme heat New since the November 2026 editionEight pathways where heat meets barriers, and who can change each](https://beattheheat.asia/heat-and-disability/)
+- [Rest without losing income New since the November 2026 editionWhat makes advice to stop working possible to follow](https://beattheheat.asia/rest-without-losing-income/)
+- [The wet-bulb wall New since the November 2026 editionHow heat and humidity together limit the body’s ability to cool, with six cities’ latest weather](https://beattheheat.asia/wet-bulb-wall/)
+- [Heat futures: 2035–2050 New since the November 2026 editionProjected hot days and nights near six cities, beside who could be protected](https://beattheheat.asia/heat-futures/)
+- [Atlas of Asia’s heatHeatwaves since 1998 and the plans that followed, on a map](https://beattheheat.asia/atlas/)
 - [Heatwaves that shaped Asia10 heatwaves, 1998 to 2026, and what changed after](https://beattheheat.asia/heatwaves/)
-- [El Niño and heat in AsiaHow a Pacific pattern can shift heat and rain across Asia, and how to read the outlook](https://beattheheat.asia/el-nino/)
+- [El Niño and heat in Asia New since the November 2026 editionHow a Pacific pattern can shift heat and rain across Asia, and how to read the outlook](https://beattheheat.asia/el-nino/)
 - [How heat became visibleWhen science, health, labour and the UN began to notice heat](https://beattheheat.asia/how-heat-became-visible/)
-- [Who shares the heatHow a hot day ties lives together, and what makes protection last: one market through a season](https://beattheheat.asia/shared-heat/)
+- [IntersectionsSame heat, different lives: a note and a game](https://beattheheat.asia/intersections/)
+- [Who shares the heat New since the November 2026 editionHow a hot day ties lives together, and what makes protection last: one market through a season](https://beattheheat.asia/shared-heat/)
 - [A day in a heatwaveEight hours, seven places across Asia](https://beattheheat.asia/#day)
 - [The web of heatEvery consequence, system by system, as textOn the path for: Research](https://beattheheat.asia/the-web/)
 - [Vicious cyclesEach cycle, its evidence and what breaks it, as text](https://beattheheat.asia/loops/)
+- [Heat and security New since the November 2026 editionWhat defence and intelligence documents see in heat, and what they miss](https://beattheheat.asia/heat-and-security/)
 - [Heat right nowLive readings for 22 cities](https://beattheheat.asia/#heat-now)
 
 ## Paths through this group
