@@ -13,7 +13,8 @@ const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(
 const FIRSTS = require("./page-firsts.js");   // pages new since the latest State of the field edition are marked "New"
 const items = g => g.items.map(([u, t, d, tier]) => ({ u, t, d: fill(d), tier, n: FIRSTS.isNew(u) }));
 const NEWTAG = `<span class="csn__new">New<span class="csn-vh"> since ${FIRSTS.editionName}</span></span>`;
-const fresh = g => items(g).filter(i => i.n).length;
+const fresh = g => items(g).filter(i => i.n && i.tier === 1).length;   // the section's dot counts new pages in its five menu links
+const freshRest = g => items(g).filter(i => i.n && i.tier !== 1).length;   // new pages listed on the hub page
 const GDOT = g => fresh(g) ? `<span class="csn__gdot" aria-hidden="true"></span><span class="csn-vh">, ${fresh(g)} new</span>` : "";
 const li = (i, cur) => `<li><a href="${i.u}"${i.u === cur ? ' aria-current="page"' : ""}><b>${esc(i.t)}${i.n ? " " + NEWTAG : ""}</b><small>${esc(i.d)}</small></a></li>`;
 const NAMES = { ...NAV.names };
@@ -60,21 +61,17 @@ const MAPI = `<svg class="csn__ico" viewBox="0 0 20 20" aria-hidden="true"><path
 const SIGI = `<svg class="csn__ico" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="2.2" fill="currentColor"/><path d="M6.2 13.8a5.4 5.4 0 0 1 0-7.6M13.8 6.2a5.4 5.4 0 0 1 0 7.6M3.6 16.4a9 9 0 0 1 0-12.8M16.4 3.6a9 9 0 0 1 0 12.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>`;
 const LENS = `<svg class="csn__ico" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 13 L18 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>`;
 
-// the rest of a section, closed until asked for: every page the section holds is one tap from the menu
-function more(g, cur, cls) {
-  const rest = items(g).filter(i => i.tier === 2); if (!rest.length) return "";
-  const here = rest.some(i => i.u === cur);
-  return `<details class="csn__more ${cls}"${here ? " open" : ""}><summary><span>More in ${esc(g.h)}</span> <span class="csn__more-n">${rest.length}</span>${rest.some(i => i.n) ? ` <span class="csn__more-new">${rest.filter(i => i.n).length} new</span>` : ""}${CHEV}</summary><ul>${rest.map(i => li(i, cur)).join("")}</ul></details>`;
-}
+// the menu holds five links per section: the lead and four core pages (the owner's decision, 6 December 2026).
+// Every other page is on the section's hub page, linked as "Everything in ..." with the number of pages there.
+const allN = g => items(g).length + 1;
 
 function panel(g, cur) {
   const ac = u => (u === cur ? ' aria-current="page"' : "");
   return `<div class="csn__panel" id="csn-p-${g.id}" role="region" aria-label="${esc(g.h)}" hidden><div class="csn__pin">
       <a class="csn__lead" href="${g.lead[0]}"${ac(g.lead[0])}><span class="csn__k">Start with</span><b>${esc(g.lead[1])}</b><span>${esc(fill(g.lead[2]))}</span><span class="csn__go">Open <span aria-hidden="true">→</span></span></a>
       <ul class="csn__links">${items(g).filter(i => i.tier === 1).map(i => li(i, cur)).join("")}</ul>
-      ${more(g, cur, "csn__more--panel")}
       <div class="csn__side"><p class="csn__k">For you</p><div class="csn__foryou" data-csn-foryou="${g.id}"><p>Choose a path by role, and your next stops appear here.</p><button type="button" class="csn__btn" data-csn-paths>Choose a path</button></div>
-        <a class="csn__hub" href="${g.hub}">Everything in ${esc(g.h)} <span aria-hidden="true">→</span></a></div>
+        <a class="csn__hub" href="${g.hub}">Everything in ${esc(g.h)} <span class="csn__more-n">${allN(g)}<span class="csn-vh"> pages</span></span>${freshRest(g) ? ` <span class="csn__more-new">${freshRest(g)} new</span>` : ""} <span aria-hidden="true">→</span></a></div>
     </div></div>`;
 }
 
@@ -102,8 +99,7 @@ function header(pathname, title) {
     ${GROUPS.map(g => `<details class="csn__acc"${g === g0 ? " open" : ""}><summary>${esc(g.h)}${GDOT(g)}${CHEV}</summary><ul>
       <li><a class="csn__acc-lead" href="${g.lead[0]}"><b>${esc(g.lead[1])}</b><small>${esc(fill(g.lead[2]))}</small></a></li>
       ${items(g).filter(i => i.tier === 1).map(i => li(i, cur)).join("")}
-      <li>${more(g, cur, "csn__more--sheet")}</li>
-      <li><a class="csn__hub" href="${g.hub}">Everything in ${esc(g.h)} <span aria-hidden="true">→</span></a></li></ul></details>`).join("\n    ")}
+      <li><a class="csn__hub" href="${g.hub}">Everything in ${esc(g.h)} <span class="csn__more-n">${allN(g)}<span class="csn-vh"> pages</span></span>${freshRest(g) ? ` <span class="csn__more-new">${freshRest(g)} new</span>` : ""} <span aria-hidden="true">→</span></a></li></ul></details>`).join("\n    ")}
   </div>
   <dialog class="csn-d" id="csn-search-d" aria-label="Search the site"><form method="dialog" class="csn-d__bar"><label class="csn-vh" for="csn-q">Search the site</label>${LENS}<input id="csn-q" type="search" role="combobox" aria-controls="csn-res" aria-expanded="false" aria-autocomplete="list" placeholder="Search: a city, a term, a solution, a funder…" autocomplete="off"><button class="csn-d__x" aria-label="Close search">Esc</button></form><p class="csn-d__hint" id="csn-hint">Guides, places, cycles, the glossary, tools, local practices and businesses. Use ↑ ↓ and Enter.</p><div class="csn-d__chips" id="csn-chips"><span>Try</span><button type="button">Ahmedabad</button><button type="button">Insurance</button><button type="button">Cool roofs</button><button type="button">Disability</button><button type="button">Signals</button></div><ul class="csn-d__res" id="csn-res" role="listbox" aria-label="Results"></ul></dialog>
   <dialog class="csn-d csn-d--paths" id="csn-paths-d" aria-labelledby="csn-paths-h" aria-label="Start here: choose a path"><form method="dialog"><button class="csn-d__x csn-d__x--top" aria-label="Close">Close</button></form><div id="csn-paths-body"></div></dialog>

@@ -1,0 +1,134 @@
+{
+ "_terms": {
+  "https://www.eeas.europa.eu/eeas/towards-climate-proof-security-and-defence-policy-roadmap-eu-action_und_en": {
+   "climate-proof security and defence policy": true
+  },
+  "https://www.dni.gov/files/ODNI/documents/assessments/GlobalTrends_2040.pdf": {
+   "A More Contested World": true
+  },
+  "https://assets.publishing.service.gov.uk/media/60644e4bd3bf7f0c91eababd/Global_Britain_in_a_Competitive_Age-_the_Integrated_Review_of_Security__Defence__Development_and_Foreign_Policy.pdf": {
+   "Global Britain in a Competitive Age": true,
+   "more frequent and intense events such as extreme heat, storms and rain": true,
+   "amplify displacement and migration": true
+  },
+  "https://archive.dni.gov/files/ODNI/documents/assessments/NIE_Climate_Change_and_National_Security.pdf": {
+   "Climate Change and International Responses": true,
+   "growing risk of conflict over water and migration": true
+  },
+  "https://media.defense.gov/2021/Oct/21/2002877353/-1/-1/0/DOD-CLIMATE-RISK-ANALYSIS-FINAL.PDF": {
+   "Climate Risk Analysis": true
+  },
+  "https://press.un.org/en/2021/sc14732.doc.htm": {
+   "Security Council": false
+  },
+  "https://www.defense.gouv.fr/ministere/politique-defense/strategie-climat-defense": {
+   "Climat": true
+  },
+  "https://www.mod.go.jp/j/policy/agenda/meeting/kikouhendou/pdf/taishosenryaku_202208_e.pdf": {
+   "Climate Change": true
+  },
+  "https://www.uscc.gov/sites/default/files/2022-11/Chapter_2_Section_3--Chinas_Energy_Plans_and_Practices.pdf": {
+   "China's Energy Plans and Practices": true,
+   "over 80 percent of Sichuan": true,
+   "lowest level on record": true,
+   "nearly 14 percent year-on-year drop": true,
+   "113 degrees in neighboring Chongqing during August 2022": true,
+   "Residential demand for air conditioning": true
+  },
+  "https://www.mindef.gov.sg/news-and-events/latest-releases/11jan23_fs/": {
+   "Heat Resilience and Performance Centre": true,
+   "address the long-term challenges that rising ambient temperature pose to training and operational readiness": true,
+   "exertional heat injury": true
+  },
+  "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52023JC0019": {
+   "climate and security nexus": true,
+   "an annual average of 21.5 million people have been forcibly displaced by weather-related events, such as floods and heatwaves": true
+  },
+  "https://www.canada.ca/en/department-national-defence/corporate/reports-publications/defence-climate-and-sustainability-strategy-2023-2027.html": {
+   "Defence Climate and Sustainability Strategy": true
+  },
+  "https://www.state.gov/wp-content/uploads/2024/03/ISAB-Report-on-New-Security-Challenges_Final.pdf": {
+   "New Security Challenges": true
+  },
+  "https://www.nato.int/content/dam/nato/webready/documents/publications-and-reports/2024-Climate-Security-Impact-en.pdf": {
+   "Climate Change and Security Impact Assessment": true,
+   "outdoor temperatures reaching 50°C and indoor temperatures exceeding 60°C": true,
+   "pushing equipment and personnel beyond their limits": true,
+   "days when temperatures exceed 35°C and operations are restricted or ceased altogether": true,
+   "compromises training and readiness": true,
+   "at air temperatures of 40°C, maximum take-off weight at sea level is severely affected": true,
+   "reducing both engine power and rotor efficiency": true
+  },
+  "https://www.gov.uk/government/publications/global-strategic-trends-out-to-2055": {
+   "Global Strategic Trends": true
+  },
+  "https://www.sustainability.gov/pdfs/dod-2024-cap.pdf": {
+   "Climate Adaptation Plan": true,
+   "increased heat reduce training": true
+  },
+  "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2086250&lang=2&reg=48": {
+   "Extreme Heat Protective Clothing": true,
+   "limited series production of Extreme Heat Protective Clothing": true,
+   "19 DEC 2024": true
+  },
+  "https://metis.unibw.de/assets/pdf/National_Interdisciplinary_Climate_Risk_Assessment.pdf": {
+   "National Interdisciplinary Climate Risk Assessment": true,
+   "dangerous wet-bulb temperature zones already occur more frequently at local level than originally expected": true,
+   "tempt states to unilaterally apply geoengineering": true
+  },
+  "https://sansad.in/getFile/annex/268/AU926_ibKvaZ.pdf?source=pqars": {
+   "mission planning": true,
+   "form an essential part of every mission planning": true,
+   "hostile weather conditions at sea": true
+  },
+  "https://unfccc.int/sites/default/files/resource/Australia_National_Climate_Risk_Assessment_Report_2025.pdf": {
+   "National Climate Risk Assessment": true
+  },
+  "https://english.nctv.nl/site/binaries/site-content/collections/documents/2025/11/14/the-critical-national-infrastructure-threat-landscape/84346-NCTV-Dreigingsbeeld+Vitale+Infrastructuur-ENG_TG-UA+def.pdf": {
+   "Critical National Infrastructure Threat Landscape": true,
+   "extreme heat, drought and precipitation": true,
+   "disruptions or failures of critical processes such as energy supply, water management and transport": true,
+   "chain reactions that impact other critical processes": true,
+   "cascading effects": true
+  },
+  "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/CRA48P/Report": {
+   "Climate Risk Assessment": true
+  },
+  "https://www.gov.uk/government/publications/uk-special-representative-for-climate-security-terms-of-reference/uk-special-representative-for-climate-security-terms-of-reference": {
+   "Special Representative for Climate Security": true,
+   "Five Eyes joint threat assessment and scenario exercise": true,
+   "cascading security consequences across multiple countries and regions": true
+  },
+  "https://www.bundeswehr.de/de/auftrag/uebungen/luekex-laender-ressortuebergreifende-krisenmanagementuebung/gegen-folgen-hitze-duerre-6169838": {
+   "Hitze": true
+  },
+  "https://www.aspi.org.au/report/lethal-humidity-and-the-systemic-risks-of-climate-change/": {
+   "Lethal humidity": false
+  }
+ },
+ "https://www.eeas.europa.eu/eeas/towards-climate-proof-security-and-defence-policy-roadmap-eu-action_und_en": "OK",
+ "https://www.dni.gov/files/ODNI/documents/assessments/GlobalTrends_2040.pdf": "BLOCKED",
+ "https://assets.publishing.service.gov.uk/media/60644e4bd3bf7f0c91eababd/Global_Britain_in_a_Competitive_Age-_the_Integrated_Review_of_Security__Defence__Development_and_Foreign_Policy.pdf": "OK",
+ "https://archive.dni.gov/files/ODNI/documents/assessments/NIE_Climate_Change_and_National_Security.pdf": "BLOCKED",
+ "https://media.defense.gov/2021/Oct/21/2002877353/-1/-1/0/DOD-CLIMATE-RISK-ANALYSIS-FINAL.PDF": "BLOCKED",
+ "https://press.un.org/en/2021/sc14732.doc.htm": "OK",
+ "https://www.defense.gouv.fr/ministere/politique-defense/strategie-climat-defense": "OK",
+ "https://www.mod.go.jp/j/policy/agenda/meeting/kikouhendou/pdf/taishosenryaku_202208_e.pdf": "FAIL",
+ "https://www.uscc.gov/sites/default/files/2022-11/Chapter_2_Section_3--Chinas_Energy_Plans_and_Practices.pdf": "OK",
+ "https://www.mindef.gov.sg/news-and-events/latest-releases/11jan23_fs/": "OK",
+ "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52023JC0019": "OK",
+ "https://www.canada.ca/en/department-national-defence/corporate/reports-publications/defence-climate-and-sustainability-strategy-2023-2027.html": "OK",
+ "https://www.state.gov/wp-content/uploads/2024/03/ISAB-Report-on-New-Security-Challenges_Final.pdf": "OK",
+ "https://www.nato.int/content/dam/nato/webready/documents/publications-and-reports/2024-Climate-Security-Impact-en.pdf": "OK",
+ "https://www.gov.uk/government/publications/global-strategic-trends-out-to-2055": "OK",
+ "https://www.sustainability.gov/pdfs/dod-2024-cap.pdf": "OK",
+ "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2086250&lang=2&reg=48": "OK",
+ "https://metis.unibw.de/assets/pdf/National_Interdisciplinary_Climate_Risk_Assessment.pdf": "OK",
+ "https://sansad.in/getFile/annex/268/AU926_ibKvaZ.pdf?source=pqars": "OK",
+ "https://unfccc.int/sites/default/files/resource/Australia_National_Climate_Risk_Assessment_Report_2025.pdf": "OK",
+ "https://english.nctv.nl/site/binaries/site-content/collections/documents/2025/11/14/the-critical-national-infrastructure-threat-landscape/84346-NCTV-Dreigingsbeeld+Vitale+Infrastructuur-ENG_TG-UA+def.pdf": "OK",
+ "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/CRA48P/Report": "OK",
+ "https://www.gov.uk/government/publications/uk-special-representative-for-climate-security-terms-of-reference/uk-special-representative-for-climate-security-terms-of-reference": "OK",
+ "https://www.bundeswehr.de/de/auftrag/uebungen/luekex-laender-ressortuebergreifende-krisenmanagementuebung/gegen-folgen-hitze-duerre-6169838": "OK",
+ "https://www.aspi.org.au/report/lethal-humidity-and-the-systemic-risks-of-climate-change/": "BLOCKED"
+}

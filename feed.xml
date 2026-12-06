@@ -5,8 +5,15 @@
   <link href="https://beattheheat.asia/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://beattheheat.asia/growing/" rel="alternate" type="text/html"/>
   <id>https://beattheheat.asia/</id>
-  <updated>2026-12-05T00:00:00Z</updated>
+  <updated>2026-12-06T00:00:00Z</updated>
   <rights>CC BY 4.0</rights>
+  <entry>
+    <title>How defence and intelligence documents read extreme heat, and what they do not yet see</title>
+    <link href="https://beattheheat.asia/growing/#g-heat-security-1" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-heat-security-1</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>City officials, funders and researchers can see how security institutions describe heat in their own checked words, from troops and aircraft to power grids and cascading failure, beside a labelled reading of what those documents leave out about the people who live with heat every day.</summary>
+  </entry>
   <entry>
     <title>The heat network: research bodies added, and places corrected</title>
     <link href="https://beattheheat.asia/growing/#g-research-ecosystem-1" rel="alternate" type="text/html"/>
@@ -209,12 +216,5 @@
     <id>https://beattheheat.asia/growing/#g-living-knowledge-south-asia</id>
     <updated>2026-11-29T00:00:00Z</updated>
     <summary>Homes in Karachi built to face the sea breeze, rooftop nights in Faisalabad, shade around coastal homes in Bangladesh where indoor heat was measured, shade breaks among Nepal's outdoor workers and light wells in Colombo's resettlement towers: each with who can use it, as its sources show, and a first list of conditions named in one place so far.</summary>
-  </entry>
-  <entry>
-    <title>Living Knowledge: learning from elsewhere, Africa</title>
-    <link href="https://beattheheat.asia/growing/#g-living-knowledge-africa" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-living-knowledge-africa</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <summary>Earth roofs and Nubian vaults in Burkina Faso, windcatchers in Cairo, shade for mothers on the Kenyan coast and rest among injera bakers in Addis Ababa, each set beside an Asian practice with what matches, what differs and what to test before one place learns from another.</summary>
   </entry>
 </feed>

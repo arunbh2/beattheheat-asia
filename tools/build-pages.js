@@ -56,10 +56,11 @@ const hero = (k, h, p) => `<header class="pg-hero"><div class="container"><p cla
 const pathsFor = url => PATHS.paths.filter(p => p.stops.some(s => s.url === url)).map(p => p.short);
 
 const SG = require("./setting-guides.js");
+const HUB_FIRSTS = require("./page-firsts.js");   // a page new since the latest State of the field edition is marked on its hub too
 // ---- the four group hubs ----
 for (const g of NAVJ.groups) {
   const all = [g.lead.concat([0]), ...g.items];
-  const card = ([u, t, d]) => { const who = pathsFor(u); return `<li><a class="hub-card" href="${u}"><b>${esc(t)}</b><span>${esc(fillCounts(d))}</span>${who.length ? `<small>On the path for: ${esc(who.join(", "))}</small>` : ""}</a></li>`; };
+  const card = ([u, t, d]) => { const who = pathsFor(u); return `<li><a class="hub-card" href="${u}"><b>${esc(t)}${HUB_FIRSTS.isNew(u) ? ` <span class="csn__new">New<span class="csn-vh"> since ${esc(HUB_FIRSTS.editionName)}</span></span>` : ""}</b><span>${esc(fillCounts(d))}</span>${who.length ? `<small>On the path for: ${esc(who.join(", "))}</small>` : ""}</a></li>`; };
   const onPaths = PATHS.paths.filter(p => p.stops.some(s => all.some(i => i[0] === s.url)));
   // guides by setting get their own row (tools/setting-guides.js), and leave "Also in" so no card shows twice
   const guides = g.items.filter(i => SG.URLS.includes(i[0])), also = g.items.filter(i => i[3] === 2 && !SG.URLS.includes(i[0]));
@@ -679,6 +680,8 @@ require("./build-brief-social-security.js")({ page, write, esc, ROOT });
 require("./build-wb-heat.js")({ page, write, esc, ROOT });
 // ---- The Lancet's 2021 heat and health review and the World Bank's 2022 India cooling report, read for action (tools/build-heat-reports.js) ----
 require("./build-heat-reports.js")({ page, write, esc, ROOT });
+// ---- Heat and security: what defence and intelligence documents see, and what they miss (tools/build-heat-security.js) ----
+require("./build-heat-security.js")({ page, write, esc, ROOT });
 require("./build-intersections.js")({ page, write, esc, V, D });
 require("./build-visibility.js")({ page, write, esc, hero, V, D });
 require("./build-el-nino.js")({ page, write, esc, hero, V });

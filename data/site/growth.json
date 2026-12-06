@@ -6072,6 +6072,41 @@
     "/rising-heat-rising-risk/"
    ],
    "links": []
+  },
+  {
+   "id": "g-heat-security-1",
+   "kind": "interpretation",
+   "root": "institutions",
+   "added": "2026-12-06",
+   "pr": 427,
+   "title": "How defence and intelligence documents read extreme heat, and what they do not yet see",
+   "why": "City officials, funders and researchers can see how security institutions describe heat in their own checked words, from troops and aircraft to power grids and cascading failure, beside a labelled reading of what those documents leave out about the people who live with heat every day.",
+   "places": [
+    "region"
+   ],
+   "people": [],
+   "topics": [],
+   "event": {
+    "what": "Defence and intelligence documents read and checked",
+    "date": "2026-12-06"
+   },
+   "review": "Each document on the owner's list was staged and checked; a line shows only when every term it rests on was found, and draft figures that did not match their sources were left out",
+   "effort": {
+    "asked": "How do defence and intelligence agencies see extreme heat, and what do their models miss about ordinary people?",
+    "inbox": "data/inbox/2026-12-heat-security/",
+    "open": "Two documents could not be confirmed automatically, and no line rests on them."
+   },
+   "pages": [
+    [
+     "/heat-and-security/",
+     "Heat and security: what defence documents see, and what they miss"
+    ]
+   ],
+   "action": [
+    "Read the page",
+    "/heat-and-security/"
+   ],
+   "links": []
   }
  ]
 }
