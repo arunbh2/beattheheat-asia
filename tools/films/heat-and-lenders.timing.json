@@ -1,75 +1,75 @@
 {
- "total": 94.0,
+ "total": 95.04,
  "scenes": [
   {
    "start": 0.0,
-   "dur": 7.06,
+   "dur": 6.95,
    "beats": [
     0.6
    ],
    "text": "When heat reaches the bank. How a heatwave travels from a day's wages to a lender's books."
   },
   {
-   "start": 7.06,
-   "dur": 10.97,
+   "start": 6.95,
+   "dur": 10.89,
    "beats": [
     0.6
    ],
    "text": "It starts with a hotter day, and a smaller wage. Heat cuts working hours, and incomes fall first for vendors, farmers and daily-wage workers."
   },
   {
-   "start": 18.03,
-   "dur": 12.27,
+   "start": 17.84,
+   "dur": 12.44,
    "beats": [
     0.6
    ],
    "text": "Then the instalment waits. Repayments slow, and field visits stop in the heat. In twenty twenty-five, heatwaves cut what lenders collected in the June quarter."
   },
   {
-   "start": 30.3,
-   "dur": 13.17,
+   "start": 30.28,
+   "dur": 14.25,
    "beats": [
     0.6
    ],
    "text": "The strain moves up. Lenders face a cash crunch, and costlier funding. About sixty per cent of India's three point eight one trillion rupee microfinance portfolio is in farming and allied work."
   },
   {
-   "start": 43.47,
-   "dur": 11.12,
+   "start": 44.53,
+   "dur": 11.62,
    "beats": [
     0.6
    ],
    "text": "Regulators are moving. The Reserve Bank of India now treats heatwaves as a prudential risk. But disclosing heat exposure is still voluntary for some."
   },
   {
-   "start": 54.59,
-   "dur": 19.35,
+   "start": 56.15,
+   "dur": 20.25,
    "beats": [
     0.6,
-    5.04,
-    10.15,
-    14.1
+    4.94,
+    10.48,
+    14.51
    ],
    "text": "What could help? Three ways to pay for protection, used together. Parametric insurance, which pays out automatically when heat crosses a set line. Blended finance, where patient capital takes the early risk. And green and resilience bonds, for long-lasting public infrastructure."
   },
   {
-   "start": 73.94,
-   "dur": 10.67,
+   "start": 76.4,
+   "dur": 10.56,
    "beats": [
     0.6,
-    2.2,
-    3.87,
-    6.63
+    2.25,
+    3.78,
+    6.48
    ],
    "text": "And what makes them work? Shared heat-risk data. Lending tied to measurable heat outcomes. And city platforms that pool many small projects."
   },
   {
-   "start": 84.61,
-   "dur": 9.39,
+   "start": 86.96,
+   "dur": 8.08,
    "beats": [
     0.6
    ],
-   "text": "From financing vulnerability, to financing resilience. Based on a commentary by Namita Vikas, in Mongabay India."
+   "text": "From financing vulnerability, to financing resilience. Based on a commentary in Mongabay India."
   }
  ]
 }

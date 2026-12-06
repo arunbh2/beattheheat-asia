@@ -100,5 +100,25 @@ ok(!/\b(best|worst(?!-case)|strongest|weakest|frontrunners?|leading|lagging|larg
 { const idx = JSON.parse(fs.readFileSync(path.join(ROOT, "search-index.json"), "utf8")), e = idx.find(x => x.u === "/finance/#fin-lenders");
   ok(e && /Mongabay/.test(e.k), "search finds 'When heat reaches lenders' by its citation", "add FINANCE to D in tools/build-pages.js"); }
 
+// "When heat reaches lenders" on /finance/: each figure shows only once its terms were found (tools/finance-lenders.js)
+{ const FL = require("./finance-lenders.js"), raw = JSON.parse(read("data/core/FINANCE.json")).lenders, FIX = "add the line's terms to tools/finance-lenders.js, then run " + STAGE;
+  const noTerms = [...raw.facts.filter(f => !FL.FACTS[FL.KEY(f)]).map(FL.KEY), ...raw.helps.filter(h => !FL.HELPS[h.name]).map(h => h.name)];
+  ok(!noTerms.length, `every lenders figure names the terms it rests on (${raw.facts.length + raw.helps.length})${noTerms.length ? `; none for: ${noTerms.join(", ")}` : ""}`, FIX);
+  const st = byId.get(FL.SRC), miss = FL.terms().filter(t => !(st && st.expect || []).includes(t));
+  ok(!miss.length, `the lenders terms are staged with the commentary${miss.length ? `; not: ${miss[0]}` : ""}`, STAGE);
+  const fake = FL.apply({ lenders: Object.assign({}, raw, { facts: [...raw.facts, "A made-up figure no source holds 0xC0FFEE"] }) });
+  ok(fake.held.some(h => /0xC0FFEE|A made-up figure/.test(h)), "a lenders figure with no terms is held back", "keep apply() holding lines with no entry");
+  const shown = FL.apply(JSON.parse(read("data/core/FINANCE.json"))).F.lenders, page = plain(read("paying-for-protection/index.html")), dj = read("data.js");
+  const wrong = raw.facts.filter(f => shown.facts.includes(f) !== page.includes(plain(f).slice(0, 60).trim()));
+  ok(!wrong.length, `/finance/ shows exactly the lenders figures whose terms were found (${shown.facts.length} of ${raw.facts.length})${wrong.length ? `; wrong: ${wrong[0].slice(0, 50)}` : ""}`, BUILD);
+  const ctx = {}; require("vm").runInNewContext(dj + ";this.F=FINANCE", ctx); const inData = JSON.stringify(ctx.F.lenders);
+  ok(raw.facts.filter(f => !shown.facts.includes(f)).every(f => !inData.includes(f.slice(0, 40))), "data.js carries no held lenders figure in FINANCE", BUILD); }
+// the commentary is credited to its outlet and date, never to a person (labels, glossary, film card, narration, captions)
+{ const label = JSON.parse(read("data/core/FINANCE.json")).lenders.source.label, glos = JSON.parse(read("data/core/GLOSSARY.json"));
+  const credits = [label, ...JSON.stringify(glos).match(/"label":\s*"[^"]*Mongabay[^"]*"/g) || []];
+  const film = [read("tools/films/heat-and-lenders.html"), read("tools/films/heat-and-lenders.narration.json"), read("media/films/heat-and-lenders.en.vtt")].join(" ");
+  ok(credits.every(c => /(^|")Mongabay India, commentary, 29 June 2026/.test(c.replace(/^"label":\s*/, ""))) && !/commentary by /.test(film),
+    "the Mongabay commentary is credited to its outlet and date, with no personal name", "label it 'Mongabay India, commentary, 29 June 2026' and say 'a commentary in Mongabay India' in the film"); }
+
 console.log(fails ? `\n${fails} failed` : "\nfund lenses: all checks passed");
 process.exit(fails ? 1 : 0);

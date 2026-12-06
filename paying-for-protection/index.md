@@ -1,7 +1,7 @@
 ---
 title: "Paying for heat protection: who pays, how money arrives, and whether it lasts | Common Shade"
 url: https://beattheheat.asia/paying-for-protection/
-updated: 2026-11-29
+updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
@@ -92,7 +92,7 @@ Heat does not stop at the household. When people earn less in a heatwave, loan r
 
 The commentary’s central point: the financial system needs to move from financing vulnerability to financing resilience.
 
-A commentary: the views are the author’s. Figures are as reported there, with links to the original sources in the article. [Namita Vikas, commentary, Mongabay India, 29 June 2026](https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/)
+A commentary: the views are the author’s. Figures are as reported there, with links to the original sources in the article. [Mongabay India, commentary, 29 June 2026](https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/)
 
 ## What has been tried
 

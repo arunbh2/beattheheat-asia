@@ -56,14 +56,14 @@ Why it matters our readingFinance officials, supervisors, lenders and funders ca
 
 - South and Southeast Asia
 
-ReviewEach document on the owner's two lists was staged and checked; a line or table row shows only when every term it rests on was found, and draft figures that did not match their sources were left out. 66 checked · 48 confirmed · 18 not confirmed, each recorded.
+ReviewEach document on the owner's two lists was staged and checked; a line or table row shows only when every term it rests on was found, and draft figures that did not match their sources were left out. 66 checked · 51 confirmed · 15 not confirmed, each recorded.
 
 What it took to add this
 
 - **The question.** How do finance ministries, central banks and regulators, and private investors see extreme heat, and what do their models miss about ordinary people?
 - **The search.** 66 sources were gathered for checking.
 
-- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 48 confirmed, and 18 could not be (6 blocked automated reading, 5 did not respond, 7 did not show the expected text).
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 51 confirmed, and 15 could not be (3 blocked automated reading, 5 did not respond, 7 did not show the expected text).
 
 - **What is still open.** Some documents could not be confirmed automatically, and no line rests on them.
 

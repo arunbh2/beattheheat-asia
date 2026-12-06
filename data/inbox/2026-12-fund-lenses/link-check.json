@@ -249,7 +249,7 @@
    "Heat Wave Mitigation Projects are eligible under the Disaster Mitigation Funds": true
   },
   "https://www.undp.org/thailand/publications/bangkok-financing-strategy-tackling-urban-heat": {
-   "Bangkok's Financing Strategy for": false
+   "Bangkok's Financing Strategy for": true
   },
   "https://energy.prayaspune.org/our-work/article-and-blog/heat-notification-implications": {
    "interplay of humidity, warm nights, and prolonged exposure to heat": true,
@@ -257,14 +257,41 @@
    "reduce the incomes of informal workers by up to 16%": true
   },
   "https://www.preventionweb.net/news/seadrif-and-philippine-treasury-launch-nationwide-disaster-insurance-unlock-rapid-funding-and": {
-   "SEADRIF and Philippine Treasury": false
+   "SEADRIF and Philippine Treasury": true
   },
   "https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/": {
-   "now treats heat as one of 13 key climate hazards": false,
-   "Draft Climate Risk Disclosure directions compel banks to map and stress-test heat exposure": false,
-   "Approximately 60%": false,
-   "₹3.81 trillion microfinance portfolio is concentrated in agriculture and allied activities": false,
-   "most exposed to heat stress include microfinance clients, agricultural households, gold-loan borrowers": false
+   "now treats heat as one of 13 key climate hazards": true,
+   "Draft Climate Risk Disclosure directions compel banks to map and stress-test heat exposure": true,
+   "Approximately 60%": true,
+   "₹3.81 trillion microfinance portfolio is concentrated in agriculture and allied activities": true,
+   "borrower segments most exposed to heat stress": true,
+   "agricultural households, gold-loan borrowers and self-employed workers in the informal economy": true,
+   "Heatwaves in 2025 reduced lender collection efficiency in the June quarter": true,
+   "due to extreme heat across northern and central India": true,
+   "trillion microfinance portfolio is concentrated in agriculture and allied activities": true,
+   "accounts for roughly one-third of the total portfolio": true,
+   "They also happen to be the most financially vulnerable": true,
+   "given that their incomes depend heavily on physical mobility and outdoor labour": true,
+   "When collection slows, lenders themselves face a cash crunch": true,
+   "It forces banks to seek costlier short-term funding": true,
+   "Branch closures, staff limitations in high-heat zones": true,
+   "fewer site visits": true,
+   "now treats heatwaves as a prudential risk": true,
+   "compel banks to map and stress-test heat exposure across credit": true,
+   "compliance remains voluntary for some": true,
+   "along with sector-wise vulnerability assessment tools": true,
+   "triggers automatic payouts when temperatures cross": true,
+   "parametric heat insurance product, launched in 2023 for informal women workers": true,
+   "blended finance can be particularly useful in sectors where upfront costs are high": true,
+   "reduces exposure to heat-related crop deterioration": true,
+   "sovereign Green Sukuk programme has raised over $10 billion since 2018": true,
+   "RBI-Climate Risk Information System (RBI-CRIS)": true,
+   "which provides standardised meteorological, geospatial, and climate-risk data": true,
+   "reductions in indoor temperatures, cooling-energy demand, peak electricity loads": true,
+   "beyond broad ESG metrics toward measurable heat-resilience outcomes": true,
+   "city-level financing platforms capable of aggregating and financing portfolios": true,
+   "rooftop-solar bond initiatives in Surat and New Delhi": true,
+   "gradually shift from financing vulnerability to financing resilience": true
   }
  },
  "https://www.insurance.gov.ph/wp-content/uploads/2022/11/CL2015_53.pdf": "OK",
@@ -332,5 +359,5 @@
  "https://www.undp.org/thailand/publications/bangkok-financing-strategy-tackling-urban-heat": "BLOCKED",
  "https://energy.prayaspune.org/our-work/article-and-blog/heat-notification-implications": "OK",
  "https://www.preventionweb.net/news/seadrif-and-philippine-treasury-launch-nationwide-disaster-insurance-unlock-rapid-funding-and": "BLOCKED",
- "https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/": "BLOCKED"
+ "https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/": "OK"
 }
