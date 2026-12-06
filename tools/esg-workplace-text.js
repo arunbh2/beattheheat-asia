@@ -47,34 +47,36 @@ const PRIMER = [
 
 // ---------- ESG: the rules that ask for numbers ----------
 const RULES = [
-  C("In July 2023, India's securities regulator introduced BRSR Core, a set of key sustainability indicators that listed companies have independently assured, phased in from the largest companies by market capitalisation.",
-    ["BRSR Core", "reasonable assurance"], "ew-sebi-2023"),
-  C("In March 2025, it let companies obtain either assurance or an assessment of these indicators, and made disclosures for their value chains voluntary.",
-    ["assurance or assessment", "voluntary basis"], "ew-sebi-2025"),
+  C("In July 2023, India's securities regulator issued BRSR Core, a framework for the assurance of key sustainability disclosures by listed companies and for ESG disclosures for their value chains.",
+    ["BRSR Core", "value chain"], "ew-sebi-2023"),
+  C("In March 2025, it allowed either an assessment or assurance of BRSR Core, and made ESG disclosures for the value chain apply to the 250 largest listed entities by market capitalisation, on a voluntary basis, from FY 2025-26.",
+    ["assurance or assessment", "top 250", "voluntary basis"], "ew-sebi-2025"),
+  C("For this purpose, the value chain covers the top upstream and downstream partners that each make up 2% or more of a company's purchases or sales by value.",
+    ["2%", "value chain"], "ew-sebi-2025"),
   C("India's BRSR reporting format asks companies for safety-related incidents among employees and workers, such as the lost time injury frequency rate and high consequence work-related injuries.",
     ["Lost Time Injury Frequency Rate", "High consequence work-related injury"], "ew-sebi-brsr-format"),
-  C("IFRS S2, the climate standard of the International Sustainability Standards Board, asks companies to disclose climate-related risks and opportunities, including physical risks.",
-    ["IFRS S2", "physical risks"], "ew-ifrs-s2"),
-  C("In August 2025, Singapore's company regulator and exchange regulator extended the timelines for most climate reporting requirements, while keeping reporting of Scope 1 and 2 emissions.",
-    ["Extended Timelines", "Scope 1 and 2"], "ew-acra-2025"),
-  C("The European Union's Omnibus I package of February 2026 narrowed the companies covered by its sustainability reporting and due diligence directives.",
-    ["Omnibus I", "CSDDD"], "ew-eu-omnibus"),
-  C("The European Commission's page on corporate sustainability due diligence sets out how companies in scope identify and address adverse human rights and environmental impacts in their own operations and chains of activities.",
-    ["due diligence", "adverse"], "ew-eu-csddd"),
+  C("IFRS S2, the climate standard of the International Sustainability Standards Board, asks companies to disclose climate-related risks and opportunities, including climate-related physical risks.",
+    ["IFRS S2", "climate-related physical risks", "climate-related risks and opportunities"], "ew-ifrs-s2"),
+  C("In August 2025, Singapore's company regulator and exchange regulator extended the timelines for most climate reporting requirements: all listed companies continue to report Scope 1 and 2 emissions, while Straits Times Index (STI) constituents continue with ISSB-based climate disclosures.",
+    ["Extended Timelines", "Scope 1 and 2", "STI", "ISSB"], "ew-acra-2025"),
+  C("The European Union's Omnibus I package narrowed its due diligence directive (CSDDD) to EU companies with over 5,000 employees and over EUR 1.5 billion in global net turnover, removed an EU-wide civil liability regime, capped penalties at 3% of net worldwide turnover and moved application to 2029, a law firm's summary records.",
+    ["Omnibus I", "5,000 employees", "EUR 1.5 billion", "civil liability", "3%", "2029"], "ew-eu-omnibus"),
+  C("The European Commission's page on the amended directive sets out that its rules apply from 2029 and concern adverse human rights and environmental impacts.",
+    ["2029", "adverse impacts", "human rights"], "ew-eu-csddd"),
 ];
 // ---------- ESG: what raters and lenders look at ----------
 const MARKETS = [
-  C("CDP runs a disclosure system through which companies report on climate change to investors and customers each year.",
-    ["CDP", "disclosure"], "ew-cdp-2026"),
-  C("A 2025 working paper from the Grantham Research Institute at LSE studies sustainability-linked finance, in which the cost of a loan or bond is tied to targets the borrower meets.",
-    ["sustainability-linked", "Grantham"], "ew-lse-wp429"),
+  C("Over 22,000 companies disclosed through CDP in 2025, CDP reports: one of the main channels through which companies tell investors and customers about climate risk.",
+    ["22,000", "CDP"], "ew-cdp-2026"),
+  C("A 2025 working paper from the Grantham Research Institute at LSE studies 701 sustainability-linked finance instruments, in which a loan's or bond's pricing is tied to targets, and compares the topics companies report on with those written into pricing covenants.",
+    ["701", "sustainability-linked", "covenants"], "ew-lse-wp429"),
   C("A 2026 market study for the Asian Infrastructure Investment Bank looks at bonds that raise money for adaptation and resilience.",
     ["Adaptation and Resilience", "bonds"], "ew-aiib-ar"),
 ];
 // ---------- ESG: where heat lands in supply chains ----------
 const CHAINS = [
-  C("The ILO estimated in 2024 that excessive heat at work causes 22.85 million occupational injuries and 18,970 deaths each year worldwide.",
-    ["22.85 million", "18,970"], "ew-ilo-2024"),
+  C("Exposure in Asia and the Pacific, at 74.7 per cent of the workforce, is above the global average.",
+    ["74.7 per cent", "Asia and the Pacific"], "ew-ilo-2024"),
   C("The same report finds that Asia and the Pacific has the highest share of workers exposed to excessive heat.",
     ["Asia and the Pacific", "74.7"], "ew-ilo-2024"),
   C("The World Bank's 2026 report on heat in South Asia's cities finds that earnings fall about 40 percent during a heatwave.",
@@ -101,8 +103,8 @@ const SG = [
 const MY = [
   C("Malaysia's Department of Occupational Safety and Health publishes guidelines on managing heat stress at the workplace, based on the wet-bulb globe temperature (WBGT).",
     ["Heat Stress", "WBGT"], "ew-my-dosh-2016"),
-  C("Malaysia's Occupational Safety and Health (Amendment) Act 2022 came into force on 1 June 2024, extending the Act's duties across sectors and raising penalties.",
-    ["1 June 2024", "Amendment"], "ew-my-ktp"),
+  C("Under Malaysia's amended Occupational Safety and Health Act, the maximum fine for an employer under its general duties is up to RM500,000; before 1 June 2024 it was RM50,000, a consultancy's guide records.",
+    ["RM500,000", "1 June 2024"], "ew-my-ktp"),
   C("A legal update from Rajah & Tann Asia sets out what Malaysia's Occupational Safety and Health Act 1994 means for employers managing heat stress.",
     ["Occupational Safety and Health Act 1994", "heat stress"], "ew-my-rajah"),
 ];
@@ -121,6 +123,8 @@ const ID_VN_TH = [
     ["Indeks Suhu Basah dan Bola", "Nomor 5 Tahun 2018"], "ew-id-permenaker"),
   C("Viet Nam's national technical regulation QCVN 26:2016/BYT sets permissible values for the microclimate in the workplace.",
     ["QCVN 26:2016/BYT", "microclimate"], "ew-vn-qcvn"),
+  C("Viet Nam's national technical regulation on the microclimate, as published by the national institute of occupational safety and health, sets permissible values of the microclimate in the workplace.",
+    ["microclimate", "permissible"], "ew-vn-vnniosh"),
   C("Thailand has amended its workplace requirements on heat, noise and lighting.",
     ["heat, noise and lighting"], "ew-th-enviliance"),
 ];
@@ -130,7 +134,7 @@ const SOUTH = [
   C("In March 2026, Odisha's government barred outdoor labour work from 11 am to 3 pm during the heatwave.",
     ["11 am to 3 pm", "outdoor"], "ew-in-odisha"),
   C("Pakistan's Factories Act, 1934 has a section on ventilation and temperature in factories.",
-    ["Ventilation and temperature"], "ew-pk-factories"),
+    ["Ventilation and temperature"], ["ew-pk-factories", "ew-pk-factories-2"]),
   C("Bangladesh's Labour Act, 2006 also has a section on ventilation and temperature.",
     ["Ventilation and temperature"], "ew-bd-labour"),
 ];
@@ -143,9 +147,9 @@ const MEASURE = [
 ];
 // ---------- workers beyond the payroll ----------
 const BEYOND = [
-  C("In June 2026, the International Labour Conference adopted a Convention on decent work in the platform economy.",
-    ["platform economy", "Convention"], "ew-ilo-c193"),
-  C("Singapore's Platform Workers Act covers platform workers such as delivery riders, including work injury compensation.",
+  C("In 2026, the International Labour Conference adopted a Convention on decent work in the platform economy, with a part on occupational safety and health for digital platform workers.",
+    ["platform economy", "occupational safety and health", "platform workers"], "ew-ilo-c193"),
+  C("Singapore's Platform Workers Act gives platform workers protections covering work injury compensation, among others.",
     ["work injury compensation", "platform workers"], "ew-sg-pwa"),
   C("A 2026 paper from ISIS Malaysia examines Malaysia's law on gig workers.",
     ["Gig Workers"], "ew-my-isis-gig"),

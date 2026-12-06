@@ -88,7 +88,7 @@ const LIMITS = [
   "Figures stay in their source's frame: a temperature recorded at one mission, an estimate cited from another body, a drop in one province's output. None is added to another or read as a trend for the region.",
   "Agencies are not compared or ranked, and no document is a measure of a country's preparedness.",
 ];
-const LINKS = [["/heat-economic-risk/", "Heat as an economic risk, read for action"], ["/rising-heat-rising-risk/", "Rising heat across Asia and the Pacific, read for action"], ["/signals/", "Signals"], ["/wet-bulb-wall/", "The wet-bulb wall"]];
+const LINKS = [["/heat-economic-risk/", "Heat as an economic risk, read for action"], ["/rising-heat-rising-risk/", "Rising heat across Asia and the Pacific, read for action"], ["/signals/", "Signals"], ["/wet-bulb-wall/", "The wet-bulb wall"], ["/understand/corporate-esg/", "Corporate ESG and supply chains"], ["/act/workplace-heat-law/", "Workplace heat law in Asia"]];
 
 const SECTIONS = [
   { id: "body", h: "People in uniform, and the limits of the body", lede: "Militaries were among the first institutions to measure heat in working bodies. Their documents now record what rising temperatures mean for people who train and work in it.", list: BODY },

@@ -1,0 +1,162 @@
+---
+title: "Workplace heat law in Asia: a practical guide"
+url: https://beattheheat.asia/act/workplace-heat-law/
+updated: 2026-12-06
+licence: CC BY 4.0
+---
+
+> A general overview of workplace heat stress law in South and Southeast Asia: binding heat limits, general duties and advisories, how heat is measured (WBGT and the heat index), platform and contract workers, compensation and pay, in checked sources. Not legal advice.
+
+Act · At work
+
+# Workplace heat law in Asia: a practical guide
+
+When heat becomes dangerous at work, the law in each country decides who has to act, what has to be measured and who pays when work stops. This guide sets out what the rules say, in their own checked words, and what they do not yet reach.
+
+Not legal advice
+
+This page is a general legal and policy overview for information only. It is not legal advice, and nothing on it is investment or financial advice. Laws change, and how they apply depends on the workplace, the sector and the facts. Consult qualified local counsel before acting on anything here.
+
+## Four kinds of rule
+
+Common Shade's explainer: the words this guide uses for what a rule can do.
+
+### A binding numeric limit
+
+A rule that names a heat level, usually in WBGT, and what has to happen above it: rest, shade, water, or stopping work.
+
+### A general duty
+
+A law that requires employers to keep work safe as far as practicable, without naming a heat level. Courts and inspectors decide what that means for heat.
+
+### A guideline or advisory
+
+Official advice on what to do in hot weather. It helps employers act and inspectors judge, but on its own it may not be enforceable.
+
+### A local order
+
+A city or state order in a heatwave, such as moving outdoor working hours away from the middle of the day.
+
+Heat index or WBGT
+
+The heat index and WBGT are different numbers. The heat index combines air temperature and humidity in the shade. WBGT also counts sun, radiant heat and wind, which is why workplace standards use it. A rule tied to the heat index can read lower than the heat a worker in the sun is under. [How wet-bulb and WBGT differ](https://beattheheat.asia/heat-and-security/) · [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/)
+
+## Singapore
+
+Binding measures for outdoor work, with checks and paid rest at high heat stress.
+
+- Singapore's Ministry of Manpower announced on 28 August 2026 enhanced heat stress measures for outdoor work from 1 December 2026, including training. [Ministry of Manpower, 2026](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework)
+- Its guidance asks employers, at high heat stress levels, to give workers doing heavy physical work a minimum rest break of 10 minutes every hour, counted as paid working hours. [Ministry of Manpower, Singapore, 2026](https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work/faqs-on-heat-stress-measures-for-outdoor-work)
+- The guidance also requires employers to acclimatise workers new to Singapore or back from long leave over at least 7 days, and to monitor WBGT every hour, with meters on site at shipyards and larger construction sites. [Ministry of Manpower, Singapore, 2024](https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work)
+
+## Malaysia
+
+A general duty of care across sectors, with heat stress guidelines.
+
+- Malaysia's Department of Occupational Safety and Health publishes guidelines on managing heat stress at the workplace, based on the wet-bulb globe temperature (WBGT). [Department of Occupational Safety and Health, Malaysia, 2016](https://dosh.gov.my/wp-content/uploads/2026/03/ve_gl_heat-stress-management-at-wplace-2016.pdf)
+- Under Malaysia's amended Occupational Safety and Health Act, the maximum fine for an employer under its general duties is up to RM500,000; before 1 June 2024 it was RM50,000, a consultancy's guide records. [KTP Consulting, 2026](https://www.ktp.com.my/blog/osh-2024/22oct26)
+- A legal update from Rajah & Tann Asia sets out what Malaysia's Occupational Safety and Health Act 1994 means for employers managing heat stress. [Rajah & Tann Asia, 2026](https://www.rajahtannasia.com/viewpoints/too-hot-to-handle-legal-realities-of-workplace-heat-stress/)
+
+## The Philippines
+
+Labor advisories tied to the heat index, and compensation for heat-related illness.
+
+- In October 2026, the Philippines' labour department issued a labor advisory on preventing and managing heat stress at work, with steps tied to the heat index, including flexible work arrangements. [NewsWatch Plus, 2026](https://www.newswatchplus.ph/2026/10/28/dole-releases-advisory-on-safety-protocols-during-el-nino/)
+- The department also set rules for compensating heat-related illnesses under the employees' compensation programme. [Daily Tribune, 2026](https://tribune.net.ph/2026/10/24/dole-sets-compensation-rules-for-heat-related-illnesses)
+
+## Indonesia, Viet Nam and Thailand
+
+Numeric limits set in regulations and technical standards.
+
+- Indonesia's Minister of Manpower Regulation No. 5 of 2018 on occupational safety and health in the working environment sets heat exposure limits using a wet-bulb globe temperature index. [Ministry of Manpower, Indonesia, 2018](https://jdih.kemnaker.go.id/asset/data_puu/Permen_5_2018.pdf)
+- Viet Nam's national technical regulation on the microclimate, as published by the national institute of occupational safety and health, sets permissible values of the microclimate in the workplace. [Viet Nam National Institute of Occupational Safety and Health, 2016](https://vnniosh.vn/en/microclimate-permissible-value-of-microclimate-in-the-workplace/)
+- Thailand has amended its workplace requirements on heat, noise and lighting. [Enviliance ASIA, 2026](https://enviliance.com/regions/southeast-asia/th/report_5312)
+
+## India, Pakistan and Bangladesh
+
+General duties in labour and factory law, with advisories and local orders in heatwaves.
+
+- In March 2026, Odisha's government barred outdoor labour work from 11 am to 3 pm during the heatwave. [The New Indian Express, 2026](https://www.newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm)
+- Pakistan's Factories Act, 1934 has a section on ventilation and temperature in factories. [Government of Pakistan (ILO NATLEX copy), 1934](https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/35384/PAK35384%20Eng.pdf)
+- Bangladesh's Labour Act, 2006 also has a section on ventilation and temperature. [Government of Bangladesh (MCCI copy), 2006](https://mccibd.org/wp-content/uploads/2021/09/Bangladesh-Labour-Act-2006_English-Upto-2018.pdf)
+
+## Measuring heat at work
+
+A rule is only as good as the number it rests on.
+
+- ISO 7243 sets out how to assess heat stress at work with the wet-bulb globe temperature (WBGT) index, which combines the natural wet-bulb temperature, the globe temperature and, outdoors, the air temperature. [International Organization for Standardization, 2017](https://files.isec.pt/DOCUMENTOS/SERVICOS/BIBLIO/Documentos%20de%20acesso%20remoto/ISO_7243_2017.pdf)
+- WHO describes workplace heat stress and the value of Occupational Heat Action Programmes, and notes that pregnant women and older workers are among those at higher risk. [World Health Organization, 2025](https://www.who.int/news-room/questions-and-answers/item/workplace-heat-stress)
+
+## Workers beyond the payroll
+
+Platform, contract and informal workers are often outside the employer duties that workplace law sets.
+
+- In 2026, the International Labour Conference adopted a Convention on decent work in the platform economy, with a part on occupational safety and health for digital platform workers. [International Labour Organization, 2026](https://www.ilo.org/sites/default/files/2026-06/ILC114-Instrument%20C.193-EN.pdf)
+- Singapore's Platform Workers Act gives platform workers protections covering work injury compensation, among others. [Ministry of Manpower, Singapore, 2025](https://www.mom.gov.sg/employment-practices/platform-workers-act/what-it-covers)
+- A 2026 paper from ISIS Malaysia examines Malaysia's law on gig workers. [Institute of Strategic and International Studies (ISIS) Malaysia, 2026](https://www.isis.org.my/wp-content/uploads/2026/07/Gig-Workers-Bill-Malaysia_090726_online.pdf)
+- A WHO and WMO report in 2025 estimated that 2.4 billion workers are exposed to excessive heat. [UN News, 2025](https://news.un.org/en/story/2025/08/1165704)
+
+## When work stops, who pays
+
+A break that costs a day's pay is a break many workers cannot take.
+
+- SEWA's parametric heat cover pays out to informal women workers when temperatures pass a set trigger; CGAP's case study notes that the trigger might not match the losses each person has. [CGAP, 2026](https://www.cgap.org/sites/default/files/publications/Case%20Study_SEWA_Final.pdf)
+
+## What these rules do not yet reach
+
+Common Shade's reading, not the sources'
+
+- Most rules protect people with an employer. Platform, contract, home-based and informal workers, who are most of the workforce in much of South Asia, are often reached only by advisories. [Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/) · [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+- A rest break protects health; pay during the break decides whether people take it. [Heat insurance and financial protection](https://beattheheat.asia/paying-when-heat-strikes/insurance/)
+- Limits are set for healthy adults doing standard work. Older workers, pregnant women and persons with disabilities may need protection at lower levels. [Disability and extreme heat](https://beattheheat.asia/heat-and-disability/) · [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/)
+- Heat illness that is not recorded as work-related does not reach compensation, and does not show in company reports either. [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/)
+
+## Proposals under discussion
+
+Proposals, not adopted law
+
+- Binding standards anchored in WBGT where only general duties apply today.
+- Paid heat breaks, with parametric wage protection for workers paid by the piece or the day.
+- Heatstroke and heat-related kidney injury treated as presumed work-related for outdoor and hot-indoor work.
+
+## Limits
+
+- This overview is not exhaustive and is weighted to documents in English. A line appears only where the source's own words were found.
+- Some lines rest on summaries by law firms or news outlets rather than the legal text itself; each names its source.
+- Countries are not compared or ranked, and no rule here is a measure of a country's protection in practice.
+
+Read beside this: [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/) · [Heat and security (wet-bulb and WBGT)](https://beattheheat.asia/heat-and-security/) · [Practical actions](https://beattheheat.asia/actions/) · [Solutions library](https://beattheheat.asia/solutions/) · [Signals](https://beattheheat.asia/signals/)
+
+## The sources, checked one by one
+
+A source is linked once it opened and the words its lines rest on were found there. 21 of 26 are checked so far.
+
+- The Factories Act, 1934 (copy) Government of Pakistan · 1934 · Not yet confirmed: could not be checked automatically
+- [The Factories Act, 1934](https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/35384/PAK35384%20Eng.pdf) Government of Pakistan (ILO NATLEX copy) · 1934 · Opened and checked
+- [Bangladesh Labour Act, 2006 (English, up to 2018)](https://mccibd.org/wp-content/uploads/2021/09/Bangladesh-Labour-Act-2006_English-Upto-2018.pdf) Government of Bangladesh (MCCI copy) · 2006 · Opened and checked
+- [Guidelines on heat stress management at workplace](https://dosh.gov.my/wp-content/uploads/2026/03/ve_gl_heat-stress-management-at-wplace-2016.pdf) Department of Occupational Safety and Health, Malaysia · 2016 · Opened and checked
+- QCVN 26:2016/BYT National technical regulation on microclimate: permissible values of microclimate in the workplace Ministry of Health, Viet Nam · 2016 · Not yet confirmed: could not be checked automatically
+- [Microclimate: permissible value of microclimate in the workplace](https://vnniosh.vn/en/microclimate-permissible-value-of-microclimate-in-the-workplace/) Viet Nam National Institute of Occupational Safety and Health · 2016 · Opened and checked
+- [ISO 7243:2017 Ergonomics of the thermal environment: assessment of heat stress using the WBGT index](https://files.isec.pt/DOCUMENTOS/SERVICOS/BIBLIO/Documentos%20de%20acesso%20remoto/ISO_7243_2017.pdf) International Organization for Standardization · 2017 · Opened and checked
+- [Peraturan Menteri Ketenagakerjaan Nomor 5 Tahun 2018 tentang Keselamatan dan Kesehatan Kerja Lingkungan Kerja](https://jdih.kemnaker.go.id/asset/data_puu/Permen_5_2018.pdf) Ministry of Manpower, Indonesia · 2018 · Opened and checked
+- [Heat stress measures for outdoor work](https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work) Ministry of Manpower, Singapore · 2024 · Opened and checked
+- [Platform Workers Act: what it covers](https://www.mom.gov.sg/employment-practices/platform-workers-act/what-it-covers) Ministry of Manpower, Singapore · 2025 · Opened and checked
+- Govt notifies enforcement of the Occupational Safety, Health and Working Conditions Code Taxmann · 2025 · Not yet confirmed: could not be checked automatically
+- [Climate change and workplace heat stress (WHO and WMO, reported by UN News)](https://news.un.org/en/story/2025/08/1165704) UN News · 2025 · Opened and checked
+- [Workplace heat stress (questions and answers)](https://www.who.int/news-room/questions-and-answers/item/workplace-heat-stress) World Health Organization · 2025 · Opened and checked
+- [Confronting the climate and health nexus: lessons from SEWA (case study)](https://www.cgap.org/sites/default/files/publications/Case%20Study_SEWA_Final.pdf) CGAP · 2026 · Opened and checked
+- [DOLE sets compensation rules for heat-related illnesses](https://tribune.net.ph/2026/10/24/dole-sets-compensation-rules-for-heat-related-illnesses) Daily Tribune · 2026 · Opened and checked
+- Labor Advisory No. 20, Series of 2026: Guidelines on the prevention and management of heat stress during El Niño and other periods of extreme heat Department of Labor and Employment, Philippines · 2026 · Not yet confirmed: could not be checked automatically
+- Labor Advisory No. 19, Series of 2026: Guidelines on the compensability of heat stress and heat-related illnesses under the Employees' Compensation Program Department of Labor and Employment, Philippines · 2026 · Not yet confirmed: could not be checked automatically
+- [Thailand amends requirements on heat, noise and lighting](https://enviliance.com/regions/southeast-asia/th/report_5312) Enviliance ASIA · 2026 · Opened and checked
+- [Malaysia's Gig Workers Act](https://www.isis.org.my/wp-content/uploads/2026/07/Gig-Workers-Bill-Malaysia_090726_online.pdf) Institute of Strategic and International Studies (ISIS) Malaysia · 2026 · Opened and checked
+- [Convention concerning decent work in the platform economy (C193)](https://www.ilo.org/sites/default/files/2026-06/ILC114-Instrument%20C.193-EN.pdf) International Labour Organization · 2026 · Opened and checked
+- [Occupational Safety and Health in Malaysia: what every SME needs to know](https://www.ktp.com.my/blog/osh-2024/22oct26) KTP Consulting · 2026 · Opened and checked
+- [MOM Enhances Heat Stress Protection for Workers Amid Rising Heat Risks](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework) Ministry of Manpower · 2026 · Opened and checked
+- [FAQs on Heat stress measures for outdoor work](https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work/faqs-on-heat-stress-measures-for-outdoor-work) Ministry of Manpower, Singapore · 2026 · Opened and checked
+- [DOLE releases advisory on safety protocols during El Nino](https://www.newswatchplus.ph/2026/10/28/dole-releases-advisory-on-safety-protocols-during-el-nino/) NewsWatch Plus · 2026 · Opened and checked
+- [Too Hot to Handle? Legal Realities of Workplace Heat Stress](https://www.rajahtannasia.com/viewpoints/too-hot-to-handle-legal-realities-of-workplace-heat-stress/) Rajah & Tann Asia · 2026 · Opened and checked
+- [Odisha heatwave: state government bars outdoor labour work from 11 am to 3 pm](https://www.newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm) The New Indian Express · 2026 · Opened and checked
+
+---
+Human edition: https://beattheheat.asia/act/workplace-heat-law/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

@@ -13596,11 +13596,15 @@
   "changed": "2026-12-04"
  },
  "/act/": {
-  "hash": "8642f095173e18c2",
+  "hash": "e1acd95edfd8c21a",
+  "changed": "2026-12-06"
+ },
+ "/act/workplace-heat-law/": {
+  "hash": "b2b9f53e4fd6979d",
   "changed": "2026-12-06"
  },
  "/actions/": {
-  "hash": "4e418effebed9a89",
+  "hash": "f3997663f21f5e4a",
   "changed": "2026-12-06"
  },
  "/approach/": {
@@ -13848,7 +13852,7 @@
   "changed": "2026-12-04"
  },
  "/for-ai/": {
-  "hash": "e059527118ff7b9e",
+  "hash": "e4b2418e9d5c6098",
   "changed": "2026-12-06"
  },
  "/fund/": {
@@ -13856,15 +13860,15 @@
   "changed": "2026-12-06"
  },
  "/fund/banks-regulators/": {
-  "hash": "80ba7b0a128ef18d",
+  "hash": "17d690f46b688371",
   "changed": "2026-12-06"
  },
  "/fund/private-capital/": {
-  "hash": "f91a5eb39a5534e7",
+  "hash": "449ffa290ec4f4f3",
   "changed": "2026-12-06"
  },
  "/fund/public-finance/": {
-  "hash": "5fbb6cd19f3869aa",
+  "hash": "d50a6fda7c9bb23e",
   "changed": "2026-12-06"
  },
  "/glossary/": {
@@ -13872,7 +13876,7 @@
   "changed": "2026-12-06"
  },
  "/growing/": {
-  "hash": "320db30d7cf089c8",
+  "hash": "e6e117254c0f7a53",
   "changed": "2026-12-06"
  },
  "/guide/": {
@@ -13888,7 +13892,7 @@
   "changed": "2026-11-30"
  },
  "/heat-and-security/": {
-  "hash": "28a5b80aad9b453c",
+  "hash": "3150f9b7defc5e76",
   "changed": "2026-12-06"
  },
  "/heat-assembly/": {
@@ -15600,8 +15604,8 @@
   "changed": "2026-12-05"
  },
  "/practical/": {
-  "hash": "aa2e75dc265fb5c9",
-  "changed": "2026-11-28"
+  "hash": "d18acfc4276b033f",
+  "changed": "2026-12-06"
  },
  "/print/": {
   "hash": "2dc57726fca068e5",
@@ -15820,11 +15824,11 @@
   "changed": "2026-11-19"
  },
  "/signals/": {
-  "hash": "ff0e85c34d6e588c",
+  "hash": "e5ad82ef4064494a",
   "changed": "2026-12-06"
  },
  "/signals/all/": {
-  "hash": "c65335bede7d0619",
+  "hash": "cee9e5330cc520e7",
   "changed": "2026-12-06"
  },
  "/social-protection/": {
@@ -15832,7 +15836,7 @@
   "changed": "2026-11-30"
  },
  "/solutions/": {
-  "hash": "a889e9555d5995c1",
+  "hash": "2327d7909a7a0789",
   "changed": "2026-12-06"
  },
  "/sources/": {
@@ -15852,11 +15856,15 @@
   "changed": "2026-11-26"
  },
  "/understand/": {
-  "hash": "e1b42c84f51587f9",
+  "hash": "62b9cc5d1adfe76b",
   "changed": "2026-12-06"
  },
  "/understand/cooling-trap/": {
   "hash": "667cbb617f6923d8",
+  "changed": "2026-12-06"
+ },
+ "/understand/corporate-esg/": {
+  "hash": "ba498f1f701089e2",
   "changed": "2026-12-06"
  },
  "/understand/food-and-agriculture/": {

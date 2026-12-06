@@ -73,7 +73,7 @@ Some of these documents describe countries or populations as risks to others. Co
 - Figures stay in their source's frame: a temperature recorded at one mission, an estimate cited from another body, a drop in one province's output. None is added to another or read as a trend for the region.
 - Agencies are not compared or ranked, and no document is a measure of a country's preparedness.
 
-Read beside this: [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/) · [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/) · [Signals](https://beattheheat.asia/signals/) · [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/)
+Read beside this: [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/) · [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/) · [Signals](https://beattheheat.asia/signals/) · [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/) · [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/) · [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
 
 ## The documents, checked one by one
 

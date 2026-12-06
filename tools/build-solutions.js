@@ -211,6 +211,7 @@ const body = `
         <h1 class="h2 tool-h1">${total} ways to protect people <br>from heat, and what each needs.</h1>
         <p class="tool-lede">Passive cooling, active cooling, and the plans, rules and money that make protection last, gathered from around the world with a focus on South and Southeast Asia. Each one says how it works, whether it suits dry or humid heat, what it has done, what it costs, who acts and what could stop it.</p>
         <p class="sol-caveat"><b>How to read this.</b> It is a rapid evidence map, not a ranking. The label on each solution is the strongest kind of evidence we found for it, not a score. A label describes the evidence, not how good the solution is. Most solutions have not been independently evaluated for health or income effects; each one says what is known, what is inferred and what is uncertain.</p>
+        <p class="sol-caveat"><b>At work.</b> What employers are required to do in heat, country by country: <a href="/act/workplace-heat-law/">Workplace heat law in Asia</a>.</p>
         <div class="sol-bar" role="search">
           <label class="sol-search"><span>Search</span><input id="sol-q" type="search" autocomplete="off" placeholder="For example: roof, fan, insurance, school"></label>
           <div class="sol-types" role="group" aria-label="Kind of solution"><button type="button" data-type="" aria-pressed="true">All <span>${total}</span></button>${libs.map(l => `<button type="button" data-type="${l.type}" aria-pressed="false">${esc(l.label)} <span>${counts[l.type]}</span></button>`).join("")}</div>

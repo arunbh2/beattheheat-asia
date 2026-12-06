@@ -5,7 +5,7 @@ updated: 2026-12-06
 licence: CC BY 4.0
 ---
 
-> All 52 records on Signals, newest first, on one page.
+> All 53 records on Signals, newest first, on one page.
 
 Signals
 
@@ -873,6 +873,24 @@ Sources and review
 ReviewRecord last reviewed 16 November 2026. Sources last checked 12 November 2026. Next review due 27 November 2026. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Explore on Common Shade[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)[Heat action plans](https://beattheheat.asia/actions/#hap)[Social protection floors](https://beattheheat.asia/actions/#socialprotection)
+
+GuidanceLatest development 24 September 2026
+
+### [Employers in Malaysia advised on heat stress at work](https://beattheheat.asia/signals/#sig-my-heat-stress-employer-liability-2026)
+
+Rajah & Tann Asia Malaysia
+
+A regional law firm's update sets out what Malaysia's Occupational Safety and Health Act 1994 means for employers managing heat stress at work. Advice to employers is guidance, not a change in the law.
+
+What to watchGuidance, not a commitment: watch for heat stress enforcement, rulings or updated official guidelines in Malaysia.
+
+Sources and review
+
+- [Rajah & Tann Asia, Too Hot to Handle? Legal Realities of Workplace Heat Stress](https://www.rajahtannasia.com/viewpoints/too-hot-to-handle-legal-realities-of-workplace-heat-stress/) Secondaryopened 6 December 2026; not every expected term was found
+
+ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Explore on Common Shade[Read beside it](https://beattheheat.asia/act/workplace-heat-law/#malaysia)[Heat-safe work](https://beattheheat.asia/actions/#heatrules)
 
 Finding[COP31 watch](https://beattheheat.asia/signals/#cop31)Latest development September 2026
 
