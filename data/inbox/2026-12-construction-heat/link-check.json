@@ -1,0 +1,92 @@
+{
+ "_terms": {
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4765254/fullTextXML": {
+   "construction workers": true,
+   "sprinkling their face with water, resting in the shade": true,
+   "Restroom has no fan": true,
+   "iron benders were considered heavy work": true,
+   "ACGIH": true,
+   "dark urine": true,
+   "fainting": true,
+   "eye strain": true,
+   "high turnover rate of labourers": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13381582/fullTextXML": {
+   "welding": true,
+   "320 construction and welding workers": true,
+   "taking regular breaks": true,
+   "wearing loose clothing": true,
+   "planning work during cooler hours": true,
+   "welding tasks are often tied to fixed locations, equipment, and safety requirements that may limit movement and adaptive options": true
+  },
+  "https://riset.unisma.ac.id/index.php/JICE/article/download/24468/17730": {
+   "East Sumba": true,
+   "78 construction workers in East Sumba, Indonesia": true,
+   "The actual working hours of construction projects in East Sumba generally ranged from 08:00 to 16:00": true,
+   "such as adjusting work pace, seeking shade more frequently": true,
+   "local workers demonstrated higher acclimatization and thermal tolerance than non-local workers": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13249586/fullTextXML": {
+   "Nepali migrant workers": true,
+   "Limited access to water and toilets led to deliberate fluid restriction": true,
+   "to maintain productivity and avoid wage loss": true,
+   "Workers collapsing from heat illness often faced termination without medical care or compensation": true,
+   "physiological strain markers": true
+  },
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5025522/": {
+   "sanitary facilities": true,
+   "genitourinary": true,
+   "toilet": true,
+   "dehydration": true
+  },
+  "https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work": {
+   "heat stress": true,
+   "7 days": true,
+   "shipyards": true,
+   "ice packs or water spray on standby": false,
+   "shaded rest areas that are well ventilated": false
+  },
+  "https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work/faqs-on-heat-stress-measures-for-outdoor-work": {
+   "rest": true,
+   "a minimum rest break of 10 minutes is required every hour": true,
+   "considered paid working hours": true
+  },
+  "https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework": {
+   "heat stress": true,
+   "1 December 2026": true,
+   "drinking water": true
+  },
+  "https://business-standard.com/economy/news/nearly-50-of-construction-workers-welfare-cess-funds-unutilised-124102901356_1.html": {
+   "cess": true,
+   "unutilised": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11583663/fullTextXML": {
+   "28": true,
+   "construction workers": true,
+   "productivity loss": true,
+   "WBGT": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11675740/fullTextXML": {
+   "construction": true,
+   "cooling vests": true,
+   "work-rest": true,
+   "hydration": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5462636/fullTextXML": {
+   "construction": true,
+   "intervention": true
+  }
+ },
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4765254/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13381582/fullTextXML": "OK",
+ "https://riset.unisma.ac.id/index.php/JICE/article/download/24468/17730": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13249586/fullTextXML": "OK",
+ "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5025522/": "REDIRECT",
+ "https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work": "OK",
+ "https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work/faqs-on-heat-stress-measures-for-outdoor-work": "OK",
+ "https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework": "OK",
+ "https://business-standard.com/economy/news/nearly-50-of-construction-workers-welfare-cess-funds-unutilised-124102901356_1.html": "BLOCKED",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11583663/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11675740/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5462636/fullTextXML": "FAIL"
+}
