@@ -30,7 +30,8 @@
    "c-kh-advance",
    "c-kh-steps"
   ],
-  "note": "Staged from the kiln heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+  "note": "Staged from the kiln heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261129062111/https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5854725/fullTextXML"
  },
  {
   "id": "src-kh-bengal",
@@ -60,7 +61,8 @@
    "c-kh-pace",
    "c-kh-radiant"
   ],
-  "note": "Staged from the kiln heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+  "note": "Staged from the kiln heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261207133327/https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3914028/fullTextXML"
  },
  {
   "id": "src-kh-toilets",
@@ -83,7 +85,8 @@
   "claims": [
    "c-kh-toilets"
   ],
-  "note": "Staged from the kiln heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+  "note": "Staged from the kiln heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20231118090730/http://ncbi.nlm.nih.gov/pmc/articles/PMC5025522/"
  },
  {
   "id": "src-kh-nepal-survey",
@@ -107,7 +110,8 @@
    "c-kh-nepal-children",
    "c-kh-nepal-advance"
   ],
-  "note": "Staged from the kiln heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+  "note": "Staged from the kiln heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20240226091215/http://www.ilo.org/kathmandu/info/public/pr/WCMS_767696/lang--en/index.htm"
  },
  {
   "id": "src-kh-cambodia",

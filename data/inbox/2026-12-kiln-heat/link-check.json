@@ -1,0 +1,60 @@
+{
+ "_terms": {
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5854725/fullTextXML": {
+   "brick kiln": true,
+   "0.58 clo for the churidar to 0.96 clo for a sari with a protective shirt and towel on the head": true,
+   "Men usually wear a shirt and trousers with an average clothing insulation of 0.61 clo": true,
+   "clothing adds further heat stress in particular for females": true,
+   "There is typically a lack of basic facilities, such as access to clean drinking water and sanitation": true,
+   "Families, including young children, work in harsh, low-paying conditions, commonly compensated piece by piece": true,
+   "local contractor": true,
+   "lump sum the worker gets in advance": true,
+   "Every 2 days, they are turned over to facilitate uniform drying": true,
+   "the kiln is later sealed to keep the heat inside": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3914028/fullTextXML": {
+   "brick": true,
+   "three brickfields of West Bengal": false,
+   "rest for 10–15 min in the shades of the trees": false,
+   "worked until they were fully exhausted": false,
+   "male counterparts go back to take rest, but the female workers have to manage their children and cook food": false,
+   "slow down their working speed and increase their cycle time": false,
+   "radiation and convection": false,
+   "brick carriers": true
+  },
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5025522/": {
+   "sanitary facilities": true,
+   "genitourinary": true,
+   "brick": true,
+   "dehydration": true
+  },
+  "https://www.ilo.org/kathmandu/info/public/pr/WCMS_767696/lang--en/index.htm": {
+   "brick kilns": true,
+   "34,593": true,
+   "children": true,
+   "advance": true
+  },
+  "https://pure.royalholloway.ac.uk/files/58985512/Brick_Kiln_Thermal_Working_Paper_V2.pdf": {
+   "brick": false,
+   "Cambodia": false,
+   "core temperature": false
+  },
+  "https://www.isrctn.com/ISRCTN53918811": {
+   "kiln": false,
+   "Bangladesh": false,
+   "shade": false,
+   "water": false
+  },
+  "https://www.ijcmph.com/index.php/ijcmph/article/download/14286/8581/70406": {
+   "brick": true,
+   "heat-related illness": true
+  }
+ },
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5854725/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3914028/fullTextXML": "FAIL",
+ "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5025522/": "REDIRECT",
+ "https://www.ilo.org/kathmandu/info/public/pr/WCMS_767696/lang--en/index.htm": "OK",
+ "https://pure.royalholloway.ac.uk/files/58985512/Brick_Kiln_Thermal_Working_Paper_V2.pdf": "BLOCKED",
+ "https://www.isrctn.com/ISRCTN53918811": "OK",
+ "https://www.ijcmph.com/index.php/ijcmph/article/download/14286/8581/70406": "OK"
+}
