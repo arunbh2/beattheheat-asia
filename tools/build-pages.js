@@ -690,6 +690,8 @@ require("./build-heat-security.js")({ page, write, esc, ROOT });
 require("./build-fund-lenses.js")({ page, write, esc, ROOT });
 // ---- The system lenses in Understand: the cooling trap, and the food system (tools/build-system-lenses.js) ----
 require("./build-system-lenses.js")({ page, write, esc, ROOT });
+// ---- The remaining Phase 3 tools on the lens, security and report pages, once those pages exist (tools/build-lens-tools.js) ----
+require("./build-lens-tools.js")();
 require("./build-intersections.js")({ page, write, esc, V, D });
 require("./build-visibility.js")({ page, write, esc, hero, V, D });
 require("./build-el-nino.js")({ page, write, esc, hero, V });

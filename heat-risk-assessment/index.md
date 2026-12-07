@@ -1,7 +1,7 @@
 ---
 title: "Assessing a city's heat risk"
 url: https://beattheheat.asia/heat-risk-assessment/
-updated: 2026-10-01
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -14,6 +14,12 @@ A guide for city teams · from a World Bank technical note, March 2026
 A guide for city teams, from a World Bank technical note (March 2026): three levels of heat risk assessment, the questions each part of the risk raises, the methods that answer them, and where Common Shade can help a team start.
 
 The note: [Urban Heat: Assessing Risks and Identifying Interventions (PDF)](https://documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf) · What the region's agenda looks like: [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)
+
+## Use this report in a meeting
+
+Choose who you are. You get findings from the World Bank Gap Fund's technical note on assessing heat risk (2026) in its own frame, questions to bring, and where Common Shade covers each, on one printable sheet.
+
+With JavaScript on, this section makes a one-page meeting sheet for who you are. Without it, the findings and their limits are in the sections below.
 
 ## Three levels of assessment
 

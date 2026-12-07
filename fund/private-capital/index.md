@@ -1,7 +1,7 @@
 ---
 title: "Private capital and extreme heat: what investors price, and what they cannot yet see"
 url: https://beattheheat.asia/fund/private-capital/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -24,6 +24,12 @@ Each line rests on one document, named beside it with its kind: official documen
 - Independent: Independent research: a university, a think tank, an association or the press
 
 **Not advice.** These pages read published documents for understanding. They are not financial, legal, regulatory, credit or investment advice, and nothing here is an offer, a rating or a recommendation to buy, lend or insure.
+
+## Where heat enters a loan or an investment
+
+Choose who you are. Each suggestion names a place where heat can enter a loan, a cover or an investment, and the checked line that shows it.
+
+With JavaScript on, this section lets you choose who you are and see where heat can enter a loan or an investment. Without it, every line it rests on is listed on this page and its sister page.
 
 ## Where capital is moving
 

@@ -1,7 +1,7 @@
 ---
 title: "From seed to plate: extreme heat across South and Southeast Asia's food system"
 url: https://beattheheat.asia/understand/food-and-agriculture/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -24,6 +24,12 @@ Each line rests on one document, named beside it with its kind: official documen
 - Independent: Independent research: a peer-reviewed study, a field evaluation, a university or a think tank
 
 **Not advice.** These pages read published documents for understanding. They are not agronomic, veterinary, engineering, medical or investment advice: a variety, a coating or a cooling system that worked in one place may not suit another, and local advice comes first.
+
+## Follow one crop from seed to plate
+
+Choose a food. Its path comes back stage by stage, from seed to market, with the checked lines for that food and a question at each stage.
+
+With JavaScript on, this section lets you choose a food and follow it stage by stage. Without it, every line is in the table and sections below.
 
 ## The food system, from field to market
 

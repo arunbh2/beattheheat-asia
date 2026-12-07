@@ -5,7 +5,7 @@ updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 148 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 149 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-148 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+149 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -48,6 +48,23 @@ ReviewEach question shows only while the line it rests on passes the source chec
 [Corporate ESG and supply chains: who counts heat?](https://beattheheat.asia/understand/corporate-esg/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Questions%20to%20ask%20about%20heat%3A%20the%20ESG%20guide%20turned%20into%20a%20tool&ref=g-100x-esg-questions-1#way-share)
+
+Tool improved · Institutions and plans
+
+### Tools on the lens and report pages: from reading to a next step
+
+Added 7 December 2026 · Twelve pages gain a tool, each suggestion resting on a checked line 7 December 2026
+
+Why it matters our readingA budget officer can find where heat sits in a budget, a lender or an investor where heat enters a loan or a fund, a city team which cooling tier to look at first, a reader how heat follows one food from seed to market, and anyone what a continuity plan for people would add to defence planning. Each of the six report pages now makes a one-page meeting sheet for who you are.
+
+- South and Southeast Asia
+
+ReviewEach suggestion shows only while the line it rests on passes the source check; suggestions and readings are Common Shade's, labelled; no score, rating or recommendation; each tool carries its not-advice note.
+
+[Find heat in a budget](https://beattheheat.asia/fund/public-finance/#find-heat)
+[Public finance and procurement](https://beattheheat.asia/fund/public-finance/)[Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/)[Private capital and markets](https://beattheheat.asia/fund/private-capital/)[The cooling trap](https://beattheheat.asia/understand/cooling-trap/)[From seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)[Heat and security](https://beattheheat.asia/heat-and-security/)[A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)[Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)[How heat harms health, read for action](https://beattheheat.asia/heat-health-risks/)[Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/)[Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/)[Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Tools%20on%20the%20lens%20and%20report%20pages%3A%20from%20reading%20to%20a%20next%20step&ref=g-100x-lens-tools-1#way-share)
 
 Interpretation revised · Institutions and plans
 

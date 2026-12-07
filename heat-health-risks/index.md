@@ -1,7 +1,7 @@
 ---
 title: "How heat harms health, read for action"
 url: https://beattheheat.asia/heat-health-risks/
-updated: 2026-12-05
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -14,6 +14,12 @@ Read for action · The Lancet, 2021
 The first paper of The Lancet's 2021 series on heat and health, read for the people who act on it: how heat harms the body, who carries more of the risk, what it means for work, sport and cities, what the future holds, and every study the paper rests on.
 
 The paper: [Hot weather and heat extremes: health risks](https://doi.org/10.1016/S0140-6736(21)01208-3), The Lancet, volume 398, pages 698 to 708 (August 2021). Read here in Common Shade's words, with short quotes.
+
+## Use this report in a meeting
+
+Choose who you are. You get findings from The Lancet's review of heat and health (2021) in its own frame, questions to bring, and where Common Shade covers each, on one printable sheet.
+
+With JavaScript on, this section makes a one-page meeting sheet for who you are. Without it, the findings and their limits are in the sections below.
 
 ## Key messages
 

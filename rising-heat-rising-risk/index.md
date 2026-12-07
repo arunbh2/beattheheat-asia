@@ -1,7 +1,7 @@
 ---
 title: "Rising heat across Asia and the Pacific, read for action"
 url: https://beattheheat.asia/rising-heat-rising-risk/
-updated: 2026-12-05
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -14,6 +14,12 @@ Read for action · ESCAP, Asia-Pacific Disaster Report 2025
 The 2025 Asia-Pacific Disaster Report from the United Nations regional commission reads heat as the region's fastest growing climate hazard and asks governments to move from short-term relief to planned, financed protection. What it finds on cities, health, work, power and warnings, the framework it proposes, and every source in its bibliography, each checked.
 
 The report: [Rising Heat, Rising Risk: Policy Pathways for Regional Resilience (PDF)](https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download), United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), Asia-Pacific Disaster Report 2025 · [publication page](https://www.unescap.org/kp/2025/rising-heat-rising-risk-policy-pathways-regional-resilience)
+
+## Use this report in a meeting
+
+Choose who you are. You get findings from ESCAP's Asia-Pacific Disaster Report 2025 in its own frame, questions to bring, and where Common Shade covers each, on one printable sheet.
+
+With JavaScript on, this section makes a one-page meeting sheet for who you are. Without it, the findings and their limits are in the sections below.
 
 ## Key findings
 
