@@ -59,51 +59,51 @@ const PRIMER = [
 // ---------- ESG: the rules that ask for numbers ----------
 const RULES = [
   C("In July 2023, India's securities regulator issued BRSR Core, a framework for the assurance of key sustainability disclosures by listed companies and for ESG disclosures for their value chains.",
-    ["BRSR Core", "value chain"], "ew-sebi-2023"),
+    ["BRSR Core", "value chain"], "ew-sebi-2023", { key: "brsr-core" }),
   C("In March 2025, it allowed either an assessment or assurance of BRSR Core, and made ESG disclosures for the value chain apply to the 250 largest listed entities by market capitalisation, on a voluntary basis, from FY 2025-26.",
-    ["assurance or assessment", "top 250", "voluntary basis"], "ew-sebi-2025"),
+    ["assurance or assessment", "top 250", "voluntary basis"], "ew-sebi-2025", { key: "brsr-2025" }),
   C("For this purpose, the value chain covers the top upstream and downstream partners that each make up 2% or more of a company's purchases or sales by value.",
-    ["2%", "value chain"], "ew-sebi-2025"),
+    ["2%", "value chain"], "ew-sebi-2025", { key: "brsr-2pct" }),
   C("India's BRSR reporting format asks companies for safety-related incidents among employees and workers, such as the lost time injury frequency rate and high consequence work-related injuries.",
-    ["Lost Time Injury Frequency Rate", "High consequence work-related injury"], "ew-sebi-brsr-format"),
+    ["Lost Time Injury Frequency Rate", "High consequence work-related injury"], "ew-sebi-brsr-format", { key: "brsr-ltifr" }),
   C("IFRS S2, the climate standard of the International Sustainability Standards Board, asks companies to disclose climate-related risks and opportunities, including climate-related physical risks.",
-    ["IFRS S2", "climate-related physical risks", "climate-related risks and opportunities"], "ew-ifrs-s2"),
+    ["IFRS S2", "climate-related physical risks", "climate-related risks and opportunities"], "ew-ifrs-s2", { key: "ifrs-s2" }),
   C("In August 2025, Singapore's company regulator and exchange regulator extended the timelines for most climate reporting requirements: all listed companies continue to report Scope 1 and 2 emissions, while Straits Times Index (STI) constituents continue with ISSB-based climate disclosures.",
-    ["Extended Timelines", "Scope 1 and 2", "STI", "ISSB"], "ew-acra-2025"),
+    ["Extended Timelines", "Scope 1 and 2", "STI", "ISSB"], "ew-acra-2025", { key: "sg-acra" }),
   C("The European Union's Omnibus I package narrowed its due diligence directive (CSDDD) to EU companies with over 5,000 employees and over EUR 1.5 billion in global net turnover, removed an EU-wide civil liability regime, capped penalties at 3% of net worldwide turnover and moved application to 2029, a law firm's summary records.",
     ["Omnibus I", "5,000 employees", "EUR 1.5 billion", "civil liability", "3%", "2029"], "ew-eu-omnibus", { key: "eu-omnibus" }),
   C("The European Union's Omnibus I directive of 24 February 2026 narrowed its due diligence directive (CSDDD): it raised the thresholds to 5,000 employees and EUR 1.5 billion in turnover, removed the Union-wide liability regime while requiring Member States to ensure that victims of adverse impacts have effective access to justice, set the maximum penalty at 3% of net worldwide turnover, repealed the provisions on climate transition plans and moved application to 26 July 2029.",
     ["of 24 February 2026", "5 000 employees", "1 500 000 000", "Union-wide liability regime", "effective access to justice", "3 % of the net worldwide turnover", "transition plan for climate change", "26 July 2029"], ["nx-eu-2026-470", "nx-eu-2026-470-oj"], { over: "eu-omnibus" }),
   C("The European Commission's page on the amended directive sets out that its rules apply from 2029 and concern adverse human rights and environmental impacts.",
-    ["2029", "adverse impacts", "human rights"], "ew-eu-csddd"),
+    ["2029", "adverse impacts", "human rights"], "ew-eu-csddd", { key: "eu-page" }),
 ];
 // ---------- ESG: what raters and lenders look at ----------
 const MARKETS = [
   C("Over 22,000 companies disclosed through CDP in 2025, CDP reports: one of the main channels through which companies tell investors and customers about climate risk.",
-    ["22,000", "CDP"], "ew-cdp-2026"),
+    ["22,000", "CDP"], "ew-cdp-2026", { key: "cdp" }),
   C("A 2025 working paper from the Grantham Research Institute at LSE studies 701 sustainability-linked finance instruments, in which a loan's or bond's pricing is tied to targets, and compares the topics companies report on with those written into pricing covenants.",
-    ["701", "sustainability-linked", "covenants"], "ew-lse-wp429"),
+    ["701", "sustainability-linked", "covenants"], "ew-lse-wp429", { key: "lse" }),
   C("A 2026 market study for the Asian Infrastructure Investment Bank looks at bonds that raise money for adaptation and resilience.",
-    ["Adaptation and Resilience", "bonds"], "ew-aiib-ar"),
+    ["Adaptation and Resilience", "bonds"], "ew-aiib-ar", { key: "aiib" }),
 ];
 // ---------- ESG: where heat lands in supply chains ----------
 const CHAINS = [
   C("Exposure in Asia and the Pacific, at 74.7 per cent of the workforce, is above the global average.",
-    ["74.7 per cent", "Asia and the Pacific"], "ew-ilo-2024"),
+    ["74.7 per cent", "Asia and the Pacific"], "ew-ilo-2024", { key: "ilo-exp" }),
   C("The same report finds that Asia and the Pacific has the highest share of workers exposed to excessive heat.",
     ["Asia and the Pacific", "74.7"], "ew-ilo-2024"),
   C("The World Bank's 2026 report on heat in South Asia's cities finds that earnings fall about 40 percent during a heatwave.",
-    ["earnings fall about 40 percent during a heatwave"], "ew-wb-livable"),
+    ["earnings fall about 40 percent during a heatwave"], "ew-wb-livable", { key: "wb-earnings" }),
   C("The Heat is On, by Cornell's Global Labor Institute and IFC with ILO Better Work, points to allowances in production schedules, so that heat breaks come without penalty or loss of income.",
-    ["allowances in production schedules", "without penalty or loss of income"], "ew-heat-is-on"),
+    ["allowances in production schedules", "without penalty or loss of income"], "ew-heat-is-on", { key: "heat-is-on" }),
   C("The International Accord, a health and safety agreement between garment brands and trade unions, ran a pilot assessing heat stress risks at garment factories in Bangladesh and Pakistan.",
-    ["heat stress", "Pakistan"], "ew-accord-pilot"),
+    ["heat stress", "Pakistan"], "ew-accord-pilot", { key: "accord" }),
   C("A 2026 report from NYU Stern's Center for Business and Human Rights examines extreme heat in garment supply chains and what brands ask of their suppliers.",
     ["Too Hot to Ignore", "garment"], "ew-nyu-too-hot", { key: "nyu" }),
   C("A 2026 report from NYU Stern's Center for Business and Human Rights, drawing on factory visits in India in 2025, recommends that apparel brands require suppliers to measure and log temperature and humidity, adjust purchasing practices that intensify heat exposure and share the costs of adaptation with suppliers.",
     ["India Field Research Trip 2025", "Require temperature and humidity monitoring", "purchasing practices that intensify heat exposure", "sharing the costs of adaptation with suppliers"], "nx-nyu-report", { over: "nyu" }),
   C("SEWA's parametric heat cover for informal women workers reached 225,000 women across 34 districts; the ILO's review of the 2025-26 policy reports a loss ratio of about 71 per cent.",
-    ["The product covered 225,000 informal women workers across 34 districts", "corresponding to a loss ratio of about 71 per cent"], "ew-ilo-sewa"),
+    ["The product covered 225,000 informal women workers across 34 districts", "corresponding to a loss ratio of about 71 per cent"], "ew-ilo-sewa", { key: "sewa" }),
 ];
 
 // ---------- workplace law, country by country ----------
@@ -219,6 +219,56 @@ const KINDS = [
 ];
 const HEAT_INDEX = "The heat index and WBGT are different numbers. The heat index combines air temperature and humidity in the shade. WBGT also counts sun, radiant heat and wind, which is why workplace standards use it. A rule tied to the heat index can read lower than the heat a worker in the sun is under.";
 
+// ---------- "Questions to ask about heat" (Phase 3 of briefs/new-pages-100x-prompt.md): the tool on the ESG page ----------
+// Common Shade's suggested questions, by role (buyers and investors first, the owner's choice, 7 December 2026). Each rests
+// on one checked line on the page (by its key; a line read from a primary text stands in for the line it replaced), shown
+// under the question as "Why ask this", and a question shows only while that line passes the gate. rule: the question
+// belongs to one reporting rule and shows only when the reader chooses it. Words only; the filtering is
+// understand/corporate-esg/questions-core.js. No company is named, nothing is scored, nothing is investment advice.
+const ASK = {
+  id: "questions", h: "Questions to ask about heat",
+  lede: "Choose who you are and, if you know it, the reporting rule the company works under. The tool gives questions to put to a supplier or a company, each with the checked line on this page that it rests on.",
+  nojs: "This tool needs JavaScript. The lines the questions rest on are listed below, section by section.",
+  role: [["buyer", "A buyer, asking a supplier"], ["investor", "An investor or lender, asking a company"], ["union", "A union or worker organisation"], ["journalist", "A journalist or researcher"]],
+  rule: [["unknown", "Not sure"], ["brsr", "India's BRSR Core"], ["issb", "IFRS S2 (ISSB), as in Singapore's STI"], ["eu", "The EU due diligence directive"]],
+  empty: "Choose who you are to see the questions.", why: "Why ask this", label: "Common Shade's suggested questions, each resting on a checked line",
+  how: "The questions are Common Shade's. The lines under them are the sources', checked. No company is named or rated.",
+  print: "Print these questions", copy: "Copy the questions as text", copied: "Questions copied", link: "Copy link to these questions", linked: "Link copied",
+  list: [
+    // buyers, asking a supplier
+    ["buyer", null, "nyu", "Do you measure and log temperature and humidity where people work, how often, and who sees the log?"],
+    ["buyer", null, "heat-is-on", "When heat breaks are needed, is there an allowance in the production schedule, so that a break costs no penalty and no pay?"],
+    ["buyer", null, "nyu", "Which of our orders, deadlines or late changes make heat exposure worse at your site, and what would ease them?"],
+    ["buyer", null, "nyu", "What would it cost to adapt this site to heat, and which part could we share?"],
+    ["buyer", null, "accord", "Has a heat stress risk assessment been done at this site, who took part, and what did it find?"],
+    ["buyer", null, "wb-earnings", "When work slows or stops in a heatwave, what happens to the pay of the people doing it?"],
+    // investors and lenders, asking a company
+    ["investor", null, "ilo-exp", "Where in your own operations and your suppliers do people work in heat, and how do you know?"],
+    ["investor", null, "lse", "Do any of your sustainability-linked loans or bonds carry a target on worker safety or heat?"],
+    ["investor", null, "cdp", "Does what you report to investors and customers about climate risk describe heat to people as well as heat to sites?"],
+    ["investor", null, "nyu", "Do your purchasing practices take account of heat at suppliers' sites, and do you share any of the cost of adapting?"],
+    ["investor", "issb", "ifrs-s2", "Among the climate-related physical risks you disclose, is heat to your workforce and your suppliers' workforce counted, or heat to assets only?"],
+    ["investor", "brsr", "brsr-ltifr", "In the safety-related incidents you report, can heat illness be told apart from other injuries?"],
+    ["investor", "brsr", "brsr-2pct", "Which value chain partners make up 2% or more of your purchases or sales, and do people at those partners work in heat?"],
+    ["investor", "brsr", "brsr-2025", "Are your value chain disclosures assured, assessed or neither?"],
+    ["investor", "eu", "eu-omnibus", "Is the company within the narrowed due diligence directive, and from when; and whether or not it is, how does it look for heat harm in its supply chain?"],
+    ["investor", "unknown", "ifrs-s2", "Which sustainability reporting rules apply to you, from when, and does any of them ask about heat to people?"],
+    // unions and worker organisations
+    ["union", null, "heat-is-on", "Is rest in heat paid, and is it written into the production schedule?"],
+    ["union", null, "accord", "Will workers' representatives take part in measuring heat and in any heat risk assessment?"],
+    ["union", null, "brsr-ltifr", "Is heat illness recorded as work-related, so that it shows in the injury figures?"],
+    ["union", null, "sewa", "For workers paid by the day or the piece, is there cover that pays when heat stops work?"],
+    ["union", null, "nyu", "Do the brands this site supplies share any of the cost of adapting it to heat?"],
+    // journalists and researchers
+    ["journalist", null, "brsr-ltifr", "Does the company's injury reporting allow heat illness to be seen at all?"],
+    ["journalist", null, "nyu", "What do brands ask their suppliers about heat, and what do they pay toward it?"],
+    ["journalist", null, "wb-earnings", "What happens to the earnings of the people in this supply chain during a heatwave?"],
+    ["journalist", "eu", "eu-omnibus", "What changed for suppliers in Asia when the EU narrowed its due diligence directive?"],
+    ["journalist", "brsr", "brsr-2025", "Since value chain disclosures became voluntary, what have companies chosen to report?"],
+  ],
+};
+const ASK_MD = `${ASK.h} (a tool on the page): choose who you are (buyers and investors first, then unions and journalists) and, if known, the reporting rule a company works under (India's BRSR Core, IFRS S2, the EU due diligence directive). It gives Common Shade's suggested questions to put to a supplier or a company, each shown with the checked line it rests on. No company is named or rated, and nothing is investment advice.`;
+
 // ---------- "What applies to my workplace" (Phase 3 of briefs/new-pages-100x-prompt.md): the decision tool on the law page ----------
 // Words only; the matching is act/workplace-heat-law/applies-core.js, shared by the page script and the checks. The tool
 // draws only on the checked lines above (gate().shown) through each line's fit, gives no score and stores nothing beyond
@@ -301,7 +351,7 @@ function termsBySource() { const o = {}; ALL().forEach(c => c.src.forEach(s => {
 function md(site = SITE) {
   const sec = s => { const sh = gate(s.list).shown; return sh.length ? [`${s.h}:`, ...sh.map(c => `- ${c.text}`)] : []; };
   const read = r => r.map(([t, l]) => `- ${t} See: ${l.map(([u, x]) => `${x} ${site}${u}`).join("; ")}`);
-  return [`## ${ESG.title}`, `${site}/${ESG.slug}/`, ESG.lede, NOT_INVEST, "ESG in plain English (Common Shade's explainer):", ...PRIMER.map(([h, t]) => `- ${h}: ${t}`),
+  return [`## ${ESG.title}`, `${site}/${ESG.slug}/`, ESG.lede, NOT_INVEST, ASK_MD, "ESG in plain English (Common Shade's explainer):", ...PRIMER.map(([h, t]) => `- ${h}: ${t}`),
     ...ESG_SECTIONS.flatMap(sec), "What reporting does not yet see (Common Shade's reading):", ...read(ESG_READING),
     "Proposals under discussion (not adopted by any regulator):", ...ESG_PROPOSALS.map(t => `- ${t}`), "Limits:", ...ESG_LIMITS.map(t => `- ${t}`),
     "", `## ${LAW.title}`, `${site}/${LAW.slug}/`, LAW.lede, NOT_LEGAL, APPLIES_MD, "Four kinds of rule (Common Shade's explainer):", ...KINDS.map(([h, t]) => `- ${h}: ${t}`), HEAT_INDEX,
@@ -309,5 +359,5 @@ function md(site = SITE) {
     "Proposals under discussion (not adopted law):", ...LAW_PROPOSALS.map(t => `- ${t}`), "Limits:", ...LAW_LIMITS.map(t => `- ${t}`)].join("\n");
 }
 
-module.exports = { ESG, LAW, ALIAS, id, C, F, APPLIES, APPLIES_MD, ok, via, gate, NOT_INVEST, NOT_LEGAL, PRIMER, KINDS, HEAT_INDEX, ESG_SECTIONS, LAW_SECTIONS,
+module.exports = { ESG, LAW, ALIAS, id, C, F, APPLIES, APPLIES_MD, ASK, ASK_MD, ok, via, gate, NOT_INVEST, NOT_LEGAL, PRIMER, KINDS, HEAT_INDEX, ESG_SECTIONS, LAW_SECTIONS,
   ESG_READING, LAW_READING, ESG_PROPOSALS, LAW_PROPOSALS, ESG_LIMITS, LAW_LIMITS, ESG_LINKS, LAW_LINKS, ALL, ALL_ESG, ALL_LAW, heldBack, termsBySource, md, SITE };

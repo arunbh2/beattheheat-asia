@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Quezon City: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/quezoncity/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -103,12 +103,12 @@ Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms]
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Quezon City. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
 - Drinking water points: **6** (amenity=drinking_water or water_point)
-- Public toilets: **76** (amenity=toilets)
-- Shelters: **62** (amenity=shelter)
-- Parks: **86** (leisure=park)
-- Hospitals and clinics: **95** (amenity=hospital or clinic)
+- Public toilets: **79** (amenity=toilets)
+- Shelters: **61** (amenity=shelter)
+- Parks: **90** (leisure=park)
+- Hospitals and clinics: **94** (amenity=hospital or clinic)
 
-Map as of 1 June 2026, within 5 km of the centre.
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses
 

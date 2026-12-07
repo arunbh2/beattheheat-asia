@@ -13600,7 +13600,7 @@
   "changed": "2026-12-06"
  },
  "/act/workplace-heat-law/": {
-  "hash": "fe1a26d06bf96f1f",
+  "hash": "257c3937b42582b6",
   "changed": "2026-12-07"
  },
  "/actions/": {
@@ -13732,8 +13732,8 @@
   "changed": "2026-11-28"
  },
  "/cities/jakarta/": {
-  "hash": "ef983dd114686155",
-  "changed": "2026-12-06"
+  "hash": "c88021abe8f47e0e",
+  "changed": "2026-12-07"
  },
  "/cities/jalgaon/": {
   "hash": "30656ff4dae85083",
@@ -13776,12 +13776,12 @@
   "changed": "2026-12-06"
  },
  "/cities/quezoncity/": {
-  "hash": "78bb52315b68a74f",
-  "changed": "2026-12-06"
+  "hash": "b343ffdba5034d88",
+  "changed": "2026-12-07"
  },
  "/cities/singapore/": {
-  "hash": "e86aac8071b5159b",
-  "changed": "2026-12-06"
+  "hash": "b923e4f2e39515b2",
+  "changed": "2026-12-07"
  },
  "/cities/surabaya/": {
   "hash": "152c8b89e8bdb695",
@@ -13888,7 +13888,7 @@
   "changed": "2026-12-06"
  },
  "/growing/": {
-  "hash": "0531d21739539232",
+  "hash": "1eb1c1b6db9656dc",
   "changed": "2026-12-07"
  },
  "/guide/": {
@@ -15888,8 +15888,8 @@
   "changed": "2026-12-06"
  },
  "/understand/corporate-esg/": {
-  "hash": "de9f4cf8eacbfd49",
-  "changed": "2026-12-06"
+  "hash": "e9f5b5b9550bfa93",
+  "changed": "2026-12-07"
  },
  "/understand/food-and-agriculture/": {
   "hash": "31dcf4a41f1a461e",

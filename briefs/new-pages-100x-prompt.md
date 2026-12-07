@@ -1,6 +1,6 @@
 # The newest pages, 100x
 
-**Implementation brief, written for the agent that will carry it out. Status: drafted on 6 December 2026; the owner said go on 6 December 2026. Phase 1 (workplace and corporate pages) is done, and Phase 2 is done: the money pages, the systems pages (the cooling and food lenses and Heat and security) and the report pages; see `research/2026-12/new-pages-100x/BASELINE.md`. Phase 3 has begun: the workplace heat law guide carries "What applies to my workplace" (7 December 2026); the other pages' tools follow, one section at a time. Phases 4 and 5 are not started.**
+**Implementation brief, written for the agent that will carry it out. Status: drafted on 6 December 2026; the owner said go on 6 December 2026. Phase 1 (workplace and corporate pages) is done, and Phase 2 is done: the money pages, the systems pages (the cooling and food lenses and Heat and security) and the report pages; see `research/2026-12/new-pages-100x/BASELINE.md`. Phase 3 has begun: the workplace heat law guide carries "What applies to my workplace", and the corporate ESG guide "Questions to ask about heat", buyers and investors first (7 December 2026); the other pages' tools follow, one section at a time. Phases 4 and 5 are not started.**
 
 ---
 

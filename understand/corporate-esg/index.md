@@ -1,7 +1,7 @@
 ---
 title: "Corporate ESG and supply chains: who counts heat?"
 url: https://beattheheat.asia/understand/corporate-esg/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -16,6 +16,12 @@ Companies now report on their environmental, social and governance record to reg
 Not investment advice
 
 Nothing on this page is investment, financial or legal advice, and nothing here rates a company, a security, a fund or a country. It explains how reporting and law treat heat, so that readers can ask better questions.
+
+## Questions to ask about heat
+
+Choose who you are and, if you know it, the reporting rule the company works under. The tool gives questions to put to a supplier or a company, each with the checked line on this page that it rests on.
+
+This tool needs JavaScript. The lines the questions rest on are listed below, section by section.
 
 ## ESG in plain English, from first principles
 

@@ -6,7 +6,8 @@
 // names), Common Shade's labelled reading, labelled proposals, limits and the sources, each linked once it passed.
 // The law page also carries "What applies to my workplace" (Phase 3 of briefs/new-pages-100x-prompt.md): the checked
 // lines with their fit, passed in as window.WLAW, matched in the browser by act/workplace-heat-law/applies-core.js, with
-// its own small stylesheet (applies.css, written here). Also fills the pointer on Practical actions (<!--wl:practical--> markers in practical/index.html). Reuses the World
+// its own small stylesheet (applies.css, written here); the ESG page carries "Questions to ask about heat" the same way
+// (window.ASKDATA, understand/corporate-esg/questions-core.js and questions.js, questions.css). Also fills the pointer on Practical actions (<!--wl:practical--> markers in practical/index.html). Reuses the World
 // Bank heat pages' stylesheet. Called by tools/build-pages.js.
 "use strict";
 const fs = require("fs"), path = require("path");
@@ -29,7 +30,7 @@ function fill(ROOT, esc) {
   const out = html.replace(re, `<!--wl:practical-->${PRACTICAL(esc)}<!--/wl:practical-->`); if (out !== html) fs.writeFileSync(f, out);
 }
 
-// the tool's small stylesheet: one scale for boxes and type (tools/card-rules.js, tools/type-rules.js); print keeps the result only
+// the tools' small stylesheet (written beside each page as applies.css and questions.css): one scale for boxes and type (tools/card-rules.js, tools/type-rules.js); print keeps the result only
 const APPLIES_CSS = `.wl-form{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:var(--s-3);margin:var(--s-3) 0}
 .wl-form label{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:var(--fs-14);line-height:1.4}
 .wl-form select{min-height:44px;max-width:100%;font:inherit;font-weight:400;font-size:var(--fs-16);padding:6px 10px;border:1px solid var(--line-strong);border-radius:var(--r-sm);background:#fff;color:var(--ink)}
@@ -37,7 +38,9 @@ const APPLIES_CSS = `.wl-form{display:grid;grid-template-columns:repeat(auto-fil
 .wl-h{font-family:var(--font-body);font-weight:700;font-size:var(--fs-18);line-height:1.15;text-transform:none;margin:var(--s-4) 0 var(--s-2)}
 .wl-other{margin-top:var(--s-4)}.wl-other>summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
 .wl-acts{display:flex;flex-wrap:wrap;gap:var(--s-2);align-items:center;margin-top:var(--s-3)}
-@media print{html.wl-print .wbh>:not(#what-applies),html.wl-print #what-applies>:not([data-wl]),html.wl-print [data-wl] form,html.wl-print .wl-acts{display:none!important}html.wl-print .wl-other{display:block}html.wl-print .wl-other>*{display:block}}
+.wl-lab{margin-top:var(--s-3)}
+.ask-list{padding-left:22px;margin:var(--s-2) 0 var(--s-3)}.ask-list>li+li{margin-top:var(--s-3)}.ask-q{font-weight:700}
+@media print{html.wl-print .wbh>:not(.wl-tool),html.wl-print .wl-tool>:not([data-wl]):not([data-ask]),html.wl-print .wl-tool form,html.wl-print .wl-acts{display:none!important}html.wl-print .wl-other{display:block}html.wl-print .wl-other>*{display:block}}
 `;
 
 module.exports = function build({ page, write, esc, ROOT }) {
@@ -45,6 +48,9 @@ module.exports = function build({ page, write, esc, ROOT }) {
   const HEAD = `<link rel="stylesheet" href="/a-livable-future/wb-heat.css?v=${V}">`;
   fs.mkdirSync(path.join(ROOT, T.LAW.slug), { recursive: true });
   fs.writeFileSync(path.join(ROOT, T.LAW.slug, "applies.css"), APPLIES_CSS);
+  fs.mkdirSync(path.join(ROOT, T.ESG.slug), { recursive: true });
+  fs.writeFileSync(path.join(ROOT, T.ESG.slug, "questions.css"), APPLIES_CSS);
+  const ESG_HEAD = `${HEAD}<link rel="stylesheet" href="/${T.ESG.slug}/questions.css?v=${V}"><script defer src="/${T.ESG.slug}/questions-core.js?v=${V}"></script><script defer src="/${T.ESG.slug}/questions.js?v=${V}"></script>`;
   const LAW_HEAD = `${HEAD}<link rel="stylesheet" href="/${T.LAW.slug}/applies.css?v=${V}"><script defer src="/${T.LAW.slug}/applies-core.js?v=${V}"></script><script defer src="/${T.LAW.slug}/applies.js?v=${V}"></script>`;
   const exists = u => { const p = u.split("#")[0].replace(/^\//, ""); return !p || fs.existsSync(path.join(ROOT, p, "index.html")) || fs.existsSync(path.join(ROOT, p)) || [T.ESG.slug, T.LAW.slug].includes(p.replace(/\/$/, "")); };
   const link = ([u, t]) => { if (!exists(u)) throw new Error(`esg-workplace: link to a page that does not exist: ${u}`); return `<a href="${esc(u)}">${esc(t)}</a>`; };
@@ -64,7 +70,7 @@ module.exports = function build({ page, write, esc, ROOT }) {
       <div class="cs-note cs-note--limit" role="note"><p class="cs-note__label">${esc(opts.noteLabel)}</p><p>${esc(opts.note)}</p></div>
     </header>
     <nav class="br-s" aria-label="On this page"><ul class="sol-bar">
-      ${opts.tool ? `<li><a href="#${T.APPLIES.id}">${esc(T.APPLIES.h)}</a></li>` : ""}<li><a href="#${opts.explainId}">${esc(opts.explainNav)}</a></li>${shown.map(s => `<li><a href="#${s.id}">${esc(s.h)}</a></li>`).join("")}<li><a href="#reading">${esc(opts.readingNav)}</a></li><li><a href="#proposals">Proposals</a></li><li><a href="#sources">Sources</a></li></ul></nav>
+      ${opts.tool ? `<li><a href="#${opts.toolId}">${esc(opts.toolH)}</a></li>` : ""}<li><a href="#${opts.explainId}">${esc(opts.explainNav)}</a></li>${shown.map(s => `<li><a href="#${s.id}">${esc(s.h)}</a></li>`).join("")}<li><a href="#reading">${esc(opts.readingNav)}</a></li><li><a href="#proposals">Proposals</a></li><li><a href="#sources">Sources</a></li></ul></nav>
     ${opts.tool ? opts.tool(D, src) : ""}
     ${opts.explain}
     ${sections.map(section).join("")}
@@ -101,7 +107,7 @@ module.exports = function build({ page, write, esc, ROOT }) {
     const countries = Object.fromEntries(Object.entries(A.countries).filter(([k]) => at.has(k)));
     const opt = (list, ph) => `<option value="">${esc(ph)}</option>${list.map(([v, t]) => `<option value="${esc(v)}">${esc(t)}</option>`).join("")}`;
     const data = JSON.stringify({ lines, note: T.NOT_LEGAL, words: Object.assign({}, A, { countries }) }).replace(/</g, "\\u003c");
-    return `<section class="br-s" id="${A.id}"><h2>${esc(A.h)}</h2>
+    return `<section class="br-s wl-tool" id="${A.id}"><h2>${esc(A.h)}</h2>
       <p class="br-lede">${esc(A.lede)}</p>
       <p class="sol-note" data-wl-nojs>${esc(A.nojs)}</p>
       <div data-wl hidden><form class="wl-form" action="#${A.id}">
@@ -112,11 +118,31 @@ module.exports = function build({ page, write, esc, ROOT }) {
       <script>window.WLAW=${data};</script></section>`;
   };
 
+  // "Questions to ask about heat": each question joined to the checked line it rests on (a key, or the primary-text line
+  // that replaced it), dropped while that line is held
+  const Q = T.ASK;
+  const ask = D => {
+    const shown = T.gate(T.ALL_ESG()).shown, line = k => shown.find(c => c.key === k || c.over === k);
+    const list = Q.list.filter(([, , k]) => line(k)).map(([role, rule, k, text]) => { const c = line(k), d = D.find(x => x.sid === T.via(c));
+      return { role, rule, text, basis: { text: c.text, src: d && d.status === "checked" ? { url: d.url, label: `${d.publisher}, ${d.year}` } : null } }; });
+    const opt = (list, ph) => `${ph ? `<option value="">${esc(ph)}</option>` : ""}${list.map(([v, t]) => `<option value="${esc(v)}">${esc(t)}</option>`).join("")}`;
+    const words = Object.assign({}, Q); delete words.list;
+    const data = JSON.stringify({ list, note: T.NOT_INVEST, words }).replace(/</g, "\\u003c");
+    return `<section class="br-s wl-tool" id="${Q.id}"><h2>${esc(Q.h)}</h2>
+      <p class="br-lede">${esc(Q.lede)}</p>
+      <p class="sol-note" data-ask-nojs>${esc(Q.nojs)}</p>
+      <div data-ask hidden><form class="wl-form" action="#${Q.id}">
+        <label>Who you are<select name="role">${opt(Q.role, "Choose who you are")}</select></label>
+        <label>The reporting rule, if you know it<select name="rule">${opt(Q.rule)}</select></label>
+      </form><div data-ask-out></div></div>
+      <script>window.ASKDATA=${data};</script></section>`;
+  };
+
   const esgDocs = one(T.ESG, T.ESG_SECTIONS, { eyebrow: "Understand · Heat as continuity failure", noteLabel: "Not investment advice", note: T.NOT_INVEST,
-    explainId: "plain-english", explainNav: "ESG in plain English", explain: primer, readingNav: "What reporting does not yet see", readingH: "What reporting does not yet see",
+    explainId: "plain-english", explainNav: "ESG in plain English", explain: primer, tool: ask, toolId: Q.id, toolH: Q.h, head: ESG_HEAD, readingNav: "What reporting does not yet see", readingH: "What reporting does not yet see",
     reading: T.ESG_READING, propLabel: "Proposals, not adopted by any regulator", proposals: T.ESG_PROPOSALS, limits: T.ESG_LIMITS, links: T.ESG_LINKS });
   const lawDocs = one(T.LAW, T.LAW_SECTIONS, { eyebrow: "Act · At work", noteLabel: "Not legal advice", note: T.NOT_LEGAL,
-    explainId: "kinds", explainNav: "Four kinds of rule", explain: kinds, tool, head: LAW_HEAD, readingNav: "What the rules do not yet reach", readingH: "What these rules do not yet reach",
+    explainId: "kinds", explainNav: "Four kinds of rule", explain: kinds, tool, toolId: A.id, toolH: A.h, head: LAW_HEAD, readingNav: "What the rules do not yet reach", readingH: "What these rules do not yet reach",
     reading: T.LAW_READING, propLabel: "Proposals, not adopted law", proposals: T.LAW_PROPOSALS, limits: T.LAW_LIMITS, links: T.LAW_LINKS });
   fill(ROOT, esc);
   return { esgDocs, lawDocs };
