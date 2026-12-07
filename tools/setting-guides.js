@@ -16,6 +16,7 @@ const GUIDES = [
   { url: "/factory-heat/", short: "Factories", lib: "#library", gaps: "#gaps" },
   { url: "/market-heat/", short: "Markets and street vending", lib: "#library", gaps: "#gaps" },
   { url: "/cotton-and-heat/", short: "Cotton, from field to gin", lib: "#protections", gaps: "#evidence" },
+  { url: "/construction-heat/", short: "Construction sites", lib: "#library", gaps: "#gaps" },
 ];
 
 const NAV = () => JSON.parse(fs.readFileSync(path.join(ROOT, "data/site/nav.json"), "utf8"));

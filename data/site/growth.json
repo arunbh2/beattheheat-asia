@@ -6945,6 +6945,40 @@
     "/act/workplace-heat-law/"
    ],
    "links": []
+  },
+  {
+   "id": "g-construction-heat-1",
+   "kind": "experience",
+   "root": "practical",
+   "added": "2026-12-07",
+   "pr": 449,
+   "title": "Heat on construction sites, zone by zone",
+   "why": "A guide that follows heat across a building site, from the open roof slab and scaffolds to the labour camp at night: a site plan, an intervention library with a finder and shortlist, worked examples, what is not yet known, and a one-page worksheet for walking the site together.",
+   "places": [
+    "region"
+   ],
+   "people": [],
+   "topics": [],
+   "event": {
+    "what": "A setting guide for construction sites joins those for factories and markets",
+    "date": "2026-12-07"
+   },
+   "review": "Each line shows only when its source passed the check; measures without a checked source are marked proposals requiring validation, and no site, contractor or person is named",
+   "pages": [
+    [
+     "/construction-heat/",
+     "Heat on construction sites"
+    ],
+    [
+     "/construction-heat/worksheet/",
+     "Walk the site together"
+    ]
+   ],
+   "action": [
+    "Walk a site with the worksheet",
+    "/construction-heat/worksheet/"
+   ],
+   "links": []
   }
  ]
 }

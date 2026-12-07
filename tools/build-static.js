@@ -614,6 +614,7 @@ md.push(require("./build-el-nino.js").md(SITE));
 md.push(require("./build-el-nino-explainer.js").md(SITE));
 md.push(require("./build-factory-heat.js").md(SITE));
 md.push(require("./build-market-heat.js").md(SITE));
+md.push(require("./build-construction-heat.js").md(SITE));
 md.push(require("./build-city-ecosystem.js").md(SITE));
 md.push(require("./build-cotton-heat.js").md(SITE));
 md.push(SH.md(SITE));

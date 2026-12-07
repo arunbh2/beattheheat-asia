@@ -1,0 +1,19 @@
+[
+ {
+  "id": "c-ch-sg-shade",
+  "where": "Library; shaded rest",
+  "text": "Singapore also introduces a recommended practice of shaded rest areas that are well ventilated and well insulated or cooled.",
+  "missing": [
+   "mom-page: \"shaded rest areas that are well ventilated\""
+  ]
+ },
+ {
+  "id": "c-ch-gaps",
+  "where": "Gaps",
+  "text": "A review of heat stress intervention research in construction found few interventions tested on sites.",
+  "missing": [
+   "gaps: \"intervention\"",
+   "gaps: \"construction\""
+  ]
+ }
+]

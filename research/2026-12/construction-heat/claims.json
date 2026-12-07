@@ -375,8 +375,8 @@
   },
   {
    "id": "c-ch-sg-2026",
-   "where": "Library; water and emergencies",
-   "text": "From 1 December 2026, Singapore's enhanced measures include drinking water near work areas, and cold water, ice packs or water spray on standby for emergencies.",
+   "where": "Library; water",
+   "text": "From 1 December 2026, Singapore's enhanced heat stress measures for outdoor work include drinking water near work areas.",
    "rests_on": [
     [
      "mom-2026",
@@ -387,8 +387,8 @@
      "drinking water"
     ],
     [
-     "mom-page",
-     "ice packs or water spray on standby"
+     "mom-2026",
+     "heat stress"
     ]
    ]
   },

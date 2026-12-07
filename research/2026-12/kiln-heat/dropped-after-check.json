@@ -1,0 +1,56 @@
+[
+ {
+  "id": "c-kh-rest",
+  "where": "Understand; rest",
+  "text": "In three brickfields of West Bengal, women workers rested for 10 to 15 minutes in the shade of trees, and some worked until they were fully exhausted.",
+  "missing": [
+   "bengal: \"three brickfields of West Bengal\"",
+   "bengal: \"rest for 10–15 min in the shades of the trees\"",
+   "bengal: \"worked until they were fully exhausted\""
+  ]
+ },
+ {
+  "id": "c-kh-care",
+  "where": "Health; women and care",
+  "text": "In the same study, men went back to rest while women workers managed their children and cooked.",
+  "missing": [
+   "bengal: \"male counterparts go back to take rest, but the female workers have to manage their children and cook food\""
+  ]
+ },
+ {
+  "id": "c-kh-pace",
+  "where": "Understand; pace",
+  "text": "Workers slowed their pace and lengthened their work cycle in the heat.",
+  "missing": [
+   "bengal: \"slow down their working speed and increase their cycle time\""
+  ]
+ },
+ {
+  "id": "c-kh-radiant",
+  "where": "Zones; firing",
+  "text": "Women carrying bricks to and from the kiln face sun and the extra heat given off by radiation and convection in and around it.",
+  "missing": [
+   "bengal: \"radiation and convection\"",
+   "bengal: \"brick carriers\""
+  ]
+ },
+ {
+  "id": "c-kh-cambodia",
+  "where": "Understand; core temperature",
+  "text": "A pilot in the Cambodian brick sector measured workers' core temperature through the working day.",
+  "missing": [
+   "cambodia: \"core temperature\"",
+   "cambodia: \"Cambodia\""
+  ]
+ },
+ {
+  "id": "c-kh-trial",
+  "where": "Library; tested together",
+  "text": "A trial registered in Bangladesh tests workplace measures at brick kilns, including shaded rest, water and breaks in the hottest period.",
+  "missing": [
+   "trial: \"kiln\"",
+   "trial: \"shade\"",
+   "trial: \"water\""
+  ]
+ }
+]

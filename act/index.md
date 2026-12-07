@@ -1,7 +1,7 @@
 ---
 title: "Act"
 url: https://beattheheat.asia/act/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -29,6 +29,7 @@ One place each, in depth: a plan of the place, a library of measures with what t
 - [Heat inside factories New since the November 2026 editionSources, protection and an intervention library, with garment factories as the worked example](https://beattheheat.asia/factory-heat/)
 - [Heat in markets and street vending New since the November 2026 editionStalls, porters, toilets and shade: a market plan by time of day, an intervention library and a worksheet](https://beattheheat.asia/market-heat/)
 - [Heat from field to factory New since the November 2026 editionCotton from field to gin: who can stop work in the heat, and who pays for protection](https://beattheheat.asia/cotton-and-heat/)
+- [Heat on construction sites New since the November 2026 editionFrom the open slab to the labour camp at night: a site plan, an intervention library and a worksheet](https://beattheheat.asia/construction-heat/)
 
 ## Also in Act
 

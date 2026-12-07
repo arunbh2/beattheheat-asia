@@ -1,0 +1,25 @@
+/* Heat on construction sites: what differs from Heat inside factories (factory-heat/factory.css, loaded first) and the
+   market worksheet rules it shares (mhw). The site plan's layout and the evidence kinds this page adds. */
+.ch-plan { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "slab slab facade" "yard welding facade" "welfare camp camp"; }
+.ch-zone--slab { grid-area: slab; min-height: 120px; background: color-mix(in srgb, var(--ember) 8%, var(--white)); }
+.ch-zone--facade { grid-area: facade; background: color-mix(in srgb, var(--ember) 8%, var(--white)); }
+.ch-zone--yard { grid-area: yard; background: color-mix(in srgb, var(--ember) 8%, var(--white)); }
+.ch-zone--welding { grid-area: welding; }
+.ch-zone--camp { grid-area: camp; border-style: dashed; }
+.ch-zone--welfare { grid-area: welfare; background: color-mix(in srgb, var(--break) 8%, var(--white)); }
+@media (max-width: 600px) {
+  .ch-plan { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "slab slab" "facade welding" "yard yard" "welfare camp"; }
+  .ch-zone--slab { min-height: 92px; }
+}
+.fh-tag--study, .fh-tag--review { border-color: var(--ev-limited); }
+.fh-tag--rule { border-color: var(--ink); }
+.mhw-q { font-size: var(--fs-12); line-height: 1.4; color: var(--grey-700); }
+.mhw .fhw-grid tbody td { height: 52px; }
+@media print {
+  .mhw .fhw-lede { font-size: var(--fs-14); margin: 4px 0; }
+  .mhw .fhw-h { font-size: var(--fs-18); }
+  .mhw .fhw-part { margin-top: 6px; }
+  .mhw .fhw-part h2 { font-size: var(--fs-14); margin-bottom: 4px; }
+  .mhw .fhw-grid tbody td { height: 46px; }
+  .mhw .fhw-checks { gap: 2px; font-size: var(--fs-12); }
+}

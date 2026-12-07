@@ -1,0 +1,200 @@
+[
+ {
+  "id": "c-ch-cope",
+  "where": "Opening; shade and rest",
+  "text": "Construction workers in a study in Gujarat said they coped by sprinkling their face with water and resting in the shade, and noted a site restroom with no fan.",
+  "sources": [
+   {
+    "label": "Indian Journal of Occupational and Environmental Medicine: Perceived heat stress and health effects on construction workers, 2015",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4765254/fullTextXML"
+   }
+  ]
+ },
+ {
+  "id": "c-ch-heavy",
+  "where": "Understand; heavy work",
+  "text": "In that study, joiners, plasterers, iron cutters and iron benders were classed as heavy work under the ACGIH scheme.",
+  "sources": [
+   {
+    "label": "Indian Journal of Occupational and Environmental Medicine: Perceived heat stress and health effects on construction workers, 2015",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4765254/fullTextXML"
+   }
+  ]
+ },
+ {
+  "id": "c-ch-symptoms",
+  "where": "Health",
+  "text": "Workers in the same study reported dark urine, fainting and eye strain from working in the sun.",
+  "sources": [
+   {
+    "label": "Indian Journal of Occupational and Environmental Medicine: Perceived heat stress and health effects on construction workers, 2015",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4765254/fullTextXML"
+   }
+  ]
+ },
+ {
+  "id": "c-ch-turnover",
+  "where": "Gaps; follow-up",
+  "text": "The same study notes that the high turnover of construction labour made following workers over time impractical.",
+  "sources": [
+   {
+    "label": "Indian Journal of Occupational and Environmental Medicine: Perceived heat stress and health effects on construction workers, 2015",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4765254/fullTextXML"
+   }
+  ]
+ },
+ {
+  "id": "c-ch-bd-adapt",
+  "where": "Understand; adapting",
+  "text": "A survey of 320 construction and welding workers in Bangladesh found taking regular breaks, wearing loose clothing and planning work during cooler hours among the ways workers adapted.",
+  "sources": [
+   {
+    "label": "Scientific Reports: Occupational heat risk perceptions and behavioral adaptation strategies among construction and welding workers in Bangladesh, 2026",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13381582/fullTextXML"
+   }
+  ]
+ },
+ {
+  "id": "c-ch-bd-welding",
+  "where": "Zones; welding",
+  "text": "The same study observed that welding tasks are often tied to fixed locations, equipment and safety requirements that may limit movement and ways to adapt.",
+  "sources": [
+   {
+    "label": "Scientific Reports: Occupational heat risk perceptions and behavioral adaptation strategies among construction and welding workers in Bangladesh, 2026",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13381582/fullTextXML"
+   }
+  ]
+ },
+ {
+  "id": "c-ch-sumba-hours",
+  "where": "Understand; hours",
+  "text": "On construction projects in East Sumba, Indonesia, a study of 78 workers recorded working hours that generally ran from 08:00 to 16:00, and workers adjusting their pace and seeking shade more often.",
+  "sources": [
+   {
+    "label": "Journal of Innovation in Civil Engineering: Heat Stress Risk of Construction Workers in Semi-Arid Coastal Areas: Evidence from East Sumba, Indonesia, 2026",
+    "url": "https://riset.unisma.ac.id/index.php/JICE/article/download/24468/17730"
+   }
+  ]
+ },
+ {
+  "id": "c-ch-sumba-local",
+  "where": "Understand; newcomers",
+  "text": "In the same study, local workers showed higher acclimatisation and heat tolerance than workers from elsewhere.",
+  "sources": [
+   {
+    "label": "Journal of Innovation in Civil Engineering: Heat Stress Risk of Construction Workers in Semi-Arid Coastal Areas: Evidence from East Sumba, Indonesia, 2026",
+    "url": "https://riset.unisma.ac.id/index.php/JICE/article/download/24468/17730"
+   }
+  ]
+ },
+ {
+  "id": "c-ch-fluid",
+  "where": "Health; water and toilets",
+  "text": "A review of Nepali migrant workers abroad found that limited access to water and toilets led to deliberate fluid restriction, to keep up output and avoid losing wages.",
+  "sources": [
+   {
+    "label": "Review article (PMC): Heat Stress and Non-Traditional Chronic Kidney Disease (CKDnt) Among Nepali Migrant Workers: A Climate-Sensitive Global Health Perspective, 2026",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13249586/fullTextXML"
+   }
+  ]
+ },
+ {
+  "id": "c-ch-termination",
+  "where": "Health; income and care",
+  "text": "The same review reports that workers who collapsed from heat illness often faced termination without medical care or compensation.",
+  "sources": [
+   {
+    "label": "Review article (PMC): Heat Stress and Non-Traditional Chronic Kidney Disease (CKDnt) Among Nepali Migrant Workers: A Climate-Sensitive Global Health Perspective, 2026",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13249586/fullTextXML"
+   }
+  ]
+ },
+ {
+  "id": "c-ch-measured",
+  "where": "Gaps; measurement",
+  "text": "The same review notes a lack of studies measuring physiological strain, such as core temperature or hydration, during actual work.",
+  "sources": [
+   {
+    "label": "Review article (PMC): Heat Stress and Non-Traditional Chronic Kidney Disease (CKDnt) Among Nepali Migrant Workers: A Climate-Sensitive Global Health Perspective, 2026",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13249586/fullTextXML"
+   }
+  ]
+ },
+ {
+  "id": "c-ch-toilets",
+  "where": "Health; women and toilets",
+  "text": "A study of Indian women workers linked poor or missing toilets at work to genitourinary problems, alongside heat strain and dehydration.",
+  "sources": [
+   {
+    "label": "Global Health Action: Heat stress and inadequate sanitary facilities at workplaces: an occupational health concern for women?, 2016",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5025522/"
+   }
+  ]
+ },
+ {
+  "id": "c-ch-sg-rest",
+  "where": "Library; rest breaks",
+  "text": "Singapore's rules for outdoor work require a minimum rest break of 10 minutes every hour at the highest heat level, and treat rest breaks as paid working hours.",
+  "sources": [
+   {
+    "label": "Ministry of Manpower, Singapore: FAQs on heat stress measures for outdoor work, 2026",
+    "url": "https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work/faqs-on-heat-stress-measures-for-outdoor-work"
+   }
+  ]
+ },
+ {
+  "id": "c-ch-sg-acclim",
+  "where": "Library; acclimatisation",
+  "text": "Singapore's guidance asks employers to build up new workers' heat exposure over 7 days and names shipyards among the sites that measure heat on site.",
+  "sources": [
+   {
+    "label": "Ministry of Manpower, Singapore: Heat stress measures for outdoor work, 2026",
+    "url": "https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work"
+   }
+  ]
+ },
+ {
+  "id": "c-ch-sg-2026",
+  "where": "Library; water",
+  "text": "From 1 December 2026, Singapore's enhanced heat stress measures for outdoor work include drinking water near work areas.",
+  "sources": [
+   {
+    "label": "Ministry of Manpower, Singapore: MOM enhances heat stress protection for workers amid rising heat risks, 2026",
+    "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework"
+   }
+  ]
+ },
+ {
+  "id": "c-ch-cess",
+  "where": "Library; welfare boards",
+  "text": "In India, a cess on construction funds welfare boards for construction workers; a 2024 report found nearly half of the cess funds unused.",
+  "sources": [
+   {
+    "label": "Business Standard: Nearly 50% of construction workers' welfare cess funds unutilised, 2024",
+    "url": "https://business-standard.com/economy/news/nearly-50-of-construction-workers-welfare-cess-funds-unutilised-124102901356_1.html"
+   }
+  ]
+ },
+ {
+  "id": "c-ch-meta",
+  "where": "Understand; productivity",
+  "text": "A meta-analysis of studies of construction workers exposed to heat found productivity loss common, and higher where WBGT passed 28 °C.",
+  "sources": [
+   {
+    "label": "Meta-analysis (PMC): Heat exposure and productivity loss among construction workers: a meta-analysis, 2024",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11583663/fullTextXML"
+   }
+  ]
+ },
+ {
+  "id": "c-ch-controls",
+  "where": "Library; cooling garments",
+  "text": "A systematic review of heat stress prevention in construction found cooling vests, work-rest schedules and hydration among the most studied controls.",
+  "sources": [
+   {
+    "label": "International Journal of Environmental Research and Public Health: Heat Stress Prevention in Construction: A Systematic Review and Meta-Analysis of Risk Factors and Control Strategies, 2024",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11675740/fullTextXML"
+   }
+  ]
+ }
+]

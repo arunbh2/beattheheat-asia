@@ -1,0 +1,101 @@
+[
+ {
+  "id": "c-kh-clothes",
+  "where": "Understand; clothing",
+  "text": "At brick kilns near Chennai, a study measured the insulation of the clothes people work in, from 0.58 clo for a churidar to 0.96 clo for a sari with a protective shirt and a towel on the head, against 0.61 clo for men's shirt and trousers, and noted that clothing adds heat stress for women in particular.",
+  "sources": [
+   {
+    "label": "International Journal of Biometeorology: Climate change-induced heat risks for migrant populations working at brick kilns in India: a transdisciplinary approach, 2018",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5854725/fullTextXML"
+   }
+  ]
+ },
+ {
+  "id": "c-kh-facilities",
+  "where": "Health; water and sanitation",
+  "text": "The same study describes a typical lack of basic facilities at kilns, such as clean drinking water and sanitation.",
+  "sources": [
+   {
+    "label": "International Journal of Biometeorology: Climate change-induced heat risks for migrant populations working at brick kilns in India: a transdisciplinary approach, 2018",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5854725/fullTextXML"
+   }
+  ]
+ },
+ {
+  "id": "c-kh-families",
+  "where": "Opening; families and pay",
+  "text": "It also describes families, young children among them, working in harsh, low-paying conditions, usually paid by the piece.",
+  "sources": [
+   {
+    "label": "International Journal of Biometeorology: Climate change-induced heat risks for migrant populations working at brick kilns in India: a transdisciplinary approach, 2018",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5854725/fullTextXML"
+   }
+  ]
+ },
+ {
+  "id": "c-kh-advance",
+  "where": "Health and equity; advances",
+  "text": "Workers are often recruited in their villages through a contractor, with a lump sum paid in advance that families use to repay debts and buy food.",
+  "sources": [
+   {
+    "label": "International Journal of Biometeorology: Climate change-induced heat risks for migrant populations working at brick kilns in India: a transdisciplinary approach, 2018",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5854725/fullTextXML"
+   }
+  ]
+ },
+ {
+  "id": "c-kh-steps",
+  "where": "Zones",
+  "text": "Bricks are moulded, dried in the sun and turned every two days, fired in a kiln sealed to keep the heat in, and sorted once it is taken apart.",
+  "sources": [
+   {
+    "label": "International Journal of Biometeorology: Climate change-induced heat risks for migrant populations working at brick kilns in India: a transdisciplinary approach, 2018",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5854725/fullTextXML"
+   }
+  ]
+ },
+ {
+  "id": "c-kh-toilets",
+  "where": "Health; women and toilets",
+  "text": "A study of Indian women workers, brick workers among them, linked poor or missing toilets at work to genitourinary problems, alongside heat strain and dehydration.",
+  "sources": [
+   {
+    "label": "Global Health Action: Heat stress and inadequate sanitary facilities at workplaces: an occupational health concern for women?, 2016",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5025522/"
+   }
+  ]
+ },
+ {
+  "id": "c-kh-nepal-children",
+  "where": "Health; children",
+  "text": "A national survey of Nepal's brick kilns estimated 34,593 children aged five to 17 living at kilns.",
+  "sources": [
+   {
+    "label": "International Labour Organization, UNICEF and Central Bureau of Statistics, Nepal: Joint press release of the CBS, ILO and UNICEF on the brick kilns survey in Nepal, 2020",
+    "url": "https://www.ilo.org/kathmandu/info/public/pr/WCMS_767696/lang--en/index.htm"
+   }
+  ]
+ },
+ {
+  "id": "c-kh-nepal-advance",
+  "where": "Health and equity; advances",
+  "text": "The same survey found that most workers receive an advance payment from labour contractors.",
+  "sources": [
+   {
+    "label": "International Labour Organization, UNICEF and Central Bureau of Statistics, Nepal: Joint press release of the CBS, ILO and UNICEF on the brick kilns survey in Nepal, 2020",
+    "url": "https://www.ilo.org/kathmandu/info/public/pr/WCMS_767696/lang--en/index.htm"
+   }
+  ]
+ },
+ {
+  "id": "c-kh-andhra",
+  "where": "Health",
+  "text": "A study of fire clay brick workers in Andhra Pradesh found heat-related illness common.",
+  "sources": [
+   {
+    "label": "International Journal of Community Medicine and Public Health: Heat-related illness among fire clay brick workers in Andhra Pradesh, 2024",
+    "url": "https://www.ijcmph.com/index.php/ijcmph/article/download/14286/8581/70406"
+   }
+  ]
+ }
+]

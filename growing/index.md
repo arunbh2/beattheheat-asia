@@ -5,7 +5,7 @@ updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 152 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 153 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-152 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+153 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -116,6 +116,23 @@ ReviewNo figures in the films; facts traced in research/2026-12/new-pages-100x/f
 [Public finance and procurement](https://beattheheat.asia/fund/public-finance/)[The cooling trap](https://beattheheat.asia/understand/cooling-trap/)[A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Four%20short%20films%20for%20the%20newest%20pages&ref=g-100x-films-1#way-share)
+
+Practical experience contributed · Practical measures
+
+### Heat on construction sites, zone by zone
+
+Added 7 December 2026 · A setting guide for construction sites joins those for factories and markets 7 December 2026
+
+Why it matters our readingA guide that follows heat across a building site, from the open roof slab and scaffolds to the labour camp at night: a site plan, an intervention library with a finder and shortlist, worked examples, what is not yet known, and a one-page worksheet for walking the site together.
+
+- South and Southeast Asia
+
+ReviewEach line shows only when its source passed the check; measures without a checked source are marked proposals requiring validation, and no site, contractor or person is named.
+
+[Walk a site with the worksheet](https://beattheheat.asia/construction-heat/worksheet/)
+[Heat on construction sites](https://beattheheat.asia/construction-heat/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20on%20construction%20sites%2C%20zone%20by%20zone&ref=g-construction-heat-1#way-share)
 
 Interpretation revised · Institutions and plans
 
