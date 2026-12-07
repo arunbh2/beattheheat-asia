@@ -1,7 +1,7 @@
 ---
 title: "State of the field"
 url: https://beattheheat.asia/whats-new/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -253,7 +253,7 @@ Signals now tracks each commitment deliverable by deliverable, with what the evi
 
 - [Ministry of Manpower, Singapore, 2026: Enhancements to heat stress framework (from 1 December 2026)](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework)
 
-28 August 2026 · Original source · At this edition: Content checked 15 November 2026
+28 August 2026 · Original source · At this edition: Content checked 15 November 2026 · Checked again 7 December 2026
 
 - [Rajah & Tann Asia, 2026: Heat stress management framework to be enhanced from 1 December 2026](https://www.rajahtannasia.com/viewpoints/heat-stress-management-framework-to-be-enhanced-from-1-december-2026/)
 

@@ -13,7 +13,8 @@ const read = f => fs.readFileSync(path.join(ROOT, f), "utf8");
 let bad = 0; const ok = (c, m) => { console.log(c ? "  ok  " : "  FAIL", m); if (!c) bad++; };
 
 const GUIDES = [
-  { text: "./construction-heat-text.js", builder: "./build-construction-heat.js", batch: "research/2026-12/construction-heat", key: "ch-shortlist" }
+  { text: "./construction-heat-text.js", builder: "./build-construction-heat.js", batch: "research/2026-12/construction-heat", key: "ch-shortlist" },
+  { text: "./kiln-heat-text.js", builder: "./build-kiln-heat.js", batch: "research/2026-12/kiln-heat", key: "kh-shortlist" }
 ];
 const FIELDS = ["t", "addresses", "how", "where", "works", "caution", "upfront", "recurrent", "owners", "equity", "ev", "measure"];
 const llms = read("llms-full.txt"), nav = JSON.parse(read("data/site/nav.json")), share = read("data/site/share.json");

@@ -85,7 +85,7 @@ Read on: [Heat and security: what defence documents see, and what they miss](htt
 
 **Act** 19 documents
 
-Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asia/act/workplace-heat-law/) · [Heat on construction sites](https://beattheheat.asia/construction-heat/) · [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/) · [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/) · [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
+Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asia/act/workplace-heat-law/) · [Heat on construction sites](https://beattheheat.asia/construction-heat/) · [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/) · [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/) · [Heat at brick kilns](https://beattheheat.asia/kiln-heat/) · [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
 
 - [Climate change, heat and health (fact sheet)](https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health) Policy, plan or guidance · World Health Organization · 2026
 - [Confronting the climate and health nexus: lessons from SEWA (case study)](https://www.cgap.org/sites/default/files/publications/Case%20Study_SEWA_Final.pdf) Report or briefing · CGAP · 2026

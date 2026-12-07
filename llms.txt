@@ -216,6 +216,7 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [Heat in markets and street vending](https://beattheheat.asia/market-heat/index.md): Stalls, porters, toilets and shade: a market plan by time of day, an intervention library and a worksheet; first published 2026-11-28
 - [Heat from field to factory](https://beattheheat.asia/cotton-and-heat/index.md): Cotton from field to gin: who can stop work in the heat, and who pays for protection; first published 2026-11-20
 - [Heat on construction sites](https://beattheheat.asia/construction-heat/index.md): From the open slab to the labour camp at night: a site plan, an intervention library and a worksheet; first published 2026-12-07
+- [Heat at brick kilns](https://beattheheat.asia/kiln-heat/index.md): From the moulding ground to the firing top and the huts at night: a kiln plan, an intervention library and a worksheet; first published 2026-12-07
 - [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/index.md): Three levels of assessment, the questions to ask about heat, health, work and infrastructure, and the methods that answer them; first published 2026-12-05
 - [El Niño and smaller cities](https://beattheheat.asia/el-nino-and-cities/index.md): What a smaller Indian city can prepare before its hot season, and how to check people got relief; first published 2026-11-18
 - [The Heat Assembly](https://beattheheat.asia/heat-assembly/index.md): A game for one person or a group: who could use heat protection, and why; first published 2026-11-16

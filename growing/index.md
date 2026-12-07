@@ -5,7 +5,7 @@ updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 153 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 154 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-153 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+154 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -133,6 +133,23 @@ ReviewEach line shows only when its source passed the check; measures without a 
 [Heat on construction sites](https://beattheheat.asia/construction-heat/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20on%20construction%20sites%2C%20zone%20by%20zone&ref=g-construction-heat-1#way-share)
+
+Practical experience contributed · Practical measures
+
+### Heat at brick kilns, zone by zone
+
+Added 7 December 2026 · A setting guide for brick kilns joins those for factories, markets and construction sites 7 December 2026
+
+Why it matters our readingA guide that follows heat across a brick kiln, from the moulding ground and drying field to the firing top and the workers' huts at night, for migrant families paid by the count: a kiln plan, an intervention library with a finder and shortlist, worked examples, what is not yet known, and a one-page worksheet for walking the kiln together.
+
+- South and Southeast Asia
+
+ReviewEach line shows only when its source passed the check; the evidence is thin and the page says so, measures without a checked source are marked proposals requiring validation, and no kiln, owner, contractor or person is named.
+
+[Walk a kiln with the worksheet](https://beattheheat.asia/kiln-heat/worksheet/)
+[Heat at brick kilns](https://beattheheat.asia/kiln-heat/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20at%20brick%20kilns%2C%20zone%20by%20zone&ref=g-kiln-heat-1#way-share)
 
 Interpretation revised · Institutions and plans
 

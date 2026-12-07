@@ -840,7 +840,7 @@ A learning agenda, drawn from the limits the studies above state about themselve
 
 Five of these questions, on pregnancy, newborns, children, mental health and violence against women, are set out with their evidence in a citable brief: [Heat and the health of mothers, children and minds](https://beattheheat.asia/briefs/heat-mothers-children-minds/).
 
-**Gaps by setting.** Each guide to one setting states plainly what is not known there, measure by measure: [Factories](https://beattheheat.asia/factory-heat/#gaps) · [Markets and street vending](https://beattheheat.asia/market-heat/#gaps) · [Cotton, from field to gin](https://beattheheat.asia/cotton-and-heat/#evidence) · [Construction sites](https://beattheheat.asia/construction-heat/#gaps).
+**Gaps by setting.** Each guide to one setting states plainly what is not known there, measure by measure: [Factories](https://beattheheat.asia/factory-heat/#gaps) · [Markets and street vending](https://beattheheat.asia/market-heat/#gaps) · [Cotton, from field to gin](https://beattheheat.asia/cotton-and-heat/#evidence) · [Construction sites](https://beattheheat.asia/construction-heat/#gaps) · [Brick kilns](https://beattheheat.asia/kiln-heat/#gaps).
 
 - The overwhelmed-clinic loop · Advanced, not answered
 
