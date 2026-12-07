@@ -6665,6 +6665,80 @@
     "/understand/corporate-esg/#questions"
    ],
    "links": []
+  },
+  {
+   "id": "g-100x-lens-tools-1",
+   "kind": "tool",
+   "root": "institutions",
+   "added": "2026-12-07",
+   "pr": 443,
+   "title": "Tools on the lens and report pages: from reading to a next step",
+   "why": "A budget officer can find where heat sits in a budget, a lender or an investor where heat enters a loan or a fund, a city team which cooling tier to look at first, a reader how heat follows one food from seed to market, and anyone what a continuity plan for people would add to defence planning. Each of the six report pages now makes a one-page meeting sheet for who you are.",
+   "places": [
+    "region"
+   ],
+   "people": [],
+   "topics": [],
+   "event": {
+    "what": "Twelve pages gain a tool, each suggestion resting on a checked line",
+    "date": "2026-12-07"
+   },
+   "review": "Each suggestion shows only while the line it rests on passes the source check; suggestions and readings are Common Shade's, labelled; no score, rating or recommendation; each tool carries its not-advice note",
+   "pages": [
+    [
+     "/fund/public-finance/",
+     "Public finance and procurement"
+    ],
+    [
+     "/fund/banks-regulators/",
+     "Banks, microfinance and regulators"
+    ],
+    [
+     "/fund/private-capital/",
+     "Private capital and markets"
+    ],
+    [
+     "/understand/cooling-trap/",
+     "The cooling trap"
+    ],
+    [
+     "/understand/food-and-agriculture/",
+     "From seed to plate"
+    ],
+    [
+     "/heat-and-security/",
+     "Heat and security"
+    ],
+    [
+     "/a-livable-future/",
+     "A Livable Future, read for action"
+    ],
+    [
+     "/heat-risk-assessment/",
+     "Assessing a city's heat risk"
+    ],
+    [
+     "/heat-health-risks/",
+     "How heat harms health, read for action"
+    ],
+    [
+     "/cooling-investment-india/",
+     "Cooling India, read for action"
+    ],
+    [
+     "/heat-economic-risk/",
+     "Heat as an economic risk, read for action"
+    ],
+    [
+     "/rising-heat-rising-risk/",
+     "Rising heat across Asia and the Pacific, read for action"
+    ]
+   ],
+   "action": [
+    "Find heat in a budget",
+    "/fund/public-finance/#find-heat"
+   ],
+   "links": []
   }
  ]
 }

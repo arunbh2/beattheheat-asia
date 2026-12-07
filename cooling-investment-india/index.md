@@ -1,7 +1,7 @@
 ---
 title: "Cooling India, read for action"
 url: https://beattheheat.asia/cooling-investment-india/
-updated: 2026-12-05
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -14,6 +14,12 @@ Read for action · World Bank, 2022
 The World Bank's 2022 report on climate investment in India's cooling sector, read for the people who act on it: why cooling decides health, work and food, the goals India set itself, the eight opportunities the report identifies, what each figure is and is not, and every study it cites.
 
 The report: [Climate Investment Opportunities in India's Cooling Sector (PDF)](https://documents1.worldbank.org/curated/en/099920011222212474/pdf/P15743300f4cc10380b9f6051f8e7ed1147.pdf), World Bank, November 2022 (CC BY 3.0 IGO) · [Open Knowledge Repository](https://openknowledge.worldbank.org/handle/10986/38340)
+
+## Use this report in a meeting
+
+Choose who you are. You get findings from the World Bank's report on India's cooling sector (2022) in its own frame, questions to bring, and where Common Shade covers each, on one printable sheet.
+
+With JavaScript on, this section makes a one-page meeting sheet for who you are. Without it, the findings and their limits are in the sections below.
 
 ## Why cooling matters, as the report finds
 

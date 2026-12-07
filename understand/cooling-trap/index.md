@@ -1,7 +1,7 @@
 ---
 title: "The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia"
 url: https://beattheheat.asia/understand/cooling-trap/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -24,6 +24,12 @@ Each line rests on one document, named beside it with its kind: official documen
 - Independent: Independent research: a peer-reviewed study, a field evaluation, a university or a think tank
 
 **Not advice.** These pages read published documents for understanding. They are not agronomic, veterinary, engineering, medical or investment advice: a variety, a coating or a cooling system that worked in one place may not suit another, and local advice comes first.
+
+## Choose a cooling tier for a place
+
+Choose a place and how reliable its power is. The three tiers come back in the order the cooling trap reads them, passive first, each with questions to ask before anything is bought.
+
+With JavaScript on, this section lets you choose a place and see questions for each cooling tier. Without it, the tiers and every line they rest on are in the table below.
 
 ## Three tiers of cooling
 

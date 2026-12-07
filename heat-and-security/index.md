@@ -1,7 +1,7 @@
 ---
 title: "Heat and security: what defence documents see, and what they miss"
 url: https://beattheheat.asia/heat-and-security/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -12,6 +12,12 @@ Understand · Heat as continuity failure
 # Heat and security: what defence documents see, and what they miss
 
 Defence and intelligence agencies now write about extreme heat. Read in their own words, their documents follow heat through troops, aircraft, power grids and the chains that link one failure to the next. Read beside the people who live with heat every day, they also show what these models do not yet see.
+
+## What a continuity plan for people would add
+
+Choose a system. The documents' own planning comes first, in their checked words; then Common Shade's reading of what a plan built around the people who live with heat would add.
+
+With JavaScript on, this section lets you choose a system and set what the documents plan beside what a plan for people would add. Without it, the documents' lines are in the sections below, and the reading is in "What they do not yet see".
 
 ## People in uniform, and the limits of the body
 

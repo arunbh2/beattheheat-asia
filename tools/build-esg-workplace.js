@@ -149,3 +149,4 @@ module.exports = function build({ page, write, esc, ROOT }) {
 };
 module.exports.documents = documents;
 module.exports.PRACTICAL = PRACTICAL;
+module.exports.APPLIES_CSS = APPLIES_CSS;

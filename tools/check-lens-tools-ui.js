@@ -1,0 +1,47 @@
+#!/usr/bin/env node
+// Common Shade: checks the remaining Phase 3 tools in a browser at 390px (tools/build-lens-tools.js): on one page of each
+// kind, a choice shows grouped suggestions with the checked line each rests on and the tool's note; the choice lives in
+// the address and survives a reload; the print view keeps the result only; without JavaScript the section says so and
+// the page's lines stay listed; nothing scrolls sideways and there are no script errors. Needs the local server on 8765
+// (check-all starts one).
+"use strict";
+const { chromium } = require("playwright");
+const B = process.env.BASE || "http://localhost:8765";
+let fails = 0; const ok = (c, m) => { console.log(`  ${c ? "ok  " : "FAIL"} ${m}`); if (!c) fails++; };
+const CASES = [
+  ["/fund/public-finance/", "find-heat", { level: "city" }, /urban heat/, /Not advice/],
+  ["/fund/private-capital/", "where-heat-enters", { role: "investor" }, /real assets/, /Not advice/],
+  ["/understand/cooling-trap/", "choose-tier", { place: "informal", power: "cuts" }, /made homes hotter/, /Passive envelope/],
+  ["/understand/food-and-agriculture/", "follow-a-crop", { food: "dairy" }, /Murrah/, /storage and cold chains/],
+  ["/heat-and-security/", "continuity", { system: "grid" }, /chain reactions/, /Common Shade's reading/],
+  ["/heat-health-risks/", "in-a-meeting", { role: "health" }, /newborns/, /Questions to bring/],
+];
+(async () => {
+  const b = await chromium.launch(), ctx = await b.newContext({ viewport: { width: 390, height: 900 } }), errs = [];
+  for (const [url, id, choice, hit, also] of CASES) {
+    const p = await ctx.newPage(); p.on("pageerror", e => errs.push(`${url}: ${e.message}`));
+    await p.goto(B + url, { waitUntil: "load" });
+    const out = () => p.textContent(`#${id} [data-lt-out]`);
+    ok(await p.isVisible(`#${id} [data-lt] form`) && !(await p.isVisible(`#${id} [data-lt-nojs]`)), `${url}: with JavaScript the form shows and the note hides`);
+    for (const [k, v] of Object.entries(choice)) await p.selectOption(`#${id} [name="${k}"]`, v);
+    const t = await out();
+    ok(hit.test(t) && also.test(t), `${url}: the choice shows its suggestions and checked lines`);
+    ok(await p.$$eval(`#${id} .lt-res a[target="_blank"]`, a => a.length) > 0, `${url}: each line links its checked source`);
+    ok(Object.entries(choice).every(([k, v]) => new URL(p.url()).searchParams.get(k) === v) && p.url().endsWith(`#${id}`), `${url}: the choice is kept in the address`);
+    await p.reload({ waitUntil: "load" });
+    ok(hit.test(await out()), `${url}: a reload restores the result from the address`);
+    await p.evaluate(() => document.documentElement.classList.add("lt-print")); await p.emulateMedia({ media: "print" });
+    const v = await p.evaluate(i => { const s = q => { const e = document.querySelector(q); return !!e && getComputedStyle(e).display !== "none"; }; return { res: s(".lt-res"), form: s(`#${i} form`), h1: s("h1"), acts: s(".wl-acts") }; }, id);
+    ok(v.res && !v.form && !v.h1 && !v.acts, `${url}: the print view keeps the result only`);
+    await p.emulateMedia({ media: "screen" }); await p.evaluate(() => document.documentElement.classList.remove("lt-print"));
+    ok(await p.evaluate(() => document.documentElement.scrollWidth) <= 390, `${url}: no sideways scroll at 390px`);
+    await p.close();
+  }
+  ok(errs.length === 0, `no script errors${errs.length ? ": " + errs.join("; ") : ""}`);
+  const nj = await b.newContext({ javaScriptEnabled: false, viewport: { width: 390, height: 900 } }), q = await nj.newPage();
+  await q.goto(B + "/fund/public-finance/", { waitUntil: "load" });
+  ok(await q.isVisible("[data-lt-nojs]") && !(await q.isVisible("[data-lt] form")) && await q.isVisible("#snapshot"), "without JavaScript the section says so and the lines stay listed");
+  await b.close();
+  console.log(fails ? `lens tools UI check: ${fails} failing` : "lens tools UI check passed");
+  process.exit(fails ? 1 : 0);
+})().catch(e => { console.error(e); process.exit(1); });

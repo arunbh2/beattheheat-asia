@@ -1,7 +1,7 @@
 ---
 title: "Heat as an economic risk, read for action"
 url: https://beattheheat.asia/heat-economic-risk/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -21,6 +21,12 @@ Six documents from insurance, development finance, economics and consulting read
 - [The Growth Effects of Natural Disasters: Evidence From A Novel Global Dataset Over 1970-2023](https://www.imf.org/en/publications/wp/issues/2026/06/05/the-growth-effects-of-natural-disasters-evidence-from-a-novel-global-dataset-over-1970-2023-576571) IMF Working Paper 2026/106, June 2026 (the authors' views, not necessarily the IMF's)
 - [Rising Temperature, Nuanced Effects: Evidence from Seasonal and Sectoral Data](https://www.imf.org/-/media/files/publications/wp/2024/english/wpiea2024202-print-pdf.pdf) IMF Working Paper 2024/202, September 2024 (the authors' views, not necessarily the IMF's)
 - [Addressing India's climate adaptation gap](https://www.mckinsey.com/mgi/media-center/addressing-indias-climate-adaptation-gap) McKinsey Global Institute, February 2026 (first published in Mint), drawing on its December 2025 report Advancing adaptation
+
+## Use this report in a meeting
+
+Choose who you are. You get findings from the economic risk reports read on this page (World Economic Forum, IMF, McKinsey Global Institute, 2024 to 2026) in its own frame, questions to bring, and where Common Shade covers each, on one printable sheet.
+
+With JavaScript on, this section makes a one-page meeting sheet for who you are. Without it, the findings and their limits are in the sections below.
 
 ## The world, as the insurance report finds
 

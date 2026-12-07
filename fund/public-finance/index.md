@@ -1,7 +1,7 @@
 ---
 title: "Public finance and extreme heat: what budgets show, and what they do not yet see"
 url: https://beattheheat.asia/fund/public-finance/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -24,6 +24,12 @@ Each line rests on one document, named beside it with its kind: official documen
 - Independent: Independent research: a university, a think tank, an association or the press
 
 **Not advice.** These pages read published documents for understanding. They are not financial, legal, regulatory, credit or investment advice, and nothing here is an offer, a rating or a recommendation to buy, lend or insure.
+
+## Find heat in a budget
+
+Choose the budget you are reading. Each suggestion names a place in a budget where heat can sit, and the checked line that shows why it is worth looking there.
+
+With JavaScript on, this section lets you choose a budget and see where heat can sit in it. Without it, every line it rests on is listed in the sections below.
 
 ## Where heat sits in public finance, place by place
 
