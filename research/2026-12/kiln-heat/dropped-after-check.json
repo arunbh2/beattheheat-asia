@@ -1,0 +1,21 @@
+[
+ {
+  "id": "c-kh-cambodia",
+  "where": "Understand; core temperature",
+  "text": "A pilot in the Cambodian brick sector measured workers' core temperature through the working day.",
+  "missing": [
+   "cambodia: \"core temperature\"",
+   "cambodia: \"Cambodia\""
+  ]
+ },
+ {
+  "id": "c-kh-trial",
+  "where": "Library; tested together",
+  "text": "A trial registered in Bangladesh tests workplace measures at brick kilns, including shaded rest, water and breaks in the hottest period.",
+  "missing": [
+   "trial: \"kiln\"",
+   "trial: \"shade\"",
+   "trial: \"water\""
+  ]
+ }
+]

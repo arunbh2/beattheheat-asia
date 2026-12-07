@@ -13596,8 +13596,8 @@
   "changed": "2026-12-04"
  },
  "/act/": {
-  "hash": "e1acd95edfd8c21a",
-  "changed": "2026-12-06"
+  "hash": "d50ea33a9ccb8e5e",
+  "changed": "2026-12-07"
  },
  "/act/workplace-heat-law/": {
   "hash": "8ae83d48b81cfb05",
@@ -13787,6 +13787,14 @@
   "hash": "ba32b0da7ddbe14b",
   "changed": "2026-12-07"
  },
+ "/construction-heat/": {
+  "hash": "45dba44315973e33",
+  "changed": "2026-12-07"
+ },
+ "/construction-heat/worksheet/": {
+  "hash": "0eccbb606db4743a",
+  "changed": "2026-10-01"
+ },
  "/cooling-investment-india/": {
   "hash": "6e6295635a2e9678",
   "changed": "2026-12-07"
@@ -13844,7 +13852,7 @@
   "changed": "2026-12-02"
  },
  "/evidence-map/": {
-  "hash": "a7236b2196faf7a8",
+  "hash": "b0af77aaac53e147",
   "changed": "2026-12-07"
  },
  "/evidence/": {
@@ -13864,7 +13872,7 @@
   "changed": "2026-12-04"
  },
  "/for-ai/": {
-  "hash": "0d912646a0ed23fa",
+  "hash": "fd4566824c4bf383",
   "changed": "2026-12-07"
  },
  "/fund/": {
@@ -13888,7 +13896,7 @@
   "changed": "2026-12-06"
  },
  "/growing/": {
-  "hash": "2c4b3982fbf45070",
+  "hash": "8e8778ddbd6e7e55",
   "changed": "2026-12-07"
  },
  "/guide/": {
@@ -15392,8 +15400,8 @@
   "changed": "2026-11-30"
  },
  "/news/": {
-  "hash": "d4577615376106b4",
-  "changed": "2026-12-06"
+  "hash": "f158210fc01745c3",
+  "changed": "2026-12-07"
  },
  "/opportunities/": {
   "hash": "a5f852de1bd3e170",
@@ -15608,16 +15616,16 @@
   "changed": "2026-12-04"
  },
  "/plan/": {
-  "hash": "ada92eb66596d056",
-  "changed": "2026-12-05"
+  "hash": "a18f46b03604983c",
+  "changed": "2026-12-07"
  },
  "/practical-actions/": {
-  "hash": "f7490e3d31a88f22",
-  "changed": "2026-12-05"
+  "hash": "c690b8596813aede",
+  "changed": "2026-12-07"
  },
  "/practical/": {
-  "hash": "d18acfc4276b033f",
-  "changed": "2026-12-06"
+  "hash": "b658f5fc6f8b9e75",
+  "changed": "2026-12-07"
  },
  "/print/": {
   "hash": "d9eabbafe7da567d",
@@ -15920,8 +15928,8 @@
   "changed": "2026-12-06"
  },
  "/sources/": {
-  "hash": "f4f9bd42343f989b",
-  "changed": "2026-12-06"
+  "hash": "86d29cdf3a9f636f",
+  "changed": "2026-12-07"
  },
  "/sources/open-data/": {
   "hash": "23b29c66c74e3383",

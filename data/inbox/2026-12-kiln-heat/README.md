@@ -1,0 +1,5 @@
+# Heat at brick kilns, December 2026: sources to check
+
+Staged by research/2026-12/kiln-heat/stage.js from claims.json. Run .github/workflows/verify-sources.yml with
+`2026-12-kiln-heat`; it fills link-check.json and _excerpts.json. Nothing here is published; pages only use a
+claim when every term it rests on was found on its source.

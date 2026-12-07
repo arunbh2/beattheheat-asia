@@ -1,0 +1,183 @@
+[
+ {
+  "id": "src-kh-chennai",
+  "type": "source",
+  "keys": [
+   "chennai"
+  ],
+  "title": "Climate change-induced heat risks for migrant populations working at brick kilns in India: a transdisciplinary approach",
+  "publisher": "International Journal of Biometeorology",
+  "year": 2018,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5854725/fullTextXML",
+  "kind": "study",
+  "where": "India",
+  "expect": [
+   "brick kiln",
+   "0.58 clo for the churidar to 0.96 clo for a sari with a protective shirt and towel on the head",
+   "Men usually wear a shirt and trousers with an average clothing insulation of 0.61 clo",
+   "clothing adds further heat stress in particular for females",
+   "There is typically a lack of basic facilities, such as access to clean drinking water and sanitation",
+   "Families, including young children, work in harsh, low-paying conditions, commonly compensated piece by piece",
+   "local contractor",
+   "lump sum the worker gets in advance",
+   "Every 2 days, they are turned over to facilitate uniform drying",
+   "the kiln is later sealed to keep the heat inside"
+  ],
+  "claims": [
+   "c-kh-clothes",
+   "c-kh-facilities",
+   "c-kh-families",
+   "c-kh-advance",
+   "c-kh-steps"
+  ],
+  "archive": "https://web.archive.org/web/20261129062111/https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5854725/fullTextXML",
+  "note": "Staged from the kiln heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-kh-bengal",
+  "type": "source",
+  "keys": [
+   "bengal"
+  ],
+  "title": "Effects of occupational heat exposure on female brick workers in West Bengal, India",
+  "publisher": "Global Health Action",
+  "year": 2014,
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3914028/",
+  "kind": "study",
+  "where": "India",
+  "expect": [
+   "brick",
+   "three brickfields of West Bengal",
+   "rest for 10–15 min in the shades of the trees",
+   "worked until they were fully exhausted",
+   "male counterparts go back to take rest, but the female workers have to manage their children and cook food",
+   "slow down their working speed and increase their cycle time",
+   "radiation and convection",
+   "brick carriers"
+  ],
+  "claims": [
+   "c-kh-rest",
+   "c-kh-care",
+   "c-kh-pace",
+   "c-kh-radiant"
+  ],
+  "note": "Staged from the kiln heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261207133707/https://pmc.ncbi.nlm.nih.gov/articles/PMC3914028/"
+ },
+ {
+  "id": "src-kh-toilets",
+  "type": "source",
+  "keys": [
+   "toilets"
+  ],
+  "title": "Heat stress and inadequate sanitary facilities at workplaces: an occupational health concern for women?",
+  "publisher": "Global Health Action",
+  "year": 2016,
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5025522/",
+  "kind": "study",
+  "where": "India",
+  "expect": [
+   "sanitary facilities",
+   "genitourinary",
+   "brick",
+   "dehydration"
+  ],
+  "claims": [
+   "c-kh-toilets"
+  ],
+  "archive": "https://web.archive.org/web/20231118090730/http://ncbi.nlm.nih.gov/pmc/articles/PMC5025522/",
+  "note": "Staged from the kiln heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-kh-nepal-survey",
+  "type": "source",
+  "keys": [
+   "nepal-survey"
+  ],
+  "title": "Joint press release of the CBS, ILO and UNICEF on the brick kilns survey in Nepal",
+  "publisher": "International Labour Organization, UNICEF and Central Bureau of Statistics, Nepal",
+  "year": 2020,
+  "url": "https://www.ilo.org/kathmandu/info/public/pr/WCMS_767696/lang--en/index.htm",
+  "kind": "survey",
+  "where": "Nepal",
+  "expect": [
+   "brick kilns",
+   "34,593",
+   "children",
+   "advance"
+  ],
+  "claims": [
+   "c-kh-nepal-children",
+   "c-kh-nepal-advance"
+  ],
+  "archive": "https://web.archive.org/web/20240226091215/http://www.ilo.org/kathmandu/info/public/pr/WCMS_767696/lang--en/index.htm",
+  "note": "Staged from the kiln heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-kh-cambodia",
+  "type": "source",
+  "keys": [
+   "cambodia"
+  ],
+  "title": "Thermal Working Paper 1: Heat stress in the Cambodian brick sector",
+  "publisher": "Royal Holloway, University of London",
+  "year": 2024,
+  "url": "https://pure.royalholloway.ac.uk/files/58985512/Brick_Kiln_Thermal_Working_Paper_V2.pdf",
+  "kind": "study",
+  "where": "Cambodia",
+  "expect": [
+   "brick",
+   "Cambodia",
+   "core temperature"
+  ],
+  "claims": [
+   "c-kh-cambodia"
+  ],
+  "note": "Staged from the kiln heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-kh-trial",
+  "type": "source",
+  "keys": [
+   "trial"
+  ],
+  "title": "Trial registration: workplace measures against heat at brick kilns in Bangladesh (ISRCTN53918811)",
+  "publisher": "ISRCTN registry",
+  "year": 2025,
+  "url": "https://www.isrctn.com/ISRCTN53918811",
+  "kind": "trial protocol",
+  "where": "Bangladesh",
+  "expect": [
+   "kiln",
+   "Bangladesh",
+   "shade",
+   "water"
+  ],
+  "claims": [
+   "c-kh-trial"
+  ],
+  "note": "Staged from the kiln heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261207133409/https://www.isrctn.com/holding"
+ },
+ {
+  "id": "src-kh-andhra",
+  "type": "source",
+  "keys": [
+   "andhra"
+  ],
+  "title": "Heat-related illness among fire clay brick workers in Andhra Pradesh",
+  "publisher": "International Journal of Community Medicine and Public Health",
+  "year": 2024,
+  "url": "https://www.ijcmph.com/index.php/ijcmph/article/download/14286/8581/70406",
+  "kind": "study",
+  "where": "India",
+  "expect": [
+   "brick",
+   "heat-related illness"
+  ],
+  "claims": [
+   "c-kh-andhra"
+  ],
+  "note": "Staged from the kiln heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ }
+]
