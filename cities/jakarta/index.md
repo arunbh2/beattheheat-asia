@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Jakarta: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/jakarta/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -166,13 +166,13 @@ Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms]
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Jakarta. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-- Drinking water points: **7** (amenity=drinking_water or water_point)
-- Public toilets: **26** (amenity=toilets)
-- Shelters: **7** (amenity=shelter)
-- Parks: **201** (leisure=park)
-- Hospitals and clinics: **410** (amenity=hospital or clinic)
+- Drinking water points: **9** (amenity=drinking_water or water_point)
+- Public toilets: **28** (amenity=toilets)
+- Shelters: **9** (amenity=shelter)
+- Parks: **200** (leisure=park)
+- Hospitals and clinics: **408** (amenity=hospital or clinic)
 
-Map as of 24 July 2026, within 5 km of the centre.
+Map as of 6 December 2026, within 5 km of the centre.
 
 What it misses
 

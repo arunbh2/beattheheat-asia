@@ -87,6 +87,28 @@ ok(read("understand/index.html").includes(`href="/${T.ESG.slug}/"`) && read("act
   ok(read("llms-full.txt").includes(T.APPLIES_MD), "llms-full.txt describes the tool in the same words", BUILD);
 }
 
+// "Questions to ask about heat" (understand/corporate-esg/questions-core.js): each question rests on a checked line, buyers
+// and investors come first, a rule's questions show only for that rule, and the page passes in exactly the questions whose
+// line passed
+{
+  const K = require("../understand/corporate-esg/questions-core.js"), Q = T.ASK, esg = T.gate(T.ALL_ESG()).shown;
+  const keys = new Set(T.ALL_ESG().flatMap(c => [c.key, c.over]).filter(Boolean)), roles = Q.role.map(r => r[0]), rules = Q.rule.map(r => r[0]);
+  const orphan = Q.list.filter(([role, rule, k]) => !keys.has(k) || !roles.includes(role) || (rule && !rules.includes(rule)));
+  ok(!orphan.length, `every question names a line on the ESG page, a known role and a known rule${orphan.length ? `; not: ${orphan[0][3].slice(0, 50)}` : ""}`, "use a key from tools/esg-workplace-text.js in ASK.list");
+  ok(roles[0] === "buyer" && roles[1] === "investor" && roles.every(r => Q.list.some(q => q[0] === r)), "buyers and investors come first, and every role has questions (the owner's choice, 7 December 2026)");
+  const fx = [{ role: "buyer", rule: null, text: "a" }, { role: "buyer", rule: "eu", text: "b" }, { role: "investor", rule: null, text: "c" }];
+  const p1 = K.pick(fx, { role: "buyer", rule: "unknown" }), p2 = K.pick(fx, { role: "buyer", rule: "eu" });
+  ok(p1.list.map(x => x.text).join() === "a" && p1.other === 1 && p2.list.map(x => x.text).join() === "a,b" && !K.pick(fx, { role: "" }).ok, "a rule's questions show only when that rule is chosen; no role shows nothing", "keep pick() in understand/corporate-esg/questions-core.js");
+  ok(K.clean({ role: "x", rule: "y" }, roles, rules).rule === "unknown" && K.clean({ role: "x" }, roles, rules).role === "", "an unknown choice is cleaned");
+  ok(/Why ask this: B/.test(K.plain([{ text: "Q", basis: { text: "B", src: null } }], "H", "Why ask this")), "the copied text keeps the line each question rests on");
+  const H = read(`${T.ESG.slug}/index.html`), m = H.match(/window\.ASKDATA=(\{[\s\S]*?\});<\/script>/), data = m ? JSON.parse(m[1]) : null;
+  const want = Q.list.filter(([, , k]) => esg.some(c => c.key === k || c.over === k));
+  ok(data && data.list.length === want.length && data.list.every(q => esg.some(c => c.text === q.basis.text)) && data.note === T.NOT_INVEST, `the page passes in exactly the questions whose line passed (${want.length} of ${Q.list.length}), each with that line, and the not-investment-advice note`, BUILD);
+  ok(H.indexOf(`id="${Q.id}"`) > 0 && H.indexOf(`id="${Q.id}"`) < H.indexOf('id="plain-english"') && H.includes("data-ask-nojs") && H.includes("questions-core.js"), "the ESG page carries the tool first, with its scripts and a no-JavaScript note", BUILD);
+  ok(!/\b(score|scored|rank|ranked|grade|compliant)\b/i.test(JSON.stringify(Q)) && !/\b(apple|nike|h&m|zara|gap inc|primark|walmart|adidas)\b/i.test(JSON.stringify(Q)), "the questions name no company and give no score", "reword ASK in tools/esg-workplace-text.js");
+  ok(read("llms-full.txt").includes(T.ASK_MD), "llms-full.txt describes the questions tool in the same words", BUILD);
+}
+
 // llms-full.txt carries the same words
 const L = read("llms-full.txt"), lw = T.gate(T.ALL()).shown.filter(c => !L.includes(c.text));
 ok(L.includes(`## ${T.ESG.title}`) && L.includes(`## ${T.LAW.title}`) && !lw.length && L.includes(T.NOT_LEGAL) && L.includes(T.NOT_INVEST), "llms-full.txt carries both pages' lines and notes word for word", BUILD);
@@ -98,7 +120,7 @@ ok(!!rec === dated, rec ? "the Malaysia Signals record stands on its checked dat
 ok(!rec || (rec.date === "2026-09-24" && rec.topics.includes("labour") && !/\btop\b|leading/i.test(rec.summary)), "the record is dated 24 September 2026, under Labour and cities, and ranks no firm");
 
 // voice: no em dashes, should or must, ranking or wrongdoing words, no named people
-const own = [JSON.stringify(T.APPLIES), T.APPLIES_MD, T.ESG.title, T.ESG.lede, T.ESG.desc, T.LAW.title, T.LAW.lede, T.LAW.desc, T.NOT_INVEST, T.NOT_LEGAL, T.HEAT_INDEX, ...T.PRIMER.flat(), ...T.KINDS.flat(),
+const own = [JSON.stringify(T.APPLIES), T.APPLIES_MD, JSON.stringify(T.ASK), T.ASK_MD, T.ESG.title, T.ESG.lede, T.ESG.desc, T.LAW.title, T.LAW.lede, T.LAW.desc, T.NOT_INVEST, T.NOT_LEGAL, T.HEAT_INDEX, ...T.PRIMER.flat(), ...T.KINDS.flat(),
   ...T.ALL().map(c => c.text), ...T.ESG_READING.map(([t]) => t), ...T.LAW_READING.map(([t]) => t), ...T.ESG_PROPOSALS, ...T.LAW_PROPOSALS, ...T.ESG_LIMITS, ...T.LAW_LIMITS,
   ...T.ESG_SECTIONS.concat(T.LAW_SECTIONS).flatMap(s => [s.h, s.lede])].join(" ");
 ok(!/—|\bshould\b|\bmust\b/i.test(own), "no em dashes, should or must in the pages' own words", "reword in tools/esg-workplace-text.js");

@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Singapore: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/singapore/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -131,7 +131,7 @@ Actions that break the vicious cycles tied to this city, grouped by how soon the
 
 Headlines that name Singapore and speak of heat or El Niño, in English or the city's own language, as each outlet published them. Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.
 
-Not found yet: no headline in the last two weeks names Singapore and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+- [Singapore year - end winter unlikely to be affected by El Nino : Experts – Asia News Network](https://asianews.network/singapores-year-end-winter-unlikely-to-be-affected-by-el-nino-experts/) asianews.network · 2026-11-30
 
 List last changed 2026-12-06. Checked every six hours. [All heat news](https://beattheheat.asia/news/).
 

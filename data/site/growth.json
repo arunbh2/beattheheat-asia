@@ -6637,6 +6637,34 @@
     "/act/workplace-heat-law/#what-applies"
    ],
    "links": []
+  },
+  {
+   "id": "g-100x-esg-questions-1",
+   "kind": "tool",
+   "root": "institutions",
+   "added": "2026-12-07",
+   "pr": 442,
+   "title": "Questions to ask about heat: the ESG guide turned into a tool",
+   "why": "A buyer or an investor who has read the ESG guide can now take it into a conversation: choose who you are and the reporting rule a company works under, and get questions to put to a supplier or a company, each shown with the checked line it rests on. Buyers and investors come first; unions and journalists follow.",
+   "places": [],
+   "people": [],
+   "topics": [],
+   "event": {
+    "what": "A questions tool on the corporate ESG guide",
+    "date": "2026-12-07"
+   },
+   "review": "Each question shows only while the line it rests on passes the source check; the questions are Common Shade's, labelled; no company is named or rated; not investment advice",
+   "pages": [
+    [
+     "/understand/corporate-esg/",
+     "Corporate ESG and supply chains: who counts heat?"
+    ]
+   ],
+   "action": [
+    "Find questions to ask about heat",
+    "/understand/corporate-esg/#questions"
+   ],
+   "links": []
   }
  ]
 }

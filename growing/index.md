@@ -5,7 +5,7 @@ updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 147 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 148 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-147 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+148 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -33,6 +33,21 @@ ReviewDraws only on lines whose terms were found; the matching is Common Shade's
 [Workplace heat law in Asia: a practical guide](https://beattheheat.asia/act/workplace-heat-law/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=What%20applies%20to%20my%20workplace%3A%20the%20heat%20law%20guide%20turned%20into%20a%20tool&ref=g-100x-law-tool-1#way-share)
+
+Tool improved · Institutions and plans
+
+### Questions to ask about heat: the ESG guide turned into a tool
+
+Added 7 December 2026 · A questions tool on the corporate ESG guide 7 December 2026
+
+Why it matters our readingA buyer or an investor who has read the ESG guide can now take it into a conversation: choose who you are and the reporting rule a company works under, and get questions to put to a supplier or a company, each shown with the checked line it rests on. Buyers and investors come first; unions and journalists follow.
+
+ReviewEach question shows only while the line it rests on passes the source check; the questions are Common Shade's, labelled; no company is named or rated; not investment advice.
+
+[Find questions to ask about heat](https://beattheheat.asia/understand/corporate-esg/#questions)
+[Corporate ESG and supply chains: who counts heat?](https://beattheheat.asia/understand/corporate-esg/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Questions%20to%20ask%20about%20heat%3A%20the%20ESG%20guide%20turned%20into%20a%20tool&ref=g-100x-esg-questions-1#way-share)
 
 Interpretation revised · Institutions and plans
 

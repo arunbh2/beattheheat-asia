@@ -1,0 +1,10 @@
+.wl-form{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:var(--s-3);margin:var(--s-3) 0}
+.wl-form label{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:var(--fs-14);line-height:1.4}
+.wl-form select{min-height:44px;max-width:100%;font:inherit;font-weight:400;font-size:var(--fs-16);padding:6px 10px;border:1px solid var(--line-strong);border-radius:var(--r-sm);background:#fff;color:var(--ink)}
+.wl-res{margin-top:var(--s-3)}
+.wl-h{font-family:var(--font-body);font-weight:700;font-size:var(--fs-18);line-height:1.15;text-transform:none;margin:var(--s-4) 0 var(--s-2)}
+.wl-other{margin-top:var(--s-4)}.wl-other>summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.wl-acts{display:flex;flex-wrap:wrap;gap:var(--s-2);align-items:center;margin-top:var(--s-3)}
+.wl-lab{margin-top:var(--s-3)}
+.ask-list{padding-left:22px;margin:var(--s-2) 0 var(--s-3)}.ask-list>li+li{margin-top:var(--s-3)}.ask-q{font-weight:700}
+@media print{html.wl-print .wbh>:not(.wl-tool),html.wl-print .wl-tool>:not([data-wl]):not([data-ask]),html.wl-print .wl-tool form,html.wl-print .wl-acts{display:none!important}html.wl-print .wl-other{display:block}html.wl-print .wl-other>*{display:block}}
