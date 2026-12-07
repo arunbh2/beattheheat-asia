@@ -48,6 +48,16 @@
   "https://www.ijcmph.com/index.php/ijcmph/article/download/14286/8581/70406": {
    "brick": true,
    "heat-related illness": true
+  },
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3914028/": {
+   "brick": true,
+   "three brickfields of West Bengal": true,
+   "rest for 10–15 min in the shades of the trees": true,
+   "worked until they were fully exhausted": true,
+   "male counterparts go back to take rest, but the female workers have to manage their children and cook food": true,
+   "slow down their working speed and increase their cycle time": true,
+   "radiation and convection": true,
+   "brick carriers": true
   }
  },
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5854725/fullTextXML": "FAIL",
@@ -56,5 +66,6 @@
  "https://www.ilo.org/kathmandu/info/public/pr/WCMS_767696/lang--en/index.htm": "OK",
  "https://pure.royalholloway.ac.uk/files/58985512/Brick_Kiln_Thermal_Working_Paper_V2.pdf": "BLOCKED",
  "https://www.isrctn.com/ISRCTN53918811": "OK",
- "https://www.ijcmph.com/index.php/ijcmph/article/download/14286/8581/70406": "OK"
+ "https://www.ijcmph.com/index.php/ijcmph/article/download/14286/8581/70406": "OK",
+ "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3914028/": "REDIRECT"
 }
