@@ -61,6 +61,32 @@ ok(grp("/understand/").items.some(i => i[0] === `/${T.ESG.slug}/` && i[3] === 2)
 ok(grp("/act/").items.some(i => i[0] === `/${T.LAW.slug}/` && i[3] === 2), "the workplace guide is tier 2 in Act (data/site/nav.json)", "add it to the Act group's items with tier 2");
 ok(read("understand/index.html").includes(`href="/${T.ESG.slug}/"`) && read("act/index.html").includes(`href="/${T.LAW.slug}/"`), "each hub page lists its page", BUILD);
 
+// "What applies to my workplace" (act/workplace-heat-law/applies-core.js): every law line carries a fit, the page passes in
+// only the checked lines, one country at a time, no score, and gaps describe the lines
+{
+  const K = require("../act/workplace-heat-law/applies-core.js"), A = T.APPLIES, codes = Object.keys(A.countries);
+  const law = T.gate(T.ALL_LAW()).shown, badFit = law.filter(c => !c.fit || !(c.fit.at === "all" || codes.includes(c.fit.at)) || !["any", "outdoor", "indoor"].includes(c.fit.where) || !c.fit.who.every(w => ["any", "employee", "platform", "informal"].includes(w)));
+  ok(!badFit.length, `every checked law line carries a fit with a known country, place and arrangement${badFit.length ? `; not: ${badFit[0].text.slice(0, 50)}` : ""}`, "add fit: F(at, where, who, names) to the line in tools/esg-workplace-text.js");
+  const L = (at, where, who, names = []) => ({ text: `${at}-${where}-${who}`, at, where, who: [].concat(who), names });
+  const fx = [L("aa", "any", "employee", ["measure"]), L("aa", "indoor", "employee"), L("aa", "any", "platform"), L("bb", "outdoor", "employee", ["pay"]), L("all", "any", "any", ["measure"]), L("all", "any", "any", ["context"]), L("all", "any", "platform")];
+  const r1 = K.match(fx, { c: "aa", where: "outdoor", who: "contract" });
+  ok(r1.ok && r1.hit.map(l => l.text).join() === "aa-any-employee" && r1.other.length === 2 && r1.gaps.includes("contract") && r1.gaps.includes("outdoor") && r1.gaps.includes("pay") && !r1.gaps.includes("measure"),
+    "a contract worker outdoors reads the employees' lines, with the contract, outdoor and pay gaps, and the rest listed as other lines", "keep match() in act/workplace-heat-law/applies-core.js");
+  ok(!r1.hit.concat(r1.other).some(l => l.at === "bb") && !r1.across.some(l => l.names.includes("context")), "one country at a time, and a figure that is not a rule stays out");
+  const r2 = K.match(fx, { c: "aa", where: "indoor", who: "platform" });
+  ok(r2.hit.map(l => l.text).join() === "aa-any-platform" && !r2.gaps.includes("platform") && r2.across.some(l => l.text === "all-any-platform"), "a platform worker sees the lines that name platform workers, with no platform gap");
+  ok(!K.match(fx, { c: "aa", where: "", who: "employee" }).ok && K.clean({ c: "zz", where: "moon", who: "x" }, ["aa"]).c === "", "an incomplete or unknown choice shows nothing and is cleaned");
+  const H = read(`${T.LAW.slug}/index.html`), m = H.match(/window\.WLAW=(\{[\s\S]*?\});<\/script>/), data = m ? JSON.parse(m[1]) : null;
+  ok(data && data.lines.length === law.length && data.lines.every(l => law.some(c => c.text === l.text)) && data.note === T.NOT_LEGAL, `the page passes in exactly the checked lines (${law.length}) and the not-legal-advice note`, BUILD);
+  ok(data && data.lines.every(l => !l.src || l.src.url) && Object.keys(data.words.countries).every(k => law.some(c => c.fit.at === k)), "the tool offers only countries with a checked line, and links a source only once it passed", BUILD);
+  ok(H.indexOf(`id="${A.id}"`) > 0 && H.indexOf(`id="${A.id}"`) < H.indexOf('id="kinds"') && H.includes("data-wl-nojs") && H.includes("applies-core.js") && H.includes("applies.js"), "the law page carries the tool first, with its scripts and a no-JavaScript note", BUILD);
+  const gl = Object.values(A.gaps).flatMap(([, l]) => l).map(([u]) => u).filter(u => !fs.existsSync(path.join(ROOT, u.replace(/^\//, ""), "index.html")));
+  ok(!gl.length && /not the country's law/.test(A.gapLabel) && Object.values(A.gaps).every(([t]) => /\b(no line|none of the matching lines|whether)\b/i.test(t)), `the gaps link published pages and describe the lines, not the law${gl.length ? `; dead: ${gl.join(", ")}` : ""}`);
+  const words = JSON.stringify(A);
+  ok(!/\b(score|scored|rating|rated|rank|ranked|grade|compliant|non-compliant)\b/i.test(words), "the tool's words give no score, rating or verdict", "reword APPLIES in tools/esg-workplace-text.js");
+  ok(read("llms-full.txt").includes(T.APPLIES_MD), "llms-full.txt describes the tool in the same words", BUILD);
+}
+
 // llms-full.txt carries the same words
 const L = read("llms-full.txt"), lw = T.gate(T.ALL()).shown.filter(c => !L.includes(c.text));
 ok(L.includes(`## ${T.ESG.title}`) && L.includes(`## ${T.LAW.title}`) && !lw.length && L.includes(T.NOT_LEGAL) && L.includes(T.NOT_INVEST), "llms-full.txt carries both pages' lines and notes word for word", BUILD);
@@ -72,7 +98,7 @@ ok(!!rec === dated, rec ? "the Malaysia Signals record stands on its checked dat
 ok(!rec || (rec.date === "2026-09-24" && rec.topics.includes("labour") && !/\btop\b|leading/i.test(rec.summary)), "the record is dated 24 September 2026, under Labour and cities, and ranks no firm");
 
 // voice: no em dashes, should or must, ranking or wrongdoing words, no named people
-const own = [T.ESG.title, T.ESG.lede, T.ESG.desc, T.LAW.title, T.LAW.lede, T.LAW.desc, T.NOT_INVEST, T.NOT_LEGAL, T.HEAT_INDEX, ...T.PRIMER.flat(), ...T.KINDS.flat(),
+const own = [JSON.stringify(T.APPLIES), T.APPLIES_MD, T.ESG.title, T.ESG.lede, T.ESG.desc, T.LAW.title, T.LAW.lede, T.LAW.desc, T.NOT_INVEST, T.NOT_LEGAL, T.HEAT_INDEX, ...T.PRIMER.flat(), ...T.KINDS.flat(),
   ...T.ALL().map(c => c.text), ...T.ESG_READING.map(([t]) => t), ...T.LAW_READING.map(([t]) => t), ...T.ESG_PROPOSALS, ...T.LAW_PROPOSALS, ...T.ESG_LIMITS, ...T.LAW_LIMITS,
   ...T.ESG_SECTIONS.concat(T.LAW_SECTIONS).flatMap(s => [s.h, s.lede])].join(" ");
 ok(!/—|\bshould\b|\bmust\b/i.test(own), "no em dashes, should or must in the pages' own words", "reword in tools/esg-workplace-text.js");

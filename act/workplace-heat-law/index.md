@@ -1,7 +1,7 @@
 ---
 title: "Workplace heat law in Asia: a practical guide"
 url: https://beattheheat.asia/act/workplace-heat-law/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -16,6 +16,12 @@ When heat becomes dangerous at work, the law in each country decides who has to 
 Not legal advice
 
 This page is a general legal and policy overview for information only. It is not legal advice, and nothing on it is investment or financial advice. Laws change, and how they apply depends on the workplace, the sector and the facts. Consult qualified local counsel before acting on anything here.
+
+## What applies to my workplace
+
+Choose a country, where the work happens and how it is arranged. The tool picks the checked lines on this page that speak of that workplace, and says what was not found in them.
+
+This tool needs JavaScript. Every line it draws on is listed below, country by country.
 
 ## Four kinds of rule
 

@@ -6609,6 +6609,34 @@
     "/heat-economic-risk/"
    ],
    "links": []
+  },
+  {
+   "id": "g-100x-law-tool-1",
+   "kind": "tool",
+   "root": "institutions",
+   "added": "2026-12-07",
+   "pr": 441,
+   "title": "What applies to my workplace: the heat law guide turned into a tool",
+   "why": "Workplace heat law in Asia was good reading but stopped there. Now a union organiser, a health worker or an employer can choose a country, where the work happens and how it is arranged, and get the checked lines that speak of that workplace, what was not found in them, and questions to take to the workplace, with the not-legal-advice note on every result.",
+   "places": [],
+   "people": [],
+   "topics": [],
+   "event": {
+    "what": "A decision tool on the workplace heat law guide",
+    "date": "2026-12-07"
+   },
+   "review": "Draws only on lines whose terms were found; the matching is Common Shade's reading of each line's own words, labelled; no score; choices stay in the address; not legal advice",
+   "pages": [
+    [
+     "/act/workplace-heat-law/",
+     "Workplace heat law in Asia: a practical guide"
+    ]
+   ],
+   "action": [
+    "Find what applies to a workplace",
+    "/act/workplace-heat-law/#what-applies"
+   ],
+   "links": []
   }
  ]
 }

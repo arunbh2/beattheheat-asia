@@ -9,7 +9,7 @@ X-WR-CALDESC:Dates that commitments tracked on Common Shade's Signals are
  not evidence of implementation.
 BEGIN:VEVENT
 UID:enso-next-2026-12-10@beattheheat.asia
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Next scheduled bulletin: NOAA Climate Prediction Center\, ENSO Di

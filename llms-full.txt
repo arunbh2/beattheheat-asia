@@ -6,7 +6,7 @@ Common Shade is in beta, currently at beattheheat.asia. A group of organisations
 
 Text, data, films and illustrations © Common Shade contributors, shared under Creative Commons Attribution 4.0 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): you may copy, adapt and translate them, with credit and a link to beattheheat.asia. Code is under the MIT licence. Linked sources, quotations, and organisations’ names and logos remain their owners’ and are not covered.
 
-Interactive map: https://beattheheat.asia/ · Generated 2026-12-06
+Interactive map: https://beattheheat.asia/ · Generated 2026-12-07
 
 ## The web of extreme heat: every consequence, system by system
 
@@ -10199,7 +10199,7 @@ Public schemes that could cushion a household through a hot season, in 6 countri
 
 https://beattheheat.asia/growing/
 
-See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 146 changes are recorded since 23 October 2026, 10 of them corrections or revised interpretations and 19 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
+See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 147 changes are recorded since 23 October 2026, 10 of them corrections or revised interpretations and 19 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
 
 ### How the work behind the commons grew
 
@@ -10214,6 +10214,8 @@ Dated by the publication date of the work Common Shade draws on (1166 of 1999 wo
 - 2026 so far: 259 works published (152 with a known month), 1166 in all by the end of the period. Financing: 230; Institutions and plans: 136; Practical measures: 260; Experience: 109; Evidence: 431.
 
 ### Changes, newest first
+
+- Tool improved: What applies to my workplace: the heat law guide turned into a tool. Added 7 December 2026 · A decision tool on the workplace heat law guide 7 December 2026. Why it matters (our reading): Workplace heat law in Asia was good reading but stopped there. Now a union organiser, a health worker or an employer can choose a country, where the work happens and how it is arranged, and get the checked lines that speak of that workplace, what was not found in them, and questions to take to the workplace, with the not-legal-advice note on every result. Places: . Review: Draws only on lines whose terms were found; the matching is Common Shade's reading of each line's own words, labelled; no score; choices stay in the address; not legal advice. Next: Find what applies to a workplace https://beattheheat.asia/act/workplace-heat-law/#what-applies.
 
 - Interpretation revised: How defence and intelligence documents read extreme heat, and what they do not yet see. Added 6 December 2026 · Defence and intelligence documents read and checked 6 December 2026. Why it matters (our reading): City officials, funders and researchers can see how security institutions describe heat in their own checked words, from troops and aircraft to power grids and cascading failure, beside a labelled reading of what those documents leave out about the people who live with heat every day. Places: South and Southeast Asia. Review: Each document on the owner's list was staged and checked; a line shows only when every term it rests on was found, and draft figures that did not match their sources were left out. Next: Read the page https://beattheheat.asia/heat-and-security/. What it took to add this: The question: How do defence and intelligence agencies see extreme heat, and what do their models miss about ordinary people? 25 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 22 confirmed, and 3 could not be (1 blocked automated reading, 1 did not respond, 1 did not show the expected text). Still open: Two documents could not be confirmed automatically, and no line rests on them.
 
@@ -12175,6 +12177,7 @@ Limits:
 https://beattheheat.asia/act/workplace-heat-law/
 When heat becomes dangerous at work, the law in each country decides who has to act, what has to be measured and who pays when work stops. This guide sets out what the rules say, in their own checked words, and what they do not yet reach.
 This page is a general legal and policy overview for information only. It is not legal advice, and nothing on it is investment or financial advice. Laws change, and how they apply depends on the workplace, the sector and the facts. Consult qualified local counsel before acting on anything here.
+What applies to my workplace (a tool on the page): choose a country, where the work happens (outdoors, indoors, at home) and how it is arranged (employee, contract or agency worker, platform or gig worker, self-employed or informal). It lists the checked lines below that speak of that workplace, what was not found in them (Common Shade's reading, describing the lines, not the law), and questions to take to the workplace. It gives no score, and the not-legal-advice note travels with every result.
 Four kinds of rule (Common Shade's explainer):
 - A binding numeric limit: A rule that names a heat level, usually in WBGT, and what has to happen above it: rest, shade, water, or stopping work.
 - A general duty: A law that requires employers to keep work safe as far as practicable, without naming a heat level. Courts and inspectors decide what that means for heat.
