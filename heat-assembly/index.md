@@ -1,7 +1,7 @@
 ---
 title: "The Heat Assembly"
 url: https://beattheheat.asia/heat-assembly/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 

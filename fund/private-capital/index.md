@@ -15,6 +15,12 @@ Fund · Private capital and markets
 
 Private money already moves where heat threatens contracted cash flows: district cooling, cold chains, efficient buildings. Read in their own words, investors' studies, deal records and development finance documents show where capital is going, what it measures, and why the losses heat causes in homes and informal work remain hard to finance.
 
+In short
+
+What do investors price when it comes to extreme heat, and what do they miss? Asset owners, infrastructure and venture investors, development finance and reinsurers, in their own checked words, with a tool showing where heat enters an investment. Nothing here is financial advice.
+
+[Open in WhatsApp](https://wa.me/?text=What%20do%20investors%20price%20when%20it%20comes%20to%20extreme%20heat%2C%20and%20what%20do%20they%20miss%3F%20Asset%20owners%2C%20infrastructure%20and%20venture%20investors%2C%20development%20finance%20and%20reinsurers%2C%20in%20their%20own%20checked%20words%2C%20with%20a%20tool%20showing%20where%20heat%20enters%20an%20investment.%20Nothing%20here%20is%20financial%20advice.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Ffund%2Fprivate-capital%2F)[Print a two-page sheet](https://beattheheat.asia/print/private-capital/)
+
 How to read these pages
 
 Each line rests on one document, named beside it with its kind: official documents, multilateral, industry or company reports, and independent research. A rule is described as binding only where its own words make it so. A line appears only where the document's own words were found. A document that does not mention heat is not a sign that an institution ignores it: much risk work and spending is not published, and what is missing from public papers may still happen inside institutions.

@@ -15,6 +15,12 @@ Understand · Food, seeds and cold chains
 
 Heat reaches a city's plate long before the city's own heatwave: in a wheat field in March, a dairy shed at night, a fish pond short of oxygen, a packhouse that was never built. Read in their own checked words, agricultural research, central bank studies, market records and field evaluations show how heat moves from seed to farm to market to a household's budget, and where that chain has been broken.
 
+In short
+
+Heat reaches the plate long before the market. This page follows extreme heat from seeds, crops, livestock and fish ponds through cold chains, farm debt and food prices to city households, in the documents' own checked words, with a tool to follow one food stage by stage.
+
+[Open in WhatsApp](https://wa.me/?text=Heat%20reaches%20the%20plate%20long%20before%20the%20market.%20This%20page%20follows%20extreme%20heat%20from%20seeds%2C%20crops%2C%20livestock%20and%20fish%20ponds%20through%20cold%20chains%2C%20farm%20debt%20and%20food%20prices%20to%20city%20households%2C%20in%20the%20documents'%20own%20checked%20words%2C%20with%20a%20tool%20to%20follow%20one%20food%20stage%20by%20stage.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Funderstand%2Ffood-and-agriculture%2F)[Print a two-page sheet](https://beattheheat.asia/print/food-and-agriculture/)
+
 How to read these pages
 
 Each line rests on one document, named beside it with its kind: official documents, multilateral or research-network reports, and independent research. A figure stays in the document's own frame: a projection is not a measurement, a trial is not a programme, and a company's own figure is marked as its own. A line appears only where the document's own words were found. A document that does not mention heat is not a sign that an institution ignores it.

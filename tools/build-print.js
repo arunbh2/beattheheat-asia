@@ -64,7 +64,8 @@ footer p + p { margin-top: 2px; } footer b { color: #16202B; }
 /* on a phone screen: long source addresses wrap, and wide tables scroll inside the sheet instead of widening the page */
 .srcs a, .sheet a { overflow-wrap: anywhere; }
 @media screen and (max-width: 640px) { .sheet table { display: block; overflow-x: auto; max-width: 100%; } .sheet footer, .qr { min-width: 0; } .qr p, .sheet footer p { overflow-wrap: anywhere; } }
-@media print { body { background: none; } .sheet { margin: 0; box-shadow: none; width: auto; min-height: 0; height: 273mm; padding: 0; overflow: hidden; } .tools { display: none; } a { color: inherit; } }
+@media print { body { background: none; } .sheet { margin: 0; box-shadow: none; width: auto; min-height: 0; height: 273mm; padding: 0; overflow: hidden; } .tools { display: none; } a { color: inherit; } .sheet.two { height: auto; overflow: visible; } }
+@media screen { .sheet.two { min-height: 594mm; } .sheet.two .fit { min-height: 505mm; } }
 @media screen and (max-width: 820px) { .sheet { width: auto; margin: 8px; min-height: 0; } .fit { zoom: 1 !important; min-height: 0 !important; } .tools { width: auto; margin: 8px; flex-wrap: wrap; } .cols, .cols3 { grid-template-columns: 1fr; } }
 `;
 
@@ -73,13 +74,13 @@ async function qr(url) {
   const svg = await QR.toString(url, { type: "svg", margin: 0, errorCorrectionLevel: "M", color: { dark: "#16202B", light: "#FAF7F2" } });
   return `${svg}<p>Scan for the live page</p>`;
 }
-async function sheet({ slug, kind, title, lede, body, live, sources, undated }) {
+async function sheet({ slug, kind, title, lede, body, live, sources, undated, pages = 1 }) {
   const url = `${SITE}/print/${slug}/`;
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(title)} | Common Shade one-pager</title>
+<title>${esc(title)} | Common Shade ${pages === 2 ? "two-page sheet" : "one-pager"}</title>
 <meta name="description" content="${esc(lede)}">
 <link rel="canonical" href="${url}"><link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Common Shade"><meta property="og:url" content="${url}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(lede)}"><meta property="og:image" content="${SITE}/images/social-share-cs.jpg"><meta name="twitter:card" content="summary_large_image">
@@ -90,7 +91,7 @@ async function sheet({ slug, kind, title, lede, body, live, sources, undated }) 
 </head>
 <body>
 <nav class="tools" aria-label="Page tools"><button type="button" onclick="window.print()">Print or save as PDF</button><a href="${esc(live)}">Open the live page</a><a href="/print/">All one-pagers</a></nav>
-<main class="sheet"><div class="fit">
+<main class="sheet${pages === 2 ? " two" : ""}"><div class="fit">
   <div class="bar"><div class="brand"><i></i>COMMON SHADE</div><div class="kind">${esc(kind)}</div></div>
   <h1>${esc(title)}</h1>
   <p class="lede">${esc(lede)}</p>
@@ -107,8 +108,8 @@ async function sheet({ slug, kind, title, lede, body, live, sources, undated }) 
   </footer>
 </div></main>
 <script>
-// fit the sheet to one A4 page: shrink the content just enough, then keep the footer at the bottom
-(function () { var f = document.querySelector(".fit"), max = 273 * 96 / 25.4;
+// fit the sheet to its A4 pages: shrink the content just enough, then keep the footer at the bottom
+(function () { var f = document.querySelector(".fit"), max = ${pages === 2 ? "505" : "273"} * 96 / 25.4;
   function fit() { f.style.zoom = 1; f.style.minHeight = "0"; var h = f.scrollHeight, z = h > max ? max / h : 1;
     f.style.zoom = z.toFixed(3); f.style.minHeight = (max / z) + "px"; document.documentElement.dataset.fit = z.toFixed(3); }
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit); fit(); window.addEventListener("beforeprint", fit); })();
@@ -443,6 +444,12 @@ async function build() {
         sources: [...(pl.facts || []).map(f => f.source), pl.kitchen && pl.kitchen.source, ...pl.options.filter(o => o.cost && o.cost.src).map(o => o.cost.src), D.COOL_FX.source].filter(Boolean).filter((s, i, a) => a.findIndex(z => z.url === s.url) === i) }));
   }
 
+  // the newest pages, read for action: two pages each (tools/build-page-follow.js, words in tools/page-follow-text.js)
+  for (const d of require("./build-page-follow.js").sheets()) {
+    add(d.slug, { kind: "Read for action", title: d.title, for: "Two pages, for meetings and noticeboards", group: "newest" },
+      await sheet({ slug: d.slug, kind: require("./page-follow-text.js").SHEET.kind, title: d.title, lede: d.lede, body: d.body, live: `/${d.page}/`, sources: d.sources, undated: true, pages: 2 }));
+  }
+
   // write the sheets and an index
   for (const [slug, html] of Object.entries(out)) { const dir = path.join(ROOT, "print", slug); fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(path.join(dir, "index.html"), html); }
   const group = (g, t) => `<h2>${t}</h2><ul class="pl">${list.filter(x => (x.group || "") === g).map(x => `<li><a href="/print/${x.slug}/"><b>${esc(x.title)}</b></a><span>${esc(x.for)}</span></li>`).join("")}</ul>`;
@@ -460,7 +467,7 @@ h1{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;
 footer{margin-top:40px;font-size:.85rem;color:#5E6570;border-top:1px solid #E6DFD4;padding-top:12px}</style></head>
 <body><main><a class="brand" href="/"><i></i>COMMON SHADE</a>
 <h1>Printable one-pagers</h1><p>Single A4 pages from the map, for meetings, briefings and noticeboards. Each one is generated from the same sourced data as the site, lists its sources, and links back to the live page with a QR code. Open one and choose <b>Print or save as PDF</b>.</p>
-${group("actions", "Practical actions, by setting")}${group("", "Briefs")}${group("city", "City briefs")}${group("cooling", "Cooling options, by place")}
+${group("newest", "The newest pages, read for action (two pages each)")}${group("actions", "Practical actions, by setting")}${group("", "Briefs")}${group("city", "City briefs")}${group("cooling", "Cooling options, by place")}
 <footer><p>Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.</p>
 <p>© Common Shade contributors. Shared under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: copy, adapt, translate and share, with credit and a link to beattheheat.asia. Sources cited remain their owners’. Generated ${TODAY}.</p></footer></main></body></html>
 `);

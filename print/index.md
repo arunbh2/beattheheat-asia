@@ -13,6 +13,23 @@ licence: CC BY 4.0
 
 Single A4 pages from the map, for meetings, briefings and noticeboards. Each one is generated from the same sourced data as the site, lists its sources, and links back to the live page with a QR code. Open one and choose **Print or save as PDF**.
 
+## The newest pages, read for action (two pages each)
+
+- [The cooling trap: the two-page sheet](https://beattheheat.asia/print/cooling-trap/)Two pages, for meetings and noticeboards
+- [From seed to plate: the two-page sheet](https://beattheheat.asia/print/food-and-agriculture/)Two pages, for meetings and noticeboards
+- [Heat and security: the two-page sheet](https://beattheheat.asia/print/heat-and-security/)Two pages, for meetings and noticeboards
+- [Corporate ESG and supply chains: the two-page sheet](https://beattheheat.asia/print/corporate-esg/)Two pages, for meetings and noticeboards
+- [Workplace heat law in Asia: the two-page sheet](https://beattheheat.asia/print/workplace-heat-law/)Two pages, for meetings and noticeboards
+- [Public finance and procurement: the two-page sheet](https://beattheheat.asia/print/public-finance/)Two pages, for meetings and noticeboards
+- [Banks, microfinance and regulators: the two-page sheet](https://beattheheat.asia/print/banks-regulators/)Two pages, for meetings and noticeboards
+- [Private capital and markets: the two-page sheet](https://beattheheat.asia/print/private-capital/)Two pages, for meetings and noticeboards
+- [A Livable Future, read for action: the two-page sheet](https://beattheheat.asia/print/a-livable-future/)Two pages, for meetings and noticeboards
+- [Assessing a city's heat risk: the two-page sheet](https://beattheheat.asia/print/heat-risk-assessment/)Two pages, for meetings and noticeboards
+- [How heat harms health, read for action: the two-page sheet](https://beattheheat.asia/print/heat-health-risks/)Two pages, for meetings and noticeboards
+- [Cooling India, read for action: the two-page sheet](https://beattheheat.asia/print/cooling-investment-india/)Two pages, for meetings and noticeboards
+- [Heat as an economic risk, read for action: the two-page sheet](https://beattheheat.asia/print/heat-economic-risk/)Two pages, for meetings and noticeboards
+- [Rising heat across Asia and the Pacific, read for action: the two-page sheet](https://beattheheat.asia/print/rising-heat-rising-risk/)Two pages, for meetings and noticeboards
+
 ## Practical actions, by setting
 
 - [Practical actions: Outdoor and hot workplaces (1 of 2)](https://beattheheat.asia/print/actions-work/)Anyone who has to act

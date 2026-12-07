@@ -15,6 +15,12 @@ The first paper of The Lancet's 2021 series on heat and health, read for the peo
 
 The paper: [Hot weather and heat extremes: health risks](https://doi.org/10.1016/S0140-6736(21)01208-3), The Lancet, volume 398, pages 698 to 708 (August 2021). Read here in Common Shade's words, with short quotes.
 
+In short
+
+How does heat harm the body, and who carries more risk? The Lancet's 2021 review in plain language: work, sport, cities and the future, with a reading for South and Southeast Asia, every reference checked, and three questions to bring to a meeting for your role.
+
+[Open in WhatsApp](https://wa.me/?text=How%20does%20heat%20harm%20the%20body%2C%20and%20who%20carries%20more%20risk%3F%20The%20Lancet's%202021%20review%20in%20plain%20language%3A%20work%2C%20sport%2C%20cities%20and%20the%20future%2C%20with%20a%20reading%20for%20South%20and%20Southeast%20Asia%2C%20every%20reference%20checked%2C%20and%20three%20questions%20to%20bring%20to%20a%20meeting%20for%20your%20role.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Fheat-health-risks%2F)[Print a two-page sheet](https://beattheheat.asia/print/heat-health-risks/)
+
 ## Use this report in a meeting
 
 Choose who you are. You get findings from The Lancet's review of heat and health (2021) in its own frame, questions to bring, and where Common Shade covers each, on one printable sheet.

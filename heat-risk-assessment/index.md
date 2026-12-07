@@ -15,6 +15,12 @@ A guide for city teams, from a World Bank technical note (March 2026): three lev
 
 The note: [Urban Heat: Assessing Risks and Identifying Interventions (PDF)](https://documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf) · What the region's agenda looks like: [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)
 
+In short
+
+How can a city team assess its heat risk? Three levels of assessment from a World Bank technical note, with the questions to ask about hazard, health, work and infrastructure, the methods that answer them, where to start on Common Shade, and a meeting sheet for each kind of reader.
+
+[Open in WhatsApp](https://wa.me/?text=How%20can%20a%20city%20team%20assess%20its%20heat%20risk%3F%20Three%20levels%20of%20assessment%20from%20a%20World%20Bank%20technical%20note%2C%20with%20the%20questions%20to%20ask%20about%20hazard%2C%20health%2C%20work%20and%20infrastructure%2C%20the%20methods%20that%20answer%20them%2C%20where%20to%20start%20on%20Common%20Shade%2C%20and%20a%20meeting%20sheet%20for%20each%20kind%20of%20reader.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Fheat-risk-assessment%2F)[Print a two-page sheet](https://beattheheat.asia/print/heat-risk-assessment/)
+
 ## Use this report in a meeting
 
 Choose who you are. You get findings from the World Bank Gap Fund's technical note on assessing heat risk (2026) in its own frame, questions to bring, and where Common Shade covers each, on one printable sheet.

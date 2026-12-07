@@ -510,6 +510,7 @@
   <url><loc>https://beattheheat.asia/practical-actions/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
   <url><loc>https://beattheheat.asia/practical/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
   <url><loc>https://beattheheat.asia/print/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://beattheheat.asia/print/a-livable-future/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/actions-clinics/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/actions-homes/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/actions-neighbourhoods/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
@@ -517,6 +518,7 @@
   <url><loc>https://beattheheat.asia/print/actions-summer/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/actions-work-2/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/actions-work/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://beattheheat.asia/print/banks-regulators/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/city-ahmedabad/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/city-akola/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/city-bangkok/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
@@ -546,18 +548,30 @@
   <url><loc>https://beattheheat.asia/print/cooling-dry/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/cooling-flood/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/cooling-homes/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://beattheheat.asia/print/cooling-investment-india/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/cooling-markets/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/cooling-schools/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/cooling-system/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://beattheheat.asia/print/cooling-trap/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/cooling-waiting/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/cooling-work/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://beattheheat.asia/print/corporate-esg/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/dry-and-humid-heat/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/el-nino-briefing/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/el-nino-worksheet/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://beattheheat.asia/print/food-and-agriculture/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/four-heats/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://beattheheat.asia/print/heat-and-security/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://beattheheat.asia/print/heat-economic-risk/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://beattheheat.asia/print/heat-health-risks/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://beattheheat.asia/print/heat-risk-assessment/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/heatwaves/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/paying-for-protection/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://beattheheat.asia/print/private-capital/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://beattheheat.asia/print/public-finance/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://beattheheat.asia/print/rising-heat-rising-risk/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/weather-work-person/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://beattheheat.asia/print/workplace-heat-law/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/workshop-guide/</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/privacy/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
   <url><loc>https://beattheheat.asia/resources/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>

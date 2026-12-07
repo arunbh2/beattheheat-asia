@@ -13584,7 +13584,7 @@
   "changed": "2026-10-31"
  },
  "/a-livable-future/": {
-  "hash": "003792b02d37d9ec",
+  "hash": "a441e9d1795e282a",
   "changed": "2026-12-07"
  },
  "/a-night-in-the-heat/": {
@@ -13600,12 +13600,12 @@
   "changed": "2026-12-06"
  },
  "/act/workplace-heat-law/": {
-  "hash": "80380f5f7f5cfd9d",
+  "hash": "8ae83d48b81cfb05",
   "changed": "2026-12-07"
  },
  "/actions/": {
-  "hash": "da803ef75af697d3",
-  "changed": "2026-12-06"
+  "hash": "3602c5ee6efa7cd1",
+  "changed": "2026-12-07"
  },
  "/approach/": {
   "hash": "e89e4d4a4230d3af",
@@ -13788,7 +13788,7 @@
   "changed": "2026-12-07"
  },
  "/cooling-investment-india/": {
-  "hash": "da5bef1100b9708f",
+  "hash": "6e6295635a2e9678",
   "changed": "2026-12-07"
  },
  "/cooling-options/": {
@@ -13872,15 +13872,15 @@
   "changed": "2026-12-06"
  },
  "/fund/banks-regulators/": {
-  "hash": "6c3eb8377095f5a4",
+  "hash": "4a3d43f83525df09",
   "changed": "2026-12-07"
  },
  "/fund/private-capital/": {
-  "hash": "c951e4febf9b3768",
+  "hash": "4f08bba4cd96763d",
   "changed": "2026-12-07"
  },
  "/fund/public-finance/": {
-  "hash": "9610ad8b4688a9de",
+  "hash": "09637d3ba0868b55",
   "changed": "2026-12-07"
  },
  "/glossary/": {
@@ -13888,7 +13888,7 @@
   "changed": "2026-12-06"
  },
  "/growing/": {
-  "hash": "d6d8bce94a5f7f06",
+  "hash": "417b61a563dbce4c",
   "changed": "2026-12-07"
  },
  "/guide/": {
@@ -13904,15 +13904,15 @@
   "changed": "2026-11-30"
  },
  "/heat-and-security/": {
-  "hash": "f315b2e0f1804014",
+  "hash": "bb6a8bd326000f4d",
   "changed": "2026-12-07"
  },
  "/heat-assembly/": {
-  "hash": "847710fa0ee314f0",
-  "changed": "2026-12-06"
+  "hash": "0efdd199124821f7",
+  "changed": "2026-12-07"
  },
  "/heat-economic-risk/": {
-  "hash": "a099d0f4ff324f79",
+  "hash": "fe0008eb0f4106fa",
   "changed": "2026-12-07"
  },
  "/heat-economy/": {
@@ -14736,15 +14736,15 @@
   "changed": "2026-11-30"
  },
  "/heat-health-risks/": {
-  "hash": "13b14605dfc57df5",
+  "hash": "2e9049ec94e634b9",
   "changed": "2026-12-07"
  },
  "/heat-network/": {
-  "hash": "62216039ec33f3c6",
-  "changed": "2026-12-06"
+  "hash": "fd9c2cc46908cfc7",
+  "changed": "2026-12-07"
  },
  "/heat-risk-assessment/": {
-  "hash": "88097de9a8847fc0",
+  "hash": "c51b3f9df0893166",
   "changed": "2026-12-07"
  },
  "/heat-tools/": {
@@ -14924,8 +14924,8 @@
   "changed": "2026-11-26"
  },
  "/live-through-a-heatwave/": {
-  "hash": "c19bde2c68483707",
-  "changed": "2026-12-06"
+  "hash": "9a6fa392f4d118fc",
+  "changed": "2026-12-07"
  },
  "/living-knowledge/": {
   "hash": "518992bb5de1e74b",
@@ -15620,7 +15620,11 @@
   "changed": "2026-12-06"
  },
  "/print/": {
-  "hash": "a50cd9c3c80caf46",
+  "hash": "d9eabbafe7da567d",
+  "changed": "2026-12-07"
+ },
+ "/print/a-livable-future/": {
+  "hash": "84de46bb2dadca39",
   "changed": "2026-12-07"
  },
  "/print/actions-clinics/": {
@@ -15649,6 +15653,10 @@
  },
  "/print/actions-work/": {
   "hash": "ee21804e403792a9",
+  "changed": "2026-12-07"
+ },
+ "/print/banks-regulators/": {
+  "hash": "accce873952d4856",
   "changed": "2026-12-07"
  },
  "/print/city-ahmedabad/": {
@@ -15767,6 +15775,10 @@
   "hash": "e766c1bee145ce29",
   "changed": "2026-12-07"
  },
+ "/print/cooling-investment-india/": {
+  "hash": "d5d64f8e79c3f866",
+  "changed": "2026-12-07"
+ },
  "/print/cooling-markets/": {
   "hash": "082e557bb04d72bc",
   "changed": "2026-12-07"
@@ -15779,12 +15791,20 @@
   "hash": "7a64fb97d5fc29cb",
   "changed": "2026-12-07"
  },
+ "/print/cooling-trap/": {
+  "hash": "87c70e2ca22a01fb",
+  "changed": "2026-12-07"
+ },
  "/print/cooling-waiting/": {
   "hash": "f52649870850f386",
   "changed": "2026-12-07"
  },
  "/print/cooling-work/": {
   "hash": "bbac7ad23be7b43b",
+  "changed": "2026-12-07"
+ },
+ "/print/corporate-esg/": {
+  "hash": "ffbea7b76aa41b21",
   "changed": "2026-12-07"
  },
  "/print/dry-and-humid-heat/": {
@@ -15799,8 +15819,28 @@
   "hash": "10b347301b8ede4d",
   "changed": "2026-11-26"
  },
+ "/print/food-and-agriculture/": {
+  "hash": "c1b98e397eeb173d",
+  "changed": "2026-12-07"
+ },
  "/print/four-heats/": {
   "hash": "a556226208a93da6",
+  "changed": "2026-12-07"
+ },
+ "/print/heat-and-security/": {
+  "hash": "490a102bfa8928b9",
+  "changed": "2026-12-07"
+ },
+ "/print/heat-economic-risk/": {
+  "hash": "6f92e45526512538",
+  "changed": "2026-12-07"
+ },
+ "/print/heat-health-risks/": {
+  "hash": "ecac65b8d9b40d3b",
+  "changed": "2026-12-07"
+ },
+ "/print/heat-risk-assessment/": {
+  "hash": "7a71ed4a85e30a5a",
   "changed": "2026-12-07"
  },
  "/print/heatwaves/": {
@@ -15811,8 +15851,24 @@
   "hash": "f16a571612572edd",
   "changed": "2026-12-07"
  },
+ "/print/private-capital/": {
+  "hash": "9f7edb6d6c294fe8",
+  "changed": "2026-12-07"
+ },
+ "/print/public-finance/": {
+  "hash": "f22b47a4a0af9eb6",
+  "changed": "2026-12-07"
+ },
+ "/print/rising-heat-rising-risk/": {
+  "hash": "60e478b554ccb042",
+  "changed": "2026-12-07"
+ },
  "/print/weather-work-person/": {
   "hash": "5f32fe2a0704a4f8",
+  "changed": "2026-12-07"
+ },
+ "/print/workplace-heat-law/": {
+  "hash": "0ec5adedf237bc5d",
   "changed": "2026-12-07"
  },
  "/print/workshop-guide/": {
@@ -15840,7 +15896,7 @@
   "changed": "2026-11-30"
  },
  "/rising-heat-rising-risk/": {
-  "hash": "08ccaf59c3bcfa01",
+  "hash": "c8a1d882fe6ab9d5",
   "changed": "2026-12-07"
  },
  "/shared-heat/": {
@@ -15848,8 +15904,8 @@
   "changed": "2026-11-19"
  },
  "/signals/": {
-  "hash": "2cd019ee4997de1d",
-  "changed": "2026-12-06"
+  "hash": "e70b11fdeaf5742a",
+  "changed": "2026-12-07"
  },
  "/signals/all/": {
   "hash": "1141f88cd3088418",
@@ -15884,15 +15940,15 @@
   "changed": "2026-12-06"
  },
  "/understand/cooling-trap/": {
-  "hash": "4730279e8f134ee9",
+  "hash": "66c9760175e9799b",
   "changed": "2026-12-07"
  },
  "/understand/corporate-esg/": {
-  "hash": "8ecc2d9fccfd669f",
+  "hash": "82416e83d9c695ab",
   "changed": "2026-12-07"
  },
  "/understand/food-and-agriculture/": {
-  "hash": "dddfe5e082fba6cd",
+  "hash": "a5b6d2b2bd88d6bd",
   "changed": "2026-12-07"
  },
  "/use-with-ai/": {

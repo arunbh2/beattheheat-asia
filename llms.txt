@@ -144,6 +144,20 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [Cooling options: Heat and waterlogging](https://beattheheat.asia/print/cooling-flood/index.md)
 - [Cooling options: Greening where water is short](https://beattheheat.asia/print/cooling-dry/index.md)
 - [Cooling options: Making it last](https://beattheheat.asia/print/cooling-system/index.md)
+- [The cooling trap: the two-page sheet](https://beattheheat.asia/print/cooling-trap/index.md)
+- [From seed to plate: the two-page sheet](https://beattheheat.asia/print/food-and-agriculture/index.md)
+- [Heat and security: the two-page sheet](https://beattheheat.asia/print/heat-and-security/index.md)
+- [Corporate ESG and supply chains: the two-page sheet](https://beattheheat.asia/print/corporate-esg/index.md)
+- [Workplace heat law in Asia: the two-page sheet](https://beattheheat.asia/print/workplace-heat-law/index.md)
+- [Public finance and procurement: the two-page sheet](https://beattheheat.asia/print/public-finance/index.md)
+- [Banks, microfinance and regulators: the two-page sheet](https://beattheheat.asia/print/banks-regulators/index.md)
+- [Private capital and markets: the two-page sheet](https://beattheheat.asia/print/private-capital/index.md)
+- [A Livable Future, read for action: the two-page sheet](https://beattheheat.asia/print/a-livable-future/index.md)
+- [Assessing a city's heat risk: the two-page sheet](https://beattheheat.asia/print/heat-risk-assessment/index.md)
+- [How heat harms health, read for action: the two-page sheet](https://beattheheat.asia/print/heat-health-risks/index.md)
+- [Cooling India, read for action: the two-page sheet](https://beattheheat.asia/print/cooling-investment-india/index.md)
+- [Heat as an economic risk, read for action: the two-page sheet](https://beattheheat.asia/print/heat-economic-risk/index.md)
+- [Rising heat across Asia and the Pacific, read for action: the two-page sheet](https://beattheheat.asia/print/rising-heat-rising-risk/index.md)
 
 ## Heat Tool Finder
 

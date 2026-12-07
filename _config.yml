@@ -5,5 +5,7 @@ include:
 # State of the field drafts are reviewed in pull requests and never served on the site (tools/build-sof.js).
 exclude:
   - data/site/briefs/drafts
+# Draft translations of the newest pages' "In short" texts, not yet reviewed by a speaker (never served).
+  - research/2026-12/new-pages-100x/translations
 # The partner API Worker's source (deployed to Cloudflare, not served by GitHub Pages).
   - workers

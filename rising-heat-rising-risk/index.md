@@ -15,6 +15,12 @@ The 2025 Asia-Pacific Disaster Report from the United Nations regional commissio
 
 The report: [Rising Heat, Rising Risk: Policy Pathways for Regional Resilience (PDF)](https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download), United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), Asia-Pacific Disaster Report 2025 · [publication page](https://www.unescap.org/kp/2025/rising-heat-rising-risk-policy-pathways-regional-resilience)
 
+In short
+
+ESCAP's Asia-Pacific Disaster Report 2025, Rising Heat, Rising Risk, read for action: cities, health, work, power and warnings, a regional heat-resilience framework and how to pay for it, each figure in its own frame, every bibliography entry checked, and a meeting sheet for your role.
+
+[Open in WhatsApp](https://wa.me/?text=ESCAP's%20Asia-Pacific%20Disaster%20Report%202025%2C%20Rising%20Heat%2C%20Rising%20Risk%2C%20read%20for%20action%3A%20cities%2C%20health%2C%20work%2C%20power%20and%20warnings%2C%20a%20regional%20heat-resilience%20framework%20and%20how%20to%20pay%20for%20it%2C%20each%20figure%20in%20its%20own%20frame%2C%20every%20bibliography%20entry%20checked%2C%20and%20a%20meeting%20sheet%20for%20your%20role.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Frising-heat-rising-risk%2F)[Print a two-page sheet](https://beattheheat.asia/print/rising-heat-rising-risk/)
+
 ## Use this report in a meeting
 
 Choose who you are. You get findings from ESCAP's Asia-Pacific Disaster Report 2025 in its own frame, questions to bring, and where Common Shade covers each, on one printable sheet.

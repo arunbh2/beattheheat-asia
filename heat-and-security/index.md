@@ -13,6 +13,12 @@ Understand · Heat as continuity failure
 
 Defence and intelligence agencies now write about extreme heat. Read in their own words, their documents follow heat through troops, aircraft, power grids and the chains that link one failure to the next. Read beside the people who live with heat every day, they also show what these models do not yet see.
 
+In short
+
+Defence and intelligence documents plan for heat: troops, equipment, power grids, cascading failure. This page reads them in their own checked words, then sets out, as Common Shade's reading, what a continuity plan for people would add: the household, the clinic and the water pump when power fails.
+
+[Open in WhatsApp](https://wa.me/?text=Defence%20and%20intelligence%20documents%20plan%20for%20heat%3A%20troops%2C%20equipment%2C%20power%20grids%2C%20cascading%20failure.%20This%20page%20reads%20them%20in%20their%20own%20checked%20words%2C%20then%20sets%20out%2C%20as%20Common%20Shade's%20reading%2C%20what%20a%20continuity%20plan%20for%20people%20would%20add%3A%20the%20household%2C%20the%20clinic%20and%20the%20water%20pump%20when%20power%20fails.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Fheat-and-security%2F)[Print a two-page sheet](https://beattheheat.asia/print/heat-and-security/)
+
 ## What a continuity plan for people would add
 
 Choose a system. The documents' own planning comes first, in their checked words; then Common Shade's reading of what a plan built around the people who live with heat would add.

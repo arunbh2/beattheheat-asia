@@ -39,6 +39,7 @@ let fails = 0; const ok = (c, m) => { console.log(`  ${c ? "ok  " : "FAIL"} ${m}
   const vis = await p.evaluate(() => { const v = s => { const e = document.querySelector(s); return !!e && getComputedStyle(e).display !== "none"; }; return { res: v(".wl-res"), form: v("[data-wl] form"), kinds: v("#kinds"), src: v("#sources") }; });
   ok(vis.res && !vis.form && !vis.kinds && !vis.src, "the print view keeps the result and leaves out the form and the rest of the page");
   await p.emulateMedia({ media: "screen" }); await p.evaluate(() => document.documentElement.classList.remove("wl-print"));
+  await p.waitForFunction(() => document.documentElement.scrollWidth <= 390, null, { timeout: 1000 }).catch(() => {});
   ok(await p.evaluate(() => document.documentElement.scrollWidth) <= 390, "no sideways scroll at 390px");
 
   // "Questions to ask about heat" on the ESG page: buyers first, a rule adds its questions, each with its line; address; print
@@ -62,6 +63,7 @@ let fails = 0; const ok = (c, m) => { console.log(`  ${c ? "ok  " : "FAIL"} ${m}
   const ev = await e.evaluate(() => { const v = s => { const x = document.querySelector(s); return !!x && getComputedStyle(x).display !== "none"; }; return { res: v(".wl-res"), form: v("[data-ask] form"), primer: v("#plain-english") }; });
   ok(ev.res && !ev.form && !ev.primer, "ESG: the print view keeps the questions only");
   await e.emulateMedia({ media: "screen" }); await e.evaluate(() => document.documentElement.classList.remove("wl-print"));
+  await e.waitForFunction(() => document.documentElement.scrollWidth <= 390, null, { timeout: 1000 }).catch(() => {});
   ok(await e.evaluate(() => document.documentElement.scrollWidth) <= 390, "ESG: no sideways scroll at 390px");
   ok(errs.length === 0, `no script errors${errs.length ? ": " + errs.join("; ") : ""}`);
   // without JavaScript

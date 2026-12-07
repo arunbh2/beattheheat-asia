@@ -53,8 +53,31 @@ const dhaka = (read("cities/dhaka/index.html").match(/<!--rn-ctx-->([\s\S]*?)<!-
 ok([...dhaka.matchAll(/<ul class="br-ex"><li>([\s\S]*?)<\/ul>/g)].every(m => /Dhaka/.test(m[1])), "/cities/dhaka/: every line shown names Dhaka");
 ok(read("llms-full.txt").includes(B.md(T.SITE)), "llms-full.txt carries which new pages name each country", "node tools/build-static.js");
 
+// Phase 5: "In short" at each page's opening, the two-page sheets and the translation drafts kept off the site
+const unesc = x => x.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+const drafts = JSON.parse(read("research/2026-12/new-pages-100x/translations/drafts.json"));
+for (const p of T.PAGES) {
+  const u = `/${p.slug}/`, h = read(`${p.slug}/index.html`), text = T.SHORT[p.slug] || "", sh = B.sheetSlug(p.slug);
+  const s = (h.match(/<!--pfs-->([\s\S]*?)<!--\/pfs-->/) || [])[1] || "";
+  ok(text && text.split(/\s+/).length <= 50, `${u}: its In short text has fifty words or fewer`, "edit SHORT in tools/page-follow-text.js");
+  ok(s && h.indexOf("<!--pfs-->") > h.indexOf('<h1 class="pg-h1">') && h.indexOf("<!--pfs-->") < h.indexOf("</header>", h.indexOf('<h1 class="pg-h1">')), `${u}: In short stands at the page's opening`, "node tools/build-static.js");
+  ok(unesc((s.match(/<p data-pf-text>([^<]*)<\/p>/) || [])[1] || "") === text, `${u}: In short is the shared text, word for word`);
+  ok(s.includes(`href="https://wa.me/?text=${encodeURIComponent(T.IN_SHORT.chat(text, `${T.SITE}${u}`))}"`) && /data-pf-copy="[^"]+"/.test(s) && !/<button/.test(s), `${u}: Open in WhatsApp carries the text and the page's address, and Copy shows only with JavaScript`);
+  ok(s.includes(`href="/print/${sh}/"`), `${u}: links its two-page sheet`);
+  const f = `print/${sh}/index.html`, P = fs.existsSync(path.join(ROOT, f)) ? read(f) : "";
+  const d = B.sheetData(p);
+  ok(P && P.includes('class="sheet two"') && P.includes(unesc(d.note).replace(/&/g, "&amp;").replace(/'/g, "'")) , `/print/${sh}/: a two-page sheet carrying the page's not-advice note`, "node tools/build-static.js");
+  ok(d.lines.length >= 5 && d.lines.every(l => P.includes(l.text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"))), `/print/${sh}/: its lines are the page's own checked lines (${d.lines.length})`);
+  ok(d.questions.length >= 3, `/print/${sh}/: questions to bring (${d.questions.length})`);
+  ok(Object.values(drafts.drafts).every(L => !h.includes(L.text[p.slug]) && !P.includes(L.text[p.slug])), `${u}: no unreviewed translation draft is published`);
+}
+ok(Object.values(drafts.drafts).every(L => L.status === "not reviewed" || /^reviewed \d{4}-\d{2}-\d{2}$/.test(L.status)), "translation drafts carry their review status");
+ok(/^\s*- research\/2026-12\/new-pages-100x\/translations$/m.test(read("_config.yml")), "the translation drafts are kept off the served site (_config.yml)");
+ok(!/new-pages-100x\/translations/.test(read("llms-full.txt")), "llms-full.txt does not point to the drafts");
+ok(read("llms-full.txt").includes(T.SHORT["a-livable-future"]), "llms-full.txt carries the In short texts");
+
 // voice
-const own = JSON.stringify([T.READ.h, T.READ.region, T.READ.regionNote, T.READ.none("X"), T.NUMBERS, T.MOVING.h, T.MOVING.none, T.QUESTIONS, T.NEW_QUESTIONS, T.FIG]);
+const own = JSON.stringify([T.SHORT, T.IN_SHORT.label, T.IN_SHORT.copy, T.IN_SHORT.copied, T.IN_SHORT.failed, T.IN_SHORT.open, T.IN_SHORT.print, T.SHEET, T.READ.h, T.READ.region, T.READ.regionNote, T.READ.none("X"), T.NUMBERS, T.MOVING.h, T.MOVING.none, T.QUESTIONS, T.NEW_QUESTIONS, T.FIG]);
 ok(!/—|\bshould\b|\bmust\b/i.test(own), "no em dashes, should or must", "reword in tools/page-follow-text.js");
 ok(!/\b(score|rank|ranked|best|worst|leading|lagging|top \d+)\b/i.test(own), "no score or ranking words");
 console.log(fails ? `\n${fails} failed` : "\npage follow: all checks passed");

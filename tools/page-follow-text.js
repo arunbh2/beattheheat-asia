@@ -107,7 +107,42 @@ const NEW_QUESTIONS = {
   "act/workplace-heat-law": { id: "q-paid-rest-uptake", loop: "squeeze", q: "Where rest in heat is paid, do workers take more of it than where it is not?", have: "Laws and guidance; few studies of the rest workers actually take.", could: "Compare rest taken during heat alerts in workplaces with and without paid rest.", scale: "Two countries, one hot season" },
 };
 
+// ---------- Phase 5: "In short" at each page's opening, and a two-page sheet to print ----------
+// the 50-word openings, one per page, in the site's own words: what the page reads and what a reader can do there,
+// with no figures and no claim beyond the page. They open each page, travel as "Copy for WhatsApp" and print on the
+// sheet. Drafts in seven languages are in research/2026-12/new-pages-100x/translations/, unpublished until a speaker
+// has reviewed each (the folder is kept off the site by _config.yml).
+const SHORT = {
+  "understand/cooling-trap": "Heat sells air conditioners, and air conditioners heat the street. This page reads what markets, efficiency standards, refrigerant rules and power grids say about cooling, in their own checked words, with three tiers of cooling, passive first, and a tool to choose a tier for a place.",
+  "understand/food-and-agriculture": "Heat reaches the plate long before the market. This page follows extreme heat from seeds, crops, livestock and fish ponds through cold chains, farm debt and food prices to city households, in the documents' own checked words, with a tool to follow one food stage by stage.",
+  "heat-and-security": "Defence and intelligence documents plan for heat: troops, equipment, power grids, cascading failure. This page reads them in their own checked words, then sets out, as Common Shade's reading, what a continuity plan for people would add: the household, the clinic and the water pump when power fails.",
+  "understand/corporate-esg": "When companies report on climate, heat often goes uncounted. A plain-English guide to ESG reporting and extreme heat in Asia: the rules that now ask for numbers, what raters and lenders look at, where heat lands in supply chains, and questions buyers and investors can ask. Not investment advice.",
+  "act/workplace-heat-law": "What does the law say about working in heat? A general overview of workplace heat stress law in South and Southeast Asia, country by country, in checked sources, with a tool showing which lines speak to your workplace and questions to take to it. Not legal advice; consult local counsel.",
+  "fund/public-finance": "Where does heat sit in a public budget? This page reads what finance ministries, finance commissions, cities and audits say about heat, in their own checked words, with a tool to find heat in a national, state or city budget and to tell a budget line from money spent.",
+  "fund/banks-regulators": "How do central banks, lenders, microfinance institutions and insurance regulators see extreme heat? Their own checked words, the instruments already working, and a tool that walks a supervisor, lender, insurer or investor through where heat enters a loan or an investment. Nothing here is financial advice.",
+  "fund/private-capital": "What do investors price when it comes to extreme heat, and what do they miss? Asset owners, infrastructure and venture investors, development finance and reinsurers, in their own checked words, with a tool showing where heat enters an investment. Nothing here is financial advice.",
+  "a-livable-future": "The World Bank's 2026 report on heat, jobs and growth in South Asia's cities, read for action: its findings with their limits, its interventions mapped to where Common Shade covers them, and a one-page meeting sheet with three questions for city teams, health workers, funders or community groups.",
+  "heat-risk-assessment": "How can a city team assess its heat risk? Three levels of assessment from a World Bank technical note, with the questions to ask about hazard, health, work and infrastructure, the methods that answer them, where to start on Common Shade, and a meeting sheet for each kind of reader.",
+  "heat-health-risks": "How does heat harm the body, and who carries more risk? The Lancet's 2021 review in plain language: work, sport, cities and the future, with a reading for South and Southeast Asia, every reference checked, and three questions to bring to a meeting for your role.",
+  "cooling-investment-india": "Who in India has cooling, and where could investment go? The World Bank's 2022 report on India's cooling sector, read for action: the India Cooling Action Plan, investment opportunities with figures kept in the report's frame, limits, every reference checked, and a meeting sheet for your role.",
+  "heat-economic-risk": "Heat is becoming an economic risk. A World Economic Forum report on insurance, IMF working papers on heat and growth, an Asia-Pacific story with the Asian Development Bank and McKinsey studies of India, read for action: each figure in its own frame, every endnote checked, and a meeting sheet.",
+  "rising-heat-rising-risk": "ESCAP's Asia-Pacific Disaster Report 2025, Rising Heat, Rising Risk, read for action: cities, health, work, power and warnings, a regional heat-resilience framework and how to pay for it, each figure in its own frame, every bibliography entry checked, and a meeting sheet for your role.",
+};
+const IN_SHORT = {
+  label: "In short", copy: "Copy for WhatsApp", copied: "Copied. Paste it into a chat.", failed: "Copying did not work here; select the text above instead.",
+  open: "Open in WhatsApp", print: "Print a two-page sheet",
+  chat: (text, url) => `${text}\n\n${url}`,
+};
+const SHEET = {
+  kind: "Read for action · Two pages, for meetings and noticeboards",
+  lines: "What the documents say, in their own checked words",
+  linesNote: "The first lines of the page, each with its source number. The page holds the rest, each with its check.",
+  ask: "Questions to bring", open: "An open question", moving: "Moving now, on Signals",
+  noteLabel: "Read this first",
+  movingNone: "No development under these topics is tracked on Signals yet.",
+};
+
 // ---------- the Atom feed of each page's changes ----------
 const FEED = { title: short => `Changes to ${short}`, subtitle: "Each reviewed change to this page on Common Shade, from its record of changes" };
 
-module.exports = { SITE, PAGES, READ, REGIONS, DEMONYM, FIG, NUMBERS, MOVING, QUESTIONS, NEW_QUESTIONS, FEED };
+module.exports = { SITE, SHORT, IN_SHORT, SHEET, PAGES, READ, REGIONS, DEMONYM, FIG, NUMBERS, MOVING, QUESTIONS, NEW_QUESTIONS, FEED };

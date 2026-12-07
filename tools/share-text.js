@@ -18,6 +18,8 @@ const PATHS = require("./site-nav.js").PATHS;
 const dec = s => String(s || "").replace(/&amp;/g, "&").replace(/&#39;|&#x27;|&rsquo;/g, "’").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">");
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const lc1 = s => s.charAt(0).toLowerCase() + s.slice(1);
+// the two-page sheets of the newest pages (tools/build-page-follow.js)
+const NEWEST = require("./page-follow-text.js").PAGES;
 const IMAGE = Object.assign({}, S.image, { url: SITE + S.image.path });
 
 // printable sheets point back to the full page they summarise (shown in the panel; the sheet keeps its own address)
@@ -26,6 +28,7 @@ function parentOf(p) {
   if ((m = p.match(/^\/print\/city-([a-z]+)\/$/))) return `/cities/${m[1]}/`;
   if (/^\/print\/actions-/.test(p)) return "/practical-actions/";
   if (/^\/print\/cooling-/.test(p)) return "/cooling-options/";
+  const nw = NEWEST.find(x => p === `/print/${x.slug.split("/").pop()}/`); if (nw) return `/${nw.slug}/`;
   return { "/print/el-nino-briefing/": "/el-nino/", "/print/paying-for-protection/": "/paying-for-protection/", "/print/heatwaves/": "/heatwaves/", "/print/el-nino-worksheet/": "/el-nino-and-cities/" }[p] || "";
 }
 
@@ -40,6 +43,8 @@ function family(p, title) {
     const city = (title.match(/^Extreme heat in (.+)$/) || [])[1]; if (!city) return null;
     return `A printable one-page brief on extreme heat in ${city}: the vicious cycles the evidence ties to the city, who heat hits hardest, a worked plan to learn from, who is already at work, and questions for its heat plan.`;
   }
+  const nw = NEWEST.find(x => p === `/print/${x.slug.split("/").pop()}/`);
+  if (nw) return `A printable two-page sheet from Common Shade's page "${nw.short}": its first checked lines with their sources, questions to bring to a meeting, what is moving on Signals, and the note to read first.`;
   if ((m = p.match(/^\/countries\/([a-z-]+)\/$/))) {
     const c = (title.match(/^(.+?): heat country snapshot$/) || [])[1]; if (!c) return null;
     const the = c === "Philippines" ? "the Philippines" : c;

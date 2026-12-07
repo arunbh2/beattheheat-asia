@@ -15,6 +15,12 @@ Fund · Banks, microfinance and regulators
 
 Heat reaches a loan before it reaches a balance sheet: a hot week cuts a borrower's earnings, and repayments follow. Read in their own words, the circulars, stress tests, insurance rules and industry reviews across South and Southeast Asia show where heat has entered financial supervision, where it sits beside floods and cyclones, and where the last mile of credit is still outside the frame.
 
+In short
+
+How do central banks, lenders, microfinance institutions and insurance regulators see extreme heat? Their own checked words, the instruments already working, and a tool that walks a supervisor, lender, insurer or investor through where heat enters a loan or an investment. Nothing here is financial advice.
+
+[Open in WhatsApp](https://wa.me/?text=How%20do%20central%20banks%2C%20lenders%2C%20microfinance%20institutions%20and%20insurance%20regulators%20see%20extreme%20heat%3F%20Their%20own%20checked%20words%2C%20the%20instruments%20already%20working%2C%20and%20a%20tool%20that%20walks%20a%20supervisor%2C%20lender%2C%20insurer%20or%20investor%20through%20where%20heat%20enters%20a%20loan%20or%20an%20investment.%20Nothing%20here%20is%20financial%20advice.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Ffund%2Fbanks-regulators%2F)[Print a two-page sheet](https://beattheheat.asia/print/banks-regulators/)
+
 How to read these pages
 
 Each line rests on one document, named beside it with its kind: official documents, multilateral, industry or company reports, and independent research. A rule is described as binding only where its own words make it so. A line appears only where the document's own words were found. A document that does not mention heat is not a sign that an institution ignores it: much risk work and spending is not published, and what is missing from public papers may still happen inside institutions.

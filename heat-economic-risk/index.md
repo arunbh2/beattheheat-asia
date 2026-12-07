@@ -13,6 +13,12 @@ Read for action · insurance, development finance and consulting
 
 Six documents from insurance, development finance, economics and consulting read heat as a risk to growth, jobs, budgets and insurability: a World Economic Forum report on insuring against extreme heat, two IMF working papers, a World Economic Forum story with the Asian Development Bank, and two McKinsey Global Institute studies of India. What each finds, in its own frame, and where the gaps lie.
 
+In short
+
+Heat is becoming an economic risk. A World Economic Forum report on insurance, IMF working papers on heat and growth, an Asia-Pacific story with the Asian Development Bank and McKinsey studies of India, read for action: each figure in its own frame, every endnote checked, and a meeting sheet.
+
+[Open in WhatsApp](https://wa.me/?text=Heat%20is%20becoming%20an%20economic%20risk.%20A%20World%20Economic%20Forum%20report%20on%20insurance%2C%20IMF%20working%20papers%20on%20heat%20and%20growth%2C%20an%20Asia-Pacific%20story%20with%20the%20Asian%20Development%20Bank%20and%20McKinsey%20studies%20of%20India%2C%20read%20for%20action%3A%20each%20figure%20in%20its%20own%20frame%2C%20every%20endnote%20checked%2C%20and%20a%20meeting%20sheet.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Fheat-economic-risk%2F)[Print a two-page sheet](https://beattheheat.asia/print/heat-economic-risk/)
+
 ## The documents
 
 - [Insuring Against Extreme Heat: Navigating Risks in a Warming World](https://reports.weforum.org/docs/WEF_Insuring_Against_Extreme_Heat_Navigating_Risks_in_a_Warming_World_2025.pdf) World Economic Forum, with Allianz, January 2025
