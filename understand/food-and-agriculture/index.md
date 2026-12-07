@@ -155,6 +155,49 @@ What the documents read here do not yet measure. Each question is also on the [l
 
 - Are smallholders in Southeast Asia growing heat-tolerant rice, and what helps or holds back adoption? What there is: Breeding trials and variety releases; few records of what smallholders actually plant, or why.
 
+## In numbers, for your country
+
+Background figures from open data read on a schedule, one country at a time. Each keeps its own year and source, and says what it is not. They sit beside the documents above; they are not findings of those documents, and they do not compare countries.
+
+Every country's figures are listed below; with JavaScript on, choose one.
+
+### Bangladesh
+
+- **Informal employment, share of all employment:** 84% (2024) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Urban population:** 33.2% (2025) World Bank. Each country defines urban in its own way.
+
+### India
+
+- **Informal employment, share of all employment:** 87.2% (2025) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Urban population:** 35.7% (2025) World Bank. Each country defines urban in its own way.
+
+### Indonesia
+
+- **Informal employment, share of all employment:** 88.3% (2024) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Urban population:** 59.4% (2025) World Bank. Each country defines urban in its own way.
+
+### Nepal
+
+- **Informal employment, share of all employment:** 78.3% (2022) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Urban population:** 67% (2025) World Bank. Each country defines urban in its own way.
+
+### Philippines
+
+- **Informal employment, share of all employment:** Not reported in this source. International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Urban population:** 55.8% (2025) World Bank. Each country defines urban in its own way.
+
+### Sri Lanka
+
+- **Informal employment, share of all employment:** 64.4% (2025) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Urban population:** 20.5% (2025) World Bank. Each country defines urban in its own way.
+
+### Thailand
+
+- **Informal employment, share of all employment:** 63.2% (2024) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Urban population:** 62.8% (2025) World Bank. Each country defines urban in its own way.
+
+[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/) · [Country snapshots](https://beattheheat.asia/countries/)
+
 ## Limits
 
 - This is a reading of published documents, not a survey of what farmers, firms or governments do. Much of what happens is not published.

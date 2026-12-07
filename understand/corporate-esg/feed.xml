@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Changes to Corporate ESG and supply chains</title>
+  <subtitle>Each reviewed change to this page on Common Shade, from its record of changes</subtitle>
+  <link href="https://beattheheat.asia/understand/corporate-esg/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://beattheheat.asia/understand/corporate-esg/" rel="alternate" type="text/html"/>
+  <id>https://beattheheat.asia/understand/corporate-esg/</id>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <rights>CC BY 4.0</rights>
+  <entry>
+    <title>Questions to ask about heat: the ESG guide turned into a tool</title>
+    <link href="https://beattheheat.asia/growing/#g-100x-esg-questions-1" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-100x-esg-questions-1</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>A buyer or an investor who has read the ESG guide can now take it into a conversation: choose who you are and the reporting rule a company works under, and get questions to put to a supplier or a company, each shown with the checked line it rests on. Buyers and investors come first; unions and journalists follow.</summary>
+  </entry>
+  <entry>
+    <title>The newest pages, for your place and to follow</title>
+    <link href="https://beattheheat.asia/growing/#g-100x-page-follow-1" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-100x-page-follow-1</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>Each of the fourteen newest pages now shows background figures for one country at a time, the developments Common Shade follows under its topics, an open question also on the learning agenda, and a feed of its changes. Every city and country page shows which of those pages name it, in their checked words, and Akola, Nanded and Jalgaon show what each page says, or does not yet say, about them, their region and their state.</summary>
+  </entry>
+  <entry>
+    <title>Corporate ESG and workplace heat law, read side by side</title>
+    <link href="https://beattheheat.asia/growing/#g-esg-workplace-1" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-esg-workplace-1</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>Unions, city officials, funders and researchers can see what companies are asked to report about heat, and what employers are required to do at work, country by country, with the gaps each leaves for workers beyond the payroll.</summary>
+  </entry>
+  <entry>
+    <title>Workplace heat law and corporate ESG, read from the primary texts</title>
+    <link href="https://beattheheat.asia/growing/#g-100x-law-1" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-100x-law-1</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>Lines that rested on summaries now rest on the laws, notices and reports themselves where those were found, and the workplace guide gains rows for Cambodia, India, Myanmar, Nepal and Sri Lanka, so readers there can see what their own rules say about heat at work.</summary>
+  </entry>
+</feed>

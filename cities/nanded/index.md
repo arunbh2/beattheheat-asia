@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Nanded: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/nanded/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -118,12 +118,12 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 ### Modelled figures
 
 - **Rain in the last 30 days:** 1.5 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 27.7 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- **Highest vapour pressure deficit, last 7 days:** 2.9 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
-- **Soil moisture in the top metre:** 0.304 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- **Reference evapotranspiration, last 7 days:** 27.2 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- **Highest vapour pressure deficit, last 7 days:** 2.97 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
+- **Soil moisture in the top metre:** 0.303 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
 - **River flow at the nearest model river cell:** 92.97 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
+Weather to 6 December 2026; soil moisture for 6 December 2026 (it is published a few days behind); river flow for 7 December 2026.
 
 What these figures are not
 
@@ -194,6 +194,16 @@ Listing does not imply partnership, affiliation or endorsement.
 ## The national picture
 
 Plans and law, warnings, rules for heat at work, cooling, money and other cities in India: [the India country snapshot](https://beattheheat.asia/countries/india/).
+
+## Read on the newest pages
+
+The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 1 of the 14 newest pages name Nanded. Each new page is shown, with what it says, or does not yet say, about this city, its region and its state. A line that names the state or the country is about a wider area, not this city.
+
+- [From seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)
+- In a field study of weather-based crop insurance in Maharashtra, farmers ranked delay in getting the claim amount (46.66%) among their main constraints, and 73.33% said they lacked trust in the insurance companies. Source: [IJAEES (Peer-Reviewed Field Evaluation), 2024](https://www.extensionjournal.com/article/view/712/7-6-36)
+- Answering in Parliament in July 2026, the agriculture ministry listed Rs. 223.24 crore of PMFBY claims pending in Maharashtra, for crop damage caused by heavy rainfall, drought and hailstorms. Source: [Lok Sabha / Ministry of Agriculture & Farmers Welfare, India, 2026](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS25_tpFUNy.pdf?source=lsapps)
+
+Not found yet: the checked lines on these pages do not name Nanded, Marathwada or Maharashtra. This describes the pages, not the place. [The cooling trap](https://beattheheat.asia/understand/cooling-trap/) · [Heat and security](https://beattheheat.asia/heat-and-security/) · [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/) · [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/) · [Public finance and procurement](https://beattheheat.asia/fund/public-finance/) · [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/) · [Private capital and markets](https://beattheheat.asia/fund/private-capital/) · [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/) · [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/) · [How heat harms health, read for action](https://beattheheat.asia/heat-health-risks/) · [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/) · [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/) · [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in India: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=IN)
 

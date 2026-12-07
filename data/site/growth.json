@@ -6739,6 +6739,88 @@
     "/fund/public-finance/#find-heat"
    ],
    "links": []
+  },
+  {
+   "id": "g-100x-page-follow-1",
+   "kind": "tool",
+   "root": "institutions",
+   "added": "2026-12-07",
+   "pr": 444,
+   "title": "The newest pages, for your place and to follow",
+   "why": "Each of the fourteen newest pages now shows background figures for one country at a time, the developments Common Shade follows under its topics, an open question also on the learning agenda, and a feed of its changes. Every city and country page shows which of those pages name it, in their checked words, and Akola, Nanded and Jalgaon show what each page says, or does not yet say, about them, their region and their state.",
+   "places": [
+    "region"
+   ],
+   "people": [],
+   "topics": [],
+   "event": {
+    "what": "Fourteen pages become easier to follow; city and country pages show what the newest pages say about them",
+    "date": "2026-12-07"
+   },
+   "review": "Figures keep their own year and source and say what they are not; countries are never set side by side; a place a page does not name reads Not found yet, describing the page; six open questions added to the learning agenda",
+   "pages": [
+    [
+     "/understand/cooling-trap/",
+     "The cooling trap"
+    ],
+    [
+     "/understand/food-and-agriculture/",
+     "From seed to plate"
+    ],
+    [
+     "/heat-and-security/",
+     "Heat and security"
+    ],
+    [
+     "/understand/corporate-esg/",
+     "Corporate ESG and supply chains"
+    ],
+    [
+     "/act/workplace-heat-law/",
+     "Workplace heat law in Asia"
+    ],
+    [
+     "/fund/public-finance/",
+     "Public finance and procurement"
+    ],
+    [
+     "/fund/banks-regulators/",
+     "Banks, microfinance and regulators"
+    ],
+    [
+     "/fund/private-capital/",
+     "Private capital and markets"
+    ],
+    [
+     "/a-livable-future/",
+     "A Livable Future, read for action"
+    ],
+    [
+     "/heat-risk-assessment/",
+     "Assessing a city's heat risk"
+    ],
+    [
+     "/heat-health-risks/",
+     "How heat harms health, read for action"
+    ],
+    [
+     "/cooling-investment-india/",
+     "Cooling India, read for action"
+    ],
+    [
+     "/heat-economic-risk/",
+     "Heat as an economic risk, read for action"
+    ],
+    [
+     "/rising-heat-rising-risk/",
+     "Rising heat across Asia and the Pacific, read for action"
+    ]
+   ],
+   "action": [
+    "Read on the newest pages, for Akola",
+    "/cities/akola/#newest-pages"
+   ],
+   "links": []
   }
  ]
 }

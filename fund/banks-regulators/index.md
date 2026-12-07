@@ -96,6 +96,69 @@ Options the documents point to. None is tested here, and none is a recommendatio
 - Counting parametric heat and wage cover, with independent data and prompt payouts, toward existing rural and social insurance obligations.
 - An agreed approach for short repayment deferrals when a verified heat trigger fires, so lenders closest to borrowers do not carry the shock alone.
 
+## In numbers, for your country
+
+Background figures from open data read on a schedule, one country at a time. Each keeps its own year and source, and says what it is not. They sit beside the documents above; they are not findings of those documents, and they do not compare countries.
+
+Every country's figures are listed below; with JavaScript on, choose one.
+
+### Bangladesh
+
+- **Informal employment, share of all employment:** 84% (2024) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Urban population:** 33.2% (2025) World Bank. Each country defines urban in its own way.
+
+### India
+
+- **Informal employment, share of all employment:** 87.2% (2025) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Urban population:** 35.7% (2025) World Bank. Each country defines urban in its own way.
+
+### Indonesia
+
+- **Informal employment, share of all employment:** 88.3% (2024) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Urban population:** 59.4% (2025) World Bank. Each country defines urban in its own way.
+
+### Nepal
+
+- **Informal employment, share of all employment:** 78.3% (2022) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Urban population:** 67% (2025) World Bank. Each country defines urban in its own way.
+
+### Philippines
+
+- **Informal employment, share of all employment:** Not reported in this source. International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Urban population:** 55.8% (2025) World Bank. Each country defines urban in its own way.
+
+### Sri Lanka
+
+- **Informal employment, share of all employment:** 64.4% (2025) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Urban population:** 20.5% (2025) World Bank. Each country defines urban in its own way.
+
+### Thailand
+
+- **Informal employment, share of all employment:** 63.2% (2024) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Urban population:** 62.8% (2025) World Bank. Each country defines urban in its own way.
+
+[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/) · [Country snapshots](https://beattheheat.asia/countries/)
+
+## Moving now
+
+Developments Common Shade follows on Signals under Corporate ESG and reporting and Food and agriculture, newest step first, each with how far its evidence reaches.
+
+- [The EU narrows its corporate due diligence directive](https://beattheheat.asia/signals/#sig-eu-omnibus-csddd-2026) Adopted, reported · latest development February 2026
+- [Indonesia's bank climate risk assessment](https://beattheheat.asia/signals/#sig-ojk-climate-risk-banking-2026) Guidance · latest development 2026
+- [Singapore extends most climate reporting timelines](https://beattheheat.asia/signals/#sig-singapore-climate-reporting-timelines-2025) Adopted, original checked · latest development August 2025
+
+- [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
+- [Heat, lost wages and kidney symptoms among informal workers in India](https://beattheheat.asia/signals/#sig-iied-heat-wages-kidney-2026) Finding · latest development July 2026
+- [Crop insurance claims still pending](https://beattheheat.asia/signals/#sig-pmfby-pending-claims-2026) Finding · latest development July 2026
+
+[Corporate ESG and reporting on Signals](https://beattheheat.asia/signals/?topic=esg) · [Food and agriculture on Signals](https://beattheheat.asia/signals/?topic=food)
+
+## Open questions
+
+What the documents read here do not yet measure. Each question is also on the learning agenda, dated, with what could answer it.
+
+- How do hot months change repayment for small borrowers, told apart from elections, debt levels and other pressures? What there is: Industry reviews and rating notes name heat beside other factors; none read here separates heat's share. · [On the learning agenda](https://beattheheat.asia/evidence-map/#q-heat-repayment)
+
 ## Limits
 
 - This is a reading of published documents, not a survey of what institutions do. Much budgeting, lending and risk work is not public.

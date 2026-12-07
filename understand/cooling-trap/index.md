@@ -134,6 +134,56 @@ What the documents read here do not yet measure. Each question is also on the [l
 - What do sellers earn on lower-efficiency air conditioners compared with higher-efficiency ones, and how does that shape what buyers are offered? What there is: Market sales data by efficiency; dealer margins and commissions are not published.
 - How much refrigerant escapes from air conditioners during informal servicing? What there is: Estimates from technician surveys and modelled leak rates, not field measurement.
 
+## In numbers, for your country
+
+Background figures from open data read on a schedule, one country at a time. Each keeps its own year and source, and says what it is not. They sit beside the documents above; they are not findings of those documents, and they do not compare countries.
+
+Every country's figures are listed below; with JavaScript on, choose one.
+
+### Bangladesh
+
+- **Access to electricity:** 99.5% (2024) World Bank. A connection, not hours of supply or enough power to run cooling.
+- **Urban population:** 33.2% (2025) World Bank. Each country defines urban in its own way.
+- **Population aged 65 and over:** 6.7% (2025) World Bank. A national share of the population, not who is at risk in a city.
+
+### India
+
+- **Access to electricity:** 99.9% (2024) World Bank. A connection, not hours of supply or enough power to run cooling.
+- **Urban population:** 35.7% (2025) World Bank. Each country defines urban in its own way.
+- **Population aged 65 and over:** 7.4% (2025) World Bank. A national share of the population, not who is at risk in a city.
+
+### Indonesia
+
+- **Access to electricity:** 99.9% (2024) World Bank. A connection, not hours of supply or enough power to run cooling.
+- **Urban population:** 59.4% (2025) World Bank. Each country defines urban in its own way.
+- **Population aged 65 and over:** 7.5% (2025) World Bank. A national share of the population, not who is at risk in a city.
+
+### Nepal
+
+- **Access to electricity:** 97.9% (2024) World Bank. A connection, not hours of supply or enough power to run cooling.
+- **Urban population:** 67% (2025) World Bank. Each country defines urban in its own way.
+- **Population aged 65 and over:** 6.6% (2025) World Bank. A national share of the population, not who is at risk in a city.
+
+### Philippines
+
+- **Access to electricity:** 94.8% (2024) World Bank. A connection, not hours of supply or enough power to run cooling.
+- **Urban population:** 55.8% (2025) World Bank. Each country defines urban in its own way.
+- **Population aged 65 and over:** 5.7% (2025) World Bank. A national share of the population, not who is at risk in a city.
+
+### Sri Lanka
+
+- **Access to electricity:** 100% (2024) World Bank. A connection, not hours of supply or enough power to run cooling.
+- **Urban population:** 20.5% (2025) World Bank. Each country defines urban in its own way.
+- **Population aged 65 and over:** 12.5% (2025) World Bank. A national share of the population, not who is at risk in a city.
+
+### Thailand
+
+- **Access to electricity:** 100% (2024) World Bank. A connection, not hours of supply or enough power to run cooling.
+- **Urban population:** 62.8% (2025) World Bank. Each country defines urban in its own way.
+- **Population aged 65 and over:** 16% (2025) World Bank. A national share of the population, not who is at risk in a city.
+
+[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/) · [Country snapshots](https://beattheheat.asia/countries/)
+
 ## Limits
 
 - This is a reading of published documents, not a survey of what farmers, firms or governments do. Much of what happens is not published.

@@ -72,6 +72,69 @@ Whose framing
 
 Some of these documents describe countries or populations as risks to others. Common Shade does not adopt that framing: it reads them for what they show about how heat breaks connected systems, and for what they leave out about the people inside those systems.
 
+## In numbers, for your country
+
+Background figures from open data read on a schedule, one country at a time. Each keeps its own year and source, and says what it is not. They sit beside the documents above; they are not findings of those documents, and they do not compare countries.
+
+Every country's figures are listed below; with JavaScript on, choose one.
+
+### Bangladesh
+
+- **Access to electricity:** 99.5% (2024) World Bank. A connection, not hours of supply or enough power to run cooling.
+- **Urban population:** 33.2% (2025) World Bank. Each country defines urban in its own way.
+
+### India
+
+- **Access to electricity:** 99.9% (2024) World Bank. A connection, not hours of supply or enough power to run cooling.
+- **Urban population:** 35.7% (2025) World Bank. Each country defines urban in its own way.
+
+### Indonesia
+
+- **Access to electricity:** 99.9% (2024) World Bank. A connection, not hours of supply or enough power to run cooling.
+- **Urban population:** 59.4% (2025) World Bank. Each country defines urban in its own way.
+
+### Nepal
+
+- **Access to electricity:** 97.9% (2024) World Bank. A connection, not hours of supply or enough power to run cooling.
+- **Urban population:** 67% (2025) World Bank. Each country defines urban in its own way.
+
+### Philippines
+
+- **Access to electricity:** 94.8% (2024) World Bank. A connection, not hours of supply or enough power to run cooling.
+- **Urban population:** 55.8% (2025) World Bank. Each country defines urban in its own way.
+
+### Sri Lanka
+
+- **Access to electricity:** 100% (2024) World Bank. A connection, not hours of supply or enough power to run cooling.
+- **Urban population:** 20.5% (2025) World Bank. Each country defines urban in its own way.
+
+### Thailand
+
+- **Access to electricity:** 100% (2024) World Bank. A connection, not hours of supply or enough power to run cooling.
+- **Urban population:** 62.8% (2025) World Bank. Each country defines urban in its own way.
+
+[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/) · [Country snapshots](https://beattheheat.asia/countries/)
+
+## Moving now
+
+Developments Common Shade follows on Signals under Labour and cities and Cooling, newest step first, each with how far its evidence reaches.
+
+- [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026) Adopted, original checked · latest development 1 December 2026
+- [The Philippines issues guidelines on heat stress at work and on compensation for heat illness](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) Adopted, reported · latest development 27 October 2026
+- [Employers in Malaysia advised on heat stress at work](https://beattheheat.asia/signals/#sig-my-heat-stress-employer-liability-2026) Guidance · latest development 24 September 2026
+
+- [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) Delivered, original checked · latest development August 2026
+- [Green public procurement for room air conditioners in ASEAN](https://beattheheat.asia/signals/#sig-ace-asean-ac-green-procurement-2026) Guidance · latest development July 2026
+- [Haryana's first cold-chain development policy](https://beattheheat.asia/signals/#sig-haryana-cold-chain-policy-2026) Adopted, original checked · latest development April 2026
+
+[Labour and cities on Signals](https://beattheheat.asia/signals/?topic=labour) · [Cooling on Signals](https://beattheheat.asia/signals/?topic=cooling)
+
+## Open questions
+
+What the documents read here do not yet measure. Each question is also on the learning agenda, dated, with what could answer it.
+
+- When power fails in a heatwave, which household services stop first, such as fans, medicine cold chains and water pumps, and for how long? What there is: Security assessments model failures between infrastructure systems; household effects are described only in general. · [On the learning agenda](https://beattheheat.asia/evidence-map/#q-household-continuity)
+
 ## Limits
 
 - This is a reading of published documents, not a survey of what agencies do. Much defence planning is not public, and something absent from a document is not absent from practice.

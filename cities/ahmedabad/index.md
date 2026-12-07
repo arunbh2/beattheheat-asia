@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Ahmedabad: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/ahmedabad/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -77,12 +77,12 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 ### Modelled figures
 
 - **Rain in the last 30 days:** 0 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 31 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- **Reference evapotranspiration, last 7 days:** 29.8 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
 - **Highest vapour pressure deficit, last 7 days:** 3.52 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
 - **Soil moisture in the top metre:** 0.22 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
 - **River flow at the nearest model river cell:** 1.12 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
+Weather to 6 December 2026; soil moisture for 6 December 2026 (it is published a few days behind); river flow for 7 December 2026.
 
 What these figures are not
 
@@ -267,6 +267,26 @@ Each record links to its source on Where heat's costs land; where a cost lands i
 - [Western Refrigeration](https://beattheheat.asia/heat-economy/businesses/western-refrigeration/) Small or medium business
 
 No record names this city; these are listed for India as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=in) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+
+## Read on the newest pages
+
+The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 5 of the 14 newest pages name Ahmedabad.
+
+- [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+- Passive envelope, Roof trials in informal settlements: In a field study in Ahmedabad's informal settlements, a translucent Airlite ventilation roof made homes hotter than plain tin and asbestos roofs, while an insulated modular roof kept them cooler: what works depends on the roof it goes on. Source: [Vellingiri et al., 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/)
+
+- [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)
+- Ahmedabad has kept a heat action plan with authority across departments since 2013. The report says it is estimated to have cut peak-heat mortality by 47% and saved 2,380 lives in its first two years, citing a pilot evaluation (Hess and others, 2018). Source: [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
+- Dhaka North appointed a Chief Heat Officer, a step the report sets beside Ahmedabad's. Source: [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
+
+- [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)
+- A process that repeats. Assessment is not done once: each hot season is a chance to take stock of harm and refine the response. Ahmedabad prepared a detailed plan, then revisited and improved it in later years. Source: [World Bank (City Climate Finance Gap Fund), 2026](https://documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf)
+
+- [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/)
+- It recalls that India's first heat action plan followed a 2010 heatwave in Ahmedabad that brought a 43% increase in mortality. Source: [World Economic Forum, with Allianz, 2025](https://reports.weforum.org/docs/WEF_Insuring_Against_Extreme_Heat_Navigating_Risks_in_a_Warming_World_2025.pdf)
+
+- [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
+- It names Ahmedabad's heat action plan, introduced in 2013, as averting an estimated 1,190 heat-related deaths a year in the city. Source: [United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), 2025](https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download)
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in India: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=IN)
 

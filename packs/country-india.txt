@@ -594,6 +594,78 @@ Each record links to its source on Where heat's costs land; where a cost lands i
 
 Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=in) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 
+## Read on the newest pages
+
+The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 13 of the 14 newest pages name India.
+
+- [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+- High-energy active, Room air conditioners, chillers, district cooling: Room air conditioners have been estimated to account for 40-60% of peak electricity load during the hottest hours, India's district cooling roadmap notes. Source: [Bureau of Energy Efficiency (BEE) & GIZ India, 2025](https://beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf)
+- High-energy active, Who owns an air conditioner: Only 8 percent of Indian households own air-conditioning units, the World Bank's 2022 report on India's cooling sector notes. Source: [World Bank, 2022](https://documents1.worldbank.org/curated/en/099920011222212474/pdf/P15743300f4cc10380b9f6051f8e7ed1147.pdf)
+
+On the page: [8 more lines](https://beattheheat.asia/understand/cooling-trap/)
+
+- [From seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)
+- Wheat, Heat at grain filling, in spring: Mid-March 2022 heat cut India's wheat yields by 10-15 percent, the US Department of Agriculture reported, and on 13 May 2022 the Indian government announced a ban on wheat exports. Source: [USDA Foreign Agricultural Service, 2022](https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=India%20-%20Extreme%20Temperatures%20Scorch%20Indian%20Wheat%20Production_New%20Delhi_India_IN2022-0045)
+- Wheat, Late sowing: In India's North-Western Plains, late-sown wheat was likely most affected in 2022 even though many varieties carry heat tolerance, CIMMYT notes. Source: [CIMMYT, 2022](https://www.cimmyt.org/blogs/wheat-versus-heat/)
+
+On the page: [7 more lines](https://beattheheat.asia/understand/food-and-agriculture/)
+
+- [Heat and security](https://beattheheat.asia/heat-and-security/)
+- India's defence research organisation signed agreements in December 2024 for limited series production of extreme heat protective clothing with Indian manufacturers. Source: [India Ministry of Defence / Press Information Bureau (PIB), 2024](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2086250&lang=2&reg=48)
+- India's Ministry of Defence told Parliament in July 2025 that weather analysis is part of every mission plan and that climate change challenges platforms and personnel working in rough or hostile weather at sea; the answer does not single out heat. Source: [Government of India, Ministry of Defence (Rajya Sabha), 2025](https://sansad.in/getFile/annex/268/AU926_ibKvaZ.pdf?source=pqars)
+
+- [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/)
+- In July 2023, India's securities regulator issued BRSR Core, a framework for the assurance of key sustainability disclosures by listed companies and for ESG disclosures for their value chains. Source: [Securities and Exchange Board of India, 2023](https://www.sebi.gov.in/legal/circulars/jul-2023/brsr-core-framework-for-assurance-and-esg-disclosures-for-value-chain_73854.html)
+- India's BRSR reporting format asks companies for safety-related incidents among employees and workers, such as the lost time injury frequency rate and high consequence work-related injuries. Source: [Securities and Exchange Board of India, 2021](https://www.sebi.gov.in/sebi_data/commondocs/may-2021/Business%20responsibility%20and%20sustainability%20reporting%20by%20listed%20entitiesAnnexure2_p.PDF)
+
+On the page: [1 more line](https://beattheheat.asia/understand/corporate-esg/)
+
+- [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
+- India brought its four labour codes into force on 21 November 2025, among them the Occupational Safety, Health and Working Conditions Code, 2020. Source: [Press Information Bureau, Ministry of Labour and Employment, India, 2025](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192463)
+
+- [Public finance and procurement](https://beattheheat.asia/fund/public-finance/)
+- India, Sixteenth Finance Commission, 2026 to 2031: Recommends adding heatwaves and lightning to the national list of disasters. Source: [Sixteenth Finance Commission, Government of India, 2026](https://www.indiabudget.gov.in/doc/16fcvol1.pdf)
+- India, Explanatory memorandum on the Commission's report: Records a recommended corpus of ₹2,04,401 crore for the State Disaster Response and Mitigation Funds together, and ₹79,406 crore for the national funds, for 2026-27 to 2030-31. Source: [Ministry of Finance, Government of India, 2026](https://www.indiabudget.gov.in/doc/16fc.pdf)
+
+On the page: [6 more lines](https://beattheheat.asia/fund/public-finance/)
+
+- [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/)
+- India, Reserve Bank of India, climate stress test, 2024: Frames heatwaves among acute physical risks, but the hazards chosen for the banks' exercise were flood and cyclone. Source: [Reserve Bank of India (RBI), 2024](https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=22327)
+- India, Reserve Bank of India, climate directions, 2025: For the purpose of these directions, commercial banks exclude small finance banks, payment banks and local area banks. Source: [Reserve Bank of India (RBI), 2025](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13138)
+
+On the page: [7 more lines](https://beattheheat.asia/fund/banks-regulators/)
+
+- [Private capital and markets](https://beattheheat.asia/fund/private-capital/)
+- District cooling, IFC and Tabreed Asia: IFC's project record describes an equity investment of US$25 million for a 25% stake in a district cooling company, to deploy around 90,000 refrigeration tons of cooling in India and other Asian markets. Source: [International Finance Corporation (IFC), 2024](https://disclosures.ifc.org/project-detail/SII/44700/tabreed-district-cooling-company)
+- It projects the sustainable cooling market across developing economies to exceed US$600 billion a year by 2050, with India alone an estimated US$1.6 trillion opportunity by 2040. Source: [World Bank, 2026](https://documents1.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
+
+On the page: [1 more line](https://beattheheat.asia/fund/private-capital/)
+
+- [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)
+- About 30,000: deaths associated with a single five-day heatwave in India. An excess-mortality association for one heatwave, not a yearly total and not a count of certified heat deaths. Source: [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
+- About 40%: fall in informal workers' earnings during a heatwave. The figure comes from one study of informal-sector workers in India (Das and Somanathan, 2024). Source: [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
+
+On the page: [9 more lines](https://beattheheat.asia/a-livable-future/)
+
+- [How heat harms health, read for action](https://beattheheat.asia/heat-health-risks/)
+- Sweating without enough water strains the heart and can injure the kidneys. Repeated dehydration can lead to chronic kidney disease, a concern for outdoor workers in India, Mesoamerica and other regions. Source: [The Lancet, 2021](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(21)01208-3/fulltext)
+
+- [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/)
+- Only 8 percent of Indian households own an air conditioner, according to analysis in the India Cooling Action Plan, and a unit can cost between US$260 and US$500 in a country where two-thirds of people live on less than US$2 a day. Source: [World Bank, 2022](https://documents1.worldbank.org/curated/en/099920011222212474/pdf/P15743300f4cc10380b9f6051f8e7ed1147.pdf)
+- Up to 75 percent of India's workforce, about 380 million people, depend on work exposed to heat. Source: [World Bank, 2022](https://documents1.worldbank.org/curated/en/099920011222212474/pdf/P15743300f4cc10380b9f6051f8e7ed1147.pdf)
+
+On the page: [11 more lines](https://beattheheat.asia/cooling-investment-india/)
+
+- [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/)
+- Insurance covers little of what disasters cost in India: about 9% of economic loss from natural disasters is insured there, against about 58% in North America, a gap the report calls the insurance protection gap. Source: [World Economic Forum, with Allianz, 2025](https://reports.weforum.org/docs/WEF_Insuring_Against_Extreme_Heat_Navigating_Risks_in_a_Warming_World_2025.pdf)
+- Without targeted adaptation, around 160-200 million people in India could face a 5 percent chance each year of a lethal heat wave as early as 2030, the 2020 study estimates. Source: [McKinsey Global Institute, 2020](https://www.mckinsey.com/~/media/mckinsey/business%20functions/sustainability/our%20insights/will%20india%20get%20too%20hot%20to%20work/will-india-get%20too-hot-to-work-vf.pdf)
+
+On the page: [5 more lines](https://beattheheat.asia/heat-economic-risk/)
+
+- [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
+- Counting disasters in 2024 from the EM-DAT database, the event that affected the most people in the region was the April-May heatwave in Bangladesh, with around 33 million people affected and many schools closed; heatwaves in India and Pakistan followed among the deadliest events, with around 700 and roughly 550 deaths. Source: [United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), 2025](https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download)
+- In 2024 parts of northern India had brownouts as peak demand overwhelmed the grid during heat alerts; during the 2023 Pacific heat event some island communities reported hospital cooling failures and disrupted vaccine storage. Source: [United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), 2025](https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download)
+
 **Background figures from open data.** National context from open public sources, each with its year. They describe the country, not heat risk, and not any city or group within it.
 
 - Annual mean fine particulate matter (PM2.5), whole country: 42.5 µg/m³ (2023) World Health Organization

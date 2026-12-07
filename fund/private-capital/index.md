@@ -84,6 +84,69 @@ Options the documents point to. None is tested here, and none is a recommendatio
 - Aggregating many small retrofits into one portfolio, through utilities or cooling-as-a-service contracts, so they reach the size investors look for.
 - Risk pools that pair parametric wage protection with physical passive cooling, so a payout and a cooler home arrive together.
 
+## In numbers, for your country
+
+Background figures from open data read on a schedule, one country at a time. Each keeps its own year and source, and says what it is not. They sit beside the documents above; they are not findings of those documents, and they do not compare countries.
+
+Every country's figures are listed below; with JavaScript on, choose one.
+
+### Bangladesh
+
+- **Access to electricity:** 99.5% (2024) World Bank. A connection, not hours of supply or enough power to run cooling.
+- **Urban population:** 33.2% (2025) World Bank. Each country defines urban in its own way.
+
+### India
+
+- **Access to electricity:** 99.9% (2024) World Bank. A connection, not hours of supply or enough power to run cooling.
+- **Urban population:** 35.7% (2025) World Bank. Each country defines urban in its own way.
+
+### Indonesia
+
+- **Access to electricity:** 99.9% (2024) World Bank. A connection, not hours of supply or enough power to run cooling.
+- **Urban population:** 59.4% (2025) World Bank. Each country defines urban in its own way.
+
+### Nepal
+
+- **Access to electricity:** 97.9% (2024) World Bank. A connection, not hours of supply or enough power to run cooling.
+- **Urban population:** 67% (2025) World Bank. Each country defines urban in its own way.
+
+### Philippines
+
+- **Access to electricity:** 94.8% (2024) World Bank. A connection, not hours of supply or enough power to run cooling.
+- **Urban population:** 55.8% (2025) World Bank. Each country defines urban in its own way.
+
+### Sri Lanka
+
+- **Access to electricity:** 100% (2024) World Bank. A connection, not hours of supply or enough power to run cooling.
+- **Urban population:** 20.5% (2025) World Bank. Each country defines urban in its own way.
+
+### Thailand
+
+- **Access to electricity:** 100% (2024) World Bank. A connection, not hours of supply or enough power to run cooling.
+- **Urban population:** 62.8% (2025) World Bank. Each country defines urban in its own way.
+
+[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/) · [Country snapshots](https://beattheheat.asia/countries/)
+
+## Moving now
+
+Developments Common Shade follows on Signals under Corporate ESG and reporting and Cooling, newest step first, each with how far its evidence reaches.
+
+- [The EU narrows its corporate due diligence directive](https://beattheheat.asia/signals/#sig-eu-omnibus-csddd-2026) Adopted, reported · latest development February 2026
+- [Indonesia's bank climate risk assessment](https://beattheheat.asia/signals/#sig-ojk-climate-risk-banking-2026) Guidance · latest development 2026
+- [Singapore extends most climate reporting timelines](https://beattheheat.asia/signals/#sig-singapore-climate-reporting-timelines-2025) Adopted, original checked · latest development August 2025
+
+- [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) Delivered, original checked · latest development August 2026
+- [Green public procurement for room air conditioners in ASEAN](https://beattheheat.asia/signals/#sig-ace-asean-ac-green-procurement-2026) Guidance · latest development July 2026
+- [Haryana's first cold-chain development policy](https://beattheheat.asia/signals/#sig-haryana-cold-chain-policy-2026) Adopted, original checked · latest development April 2026
+
+[Corporate ESG and reporting on Signals](https://beattheheat.asia/signals/?topic=esg) · [Cooling on Signals](https://beattheheat.asia/signals/?topic=cooling)
+
+## Open questions
+
+What the documents read here do not yet measure. Each question is also on the learning agenda, dated, with what could answer it.
+
+- When cooling is financed for one building or site, what happens to heat and evening power demand in the streets and homes around it? What there is: Project records count cooling delivered on site; effects beyond the site are not measured in the documents read. · [On the learning agenda](https://beattheheat.asia/evidence-map/#q-cooling-spillover)
+
 ## Limits
 
 - This is a reading of published documents, not a survey of what institutions do. Much budgeting, lending and risk work is not public.

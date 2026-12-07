@@ -1,15 +1,15 @@
 ---
 title: "Evidence map"
 url: https://beattheheat.asia/evidence-map/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
-> How sure we are, cycle by cycle: 162 studies graded by kind, where evidence looks stronger than the funding we traced, and 52 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 162 studies graded by kind, where evidence looks stronger than the funding we traced, and 58 questions nobody has answered yet.
 
 What is still unknown?
 
-52 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
+58 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
 
 **Read first:** [Questions nobody has answered yet](#questions) · [Stronger evidence, little funding traced](#stronger)
 
@@ -19,7 +19,7 @@ What is still unknown?
 
 How sure are we, and what is still unknown?
 
-Every study graded by kind, cycle by cycle, and 52 questions nobody has answered yet.
+Every study graded by kind, cycle by cycle, and 58 questions nobody has answered yet.
 
 **Read first:** [Questions nobody has answered yet](#questions)
 
@@ -1459,6 +1459,78 @@ Opened 6 December 2026. [How the commons is growing](https://beattheheat.asia/gr
 **What could answer it (our suggestion)**: Follow variety use and the reasons behind it among smallholders over several seasons, beside seed supply and buyers.
 
 **Scale**: Two or three countries, three seasons
+
+- The protection-gap loop · Uncertain
+
+### How much heat-related public spending reaches informal and outdoor workers and tenants in informal settlements, and through which budget lines?
+
+Opened 7 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+
+**What we have**: Climate budget tags, disaster fund records and audits; none read here counts spending by who it reaches. [The studies](#ev-protection)
+
+**What could answer it (our suggestion)**: Trace heat-related lines in a few state and city budgets from allocation to the people served.
+
+**Scale**: Three states or cities, two budget years
+
+- The medical-debt trap · Uncertain
+
+### How do hot months change repayment for small borrowers, told apart from elections, debt levels and other pressures?
+
+Opened 7 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+
+**What we have**: Industry reviews and rating notes name heat beside other factors; none read here separates heat's share. [The studies](#ev-debt)
+
+**What could answer it (our suggestion)**: Read monthly repayment records against local heat days for several lenders, with their consent.
+
+**Scale**: Three lenders, two hot seasons
+
+- The cooling trap · Uncertain
+
+### When cooling is financed for one building or site, what happens to heat and evening power demand in the streets and homes around it?
+
+Opened 7 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+
+**What we have**: Project records count cooling delivered on site; effects beyond the site are not measured in the documents read. [The studies](#ev-cooling)
+
+**What could answer it (our suggestion)**: Measure night temperatures and evening demand around a few financed sites, before and after.
+
+**Scale**: Two or three sites, two summers
+
+- The energy–water loop · Uncertain
+
+### When power fails in a heatwave, which household services stop first, such as fans, medicine cold chains and water pumps, and for how long?
+
+Opened 7 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+
+**What we have**: Security assessments model failures between infrastructure systems; household effects are described only in general. [The studies](#ev-energywater)
+
+**What could answer it (our suggestion)**: Log outages during heatwaves beside household and clinic reports in a few cities.
+
+**Scale**: Three cities, one hot season
+
+- The invisible-deaths loop · Uncertain
+
+### How much heat illness at work is recorded as heat illness in company and injury reports?
+
+Opened 7 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+
+**What we have**: Reporting formats count injuries by kind and severity, not by cause. [The studies](#ev-invisible)
+
+**What could answer it (our suggestion)**: Set workplace injury records beside clinic records for the same workers in a hot season.
+
+**Scale**: A few workplaces in two sectors
+
+- The heat credit squeeze · Uncertain
+
+### Where rest in heat is paid, do workers take more of it than where it is not?
+
+Opened 7 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+
+**What we have**: Laws and guidance; few studies of the rest workers actually take. [The studies](#ev-squeeze)
+
+**What could answer it (our suggestion)**: Compare rest taken during heat alerts in workplaces with and without paid rest.
+
+**Scale**: Two countries, one hot season
 
 - The reactive-spending loop · Uncertain
 

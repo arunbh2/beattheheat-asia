@@ -1,7 +1,7 @@
 ---
 title: "Journalists and researchers: a path through Common Shade"
 url: https://beattheheat.asia/paths/research/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -47,7 +47,7 @@ Every consequence of heat and every link between them, each with its evidence.
 
 ## [How sure are we, and what is still unknown?](https://beattheheat.asia/evidence-map/)
 
-Every study graded by kind, cycle by cycle, and 52 questions nobody has answered yet.
+Every study graded by kind, cycle by cycle, and 58 questions nobody has answered yet.
 
 **Read first:** [Questions nobody has answered yet](https://beattheheat.asia/evidence-map/#questions)
 

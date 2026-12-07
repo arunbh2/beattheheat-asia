@@ -97,6 +97,58 @@ Proposals, not adopted by any regulator
 - Heat metrics in guidance on physical climate risk, so that workforce exposure is read beside exposure of assets.
 - Buyers sharing the cost of cooling with suppliers, and heat targets in sustainability-linked loans.
 
+## In numbers, for your country
+
+Background figures from open data read on a schedule, one country at a time. Each keeps its own year and source, and says what it is not. They sit beside the documents above; they are not findings of those documents, and they do not compare countries.
+
+Every country's figures are listed below; with JavaScript on, choose one.
+
+### Bangladesh
+
+- **Informal employment, share of all employment:** 84% (2024) International Labour Organization. A national share of all employment, not a count of who works in heat.
+
+### India
+
+- **Informal employment, share of all employment:** 87.2% (2025) International Labour Organization. A national share of all employment, not a count of who works in heat.
+
+### Indonesia
+
+- **Informal employment, share of all employment:** 88.3% (2024) International Labour Organization. A national share of all employment, not a count of who works in heat.
+
+### Nepal
+
+- **Informal employment, share of all employment:** 78.3% (2022) International Labour Organization. A national share of all employment, not a count of who works in heat.
+
+### Philippines
+
+- **Informal employment, share of all employment:** Not reported in this source. International Labour Organization. A national share of all employment, not a count of who works in heat.
+
+### Sri Lanka
+
+- **Informal employment, share of all employment:** 64.4% (2025) International Labour Organization. A national share of all employment, not a count of who works in heat.
+
+### Thailand
+
+- **Informal employment, share of all employment:** 63.2% (2024) International Labour Organization. A national share of all employment, not a count of who works in heat.
+
+[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/) · [Country snapshots](https://beattheheat.asia/countries/)
+
+## Moving now
+
+Developments Common Shade follows on Signals under Corporate ESG and reporting, newest step first, each with how far its evidence reaches.
+
+- [The EU narrows its corporate due diligence directive](https://beattheheat.asia/signals/#sig-eu-omnibus-csddd-2026) Adopted, reported · latest development February 2026
+- [Indonesia's bank climate risk assessment](https://beattheheat.asia/signals/#sig-ojk-climate-risk-banking-2026) Guidance · latest development 2026
+- [Singapore extends most climate reporting timelines](https://beattheheat.asia/signals/#sig-singapore-climate-reporting-timelines-2025) Adopted, original checked · latest development August 2025
+
+[Corporate ESG and reporting on Signals](https://beattheheat.asia/signals/?topic=esg)
+
+## Open questions
+
+What the documents read here do not yet measure. Each question is also on the learning agenda, dated, with what could answer it.
+
+- How much heat illness at work is recorded as heat illness in company and injury reports? What there is: Reporting formats count injuries by kind and severity, not by cause. · [On the learning agenda](https://beattheheat.asia/evidence-map/#q-heat-injury-recorded)
+
 ## Limits
 
 - This is a reading of published rules, standards and studies, not an audit of any company. Companies are not compared, rated or named.

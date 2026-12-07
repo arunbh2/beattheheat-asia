@@ -88,6 +88,63 @@ Security institutions are another audience reading the same warming. These docum
 
 [Heat insurance and financial protection](https://beattheheat.asia/paying-when-heat-strikes/insurance/) · [Where heat's costs land](https://beattheheat.asia/heat-economy/where-costs-land/) · [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/) · [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/) · [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/) · [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
 
+## In numbers, for your country
+
+Background figures from open data read on a schedule, one country at a time. Each keeps its own year and source, and says what it is not. They sit beside the documents above; they are not findings of those documents, and they do not compare countries.
+
+Every country's figures are listed below; with JavaScript on, choose one.
+
+### Bangladesh
+
+- **Informal employment, share of all employment:** 84% (2024) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Population aged 65 and over:** 6.7% (2025) World Bank. A national share of the population, not who is at risk in a city.
+
+### India
+
+- **Informal employment, share of all employment:** 87.2% (2025) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Population aged 65 and over:** 7.4% (2025) World Bank. A national share of the population, not who is at risk in a city.
+
+### Indonesia
+
+- **Informal employment, share of all employment:** 88.3% (2024) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Population aged 65 and over:** 7.5% (2025) World Bank. A national share of the population, not who is at risk in a city.
+
+### Nepal
+
+- **Informal employment, share of all employment:** 78.3% (2022) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Population aged 65 and over:** 6.6% (2025) World Bank. A national share of the population, not who is at risk in a city.
+
+### Philippines
+
+- **Informal employment, share of all employment:** Not reported in this source. International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Population aged 65 and over:** 5.7% (2025) World Bank. A national share of the population, not who is at risk in a city.
+
+### Sri Lanka
+
+- **Informal employment, share of all employment:** 64.4% (2025) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Population aged 65 and over:** 12.5% (2025) World Bank. A national share of the population, not who is at risk in a city.
+
+### Thailand
+
+- **Informal employment, share of all employment:** 63.2% (2024) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Population aged 65 and over:** 16% (2025) World Bank. A national share of the population, not who is at risk in a city.
+
+[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/) · [Country snapshots](https://beattheheat.asia/countries/)
+
+## Moving now
+
+Developments Common Shade follows on Signals under Corporate ESG and reporting and Labour and cities, newest step first, each with how far its evidence reaches.
+
+- [The EU narrows its corporate due diligence directive](https://beattheheat.asia/signals/#sig-eu-omnibus-csddd-2026) Adopted, reported · latest development February 2026
+- [Indonesia's bank climate risk assessment](https://beattheheat.asia/signals/#sig-ojk-climate-risk-banking-2026) Guidance · latest development 2026
+- [Singapore extends most climate reporting timelines](https://beattheheat.asia/signals/#sig-singapore-climate-reporting-timelines-2025) Adopted, original checked · latest development August 2025
+
+- [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026) Adopted, original checked · latest development 1 December 2026
+- [The Philippines issues guidelines on heat stress at work and on compensation for heat illness](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) Adopted, reported · latest development 27 October 2026
+- [Employers in Malaysia advised on heat stress at work](https://beattheheat.asia/signals/#sig-my-heat-stress-employer-liability-2026) Guidance · latest development 24 September 2026
+
+[Corporate ESG and reporting on Signals](https://beattheheat.asia/signals/?topic=esg) · [Labour and cities on Signals](https://beattheheat.asia/signals/?topic=labour)
+
 ## Limits
 
 How to read these figures
