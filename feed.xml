@@ -5,8 +5,15 @@
   <link href="https://beattheheat.asia/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://beattheheat.asia/growing/" rel="alternate" type="text/html"/>
   <id>https://beattheheat.asia/</id>
-  <updated>2026-12-06T00:00:00Z</updated>
+  <updated>2026-12-07T00:00:00Z</updated>
   <rights>CC BY 4.0</rights>
+  <entry>
+    <title>What applies to my workplace: the heat law guide turned into a tool</title>
+    <link href="https://beattheheat.asia/growing/#g-100x-law-tool-1" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-100x-law-tool-1</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>Workplace heat law in Asia was good reading but stopped there. Now a union organiser, a health worker or an employer can choose a country, where the work happens and how it is arranged, and get the checked lines that speak of that workplace, what was not found in them, and questions to take to the workplace, with the not-legal-advice note on every result.</summary>
+  </entry>
   <entry>
     <title>How defence and intelligence documents read extreme heat, and what they do not yet see</title>
     <link href="https://beattheheat.asia/growing/#g-heat-security-1" rel="alternate" type="text/html"/>
@@ -209,12 +216,5 @@
     <id>https://beattheheat.asia/growing/#g-q-night-recovery-2026-12-01</id>
     <updated>2026-12-01T00:00:00Z</updated>
     <summary>Sensors in 12 informal settlements in Makassar showed chronic heat stress inside homes that weather stations underestimated; sleep and next-day work were not measured.</summary>
-  </entry>
-  <entry>
-    <title>Counting heat deaths</title>
-    <link href="https://beattheheat.asia/growing/#g-q-uncounted-2026-12-01" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-q-uncounted-2026-12-01</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>In four Philippine cities, most of the heat risk to life came from high temperatures themselves rather than the extra effect of a heat wave, so counting only heat-wave deaths misses much of it.</summary>
   </entry>
 </feed>

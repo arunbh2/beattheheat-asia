@@ -4,7 +4,9 @@
 // Each opens with its note (not investment advice; not legal advice, consult qualified local counsel), then Common
 // Shade's plain-English explainer, the checked lines (a line shows only when verify-sources.yml found every term it
 // names), Common Shade's labelled reading, labelled proposals, limits and the sources, each linked once it passed.
-// Also fills the pointer on Practical actions (<!--wl:practical--> markers in practical/index.html). Reuses the World
+// The law page also carries "What applies to my workplace" (Phase 3 of briefs/new-pages-100x-prompt.md): the checked
+// lines with their fit, passed in as window.WLAW, matched in the browser by act/workplace-heat-law/applies-core.js, with
+// its own small stylesheet (applies.css, written here). Also fills the pointer on Practical actions (<!--wl:practical--> markers in practical/index.html). Reuses the World
 // Bank heat pages' stylesheet. Called by tools/build-pages.js.
 "use strict";
 const fs = require("fs"), path = require("path");
@@ -27,9 +29,23 @@ function fill(ROOT, esc) {
   const out = html.replace(re, `<!--wl:practical-->${PRACTICAL(esc)}<!--/wl:practical-->`); if (out !== html) fs.writeFileSync(f, out);
 }
 
+// the tool's small stylesheet: one scale for boxes and type (tools/card-rules.js, tools/type-rules.js); print keeps the result only
+const APPLIES_CSS = `.wl-form{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:var(--s-3);margin:var(--s-3) 0}
+.wl-form label{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:var(--fs-14);line-height:1.4}
+.wl-form select{min-height:44px;max-width:100%;font:inherit;font-weight:400;font-size:var(--fs-16);padding:6px 10px;border:1px solid var(--line-strong);border-radius:var(--r-sm);background:#fff;color:var(--ink)}
+.wl-res{margin-top:var(--s-3)}
+.wl-h{font-family:var(--font-body);font-weight:700;font-size:var(--fs-18);line-height:1.15;text-transform:none;margin:var(--s-4) 0 var(--s-2)}
+.wl-other{margin-top:var(--s-4)}.wl-other>summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.wl-acts{display:flex;flex-wrap:wrap;gap:var(--s-2);align-items:center;margin-top:var(--s-3)}
+@media print{html.wl-print .wbh>:not(#what-applies),html.wl-print #what-applies>:not([data-wl]),html.wl-print [data-wl] form,html.wl-print .wl-acts{display:none!important}html.wl-print .wl-other{display:block}html.wl-print .wl-other>*{display:block}}
+`;
+
 module.exports = function build({ page, write, esc, ROOT }) {
   const V = (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [, "1"])[1];
   const HEAD = `<link rel="stylesheet" href="/a-livable-future/wb-heat.css?v=${V}">`;
+  fs.mkdirSync(path.join(ROOT, T.LAW.slug), { recursive: true });
+  fs.writeFileSync(path.join(ROOT, T.LAW.slug, "applies.css"), APPLIES_CSS);
+  const LAW_HEAD = `${HEAD}<link rel="stylesheet" href="/${T.LAW.slug}/applies.css?v=${V}"><script defer src="/${T.LAW.slug}/applies-core.js?v=${V}"></script><script defer src="/${T.LAW.slug}/applies.js?v=${V}"></script>`;
   const exists = u => { const p = u.split("#")[0].replace(/^\//, ""); return !p || fs.existsSync(path.join(ROOT, p, "index.html")) || fs.existsSync(path.join(ROOT, p)) || [T.ESG.slug, T.LAW.slug].includes(p.replace(/\/$/, "")); };
   const link = ([u, t]) => { if (!exists(u)) throw new Error(`esg-workplace: link to a page that does not exist: ${u}`); return `<a href="${esc(u)}">${esc(t)}</a>`; };
   const ext = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${t}<span class="visually-hidden"> (opens in a new tab)</span></a>`;
@@ -48,7 +64,8 @@ module.exports = function build({ page, write, esc, ROOT }) {
       <div class="cs-note cs-note--limit" role="note"><p class="cs-note__label">${esc(opts.noteLabel)}</p><p>${esc(opts.note)}</p></div>
     </header>
     <nav class="br-s" aria-label="On this page"><ul class="sol-bar">
-      <li><a href="#${opts.explainId}">${esc(opts.explainNav)}</a></li>${shown.map(s => `<li><a href="#${s.id}">${esc(s.h)}</a></li>`).join("")}<li><a href="#reading">${esc(opts.readingNav)}</a></li><li><a href="#proposals">Proposals</a></li><li><a href="#sources">Sources</a></li></ul></nav>
+      ${opts.tool ? `<li><a href="#${T.APPLIES.id}">${esc(T.APPLIES.h)}</a></li>` : ""}<li><a href="#${opts.explainId}">${esc(opts.explainNav)}</a></li>${shown.map(s => `<li><a href="#${s.id}">${esc(s.h)}</a></li>`).join("")}<li><a href="#reading">${esc(opts.readingNav)}</a></li><li><a href="#proposals">Proposals</a></li><li><a href="#sources">Sources</a></li></ul></nav>
+    ${opts.tool ? opts.tool(D, src) : ""}
     ${opts.explain}
     ${sections.map(section).join("")}
     <section class="br-s" id="reading"><h2>${esc(opts.readingH)}</h2>
@@ -62,7 +79,7 @@ module.exports = function build({ page, write, esc, ROOT }) {
       <p class="br-lede">A source is linked once it opened and the words its lines rest on were found there. ${n("checked")} of ${D.length} are checked so far.</p>
       <ol class="refs__list">${D.map(d => `<li>${d.status === "checked" ? ext(d.url, esc(d.title)) : `<q class="hr-t">${esc(d.title)}</q>`} <span class="sol-note">${esc(d.publisher)} · ${esc(String(d.year))} · ${esc(STATUS[d.status])}</span></li>`).join("")}</ol></section>
   </article>`;
-    write(P.slug, page(P.slug, P.title, P.desc, html, HEAD));
+    write(P.slug, page(P.slug, P.title, P.desc, html, opts.head || HEAD));
     console.log(`  ${P.slug}: ${T.gate(all).shown.length} of ${all.length} lines, ${n("checked")} of ${D.length} sources checked${T.gate(all).held.length ? `; held back until their terms are found: ${T.gate(all).held.map(c => `${c.src[0]}: ${c.terms.join(" + ")}`).join(" | ")}` : ""}`);
     return D;
   }
@@ -75,11 +92,31 @@ module.exports = function build({ page, write, esc, ROOT }) {
       <div class="hub-grid">${T.KINDS.map(([h, t]) => `<div class="cs-card"><h3>${esc(h)}</h3><p>${esc(t)}</p></div>`).join("")}</div>
       <div class="cs-note cs-note--example"><p class="cs-note__label">Heat index or WBGT</p><p>${esc(T.HEAT_INDEX)} <a href="/heat-and-security/">How wet-bulb and WBGT differ</a> · <a href="/wet-bulb-wall/">The wet-bulb wall</a></p></div></section>`;
 
+  // "What applies to my workplace": the form, a no-JS note, and the checked lines with their fit and source as data
+  const A = T.APPLIES;
+  const tool = (D, src) => {
+    const shown = T.gate(T.ALL_LAW()).shown, at = new Set(shown.map(c => c.fit.at));
+    const lines = shown.map(c => { const d = D.find(x => x.sid === T.via(c)); return { text: c.text, at: c.fit.at, where: c.fit.where, who: c.fit.who, names: c.fit.names,
+      src: d && d.status === "checked" ? { url: d.url, label: `${d.publisher}, ${d.year}` } : null }; });
+    const countries = Object.fromEntries(Object.entries(A.countries).filter(([k]) => at.has(k)));
+    const opt = (list, ph) => `<option value="">${esc(ph)}</option>${list.map(([v, t]) => `<option value="${esc(v)}">${esc(t)}</option>`).join("")}`;
+    const data = JSON.stringify({ lines, note: T.NOT_LEGAL, words: Object.assign({}, A, { countries }) }).replace(/</g, "\\u003c");
+    return `<section class="br-s" id="${A.id}"><h2>${esc(A.h)}</h2>
+      <p class="br-lede">${esc(A.lede)}</p>
+      <p class="sol-note" data-wl-nojs>${esc(A.nojs)}</p>
+      <div data-wl hidden><form class="wl-form" action="#${A.id}">
+        <label>Country<select name="c">${opt(Object.entries(countries).sort((a, b) => a[1].replace(/^The /, "").localeCompare(b[1].replace(/^The /, ""))), "Choose a country")}</select></label>
+        <label>Where the work happens<select name="where">${opt(A.where, "Choose a place")}</select></label>
+        <label>How the work is arranged<select name="who">${opt(A.who, "Choose an arrangement")}</select></label>
+      </form><div data-wl-out></div></div>
+      <script>window.WLAW=${data};</script></section>`;
+  };
+
   const esgDocs = one(T.ESG, T.ESG_SECTIONS, { eyebrow: "Understand · Heat as continuity failure", noteLabel: "Not investment advice", note: T.NOT_INVEST,
     explainId: "plain-english", explainNav: "ESG in plain English", explain: primer, readingNav: "What reporting does not yet see", readingH: "What reporting does not yet see",
     reading: T.ESG_READING, propLabel: "Proposals, not adopted by any regulator", proposals: T.ESG_PROPOSALS, limits: T.ESG_LIMITS, links: T.ESG_LINKS });
   const lawDocs = one(T.LAW, T.LAW_SECTIONS, { eyebrow: "Act · At work", noteLabel: "Not legal advice", note: T.NOT_LEGAL,
-    explainId: "kinds", explainNav: "Four kinds of rule", explain: kinds, readingNav: "What the rules do not yet reach", readingH: "What these rules do not yet reach",
+    explainId: "kinds", explainNav: "Four kinds of rule", explain: kinds, tool, head: LAW_HEAD, readingNav: "What the rules do not yet reach", readingH: "What these rules do not yet reach",
     reading: T.LAW_READING, propLabel: "Proposals, not adopted law", proposals: T.LAW_PROPOSALS, limits: T.LAW_LIMITS, links: T.LAW_LINKS });
   fill(ROOT, esc);
   return { esgDocs, lawDocs };

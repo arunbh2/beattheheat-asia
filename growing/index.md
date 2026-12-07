@@ -1,11 +1,11 @@
 ---
 title: "Watch Common Shade grow"
 url: https://beattheheat.asia/growing/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 146 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 147 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,11 +13,26 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-146 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+147 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
 ## Updates, newest first
+
+Tool improved · Institutions and plans
+
+### What applies to my workplace: the heat law guide turned into a tool
+
+Added 7 December 2026 · A decision tool on the workplace heat law guide 7 December 2026
+
+Why it matters our readingWorkplace heat law in Asia was good reading but stopped there. Now a union organiser, a health worker or an employer can choose a country, where the work happens and how it is arranged, and get the checked lines that speak of that workplace, what was not found in them, and questions to take to the workplace, with the not-legal-advice note on every result.
+
+ReviewDraws only on lines whose terms were found; the matching is Common Shade's reading of each line's own words, labelled; no score; choices stay in the address; not legal advice.
+
+[Find what applies to a workplace](https://beattheheat.asia/act/workplace-heat-law/#what-applies)
+[Workplace heat law in Asia: a practical guide](https://beattheheat.asia/act/workplace-heat-law/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=What%20applies%20to%20my%20workplace%3A%20the%20heat%20law%20guide%20turned%20into%20a%20tool&ref=g-100x-law-tool-1#way-share)
 
 Interpretation revised · Institutions and plans
 

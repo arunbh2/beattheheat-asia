@@ -22,7 +22,12 @@ const ALIAS = {
 const id = s => ALIAS[s] || s;
 // o.key names a line; o.over names the line it replaces once its own terms are confirmed (a line read from the primary
 // text takes the place of one read from a summary; until then the earlier line stays)
-const C = (text, terms, src, o = {}) => ({ text, terms, src: [].concat(src).map(id), key: o.key || null, over: o.over || null });
+// o.fit (law lines only): Common Shade's reading of whom and where a line speaks of, read from the line's own words, for
+// "What applies to my workplace": at (a country code, or "all"), where (outdoor, indoor or any), who (employee, platform,
+// informal, or any; a list where a line names more than one) and names (measure: names a heat measure or limit; pay: paid
+// rest or compensation; order: a local order; context: a figure, not a rule, left out of the tool)
+const F = (at, where, who, names = []) => ({ at, where, who: [].concat(who), names });
+const C = (text, terms, src, o = {}) => ({ text, terms, src: [].concat(src).map(id), key: o.key || null, over: o.over || null, fit: o.fit || null });
 const via = c => c.src.find(s => G.found(s, c.terms)) || "";
 const ok = c => !!(c.terms.length && via(c));
 function gate(list) {
@@ -104,89 +109,89 @@ const CHAINS = [
 // ---------- workplace law, country by country ----------
 const SG = [
   C("Singapore's Ministry of Manpower announced on 28 August 2026 enhanced heat stress measures for outdoor work from 1 December 2026, including training.",
-    ["1 December 2026", "28 August 2026", "training"], "ew-mom-2026-release"),
+    ["1 December 2026", "28 August 2026", "training"], "ew-mom-2026-release", { fit: F("sg", "outdoor", "employee") }),
   C("Its guidance asks employers, at high heat stress levels, to give workers doing heavy physical work a minimum rest break of 10 minutes every hour, counted as paid working hours.",
-    ["considered paid working hours", "a minimum rest break of 10 minutes is required every hour"], "ew-mom-faq"),
+    ["considered paid working hours", "a minimum rest break of 10 minutes is required every hour"], "ew-mom-faq", { fit: F("sg", "outdoor", "employee", ["pay"]) }),
   C("The guidance also requires employers to acclimatise workers new to Singapore or back from long leave over at least 7 days, and to monitor WBGT every hour, with meters on site at shipyards and larger construction sites.",
-    ["7 days", "shipyards"], "ew-mom-page"),
+    ["7 days", "shipyards"], "ew-mom-page", { fit: F("sg", "outdoor", "employee", ["measure"]) }),
 ];
 const MY = [
   C("Malaysia's Department of Occupational Safety and Health publishes guidelines on managing heat stress at the workplace, based on the wet-bulb globe temperature (WBGT).",
-    ["Heat Stress", "WBGT"], "ew-my-dosh-2016"),
+    ["Heat Stress", "WBGT"], "ew-my-dosh-2016", { fit: F("my", "any", "employee", ["measure"]) }),
   C("Under Malaysia's amended Occupational Safety and Health Act, the maximum fine for an employer under its general duties is up to RM500,000; before 1 June 2024 it was RM50,000, a consultancy's guide records.",
-    ["RM500,000", "1 June 2024"], "ew-my-ktp", { key: "my-ktp" }),
+    ["RM500,000", "1 June 2024"], "ew-my-ktp", { key: "my-ktp", fit: F("my", "any", "employee") }),
   C("Malaysia's Occupational Safety and Health (Amendment) Act 2022 raised the maximum fine under the general duties of employers and others from fifty thousand to five hundred thousand ringgit, and added a duty on every employer, self-employed person and principal to conduct a risk assessment and implement the controls it shows are needed.",
-    ["fifty thousand", "five hundred thousand", "Duty to conduct and implement risk assessment"], "nx-my-a1648", { over: "my-ktp" }),
+    ["fifty thousand", "five hundred thousand", "Duty to conduct and implement risk assessment"], "nx-my-a1648", { over: "my-ktp", fit: F("my", "any", ["employee","informal"]) }),
   C("The amended Act came into operation on 1 June 2024, by a notice in the Federal Government Gazette.",
-    ["appoints 1 June 2024 as the date on which the Act comes into operation", "Act A1648"], "nx-my-pub128"),
+    ["appoints 1 June 2024 as the date on which the Act comes into operation", "Act A1648"], "nx-my-pub128", { fit: F("my", "any", ["employee","informal"]) }),
   C("A legal update from Rajah & Tann Asia sets out what Malaysia's Occupational Safety and Health Act 1994 means for employers managing heat stress.",
-    ["Occupational Safety and Health Act 1994", "heat stress"], "ew-my-rajah"),
+    ["Occupational Safety and Health Act 1994", "heat stress"], "ew-my-rajah", { fit: F("my", "any", "employee") }),
 ];
 const PH = [
   C("In October 2026, the Philippines' labour department issued a labor advisory on preventing and managing heat stress at work, with steps tied to the heat index, including flexible work arrangements.",
-    ["heat index", "flexible work"], "ew-ph-newswatch"),
+    ["heat index", "flexible work"], "ew-ph-newswatch", { fit: F("ph", "any", "employee", ["measure"]) }),
   C("Labor Advisory No. 20, Series of 2026, sets guidelines on preventing and managing heat stress during El Niño and other periods of extreme heat.",
-    ["Labor Advisory No. 20", "Heat Stress"], "ew-ph-la20"),
+    ["Labor Advisory No. 20", "Heat Stress"], "ew-ph-la20", { fit: F("ph", "any", "employee") }),
   C("The department also set rules for compensating heat-related illnesses under the employees' compensation programme.",
-    ["heat", "compensation"], "ew-ph-comp"),
+    ["heat", "compensation"], "ew-ph-comp", { fit: F("ph", "any", "employee", ["pay"]) }),
   C("Labor Advisory No. 19, Series of 2026, sets guidelines on when heat stress and heat-related illnesses are compensable under the Employees' Compensation Program.",
-    ["Employees' Compensation", "Heat-Related Illnesses"], "ew-ph-la19"),
+    ["Employees' Compensation", "Heat-Related Illnesses"], "ew-ph-la19", { fit: F("ph", "any", "employee", ["pay"]) }),
 ];
 const ID_VN_TH = [
   C("Indonesia's Minister of Manpower Regulation No. 5 of 2018 on occupational safety and health in the working environment sets heat exposure limits using a wet-bulb globe temperature index.",
-    ["Indeks Suhu Basah dan Bola", "Nomor 5 Tahun 2018"], "ew-id-permenaker"),
+    ["Indeks Suhu Basah dan Bola", "Nomor 5 Tahun 2018"], "ew-id-permenaker", { fit: F("id", "any", "employee", ["measure"]) }),
   C("Viet Nam's national technical regulation QCVN 26:2016/BYT sets permissible values for the microclimate in the workplace.",
-    ["QCVN 26:2016/BYT", "microclimate"], "ew-vn-qcvn"),
+    ["QCVN 26:2016/BYT", "microclimate"], "ew-vn-qcvn", { fit: F("vn", "any", "employee", ["measure"]) }),
   C("Viet Nam's national technical regulation on the microclimate, as published by the national institute of occupational safety and health, sets permissible values of the microclimate in the workplace.",
-    ["microclimate", "permissible"], "ew-vn-vnniosh"),
+    ["microclimate", "permissible"], "ew-vn-vnniosh", { fit: F("vn", "any", "employee", ["measure"]) }),
   C("Thailand has amended its workplace requirements on heat, noise and lighting.",
-    ["heat, noise and lighting"], "ew-th-enviliance", { key: "th-amend" }),
+    ["heat, noise and lighting"], "ew-th-enviliance", { key: "th-amend", fit: F("th", "any", "employee") }),
   C("In January 2022, Thailand amended its requirements on how heat, noise and lighting at work are measured, an environmental compliance service records.",
-    ["heat, noise and lighting measurement", "31 January 2022"], "nx-th-measure", { over: "th-amend" }),
+    ["heat, noise and lighting measurement", "31 January 2022"], "nx-th-measure", { over: "th-amend", fit: F("th", "any", "employee", ["measure"]) }),
   C("Thailand's Ministerial Regulation of B.E. 2559 (2016) on heat, light and noise requires employers to provide an appropriate working environment related to heat, noise and lighting, kept within the standards set by notification, the same service's summary records.",
-    ["B.E.2559 (2016)", "appropriate working environment related to heat, noise and lighting", "not to exceed standard"], "nx-th-2559"),
+    ["B.E.2559 (2016)", "appropriate working environment related to heat, noise and lighting", "not to exceed standard"], "nx-th-2559", { fit: F("th", "any", "employee", ["measure"]) }),
   C("For Cambodia, the Better Work guide to the labour law for the garment industry records that employers have to keep the temperature in the workplace reasonable for employees and keep thermometers in the workplace to monitor it, citing ministry regulations.",
-    ["temperature in the workplace is reasonable", "thermometers in the workplace", "PRAKAS 125/01"], "nx-kh-bw-guide"),
+    ["temperature in the workplace is reasonable", "thermometers in the workplace", "PRAKAS 125/01"], "nx-kh-bw-guide", { fit: F("kh", "indoor", "employee", ["measure"]) }),
   C("Myanmar's Occupational Safety and Health Law, 2019 lets inspectors assess and record the impact of noise, illumination, temperature, dust, fumes and hazardous materials on the workplace environment, in an English translation of the law.",
-    ["Occupational Safety and Health Law", "illumination, temperature"], "nx-mm-osh"),
+    ["Occupational Safety and Health Law", "illumination, temperature"], "nx-mm-osh", { fit: F("mm", "any", "employee") }),
 ];
 const SOUTH = [
   C("India brought its four labour codes into force on 21 November 2025, among them the Occupational Safety, Health and Working Conditions Code, 2020.",
-    ["21st November 2025", "Occupational Safety, Health and Working Conditions Code"], ["nx-in-pib", "nx-in-pib-copy", "ew-in-taxmann"]),
+    ["21st November 2025", "Occupational Safety, Health and Working Conditions Code"], ["nx-in-pib", "nx-in-pib-copy", "ew-in-taxmann"], { fit: F("in", "any", "employee") }),
   C("In March 2026, Odisha's government barred outdoor labour work from 11 am to 3 pm during the heatwave.",
-    ["11 am to 3 pm", "outdoor"], "ew-in-odisha"),
+    ["11 am to 3 pm", "outdoor"], "ew-in-odisha", { fit: F("in", "outdoor", "any", ["order"]) }),
   C("Pakistan's Factories Act, 1934 has a section on ventilation and temperature in factories.",
-    ["Ventilation and temperature"], ["ew-pk-factories", "ew-pk-factories-2"]),
+    ["Ventilation and temperature"], ["ew-pk-factories", "ew-pk-factories-2"], { fit: F("pk", "indoor", "employee") }),
   C("Bangladesh's Labour Act, 2006 also has a section on ventilation and temperature.",
-    ["Ventilation and temperature"], "ew-bd-labour"),
+    ["Ventilation and temperature"], "ew-bd-labour", { fit: F("bd", "indoor", "employee") }),
   C("Nepal's Labour Act, 2017 requires employers to formulate and implement a policy on safety and health at the workplace, and to make a safe environment for work through appropriate safety and health arrangements.",
-    ["formulate and implement a policy on safety and health", "To make safe environment for work by making appropriate safety and health arrangements"], "nx-np-labour"),
+    ["formulate and implement a policy on safety and health", "To make safe environment for work by making appropriate safety and health arrangements"], "nx-np-labour", { fit: F("np", "any", "employee") }),
   C("Sri Lanka's Factories Ordinance requires effective provision for securing and maintaining a reasonable temperature in each workroom, and lets the Minister prescribe a standard of reasonable temperature and direct that thermometers be provided.",
-    ["securing and maintaining a reasonable temperature in each workroom", "prescribe a standard of reasonable temperature", "direct that thermometers shall be provided"], "nx-lk-factories"),
+    ["securing and maintaining a reasonable temperature in each workroom", "prescribe a standard of reasonable temperature", "direct that thermometers shall be provided"], "nx-lk-factories", { fit: F("lk", "indoor", "employee", ["measure"]) }),
 ];
 // ---------- measuring heat at work ----------
 const MEASURE = [
   C("ISO 7243 sets out how to assess heat stress at work with the wet-bulb globe temperature (WBGT) index, which combines the natural wet-bulb temperature, the globe temperature and, outdoors, the air temperature.",
-    ["7243", "globe temperature"], "ew-iso-7243"),
+    ["7243", "globe temperature"], "ew-iso-7243", { fit: F("all", "any", "any", ["measure"]) }),
   C("WHO describes workplace heat stress and the value of Occupational Heat Action Programmes, and notes that pregnant women and older workers are among those at higher risk.",
-    ["Occupational Heat Action Programmes", "pregnant women", "older workers"], "ew-who-qa"),
+    ["Occupational Heat Action Programmes", "pregnant women", "older workers"], "ew-who-qa", { fit: F("all", "any", "any") }),
 ];
 // ---------- workers beyond the payroll ----------
 const BEYOND = [
   C("In 2026, the International Labour Conference adopted a Convention on decent work in the platform economy, with a part on occupational safety and health for digital platform workers.",
-    ["platform economy", "occupational safety and health", "platform workers"], "ew-ilo-c193"),
+    ["platform economy", "occupational safety and health", "platform workers"], "ew-ilo-c193", { fit: F("all", "any", "platform") }),
   C("Singapore's Platform Workers Act gives platform workers protections covering work injury compensation, among others.",
-    ["work injury compensation", "platform workers"], "ew-sg-pwa"),
+    ["work injury compensation", "platform workers"], "ew-sg-pwa", { fit: F("sg", "any", "platform", ["pay"]) }),
   C("A 2026 paper from ISIS Malaysia examines Malaysia's law on gig workers.",
-    ["Gig Workers"], "ew-my-isis-gig", { key: "my-gig" }),
+    ["Gig Workers"], "ew-my-isis-gig", { key: "my-gig", fit: F("my", "any", "platform") }),
   C("Malaysia's Gig Workers Act 2025 has a part on occupational safety and health, under which the Director General of Occupational Safety and Health supervises how contracting entities and gig workers meet their obligations; the ILO's legislation database lists the Act as in force.",
-    ["Part IX OCCUPATIONAL SAFETY AND HEALTH", "shall supervise the compliance of obligations by contracting entities and gig workers", "In force"], "nx-ilo-gig-872", { over: "my-gig" }),
+    ["Part IX OCCUPATIONAL SAFETY AND HEALTH", "shall supervise the compliance of obligations by contracting entities and gig workers", "In force"], "nx-ilo-gig-872", { over: "my-gig", fit: F("my", "any", "platform") }),
   C("A WHO and WMO report in 2025 estimated that 2.4 billion workers are exposed to excessive heat.",
-    ["2.4 billion", "heat stress"], "ew-un-whowmo"),
+    ["2.4 billion", "heat stress"], "ew-un-whowmo", { fit: F("all", "any", "any", ["context"]) }),
 ];
 const PAY = [
   C("SEWA's parametric heat cover pays out to informal women workers when temperatures pass a set trigger; CGAP's case study notes that the trigger might not match the losses each person has.",
-    ["the predefined trigger event might not align with the actual losses incurred by individuals"], "ew-cgap-sewa"),
+    ["the predefined trigger event might not align with the actual losses incurred by individuals"], "ew-cgap-sewa", { fit: F("in", "any", "informal", ["pay"]) }),
 ];
 
 const ESG_SECTIONS = [
@@ -213,6 +218,42 @@ const KINDS = [
   ["A local order", "A city or state order in a heatwave, such as moving outdoor working hours away from the middle of the day."],
 ];
 const HEAT_INDEX = "The heat index and WBGT are different numbers. The heat index combines air temperature and humidity in the shade. WBGT also counts sun, radiant heat and wind, which is why workplace standards use it. A rule tied to the heat index can read lower than the heat a worker in the sun is under.";
+
+// ---------- "What applies to my workplace" (Phase 3 of briefs/new-pages-100x-prompt.md): the decision tool on the law page ----------
+// Words only; the matching is act/workplace-heat-law/applies-core.js, shared by the page script and the checks. The tool
+// draws only on the checked lines above (gate().shown) through each line's fit, gives no score and stores nothing beyond
+// the address. "Not found" describes the lines on this page, never a country's law.
+const APPLIES = {
+  id: "what-applies", h: "What applies to my workplace",
+  lede: "Choose a country, where the work happens and how it is arranged. The tool picks the checked lines on this page that speak of that workplace, and says what was not found in them.",
+  how: "Matched by Common Shade from each line's own words. Lines for the same country that do not match are listed under the result, so nothing is hidden.",
+  nojs: "This tool needs JavaScript. Every line it draws on is listed below, country by country.",
+  where: [["outdoor", "Outdoors: sites, farms, streets"], ["indoor", "Indoors: factory, shop, warehouse"], ["home", "At home: home-based work"]],
+  who: [["employee", "An employee"], ["contract", "A contract or agency worker"], ["platform", "A platform or gig worker"], ["informal", "Informal or self-employed"]],
+  countries: { bd: "Bangladesh", kh: "Cambodia", in: "India", id: "Indonesia", my: "Malaysia", mm: "Myanmar", np: "Nepal", pk: "Pakistan", ph: "The Philippines", sg: "Singapore", lk: "Sri Lanka", th: "Thailand", vn: "Viet Nam" },
+  empty: "Choose a country, where the work happens and how it is arranged to see the lines that speak of it.",
+  hitH: "Lines that speak of this workplace", noneHit: "None of the checked lines for this country speaks of this workplace in its own words. The other lines for the country are listed below.",
+  acrossH: "Across countries", gapH: "Not found in the lines checked here", gapLabel: "Common Shade's reading: it describes the lines on this page, not the country's law",
+  qH: "Questions to take to the workplace", qLabel: "Common Shade's suggestions, not the sources'", otherH: "Other lines for this country, for other workplaces",
+  print: "Print this result", copy: "Copy link to this result", copied: "Link copied",
+  gaps: {
+    contract: ["Whether a contract or agency worker is owed these duties, and by which company, depends on the law and the contract. The lines for this country set employers' duties.", [["/rest-without-losing-income/", "Rest without losing income"]]],
+    platform: ["No line checked here for this country names platform or gig workers. Whether the employers' duties for this country reach platform work depends on the law and the contract.", [["/rest-without-losing-income/", "Rest without losing income"], ["/paying-when-heat-strikes/insurance/", "Heat insurance and financial protection"]]],
+    informal: ["No line checked here for this country reaches work with no employer. Most lines set employers' duties.", [["/home-is-also-the-workplace/", "Home is also the workplace"], ["/rest-without-losing-income/", "Rest without losing income"], ["/paying-when-heat-strikes/insurance/", "Heat insurance and financial protection"]]],
+    outdoor: ["No line checked here for this country names outdoor work. A general duty may still reach it; how is a question for the law and the facts.", [["/actions/", "Practical actions"]]],
+    home: ["No line checked here for this country speaks of heat in work done at home.", [["/home-is-also-the-workplace/", "Home is also the workplace"]]],
+    measure: ["None of the matching lines for this country names a heat measure or a level at which something has to happen.", [["/heat-and-security/", "How wet-bulb and WBGT differ"], ["/wet-bulb-wall/", "The wet-bulb wall"]]],
+    pay: ["None of the matching lines for this country says whether rest in heat is paid, or how heat illness is compensated. A rest break protects health; pay during the break decides whether people take it.", [["/rest-without-losing-income/", "Rest without losing income"], ["/paying-when-heat-strikes/insurance/", "Heat insurance and financial protection"]]],
+  },
+  questions: {
+    all: ["Which heat measure is used here, WBGT or the heat index, who reads it, and how often?", "At what heat level do rest, water and shade change, and is that rest paid?", "Is heat illness here recorded as work-related, and who decides?"],
+    employee: "Who at the workplace can stop work when heat is dangerous?",
+    contract: "Which company answers for safety here: the agency, the contractor or the site?",
+    platform: "Does the platform's injury cover include heat illness, and who on its side answers for safety?",
+    informal: "In a heatwave, who could pay for a day of rest: a scheme, insurance, a buyer or a fund?",
+  },
+};
+const APPLIES_MD = `${APPLIES.h} (a tool on the page): choose a country, where the work happens (outdoors, indoors, at home) and how it is arranged (employee, contract or agency worker, platform or gig worker, self-employed or informal). It lists the checked lines below that speak of that workplace, what was not found in them (Common Shade's reading, describing the lines, not the law), and questions to take to the workplace. It gives no score, and the not-legal-advice note travels with every result.`;
 
 // ---------- readings (Common Shade's, labelled, links only, no new claims) ----------
 const ESG_READING = [
@@ -263,10 +304,10 @@ function md(site = SITE) {
   return [`## ${ESG.title}`, `${site}/${ESG.slug}/`, ESG.lede, NOT_INVEST, "ESG in plain English (Common Shade's explainer):", ...PRIMER.map(([h, t]) => `- ${h}: ${t}`),
     ...ESG_SECTIONS.flatMap(sec), "What reporting does not yet see (Common Shade's reading):", ...read(ESG_READING),
     "Proposals under discussion (not adopted by any regulator):", ...ESG_PROPOSALS.map(t => `- ${t}`), "Limits:", ...ESG_LIMITS.map(t => `- ${t}`),
-    "", `## ${LAW.title}`, `${site}/${LAW.slug}/`, LAW.lede, NOT_LEGAL, "Four kinds of rule (Common Shade's explainer):", ...KINDS.map(([h, t]) => `- ${h}: ${t}`), HEAT_INDEX,
+    "", `## ${LAW.title}`, `${site}/${LAW.slug}/`, LAW.lede, NOT_LEGAL, APPLIES_MD, "Four kinds of rule (Common Shade's explainer):", ...KINDS.map(([h, t]) => `- ${h}: ${t}`), HEAT_INDEX,
     ...LAW_SECTIONS.flatMap(sec), "What these rules do not yet reach (Common Shade's reading):", ...read(LAW_READING),
     "Proposals under discussion (not adopted law):", ...LAW_PROPOSALS.map(t => `- ${t}`), "Limits:", ...LAW_LIMITS.map(t => `- ${t}`)].join("\n");
 }
 
-module.exports = { ESG, LAW, ALIAS, id, C, ok, via, gate, NOT_INVEST, NOT_LEGAL, PRIMER, KINDS, HEAT_INDEX, ESG_SECTIONS, LAW_SECTIONS,
+module.exports = { ESG, LAW, ALIAS, id, C, F, APPLIES, APPLIES_MD, ok, via, gate, NOT_INVEST, NOT_LEGAL, PRIMER, KINDS, HEAT_INDEX, ESG_SECTIONS, LAW_SECTIONS,
   ESG_READING, LAW_READING, ESG_PROPOSALS, LAW_PROPOSALS, ESG_LIMITS, LAW_LIMITS, ESG_LINKS, LAW_LINKS, ALL, ALL_ESG, ALL_LAW, heldBack, termsBySource, md, SITE };
