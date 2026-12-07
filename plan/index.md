@@ -49,7 +49,7 @@ People at risk
 Exposure questions prompts to discuss, not a risk score
 
 2 Choose the actions
-Actions suggested for the people you chose are marked. Add or remove any. Not sure what to do? See [practical actions by setting](https://beattheheat.asia/practical/) and [cooling options by place](https://beattheheat.asia/cooling-options/). In depth, guides by setting: [Factories](https://beattheheat.asia/factory-heat/) · [Markets and street vending](https://beattheheat.asia/market-heat/) · [Cotton, from field to gin](https://beattheheat.asia/cotton-and-heat/) · [Construction sites](https://beattheheat.asia/construction-heat/).
+Actions suggested for the people you chose are marked. Add or remove any. Not sure what to do? See [practical actions by setting](https://beattheheat.asia/practical/) and [cooling options by place](https://beattheheat.asia/cooling-options/). In depth, guides by setting: [Factories](https://beattheheat.asia/factory-heat/) · [Markets and street vending](https://beattheheat.asia/market-heat/) · [Cotton, from field to gin](https://beattheheat.asia/cotton-and-heat/) · [Construction sites](https://beattheheat.asia/construction-heat/) · [Brick kilns](https://beattheheat.asia/kiln-heat/).
 
 3 Agree who leads, who pays, when it happens and how you will know
 

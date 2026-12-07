@@ -6979,6 +6979,40 @@
     "/construction-heat/worksheet/"
    ],
    "links": []
+  },
+  {
+   "id": "g-kiln-heat-1",
+   "kind": "experience",
+   "root": "practical",
+   "added": "2026-12-07",
+   "pr": 450,
+   "title": "Heat at brick kilns, zone by zone",
+   "why": "A guide that follows heat across a brick kiln, from the moulding ground and drying field to the firing top and the workers' huts at night, for migrant families paid by the count: a kiln plan, an intervention library with a finder and shortlist, worked examples, what is not yet known, and a one-page worksheet for walking the kiln together.",
+   "places": [
+    "region"
+   ],
+   "people": [],
+   "topics": [],
+   "event": {
+    "what": "A setting guide for brick kilns joins those for factories, markets and construction sites",
+    "date": "2026-12-07"
+   },
+   "review": "Each line shows only when its source passed the check; the evidence is thin and the page says so, measures without a checked source are marked proposals requiring validation, and no kiln, owner, contractor or person is named",
+   "pages": [
+    [
+     "/kiln-heat/",
+     "Heat at brick kilns"
+    ],
+    [
+     "/kiln-heat/worksheet/",
+     "Walk the kiln together"
+    ]
+   ],
+   "action": [
+    "Walk a kiln with the worksheet",
+    "/kiln-heat/worksheet/"
+   ],
+   "links": []
   }
  ]
 }

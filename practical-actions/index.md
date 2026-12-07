@@ -59,7 +59,7 @@ Evidence labels: **Design concept**: Designed, but not yet tried by the people i
 
 **Start from a question:** [How do I protect outdoor workers?](#work) · [How do I cool homes or classrooms?](#homes) · [What could our municipality do before summer?](#summer) · [Why are our interventions failing?](https://beattheheat.asia/#stalls) · [What would this mean for one worker?](#heatweek) · [How do we pay for protection?](https://beattheheat.asia/paying-for-protection/)
 
-Guides by setting, in depth: [Factories](https://beattheheat.asia/factory-heat/) · [Markets and street vending](https://beattheheat.asia/market-heat/) · [Cotton, from field to gin](https://beattheheat.asia/cotton-and-heat/) · [Construction sites](https://beattheheat.asia/construction-heat/).
+Guides by setting, in depth: [Factories](https://beattheheat.asia/factory-heat/) · [Markets and street vending](https://beattheheat.asia/market-heat/) · [Cotton, from field to gin](https://beattheheat.asia/cotton-and-heat/) · [Construction sites](https://beattheheat.asia/construction-heat/) · [Brick kilns](https://beattheheat.asia/kiln-heat/).
 
 ## Outdoor and hot workplaces
 

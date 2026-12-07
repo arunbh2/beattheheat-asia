@@ -13596,7 +13596,7 @@
   "changed": "2026-12-04"
  },
  "/act/": {
-  "hash": "d50ea33a9ccb8e5e",
+  "hash": "3dc0026d5e88c275",
   "changed": "2026-12-07"
  },
  "/act/workplace-heat-law/": {
@@ -13852,7 +13852,7 @@
   "changed": "2026-12-02"
  },
  "/evidence-map/": {
-  "hash": "b0af77aaac53e147",
+  "hash": "fc75ada0f809d333",
   "changed": "2026-12-07"
  },
  "/evidence/": {
@@ -13896,7 +13896,7 @@
   "changed": "2026-12-06"
  },
  "/growing/": {
-  "hash": "8e8778ddbd6e7e55",
+  "hash": "0d5fa3fbf07de182",
   "changed": "2026-12-07"
  },
  "/guide/": {
@@ -14927,6 +14927,14 @@
   "hash": "150465899076b4c9",
   "changed": "2026-11-14"
  },
+ "/kiln-heat/": {
+  "hash": "d1c40f2786166263",
+  "changed": "2026-10-01"
+ },
+ "/kiln-heat/worksheet/": {
+  "hash": "a2aa0dfb43f5cf63",
+  "changed": "2026-10-01"
+ },
  "/lancet-countdown-2026/": {
   "hash": "8e9c2566a71637dc",
   "changed": "2026-11-26"
@@ -15400,7 +15408,7 @@
   "changed": "2026-11-30"
  },
  "/news/": {
-  "hash": "f158210fc01745c3",
+  "hash": "a7995d7a7471214e",
   "changed": "2026-12-07"
  },
  "/opportunities/": {
@@ -15616,15 +15624,15 @@
   "changed": "2026-12-04"
  },
  "/plan/": {
-  "hash": "a18f46b03604983c",
+  "hash": "bbf76cc23fae3613",
   "changed": "2026-12-07"
  },
  "/practical-actions/": {
-  "hash": "c690b8596813aede",
+  "hash": "45447f7847a0fbc8",
   "changed": "2026-12-07"
  },
  "/practical/": {
-  "hash": "b658f5fc6f8b9e75",
+  "hash": "66d9513f4d0a2de8",
   "changed": "2026-12-07"
  },
  "/print/": {
@@ -15912,12 +15920,12 @@
   "changed": "2026-11-19"
  },
  "/signals/": {
-  "hash": "e70b11fdeaf5742a",
+  "hash": "330b6571c4f0a503",
   "changed": "2026-12-07"
  },
  "/signals/all/": {
-  "hash": "1141f88cd3088418",
-  "changed": "2026-12-06"
+  "hash": "59f401216fb0509a",
+  "changed": "2026-12-07"
  },
  "/social-protection/": {
   "hash": "ca9216e510189631",
@@ -15968,16 +15976,16 @@
   "changed": "2026-12-06"
  },
  "/whats-new/": {
-  "hash": "110209fe20849195",
-  "changed": "2026-12-06"
+  "hash": "16145176f4982f0f",
+  "changed": "2026-12-07"
  },
  "/whats-new/2026-10/": {
   "hash": "a7ee2f2aba6afaab",
   "changed": "2026-12-04"
  },
  "/whats-new/2026-11/": {
-  "hash": "ce350cc7c889c7e6",
-  "changed": "2026-12-06"
+  "hash": "b7c86b4b5b91918d",
+  "changed": "2026-12-07"
  },
  "/who-holds-it/": {
   "hash": "33ea9693a73dbe1c",

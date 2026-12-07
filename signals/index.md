@@ -72,7 +72,7 @@ A legal update describing the measures, including drinking water, from 1 Decembe
 - 1 December 2026 **Takes effect**. The measures become mandatory; this date alone does not show compliance
 
 - [Ministry of Manpower, Singapore, 2026: Enhancements to heat stress framework (from 1 December 2026)](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework) Original
-States that the measures take effect on 1 December 2026. original checked: checked 15 November 2026 for “1 December 2026”From the checked pageI encourage employers to use the next three months to review their workplace practices and put the necessary measures in place before the enhancements take effect on 1 December 2026.
+States that the measures take effect on 1 December 2026. original checked: checked 7 December 2026 for “1 December 2026”From the checked pageEmployers will have three months to put the necessary measures in place before the enhanced measures take effect on 1 December 2026.
 
 Not known yet
 
@@ -81,7 +81,7 @@ Not known yet
 
 What would change this recordInspection or enforcement reports after 1 December 2026.
 
-ReviewRecord last reviewed 16 November 2026. Sources last checked 15 November 2026. Next review due 2 December 2026. [What a review covers](#sg-method)
+ReviewRecord last reviewed 16 November 2026. Sources last checked 7 December 2026. Next review due 2 December 2026. [What a review covers](#sg-method)
 
 Health and equity reach
 

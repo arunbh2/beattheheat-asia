@@ -6010,7 +6010,7 @@ A shade, a water point or a rest break protects people only while it keeps worki
 
 - Monitoring, and a way to fix failures: A way to report a failure, someone who fixes it, and a record of how long it took.
 
-Guides by setting, in depth: Heat inside factories (https://beattheheat.asia/factory-heat/); Heat in markets and street vending (https://beattheheat.asia/market-heat/); Heat from field to factory (https://beattheheat.asia/cotton-and-heat/); Heat on construction sites (https://beattheheat.asia/construction-heat/).
+Guides by setting, in depth: Heat inside factories (https://beattheheat.asia/factory-heat/); Heat in markets and street vending (https://beattheheat.asia/market-heat/); Heat from field to factory (https://beattheheat.asia/cotton-and-heat/); Heat on construction sites (https://beattheheat.asia/construction-heat/); Heat at brick kilns (https://beattheheat.asia/kiln-heat/).
 
 ### Outdoor and hot workplaces
 
@@ -8614,6 +8614,163 @@ Reviews of heat in construction bring together studies of productivity loss and 
 Worksheet to print: https://beattheheat.asia/construction-heat/worksheet/
 
 
+## Heat at brick kilns
+https://beattheheat.asia/kiln-heat/
+Where heat comes from at a brick kiln, from the moulding ground to the firing top, who it reaches across a season of migrant family work, and what helps people drink, rest and keep their earnings, with the evidence for each measure and its limits.
+
+### Why the same kiln hits six people differently across one season
+A brick kiln is a workplace and, for months, a home. A moulder squatting in the sun, a woman carrying bricks to the firing chamber, a man feeding the fire at night, a child turning bricks on the drying ground, an older relative minding the hut and a new family that arrived last week all meet the same heat, with different work, pay and room to stop.
+An illustrative kiln day:
+- 04:00 Moulding before sunrise: Families start in the dark to mould as many bricks as they can before the sun is high. Pay is counted by the thousand bricks.
+- 11:00 Turning and carrying: Bricks dry in the open sun and are turned by hand. Carriers take loads to and from the kiln, close to its heat.
+- 15:00 The firing top: Firemen work on top of the burning kiln, feeding fuel through the fire holes, with heat from the sun above and the fire below.
+- 21:00 The huts at night: Families sleep in low huts of loose brick beside the kiln. Water is from a hand pump or a tank; toilets are few or none.
+The same heat lands differently because of the task, the piece rate, the advance a family took before the season, and whether anyone can afford to stop.
+
+### Understand kiln heat
+A kiln worker's heat load is not one number. It builds from the air, the sun, the fire, the work their body does, what they wear, how long they go without recovering, and whether the night lets them cool down.
+- Air temperature and the season: Kilns run through the dry season, which in much of South Asia ends in the hottest months of the year.
+- Sun and the kiln's own heat: Most kiln work is in the open sun, and some is beside or on top of a fire. Women carrying bricks to and from the kiln face sun and the extra heat given off by radiation and convection in and around it.
+- Heavy, repetitive work: Moulding, carrying and loading are heavy work done for hours. In West Bengal, workers slowed their pace and lengthened their work cycle in the heat.
+- What people wear: Clothes that cover the body hold heat in. At kilns near Chennai, a study measured the insulation of the clothes people work in, from 0.58 clo for a churidar to 0.96 clo for a sari with a protective shirt and a towel on the head, against 0.61 clo for men's shirt and trousers, and noted that clothing adds heat stress for women in particular.
+- Pay by the piece: Pay counted by the brick puts a price on every break. The same study describes families, young children among them, working in harsh, low-paying conditions, usually paid by the piece.
+- Little rest, little shade: Where rest is taken depends on what shade there is. In three brickfields of West Bengal, women workers rested for 10 to 15 minutes in the shade of trees, and some worked until they were fully exhausted.
+- Hot nights in the huts: Recovery happens at night. A hot hut means starting the next pre-dawn shift already tired and short of water.
+This page gives no safe temperature or safe working time. Heat stress depends on all seven factors together; measurement, workers' own reports and local health advice are the guides.
+
+### Explore a kiln (an illustrative brick kiln, not a survey)
+#### The clay pit and moulding ground
+- Heat sources: Open sun on the moulding ground; Squatting and bending for hours; Wet clay and mud underfoot
+- Work and duration: Heavy, repetitive work, often from before dawn into the heat of the day, paid by the number of bricks.
+- Who works here: Moulders, usually working as a family unit, with women and older children alongside.
+- Ask: What time does moulding start and stop in the hottest weeks? Is there any shade near the moulding ground? How far is drinking water?
+- Measure: Globe temperature on the moulding ground at 11:00 and 14:00; Bricks moulded per family per day across the season; Minutes to drinking water
+- Measures to consider: Moulding and carrying moved to cooler hours, with the count protected; Safe, cool drinking water close to every task; Shaded rest points near the moulding and drying grounds
+- Depends on: Whether the piece rate allows a family to stop in the hottest hours without losing the day's count.
+#### The drying field
+- Heat sources: Wide open ground with no shade; Sun reflected from dry earth and bricks; Turning and stacking by hand
+- Work and duration: Moderate work in full sun, often done by women and children.
+- Who works here: Family members of moulders, including women and children, who turn and stack drying bricks.
+- Ask: Who turns the bricks, and at what time of day? Are children working on the drying field? Where do people rest?
+- Measure: Who works on the drying field and their ages; Hours of work in full sun; Shade within reach
+- Measures to consider: School and care for children during the season; Shaded rest points near the moulding and drying grounds; Moulding and carrying moved to cooler hours, with the count protected
+- Depends on: Whether children have school or care nearby, and whether piece rates rely on family labour.
+#### Carrying and loading bricks
+- Heat sources: Heavy loads on the head or in barrows; Heat from the kiln when loading and unloading; Open sun on the paths
+- Work and duration: Heavy work, close to the kiln's heat, at a pace set by the firing.
+- Who works here: Carriers and loaders, women among them in many places.
+- Ask: How many bricks per load, and how many loads a day? How hot are bricks when they are unloaded? Can carriers stop between loads?
+- Measure: Loads per day; weight per load; Temperature of bricks at unloading; Breaks taken
+- Measures to consider: Barrows and carts to cut head-loading; Safe, cool drinking water close to every task; Moulding and carrying moved to cooler hours, with the count protected
+- Depends on: Whether barrows or carts are provided and paths are fit for them.
+#### Firing: on top of the burning kiln
+- Heat sources: Heat rising from the fire below; Open sun above; Fumes and smoke
+- Work and duration: Hard work in shifts through day and night, standing on heat.
+- Who works here: Firemen, usually men, working in rotating shifts.
+- Ask: How long is a shift on the top? What do people wear on their feet and head? Where do they rest between shifts?
+- Measure: Shift length on the firing top; Surface and air temperature on top; Breaks and rest place between shifts
+- Measures to consider: Shorter rotations and protective footwear on the firing top; Safe, cool drinking water close to every task; A heat illness plan with a way to the clinic
+- Depends on: Whether the kiln design allows shorter rotations, and what protective footwear is provided.
+#### Workers' huts and the night
+- Heat sources: Low huts of loose brick and plastic sheet; Little air movement; No power for fans in many places
+- Work and duration: No work, but little recovery if huts stay hot at night.
+- Who works here: Migrant families for the length of the season, with infants, children and older relatives.
+- Ask: How hot are huts at midnight? Is there power, water and somewhere to wash? Where do infants spend the day?
+- Measure: Hut temperature at midnight and 04:00; Water and toilets per family; Children and older people living on site
+- Measures to consider: Cooler huts for the season; A shaded crèche for infants and young children; Toilets women can use safely
+- Depends on: Who builds and pays for housing, and whether improvements stay from one season to the next.
+#### Water, toilets and first aid
+- Heat sources: Hand pumps or tanks in the sun; Few or no toilets; Clinics far away
+- Work and duration: Where recovery happens, or does not.
+- Who works here: Everyone at the kiln, and women most of all where there are no toilets.
+- Ask: Is the drinking water safe and cool? Where do women go to the toilet, and is it safe? How far is the nearest clinic, and how would someone get there?
+- Measure: Water points and toilets per family; Distance and time to a clinic; Whether a first-aid kit and plan exist
+- Measures to consider: Safe, cool drinking water close to every task; Toilets women can use safely; A heat illness plan with a way to the clinic; Health visits to kilns in the hot season
+- Depends on: Whether owners, local government or the labour department pays for water, toilets and health visits.
+
+### Health and equity
+Heat harms the body the same way everywhere. Who it harms most at a kiln depends on migration, advances and pay, gender, age and who controls water, rest and care.
+- Physiology and kiln conditions: Heat load, dehydration, strain on the heart and kidneys, heat exhaustion and heat stroke, and the sun, fire, clothing and hours that drive them.
+- Migration, advances and family work: Seasonal migration, advance payments, piece rates counted per family, children at the kiln and distance from home services: the arrangements that decide whether people can drink, rest and stop.
+- Heat illness is common: A study of fire clay brick workers in Andhra Pradesh found heat-related illness common.
+- Water and sanitation: A study near Chennai describes a typical lack of basic facilities at kilns, such as clean drinking water and sanitation.
+- Toilets for women: A study of Indian women workers, brick workers among them, linked poor or missing toilets at work to genitourinary problems, alongside heat strain and dehydration.
+- Women's second shift: In West Bengal, men went back to rest while women workers managed their children and cooked.
+- Children at kilns: Families bring children for the season. A national survey of Nepal's brick kilns estimated 34,593 children aged five to 17 living at kilns.
+- Advances and the cost of stopping: Workers are often recruited in their villages through a contractor, with a lump sum paid in advance that families use to repay debts and buy food. An advance to work off makes it harder to stop on a hot day.
+- Far from home services: Seasonal migrants may be far from their own clinic, ration shop and school, and not registered for services where the kiln is.
+- Older people, infants and people with health conditions: Older relatives, infants and people with heart, kidney or other conditions tolerate heat less well, and spend the hottest hours in huts that may be hotter than the shade outside.
+Protection without lost earnings. A rest rule that cuts the family's count, a midday stop that pushes work into the night, or removing children from the kiln with no school or care for them is not protection.
+
+### Intervention library
+Evidence types: Trial registered, results not yet published; Study of the harm, not of this measure; Survey of workers and families; Proposal requiring validation.
+#### A. Hours, rest and pay
+Move heavy work away from the hottest hours, make rest possible, and protect earnings when work stops.
+- Moulding and carrying moved to cooler hours, with the count protected [rec-cool-hours]. Addresses: Heavy work in the hottest hours, and the pressure to keep working to make the count. How: In the hottest weeks, moulding and carrying stop through the middle of the day, and the piece rate or daily target is adjusted so families do not lose earnings. Where: Kilns in the hottest weeks of the season. Works if: Agreed with families and labour contractors before the hot weeks; Earnings are protected, not only hours moved; Early work does not cut sleep further. Take care: Moving work earlier can cut sleep in hot huts; A midday stop without adjusted pay shifts the cost to families. Upfront: no equipment to buy; time, pay and coordination, local costing needed. Running: Possibly lower output per day in the hottest weeks. Who runs it: Kiln owners and labour contractors; labour departments where rules exist. Equity and access: Helps moulders and carriers in the sun, if the family's earnings hold. Evidence: Study of the harm, not of this measure. Workers slowing down in heat is documented; no evaluation of a kiln changing its hours and pay was found in the sources checked. Measure before and after: Hours worked in the hottest part of the day; family earnings per week; reported symptoms.
+#### B. Water, toilets and shade
+Safe, cool water close to the work, toilets people can use, and shade to recover in.
+- Safe, cool drinking water close to every task [rec-water-kiln]. Addresses: Water far from the moulding ground, drying field and firing top, and water left in the sun. How: Shaded containers of safe water refilled through the day at each work area, with a clean source at the huts. Where: Every kiln. Works if: Someone is paid to refill and clean; The source is safe to drink; Toilets are close enough that people do not drink less to avoid them. Take care: Water without toilets can lead women to drink less. Upfront: Containers, shade and possibly a new hand pump or tank. Running: Refilling, cleaning and testing. Who runs it: Kiln owners; local government for the source. Equity and access: Reaches everyone if it is free and close, including women and children on the drying field. Evidence: Study of the harm, not of this measure. The lack of water is documented and water is being tested in a registered trial; results were not found in the sources checked. Measure before and after: Minutes to water from each task; how much workers drink; water testing.
+- Toilets women can use safely [rec-toilets-kiln]. Addresses: Drinking less to avoid open fields or unsafe places to relieve oneself. How: Toilets near the huts and work areas, separate and lockable for women, lit at night, cleaned and with water. Where: Every kiln with resident families. Works if: Cleaning is paid; Women choose where toilets go; Menstrual hygiene needs are provided for. Take care: Toilets that are dirty or unsafe go unused; Cleaning can fall unpaid to women. Upfront: Toilets; local costing needed. Running: Cleaning, water and emptying. Who runs it: Kiln owners; local government sanitation programmes. Equity and access: Matters most for women and girls. Evidence: Study of the harm, not of this measure. The harm of poor toilets is documented; no evaluation of toilets at kilns was found in the sources checked. Measure before and after: Toilets per family; whether women say they drink less; cleaning records.
+- Shaded rest points near the moulding and drying grounds [rec-shade-rest-kiln]. Addresses: Rest taken in the sun, or not at all. How: Simple shade structures or trees near work areas, with water and space to sit, used in breaks. Where: Moulding grounds and drying fields with no shade. Works if: Close enough to reach in a short break; Breaks do not cost the count. Take care: Shade far from work goes unused. Upfront: Shade cloth, bamboo or planting; local costing needed. Running: Repair each season. Who runs it: Kiln owners. Equity and access: Helps moulders and women on the drying field. Evidence: Study of the harm, not of this measure. Workers resting in tree shade is documented and shaded rest is being tested in a registered trial; results were not found in the sources checked. Measure before and after: Shade within reach of each work area; breaks taken in shade.
+#### C. Firing, carrying and first aid
+Change the heaviest and hottest tasks, and act fast when someone falls ill.
+- Shorter rotations and protective footwear on the firing top [rec-firing-shifts]. Addresses: Long shifts standing on the burning kiln. How: Shorter turns on the firing top with rest away from the fire between them, and footwear and head cover suited to the heat. Where: The firing top of fixed-chimney and similar kilns. Works if: Enough firemen to rotate; Rest place away from the kiln; Footwear is provided free. Take care: Fewer hours per person can mean lower pay if paid by shift. Upfront: Footwear and head cover. Running: Possibly more firemen per shift. Who runs it: Kiln owners. Equity and access: Helps the workers closest to the fire. Evidence: Proposal requiring validation. No checked source on this page yet. Measure before and after: Turn length on top; rest between turns; burns and heat symptoms.
+- Barrows and carts to cut head-loading [rec-carry-aids]. Addresses: Heavy loads on the head near the kiln's heat. How: Wheelbarrows or carts and paths fit for them, so fewer loads go on heads. Where: Kilns where bricks move by head-load. Works if: Carriers keep their work and pay; Paths are kept firm. Take care: Fewer carriers may be needed, which can cost women their work. Upfront: Barrows or carts; local costing needed. Running: Repairs. Who runs it: Kiln owners. Equity and access: Cuts the heaviest carrying, often done by women, if their work is protected. Evidence: Proposal requiring validation. No checked source on this page yet. Measure before and after: Loads carried on the head per day; carriers' work kept.
+- A heat illness plan with a way to the clinic [rec-first-aid-kiln]. Addresses: Delays when someone collapses far from care. How: Water, shade and wet cloths kept ready, a few people at each kiln trained to start cooling, and transport to the nearest clinic agreed in advance. Where: Every kiln, especially those far from clinics. Works if: Someone trained is on site day and night; Transport is arranged before the season; Care does not cost the family the season's earnings. Take care: Without earnings protection, illness is hidden. Upfront: First-aid supplies and training. Running: Refresher each season. Who runs it: Kiln owners, local health workers. Equity and access: Protects those far from their own health services. Evidence: Proposal requiring validation. No checked source on this page yet. Measure before and after: Trained people per kiln; transport plan in place; what happened after each case.
+#### D. Huts, children and services
+Cooler nights, school and care for children, and health services that reach the kiln.
+- Health visits to kilns in the hot season [rec-health-camps]. Addresses: Migrant families far from their own clinics. How: Local health workers visit kilns in the hottest weeks to check workers and children, explain the signs of heat illness, and link families to services. Where: Kiln clusters, through local health systems. Works if: Visits come in the languages families speak; Migrants can use local services. Take care: A one-off visit changes little without follow-up. Upfront: no equipment to buy; time, pay and coordination, local costing needed. Running: Health workers' time. Who runs it: Local health departments; civil society groups working with kiln families. Equity and access: Reaches seasonal migrants who are not registered locally. Evidence: Proposal requiring validation. No checked source on this page yet. Measure before and after: Kilns visited in the hot season; families linked to services.
+- Cooler huts for the season [rec-huts-cooler]. Addresses: Hot huts that stop recovery at night. How: Huts with shaded or insulated roofs, gaps for air, and where possible power for a fan. Where: Kilns where families live on site. Works if: Built before the season; Paid for by the kiln, not deducted from wages. Take care: Improvements can be lost if huts are rebuilt each season. Upfront: Roof materials; local costing needed. Running: Upkeep each season. Who runs it: Kiln owners. Equity and access: Helps infants, older relatives and anyone in the huts by day. Evidence: Proposal requiring validation. No checked source on this page yet. Measure before and after: Hut temperature at midnight and 04:00; reported sleep.
+- A shaded crèche for infants and young children [rec-creche-kiln]. Addresses: Infants and young children in the sun or in hot huts while parents work. How: A cool, supervised space near the kiln with water, food and rest. Where: Kilns and kiln clusters with resident families. Works if: Staff are paid; Close enough for parents to reach; Run with organisations that know childcare. Take care: Unpaid care falls back on women and older girls. Upfront: A shaded room and supplies. Running: Staff, food and water. Who runs it: Local government childcare services, civil society groups and kiln owners. Equity and access: Matters most for women and the youngest children. Evidence: Study of the harm, not of this measure. Women's care work at kilns is documented; no evaluation of a kiln crèche in heat was found in the sources checked. Measure before and after: Children in the crèche on hot days; temperature in the room.
+- School and care for children during the season [rec-school-kiln]. Addresses: Children working on the drying field or in the heat while parents work. How: Seasonal or bridge schooling near kilns, or links to the nearest school, so children are learning in a cooler place, not working in the sun. Where: Kiln clusters with migrant families. Works if: Schooling continues from the home village; Classes are in a cool space; Families do not lose earnings they depended on. Take care: Removing children from work without school or care leaves them alone in the heat. Upfront: A classroom or transport; local costing needed. Running: Teachers and meals. Who runs it: Education departments, civil society groups and kiln owners. Equity and access: Matters most for children of seasonal migrants. Evidence: Survey of workers and families. How many children live at kilns is counted; no evaluation of schooling at kilns in heat was found in the sources checked. Measure before and after: Children in school during the season; children working on hot days.
+
+### Finder: what you observe, and where to look
+Tick what you see. The finder lists measures that address those conditions, with the reason and what to find out next. It does not score a kiln or declare it safe: only measurement, workers' and families' own reports and qualified assessment can do that.
+- No shade near moulding or drying: Hours in open sun add the most heat for people working at a fixed spot. Look at: Shaded rest points near the moulding and drying grounds; Moulding and carrying moved to cooler hours, with the count protected; Safe, cool drinking water close to every task. Find out next: Note where people rest at 13:00, and how long it takes to reach shade.
+- Water far, warm or unsafe: People drink less when water is hard to reach. Look at: Safe, cool drinking water close to every task; Toilets women can use safely. Find out next: Time the walk to water from each task; check the source.
+- No toilets, or none women can use safely: Women drink less to avoid open fields. Look at: Toilets women can use safely; Safe, cool drinking water close to every task. Find out next: Ask women privately where they go and when.
+- Rest costs the family's count: Piece rates and advances put a price on every break. Look at: Moulding and carrying moved to cooler hours, with the count protected; Shaded rest points near the moulding and drying grounds. Find out next: Ask how pay is counted and what an hour off costs a family.
+- Long turns on the firing top: Heat from the fire below and the sun above. Look at: Shorter rotations and protective footwear on the firing top; Safe, cool drinking water close to every task; A heat illness plan with a way to the clinic. Find out next: Ask firemen how long a turn lasts and where they rest.
+- Children on the drying field or in the sun: Children work or wait in the heat while parents work. Look at: School and care for children during the season; A shaded crèche for infants and young children. Find out next: Ask parents where children spend the day and what school or care is near.
+- Hot huts at night: Without recovery at night, the pre-dawn shift starts already strained. Look at: Cooler huts for the season; Moulding and carrying moved to cooler hours, with the count protected. Find out next: Check hut temperature at midnight; ask how people sleep.
+- No plan if someone collapses: Heat stroke needs cooling within minutes, and clinics are far. Look at: A heat illness plan with a way to the clinic; Health visits to kilns in the hot season. Find out next: Find out who would help, how, and how they would reach a clinic.
+
+### Worked examples (illustrative)
+#### Moulding families who work through the hottest hours to make the count
+- Observed problem: Families mould from 04:00 to past noon in the hottest weeks. There is no shade near the ground, and water is at the huts.
+- Missing information: How the count is set; whether earlier starts would cut sleep; what an hour off costs a family.
+- Candidate measures: Moulding and carrying moved to cooler hours, with the count protected; Shaded rest points near the moulding and drying grounds; Safe, cool drinking water close to every task
+- Arrangements: The owner and labour contractor agree a midday stop with an adjusted count; shade and water go beside the ground.
+- Verification plan: Hours worked in the hottest part of the day; weekly family earnings; reported symptoms.
+#### Women carriers with no toilets and children on the drying field
+- Observed problem: Women carry bricks to the kiln and turn bricks on the drying field with their children beside them. There are no toilets; women say they drink little.
+- Missing information: How many children are at the kiln and their ages; where the nearest school is; where toilets could go.
+- Candidate measures: Toilets women can use safely; Safe, cool drinking water close to every task; A shaded crèche for infants and young children; School and care for children during the season
+- Arrangements: Toilets are built where women choose; a civil society group and the education department open a seasonal class and crèche near the kiln cluster.
+- Verification plan: Toilets in use; how much women drink; children in class on hot days.
+#### Firemen on long turns on the firing top
+- Observed problem: Firemen work long turns on top of the burning kiln, with no rest place away from the fire.
+- Missing information: How long turns are; how many firemen there are; what they wear on their feet.
+- Candidate measures: Shorter rotations and protective footwear on the firing top; Safe, cool drinking water close to every task; A heat illness plan with a way to the clinic
+- Arrangements: The owner adds a fireman to each shift so turns are shorter, provides footwear, and a shaded rest place away from the kiln.
+- Verification plan: Turn length; burns and heat symptoms; rest taken between turns.
+#### A district with many kilns and no health contact in the hot season
+- Observed problem: A district has many kilns employing seasonal migrants. Health workers rarely visit, and families do not know where the nearest clinic is.
+- Missing information: How many kilns and families there are; which languages families speak; which clinics could take them.
+- Candidate measures: Health visits to kilns in the hot season; A heat illness plan with a way to the clinic; School and care for children during the season
+- Arrangements: The district health office plans visits in the hottest weeks with groups working with kiln families; each kiln names a trained person and a transport plan.
+- Verification plan: Kilns visited; trained people per kiln; families who used a clinic.
+
+### What is not known
+- No published evaluation of heat measures at brick kilns was found in the sources checked; a registered trial has not yet reported.
+- Few measurements of core temperature or hydration during real kiln work in South Asia.
+- Little is known about heat in workers' huts at night, and its effect on the next day's work.
+- Little is known about how advances and piece rates shape whether people can rest in heat.
+- Little is known about heat among children, older relatives and persons with disabilities living at kilns.
+
+Worksheet to print: https://beattheheat.asia/kiln-heat/worksheet/
+
+
 ## Ahmedabad: who is doing what about heat?
 
 Who is working on heat in the city, what exactly they are doing, what anyone can use, and what is still only planned. Built from public sources, each line checked against its source. Page: https://beattheheat.asia/cities/ahmedabad/who-is-doing-what/
@@ -10367,7 +10524,7 @@ Public schemes that could cushion a household through a hot season, in 6 countri
 
 https://beattheheat.asia/growing/
 
-See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 153 changes are recorded since 23 October 2026, 10 of them corrections or revised interpretations and 19 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
+See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 154 changes are recorded since 23 October 2026, 10 of them corrections or revised interpretations and 19 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
 
 ### How the work behind the commons grew
 
@@ -10396,6 +10553,8 @@ Dated by the publication date of the work Common Shade draws on (1166 of 1999 wo
 - Tool improved: Four short films for the newest pages. Added 7 December 2026 · Four short films, one per section of the newest pages 7 December 2026. Why it matters (our reading): A narrated film of under a minute now opens a page in each section of the newest pages: what the rules say about heat at work, how heat enters budgets, loans and investments, how heat moves through cooling and food, and how the big reports are read for action. Each fact is a checked line or a step already on Signals. Places: South and Southeast Asia. Review: No figures in the films; facts traced in research/2026-12/new-pages-100x/films.md; the workplace film says it is not legal advice and the money film that it is not financial advice. Next: Watch the film on workplace heat law https://beattheheat.asia/act/workplace-heat-law/.
 
 - Practical experience contributed: Heat on construction sites, zone by zone. Added 7 December 2026 · A setting guide for construction sites joins those for factories and markets 7 December 2026. Why it matters (our reading): A guide that follows heat across a building site, from the open roof slab and scaffolds to the labour camp at night: a site plan, an intervention library with a finder and shortlist, worked examples, what is not yet known, and a one-page worksheet for walking the site together. Places: South and Southeast Asia. Review: Each line shows only when its source passed the check; measures without a checked source are marked proposals requiring validation, and no site, contractor or person is named. Next: Walk a site with the worksheet https://beattheheat.asia/construction-heat/worksheet/.
+
+- Practical experience contributed: Heat at brick kilns, zone by zone. Added 7 December 2026 · A setting guide for brick kilns joins those for factories, markets and construction sites 7 December 2026. Why it matters (our reading): A guide that follows heat across a brick kiln, from the moulding ground and drying field to the firing top and the workers' huts at night, for migrant families paid by the count: a kiln plan, an intervention library with a finder and shortlist, worked examples, what is not yet known, and a one-page worksheet for walking the kiln together. Places: South and Southeast Asia. Review: Each line shows only when its source passed the check; the evidence is thin and the page says so, measures without a checked source are marked proposals requiring validation, and no kiln, owner, contractor or person is named. Next: Walk a kiln with the worksheet https://beattheheat.asia/kiln-heat/worksheet/.
 
 - Interpretation revised: How defence and intelligence documents read extreme heat, and what they do not yet see. Added 6 December 2026 · Defence and intelligence documents read and checked 6 December 2026. Why it matters (our reading): City officials, funders and researchers can see how security institutions describe heat in their own checked words, from troops and aircraft to power grids and cascading failure, beside a labelled reading of what those documents leave out about the people who live with heat every day. Places: South and Southeast Asia. Review: Each document on the owner's list was staged and checked; a line shows only when every term it rests on was found, and draft figures that did not match their sources were left out. Next: Read the page https://beattheheat.asia/heat-and-security/. What it took to add this: The question: How do defence and intelligence agencies see extreme heat, and what do their models miss about ordinary people? 25 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 22 confirmed, and 3 could not be (1 blocked automated reading, 1 did not respond, 1 did not show the expected text). Still open: Two documents could not be confirmed automatically, and no line rests on them.
 
@@ -12472,7 +12631,7 @@ Read on: [Heat and security: what defence documents see, and what they miss](htt
 
 ### Act
 
-Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asia/act/workplace-heat-law/), [Heat on construction sites](https://beattheheat.asia/construction-heat/), [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/), [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/), [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
+Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asia/act/workplace-heat-law/), [Heat on construction sites](https://beattheheat.asia/construction-heat/), [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/), [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/), [Heat at brick kilns](https://beattheheat.asia/kiln-heat/), [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
 
 - [Climate change, heat and health (fact sheet)](https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health): Policy, plan or guidance, World Health Organization, 2026
 - [Confronting the climate and health nexus: lessons from SEWA (case study)](https://www.cgap.org/sites/default/files/publications/Case%20Study_SEWA_Final.pdf): Report or briefing, CGAP, 2026
