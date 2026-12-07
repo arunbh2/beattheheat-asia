@@ -1,0 +1,16 @@
+{
+ "voice": {
+  "model": "en-us-libritts-high",
+  "speaker": 599,
+  "length_scale": 0.94,
+  "licence": "LibriTTS (CC BY 4.0), via the Piper voice en-us-libritts-high"
+ },
+ "scenes": [
+  "Heat costs money long before anyone counts it. So where does it sit in budgets, loans and investments?",
+  "A budget line for heat is a plan. What was spent, and who it reached, is a different record.",
+  "In 2026, India listed heatwaves among its notified natural calamities, so heat mitigation projects can draw on disaster mitigation funds. How much has been spent on heat is not found yet.",
+  "Heat can enter | a loan, | an insurance contract, | or an investment.",
+  "Our reading: many of the people heat harms most sit outside the budget lines we read. Informal and outdoor workers. Tenants in informal settlements.",
+  "Find heat in a national, state or city budget. Nothing here is financial advice."
+ ]
+}

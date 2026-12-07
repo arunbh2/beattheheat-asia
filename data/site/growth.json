@@ -6903,6 +6903,48 @@
     "/print/a-livable-future/"
    ],
    "links": []
+  },
+  {
+   "id": "g-100x-films-1",
+   "kind": "tool",
+   "root": "institutions",
+   "added": "2026-12-07",
+   "pr": 447,
+   "title": "Four short films for the newest pages",
+   "why": "A narrated film of under a minute now opens a page in each section of the newest pages: what the rules say about heat at work, how heat enters budgets, loans and investments, how heat moves through cooling and food, and how the big reports are read for action. Each fact is a checked line or a step already on Signals.",
+   "places": [
+    "region"
+   ],
+   "people": [],
+   "topics": [],
+   "event": {
+    "what": "Four short films, one per section of the newest pages",
+    "date": "2026-12-07"
+   },
+   "review": "No figures in the films; facts traced in research/2026-12/new-pages-100x/films.md; the workplace film says it is not legal advice and the money film that it is not financial advice",
+   "pages": [
+    [
+     "/act/workplace-heat-law/",
+     "Workplace heat law in Asia"
+    ],
+    [
+     "/fund/public-finance/",
+     "Public finance and procurement"
+    ],
+    [
+     "/understand/cooling-trap/",
+     "The cooling trap"
+    ],
+    [
+     "/a-livable-future/",
+     "A Livable Future, read for action"
+    ]
+   ],
+   "action": [
+    "Watch the film on workplace heat law",
+    "/act/workplace-heat-law/"
+   ],
+   "links": []
   }
  ]
 }

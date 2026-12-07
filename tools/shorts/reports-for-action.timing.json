@@ -1,0 +1,56 @@
+{
+ "total": 42.64,
+ "scenes": [
+  {
+   "start": 0.0,
+   "dur": 8.28,
+   "beats": [
+    0.35
+   ],
+   "text": "Big reports on heat are long. These pages read them for action: what each finds, what it does not show, and what to ask."
+  },
+  {
+   "start": 8.28,
+   "dur": 7.52,
+   "beats": [
+    0.35
+   ],
+   "text": "Each figure stays in the report's own frame, with what it is, and what it is not. Nothing is added together."
+  },
+  {
+   "start": 15.8,
+   "dur": 8.54,
+   "beats": [
+    0.35
+   ],
+   "text": "One report notes that Ahmedabad has kept a heat action plan, with authority across departments, since 2013."
+  },
+  {
+   "start": 24.34,
+   "dur": 6.71,
+   "beats": [
+    0.35
+   ],
+   "text": "Each page lists the references its report prints, and links each one only once it has been checked."
+  },
+  {
+   "start": 31.05,
+   "dur": 7.09,
+   "beats": [
+    0.35,
+    2.28,
+    3.39,
+    4.5
+   ],
+   "text": "A one-page sheet for city teams, health workers, or funders and community groups."
+  },
+  {
+   "start": 38.14,
+   "dur": 4.5,
+   "beats": [
+    0.35
+   ],
+   "text": "Find the findings, their limits, and three questions for your role."
+  }
+ ]
+}

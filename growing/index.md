@@ -5,7 +5,7 @@ updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 151 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 152 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-151 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+152 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -99,6 +99,23 @@ ReviewThe sheets carry only lines that passed the source check, each with its so
 [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)[From seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)[Heat and security](https://beattheheat.asia/heat-and-security/)[Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/)[Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)[Public finance and procurement](https://beattheheat.asia/fund/public-finance/)[Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/)[Private capital and markets](https://beattheheat.asia/fund/private-capital/)[A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)[Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)[How heat harms health, read for action](https://beattheheat.asia/heat-health-risks/)[Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/)[Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/)[Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20newest%20pages%2C%20in%20short%20and%20on%20paper&ref=g-100x-in-short-1#way-share)
+
+Tool improved · Institutions and plans
+
+### Four short films for the newest pages
+
+Added 7 December 2026 · Four short films, one per section of the newest pages 7 December 2026
+
+Why it matters our readingA narrated film of under a minute now opens a page in each section of the newest pages: what the rules say about heat at work, how heat enters budgets, loans and investments, how heat moves through cooling and food, and how the big reports are read for action. Each fact is a checked line or a step already on Signals.
+
+- South and Southeast Asia
+
+ReviewNo figures in the films; facts traced in research/2026-12/new-pages-100x/films.md; the workplace film says it is not legal advice and the money film that it is not financial advice.
+
+[Watch the film on workplace heat law](https://beattheheat.asia/act/workplace-heat-law/)
+[Public finance and procurement](https://beattheheat.asia/fund/public-finance/)[The cooling trap](https://beattheheat.asia/understand/cooling-trap/)[A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Four%20short%20films%20for%20the%20newest%20pages&ref=g-100x-films-1#way-share)
 
 Interpretation revised · Institutions and plans
 

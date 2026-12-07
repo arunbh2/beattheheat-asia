@@ -13,6 +13,8 @@ Understand · The cooling trap
 
 # The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia
 
+**Watch: Heat through cooling and food** · 0:46 · narrated, with captions
+
 An air conditioner cools one room and pushes its heat into the street outside, while most households in the region have none. Read in their own checked words, efficiency standards, utility orders, market audits and field trials show how cooling markets, refrigerants, power grids and building materials work together, and why passive and low-energy cooling reach the many people an air conditioner does not.
 
 In short

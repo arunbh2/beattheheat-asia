@@ -11,6 +11,8 @@ Act · At work
 
 # Workplace heat law in Asia: a practical guide
 
+**Watch: Heat at work: what the rules say** · 0:47 · narrated, with captions
+
 When heat becomes dangerous at work, the law in each country decides who has to act, what has to be measured and who pays when work stops. This guide sets out what the rules say, in their own checked words, and what they do not yet reach.
 
 Not legal advice
