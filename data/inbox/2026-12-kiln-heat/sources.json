@@ -30,8 +30,8 @@
    "c-kh-advance",
    "c-kh-steps"
   ],
-  "note": "Staged from the kiln heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
-  "archive": "https://web.archive.org/web/20261129062111/https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5854725/fullTextXML"
+  "archive": "https://web.archive.org/web/20261129062111/https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5854725/fullTextXML",
+  "note": "Staged from the kiln heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  },
  {
   "id": "src-kh-bengal",
@@ -42,7 +42,7 @@
   "title": "Effects of occupational heat exposure on female brick workers in West Bengal, India",
   "publisher": "Global Health Action",
   "year": 2014,
-  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3914028/fullTextXML",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3914028/",
   "kind": "study",
   "where": "India",
   "expect": [
@@ -61,8 +61,7 @@
    "c-kh-pace",
    "c-kh-radiant"
   ],
-  "note": "Staged from the kiln heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
-  "archive": "https://web.archive.org/web/20261207133327/https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3914028/fullTextXML"
+  "note": "Staged from the kiln heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  },
  {
   "id": "src-kh-toilets",
@@ -85,8 +84,8 @@
   "claims": [
    "c-kh-toilets"
   ],
-  "note": "Staged from the kiln heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
-  "archive": "https://web.archive.org/web/20231118090730/http://ncbi.nlm.nih.gov/pmc/articles/PMC5025522/"
+  "archive": "https://web.archive.org/web/20231118090730/http://ncbi.nlm.nih.gov/pmc/articles/PMC5025522/",
+  "note": "Staged from the kiln heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  },
  {
   "id": "src-kh-nepal-survey",
@@ -110,8 +109,8 @@
    "c-kh-nepal-children",
    "c-kh-nepal-advance"
   ],
-  "note": "Staged from the kiln heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
-  "archive": "https://web.archive.org/web/20240226091215/http://www.ilo.org/kathmandu/info/public/pr/WCMS_767696/lang--en/index.htm"
+  "archive": "https://web.archive.org/web/20240226091215/http://www.ilo.org/kathmandu/info/public/pr/WCMS_767696/lang--en/index.htm",
+  "note": "Staged from the kiln heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  },
  {
   "id": "src-kh-cambodia",

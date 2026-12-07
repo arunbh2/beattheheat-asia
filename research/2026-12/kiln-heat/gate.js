@@ -14,7 +14,10 @@ const X = fs.existsSync(path.join(INBOX, "_excerpts.json")) ? JSON.parse(fs.read
 const said = key => [((X["src-kh-" + key] || {}).title || ""), ...((X["src-kh-" + key] || {}).around || [])].join(" ").toLowerCase().replace(/\s+/g, " ");
 // a term counts when the checker found it, or when its excerpts of the page (what the reviewer reads) contain it
 const ok = (key, term) => !!(T[S[key].url] || {})[term] || said(key).includes(term.toLowerCase());
-const opens = key => /^(OK|REDIRECT|BLOCKED)/.test(String(L[S[key].url] || ""));
+// a page counts as read when it opened, or (as in tools/source-gate.js) when every term staged for it was found, for
+// example in an archived copy of the same text after the live fetch timed out
+const staged = (() => { try { return Object.fromEntries(JSON.parse(fs.readFileSync(path.join(INBOX, "sources.json"), "utf8")).map(s => [s.url, s.expect || []])); } catch (e) { return {}; } })();
+const opens = key => { const u = S[key].url, ex = staged[u] || []; return /^(OK|REDIRECT|BLOCKED)/.test(String(L[u] || "")) || (ex.length > 0 && ex.every(t => (T[u] || {})[t] === true)); };
 const test = set => { const miss = set.filter(([k, t]) => !(opens(k) && ok(k, t))).map(([k, t]) => `${k}: "${t}"`);
   return { pass: !miss.length, miss, used: [...new Set(set.map(([k]) => k))] }; };
 const confirmed = [], dropped = [];
