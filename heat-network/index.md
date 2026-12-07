@@ -1,7 +1,7 @@
 ---
 title: "Organisations working on extreme heat | Common Shade"
 url: https://beattheheat.asia/heat-network/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 

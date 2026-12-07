@@ -24,3 +24,20 @@
   const nj = document.querySelector("[data-num-nojs]"); if (nj) nj.remove();
   show(sel.value);
 })();
+// "In short" at the opening of the same pages: the copy button is made here, so without JavaScript it never shows; it says
+// "Copied" only once the clipboard confirms, otherwise it asks the reader to select the text. Nothing is posted for the reader.
+(function () {
+  "use strict";
+  const box = document.querySelector("[data-pf-copy]"); if (!box) return;
+  const said = document.querySelector("[data-pf-said]");
+  const btn = document.createElement("button");
+  btn.type = "button"; btn.className = "btn btn--ghost"; btn.textContent = box.getAttribute("data-label");
+  box.insertBefore(btn, box.firstChild);
+  function tell(t) { if (said) said.textContent = t; }
+  btn.addEventListener("click", function () {
+    const text = box.getAttribute("data-pf-copy");
+    tell("");
+    if (!navigator.clipboard || !navigator.clipboard.writeText) { tell(box.getAttribute("data-no")); return; }
+    navigator.clipboard.writeText(text).then(function () { tell(box.getAttribute("data-ok")); }, function () { tell(box.getAttribute("data-no")); });
+  });
+})();

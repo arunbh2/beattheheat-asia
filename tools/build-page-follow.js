@@ -77,6 +77,17 @@ function questionsHtml(q) {
       <ul><li id="${esc(q.id)}">${esc(q.q)} <span class="sol-note">${esc(Q.have)}: ${esc(q.have)} · <a href="/evidence-map/#${esc(q.id)}">${esc(Q.link)}</a></span></li></ul></section>`;
 }
 
+// "In short" at the page's opening (Phase 5): the fifty-word reading from SHORT, copyable for a chat, with a link to
+// open it in WhatsApp (nothing is posted for the reader) and to the page's two-page printed sheet
+function shortHtml(p) {
+  const S = T.IN_SHORT, text = T.SHORT[p.slug], url = `${T.SITE}/${p.slug}/`;
+  if (!text) throw new Error(`page follow: /${p.slug}/ has no "In short" text in SHORT (tools/page-follow-text.js)`);
+  return `<aside class="cs-note pf-short" id="in-short" aria-label="${esc(S.label)}"><p class="cs-note__label">${esc(S.label)}</p><p data-pf-text>${esc(text)}</p>
+      <div class="wl-acts" data-pf-copy="${esc(S.chat(text, url))}" data-label="${esc(S.copy)}" data-ok="${esc(S.copied)}" data-no="${esc(S.failed)}"><a class="btn btn--ghost" href="https://wa.me/?text=${encodeURIComponent(S.chat(text, url))}" target="_blank" rel="noopener">${esc(S.open)}<span class="visually-hidden"> (opens in a new tab)</span></a><a class="btn btn--ghost" href="/print/${sheetSlug(p.slug)}/">${esc(S.print)}</a></div>
+      <p class="sol-note" data-pf-said role="status" aria-live="polite"></p></aside>`;
+}
+const sheetSlug = slug => slug.split("/").pop();
+const SHORTB = /<!--pfs-->[\s\S]*?<!--\/pfs-->\s*/g;
 const BLOCK = /<!--pf-->[\s\S]*?<!--\/pf-->\s*/g, HEAD = /<!--pfh-->[\s\S]*?<!--\/pfh-->/g, NAVL = /<!--pfl-->[\s\S]*?<!--\/pfl-->/g;
 function pages({ V } = {}) {
   V = V || (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [, "1"])[1];
@@ -88,7 +99,10 @@ function pages({ V } = {}) {
   for (const p of T.PAGES) {
     const file = path.join(ROOT, p.slug, "index.html");
     if (!fs.existsSync(file)) throw new Error(`page follow: /${p.slug}/ is not written yet`);
-    let h = fs.readFileSync(file, "utf8").replace(BLOCK, "").replace(HEAD, "").replace(NAVL, "");
+    let h = fs.readFileSync(file, "utf8").replace(BLOCK, "").replace(HEAD, "").replace(NAVL, "").replace(SHORTB, "");
+    const h1 = h.indexOf('<h1 class="pg-h1">'), hEnd = h1 > 0 ? h.indexOf("</header>", h1) : -1;
+    if (hEnd < 0) throw new Error(`page follow: /${p.slug}/ has no page header to hold "In short"`);
+    h = h.slice(0, hEnd) + `<!--pfs-->${shortHtml(p)}<!--/pfs-->\n    ` + h.slice(hEnd);
     const rows = numbers(p.slug, regions, live), parts = [numbersHtml(p.slug, rows)], nav = [[T.NUMBERS.id, T.NUMBERS.h]];
     let moving = null;
     if (!(p.has || {}).moving) { moving = movingHtml(p); parts.push(moving.html); nav.push([T.MOVING.id, T.MOVING.h]); }
@@ -147,7 +161,9 @@ function context() {
 // as text for llms-full.txt: what each place is named in, from the same lines
 function md(site = T.SITE) {
   const all = {}; T.PAGES.forEach(p => { all[p.slug] = lines(p.slug); });
-  const out = [`## ${T.READ.h}, by country`, "", "Which of the newest pages name each country in their checked lines (page addresses below; the lines are on each page)."];
+  const out = [`## The newest pages, ${T.IN_SHORT.label.toLowerCase()}`, "", "The fifty-word reading at the opening of each page, also on its two-page printed sheet.", "",
+    ...T.PAGES.map(p => `- ${p.short} (${site}/${p.slug}/, printed sheet ${site}/print/${sheetSlug(p.slug)}/): ${T.SHORT[p.slug]}`), "",
+    `## ${T.READ.h}, by country`, "", "Which of the newest pages name each country in their checked lines (page addresses below; the lines are on each page)."];
   for (const c of require("./open-data/regions.json").countries) {
     const re = words([c.name, ...(T.DEMONYM[c.name] || [])]), named = T.PAGES.filter(p => all[p.slug].some(l => re.test(l.text)));
     out.push(`- ${c.name}: ${named.length ? named.map(p => `${p.short} (${site}/${p.slug}/)`).join("; ") : "not named yet on these pages"}`);
@@ -155,4 +171,42 @@ function md(site = T.SITE) {
   return out.join("\n");
 }
 
-module.exports = { pages, context, md, lines, numbers, placeBlock, words };
+// ---------- two-page sheets (Phase 5), written by tools/build-print.js ----------
+// For each page: its fifty-word reading, the first checked lines each with its source number, up to six questions (the
+// page's own tool: lens tool items resting on a shown line, the ESG questions for buyers and investors, or the workplace
+// questions), its open question, up to three Signals records under its topics, and the not-advice note of its tool.
+const SHEET_LINES = 18, SHEET_QS = 6, SHEET_MOVING = 3;
+function sheetData(p) {
+  const L = require("./lens-tools-text.js"), E = require("./esg-workplace-text.js"), SC = require("./signals-context.js");
+  const ls = lines(p.slug).slice(0, SHEET_LINES), sources = [];
+  const num = s => { if (!s) return null; let i = sources.findIndex(x => x.url === s.url); if (i < 0) { sources.push(s); i = sources.length - 1; } return i + 1; };
+  const shown = ls.map(l => ({ text: l.text, n: num(l.src) }));
+  let qs = [], note;
+  if (p.slug === "understand/corporate-esg") {
+    const ok = E.gate(E.ALL_ESG()).shown, line = k => ok.find(c => c.key === k || c.over === k);
+    const list = E.ASK.list.filter(([, , k]) => line(k));
+    const take = role => list.filter(([r, rule]) => r === role && !rule).map(x => x[3]);
+    qs = [...take("buyer").slice(0, 3), ...take("investor").slice(0, 3)]; note = E.NOT_INVEST;
+  } else if (p.slug === "act/workplace-heat-law") {
+    const Q = E.APPLIES.questions; qs = [...Q.all, Q.contract, Q.platform, Q.informal]; note = E.NOT_LEGAL;
+  } else {
+    const t = L.forPage(p.slug);
+    if (!t) throw new Error(`page follow: /${p.slug}/ has no tool to give its sheet questions and its note`);
+    const seen = new Set(); qs = LT.resolve(t, p.slug).items.filter(i => i.q && !seen.has(i.q) && seen.add(i.q)).map(i => i.q); note = t.note;
+  }
+  const ids = new Set(), moving = [];
+  p.topics.forEach(t => SC.topicRows(t).forEach(r => { if (!ids.has(r.s.id) && moving.length < SHEET_MOVING) { ids.add(r.s.id); moving.push({ title: r.s.title, url: `/signals/#${r.s.id}` }); } }));
+  return { slug: sheetSlug(p.slug), page: p.slug, title: `${p.short}: the two-page sheet`, lede: T.SHORT[p.slug], lines: shown, more: lines(p.slug).length - shown.length, questions: qs.slice(0, SHEET_QS), open: T.NEW_QUESTIONS[p.slug] || null, moving, note, sources };
+}
+function sheetBody(d) {
+  const S = T.SHEET;
+  return `<h2>${esc(S.lines)}</h2><p style="font-size:8pt;color:#5E6570">${esc(S.linesNote)}</p>
+  <ol class="tight">${d.lines.map(l => `<li style="break-inside:avoid">${esc(l.text)}${l.n ? ` <b>[${l.n}]</b>` : ""}</li>`).join("")}</ol>
+  <div class="cols"><div><h2>${esc(S.ask)}</h2><ul class="check">${d.questions.map(q => `<li style="break-inside:avoid">${esc(q)}</li>`).join("")}</ul></div>
+  <div><h2>${esc(S.moving)}</h2>${d.moving.length ? `<ul class="tight">${d.moving.map(m => `<li>${esc(m.title)}</li>`).join("")}</ul>` : `<p>${esc(S.movingNone)}</p>`}
+  ${d.open ? `<h2>${esc(S.open)}</h2><p>${esc(d.open.q)}</p>` : ""}</div></div>
+  <div class="box" style="margin-top:8px;break-inside:avoid"><b>${esc(S.noteLabel)}.</b> ${esc(d.note)}</div>`;
+}
+function sheets() { return T.PAGES.map(p => { const d = sheetData(p); return Object.assign(d, { body: sheetBody(d) }); }); }
+
+module.exports = { sheets, sheetData, pages, context, md, lines, numbers, placeBlock, words, sheetSlug };

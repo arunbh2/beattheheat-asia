@@ -15,6 +15,12 @@ Fund · Public finance and procurement
 
 Heat reaches treasuries in two ways: through relief and power bills when it strikes, and through the money that could prepare for it. Read in their own words, budgets, finance commissions and audits across South and Southeast Asia show where heat has entered public finance, where it sits inside wider disaster and climate lines, and how money moves, or waits, between a fund and a ward.
 
+In short
+
+Where does heat sit in a public budget? This page reads what finance ministries, finance commissions, cities and audits say about heat, in their own checked words, with a tool to find heat in a national, state or city budget and to tell a budget line from money spent.
+
+[Open in WhatsApp](https://wa.me/?text=Where%20does%20heat%20sit%20in%20a%20public%20budget%3F%20This%20page%20reads%20what%20finance%20ministries%2C%20finance%20commissions%2C%20cities%20and%20audits%20say%20about%20heat%2C%20in%20their%20own%20checked%20words%2C%20with%20a%20tool%20to%20find%20heat%20in%20a%20national%2C%20state%20or%20city%20budget%20and%20to%20tell%20a%20budget%20line%20from%20money%20spent.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Ffund%2Fpublic-finance%2F)[Print a two-page sheet](https://beattheheat.asia/print/public-finance/)
+
 How to read these pages
 
 Each line rests on one document, named beside it with its kind: official documents, multilateral, industry or company reports, and independent research. A rule is described as binding only where its own words make it so. A line appears only where the document's own words were found. A document that does not mention heat is not a sign that an institution ignores it: much risk work and spending is not published, and what is missing from public papers may still happen inside institutions.

@@ -6821,6 +6821,88 @@
     "/cities/akola/#newest-pages"
    ],
    "links": []
+  },
+  {
+   "id": "g-100x-in-short-1",
+   "kind": "tool",
+   "root": "institutions",
+   "added": "2026-12-07",
+   "pr": 445,
+   "title": "The newest pages, in short and on paper",
+   "why": "Each of the fourteen newest pages now opens with a fifty-word reading that can be copied into a chat or opened in WhatsApp, and has a two-page printed sheet: the page's first checked lines with their sources, questions to bring to a meeting, what is moving on Signals and the note to read first.",
+   "places": [
+    "region"
+   ],
+   "people": [],
+   "topics": [],
+   "event": {
+    "what": "Fourteen pages gain a fifty-word opening to share and a two-page sheet to print",
+    "date": "2026-12-07"
+   },
+   "review": "The sheets carry only lines that passed the source check, each with its source number, and the page's not-advice note; drafts of the openings in seven languages wait for review by speakers and are not published",
+   "pages": [
+    [
+     "/understand/cooling-trap/",
+     "The cooling trap"
+    ],
+    [
+     "/understand/food-and-agriculture/",
+     "From seed to plate"
+    ],
+    [
+     "/heat-and-security/",
+     "Heat and security"
+    ],
+    [
+     "/understand/corporate-esg/",
+     "Corporate ESG and supply chains"
+    ],
+    [
+     "/act/workplace-heat-law/",
+     "Workplace heat law in Asia"
+    ],
+    [
+     "/fund/public-finance/",
+     "Public finance and procurement"
+    ],
+    [
+     "/fund/banks-regulators/",
+     "Banks, microfinance and regulators"
+    ],
+    [
+     "/fund/private-capital/",
+     "Private capital and markets"
+    ],
+    [
+     "/a-livable-future/",
+     "A Livable Future, read for action"
+    ],
+    [
+     "/heat-risk-assessment/",
+     "Assessing a city's heat risk"
+    ],
+    [
+     "/heat-health-risks/",
+     "How heat harms health, read for action"
+    ],
+    [
+     "/cooling-investment-india/",
+     "Cooling India, read for action"
+    ],
+    [
+     "/heat-economic-risk/",
+     "Heat as an economic risk, read for action"
+    ],
+    [
+     "/rising-heat-rising-risk/",
+     "Rising heat across Asia and the Pacific, read for action"
+    ]
+   ],
+   "action": [
+    "Print the sheet for A Livable Future",
+    "/print/a-livable-future/"
+   ],
+   "links": []
   }
  ]
 }

@@ -15,6 +15,12 @@ The World Bank's 2022 report on climate investment in India's cooling sector, re
 
 The report: [Climate Investment Opportunities in India's Cooling Sector (PDF)](https://documents1.worldbank.org/curated/en/099920011222212474/pdf/P15743300f4cc10380b9f6051f8e7ed1147.pdf), World Bank, November 2022 (CC BY 3.0 IGO) · [Open Knowledge Repository](https://openknowledge.worldbank.org/handle/10986/38340)
 
+In short
+
+Who in India has cooling, and where could investment go? The World Bank's 2022 report on India's cooling sector, read for action: the India Cooling Action Plan, investment opportunities with figures kept in the report's frame, limits, every reference checked, and a meeting sheet for your role.
+
+[Open in WhatsApp](https://wa.me/?text=Who%20in%20India%20has%20cooling%2C%20and%20where%20could%20investment%20go%3F%20The%20World%20Bank's%202022%20report%20on%20India's%20cooling%20sector%2C%20read%20for%20action%3A%20the%20India%20Cooling%20Action%20Plan%2C%20investment%20opportunities%20with%20figures%20kept%20in%20the%20report's%20frame%2C%20limits%2C%20every%20reference%20checked%2C%20and%20a%20meeting%20sheet%20for%20your%20role.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Fcooling-investment-india%2F)[Print a two-page sheet](https://beattheheat.asia/print/cooling-investment-india/)
+
 ## Use this report in a meeting
 
 Choose who you are. You get findings from the World Bank's report on India's cooling sector (2022) in its own frame, questions to bring, and where Common Shade covers each, on one printable sheet.

@@ -17,6 +17,12 @@ Not investment advice
 
 Nothing on this page is investment, financial or legal advice, and nothing here rates a company, a security, a fund or a country. It explains how reporting and law treat heat, so that readers can ask better questions.
 
+In short
+
+When companies report on climate, heat often goes uncounted. A plain-English guide to ESG reporting and extreme heat in Asia: the rules that now ask for numbers, what raters and lenders look at, where heat lands in supply chains, and questions buyers and investors can ask. Not investment advice.
+
+[Open in WhatsApp](https://wa.me/?text=When%20companies%20report%20on%20climate%2C%20heat%20often%20goes%20uncounted.%20A%20plain-English%20guide%20to%20ESG%20reporting%20and%20extreme%20heat%20in%20Asia%3A%20the%20rules%20that%20now%20ask%20for%20numbers%2C%20what%20raters%20and%20lenders%20look%20at%2C%20where%20heat%20lands%20in%20supply%20chains%2C%20and%20questions%20buyers%20and%20investors%20can%20ask.%20Not%20investment%20advice.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Funderstand%2Fcorporate-esg%2F)[Print a two-page sheet](https://beattheheat.asia/print/corporate-esg/)
+
 ## Questions to ask about heat
 
 Choose who you are and, if you know it, the reporting rule the company works under. The tool gives questions to put to a supplier or a company, each with the checked line on this page that it rests on.

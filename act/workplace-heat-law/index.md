@@ -17,6 +17,12 @@ Not legal advice
 
 This page is a general legal and policy overview for information only. It is not legal advice, and nothing on it is investment or financial advice. Laws change, and how they apply depends on the workplace, the sector and the facts. Consult qualified local counsel before acting on anything here.
 
+In short
+
+What does the law say about working in heat? A general overview of workplace heat stress law in South and Southeast Asia, country by country, in checked sources, with a tool showing which lines speak to your workplace and questions to take to it. Not legal advice; consult local counsel.
+
+[Open in WhatsApp](https://wa.me/?text=What%20does%20the%20law%20say%20about%20working%20in%20heat%3F%20A%20general%20overview%20of%20workplace%20heat%20stress%20law%20in%20South%20and%20Southeast%20Asia%2C%20country%20by%20country%2C%20in%20checked%20sources%2C%20with%20a%20tool%20showing%20which%20lines%20speak%20to%20your%20workplace%20and%20questions%20to%20take%20to%20it.%20Not%20legal%20advice%3B%20consult%20local%20counsel.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Fact%2Fworkplace-heat-law%2F)[Print a two-page sheet](https://beattheheat.asia/print/workplace-heat-law/)
+
 ## What applies to my workplace
 
 Choose a country, where the work happens and how it is arranged. The tool picks the checked lines on this page that speak of that workplace, and says what was not found in them.

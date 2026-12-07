@@ -15,6 +15,12 @@ The World Bank's July 2026 report on heat, jobs and growth in South Asia's citie
 
 The report: [A Livable Future: Protecting Jobs and Growth from Extreme Heat in South Asia's Cities (PDF)](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf) · [publication page](https://www.worldbank.org/en/region/sar/publication/a-livable-future-protecting-jobs-and-growth-from-extreme-heat-in-south-asia-s-cities) · The method behind it for cities: [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)
 
+In short
+
+The World Bank's 2026 report on heat, jobs and growth in South Asia's cities, read for action: its findings with their limits, its interventions mapped to where Common Shade covers them, and a one-page meeting sheet with three questions for city teams, health workers, funders or community groups.
+
+[Open in WhatsApp](https://wa.me/?text=The%20World%20Bank's%202026%20report%20on%20heat%2C%20jobs%20and%20growth%20in%20South%20Asia's%20cities%2C%20read%20for%20action%3A%20its%20findings%20with%20their%20limits%2C%20its%20interventions%20mapped%20to%20where%20Common%20Shade%20covers%20them%2C%20and%20a%20one-page%20meeting%20sheet%20with%20three%20questions%20for%20city%20teams%2C%20health%20workers%2C%20funders%20or%20community%20groups.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Fa-livable-future%2F)[Print a two-page sheet](https://beattheheat.asia/print/a-livable-future/)
+
 ## Use this report in a meeting
 
 Choose who you are. You get findings from the World Bank's A Livable Future (2026) in its own frame, questions to bring, and where Common Shade covers each, on one printable sheet.

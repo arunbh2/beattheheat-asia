@@ -42,7 +42,7 @@
     {
       "url": "https://beattheheat.asia/actions/",
       "markdown": "https://beattheheat.asia/actions/index.md",
-      "updated": "2026-12-06"
+      "updated": "2026-12-07"
     },
     {
       "url": "https://beattheheat.asia/approach/",
@@ -422,7 +422,7 @@
     {
       "url": "https://beattheheat.asia/heat-assembly/",
       "markdown": "https://beattheheat.asia/heat-assembly/index.md",
-      "updated": "2026-12-06"
+      "updated": "2026-12-07"
     },
     {
       "url": "https://beattheheat.asia/heat-economic-risk/",
@@ -1452,7 +1452,7 @@
     {
       "url": "https://beattheheat.asia/heat-network/",
       "markdown": "https://beattheheat.asia/heat-network/index.md",
-      "updated": "2026-12-06"
+      "updated": "2026-12-07"
     },
     {
       "url": "https://beattheheat.asia/heat-risk-assessment/",
@@ -1682,7 +1682,7 @@
     {
       "url": "https://beattheheat.asia/live-through-a-heatwave/",
       "markdown": "https://beattheheat.asia/live-through-a-heatwave/index.md",
-      "updated": "2026-12-06"
+      "updated": "2026-12-07"
     },
     {
       "url": "https://beattheheat.asia/living-knowledge/",
@@ -2555,6 +2555,11 @@
       "updated": "2026-12-07"
     },
     {
+      "url": "https://beattheheat.asia/print/a-livable-future/",
+      "markdown": "https://beattheheat.asia/print/a-livable-future/index.md",
+      "updated": "2026-12-07"
+    },
+    {
       "url": "https://beattheheat.asia/print/actions-clinics/",
       "markdown": "https://beattheheat.asia/print/actions-clinics/index.md",
       "updated": "2026-12-07"
@@ -2587,6 +2592,11 @@
     {
       "url": "https://beattheheat.asia/print/actions-work/",
       "markdown": "https://beattheheat.asia/print/actions-work/index.md",
+      "updated": "2026-12-07"
+    },
+    {
+      "url": "https://beattheheat.asia/print/banks-regulators/",
+      "markdown": "https://beattheheat.asia/print/banks-regulators/index.md",
       "updated": "2026-12-07"
     },
     {
@@ -2735,6 +2745,11 @@
       "updated": "2026-12-07"
     },
     {
+      "url": "https://beattheheat.asia/print/cooling-investment-india/",
+      "markdown": "https://beattheheat.asia/print/cooling-investment-india/index.md",
+      "updated": "2026-12-07"
+    },
+    {
       "url": "https://beattheheat.asia/print/cooling-markets/",
       "markdown": "https://beattheheat.asia/print/cooling-markets/index.md",
       "updated": "2026-12-07"
@@ -2750,6 +2765,11 @@
       "updated": "2026-12-07"
     },
     {
+      "url": "https://beattheheat.asia/print/cooling-trap/",
+      "markdown": "https://beattheheat.asia/print/cooling-trap/index.md",
+      "updated": "2026-12-07"
+    },
+    {
       "url": "https://beattheheat.asia/print/cooling-waiting/",
       "markdown": "https://beattheheat.asia/print/cooling-waiting/index.md",
       "updated": "2026-12-07"
@@ -2757,6 +2777,11 @@
     {
       "url": "https://beattheheat.asia/print/cooling-work/",
       "markdown": "https://beattheheat.asia/print/cooling-work/index.md",
+      "updated": "2026-12-07"
+    },
+    {
+      "url": "https://beattheheat.asia/print/corporate-esg/",
+      "markdown": "https://beattheheat.asia/print/corporate-esg/index.md",
       "updated": "2026-12-07"
     },
     {
@@ -2775,8 +2800,33 @@
       "updated": "2026-11-26"
     },
     {
+      "url": "https://beattheheat.asia/print/food-and-agriculture/",
+      "markdown": "https://beattheheat.asia/print/food-and-agriculture/index.md",
+      "updated": "2026-12-07"
+    },
+    {
       "url": "https://beattheheat.asia/print/four-heats/",
       "markdown": "https://beattheheat.asia/print/four-heats/index.md",
+      "updated": "2026-12-07"
+    },
+    {
+      "url": "https://beattheheat.asia/print/heat-and-security/",
+      "markdown": "https://beattheheat.asia/print/heat-and-security/index.md",
+      "updated": "2026-12-07"
+    },
+    {
+      "url": "https://beattheheat.asia/print/heat-economic-risk/",
+      "markdown": "https://beattheheat.asia/print/heat-economic-risk/index.md",
+      "updated": "2026-12-07"
+    },
+    {
+      "url": "https://beattheheat.asia/print/heat-health-risks/",
+      "markdown": "https://beattheheat.asia/print/heat-health-risks/index.md",
+      "updated": "2026-12-07"
+    },
+    {
+      "url": "https://beattheheat.asia/print/heat-risk-assessment/",
+      "markdown": "https://beattheheat.asia/print/heat-risk-assessment/index.md",
       "updated": "2026-12-07"
     },
     {
@@ -2790,8 +2840,28 @@
       "updated": "2026-12-07"
     },
     {
+      "url": "https://beattheheat.asia/print/private-capital/",
+      "markdown": "https://beattheheat.asia/print/private-capital/index.md",
+      "updated": "2026-12-07"
+    },
+    {
+      "url": "https://beattheheat.asia/print/public-finance/",
+      "markdown": "https://beattheheat.asia/print/public-finance/index.md",
+      "updated": "2026-12-07"
+    },
+    {
+      "url": "https://beattheheat.asia/print/rising-heat-rising-risk/",
+      "markdown": "https://beattheheat.asia/print/rising-heat-rising-risk/index.md",
+      "updated": "2026-12-07"
+    },
+    {
       "url": "https://beattheheat.asia/print/weather-work-person/",
       "markdown": "https://beattheheat.asia/print/weather-work-person/index.md",
+      "updated": "2026-12-07"
+    },
+    {
+      "url": "https://beattheheat.asia/print/workplace-heat-law/",
+      "markdown": "https://beattheheat.asia/print/workplace-heat-law/index.md",
       "updated": "2026-12-07"
     },
     {
@@ -2837,7 +2907,7 @@
     {
       "url": "https://beattheheat.asia/signals/",
       "markdown": "https://beattheheat.asia/signals/index.md",
-      "updated": "2026-12-06"
+      "updated": "2026-12-07"
     },
     {
       "url": "https://beattheheat.asia/signals/all/",
