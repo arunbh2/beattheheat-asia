@@ -216,7 +216,7 @@
   "https://en.mae.gov.vn/94-of-outdoor-workers-report-heatrelated-health-problems-undp-report-9432.htm": [
    {
     "kind": "content",
-    "batch": "2026-11-csd9-heat",
+    "batch": "2026-11-city-heat",
     "checked": "2026-11-15",
     "status": "OK",
     "terms": {
@@ -226,8 +226,8 @@
    },
    {
     "kind": "content",
-    "batch": "2026-11-city-heat",
-    "checked": "2026-12-06",
+    "batch": "2026-11-csd9-heat",
+    "checked": "2026-11-15",
     "status": "OK",
     "terms": {
      "94": true,
