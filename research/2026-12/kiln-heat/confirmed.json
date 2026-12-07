@@ -55,6 +55,50 @@
   ]
  },
  {
+  "id": "c-kh-rest",
+  "where": "Understand; rest",
+  "text": "In three brickfields of West Bengal, women workers rested for 10 to 15 minutes in the shade of trees, and some worked until they were fully exhausted.",
+  "sources": [
+   {
+    "label": "Global Health Action: Effects of occupational heat exposure on female brick workers in West Bengal, India, 2014",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3914028/"
+   }
+  ]
+ },
+ {
+  "id": "c-kh-care",
+  "where": "Health; women and care",
+  "text": "In the same study, men went back to rest while women workers managed their children and cooked.",
+  "sources": [
+   {
+    "label": "Global Health Action: Effects of occupational heat exposure on female brick workers in West Bengal, India, 2014",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3914028/"
+   }
+  ]
+ },
+ {
+  "id": "c-kh-pace",
+  "where": "Understand; pace",
+  "text": "Workers slowed their pace and lengthened their work cycle in the heat.",
+  "sources": [
+   {
+    "label": "Global Health Action: Effects of occupational heat exposure on female brick workers in West Bengal, India, 2014",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3914028/"
+   }
+  ]
+ },
+ {
+  "id": "c-kh-radiant",
+  "where": "Zones; firing",
+  "text": "Women carrying bricks to and from the kiln face sun and the extra heat given off by radiation and convection in and around it.",
+  "sources": [
+   {
+    "label": "Global Health Action: Effects of occupational heat exposure on female brick workers in West Bengal, India, 2014",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3914028/"
+   }
+  ]
+ },
+ {
   "id": "c-kh-toilets",
   "where": "Health; women and toilets",
   "text": "A study of Indian women workers, brick workers among them, linked poor or missing toilets at work to genitourinary problems, alongside heat strain and dehydration.",
