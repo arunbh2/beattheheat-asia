@@ -1,0 +1,56 @@
+{
+ "total": 45.57,
+ "scenes": [
+  {
+   "start": 0.0,
+   "dur": 6.49,
+   "beats": [
+    0.35
+   ],
+   "text": "Heat does not stay in the weather. It moves through how we cool our homes, and how food reaches the plate."
+  },
+  {
+   "start": 6.49,
+   "dur": 5.18,
+   "beats": [
+    0.35
+   ],
+   "text": "An air conditioner moves heat out of a room, and onto the street outside."
+  },
+  {
+   "start": 11.67,
+   "dur": 11.15,
+   "beats": [
+    0.35
+   ],
+   "text": "In a field study in Ahmedabad's informal settlements, one new roof made homes hotter, and an insulated roof kept them cooler. Testing comes before scaling."
+  },
+  {
+   "start": 22.82,
+   "dur": 7.81,
+   "beats": [
+    0.35,
+    1.27,
+    2.5,
+    4.41
+   ],
+   "text": "Start with passive cooling, then low-energy fans, then efficient cooling where it is needed most."
+  },
+  {
+   "start": 30.63,
+   "dur": 9.49,
+   "beats": [
+    0.35
+   ],
+   "text": "In food, heat stresses crops, animals and fish ponds. Without cold storage, farmers in debt can be pushed to sell a harvest at once."
+  },
+  {
+   "start": 40.12,
+   "dur": 5.45,
+   "beats": [
+    0.35
+   ],
+   "text": "Choose a cooling tier for a place, or follow one food from seed to plate."
+  }
+ ]
+}

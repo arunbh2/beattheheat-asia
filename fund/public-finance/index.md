@@ -13,6 +13,8 @@ Fund · Public finance and procurement
 
 # Public finance and extreme heat: what budgets show, and what they do not yet see
 
+**Watch: Heat and money: follow it through** · 0:49 · narrated, with captions
+
 Heat reaches treasuries in two ways: through relief and power bills when it strikes, and through the money that could prepare for it. Read in their own words, budgets, finance commissions and audits across South and Southeast Asia show where heat has entered public finance, where it sits inside wider disaster and climate lines, and how money moves, or waits, between a fund and a ward.
 
 In short

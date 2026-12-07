@@ -1,0 +1,16 @@
+{
+ "voice": {
+  "model": "en-us-libritts-high",
+  "speaker": 599,
+  "length_scale": 0.94,
+  "licence": "LibriTTS (CC BY 4.0), via the Piper voice en-us-libritts-high"
+ },
+ "scenes": [
+  "When work gets hot, what do the rules actually say? And who answers for it?",
+  "Some countries set binding heat limits. Others set a general duty to keep work safe, issue advice, or ask companies to report.",
+  "In August 2026, Singapore announced that heat stress measures, including drinking water, become mandatory for outdoor work from the first of December.",
+  "The questions are sharpest for | platform workers, | contract and agency workers, | and people who work at home.",
+  "Buyers and investors can ask a company: do you measure heat where people work, and is rest in the heat paid?",
+  "Choose a country and a workplace, and see the checked lines that speak to it. This is not legal advice."
+ ]
+}

@@ -1,7 +1,7 @@
 ---
 title: "Brand & Media"
 url: https://beattheheat.asia/brand/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -164,7 +164,7 @@ The map’s data as plain JSON files, and ready citations for the site and each 
 
 ## Video library
 
-Every narrated film the site shows, 179 in all, each hosted on this site. A film plays only when you press Watch.
+Every narrated film the site shows, 183 in all, each hosted on this site. A film plays only when you press Watch.
 
 - 1:41
 
@@ -861,6 +861,54 @@ One hot season, seven ways of meeting it.
 0:18 · English · Captions file (English, WebVTT)
 
 [Watch video](https://beattheheat.asia/media/shorts/countries.mp4) [Read the related page](https://beattheheat.asia/countries/) [Captions file](https://beattheheat.asia/media/shorts/countries.en.vtt)
+
+- 0:47
+
+Page shorts
+
+### Heat at work: what the rules say
+
+Laws, guidance and reporting, read in their own words.
+
+0:47 · English · Captions file (English, WebVTT)
+
+[Watch video](https://beattheheat.asia/media/shorts/heat-at-work.mp4) [Read the related page](https://beattheheat.asia/act/workplace-heat-law/) [Captions file](https://beattheheat.asia/media/shorts/heat-at-work.en.vtt)
+
+- 0:49
+
+Page shorts
+
+### Heat and money: follow it through
+
+Treasuries, banks and investors, in their own words.
+
+0:49 · English · Captions file (English, WebVTT)
+
+[Watch video](https://beattheheat.asia/media/shorts/heat-and-money.mp4) [Read the related page](https://beattheheat.asia/fund/public-finance/) [Captions file](https://beattheheat.asia/media/shorts/heat-and-money.en.vtt)
+
+- 0:46
+
+Page shorts
+
+### Heat through cooling and food
+
+How heat moves through markets, grids and harvests.
+
+0:46 · English · Captions file (English, WebVTT)
+
+[Watch video](https://beattheheat.asia/media/shorts/heat-through-systems.mp4) [Read the related page](https://beattheheat.asia/understand/cooling-trap/) [Captions file](https://beattheheat.asia/media/shorts/heat-through-systems.en.vtt)
+
+- 0:43
+
+Page shorts
+
+### Big reports, read for action
+
+Findings in their own frame, and questions for your meeting.
+
+0:43 · English · Captions file (English, WebVTT)
+
+[Watch video](https://beattheheat.asia/media/shorts/reports-for-action.mp4) [Read the related page](https://beattheheat.asia/a-livable-future/) [Captions file](https://beattheheat.asia/media/shorts/reports-for-action.en.vtt)
 
 - 0:32
 
@@ -2314,7 +2362,7 @@ Cool roofs, efficient cooling and heat insurance work in pilots, but prices stay
 
 [Watch video](https://beattheheat.asia/media/stalls/scale.mp4) [Read the related page](https://beattheheat.asia/#stalls)
 
-All video links (179)
+All video links (183)
 
 ### Films about the map
 
@@ -2382,6 +2430,10 @@ All video links (179)
 - [Heat is never one problem](https://beattheheat.asia/media/shorts/the-web.mp4) · 0:18 · https://beattheheat.asia/media/shorts/the-web.mp4
 - [A week in the heat](https://beattheheat.asia/media/shorts/a-week-in-the-heat.mp4) · 0:16 · https://beattheheat.asia/media/shorts/a-week-in-the-heat.mp4
 - [Seven countries, one hot season](https://beattheheat.asia/media/shorts/countries.mp4) · 0:18 · https://beattheheat.asia/media/shorts/countries.mp4
+- [Heat at work: what the rules say](https://beattheheat.asia/media/shorts/heat-at-work.mp4) · 0:47 · https://beattheheat.asia/media/shorts/heat-at-work.mp4
+- [Heat and money: follow it through](https://beattheheat.asia/media/shorts/heat-and-money.mp4) · 0:49 · https://beattheheat.asia/media/shorts/heat-and-money.mp4
+- [Heat through cooling and food](https://beattheheat.asia/media/shorts/heat-through-systems.mp4) · 0:46 · https://beattheheat.asia/media/shorts/heat-through-systems.mp4
+- [Big reports, read for action](https://beattheheat.asia/media/shorts/reports-for-action.mp4) · 0:43 · https://beattheheat.asia/media/shorts/reports-for-action.mp4
 
 ### Glossary explainers
 

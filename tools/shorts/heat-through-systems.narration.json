@@ -1,0 +1,16 @@
+{
+ "voice": {
+  "model": "en-us-libritts-high",
+  "speaker": 599,
+  "length_scale": 0.94,
+  "licence": "LibriTTS (CC BY 4.0), via the Piper voice en-us-libritts-high"
+ },
+ "scenes": [
+  "Heat does not stay in the weather. It moves through how we cool our homes, and how food reaches the plate.",
+  "An air conditioner moves heat out of a room, and onto the street outside.",
+  "In a field study in Ahmedabad's informal settlements, one new roof made homes hotter, and an insulated roof kept them cooler. Testing comes before scaling.",
+  "Start with | passive cooling, | then low-energy fans, | then efficient cooling where it is needed most.",
+  "In food, heat stresses crops, animals and fish ponds. Without cold storage, farmers in debt can be pushed to sell a harvest at once.",
+  "Choose a cooling tier for a place, or follow one food from seed to plate."
+ ]
+}

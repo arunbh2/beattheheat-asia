@@ -1300,6 +1300,78 @@
    "rights": "The site’s text, data, films and illustrations are shared under CC BY 4.0: credit “Common Shade” with a link to https://beattheheat.asia, and say if you made changes."
   },
   {
+   "id": "short-heat-at-work",
+   "collection": "page-shorts",
+   "title": "Heat at work: what the rules say",
+   "description": "Laws, guidance and reporting, read in their own words.",
+   "url": "https://beattheheat.asia/media/shorts/heat-at-work.mp4",
+   "poster": "https://beattheheat.asia/media/shorts/heat-at-work.jpg",
+   "duration": "0:47",
+   "language": "English",
+   "captions": "Captions file (English, WebVTT)",
+   "captions_url": "https://beattheheat.asia/media/shorts/heat-at-work.en.vtt",
+   "hosting": "Self-hosted on beattheheat.asia",
+   "pages": [
+    "https://beattheheat.asia/act/workplace-heat-law/"
+   ],
+   "bytes": 1520673,
+   "rights": "The site’s text, data, films and illustrations are shared under CC BY 4.0: credit “Common Shade” with a link to https://beattheheat.asia, and say if you made changes."
+  },
+  {
+   "id": "short-heat-and-money",
+   "collection": "page-shorts",
+   "title": "Heat and money: follow it through",
+   "description": "Treasuries, banks and investors, in their own words.",
+   "url": "https://beattheheat.asia/media/shorts/heat-and-money.mp4",
+   "poster": "https://beattheheat.asia/media/shorts/heat-and-money.jpg",
+   "duration": "0:49",
+   "language": "English",
+   "captions": "Captions file (English, WebVTT)",
+   "captions_url": "https://beattheheat.asia/media/shorts/heat-and-money.en.vtt",
+   "hosting": "Self-hosted on beattheheat.asia",
+   "pages": [
+    "https://beattheheat.asia/fund/public-finance/"
+   ],
+   "bytes": 1573153,
+   "rights": "The site’s text, data, films and illustrations are shared under CC BY 4.0: credit “Common Shade” with a link to https://beattheheat.asia, and say if you made changes."
+  },
+  {
+   "id": "short-heat-through-systems",
+   "collection": "page-shorts",
+   "title": "Heat through cooling and food",
+   "description": "How heat moves through markets, grids and harvests.",
+   "url": "https://beattheheat.asia/media/shorts/heat-through-systems.mp4",
+   "poster": "https://beattheheat.asia/media/shorts/heat-through-systems.jpg",
+   "duration": "0:46",
+   "language": "English",
+   "captions": "Captions file (English, WebVTT)",
+   "captions_url": "https://beattheheat.asia/media/shorts/heat-through-systems.en.vtt",
+   "hosting": "Self-hosted on beattheheat.asia",
+   "pages": [
+    "https://beattheheat.asia/understand/cooling-trap/"
+   ],
+   "bytes": 1484154,
+   "rights": "The site’s text, data, films and illustrations are shared under CC BY 4.0: credit “Common Shade” with a link to https://beattheheat.asia, and say if you made changes."
+  },
+  {
+   "id": "short-reports-for-action",
+   "collection": "page-shorts",
+   "title": "Big reports, read for action",
+   "description": "Findings in their own frame, and questions for your meeting.",
+   "url": "https://beattheheat.asia/media/shorts/reports-for-action.mp4",
+   "poster": "https://beattheheat.asia/media/shorts/reports-for-action.jpg",
+   "duration": "0:43",
+   "language": "English",
+   "captions": "Captions file (English, WebVTT)",
+   "captions_url": "https://beattheheat.asia/media/shorts/reports-for-action.en.vtt",
+   "hosting": "Self-hosted on beattheheat.asia",
+   "pages": [
+    "https://beattheheat.asia/a-livable-future/"
+   ],
+   "bytes": 1262704,
+   "rights": "The site’s text, data, films and illustrations are shared under CC BY 4.0: credit “Common Shade” with a link to https://beattheheat.asia, and say if you made changes."
+  },
+  {
    "id": "glossary-heatstroke",
    "collection": "glossary",
    "title": "Heatstroke",
