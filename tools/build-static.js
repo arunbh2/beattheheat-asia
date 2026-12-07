@@ -638,6 +638,7 @@ md.push(require("./new-reads.js").md(SITE));
 { const FL = require("./fund-lenses-text.js"); md.push(FL.lensesMd(SITE)); FL.PAGES.forEach(p => md.push(FL.md(p, SITE))); }
 { const SL = require("./system-lenses-text.js"); SL.PAGES.forEach(p => md.push(SL.md(p, SITE))); }
 md.push("## Tools on the lens and report pages\n\n" + require("./build-lens-tools.js").md(SITE));   // the same words and items as the pages (tools/lens-tools-text.js)
+md.push(require("./build-page-follow.js").md(SITE));   // which of the newest pages name each country (tools/page-follow-text.js)
 md.push(require("./build-disability-heat.js").md(SITE));
 md.push(require("./build-heat-economy.js").md(SITE));
 md.push(require("./economy-inclusion-text.js").md(SITE));
@@ -775,5 +776,6 @@ require("./build-living-knowledge.js").context();
 require("./build-heat-economy.js").context(ROOT);
 require("./build-heat-businesses.js").context();
 require("./build-system-lenses.js").context(ROOT);
+require("./build-page-follow.js").context();   // "Read on the newest pages" on city and country pages
 require("./build-open-data.js").context(s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;" })[c]));   // "Background figures from open data" on the country snapshots
 require("./build-heat-economy.js").exportData(ROOT);

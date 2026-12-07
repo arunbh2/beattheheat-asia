@@ -1,7 +1,7 @@
 ---
 title: "Philippines: heat country snapshot"
 url: https://beattheheat.asia/countries/philippines/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -627,6 +627,19 @@ No checked record for this place yet; the records describe what has been found, 
 - [V-KOOL window films](https://beattheheat.asia/heat-economy/businesses/v-kool/) Established company
 
 Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=ph) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+
+## Read on the newest pages
+
+The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 3 of the 14 newest pages name Philippines.
+
+- [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
+- In October 2026, the Philippines' labour department issued a labor advisory on preventing and managing heat stress at work, with steps tied to the heat index, including flexible work arrangements. Source: [NewsWatch Plus, 2026](https://www.newswatchplus.ph/2026/10/28/dole-releases-advisory-on-safety-protocols-during-el-nino/)
+
+- [Public finance and procurement](https://beattheheat.asia/fund/public-finance/)
+- Philippines, Local climate budget tagging: A joint circular of the budget department, the Climate Change Commission and the local government department introduced local climate budget tagging in 2015, so local governments can code climate-related programmes and projects. Source: [World Bank, 2025](https://documents1.worldbank.org/curated/en/099042925122526939/pdf/BOSIB-248d4871-e13f-4206-9814-4c6f91d43c96.pdf)
+
+- [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/)
+- Philippines, Insurance Commission, Circular Letter 2015-53: Its rules for parametric microinsurance allow triggers built on temperature and relative humidity, require a fallback mechanism if the primary data source fails, and require claims to be paid within ten working days of a complete submission. Source: [Insurance Commission (Republic of the Philippines), 2015](https://www.insurance.gov.ph/wp-content/uploads/2022/11/CL2015_53.pdf)
 
 **Background figures from open data.** National context from open public sources, each with its year. They describe the country, not heat risk, and not any city or group within it.
 

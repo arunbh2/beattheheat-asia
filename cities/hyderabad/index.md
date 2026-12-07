@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Hyderabad: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/hyderabad/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -141,13 +141,13 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 7.4 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 25.4 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- **Highest vapour pressure deficit, last 7 days:** 2.54 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
+- **Rain in the last 30 days:** 6.5 mm Modelled for one point; showers vary from street to street.
+- **Reference evapotranspiration, last 7 days:** 25.5 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- **Highest vapour pressure deficit, last 7 days:** 2.83 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
 - **Soil moisture in the top metre:** 0.189 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** 7.57 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
+- **River flow at the nearest model river cell:** 7.53 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
+Weather to 6 December 2026; soil moisture for 6 December 2026 (it is published a few days behind); river flow for 7 December 2026.
 
 What these figures are not
 
@@ -315,6 +315,13 @@ No checked record for this place yet; the records describe what has been found, 
 - [Western Refrigeration](https://beattheheat.asia/heat-economy/businesses/western-refrigeration/) Small or medium business
 
 No record names this city; these are listed for India as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=in) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+
+## Read on the newest pages
+
+The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 1 of the 14 newest pages name Hyderabad.
+
+- [Public finance and procurement](https://beattheheat.asia/fund/public-finance/)
+- The same document records a 32-year concession, secured in 2023, for 125,000 RT of district cooling at Hyderabad. Source: [IKI India & Andhra Pradesh Energy Transition Partners, 2024](https://iki-india.com/public/uploads/resources_attachments/1727691362_Amaravati%20DCS%20Report_web.pdf)
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in India: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=IN)
 

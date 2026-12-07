@@ -140,6 +140,66 @@ What is the impact and likelihood of heat damage to the city's infrastructure in
 
 Questions and methods: the note, pages 12 and 13.
 
+## In numbers, for your country
+
+Background figures from open data read on a schedule, one country at a time. Each keeps its own year and source, and says what it is not. They sit beside the documents above; they are not findings of those documents, and they do not compare countries.
+
+Every country's figures are listed below; with JavaScript on, choose one.
+
+### Bangladesh
+
+- **Urban population:** 33.2% (2025) World Bank. Each country defines urban in its own way.
+- **Population aged 65 and over:** 6.7% (2025) World Bank. A national share of the population, not who is at risk in a city.
+- **Probability of dying between 30 and 70 from the four main noncommunicable diseases:** 21.7% (2023) World Health Organization. From all four main noncommunicable diseases, not from heat.
+
+### India
+
+- **Urban population:** 35.7% (2025) World Bank. Each country defines urban in its own way.
+- **Population aged 65 and over:** 7.4% (2025) World Bank. A national share of the population, not who is at risk in a city.
+- **Probability of dying between 30 and 70 from the four main noncommunicable diseases:** 22.7% (2023) World Health Organization. From all four main noncommunicable diseases, not from heat.
+
+### Indonesia
+
+- **Urban population:** 59.4% (2025) World Bank. Each country defines urban in its own way.
+- **Population aged 65 and over:** 7.5% (2025) World Bank. A national share of the population, not who is at risk in a city.
+- **Probability of dying between 30 and 70 from the four main noncommunicable diseases:** 21.3% (2023) World Health Organization. From all four main noncommunicable diseases, not from heat.
+
+### Nepal
+
+- **Urban population:** 67% (2025) World Bank. Each country defines urban in its own way.
+- **Population aged 65 and over:** 6.6% (2025) World Bank. A national share of the population, not who is at risk in a city.
+- **Probability of dying between 30 and 70 from the four main noncommunicable diseases:** 18.2% (2023) World Health Organization. From all four main noncommunicable diseases, not from heat.
+
+### Philippines
+
+- **Urban population:** 55.8% (2025) World Bank. Each country defines urban in its own way.
+- **Population aged 65 and over:** 5.7% (2025) World Bank. A national share of the population, not who is at risk in a city.
+- **Probability of dying between 30 and 70 from the four main noncommunicable diseases:** 22.9% (2023) World Health Organization. From all four main noncommunicable diseases, not from heat.
+
+### Sri Lanka
+
+- **Urban population:** 20.5% (2025) World Bank. Each country defines urban in its own way.
+- **Population aged 65 and over:** 12.5% (2025) World Bank. A national share of the population, not who is at risk in a city.
+- **Probability of dying between 30 and 70 from the four main noncommunicable diseases:** 17.2% (2023) World Health Organization. From all four main noncommunicable diseases, not from heat.
+
+### Thailand
+
+- **Urban population:** 62.8% (2025) World Bank. Each country defines urban in its own way.
+- **Population aged 65 and over:** 16% (2025) World Bank. A national share of the population, not who is at risk in a city.
+- **Probability of dying between 30 and 70 from the four main noncommunicable diseases:** 14.2% (2023) World Health Organization. From all four main noncommunicable diseases, not from heat.
+
+[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/) · [Country snapshots](https://beattheheat.asia/countries/)
+
+## Moving now
+
+Developments Common Shade follows on Signals under Labour and cities, newest step first, each with how far its evidence reaches.
+
+- [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026) Adopted, original checked · latest development 1 December 2026
+- [The Philippines issues guidelines on heat stress at work and on compensation for heat illness](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) Adopted, reported · latest development 27 October 2026
+- [Employers in Malaysia advised on heat stress at work](https://beattheheat.asia/signals/#sig-my-heat-stress-employer-liability-2026) Guidance · latest development 24 September 2026
+
+[Labour and cities on Signals](https://beattheheat.asia/signals/?topic=labour)
+
 ## Limits
 
 How to read it

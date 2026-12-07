@@ -1,7 +1,7 @@
 ---
 title: "Nepal: heat country snapshot"
 url: https://beattheheat.asia/countries/nepal/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -548,6 +548,17 @@ Each record links to its source on Where heat's costs land; where a cost lands i
 - [Himstar - air conditioners](https://beattheheat.asia/heat-economy/businesses/himstar-np/) Established company
 
 Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=np) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+
+## Read on the newest pages
+
+The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 2 of the 14 newest pages name Nepal.
+
+- [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
+- Nepal's Labour Act, 2017 requires employers to formulate and implement a policy on safety and health at the workplace, and to make a safe environment for work through appropriate safety and health arrangements. Source: [Nepal Law Commission (FAOLEX copy), 2017](https://faolex.fao.org/docs/pdf/NEP225978.pdf)
+
+- [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)
+- Public employment and public works, such as Nepal's National Employment Promotion Program and the rural employment guarantees in India and Bangladesh: during heat alerts, working hours could move away from the hottest part of the day, with shade, water and rest at worksites. Source: [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
+- Community health workers (accredited social health activists in India, female community health volunteers in Nepal, government and NGO networks in Bangladesh): heat warnings, referral and care through the protocols they already use, reaching people a mass-media alert misses. Source: [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
 
 **Background figures from open data.** National context from open public sources, each with its year. They describe the country, not heat risk, and not any city or group within it.
 

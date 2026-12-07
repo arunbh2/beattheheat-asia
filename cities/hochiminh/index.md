@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Ho Chi Minh City: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/hochiminh/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -140,13 +140,13 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 69.4 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 28.3 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- **Rain in the last 30 days:** 76.3 mm Modelled for one point; showers vary from street to street.
+- **Reference evapotranspiration, last 7 days:** 28.9 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
 - **Highest vapour pressure deficit, last 7 days:** 2.9 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
-- **Soil moisture in the top metre:** 0.351 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** 0.51 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
+- **Soil moisture in the top metre:** 0.353 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- **River flow at the nearest model river cell:** 1.06 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
+Weather to 6 December 2026; soil moisture for 6 December 2026 (it is published a few days behind); river flow for 7 December 2026.
 
 What these figures are not
 
@@ -252,6 +252,10 @@ Listing does not imply partnership, affiliation or endorsement.
 - [V-KOOL window films](https://beattheheat.asia/heat-economy/businesses/v-kool/) Established company
 
 No record names this city; these are listed for Vietnam as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=vn) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+
+## Read on the newest pages
+
+The lines on Common Shade's newest pages that name this place, each in its document's own checked words. None of the 14 newest pages names Ho Chi Minh City yet.
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Vietnam: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=VN)
 

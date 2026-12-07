@@ -1,7 +1,7 @@
 ---
 title: "Sri Lanka: heat country snapshot"
 url: https://beattheheat.asia/countries/sri-lanka/
-updated: 2026-12-06
+updated: 2026-12-07
 licence: CC BY 4.0
 ---
 
@@ -559,6 +559,19 @@ Each record links to its source on Where heat's costs land; where a cost lands i
 - [Promethean Power Systems](https://beattheheat.asia/heat-economy/businesses/promethean/) Small or medium business
 
 Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=lk) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+
+## Read on the newest pages
+
+The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 3 of the 14 newest pages name Sri Lanka.
+
+- [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
+- Sri Lanka's Factories Ordinance requires effective provision for securing and maintaining a reasonable temperature in each workroom, and lets the Minister prescribe a standard of reasonable temperature and direct that thermometers be provided. Source: [Department of Labour, Sri Lanka, 1942](https://labourdept.gov.lk/downloads/labour_code/42.pdf)
+
+- [Public finance and procurement](https://beattheheat.asia/fund/public-finance/)
+- Sri Lanka, IMF programme review, 2026: The review gives access to about US$695 million and records that prior actions on restoring fuel and electricity cost-recovery pricing were met. Source: [International Monetary Fund (IMF) / ADB Repository, 2026](https://www.adb.org/sites/default/files/project-documents/56281/56281-002-ld-1180826-en.pdf)
+
+- [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)
+- Public housing, such as India's Pradhan Mantri Awas Yojana and grant schemes in Bangladesh and Sri Lanka: reflective roofing, ventilation and shading written into scheme-funded construction fix thermal performance for decades at a small cost per home. Source: [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
 
 **Background figures from open data.** National context from open public sources, each with its year. They describe the country, not heat risk, and not any city or group within it.
 

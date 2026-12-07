@@ -29,7 +29,7 @@ Every claim carries an evidence label: known, inferred or uncertain. Carrying th
 
 - Gaps are marked, not filled.
 
-Where the research found nothing, the site says so, and 52 learning questions are listed as not yet answered. An honest "nobody has measured this yet" is more useful than a confident guess.
+Where the research found nothing, the site says so, and 58 learning questions are listed as not yet answered. An honest "nobody has measured this yet" is more useful than a confident guess.
 
 - It is open and light.
 

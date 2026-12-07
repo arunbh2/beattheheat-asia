@@ -558,6 +558,22 @@ Each record links to its source on Where heat's costs land; where a cost lands i
 
 Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=id) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 
+## Read on the newest pages
+
+The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 4 of the 14 newest pages name Indonesia.
+
+- [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+- High-energy active, What is sold: In 2021, 6.2 million low-efficiency room air conditioners were sold across six Southeast Asian markets, 74% of total sales; in Indonesia, low-efficiency units were 97% of the market. Source: [UNEP Ozone Secretariat & CLASP, 2023](https://ozone.unep.org/system/files/documents/Pathways-to-Prevent-Dumping-of-Climate-Harming-ACs-in-SEA-Sep-2023.pdf)
+
+- [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
+- Indonesia's Minister of Manpower Regulation No. 5 of 2018 on occupational safety and health in the working environment sets heat exposure limits using a wet-bulb globe temperature index. Source: [Ministry of Manpower, Indonesia, 2018](https://jdih.kemnaker.go.id/asset/data_puu/Permen_5_2018.pdf)
+
+- [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/)
+- Indonesia, OJK, Climate Risk and Banking Resilience Assessment, 2026: Released to strengthen the banking sector's resilience against transition and physical risks from climate change. Source: [Otoritas Jasa Keuangan (OJK, Indonesia), 2026](https://ojk.go.id/en/Publikasi/Roadmap-dan-Pedoman/Perbankan/Pages/Climate-Risk-and-Banking-Resilience-Assessment-2026.aspx)
+
+- [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
+- Heat is not shared evenly within a city: a study in Bandung, Indonesia, found up to 7°C between the hottest and coolest neighbourhoods, and higher-income areas usually lie in cooler, greener places. Source: [United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), 2025](https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download)
+
 **Background figures from open data.** National context from open public sources, each with its year. They describe the country, not heat risk, and not any city or group within it.
 
 - Annual mean fine particulate matter (PM2.5), whole country: 17.4 µg/m³ (2023) World Health Organization

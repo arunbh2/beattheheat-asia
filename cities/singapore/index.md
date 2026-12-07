@@ -145,13 +145,13 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 391.7 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 25.6 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- **Rain in the last 30 days:** 378.9 mm Modelled for one point; showers vary from street to street.
+- **Reference evapotranspiration, last 7 days:** 26.9 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
 - **Highest vapour pressure deficit, last 7 days:** 2.34 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
 - **Soil moisture in the top metre:** 0.482 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** 6.11 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
+- **River flow at the nearest model river cell:** 4.9 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 5 December 2026; soil moisture for 5 December 2026 (it is published a few days behind); river flow for 6 December 2026.
+Weather to 6 December 2026; soil moisture for 6 December 2026 (it is published a few days behind); river flow for 7 December 2026.
 
 What these figures are not
 
@@ -275,6 +275,29 @@ Each record links to its source on Where heat's costs land; where a cost lands i
 No record names this city; these are listed for Singapore as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=sg) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 
 **Where the food comes from.** Much of a city's food is grown, cooled and carried from beyond its boundary, so heat in farming districts and the markets and vendors between can reach households here through prices and supply. [From seed to plate: heat across the food system](https://beattheheat.asia/understand/food-and-agriculture/) · [From a hot field to a city's prices](https://beattheheat.asia/understand/food-and-agriculture/#prices) · [The household squeeze, on the map](https://beattheheat.asia/#route-squeeze4)
+
+## Read on the newest pages
+
+The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 5 of the 14 newest pages name Singapore.
+
+- [Heat and security](https://beattheheat.asia/heat-and-security/)
+- Singapore's Ministry of Defence set up a Heat Resilience and Performance Centre with the National University of Singapore and DSO National Laboratories to address what rising ambient temperature means for training and operational readiness, including research on predicting and managing exertional heat injury. Source: [Singapore Ministry of Defence (MINDEF / SAF), 2023](https://www.mindef.gov.sg/news-and-events/latest-releases/11jan23_fs/)
+
+- [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/)
+- In August 2025, Singapore's company regulator and exchange regulator extended the timelines for most climate reporting requirements: all listed companies continue to report Scope 1 and 2 emissions, while Straits Times Index (STI) constituents continue with ISSB-based climate disclosures. Source: [Accounting and Corporate Regulatory Authority and SGX RegCo, Singapore, 2025](https://www.acra.gov.sg/news-events/news-announcements/887/)
+
+- [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
+- Singapore's Ministry of Manpower announced on 28 August 2026 enhanced heat stress measures for outdoor work from 1 December 2026, including training. Source: [Ministry of Manpower, 2026](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework)
+- The guidance also requires employers to acclimatise workers new to Singapore or back from long leave over at least 7 days, and to monitor WBGT every hour, with meters on site at shipyards and larger construction sites. Source: [Ministry of Manpower, Singapore, 2024](https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work)
+
+On the page: [1 more line](https://beattheheat.asia/act/workplace-heat-law/)
+
+- [Public finance and procurement](https://beattheheat.asia/fund/public-finance/)
+- Singapore, Building energy efficiency: The buildings authority reports that its highest-performing buildings have reached a 72% improvement in energy efficiency from 2005 levels, against an 80% target for 2030, and that more than 40 buildings have adopted alternative cooling technologies. Source: [Building and Construction Authority (BCA), Singapore, 2026](https://www1.bca.gov.sg/resources/newsroom/new-bca-study-confirms-80--energy-efficiency-target-is-within-reach-for-singapore-s-built-environment-sector/)
+- Singapore's Climate Friendly Households Programme, a joint initiative of the National Environment Agency and PUB, lets eligible households claim a total of $400 (Singapore dollars) in Climate Vouchers towards 12 types of energy- and water-efficient appliances and fittings; the vouchers are valid until 31 December 2027. Source: [National Environment Agency and PUB, Singapore, 2026](https://www.climate-friendly-households.gov.sg/about/)
+
+- [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)
+- Research partnerships. Local universities played a key role in each city; Cooling Singapore has drawn on university researchers from many disciplines since 2017. Source: [World Bank (City Climate Finance Gap Fund), 2026](https://documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf)
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Singapore: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=SG)
 

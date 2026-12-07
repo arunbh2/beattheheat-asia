@@ -37,8 +37,22 @@ const CASES = [
     ok(await p.evaluate(() => document.documentElement.scrollWidth) <= 390, `${url}: no sideways scroll at 390px`);
     await p.close();
   }
+  // Phase 4: "In numbers, for your country" shows one country at a time, kept in the address (tools/build-page-follow.js)
+  { const p = await ctx.newPage(); p.on("pageerror", e => errs.push(`numbers: ${e.message}`));
+    await p.goto(B + "/heat-health-risks/", { waitUntil: "load" });
+    const shown = () => p.$$eval("#in-numbers [data-country]", c => c.filter(x => !x.hidden).map(x => x.getAttribute("data-country")));
+    ok((await shown()).length === 0 && await p.isVisible("[data-num-empty]") && !(await p.$("[data-num-nojs]")), "numbers: with JavaScript no country shows until one is chosen");
+    await p.selectOption('#in-numbers [name="country"]', "nepal");
+    ok((await shown()).join() === "nepal" && new URL(p.url()).searchParams.get("country") === "nepal", "numbers: one country shows, kept in the address");
+    await p.reload({ waitUntil: "load" });
+    ok((await shown()).join() === "nepal", "numbers: a reload restores the country");
+    ok(await p.evaluate(() => document.documentElement.scrollWidth) <= 390, "numbers: no sideways scroll at 390px");
+    await p.close(); }
   ok(errs.length === 0, `no script errors${errs.length ? ": " + errs.join("; ") : ""}`);
   const nj = await b.newContext({ javaScriptEnabled: false, viewport: { width: 390, height: 900 } }), q = await nj.newPage();
+  await q.goto(B + "/fund/public-finance/", { waitUntil: "load" });
+  await q.goto(B + "/heat-health-risks/", { waitUntil: "load" });
+  ok(await q.$$eval("#in-numbers [data-country]", c => c.every(x => !x.hidden)) && await q.isVisible("[data-num-nojs]"), "numbers: without JavaScript every country is listed");
   await q.goto(B + "/fund/public-finance/", { waitUntil: "load" });
   ok(await q.isVisible("[data-lt-nojs]") && !(await q.isVisible("[data-lt] form")) && await q.isVisible("#snapshot"), "without JavaScript the section says so and the lines stay listed");
   await b.close();

@@ -471,6 +471,40 @@ Each record links to its source on Where heat's costs land; where a cost lands i
 
 Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=bd) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 
+## Read on the newest pages
+
+The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 7 of the 14 newest pages name Bangladesh.
+
+- [From seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)
+- Poultry, Roof coatings: An experiment in Bangladesh found that coating the corrugated-iron roof sheets of poultry sheds with red rust-proofing significantly reduced heat accumulation, and proposes the paint as a mitigation measure for poultry farms; it measured the sheets' surface temperatures, not the birds or the air inside a working shed. Source: [Journal of Development and Social Engineering, via Crossref, 2023](https://api.crossref.org/works/10.3126/jdse.v9i01.70609)
+- Aquaculture, Warm water, low oxygen: Advisories for fish farmers in Bangladesh include using aerators and adding groundwater to balance pH, dissolved oxygen and water temperature, a study of climate forecasts finds. Source: [Frontiers in Climate, 2024](https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2024.1440671/full)
+
+On the page: [1 more line](https://beattheheat.asia/understand/food-and-agriculture/)
+
+- [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/)
+- The International Accord, a health and safety agreement between garment brands and trade unions, ran a pilot assessing heat stress risks at garment factories in Bangladesh and Pakistan. Source: [International Accord for Health and Safety in the Textile and Garment Industry, 2026](https://internationalaccord.org/accord-pilot-heat-stress-risks-garment-factories-bangladesh-pakistan/)
+
+- [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
+- Bangladesh's Labour Act, 2006 also has a section on ventilation and temperature. Source: [Government of Bangladesh (MCCI copy), 2006](https://mccibd.org/wp-content/uploads/2021/09/Bangladesh-Labour-Act-2006_English-Upto-2018.pdf)
+
+- [Public finance and procurement](https://beattheheat.asia/fund/public-finance/)
+- Bangladesh, Climate budget report, Finance Division, 2025-26: Of the money allocated to the ministries and divisions it counts as climate-relevant, BDT 41,208.97 crore is designated specifically for climate-related initiatives. Heat appears among the health impacts the report describes, not as a budget line. Source: [Finance Division, Ministry of Finance, Bangladesh, 2025](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/4/c8f5d5d0-3c86-4325-9a90-90821aef088d.pdf)
+- Transparency International Bangladesh's 2025 study of climate finance found that 21 of 51 internationally funded projects it examined were extended, with their average duration rising from 1,958 to 2,978 days. Source: [Transparency International Bangladesh (TIB), 2025](https://www.ti-bangladesh.org/images/2025/report/cfg/Executive-Summary-on-Climate-Finance-Governance-in-Bangladesh-En.pdf)
+
+On the page: [1 more line](https://beattheheat.asia/fund/public-finance/)
+
+- [Private capital and markets](https://beattheheat.asia/fund/private-capital/)
+- Cornell's Global Labor Institute found heat stress associated with an average 4.1% loss in working-time productivity in the Bangladeshi garment factories it studied, and estimated USD 239 million in capital expenditure to remediate high heat stress across the export industry, with an average payback of 4.4 years in its worst-case scenario. Source: [Cornell Global Labor Institute (GLI) & Schroders, 2026](https://www.ilr.cornell.edu/sites/default/files-d8/2026-09/gli-six-seasons-four-summers-executive-summary-sep-2026.pdf)
+
+- [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)
+- Bangladesh's producers sold some 550,000 air conditioners in 2025, three times the figure of five years earlier. Source: [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
+- Public employment and public works, such as Nepal's National Employment Promotion Program and the rural employment guarantees in India and Bangladesh: during heat alerts, working hours could move away from the hottest part of the day, with shade, water and rest at worksites. Source: [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
+
+On the page: [3 more lines](https://beattheheat.asia/a-livable-future/)
+
+- [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
+- Counting disasters in 2024 from the EM-DAT database, the event that affected the most people in the region was the April-May heatwave in Bangladesh, with around 33 million people affected and many schools closed; heatwaves in India and Pakistan followed among the deadliest events, with around 700 and roughly 550 deaths. Source: [United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), 2025](https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download)
+
 **Background figures from open data.** National context from open public sources, each with its year. They describe the country, not heat risk, and not any city or group within it.
 
 - Annual mean fine particulate matter (PM2.5), whole country: 43.9 µg/m³ (2023) World Health Organization

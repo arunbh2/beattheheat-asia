@@ -132,6 +132,65 @@ Proposals, not adopted law
 - Paid heat breaks, with parametric wage protection for workers paid by the piece or the day.
 - Heatstroke and heat-related kidney injury treated as presumed work-related for outdoor and hot-indoor work.
 
+## In numbers, for your country
+
+Background figures from open data read on a schedule, one country at a time. Each keeps its own year and source, and says what it is not. They sit beside the documents above; they are not findings of those documents, and they do not compare countries.
+
+Every country's figures are listed below; with JavaScript on, choose one.
+
+### Bangladesh
+
+- **Informal employment, share of all employment:** 84% (2024) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Population aged 65 and over:** 6.7% (2025) World Bank. A national share of the population, not who is at risk in a city.
+
+### India
+
+- **Informal employment, share of all employment:** 87.2% (2025) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Population aged 65 and over:** 7.4% (2025) World Bank. A national share of the population, not who is at risk in a city.
+
+### Indonesia
+
+- **Informal employment, share of all employment:** 88.3% (2024) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Population aged 65 and over:** 7.5% (2025) World Bank. A national share of the population, not who is at risk in a city.
+
+### Nepal
+
+- **Informal employment, share of all employment:** 78.3% (2022) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Population aged 65 and over:** 6.6% (2025) World Bank. A national share of the population, not who is at risk in a city.
+
+### Philippines
+
+- **Informal employment, share of all employment:** Not reported in this source. International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Population aged 65 and over:** 5.7% (2025) World Bank. A national share of the population, not who is at risk in a city.
+
+### Sri Lanka
+
+- **Informal employment, share of all employment:** 64.4% (2025) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Population aged 65 and over:** 12.5% (2025) World Bank. A national share of the population, not who is at risk in a city.
+
+### Thailand
+
+- **Informal employment, share of all employment:** 63.2% (2024) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Population aged 65 and over:** 16% (2025) World Bank. A national share of the population, not who is at risk in a city.
+
+[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/) · [Country snapshots](https://beattheheat.asia/countries/)
+
+## Moving now
+
+Developments Common Shade follows on Signals under Labour and cities, newest step first, each with how far its evidence reaches.
+
+- [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026) Adopted, original checked · latest development 1 December 2026
+- [The Philippines issues guidelines on heat stress at work and on compensation for heat illness](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) Adopted, reported · latest development 27 October 2026
+- [Employers in Malaysia advised on heat stress at work](https://beattheheat.asia/signals/#sig-my-heat-stress-employer-liability-2026) Guidance · latest development 24 September 2026
+
+[Labour and cities on Signals](https://beattheheat.asia/signals/?topic=labour)
+
+## Open questions
+
+What the documents read here do not yet measure. Each question is also on the learning agenda, dated, with what could answer it.
+
+- Where rest in heat is paid, do workers take more of it than where it is not? What there is: Laws and guidance; few studies of the rest workers actually take. · [On the learning agenda](https://beattheheat.asia/evidence-map/#q-paid-rest-uptake)
+
 ## Limits
 
 - This overview is not exhaustive and is weighted to documents in English. A line appears only where the source's own words were found.

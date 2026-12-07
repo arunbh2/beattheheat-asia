@@ -692,6 +692,8 @@ require("./build-fund-lenses.js")({ page, write, esc, ROOT });
 require("./build-system-lenses.js")({ page, write, esc, ROOT });
 // ---- The remaining Phase 3 tools on the lens, security and report pages, once those pages exist (tools/build-lens-tools.js) ----
 require("./build-lens-tools.js")();
+// ---- Phase 4 on the same fourteen pages: figures for a country, Moving now, open questions and a feed of changes (tools/build-page-follow.js) ----
+require("./build-page-follow.js").pages();
 require("./build-intersections.js")({ page, write, esc, V, D });
 require("./build-visibility.js")({ page, write, esc, hero, V, D });
 require("./build-el-nino.js")({ page, write, esc, hero, V });
