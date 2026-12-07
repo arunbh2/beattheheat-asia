@@ -1,0 +1,475 @@
+{
+ "about": "Heat on construction sites (/construction-heat/), December 2026. Each claim names the exact words its source has to hold; stage.js stages the sources in data/inbox/2026-12-construction-heat/, verify-sources.yml checks them, and gate.js writes confirmed.json. Terms a source held in an earlier check are reused word for word (seen); new sources carry terms from their titles and abstracts, and claims that rest on terms the check does not find are dropped.",
+ "sources": [
+  {
+   "key": "gujarat",
+   "title": "Perceived heat stress and health effects on construction workers",
+   "publisher": "Indian Journal of Occupational and Environmental Medicine",
+   "year": 2015,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4765254/fullTextXML",
+   "public": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4765254/",
+   "kind": "study",
+   "where": "India",
+   "seen": "src-lk-gandhinagar-construction",
+   "expect": [
+    "construction workers"
+   ]
+  },
+  {
+   "key": "bangladesh",
+   "title": "Occupational heat risk perceptions and behavioral adaptation strategies among construction and welding workers in Bangladesh",
+   "publisher": "Scientific Reports",
+   "year": 2026,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13381582/fullTextXML",
+   "public": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13381582/",
+   "kind": "study",
+   "where": "Bangladesh",
+   "seen": "src-lk-bd-workers",
+   "expect": [
+    "welding"
+   ]
+  },
+  {
+   "key": "sumba",
+   "title": "Heat Stress Risk of Construction Workers in Semi-Arid Coastal Areas: Evidence from East Sumba, Indonesia",
+   "publisher": "Journal of Innovation in Civil Engineering",
+   "year": 2026,
+   "url": "https://riset.unisma.ac.id/index.php/JICE/article/download/24468/17730",
+   "kind": "study",
+   "where": "Indonesia",
+   "seen": "src-lk-sumba-construction",
+   "expect": [
+    "East Sumba"
+   ]
+  },
+  {
+   "key": "nepal",
+   "title": "Heat Stress and Non-Traditional Chronic Kidney Disease (CKDnt) Among Nepali Migrant Workers: A Climate-Sensitive Global Health Perspective",
+   "publisher": "Review article (PMC)",
+   "year": 2026,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13249586/fullTextXML",
+   "public": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13249586/",
+   "kind": "review",
+   "where": "Nepal and Gulf states",
+   "seen": "hx-a-nepal-migrants",
+   "expect": [
+    "Nepali migrant workers"
+   ]
+  },
+  {
+   "key": "toilets",
+   "title": "Heat stress and inadequate sanitary facilities at workplaces: an occupational health concern for women?",
+   "publisher": "Global Health Action",
+   "year": 2016,
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5025522/",
+   "kind": "study",
+   "where": "India",
+   "seen": "src-mh-venugopal",
+   "expect": [
+    "sanitary facilities"
+   ]
+  },
+  {
+   "key": "mom-page",
+   "title": "Heat stress measures for outdoor work",
+   "publisher": "Ministry of Manpower, Singapore",
+   "year": 2026,
+   "url": "https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work",
+   "kind": "guidance",
+   "where": "Singapore",
+   "seen": "src-sg-mom-page",
+   "expect": [
+    "heat stress"
+   ]
+  },
+  {
+   "key": "mom-faq",
+   "title": "FAQs on heat stress measures for outdoor work",
+   "publisher": "Ministry of Manpower, Singapore",
+   "year": 2026,
+   "url": "https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work/faqs-on-heat-stress-measures-for-outdoor-work",
+   "kind": "guidance",
+   "where": "Singapore",
+   "seen": "hx-a-sg-mom-rest",
+   "expect": [
+    "rest"
+   ]
+  },
+  {
+   "key": "mom-2026",
+   "title": "MOM enhances heat stress protection for workers amid rising heat risks",
+   "publisher": "Ministry of Manpower, Singapore",
+   "year": 2026,
+   "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework",
+   "kind": "rule",
+   "where": "Singapore",
+   "seen": "csd9-sg-mom-2026",
+   "expect": [
+    "heat stress"
+   ]
+  },
+  {
+   "key": "cess",
+   "title": "Nearly 50% of construction workers' welfare cess funds unutilised",
+   "publisher": "Business Standard",
+   "year": 2024,
+   "url": "https://business-standard.com/economy/news/nearly-50-of-construction-workers-welfare-cess-funds-unutilised-124102901356_1.html",
+   "kind": "news report",
+   "where": "India",
+   "seen": "csd9-bocw-bs",
+   "expect": [
+    "cess"
+   ]
+  },
+  {
+   "key": "meta",
+   "title": "Heat exposure and productivity loss among construction workers: a meta-analysis",
+   "publisher": "Meta-analysis (PMC)",
+   "year": 2024,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11583663/fullTextXML",
+   "public": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11583663/",
+   "kind": "review",
+   "where": "Global",
+   "expect": [
+    "construction workers",
+    "productivity loss"
+   ]
+  },
+  {
+   "key": "controls",
+   "title": "Heat Stress Prevention in Construction: A Systematic Review and Meta-Analysis of Risk Factors and Control Strategies",
+   "publisher": "International Journal of Environmental Research and Public Health",
+   "year": 2024,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11675740/fullTextXML",
+   "public": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11675740/",
+   "kind": "review",
+   "where": "Global",
+   "expect": [
+    "construction"
+   ]
+  },
+  {
+   "key": "gaps",
+   "title": "Heat stress intervention research in construction: gaps and recommendations",
+   "publisher": "Industrial Health",
+   "year": 2017,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5462636/fullTextXML",
+   "public": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5462636/",
+   "kind": "review",
+   "where": "Global",
+   "expect": [
+    "construction"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c-ch-cope",
+   "where": "Opening; shade and rest",
+   "text": "Construction workers in a study in Gujarat said they coped by sprinkling their face with water and resting in the shade, and noted a site restroom with no fan.",
+   "rests_on": [
+    [
+     "gujarat",
+     "sprinkling their face with water, resting in the shade"
+    ],
+    [
+     "gujarat",
+     "Restroom has no fan"
+    ]
+   ]
+  },
+  {
+   "id": "c-ch-heavy",
+   "where": "Understand; heavy work",
+   "text": "In that study, joiners, plasterers, iron cutters and iron benders were classed as heavy work under the ACGIH scheme.",
+   "rests_on": [
+    [
+     "gujarat",
+     "iron benders were considered heavy work"
+    ],
+    [
+     "gujarat",
+     "ACGIH"
+    ]
+   ]
+  },
+  {
+   "id": "c-ch-symptoms",
+   "where": "Health",
+   "text": "Workers in the same study reported dark urine, fainting and eye strain from working in the sun.",
+   "rests_on": [
+    [
+     "gujarat",
+     "dark urine"
+    ],
+    [
+     "gujarat",
+     "fainting"
+    ],
+    [
+     "gujarat",
+     "eye strain"
+    ]
+   ]
+  },
+  {
+   "id": "c-ch-turnover",
+   "where": "Gaps; follow-up",
+   "text": "The same study notes that the high turnover of construction labour made following workers over time impractical.",
+   "rests_on": [
+    [
+     "gujarat",
+     "high turnover rate of labourers"
+    ]
+   ]
+  },
+  {
+   "id": "c-ch-bd-adapt",
+   "where": "Understand; adapting",
+   "text": "A survey of 320 construction and welding workers in Bangladesh found taking regular breaks, wearing loose clothing and planning work during cooler hours among the ways workers adapted.",
+   "rests_on": [
+    [
+     "bangladesh",
+     "320 construction and welding workers"
+    ],
+    [
+     "bangladesh",
+     "taking regular breaks"
+    ],
+    [
+     "bangladesh",
+     "wearing loose clothing"
+    ],
+    [
+     "bangladesh",
+     "planning work during cooler hours"
+    ]
+   ]
+  },
+  {
+   "id": "c-ch-bd-welding",
+   "where": "Zones; welding",
+   "text": "The same study observed that welding tasks are often tied to fixed locations, equipment and safety requirements that may limit movement and ways to adapt.",
+   "rests_on": [
+    [
+     "bangladesh",
+     "welding tasks are often tied to fixed locations, equipment, and safety requirements that may limit movement and adaptive options"
+    ]
+   ]
+  },
+  {
+   "id": "c-ch-sumba-hours",
+   "where": "Understand; hours",
+   "text": "On construction projects in East Sumba, Indonesia, a study of 78 workers recorded working hours that generally ran from 08:00 to 16:00, and workers adjusting their pace and seeking shade more often.",
+   "rests_on": [
+    [
+     "sumba",
+     "78 construction workers in East Sumba, Indonesia"
+    ],
+    [
+     "sumba",
+     "The actual working hours of construction projects in East Sumba generally ranged from 08:00 to 16:00"
+    ],
+    [
+     "sumba",
+     "such as adjusting work pace, seeking shade more frequently"
+    ]
+   ]
+  },
+  {
+   "id": "c-ch-sumba-local",
+   "where": "Understand; newcomers",
+   "text": "In the same study, local workers showed higher acclimatisation and heat tolerance than workers from elsewhere.",
+   "rests_on": [
+    [
+     "sumba",
+     "local workers demonstrated higher acclimatization and thermal tolerance than non-local workers"
+    ]
+   ]
+  },
+  {
+   "id": "c-ch-fluid",
+   "where": "Health; water and toilets",
+   "text": "A review of Nepali migrant workers abroad found that limited access to water and toilets led to deliberate fluid restriction, to keep up output and avoid losing wages.",
+   "rests_on": [
+    [
+     "nepal",
+     "Limited access to water and toilets led to deliberate fluid restriction"
+    ],
+    [
+     "nepal",
+     "to maintain productivity and avoid wage loss"
+    ]
+   ]
+  },
+  {
+   "id": "c-ch-termination",
+   "where": "Health; income and care",
+   "text": "The same review reports that workers who collapsed from heat illness often faced termination without medical care or compensation.",
+   "rests_on": [
+    [
+     "nepal",
+     "Workers collapsing from heat illness often faced termination without medical care or compensation"
+    ]
+   ]
+  },
+  {
+   "id": "c-ch-measured",
+   "where": "Gaps; measurement",
+   "text": "The same review notes a lack of studies measuring physiological strain, such as core temperature or hydration, during actual work.",
+   "rests_on": [
+    [
+     "nepal",
+     "physiological strain markers"
+    ]
+   ]
+  },
+  {
+   "id": "c-ch-toilets",
+   "where": "Health; women and toilets",
+   "text": "A study of Indian women workers linked poor or missing toilets at work to genitourinary problems, alongside heat strain and dehydration.",
+   "rests_on": [
+    [
+     "toilets",
+     "genitourinary"
+    ],
+    [
+     "toilets",
+     "toilet"
+    ],
+    [
+     "toilets",
+     "dehydration"
+    ]
+   ]
+  },
+  {
+   "id": "c-ch-sg-rest",
+   "where": "Library; rest breaks",
+   "text": "Singapore's rules for outdoor work require a minimum rest break of 10 minutes every hour at the highest heat level, and treat rest breaks as paid working hours.",
+   "rests_on": [
+    [
+     "mom-faq",
+     "a minimum rest break of 10 minutes is required every hour"
+    ],
+    [
+     "mom-faq",
+     "considered paid working hours"
+    ]
+   ]
+  },
+  {
+   "id": "c-ch-sg-acclim",
+   "where": "Library; acclimatisation",
+   "text": "Singapore's guidance asks employers to build up new workers' heat exposure over 7 days and names shipyards among the sites that measure heat on site.",
+   "rests_on": [
+    [
+     "mom-page",
+     "7 days"
+    ],
+    [
+     "mom-page",
+     "shipyards"
+    ]
+   ]
+  },
+  {
+   "id": "c-ch-sg-2026",
+   "where": "Library; water and emergencies",
+   "text": "From 1 December 2026, Singapore's enhanced measures include drinking water near work areas, and cold water, ice packs or water spray on standby for emergencies.",
+   "rests_on": [
+    [
+     "mom-2026",
+     "1 December 2026"
+    ],
+    [
+     "mom-2026",
+     "drinking water"
+    ],
+    [
+     "mom-page",
+     "ice packs or water spray on standby"
+    ]
+   ]
+  },
+  {
+   "id": "c-ch-sg-shade",
+   "where": "Library; shaded rest",
+   "text": "Singapore also introduces a recommended practice of shaded rest areas that are well ventilated and well insulated or cooled.",
+   "rests_on": [
+    [
+     "mom-page",
+     "shaded rest areas that are well ventilated"
+    ]
+   ]
+  },
+  {
+   "id": "c-ch-cess",
+   "where": "Library; welfare boards",
+   "text": "In India, a cess on construction funds welfare boards for construction workers; a 2024 report found nearly half of the cess funds unused.",
+   "rests_on": [
+    [
+     "cess",
+     "cess"
+    ],
+    [
+     "cess",
+     "unutilised"
+    ]
+   ]
+  },
+  {
+   "id": "c-ch-meta",
+   "where": "Understand; productivity",
+   "text": "A meta-analysis of studies of construction workers exposed to heat found productivity loss common, and higher where WBGT passed 28 °C.",
+   "rests_on": [
+    [
+     "meta",
+     "productivity loss"
+    ],
+    [
+     "meta",
+     "28"
+    ],
+    [
+     "meta",
+     "WBGT"
+    ]
+   ]
+  },
+  {
+   "id": "c-ch-controls",
+   "where": "Library; cooling garments",
+   "text": "A systematic review of heat stress prevention in construction found cooling vests, work-rest schedules and hydration among the most studied controls.",
+   "rests_on": [
+    [
+     "controls",
+     "cooling vests"
+    ],
+    [
+     "controls",
+     "work-rest"
+    ],
+    [
+     "controls",
+     "hydration"
+    ]
+   ]
+  },
+  {
+   "id": "c-ch-gaps",
+   "where": "Gaps",
+   "text": "A review of heat stress intervention research in construction found few interventions tested on sites.",
+   "rests_on": [
+    [
+     "gaps",
+     "intervention"
+    ],
+    [
+     "gaps",
+     "construction"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,291 @@
+[
+ {
+  "id": "src-ch-gujarat",
+  "type": "source",
+  "keys": [
+   "gujarat"
+  ],
+  "title": "Perceived heat stress and health effects on construction workers",
+  "publisher": "Indian Journal of Occupational and Environmental Medicine",
+  "year": 2015,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4765254/fullTextXML",
+  "kind": "study",
+  "where": "India",
+  "expect": [
+   "construction workers",
+   "sprinkling their face with water, resting in the shade",
+   "Restroom has no fan",
+   "iron benders were considered heavy work",
+   "ACGIH",
+   "dark urine",
+   "fainting",
+   "eye strain",
+   "high turnover rate of labourers"
+  ],
+  "claims": [
+   "c-ch-cope",
+   "c-ch-heavy",
+   "c-ch-symptoms",
+   "c-ch-turnover"
+  ],
+  "note": "Staged from the construction heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ch-bangladesh",
+  "type": "source",
+  "keys": [
+   "bangladesh"
+  ],
+  "title": "Occupational heat risk perceptions and behavioral adaptation strategies among construction and welding workers in Bangladesh",
+  "publisher": "Scientific Reports",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13381582/fullTextXML",
+  "kind": "study",
+  "where": "Bangladesh",
+  "expect": [
+   "welding",
+   "320 construction and welding workers",
+   "taking regular breaks",
+   "wearing loose clothing",
+   "planning work during cooler hours",
+   "welding tasks are often tied to fixed locations, equipment, and safety requirements that may limit movement and adaptive options"
+  ],
+  "claims": [
+   "c-ch-bd-adapt",
+   "c-ch-bd-welding"
+  ],
+  "note": "Staged from the construction heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ch-sumba",
+  "type": "source",
+  "keys": [
+   "sumba"
+  ],
+  "title": "Heat Stress Risk of Construction Workers in Semi-Arid Coastal Areas: Evidence from East Sumba, Indonesia",
+  "publisher": "Journal of Innovation in Civil Engineering",
+  "year": 2026,
+  "url": "https://riset.unisma.ac.id/index.php/JICE/article/download/24468/17730",
+  "kind": "study",
+  "where": "Indonesia",
+  "expect": [
+   "East Sumba",
+   "78 construction workers in East Sumba, Indonesia",
+   "The actual working hours of construction projects in East Sumba generally ranged from 08:00 to 16:00",
+   "such as adjusting work pace, seeking shade more frequently",
+   "local workers demonstrated higher acclimatization and thermal tolerance than non-local workers"
+  ],
+  "claims": [
+   "c-ch-sumba-hours",
+   "c-ch-sumba-local"
+  ],
+  "note": "Staged from the construction heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ch-nepal",
+  "type": "source",
+  "keys": [
+   "nepal"
+  ],
+  "title": "Heat Stress and Non-Traditional Chronic Kidney Disease (CKDnt) Among Nepali Migrant Workers: A Climate-Sensitive Global Health Perspective",
+  "publisher": "Review article (PMC)",
+  "year": 2026,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13249586/fullTextXML",
+  "kind": "review",
+  "where": "Nepal and Gulf states",
+  "expect": [
+   "Nepali migrant workers",
+   "Limited access to water and toilets led to deliberate fluid restriction",
+   "to maintain productivity and avoid wage loss",
+   "Workers collapsing from heat illness often faced termination without medical care or compensation",
+   "physiological strain markers"
+  ],
+  "claims": [
+   "c-ch-fluid",
+   "c-ch-termination",
+   "c-ch-measured"
+  ],
+  "note": "Staged from the construction heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ch-toilets",
+  "type": "source",
+  "keys": [
+   "toilets"
+  ],
+  "title": "Heat stress and inadequate sanitary facilities at workplaces: an occupational health concern for women?",
+  "publisher": "Global Health Action",
+  "year": 2016,
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5025522/",
+  "kind": "study",
+  "where": "India",
+  "expect": [
+   "sanitary facilities",
+   "genitourinary",
+   "toilet",
+   "dehydration"
+  ],
+  "claims": [
+   "c-ch-toilets"
+  ],
+  "note": "Staged from the construction heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ch-mom-page",
+  "type": "source",
+  "keys": [
+   "mom-page"
+  ],
+  "title": "Heat stress measures for outdoor work",
+  "publisher": "Ministry of Manpower, Singapore",
+  "year": 2026,
+  "url": "https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work",
+  "kind": "guidance",
+  "where": "Singapore",
+  "expect": [
+   "heat stress",
+   "7 days",
+   "shipyards",
+   "ice packs or water spray on standby",
+   "shaded rest areas that are well ventilated"
+  ],
+  "claims": [
+   "c-ch-sg-acclim",
+   "c-ch-sg-2026",
+   "c-ch-sg-shade"
+  ],
+  "note": "Staged from the construction heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ch-mom-faq",
+  "type": "source",
+  "keys": [
+   "mom-faq"
+  ],
+  "title": "FAQs on heat stress measures for outdoor work",
+  "publisher": "Ministry of Manpower, Singapore",
+  "year": 2026,
+  "url": "https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work/faqs-on-heat-stress-measures-for-outdoor-work",
+  "kind": "guidance",
+  "where": "Singapore",
+  "expect": [
+   "rest",
+   "a minimum rest break of 10 minutes is required every hour",
+   "considered paid working hours"
+  ],
+  "claims": [
+   "c-ch-sg-rest"
+  ],
+  "note": "Staged from the construction heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ch-mom-2026",
+  "type": "source",
+  "keys": [
+   "mom-2026"
+  ],
+  "title": "MOM enhances heat stress protection for workers amid rising heat risks",
+  "publisher": "Ministry of Manpower, Singapore",
+  "year": 2026,
+  "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework",
+  "kind": "rule",
+  "where": "Singapore",
+  "expect": [
+   "heat stress",
+   "1 December 2026",
+   "drinking water"
+  ],
+  "claims": [
+   "c-ch-sg-2026"
+  ],
+  "note": "Staged from the construction heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ch-cess",
+  "type": "source",
+  "keys": [
+   "cess"
+  ],
+  "title": "Nearly 50% of construction workers' welfare cess funds unutilised",
+  "publisher": "Business Standard",
+  "year": 2024,
+  "url": "https://business-standard.com/economy/news/nearly-50-of-construction-workers-welfare-cess-funds-unutilised-124102901356_1.html",
+  "kind": "news report",
+  "where": "India",
+  "expect": [
+   "cess",
+   "unutilised"
+  ],
+  "claims": [
+   "c-ch-cess"
+  ],
+  "note": "Staged from the construction heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ch-meta",
+  "type": "source",
+  "keys": [
+   "meta"
+  ],
+  "title": "Heat exposure and productivity loss among construction workers: a meta-analysis",
+  "publisher": "Meta-analysis (PMC)",
+  "year": 2024,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11583663/fullTextXML",
+  "kind": "review",
+  "where": "Global",
+  "expect": [
+   "construction workers",
+   "productivity loss",
+   "28",
+   "WBGT"
+  ],
+  "claims": [
+   "c-ch-meta"
+  ],
+  "note": "Staged from the construction heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ch-controls",
+  "type": "source",
+  "keys": [
+   "controls"
+  ],
+  "title": "Heat Stress Prevention in Construction: A Systematic Review and Meta-Analysis of Risk Factors and Control Strategies",
+  "publisher": "International Journal of Environmental Research and Public Health",
+  "year": 2024,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11675740/fullTextXML",
+  "kind": "review",
+  "where": "Global",
+  "expect": [
+   "construction",
+   "cooling vests",
+   "work-rest",
+   "hydration"
+  ],
+  "claims": [
+   "c-ch-controls"
+  ],
+  "note": "Staged from the construction heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ch-gaps",
+  "type": "source",
+  "keys": [
+   "gaps"
+  ],
+  "title": "Heat stress intervention research in construction: gaps and recommendations",
+  "publisher": "Industrial Health",
+  "year": 2017,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5462636/fullTextXML",
+  "kind": "review",
+  "where": "Global",
+  "expect": [
+   "construction",
+   "intervention"
+  ],
+  "claims": [
+   "c-ch-gaps"
+  ],
+  "note": "Staged from the construction heat batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ }
+]
