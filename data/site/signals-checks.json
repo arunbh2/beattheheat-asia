@@ -216,7 +216,7 @@
   "https://en.mae.gov.vn/94-of-outdoor-workers-report-heatrelated-health-problems-undp-report-9432.htm": [
    {
     "kind": "content",
-    "batch": "2026-11-city-heat",
+    "batch": "2026-11-csd9-heat",
     "checked": "2026-11-15",
     "status": "OK",
     "terms": {
@@ -226,8 +226,8 @@
    },
    {
     "kind": "content",
-    "batch": "2026-11-csd9-heat",
-    "checked": "2026-11-15",
+    "batch": "2026-11-city-heat",
+    "checked": "2026-12-06",
     "status": "OK",
     "terms": {
      "94": true,
@@ -1663,6 +1663,22 @@
     },
     "passages": {
      "1 December 2026": "I encourage employers to use the next three months to review their workplace practices and put the necessary measures in place before the enhancements take effect on 1 December 2026.",
+     "drinking water": "Employers will be required to: establish heat stress training programme for workers exposed to heat; provide cool drinking water supply near work areas; ensure cold water, ice packs or water spray on standby for emergency response; and provide suitable cloth…"
+    }
+   },
+   {
+    "kind": "content",
+    "batch": "2026-12-construction-heat",
+    "checked": "2026-12-07",
+    "status": "OK",
+    "terms": {
+     "heat stress": true,
+     "1 December 2026": true,
+     "drinking water": true
+    },
+    "passages": {
+     "heat stress": "0828 Enhancements to Heat Stress Framework You are using a version of browser which will not be supported after 27 May 2018.",
+     "1 December 2026": "Employers will have three months to put the necessary measures in place before the enhanced measures take effect on 1 December 2026.",
      "drinking water": "Employers will be required to: establish heat stress training programme for workers exposed to heat; provide cool drinking water supply near work areas; ensure cold water, ice packs or water spray on standby for emergency response; and provide suitable cloth…"
     }
    },
