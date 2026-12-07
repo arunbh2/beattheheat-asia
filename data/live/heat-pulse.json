@@ -16,17 +16,17 @@
   "method": "Last 7 complete days (UTC) against the 7 before; no percentage change is given when the earlier week has fewer than 20 views or articles. Cities are matched by name and older names (Bangalore, Chittagong, Saigon, Calcutta, Bombay); countries by the feed's place tag or the name. Themes are counted from English headlines with fixed word lists in tools/heat-pulse/run.js; a headline can touch several themes, and non-English headlines rarely match.",
   "status": "ok",
   "stale": false,
-  "fetched_at": "2026-12-06T11:06:48Z",
-  "checked_at": "2026-12-06T11:06:48Z"
+  "fetched_at": "2026-12-07T11:48:59Z",
+  "checked_at": "2026-12-07T11:48:59Z"
  },
  "period": {
-  "last_7_days": "2026-11-29 to 2026-12-05",
-  "previous_7_days": "2026-11-22 to 2026-11-28"
+  "last_7_days": "2026-11-30 to 2026-12-06",
+  "previous_7_days": "2026-11-23 to 2026-11-29"
  },
  "news_feed": {
   "headlines_last_7_days": 2,
-  "headlines_previous_7_days": 5,
-  "regional_items_seen_last_fetch": 513,
+  "headlines_previous_7_days": 4,
+  "regional_items_seen_last_fetch": 518,
   "note": "Everything the site's heat news feed gathered in each week. A city or country with none is not in the feed's headlines; it does not mean there was no heat or no news."
  },
  "news_by_city": [
@@ -527,7 +527,7 @@
   {
    "country": "Philippines",
    "last_7_days": 1,
-   "previous_7_days": 4,
+   "previous_7_days": 3,
    "change_percent": null,
    "headlines_by_theme": {
     "power_and_cooling": 0,
@@ -595,9 +595,9 @@
     "Wet-bulb_temperature",
     "Oral_rehydration_therapy"
    ],
-   "last_7_days": 4791,
-   "previous_7_days": 4287,
-   "change_percent": 11.8
+   "last_7_days": 4912,
+   "previous_7_days": 4277,
+   "change_percent": 14.8
   },
   {
    "language": "bn",
@@ -607,8 +607,8 @@
     "মৌখিক_পুনরুদন_থেরাপি",
     "হিট_স্ট্রোক"
    ],
-   "last_7_days": 4,
-   "previous_7_days": 8,
+   "last_7_days": 5,
+   "previous_7_days": 7,
    "change_percent": null
   },
   {
@@ -625,8 +625,8 @@
     "मौखिक_पुनर्जलीकरण_चिकित्सा",
     "लू_लगना"
    ],
-   "last_7_days": 2,
-   "previous_7_days": 10,
+   "last_7_days": 3,
+   "previous_7_days": 8,
    "change_percent": null
   },
   {
@@ -637,9 +637,9 @@
     "Oralit",
     "Sengatan_panas"
    ],
-   "last_7_days": 54,
-   "previous_7_days": 32,
-   "change_percent": 68.8
+   "last_7_days": 63,
+   "previous_7_days": 33,
+   "change_percent": 90.9
   },
   {
    "language": "km",
@@ -681,8 +681,8 @@
     "ଓଆରଟି",
     "ଅଂଶୁଘାତ"
    ],
-   "last_7_days": 4,
-   "previous_7_days": 5,
+   "last_7_days": 6,
+   "previous_7_days": 6,
    "change_percent": null
   },
   {
@@ -692,7 +692,7 @@
     "මුඛ_ප්‍රතිසජලන_ළවණය"
    ],
    "last_7_days": 1,
-   "previous_7_days": 9,
+   "previous_7_days": 7,
    "change_percent": null
   },
   {
@@ -701,7 +701,7 @@
    "articles": [
     "வாய்வழி_நீரேற்ற_சிகிச்சை"
    ],
-   "last_7_days": 3,
+   "last_7_days": 4,
    "previous_7_days": 8,
    "change_percent": null
   },
@@ -712,8 +712,8 @@
     "ఓరల్_రీహైడ్రేషన్_థెరపీ",
     "వడదెబ్బ"
    ],
-   "last_7_days": 5,
-   "previous_7_days": 4,
+   "last_7_days": 4,
+   "previous_7_days": 5,
    "change_percent": null
   },
   {
@@ -724,7 +724,7 @@
     "การรักษาด้วยการให้สารน้ำทางปาก",
     "โรคลมเหตุร้อน"
    ],
-   "last_7_days": 16,
+   "last_7_days": 18,
    "previous_7_days": 8,
    "change_percent": null
   },
@@ -735,7 +735,7 @@
     "Matinding_init",
     "Istrok_sa_init"
    ],
-   "last_7_days": 6,
+   "last_7_days": 7,
    "previous_7_days": 4,
    "change_percent": null
   },
@@ -747,7 +747,7 @@
     "Liệu_pháp_bù_dịch_qua_đường_uống",
     "Sốc_nhiệt"
    ],
-   "last_7_days": 18,
+   "last_7_days": 17,
    "previous_7_days": 12,
    "change_percent": null
   }
