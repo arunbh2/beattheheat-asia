@@ -9,18 +9,14 @@
   "coverage_note": "Only services that send their warnings to the WMO register appear; many national services in the region publish warnings on their own sites and apps instead. A missing warning here never means no warning was issued.",
   "status": "ok",
   "stale": false,
-  "fetched_at": "2026-12-07T08:53:16Z",
-  "checked_at": "2026-12-07T08:53:16Z",
+  "fetched_at": "2026-12-08T02:31:21Z",
+  "checked_at": "2026-12-08T02:31:21Z",
   "record_count": 0
  },
  "services": [
   {
    "service": "id-inatews-id",
    "country": "Indonesia"
-  },
-  {
-   "service": "sg-mss-en",
-   "country": "Singapore"
   }
  ],
  "data": []
