@@ -2,6 +2,13 @@
  "note": "Every item that has appeared on /news/. Built by tools/archive-news.js.",
  "news": [
   {
+   "title": "Hanoi temperature tops 33 C in the middle of winter as dozens of heat records set nationwide",
+   "url": "https://e.vnexpress.net/news/news/environment/hanoi-temperature-tops-33-c-in-the-middle-of-winter-as-dozens-of-heat-records-set-nationwide-5153379.html",
+   "via": "VnExpress International",
+   "date": "2026-12-07T23:16:08Z",
+   "place": "Vietnam"
+  },
+  {
    "title": "Dangerous heat index hits 3 areas on Monday, Nov. 30",
    "url": "https://newsinfo.inquirer.net/2349690/dangerous-heat-index-hits-3-areas-on-monday-nov-30",
    "via": "Inquirer",
@@ -1589,5 +1596,5 @@
    "issue": "2027-07-28"
   }
  ],
- "updated": "2026-12-05T20:43:17.572Z"
+ "updated": "2026-12-08T02:20:54.036Z"
 }

@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T08:37:22.223Z",
+ "updated": "2026-12-08T02:20:17.698Z",
  "keepDays": 14,
  "sources": [
   {
    "name": "regional news outlets",
    "ok": true,
-   "found": 518
+   "found": 522
   },
   {
    "name": "GDELT Project",
@@ -16,6 +16,14 @@
  ],
  "query": "(heatwave OR \"heat wave\" OR \"extreme heat\" OR \"heat stress\" OR heatstroke OR \"heat index\") (India OR Bangladesh OR Nepal OR \"Sri Lanka\" OR Pakistan OR Bhutan OR Maldives OR Cambodia OR Indonesia OR Philippines OR Singapore OR Thailand OR Vietnam OR Malaysia OR Myanmar OR Laos) sourcelang:english",
  "items": [
+  {
+   "title": "Hanoi temperature tops 33 C in the middle of winter as dozens of heat records set nationwide",
+   "url": "https://e.vnexpress.net/news/news/environment/hanoi-temperature-tops-33-c-in-the-middle-of-winter-as-dozens-of-heat-records-set-nationwide-5153379.html",
+   "domain": "e.vnexpress.net",
+   "date": "2026-12-07T23:16:08Z",
+   "place": "Vietnam",
+   "via": "VnExpress International"
+  },
   {
    "title": "Dangerous heat index hits 3 areas on Monday, Nov. 30",
    "url": "https://newsinfo.inquirer.net/2349690/dangerous-heat-index-hits-3-areas-on-monday-nov-30",
@@ -55,14 +63,6 @@
    "date": "2026-11-25T02:15:02Z",
    "place": "Indonesia",
    "via": "Mongabay"
-  },
-  {
-   "title": "3 areas hit ‘dangerous’ heat index level on Monday - Pagasa",
-   "url": "https://newsinfo.inquirer.net/2345879/3-areas-hit-dangerous-heat-index-level-on-monday-pagasa",
-   "domain": "newsinfo.inquirer.net",
-   "date": "2026-11-23T20:48:09Z",
-   "place": "Philippines",
-   "via": "Inquirer"
   }
  ]
 }
