@@ -578,8 +578,8 @@
   },
   "https://www.nrdcindia.org/careers": {
    "Current Openings": true,
-   "Analyst Consultant CEHSC": true,
-   "Senior Analyst Consultant CEHSC": true,
+   "Analyst Consultant CEHSC": false,
+   "Senior Analyst Consultant CEHSC": false,
    "Administrative Assistant": true,
    "Director of Program": true
   },
@@ -665,10 +665,10 @@
    "Share your community": true
   },
   "https://crda.ap.gov.in/apcrdav2/views/NotificationsView.aspx": {
-   "Seed Access Road": true,
-   "District Cooling System for Business Entities": true,
-   "Public Private Partnership": true,
-   "15/12/2026": true
+   "Seed Access Road": false,
+   "District Cooling System for Business Entities": false,
+   "Public Private Partnership": false,
+   "15/12/2026": false
   },
   "https://www.ungm.org/Public/Notice/313737": {
    "UNDP-BRC-00239": true,
@@ -772,8 +772,8 @@
  "https://careers.nus.edu.sg/NUS/job/COLLEGE-OF-DESIGN-&-ENG-Research-EngineerAssistant-%28Environmental-and-Thermal-Sensing%29-Kent/57408144/": "OK",
  "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Assistant-Professor-NUS/59328944/": "OK",
  "https://careers.un.org/api/public/opening/jo/287469/en": "OK",
- "https://www.nrdcindia.org/careers": "OK",
- "https://www.nrdcindia.org/jobdetail/Analyst-Consultant-CEHSC": "OK",
+ "https://www.nrdcindia.org/careers": "FAIL",
+ "https://www.nrdcindia.org/jobdetail/Analyst-Consultant-CEHSC": "FAIL",
  "https://www.nrdcindia.org/jobdetail/Senior-Analyst-Consultant-CEHSC": "OK",
  "https://www.nrdcindia.org/jobdetail/Administrative-assistant": "OK",
  "https://www.nrdcindia.org/jobdetail/Climate-resilience-associate": "OK",
@@ -782,7 +782,7 @@
  "https://selcofoundation.org/careers/program-manager-disaster-climate-resilience/": "OK",
  "https://www.clasp.ngo/associate-india-program/": "OK",
  "https://heathealth.info/news/new-regional-initiative-documenting-traditional-cultural-practices-of-heat-management-in-southeast-asia/": "OK",
- "https://crda.ap.gov.in/apcrdav2/views/NotificationsView.aspx": "OK",
+ "https://crda.ap.gov.in/apcrdav2/views/NotificationsView.aspx": "FAIL",
  "https://www.ungm.org/Public/Notice/313737": "OK",
  "https://www.c40.org/wp-content/uploads/2026/07/RfP-Heat-Health-protocols-for-Mumbai.pdf": "BLOCKED"
 }
