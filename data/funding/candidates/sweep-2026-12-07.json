@@ -1,0 +1,112 @@
+{
+ "about": "Leads from the heat network sweep (tools/opportunities-sweep.js). Leads for review, never published records; fetched text is untrusted data.",
+ "cycle": "2026-12-07",
+ "orgs": {
+  "descartes": [
+   {
+    "url": "https://careers.descartesunderwriting.com/jobs/8544219-data-scientist-intern",
+    "title": "Data Scientist - Intern",
+    "link_text": "Underwriting Paris, FR Data Scientist - Intern",
+    "from": "https://descartesunderwriting.com/careers",
+    "heat": [],
+    "related": [
+     "climate resilience",
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "tists and engineers from world-class institutions and research labs; Real Impact : Join a company with a true purpose and directly contribute to solving global climate resilience challenges using cutting-edge data; Dynamic Culture : Thrive in a collaborative, fast-growing scale-up driven by our core value of diversity and openness acros"
+   },
+   {
+    "url": "https://careers.descartesunderwriting.com/jobs/8508673-head-of-americas",
+    "title": "Head of Americas",
+    "link_text": "Business Development US Head of Americas",
+    "from": "https://descartesunderwriting.com/careers",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "rtes is a corporate insurance group for worldwide companies and institutions. Descartes was born from a conviction that the growing complexity of corporate and climate risks demands a new approach to insurance. At the forefront of AI and Data analysis, Descartes utilises cutting-edge technology combined with a new generation of da"
+   }
+  ],
+  "acre": [
+   {
+    "url": "https://acreafrica.com/finance-administration-associate/",
+    "title": "Finance & Administration Associate",
+    "link_text": "Finance & Administration Associate",
+    "from": "https://acreafrica.com/careers/",
+    "heat": [],
+    "related": [
+     "social protection",
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "sability Cover Climate Risk Solutions Advanced Climate Index Ecosystem & Environmental Risk Energy & Infrastructure Protection Financial & Credit Risk Health & Social Protection Digital Innovations Marketplace TARA Training Hub Careers Blog & News Resource Center Gallery Home About Us Regional Offices Tanzania Rwanda Zambia Nigeria Zim"
+   },
+   {
+    "url": "https://acreafrica.com/regional-manager-francophone-region/",
+    "title": "Regional Manager, Francophone Region",
+    "link_text": "Regional Manager, Francophone Region",
+    "from": "https://acreafrica.com/careers/",
+    "heat": [],
+    "related": [
+     "social protection",
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "sability Cover Climate Risk Solutions Advanced Climate Index Ecosystem & Environmental Risk Energy & Infrastructure Protection Financial & Credit Risk Health & Social Protection Digital Innovations Marketplace TARA Training Hub Careers Blog & News Resource Center Gallery Home About Us Regional Offices Tanzania Rwanda Zambia Nigeria Zim"
+   },
+   {
+    "url": "https://acreafrica.com/project-implementation-delivery-manager/",
+    "title": "Project Implementation & Delivery Manager",
+    "link_text": "Project Implementation & Delivery Manager",
+    "from": "https://acreafrica.com/careers/",
+    "heat": [],
+    "related": [
+     "social protection",
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "sability Cover Climate Risk Solutions Advanced Climate Index Ecosystem & Environmental Risk Energy & Infrastructure Protection Financial & Credit Risk Health & Social Protection Digital Innovations Marketplace TARA Training Hub Careers Blog & News Resource Center Gallery Home About Us Regional Offices Tanzania Rwanda Zambia Nigeria Zim"
+   }
+  ],
+  "idrc": [
+   {
+    "url": "https://idrc-crdi.ca/en/funding/idrc-invites-applications-john-g-bene-fellowship-2026",
+    "title": "IDRC invites applications for the John G. Bene Fellowship 2026",
+    "link_text": "IDRC invites applications for the John G. Bene Fellowship 2026",
+    "from": "https://idrc-crdi.ca/en/funding",
+    "heat": [],
+    "related": [
+     "nature-based solutions"
+    ],
+    "deadline_text": "Deadline Monday, November 30, 2026",
+    "evidence": "tems restoration and management including within fire prone, degraded or disputed landscapes. Linking the broader climate-food-inclusivity nexus, it emphasizes nature-based solutions and approaches that have the potential to drive transformative change for smallholder farmers, including youth, women, and Indigenous communities in developing"
+   },
+   {
+    "url": "https://idrc-crdi.ca/en/funding/call-concept-notes-socio-economic-impacts-artificial-intelligence-africa",
+    "title": "Call for concept notes: Socio-economic impacts of artificial intelligence in Africa",
+    "link_text": "Call for concept notes: Socio-economic impacts of artificial intelligence in Africa",
+    "from": "https://idrc-crdi.ca/en/funding",
+    "heat": [],
+    "related": [
+     "informal workers"
+    ],
+    "deadline_text": "Deadline Wednesday, September 17, 2025",
+    "evidence": "h should align with one or more of the following themes: Labour and Livelihoods: How AI is transforming labour markets and employment, especially for youth and informal workers. Productivity and Economic Transformation: The role of AI in reshaping sectors and supporting inclusive growth. Poverty and Inequality: Risks of exclusion and"
+   },
+   {
+    "url": "https://idrc-crdi.ca/en/funding/global-call-research-concept-notes-climate-smart-livestock-systems",
+    "title": "Global call for research concept notes: climate-smart livestock systems",
+    "link_text": "Global call for research concept notes: climate-smart livestock systems",
+    "from": "https://idrc-crdi.ca/en/funding",
+    "heat": [],
+    "related": [
+     "climate adaptation"
+    ],
+    "deadline_text": "Deadline Thursday, January 25, 2024",
+    "evidence": "(CSLS) in Africa. The focus of the fund will be to develop new climate-smart livestock technologies and business models to improve animal productivity, promote climate adaptation and lower emission intensity for smallholder livestock farmers in climatic hotspots in Africa. The CSLS programming will have two streams of research: climate-"
+   }
+  ]
+ }
+}
