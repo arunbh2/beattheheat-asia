@@ -21,6 +21,7 @@ export const CAVEATS = {
   lenses: "An index of documents read on Common Shade's system lenses (the cooling trap; food, seeds and cold chains), with each document's check: 'checked' means it opened and its own words were found, not that Common Shade endorses it. Not advice on products, crops, prices or investment.",
   finance: "An index of documents read on Common Shade's Fund lenses, with each document's check: 'checked' means it opened and its own words were found, not that Common Shade endorses it. Not financial, regulatory or investment advice.",
   water: "Modelled figures for one grid point near each city centre, not measurements and not a reading of water supply in any ward or home. They are not a stress level, a forecast of shortage or a ranking of cities; cities are listed alphabetically. null means not available, never zero.",
+  scaffold: "Common Shade's checked records for one country, stage by stage: a record shows only what its sources were found to say. 'Not found in the sources read' describes the records, not the country. Projections are country averages of a model ensemble and city heat-stress figures are modelled estimates, not measurements. Countries are never compared, scored or ranked. Not legal, financial or investment advice.",
   city_live: "Live heat stress (WBGT) is estimated in the reader's browser from Open-Meteo on the city page and is not stored; air quality (PM2.5) is not part of Common Shade's data."
 };
 
@@ -246,4 +247,25 @@ export function listWaterPulse(country?: string) {
   if (k && !rows.length) throw new ApiError(404, `No covered city in '${country}'`, `Countries: ${[...new Set(P.cities.map((c: any) => c.country))].sort().join(", ")}`);
   return { ...frame(P), order: "alphabetical by city name; never ranked", total: rows.length,
     cities: rows.map((c: any) => ({ city_id: c.city_id, name: c.name, country: c.country, canonical_url: c.canonical_url, live_pulse: c.live_pulse, local_report: reportState(c.local_ground_truth)?.state ?? null })) };
+}
+
+// ---- the national heat resilience scaffold: plan/national/scaffold.json, bundled at build ----
+export const SCAFFOLD_URL = `${SITE}/plan/national/`;
+function needScaffold() {
+  const S = data.country_scaffold;
+  if (!S || !Array.isArray(S.countries)) throw new ApiError(503, "The country scaffold is not in this build", `See ${SITE}/plan/national/scaffold.json`);
+  return S;
+}
+// every covered country, alphabetical, with what has been read for it (never a score)
+export function listScaffold() {
+  const S = needScaffold();
+  return S.countries.map((c: any) => ({ id: c.slug, iso3: c.iso3, name: c.name, examined: !!c.examined, read_on: c.date || null, url: `${SITE}/countries/${c.slug}/#stage-by-stage` }))
+    .sort((a: any, b: any) => a.name.localeCompare(b.name));
+}
+// one country's record, by slug, name or ISO3 code, with the stage, lever and finance question definitions it uses
+export function countryScaffold(q: string) {
+  const S = needScaffold(), k = norm(q);
+  const c = S.countries.find((x: any) => norm(x.slug) === k || norm(x.name) === k || norm(x.iso3) === k);
+  if (!c) throw new ApiError(404, `No covered country '${q}'`, `Countries: ${S.countries.map((x: any) => x.slug).join(", ")}`);
+  return { ...c, url: `${SITE}/countries/${c.slug}/#stage-by-stage`, workbook: `${SCAFFOLD_URL}?country=${c.slug}`, stages: S.stages, types: S.types, levers: Object.fromEntries(S.levers.map((l: any) => [l.id, { ...l, ...(c.levers[l.id] || {}) }])), finance_questions: S.finance_questions };
 }

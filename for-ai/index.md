@@ -29,7 +29,7 @@ Every claim carries an evidence label: known, inferred or uncertain. Carrying th
 
 - Gaps are marked, not filled.
 
-Where the research found nothing, the site says so, and 58 learning questions are listed as not yet answered. An honest "nobody has measured this yet" is more useful than a confident guess.
+Where the research found nothing, the site says so, and 59 learning questions are listed as not yet answered. An honest "nobody has measured this yet" is more useful than a confident guess.
 
 - It is open and light.
 
@@ -169,6 +169,7 @@ Plain files and pages, open to read. Nothing needs a key.
 - search_system_lens_sourcesthe documents read on the two system lenses (the cooling trap; food, seeds and cold chains), with each document's kind and check
 - get_city_water_pulsemodelled water figures for one covered city (rain, drying power, soil moisture, river flow), dated, with any local report; figures only, with citation and canonical_url
 - list_city_water_pulsethe water pulse for every covered city, or one country's, alphabetical and never ranked, with citation and canonical_url
+- get_country_scaffoldheat resilience stage by stage for one covered country (projections, city heat stress, levers with their checked lines and who holds the next decision), or the list of countries; never a score
 
 ### REST routes
 
@@ -184,6 +185,7 @@ Plain files and pages, open to read. Nothing needs a key.
 - /v1/finance-sourcesdocuments on public finance, banks and private capital for heat, by q, page, kind and check
 - /v1/system-lens-sourcesdocuments on cooling markets and the food system under heat, by q, page, kind, check and place
 - /v1/water/pulse.jsonthe daily water pulse for every covered city, figures only
+- /v1/country-scaffoldcovered countries; /v1/country-scaffold/{id} for one country's records, stage by stage
 - /v1/openapi.jsonOpenAPI 3.1 description
 
 **Every answer carries** _meta: source, licence (CC BY 4.0), the date the data was built, the canonical page url to cite, and its caveats (not financial, insurance or medical advice; a step without checked evidence reads not verified).

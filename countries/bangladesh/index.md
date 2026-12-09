@@ -1,7 +1,7 @@
 ---
 title: "Bangladesh: heat country snapshot"
 url: https://beattheheat.asia/countries/bangladesh/
-updated: 2026-12-07
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
@@ -429,6 +429,165 @@ Listing does not imply partnership, endorsement or ranking.
 **Uncertain:** Current city spending, legal details after amendments, service reach, unit lifecycle costs and causal protection outcomes.
 
 Other snapshots: [India](https://beattheheat.asia/countries/india/) · [Indonesia](https://beattheheat.asia/countries/indonesia/) · [Nepal](https://beattheheat.asia/countries/nepal/) · [Philippines](https://beattheheat.asia/countries/philippines/) · [Sri Lanka](https://beattheheat.asia/countries/sri-lanka/) · [Thailand](https://beattheheat.asia/countries/thailand/) · [Solutions library](https://beattheheat.asia/solutions/)
+
+## Heat resilience, stage by stage
+
+Five questions a national heat plan answers, read from Common Shade's checked records for Bangladesh. Nothing here scores or ranks a country. Where a line reads "Not found in the sources read", it describes the records read, not the country.
+
+### 1. Know: How hot is it, and how hot could it get?
+
+Indicator | 1995-2014 (model reference) | 2040-2059, middle-of-the-road scenario (SSP2-4.5) |
+
+Days above 35 °C a year | 17 (11.7 to 21.4) | 29.4 (14.8 to 48.9) |
+Nights above 26 °C a year | 76 (59.6 to 92) | 133.1 (99.3 to 161.7) |
+Hottest day of the year | 38.8 °C (37.6 °C to 40 °C) | 39.8 °C (38.3 °C to 41.2 °C) |
+
+Averaged by the World Bank's Climate Change Knowledge Portal over the whole country, from the CMIP6 model ensemble: the median, with the 10th to 90th percentile across models in brackets. A national picture, not the figure for any city or district. Where the national met service publishes its own projections and thresholds, those come first; these figures are context. Source: [World Bank Climate Change Knowledge Portal](https://climateknowledgeportal.worldbank.org/) (CC BY 4.0). City grid cells: [Heat futures](https://beattheheat.asia/heat-futures/). El Niño is context for months-ahead preparation, never the trigger for local action. [El Niño and heat in Asia](https://beattheheat.asia/el-nino/).
+
+### 2. See: Where, and who, does heat reach?
+
+Afternoon heat for people in the covered cities, in the hottest month of 2025: estimated wet-bulb globe temperature (WBGT) and the Universal Thermal Climate Index (UTCI), the median and the highest afternoon hour (12:00 to 16:00).
+
+- [Chattogram](https://beattheheat.asia/cities/chattogram/), hottest month April: WBGT median 30 °C, highest 32.9 °C; UTCI median 40.4 °C, highest 46.3 °C.
+- [Dhaka](https://beattheheat.asia/cities/dhaka/), hottest month March: WBGT median 27.9 °C, highest 32 °C; UTCI median 41.9 °C, highest 48 °C.
+
+What these figures are
+
+Estimates for a place from modelled weather (ERA5 reanalysis, through Open-Meteo) at each city's centre, in full sun: not a measurement and not any person's exposure. WBGT by the Liljegren method; UTCI from its published polynomial, with radiant temperature approximated. No heat-stress category is attached, and PET is not computed. Shade, indoor air and the work being done change what a person carries. [Weather data by Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0).
+
+Background figures on people (health, informal work, electricity, older people, urban share): [Open data feeds](https://beattheheat.asia/sources/open-data/).
+
+### 3. Protect: Who is warned, cared for and kept in income?
+
+Who is warned, cared for and kept in income, as the checked sources describe it.
+
+- **Heat warnings and thresholds** Found
+
+- The Bangladesh Meteorological Department publishes heat wave warnings. Held by: Bangladesh Meteorological Department. [Bangladesh Meteorological Department, 2026](https://server6.bmd.gov.bd/p/Heat-Wave-Warning/)
+
+Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [El Niño and the season ahead](https://beattheheat.asia/el-nino/) · [Official heat warnings (open data)](https://beattheheat.asia/sources/open-data/)
+
+- **Health system preparedness** Found
+
+- National guidelines (5 May 2024) protect children and pregnant women from heat stress. Held by: Directorate General of Health Services (DGHS). [UNICEF, 2024](https://www.unicef.org/press-releases/new-guidelines-launched-protect-children-and-pregnant-women-heat-stress-bangladesh)
+- The Health National Adaptation Plan 2026 includes heat, with a costing and financing strategies. Held by: Government of Bangladesh (health ministry, with IEDCR). [Government of Bangladesh (IEDCR), 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-iedcr/2026/2/9ef9325c-4d07-45ce-9159-94a51b2fce43.pdf) · [Government of Bangladesh (IEDCR), 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-iedcr/2026/2/9ef9325c-4d07-45ce-9159-94a51b2fce43.pdf)
+
+Intervention type, as SEforALL's guide groups them: Public good or social protection; Regulatory or institutional. Go further: [Heat, health and equity](https://beattheheat.asia/heat-health-and-equity/)
+
+- **Cooling centres and spaces** Found
+
+- In Dhaka, the city's heat work includes cooling zones and 100 water booths. Held by: Dhaka North City Corporation. [Eco-Business (from Thomson Reuters Foundation), 2023](https://www.eco-business.com/ms/news/can-new-bangladesh-chief-heat-officer-bring-relief-to-dhaka/)
+- When the Red Crescent's heatwave early action protocol was activated (21 April 2024), it set up cooling stations in three locations in Dhaka. Held by: Bangladesh Red Crescent Society. [Anticipation Hub, 2024](https://anticipation-hub.org/news/the-bangladesh-red-crescent-society-activates-its-early-action-protocol-for-heatwaves-in-dhaka)
+
+Intervention type, as SEforALL's guide groups them: Public infrastructure; Public good or social protection. Go further: [Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)
+
+- **Cash and social protection in heat** Found
+
+- The Red Crescent's heatwave early action protocol, activated on 21 April 2024, included multipurpose cash grants. Held by: Bangladesh Red Crescent Society. [Anticipation Hub, 2024](https://anticipation-hub.org/news/the-bangladesh-red-crescent-society-activates-its-early-action-protocol-for-heatwaves-in-dhaka)
+- The 2024 nationwide heatwave early actions reached 4,000 households with BDT 5000 each, as the operations update reports. Held by: Bangladesh Red Crescent Society. [Bangladesh Red Crescent Society, 2024](https://bdrcs.org/wp-content/uploads/2024/04/Heatwave-Early-Actions-2024-_27.4.24-_Operation-Update-01.pdf)
+
+Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Who could help a household through a hot season](https://beattheheat.asia/social-protection/) · [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+
+- **Heat insurance and risk finance** Not found in the sources read
+
+Intervention type, as SEforALL's guide groups them: Commercial, revenue-generating or cost-saving; Public good or social protection. Go further: [Heat insurance](https://beattheheat.asia/paying-when-heat-strikes/insurance/)
+
+### 4. Act and fund: Which levers exist, who holds them, and how does money reach them?
+
+The levers a national plan can pull, who holds each one, and how money reaches them.
+
+- **National heat plan or guideline** Not found in the sources read
+
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Plan a response](https://beattheheat.asia/plan/)
+
+- **City and district heat action plans** Found
+
+- Dhaka North appointed a Chief Heat Officer on 3 May 2023. Held by: Dhaka North City Corporation. [Arsht-Rock, 2023](https://onebillionresilient.org/2023/05/03/bushra-afreen-dhaka-chief-heat-officer/)
+
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public good or social protection. Go further: [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) · [Plan a response](https://beattheheat.asia/plan/)
+
+- **Workplace heat rules** Found
+
+- The Bangladesh Labour Act, 2006 has a section on ventilation and temperature at work. It sets no numeric heat limit in the terms checked. Held by: Government of Bangladesh (labour law). [Government of Bangladesh (MCCI copy), 2006](https://mccibd.org/wp-content/uploads/2021/09/Bangladesh-Labour-Act-2006_English-Upto-2018.pdf)
+
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
+
+- **National cooling plan** Found
+
+- The Bangladesh National Cooling Plan (2021) aims at sustainable cooling and thermal comfort for all, and includes passive cooling interventions for buildings. Held by: Department of Environment (Ozone Cell). [Department of Environment (Ozone Cell), Government of Bangladesh, 2021](https://ozonecellbd.org/uploads/publications/b1232-national-cooling-plan_final.pdf)
+
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+
+- **Appliance efficiency standards** Not found in the sources read
+
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Commercial, revenue-generating or cost-saving. Go further: [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+
+- **Building codes** Found
+
+- The national building code (2020) has a chapter on energy efficiency and sustainability; naturally ventilated buildings provide for half their window area to be openable. Held by: Government of Bangladesh (national building code). [Government of Bangladesh (copy published by RMG Sustainability Council), 2020](https://rmgcode.com/files/safety/bnbc2020/part-3-chapter-4.pdf)
+
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Solutions library](https://beattheheat.asia/solutions/)
+
+- **Cool-surface, shade and greening standards** Found
+
+- In Dhaka, the city's heat work includes plans to plant trees and create parks, and a tax incentive for rooftop gardens. Held by: Dhaka North City Corporation. [Eco-Business (from Thomson Reuters Foundation), 2023](https://www.eco-business.com/ms/news/can-new-bangladesh-chief-heat-officer-bring-relief-to-dhaka/)
+
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public infrastructure. Go further: [Solutions library](https://beattheheat.asia/solutions/)
+
+- **Heat in public budgets and disaster funds** Found
+
+- The climate budget report for 2025-26 names extreme heat and cold-related diseases. Held by: Finance Division, Ministry of Finance. [Finance Division, Ministry of Finance, Bangladesh, 2025](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/4/c8f5d5d0-3c86-4325-9a90-90821aef088d.pdf)
+
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Public finance and heat](https://beattheheat.asia/fund/public-finance/)
+
+- **Research funding on heat** Not found in the sources read
+
+Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Heat Opportunities](https://beattheheat.asia/opportunities/)
+
+#### How money reaches a heat action here
+
+Five questions on the finance architecture. A national view sets this architecture; city and county teams work inside it. The questions are from SEforALL's Investment Prospectus Guide for Heat and Cooling Action Plans (2026).
+
+- **What dedicated finance instruments exist, nationally and below?** Found
+
+- A national climate fund, the Bangladesh Climate Change Trust, has financed projects (an independent review read data on 891 of them). [Transparency International Bangladesh (TIB), 2025](https://www.ti-bangladesh.org/images/2025/report/cfg/Executive-Summary-on-Climate-Finance-Governance-in-Bangladesh-En.pdf)
+
+- **Is funding earmarked for adaptation, and does heat qualify?** Found
+
+- The climate budget report for 2025-26 designates BDT 41,208.97 crore for climate-related initiatives and names extreme heat and cold-related diseases. That figure is all climate spending, not money for heat. [Finance Division, Ministry of Finance, Bangladesh, 2025](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/4/c8f5d5d0-3c86-4325-9a90-90821aef088d.pdf)
+
+- **Which approval routes and preparation standards apply?** Not found in the sources read
+
+- **Which external sources are open, and on what conditions?** Found
+
+- The Red Crescent's heatwave early action protocol carried 499,930 Swiss francs when it was activated in April 2024. [Anticipation Hub, 2024](https://anticipation-hub.org/news/the-bangladesh-red-crescent-society-activates-its-early-action-protocol-for-heatwaves-in-dhaka)
+
+- **Which planning and budget steps come before public money is committed?** Not found in the sources read
+
+#### Who holds what, as the sources name them
+
+A plan moves at the speed of the handoffs between these holders. An empty role means no one is named in the sources read.
+
+- **Bangladesh Meteorological Department**: Heat warnings and thresholds
+- **Bangladesh Red Crescent Society**: Cooling centres and spaces; Cash and social protection in heat
+- **Department of Environment (Ozone Cell)**: National cooling plan
+- **Dhaka North City Corporation**: Cooling centres and spaces; City and district heat action plans; Cool-surface, shade and greening standards
+- **Directorate General of Health Services (DGHS)**: Health system preparedness
+- **Finance Division, Ministry of Finance**: Heat in public budgets and disaster funds
+- **Government of Bangladesh (health ministry, with IEDCR)**: Health system preparedness
+- **Government of Bangladesh (labour law)**: Workplace heat rules
+- **Government of Bangladesh (national building code)**: Building codes
+
+### 5. Learn: What is expected to change, and what was found?
+
+What each lever is expected to change comes from its own source; an evaluation, where one is found, is not proof of cause.
+
+- What is moving here: [the records Signals follows for Bangladesh](#sg-ctx-h).
+- An open question: Where a national heat plan names who holds each lever, do warnings turn into action faster than where holders are not named? [On the learning agenda](https://beattheheat.asia/evidence-map/#q-national-handoffs).
+
+**What was read** (2026-12-09): Sources Common Shade had already checked that name Bangladesh (health, labour, anticipatory action, city records and public finance), the Bangladesh Meteorological Department's heat wave warnings page, the National Cooling Plan and the national building code's energy chapter. Not a full review of laws, rules or budgets.
+
+[Turn this into budget lines: the national workbook](https://beattheheat.asia/plan/national/?country=bangladesh) [Print two pages for Bangladesh](https://beattheheat.asia/print/stage-by-stage-bangladesh/)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 

@@ -1,0 +1,2724 @@
+{
+ "about": "Common Shade's national heat resilience scaffold: each covered country's checked records, stage by stage. Countries are listed alphabetically and never compared, scored or ranked. CC BY 4.0.",
+ "site": "https://beattheheat.asia/plan/national/",
+ "stages": [
+  {
+   "id": "know",
+   "name": "Know",
+   "q": "How hot is it, and how hot could it get?"
+  },
+  {
+   "id": "see",
+   "name": "See",
+   "q": "Where, and who, does heat reach?"
+  },
+  {
+   "id": "protect",
+   "name": "Protect",
+   "q": "Who is warned, cared for and kept in income?"
+  },
+  {
+   "id": "act",
+   "name": "Act and fund",
+   "q": "Which levers exist, who holds them, and how does money reach them?"
+  },
+  {
+   "id": "learn",
+   "name": "Learn",
+   "q": "What is expected to change, and what was found?"
+  }
+ ],
+ "types": {
+  "reg": "Regulatory or institutional",
+  "com": "Commercial, revenue-generating or cost-saving",
+  "infra": "Public infrastructure",
+  "good": "Public good or social protection"
+ },
+ "levers": [
+  {
+   "id": "warning",
+   "stage": "protect",
+   "name": "Heat warnings and thresholds",
+   "types": [
+    "good"
+   ]
+  },
+  {
+   "id": "health",
+   "stage": "protect",
+   "name": "Health system preparedness",
+   "types": [
+    "good",
+    "reg"
+   ]
+  },
+  {
+   "id": "cooling-centres",
+   "stage": "protect",
+   "name": "Cooling centres and spaces",
+   "types": [
+    "infra",
+    "good"
+   ]
+  },
+  {
+   "id": "social-protection",
+   "stage": "protect",
+   "name": "Cash and social protection in heat",
+   "types": [
+    "good"
+   ]
+  },
+  {
+   "id": "insurance",
+   "stage": "protect",
+   "name": "Heat insurance and risk finance",
+   "types": [
+    "com",
+    "good"
+   ]
+  },
+  {
+   "id": "plan-national",
+   "stage": "act",
+   "name": "National heat plan or guideline",
+   "types": [
+    "reg"
+   ]
+  },
+  {
+   "id": "plan-city",
+   "stage": "act",
+   "name": "City and district heat action plans",
+   "types": [
+    "reg",
+    "good"
+   ]
+  },
+  {
+   "id": "work",
+   "stage": "act",
+   "name": "Workplace heat rules",
+   "types": [
+    "reg"
+   ]
+  },
+  {
+   "id": "cooling-plan",
+   "stage": "act",
+   "name": "National cooling plan",
+   "types": [
+    "reg"
+   ]
+  },
+  {
+   "id": "appliances",
+   "stage": "act",
+   "name": "Appliance efficiency standards",
+   "types": [
+    "reg",
+    "com"
+   ]
+  },
+  {
+   "id": "building-code",
+   "stage": "act",
+   "name": "Building codes",
+   "types": [
+    "reg"
+   ]
+  },
+  {
+   "id": "cool-surfaces",
+   "stage": "act",
+   "name": "Cool-surface, shade and greening standards",
+   "types": [
+    "reg",
+    "infra"
+   ]
+  },
+  {
+   "id": "budget",
+   "stage": "act",
+   "name": "Heat in public budgets and disaster funds",
+   "types": [
+    "reg"
+   ]
+  },
+  {
+   "id": "research",
+   "stage": "act",
+   "name": "Research funding on heat",
+   "types": [
+    "good"
+   ]
+  }
+ ],
+ "finance_questions": [
+  {
+   "id": "instruments",
+   "q": "What dedicated finance instruments exist, nationally and below?"
+  },
+  {
+   "id": "share",
+   "q": "Is funding earmarked for adaptation, and does heat qualify?"
+  },
+  {
+   "id": "approval",
+   "q": "Which approval routes and preparation standards apply?"
+  },
+  {
+   "id": "external",
+   "q": "Which external sources are open, and on what conditions?"
+  },
+  {
+   "id": "statutory",
+   "q": "Which planning and budget steps come before public money is committed?"
+  }
+ ],
+ "countries": [
+  {
+   "slug": "bangladesh",
+   "iso3": "BGD",
+   "name": "Bangladesh",
+   "examined": true,
+   "date": "2026-12-09",
+   "read": "Sources Common Shade had already checked that name Bangladesh (health, labour, anticipatory action, city records and public finance), the Bangladesh Meteorological Department's heat wave warnings page, the National Cooling Plan and the national building code's energy chapter. Not a full review of laws, rules or budgets.",
+   "know": [
+    {
+     "ind": "hd35",
+     "label": "Days above 35 °C a year",
+     "unit": "days",
+     "then": {
+      "median": 16.95,
+      "p10": 11.67,
+      "p90": 21.44
+     },
+     "later": {
+      "median": 29.35,
+      "p10": 14.8,
+      "p90": 48.94
+     }
+    },
+    {
+     "ind": "tr26",
+     "label": "Nights above 26 °C a year",
+     "unit": "nights",
+     "then": {
+      "median": 75.97,
+      "p10": 59.61,
+      "p90": 92.03
+     },
+     "later": {
+      "median": 133.12,
+      "p10": 99.28,
+      "p90": 161.66
+     }
+    },
+    {
+     "ind": "txx",
+     "label": "Hottest day of the year",
+     "unit": "°C",
+     "then": {
+      "median": 38.83,
+      "p10": 37.64,
+      "p90": 39.97
+     },
+     "later": {
+      "median": 39.83,
+      "p10": 38.28,
+      "p90": 41.19
+     }
+    }
+   ],
+   "see": [
+    {
+     "id": "chattogram",
+     "name": "Chattogram",
+     "country": "Bangladesh",
+     "month": "April",
+     "mean_daily_max": 32.1,
+     "afternoon_hours": 150,
+     "air": {
+      "median": 31.6,
+      "highest": 35
+     },
+     "wbgt": {
+      "median": 30,
+      "highest": 32.9
+     },
+     "utci": {
+      "median": 40.4,
+      "highest": 46.3
+     },
+     "outside_fit": 0
+    },
+    {
+     "id": "dhaka",
+     "name": "Dhaka",
+     "country": "Bangladesh",
+     "month": "March",
+     "mean_daily_max": 34.5,
+     "afternoon_hours": 155,
+     "air": {
+      "median": 34,
+      "highest": 39
+     },
+     "wbgt": {
+      "median": 27.9,
+      "highest": 32
+     },
+     "utci": {
+      "median": 41.9,
+      "highest": 48
+     },
+     "outside_fit": 0
+    }
+   ],
+   "levers": {
+    "warning": {
+     "stage": "protect",
+     "name": "Heat warnings and thresholds",
+     "types": [
+      "good"
+     ],
+     "state": "found",
+     "entries": [
+      {
+       "text": "The Bangladesh Meteorological Department publishes heat wave warnings.",
+       "holder": "Bangladesh Meteorological Department",
+       "state": "found",
+       "sources": [
+        {
+         "id": "nhs-bd-bmd",
+         "title": "Heat Wave Warnings",
+         "publisher": "Bangladesh Meteorological Department",
+         "year": 2026,
+         "url": "https://server6.bmd.gov.bd/p/Heat-Wave-Warning/"
+        }
+       ]
+      }
+     ]
+    },
+    "health": {
+     "stage": "protect",
+     "name": "Health system preparedness",
+     "types": [
+      "good",
+      "reg"
+     ],
+     "state": "found",
+     "entries": [
+      {
+       "text": "National guidelines (5 May 2024) protect children and pregnant women from heat stress.",
+       "holder": "Directorate General of Health Services (DGHS)",
+       "state": "found",
+       "sources": [
+        {
+         "id": "src-hv-s37",
+         "title": "New guidelines launched to protect children and pregnant women from heat stress in Bangladesh",
+         "publisher": "UNICEF",
+         "year": 2024,
+         "url": "https://www.unicef.org/press-releases/new-guidelines-launched-protect-children-and-pregnant-women-heat-stress-bangladesh"
+        }
+       ]
+      },
+      {
+       "text": "The Health National Adaptation Plan 2026 includes heat, with a costing and financing strategies.",
+       "holder": "Government of Bangladesh (health ministry, with IEDCR)",
+       "state": "found",
+       "sources": [
+        {
+         "id": "src-run-bd-hnap",
+         "title": "Bangladesh Health National Adaptation Plan 2026",
+         "publisher": "Government of Bangladesh (IEDCR)",
+         "year": 2026,
+         "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-iedcr/2026/2/9ef9325c-4d07-45ce-9159-94a51b2fce43.pdf"
+        },
+        {
+         "id": "src-run-bd-hnap-2",
+         "title": "Bangladesh Health National Adaptation Plan 2026",
+         "publisher": "Government of Bangladesh (IEDCR)",
+         "year": 2026,
+         "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-iedcr/2026/2/9ef9325c-4d07-45ce-9159-94a51b2fce43.pdf"
+        }
+       ]
+      }
+     ]
+    },
+    "cooling-centres": {
+     "stage": "protect",
+     "name": "Cooling centres and spaces",
+     "types": [
+      "infra",
+      "good"
+     ],
+     "state": "found",
+     "entries": [
+      {
+       "text": "In Dhaka, the city's heat work includes cooling zones and 100 water booths.",
+       "holder": "Dhaka North City Corporation",
+       "state": "found",
+       "sources": [
+        {
+         "id": "src-ce-dha-eco",
+         "title": "Can new Bangladesh chief heat officer bring relief to Dhaka?",
+         "publisher": "Eco-Business (from Thomson Reuters Foundation)",
+         "year": 2023,
+         "url": "https://www.eco-business.com/ms/news/can-new-bangladesh-chief-heat-officer-bring-relief-to-dhaka/"
+        }
+       ]
+      },
+      {
+       "text": "When the Red Crescent's heatwave early action protocol was activated (21 April 2024), it set up cooling stations in three locations in Dhaka.",
+       "holder": "Bangladesh Red Crescent Society",
+       "state": "found",
+       "sources": [
+        {
+         "id": "src-ce-dha-ah",
+         "title": "The Bangladesh Red Crescent Society activates its Early Action Protocol for Heatwaves in Dhaka",
+         "publisher": "Anticipation Hub",
+         "year": 2024,
+         "url": "https://anticipation-hub.org/news/the-bangladesh-red-crescent-society-activates-its-early-action-protocol-for-heatwaves-in-dhaka"
+        }
+       ]
+      }
+     ]
+    },
+    "social-protection": {
+     "stage": "protect",
+     "name": "Cash and social protection in heat",
+     "types": [
+      "good"
+     ],
+     "state": "found",
+     "entries": [
+      {
+       "text": "The Red Crescent's heatwave early action protocol, activated on 21 April 2024, included multipurpose cash grants.",
+       "holder": "Bangladesh Red Crescent Society",
+       "state": "found",
+       "sources": [
+        {
+         "id": "src-ce-dha-ah",
+         "title": "The Bangladesh Red Crescent Society activates its Early Action Protocol for Heatwaves in Dhaka",
+         "publisher": "Anticipation Hub",
+         "year": 2024,
+         "url": "https://anticipation-hub.org/news/the-bangladesh-red-crescent-society-activates-its-early-action-protocol-for-heatwaves-in-dhaka"
+        }
+       ]
+      },
+      {
+       "text": "The 2024 nationwide heatwave early actions reached 4,000 households with BDT 5000 each, as the operations update reports.",
+       "holder": "Bangladesh Red Crescent Society",
+       "state": "found",
+       "sources": [
+        {
+         "id": "sp-bangladesh-b6",
+         "title": "Nationwide Heatwave Early Actions/Response: Operations Update-01; 27 April, 2024",
+         "publisher": "Bangladesh Red Crescent Society",
+         "year": 2024,
+         "url": "https://bdrcs.org/wp-content/uploads/2024/04/Heatwave-Early-Actions-2024-_27.4.24-_Operation-Update-01.pdf"
+        }
+       ]
+      }
+     ]
+    },
+    "insurance": {
+     "stage": "protect",
+     "name": "Heat insurance and risk finance",
+     "types": [
+      "com",
+      "good"
+     ],
+     "state": "none",
+     "entries": []
+    },
+    "plan-national": {
+     "stage": "act",
+     "name": "National heat plan or guideline",
+     "types": [
+      "reg"
+     ],
+     "state": "none",
+     "entries": []
+    },
+    "plan-city": {
+     "stage": "act",
+     "name": "City and district heat action plans",
+     "types": [
+      "reg",
+      "good"
+     ],
+     "state": "found",
+     "entries": [
+      {
+       "text": "Dhaka North appointed a Chief Heat Officer on 3 May 2023.",
+       "holder": "Dhaka North City Corporation",
+       "state": "found",
+       "sources": [
+        {
+         "id": "src-hv-s33",
+         "title": "Dhaka North becomes the first city in Asia to appoint a Chief Heat Officer",
+         "publisher": "Arsht-Rock",
+         "year": 2023,
+         "url": "https://onebillionresilient.org/2023/05/03/bushra-afreen-dhaka-chief-heat-officer/"
+        }
+       ]
+      }
+     ]
+    },
+    "work": {
+     "stage": "act",
+     "name": "Workplace heat rules",
+     "types": [
+      "reg"
+     ],
+     "state": "found",
+     "entries": [
+      {
+       "text": "The Bangladesh Labour Act, 2006 has a section on ventilation and temperature at work. It sets no numeric heat limit in the terms checked.",
+       "holder": "Government of Bangladesh (labour law)",
+       "state": "found",
+       "sources": [
+        {
+         "id": "ew-bd-labour",
+         "title": "Bangladesh Labour Act, 2006 (English, up to 2018)",
+         "publisher": "Government of Bangladesh (MCCI copy)",
+         "year": 2006,
+         "url": "https://mccibd.org/wp-content/uploads/2021/09/Bangladesh-Labour-Act-2006_English-Upto-2018.pdf"
+        }
+       ]
+      }
+     ]
+    },
+    "cooling-plan": {
+     "stage": "act",
+     "name": "National cooling plan",
+     "types": [
+      "reg"
+     ],
+     "state": "found",
+     "entries": [
+      {
+       "text": "The Bangladesh National Cooling Plan (2021) aims at sustainable cooling and thermal comfort for all, and includes passive cooling interventions for buildings.",
+       "holder": "Department of Environment (Ozone Cell)",
+       "state": "found",
+       "sources": [
+        {
+         "id": "nhs-bd-ncp",
+         "title": "Bangladesh National Cooling Plan for the Implementation of the Montreal Protocol",
+         "publisher": "Department of Environment (Ozone Cell), Government of Bangladesh",
+         "year": 2021,
+         "url": "https://ozonecellbd.org/uploads/publications/b1232-national-cooling-plan_final.pdf"
+        }
+       ]
+      }
+     ]
+    },
+    "appliances": {
+     "stage": "act",
+     "name": "Appliance efficiency standards",
+     "types": [
+      "reg",
+      "com"
+     ],
+     "state": "none",
+     "entries": []
+    },
+    "building-code": {
+     "stage": "act",
+     "name": "Building codes",
+     "types": [
+      "reg"
+     ],
+     "state": "found",
+     "entries": [
+      {
+       "text": "The national building code (2020) has a chapter on energy efficiency and sustainability; naturally ventilated buildings provide for half their window area to be openable.",
+       "holder": "Government of Bangladesh (national building code)",
+       "state": "found",
+       "sources": [
+        {
+         "id": "nhs-bd-bnbc",
+         "title": "Bangladesh National Building Code 2020, Part 3, Chapter 4: Energy Efficiency and Sustainability",
+         "publisher": "Government of Bangladesh (copy published by RMG Sustainability Council)",
+         "year": 2020,
+         "url": "https://rmgcode.com/files/safety/bnbc2020/part-3-chapter-4.pdf"
+        }
+       ]
+      }
+     ]
+    },
+    "cool-surfaces": {
+     "stage": "act",
+     "name": "Cool-surface, shade and greening standards",
+     "types": [
+      "reg",
+      "infra"
+     ],
+     "state": "found",
+     "entries": [
+      {
+       "text": "In Dhaka, the city's heat work includes plans to plant trees and create parks, and a tax incentive for rooftop gardens.",
+       "holder": "Dhaka North City Corporation",
+       "state": "found",
+       "sources": [
+        {
+         "id": "src-ce-dha-eco",
+         "title": "Can new Bangladesh chief heat officer bring relief to Dhaka?",
+         "publisher": "Eco-Business (from Thomson Reuters Foundation)",
+         "year": 2023,
+         "url": "https://www.eco-business.com/ms/news/can-new-bangladesh-chief-heat-officer-bring-relief-to-dhaka/"
+        }
+       ]
+      }
+     ]
+    },
+    "budget": {
+     "stage": "act",
+     "name": "Heat in public budgets and disaster funds",
+     "types": [
+      "reg"
+     ],
+     "state": "found",
+     "entries": [
+      {
+       "text": "The climate budget report for 2025-26 names extreme heat and cold-related diseases.",
+       "holder": "Finance Division, Ministry of Finance",
+       "state": "found",
+       "sources": [
+        {
+         "id": "pub-2025-bd-mof-climate-budget",
+         "title": "Climate Financing for Sustainable Development: Budget Report 2025-26 (8th Edition)",
+         "publisher": "Finance Division, Ministry of Finance, Bangladesh",
+         "year": 2025,
+         "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/4/c8f5d5d0-3c86-4325-9a90-90821aef088d.pdf"
+        }
+       ]
+      }
+     ]
+    },
+    "research": {
+     "stage": "act",
+     "name": "Research funding on heat",
+     "types": [
+      "good"
+     ],
+     "state": "none",
+     "entries": []
+    }
+   },
+   "finance": {
+    "instruments": {
+     "q": "What dedicated finance instruments exist, nationally and below?",
+     "state": "found",
+     "entries": [
+      {
+       "text": "A national climate fund, the Bangladesh Climate Change Trust, has financed projects (an independent review read data on 891 of them).",
+       "holder": "",
+       "state": "found",
+       "sources": [
+        {
+         "id": "pub-2025-tib-bd-climate-governance",
+         "title": "Executive Summary on Climate Finance Governance in Bangladesh",
+         "publisher": "Transparency International Bangladesh (TIB)",
+         "year": 2025,
+         "url": "https://www.ti-bangladesh.org/images/2025/report/cfg/Executive-Summary-on-Climate-Finance-Governance-in-Bangladesh-En.pdf"
+        }
+       ]
+      }
+     ]
+    },
+    "share": {
+     "q": "Is funding earmarked for adaptation, and does heat qualify?",
+     "state": "found",
+     "entries": [
+      {
+       "text": "The climate budget report for 2025-26 designates BDT 41,208.97 crore for climate-related initiatives and names extreme heat and cold-related diseases. That figure is all climate spending, not money for heat.",
+       "holder": "",
+       "state": "found",
+       "sources": [
+        {
+         "id": "pub-2025-bd-mof-climate-budget",
+         "title": "Climate Financing for Sustainable Development: Budget Report 2025-26 (8th Edition)",
+         "publisher": "Finance Division, Ministry of Finance, Bangladesh",
+         "year": 2025,
+         "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/4/c8f5d5d0-3c86-4325-9a90-90821aef088d.pdf"
+        }
+       ]
+      }
+     ]
+    },
+    "approval": {
+     "q": "Which approval routes and preparation standards apply?",
+     "state": "none",
+     "entries": []
+    },
+    "external": {
+     "q": "Which external sources are open, and on what conditions?",
+     "state": "found",
+     "entries": [
+      {
+       "text": "The Red Crescent's heatwave early action protocol carried 499,930 Swiss francs when it was activated in April 2024.",
+       "holder": "",
+       "state": "found",
+       "sources": [
+        {
+         "id": "src-ce-dha-ah",
+         "title": "The Bangladesh Red Crescent Society activates its Early Action Protocol for Heatwaves in Dhaka",
+         "publisher": "Anticipation Hub",
+         "year": 2024,
+         "url": "https://anticipation-hub.org/news/the-bangladesh-red-crescent-society-activates-its-early-action-protocol-for-heatwaves-in-dhaka"
+        }
+       ]
+      }
+     ]
+    },
+    "statutory": {
+     "q": "Which planning and budget steps come before public money is committed?",
+     "state": "none",
+     "entries": []
+    }
+   },
+   "held": []
+  },
+  {
+   "slug": "india",
+   "iso3": "IND",
+   "name": "India",
+   "examined": true,
+   "date": "2026-12-09",
+   "read": "Sources Common Shade had already checked that name India (heat action plans, health, labour, cooling, public finance, insurance and city records), the India Cooling Action Plan and NDMA's heat wave guidelines. Not a full review of laws, state rules or budgets.",
+   "know": [
+    {
+     "ind": "hd35",
+     "label": "Days above 35 °C a year",
+     "unit": "days",
+     "then": {
+      "median": 77.88,
+      "p10": 70.04,
+      "p90": 84.89
+     },
+     "later": {
+      "median": 94.78,
+      "p10": 78.1,
+      "p90": 112.6
+     }
+    },
+    {
+     "ind": "tr26",
+     "label": "Nights above 26 °C a year",
+     "unit": "nights",
+     "then": {
+      "median": 60.01,
+      "p10": 49.3,
+      "p90": 70.05
+     },
+     "later": {
+      "median": 92.78,
+      "p10": 70.32,
+      "p90": 117.54
+     }
+    },
+    {
+     "ind": "txx",
+     "label": "Hottest day of the year",
+     "unit": "°C",
+     "then": {
+      "median": 41.6,
+      "p10": 40.8,
+      "p90": 42.24
+     },
+     "later": {
+      "median": 42.9,
+      "p10": 41.8,
+      "p90": 44.08
+     }
+    }
+   ],
+   "see": [
+    {
+     "id": "ahmedabad",
+     "name": "Ahmedabad",
+     "country": "India",
+     "month": "April",
+     "mean_daily_max": 41.7,
+     "afternoon_hours": 150,
+     "air": {
+      "median": 40.7,
+      "highest": 44.1
+     },
+     "wbgt": {
+      "median": 30,
+      "highest": 34.4
+     },
+     "utci": {
+      "median": 49.6,
+      "highest": 53.3
+     },
+     "outside_fit": 0
+    },
+    {
+     "id": "akola",
+     "name": "Akola",
+     "country": "India",
+     "month": "April",
+     "mean_daily_max": 40.4,
+     "afternoon_hours": 150,
+     "air": {
+      "median": 40.3,
+      "highest": 42.5
+     },
+     "wbgt": {
+      "median": 29.2,
+      "highest": 32.8
+     },
+     "utci": {
+      "median": 48.8,
+      "highest": 52.7
+     },
+     "outside_fit": 0
+    },
+    {
+     "id": "bengaluru",
+     "name": "Bengaluru",
+     "country": "India",
+     "month": "April",
+     "mean_daily_max": 33.7,
+     "afternoon_hours": 150,
+     "air": {
+      "median": 33.2,
+      "highest": 36.2
+     },
+     "wbgt": {
+      "median": 27.2,
+      "highest": 32.9
+     },
+     "utci": {
+      "median": 42,
+      "highest": 46.5
+     },
+     "outside_fit": 0
+    },
+    {
+     "id": "bhubaneswar",
+     "name": "Bhubaneswar",
+     "country": "India",
+     "month": "April",
+     "mean_daily_max": 36.1,
+     "afternoon_hours": 150,
+     "air": {
+      "median": 34.6,
+      "highest": 39.6
+     },
+     "wbgt": {
+      "median": 30.8,
+      "highest": 35
+     },
+     "utci": {
+      "median": 43,
+      "highest": 52.1
+     },
+     "outside_fit": 0
+    },
+    {
+     "id": "chennai",
+     "name": "Chennai",
+     "country": "India",
+     "month": "June",
+     "mean_daily_max": 36.9,
+     "afternoon_hours": 150,
+     "air": {
+      "median": 35.5,
+      "highest": 39.7
+     },
+     "wbgt": {
+      "median": 31.5,
+      "highest": 36.7
+     },
+     "utci": {
+      "median": 44.3,
+      "highest": 50
+     },
+     "outside_fit": 0
+    },
+    {
+     "id": "delhi",
+     "name": "Delhi",
+     "country": "India",
+     "month": "April",
+     "mean_daily_max": 38.4,
+     "afternoon_hours": 150,
+     "air": {
+      "median": 38.2,
+      "highest": 41.6
+     },
+     "wbgt": {
+      "median": 28.7,
+      "highest": 34.2
+     },
+     "utci": {
+      "median": 45.6,
+      "highest": 50.3
+     },
+     "outside_fit": 0
+    },
+    {
+     "id": "hyderabad",
+     "name": "Hyderabad",
+     "country": "India",
+     "month": "April",
+     "mean_daily_max": 36.1,
+     "afternoon_hours": 150,
+     "air": {
+      "median": 36.2,
+      "highest": 38.7
+     },
+     "wbgt": {
+      "median": 29.6,
+      "highest": 33.8
+     },
+     "utci": {
+      "median": 44.5,
+      "highest": 48.7
+     },
+     "outside_fit": 0
+    },
+    {
+     "id": "jalgaon",
+     "name": "Jalgaon",
+     "country": "India",
+     "month": "April",
+     "mean_daily_max": 41,
+     "afternoon_hours": 150,
+     "air": {
+      "median": 40.9,
+      "highest": 42.9
+     },
+     "wbgt": {
+      "median": 29.7,
+      "highest": 34.9
+     },
+     "utci": {
+      "median": 49.3,
+      "highest": 52.4
+     },
+     "outside_fit": 0
+    },
+    {
+     "id": "kolkata",
+     "name": "Kolkata",
+     "country": "India",
+     "month": "April",
+     "mean_daily_max": 35.8,
+     "afternoon_hours": 150,
+     "air": {
+      "median": 34.8,
+      "highest": 42.1
+     },
+     "wbgt": {
+      "median": 30.9,
+      "highest": 35.1
+     },
+     "utci": {
+      "median": 42.6,
+      "highest": 52.4
+     },
+     "outside_fit": 0
+    },
+    {
+     "id": "mumbai",
+     "name": "Mumbai",
+     "country": "India",
+     "month": "March",
+     "mean_daily_max": 34.8,
+     "afternoon_hours": 155,
+     "air": {
+      "median": 33.7,
+      "highest": 39
+     },
+     "wbgt": {
+      "median": 28.8,
+      "highest": 33.3
+     },
+     "utci": {
+      "median": 42.9,
+      "highest": 49.4
+     },
+     "outside_fit": 0
+    },
+    {
+     "id": "nanded",
+     "name": "Nanded",
+     "country": "India",
+     "month": "April",
+     "mean_daily_max": 40.3,
+     "afternoon_hours": 150,
+     "air": {
+      "median": 40.1,
+      "highest": 43.3
+     },
+     "wbgt": {
+      "median": 29.8,
+      "highest": 35.1
+     },
+     "utci": {
+      "median": 48.3,
+      "highest": 52.7
+     },
+     "outside_fit": 0
+    }
+   ],
+   "levers": {
+    "warning": {
+     "stage": "protect",
+     "name": "Heat warnings and thresholds",
+     "types": [
+      "good"
+     ],
+     "state": "found",
+     "entries": [
+      {
+       "text": "The India Meteorological Department issues district-wise warnings, with regional and state-level meteorological centres issuing advisories and warnings.",
+       "holder": "India Meteorological Department",
+       "state": "found",
+       "sources": [
+        {
+         "id": "src-enc-imd-dw",
+         "title": "District-wise warnings",
+         "publisher": "India Meteorological Department",
+         "year": 2026,
+         "url": "https://mausam.imd.gov.in/responsive/districtWiseWarningGIS.php"
+        },
+        {
+         "id": "src-enc-imd-evo",
+         "title": "Evolution of IMD",
+         "publisher": "India Meteorological Department",
+         "year": 2025,
+         "url": "https://mausam.imd.gov.in/event/evolution.php"
+        }
+       ]
+      },
+      {
+       "text": "The health ministry's advisory to state health departments for summer 2026 names local early warning thresholds.",
+       "holder": "National Centre for Disease Control, Ministry of Health and Family Welfare",
+       "state": "found",
+       "sources": [
+        {
+         "id": "src-enc-ncdc26",
+         "title": "Advisory for State Health Departments for Summer 2026",
+         "publisher": "National Centre for Disease Control, Ministry of Health and Family Welfare",
+         "year": 2026,
+         "url": "https://ncdc.mohfw.gov.in/uploads/pdf/4.%20Heat%20wave%20advisory%20for%20State%20Health%20department_2026.pdf"
+        }
+       ]
+      }
+     ]
+    },
+    "health": {
+     "stage": "protect",
+     "name": "Health system preparedness",
+     "types": [
+      "good",
+      "reg"
+     ],
+     "state": "found",
+     "entries": [
+      {
+       "text": "A national action plan on heat-related illnesses covers preparedness, including in health facilities.",
+       "holder": "National Centre for Disease Control, Ministry of Health and Family Welfare",
+       "state": "found",
+       "sources": [
+        {
+         "id": "src-ensu-ncdc-nap",
+         "title": "National Action Plan on Heat Related Illnesses",
+         "publisher": "National Centre for Disease Control (MoHFW)",
+         "year": 2021,
+         "url": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/05/1.Nation-Action-plan-on-Heat-Related-llnesses.pdf"
+        }
+       ]
+      },
+      {
+       "text": "The summer 2026 advisory to state health departments names public cooling and drinking water facilities.",
+       "holder": "National Centre for Disease Control, Ministry of Health and Family Welfare",
+       "state": "found",
+       "sources": [
+        {
+         "id": "src-enc-ncdc26",
+         "title": "Advisory for State Health Departments for Summer 2026",
+         "publisher": "National Centre for Disease Control, Ministry of Health and Family Welfare",
+         "year": 2026,
+         "url": "https://ncdc.mohfw.gov.in/uploads/pdf/4.%20Heat%20wave%20advisory%20for%20State%20Health%20department_2026.pdf"
+        }
+       ]
+      }
+     ]
+    },
+    "cooling-centres": {
+     "stage": "protect",
+     "name": "Cooling centres and spaces",
+     "types": [
+      "infra",
+      "good"
+     ],
+     "state": "found",
+     "entries": [
+      {
+       "text": "National guidelines for cooling centres.",
+       "holder": "National Disaster Management Authority",
+       "state": "found",
+       "sources": [
+        {
+         "id": "src-enc-ndma-cc",
+         "title": "Guidelines for Cooling Centers",
+         "publisher": "National Disaster Management Authority, India (in the GHHIN library)",
+         "year": 2025,
+         "url": "https://heathealth.info/wp-content/uploads/NDMA-Cooling-centre-guidelines.pdf"
+        }
+       ]
+      }
+     ]
+    },
+    "social-protection": {
+     "stage": "protect",
+     "name": "Cash and social protection in heat",
+     "types": [
+      "good"
+     ],
+     "state": "none",
+     "entries": []
+    },
+    "insurance": {
+     "stage": "protect",
+     "name": "Heat insurance and risk finance",
+     "types": [
+      "com",
+      "good"
+     ],
+     "state": "found",
+     "entries": [
+      {
+       "text": "A parametric product for women workers measures daily maximum temperature in 22 districts and pays an amount based on daily income.",
+       "holder": "Swiss Re and ICICI Lombard (the source names them as co-designers)",
+       "state": "found",
+       "sources": [
+        {
+         "id": "hi-a-sr-wcs-case",
+         "title": "Protecting women workers in India against extreme heat (case study)",
+         "publisher": "Swiss Re",
+         "year": 2024,
+         "url": "https://www.swissre.com/our-business/public-sector-solutions/case-studies/india-extreme-heat-cover.html"
+        }
+       ]
+      }
+     ]
+    },
+    "plan-national": {
+     "stage": "act",
+     "name": "National heat plan or guideline",
+     "types": [
+      "reg"
+     ],
+     "state": "found",
+     "entries": [
+      {
+       "text": "Heatwaves are in the list of notified natural calamities, and heat wave mitigation projects are eligible under the disaster mitigation funds.",
+       "holder": "Ministry of Home Affairs",
+       "state": "found",
+       "sources": [
+        {
+         "id": "pub-2026-in-lok-sabha-q2541",
+         "title": "Lok Sabha Unstarred Question No. 2541: Declaring Heatwaves as a Natural Disaster (4 Aug 2026)",
+         "publisher": "Ministry of Home Affairs, Government of India (Lok Sabha)",
+         "year": 2026,
+         "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2541_Ql0SOe.pdf?source=lsapps"
+        }
+       ]
+      }
+     ]
+    },
+    "plan-city": {
+     "stage": "act",
+     "name": "City and district heat action plans",
+     "types": [
+      "reg",
+      "good"
+     ],
+     "state": "none",
+     "entries": []
+    },
+    "work": {
+     "stage": "act",
+     "name": "Workplace heat rules",
+     "types": [
+      "reg"
+     ],
+     "state": "found",
+     "entries": [
+      {
+       "text": "A nationwide heatwave advisory to protect workers (28 April 2026) names rest areas and cooling of work places. It is an advisory, not a binding rule.",
+       "holder": "Ministry of Labour and Employment",
+       "state": "found",
+       "sources": [
+        {
+         "id": "pub-2026-in-labour-advisory",
+         "title": "Nationwide Heatwave Advisory to Protect Workers and Labourers (28 April 2026)",
+         "publisher": "Ministry of Labour & Employment, Government of India",
+         "year": 2026,
+         "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2256186&reg=3&lang=1"
+        }
+       ]
+      },
+      {
+       "text": "One state, Odisha, barred outdoor labour work from 11 am to 3 pm during a 2026 heatwave.",
+       "holder": "Government of Odisha",
+       "state": "found",
+       "sources": [
+        {
+         "id": "ew-in-odisha",
+         "title": "Odisha heatwave: state government bars outdoor labour work from 11 am to 3 pm",
+         "publisher": "The New Indian Express",
+         "year": 2026,
+         "url": "https://www.newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm"
+        }
+       ]
+      }
+     ]
+    },
+    "cooling-plan": {
+     "stage": "act",
+     "name": "National cooling plan",
+     "types": [
+      "reg"
+     ],
+     "state": "found",
+     "entries": [
+      {
+       "text": "The India Cooling Action Plan (2019) sets the goal of sustainable cooling and thermal comfort for all, and projects cooling demand to grow around 8 times by 2037-38.",
+       "holder": "Ministry of Environment, Forest and Climate Change (Ozone Cell)",
+       "state": "found",
+       "sources": [
+        {
+         "id": "cool-2019-moefcc-icap",
+         "title": "India Cooling Action Plan (ICAP)",
+         "publisher": "Ministry of Environment, Forest and Climate Change (MoEFCC), India",
+         "year": 2019,
+         "url": "https://ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf"
+        },
+        {
+         "id": "nhs-in-icap",
+         "title": "India Cooling Action Plan",
+         "publisher": "Ministry of Environment, Forest and Climate Change, Government of India",
+         "year": 2019,
+         "url": "https://ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf"
+        }
+       ]
+      }
+     ]
+    },
+    "appliances": {
+     "stage": "act",
+     "name": "Appliance efficiency standards",
+     "types": [
+      "reg",
+      "com"
+     ],
+     "state": "found",
+     "entries": [
+      {
+       "text": "A standards and labelling programme covers room air conditioners, fans and refrigerators, and star labelling is mandatory.",
+       "holder": "Bureau of Energy Efficiency",
+       "state": "found",
+       "sources": [
+        {
+         "id": "nhs-in-icap",
+         "title": "India Cooling Action Plan",
+         "publisher": "Ministry of Environment, Forest and Climate Change, Government of India",
+         "year": 2019,
+         "url": "https://ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf"
+        }
+       ]
+      }
+     ]
+    },
+    "building-code": {
+     "stage": "act",
+     "name": "Building codes",
+     "types": [
+      "reg"
+     ],
+     "state": "found",
+     "entries": [
+      {
+       "text": "The Energy Conservation Building Code (ECBC) has been published and adopted in several states.",
+       "holder": "Bureau of Energy Efficiency, with the states that adopt it",
+       "state": "found",
+       "sources": [
+        {
+         "id": "nhs-in-icap",
+         "title": "India Cooling Action Plan",
+         "publisher": "Ministry of Environment, Forest and Climate Change, Government of India",
+         "year": 2019,
+         "url": "https://ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf"
+        }
+       ]
+      }
+     ]
+    },
+    "cool-surfaces": {
+     "stage": "act",
+     "name": "Cool-surface, shade and greening standards",
+     "types": [
+      "reg",
+      "infra"
+     ],
+     "state": "found",
+     "entries": [
+      {
+       "text": "One state, Telangana, has a cool roof policy that works through building permit applications and covers government low-cost housing.",
+       "holder": "Municipal Administration and Urban Development, Government of Telangana",
+       "state": "found",
+       "sources": [
+        {
+         "id": "src-ce-hyd-nrdc23",
+         "title": "Telangana Announces a Groundbreaking Cool Roof Policy",
+         "publisher": "NRDC",
+         "year": 2023,
+         "url": "https://www.nrdc.org/bio/prima-madan/telangana-announces-groundbreaking-cool-roof-policy"
+        }
+       ]
+      },
+      {
+       "text": "Delhi's Heat Wave Action Plan 2026 names a Cool Roof Policy 2026.",
+       "holder": "Government of Delhi",
+       "state": "found",
+       "sources": [
+        {
+         "id": "src-ce-de-bt26",
+         "title": "Cool roofs, misting systems, ORS for kids: all about Delhi's Heat Wave Action Plan 2026",
+         "publisher": "Business Today",
+         "year": 2026,
+         "url": "https://www.businesstoday.in/india/story/cool-roofs-misting-systems-ors-for-kids-all-about-delhi-cms-heat-wave-action-plan-2026-527509-2026-04-27"
+        }
+       ]
+      }
+     ]
+    },
+    "budget": {
+     "stage": "act",
+     "name": "Heat in public budgets and disaster funds",
+     "types": [
+      "reg"
+     ],
+     "state": "found",
+     "entries": [
+      {
+       "text": "The Sixteenth Finance Commission recommended including heatwaves among the national disasters.",
+       "holder": "Sixteenth Finance Commission",
+       "state": "found",
+       "sources": [
+        {
+         "id": "pub-2026-in-16fc-vol1",
+         "title": "Report of the Sixteenth Finance Commission, Volume I",
+         "publisher": "Sixteenth Finance Commission, Government of India",
+         "year": 2026,
+         "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
+        }
+       ]
+      },
+      {
+       "text": "An independent analysis of the Union Budget tracked heat-relevant spending across 130 schemes and reports no dedicated national budget framework or financial scheme for heat.",
+       "holder": "Union Government (budget); the analysis is by CBGA, Greenpeace India and BARC Trust",
+       "state": "found",
+       "sources": [
+        {
+         "id": "pub-2026-cbga-greenpeace-budget",
+         "title": "Standing the Heat: An Analysis of Heatwave Financing in India's Union Budget",
+         "publisher": "CBGA, Greenpeace India & BARC Trust",
+         "year": 2026,
+         "url": "https://www.greenpeace.org/static/planet4-india-stateless/2026/06/50f1c296-standing-the-heat-budget-report.pdf"
+        }
+       ]
+      }
+     ]
+    },
+    "research": {
+     "stage": "act",
+     "name": "Research funding on heat",
+     "types": [
+      "good"
+     ],
+     "state": "none",
+     "entries": []
+    }
+   },
+   "finance": {
+    "instruments": {
+     "q": "What dedicated finance instruments exist, nationally and below?",
+     "state": "found",
+     "entries": [
+      {
+       "text": "Heat wave mitigation projects are eligible under the disaster mitigation funds.",
+       "holder": "",
+       "state": "found",
+       "sources": [
+        {
+         "id": "pub-2026-in-lok-sabha-q2541",
+         "title": "Lok Sabha Unstarred Question No. 2541: Declaring Heatwaves as a Natural Disaster (4 Aug 2026)",
+         "publisher": "Ministry of Home Affairs, Government of India (Lok Sabha)",
+         "year": 2026,
+         "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2541_Ql0SOe.pdf?source=lsapps"
+        }
+       ]
+      },
+      {
+       "text": "The Sixteenth Finance Commission's recommendations include a corpus of ₹2,04,401 crore for the State Disaster Response Fund (2026-31). This is a corpus for all notified disasters, not money for heat.",
+       "holder": "",
+       "state": "found",
+       "sources": [
+        {
+         "id": "pub-2026-in-16fc-explanatory-memo",
+         "title": "Explanatory Memorandum on the Recommendations of the Sixteenth Finance Commission (2026-31)",
+         "publisher": "Ministry of Finance, Government of India",
+         "year": 2026,
+         "url": "https://www.indiabudget.gov.in/doc/16fc.pdf"
+        }
+       ]
+      }
+     ]
+    },
+    "share": {
+     "q": "Is funding earmarked for adaptation, and does heat qualify?",
+     "state": "found",
+     "entries": [
+      {
+       "text": "An independent analysis of the Union Budget reports no dedicated national budget framework or financial scheme for heat.",
+       "holder": "",
+       "state": "found",
+       "sources": [
+        {
+         "id": "pub-2026-cbga-greenpeace-budget",
+         "title": "Standing the Heat: An Analysis of Heatwave Financing in India's Union Budget",
+         "publisher": "CBGA, Greenpeace India & BARC Trust",
+         "year": 2026,
+         "url": "https://www.greenpeace.org/static/planet4-india-stateless/2026/06/50f1c296-standing-the-heat-budget-report.pdf"
+        }
+       ]
+      }
+     ]
+    },
+    "approval": {
+     "q": "Which approval routes and preparation standards apply?",
+     "state": "none",
+     "entries": []
+    },
+    "external": {
+     "q": "Which external sources are open, and on what conditions?",
+     "state": "found",
+     "entries": [
+      {
+       "text": "The Green Climate Fund lists a programme for mitigation and adaptation projects in Indian micro, small and medium enterprises (FP241). Heat is not named in the terms checked.",
+       "holder": "",
+       "state": "found",
+       "sources": [
+        {
+         "id": "fin-2024-gcf-sidbi-fp241",
+         "title": "FP241: Financing Mitigation and Adaptation Projects (FMAP) in Indian MSMEs ($215.6M GCF)",
+         "publisher": "Green Climate Fund (GCF) & SIDBI",
+         "year": 2024,
+         "url": "https://www.greenclimate.fund/portfolio/projects/fp241"
+        }
+       ]
+      }
+     ]
+    },
+    "statutory": {
+     "q": "Which planning and budget steps come before public money is committed?",
+     "state": "found",
+     "entries": [
+      {
+       "text": "The Sixteenth Finance Commission's report works through budget major head (MH) 2245, alongside its recommendation on heatwaves.",
+       "holder": "",
+       "state": "found",
+       "sources": [
+        {
+         "id": "pub-2026-in-16fc-vol1",
+         "title": "Report of the Sixteenth Finance Commission, Volume I",
+         "publisher": "Sixteenth Finance Commission, Government of India",
+         "year": 2026,
+         "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "held": [
+    "india/plan-national: National guidelines for preparing heat wave action plans."
+   ]
+  },
+  {
+   "slug": "indonesia",
+   "iso3": "IDN",
+   "name": "Indonesia",
+   "examined": false,
+   "date": null,
+   "read": "",
+   "know": [
+    {
+     "ind": "hd35",
+     "label": "Days above 35 °C a year",
+     "unit": "days",
+     "then": {
+      "median": 0.22,
+      "p10": 0.03,
+      "p90": 0.65
+     },
+     "later": {
+      "median": 2.12,
+      "p10": 0.37,
+      "p90": 7.21
+     }
+    },
+    {
+     "ind": "tr26",
+     "label": "Nights above 26 °C a year",
+     "unit": "nights",
+     "then": {
+      "median": 9.59,
+      "p10": 6.77,
+      "p90": 13.39
+     },
+     "later": {
+      "median": 38.15,
+      "p10": 24.2,
+      "p90": 63.36
+     }
+    },
+    {
+     "ind": "txx",
+     "label": "Hottest day of the year",
+     "unit": "°C",
+     "then": {
+      "median": 32.27,
+      "p10": 31.68,
+      "p90": 32.87
+     },
+     "later": {
+      "median": 33.53,
+      "p10": 32.52,
+      "p90": 34.41
+     }
+    }
+   ],
+   "see": [
+    {
+     "id": "jakarta",
+     "name": "Jakarta",
+     "country": "Indonesia",
+     "month": "October",
+     "mean_daily_max": 32.7,
+     "afternoon_hours": 155,
+     "air": {
+      "median": 31.7,
+      "highest": 36
+     },
+     "wbgt": {
+      "median": 30.5,
+      "highest": 34.3
+     },
+     "utci": {
+      "median": 41.2,
+      "highest": 47
+     },
+     "outside_fit": 0
+    },
+    {
+     "id": "surabaya",
+     "name": "Surabaya",
+     "country": "Indonesia",
+     "month": "October",
+     "mean_daily_max": 32.7,
+     "afternoon_hours": 155,
+     "air": {
+      "median": 32.3,
+      "highest": 35.3
+     },
+     "wbgt": {
+      "median": 29.9,
+      "highest": 32.8
+     },
+     "utci": {
+      "median": 41.7,
+      "highest": 46.9
+     },
+     "outside_fit": 0
+    }
+   ],
+   "levers": {
+    "warning": {
+     "stage": "protect",
+     "name": "Heat warnings and thresholds",
+     "types": [
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "health": {
+     "stage": "protect",
+     "name": "Health system preparedness",
+     "types": [
+      "good",
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "cooling-centres": {
+     "stage": "protect",
+     "name": "Cooling centres and spaces",
+     "types": [
+      "infra",
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "social-protection": {
+     "stage": "protect",
+     "name": "Cash and social protection in heat",
+     "types": [
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "insurance": {
+     "stage": "protect",
+     "name": "Heat insurance and risk finance",
+     "types": [
+      "com",
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "plan-national": {
+     "stage": "act",
+     "name": "National heat plan or guideline",
+     "types": [
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "plan-city": {
+     "stage": "act",
+     "name": "City and district heat action plans",
+     "types": [
+      "reg",
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "work": {
+     "stage": "act",
+     "name": "Workplace heat rules",
+     "types": [
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "cooling-plan": {
+     "stage": "act",
+     "name": "National cooling plan",
+     "types": [
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "appliances": {
+     "stage": "act",
+     "name": "Appliance efficiency standards",
+     "types": [
+      "reg",
+      "com"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "building-code": {
+     "stage": "act",
+     "name": "Building codes",
+     "types": [
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "cool-surfaces": {
+     "stage": "act",
+     "name": "Cool-surface, shade and greening standards",
+     "types": [
+      "reg",
+      "infra"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "budget": {
+     "stage": "act",
+     "name": "Heat in public budgets and disaster funds",
+     "types": [
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "research": {
+     "stage": "act",
+     "name": "Research funding on heat",
+     "types": [
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    }
+   },
+   "finance": {
+    "instruments": {
+     "q": "What dedicated finance instruments exist, nationally and below?",
+     "state": "unexamined",
+     "entries": []
+    },
+    "share": {
+     "q": "Is funding earmarked for adaptation, and does heat qualify?",
+     "state": "unexamined",
+     "entries": []
+    },
+    "approval": {
+     "q": "Which approval routes and preparation standards apply?",
+     "state": "unexamined",
+     "entries": []
+    },
+    "external": {
+     "q": "Which external sources are open, and on what conditions?",
+     "state": "unexamined",
+     "entries": []
+    },
+    "statutory": {
+     "q": "Which planning and budget steps come before public money is committed?",
+     "state": "unexamined",
+     "entries": []
+    }
+   },
+   "held": []
+  },
+  {
+   "slug": "nepal",
+   "iso3": "NPL",
+   "name": "Nepal",
+   "examined": false,
+   "date": null,
+   "read": "",
+   "know": [
+    {
+     "ind": "hd35",
+     "label": "Days above 35 °C a year",
+     "unit": "days",
+     "then": {
+      "median": 9.46,
+      "p10": 7.51,
+      "p90": 11.25
+     },
+     "later": {
+      "median": 14.16,
+      "p10": 10.25,
+      "p90": 19.3
+     }
+    },
+    {
+     "ind": "tr26",
+     "label": "Nights above 26 °C a year",
+     "unit": "nights",
+     "then": {
+      "median": 6.48,
+      "p10": 4.22,
+      "p90": 8.99
+     },
+     "later": {
+      "median": 16.69,
+      "p10": 10.17,
+      "p90": 24.31
+     }
+    },
+    {
+     "ind": "txx",
+     "label": "Hottest day of the year",
+     "unit": "°C",
+     "then": {
+      "median": 29.1,
+      "p10": 28.05,
+      "p90": 30.12
+     },
+     "later": {
+      "median": 30.23,
+      "p10": 29.05,
+      "p90": 31.55
+     }
+    }
+   ],
+   "see": [
+    {
+     "id": "kathmandu",
+     "name": "Kathmandu",
+     "country": "Nepal",
+     "month": "July",
+     "mean_daily_max": 27.2,
+     "afternoon_hours": 155,
+     "air": {
+      "median": 25,
+      "highest": 28.2
+     },
+     "wbgt": {
+      "median": 27,
+      "highest": 30.5
+     },
+     "utci": {
+      "median": 34.6,
+      "highest": 40.8
+     },
+     "outside_fit": 0
+    }
+   ],
+   "levers": {
+    "warning": {
+     "stage": "protect",
+     "name": "Heat warnings and thresholds",
+     "types": [
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "health": {
+     "stage": "protect",
+     "name": "Health system preparedness",
+     "types": [
+      "good",
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "cooling-centres": {
+     "stage": "protect",
+     "name": "Cooling centres and spaces",
+     "types": [
+      "infra",
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "social-protection": {
+     "stage": "protect",
+     "name": "Cash and social protection in heat",
+     "types": [
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "insurance": {
+     "stage": "protect",
+     "name": "Heat insurance and risk finance",
+     "types": [
+      "com",
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "plan-national": {
+     "stage": "act",
+     "name": "National heat plan or guideline",
+     "types": [
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "plan-city": {
+     "stage": "act",
+     "name": "City and district heat action plans",
+     "types": [
+      "reg",
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "work": {
+     "stage": "act",
+     "name": "Workplace heat rules",
+     "types": [
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "cooling-plan": {
+     "stage": "act",
+     "name": "National cooling plan",
+     "types": [
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "appliances": {
+     "stage": "act",
+     "name": "Appliance efficiency standards",
+     "types": [
+      "reg",
+      "com"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "building-code": {
+     "stage": "act",
+     "name": "Building codes",
+     "types": [
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "cool-surfaces": {
+     "stage": "act",
+     "name": "Cool-surface, shade and greening standards",
+     "types": [
+      "reg",
+      "infra"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "budget": {
+     "stage": "act",
+     "name": "Heat in public budgets and disaster funds",
+     "types": [
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "research": {
+     "stage": "act",
+     "name": "Research funding on heat",
+     "types": [
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    }
+   },
+   "finance": {
+    "instruments": {
+     "q": "What dedicated finance instruments exist, nationally and below?",
+     "state": "unexamined",
+     "entries": []
+    },
+    "share": {
+     "q": "Is funding earmarked for adaptation, and does heat qualify?",
+     "state": "unexamined",
+     "entries": []
+    },
+    "approval": {
+     "q": "Which approval routes and preparation standards apply?",
+     "state": "unexamined",
+     "entries": []
+    },
+    "external": {
+     "q": "Which external sources are open, and on what conditions?",
+     "state": "unexamined",
+     "entries": []
+    },
+    "statutory": {
+     "q": "Which planning and budget steps come before public money is committed?",
+     "state": "unexamined",
+     "entries": []
+    }
+   },
+   "held": []
+  },
+  {
+   "slug": "philippines",
+   "iso3": "PHL",
+   "name": "Philippines",
+   "examined": false,
+   "date": null,
+   "read": "",
+   "know": [
+    {
+     "ind": "hd35",
+     "label": "Days above 35 °C a year",
+     "unit": "days",
+     "then": {
+      "median": 1.17,
+      "p10": 0.82,
+      "p90": 1.84
+     },
+     "later": {
+      "median": 4.46,
+      "p10": 2.35,
+      "p90": 7.78
+     }
+    },
+    {
+     "ind": "tr26",
+     "label": "Nights above 26 °C a year",
+     "unit": "nights",
+     "then": {
+      "median": 35.91,
+      "p10": 26.69,
+      "p90": 47.68
+     },
+     "later": {
+      "median": 96.56,
+      "p10": 70.97,
+      "p90": 130.62
+     }
+    },
+    {
+     "ind": "txx",
+     "label": "Hottest day of the year",
+     "unit": "°C",
+     "then": {
+      "median": 32.43,
+      "p10": 31.96,
+      "p90": 33.03
+     },
+     "later": {
+      "median": 33.78,
+      "p10": 32.89,
+      "p90": 34.55
+     }
+    }
+   ],
+   "see": [
+    {
+     "id": "manila",
+     "name": "Manila",
+     "country": "Philippines",
+     "month": "April",
+     "mean_daily_max": 35,
+     "afternoon_hours": 150,
+     "air": {
+      "median": 34.5,
+      "highest": 36.9
+     },
+     "wbgt": {
+      "median": 31.7,
+      "highest": 34.8
+     },
+     "utci": {
+      "median": 45.3,
+      "highest": 47.7
+     },
+     "outside_fit": 0
+    },
+    {
+     "id": "quezoncity",
+     "name": "Quezon City",
+     "country": "Philippines",
+     "month": "April",
+     "mean_daily_max": 35.8,
+     "afternoon_hours": 150,
+     "air": {
+      "median": 35.5,
+      "highest": 37.7
+     },
+     "wbgt": {
+      "median": 32,
+      "highest": 35.5
+     },
+     "utci": {
+      "median": 45.8,
+      "highest": 48.7
+     },
+     "outside_fit": 0
+    }
+   ],
+   "levers": {
+    "warning": {
+     "stage": "protect",
+     "name": "Heat warnings and thresholds",
+     "types": [
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "health": {
+     "stage": "protect",
+     "name": "Health system preparedness",
+     "types": [
+      "good",
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "cooling-centres": {
+     "stage": "protect",
+     "name": "Cooling centres and spaces",
+     "types": [
+      "infra",
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "social-protection": {
+     "stage": "protect",
+     "name": "Cash and social protection in heat",
+     "types": [
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "insurance": {
+     "stage": "protect",
+     "name": "Heat insurance and risk finance",
+     "types": [
+      "com",
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "plan-national": {
+     "stage": "act",
+     "name": "National heat plan or guideline",
+     "types": [
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "plan-city": {
+     "stage": "act",
+     "name": "City and district heat action plans",
+     "types": [
+      "reg",
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "work": {
+     "stage": "act",
+     "name": "Workplace heat rules",
+     "types": [
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "cooling-plan": {
+     "stage": "act",
+     "name": "National cooling plan",
+     "types": [
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "appliances": {
+     "stage": "act",
+     "name": "Appliance efficiency standards",
+     "types": [
+      "reg",
+      "com"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "building-code": {
+     "stage": "act",
+     "name": "Building codes",
+     "types": [
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "cool-surfaces": {
+     "stage": "act",
+     "name": "Cool-surface, shade and greening standards",
+     "types": [
+      "reg",
+      "infra"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "budget": {
+     "stage": "act",
+     "name": "Heat in public budgets and disaster funds",
+     "types": [
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "research": {
+     "stage": "act",
+     "name": "Research funding on heat",
+     "types": [
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    }
+   },
+   "finance": {
+    "instruments": {
+     "q": "What dedicated finance instruments exist, nationally and below?",
+     "state": "unexamined",
+     "entries": []
+    },
+    "share": {
+     "q": "Is funding earmarked for adaptation, and does heat qualify?",
+     "state": "unexamined",
+     "entries": []
+    },
+    "approval": {
+     "q": "Which approval routes and preparation standards apply?",
+     "state": "unexamined",
+     "entries": []
+    },
+    "external": {
+     "q": "Which external sources are open, and on what conditions?",
+     "state": "unexamined",
+     "entries": []
+    },
+    "statutory": {
+     "q": "Which planning and budget steps come before public money is committed?",
+     "state": "unexamined",
+     "entries": []
+    }
+   },
+   "held": []
+  },
+  {
+   "slug": "sri-lanka",
+   "iso3": "LKA",
+   "name": "Sri Lanka",
+   "examined": false,
+   "date": null,
+   "read": "",
+   "know": [
+    {
+     "ind": "hd35",
+     "label": "Days above 35 °C a year",
+     "unit": "days",
+     "then": {
+      "median": 17,
+      "p10": 12.6,
+      "p90": 23.1
+     },
+     "later": {
+      "median": 41.97,
+      "p10": 27.98,
+      "p90": 58.55
+     }
+    },
+    {
+     "ind": "tr26",
+     "label": "Nights above 26 °C a year",
+     "unit": "nights",
+     "then": {
+      "median": 50.8,
+      "p10": 41.05,
+      "p90": 60.77
+     },
+     "later": {
+      "median": 111.37,
+      "p10": 86.5,
+      "p90": 149.24
+     }
+    },
+    {
+     "ind": "txx",
+     "label": "Hottest day of the year",
+     "unit": "°C",
+     "then": {
+      "median": 34.8,
+      "p10": 34.24,
+      "p90": 35.66
+     },
+     "later": {
+      "median": 35.95,
+      "p10": 35.16,
+      "p90": 36.72
+     }
+    }
+   ],
+   "see": [
+    {
+     "id": "colombo",
+     "name": "Colombo",
+     "country": "Sri Lanka",
+     "month": "February",
+     "mean_daily_max": 32.2,
+     "afternoon_hours": 140,
+     "air": {
+      "median": 30.8,
+      "highest": 35.4
+     },
+     "wbgt": {
+      "median": 29.6,
+      "highest": 35.5
+     },
+     "utci": {
+      "median": 40.7,
+      "highest": 47.1
+     },
+     "outside_fit": 0
+    }
+   ],
+   "levers": {
+    "warning": {
+     "stage": "protect",
+     "name": "Heat warnings and thresholds",
+     "types": [
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "health": {
+     "stage": "protect",
+     "name": "Health system preparedness",
+     "types": [
+      "good",
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "cooling-centres": {
+     "stage": "protect",
+     "name": "Cooling centres and spaces",
+     "types": [
+      "infra",
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "social-protection": {
+     "stage": "protect",
+     "name": "Cash and social protection in heat",
+     "types": [
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "insurance": {
+     "stage": "protect",
+     "name": "Heat insurance and risk finance",
+     "types": [
+      "com",
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "plan-national": {
+     "stage": "act",
+     "name": "National heat plan or guideline",
+     "types": [
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "plan-city": {
+     "stage": "act",
+     "name": "City and district heat action plans",
+     "types": [
+      "reg",
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "work": {
+     "stage": "act",
+     "name": "Workplace heat rules",
+     "types": [
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "cooling-plan": {
+     "stage": "act",
+     "name": "National cooling plan",
+     "types": [
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "appliances": {
+     "stage": "act",
+     "name": "Appliance efficiency standards",
+     "types": [
+      "reg",
+      "com"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "building-code": {
+     "stage": "act",
+     "name": "Building codes",
+     "types": [
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "cool-surfaces": {
+     "stage": "act",
+     "name": "Cool-surface, shade and greening standards",
+     "types": [
+      "reg",
+      "infra"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "budget": {
+     "stage": "act",
+     "name": "Heat in public budgets and disaster funds",
+     "types": [
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "research": {
+     "stage": "act",
+     "name": "Research funding on heat",
+     "types": [
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    }
+   },
+   "finance": {
+    "instruments": {
+     "q": "What dedicated finance instruments exist, nationally and below?",
+     "state": "unexamined",
+     "entries": []
+    },
+    "share": {
+     "q": "Is funding earmarked for adaptation, and does heat qualify?",
+     "state": "unexamined",
+     "entries": []
+    },
+    "approval": {
+     "q": "Which approval routes and preparation standards apply?",
+     "state": "unexamined",
+     "entries": []
+    },
+    "external": {
+     "q": "Which external sources are open, and on what conditions?",
+     "state": "unexamined",
+     "entries": []
+    },
+    "statutory": {
+     "q": "Which planning and budget steps come before public money is committed?",
+     "state": "unexamined",
+     "entries": []
+    }
+   },
+   "held": []
+  },
+  {
+   "slug": "thailand",
+   "iso3": "THA",
+   "name": "Thailand",
+   "examined": false,
+   "date": null,
+   "read": "",
+   "know": [
+    {
+     "ind": "hd35",
+     "label": "Days above 35 °C a year",
+     "unit": "days",
+     "then": {
+      "median": 36.93,
+      "p10": 30.7,
+      "p90": 43.4
+     },
+     "later": {
+      "median": 66.1,
+      "p10": 43.27,
+      "p90": 94.77
+     }
+    },
+    {
+     "ind": "tr26",
+     "label": "Nights above 26 °C a year",
+     "unit": "nights",
+     "then": {
+      "median": 31.94,
+      "p10": 21.18,
+      "p90": 44.13
+     },
+     "later": {
+      "median": 93.78,
+      "p10": 58.84,
+      "p90": 132.63
+     }
+    },
+    {
+     "ind": "txx",
+     "label": "Hottest day of the year",
+     "unit": "°C",
+     "then": {
+      "median": 38.67,
+      "p10": 38.12,
+      "p90": 39.21
+     },
+     "later": {
+      "median": 40.01,
+      "p10": 38.96,
+      "p90": 40.96
+     }
+    }
+   ],
+   "see": [
+    {
+     "id": "bangkok",
+     "name": "Bangkok",
+     "country": "Thailand",
+     "month": "March",
+     "mean_daily_max": 35.3,
+     "afternoon_hours": 155,
+     "air": {
+      "median": 34.5,
+      "highest": 38.6
+     },
+     "wbgt": {
+      "median": 31.3,
+      "highest": 35
+     },
+     "utci": {
+      "median": 44.6,
+      "highest": 49.3
+     },
+     "outside_fit": 0
+    },
+    {
+     "id": "chiangmai",
+     "name": "Chiang Mai",
+     "country": "Thailand",
+     "month": "April",
+     "mean_daily_max": 34.1,
+     "afternoon_hours": 150,
+     "air": {
+      "median": 33.3,
+      "highest": 37.7
+     },
+     "wbgt": {
+      "median": 31.1,
+      "highest": 34.6
+     },
+     "utci": {
+      "median": 43.4,
+      "highest": 48.6
+     },
+     "outside_fit": 0
+    }
+   ],
+   "levers": {
+    "warning": {
+     "stage": "protect",
+     "name": "Heat warnings and thresholds",
+     "types": [
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "health": {
+     "stage": "protect",
+     "name": "Health system preparedness",
+     "types": [
+      "good",
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "cooling-centres": {
+     "stage": "protect",
+     "name": "Cooling centres and spaces",
+     "types": [
+      "infra",
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "social-protection": {
+     "stage": "protect",
+     "name": "Cash and social protection in heat",
+     "types": [
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "insurance": {
+     "stage": "protect",
+     "name": "Heat insurance and risk finance",
+     "types": [
+      "com",
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "plan-national": {
+     "stage": "act",
+     "name": "National heat plan or guideline",
+     "types": [
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "plan-city": {
+     "stage": "act",
+     "name": "City and district heat action plans",
+     "types": [
+      "reg",
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "work": {
+     "stage": "act",
+     "name": "Workplace heat rules",
+     "types": [
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "cooling-plan": {
+     "stage": "act",
+     "name": "National cooling plan",
+     "types": [
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "appliances": {
+     "stage": "act",
+     "name": "Appliance efficiency standards",
+     "types": [
+      "reg",
+      "com"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "building-code": {
+     "stage": "act",
+     "name": "Building codes",
+     "types": [
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "cool-surfaces": {
+     "stage": "act",
+     "name": "Cool-surface, shade and greening standards",
+     "types": [
+      "reg",
+      "infra"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "budget": {
+     "stage": "act",
+     "name": "Heat in public budgets and disaster funds",
+     "types": [
+      "reg"
+     ],
+     "state": "unexamined",
+     "entries": []
+    },
+    "research": {
+     "stage": "act",
+     "name": "Research funding on heat",
+     "types": [
+      "good"
+     ],
+     "state": "unexamined",
+     "entries": []
+    }
+   },
+   "finance": {
+    "instruments": {
+     "q": "What dedicated finance instruments exist, nationally and below?",
+     "state": "unexamined",
+     "entries": []
+    },
+    "share": {
+     "q": "Is funding earmarked for adaptation, and does heat qualify?",
+     "state": "unexamined",
+     "entries": []
+    },
+    "approval": {
+     "q": "Which approval routes and preparation standards apply?",
+     "state": "unexamined",
+     "entries": []
+    },
+    "external": {
+     "q": "Which external sources are open, and on what conditions?",
+     "state": "unexamined",
+     "entries": []
+    },
+    "statutory": {
+     "q": "Which planning and budget steps come before public money is committed?",
+     "state": "unexamined",
+     "entries": []
+    }
+   },
+   "held": []
+  }
+ ]
+}

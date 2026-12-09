@@ -688,6 +688,8 @@ require("./build-esg-workplace.js")({ page, write, esc, ROOT });
 require("./build-heat-security.js")({ page, write, esc, ROOT });
 // ---- Community cooling spaces: a masterclass in cool hours (tools/build-cooling-spaces.js) ----
 require("./build-cooling-spaces.js")({ page, write, esc, ROOT });
+// ---- National heat plan workbook and the country scaffold data (tools/build-national-scaffold.js) ----
+require("./build-national-scaffold.js").page({ page, write });
 // ---- The Institutional Lenses on money: public finance, banks and regulators, private capital (tools/build-fund-lenses.js) ----
 require("./build-fund-lenses.js")({ page, write, esc, ROOT });
 // ---- The system lenses in Understand: the cooling trap, and the food system (tools/build-system-lenses.js) ----

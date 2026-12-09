@@ -13596,7 +13596,7 @@
   "changed": "2026-12-04"
  },
  "/act/": {
-  "hash": "2039a94398ed89f0",
+  "hash": "82f79d7108b1f678",
   "changed": "2026-12-09"
  },
  "/act/workplace-heat-law/": {
@@ -13832,32 +13832,32 @@
   "changed": "2026-11-26"
  },
  "/countries/bangladesh/": {
-  "hash": "c4d7fa37319af00b",
-  "changed": "2026-12-07"
+  "hash": "17c764874032d548",
+  "changed": "2026-12-09"
  },
  "/countries/india/": {
-  "hash": "66e5e66251e96c25",
+  "hash": "49273dc9bd2bf8db",
   "changed": "2026-12-09"
  },
  "/countries/indonesia/": {
-  "hash": "0abd91571c7d4a41",
-  "changed": "2026-12-07"
+  "hash": "37feecfb242d0dc2",
+  "changed": "2026-12-09"
  },
  "/countries/nepal/": {
-  "hash": "bd950cfed702a1cf",
-  "changed": "2026-12-07"
+  "hash": "e1f047eaf9a90269",
+  "changed": "2026-12-09"
  },
  "/countries/philippines/": {
-  "hash": "9a63624fc4132729",
-  "changed": "2026-12-07"
+  "hash": "bc49edc5dabe3df0",
+  "changed": "2026-12-09"
  },
  "/countries/sri-lanka/": {
-  "hash": "433eeb70a273dfdd",
-  "changed": "2026-12-07"
+  "hash": "dca8f809dd804c77",
+  "changed": "2026-12-09"
  },
  "/countries/thailand/": {
-  "hash": "ebd8ff7ada0891ef",
-  "changed": "2026-12-07"
+  "hash": "2055567dc7be846b",
+  "changed": "2026-12-09"
  },
  "/el-nino-and-cities/": {
   "hash": "0fe72c7064dbc9d3",
@@ -13868,7 +13868,7 @@
   "changed": "2026-12-02"
  },
  "/evidence-map/": {
-  "hash": "9baba0bc87a73c06",
+  "hash": "742fee21d1090015",
   "changed": "2026-12-09"
  },
  "/evidence/": {
@@ -13888,7 +13888,7 @@
   "changed": "2026-12-04"
  },
  "/for-ai/": {
-  "hash": "6f4989c8632ef5b2",
+  "hash": "6f4f555ca3e86a23",
   "changed": "2026-12-09"
  },
  "/fund/": {
@@ -13912,7 +13912,7 @@
   "changed": "2026-12-06"
  },
  "/growing/": {
-  "hash": "c67f723a4e4e0ff5",
+  "hash": "f98d5a84c2c12117",
   "changed": "2026-12-09"
  },
  "/guide/": {
@@ -15432,7 +15432,7 @@
   "changed": "2026-11-30"
  },
  "/news/": {
-  "hash": "ac6a8dae1b3af853",
+  "hash": "a4a7a8f14d5b7ca9",
   "changed": "2026-12-09"
  },
  "/opportunities/": {
@@ -15600,8 +15600,8 @@
   "changed": "2026-10-01"
  },
  "/paths/funder/": {
-  "hash": "14730aaa8322f1e8",
-  "changed": "2026-12-07"
+  "hash": "63f62faa7bf13b00",
+  "changed": "2026-12-09"
  },
  "/paths/health/": {
   "hash": "7515e4902dde7982",
@@ -15612,8 +15612,8 @@
   "changed": "2026-10-31"
  },
  "/paths/research/": {
-  "hash": "d9598dab9d49e41a",
-  "changed": "2026-12-07"
+  "hash": "414e5b36b5bed779",
+  "changed": "2026-12-09"
  },
  "/paying-for-protection/": {
   "hash": "94d840d3a18b5427",
@@ -15655,6 +15655,10 @@
   "hash": "a48a2abbc75755c0",
   "changed": "2026-12-09"
  },
+ "/plan/national/": {
+  "hash": "4e0def19f6e241e6",
+  "changed": "2026-10-01"
+ },
  "/practical-actions/": {
   "hash": "45447f7847a0fbc8",
   "changed": "2026-12-07"
@@ -15664,7 +15668,7 @@
   "changed": "2026-12-07"
  },
  "/print/": {
-  "hash": "3be30b0ac18063bd",
+  "hash": "1bff805e19cf509e",
   "changed": "2026-12-09"
  },
  "/print/a-livable-future/": {
@@ -15906,6 +15910,14 @@
  "/print/rising-heat-rising-risk/": {
   "hash": "60e478b554ccb042",
   "changed": "2026-12-07"
+ },
+ "/print/stage-by-stage-bangladesh/": {
+  "hash": "25a2e3b19dc470bb",
+  "changed": "2026-12-09"
+ },
+ "/print/stage-by-stage-india/": {
+  "hash": "45808e06f41d2438",
+  "changed": "2026-12-09"
  },
  "/print/weather-work-person/": {
   "hash": "772c158367f6ff48",

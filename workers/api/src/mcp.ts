@@ -156,5 +156,12 @@ export function createServer() {
     annotations: RO
   }, async ({ country }) => wrap(() => reply(C.listWaterPulse(country), C.PULSE_URL, [C.CAVEATS.water])));
 
+  s.registerTool("get_country_scaffold", {
+    title: "Heat resilience, stage by stage, for a covered country",
+    description: "Common Shade's checked records for one covered country in South or Southeast Asia, in five stages (know the hazard, see places and people, protect, act and fund, learn): country-average projections of hot days, hot nights and the hottest day; modelled afternoon heat stress (WBGT and UTCI) in its covered cities; and, for countries read lever by lever, each lever's state (found, announced, not found in the sources read) with the checked lines, their sources and who holds the next decision where a source names one. Give no country for the list of countries. Never a score, rank or comparison between countries.",
+    inputSchema: z.object({ country: z.string().min(2).max(40).optional().describe("Country id, name or ISO3 code, for example 'india', 'Bangladesh' or 'NPL'") }).strict(),
+    annotations: RO
+  }, async ({ country }) => wrap(() => { if (!country) return reply({ results: C.listScaffold() }, C.SCAFFOLD_URL, [C.CAVEATS.scaffold]); const r = C.countryScaffold(country); return reply(r, r.url, [C.CAVEATS.scaffold]); }));
+
   return s;
 }

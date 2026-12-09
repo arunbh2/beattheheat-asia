@@ -131,6 +131,9 @@ const finance_sources = ["finance-and-banking-sources", "public-finance-sources"
 // ---- the water pulse (tools/water-pulse/run.js): the Worker answers from this copy and refreshes it from the site hourly ----
 const water_pulse = fs.existsSync(path.join(ROOT, "v1/water/pulse.json")) ? read("v1/water/pulse.json") : null;
 
+// ---- the national heat resilience scaffold (tools/build-national-scaffold.js writes plan/national/scaffold.json) ----
+const country_scaffold = fs.existsSync(path.join(ROOT, "plan/national/scaffold.json")) ? read("plan/national/scaffold.json") : null;
+
 const counts = read("data/site/counts.json");
 const git = (() => { try { return require("child_process").execSync("git log -1 --format=%cI", { cwd: ROOT }).toString().trim(); } catch { return new Date().toISOString(); } })();
 const bundle = {
@@ -138,10 +141,10 @@ const bundle = {
   counts: {
     cities: cities.length, solutions: solutions.length, cycles: cycles.length, consequences: consequences.length,
     break_points: levers.length, institutional_levers: institutions.length, haps: haps.length, signals: signals.length,
-    basis_risk_cities: basis_risk.length, action_settings: actions.length, aidmi_issues: aidmi.issues.length, finance_sources: finance_sources.length, lens_sources: lens_sources.length, water_pulse_cities: water_pulse ? water_pulse.cities.length : 0,
+    basis_risk_cities: basis_risk.length, action_settings: actions.length, aidmi_issues: aidmi.issues.length, finance_sources: finance_sources.length, lens_sources: lens_sources.length, water_pulse_cities: water_pulse ? water_pulse.cities.length : 0, scaffold_countries: country_scaffold ? country_scaffold.countries.length : 0,
     site: { solutions: counts.solutions, loops: counts.loops, levers: counts.levers, hapVerified: counts.hapVerified, cities: counts.cities }
   },
-  cities, solutions, cycles, consequences, levers, institutions, links, haps, signals, signal_kinds: SG.kinds, basis_risk, basis_meta, actions, aidmi, finance_sources, lens_sources, water_pulse
+  cities, solutions, cycles, consequences, levers, institutions, links, haps, signals, signal_kinds: SG.kinds, basis_risk, basis_meta, actions, aidmi, finance_sources, lens_sources, water_pulse, country_scaffold
 };
 const OUT = path.join(ROOT, "workers/api/src/data/bundle.json");
 fs.mkdirSync(path.dirname(OUT), { recursive: true });

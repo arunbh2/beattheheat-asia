@@ -467,6 +467,186 @@ Listing does not imply partnership, endorsement or ranking.
 
 Other snapshots: [Bangladesh](https://beattheheat.asia/countries/bangladesh/) · [Indonesia](https://beattheheat.asia/countries/indonesia/) · [Nepal](https://beattheheat.asia/countries/nepal/) · [Philippines](https://beattheheat.asia/countries/philippines/) · [Sri Lanka](https://beattheheat.asia/countries/sri-lanka/) · [Thailand](https://beattheheat.asia/countries/thailand/) · [Solutions library](https://beattheheat.asia/solutions/)
 
+## Heat resilience, stage by stage
+
+Five questions a national heat plan answers, read from Common Shade's checked records for India. Nothing here scores or ranks a country. Where a line reads "Not found in the sources read", it describes the records read, not the country.
+
+### 1. Know: How hot is it, and how hot could it get?
+
+Indicator | 1995-2014 (model reference) | 2040-2059, middle-of-the-road scenario (SSP2-4.5) |
+
+Days above 35 °C a year | 77.9 (70 to 84.9) | 94.8 (78.1 to 112.6) |
+Nights above 26 °C a year | 60 (49.3 to 70.1) | 92.8 (70.3 to 117.5) |
+Hottest day of the year | 41.6 °C (40.8 °C to 42.2 °C) | 42.9 °C (41.8 °C to 44.1 °C) |
+
+Averaged by the World Bank's Climate Change Knowledge Portal over the whole country, from the CMIP6 model ensemble: the median, with the 10th to 90th percentile across models in brackets. A national picture, not the figure for any city or district. Where the national met service publishes its own projections and thresholds, those come first; these figures are context. Source: [World Bank Climate Change Knowledge Portal](https://climateknowledgeportal.worldbank.org/) (CC BY 4.0). City grid cells: [Heat futures](https://beattheheat.asia/heat-futures/). El Niño is context for months-ahead preparation, never the trigger for local action. [El Niño and heat in Asia](https://beattheheat.asia/el-nino/).
+
+### 2. See: Where, and who, does heat reach?
+
+Afternoon heat for people in the covered cities, in the hottest month of 2025: estimated wet-bulb globe temperature (WBGT) and the Universal Thermal Climate Index (UTCI), the median and the highest afternoon hour (12:00 to 16:00).
+
+- [Ahmedabad](https://beattheheat.asia/cities/ahmedabad/), hottest month April: WBGT median 30 °C, highest 34.4 °C; UTCI median 49.6 °C, highest 53.3 °C.
+- [Akola](https://beattheheat.asia/cities/akola/), hottest month April: WBGT median 29.2 °C, highest 32.8 °C; UTCI median 48.8 °C, highest 52.7 °C.
+- [Bengaluru](https://beattheheat.asia/cities/bengaluru/), hottest month April: WBGT median 27.2 °C, highest 32.9 °C; UTCI median 42 °C, highest 46.5 °C.
+- [Bhubaneswar](https://beattheheat.asia/cities/bhubaneswar/), hottest month April: WBGT median 30.8 °C, highest 35 °C; UTCI median 43 °C, highest 52.1 °C.
+- [Chennai](https://beattheheat.asia/cities/chennai/), hottest month June: WBGT median 31.5 °C, highest 36.7 °C; UTCI median 44.3 °C, highest 50 °C.
+- [Delhi](https://beattheheat.asia/cities/delhi/), hottest month April: WBGT median 28.7 °C, highest 34.2 °C; UTCI median 45.6 °C, highest 50.3 °C.
+- [Hyderabad](https://beattheheat.asia/cities/hyderabad/), hottest month April: WBGT median 29.6 °C, highest 33.8 °C; UTCI median 44.5 °C, highest 48.7 °C.
+- [Jalgaon](https://beattheheat.asia/cities/jalgaon/), hottest month April: WBGT median 29.7 °C, highest 34.9 °C; UTCI median 49.3 °C, highest 52.4 °C.
+- [Kolkata](https://beattheheat.asia/cities/kolkata/), hottest month April: WBGT median 30.9 °C, highest 35.1 °C; UTCI median 42.6 °C, highest 52.4 °C.
+- [Mumbai](https://beattheheat.asia/cities/mumbai/), hottest month March: WBGT median 28.8 °C, highest 33.3 °C; UTCI median 42.9 °C, highest 49.4 °C.
+- [Nanded](https://beattheheat.asia/cities/nanded/), hottest month April: WBGT median 29.8 °C, highest 35.1 °C; UTCI median 48.3 °C, highest 52.7 °C.
+
+What these figures are
+
+Estimates for a place from modelled weather (ERA5 reanalysis, through Open-Meteo) at each city's centre, in full sun: not a measurement and not any person's exposure. WBGT by the Liljegren method; UTCI from its published polynomial, with radiant temperature approximated. No heat-stress category is attached, and PET is not computed. Shade, indoor air and the work being done change what a person carries. [Weather data by Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0).
+
+Background figures on people (health, informal work, electricity, older people, urban share): [Open data feeds](https://beattheheat.asia/sources/open-data/).
+
+### 3. Protect: Who is warned, cared for and kept in income?
+
+Who is warned, cared for and kept in income, as the checked sources describe it.
+
+- **Heat warnings and thresholds** Found
+
+- The India Meteorological Department issues district-wise warnings, with regional and state-level meteorological centres issuing advisories and warnings. Held by: India Meteorological Department. [India Meteorological Department, 2026](https://mausam.imd.gov.in/responsive/districtWiseWarningGIS.php) · [India Meteorological Department, 2025](https://mausam.imd.gov.in/event/evolution.php)
+- The health ministry's advisory to state health departments for summer 2026 names local early warning thresholds. Held by: National Centre for Disease Control, Ministry of Health and Family Welfare. [National Centre for Disease Control, Ministry of Health and Family Welfare, 2026](https://ncdc.mohfw.gov.in/uploads/pdf/4.%20Heat%20wave%20advisory%20for%20State%20Health%20department_2026.pdf)
+
+Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [El Niño and the season ahead](https://beattheheat.asia/el-nino/) · [Official heat warnings (open data)](https://beattheheat.asia/sources/open-data/)
+
+- **Health system preparedness** Found
+
+- A national action plan on heat-related illnesses covers preparedness, including in health facilities. Held by: National Centre for Disease Control, Ministry of Health and Family Welfare. [National Centre for Disease Control (MoHFW), 2021](https://ncdc.mohfw.gov.in/wp-content/uploads/2024/05/1.Nation-Action-plan-on-Heat-Related-llnesses.pdf)
+- The summer 2026 advisory to state health departments names public cooling and drinking water facilities. Held by: National Centre for Disease Control, Ministry of Health and Family Welfare. [National Centre for Disease Control, Ministry of Health and Family Welfare, 2026](https://ncdc.mohfw.gov.in/uploads/pdf/4.%20Heat%20wave%20advisory%20for%20State%20Health%20department_2026.pdf)
+
+Intervention type, as SEforALL's guide groups them: Public good or social protection; Regulatory or institutional. Go further: [Heat, health and equity](https://beattheheat.asia/heat-health-and-equity/)
+
+- **Cooling centres and spaces** Found
+
+- National guidelines for cooling centres. Held by: National Disaster Management Authority. [National Disaster Management Authority, India (in the GHHIN library), 2025](https://heathealth.info/wp-content/uploads/NDMA-Cooling-centre-guidelines.pdf)
+
+Intervention type, as SEforALL's guide groups them: Public infrastructure; Public good or social protection. Go further: [Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)
+
+- **Cash and social protection in heat** Not found in the sources read
+
+Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Who could help a household through a hot season](https://beattheheat.asia/social-protection/) · [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+
+- **Heat insurance and risk finance** Found
+
+- A parametric product for women workers measures daily maximum temperature in 22 districts and pays an amount based on daily income. Held by: Swiss Re and ICICI Lombard (the source names them as co-designers). [Swiss Re, 2024](https://www.swissre.com/our-business/public-sector-solutions/case-studies/india-extreme-heat-cover.html)
+
+Intervention type, as SEforALL's guide groups them: Commercial, revenue-generating or cost-saving; Public good or social protection. Go further: [Heat insurance](https://beattheheat.asia/paying-when-heat-strikes/insurance/)
+
+### 4. Act and fund: Which levers exist, who holds them, and how does money reach them?
+
+The levers a national plan can pull, who holds each one, and how money reaches them.
+
+- **National heat plan or guideline** Found
+
+- Heatwaves are in the list of notified natural calamities, and heat wave mitigation projects are eligible under the disaster mitigation funds. Held by: Ministry of Home Affairs. [Ministry of Home Affairs, Government of India (Lok Sabha), 2026](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2541_Ql0SOe.pdf?source=lsapps)
+
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Plan a response](https://beattheheat.asia/plan/)
+
+- **City and district heat action plans** Not found in the sources read
+
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public good or social protection. Go further: [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) · [Plan a response](https://beattheheat.asia/plan/)
+
+- **Workplace heat rules** Found
+
+- A nationwide heatwave advisory to protect workers (28 April 2026) names rest areas and cooling of work places. It is an advisory, not a binding rule. Held by: Ministry of Labour and Employment. [Ministry of Labour & Employment, Government of India, 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2256186&reg=3&lang=1)
+- One state, Odisha, barred outdoor labour work from 11 am to 3 pm during a 2026 heatwave. Held by: Government of Odisha. [The New Indian Express, 2026](https://www.newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm)
+
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
+
+- **National cooling plan** Found
+
+- The India Cooling Action Plan (2019) sets the goal of sustainable cooling and thermal comfort for all, and projects cooling demand to grow around 8 times by 2037-38. Held by: Ministry of Environment, Forest and Climate Change (Ozone Cell). [Ministry of Environment, Forest and Climate Change (MoEFCC), India, 2019](https://ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf) · [Ministry of Environment, Forest and Climate Change, Government of India, 2019](https://ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf)
+
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+
+- **Appliance efficiency standards** Found
+
+- A standards and labelling programme covers room air conditioners, fans and refrigerators, and star labelling is mandatory. Held by: Bureau of Energy Efficiency. [Ministry of Environment, Forest and Climate Change, Government of India, 2019](https://ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf)
+
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Commercial, revenue-generating or cost-saving. Go further: [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+
+- **Building codes** Found
+
+- The Energy Conservation Building Code (ECBC) has been published and adopted in several states. Held by: Bureau of Energy Efficiency, with the states that adopt it. [Ministry of Environment, Forest and Climate Change, Government of India, 2019](https://ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf)
+
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Solutions library](https://beattheheat.asia/solutions/)
+
+- **Cool-surface, shade and greening standards** Found
+
+- One state, Telangana, has a cool roof policy that works through building permit applications and covers government low-cost housing. Held by: Municipal Administration and Urban Development, Government of Telangana. [NRDC, 2023](https://www.nrdc.org/bio/prima-madan/telangana-announces-groundbreaking-cool-roof-policy)
+- Delhi's Heat Wave Action Plan 2026 names a Cool Roof Policy 2026. Held by: Government of Delhi. [Business Today, 2026](https://www.businesstoday.in/india/story/cool-roofs-misting-systems-ors-for-kids-all-about-delhi-cms-heat-wave-action-plan-2026-527509-2026-04-27)
+
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public infrastructure. Go further: [Solutions library](https://beattheheat.asia/solutions/)
+
+- **Heat in public budgets and disaster funds** Found
+
+- The Sixteenth Finance Commission recommended including heatwaves among the national disasters. Held by: Sixteenth Finance Commission. [Sixteenth Finance Commission, Government of India, 2026](https://www.indiabudget.gov.in/doc/16fcvol1.pdf)
+- An independent analysis of the Union Budget tracked heat-relevant spending across 130 schemes and reports no dedicated national budget framework or financial scheme for heat. Held by: Union Government (budget); the analysis is by CBGA, Greenpeace India and BARC Trust. [CBGA, Greenpeace India & BARC Trust, 2026](https://www.greenpeace.org/static/planet4-india-stateless/2026/06/50f1c296-standing-the-heat-budget-report.pdf)
+
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Public finance and heat](https://beattheheat.asia/fund/public-finance/)
+
+- **Research funding on heat** Not found in the sources read
+
+Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Heat Opportunities](https://beattheheat.asia/opportunities/)
+
+#### How money reaches a heat action here
+
+Five questions on the finance architecture. A national view sets this architecture; city and county teams work inside it. The questions are from SEforALL's Investment Prospectus Guide for Heat and Cooling Action Plans (2026).
+
+- **What dedicated finance instruments exist, nationally and below?** Found
+
+- Heat wave mitigation projects are eligible under the disaster mitigation funds. [Ministry of Home Affairs, Government of India (Lok Sabha), 2026](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2541_Ql0SOe.pdf?source=lsapps)
+- The Sixteenth Finance Commission's recommendations include a corpus of ₹2,04,401 crore for the State Disaster Response Fund (2026-31). This is a corpus for all notified disasters, not money for heat. [Ministry of Finance, Government of India, 2026](https://www.indiabudget.gov.in/doc/16fc.pdf)
+
+- **Is funding earmarked for adaptation, and does heat qualify?** Found
+
+- An independent analysis of the Union Budget reports no dedicated national budget framework or financial scheme for heat. [CBGA, Greenpeace India & BARC Trust, 2026](https://www.greenpeace.org/static/planet4-india-stateless/2026/06/50f1c296-standing-the-heat-budget-report.pdf)
+
+- **Which approval routes and preparation standards apply?** Not found in the sources read
+
+- **Which external sources are open, and on what conditions?** Found
+
+- The Green Climate Fund lists a programme for mitigation and adaptation projects in Indian micro, small and medium enterprises (FP241). Heat is not named in the terms checked. [Green Climate Fund (GCF) & SIDBI, 2024](https://www.greenclimate.fund/portfolio/projects/fp241)
+
+- **Which planning and budget steps come before public money is committed?** Found
+
+- The Sixteenth Finance Commission's report works through budget major head (MH) 2245, alongside its recommendation on heatwaves. [Sixteenth Finance Commission, Government of India, 2026](https://www.indiabudget.gov.in/doc/16fcvol1.pdf)
+
+#### Who holds what, as the sources name them
+
+A plan moves at the speed of the handoffs between these holders. An empty role means no one is named in the sources read.
+
+- **Bureau of Energy Efficiency**: Appliance efficiency standards
+- **Bureau of Energy Efficiency, with the states that adopt it**: Building codes
+- **Government of Delhi**: Cool-surface, shade and greening standards
+- **Government of Odisha**: Workplace heat rules
+- **India Meteorological Department**: Heat warnings and thresholds
+- **Ministry of Environment, Forest and Climate Change (Ozone Cell)**: National cooling plan
+- **Ministry of Home Affairs**: National heat plan or guideline
+- **Ministry of Labour and Employment**: Workplace heat rules
+- **Municipal Administration and Urban Development, Government of Telangana**: Cool-surface, shade and greening standards
+- **National Centre for Disease Control, Ministry of Health and Family Welfare**: Heat warnings and thresholds; Health system preparedness
+- **National Disaster Management Authority**: Cooling centres and spaces
+- **Sixteenth Finance Commission**: Heat in public budgets and disaster funds
+- **Swiss Re and ICICI Lombard (the source names them as co-designers)**: Heat insurance and risk finance
+- **Union Government (budget); the analysis is by CBGA, Greenpeace India and BARC Trust**: Heat in public budgets and disaster funds
+
+### 5. Learn: What is expected to change, and what was found?
+
+What each lever is expected to change comes from its own source; an evaluation, where one is found, is not proof of cause.
+
+- What is moving here: [the records Signals follows for India](#sg-ctx-h).
+- An open question: Where a national heat plan names who holds each lever, do warnings turn into action faster than where holders are not named? [On the learning agenda](https://beattheheat.asia/evidence-map/#q-national-handoffs).
+
+**What was read** (2026-12-09): Sources Common Shade had already checked that name India (heat action plans, health, labour, cooling, public finance, insurance and city records), the India Cooling Action Plan and NDMA's heat wave guidelines. Not a full review of laws, state rules or budgets.
+
+[Turn this into budget lines: the national workbook](https://beattheheat.asia/plan/national/?country=india) [Print two pages for India](https://beattheheat.asia/print/stage-by-stage-india/)
+
 **Open heat opportunities in India:** [Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://beattheheat.asia/opportunities/car-nrdcin-cehsc-analyst-2026/) (NRDC India; 11 December 2026); [CEEW request for proposals: insurance broker for a heat insurance pilot in Delhi and Amravati](https://beattheheat.asia/opportunities/opp-ceew-incris-heat-insurance-broker-2026/) (Council on Energy, Environment and Water (CEEW); 11 December 2026, 23:59 IST · 2 days left); [Senior Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://beattheheat.asia/opportunities/car-nrdcin-cehsc-senior-analyst-2026/) (NRDC India; 11 December 2026); [APCRDA tender: district cooling system for business entities along Seed Access Road, Amaravati (PPP)](https://beattheheat.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/) (Amaravati Capital Region Development Authority (APCRDA); 15 December 2026); and 1 more. [Heat Opportunities](https://beattheheat.asia/opportunities/?country=IN)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.

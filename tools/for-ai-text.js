@@ -81,13 +81,14 @@ const API_TOOLS = [
   ["search_finance_sources", "the documents read on the three Fund lenses (public finance, banks and regulators, private capital), with each document's kind and check"],
   ["search_system_lens_sources", "the documents read on the two system lenses (the cooling trap; food, seeds and cold chains), with each document's kind and check"],
   ["get_city_water_pulse", "modelled water figures for one covered city (rain, drying power, soil moisture, river flow), dated, with any local report; figures only, with citation and canonical_url"],
-  ["list_city_water_pulse", "the water pulse for every covered city, or one country's, alphabetical and never ranked, with citation and canonical_url"]
+  ["list_city_water_pulse", "the water pulse for every covered city, or one country's, alphabetical and never ranked, with citation and canonical_url"],
+  ["get_country_scaffold", "heat resilience stage by stage for one covered country (projections, city heat stress, levers with their checked lines and who holds the next decision), or the list of countries; never a score"]
 ];
 const API_ROUTES = [
   ["/v1/meta", "counts, licence, endpoints and caveats"], ["/v1/cities", "covered cities; /v1/cities/{id} for one profile"],
   ["/v1/solutions", "solutions, filtered by q, setting, evidence, cost and cycle"], ["/v1/cycles", "vicious cycles; /v1/cycles/{id} for one"],
   ["/v1/haps", "India heat action plans, by state and q"], ["/v1/signals", "Signals, by place, kind, status and since"],
-  ["/v1/basis-risk", "trigger levels by country or city"], ["/v1/actions", "practical actions for a setting"], ["/v1/aidmi-corpus", "AIDMI's heat issues, by q, theme, intervention and group"], ["/v1/finance-sources", "documents on public finance, banks and private capital for heat, by q, page, kind and check"], ["/v1/system-lens-sources", "documents on cooling markets and the food system under heat, by q, page, kind, check and place"], ["/v1/water/pulse.json", "the daily water pulse for every covered city, figures only"], ["/v1/openapi.json", "OpenAPI 3.1 description"]
+  ["/v1/basis-risk", "trigger levels by country or city"], ["/v1/actions", "practical actions for a setting"], ["/v1/aidmi-corpus", "AIDMI's heat issues, by q, theme, intervention and group"], ["/v1/finance-sources", "documents on public finance, banks and private capital for heat, by q, page, kind and check"], ["/v1/system-lens-sources", "documents on cooling markets and the food system under heat, by q, page, kind, check and place"], ["/v1/water/pulse.json", "the daily water pulse for every covered city, figures only"], ["/v1/country-scaffold", "covered countries; /v1/country-scaffold/{id} for one country's records, stage by stage"], ["/v1/openapi.json", "OpenAPI 3.1 description"]
 ];
 function api() {
   const a = API_STATUS, live = a.live === true && /^\d{4}-\d{2}-\d{2}$/.test(a.confirmed || "");

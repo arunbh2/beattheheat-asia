@@ -1,0 +1,40 @@
+/* Common Shade: /plan/national/ and "Heat resilience, stage by stage" on country pages (tools/build-national-scaffold.js).
+   Uses the site's tokens and the World Bank heat pages' stylesheet; only what these add is here. */
+.nhs .nhs-stage { font-size: var(--fs-18); line-height: 1.15; margin: var(--s-6) 0 var(--s-2); }
+.nhs .nhs-sub { font-size: var(--fs-16); line-height: 1.4; margin: var(--s-5) 0 var(--s-2); }
+.nhs-levers { list-style: none; padding: 0; margin: var(--s-2) 0 0; display: grid; gap: var(--s-2); }
+.nhs-levers .cs-row { margin: 0; }
+.nhs-lever__h { margin: 0; min-height: 24px; display: flex; flex-wrap: wrap; gap: var(--s-1) var(--s-2); align-items: baseline; }
+.nhs-state { font-size: var(--fs-12); font-weight: 700; text-transform: uppercase; letter-spacing: var(--label-track); line-height: 1.4; padding: 2px 8px; border: 1px solid var(--line); border-radius: 999px; background: white; color: var(--grey-700); }
+.nhs-state--found { color: var(--ink); background: var(--sand-50); }
+.nhs-cta { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s-4); border-radius: 999px; background: var(--orange); color: var(--ink); font-weight: 700; text-decoration: none; }
+.nhs-lever summary { cursor: pointer; list-style: none; padding: var(--s-1) 0; }
+.nhs-lever summary::-webkit-details-marker { display: none; }
+.nhs-lever summary::before { content: "+"; font-weight: 700; width: 1em; color: var(--grey-700); }
+.nhs-lever details[open] > summary::before { content: "\2212"; }
+.nhs-lever details[open] > summary { margin-bottom: var(--s-2); }
+@media print { .nhs-lever details > *:not(summary) { display: block; } }
+/* the workbook */
+.nhs-page .nhs-top, .nhs-page .nhs-act { margin: 0 0 var(--s-3); }
+.nhs-acts { list-style: none; padding: 0; margin: var(--s-3) 0 0; }
+.nhs-act__h { font-size: var(--fs-18); line-height: 1.15; margin: 0 0 var(--s-3); }
+.nhs-g { border: 0; padding: 0; margin: 0 0 var(--s-4); min-width: 0; }
+.nhs-g legend { font-weight: 700; font-size: var(--fs-16); padding: 0; margin-bottom: var(--s-2); }
+.nhs-f { display: grid; gap: var(--s-1); margin: 0 0 var(--s-3); }
+.nhs-f label { font-weight: 700; font-size: var(--fs-14); line-height: 1.4; }
+.nhs-f input, .nhs-f select, .nhs-f textarea { font: inherit; font-size: 16px; min-height: 44px; width: 100%; max-width: 100%; box-sizing: border-box; padding: var(--s-2); border: 1px solid var(--line-strong); border-radius: var(--r-sm); background: white; color: var(--ink); }
+.nhs-f textarea { min-height: 88px; resize: vertical; }
+.nhs-sum { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-5); margin: 0; font-size: var(--fs-14); line-height: 1.5; }
+.nhs-sum dt { font-weight: 700; }
+.nhs-sum dd { margin: 0; }
+.nhs-tools[hidden] { display: none; }
+.nhs-row { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+@media print {
+  .nhs-page .nhs-tools, .nhs-page .btn, .csn, .site-footer { display: none !important; }
+  .nhs-f input, .nhs-f select, .nhs-f textarea { border: 0; border-bottom: 1px solid var(--line-strong); border-radius: 0; min-height: 0; }
+  .nhs-page .nhs-act { break-inside: avoid; }
+}
+/* tap areas: source links sit close together in small type */
+.nhs .sol-note a { position: relative; }
+.nhs .sol-note a::after { content: ""; position: absolute; inset: -4px -2px; }
+.nhs .he-list .sol-note a { display: inline-block; min-height: 24px; line-height: 24px; }

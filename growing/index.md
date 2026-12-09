@@ -5,7 +5,7 @@ updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 158 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 159 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-158 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+159 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -139,6 +139,34 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)[The cooling trap](https://beattheheat.asia/understand/cooling-trap/)[Public finance](https://beattheheat.asia/fund/public-finance/)[Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)[Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)[Heat inside factories](https://beattheheat.asia/factory-heat/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Sustainable%20Energy%20for%20All's%20work%20on%20extreme%20heat%2C%20read%20into%20existing%20pages&ref=g-seforall-heat#way-share)
+
+Tool improved · Practical measures
+
+### Heat resilience, stage by stage, for each country, and a workbook for budget lines
+
+Added 9 December 2026 · Feature published 9 December 2026
+
+Why it matters our readingEach country page now reads Common Shade's checked records in five stages, from knowing the hazard to learning, with India and Bangladesh read lever by lever and the holder of each next decision named where a source names one. A new workbook helps city and county teams turn a heat plan into budget lines: what kind of action each is, how ready it is, its capital and running costs, who does what and how it enters the budget.
+
+- South and Southeast Asia
+
+ReviewEach record shows only when the terms it rests on were found in its source; one line is held back until then. Country-average projections and city heat-stress estimates are labelled as modelled. Nothing scores, ranks or compares countries, and the workbook calculates no return on investment.. 6 checked · 5 confirmed · 1 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** What would it take to show, for any country, how heat resilience moves from knowing the hazard to funded action, and to help a city team put its plan into a budget?
+- **The search.** 6 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 5 confirmed, and 1 could not be (1 did not respond).
+
+- **What is still open.** Lever-by-lever records for Indonesia, Nepal, the Philippines, Sri Lanka and Thailand; which agency holds each hand-off from warning to response.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-national-scaffold/link-check.json)
+
+[Open the workbook](https://beattheheat.asia/plan/national/)
+[India](https://beattheheat.asia/countries/india/)[Bangladesh](https://beattheheat.asia/countries/bangladesh/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20resilience%2C%20stage%20by%20stage%2C%20for%20each%20country%2C%20and%20a%20workbook%20for%20budget%20lines&ref=g-national-scaffold#way-share)
 
 Tool improved · Institutions and plans
 
@@ -4358,7 +4386,7 @@ Know something that would improve this? [Share evidence, experience or a correct
 
 Question opened · Evidence
 
-### A learning agenda: the questions the evidence has not yet answered (57 questions)
+### A learning agenda: the questions the evidence has not yet answered (58 questions)
 
 Added 31 October 2026 · Questions drawn from the limits studies state: dates vary; each source shows its own
 
