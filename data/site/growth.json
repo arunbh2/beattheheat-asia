@@ -7126,6 +7126,46 @@
     "/rest-without-losing-income/"
    ],
    "links": []
+  },
+  {
+   "id": "g-cooling-spaces",
+   "kind": "tool",
+   "root": "practical",
+   "added": "2026-12-09",
+   "pr": 457,
+   "title": "Community cooling spaces: a masterclass in cool hours",
+   "why": "Cooling centres can stand empty while people nearby suffer through the heat. A new guide in Act starts from what goes wrong (opening hours that miss the night, refuges that ask workers to leave their livelihood), then sets out design principles, ideas to test in parks, streets, markets and public buildings, risks, two pilots to propose and a tool for designing an experiment of your own.",
+   "places": [
+    "region"
+   ],
+   "people": [
+    "older",
+    "workers",
+    "settlements",
+    "disability"
+   ],
+   "topics": [],
+   "event": {
+    "what": "Feature published",
+    "date": "2026-12-09"
+   },
+   "review": "Each evidence line shows only when the terms it rests on were found in its source; two lines are held back until then. The principles, ideas and pilots are labelled as Common Shade's reading and proposals, not proven measures.",
+   "effort": {
+    "asked": "How does a person with no cooling at home get enough cool hours during a heatwave, especially at night, without losing income, care duties or safety?",
+    "inbox": "data/inbox/2026-12-cooling-spaces",
+    "open": "Published health outcomes from any Asian cooling-centre programme; who used a space, who did not, and why; night refuge use in Asia; vendors and night refuges in Bangladesh."
+   },
+   "pages": [
+    [
+     "/community-cooling-spaces/",
+     "Community cooling spaces"
+    ]
+   ],
+   "action": [
+    "Design a cool-hours experiment",
+    "/community-cooling-spaces/#experiment"
+   ],
+   "links": []
   }
  ]
 }

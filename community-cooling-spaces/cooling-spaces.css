@@ -1,0 +1,46 @@
+/* Common Shade: /community-cooling-spaces/ (tools/build-cooling-spaces.js). Uses the site's tokens and the World Bank
+   heat pages' stylesheet; only what this page adds is here. */
+.ccs .ccs-grid { list-style: none; padding: 0; margin: var(--s-3) 0 0; display: grid; gap: var(--s-3); grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); }
+.ccs .ccs-card, .ccs .ccs-idea { margin: 0; }
+.ccs .ccs-h3 { font-size: var(--fs-18); line-height: 1.15; margin: 0 0 var(--s-2); }
+.ccs .ccs-fam { font-size: var(--fs-18); line-height: 1.15; margin: var(--s-5) 0 0; }
+.ccs .ccs-n { display: inline-block; min-width: 1.6em; color: var(--grey-700); }
+.ccs .ccs-ask { font-family: "Newsreader", Georgia, serif; }
+.ccs .ccs-dl { margin: var(--s-2) 0 0; font-size: var(--fs-14); line-height: 1.5; }
+.ccs .ccs-dl div { margin: 0 0 var(--s-1); }
+.ccs .ccs-dl dt { display: inline; font-weight: 700; }
+.ccs .ccs-dl dt::after { content: ": "; }
+.ccs .ccs-dl dd { display: inline; margin: 0; }
+/* the 24-hour picture */
+.ccs .ccs-clock { margin: var(--s-3) 0; }
+.ccs .ccs-rows { list-style: none; padding: 0; margin: var(--s-2) 0 0; }
+.ccs .ccs-row { margin: 0 0 var(--s-3); }
+.ccs .ccs-row__name { margin: 0 0 var(--s-1); }
+.ccs .ccs-track { position: relative; height: 18px; background: white; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; }
+.ccs .ccs-track span { position: absolute; top: 0; bottom: 0; }
+.ccs .ccs-night { background: var(--sand-50); }
+.ccs .ccs-seg--open { background: var(--break); }
+.ccs .ccs-seg--alert { background: var(--amber); }
+.ccs .ccs-axis { position: relative; height: 1.5em; font-size: var(--fs-12); color: var(--grey-700); margin: 0 1.5em; }
+.ccs .ccs-axis span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+.ccs .ccs-key__sw { display: inline-block; width: 14px; height: 10px; border: 1px solid var(--line); border-radius: 2px; vertical-align: middle; }
+/* the experiment designer */
+.ccs .ccs-tool[hidden] { display: none; }
+.ccs .ccs-tool { display: grid; gap: var(--s-4); margin-top: var(--s-3); }
+@media (min-width: 960px) { .ccs .ccs-tool { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; } .ccs .ccs-out { position: sticky; top: var(--s-4); } }
+.ccs .ccs-form fieldset { border: 0; padding: 0; margin: 0 0 var(--s-4); min-width: 0; }
+.ccs .ccs-form legend { font-weight: 700; font-size: var(--fs-16); padding: 0; margin-bottom: var(--s-2); }
+.ccs .ccs-opts { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.ccs .ccs-optfam { font-size: var(--fs-12); font-weight: 700; text-transform: uppercase; letter-spacing: var(--label-track); color: var(--grey-700); margin: var(--s-3) 0 var(--s-1); }
+.ccs .ccs-opt { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 var(--s-3); border: 1px solid var(--line); border-radius: 999px; background: white; font-size: var(--fs-14); line-height: 1.4; cursor: pointer; }
+.ccs .ccs-opt input { width: 18px; height: 18px; margin: 0; accent-color: var(--orange); }
+.ccs .ccs-opt:has(input:checked) { border-color: var(--ink); background: var(--canvas); }
+.ccs .ccs-opt:has(input:disabled) { opacity: .55; cursor: not-allowed; }
+.ccs .ccs-res ul { margin: 0 0 var(--s-3); }
+.ccs .ccs-acts { margin-top: var(--s-2); }
+@media print {
+  html.ccs-print body * { visibility: hidden; }
+  html.ccs-print .ccs-out, html.ccs-print .ccs-out * { visibility: visible; }
+  html.ccs-print .ccs-out { position: absolute; left: 0; top: 0; width: 100%; }
+  html.ccs-print .ccs-acts { display: none; }
+}

@@ -1,0 +1,477 @@
+[
+ {
+  "type": "source",
+  "id": "ccs-ehp-cooling",
+  "title": "Cooling Centers and Heat Waves: Can Current Data Inform Guidance?",
+  "publisher": "Environmental Health Perspectives",
+  "year": 2023,
+  "kind": "Peer-reviewed commentary on a laboratory trial",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10234499/",
+  "expect": [
+   "core temperature was 0.8",
+   "core temperature rose to the same value as controls within only 2 h of reentering",
+   "powerful but short-lived benefits"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20250221163421/https://pmc.ncbi.nlm.nih.gov/articles/PMC10234499/"
+ },
+ {
+  "type": "source",
+  "id": "ccs-ehp-nights",
+  "title": "No Reprieve: Extreme Heat at Night Contributes to Heat Wave Mortality",
+  "publisher": "Environmental Health Perspectives",
+  "year": 2023,
+  "kind": "Research summary of a national study in Japan",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10361253/fullTextXML",
+  "expect": [
+   "national all-cause mortality increased by 9%",
+   "controlling for daily mean temperature"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261002094800/https://pmc.ncbi.nlm.nih.gov/articles/PMC10361253/"
+ },
+ {
+  "type": "source",
+  "id": "ccs-scroll-nights",
+  "title": "Summer nights were no longer as cool as they used to be",
+  "publisher": "Scroll",
+  "year": 2023,
+  "kind": "News report citing an Ahmedabad mortality study",
+  "url": "https://scroll.in/article/1049927/summer-nights-were-no-longer-as-cool-as-they-used-to-be-and-that-can-have-deadly-health-effects",
+  "expect": [
+   "substantial increase in the mortality rate at maximum temperature",
+   "both maximum and minimum temperature had adverse effects"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260910195010/https://scroll.in/article/1049927/summer-nights-were-no-longer-as-cool-as-they-used-to-be-and-that-can-have-deadly-health-effects"
+ },
+ {
+  "type": "source",
+  "id": "ccs-iied-indoor",
+  "title": "Heat inside informal settlement dwellings (pilot study)",
+  "publisher": "IIED",
+  "year": 2026,
+  "kind": "Research pilot with indoor measurements",
+  "url": "https://www.iied.org/sites/default/files/pdfs/2026-02/22697iied.pdf",
+  "expect": [
+   "could be 9oC higher than external temperatures",
+   "with heat and humidity highest at night",
+   "do not cool down, even during the night"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261209123030/https://www.iied.org/sites/default/files/pdfs/2026-02/22697iied.pdf"
+ },
+ {
+  "type": "source",
+  "id": "ccs-wur-informal",
+  "title": "Heat exposure in informal settlements",
+  "publisher": "Wageningen University and Research",
+  "year": 2022,
+  "kind": "Research paper",
+  "url": "https://edepot.wur.nl/577707",
+  "expect": [
+   "exposure tends to be enhanced during night-time compared to exposure in green and open wealthier neighbourhoods"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20221205210849/https://edepot.wur.nl/577707"
+ },
+ {
+  "type": "source",
+  "id": "ccs-hk-overnight",
+  "title": "Temporary heat shelters open",
+  "publisher": "Hong Kong Home Affairs Department",
+  "year": 2026,
+  "kind": "Government notice",
+  "url": "https://www.info.gov.hk/gia/general/202607/12/P2026071200472.htm",
+  "expect": [
+   "From 10.30pm to 8am the next day",
+   "provide bedding and a sleeping place for people in need",
+   "manned by duty attendants"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261209123122/https://www.info.gov.hk/gia/general/202607/12/P2026071200472.htm"
+ },
+ {
+  "type": "source",
+  "id": "ccs-hk-2026",
+  "title": "Temporary heat shelters open (with 2026 service enhancements)",
+  "publisher": "Hong Kong Home Affairs Department",
+  "year": 2026,
+  "kind": "Government notice",
+  "url": "https://www.info.gov.hk/gia/general/202607/01/P2026070100531.htm",
+  "expect": [
+   "strengthening the cooling and ventilation facilities",
+   "offering personal cooling items",
+   "improving the female zone"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261209123147/https://www.info.gov.hk/gia/general/202607/01/P2026070100531.htm"
+ },
+ {
+  "type": "source",
+  "id": "ccs-seoul-lodging",
+  "title": "Heat shelters by day, safe lodging on tropical nights",
+  "publisher": "Seoul Metropolitan Government Media Hub",
+  "year": 2022,
+  "kind": "City government news",
+  "url": "https://mediahub.seoul.go.kr/archives/2005076",
+  "expect": [
+   "평일 오전 9시부터 오후 6시까지",
+   "21시까지 연장쉼터로 운영",
+   "어르신과 저소득 취약계층을 위해 운영되는 무더위 야간쉼터",
+   "7~8월에 운영"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260610150536/https://mediahub.seoul.go.kr/archives/2005076"
+ },
+ {
+  "type": "source",
+  "id": "ccs-seoul-closed",
+  "title": "Eight in ten Seoul heat shelters closed on a Sunday",
+  "publisher": "The Herald Business",
+  "year": 2026,
+  "kind": "News investigation",
+  "url": "https://biz.heraldcorp.com/article/10833459",
+  "expect": [
+   "only 869, or 21.5 percent, were open that day",
+   "operate on the same schedules as the facilities that house them",
+   "senior centers that restrict access to registered members"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ccs-gangseo",
+  "title": "Gangseo District to operate 161 senior heat shelters",
+  "publisher": "Asia Economy",
+  "year": 2026,
+  "kind": "News report of district figures",
+  "url": "https://view.asiae.co.kr/en/article/2026072807531043764",
+  "expect": [
+   "285 overnight emergency stays were provided for seniors"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ccs-bkk-hours",
+  "title": "Bangkok to open 250+ cooling centers during peak heat season",
+  "publisher": "Thailand Public Relations Department",
+  "year": 2026,
+  "kind": "Government news",
+  "url": "https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/483306",
+  "expect": [
+   "between 10.00 and 15.00 hr",
+   "across 50 districts"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260311074251/https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/483306"
+ },
+ {
+  "type": "source",
+  "id": "ccs-bkk-visits",
+  "title": "Bangkok cooling centres draw 59,000 visits in two weeks, says BMA",
+  "publisher": "Nation Thailand",
+  "year": 2026,
+  "kind": "News report of city figures",
+  "url": "https://www.nationthailand.com/thailand/bangkok/40064738",
+  "expect": [
+   "more than 59,000 people used cooling centres in the first two weeks",
+   "the BMA operates 313 cooling centres",
+   "272 heat relief points have also been set up in public parks, 15-minute parks and temples"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260513155858/https://www.nationthailand.com/thailand/bangkok/40064738"
+ },
+ {
+  "type": "source",
+  "id": "ccs-bkk-water",
+  "title": "Bangkok deploying cooling spots as summer heat intensifies",
+  "publisher": "Nation Thailand",
+  "year": 2026,
+  "kind": "News report",
+  "url": "https://www.nationthailand.com/thailand/bangkok/40063410",
+  "expect": [
+   "over 2,800 drinking water stations"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260812111428/https://www.nationthailand.com/thailand/bangkok/40063410"
+ },
+ {
+  "type": "source",
+  "id": "ccs-vancouver",
+  "title": "Staying cool: experiences and challenges using cooling centres in Metro Vancouver",
+  "publisher": "Environmental Research: Health",
+  "year": 2025,
+  "kind": "Peer-reviewed interview study",
+  "url": "https://heathealth.info/wp-content/uploads/Yoon_2025_Environ._Res.__Health_3_015011.pdf",
+  "expect": [
+   "places close at nine o'clock at night",
+   "That's when the heat hits you",
+   "concerns over safety, hygiene, stigma, lack of information"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20251018210410/https://heathealth.info/wp-content/uploads/Yoon_2025_Environ._Res.__Health_3_015011.pdf"
+ },
+ {
+  "type": "source",
+  "id": "ccs-mmwr",
+  "title": "Assessment of awareness, use, and access barriers to cooling centers in Maricopa County, Arizona",
+  "publisher": "CDC Morbidity and Mortality Weekly Report",
+  "year": 2025,
+  "kind": "Public health survey",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12021073/fullTextXML",
+  "expect": [
+   "Lack of transportation to centers was the most common barrier to use",
+   "There is nowhere to store my belongings"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261203233417/https://www.cdc.gov/mmwr/volumes/74/wr/mm7414a4.htm"
+ },
+ {
+  "type": "source",
+  "id": "ccs-delhi-hap-shelters",
+  "title": "Good measures, poor implementation, no legal teeth: can Delhi's heat action plan face the heat?",
+  "publisher": "Newslaundry",
+  "year": 2025,
+  "kind": "News report quoting the plan",
+  "url": "https://www.newslaundry.com/2025/04/25/good-measures-poor-implementation-no-legal-teeth-can-delhis-heat-action-plan-face-the-heat",
+  "expect": [
+   "night shelters stay open all day for the migratory population during a heat alert"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260311200315/https://www.newslaundry.com/2025/04/25/good-measures-poor-implementation-no-legal-teeth-can-delhis-heat-action-plan-face-the-heat"
+ },
+ {
+  "type": "source",
+  "id": "ccs-delhi-shelters-tin",
+  "title": "Delhi's night shelters fail to bring respite to homeless as heatwaves make way for humid heat",
+  "publisher": "Down To Earth",
+  "year": 2024,
+  "kind": "News report",
+  "url": "https://www.downtoearth.org.in/amp/story/governance/delhis-night-shelters-fail-to-bring-respite-to-homeless-as-heatwaves-now-make-way-for-deadlier-humid-heat",
+  "expect": [
+   "they trap heat inside and fans or coolers fail to cool down the rooms"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20240702090553/https://www.downtoearth.org.in/amp/story/governance/delhis-night-shelters-fail-to-bring-respite-to-homeless-as-heatwaves-now-make-way-for-deadlier-humid-heat"
+ },
+ {
+  "type": "source",
+  "id": "ccs-ahd-roofs",
+  "title": "Cool roof technologies and indoor temperature in Ahmedabad slum households",
+  "publisher": "Indian Journal of Occupational and Environmental Medicine",
+  "year": 2020,
+  "kind": "Peer-reviewed measurement study",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/",
+  "expect": [
+   "solar reflective paint-coated roof",
+   "lower than the uncoated tin roof"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260510024613/https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/"
+ },
+ {
+  "type": "source",
+  "id": "ccs-fans-older",
+  "title": "Fans not enough for elderly in heat waves",
+  "publisher": "Griffith University (on a 2024 JAMA trial)",
+  "year": 2025,
+  "kind": "Research summary of a laboratory trial",
+  "url": "https://www.sciencedaily.com/releases/2025/01/250131110453.htm",
+  "expect": [
+   "participants were unaffected by fan use",
+   "36 degrees Celsius with 45 percent relative humidity"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260613024310/https://sciencedaily.com/releases/2025/01/250131110453.htm"
+ },
+ {
+  "type": "source",
+  "id": "ccs-wet-shirt",
+  "title": "Keeping older individuals cool in hot and moderately humid conditions: wetted clothing with and without an electric fan",
+  "publisher": "Journal of Applied Physiology",
+  "year": 2020,
+  "kind": "Peer-reviewed laboratory study",
+  "url": "https://doi.org/10.1152/japplphysiol.00786.2019",
+  "expect": [
+   "wearing a water-soaked t-shirt without, but not with, electric fan use"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ccs-wiego-pb34",
+  "title": "Policy Brief 34: street vendors and extreme heat in Delhi",
+  "publisher": "WIEGO",
+  "year": 2026,
+  "kind": "Policy brief",
+  "url": "https://www.wiego.org/wp-content/uploads/2026/02/WIEGO-Policy-Brief-34.pdf",
+  "expect": [
+   "heat protection (shade, water, rest spaces) absent from vending zone planning"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260506093932/https://www.wiego.org/wp-content/uploads/2026/02/WIEGO-Policy-Brief-34.pdf"
+ },
+ {
+  "type": "source",
+  "id": "ccs-gp-heat",
+  "title": "Heat Havoc: street vendors and extreme heat",
+  "publisher": "Greenpeace India and the National Hawkers Federation",
+  "year": 2024,
+  "kind": "Survey report",
+  "url": "https://greenpeace.org/static/planet4-india-stateless/2024/06/09966a5b-heat-havoc_website_use.pdf",
+  "expect": [
+   "take refuge in shaded areas, preferably those with trees, when not attending to customers"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260616162647/https://www.greenpeace.org/static/planet4-india-stateless/2024/06/09966a5b-heat-havoc_website_use.pdf"
+ },
+ {
+  "type": "source",
+  "id": "ccs-leaflet-audit",
+  "title": "Auditing Delhi's heat action plan: a ground study, part II",
+  "publisher": "The Leaflet",
+  "year": 2026,
+  "kind": "Ground and RTI audit",
+  "url": "https://theleaflet.in/amp/story/governance-and-policy/auditing-delhis-heat-action-plan-a-ground-study-part-ii",
+  "expect": [
+   "Each assumes that a worker can stop, travel to a listed location, wait there",
+   "Almost no one the Action Plan claims to protect can do this",
+   "Of the 70 workers we interviewed, 68 had received no protective equipment"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260921054009/https://theleaflet.in/amp/story/governance-and-policy/auditing-delhis-heat-action-plan-a-ground-study-part-ii"
+ },
+ {
+  "type": "source",
+  "id": "ccs-adelante",
+  "title": "Rest, shade, hydration and hygiene for the prevention of kidney injuries and inflammation in a Nicaraguan sugarcane worker cohort",
+  "publisher": "Occupational and Environmental Medicine",
+  "year": 2025,
+  "kind": "Peer-reviewed intervention cohort",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12421119/fullTextXML",
+  "expect": [
+   "1044 workers were followed",
+   "progressively longer and more frequent rest periods with improved access to shade and hydration",
+   "21% in H1 to 1% in H4"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ccs-shelter-sim",
+  "title": "Evaluating indoor thermal resilience of passive and low-power cooling shelters for outdoor workers in India",
+  "publisher": "Building Simulation",
+  "year": 2025,
+  "kind": "Peer-reviewed simulation study",
+  "url": "https://eta-publications.lbl.gov/publications/evaluating-indoor-thermal-resilience",
+  "expect": [
+   "by 22% and 21%, respectively",
+   "reduce the indoor WBGT by 8 to 10"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ccs-jodhpur-station",
+  "title": "Jodhpur, India unveils a net-zero public cooling station",
+  "publisher": "NRDC",
+  "year": 2024,
+  "kind": "Programme report with monitoring",
+  "url": "https://www.nrdc.org/bio/vijay-limaye/jodhpur-india-unveils-its-first-net-zero-cooling-station",
+  "expect": [
+   "lower than the ambient temperatures during peak hours",
+   "when the cooling station was 12"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260929182219/https://www.nrdc.org/bio/vijay-limaye/jodhpur-india-unveils-its-first-net-zero-cooling-station"
+ },
+ {
+  "type": "source",
+  "id": "ccs-portable-shelter",
+  "title": "How an innovative portable shelter could help India's outdoor workers beat the heat",
+  "publisher": "Associated Press",
+  "year": 2025,
+  "kind": "News report",
+  "url": "https://www.ksat.com/health/2025/06/07/how-an-innovative-portable-shelter-could-help-indias-outdoor-workers-beat-the-heat/",
+  "expect": [
+   "The shelter costs about $175",
+   "the shelter for up to four people can be installed on outdoor walls"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261121184606/https://www.ksat.com/health/2025/06/07/how-an-innovative-portable-shelter-could-help-indias-outdoor-workers-beat-the-heat/"
+ },
+ {
+  "type": "source",
+  "id": "ccs-blr-kits",
+  "title": "Cooling kits help Bengaluru workers combat heat stress",
+  "publisher": "Citizen Matters",
+  "year": 2025,
+  "kind": "News report of a pilot",
+  "url": "https://citizenmatters.in/cooling-kits-help-bengaluru-workers-combat-heat-stress/",
+  "expect": [
+   "The team audited Indira canteens, public schools, anganwadis",
+   "mustering points"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261012174006/https://citizenmatters.in/cooling-kits-help-bengaluru-workers-combat-heat-stress/"
+ },
+ {
+  "type": "source",
+  "id": "ccs-sewa-ilo",
+  "title": "SEWA's journey towards climate resilience",
+  "publisher": "International Labour Organization",
+  "year": 2026,
+  "kind": "Case study",
+  "url": "https://social-justice-coalition.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final%20-%20ILO%20Case%20Study%20.pdf",
+  "expect": [
+   "No payouts triggered",
+   "Insurance triggers were met for 46,339 members (93 per cent of enrolled)",
+   "Insurance alone cannot meet the complex and evolving risks facing informal workers"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261025014727/https://social-justice-coalition.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final%20-%20ILO%20Case%20Study%20.pdf"
+ },
+ {
+  "type": "source",
+  "id": "ccs-karachi-2024",
+  "title": "Sindh government sets up 77 heatwave relief centres and camps in Karachi",
+  "publisher": "The Express Tribune",
+  "year": 2024,
+  "kind": "News report of a government announcement",
+  "url": "https://tribune.com.pk/story/2474100/entertainment",
+  "expect": [
+   "77 heatwave relief centres and camps"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ccs-karachi-2026",
+  "title": "Heatwave camps set up across city",
+  "publisher": "Dawn",
+  "year": 2026,
+  "kind": "News report of a government order",
+  "url": "https://www.dawn.com/news/1997024",
+  "expect": [
+   "cold drinking water, ORS, shaded areas, wet towels, and first aid"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261209123527/https://www.dawn.com/news/1997024"
+ },
+ {
+  "type": "source",
+  "id": "ccs-bcn",
+  "title": "Climate shelters network",
+  "publisher": "Barcelona City Council",
+  "year": 2026,
+  "kind": "City government page",
+  "url": "https://www.barcelona.cat/barcelona-pel-clima/en/specific-actions/climate-shelters-network",
+  "expect": [
+   "Most of them are open all year round"
+  ],
+  "note": "Staged for the community cooling spaces guide, to check the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261207004953/https://www.barcelona.cat/barcelona-pel-clima/en/specific-actions/climate-shelters-network"
+ }
+]
