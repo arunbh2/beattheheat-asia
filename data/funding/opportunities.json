@@ -1372,6 +1372,166 @@
      "IRDAI-registered insurance broker"
     ]
    ]
+  },
+  {
+   "id": "opp-plos-climate-heat-health-2026",
+   "title": "Call for submissions: heat and health (PLOS Climate)",
+   "org": null,
+   "employer": "PLOS Climate (call shared by the Global Heat Health Information Network)",
+   "network_id": "ghhin",
+   "programme": null,
+   "round": "2026",
+   "type": "contribution-call",
+   "instrument": "none",
+   "asia": false,
+   "purpose": {
+    "text": "Research articles on heat and health, including the impacts of extreme heat events, heat resilience in healthcare systems, and heat-health alerts and early warning systems.",
+    "src": "plos-climate-heat-call",
+    "term": "Impacts of extreme heat events"
+   },
+   "relevance": {
+    "label": "explicit",
+    "why": "Heat and health is the subject of the call."
+   },
+   "relevance_evidence": {
+    "text": "Heat resilience in healthcare systems",
+    "src": "plos-climate-heat-call",
+    "term": "Heat resilience in healthcare systems"
+   },
+   "eligibility": {
+    "text": "Researchers submitting to the journal; the call notes fee support for authors in Research4Life countries.",
+    "src": "plos-climate-heat-call",
+    "term": "Research4Life",
+    "applicants": [
+     "research"
+    ],
+    "requires": []
+   },
+   "geography": {
+    "text": "Open to research from anywhere.",
+    "src": "plos-climate-heat-call",
+    "term": "heat and health",
+    "countries": [
+     "GLOBAL"
+    ]
+   },
+   "deadlines": [],
+   "deadline_history": [],
+   "stated_status": "open",
+   "note": "A call for journal articles, not funding or paid work. No closing date is published.",
+   "official_url": "https://heathealth.info/resources/plos-climate-call-for-submissions-on-heat-and-health/",
+   "access": [
+    "open-call"
+   ],
+   "topics": [
+    "health"
+   ],
+   "activities": [
+    "research"
+   ],
+   "first_seen": "2026-12-09",
+   "sources": [
+    "plos-climate-heat-call"
+   ],
+   "core": [
+    [
+     "plos-climate-heat-call",
+     "PLOS Climate"
+    ],
+    [
+     "plos-climate-heat-call",
+     "Impacts of extreme heat events"
+    ]
+   ]
+  },
+  {
+   "id": "opp-liveability-cool-earth-2027",
+   "title": "The Liveability Challenge 2027: Cool Earth",
+   "org": null,
+   "employer": "The Liveability Challenge (Temasek Foundation)",
+   "network_id": "temasektrust",
+   "programme": null,
+   "round": "2027",
+   "type": "prize",
+   "instrument": "grant",
+   "asia": true,
+   "purpose": {
+    "text": "Solutions on the Cool Earth track, which the challenge describes as being about heat.",
+    "src": "liveability-cool-earth",
+    "term": "Cool Earth"
+   },
+   "relevance": {
+    "label": "explicit",
+    "why": "The Cool Earth track is about heat."
+   },
+   "relevance_evidence": {
+    "text": "Cool Earth",
+    "src": "liveability-cool-earth",
+    "term": "heat"
+   },
+   "eligibility": {
+    "text": "Projects that apply to Southeast Asia.",
+    "src": "liveability-cool-earth",
+    "term": "Southeast Asia",
+    "applicants": [
+     "company",
+     "ngo",
+     "research"
+    ]
+   },
+   "geography": {
+    "text": "Southeast Asia.",
+    "src": "liveability-cool-earth",
+    "term": "Southeast Asia",
+    "countries": [
+     "ASIA"
+    ]
+   },
+   "deadlines": [
+    {
+     "stage": "Application",
+     "date": "2027-02-12",
+     "wording": "12 February 2027",
+     "src": "liveability-cool-earth",
+     "term": "12 February 2027"
+    }
+   ],
+   "deadline_history": [],
+   "stated_status": "open",
+   "note": "Funding as the challenge publishes it: up to S$1 million for each top entry.",
+   "official_url": "https://www.theliveabilitychallenge.org/cool-earth",
+   "access": [
+    "periodic-call"
+   ],
+   "topics": [
+    "cooling"
+   ],
+   "activities": [
+    "pilots"
+   ],
+   "first_seen": "2026-12-09",
+   "sources": [
+    "liveability-cool-earth",
+    "liveability-home"
+   ],
+   "core": [
+    [
+     "liveability-cool-earth",
+     "Cool Earth"
+    ],
+    [
+     "liveability-cool-earth",
+     "12 February 2027"
+    ],
+    [
+     "liveability-cool-earth",
+     "Southeast Asia"
+    ],
+    [
+     "liveability-home",
+     "Temasek Foundation"
+    ]
+   ]
   }
  ]
 }
