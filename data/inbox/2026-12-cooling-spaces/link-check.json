@@ -1,0 +1,165 @@
+{
+ "_terms": {
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10234499/": {
+   "core temperature was 0.8": true,
+   "core temperature rose to the same value as controls within only 2 h of reentering": true,
+   "powerful but short-lived benefits": true
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10361253/": {
+   "national all-cause mortality increased by 9%": false,
+   "controlling for daily mean temperature": false
+  },
+  "https://scroll.in/article/1049927/summer-nights-were-no-longer-as-cool-as-they-used-to-be-and-that-can-have-deadly-health-effects": {
+   "substantial increase in the mortality rate at maximum temperature": true,
+   "both maximum and minimum temperature had adverse effects": true
+  },
+  "https://www.iied.org/sites/default/files/pdfs/2026-02/22697iied.pdf": {
+   "could be 9oC higher than external temperatures": true,
+   "with heat and humidity highest at night": true,
+   "do not cool down, even during the night": true
+  },
+  "https://edepot.wur.nl/577707": {
+   "exposure tends to be enhanced during night-time compared to exposure in green and open wealthier neighbourhoods": true
+  },
+  "https://www.info.gov.hk/gia/general/202607/12/P2026071200472.htm": {
+   "From 10.30pm to 8am the next day": true,
+   "provide bedding and a sleeping place for people in need": true,
+   "manned by duty attendants": true
+  },
+  "https://www.info.gov.hk/gia/general/202607/01/P2026070100531.htm": {
+   "strengthening the cooling and ventilation facilities": true,
+   "offering personal cooling items": true,
+   "improving the female zone": true
+  },
+  "https://mediahub.seoul.go.kr/archives/2005076": {
+   "평일 오전 9시부터 오후 6시까지": true,
+   "21시까지 연장쉼터로 운영": true,
+   "어르신과 저소득 취약계층을 위해 운영되는 무더위 야간쉼터": true,
+   "7~8월에 운영": true
+  },
+  "https://biz.heraldcorp.com/article/10833459": {
+   "only 869, or 21.5 percent, were open that day": true,
+   "operate on the same schedules as the facilities that house them": true,
+   "senior centers that restrict access to registered members": true
+  },
+  "https://view.asiae.co.kr/en/article/2026072807531043764": {
+   "285 overnight emergency stays were provided for seniors": true
+  },
+  "https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/483306": {
+   "between 10.00 and 15.00 hr": true,
+   "across 50 districts": true
+  },
+  "https://www.nationthailand.com/thailand/bangkok/40064738": {
+   "more than 59,000 people used cooling centres in the first two weeks": true,
+   "the BMA operates 313 cooling centres": true,
+   "272 heat relief points have also been set up in public parks, 15-minute parks and temples": true
+  },
+  "https://www.nationthailand.com/thailand/bangkok/40063410": {
+   "over 2,800 drinking water stations": true
+  },
+  "https://heathealth.info/wp-content/uploads/Yoon_2025_Environ._Res.__Health_3_015011.pdf": {
+   "places close at nine o'clock at night": true,
+   "That's when the heat hits you": true,
+   "concerns over safety, hygiene, stigma, lack of information": true
+  },
+  "https://www.cdc.gov/mmwr/volumes/74/wr/mm7414a4.htm": {
+   "Lack of transportation to centers was the most common barrier to use": false,
+   "There is nowhere to store my belongings": false
+  },
+  "https://www.newslaundry.com/2025/04/25/good-measures-poor-implementation-no-legal-teeth-can-delhis-heat-action-plan-face-the-heat": {
+   "night shelters stay open all day for the migratory population during a heat alert": true
+  },
+  "https://www.downtoearth.org.in/amp/story/governance/delhis-night-shelters-fail-to-bring-respite-to-homeless-as-heatwaves-now-make-way-for-deadlier-humid-heat": {
+   "they trap heat inside and fans or coolers fail to cool down the rooms": true
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/": {
+   "solar reflective paint-coated roof": true,
+   "lower than the uncoated tin roof": true
+  },
+  "https://www.sciencedaily.com/releases/2025/01/250131110453.htm": {
+   "participants were unaffected by fan use": true,
+   "36 degrees Celsius with 45 percent relative humidity": true
+  },
+  "https://doi.org/10.1152/japplphysiol.00786.2019": {
+   "wearing a water-soaked t-shirt without, but not with, electric fan use": true
+  },
+  "https://www.wiego.org/wp-content/uploads/2026/02/WIEGO-Policy-Brief-34.pdf": {
+   "heat protection (shade, water, rest spaces) absent from vending zone planning": true
+  },
+  "https://greenpeace.org/static/planet4-india-stateless/2024/06/09966a5b-heat-havoc_website_use.pdf": {
+   "take refuge in shaded areas, preferably those with trees, when not attending to customers": true
+  },
+  "https://theleaflet.in/amp/story/governance-and-policy/auditing-delhis-heat-action-plan-a-ground-study-part-ii": {
+   "Each assumes that a worker can stop, travel to a listed location, wait there": true,
+   "Almost no one the Action Plan claims to protect can do this": true,
+   "Of the 70 workers we interviewed, 68 had received no protective equipment": true
+  },
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12421119/": {
+   "1044 workers were followed": false,
+   "progressively longer and more frequent rest periods with improved access to shade and hydration": false,
+   "21% in H1 to 1% in H4": false
+  },
+  "https://eta-publications.lbl.gov/publications/evaluating-indoor-thermal-resilience": {
+   "by 22% and 21%, respectively": true,
+   "reduce the indoor WBGT by 8 to 10": true
+  },
+  "https://www.nrdc.org/bio/vijay-limaye/jodhpur-india-unveils-its-first-net-zero-cooling-station": {
+   "lower than the ambient temperatures during peak hours": true,
+   "when the cooling station was 12": true
+  },
+  "https://www.ksat.com/health/2025/06/07/how-an-innovative-portable-shelter-could-help-indias-outdoor-workers-beat-the-heat/": {
+   "The shelter costs about $175": true,
+   "the shelter for up to four people can be installed on outdoor walls": true
+  },
+  "https://citizenmatters.in/cooling-kits-help-bengaluru-workers-combat-heat-stress/": {
+   "The team audited Indira canteens, public schools, anganwadis": true,
+   "mustering points": true
+  },
+  "https://social-justice-coalition.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final%20-%20ILO%20Case%20Study%20.pdf": {
+   "No payouts triggered": true,
+   "Insurance triggers were met for 46,339 members (93 per cent of enrolled)": true,
+   "Insurance alone cannot meet the complex and evolving risks facing informal workers": true
+  },
+  "https://tribune.com.pk/story/2474100/entertainment": {
+   "77 heatwave relief centres and camps": true
+  },
+  "https://www.dawn.com/news/1997024": {
+   "cold drinking water, ORS, shaded areas, wet towels, and first aid": false
+  },
+  "https://www.barcelona.cat/barcelona-pel-clima/en/specific-actions/climate-shelters-network": {
+   "Most of them are open all year round": true
+  }
+ },
+ "https://pmc.ncbi.nlm.nih.gov/articles/PMC10234499/": "OK",
+ "https://pmc.ncbi.nlm.nih.gov/articles/PMC10361253/": "OK",
+ "https://scroll.in/article/1049927/summer-nights-were-no-longer-as-cool-as-they-used-to-be-and-that-can-have-deadly-health-effects": "OK",
+ "https://www.iied.org/sites/default/files/pdfs/2026-02/22697iied.pdf": "OK",
+ "https://edepot.wur.nl/577707": "OK",
+ "https://www.info.gov.hk/gia/general/202607/12/P2026071200472.htm": "OK",
+ "https://www.info.gov.hk/gia/general/202607/01/P2026070100531.htm": "OK",
+ "https://mediahub.seoul.go.kr/archives/2005076": "OK",
+ "https://biz.heraldcorp.com/article/10833459": "OK",
+ "https://view.asiae.co.kr/en/article/2026072807531043764": "OK",
+ "https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/483306": "OK",
+ "https://www.nationthailand.com/thailand/bangkok/40064738": "OK",
+ "https://www.nationthailand.com/thailand/bangkok/40063410": "OK",
+ "https://heathealth.info/wp-content/uploads/Yoon_2025_Environ._Res.__Health_3_015011.pdf": "OK",
+ "https://www.cdc.gov/mmwr/volumes/74/wr/mm7414a4.htm": "BLOCKED",
+ "https://www.newslaundry.com/2025/04/25/good-measures-poor-implementation-no-legal-teeth-can-delhis-heat-action-plan-face-the-heat": "OK",
+ "https://www.downtoearth.org.in/amp/story/governance/delhis-night-shelters-fail-to-bring-respite-to-homeless-as-heatwaves-now-make-way-for-deadlier-humid-heat": "OK",
+ "https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/": "OK",
+ "https://www.sciencedaily.com/releases/2025/01/250131110453.htm": "OK",
+ "https://doi.org/10.1152/japplphysiol.00786.2019": "BLOCKED",
+ "https://www.wiego.org/wp-content/uploads/2026/02/WIEGO-Policy-Brief-34.pdf": "OK",
+ "https://greenpeace.org/static/planet4-india-stateless/2024/06/09966a5b-heat-havoc_website_use.pdf": "REDIRECT",
+ "https://theleaflet.in/amp/story/governance-and-policy/auditing-delhis-heat-action-plan-a-ground-study-part-ii": "OK",
+ "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12421119/": "REDIRECT",
+ "https://eta-publications.lbl.gov/publications/evaluating-indoor-thermal-resilience": "OK",
+ "https://www.nrdc.org/bio/vijay-limaye/jodhpur-india-unveils-its-first-net-zero-cooling-station": "OK",
+ "https://www.ksat.com/health/2025/06/07/how-an-innovative-portable-shelter-could-help-indias-outdoor-workers-beat-the-heat/": "OK",
+ "https://citizenmatters.in/cooling-kits-help-bengaluru-workers-combat-heat-stress/": "OK",
+ "https://social-justice-coalition.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final%20-%20ILO%20Case%20Study%20.pdf": "OK",
+ "https://tribune.com.pk/story/2474100/entertainment": "OK",
+ "https://www.dawn.com/news/1997024": "BLOCKED",
+ "https://www.barcelona.cat/barcelona-pel-clima/en/specific-actions/climate-shelters-network": "OK"
+}
