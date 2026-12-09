@@ -249,13 +249,13 @@
    "one percent": false
   },
   "https://nrb.org.np/red/corporate-social-responsibility-in-nepalese-banking-industry": {
-   "corporate social responsibility": true,
+   "corporate social responsibility": false,
    "one percent": false,
-   "1 percent": true,
-   "net profit": true,
-   "banks": true,
-   "Nepal Rastra Bank": true,
-   "disaster": true
+   "1 percent": false,
+   "net profit": false,
+   "banks": false,
+   "Nepal Rastra Bank": false,
+   "disaster": false
   },
   "https://ekantipur.com/news/2025/07/17/en/industries-and-commercial-companies-cannot-spend-csr-funds-on-their-own-42-30.html": {
    "CSR": false,
@@ -377,22 +377,22 @@
    "Pasal 74": false
   },
   "https://jdih.kemenkeu.go.id/fulltext/2012/47tahun2012pp.htm": {
-   "Tanggung Jawab Sosial dan Lingkungan": false,
-   "sumber daya alam": false,
-   "rencana kerja tahunan": false,
-   "kepatutan dan kewajaran": false,
-   "biaya Perseroan": false,
-   "laporan tahunan": false,
-   "sanksi": false,
-   "penghargaan": false
+   "Tanggung Jawab Sosial dan Lingkungan": true,
+   "sumber daya alam": true,
+   "rencana kerja tahunan": true,
+   "kepatutan dan kewajaran": true,
+   "biaya Perseroan": true,
+   "laporan tahunan": true,
+   "sanksi": true,
+   "penghargaan": true
   },
   "https://jdih.kemenkeu.go.id/fulltext/2007/40tahun2007uu.htm": {
-   "Tanggung Jawab Sosial dan Lingkungan": false,
-   "Pasal 74": false,
-   "sumber daya alam": false,
-   "kepatutan dan kewajaran": false,
-   "biaya Perseroan": false,
-   "sanksi": false
+   "Tanggung Jawab Sosial dan Lingkungan": true,
+   "Pasal 74": true,
+   "sumber daya alam": true,
+   "kepatutan dan kewajaran": true,
+   "biaya Perseroan": true,
+   "sanksi": true
   },
   "https://peraturan.bpk.go.id/Details/39965/uu-no-40-tahun-2007": {
    "40": false,
@@ -600,7 +600,42 @@
    "CSR-DIW": true,
    "Department of Industrial Works": false,
    "social responsibility": true
-  }
+  },
+  "https://www.thedailystar.net/business/news/lenders-asked-file-annual-csr-budget-feb-3981751": {
+   "CSR": true,
+   "budget": true,
+   "February": true,
+   "Bangladesh Bank": true,
+   "climate risk fund": false,
+   "Climate Risk Fund": false,
+   "10 percent": false,
+   "education": true,
+   "health": true,
+   "disaster": false
+  },
+  "https://toolsfortransformation.net/wp-content/uploads/2017/05/PP_NO_47_2012-tanggungjawab-sosial-dan-lingkungan-PT-1.pdf": {
+   "Tanggung Jawab Sosial dan Lingkungan": false,
+   "sumber daya alam": false,
+   "rencana kerja tahunan": false,
+   "kepatutan dan kewajaran": false,
+   "biaya Perseroan": false,
+   "laporan tahunan": false,
+   "Rapat Umum Pemegang Saham": false,
+   "sanksi": false,
+   "penghargaan": false,
+   "Pasal 74": false
+  },
+  "https://leap.unep.org/en/countries/ph/national-legislation/denr-administrative-order-no-2010-21-revised-implementing-rules": {
+   "Social Development and Management Program": false,
+   "SDMP": false,
+   "1.5%": false,
+   "one and a half percent": false,
+   "operating cost": false,
+   "host and neighboring communities": false,
+   "Administrative Order": true,
+   "2010-21": true
+  },
+  "one-fifth": {}
  },
  "https://www.mca.gov.in/Ministry/pdf/CSRAmendmentRules_22012021.pdf": "BLOCKED",
  "https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf": "OK",
@@ -620,7 +655,7 @@
  "https://kathmandupost.com/national/2025/07/09/csr-must-benefit-the-poor-not-private-interests-says-supreme-court": "OK",
  "https://kathmandupost.com/money/2026/05/27/private-sector-opposes-government-plan-to-centralise-csr-funds": "OK",
  "https://kathmandupost.com/columns/2026/10/08/time-to-move-beyond-ceremonial-csr-for-the-private-sector-s-greater-development-engagement": "OK",
- "https://nrb.org.np/red/corporate-social-responsibility-in-nepalese-banking-industry": "REDIRECT",
+ "https://nrb.org.np/red/corporate-social-responsibility-in-nepalese-banking-industry": "FAIL",
  "https://ekantipur.com/news/2025/07/17/en/industries-and-commercial-companies-cannot-spend-csr-funds-on-their-own-42-30.html": "BLOCKED",
  "https://leap.unep.org/en/countries/np/national-legislation/industrial-enterprises-act-2076-2019-2020": "OK",
  "https://thefinancialexpress.com.bd/trade/bangladesh-bank-issues-new-csr-guideline-1641869973": "BLOCKED",
@@ -633,8 +668,8 @@
  "https://www.bb.org.bd//pub/quaterly/greenbanking/SF_Report_march_26.pdf": "OK",
  "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/bangladesh-ifrs-profile.pdf": "OK",
  "https://peraturan.go.id/files/pp47-2012bt.pdf": "FAIL",
- "https://jdih.kemenkeu.go.id/fulltext/2012/47tahun2012pp.htm": "FAIL",
- "https://jdih.kemenkeu.go.id/fulltext/2007/40tahun2007uu.htm": "FAIL",
+ "https://jdih.kemenkeu.go.id/fulltext/2012/47tahun2012pp.htm": "OK",
+ "https://jdih.kemenkeu.go.id/fulltext/2007/40tahun2007uu.htm": "OK",
  "https://peraturan.bpk.go.id/Details/39965/uu-no-40-tahun-2007": "BLOCKED",
  "https://www.indonesia-investments.com/business/foreign-investment/company-law-indonesia/item8311": "OK",
  "https://csr.medan.go.id/dokumen/pp_47.pdf": "BLOCKED",
@@ -659,5 +694,9 @@
  "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/thailand-ifrs-snapshot.pdf": "OK",
  "https://www.sec.or.th/cgthailand/EN/Pages/RESOURCES/CSR.aspx": "BLOCKED",
  "https://greenindustry.diw.go.th/webgi/wp-content/uploads/2022/05/Brochrure_eng.pdf": "OK",
- "https://nationthailand.com/sustaination/40040561": "REDIRECT"
+ "https://nationthailand.com/sustaination/40040561": "REDIRECT",
+ "https://www.thedailystar.net/business/news/lenders-asked-file-annual-csr-budget-feb-3981751": "OK",
+ "https://toolsfortransformation.net/wp-content/uploads/2017/05/PP_NO_47_2012-tanggungjawab-sosial-dan-lingkungan-PT-1.pdf": "REDIRECT",
+ "https://leap.unep.org/en/countries/ph/national-legislation/denr-administrative-order-no-2010-21-revised-implementing-rules": "OK",
+ "one-fifth": "FAIL"
 }
