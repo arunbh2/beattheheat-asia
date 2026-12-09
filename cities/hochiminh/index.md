@@ -140,13 +140,13 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 70.4 mm Modelled for one point; showers vary from street to street.
+- **Rain in the last 30 days:** 68.2 mm Modelled for one point; showers vary from street to street.
 - **Reference evapotranspiration, last 7 days:** 28.6 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
 - **Highest vapour pressure deficit, last 7 days:** 2.9 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
-- **Soil moisture in the top metre:** 0.354 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** 0.69 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
+- **Soil moisture in the top metre:** 0.35 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- **River flow at the nearest model river cell:** 0.56 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 7 December 2026; soil moisture for 7 December 2026 (it is published a few days behind); river flow for 8 December 2026.
+Weather to 8 December 2026; soil moisture for 8 December 2026 (it is published a few days behind); river flow for 9 December 2026.
 
 What these figures are not
 
