@@ -360,10 +360,10 @@
    "closed": false
   },
   "https://earthonfoundation.org/greenovation-urban-climate-resilience-challenge/": {
-   "2026": false,
-   "Greenovation": false,
-   "apply": false,
-   "applications": false,
+   "2026": true,
+   "Greenovation": true,
+   "apply": true,
+   "applications": true,
    "closed": false
   },
   "https://www.socialalpha.org/techtonic-innovations-in-clean-energy-2026/": {
@@ -479,9 +479,9 @@
    "closed": true
   },
   "https://10across.org/10xprize/": {
-   "2026": false,
-   "PRIZE": false,
-   "apply": false,
+   "2026": true,
+   "PRIZE": true,
+   "apply": true,
    "applications": false,
    "closed": false
   },
@@ -752,7 +752,7 @@
  "https://www.theliveabilitychallenge.org/": "OK",
  "https://efficiencyforaccess.org/updates/global-leap-awards-announces-winners-and-finalists-of-the-2022-off-grid-cold-chain-challenge/": "OK",
  "https://www.wri.org/initiatives/keep-cool-innovation-challenge-cool-solutions-warming-world": "OK",
- "https://earthonfoundation.org/greenovation-urban-climate-resilience-challenge/": "FAIL",
+ "https://earthonfoundation.org/greenovation-urban-climate-resilience-challenge/": "OK",
  "https://www.socialalpha.org/techtonic-innovations-in-clean-energy-2026/": "OK",
  "https://www.socialalpha.org/basking-in-cold-comfort-with-tan90/": "OK",
  "https://villgro.org/programs/powering-livelihoods/": "OK",
@@ -769,7 +769,7 @@
  "https://india.un.org/en/200833-interview-soumalya-mukherjee": "OK",
  "https://coolcoalition.org/projects/nature-cooling-challenge": "BLOCKED",
  "https://open.innovation-challenge.sg/en/challenges/soic-6th-edition/pages/categories?lang=en": "OK",
- "https://10across.org/10xprize/": "FAIL",
+ "https://10across.org/10xprize/": "OK",
  "https://tomkat.stanford.edu/innovation-transfer": "OK",
  "https://coolcoalition.org/pilot-projects/beat-the-heat-in-cities": "BLOCKED",
  "https://careers.un.org/jobSearchDescription/287135?language=en": "OK",
