@@ -51,6 +51,7 @@ Open · Longer hours in a heat warning · Night, from 21:00 to 6:00
 - Hong Kong's temporary heat shelters stay open while the Very Hot Weather Warning is in force. From 10.30 pm to 8 am they provide bedding and a place to sleep, with duty attendants on hand. [Hong Kong Home Affairs Department, 2026](https://www.info.gov.hk/gia/general/202607/12/P2026071200472.htm)
 - People interviewed in Vancouver named the night as the gap: centres closed at nine in the evening, just as their homes became unbearable. [Environmental Research: Health, 2025](https://heathealth.info/wp-content/uploads/Yoon_2025_Environ._Res.__Health_3_015011.pdf)
 - The same study heard concerns about safety, hygiene, stigma and lack of information, alongside transport. [Environmental Research: Health, 2025](https://heathealth.info/wp-content/uploads/Yoon_2025_Environ._Res.__Health_3_015011.pdf)
+- Among cooling-centre visitors surveyed in Arizona, lack of transport was the most common barrier, and some had nowhere to store their belongings. [CDC Morbidity and Mortality Weekly Report, 2025](https://www.cdc.gov/mmwr/volumes/74/wr/mm7414a4.htm)
 
 Lesson 3
 
@@ -80,6 +81,7 @@ A fixed centre asks workers for what they cannot give. Shade and rest brought to
 - In Delhi's vending zones, heat protection (shade, water and rest spaces) is absent from planning. [WIEGO, 2026](https://www.wiego.org/wp-content/uploads/2026/02/WIEGO-Policy-Brief-34.pdf)
 - When they are not serving customers, vendors take refuge in whatever shade they can find, preferably under trees. [Greenpeace India and the National Hawkers Federation, 2024](https://greenpeace.org/static/planet4-india-stateless/2024/06/09966a5b-heat-havoc_website_use.pdf)
 - A 2026 audit of Delhi's heat action plan found that its relief assumes a worker can stop, travel to a listed place, wait and return, and that almost no one it aims to protect can do this. Of 70 workers interviewed, 68 had received no protective equipment from the state. [The Leaflet, 2026](https://theleaflet.in/amp/story/governance-and-policy/auditing-delhis-heat-action-plan-a-ground-study-part-ii)
+- Among 1,044 sugarcane workers in Nicaragua followed over four harvests, rest periods were made longer and more frequent, with better shade and water. Kidney injury among the hardest-working cutters fell from 21% in the first harvest to 1% in the fourth. [Occupational and Environmental Medicine, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12421119/)
 - Simulations of rest shelters for outdoor workers in Jodhpur found that natural ventilation and ceiling fans each cut overheating danger hours by about a fifth (22% and 21%). Combined packages lowered indoor WBGT by 8 to 10 °C. [Building Simulation, 2025](https://eta-publications.lbl.gov/publications/evaluating-indoor-thermal-resilience)
 - A cooling station built in a heat-vulnerable ward of Jodhpur averaged about 8 °C below outdoor air during peak hours in April 2024, and was 12 °C cooler at the hottest reading. [NRDC, 2024](https://www.nrdc.org/bio/vijay-limaye/jodhpur-india-unveils-its-first-net-zero-cooling-station)
 - A shelter designed with outdoor workers in Bengaluru costs about US$175, holds up to four people, mounts on an outdoor wall and can be carried on a small motor vehicle. [Associated Press, 2025](https://www.ksat.com/health/2025/06/07/how-an-innovative-portable-shelter-could-help-indias-outdoor-workers-beat-the-heat/)
@@ -631,7 +633,7 @@ Read beside this: [Cooling options by place](https://beattheheat.asia/cooling-op
 
 ## Sources, checked one by one
 
-A source is linked once it opened and the words its lines rest on were found there. 30 of 34 are checked so far.
+A source is linked once it opened and the words its lines rest on were found there. 32 of 34 are checked so far.
 
 - [Cooling Centers and Heat Waves: Can Current Data Inform Guidance?](https://pmc.ncbi.nlm.nih.gov/articles/PMC10234499/) Environmental Health Perspectives · 2023 · Peer-reviewed commentary on a laboratory trial · Opened and checked
 - No Reprieve: Extreme Heat at Night Contributes to Heat Wave Mortality Environmental Health Perspectives · 2023 · Research summary of a national study in Japan · Not yet confirmed
@@ -647,7 +649,7 @@ A source is linked once it opened and the words its lines rest on were found the
 - [Bangkok cooling centres draw 59,000 visits in two weeks, says BMA](https://www.nationthailand.com/thailand/bangkok/40064738) Nation Thailand · 2026 · News report of city figures · Opened and checked
 - [Bangkok deploying cooling spots as summer heat intensifies](https://www.nationthailand.com/thailand/bangkok/40063410) Nation Thailand · 2026 · News report · Opened and checked
 - [Staying cool: experiences and challenges using cooling centres in Metro Vancouver](https://heathealth.info/wp-content/uploads/Yoon_2025_Environ._Res.__Health_3_015011.pdf) Environmental Research: Health · 2025 · Peer-reviewed interview study · Opened and checked
-- Assessment of awareness, use, and access barriers to cooling centers in Maricopa County, Arizona CDC Morbidity and Mortality Weekly Report · 2025 · Public health survey · Not yet confirmed
+- [Assessment of awareness, use, and access barriers to cooling centers in Maricopa County, Arizona](https://www.cdc.gov/mmwr/volumes/74/wr/mm7414a4.htm) CDC Morbidity and Mortality Weekly Report · 2025 · Public health survey · Opened and checked
 - [Good measures, poor implementation, no legal teeth: can Delhi's heat action plan face the heat?](https://www.newslaundry.com/2025/04/25/good-measures-poor-implementation-no-legal-teeth-can-delhis-heat-action-plan-face-the-heat) Newslaundry · 2025 · News report quoting the plan · Opened and checked
 - [Delhi's night shelters fail to bring respite to homeless as heatwaves make way for humid heat](https://www.downtoearth.org.in/amp/story/governance/delhis-night-shelters-fail-to-bring-respite-to-homeless-as-heatwaves-now-make-way-for-deadlier-humid-heat) Down To Earth · 2024 · News report · Opened and checked
 - [Cool roof technologies and indoor temperature in Ahmedabad slum households](https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/) Indian Journal of Occupational and Environmental Medicine · 2020 · Peer-reviewed measurement study · Opened and checked
@@ -656,7 +658,7 @@ A source is linked once it opened and the words its lines rest on were found the
 - [Policy Brief 34: street vendors and extreme heat in Delhi](https://www.wiego.org/wp-content/uploads/2026/02/WIEGO-Policy-Brief-34.pdf) WIEGO · 2026 · Policy brief · Opened and checked
 - [Heat Havoc: street vendors and extreme heat](https://greenpeace.org/static/planet4-india-stateless/2024/06/09966a5b-heat-havoc_website_use.pdf) Greenpeace India and the National Hawkers Federation · 2024 · Survey report · Opened and checked
 - [Auditing Delhi's heat action plan: a ground study, part II](https://theleaflet.in/amp/story/governance-and-policy/auditing-delhis-heat-action-plan-a-ground-study-part-ii) The Leaflet · 2026 · Ground and RTI audit · Opened and checked
-- Rest, shade, hydration and hygiene for the prevention of kidney injuries and inflammation in a Nicaraguan sugarcane worker cohort Occupational and Environmental Medicine · 2025 · Peer-reviewed intervention cohort · Not yet confirmed
+- [Rest, shade, hydration and hygiene for the prevention of kidney injuries and inflammation in a Nicaraguan sugarcane worker cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC12421119/) Occupational and Environmental Medicine · 2025 · Peer-reviewed intervention cohort · Opened and checked
 - [Evaluating indoor thermal resilience of passive and low-power cooling shelters for outdoor workers in India](https://eta-publications.lbl.gov/publications/evaluating-indoor-thermal-resilience) Building Simulation · 2025 · Peer-reviewed simulation study · Opened and checked
 - [Jodhpur, India unveils a net-zero public cooling station](https://www.nrdc.org/bio/vijay-limaye/jodhpur-india-unveils-its-first-net-zero-cooling-station) NRDC · 2024 · Programme report with monitoring · Opened and checked
 - [How an innovative portable shelter could help India's outdoor workers beat the heat](https://www.ksat.com/health/2025/06/07/how-an-innovative-portable-shelter-could-help-indias-outdoor-workers-beat-the-heat/) Associated Press · 2025 · News report · Opened and checked

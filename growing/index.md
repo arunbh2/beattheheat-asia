@@ -5,7 +5,7 @@ updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 156 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 157 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-156 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+157 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -76,6 +76,38 @@ ReviewEach line shows only when the terms it rests on were found in the report; 
 [Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)[Care through heat](https://beattheheat.asia/care-through-heat/)[Heat on construction sites](https://beattheheat.asia/construction-heat/)[Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=What%20workers%2C%20health%20staff%20and%20families%20in%20Delhi%20and%20Amravati%20said%20about%20heat&ref=g-adra-heat-1#way-share)
+
+Tool improved · Practical measures
+
+### Community cooling spaces: a masterclass in cool hours
+
+Added 9 December 2026 · Feature published 9 December 2026
+
+Why it matters our readingCooling centres can stand empty while people nearby suffer through the heat. A new guide in Act starts from what goes wrong (opening hours that miss the night, refuges that ask workers to leave their livelihood), then sets out design principles, ideas to test in parks, streets, markets and public buildings, risks, two pilots to propose and a tool for designing an experiment of your own.
+
+- South and Southeast Asia
+- Older people
+- Workers in heat-exposed jobs
+- People in informal settlements
+- Persons with disabilities or long-term illness
+
+ReviewEach evidence line shows only when the terms it rests on were found in its source; two lines are held back until then. The principles, ideas and pilots are labelled as Common Shade's reading and proposals, not proven measures.. 32 checked · 30 confirmed · 5 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** How does a person with no cooling at home get enough cool hours during a heatwave, especially at night, without losing income, care duties or safety?
+- **The search.** 32 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 30 confirmed, and 5 could not be (2 blocked automated reading, 1 did not respond, 2 did not show the expected text).
+
+- **What is still open.** Published health outcomes from any Asian cooling-centre programme; who used a space, who did not, and why; night refuge use in Asia; vendors and night refuges in Bangladesh.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-cooling-spaces/link-check.json)
+
+[Design a cool-hours experiment](https://beattheheat.asia/community-cooling-spaces/#experiment)
+[Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Community%20cooling%20spaces%3A%20a%20masterclass%20in%20cool%20hours&ref=g-cooling-spaces#way-share)
 
 Tool improved · Institutions and plans
 
