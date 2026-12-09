@@ -1779,8 +1779,8 @@
   "claims": [
    "c-jk-dinkes26"
   ],
-  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
-  "archive": "https://web.archive.org/web/20261209092740/https://www.beritajakarta.id/en/read/151523/health-agency-urges-public-to-be-alert-for-extreme-hot-weather"
+  "archive": "https://web.archive.org/web/20261209092740/https://www.beritajakarta.id/en/read/151523/health-agency-urges-public-to-be-alert-for-extreme-hot-weather",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  },
  {
   "id": "src-ce-jk-tirto",
@@ -1818,9 +1818,15 @@
   "where": "Indonesia",
   "expect": [
    "BMKG",
+   "advised Jakarta residents to take proactive measures against rising temperatures",
+   "public health facilities are fully prepared to assist those affected",
+   "prolonged exposure could lead to severe dehydration, heat exhaustion, and heatstroke",
+   "particularly for vulnerable groups like children and the elderly",
    "limiting strenuous outdoor activities between 11 am and 3 pm"
   ],
   "claims": [
+   "c-jk-gov26",
+   "c-jk-hw26",
    "c-jk-hours"
   ],
   "archive": "https://web.archive.org/web/20260418201352/http://inp.polri.go.id/artikel/jakarta-governor-urges-vigilance-as-extreme-heat-grips-capital",

@@ -13,14 +13,13 @@
  "coalition": null,
  "orientation": [
   {
-   "text": "Jakarta's provincial government responds to heat episode by episode: in October 2025 and March 2026 its agencies described health readiness, weather modification, tree planting, school procedures and advice. No standing city heat action plan was found in the pages that could be read; several pages refused automated readers. Researchers have shown that heat falls hardest on dense low-income neighbourhoods, and reporting points to outdoor workers and children's playgrounds.",
+   "text": "Jakarta's provincial government responds to heat episode by episode. In March 2026, after a heatwave forecast, the governor advised residents and said health facilities were ready, and the Health Office warned of heat illness; earlier measures described in October 2025 could not be read by the source check. No standing city heat action plan was found in the pages read. Researchers have shown that heat falls hardest on dense low-income neighbourhoods, and reporting points to outdoor workers and children's playgrounds.",
    "claims": [
-    "c-jk-alert",
-    "c-jk-health",
-    "c-jk-schools",
-    "c-jk-dinkes26",
+    "c-jk-gov26",
+    "c-jk-hw26",
     "c-jk-lowinc",
-    "c-jk-play"
+    "c-jk-play",
+    "c-jk-ojol"
    ]
   }
  ],
@@ -140,8 +139,7 @@
    "name": "Jakarta Provincial Government",
    "role": "Directs the cross-agency response to heat episodes and issues advice to residents.",
    "claims": [
-    "c-jk-alert",
-    "c-jk-channels"
+    "c-jk-gov26"
    ]
   },
   {
@@ -153,8 +151,7 @@
    "name": "Jakarta Health Agency",
    "role": "Prepares health facilities and warns the public, naming the elderly, children and outdoor workers as vulnerable.",
    "claims": [
-    "c-jk-health",
-    "c-jk-dinkes26"
+    "c-jk-hw26"
    ]
   },
   {
@@ -178,12 +175,55 @@
    "name": "Meteorology, Climatology, and Geophysics Agency (BMKG)",
    "role": "Records temperatures and forecasts heat.",
    "claims": [
-    "c-jk-alert",
-    "c-jk-temp"
+    "c-jk-gov26"
    ]
   }
  ],
  "activities": [
+  {
+   "collaborators": [
+    [
+     "dinkes",
+     "public warning on heat illness"
+    ],
+    [
+     "bmkg",
+     "heatwave forecast"
+    ]
+   ],
+   "people": [
+    "Older people",
+    "Children",
+    "Outdoor workers"
+   ],
+   "start": "2026-03",
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {
+    "mentioned": "Children and the elderly are named as vulnerable; commuters and outdoor workers are named in the report."
+   },
+   "related": [],
+   "lead": "dki",
+   "season": "March 2026",
+   "evidence": "own",
+   "last": "2026-03",
+   "id": "jk-advisory26",
+   "title": "Heat advisory, March 2026",
+   "desc": "After a BMKG heatwave forecast, the governor advised residents to take measures against rising temperatures and said public health facilities were fully prepared. The Health Office warned of dehydration, heat exhaustion and heatstroke, particularly for children and the elderly, and authorities recommended limiting strenuous outdoor activity between 11 am and 3 pm.",
+   "place": "Jakarta",
+   "precision": "city",
+   "status": "announced",
+   "themes": [
+    "risk",
+    "health"
+   ],
+   "claims": [
+    "c-jk-gov26",
+    "c-jk-hw26",
+    "c-jk-hours"
+   ]
+  },
   {
    "collaborators": [
     [
@@ -213,12 +253,12 @@
    },
    "related": [],
    "lead": "dki",
-   "season": "October 2025; March 2026",
+   "season": "October 2025",
    "evidence": "own",
-   "last": "2026-03",
+   "last": "2025-10",
    "id": "jk-response",
-   "title": "Cross-agency response to heat episodes",
-   "desc": "In October 2025 the governor instructed all agencies to act quickly; the provincial government described health facility readiness for dehydration, heatstroke and respiratory infections, drinking water for vulnerable groups, weather modification with BMKG, and advice through the JAKI app and the 112 service. In March 2026 the Health Agency warned the public again.",
+   "title": "Cross-agency response, October 2025",
+   "desc": "In October 2025 the governor instructed all agencies to act quickly; the provincial government described health facility readiness, drinking water for vulnerable groups, weather modification with BMKG, and advice through the JAKI app and the 112 service.",
    "place": "Jakarta",
    "precision": "city",
    "status": "announced",
@@ -230,10 +270,7 @@
     "c-jk-alert",
     "c-jk-weather",
     "c-jk-health",
-    "c-jk-channels",
-    "c-jk-dinkes26",
-    "c-jk-temp",
-    "c-jk-hours"
+    "c-jk-channels"
    ]
   },
   {
@@ -458,10 +495,10 @@
   {
    "date": "2026-03",
    "kind": "event",
-   "text": "BMKG records 35.6 °C at Halim Perdanakusuma; the Health Agency warns the public.",
+   "text": "After a BMKG heatwave forecast, the governor advises residents and the Health Office warns of heat illness.",
    "claims": [
-    "c-jk-temp",
-    "c-jk-dinkes26"
+    "c-jk-gov26",
+    "c-jk-hw26"
    ]
   }
  ],
@@ -477,9 +514,9 @@
  "start_here": [
   {
    "who": "A provincial team",
-   "text": "The October 2025 measures are a list of who does what in an episode; a standing plan could start from them.",
+   "text": "The March 2026 advisory names who warns and who treats in an episode; a standing plan could start from it.",
    "ref": [
-    "jk-response"
+    "jk-advisory26"
    ]
   },
   {

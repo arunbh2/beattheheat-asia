@@ -14,7 +14,7 @@
  "scope": "Organisations and activities identified in public sources, first read on 28 November 2026 and deepened on 9 December 2026. It is not a complete list of everyone working on heat in Mumbai, and no organisation was contacted.",
  "orientation": [
   {
-   "text": "Mumbai has a climate action plan that names urban heat, a climate budget whose 2026-27 edition is reported to focus on heat, and a heat implementation pathway written with C40, but no standalone heat action plan was found, and public health voices have asked for one. The corporation announced cool rooms for heat-stroke patients in 2024, issues heat advisories and is set to pilot cool roof paint; UNEP signed a heat agreement with the regional development authority. Reporters describe a climate cell short of staff and parks closed in the hottest hours.",
+   "text": "Mumbai has a climate action plan that names urban heat, a climate budget whose 2026-27 edition is reported to focus on heat, and a heat implementation pathway written with C40, but no standalone heat action plan was found, and public health voices have asked for one. The corporation announced cool rooms for heat-stroke patients in 2024, issues heat advisories and is set to pilot cool roof paint. Reporters describe a climate cell short of staff and parks closed in the hottest hours.",
    "claims": [
     "c-mum-mcap",
     "c-mum-budget27",
@@ -22,7 +22,6 @@
     "c-mum-hapcall",
     "c-mum-rooms",
     "c-mum-coolroof",
-    "c-mum-unep",
     "c-mum-cell",
     "c-mum-parks"
    ]

@@ -3047,6 +3047,36 @@
    ]
   },
   {
+   "id": "c-jk-gov26",
+   "where": "Jakarta",
+   "text": "In March 2026, after a BMKG heatwave forecast, Jakarta's governor advised residents to take measures against rising temperatures and said public health facilities were fully prepared to assist those affected.",
+   "rests_on": [
+    [
+     "jk-inp",
+     "advised Jakarta residents to take proactive measures against rising temperatures"
+    ],
+    [
+     "jk-inp",
+     "public health facilities are fully prepared to assist those affected"
+    ]
+   ]
+  },
+  {
+   "id": "c-jk-hw26",
+   "where": "Jakarta",
+   "text": "The provincial Health Office warned that prolonged exposure could lead to dehydration, heat exhaustion and heatstroke, particularly for children and the elderly.",
+   "rests_on": [
+    [
+     "jk-inp",
+     "prolonged exposure could lead to severe dehydration, heat exhaustion, and heatstroke"
+    ],
+    [
+     "jk-inp",
+     "particularly for vulnerable groups like children and the elderly"
+    ]
+   ]
+  },
+  {
    "id": "c-jk-hours",
    "where": "Jakarta",
    "text": "Authorities recommended limiting strenuous outdoor activity between 11 am and 3 pm.",
