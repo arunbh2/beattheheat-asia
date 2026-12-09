@@ -1,11 +1,11 @@
 ---
 title: "Watch Common Shade grow"
 url: https://beattheheat.asia/growing/
-updated: 2026-12-07
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 154 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 155 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,11 +13,28 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-154 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+155 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
 ## Updates, newest first
+
+Evidence added · Experience
+
+### What workers, health staff and families in Delhi and Amravati said about heat
+
+Added 9 December 2026 · Findings from a heatwave landscape assessment and gap analysis read into existing pages 9 December 2026
+
+Why it matters our readingA 2026 field assessment by GIZ India with ADRA India, drawn from focus groups and interviews, now strengthens the pages on homes that are also workplaces, care through heat, rest without losing income, construction sites and workplace heat law, and joins the Evidence map.
+
+- India
+
+ReviewEach line shows only when the terms it rests on were found in the report; accounts are participant-reported and local, and no participant or staff member is named.
+
+[Read what people said about rest and income](https://beattheheat.asia/rest-without-losing-income/)
+[Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)[Care through heat](https://beattheheat.asia/care-through-heat/)[Heat on construction sites](https://beattheheat.asia/construction-heat/)[Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=What%20workers%2C%20health%20staff%20and%20families%20in%20Delhi%20and%20Amravati%20said%20about%20heat&ref=g-adra-heat-1#way-share)
 
 Tool improved · Institutions and plans
 

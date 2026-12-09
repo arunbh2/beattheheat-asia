@@ -1,7 +1,7 @@
 ---
 title: "Signals: which way heat policy is moving"
 url: https://beattheheat.asia/signals/
-updated: 2026-12-07
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
@@ -24,7 +24,7 @@ Steps dated in the last 45 days, newest first: when each happened, not when Comm
 - 16 November 2026Announced[A country-led, voluntary roadmap on heat resilience and sustainable cooling](#sig-cop31-cooling-ministerial-2026--d-roadmap--m-backed)Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial
 - 9 November 2026New finding[2026 will be one of the four warmest years on record](#sig-wmo-state-of-climate-2026)
 
-7 more dated in the same 45 days are in the records below.
+6 more dated in the same 45 days are in the records below.
 
 ### Coming up
 

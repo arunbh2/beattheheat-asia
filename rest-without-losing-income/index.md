@@ -1,7 +1,7 @@
 ---
 title: "Rest without losing income"
 url: https://beattheheat.asia/rest-without-losing-income/
-updated: 2026-11-30
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
@@ -29,6 +29,10 @@ What would make advice to stop working possible to follow?
 - Study Day-wage earners in Nepal described struggling to take breaks or change hours because of the earnings they would lose. (What participants reported) [PLOS ONE](https://pmc.ncbi.nlm.nih.gov/articles/PMC12349071/), 2026
 - Study Women in West Bengal brickfields described caring for children and cooking during the breaks that men used to rest. (What participants reported) [Global Health Action (Taylor & Francis)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3914028/), 2026
 - Study Among 737 sanitation workers in Nepal, waste pickers reported the least access to protective equipment, sanitary materials and water. (What participants reported) [BMC Public Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC12964975/), 2026
+- Field assessment (focus groups and interviews) Construction workers at labour chowks in Delhi said that resting through heat illness costs the day's wages, that they could not follow the labour ministry's advice on two shifts, and they asked for wage support for a set number of extreme heat days. (What participants reported) [GIZ India with ADRA India (Integrated Climate Risk Management in India project)](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf), 2026
+- Field assessment (focus groups and interviews) Delivery riders described incentives paid for working between noon and 4 pm, the hours an NDMA advisory for informal and gig workers (July 2025) suggests freeing from mandatory work; many riders had not heard of the advisory. (What participants reported) [GIZ India with ADRA India (Integrated Climate Risk Management in India project)](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf), 2026
+- Field assessment (focus groups and interviews) Women delivery riders and cab drivers described locked or waterless toilets and urinary tract infections; some riders go home to use a bathroom and lose orders. (What participants reported) [GIZ India with ADRA India (Integrated Climate Risk Management in India project)](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf), 2026
+- Field assessment (focus groups and interviews) In Amravati district, eight women working under MGNREGS built five shade sheds on their fields with their own money and materials; absence through illness can cost scheme workers their wages. (What participants reported) [GIZ India with ADRA India (Integrated Climate Risk Management in India project)](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf), 2026
 
 Each line says what kind of evidence it is. Guidance recommends; a study observes; a report describes what an organisation did. None of them alone shows that a measure improved health.
 

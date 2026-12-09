@@ -1,7 +1,7 @@
 ---
 title: "Workplace heat law in Asia: the two-page sheet | Common Shade two-page sheet"
 url: https://beattheheat.asia/print/workplace-heat-law/
-updated: 2026-12-07
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
@@ -36,7 +36,7 @@ The first lines of the page, each with its source number. The page holds the res
 - Myanmar's Occupational Safety and Health Law, 2019 lets inspectors assess and record the impact of noise, illumination, temperature, dust, fumes and hazardous materials on the workplace environment, in an English translation of the law. **[15]**
 - India brought its four labour codes into force on 21 November 2025, among them the Occupational Safety, Health and Working Conditions Code, 2020. **[16]**
 - In March 2026, Odisha's government barred outdoor labour work from 11 am to 3 pm during the heatwave. **[17]**
-- Pakistan's Factories Act, 1934 has a section on ventilation and temperature in factories. **[18]**
+- An assessment for GIZ India with ADRA India describes an NDMA advisory for informal and gig workers (29 July 2025) that suggests suspending mandatory work hours from 11 am to 4 pm, shorter shifts with cooling breaks and opting out of shifts without penalty; riders interviewed said implementation varies across platforms. **[18]**
 
 ## Questions to bring
 
@@ -78,7 +78,7 @@ Where rest in heat is paid, do workers take more of it than where it is not?
 - Pyidaungsu Hluttaw, Myanmar (copy hosted by QHRM), 2019. [qhrm.io/Myanmar-Labour-Law/14.The-Occupational%20-Safety-and-Health-Law-English.pdf](https://qhrm.io/Myanmar-Labour-Law/14.The-Occupational%20-Safety-and-Health-Law-English.pdf)
 - Press Information Bureau, Ministry of Labour and Employment, India, 2025. [pib.gov.in/PressReleasePage.aspx?PRID=2192463](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192463)
 - The New Indian Express, 2026. [newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm](https://www.newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm)
-- Government of Pakistan (ILO NATLEX copy), 1934. [natlex.ilo.org/dyn/natlex2/natlex2/files/download/35384/PAK35384%20Eng.pdf](https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/35384/PAK35384%20Eng.pdf)
+- GIZ India with ADRA India (Integrated Climate Risk Management in India project), 2026. [adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf)
 
 **Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/act/workplace-heat-law
 

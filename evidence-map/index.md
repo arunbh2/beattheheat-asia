@@ -1,11 +1,11 @@
 ---
 title: "Evidence map"
 url: https://beattheheat.asia/evidence-map/
-updated: 2026-12-07
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
-> How sure we are, cycle by cycle: 162 studies graded by kind, where evidence looks stronger than the funding we traced, and 58 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 163 studies graded by kind, where evidence looks stronger than the funding we traced, and 58 questions nobody has answered yet.
 
 What is still unknown?
 
@@ -35,7 +35,7 @@ A map of what the evidence shows firmly, what it suggests, and what nobody has m
 
 ## Cycle by cycle
 
-22 vicious cycles, 162 studies. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
+22 vicious cycles, 163 studies. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
 
 - **Peer-reviewed
 - **Modelled or projected
@@ -720,8 +720,8 @@ Open question: [Does a practical cooling package for workers' dormitories improv
 [See this cycle on the map](https://beattheheat.asia/#loop-sleep)
 
 The poverty–heat trapWell established
-*A****A******A**A**A**A**A**A**A**A**A**A**A*
-16 studies · 11 peer-reviewed · 13 from the region
+*A****A******A**A**A**A**A**A**A**A**A**A**A**A*
+17 studies · 11 peer-reviewed · 14 from the region
 
 People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable.
 
@@ -741,6 +741,9 @@ Its limit: A projection to 2030 at about 1.5 °C of warming.
 Its limit: Potential hours and income at risk, not hours actually lost.
 - Official and agency **[An Unsustainable Life: the impact of heat on health and the economy of Bangladesh](https://www.worldbank.org/en/news/press-release/2025/09/16/bangladesh-faces-health-and-economic-risks-from-rising-temperature-world-bank)** World Bank, 2025 · Bangladesh · National survey and model
 Its limit: Combines survey and modelling; the money value is an upper estimate.
+- Other studies and reports **[Landscape Assessment and Gap Analysis for Heatwave Management](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf)** GIZ India with ADRA India, Integrated Climate Risk Management in India (InCRIS) project, 2026 · Delhi (informal settlements, labour chowks, gig workers) and six villages of Amravati district, Maharashtra, India ·
+Focus groups and interviews with residents of informal settlements, construction and gig workers, farmers, health workers and officials found that people paid by the day or the delivery keep working through heat illness to protect earnings, and that tenure, electricity costs, water, toilets and clinic hours shape who can protect themselves. **What was measured:** experience of heat, coping and access to services **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
+Its limit: A purposive sample in two places, reported as participants described it; no measurements and no comparison group. Not an official NDMA publication.
 - Peer-reviewed **[Effects of occupational heat exposure on female brick workers in West Bengal, India](https://doi.org/10.3402/gha.v7.21923)** Sett et al., Global Health Action, 2014 · brickfields in West Bengal, India · Sample: 120 women (questionnaire); 40 (cardiac strain and walking speed)
 Over eight months in brickfields, women moulding bricks showed higher cardiac strain on hotter days; women carrying bricks slowed their walking to cope, and so lost part of their piece-rate earnings. **Effect:** about 2% of productivity lost for every degree of temperature rise; weekly productivity fell linearly above a maximum air temperature of 34.9°C **What was measured:** physiological strain, income and financial security **Kind of result:** measured result **How far it travels:** Evidence from the place studied
 Its limit: A small sample in one district's brickfields; productivity from weekly records, not wages paid.
@@ -1548,7 +1551,7 @@ Know of a study that answers one of these, or a better question? [Tell us](https
 
 This map keeps growing. Each week, a harvest asks open research services for new studies on heat and health, passive cooling and heat finance in South and Southeast Asia: Europe PMC (which includes PubMed and preprints), Crossref (including SSRN, World Bank and ADB papers), arXiv, OpenAlex (including university repositories), the World Bank’s document library and WHO’s repository. Studies set in the region that report new data are queued, with their sample size, place, climate zone, effect size, unit cost and shortcomings copied from the abstract where the abstract states them.
 
-Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 84 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
+Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 85 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
 
 - **[Heat action plans in eight Indian cities: Knowledge gaps & opportunities for intersectoral heat governance](https://pmc.ncbi.nlm.nih.gov/articles/PMC12744582/)** Peer-reviewed study · eight Indian cities · [The reactive-spending loop](#ev-reactive) · 2026-12-pmc-frontiers
 - **[Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality](https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/)** Peer-reviewed study · Ahmedabad, India · [The reactive-spending loop](#ev-reactive), [The invisible-deaths loop](#ev-invisible) · 2026-12-pmc-frontiers

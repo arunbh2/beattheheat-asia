@@ -196,5 +196,49 @@
     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11675740/fullTextXML"
    }
   ]
+ },
+ {
+  "id": "c-ch-adra-chowk",
+  "where": "Library; shaded rest",
+  "text": "At labour chowks in north Delhi, construction workers said there were no shaded rest areas with drinking water.",
+  "sources": [
+   {
+    "label": "GIZ India with ADRA India (Integrated Climate Risk Management in India project): Landscape Assessment and Gap Analysis for Heatwave Management, 2026",
+    "url": "https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf"
+   }
+  ]
+ },
+ {
+  "id": "c-ch-adra-toilets",
+  "where": "Library; water",
+  "text": "In Delhi, construction workers described paying for each use of a public toilet, with a further charge to bathe, and women workers drinking less to avoid the cost of toilet visits.",
+  "sources": [
+   {
+    "label": "GIZ India with ADRA India (Integrated Climate Risk Management in India project): Landscape Assessment and Gap Analysis for Heatwave Management, 2026",
+    "url": "https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf"
+   }
+  ]
+ },
+ {
+  "id": "c-ch-adra-cards",
+  "where": "Library; welfare boards",
+  "text": "Many construction workers in Delhi had no labour card, and few women held one; applying or renewing could cost a daily wage earner far more than the official fees.",
+  "sources": [
+   {
+    "label": "GIZ India with ADRA India (Integrated Climate Risk Management in India project): Landscape Assessment and Gap Analysis for Heatwave Management, 2026",
+    "url": "https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf"
+   }
+  ]
+ },
+ {
+  "id": "c-ch-adra-wage",
+  "where": "Library; rest breaks",
+  "text": "Construction workers in Delhi said they keep working through heat illness because rest costs the day's earnings, and asked for wage support on extreme heat days.",
+  "sources": [
+   {
+    "label": "GIZ India with ADRA India (Integrated Climate Risk Management in India project): Landscape Assessment and Gap Analysis for Heatwave Management, 2026",
+    "url": "https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf"
+   }
+  ]
  }
 ]

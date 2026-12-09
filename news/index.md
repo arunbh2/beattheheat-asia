@@ -1,7 +1,7 @@
 ---
 title: "Heat in the news, and new research | Common Shade"
 url: https://beattheheat.asia/news/
-updated: 2026-12-07
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
@@ -30,7 +30,7 @@ How the region’s media covers heat, and what it leaves less visible: [How heat
 
 ## Behind the newest pages: reports, laws, policies and briefings
 
-The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 7 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 112 documents in all.
+The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 7 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 113 documents in all.
 
 **Understand** 46 documents
 
@@ -83,7 +83,7 @@ Read on: [Heat and security: what defence documents see, and what they miss](htt
 - [The Heat is On: how heat stress impacts the apparel industry, jobs, and worker health](https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf) Report or briefing · Cornell Global Labor Institute and IFC, with ILO Better Work · 2025
 - [Voltas Limited Annual Report 2024-2025](https://www.voltas.in/file-uploads/financial-snapshot/Annual-reports/VoltasAnnualReport2024-2025.pdf) Report or briefing · Voltas Limited · 2025
 
-**Act** 19 documents
+**Act** 20 documents
 
 Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asia/act/workplace-heat-law/) · [Heat on construction sites](https://beattheheat.asia/construction-heat/) · [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/) · [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/) · [Heat at brick kilns](https://beattheheat.asia/kiln-heat/) · [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
 
@@ -95,6 +95,7 @@ Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asi
 - [Enhancements to heat stress framework (from 1 December 2026)](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework) Policy, plan or guidance · Ministry of Manpower, Singapore · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026)
 - [Gig Workers Act 2025 (Act 872), in the ILO database of platform work legislation](https://digitallabour.ilo.org/legislation/gig-workers-act-2025) Law, regulation or standard · International Labour Organization · 2026
 - [Heat Stress Risk of Construction Workers in Semi-Arid Coastal Areas: Evidence from East Sumba, Indonesia](https://riset.unisma.ac.id/index.php/JICE/article/download/24468/17730) Study · Journal of Infrastructure and Civil Engineering (JICE), Universitas Islam Malang · 2026
+- [Landscape Assessment and Gap Analysis for Heatwave Management](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf) Report or briefing · GIZ India with ADRA India (Integrated Climate Risk Management in India project) · 2026
 - [Malaysia's Gig Workers Act](https://www.isis.org.my/wp-content/uploads/2026/07/Gig-Workers-Bill-Malaysia_090726_online.pdf) Law, regulation or standard · Institute of Strategic and International Studies (ISIS) Malaysia · 2026
 - [Occupational Safety and Health in Malaysia: what every SME needs to know](https://www.ktp.com.my/blog/osh-2024/22oct26) Report or briefing · KTP Consulting · 2026
 - [Odisha heatwave: state government bars outdoor labour work from 11 am to 3 pm](https://www.newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm) News or commentary · The New Indian Express · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-odisha-midday-outdoor-work-2026)

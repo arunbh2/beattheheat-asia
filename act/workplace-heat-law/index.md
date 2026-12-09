@@ -1,7 +1,7 @@
 ---
 title: "Workplace heat law in Asia: a practical guide"
 url: https://beattheheat.asia/act/workplace-heat-law/
-updated: 2026-12-07
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
@@ -96,6 +96,7 @@ General duties in labour and factory law, with advisories and local orders in he
 
 - India brought its four labour codes into force on 21 November 2025, among them the Occupational Safety, Health and Working Conditions Code, 2020. [Press Information Bureau, Ministry of Labour and Employment, India, 2025](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192463)
 - In March 2026, Odisha's government barred outdoor labour work from 11 am to 3 pm during the heatwave. [The New Indian Express, 2026](https://www.newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm)
+- An assessment for GIZ India with ADRA India describes an NDMA advisory for informal and gig workers (29 July 2025) that suggests suspending mandatory work hours from 11 am to 4 pm, shorter shifts with cooling breaks and opting out of shifts without penalty; riders interviewed said implementation varies across platforms. [GIZ India with ADRA India (Integrated Climate Risk Management in India project), 2026](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf)
 - Pakistan's Factories Act, 1934 has a section on ventilation and temperature in factories. [Government of Pakistan (ILO NATLEX copy), 1934](https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/35384/PAK35384%20Eng.pdf)
 - Bangladesh's Labour Act, 2006 also has a section on ventilation and temperature. [Government of Bangladesh (MCCI copy), 2006](https://mccibd.org/wp-content/uploads/2021/09/Bangladesh-Labour-Act-2006_English-Upto-2018.pdf)
 - Nepal's Labour Act, 2017 requires employers to formulate and implement a policy on safety and health at the workplace, and to make a safe environment for work through appropriate safety and health arrangements. [Nepal Law Commission (FAOLEX copy), 2017](https://faolex.fao.org/docs/pdf/NEP225978.pdf)
@@ -209,7 +210,7 @@ Read beside this: [Corporate ESG and supply chains](https://beattheheat.asia/und
 
 ## The sources, checked one by one
 
-A source is linked once it opened and the words its lines rest on were found there. 30 of 36 are checked so far.
+A source is linked once it opened and the words its lines rest on were found there. 31 of 37 are checked so far.
 
 - The Factories Act, 1934 (copy) Government of Pakistan · 1934 · Not yet confirmed: could not be checked automatically
 - [The Factories Act, 1934](https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/35384/PAK35384%20Eng.pdf) Government of Pakistan (ILO NATLEX copy) · 1934 · Opened and checked
@@ -238,6 +239,7 @@ A source is linked once it opened and the words its lines rest on were found the
 - Labor Advisory No. 19, Series of 2026: Guidelines on the compensability of heat stress and heat-related illnesses under the Employees' Compensation Program Department of Labor and Employment, Philippines · 2026 · Not yet confirmed: could not be checked automatically
 - [Thailand amends requirements on heat, noise and lighting](https://enviliance.com/regions/southeast-asia/th/report_5312) Enviliance ASIA · 2026 · Opened and checked
 - [Thailand: occupational safety and health, heat](https://enviliance.com/regions/southeast-asia/th/th-osh/th-osh-heat) Enviliance ASIA · 2026 · Opened and checked
+- [Landscape Assessment and Gap Analysis for Heatwave Management](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf) GIZ India with ADRA India (Integrated Climate Risk Management in India project) · 2026 · Opened and checked
 - [Malaysia's Gig Workers Act](https://www.isis.org.my/wp-content/uploads/2026/07/Gig-Workers-Bill-Malaysia_090726_online.pdf) Institute of Strategic and International Studies (ISIS) Malaysia · 2026 · Opened and checked
 - [Convention concerning decent work in the platform economy (C193)](https://www.ilo.org/sites/default/files/2026-06/ILC114-Instrument%20C.193-EN.pdf) International Labour Organization · 2026 · Opened and checked
 - [Gig Workers Act 2025 (Act 872), in the ILO database of platform work legislation](https://digitallabour.ilo.org/legislation/gig-workers-act-2025) International Labour Organization · 2026 · Opened and checked

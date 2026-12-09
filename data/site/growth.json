@@ -7013,6 +7013,52 @@
     "/kiln-heat/worksheet/"
    ],
    "links": []
+  },
+  {
+   "id": "g-adra-heat-1",
+   "kind": "evidence",
+   "root": "experience",
+   "added": "2026-12-09",
+   "pr": 453,
+   "title": "What workers, health staff and families in Delhi and Amravati said about heat",
+   "why": "A 2026 field assessment by GIZ India with ADRA India, drawn from focus groups and interviews, now strengthens the pages on homes that are also workplaces, care through heat, rest without losing income, construction sites and workplace heat law, and joins the Evidence map.",
+   "places": [
+    "india"
+   ],
+   "people": [],
+   "topics": [],
+   "event": {
+    "what": "Findings from a heatwave landscape assessment and gap analysis read into existing pages",
+    "date": "2026-12-09"
+   },
+   "review": "Each line shows only when the terms it rests on were found in the report; accounts are participant-reported and local, and no participant or staff member is named",
+   "pages": [
+    [
+     "/home-is-also-the-workplace/",
+     "Home is also the workplace"
+    ],
+    [
+     "/care-through-heat/",
+     "Care through heat"
+    ],
+    [
+     "/rest-without-losing-income/",
+     "Rest without losing income"
+    ],
+    [
+     "/construction-heat/",
+     "Heat on construction sites"
+    ],
+    [
+     "/act/workplace-heat-law/",
+     "Workplace heat law in Asia"
+    ]
+   ],
+   "action": [
+    "Read what people said about rest and income",
+    "/rest-without-losing-income/"
+   ],
+   "links": []
   }
  ]
 }

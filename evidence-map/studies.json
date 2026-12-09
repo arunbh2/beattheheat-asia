@@ -2145,6 +2145,20 @@
   {
    "cycle": "poverty",
    "cycle_name": "The poverty–heat trap",
+   "title": "Landscape Assessment and Gap Analysis for Heatwave Management",
+   "by": "GIZ India with ADRA India, Integrated Climate Risk Management in India (InCRIS) project",
+   "year": "2026",
+   "kind": "Other studies and reports",
+   "grade": "other",
+   "from_region": "yes",
+   "where": "Delhi (informal settlements, labour chowks, gig workers) and six villages of Amravati district, Maharashtra, India",
+   "url": "https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf",
+   "limit": "A purposive sample in two places, reported as participants described it; no measurements and no comparison group. Not an official NDMA publication.",
+   "bib": "@misc{giz2026,\n  title = {Landscape Assessment and Gap Analysis for Heatwave Management},\n  author = {{GIZ India with ADRA India, Integrated Climate Risk Management in India (InCRIS) project}},\n  year = {2026},\n  howpublished = {\\url{https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The poverty–heat trap}\n}"
+  },
+  {
+   "cycle": "poverty",
+   "cycle_name": "The poverty–heat trap",
    "title": "Effects of occupational heat exposure on female brick workers in West Bengal, India",
    "by": "Sett et al., Global Health Action",
    "year": "2014",

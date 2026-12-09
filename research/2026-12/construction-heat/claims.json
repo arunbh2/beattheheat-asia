@@ -160,6 +160,17 @@
    "expect": [
     "construction"
    ]
+  },
+  {
+   "key": "adra",
+   "title": "Landscape Assessment and Gap Analysis for Heatwave Management",
+   "publisher": "GIZ India with ADRA India (Integrated Climate Risk Management in India project)",
+   "year": 2026,
+   "url": "https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf",
+   "kind": "field",
+   "where": "India",
+   "checked": "adra-landscape-2026",
+   "expect": []
   }
  ],
  "claims": [
@@ -468,6 +479,66 @@
     [
      "gaps",
      "construction"
+    ]
+   ]
+  },
+  {
+   "id": "c-ch-adra-chowk",
+   "where": "Library; shaded rest",
+   "text": "At labour chowks in north Delhi, construction workers said there were no shaded rest areas with drinking water.",
+   "rests_on": [
+    [
+     "adra",
+     "absence of shaded rest areas that are equipped with access to drinking water"
+    ]
+   ]
+  },
+  {
+   "id": "c-ch-adra-toilets",
+   "where": "Library; water",
+   "text": "In Delhi, construction workers described paying for each use of a public toilet, with a further charge to bathe, and women workers drinking less to avoid the cost of toilet visits.",
+   "rests_on": [
+    [
+     "adra",
+     "supplementary charge"
+    ],
+    [
+     "adra",
+     "Women workers often limit water intake"
+    ]
+   ]
+  },
+  {
+   "id": "c-ch-adra-cards",
+   "where": "Library; welfare boards",
+   "text": "Many construction workers in Delhi had no labour card, and few women held one; applying or renewing could cost a daily wage earner far more than the official fees.",
+   "rests_on": [
+    [
+     "adra",
+     "lack labour cards"
+    ],
+    [
+     "adra",
+     "Women are notably underrepresented among those with labour cards"
+    ],
+    [
+     "adra",
+     "the registration fee is"
+    ]
+   ]
+  },
+  {
+   "id": "c-ch-adra-wage",
+   "where": "Library; rest breaks",
+   "text": "Construction workers in Delhi said they keep working through heat illness because rest costs the day's earnings, and asked for wage support on extreme heat days.",
+   "rests_on": [
+    [
+     "adra",
+     "choosing to rest results in the forfeiture of potential earnings"
+    ],
+    [
+     "adra",
+     "monetary assistance package for a minimum number of days"
     ]
    ]
   }

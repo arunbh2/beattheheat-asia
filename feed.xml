@@ -5,8 +5,15 @@
   <link href="https://beattheheat.asia/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://beattheheat.asia/growing/" rel="alternate" type="text/html"/>
   <id>https://beattheheat.asia/</id>
-  <updated>2026-12-07T00:00:00Z</updated>
+  <updated>2026-12-09T00:00:00Z</updated>
   <rights>CC BY 4.0</rights>
+  <entry>
+    <title>What workers, health staff and families in Delhi and Amravati said about heat</title>
+    <link href="https://beattheheat.asia/growing/#g-adra-heat-1" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-adra-heat-1</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <summary>A 2026 field assessment by GIZ India with ADRA India, drawn from focus groups and interviews, now strengthens the pages on homes that are also workplaces, care through heat, rest without losing income, construction sites and workplace heat law, and joins the Evidence map.</summary>
+  </entry>
   <entry>
     <title>What applies to my workplace: the heat law guide turned into a tool</title>
     <link href="https://beattheheat.asia/growing/#g-100x-law-tool-1" rel="alternate" type="text/html"/>
@@ -209,12 +216,5 @@
     <id>https://beattheheat.asia/growing/#g-q-power-dependent-2026-12-01</id>
     <updated>2026-12-01T00:00:00Z</updated>
     <summary>In Florida, nursing home residents who lost power after a hurricane had higher odds of dying within a week and a month; how many people in the region rely on powered devices is still not counted.</summary>
-  </entry>
-  <entry>
-    <title>Hot and polluted days</title>
-    <link href="https://beattheheat.asia/growing/#g-q-joint-alerts-2026-12-01" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-q-joint-alerts-2026-12-01</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>A global model found days that are both hot and polluted becoming more frequent, with India carrying by far the largest burden among the most affected countries; it does not test whether one joint warning protects people better.</summary>
   </entry>
 </feed>
