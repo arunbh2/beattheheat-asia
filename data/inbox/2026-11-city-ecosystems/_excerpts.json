@@ -1685,13 +1685,7 @@
   "archive": "https://web.archive.org/web/20251118182620/https://koran-jakarta.com/2025-10-17/pemprov-dki-siaga-hadapi-panas-ekstrem",
   "title": "",
   "found": {
-   "Pramono": false,
-   "Pramono Anung menginstruksikan seluruh perangkat daerah untuk bergerak cepat melakukan mitigasi": false,
-   "mencapai 35 derajat Celsius": false,
-   "meningkatkan kesiapsiagaan fasilitas kesehatan dalam menangani kasus dehidrasi": false,
-   "distribusi air minum bagi kelompok rentan": false,
-   "mempercepat penanaman pohon dan penyemprotan water mist pada jam-jam puncak panas": false,
-   "memastikan setiap sekolah menerapkan SOP darurat suhu panas, termasuk pengaturan aktivitas luar ruangan bagi peserta didik": false
+   "Pramono": false
   },
   "around": [],
   "opening": ""
@@ -1707,6 +1701,8 @@
    "Pramono": true,
    "Gubernur DKI Jakarta Pramono Anung telah menginstruksikan jajarannya untuk mengambil langkah-langkah mitigasi": true,
    "melanjutkan dan memperluas Operasi Modifikasi Cuaca (OMC) untuk mengatur distribusi curah hujan dan mengurangi intensitas panas": true,
+   "meningkatkan kesiapan fasilitas kesehatan untuk menangani kasus terkait panas ekstrem, seperti dehidrasi, heatstroke, dan ISPA": true,
+   "mempercepat program penanaman pohon untuk mengurangi efek": true,
    "melaporkan kondisi darurat melalui layanan 112": true,
    "Informasi lebih lanjut dapat diakses melalui JAKI": true
   },
@@ -1724,7 +1720,11 @@
   "title": "Pemprov DKI Siaga Hadapi Panas Ekstrem, Fokus Pada Keselamatan Warga",
   "found": {
    "Pramono": true,
+   "menginstruksikan seluruh perangkat daerah untuk melakukan mitigasi berbasis data dan kolaborasi lintas sektor": true,
+   "(16/10/2025) mencapai 35 derajat Celsius": true,
    "distribusi air minum bagi kelompok rentan": true,
+   "melakukan penyemprotan water mist dan penanaman pohon untuk menurunkan suhu mikro": true,
+   "Dinas Pendidikan mengatur ulang aktivitas luar ruangan di sekolah": true,
    "menggandeng komunitas dan perusahaan air minum untuk menyediakan akses air di ruang publik": true
   },
   "around": [
@@ -1741,8 +1741,7 @@
   "archive": "https://web.archive.org/web/20251025233027/https://rm.id/baca-berita/megapolitan/286753/dki-terapkan-6-jurus-redam-dampak-buruk-waspada-cuaca-ekstrem-bisa-ganggu-fungsi-otak",
   "title": "",
   "found": {
-   "water mist": false,
-   "Standar Operasional Prosedur (SOP) Suhu Darurat di sekolah": false
+   "water mist": false
   },
   "around": [],
   "opening": ""
