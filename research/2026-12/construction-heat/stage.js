@@ -9,10 +9,12 @@ const fs = require("fs"), path = require("path");
 const HERE = __dirname, DIR = path.join(HERE, "..", "..", "..", "data", "inbox", "2026-12-construction-heat"), OUT = path.join(DIR, "sources.json");
 const C = JSON.parse(fs.readFileSync(path.join(HERE, "claims.json"), "utf8"));
 const prev = fs.existsSync(OUT) ? Object.fromEntries(JSON.parse(fs.readFileSync(OUT, "utf8")).map(r => [r.url, r])) : {};
-const by = Object.fromEntries(C.sources.map(s => [s.key, { id: "src-ch-" + s.key, type: "source", keys: [s.key], title: s.title, publisher: s.publisher,
+// a source with "checked" was staged and checked in another batch (gate.js reads it there), so it is not staged again
+const by = Object.fromEntries(C.sources.filter(s => !s.checked).map(s => [s.key, { id: "src-ch-" + s.key, type: "source", keys: [s.key], title: s.title, publisher: s.publisher,
   year: s.year, url: s.url, kind: s.kind, where: s.where || "Global", expect: [...s.expect], claims: [] }]));
 const bad = [];
 for (const c of C.claims) for (const [k, term] of [...c.rests_on, ...(c.alt || []), ...(c.alts || []).flat()]) {
+  if ((C.sources.find(s => s.key === k) || {}).checked) continue;
   const r = by[k]; if (!r) { bad.push(`${c.id}: no source "${k}"`); continue; }
   if (!r.expect.includes(term)) r.expect.push(term);
   if (!r.claims.includes(c.id)) r.claims.push(c.id);

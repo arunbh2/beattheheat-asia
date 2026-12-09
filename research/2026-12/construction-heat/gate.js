@@ -13,8 +13,10 @@ const S = Object.fromEntries(C.sources.map(s => [s.key, s]));
 const X = fs.existsSync(path.join(INBOX, "_excerpts.json")) ? JSON.parse(fs.readFileSync(path.join(INBOX, "_excerpts.json"), "utf8")) : {};
 const said = key => [((X["src-ch-" + key] || {}).title || ""), ...((X["src-ch-" + key] || {}).around || [])].join(" ").toLowerCase().replace(/\s+/g, " ");
 // a term counts when the checker found it, or when its excerpts of the page (what the reviewer reads) contain it
-const ok = (key, term) => !!(T[S[key].url] || {})[term] || said(key).includes(term.toLowerCase());
-const opens = key => /^(OK|REDIRECT|BLOCKED)/.test(String(L[S[key].url] || ""));
+// a source already checked in another batch ("checked": its staged id) is read through tools/source-gate.js, never staged again
+const SG = require("../../../tools/source-gate.js");
+const ok = (key, term) => S[key].checked ? SG.found(S[key].checked, [term]) : !!(T[S[key].url] || {})[term] || said(key).includes(term.toLowerCase());
+const opens = key => S[key].checked ? !!SG.get(S[key].checked) : /^(OK|REDIRECT|BLOCKED)/.test(String(L[S[key].url] || ""));
 const test = set => { const miss = set.filter(([k, t]) => !(opens(k) && ok(k, t))).map(([k, t]) => `${k}: "${t}"`);
   return { pass: !miss.length, miss, used: [...new Set(set.map(([k]) => k))] }; };
 const confirmed = [], dropped = [];

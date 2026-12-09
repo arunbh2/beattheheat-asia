@@ -27,6 +27,7 @@ const id = s => ALIAS[s] || s;
 // informal, or any; a list where a line names more than one) and names (measure: names a heat measure or limit; pay: paid
 // rest or compensation; order: a local order; context: a figure, not a rule, left out of the tool)
 const F = (at, where, who, names = []) => ({ at, where, who: [].concat(who), names });
+const ADRA_LAW = require("../research/2026-12/adra-heat/claims.js").LINES.find(l => l.key === "adraLawGig");
 const C = (text, terms, src, o = {}) => ({ text, terms, src: [].concat(src).map(id), key: o.key || null, over: o.over || null, fit: o.fit || null });
 const via = c => c.src.find(s => G.found(s, c.terms)) || "";
 const ok = c => !!(c.terms.length && via(c));
@@ -160,6 +161,9 @@ const SOUTH = [
     ["21st November 2025", "Occupational Safety, Health and Working Conditions Code"], ["nx-in-pib", "nx-in-pib-copy", "ew-in-taxmann"], { fit: F("in", "any", "employee") }),
   C("In March 2026, Odisha's government barred outdoor labour work from 11 am to 3 pm during the heatwave.",
     ["11 am to 3 pm", "outdoor"], "ew-in-odisha", { fit: F("in", "outdoor", "any", ["order"]) }),
+  // the GIZ India and ADRA India assessment's account of the NDMA advisory (research/2026-12/adra-heat/claims.js); the
+  // advisory itself is staged as a lead (adra-ndma-gig-2025), and a line from its own words would replace this one ({ over })
+  C(ADRA_LAW.text, ADRA_LAW.terms, "adra-landscape-2026", { key: "in-ndma-gig", fit: F("in", "outdoor", "platform") }),
   C("Pakistan's Factories Act, 1934 has a section on ventilation and temperature in factories.",
     ["Ventilation and temperature"], ["ew-pk-factories", "ew-pk-factories-2"], { fit: F("pk", "indoor", "employee") }),
   C("Bangladesh's Labour Act, 2006 also has a section on ventilation and temperature.",

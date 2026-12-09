@@ -1,0 +1,25 @@
+{
+ "week": "2026-12-adra-heat",
+ "note": "The GIZ India and ADRA India landscape assessment and gap analysis for heatwave management (2026), shared by the owner on 9 December 2026; its source checked in data/inbox/2026-12-adra-heat/; the finding is written from the report itself; reviewed in a Claude Code session; merging the pull request is the sign-off. No expert has reviewed this entry.",
+ "candidates": [
+  {
+   "id": "adra-landscape-2026",
+   "decision": "accept",
+   "title": "Landscape Assessment and Gap Analysis for Heatwave Management",
+   "url": "https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf",
+   "first_author": "GIZ India with ADRA India",
+   "venue": "Integrated Climate Risk Management in India (InCRIS) project",
+   "date": "2026",
+   "review": {
+    "cycle": "poverty",
+    "grade": "other",
+    "where": "Delhi (informal settlements, labour chowks, gig workers) and six villages of Amravati district, Maharashtra, India",
+    "finding": "Focus groups and interviews with residents of informal settlements, construction and gig workers, farmers, health workers and officials found that people paid by the day or the delivery keep working through heat illness to protect earnings, and that tenure, electricity costs, water, toilets and clinic hours shape who can protect themselves.",
+    "limit": "A purposive sample in two places, reported as participants described it; no measurements and no comparison group. Not an official NDMA publication.",
+    "outcome": "experience of heat, coping and access to services",
+    "result_kind": "participant-reported experience",
+    "transfer": "local"
+   }
+  }
+ ]
+}

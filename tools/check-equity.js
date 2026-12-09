@@ -74,7 +74,7 @@ for (const p of pages) {
   ok(!/\b(pregnancy[- ]safe|newborn[- ]safe|tenant[- ]safe|gender[- ]equitable|clinically approved|risk score|vulnerability score)\b/i.test(t), `/${p}/ uses no certification labels or scores`);
   ok(!/\bshould\b|\bmust\b|—/i.test(t), `/${p}/ keeps the site's voice`);
 }
-ok(Object.values(H.CLAIMS).every(c => G.passed(c.src)), "every evidence statement on the health and equity pages rests on a source that passed its check");
+ok(Object.values(H.CLAIMS).every(c => c.terms ? G.found(c.src, c.terms) : G.passed(c.src)), "every evidence statement on the health and equity pages rests on a source that passed its check");
 ok(/Illustrative situation, a composite/.test(read("home-is-also-the-workplace/index.html")) && /Illustrative comparison\. It does not calculate safe working time/.test(read("rest-without-losing-income/index.html")) && /Illustrative disruptions/.test(read("care-through-heat/index.html")), "each interaction says it is illustrative and predicts nothing");
 ok(/gives no personal medical advice and asks nothing about anyone’s pregnancy/.test(read("care-through-heat/index.html")), "the pregnancy section gives no personal advice and asks for no disclosure");
 const fh = read("factory-heat/index.html");

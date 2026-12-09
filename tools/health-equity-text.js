@@ -4,7 +4,7 @@
 // passed its content check. Situations are composite or illustrative, never real people, and carry no numbers.
 "use strict";
 // evidence kinds, kept apart: guidance is not an evaluation, a study is not a programme report
-const KIND = { guide: "Guidance", study: "Study", review: "Systematic review", model: "Modelling study", qual: "Qualitative study", worker: "Worker-organisation research", report: "Implementer or industry report", programme: "Programme record" };
+const KIND = { guide: "Guidance", study: "Study", review: "Systematic review", model: "Modelling study", qual: "Qualitative study", worker: "Worker-organisation research", report: "Implementer or industry report", field: "Field assessment (focus groups and interviews)", programme: "Programme record" };
 const E = (src, kind, text, supports, result) => ({ src, kind, text, supports, result });
 // what kind of result a line reports (research/2026-12/pmc-frontiers/protocol.md); shown so a temperature drop or a
 // training score is never read as a health benefit. Lines without one predate the scan.
@@ -58,6 +58,10 @@ const CLAIMS = {
   bils: E("sp-bangladesh-b12", "worker", "A Bangladeshi labour institute has called for informal-sector workers to be included in the Employment Injury Scheme (2026).", "proposal"),
   sewa: E("csd9-sewa-cgap", "report", "SEWA, an organisation of women in informal work, set up a Climate Welfare Facility, documented by CGAP.", "reported")
 };
+// the GIZ India and ADRA India landscape assessment (2026): its lines live in research/2026-12/adra-heat/claims.js, and
+// each shows only when every term it names was found in the report (terms; tools/source-gate.js found)
+const ADRA = require("../research/2026-12/adra-heat/claims.js");
+ADRA.LINES.filter(l => ["home", "care", "rest"].includes(l.page)).forEach(l => { CLAIMS[l.key] = Object.assign(E(ADRA.ID, "field", l.text, "", "reported"), { terms: l.terms }); });
 // the nine parts of heat risk, physiology kept apart from social conditions
 const FRAME = [["Environmental exposure", "social"], ["Workload and activity", "social"], ["Physiological susceptibility", "body"], ["Housing and infrastructure", "social"], ["Income and employment arrangements", "social"], ["Care responsibilities", "social"], ["Access to services", "social"], ["Decision-making power", "social"], ["The ability to recover", "both"]];
 
