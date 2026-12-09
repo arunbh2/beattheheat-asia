@@ -273,12 +273,17 @@ const QUESTIONS = [
   Q("Infrastructure", "What is the impact and likelihood of heat damage to the city's infrastructure in future?", "Infrastructure risk assessment (the relevant fields of engineering)",
     [], ["Review of infrastructure operator"])
 ];
+// Sustainable Energy for All's Chilling Prospects work on counting and mapping heat risk where records are thin
+// (research/2026-12/seforall-heat/claims.js, batch 2026-12-seforall-heat); each line shows only when its terms were found
+const SE = require("../research/2026-12/seforall-heat/claims.js");
+const THIN = { h: "Where records are thin", lede: "Most heat deaths in the region are not recorded as heat. Sustainable Energy for All's Chilling Prospects work, read beside the note, describes ways to count and map heat risk when records are thin.",
+  list: SE.on("assessment").map(l => C(l.text, l.terms, l.src)) };
 const TN_LIMIT = "The note offers methods, not a standard, and describes cities as examples. Where Common Shade suggests a starting point, that is the site's own reading: its data are city-wide or modelled and do not replace a local assessment.";
 
 // the lines a page may show (each claim checked); the build names what was held back
 function gate(list) { const shown = [], held = []; list.forEach(c => (ok(c) ? shown : held).push(c)); return { shown, held }; }
 function heldBack() {
-  const all = [...FINDINGS, ...DONE, INTERVENTIONS_CLAIM, CLUSTER_CLAIM, TENURE, DIMENSIONS_CLAIM, ...SCHEMES, ...READERS.map(r => r.claim).filter(Boolean), ...MARKET, ELSEWHERE, ...LIMITS, LEVELS_CLAIM, PRELIM_Q_CLAIM, CHANNELS, ...PROCESS, ...QUESTIONS];
+  const all = [...FINDINGS, ...DONE, INTERVENTIONS_CLAIM, CLUSTER_CLAIM, TENURE, DIMENSIONS_CLAIM, ...SCHEMES, ...READERS.map(r => r.claim).filter(Boolean), ...MARKET, ELSEWHERE, ...LIMITS, LEVELS_CLAIM, PRELIM_Q_CLAIM, CHANNELS, ...PROCESS, ...QUESTIONS, ...THIN.list];
   return all.filter(c => !ok(c)).map(c => `${c.src}: ${c.terms.join(" + ")}`);
 }
 
@@ -302,6 +307,7 @@ function md(site = SITE) {
     ...(ok(LEVELS_CLAIM) ? LEVELS.map(l => `- Level ${l.n}, ${l.name} (${l.scale}): ${l.when} Aim: ${l.aim} Approach: ${l.approach}${l.questions.length && ok(PRELIM_Q_CLAIM) ? ` Questions: ${l.questions.join(" ")}` : ""}`) : []),
     ok(CHANNELS) ? CHANNELS.text : "", "How cities have gone about it:", ...gate(PROCESS).shown.map(c => `- ${strip(c.text)}`),
     "Questions, methods and where to start:", ...gate(QUESTIONS).shown.map(q => `- ${q.aspect}: ${q.q} Methods: ${q.methods}. On Common Shade: ${q.start.length ? q.start.map(([u, t]) => `${t} ${site}${u}`).join("; ") : NONE}`),
+    ...(gate(THIN.list).shown.length ? [`${THIN.h}: ${THIN.lede}`, ...gate(THIN.list).shown.map(c => `- ${c.text} (${(G.get(c.src) || {}).title || c.src})`)] : []),
     `Limits: ${TN_LIMIT}`];
   return out.filter(Boolean).join("\n");
 }
@@ -309,4 +315,4 @@ const strip = s => s.replace(/<[^>]+>/g, "");
 
 module.exports = { SITE, LF, TN, FINDINGS, DONE, PILLARS, INTERVENTIONS, INTERVENTIONS_CLAIM, CLUSTERS, CLUSTER_CLAIM, CLUSTER_NOTE, TENURE,
   DIMENSIONS, DIMENSIONS_CLAIM, DIMENSIONS_NOTE, SCHEMES, READERS, MARKET, ELSEWHERE, LIMITS, STUDIES, studies,
-  LEVELS, LEVELS_CLAIM, PRELIM_Q_CLAIM, CHANNELS, PROCESS, QUESTIONS, NONE, TN_LIMIT, ok, gate, heldBack, md, strip };
+  LEVELS, LEVELS_CLAIM, PRELIM_Q_CLAIM, CHANNELS, PROCESS, QUESTIONS, NONE, TN_LIMIT, THIN, ok, gate, heldBack, md, strip };

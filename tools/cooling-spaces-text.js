@@ -58,6 +58,11 @@ const SOURCES = [
 ];
 // documents checked in earlier batches, cited by their existing ids (the terms these lines rest on were checked there)
 const EARLIER = ["hi-a-sr-structure", "src-ce-del-wiego"];
+// Sustainable Energy for All's heat work (batch 2026-12-seforall-heat): its lines live in
+// research/2026-12/seforall-heat/claims.js and join the lists below by `at`; each shows only when its terms were found
+const SE = require("../research/2026-12/seforall-heat/claims.js");
+const SE_AT = at => SE.on("cooling-spaces").filter(l => l.at === at).map(l => C(l.text, l.terms, l.src));
+EARLIER.push(...[...new Set(SE.on("cooling-spaces").map(l => l.src))]);
 
 // ---------- the evidence, line by line ----------
 const RELIEF = [
@@ -105,6 +110,7 @@ const NIGHT = [
     ["participants were unaffected by fan use", "36 degrees Celsius with 45 percent relative humidity"], "ccs-fans-older"),
   C("A water-soaked t-shirt, without a fan, eased heat strain in older people in hot and moderately humid conditions.",
     ["wearing a water-soaked t-shirt without, but not with, electric fan use"], "ccs-wet-shirt"),
+  ...SE_AT("NIGHT"),
 ];
 const DAY = [
   C("After the 2025 heatwave, 90 per cent of street vendors surveyed in Delhi cut their working hours. None of the 17 markets surveyed had a municipal water point, and borrowing among vendors doubled.",
@@ -129,6 +135,7 @@ const DAY = [
     ["No payouts triggered", "Insurance triggers were met for 46,339 members (93 per cent of enrolled)", "Insurance alone cannot meet the complex and evolving risks facing informal workers"], "ccs-sewa-ilo"),
   C("Its trigger was set as a percentile for each of the 23 places covered, so it follows each place's own climate.",
     ["individual percentile for each of the 23 participating cities/communities across northwestern India"], "hi-a-sr-structure"),
+  ...SE_AT("DAY"),
 ];
 const PUBLIC = [
   C("Bangkok counted more than 59,000 visits in its cooling centres' first two weeks. Beyond 313 indoor centres, it set up 272 heat relief points in public parks, 15-minute parks and temples.",
@@ -141,6 +148,7 @@ const PUBLIC = [
     ["cold drinking water, ORS, shaded areas, wet towels, and first aid"], "ccs-karachi-2026"),
   C("Barcelona's climate shelters serve as refuges from heat in summer and cold in winter, and most are open all year round, so they are familiar places before a heatwave arrives.",
     ["Most of them are open all year round"], "ccs-bcn"),
+  ...SE_AT("PUBLIC"),
 ];
 
 // the 24-hour picture: rows drawn only when the line they rest on is shown

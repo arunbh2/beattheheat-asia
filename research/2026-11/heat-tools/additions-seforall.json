@@ -1,0 +1,258 @@
+{
+ "about": "Sustainable Energy for All's heat tools (9 December 2026), read when the owner shared SEforALL's heat work; kept only where the provider's own words passed the source check (research/2026-12/seforall-heat, confirmed.json). Neither is a validated or tested product.",
+ "sources": [
+  {
+   "id": "se_gca",
+   "title": "Global Cooling Access Dashboard",
+   "publisher": "Sustainable Energy for All",
+   "url": "https://www.seforall.org/global-cooling-access",
+   "review_depth": "source_page_reviewed",
+   "accessed_on": "2026-12-09",
+   "scope": "Public page checked by Common Shade's source check (batch 2026-12-seforall-heat); no live tool execution or independent validation."
+  },
+  {
+   "id": "se_gca_launch",
+   "title": "Sustainable Energy for All launches first-of-its-kind global dashboard on heat-related needs",
+   "publisher": "Sustainable Energy for All",
+   "url": "https://www.seforall.org/news/sustainable-energy-for-all-launches-first-of-its-kind-global-dashboard-on-heat-related-needs",
+   "review_depth": "source_page_reviewed",
+   "accessed_on": "2026-12-09",
+   "scope": "Public page checked by Common Shade's source check (batch 2026-12-seforall-heat); no live tool execution or independent validation."
+  },
+  {
+   "id": "se_prospectus",
+   "title": "Investment Prospectus Guide for Heat and Cooling Action Plans",
+   "publisher": "Sustainable Energy for All",
+   "url": "https://www.seforall.org/publications/investment-prospectus-guide-for-heat-and-cooling-action-plans",
+   "review_depth": "source_page_reviewed",
+   "accessed_on": "2026-12-09",
+   "scope": "Public page checked by Common Shade's source check (batch 2026-12-seforall-heat); no live tool execution or independent validation."
+  }
+ ],
+ "confirm": {
+  "se_gca": [
+   "c-tool-gca"
+  ],
+  "se_gca_launch": [
+   "c-tool-gca"
+  ],
+  "se_prospectus": [
+   "c-tool-prospectus"
+  ]
+ },
+ "records": [
+  {
+   "origin": "external",
+   "id": "seforall_cooling_access_dashboard",
+   "name": "Global Cooling Access Dashboard",
+   "provider": "Sustainable Energy for All (SEforALL)",
+   "resource_type": "data_portal",
+   "decision_tags": [
+    "prioritise_places",
+    "check_inclusion"
+   ],
+   "user_roles": [
+    "city",
+    "ngo",
+    "funder",
+    "researcher"
+   ],
+   "summary": "Tracks how many people are at risk of lacking access to cooling, by country and region, from 2000 with projections to 2030, including figures by gender.",
+   "inputs": [
+    "Choose a country or region to explore."
+   ],
+   "outputs": [
+    "Estimates of people in each of SEforALL's cooling-access risk groups (rural poor, urban poor, lower-middle income, middle income), with trends and gender-disaggregated figures, downloadable as charts and data."
+   ],
+   "geography": {
+    "country_codes": [],
+    "scope": "global",
+    "asia_applicability": "editorial_relevance_not_local_validation",
+    "local_validation_countries": [],
+    "spatial_scale": "Country and region"
+   },
+   "time_horizons": [
+    "multiple"
+   ],
+   "heat_metrics": [
+    "provider_defined"
+   ],
+   "method_summary": "SEforALL's Chilling Prospects analysis, which uses poverty and electricity access as measures of whether people can afford or run basic cooling; risk groups and thresholds are its own.",
+   "limitations": [
+    "Country-level estimates; they do not show who lacks cooling within a city or district.",
+    "Risk groups rest on income lines and electricity access, not on measured indoor temperatures or health outcomes.",
+    "These are SEforALL's own estimates and groupings, not a ranking of countries."
+   ],
+   "src": [
+    "se_gca",
+    "se_gca_launch"
+   ],
+   "url": "https://www.seforall.org/global-cooling-access",
+   "next": "/understand/cooling-trap/",
+   "unknown": [
+    "access.licence"
+   ],
+   "access": {
+    "mode": "public_read",
+    "registration_required": false,
+    "price_amount": null,
+    "currency": null,
+    "licence": null,
+    "licence_status": "not_verified",
+    "rehosting_allowed": null
+   },
+   "follow": [
+    "Check the dashboard's data licence before reusing figures.",
+    "Check whether country reports name sub-national figures."
+   ],
+   "technical": {
+    "api_status": "not_checked",
+    "api_docs_url": null,
+    "integration_mode": "link_out",
+    "live_execution_tested": false
+   },
+   "evidence": {
+    "review_depth": "source_page_reviewed",
+    "reviewed_on": "2026-12-09",
+    "local_validation_status": "not_assessed",
+    "source_ids": [
+     "se_gca",
+     "se_gca_launch"
+    ],
+    "classification_basis": "Provider description plus editorial categorisation; not independent certification."
+   },
+   "publication": {
+    "status": "provisional_listing",
+    "featured": false,
+    "maintenance_status": "not_verified",
+    "next_review_due": "2027-03-09"
+   },
+   "links": {
+    "primary_url": "https://www.seforall.org/global-cooling-access",
+    "common_shade_next_step": "/understand/cooling-trap/"
+   },
+   "field_provenance": {
+    "provider_facts_source_ids": [
+     "se_gca",
+     "se_gca_launch"
+    ],
+    "editorial_fields": [
+     "decision_tags",
+     "user_roles",
+     "limitations",
+     "links.common_shade_next_step"
+    ],
+    "unknown_fields": [
+     "access.licence"
+    ]
+   },
+   "follow_up_checks": [
+    "Check the dashboard's data licence before reusing figures.",
+    "Check whether country reports name sub-national figures."
+   ]
+  },
+  {
+   "origin": "external",
+   "id": "seforall_investment_prospectus_guide",
+   "name": "Investment Prospectus Guide for Heat and Cooling Action Plans",
+   "provider": "Sustainable Energy for All (SEforALL)",
+   "resource_type": "guidance",
+   "decision_tags": [
+    "plan_response",
+    "assess_finance"
+   ],
+   "user_roles": [
+    "city",
+    "funder"
+   ],
+   "summary": "A step-by-step guide for subnational governments to turn the priorities in a heat action plan into costed, finance-ready proposals.",
+   "inputs": [
+    "The priority actions in a heat action plan, local budget and cost data, or stated benchmarks where data are missing."
+   ],
+   "outputs": [
+    "Five steps (projects, stakeholders, financial preparation and scenario analysis, investment prospectus, marketplace), with a worked example and core financial definitions."
+   ],
+   "geography": {
+    "country_codes": [],
+    "scope": "global",
+    "asia_applicability": "requires_contextual_adaptation",
+    "local_validation_countries": [],
+    "spatial_scale": "County or city"
+   },
+   "time_horizons": [
+    "planning"
+   ],
+   "heat_metrics": [
+    "provider_defined"
+   ],
+   "method_summary": "Informed by work with county governments in Kenya and designed to be adapted to other subnational contexts; it does not treat every measure as commercially bankable.",
+   "limitations": [
+    "Developed with county governments in Kenya; finance rules and budget processes differ in South and Southeast Asia.",
+    "A preparation method, not a source of money; it does not assess whether a measure protects people.",
+    "Not an evaluation of any plan."
+   ],
+   "src": [
+    "se_prospectus"
+   ],
+   "url": "https://www.seforall.org/publications/investment-prospectus-guide-for-heat-and-cooling-action-plans",
+   "next": "/fund/public-finance/",
+   "unknown": [
+    "access.licence"
+   ],
+   "access": {
+    "mode": "public_read",
+    "registration_required": false,
+    "price_amount": null,
+    "currency": null,
+    "licence": null,
+    "licence_status": "not_verified",
+    "rehosting_allowed": null
+   },
+   "follow": [
+    "Look for a city or county in South or Southeast Asia that has used it."
+   ],
+   "technical": {
+    "api_status": "not_checked",
+    "api_docs_url": null,
+    "integration_mode": "link_out",
+    "live_execution_tested": false
+   },
+   "evidence": {
+    "review_depth": "source_page_reviewed",
+    "reviewed_on": "2026-12-09",
+    "local_validation_status": "not_assessed",
+    "source_ids": [
+     "se_prospectus"
+    ],
+    "classification_basis": "Provider description plus editorial categorisation; not independent certification."
+   },
+   "publication": {
+    "status": "provisional_listing",
+    "featured": false,
+    "maintenance_status": "not_verified",
+    "next_review_due": "2027-03-09"
+   },
+   "links": {
+    "primary_url": "https://www.seforall.org/publications/investment-prospectus-guide-for-heat-and-cooling-action-plans",
+    "common_shade_next_step": "/fund/public-finance/"
+   },
+   "field_provenance": {
+    "provider_facts_source_ids": [
+     "se_prospectus"
+    ],
+    "editorial_fields": [
+     "decision_tags",
+     "user_roles",
+     "limitations",
+     "links.common_shade_next_step"
+    ],
+    "unknown_fields": [
+     "access.licence"
+    ]
+   },
+   "follow_up_checks": [
+    "Look for a city or county in South or Southeast Asia that has used it."
+   ]
+  }
+ ]
+}
