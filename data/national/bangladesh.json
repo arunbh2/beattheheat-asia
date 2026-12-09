@@ -1,0 +1,51 @@
+{
+ "slug": "bangladesh",
+ "examined": "2026-12-09",
+ "read": "Sources Common Shade had already checked that name Bangladesh (health, labour, anticipatory action, city records and public finance), the Bangladesh Meteorological Department's heat wave warnings page, the National Cooling Plan and the national building code's energy chapter. Not a full review of laws, rules or budgets.",
+ "levers": {
+  "warning": [
+   { "state": "found", "text": "The Bangladesh Meteorological Department publishes heat wave warnings.", "holder": "Bangladesh Meteorological Department", "sources": [ { "id": "nhs-bd-bmd", "terms": ["Heat Wave Warnings", "Bangladesh Meteorological Department"] } ] }
+  ],
+  "health": [
+   { "state": "found", "text": "National guidelines (5 May 2024) protect children and pregnant women from heat stress.", "holder": "Directorate General of Health Services (DGHS)", "sources": [ { "id": "src-hv-s37", "terms": ["5 May 2024", "DGHS", "National Guidelines"] } ] },
+   { "state": "found", "text": "The Health National Adaptation Plan 2026 includes heat, with a costing and financing strategies.", "holder": "Government of Bangladesh (health ministry, with IEDCR)", "sources": [ { "id": "src-run-bd-hnap", "terms": ["heat"] }, { "id": "src-run-bd-hnap-2", "terms": ["HNAP Financing Strategies", "Costing of HNAP"] } ] }
+  ],
+  "cooling-centres": [
+   { "state": "found", "text": "In Dhaka, the city's heat work includes cooling zones and 100 water booths.", "holder": "Dhaka North City Corporation", "sources": [ { "id": "src-ce-dha-eco", "terms": ["100 water booths", "cooling zones"] } ] },
+   { "state": "found", "text": "When the Red Crescent's heatwave early action protocol was activated (21 April 2024), it set up cooling stations in three locations in Dhaka.", "holder": "Bangladesh Red Crescent Society", "sources": [ { "id": "src-ce-dha-ah", "terms": ["21 April 2024", "cooling stations in three strategic locations"] } ] }
+  ],
+  "social-protection": [
+   { "state": "found", "text": "The Red Crescent's heatwave early action protocol, activated on 21 April 2024, included multipurpose cash grants.", "holder": "Bangladesh Red Crescent Society", "sources": [ { "id": "src-ce-dha-ah", "terms": ["21 April 2024", "multipurpose cash grants"] } ] },
+   { "state": "found", "text": "The 2024 nationwide heatwave early actions reached 4,000 households with BDT 5000 each, as the operations update reports.", "holder": "Bangladesh Red Crescent Society", "sources": [ { "id": "sp-bangladesh-b6", "terms": ["4,000 households", "BDT 5000"] } ] }
+  ],
+  "plan-city": [
+   { "state": "found", "text": "Dhaka North appointed a Chief Heat Officer on 3 May 2023.", "holder": "Dhaka North City Corporation", "sources": [ { "id": "src-hv-s33", "terms": ["May 3, 2023", "Dhaka North", "Chief Heat Officer"] } ] }
+  ],
+  "work": [
+   { "state": "found", "text": "The Bangladesh Labour Act, 2006 has a section on ventilation and temperature at work. It sets no numeric heat limit in the terms checked.", "holder": "Government of Bangladesh (labour law)", "sources": [ { "id": "ew-bd-labour", "terms": ["Ventilation and temperature"] } ] }
+  ],
+  "cooling-plan": [
+   { "state": "found", "text": "The Bangladesh National Cooling Plan (2021) aims at sustainable cooling and thermal comfort for all, and includes passive cooling interventions for buildings.", "holder": "Department of Environment (Ozone Cell)", "sources": [ { "id": "nhs-bd-ncp", "terms": ["Bangladesh National Cooling Plan", "sustainable cooling and thermal comfort for all", "passive cooling interventions for buildings", "Ozone Cell"] } ] }
+  ],
+  "building-code": [
+   { "state": "found", "text": "The national building code (2020) has a chapter on energy efficiency and sustainability; naturally ventilated buildings provide for half their window area to be openable.", "holder": "Government of Bangladesh (national building code)", "sources": [ { "id": "nhs-bd-bnbc", "terms": ["Energy Efficiency and Sustainability", "Naturally ventilated buildings of all occupancies", "fifty (50) percent of its window area to be openable"] } ] }
+  ],
+  "cool-surfaces": [
+   { "state": "found", "text": "In Dhaka, the city's heat work includes plans to plant trees and create parks, and a tax incentive for rooftop gardens.", "holder": "Dhaka North City Corporation", "sources": [ { "id": "src-ce-dha-eco", "terms": ["plant trees and create parks", "tax incentive for those who set up gardens on their rooftops"] } ] }
+  ],
+  "budget": [
+   { "state": "found", "text": "The climate budget report for 2025-26 names extreme heat and cold-related diseases.", "holder": "Finance Division, Ministry of Finance", "sources": [ { "id": "pub-2025-bd-mof-climate-budget", "terms": ["extreme heat and cold-related diseases"] } ] }
+  ]
+ },
+ "finance": {
+  "instruments": [
+   { "text": "A national climate fund, the Bangladesh Climate Change Trust, has financed projects (an independent review read data on 891 of them).", "sources": [ { "id": "pub-2025-tib-bd-climate-governance", "terms": ["Data on 891 projects under the Bangladesh Climate Change Trust"] } ] }
+  ],
+  "share": [
+   { "text": "The climate budget report for 2025-26 designates BDT 41,208.97 crore for climate-related initiatives and names extreme heat and cold-related diseases. That figure is all climate spending, not money for heat.", "sources": [ { "id": "pub-2025-bd-mof-climate-budget", "terms": ["BDT 41,208.97 crore (BDT 412.09 billion) is designated specifically for climate-related initiatives", "extreme heat and cold-related diseases"] } ] }
+  ],
+  "external": [
+   { "text": "The Red Crescent's heatwave early action protocol carried 499,930 Swiss francs when it was activated in April 2024.", "sources": [ { "id": "src-ce-dha-ah", "terms": ["21 April 2024", "499,930 Swiss francs"] } ] }
+  ]
+ }
+}

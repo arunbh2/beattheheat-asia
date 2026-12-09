@@ -1,6 +1,6 @@
 # A national heat resilience scaffold
 
-**Implementation brief, written for the agent that will carry it out. Status: drafted on 9 December 2026 from a consultancy's workflow slide the owner shared ("Helping countries put in place national heat resilience plans"); revised the same day with SEforALL's investment prospectus guide (section 2b). Not started: it waits for the owner's go and the decisions in section 8.**
+**Implementation brief, written for the agent that will carry it out. Status: drafted on 9 December 2026 from a consultancy's workflow slide the owner shared ("Helping countries put in place national heat resilience plans"); revised the same day with SEforALL's investment prospectus guide (section 2b). The owner agreed all six recommendations in section 8 on 9 December 2026 and asked for every phase.**
 
 ---
 
@@ -207,6 +207,17 @@ Each phase merges on its own once its checks pass (subject to the owner's go).
 - Not a substitute for a country's met service, ministries or their own studies. It is a scaffold that credits them and shows where the records are thin.
 
 ## 8. Decisions for the owner before Phase 1
+
+**Decided on 9 December 2026 (the owner agreed all six recommendations):**
+1. The countries Common Shade covers first (the seven with a country snapshot), on a schema that works for any country.
+2. A "Heat resilience, stage by stage" section on each existing country page, plus the national workbook at `/plan/national/` (Act, tier 2, listed on the hub).
+3. No accounts: keyless only. No heat island layer; UTCI by approximation.
+4. The pilot is India and Bangladesh, side by side.
+5. The workbook is written first for the city or county team turning a heat plan into budget lines.
+6. Option (a): CAPEX, OPEX, cost per person covered and lifecycle cost only; NPV, IRR, payback and DSCR named as what lenders will ask for.
+
+The questions as put:
+
 
 1. **Scope of "any country".** The countries Common Shade covers first, with a schema that works anywhere, or open to any country from the start (which stretches the "South and Southeast Asia" positioning)?
 2. **Where it lives.** A "Heat resilience, stage by stage" section on each existing country page plus `/plan/national/`, or its own section such as `/national-heat-plans/<country>/`? Both are tier 2 in Act.

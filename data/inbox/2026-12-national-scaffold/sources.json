@@ -1,0 +1,104 @@
+[
+ {
+  "type": "source",
+  "id": "nhs-in-icap",
+  "title": "India Cooling Action Plan",
+  "publisher": "Ministry of Environment, Forest and Climate Change, Government of India",
+  "year": 2019,
+  "kind": "Official plan",
+  "url": "https://ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf",
+  "expect": [
+   "sustainable cooling and thermal comfort for all",
+   "room air conditioners, fans and refrigerators",
+   "star labelling has",
+   "Bureau of Energy",
+   "(ECBC) has been published and instated in several States"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "nhs-in-ndma",
+  "title": "Guidelines for Preparation of Action Plan: Prevention and Management of Heat Wave",
+  "publisher": "National Disaster Management Authority, Government of India",
+  "year": 2019,
+  "kind": "Official guideline",
+  "url": "https://ndma.gov.in/sites/default/files/PDF/Guidelines/heatwaveguidelines.pdf",
+  "expect": [
+   "Heat Wave",
+   "Action Plan"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "nhs-bd-bmd",
+  "title": "Heat Wave Warnings",
+  "publisher": "Bangladesh Meteorological Department",
+  "year": 2026,
+  "kind": "Official warnings page",
+  "url": "https://server6.bmd.gov.bd/p/Heat-Wave-Warning/",
+  "expect": [
+   "Heat Wave Warnings",
+   "Bangladesh Meteorological Department"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "nhs-bd-ncp",
+  "title": "Bangladesh National Cooling Plan for the Implementation of the Montreal Protocol",
+  "publisher": "Department of Environment (Ozone Cell), Government of Bangladesh",
+  "year": 2021,
+  "kind": "Official plan",
+  "url": "https://ozonecellbd.org/uploads/publications/b1232-national-cooling-plan_final.pdf",
+  "expect": [
+   "Bangladesh National Cooling Plan",
+   "sustainable cooling and thermal comfort for all",
+   "passive cooling interventions for buildings",
+   "Ozone Cell"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "nhs-bd-bnbc",
+  "title": "Bangladesh National Building Code 2020, Part 3, Chapter 4: Energy Efficiency and Sustainability",
+  "publisher": "Government of Bangladesh (copy published by RMG Sustainability Council)",
+  "year": 2020,
+  "kind": "Building code",
+  "url": "https://rmgcode.com/files/safety/bnbc2020/part-3-chapter-4.pdf",
+  "expect": [
+   "Energy Efficiency and Sustainability",
+   "Naturally ventilated buildings of all occupancies",
+   "fifty (50) percent of its window area to be openable"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "nhs-se-prospectus",
+  "title": "Investment Prospectus Guide for Heat and Cooling Action Plans",
+  "publisher": "Sustainable Energy for All (SEforALL)",
+  "year": 2026,
+  "kind": "Guide",
+  "url": "https://www.seforall.org/system/files/2026-11/SEforALL-Investment%20Prospectus%20Guide%20for%20Heat%20and%20Cooling%20Action%20Plans.pdf",
+  "expect": [
+   "five key questions",
+   "regulatory or institutional; commercial or revenue-generating or cost-saving; public infrastructure; and public good or social protection",
+   "Confirm Project Readiness",
+   "concept, defined project or finance-ready",
+   "Budget and planning integration checklist",
+   "Post-grant OPEX",
+   "Who funds operations once grant/donor funding ends?",
+   "cost per person covered",
+   "should not be treated as cash available to repay debt",
+   "What dedicated finance instruments exist at national and subnational level",
+   "do heat and cooling investments qualify",
+   "Through which governance and approval processes must investments be routed",
+   "What external sources of financial resources",
+   "What statutory planning and budgeting processes must an intervention pass"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ }
+]

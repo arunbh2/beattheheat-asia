@@ -1,0 +1,61 @@
+{
+ "slug": "india",
+ "examined": "2026-12-09",
+ "read": "Sources Common Shade had already checked that name India (heat action plans, health, labour, cooling, public finance, insurance and city records), the India Cooling Action Plan and NDMA's heat wave guidelines. Not a full review of laws, state rules or budgets.",
+ "levers": {
+  "warning": [
+   { "state": "found", "text": "The India Meteorological Department issues district-wise warnings, with regional and state-level meteorological centres issuing advisories and warnings.", "holder": "India Meteorological Department", "sources": [ { "id": "src-enc-imd-dw", "terms": ["Warnings"] }, { "id": "src-enc-imd-evo", "terms": ["Regional Meteorological Centers (RMCs)", "Meteorological Centers (MCs) at the state level", "advisories and warnings"] } ] },
+   { "state": "found", "text": "The health ministry's advisory to state health departments for summer 2026 names local early warning thresholds.", "holder": "National Centre for Disease Control, Ministry of Health and Family Welfare", "sources": [ { "id": "src-enc-ncdc26", "terms": ["Advisory for State Health Departments for Summer 2026", "local early warning thresholds"] } ] }
+  ],
+  "health": [
+   { "state": "found", "text": "A national action plan on heat-related illnesses covers preparedness, including in health facilities.", "holder": "National Centre for Disease Control, Ministry of Health and Family Welfare", "sources": [ { "id": "src-ensu-ncdc-nap", "terms": ["preparedness", "facility"] } ] },
+   { "state": "found", "text": "The summer 2026 advisory to state health departments names public cooling and drinking water facilities.", "holder": "National Centre for Disease Control, Ministry of Health and Family Welfare", "sources": [ { "id": "src-enc-ncdc26", "terms": ["March 01, 2026", "public cooling and drinking water facilities"] } ] }
+  ],
+  "cooling-centres": [
+   { "state": "found", "text": "National guidelines for cooling centres.", "holder": "National Disaster Management Authority", "sources": [ { "id": "src-enc-ndma-cc", "terms": ["cooling"] } ] }
+  ],
+  "insurance": [
+   { "state": "found", "text": "A parametric product for women workers measures daily maximum temperature in 22 districts and pays an amount based on daily income.", "holder": "Swiss Re and ICICI Lombard (the source names them as co-designers)", "sources": [ { "id": "hi-a-sr-wcs-case", "terms": ["co-designed by Swiss Re and ICICI Lombard", "22 districts in a gridded design that measures daily maximum temperature", "The payout amount is based on the daily income per at-risk worker in the programme"] } ] }
+  ],
+  "plan-national": [
+   { "state": "found", "text": "Heatwaves are in the list of notified natural calamities, and heat wave mitigation projects are eligible under the disaster mitigation funds.", "holder": "Ministry of Home Affairs", "sources": [ { "id": "pub-2026-in-lok-sabha-q2541", "terms": ["Ministry of Home Affairs has included heatwaves and lightning in the list of notified natural calamities", "Heat Wave Mitigation Projects are eligible under the Disaster Mitigation Funds"] } ] },
+   { "state": "found", "text": "National guidelines for preparing heat wave action plans.", "holder": "National Disaster Management Authority", "sources": [ { "id": "nhs-in-ndma", "terms": ["Heat Wave", "Action Plan"] } ] }
+  ],
+  "work": [
+   { "state": "found", "text": "A nationwide heatwave advisory to protect workers (28 April 2026) names rest areas and cooling of work places. It is an advisory, not a binding rule.", "holder": "Ministry of Labour and Employment", "sources": [ { "id": "pub-2026-in-labour-advisory", "terms": ["Issues Nationwide Heatwave Advisory to Protect Workers and Labourers", "provision for rest areas and cooling of work places"] } ] },
+   { "state": "found", "text": "One state, Odisha, barred outdoor labour work from 11 am to 3 pm during a 2026 heatwave.", "holder": "Government of Odisha", "sources": [ { "id": "ew-in-odisha", "terms": ["11 am to 3 pm", "outdoor labour", "Odisha"] } ] }
+  ],
+  "cooling-plan": [
+   { "state": "found", "text": "The India Cooling Action Plan (2019) sets the goal of sustainable cooling and thermal comfort for all, and projects cooling demand to grow around 8 times by 2037-38.", "holder": "Ministry of Environment, Forest and Climate Change (Ozone Cell)", "sources": [ { "id": "cool-2019-moefcc-icap", "terms": ["projected to grow around 8 times by 2037-38"] }, { "id": "nhs-in-icap", "terms": ["sustainable cooling and thermal comfort for all"] } ] }
+  ],
+  "appliances": [
+   { "state": "found", "text": "A standards and labelling programme covers room air conditioners, fans and refrigerators, and star labelling is mandatory.", "holder": "Bureau of Energy Efficiency", "sources": [ { "id": "nhs-in-icap", "terms": ["room air conditioners, fans and refrigerators", "star labelling has", "Bureau of Energy"] } ] }
+  ],
+  "building-code": [
+   { "state": "found", "text": "The Energy Conservation Building Code (ECBC) has been published and adopted in several states.", "holder": "Bureau of Energy Efficiency, with the states that adopt it", "sources": [ { "id": "nhs-in-icap", "terms": ["(ECBC) has been published and instated in several States"] } ] }
+  ],
+  "cool-surfaces": [
+   { "state": "found", "text": "One state, Telangana, has a cool roof policy that works through building permit applications and covers government low-cost housing.", "holder": "Municipal Administration and Urban Development, Government of Telangana", "sources": [ { "id": "src-ce-hyd-nrdc23", "terms": ["building permit applications", "government low-cost housing", "Municipal Administration and Urban Development (MAUD)"] } ] },
+   { "state": "found", "text": "Delhi's Heat Wave Action Plan 2026 names a Cool Roof Policy 2026.", "holder": "Government of Delhi", "sources": [ { "id": "src-ce-de-bt26", "terms": ["Cool Roof Policy 2026"] } ] }
+  ],
+  "budget": [
+   { "state": "found", "text": "The Sixteenth Finance Commission recommended including heatwaves among the national disasters.", "holder": "Sixteenth Finance Commission", "sources": [ { "id": "pub-2026-in-16fc-vol1", "terms": ["we have recommended the inclusion of heatwaves and lightning among the national disasters"] } ] },
+   { "state": "found", "text": "An independent analysis of the Union Budget tracked heat-relevant spending across 130 schemes and reports no dedicated national budget framework or financial scheme for heat.", "holder": "Union Government (budget); the analysis is by CBGA, Greenpeace India and BARC Trust", "sources": [ { "id": "pub-2026-cbga-greenpeace-budget", "terms": ["tracked across 130 schemes", "India currently has no dedicated national budget framework or financial scheme"] } ] }
+  ]
+ },
+ "finance": {
+  "instruments": [
+   { "text": "Heat wave mitigation projects are eligible under the disaster mitigation funds.", "sources": [ { "id": "pub-2026-in-lok-sabha-q2541", "terms": ["Heat Wave Mitigation Projects are eligible under the Disaster Mitigation Funds"] } ] },
+   { "text": "The Sixteenth Finance Commission's recommendations include a corpus of ₹2,04,401 crore for the State Disaster Response Fund (2026-31). This is a corpus for all notified disasters, not money for heat.", "sources": [ { "id": "pub-2026-in-16fc-explanatory-memo", "terms": ["corpus of ₹2,04,401 crore for State Disaster Response Fund"] } ] }
+  ],
+  "share": [
+   { "text": "An independent analysis of the Union Budget reports no dedicated national budget framework or financial scheme for heat.", "sources": [ { "id": "pub-2026-cbga-greenpeace-budget", "terms": ["India currently has no dedicated national budget framework or financial scheme"] } ] }
+  ],
+  "external": [
+   { "text": "The Green Climate Fund lists a programme for mitigation and adaptation projects in Indian micro, small and medium enterprises (FP241). Heat is not named in the terms checked.", "sources": [ { "id": "fin-2024-gcf-sidbi-fp241", "terms": ["Financing Mitigation and Adaptation Projects (FMAP) in Indian MSMEs"] } ] }
+  ],
+  "statutory": [
+   { "text": "The Sixteenth Finance Commission's report works through budget major head (MH) 2245, alongside its recommendation on heatwaves.", "sources": [ { "id": "pub-2026-in-16fc-vol1", "terms": ["major head (MH) 2245", "we have recommended the inclusion of heatwaves and lightning among the national disasters"] } ] }
+  ]
+ }
+}
