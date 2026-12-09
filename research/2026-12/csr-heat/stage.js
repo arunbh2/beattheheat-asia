@@ -48,6 +48,7 @@ const SRC = {
   "csr-bd-tbs-mandate": ["Banks move towards a more meaningful CSR mandate", "The Business Standard", 2022, "independent", "https://www.tbsnews.net/supplement/banks-move-towards-more-meaningful-csr-mandate-1425526"],
   "csr-bd-circ-2022": ["SFD Circular No. 01: Policy guidelines on corporate social responsibility for banks and financial institutions", "Bangladesh Bank", 2022, "official", "https://www.bb.org.bd/mediaroom/circulars/gbcrd/jan092022sfd01.pdf"],
   "csr-bd-sf-report": ["Quarterly review report on sustainable finance (March 2026)", "Bangladesh Bank", 2026, "official", "https://www.bb.org.bd//pub/quaterly/greenbanking/SF_Report_march_26.pdf"],
+  "csr-bd-ds-feb": ["Lenders asked to file annual CSR budget by Feb", "The Daily Star", 2025, "independent", "https://www.thedailystar.net/business/news/lenders-asked-file-annual-csr-budget-feb-3981751"],
   "csr-bd-ifrs": ["Jurisdictional profile: Bangladesh", "IFRS Foundation", 2025, "official", "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/bangladesh-ifrs-profile.pdf"],
   // Indonesia
   "csr-id-pp47": ["Peraturan Pemerintah Nomor 47 Tahun 2012 tentang Tanggung Jawab Sosial dan Lingkungan Perseroan Terbatas", "Government of Indonesia", 2012, "official", "https://peraturan.go.id/files/pp47-2012bt.pdf"],
@@ -57,7 +58,9 @@ const SRC = {
   "csr-id-ii": ["Company law in Indonesia", "Indonesia Investments", 2020, "independent", "https://www.indonesia-investments.com/business/foreign-investment/company-law-indonesia/item8311"],
   "csr-id-medan": ["PP 47/2012 (copy held by the Medan city CSR forum)", "Pemerintah Kota Medan", 2012, "official", "https://csr.medan.go.id/dokumen/pp_47.pdf"],
   "csr-id-perda": ["Peraturan Daerah tentang Tanggung Jawab Sosial dan Lingkungan Perusahaan (2020, No. 7)", "Badan Pemeriksa Keuangan, Indonesia", 2020, "official", "https://peraturan.bpk.go.id/Download/313051/PERDA%202020_7%20Tanggung%20Jawab%20Sosial%20dan%20Lingkungan%20Perusahaan.pdf"],
+  "csr-id-pp47-tft": ["Peraturan Pemerintah Nomor 47 Tahun 2012 tentang Tanggung Jawab Sosial dan Lingkungan Perseroan Terbatas (copy)", "Government of Indonesia (copy held by Tools for Transformation)", 2012, "official", "https://toolsfortransformation.net/wp-content/uploads/2017/05/PP_NO_47_2012-tanggungjawab-sosial-dan-lingkungan-PT-1.pdf"],
   // Philippines
+  "csr-ph-dao-leap": ["DENR Administrative Order No. 2010-21: revised implementing rules and regulations of the Philippine Mining Act", "UNEP Law and Environment Assistance Platform", 2010, "multilateral", "https://leap.unep.org/en/countries/ph/national-legislation/denr-administrative-order-no-2010-21-revised-implementing-rules"],
   "csr-ph-dao-2010-21": ["DENR Administrative Order No. 2010-21: revised implementing rules and regulations of the Philippine Mining Act of 1995", "Department of Environment and Natural Resources, Philippines (Supreme Court E-Library copy)", 2010, "official", "https://elibrary.judiciary.gov.ph/thebookshelf/showdocsfriendly/10/67619"],
   "csr-ph-mb-sdmp": ["DENR orders mining firms to align with UN sustainability goals", "Manila Bulletin", 2025, "independent", "https://mb.com.ph/2025/2/17/denr-orders-mining-firms-to-align-with-un-sustainability-goals"],
   "csr-ph-tribune": ["SEC tightens CSR reporting rules", "Daily Tribune", 2025, "independent", "https://tribune.net.ph/2025/12/27/sec-tightens-csr-reporting-rules"],
@@ -71,6 +74,8 @@ const SRC = {
   "csr-lk-gri": ["Sustainability reporting in Sri Lanka: connecting the dots", "Global Reporting Initiative", 2023, "industry", "https://globalreporting.org/media/f5oeugq3/sustainability-reporting-in-sri-lanka-connecting-the-dots-2023.pdf"],
   "csr-lk-csf": ["Sri Lanka corporate environment disclosures (research brief)", "Climate Smart Finance Asia", 2025, "independent", "https://www.csf-asia.org/wp-content/uploads/2025/01/Sri-Lanka-Corporate-Environment-Disclosures-CSF-Research-Brief-Jan-2025.pdf"],
   "csr-lk-ira": ["Inland Revenue Act, No. 24 of 2017", "Government of Sri Lanka", 2017, "official", "https://www.documents.gov.lk/view/acts/2017/10/24-2017_E.pdf"],
+  "csr-lk-ira-ird": ["Inland Revenue Act, No. 24 of 2017", "Inland Revenue Department, Sri Lanka", 2017, "official", "https://www.ird.gov.lk/en/publications/Acts_Income%20Tax_List/IR_Act_No_24_2017_E.pdf"],
+  "csr-lk-ira-ird": ["qualifying payment", "approved charitable institution", "approved charity", "donation", "one-fifth", "Government", "Inland Revenue Act"],
   "csr-lk-rsf": ["Rebuilding Sri Lanka Fund: donations qualify for tax deduction", "TaxAdvisor.lk", 2026, "independent", "https://www.taxadvisor.lk/article/rsf"],
   "csr-lk-kpmg-2026": ["The Inland Revenue (Amendment) Act, June 2026", "KPMG Sri Lanka", 2026, "independent", "https://assets.kpmg.com/content/dam/kpmgsites/lk/pdf/kpmg-tax-news/2026/june/The_Inland_Revenue_Amending_Act_June_2026.pdf"],
   // Thailand
@@ -115,6 +120,7 @@ const PROBE = {
   "csr-bd-tbs-mandate": ["CSR", "education", "health", "climate", "mandate", "disaster"],
   "csr-bd-circ-2022": ["Corporate Social Responsibility", "CSR", "education", "health", "climate", "environment", "disaster", "30%", "20%", "adaptation", "mitigation", "Climate Risk Fund"],
   "csr-bd-sf-report": ["CSR", "Corporate Social Responsibility", "climate risk fund", "Climate Risk Fund", "disaster", "health", "education", "SFD Circular No. 01"],
+  "csr-bd-ds-feb": ["CSR", "budget", "February", "Bangladesh Bank", "climate risk fund", "Climate Risk Fund", "10 percent", "education", "health", "disaster"],
   "csr-bd-ifrs": ["IFRS S1", "IFRS S2", "Bangladesh", "Financial Reporting Council", "Bangladesh Bank", "banks", "listed"],
   // Indonesia
   "csr-id-pp47": ["Tanggung Jawab Sosial dan Lingkungan", "sumber daya alam", "rencana kerja tahunan", "kepatutan dan kewajaran", "biaya Perseroan", "laporan tahunan", "Rapat Umum Pemegang Saham", "sanksi", "penghargaan", "Pasal 74"],
@@ -124,7 +130,9 @@ const PROBE = {
   "csr-id-ii": ["Article 74", "social and environmental responsibility", "natural resources", "CSR", "corporate social responsibility", "Law No. 40/2007", "Law No. 40 of 2007"],
   "csr-id-medan": ["Tanggung Jawab Sosial dan Lingkungan", "sumber daya alam", "rencana kerja tahunan", "kepatutan dan kewajaran"],
   "csr-id-perda": ["Tanggung Jawab Sosial dan Lingkungan", "Forum", "forum", "bencana", "kesehatan", "lingkungan", "Pemerintah Daerah", "program"],
+  "csr-id-pp47-tft": ["Tanggung Jawab Sosial dan Lingkungan", "sumber daya alam", "rencana kerja tahunan", "kepatutan dan kewajaran", "biaya Perseroan", "laporan tahunan", "Rapat Umum Pemegang Saham", "sanksi", "penghargaan", "Pasal 74"],
   // Philippines
+  "csr-ph-dao-leap": ["Social Development and Management Program", "SDMP", "1.5%", "one and a half percent", "operating cost", "host and neighboring communities", "Administrative Order", "2010-21"],
   "csr-ph-dao-2010-21": ["Social Development and Management Program", "SDMP", "one and a half percent", "1.5%", "1.5 percent", "operating cost", "host and neighboring communities", "host communities", "Information, Education and Communication", "health", "livelihood", "Development of Mining Technology"],
   "csr-ph-mb-sdmp": ["SDMP", "Social Development and Management Program", "1.5 percent", "operating expenses", "operating costs", "host communities", "Sustainable Development Goals", "28 billion"],
   "csr-ph-tribune": ["CSR", "SEC", "reporting", "sustainability", "Memorandum Circular"],
