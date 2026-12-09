@@ -161,7 +161,7 @@
   "status": "FAIL",
   "http": 404,
   "checked": "2026-12-09",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20260521112404/https://www.icsi.edu/media/webmodules/GN10_Guidance_Note_on_Corporate_Social_Responsibility.pdf",
   "title": "",
   "found": {
    "disaster management": false,
@@ -473,22 +473,26 @@
  },
  "csr-np-nrb": {
   "url": "https://nrb.org.np/red/corporate-social-responsibility-in-nepalese-banking-industry",
-  "status": "FAIL",
-  "http": "UND_ERR_CONNECT_TIMEOUT",
+  "status": "REDIRECT",
+  "http": 200,
   "checked": "2026-12-09",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261209180304/https://www.nrb.org.np/contents/uploads/2021/08/CORPORATE-SOCIAL-RESPONSIBILITY-IN-NEPALESE-BANKING-INDUSTRY.pdf",
   "title": "",
   "found": {
-   "corporate social responsibility": false,
+   "Nepal Rastra Bank": true,
+   "banks": true,
+   "1 percent": true,
+   "net profit": true,
+   "corporate social responsibility": true,
    "one percent": false,
-   "1 percent": false,
-   "net profit": false,
-   "banks": false,
-   "Nepal Rastra Bank": false,
-   "disaster": false
+   "disaster": true
   },
-  "around": [],
-  "opening": ""
+  "around": [
+   ".................................................................................................................. 2 Limitations .................................................................................................................................. 2 Organization of the Report .......................................................................................................... 3 2. CSR AND THE BANKING INDUSTRY: REVIEWING LITERATURE AND EXISTING REGULATIONS ........................................................................................................................ 4 Corporate Social Responsibility (CSR) Laws in Some Countries .............................................. 4 Banking Industry and CSR .......................................................................................................... 5 CSR in Nepal............................................................................................................................... 7 Studies on CSR ........................................................................................................................... 9 3. RESEARCH METHODOLOGY.............................................................................................. 12 4. CSR IN NEPALESE BANKING INDUSTRY: REPORTING PRACTICES AND USE OF CSR FUND............................................................................................................................... 14 CSR Reporting Practices in Annual Reports Ava",
+   "BOXES, TABLES AND CHARTS List of Boxes Box 2.1: CSR Spending Heads (Unified Directive, 2020) List of Tables Table 2.1: Banking CSR Laws/Practices in Some Countries Table 5.1: BFIs with Separate Policy/Annual Plan for CSR (in percent) Table 5.2: Resources/Program for CSR Activities Table 5.3: Evaluation of CSR Activities in Given Sectors (in percent) Table 5.4: Nature of Support Table 5.5: Level of Participation of Stakeholders in CSR Activities (in percent) Table 5.6: Most Recommended Suggestions Table 5.7: Impact of CSR Spending (in percent) List of Charts Chart 2.1: Major Stakeholder of the Banks Chart 4.1: Reporting of CSR Expenses by CSR Heads in Annual Report Chart 4.2: Reporting CSR Expenses by Province in Annual Report Chart 4.3: Percentage of BFIs Making Contribution to CSR Fund in FY 2019/20 Chart 4.4: Average CSR fund contribution of BFIs as percentage of Net Profit in FY 2019/20 Chart 4.5: Frequency Distribution of A class banks contribution to CSR fund as percentage of net profit in FY 2019/20 Chart 4.6: CSR contribution of CBs by Nature of Ownership in FY 2019/20 (percent of net profit) Chart 4.7: Average Size of CSR Fund by BFI Class in FY 2019/20 Chart 4.8: No. of BFIs Spending CSR Fund in Various CSR Heads in FY 2019/20 Chart 4.9: CSR Expenses by BFIs in Various Head in FY 2019/20 Chart 4.10: CSR Spending by Different Groups of A Class Banks in FY 2019/20 Chart 4.11: Forms of CSR Spending (a) Chart 4.12: Forms of CSR Spending (b) iii Chart 4.13: CSR Spending of A Class CBs by Province (in percent) Chart 5.1 Class wise Sample Details (in percent) Chart 5.2 Respondent Designation (in percent) Chart 5.3: Drivers of CSR Chart 5.4: Mobilization of CSR Activities (in percent) Chart 5.5: Approver of CSR Activities (in percent) Chart 5.6: Programs for Employee & their Family/Community Chart 5.7: Issues in Credit Administration Chart 5.8: Outside Pressure (in percent) Chart 5.9: CSR Reporting to Stakeholders (in percent) Chart 5.10: Implementation of CSR Directives (in percent) Chart 5.11: Appropriate Model for CSR Activities (in percent) iv LIST OF ABBREVIATIONS AGM Annual General Meeting CB Commercial Bank CEO Chief Executive Officer CSR Corporate Social Responsibility ECB European Central Bank GoN Government of Nepal IEA Industrial Enterprise Act MDG Millenium Development Goals MFI Microfinance Financial Institution NCB National Central Bank NRB Nepal Rastra Bank SDG Sustainable Development Goals v EXECUTIVE SUMMARY 1. Corporate Social Responsibility (CSR) is a concept of being socially responsible while doing earning activities. The domains of CSR differ from country to country. A growing number of countries have adopted laws as well as guidelines for CSR activities with varying features, though it is originally considered as a voluntary matter. 2. The Industrial Enterprise Act, 2020 has made mandatory CSR for industrial enterprises of certain size and types, while NRB regulations have made the CSR activities mandatory to the Nepalese banking industry. This study has been conducted to examine various aspects of CSR of the banking industry in Nepal such as reporting practices, distribution of CSR spending and views towards CSR regulation. 3. The study is based on both primary and secondary information regarding CSR in Nepalese banking industry. Among the primary sources, an online survey was conducted among CEOs of all BFIs. Annual reports and data reported to NRB have been analyzed. 4. Compilance regarding reporting practices has been improving. About 38.5 percent of the commercial banks (CBs) have reported breakdown of CSR expenses by CSR heads and 30.8 percent CBs have shown breakdown of CSR expenses by province in annual reports of FY 2019/20. The industry is yet to fully embrace the standard reporting practices as directed, however. 5. The BFIs have accumulated CSR fund of Rs 1.28 billion in FY 2019/20. Expressed as a percentage of net profit, the average contribution of the banking industry stood at 1.58 percent of net profit of the previous fiscal year, which is above the minimum limit set by NRB. 6. Most of the BFIs conduct CSR activities with image building in mind. Majority of BFIs (69.8 percent) carry out their CSR activities on their own without any outside influence. However, there are variation among CSR policies, planning process and approval process among them. 7. CSR spending among different CSR heads and provinces are not uniform. In 2019/20, a large chunk of CSR fund went to the Corona Virus Control and Treatment Fund and some CSR heads listed by NRB has received modest attention. Meanwhile, in FY 2019/20, 67.9 percent of CSR spending of A class CBs was concentrated in Bagmati province. Such a situation necessitates the balancing and decentralization policies during the normal time period. 8. While majority of BFIs are neutral in the implementation aspect of CSR directives, many also believe regulatory change in CSR is not required. Though majority of BFIs believe vi self-motivation is a better model for CSR activities, continuing CSR directives for some time could steer the CSR activities of Nepalese banking industry towards the balanced approach with standard reporting practices. vii 1. INTRODUCTION Background 1.1 Corporate Social Responsibility (CSR) is a concept of being socially responsible while doing earning activities. Taking care of natural environment, working towards the benefit of stakeholders and society, additional contribution for the upliftment of deprived, poor and vulnerable group of people are some of the ways of being socially responsible. Matten and Moon (2008) define CSR as policies and practices of firms that indicate their commitment to wider society (cited in Tamvada, 2020). 1.2 UNIDO defines CSR as a management concept whereby companies integrate social and environmental concerns in their business operations and interactions with their stakeholders 1 . This type of CSR defination “require companies to identify social and environmental risks associated with its business operation and establish and execute reasonable plans to prevent harms resulting from the identified risks”",
+   "cial crisis made clear the need of CSR in this sector (Lentner, Szegedi & Tatay, 2015). 1.4 Nepalese business community has historically been active in CSR by contributing to build educational institutions, temples and Dharmasaalas and they have always helped with food, cloth and amenities in the times of natural calamities (Adhikari, Gautam & Chaudhari, 2016). In the recent times, the overall status of CSR practices in Nepal is above moderate, mostly focused on corporate governance and customers and practiced largely by large firms (Chapagain, 2020). Industrial Enterprise Act [IEA], 2016 and Nepal Rastra Bank’s (NRB's) regulations have made the CSR activities mandatory for the Nepalese 1 https://www.unido.org/our-focus/advancing-economic-competitiveness/competitive-trade-capacities-andcorporate-responsibility/corporate-social-responsibility-market-integration/whatcsr#:~:text=Corporate%20Social%20Responsibility%20is%20a,and%20interactions%20with%20their%20stakeholde rs. 1 banking sector (Parajuli et al. , 2019). Role of CSR in the developing countries like Nepal can be high to contribute to socio-economic development of the society. 1.5 NRB introduced CSR directive in FY 2016/17 with a provision of establishing CSR fund by allocating at least 1 percent of net profit in order to be active in CSR activities. The provision of CSR has been modified in 2020 further by including financial literacy and expense for staff related to COVID 19. BFIs are also required to disclose CSR expenditures by CSR heads and provinces in their annual financial statements. 1.6 Nepalese banking industry consists of 138 licensed BFIs including 27 commercial banks (CBs), 18 development banks, 20 finance companies, 72 microfinance institutions (MFIs) and one infrastructure development bank. The industry has 10,598 branches spread across 77 districts of the country and serves 2,886 populations per branch as of Mid-May, 2021 (NRB, 2021). 1.7 With the growing volume and its importance, there is a need for examining the CSR practices and its regulations. In fact, it is necessary to understand how genuinely BFIs are committed to CSR and to examine if they have maintained balance among various stakeholders. Also, as large amount of fund is involved, chances of misappropriation are high and external pressure is likely to be faced. How BFIs are dealing in this regard and how the regulations can be made more supportive are the subject of this study. Besides, CSR being inherently altruistic, whether the BFIs have gone beyond the regulatory requirements and whether they have maint"
+  ],
+  "opening": "CORPORATE SOCIAL RESPONSIBILITY IN NEPALESE BANKING INDUSTRY Nepal Rastra Bank Economic Research Department Baluwatar, Kathmandu August, 2021 FOREWORD Corporate Social Responsibility (CSR) is the responsibility of any corporate body towards the society. It is carried out through benevolent activities for society by targeting environment, employees, community, deprived sector and so on. The banking industry is well connected to the society having many stakeholders. Many countries have set up reporting standards and CSR laws to make this industry socially responsible. NRB has introduced CSR directive in FY 2016/17 for the first time. According to the latest directives of NRB, BFIs are required to create a CSR fund with a minimum contribution of 1 percent of net profit to spend in the specified CSR heads in the next fiscal year. They are also required to disclose information related to CSR fund and expenses from such a fund in the annual financial statements. The current study is the first ever attempt to analyze the distribution of CSR spending as well as to discover the various administrative aspects and practices of CSR of BFIs. The study has found that BFIs have maintained the CSR fund above the minimum threshold set by the NRB directive. However, very few BFIs have adhered to the concept of disclosing CSR expenditures in their annual financial statements at the time of study. The distribution of CSR fund in different CSR heads and provinces is not uniform. Among other findi"
  },
  "csr-np-ekantipur": {
   "url": "https://ekantipur.com/news/2025/07/17/en/industries-and-commercial-companies-cannot-spend-csr-funds-on-their-own-42-30.html",
@@ -678,7 +682,7 @@
    "Climate Risk Fund": false
   },
   "around": [],
-  "opening": "This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 2165770901427912534 ."
+  "opening": "This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 2165770901415521236 ."
  },
  "csr-bd-sf-report": {
   "url": "https://www.bb.org.bd//pub/quaterly/greenbanking/SF_Report_march_26.pdf",
@@ -698,7 +702,7 @@
    "SFD Circular No. 01": false
   },
   "around": [],
-  "opening": "This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 2165770901427912598 ."
+  "opening": "This question is for testing whether you are a human visitor and to prevent automated spam submission. Audio is not supported in your browser. What code is in the image? submit Your support ID is: 2165770901415521812 ."
  },
  "csr-bd-ifrs": {
   "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/bangladesh-ifrs-profile.pdf",
@@ -730,14 +734,14 @@
   "title": "",
   "found": {
    "Tanggung Jawab Sosial dan Lingkungan": false,
-   "sumber daya alam": false,
    "rencana kerja tahunan": false,
    "kepatutan dan kewajaran": false,
-   "biaya Perseroan": false,
    "laporan tahunan": false,
-   "Rapat Umum Pemegang Saham": false,
    "sanksi": false,
    "penghargaan": false,
+   "sumber daya alam": false,
+   "biaya Perseroan": false,
+   "Rapat Umum Pemegang Saham": false,
    "Pasal 74": false
   },
   "around": [],
@@ -808,15 +812,15 @@
   "status": "OK",
   "http": 200,
   "checked": "2026-12-09",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20240814011512/https://www.indonesia-investments.com/business/foreign-investment/company-law-indonesia/item8311",
   "title": "Law No. 40/2007 on Limited Liability Companies - Company Law | Indonesia Investments",
   "found": {
    "Article 74": true,
    "social and environmental responsibility": true,
    "natural resources": true,
+   "Law No. 40/2007": true,
    "CSR": false,
    "corporate social responsibility": false,
-   "Law No. 40/2007": true,
    "Law No. 40 of 2007": true
   },
   "around": [
@@ -837,9 +841,12 @@
   "title": "",
   "found": {
    "Tanggung Jawab Sosial dan Lingkungan": false,
-   "sumber daya alam": false,
    "rencana kerja tahunan": false,
-   "kepatutan dan kewajaran": false
+   "kepatutan dan kewajaran": false,
+   "laporan tahunan": false,
+   "sanksi": false,
+   "penghargaan": false,
+   "sumber daya alam": false
   },
   "around": [],
   "opening": ""
@@ -873,6 +880,9 @@
   "title": "",
   "found": {
    "Social Development and Management Program": false,
+   "1.5": false,
+   "operating": false,
+   "host": false,
    "SDMP": false,
    "one and a half percent": false,
    "1.5%": false,
@@ -1099,10 +1109,10 @@
   "archive": "https://web.archive.org/web/20251105095518/https://documents.gov.lk/view/acts/2017/10/24-2017_E.pdf",
   "title": "",
   "found": {
-   "qualifying payment": false,
    "approved charitable institution": false,
-   "approved charity": false,
    "donation": false,
+   "qualifying payment": false,
+   "approved charity": false,
    "one-fifth": false,
    "Government": false
   },
@@ -1325,14 +1335,14 @@
   "title": "JNETOTO - Link Resmi Berlisensi Dengan Pengalaman Bermain Toto Togel Terpercaya Dan Terbaik",
   "found": {
    "Tanggung Jawab Sosial dan Lingkungan": false,
-   "sumber daya alam": false,
    "rencana kerja tahunan": false,
    "kepatutan dan kewajaran": false,
-   "biaya Perseroan": false,
    "laporan tahunan": false,
-   "Rapat Umum Pemegang Saham": false,
    "sanksi": false,
    "penghargaan": false,
+   "sumber daya alam": false,
+   "biaya Perseroan": false,
+   "Rapat Umum Pemegang Saham": false,
    "Pasal 74": false
   },
   "around": [],
@@ -1347,6 +1357,9 @@
   "title": "DENR Administrative Order No. 2010-21 Revised Implementing Rules and Regulations of R.A. 7942, otherwise known as the Philippine Mining Act of 1995. | UNEP Law and Environment Assistance Platform",
   "found": {
    "Social Development and Management Program": false,
+   "1.5": false,
+   "operating": false,
+   "host": false,
    "SDMP": false,
    "1.5%": false,
    "one and a half percent": false,
@@ -1368,8 +1381,230 @@
   "checked": "2026-12-09",
   "archive": "",
   "title": "",
-  "found": {},
+  "found": {
+   "approved charitable institution": false,
+   "donation": false,
+   "qualifying payment": false
+  },
   "around": [],
   "opening": ""
+ },
+ "csr-id-pp47-leap": {
+  "url": "https://leap.unep.org/en/countries/id/national-legislation/government-regulation-republic-indonesia-no-47-2012-social-and",
+  "status": "OK",
+  "http": 200,
+  "checked": "2026-12-09",
+  "archive": "https://web.archive.org/web/20261209180408/https://leap.unep.org/en/countries/id/national-legislation/government-regulation-republic-indonesia-no-47-2012-social-and",
+  "title": "Government Regulation of the Republic of Indonesia No. 47 of 2012 on Social and Environmental Responsibility of Limited Liability Company. | UNEP Law and Environment Assistance Platform",
+  "found": {
+   "annual work plan": false,
+   "budget": false,
+   "natural resources": true,
+   "propriety": false,
+   "fairness": false,
+   "cost of the company": false,
+   "costs of the company": false,
+   "annual report": false,
+   "sanction": false,
+   "sanctions": false,
+   "award": false,
+   "awards": false,
+   "appreciation": false,
+   "General Meeting of Shareholders": true,
+   "Law No. 40 of 2007": true
+  },
+  "around": [
+   "E-Learning courses Partners Tools and Resources Country Profiles International Women s Day Home Countries Indonesia Government Regulation of the Republic of Indonesia No. 47 of 2012 on Social and Environmental Responsibility of Limited Liability Company. This content is exclusively provided by FAO / FAOLEX Government Regulation of the Republic of Indonesia No. 47 of 2012 on Social and Environmental Responsibility of Limited Liability Company. Country Indonesia Type of law Regulation Source FAO , FAOLEX Abstract This Government Regulation, consisting of 9 articles, implements the provisions of Law No. 40 of 2007 regarding Limited Liability Company. It aims at realizing sustainable economic development to improve the quality of life and environment that benefit the local community and society in general as well as the Company itself in order to establish a harmonious, balanced and environmentally compatible corporate relationship, values, norms, and culture of local communities. The General Meeting of Shareholders (GMS) is an organ of the Company which has authority not authorized to the Board of Directors or Board of Commissioners within the limits specified in above mentioned Law on Limited Liability Company. The Board of Directors is a competent corporate organ and fully responsible for the maintenance of the Company for the benefit of the Company, in accordance with the purposes and objectives of the Company and to represent the Company. The Board of Commissioners shall be the organ of the Company which is in charge of surveillance in accordance with the articles of association and advises the Board of Directors. Social and environmental liability as referred to in Article 2 shall be an obligation for the Company conducting its business activities in the field and / or relating to natural resources under the Law. The obligations referred to are carried out both within and outside the Company. Attached files http://faolex.fao.org/docs/pdf/ins170140.pdf Web site http://www.kemendagri.go.id Date of text 04 Apr 2012 Repealed No Serial Imprint State Gazette of the Republic of Indonesia No. 89 of 2012. Source language English Legislation Amendment No Implements Law of the Republic of Indonesia No. 40 of 2007 concerning Limited Liability Companies. on 16 Aug 2007 Side Menu: About UNEP-LEAP About the Programme National Focal Points Steering Committee for Implementation Global Meetings Progress Reports Partners and Synergies News and Updates Contact Form Mailing list This website is supported by and contributing to the InforMEA Project which is funded by the European Union © United Nations Environment Programme"
+  ],
+  "opening": "Government Regulation of the Republic of Indonesia No. 47 of 2012 on Social and Environmental Responsibility of Limited Liability Company. | UNEP Law and Environment Assistance Platform Skip to main content User account menu Log in Select your language English Français Español Russian Arabic Chinese, Simplified Chinese, Traditional Montevideo National Focal Points Law Legislation Case-law Case studies Guidance products and model laws Legislative Guidance Products/Model Laws UNEP Reports Technical assistance projects E-Learning material All categories Explore only content tagged with Main navigation About UNEP-LEAP About the Programme National Focal Points Steering Committee for Implementation Global Meetings Progress Reports Partners and Synergies News and Updates Contact Form Mailing list Technical Assistance Clearing house mechanism Submit a technical legal assistance request Activity tracker Knowledge Base Glossary Legislation and Case-Law Legal Toolkits Guidance Products and Model Laws Publications and Reports E-Learning courses Partners Tools and Resources Country Profiles International Women s Day Home Countries Indonesia Government Regulation of the Republic of Indonesia No. 47 of 2012 on Social and Environmental Responsibility of Limited Liability Company. This content is exclusively provided by FAO / FAOLEX Government Regulation of the Republic of Indonesia No. 47 of 2012 on Social and Environmental Responsibility of Limited Liability Company. Country Indonesia Type "
+ },
+ "csr-id-pp47-makarim": {
+  "url": "https://www.makarim.com/news/new-corporate-social-and-environmental-responsibility-regulation/pdf",
+  "status": "FAIL",
+  "http": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+  "checked": "2026-12-09",
+  "archive": "https://web.archive.org/web/20251011074903/https://www.makarim.com/news/new-corporate-social-and-environmental-responsibility-regulation/pdf",
+  "title": "",
+  "found": {
+   "annual work plan": false,
+   "budget": false,
+   "natural resources": false,
+   "annual report": false,
+   "sanction": false,
+   "propriety": false,
+   "fairness": false,
+   "cost of the company": false,
+   "costs of the company": false,
+   "sanctions": false,
+   "award": false,
+   "awards": false,
+   "appreciation": false,
+   "General Meeting of Shareholders": false,
+   "Law No. 40 of 2007": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "csr-id-pp47-ahp": {
+  "url": "https://www.ahp.id/clientalert/ClientAlert25May2012.pdf",
+  "status": "FAIL",
+  "http": "UND_ERR_CONNECT_TIMEOUT",
+  "checked": "2026-12-09",
+  "archive": "https://web.archive.org/web/20251118034421/https://www.ahp.id/clientalert/ClientAlert25May2012.pdf",
+  "title": "",
+  "found": {
+   "annual work plan": false,
+   "budget": false,
+   "natural resources": false,
+   "annual report": false,
+   "sanction": false,
+   "propriety": false,
+   "fairness": false,
+   "cost of the company": false,
+   "costs of the company": false,
+   "sanctions": false,
+   "award": false,
+   "awards": false,
+   "appreciation": false,
+   "General Meeting of Shareholders": false,
+   "Law No. 40 of 2007": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "csr-id-pp47-leks": {
+  "url": "https://www.lekslawyer.com/government-regulation-number-47-of-2012-on-social-and-environmental-responsibility-of-limi/",
+  "status": "FAIL",
+  "http": "UND_ERR_CONNECT_TIMEOUT",
+  "checked": "2026-12-09",
+  "archive": "https://web.archive.org/web/20251110073626/https://www.lekslawyer.com/government-regulation-number-47-of-2012-on-social-and-environmental-responsibility-of-limi/",
+  "title": "",
+  "found": {
+   "annual work plan": false,
+   "budget": false,
+   "natural resources": false,
+   "annual report": false,
+   "sanction": false,
+   "propriety": false,
+   "fairness": false,
+   "cost of the company": false,
+   "costs of the company": false,
+   "sanctions": false,
+   "award": false,
+   "awards": false,
+   "appreciation": false,
+   "General Meeting of Shareholders": false,
+   "Law No. 40 of 2007": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "csr-ph-mgb-sdmp": {
+  "url": "https://mgb.gov.ph/2015-05-25-04-46-40/2015-05-13-01-57-17/23-industry-statistics/1559-shes-sdmp",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-09",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Social Development and Management Program": false,
+   "1.5": false,
+   "operating": false,
+   "host": false,
+   "SDMP": false,
+   "1.5%": false,
+   "1.5 percent": false,
+   "operating cost": false,
+   "operating costs": false,
+   "operating expenses": false,
+   "host and neighboring communities": false,
+   "host communities": false,
+   "DAO 2010-21": false,
+   "Administrative Order": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "csr-ph-denr-sdmp": {
+  "url": "https://denr.gov.ph/news-events/denr-set-to-revise-miners-social-development-plans",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-09",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Social Development and Management Program": false,
+   "1.5": false,
+   "operating": false,
+   "host": false,
+   "SDMP": false,
+   "1.5%": false,
+   "1.5 percent": false,
+   "operating cost": false,
+   "operating costs": false,
+   "operating expenses": false,
+   "host and neighboring communities": false,
+   "host communities": false,
+   "DAO 2010-21": false,
+   "Administrative Order": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "csr-ph-inq-sdmp": {
+  "url": "https://newsinfo.inquirer.net/2035538/denr-to-miners-include-un-sustainability-goals-in-devt-plans",
+  "status": "OK",
+  "http": 200,
+  "checked": "2026-12-09",
+  "archive": "",
+  "title": "DENR to miners: Include UN sustainability goals in dev’t plans | Inquirer News",
+  "found": {
+   "Social Development and Management Program": true,
+   "1.5": true,
+   "operating": true,
+   "host": true,
+   "SDMP": true,
+   "1.5%": false,
+   "1.5 percent": true,
+   "operating cost": false,
+   "operating costs": false,
+   "operating expenses": true,
+   "host and neighboring communities": false,
+   "host communities": true,
+   "DAO 2010-21": false,
+   "Administrative Order": true
+  },
+  "around": [
+   "agree to the Terms of Use and acknowledge that I have read the Privacy Policy . SUBMIT News global nation business lifestyle entertainment technology sports opinion LATEST NEWS STORIES HEADLINES METRO REGIONS NATION WORLD CDN NEWSLETTER newsinfo / Headlines Headlines RESPONSIBLE USE OF NATURAL RESOURCES DENR to miners: Include UN sustainability goals in dev’t plans 04:55 AM February 18, 2025 Share: The Department of Environment and Natural Resources (DENR) on Monday said that it required mining companies to integrate the 17 Sustainable Development Goals (SDGs) of the United Nations into their social development and management programs (SDMPs). Environment Secretary Maria Antonia Yulo Loyzaga signed the department administrative order mandating mining firms to incorporate sustainability efforts, including biodiversity conservation and climate action, in their SDMPs. \"We’re also looking at labor practices, gender equity, and social services, along with reforestation, rehabilitation, [and] restoration of ecosystems to address biodiversity loss,\" Loyzaga said in a statement. Article continues after this advertisement The agency said this initiative aligns with President Marcos’ call for the responsible use of the country’s natural resources for sustainable development. FEATURED STORIES NEWSINFO SC junks Sara Duterte petition on impeachment voting threshold NEWSINFO SC orders Maria Ressa to explain ‘unauthorized travel’ to The Hague NEWSINFO Trillanes to sue Padilla over bribery allegation The move seeks to enhance the well-being of communities hosting mining operations and ensure stronger environmental safeguards. \"The goal is to ensure that the wealth generated from mineral extraction is shared equitably, that ecosystems are protected, and that local communities gain empowerment,\" she pointed out. Among the 17-point UN SDGs adopted by all member countries are eradicating poverty and hunger; improving health and well-being; quality education; gender equality, clean water, and sanitation; affordable and clean energy; decent work and economic growth; reducing inequalities; sustainable cities and communities; responsible consumption and production; and climate action. Composed of 169 specific targets, the SDG serves as a global blueprint to end extreme poverty, reduce inequality, and protect the planet by 2030. Article continues after this advertisement Investment targets The SDMP is a five-year comprehensive plan mining companies are required to submit and contains projects and programs for the sustained improvement of the living standards of their hosts and neighboring communities in their areas of operation. Under Republic Act No. 7942, or the Philippine Mining Act of 1995, mining companies and permit holders are required to allocate 1.5 percent of their operating expenses toward SDMPs. Article continues after this advertisement According to the DENR, the newly signed order expands the scope of SDMPs by compelling mining firms to implement programs that address climate change, environmental protection, and socioeconomic development. Of the 1.5-percent allocation, 10 percent is to be dedicated to information, education, and communication programs; 15 percent toward advancing mining technology and geosciences; and 75 percent to direct projects implemented by local governments, including infrastructure projects, health centers, water supply systems, scholarships, and livelihood programs. From 2002 to 2027, the total approved SDMP commitment has reached P28 billion, with P17.7 billion allotted from 2002 to 2022. These funds have supported livelihood programs, educational grants, healthcare services, public infrastructure, and sociocultural initiatives across various mining communities. The DENR emphasized that mining companies must now go beyond compliance by actively integrating sustainable development into their operations. Compliance commitment Industry players welcomed the latest directive, with the Chamber of Mines of the Philippines (COMP) saying they have been addressing at least 11 of the 17 UN SDGs through its \"Towards Sustainable Mining\" (TSM) initiative. \"This is on top of the goals that we are already concentrating on with the ESG provisions of our country’s very stringent mining regulatory framework,\" COMP chair Michael Toledo said in a Viber message. \"We like to think that we are in tune with the times and our members are ready to contribute their share to meet the global demand for green technologies through sustainable mining practices,\" he added. Listed Global Ferronickel Holdings Inc. reaffirmed its commitment to sustainable mining practices to help fuel the country’s economic growth while protecting host communities and the environment. Your subscription could not be saved. Please try again. Your subscription has been successful. Subscribe to our daily newsletter SIGN ME UP By providing an email address. I agree to the Terms of Use and acknowledge that I have read the Privacy Policy . \"We are proud to say that we are very much aligned with the UN SDGs through our annual SDMP and (environmental protection and enhancement program), plus our corporate social responsibility programs,\" Global Ferronickel president Dante Bravo said in a Viber message. INQ READ NEXT SC may tackle petition for ‘immediate’ VP Duterte impeachm... Oil prices to go up by 10-80 centavos this week EDITORS' PICK Alex Eala, Janice Tjen cherish special moments with fans at homecoming PH signs first military logistics pact with fellow Asean member Vietnam Trillanes files ethics case vs Padilla over Corona bribery claims South Luzon Water bags 2026 DOE EEE Award SC orders Maria Ressa to explain ‘unauthorized travel’ to The Hague SC rejects Jinggoy Estrada bid to join Sara Duterte impeachment trial MOST READ SC orders Maria Ressa to explain ‘unauthorized travel’ to The Hague SC junks Sara Duterte petition on impeachment voting threshold Teodoro challenges Esperon to clarify call for soldie"
+  ],
+  "opening": "DENR to miners: Include UN sustainability goals in dev’t plans | Inquirer News July 10, 2022 News Global Nation Business Lifestyle Entertainment Technology Sports opinion USA & Canada bandera CDN Digital Pop Preen Noli Soli Scout PH Videos F&B Esports Multisport Mobility Project Rebound Advertise FOLLOW US: Subscribe to our daily newsletter Your subscription could not be saved. Please try again. Your subscription has been successful. By providing an email address. I agree to the Terms of Use and acknowledge that I have read the Privacy Policy . SUBMIT News global nation business lifestyle entertainment technology sports opinion LATEST NEWS STORIES HEADLINES METRO REGIONS NATION WORLD CDN NEWSLETTER newsinfo / Headlines Headlines RESPONSIBLE USE OF NATURAL RESOURCES DENR to miners: Include UN sustainability goals in dev’t plans 04:55 AM February 18, 2025 Share: The Department of Environment and Natural Resources (DENR) on Monday said that it required mining companies to integrate the 17 Sustainable Development Goals (SDGs) of the United Nations into their social development and management programs (SDMPs). Environment Secretary Maria Antonia Yulo Loyzaga signed the department administrative order mandating mining firms to incorporate sustainability efforts, including biodiversity conservation and climate action, in their SDMPs. \"We’re also looking at labor practices, gender equity, and social services, along with reforestation, rehabilitation, [and] restoration of ecosystems t"
+ },
+ "csr-ph-trib-sdmp": {
+  "url": "https://tribune.net.ph/2025/02/17/denr-aligns-mining-with-un-sustainability-goals",
+  "status": "OK",
+  "http": 200,
+  "checked": "2026-12-09",
+  "archive": "https://web.archive.org/web/20250227115228/https://tribune.net.ph/2025/02/17/denr-aligns-mining-with-un-sustainability-goals",
+  "title": "DENR aligns mining with UN sustainability goals | Daily Tribune",
+  "found": {
+   "Social Development and Management Program": true,
+   "1.5": true,
+   "operating": true,
+   "host": true,
+   "SDMP": true,
+   "1.5%": false,
+   "1.5 percent": true,
+   "operating cost": false,
+   "operating costs": false,
+   "operating expenses": true,
+   "host and neighboring communities": true,
+   "host communities": true,
+   "DAO 2010-21": false,
+   "Administrative Order": true
+  },
+  "around": [
+   "DENR aligns mining with UN sustainability goals | Daily Tribune Skip to content Welcome, Katribu! We use cookies to improve your reading experience. Continuing means you agree to our use of cookies. Privacy policy I agree Subscribe Now Support Us Daily Tribune Subscribe World Nation Metro Commentary Life Entertainment Sports Videos Business Global Goals Dyaryo Tirada More Home / Business / DENR aligns mining with UN sustainability goals BUSINESS Department of Environment and Natural Resources (DENR) Secretary Maria Antonia Yulo Loyzaga Social Development and Management Programs (SDMPs) 17 Sustainable Development Goals (UN SDGs) DENR aligns mining with UN sustainability goals JV Jing Villamente · 18 February 2025 · 12:20 AM PHT · 3 MIN READ Unlike in the past, mining must now include programs for enhancing biodiversity conservation and protection, and institutionalizing climate action of host and impact communities. Likewise, Department of Environment and Natural Resources Secretary Ma. Antonia Yulo-Loyzaga says, ‘We’re also looking at labor practices, gender equity, social services, along with reforestation, rehabilitation, restoration of ecosystems to address biodiversity loss.’ PHILIPPINE NEWS AGENCY Text size A− Reset A+ Save Department of Environment and Natural Resources (DENR) Secretary Maria Antonia Yulo Loyzaga announced Monday that she has signed a new department administrative order mandating mining companies to incorporate the United Nations’ 17 Sustainable Development Goals (UN SDGs) into their Social Development and Management Programs (SDMPs). An SDMP is a five-year comprehensive plan required of a mining company to sustainably improve the living standards of its host and neighboring communities where it operates. Unlike in the past, mining must now include programs for enhancing biodiversity conservation and protection and institutionalizing climate action of host and impact communities, among others. “We’re also looking at labor practices, gender equity, social services, along with reforestation, rehabilitation, restoration of ecosystems to address biodiversity loss,” Loyzaga disclosed. PBBM’s call The environment chief added that this initiative supports President Ferdinand Marcos Jr.’s call to utilize the nation’s natural resources for sustainable development. “The goal is to ensure that the wealth generated from mineral extraction is shared equitably, that ecosystems are protected and that local communities gain empowerment,” she said. Mining contractors and permit holders will have the responsibility in ensuring that SDGs are achieved within their host and neighboring communities. Also read Photobomb 2.0 The 17-point UN SDGs include no poverty; zero hunger; good health and well-being; quality education; gender equality, clean water and sanitation; affordable and clean energy; decent work and economic growth; industry, innovation and infrastructure; reduced inequalities; sustainable cities and communities; responsible consumption and production; climate action; life below water; life on land; peace, justice and strong institutions; and partnership for the goals. These interlinked goals were adopted by all United Nations Member States in 2015. Global blueprint Comprised of 169 specific targets, the SDG serves as a global blueprint to end extreme poverty, reduce inequality, and protect the planet by 2030. Under Republic Act 7942, otherwise known as the “Philippine Mining Act of 1995”, which is implemented through DENR Administrative Order No. 2010-21 or the Revised Implementing Rules and Regulations of the Philippine Mining Act of 1995, mining contractors and permit holders are mandated to designate 1.5 percent of their operating expenses towards the SDMP. SDMP allocation The SDMP allocation is directed towards the host communities of the mining projects and is utilized by LGUs in the form of community development projects. Specifically, 10 percent is reserved for information, education and communication efforts, 15 percent is allocated for the advancement of mining technology and geosciences and 75 percent is designated for projects directly implemented by the LGUs such as roads, water supply, health centers, school buildings and scholarships and livelihood projects, to name a few. Follow Daily Tribune on Google News Stay informed Get Daily Tribune in your inbox Breaking news, opinion, and business coverage for readers in the Philippines and abroad. Email address Subscribe Or open the newsletter page . Prefer chat? Join the Viber community . Keep going Today s Briefing Latest news Google Preferred Sources Get more Daily Tribune stories in your search results Add Daily Tribune as a preferred source"
+  ],
+  "opening": "DENR aligns mining with UN sustainability goals | Daily Tribune Skip to content Welcome, Katribu! We use cookies to improve your reading experience. Continuing means you agree to our use of cookies. Privacy policy I agree Subscribe Now Support Us Daily Tribune Subscribe World Nation Metro Commentary Life Entertainment Sports Videos Business Global Goals Dyaryo Tirada More Home / Business / DENR aligns mining with UN sustainability goals BUSINESS Department of Environment and Natural Resources (DENR) Secretary Maria Antonia Yulo Loyzaga Social Development and Management Programs (SDMPs) 17 Sustainable Development Goals (UN SDGs) DENR aligns mining with UN sustainability goals JV Jing Villamente · 18 February 2025 · 12:20 AM PHT · 3 MIN READ Unlike in the past, mining must now include programs for enhancing biodiversity conservation and protection, and institutionalizing climate action of host and impact communities. Likewise, Department of Environment and Natural Resources Secretary Ma. Antonia Yulo-Loyzaga says, ‘We’re also looking at labor practices, gender equity, social services, along with reforestation, rehabilitation, restoration of ecosystems to address biodiversity loss.’ PHILIPPINE NEWS AGENCY Text size A− Reset A+ Save Department of Environment and Natural Resources (DENR) Secretary Maria Antonia Yulo Loyzaga announced Monday that she has signed a new department administrative order mandating mining companies to incorporate the United Nations’ 17 Sustainable Develop"
  }
 }
