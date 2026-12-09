@@ -1,7 +1,7 @@
 ---
 title: "Cooling options by place, and what keeps them working | Common Shade"
 url: https://beattheheat.asia/cooling-options/
-updated: 2026-12-05
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
@@ -284,7 +284,7 @@ Programmes and calls in the funding dataset whose published remit touches this t
 
 - [Open call: share traditional and cultural heat management practices (Southeast Asia)](https://beattheheat.asia/opportunities/opp-ghhinsea-heritage-practices-2026/) Open · Call for contributions (unpaid)
 - [APCRDA tender: district cooling system for business entities along Seed Access Road, Amaravati (PPP)](https://beattheheat.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/) Open · Tender
-- [GCF funding through accredited entities](https://beattheheat.asia/heat-economy/money/#fund-prog-gcf-accredited) Related remit with a clear heat application · Through accredited entities
+- [The Liveability Challenge 2027: Cool Earth](https://beattheheat.asia/opportunities/opp-liveability-cool-earth-2027/) Open · Prize or challenge
 
 [Open calls on this topic](https://beattheheat.asia/opportunities/?view=funding&theme=cooling) · [The funding landscape](https://beattheheat.asia/heat-economy/money/#landscape) · [Jobs and consultancies](https://beattheheat.asia/opportunities/?view=jobs)
 

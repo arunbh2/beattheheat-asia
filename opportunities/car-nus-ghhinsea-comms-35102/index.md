@@ -1,0 +1,46 @@
+---
+title: "Assistant Manager, Communications & Engagement (1-year contract) (National University of Singapore)"
+url: https://beattheheat.asia/opportunities/car-nus-ghhinsea-comms-35102/
+updated: 2026-10-01
+licence: CC BY 4.0
+---
+
+> Job at National University of Singapore. Singapore.. Deadline: No deadline published (not the same as rolling). Communications for coordinated action on extreme heat and public health.
+
+[Heat Opportunities](https://beattheheat.asia/opportunities/) · Job
+
+# Assistant Manager, Communications & Engagement (1-year contract)
+
+National University of Singapore · Singapore.
+
+JobFor individualsDirect heat relevanceOpenVerified
+
+**Location**: Singapore.
+
+**Why this is relevant to heat**: Communications for coordinated action on extreme heat and public health.
+
+**Deadline**: No deadline published (not the same as rolling)
+
+**Pay**: Not disclosed
+
+**Source checked**: 9 December 2026
+
+**Experience**: Mid-level
+
+**Contract or duration**: A one-year contract, as the listing states.
+
+**Who can apply and from where**: Not stated
+
+**How to apply**: As described on the official listing.
+
+[View official listing](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Assistant-Manager%2C-Communications-&-Engagement-%281-year-contract%29-Kent/61938344/)
+[Share on WhatsApp](https://wa.me/?text=Assistant%20Manager%2C%20Communications%20%26%20Engagement%20(1-year%20contract)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nus-ghhinsea-comms-35102%2F)
+
+Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
+
+**Source checked:** 9 December 2026 · [National University of Singapore: Assistant Manager, Communications & Engagement (1-year contract)](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Assistant-Manager%2C-Communications-&-Engagement-%281-year-contract%29-Kent/61938344/)
+
+[All heat opportunities](https://beattheheat.asia/opportunities/) · Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://beattheheat.asia/corrections/)
+
+---
+Human edition: https://beattheheat.asia/opportunities/car-nus-ghhinsea-comms-35102/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

@@ -1,7 +1,7 @@
 ---
 title: "Understand heat"
 url: https://beattheheat.asia/understand/
-updated: 2026-12-06
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
@@ -36,6 +36,7 @@ Defence ministries, treasuries, central banks and investors each read heat throu
 ## Also in Understand heat
 
 - [Corporate ESG and supply chains New since the November 2026 editionWhat companies are asked to report about heat, in plain English, and what reporting does not yet see](https://beattheheat.asia/understand/corporate-esg/)
+- [Company giving and heat New since the November 2026 editionWhat CSR rules in seven countries can fund, and a concept note for a CSR committee](https://beattheheat.asia/understand/csr/)
 - [Who heat hits hardestSame heatwave, different barriersOn the path for: Health, Communities](https://beattheheat.asia/who-is-at-risk/)
 - [Institutional and system lensesSix lenses: security, cooling, food, budgets, banks and investors, and what each does not yet see](https://beattheheat.asia/understand/#lenses)
 - [Heat, health and the ability to act New since the November 2026 editionWho can use protection, what makes it possible, and who is left out](https://beattheheat.asia/heat-health-and-equity/)

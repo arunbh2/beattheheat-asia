@@ -684,6 +684,8 @@ require("./build-wb-heat.js")({ page, write, esc, ROOT });
 require("./build-heat-reports.js")({ page, write, esc, ROOT });
 // ---- Corporate ESG and workplace heat law (tools/build-esg-workplace.js) (before Heat and security, which links to them) ----
 require("./build-esg-workplace.js")({ page, write, esc, ROOT });
+// ---- Company giving and heat: what CSR can fund (tools/build-csr.js), beside Corporate ESG ----
+require("./build-csr.js")({ page, write, esc, ROOT });
 // ---- Heat and security: what defence and intelligence documents see, and what they miss (tools/build-heat-security.js) ----
 require("./build-heat-security.js")({ page, write, esc, ROOT });
 // ---- Community cooling spaces: a masterclass in cool hours (tools/build-cooling-spaces.js) ----

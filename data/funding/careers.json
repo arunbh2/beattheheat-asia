@@ -1154,6 +1154,280 @@
      "rolling basis until the position is closed"
     ]
    ]
+  },
+  {
+   "id": "car-unep-u4e-ee-specialist-288890",
+   "title": "Energy Efficiency Specialist: ASEAN Cooling Strategy (United for Efficiency)",
+   "org": "org-unep",
+   "employer": "UN Environment Programme",
+   "reference": "288890",
+   "role": "consultancy-individual",
+   "discipline": "Energy efficiency and cooling",
+   "contribution": "design",
+   "seniority": "Experienced",
+   "location": {
+    "text": "Listed under the Paris duty station, with the work location given as remote.",
+    "src": "uncareers-288890-api",
+    "term": "Paris"
+   },
+   "countries": [
+    "ASIA"
+   ],
+   "remote": false,
+   "remote_text": "Work location given as remote; where it can be done from is not stated",
+   "contract": {
+    "text": "Consultancy, as the listing states.",
+    "src": "uncareers-288890-api",
+    "term": "Energy Efficiency Specialist"
+   },
+   "pay": "not-stated",
+   "deadlines": [
+    {
+     "stage": "Application",
+     "date": "2026-12-11",
+     "time": "23:59",
+     "tz": "ET",
+     "wording": "Closes 12 December 2026, 04:59 UTC (11 December, 23:59 in New York)",
+     "src": "uncareers-288890-api",
+     "term": "endDate"
+    }
+   ],
+   "stated_status": "open",
+   "official_url": "https://careers.un.org/jobSearchDescription/288890?language=en",
+   "relevance_strength": "direct",
+   "relevance_why": "Supports the ASEAN Cooling Strategy project; experience on energy-efficient cooling is asked for.",
+   "asia": true,
+   "first_seen": "2026-12-09",
+   "sources": [
+    "uncareers-288890-api"
+   ],
+   "core": [
+    [
+     "uncareers-288890-api",
+     "ASEAN Cooling Strategy"
+    ],
+    [
+     "uncareers-288890-api",
+     "energy-efficient cooling"
+    ],
+    [
+     "uncareers-288890-api",
+     "endDate"
+    ]
+   ],
+   "work_mode": "remote"
+  },
+  {
+   "id": "car-nus-hrpc-ra-33856",
+   "title": "Research Assistant (Heat Resilience and Performance Centre)",
+   "org": "org-nus",
+   "employer": "National University of Singapore",
+   "reference": "33856",
+   "role": "research-position",
+   "discipline": "Heat physiology and health",
+   "contribution": "research",
+   "seniority": "Entry",
+   "location": {
+    "text": "Singapore.",
+    "src": "nus-hrpc-ra-33856",
+    "term": "Apply"
+   },
+   "countries": [
+    "SG"
+   ],
+   "remote": false,
+   "contract": {
+    "text": "As stated in the listing.",
+    "src": "nus-hrpc-ra-33856",
+    "term": "Heat Resilience"
+   },
+   "pay": "not-stated",
+   "deadlines": [],
+   "stated_status": "open",
+   "official_url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Assistant-%28Heat-Resilience-and-Performance-Centre%29-Kent/58192044/",
+   "relevance_strength": "direct",
+   "relevance_why": "A research post at the Heat Resilience and Performance Centre, which studies extreme heat as a health and performance challenge.",
+   "asia": true,
+   "first_seen": "2026-12-09",
+   "sources": [
+    "nus-hrpc-ra-33856"
+   ],
+   "core": [
+    [
+     "nus-hrpc-ra-33856",
+     "Heat Resilience"
+    ],
+    [
+     "nus-hrpc-ra-33856",
+     "extreme heat"
+    ],
+    [
+     "nus-hrpc-ra-33856",
+     "Research Assistant"
+    ]
+   ],
+   "published": "2026-11-24"
+  },
+  {
+   "id": "car-nus-ghhinsea-po-35104",
+   "title": "Project Officer, Policy & ASEAN Engagement (1-year contract)",
+   "org": "org-nus",
+   "employer": "National University of Singapore",
+   "reference": "35104",
+   "role": "job",
+   "discipline": "Heat-health policy",
+   "contribution": "policy",
+   "seniority": "Mid-level",
+   "location": {
+    "text": "Singapore.",
+    "src": "nus-ghhinsea-po-35104",
+    "term": "Apply"
+   },
+   "countries": [
+    "SG"
+   ],
+   "remote": false,
+   "contract": {
+    "text": "A one-year contract, as the listing states.",
+    "src": "nus-ghhinsea-po-35104",
+    "term": "policy recommendations"
+   },
+   "pay": "not-stated",
+   "deadlines": [],
+   "stated_status": "open",
+   "official_url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Project-Officer%2C-Policy-&-ASEAN-Engagement-%281-year-contract%29-Kent/61938444/",
+   "relevance_strength": "direct",
+   "relevance_why": "Turns heat-health research into practical policy recommendations with ASEAN partners.",
+   "asia": true,
+   "first_seen": "2026-12-09",
+   "sources": [
+    "nus-ghhinsea-po-35104"
+   ],
+   "core": [
+    [
+     "nus-ghhinsea-po-35104",
+     "policy recommendations"
+    ],
+    [
+     "nus-ghhinsea-po-35104",
+     "heat-health"
+    ],
+    [
+     "nus-ghhinsea-po-35104",
+     "ASEAN"
+    ],
+    [
+     "nus-ghhinsea-po-35104",
+     "1-year contract"
+    ]
+   ],
+   "published": "2026-11-30"
+  },
+  {
+   "id": "car-nus-ghhinsea-comms-35102",
+   "title": "Assistant Manager, Communications & Engagement (1-year contract)",
+   "org": "org-nus",
+   "employer": "National University of Singapore",
+   "reference": "35102",
+   "role": "job",
+   "discipline": "Communications",
+   "contribution": "communication",
+   "seniority": "Mid-level",
+   "location": {
+    "text": "Singapore.",
+    "src": "nus-ghhinsea-comms-35102",
+    "term": "Apply"
+   },
+   "countries": [
+    "SG"
+   ],
+   "remote": false,
+   "contract": {
+    "text": "A one-year contract, as the listing states.",
+    "src": "nus-ghhinsea-comms-35102",
+    "term": "extreme heat"
+   },
+   "pay": "not-stated",
+   "deadlines": [],
+   "stated_status": "open",
+   "official_url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Assistant-Manager%2C-Communications-&-Engagement-%281-year-contract%29-Kent/61938344/",
+   "relevance_strength": "direct",
+   "relevance_why": "Communications for coordinated action on extreme heat and public health.",
+   "asia": true,
+   "first_seen": "2026-12-09",
+   "sources": [
+    "nus-ghhinsea-comms-35102"
+   ],
+   "core": [
+    [
+     "nus-ghhinsea-comms-35102",
+     "extreme heat"
+    ],
+    [
+     "nus-ghhinsea-comms-35102",
+     "public health"
+    ],
+    [
+     "nus-ghhinsea-comms-35102",
+     "Communications"
+    ],
+    [
+     "nus-ghhinsea-comms-35102",
+     "1-year contract"
+    ]
+   ],
+   "published": "2026-11-30"
+  },
+  {
+   "id": "car-nus-coolnus-rf-35064",
+   "title": "Research Fellow (Environmental, Energy and Thermal Simulation)",
+   "org": "org-nus",
+   "employer": "National University of Singapore",
+   "reference": "35064",
+   "role": "research-position",
+   "discipline": "Urban climate and building simulation",
+   "contribution": "design",
+   "seniority": "Postdoctoral",
+   "location": {
+    "text": "Singapore.",
+    "src": "nus-coolnus-rf-35064",
+    "term": "Apply"
+   },
+   "countries": [
+    "SG"
+   ],
+   "remote": false,
+   "contract": {
+    "text": "As stated in the listing.",
+    "src": "nus-coolnus-rf-35064",
+    "term": "urban heat"
+   },
+   "pay": "not-stated",
+   "deadlines": [],
+   "stated_status": "open",
+   "official_url": "https://careers.nus.edu.sg/NUS/job/COLLEGE-OF-DESIGN-&-ENG-Research-Fellow-%28Environmental%2C-Energy-and-Thermal-Simulation%29-Kent/61760544/",
+   "relevance_strength": "direct",
+   "relevance_why": "Simulation work for CoolNUS, a campus-scale living laboratory for urban heat.",
+   "asia": true,
+   "first_seen": "2026-12-09",
+   "sources": [
+    "nus-coolnus-rf-35064"
+   ],
+   "core": [
+    [
+     "nus-coolnus-rf-35064",
+     "urban heat"
+    ],
+    [
+     "nus-coolnus-rf-35064",
+     "CoolNUS"
+    ],
+    [
+     "nus-coolnus-rf-35064",
+     "Thermal Simulation"
+    ]
+   ],
+   "published": "2026-11-23"
   }
  ]
 }

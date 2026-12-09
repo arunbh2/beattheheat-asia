@@ -76,6 +76,7 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [How heat harms health, read for action](https://beattheheat.asia/heat-health-risks/index.md): The Lancet's 2021 review of heat and health risks in plain language (the body, who carries more risk, work, sport, cities, the future), a reading for South and Southeast Asia, and every reference with its own check
 - [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/index.md): a World Economic Forum report on insuring against extreme heat, two IMF working papers on heat and growth, an Asia-Pacific story with the Asian Development Bank and two McKinsey studies of India, read for action with each figure in its own frame, limits and every endnote checked
 - [Corporate ESG and supply chains: who counts heat?](https://beattheheat.asia/understand/corporate-esg/index.md): a plain-English guide to corporate ESG reporting and extreme heat (BRSR Core, IFRS S2, the EU after Omnibus I, Singapore), what raters and lenders look at and where heat lands in supply chains, in checked sources; not investment advice
+- [Company giving and heat: what CSR can fund](https://beattheheat.asia/understand/csr/index.md): what corporate social responsibility rules in Bangladesh, India, Indonesia, Nepal, the Philippines, Sri Lanka and Thailand ask of companies, where heat protection could fit, and a tool that prepares a concept note and a checklist for a CSR committee, in checked sources; not legal advice
 - [Workplace heat law in Asia: a practical guide](https://beattheheat.asia/act/workplace-heat-law/index.md): a general overview of workplace heat stress law in South and Southeast Asia, country by country, with WBGT and the heat index, platform workers and compensation, in checked sources; not legal advice
 - [Heat and security: what defence documents see, and what they miss](https://beattheheat.asia/heat-and-security/index.md): what defence and intelligence documents say about extreme heat (troops, aircraft, power grids, cascading failure, displacement), in their own checked words, with a labelled reading of what they do not yet see about ordinary people and every document with its check
 - [Community cooling spaces: a masterclass in cool hours](https://beattheheat.asia/community-cooling-spaces/index.md): why cooling centres stand empty while people nearby suffer, the night and daytime livelihood problems in checked sources, design principles, ideas to test in parks, streets, markets and public buildings, risks, two pilots and a tool to design an experiment
@@ -179,9 +180,9 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 
 ## Everything the site covers: the evidence
 
-- [2,747 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
+- [2,763 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
 - [173 studies graded](https://beattheheat.asia/evidence-map/index.md): cycle by cycle, on the evidence map
-- [59 learning questions](https://beattheheat.asia/evidence-map/index.md): nobody has answered yet
+- [60 learning questions](https://beattheheat.asia/evidence-map/index.md): nobody has answered yet
 - [397 report references](https://beattheheat.asia/lancet-countdown-2026/index.md): the Lancet Countdown 2026, in plain language
 - [204 news headlines](https://beattheheat.asia/news/index.md): and 71 articles studied for how heat is reported
 
@@ -203,6 +204,7 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/index.md): How heat moves from seed to farm to market to a household’s budget; first published 2026-12-06
 - [Heat and security](https://beattheheat.asia/heat-and-security/index.md): What defence and intelligence documents see in heat, and what they miss; first published 2026-12-06
 - [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/index.md): What companies are asked to report about heat, in plain English, and what reporting does not yet see; first published 2026-12-06
+- [Company giving and heat](https://beattheheat.asia/understand/csr/index.md): What CSR rules in seven countries can fund, and a concept note for a CSR committee; first published 2026-12-09
 - [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/index.md): Who can use protection, what makes it possible, and who is left out; first published 2026-11-27
 - [When home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/index.md): Heat where people earn, cook, care and sleep; first published 2026-11-27
 - [Care that continues through heat](https://beattheheat.asia/care-through-heat/index.md): Who takes on care when services close in a heat wave; first published 2026-11-27

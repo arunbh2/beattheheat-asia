@@ -42,6 +42,7 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 - [Global Heat Health Information Network (WHO, WMO and NOAA)](https://heathealth.info/resource-library/) (Platform): A member-driven forum of scientists, practitioners and policymakers. Its resource library gathers guidance on heat warnings, heat action plans and case studies, heat at work and heat in cities.
 Network or allianceGlobalClimate, weather and urban heatPublic healthPolicy and governance
 Works on: [Heat action plans](https://beattheheat.asia/actions/#hap), [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics), [Anticipatory action](https://beattheheat.asia/actions/#anticipatory), [Heat-safe work](https://beattheheat.asia/actions/#heatrules), [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres)
+[Open opportunities listed on Common Shade (1)](https://beattheheat.asia/opportunities/?org=ghhin&rel=all)
 - [International Labour Organization](https://www.ilo.org/resource/news/increase-heat-stress-predicted-bring-productivity-loss-equivalent-80) (Platform): Sets out the evidence and standards for protecting workers from heat stress.
 UN or multilateral bodyGlobalWork and the bodyPolicy and governance
 Works on: [Heat-safe work](https://beattheheat.asia/actions/#heatrules)
@@ -147,6 +148,7 @@ Works on: [Cool by design](https://beattheheat.asia/actions/#coolbydesign), [Gre
 - [UN Environment Programme](https://www.unep.org/interactives/beat-the-heat/) (Platform): Convenes heat-resilience and sustainable-cooling initiatives.
 UN or multilateral bodyGlobalBuildings, cities and cooling
 Works on: [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool), [Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool), [Cool by design](https://beattheheat.asia/actions/#coolbydesign)
+[Open opportunities listed on Common Shade (1)](https://beattheheat.asia/opportunities/?org=unenvironmentprogramme&rel=all)
 - [Freetown City Council](https://fcc.gov.sl/freetown-joins-global-effort-to-tackle-deadly-extreme-heat/) (Demand): Participates in the C40 Cool Cities Accelerator for heat protection and urban adaptation.
 City or district governmentSierra LeoneBuildings, cities and cooling
 Works on: [Cool by design](https://beattheheat.asia/actions/#coolbydesign), [Green, cool cities](https://beattheheat.asia/actions/#greencity)
@@ -979,6 +981,7 @@ Works on: [Heat action plans](https://beattheheat.asia/actions/#hap)
 - [Temasek Trust (through Temasek Foundation)](https://www.temasektrust.org.sg/what-we-do/impact-hub/article-details/the-liveability-challenge-2025-passive-cooling-hydrogen-storage-innovations) (Supply): Its Liveability Challenge funds cooling innovations for extreme heat, such as passive cooling paints.
 FunderSingaporeBuildings, cities and cooling
 Works on: [Cool by design](https://beattheheat.asia/actions/#coolbydesign), [Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool)
+[Open opportunities listed on Common Shade (1)](https://beattheheat.asia/opportunities/?org=temasektrust&rel=all)
 - [Rohini Nilekani Philanthropies](https://rohininilekaniphilanthropies.org/resources/alliance-magazine-a-heat-justice-compass-for-philanthropic-action/) (Supply): Funds heat work in India, including Prayas Energy and Health Group’s work with street vendors and construction workers, and CEEW’s district heat risk assessment.
 FunderIndiaPublic healthWork and the body
 Works on: [Heat-safe work](https://beattheheat.asia/actions/#heatrules), [Heat action plans](https://beattheheat.asia/actions/#hap)
