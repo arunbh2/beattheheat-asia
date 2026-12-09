@@ -138,9 +138,9 @@
    "There is nowhere to store my belongings": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12421119/fullTextXML": {
-   "1044 workers were followed": false,
-   "progressively longer and more frequent rest periods with improved access to shade and hydration": false,
-   "21% in H1 to 1% in H4": false
+   "1044 workers were followed": true,
+   "progressively longer and more frequent rest periods with improved access to shade and hydration": true,
+   "21% in H1 to 1% in H4": true
   }
  },
  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10234499/": "OK",
@@ -177,5 +177,5 @@
  "https://www.barcelona.cat/barcelona-pel-clima/en/specific-actions/climate-shelters-network": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10361253/fullTextXML": "FAIL",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12021073/fullTextXML": "OK",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12421119/fullTextXML": "FAIL"
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12421119/fullTextXML": "OK"
 }
