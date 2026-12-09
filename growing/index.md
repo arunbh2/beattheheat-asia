@@ -5,7 +5,7 @@ updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 157 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 158 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-157 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+158 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -108,6 +108,37 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Community%20cooling%20spaces%3A%20a%20masterclass%20in%20cool%20hours&ref=g-cooling-spaces#way-share)
+
+Evidence added · Evidence
+
+### Sustainable Energy for All's work on extreme heat, read into existing pages
+
+Added 9 December 2026 · Findings from Sustainable Energy for All's heat work read into existing pages 9 December 2026
+
+Why it matters our readingSEforALL measures who lacks access to cooling and has turned that work toward heat mortality, outdoor workers, heat vulnerability assessment and financing heat action plans. Its findings now sit beside the evidence already on six pages: night-time recovery and shared cooling in the cooling spaces guide, fans and the access gap in the cooling trap, finance-ready plans in public finance, counting heat deaths where records are thin, income for the pause, and heat on garment factory floors.
+
+- South and Southeast Asia
+- Workers in heat-exposed jobs
+- People in informal settlements
+- Women whose livelihoods are held back by unequal access
+
+ReviewEach line shows only when the terms it rests on were found in its source. SEforALL's own estimates are labelled as its own; its country groupings are not repeated, and no staff member is named.. 13 checked · 13 confirmed.
+
+What it took to add this
+
+- **The question.** What does Sustainable Energy for All's work on extreme heat add to what Common Shade already shows, and where would a reader meet it?
+- **The search.** 13 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 13 confirmed.
+
+- **What is still open.** Whether any city or county in South or Southeast Asia has used the investment prospectus guide; sub-national figures behind the cooling access estimates.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-seforall-heat/link-check.json)
+
+[Find the Global Cooling Access Dashboard in the Tool Finder](https://beattheheat.asia/heat-tools/)
+[Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)[The cooling trap](https://beattheheat.asia/understand/cooling-trap/)[Public finance](https://beattheheat.asia/fund/public-finance/)[Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)[Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)[Heat inside factories](https://beattheheat.asia/factory-heat/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Sustainable%20Energy%20for%20All's%20work%20on%20extreme%20heat%2C%20read%20into%20existing%20pages&ref=g-seforall-heat#way-share)
 
 Tool improved · Institutions and plans
 

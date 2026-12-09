@@ -382,7 +382,7 @@
     {
       "url": "https://beattheheat.asia/factory-heat/",
       "markdown": "https://beattheheat.asia/factory-heat/index.md",
-      "updated": "2026-11-27"
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/factory-heat/worksheet/",
@@ -417,7 +417,7 @@
     {
       "url": "https://beattheheat.asia/fund/public-finance/",
       "markdown": "https://beattheheat.asia/fund/public-finance/index.md",
-      "updated": "2026-12-07"
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/glossary/",
@@ -1487,12 +1487,12 @@
     {
       "url": "https://beattheheat.asia/heat-risk-assessment/",
       "markdown": "https://beattheheat.asia/heat-risk-assessment/index.md",
-      "updated": "2026-12-07"
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/heat-tools/",
       "markdown": "https://beattheheat.asia/heat-tools/index.md",
-      "updated": "2026-12-06"
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/heat-tools/artpark_heat_forecast/",
@@ -1637,6 +1637,16 @@
     {
       "url": "https://beattheheat.asia/heat-tools/noaa_enso/",
       "markdown": "https://beattheheat.asia/heat-tools/noaa_enso/index.md",
+      "updated": "2026-10-01"
+    },
+    {
+      "url": "https://beattheheat.asia/heat-tools/seforall_cooling_access_dashboard/",
+      "markdown": "https://beattheheat.asia/heat-tools/seforall_cooling_access_dashboard/index.md",
+      "updated": "2026-10-01"
+    },
+    {
+      "url": "https://beattheheat.asia/heat-tools/seforall_investment_prospectus_guide/",
+      "markdown": "https://beattheheat.asia/heat-tools/seforall_investment_prospectus_guide/index.md",
       "updated": "2026-10-01"
     },
     {
@@ -2807,7 +2817,7 @@
     {
       "url": "https://beattheheat.asia/print/cooling-trap/",
       "markdown": "https://beattheheat.asia/print/cooling-trap/index.md",
-      "updated": "2026-12-07"
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/print/cooling-waiting/",
@@ -2887,7 +2897,7 @@
     {
       "url": "https://beattheheat.asia/print/public-finance/",
       "markdown": "https://beattheheat.asia/print/public-finance/index.md",
-      "updated": "2026-12-07"
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/print/rising-heat-rising-risk/",
@@ -2992,7 +3002,7 @@
     {
       "url": "https://beattheheat.asia/understand/cooling-trap/",
       "markdown": "https://beattheheat.asia/understand/cooling-trap/index.md",
-      "updated": "2026-12-07"
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/understand/corporate-esg/",

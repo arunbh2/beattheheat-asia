@@ -1,7 +1,7 @@
 ---
 title: "Public finance and procurement: the two-page sheet | Common Shade two-page sheet"
 url: https://beattheheat.asia/print/public-finance/
-updated: 2026-12-07
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
@@ -36,7 +36,7 @@ The first lines of the page, each with its source number. The page holds the res
 - It cites studies suggesting that a 1 °C rise in mean temperature can reduce the incomes of informal workers by up to 16%. **[12]**
 - Transparency International Bangladesh's 2025 study of climate finance found that 21 of 51 internationally funded projects it examined were extended, with their average duration rising from 1,958 to 2,978 days. **[13]**
 - The same study examined 891 projects under the Bangladesh Climate Change Trust. **[13]**
-- Andhra Pradesh tendered district cooling for its government complex in 2018 as a 32-year public-private concession for 20,000 RT; Tabreed was selected and the concession was signed in 2019. **[14]**
+- Heat action plans often lack the financial detail needed to assess investment needs and raise money, SEforALL's investment prospectus guide notes; finance-ready does not have to mean commercially bankable, since some measures will rely on public budgets or grants and others on concessional or blended finance. **[14]**
 
 ## Questions to bring
 
@@ -74,7 +74,7 @@ How much heat-related public spending reaches informal and outdoor workers and t
 - CBGA, Greenpeace India & BARC Trust, 2026. [greenpeace.org/static/planet4-india-stateless/2026/06/50f1c296-standing-the-heat-budget-report.pdf](https://www.greenpeace.org/static/planet4-india-stateless/2026/06/50f1c296-standing-the-heat-budget-report.pdf)
 - Prayas (Energy Group), 2026. [energy.prayaspune.org/our-work/article-and-blog/heat-notification-implications](https://energy.prayaspune.org/our-work/article-and-blog/heat-notification-implications)
 - Transparency International Bangladesh (TIB), 2025. [ti-bangladesh.org/images/2025/report/cfg/Executive-Summary-on-Climate-Finance-Governance-in-Bangladesh-En.pdf](https://www.ti-bangladesh.org/images/2025/report/cfg/Executive-Summary-on-Climate-Finance-Governance-in-Bangladesh-En.pdf)
-- IKI India & Andhra Pradesh Energy Transition Partners, 2024. [iki-india.com/public/uploads/resources_attachments/1727691362_Amaravati%20DCS%20Report_web.pdf](https://iki-india.com/public/uploads/resources_attachments/1727691362_Amaravati%20DCS%20Report_web.pdf)
+- Sustainable Energy for All (SEforALL), 2026. [seforall.org/system/files/2026-11/SEforALL-Investment%20Prospectus%20Guide%20for%20Heat%20and%20Cooling%20Action%20Plans.pdf](https://www.seforall.org/system/files/2026-11/SEforALL-Investment%20Prospectus%20Guide%20for%20Heat%20and%20Cooling%20Action%20Plans.pdf)
 
 **Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/fund/public-finance
 

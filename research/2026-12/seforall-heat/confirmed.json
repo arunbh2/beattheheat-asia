@@ -1,0 +1,153 @@
+[
+ {
+  "id": "seNightZones",
+  "page": "cooling-spaces",
+  "src": "se-cp-kills",
+  "text": "SEforALL's Chilling Prospects special sets out indicative night-time zones: below a minimum of 25 °C the body can recover thermally, from 25 to 28 °C sleep quality is impaired, and above 28 °C thermal recovery is significantly impaired."
+ },
+ {
+  "id": "seNightFans",
+  "page": "cooling-spaces",
+  "src": "se-cp-kills",
+  "text": "The same review finds fans still reduce perceived heat stress during sleep below about 38 °C, which makes them a tool for nights that are too warm for full recovery."
+ },
+ {
+  "id": "seWorkersRelief",
+  "page": "cooling-spaces",
+  "src": "se-cp-workers",
+  "text": "For outdoor workers, SEforALL's data story names simple measures (hydration stations, shaded rest areas and cooled public rooms) and markets and stalls designed with passive cooling: reflective white roofs, natural ventilation and shade."
+ },
+ {
+  "id": "seWorkersIncome",
+  "page": "cooling-spaces",
+  "src": "se-cp-workers",
+  "text": "Over the longer term, it adds, social protection such as financial support or income guarantees during heatwaves can help workers manage lost earnings."
+ },
+ {
+  "id": "seInclusive",
+  "page": "cooling-spaces",
+  "src": "se-cp-passive",
+  "text": "Community-level cooling, such as shaded public spaces, cooling centres and tree canopy, can be more inclusive than household solutions because it does not depend on what a household can buy or on an electricity connection, SEforALL's review argues."
+ },
+ {
+  "id": "seJodhpur",
+  "page": "cooling-spaces",
+  "src": "se-cp-passive",
+  "text": "The review cites experience from Jodhpur, India: people used community cooling more when the spaces were familiar, accessible, community managed, linked to trusted community organisations and tied to everyday services."
+ },
+ {
+  "id": "seRunningCosts",
+  "page": "cooling-spaces",
+  "src": "se-prospectus",
+  "text": "SEforALL's guide to turning heat action plans into finance-ready projects asks for the running years to be costed too: servicing cooling centres, staff, and the electricity and water they use, estimated each year over the asset's whole life."
+ },
+ {
+  "id": "seFanRow",
+  "page": "cooling-trap",
+  "src": "se-cp-lowenergy",
+  "text": "Electric fans cool at less than 5 percent of the energy an air conditioner uses, and in India 90 percent of people rely on fans as their only form of space cooling, SEforALL's Chilling Prospects special notes."
+ },
+ {
+  "id": "seCheapest",
+  "page": "cooling-trap",
+  "src": "se-cp-lowenergy",
+  "text": "In low-income markets, the cheapest fans and air conditioners are often the least efficient, raising running costs and straining fragile grids; minimum energy performance standards address both at once, SEforALL notes."
+ },
+ {
+  "id": "seBills",
+  "page": "cooling-trap",
+  "src": "se-cp-lowenergy",
+  "text": "Low-income families who are most exposed to heat can use as much electricity as higher-income families, or more, and are less able to afford it, the same review notes."
+ },
+ {
+  "id": "seDashboard",
+  "page": "cooling-trap",
+  "src": "se-gca",
+  "text": "SEforALL's Global Cooling Access Dashboard estimates that 1.09 billion people, the rural and urban poor in 77 countries, were at high risk of lacking viable cooling in 2025, and that a further 2.43 billion face limited purchasing choices; these are its own estimates and risk groups."
+ },
+ {
+  "id": "seFinanceReady",
+  "page": "public-finance",
+  "src": "se-prospectus",
+  "text": "Heat action plans often lack the financial detail needed to assess investment needs and raise money, SEforALL's investment prospectus guide notes; finance-ready does not have to mean commercially bankable, since some measures will rely on public budgets or grants and others on concessional or blended finance."
+ },
+ {
+  "id": "seLifetime",
+  "page": "public-finance",
+  "src": "se-prospectus",
+  "text": "The guide, informed by work with county governments in Kenya, asks for running costs to be estimated each year over an asset's full life, including staff, utilities and maintenance such as repairing shading and replacing compressors."
+ },
+ {
+  "id": "seFinanceAhead",
+  "page": "public-finance",
+  "src": "se-cp-resilience",
+  "text": "SEforALL's mortality review argues for treating heat deaths not as a crisis but as a recurring and predictable risk, anticipated and financed in advance, with poverty alleviation, social safety nets and energy access as the structural base."
+ },
+ {
+  "id": "seMiscoded",
+  "page": "assessment",
+  "src": "se-cp-measure",
+  "text": "Because heat deaths are routinely recorded under other causes, such as cardiac arrest or kidney failure, the burden decision-makers see is a fraction of the true toll; SEforALL calls better measurement an intervention in itself."
+ },
+ {
+  "id": "seDefinitions",
+  "page": "assessment",
+  "src": "se-cp-measure",
+  "text": "A scoping review SEforALL cites found 116 different definitions of extreme heat in use across 237 studies, and thresholds set on European or North American populations misrepresent risk when used elsewhere."
+ },
+ {
+  "id": "seCommunityCount",
+  "page": "assessment",
+  "src": "se-cp-measure",
+  "text": "In India, the Mahila Housing Trust has reported that networks of community health workers and local women's groups can identify and document heat-related illness and death where formal cause-of-death systems miss them."
+ },
+ {
+  "id": "seVerbal",
+  "page": "assessment",
+  "src": "se-cp-measure",
+  "text": "Where deaths are not registered, verbal autopsy is not designed to capture heat; asking about time outdoors, sleep disruption, housing and hydration makes heat attribution more feasible."
+ },
+ {
+  "id": "seSimpleIndex",
+  "page": "assessment",
+  "src": "se-cp-hva",
+  "text": "A simple, transparent heat vulnerability index built from a few strong indicators is often more useful than a complex model that cannot easily be updated, SEforALL's data story on low-income countries argues."
+ },
+ {
+  "id": "seValidation",
+  "page": "assessment",
+  "src": "se-cp-hva",
+  "text": "Validation of heat vulnerability indices remains limited, largely by data; where indices have been tested against health outcomes, they generally correlate with heat-related illness and death."
+ },
+ {
+  "id": "seFloor",
+  "page": "assessment",
+  "src": "se-cp-kills",
+  "text": "SEforALL's mortality review reads the heat death figures that exist as a floor, not a ceiling, of the true toll."
+ },
+ {
+  "id": "seIncome",
+  "page": "rest",
+  "src": "se-cp-workers",
+  "text": "SEforALL's data story on outdoor workers proposes social protection, such as financial support or income guarantees during heatwaves, to help workers manage lost earnings, and notes that data on outdoor workers is still lacking, especially in low-income countries."
+ },
+ {
+  "id": "seDhaka",
+  "page": "factory",
+  "src": "se-threads",
+  "text": "In Dhaka, the temperature on upper garment factory floors often exceeds 30 °C and tops 35 °C on an average of 110 days a year, SEforALL's report on fashion, energy and women reports, citing a Bangladesh study."
+ },
+ {
+  "id": "c-tool-gca",
+  "sources": [
+   "se-gca-launch",
+   "se-gca"
+  ]
+ },
+ {
+  "id": "c-tool-prospectus",
+  "sources": [
+   "se-prospectus"
+  ]
+ }
+]

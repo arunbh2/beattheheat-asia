@@ -1,7 +1,7 @@
 ---
 title: "The cooling trap: the two-page sheet | Common Shade two-page sheet"
 url: https://beattheheat.asia/print/cooling-trap/
-updated: 2026-12-07
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
@@ -23,20 +23,20 @@ The first lines of the page, each with its source number. The page holds the res
 - Passive envelope, Roof trials in informal settlements: In a field study in Ahmedabad's informal settlements, a translucent Airlite ventilation roof made homes hotter than plain tin and asbestos roofs, while an insulated modular roof kept them cooler: what works depends on the roof it goes on. **[2]**
 - Low-energy active, Efficient fans, coolers, higher thermostat settings: Delhi's electricity regulator approved a rebate scheme for 5-star air conditioners and BLDC fans, estimating savings of 815 kWh a year for each air conditioner and 141 kWh a year for each fan. **[3]**
 - Low-energy active, Bulk procurement of efficient appliances: EESL reports 23.59 lakh energy-efficient fans distributed under its UJALA programme, beside 3,146 air conditioners sold under its super-efficient air conditioner programme. **[4]**
-- High-energy active, Room air conditioners, chillers, district cooling: Room air conditioners have been estimated to account for 40-60% of peak electricity load during the hottest hours, India's district cooling roadmap notes. **[5]**
-- High-energy active, Who owns an air conditioner: Only 8 percent of Indian households own air-conditioning units, the World Bank's 2022 report on India's cooling sector notes. **[6]**
-- High-energy active, What is sold: In 2021, 6.2 million low-efficiency room air conditioners were sold across six Southeast Asian markets, 74% of total sales; in Indonesia, low-efficiency units were 97% of the market. **[7]**
-- Nighttime temperatures in some dense Bangkok neighbourhoods reach up to 6°C higher than in outlying green rural areas, the World Bank finds. **[8]**
-- Even after solar hours, India's demand stayed high into the evening, with loads between 9 and 11 pm nearing 227 GW, and the grid remains heavily dependent on coal to meet the evening peak, IEEFA finds. **[9]**
-- Without policy intervention, demand driven by air conditioners could reach 120 GW by 2030 and 180 GW by 2035, and even with every generation and storage project now under construction online, power shortages are expected as early as 2028, a May 2026 working paper from UC Berkeley's India Energy and Climate Center estimates. **[10]**
-- India's Cooling Action Plan projects nationwide cooling demand to grow around 8 times by 2037-38 from its 2017-18 baseline. **[11]**
-- Worldwide, installed cooling capacity could more than triple to 68 TW by 2050; a passive-first pathway would cut projected emissions by 64 per cent and bring US$17 trillion in electricity savings, UNEP's Global Cooling Watch estimates. **[12]**
-- By 2030, India's new air conditioner efficiency standards could reduce peak electricity load by 8–10 GW, CLASP estimates. **[13]**
-- The ASEAN regional roadmap set a target equivalent to 6.09 Wh/Wh CSPF by 2025, and models meeting it are already available, with more than 400 qualifying models in several segments, the ASEAN Centre for Energy finds. **[14]**
-- Electricity demand from room air conditioners in ASEAN is projected to grow from 193 TWh in 2025 to 304 TWh in 2040. **[14]**
-- Viet Nam's cooling sector consumed energy representing 25.2% of the country's total generated and purchased power, its National Cooling Action Plan records. **[15]**
-- Thailand subsidised 70% of equipment and installation costs to replace cooling equipment in 284 hospitals. **[16]**
-- India's Eco-Niwas Samhita 2024 is the Energy Conservation and Sustainable Building Code for residential buildings, linked to the country's net zero pathways for buildings. **[17]**
+- Low-energy active, Electric fans: Electric fans cool at less than 5 percent of the energy an air conditioner uses, and in India 90 percent of people rely on fans as their only form of space cooling, SEforALL's Chilling Prospects special notes. **[5]**
+- High-energy active, Room air conditioners, chillers, district cooling: Room air conditioners have been estimated to account for 40-60% of peak electricity load during the hottest hours, India's district cooling roadmap notes. **[6]**
+- High-energy active, Who owns an air conditioner: Only 8 percent of Indian households own air-conditioning units, the World Bank's 2022 report on India's cooling sector notes. **[7]**
+- High-energy active, What is sold: In 2021, 6.2 million low-efficiency room air conditioners were sold across six Southeast Asian markets, 74% of total sales; in Indonesia, low-efficiency units were 97% of the market. **[8]**
+- Nighttime temperatures in some dense Bangkok neighbourhoods reach up to 6°C higher than in outlying green rural areas, the World Bank finds. **[9]**
+- Even after solar hours, India's demand stayed high into the evening, with loads between 9 and 11 pm nearing 227 GW, and the grid remains heavily dependent on coal to meet the evening peak, IEEFA finds. **[10]**
+- Without policy intervention, demand driven by air conditioners could reach 120 GW by 2030 and 180 GW by 2035, and even with every generation and storage project now under construction online, power shortages are expected as early as 2028, a May 2026 working paper from UC Berkeley's India Energy and Climate Center estimates. **[11]**
+- India's Cooling Action Plan projects nationwide cooling demand to grow around 8 times by 2037-38 from its 2017-18 baseline. **[12]**
+- Worldwide, installed cooling capacity could more than triple to 68 TW by 2050; a passive-first pathway would cut projected emissions by 64 per cent and bring US$17 trillion in electricity savings, UNEP's Global Cooling Watch estimates. **[13]**
+- Low-income families who are most exposed to heat can use as much electricity as higher-income families, or more, and are less able to afford it, the same review notes. **[5]**
+- SEforALL's Global Cooling Access Dashboard estimates that 1.09 billion people, the rural and urban poor in 77 countries, were at high risk of lacking viable cooling in 2025, and that a further 2.43 billion face limited purchasing choices; these are its own estimates and risk groups. **[14]**
+- By 2030, India's new air conditioner efficiency standards could reduce peak electricity load by 8–10 GW, CLASP estimates. **[15]**
+- The ASEAN regional roadmap set a target equivalent to 6.09 Wh/Wh CSPF by 2025, and models meeting it are already available, with more than 400 qualifying models in several segments, the ASEAN Centre for Energy finds. **[16]**
+- Electricity demand from room air conditioners in ASEAN is projected to grow from 193 TWh in 2025 to 304 TWh in 2040. **[16]**
 
 ## Questions to bring
 
@@ -61,6 +61,7 @@ The first lines of the page, each with its source number. The page holds the res
 - Vellingiri et al., 2020. [pmc.ncbi.nlm.nih.gov/articles/PMC7227734](https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/)
 - Delhi Electricity Regulatory Commission (DERC), 2025. [derc.gov.in/sites/default/files/Order%20in%20Petition%20No.%2064_2024%20-%2018.06.2025.pdf](https://www.derc.gov.in/sites/default/files/Order%20in%20Petition%20No.%2064_2024%20-%2018.06.2025.pdf)
 - Energy Efficiency Services Limited (EESL), 2026. [events.development.asia/system/files/materials/2026/09/05-eesl-corporate-presentation_27082026_0.pdf](https://events.development.asia/system/files/materials/2026/09/05-eesl-corporate-presentation_27082026_0.pdf)
+- Sustainable Energy for All (SEforALL), 2026. [seforall.org/chilling-prospects-special-edition-data-story/low-energy-solutions](https://www.seforall.org/chilling-prospects-special-edition-data-story/low-energy-solutions)
 - Bureau of Energy Efficiency (BEE) & GIZ India, 2025. [beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf](https://beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf)
 - World Bank, 2022. [documents1.worldbank.org/curated/en/099920011222212474/pdf/P15743300f4cc10380b9f6051f8e7ed1147.pdf](https://documents1.worldbank.org/curated/en/099920011222212474/pdf/P15743300f4cc10380b9f6051f8e7ed1147.pdf)
 - UNEP Ozone Secretariat & CLASP, 2023. [ozone.unep.org/system/files/documents/Pathways-to-Prevent-Dumping-of-Climate-Harming-ACs-in-SEA-Sep-2023.pdf](https://ozone.unep.org/system/files/documents/Pathways-to-Prevent-Dumping-of-Climate-Harming-ACs-in-SEA-Sep-2023.pdf)
@@ -69,11 +70,9 @@ The first lines of the page, each with its source number. The page holds the res
 - India Energy and Climate Center, UC Berkeley, 2026. [iecc.gspp.berkeley.edu/wp-content/uploads/2026/05/IECC-Beating-the-Heat-AC-Efficiency-Report-May26.pdf](https://iecc.gspp.berkeley.edu/wp-content/uploads/2026/05/IECC-Beating-the-Heat-AC-Efficiency-Report-May26.pdf)
 - Ministry of Environment, Forest and Climate Change (MoEFCC), India, 2019. [ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf](https://ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf)
 - UNEP & Cool Coalition, 2025. [uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf](https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf)
+- Sustainable Energy for All (SEforALL), 2026. [seforall.org/global-cooling-access](https://www.seforall.org/global-cooling-access)
 - CLASP, 2025. [clasp.ngo/about/insights/india-raises-ac-efficiency-amid-growing-demand](https://www.clasp.ngo/about/insights/india-raises-ac-efficiency-amid-growing-demand/)
 - ASEAN Centre for Energy (ACE), 2026. [storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Transforming%20ASEAN%E2%80%99s%20Room%20Air-Conditioner%20Market%20through%20Green%20Public%20Procurement_NWJsYdaMRRkCOfkeT7F6n00Nt07Gagztc4TQO4UK.pdf](https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Transforming%20ASEAN%E2%80%99s%20Room%20Air-Conditioner%20Market%20through%20Green%20Public%20Procurement_NWJsYdaMRRkCOfkeT7F6n00Nt07Gagztc4TQO4UK.pdf)
-- Government of Viet Nam & Energy Transition Partnership, 2025. [energytransitionpartnership.org/wp-content/uploads/2025/08/NCAP_Final_National-Cooling-Action-Plan-Summary_EN.pdf](https://www.energytransitionpartnership.org/wp-content/uploads/2025/08/NCAP_Final_National-Cooling-Action-Plan-Summary_EN.pdf)
-- DEDE, Ministry of Energy, Thailand (via UNEP U4E), 2024. [united4efficiency.org/wp-content/uploads/2024/11/1-DEDE-Financial-Incentive-for-EE-Thailand.pdf](https://united4efficiency.org/wp-content/uploads/2024/11/1-DEDE-Financial-Incentive-for-EE-Thailand.pdf)
-- NITI Aayog, Government of India, 2026. [niti.gov.in/sites/default/files/2026-02/Scenarios-Towards-Viksit-Bharat-and-Net-Zero-Sectoral-Insights-Buildings.pdf](https://www.niti.gov.in/sites/default/files/2026-02/Scenarios-Towards-Viksit-Bharat-and-Net-Zero-Sectoral-Insights-Buildings.pdf)
 
 **Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/understand/cooling-trap
 

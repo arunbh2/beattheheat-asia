@@ -1,0 +1,196 @@
+{
+ "week": "2026-12-seforall-heat",
+ "note": "Sustainable Energy for All's documents on extreme heat, shared by the owner on 9 December 2026; sources checked in data/inbox/2026-12-seforall-heat/; findings written from the documents themselves, SEforALL's estimates kept as its own; reviewed in a Claude Code session; merging the pull request is the sign-off. No expert has reviewed these entries.",
+ "candidates": [
+  {
+   "id": "se-cp-measure",
+   "decision": "accept",
+   "title": "Chilling Prospects Special: Measuring heat-related mortality",
+   "url": "https://www.seforall.org/chilling-prospects-special-edition-data-story/measuring-heat-related-mortality",
+   "first_author": "Sustainable Energy for All (SEforALL)",
+   "venue": "Data analysis",
+   "date": "2026-08-07",
+   "review": {
+    "cycle": "invisible",
+    "grade": "other",
+    "where": "Global, with examples from India, Sub-Saharan Africa and South Asia",
+    "finding": "Heat deaths are routinely recorded under other causes, so the burden decision-makers see is a fraction of the true toll; a scoping review it cites found 116 definitions of extreme heat across 237 studies, verbal autopsy instruments are not designed to capture heat, and community health worker networks in India have documented heat illness and death that formal systems miss.",
+    "limit": "A review chapter of other studies and reports, not new measurement.",
+    "outcome": "how heat deaths are counted",
+    "result_kind": "author interpretation",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "se-cp-kills",
+   "decision": "accept",
+   "title": "Chilling Prospects Special: How heat kills and who is at risk",
+   "url": "https://www.seforall.org/chilling-prospects-special-edition-data-story/how-heat-kills-who-is-at-risk",
+   "first_author": "Sustainable Energy for All (SEforALL)",
+   "venue": "Data analysis",
+   "date": "2026-08-07",
+   "review": {
+    "cycle": "sleep",
+    "grade": "other",
+    "where": "Global, with indicative city examples including Karachi",
+    "finding": "Sets out indicative night-time recovery zones (below 25 °C recovery, 25 to 28 °C impaired sleep, above 28 °C significantly impaired recovery) and reads existing heat mortality figures as a floor, not a ceiling.",
+    "limit": "The zones are indicative, drawn from other studies; city examples use monthly averages.",
+    "outcome": "night-time recovery and heat mortality",
+    "result_kind": "author interpretation",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "se-cp-lowenergy",
+   "decision": "accept",
+   "title": "Chilling Prospects Special: Low-energy and mechanical solutions",
+   "url": "https://www.seforall.org/chilling-prospects-special-edition-data-story/low-energy-solutions",
+   "first_author": "Sustainable Energy for All (SEforALL)",
+   "venue": "Data analysis",
+   "date": "2026-08-07",
+   "review": {
+    "cycle": "cooling",
+    "grade": "other",
+    "where": "Global, with India, West Africa and Mexico examples",
+    "finding": "Electric fans cool at less than 5 percent of the energy of air conditioning and 90 percent of India's population rely on fans alone; the cheapest fans and air conditioners in low-income markets are often the least efficient, and grid failures during heatwaves amplify harm.",
+    "limit": "A review of other studies; projections are scenario-based.",
+    "outcome": "fans, air conditioning, efficiency and grids",
+    "result_kind": "author interpretation",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "se-cp-passive",
+   "decision": "accept",
+   "title": "Chilling Prospects Special: Passive and nature-based cooling",
+   "url": "https://www.seforall.org/chilling-prospects-special-edition-data-story/passive-and-nature-based-cooling",
+   "first_author": "Sustainable Energy for All (SEforALL)",
+   "venue": "Data analysis",
+   "date": "2026-08-07",
+   "review": {
+    "cycle": "cooling",
+    "grade": "other",
+    "where": "Global, with Jodhpur (India), Manila and Rio de Janeiro examples",
+    "finding": "Argues that community-level cooling (shaded public space, cooling centres, tree canopy) can be more inclusive than household solutions, and cites Jodhpur, where uptake of community cooling was higher when spaces were familiar, accessible, community managed and tied to everyday services.",
+    "limit": "A review chapter; the Jodhpur finding is cited from another study.",
+    "outcome": "passive and community cooling",
+    "result_kind": "author interpretation",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "se-cp-resilience",
+   "decision": "accept",
+   "title": "Chilling Prospects Special: Heat resilience, cooling access and mortality",
+   "url": "https://www.seforall.org/chilling-prospects-special-edition-data-story/heat-resilience-cooling-access",
+   "first_author": "Sustainable Energy for All (SEforALL)",
+   "venue": "Data analysis",
+   "date": "2026-08-07",
+   "review": {
+    "cycle": "reactive",
+    "grade": "other",
+    "where": "Global",
+    "finding": "Argues for treating heat deaths as a recurring and predictable risk that is anticipated and financed in advance, with poverty alleviation, social safety nets and energy access as structural enablers.",
+    "limit": "A synthesis and argument, not an evaluation.",
+    "outcome": "heat governance and financing",
+    "result_kind": "author interpretation",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "se-cp-hva",
+   "decision": "accept",
+   "title": "Chilling Prospects data story: Heat vulnerability assessments in low-income countries and cities",
+   "url": "https://www.seforall.org/data-stories/chilling-prospects-data-story-heat-vulnerability-assessments-in-low-income-countries",
+   "first_author": "Sustainable Energy for All (SEforALL)",
+   "venue": "Data analysis",
+   "date": "2026-02-28",
+   "review": {
+    "cycle": "invisible",
+    "grade": "other",
+    "where": "Low-income countries and cities, with examples from India, Kenya, Nigeria and Uganda",
+    "finding": "A simple, transparent heat vulnerability index built from a few strong indicators is often more actionable than a complex model; validation of such indices remains limited, but where tested they generally correlate with heat-related illness and death.",
+    "limit": "A review of practice and tools, not a validation study.",
+    "outcome": "heat vulnerability assessment",
+    "result_kind": "author interpretation",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "se-gca",
+   "decision": "accept",
+   "title": "Global Cooling Access Dashboard",
+   "url": "https://www.seforall.org/global-cooling-access",
+   "first_author": "Sustainable Energy for All (SEforALL)",
+   "venue": "Dashboard",
+   "date": "2026",
+   "review": {
+    "cycle": "energypoverty",
+    "grade": "other",
+    "where": "Over 130 countries, by country and region",
+    "finding": "Estimates 1.09 billion rural and urban poor people at high risk of lacking viable cooling in 2025, with a further 2.43 billion facing limited purchasing choices, tracked from 2000 with projections to 2030 and figures by gender.",
+    "limit": "SEforALL's own estimates and risk groups, based on income lines and electricity access rather than measured temperatures or health outcomes.",
+    "outcome": "people at risk of lacking cooling access",
+    "result_kind": "modelled result",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "se-cp-workers",
+   "decision": "accept",
+   "title": "Chilling Prospects data story: Addressing the dangers of heat for outdoor workers",
+   "url": "https://www.seforall.org/data-stories/chilling-prospects-data-story-addressing-the-dangers-of-heat-for-outdoor-workers",
+   "first_author": "Sustainable Energy for All (SEforALL)",
+   "venue": "Data analysis",
+   "date": "2026-01-16",
+   "review": {
+    "cycle": "poverty",
+    "grade": "other",
+    "where": "Global",
+    "finding": "Names practical protection for outdoor workers (hydration stations, shaded rest areas, cooled public rooms, passively cooled markets) and social protection such as income guarantees during heatwaves, and notes that data on outdoor workers is still lacking, especially in low-income countries.",
+    "limit": "A data story drawing on other sources; recommendations are not evaluated.",
+    "outcome": "protection for outdoor workers",
+    "result_kind": "author interpretation",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "se-prospectus",
+   "decision": "accept",
+   "title": "Investment Prospectus Guide for Heat and Cooling Action Plans",
+   "url": "https://www.seforall.org/publications/investment-prospectus-guide-for-heat-and-cooling-action-plans",
+   "first_author": "Sustainable Energy for All (SEforALL)",
+   "venue": "Guide (knowledge brief)",
+   "date": "2026-11-05",
+   "review": {
+    "cycle": "reactive",
+    "grade": "other",
+    "where": "County and city governments; informed by work in Kenya",
+    "finding": "A five-step method for turning heat action plan priorities into costed, finance-ready proposals, noting that finance-ready does not mean commercially bankable and that running costs are estimated each year over an asset's life.",
+    "limit": "A guidance method; it does not report outcomes for people.",
+    "outcome": "financing heat action plans",
+    "result_kind": "author interpretation",
+    "transfer": "comparable"
+   }
+  },
+  {
+   "id": "se-threads",
+   "decision": "accept",
+   "title": "Threads of Transformation: Fashion, energy and women at the intersection of climate action",
+   "url": "https://www.seforall.org/publications/threads-of-transformation-fashion-energy-women-at-the-intersection-of-climate-action",
+   "first_author": "Sustainable Energy for All (SEforALL)",
+   "venue": "Research report",
+   "date": "2025-06-09",
+   "review": {
+    "cycle": "poverty",
+    "grade": "other",
+    "where": "Garment-producing countries, including Bangladesh",
+    "finding": "Reports, citing a Bangladesh study, that upper garment factory floors in Dhaka often exceed 30 °C and top 35 °C on an average of 110 days a year, with women forming most of the workforce.",
+    "limit": "A report drawing on other sources for its heat figures.",
+    "outcome": "heat in garment factories",
+    "result_kind": "author interpretation",
+    "transfer": "local"
+   }
+  }
+ ]
+}

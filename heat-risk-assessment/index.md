@@ -1,7 +1,7 @@
 ---
 title: "Assessing a city's heat risk"
 url: https://beattheheat.asia/heat-risk-assessment/
-updated: 2026-12-07
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
@@ -145,6 +145,18 @@ How were key infrastructure assets affected in past heatwaves? | Review of infra
 What is the impact and likelihood of heat damage to the city's infrastructure in future? | Infrastructure risk assessment (the relevant fields of engineering) | Not covered on Common Shade yet. |
 
 Questions and methods: the note, pages 12 and 13.
+
+## Where records are thin
+
+Most heat deaths in the region are not recorded as heat. Sustainable Energy for All's Chilling Prospects work, read beside the note, describes ways to count and map heat risk when records are thin.
+
+- Because heat deaths are routinely recorded under other causes, such as cardiac arrest or kidney failure, the burden decision-makers see is a fraction of the true toll; SEforALL calls better measurement an intervention in itself. [Chilling Prospects Special: Measuring heat-related mortality](https://www.seforall.org/chilling-prospects-special-edition-data-story/measuring-heat-related-mortality)
+- A scoping review SEforALL cites found 116 different definitions of extreme heat in use across 237 studies, and thresholds set on European or North American populations misrepresent risk when used elsewhere. [Chilling Prospects Special: Measuring heat-related mortality](https://www.seforall.org/chilling-prospects-special-edition-data-story/measuring-heat-related-mortality)
+- In India, the Mahila Housing Trust has reported that networks of community health workers and local women's groups can identify and document heat-related illness and death where formal cause-of-death systems miss them. [Chilling Prospects Special: Measuring heat-related mortality](https://www.seforall.org/chilling-prospects-special-edition-data-story/measuring-heat-related-mortality)
+- Where deaths are not registered, verbal autopsy is not designed to capture heat; asking about time outdoors, sleep disruption, housing and hydration makes heat attribution more feasible. [Chilling Prospects Special: Measuring heat-related mortality](https://www.seforall.org/chilling-prospects-special-edition-data-story/measuring-heat-related-mortality)
+- A simple, transparent heat vulnerability index built from a few strong indicators is often more useful than a complex model that cannot easily be updated, SEforALL's data story on low-income countries argues. [Chilling Prospects data story: Heat vulnerability assessments in low-income countries and cities](https://www.seforall.org/data-stories/chilling-prospects-data-story-heat-vulnerability-assessments-in-low-income-countries)
+- Validation of heat vulnerability indices remains limited, largely by data; where indices have been tested against health outcomes, they generally correlate with heat-related illness and death. [Chilling Prospects data story: Heat vulnerability assessments in low-income countries and cities](https://www.seforall.org/data-stories/chilling-prospects-data-story-heat-vulnerability-assessments-in-low-income-countries)
+- SEforALL's mortality review reads the heat death figures that exist as a floor, not a ceiling, of the true toll. [Chilling Prospects Special: How heat kills and who is at risk](https://www.seforall.org/chilling-prospects-special-edition-data-story/how-heat-kills-who-is-at-risk)
 
 ## In numbers, for your country
 

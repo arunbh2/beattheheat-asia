@@ -30,9 +30,9 @@ How the region’s media covers heat, and what it leaves less visible: [How heat
 
 ## Behind the newest pages: reports, laws, policies and briefings
 
-The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 9 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 132 documents in all.
+The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 9 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 141 documents in all.
 
-**Understand** 46 documents
+**Understand** 48 documents
 
 Read on: [Heat and security: what defence documents see, and what they miss](https://beattheheat.asia/heat-and-security/) · [The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia](https://beattheheat.asia/understand/cooling-trap/) · [Corporate ESG and supply chains: who counts heat?](https://beattheheat.asia/understand/corporate-esg/) · [From seed to plate: extreme heat across South and Southeast Asia's food system](https://beattheheat.asia/understand/food-and-agriculture/)
 
@@ -40,12 +40,14 @@ Read on: [Heat and security: what defence documents see, and what they miss](htt
 - [Adaptation and Resilience Bonds: market study](https://www.aiib.org/en/projects/details/2026/_download/Multicountry/AIIB-Adaptation-and-Resilience-Bonds-vFF.pdf) Report or briefing · Asian Infrastructure Investment Bank · 2026
 - [Beating the Heat: How Air Conditioner Efficiency Standards Help India Avert Power Shortages and Cut Consumer Bills](https://iecc.gspp.berkeley.edu/resources/reports/beating-the-heat-ac-efficiency-standards/) Report or briefing · India Energy & Climate Center (IECC), UC Berkeley · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-iecc-india-ac-peak-2026)
 - [Beating the heat: how air conditioner efficiency standards help India avert power shortages and cut consumer bills (working paper, May 2026)](https://iecc.gspp.berkeley.edu/wp-content/uploads/2026/05/IECC-Beating-the-Heat-AC-Efficiency-Report-May26.pdf) Report or briefing · India Energy and Climate Center, UC Berkeley · 2026
+- [Chilling Prospects Special: Low-energy and mechanical solutions](https://www.seforall.org/chilling-prospects-special-edition-data-story/low-energy-solutions) Report or briefing · Sustainable Energy for All (SEforALL) · 2026
 - [Confronting the climate and health nexus: lessons from SEWA](https://www.cgap.org/research/publication/confronting-climate-and-health-nexus-lessons-self-employed-womens-association) Report or briefing · CGAP · 2026
 - [Corporate sustainability due diligence](https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en) Report or briefing · European Commission · 2026
 - [Directive (EU) 2026/470 (Official Journal)](https://eur-lex.europa.eu/eli/dir/2026/470/oj) Law, regulation or standard · European Union · 2026
 - [Directive (EU) 2026/470 amending Directives 2006/43/EC, 2013/34/EU, (EU) 2022/2464 and (EU) 2024/1760 (Omnibus I), text as signed (PE-CONS 66/2/25 REV 2)](https://data.consilium.europa.eu/doc/document/PE-66-2025-REV-2/en/pdf) Law, regulation or standard · European Parliament and Council of the European Union · 2026
 - [Disclosure 2026](https://www.cdp.net/en/disclosure-2026) Report or briefing · CDP · 2026
 - [Extreme Heat and Agriculture — FAO-WMO Joint Report](https://www.un.org/climatesecuritymechanism/sites/default/files/2026-05/FAO-WMO-Extreme-Heat-Report-2026_en.pdf) Report or briefing · FAO & World Meteorological Organization (WMO) · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-fao-wmo-extreme-heat-agriculture-2026)
+- [Global Cooling Access Dashboard](https://www.seforall.org/global-cooling-access) Report or briefing · Sustainable Energy for All (SEforALL) · 2026
 - [LÜKEX 26: Gemeinsam gegen die Folgen von Hitze und Dürre](https://www.bundeswehr.de/de/auftrag/uebungen/luekex-laender-ressortuebergreifende-krisenmanagementuebung/gegen-folgen-hitze-duerre-6169838) Report or briefing · German Bundeswehr / Federal Office of Civil Protection (BBK) · 2026
 - [Mandatory Energy Improvement (MEI) Regime](https://www1.bca.gov.sg/sustainability/legislation-on-environmental-sustainability-for-buildings/existing-buildings/mandatory-energy-improvement-mei-regime/) Report or briefing · Building and Construction Authority (BCA), Singapore · 2026
 - [Omnibus I: the European Union concludes CSDDD and CSRD reforms](https://www.cliffordchance.com/insights/resources/blogs/business-and-human-rights-insights/2026/02/omnibus-i-the-european-union-concludes-csddd-and-csrd-reforms.html) Law, regulation or standard · Clifford Chance · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-eu-omnibus-csddd-2026)
@@ -83,7 +85,7 @@ Read on: [Heat and security: what defence documents see, and what they miss](htt
 - [The Heat is On: how heat stress impacts the apparel industry, jobs, and worker health](https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf) Report or briefing · Cornell Global Labor Institute and IFC, with ILO Better Work · 2025
 - [Voltas Limited Annual Report 2024-2025](https://www.voltas.in/file-uploads/financial-snapshot/Annual-reports/VoltasAnnualReport2024-2025.pdf) Report or briefing · Voltas Limited · 2025
 
-**Act** 39 documents
+**Act** 44 documents
 
 Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asia/act/workplace-heat-law/) · [Community cooling spaces: a masterclass in cool hours](https://beattheheat.asia/community-cooling-spaces/) · [Heat on construction sites](https://beattheheat.asia/construction-heat/) · [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/) · [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/) · [Heat at brick kilns](https://beattheheat.asia/kiln-heat/) · [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
 
@@ -91,6 +93,11 @@ Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asi
 - [Bangkok cooling centres draw 59,000 visits in two weeks, says BMA](https://www.nationthailand.com/thailand/bangkok/40064738) News or commentary · Nation Thailand · 2026
 - [Bangkok rolls out 2,800 hydration points and cooling centres](https://www.nationthailand.com/thailand/bangkok/40063410) News or commentary · The Nation (Thailand) · 2026
 - [Bangkok to open 250+ cooling centers during peak heat season](https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/483306) News or commentary · Thailand Public Relations Department · 2026
+- [Chilling Prospects data story: Addressing the dangers of heat for outdoor workers](https://www.seforall.org/data-stories/chilling-prospects-data-story-addressing-the-dangers-of-heat-for-outdoor-workers) News or commentary · Sustainable Energy for All (SEforALL) · 2026
+- [Chilling Prospects data story: Heat vulnerability assessments in low-income countries and cities](https://www.seforall.org/data-stories/chilling-prospects-data-story-heat-vulnerability-assessments-in-low-income-countries) News or commentary · Sustainable Energy for All (SEforALL) · 2026
+- [Chilling Prospects Special: How heat kills and who is at risk](https://www.seforall.org/chilling-prospects-special-edition-data-story/how-heat-kills-who-is-at-risk) Report or briefing · Sustainable Energy for All (SEforALL) · 2026
+- [Chilling Prospects Special: Measuring heat-related mortality](https://www.seforall.org/chilling-prospects-special-edition-data-story/measuring-heat-related-mortality) Report or briefing · Sustainable Energy for All (SEforALL) · 2026
+- [Chilling Prospects Special: Passive and nature-based cooling](https://www.seforall.org/chilling-prospects-special-edition-data-story/passive-and-nature-based-cooling) Report or briefing · Sustainable Energy for All (SEforALL) · 2026
 - [Climate change, heat and health (fact sheet)](https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health) Policy, plan or guidance · World Health Organization · 2026
 - [Climate shelters network](https://www.barcelona.cat/barcelona-pel-clima/en/specific-actions/climate-shelters-network) Report or briefing · Barcelona City Council · 2026
 - [Confronting the climate and health nexus: lessons from SEWA (case study)](https://www.cgap.org/sites/default/files/publications/Case%20Study_SEWA_Final.pdf) Report or briefing · CGAP · 2026
@@ -127,16 +134,18 @@ Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asi
 - [Staying cool: experiences and challenges using cooling centres in Metro Vancouver](https://heathealth.info/wp-content/uploads/Yoon_2025_Environ._Res.__Health_3_015011.pdf) Study · Environmental Research: Health · 2025
 - [Workplace heat stress (questions and answers)](https://www.who.int/news-room/questions-and-answers/item/workplace-heat-stress) Policy, plan or guidance · World Health Organization · 2025
 
-**Fund** 41 documents
+**Fund** 43 documents
 
 Read on: [Banks, microfinance and regulators: how financial supervision sees extreme heat](https://beattheheat.asia/fund/banks-regulators/) · [Private capital and extreme heat: what investors price, and what they cannot yet see](https://beattheheat.asia/fund/private-capital/) · [Public finance and extreme heat: what budgets show, and what they do not yet see](https://beattheheat.asia/fund/public-finance/) · [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/)
 
 - [A Livable Future: Protecting Jobs and Growth from Extreme Heat in South Asia's Cities](https://documents1.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf) Report or briefing · World Bank · 2026
+- [Chilling Prospects Special: Heat resilience, cooling access and mortality](https://www.seforall.org/chilling-prospects-special-edition-data-story/heat-resilience-cooling-access) Report or briefing · Sustainable Energy for All (SEforALL) · 2026
 - [Climate Risk and Banking Resilience Assessment (CBRA 2026) & CRMS Banking Guideline 2026](https://ojk.go.id/en/Publikasi/Roadmap-dan-Pedoman/Perbankan/Pages/Climate-Risk-and-Banking-Resilience-Assessment-2026.aspx) Policy, plan or guidance · Otoritas Jasa Keuangan (OJK, Indonesia) · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-ojk-climate-risk-banking-2026)
 - [EESL Corporate Presentation (27 August 2026)](https://events.development.asia/system/files/materials/2026/09/05-eesl-corporate-presentation_27082026_0.pdf) Report or briefing · Energy Efficiency Services Limited (EESL) · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026)
 - [Explanatory Memorandum on the Recommendations of the Sixteenth Finance Commission (2026-31)](https://www.indiabudget.gov.in/doc/16fc.pdf) Report or briefing · Ministry of Finance, Government of India · 2026
 - [Guidelines on Environmental Risk Management — Transition Planning (Banks, Insurers & Asset Managers)](https://www.mas.gov.sg/news/media-releases/2026/guidelines-on-transition-planning) Policy, plan or guidance · Monetary Authority of Singapore (MAS) · 2026
 - [India’s banks are sitting on a heat risk they have barely begun to price](https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/) News or commentary · Mongabay India (commentary) · 2026
+- [Investment Prospectus Guide for Heat and Cooling Action Plans](https://www.seforall.org/system/files/2026-11/SEforALL-Investment%20Prospectus%20Guide%20for%20Heat%20and%20Cooling%20Action%20Plans.pdf) Report or briefing · Sustainable Energy for All (SEforALL) · 2026
 - [Lok Sabha Unstarred Question No. 2541: Declaring Heatwaves as a Natural Disaster (4 Aug 2026)](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2541_Ql0SOe.pdf?source=lsapps) Policy, plan or guidance · Ministry of Home Affairs, Government of India (Lok Sabha) · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-india-heatwave-notified-disaster-2026)
 - [Mahila Housing Trust — The Earthshot Prize 2026 Finalist Profile](https://earthshotprize.org/winners-finalists/mahila-housing-trust/) Report or briefing · Mahila Housing Trust (MHT) / The Earthshot Prize · 2026
 - [Mumbai Climate Budget Report FY 2026-27](https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Environment/Docs/English_CB%20FY%202026-27.pdf) Policy, plan or guidance · Brihanmumbai Municipal Corporation (BMC) · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-mumbai-climate-budget-2026)

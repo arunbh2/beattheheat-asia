@@ -588,10 +588,10 @@ Companies describe their own products; being listed is not a recommendation. A s
 The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 13 of the 14 newest pages name India.
 
 - [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+- Low-energy active, Electric fans: Electric fans cool at less than 5 percent of the energy an air conditioner uses, and in India 90 percent of people rely on fans as their only form of space cooling, SEforALL's Chilling Prospects special notes. Source: [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/chilling-prospects-special-edition-data-story/low-energy-solutions)
 - High-energy active, Room air conditioners, chillers, district cooling: Room air conditioners have been estimated to account for 40-60% of peak electricity load during the hottest hours, India's district cooling roadmap notes. Source: [Bureau of Energy Efficiency (BEE) & GIZ India, 2025](https://beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf)
-- High-energy active, Who owns an air conditioner: Only 8 percent of Indian households own air-conditioning units, the World Bank's 2022 report on India's cooling sector notes. Source: [World Bank, 2022](https://documents1.worldbank.org/curated/en/099920011222212474/pdf/P15743300f4cc10380b9f6051f8e7ed1147.pdf)
 
-On the page: [8 more lines](https://beattheheat.asia/understand/cooling-trap/)
+On the page: [9 more lines](https://beattheheat.asia/understand/cooling-trap/)
 
 - [From seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)
 - Wheat, Heat at grain filling, in spring: Mid-March 2022 heat cut India's wheat yields by 10-15 percent, the US Department of Agriculture reported, and on 13 May 2022 the Indian government announced a ban on wheat exports. Source: [USDA Foreign Agricultural Service, 2022](https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=India%20-%20Extreme%20Temperatures%20Scorch%20Indian%20Wheat%20Production_New%20Delhi_India_IN2022-0045)

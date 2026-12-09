@@ -1,7 +1,7 @@
 ---
 title: "Heat Tool Finder: which heat tool fits your decision"
 url: https://beattheheat.asia/heat-tools/
-updated: 2026-12-06
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
@@ -21,7 +21,7 @@ A navigation and comparison service. Inclusion is not endorsement or certificati
 
 Reading a seasonal El Niño signal? A probability for the Pacific is not a heatwave forecast for a city: [El Niño and India's smaller cities](https://beattheheat.asia/el-nino-and-cities/#outlook) explains what it can and cannot tell a municipality, with the latest dated outlooks and a route to your own district's warning. How El Niño reaches Asia, region by region: [El Niño and heat in Asia](https://beattheheat.asia/el-nino/).
 
-30 outside resources and 5 Common Shade pages, in groups by how they apply.
+32 outside resources and 5 Common Shade pages, in groups by how they apply.
 
 ### Country services and assessments 15
 
@@ -267,7 +267,7 @@ Public description reviewed · 2026-12-05
 
 [View profile](https://beattheheat.asia/heat-tools/iitd_heat_vulnerability_zones/)
 
-### Broader tools to assess locally 12
+### Broader tools to assess locally 14
 
 Global or multi-region coverage. Not validated for a particular place in Asia: check it against local conditions.
 
@@ -367,6 +367,22 @@ Public description reviewed · 2026-11-10
 
 [View profile](https://beattheheat.asia/heat-tools/ghhin/)
 
+Dataset: data portalSource description found; further checks needed
+
+#### [Global Cooling Access Dashboard](https://beattheheat.asia/heat-tools/seforall_cooling_access_dashboard/)
+
+Sustainable Energy for All (SEforALL)
+
+**Helps you:** decide where to focus; check who protection misses. Tracks how many people are at risk of lacking access to cooling, by country and region, from 2000 with projections to 2030, including figures by gender.
+
+Global · Country and region · Free to read
+
+**Important limit:** Country-level estimates; they do not show who lacks cooling within a city or district.
+
+Public description reviewed · 2026-12-09
+
+[View profile](https://beattheheat.asia/heat-tools/seforall_cooling_access_dashboard/)
+
 Tool: modellingPublic documentation reviewed
 
 #### [IFC EDGE](https://beattheheat.asia/heat-tools/edge/)
@@ -382,6 +398,22 @@ Coverage set by the provider; check your country · Building · Free to use, as 
 Public description reviewed · 2026-11-10
 
 [View profile](https://beattheheat.asia/heat-tools/edge/)
+
+GuidanceSource description found; further checks needed
+
+#### [Investment Prospectus Guide for Heat and Cooling Action Plans](https://beattheheat.asia/heat-tools/seforall_investment_prospectus_guide/)
+
+Sustainable Energy for All (SEforALL)
+
+**Helps you:** build a heat response; explore financial protection. A step-by-step guide for subnational governments to turn the priorities in a heat action plan into costed, finance-ready proposals.
+
+Global · County or city · Free to read
+
+**Important limit:** Developed with county governments in Kenya; finance rules and budget processes differ in South and Southeast Asia.
+
+Public description reviewed · 2026-12-09
+
+[View profile](https://beattheheat.asia/heat-tools/seforall_investment_prospectus_guide/)
 
 Warning serviceSource description found; further checks needed
 
@@ -860,7 +892,7 @@ Illustrative workflow, by decision horizon; not an official procedure
 
 ## How this catalogue works
 
-It lists 31 outside resources and 5 Common Shade pages, researched up to 2026-11-10. That number describes this starter catalogue only, not the size of the field or how well heat protection works.
+It lists 33 outside resources and 5 Common Shade pages, researched up to 2026-11-10. That number describes this starter catalogue only, not the size of the field or how well heat protection works.
 
 **Public description reviewed**: The provider's public description was read.
 

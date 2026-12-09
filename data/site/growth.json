@@ -7166,6 +7166,65 @@
     "/community-cooling-spaces/#experiment"
    ],
    "links": []
+  },
+  {
+   "id": "g-seforall-heat",
+   "kind": "evidence",
+   "root": "evidence",
+   "added": "2026-12-09",
+   "pr": 458,
+   "title": "Sustainable Energy for All's work on extreme heat, read into existing pages",
+   "why": "SEforALL measures who lacks access to cooling and has turned that work toward heat mortality, outdoor workers, heat vulnerability assessment and financing heat action plans. Its findings now sit beside the evidence already on six pages: night-time recovery and shared cooling in the cooling spaces guide, fans and the access gap in the cooling trap, finance-ready plans in public finance, counting heat deaths where records are thin, income for the pause, and heat on garment factory floors.",
+   "places": [
+    "region"
+   ],
+   "people": [
+    "workers",
+    "settlements",
+    "women"
+   ],
+   "topics": [],
+   "event": {
+    "what": "Findings from Sustainable Energy for All's heat work read into existing pages",
+    "date": "2026-12-09"
+   },
+   "review": "Each line shows only when the terms it rests on were found in its source. SEforALL's own estimates are labelled as its own; its country groupings are not repeated, and no staff member is named.",
+   "effort": {
+    "asked": "What does Sustainable Energy for All's work on extreme heat add to what Common Shade already shows, and where would a reader meet it?",
+    "inbox": "data/inbox/2026-12-seforall-heat",
+    "open": "Whether any city or county in South or Southeast Asia has used the investment prospectus guide; sub-national figures behind the cooling access estimates."
+   },
+   "pages": [
+    [
+     "/community-cooling-spaces/",
+     "Community cooling spaces"
+    ],
+    [
+     "/understand/cooling-trap/",
+     "The cooling trap"
+    ],
+    [
+     "/fund/public-finance/",
+     "Public finance"
+    ],
+    [
+     "/heat-risk-assessment/",
+     "Assessing a city's heat risk"
+    ],
+    [
+     "/rest-without-losing-income/",
+     "Rest without losing income"
+    ],
+    [
+     "/factory-heat/",
+     "Heat inside factories"
+    ]
+   ],
+   "action": [
+    "Find the Global Cooling Access Dashboard in the Tool Finder",
+    "/heat-tools/"
+   ],
+   "links": []
   }
  ]
 }
