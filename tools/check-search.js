@@ -43,9 +43,18 @@ ok(search("zzqx").length === 0, "nonsense finds nothing (typo tolerance stays na
 const roofs = search("cool roofs").slice(0, 3);
 ok(roofs.every(x => x.g !== "Businesses"), `"cool roofs" leads with guidance, not company profiles (${roofs.map(x => x.g).join(", ")})`);
 
+// an organisation a reader searches by name (tools/search-names.js) finds every published page that names it or links to its site
+const SN = require("./search-names.js");
+SN.NAMES.forEach(n => {
+  const pages = idx.filter(x => !x.u.includes("#") && fs.existsSync(path.join(ROOT, x.u, "index.html")) && SN.keywords(read(path.join(x.u, "index.html"))).includes(n.name));
+  const found = new Set(search(n.spell[0]).map(x => x.u)), missed = pages.filter(x => !found.has(x.u));
+  ok(pages.length > 0 && !missed.length, `"${n.spell[0]}" finds all ${pages.length} pages that name ${n.name}${missed.length ? `; missed ${missed.slice(0, 3).map(x => x.u).join(", ")} - fix in searchIndex() in tools/build-pages.js` : ""}`);
+});
+
 // the dialog's accessibility wiring
 const nav = read("tools/site-nav.js");
 ok(/id="csn-q"[^>]*role="combobox"[^>]*aria-controls="csn-res"/.test(nav) && /aria-activedescendant/.test(nav) && /role="option" id="csn-o/.test(nav), "search input is a combobox that names the selected result to screen readers (aria-activedescendant)");
 ok(/id="csn-chips"/.test(nav) && /<button type="button">Ahmedabad<\/button>/.test(nav), "starter queries show when the box is empty");
+ok(/data-csn-all/.test(nav) && /Show all '\+total\+' results/.test(nav) && !/\.slice\(0,24\)\}/.test(nav), "past the first 24 results, \"Show all\" lists every match (score() keeps them all)");
 console.log(fails ? `\n${fails} check(s) failed` : "\nsearch: all checks passed");
 process.exit(fails ? 1 : 0);
