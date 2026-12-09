@@ -13596,8 +13596,8 @@
   "changed": "2026-12-04"
  },
  "/act/": {
-  "hash": "3dc0026d5e88c275",
-  "changed": "2026-12-07"
+  "hash": "2039a94398ed89f0",
+  "changed": "2026-12-09"
  },
  "/act/workplace-heat-law/": {
   "hash": "6f77e5b885ce9c35",
@@ -13799,6 +13799,10 @@
   "hash": "67242a9c80ed80ef",
   "changed": "2026-12-09"
  },
+ "/community-cooling-spaces/": {
+  "hash": "a702fdc30200543d",
+  "changed": "2026-12-09"
+ },
  "/construction-heat/": {
   "hash": "facc4bbb90f9dcad",
   "changed": "2026-12-09"
@@ -13884,7 +13888,7 @@
   "changed": "2026-12-04"
  },
  "/for-ai/": {
-  "hash": "26ae50c7f03674ff",
+  "hash": "a145a06e4c64ec43",
   "changed": "2026-12-09"
  },
  "/fund/": {
@@ -15420,7 +15424,7 @@
   "changed": "2026-11-30"
  },
  "/news/": {
-  "hash": "0e582c8a5989e62e",
+  "hash": "4a4540ee8c889ac3",
   "changed": "2026-12-09"
  },
  "/opportunities/": {
@@ -15952,7 +15956,7 @@
   "changed": "2026-12-06"
  },
  "/sources/": {
-  "hash": "b44c61363b8476b1",
+  "hash": "2e13bbb9e91c3577",
   "changed": "2026-12-09"
  },
  "/sources/open-data/": {

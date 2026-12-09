@@ -12,9 +12,7 @@
 const G = require("./source-gate.js");
 const SITE = "https://beattheheat.asia";
 
-const PAGE = { slug: "community-cooling-spaces", title: "Community cooling spaces: a masterclass in cool hours",
-  lede: "Cooling centres can stand empty while people nearby suffer through the heat. This guide starts from what goes wrong, sets out seven design principles and 21 ideas to test, and lets you sketch an experiment of your own for parks, streets, markets and public buildings.",
-  desc: "A practical masterclass on community cooling spaces for extreme heat in South and Southeast Asia: why cool rooms stand empty, the night and daytime problems in checked evidence, seven design principles, 21 ideas to test in public space, risks, two pilots to propose and a tool to design your own experiment." };
+const PAGE = { slug: "community-cooling-spaces", title: "Community cooling spaces: a masterclass in cool hours" };
 
 const C = (text, terms, src) => ({ text, terms, src: [].concat(src) });
 const via = c => c.src.find(s => G.found(s, c.terms)) || "";
@@ -163,7 +161,7 @@ const QUESTION = {
 
 // ---------- lesson 5: seven design principles (Common Shade's reading) ----------
 const PRINCIPLES = [
-  { id: "reach", h: "Bring cooling to people", text: "The walk to a refuge is itself a heat exposure. Cool places work best where people already are: the market, the bus stop, the hiring point, the lane outside home.", ask: "How far, in the midday sun, is the nearest cool place from the people you have in mind?", links: [["/market-heat/", "Heat in markets and street vending"]] },
+  { id: "reach", h: "Bring cooling to people", text: "The walk to a refuge is itself a heat exposure. Cool places do more where people already are: the market, the bus stop, the hiring point, the lane outside home.", ask: "How far, in the midday sun, is the nearest cool place from the people you have in mind?", links: [["/market-heat/", "Heat in markets and street vending"]] },
   { id: "night", h: "Nights count as much as days", text: "The body recovers at night, and a hot room at night undoes the day's relief. A network that closes at dusk leaves out the hours when informal homes are hottest.", ask: "Where can someone sleep cooler on the hottest night, and who decides they may?", links: [["/a-night-in-the-heat/", "A night in the heat"]] },
   { id: "whole", h: "Keep livelihoods and care whole", text: "A vendor will not leave goods unattended, and a mother will not leave an infant. A cool place has to make room for stock, carts, children and the person being cared for, or the pause costs too much.", ask: "What would someone have to leave behind to use this space, and can it come with them?", links: [["/rest-without-losing-income/", "Rest without losing income"], ["/care-through-heat/", "Care that continues through heat"]] },
   { id: "humid", h: "Design for humidity", text: "Mist and evaporation can raise wet-bulb temperature in humid cities, where sweat already struggles to evaporate. Shade, air movement and water to soak skin often do more than mist there.", ask: "Is this place hot and dry, or hot and humid, at the hours people will use it?", links: [["/wet-bulb-wall/", "The wet-bulb wall"]] },
@@ -229,6 +227,11 @@ const IDEAS = [
   I(21, "bold", "Shops as registered refuges", "A shop opens its cooled lobby to the public in heat-alert hours, in exchange for civic recognition, listed on the same map.",
     { serves: ["reach"], hours: "day", who: ["older", "families", "disability", "vendors"], watch: ["stigma", "ac-heat"], measure: "Shops that kept their promise on alert days, checked by a visit.", links: [] }),
 ];
+
+// counts come from the data, never typed
+const WORD = n => ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"][n] || String(n);
+PAGE.lede = `Cooling centres can stand empty while people nearby suffer through the heat. This guide starts from what goes wrong, sets out ${WORD(PRINCIPLES.length)} design principles and ${IDEAS.length} ideas to test, and lets you sketch an experiment of your own for parks, streets, markets and public buildings.`;
+PAGE.desc = `A practical masterclass on community cooling spaces for extreme heat in South and Southeast Asia: why cool rooms stand empty, the night and daytime problems in checked evidence, ${WORD(PRINCIPLES.length)} design principles, ${IDEAS.length} ideas to test in public space, risks, two pilots to propose and a tool to design your own experiment.`;
 
 // ---------- risks to design against ----------
 const RISKS = [
@@ -325,11 +328,11 @@ function md(site = SITE) {
   return [`## ${PAGE.title}`, `${site}/${PAGE.slug}/`, PAGE.lede,
     "The question underneath:", QUESTION.obvious, QUESTION.real, ...lines(RELIEF), ...QUESTION.why.map(([t]) => `- ${t}`), QUESTION.target,
     ...EVIDENCE.flatMap(e => { const sh = lines(e.list); return sh.length ? [`${e.h}:`, e.lede, ...sh] : []; }),
-    "Seven design principles (Common Shade's reading):", ...PRINCIPLES.map((p, i) => `${i + 1}. ${p.h}. ${p.text} Ask: ${p.ask}`),
+    `${PRINCIPLES.length} design principles (Common Shade's reading):`, ...PRINCIPLES.map((p, i) => `${i + 1}. ${p.h}. ${p.text} Ask: ${p.ask}`),
     "Ideas to test (proposals, not proven measures):", ...FAMILIES.flatMap(f => [`${f.h}:`, ...IDEAS.filter(x => x.fam === f.id).map(x => `${x.n}. ${x.h}. ${x.text} Measure: ${x.measure}${link(x.links)}`)]),
     "Risks to design against:", ...RISKS.map(r => `- ${r.h}. ${r.text}`),
     `Two pilots to propose. ${PILOT_NOTE}`, ...PILOTS.map(p => `- ${p.h}. ${p.where} ${p.steps.join(" ")} Measure: ${p.measure}`),
     "What is not known yet:", ...GAPS.map(t => `- ${t}`), "Limits:", ...LIMITS.map(t => `- ${t}`)].join("\n");
 }
 
-module.exports = { PAGE, SOURCES, EARLIER, RELIEF, OPEN, NIGHT, DAY, PUBLIC, EVIDENCE, HOURS, QUESTION, PRINCIPLES, FAMILIES, IDEAS, RISKS, WHO, WHEN, CLIMATE, CONDITIONS, ALWAYS_MEASURE, TOOL, PILOTS, PILOT_NOTE, GAPS, LIMITS, LINKS, ALL, ok, via, gate, heldBack, termsBySource, toolData, md, SITE };
+module.exports = { WORD, PAGE, SOURCES, EARLIER, RELIEF, OPEN, NIGHT, DAY, PUBLIC, EVIDENCE, HOURS, QUESTION, PRINCIPLES, FAMILIES, IDEAS, RISKS, WHO, WHEN, CLIMATE, CONDITIONS, ALWAYS_MEASURE, TOOL, PILOTS, PILOT_NOTE, GAPS, LIMITS, LINKS, ALL, ok, via, gate, heldBack, termsBySource, toolData, md, SITE };

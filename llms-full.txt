@@ -12794,6 +12794,81 @@ Limits:
 - Figures stay in their source's frame: a temperature recorded at one mission, an estimate cited from another body, a drop in one province's output. None is added to another or read as a trend for the region.
 - Agencies are not compared or ranked, and no document is a measure of a country's preparedness.
 
+## Community cooling spaces: a masterclass in cool hours
+https://beattheheat.asia/community-cooling-spaces/
+Cooling centres can stand empty while people nearby suffer through the heat. This guide starts from what goes wrong, sets out seven design principles and 21 ideas to test, and lets you sketch an experiment of your own for parks, streets, markets and public buildings.
+The question underneath:
+The obvious question is where to put cool rooms.
+The more useful one: how does a person with no cooling at home get enough cool hours for their body during a heatwave, especially at night, without losing income, care duties or safety?
+- A cooling centre is more than the room. The Solutions library describes it as an intervention that "includes access, operating hours, outreach and onward support, not just an air conditioner."
+- Using a cool place depends on other things: water, toilets and privacy, income that does not stop, time to rest at work, secure tenure, who does the care work, hearing about heat in time and the clothing people are expected to wear.
+So the design target is a network of cool hours, spread across time, place and people, rather than a single building.
+The daytime livelihood problem:
+A fixed centre asks workers for what they cannot give. Shade and rest brought to the work, and money for the pause, have stronger support.
+- After the 2025 heatwave, 90 per cent of street vendors surveyed in Delhi cut their working hours. None of the 17 markets surveyed had a municipal water point, and borrowing among vendors doubled.
+- Its trigger was set as a percentile for each of the 23 places covered, so it follows each place's own climate.
+7 design principles (Common Shade's reading):
+1. Bring cooling to people. The walk to a refuge is itself a heat exposure. Cool places do more where people already are: the market, the bus stop, the hiring point, the lane outside home. Ask: How far, in the midday sun, is the nearest cool place from the people you have in mind?
+2. Nights count as much as days. The body recovers at night, and a hot room at night undoes the day's relief. A network that closes at dusk leaves out the hours when informal homes are hottest. Ask: Where can someone sleep cooler on the hottest night, and who decides they may?
+3. Keep livelihoods and care whole. A vendor will not leave goods unattended, and a mother will not leave an infant. A cool place has to make room for stock, carts, children and the person being cared for, or the pause costs too much. Ask: What would someone have to leave behind to use this space, and can it come with them?
+4. Design for humidity. Mist and evaporation can raise wet-bulb temperature in humid cities, where sweat already struggles to evaporate. Shade, air movement and water to soak skin often do more than mist there. Ask: Is this place hot and dry, or hot and humid, at the hours people will use it?
+5. Plan for the power cut. Peak heat brings peak electricity demand, and the grid can fail just when a refuge is needed most. A space that stays cool without power, or carries its own, keeps working when air conditioning stops. Ask: What happens inside this space during a four-hour power cut at 3 pm?
+6. Name who keeps it running. Opening is the easy part. Staff, power, water, cleaning and repairs over the years are harder, and are often nobody's line in a budget. Ask: Who pays for the second summer, and who holds the keys at night?
+7. Avoid displacement and stigma. New parks and greening can push poorer residents out, and a "shelter for the poor" keeps people away. Cool spaces tend to work better as civic places open to everyone, in neighbourhoods that stay affordable. Ask: Who might this space make unwelcome, or priced out?
+Ideas to test (proposals, not proven measures):
+Turn what already exists into cooling:
+1. A Cool Commons register. Libraries, metro concourses, bank lobbies, post offices, gurdwaras, temples, mosques and malls publish their heat hours, and residents map them on OpenStreetMap. The open-map panel on each city page already counts shelters and water points, and links to add the missing ones. Measure: How many listed places were actually open at the hours listed, checked on a hot weekend day. See: City pages, with the open-map panel https://beattheheat.asia/cities/
+2. Schools as summer refuges. In much of South Asia, school holidays fall in the hottest weeks, so classrooms, toilets and water sit idle at peak heat. Opening them to neighbours turns idle rooms into cool hours. Measure: Visits by hour, and indoor temperature at 3 pm against the street outside. See: Schoolyard greening and shade, in the Solutions library https://beattheheat.asia/solutions/
+3. Night parks. Selected parks stay open overnight in heat-alert weeks, with lighting, women-led safety staffing, toilets, water and raised sleeping platforms. It builds on the documented practice of sleeping on rooftops on hot nights. Measure: Who came, who stayed home and why, and air temperature at 2 am in the park and in nearby homes. See: Rooftop nights in Faisalabad https://beattheheat.asia/living-knowledge/faisalabad-rooftop-nights/
+4. Treat traditions as infrastructure. Chalivendram water booths, langar halls and piyau are existing networks of trust and water. A city can add shade and a heat-alert link to them, rather than building something parallel. Measure: Water served on alert days, and whether the people running the booth want the added shade and alerts. See: Chalivendram, in Living Knowledge https://beattheheat.asia/living-knowledge/chalivendram/
+Bring cooling to people:
+5. Cool buses. Retired air-conditioned buses parked at markets, construction sites, labour chowks (roadside hiring points) and bus depots, for 20-minute rest rotations. Measure: Rest taken per worker per shift, and fuel or power used per hour of cooling. See: Heat on construction sites https://beattheheat.asia/construction-heat/
+6. Shade-to-shade corridors. Shaded walking routes that link homes to water, clinics and cool places, so the journey itself is protected. Measure: Share of the route in shade at noon, and surface temperature of the path in sun and in shade. See: Shadow to shadow, in Living Knowledge https://beattheheat.asia/living-knowledge/delga-shadow-to-shadow/
+7. Bus shelters as micro-refuges. Deep shade, water and a heat-alert panel at the places where older persons and workers already wait. Shade canopies in a Thai market trial cut air temperature by 1.6 to 2.3 °C, as the Solutions library records (a small trial, not a health result). Measure: Waiting-time temperature under the shelter and in the open, at the hottest hour. See: Public shade structures, in the Solutions library https://beattheheat.asia/solutions/#passive_public_shade_structures
+8. Bring the cool home. For bedridden people, door-to-door kits (wet-towel routines, ice, a fan where it helps) through community health workers, with the cool space acting as the dispatch hub. Measure: Homes reached on alert days, indoor temperature at night, and what households say they used. See: Care that continues through heat https://beattheheat.asia/care-through-heat/
+Design the space for the body:
+9. Passive pavilions in parks. Thick-walled, lime-washed, cross-ventilated shelters with no air conditioning to fail, drawing on lime coatings, courtyards and lanes and the malqaf (a traditional wind catcher). Measure: Indoor and outdoor temperature by hour, through day and night, on the hottest week. See: Lime coatings https://beattheheat.asia/living-knowledge/lime-coating/; The malqaf https://beattheheat.asia/living-knowledge/egypt-malqaf/
+10. Climate-aware water. Foot and forearm soaking basins and shaded drinking water, with no mist in humid cities. Misting is kept for hot, dry places. Measure: Water used per day, and whether basins stay clean and filled through the season. See: The wet-bulb wall https://beattheheat.asia/wet-bulb-wall/
+11. Cool ground. Planted, permeable ground in place of paving. In a modelled Singapore park, added vegetation made local pockets up to 3 °C cooler, as the Solutions library records: a model, not a park-wide result. Measure: Surface temperature of planted and paved ground at 3 pm, and how much water the planting needs. See: Public parks with shade, in the Solutions library https://beattheheat.asia/solutions/#passive_urban_parks
+Make it usable by those who need it most:
+12. Rest without losing income. A paid heat pause for vendors and gig workers at a shaded hub next to their stalls, with lockers or watched parking for carts and goods. Measure: Rest actually taken on alert days, income those days, and goods lost to spoilage. See: Rest without losing income https://beattheheat.asia/rest-without-losing-income/
+13. Spaces for care. A feeding corner, space for older persons, private toilets, room for a wheelchair, and somewhere for animals or bicycles. Each space can be audited with the accessibility check. Measure: Answers to the accessibility check before and after changes, and who used the care corner. See: Accessibility check for cooling places and warnings https://beattheheat.asia/heat-and-disability/check/
+14. Run by trusted community actors. Self-help groups, unions, residents' associations and health workers run the spaces and keep "buddy lists" of isolated older persons, so the space becomes a check-in hub. Measure: Check-ins made on alert days, and how many people on the list were reached within a day. See: Make it work together https://beattheheat.asia/together/
+Make it a system:
+15. Opening tied to heat alerts. Hours extend automatically when an alert is issued. Before the season, El Niño outlooks inform readiness, and a pre-season "cool commons drill" tests the whole chain. Measure: Minutes between an alert and the extended hours starting, checked during the drill. See: El Niño and smaller cities https://beattheheat.asia/el-nino-and-cities/
+16. Keep the power on. Rooftop solar and batteries on refuges, so they keep working through the blackout that comes with peak demand. Measure: Hours the space stayed cool during power cuts, logged through the season. See: The cooling trap https://beattheheat.asia/understand/cooling-trap/
+17. A running budget, not a ribbon-cutting. Each heat action plan names an operator and a yearly running cost. Where a parametric heat-insurance payout exists (one that pays out automatically when a heat trigger is reached), it can fund extended hours. Measure: Whether the space opens in its second and third summer, with the same hours. See: Who keeps it running https://beattheheat.asia/heat-economy/who-keeps-it-running/; Heat insurance https://beattheheat.asia/paying-when-heat-strikes/insurance/
+18. Counts that protect privacy. People are counted with a clicker, with no faces and no names, plus one question at the door: "Was it cool enough?" Learning comes from use, not from the opening ceremony. Measure: Daily counts by hour and the share answering yes, with no personal details kept.
+Bolder ideas:
+19. A heat timetable for the city. In peak weeks, markets, offices and schools shift to early mornings and evenings, and night markets replace midday ones. This changes the hours of exposure, not just the places. Measure: Customers and income in the shifted hours, compared with the usual midday trade. See: Heat in markets and street vending https://beattheheat.asia/market-heat/
+20. Cool-lending libraries. Fans, cooling towels and solar fans lent like books, from the same refuges. Measure: Items lent and returned, and what borrowers say helped at night.
+21. Shops as registered refuges. A shop opens its cooled lobby to the public in heat-alert hours, in exchange for civic recognition, listed on the same map. Measure: Shops that kept their promise on alert days, checked by a visit.
+Risks to design against:
+- Air conditioning heats the street. It pushes heat outdoors and adds to power demand, the cooling trap.
+- The grid fails at the peak. A space that relies on air conditioning alone can turn into a hot box in a power cut.
+- Night spaces need safety from the start. Especially for women, girls and anyone sleeping alone: lighting, staff people trust, private toilets and a place to lock belongings.
+- Stigma keeps people away. "A shelter for the poor" is avoided. Civic places open to everyone tend to be used more.
+- Greening can displace. New parks can raise rents and push out the people they were meant to cool.
+- Opened once, never run again. Without a named operator and a running budget, spaces close after the first season.
+- Mist in humid heat. Adding moisture to humid air can make heat harder for the body to shed.
+- Fans have limits. In very hot air, a fan can add heat rather than remove it, and older bodies gain little from one.
+- Water runs short. Planting and basins need water in the very weeks it is scarce.
+- A cool space is not the whole answer. It supports other protection rather than replacing it. Housing retrofits, labour protection and income support still matter.
+Two pilots to propose. Proposals for city teams and community organisations to consider, not plans in place. They draw on the evidence above; none has been tested in this form.
+- Cool nights in one ward. A city with hot nights and existing shelters, such as Ahmedabad or Delhi. Cool the roof first: passive retrofits on night shelters and a sample of homes, starting with ventilation and reflective coatings. A staffed overnight refuge on alert nights, reached by referral from health workers, with a women's area and a place to lock belongings, on the pattern of Hong Kong and Seoul. A check-in list for older persons living alone, run from the refuge. Measure: Indoor night temperature with simple loggers, who used the refuge and who stayed home and why, and next-day symptoms people report.
+- Shade where the work is. One vending zone or labour hub, such as a Delhi market or a Bengaluru hiring point. A shaded rest point inside the market: ventilation, a ceiling fan, water, a toilet and watched storage for goods and carts. Rest rotations agreed with vendors' committees, on the rest, shade and water pattern. A small payment on alert days, so the pause does not cost a day's earnings, on the pattern of SEWA's heat payments. Measure: Hours lost, rest actually taken, income on alert days, symptoms and spoilage.
+What is not known yet:
+- No Asian cooling-centre programme with published health outcomes was found. Counts of places opened stand in for evaluation.
+- Few cities publish who used a space, who did not, and why.
+- Use of night refuges in Asia is barely published; the district figure above is self-reported.
+- No study from Bangladesh on vendors or night refuges was found.
+- The strongest outcome evidence on rest, shade and water comes from Central America, so it shows a pattern, not proof for Asian markets.
+Limits:
+- This guide draws on a targeted reading of evidence, not a systematic review. A line appears only where the source's own words were found.
+- Figures stay in their source's frame: one city's season, one trial, one survey. None is added to another or read as a trend for the region.
+- The principles, ideas, risks and pilots are Common Shade's own reading and proposals. They are not tested measures, and nothing here is medical advice.
+- Cities and programmes are examples, not a ranking.
+
 ## Corporate ESG and supply chains: who counts heat?
 https://beattheheat.asia/understand/corporate-esg/
 Companies now report on their environmental, social and governance record to regulators, raters and lenders. Most of that reporting was built to count carbon. Extreme heat asks a different question: how a company's sites, suppliers and workers keep going in the heat that is already here.
@@ -12904,7 +12979,7 @@ Limits:
 
 ## Behind the newest pages: reports, laws, policies and briefings
 
-The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 7 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. A document listed here was read for a page; being listed is not an endorsement, and not every claim in it was checked. (https://beattheheat.asia/news/#new-reads)
+The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 9 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. A document listed here was read for a page; being listed is not an endorsement, and not every claim in it was checked. (https://beattheheat.asia/news/#new-reads)
 
 ### Understand
 
@@ -12959,7 +13034,7 @@ Read on: [Heat and security: what defence documents see, and what they miss](htt
 
 ### Act
 
-Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asia/act/workplace-heat-law/), [Heat on construction sites](https://beattheheat.asia/construction-heat/), [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/), [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/), [Heat at brick kilns](https://beattheheat.asia/kiln-heat/), [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
+Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asia/act/workplace-heat-law/), [Community cooling spaces: a masterclass in cool hours](https://beattheheat.asia/community-cooling-spaces/), [Heat on construction sites](https://beattheheat.asia/construction-heat/), [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/), [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/), [Heat at brick kilns](https://beattheheat.asia/kiln-heat/), [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
 
 - [Climate change, heat and health (fact sheet)](https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health): Policy, plan or guidance, World Health Organization, 2026
 - [Confronting the climate and health nexus: lessons from SEWA (case study)](https://www.cgap.org/sites/default/files/publications/Case%20Study_SEWA_Final.pdf): Report or briefing, CGAP, 2026
@@ -12969,6 +13044,7 @@ Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asi
 - [Enhancements to heat stress framework (from 1 December 2026)](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework): Policy, plan or guidance, Ministry of Manpower, Singapore, 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026
 - [Gig Workers Act 2025 (Act 872), in the ILO database of platform work legislation](https://digitallabour.ilo.org/legislation/gig-workers-act-2025): Law, regulation or standard, International Labour Organization, 2026
 - [Heat Stress Risk of Construction Workers in Semi-Arid Coastal Areas: Evidence from East Sumba, Indonesia](https://riset.unisma.ac.id/index.php/JICE/article/download/24468/17730): Study, Journal of Infrastructure and Civil Engineering (JICE), Universitas Islam Malang, 2026
+- [Heatwave cuts working hours for 90 per cent of Delhi street vendors, survey finds](https://www.downtoearth.org.in/governance/heatwave-cuts-working-hours-for-90-per-cent-of-delhi-street-vendors-survey-finds): News or commentary, Down To Earth, 2026
 - [Landscape Assessment and Gap Analysis for Heatwave Management](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf): Report or briefing, GIZ India with ADRA India (Integrated Climate Risk Management in India project), 2026
 - [Malaysia's Gig Workers Act](https://www.isis.org.my/wp-content/uploads/2026/07/Gig-Workers-Bill-Malaysia_090726_online.pdf): Law, regulation or standard, Institute of Strategic and International Studies (ISIS) Malaysia, 2026
 - [Occupational Safety and Health in Malaysia: what every SME needs to know](https://www.ktp.com.my/blog/osh-2024/22oct26): Report or briefing, KTP Consulting, 2026
