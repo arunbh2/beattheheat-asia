@@ -1287,6 +1287,91 @@
      "Cooling centre implementation guide"
     ]
    ]
+  },
+  {
+   "asia": true,
+   "deadline_history": [],
+   "topics": [
+    "insurance",
+    "work"
+   ],
+   "activities": [
+    "finance"
+   ],
+   "id": "opp-ceew-incris-heat-insurance-broker-2026",
+   "title": "CEEW request for proposals: insurance broker for a parametric heat income protection pilot for informal workers in Delhi and Amravati",
+   "org": null,
+   "employer": "Council on Energy, Environment and Water (CEEW)",
+   "network_id": "ceew",
+   "round": "2026",
+   "type": "rfp",
+   "instrument": "contract",
+   "purpose": {
+    "text": "An IRDAI-registered insurance broker to place and support a parametric heat income protection cover for the 2027 heat season, for at least 6,000 informal workers (at least 2,000 women) in Shalimar Bagh, North West Delhi, and Amravati district, Maharashtra, under the Indo-German InCRIS project.",
+    "src": "ceew-incris-broker-2026",
+    "term": "parametric heat income protection"
+   },
+   "relevance": {
+    "label": "explicit",
+    "why": "The assignment places a heat insurance cover that pays informal workers when a heat threshold is crossed."
+   },
+   "relevance_evidence": {
+    "text": "Parametric heat income protection: an automatic cash payout when a heat threshold is crossed at the reference weather station.",
+    "src": "ceew-incris-broker-2026",
+    "term": "parametric heat income protection"
+   },
+   "eligibility": {
+    "text": "Insurance brokers registered with IRDAI (direct broker, general, or composite broker), with the experience and declarations the terms of reference set out. An organisation may bid for only one of the two pilot roles.",
+    "src": "ceew-incris-broker-2026",
+    "term": "IRDAI-registered insurance broker",
+    "applicants": [
+     "company"
+    ]
+   },
+   "geography": {
+    "text": "Shalimar Bagh, North West Delhi, and Amravati district, Maharashtra, India.",
+    "src": "ceew-incris-broker-2026",
+    "term": "Shalimar Bagh",
+    "countries": [
+     "IN"
+    ]
+   },
+   "countries": [
+    "IN"
+   ],
+   "cities": [
+    "delhi"
+   ],
+   "work_mode": "not-stated",
+   "deadlines": [
+    {
+     "stage": "Proposals",
+     "date": "2026-12-11",
+     "time": "23:59",
+     "tz": "Asia/Kolkata",
+     "wording": "Section 8 asks for proposals by 11 December 2026, 11:59 p.m. IST",
+     "src": "ceew-incris-broker-2026",
+     "term": "11 December 2026"
+    }
+   ],
+   "conflict": "The terms of reference give two dates for proposals: 18 December 2026, 11:59 p.m. IST in the summary and the timeline, and 11 December 2026, 11:59 p.m. IST in section 8. The earlier date is shown here; check with CEEW.",
+   "stated_status": "open",
+   "official_url": "https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot",
+   "access": [
+    "procurement"
+   ],
+   "first_seen": "2026-12-09",
+   "published": "2026-11-30",
+   "core": [
+    [
+     "ceew-incris-broker-2026",
+     "parametric heat income protection"
+    ],
+    [
+     "ceew-incris-broker-2026",
+     "IRDAI-registered insurance broker"
+    ]
+   ]
   }
  ]
 }
