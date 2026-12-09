@@ -241,6 +241,8 @@ Every change is checked before it appears. [What changed this month](https://bea
 - [People in informal settlements](https://beattheheat.asia/who-is-at-risk/#settlements)
 - [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers)
 
+City deep dive[Jakarta: who is doing what about heat?](https://beattheheat.asia/cities/jakarta/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
+
 ## Already at work here
 
 - [Otoritas Jasa Keuangan (Financial Services Authority), Indonesia](https://ojk.go.id/en/Publikasi/Roadmap-dan-Pedoman/Perbankan/Pages/The-2026-Banking-Climate-Risk-Management-and-Scenario-Analysis-CRMS-Guideline.aspx): Its climate risk guideline for banks (2024, refined in 2026) includes data on Indonesia’s physical climate hazards. A 2022 rule lets banks restructure loans for borrowers in areas it designates as disaster-hit: after the 2025 Sumatra floods, Rp12.58 trillion for 237,083 borrowers. Heat has not yet been designated.

@@ -11,15 +11,17 @@
  "title": "Delhi: who is doing what about heat?",
  "batch": "city-ecosystems",
  "claim_scope": "Delhi",
- "researched": "2026-11-28",
- "scope": "Organisations and activities identified in public sources, read on 28 November 2026. It is not a complete list of everyone working on heat in Delhi, and no organisation was contacted.",
+ "researched": "2026-12-09",
+ "scope": "Organisations and activities identified in public sources, first read on 28 November 2026 and deepened on 9 December 2026. It is not a complete list of everyone working on heat in Delhi, and no organisation was contacted.",
  "orientation": [
   {
-   "text": "Delhi's 2025 Heat Action Plan promised graded alerts, thousands of water coolers, hospital heatstroke units and cool roof pilots. Reporters and researchers found much of it hard to see on the ground, and found that heat cannot draw on the disaster fund. Worker organisations and researchers have filled in what the plan does not measure: lost hours, lost income and markets with no water.",
+   "text": "Delhi's heat action plans have grown each year: the 2025 plan promised graded alerts, water coolers, hospital heatstroke units and cool roof pilots, and the 2026 plan, which the government says runs through the disaster management authority with more than 17 knowledge partners, adds cooling points, misting at bus stops, a cool roof policy and an afternoon rest for labourers. Reporters, researchers and a journalist's ground study find much of the relief hard to see on the ground, fixed in place while informal workers keep moving, and unable to draw on the disaster fund. Worker organisations and researchers have measured what the plans do not: lost hours, lost income and markets with no water.",
    "claims": [
     "c-del-hap",
-    "c-del-coolers",
-    "c-del-dtc",
+    "c-del-hap26",
+    "c-del-roof26",
+    "c-del-rest26",
+    "c-del-audit",
     "c-del-sdrf",
     "c-del-wiego",
     "c-del-earnings"
@@ -213,9 +215,11 @@
    "id": "gnctd",
    "network": "delhidisastermanagementa",
    "name": "Government of Delhi and the Delhi Disaster Management Authority",
-   "role": "Launched the Delhi Heat Action Plan 2025.",
+   "role": "Launched the Delhi Heat Action Plan 2025; the 2026 plan is implemented through the Delhi Disaster Management Authority, which names nodal officers at state, district and municipal level.",
    "claims": [
-    "c-del-hap"
+    "c-del-hap",
+    "c-del-hap26",
+    "c-del-hhews"
    ]
   },
   {
@@ -293,7 +297,8 @@
    ],
    "claims": [
     "c-del-hap",
-    "c-del-ndma"
+    "c-del-ndma",
+    "c-del-hhews"
    ],
    "evidence": "independent",
    "last": "2025-05"
@@ -389,7 +394,8 @@
     "risk"
    ],
    "claims": [
-    "c-del-cse"
+    "c-del-cse",
+    "c-del-wards"
    ],
    "evidence": "own",
    "last": "2025-08"
@@ -532,6 +538,74 @@
    ],
    "evidence": "independent",
    "last": "2025-01"
+  },
+  {
+   "collaborators": [],
+   "people": [
+    "Outdoor workers",
+    "Construction workers",
+    "Schoolchildren"
+   ],
+   "start": "2026-04",
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [],
+   "lead": "gnctd",
+   "season": null,
+   "evidence": "own",
+   "last": "2026-04",
+   "id": "del-hap26",
+   "title": "Heat Action Plan 2026: cooling points, misting and rest hours",
+   "desc": "The government says the plan is implemented through the disaster management authority with more than 17 knowledge partners, including NGOs. Reports of its account describe 330 ambulances equipped for heatwave treatment, water ATMs, over 1,900 water coolers and more than 11,000 cooling points being installed, misting systems at bus stops, a move toward a Cool Roof Policy 2026, ORS for schoolchildren, and a 1 to 4 pm rest for outdoor labourers.",
+   "place": "Delhi",
+   "precision": "city",
+   "status": "announced",
+   "themes": [
+    "risk",
+    "health",
+    "workers",
+    "buildings",
+    "water"
+   ],
+   "claims": [
+    "c-del-hap26",
+    "c-del-points26",
+    "c-del-roof26",
+    "c-del-ors26",
+    "c-del-rest26"
+   ]
+  },
+  {
+   "collaborators": [],
+   "people": [
+    "Informal workers",
+    "Domestic workers",
+    "Gig workers"
+   ],
+   "start": "2026-08",
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [],
+   "lead": null,
+   "season": null,
+   "evidence": "independent",
+   "last": "2026-08",
+   "id": "del-audit",
+   "title": "A ground study of the heat action plan, with RTI requests",
+   "desc": "A journalist's ground study with right-to-information requests, published in August 2026, found that relief rests on fixed cooling centres, items handed out at them and rescheduled outdoor work, which it reports do not reach informal, domestic and gig workers who move through the day. Its sample and coverage are not stated in what was read.",
+   "place": "Delhi",
+   "precision": "city",
+   "status": "completed",
+   "themes": [
+    "workers"
+   ],
+   "claims": [
+    "c-del-audit"
+   ]
   }
  ],
  "extra_orgs": [
@@ -601,14 +675,31 @@
    "claims": [
     "c-del-wiego"
    ]
+  },
+  {
+   "date": "2026-04",
+   "kind": "plan",
+   "text": "The Heat Action Plan 2026 is implemented through the disaster management authority.",
+   "claims": [
+    "c-del-hap26"
+   ]
+  },
+  {
+   "date": "2026-08",
+   "kind": "event",
+   "text": "A journalist's ground study of the plan, with RTI requests, is published.",
+   "claims": [
+    "c-del-audit"
+   ]
   }
  ],
  "gaps": [
-  "How many of the promised water coolers, shelters and cool roofs were installed, and where.",
+  "How many of the promised water coolers, cooling points, shelters and cool roofs were installed, and where.",
   "Whether the hospital heatstroke units opened, and how many patients they treated.",
-  "The plan document itself was not read for this profile; departmental roles are described from reporting.",
+  "The 2026 plan document was not read; it is described from reporting. The 2025 plan was read for its warning and nodal officer structure only.",
+  "Whether the Cool Roof Policy 2026 was adopted.",
   "Results of the roof paint study and the wall panel pilot.",
-  "Hindi-language sources were not searched systematically for this first version."
+  "Hindi-language sources were not searched systematically."
  ],
  "contradictions": [],
  "start_here": [
@@ -625,6 +716,13 @@
    "text": "The disaster fund cannot be used for heat in Delhi; analysts have proposed other funds.",
    "ref": [
     "del-cse-wards"
+   ]
+  },
+  {
+   "who": "A worker organisation",
+   "text": "The ground study sets out why fixed relief misses people who move through the day.",
+   "ref": [
+    "del-audit"
    ]
   }
  ],

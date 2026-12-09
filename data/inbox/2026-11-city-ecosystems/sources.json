@@ -568,8 +568,8 @@
   "claims": [
    "c-hyd-iiit"
   ],
-  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
-  "archive": "https://web.archive.org/web/20261128115803/https://blogs.iiit.ac.in/coolroofs/"
+  "archive": "https://web.archive.org/web/20261128115803/https://blogs.iiit.ac.in/coolroofs/",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  },
  {
   "id": "src-ce-hyd-tnm",
@@ -921,8 +921,8 @@
   "claims": [
    "c-dha-iwm"
   ],
-  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
-  "archive": "https://web.archive.org/web/20261128120233/https://today.thefinancialexpress.com.bd/print/a-data-driven-push-to-beat-urban-boil-1753202222"
+  "archive": "https://web.archive.org/web/20261128120233/https://today.thefinancialexpress.com.bd/print/a-data-driven-push-to-beat-urban-boil-1753202222",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  },
  {
   "id": "src-ce-ktm-post25",
@@ -1016,8 +1016,8 @@
   "claims": [
    "c-ktm-pci"
   ],
-  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
-  "archive": "https://web.archive.org/web/20260609220458/https://kathmandupost.com/money/2026/05/28/adverse-weather-adds-to-informal-workers-stress-in-kathmandu"
+  "archive": "https://web.archive.org/web/20260609220458/https://kathmandupost.com/money/2026/05/28/adverse-weather-adds-to-informal-workers-stress-in-kathmandu",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  },
  {
   "id": "src-ce-ktm-ijurr",
@@ -1039,6 +1039,1261 @@
    "c-ktm-noplan"
   ],
   "archive": "https://web.archive.org/web/20260612111128/https://www.ijurr.org/spotlight-on/extreme-heat/why-focus-on-heat-a-silent-disaster-unfolding-in-nepal/",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-sg-hsa",
+  "type": "source",
+  "keys": [
+   "sg-hsa"
+  ],
+  "title": "New Heat Stress Advisory launched to guide public on minimising risk of heat-related illnesses",
+  "publisher": "Ministry of Sustainability and the Environment",
+  "year": 2023,
+  "url": "https://www.mse.gov.sg/latest-news/press-release-heat-stress-advisory/",
+  "kind": "official page",
+  "where": "Singapore",
+  "expect": [
+   "Heat Stress Advisory",
+   "24 July 2023",
+   "Heat Stress Guidelines Expert Panel",
+   "myENV app"
+  ],
+  "claims": [
+   "c-sg-hsa"
+  ],
+  "archive": "https://web.archive.org/web/20261115175019/https://www.mse.gov.sg/latest-news/press-release-heat-stress-advisory/",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-sg-hsaupd",
+  "type": "source",
+  "keys": [
+   "sg-hsaupd"
+  ],
+  "title": "Written reply to parliamentary question on Heat Stress Advisory updates",
+  "publisher": "Ministry of Sustainability and the Environment",
+  "year": 2026,
+  "url": "https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-heat-stress-advisory-updates/",
+  "kind": "official page",
+  "where": "Singapore",
+  "expect": [
+   "Heat Stress Advisory",
+   "from 9 in 2023 to 27 today",
+   "heatwave response framework for healthcare institutions and eldercare facilities"
+  ],
+  "claims": [
+   "c-sg-sensors",
+   "c-sg-sector"
+  ],
+  "archive": "https://web.archive.org/web/20260613124459/https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-heat-stress-advisory-updates/",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-sg-prep",
+  "type": "source",
+  "keys": [
+   "sg-prep"
+  ],
+  "title": "Written reply to parliamentary question on heat preparedness",
+  "publisher": "Ministry of Sustainability and the Environment",
+  "year": 2026,
+  "url": "https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-heat-preparedness/",
+  "kind": "official page",
+  "where": "Singapore",
+  "expect": [
+   "Heat Resilience Policy Office",
+   "Heat Resilience Policy Office (HRPO) coordinates Singapore",
+   "Heat Resilience Action Plan",
+   "RIE2030 Heat Resilience R&D Programme"
+  ],
+  "claims": [
+   "c-sg-hrpo"
+  ],
+  "archive": "https://web.archive.org/web/20261107183201/https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-heat-preparedness/",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-sg-mercury",
+  "type": "source",
+  "keys": [
+   "sg-mercury"
+  ],
+  "title": "Written reply to parliamentary question on the Mercury Task Force",
+  "publisher": "Ministry of Sustainability and the Environment",
+  "year": 2026,
+  "url": "https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-mercury-task-force-to-tackle-heatwave/",
+  "kind": "official page",
+  "where": "Singapore",
+  "expect": [
+   "Mercury Task Force",
+   "multi-agency heatwave response plan which is coordinated by the Mercury Task Force",
+   "opening of cooling centres islandwide",
+   "three consecutive days",
+   "This definition remains relevant in our current climate",
+   "at least 35 degree Celsius for three consecutive days",
+   "at least 29 degree Celsius"
+  ],
+  "claims": [
+   "c-sg-mercury",
+   "c-sg-hwdef"
+  ],
+  "archive": "https://web.archive.org/web/20260714063744/https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-mercury-task-force-to-tackle-heatwave/",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-sg-coolpq",
+  "type": "source",
+  "keys": [
+   "sg-coolpq"
+  ],
+  "title": "Written reply to parliamentary question on activation and locations of cooling spaces",
+  "publisher": "Ministry of Sustainability and the Environment",
+  "year": 2026,
+  "url": "https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-activation-and-locations-of-cooling-spaces/",
+  "kind": "official page",
+  "where": "Singapore",
+  "expect": [
+   "cooling centres",
+   "indoor sports halls",
+   "vulnerable individuals have priority access when centres reach their capacity",
+   "seniors living alone, low-income households, rental flat dwellers and outdoor workers"
+  ],
+  "claims": [
+   "c-sg-coolcentres",
+   "c-sg-vuln"
+  ],
+  "archive": "https://web.archive.org/web/20260717231652/https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-activation-and-locations-of-cooling-spaces/",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-sg-mom",
+  "type": "source",
+  "keys": [
+   "sg-mom"
+  ],
+  "title": "Heat stress measures for outdoor work",
+  "publisher": "Ministry of Manpower",
+  "year": 2026,
+  "url": "https://www.mom.gov.sg/maintenance/heat-stress-measures-for-outdoor-work/",
+  "kind": "official page",
+  "where": "Singapore",
+  "expect": [
+   "Heat stress measures for outdoor work",
+   "Employers must implement the required heat stress measures",
+   "effective from 1 December 2026",
+   "hourly rest breaks of a minimum of 15 minutes",
+   "Acclimatise workers new to Singapore",
+   "Implement a buddy system",
+   "for heavy physical work activity when WBGT reaches 33"
+  ],
+  "claims": [
+   "c-sg-mom"
+  ],
+  "archive": "https://web.archive.org/web/20251001154050/https://www.mom.gov.sg/maintenance/heat-stress-measures-for-outdoor-work/",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-sg-wshc",
+  "type": "source",
+  "keys": [
+   "sg-wshc"
+  ],
+  "title": "Strengthening workplace preparedness for heat stress",
+  "publisher": "Workplace Safety and Health Council",
+  "year": 2026,
+  "url": "https://www.tal.sg/wshc/media/announcements/2026/strengthening-workplace-preparedness-for-heat-stress",
+  "kind": "official page",
+  "where": "Singapore",
+  "expect": [
+   "heat stress",
+   "29 high heat stress days",
+   "up from 21 days in 2024",
+   "report diagnosed cases of heat illnesses"
+  ],
+  "claims": [
+   "c-sg-days"
+  ],
+  "archive": "https://web.archive.org/web/20260812211556/https://www.tal.sg/wshc/media/announcements/2026/strengthening-workplace-preparedness-for-heat-stress",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-sg-adj",
+  "type": "source",
+  "keys": [
+   "sg-adj"
+  ],
+  "title": "Adjournment motion on building a heat-resilient Singapore",
+  "publisher": "Ministry of Sustainability and the Environment",
+  "year": 2024,
+  "url": "https://mse.gov.sg/latest-news/adjournment-motion-on-building-a-heat-resilient-singapore",
+  "kind": "official page",
+  "where": "Singapore",
+  "expect": [
+   "heat-resilient Singapore",
+   "we have planted over 630,000 trees",
+   "we are studying the application of cool coatings",
+   "more openings along corridors in some older rental blocks"
+  ],
+  "claims": [
+   "c-sg-greentowns"
+  ],
+  "archive": "https://web.archive.org/web/20260813033917/https://www.mse.gov.sg/latest-news/adjournment-motion-on-building-a-heat-resilient-singapore/",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-sg-ura",
+  "type": "source",
+  "keys": [
+   "sg-ura"
+  ],
+  "title": "A cool city in a warming world (Master Plan 2025)",
+  "publisher": "Urban Redevelopment Authority",
+  "year": 2026,
+  "url": "https://www.ura.gov.sg/land-planning/master-plan/master-plan-2025/themes/strengthening-urban-resilience/a-cool-city-in-a-warming-world/",
+  "kind": "official page",
+  "where": "Singapore",
+  "expect": [
+   "A Cool City in a Warming World",
+   "Environmental modelling capabilities are part of Singapore",
+   "wind corridors which developers must protect"
+  ],
+  "claims": [
+   "c-sg-ura"
+  ],
+  "archive": "https://web.archive.org/web/20260816224522/https://www.ura.gov.sg/land-planning/master-plan/master-plan-2025/themes/strengthening-urban-resilience/a-cool-city-in-a-warming-world/",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-sg-ntupaint",
+  "type": "source",
+  "keys": [
+   "sg-ntupaint"
+  ],
+  "title": "Cool paint",
+  "publisher": "Nanyang Technological University",
+  "year": 2025,
+  "url": "https://www.ntu.edu.sg/hey/search-stories/detail/cool-paint",
+  "kind": "organisation page",
+  "where": "Singapore",
+  "expect": [
+   "Cool paint",
+   "applied to all existing HDB estates by 2030",
+   "reduced ambient temperatures by up to 2°C",
+   "used less electricity"
+  ],
+  "claims": [
+   "c-sg-paint"
+  ],
+  "archive": "https://web.archive.org/web/20260806155332/https://www.ntu.edu.sg/hey/search-stories/detail/cool-paint",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-sg-hrpc",
+  "type": "source",
+  "keys": [
+   "sg-hrpc"
+  ],
+  "title": "Fact sheet: Heat Resilience and Performance Centre",
+  "publisher": "Ministry of Defence",
+  "year": 2023,
+  "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/11jan23_fs/",
+  "kind": "official page",
+  "where": "Singapore",
+  "expect": [
+   "Heat Resilience and Performance Centre",
+   "tripartite partnership between the Singapore Armed Forces (SAF), the National University of Singapore (NUS) and DSO National Laboratories",
+   "living, working and training in rising ambient heat"
+  ],
+  "claims": [
+   "c-sg-hrpc"
+  ],
+  "archive": "https://web.archive.org/web/20260412170359/https://www.mindef.gov.sg/news-and-events/latest-releases/11jan23_fs/",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-sg-csclc",
+  "type": "source",
+  "keys": [
+   "sg-csclc"
+  ],
+  "title": "Box story: Cooling Singapore",
+  "publisher": "Centre for Liveable Cities",
+  "year": 2024,
+  "url": "https://knowledgehub.clc.gov.sg/liveability-in-action/box-story--cooling-singapore/",
+  "kind": "official page",
+  "where": "Singapore",
+  "expect": [
+   "Cooling Singapore",
+   "launched in 2017",
+   "Digital Urban Climate Twin (DUCT)",
+   "up to 7°C"
+  ],
+  "claims": [
+   "c-sg-cs"
+  ],
+  "archive": "https://web.archive.org/web/20260720130834/https://knowledgehub.clc.gov.sg/liveability-in-action/box-story--cooling-singapore/",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-sg-nccs",
+  "type": "source",
+  "keys": [
+   "sg-nccs"
+  ],
+  "title": "Response to rising temperatures",
+  "publisher": "National Climate Change Secretariat",
+  "year": 2026,
+  "url": "https://www.nccs.gov.sg/singapores-climate-action/adaptation-efforts/response-to-rising-temperatures/",
+  "kind": "official page",
+  "where": "Singapore",
+  "expect": [
+   "National Heat Resilience Strategy",
+   "Implementing national-level cooling strategies to benefit all segments of our society"
+  ],
+  "claims": [
+   "c-sg-strategy"
+  ],
+  "archive": "https://web.archive.org/web/20260913102711/https://www.nccs.gov.sg/singapores-climate-action/adaptation-efforts/response-to-rising-temperatures/",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-sg-pw",
+  "type": "source",
+  "keys": [
+   "sg-pw"
+  ],
+  "title": "A multi-stakeholder approach for urban heat resilience: Singapore's experience",
+  "publisher": "PreventionWeb (report by the Global Heat Health Information Network)",
+  "year": 2026,
+  "url": "https://www.preventionweb.net/publication/documents-and-publications/multi-stakeholder-approach-urban-heat-resilience-singapores",
+  "kind": "report page",
+  "where": "Singapore",
+  "expect": [
+   "urban heat resilience",
+   "whole-of-government coordination, science-policy partnerships, industry engagement, and community empowerment"
+  ],
+  "claims": [
+   "c-sg-report"
+  ],
+  "archive": "https://web.archive.org/web/20260907194436/https://www.preventionweb.net/publication/documents-and-publications/multi-stakeholder-approach-urban-heat-resilience-singapores",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-bk-wb",
+  "type": "source",
+  "keys": [
+   "bk-wb"
+  ],
+  "title": "World Bank and Bangkok Metropolitan Administration highlight ways to strengthen resilience amid rising heat crisis",
+  "publisher": "World Bank",
+  "year": 2025,
+  "url": "https://www.worldbank.org/en/news/press-release/2025/03/26/world-bank-and-bangkok-metropolitan-administration-highlight-ways-to-strengthen-resilience-amid-rising-heat-crisis",
+  "kind": "press release",
+  "where": "Thailand",
+  "expect": [
+   "Bangkok Metropolitan Administration",
+   "a new report by the World Bank and the Bangkok Metropolitan Administration (BMA) launched today",
+   "more than 2,300 heat-related deaths",
+   "44 billion baht in lost wages",
+   "a one-degree Celsius rise in Bangkok",
+   "Without sufficient intervention",
+   "opening more public locations as cooling centers"
+  ],
+  "claims": [
+   "c-bk-wbreport",
+   "c-bk-wbcost",
+   "c-bk-wbsteps"
+  ],
+  "archive": "https://web.archive.org/web/20261001173840/https://www.worldbank.org/en/news/press-release/2025/03/26/world-bank-and-bangkok-metropolitan-administration-highlight-ways-to-strengthen-resilience-amid-rising-heat-crisis",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-bk-wbpub",
+  "type": "source",
+  "keys": [
+   "bk-wbpub"
+  ],
+  "title": "Shaping a Cooler Bangkok: Tackling Urban Heat for a More Livable City",
+  "publisher": "World Bank",
+  "year": 2025,
+  "url": "https://www.worldbank.org/en/country/thailand/publication/shaping-a-cooler-bangkok-tackling-urban-heat-for-a-more-livable-city",
+  "kind": "report page",
+  "where": "Thailand",
+  "expect": [
+   "Shaping a Cooler Bangkok",
+   "more inclusive heat alerts",
+   "Heat Action Plan, heat-level-based alerts, and greening projects"
+  ],
+  "claims": [
+   "c-bk-wbreport",
+   "c-bk-wbsteps"
+  ],
+  "archive": "https://web.archive.org/web/20261020205318/https://www.worldbank.org/en/country/thailand/publication/shaping-a-cooler-bangkok-tackling-urban-heat-for-a-more-livable-city",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-bk-plan26",
+  "type": "source",
+  "keys": [
+   "bk-plan26"
+  ],
+  "title": "Bangkok launches heat management plan for 2026 with 379 risk zones",
+  "publisher": "The Nation (Thailand)",
+  "year": 2026,
+  "url": "https://www.nationthailand.com/thailand/bangkok/40062234",
+  "kind": "news report",
+  "where": "Thailand",
+  "expect": [
+   "379 risk zones",
+   "379 heat-risk zones",
+   "three main aspects: Place, People, and Institution",
+   "four-level heat warning system, following the Ministry of Public Health"
+  ],
+  "claims": [
+   "c-bk-plan26",
+   "c-bk-warning"
+  ],
+  "archive": "https://web.archive.org/web/20260309123224/https://www.nationthailand.com/thailand/bangkok/40062234",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-bk-spots",
+  "type": "source",
+  "keys": [
+   "bk-spots"
+  ],
+  "title": "Bangkok rolls out 2,800 hydration points and cooling centres",
+  "publisher": "The Nation (Thailand)",
+  "year": 2026,
+  "url": "https://www.nationthailand.com/thailand/bangkok/40063410",
+  "kind": "news report",
+  "where": "Thailand",
+  "expect": [
+   "BKK Cooling Spots",
+   "2,800 drinking water stations",
+   "110 cooling zones have been established across 48 major public parks",
+   "A total of 255",
+   "have been opened in 51 BMA schools, 10 vocational colleges, 68 health centres, and 50 district offices"
+  ],
+  "claims": [
+   "c-bk-spots",
+   "c-bk-cc255b"
+  ],
+  "archive": "https://web.archive.org/web/20260812111428/https://www.nationthailand.com/thailand/bangkok/40063410",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-bk-304",
+  "type": "source",
+  "keys": [
+   "bk-304"
+  ],
+  "title": "Bangkok launches 304 cooling centers to combat extreme heat",
+  "publisher": "Government of Thailand (thailand.go.th)",
+  "year": 2026,
+  "url": "https://www.thailand.go.th/issue-focus-detail/bangkok-launches-304-cooling-centers-to-combat-extreme-heat",
+  "kind": "official page",
+  "where": "Thailand",
+  "expect": [
+   "Cooling Centers",
+   "Bangkok Launches 304 Cooling Centers",
+   "BKK Cooling Centers",
+   "services fully available from April 1, 2026"
+  ],
+  "claims": [
+   "c-bk-cc304"
+  ],
+  "archive": "https://web.archive.org/web/20261108171545/https://thailand.go.th/issue-focus-detail/bangkok-launches-304-cooling-centers-to-combat-extreme-heat",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-bk-59k",
+  "type": "source",
+  "keys": [
+   "bk-59k"
+  ],
+  "title": "Bangkok's cooling centres draw 59,000 visitors in two weeks amid extreme heat",
+  "publisher": "The Star (Asia News Network)",
+  "year": 2026,
+  "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/07/bangkoks-cooling-centres-draw-59000-visitors-in-two-weeks-amid-extreme-heat",
+  "kind": "news report",
+  "where": "Thailand",
+  "expect": [
+   "cooling centres",
+   "BMA operates 313 cooling centres",
+   "272 heat relief points have also been set up in public parks, 15-minute parks and temples",
+   "cooling centres draw 59,000 visitors in two weeks"
+  ],
+  "claims": [
+   "c-bk-cc313",
+   "c-bk-59k"
+  ],
+  "archive": "https://web.archive.org/web/20260408041250/https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/07/bangkoks-cooling-centres-draw-59000-visitors-in-two-weeks-amid-extreme-heat",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-bk-255",
+  "type": "source",
+  "keys": [
+   "bk-255"
+  ],
+  "title": "Bangkok opens over 250 cooling centres as extreme heat grips Thai capital",
+  "publisher": "Eco-Business",
+  "year": 2024,
+  "url": "https://www.eco-business.com/news/bangkok-opens-over-250-cooling-centres-as-extreme-heat-grips-thai-capital/",
+  "kind": "news report",
+  "where": "Thailand",
+  "expect": [
+   "cooling centres",
+   "opened 255",
+   "at all 50 district offices"
+  ],
+  "claims": [
+   "c-bk-cc255"
+  ],
+  "archive": "https://web.archive.org/web/20260411172638/https://www.eco-business.com/news/bangkok-opens-over-250-cooling-centres-as-extreme-heat-grips-thai-capital/",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-bk-hhap",
+  "type": "source",
+  "keys": [
+   "bk-hhap"
+  ],
+  "title": "Bangkok heat health action plan with the Asian Institute of Technology",
+  "publisher": "The Nation (Thailand), press release",
+  "year": 2026,
+  "url": "https://www.nationthailand.com/pr-news/40071201",
+  "kind": "press release",
+  "where": "Thailand",
+  "expect": [
+   "Heat Health Action Plan",
+   "Integrated and Evidence-Based Heat Health Action Plan",
+   "Asian Institute of Technology (AIT)",
+   "Partnership for Healthy Cities",
+   "will begin development of its Integrated and Evidence-Based Heat Health Action Plan"
+  ],
+  "claims": [
+   "c-bk-hhap"
+  ],
+  "archive": "https://web.archive.org/web/20260919120902/https://www.nationthailand.com/pr-news/40071201",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-bk-trees",
+  "type": "source",
+  "keys": [
+   "bk-trees"
+  ],
+  "title": "As tree planting gathers pace in Bangkok, urban green spaces still under threat",
+  "publisher": "Mongabay",
+  "year": 2025,
+  "url": "https://news.mongabay.com/2025/06/as-tree-planting-gathers-pace-in-bangkok-urban-green-spaces-still-under-threat/",
+  "kind": "news report",
+  "where": "Thailand",
+  "expect": [
+   "One Million Trees",
+   "hit its million-tree target in mid-2024",
+   "10.5% drop in tree cover across the whole city",
+   "another million trees to be planted"
+  ],
+  "claims": [
+   "c-bk-trees"
+  ],
+  "archive": "https://web.archive.org/web/20261020163156/https://news.mongabay.com/2025/06/as-tree-planting-gathers-pace-in-bangkok-urban-green-spaces-still-under-threat/",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-bk-wiego",
+  "type": "source",
+  "keys": [
+   "bk-wiego"
+  ],
+  "title": "Too Hot to Work: Heat Impacts on Home-Based Workers and Street Vendors in Bangkok",
+  "publisher": "WIEGO and HomeNet Thailand",
+  "year": 2025,
+  "url": "https://www.wiego.org/wp-content/uploads/2025/11/Too-Hot-to-Work-Heat-Impacts-on-Home-Based-Workers-and-Street-Vendors-in-Bangkok.pdf",
+  "kind": "fact sheet",
+  "where": "Thailand",
+  "expect": [
+   "Bangkok",
+   "Nearly 80% of all workers surveyed reduced their hours due to heat",
+   "surveys with 1,026 workers",
+   "73% of street vendors and 80% of home-based workers reported heat-related illness",
+   "less than half of workers in our survey",
+   "Informal employment accounts for 42% of employment in Bangkok",
+   "HomeNet Thailand, in partnership with WIEGO, developed heat-health guidelines"
+  ],
+  "claims": [
+   "c-bk-wiego",
+   "c-bk-wiegoill",
+   "c-bk-informal",
+   "c-bk-guides"
+  ],
+  "archive": "https://web.archive.org/web/20261010030520/https://www.wiego.org/wp-content/uploads/2025/11/Too-Hot-to-Work-Heat-Impacts-on-Home-Based-Workers-and-Street-Vendors-in-Bangkok.pdf",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-bk-wiegolib",
+  "type": "source",
+  "keys": [
+   "bk-wiegolib"
+  ],
+  "title": "Climate Change and Heat Stress: Impacts on Home-Based Workers and Street Vendors in Bangkok, Thailand",
+  "publisher": "WIEGO",
+  "year": 2025,
+  "url": "https://www.wiego.org/research-library-publications/climate-change-and-heat-stress-impacts-bangkok-thailand/",
+  "kind": "policy brief page",
+  "where": "Thailand",
+  "expect": [
+   "HomeNet Thailand",
+   "HomeNet Thailand (HNT) in partnership with WIEGO"
+  ],
+  "claims": [
+   "c-bk-wiego"
+  ],
+  "archive": "https://web.archive.org/web/20261123133720/https://www.wiego.org/research-library-publications/climate-change-and-heat-stress-impacts-bangkok-thailand/",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-bk-undp",
+  "type": "source",
+  "keys": [
+   "bk-undp"
+  ],
+  "title": "Working in a Hotter Bangkok: How Insurance Can Protect Outdoor Workers",
+  "publisher": "UNDP Thailand",
+  "year": 2026,
+  "url": "https://www.undp.org/index%2Ephp/node/612251",
+  "kind": "story",
+  "where": "Thailand",
+  "expect": [
+   "Working in a Hotter Bangkok",
+   "UNDP is working with the Bangkok Metropolitan Administration (BMA) to help the city prepare for extreme heat",
+   "How Insurance Can Protect Outdoor Workers"
+  ],
+  "claims": [
+   "c-bk-undp"
+  ],
+  "archive": "https://web.archive.org/web/20261209092608/https://www.undp.org/thailand/stories/working-hotter-bangkok-how-insurance-can-protect-outdoor-workers",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-bk-obr",
+  "type": "source",
+  "keys": [
+   "bk-obr"
+  ],
+  "title": "Hot Cities, Chilled Economies: Bangkok, Thailand",
+  "publisher": "Arsht-Rockefeller Foundation Resilience Center",
+  "year": 2022,
+  "url": "https://onebillionresilient.org/hot-cities-chilled-economies-bangkok/",
+  "kind": "report page",
+  "where": "Thailand",
+  "expect": [
+   "Bangkok",
+   "Hot Cities, Chilled Economies",
+   "labor productivity losses could reach USD almost 16 billion"
+  ],
+  "claims": [
+   "c-bk-obr"
+  ],
+  "archive": "https://web.archive.org/web/20260719160615/https://onebillionresilient.org/hot-cities-chilled-economies-bangkok/",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-bk-ddc",
+  "type": "source",
+  "keys": [
+   "bk-ddc"
+  ],
+  "title": "Thailand warns of heatstroke risk amid hot season after 21 deaths recorded in 2025",
+  "publisher": "The Star (Asia News Network)",
+  "year": 2026,
+  "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/03/16/thailand-warns-of-heatstroke-risk-amid-hot-season-after-21-deaths-recorded-in-2025",
+  "kind": "news report",
+  "where": "Thailand",
+  "expect": [
+   "heat-related deaths",
+   "recorded 21 heat-related deaths in 2025"
+  ],
+  "claims": [
+   "c-bk-deaths"
+  ],
+  "archive": "https://web.archive.org/web/20260412030102/https://www.thestar.com.my/aseanplus/aseanplus-news/2026/03/16/thailand-warns-of-heatstroke-risk-amid-hot-season-after-21-deaths-recorded-in-2025",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-jk-alert",
+  "type": "source",
+  "keys": [
+   "jk-alert"
+  ],
+  "title": "Prioritize Residents' Safety, Jakarta on Alert for Extreme Heat",
+  "publisher": "Berita Jakarta (Jakarta Provincial Government)",
+  "year": 2025,
+  "url": "https://m.beritajakarta.id/en/read/60561/prioritize-residents-safety-jakarta-on-alert-for-extreme-heat",
+  "kind": "official page",
+  "where": "Indonesia",
+  "expect": [
+   "extreme heat",
+   "instructed all regional apparatuses to act quickly in mitigating the impact of the extreme heat in Jakarta",
+   "Meteorology, Climatology, and Geophysics Agency (BMKG)",
+   "BPBD is expanding weather modification operations",
+   "Health Agency (Dinkes) has increased the readiness of healthcare facilities",
+   "distribute drinking water to vulnerable groups",
+   "Parks and City Forest Agency, in collaboration with the Environmental Agency, is accelerating tree planting and water mist spraying during peak heat hours",
+   "every school implements an emergency standard operating procedure for hot temperatures",
+   "112 service",
+   "JAKI app"
+  ],
+  "claims": [
+   "c-jk-alert",
+   "c-jk-weather",
+   "c-jk-health",
+   "c-jk-green",
+   "c-jk-schools",
+   "c-jk-channels"
+  ],
+  "archive": "https://web.archive.org/web/20261209092654/https://m.beritajakarta.id/en/read/60561/prioritize-residents-safety-jakarta-on-alert-for-extreme-heat",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-jk-dinkes",
+  "type": "source",
+  "keys": [
+   "jk-dinkes"
+  ],
+  "title": "Health Agency Urges Public to Be Alert for Extreme Hot Weather",
+  "publisher": "Berita Jakarta (Jakarta Provincial Government)",
+  "year": 2026,
+  "url": "https://www.beritajakarta.id/en/read/151523/health-agency-urges-public-to-be-alert-for-extreme-hot-weather",
+  "kind": "official page",
+  "where": "Indonesia",
+  "expect": [
+   "Health Agency",
+   "Jakarta Provincial Government through Health Agency has urged the public",
+   "vulnerable groups such as the elderly, children, and outdoor workers"
+  ],
+  "claims": [
+   "c-jk-dinkes26"
+  ],
+  "archive": "https://web.archive.org/web/20261209092740/https://www.beritajakarta.id/en/read/151523/health-agency-urges-public-to-be-alert-for-extreme-hot-weather",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-jk-tirto",
+  "type": "source",
+  "keys": [
+   "jk-tirto"
+  ],
+  "title": "Suhu Jakarta Tembus 35,6 Derajat, Pemprov Minta Warga Waspada",
+  "publisher": "Tirto.id",
+  "year": 2026,
+  "url": "https://tirto.id/suhu-jakarta-tembus-356-derajat-pemprov-minta-warga-waspada-hsUN",
+  "kind": "news report",
+  "where": "Indonesia",
+  "expect": [
+   "35,6 derajat",
+   "35,6 derajat Celsius di Stasiun Meteorologi Halim Perdanakusuma"
+  ],
+  "claims": [
+   "c-jk-temp"
+  ],
+  "archive": "https://web.archive.org/web/20260318120453/https://tirto.id/suhu-jakarta-tembus-356-derajat-pemprov-minta-warga-waspada-hsUN",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-jk-inp",
+  "type": "source",
+  "keys": [
+   "jk-inp"
+  ],
+  "title": "Jakarta Governor Urges Vigilance as Extreme Heat Grips Capital",
+  "publisher": "Indonesian National Police news service",
+  "year": 2026,
+  "url": "https://inp.polri.go.id/artikel/jakarta-governor-urges-vigilance-as-extreme-heat-grips-capital",
+  "kind": "news report",
+  "where": "Indonesia",
+  "expect": [
+   "BMKG",
+   "advised Jakarta residents to take proactive measures against rising temperatures",
+   "public health facilities are fully prepared to assist those affected",
+   "prolonged exposure could lead to severe dehydration, heat exhaustion, and heatstroke",
+   "particularly for vulnerable groups like children and the elderly",
+   "limiting strenuous outdoor activities between 11 am and 3 pm"
+  ],
+  "claims": [
+   "c-jk-gov26",
+   "c-jk-hw26",
+   "c-jk-hours"
+  ],
+  "archive": "https://web.archive.org/web/20260418201352/http://inp.polri.go.id/artikel/jakarta-governor-urges-vigilance-as-extreme-heat-grips-capital",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-jk-front",
+  "type": "source",
+  "keys": [
+   "jk-front"
+  ],
+  "title": "Living in a hot city: thermal justice through green open space provision",
+  "publisher": "Frontiers in Human Dynamics",
+  "year": 2023,
+  "url": "https://www.frontiersin.org/journals/human-dynamics/articles/10.3389/fhumd.2023.1237515/full",
+  "kind": "peer-reviewed study",
+  "where": "Indonesia",
+  "expect": [
+   "thermal justice",
+   "Living in a hot city: thermal justice through green open space provision",
+   "Research and Innovation Agency (BRIN)"
+  ],
+  "claims": [
+   "c-jk-justice"
+  ],
+  "archive": "https://web.archive.org/web/20261115023539/https://www.frontiersin.org/journals/human-dynamics/articles/10.3389/fhumd.2023.1237515/full",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-jk-jp23",
+  "type": "source",
+  "keys": [
+   "jk-jp23"
+  ],
+  "title": "Lack of cooling put poor at higher risk in hotter Jakarta",
+  "publisher": "The Jakarta Post",
+  "year": 2023,
+  "url": "https://www.thejakartapost.com/indonesia/2023/10/22/lack-of-cooling-put-poorat-higher-risk-in-hotter-jakarta",
+  "kind": "news report",
+  "where": "Indonesia",
+  "expect": [
+   "cooling devices",
+   "low-income neighborhoods in Jakarta, which tend to be extremely dense, had become heat islands",
+   "informal workers tended to cool themselves by sitting on a house or shop terrace or coming to the nearest park"
+  ],
+  "claims": [
+   "c-jk-lowinc"
+  ],
+  "archive": "https://web.archive.org/web/20260816230356/https://www.thejakartapost.com/indonesia/2023/10/22/lack-of-cooling-put-poorat-higher-risk-in-hotter-jakarta",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-jk-iied",
+  "type": "source",
+  "keys": [
+   "jk-iied"
+  ],
+  "title": "The impact of urban heat islands: assessing vulnerability in Indonesia",
+  "publisher": "IIED (Asian Cities Climate Resilience working paper)",
+  "year": 2015,
+  "url": "https://www.iied.org/10721iied",
+  "kind": "working paper page",
+  "where": "Indonesia",
+  "expect": [
+   "Bandar Lampung",
+   "UHI is present in both Jakarta and Bandar Lampung",
+   "community vulnerability to UHI impacts"
+  ],
+  "claims": [
+   "c-jk-iied"
+  ],
+  "archive": "https://web.archive.org/web/20261031043327/https://www.iied.org/10721iied",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-jk-tud",
+  "type": "source",
+  "keys": [
+   "jk-tud"
+  ],
+  "title": "Bridging the Heat Gap: Enhancing Collaborative Governance for Urban Heat Island Adaptation in Jakarta's Informal Settlements",
+  "publisher": "TU Delft (master thesis)",
+  "year": 2025,
+  "url": "https://repository.tudelft.nl/record/uuid:58f3c7fe-bcb1-42f2-bfbf-d1f571021c5e",
+  "kind": "thesis record",
+  "where": "Indonesia",
+  "expect": [
+   "Informal settlements",
+   "Enhancing Collaborative Governance for Urban Heat Island Adaptation in Jakarta"
+  ],
+  "claims": [
+   "c-jk-tud"
+  ],
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-jk-play",
+  "type": "source",
+  "keys": [
+   "jk-play"
+  ],
+  "title": "Jakarta playgrounds too hot for play, experts urge rethink in design",
+  "publisher": "The Star (The Jakarta Post, Asia News Network)",
+  "year": 2026,
+  "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/26/jakarta-playgrounds-too-hot-for-play-experts-urge-rethink-in-design",
+  "kind": "news report",
+  "where": "Indonesia",
+  "expect": [
+   "playground",
+   "offer little to no shade",
+   "WRI Indonesia",
+   "increases the risk of heat stress"
+  ],
+  "claims": [
+   "c-jk-play"
+  ],
+  "archive": "https://web.archive.org/web/20260830100105/https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/26/jakarta-playgrounds-too-hot-for-play-experts-urge-rethink-in-design",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-jk-jpw26",
+  "type": "source",
+  "keys": [
+   "jk-jpw26"
+  ],
+  "title": "Outdoor workers face rising health risks amid dry season",
+  "publisher": "The Jakarta Post",
+  "year": 2026,
+  "url": "https://www.thejakartapost.com/indonesia/2026/04/27/outdoor-workers-face-rising-health-risks-amid-dry-season",
+  "kind": "news report",
+  "where": "Indonesia",
+  "expect": [
+   "outdoor",
+   "ojol (online motorcycle transportation) drivers",
+   "projected to be longer and drier due to El Ni"
+  ],
+  "claims": [
+   "c-jk-ojol"
+  ],
+  "archive": "https://web.archive.org/web/20260611002212/https://www.thejakartapost.com/indonesia/2026/04/27/outdoor-workers-face-rising-health-risks-amid-dry-season",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-de-hap25",
+  "type": "source",
+  "keys": [
+   "de-hap25"
+  ],
+  "title": "Heat Action Plan Delhi 2025",
+  "publisher": "Delhi Disaster Management Authority",
+  "year": 2025,
+  "url": "https://ddma.delhi.gov.in/sites/default/files/ddma/generic_multiple_files/hap_delhi_21.4.25_3.pdf",
+  "kind": "plan",
+  "where": "India",
+  "expect": [
+   "Heat Action Plan",
+   "Integrating Heat Health Early Warning Systems is also a key component",
+   "Nodal Officer for State",
+   "Nodal Officer for Municipal Corporation (MCD)"
+  ],
+  "claims": [
+   "c-del-hhews"
+  ],
+  "archive": "https://web.archive.org/web/20260622082521/https://ddma.delhi.gov.in/sites/default/files/ddma/generic_multiple_files/hap_delhi_21.4.25_3.pdf",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-de-wi26",
+  "type": "source",
+  "keys": [
+   "de-wi26"
+  ],
+  "title": "Delhi Heat Action Plan 2026 implemented through DDMA",
+  "publisher": "WebIndia123 (news agency copy)",
+  "year": 2026,
+  "url": "https://news.webindia123.com/news/Articles/India/20260424/4443179.html",
+  "kind": "news report",
+  "where": "India",
+  "expect": [
+   "Heat Action Plan 2026",
+   "Heat Action Plan 2026 is being implemented through the Delhi Disaster Management Authority (DDMA)",
+   "more than 17 knowledge partners, including NGOs"
+  ],
+  "claims": [
+   "c-del-hap26"
+  ],
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-de-oi26",
+  "type": "source",
+  "keys": [
+   "de-oi26"
+  ],
+  "title": "Water ATMs, water coolers and 11,000 cooling points added in Delhi government's heatwave action plan",
+  "publisher": "Oneindia",
+  "year": 2026,
+  "url": "https://www.oneindia.com/new-delhi/water-atms-water-coolers-and-11-000-cooling-points-added-in-delhi-governments-heatwave-action-pl-8070079.html",
+  "kind": "news report",
+  "where": "India",
+  "expect": [
+   "cooling points",
+   "330 ambulances deployed for round-the-clock service",
+   "over 1,900 water coolers, and more than 11,000 cooling points are being installed"
+  ],
+  "claims": [
+   "c-del-points26"
+  ],
+  "archive": "https://web.archive.org/web/20260426112957/https://www.oneindia.com/new-delhi/water-atms-water-coolers-and-11-000-cooling-points-added-in-delhi-governments-heatwave-action-pl-8070079.html",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-de-bt26",
+  "type": "source",
+  "keys": [
+   "de-bt26"
+  ],
+  "title": "Cool roofs, misting systems, ORS for kids: all about Delhi's Heat Wave Action Plan 2026",
+  "publisher": "Business Today",
+  "year": 2026,
+  "url": "https://www.businesstoday.in/india/story/cool-roofs-misting-systems-ors-for-kids-all-about-delhi-cms-heat-wave-action-plan-2026-527509-2026-04-27",
+  "kind": "news report",
+  "where": "India",
+  "expect": [
+   "Cool Roof Policy",
+   "Cool Roof Policy 2026",
+   "High-pressure misting systems are being installed at bus stops",
+   "ORS support for schoolchildren",
+   "rest periods for construction workers"
+  ],
+  "claims": [
+   "c-del-roof26",
+   "c-del-ors26"
+  ],
+  "archive": "https://web.archive.org/web/20260428022042/https://www.businesstoday.in/india/story/cool-roofs-misting-systems-ors-for-kids-all-about-delhi-cms-heat-wave-action-plan-2026-527509-2026-04-27",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-de-asia",
+  "type": "source",
+  "keys": [
+   "de-asia"
+  ],
+  "title": "Delhi heat wave: rest for labourers and cooling under the Heat Wave Action Plan 2026",
+  "publisher": "Asianet Newsable",
+  "year": 2026,
+  "url": "https://newsable.asianetnews.com/india/delhi-heat-wave-cm-gupta-mandates-labour-break-deploys-cooling-articleshow-oxmgglk",
+  "kind": "news report",
+  "where": "India",
+  "expect": [
+   "Heat Wave Action Plan 2026",
+   "mandating a 1-4 PM rest for labourers"
+  ],
+  "claims": [
+   "c-del-rest26"
+  ],
+  "archive": "https://web.archive.org/web/20260516204343/https://newsable.asianetnews.com/india/delhi-heat-wave-cm-gupta-mandates-labour-break-deploys-cooling-articleshow-oxmgglk",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-de-dte",
+  "type": "source",
+  "keys": [
+   "de-dte"
+  ],
+  "title": "No time (and money) to cool: Delhi's vulnerable seek priority relief from rising heat",
+  "publisher": "Down To Earth",
+  "year": 2025,
+  "url": "https://www.downtoearth.org.in/climate-change/no-time-and-money-to-cool-delhis-vulnerable-seek-priority-relief-from-rising-heat",
+  "kind": "analysis",
+  "where": "India",
+  "expect": [
+   "heat stress",
+   "10 wards have 100 per cent of their area under heat stress",
+   "78 wards have more than 90 per cent of their area under heat stress"
+  ],
+  "claims": [
+   "c-del-wards"
+  ],
+  "archive": "https://web.archive.org/web/20260610031743/https://www.downtoearth.org.in/climate-change/no-time-and-money-to-cool-delhis-vulnerable-seek-priority-relief-from-rising-heat",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-de-leaf",
+  "type": "source",
+  "keys": [
+   "de-leaf"
+  ],
+  "title": "Auditing Delhi's Heat Action Plan: A Ground Study, Part II",
+  "publisher": "The Leaflet",
+  "year": 2026,
+  "url": "https://theleaflet.in/governance-and-policy/auditing-delhis-heat-action-plan-a-ground-study-part-ii",
+  "kind": "analysis",
+  "where": "India",
+  "expect": [
+   "cooling centres",
+   "ground-level and RTI audit",
+   "They are fixed cooling centres, the distribution of objects at those centres, and the rescheduling of outdoor work",
+   "informal, domestic and gig workers"
+  ],
+  "claims": [
+   "c-del-audit"
+  ],
+  "archive": "https://web.archive.org/web/20260921054000/https://theleaflet.in/governance-and-policy/auditing-delhis-heat-action-plan-a-ground-study-part-ii",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-mu-coolroof",
+  "type": "source",
+  "keys": [
+   "mu-coolroof"
+  ],
+  "title": "BMC to test cool roof paint on civic buildings to beat city's sweltering heat",
+  "publisher": "Free Press Journal",
+  "year": 2026,
+  "url": "https://www.freepressjournal.in/mumbai/mumbai-news-bmc-to-test-cool-roof-paint-on-civic-buildings-to-beat-citys-sweltering-heat-report",
+  "kind": "news report",
+  "where": "India",
+  "expect": [
+   "cool roof",
+   "applying solar reflective paint on rooftops",
+   "G/South ward",
+   "around 5 per cent"
+  ],
+  "claims": [
+   "c-mum-coolroof"
+  ],
+  "archive": "https://web.archive.org/web/20260331080016/https://www.freepressjournal.in/mumbai/mumbai-news-bmc-to-test-cool-roof-paint-on-civic-buildings-to-beat-citys-sweltering-heat-report",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-mu-cb27",
+  "type": "source",
+  "keys": [
+   "mu-cb27"
+  ],
+  "title": "BMC to release Rs 20,700 crore climate budget, focus on urban heat mitigation",
+  "publisher": "Free Press Journal",
+  "year": 2026,
+  "url": "https://www.freepressjournal.in/mumbai/mumbai-bmc-to-release-20700-crore-climate-budget-after-12-day-delay-focus-on-urban-heat-mitigation",
+  "kind": "news report",
+  "where": "India",
+  "expect": [
+   "Environment Budget",
+   "20,700 crore Environment Budget for FY 2026-27",
+   "focuses on urban heat mitigation, air pollution control and climate resilience",
+   "12-day delay"
+  ],
+  "claims": [
+   "c-mum-budget27"
+  ],
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-mu-unep",
+  "type": "source",
+  "keys": [
+   "mu-unep"
+  ],
+  "title": "India Scales Up Heat Resilience and Sustainable Cooling",
+  "publisher": "Cool Coalition (UNEP)",
+  "year": 2026,
+  "url": "https://coolcoalition.org/news/india-scales-heat-resilience-and-sustainable-cooling",
+  "kind": "news page",
+  "where": "India",
+  "expect": [
+   "Mumbai Metropolitan Region Development Authority",
+   "UNEP and the Mumbai Metropolitan Region Development Authority signed a Memorandum of Cooperation on urban heat mitigation",
+   "Thirty municipal corporations across Maharashtra joined Beat the Heat"
+  ],
+  "claims": [
+   "c-mum-unep",
+   "c-mum-btheat"
+  ],
+  "archive": "https://web.archive.org/web/20260308044529/https://coolcoalition.org/news/india-scales-heat-resilience-and-sustainable-cooling",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-mu-etv",
+  "type": "source",
+  "keys": [
+   "mu-etv"
+  ],
+  "title": "Heatwave alert across Maharashtra; yellow alert for Mumbai",
+  "publisher": "ETV Bharat",
+  "year": 2026,
+  "url": "https://www.etvbharat.com/en/state/heatwave-alert-across-maharashtra-yellow-alert-for-mumbai-amid-rising-temperatures-health-risks-enn26041702959",
+  "kind": "news report",
+  "where": "India",
+  "expect": [
+   "Heat Advisory",
+   "yellow alert for Mumbai",
+   "urged residents to take precautions amid rising temperatures and humidity",
+   "orders had been issued to all hospitals to remain on standby"
+  ],
+  "claims": [
+   "c-mum-advisory"
+  ],
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-mu-knock",
+  "type": "source",
+  "keys": [
+   "mu-knock"
+  ],
+  "title": "Mumbai hospitals and medical colleges prepare to tackle heat-stroke patients",
+  "publisher": "Knocksense",
+  "year": 2024,
+  "url": "https://www.knocksense.com/mumbai/mumbai-hospitals-medical-colleges-prepare-to-tackle-heat-stroke-patients-guidelines-released",
+  "kind": "news report",
+  "where": "India",
+  "expect": [
+   "heat-stroke",
+   "14 major hospitals, general hospitals and medical colleges will be equipped with two beds each, in air-conditioned rooms",
+   "Heat-stroke medicines will be available at 103"
+  ],
+  "claims": [
+   "c-mum-rooms"
+  ],
+  "archive": "https://web.archive.org/web/20260611164323/https://www.knocksense.com/mumbai/mumbai-hospitals-medical-colleges-prepare-to-tackle-heat-stroke-patients-guidelines-released/",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-mu-81",
+  "type": "source",
+  "keys": [
+   "mu-81"
+  ],
+  "title": "Mumbai heatwaves rise as city loses 81 per cent open land, experts urge Heat Action Plan",
+  "publisher": "Free Press Journal",
+  "year": 2026,
+  "url": "https://www.freepressjournal.in/mumbai/mumbai-heatwaves-rise-as-city-loses-81-per-cent-open-land-experts-urge-heat-action-plan-amid-growing-health-risks",
+  "kind": "news report",
+  "where": "India",
+  "expect": [
+   "Heat Action Plan",
+   "authorities are urged to implement a Heat Action Plan",
+   "Mumbai lost 81 per cent of its open land, 40 per cent green cover"
+  ],
+  "claims": [
+   "c-mum-hapcall"
+  ],
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-mu-glass",
+  "type": "source",
+  "keys": [
+   "mu-glass"
+  ],
+  "title": "A glass of water is no replacement for statutory heat-mitigation responsibility",
+  "publisher": "Free Press Journal",
+  "year": 2026,
+  "url": "https://www.freepressjournal.in/amp/analysis/a-glass-of-water-is-no-replacement-for-statutory-heat-mitigation-responsibility",
+  "kind": "opinion",
+  "where": "India",
+  "expect": [
+   "cooling shelters",
+   "calls for heat to be recognised as a disaster",
+   "statutory heat action plans",
+   "shade and cooling shelters as essential public infrastructure"
+  ],
+  "claims": [
+   "c-mum-statutory"
+  ],
+  "archive": "https://web.archive.org/web/20260605120839/https://www.freepressjournal.in/amp/analysis/a-glass-of-water-is-no-replacement-for-statutory-heat-mitigation-responsibility",
   "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  }
 ]

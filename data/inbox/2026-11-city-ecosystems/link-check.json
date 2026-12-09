@@ -82,9 +82,9 @@
    "SDRF": true
   },
   "https://www.downtoearth.org.in/climate-change/no-time-and-money-to-cool-delhis-vulnerable-seek-priority-relief-from-rising-heat": {
-   "Delhi Secretariat, Kashmere Gate ISBT and Anand Vihar ISBT": true,
-   "almost 76 per cent of Delhi": true,
-   "Matiala": true
+   "heat stress": true,
+   "10 wards have 100 per cent of their area under heat stress": true,
+   "78 wards have more than 90 per cent of their area under heat stress": true
   },
   "https://iifiir.org/en/news/india-delhi-government-unveils-its-heat-action-plan-hap-2025": {
    "21 April 2025": true,
@@ -282,6 +282,304 @@
    "Courage International": true,
    "305 migrant workers in Kathmandu": true,
    "46 percent": true
+  },
+  "https://www.mse.gov.sg/latest-news/press-release-heat-stress-advisory/": {
+   "Heat Stress Advisory": true,
+   "24 July 2023": true,
+   "Heat Stress Guidelines Expert Panel": true,
+   "myENV app": true
+  },
+  "https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-heat-stress-advisory-updates/": {
+   "Heat Stress Advisory": true,
+   "from 9 in 2023 to 27 today": true,
+   "heatwave response framework for healthcare institutions and eldercare facilities": true
+  },
+  "https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-heat-preparedness/": {
+   "Heat Resilience Policy Office": true,
+   "Heat Resilience Policy Office (HRPO) coordinates Singapore": true,
+   "Heat Resilience Action Plan": true,
+   "RIE2030 Heat Resilience R&D Programme": true
+  },
+  "https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-mercury-task-force-to-tackle-heatwave/": {
+   "Mercury Task Force": true,
+   "multi-agency heatwave response plan which is coordinated by the Mercury Task Force": true,
+   "opening of cooling centres islandwide": true,
+   "three consecutive days": true,
+   "This definition remains relevant in our current climate": true,
+   "at least 35 degree Celsius for three consecutive days": true,
+   "at least 29 degree Celsius": true
+  },
+  "https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-activation-and-locations-of-cooling-spaces/": {
+   "cooling centres": true,
+   "indoor sports halls": true,
+   "vulnerable individuals have priority access when centres reach their capacity": true,
+   "seniors living alone, low-income households, rental flat dwellers and outdoor workers": true
+  },
+  "https://www.mom.gov.sg/maintenance/heat-stress-measures-for-outdoor-work/": {
+   "Heat stress measures for outdoor work": true,
+   "Employers must implement the required heat stress measures": true,
+   "effective from 1 December 2026": true,
+   "hourly rest breaks of a minimum of 15 minutes": true,
+   "Acclimatise workers new to Singapore": true,
+   "Implement a buddy system": true,
+   "for heavy physical work activity when WBGT reaches 33": true
+  },
+  "https://www.tal.sg/wshc/media/announcements/2026/strengthening-workplace-preparedness-for-heat-stress": {
+   "heat stress": true,
+   "29 high heat stress days": true,
+   "up from 21 days in 2024": true,
+   "report diagnosed cases of heat illnesses": true
+  },
+  "https://mse.gov.sg/latest-news/adjournment-motion-on-building-a-heat-resilient-singapore": {
+   "heat-resilient Singapore": true,
+   "we have planted over 630,000 trees": true,
+   "we are studying the application of cool coatings": true,
+   "more openings along corridors in some older rental blocks": true
+  },
+  "https://www.ura.gov.sg/land-planning/master-plan/master-plan-2025/themes/strengthening-urban-resilience/a-cool-city-in-a-warming-world/": {
+   "A Cool City in a Warming World": true,
+   "Environmental modelling capabilities are part of Singapore": true,
+   "wind corridors which developers must protect": true
+  },
+  "https://www.ntu.edu.sg/hey/search-stories/detail/cool-paint": {
+   "Cool paint": true,
+   "applied to all existing HDB estates by 2030": true,
+   "reduced ambient temperatures by up to 2°C": true,
+   "used less electricity": true
+  },
+  "https://www.mindef.gov.sg/news-and-events/latest-releases/11jan23_fs/": {
+   "Heat Resilience and Performance Centre": true,
+   "tripartite partnership between the Singapore Armed Forces (SAF), the National University of Singapore (NUS) and DSO National Laboratories": true,
+   "living, working and training in rising ambient heat": true
+  },
+  "https://knowledgehub.clc.gov.sg/liveability-in-action/box-story--cooling-singapore/": {
+   "Cooling Singapore": true,
+   "launched in 2017": true,
+   "Digital Urban Climate Twin (DUCT)": true,
+   "up to 7°C": true
+  },
+  "https://www.nccs.gov.sg/singapores-climate-action/adaptation-efforts/response-to-rising-temperatures/": {
+   "National Heat Resilience Strategy": true,
+   "Implementing national-level cooling strategies to benefit all segments of our society": true
+  },
+  "https://www.preventionweb.net/publication/documents-and-publications/multi-stakeholder-approach-urban-heat-resilience-singapores": {
+   "urban heat resilience": false,
+   "whole-of-government coordination, science-policy partnerships, industry engagement, and community empowerment": false
+  },
+  "https://www.worldbank.org/en/news/press-release/2025/03/26/world-bank-and-bangkok-metropolitan-administration-highlight-ways-to-strengthen-resilience-amid-rising-heat-crisis": {
+   "Bangkok Metropolitan Administration": true,
+   "a new report by the World Bank and the Bangkok Metropolitan Administration (BMA) launched today": true,
+   "more than 2,300 heat-related deaths": true,
+   "44 billion baht in lost wages": true,
+   "a one-degree Celsius rise in Bangkok": true,
+   "Without sufficient intervention": true,
+   "opening more public locations as cooling centers": true
+  },
+  "https://www.worldbank.org/en/country/thailand/publication/shaping-a-cooler-bangkok-tackling-urban-heat-for-a-more-livable-city": {
+   "Shaping a Cooler Bangkok": true,
+   "more inclusive heat alerts": true,
+   "Heat Action Plan, heat-level-based alerts, and greening projects": true
+  },
+  "https://www.nationthailand.com/thailand/bangkok/40062234": {
+   "379 risk zones": true,
+   "379 heat-risk zones": true,
+   "three main aspects: Place, People, and Institution": true,
+   "four-level heat warning system, following the Ministry of Public Health": true
+  },
+  "https://www.nationthailand.com/thailand/bangkok/40063410": {
+   "BKK Cooling Spots": true,
+   "2,800 drinking water stations": true,
+   "110 cooling zones have been established across 48 major public parks": true,
+   "A total of 255": true,
+   "have been opened in 51 BMA schools, 10 vocational colleges, 68 health centres, and 50 district offices": true
+  },
+  "https://www.thailand.go.th/issue-focus-detail/bangkok-launches-304-cooling-centers-to-combat-extreme-heat": {
+   "Cooling Centers": true,
+   "Bangkok Launches 304 Cooling Centers": true,
+   "BKK Cooling Centers": true,
+   "services fully available from April 1, 2026": true
+  },
+  "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/07/bangkoks-cooling-centres-draw-59000-visitors-in-two-weeks-amid-extreme-heat": {
+   "cooling centres": true,
+   "BMA operates 313 cooling centres": true,
+   "272 heat relief points have also been set up in public parks, 15-minute parks and temples": true,
+   "cooling centres draw 59,000 visitors in two weeks": true
+  },
+  "https://www.eco-business.com/news/bangkok-opens-over-250-cooling-centres-as-extreme-heat-grips-thai-capital/": {
+   "cooling centres": true,
+   "opened 255": true,
+   "at all 50 district offices": true
+  },
+  "https://www.nationthailand.com/pr-news/40071201": {
+   "Heat Health Action Plan": true,
+   "Integrated and Evidence-Based Heat Health Action Plan": true,
+   "Asian Institute of Technology (AIT)": true,
+   "Partnership for Healthy Cities": true,
+   "will begin development of its Integrated and Evidence-Based Heat Health Action Plan": true
+  },
+  "https://news.mongabay.com/2025/06/as-tree-planting-gathers-pace-in-bangkok-urban-green-spaces-still-under-threat/": {
+   "One Million Trees": true,
+   "hit its million-tree target in mid-2024": true,
+   "10.5% drop in tree cover across the whole city": true,
+   "another million trees to be planted": true
+  },
+  "https://www.wiego.org/wp-content/uploads/2025/11/Too-Hot-to-Work-Heat-Impacts-on-Home-Based-Workers-and-Street-Vendors-in-Bangkok.pdf": {
+   "Bangkok": true,
+   "Nearly 80% of all workers surveyed reduced their hours due to heat": true,
+   "surveys with 1,026 workers": true,
+   "73% of street vendors and 80% of home-based workers reported heat-related illness": true,
+   "less than half of workers in our survey": true,
+   "Informal employment accounts for 42% of employment in Bangkok": true,
+   "HomeNet Thailand, in partnership with WIEGO, developed heat-health guidelines": true
+  },
+  "https://www.wiego.org/research-library-publications/climate-change-and-heat-stress-impacts-bangkok-thailand/": {
+   "HomeNet Thailand": true,
+   "HomeNet Thailand (HNT) in partnership with WIEGO": true
+  },
+  "https://www.undp.org/index%2Ephp/node/612251": {
+   "Working in a Hotter Bangkok": false,
+   "UNDP is working with the Bangkok Metropolitan Administration (BMA) to help the city prepare for extreme heat": false,
+   "How Insurance Can Protect Outdoor Workers": false
+  },
+  "https://onebillionresilient.org/hot-cities-chilled-economies-bangkok/": {
+   "Bangkok": true,
+   "Hot Cities, Chilled Economies": true,
+   "labor productivity losses could reach USD almost 16 billion": true
+  },
+  "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/03/16/thailand-warns-of-heatstroke-risk-amid-hot-season-after-21-deaths-recorded-in-2025": {
+   "heat-related deaths": true,
+   "recorded 21 heat-related deaths in 2025": true
+  },
+  "https://m.beritajakarta.id/en/read/60561/prioritize-residents-safety-jakarta-on-alert-for-extreme-heat": {
+   "extreme heat": false,
+   "instructed all regional apparatuses to act quickly in mitigating the impact of the extreme heat in Jakarta": false,
+   "Meteorology, Climatology, and Geophysics Agency (BMKG)": false,
+   "BPBD is expanding weather modification operations": false,
+   "Health Agency (Dinkes) has increased the readiness of healthcare facilities": false,
+   "distribute drinking water to vulnerable groups": false,
+   "Parks and City Forest Agency, in collaboration with the Environmental Agency, is accelerating tree planting and water mist spraying during peak heat hours": false,
+   "every school implements an emergency standard operating procedure for hot temperatures": false,
+   "112 service": false,
+   "JAKI app": false
+  },
+  "https://www.beritajakarta.id/en/read/151523/health-agency-urges-public-to-be-alert-for-extreme-hot-weather": {
+   "Health Agency": false,
+   "Jakarta Provincial Government through Health Agency has urged the public": false,
+   "vulnerable groups such as the elderly, children, and outdoor workers": false
+  },
+  "https://tirto.id/suhu-jakarta-tembus-356-derajat-pemprov-minta-warga-waspada-hsUN": {
+   "35,6 derajat": false,
+   "35,6 derajat Celsius di Stasiun Meteorologi Halim Perdanakusuma": false
+  },
+  "https://inp.polri.go.id/artikel/jakarta-governor-urges-vigilance-as-extreme-heat-grips-capital": {
+   "BMKG": true,
+   "advised Jakarta residents to take proactive measures against rising temperatures": true,
+   "public health facilities are fully prepared to assist those affected": true,
+   "prolonged exposure could lead to severe dehydration, heat exhaustion, and heatstroke": true,
+   "particularly for vulnerable groups like children and the elderly": true,
+   "limiting strenuous outdoor activities between 11 am and 3 pm": true
+  },
+  "https://www.frontiersin.org/journals/human-dynamics/articles/10.3389/fhumd.2023.1237515/full": {
+   "thermal justice": true,
+   "Living in a hot city: thermal justice through green open space provision": true,
+   "Research and Innovation Agency (BRIN)": true
+  },
+  "https://www.thejakartapost.com/indonesia/2023/10/22/lack-of-cooling-put-poorat-higher-risk-in-hotter-jakarta": {
+   "cooling devices": true,
+   "low-income neighborhoods in Jakarta, which tend to be extremely dense, had become heat islands": true,
+   "informal workers tended to cool themselves by sitting on a house or shop terrace or coming to the nearest park": true
+  },
+  "https://www.iied.org/10721iied": {
+   "Bandar Lampung": true,
+   "UHI is present in both Jakarta and Bandar Lampung": true,
+   "community vulnerability to UHI impacts": true
+  },
+  "https://repository.tudelft.nl/record/uuid:58f3c7fe-bcb1-42f2-bfbf-d1f571021c5e": {
+   "Informal settlements": true,
+   "Enhancing Collaborative Governance for Urban Heat Island Adaptation in Jakarta": true
+  },
+  "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/26/jakarta-playgrounds-too-hot-for-play-experts-urge-rethink-in-design": {
+   "playground": true,
+   "offer little to no shade": true,
+   "WRI Indonesia": true,
+   "increases the risk of heat stress": true
+  },
+  "https://www.thejakartapost.com/indonesia/2026/04/27/outdoor-workers-face-rising-health-risks-amid-dry-season": {
+   "outdoor": true,
+   "ojol (online motorcycle transportation) drivers": true,
+   "projected to be longer and drier due to El Ni": true
+  },
+  "https://ddma.delhi.gov.in/sites/default/files/ddma/generic_multiple_files/hap_delhi_21.4.25_3.pdf": {
+   "Heat Action Plan": true,
+   "Integrating Heat Health Early Warning Systems is also a key component": true,
+   "Nodal Officer for State": true,
+   "Nodal Officer for Municipal Corporation (MCD)": true
+  },
+  "https://news.webindia123.com/news/Articles/India/20260424/4443179.html": {
+   "Heat Action Plan 2026": true,
+   "Heat Action Plan 2026 is being implemented through the Delhi Disaster Management Authority (DDMA)": true,
+   "more than 17 knowledge partners, including NGOs": true
+  },
+  "https://www.oneindia.com/new-delhi/water-atms-water-coolers-and-11-000-cooling-points-added-in-delhi-governments-heatwave-action-pl-8070079.html": {
+   "cooling points": true,
+   "330 ambulances deployed for round-the-clock service": true,
+   "over 1,900 water coolers, and more than 11,000 cooling points are being installed": true
+  },
+  "https://www.businesstoday.in/india/story/cool-roofs-misting-systems-ors-for-kids-all-about-delhi-cms-heat-wave-action-plan-2026-527509-2026-04-27": {
+   "Cool Roof Policy": true,
+   "Cool Roof Policy 2026": true,
+   "High-pressure misting systems are being installed at bus stops": true,
+   "ORS support for schoolchildren": true,
+   "rest periods for construction workers": true
+  },
+  "https://newsable.asianetnews.com/india/delhi-heat-wave-cm-gupta-mandates-labour-break-deploys-cooling-articleshow-oxmgglk": {
+   "Heat Wave Action Plan 2026": true,
+   "mandating a 1-4 PM rest for labourers": true
+  },
+  "https://theleaflet.in/governance-and-policy/auditing-delhis-heat-action-plan-a-ground-study-part-ii": {
+   "cooling centres": true,
+   "ground-level and RTI audit": true,
+   "They are fixed cooling centres, the distribution of objects at those centres, and the rescheduling of outdoor work": true,
+   "informal, domestic and gig workers": true
+  },
+  "https://www.freepressjournal.in/mumbai/mumbai-news-bmc-to-test-cool-roof-paint-on-civic-buildings-to-beat-citys-sweltering-heat-report": {
+   "cool roof": true,
+   "applying solar reflective paint on rooftops": true,
+   "G/South ward": true,
+   "around 5 per cent": true
+  },
+  "https://www.freepressjournal.in/mumbai/mumbai-bmc-to-release-20700-crore-climate-budget-after-12-day-delay-focus-on-urban-heat-mitigation": {
+   "Environment Budget": true,
+   "20,700 crore Environment Budget for FY 2026-27": true,
+   "focuses on urban heat mitigation, air pollution control and climate resilience": true,
+   "12-day delay": true
+  },
+  "https://coolcoalition.org/news/india-scales-heat-resilience-and-sustainable-cooling": {
+   "Mumbai Metropolitan Region Development Authority": false,
+   "UNEP and the Mumbai Metropolitan Region Development Authority signed a Memorandum of Cooperation on urban heat mitigation": false,
+   "Thirty municipal corporations across Maharashtra joined Beat the Heat": false
+  },
+  "https://www.etvbharat.com/en/state/heatwave-alert-across-maharashtra-yellow-alert-for-mumbai-amid-rising-temperatures-health-risks-enn26041702959": {
+   "Heat Advisory": true,
+   "yellow alert for Mumbai": true,
+   "urged residents to take precautions amid rising temperatures and humidity": true,
+   "orders had been issued to all hospitals to remain on standby": true
+  },
+  "https://www.knocksense.com/mumbai/mumbai-hospitals-medical-colleges-prepare-to-tackle-heat-stroke-patients-guidelines-released": {
+   "heat-stroke": true,
+   "14 major hospitals, general hospitals and medical colleges will be equipped with two beds each, in air-conditioned rooms": true,
+   "Heat-stroke medicines will be available at 103": true
+  },
+  "https://www.freepressjournal.in/mumbai/mumbai-heatwaves-rise-as-city-loses-81-per-cent-open-land-experts-urge-heat-action-plan-amid-growing-health-risks": {
+   "Heat Action Plan": true,
+   "authorities are urged to implement a Heat Action Plan": true,
+   "Mumbai lost 81 per cent of its open land, 40 per cent green cover": true
+  },
+  "https://www.freepressjournal.in/amp/analysis/a-glass-of-water-is-no-replacement-for-statutory-heat-mitigation-responsibility": {
+   "cooling shelters": true,
+   "calls for heat to be recognised as a disaster": true,
+   "statutory heat action plans": true,
+   "shade and cooling shelters as essential public infrastructure": true
   }
  },
  "https://www.downtoearth.org.in/climate-change/beyond-the-thermometer-ahmedabad-uses-cool-roofs-misting-bus-stops-heat-insurance-for-climate-resilience": "OK",
@@ -324,5 +622,56 @@
  "https://kathmandupost.com/money/2026/07/30/extreme-heat-threatens-nepal-s-economy-as-warming-accelerates": "OK",
  "https://asianews.network/?p=277129": "BLOCKED",
  "https://www.ijurr.org/spotlight-on/extreme-heat/why-focus-on-heat-a-silent-disaster-unfolding-in-nepal/": "OK",
- "https://kathmandupost.com/money/2026/05/28/adverse-weather-adds-to-informal-workers-stress-in-kathmandu": "OK"
+ "https://kathmandupost.com/money/2026/05/28/adverse-weather-adds-to-informal-workers-stress-in-kathmandu": "OK",
+ "https://www.mse.gov.sg/latest-news/press-release-heat-stress-advisory/": "OK",
+ "https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-heat-stress-advisory-updates/": "OK",
+ "https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-heat-preparedness/": "OK",
+ "https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-mercury-task-force-to-tackle-heatwave/": "OK",
+ "https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-activation-and-locations-of-cooling-spaces/": "OK",
+ "https://www.mom.gov.sg/maintenance/heat-stress-measures-for-outdoor-work/": "OK",
+ "https://www.tal.sg/wshc/media/announcements/2026/strengthening-workplace-preparedness-for-heat-stress": "OK",
+ "https://mse.gov.sg/latest-news/adjournment-motion-on-building-a-heat-resilient-singapore": "REDIRECT",
+ "https://www.ura.gov.sg/land-planning/master-plan/master-plan-2025/themes/strengthening-urban-resilience/a-cool-city-in-a-warming-world/": "OK",
+ "https://www.ntu.edu.sg/hey/search-stories/detail/cool-paint": "OK",
+ "https://www.mindef.gov.sg/news-and-events/latest-releases/11jan23_fs/": "OK",
+ "https://knowledgehub.clc.gov.sg/liveability-in-action/box-story--cooling-singapore/": "OK",
+ "https://www.nccs.gov.sg/singapores-climate-action/adaptation-efforts/response-to-rising-temperatures/": "OK",
+ "https://www.preventionweb.net/publication/documents-and-publications/multi-stakeholder-approach-urban-heat-resilience-singapores": "BLOCKED",
+ "https://www.worldbank.org/en/news/press-release/2025/03/26/world-bank-and-bangkok-metropolitan-administration-highlight-ways-to-strengthen-resilience-amid-rising-heat-crisis": "OK",
+ "https://www.worldbank.org/en/country/thailand/publication/shaping-a-cooler-bangkok-tackling-urban-heat-for-a-more-livable-city": "OK",
+ "https://www.nationthailand.com/thailand/bangkok/40062234": "OK",
+ "https://www.nationthailand.com/thailand/bangkok/40063410": "OK",
+ "https://www.thailand.go.th/issue-focus-detail/bangkok-launches-304-cooling-centers-to-combat-extreme-heat": "OK",
+ "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/07/bangkoks-cooling-centres-draw-59000-visitors-in-two-weeks-amid-extreme-heat": "OK",
+ "https://www.eco-business.com/news/bangkok-opens-over-250-cooling-centres-as-extreme-heat-grips-thai-capital/": "OK",
+ "https://www.nationthailand.com/pr-news/40071201": "OK",
+ "https://news.mongabay.com/2025/06/as-tree-planting-gathers-pace-in-bangkok-urban-green-spaces-still-under-threat/": "OK",
+ "https://www.wiego.org/wp-content/uploads/2025/11/Too-Hot-to-Work-Heat-Impacts-on-Home-Based-Workers-and-Street-Vendors-in-Bangkok.pdf": "OK",
+ "https://www.wiego.org/research-library-publications/climate-change-and-heat-stress-impacts-bangkok-thailand/": "OK",
+ "https://www.undp.org/index%2Ephp/node/612251": "BLOCKED",
+ "https://onebillionresilient.org/hot-cities-chilled-economies-bangkok/": "OK",
+ "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/03/16/thailand-warns-of-heatstroke-risk-amid-hot-season-after-21-deaths-recorded-in-2025": "OK",
+ "https://m.beritajakarta.id/en/read/60561/prioritize-residents-safety-jakarta-on-alert-for-extreme-heat": "FAIL",
+ "https://www.beritajakarta.id/en/read/151523/health-agency-urges-public-to-be-alert-for-extreme-hot-weather": "FAIL",
+ "https://tirto.id/suhu-jakarta-tembus-356-derajat-pemprov-minta-warga-waspada-hsUN": "BLOCKED",
+ "https://inp.polri.go.id/artikel/jakarta-governor-urges-vigilance-as-extreme-heat-grips-capital": "OK",
+ "https://www.frontiersin.org/journals/human-dynamics/articles/10.3389/fhumd.2023.1237515/full": "OK",
+ "https://www.thejakartapost.com/indonesia/2023/10/22/lack-of-cooling-put-poorat-higher-risk-in-hotter-jakarta": "OK",
+ "https://www.iied.org/10721iied": "OK",
+ "https://repository.tudelft.nl/record/uuid:58f3c7fe-bcb1-42f2-bfbf-d1f571021c5e": "OK",
+ "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/26/jakarta-playgrounds-too-hot-for-play-experts-urge-rethink-in-design": "OK",
+ "https://www.thejakartapost.com/indonesia/2026/04/27/outdoor-workers-face-rising-health-risks-amid-dry-season": "OK",
+ "https://ddma.delhi.gov.in/sites/default/files/ddma/generic_multiple_files/hap_delhi_21.4.25_3.pdf": "OK",
+ "https://news.webindia123.com/news/Articles/India/20260424/4443179.html": "OK",
+ "https://www.oneindia.com/new-delhi/water-atms-water-coolers-and-11-000-cooling-points-added-in-delhi-governments-heatwave-action-pl-8070079.html": "OK",
+ "https://www.businesstoday.in/india/story/cool-roofs-misting-systems-ors-for-kids-all-about-delhi-cms-heat-wave-action-plan-2026-527509-2026-04-27": "OK",
+ "https://newsable.asianetnews.com/india/delhi-heat-wave-cm-gupta-mandates-labour-break-deploys-cooling-articleshow-oxmgglk": "OK",
+ "https://theleaflet.in/governance-and-policy/auditing-delhis-heat-action-plan-a-ground-study-part-ii": "OK",
+ "https://www.freepressjournal.in/mumbai/mumbai-news-bmc-to-test-cool-roof-paint-on-civic-buildings-to-beat-citys-sweltering-heat-report": "OK",
+ "https://www.freepressjournal.in/mumbai/mumbai-bmc-to-release-20700-crore-climate-budget-after-12-day-delay-focus-on-urban-heat-mitigation": "OK",
+ "https://coolcoalition.org/news/india-scales-heat-resilience-and-sustainable-cooling": "BLOCKED",
+ "https://www.etvbharat.com/en/state/heatwave-alert-across-maharashtra-yellow-alert-for-mumbai-amid-rising-temperatures-health-risks-enn26041702959": "OK",
+ "https://www.knocksense.com/mumbai/mumbai-hospitals-medical-colleges-prepare-to-tackle-heat-stroke-patients-guidelines-released": "OK",
+ "https://www.freepressjournal.in/mumbai/mumbai-heatwaves-rise-as-city-loses-81-per-cent-open-land-experts-urge-heat-action-plan-amid-growing-health-risks": "OK",
+ "https://www.freepressjournal.in/amp/analysis/a-glass-of-water-is-no-replacement-for-statutory-heat-mitigation-responsibility": "OK"
 }

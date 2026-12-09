@@ -232,6 +232,8 @@ If something is missing or not quite right, [please tell us](https://beattheheat
 
 [Singapore’s heat rules for outdoor work](https://beattheheat.asia/worked-plans/#singapore) (Singapore, 2023 onwards)
 
+City deep dive[Singapore: who is doing what about heat?](https://beattheheat.asia/cities/singapore/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
+
 ## Already at work here
 
 - [National Environment Agency, Singapore](https://www.nea.gov.sg/media/news/news/index/new-heat-stress-advisory-launched-to-guide-public-on-minimising-risk-of-heat-related-illnesses): Issues public heat stress advisories through myENV and weather services, so people can adjust outdoor activity as heat rises.

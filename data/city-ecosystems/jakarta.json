@@ -1,0 +1,532 @@
+{
+ "schema": 1,
+ "id": "jakarta",
+ "name": "Jakarta",
+ "aliases": [],
+ "country": "Indonesia",
+ "slug": "who-is-doing-what",
+ "title": "Jakarta: who is doing what about heat?",
+ "batch": "city-ecosystems",
+ "claim_scope": "Jakarta",
+ "researched": "2026-12-09",
+ "scope": "Organisations and activities identified in public sources, read on 9 December 2026. It is not a complete list of everyone working on heat in Jakarta, and no organisation was contacted.",
+ "coalition": null,
+ "orientation": [
+  {
+   "text": "Jakarta's provincial government responds to heat episode by episode. In March 2026, after a heatwave forecast, the governor advised residents and said health facilities were ready, and the Health Office warned of heat illness; earlier measures described in October 2025 could not be read by the source check. No standing city heat action plan was found in the pages read. Researchers have shown that heat falls hardest on dense low-income neighbourhoods, and reporting points to outdoor workers and children's playgrounds.",
+   "claims": [
+    "c-jk-gov26",
+    "c-jk-hw26",
+    "c-jk-lowinc",
+    "c-jk-play",
+    "c-jk-ojol"
+   ]
+  }
+ ],
+ "themes": [
+  [
+   "risk",
+   "Risk intelligence and early warning"
+  ],
+  [
+   "health",
+   "Health and care"
+  ],
+  [
+   "nature",
+   "Nature-based cooling"
+  ],
+  [
+   "schools",
+   "Schools and children"
+  ],
+  [
+   "equity",
+   "Low-income neighbourhoods and workers"
+  ]
+ ],
+ "orgs": [
+  {
+   "aliases": [
+    "BRIN"
+   ],
+   "unknowns": [],
+   "outside": null,
+   "id": "brin",
+   "network": null,
+   "name": "National Research and Innovation Agency (BRIN) and co-authors",
+   "type": "research",
+   "based": "Jakarta",
+   "summary": "Co-authored a 2023 study of thermal justice and green open space in Jakarta.",
+   "summary_claims": [
+    "c-jk-justice"
+   ],
+   "site": "https://www.brin.go.id/",
+   "coalition": null,
+   "activities": [
+    "jk-justice"
+   ]
+  },
+  {
+   "aliases": [
+    "IIED"
+   ],
+   "unknowns": [],
+   "outside": null,
+   "id": "iied",
+   "network": "iied",
+   "name": "International Institute for Environment and Development (IIED)",
+   "type": "research",
+   "based": "International",
+   "summary": "Published a working paper finding an urban heat island in Jakarta and Bandar Lampung.",
+   "summary_claims": [
+    "c-jk-iied"
+   ],
+   "site": "https://www.iied.org/",
+   "coalition": null,
+   "activities": [
+    "jk-uhi"
+   ]
+  },
+  {
+   "aliases": [],
+   "unknowns": [],
+   "outside": null,
+   "id": "tud",
+   "network": null,
+   "name": "TU Delft",
+   "type": "research",
+   "based": "International",
+   "summary": "A 2025 thesis on collaborative governance for heat in Jakarta's informal settlements.",
+   "summary_claims": [
+    "c-jk-tud"
+   ],
+   "site": "https://www.tudelft.nl/",
+   "coalition": null,
+   "activities": [
+    "jk-informal"
+   ]
+  },
+  {
+   "aliases": [
+    "WRI"
+   ],
+   "unknowns": [],
+   "outside": null,
+   "id": "wri",
+   "network": null,
+   "name": "WRI Indonesia",
+   "type": "research",
+   "based": "Jakarta",
+   "summary": "Warned of a rising risk of heat stress, in reporting on unshaded playgrounds.",
+   "summary_claims": [
+    "c-jk-play"
+   ],
+   "site": "https://wri-indonesia.org/",
+   "coalition": null,
+   "activities": [
+    "jk-play"
+   ]
+  }
+ ],
+ "authorities": [
+  {
+   "aliases": [
+    "Pemprov DKI"
+   ],
+   "id": "dki",
+   "network": "jakartaprovincialgovernm",
+   "name": "Jakarta Provincial Government",
+   "role": "Directs the cross-agency response to heat episodes and issues advice to residents.",
+   "claims": [
+    "c-jk-gov26"
+   ]
+  },
+  {
+   "aliases": [
+    "Dinkes"
+   ],
+   "id": "dinkes",
+   "network": null,
+   "name": "Jakarta Health Agency",
+   "role": "Prepares health facilities and warns the public, naming the elderly, children and outdoor workers as vulnerable.",
+   "claims": [
+    "c-jk-hw26"
+   ]
+  },
+  {
+   "aliases": [
+    "BPBD"
+   ],
+   "id": "bpbd",
+   "network": null,
+   "name": "Jakarta Regional Disaster Management Agency",
+   "role": "Runs weather modification operations with BMKG.",
+   "claims": [
+    "c-jk-weather"
+   ]
+  },
+  {
+   "aliases": [
+    "BMKG"
+   ],
+   "id": "bmkg",
+   "network": "bmkgindonesia",
+   "name": "Meteorology, Climatology, and Geophysics Agency (BMKG)",
+   "role": "Records temperatures and forecasts heat.",
+   "claims": [
+    "c-jk-gov26"
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "collaborators": [
+    [
+     "dinkes",
+     "public warning on heat illness"
+    ],
+    [
+     "bmkg",
+     "heatwave forecast"
+    ]
+   ],
+   "people": [
+    "Older people",
+    "Children",
+    "Outdoor workers"
+   ],
+   "start": "2026-03",
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {
+    "mentioned": "Children and the elderly are named as vulnerable; commuters and outdoor workers are named in the report."
+   },
+   "related": [],
+   "lead": "dki",
+   "season": "March 2026",
+   "evidence": "own",
+   "last": "2026-03",
+   "id": "jk-advisory26",
+   "title": "Heat advisory, March 2026",
+   "desc": "After a BMKG heatwave forecast, the governor advised residents to take measures against rising temperatures and said public health facilities were fully prepared. The Health Office warned of dehydration, heat exhaustion and heatstroke, particularly for children and the elderly, and authorities recommended limiting strenuous outdoor activity between 11 am and 3 pm.",
+   "place": "Jakarta",
+   "precision": "city",
+   "status": "announced",
+   "themes": [
+    "risk",
+    "health"
+   ],
+   "claims": [
+    "c-jk-gov26",
+    "c-jk-hw26",
+    "c-jk-hours"
+   ]
+  },
+  {
+   "collaborators": [
+    [
+     "dinkes",
+     "health readiness and public warnings"
+    ],
+    [
+     "bpbd",
+     "weather modification"
+    ],
+    [
+     "bmkg",
+     "temperature records and forecasts"
+    ]
+   ],
+   "people": [
+    "Older people",
+    "Children",
+    "Outdoor workers"
+   ],
+   "start": null,
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {
+    "mentioned": "The elderly, children and outdoor workers are named as vulnerable."
+   },
+   "related": [],
+   "lead": "dki",
+   "season": "October 2025",
+   "evidence": "own",
+   "last": "2025-10",
+   "id": "jk-response",
+   "title": "Cross-agency response, October 2025",
+   "desc": "In October 2025 the governor instructed all agencies to act quickly; the provincial government described health facility readiness, drinking water for vulnerable groups, weather modification with BMKG, and advice through the JAKI app and the 112 service.",
+   "place": "Jakarta",
+   "precision": "city",
+   "status": "announced",
+   "themes": [
+    "risk",
+    "health"
+   ],
+   "claims": [
+    "c-jk-alert",
+    "c-jk-weather",
+    "c-jk-health",
+    "c-jk-channels"
+   ]
+  },
+  {
+   "collaborators": [],
+   "people": [],
+   "start": null,
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [],
+   "lead": "dki",
+   "season": "October 2025",
+   "evidence": "own",
+   "last": "2025-10",
+   "id": "jk-green",
+   "title": "Tree planting and water mist in peak heat",
+   "desc": "The Parks and City Forest Agency, with the Environmental Agency, said it was accelerating tree planting and water mist spraying during peak heat hours.",
+   "place": "Jakarta",
+   "precision": "city",
+   "status": "not_stated",
+   "themes": [
+    "nature"
+   ],
+   "claims": [
+    "c-jk-green"
+   ]
+  },
+  {
+   "collaborators": [],
+   "people": [
+    "Children"
+   ],
+   "start": null,
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [],
+   "lead": "dki",
+   "season": "October 2025",
+   "evidence": "own",
+   "last": "2025-10",
+   "id": "jk-schools",
+   "title": "Hot-weather procedure in schools",
+   "desc": "The Education Agency asked every school to apply an emergency procedure for hot temperatures, including regulating outdoor activities.",
+   "place": "Every school",
+   "precision": "city",
+   "status": "announced",
+   "themes": [
+    "schools"
+   ],
+   "claims": [
+    "c-jk-schools"
+   ]
+  },
+  {
+   "collaborators": [],
+   "people": [
+    "Low-income households",
+    "Informal workers"
+   ],
+   "start": "2023",
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [],
+   "lead": "brin",
+   "season": null,
+   "evidence": "both",
+   "last": "2023-10",
+   "id": "jk-justice",
+   "title": "Thermal justice and green open space",
+   "desc": "A study of urban heat and green open space in Jakarta and how green space contributes to thermal justice. Dense low-income neighbourhoods had become heat islands; residents lacked access to cooling devices, and informal workers cooled off on terraces or in the nearest park.",
+   "place": "Jakarta",
+   "precision": "city",
+   "status": "completed",
+   "themes": [
+    "equity",
+    "nature"
+   ],
+   "claims": [
+    "c-jk-justice",
+    "c-jk-lowinc"
+   ]
+  },
+  {
+   "collaborators": [],
+   "people": [],
+   "start": null,
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [],
+   "lead": "iied",
+   "season": null,
+   "evidence": "own",
+   "last": "2015",
+   "id": "jk-uhi",
+   "title": "Earlier background: urban heat island vulnerability study",
+   "desc": "An earlier (2015) working paper, before the period this profile covers, comparing Jakarta and Bandar Lampung. It found an urban heat island in both and looked at community vulnerability and adaptation.",
+   "place": "Jakarta",
+   "precision": "city",
+   "status": "completed",
+   "themes": [
+    "risk",
+    "equity"
+   ],
+   "claims": [
+    "c-jk-iied"
+   ]
+  },
+  {
+   "collaborators": [],
+   "people": [
+    "Informal settlement residents"
+   ],
+   "start": "2025",
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [],
+   "lead": "tud",
+   "season": null,
+   "evidence": "own",
+   "last": "2025-06",
+   "id": "jk-informal",
+   "title": "Governance for heat in informal settlements",
+   "desc": "A 2025 thesis examining collaborative governance for heat island adaptation in Jakarta's informal settlements.",
+   "place": "Informal settlements",
+   "precision": "neighbourhoods",
+   "status": "completed",
+   "themes": [
+    "equity"
+   ],
+   "claims": [
+    "c-jk-tud"
+   ]
+  },
+  {
+   "collaborators": [],
+   "people": [
+    "Children"
+   ],
+   "start": null,
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [],
+   "lead": "wri",
+   "season": null,
+   "evidence": "independent",
+   "last": "2026-08",
+   "id": "jk-play",
+   "title": "Unshaded playgrounds",
+   "desc": "Reporting found many outdoor playgrounds offer little to no shade; WRI Indonesia warned of a rising risk of heat stress.",
+   "place": "Public playgrounds",
+   "precision": "sites",
+   "status": "not_stated",
+   "themes": [
+    "schools",
+    "nature"
+   ],
+   "claims": [
+    "c-jk-play"
+   ]
+  },
+  {
+   "collaborators": [],
+   "people": [
+    "Outdoor workers",
+    "App-based drivers"
+   ],
+   "start": null,
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [],
+   "lead": null,
+   "season": null,
+   "evidence": "independent",
+   "last": "2026-04",
+   "id": "jk-ojol",
+   "title": "Outdoor workers in the dry season",
+   "desc": "Reporting described rising heat risks for outdoor workers, including ojol (app-based motorcycle) drivers, ahead of a dry season expected to be longer because of El Niño.",
+   "place": "Jakarta",
+   "precision": "city",
+   "status": "not_stated",
+   "themes": [
+    "equity"
+   ],
+   "claims": [
+    "c-jk-ojol"
+   ]
+  }
+ ],
+ "extra_orgs": [],
+ "tools": [],
+ "money": [],
+ "timeline": [
+  {
+   "date": "2023-10",
+   "kind": "event",
+   "text": "A study finds dense low-income neighbourhoods have become heat islands.",
+   "claims": [
+    "c-jk-lowinc"
+   ]
+  },
+  {
+   "date": "2025-10",
+   "kind": "plan",
+   "text": "The governor instructs all agencies to act on extreme heat.",
+   "claims": [
+    "c-jk-alert"
+   ]
+  },
+  {
+   "date": "2026-03",
+   "kind": "event",
+   "text": "After a BMKG heatwave forecast, the governor advises residents and the Health Office warns of heat illness.",
+   "claims": [
+    "c-jk-gov26",
+    "c-jk-hw26"
+   ]
+  }
+ ],
+ "gaps": [
+  "Whether Jakarta has a standing heat action plan; none was found in the pages that could be read.",
+  "Cooling centres or public cool spaces; none was found in the sources read.",
+  "Heat in the provincial budget.",
+  "What the measures of October 2025 delivered.",
+  "Several pages (a C40 fact sheet and two Indonesian news reports) refused automated readers, so the record is thinner than the public record may be.",
+  "Indonesian-language sources were read only in part."
+ ],
+ "contradictions": [],
+ "start_here": [
+  {
+   "who": "A provincial team",
+   "text": "The March 2026 advisory names who warns and who treats in an episode; a standing plan could start from it.",
+   "ref": [
+    "jk-advisory26"
+   ]
+  },
+  {
+   "who": "A researcher or funder",
+   "text": "The thermal justice study shows where heat falls hardest.",
+   "ref": [
+    "jk-justice"
+   ]
+  }
+ ],
+ "method_note": "Sources were found by web search in English, following the research playbook in plan-2026-12.md; local-language sources were searched only in part. Where a source could not be read, nothing rests on it.",
+ "signals": []
+}

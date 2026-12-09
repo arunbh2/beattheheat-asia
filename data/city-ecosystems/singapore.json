@@ -1,0 +1,601 @@
+{
+ "schema": 1,
+ "id": "singapore",
+ "name": "Singapore",
+ "aliases": [],
+ "country": "Singapore",
+ "slug": "who-is-doing-what",
+ "title": "Singapore: who is doing what about heat?",
+ "batch": "city-ecosystems",
+ "claim_scope": "Singapore",
+ "researched": "2026-12-09",
+ "scope": "Organisations and activities identified in public sources, read on 9 December 2026. It is not a complete list of everyone working on heat in Singapore, and no organisation was contacted.",
+ "coalition": null,
+ "orientation": [
+  {
+   "text": "Singapore runs heat work as a whole-of-government strategy: a policy office coordinates a national strategy and an action plan in preparation, a task force runs the heatwave response, and a heat stress advisory based on Wet Bulb Globe Temperature feeds rules for schools, health care and workplaces. Research centres model the city's heat and study how people live, work and train in it.",
+   "claims": [
+    "c-sg-strategy",
+    "c-sg-hrpo",
+    "c-sg-mercury",
+    "c-sg-hsa",
+    "c-sg-sector",
+    "c-sg-mom"
+   ]
+  }
+ ],
+ "themes": [
+  [
+   "gov",
+   "Strategy and coordination"
+  ],
+  [
+   "risk",
+   "Risk intelligence and early warning"
+  ],
+  [
+   "health",
+   "Health and care"
+  ],
+  [
+   "workers",
+   "Worker and livelihood protection"
+  ],
+  [
+   "buildings",
+   "Buildings, shade and public space"
+  ],
+  [
+   "science",
+   "Research and modelling"
+  ]
+ ],
+ "orgs": [
+  {
+   "aliases": [
+    "HRPC"
+   ],
+   "unknowns": [],
+   "outside": null,
+   "id": "nushrpc",
+   "network": "nushrpc",
+   "name": "Heat Resilience and Performance Centre, NUS Medicine",
+   "type": "research",
+   "based": "Singapore",
+   "summary": "Formed by the Singapore Armed Forces, NUS and DSO National Laboratories to study living, working and training in heat.",
+   "summary_claims": [
+    "c-sg-hrpc"
+   ],
+   "site": "https://medicine.nus.edu.sg/hrpc/",
+   "coalition": null,
+   "activities": [
+    "sg-hrpc"
+   ]
+  },
+  {
+   "aliases": [
+    "Cooling Singapore"
+   ],
+   "unknowns": [
+    "Which agencies use the twin in decisions, and how."
+   ],
+   "outside": null,
+   "id": "sec",
+   "network": "singaporeethcentre",
+   "name": "Singapore-ETH Centre (Cooling Singapore)",
+   "type": "research",
+   "based": "Singapore",
+   "summary": "Runs Cooling Singapore, which built the Digital Urban Climate Twin to test heat management strategies.",
+   "summary_claims": [
+    "c-sg-cs"
+   ],
+   "site": "https://sec.ethz.ch/",
+   "coalition": null,
+   "activities": [
+    "sg-duct"
+   ]
+  },
+  {
+   "aliases": [
+    "NTU"
+   ],
+   "unknowns": [],
+   "outside": null,
+   "id": "ntu",
+   "network": null,
+   "name": "Nanyang Technological University",
+   "type": "research",
+   "based": "Singapore",
+   "summary": "Reports the results of a cool paint pilot in Tampines that is to be extended to all HDB estates.",
+   "summary_claims": [
+    "c-sg-paint"
+   ],
+   "site": "https://www.ntu.edu.sg/",
+   "coalition": null,
+   "activities": [
+    "sg-paint"
+   ]
+  },
+  {
+   "aliases": [
+    "GHHIN"
+   ],
+   "unknowns": [],
+   "outside": null,
+   "id": "ghhin",
+   "network": null,
+   "name": "Global Heat Health Information Network",
+   "type": "network",
+   "based": "International",
+   "summary": "Published a 2026 report on Singapore's multi-stakeholder approach to urban heat.",
+   "summary_claims": [
+    "c-sg-report"
+   ],
+   "site": "https://ghhin.org/",
+   "coalition": null,
+   "activities": [
+    "sg-strategy"
+   ]
+  }
+ ],
+ "authorities": [
+  {
+   "aliases": [
+    "MSE"
+   ],
+   "id": "mse",
+   "network": "ministryofsustainability",
+   "name": "Ministry of Sustainability and the Environment",
+   "role": "Hosts the Heat Resilience Policy Office, which coordinates the National Heat Resilience Strategy; launched the Heat Stress Advisory with NEA.",
+   "claims": [
+    "c-sg-hrpo",
+    "c-sg-hsa"
+   ]
+  },
+  {
+   "aliases": [
+    "NEA",
+    "MSS"
+   ],
+   "id": "nea",
+   "network": "nea",
+   "name": "National Environment Agency (with the Meteorological Service Singapore)",
+   "role": "Issues the Heat Stress Advisory and the heatwave forecasts that activate the response plan.",
+   "claims": [
+    "c-sg-hsa",
+    "c-sg-mercury"
+   ]
+  },
+  {
+   "aliases": [
+    "MOM"
+   ],
+   "id": "mom",
+   "network": "mom",
+   "name": "Ministry of Manpower",
+   "role": "Sets the heat stress measures employers apply by WBGT band.",
+   "claims": [
+    "c-sg-mom"
+   ]
+  },
+  {
+   "aliases": [
+    "WSH Council"
+   ],
+   "id": "wshc",
+   "network": "workplacesafetyandhealth",
+   "name": "Workplace Safety and Health Council",
+   "role": "Reports high heat stress days and reminds employers to report heat illness.",
+   "claims": [
+    "c-sg-days"
+   ]
+  },
+  {
+   "aliases": [
+    "URA"
+   ],
+   "id": "ura",
+   "network": "urbanredevelopmentauthor",
+   "name": "Urban Redevelopment Authority",
+   "role": "Uses wind and ventilation modelling in the Master Plan 2025.",
+   "claims": [
+    "c-sg-ura"
+   ]
+  },
+  {
+   "aliases": [
+    "HDB"
+   ],
+   "id": "hdb",
+   "network": "housingdevelopmentboards",
+   "name": "Housing & Development Board",
+   "role": "Its Green Towns Programme studies cool coatings and greener car park roofs.",
+   "claims": [
+    "c-sg-greentowns"
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "collaborators": [],
+   "people": [],
+   "start": null,
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [],
+   "lead": "mse",
+   "season": null,
+   "evidence": "both",
+   "last": "2026",
+   "id": "sg-strategy",
+   "title": "National Heat Resilience Strategy and action plan",
+   "desc": "A strategy with three prongs: national cooling strategies, community resilience, and deeper scientific understanding of heat. A policy office coordinates it and leads a Heat Resilience Action Plan across infrastructure, health, economic and social domains, supported by a heat resilience research programme.",
+   "place": "Singapore",
+   "precision": "city",
+   "status": "underway",
+   "themes": [
+    "gov",
+    "science"
+   ],
+   "claims": [
+    "c-sg-strategy",
+    "c-sg-hrpo",
+    "c-sg-report"
+   ]
+  },
+  {
+   "collaborators": [
+    [
+     "mse",
+     "the ministry that described the plan"
+    ],
+    [
+     "nea",
+     "its Meteorological Service forecasts the heatwaves that activate the plan"
+    ]
+   ],
+   "people": [
+    "Older people",
+    "Low-income households",
+    "Outdoor workers"
+   ],
+   "start": null,
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {
+    "mentioned": "Parliament asked whether seniors living alone, low-income households, rental flat dwellers and outdoor workers could be prioritised; vulnerable people are encouraged to have priority when centres are full."
+   },
+   "related": [],
+   "lead": null,
+   "season": null,
+   "evidence": "own",
+   "last": "2026-04",
+   "id": "sg-heatwave",
+   "title": "Heatwave response plan and cooling centres",
+   "desc": "A multi-agency plan, coordinated by the Mercury Task Force, activated when the Meteorological Service Singapore forecasts a heatwave. It opens cooling centres in community centres, residents' committees and indoor sports halls near homes, and steps up public communication.",
+   "place": "Islandwide",
+   "precision": "city",
+   "status": "planned",
+   "themes": [
+    "risk",
+    "health"
+   ],
+   "claims": [
+    "c-sg-mercury",
+    "c-sg-hwdef",
+    "c-sg-coolcentres",
+    "c-sg-vuln"
+   ]
+  },
+  {
+   "collaborators": [
+    [
+     "mse",
+     "launched it with NEA"
+    ]
+   ],
+   "people": [],
+   "start": "2023-07",
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [],
+   "lead": "nea",
+   "season": null,
+   "evidence": "own",
+   "last": "2026-05",
+   "id": "sg-hsa",
+   "title": "Heat Stress Advisory by Wet Bulb Globe Temperature",
+   "desc": "Low, moderate and high heat stress levels based on WBGT, shown through the myENV app. The sensor network grew from 9 sensors in 2023 to 27 by May 2026. Schools and health and eldercare facilities follow sector frameworks built on it.",
+   "place": "Islandwide",
+   "precision": "city",
+   "status": "underway",
+   "themes": [
+    "risk",
+    "health"
+   ],
+   "claims": [
+    "c-sg-hsa",
+    "c-sg-sensors",
+    "c-sg-sector"
+   ]
+  },
+  {
+   "collaborators": [
+    [
+     "wshc",
+     "reports heat stress days and reminds employers to report heat illness"
+    ]
+   ],
+   "people": [
+    "Outdoor workers"
+   ],
+   "start": null,
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [],
+   "lead": "mom",
+   "season": null,
+   "evidence": "own",
+   "last": "2026-12",
+   "id": "sg-work",
+   "title": "Heat stress measures at work",
+   "desc": "Employers apply measures by WBGT band, including acclimatisation over at least 7 days, a buddy system and hourly rest breaks of at least 15 minutes for heavy work at 33°C WBGT. Enhanced measures took effect on 1 December 2026. The council counted 29 high heat stress days in 2025, up from 21 in 2024.",
+   "place": "Workplaces",
+   "precision": "city",
+   "status": "underway",
+   "themes": [
+    "workers"
+   ],
+   "claims": [
+    "c-sg-mom",
+    "c-sg-days"
+   ]
+  },
+  {
+   "collaborators": [
+    [
+     "hdb",
+     "Green Towns Programme: cool coatings and greener car park roofs"
+    ],
+    [
+     "ura",
+     "wind and ventilation modelling in the Master Plan 2025"
+    ]
+   ],
+   "people": [],
+   "start": null,
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [],
+   "lead": null,
+   "season": null,
+   "evidence": "own",
+   "last": "2026",
+   "id": "sg-green",
+   "title": "Greening, cool coatings and wind corridors",
+   "desc": "Over 630,000 trees had been planted under the OneMillionTrees Movement by February 2024, as the government said; HDB's Green Towns Programme studies cool coatings and greener car park roofs; the URA's Master Plan 2025 protects wind corridors found by wind studies.",
+   "place": "Housing estates and new districts",
+   "precision": "city",
+   "status": "underway",
+   "themes": [
+    "buildings"
+   ],
+   "claims": [
+    "c-sg-greentowns",
+    "c-sg-ura"
+   ]
+  },
+  {
+   "collaborators": [
+    [
+     "hdb",
+     "its estates receive the paint"
+    ]
+   ],
+   "people": [],
+   "start": null,
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [],
+   "lead": "ntu",
+   "season": null,
+   "evidence": "own",
+   "last": "2026",
+   "id": "sg-paint",
+   "title": "Cool paint on public housing",
+   "desc": "After a pilot in Tampines where the coating lowered ambient temperatures by up to 2°C and coated blocks used less electricity, a heat-reflective paint is to be applied to all existing HDB estates by 2030.",
+   "place": "Tampines pilot; all HDB estates by 2030",
+   "precision": "city",
+   "status": "announced",
+   "themes": [
+    "buildings"
+   ],
+   "claims": [
+    "c-sg-paint"
+   ]
+  },
+  {
+   "collaborators": [],
+   "people": [],
+   "start": "2017",
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [],
+   "lead": "sec",
+   "season": null,
+   "evidence": "own",
+   "last": "2024",
+   "id": "sg-duct",
+   "title": "Cooling Singapore and the Digital Urban Climate Twin",
+   "desc": "Launched in 2017, Cooling Singapore built a digital twin that simulates the causes of urban heat and tests heat management strategies. It found heat island differences of up to 7°C across Singapore.",
+   "place": "Singapore",
+   "precision": "city",
+   "status": "not_stated",
+   "themes": [
+    "science"
+   ],
+   "claims": [
+    "c-sg-cs"
+   ]
+  },
+  {
+   "collaborators": [],
+   "people": [],
+   "start": "2023-01",
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [],
+   "lead": "nushrpc",
+   "season": null,
+   "evidence": "own",
+   "last": "2023-01",
+   "id": "sg-hrpc",
+   "title": "Research on living, working and training in heat",
+   "desc": "A centre formed by the Singapore Armed Forces, NUS and DSO National Laboratories to study how people live, work and train in rising heat.",
+   "place": "Singapore",
+   "precision": "city",
+   "status": "announced",
+   "themes": [
+    "science",
+    "health",
+    "workers"
+   ],
+   "claims": [
+    "c-sg-hrpc"
+   ]
+  }
+ ],
+ "extra_orgs": [
+  {
+   "id": "moe",
+   "name": "Ministry of Education",
+   "role": "Guidelines for schools built on the Heat Stress Advisory",
+   "network": null
+  },
+  {
+   "id": "moh",
+   "name": "Ministry of Health",
+   "role": "Heatwave response framework for health and eldercare",
+   "network": null
+  }
+ ],
+ "tools": [
+  {
+   "id": "sg-tool-hsa",
+   "name": "Heat Stress Advisory (myENV app)",
+   "owner": "nea",
+   "collaborators": [
+    "mse"
+   ],
+   "kind": "forecast",
+   "decision": "How much heat stress to expect and what to do",
+   "users": "The public, schools, health care and employers",
+   "coverage": "Singapore",
+   "inputs": "Wet Bulb Globe Temperature sensors",
+   "outputs": "Low, moderate or high heat stress levels",
+   "resolution": "Location-specific as sensors are added",
+   "access": "not_verified",
+   "cost": null,
+   "language": null,
+   "licence": null,
+   "docs": null,
+   "url": "https://www.mse.gov.sg/latest-news/press-release-heat-stress-advisory/",
+   "button": "Read guidance",
+   "status": "Launched July 2023",
+   "limits": [
+    "The app itself was not opened for this profile."
+   ],
+   "city_use": "Used across government sector frameworks, as the government describes.",
+   "claims": [
+    "c-sg-hsa",
+    "c-sg-sensors"
+   ]
+  }
+ ],
+ "money": [],
+ "timeline": [
+  {
+   "date": "2017",
+   "kind": "event",
+   "text": "Cooling Singapore launches.",
+   "claims": [
+    "c-sg-cs"
+   ]
+  },
+  {
+   "date": "2023-07",
+   "kind": "plan",
+   "text": "The Heat Stress Advisory launches.",
+   "claims": [
+    "c-sg-hsa"
+   ]
+  },
+  {
+   "date": "2026-01",
+   "kind": "event",
+   "text": "Parliament asks about priority for vulnerable groups in cooling spaces.",
+   "claims": [
+    "c-sg-vuln"
+   ]
+  },
+  {
+   "date": "2026-05",
+   "kind": "delivery",
+   "text": "The WBGT sensor network reaches 27 sensors.",
+   "claims": [
+    "c-sg-sensors"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "plan",
+   "text": "Enhanced workplace heat stress measures take effect.",
+   "claims": [
+    "c-sg-mom"
+   ]
+  }
+ ],
+ "gaps": [
+  "Whether the heatwave response plan has been activated, and how many people used cooling centres.",
+  "The Heat Resilience Action Plan's text, which was in preparation when read.",
+  "How many workplaces apply the new measures; no compliance figures were found.",
+  "Malay, Chinese and Tamil sources were not searched.",
+  "No independent evaluation of the heat measures was found in the sources read; nearly every record is the government's own account."
+ ],
+ "contradictions": [],
+ "start_here": [
+  {
+   "who": "A city team elsewhere",
+   "text": "The way one advisory feeds rules for schools, health care and workplaces is the most transferable part.",
+   "ref": [
+    "sg-hsa",
+    "sg-work"
+   ]
+  },
+  {
+   "who": "A researcher",
+   "text": "The digital twin and the heat performance centre are two very different ways of studying the same heat.",
+   "ref": [
+    "sg-duct",
+    "sg-hrpc"
+   ]
+  }
+ ],
+ "method_note": "Sources were found by web search in English, following the research playbook in plan-2026-12.md; local-language sources were searched only in part. Where a source could not be read, nothing rests on it.",
+ "signals": []
+}

@@ -1,0 +1,589 @@
+{
+ "schema": 1,
+ "id": "bangkok",
+ "name": "Bangkok",
+ "aliases": [],
+ "country": "Thailand",
+ "slug": "who-is-doing-what",
+ "title": "Bangkok: who is doing what about heat?",
+ "batch": "city-ecosystems",
+ "claim_scope": "Bangkok",
+ "researched": "2026-12-09",
+ "scope": "Organisations and activities identified in public sources, read on 9 December 2026. It is not a complete list of everyone working on heat in Bangkok, and no organisation was contacted.",
+ "coalition": null,
+ "orientation": [
+  {
+   "text": "The Bangkok Metropolitan Administration leads: a 2026 heat plan with 379 heat-risk zones, a four-level warning that follows the health ministry, and hundreds of cooling centres and relief points, whose counts differ between sources. A joint report with the World Bank in 2025 set out what a degree of warming could cost, and in 2026 the city said it will begin developing a heat health action plan with the Asian Institute of Technology. Worker organisations document what heat costs informal workers.",
+   "claims": [
+    "c-bk-plan26",
+    "c-bk-warning",
+    "c-bk-cc313",
+    "c-bk-wbreport",
+    "c-bk-hhap",
+    "c-bk-wiego"
+   ]
+  }
+ ],
+ "themes": [
+  [
+   "risk",
+   "Risk intelligence and early warning"
+  ],
+  [
+   "health",
+   "Health and care"
+  ],
+  [
+   "cooling",
+   "Cooling centres and water"
+  ],
+  [
+   "nature",
+   "Nature-based cooling"
+  ],
+  [
+   "workers",
+   "Worker and livelihood protection"
+  ],
+  [
+   "finance",
+   "Insurance and finance"
+  ]
+ ],
+ "orgs": [
+  {
+   "aliases": [],
+   "unknowns": [],
+   "outside": null,
+   "id": "worldbank",
+   "network": "worldbank",
+   "name": "World Bank",
+   "type": "multilateral",
+   "based": "International",
+   "summary": "Published Shaping a Cooler Bangkok with the city in March 2025.",
+   "summary_claims": [
+    "c-bk-wbreport"
+   ],
+   "site": "https://www.worldbank.org/",
+   "coalition": null,
+   "activities": [
+    "bk-wb"
+   ]
+  },
+  {
+   "aliases": [
+    "AIT"
+   ],
+   "unknowns": [],
+   "outside": null,
+   "id": "ait",
+   "network": "asianinstituteoftechnolo",
+   "name": "Asian Institute of Technology",
+   "type": "research",
+   "based": "Bangkok",
+   "summary": "Partner in the 2026 Integrated and Evidence-Based Heat Health Action Plan.",
+   "summary_claims": [
+    "c-bk-hhap"
+   ],
+   "site": "https://www.ait.ac.th/",
+   "coalition": null,
+   "activities": [
+    "bk-hhap"
+   ]
+  },
+  {
+   "aliases": [
+    "Partnership for Healthy Cities"
+   ],
+   "unknowns": [],
+   "outside": null,
+   "id": "vital",
+   "network": "vital",
+   "name": "Vital Strategies (Partnership for Healthy Cities)",
+   "type": "ngo",
+   "based": "International",
+   "summary": "Its Partnership for Healthy Cities supports the heat health action plan.",
+   "summary_claims": [
+    "c-bk-hhap"
+   ],
+   "site": "https://www.vitalstrategies.org/",
+   "coalition": null,
+   "activities": [
+    "bk-hhap"
+   ]
+  },
+  {
+   "aliases": [
+    "HNT"
+   ],
+   "unknowns": [],
+   "outside": null,
+   "id": "homenet",
+   "network": "homenet",
+   "name": "HomeNet Thailand",
+   "type": "community",
+   "based": "Bangkok",
+   "summary": "Surveyed home-based workers and street vendors with WIEGO and developed heat-health guidelines.",
+   "summary_claims": [
+    "c-bk-wiego",
+    "c-bk-guides"
+   ],
+   "site": "https://homenetthailand.org/",
+   "coalition": null,
+   "activities": [
+    "bk-workers"
+   ]
+  },
+  {
+   "aliases": [
+    "WIEGO"
+   ],
+   "unknowns": [],
+   "outside": null,
+   "id": "wiego",
+   "network": "wiego",
+   "name": "Women in Informal Employment: Globalizing and Organizing (WIEGO)",
+   "type": "research",
+   "based": "International",
+   "summary": "Research partner on the Bangkok worker survey and policy brief.",
+   "summary_claims": [
+    "c-bk-wiego",
+    "c-bk-informal"
+   ],
+   "site": "https://www.wiego.org/",
+   "coalition": null,
+   "activities": [
+    "bk-workers"
+   ]
+  },
+  {
+   "aliases": [
+    "UNDP"
+   ],
+   "unknowns": [
+    "Whether an insurance product has been offered to Bangkok workers."
+   ],
+   "outside": null,
+   "id": "undp",
+   "network": "undp",
+   "name": "United Nations Development Programme (UNDP)",
+   "type": "multilateral",
+   "based": "International",
+   "summary": "Working with the city to prepare for extreme heat; has described how insurance could protect outdoor workers.",
+   "summary_claims": [
+    "c-bk-undp"
+   ],
+   "site": "https://www.undp.org/thailand",
+   "coalition": null,
+   "activities": [
+    "bk-insure"
+   ]
+  },
+  {
+   "aliases": [
+    "Arsht-Rock"
+   ],
+   "unknowns": [],
+   "outside": null,
+   "id": "crc",
+   "network": "crc",
+   "name": "Atlantic Council Climate Resilience Center (formerly Arsht-Rock)",
+   "type": "research",
+   "based": "International",
+   "summary": "Estimated heat's cost to Bangkok's labour productivity in a 2022 report.",
+   "summary_claims": [
+    "c-bk-obr"
+   ],
+   "site": "https://onebillionresilient.org/",
+   "coalition": null,
+   "activities": [
+    "bk-cost"
+   ]
+  }
+ ],
+ "authorities": [
+  {
+   "aliases": [
+    "BMA"
+   ],
+   "id": "bma",
+   "network": "bangkokmetropolitanadmin",
+   "name": "Bangkok Metropolitan Administration",
+   "role": "Runs the 2026 heat plan, the four-level warning, cooling centres, relief points and tree planting.",
+   "claims": [
+    "c-bk-plan26",
+    "c-bk-warning",
+    "c-bk-cc313",
+    "c-bk-trees"
+   ]
+  },
+  {
+   "aliases": [
+    "DDC"
+   ],
+   "id": "ddc",
+   "network": null,
+   "name": "Department of Disease Control, Ministry of Public Health",
+   "role": "Records heat-related deaths nationally; the city's warning follows the health ministry's guidelines.",
+   "claims": [
+    "c-bk-deaths",
+    "c-bk-warning"
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "collaborators": [
+    [
+     "ddc",
+     "its ministry's guidelines set the warning levels"
+    ]
+   ],
+   "people": [],
+   "start": "2026-02",
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [],
+   "lead": "bma",
+   "season": null,
+   "evidence": "own",
+   "last": "2026-02",
+   "id": "bk-plan",
+   "title": "2026 heat management plan and four-level warning",
+   "desc": "A plan built on three aspects, Place, People and Institution, that identified 379 heat-risk zones, with a four-level heat warning that follows the Ministry of Public Health's guidelines.",
+   "place": "379 heat-risk zones",
+   "precision": "city",
+   "status": "announced",
+   "themes": [
+    "risk",
+    "health"
+   ],
+   "claims": [
+    "c-bk-plan26",
+    "c-bk-warning"
+   ]
+  },
+  {
+   "collaborators": [],
+   "people": [
+    "Residents without cooling at home"
+   ],
+   "start": null,
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [],
+   "lead": "bma",
+   "season": null,
+   "evidence": "both",
+   "last": "2026-04",
+   "id": "bk-centres",
+   "title": "Cooling centres, relief points and water stations",
+   "desc": "Cooling centres in district offices, public health service centres, youth centres and schools; heat relief points in parks, 15-minute parks and temples; more than 2,800 drinking water stations and 110 cooling zones in 48 parks. A regional report counted 59,000 visitors in two weeks of April 2026. Counts of centres differ by date and source: 255, 304 and 313.",
+   "place": "All 50 district offices and parks",
+   "precision": "city",
+   "status": "underway",
+   "themes": [
+    "cooling",
+    "health"
+   ],
+   "claims": [
+    "c-bk-cc255",
+    "c-bk-cc255b",
+    "c-bk-cc304",
+    "c-bk-cc313",
+    "c-bk-spots",
+    "c-bk-59k"
+   ]
+  },
+  {
+   "collaborators": [
+    [
+     "bma",
+     "co-author"
+    ]
+   ],
+   "people": [],
+   "start": "2025-03",
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [],
+   "lead": "worldbank",
+   "season": null,
+   "evidence": "own",
+   "last": "2025-03",
+   "id": "bk-wb",
+   "title": "Shaping a Cooler Bangkok (World Bank and city report)",
+   "desc": "A joint report warning that, without sufficient intervention, a one-degree rise in average temperature could bring more than 2,300 heat-related deaths and 44 billion baht in lost wages each year, a scenario in its own frame. It suggests short-term steps such as more inclusive alerts and more public cooling centres and hydration points.",
+   "place": "Bangkok",
+   "precision": "city",
+   "status": "completed",
+   "themes": [
+    "risk",
+    "cooling"
+   ],
+   "claims": [
+    "c-bk-wbreport",
+    "c-bk-wbcost",
+    "c-bk-wbsteps"
+   ]
+  },
+  {
+   "collaborators": [
+    [
+     "ait",
+     "partner on the plan"
+    ],
+    [
+     "vital",
+     "Partnership for Healthy Cities"
+    ]
+   ],
+   "people": [],
+   "start": "2026-09",
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [],
+   "lead": "bma",
+   "season": null,
+   "evidence": "own",
+   "last": "2026-09",
+   "id": "bk-hhap",
+   "title": "Heat health action plan, to be developed",
+   "desc": "In September 2026 the city said it will begin developing an Integrated and Evidence-Based Heat Health Action Plan with the Asian Institute of Technology, as part of the Partnership for Healthy Cities.",
+   "place": "Bangkok",
+   "precision": "city",
+   "status": "announced",
+   "themes": [
+    "health"
+   ],
+   "claims": [
+    "c-bk-hhap"
+   ]
+  },
+  {
+   "collaborators": [],
+   "people": [],
+   "start": "2022",
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [],
+   "lead": "bma",
+   "season": null,
+   "evidence": "independent",
+   "last": "2025-06",
+   "id": "bk-trees",
+   "title": "One Million Trees",
+   "desc": "Launched in 2022 to plant trees across the city's 50 districts; the first million was reached in mid-2024 and another million is planned through 2026. A satellite study found a 10.5% drop in tree cover between 2018 and 2022, a period that mostly predates the planting, so the two figures are not a before and after.",
+   "place": "50 districts",
+   "precision": "city",
+   "status": "underway",
+   "themes": [
+    "nature"
+   ],
+   "claims": [
+    "c-bk-trees"
+   ]
+  },
+  {
+   "collaborators": [
+    [
+     "wiego",
+     "research partner"
+    ]
+   ],
+   "people": [
+    "Home-based workers",
+    "Street vendors"
+   ],
+   "start": "2025",
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {
+    "receiving": "Home-based workers and street vendors; the fact sheet notes more women than men work in these sectors.",
+    "consulted": "1,026 workers were surveyed and 183 took part in focus groups."
+   },
+   "related": [],
+   "lead": "homenet",
+   "season": null,
+   "evidence": "own",
+   "last": "2025-11",
+   "id": "bk-workers",
+   "title": "Heat and informal workers: survey and guidelines",
+   "desc": "A survey of 1,026 home-based workers and street vendors, with focus groups: nearly 80% cut their hours because of heat, most reported heat-related illness and fewer than half received timely warnings. Heat-health guidelines for workers followed.",
+   "place": "Bangkok",
+   "precision": "city",
+   "status": "completed",
+   "themes": [
+    "workers",
+    "health"
+   ],
+   "claims": [
+    "c-bk-wiego",
+    "c-bk-wiegoill",
+    "c-bk-informal",
+    "c-bk-guides"
+   ]
+  },
+  {
+   "collaborators": [
+    [
+     "bma",
+     "UNDP works with the city"
+    ]
+   ],
+   "people": [
+    "Motorcycle taxi drivers",
+    "Outdoor workers"
+   ],
+   "start": null,
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [],
+   "lead": "undp",
+   "season": null,
+   "evidence": "own",
+   "last": "2026",
+   "id": "bk-insure",
+   "title": "Insurance for outdoor workers in heat",
+   "desc": "UNDP, working with the city on extreme heat, has described how insurance could protect outdoor workers such as motorcycle taxi drivers.",
+   "place": "Phra Khanong district (as described)",
+   "precision": "neighbourhoods",
+   "status": "not_stated",
+   "themes": [
+    "finance",
+    "workers"
+   ],
+   "claims": [
+    "c-bk-undp"
+   ]
+  },
+  {
+   "collaborators": [],
+   "people": [],
+   "start": "2022",
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [],
+   "lead": "crc",
+   "season": null,
+   "evidence": "own",
+   "last": "2022",
+   "id": "bk-cost",
+   "title": "Estimate of heat's cost to labour",
+   "desc": "A 2022 estimate that heat- and humidity-related labour productivity losses in Bangkok could reach almost USD 16 billion by 2050 without action, in its own frame.",
+   "place": "Bangkok",
+   "precision": "city",
+   "status": "completed",
+   "themes": [
+    "workers",
+    "risk"
+   ],
+   "claims": [
+    "c-bk-obr"
+   ]
+  }
+ ],
+ "extra_orgs": [],
+ "tools": [],
+ "money": [],
+ "timeline": [
+  {
+   "date": "2022",
+   "kind": "plan",
+   "text": "One Million Trees launches.",
+   "claims": [
+    "c-bk-trees"
+   ]
+  },
+  {
+   "date": "2025-03",
+   "kind": "event",
+   "text": "The World Bank and the city launch Shaping a Cooler Bangkok.",
+   "claims": [
+    "c-bk-wbreport"
+   ]
+  },
+  {
+   "date": "2026-02",
+   "kind": "plan",
+   "text": "The 2026 heat management plan names 379 heat-risk zones.",
+   "claims": [
+    "c-bk-plan26"
+   ]
+  },
+  {
+   "date": "2026-04-01",
+   "kind": "delivery",
+   "text": "Cooling centre services fully available, as the government portal reported.",
+   "claims": [
+    "c-bk-cc304"
+   ]
+  },
+  {
+   "date": "2026-09",
+   "kind": "plan",
+   "text": "The city says it will begin developing a heat health action plan with AIT.",
+   "claims": [
+    "c-bk-hhap"
+   ]
+  }
+ ],
+ "gaps": [
+  "How many people the cooling centres served across a full season.",
+  "The heat health action plan's own text, which was not read.",
+  "Whether any insurance product has reached Bangkok's outdoor workers.",
+  "Thai-language sources were not searched systematically.",
+  "The size and sampling of the worker survey beyond its headline count were not reviewed."
+ ],
+ "contradictions": [
+  {
+   "text": "Cooling centres: 255 (the city in 2024, and a March 2026 report listing schools, colleges, health centres and district offices), 304 (government portal, May 2026) and 313 (regional news, April 2026). The counts come from different dates and may count different kinds of place.",
+   "claims": [
+    "c-bk-cc255",
+    "c-bk-cc255b",
+    "c-bk-cc304",
+    "c-bk-cc313"
+   ]
+  },
+  {
+   "text": "More than 2,300 heat-related deaths a year is the joint report's scenario for a one-degree rise; 21 heat-related deaths is Thailand's national surveillance count for 2025. One is modelled, the other recorded, and they are not comparable.",
+   "claims": [
+    "c-bk-wbcost",
+    "c-bk-deaths"
+   ]
+  }
+ ],
+ "start_here": [
+  {
+   "who": "A city team",
+   "text": "The worker survey lists what the warnings and centres miss for people who cannot stop working.",
+   "ref": [
+    "bk-workers"
+   ]
+  },
+  {
+   "who": "A funder",
+   "text": "The joint report notes measures the city has started (a Heat Action Plan, alerts and greening) and suggests further short-term steps.",
+   "ref": [
+    "bk-wb"
+   ]
+  }
+ ],
+ "method_note": "Sources were found by web search in English, following the research playbook in plan-2026-12.md; local-language sources were searched only in part. Where a source could not be read, nothing rests on it. Thailand's national count of heat-related deaths is shown as context, not as a Bangkok figure.",
+ "signals": []
+}

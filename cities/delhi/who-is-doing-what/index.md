@@ -1,11 +1,11 @@
 ---
 title: "Delhi: who is doing what about heat?"
 url: https://beattheheat.asia/cities/delhi/who-is-doing-what/
-updated: 2026-11-28
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
-> Who is working on heat in Delhi, what they are doing, what can be used and what is still only planned: 8 activities, announced money and open questions, each checked against its source.
+> Who is working on heat in Delhi, what they are doing, what can be used and what is still only planned: 10 activities, announced money and open questions, each checked against its source.
 
 Cities
 
@@ -13,17 +13,19 @@ Cities
 
 Who is working on heat in the city, what exactly they are doing, what anyone can use, and what is still only planned. Built from public sources, each line checked against its source.
 
-Delhi's 2025 Heat Action Plan promised graded alerts, thousands of water coolers, hospital heatstroke units and cool roof pilots. Reporters and researchers found much of it hard to see on the ground, and found that heat cannot draw on the disaster fund. Worker organisations and researchers have filled in what the plan does not measure: lost hours, lost income and markets with no water.
+Delhi's heat action plans have grown each year: the 2025 plan promised graded alerts, water coolers, hospital heatstroke units and cool roof pilots, and the 2026 plan, which the government says runs through the disaster management authority with more than 17 knowledge partners, adds cooling points, misting at bus stops, a cool roof policy and an afternoon rest for labourers. Reporters, researchers and a journalist's ground study find much of the relief hard to see on the ground, fixed in place while informal workers keep moving, and unable to draw on the disaster fund. Worker organisations and researchers have measured what the plans do not: lost hours, lost income and markets with no water.
 
-**8** activities**7** organisations**4** public bodies
+**10** activities**7** organisations**4** public bodies
 
-Organisations and activities identified in public sources, read on 28 November 2026. It is not a complete list of everyone working on heat in Delhi, and no organisation was contacted.
+Organisations and activities identified in public sources, first read on 28 November 2026 and deepened on 9 December 2026. It is not a complete list of everyone working on heat in Delhi, and no organisation was contacted.
 
 ## Start here
 
 A city departmentThe vendor surveys list concrete gaps (no water in markets, late alerts) that a plan can be checked against. [Street vendor survey around the 2025 heatwave](#del-wiego-survey) · [Heatwave Havoc: street vendor survey](#del-gp-survey)
 
 A funderThe disaster fund cannot be used for heat in Delhi; analysts have proposed other funds. [Ward-level heat stress analysis](#del-cse-wards)
+
+A worker organisationThe ground study sets out why fixed relief misses people who move through the day. [A ground study of the heat action plan, with RTI requests](#del-audit)
 
 Also on Common Shade: [Delhi: heat today, heat over time and plans](https://beattheheat.asia/cities/delhi/) · [Organisations working on extreme heat](https://beattheheat.asia/heat-network/) · [Heat Tool Finder](https://beattheheat.asia/heat-tools/) · [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/?q=Delhi) · [Signals](https://beattheheat.asia/signals/)
 
@@ -33,7 +35,7 @@ Each card is one piece of work. The lead is named only where a source names one;
 
 Kept apartDistinctions kept on every card: based in the city is not working in it; developing a tool that could serve the city is not using it there; announced money is not money spent; planned is not delivered.
 
-8 activities
+10 activities
 
 AnnouncedRisk intelligence and early warningHealth and care
 
@@ -71,7 +73,7 @@ Who is included, and how
 
 Mentioned, consulted, deciding, receiving and benefiting are different things; a blank means the sources do not say.
 
-Sources: [International Institute of Refrigeration: India: Delhi government unveils its Heat Action Plan (HAP) 2025, 2025](https://iifiir.org/en/news/india-delhi-government-unveils-its-heat-action-plan-hap-2025) · [ThePrint: What Delhi govt's 2025 Heat Action Plan promises and what it misses, 2025](https://theprint.in/environment/what-delhi-govts-2025-heat-action-plan-promises-what-it-misses/2601632)
+Sources: [International Institute of Refrigeration: India: Delhi government unveils its Heat Action Plan (HAP) 2025, 2025](https://iifiir.org/en/news/india-delhi-government-unveils-its-heat-action-plan-hap-2025) · [ThePrint: What Delhi govt's 2025 Heat Action Plan promises and what it misses, 2025](https://theprint.in/environment/what-delhi-govts-2025-heat-action-plan-promises-what-it-misses/2601632) · [Delhi Disaster Management Authority: Heat Action Plan Delhi 2025, 2025](https://ddma.delhi.gov.in/sites/default/files/ddma/generic_multiple_files/hap_delhi_21.4.25_3.pdf)
 
 AnnouncedWater and sanitationBuildings, shade and public space
 
@@ -181,7 +183,7 @@ Who is included, and how
 
 Mentioned, consulted, deciding, receiving and benefiting are different things; a blank means the sources do not say.
 
-Sources: [Down To Earth (authors from CSE): No time (and money) to cool: Delhi's vulnerable seek priority relief from rising heat, 2025](https://www.downtoearth.org.in/climate-change/no-time-and-money-to-cool-delhis-vulnerable-seek-priority-relief-from-rising-heat)
+Sources: [Down To Earth: No time (and money) to cool: Delhi's vulnerable seek priority relief from rising heat, 2025](https://www.downtoearth.org.in/climate-change/no-time-and-money-to-cool-delhis-vulnerable-seek-priority-relief-from-rising-heat)
 
 CompletedWorker and livelihood protectionWater and sanitation
 
@@ -333,6 +335,78 @@ Mentioned, consulted, deciding, receiving and benefiting are different things; a
 
 Sources: [Mongabay India: When heat rises, incomes fall for the informal workforce, 2025](https://india.mongabay.com/2025/01/when-heat-rises-incomes-fall-for-the-informal-workforce/) ([archived copy](https://web.archive.org/web/20260607164821/https://india.mongabay.com/2025/01/when-heat-rises-incomes-fall-for-the-informal-workforce/))
 
+AnnouncedRisk intelligence and early warningHealth and careWorker and livelihood protectionBuildings, shade and public spaceWater and sanitation
+
+### Heat Action Plan 2026: cooling points, misting and rest hours
+
+The government says the plan is implemented through the disaster management authority with more than 17 knowledge partners, including NGOs. Reports of its account describe 330 ambulances equipped for heatwave treatment, water ATMs, over 1,900 water coolers and more than 11,000 cooling points being installed, misting systems at bus stops, a move toward a Cool Roof Policy 2026, ORS for schoolchildren, and a 1 to 4 pm rest for outdoor labourers.
+
+**Lead**: [Government of Delhi and the Delhi Disaster Management Authority](#auth-gnctd)
+
+**Where**: Delhi (City-wide)
+
+**People**: Outdoor workers, Construction workers, Schoolchildren
+
+**When**: April 2026
+
+**Outputs**:
+
+**Evaluation**:
+
+**Evidence**: The organisation's own account; latest dated evidence April 2026
+
+Who is included, and how
+
+**Named or mentioned**: Not documented in the sources reviewed.
+
+**Consulted**: Not documented in the sources reviewed.
+
+**In decisions or governance**: Not documented in the sources reviewed.
+
+**Receiving the intervention**: Not documented in the sources reviewed.
+
+**Evidence of benefit**: Not documented in the sources reviewed.
+
+Mentioned, consulted, deciding, receiving and benefiting are different things; a blank means the sources do not say.
+
+Sources: [WebIndia123 (news agency copy): Delhi Heat Action Plan 2026 implemented through DDMA, 2026](https://news.webindia123.com/news/Articles/India/20260424/4443179.html) · [Oneindia: Water ATMs, water coolers and 11,000 cooling points added in Delhi government's heatwave action plan, 2026](https://www.oneindia.com/new-delhi/water-atms-water-coolers-and-11-000-cooling-points-added-in-delhi-governments-heatwave-action-pl-8070079.html) · [Business Today: Cool roofs, misting systems, ORS for kids: all about Delhi's Heat Wave Action Plan 2026, 2026](https://www.businesstoday.in/india/story/cool-roofs-misting-systems-ors-for-kids-all-about-delhi-cms-heat-wave-action-plan-2026-527509-2026-04-27) · [Asianet Newsable: Delhi heat wave: rest for labourers and cooling under the Heat Wave Action Plan 2026, 2026](https://newsable.asianetnews.com/india/delhi-heat-wave-cm-gupta-mandates-labour-break-deploys-cooling-articleshow-oxmgglk)
+
+CompletedWorker and livelihood protection
+
+### A ground study of the heat action plan, with RTI requests
+
+A journalist's ground study with right-to-information requests, published in August 2026, found that relief rests on fixed cooling centres, items handed out at them and rescheduled outdoor work, which it reports do not reach informal, domestic and gig workers who move through the day. Its sample and coverage are not stated in what was read.
+
+**Lead**: Not named in the sources reviewed
+
+**Where**: Delhi (City-wide)
+
+**People**: Informal workers, Domestic workers, Gig workers
+
+**When**: August 2026
+
+**Outputs**:
+
+**Evaluation**:
+
+**Evidence**: Independent reporting; latest dated evidence August 2026
+
+Who is included, and how
+
+**Named or mentioned**: Not documented in the sources reviewed.
+
+**Consulted**: Not documented in the sources reviewed.
+
+**In decisions or governance**: Not documented in the sources reviewed.
+
+**Receiving the intervention**: Not documented in the sources reviewed.
+
+**Evidence of benefit**: Not documented in the sources reviewed.
+
+Mentioned, consulted, deciding, receiving and benefiting are different things; a blank means the sources do not say.
+
+Sources: [The Leaflet: Auditing Delhi's Heat Action Plan: A Ground Study, Part II, 2026](https://theleaflet.in/governance-and-policy/auditing-delhis-heat-action-plan-a-ground-study-part-ii)
+
 ## Work by theme
 
 The same activities, grouped by what they work on. An activity can sit under several themes.
@@ -341,15 +415,19 @@ The same activities, grouped by what they work on. An activity can sit under sev
 
 - [Heat Action Plan 2025: graded alerts and hospital heatstroke units](#del-hap) (Announced)
 - [Ward-level heat stress analysis](#del-cse-wards) (Completed)
+- [Heat Action Plan 2026: cooling points, misting and rest hours](#del-hap26) (Announced)
 
 ### Health and care
 
 - [Heat Action Plan 2025: graded alerts and hospital heatstroke units](#del-hap) (Announced)
+- [Heat Action Plan 2026: cooling points, misting and rest hours](#del-hap26) (Announced)
 
 ### Worker and livelihood protection
 
 - [Street vendor survey around the 2025 heatwave](#del-wiego-survey) (Completed)
 - [Heatwave Havoc: street vendor survey](#del-gp-survey) (Completed)
+- [Heat Action Plan 2026: cooling points, misting and rest hours](#del-hap26) (Announced)
+- [A ground study of the heat action plan, with RTI requests](#del-audit) (Completed)
 
 ### Buildings, shade and public space
 
@@ -357,11 +435,13 @@ The same activities, grouped by what they work on. An activity can sit under sev
 - [Cool roof pilots in public buildings and slums](#del-cool-roofs) (Proposed)
 - [Study of heat-reflective roof paint in informal settlements](#del-roof-paint-study) (Stage not stated)
 - [Wall panel pilot in thirty homes](#del-igsss-panels) (Completed)
+- [Heat Action Plan 2026: cooling points, misting and rest hours](#del-hap26) (Announced)
 
 ### Water and sanitation
 
 - [Water coolers, cooling shelters and bus shelters](#del-water) (Announced)
 - [Street vendor survey around the 2025 heatwave](#del-wiego-survey) (Completed)
+- [Heat Action Plan 2026: cooling points, misting and rest hours](#del-hap26) (Announced)
 
 ## Places and projects
 
@@ -376,6 +456,8 @@ Informal settlements (not named) | Neighbourhoods | [Study of heat-reflective ro
 Delhi | City-wide | [Heat Action Plan 2025: graded alerts and hospital heatstroke units](#del-hap) | Announced |
 Delhi | City-wide | [Water coolers, cooling shelters and bus shelters](#del-water) | Announced |
 Delhi | City-wide | [Heatwave Havoc: street vendor survey](#del-gp-survey) | Completed |
+Delhi | City-wide | [Heat Action Plan 2026: cooling points, misting and rest hours](#del-hap26) | Announced |
+Delhi | City-wide | [A ground study of the heat action plan, with RTI requests](#del-audit) | Completed |
 
 ## Commitments and delivery
 
@@ -397,6 +479,8 @@ Dated events, with plans kept apart from delivery. The date a source was checked
 - 21 April 2025 Plan Delhi Heat Action Plan 2025 launched.
 - August 2025 Event CSE's ward analysis published in Down To Earth.
 - March 2026 Event WIEGO's street vendor survey findings reported.
+- April 2026 Plan The Heat Action Plan 2026 is implemented through the disaster management authority.
+- August 2026 Event A journalist's ground study of the plan, with RTI requests, is published.
 
 ## Organisations
 
@@ -528,30 +612,31 @@ Sources: [Mongabay India: When heat rises, incomes fall for the informal workfor
 
 Public bodies with responsibilities that touch heat in the city, under their current names. Older names are kept for older records.
 
-- **Government of Delhi and the Delhi Disaster Management Authority** (DDMA): Launched the Delhi Heat Action Plan 2025. [In the heat network](https://beattheheat.asia/heat-network/?q=Government%20of%20Delhi%20and%20the%20Delhi%20Disaster%20Management%20Authority)
+- **Government of Delhi and the Delhi Disaster Management Authority** (DDMA): Launched the Delhi Heat Action Plan 2025; the 2026 plan is implemented through the Delhi Disaster Management Authority, which names nodal officers at state, district and municipal level. [In the heat network](https://beattheheat.asia/heat-network/?q=Government%20of%20Delhi%20and%20the%20Delhi%20Disaster%20Management%20Authority)
 - **India Meteorological Department** (IMD): Developed the graded alert system with the Delhi government. [In the heat network](https://beattheheat.asia/heat-network/?q=India%20Meteorological%20Department)
 - **National Disaster Management Authority** (NDMA): Named as working with the Delhi government on the plan. [In the heat network](https://beattheheat.asia/heat-network/?q=National%20Disaster%20Management%20Authority)
 - **Delhi Transport Corporation** (DTC): Asked by the plan to provide bus shelters with drinking water.
 
-Sources: [International Institute of Refrigeration: India: Delhi government unveils its Heat Action Plan (HAP) 2025, 2025](https://iifiir.org/en/news/india-delhi-government-unveils-its-heat-action-plan-hap-2025) · [ThePrint: What Delhi govt's 2025 Heat Action Plan promises and what it misses, 2025](https://theprint.in/environment/what-delhi-govts-2025-heat-action-plan-promises-what-it-misses/2601632) · [Newslaundry: Good measures, poor implementation, no legal teeth: Can Delhi's heat action plan face the heat?, 2025](https://www.newslaundry.com/2025/04/25/good-measures-poor-implementation-no-legal-teeth-can-delhis-heat-action-plan-face-the-heat)
+Sources: [International Institute of Refrigeration: India: Delhi government unveils its Heat Action Plan (HAP) 2025, 2025](https://iifiir.org/en/news/india-delhi-government-unveils-its-heat-action-plan-hap-2025) · [WebIndia123 (news agency copy): Delhi Heat Action Plan 2026 implemented through DDMA, 2026](https://news.webindia123.com/news/Articles/India/20260424/4443179.html) · [Delhi Disaster Management Authority: Heat Action Plan Delhi 2025, 2025](https://ddma.delhi.gov.in/sites/default/files/ddma/generic_multiple_files/hap_delhi_21.4.25_3.pdf) · [ThePrint: What Delhi govt's 2025 Heat Action Plan promises and what it misses, 2025](https://theprint.in/environment/what-delhi-govts-2025-heat-action-plan-promises-what-it-misses/2601632) · [Newslaundry: Good measures, poor implementation, no legal teeth: Can Delhi's heat action plan face the heat?, 2025](https://www.newslaundry.com/2025/04/25/good-measures-poor-implementation-no-legal-teeth-can-delhis-heat-action-plan-face-the-heat)
 
 ## What is not known
 
 Open questions, stated as gaps in what the sources show, not as failures of any organisation.
 
-- How many of the promised water coolers, shelters and cool roofs were installed, and where.
+- How many of the promised water coolers, cooling points, shelters and cool roofs were installed, and where.
 - Whether the hospital heatstroke units opened, and how many patients they treated.
-- The plan document itself was not read for this profile; departmental roles are described from reporting.
+- The 2026 plan document was not read; it is described from reporting. The 2025 plan was read for its warning and nodal officer structure only.
+- Whether the Cool Roof Policy 2026 was adopted.
 - Results of the roof paint study and the wall panel pilot.
-- Hindi-language sources were not searched systematically for this first version.
+- Hindi-language sources were not searched systematically.
 
 ### Where sources disagree
 
 ## How this was made
 
-Organisations and activities identified in public sources, read on 28 November 2026. It is not a complete list of everyone working on heat in Delhi, and no organisation was contacted.
+Organisations and activities identified in public sources, first read on 28 November 2026 and deepened on 9 December 2026. It is not a complete list of everyone working on heat in Delhi, and no organisation was contacted.
 
-14 of 14 claims passed the source check, last run 28 November 2026: each was kept only when every word it rests on was found on its source. A source that only opened does not count. The date of the check is not a date any project moved.
+22 of 22 claims passed the source check, last run 9 December 2026: each was kept only when every word it rests on was found on its source. A source that only opened does not count. The date of the check is not a date any project moved.
 
 Sources were found by web search in English; local-language sources were not searched systematically. Where a source could not be read, nothing rests on it.
 
