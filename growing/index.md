@@ -5,7 +5,7 @@ updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 155 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 156 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,11 +13,52 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-155 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+156 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
 ## Updates, newest first
+
+Tool improved · Institutions and plans
+
+### Who is doing what about heat: Singapore, Bangkok and Jakarta, and deeper Delhi and Mumbai
+
+Added 9 December 2026 · Feature published 9 December 2026
+
+Why it matters our readingThree new city profiles follow heat work activity by activity in Singapore, Bangkok and Jakarta, and the Delhi and Mumbai profiles now carry their 2026 plans, health preparations, cool roof pilots, the climate budget and an independent ground study. Plans stay apart from delivery, announced money from money spent, and modelled figures from recorded ones; where sources disagree, both are shown.
+
+- Singapore
+- Thailand
+- Indonesia
+- India
+- Workers in heat-exposed jobs
+- Older people
+- Heat-safe work
+- Heat action plans
+
+ReviewNinety-two public sources staged for the shared batch and checked in several runs, with archive copies for pages that refuse automated readers; 136 of 148 claims across the batch's twelve cities passed. A second-model critique reworded plans, scenarios and official accounts so none runs ahead of its source. Six pages could not be read, so twelve claims are held: Jakarta provincial news of October 2025, UNDP work with Bangkok, and UNEP heat cooperation in Mumbai among them. No organisation was contacted.. 92 checked · 85 confirmed · 7 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** Who is working on heat in Delhi, Mumbai, Bangkok, Singapore and Jakarta, what exactly are they doing, and what is still only planned?
+- **The search.** 92 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 85 confirmed, and 7 could not be (5 blocked automated reading, 2 did not respond).
+- **What we set aside.** 53 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
+
+- **What is still open.** Independent evaluations of any measure in the five cities; Thai, Bahasa Indonesia, Hindi and Marathi sources read more fully; what the Jakarta measures of October 2025 delivered; spending records behind the Mumbai climate budget.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-city-ecosystems/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/city-ecosystems/dropped-after-check.json)
+
+How it connects
+
+- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · from the site's records
+City heat plans, cooling centres, workplace heat rules and health preparations, each at the stage its source shows.
+
+[Explore who is doing what in Bangkok](https://beattheheat.asia/cities/bangkok/who-is-doing-what/#directory)
+[Singapore: who is doing what about heat?](https://beattheheat.asia/cities/singapore/who-is-doing-what/)[Bangkok: who is doing what about heat?](https://beattheheat.asia/cities/bangkok/who-is-doing-what/)[Jakarta: who is doing what about heat?](https://beattheheat.asia/cities/jakarta/who-is-doing-what/)[Delhi: who is doing what about heat?](https://beattheheat.asia/cities/delhi/who-is-doing-what/)[Mumbai: who is doing what about heat?](https://beattheheat.asia/cities/mumbai/who-is-doing-what/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Who%20is%20doing%20what%20about%20heat%3A%20Singapore%2C%20Bangkok%20and%20Jakarta%2C%20and%20deeper%20Delhi%20and%20Mumbai&ref=g-city-ecosystems-five#way-share)
 
 Evidence added · Experience
 

@@ -1,11 +1,11 @@
 ---
 title: "Jakarta: who is doing what about heat?"
 url: https://beattheheat.asia/cities/jakarta/who-is-doing-what/
-updated: 2026-10-01
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
-> Who is working on heat in Jakarta, what they are doing, what can be used and what is still only planned: 5 activities and open questions, each checked against its source.
+> Who is working on heat in Jakarta, what they are doing, what can be used and what is still only planned: 6 activities and open questions, each checked against its source.
 
 Cities
 
@@ -13,13 +13,15 @@ Cities
 
 Who is working on heat in the city, what exactly they are doing, what anyone can use, and what is still only planned. Built from public sources, each line checked against its source.
 
-**5** activities**4** organisations**0** public bodies
+Jakarta's provincial government responds to heat episode by episode. In March 2026, after a heatwave forecast, the governor advised residents and said health facilities were ready, and the Health Office warned of heat illness; earlier measures described in October 2025 could not be read by the source check. No standing city heat action plan was found in the pages read. Researchers have shown that heat falls hardest on dense low-income neighbourhoods, and reporting points to outdoor workers and children's playgrounds.
+
+**6** activities**4** organisations**3** public bodies
 
 Organisations and activities identified in public sources, read on 9 December 2026. It is not a complete list of everyone working on heat in Jakarta, and no organisation was contacted.
 
 ## Start here
 
-A provincial teamThe March 2026 advisory names who warns and who treats in an episode; a standing plan could start from it.
+A provincial teamThe March 2026 advisory names who warns and who treats in an episode; a standing plan could start from it. [Heat advisory, March 2026](#jk-advisory26)
 
 A researcher or funderThe thermal justice study shows where heat falls hardest. [Thermal justice and green open space](#jk-justice)
 
@@ -31,7 +33,45 @@ Each card is one piece of work. The lead is named only where a source names one;
 
 Kept apartDistinctions kept on every card: based in the city is not working in it; developing a tool that could serve the city is not using it there; announced money is not money spent; planned is not delivered.
 
-5 activities
+6 activities
+
+AnnouncedMarch 2026Risk intelligence and early warningHealth and care
+
+### Heat advisory, March 2026
+
+After a BMKG heatwave forecast, the governor advised residents to take measures against rising temperatures and said public health facilities were fully prepared. The Health Office warned of dehydration, heat exhaustion and heatstroke, particularly for children and the elderly, and authorities recommended limiting strenuous outdoor activity between 11 am and 3 pm.
+
+**Lead**: [Jakarta Provincial Government](#auth-dki)
+
+**With**: [Jakarta Health Agency](#auth-dinkes) (public warning on heat illness); [Meteorology, Climatology, and Geophysics Agency (BMKG)](#auth-bmkg) (heatwave forecast)
+
+**Where**: Jakarta (City-wide)
+
+**People**: Older people, Children, Outdoor workers
+
+**When**: March 2026
+
+**Outputs**:
+
+**Evaluation**:
+
+**Evidence**: The organisation's own account; latest dated evidence March 2026
+
+Who is included, and how
+
+**Named or mentioned**: Children and the elderly are named as vulnerable; commuters and outdoor workers are named in the report.
+
+**Consulted**: Not documented in the sources reviewed.
+
+**In decisions or governance**: Not documented in the sources reviewed.
+
+**Receiving the intervention**: Not documented in the sources reviewed.
+
+**Evidence of benefit**: Not documented in the sources reviewed.
+
+Mentioned, consulted, deciding, receiving and benefiting are different things; a blank means the sources do not say.
+
+Sources: [Indonesian National Police news service: Jakarta Governor Urges Vigilance as Extreme Heat Grips Capital, 2026](https://inp.polri.go.id/artikel/jakarta-governor-urges-vigilance-as-extreme-heat-grips-capital)
 
 CompletedLow-income neighbourhoods and workersNature-based cooling
 
@@ -217,11 +257,12 @@ The same activities, grouped by what they work on. An activity can sit under sev
 
 ### Risk intelligence and early warning
 
+- [Heat advisory, March 2026](#jk-advisory26) (Announced)
 - [Earlier background: urban heat island vulnerability study](#jk-uhi) (Completed)
 
 ### Health and care
 
-No activity found in the sources reviewed.
+- [Heat advisory, March 2026](#jk-advisory26) (Announced)
 
 ### Nature-based cooling
 
@@ -246,6 +287,7 @@ Where each piece of work happens, at the precision the sources give. No office a
 Where | Precision | Activity | Stage |
 Public playgrounds | Named sites | [Unshaded playgrounds](#jk-play) | Stage not stated |
 Informal settlements | Neighbourhoods | [Governance for heat in informal settlements](#jk-informal) | Completed |
+Jakarta | City-wide | [Heat advisory, March 2026](#jk-advisory26) | Announced |
 Jakarta | City-wide | [Thermal justice and green open space](#jk-justice) | Completed |
 Jakarta | City-wide | [Earlier background: urban heat island vulnerability study](#jk-uhi) | Completed |
 Jakarta | City-wide | [Outdoor workers in the dry season](#jk-ojol) | Stage not stated |
@@ -261,6 +303,7 @@ No announced money for heat work in Jakarta was found in the sources reviewed. T
 Dated events, with plans kept apart from delivery. The date a source was checked is not a date the work moved.
 
 - October 2023 Event A study finds dense low-income neighbourhoods have become heat islands.
+- March 2026 Event After a BMKG heatwave forecast, the governor advises residents and the Health Office warns of heat illness.
 
 ## Organisations
 
@@ -324,6 +367,12 @@ Sources: [The Star (The Jakarta Post, Asia News Network): Jakarta playgrounds to
 
 Public bodies with responsibilities that touch heat in the city, under their current names. Older names are kept for older records.
 
+- **Jakarta Provincial Government** (Pemprov DKI): Directs the cross-agency response to heat episodes and issues advice to residents. [In the heat network](https://beattheheat.asia/heat-network/?q=Jakarta%20Provincial%20Government)
+- **Jakarta Health Agency** (Dinkes): Prepares health facilities and warns the public, naming the elderly, children and outdoor workers as vulnerable.
+- **Meteorology, Climatology, and Geophysics Agency (BMKG)** (BMKG): Records temperatures and forecasts heat. [In the heat network](https://beattheheat.asia/heat-network/?q=Meteorology%2C%20Climatology%2C%20and%20Geophysics%20Agency)
+
+Sources: [Indonesian National Police news service: Jakarta Governor Urges Vigilance as Extreme Heat Grips Capital, 2026](https://inp.polri.go.id/artikel/jakarta-governor-urges-vigilance-as-extreme-heat-grips-capital)
+
 ## What is not known
 
 Open questions, stated as gaps in what the sources show, not as failures of any organisation.
@@ -337,27 +386,21 @@ Open questions, stated as gaps in what the sources show, not as failures of any 
 
 ### Where sources disagree
 
-Held back after the source check (11)
+Held back after the source check (5)
 
 These rest on a claim the source check did not confirm, so they are not shown above. Each can return once its source holds it.
 
-- Jakarta Provincial Government
-- Jakarta Health Agency
 - Jakarta Regional Disaster Management Agency
-- Meteorology, Climatology, and Geophysics Agency (BMKG)
-- Heat advisory, March 2026
 - Cross-agency response, October 2025
 - Tree planting and water mist in peak heat
 - Hot-weather procedure in schools
 - The governor instructs all agencies to act on extreme heat.
-- After a BMKG heatwave forecast, the governor advises residents and the Health Office warns of heat illness.
-- Jakarta's provincial government responds to heat episode by episode. In March 2026, after a heatwave forecast, the governor advised residents and said health facilities were ready, and the Health Office warned of heat illness; earlier measures described in October 2025 could not be read by the source check. No standing city heat action plan was found in the pages read. Researchers have shown that heat falls hardest on dense low-income neighbourhoods, and reporting points to outdoor workers and children's playgrounds.
 
 ## How this was made
 
 Organisations and activities identified in public sources, read on 9 December 2026. It is not a complete list of everyone working on heat in Jakarta, and no organisation was contacted.
 
-7 of 17 claims passed the source check, last run 9 December 2026: each was kept only when every word it rests on was found on its source. A source that only opened does not count. The date of the check is not a date any project moved.
+9 of 17 claims passed the source check, last run 9 December 2026: each was kept only when every word it rests on was found on its source. A source that only opened does not count. The date of the check is not a date any project moved.
 
 Sources were found by web search in English, following the research playbook in plan-2026-12.md; local-language sources were searched only in part. Where a source could not be read, nothing rests on it.
 

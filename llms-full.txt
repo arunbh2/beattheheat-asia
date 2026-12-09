@@ -9511,11 +9511,15 @@ Who is working on heat in the city, what exactly they are doing, what anyone can
 
 Organisations and activities identified in public sources, read on 9 December 2026. It is not a complete list of everyone working on heat in Jakarta, and no organisation was contacted.
 
+Jakarta's provincial government responds to heat episode by episode. In March 2026, after a heatwave forecast, the governor advised residents and said health facilities were ready, and the Health Office warned of heat illness; earlier measures described in October 2025 could not be read by the source check. No standing city heat action plan was found in the pages read. Researchers have shown that heat falls hardest on dense low-income neighbourhoods, and reporting points to outdoor workers and children's playgrounds.
+
 ### Who is doing what
 
 Each card is one piece of work. The lead is named only where a source names one; collaborators carry the role a source gives them. A joint project appears once, under all its partners.
 
 Distinctions kept on every card: based in the city is not working in it; developing a tool that could serve the city is not using it there; announced money is not money spent; planned is not delivered.
+
+- [jk-advisory26] Heat advisory, March 2026 (Announced). After a BMKG heatwave forecast, the governor advised residents to take measures against rising temperatures and said public health facilities were fully prepared. The Health Office warned of dehydration, heat exhaustion and heatstroke, particularly for children and the elderly, and authorities recommended limiting strenuous outdoor activity between 11 am and 3 pm. Lead: Jakarta Provincial Government. With: Jakarta Health Agency (public warning on heat illness); Meteorology, Climatology, and Geophysics Agency (BMKG) (heatwave forecast). Where: Jakarta (City-wide). People: Older people, Children, Outdoor workers. Evaluation: null Evidence: The organisation's own account. Sources: https://inp.polri.go.id/artikel/jakarta-governor-urges-vigilance-as-extreme-heat-grips-capital
 
 - [jk-justice] Thermal justice and green open space (Completed). A study of urban heat and green open space in Jakarta and how green space contributes to thermal justice. Dense low-income neighbourhoods had become heat islands; residents lacked access to cooling devices, and informal workers cooled off on terraces or in the nearest park. Lead: National Research and Innovation Agency (BRIN) and co-authors. Where: Jakarta (City-wide). People: Low-income households, Informal workers. Evaluation: null Evidence: Own account and independent reporting. Sources: https://www.frontiersin.org/journals/human-dynamics/articles/10.3389/fhumd.2023.1237515/full https://www.thejakartapost.com/indonesia/2023/10/22/lack-of-cooling-put-poorat-higher-risk-in-hotter-jakarta
 
@@ -9535,6 +9539,8 @@ No announced money for heat work in Jakarta was found in the sources reviewed.
 
 - October 2023 (event): A study finds dense low-income neighbourhoods have become heat islands.
 
+- March 2026 (event): After a BMKG heatwave forecast, the governor advises residents and the Health Office warns of heat illness.
+
 ### Organisations
 
 One card per organisation, with its verified names. Membership of the Collective does not on its own establish a role in any piece of work.
@@ -9548,6 +9554,12 @@ One card per organisation, with its verified names. Membership of the Collective
 - WRI Indonesia (also WRI): Warned of a rising risk of heat stress, in reporting on unshaded playgrounds.
 
 ### Who has public authority to act
+
+- Jakarta Provincial Government (Pemprov DKI): Directs the cross-agency response to heat episodes and issues advice to residents.
+
+- Jakarta Health Agency (Dinkes): Prepares health facilities and warns the public, naming the elderly, children and outdoor workers as vulnerable.
+
+- Meteorology, Climatology, and Geophysics Agency (BMKG) (BMKG): Records temperatures and forecasts heat.
 
 ### What is not known
 
@@ -9567,15 +9579,7 @@ One card per organisation, with its verified names. Membership of the Collective
 
 ### Held back after the source check
 
-- Jakarta Provincial Government
-
-- Jakarta Health Agency
-
 - Jakarta Regional Disaster Management Agency
-
-- Meteorology, Climatology, and Geophysics Agency (BMKG)
-
-- Heat advisory, March 2026
 
 - Cross-agency response, October 2025
 
@@ -9584,10 +9588,6 @@ One card per organisation, with its verified names. Membership of the Collective
 - Hot-weather procedure in schools
 
 - The governor instructs all agencies to act on extreme heat.
-
-- After a BMKG heatwave forecast, the governor advises residents and the Health Office warns of heat illness.
-
-- Jakarta's provincial government responds to heat episode by episode. In March 2026, after a heatwave forecast, the governor advised residents and said health facilities were ready, and the Health Office warned of heat illness; earlier measures described in October 2025 could not be read by the source check. No standing city heat action plan was found in the pages read. Researchers have shown that heat falls hardest on dense low-income neighbourhoods, and reporting points to outdoor workers and children's playgrounds.
 
 ## Kathmandu: who is doing what about heat?
 
@@ -10846,7 +10846,7 @@ Public schemes that could cushion a household through a hot season, in 6 countri
 
 https://beattheheat.asia/growing/
 
-See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 155 changes are recorded since 23 October 2026, 10 of them corrections or revised interpretations and 19 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
+See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 156 changes are recorded since 23 October 2026, 10 of them corrections or revised interpretations and 19 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
 
 ### How the work behind the commons grew
 
@@ -10861,6 +10861,8 @@ Dated by the publication date of the work Common Shade draws on (1166 of 1999 wo
 - 2026 so far: 259 works published (152 with a known month), 1166 in all by the end of the period. Financing: 230; Institutions and plans: 136; Practical measures: 260; Experience: 109; Evidence: 431.
 
 ### Changes, newest first
+
+- Tool improved: Who is doing what about heat: Singapore, Bangkok and Jakarta, and deeper Delhi and Mumbai. Added 9 December 2026 · Feature published 9 December 2026. Why it matters (our reading): Three new city profiles follow heat work activity by activity in Singapore, Bangkok and Jakarta, and the Delhi and Mumbai profiles now carry their 2026 plans, health preparations, cool roof pilots, the climate budget and an independent ground study. Plans stay apart from delivery, announced money from money spent, and modelled figures from recorded ones; where sources disagree, both are shown. Places: Singapore, Thailand, Indonesia, India. People: Workers in heat-exposed jobs, Older people. Topics: Heat-safe work, Heat action plans. Review: Ninety-two public sources staged for the shared batch and checked in several runs, with archive copies for pages that refuse automated readers; 136 of 148 claims across the batch's twelve cities passed. A second-model critique reworded plans, scenarios and official accounts so none runs ahead of its source. Six pages could not be read, so twelve claims are held: Jakarta provincial news of October 2025, UNDP work with Bangkok, and UNEP heat cooperation in Mumbai among them. No organisation was contacted.. Next: Explore who is doing what in Bangkok https://beattheheat.asia/cities/bangkok/who-is-doing-what/#directory. Connections: Heat action plans (from the site's records): City heat plans, cooling centres, workplace heat rules and health preparations, each at the stage its source shows. What it took to add this: The question: Who is working on heat in Delhi, Mumbai, Bangkok, Singapore and Jakarta, what exactly are they doing, and what is still only planned? 92 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 85 confirmed, and 7 could not be (5 blocked automated reading, 2 did not respond). 53 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason. Still open: Independent evaluations of any measure in the five cities; Thai, Bahasa Indonesia, Hindi and Marathi sources read more fully; what the Jakarta measures of October 2025 delivered; spending records behind the Mumbai climate budget.
 
 - Evidence added: What workers, health staff and families in Delhi and Amravati said about heat. Added 9 December 2026 · Findings from a heatwave landscape assessment and gap analysis read into existing pages 9 December 2026. Why it matters (our reading): A 2026 field assessment by GIZ India with ADRA India, drawn from focus groups and interviews, now strengthens the pages on homes that are also workplaces, care through heat, rest without losing income, construction sites and workplace heat law, and joins the Evidence map. Places: India. Review: Each line shows only when the terms it rests on were found in the report; accounts are participant-reported and local, and no participant or staff member is named. Next: Read what people said about rest and income https://beattheheat.asia/rest-without-losing-income/.
 
