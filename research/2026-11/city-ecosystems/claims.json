@@ -2484,7 +2484,7 @@
   {
    "id": "c-sg-mom",
    "where": "Singapore",
-   "text": "Employers must apply the Ministry of Manpower's heat stress measures by WBGT band, including acclimatisation over at least 7 days, a buddy system, and hourly rest breaks of at least 15 minutes for heavy work at 33°C WBGT; enhanced measures took effect on 1 December 2026.",
+   "text": "The Ministry of Manpower requires employers to apply heat stress measures by WBGT band, including acclimatisation over at least 7 days, a buddy system, and hourly rest breaks of at least 15 minutes for heavy work at 33°C WBGT; enhanced measures took effect on 1 December 2026.",
    "rests_on": [
     [
      "sg-mom",
@@ -2560,7 +2560,7 @@
   {
    "id": "c-sg-ura",
    "where": "Singapore",
-   "text": "The URA's Master Plan 2025 uses environmental modelling for wind flow and ventilation; developers at Lentor Hills Estate must protect wind corridors identified by wind studies.",
+   "text": "The URA's Master Plan 2025 uses environmental modelling for wind flow and ventilation; developers at Lentor Hills Estate are required to protect wind corridors identified by wind studies.",
    "rests_on": [
     [
      "sg-ura",
