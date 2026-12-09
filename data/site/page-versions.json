@@ -13816,8 +13816,8 @@
   "changed": "2026-12-07"
  },
  "/cooling-options/": {
-  "hash": "f456f5debbb1bc8d",
-  "changed": "2026-12-05"
+  "hash": "49263dcf4830c453",
+  "changed": "2026-12-09"
  },
  "/corrections/": {
   "hash": "6dfa4315794a1cbe",
@@ -13868,7 +13868,7 @@
   "changed": "2026-12-02"
  },
  "/evidence-map/": {
-  "hash": "742fee21d1090015",
+  "hash": "7ca6611723e57777",
   "changed": "2026-12-09"
  },
  "/evidence/": {
@@ -13888,7 +13888,7 @@
   "changed": "2026-12-04"
  },
  "/for-ai/": {
-  "hash": "6f4f555ca3e86a23",
+  "hash": "bf593cfd136ee4eb",
   "changed": "2026-12-09"
  },
  "/fund/": {
@@ -13912,7 +13912,7 @@
   "changed": "2026-12-06"
  },
  "/growing/": {
-  "hash": "f98d5a84c2c12117",
+  "hash": "1c222825b35d4dd5",
   "changed": "2026-12-09"
  },
  "/guide/": {
@@ -14724,7 +14724,7 @@
   "changed": "2026-12-06"
  },
  "/heat-economy/money/": {
-  "hash": "dde80f8b43fceec7",
+  "hash": "d79aae5536a68df4",
   "changed": "2026-12-09"
  },
  "/heat-economy/money/careers/": {
@@ -14764,7 +14764,7 @@
   "changed": "2026-12-07"
  },
  "/heat-network/": {
-  "hash": "8c0692d4e97240db",
+  "hash": "99838b24067c3b69",
   "changed": "2026-12-09"
  },
  "/heat-risk-assessment/": {
@@ -15432,11 +15432,11 @@
   "changed": "2026-11-30"
  },
  "/news/": {
-  "hash": "a4a7a8f14d5b7ca9",
+  "hash": "3a6af83de41606fe",
   "changed": "2026-12-09"
  },
  "/opportunities/": {
-  "hash": "d0c876126d5964ae",
+  "hash": "1c9be784b6a07e8b",
   "changed": "2026-12-09"
  },
  "/opportunities/car-clasp-associate-india/": {
@@ -15467,9 +15467,25 @@
   "hash": "72ef2d2c77ab38a1",
   "changed": "2026-12-05"
  },
+ "/opportunities/car-nus-coolnus-rf-35064/": {
+  "hash": "cb07504cd67a2c84",
+  "changed": "2026-10-01"
+ },
+ "/opportunities/car-nus-ghhinsea-comms-35102/": {
+  "hash": "f2ea7b7cb107d063",
+  "changed": "2026-10-01"
+ },
+ "/opportunities/car-nus-ghhinsea-po-35104/": {
+  "hash": "0426e5816a5e4f26",
+  "changed": "2026-10-01"
+ },
  "/opportunities/car-nus-hrpc-programme-manager/": {
   "hash": "8a2a8841d83f4ba2",
   "changed": "2026-12-05"
+ },
+ "/opportunities/car-nus-hrpc-ra-33856/": {
+  "hash": "89173e1f91a713bd",
+  "changed": "2026-10-01"
  },
  "/opportunities/car-nus-microclimate-ra-33562/": {
   "hash": "0690dc0839fb0e8b",
@@ -15502,6 +15518,10 @@
  "/opportunities/car-unep-scccs-mel-287469/": {
   "hash": "e5a1956d43b4b8eb",
   "changed": "2026-12-09"
+ },
+ "/opportunities/car-unep-u4e-ee-specialist-288890/": {
+  "hash": "b67fc5c29878c954",
+  "changed": "2026-10-01"
  },
  "/opportunities/car-unep-urban-heat-expert-287135/": {
   "hash": "a0da125676482fc6",
@@ -15571,6 +15591,14 @@
   "hash": "f24b79a17aa2123e",
   "changed": "2026-12-09"
  },
+ "/opportunities/opp-liveability-cool-earth-2027/": {
+  "hash": "14c6e2b7056c98d3",
+  "changed": "2026-10-01"
+ },
+ "/opportunities/opp-plos-climate-heat-health-2026/": {
+  "hash": "d3c980a2fe2e63a0",
+  "changed": "2026-10-01"
+ },
  "/opportunities/opp-undp-brc-women-heat-2026/": {
   "hash": "707c4c72bc36f551",
   "changed": "2026-12-05"
@@ -15600,7 +15628,7 @@
   "changed": "2026-10-01"
  },
  "/paths/funder/": {
-  "hash": "63f62faa7bf13b00",
+  "hash": "7258e479ec68b123",
   "changed": "2026-12-09"
  },
  "/paths/health/": {
@@ -15612,7 +15640,7 @@
   "changed": "2026-10-31"
  },
  "/paths/research/": {
-  "hash": "414e5b36b5bed779",
+  "hash": "4ef0fa9328431701",
   "changed": "2026-12-09"
  },
  "/paying-for-protection/": {
@@ -15976,7 +16004,7 @@
   "changed": "2026-12-06"
  },
  "/sources/": {
-  "hash": "03a3e285e661c360",
+  "hash": "0709470d8a081c75",
   "changed": "2026-12-09"
  },
  "/sources/open-data/": {
@@ -15992,8 +16020,8 @@
   "changed": "2026-11-26"
  },
  "/understand/": {
-  "hash": "f22e0c4dfe709e4f",
-  "changed": "2026-12-06"
+  "hash": "bcfc8432c53a93ed",
+  "changed": "2026-12-09"
  },
  "/understand/cooling-trap/": {
   "hash": "8972ae3db3eca3af",
@@ -16002,6 +16030,10 @@
  "/understand/corporate-esg/": {
   "hash": "82416e83d9c695ab",
   "changed": "2026-12-07"
+ },
+ "/understand/csr/": {
+  "hash": "d9232384c8499098",
+  "changed": "2026-12-09"
  },
  "/understand/food-and-agriculture/": {
   "hash": "a5b6d2b2bd88d6bd",

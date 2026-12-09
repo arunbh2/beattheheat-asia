@@ -5,7 +5,7 @@ updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
-> Find work, research and funding opportunities to help protect people from extreme heat. 15 open with direct or related heat relevance, each checked against its official listing.
+> Find work, research and funding opportunities to help protect people from extreme heat. 22 open with direct or related heat relevance, each checked against its official listing.
 
 Opportunities
 
@@ -15,11 +15,11 @@ Find work, research and funding opportunities to help protect people from extrem
 
 Jobs, individual consultancies, fellowships and research posts for people; grants, research calls, tenders and challenges for organisations. Each links to the official listing, says why it matters for heat, and shows when its source was last checked.
 
-[Jobs and consultancies5 open now · Paid roles and individual consultancies, each linked to the employer's own listing.](?view=jobs)[Funding and RFPs5 open now · Grants, research calls, tenders and challenges for organisations.](?view=funding)[Fellowships and research5 open now · Fellowships, studentships, internships, research posts and research funding calls.](?view=research)
+[Jobs and consultancies8 open now · Paid roles and individual consultancies, each linked to the employer's own listing.](?view=jobs)[Funding and RFPs7 open now · Grants, research calls, tenders and challenges for organisations.](?view=funding)[Fellowships and research7 open now · Fellowships, studentships, internships, research posts and research funding calls.](?view=research)
 
 Checked 2 of 376 network organisations in the latest review cycle (5 December 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
 
-15 open opportunities with direct or related heat relevance; 4 more at heat-network organisations; 15 in the archive.
+22 open opportunities with direct or related heat relevance; 4 more at heat-network organisations; 15 in the archive.
 
 Individual consultancyFor individualsDirect heat relevanceOpenVerified
 
@@ -92,6 +92,39 @@ Conflicting informationThe terms of reference give two dates for proposals: 18 D
 
 [View official listing](https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot)
 [Share on WhatsApp](https://wa.me/?text=CEEW%20request%20for%20proposals%3A%20insurance%20broker%20for%20a%20heat%20insurance%20pilot%20in%20Delhi%20and%20Amravati%2C%20Council%20on%20Energy%2C%20Environment%20and%20Water%20(CEEW)%0ALocation%3A%20Shalimar%20Bagh%2C%20North%20West%20Delhi%2C%20and%20Amravati%20district%2C%20Maharashtra%2C%20India.%0ADeadline%3A%2011%20December%202026%2C%2023%3A59%20IST%20%C2%B7%202%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fopp-ceew-incris-heat-insurance-broker-2026%2F)
+
+Individual consultancyFor individualsDirect heat relevanceOpenVerified
+
+### [Energy Efficiency Specialist: ASEAN Cooling Strategy (United for Efficiency)](https://beattheheat.asia/opportunities/car-unep-u4e-ee-specialist-288890/)
+
+[UN Environment Programme](https://beattheheat.asia/heat-network/#org-unenvironmentprogramme)
+
+**Location**: Listed under the Paris duty station, with the work location given as remote. Remote
+
+**Why this is relevant to heat**: Supports the ASEAN Cooling Strategy project; experience on energy-efficient cooling is asked for.
+
+**Deadline**: 11 December 2026, 23:59 ET · 2 days leftAs published: “Closes 12 December 2026, 04:59 UTC (11 December, 23:59 in New York)”
+
+**Pay**: Not disclosed
+
+**Source checked**: 9 December 2026
+
+Eligibility and source details
+
+**Experience**: Experienced
+
+**Contract or duration**: Consultancy, as the listing states.
+
+**Who can apply and from where**: Not stated
+
+**How to apply**: As described on the official listing.
+
+**Reference**: 288890
+
+**Sources**: [United Nations Careers (UNEP): Energy Efficiency Specialist, job opening data](https://careers.un.org/api/public/opening/jo/288890/en)
+
+[View official listing](https://careers.un.org/jobSearchDescription/288890?language=en)
+[Share on WhatsApp](https://wa.me/?text=Energy%20Efficiency%20Specialist%3A%20ASEAN%20Cooling%20Strategy%20(United%20for%20Efficiency)%2C%20UN%20Environment%20Programme%0ALocation%3A%20Listed%20under%20the%20Paris%20duty%20station%2C%20with%20the%20work%20location%20given%20as%20remote.%0ADeadline%3A%2011%20December%202026%2C%2023%3A59%20ET%20%C2%B7%202%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-unep-u4e-ee-specialist-288890%2F)
 
 Individual consultancyFor individualsDirect heat relevanceOpenVerified
 
@@ -260,6 +293,39 @@ Eligibility and source details
 [View official listing](https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/)
 [Share on WhatsApp](https://wa.me/?text=HGHI-Salata%20Burke%20Climate%20and%20Health%20Research%20Fellowship%2C%202027%20to%202028%20cohort%2C%20Harvard%20Global%20Health%20Institute%0ALocation%3A%20Harvard%20University%3B%20applicants%20need%20a%20Harvard%20faculty%20mentor%20whose%20department%20hosts%20the%20fellow.%0ADeadline%3A%203%20January%202027%2C%2023%3A59%20ET%20%C2%B7%2025%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-hghi-burke-climate-2027%2F)
 
+Innovation challenge or prizeFor organisationsDirect heat relevanceOpenVerified
+
+### [The Liveability Challenge 2027: Cool Earth](https://beattheheat.asia/opportunities/opp-liveability-cool-earth-2027/)
+
+[The Liveability Challenge (Temasek Foundation)](https://beattheheat.asia/heat-network/#org-temasektrust)
+
+**Location**: Southeast Asia.
+
+**Why this is relevant to heat**: The Cool Earth track is about heat.
+
+**Deadline**: 12 February 2027 (cut-off time not published)As published: “12 February 2027”
+
+**Funding**: Not published
+
+**Source checked**: 9 December 2026
+
+Eligibility and source details
+
+**Experience**: Not stated
+
+**Contract or duration**: Not stated
+
+**Who can apply and from where**: Projects that apply to Southeast Asia.
+
+**How to apply**: As described on the official listing.
+
+**From the listing**: “Cool Earth”
+
+**Sources**: [The Liveability Challenge: The Liveability Challenge: Cool Earth](https://www.theliveabilitychallenge.org/cool-earth) · [The Liveability Challenge: The Liveability Challenge](https://www.theliveabilitychallenge.org/)
+
+[View official listing](https://www.theliveabilitychallenge.org/cool-earth)
+[Share on WhatsApp](https://wa.me/?text=The%20Liveability%20Challenge%202027%3A%20Cool%20Earth%2C%20The%20Liveability%20Challenge%20(Temasek%20Foundation)%0ALocation%3A%20Southeast%20Asia.%0ADeadline%3A%2012%20February%202027%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fopp-liveability-cool-earth-2027%2F)
+
 Partnership or support callFor organisationsRelated to heat resilienceRolling (as stated)Verified
 
 ### [GCF Readiness support: proposals accepted at any time, recommended by 31 March 2027](https://beattheheat.asia/opportunities/opp-gcf-readiness-2027/)
@@ -290,6 +356,39 @@ Eligibility and source details
 
 [View official listing](https://www.greenclimate.fund/readiness)
 [Share on WhatsApp](https://wa.me/?text=GCF%20Readiness%20support%3A%20proposals%20accepted%20at%20any%20time%2C%20recommended%20by%2031%20March%202027%2C%20Green%20Climate%20Fund%0ALocation%3A%20Developing%20countries%20that%20are%20Parties%20to%20the%20UNFCCC.%0ADeadline%3A%2031%20March%202027%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fopp-gcf-readiness-2027%2F)
+
+JobFor individualsDirect heat relevanceOpenVerified
+
+### [Assistant Manager, Communications & Engagement (1-year contract)](https://beattheheat.asia/opportunities/car-nus-ghhinsea-comms-35102/)
+
+National University of Singapore
+
+**Location**: Singapore.
+
+**Why this is relevant to heat**: Communications for coordinated action on extreme heat and public health.
+
+**Deadline**: No deadline published (not the same as rolling)
+
+**Pay**: Not disclosed
+
+**Source checked**: 9 December 2026
+
+Eligibility and source details
+
+**Experience**: Mid-level
+
+**Contract or duration**: A one-year contract, as the listing states.
+
+**Who can apply and from where**: Not stated
+
+**How to apply**: As described on the official listing.
+
+**Reference**: 35102
+
+**Sources**: [National University of Singapore: Assistant Manager, Communications & Engagement (1-year contract)](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Assistant-Manager%2C-Communications-&-Engagement-%281-year-contract%29-Kent/61938344/)
+
+[View official listing](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Assistant-Manager%2C-Communications-&-Engagement-%281-year-contract%29-Kent/61938344/)
+[Share on WhatsApp](https://wa.me/?text=Assistant%20Manager%2C%20Communications%20%26%20Engagement%20(1-year%20contract)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nus-ghhinsea-comms-35102%2F)
 
 JobFor individualsDirect heat relevanceOpenVerified
 
@@ -352,6 +451,39 @@ Eligibility and source details
 
 [View official listing](https://www.clasp.ngo/associate-india-program/)
 [Share on WhatsApp](https://wa.me/?text=Associate%2C%20India%20Program%2C%20CLASP%0ALocation%3A%20New%20Delhi%20office%2C%20with%20time%20at%20government%20and%20private%20sector%20partners'%20offices.%0ADeadline%3A%20Until%20filled%2C%20as%20the%20source%20states%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-clasp-associate-india%2F)
+
+Partnership or support callFor organisationsDirect heat relevanceOpenVerified
+
+### [Call for submissions: heat and health (PLOS Climate)](https://beattheheat.asia/opportunities/opp-plos-climate-heat-health-2026/)
+
+[PLOS Climate (call shared by the Global Heat Health Information Network)](https://beattheheat.asia/heat-network/#org-ghhin)
+
+**Location**: Open to research from anywhere.
+
+**Why this is relevant to heat**: Heat and health is the subject of the call.
+
+**Deadline**: No deadline published (not the same as rolling)
+
+**Funding**: No payment or funding: an unpaid contribution
+
+**Source checked**: 9 December 2026
+
+Eligibility and source details
+
+**Experience**: Not stated
+
+**Contract or duration**: Not stated
+
+**Who can apply and from where**: Researchers submitting to the journal; the call notes fee support for authors in Research4Life countries.
+
+**How to apply**: As described on the official listing.
+
+**From the listing**: “Heat resilience in healthcare systems”
+
+**Sources**: [Global Heat Health Information Network: PLOS Climate call for submissions on heat and health](https://heathealth.info/resources/plos-climate-call-for-submissions-on-heat-and-health/)
+
+[View official listing](https://heathealth.info/resources/plos-climate-call-for-submissions-on-heat-and-health/)
+[Share on WhatsApp](https://wa.me/?text=Call%20for%20submissions%3A%20heat%20and%20health%20(PLOS%20Climate)%2C%20PLOS%20Climate%20(call%20shared%20by%20the%20Global%20Heat%20Health%20Information%20Network)%0ALocation%3A%20Open%20to%20research%20from%20anywhere.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fopp-plos-climate-heat-health-2026%2F)
 
 Individual consultancyFor individualsRelated to heat resilienceStatus unclearVerified
 
@@ -547,6 +679,72 @@ Eligibility and source details
 [View official listing](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Programme-Manager%2C-Heat-Resilience-&-Performance-Centre-%282-year-contract%29-Kent/58818644/)
 [Share on WhatsApp](https://wa.me/?text=Programme%20Manager%2C%20Heat%20Resilience%20%26%20Performance%20Centre%20(2-year%20contract)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Kent%20Ridge%20Campus%2C%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nus-hrpc-programme-manager%2F)
 
+JobFor individualsDirect heat relevanceOpenVerified
+
+### [Project Officer, Policy & ASEAN Engagement (1-year contract)](https://beattheheat.asia/opportunities/car-nus-ghhinsea-po-35104/)
+
+National University of Singapore
+
+**Location**: Singapore.
+
+**Why this is relevant to heat**: Turns heat-health research into practical policy recommendations with ASEAN partners.
+
+**Deadline**: No deadline published (not the same as rolling)
+
+**Pay**: Not disclosed
+
+**Source checked**: 9 December 2026
+
+Eligibility and source details
+
+**Experience**: Mid-level
+
+**Contract or duration**: A one-year contract, as the listing states.
+
+**Who can apply and from where**: Not stated
+
+**How to apply**: As described on the official listing.
+
+**Reference**: 35104
+
+**Sources**: [National University of Singapore: Project Officer, Policy & ASEAN Engagement (1-year contract)](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Project-Officer%2C-Policy-&-ASEAN-Engagement-%281-year-contract%29-Kent/61938444/)
+
+[View official listing](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Project-Officer%2C-Policy-&-ASEAN-Engagement-%281-year-contract%29-Kent/61938444/)
+[Share on WhatsApp](https://wa.me/?text=Project%20Officer%2C%20Policy%20%26%20ASEAN%20Engagement%20(1-year%20contract)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nus-ghhinsea-po-35104%2F)
+
+Research positionFor individualsDirect heat relevanceOpenVerified
+
+### [Research Assistant (Heat Resilience and Performance Centre)](https://beattheheat.asia/opportunities/car-nus-hrpc-ra-33856/)
+
+National University of Singapore
+
+**Location**: Singapore.
+
+**Why this is relevant to heat**: A research post at the Heat Resilience and Performance Centre, which studies extreme heat as a health and performance challenge.
+
+**Deadline**: No deadline published (not the same as rolling)
+
+**Pay**: Not disclosed
+
+**Source checked**: 9 December 2026
+
+Eligibility and source details
+
+**Experience**: Entry
+
+**Contract or duration**: As stated in the listing.
+
+**Who can apply and from where**: Not stated
+
+**How to apply**: As described on the official listing.
+
+**Reference**: 33856
+
+**Sources**: [National University of Singapore: Research Assistant (Heat Resilience and Performance Centre)](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Assistant-%28Heat-Resilience-and-Performance-Centre%29-Kent/58192044/)
+
+[View official listing](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Assistant-%28Heat-Resilience-and-Performance-Centre%29-Kent/58192044/)
+[Share on WhatsApp](https://wa.me/?text=Research%20Assistant%20(Heat%20Resilience%20and%20Performance%20Centre)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nus-hrpc-ra-33856%2F)
+
 Research positionFor individualsDirect heat relevanceOpenVerified
 
 ### [Research Assistant (Urban Microclimate Modeling and Graph Neural Networks)](https://beattheheat.asia/opportunities/car-nus-microclimate-ra-33562/)
@@ -610,6 +808,39 @@ Eligibility and source details
 
 [View official listing](https://careers.nus.edu.sg/NUS/job/COLLEGE-OF-DESIGN-&-ENG-Research-EngineerAssistant-%28Environmental-and-Thermal-Sensing%29-Kent/57408144/)
 [Share on WhatsApp](https://wa.me/?text=Research%20Engineer%2FAssistant%20(Environmental%20and%20Thermal%20Sensing)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Kent%20Ridge%20Campus%2C%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nus-thermal-sensing-engineer%2F)
+
+Research positionFor individualsDirect heat relevanceOpenVerified
+
+### [Research Fellow (Environmental, Energy and Thermal Simulation)](https://beattheheat.asia/opportunities/car-nus-coolnus-rf-35064/)
+
+National University of Singapore
+
+**Location**: Singapore.
+
+**Why this is relevant to heat**: Simulation work for CoolNUS, a campus-scale living laboratory for urban heat.
+
+**Deadline**: No deadline published (not the same as rolling)
+
+**Pay**: Not disclosed
+
+**Source checked**: 9 December 2026
+
+Eligibility and source details
+
+**Experience**: Postdoctoral
+
+**Contract or duration**: As stated in the listing.
+
+**Who can apply and from where**: Not stated
+
+**How to apply**: As described on the official listing.
+
+**Reference**: 35064
+
+**Sources**: [National University of Singapore: Research Fellow (Environmental, Energy and Thermal Simulation)](https://careers.nus.edu.sg/NUS/job/COLLEGE-OF-DESIGN-&-ENG-Research-Fellow-%28Environmental%2C-Energy-and-Thermal-Simulation%29-Kent/61760544/)
+
+[View official listing](https://careers.nus.edu.sg/NUS/job/COLLEGE-OF-DESIGN-&-ENG-Research-Fellow-%28Environmental%2C-Energy-and-Thermal-Simulation%29-Kent/61760544/)
+[Share on WhatsApp](https://wa.me/?text=Research%20Fellow%20(Environmental%2C%20Energy%20and%20Thermal%20Simulation)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nus-coolnus-rf-35064%2F)
 
 Research positionFor individualsRelated to heat resilienceOpenVerified
 

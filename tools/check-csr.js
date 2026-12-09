@@ -39,7 +39,7 @@ for (const code of codes) { const c = T.COUNTRIES[code], sh = T.gate(c.lines).sh
 // the page
 const txtOf = H => H.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&#39;|&rsquo;/g, "'").replace(/&quot;/g, '"').replace(/\s+/g, " ");
 const H = read(`${T.PAGE.slug}/index.html`), txt = txtOf(H), all = T.ALL(), on = new Set(T.gate(all).shown);
-const wrong = all.filter(c => on.has(c) !== txt.includes(c.text.slice(0, 70)));
+const wrong = all.filter(c => on.has(c) !== txt.includes(c.text));
 ok(!wrong.length, `/${T.PAGE.slug}/ shows exactly the lines whose terms were found (${on.size} of ${all.length})${wrong.length ? `; wrong: ${wrong[0].text.slice(0, 50)}` : ""}`, BUILD);
 const D = documents(all), badLink = D.filter(d => (d.status === "checked") !== H.includes(`href="${d.url.replace(/&/g, "&amp;")}"`));
 ok(!badLink.length, `a source is linked once it was checked, and not before${badLink.length ? `; ${badLink[0].sid}` : ""}`, BUILD);
@@ -72,7 +72,7 @@ ok(read("llms.txt").includes("/understand/csr/"), "listed in llms.txt");
 
 // voice: no should/must or em dashes in Common Shade's own words; no named person
 const own = JSON.stringify([W, T.PAGE, Object.values(T.COUNTRIES).map(c => [c.kind, c.fit, c.reading, c.questions, c.checklist])]);
-ok(!/\b(should|must)\b/i.test(own.replace(/CSR money must benefit/g, "")) && !/—/.test(own + JSON.stringify(T.ALL().map(c => c.text))), "voice: no should or must in Common Shade's own words, no em dashes");
+ok(!/\b(should|must)\b/i.test(own) && !/—/.test(own + JSON.stringify(T.ALL().map(c => c.text))), "voice: no should or must in Common Shade's own words, no em dashes");
 
 console.log(fails ? `\n${fails} check(s) failed` : "\nCSR page: all checks passed");
 process.exit(fails ? 1 : 0);

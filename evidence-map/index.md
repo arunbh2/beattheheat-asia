@@ -5,11 +5,11 @@ updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
-> How sure we are, cycle by cycle: 173 studies graded by kind, where evidence looks stronger than the funding we traced, and 59 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 173 studies graded by kind, where evidence looks stronger than the funding we traced, and 60 questions nobody has answered yet.
 
 What is still unknown?
 
-59 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
+60 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
 
 **Read first:** [Questions nobody has answered yet](#questions) · [Stronger evidence, little funding traced](#stronger)
 
@@ -19,7 +19,7 @@ What is still unknown?
 
 How sure are we, and what is still unknown?
 
-Every study graded by kind, cycle by cycle, and 59 questions nobody has answered yet.
+Every study graded by kind, cycle by cycle, and 60 questions nobody has answered yet.
 
 **Read first:** [Questions nobody has answered yet](#questions)
 
@@ -1576,6 +1576,18 @@ Opened 7 December 2026. [How the commons is growing](https://beattheheat.asia/gr
 **What could answer it (our suggestion)**: Compare rest taken during heat alerts in workplaces with and without paid rest.
 
 **Scale**: Two countries, one hot season
+
+- The heat credit squeeze · Uncertain
+
+### When company CSR money pays for heat protection, does anyone keep it running once the CSR period ends?
+
+Opened 9 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+
+**What we have**: Rules on what CSR can fund; few published accounts of what happens to the protection afterwards. [The studies](#ev-squeeze)
+
+**What could answer it (our suggestion)**: Follow a set of CSR-funded water points, shade or cooling spaces for two hot seasons after the money ends.
+
+**Scale**: One district, two hot seasons
 
 - The reactive-spending loop · Uncertain
 
