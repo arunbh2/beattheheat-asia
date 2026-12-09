@@ -552,10 +552,10 @@ window.addEventListener("pageshow",function(){if(sheet&&!sheet.hidden)sheetSet(f
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&sheet&&!sheet.hidden&&!sheet.classList.contains("is-out")){e.preventDefault();sheetSet(false);bur.focus()}});
 if(sheet)sheet.addEventListener("click",function(e){if(e.target.closest("a"))sheetSet(false)});
 if(sheet)sheet.addEventListener("keydown",function(e){if(e.key!=="Tab"||e.shiftKey)return;var f=[].filter.call(sheet.querySelectorAll("a[href],button,summary"),function(x){var d=x.closest("details:not([open])");return x.offsetParent&&(!d||x.parentNode===d)});if(f.length&&document.activeElement===f[f.length-1]){e.preventDefault();bur.focus()}});
-/* search: the index loads the first time it is opened */
+/* search: the index loads the first time it is opened, checked with the server each time (no-cache), so a reader never searches yesterday's list */
 var sd=$("#csn-search-d"),q=$("#csn-q"),res=$("#csn-res"),idx=null,sel=-1;
 function openSearch(fast){if(!sd||!sd.showModal)return location.href="/sources/";sheetSet(false);close(false,true);sd.classList.toggle("csn-d--instant",fast===true);sd.showModal();q.value="";q.focus();res.innerHTML="";sel=-1;q.removeAttribute("aria-activedescendant");q.setAttribute("aria-expanded","false");if(chips)chips.hidden=false;
- if(!idx)fetch("/search-index.json").then(function(r){return r.json()}).then(function(j){idx=j;run()}).catch(function(){$("#csn-hint").textContent="Search could not load. Try the menu."})}
+ if(!idx)fetch("/search-index.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(j){idx=j;run()}).catch(function(){$("#csn-hint").textContent="Search could not load. Try the menu."})}
 $$("[data-csn-search]").forEach(function(b){b.addEventListener("click",function(){openSearch(false)})});
 document.addEventListener("keydown",function(e){var t=e.target;if(e.key==="/"&&!e.metaKey&&!e.ctrlKey&&!(t.isContentEditable||/INPUT|TEXTAREA|SELECT/.test(t.tagName))){e.preventDefault();openSearch(true)}});
 var norm=function(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")};
