@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:49:45.244Z",
+ "updated": "2026-12-09T11:44:54.503Z",
  "days": 120,
  "source": "Europe PMC",
  "items": [
@@ -72,6 +72,16 @@
    "preprint": true,
    "url": "https://doi.org/10.21203/rs.3.rs-11616642/v1",
    "firstAuthor": "Sharma A"
+  },
+  {
+   "title": "Extreme heat and informal urban workers' health - lessons for Latin America and the Caribbean from South Asia.",
+   "journal": "Public health reviews",
+   "date": "2026-11-23",
+   "doi": "10.3389/phrs.2026.1610226",
+   "pmid": "43151705",
+   "preprint": false,
+   "url": "https://doi.org/10.3389/phrs.2026.1610226",
+   "firstAuthor": "Saliva MS"
   },
   {
    "title": "Health and occupational implications of heatwave exposure in Southern India",
@@ -592,16 +602,6 @@
    "preprint": false,
    "url": "https://doi.org/10.1093/ageing/afag315",
    "firstAuthor": "Petraglia L"
-  },
-  {
-   "title": "Prepartum Heat Stress Dysregulates Immune Resilience in Postpartum Dairy Cows.",
-   "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
-   "date": "2026-10-01",
-   "doi": "10.1096/fj.202602708r",
-   "pmid": "42945143",
-   "preprint": false,
-   "url": "https://doi.org/10.1096/fj.202602708r",
-   "firstAuthor": "Tariq A"
   }
  ]
 }
