@@ -44,6 +44,8 @@ Opportunity fields:
 
 Every key fact is an object with `src` (a source key in `research/2026-11/funding-opportunities/sources.js`) and `term` (words that must appear on that page). `core` lists the `[source, term]` pairs a record needs before it is published.
 
+A source that refuses automated readers, where the archive could not save a copy either, may carry `owner_checked: { date, note, terms }` in `sources.js`: the site owner read the page and confirmed those terms. Those terms count as found, the listing's "Source checked" says "by the site owner", and nothing else changes. Only the owner adds it, one source at a time (first used on 9 December 2026 for CEEW's broker request for proposals).
+
 The source check (`verify-sources.yml`, batch `2026-11-funding-opps`) confirms each term on the page or in its stored excerpts. A record whose core terms were not found is held back and named in the build output. A fact whose term was not found shows as "not confirmed".
 
 Editorial readings (`relevance.why`, `note`) are kept apart from published facts and labelled as Common Shade's reading on the page.

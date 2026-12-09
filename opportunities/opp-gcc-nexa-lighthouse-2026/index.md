@@ -25,7 +25,7 @@ Funds proven innovations that help local health actors turn climate-risk signals
 
 **Funding**: USD 250,000 to USD 2,000,000 per award
 
-**Source checked**: 5 December 2026
+**Source checked**: 9 December 2026
 
 **Experience**: Not stated
 
@@ -42,7 +42,7 @@ Not openThe published deadline has passed. This listing is kept in the archive f
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
-**Source checked:** 5 December 2026 · [Grand Challenges Canada: Funding Opportunity: Nexa Lighthouse](https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/)
+**Source checked:** 9 December 2026 · [Grand Challenges Canada: Funding Opportunity: Nexa Lighthouse](https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/)
 
 ## Related on Common Shade
 

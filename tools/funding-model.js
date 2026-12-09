@@ -19,10 +19,12 @@ function load() {
   const LC = read(path.join(INBOX, "link-check.json"), {}), T = LC._terms || {}, X = read(path.join(INBOX, "_excerpts.json"), {});
   const checked = gitDate(path.relative(ROOT, path.join(INBOX, "link-check.json"))) || "";
   const said = key => { const x = X[`src-fo-${key}`] || {}; return norm([x.title || "", ...(x.around || [])].join(" ")); };
-  const opened = key => { const s = SRC[key]; return !!s && /^(OK|REDIRECT|BLOCKED)/.test(String(typeof LC[s.url] === "object" ? (LC[s.url] || {}).status : LC[s.url] || "")); };
-  const has = (key, term) => { const s = SRC[key]; if (!s) return false; const f = typeof LC[s.url] === "object" ? ((LC[s.url] || {}).found || {}) : (T[s.url] || {});
+  const opened = key => { const s = SRC[key]; return !!s && (SRC[key].owner_checked ? true : /^(OK|REDIRECT|BLOCKED)/.test(String(typeof LC[s.url] === "object" ? (LC[s.url] || {}).status : LC[s.url] || ""))); };
+  // a source the site owner read and confirmed by hand when the check could not reach it (owner_checked: { date, terms })
+  const own = (key, term) => { const o = (SRC[key] || {}).owner_checked; return !!o && (term === undefined || (o.terms || []).includes(term)); };
+  const has = (key, term) => { const s = SRC[key]; if (!s) return false; if (own(key, term)) return true; const f = typeof LC[s.url] === "object" ? ((LC[s.url] || {}).found || {}) : (T[s.url] || {});
     return !!f[term] || said(key).includes(norm(term)); };
-  const ran = key => { const s = SRC[key]; return !!s && LC[s.url] !== undefined; };
+  const ran = key => { const s = SRC[key]; return !!s && (LC[s.url] !== undefined || own(key)); };
   // a fact { ..., src, term }: confirmed when its term was found on its source
   const fact = f => !f ? null : Object.assign({}, f, { confirmed: !f.src || !f.term ? null : has(f.src, f.term) });
   const FIELDS = ["purpose", "amount", "budget", "duration", "opens", "eligibility", "geography", "partnership", "cofinancing", "costs", "stages", "documents", "salary", "location", "contract", "summary", "experience", "compensation", "apply", "relevance_evidence", "eligibility_geo", "qualifications", "access_note", "remit", "recipients", "instruments_note", "limits_note"];
@@ -38,8 +40,8 @@ function load() {
     const notRun = keys.filter(k => !ran(k));
     // the record's own check date: the oldest day any of its core sources was actually read (excerpt "checked"), else, for
     // sources read before per-page dates were kept, the commit that recorded the check. Reading another source never moves it.
-    const days = keys.map(k => (X[`src-fo-${k}`] || {}).checked || checked).filter(Boolean).sort();
-    out.check = { checked: notRun.length ? "" : (days[0] || checked), ok: keys.length ? keys.every(opened) : null, confirmed: notRun.length ? null : !missing.length, missing, batch: BATCH, not_run: notRun };
+    const days = keys.map(k => own(k) ? SRC[k].owner_checked.date : (X[`src-fo-${k}`] || {}).checked || checked).filter(Boolean).sort();
+    out.check = { checked: notRun.length ? "" : (days[0] || checked), ok: keys.length ? keys.every(opened) : null, confirmed: notRun.length ? null : !missing.length, missing, by_owner: keys.some(k => own(k)), batch: BATCH, not_run: notRun };
     out.sources = (r.sources || keys).map(k => SRC[k] ? { key: k, url: SRC[k].url, label: `${SRC[k].publisher}: ${SRC[k].title}`, opened: opened(k) } : { key: k, url: "", label: k, opened: false });
     return out;
   }

@@ -13604,8 +13604,8 @@
   "changed": "2026-12-09"
  },
  "/actions/": {
-  "hash": "3602c5ee6efa7cd1",
-  "changed": "2026-12-07"
+  "hash": "6ff7700277d33cd3",
+  "changed": "2026-12-09"
  },
  "/approach/": {
   "hash": "e89e4d4a4230d3af",
@@ -13700,7 +13700,7 @@
   "changed": "2026-12-09"
  },
  "/cities/delhi/": {
-  "hash": "b52c3408c49aad62",
+  "hash": "5594dd90ef8ce2ee",
   "changed": "2026-12-09"
  },
  "/cities/delhi/who-is-doing-what/": {
@@ -13820,7 +13820,7 @@
   "changed": "2026-12-07"
  },
  "/countries/india/": {
-  "hash": "a5de1e5bddc68154",
+  "hash": "96aed5c69586cd20",
   "changed": "2026-12-09"
  },
  "/countries/indonesia/": {
@@ -13872,7 +13872,7 @@
   "changed": "2026-12-04"
  },
  "/for-ai/": {
-  "hash": "923341f611a48117",
+  "hash": "26ae50c7f03674ff",
   "changed": "2026-12-09"
  },
  "/fund/": {
@@ -13896,7 +13896,7 @@
   "changed": "2026-12-06"
  },
  "/growing/": {
-  "hash": "099412f1a5b7eabc",
+  "hash": "0c37659c0710fb55",
   "changed": "2026-12-09"
  },
  "/guide/": {
@@ -13916,8 +13916,8 @@
   "changed": "2026-12-07"
  },
  "/heat-assembly/": {
-  "hash": "0efdd199124821f7",
-  "changed": "2026-12-07"
+  "hash": "79f6967487cc84b3",
+  "changed": "2026-12-09"
  },
  "/heat-economic-risk/": {
   "hash": "fe0008eb0f4106fa",
@@ -14708,7 +14708,7 @@
   "changed": "2026-12-06"
  },
  "/heat-economy/money/": {
-  "hash": "7853fa1f49f00ed8",
+  "hash": "dde80f8b43fceec7",
   "changed": "2026-12-09"
  },
  "/heat-economy/money/careers/": {
@@ -14748,8 +14748,8 @@
   "changed": "2026-12-07"
  },
  "/heat-network/": {
-  "hash": "fd9c2cc46908cfc7",
-  "changed": "2026-12-07"
+  "hash": "8f6553f0d3adc71e",
+  "changed": "2026-12-09"
  },
  "/heat-risk-assessment/": {
   "hash": "c51b3f9df0893166",
@@ -14940,8 +14940,8 @@
   "changed": "2026-11-26"
  },
  "/live-through-a-heatwave/": {
-  "hash": "9a6fa392f4d118fc",
-  "changed": "2026-12-07"
+  "hash": "35a6548e7959ae63",
+  "changed": "2026-12-09"
  },
  "/living-knowledge/": {
   "hash": "518992bb5de1e74b",
@@ -15412,7 +15412,7 @@
   "changed": "2026-12-09"
  },
  "/opportunities/": {
-  "hash": "91b73eeae71edb37",
+  "hash": "d0c876126d5964ae",
   "changed": "2026-12-09"
  },
  "/opportunities/car-clasp-associate-india/": {
@@ -15420,7 +15420,7 @@
   "changed": "2026-12-05"
  },
  "/opportunities/car-hghi-burke-climate-2027/": {
-  "hash": "245aa1807972fb17",
+  "hash": "3a8a377915d6d503",
   "changed": "2026-12-09"
  },
  "/opportunities/car-nrdcin-admin-assistant-2026/": {
@@ -15476,8 +15476,8 @@
   "changed": "2026-12-05"
  },
  "/opportunities/car-unep-scccs-mel-287469/": {
-  "hash": "5661c42b662730a9",
-  "changed": "2026-12-05"
+  "hash": "e5a1956d43b4b8eb",
+  "changed": "2026-12-09"
  },
  "/opportunities/car-unep-urban-heat-expert-287135/": {
   "hash": "a0da125676482fc6",
@@ -15499,6 +15499,10 @@
   "hash": "4d8cdf230dbda28c",
   "changed": "2026-10-01"
  },
+ "/opportunities/opp-ceew-incris-heat-insurance-broker-2026/": {
+  "hash": "d218ee5c0762a63d",
+  "changed": "2026-12-09"
+ },
  "/opportunities/opp-cool-bth-eoi/": {
   "hash": "cb37764a9f457bd6",
   "changed": "2026-12-05"
@@ -15508,7 +15512,7 @@
   "changed": "2026-12-05"
  },
  "/opportunities/opp-gcc-nexa-lighthouse-2026/": {
-  "hash": "9ab19cd0051e6328",
+  "hash": "d42c3cc33103d9f4",
   "changed": "2026-12-09"
  },
  "/opportunities/opp-gcf-readiness-2027/": {
@@ -15524,24 +15528,24 @@
   "changed": "2026-12-05"
  },
  "/opportunities/opp-grp-2026/": {
-  "hash": "6d10909f5c8b30ee",
-  "changed": "2026-12-05"
+  "hash": "653f1a7004b0d6a6",
+  "changed": "2026-12-09"
  },
  "/opportunities/opp-he-envhlth-02-2027/": {
   "hash": "71e812b04c2842ac",
   "changed": "2026-12-05"
  },
  "/opportunities/opp-iki-medium-2026/": {
-  "hash": "9d3ba4bee6bc4491",
-  "changed": "2026-12-05"
+  "hash": "d1ae203bb5f9142e",
+  "changed": "2026-12-09"
  },
  "/opportunities/opp-iki-small-2026/": {
-  "hash": "0c9173e64e0337f4",
-  "changed": "2026-12-05"
+  "hash": "d3c1f30270d0e779",
+  "changed": "2026-12-09"
  },
  "/opportunities/opp-ilo-th-heat-review-2026/": {
-  "hash": "043079b2ecc8b0b5",
-  "changed": "2026-12-05"
+  "hash": "f24b79a17aa2123e",
+  "changed": "2026-12-09"
  },
  "/opportunities/opp-undp-brc-women-heat-2026/": {
   "hash": "707c4c72bc36f551",
@@ -15552,8 +15556,8 @@
   "changed": "2026-12-05"
  },
  "/opportunities/opp-unicef-climate-health-2026/": {
-  "hash": "9b6833aee1076a19",
-  "changed": "2026-12-05"
+  "hash": "3d32adf08ccc8c81",
+  "changed": "2026-12-09"
  },
  "/paths/": {
   "hash": "df19ea438bbf729f",
@@ -15624,8 +15628,8 @@
   "changed": "2026-12-04"
  },
  "/plan/": {
-  "hash": "bbf76cc23fae3613",
-  "changed": "2026-12-07"
+  "hash": "a48a2abbc75755c0",
+  "changed": "2026-12-09"
  },
  "/practical-actions/": {
   "hash": "45447f7847a0fbc8",
@@ -15920,7 +15924,7 @@
   "changed": "2026-11-19"
  },
  "/signals/": {
-  "hash": "92991740c0ad07e8",
+  "hash": "06085dfdc2251e35",
   "changed": "2026-12-09"
  },
  "/signals/all/": {
@@ -15936,7 +15940,7 @@
   "changed": "2026-12-06"
  },
  "/sources/": {
-  "hash": "e8b399b3cc85eae3",
+  "hash": "b44c61363b8476b1",
   "changed": "2026-12-09"
  },
  "/sources/open-data/": {
