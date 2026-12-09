@@ -34,3 +34,7 @@
   .nhs-f input, .nhs-f select, .nhs-f textarea { border: 0; border-bottom: 1px solid var(--line-strong); border-radius: 0; min-height: 0; }
   .nhs-page .nhs-act { break-inside: avoid; }
 }
+/* tap areas: source links sit close together in small type */
+.nhs .sol-note a { position: relative; }
+.nhs .sol-note a::after { content: ""; position: absolute; inset: -4px -2px; }
+.nhs .he-list .sol-note a { display: inline-block; min-height: 24px; line-height: 24px; }
