@@ -1,6 +1,6 @@
 # A national heat resilience scaffold
 
-**Implementation brief, written for the agent that will carry it out. Status: drafted on 9 December 2026 from a consultancy's workflow slide the owner shared ("Helping countries put in place national heat resilience plans"). Not started: it waits for the owner's go and the decisions in section 8.**
+**Implementation brief, written for the agent that will carry it out. Status: drafted on 9 December 2026 from a consultancy's workflow slide the owner shared ("Helping countries put in place national heat resilience plans"); revised the same day with SEforALL's investment prospectus guide (section 2b). Not started: it waits for the owner's go and the decisions in section 8.**
 
 ---
 
@@ -35,6 +35,31 @@ Common Shade already covers much of this on separate pages. The scaffold connect
 | Fund | `/fund/public-finance/`, the two other Fund lenses, `/heat-economy/`, funding records, `/opportunities/` | No per-country money view |
 | Learn | Signals milestones (`implementation-observed`, `evaluated`), the learning agenda, State of the field | Not tied to a plan's levers |
 | Plan | `/plan/` workbook (city scale, browser-only, printable) | No national scope |
+
+## 2b. What SEforALL's investment prospectus guide adds (read 9 December 2026)
+
+SEforALL's *Investment Prospectus Guide for Heat and Cooling Action Plans* (November 2026) is already staged and passed (`se-prospectus` in `data/inbox/2026-12-seforall-heat/`, with its Tool Finder record). The owner shared the PDF. It is written for subnational governments, informed by experience in Kenya, and it answers the question the consultancy slide skips: **how a priority action in a heat plan becomes something a budget, a donor or a lender can say yes to.** It is the bridge between the scaffold's Stage 4 (levers) and money. These are its parts, and where each fits:
+
+| The guide's part | Where it fits in the scaffold | How it is used (rules apply) |
+|---|---|---|
+| **Five questions on the finance architecture**: dedicated instruments; the adaptation versus mitigation share and whether heat qualifies; approval routes and preparation standards; external sources and their conditions; the statutory planning and budget chain | Stage 4, per country: "How money reaches a heat action here" | Each question answered as found or not found in the sources read, with the document. A national view sets this architecture; city and county teams work inside it |
+| **Four intervention types**: regulatory or institutional; commercial, revenue-generating or cost-saving; public infrastructure; public good or social protection (a primary and a secondary type where mixed) | Every lever in the checklist | A fixed classification on each lever, labelled as the guide's. It decides which kind of analysis and which kind of funder fits, never a verdict |
+| **Readiness: concept, defined project, finance-ready** | National workbook only | The team's own entry, in their browser. Common Shade never rates a country's or a city's projects |
+| **RACI** (one Accountable per activity; women's groups and vulnerable-group representatives consulted) | Holders layer | "Named in sources" (Common Shade, checked) stays apart from "the team's RACI" (the workbook, the team's own) |
+| **Budget and planning integration checklist**: vote and programme, accounting officer, capital or recurrent, who delivers and operates, multi-year commitment, procurement route, asset ownership, **post-grant OPEX** | The workbook's step for each action | The same question as `/heat-economy/who-keeps-it-running/` (who pays to keep it running). The two link, and the role ledger's `running_payer` answers it where sources do |
+| **CAPEX, OPEX, and appraisal by type** (financial metrics for commercial projects; lifecycle cost, cost per beneficiary and benefit-cost ratio for public infrastructure; cost per person covered and avoided illness for public good). "Wider benefits are not cash to repay debt" | Workbook arithmetic | Only on the team's own figures, with no defaults. **Decision 6** (section 8) covers NPV, IRR and payback |
+| **Audience formats** (county budget note, donor concept note, DFI brief, commercial memorandum, PPP or ESCO concept, multi-jurisdiction portfolio) and the per-investment table and portfolio summary | Workbook exports | An outline skeleton per audience, filled from the team's entries. The guide's warning stays beside the portfolio view: public-good projects are not to be judged against revenue-generating ones |
+| **Marketplace: identify, assess, match**, and financier types by role, risk appetite and instrument | Links to `/opportunities/`, funding records, the Fund lenses | Financier types shown by intervention type as orientation. No matching score and no "fit" (the funding rules forbid it) |
+| **Parametric heat insurance** for residual risk (trigger tied to a locally validated metric; basis risk; premiums as OPEX) | Stage 3 (Protect), linked to the insurance hub and city trigger records | The same cautions the insurance hub already keeps |
+| Gender and cooling finance (benefits and indicators) | Stage 3 and Stage 4, the equity taxonomy | Through the equity taxonomy's provisions; nothing is inferred for a group the sources do not describe |
+
+What it does not do, and what stays out:
+- **No climate or people analysis.** Stages 1 and 2 still rest on the open data above.
+- **Its examples are Kenyan and European.** They are "Learning from elsewhere", never presented as Asian practice.
+- **Annex 1 is fully illustrative.** Its own disclaimer says names and figures are invented, so none of its numbers is quoted.
+- **Prospectuses do not guarantee funding**, and the scaffold says so wherever it offers an export.
+
+Before any line from the guide shows on a page, its terms are added to the staged record and rechecked with `verify-sources.yml` (the guide's own wording, for example "Confirm Project Readiness", "Budget and planning integration checklist", "Post-grant OPEX").
 
 ## 3. The design: five stages, one country record
 
@@ -93,6 +118,8 @@ The rules are the site's own:
   Never "missing", "failed" or "lagging".
 - **Holders.** Each lever names the institution its source names (met service, urban ministry, labour, health, finance, utility, city). This uses the role-ledger pattern of `/heat-economy/who-keeps-it-running/`: an empty role means no one is named in the sources read. This is the relational layer: a plan moves at the speed of the handoffs between these holders.
 - **Money.** It comes from the Fund lenses, funding records and open aid data (OECD CRS by purpose code, World Bank projects), kept in each source's own currency and frame, and never summed.
+- **How money reaches a heat action here.** SEforALL's five questions on the finance architecture (section 2b), each answered as found or not found, with the document.
+- Each lever carries one of the guide's four intervention types. The type shows which kind of analysis and which kind of funder usually fits.
 - Each lever links to the solutions library, setting guides and the workplace law tool, so a gap leads to options, never to a verdict.
 
 ### Stage 5, Learn
@@ -104,6 +131,8 @@ The rules are the site's own:
 - The same five stages as fill-in steps, pre-filled only with the country's checked records.
 - Owners and dates are the team's own.
 - It stays in the browser (localStorage or the address), prints as a plan skeleton, and exports as JSON or Markdown.
+- For each action, the team enters, in their own browser: its intervention type, their own readiness stage (concept, defined project or finance-ready), a RACI, the budget and planning integration checklist (ending with who funds operations once a grant ends), and CAPEX and OPEX on their own figures.
+- It exports a per-investment table and a skeleton for the audience they choose (budget note, donor concept note, DFI brief), with the line "A prospectus does not guarantee funding".
 - No score, no completeness percentage, nothing about any person.
 
 ## 4. Data and open APIs
@@ -183,4 +212,9 @@ Each phase merges on its own once its checks pass (subject to the owner's go).
 2. **Where it lives.** A "Heat resilience, stage by stage" section on each existing country page plus `/plan/national/`, or its own section such as `/national-heat-plans/<country>/`? Both are tier 2 in Act.
 3. **Accounts.** May a free Copernicus or Earthdata account be used for surface temperature and ERA5-HEAT? Without one, Stage 2 has no heat island layer and UTCI is computed with approximations.
 4. **The pilot.** One country first (India has the most records, through the heat action plan archive; a smaller country tests thin records honestly), or two side by side?
-5. **The pen-holder.** Who the workbook is written for first: the met service (Stages 1 and 2) or the disaster or urban ministry (Stages 3 to 5). This sets the order of the views and the wording of the workbook.
+5. **The pen-holder.** Who the workbook is written for first: the met service (Stages 1 and 2) or the disaster or urban ministry (Stages 3 to 5). This sets the order of the views and the wording of the workbook. SEforALL's guide (section 2b) is written for the subnational treasury and sector departments, which suggests a third reader: the city or county team turning a heat plan into budget lines.
+6. **Financial appraisal in the workbook.** The heat economy tools keep "no payback or recommendation" (the owner's decision, 29 November 2026). SEforALL's guide asks commercial projects for NPV, IRR, payback and DSCR. Options:
+   - (a) keep the rule: the workbook carries CAPEX, OPEX, cost per person covered and lifecycle cost only, and names the other metrics as what lenders will ask for
+   - (b) allow these metrics for commercial projects only, on the team's own figures, with stated assumptions and nominal versus real rates kept apart, labelled as the team's model and not Common Shade's
+
+   The recommendation is (a) for the first release.
