@@ -305,7 +305,9 @@
    "multi-agency heatwave response plan which is coordinated by the Mercury Task Force": true,
    "opening of cooling centres islandwide": true,
    "three consecutive days": true,
-   "This definition remains relevant in our current climate": true
+   "This definition remains relevant in our current climate": true,
+   "at least 35 degree Celsius for three consecutive days": true,
+   "at least 29 degree Celsius": true
   },
   "https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-activation-and-locations-of-cooling-spaces/": {
    "cooling centres": true,
@@ -317,7 +319,10 @@
    "Heat stress measures for outdoor work": true,
    "Employers must implement the required heat stress measures": true,
    "effective from 1 December 2026": true,
-   "hourly rest breaks of a minimum of 15 minutes": true
+   "hourly rest breaks of a minimum of 15 minutes": true,
+   "Acclimatise workers new to Singapore": true,
+   "Implement a buddy system": true,
+   "for heavy physical work activity when WBGT reaches 33": true
   },
   "https://www.tal.sg/wshc/media/announcements/2026/strengthening-workplace-preparedness-for-heat-stress": {
    "heat stress": true,
@@ -366,6 +371,8 @@
    "a new report by the World Bank and the Bangkok Metropolitan Administration (BMA) launched today": true,
    "more than 2,300 heat-related deaths": true,
    "44 billion baht in lost wages": true,
+   "a one-degree Celsius rise in Bangkok": true,
+   "Without sufficient intervention": true,
    "opening more public locations as cooling centers": true
   },
   "https://www.worldbank.org/en/country/thailand/publication/shaping-a-cooler-bangkok-tackling-urban-heat-for-a-more-livable-city": {
@@ -382,18 +389,21 @@
   "https://www.nationthailand.com/thailand/bangkok/40063410": {
    "BKK Cooling Spots": true,
    "2,800 drinking water stations": true,
-   "110 cooling zones have been established across 48 major public parks": true
+   "110 cooling zones have been established across 48 major public parks": true,
+   "A total of 255": true,
+   "have been opened in 51 BMA schools, 10 vocational colleges, 68 health centres, and 50 district offices": true
   },
   "https://www.thailand.go.th/issue-focus-detail/bangkok-launches-304-cooling-centers-to-combat-extreme-heat": {
-   "304": true,
    "Cooling Centers": true,
+   "Bangkok Launches 304 Cooling Centers": true,
    "BKK Cooling Centers": true,
    "services fully available from April 1, 2026": true
   },
   "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/07/bangkoks-cooling-centres-draw-59000-visitors-in-two-weeks-amid-extreme-heat": {
    "cooling centres": true,
    "BMA operates 313 cooling centres": true,
-   "272 heat relief points have also been set up in public parks, 15-minute parks and temples": true
+   "272 heat relief points have also been set up in public parks, 15-minute parks and temples": true,
+   "cooling centres draw 59,000 visitors in two weeks": true
   },
   "https://www.eco-business.com/news/bangkok-opens-over-250-cooling-centres-as-extreme-heat-grips-thai-capital/": {
    "cooling centres": true,
@@ -404,16 +414,19 @@
    "Heat Health Action Plan": true,
    "Integrated and Evidence-Based Heat Health Action Plan": true,
    "Asian Institute of Technology (AIT)": true,
-   "Partnership for Healthy Cities": true
+   "Partnership for Healthy Cities": true,
+   "will begin development of its Integrated and Evidence-Based Heat Health Action Plan": true
   },
   "https://news.mongabay.com/2025/06/as-tree-planting-gathers-pace-in-bangkok-urban-green-spaces-still-under-threat/": {
    "One Million Trees": true,
    "hit its million-tree target in mid-2024": true,
-   "10.5% drop in tree cover across the whole city": true
+   "10.5% drop in tree cover across the whole city": true,
+   "another million trees to be planted": true
   },
   "https://www.wiego.org/wp-content/uploads/2025/11/Too-Hot-to-Work-Heat-Impacts-on-Home-Based-Workers-and-Street-Vendors-in-Bangkok.pdf": {
    "Bangkok": true,
    "Nearly 80% of all workers surveyed reduced their hours due to heat": true,
+   "surveys with 1,026 workers": true,
    "73% of street vendors and 80% of home-based workers reported heat-related illness": true,
    "less than half of workers in our survey": true,
    "Informal employment accounts for 42% of employment in Bangkok": true,
