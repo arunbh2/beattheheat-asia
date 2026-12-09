@@ -1,0 +1,52 @@
+{
+ "_terms": {
+  "https://ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf": {
+   "sustainable cooling and thermal comfort for all": true,
+   "room air conditioners, fans and refrigerators": true,
+   "star labelling has": true,
+   "Bureau of Energy": true,
+   "(ECBC) has been published and instated in several States": true
+  },
+  "https://ndma.gov.in/sites/default/files/PDF/Guidelines/heatwaveguidelines.pdf": {
+   "Heat Wave": false,
+   "Action Plan": false
+  },
+  "https://server6.bmd.gov.bd/p/Heat-Wave-Warning/": {
+   "Heat Wave Warnings": true,
+   "Bangladesh Meteorological Department": true
+  },
+  "https://ozonecellbd.org/uploads/publications/b1232-national-cooling-plan_final.pdf": {
+   "Bangladesh National Cooling Plan": true,
+   "sustainable cooling and thermal comfort for all": true,
+   "passive cooling interventions for buildings": true,
+   "Ozone Cell": true
+  },
+  "https://rmgcode.com/files/safety/bnbc2020/part-3-chapter-4.pdf": {
+   "Energy Efficiency and Sustainability": true,
+   "Naturally ventilated buildings of all occupancies": true,
+   "fifty (50) percent of its window area to be openable": true
+  },
+  "https://www.seforall.org/system/files/2026-11/SEforALL-Investment%20Prospectus%20Guide%20for%20Heat%20and%20Cooling%20Action%20Plans.pdf": {
+   "five key questions": true,
+   "regulatory or institutional; commercial or revenue-generating or cost-saving; public infrastructure; and public good or social protection": true,
+   "Confirm Project Readiness": true,
+   "concept, defined project or finance-ready": true,
+   "Budget and planning integration checklist": true,
+   "Post-grant OPEX": true,
+   "Who funds operations once grant/donor funding ends?": true,
+   "cost per person covered": true,
+   "should not be treated as cash available to repay debt": true,
+   "What dedicated finance instruments exist at national and subnational level": true,
+   "do heat and cooling investments qualify": true,
+   "Through which governance and approval processes must investments be routed": true,
+   "What external sources of financial resources": true,
+   "What statutory planning and budgeting processes must an intervention pass": true
+  }
+ },
+ "https://ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf": "OK",
+ "https://ndma.gov.in/sites/default/files/PDF/Guidelines/heatwaveguidelines.pdf": "FAIL",
+ "https://server6.bmd.gov.bd/p/Heat-Wave-Warning/": "OK",
+ "https://ozonecellbd.org/uploads/publications/b1232-national-cooling-plan_final.pdf": "OK",
+ "https://rmgcode.com/files/safety/bnbc2020/part-3-chapter-4.pdf": "OK",
+ "https://www.seforall.org/system/files/2026-11/SEforALL-Investment%20Prospectus%20Guide%20for%20Heat%20and%20Cooling%20Action%20Plans.pdf": "OK"
+}
