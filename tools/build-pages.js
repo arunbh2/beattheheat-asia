@@ -743,7 +743,9 @@ function family(u) {
 }
 function searchIndex() {
   const out = [], seen = new Set();
-  const add = (u, t, d, g, w = 0, k = "") => { if (seen.has(u)) return; seen.add(u); out.push({ u, t, d: snip(d), g, w, k }); };
+  // a page that names an organisation in tools/search-names.js (in its words or a link to its site) is found by that name
+  const SN = require("./search-names.js"), named = u => { if (u.includes("#")) return ""; const f = path.join(ROOT, u, "index.html"); return fs.existsSync(f) ? SN.keywords(fs.readFileSync(f, "utf8")) : ""; };
+  const add = (u, t, d, g, w = 0, k = "") => { if (seen.has(u)) return; seen.add(u); const n = named(u); out.push({ u, t, d: snip(d), g, w, k: n ? `${k} ${n}`.trim() : k }); };
   NAVJ.groups.forEach(g => add(g.hub, g.h, g.intro, "Pages", 3.5));
   D.LIVE_CITIES.forEach(c => { const p = D.CITY_PROFILES.find(x => x.id === c.id); add(`/cities/${c.id}/`, `${c.name}, ${c.country}`, p ? p.tagline : "", "Places", 3.25, "city plans cycles"); });
   // the one place for jobs, consultancies, fellowships, grants, calls and tenders: a reader's everyday words find it first

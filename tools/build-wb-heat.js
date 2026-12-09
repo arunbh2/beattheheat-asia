@@ -31,6 +31,7 @@ module.exports = function build({ page, write, esc, ROOT }) {
   const ext = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${t}<span class="visually-hidden"> (opens in a new tab)</span></a>`;
   const pg = c => c.page ? ` <span class="sol-note">(page ${c.page})</span>` : "";
   const held = T.heldBack();
+  const G = require("./source-gate.js");
   const lf = require("./source-gate.js").get(T.LF.src), tn = require("./source-gate.js").get(T.TN.src);
   if (!lf || !tn) throw new Error("wb-heat: the reports are not staged (run research/2026-12/wb-heat/stage.js)");
 
@@ -102,7 +103,7 @@ module.exports = function build({ page, write, esc, ROOT }) {
   write(T.LF.slug, page(T.LF.slug, T.LF.title, T.LF.desc, lfBody, HEAD));
 
   // ---------- /heat-risk-assessment/ ----------
-  const P = T.gate(T.PROCESS).shown, Qs = T.gate(T.QUESTIONS).shown;
+  const P = T.gate(T.PROCESS).shown, Qs = T.gate(T.QUESTIONS).shown, Th = T.gate(T.THIN.list).shown;
   const aspects = [...new Set(Qs.map(q => q.aspect))];
   const tnBody = `
   <article class="container br wbh">
@@ -133,6 +134,10 @@ module.exports = function build({ page, write, esc, ROOT }) {
         <thead><tr><th scope="col">Question to ask</th><th scope="col">Methods</th><th scope="col">Start on Common Shade</th></tr></thead>
         <tbody>${Qs.filter(q => q.aspect === a).map(q => `<tr><td>${esc(q.q)}</td><td>${esc(q.methods)}</td><td>${q.start.length ? q.start.map(link).join("<br>") : `<span class="sol-note">${esc(T.NONE)}</span>`}</td></tr>`).join("")}</tbody></table></div>`).join("")}
       <p class="sol-note">Questions and methods: the note, pages 12 and 13.</p></section>` : ""}
+
+    ${Th.length ? `<section class="br-s" id="thin-records"><h2>${esc(T.THIN.h)}</h2>
+      <p class="br-lede">${esc(T.THIN.lede)}</p>
+      <ul class="br-ex">${Th.map(c => { const g = G.get(c.src) || {}; return `<li>${esc(c.text)} <span class="sol-note">${ext(g.read || g.url, esc(g.title || c.src))}</span></li>`; }).join("")}</ul></section>` : ""}
 
     <section class="br-s" id="limits"><h2>Limits</h2><div class="cs-note cs-note--limit"><p class="cs-note__label">How to read it</p><p>${esc(T.TN_LIMIT)}</p></div></section>
   </article>`;

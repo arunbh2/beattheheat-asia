@@ -37,6 +37,10 @@ function gate(list) {
   return { shown, held };
 }
 
+// Sustainable Energy for All's heat work (research/2026-12/seforall-heat/claims.js, batch 2026-12-seforall-heat):
+// each line joins its table or section by `at` and shows only when its terms were found
+const SE = require("../research/2026-12/seforall-heat/claims.js");
+const SE_AT = (page, at) => SE.on(page).filter(l => l.at === at).map(l => l.cells ? R(l.cells, l.text, l.terms, l.src) : C(l.text, l.terms, l.src));
 const TIERS = {
   1: "Official document: a ministry, regulator or standards body, a national research institute, a central bank, a UN technical agency, or a company's audited report",
   2: "Multilateral or research-network report: a development bank, a UN programme, an intergovernmental centre or a CGIAR or international institute synthesis",
@@ -67,6 +71,7 @@ CT.TABLE = { id: "tiers", h: "Three tiers of cooling", lede: "Cooling comes in t
     ["815 kWh/year for every BEE 5 Star rated Air Conditioner", "141 kWh/year for every BLDC Fan"], "cool-2025-derc-tpddl-dsm"),
   R(["Low-energy active", "Bulk procurement of efficient appliances"], "EESL reports 23.59 lakh energy-efficient fans distributed under its UJALA programme, beside 3,146 air conditioners sold under its super-efficient air conditioner programme.",
     ["23.59 lakh Energy efficient fans distributed", "3,146 nos. ACs sold"], "cool-2026-eesl-corporate-presentation"),
+  ...SE_AT("cooling-trap", "TABLE"),
   R(["High-energy active", "Room air conditioners, chillers, district cooling"], "Room air conditioners have been estimated to account for 40-60% of peak electricity load during the hottest hours, India's district cooling roadmap notes.",
     ["40-60% of peak electricity load during the hottest hours"], "cool-2025-bee-dcs-roadmap"),
   R(["High-energy active", "Who owns an air conditioner"], "Only 8 percent of Indian households own air-conditioning units, the World Bank's 2022 report on India's cooling sector notes.",
@@ -90,6 +95,7 @@ CT.SECTIONS = [
       ["projected to grow around 8 times by 2037-38"], "cool-2019-moefcc-icap"),
     C("Worldwide, installed cooling capacity could more than triple to 68 TW by 2050; a passive-first pathway would cut projected emissions by 64 per cent and bring US$17 trillion in electricity savings, UNEP's Global Cooling Watch estimates.",
       ["68 TW by 2050", "cutting projected emissions by 64 per cent", "US$17 trillion in electricity savings"], "cool-2025-unep-global-cooling-watch"),
+    ...SE_AT("cooling-trap", "street"),
   ] },
   { id: "standards", h: "Standards, refrigerants and servicing", lede: "Efficiency is set by standards, decided at the shop counter and kept or lost in servicing.", list: [
     C("By 2030, India's new air conditioner efficiency standards could reduce peak electricity load by 8–10 GW, CLASP estimates.",
@@ -106,6 +112,7 @@ CT.SECTIONS = [
       ["The Eco-Niwas Samhita 2024, also known as Energy Conservation and Sustainable Building Code"], "cool-2026-niti-buildings-netzero"),
     C("India's demand for skilled air conditioner technicians will rise from 0.37 million in 2022-23 to around 2 million by 2036-37, as the stock of room air conditioners grows to around 345 million, CEEW estimates.",
       ["rise from 0.37 million in 2022-23 to around 2 million", "around 345 million and 956 million"], "cool-2025-ceew-ac-technician-skilling"),
+    ...SE_AT("cooling-trap", "standards"),
   ] },
   { id: "markets", h: "Where money in cooling goes", lede: "Most private money in cooling follows air conditioners and large buildings; passive cooling and shared systems are smaller markets.", list: [
     C("Voltas, an Indian air conditioner maker, reported consolidated revenue from operations of ₹15,413 crores in 2024-25, according to its annual report.",

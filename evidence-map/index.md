@@ -5,7 +5,7 @@ updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
-> How sure we are, cycle by cycle: 163 studies graded by kind, where evidence looks stronger than the funding we traced, and 58 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 173 studies graded by kind, where evidence looks stronger than the funding we traced, and 58 questions nobody has answered yet.
 
 What is still unknown?
 
@@ -35,7 +35,7 @@ A map of what the evidence shows firmly, what it suggests, and what nobody has m
 
 ## Cycle by cycle
 
-22 vicious cycles, 163 studies. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
+22 vicious cycles, 173 studies. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
 
 - **Peer-reviewed
 - **Modelled or projected
@@ -101,8 +101,8 @@ Open question: [How often does heat illness lead households to borrow, and how m
 [See this cycle on the map](https://beattheheat.asia/#loop-debt)
 
 The energy-poverty trapEvidence emerging
-*****A***
-4 studies · 3 peer-reviewed · 1 from the region
+*****A*****
+5 studies · 3 peer-reviewed · 1 from the region
 
 People who can’t afford to cool fall ill. Illness brings debt, and debt puts cooling even further out of reach.
 
@@ -121,6 +121,9 @@ Its limit: Projections depend on income and climate scenarios; ownership is not 
 - Peer-reviewed **[The effects of residential air conditioning and social vulnerability on heat-related hospitalizations in California](https://pmc.ncbi.nlm.nih.gov/articles/PMC12519414/)** Romitti et al., Environment International, 2025 · 27 California cities (United States) · Sample: 1,582 zip code areas
 Across 27 California cities, air-conditioning ownership and social vulnerability did not line up simply: weakly positive across the state and weakly negative within cities. Both changed how strongly extreme heat was linked to hospital admissions. **Effect:** correlations r = 0.15 and r = -0.25; effect modification estimates in the article **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Needs local assessment before use
 Its limit: Air-conditioning prevalence is estimated, not measured in each home; a high-income setting.
+- Other studies and reports **[Global Cooling Access Dashboard](https://www.seforall.org/global-cooling-access)** Sustainable Energy for All (SEforALL), Dashboard, 2026 · Over 130 countries, by country and region ·
+Estimates 1.09 billion rural and urban poor people at high risk of lacking viable cooling in 2025, with a further 2.43 billion facing limited purchasing choices, tracked from 2000 with projections to 2030 and figures by gender. **What was measured:** people at risk of lacking cooling access **Kind of result:** modelled result **How far it travels:** Needs local assessment before use
+Its limit: SEforALL's own estimates and risk groups, based on income lines and electricity access rather than measured temperatures or health outcomes.
 
 Open question: [Who cannot afford to keep cool, measured directly rather than estimated?](#q-cooling-access)
 
@@ -300,8 +303,8 @@ Open question: [When Asian cities add parks and trees, do rents rise and do resi
 [See this cycle on the map](https://beattheheat.asia/#loop-greendisplace)
 
 The reactive-spending loopEvidence emerging
-*A******A**A**A**A**A**A*
-9 studies · 4 peer-reviewed · 7 from the region
+*A******A**A**A**A**A**A*****
+11 studies · 4 peer-reviewed · 7 from the region
 
 Stretched budgets skimp on prevention. Emergencies multiply, and costly emergency response stretches budgets further.
 
@@ -331,14 +334,20 @@ Its limit: Two summers after; no control city; other changes in those years.
 - Peer-reviewed **[Heat action plans in eight Indian cities: Knowledge gaps & opportunities for intersectoral heat governance](https://pmc.ncbi.nlm.nih.gov/articles/PMC12744582/)** Dasgupta et al., Indian Journal of Medical Research, 2025 · eight Indian cities · Sample: eight city heat action plans
 In eight city heat action plans, the elements that need long-term work across departments, such as care for vulnerable groups, health system preparedness, urban planning and health surveillance, got the least attention. The authors link this to treating heat as a short disaster. **What was measured:** institutional uptake and sustained operation **Kind of result:** author interpretation **How far it travels:** Evidence from the place studied
 Its limit: Plans as written, not as carried out.
+- Other studies and reports **[Chilling Prospects Special: Heat resilience, cooling access and mortality](https://www.seforall.org/chilling-prospects-special-edition-data-story/heat-resilience-cooling-access)** Sustainable Energy for All (SEforALL), Data analysis, 2026 · Global ·
+Argues for treating heat deaths as a recurring and predictable risk that is anticipated and financed in advance, with poverty alleviation, social safety nets and energy access as structural enablers. **What was measured:** heat governance and financing **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use
+Its limit: A synthesis and argument, not an evaluation.
+- Other studies and reports **[Investment Prospectus Guide for Heat and Cooling Action Plans](https://www.seforall.org/publications/investment-prospectus-guide-for-heat-and-cooling-action-plans)** Sustainable Energy for All (SEforALL), Guide (knowledge brief), 2026 · County and city governments; informed by work in Kenya ·
+A five-step method for turning heat action plan priorities into costed, finance-ready proposals, noting that finance-ready does not mean commercially bankable and that running costs are estimated each year over an asset's life. **What was measured:** financing heat action plans **Kind of result:** author interpretation **How far it travels:** Evidence from a comparable setting
+Its limit: A guidance method; it does not report outcomes for people.
 
 Open question: [Does money spent on prevention before summer reduce what is spent during heatwaves?](#q-prevention-pays)
 
 [See this cycle on the map](https://beattheheat.asia/#loop-reactive)
 
 The invisible-deaths loopEvidence emerging
-*A**A**A**A**A******A********A**A**A**A*
-15 studies · 10 peer-reviewed · 10 from the region
+*A**A**A**A**A******A********A**A**A**A**A**A*
+17 studies · 10 peer-reviewed · 12 from the region
 
 Heat deaths go uncounted, so heat protection goes unfunded, so more people die uncounted.
 
@@ -386,6 +395,12 @@ Its limit: Coarse temperature data, which can hide microclimates; the period end
 - Peer-reviewed **[Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality](https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/)** Hess et al., Journal of Environmental and Public Health, 2018 · Ahmedabad, India · Sample: daily all-cause deaths
 After Ahmedabad adopted its heat action plan, hot days were associated with fewer excess deaths than before, with the largest declines at the highest temperatures. A before and after comparison cannot separate the plan from other changes in the city. **Effect:** an estimated 1,190 (95% CI 162 to 2,218) deaths avoided a year; the authors call it a pilot evaluation **What was measured:** clinical health outcome, institutional uptake and sustained operation **Kind of result:** observational association **How far it travels:** Evidence from the place studied
 Its limit: Two summers after; no control city; other changes in those years.
+- Other studies and reports **[Chilling Prospects Special: Measuring heat-related mortality](https://www.seforall.org/chilling-prospects-special-edition-data-story/measuring-heat-related-mortality)** Sustainable Energy for All (SEforALL), Data analysis, 2026 · Global, with examples from India, Sub-Saharan Africa and South Asia ·
+Heat deaths are routinely recorded under other causes, so the burden decision-makers see is a fraction of the true toll; a scoping review it cites found 116 definitions of extreme heat across 237 studies, verbal autopsy instruments are not designed to capture heat, and community health worker networks in India have documented heat illness and death that formal systems miss. **What was measured:** how heat deaths are counted **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use
+Its limit: A review chapter of other studies and reports, not new measurement.
+- Other studies and reports **[Chilling Prospects data story: Heat vulnerability assessments in low-income countries and cities](https://www.seforall.org/data-stories/chilling-prospects-data-story-heat-vulnerability-assessments-in-low-income-countries)** Sustainable Energy for All (SEforALL), Data analysis, 2026 · Low-income countries and cities, with examples from India, Kenya, Nigeria and Uganda ·
+A simple, transparent heat vulnerability index built from a few strong indicators is often more actionable than a complex model; validation of such indices remains limited, but where tested they generally correlate with heat-related illness and death. **What was measured:** heat vulnerability assessment **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use
+Its limit: A review of practice and tools, not a validation study.
 
 Open question: [How many heat deaths go uncounted, and which ways of counting close the gap?](#q-uncounted)
 
@@ -626,8 +641,8 @@ Open question: [How much extra heat do people face when the power fails during a
 [See this cycle on the map](https://beattheheat.asia/#loop-energywater)
 
 The cooling trapWell established
-*****A**A**A**A**A**A**A**A**A**A**A*
-13 studies · 4 peer-reviewed · 11 from the region
+*****A**A**A**A**A**A**A**A**A**A**A**A**A*
+15 studies · 4 peer-reviewed · 13 from the region
 
 Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners.
 
@@ -668,14 +683,20 @@ Its limit: Projection under one high-warming scenario; emissions assume today's 
 - Peer-reviewed **[I cannot live without air conditioning! The role of identity, values and situational factors on cooling consumption patterns in India](https://pmc.ncbi.nlm.nih.gov/articles/PMC7274127/)** Osunmuyiwa et al., Energy Research & Social Science, 2020 · an intentional community in India · Sample: 20 interviews
 Even residents with strong environmental views described comfort and sleep as reasons to use air conditioning, with cost and function deciding which machine they chose. Sleep is part of why cooling demand is hard to shift. **What was measured:** energy and water use, sleep and recovery **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
 Its limit: 20 people in one unusual community.
+- Other studies and reports **[Chilling Prospects Special: Low-energy and mechanical solutions](https://www.seforall.org/chilling-prospects-special-edition-data-story/low-energy-solutions)** Sustainable Energy for All (SEforALL), Data analysis, 2026 · Global, with India, West Africa and Mexico examples ·
+Electric fans cool at less than 5 percent of the energy of air conditioning and 90 percent of India's population rely on fans alone; the cheapest fans and air conditioners in low-income markets are often the least efficient, and grid failures during heatwaves amplify harm. **What was measured:** fans, air conditioning, efficiency and grids **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use
+Its limit: A review of other studies; projections are scenario-based.
+- Other studies and reports **[Chilling Prospects Special: Passive and nature-based cooling](https://www.seforall.org/chilling-prospects-special-edition-data-story/passive-and-nature-based-cooling)** Sustainable Energy for All (SEforALL), Data analysis, 2026 · Global, with Jodhpur (India), Manila and Rio de Janeiro examples ·
+Argues that community-level cooling (shaded public space, cooling centres, tree canopy) can be more inclusive than household solutions, and cites Jodhpur, where uptake of community cooling was higher when spaces were familiar, accessible, community managed and tied to everyday services. **What was measured:** passive and community cooling **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use
+Its limit: A review chapter; the Jodhpur finding is cited from another study.
 
 Open question: [Does moving air conditioner condensers lower street heat and later electricity use in real neighbourhoods?](#q-waste-heat)
 
 [See this cycle on the map](https://beattheheat.asia/#loop-cooling)
 
 The sleepless-nights loopWell established
-*A******A**A**A**A**A**A**A**A**A*
-12 studies · 8 peer-reviewed · 10 from the region
+*A******A**A**A**A**A**A**A**A**A***
+13 studies · 8 peer-reviewed · 10 from the region
 
 Hot nights wreck sleep. Poor sleep frays mental health, and stress makes sleep harder still.
 
@@ -714,14 +735,17 @@ Its limit: Manikin, not people; extrapolation to Karachi 2015 is a model.
 - Peer-reviewed **[Spatiotemporal patterns of urban heat in indoor and outdoor microclimates](https://pmc.ncbi.nlm.nih.gov/articles/PMC12560947/)** Jamal et al., Environmental Research Letters, 2025 · Ahmedabad and Surat, India · Sample: 48 homes in Ahmedabad and 45 in Surat
 Indoor and outdoor heat followed different daily patterns in Ahmedabad and Surat homes, and land cover acted differently indoors: vegetation was linked to cooler minimum temperatures, mainly outdoors, but to warmer maximum temperatures, mainly indoors. A street-level map is not a home-level map. **What was measured:** indoor air temperature, humidity and airflow **Kind of result:** measured result **How far it travels:** Evidence from the place studied
 Its limit: Air temperature and humidity only, no people or health outcomes; two cities.
+- Other studies and reports **[Chilling Prospects Special: How heat kills and who is at risk](https://www.seforall.org/chilling-prospects-special-edition-data-story/how-heat-kills-who-is-at-risk)** Sustainable Energy for All (SEforALL), Data analysis, 2026 · Global, with indicative city examples including Karachi ·
+Sets out indicative night-time recovery zones (below 25 °C recovery, 25 to 28 °C impaired sleep, above 28 °C significantly impaired recovery) and reads existing heat mortality figures as a floor, not a ceiling. **What was measured:** night-time recovery and heat mortality **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use
+Its limit: The zones are indicative, drawn from other studies; city examples use monthly averages.
 
 Open question: [Does a practical cooling package for workers' dormitories improve sleep after hot shifts?](#q-dormitory-nights)
 
 [See this cycle on the map](https://beattheheat.asia/#loop-sleep)
 
 The poverty–heat trapWell established
-*A****A******A**A**A**A**A**A**A**A**A**A**A**A*
-17 studies · 11 peer-reviewed · 14 from the region
+*A****A******A**A**A**A**A**A**A**A**A**A**A**A****A*
+19 studies · 11 peer-reviewed · 15 from the region
 
 People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable.
 
@@ -774,6 +798,12 @@ Its limit: Convenience sample at a health camp; self-reported.
 - Peer-reviewed **[Drought, Extreme Heat, and Intimate Partner Violence in Low- and Middle-Income Countries](https://pmc.ncbi.nlm.nih.gov/articles/PMC12368687/)** Wang et al., JAMA Network Open, 2025 · 42 low- and middle-income countries, including South and Southeast Asia · Sample: 494,471 women
 Across 42 low- and middle-income countries, drought and extreme heat were associated with higher reported intimate partner violence. Heat can reach women's safety at home, not only their health. **Effect:** relative risk 1.07 (95% CI 1.06 to 1.09) for 12-month drought **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Evidence from a comparable setting
 Its limit: Cross-sectional; reported violence; regional estimates vary.
+- Other studies and reports **[Chilling Prospects data story: Addressing the dangers of heat for outdoor workers](https://www.seforall.org/data-stories/chilling-prospects-data-story-addressing-the-dangers-of-heat-for-outdoor-workers)** Sustainable Energy for All (SEforALL), Data analysis, 2026 · Global ·
+Names practical protection for outdoor workers (hydration stations, shaded rest areas, cooled public rooms, passively cooled markets) and social protection such as income guarantees during heatwaves, and notes that data on outdoor workers is still lacking, especially in low-income countries. **What was measured:** protection for outdoor workers **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use
+Its limit: A data story drawing on other sources; recommendations are not evaluated.
+- Other studies and reports **[Threads of Transformation: Fashion, energy and women at the intersection of climate action](https://www.seforall.org/publications/threads-of-transformation-fashion-energy-women-at-the-intersection-of-climate-action)** Sustainable Energy for All (SEforALL), Research report, 2025 · Garment-producing countries, including Bangladesh ·
+Reports, citing a Bangladesh study, that upper garment factory floors in Dhaka often exceed 30 °C and top 35 °C on an average of 110 days a year, with women forming most of the workforce. **What was measured:** heat in garment factories **Kind of result:** author interpretation **How far it travels:** Evidence from the place studied
+Its limit: A report drawing on other sources for its heat figures.
 
 Open question: [Which protections lower heat risks in pregnancy in South and Southeast Asia: rest and lighter work, cooler homes, antenatal advice, or cash that lets women stop work?](#q-pregnancy-heat)
 
@@ -1551,16 +1581,16 @@ Know of a study that answers one of these, or a better question? [Tell us](https
 
 This map keeps growing. Each week, a harvest asks open research services for new studies on heat and health, passive cooling and heat finance in South and Southeast Asia: Europe PMC (which includes PubMed and preprints), Crossref (including SSRN, World Bank and ADB papers), arXiv, OpenAlex (including university repositories), the World Bank’s document library and WHO’s repository. Studies set in the region that report new data are queued, with their sample size, place, climate zone, effect size, unit cost and shortcomings copied from the abstract where the abstract states them.
 
-Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 85 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
+Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 95 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
 
-- **[Heat action plans in eight Indian cities: Knowledge gaps & opportunities for intersectoral heat governance](https://pmc.ncbi.nlm.nih.gov/articles/PMC12744582/)** Peer-reviewed study · eight Indian cities · [The reactive-spending loop](#ev-reactive) · 2026-12-pmc-frontiers
-- **[Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality](https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/)** Peer-reviewed study · Ahmedabad, India · [The reactive-spending loop](#ev-reactive), [The invisible-deaths loop](#ev-invisible) · 2026-12-pmc-frontiers
-- **[Drought, Extreme Heat, and Intimate Partner Violence in Low- and Middle-Income Countries](https://pmc.ncbi.nlm.nih.gov/articles/PMC12368687/)** Peer-reviewed study · 42 low- and middle-income countries, including South and Southeast Asia · [The poverty–heat trap](#ev-poverty) · 2026-12-pmc-frontiers
-- **[Effects of Coexposure to Air Pollution from Vegetation Fires and Extreme Heat on Mortality in Upper Northern Thailand](https://pmc.ncbi.nlm.nih.gov/articles/PMC11171450/)** Peer-reviewed study · Upper Northern Thailand · [The wildfire loop](#ev-fire) · 2026-12-pmc-frontiers
-- **[Equitable urban green space planning for sustainable cities: a GIS-based analysis of spatial disparities and functional strategies](https://pmc.ncbi.nlm.nih.gov/articles/PMC12214597/)** Peer-reviewed study · Islamabad, Pakistan · [The green-displacement loop](#ev-greendisplace) · 2026-12-pmc-frontiers
-- **[Designing Age-Friendly Communities: Exploring Qualitative Perspectives on Urban Green Spaces and Ageing in Two Indian Megacities](https://pmc.ncbi.nlm.nih.gov/articles/PMC7914589/)** Peer-reviewed study · New Delhi and Chennai, India · [The dying-green loop](#ev-deadgreen), [The green-displacement loop](#ev-greendisplace) · 2026-12-pmc-frontiers
-- **[Spatiotemporal patterns of urban heat in indoor and outdoor microclimates](https://pmc.ncbi.nlm.nih.gov/articles/PMC12560947/)** Peer-reviewed study · Ahmedabad and Surat, India · [The sleepless-nights loop](#ev-sleep), [The dying-green loop](#ev-deadgreen) · 2026-12-pmc-frontiers
-- **[Passive and low-energy strategies to improve sleep thermal comfort and energy resilience during heat waves and cold snaps](https://pmc.ncbi.nlm.nih.gov/articles/PMC11143215/)** Modelling study · laboratory; extrapolated to the 2015 Pakistan heat wave · [The sleepless-nights loop](#ev-sleep) · 2026-12-pmc-frontiers
+- **[Threads of Transformation: Fashion, energy and women at the intersection of climate action](https://www.seforall.org/publications/threads-of-transformation-fashion-energy-women-at-the-intersection-of-climate-action)** Working paper or research report · Garment-producing countries, including Bangladesh · [The poverty–heat trap](#ev-poverty) · 2026-12-seforall-heat
+- **[Investment Prospectus Guide for Heat and Cooling Action Plans](https://www.seforall.org/publications/investment-prospectus-guide-for-heat-and-cooling-action-plans)** Working paper or research report · County and city governments; informed by work in Kenya · [The reactive-spending loop](#ev-reactive) · 2026-12-seforall-heat
+- **[Chilling Prospects data story: Addressing the dangers of heat for outdoor workers](https://www.seforall.org/data-stories/chilling-prospects-data-story-addressing-the-dangers-of-heat-for-outdoor-workers)** Working paper or research report · Global · [The poverty–heat trap](#ev-poverty) · 2026-12-seforall-heat
+- **[Global Cooling Access Dashboard](https://www.seforall.org/global-cooling-access)** Working paper or research report · Over 130 countries, by country and region · [The energy-poverty trap](#ev-energypoverty) · 2026-12-seforall-heat
+- **[Chilling Prospects data story: Heat vulnerability assessments in low-income countries and cities](https://www.seforall.org/data-stories/chilling-prospects-data-story-heat-vulnerability-assessments-in-low-income-countries)** Working paper or research report · Low-income countries and cities, with examples from India, Kenya, Nigeria and Uganda · [The invisible-deaths loop](#ev-invisible) · 2026-12-seforall-heat
+- **[Chilling Prospects Special: Heat resilience, cooling access and mortality](https://www.seforall.org/chilling-prospects-special-edition-data-story/heat-resilience-cooling-access)** Working paper or research report · Global · [The reactive-spending loop](#ev-reactive) · 2026-12-seforall-heat
+- **[Chilling Prospects Special: Passive and nature-based cooling](https://www.seforall.org/chilling-prospects-special-edition-data-story/passive-and-nature-based-cooling)** Working paper or research report · Global, with Jodhpur (India), Manila and Rio de Janeiro examples · [The cooling trap](#ev-cooling) · 2026-12-seforall-heat
+- **[Chilling Prospects Special: Low-energy and mechanical solutions](https://www.seforall.org/chilling-prospects-special-edition-data-story/low-energy-solutions)** Working paper or research report · Global, with India, West Africa and Mexico examples · [The cooling trap](#ev-cooling) · 2026-12-seforall-heat
 
 ## AIDMI's heat issues: a practitioner series beside the studies
 

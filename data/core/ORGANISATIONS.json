@@ -60,8 +60,8 @@
     "role": "global",
     "name": "Sustainable Energy for All",
     "url": "https://www.seforall.org/our-work/research-analysis/chilling-prospects-series/chilling-prospects-global-access-to-cooling-gaps-2023",
-    "does": "Measures who lacks access to cooling through its Chilling Prospects series.",
-    "levers": ["affordablecool"]
+    "does": "Measures who lacks access to cooling through its Chilling Prospects series and its Global Cooling Access Dashboard, and publishes analysis of heat mortality, outdoor workers and heat vulnerability assessments, with a guide to turning heat action plans into finance-ready projects.",
+    "levers": ["affordablecool","hap"]
   },
   {
     "id": "iea",

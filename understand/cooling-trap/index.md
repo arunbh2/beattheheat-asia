@@ -1,7 +1,7 @@
 ---
 title: "The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia"
 url: https://beattheheat.asia/understand/cooling-trap/
-updated: 2026-12-07
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
@@ -47,6 +47,7 @@ Cooling comes in three tiers: the building itself, low-energy active cooling, an
 **Passive envelope** | Roof trials in informal settlements | In a field study in Ahmedabad's informal settlements, a translucent Airlite ventilation roof made homes hotter than plain tin and asbestos roofs, while an insulated modular roof kept them cooler: what works depends on the roof it goes on. [IIPH-Gandhinagar & Mahila Housing Sewa Trust (MHT) / PMC, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/) · Independent |
 **Low-energy active** | Efficient fans, coolers, higher thermostat settings | Delhi's electricity regulator approved a rebate scheme for 5-star air conditioners and BLDC fans, estimating savings of 815 kWh a year for each air conditioner and 141 kWh a year for each fan. [Delhi Electricity Regulatory Commission (DERC), 2025](https://www.derc.gov.in/sites/default/files/Order%20in%20Petition%20No.%2064_2024%20-%2018.06.2025.pdf) · Official |
 **Low-energy active** | Bulk procurement of efficient appliances | EESL reports 23.59 lakh energy-efficient fans distributed under its UJALA programme, beside 3,146 air conditioners sold under its super-efficient air conditioner programme. [Energy Efficiency Services Limited (EESL), 2026](https://events.development.asia/system/files/materials/2026/09/05-eesl-corporate-presentation_27082026_0.pdf) · Official |
+**Low-energy active** | Electric fans | Electric fans cool at less than 5 percent of the energy an air conditioner uses, and in India 90 percent of people rely on fans as their only form of space cooling, SEforALL's Chilling Prospects special notes. [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/chilling-prospects-special-edition-data-story/low-energy-solutions) |
 **High-energy active** | Room air conditioners, chillers, district cooling | Room air conditioners have been estimated to account for 40-60% of peak electricity load during the hottest hours, India's district cooling roadmap notes. [Bureau of Energy Efficiency (BEE) & GIZ India, 2025](https://beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf) · Official |
 **High-energy active** | Who owns an air conditioner | Only 8 percent of Indian households own air-conditioning units, the World Bank's 2022 report on India's cooling sector notes. [World Bank, 2022](https://documents1.worldbank.org/curated/en/099920011222212474/pdf/P15743300f4cc10380b9f6051f8e7ed1147.pdf) · Multilateral or industry |
 **High-energy active** | What is sold | In 2021, 6.2 million low-efficiency room air conditioners were sold across six Southeast Asian markets, 74% of total sales; in Indonesia, low-efficiency units were 97% of the market. [UNEP Ozone Secretariat & CLASP, 2023](https://ozone.unep.org/system/files/documents/Pathways-to-Prevent-Dumping-of-Climate-Harming-ACs-in-SEA-Sep-2023.pdf) · Multilateral or industry |
@@ -62,6 +63,8 @@ Cooling demand peaks after sunset, when solar output has stopped and people most
 - Without policy intervention, demand driven by air conditioners could reach 120 GW by 2030 and 180 GW by 2035, and even with every generation and storage project now under construction online, power shortages are expected as early as 2028, a May 2026 working paper from UC Berkeley's India Energy and Climate Center estimates. [India Energy and Climate Center, UC Berkeley, 2026](https://iecc.gspp.berkeley.edu/wp-content/uploads/2026/05/IECC-Beating-the-Heat-AC-Efficiency-Report-May26.pdf) · Independent
 - India's Cooling Action Plan projects nationwide cooling demand to grow around 8 times by 2037-38 from its 2017-18 baseline. [Ministry of Environment, Forest and Climate Change (MoEFCC), India, 2019](https://ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf) · Official
 - Worldwide, installed cooling capacity could more than triple to 68 TW by 2050; a passive-first pathway would cut projected emissions by 64 per cent and bring US$17 trillion in electricity savings, UNEP's Global Cooling Watch estimates. [UNEP & Cool Coalition, 2025](https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf) · Multilateral or industry
+- Low-income families who are most exposed to heat can use as much electricity as higher-income families, or more, and are less able to afford it, the same review notes. [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/chilling-prospects-special-edition-data-story/low-energy-solutions)
+- SEforALL's Global Cooling Access Dashboard estimates that 1.09 billion people, the rural and urban poor in 77 countries, were at high risk of lacking viable cooling in 2025, and that a further 2.43 billion face limited purchasing choices; these are its own estimates and risk groups. [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/global-cooling-access)
 
 ## Standards, refrigerants and servicing
 
@@ -74,6 +77,7 @@ Efficiency is set by standards, decided at the shop counter and kept or lost in 
 - Thailand subsidised 70% of equipment and installation costs to replace cooling equipment in 284 hospitals. [DEDE, Ministry of Energy, Thailand (via UNEP U4E), 2024](https://united4efficiency.org/wp-content/uploads/2024/11/1-DEDE-Financial-Incentive-for-EE-Thailand.pdf) · Official
 - India's Eco-Niwas Samhita 2024 is the Energy Conservation and Sustainable Building Code for residential buildings, linked to the country's net zero pathways for buildings. [NITI Aayog, Government of India, 2026](https://www.niti.gov.in/sites/default/files/2026-02/Scenarios-Towards-Viksit-Bharat-and-Net-Zero-Sectoral-Insights-Buildings.pdf) · Official
 - India's demand for skilled air conditioner technicians will rise from 0.37 million in 2022-23 to around 2 million by 2036-37, as the stock of room air conditioners grows to around 345 million, CEEW estimates. [Council on Energy, Environment and Water (CEEW), 2025](https://www.ceew.in/sites/default/files/ceew-building-resilience-in-room-air-conditioning-sector.pdf) · Independent
+- In low-income markets, the cheapest fans and air conditioners are often the least efficient, raising running costs and straining fragile grids; minimum energy performance standards address both at once, SEforALL notes. [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/chilling-prospects-special-edition-data-story/low-energy-solutions)
 
 ## Where money in cooling goes
 

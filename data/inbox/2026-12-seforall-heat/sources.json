@@ -1,0 +1,250 @@
+[
+ {
+  "type": "source",
+  "id": "se-cp-workers",
+  "title": "Chilling Prospects data story: Addressing the dangers of heat for outdoor workers",
+  "publisher": "Sustainable Energy for All (SEforALL)",
+  "year": 2026,
+  "date": "2026-01-16",
+  "kind": "Data analysis",
+  "tier": 2,
+  "url": "https://www.seforall.org/data-stories/chilling-prospects-data-story-addressing-the-dangers-of-heat-for-outdoor-workers",
+  "expect": [
+   "hydration stations, shaded rest areas, and cooled public rooms",
+   "markets and stalls designed with passive cooling strategies",
+   "financial support or income guarantees during heatwaves",
+   "manage lost earnings",
+   "data is still notably lacking especially in low-income countries"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261110224242/https://www.seforall.org/data-stories/chilling-prospects-data-story-addressing-the-dangers-of-heat-for-outdoor-workers"
+ },
+ {
+  "type": "source",
+  "id": "se-cp-mortality",
+  "title": "Chilling Prospects Special: Heat vulnerability and mortality",
+  "publisher": "Sustainable Energy for All (SEforALL)",
+  "year": 2026,
+  "date": "2026-08-07",
+  "kind": "Data analysis",
+  "tier": 2,
+  "url": "https://www.seforall.org/our-work/research-analysis/chilling-prospects-series/chilling-prospects-special-heat-vulnerability-mortality",
+  "expect": [
+   "546K estimated annual heat-related deaths"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260924105103/https://www.seforall.org/our-work/research-analysis/chilling-prospects-series/chilling-prospects-special-heat-vulnerability-mortality"
+ },
+ {
+  "type": "source",
+  "id": "se-cp-kills",
+  "title": "Chilling Prospects Special: How heat kills and who is at risk",
+  "publisher": "Sustainable Energy for All (SEforALL)",
+  "year": 2026,
+  "date": "2026-08-07",
+  "kind": "Data analysis",
+  "tier": 2,
+  "url": "https://www.seforall.org/chilling-prospects-special-edition-data-story/how-heat-kills-who-is-at-risk",
+  "expect": [
+   "Below 25°C",
+   "body can recover thermally",
+   "sleep quality impaired",
+   "thermal recovery significantly impaired",
+   "Fans remain effective at reducing perceived thermal stress during sleep",
+   "below approximately 38°C dry-bulb",
+   "should be understood as a floor, not a ceiling"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261209135651/https://www.seforall.org/chilling-prospects-special-edition-data-story/how-heat-kills-who-is-at-risk"
+ },
+ {
+  "type": "source",
+  "id": "se-cp-measure",
+  "title": "Chilling Prospects Special: Measuring heat-related mortality",
+  "publisher": "Sustainable Energy for All (SEforALL)",
+  "year": 2026,
+  "date": "2026-08-07",
+  "kind": "Data analysis",
+  "tier": 2,
+  "url": "https://www.seforall.org/chilling-prospects-special-edition-data-story/measuring-heat-related-mortality",
+  "expect": [
+   "heat deaths are routinely miscoded",
+   "Improving measurement is therefore itself an intervention",
+   "237 studies found 116 different definitions of extreme heat",
+   "routinely misrepresent risk when applied elsewhere",
+   "Mahila Housing Trust has reported",
+   "networks of community health workers and local women",
+   "current instruments are not designed to capture heat as a contributing factor",
+   "asking about time outdoors, sleep disruption, housing conditions and hydration"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261209135711/https://www.seforall.org/chilling-prospects-special-edition-data-story/measuring-heat-related-mortality"
+ },
+ {
+  "type": "source",
+  "id": "se-cp-access",
+  "title": "Chilling Prospects Special: Cooling access and heat mortality",
+  "publisher": "Sustainable Energy for All (SEforALL)",
+  "year": 2026,
+  "date": "2026-08-07",
+  "kind": "Data analysis",
+  "tier": 2,
+  "url": "https://www.seforall.org/chilling-prospects-special-edition-data-story/cooling-access-and-heat-mortality",
+  "expect": [
+   "over 1 billion of the world's rural and urban poor are currently at high risk of lacking access to cooling",
+   "the most equitable, scalable first line of protection"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261209135731/https://www.seforall.org/chilling-prospects-special-edition-data-story/cooling-access-and-heat-mortality"
+ },
+ {
+  "type": "source",
+  "id": "se-cp-passive",
+  "title": "Chilling Prospects Special: Passive and nature-based cooling",
+  "publisher": "Sustainable Energy for All (SEforALL)",
+  "year": 2026,
+  "date": "2026-08-07",
+  "kind": "Data analysis",
+  "tier": 2,
+  "url": "https://www.seforall.org/chilling-prospects-special-edition-data-story/passive-and-nature-based-cooling",
+  "expect": [
+   "can be inherently more inclusive than household-level solutions",
+   "do not depend on individual purchasing power or electricity connection",
+   "Experience from Jodhpur, India",
+   "community managed, linked to trusted community organizations and tied to everyday services"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261209135758/https://www.seforall.org/chilling-prospects-special-edition-data-story/passive-and-nature-based-cooling"
+ },
+ {
+  "type": "source",
+  "id": "se-cp-lowenergy",
+  "title": "Chilling Prospects Special: Low-energy and mechanical solutions",
+  "publisher": "Sustainable Energy for All (SEforALL)",
+  "year": 2026,
+  "date": "2026-08-07",
+  "kind": "Data analysis",
+  "tier": 2,
+  "url": "https://www.seforall.org/chilling-prospects-special-edition-data-story/low-energy-solutions",
+  "expect": [
+   "less than 5 percent of the energy consumed by air-conditioning",
+   "In India, 90 percent of the population rely on fans as their only form of space cooling",
+   "the cheapest fans and air conditioners are frequently the least efficient",
+   "running up operating costs and straining fragile grids",
+   "consume quantities of electricity that are similar to or higher than those consumed by higher-income families"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261209135854/https://www.seforall.org/chilling-prospects-special-edition-data-story/low-energy-solutions"
+ },
+ {
+  "type": "source",
+  "id": "se-cp-resilience",
+  "title": "Chilling Prospects Special: Heat resilience, cooling access and mortality",
+  "publisher": "Sustainable Energy for All (SEforALL)",
+  "year": 2026,
+  "date": "2026-08-07",
+  "kind": "Data analysis",
+  "tier": 2,
+  "url": "https://www.seforall.org/chilling-prospects-special-edition-data-story/heat-resilience-cooling-access",
+  "expect": [
+   "a recurring and predictable risk that is anticipated and financed for in advance",
+   "poverty alleviation, social safety nets and energy access as structural enablers"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "se-cp-hva",
+  "title": "Chilling Prospects data story: Heat vulnerability assessments in low-income countries and cities",
+  "publisher": "Sustainable Energy for All (SEforALL)",
+  "year": 2026,
+  "date": "2026-02-28",
+  "kind": "Data analysis",
+  "tier": 2,
+  "url": "https://www.seforall.org/data-stories/chilling-prospects-data-story-heat-vulnerability-assessments-in-low-income-countries",
+  "expect": [
+   "a simple, transparent heat vulnerability index built from a small number of strong indicators is more actionable",
+   "Validation of heat vulnerability indices remains limited",
+   "they generally show correlations with heat-related illness and mortality"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260815221103/https://www.seforall.org/data-stories/chilling-prospects-data-story-heat-vulnerability-assessments-in-low-income-countries"
+ },
+ {
+  "type": "source",
+  "id": "se-gca",
+  "title": "Global Cooling Access Dashboard",
+  "publisher": "Sustainable Energy for All (SEforALL)",
+  "year": 2026,
+  "kind": "Dashboard",
+  "tier": 2,
+  "url": "https://www.seforall.org/global-cooling-access",
+  "expect": [
+   "1.09B",
+   "Rural and urban poor, likely to lack viable cooling",
+   "2.43B",
+   "limited purchasing choices"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "se-gca-launch",
+  "title": "Sustainable Energy for All launches first-of-its-kind global dashboard on heat-related needs",
+  "publisher": "Sustainable Energy for All (SEforALL)",
+  "year": 2026,
+  "date": "2026-08-13",
+  "kind": "News release",
+  "tier": 2,
+  "url": "https://www.seforall.org/news/sustainable-energy-for-all-launches-first-of-its-kind-global-dashboard-on-heat-related-needs",
+  "expect": [
+   "Since 2018, Sustainable Energy for All has shone a spotlight on heat-related challenges",
+   "data for over 130 countries in Africa, Asia, Latin America and the Pacific",
+   "gender disaggregated data"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "se-prospectus",
+  "title": "Investment Prospectus Guide for Heat and Cooling Action Plans",
+  "publisher": "Sustainable Energy for All (SEforALL)",
+  "year": 2026,
+  "date": "2026-11-05",
+  "kind": "Guide (knowledge brief)",
+  "tier": 2,
+  "url": "https://www.seforall.org/system/files/2026-11/SEforALL-Investment%20Prospectus%20Guide%20for%20Heat%20and%20Cooling%20Action%20Plans.pdf",
+  "read": "https://www.seforall.org/publications/investment-prospectus-guide-for-heat-and-cooling-action-plans",
+  "expect": [
+   "A step-by-step guide for subnational governments to turn Heat Action Plans into finance-ready projects",
+   "While informed by experience in Kenya",
+   "servicing cooling centres",
+   "Utilities: electricity for cooling centres",
+   "These costs should be estimated annually and projected over the full asset lifetime",
+   "often lack the financial detail required to assess investment needs",
+   "Financing-ready does not necessarily mean commercially bankable",
+   "some interventions will appropriately rely on public budgets or grants",
+   "repair of shading, compressor or unit replacement"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "se-threads",
+  "title": "Threads of Transformation: Fashion, energy and women at the intersection of climate action",
+  "publisher": "Sustainable Energy for All (SEforALL)",
+  "year": 2025,
+  "date": "2025-06-09",
+  "kind": "Research report",
+  "tier": 2,
+  "url": "https://www.seforall.org/system/files/2025-06/SEforALL_report-threads-of-transformation-2025.pdf",
+  "read": "https://www.seforall.org/publications/threads-of-transformation-fashion-energy-women-at-the-intersection-of-climate-action",
+  "expect": [
+   "Cornell University",
+   "In Dhaka, the temperature in upper garment factory floors often exceeds 30°C",
+   "topping 35°C on an average of 110 days a year"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260112063617/https://www.seforall.org/system/files/2025-06/SEforALL_report-threads-of-transformation-2025.pdf"
+ }
+]

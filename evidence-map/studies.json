@@ -169,6 +169,20 @@
    "bib": "@misc{romitti2025,\n  title = {The effects of residential air conditioning and social vulnerability on heat-related hospitalizations in California},\n  author = {{Romitti et al., Environment International}},\n  year = {2025},\n  howpublished = {\\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC12519414/}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The energy-poverty trap}\n}"
   },
   {
+   "cycle": "energypoverty",
+   "cycle_name": "The energy-poverty trap",
+   "title": "Global Cooling Access Dashboard",
+   "by": "Sustainable Energy for All (SEforALL), Dashboard",
+   "year": "2026",
+   "kind": "Other studies and reports",
+   "grade": "other",
+   "from_region": "no",
+   "where": "Over 130 countries, by country and region",
+   "url": "https://www.seforall.org/global-cooling-access",
+   "limit": "SEforALL's own estimates and risk groups, based on income lines and electricity access rather than measured temperatures or health outcomes.",
+   "bib": "@misc{sustainable2026,\n  title = {Global Cooling Access Dashboard},\n  author = {{Sustainable Energy for All (SEforALL), Dashboard}},\n  year = {2026},\n  howpublished = {\\url{https://www.seforall.org/global-cooling-access}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The energy-poverty trap}\n}"
+  },
+  {
    "cycle": "squeeze",
    "cycle_name": "The heat credit squeeze",
    "title": "The heat is on: Heat stress, productivity and adaptation among firms",
@@ -799,6 +813,34 @@
    "bib": "@misc{dasgupta2025,\n  title = {Heat action plans in eight Indian cities: Knowledge gaps \\& opportunities for intersectoral heat governance},\n  author = {{Dasgupta et al., Indian Journal of Medical Research}},\n  year = {2025},\n  howpublished = {\\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC12744582/}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The reactive-spending loop}\n}"
   },
   {
+   "cycle": "reactive",
+   "cycle_name": "The reactive-spending loop",
+   "title": "Chilling Prospects Special: Heat resilience, cooling access and mortality",
+   "by": "Sustainable Energy for All (SEforALL), Data analysis",
+   "year": "2026",
+   "kind": "Other studies and reports",
+   "grade": "other",
+   "from_region": "no",
+   "where": "Global",
+   "url": "https://www.seforall.org/chilling-prospects-special-edition-data-story/heat-resilience-cooling-access",
+   "limit": "A synthesis and argument, not an evaluation.",
+   "bib": "@misc{sustainable2026b,\n  title = {Chilling Prospects Special: Heat resilience, cooling access and mortality},\n  author = {{Sustainable Energy for All (SEforALL), Data analysis}},\n  year = {2026},\n  howpublished = {\\url{https://www.seforall.org/chilling-prospects-special-edition-data-story/heat-resilience-cooling-access}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The reactive-spending loop}\n}"
+  },
+  {
+   "cycle": "reactive",
+   "cycle_name": "The reactive-spending loop",
+   "title": "Investment Prospectus Guide for Heat and Cooling Action Plans",
+   "by": "Sustainable Energy for All (SEforALL), Guide (knowledge brief)",
+   "year": "2026",
+   "kind": "Other studies and reports",
+   "grade": "other",
+   "from_region": "no",
+   "where": "County and city governments; informed by work in Kenya",
+   "url": "https://www.seforall.org/publications/investment-prospectus-guide-for-heat-and-cooling-action-plans",
+   "limit": "A guidance method; it does not report outcomes for people.",
+   "bib": "@misc{sustainable2026c,\n  title = {Investment Prospectus Guide for Heat and Cooling Action Plans},\n  author = {{Sustainable Energy for All (SEforALL), Guide (knowledge brief)}},\n  year = {2026},\n  howpublished = {\\url{https://www.seforall.org/publications/investment-prospectus-guide-for-heat-and-cooling-action-plans}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The reactive-spending loop}\n}"
+  },
+  {
    "cycle": "invisible",
    "cycle_name": "The invisible-deaths loop",
    "title": "Heat-related illness surveillance, 2021 to July 2024 (Unstarred Question 1693)",
@@ -1007,6 +1049,34 @@
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/",
    "limit": "Two summers after; no control city; other changes in those years.",
    "bib": "@misc{hess2018,\n  title = {Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality},\n  author = {{Hess et al., Journal of Environmental and Public Health}},\n  year = {2018},\n  howpublished = {\\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The invisible-deaths loop}\n}"
+  },
+  {
+   "cycle": "invisible",
+   "cycle_name": "The invisible-deaths loop",
+   "title": "Chilling Prospects Special: Measuring heat-related mortality",
+   "by": "Sustainable Energy for All (SEforALL), Data analysis",
+   "year": "2026",
+   "kind": "Other studies and reports",
+   "grade": "other",
+   "from_region": "yes",
+   "where": "Global, with examples from India, Sub-Saharan Africa and South Asia",
+   "url": "https://www.seforall.org/chilling-prospects-special-edition-data-story/measuring-heat-related-mortality",
+   "limit": "A review chapter of other studies and reports, not new measurement.",
+   "bib": "@misc{sustainable2026d,\n  title = {Chilling Prospects Special: Measuring heat-related mortality},\n  author = {{Sustainable Energy for All (SEforALL), Data analysis}},\n  year = {2026},\n  howpublished = {\\url{https://www.seforall.org/chilling-prospects-special-edition-data-story/measuring-heat-related-mortality}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The invisible-deaths loop}\n}"
+  },
+  {
+   "cycle": "invisible",
+   "cycle_name": "The invisible-deaths loop",
+   "title": "Chilling Prospects data story: Heat vulnerability assessments in low-income countries and cities",
+   "by": "Sustainable Energy for All (SEforALL), Data analysis",
+   "year": "2026",
+   "kind": "Other studies and reports",
+   "grade": "other",
+   "from_region": "yes",
+   "where": "Low-income countries and cities, with examples from India, Kenya, Nigeria and Uganda",
+   "url": "https://www.seforall.org/data-stories/chilling-prospects-data-story-heat-vulnerability-assessments-in-low-income-countries",
+   "limit": "A review of practice and tools, not a validation study.",
+   "bib": "@misc{sustainable2026e,\n  title = {Chilling Prospects data story: Heat vulnerability assessments in low-income countries and cities},\n  author = {{Sustainable Energy for All (SEforALL), Data analysis}},\n  year = {2026},\n  howpublished = {\\url{https://www.seforall.org/data-stories/chilling-prospects-data-story-heat-vulnerability-assessments-in-low-income-countries}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The invisible-deaths loop}\n}"
   },
   {
    "cycle": "clinic",
@@ -1891,6 +1961,34 @@
    "bib": "@misc{osunmuyiwa2020,\n  title = {I cannot live without air conditioning! The role of identity, values and situational factors on cooling consumption patterns in India},\n  author = {{Osunmuyiwa et al., Energy Research \\& Social Science}},\n  year = {2020},\n  howpublished = {\\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC7274127/}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The cooling trap}\n}"
   },
   {
+   "cycle": "cooling",
+   "cycle_name": "The cooling trap",
+   "title": "Chilling Prospects Special: Low-energy and mechanical solutions",
+   "by": "Sustainable Energy for All (SEforALL), Data analysis",
+   "year": "2026",
+   "kind": "Other studies and reports",
+   "grade": "other",
+   "from_region": "yes",
+   "where": "Global, with India, West Africa and Mexico examples",
+   "url": "https://www.seforall.org/chilling-prospects-special-edition-data-story/low-energy-solutions",
+   "limit": "A review of other studies; projections are scenario-based.",
+   "bib": "@misc{sustainable2026f,\n  title = {Chilling Prospects Special: Low-energy and mechanical solutions},\n  author = {{Sustainable Energy for All (SEforALL), Data analysis}},\n  year = {2026},\n  howpublished = {\\url{https://www.seforall.org/chilling-prospects-special-edition-data-story/low-energy-solutions}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The cooling trap}\n}"
+  },
+  {
+   "cycle": "cooling",
+   "cycle_name": "The cooling trap",
+   "title": "Chilling Prospects Special: Passive and nature-based cooling",
+   "by": "Sustainable Energy for All (SEforALL), Data analysis",
+   "year": "2026",
+   "kind": "Other studies and reports",
+   "grade": "other",
+   "from_region": "yes",
+   "where": "Global, with Jodhpur (India), Manila and Rio de Janeiro examples",
+   "url": "https://www.seforall.org/chilling-prospects-special-edition-data-story/passive-and-nature-based-cooling",
+   "limit": "A review chapter; the Jodhpur finding is cited from another study.",
+   "bib": "@misc{sustainable2026g,\n  title = {Chilling Prospects Special: Passive and nature-based cooling},\n  author = {{Sustainable Energy for All (SEforALL), Data analysis}},\n  year = {2026},\n  howpublished = {\\url{https://www.seforall.org/chilling-prospects-special-edition-data-story/passive-and-nature-based-cooling}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The cooling trap}\n}"
+  },
+  {
    "cycle": "sleep",
    "cycle_name": "The sleepless-nights loop",
    "title": "Singapore’s Third National Climate Change Study (V3)",
@@ -2057,6 +2155,20 @@
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12560947/",
    "limit": "Air temperature and humidity only, no people or health outcomes; two cities.",
    "bib": "@misc{jamal2025,\n  title = {Spatiotemporal patterns of urban heat in indoor and outdoor microclimates},\n  author = {{Jamal et al., Environmental Research Letters}},\n  year = {2025},\n  howpublished = {\\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC12560947/}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The sleepless-nights loop}\n}"
+  },
+  {
+   "cycle": "sleep",
+   "cycle_name": "The sleepless-nights loop",
+   "title": "Chilling Prospects Special: How heat kills and who is at risk",
+   "by": "Sustainable Energy for All (SEforALL), Data analysis",
+   "year": "2026",
+   "kind": "Other studies and reports",
+   "grade": "other",
+   "from_region": "no",
+   "where": "Global, with indicative city examples including Karachi",
+   "url": "https://www.seforall.org/chilling-prospects-special-edition-data-story/how-heat-kills-who-is-at-risk",
+   "limit": "The zones are indicative, drawn from other studies; city examples use monthly averages.",
+   "bib": "@misc{sustainable2026h,\n  title = {Chilling Prospects Special: How heat kills and who is at risk},\n  author = {{Sustainable Energy for All (SEforALL), Data analysis}},\n  year = {2026},\n  howpublished = {\\url{https://www.seforall.org/chilling-prospects-special-edition-data-story/how-heat-kills-who-is-at-risk}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The sleepless-nights loop}\n}"
   },
   {
    "cycle": "poverty",
@@ -2295,6 +2407,34 @@
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12368687/",
    "limit": "Cross-sectional; reported violence; regional estimates vary.",
    "bib": "@misc{wang2025,\n  title = {Drought, Extreme Heat, and Intimate Partner Violence in Low- and Middle-Income Countries},\n  author = {{Wang et al., JAMA Network Open}},\n  year = {2025},\n  howpublished = {\\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC12368687/}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The poverty–heat trap}\n}"
+  },
+  {
+   "cycle": "poverty",
+   "cycle_name": "The poverty–heat trap",
+   "title": "Chilling Prospects data story: Addressing the dangers of heat for outdoor workers",
+   "by": "Sustainable Energy for All (SEforALL), Data analysis",
+   "year": "2026",
+   "kind": "Other studies and reports",
+   "grade": "other",
+   "from_region": "no",
+   "where": "Global",
+   "url": "https://www.seforall.org/data-stories/chilling-prospects-data-story-addressing-the-dangers-of-heat-for-outdoor-workers",
+   "limit": "A data story drawing on other sources; recommendations are not evaluated.",
+   "bib": "@misc{sustainable2026i,\n  title = {Chilling Prospects data story: Addressing the dangers of heat for outdoor workers},\n  author = {{Sustainable Energy for All (SEforALL), Data analysis}},\n  year = {2026},\n  howpublished = {\\url{https://www.seforall.org/data-stories/chilling-prospects-data-story-addressing-the-dangers-of-heat-for-outdoor-workers}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The poverty–heat trap}\n}"
+  },
+  {
+   "cycle": "poverty",
+   "cycle_name": "The poverty–heat trap",
+   "title": "Threads of Transformation: Fashion, energy and women at the intersection of climate action",
+   "by": "Sustainable Energy for All (SEforALL), Research report",
+   "year": "2025",
+   "kind": "Other studies and reports",
+   "grade": "other",
+   "from_region": "yes",
+   "where": "Garment-producing countries, including Bangladesh",
+   "url": "https://www.seforall.org/publications/threads-of-transformation-fashion-energy-women-at-the-intersection-of-climate-action",
+   "limit": "A report drawing on other sources for its heat figures.",
+   "bib": "@misc{sustainable2025,\n  title = {Threads of Transformation: Fashion, energy and women at the intersection of climate action},\n  author = {{Sustainable Energy for All (SEforALL), Research report}},\n  year = {2025},\n  howpublished = {\\url{https://www.seforall.org/publications/threads-of-transformation-fashion-energy-women-at-the-intersection-of-climate-action}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The poverty–heat trap}\n}"
   }
  ]
 }

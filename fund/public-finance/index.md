@@ -1,7 +1,7 @@
 ---
 title: "Public finance and extreme heat: what budgets show, and what they do not yet see"
 url: https://beattheheat.asia/fund/public-finance/
-updated: 2026-12-07
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
@@ -70,6 +70,9 @@ Money allocated is not money spent. Audits and reviews show where it slows.
 
 - Transparency International Bangladesh's 2025 study of climate finance found that 21 of 51 internationally funded projects it examined were extended, with their average duration rising from 1,958 to 2,978 days. [Transparency International Bangladesh (TIB), 2025](https://www.ti-bangladesh.org/images/2025/report/cfg/Executive-Summary-on-Climate-Finance-Governance-in-Bangladesh-En.pdf) · Independent
 - The same study examined 891 projects under the Bangladesh Climate Change Trust. [Transparency International Bangladesh (TIB), 2025](https://www.ti-bangladesh.org/images/2025/report/cfg/Executive-Summary-on-Climate-Finance-Governance-in-Bangladesh-En.pdf) · Independent
+- Heat action plans often lack the financial detail needed to assess investment needs and raise money, SEforALL's investment prospectus guide notes; finance-ready does not have to mean commercially bankable, since some measures will rely on public budgets or grants and others on concessional or blended finance. [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/system/files/2026-11/SEforALL-Investment%20Prospectus%20Guide%20for%20Heat%20and%20Cooling%20Action%20Plans.pdf)
+- The guide, informed by work with county governments in Kenya, asks for running costs to be estimated each year over an asset's full life, including staff, utilities and maintenance such as repairing shading and replacing compressors. [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/system/files/2026-11/SEforALL-Investment%20Prospectus%20Guide%20for%20Heat%20and%20Cooling%20Action%20Plans.pdf)
+- SEforALL's mortality review argues for treating heat deaths not as a crisis but as a recurring and predictable risk, anticipated and financed in advance, with poverty alleviation, social safety nets and energy access as the structural base. [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/chilling-prospects-special-edition-data-story/heat-resilience-cooling-access)
 
 ## Buying cooling at public scale
 

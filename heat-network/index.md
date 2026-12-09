@@ -60,9 +60,9 @@ Works on: [Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool
 - [Red Cross Red Crescent Climate Centre](https://preparecenter.org/resource/heatwave-guide-for-cities) (Supply): Wrote the Heatwave Guide for Cities with more than 25 partners, covering how cities prepare for, respond to and learn from heatwaves.
 Red Cross or Red CrescentGlobalClimate, weather and urban heat
 Works on: [Heat action plans](https://beattheheat.asia/actions/#hap), [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres)
-- [Sustainable Energy for All](https://www.seforall.org/our-work/research-analysis/chilling-prospects-series/chilling-prospects-global-access-to-cooling-gaps-2023) (Platform): Measures who lacks access to cooling through its Chilling Prospects series.
-Non-profit organisationGlobalBuildings, cities and cooling
-Works on: [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool)
+- [Sustainable Energy for All](https://www.seforall.org/our-work/research-analysis/chilling-prospects-series/chilling-prospects-global-access-to-cooling-gaps-2023) (Platform): Measures who lacks access to cooling through its Chilling Prospects series and its Global Cooling Access Dashboard, and publishes analysis of heat mortality, outdoor workers and heat vulnerability assessments, with a guide to turning heat action plans into finance-ready projects.
+Non-profit organisationGlobalPublic healthWork and the bodyBuildings, cities and coolingPolicy and governance
+Works on: [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool), [Heat action plans](https://beattheheat.asia/actions/#hap)
 - [International Energy Agency](https://www.iea.org/reports/the-future-of-cooling) (Platform): Analyses cooling demand and how efficiency standards can cut it.
 UN or multilateral bodyGlobalBuildings, cities and coolingPolicy and governanceLink not confirmed: the site turned the check away
 Works on: [Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool)

@@ -30,6 +30,9 @@ function gate(list) {
 }
 
 // the three kinds of document, shown beside every line (the tiers in the shared lists)
+// Sustainable Energy for All's heat work (research/2026-12/seforall-heat/claims.js, batch 2026-12-seforall-heat)
+const SE = require("../research/2026-12/seforall-heat/claims.js");
+const SE_AT = (page, at) => SE.on(page).filter(l => l.at === at).map(l => C(l.text, l.terms, l.src));
 const TIERS = {
   1: "Official document: a budget, a finance commission report, a regulator's circular or rules, a standard-setter's framework, or a project record",
   2: "Multilateral, industry or company report: a development bank, the IMF or ILO, a rating agency, a reinsurer or a bank's own disclosure",
@@ -90,6 +93,7 @@ PF.SECTIONS = [
       ["21 out of 51 (41.2 percent were extended", "average duration increasing from 1,958 to 2,978 days"], "pub-2025-tib-bd-climate-governance"),
     C("The same study examined 891 projects under the Bangladesh Climate Change Trust.",
       ["Data on 891 projects under the Bangladesh Climate Change Trust"], "pub-2025-tib-bd-climate-governance"),
+    ...SE_AT("public-finance", "flows"),
   ] },
   { id: "procurement", h: "Buying cooling at public scale", lede: "Where subsidies meet budget limits, public buyers shape markets through concessions, codes and their own buildings.", list: [
     C("Andhra Pradesh tendered district cooling for its government complex in 2018 as a 32-year public-private concession for 20,000 RT; Tabreed was selected and the concession was signed in 2019.",

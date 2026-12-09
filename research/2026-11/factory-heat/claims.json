@@ -372,6 +372,17 @@
    "expect": [
     "Hot Environments"
    ]
+  },
+  {
+   "key": "se-threads",
+   "title": "Threads of Transformation: Fashion, energy and women at the intersection of climate action",
+   "publisher": "Sustainable Energy for All (SEforALL)",
+   "year": 2025,
+   "kind": "Research report",
+   "where": "Global (garment-producing countries)",
+   "url": "https://www.seforall.org/publications/threads-of-transformation-fashion-energy-women-at-the-intersection-of-climate-action",
+   "checked": "se-threads",
+   "expect": []
   }
  ],
  "claims": [
@@ -1801,6 +1812,21 @@
     [
      "ccohs-health",
      "first trimester"
+    ]
+   ]
+  },
+  {
+   "id": "c-se-dhaka",
+   "where": "Understand the heat",
+   "text": "In Dhaka, the temperature on upper garment factory floors often exceeds 30 °C and tops 35 °C on an average of 110 days a year, SEforALL's report on fashion, energy and women reports, citing a Bangladesh study.",
+   "rests_on": [
+    [
+     "se-threads",
+     "In Dhaka, the temperature in upper garment factory floors often exceeds 30°C"
+    ],
+    [
+     "se-threads",
+     "topping 35°C on an average of 110 days a year"
     ]
    ]
   }

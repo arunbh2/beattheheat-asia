@@ -13800,7 +13800,7 @@
   "changed": "2026-12-09"
  },
  "/community-cooling-spaces/": {
-  "hash": "a899222f0061260d",
+  "hash": "226d709812ead83d",
   "changed": "2026-12-09"
  },
  "/construction-heat/": {
@@ -13836,7 +13836,7 @@
   "changed": "2026-12-07"
  },
  "/countries/india/": {
-  "hash": "96aed5c69586cd20",
+  "hash": "66e5e66251e96c25",
   "changed": "2026-12-09"
  },
  "/countries/indonesia/": {
@@ -13868,7 +13868,7 @@
   "changed": "2026-12-02"
  },
  "/evidence-map/": {
-  "hash": "f265fc9aab9b34e7",
+  "hash": "9baba0bc87a73c06",
   "changed": "2026-12-09"
  },
  "/evidence/": {
@@ -13876,8 +13876,8 @@
   "changed": "2026-12-06"
  },
  "/factory-heat/": {
-  "hash": "6fe1691bd0ad423d",
-  "changed": "2026-11-27"
+  "hash": "2ae1228b5c456d9b",
+  "changed": "2026-12-09"
  },
  "/factory-heat/worksheet/": {
   "hash": "0b6d8f6faa6b8005",
@@ -13888,7 +13888,7 @@
   "changed": "2026-12-04"
  },
  "/for-ai/": {
-  "hash": "7a4606c873b26985",
+  "hash": "6f4989c8632ef5b2",
   "changed": "2026-12-09"
  },
  "/fund/": {
@@ -13904,15 +13904,15 @@
   "changed": "2026-12-07"
  },
  "/fund/public-finance/": {
-  "hash": "09637d3ba0868b55",
-  "changed": "2026-12-07"
+  "hash": "f0681413e48344be",
+  "changed": "2026-12-09"
  },
  "/glossary/": {
   "hash": "6ad0d2be92ad47e6",
   "changed": "2026-12-06"
  },
  "/growing/": {
-  "hash": "d42063d7e840d7f5",
+  "hash": "c67f723a4e4e0ff5",
   "changed": "2026-12-09"
  },
  "/guide/": {
@@ -14764,16 +14764,16 @@
   "changed": "2026-12-07"
  },
  "/heat-network/": {
-  "hash": "8f6553f0d3adc71e",
+  "hash": "8c0692d4e97240db",
   "changed": "2026-12-09"
  },
  "/heat-risk-assessment/": {
-  "hash": "c51b3f9df0893166",
-  "changed": "2026-12-07"
+  "hash": "0d1b15cf9c4f12ac",
+  "changed": "2026-12-09"
  },
  "/heat-tools/": {
-  "hash": "44d2564c487f9728",
-  "changed": "2026-12-06"
+  "hash": "69b441fbf50d827f",
+  "changed": "2026-12-09"
  },
  "/heat-tools/artpark_heat_forecast/": {
   "hash": "8d46263f038fb21c",
@@ -14889,6 +14889,14 @@
  },
  "/heat-tools/noaa_enso/": {
   "hash": "9b4ea35c52d9f23f",
+  "changed": "2026-10-01"
+ },
+ "/heat-tools/seforall_cooling_access_dashboard/": {
+  "hash": "20bfdda05d864fe5",
+  "changed": "2026-10-01"
+ },
+ "/heat-tools/seforall_investment_prospectus_guide/": {
+  "hash": "d2913eec4fa6de64",
   "changed": "2026-10-01"
  },
  "/heat-tools/sg/": {
@@ -15424,7 +15432,7 @@
   "changed": "2026-11-30"
  },
  "/news/": {
-  "hash": "5cee9d4e4c6b1903",
+  "hash": "ac6a8dae1b3af853",
   "changed": "2026-12-09"
  },
  "/opportunities/": {
@@ -15828,8 +15836,8 @@
   "changed": "2026-12-09"
  },
  "/print/cooling-trap/": {
-  "hash": "87c70e2ca22a01fb",
-  "changed": "2026-12-07"
+  "hash": "742b459c91930f0f",
+  "changed": "2026-12-09"
  },
  "/print/cooling-waiting/": {
   "hash": "93a19fcfeb487e10",
@@ -15892,8 +15900,8 @@
   "changed": "2026-12-07"
  },
  "/print/public-finance/": {
-  "hash": "f22b47a4a0af9eb6",
-  "changed": "2026-12-07"
+  "hash": "f353eff4bc997ea3",
+  "changed": "2026-12-09"
  },
  "/print/rising-heat-rising-risk/": {
   "hash": "60e478b554ccb042",
@@ -15928,7 +15936,7 @@
   "changed": "2026-11-30"
  },
  "/rest-without-losing-income/": {
-  "hash": "2676fe81fe24bd2f",
+  "hash": "40f43868a69fb737",
   "changed": "2026-12-09"
  },
  "/rising-heat-rising-risk/": {
@@ -15956,7 +15964,7 @@
   "changed": "2026-12-06"
  },
  "/sources/": {
-  "hash": "ae6b78b65e2a482f",
+  "hash": "03a3e285e661c360",
   "changed": "2026-12-09"
  },
  "/sources/open-data/": {
@@ -15976,8 +15984,8 @@
   "changed": "2026-12-06"
  },
  "/understand/cooling-trap/": {
-  "hash": "66c9760175e9799b",
-  "changed": "2026-12-07"
+  "hash": "8972ae3db3eca3af",
+  "changed": "2026-12-09"
  },
  "/understand/corporate-esg/": {
   "hash": "82416e83d9c695ab",

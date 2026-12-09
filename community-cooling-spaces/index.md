@@ -70,6 +70,8 @@ Hot nights add deaths of their own, and informal homes hold their heat after dar
 - In Ahmedabad homes, solar-reflective paint on a tin roof kept indoor air about 1 °C cooler than an uncoated tin roof: a help, not a cure. [Indian Journal of Occupational and Environmental Medicine, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/)
 - In a chamber at 36 °C and 45% humidity, older adults' core temperature was the same with or without an electric fan. [Griffith University (on a 2024 JAMA trial), 2025](https://www.sciencedaily.com/releases/2025/01/250131110453.htm)
 - A water-soaked t-shirt, without a fan, eased heat strain in older people in hot and moderately humid conditions. [Journal of Applied Physiology, 2020](https://doi.org/10.1152/japplphysiol.00786.2019)
+- SEforALL's Chilling Prospects special sets out indicative night-time zones: below a minimum of 25 °C the body can recover thermally, from 25 to 28 °C sleep quality is impaired, and above 28 °C thermal recovery is significantly impaired. [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/chilling-prospects-special-edition-data-story/how-heat-kills-who-is-at-risk)
+- The same review finds fans still reduce perceived heat stress during sleep below about 38 °C, which makes them a tool for nights that are too warm for full recovery. [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/chilling-prospects-special-edition-data-story/how-heat-kills-who-is-at-risk)
 
 Lesson 4
 
@@ -88,6 +90,8 @@ A fixed centre asks workers for what they cannot give. Shade and rest brought to
 - In Bengaluru, a pilot team audited Indira canteens, public schools, anganwadis, ward offices and sanitation workers' mustering points as places that could become cooling centres for outdoor workers. [Citizen Matters, 2025](https://citizenmatters.in/cooling-kits-help-bengaluru-workers-combat-heat-stress/)
 - SEWA's first heat insurance year paid nothing. In 2024, insurance triggers were met for 46,339 members, 93 per cent of those enrolled. SEWA's own conclusion: insurance alone cannot meet the risks informal workers face. [International Labour Organization, 2026](https://social-justice-coalition.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final%20-%20ILO%20Case%20Study%20.pdf)
 - Its trigger was set as a percentile for each of the 23 places covered, so it follows each place's own climate. [Swiss Re, 2024](https://www.swissre.com/our-business/public-sector-solutions/insights/parametric-structure-for-sewa-in-south-east-asia.html)
+- For outdoor workers, SEforALL's data story names simple measures (hydration stations, shaded rest areas and cooled public rooms) and markets and stalls designed with passive cooling: reflective white roofs, natural ventilation and shade. [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/data-stories/chilling-prospects-data-story-addressing-the-dangers-of-heat-for-outdoor-workers)
+- Over the longer term, it adds, social protection such as financial support or income guarantees during heatwaves can help workers manage lost earnings. [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/data-stories/chilling-prospects-data-story-addressing-the-dangers-of-heat-for-outdoor-workers)
 
 Lesson 5
 
@@ -579,6 +583,9 @@ Parks, temples, water points and camps can join indoor centres into a network of
 - The same network counted more than 2,800 drinking-water stations. [Nation Thailand, 2026](https://www.nationthailand.com/thailand/bangkok/40063410)
 - Karachi set up 77 heatwave relief centres and camps in 2024. [The Express Tribune, 2024](https://tribune.com.pk/story/2474100/entertainment)
 - Barcelona's climate shelters serve as refuges from heat in summer and cold in winter, and most are open all year round, so they are familiar places before a heatwave arrives. [Barcelona City Council, 2026](https://www.barcelona.cat/barcelona-pel-clima/en/specific-actions/climate-shelters-network)
+- Community-level cooling, such as shaded public spaces, cooling centres and tree canopy, can be more inclusive than household solutions because it does not depend on what a household can buy or on an electricity connection, SEforALL's review argues. [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/chilling-prospects-special-edition-data-story/passive-and-nature-based-cooling)
+- The review cites experience from Jodhpur, India: people used community cooling more when the spaces were familiar, accessible, community managed, linked to trusted community organisations and tied to everyday services. [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/chilling-prospects-special-edition-data-story/passive-and-nature-based-cooling)
+- SEforALL's guide to turning heat action plans into finance-ready projects asks for the running years to be costed too: servicing cooling centres, staff, and the electricity and water they use, estimated each year over the asset's whole life. [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/publications/investment-prospectus-guide-for-heat-and-cooling-action-plans)
 
 ## Two pilots to propose
 
@@ -633,7 +640,7 @@ Read beside this: [Cooling options by place](https://beattheheat.asia/cooling-op
 
 ## Sources, checked one by one
 
-A source is linked once it opened and the words its lines rest on were found there. 32 of 34 are checked so far.
+A source is linked once it opened and the words its lines rest on were found there. 36 of 38 are checked so far.
 
 - [Cooling Centers and Heat Waves: Can Current Data Inform Guidance?](https://pmc.ncbi.nlm.nih.gov/articles/PMC10234499/) Environmental Health Perspectives · 2023 · Peer-reviewed commentary on a laboratory trial · Opened and checked
 - No Reprieve: Extreme Heat at Night Contributes to Heat Wave Mortality Environmental Health Perspectives · 2023 · Research summary of a national study in Japan · Not yet confirmed
@@ -669,6 +676,10 @@ A source is linked once it opened and the words its lines rest on were found the
 - [Climate shelters network](https://www.barcelona.cat/barcelona-pel-clima/en/specific-actions/climate-shelters-network) Barcelona City Council · 2026 · City government page · Opened and checked
 - [A parametric structure for SEWA](https://www.swissre.com/our-business/public-sector-solutions/insights/parametric-structure-for-sewa-in-south-east-asia.html) Swiss Re · 2024 · provider · Opened and checked
 - [Heatwave cuts working hours for 90 per cent of Delhi street vendors, survey finds](https://www.downtoearth.org.in/governance/heatwave-cuts-working-hours-for-90-per-cent-of-delhi-street-vendors-survey-finds) Down To Earth · 2026 · news report · Opened and checked
+- [Chilling Prospects Special: How heat kills and who is at risk](https://www.seforall.org/chilling-prospects-special-edition-data-story/how-heat-kills-who-is-at-risk) Sustainable Energy for All (SEforALL) · 2026 · Data analysis · Opened and checked
+- [Chilling Prospects data story: Addressing the dangers of heat for outdoor workers](https://www.seforall.org/data-stories/chilling-prospects-data-story-addressing-the-dangers-of-heat-for-outdoor-workers) Sustainable Energy for All (SEforALL) · 2026 · Data analysis · Opened and checked
+- [Chilling Prospects Special: Passive and nature-based cooling](https://www.seforall.org/chilling-prospects-special-edition-data-story/passive-and-nature-based-cooling) Sustainable Energy for All (SEforALL) · 2026 · Data analysis · Opened and checked
+- [Investment Prospectus Guide for Heat and Cooling Action Plans](https://www.seforall.org/publications/investment-prospectus-guide-for-heat-and-cooling-action-plans) Sustainable Energy for All (SEforALL) · 2026 · Guide (knowledge brief) · Opened and checked
 
 ---
 Human edition: https://beattheheat.asia/community-cooling-spaces/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

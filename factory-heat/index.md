@@ -1,7 +1,7 @@
 ---
 title: "Heat inside factories"
 url: https://beattheheat.asia/factory-heat/
-updated: 2026-11-27
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
@@ -343,18 +343,23 @@ A roof keeps the sun off people but can itself become a large radiant heater, an
 
 The city's weather station measures air in open shade away from buildings. A workstation under a hot roof, beside a press or near a loading door has its own conditions. In assessments of Cambodian apparel factories in the hottest months, about half were above the programme's indoor threshold while hotter than the air outside at the same time.
 
+### How hot a garment factory floor can get
+
+In Dhaka, the temperature on upper garment factory floors often exceeds 30 °C and tops 35 °C on an average of 110 days a year, according to a report by Sustainable Energy for All that cites a Bangladesh study.
+
 ### Why a measure that feels better still needs checking
 
 A fan, a cooling vest or a misting system can feel pleasant at once. Whether it lowers the heat load enough, for the people most exposed, through the whole shift, is a separate question that only measurement and worker feedback answer. Changes also need checking so that they do not add a new risk, such as moving hot air or blocking exhaust ventilation.
 
 Where this page gives a number, it names its source and the conditions it applies to. A figure from a laboratory, another climate or another kind of work does not transfer to your factory without checking.
 
-Sources for this section (4)
+Sources for this section (5)
 
 - [US Occupational Safety and Health Administration (OSHA): OSHA Technical Manual, Section III, Chapter 4: Heat Stress (2017)](https://www.osha.gov/otm/section-3-health-hazards/chapter-4) Occupational guidance · United States
 - [Canadian Centre for Occupational Health and Safety (CCOHS): Hot environments: health effects and first aid (OSH Answers) (2026)](https://www.ccohs.ca/oshanswers/phys_agents/heat/heat_health.html) Occupational guidance · Canada
 - [Canadian Centre for Occupational Health and Safety (CCOHS): Hot environments: control measures (OSH Answers) (2026)](https://www.ccohs.ca/oshanswers/phys_agents/heat/heat_control.html) Occupational guidance · Canada
 - [Cornell Global Labor Institute: Warming to the Idea? Labor governance and extreme heat in apparel production (2025)](https://archive.ilr.cornell.edu/sites/default/files-d8/2025-11/gli-brief-warming-to-the-idea-nov-2025.pdf) Policy brief with assessment data · Apparel-producing countries
+- [Sustainable Energy for All (SEforALL): Threads of Transformation: Fashion, energy and women at the intersection of climate action (2025)](https://www.seforall.org/publications/threads-of-transformation-fashion-energy-women-at-the-intersection-of-climate-action) Research report · Global (garment-producing countries)
 
 Health and equity
 
@@ -3220,6 +3225,7 @@ Source | Kind | Geography | Statements |
 [Senadeera et al., BMC Public Health: Workplace health and safety under climate stress in Sri Lankan apparel SMEs (2026)](https://pubmed.ncbi.nlm.nih.gov/41559604/) | Mixed-methods survey in operating factories | Export processing zones, Sri Lanka | 1 |
 [Canadian Centre for Occupational Health and Safety (CCOHS): Hot environments: control measures (OSH Answers) (2026)](https://www.ccohs.ca/oshanswers/phys_agents/heat/heat_control.html) | Occupational guidance | Canada | 9 |
 [Canadian Centre for Occupational Health and Safety (CCOHS): Hot environments: health effects and first aid (OSH Answers) (2026)](https://www.ccohs.ca/oshanswers/phys_agents/heat/heat_health.html) | Occupational guidance | Canada | 6 |
+[Sustainable Energy for All (SEforALL): Threads of Transformation: Fashion, energy and women at the intersection of climate action (2025)](https://www.seforall.org/publications/threads-of-transformation-fashion-energy-women-at-the-intersection-of-climate-action) | Research report | Global (garment-producing countries) | 1 |
 
 This library will keep growing as new interventions and evidence are checked. Found something we missed, or used one of these measures? [Tell us through the join form](https://beattheheat.asia/join/).
 
