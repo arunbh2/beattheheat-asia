@@ -246,6 +246,8 @@ Every change is checked before it appears. [What changed this month](https://bea
 - [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers)
 - [People in informal settlements](https://beattheheat.asia/who-is-at-risk/#settlements)
 
+City deep dive[Bangkok: who is doing what about heat?](https://beattheheat.asia/cities/bangkok/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
+
 ## Already at work here
 
 - [Bangkok Metropolitan Administration](https://www.bangkok.go.th): Runs heat warnings and public cooling spaces. Its Urban Heat Management Action Plan for 2026 has 22 indicators and a committee chaired by a deputy governor, and a 2026 financing strategy with UNDP sets out how to pay for it.

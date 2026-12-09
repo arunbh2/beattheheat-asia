@@ -1604,15 +1604,15 @@ Why it matters our readingThe Bengaluru deep dive now has nine siblings: Delhi, 
 - Heat action plans
 - Cool by design
 
-ReviewForty public sources staged and checked in two runs; all 78 claims passed. Asia News Network refused the checker, so the Kathmandu worker survey was restaged on the original Kathmandu Post article. Local-language sources were not searched systematically, and no organisation was contacted.. 40 checked · 40 confirmed · 1 not confirmed, each recorded.
+ReviewForty public sources staged and checked in two runs; all 78 claims passed. Asia News Network refused the checker, so the Kathmandu worker survey was restaged on the original Kathmandu Post article. Local-language sources were not searched systematically, and no organisation was contacted.. 92 checked · 85 confirmed · 7 not confirmed, each recorded.
 
 What it took to add this
 
 - **The question.** In each city on Common Shade in India, and in Dhaka and Kathmandu, who is working on heat, what exactly are they doing, and what is still only planned?
-- **The search.** 40 sources were gathered for checking.
+- **The search.** 92 sources were gathered for checking.
 
-- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 40 confirmed, and 1 could not be (1 blocked automated reading).
-- **What we set aside.** 0 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 85 confirmed, and 7 could not be (5 blocked automated reading, 2 did not respond).
+- **What we set aside.** 53 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Delivery of Delhi's promised water coolers and cool roofs; progress against Telangana's cool roof targets; a city heat plan for Kolkata, Mumbai or Kathmandu; what Dhaka North's heat office has delivered since 2023; local-language sources.
 

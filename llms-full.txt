@@ -3720,6 +3720,8 @@ What extreme heat is doing in 25 Asian cities: whether each has a heat plan, the
 
 City deep dive: Ahmedabad: who is doing what about heat? (https://beattheheat.asia/cities/ahmedabad/who-is-doing-what/).
 
+City deep dive: Bangkok: who is doing what about heat? (https://beattheheat.asia/cities/bangkok/who-is-doing-what/).
+
 City deep dive: Bengaluru: who is doing what about heat? (https://beattheheat.asia/cities/bengaluru/who-is-doing-what/).
 
 City deep dive: Bhubaneswar: who is doing what about heat? (https://beattheheat.asia/cities/bhubaneswar/who-is-doing-what/).
@@ -3732,11 +3734,15 @@ City deep dive: Dhaka: who is doing what about heat? (https://beattheheat.asia/c
 
 City deep dive: Hyderabad: who is doing what about heat? (https://beattheheat.asia/cities/hyderabad/who-is-doing-what/).
 
+City deep dive: Jakarta: who is doing what about heat? (https://beattheheat.asia/cities/jakarta/who-is-doing-what/).
+
 City deep dive: Kathmandu: who is doing what about heat? (https://beattheheat.asia/cities/kathmandu/who-is-doing-what/).
 
 City deep dive: Kolkata: who is doing what about heat? (https://beattheheat.asia/cities/kolkata/who-is-doing-what/).
 
 City deep dive: Mumbai: who is doing what about heat? (https://beattheheat.asia/cities/mumbai/who-is-doing-what/).
+
+City deep dive: Singapore: who is doing what about heat? (https://beattheheat.asia/cities/singapore/who-is-doing-what/).
 
 ### Singapore, Singapore
 
@@ -3819,6 +3825,8 @@ Heat today and the next three days: the page shows estimated heat stress (wbgt) 
 - The invisible-deaths loop: Workplace monitors found more heat stress than nearby weather stations reported.
 
 Who heat hits hardest: Workers in heat-exposed jobs; Older people
+
+City deep dive: Singapore: who is doing what about heat? (https://beattheheat.asia/cities/singapore/who-is-doing-what/).
 
 Already at work: National Environment Agency, Singapore; Ministry of Manpower, Singapore; Ministry of Sustainability and the Environment, Singapore; Global Heat Health Information Network, Southeast Asia Hub; Singapore Management University, Urban Institute; National Research Foundation, Singapore; Monetary Authority of Singapore; C40 Cities
 
@@ -3907,6 +3915,8 @@ Heat today and the next three days: the page shows estimated heat stress (wbgt) 
 - The green-displacement loop: Fieldwork is tracing how green urban renewal affects the city’s lower-income residents.
 
 Who heat hits hardest: Workers in heat-exposed jobs; People in informal settlements
+
+City deep dive: Bangkok: who is doing what about heat? (https://beattheheat.asia/cities/bangkok/who-is-doing-what/).
 
 Already at work: Bangkok Metropolitan Administration; HomeNet Thailand; Bank of Thailand; United Nations Development Programme (UNDP); Asian Development Bank
 
@@ -4159,6 +4169,8 @@ Heat today and the next three days: the page shows estimated heat stress (wbgt) 
 - The dying-green loop: Among the hot, fast-growing cities where urban trees are at risk.
 
 Who heat hits hardest: People in informal settlements; Workers in heat-exposed jobs
+
+City deep dive: Jakarta: who is doing what about heat? (https://beattheheat.asia/cities/jakarta/who-is-doing-what/).
 
 Already at work: Otoritas Jasa Keuangan (Financial Services Authority), Indonesia; KOMIDA, with Build Change (Indonesia); Nusantara Fund (Dana Nusantara)
 
@@ -8843,6 +8855,96 @@ One card per organisation, with its verified names. Membership of the Collective
 
 - Heat insurance terms: Down To Earth (June 2025) describes two thresholds of 43.7°C and 44.1°C, paying Rs 750 and a further Rs 1,250; the WHO Foundation (September 2024) describes one trigger of 44.2 ºC and Rs 2,000 a season. They may describe different seasons of the scheme.
 
+## Bangkok: who is doing what about heat?
+
+Who is working on heat in the city, what exactly they are doing, what anyone can use, and what is still only planned. Built from public sources, each line checked against its source. Page: https://beattheheat.asia/cities/bangkok/who-is-doing-what/
+
+Organisations and activities identified in public sources, read on 9 December 2026. It is not a complete list of everyone working on heat in Bangkok, and no organisation was contacted.
+
+The Bangkok Metropolitan Administration leads: a 2026 heat plan with 379 heat-risk zones, a four-level warning that follows the health ministry, and hundreds of cooling centres and relief points, whose counts differ between sources. A joint report with the World Bank in 2025 set out what a degree of warming could cost, and in 2026 the city said it will begin developing a heat health action plan with the Asian Institute of Technology. Worker organisations document what heat costs informal workers.
+
+### Who is doing what
+
+Each card is one piece of work. The lead is named only where a source names one; collaborators carry the role a source gives them. A joint project appears once, under all its partners.
+
+Distinctions kept on every card: based in the city is not working in it; developing a tool that could serve the city is not using it there; announced money is not money spent; planned is not delivered.
+
+- [bk-plan] 2026 heat management plan and four-level warning (Announced). A plan built on three aspects, Place, People and Institution, that identified 379 heat-risk zones, with a four-level heat warning that follows the Ministry of Public Health's guidelines. Lead: Bangkok Metropolitan Administration. With: Department of Disease Control, Ministry of Public Health (its ministry's guidelines set the warning levels). Where: 379 heat-risk zones (City-wide). Evaluation: null Evidence: The organisation's own account. Sources: https://www.nationthailand.com/thailand/bangkok/40062234
+
+- [bk-centres] Cooling centres, relief points and water stations (Underway). Cooling centres in district offices, public health service centres, youth centres and schools; heat relief points in parks, 15-minute parks and temples; more than 2,800 drinking water stations and 110 cooling zones in 48 parks. A regional report counted 59,000 visitors in two weeks of April 2026. Counts of centres differ by date and source: 255, 304 and 313. Lead: Bangkok Metropolitan Administration. Where: All 50 district offices and parks (City-wide). People: Residents without cooling at home. Evaluation: null Evidence: Own account and independent reporting. Sources: https://www.eco-business.com/news/bangkok-opens-over-250-cooling-centres-as-extreme-heat-grips-thai-capital/ https://www.nationthailand.com/thailand/bangkok/40063410 https://www.thailand.go.th/issue-focus-detail/bangkok-launches-304-cooling-centers-to-combat-extreme-heat https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/07/bangkoks-cooling-centres-draw-59000-visitors-in-two-weeks-amid-extreme-heat
+
+- [bk-wb] Shaping a Cooler Bangkok (World Bank and city report) (Completed). A joint report warning that, without sufficient intervention, a one-degree rise in average temperature could bring more than 2,300 heat-related deaths and 44 billion baht in lost wages each year, a scenario in its own frame. It suggests short-term steps such as more inclusive alerts and more public cooling centres and hydration points. Lead: World Bank. With: Bangkok Metropolitan Administration (co-author). Where: Bangkok (City-wide). Evaluation: null Evidence: The organisation's own account. Sources: https://www.worldbank.org/en/news/press-release/2025/03/26/world-bank-and-bangkok-metropolitan-administration-highlight-ways-to-strengthen-resilience-amid-rising-heat-crisis https://www.worldbank.org/en/country/thailand/publication/shaping-a-cooler-bangkok-tackling-urban-heat-for-a-more-livable-city
+
+- [bk-hhap] Heat health action plan, to be developed (Announced). In September 2026 the city said it will begin developing an Integrated and Evidence-Based Heat Health Action Plan with the Asian Institute of Technology, as part of the Partnership for Healthy Cities. Lead: Bangkok Metropolitan Administration. With: Asian Institute of Technology (partner on the plan); Vital Strategies (Partnership for Healthy Cities) (Partnership for Healthy Cities). Where: Bangkok (City-wide). Evaluation: null Evidence: The organisation's own account. Sources: https://www.nationthailand.com/pr-news/40071201
+
+- [bk-trees] One Million Trees (Underway). Launched in 2022 to plant trees across the city's 50 districts; the first million was reached in mid-2024 and another million is planned through 2026. A satellite study found a 10.5% drop in tree cover between 2018 and 2022, a period that mostly predates the planting, so the two figures are not a before and after. Lead: Bangkok Metropolitan Administration. Where: 50 districts (City-wide). Evaluation: null Evidence: Independent reporting. Sources: https://news.mongabay.com/2025/06/as-tree-planting-gathers-pace-in-bangkok-urban-green-spaces-still-under-threat/
+
+- [bk-workers] Heat and informal workers: survey and guidelines (Completed). A survey of 1,026 home-based workers and street vendors, with focus groups: nearly 80% cut their hours because of heat, most reported heat-related illness and fewer than half received timely warnings. Heat-health guidelines for workers followed. Lead: HomeNet Thailand. With: Women in Informal Employment: Globalizing and Organizing (WIEGO) (research partner). Where: Bangkok (City-wide). People: Home-based workers, Street vendors. Evaluation: null Evidence: The organisation's own account. Sources: https://www.wiego.org/research-library-publications/climate-change-and-heat-stress-impacts-bangkok-thailand/ https://www.wiego.org/wp-content/uploads/2025/11/Too-Hot-to-Work-Heat-Impacts-on-Home-Based-Workers-and-Street-Vendors-in-Bangkok.pdf
+
+- [bk-cost] Estimate of heat's cost to labour (Completed). A 2022 estimate that heat- and humidity-related labour productivity losses in Bangkok could reach almost USD 16 billion by 2050 without action, in its own frame. Lead: Atlantic Council Climate Resilience Center (formerly Arsht-Rock). Where: Bangkok (City-wide). Evaluation: null Evidence: The organisation's own account. Sources: https://onebillionresilient.org/hot-cities-chilled-economies-bangkok/
+
+### Money that has been announced
+
+No announced money for heat work in Bangkok was found in the sources reviewed.
+
+### What happened, and when
+
+- 2022 (plan): One Million Trees launches.
+
+- March 2025 (event): The World Bank and the city launch Shaping a Cooler Bangkok.
+
+- February 2026 (plan): The 2026 heat management plan names 379 heat-risk zones.
+
+- 1 April 2026 (delivery): Cooling centre services fully available, as the government portal reported.
+
+- September 2026 (plan): The city says it will begin developing a heat health action plan with AIT.
+
+### Organisations
+
+One card per organisation, with its verified names. Membership of the Collective does not on its own establish a role in any piece of work.
+
+- World Bank: Published Shaping a Cooler Bangkok with the city in March 2025.
+
+- Asian Institute of Technology (also AIT): Partner in the 2026 Integrated and Evidence-Based Heat Health Action Plan.
+
+- Vital Strategies (Partnership for Healthy Cities) (also Partnership for Healthy Cities): Its Partnership for Healthy Cities supports the heat health action plan.
+
+- HomeNet Thailand (also HNT): Surveyed home-based workers and street vendors with WIEGO and developed heat-health guidelines.
+
+- Women in Informal Employment: Globalizing and Organizing (WIEGO) (also WIEGO): Research partner on the Bangkok worker survey and policy brief.
+
+- United Nations Development Programme (UNDP) (also UNDP): Details held back until the source check confirms them. Not known: Whether an insurance product has been offered to Bangkok workers.
+
+- Atlantic Council Climate Resilience Center (formerly Arsht-Rock) (also Arsht-Rock): Estimated heat's cost to Bangkok's labour productivity in a 2022 report.
+
+### Who has public authority to act
+
+- Bangkok Metropolitan Administration (BMA): Runs the 2026 heat plan, the four-level warning, cooling centres, relief points and tree planting.
+
+- Department of Disease Control, Ministry of Public Health (DDC): Records heat-related deaths nationally; the city's warning follows the health ministry's guidelines.
+
+### What is not known
+
+- How many people the cooling centres served across a full season.
+
+- The heat health action plan's own text, which was not read.
+
+- Whether any insurance product has reached Bangkok's outdoor workers.
+
+- Thai-language sources were not searched systematically.
+
+- The size and sampling of the worker survey beyond its headline count were not reviewed.
+
+### Where sources disagree
+
+- Cooling centres: 255 (the city in 2024, and a March 2026 report listing schools, colleges, health centres and district offices), 304 (government portal, May 2026) and 313 (regional news, April 2026). The counts come from different dates and may count different kinds of place.
+
+- More than 2,300 heat-related deaths a year is the joint report's scenario for a one-degree rise; 21 heat-related deaths is Thailand's national surveillance count for 2025. One is modelled, the other recorded, and they are not comparable.
+
+### Held back after the source check
+
+- Insurance for outdoor workers in heat
+
 ## Bengaluru: who is doing what about heat?
 
 Who is working on heat in the city, what exactly they are doing, what anyone can use, and what is still only planned. Built from public sources, each line checked against its source. Page: https://beattheheat.asia/cities/bengaluru/who-is-doing-what/
@@ -9159,9 +9261,9 @@ One card per organisation, with its verified names. Membership of the Collective
 
 Who is working on heat in the city, what exactly they are doing, what anyone can use, and what is still only planned. Built from public sources, each line checked against its source. Page: https://beattheheat.asia/cities/delhi/who-is-doing-what/
 
-Organisations and activities identified in public sources, read on 28 November 2026. It is not a complete list of everyone working on heat in Delhi, and no organisation was contacted.
+Organisations and activities identified in public sources, first read on 28 November 2026 and deepened on 9 December 2026. It is not a complete list of everyone working on heat in Delhi, and no organisation was contacted.
 
-Delhi's 2025 Heat Action Plan promised graded alerts, thousands of water coolers, hospital heatstroke units and cool roof pilots. Reporters and researchers found much of it hard to see on the ground, and found that heat cannot draw on the disaster fund. Worker organisations and researchers have filled in what the plan does not measure: lost hours, lost income and markets with no water.
+Delhi's heat action plans have grown each year: the 2025 plan promised graded alerts, water coolers, hospital heatstroke units and cool roof pilots, and the 2026 plan, which the government says runs through the disaster management authority with more than 17 knowledge partners, adds cooling points, misting at bus stops, a cool roof policy and an afternoon rest for labourers. Reporters, researchers and a journalist's ground study find much of the relief hard to see on the ground, fixed in place while informal workers keep moving, and unable to draw on the disaster fund. Worker organisations and researchers have measured what the plans do not: lost hours, lost income and markets with no water.
 
 ### Who is doing what
 
@@ -9169,7 +9271,7 @@ Each card is one piece of work. The lead is named only where a source names one;
 
 Distinctions kept on every card: based in the city is not working in it; developing a tool that could serve the city is not using it there; announced money is not money spent; planned is not delivered.
 
-- [del-hap] Heat Action Plan 2025: graded alerts and hospital heatstroke units (Announced). Graded heat alerts from an early warning system built with the IMD, and air-conditioned units in hospitals for heatstroke and dehydration. Lead: Government of Delhi and the Delhi Disaster Management Authority. With: India Meteorological Department (developed the alert system); National Disaster Management Authority (named as a partner). Where: Delhi (City-wide). People: Residents, Patients. Evaluation: Not evaluated. Evidence: Independent reporting. Sources: https://iifiir.org/en/news/india-delhi-government-unveils-its-heat-action-plan-hap-2025 https://theprint.in/environment/what-delhi-govts-2025-heat-action-plan-promises-what-it-misses/2601632
+- [del-hap] Heat Action Plan 2025: graded alerts and hospital heatstroke units (Announced). Graded heat alerts from an early warning system built with the IMD, and air-conditioned units in hospitals for heatstroke and dehydration. Lead: Government of Delhi and the Delhi Disaster Management Authority. With: India Meteorological Department (developed the alert system); National Disaster Management Authority (named as a partner). Where: Delhi (City-wide). People: Residents, Patients. Evaluation: Not evaluated. Evidence: Independent reporting. Sources: https://iifiir.org/en/news/india-delhi-government-unveils-its-heat-action-plan-hap-2025 https://theprint.in/environment/what-delhi-govts-2025-heat-action-plan-promises-what-it-misses/2601632 https://ddma.delhi.gov.in/sites/default/files/ddma/generic_multiple_files/hap_delhi_21.4.25_3.pdf
 
 - [del-water] Water coolers, cooling shelters and bus shelters (Announced). Nearly 3,000 water coolers, cooling shelters on roads and shaded footpaths, and bus shelters with drinking water, as promised in the plan. A transport union told reporters none of the bus shelter measures was in action. Lead: Government of Delhi and the Delhi Disaster Management Authority. With: Delhi Transport Corporation (asked to provide bus shelters with drinking water). Where: Delhi (City-wide). People: Commuters, Outdoor workers. Evaluation: Not evaluated; delivery not documented in the sources read. Evidence: Independent reporting. Sources: https://theprint.in/environment/what-delhi-govts-2025-heat-action-plan-promises-what-it-misses/2601632 https://www.newslaundry.com/2025/04/25/good-measures-poor-implementation-no-legal-teeth-can-delhis-heat-action-plan-face-the-heat
 
@@ -9184,6 +9286,10 @@ Distinctions kept on every card: based in the city is not working in it; develop
 - [del-roof-paint-study] Study of heat-reflective roof paint in informal settlements (Stage not stated). A study of whether heat-reflective roof paint lowers indoor temperatures in Delhi homes. Lead: Mahila Housing Trust. With: Energy Policy Institute at the University of Chicago (EPIC-India) (research partner). Where: Informal settlements (not named) (Neighbourhoods). People: Low-income households. Evaluation: Results not found. Evidence: Independent reporting. Sources: https://india.mongabay.com/2025/01/when-heat-rises-incomes-fall-for-the-informal-workforce/ (archived copy: https://web.archive.org/web/20260607164821/https://india.mongabay.com/2025/01/when-heat-rises-incomes-fall-for-the-informal-workforce/)
 
 - [del-igsss-panels] Wall panel pilot in thirty homes (Completed). Thirty houses fitted with panels on their walls, April 2022 to March 2023. Lead: Indo-Global Social Service Society (IGSSS). Where: Delhi (settlement not named in the source) (Named sites). People: Low-income households. Evaluation: Results not given in the source read. Evidence: Independent reporting. Sources: https://india.mongabay.com/2025/01/when-heat-rises-incomes-fall-for-the-informal-workforce/ (archived copy: https://web.archive.org/web/20260607164821/https://india.mongabay.com/2025/01/when-heat-rises-incomes-fall-for-the-informal-workforce/)
+
+- [del-hap26] Heat Action Plan 2026: cooling points, misting and rest hours (Announced). The government says the plan is implemented through the disaster management authority with more than 17 knowledge partners, including NGOs. Reports of its account describe 330 ambulances equipped for heatwave treatment, water ATMs, over 1,900 water coolers and more than 11,000 cooling points being installed, misting systems at bus stops, a move toward a Cool Roof Policy 2026, ORS for schoolchildren, and a 1 to 4 pm rest for outdoor labourers. Lead: Government of Delhi and the Delhi Disaster Management Authority. Where: Delhi (City-wide). People: Outdoor workers, Construction workers, Schoolchildren. Evaluation: null Evidence: The organisation's own account. Sources: https://news.webindia123.com/news/Articles/India/20260424/4443179.html https://www.oneindia.com/new-delhi/water-atms-water-coolers-and-11-000-cooling-points-added-in-delhi-governments-heatwave-action-pl-8070079.html https://www.businesstoday.in/india/story/cool-roofs-misting-systems-ors-for-kids-all-about-delhi-cms-heat-wave-action-plan-2026-527509-2026-04-27 https://newsable.asianetnews.com/india/delhi-heat-wave-cm-gupta-mandates-labour-break-deploys-cooling-articleshow-oxmgglk
+
+- [del-audit] A ground study of the heat action plan, with RTI requests (Completed). A journalist's ground study with right-to-information requests, published in August 2026, found that relief rests on fixed cooling centres, items handed out at them and rescheduled outdoor work, which it reports do not reach informal, domestic and gig workers who move through the day. Its sample and coverage are not stated in what was read. Lead: not named in the sources. Where: Delhi (City-wide). People: Informal workers, Domestic workers, Gig workers. Evaluation: null Evidence: Independent reporting. Sources: https://theleaflet.in/governance-and-policy/auditing-delhis-heat-action-plan-a-ground-study-part-ii
 
 ### Money that has been announced
 
@@ -9202,6 +9308,10 @@ Each figure is attributed to whoever stated it and kept at the stage the source 
 - August 2025 (event): CSE's ward analysis published in Down To Earth.
 
 - March 2026 (event): WIEGO's street vendor survey findings reported.
+
+- April 2026 (plan): The Heat Action Plan 2026 is implemented through the disaster management authority.
+
+- August 2026 (event): A journalist's ground study of the plan, with RTI requests, is published.
 
 ### Organisations
 
@@ -9223,7 +9333,7 @@ One card per organisation, with its verified names. Membership of the Collective
 
 ### Who has public authority to act
 
-- Government of Delhi and the Delhi Disaster Management Authority (DDMA): Launched the Delhi Heat Action Plan 2025.
+- Government of Delhi and the Delhi Disaster Management Authority (DDMA): Launched the Delhi Heat Action Plan 2025; the 2026 plan is implemented through the Delhi Disaster Management Authority, which names nodal officers at state, district and municipal level.
 
 - India Meteorological Department (IMD): Developed the graded alert system with the Delhi government.
 
@@ -9233,15 +9343,17 @@ One card per organisation, with its verified names. Membership of the Collective
 
 ### What is not known
 
-- How many of the promised water coolers, shelters and cool roofs were installed, and where.
+- How many of the promised water coolers, cooling points, shelters and cool roofs were installed, and where.
 
 - Whether the hospital heatstroke units opened, and how many patients they treated.
 
-- The plan document itself was not read for this profile; departmental roles are described from reporting.
+- The 2026 plan document was not read; it is described from reporting. The 2025 plan was read for its warning and nodal officer structure only.
+
+- Whether the Cool Roof Policy 2026 was adopted.
 
 - Results of the roof paint study and the wall panel pilot.
 
-- Hindi-language sources were not searched systematically for this first version.
+- Hindi-language sources were not searched systematically.
 
 ### Where sources disagree
 
@@ -9393,6 +9505,90 @@ One card per organisation, with its verified names. Membership of the Collective
 
 - Residential threshold of the cool roof mandate: NRDC gives 600 sq. m of plot area; ThePrint gives 600 square yards.
 
+## Jakarta: who is doing what about heat?
+
+Who is working on heat in the city, what exactly they are doing, what anyone can use, and what is still only planned. Built from public sources, each line checked against its source. Page: https://beattheheat.asia/cities/jakarta/who-is-doing-what/
+
+Organisations and activities identified in public sources, read on 9 December 2026. It is not a complete list of everyone working on heat in Jakarta, and no organisation was contacted.
+
+### Who is doing what
+
+Each card is one piece of work. The lead is named only where a source names one; collaborators carry the role a source gives them. A joint project appears once, under all its partners.
+
+Distinctions kept on every card: based in the city is not working in it; developing a tool that could serve the city is not using it there; announced money is not money spent; planned is not delivered.
+
+- [jk-justice] Thermal justice and green open space (Completed). A study of urban heat and green open space in Jakarta and how green space contributes to thermal justice. Dense low-income neighbourhoods had become heat islands; residents lacked access to cooling devices, and informal workers cooled off on terraces or in the nearest park. Lead: National Research and Innovation Agency (BRIN) and co-authors. Where: Jakarta (City-wide). People: Low-income households, Informal workers. Evaluation: null Evidence: Own account and independent reporting. Sources: https://www.frontiersin.org/journals/human-dynamics/articles/10.3389/fhumd.2023.1237515/full https://www.thejakartapost.com/indonesia/2023/10/22/lack-of-cooling-put-poorat-higher-risk-in-hotter-jakarta
+
+- [jk-uhi] Earlier background: urban heat island vulnerability study (Completed). An earlier (2015) working paper, before the period this profile covers, comparing Jakarta and Bandar Lampung. It found an urban heat island in both and looked at community vulnerability and adaptation. Lead: International Institute for Environment and Development (IIED). Where: Jakarta (City-wide). Evaluation: null Evidence: The organisation's own account. Sources: https://www.iied.org/10721iied
+
+- [jk-informal] Governance for heat in informal settlements (Completed). A 2025 thesis examining collaborative governance for heat island adaptation in Jakarta's informal settlements. Lead: TU Delft. Where: Informal settlements (Neighbourhoods). People: Informal settlement residents. Evaluation: null Evidence: The organisation's own account. Sources: https://repository.tudelft.nl/record/uuid:58f3c7fe-bcb1-42f2-bfbf-d1f571021c5e
+
+- [jk-play] Unshaded playgrounds (Stage not stated). Reporting found many outdoor playgrounds offer little to no shade; WRI Indonesia warned of a rising risk of heat stress. Lead: WRI Indonesia. Where: Public playgrounds (Named sites). People: Children. Evaluation: null Evidence: Independent reporting. Sources: https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/26/jakarta-playgrounds-too-hot-for-play-experts-urge-rethink-in-design
+
+- [jk-ojol] Outdoor workers in the dry season (Stage not stated). Reporting described rising heat risks for outdoor workers, including ojol (app-based motorcycle) drivers, ahead of a dry season expected to be longer because of El Niño. Lead: not named in the sources. Where: Jakarta (City-wide). People: Outdoor workers, App-based drivers. Evaluation: null Evidence: Independent reporting. Sources: https://www.thejakartapost.com/indonesia/2026/04/27/outdoor-workers-face-rising-health-risks-amid-dry-season
+
+### Money that has been announced
+
+No announced money for heat work in Jakarta was found in the sources reviewed.
+
+### What happened, and when
+
+- October 2023 (event): A study finds dense low-income neighbourhoods have become heat islands.
+
+### Organisations
+
+One card per organisation, with its verified names. Membership of the Collective does not on its own establish a role in any piece of work.
+
+- National Research and Innovation Agency (BRIN) and co-authors (also BRIN): Co-authored a 2023 study of thermal justice and green open space in Jakarta.
+
+- International Institute for Environment and Development (IIED) (also IIED): Published a working paper finding an urban heat island in Jakarta and Bandar Lampung.
+
+- TU Delft: A 2025 thesis on collaborative governance for heat in Jakarta's informal settlements.
+
+- WRI Indonesia (also WRI): Warned of a rising risk of heat stress, in reporting on unshaded playgrounds.
+
+### Who has public authority to act
+
+### What is not known
+
+- Whether Jakarta has a standing heat action plan; none was found in the pages that could be read.
+
+- Cooling centres or public cool spaces; none was found in the sources read.
+
+- Heat in the provincial budget.
+
+- What the measures of October 2025 delivered.
+
+- Several pages (a C40 fact sheet and two Indonesian news reports) refused automated readers, so the record is thinner than the public record may be.
+
+- Indonesian-language sources were read only in part.
+
+### Where sources disagree
+
+### Held back after the source check
+
+- Jakarta Provincial Government
+
+- Jakarta Health Agency
+
+- Jakarta Regional Disaster Management Agency
+
+- Meteorology, Climatology, and Geophysics Agency (BMKG)
+
+- Heat advisory, March 2026
+
+- Cross-agency response, October 2025
+
+- Tree planting and water mist in peak heat
+
+- Hot-weather procedure in schools
+
+- The governor instructs all agencies to act on extreme heat.
+
+- After a BMKG heatwave forecast, the governor advises residents and the Health Office warns of heat illness.
+
+- Jakarta's provincial government responds to heat episode by episode. In March 2026, after a heatwave forecast, the governor advised residents and said health facilities were ready, and the Health Office warned of heat illness; earlier measures described in October 2025 could not be read by the source check. No standing city heat action plan was found in the pages read. Researchers have shown that heat falls hardest on dense low-income neighbourhoods, and reporting points to outdoor workers and children's playgrounds.
+
 ## Kathmandu: who is doing what about heat?
 
 Who is working on heat in the city, what exactly they are doing, what anyone can use, and what is still only planned. Built from public sources, each line checked against its source. Page: https://beattheheat.asia/cities/kathmandu/who-is-doing-what/
@@ -9505,9 +9701,9 @@ One card per organisation, with its verified names. Membership of the Collective
 
 Who is working on heat in the city, what exactly they are doing, what anyone can use, and what is still only planned. Built from public sources, each line checked against its source. Page: https://beattheheat.asia/cities/mumbai/who-is-doing-what/
 
-Organisations and activities identified in public sources, read on 28 November 2026. It is not a complete list of everyone working on heat in Mumbai, and no organisation was contacted.
+Organisations and activities identified in public sources, first read on 28 November 2026 and deepened on 9 December 2026. It is not a complete list of everyone working on heat in Mumbai, and no organisation was contacted.
 
-Mumbai has a climate action plan that names urban heat, a climate budget and a heat implementation pathway written with C40, but no standalone heat action plan was found. Reporters describe a climate cell short of staff and parks closed in the hottest hours; volunteers and a small design firm work on cooling homes in informal settlements.
+Mumbai has a climate action plan that names urban heat, a climate budget whose 2026-27 edition is reported to focus on heat, and a heat implementation pathway written with C40, but no standalone heat action plan was found, and public health voices have asked for one. The corporation announced cool rooms for heat-stroke patients in 2024, issues heat advisories and is set to pilot cool roof paint. Reporters describe a climate cell short of staff and parks closed in the hottest hours.
 
 ### Who is doing what
 
@@ -9517,9 +9713,15 @@ Distinctions kept on every card: based in the city is not working in it; develop
 
 - [mum-mcap] Mumbai Climate Action Plan and Climate Action Cell (Underway). The city's climate plan, launched in 2022, which places heatwaves under urban heat, and a Climate Action Cell to carry it out. Lead: Brihanmumbai Municipal Corporation. With: WRI India (drafted the plan; set up the cell with the corporation). Where: Mumbai (One city corporation). People: Residents. Evaluation: Not evaluated. Citizen Matters reported in August 2024 that little had moved. Evidence: Independent reporting. Sources: https://themigrationstory.com/post/big-budgets-and-plans-but-mumbais-climate-preparedness-misses-the-margins/ https://citizenmatters.in/mcap-climate-change-heat-mumbai/
 
-- [mum-pathway] Implementation pathway to address heat (Completed). A roadmap for heat in buildings: hotspots ground-truthed in three areas, reflective materials, nature-based solutions and protections for construction workers, meant to bring heat into city rules. Lead: Brihanmumbai Municipal Corporation. With: C40 Cities (supported); Tarutium Global Consulting (supported). Where: Three areas (not named in the summary read) (Neighbourhoods). People: Construction workers, Residents. Evaluation: Not applicable; adoption into rules not found. Evidence: The organisation's own account. Sources: https://udri.org/library/mumbai-heat-risk-summary/
+- [mum-pathway] Implementation pathway to address heat (Stage not stated). A roadmap for heat in buildings: hotspots ground-truthed in three areas, reflective materials, nature-based solutions and protections for construction workers, meant to bring heat into city rules. Lead: Brihanmumbai Municipal Corporation. With: C40 Cities (supported); Tarutium Global Consulting (supported). Where: Three areas (not named in the summary read) (Neighbourhoods). People: Construction workers, Residents. Evaluation: Not applicable; adoption into rules not found. Evidence: The organisation's own account. Sources: https://udri.org/library/mumbai-heat-risk-summary/
 
 - [mum-slum-cooling] Low-cost cooling for homes in informal settlements (Stage not stated). Low-cost designs to lower indoor temperatures in slum homes, and a volunteer group working on heat. Lead: cBalance. With: Heatwave action coalition (volunteer group named alongside). Where: Informal settlements (not named) (Neighbourhoods). People: Slum residents. Evaluation: Not evaluated. Evidence: Independent reporting. Sources: https://citizenmatters.in/mcap-climate-change-heat-mumbai/
+
+- [mum-coolroof] Cool roof paint pilot (Planned). A pilot applying solar reflective paint to municipal rooftops in the G/South ward (Lower Parel and Prabhadevi), aiming to lower indoor temperatures by around 5 per cent. Lead: Brihanmumbai Municipal Corporation. Where: G/South ward (One ward). Evaluation: null Evidence: Independent reporting. Sources: https://www.freepressjournal.in/mumbai/mumbai-news-bmc-to-test-cool-roof-paint-on-civic-buildings-to-beat-citys-sweltering-heat-report
+
+- [mum-health] Cool rooms for heat-stroke patients and heat advisories (Announced). In April 2024 the corporation said 14 major hospitals and medical colleges would have two beds each in air-conditioned rooms for heat-stroke patients, and heat-stroke medicines at 103 public dispensaries. In April 2026, after a yellow alert, it issued a Heat Advisory and hospitals were put on standby. Lead: Brihanmumbai Municipal Corporation. With: India Meteorological Department (issued the yellow alert). Where: 14 hospitals and 103 dispensaries (Named sites). People: Patients. Evaluation: null Evidence: Independent reporting. Sources: https://www.knocksense.com/mumbai/mumbai-hospitals-medical-colleges-prepare-to-tackle-heat-stroke-patients-guidelines-released https://www.etvbharat.com/en/state/heatwave-alert-across-maharashtra-yellow-alert-for-mumbai-amid-rising-temperatures-health-risks-enn26041702959
+
+- [mum-hap-call] Calls for a heat action plan (Proposed). Public health voices urged a Heat Action Plan for Mumbai, linking heatwaves to the loss of open land, green cover and water bodies; commentary called for heat to be recognised as a disaster and for shade and cooling shelters to be treated as public infrastructure. Lead: not named in the sources. Where: Mumbai (City-wide). Evaluation: null Evidence: Independent reporting. Sources: https://www.freepressjournal.in/mumbai/mumbai-heatwaves-rise-as-city-loses-81-per-cent-open-land-experts-urge-heat-action-plan-amid-growing-health-risks https://www.freepressjournal.in/amp/analysis/a-glass-of-water-is-no-replacement-for-statutory-heat-mitigation-responsibility
 
 ### Money that has been announced
 
@@ -9527,15 +9729,25 @@ Each figure is attributed to whoever stated it and kept at the stage the source 
 
 - ₹17,000 crore: The corporation's second climate budget (37% of capital expenditure). Allocated: A climate budget, reported by The Migration Story; the heat share is not stated. The corporation reported 86.26% financial progress on its 2024-25 climate budget. Heat-specific: no: a climate budget, not a heat budget.
 
+- ₹20,700 crore: The corporation's Environment Budget for 2026-27 under the Mumbai Climate Action Plan. Announced: Reported in June 2026 as due for release after a 12-day delay, with a focus on urban heat mitigation, air pollution control and climate resilience; the heat share is not stated. Its scope differs from the 2025 climate budget, so the two figures are not a rise or fall. Heat-specific: partly: a climate budget reported to focus on heat, among other aims.
+
 ### What happened, and when
 
 - 2022 (plan): Mumbai Climate Action Plan launched.
+
+- April 2024 (plan): Cool rooms for heat-stroke patients at 14 hospitals are announced.
 
 - August 2024 (event): Reporting finds little movement on the plan since the change in power.
 
 - March 2025 (event): Reporting notes parks stay shut in the afternoon during a heatwave.
 
 - June 2025 (authority): Four of 41 Climate Action Cell posts filled.
+
+- March 2026 (plan): A cool roof paint pilot is set for the G/South ward.
+
+- April 2026 (event): Yellow heat alert and the corporation's Heat Advisory.
+
+- June 2026 (money): The 2026-27 Environment Budget is reported as due for release, with a focus on urban heat.
 
 ### Organisations
 
@@ -9551,9 +9763,13 @@ One card per organisation, with its verified names. Membership of the Collective
 
 - Heatwave action coalition: A volunteer group named in reporting on Mumbai's heat. Not known: Its members, activities and website were not found.
 
+- UNEP (Cool Coalition) (also UNEP): Details held back until the source check confirms them. Not known: What the cooperation has delivered.
+
 ### Who has public authority to act
 
 - Brihanmumbai Municipal Corporation (BMC, MCGM): Owns the Mumbai Climate Action Plan, the climate budget and the heat implementation pathway.
+
+- India Meteorological Department (IMD): Issued a yellow heat alert for Mumbai in April 2026.
 
 ### What is not known
 
@@ -9561,11 +9777,117 @@ One card per organisation, with its verified names. Membership of the Collective
 
 - The date of the heat implementation pathway, and whether it has entered building rules.
 
-- How much of the climate budget goes to heat.
+- How much of the climate budgets goes to heat.
 
-- Marathi-language sources were not searched systematically for this first version.
+- Whether the hospital cool rooms were set up, and how many patients they treated.
+
+- Results of the cool roof paint pilot.
+
+- Marathi-language sources were not searched systematically.
 
 ### Where sources disagree
+
+### Held back after the source check
+
+- Mumbai Metropolitan Region Development Authority
+
+- UNEP heat cooperation and Beat the Heat
+
+- UNEP and the regional development authority sign a heat cooperation.
+
+## Singapore: who is doing what about heat?
+
+Who is working on heat in the city, what exactly they are doing, what anyone can use, and what is still only planned. Built from public sources, each line checked against its source. Page: https://beattheheat.asia/cities/singapore/who-is-doing-what/
+
+Organisations and activities identified in public sources, read on 9 December 2026. It is not a complete list of everyone working on heat in Singapore, and no organisation was contacted.
+
+Singapore runs heat work as a whole-of-government strategy: a policy office coordinates a national strategy and an action plan in preparation, a task force runs the heatwave response, and a heat stress advisory based on Wet Bulb Globe Temperature feeds rules for schools, health care and workplaces. Research centres model the city's heat and study how people live, work and train in it.
+
+### Who is doing what
+
+Each card is one piece of work. The lead is named only where a source names one; collaborators carry the role a source gives them. A joint project appears once, under all its partners.
+
+Distinctions kept on every card: based in the city is not working in it; developing a tool that could serve the city is not using it there; announced money is not money spent; planned is not delivered.
+
+- [sg-heatwave] Heatwave response plan and cooling centres (Planned). A multi-agency plan, coordinated by the Mercury Task Force, activated when the Meteorological Service Singapore forecasts a heatwave. It opens cooling centres in community centres, residents' committees and indoor sports halls near homes, and steps up public communication. Lead: not named in the sources. With: Ministry of Sustainability and the Environment (the ministry that described the plan); National Environment Agency (with the Meteorological Service Singapore) (its Meteorological Service forecasts the heatwaves that activate the plan). Where: Islandwide (City-wide). People: Older people, Low-income households, Outdoor workers. Evaluation: null Evidence: The organisation's own account. Sources: https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-mercury-task-force-to-tackle-heatwave/ https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-activation-and-locations-of-cooling-spaces/
+
+- [sg-hsa] Heat Stress Advisory by Wet Bulb Globe Temperature (Underway). Low, moderate and high heat stress levels based on WBGT, shown through the myENV app. The sensor network grew from 9 sensors in 2023 to 27 by May 2026. Schools and health and eldercare facilities follow sector frameworks built on it. Lead: National Environment Agency (with the Meteorological Service Singapore). With: Ministry of Sustainability and the Environment (launched it with NEA). Where: Islandwide (City-wide). Evaluation: null Evidence: The organisation's own account. Sources: https://www.mse.gov.sg/latest-news/press-release-heat-stress-advisory/ https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-heat-stress-advisory-updates/
+
+- [sg-work] Heat stress measures at work (Underway). Employers apply measures by WBGT band, including acclimatisation over at least 7 days, a buddy system and hourly rest breaks of at least 15 minutes for heavy work at 33°C WBGT. Enhanced measures took effect on 1 December 2026. The council counted 29 high heat stress days in 2025, up from 21 in 2024. Lead: Ministry of Manpower. With: Workplace Safety and Health Council (reports heat stress days and reminds employers to report heat illness). Where: Workplaces (City-wide). People: Outdoor workers. Evaluation: null Evidence: The organisation's own account. Sources: https://www.mom.gov.sg/maintenance/heat-stress-measures-for-outdoor-work/ https://www.tal.sg/wshc/media/announcements/2026/strengthening-workplace-preparedness-for-heat-stress
+
+- [sg-green] Greening, cool coatings and wind corridors (Underway). Over 630,000 trees had been planted under the OneMillionTrees Movement by February 2024, as the government said; HDB's Green Towns Programme studies cool coatings and greener car park roofs; the URA's Master Plan 2025 protects wind corridors found by wind studies. Lead: not named in the sources. With: Housing & Development Board (Green Towns Programme: cool coatings and greener car park roofs); Urban Redevelopment Authority (wind and ventilation modelling in the Master Plan 2025). Where: Housing estates and new districts (City-wide). Evaluation: null Evidence: The organisation's own account. Sources: https://mse.gov.sg/latest-news/adjournment-motion-on-building-a-heat-resilient-singapore https://www.ura.gov.sg/land-planning/master-plan/master-plan-2025/themes/strengthening-urban-resilience/a-cool-city-in-a-warming-world/
+
+- [sg-paint] Cool paint on public housing (Announced). After a pilot in Tampines where the coating lowered ambient temperatures by up to 2°C and coated blocks used less electricity, a heat-reflective paint is to be applied to all existing HDB estates by 2030. Lead: Nanyang Technological University. With: Housing & Development Board (its estates receive the paint). Where: Tampines pilot; all HDB estates by 2030 (City-wide). Evaluation: null Evidence: The organisation's own account. Sources: https://www.ntu.edu.sg/hey/search-stories/detail/cool-paint
+
+- [sg-duct] Cooling Singapore and the Digital Urban Climate Twin (Stage not stated). Launched in 2017, Cooling Singapore built a digital twin that simulates the causes of urban heat and tests heat management strategies. It found heat island differences of up to 7°C across Singapore. Lead: Singapore-ETH Centre (Cooling Singapore). Where: Singapore (City-wide). Evaluation: null Evidence: The organisation's own account. Sources: https://knowledgehub.clc.gov.sg/liveability-in-action/box-story--cooling-singapore/
+
+- [sg-hrpc] Research on living, working and training in heat (Announced). A centre formed by the Singapore Armed Forces, NUS and DSO National Laboratories to study how people live, work and train in rising heat. Lead: Heat Resilience and Performance Centre, NUS Medicine. Where: Singapore (City-wide). Evaluation: null Evidence: The organisation's own account. Sources: https://www.mindef.gov.sg/news-and-events/latest-releases/11jan23_fs/
+
+### Tools and resources
+
+Things someone can open, read or ask for. A report can inform a decision without being a live tool, so each item says what kind of thing it is and whether the public can use it today.
+
+- Heat Stress Advisory (myENV app) (Forecast or warning service; Public access not verified). Owner: National Environment Agency (with the Meteorological Service Singapore). Supports: How much heat stress to expect and what to do. Coverage: Singapore. Resolution: Location-specific as sensors are added. Limits: The app itself was not opened for this profile. Use in Singapore: Used across government sector frameworks, as the government describes. https://www.mse.gov.sg/latest-news/press-release-heat-stress-advisory/
+
+### Money that has been announced
+
+No announced money for heat work in Singapore was found in the sources reviewed.
+
+### What happened, and when
+
+- 2017 (event): Cooling Singapore launches.
+
+- July 2023 (plan): The Heat Stress Advisory launches.
+
+- January 2026 (event): Parliament asks about priority for vulnerable groups in cooling spaces.
+
+- May 2026 (delivery): The WBGT sensor network reaches 27 sensors.
+
+- 1 December 2026 (plan): Enhanced workplace heat stress measures take effect.
+
+### Organisations
+
+One card per organisation, with its verified names. Membership of the Collective does not on its own establish a role in any piece of work.
+
+- Heat Resilience and Performance Centre, NUS Medicine (also HRPC): Formed by the Singapore Armed Forces, NUS and DSO National Laboratories to study living, working and training in heat.
+
+- Singapore-ETH Centre (Cooling Singapore) (also Cooling Singapore): Runs Cooling Singapore, which built the Digital Urban Climate Twin to test heat management strategies. Not known: Which agencies use the twin in decisions, and how.
+
+- Nanyang Technological University (also NTU): Reports the results of a cool paint pilot in Tampines that is to be extended to all HDB estates.
+
+- Global Heat Health Information Network (also GHHIN): Details held back until the source check confirms them.
+
+### Who has public authority to act
+
+- Ministry of Sustainability and the Environment (MSE): Hosts the Heat Resilience Policy Office, which coordinates the National Heat Resilience Strategy; launched the Heat Stress Advisory with NEA.
+
+- National Environment Agency (with the Meteorological Service Singapore) (NEA, MSS): Issues the Heat Stress Advisory and the heatwave forecasts that activate the response plan.
+
+- Ministry of Manpower (MOM): Sets the heat stress measures employers apply by WBGT band.
+
+- Workplace Safety and Health Council (WSH Council): Reports high heat stress days and reminds employers to report heat illness.
+
+- Urban Redevelopment Authority (URA): Uses wind and ventilation modelling in the Master Plan 2025.
+
+- Housing & Development Board (HDB): Its Green Towns Programme studies cool coatings and greener car park roofs.
+
+### What is not known
+
+- Whether the heatwave response plan has been activated, and how many people used cooling centres.
+
+- The Heat Resilience Action Plan's text, which was in preparation when read.
+
+- How many workplaces apply the new measures; no compliance figures were found.
+
+- Malay, Chinese and Tamil sources were not searched.
+
+- No independent evaluation of the heat measures was found in the sources read; nearly every record is the government's own account.
+
+### Where sources disagree
+
+### Held back after the source check
+
+- National Heat Resilience Strategy and action plan
 
 ## Heat from field to factory
 https://beattheheat.asia/cotton-and-heat/
@@ -10658,7 +10980,7 @@ Dated by the publication date of the work Common Shade draws on (1166 of 1999 wo
 
 - Tool improved: Heat insurance, in depth. Added 29 November 2026 · Feature published 29 November 2026. Why it matters (our reading): Heat insurance explained for workers, insurers, data teams, funders, governments and researchers: how a contract works, why some losses go unpaid, what a premium has to cover, and what funders can ask. One record per product version, organisations, rules, datasets and evaluations, and learning tools on invented data. Places: South and Southeast Asia. People: Workers in heat-exposed jobs. Review: Records come from the risk-finance research and two new research waves; a wave claim shows only once the content check found every term. Earlier wording that promised automatic payment was corrected.. Next: Heat insurance https://beattheheat.asia/paying-when-heat-strikes/insurance/. Connections: Income protection in heatwaves (our reading): Insurance is one way money arranged in advance reaches people when heat strikes. What it took to add this: The question: When does heat insurance help people, when does it fail, and how does money actually reach them? Still open: Policy wordings and payment-received figures are rarely public; four regulators could not be read; no independent evaluation of a heat product in the region was found; two films still carry the earlier wording and need a re-render.
 
-- Tool improved: Who is doing what about heat, in nine more cities. Added 28 November 2026 · Feature published 28 November 2026. Why it matters (our reading): The Bengaluru deep dive now has nine siblings: Delhi, Mumbai, Ahmedabad, Kolkata, Chennai, Hyderabad, Bhubaneswar, Dhaka and Kathmandu. Each follows heat work activity by activity, from Ahmedabad's cool roofs and heat insurance to Dhaka's Red Crescent early action and Hyderabad's cool roof policy, with plans kept apart from delivery, and where the public record is thin, as in Kolkata and Kathmandu, the page says so. Places: India, Bangladesh, Nepal. People: Workers in heat-exposed jobs, Women whose livelihoods are held back by unequal access. Topics: Heat action plans, Cool by design. Review: Forty public sources staged and checked in two runs; all 78 claims passed. Asia News Network refused the checker, so the Kathmandu worker survey was restaged on the original Kathmandu Post article. Local-language sources were not searched systematically, and no organisation was contacted.. Next: Explore Delhi's heat work https://beattheheat.asia/cities/delhi/who-is-doing-what/#directory. Connections: Heat action plans (from the site's records): City and state heat plans in nine cities, each at the stage its source shows. What it took to add this: The question: In each city on Common Shade in India, and in Dhaka and Kathmandu, who is working on heat, what exactly are they doing, and what is still only planned? 40 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 40 confirmed, and 1 could not be (1 blocked automated reading). 0 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason. Still open: Delivery of Delhi's promised water coolers and cool roofs; progress against Telangana's cool roof targets; a city heat plan for Kolkata, Mumbai or Kathmandu; what Dhaka North's heat office has delivered since 2023; local-language sources.
+- Tool improved: Who is doing what about heat, in nine more cities. Added 28 November 2026 · Feature published 28 November 2026. Why it matters (our reading): The Bengaluru deep dive now has nine siblings: Delhi, Mumbai, Ahmedabad, Kolkata, Chennai, Hyderabad, Bhubaneswar, Dhaka and Kathmandu. Each follows heat work activity by activity, from Ahmedabad's cool roofs and heat insurance to Dhaka's Red Crescent early action and Hyderabad's cool roof policy, with plans kept apart from delivery, and where the public record is thin, as in Kolkata and Kathmandu, the page says so. Places: India, Bangladesh, Nepal. People: Workers in heat-exposed jobs, Women whose livelihoods are held back by unequal access. Topics: Heat action plans, Cool by design. Review: Forty public sources staged and checked in two runs; all 78 claims passed. Asia News Network refused the checker, so the Kathmandu worker survey was restaged on the original Kathmandu Post article. Local-language sources were not searched systematically, and no organisation was contacted.. Next: Explore Delhi's heat work https://beattheheat.asia/cities/delhi/who-is-doing-what/#directory. Connections: Heat action plans (from the site's records): City and state heat plans in nine cities, each at the stage its source shows. What it took to add this: The question: In each city on Common Shade in India, and in Dhaka and Kathmandu, who is working on heat, what exactly are they doing, and what is still only planned? 92 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 85 confirmed, and 7 could not be (5 blocked automated reading, 2 did not respond). 53 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason. Still open: Delivery of Delhi's promised water coolers and cool roofs; progress against Telangana's cool roof targets; a city heat plan for Kolkata, Mumbai or Kathmandu; what Dhaka North's heat office has delivered since 2023; local-language sources.
 
 - Tool improved: Heat Opportunities: where you could help, and what is open now. Added 28 November 2026 · Feature published 28 November 2026. Why it matters (our reading): One search for jobs, individual consultancies, fellowships, grants, research calls and tenders on extreme heat, each saying why it matters for heat in the listing's own words, with deadlines as published. Behind it, every organisation in the heat network had its public opportunity pages checked, and the page says plainly how many could be read. Places: India, Singapore. People: Workers in heat-exposed jobs. Topics: Heat action plans, Cool by design. Review: All 367 heat network organisations were attempted: 204 had their opportunity pages read, 40 refused automated reading, 33 did not respond and 90 need a person to look. Leads from 32 organisations were reviewed by hand. Fifteen new listings were checked against their official pages and all passed; no organisation was contacted.. Next: Find a heat opportunity https://beattheheat.asia/opportunities/. Connections: Heat action plans (from the site's records): Roles supporting heat action planning, including Maharashtra's centre of excellence for heat resilience. What it took to add this: The question: Where can someone contribute to heat resilience, and what is genuinely open to them now? 103 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 90 confirmed, and 13 could not be (7 blocked automated reading, 3 did not respond, 3 did not show the expected text). 66 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason. Still open: Organisations whose opportunity pages need a login, JavaScript or a person to read; national-language listings; government procurement portals; an approved app name for ReliefWeb jobs.
 

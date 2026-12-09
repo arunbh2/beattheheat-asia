@@ -92,7 +92,7 @@
     {
       "url": "https://beattheheat.asia/cities/",
       "markdown": "https://beattheheat.asia/cities/index.md",
-      "updated": "2026-12-06"
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/cities/ahmedabad/",
@@ -102,7 +102,7 @@
     {
       "url": "https://beattheheat.asia/cities/ahmedabad/who-is-doing-what/",
       "markdown": "https://beattheheat.asia/cities/ahmedabad/who-is-doing-what/index.md",
-      "updated": "2026-11-28"
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/cities/akola/",
@@ -113,6 +113,11 @@
       "url": "https://beattheheat.asia/cities/bangkok/",
       "markdown": "https://beattheheat.asia/cities/bangkok/index.md",
       "updated": "2026-12-09"
+    },
+    {
+      "url": "https://beattheheat.asia/cities/bangkok/who-is-doing-what/",
+      "markdown": "https://beattheheat.asia/cities/bangkok/who-is-doing-what/index.md",
+      "updated": "2026-10-01"
     },
     {
       "url": "https://beattheheat.asia/cities/bengaluru/",
@@ -132,7 +137,7 @@
     {
       "url": "https://beattheheat.asia/cities/bhubaneswar/who-is-doing-what/",
       "markdown": "https://beattheheat.asia/cities/bhubaneswar/who-is-doing-what/index.md",
-      "updated": "2026-11-28"
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/cities/chattogram/",
@@ -147,7 +152,7 @@
     {
       "url": "https://beattheheat.asia/cities/chennai/who-is-doing-what/",
       "markdown": "https://beattheheat.asia/cities/chennai/who-is-doing-what/index.md",
-      "updated": "2026-11-28"
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/cities/chiangmai/",
@@ -167,7 +172,7 @@
     {
       "url": "https://beattheheat.asia/cities/delhi/who-is-doing-what/",
       "markdown": "https://beattheheat.asia/cities/delhi/who-is-doing-what/index.md",
-      "updated": "2026-11-28"
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/cities/dhaka/",
@@ -177,7 +182,7 @@
     {
       "url": "https://beattheheat.asia/cities/dhaka/who-is-doing-what/",
       "markdown": "https://beattheheat.asia/cities/dhaka/who-is-doing-what/index.md",
-      "updated": "2026-11-28"
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/cities/hanoi/",
@@ -197,12 +202,17 @@
     {
       "url": "https://beattheheat.asia/cities/hyderabad/who-is-doing-what/",
       "markdown": "https://beattheheat.asia/cities/hyderabad/who-is-doing-what/index.md",
-      "updated": "2026-11-28"
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/cities/jakarta/",
       "markdown": "https://beattheheat.asia/cities/jakarta/index.md",
       "updated": "2026-12-09"
+    },
+    {
+      "url": "https://beattheheat.asia/cities/jakarta/who-is-doing-what/",
+      "markdown": "https://beattheheat.asia/cities/jakarta/who-is-doing-what/index.md",
+      "updated": "2026-10-01"
     },
     {
       "url": "https://beattheheat.asia/cities/jalgaon/",
@@ -217,7 +227,7 @@
     {
       "url": "https://beattheheat.asia/cities/kathmandu/who-is-doing-what/",
       "markdown": "https://beattheheat.asia/cities/kathmandu/who-is-doing-what/index.md",
-      "updated": "2026-11-28"
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/cities/kolkata/",
@@ -227,7 +237,7 @@
     {
       "url": "https://beattheheat.asia/cities/kolkata/who-is-doing-what/",
       "markdown": "https://beattheheat.asia/cities/kolkata/who-is-doing-what/index.md",
-      "updated": "2026-11-28"
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/cities/manila/",
@@ -242,7 +252,7 @@
     {
       "url": "https://beattheheat.asia/cities/mumbai/who-is-doing-what/",
       "markdown": "https://beattheheat.asia/cities/mumbai/who-is-doing-what/index.md",
-      "updated": "2026-11-28"
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/cities/nanded/",
@@ -263,6 +273,11 @@
       "url": "https://beattheheat.asia/cities/singapore/",
       "markdown": "https://beattheheat.asia/cities/singapore/index.md",
       "updated": "2026-12-09"
+    },
+    {
+      "url": "https://beattheheat.asia/cities/singapore/who-is-doing-what/",
+      "markdown": "https://beattheheat.asia/cities/singapore/who-is-doing-what/index.md",
+      "updated": "2026-10-01"
     },
     {
       "url": "https://beattheheat.asia/cities/surabaya/",
