@@ -128,6 +128,19 @@
   },
   "https://www.barcelona.cat/barcelona-pel-clima/en/specific-actions/climate-shelters-network": {
    "Most of them are open all year round": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10361253/fullTextXML": {
+   "national all-cause mortality increased by 9%": false,
+   "controlling for daily mean temperature": false
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12021073/fullTextXML": {
+   "Lack of transportation to centers was the most common barrier to use": true,
+   "There is nowhere to store my belongings": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12421119/fullTextXML": {
+   "1044 workers were followed": false,
+   "progressively longer and more frequent rest periods with improved access to shade and hydration": false,
+   "21% in H1 to 1% in H4": false
   }
  },
  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10234499/": "OK",
@@ -161,5 +174,8 @@
  "https://social-justice-coalition.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final%20-%20ILO%20Case%20Study%20.pdf": "OK",
  "https://tribune.com.pk/story/2474100/entertainment": "OK",
  "https://www.dawn.com/news/1997024": "BLOCKED",
- "https://www.barcelona.cat/barcelona-pel-clima/en/specific-actions/climate-shelters-network": "OK"
+ "https://www.barcelona.cat/barcelona-pel-clima/en/specific-actions/climate-shelters-network": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10361253/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12021073/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12421119/fullTextXML": "FAIL"
 }
