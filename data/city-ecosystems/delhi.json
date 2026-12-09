@@ -15,7 +15,7 @@
  "scope": "Organisations and activities identified in public sources, first read on 28 November 2026 and deepened on 9 December 2026. It is not a complete list of everyone working on heat in Delhi, and no organisation was contacted.",
  "orientation": [
   {
-   "text": "Delhi's heat action plans have grown each year: the 2025 plan promised graded alerts, water coolers, hospital heatstroke units and cool roof pilots, and the 2026 plan, run through the disaster management authority with more than 17 knowledge partners, adds cooling points, misting at bus stops, a cool roof policy and an afternoon rest for labourers. Reporters, researchers and an audit find much of the relief hard to see on the ground, fixed in place while informal workers keep moving, and unable to draw on the disaster fund. Worker organisations and researchers have measured what the plans do not: lost hours, lost income and markets with no water.",
+   "text": "Delhi's heat action plans have grown each year: the 2025 plan promised graded alerts, water coolers, hospital heatstroke units and cool roof pilots, and the 2026 plan, which the government says runs through the disaster management authority with more than 17 knowledge partners, adds cooling points, misting at bus stops, a cool roof policy and an afternoon rest for labourers. Reporters, researchers and a journalist's ground study find much of the relief hard to see on the ground, fixed in place while informal workers keep moving, and unable to draw on the disaster fund. Worker organisations and researchers have measured what the plans do not: lost hours, lost income and markets with no water.",
    "claims": [
     "c-del-hap",
     "c-del-hap26",
@@ -554,11 +554,11 @@
    "related": [],
    "lead": "gnctd",
    "season": null,
-   "evidence": "independent",
+   "evidence": "own",
    "last": "2026-04",
    "id": "del-hap26",
    "title": "Heat Action Plan 2026: cooling points, misting and rest hours",
-   "desc": "Implemented through the disaster management authority with more than 17 knowledge partners, including NGOs. Reports describe 330 ambulances equipped for heatwave treatment, water ATMs, over 1,900 water coolers and more than 11,000 cooling points being installed, misting systems at bus stops, a move toward a Cool Roof Policy 2026, ORS for schoolchildren, and a 1 to 4 pm rest for outdoor labourers.",
+   "desc": "The government says the plan is implemented through the disaster management authority with more than 17 knowledge partners, including NGOs. Reports of its account describe 330 ambulances equipped for heatwave treatment, water ATMs, over 1,900 water coolers and more than 11,000 cooling points being installed, misting systems at bus stops, a move toward a Cool Roof Policy 2026, ORS for schoolchildren, and a 1 to 4 pm rest for outdoor labourers.",
    "place": "Delhi",
    "precision": "city",
    "status": "announced",
@@ -595,8 +595,8 @@
    "evidence": "independent",
    "last": "2026-08",
    "id": "del-audit",
-   "title": "Ground and RTI audit of the heat action plan",
-   "desc": "A ground-level and right-to-information audit, published in August 2026, found that relief rests on fixed cooling centres, items handed out at them and rescheduled outdoor work, which it reports do not reach informal, domestic and gig workers who move through the day.",
+   "title": "A ground study of the heat action plan, with RTI requests",
+   "desc": "A journalist's ground study with right-to-information requests, published in August 2026, found that relief rests on fixed cooling centres, items handed out at them and rescheduled outdoor work, which it reports do not reach informal, domestic and gig workers who move through the day. Its sample and coverage are not stated in what was read.",
    "place": "Delhi",
    "precision": "city",
    "status": "completed",
@@ -687,7 +687,7 @@
   {
    "date": "2026-08",
    "kind": "event",
-   "text": "A ground and RTI audit of the plan is published.",
+   "text": "A journalist's ground study of the plan, with RTI requests, is published.",
    "claims": [
     "c-del-audit"
    ]
@@ -720,7 +720,7 @@
   },
   {
    "who": "A worker organisation",
-   "text": "The audit sets out why fixed relief misses people who move through the day.",
+   "text": "The ground study sets out why fixed relief misses people who move through the day.",
    "ref": [
     "del-audit"
    ]

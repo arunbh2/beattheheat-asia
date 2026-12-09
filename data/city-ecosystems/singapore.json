@@ -249,7 +249,11 @@
    "collaborators": [
     [
      "mse",
-     "coordinates heat policy"
+     "the ministry that described the plan"
+    ],
+    [
+     "nea",
+     "its Meteorological Service forecasts the heatwaves that activate the plan"
     ]
    ],
    "people": [
@@ -265,13 +269,13 @@
     "mentioned": "Parliament asked whether seniors living alone, low-income households, rental flat dwellers and outdoor workers could be prioritised; vulnerable people are encouraged to have priority when centres are full."
    },
    "related": [],
-   "lead": "nea",
+   "lead": null,
    "season": null,
    "evidence": "own",
    "last": "2026-04",
    "id": "sg-heatwave",
    "title": "Heatwave response plan and cooling centres",
-   "desc": "A multi-agency plan, coordinated by the Mercury Task Force, activated when a heatwave is forecast. It opens cooling centres in community centres, residents' committees and indoor sports halls near homes, and steps up public communication.",
+   "desc": "A multi-agency plan, coordinated by the Mercury Task Force, activated when the Meteorological Service Singapore forecasts a heatwave. It opens cooling centres in community centres, residents' committees and indoor sports halls near homes, and steps up public communication.",
    "place": "Islandwide",
    "precision": "city",
    "status": "planned",
@@ -357,6 +361,10 @@
   {
    "collaborators": [
     [
+     "hdb",
+     "Green Towns Programme: cool coatings and greener car park roofs"
+    ],
+    [
      "ura",
      "wind and ventilation modelling in the Master Plan 2025"
     ]
@@ -368,13 +376,13 @@
    "evaluation": null,
    "equity": {},
    "related": [],
-   "lead": "hdb",
+   "lead": null,
    "season": null,
    "evidence": "own",
    "last": "2026",
    "id": "sg-green",
    "title": "Greening, cool coatings and wind corridors",
-   "desc": "Over 630,000 trees had been planted under the OneMillionTrees Movement by February 2024; HDB's Green Towns Programme studies cool coatings and greener car park roofs; the URA's Master Plan 2025 protects wind corridors found by wind studies.",
+   "desc": "Over 630,000 trees had been planted under the OneMillionTrees Movement by February 2024, as the government said; HDB's Green Towns Programme studies cool coatings and greener car park roofs; the URA's Master Plan 2025 protects wind corridors found by wind studies.",
    "place": "Housing estates and new districts",
    "precision": "city",
    "status": "underway",
@@ -435,7 +443,7 @@
    "desc": "Launched in 2017, Cooling Singapore built a digital twin that simulates the causes of urban heat and tests heat management strategies. It found heat island differences of up to 7°C across Singapore.",
    "place": "Singapore",
    "precision": "city",
-   "status": "completed",
+   "status": "not_stated",
    "themes": [
     "science"
    ],
@@ -461,7 +469,7 @@
    "desc": "A centre formed by the Singapore Armed Forces, NUS and DSO National Laboratories to study how people live, work and train in rising heat.",
    "place": "Singapore",
    "precision": "city",
-   "status": "underway",
+   "status": "announced",
    "themes": [
     "science",
     "health",
@@ -566,7 +574,8 @@
   "Whether the heatwave response plan has been activated, and how many people used cooling centres.",
   "The Heat Resilience Action Plan's text, which was in preparation when read.",
   "How many workplaces apply the new measures; no compliance figures were found.",
-  "Malay, Chinese and Tamil sources were not searched."
+  "Malay, Chinese and Tamil sources were not searched.",
+  "No independent evaluation of the heat measures was found in the sources read; nearly every record is the government's own account."
  ],
  "contradictions": [],
  "start_here": [

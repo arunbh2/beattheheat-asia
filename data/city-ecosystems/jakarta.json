@@ -13,7 +13,7 @@
  "coalition": null,
  "orientation": [
   {
-   "text": "Jakarta's provincial government responds to heat episode by episode: in October 2025 and March 2026 its agencies set out health readiness, weather modification, tree planting, school procedures and advice. No standing city heat action plan was found. Researchers have shown that heat falls hardest on dense low-income neighbourhoods, and reporting points to outdoor workers and children's playgrounds.",
+   "text": "Jakarta's provincial government responds to heat episode by episode: in October 2025 and March 2026 its agencies described health readiness, weather modification, tree planting, school procedures and advice. No standing city heat action plan was found in the pages that could be read; several pages refused automated readers. Researchers have shown that heat falls hardest on dense low-income neighbourhoods, and reporting points to outdoor workers and children's playgrounds.",
    "claims": [
     "c-jk-alert",
     "c-jk-health",
@@ -218,10 +218,10 @@
    "last": "2026-03",
    "id": "jk-response",
    "title": "Cross-agency response to heat episodes",
-   "desc": "In October 2025 the governor instructed all agencies to act quickly; the measures included health facility readiness for dehydration, heatstroke and respiratory infections, drinking water for vulnerable groups, weather modification with BMKG, and advice through the JAKI app and the 112 service. In March 2026 the Health Agency warned the public again.",
+   "desc": "In October 2025 the governor instructed all agencies to act quickly; the provincial government described health facility readiness for dehydration, heatstroke and respiratory infections, drinking water for vulnerable groups, weather modification with BMKG, and advice through the JAKI app and the 112 service. In March 2026 the Health Agency warned the public again.",
    "place": "Jakarta",
    "precision": "city",
-   "status": "completed",
+   "status": "announced",
    "themes": [
     "risk",
     "health"
@@ -251,7 +251,7 @@
    "last": "2025-10",
    "id": "jk-green",
    "title": "Tree planting and water mist in peak heat",
-   "desc": "The Parks and City Forest Agency, with the Environmental Agency, accelerated tree planting and water mist spraying during peak heat hours.",
+   "desc": "The Parks and City Forest Agency, with the Environmental Agency, said it was accelerating tree planting and water mist spraying during peak heat hours.",
    "place": "Jakarta",
    "precision": "city",
    "status": "not_stated",
@@ -308,7 +308,7 @@
    "last": "2023-10",
    "id": "jk-justice",
    "title": "Thermal justice and green open space",
-   "desc": "A study of how heat entered Jakarta's policy agenda and how green open space contributes to thermal justice. Dense low-income neighbourhoods had become heat islands; residents lacked access to cooling devices, and informal workers cooled off on terraces or in the nearest park.",
+   "desc": "A study of urban heat and green open space in Jakarta and how green space contributes to thermal justice. Dense low-income neighbourhoods had become heat islands; residents lacked access to cooling devices, and informal workers cooled off on terraces or in the nearest park.",
    "place": "Jakarta",
    "precision": "city",
    "status": "completed",
@@ -335,8 +335,8 @@
    "evidence": "own",
    "last": "2015",
    "id": "jk-uhi",
-   "title": "Urban heat island vulnerability study",
-   "desc": "A working paper comparing Jakarta and Bandar Lampung found an urban heat island in both and looked at community vulnerability and adaptation.",
+   "title": "Earlier background: urban heat island vulnerability study",
+   "desc": "An earlier (2015) working paper, before the period this profile covers, comparing Jakarta and Bandar Lampung. It found an urban heat island in both and looked at community vulnerability and adaptation.",
    "place": "Jakarta",
    "precision": "city",
    "status": "completed",
@@ -466,9 +466,11 @@
   }
  ],
  "gaps": [
-  "Whether Jakarta has a standing heat action plan; none was found.",
+  "Whether Jakarta has a standing heat action plan; none was found in the pages that could be read.",
   "Cooling centres or public cool spaces; none was found in the sources read.",
   "Heat in the provincial budget.",
+  "What the measures of October 2025 delivered.",
+  "Several pages (a C40 fact sheet and two Indonesian news reports) refused automated readers, so the record is thinner than the public record may be.",
   "Indonesian-language sources were read only in part."
  ],
  "contradictions": [],

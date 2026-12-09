@@ -2422,6 +2422,14 @@
     [
      "sg-mercury",
      "This definition remains relevant in our current climate"
+    ],
+    [
+     "sg-mercury",
+     "at least 35 degree Celsius for three consecutive days"
+    ],
+    [
+     "sg-mercury",
+     "at least 29 degree Celsius"
     ]
    ]
   },
@@ -2497,6 +2505,18 @@
     [
      "sg-mom",
      "hourly rest breaks of a minimum of 15 minutes"
+    ],
+    [
+     "sg-mom",
+     "Acclimatise workers new to Singapore"
+    ],
+    [
+     "sg-mom",
+     "Implement a buddy system"
+    ],
+    [
+     "sg-mom",
+     "for heavy physical work activity when WBGT reaches 33"
     ]
    ]
   },
@@ -2646,7 +2666,7 @@
   {
    "id": "c-bk-wbcost",
    "where": "Bangkok",
-   "text": "The report's estimates for Bangkok include more than 2,300 heat-related deaths and 44 billion baht in lost wages, in the report's own frame.",
+   "text": "The report warns that, without sufficient intervention, a one-degree Celsius rise in Bangkok's average temperature could result in more than 2,300 heat-related deaths and 44 billion baht in lost wages each year: a scenario, in the report's own frame.",
    "rests_on": [
     [
      "bk-wb",
@@ -2655,6 +2675,14 @@
     [
      "bk-wb",
      "44 billion baht in lost wages"
+    ],
+    [
+     "bk-wb",
+     "a one-degree Celsius rise in Bangkok"
+    ],
+    [
+     "bk-wb",
+     "Without sufficient intervention"
     ]
    ]
   },
@@ -2710,7 +2738,7 @@
    "rests_on": [
     [
      "bk-304",
-     "304"
+     "Bangkok Launches 304 Cooling Centers"
     ],
     [
      "bk-304",
@@ -2774,7 +2802,7 @@
   {
    "id": "c-bk-hhap",
    "where": "Bangkok",
-   "text": "In September 2026 the BMA and the Asian Institute of Technology (AIT) announced an Integrated and Evidence-Based Heat Health Action Plan, with the Partnership for Healthy Cities.",
+   "text": "In September 2026 the BMA announced it will begin developing an Integrated and Evidence-Based Heat Health Action Plan, with the Asian Institute of Technology (AIT), as part of its work with the Partnership for Healthy Cities.",
    "rests_on": [
     [
      "bk-hhap",
@@ -2787,13 +2815,17 @@
     [
      "bk-hhap",
      "Partnership for Healthy Cities"
+    ],
+    [
+     "bk-hhap",
+     "will begin development of its Integrated and Evidence-Based Heat Health Action Plan"
     ]
    ]
   },
   {
    "id": "c-bk-trees",
    "where": "Bangkok",
-   "text": "The BMA's One Million Trees initiative, launched in 2022, reached its target in mid-2024; a study of satellite data found a 10.5% drop in tree cover across the city between 2018 and 2022.",
+   "text": "The BMA's One Million Trees initiative, launched in 2022, reached its first million in mid-2024, with another million planned through 2026. Separately, a satellite study found a 10.5% drop in tree cover across the city between 2018 and 2022, a period that mostly predates the planting.",
    "rests_on": [
     [
      "bk-trees",
@@ -2806,13 +2838,17 @@
     [
      "bk-trees",
      "10.5% drop in tree cover across the whole city"
+    ],
+    [
+     "bk-trees",
+     "another million trees to be planted"
     ]
    ]
   },
   {
    "id": "c-bk-wiego",
    "where": "Bangkok",
-   "text": "Research by HomeNet Thailand with WIEGO found that nearly 80% of the home-based workers and street vendors surveyed reduced their hours because of heat.",
+   "text": "Research by HomeNet Thailand with WIEGO, drawing on surveys with 1,026 workers and focus groups, found that nearly 80% of the home-based workers and street vendors surveyed reduced their hours because of heat.",
    "rests_on": [
     [
      "bk-wiegolib",
@@ -2821,6 +2857,10 @@
     [
      "bk-wiego",
      "Nearly 80% of all workers surveyed reduced their hours due to heat"
+    ],
+    [
+     "bk-wiego",
+     "surveys with 1,026 workers"
     ]
    ]
   },
@@ -2905,7 +2945,7 @@
   {
    "id": "c-jk-alert",
    "where": "Jakarta",
-   "text": "In October 2025 Jakarta's governor instructed all regional apparatuses to act quickly to mitigate the impact of extreme heat, citing temperatures recorded by BMKG.",
+   "text": "In October 2025 Jakarta's governor instructed all regional apparatuses to act quickly to mitigate the impact of extreme heat, citing temperatures recorded by BMKG; the provincial government described the measures it was taking.",
    "rests_on": [
     [
      "jk-alert",
@@ -2920,7 +2960,7 @@
   {
    "id": "c-jk-weather",
    "where": "Jakarta",
-   "text": "The cross-agency measures included weather modification operations by the provincial disaster agency (BPBD) with BMKG.",
+   "text": "The measures included weather modification operations that the provincial disaster agency (BPBD) said it was expanding with BMKG.",
    "rests_on": [
     [
      "jk-alert",
@@ -3110,7 +3150,7 @@
   {
    "id": "c-del-hap26",
    "where": "Delhi",
-   "text": "The Heat Action Plan 2026 is implemented through the Delhi Disaster Management Authority (DDMA), coordinating departments with more than 17 knowledge partners, including NGOs.",
+   "text": "The Delhi government said the Heat Action Plan 2026 is implemented through the Delhi Disaster Management Authority (DDMA), coordinating departments with more than 17 knowledge partners, including NGOs.",
    "rests_on": [
     [
      "de-wi26",
@@ -3125,7 +3165,7 @@
   {
    "id": "c-del-points26",
    "where": "Delhi",
-   "text": "Reports on the 2026 plan describe 330 ambulances equipped for heatwave treatment, water ATMs, over 1,900 water coolers and more than 11,000 cooling points being installed.",
+   "text": "Reports of the government's account of the 2026 plan describe 330 ambulances equipped for heatwave treatment, water ATMs, over 1,900 water coolers and more than 11,000 cooling points being installed.",
    "rests_on": [
     [
      "de-oi26",
@@ -3215,7 +3255,7 @@
   {
    "id": "c-del-audit",
    "where": "Delhi",
-   "text": "A ground and RTI audit published in August 2026 found that the plan's relief rests on fixed cooling centres, items handed out at them and rescheduled outdoor work, which it reports do not reach informal, domestic and gig workers who move through the day.",
+   "text": "A journalist's ground study with right-to-information requests, published in August 2026, found that the plan's relief rests on fixed cooling centres, items handed out at them and rescheduled outdoor work, which it reports do not reach informal, domestic and gig workers who move through the day.",
    "rests_on": [
     [
      "de-leaf",
@@ -3253,7 +3293,7 @@
   {
    "id": "c-mum-budget27",
    "where": "Mumbai",
-   "text": "The corporation's Environment Budget for 2026-27, Rs 20,700 crore under the Mumbai Climate Action Plan, was reported to focus on urban heat mitigation, air pollution control and climate resilience; its release was delayed by 12 days.",
+   "text": "The corporation's Environment Budget for 2026-27, Rs 20,700 crore under the Mumbai Climate Action Plan, was reported in June 2026 as due for release after a 12-day delay, with a focus on urban heat mitigation, air pollution control and climate resilience.",
    "rests_on": [
     [
      "mu-cb27",
@@ -3283,7 +3323,7 @@
   {
    "id": "c-mum-btheat",
    "where": "Mumbai",
-   "text": "Thirty municipal corporations across Maharashtra joined Beat the Heat, a UNEP drive on passive cooling and low-energy measures.",
+   "text": "UNEP reports that thirty municipal corporations across Maharashtra joined its Beat the Heat drive on passive cooling and low-energy measures; the source does not say whether Mumbai's corporation is among them.",
    "rests_on": [
     [
      "mu-unep",
@@ -3313,7 +3353,7 @@
   {
    "id": "c-mum-rooms",
    "where": "Mumbai",
-   "text": "In 2024 the corporation equipped 14 major hospitals and medical colleges with two beds each in air-conditioned rooms for heat-stroke patients, and stocked heat-stroke medicines at 103 public dispensaries.",
+   "text": "In April 2024 the corporation said 14 major hospitals and medical colleges would be equipped with two beds each in air-conditioned rooms for heat-stroke patients, and heat-stroke medicines would be available at 103 public dispensaries.",
    "rests_on": [
     [
      "mu-knock",
@@ -3356,6 +3396,32 @@
     [
      "mu-glass",
      "shade and cooling shelters as essential public infrastructure"
+    ]
+   ]
+  },
+  {
+   "id": "c-bk-cc255b",
+   "where": "Bangkok",
+   "text": "A March 2026 report also counts 255 BKK Cooling Centres, in 51 BMA schools, 10 vocational colleges, 68 health centres and 50 district offices.",
+   "rests_on": [
+    [
+     "bk-spots",
+     "A total of 255"
+    ],
+    [
+     "bk-spots",
+     "have been opened in 51 BMA schools, 10 vocational colleges, 68 health centres, and 50 district offices"
+    ]
+   ]
+  },
+  {
+   "id": "c-bk-59k",
+   "where": "Bangkok",
+   "text": "A regional news report in April 2026 said the cooling centres drew 59,000 visitors in two weeks.",
+   "rests_on": [
+    [
+     "bk-59k",
+     "cooling centres draw 59,000 visitors in two weeks"
     ]
    ]
   }

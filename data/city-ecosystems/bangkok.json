@@ -13,7 +13,7 @@
  "coalition": null,
  "orientation": [
   {
-   "text": "The Bangkok Metropolitan Administration leads: a 2026 heat plan with 379 heat-risk zones, a four-level warning that follows the health ministry, and hundreds of cooling centres and relief points, whose counts differ between sources. The World Bank and the city published a joint report in 2025, and a heat health action plan with the Asian Institute of Technology followed in 2026. Worker organisations document what heat costs informal workers.",
+   "text": "The Bangkok Metropolitan Administration leads: a 2026 heat plan with 379 heat-risk zones, a four-level warning that follows the health ministry, and hundreds of cooling centres and relief points, whose counts differ between sources. A joint report with the World Bank in 2025 set out what a degree of warming could cost, and in 2026 the city said it will begin developing a heat health action plan with the Asian Institute of Technology. Worker organisations document what heat costs informal workers.",
    "claims": [
     "c-bk-plan26",
     "c-bk-warning",
@@ -248,7 +248,7 @@
    "related": [],
    "lead": "bma",
    "season": null,
-   "evidence": "independent",
+   "evidence": "own",
    "last": "2026-02",
    "id": "bk-plan",
    "title": "2026 heat management plan and four-level warning",
@@ -282,7 +282,7 @@
    "last": "2026-04",
    "id": "bk-centres",
    "title": "Cooling centres, relief points and water stations",
-   "desc": "Cooling centres in district offices, public health service centres, youth centres and schools; heat relief points in parks, 15-minute parks and temples; more than 2,800 drinking water stations and 110 cooling zones in 48 parks. Counts differ by date and source: 255 in 2024, 304 and 313 in 2026.",
+   "desc": "Cooling centres in district offices, public health service centres, youth centres and schools; heat relief points in parks, 15-minute parks and temples; more than 2,800 drinking water stations and 110 cooling zones in 48 parks. A regional report counted 59,000 visitors in two weeks of April 2026. Counts of centres differ by date and source: 255, 304 and 313.",
    "place": "All 50 district offices and parks",
    "precision": "city",
    "status": "underway",
@@ -292,9 +292,11 @@
    ],
    "claims": [
     "c-bk-cc255",
+    "c-bk-cc255b",
     "c-bk-cc304",
     "c-bk-cc313",
-    "c-bk-spots"
+    "c-bk-spots",
+    "c-bk-59k"
    ]
   },
   {
@@ -317,7 +319,7 @@
    "last": "2025-03",
    "id": "bk-wb",
    "title": "Shaping a Cooler Bangkok (World Bank and city report)",
-   "desc": "A joint report estimating more than 2,300 heat-related deaths and 44 billion baht in lost wages, in its own frame, and suggesting short-term steps such as more inclusive alerts and more public cooling centres and hydration points.",
+   "desc": "A joint report warning that, without sufficient intervention, a one-degree rise in average temperature could bring more than 2,300 heat-related deaths and 44 billion baht in lost wages each year, a scenario in its own frame. It suggests short-term steps such as more inclusive alerts and more public cooling centres and hydration points.",
    "place": "Bangkok",
    "precision": "city",
    "status": "completed",
@@ -354,8 +356,8 @@
    "evidence": "own",
    "last": "2026-09",
    "id": "bk-hhap",
-   "title": "Integrated and Evidence-Based Heat Health Action Plan",
-   "desc": "A heat health action plan announced in September 2026 by the city and the Asian Institute of Technology, with the Partnership for Healthy Cities.",
+   "title": "Heat health action plan, to be developed",
+   "desc": "In September 2026 the city said it will begin developing an Integrated and Evidence-Based Heat Health Action Plan with the Asian Institute of Technology, as part of the Partnership for Healthy Cities.",
    "place": "Bangkok",
    "precision": "city",
    "status": "announced",
@@ -381,10 +383,10 @@
    "last": "2025-06",
    "id": "bk-trees",
    "title": "One Million Trees",
-   "desc": "Launched in 2022 to plant trees across the city's 50 districts, it reached its target in mid-2024. A satellite study found a 10.5% drop in tree cover across the city between 2018 and 2022.",
+   "desc": "Launched in 2022 to plant trees across the city's 50 districts; the first million was reached in mid-2024 and another million is planned through 2026. A satellite study found a 10.5% drop in tree cover between 2018 and 2022, a period that mostly predates the planting, so the two figures are not a before and after.",
    "place": "50 districts",
    "precision": "city",
-   "status": "completed",
+   "status": "underway",
    "themes": [
     "nature"
    ],
@@ -408,8 +410,8 @@
    "outcomes": [],
    "evaluation": null,
    "equity": {
-    "receiving": "Home-based workers and street vendors, most of them women.",
-    "consulted": "Workers were surveyed."
+    "receiving": "Home-based workers and street vendors; the fact sheet notes more women than men work in these sectors.",
+    "consulted": "1,026 workers were surveyed and 183 took part in focus groups."
    },
    "related": [],
    "lead": "homenet",
@@ -418,7 +420,7 @@
    "last": "2025-11",
    "id": "bk-workers",
    "title": "Heat and informal workers: survey and guidelines",
-   "desc": "A survey of home-based workers and street vendors: nearly 80% cut their hours because of heat, most reported heat-related illness and fewer than half received timely warnings. Heat-health guidelines for workers followed.",
+   "desc": "A survey of 1,026 home-based workers and street vendors, with focus groups: nearly 80% cut their hours because of heat, most reported heat-related illness and fewer than half received timely warnings. Heat-health guidelines for workers followed.",
    "place": "Bangkok",
    "precision": "city",
    "status": "completed",
@@ -535,7 +537,7 @@
   {
    "date": "2026-09",
    "kind": "plan",
-   "text": "The heat health action plan with AIT is announced.",
+   "text": "The city says it will begin developing a heat health action plan with AIT.",
    "claims": [
     "c-bk-hhap"
    ]
@@ -545,15 +547,24 @@
   "How many people the cooling centres served across a full season.",
   "The heat health action plan's own text, which was not read.",
   "Whether any insurance product has reached Bangkok's outdoor workers.",
-  "Thai-language sources were not searched systematically."
+  "Thai-language sources were not searched systematically.",
+  "The size and sampling of the worker survey beyond its headline count were not reviewed."
  ],
  "contradictions": [
   {
-   "text": "Cooling centres: 255 (2024, as the city said), 304 (government portal, 2026) and 313 (regional news, April 2026). The counts come from different dates and may count different places.",
+   "text": "Cooling centres: 255 (the city in 2024, and a March 2026 report listing schools, colleges, health centres and district offices), 304 (government portal, May 2026) and 313 (regional news, April 2026). The counts come from different dates and may count different kinds of place.",
    "claims": [
     "c-bk-cc255",
+    "c-bk-cc255b",
     "c-bk-cc304",
     "c-bk-cc313"
+   ]
+  },
+  {
+   "text": "More than 2,300 heat-related deaths a year is the joint report's scenario for a one-degree rise; 21 heat-related deaths is Thailand's national surveillance count for 2025. One is modelled, the other recorded, and they are not comparable.",
+   "claims": [
+    "c-bk-wbcost",
+    "c-bk-deaths"
    ]
   }
  ],
@@ -567,7 +578,7 @@
   },
   {
    "who": "A funder",
-   "text": "The joint report sets out short-term steps the city has already started.",
+   "text": "The joint report notes measures the city has started (a Heat Action Plan, alerts and greening) and suggests further short-term steps.",
    "ref": [
     "bk-wb"
    ]
