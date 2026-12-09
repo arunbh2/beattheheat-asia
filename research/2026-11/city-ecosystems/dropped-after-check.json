@@ -17,41 +17,6 @@
   ]
  },
  {
-  "id": "c-jk-alert",
-  "where": "Jakarta",
-  "text": "In October 2025 Jakarta's governor instructed all provincial agencies to move quickly to mitigate extreme heat, after BMKG recorded 35 °C in the city on 16 October.",
-  "missing": [
-   "jk-kj25: \"Pramono Anung menginstruksikan seluruh perangkat daerah untuk bergerak cepat melakukan mitigasi\"",
-   "jk-kj25: \"mencapai 35 derajat Celsius\""
-  ]
- },
- {
-  "id": "c-jk-health",
-  "where": "Jakarta",
-  "text": "The Health Agency raised the readiness of health facilities for dehydration, heatstroke and respiratory infections, and health workers distributed drinking water to vulnerable groups.",
-  "missing": [
-   "jk-kj25: \"meningkatkan kesiapsiagaan fasilitas kesehatan dalam menangani kasus dehidrasi\"",
-   "jk-kj25: \"distribusi air minum bagi kelompok rentan\""
-  ]
- },
- {
-  "id": "c-jk-green",
-  "where": "Jakarta",
-  "text": "The Parks and City Forest Agency and the Environment Agency were accelerating tree planting and spraying water mist at peak heat hours to lower local temperatures.",
-  "missing": [
-   "jk-kj25: \"mempercepat penanaman pohon dan penyemprotan water mist pada jam-jam puncak panas\""
-  ]
- },
- {
-  "id": "c-jk-schools",
-  "where": "Jakarta",
-  "text": "The Education Agency was to make sure every school applied an emergency procedure for hot temperatures, including how students' outdoor activities are arranged.",
-  "missing": [
-   "jk-kj25: \"memastikan setiap sekolah menerapkan SOP darurat suhu panas, termasuk pengaturan aktivitas luar ruangan bagi peserta didik\"",
-   "jk-rmid25: \"Standar Operasional Prosedur (SOP) Suhu Darurat di sekolah\""
-  ]
- },
- {
   "id": "c-jk-rsud26",
   "where": "Jakarta",
   "text": "The Health Agency put 31 regional hospitals, 44 community health centres and 292 auxiliary health centres on standby, with an integrated referral system.",

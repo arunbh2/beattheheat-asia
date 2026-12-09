@@ -1261,6 +1261,21 @@
   ]
  },
  {
+  "id": "c-jk-alert",
+  "where": "Jakarta",
+  "text": "In October 2025 Jakarta's governor instructed all provincial agencies to mitigate extreme heat, using data and working across sectors, after BMKG recorded 35 °C in the city on 16 October.",
+  "sources": [
+   {
+    "label": "IDN Times: Pemprov DKI Siaga Hadapi Panas Ekstrem, Fokus pada Keselamatan Warga, 2025",
+    "url": "https://www.idntimes.com/news/indonesia/pemprov-dki-siaga-hadapi-panas-ekstrem-fokus-pada-keselamatan-warga-00-kb4l4-cwhd4w"
+   },
+   {
+    "label": "ANTARA: Pramono instruksikan mitigasi dampak cuaca panas ekstrem di Jakarta, 2025",
+    "url": "https://www.antaranews.com/berita/5178905/pramono-instruksikan-mitigasi-dampak-cuaca-panas-ekstrem-di-jakarta"
+   }
+  ]
+ },
+ {
   "id": "c-jk-weather",
   "where": "Jakarta",
   "text": "The provincial disaster agency (BPBD) was to continue and expand weather modification operations with BMKG, to manage rainfall and reduce the intensity of the heat.",
@@ -1268,6 +1283,47 @@
    {
     "label": "ANTARA: Pramono instruksikan mitigasi dampak cuaca panas ekstrem di Jakarta, 2025",
     "url": "https://www.antaranews.com/berita/5178905/pramono-instruksikan-mitigasi-dampak-cuaca-panas-ekstrem-di-jakarta"
+   }
+  ]
+ },
+ {
+  "id": "c-jk-health",
+  "where": "Jakarta",
+  "text": "The Health Agency raised the readiness of health facilities for dehydration, heatstroke and respiratory infections, and health workers distributed drinking water to vulnerable groups.",
+  "sources": [
+   {
+    "label": "ANTARA: Pramono instruksikan mitigasi dampak cuaca panas ekstrem di Jakarta, 2025",
+    "url": "https://www.antaranews.com/berita/5178905/pramono-instruksikan-mitigasi-dampak-cuaca-panas-ekstrem-di-jakarta"
+   },
+   {
+    "label": "IDN Times: Pemprov DKI Siaga Hadapi Panas Ekstrem, Fokus pada Keselamatan Warga, 2025",
+    "url": "https://www.idntimes.com/news/indonesia/pemprov-dki-siaga-hadapi-panas-ekstrem-fokus-pada-keselamatan-warga-00-kb4l4-cwhd4w"
+   }
+  ]
+ },
+ {
+  "id": "c-jk-green",
+  "where": "Jakarta",
+  "text": "The parks and environment agencies were spraying water mist and planting trees to lower local temperatures.",
+  "sources": [
+   {
+    "label": "IDN Times: Pemprov DKI Siaga Hadapi Panas Ekstrem, Fokus pada Keselamatan Warga, 2025",
+    "url": "https://www.idntimes.com/news/indonesia/pemprov-dki-siaga-hadapi-panas-ekstrem-fokus-pada-keselamatan-warga-00-kb4l4-cwhd4w"
+   },
+   {
+    "label": "ANTARA: Pramono instruksikan mitigasi dampak cuaca panas ekstrem di Jakarta, 2025",
+    "url": "https://www.antaranews.com/berita/5178905/pramono-instruksikan-mitigasi-dampak-cuaca-panas-ekstrem-di-jakarta"
+   }
+  ]
+ },
+ {
+  "id": "c-jk-schools",
+  "where": "Jakarta",
+  "text": "The Education Agency rearranged outdoor activities in schools.",
+  "sources": [
+   {
+    "label": "IDN Times: Pemprov DKI Siaga Hadapi Panas Ekstrem, Fokus pada Keselamatan Warga, 2025",
+    "url": "https://www.idntimes.com/news/indonesia/pemprov-dki-siaga-hadapi-panas-ekstrem-fokus-pada-keselamatan-warga-00-kb4l4-cwhd4w"
    }
   ]
  },

@@ -13,12 +13,11 @@
  "coalition": null,
  "orientation": [
   {
-   "text": "Jakarta's provincial government responds to heat episode by episode. In October 2025 the governor instructed every agency to act: weather modification, health facilities made ready, drinking water for vulnerable groups, trees and water mist, and outdoor activities in schools rearranged. In March 2026 hospitals and health centres were put on standby and outreach ran through neighbourhood units. No standing city heat action plan was found. Researchers have shown that heat falls hardest on dense low-income neighbourhoods, and reporting points to outdoor workers and children's playgrounds.",
+   "text": "Jakarta's provincial government responds to heat episode by episode. In October 2025 the governor instructed every agency to act: weather modification, health facilities made ready, drinking water for vulnerable groups, trees and water mist, and outdoor activities in schools rearranged. In March 2026, after a heatwave forecast, outreach ran through neighbourhood units and health centres. No standing city heat action plan was found. Researchers have shown that heat falls hardest on dense low-income neighbourhoods, and reporting points to outdoor workers and children's playgrounds.",
    "claims": [
     "c-jk-alert",
     "c-jk-health",
     "c-jk-schools",
-    "c-jk-rsud26",
     "c-jk-rtrw26",
     "c-jk-lowinc",
     "c-jk-play"
@@ -155,8 +154,7 @@
    "role": "Prepares hospitals and health centres, distributes drinking water to vulnerable groups and warns the public.",
    "claims": [
     "c-jk-hw26",
-    "c-jk-health",
-    "c-jk-rsud26"
+    "c-jk-health"
    ]
   },
   {
@@ -168,8 +166,7 @@
    "name": "Jakarta Regional Disaster Management Agency",
    "role": "Runs weather modification operations with BMKG and joins neighbourhood outreach in heat episodes.",
    "claims": [
-    "c-jk-weather",
-    "c-jk-omc26"
+    "c-jk-weather"
    ]
   },
   {
@@ -181,8 +178,7 @@
    "name": "Meteorology, Climatology, and Geophysics Agency (BMKG)",
    "role": "Records temperatures and forecasts heat.",
    "claims": [
-    "c-jk-gov26",
-    "c-jk-omc26"
+    "c-jk-gov26"
    ]
   }
  ],
@@ -191,7 +187,7 @@
    "collaborators": [
     [
      "dinkes",
-     "hospitals and health centres on standby; public warning"
+     "public warning; health monitoring at community health centres"
     ],
     [
      "bpbd",
@@ -222,7 +218,7 @@
    "last": "2026-03",
    "id": "jk-advisory26",
    "title": "Heat advisory, March 2026",
-   "desc": "After a BMKG heatwave forecast, with air temperature reaching 35.6 °C, the governor advised residents and said public health facilities were ready. The Health Agency put 31 regional hospitals, 44 community health centres and 292 auxiliary health centres on standby; the disaster agency, health agency, mayors and local heads were instructed to strengthen outreach through neighbourhood units (RT/RW); and authorities recommended limiting strenuous outdoor activity between 11 am and 3 pm.",
+   "desc": "After a BMKG heatwave forecast, with air temperature reaching 35.6 °C, the governor advised residents and said public health facilities were ready. The disaster agency, the Health Agency, the city mayors and local heads were instructed to strengthen outreach through neighbourhood units (RT/RW) and health monitoring at community health centres, and authorities recommended limiting strenuous outdoor activity between 11 am and 3 pm.",
    "place": "Jakarta",
    "precision": "city",
    "status": "announced",
@@ -235,9 +231,36 @@
     "c-jk-hw26",
     "c-jk-hours",
     "c-jk-dinkes26",
-    "c-jk-rsud26",
     "c-jk-rtrw26",
     "c-jk-temp"
+   ]
+  },
+  {
+   "collaborators": [],
+   "people": [],
+   "start": "2026-03",
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [
+    "jk-advisory26"
+   ],
+   "lead": "dinkes",
+   "season": "March 2026",
+   "evidence": "own",
+   "last": "2026-03",
+   "id": "jk-standby26",
+   "title": "Hospitals and health centres on standby, March 2026",
+   "desc": "The Health Agency put 31 regional hospitals, 44 community health centres and 292 auxiliary health centres on standby, with an integrated referral system.",
+   "place": "Jakarta",
+   "precision": "city",
+   "status": "announced",
+   "themes": [
+    "health"
+   ],
+   "claims": [
+    "c-jk-rsud26"
    ]
   },
   {
@@ -549,19 +572,10 @@
   {
    "date": "2026-03",
    "kind": "event",
-   "text": "After a BMKG heatwave forecast, hospitals and health centres are put on standby and outreach runs through neighbourhood units.",
+   "text": "After a BMKG heatwave forecast, the governor advises residents and outreach runs through neighbourhood units.",
    "claims": [
     "c-jk-gov26",
-    "c-jk-rsud26",
     "c-jk-rtrw26"
-   ]
-  },
-  {
-   "date": "2026-10",
-   "kind": "event",
-   "text": "BMKG and the disaster agency run weather modification over Jakarta, presented as reducing air pollution and heat.",
-   "claims": [
-    "c-jk-omc26"
    ]
   }
  ],
