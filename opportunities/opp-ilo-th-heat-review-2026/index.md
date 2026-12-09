@@ -1,7 +1,7 @@
 ---
 title: "ILO request for quotation: desk review and evidence mapping of occupational exposure to excessive heat in Thailand (International Labour Organization)"
 url: https://beattheheat.asia/opportunities/opp-ilo-th-heat-review-2026/
-updated: 2026-12-05
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
@@ -25,7 +25,7 @@ Desk review and evidence mapping of occupational exposure to excessive heat and 
 
 **Funding**: Not published
 
-**Source checked**: 5 December 2026
+**Source checked**: 9 December 2026
 
 **Experience**: Not stated
 
@@ -42,7 +42,7 @@ Not openThe published deadline has passed. This listing is kept in the archive f
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
-**Source checked:** 5 December 2026 · [ILO via UN Global Marketplace: ILO request for quotation: desk review of occupational heat exposure in Thailand](https://www.ungm.org/Public/Notice/317698)
+**Source checked:** 9 December 2026 · [ILO via UN Global Marketplace: ILO request for quotation: desk review of occupational heat exposure in Thailand](https://www.ungm.org/Public/Notice/317698)
 
 ## Related on Common Shade
 

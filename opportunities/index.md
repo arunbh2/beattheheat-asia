@@ -58,6 +58,41 @@ Eligibility and source details
 [View official listing](https://www.nrdcindia.org/jobdetail/Analyst-Consultant-CEHSC)
 [Share on WhatsApp](https://wa.me/?text=Analyst%20(Consultant)%20-%20Centre%20of%20Excellence%20for%20Heat%20Resilience%20and%20Sustainable%20Cooling%20(CEHSC)%2C%20NRDC%20India%0ALocation%3A%20Nagpur%2C%20Maharashtra%2C%20India.%20The%20listing%20also%20asks%20for%20the%20ability%20to%20work%20based%20in%20Mumbai%20or%20Nagpur%2C%20prefers%20candidates%20based%20in%20Nagpur%20and%20in%20Maharashtra%2C%20and%20mentions%20about%2030%25%20travel.%0ADeadline%3A%2011%20December%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nrdcin-cehsc-analyst-2026%2F)
 
+Consulting RFP or tenderFor organisationsDirect heat relevanceOpenConflicting information
+
+### [CEEW request for proposals: insurance broker for a heat insurance pilot in Delhi and Amravati](https://beattheheat.asia/opportunities/opp-ceew-incris-heat-insurance-broker-2026/)
+
+[Council on Energy, Environment and Water (CEEW)](https://beattheheat.asia/heat-network/#org-ceew)
+
+**Location**: Shalimar Bagh, North West Delhi, and Amravati district, Maharashtra, India.
+
+**Why this is relevant to heat**: The assignment places a heat insurance cover that pays informal workers when a heat threshold is crossed.
+
+**Deadline**: 11 December 2026, 23:59 IST · 2 days leftAs published: “Section 8 asks for proposals by 11 December 2026, 11:59 p.m. IST”
+
+**Funding**: Not published
+
+**Source checked**: 9 December 2026, by the site owner: the source refuses automated readers
+
+Eligibility and source details
+
+**Experience**: Not stated
+
+**Contract or duration**: Not stated
+
+**Who can apply and from where**: Insurance brokers registered with IRDAI (direct broker, general, or composite broker), with the experience and declarations the terms of reference set out. An organisation may bid for only one of the two pilot roles.
+
+**How to apply**: As described on the official listing.
+
+**From the listing**: “Parametric heat income protection: an automatic cash payout when a heat threshold is crossed at the reference weather station.”
+
+**Sources**: [Council on Energy, Environment and Water (CEEW): Terms of reference: insurance broker for a parametric heat insurance pilot (InCRIS), Delhi and Amravati](https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot)
+
+Conflicting informationThe terms of reference give two dates for proposals: 18 December 2026, 11:59 p.m. IST in the summary and the timeline, and 11 December 2026, 11:59 p.m. IST in section 8. The earlier date is shown here; check with CEEW.
+
+[View official listing](https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot)
+[Share on WhatsApp](https://wa.me/?text=CEEW%20request%20for%20proposals%3A%20insurance%20broker%20for%20a%20heat%20insurance%20pilot%20in%20Delhi%20and%20Amravati%2C%20Council%20on%20Energy%2C%20Environment%20and%20Water%20(CEEW)%0ALocation%3A%20Shalimar%20Bagh%2C%20North%20West%20Delhi%2C%20and%20Amravati%20district%2C%20Maharashtra%2C%20India.%0ADeadline%3A%2011%20December%202026%2C%2023%3A59%20IST%20%C2%B7%202%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fopp-ceew-incris-heat-insurance-broker-2026%2F)
+
 Individual consultancyFor individualsDirect heat relevanceOpenVerified
 
 ### [Senior Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://beattheheat.asia/opportunities/car-nrdcin-cehsc-senior-analyst-2026/)
@@ -208,7 +243,7 @@ Harvard Global Health Institute
 
 **Pay**: Not disclosed
 
-**Source checked**: 5 December 2026
+**Source checked**: 9 December 2026
 
 Eligibility and source details
 
@@ -318,37 +353,6 @@ Eligibility and source details
 [View official listing](https://www.clasp.ngo/associate-india-program/)
 [Share on WhatsApp](https://wa.me/?text=Associate%2C%20India%20Program%2C%20CLASP%0ALocation%3A%20New%20Delhi%20office%2C%20with%20time%20at%20government%20and%20private%20sector%20partners'%20offices.%0ADeadline%3A%20Until%20filled%2C%20as%20the%20source%20states%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-clasp-associate-india%2F)
 
-Partnership or support callFor organisationsDirect heat relevanceStatus unclearVerified
-
-### [Beat the Heat in Cities: expression of interest for countries and cities](https://beattheheat.asia/opportunities/opp-cool-bth-eoi/)
-
-[Cool Coalition (UNEP)](https://beattheheat.asia/heat-network/#org-coolcoalition)
-
-**Location**: Cities worldwide, as proposed by countries and cities.
-
-**Why this is relevant to heat**: Heat action planning and urban cooling are the subject.
-
-**Deadline**: No deadline published (not the same as rolling)
-
-**Funding**: Not published
-
-**Source checked**: 5 December 2026
-
-Eligibility and source details
-
-**Experience**: Not stated
-
-**Contract or duration**: Not stated
-
-**Who can apply and from where**: National and city governments, proposing cities.
-
-**How to apply**: As described on the official listing.
-
-**Sources**: [Cool Coalition (UNEP): Beat the Heat in Cities](https://coolcoalition.org/pilot-projects/beat-the-heat-in-cities)
-
-[View official listing](https://coolcoalition.org/pilot-projects/beat-the-heat-in-cities)
-[Share on WhatsApp](https://wa.me/?text=Beat%20the%20Heat%20in%20Cities%3A%20expression%20of%20interest%20for%20countries%20and%20cities%2C%20Cool%20Coalition%20(UNEP)%0ALocation%3A%20Cities%20worldwide%2C%20as%20proposed%20by%20countries%20and%20cities.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fopp-cool-bth-eoi%2F)
-
 Individual consultancyFor individualsRelated to heat resilienceStatus unclearVerified
 
 ### [Consultant Project Architect - BE for Health](https://beattheheat.asia/opportunities/car-selco-architect-be-health/)
@@ -433,7 +437,7 @@ GIZ
 
 **Funding**: EUR 60,000 to EUR 200,000 per award
 
-**Source checked**: 5 December 2026
+**Source checked**: 9 December 2026
 
 Eligibility and source details
 
@@ -656,7 +660,7 @@ Grand Challenges Canada
 
 **Funding**: USD 250,000 to USD 2,000,000 per award
 
-**Source checked**: 5 December 2026
+**Source checked**: 9 December 2026
 
 Eligibility and source details
 
@@ -718,7 +722,7 @@ Individual consultancyFor individualsRelated to heat resilienceDeadline passedVe
 
 **Pay**: Not disclosed
 
-**Source checked**: 5 December 2026
+**Source checked**: 9 December 2026
 
 Eligibility and source details
 
@@ -819,7 +823,7 @@ Consulting RFP or tenderFor organisationsDirect heat relevanceDeadline passedVer
 
 **Funding**: Not published
 
-**Source checked**: 5 December 2026
+**Source checked**: 9 December 2026
 
 Eligibility and source details
 
@@ -1042,7 +1046,7 @@ Innovation challenge or prizeFor organisationsHeat-network organisationDeadline 
 
 **Funding**: Not published
 
-**Source checked**: 5 December 2026
+**Source checked**: 9 December 2026
 
 Eligibility and source details
 
@@ -1073,7 +1077,7 @@ Grant or funding callFor organisationsDirect heat relevanceDeadline passedVerifi
 
 **Funding**: Up to USD 100,000 per award
 
-**Source checked**: 5 December 2026
+**Source checked**: 9 December 2026
 
 Eligibility and source details
 
@@ -1104,7 +1108,7 @@ International Climate Initiative (IKI)
 
 **Funding**: EUR 300,000 to EUR 800,000 per award
 
-**Source checked**: 5 December 2026
+**Source checked**: 9 December 2026
 
 Eligibility and source details
 

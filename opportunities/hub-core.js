@@ -71,7 +71,7 @@
       published: r.published || null, first_seen: r.first_seen || null, requisition: r.reference || r.requisition || "",
       official_url: r.official_url || "", application_url: r.application_url || "", apply_text: t(r.apply) || "",
       repost_of: r.repost_of || null, duplicates: r.duplicates || [], conflict: r.conflict || "",
-      check: { checked: (r.check || {}).checked || "", ok: (r.check || {}).ok, confirmed: (r.check || {}).confirmed },
+      check: { checked: (r.check || {}).checked || "", ok: (r.check || {}).ok, confirmed: (r.check || {}).confirmed, by_owner: !!(r.check || {}).by_owner },
       sources: (r.sources || []).filter(s => s.url).map(s => ({ url: s.url, label: s.label })),
       jobposting: r.jobposting || null
     };

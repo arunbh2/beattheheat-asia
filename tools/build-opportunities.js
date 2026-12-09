@@ -69,7 +69,7 @@ function facts(it, now, full) {
     ${row("Why this is relevant to heat", `${escH(it.rel_why)}`)}
     ${row("Deadline", `<span data-dl>${escH(H.deadlineLabel(it, now))}</span>${d && d.wording ? `<span class="fo-sub">As published: “${escH(d.wording)}”</span>` : ""}${it.deadline_history.length ? `<span class="fo-sub">Extended: earlier deadline ${escH(it.deadline_history.map(h => fmt(h.date)).join(", "))}</span>` : ""}`)}
     ${row(it.comp_kind === "pay" ? "Pay" : "Funding", escH(it.comp_text || "Not disclosed"))}
-    ${row("Source checked", escH(it.check.checked ? fmt(it.check.checked) : "Not yet"))}
+    ${row("Source checked", escH((it.check.checked ? fmt(it.check.checked) : "Not yet") + (it.check.by_owner ? ", by the site owner: the source refuses automated readers" : "")))}
     ${full ? row("Experience", escH(it.experience)) + row("Qualifications", escH(it.qualifications)) + row("Contract or duration", escH(it.contract)) + row("Who can apply and from where", escH(it.eligibility_geo)) + row("How to apply", escH(it.apply_text || "As described on the official listing.")) : ""}
   </dl>`;
 }
@@ -192,7 +192,7 @@ module.exports = function buildOpportunities({ page, write, V }) {
         <button type="button" class="fo-btn" data-copy="${SITE}/opportunities/${escH(it.id)}/" data-js hidden>Copy link</button>
         <button type="button" class="fo-btn" data-print data-js hidden>Print</button></p>
       <p class="fo-sub">${escH(T.apply)}</p>
-      <p class="fo-src"><b>Source checked:</b> ${escH(it.check.checked ? fmt(it.check.checked) : "not yet")} · ${it.sources.map(s => ext(s.url, s.label)).join(" · ")}</p>
+      <p class="fo-src"><b>Source checked:</b> ${escH((it.check.checked ? fmt(it.check.checked) : "not yet") + (it.check.by_owner ? ", by the site owner" : ""))} · ${it.sources.map(s => ext(s.url, s.label)).join(" · ")}</p>
     </article>
     ${relU.length ? `<section class="cty-s"><h2>Related on Common Shade</h2><ul class="sol-ul">${relU.map(([u, l]) => `<li><a href="${escH(u)}">${escH(l)}</a></li>`).join("")}</ul></section>` : ""}
     <p class="he-note"><a href="/opportunities/">All heat opportunities</a> · ${escH(T.trust)} <a href="/corrections/">Corrections</a></p>

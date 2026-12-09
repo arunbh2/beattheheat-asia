@@ -79,7 +79,8 @@
    "check": {
     "checked": "2026-12-05",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -96,6 +97,94 @@
    "lifecycle": "open",
    "verification": "verified",
    "url": "https://beattheheat.asia/opportunities/car-nrdcin-cehsc-analyst-2026/"
+  },
+  {
+   "id": "opp-ceew-incris-heat-insurance-broker-2026",
+   "kind": "opportunity",
+   "cat": "rfp",
+   "cat_label": "Consulting RFP or tender",
+   "who": "organisation",
+   "title": "CEEW request for proposals: insurance broker for a heat insurance pilot in Delhi and Amravati",
+   "aliases": [],
+   "org": null,
+   "org_name": "Council on Energy, Environment and Water (CEEW)",
+   "network_id": "ceew",
+   "rel": "direct",
+   "rel_why": "The assignment places a heat insurance cover that pays informal workers when a heat threshold is crossed.",
+   "rel_evidence": {
+    "text": "Parametric heat income protection: an automatic cash payout when a heat threshold is crossed at the reference weather station.",
+    "confirmed": true
+   },
+   "summary": "An IRDAI-registered insurance broker to place and support a parametric heat income protection cover for the 2027 heat season, for at least 6,000 informal workers (at least 2,000 women) in Shalimar Bagh, North West Delhi, and Amravati district, Maharashtra, under the Indo-German InCRIS project.",
+   "themes": [
+    "insurance",
+    "work"
+   ],
+   "countries": [
+    "IN"
+   ],
+   "cities": [
+    "delhi"
+   ],
+   "location": "Shalimar Bagh, North West Delhi, and Amravati district, Maharashtra, India.",
+   "mode": "not-stated",
+   "remote_text": "",
+   "eligibility_geo": "Insurance brokers registered with IRDAI (direct broker, general, or composite broker), with the experience and declarations the terms of reference set out. An organisation may bid for only one of the two pilot roles.",
+   "experience": "Not stated",
+   "level": null,
+   "qualifications": "",
+   "contract": "Not stated",
+   "comp_disclosed": false,
+   "comp_text": "Not published",
+   "comp_kind": "funding",
+   "deadline": {
+    "date": "2026-12-11",
+    "time": "23:59",
+    "tz": "IST",
+    "wording": "Section 8 asks for proposals by 11 December 2026, 11:59 p.m. IST",
+    "confirmed": true
+   },
+   "deadlines": [
+    {
+     "stage": "Proposals",
+     "date": "2026-12-11",
+     "time": "23:59",
+     "tz": "IST",
+     "wording": "Section 8 asks for proposals by 11 December 2026, 11:59 p.m. IST"
+    }
+   ],
+   "deadline_history": [],
+   "stated_status": "open",
+   "rolling": false,
+   "until_filled": false,
+   "withdrawn": false,
+   "opens": null,
+   "published": "2026-11-30",
+   "first_seen": "2026-12-09",
+   "requisition": "",
+   "official_url": "https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot",
+   "application_url": "",
+   "apply_text": "",
+   "repost_of": null,
+   "duplicates": [],
+   "conflict": "The terms of reference give two dates for proposals: 18 December 2026, 11:59 p.m. IST in the summary and the timeline, and 11 December 2026, 11:59 p.m. IST in section 8. The earlier date is shown here; check with CEEW.",
+   "check": {
+    "checked": "2026-12-09",
+    "ok": true,
+    "confirmed": true,
+    "by_owner": true
+   },
+   "sources": [
+    {
+     "url": "https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot",
+     "label": "Council on Energy, Environment and Water (CEEW): Terms of reference: insurance broker for a parametric heat insurance pilot (InCRIS), Delhi and Amravati"
+    }
+   ],
+   "jobposting": null,
+   "network_name": "Council on Energy, Environment and Water (CEEW)",
+   "lifecycle": "open",
+   "verification": "conflicting",
+   "url": "https://beattheheat.asia/opportunities/opp-ceew-incris-heat-insurance-broker-2026/"
   },
   {
    "id": "car-nrdcin-cehsc-senior-analyst-2026",
@@ -175,7 +264,8 @@
    "check": {
     "checked": "2026-12-05",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -261,7 +351,8 @@
    "check": {
     "checked": "2026-12-05",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -345,7 +436,8 @@
    "check": {
     "checked": "2026-12-05",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -426,7 +518,8 @@
    "check": {
     "checked": "2026-12-05",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -505,9 +598,10 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-05",
+    "checked": "2026-12-09",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -588,7 +682,8 @@
    "check": {
     "checked": "2026-12-05",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -653,7 +748,8 @@
    "check": {
     "checked": "2026-12-05",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -720,7 +816,8 @@
    "check": {
     "checked": "2026-12-05",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -733,72 +830,6 @@
    "lifecycle": "until-filled",
    "verification": "verified",
    "url": "https://beattheheat.asia/opportunities/car-clasp-associate-india/"
-  },
-  {
-   "id": "opp-cool-bth-eoi",
-   "kind": "opportunity",
-   "cat": "partnership",
-   "cat_label": "Partnership or support call",
-   "who": "organisation",
-   "title": "Beat the Heat in Cities: expression of interest for countries and cities",
-   "aliases": [],
-   "org": "org-cool-coalition",
-   "org_name": "Cool Coalition (UNEP)",
-   "network_id": "coolcoalition",
-   "rel": "direct",
-   "rel_why": "Heat action planning and urban cooling are the subject.",
-   "rel_evidence": null,
-   "summary": "Countries and cities propose up to three cities for support on heat action planning and urban cooling.",
-   "themes": [
-    "municipal",
-    "cooling"
-   ],
-   "countries": [],
-   "cities": [],
-   "location": "Cities worldwide, as proposed by countries and cities.",
-   "mode": "not-stated",
-   "remote_text": "",
-   "eligibility_geo": "National and city governments, proposing cities.",
-   "experience": "Not stated",
-   "level": null,
-   "qualifications": "",
-   "contract": "Not stated",
-   "comp_disclosed": false,
-   "comp_text": "Not published",
-   "comp_kind": "funding",
-   "deadline": null,
-   "deadlines": [],
-   "deadline_history": [],
-   "stated_status": "",
-   "rolling": false,
-   "until_filled": false,
-   "withdrawn": false,
-   "opens": null,
-   "published": null,
-   "first_seen": null,
-   "requisition": "",
-   "official_url": "https://coolcoalition.org/pilot-projects/beat-the-heat-in-cities",
-   "application_url": "",
-   "apply_text": "",
-   "repost_of": null,
-   "duplicates": [],
-   "conflict": "",
-   "check": {
-    "checked": "2026-12-05",
-    "ok": true,
-    "confirmed": true
-   },
-   "sources": [
-    {
-     "url": "https://coolcoalition.org/pilot-projects/beat-the-heat-in-cities",
-     "label": "Cool Coalition (UNEP): Beat the Heat in Cities"
-    }
-   ],
-   "jobposting": null,
-   "network_name": "UNEP Cool Coalition",
-   "lifecycle": "unknown",
-   "verification": "verified",
-   "url": "https://beattheheat.asia/opportunities/opp-cool-bth-eoi/"
   },
   {
    "id": "car-selco-architect-be-health",
@@ -857,7 +888,8 @@
    "check": {
     "checked": "2026-12-05",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -922,7 +954,8 @@
    "check": {
     "checked": "2026-12-05",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -986,9 +1019,10 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-05",
+    "checked": "2026-12-09",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -1057,7 +1091,8 @@
    "check": {
     "checked": "2026-12-05",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -1124,7 +1159,8 @@
    "check": {
     "checked": "2026-12-05",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -1189,7 +1225,8 @@
    "check": {
     "checked": "2026-12-05",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -1254,7 +1291,8 @@
    "check": {
     "checked": "2026-12-05",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -1319,7 +1357,8 @@
    "check": {
     "checked": "2026-12-05",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -1384,7 +1423,8 @@
    "check": {
     "checked": "2026-12-05",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -1467,9 +1507,10 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-05",
+    "checked": "2026-12-09",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -1550,7 +1591,8 @@
    "check": {
     "checked": "2026-12-05",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -1629,9 +1671,10 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-05",
+    "checked": "2026-12-09",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -1720,7 +1763,8 @@
    "check": {
     "checked": "2026-12-05",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -1799,7 +1843,8 @@
    "check": {
     "checked": "2026-12-05",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -1878,9 +1923,10 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-05",
+    "checked": "2026-12-09",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -1960,7 +2006,8 @@
    "check": {
     "checked": "2026-12-05",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -2039,7 +2086,8 @@
    "check": {
     "checked": "2026-12-05",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -2116,7 +2164,8 @@
    "check": {
     "checked": "2026-12-05",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -2200,7 +2249,8 @@
    "check": {
     "checked": "2026-12-05",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -2282,7 +2332,8 @@
    "check": {
     "checked": "2026-12-05",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -2363,7 +2414,8 @@
    "check": {
     "checked": "2026-12-05",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -2440,9 +2492,10 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-05",
+    "checked": "2026-12-09",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -2520,9 +2573,10 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-05",
+    "checked": "2026-12-09",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {
@@ -2586,9 +2640,10 @@
    "duplicates": [],
    "conflict": "The IKI page lists Medium Grants 2026 as closed; secondary listings gave a deadline of 12 January 2027. The official page is followed here.",
    "check": {
-    "checked": "2026-12-05",
+    "checked": "2026-12-09",
     "ok": true,
-    "confirmed": true
+    "confirmed": true,
+    "by_owner": false
    },
    "sources": [
     {

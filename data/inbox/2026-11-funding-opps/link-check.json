@@ -65,11 +65,11 @@
    "call": true
   },
   "https://www.apn-gcr.org/opportunities/calls-for-proposals/": {
-   "2026": true,
-   "CRRP": true,
-   "CAPaBLE": true,
+   "2026": false,
+   "CRRP": false,
+   "CAPaBLE": false,
    "30 November 2026": false,
-   "summary proposal": true
+   "summary proposal": false
   },
   "https://www.greenclimate.fund/readiness": {
    "Readiness": true,
@@ -416,10 +416,10 @@
    "closed": false
   },
   "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/": {
-   "2026": true,
-   "GSMA": true,
+   "2026": false,
+   "GSMA": false,
    "apply": false,
-   "applications": true,
+   "applications": false,
    "closed": false
   },
   "https://www.globalinnovation.fund/what-we-do": {
@@ -466,7 +466,7 @@
   },
   "https://coolcoalition.org/projects/nature-cooling-challenge": {
    "2026": false,
-   "Nature": true,
+   "Nature": false,
    "apply": false,
    "applications": false,
    "closed": false
@@ -493,12 +493,12 @@
    "closed": false
   },
   "https://coolcoalition.org/pilot-projects/beat-the-heat-in-cities": {
-   "Beat the Heat": true,
-   "expression of interest": true,
+   "Beat the Heat": false,
+   "expression of interest": false,
    "three cities": false,
-   "Secretariat": true,
-   "heat action": true,
-   "cities": true
+   "Secretariat": false,
+   "heat action": false,
+   "cities": false
   },
   "https://careers.un.org/jobSearchDescription/287135?language=en": {
    "Urban Heat": false,
@@ -526,7 +526,7 @@
   },
   "https://unhabitat.org/join-us": {
    "Consultant": false,
-   "deadline": true,
+   "deadline": false,
    "heat": false
   },
   "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Programme-Manager%2C-Heat-Resilience-&-Performance-Centre-%282-year-contract%29-Kent/58818644/": {
@@ -681,6 +681,16 @@
    "Cooling centre implementation guide": true,
    "17 August 2026": true,
    "USD 65,000": true
+  },
+  "https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot": {
+   "parametric heat income protection": false,
+   "IRDAI-registered insurance broker": false,
+   "Shalimar Bagh": false,
+   "Amravati": false,
+   "18 December 2026": false,
+   "11 December 2026": false,
+   "30 November 2026": false,
+   "at least 2,000 are women": false
   }
  },
  "https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/": "OK",
@@ -784,5 +794,6 @@
  "https://heathealth.info/news/new-regional-initiative-documenting-traditional-cultural-practices-of-heat-management-in-southeast-asia/": "OK",
  "https://crda.ap.gov.in/apcrdav2/views/NotificationsView.aspx": "OK",
  "https://www.ungm.org/Public/Notice/313737": "OK",
- "https://www.c40.org/wp-content/uploads/2026/07/RfP-Heat-Health-protocols-for-Mumbai.pdf": "BLOCKED"
+ "https://www.c40.org/wp-content/uploads/2026/07/RfP-Heat-Health-protocols-for-Mumbai.pdf": "BLOCKED",
+ "https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot": "BLOCKED"
 }
