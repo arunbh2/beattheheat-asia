@@ -327,7 +327,7 @@
     {
       "url": "https://beattheheat.asia/countries/bangladesh/",
       "markdown": "https://beattheheat.asia/countries/bangladesh/index.md",
-      "updated": "2026-12-07"
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/countries/india/",
@@ -337,27 +337,27 @@
     {
       "url": "https://beattheheat.asia/countries/indonesia/",
       "markdown": "https://beattheheat.asia/countries/indonesia/index.md",
-      "updated": "2026-12-07"
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/countries/nepal/",
       "markdown": "https://beattheheat.asia/countries/nepal/index.md",
-      "updated": "2026-12-07"
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/countries/philippines/",
       "markdown": "https://beattheheat.asia/countries/philippines/index.md",
-      "updated": "2026-12-07"
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/countries/sri-lanka/",
       "markdown": "https://beattheheat.asia/countries/sri-lanka/index.md",
-      "updated": "2026-12-07"
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/countries/thailand/",
       "markdown": "https://beattheheat.asia/countries/thailand/index.md",
-      "updated": "2026-12-07"
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/el-nino-and-cities/",
@@ -2522,7 +2522,7 @@
     {
       "url": "https://beattheheat.asia/paths/funder/",
       "markdown": "https://beattheheat.asia/paths/funder/index.md",
-      "updated": "2026-12-07"
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/paths/health/",
@@ -2537,7 +2537,7 @@
     {
       "url": "https://beattheheat.asia/paths/research/",
       "markdown": "https://beattheheat.asia/paths/research/index.md",
-      "updated": "2026-12-07"
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/paying-for-protection/",
@@ -2588,6 +2588,11 @@
       "url": "https://beattheheat.asia/plan/",
       "markdown": "https://beattheheat.asia/plan/index.md",
       "updated": "2026-12-09"
+    },
+    {
+      "url": "https://beattheheat.asia/plan/national/",
+      "markdown": "https://beattheheat.asia/plan/national/index.md",
+      "updated": "2026-10-01"
     },
     {
       "url": "https://beattheheat.asia/practical-actions/",
@@ -2903,6 +2908,16 @@
       "url": "https://beattheheat.asia/print/rising-heat-rising-risk/",
       "markdown": "https://beattheheat.asia/print/rising-heat-rising-risk/index.md",
       "updated": "2026-12-07"
+    },
+    {
+      "url": "https://beattheheat.asia/print/stage-by-stage-bangladesh/",
+      "markdown": "https://beattheheat.asia/print/stage-by-stage-bangladesh/index.md",
+      "updated": "2026-12-09"
+    },
+    {
+      "url": "https://beattheheat.asia/print/stage-by-stage-india/",
+      "markdown": "https://beattheheat.asia/print/stage-by-stage-india/index.md",
+      "updated": "2026-12-09"
     },
     {
       "url": "https://beattheheat.asia/print/weather-work-person/",

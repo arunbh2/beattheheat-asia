@@ -30,6 +30,11 @@ Single A4 pages from the map, for meetings, briefings and noticeboards. Each one
 - [Heat as an economic risk, read for action: the two-page sheet](https://beattheheat.asia/print/heat-economic-risk/)Two pages, for meetings and noticeboards
 - [Rising heat across Asia and the Pacific, read for action: the two-page sheet](https://beattheheat.asia/print/rising-heat-rising-risk/)Two pages, for meetings and noticeboards
 
+## Heat resilience, stage by stage, by country (two pages each)
+
+- [Bangladesh: heat resilience, stage by stage](https://beattheheat.asia/print/stage-by-stage-bangladesh/)Two pages, for national and city teams
+- [India: heat resilience, stage by stage](https://beattheheat.asia/print/stage-by-stage-india/)Two pages, for national and city teams
+
 ## Practical actions, by setting
 
 - [Practical actions: Outdoor and hot workplaces (1 of 2)](https://beattheheat.asia/print/actions-work/)Anyone who has to act

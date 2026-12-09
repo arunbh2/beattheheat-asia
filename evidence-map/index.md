@@ -5,11 +5,11 @@ updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
-> How sure we are, cycle by cycle: 173 studies graded by kind, where evidence looks stronger than the funding we traced, and 58 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 173 studies graded by kind, where evidence looks stronger than the funding we traced, and 59 questions nobody has answered yet.
 
 What is still unknown?
 
-58 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
+59 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
 
 **Read first:** [Questions nobody has answered yet](#questions) · [Stronger evidence, little funding traced](#stronger)
 
@@ -19,7 +19,7 @@ What is still unknown?
 
 How sure are we, and what is still unknown?
 
-Every study graded by kind, cycle by cycle, and 58 questions nobody has answered yet.
+Every study graded by kind, cycle by cycle, and 59 questions nobody has answered yet.
 
 **Read first:** [Questions nobody has answered yet](#questions)
 
@@ -1552,6 +1552,18 @@ Opened 7 December 2026. [How the commons is growing](https://beattheheat.asia/gr
 **What could answer it (our suggestion)**: Set workplace injury records beside clinic records for the same workers in a hot season.
 
 **Scale**: A few workplaces in two sectors
+
+- The reactive-spending loop · Uncertain
+
+### Where a national heat plan names who holds each lever, do warnings turn into action faster than where holders are not named?
+
+Opened 9 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+
+**What we have**: Plans, guidelines and advisories that name holders; few accounts of what each holder did in a real heat season. [The studies](#ev-reactive)
+
+**What could answer it (our suggestion)**: Follow one heat season's warnings to the actions each named holder took, in two countries.
+
+**Scale**: Two countries, one hot season
 
 - The heat credit squeeze · Uncertain
 

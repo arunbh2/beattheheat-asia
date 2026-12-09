@@ -168,6 +168,17 @@ describe("REST /v1/system-lens-sources", () => {
   });
 });
 
+describe("REST /v1/country-scaffold", () => {
+  it("lists every covered country alphabetically and answers one by slug, name or ISO3", async () => {
+    const { r, j } = await body("/v1/country-scaffold"); envelope(r, j);
+    const names = j.results.map((c: any) => c.name);
+    expect(names).toEqual([...names].sort((a: string, b: string) => a.localeCompare(b)));
+    const one = await body("/v1/country-scaffold/BGD"); envelope(one.r, one.j);
+    const c = one.j; expect(c.slug).toBe("bangladesh"); expect(c.stages.length).toBe(5); expect(c.url).toMatch(/\/countries\/bangladesh\/#stage-by-stage$/);
+    const miss = await body("/v1/country-scaffold/moon"); envelope(miss.r, miss.j, 404);
+  });
+});
+
 describe("REST /v1/finance-sources", () => {
   it("lists the Fund lens documents, filters by page, kind and check, and refuses unknown values", async () => {
     const { r, j } = await body("/v1/finance-sources?limit=100"); envelope(r, j);
@@ -208,10 +219,10 @@ describe("MCP /mcp", () => {
     const m = await rpc("initialize", { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "test", version: "1" } });
     expect(m.result.serverInfo.name).toBe("common-shade"); expect(m.result.capabilities.tools).toBeTruthy();
   });
-  it("tools/list: twelve read-only tools with strict schemas", async () => {
+  it("tools/list: thirteen read-only tools with strict schemas", async () => {
     const m = await rpc("tools/list");
     const names = m.result.tools.map((t: any) => t.name).sort();
-    expect(names).toEqual(["get_city_heat_profile", "get_city_water_pulse", "get_practical_actions", "get_signals", "get_underwriter_basis_risk", "get_vicious_cycles", "search_aidmi_corpus", "search_finance_sources", "search_indian_haps", "list_city_water_pulse", "search_solutions", "search_system_lens_sources"].sort());
+    expect(names).toEqual(["get_city_heat_profile", "get_city_water_pulse", "get_country_scaffold", "get_practical_actions", "get_signals", "get_underwriter_basis_risk", "get_vicious_cycles", "search_aidmi_corpus", "search_finance_sources", "search_indian_haps", "list_city_water_pulse", "search_solutions", "search_system_lens_sources"].sort());
     for (const t of m.result.tools) { expect(t.annotations.readOnlyHint).toBe(true); expect(t.inputSchema.additionalProperties).toBe(false); }
   });
   it("tools/call: every tool answers with _meta and citation URLs", async () => {

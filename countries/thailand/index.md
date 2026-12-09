@@ -1,7 +1,7 @@
 ---
 title: "Thailand: heat country snapshot"
 url: https://beattheheat.asia/countries/thailand/
-updated: 2026-12-07
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
@@ -495,6 +495,106 @@ Listing does not imply partnership, endorsement or ranking.
 - **[World Bank - Thailand urban-heat research ](https://www.worldbank.org/en/country/thailand)** Published Bangkok urban-heat assessment; no specific heat grant or finance eligibility inferred.
 
 Other snapshots: [Bangladesh](https://beattheheat.asia/countries/bangladesh/) · [India](https://beattheheat.asia/countries/india/) · [Indonesia](https://beattheheat.asia/countries/indonesia/) · [Nepal](https://beattheheat.asia/countries/nepal/) · [Philippines](https://beattheheat.asia/countries/philippines/) · [Sri Lanka](https://beattheheat.asia/countries/sri-lanka/) · [Solutions library](https://beattheheat.asia/solutions/)
+
+## Heat resilience, stage by stage
+
+Five questions a national heat plan answers, read from Common Shade's checked records for Thailand. Nothing here scores or ranks a country. Where a line reads "Not found in the sources read", it describes the records read, not the country.
+
+### 1. Know: How hot is it, and how hot could it get?
+
+Indicator | 1995-2014 (model reference) | 2040-2059, middle-of-the-road scenario (SSP2-4.5) |
+
+Days above 35 °C a year | 36.9 (30.7 to 43.4) | 66.1 (43.3 to 94.8) |
+Nights above 26 °C a year | 31.9 (21.2 to 44.1) | 93.8 (58.8 to 132.6) |
+Hottest day of the year | 38.7 °C (38.1 °C to 39.2 °C) | 40 °C (39 °C to 41 °C) |
+
+Averaged by the World Bank's Climate Change Knowledge Portal over the whole country, from the CMIP6 model ensemble: the median, with the 10th to 90th percentile across models in brackets. A national picture, not the figure for any city or district. Where the national met service publishes its own projections and thresholds, those come first; these figures are context. Source: [World Bank Climate Change Knowledge Portal](https://climateknowledgeportal.worldbank.org/) (CC BY 4.0). City grid cells: [Heat futures](https://beattheheat.asia/heat-futures/). El Niño is context for months-ahead preparation, never the trigger for local action. [El Niño and heat in Asia](https://beattheheat.asia/el-nino/).
+
+### 2. See: Where, and who, does heat reach?
+
+Afternoon heat for people in the covered cities, in the hottest month of 2025: estimated wet-bulb globe temperature (WBGT) and the Universal Thermal Climate Index (UTCI), the median and the highest afternoon hour (12:00 to 16:00).
+
+- [Bangkok](https://beattheheat.asia/cities/bangkok/), hottest month March: WBGT median 31.3 °C, highest 35 °C; UTCI median 44.6 °C, highest 49.3 °C.
+- [Chiang Mai](https://beattheheat.asia/cities/chiangmai/), hottest month April: WBGT median 31.1 °C, highest 34.6 °C; UTCI median 43.4 °C, highest 48.6 °C.
+
+What these figures are
+
+Estimates for a place from modelled weather (ERA5 reanalysis, through Open-Meteo) at each city's centre, in full sun: not a measurement and not any person's exposure. WBGT by the Liljegren method; UTCI from its published polynomial, with radiant temperature approximated. No heat-stress category is attached, and PET is not computed. Shade, indoor air and the work being done change what a person carries. [Weather data by Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0).
+
+Background figures on people (health, informal work, electricity, older people, urban share): [Open data feeds](https://beattheheat.asia/sources/open-data/).
+
+### 3. Protect: Who is warned, cared for and kept in income?
+
+Who is warned, cared for and kept in income, as the checked sources describe it.
+
+- **Heat warnings and thresholds** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
+
+Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [El Niño and the season ahead](https://beattheheat.asia/el-nino/) · [Official heat warnings (open data)](https://beattheheat.asia/sources/open-data/)
+
+- **Health system preparedness** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
+
+Intervention type, as SEforALL's guide groups them: Public good or social protection; Regulatory or institutional. Go further: [Heat, health and equity](https://beattheheat.asia/heat-health-and-equity/)
+
+- **Cooling centres and spaces** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
+
+Intervention type, as SEforALL's guide groups them: Public infrastructure; Public good or social protection. Go further: [Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)
+
+- **Cash and social protection in heat** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
+
+Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Who could help a household through a hot season](https://beattheheat.asia/social-protection/) · [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+
+- **Heat insurance and risk finance** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
+
+Intervention type, as SEforALL's guide groups them: Commercial, revenue-generating or cost-saving; Public good or social protection. Go further: [Heat insurance](https://beattheheat.asia/paying-when-heat-strikes/insurance/)
+
+### 4. Act and fund: Which levers exist, who holds them, and how does money reach them?
+
+The levers a national plan can pull, who holds each one, and how money reaches them.
+
+- **National heat plan or guideline** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
+
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Plan a response](https://beattheheat.asia/plan/)
+
+- **City and district heat action plans** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
+
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public good or social protection. Go further: [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) · [Plan a response](https://beattheheat.asia/plan/)
+
+- **Workplace heat rules** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
+
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
+
+- **National cooling plan** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
+
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+
+- **Appliance efficiency standards** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
+
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Commercial, revenue-generating or cost-saving. Go further: [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+
+- **Building codes** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
+
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Solutions library](https://beattheheat.asia/solutions/)
+
+- **Cool-surface, shade and greening standards** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
+
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public infrastructure. Go further: [Solutions library](https://beattheheat.asia/solutions/)
+
+- **Heat in public budgets and disaster funds** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
+
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Public finance and heat](https://beattheheat.asia/fund/public-finance/)
+
+- **Research funding on heat** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
+
+Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Heat Opportunities](https://beattheheat.asia/opportunities/)
+
+### 5. Learn: What is expected to change, and what was found?
+
+What each lever is expected to change comes from its own source; an evaluation, where one is found, is not proof of cause.
+
+- What is moving here: [the records Signals follows for Thailand](#sg-ctx-h).
+- An open question: Where a national heat plan names who holds each lever, do warnings turn into action faster than where holders are not named? [On the learning agenda](https://beattheheat.asia/evidence-map/#q-national-handoffs).
+
+[Turn this into budget lines: the national workbook](https://beattheheat.asia/plan/national/?country=thailand)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 

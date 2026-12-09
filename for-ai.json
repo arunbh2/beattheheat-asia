@@ -39,7 +39,7 @@
     "heatwaves": 10,
     "sources": 2747,
     "studies_graded": 173,
-    "learning_questions": 58,
+    "learning_questions": 59,
     "solutions": 131,
     "heat_action_plans_verified": 147,
     "schemes": 98,
@@ -67,7 +67,7 @@
     },
     {
       "title": "Gaps are marked, not filled.",
-      "text": "Where the research found nothing, the site says so, and 58 learning questions are listed as not yet answered. An honest \"nobody has measured this yet\" is more useful than a confident guess."
+      "text": "Where the research found nothing, the site says so, and 59 learning questions are listed as not yet answered. An honest \"nobody has measured this yet\" is more useful than a confident guess."
     },
     {
       "title": "It is open and light.",
@@ -429,6 +429,10 @@
       {
         "name": "list_city_water_pulse",
         "what": "the water pulse for every covered city, or one country's, alphabetical and never ranked, with citation and canonical_url"
+      },
+      {
+        "name": "get_country_scaffold",
+        "what": "heat resilience stage by stage for one covered country (projections, city heat stress, levers with their checked lines and who holds the next decision), or the list of countries; never a score"
       }
     ],
     "rest_routes": [
@@ -479,6 +483,10 @@
       {
         "route": "/v1/water/pulse.json",
         "what": "the daily water pulse for every covered city, figures only"
+      },
+      {
+        "route": "/v1/country-scaffold",
+        "what": "covered countries; /v1/country-scaffold/{id} for one country's records, stage by stage"
       },
       {
         "route": "/v1/openapi.json",

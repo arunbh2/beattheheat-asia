@@ -54,6 +54,8 @@ export function openapi(base: string = C.API) {
         q("kind", "Kind of document", { type: "string", enum: C.FINANCE_KINDS }),
         q("check", "checked or not confirmed", { type: "string", enum: ["checked", "not confirmed"] }),
         q("place", "Place code as in the lists, for example IN, BD, PH"), ...PAGE], "A page of documents, each with its link and check"),
+      "/v1/country-scaffold": op("listCountryScaffold", "Covered countries for the national heat resilience scaffold, alphabetical, with whether each has been read lever by lever", [], "Countries, each with its page"),
+      "/v1/country-scaffold/{id}": op("getCountryScaffold", "One country's checked records, stage by stage: projections, city heat stress, levers and finance questions", [{ name: "id", in: "path", required: true, description: "Country id, name or ISO3 code, for example india or BGD", schema: { type: "string" } }], "The country's record, with its page and workbook links", true),
       "/v1/system-lens-sources": op("searchSystemLensSources", "Documents read on the system lenses: the cooling trap, and food, seeds and cold chains", [
         q("q", "Words to match in the title, institution or place"),
         q("page", "The lens page", { type: "string", enum: C.LENS_PAGES }),

@@ -7225,6 +7225,49 @@
     "/heat-tools/"
    ],
    "links": []
-  }
+  },
+ {
+  "id": "g-national-scaffold",
+  "kind": "tool",
+  "root": "practical",
+  "added": "2026-12-09",
+  "pr": 459,
+  "title": "Heat resilience, stage by stage, for each country, and a workbook for budget lines",
+  "why": "Each country page now reads Common Shade's checked records in five stages, from knowing the hazard to learning, with India and Bangladesh read lever by lever and the holder of each next decision named where a source names one. A new workbook helps city and county teams turn a heat plan into budget lines: what kind of action each is, how ready it is, its capital and running costs, who does what and how it enters the budget.",
+  "places": [
+   "region"
+  ],
+  "people": [],
+  "topics": [],
+  "event": {
+   "what": "Feature published",
+   "date": "2026-12-09"
+  },
+  "review": "Each record shows only when the terms it rests on were found in its source; one line is held back until then. Country-average projections and city heat-stress estimates are labelled as modelled. Nothing scores, ranks or compares countries, and the workbook calculates no return on investment.",
+  "effort": {
+   "asked": "What would it take to show, for any country, how heat resilience moves from knowing the hazard to funded action, and to help a city team put its plan into a budget?",
+   "inbox": "data/inbox/2026-12-national-scaffold",
+   "open": "Lever-by-lever records for Indonesia, Nepal, the Philippines, Sri Lanka and Thailand; which agency holds each hand-off from warning to response."
+  },
+  "pages": [
+   [
+    "/plan/national/",
+    "National heat plan workbook"
+   ],
+   [
+    "/countries/india/",
+    "India"
+   ],
+   [
+    "/countries/bangladesh/",
+    "Bangladesh"
+   ]
+  ],
+  "action": [
+   "Open the workbook",
+   "/plan/national/"
+  ],
+  "links": []
+ }
  ]
 }

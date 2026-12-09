@@ -1,0 +1,516 @@
+{
+ "about": "Afternoon heat indices for people in each covered city, written by research/2026-12/national-scaffold/indices/cities.js. Do not edit by hand.",
+ "source": {
+  "name": "Open-Meteo Historical Weather API (ERA5 reanalysis)",
+  "url": "https://open-meteo.com/en/docs/historical-weather-api",
+  "licence": "CC BY 4.0",
+  "credit": "Weather data by Open-Meteo.com",
+  "retrieved": "2026-12-09"
+ },
+ "year": 2025,
+ "hours": "12:00 to 16:00 local time",
+ "method": "WBGT by the Liljegren method and UTCI from its published polynomial, with mean radiant temperature from the solved globe temperature (city-heat/heat-indices-core.js).",
+ "what": "Modelled weather for the grid cell at the city's centre, in full sun: an estimate for a place, not a measurement and not any person's exposure. Shade, indoor air and work change it.",
+ "cities": {
+  "singapore": {
+   "name": "Singapore",
+   "country": "Singapore",
+   "month": "May",
+   "mean_daily_max": 32.2,
+   "afternoon_hours": 155,
+   "air": {
+    "median": 31.4,
+    "highest": 34.1
+   },
+   "wbgt": {
+    "median": 31.5,
+    "highest": 35.3
+   },
+   "utci": {
+    "median": 42.6,
+    "highest": 47
+   },
+   "outside_fit": 0
+  },
+  "bangkok": {
+   "name": "Bangkok",
+   "country": "Thailand",
+   "month": "March",
+   "mean_daily_max": 35.3,
+   "afternoon_hours": 155,
+   "air": {
+    "median": 34.5,
+    "highest": 38.6
+   },
+   "wbgt": {
+    "median": 31.3,
+    "highest": 35
+   },
+   "utci": {
+    "median": 44.6,
+    "highest": 49.3
+   },
+   "outside_fit": 0
+  },
+  "hanoi": {
+   "name": "Hanoi",
+   "country": "Vietnam",
+   "month": "July",
+   "mean_daily_max": 32.7,
+   "afternoon_hours": 155,
+   "air": {
+    "median": 31.9,
+    "highest": 36
+   },
+   "wbgt": {
+    "median": 32.9,
+    "highest": 37.5
+   },
+   "utci": {
+    "median": 43.6,
+    "highest": 49.6
+   },
+   "outside_fit": 0
+  },
+  "manila": {
+   "name": "Manila",
+   "country": "Philippines",
+   "month": "April",
+   "mean_daily_max": 35,
+   "afternoon_hours": 150,
+   "air": {
+    "median": 34.5,
+    "highest": 36.9
+   },
+   "wbgt": {
+    "median": 31.7,
+    "highest": 34.8
+   },
+   "utci": {
+    "median": 45.3,
+    "highest": 47.7
+   },
+   "outside_fit": 0
+  },
+  "jakarta": {
+   "name": "Jakarta",
+   "country": "Indonesia",
+   "month": "October",
+   "mean_daily_max": 32.7,
+   "afternoon_hours": 155,
+   "air": {
+    "median": 31.7,
+    "highest": 36
+   },
+   "wbgt": {
+    "median": 30.5,
+    "highest": 34.3
+   },
+   "utci": {
+    "median": 41.2,
+    "highest": 47
+   },
+   "outside_fit": 0
+  },
+  "delhi": {
+   "name": "Delhi",
+   "country": "India",
+   "month": "April",
+   "mean_daily_max": 38.4,
+   "afternoon_hours": 150,
+   "air": {
+    "median": 38.2,
+    "highest": 41.6
+   },
+   "wbgt": {
+    "median": 28.7,
+    "highest": 34.2
+   },
+   "utci": {
+    "median": 45.6,
+    "highest": 50.3
+   },
+   "outside_fit": 0
+  },
+  "dhaka": {
+   "name": "Dhaka",
+   "country": "Bangladesh",
+   "month": "March",
+   "mean_daily_max": 34.5,
+   "afternoon_hours": 155,
+   "air": {
+    "median": 34,
+    "highest": 39
+   },
+   "wbgt": {
+    "median": 27.9,
+    "highest": 32
+   },
+   "utci": {
+    "median": 41.9,
+    "highest": 48
+   },
+   "outside_fit": 0
+  },
+  "kathmandu": {
+   "name": "Kathmandu",
+   "country": "Nepal",
+   "month": "July",
+   "mean_daily_max": 27.2,
+   "afternoon_hours": 155,
+   "air": {
+    "median": 25,
+    "highest": 28.2
+   },
+   "wbgt": {
+    "median": 27,
+    "highest": 30.5
+   },
+   "utci": {
+    "median": 34.6,
+    "highest": 40.8
+   },
+   "outside_fit": 0
+  },
+  "mumbai": {
+   "name": "Mumbai",
+   "country": "India",
+   "month": "March",
+   "mean_daily_max": 34.8,
+   "afternoon_hours": 155,
+   "air": {
+    "median": 33.7,
+    "highest": 39
+   },
+   "wbgt": {
+    "median": 28.8,
+    "highest": 33.3
+   },
+   "utci": {
+    "median": 42.9,
+    "highest": 49.4
+   },
+   "outside_fit": 0
+  },
+  "ahmedabad": {
+   "name": "Ahmedabad",
+   "country": "India",
+   "month": "April",
+   "mean_daily_max": 41.7,
+   "afternoon_hours": 150,
+   "air": {
+    "median": 40.7,
+    "highest": 44.1
+   },
+   "wbgt": {
+    "median": 30,
+    "highest": 34.4
+   },
+   "utci": {
+    "median": 49.6,
+    "highest": 53.3
+   },
+   "outside_fit": 0
+  },
+  "colombo": {
+   "name": "Colombo",
+   "country": "Sri Lanka",
+   "month": "February",
+   "mean_daily_max": 32.2,
+   "afternoon_hours": 140,
+   "air": {
+    "median": 30.8,
+    "highest": 35.4
+   },
+   "wbgt": {
+    "median": 29.6,
+    "highest": 35.5
+   },
+   "utci": {
+    "median": 40.7,
+    "highest": 47.1
+   },
+   "outside_fit": 0
+  },
+  "phnompenh": {
+   "name": "Phnom Penh",
+   "country": "Cambodia",
+   "month": "April",
+   "mean_daily_max": 34.7,
+   "afternoon_hours": 150,
+   "air": {
+    "median": 33.6,
+    "highest": 37.6
+   },
+   "wbgt": {
+    "median": 31.9,
+    "highest": 34.9
+   },
+   "utci": {
+    "median": 44.8,
+    "highest": 49
+   },
+   "outside_fit": 0
+  },
+  "kolkata": {
+   "name": "Kolkata",
+   "country": "India",
+   "month": "April",
+   "mean_daily_max": 35.8,
+   "afternoon_hours": 150,
+   "air": {
+    "median": 34.8,
+    "highest": 42.1
+   },
+   "wbgt": {
+    "median": 30.9,
+    "highest": 35.1
+   },
+   "utci": {
+    "median": 42.6,
+    "highest": 52.4
+   },
+   "outside_fit": 0
+  },
+  "chennai": {
+   "name": "Chennai",
+   "country": "India",
+   "month": "June",
+   "mean_daily_max": 36.9,
+   "afternoon_hours": 150,
+   "air": {
+    "median": 35.5,
+    "highest": 39.7
+   },
+   "wbgt": {
+    "median": 31.5,
+    "highest": 36.7
+   },
+   "utci": {
+    "median": 44.3,
+    "highest": 50
+   },
+   "outside_fit": 0
+  },
+  "hyderabad": {
+   "name": "Hyderabad",
+   "country": "India",
+   "month": "April",
+   "mean_daily_max": 36.1,
+   "afternoon_hours": 150,
+   "air": {
+    "median": 36.2,
+    "highest": 38.7
+   },
+   "wbgt": {
+    "median": 29.6,
+    "highest": 33.8
+   },
+   "utci": {
+    "median": 44.5,
+    "highest": 48.7
+   },
+   "outside_fit": 0
+  },
+  "bengaluru": {
+   "name": "Bengaluru",
+   "country": "India",
+   "month": "April",
+   "mean_daily_max": 33.7,
+   "afternoon_hours": 150,
+   "air": {
+    "median": 33.2,
+    "highest": 36.2
+   },
+   "wbgt": {
+    "median": 27.2,
+    "highest": 32.9
+   },
+   "utci": {
+    "median": 42,
+    "highest": 46.5
+   },
+   "outside_fit": 0
+  },
+  "bhubaneswar": {
+   "name": "Bhubaneswar",
+   "country": "India",
+   "month": "April",
+   "mean_daily_max": 36.1,
+   "afternoon_hours": 150,
+   "air": {
+    "median": 34.6,
+    "highest": 39.6
+   },
+   "wbgt": {
+    "median": 30.8,
+    "highest": 35
+   },
+   "utci": {
+    "median": 43,
+    "highest": 52.1
+   },
+   "outside_fit": 0
+  },
+  "hochiminh": {
+   "name": "Ho Chi Minh City",
+   "country": "Vietnam",
+   "month": "March",
+   "mean_daily_max": 35.5,
+   "afternoon_hours": 155,
+   "air": {
+    "median": 34.9,
+    "highest": 37.1
+   },
+   "wbgt": {
+    "median": 31,
+    "highest": 34.7
+   },
+   "utci": {
+    "median": 45.2,
+    "highest": 48.3
+   },
+   "outside_fit": 0
+  },
+  "chattogram": {
+   "name": "Chattogram",
+   "country": "Bangladesh",
+   "month": "April",
+   "mean_daily_max": 32.1,
+   "afternoon_hours": 150,
+   "air": {
+    "median": 31.6,
+    "highest": 35
+   },
+   "wbgt": {
+    "median": 30,
+    "highest": 32.9
+   },
+   "utci": {
+    "median": 40.4,
+    "highest": 46.3
+   },
+   "outside_fit": 0
+  },
+  "surabaya": {
+   "name": "Surabaya",
+   "country": "Indonesia",
+   "month": "October",
+   "mean_daily_max": 32.7,
+   "afternoon_hours": 155,
+   "air": {
+    "median": 32.3,
+    "highest": 35.3
+   },
+   "wbgt": {
+    "median": 29.9,
+    "highest": 32.8
+   },
+   "utci": {
+    "median": 41.7,
+    "highest": 46.9
+   },
+   "outside_fit": 0
+  },
+  "quezoncity": {
+   "name": "Quezon City",
+   "country": "Philippines",
+   "month": "April",
+   "mean_daily_max": 35.8,
+   "afternoon_hours": 150,
+   "air": {
+    "median": 35.5,
+    "highest": 37.7
+   },
+   "wbgt": {
+    "median": 32,
+    "highest": 35.5
+   },
+   "utci": {
+    "median": 45.8,
+    "highest": 48.7
+   },
+   "outside_fit": 0
+  },
+  "chiangmai": {
+   "name": "Chiang Mai",
+   "country": "Thailand",
+   "month": "April",
+   "mean_daily_max": 34.1,
+   "afternoon_hours": 150,
+   "air": {
+    "median": 33.3,
+    "highest": 37.7
+   },
+   "wbgt": {
+    "median": 31.1,
+    "highest": 34.6
+   },
+   "utci": {
+    "median": 43.4,
+    "highest": 48.6
+   },
+   "outside_fit": 0
+  },
+  "akola": {
+   "name": "Akola",
+   "country": "India",
+   "month": "April",
+   "mean_daily_max": 40.4,
+   "afternoon_hours": 150,
+   "air": {
+    "median": 40.3,
+    "highest": 42.5
+   },
+   "wbgt": {
+    "median": 29.2,
+    "highest": 32.8
+   },
+   "utci": {
+    "median": 48.8,
+    "highest": 52.7
+   },
+   "outside_fit": 0
+  },
+  "nanded": {
+   "name": "Nanded",
+   "country": "India",
+   "month": "April",
+   "mean_daily_max": 40.3,
+   "afternoon_hours": 150,
+   "air": {
+    "median": 40.1,
+    "highest": 43.3
+   },
+   "wbgt": {
+    "median": 29.8,
+    "highest": 35.1
+   },
+   "utci": {
+    "median": 48.3,
+    "highest": 52.7
+   },
+   "outside_fit": 0
+  },
+  "jalgaon": {
+   "name": "Jalgaon",
+   "country": "India",
+   "month": "April",
+   "mean_daily_max": 41,
+   "afternoon_hours": 150,
+   "air": {
+    "median": 40.9,
+    "highest": 42.9
+   },
+   "wbgt": {
+    "median": 29.7,
+    "highest": 34.9
+   },
+   "utci": {
+    "median": 49.3,
+    "highest": 52.4
+   },
+   "outside_fit": 0
+  }
+ }
+}
