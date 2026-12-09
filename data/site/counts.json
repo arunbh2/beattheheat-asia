@@ -6,7 +6,7 @@
  "conditionQuestions": 24,
  "countries": 7,
  "funders": 78,
- "fundingOpen": 5,
+ "fundingOpen": 4,
  "fundingProgrammes": 29,
  "fundingTraced": 52,
  "glossaryFilms": 85,
@@ -26,13 +26,13 @@
  "mediaArticles": 71,
  "mediaLanguages": 10,
  "mediaRecords": 101,
- "newsSources": 202,
+ "newsSources": 203,
  "organisations": 376,
  "programmes": 24,
  "schemes": 98,
  "solutions": 131,
- "sources": 2722,
+ "sources": 2723,
  "spCountries": 6,
  "spSchemes": 55,
- "studies": 162
+ "studies": 163
 }

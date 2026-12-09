@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Jakarta: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/jakarta/
-updated: 2026-12-07
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
@@ -140,13 +140,13 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 205.4 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 30.6 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- **Rain in the last 30 days:** 215.3 mm Modelled for one point; showers vary from street to street.
+- **Reference evapotranspiration, last 7 days:** 29.8 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
 - **Highest vapour pressure deficit, last 7 days:** 3.1 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
-- **Soil moisture in the top metre:** 0.224 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** 4.42 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
+- **Soil moisture in the top metre:** 0.233 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- **River flow at the nearest model river cell:** 7.47 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 6 December 2026; soil moisture for 6 December 2026 (it is published a few days behind); river flow for 7 December 2026.
+Weather to 7 December 2026; soil moisture for 7 December 2026 (it is published a few days behind); river flow for 8 December 2026.
 
 What these figures are not
 

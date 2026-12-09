@@ -1,7 +1,7 @@
 ---
 title: "India: heat country snapshot"
 url: https://beattheheat.asia/countries/india/
-updated: 2026-12-07
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
@@ -611,6 +611,7 @@ On the page: [1 more line](https://beattheheat.asia/understand/corporate-esg/)
 
 - [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
 - India brought its four labour codes into force on 21 November 2025, among them the Occupational Safety, Health and Working Conditions Code, 2020. Source: [Press Information Bureau, Ministry of Labour and Employment, India, 2025](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192463)
+- An assessment for GIZ India with ADRA India describes an NDMA advisory for informal and gig workers (29 July 2025) that suggests suspending mandatory work hours from 11 am to 4 pm, shorter shifts with cooling breaks and opting out of shifts without penalty; riders interviewed said implementation varies across platforms. Source: [GIZ India with ADRA India (Integrated Climate Risk Management in India project), 2026](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf)
 
 - [Public finance and procurement](https://beattheheat.asia/fund/public-finance/)
 - India, Sixteenth Finance Commission, 2026 to 2031: Recommends adding heatwaves and lightning to the national list of disasters. Source: [Sixteenth Finance Commission, Government of India, 2026](https://www.indiabudget.gov.in/doc/16fcvol1.pdf)

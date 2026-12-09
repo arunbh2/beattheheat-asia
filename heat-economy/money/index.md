@@ -1,7 +1,7 @@
 ---
 title: "Funding and support for protection from heat"
 url: https://beattheheat.asia/heat-economy/money/
-updated: 2026-12-06
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
@@ -22,7 +22,7 @@ The funding landscape and how each programme can be reached, open calls and care
 
 Who funds work relevant to extreme heat in South and Southeast Asia, through which programmes, and how each can be reached. A funder is not an open call: most of these programmes are not accepting applications today, and several are reached only through an accredited entity, a government nomination, a consortium or an invitation.
 
-[Open calls and tenders5 verified open now, with the archive of earlier rounds](https://beattheheat.asia/opportunities/?view=funding)
+[Open calls and tenders4 verified open now, with the archive of earlier rounds](https://beattheheat.asia/opportunities/?view=funding)
 [Careers18 listings, 10 verified open](https://beattheheat.asia/opportunities/?view=jobs)
 [What needs funding?Where this dataset has verified support, and where it has little](#needs)
 
@@ -564,7 +564,7 @@ Scaling and replication, Pilots and demonstrations
 
 #### Calls and rounds
 
-- [Nexa Lighthouse: Transition to Scale funding for climate and health innovation in Asia and the Pacific](https://beattheheat.asia/opportunities/opp-gcc-nexa-lighthouse-2026/) · Open
+- [Nexa Lighthouse: Transition to Scale funding for climate and health innovation in Asia and the Pacific](https://beattheheat.asia/opportunities/opp-gcc-nexa-lighthouse-2026/) · Closed
 
 Health and equity reach
 

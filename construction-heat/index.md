@@ -1,7 +1,7 @@
 ---
 title: "Heat on construction sites"
 url: https://beattheheat.asia/construction-heat/
-updated: 2026-12-07
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
@@ -434,7 +434,7 @@ How it works, when it fits, and its evidence
 
 #### Paid rest breaks that grow with the heat
 
-A rule or official guidance Review of studies
+A rule or official guidance Review of studies Study of the harm, not of this measure
 
 **Addresses:** Working without recovery through the hottest hours.
 
@@ -461,6 +461,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **A rule or official guidance.** Singapore's rules for outdoor work require a minimum rest break of 10 minutes every hour at the highest heat level, and treat rest breaks as paid working hours. [Ministry of Manpower, Singapore, 2026](https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work/faqs-on-heat-stress-measures-for-outdoor-work)
 - **Review of studies.** A systematic review of heat stress prevention in construction found cooling vests, work-rest schedules and hydration among the most studied controls. [International Journal of Environmental Research and Public Health, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11675740/)
+- **Study of the harm, not of this measure.** Construction workers in Delhi said they keep working through heat illness because rest costs the day's earnings, and asked for wage support on extreme heat days. [GIZ India with ADRA India (Integrated Climate Risk Management in India project), 2026](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf)
 - Rules set rest breaks; how fully they are taken on sites, and their effect on illness, is little measured in the sources checked.
 
 **Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
@@ -477,7 +478,7 @@ Cool water close to the work, toilets people can use, and shade to recover in.
 
 #### Cool drinking water close to every working level
 
-A rule or official guidance Study of the harm, not of this measure
+A rule or official guidance Study of the harm, not of this measure Study of the harm, not of this measure
 
 **Addresses:** Long walks or climbs for water, and warm tanks in the sun.
 
@@ -504,6 +505,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **A rule or official guidance.** From 1 December 2026, Singapore's enhanced heat stress measures for outdoor work include drinking water near work areas. [Ministry of Manpower, Singapore, 2026](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework)
 - **Study of the harm, not of this measure.** A review of Nepali migrant workers abroad found that limited access to water and toilets led to deliberate fluid restriction, to keep up output and avoid losing wages. [Review article (PMC), 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13249586/)
+- **Study of the harm, not of this measure.** In Delhi, construction workers described paying for each use of a public toilet, with a further charge to bathe, and women workers drinking less to avoid the cost of toilet visits. [GIZ India with ADRA India (Integrated Climate Risk Management in India project), 2026](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf)
 - Water is required in rules and its absence is documented; its effect on illness on Asian sites was not found in the sources checked.
 
 **Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
@@ -554,7 +556,7 @@ How it works, when it fits, and its evidence
 
 #### Shaded, ventilated rest areas
 
-Study of the harm, not of this measure
+Study of the harm, not of this measure Study of the harm, not of this measure
 
 **Addresses:** Breaks taken in the sun, or no place to sit.
 
@@ -580,6 +582,7 @@ How it works, when it fits, and its evidence
 
 **Evidence**:
 - **Study of the harm, not of this measure.** Construction workers in a study in Gujarat said they coped by sprinkling their face with water and resting in the shade, and noted a site restroom with no fan. [Indian Journal of Occupational and Environmental Medicine, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4765254/)
+- **Study of the harm, not of this measure.** At labour chowks in north Delhi, construction workers said there were no shaded rest areas with drinking water. [GIZ India with ADRA India (Integrated Climate Risk Management in India project), 2026](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf)
 - Workers report resting in the shade to cope; no evaluation of rest areas on sites was found in the sources checked.
 
 **Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
@@ -946,7 +949,7 @@ Write heat into contracts, register workers for welfare, and protect pay.
 
 #### Registration with construction welfare boards
 
-Field report from sites
+Field report from sites Study of the harm, not of this measure
 
 **Addresses:** Workers missing out on welfare and support they could claim.
 
@@ -972,6 +975,7 @@ How it works, when it fits, and its evidence
 
 **Evidence**:
 - **Field report from sites.** In India, a cess on construction funds welfare boards for construction workers; a 2024 report found nearly half of the cess funds unused. [Business Standard, 2024](https://business-standard.com/economy/news/nearly-50-of-construction-workers-welfare-cess-funds-unutilised-124102901356_1.html)
+- **Study of the harm, not of this measure.** Many construction workers in Delhi had no labour card, and few women held one; applying or renewing could cost a daily wage earner far more than the official fees. [GIZ India with ADRA India (Integrated Climate Risk Management in India project), 2026](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf)
 - Reporting shows cess funds unused; whether boards fund heat protection was not found in the sources checked.
 
 **Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
@@ -1127,6 +1131,7 @@ Source | Kind | Geography | Statements |
 [Business Standard: Nearly 50% of construction workers' welfare cess funds unutilised (2024)](https://business-standard.com/economy/news/nearly-50-of-construction-workers-welfare-cess-funds-unutilised-124102901356_1.html) | news report | India | 1 |
 [Meta-analysis (PMC): Heat exposure and productivity loss among construction workers: a meta-analysis (2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11583663/) | review | Global | 1 |
 [International Journal of Environmental Research and Public Health: Heat Stress Prevention in Construction: A Systematic Review and Meta-Analysis of Risk Factors and Control Strategies (2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11675740/) | review | Global | 1 |
+[GIZ India with ADRA India (Integrated Climate Risk Management in India project): Landscape Assessment and Gap Analysis for Heatwave Management (2026)](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf) | field | India | 4 |
 
 Found something we missed, or tried one of these measures on a site? [Tell us through the join form](https://beattheheat.asia/join/).
 

@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Hyderabad: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/hyderabad/
-updated: 2026-12-07
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
@@ -141,13 +141,13 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 6.5 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 25.5 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- **Rain in the last 30 days:** 6.2 mm Modelled for one point; showers vary from street to street.
+- **Reference evapotranspiration, last 7 days:** 26.3 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
 - **Highest vapour pressure deficit, last 7 days:** 2.83 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
-- **Soil moisture in the top metre:** 0.189 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** 7.53 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
+- **Soil moisture in the top metre:** 0.188 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- **River flow at the nearest model river cell:** 7.51 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 6 December 2026; soil moisture for 6 December 2026 (it is published a few days behind); river flow for 7 December 2026.
+Weather to 7 December 2026; soil moisture for 7 December 2026 (it is published a few days behind); river flow for 8 December 2026.
 
 What these figures are not
 

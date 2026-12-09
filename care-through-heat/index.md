@@ -1,7 +1,7 @@
 ---
 title: "Care that continues through heat"
 url: https://beattheheat.asia/care-through-heat/
-updated: 2026-11-30
+updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
@@ -25,6 +25,10 @@ Heat adds care: a child home from a closed school, an older relative who needs c
 - Study After emergency staff in four Karachi hospitals were trained to recognise heat illness, they diagnosed it more often and cooled patients more; the study shows changed practice, not fewer deaths. (Measured result) [BMC Emergency Medicine](https://pmc.ncbi.nlm.nih.gov/articles/PMC9890699/), 2023
 - Study After a district-wide training in Andhra Pradesh, frontline health workers recognised early signs of heat illness far more often; knowledge was measured, not care. (Measured result) [BMJ Public Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC13331097/), 2026
 - Study Across 42 low- and middle-income countries, drought and extreme heat were associated with more reported partner violence against women. (Observational association, not proof of cause) [JAMA Network Open](https://pmc.ncbi.nlm.nih.gov/articles/PMC12368687/), 2025
+- Field assessment (focus groups and interviews) In Amravati district, ASHA workers said they had not had formal training on heatwaves, including recognising symptoms and first aid, and were not familiar with the state's heat action plan; one supervisor described fainting from heat on her way back from a meeting. (What participants reported) [GIZ India with ADRA India (Integrated Climate Risk Management in India project)](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf), 2026
+- Field assessment (focus groups and interviews) Anganwadi workers described tin-roofed centres made hotter by frequent power cuts; on-grid solar panels stopped working after damage by monkeys, some parents held children back, and some workers took prepared food to children's homes. (What participants reported) [GIZ India with ADRA India (Integrated Climate Risk Management in India project)](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf), 2026
+- Field assessment (focus groups and interviews) Sub-centres were often closed by the time farm workers came back from the fields, and heat illness treated as outpatient care meant out-of-pocket costs, even for holders of an Ayushman (PM-JAY) card. (What participants reported) [GIZ India with ADRA India (Integrated Climate Risk Management in India project)](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf), 2026
+- Field assessment (focus groups and interviews) Power cuts during heatwaves left equipment at rural sub-health centres unusable, as they had no adequate power backup at the time of the assessment. (What participants reported) [GIZ India with ADRA India (Integrated Climate Risk Management in India project)](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf), 2026
 
 Each line says what kind of evidence it is. Guidance recommends; a study observes; a report describes what an organisation did. None of them alone shows that a measure improved health.
 
