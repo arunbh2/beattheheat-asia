@@ -15,7 +15,7 @@ function sources() {
   return [...T.SOURCES.map(s => s.id), ...T.EARLIER].map(id => {
     const s = T.SOURCES.find(x => x.id === id), g = G.get(id) || {};
     const ok = G.found(id, need[id] || []);
-    return { id, title: (s && s.title) || g.title || id, publisher: (s && s.publisher) || g.publisher || "", year: (s && s.year) || g.year || "", kind: (s && s.kind) || g.kind || "", url: g.url || (s && s.url), ok };
+    return { id, title: (s && s.title) || g.title || id, publisher: (s && s.publisher) || g.publisher || "", year: (s && s.year) || g.year || "", kind: (s && s.kind) || g.kind || "", url: (s && s.read) || g.url || (s && s.url), ok };
   });
 }
 

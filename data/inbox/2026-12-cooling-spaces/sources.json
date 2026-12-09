@@ -22,7 +22,7 @@
   "publisher": "Environmental Health Perspectives",
   "year": 2023,
   "kind": "Research summary of a national study in Japan",
-  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10361253/",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10361253/fullTextXML",
   "expect": [
    "national all-cause mortality increased by 9%",
    "controlling for daily mean temperature"
@@ -220,7 +220,7 @@
   "publisher": "CDC Morbidity and Mortality Weekly Report",
   "year": 2025,
   "kind": "Public health survey",
-  "url": "https://www.cdc.gov/mmwr/volumes/74/wr/mm7414a4.htm",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12021073/fullTextXML",
   "expect": [
    "Lack of transportation to centers was the most common barrier to use",
    "There is nowhere to store my belongings"
@@ -350,7 +350,7 @@
   "publisher": "Occupational and Environmental Medicine",
   "year": 2025,
   "kind": "Peer-reviewed intervention cohort",
-  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12421119/",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12421119/fullTextXML",
   "expect": [
    "1044 workers were followed",
    "progressively longer and more frequent rest periods with improved access to shade and hydration",

@@ -19,6 +19,7 @@ Lesson 1
 
 The obvious question is where to put cool rooms. The more useful one: how does a person with no cooling at home get enough cool hours for their body during a heatwave, especially at night, without losing income, care duties or safety?
 
+- In a laboratory heatwave, older adults who took a two-hour cool break ended it with a core temperature 0.8 °C lower than those who did not. Within two hours of going back into 40 °C, their core temperature had climbed to the same level again: powerful but short-lived relief. [Environmental Health Perspectives, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10234499/)
 - A cooling centre is more than the room. The Solutions library describes it as an intervention that "includes access, operating hours, outreach and onward support, not just an air conditioner." [Public cooling centre, in the Solutions library](https://beattheheat.asia/solutions/#active_public_cooling_centre)
 - Using a cool place depends on other things: water, toilets and privacy, income that does not stop, time to rest at work, secure tenure, who does the care work, hearing about heat in time and the clothing people are expected to wear. [What lets people use a practice](https://beattheheat.asia/living-knowledge/conditions/)
 
@@ -32,7 +33,24 @@ Lesson 2
 
 Most cooling centres keep the hours of the building they sit in. A few cities have started to open at night.
 
-The sources for this lesson are still being checked.
+When cool places open, across 24 hours
+
+- **Bangkok cooling centres** 10:00 to 15:00; 2026 season
+
+- **Seoul heat shelters** 9:00 to 18:00, to 21:00; weekdays; to 21:00 in a warning
+
+- **Hong Kong heat shelters** to 8:00, 22:30; bedding overnight in a warning
+
+06:0012:0018:0024:00
+
+Open · Longer hours in a heat warning · Night, from 21:00 to 6:00
+
+- Bangkok opened its cooling centres in 50 districts from mid-March to April 2026, between 10:00 and 15:00, the hours when the heat index was expected to peak. [Thailand Public Relations Department, 2026](https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/483306)
+- Seoul's heat shelters open on weekdays from 9:00 to 18:00, stay open until 21:00 during a heatwave warning, and also open at weekends. [Seoul Metropolitan Government Media Hub, 2022](https://mediahub.seoul.go.kr/archives/2005076)
+- On one hot Sunday in 2026, only 869 of Seoul's 4,035 registered heat shelters were open (21.5 percent). Shelters keep the schedules of the buildings that house them, and most are senior centres that admit only registered members. [The Herald Business, 2026](https://biz.heraldcorp.com/article/10833459)
+- Hong Kong's temporary heat shelters stay open while the Very Hot Weather Warning is in force. From 10.30 pm to 8 am they provide bedding and a place to sleep, with duty attendants on hand. [Hong Kong Home Affairs Department, 2026](https://www.info.gov.hk/gia/general/202607/12/P2026071200472.htm)
+- People interviewed in Vancouver named the night as the gap: centres closed at nine in the evening, just as their homes became unbearable. [Environmental Research: Health, 2025](https://heathealth.info/wp-content/uploads/Yoon_2025_Environ._Res.__Health_3_015011.pdf)
+- The same study heard concerns about safety, hygiene, stigma and lack of information, alongside transport. [Environmental Research: Health, 2025](https://heathealth.info/wp-content/uploads/Yoon_2025_Environ._Res.__Health_3_015011.pdf)
 
 Lesson 3
 
@@ -40,7 +58,17 @@ Lesson 3
 
 Hot nights add deaths of their own, and informal homes hold their heat after dark. The night lever is mostly at home, with a staffed bed for people who have no home to cool.
 
-The sources for this lesson are still being checked.
+- A study of Ahmedabad from 1987 to 2017 found mortality rising sharply once the daytime maximum reached 42 °C and the night-time minimum reached 28 °C: both had adverse effects. [Scroll, 2023](https://scroll.in/article/1049927/summer-nights-were-no-longer-as-cool-as-they-used-to-be-and-that-can-have-deadly-health-effects)
+- Inside informal homes measured in Nairobi and Dar es Salaam, temperatures ran up to 9 °C above outside, with heat and humidity highest at night. The dwellings did not cool down, even during the night. [IIED, 2026](https://www.iied.org/sites/default/files/pdfs/2026-02/22697iied.pdf)
+- In dense informal neighbourhoods in South Asia, exposure tends to rise at night compared with green, open and wealthier neighbourhoods. [Wageningen University and Research, 2022](https://edepot.wur.nl/577707)
+- Seoul's districts run a night refuge in July and August for older people and low-income residents at risk of heat illness, used during heat warnings and reached by applying at the local community centre. [Seoul Metropolitan Government Media Hub, 2022](https://mediahub.seoul.go.kr/archives/2005076)
+- One Seoul district reported 285 overnight stays for older residents through its night programme in a season. [Asia Economy, 2026](https://view.asiae.co.kr/en/article/2026072807531043764)
+- In 2026 Hong Kong's shelters added stronger cooling and ventilation, easier drinking water, personal cooling items, more comfortable rest areas and an improved women's area. [Hong Kong Home Affairs Department, 2026](https://www.info.gov.hk/gia/general/202607/01/P2026070100531.htm)
+- Delhi's heat action plan provides that "night shelters stay open all day for the migratory population during a heat alert". [Newslaundry, 2025](https://www.newslaundry.com/2025/04/25/good-measures-poor-implementation-no-legal-teeth-can-delhis-heat-action-plan-face-the-heat)
+- Reporters found Delhi night shelters built with tin roofs that trap heat inside, where fans and coolers fail to cool the rooms. [Down To Earth, 2024](https://www.downtoearth.org.in/amp/story/governance/delhis-night-shelters-fail-to-bring-respite-to-homeless-as-heatwaves-now-make-way-for-deadlier-humid-heat)
+- In Ahmedabad homes, solar-reflective paint on a tin roof kept indoor air about 1 °C cooler than an uncoated tin roof: a help, not a cure. [Indian Journal of Occupational and Environmental Medicine, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/)
+- In a chamber at 36 °C and 45% humidity, older adults' core temperature was the same with or without an electric fan. [Griffith University (on a 2024 JAMA trial), 2025](https://www.sciencedaily.com/releases/2025/01/250131110453.htm)
+- A water-soaked t-shirt, without a fan, eased heat strain in older people in hot and moderately humid conditions. [Journal of Applied Physiology, 2020](https://doi.org/10.1152/japplphysiol.00786.2019)
 
 Lesson 4
 
@@ -49,6 +77,14 @@ Lesson 4
 A fixed centre asks workers for what they cannot give. Shade and rest brought to the work, and money for the pause, have stronger support.
 
 - After the 2025 heatwave, 90 per cent of street vendors surveyed in Delhi cut their working hours. None of the 17 markets surveyed had a municipal water point, and borrowing among vendors doubled. [Down To Earth, 2026](https://www.downtoearth.org.in/governance/heatwave-cuts-working-hours-for-90-per-cent-of-delhi-street-vendors-survey-finds)
+- In Delhi's vending zones, heat protection (shade, water and rest spaces) is absent from planning. [WIEGO, 2026](https://www.wiego.org/wp-content/uploads/2026/02/WIEGO-Policy-Brief-34.pdf)
+- When they are not serving customers, vendors take refuge in whatever shade they can find, preferably under trees. [Greenpeace India and the National Hawkers Federation, 2024](https://greenpeace.org/static/planet4-india-stateless/2024/06/09966a5b-heat-havoc_website_use.pdf)
+- A 2026 audit of Delhi's heat action plan found that its relief assumes a worker can stop, travel to a listed place, wait and return, and that almost no one it aims to protect can do this. Of 70 workers interviewed, 68 had received no protective equipment from the state. [The Leaflet, 2026](https://theleaflet.in/amp/story/governance-and-policy/auditing-delhis-heat-action-plan-a-ground-study-part-ii)
+- Simulations of rest shelters for outdoor workers in Jodhpur found that natural ventilation and ceiling fans each cut overheating danger hours by about a fifth (22% and 21%). Combined packages lowered indoor WBGT by 8 to 10 °C. [Building Simulation, 2025](https://eta-publications.lbl.gov/publications/evaluating-indoor-thermal-resilience)
+- A cooling station built in a heat-vulnerable ward of Jodhpur averaged about 8 °C below outdoor air during peak hours in April 2024, and was 12 °C cooler at the hottest reading. [NRDC, 2024](https://www.nrdc.org/bio/vijay-limaye/jodhpur-india-unveils-its-first-net-zero-cooling-station)
+- A shelter designed with outdoor workers in Bengaluru costs about US$175, holds up to four people, mounts on an outdoor wall and can be carried on a small motor vehicle. [Associated Press, 2025](https://www.ksat.com/health/2025/06/07/how-an-innovative-portable-shelter-could-help-indias-outdoor-workers-beat-the-heat/)
+- In Bengaluru, a pilot team audited Indira canteens, public schools, anganwadis, ward offices and sanitation workers' mustering points as places that could become cooling centres for outdoor workers. [Citizen Matters, 2025](https://citizenmatters.in/cooling-kits-help-bengaluru-workers-combat-heat-stress/)
+- SEWA's first heat insurance year paid nothing. In 2024, insurance triggers were met for 46,339 members, 93 per cent of those enrolled. SEWA's own conclusion: insurance alone cannot meet the risks informal workers face. [International Labour Organization, 2026](https://social-justice-coalition.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final%20-%20ILO%20Case%20Study%20.pdf)
 - Its trigger was set as a percentile for each of the 23 places covered, so it follows each place's own climate. [Swiss Re, 2024](https://www.swissre.com/our-business/public-sector-solutions/insights/parametric-structure-for-sewa-in-south-east-asia.html)
 
 Lesson 5
@@ -537,7 +573,10 @@ Go further: [Who could help a household](https://beattheheat.asia/social-protect
 
 Parks, temples, water points and camps can join indoor centres into a network of lighter refuges.
 
-The sources for this lesson are still being checked.
+- Bangkok counted more than 59,000 visits in its cooling centres' first two weeks. Beyond 313 indoor centres, it set up 272 heat relief points in public parks, 15-minute parks and temples. [Nation Thailand, 2026](https://www.nationthailand.com/thailand/bangkok/40064738)
+- The same network counted more than 2,800 drinking-water stations. [Nation Thailand, 2026](https://www.nationthailand.com/thailand/bangkok/40063410)
+- Karachi set up 77 heatwave relief centres and camps in 2024. [The Express Tribune, 2024](https://tribune.com.pk/story/2474100/entertainment)
+- Barcelona's climate shelters serve as refuges from heat in summer and cold in winter, and most are open all year round, so they are familiar places before a heatwave arrives. [Barcelona City Council, 2026](https://www.barcelona.cat/barcelona-pel-clima/en/specific-actions/climate-shelters-network)
 
 ## Two pilots to propose
 
@@ -592,40 +631,40 @@ Read beside this: [Cooling options by place](https://beattheheat.asia/cooling-op
 
 ## Sources, checked one by one
 
-A source is linked once it opened and the words its lines rest on were found there. 2 of 34 are checked so far.
+A source is linked once it opened and the words its lines rest on were found there. 30 of 34 are checked so far.
 
-- Cooling Centers and Heat Waves: Can Current Data Inform Guidance? Environmental Health Perspectives · 2023 · Peer-reviewed commentary on a laboratory trial · Not yet confirmed
+- [Cooling Centers and Heat Waves: Can Current Data Inform Guidance?](https://pmc.ncbi.nlm.nih.gov/articles/PMC10234499/) Environmental Health Perspectives · 2023 · Peer-reviewed commentary on a laboratory trial · Opened and checked
 - No Reprieve: Extreme Heat at Night Contributes to Heat Wave Mortality Environmental Health Perspectives · 2023 · Research summary of a national study in Japan · Not yet confirmed
-- Summer nights were no longer as cool as they used to be Scroll · 2023 · News report citing an Ahmedabad mortality study · Not yet confirmed
-- Heat inside informal settlement dwellings (pilot study) IIED · 2026 · Research pilot with indoor measurements · Not yet confirmed
-- Heat exposure in informal settlements Wageningen University and Research · 2022 · Research paper · Not yet confirmed
-- Temporary heat shelters open Hong Kong Home Affairs Department · 2026 · Government notice · Not yet confirmed
-- Temporary heat shelters open (with 2026 service enhancements) Hong Kong Home Affairs Department · 2026 · Government notice · Not yet confirmed
-- Heat shelters by day, safe lodging on tropical nights Seoul Metropolitan Government Media Hub · 2022 · City government news · Not yet confirmed
-- Eight in ten Seoul heat shelters closed on a Sunday The Herald Business · 2026 · News investigation · Not yet confirmed
-- Gangseo District to operate 161 senior heat shelters Asia Economy · 2026 · News report of district figures · Not yet confirmed
-- Bangkok to open 250+ cooling centers during peak heat season Thailand Public Relations Department · 2026 · Government news · Not yet confirmed
-- Bangkok cooling centres draw 59,000 visits in two weeks, says BMA Nation Thailand · 2026 · News report of city figures · Not yet confirmed
-- Bangkok deploying cooling spots as summer heat intensifies Nation Thailand · 2026 · News report · Not yet confirmed
-- Staying cool: experiences and challenges using cooling centres in Metro Vancouver Environmental Research: Health · 2025 · Peer-reviewed interview study · Not yet confirmed
+- [Summer nights were no longer as cool as they used to be](https://scroll.in/article/1049927/summer-nights-were-no-longer-as-cool-as-they-used-to-be-and-that-can-have-deadly-health-effects) Scroll · 2023 · News report citing an Ahmedabad mortality study · Opened and checked
+- [Heat inside informal settlement dwellings (pilot study)](https://www.iied.org/sites/default/files/pdfs/2026-02/22697iied.pdf) IIED · 2026 · Research pilot with indoor measurements · Opened and checked
+- [Heat exposure in informal settlements](https://edepot.wur.nl/577707) Wageningen University and Research · 2022 · Research paper · Opened and checked
+- [Temporary heat shelters open](https://www.info.gov.hk/gia/general/202607/12/P2026071200472.htm) Hong Kong Home Affairs Department · 2026 · Government notice · Opened and checked
+- [Temporary heat shelters open (with 2026 service enhancements)](https://www.info.gov.hk/gia/general/202607/01/P2026070100531.htm) Hong Kong Home Affairs Department · 2026 · Government notice · Opened and checked
+- [Heat shelters by day, safe lodging on tropical nights](https://mediahub.seoul.go.kr/archives/2005076) Seoul Metropolitan Government Media Hub · 2022 · City government news · Opened and checked
+- [Eight in ten Seoul heat shelters closed on a Sunday](https://biz.heraldcorp.com/article/10833459) The Herald Business · 2026 · News investigation · Opened and checked
+- [Gangseo District to operate 161 senior heat shelters](https://view.asiae.co.kr/en/article/2026072807531043764) Asia Economy · 2026 · News report of district figures · Opened and checked
+- [Bangkok to open 250+ cooling centers during peak heat season](https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/483306) Thailand Public Relations Department · 2026 · Government news · Opened and checked
+- [Bangkok cooling centres draw 59,000 visits in two weeks, says BMA](https://www.nationthailand.com/thailand/bangkok/40064738) Nation Thailand · 2026 · News report of city figures · Opened and checked
+- [Bangkok deploying cooling spots as summer heat intensifies](https://www.nationthailand.com/thailand/bangkok/40063410) Nation Thailand · 2026 · News report · Opened and checked
+- [Staying cool: experiences and challenges using cooling centres in Metro Vancouver](https://heathealth.info/wp-content/uploads/Yoon_2025_Environ._Res.__Health_3_015011.pdf) Environmental Research: Health · 2025 · Peer-reviewed interview study · Opened and checked
 - Assessment of awareness, use, and access barriers to cooling centers in Maricopa County, Arizona CDC Morbidity and Mortality Weekly Report · 2025 · Public health survey · Not yet confirmed
-- Good measures, poor implementation, no legal teeth: can Delhi's heat action plan face the heat? Newslaundry · 2025 · News report quoting the plan · Not yet confirmed
-- Delhi's night shelters fail to bring respite to homeless as heatwaves make way for humid heat Down To Earth · 2024 · News report · Not yet confirmed
-- Cool roof technologies and indoor temperature in Ahmedabad slum households Indian Journal of Occupational and Environmental Medicine · 2020 · Peer-reviewed measurement study · Not yet confirmed
-- Fans not enough for elderly in heat waves Griffith University (on a 2024 JAMA trial) · 2025 · Research summary of a laboratory trial · Not yet confirmed
-- Keeping older individuals cool in hot and moderately humid conditions: wetted clothing with and without an electric fan Journal of Applied Physiology · 2020 · Peer-reviewed laboratory study · Not yet confirmed
-- Policy Brief 34: street vendors and extreme heat in Delhi WIEGO · 2026 · Policy brief · Not yet confirmed
-- Heat Havoc: street vendors and extreme heat Greenpeace India and the National Hawkers Federation · 2024 · Survey report · Not yet confirmed
-- Auditing Delhi's heat action plan: a ground study, part II The Leaflet · 2026 · Ground and RTI audit · Not yet confirmed
+- [Good measures, poor implementation, no legal teeth: can Delhi's heat action plan face the heat?](https://www.newslaundry.com/2025/04/25/good-measures-poor-implementation-no-legal-teeth-can-delhis-heat-action-plan-face-the-heat) Newslaundry · 2025 · News report quoting the plan · Opened and checked
+- [Delhi's night shelters fail to bring respite to homeless as heatwaves make way for humid heat](https://www.downtoearth.org.in/amp/story/governance/delhis-night-shelters-fail-to-bring-respite-to-homeless-as-heatwaves-now-make-way-for-deadlier-humid-heat) Down To Earth · 2024 · News report · Opened and checked
+- [Cool roof technologies and indoor temperature in Ahmedabad slum households](https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/) Indian Journal of Occupational and Environmental Medicine · 2020 · Peer-reviewed measurement study · Opened and checked
+- [Fans not enough for elderly in heat waves](https://www.sciencedaily.com/releases/2025/01/250131110453.htm) Griffith University (on a 2024 JAMA trial) · 2025 · Research summary of a laboratory trial · Opened and checked
+- [Keeping older individuals cool in hot and moderately humid conditions: wetted clothing with and without an electric fan](https://doi.org/10.1152/japplphysiol.00786.2019) Journal of Applied Physiology · 2020 · Peer-reviewed laboratory study · Opened and checked
+- [Policy Brief 34: street vendors and extreme heat in Delhi](https://www.wiego.org/wp-content/uploads/2026/02/WIEGO-Policy-Brief-34.pdf) WIEGO · 2026 · Policy brief · Opened and checked
+- [Heat Havoc: street vendors and extreme heat](https://greenpeace.org/static/planet4-india-stateless/2024/06/09966a5b-heat-havoc_website_use.pdf) Greenpeace India and the National Hawkers Federation · 2024 · Survey report · Opened and checked
+- [Auditing Delhi's heat action plan: a ground study, part II](https://theleaflet.in/amp/story/governance-and-policy/auditing-delhis-heat-action-plan-a-ground-study-part-ii) The Leaflet · 2026 · Ground and RTI audit · Opened and checked
 - Rest, shade, hydration and hygiene for the prevention of kidney injuries and inflammation in a Nicaraguan sugarcane worker cohort Occupational and Environmental Medicine · 2025 · Peer-reviewed intervention cohort · Not yet confirmed
-- Evaluating indoor thermal resilience of passive and low-power cooling shelters for outdoor workers in India Building Simulation · 2025 · Peer-reviewed simulation study · Not yet confirmed
-- Jodhpur, India unveils a net-zero public cooling station NRDC · 2024 · Programme report with monitoring · Not yet confirmed
-- How an innovative portable shelter could help India's outdoor workers beat the heat Associated Press · 2025 · News report · Not yet confirmed
-- Cooling kits help Bengaluru workers combat heat stress Citizen Matters · 2025 · News report of a pilot · Not yet confirmed
-- SEWA's journey towards climate resilience International Labour Organization · 2026 · Case study · Not yet confirmed
-- Sindh government sets up 77 heatwave relief centres and camps in Karachi The Express Tribune · 2024 · News report of a government announcement · Not yet confirmed
+- [Evaluating indoor thermal resilience of passive and low-power cooling shelters for outdoor workers in India](https://eta-publications.lbl.gov/publications/evaluating-indoor-thermal-resilience) Building Simulation · 2025 · Peer-reviewed simulation study · Opened and checked
+- [Jodhpur, India unveils a net-zero public cooling station](https://www.nrdc.org/bio/vijay-limaye/jodhpur-india-unveils-its-first-net-zero-cooling-station) NRDC · 2024 · Programme report with monitoring · Opened and checked
+- [How an innovative portable shelter could help India's outdoor workers beat the heat](https://www.ksat.com/health/2025/06/07/how-an-innovative-portable-shelter-could-help-indias-outdoor-workers-beat-the-heat/) Associated Press · 2025 · News report · Opened and checked
+- [Cooling kits help Bengaluru workers combat heat stress](https://citizenmatters.in/cooling-kits-help-bengaluru-workers-combat-heat-stress/) Citizen Matters · 2025 · News report of a pilot · Opened and checked
+- [SEWA's journey towards climate resilience](https://social-justice-coalition.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final%20-%20ILO%20Case%20Study%20.pdf) International Labour Organization · 2026 · Case study · Opened and checked
+- [Sindh government sets up 77 heatwave relief centres and camps in Karachi](https://tribune.com.pk/story/2474100/entertainment) The Express Tribune · 2024 · News report of a government announcement · Opened and checked
 - Heatwave camps set up across city Dawn · 2026 · News report of a government order · Not yet confirmed
-- Climate shelters network Barcelona City Council · 2026 · City government page · Not yet confirmed
+- [Climate shelters network](https://www.barcelona.cat/barcelona-pel-clima/en/specific-actions/climate-shelters-network) Barcelona City Council · 2026 · City government page · Opened and checked
 - [A parametric structure for SEWA](https://www.swissre.com/our-business/public-sector-solutions/insights/parametric-structure-for-sewa-in-south-east-asia.html) Swiss Re · 2024 · provider · Opened and checked
 - [Heatwave cuts working hours for 90 per cent of Delhi street vendors, survey finds](https://www.downtoearth.org.in/governance/heatwave-cuts-working-hours-for-90-per-cent-of-delhi-street-vendors-survey-finds) Down To Earth · 2026 · news report · Opened and checked
 
