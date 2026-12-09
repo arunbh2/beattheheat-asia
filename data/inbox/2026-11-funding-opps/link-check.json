@@ -339,11 +339,13 @@
    "winners": true
   },
   "https://www.theliveabilitychallenge.org/": {
-   "2026": true,
-   "Liveability": true,
-   "apply": false,
-   "applications": true,
-   "closed": true
+   "2027": true,
+   "Liveability Challenge": true,
+   "Temasek Foundation": true,
+   "Cool Earth": true,
+   "Southeast Asia": true,
+   "12 February 2027": true,
+   "S$1 million": true
   },
   "https://efficiencyforaccess.org/updates/global-leap-awards-announces-winners-and-finalists-of-the-2022-off-grid-cold-chain-challenge/": {
    "2026": true,
@@ -691,6 +693,69 @@
    "11 December 2026": false,
    "30 November 2026": false,
    "at least 2,000 are women": false
+  },
+  "https://careers.un.org/api/public/opening/jo/288890/en": {
+   "Energy Efficiency Specialist": true,
+   "ASEAN Cooling Strategy": true,
+   "energy-efficient cooling": true,
+   "endDate": true,
+   "Paris": true,
+   "Remote": true,
+   "United for Efficiency": true
+  },
+  "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Assistant-%28Heat-Resilience-and-Performance-Centre%29-Kent/58192044/": {
+   "33856": true,
+   "Research Assistant": true,
+   "Heat Resilience": true,
+   "extreme heat": true,
+   "Apply": true,
+   "Req ID": true
+  },
+  "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Project-Officer%2C-Policy-&-ASEAN-Engagement-%281-year-contract%29-Kent/61938444/": {
+   "35104": true,
+   "Project Officer": true,
+   "ASEAN": true,
+   "heat-health": true,
+   "policy recommendations": true,
+   "1-year contract": true,
+   "Apply": true,
+   "Req ID": true
+  },
+  "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Assistant-Manager%2C-Communications-&-Engagement-%281-year-contract%29-Kent/61938344/": {
+   "35102": true,
+   "Assistant Manager": true,
+   "Communications": true,
+   "extreme heat": true,
+   "public health": true,
+   "1-year contract": true,
+   "Apply": true,
+   "Req ID": true
+  },
+  "https://careers.nus.edu.sg/NUS/job/COLLEGE-OF-DESIGN-&-ENG-Research-Fellow-%28Environmental%2C-Energy-and-Thermal-Simulation%29-Kent/61760544/": {
+   "35064": true,
+   "Research Fellow": true,
+   "Thermal Simulation": true,
+   "urban heat": true,
+   "CoolNUS": true,
+   "PhD": true,
+   "Apply": true,
+   "Req ID": true
+  },
+  "https://heathealth.info/resources/plos-climate-call-for-submissions-on-heat-and-health/": {
+   "PLOS Climate": true,
+   "heat and health": true,
+   "Impacts of extreme heat events": true,
+   "Heat resilience in healthcare systems": true,
+   "Early warning systems": true,
+   "Research4Life": true
+  },
+  "https://www.theliveabilitychallenge.org/cool-earth": {
+   "2027": true,
+   "Cool Earth": true,
+   "heat": true,
+   "Southeast Asia": true,
+   "12 February 2027": false,
+   "S$1 million": true
   }
  },
  "https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/": "OK",
@@ -795,5 +860,12 @@
  "https://crda.ap.gov.in/apcrdav2/views/NotificationsView.aspx": "OK",
  "https://www.ungm.org/Public/Notice/313737": "OK",
  "https://www.c40.org/wp-content/uploads/2026/07/RfP-Heat-Health-protocols-for-Mumbai.pdf": "BLOCKED",
- "https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot": "BLOCKED"
+ "https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot": "BLOCKED",
+ "https://careers.un.org/api/public/opening/jo/288890/en": "OK",
+ "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Assistant-%28Heat-Resilience-and-Performance-Centre%29-Kent/58192044/": "OK",
+ "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Project-Officer%2C-Policy-&-ASEAN-Engagement-%281-year-contract%29-Kent/61938444/": "OK",
+ "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Assistant-Manager%2C-Communications-&-Engagement-%281-year-contract%29-Kent/61938344/": "OK",
+ "https://careers.nus.edu.sg/NUS/job/COLLEGE-OF-DESIGN-&-ENG-Research-Fellow-%28Environmental%2C-Energy-and-Thermal-Simulation%29-Kent/61760544/": "OK",
+ "https://heathealth.info/resources/plos-climate-call-for-submissions-on-heat-and-health/": "OK",
+ "https://www.theliveabilitychallenge.org/cool-earth": "OK"
 }
