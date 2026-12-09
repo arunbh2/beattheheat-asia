@@ -13,13 +13,14 @@
  "coalition": null,
  "orientation": [
   {
-   "text": "Jakarta's provincial government responds to heat episode by episode. In March 2026, after a heatwave forecast, the governor advised residents and said health facilities were ready, and the Health Office warned of heat illness; earlier measures described in October 2025 could not be read by the source check. No standing city heat action plan was found in the pages read. Researchers have shown that heat falls hardest on dense low-income neighbourhoods, and reporting points to outdoor workers and children's playgrounds.",
+   "text": "Jakarta's provincial government responds to heat episode by episode. In October 2025 the governor instructed every agency to act: weather modification, health facilities made ready, drinking water for vulnerable groups, trees and water mist, and outdoor activities in schools rearranged. In March 2026, after a heatwave forecast, outreach ran through neighbourhood units and health centres. No standing city heat action plan was found. Researchers have shown that heat falls hardest on dense low-income neighbourhoods, and reporting points to outdoor workers and children's playgrounds.",
    "claims": [
-    "c-jk-gov26",
-    "c-jk-hw26",
+    "c-jk-alert",
+    "c-jk-health",
+    "c-jk-schools",
+    "c-jk-rtrw26",
     "c-jk-lowinc",
-    "c-jk-play",
-    "c-jk-ojol"
+    "c-jk-play"
    ]
   }
  ],
@@ -137,9 +138,10 @@
    "id": "dki",
    "network": "jakartaprovincialgovernm",
    "name": "Jakarta Provincial Government",
-   "role": "Directs the cross-agency response to heat episodes and issues advice to residents.",
+   "role": "Directs the cross-agency response to heat episodes, instructs agencies and issues advice to residents.",
    "claims": [
-    "c-jk-gov26"
+    "c-jk-gov26",
+    "c-jk-alert"
    ]
   },
   {
@@ -149,9 +151,10 @@
    "id": "dinkes",
    "network": null,
    "name": "Jakarta Health Agency",
-   "role": "Prepares health facilities and warns the public, naming the elderly, children and outdoor workers as vulnerable.",
+   "role": "Prepares hospitals and health centres, distributes drinking water to vulnerable groups and warns the public.",
    "claims": [
-    "c-jk-hw26"
+    "c-jk-hw26",
+    "c-jk-health"
    ]
   },
   {
@@ -161,7 +164,7 @@
    "id": "bpbd",
    "network": null,
    "name": "Jakarta Regional Disaster Management Agency",
-   "role": "Runs weather modification operations with BMKG.",
+   "role": "Runs weather modification operations with BMKG and joins neighbourhood outreach in heat episodes.",
    "claims": [
     "c-jk-weather"
    ]
@@ -184,7 +187,11 @@
    "collaborators": [
     [
      "dinkes",
-     "public warning on heat illness"
+     "public warning; health monitoring at community health centres"
+    ],
+    [
+     "bpbd",
+     "outreach through neighbourhood units"
     ],
     [
      "bmkg",
@@ -194,14 +201,15 @@
    "people": [
     "Older people",
     "Children",
-    "Outdoor workers"
+    "Outdoor workers",
+    "People with certain health conditions"
    ],
    "start": "2026-03",
    "outputs": [],
    "outcomes": [],
    "evaluation": null,
    "equity": {
-    "mentioned": "Children and the elderly are named as vulnerable; commuters and outdoor workers are named in the report."
+    "mentioned": "Older people, children, outdoor workers and people with certain health conditions are named as vulnerable."
    },
    "related": [],
    "lead": "dki",
@@ -210,7 +218,7 @@
    "last": "2026-03",
    "id": "jk-advisory26",
    "title": "Heat advisory, March 2026",
-   "desc": "After a BMKG heatwave forecast, the governor advised residents to take measures against rising temperatures and said public health facilities were fully prepared. The Health Office warned of dehydration, heat exhaustion and heatstroke, particularly for children and the elderly, and authorities recommended limiting strenuous outdoor activity between 11 am and 3 pm.",
+   "desc": "After a BMKG heatwave forecast, with air temperature reaching 35.6 °C, the governor advised residents and said public health facilities were ready. The disaster agency, the Health Agency, the city mayors and local heads were instructed to strengthen outreach through neighbourhood units (RT/RW) and health monitoring at community health centres, and authorities recommended limiting strenuous outdoor activity between 11 am and 3 pm.",
    "place": "Jakarta",
    "precision": "city",
    "status": "announced",
@@ -221,7 +229,38 @@
    "claims": [
     "c-jk-gov26",
     "c-jk-hw26",
-    "c-jk-hours"
+    "c-jk-hours",
+    "c-jk-dinkes26",
+    "c-jk-rtrw26",
+    "c-jk-temp"
+   ]
+  },
+  {
+   "collaborators": [],
+   "people": [],
+   "start": "2026-03",
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [
+    "jk-advisory26"
+   ],
+   "lead": "dinkes",
+   "season": "March 2026",
+   "evidence": "own",
+   "last": "2026-03",
+   "id": "jk-standby26",
+   "title": "Hospitals and health centres on standby, March 2026",
+   "desc": "The Health Agency put 31 regional hospitals, 44 community health centres and 292 auxiliary health centres on standby, with an integrated referral system.",
+   "place": "Jakarta",
+   "precision": "city",
+   "status": "announced",
+   "themes": [
+    "health"
+   ],
+   "claims": [
+    "c-jk-rsud26"
    ]
   },
   {
@@ -258,7 +297,7 @@
    "last": "2025-10",
    "id": "jk-response",
    "title": "Cross-agency response, October 2025",
-   "desc": "In October 2025 the governor instructed all agencies to act quickly; the provincial government described health facility readiness, drinking water for vulnerable groups, weather modification with BMKG, and advice through the JAKI app and the 112 service.",
+   "desc": "In October 2025 the governor instructed all agencies to move quickly. The provincial government described health facilities made ready for dehydration, heatstroke and respiratory infections, drinking water for vulnerable groups, weather modification with BMKG, work with communities and water companies on water in public spaces, and emergency reporting through the 112 service and the JAKI app.",
    "place": "Jakarta",
    "precision": "city",
    "status": "announced",
@@ -270,7 +309,45 @@
     "c-jk-alert",
     "c-jk-weather",
     "c-jk-health",
-    "c-jk-channels"
+    "c-jk-channels",
+    "c-jk-water25"
+   ]
+  },
+  {
+   "collaborators": [
+    [
+     "bmkg",
+     "ran the operation with the disaster agency"
+    ],
+    [
+     "bpbd",
+     "ran the operation with BMKG"
+    ]
+   ],
+   "people": [],
+   "start": "2026-10",
+   "outputs": [],
+   "outcomes": [],
+   "evaluation": null,
+   "equity": {},
+   "related": [
+    "jk-response"
+   ],
+   "lead": null,
+   "season": "October 2026",
+   "evidence": "own",
+   "last": "2026-10",
+   "id": "jk-omc26",
+   "title": "Weather modification, October 2026",
+   "desc": "BMKG and the provincial disaster agency ran weather modification operations over Jakarta in late October 2026, presented by BMKG as a way to reduce air pollution and heat. The release does not report an effect on temperature.",
+   "place": "Jakarta",
+   "precision": "city",
+   "status": "completed",
+   "themes": [
+    "risk"
+   ],
+   "claims": [
+    "c-jk-omc26"
    ]
   },
   {
@@ -287,8 +364,8 @@
    "evidence": "own",
    "last": "2025-10",
    "id": "jk-green",
-   "title": "Tree planting and water mist in peak heat",
-   "desc": "The Parks and City Forest Agency, with the Environmental Agency, said it was accelerating tree planting and water mist spraying during peak heat hours.",
+   "title": "Tree planting and water mist",
+   "desc": "In October 2025 the parks and environment agencies sprayed water mist and planted trees to lower local temperatures, as part of the provincial response.",
    "place": "Jakarta",
    "precision": "city",
    "status": "not_stated",
@@ -315,8 +392,8 @@
    "evidence": "own",
    "last": "2025-10",
    "id": "jk-schools",
-   "title": "Hot-weather procedure in schools",
-   "desc": "The Education Agency asked every school to apply an emergency procedure for hot temperatures, including regulating outdoor activities.",
+   "title": "Outdoor activities in schools rearranged",
+   "desc": "In October 2025 the Education Agency rearranged outdoor activities in schools as part of the provincial response; how, and for which hours, is not described in the sources read.",
    "place": "Every school",
    "precision": "city",
    "status": "announced",
@@ -487,7 +564,7 @@
   {
    "date": "2025-10",
    "kind": "plan",
-   "text": "The governor instructs all agencies to act on extreme heat.",
+   "text": "The governor instructs all agencies to act on extreme heat: weather modification, health readiness, drinking water, trees and water mist, school outdoor activities.",
    "claims": [
     "c-jk-alert"
    ]
@@ -495,28 +572,36 @@
   {
    "date": "2026-03",
    "kind": "event",
-   "text": "After a BMKG heatwave forecast, the governor advises residents and the Health Office warns of heat illness.",
+   "text": "After a BMKG heatwave forecast, the governor advises residents and outreach runs through neighbourhood units.",
    "claims": [
     "c-jk-gov26",
-    "c-jk-hw26"
+    "c-jk-rtrw26"
    ]
   }
  ],
  "gaps": [
-  "Whether Jakarta has a standing heat action plan; none was found in the pages that could be read.",
+  "Whether Jakarta has a standing heat action plan; none was found in the English or Indonesian sources read.",
   "Cooling centres or public cool spaces; none was found in the sources read.",
   "Heat in the provincial budget.",
-  "What the measures of October 2025 delivered.",
-  "Several pages (a C40 fact sheet and two Indonesian news reports) refused automated readers, so the record is thinner than the public record may be.",
-  "Indonesian-language sources were read only in part."
+  "What the measures of October 2025 and March 2026 delivered: no count of people reached, water distributed or schools applying the procedure was found.",
+  "How schools rearranged outdoor activities; no written procedure was found in the sources read.",
+  "The provincial government's own news site refused automated readers, so its measures are read through Indonesian news reports that quote it."
  ],
  "contradictions": [],
  "start_here": [
   {
    "who": "A provincial team",
-   "text": "The March 2026 advisory names who warns and who treats in an episode; a standing plan could start from it.",
+   "text": "The October 2025 instruction and the March 2026 standby name who does what in an episode; a standing plan could start from them.",
    "ref": [
+    "jk-response",
     "jk-advisory26"
+   ]
+  },
+  {
+   "who": "A school or education office",
+   "text": "Outdoor activities in schools were rearranged in October 2025; how, and for which hours, is not described in the sources read.",
+   "ref": [
+    "jk-schools"
    ]
   },
   {
@@ -527,6 +612,6 @@
    ]
   }
  ],
- "method_note": "Sources were found by web search in English, following the research playbook in plan-2026-12.md; local-language sources were searched only in part. Where a source could not be read, nothing rests on it.",
+ "method_note": "Sources were found by web search in English and Bahasa Indonesia, following the research playbook in plan-2026-12.md. The provincial response is read through Indonesian news reports that quote the government; where a source could not be read, nothing rests on it.",
  "signals": []
 }

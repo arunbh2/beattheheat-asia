@@ -100,7 +100,7 @@ City deep dive
 
 ## [Jakarta: who is doing what about heat?](https://beattheheat.asia/cities/jakarta/who-is-doing-what/)
 
-Who is working on heat in Jakarta, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 6 activities and 4 organisations, each line checked against its source.
+Who is working on heat in Jakarta, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 9 activities and 4 organisations, each line checked against its source.
 
 [Open the Jakarta profile](https://beattheheat.asia/cities/jakarta/who-is-doing-what/)
 

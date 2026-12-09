@@ -1267,16 +1267,7 @@
   "archive": "https://web.archive.org/web/20261209092654/https://m.beritajakarta.id/en/read/60561/prioritize-residents-safety-jakarta-on-alert-for-extreme-heat",
   "title": "",
   "found": {
-   "extreme heat": false,
-   "instructed all regional apparatuses to act quickly in mitigating the impact of the extreme heat in Jakarta": false,
-   "Meteorology, Climatology, and Geophysics Agency (BMKG)": false,
-   "BPBD is expanding weather modification operations": false,
-   "Health Agency (Dinkes) has increased the readiness of healthcare facilities": false,
-   "distribute drinking water to vulnerable groups": false,
-   "Parks and City Forest Agency, in collaboration with the Environmental Agency, is accelerating tree planting and water mist spraying during peak heat hours": false,
-   "every school implements an emergency standard operating procedure for hot temperatures": false,
-   "112 service": false,
-   "JAKI app": false
+   "extreme heat": false
   },
   "around": [],
   "opening": ""
@@ -1289,9 +1280,7 @@
   "archive": "https://web.archive.org/web/20261209092740/https://www.beritajakarta.id/en/read/151523/health-agency-urges-public-to-be-alert-for-extreme-hot-weather",
   "title": "",
   "found": {
-   "Health Agency": false,
-   "Jakarta Provincial Government through Health Agency has urged the public": false,
-   "vulnerable groups such as the elderly, children, and outdoor workers": false
+   "Health Agency": false
   },
   "around": [],
   "opening": ""
@@ -1304,8 +1293,7 @@
   "archive": "https://web.archive.org/web/20260318120453/https://tirto.id/suhu-jakarta-tembus-356-derajat-pemprov-minta-warga-waspada-hsUN",
   "title": "",
   "found": {
-   "35,6 derajat": false,
-   "35,6 derajat Celsius di Stasiun Meteorologi Halim Perdanakusuma": false
+   "35,6 derajat": false
   },
   "around": [],
   "opening": ""
@@ -1688,5 +1676,141 @@
    "A Glass Of Water Is No Replacement For Statutory Heat-Mitigation Responsibility HOME Mumbai News FPJ Shorts Entertainment Bollywood Hollywood Television Regional Film News Movie Reviews Business Technology Games Features Weekend Lifestyle India Sports SportVot Viral Education Study Abroad A Glass Of Water Is No Replacement For Statutory Heat-Mitigation Responsibility Extreme heat requires government-led action rather than relying solely on individual precautions. The article calls for heat to be recognised as a disaster and advocates cooling shelters, expanded tree cover, urban forests, water-body restoration and statutory heat action plans to protect vulnerable populations from rising temperatures. Add FPJ As a Trusted Source Smruti Koppikar Updated: Thursday, June 04, 2026, 09:37 PM IST Experts are urging authorities to adopt long-term heat mitigation measures as extreme temperatures become an increasingly serious urban challenge | AI Generated Representational Image Stay hydrated and offer a glass of water to others; if someone around you feels unusually unwell, move them to a place with shade and offer water. These are important reminders during a heatwave. It is also common sense. And, importantly, an act of basic empathy that reasonable people extend to others anyway. While appropriate and necessary, what such a reminder does is subtly shift the responsibility of combating the brutal heat on to individuals and allow the institutional mechanisms to remain unaccountable. We are no longer in t"
   ],
   "opening": "A Glass Of Water Is No Replacement For Statutory Heat-Mitigation Responsibility HOME Mumbai News FPJ Shorts Entertainment Bollywood Hollywood Television Regional Film News Movie Reviews Business Technology Games Features Weekend Lifestyle India Sports SportVot Viral Education Study Abroad A Glass Of Water Is No Replacement For Statutory Heat-Mitigation Responsibility Extreme heat requires government-led action rather than relying solely on individual precautions. The article calls for heat to be recognised as a disaster and advocates cooling shelters, expanded tree cover, urban forests, water-body restoration and statutory heat action plans to protect vulnerable populations from rising temperatures. Add FPJ As a Trusted Source Smruti Koppikar Updated: Thursday, June 04, 2026, 09:37 PM IST Experts are urging authorities to adopt long-term heat mitigation measures as extreme temperatures become an increasingly serious urban challenge | AI Generated Representational Image Stay hydrated and offer a glass of water to others; if someone around you feels unusually unwell, move them to a place with shade and offer water. These are important reminders during a heatwave. It is also common sense. And, importantly, an act of basic empathy that reasonable people extend to others anyway. While appropriate and necessary, what such a reminder does is subtly shift the responsibility of combating the brutal heat on to individuals and allow the institutional mechanisms to remain unaccountable. "
+ },
+ "src-ce-jk-kj25": {
+  "url": "https://koran-jakarta.com/2025-10-17/pemprov-dki-siaga-hadapi-panas-ekstrem",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-09",
+  "archive": "https://web.archive.org/web/20251118182620/https://koran-jakarta.com/2025-10-17/pemprov-dki-siaga-hadapi-panas-ekstrem",
+  "title": "",
+  "found": {
+   "Pramono": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "src-ce-jk-ant25": {
+  "url": "https://www.antaranews.com/berita/5178905/pramono-instruksikan-mitigasi-dampak-cuaca-panas-ekstrem-di-jakarta",
+  "status": "OK",
+  "http": 200,
+  "checked": "2026-12-09",
+  "archive": "https://web.archive.org/web/20260720104235/https://www.antaranews.com/berita/5178905/pramono-instruksikan-mitigasi-dampak-cuaca-panas-ekstrem-di-jakarta",
+  "title": "Pramono instruksikan mitigasi dampak cuaca panas ekstrem di Jakarta - ANTARA News",
+  "found": {
+   "Pramono": true,
+   "Gubernur DKI Jakarta Pramono Anung telah menginstruksikan jajarannya untuk mengambil langkah-langkah mitigasi": true,
+   "melanjutkan dan memperluas Operasi Modifikasi Cuaca (OMC) untuk mengatur distribusi curah hujan dan mengurangi intensitas panas": true,
+   "meningkatkan kesiapan fasilitas kesehatan untuk menangani kasus terkait panas ekstrem, seperti dehidrasi, heatstroke, dan ISPA": true,
+   "mempercepat program penanaman pohon untuk mengurangi efek": true,
+   "melaporkan kondisi darurat melalui layanan 112": true,
+   "Informasi lebih lanjut dapat diakses melalui JAKI": true
+  },
+  "around": [
+   "Pramono instruksikan mitigasi dampak cuaca panas ekstrem di Jakarta - ANTARA News English Terkini Terpopuler Top News Pilihan Editor Ramadhan Otomotif Antara Foto Redaksi Home Politik Hukum Ekonomi Finansial Bisnis Bursa Metro Kriminalitas Lintas Kota Lenggang Jakarta Sepakbola Indonesia Internasional Liga Inggris Liga Spanyol Liga Italia Liga Champions Liga-Liga Lain Olahraga Bulutangkis Bola Basket Tenis Balap All Sport Humaniora Lainnya Lifestyle Hiburan Nusantara Dunia Infografik Foto Video Tekno Otomotif Warta Bumi Rilis Pers Anti Hoax Mata Indonesia ANTARA Doeloe English Edition ANTARA Metro Lintas Kota Pramono instruksikan mitigasi dampak cuaca panas ekstrem di Jakarta Pramono instruksikan mitigasi dampak cuaca panas ekstrem di Jakarta Kamis, 16 Oktober 2025 18:27 WIB waktu baca 2 menit Warga menggunakan payung saat cuaca terik di kawasan Bundaran HI, Jakarta, Rabu (15/10/2025). Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) mengungkap fenomena cuaca panas yang melanda sebagian besar wilayah Indonesia disebabkan posisi gerak semu matahari yang pada Oktober berada di selatan ekuator dengan suhu maksimal 36,7 derajat celsius, dan diprakirakan akan terjadi hingga November 2025. ANTARA FOTO/Sulthony Hasanuddin/rwa. Jakarta (ANTARA) - Gubernur DKI Jakarta Pramono Anung telah menginstruksikan jajarannya untuk mengambil langkah-langkah mitigasi guna mengurangi dampak cuaca panas ekstrem di ibu kota. \"Bapak Gubernur telah memerintahkan dinas-dinas terkait untuk segera bertindak dengan langkah konkret berbasis data, mulai dari modifikasi cuaca hingga edukasi masyarakat, demi menjaga kenyamanan dan kesehatan warga Jakarta,\" ujar Staf Khusus Gubernur DKI Jakarta Chico Hakim melalui pesan singkatnya di Jakarta, Kamis. Berdasarkan data Badan Meteorologi, Klimatologi, dan Geofisika (BMKG), suhu udara di Jakarta pada 16 Oktober 2025 mencapai 35 derajat Celsius, dengan kisaran suhu harian antara 26 hingga 34 derajat Celsius. Baca juga: Kondisi cuaca di Jakarta masih normal Pada 14 Oktober 2025, suhu tercatat antara 34-37 derajat Celsius di beberapa wilayah, dan kondisi panas ekstrem ini diperkirakan berlangsung hingga akhir Oktober atau awal November 2025 akibat pengaruh gerak semu matahari dan Monsun Australia. Menurut dia, langkah mitigasi ini merupakan bagian dari komitmen Pemprov Jakarta untuk menghadapi tantangan perubahan iklim. Chico menjelaskan, langkah-langkah yang telah diinstruksikan Pramono meliputi Badan Penanggulangan Bencana Daerah (BPBD) DKI Jakarta melanjutkan dan memperluas Operasi Modifikasi Cuaca (OMC) untuk mengatur distribusi curah hujan dan mengurangi intensitas panas, bekerja sama dengan BMKG untuk pemantauan cuaca ekstrem. \"Lalu Dinas Kesehatan DKI Jakarta meningkatkan kesiapan fasilitas kesehatan untuk menangani kasus terkait panas ekstrem, seperti dehidrasi, heatstroke, dan ISPA,\" kata Chico. Tak hanya itu, Dinkes juga akan meluncurkan kampanye edukasi masyarakat untuk mengurangi aktivitas luar ruangan pada jam puncak panas (pukul 10.00-14.00), memastikan asupan air yang cukup, dan mencari tempat teduh. Dinas Pertamanan dan Hutan Kota serta Dinas Lingkungan Hidup juga diinstruksikan untuk mempercepat program penanaman pohon untuk mengurangi efek \"urban heat island\", memperkuat sistem drainase guna mencegah banjir rob, dan memantau pohon rawan tumbang akibat angin kencang. Baca juga: Pemprov DKI dinilai perlu sediakan fasilitas air minum saat panas Baca juga: Dinkes DKI catat 1,9 juta kasus ISPA hingga Oktober 2025 Selain itu, Pemprov Jakarta juga menggandeng komunitas untuk menyebarkan imbauan prioritas pejalan kaki dan pesepeda, serta mempercepat pengembangan kota transit ramah lingkungan guna mengurangi emisi kendaraan yang berkontribusi pada panas ekstrem jangka panjang. \"Pemprov DKI Jakarta mengimbau warga untuk tetap waspada, mengikuti informasi resmi dari BMKG, dan melaporkan kondisi darurat melalui layanan 112. Informasi lebih lanjut dapat diakses melalui JAKI, situs resmi Pemprov DKI Jakarta atau akun media sosial @DKIJakarta,\" jelas Chico. Pewarta: Lifia Mawaddah Putri Editor: Syaiful Hakim Copyright ANTARA 2025 Dilarang keras mengambil konten, melakukan crawling atau pengindeksan otomatis untuk AI di situs web ini tanpa izin tertulis dari Kantor Berita ANTARA. cuaca ekstrim jakarta Pemprov DKI mitigasi cuaca ekstrem modifikasi cuaca BMKG Komentar Kirim Komentar menjadi tanggung-jawab Anda sesuai UU ITE. Berita Terkait KCIC pastikan operasional Whoosh aman di tengah cuaca ekstrim 5 April 2026 Sejumlah pohon tumbang di Jakarta Barat imbas hujan deras 23 Januari 2026 Satpol PP DKI bongkar reklame berkarat di Ancol 14 Desember 2025 Hadapi cuaca ekstrem, DKI siagakan 600 pompa air untuk cegah banjir 30 September 2025 Dinas SDA DKI siapkan 1.175 pompa untuk mitigasi banjir 10 Juli 2025 Pemkot Jakb"
+  ],
+  "opening": "Pramono instruksikan mitigasi dampak cuaca panas ekstrem di Jakarta - ANTARA News English Terkini Terpopuler Top News Pilihan Editor Ramadhan Otomotif Antara Foto Redaksi Home Politik Hukum Ekonomi Finansial Bisnis Bursa Metro Kriminalitas Lintas Kota Lenggang Jakarta Sepakbola Indonesia Internasional Liga Inggris Liga Spanyol Liga Italia Liga Champions Liga-Liga Lain Olahraga Bulutangkis Bola Basket Tenis Balap All Sport Humaniora Lainnya Lifestyle Hiburan Nusantara Dunia Infografik Foto Video Tekno Otomotif Warta Bumi Rilis Pers Anti Hoax Mata Indonesia ANTARA Doeloe English Edition ANTARA Metro Lintas Kota Pramono instruksikan mitigasi dampak cuaca panas ekstrem di Jakarta Pramono instruksikan mitigasi dampak cuaca panas ekstrem di Jakarta Kamis, 16 Oktober 2025 18:27 WIB waktu baca 2 menit Warga menggunakan payung saat cuaca terik di kawasan Bundaran HI, Jakarta, Rabu (15/10/2025). Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) mengungkap fenomena cuaca panas yang melanda sebagian besar wilayah Indonesia disebabkan posisi gerak semu matahari yang pada Oktober berada di selatan ekuator dengan suhu maksimal 36,7 derajat celsius, dan diprakirakan akan terjadi hingga November 2025. ANTARA FOTO/Sulthony Hasanuddin/rwa. Jakarta (ANTARA) - Gubernur DKI Jakarta Pramono Anung telah menginstruksikan jajarannya untuk mengambil langkah-langkah mitigasi guna mengurangi dampak cuaca panas ekstrem di ibu kota. \"Bapak Gubernur telah memerintahkan dinas-dinas terkait untuk segera be"
+ },
+ "src-ce-jk-idn25": {
+  "url": "https://www.idntimes.com/news/indonesia/pemprov-dki-siaga-hadapi-panas-ekstrem-fokus-pada-keselamatan-warga-00-kb4l4-cwhd4w",
+  "status": "OK",
+  "http": 200,
+  "checked": "2026-12-09",
+  "archive": "https://web.archive.org/web/20251113201932/https://www.idntimes.com/news/indonesia/pemprov-dki-siaga-hadapi-panas-ekstrem-fokus-pada-keselamatan-warga-00-kb4l4-cwhd4w",
+  "title": "Pemprov DKI Siaga Hadapi Panas Ekstrem, Fokus Pada Keselamatan Warga",
+  "found": {
+   "Pramono": true,
+   "menginstruksikan seluruh perangkat daerah untuk melakukan mitigasi berbasis data dan kolaborasi lintas sektor": true,
+   "(16/10/2025) mencapai 35 derajat Celsius": true,
+   "distribusi air minum bagi kelompok rentan": true,
+   "melakukan penyemprotan water mist dan penanaman pohon untuk menurunkan suhu mikro": true,
+   "Dinas Pendidikan mengatur ulang aktivitas luar ruangan di sekolah": true,
+   "menggandeng komunitas dan perusahaan air minum untuk menyediakan akses air di ruang publik": true
+  },
+  "around": [
+   "ak Sidak Stasiun Gambir Tinjau Kesiapan Nataru 09 Dec 2026, 14:33 WIB News Pelamar CPNS Tembus 886.583 Orang, Kemenhut Paling Banyak yang Melamar 09 Dec 2026, 12:22 WIB News About Us Editorial Team Contact Us Terms of Services Pedoman Media Siber Index Sitemap Follow Us Download Digital Media IDN Times Popbela Popmama Fortune IDN Duniaku GGWP Yummy IDN Creative IDN Event Live Streaming IDN App Saweria.co Creator Economy ICE MORF Entertainment JKT48 Boss Creator IDN Pictures Others IDN Foundation IDN Research Institute © 2026 IDN. All Rights Reserved. Share Article Curated For You Gubernur DKI Pramono Anung: Tiang Monorel Rasuna Said Dicopot 2026 16 Oct 2025, 12:19 WIB News Pramono Anung: DKI Jakarta Diharapkan Tertib Dapat Sertifikasi Halal 16 Oct 2025, 13:05 WIB News Topics Pemprov DKI Jakarta Pramono Anung Cuaca Ekstrem cuaca panas Editorial Team Editor Deti Mega Purnamasari Dunia Lagi Banyak Cerita. Masa Kamu Ketinggalan? Ada banyak cerita seru yang bisa kamu dapatkan lewat email setiap hari. Gratis! Daftar Dengan mendaftarkan email, kamu setuju menerima berita pilihan kami. Cek detailnya di sini .",
+   "Pemprov DKI Siaga Hadapi Panas Ekstrem, Fokus Pada Keselamatan Warga Baca artikel IDN Times lainnya di IDN App Install Home News Automotive Business Sport Tech Hype Korea Life Health Food Travel Science Men Opinion For You Cek Gaji CPNS 2026! IDN Times Xplore 2026 Iklanin di IDN INSIDENESIA Quiz #LokalBerdaya Profil Dokter Join Community Home News Indonesia Pemprov DKI Siaga Hadapi Panas Ekstrem, Fokus Keselamatan Warga 17 Oct 2025, 12:41 WIB regina sofya News Channel Add Us on Google Gubernur DKI Jakarta, Pramono Anung,. (Dok. Pemprov DKI) Intinya Sih Mitigasi cepat dan terukur di seluruh sektor Imbauan gaya hidup aman saat cuaca panas This section summary was AI-assisted and reviewed by our editorial team. Take a Deeper Read Cara Cek Estimasi Gaji Tiap Formasi CPNS 2026, Ikuti Langkahnya! Read Article Jakarta, IDN Times - Pemerintah Provinsi (Pemprov) DKI Jakarta menyiagakan seluruh jajaran untuk menghadapi cuaca panas ekstrem yang melanda Ibu Kota dalam beberapa hari terakhir. Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) mencatat suhu udara di Jakarta pada Rabu (16/10/2025) mencapai 35 derajat Celsius, dengan kisaran suhu harian antara 26 hingga 34 derajat Celsius. Sementara itu, pada 14 Oktober 2025, sejumlah wilayah di Jakarta mengalami suhu yang lebih tinggi, yakni berkisar antara 34 hingga 37 derajat Celsius. Kondisi ini diperkirakan masih akan berlangsung hingga awal November akibat gerak semu matahari serta penguatan Monsun Australia. 1. Mitigasi cepat dan terukur di seluruh sektor Gubernur DKI Jakarta, Pramono Anung,. (Dok. Pemprov DKI) Gubernur DKI Jakarta, Pramono Anung , menginstruksikan seluruh perangkat daerah untuk melakukan mitigasi berbasis data dan kolaborasi lintas sektor. Pemerintah fokus memastikan kesehatan dan keselamatan warga tetap terjaga di tengah cuaca ekstrem . “Kami memahami situasi ini tidak mudah bagi masyarakat. Karena itu, saya telah meminta jajaran terkait untuk melakukan mitigasi berbasis data dan kolaborasi lintas sektor. Fokus utama kami adalah menjaga kesehatan dan keselamatan warga Jakarta di tengah cuaca ekstrem ini,” ujar Gubernur Pramono di Balai Kota Jakarta, Jumat (17/10/2025), dilansir Jakarta.go.id . 2. Imbauan gaya hidup aman saat cuaca panas Gubernur DKI Jakarta, Pramono Anung,. (Dok. Pemprov DKI) Pemprov DKI Jakarta turut mengingatkan masyarakat untuk tetap waspada dan menjaga kedisiplinan dalam melindungi diri menghadapi cuaca panas ekstrem. Warga diminta menghindari paparan sinar matahari langsung antara pukul 10.00–16.00 WIB, menggunakan topi, payung, kacamata hitam, dan sunscreen saat beraktivitas di luar ruangan. Kemudian, perbanyak minum air putih, hindari aktivitas fisik berat, dan lindungi anak-anak serta lansia dari paparan panas berlebih. Gubernur juga mengingatkan agar warga memanfaatkan ruang publik yang lebih sejuk dan menjaga kebersihan udara dengan mengurangi emisi kendaraan. “Kita perlu disiplin menjaga diri, cukup minum air, kurangi aktivitas di luar ruangan saat siang hari, dan manfaatkan ruang publik yang lebih sejuk bila perlu. Pemerintah akan terus hadir memastikan layanan masyarakat, khususnya di bidang kesehatan, tetap berjalan optimal,” ujar dia. 3. Langkah strategis lintas dinas Gubernur DKI Jakarta, Pramono Anung,. (Dok. Pemprov DKI) Pemprov DKI Jakarta juga telah merancang berbagai langkah strategis lintas dinas guna meminimalkan dampak dari cuaca panas ekstrem. Antara lain BPBD DKI bekerja sama dengan BMKG memperluas operasi modifikasi cuaca, Dinas Kesehatan menyiapkan layanan darurat untuk menangani kasus dehidrasi, heatstroke , ISPA, serta menggelar edukasi publik agar warga menjaga asupan cairan dan membatasi aktivitas luar ruangan pada pukul 10.00-14.00 WIB. Petugas kesehatan juga melakukan pemantauan dan distribusi air minum bagi kelompok rentan. Kemudian, Dinas Pertamanan dan Lingkungan Hidup melakukan penyemprotan water mist dan penanaman pohon untuk menurunkan suhu mikro, dan Dinas Pendidikan mengatur ulang aktivitas luar ruangan di sekolah. Selain itu, Pemprov juga menggandeng komunitas dan perusahaan air minum untuk menyediakan akses air di ruang publik. Warga diminta terus mengikuti informasi resmi dari BMKG serta melaporkan keadaan darurat melalui layanan 112. Informasi tambahan dapat diakses lewat aplikasi JAKI, jakarta.go.id atau akun resmi @DKIJakarta. Related Articles See More Tamsil Linrung Siap Melawan di Paripuna MPR, Pemilihan Wapres Harus Voting 09 Dec 2026, 17:20 WIB News Kapolri Akui Masih Banyak Warga Belum Kembali ke Rumah Pascakerusuhan Papua 09 Dec 2026, 16:53 WIB News Peringati Hakordia 2026 di Sulteng, KPK Ajak Wujudkan Komitmen Antikorupsi 09 Dec 2026, 16:53 WIB News Panja RUU KKS Soroti Kebocoran Data Berulang dan Pengaturan Sanksi 09 Dec 2026, 16:51 WIB News Sekjen Kementerian ATR/BPN Dalu Agung Darmawan Diperiksa KPK 09 Dec 2026, 16:37 WIB News Kapolri: Hoaks Kendari Picu 39 Aksi di 5 Provinsi Papua 09 Dec 2026, 16:31 WIB Ne"
+  ],
+  "opening": "Pemprov DKI Siaga Hadapi Panas Ekstrem, Fokus Pada Keselamatan Warga Baca artikel IDN Times lainnya di IDN App Install Home News Automotive Business Sport Tech Hype Korea Life Health Food Travel Science Men Opinion For You Cek Gaji CPNS 2026! IDN Times Xplore 2026 Iklanin di IDN INSIDENESIA Quiz #LokalBerdaya Profil Dokter Join Community Home News Indonesia Pemprov DKI Siaga Hadapi Panas Ekstrem, Fokus Keselamatan Warga 17 Oct 2025, 12:41 WIB regina sofya News Channel Add Us on Google Gubernur DKI Jakarta, Pramono Anung,. (Dok. Pemprov DKI) Intinya Sih Mitigasi cepat dan terukur di seluruh sektor Imbauan gaya hidup aman saat cuaca panas This section summary was AI-assisted and reviewed by our editorial team. Take a Deeper Read Cara Cek Estimasi Gaji Tiap Formasi CPNS 2026, Ikuti Langkahnya! Read Article Jakarta, IDN Times - Pemerintah Provinsi (Pemprov) DKI Jakarta menyiagakan seluruh jajaran untuk menghadapi cuaca panas ekstrem yang melanda Ibu Kota dalam beberapa hari terakhir. Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) mencatat suhu udara di Jakarta pada Rabu (16/10/2025) mencapai 35 derajat Celsius, dengan kisaran suhu harian antara 26 hingga 34 derajat Celsius. Sementara itu, pada 14 Oktober 2025, sejumlah wilayah di Jakarta mengalami suhu yang lebih tinggi, yakni berkisar antara 34 hingga 37 derajat Celsius. Kondisi ini diperkirakan masih akan berlangsung hingga awal November akibat gerak semu matahari serta penguatan Monsun Australia. 1. Mitigasi cepat dan te"
+ },
+ "src-ce-jk-rmid25": {
+  "url": "https://rm.id/baca-berita/megapolitan/286753/dki-terapkan-6-jurus-redam-dampak-buruk-waspada-cuaca-ekstrem-bisa-ganggu-fungsi-otak",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-09",
+  "archive": "https://web.archive.org/web/20251025233027/https://rm.id/baca-berita/megapolitan/286753/dki-terapkan-6-jurus-redam-dampak-buruk-waspada-cuaca-ekstrem-bisa-ganggu-fungsi-otak",
+  "title": "",
+  "found": {
+   "water mist": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "src-ce-jk-antm26": {
+  "url": "https://megapolitan.antaranews.com/berita/515046/warga-dki-diminta-waspada-risiko-kesehatan-saat-cuaca-panas-ekstrem",
+  "status": "OK",
+  "http": 200,
+  "checked": "2026-12-09",
+  "archive": "https://web.archive.org/web/20260714070244/https://megapolitan.antaranews.com/berita/515046/warga-dki-diminta-waspada-risiko-kesehatan-saat-cuaca-panas-ekstrem",
+  "title": "Warga DKI diminta waspada risiko kesehatan saat cuaca panas ekstrem - ANTARA News Megapolitan",
+  "found": {
+   "Chico": true,
+   "Masyarakat DKI Jakarta diimbau mewaspadai dan menerapkan langkah pencegahan": true,
+   "lansia, anak-anak, pekerja luar ruangan dan penyandang kondisi kesehatan tertentu": true,
+   "diinstruksikan memperkuat sosialisasi melalui RT/RW": true,
+   "monitoring kesehatan di Puskesmas dan Posyandu": true
+  },
+  "around": [
+   "date Depok Update Sukabumi Update Bekasi Update Purwasuka Update Lifestyle Iptek Artikel Lingkungan Hidup Wisata Lainnya Internasional Olahraga Nusantara Foto Video Home Pages Search Result Style 1 Style 2 Login Register Contact 404 Error About Style 1 Style 2 Category contact © 2020 Home Nasional Warga DKI diminta waspada risiko kesehatan saat cuaca panas ekstrem Warga DKI diminta waspada risiko kesehatan saat cuaca panas ekstrem Kamis, 19 Maret 2026 12:52 WIB Arsip Foto - Warga berpayungan saat cuaca panas terik meliputi Jakarta pada Senin (24/4/2023). ANTARA FOTO/Fauzan. Jakarta (ANTARA) - Masyarakat DKI Jakarta diimbau mewaspadai dan menerapkan langkah pencegahan agar terhindar dari risiko kesehatan di tengah cuaca panas ekstrem. Imbauan Pemerintah Provinsi (Pemprov) DKI Jakarta disampaikan melalui Staf Khusus Gubernur dan Wakil Gubernur Jakarta Bidang Komunikasi Publik Chico Hakim di Jakarta, Kamis. \"Kami memahami keluhan warga yang dirasakan langsung, termasuk ketidaknyamanan beraktivitas di luar ruangan, panas yang terasa hingga sore hari serta dampak pada kelompok rentan seperti lansia, anak-anak, pekerja luar ruangan dan penyandang kondisi kesehatan tertentu,\" katanya. Chico mengatakan, Gubernur DKI Jakarta Pramono Anung Wibowo juga telah mengingatkan tentang prakiraan BMKG bahwa ibu kota akan dilanda panas ekstrem dalam beberapa hari. Untuk itu, Pramono meminta agar masyarakat tidak khawatir berlebihan dan tetap melakukan langkah pencegahan agar terhindar dari risiko kesehatan di tengah peringatan cuaca panas ekstrem. Chico mengatakan, Pemprov DKI Jakarta terus berkoordinasi dengan BMKG untuk pemantauan harian dan peringatan dini. Pemprov DKI Jakarta juga memantau perkembangan cuaca menjelang periode mendatang agar langkah antisipasi dapat disesuaikan secara cepat. \"Kami pun mengajak seluruh warga Jakarta untuk saling mengingatkan dan menjaga kesehatan bersama,\" kata Chico. Baca juga: BMKG prakirakan sejumlah wilayah diguyur hujan lebat hingga petir pada Kamis Baca juga: BBMKG prakirakan Bali diguyur hujan ringan saat Hari Suci Nyepi Berikut langkah yang bisa dilakukan oleh masyarakat untuk menghadapi cuaca panas ekstrem: 1. Tingkatkan asupan cairan dengan minum air putih minimal 8-10 gelas sehari, lebih banyak lagi saat beraktivitas di luar atau merasa haus berlebih. Hindari minuman berkafein dan beralkohol yang dapat mempercepat dehidrasi. 2. Batasi aktivitas luar ruangan pada jam puncak panas (sekitar pukul 10.00-15.00 WIB). Jika harus beraktivitas, gunakan pelindung seperti topi, payung, pakaian berwarna terang dan longgar, kacamata hitam serta tabir surya SPF minimal 30. 3. Perhatikan kelompok rentan yakni lansia, balita, pekerja outdoor dan penderita penyakit kronis seperti jantung, diabetes dan lain-lain. Pastikan mereka berada di tempat teduh dan sejuk sebisa mungkin. 4. Kenali gejala bahaya panas: Pusing berat, mual, muntah, lemas ekstrem, kulit kering dan panas atau kejang. Segera bawa ke fasilitas kesehatan terdekat atau hubungi 112 untuk bantuan darurat. 5. Koordinasi lintas instansi: BPBD DKI Jakarta, Dinas Kesehatan, Wali Kota Administrasi serta lurah dan camat se-DKI telah diinstruksikan memperkuat sosialisasi melalui RT/RW, serta monitoring kesehatan di Puskesmas dan Posyandu. Pewarta: Lifia Mawaddah Putri Editor : Heri Sutarman COPYRIGHT ANTARA 2026 Dilarang keras mengambil konten, melakukan crawling atau pengindeksan otomatis untuk AI di situs web ini tanpa izin tertulis dari Kantor Berita ANTARA. Pemprov dki panas ekstrem jakarta cuaca jakarta Cuaca ekstrem BMKG --> Berita Terkait Pemprov DKI siapkan 12 ikon Ibu Kota jadi serba ungu sambut rangkaian konser grup musik BTS 6 Desember 2026 12:19 DKI Jakarta perkuat layanan penjemputan sampah besar gratis bagi warga 4 Desember 2026 12:51 Penyelenggaraan konser MCR dan Guns N Roses beri dampak ekonomi Rp422 miliar 1 Desember 2026 19:49 Gubernur DKI Jakarta bersyukur bila Persija punya stadion sendiri, asal di Jakarta 30 November 2026 14:30 Pemprov DKI libatkan Jakmania pulihkan fasilitas publik di Bundaran HI saat HUT ke 98 Persija 28 November 2026 17:01 Pemprov DK"
+  ],
+  "opening": "Warga DKI diminta waspada risiko kesehatan saat cuaca panas ekstrem - ANTARA News Megapolitan --> Antaranews Antara Foto Terkini Terpopuler Top News Rilis Pers Home Nasional Kabar Megapolitan Bogor Update Depok Update Sukabumi Update Bekasi Update Purwasuka Update Lifestyle Iptek Artikel Lingkungan Hidup Wisata Lainnya Internasional Olahraga Nusantara Foto Video Home Pages Search Result Style 1 Style 2 Login Register Contact 404 Error About Style 1 Style 2 Category contact © 2020 Home Nasional Warga DKI diminta waspada risiko kesehatan saat cuaca panas ekstrem Warga DKI diminta waspada risiko kesehatan saat cuaca panas ekstrem Kamis, 19 Maret 2026 12:52 WIB Arsip Foto - Warga berpayungan saat cuaca panas terik meliputi Jakarta pada Senin (24/4/2023). ANTARA FOTO/Fauzan. Jakarta (ANTARA) - Masyarakat DKI Jakarta diimbau mewaspadai dan menerapkan langkah pencegahan agar terhindar dari risiko kesehatan di tengah cuaca panas ekstrem. Imbauan Pemerintah Provinsi (Pemprov) DKI Jakarta disampaikan melalui Staf Khusus Gubernur dan Wakil Gubernur Jakarta Bidang Komunikasi Publik Chico Hakim di Jakarta, Kamis. \"Kami memahami keluhan warga yang dirasakan langsung, termasuk ketidaknyamanan beraktivitas di luar ruangan, panas yang terasa hingga sore hari serta dampak pada kelompok rentan seperti lansia, anak-anak, pekerja luar ruangan dan penyandang kondisi kesehatan tertentu,\" katanya. Chico mengatakan, Gubernur DKI Jakarta Pramono Anung Wibowo juga telah mengingatkan tentang prakiraan B"
+ },
+ "src-ce-jk-ktv26": {
+  "url": "https://www.kompas.tv/regional/657974/panas-ekstrem-di-jakarta-dinkes-siagakan-31-rsud-dan-lebih-dari-300-puskesmas",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-09",
+  "archive": "https://web.archive.org/web/20260321025436/https://www.kompas.tv/regional/657974/panas-ekstrem-di-jakarta-dinkes-siagakan-31-rsud-dan-lebih-dari-300-puskesmas",
+  "title": "",
+  "found": {
+   "puskesmas": false,
+   "Sebanyak 31 rumah sakit daerah (RSUD), 44 puskesmas, serta 292 puskesmas pembantu disiagakan": false,
+   "sistem rujukan terintegrasi": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "src-ce-jk-bbt26": {
+  "url": "https://www.bloombergtechnoz.com/detail-news/103446/pemprov-dki-jakarta-minta-masyarakat-waspadai-panas-ekstrem",
+  "status": "OK",
+  "http": 200,
+  "checked": "2026-12-09",
+  "archive": "https://web.archive.org/web/20260518090231/https://www.bloombergtechnoz.com/detail-news/103446/pemprov-dki-jakarta-minta-masyarakat-waspadai-panas-ekstrem",
+  "title": "Pemprov DKI Jakarta Minta Masyarakat Waspadai Panas Ekstrem - Gaya Hidup",
+  "found": {
+   "Ani Ruspitawati": true,
+   "sempat menyentuh 35,6 derajat Celsius": true,
+   "hingga mendekati periode Lebaran 2026": true
+  },
+  "around": [
+   "en --> Cek Fakta Z-Zone Data Market --> Technozpedia --> Podcast --> Foto Infografis Video Indeks --> --> --> Home Gaya Hidup Gaya Hidup Pemprov DKI Jakarta Minta Masyarakat Waspadai Panas Ekstrem --> Redaksi 19 March 2026 15:15 Warga berjalan sambil memakai payung saat cuaca panas di Jalan Jend Sudirman, Jakarta, Selasa (14/10/2025). (Bloomberg Technoz/Andrean Kristianto) Bloomberg Technoz, Jakarta - Dinas Kesehatan DKI Jakarta mengingatkan masyarakat untuk meningkatkan kewaspadaan terhadap suhu panas tinggi yang terjadi dalam beberapa waktu terakhir. Suhu udara di wilayah DKI Jakarta bahkan sempat menyentuh 35,6 derajat Celsius. Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) memperkirakan kondisi cuaca panas ini masih akan berlanjut hingga mendekati periode Lebaran 2026. \"Dinas Kesehatan DKI Jakarta mengimbau masyarakat untuk menjaga kondisi tubuh saat cuaca panas untuk mencegah gangguan kesehatan,\" ujar Kepala Dinas Kesehatan DKI Jakarta, Ani Ruspitawati, Kamis (19/3/2026). Ia menjelaskan, terdapat sejumlah risiko kesehatan yang perlu diantisipasi selama periode panas ekstrem tersebut. --> --> Salah satunya adalah heat stroke, yakni kondisi darurat medis yang ditandai dengan suhu tubuh sangat tinggi, kulit terasa panas dan kering, serta gangguan kesadaran. Selain itu, heat exhaustion juga berpotensi terjadi, dengan gejala seperti pusing, mual, sakit kepala, kram otot, dan keringat berlebih. Baca Juga Ekspor Minyak Venezuela ke AS Lompat Dua Kali Lipat 7 Cara Membuat Bolu Karamel Hasil Lembut dan Bersarang 5 Sewa Motor Sekitar Malioboro Jogja dengan Rating Tinggi Next article Z-Zone --> --> Olympus DAO chases a new ATH after fresh bond offerings and partnerships 2 menit lalu Olympus DAO chases a new ATH after fresh bond offerings and partnerships 2 menit lalu Olympus DAO chases a new ATH after fresh bond offerings and part"
+  ],
+  "opening": "--> Pemprov DKI Jakarta Minta Masyarakat Waspadai Panas Ekstrem - Gaya Hidup --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> Login Register --> Home Market Technology Global News Wealth Pursuits Z-Zone Equality Zona Hijau Crypto Technopedia Market Data Lainnya Podcast Foto Video Infografis Indeks --> Market Market Ekonomi Investasi Pasar Modal Komoditi Valuta Asing Daya Beli Kuat di Atas Kertas, Begini Fakta di Lapangan Rupiah Menguat ke Rp18.379/US$, Pasar Tunggu Kabar The Fed Risiko MSCI Masih Ada, IHSG Turun 1,7% Hingga Terlemah di Asia Teknologi Teknologi Teknologi Sains Startup Kripto Agen AI Cora, Cara Canva Dongkrak Valuasi yang Turun Rp257 T AS Sebut Ada Sosok yang Sengaja Alihkan Chip AI untuk Megaspeed Anak-anak di Inggris Bakal Dilarang Akses Discord, TikTok, juga X Global Global Asia Timur Tengah Eropa Amerika Afrika Houthi Serang Menara Ikonik Kingdom Tower di Riyadh, 13 Terluka Intelijen AS Peringatkan Ancaman Serangan Mematikan dari Iran Suku Bunga Diprediksi Naik, Trump Kritik Keras Kebijakan The Fed Nasional Nasional Politik Berita & Peristiwa Prabowo Klaim Turut Tegang Tunggu Sosok Wapres Terpilih Polri Tetapkan 14 Tersangka Kerusuhan di Papua KPK Ungkap Isi Pemeriksaan Eks Kepala BNPB Suharyanto Finansial Finansial Perbankan Asuransi Pembiayaan Pemerintah Patok Penyaluran KUR 2027 Rp386 T, Melonjak 27% Bank Dunia: Nasabah Beralih Simpan Valas di Tengah Rupiah Lesu Aset Industri Asuransi Susut 0,44% Jadi Rp1.186 T per Oktober Busi"
+ },
+ "src-ce-jk-bmkg26": {
+  "url": "https://www.bmkg.go.id/berita/utama/tekan-polusi-udara-dan-suhu-panas-jakarta-bmkg-bpbd-dki-laksanakan-modifikasi-cuaca",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-09",
+  "archive": "https://web.archive.org/web/20261209102602/https://www.bmkg.go.id/berita/utama/tekan-polusi-udara-dan-suhu-panas-jakarta-bmkg-bpbd-dki-laksanakan-modifikasi-cuaca",
+  "title": "",
+  "found": {
+   "modifikasi cuaca": false,
+   "Tekan Polusi Udara dan Suhu Panas Jakarta": false,
+   "melaksanakan operasi modifikasi cuaca (OMC) di wilayah Jakarta": false,
+   "23 Oktober 2026": false
+  },
+  "around": [],
+  "opening": ""
  }
 }

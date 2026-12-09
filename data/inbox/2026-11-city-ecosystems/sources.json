@@ -1737,25 +1737,9 @@
   "kind": "official page",
   "where": "Indonesia",
   "expect": [
-   "extreme heat",
-   "instructed all regional apparatuses to act quickly in mitigating the impact of the extreme heat in Jakarta",
-   "Meteorology, Climatology, and Geophysics Agency (BMKG)",
-   "BPBD is expanding weather modification operations",
-   "Health Agency (Dinkes) has increased the readiness of healthcare facilities",
-   "distribute drinking water to vulnerable groups",
-   "Parks and City Forest Agency, in collaboration with the Environmental Agency, is accelerating tree planting and water mist spraying during peak heat hours",
-   "every school implements an emergency standard operating procedure for hot temperatures",
-   "112 service",
-   "JAKI app"
+   "extreme heat"
   ],
-  "claims": [
-   "c-jk-alert",
-   "c-jk-weather",
-   "c-jk-health",
-   "c-jk-green",
-   "c-jk-schools",
-   "c-jk-channels"
-  ],
+  "claims": [],
   "archive": "https://web.archive.org/web/20261209092654/https://m.beritajakarta.id/en/read/60561/prioritize-residents-safety-jakarta-on-alert-for-extreme-heat",
   "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  },
@@ -1772,13 +1756,9 @@
   "kind": "official page",
   "where": "Indonesia",
   "expect": [
-   "Health Agency",
-   "Jakarta Provincial Government through Health Agency has urged the public",
-   "vulnerable groups such as the elderly, children, and outdoor workers"
+   "Health Agency"
   ],
-  "claims": [
-   "c-jk-dinkes26"
-  ],
+  "claims": [],
   "archive": "https://web.archive.org/web/20261209092740/https://www.beritajakarta.id/en/read/151523/health-agency-urges-public-to-be-alert-for-extreme-hot-weather",
   "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  },
@@ -1795,12 +1775,9 @@
   "kind": "news report",
   "where": "Indonesia",
   "expect": [
-   "35,6 derajat",
-   "35,6 derajat Celsius di Stasiun Meteorologi Halim Perdanakusuma"
+   "35,6 derajat"
   ],
-  "claims": [
-   "c-jk-temp"
-  ],
+  "claims": [],
   "archive": "https://web.archive.org/web/20260318120453/https://tirto.id/suhu-jakarta-tembus-356-derajat-pemprov-minta-warga-waspada-hsUN",
   "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  },
@@ -2294,6 +2271,202 @@
    "c-mum-statutory"
   ],
   "archive": "https://web.archive.org/web/20260605120839/https://www.freepressjournal.in/amp/analysis/a-glass-of-water-is-no-replacement-for-statutory-heat-mitigation-responsibility",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-jk-kj25",
+  "type": "source",
+  "keys": [
+   "jk-kj25"
+  ],
+  "title": "Pemprov DKI Siaga Hadapi Panas Ekstrem",
+  "publisher": "Koran Jakarta",
+  "year": 2025,
+  "url": "https://koran-jakarta.com/2025-10-17/pemprov-dki-siaga-hadapi-panas-ekstrem",
+  "kind": "news report",
+  "where": "Indonesia",
+  "expect": [
+   "Pramono"
+  ],
+  "claims": [],
+  "archive": "https://web.archive.org/web/20251118182620/https://koran-jakarta.com/2025-10-17/pemprov-dki-siaga-hadapi-panas-ekstrem",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-jk-ant25",
+  "type": "source",
+  "keys": [
+   "jk-ant25"
+  ],
+  "title": "Pramono instruksikan mitigasi dampak cuaca panas ekstrem di Jakarta",
+  "publisher": "ANTARA",
+  "year": 2025,
+  "url": "https://www.antaranews.com/berita/5178905/pramono-instruksikan-mitigasi-dampak-cuaca-panas-ekstrem-di-jakarta",
+  "kind": "news report",
+  "where": "Indonesia",
+  "expect": [
+   "Pramono",
+   "Gubernur DKI Jakarta Pramono Anung telah menginstruksikan jajarannya untuk mengambil langkah-langkah mitigasi",
+   "melanjutkan dan memperluas Operasi Modifikasi Cuaca (OMC) untuk mengatur distribusi curah hujan dan mengurangi intensitas panas",
+   "meningkatkan kesiapan fasilitas kesehatan untuk menangani kasus terkait panas ekstrem, seperti dehidrasi, heatstroke, dan ISPA",
+   "mempercepat program penanaman pohon untuk mengurangi efek",
+   "melaporkan kondisi darurat melalui layanan 112",
+   "Informasi lebih lanjut dapat diakses melalui JAKI"
+  ],
+  "claims": [
+   "c-jk-alert",
+   "c-jk-weather",
+   "c-jk-health",
+   "c-jk-green",
+   "c-jk-channels"
+  ],
+  "archive": "https://web.archive.org/web/20260720104235/https://www.antaranews.com/berita/5178905/pramono-instruksikan-mitigasi-dampak-cuaca-panas-ekstrem-di-jakarta",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-jk-idn25",
+  "type": "source",
+  "keys": [
+   "jk-idn25"
+  ],
+  "title": "Pemprov DKI Siaga Hadapi Panas Ekstrem, Fokus pada Keselamatan Warga",
+  "publisher": "IDN Times",
+  "year": 2025,
+  "url": "https://www.idntimes.com/news/indonesia/pemprov-dki-siaga-hadapi-panas-ekstrem-fokus-pada-keselamatan-warga-00-kb4l4-cwhd4w",
+  "kind": "news report",
+  "where": "Indonesia",
+  "expect": [
+   "Pramono",
+   "menginstruksikan seluruh perangkat daerah untuk melakukan mitigasi berbasis data dan kolaborasi lintas sektor",
+   "(16/10/2025) mencapai 35 derajat Celsius",
+   "distribusi air minum bagi kelompok rentan",
+   "melakukan penyemprotan water mist dan penanaman pohon untuk menurunkan suhu mikro",
+   "Dinas Pendidikan mengatur ulang aktivitas luar ruangan di sekolah",
+   "menggandeng komunitas dan perusahaan air minum untuk menyediakan akses air di ruang publik"
+  ],
+  "claims": [
+   "c-jk-alert",
+   "c-jk-health",
+   "c-jk-green",
+   "c-jk-schools",
+   "c-jk-water25"
+  ],
+  "archive": "https://web.archive.org/web/20251113201932/https://www.idntimes.com/news/indonesia/pemprov-dki-siaga-hadapi-panas-ekstrem-fokus-pada-keselamatan-warga-00-kb4l4-cwhd4w",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-jk-rmid25",
+  "type": "source",
+  "keys": [
+   "jk-rmid25"
+  ],
+  "title": "DKI Terapkan 6 Jurus Redam Dampak Buruk",
+  "publisher": "Rakyat Merdeka (RM.id)",
+  "year": 2025,
+  "url": "https://rm.id/baca-berita/megapolitan/286753/dki-terapkan-6-jurus-redam-dampak-buruk-waspada-cuaca-ekstrem-bisa-ganggu-fungsi-otak",
+  "kind": "news report",
+  "where": "Indonesia",
+  "expect": [
+   "water mist"
+  ],
+  "claims": [],
+  "archive": "https://web.archive.org/web/20251025233027/https://rm.id/baca-berita/megapolitan/286753/dki-terapkan-6-jurus-redam-dampak-buruk-waspada-cuaca-ekstrem-bisa-ganggu-fungsi-otak",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-jk-antm26",
+  "type": "source",
+  "keys": [
+   "jk-antm26"
+  ],
+  "title": "Warga DKI diminta waspada risiko kesehatan saat cuaca panas ekstrem",
+  "publisher": "ANTARA Megapolitan",
+  "year": 2026,
+  "url": "https://megapolitan.antaranews.com/berita/515046/warga-dki-diminta-waspada-risiko-kesehatan-saat-cuaca-panas-ekstrem",
+  "kind": "news report",
+  "where": "Indonesia",
+  "expect": [
+   "Chico",
+   "Masyarakat DKI Jakarta diimbau mewaspadai dan menerapkan langkah pencegahan",
+   "lansia, anak-anak, pekerja luar ruangan dan penyandang kondisi kesehatan tertentu",
+   "diinstruksikan memperkuat sosialisasi melalui RT/RW",
+   "monitoring kesehatan di Puskesmas dan Posyandu"
+  ],
+  "claims": [
+   "c-jk-dinkes26",
+   "c-jk-rtrw26"
+  ],
+  "archive": "https://web.archive.org/web/20260714070244/https://megapolitan.antaranews.com/berita/515046/warga-dki-diminta-waspada-risiko-kesehatan-saat-cuaca-panas-ekstrem",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-jk-ktv26",
+  "type": "source",
+  "keys": [
+   "jk-ktv26"
+  ],
+  "title": "Panas Ekstrem di Jakarta, Dinkes Siagakan 31 RSUD dan Lebih dari 300 Puskesmas",
+  "publisher": "Kompas TV",
+  "year": 2026,
+  "url": "https://www.kompas.tv/regional/657974/panas-ekstrem-di-jakarta-dinkes-siagakan-31-rsud-dan-lebih-dari-300-puskesmas",
+  "kind": "news report",
+  "where": "Indonesia",
+  "expect": [
+   "puskesmas",
+   "Sebanyak 31 rumah sakit daerah (RSUD), 44 puskesmas, serta 292 puskesmas pembantu disiagakan",
+   "sistem rujukan terintegrasi"
+  ],
+  "claims": [
+   "c-jk-rsud26"
+  ],
+  "archive": "https://web.archive.org/web/20260321025436/https://www.kompas.tv/regional/657974/panas-ekstrem-di-jakarta-dinkes-siagakan-31-rsud-dan-lebih-dari-300-puskesmas",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-jk-bbt26",
+  "type": "source",
+  "keys": [
+   "jk-bbt26"
+  ],
+  "title": "Pemprov DKI Jakarta Minta Masyarakat Waspadai Panas Ekstrem",
+  "publisher": "Bloomberg Technoz",
+  "year": 2026,
+  "url": "https://www.bloombergtechnoz.com/detail-news/103446/pemprov-dki-jakarta-minta-masyarakat-waspadai-panas-ekstrem",
+  "kind": "news report",
+  "where": "Indonesia",
+  "expect": [
+   "Ani Ruspitawati",
+   "sempat menyentuh 35,6 derajat Celsius",
+   "hingga mendekati periode Lebaran 2026"
+  ],
+  "claims": [
+   "c-jk-temp"
+  ],
+  "archive": "https://web.archive.org/web/20260518090231/https://www.bloombergtechnoz.com/detail-news/103446/pemprov-dki-jakarta-minta-masyarakat-waspadai-panas-ekstrem",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ce-jk-bmkg26",
+  "type": "source",
+  "keys": [
+   "jk-bmkg26"
+  ],
+  "title": "Tekan Polusi Udara dan Suhu Panas Jakarta, BMKG-BPBD DKI Laksanakan Modifikasi Cuaca",
+  "publisher": "BMKG",
+  "year": 2026,
+  "url": "https://www.bmkg.go.id/berita/utama/tekan-polusi-udara-dan-suhu-panas-jakarta-bmkg-bpbd-dki-laksanakan-modifikasi-cuaca",
+  "kind": "press release",
+  "where": "Indonesia",
+  "expect": [
+   "modifikasi cuaca",
+   "Tekan Polusi Udara dan Suhu Panas Jakarta",
+   "melaksanakan operasi modifikasi cuaca (OMC) di wilayah Jakarta",
+   "23 Oktober 2026"
+  ],
+  "claims": [
+   "c-jk-omc26"
+  ],
+  "archive": "https://web.archive.org/web/20261209102602/https://www.bmkg.go.id/berita/utama/tekan-polusi-udara-dan-suhu-panas-jakarta-bmkg-bpbd-dki-laksanakan-modifikasi-cuaca",
   "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  }
 ]

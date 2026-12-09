@@ -7040,12 +7040,12 @@
     "what": "Feature published",
     "date": "2026-12-09"
    },
-   "review": "Ninety-two public sources staged for the shared batch and checked in several runs, with archive copies for pages that refuse automated readers; 136 of 148 claims across the batch's twelve cities passed. A second-model critique reworded plans, scenarios and official accounts so none runs ahead of its source. Six pages could not be read, so twelve claims are held: Jakarta provincial news of October 2025, UNDP work with Bangkok, and UNEP heat cooperation in Mumbai among them. No organisation was contacted.",
+   "review": "One hundred public sources staged for the shared batch and checked in several runs, with archive copies for pages that refuse automated readers; 146 of 152 claims across the batch's twelve cities passed. A second-model critique reworded plans, scenarios and official accounts so none runs ahead of its source. A Bahasa Indonesia pass read Jakarta's provincial response through Indonesian news reports, after the English-language provincial pages refused automated readers. Six claims are held, among them UNDP work with Bangkok, UNEP heat cooperation in Mumbai and a March 2026 hospital standby in Jakarta. No organisation was contacted.",
    "effort": {
     "asked": "Who is working on heat in Delhi, Mumbai, Bangkok, Singapore and Jakarta, what exactly are they doing, and what is still only planned?",
     "inbox": "data/inbox/2026-11-city-ecosystems",
     "dropped": "research/2026-11/city-ecosystems/dropped-after-check.json",
-    "open": "Independent evaluations of any measure in the five cities; Thai, Bahasa Indonesia, Hindi and Marathi sources read more fully; what the Jakarta measures of October 2025 delivered; spending records behind the Mumbai climate budget."
+    "open": "Independent evaluations of any measure in the five cities; Thai, Hindi and Marathi sources read more fully; what the Jakarta measures of October 2025 and March 2026 delivered; spending records behind the Mumbai climate budget."
    },
    "pages": [
     [

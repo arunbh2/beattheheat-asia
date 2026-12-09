@@ -451,25 +451,13 @@
    "recorded 21 heat-related deaths in 2025": true
   },
   "https://m.beritajakarta.id/en/read/60561/prioritize-residents-safety-jakarta-on-alert-for-extreme-heat": {
-   "extreme heat": false,
-   "instructed all regional apparatuses to act quickly in mitigating the impact of the extreme heat in Jakarta": false,
-   "Meteorology, Climatology, and Geophysics Agency (BMKG)": false,
-   "BPBD is expanding weather modification operations": false,
-   "Health Agency (Dinkes) has increased the readiness of healthcare facilities": false,
-   "distribute drinking water to vulnerable groups": false,
-   "Parks and City Forest Agency, in collaboration with the Environmental Agency, is accelerating tree planting and water mist spraying during peak heat hours": false,
-   "every school implements an emergency standard operating procedure for hot temperatures": false,
-   "112 service": false,
-   "JAKI app": false
+   "extreme heat": false
   },
   "https://www.beritajakarta.id/en/read/151523/health-agency-urges-public-to-be-alert-for-extreme-hot-weather": {
-   "Health Agency": false,
-   "Jakarta Provincial Government through Health Agency has urged the public": false,
-   "vulnerable groups such as the elderly, children, and outdoor workers": false
+   "Health Agency": false
   },
   "https://tirto.id/suhu-jakarta-tembus-356-derajat-pemprov-minta-warga-waspada-hsUN": {
-   "35,6 derajat": false,
-   "35,6 derajat Celsius di Stasiun Meteorologi Halim Perdanakusuma": false
+   "35,6 derajat": false
   },
   "https://inp.polri.go.id/artikel/jakarta-governor-urges-vigilance-as-extreme-heat-grips-capital": {
    "BMKG": true,
@@ -580,6 +568,53 @@
    "calls for heat to be recognised as a disaster": true,
    "statutory heat action plans": true,
    "shade and cooling shelters as essential public infrastructure": true
+  },
+  "https://koran-jakarta.com/2025-10-17/pemprov-dki-siaga-hadapi-panas-ekstrem": {
+   "Pramono": false
+  },
+  "https://www.antaranews.com/berita/5178905/pramono-instruksikan-mitigasi-dampak-cuaca-panas-ekstrem-di-jakarta": {
+   "Pramono": true,
+   "Gubernur DKI Jakarta Pramono Anung telah menginstruksikan jajarannya untuk mengambil langkah-langkah mitigasi": true,
+   "melanjutkan dan memperluas Operasi Modifikasi Cuaca (OMC) untuk mengatur distribusi curah hujan dan mengurangi intensitas panas": true,
+   "meningkatkan kesiapan fasilitas kesehatan untuk menangani kasus terkait panas ekstrem, seperti dehidrasi, heatstroke, dan ISPA": true,
+   "mempercepat program penanaman pohon untuk mengurangi efek": true,
+   "melaporkan kondisi darurat melalui layanan 112": true,
+   "Informasi lebih lanjut dapat diakses melalui JAKI": true
+  },
+  "https://www.idntimes.com/news/indonesia/pemprov-dki-siaga-hadapi-panas-ekstrem-fokus-pada-keselamatan-warga-00-kb4l4-cwhd4w": {
+   "Pramono": true,
+   "menginstruksikan seluruh perangkat daerah untuk melakukan mitigasi berbasis data dan kolaborasi lintas sektor": true,
+   "(16/10/2025) mencapai 35 derajat Celsius": true,
+   "distribusi air minum bagi kelompok rentan": true,
+   "melakukan penyemprotan water mist dan penanaman pohon untuk menurunkan suhu mikro": true,
+   "Dinas Pendidikan mengatur ulang aktivitas luar ruangan di sekolah": true,
+   "menggandeng komunitas dan perusahaan air minum untuk menyediakan akses air di ruang publik": true
+  },
+  "https://rm.id/baca-berita/megapolitan/286753/dki-terapkan-6-jurus-redam-dampak-buruk-waspada-cuaca-ekstrem-bisa-ganggu-fungsi-otak": {
+   "water mist": false
+  },
+  "https://megapolitan.antaranews.com/berita/515046/warga-dki-diminta-waspada-risiko-kesehatan-saat-cuaca-panas-ekstrem": {
+   "Chico": true,
+   "Masyarakat DKI Jakarta diimbau mewaspadai dan menerapkan langkah pencegahan": true,
+   "lansia, anak-anak, pekerja luar ruangan dan penyandang kondisi kesehatan tertentu": true,
+   "diinstruksikan memperkuat sosialisasi melalui RT/RW": true,
+   "monitoring kesehatan di Puskesmas dan Posyandu": true
+  },
+  "https://www.kompas.tv/regional/657974/panas-ekstrem-di-jakarta-dinkes-siagakan-31-rsud-dan-lebih-dari-300-puskesmas": {
+   "puskesmas": false,
+   "Sebanyak 31 rumah sakit daerah (RSUD), 44 puskesmas, serta 292 puskesmas pembantu disiagakan": false,
+   "sistem rujukan terintegrasi": false
+  },
+  "https://www.bloombergtechnoz.com/detail-news/103446/pemprov-dki-jakarta-minta-masyarakat-waspadai-panas-ekstrem": {
+   "Ani Ruspitawati": true,
+   "sempat menyentuh 35,6 derajat Celsius": true,
+   "hingga mendekati periode Lebaran 2026": true
+  },
+  "https://www.bmkg.go.id/berita/utama/tekan-polusi-udara-dan-suhu-panas-jakarta-bmkg-bpbd-dki-laksanakan-modifikasi-cuaca": {
+   "modifikasi cuaca": false,
+   "Tekan Polusi Udara dan Suhu Panas Jakarta": false,
+   "melaksanakan operasi modifikasi cuaca (OMC) di wilayah Jakarta": false,
+   "23 Oktober 2026": false
   }
  },
  "https://www.downtoearth.org.in/climate-change/beyond-the-thermometer-ahmedabad-uses-cool-roofs-misting-bus-stops-heat-insurance-for-climate-resilience": "OK",
@@ -673,5 +708,13 @@
  "https://www.etvbharat.com/en/state/heatwave-alert-across-maharashtra-yellow-alert-for-mumbai-amid-rising-temperatures-health-risks-enn26041702959": "OK",
  "https://www.knocksense.com/mumbai/mumbai-hospitals-medical-colleges-prepare-to-tackle-heat-stroke-patients-guidelines-released": "OK",
  "https://www.freepressjournal.in/mumbai/mumbai-heatwaves-rise-as-city-loses-81-per-cent-open-land-experts-urge-heat-action-plan-amid-growing-health-risks": "OK",
- "https://www.freepressjournal.in/amp/analysis/a-glass-of-water-is-no-replacement-for-statutory-heat-mitigation-responsibility": "OK"
+ "https://www.freepressjournal.in/amp/analysis/a-glass-of-water-is-no-replacement-for-statutory-heat-mitigation-responsibility": "OK",
+ "https://koran-jakarta.com/2025-10-17/pemprov-dki-siaga-hadapi-panas-ekstrem": "BLOCKED",
+ "https://www.antaranews.com/berita/5178905/pramono-instruksikan-mitigasi-dampak-cuaca-panas-ekstrem-di-jakarta": "OK",
+ "https://www.idntimes.com/news/indonesia/pemprov-dki-siaga-hadapi-panas-ekstrem-fokus-pada-keselamatan-warga-00-kb4l4-cwhd4w": "OK",
+ "https://rm.id/baca-berita/megapolitan/286753/dki-terapkan-6-jurus-redam-dampak-buruk-waspada-cuaca-ekstrem-bisa-ganggu-fungsi-otak": "BLOCKED",
+ "https://megapolitan.antaranews.com/berita/515046/warga-dki-diminta-waspada-risiko-kesehatan-saat-cuaca-panas-ekstrem": "OK",
+ "https://www.kompas.tv/regional/657974/panas-ekstrem-di-jakarta-dinkes-siagakan-31-rsud-dan-lebih-dari-300-puskesmas": "BLOCKED",
+ "https://www.bloombergtechnoz.com/detail-news/103446/pemprov-dki-jakarta-minta-masyarakat-waspadai-panas-ekstrem": "OK",
+ "https://www.bmkg.go.id/berita/utama/tekan-polusi-udara-dan-suhu-panas-jakarta-bmkg-bpbd-dki-laksanakan-modifikasi-cuaca": "BLOCKED"
 }

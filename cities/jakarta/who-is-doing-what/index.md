@@ -5,7 +5,7 @@ updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
-> Who is working on heat in Jakarta, what they are doing, what can be used and what is still only planned: 6 activities and open questions, each checked against its source.
+> Who is working on heat in Jakarta, what they are doing, what can be used and what is still only planned: 9 activities and open questions, each checked against its source.
 
 Cities
 
@@ -13,15 +13,17 @@ Cities
 
 Who is working on heat in the city, what exactly they are doing, what anyone can use, and what is still only planned. Built from public sources, each line checked against its source.
 
-Jakarta's provincial government responds to heat episode by episode. In March 2026, after a heatwave forecast, the governor advised residents and said health facilities were ready, and the Health Office warned of heat illness; earlier measures described in October 2025 could not be read by the source check. No standing city heat action plan was found in the pages read. Researchers have shown that heat falls hardest on dense low-income neighbourhoods, and reporting points to outdoor workers and children's playgrounds.
+Jakarta's provincial government responds to heat episode by episode. In October 2025 the governor instructed every agency to act: weather modification, health facilities made ready, drinking water for vulnerable groups, trees and water mist, and outdoor activities in schools rearranged. In March 2026, after a heatwave forecast, outreach ran through neighbourhood units and health centres. No standing city heat action plan was found. Researchers have shown that heat falls hardest on dense low-income neighbourhoods, and reporting points to outdoor workers and children's playgrounds.
 
-**6** activities**4** organisations**3** public bodies
+**9** activities**4** organisations**4** public bodies
 
 Organisations and activities identified in public sources, read on 9 December 2026. It is not a complete list of everyone working on heat in Jakarta, and no organisation was contacted.
 
 ## Start here
 
-A provincial teamThe March 2026 advisory names who warns and who treats in an episode; a standing plan could start from it. [Heat advisory, March 2026](#jk-advisory26)
+A provincial teamThe October 2025 instruction and the March 2026 standby name who does what in an episode; a standing plan could start from them. [Cross-agency response, October 2025](#jk-response) · [Heat advisory, March 2026](#jk-advisory26)
+
+A school or education officeOutdoor activities in schools were rearranged in October 2025; how, and for which hours, is not described in the sources read. [Outdoor activities in schools rearranged](#jk-schools)
 
 A researcher or funderThe thermal justice study shows where heat falls hardest. [Thermal justice and green open space](#jk-justice)
 
@@ -33,21 +35,21 @@ Each card is one piece of work. The lead is named only where a source names one;
 
 Kept apartDistinctions kept on every card: based in the city is not working in it; developing a tool that could serve the city is not using it there; announced money is not money spent; planned is not delivered.
 
-6 activities
+9 activities
 
 AnnouncedMarch 2026Risk intelligence and early warningHealth and care
 
 ### Heat advisory, March 2026
 
-After a BMKG heatwave forecast, the governor advised residents to take measures against rising temperatures and said public health facilities were fully prepared. The Health Office warned of dehydration, heat exhaustion and heatstroke, particularly for children and the elderly, and authorities recommended limiting strenuous outdoor activity between 11 am and 3 pm.
+After a BMKG heatwave forecast, with air temperature reaching 35.6 °C, the governor advised residents and said public health facilities were ready. The disaster agency, the Health Agency, the city mayors and local heads were instructed to strengthen outreach through neighbourhood units (RT/RW) and health monitoring at community health centres, and authorities recommended limiting strenuous outdoor activity between 11 am and 3 pm.
 
 **Lead**: [Jakarta Provincial Government](#auth-dki)
 
-**With**: [Jakarta Health Agency](#auth-dinkes) (public warning on heat illness); [Meteorology, Climatology, and Geophysics Agency (BMKG)](#auth-bmkg) (heatwave forecast)
+**With**: [Jakarta Health Agency](#auth-dinkes) (public warning; health monitoring at community health centres); [Jakarta Regional Disaster Management Agency](#auth-bpbd) (outreach through neighbourhood units); [Meteorology, Climatology, and Geophysics Agency (BMKG)](#auth-bmkg) (heatwave forecast)
 
 **Where**: Jakarta (City-wide)
 
-**People**: Older people, Children, Outdoor workers
+**People**: Older people, Children, Outdoor workers, People with certain health conditions
 
 **When**: March 2026
 
@@ -59,7 +61,7 @@ After a BMKG heatwave forecast, the governor advised residents to take measures 
 
 Who is included, and how
 
-**Named or mentioned**: Children and the elderly are named as vulnerable; commuters and outdoor workers are named in the report.
+**Named or mentioned**: Older people, children, outdoor workers and people with certain health conditions are named as vulnerable.
 
 **Consulted**: Not documented in the sources reviewed.
 
@@ -71,7 +73,115 @@ Who is included, and how
 
 Mentioned, consulted, deciding, receiving and benefiting are different things; a blank means the sources do not say.
 
-Sources: [Indonesian National Police news service: Jakarta Governor Urges Vigilance as Extreme Heat Grips Capital, 2026](https://inp.polri.go.id/artikel/jakarta-governor-urges-vigilance-as-extreme-heat-grips-capital)
+Sources: [Indonesian National Police news service: Jakarta Governor Urges Vigilance as Extreme Heat Grips Capital, 2026](https://inp.polri.go.id/artikel/jakarta-governor-urges-vigilance-as-extreme-heat-grips-capital) · [ANTARA Megapolitan: Warga DKI diminta waspada risiko kesehatan saat cuaca panas ekstrem, 2026](https://megapolitan.antaranews.com/berita/515046/warga-dki-diminta-waspada-risiko-kesehatan-saat-cuaca-panas-ekstrem) · [Bloomberg Technoz: Pemprov DKI Jakarta Minta Masyarakat Waspadai Panas Ekstrem, 2026](https://www.bloombergtechnoz.com/detail-news/103446/pemprov-dki-jakarta-minta-masyarakat-waspadai-panas-ekstrem)
+
+AnnouncedOctober 2025Risk intelligence and early warningHealth and care
+
+### Cross-agency response, October 2025
+
+In October 2025 the governor instructed all agencies to move quickly. The provincial government described health facilities made ready for dehydration, heatstroke and respiratory infections, drinking water for vulnerable groups, weather modification with BMKG, work with communities and water companies on water in public spaces, and emergency reporting through the 112 service and the JAKI app.
+
+**Lead**: [Jakarta Provincial Government](#auth-dki)
+
+**With**: [Jakarta Health Agency](#auth-dinkes) (health readiness and public warnings); [Jakarta Regional Disaster Management Agency](#auth-bpbd) (weather modification); [Meteorology, Climatology, and Geophysics Agency (BMKG)](#auth-bmkg) (temperature records and forecasts)
+
+**Where**: Jakarta (City-wide)
+
+**People**: Older people, Children, Outdoor workers
+
+**When**: Start not stated
+
+**Outputs**:
+
+**Evaluation**:
+
+**Evidence**: The organisation's own account; latest dated evidence October 2025
+
+Who is included, and how
+
+**Named or mentioned**: The elderly, children and outdoor workers are named as vulnerable.
+
+**Consulted**: Not documented in the sources reviewed.
+
+**In decisions or governance**: Not documented in the sources reviewed.
+
+**Receiving the intervention**: Not documented in the sources reviewed.
+
+**Evidence of benefit**: Not documented in the sources reviewed.
+
+Mentioned, consulted, deciding, receiving and benefiting are different things; a blank means the sources do not say.
+
+Sources: [IDN Times: Pemprov DKI Siaga Hadapi Panas Ekstrem, Fokus pada Keselamatan Warga, 2025](https://www.idntimes.com/news/indonesia/pemprov-dki-siaga-hadapi-panas-ekstrem-fokus-pada-keselamatan-warga-00-kb4l4-cwhd4w) · [ANTARA: Pramono instruksikan mitigasi dampak cuaca panas ekstrem di Jakarta, 2025](https://www.antaranews.com/berita/5178905/pramono-instruksikan-mitigasi-dampak-cuaca-panas-ekstrem-di-jakarta)
+
+Stage not statedOctober 2025Nature-based cooling
+
+### Tree planting and water mist
+
+In October 2025 the parks and environment agencies sprayed water mist and planted trees to lower local temperatures, as part of the provincial response.
+
+**Lead**: [Jakarta Provincial Government](#auth-dki)
+
+**Where**: Jakarta (City-wide)
+
+**When**: Start not stated
+
+**Outputs**:
+
+**Evaluation**:
+
+**Evidence**: The organisation's own account; latest dated evidence October 2025
+
+Who is included, and how
+
+**Named or mentioned**: Not documented in the sources reviewed.
+
+**Consulted**: Not documented in the sources reviewed.
+
+**In decisions or governance**: Not documented in the sources reviewed.
+
+**Receiving the intervention**: Not documented in the sources reviewed.
+
+**Evidence of benefit**: Not documented in the sources reviewed.
+
+Mentioned, consulted, deciding, receiving and benefiting are different things; a blank means the sources do not say.
+
+Sources: [IDN Times: Pemprov DKI Siaga Hadapi Panas Ekstrem, Fokus pada Keselamatan Warga, 2025](https://www.idntimes.com/news/indonesia/pemprov-dki-siaga-hadapi-panas-ekstrem-fokus-pada-keselamatan-warga-00-kb4l4-cwhd4w) · [ANTARA: Pramono instruksikan mitigasi dampak cuaca panas ekstrem di Jakarta, 2025](https://www.antaranews.com/berita/5178905/pramono-instruksikan-mitigasi-dampak-cuaca-panas-ekstrem-di-jakarta)
+
+AnnouncedOctober 2025Schools and children
+
+### Outdoor activities in schools rearranged
+
+In October 2025 the Education Agency rearranged outdoor activities in schools as part of the provincial response; how, and for which hours, is not described in the sources read.
+
+**Lead**: [Jakarta Provincial Government](#auth-dki)
+
+**Where**: Every school (City-wide)
+
+**People**: Children
+
+**When**: Start not stated
+
+**Outputs**:
+
+**Evaluation**:
+
+**Evidence**: The organisation's own account; latest dated evidence October 2025
+
+Who is included, and how
+
+**Named or mentioned**: Not documented in the sources reviewed.
+
+**Consulted**: Not documented in the sources reviewed.
+
+**In decisions or governance**: Not documented in the sources reviewed.
+
+**Receiving the intervention**: Not documented in the sources reviewed.
+
+**Evidence of benefit**: Not documented in the sources reviewed.
+
+Mentioned, consulted, deciding, receiving and benefiting are different things; a blank means the sources do not say.
+
+Sources: [IDN Times: Pemprov DKI Siaga Hadapi Panas Ekstrem, Fokus pada Keselamatan Warga, 2025](https://www.idntimes.com/news/indonesia/pemprov-dki-siaga-hadapi-panas-ekstrem-fokus-pada-keselamatan-warga-00-kb4l4-cwhd4w)
 
 CompletedLow-income neighbourhoods and workersNature-based cooling
 
@@ -258,19 +368,23 @@ The same activities, grouped by what they work on. An activity can sit under sev
 ### Risk intelligence and early warning
 
 - [Heat advisory, March 2026](#jk-advisory26) (Announced)
+- [Cross-agency response, October 2025](#jk-response) (Announced)
 - [Earlier background: urban heat island vulnerability study](#jk-uhi) (Completed)
 
 ### Health and care
 
 - [Heat advisory, March 2026](#jk-advisory26) (Announced)
+- [Cross-agency response, October 2025](#jk-response) (Announced)
 
 ### Nature-based cooling
 
+- [Tree planting and water mist](#jk-green) (Stage not stated)
 - [Thermal justice and green open space](#jk-justice) (Completed)
 - [Unshaded playgrounds](#jk-play) (Stage not stated)
 
 ### Schools and children
 
+- [Outdoor activities in schools rearranged](#jk-schools) (Announced)
 - [Unshaded playgrounds](#jk-play) (Stage not stated)
 
 ### Low-income neighbourhoods and workers
@@ -288,6 +402,9 @@ Where | Precision | Activity | Stage |
 Public playgrounds | Named sites | [Unshaded playgrounds](#jk-play) | Stage not stated |
 Informal settlements | Neighbourhoods | [Governance for heat in informal settlements](#jk-informal) | Completed |
 Jakarta | City-wide | [Heat advisory, March 2026](#jk-advisory26) | Announced |
+Jakarta | City-wide | [Cross-agency response, October 2025](#jk-response) | Announced |
+Jakarta | City-wide | [Tree planting and water mist](#jk-green) | Stage not stated |
+Every school | City-wide | [Outdoor activities in schools rearranged](#jk-schools) | Announced |
 Jakarta | City-wide | [Thermal justice and green open space](#jk-justice) | Completed |
 Jakarta | City-wide | [Earlier background: urban heat island vulnerability study](#jk-uhi) | Completed |
 Jakarta | City-wide | [Outdoor workers in the dry season](#jk-ojol) | Stage not stated |
@@ -303,7 +420,8 @@ No announced money for heat work in Jakarta was found in the sources reviewed. T
 Dated events, with plans kept apart from delivery. The date a source was checked is not a date the work moved.
 
 - October 2023 Event A study finds dense low-income neighbourhoods have become heat islands.
-- March 2026 Event After a BMKG heatwave forecast, the governor advises residents and the Health Office warns of heat illness.
+- October 2025 Plan The governor instructs all agencies to act on extreme heat: weather modification, health readiness, drinking water, trees and water mist, school outdoor activities.
+- March 2026 Event After a BMKG heatwave forecast, the governor advises residents and outreach runs through neighbourhood units.
 
 ## Organisations
 
@@ -367,42 +485,40 @@ Sources: [The Star (The Jakarta Post, Asia News Network): Jakarta playgrounds to
 
 Public bodies with responsibilities that touch heat in the city, under their current names. Older names are kept for older records.
 
-- **Jakarta Provincial Government** (Pemprov DKI): Directs the cross-agency response to heat episodes and issues advice to residents. [In the heat network](https://beattheheat.asia/heat-network/?q=Jakarta%20Provincial%20Government)
-- **Jakarta Health Agency** (Dinkes): Prepares health facilities and warns the public, naming the elderly, children and outdoor workers as vulnerable.
+- **Jakarta Provincial Government** (Pemprov DKI): Directs the cross-agency response to heat episodes, instructs agencies and issues advice to residents. [In the heat network](https://beattheheat.asia/heat-network/?q=Jakarta%20Provincial%20Government)
+- **Jakarta Health Agency** (Dinkes): Prepares hospitals and health centres, distributes drinking water to vulnerable groups and warns the public.
+- **Jakarta Regional Disaster Management Agency** (BPBD): Runs weather modification operations with BMKG and joins neighbourhood outreach in heat episodes.
 - **Meteorology, Climatology, and Geophysics Agency (BMKG)** (BMKG): Records temperatures and forecasts heat. [In the heat network](https://beattheheat.asia/heat-network/?q=Meteorology%2C%20Climatology%2C%20and%20Geophysics%20Agency)
 
-Sources: [Indonesian National Police news service: Jakarta Governor Urges Vigilance as Extreme Heat Grips Capital, 2026](https://inp.polri.go.id/artikel/jakarta-governor-urges-vigilance-as-extreme-heat-grips-capital)
+Sources: [Indonesian National Police news service: Jakarta Governor Urges Vigilance as Extreme Heat Grips Capital, 2026](https://inp.polri.go.id/artikel/jakarta-governor-urges-vigilance-as-extreme-heat-grips-capital) · [IDN Times: Pemprov DKI Siaga Hadapi Panas Ekstrem, Fokus pada Keselamatan Warga, 2025](https://www.idntimes.com/news/indonesia/pemprov-dki-siaga-hadapi-panas-ekstrem-fokus-pada-keselamatan-warga-00-kb4l4-cwhd4w) · [ANTARA: Pramono instruksikan mitigasi dampak cuaca panas ekstrem di Jakarta, 2025](https://www.antaranews.com/berita/5178905/pramono-instruksikan-mitigasi-dampak-cuaca-panas-ekstrem-di-jakarta)
 
 ## What is not known
 
 Open questions, stated as gaps in what the sources show, not as failures of any organisation.
 
-- Whether Jakarta has a standing heat action plan; none was found in the pages that could be read.
+- Whether Jakarta has a standing heat action plan; none was found in the English or Indonesian sources read.
 - Cooling centres or public cool spaces; none was found in the sources read.
 - Heat in the provincial budget.
-- What the measures of October 2025 delivered.
-- Several pages (a C40 fact sheet and two Indonesian news reports) refused automated readers, so the record is thinner than the public record may be.
-- Indonesian-language sources were read only in part.
+- What the measures of October 2025 and March 2026 delivered: no count of people reached, water distributed or schools applying the procedure was found.
+- How schools rearranged outdoor activities; no written procedure was found in the sources read.
+- The provincial government's own news site refused automated readers, so its measures are read through Indonesian news reports that quote it.
 
 ### Where sources disagree
 
-Held back after the source check (5)
+Held back after the source check (2)
 
 These rest on a claim the source check did not confirm, so they are not shown above. Each can return once its source holds it.
 
-- Jakarta Regional Disaster Management Agency
-- Cross-agency response, October 2025
-- Tree planting and water mist in peak heat
-- Hot-weather procedure in schools
-- The governor instructs all agencies to act on extreme heat.
+- Hospitals and health centres on standby, March 2026
+- Weather modification, October 2026
 
 ## How this was made
 
 Organisations and activities identified in public sources, read on 9 December 2026. It is not a complete list of everyone working on heat in Jakarta, and no organisation was contacted.
 
-9 of 17 claims passed the source check, last run 9 December 2026: each was kept only when every word it rests on was found on its source. A source that only opened does not count. The date of the check is not a date any project moved.
+19 of 21 claims passed the source check, last run 9 December 2026: each was kept only when every word it rests on was found on its source. A source that only opened does not count. The date of the check is not a date any project moved.
 
-Sources were found by web search in English, following the research playbook in plan-2026-12.md; local-language sources were searched only in part. Where a source could not be read, nothing rests on it.
+Sources were found by web search in English and Bahasa Indonesia, following the research playbook in plan-2026-12.md. The provincial response is read through Indonesian news reports that quote the government; where a source could not be read, nothing rests on it.
 
 The research matrix and the claims are published as files: [research matrix](https://beattheheat.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://beattheheat.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://beattheheat.asia/research/2026-11/city-ecosystems/confirmed.json).
 

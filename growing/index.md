@@ -36,17 +36,17 @@ Why it matters our readingThree new city profiles follow heat work activity by a
 - Heat-safe work
 - Heat action plans
 
-ReviewNinety-two public sources staged for the shared batch and checked in several runs, with archive copies for pages that refuse automated readers; 136 of 148 claims across the batch's twelve cities passed. A second-model critique reworded plans, scenarios and official accounts so none runs ahead of its source. Six pages could not be read, so twelve claims are held: Jakarta provincial news of October 2025, UNDP work with Bangkok, and UNEP heat cooperation in Mumbai among them. No organisation was contacted.. 92 checked · 85 confirmed · 7 not confirmed, each recorded.
+ReviewOne hundred public sources staged for the shared batch and checked in several runs, with archive copies for pages that refuse automated readers; 146 of 152 claims across the batch's twelve cities passed. A second-model critique reworded plans, scenarios and official accounts so none runs ahead of its source. A Bahasa Indonesia pass read Jakarta's provincial response through Indonesian news reports, after the English-language provincial pages refused automated readers. Six claims are held, among them UNDP work with Bangkok, UNEP heat cooperation in Mumbai and a March 2026 hospital standby in Jakarta. No organisation was contacted.. 100 checked · 89 confirmed · 11 not confirmed, each recorded.
 
 What it took to add this
 
 - **The question.** Who is working on heat in Delhi, Mumbai, Bangkok, Singapore and Jakarta, what exactly are they doing, and what is still only planned?
-- **The search.** 92 sources were gathered for checking.
+- **The search.** 100 sources were gathered for checking.
 
-- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 85 confirmed, and 7 could not be (5 blocked automated reading, 2 did not respond).
-- **What we set aside.** 53 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 89 confirmed, and 11 could not be (9 blocked automated reading, 2 did not respond).
+- **What we set aside.** 28 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
-- **What is still open.** Independent evaluations of any measure in the five cities; Thai, Bahasa Indonesia, Hindi and Marathi sources read more fully; what the Jakarta measures of October 2025 delivered; spending records behind the Mumbai climate budget.
+- **What is still open.** Independent evaluations of any measure in the five cities; Thai, Hindi and Marathi sources read more fully; what the Jakarta measures of October 2025 and March 2026 delivered; spending records behind the Mumbai climate budget.
 
 See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-city-ecosystems/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/city-ecosystems/dropped-after-check.json)
 
@@ -1645,15 +1645,15 @@ Why it matters our readingThe Bengaluru deep dive now has nine siblings: Delhi, 
 - Heat action plans
 - Cool by design
 
-ReviewForty public sources staged and checked in two runs; all 78 claims passed. Asia News Network refused the checker, so the Kathmandu worker survey was restaged on the original Kathmandu Post article. Local-language sources were not searched systematically, and no organisation was contacted.. 92 checked · 85 confirmed · 7 not confirmed, each recorded.
+ReviewForty public sources staged and checked in two runs; all 78 claims passed. Asia News Network refused the checker, so the Kathmandu worker survey was restaged on the original Kathmandu Post article. Local-language sources were not searched systematically, and no organisation was contacted.. 100 checked · 89 confirmed · 11 not confirmed, each recorded.
 
 What it took to add this
 
 - **The question.** In each city on Common Shade in India, and in Dhaka and Kathmandu, who is working on heat, what exactly are they doing, and what is still only planned?
-- **The search.** 92 sources were gathered for checking.
+- **The search.** 100 sources were gathered for checking.
 
-- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 85 confirmed, and 7 could not be (5 blocked automated reading, 2 did not respond).
-- **What we set aside.** 53 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 89 confirmed, and 11 could not be (9 blocked automated reading, 2 did not respond).
+- **What we set aside.** 28 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Delivery of Delhi's promised water coolers and cool roofs; progress against Telangana's cool roof targets; a city heat plan for Kolkata, Mumbai or Kathmandu; what Dhaka North's heat office has delivered since 2023; local-language sources.
 
