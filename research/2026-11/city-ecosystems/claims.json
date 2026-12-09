@@ -3041,15 +3041,15 @@
   {
    "id": "c-jk-alert",
    "where": "Jakarta",
-   "text": "In October 2025 Jakarta's governor instructed all provincial agencies to move quickly to mitigate extreme heat, after BMKG recorded 35 °C in the city on 16 October.",
+   "text": "In October 2025 Jakarta's governor instructed all provincial agencies to mitigate extreme heat, using data and working across sectors, after BMKG recorded 35 °C in the city on 16 October.",
    "rests_on": [
     [
-     "jk-kj25",
-     "Pramono Anung menginstruksikan seluruh perangkat daerah untuk bergerak cepat melakukan mitigasi"
+     "jk-idn25",
+     "menginstruksikan seluruh perangkat daerah untuk melakukan mitigasi berbasis data dan kolaborasi lintas sektor"
     ],
     [
-     "jk-kj25",
-     "mencapai 35 derajat Celsius"
+     "jk-idn25",
+     "(16/10/2025) mencapai 35 derajat Celsius"
     ],
     [
      "jk-ant25",
@@ -3074,12 +3074,8 @@
    "text": "The Health Agency raised the readiness of health facilities for dehydration, heatstroke and respiratory infections, and health workers distributed drinking water to vulnerable groups.",
    "rests_on": [
     [
-     "jk-kj25",
-     "meningkatkan kesiapsiagaan fasilitas kesehatan dalam menangani kasus dehidrasi"
-    ],
-    [
-     "jk-kj25",
-     "distribusi air minum bagi kelompok rentan"
+     "jk-ant25",
+     "meningkatkan kesiapan fasilitas kesehatan untuk menangani kasus terkait panas ekstrem, seperti dehidrasi, heatstroke, dan ISPA"
     ],
     [
      "jk-idn25",
@@ -3090,26 +3086,26 @@
   {
    "id": "c-jk-green",
    "where": "Jakarta",
-   "text": "The Parks and City Forest Agency and the Environment Agency were accelerating tree planting and spraying water mist at peak heat hours to lower local temperatures.",
+   "text": "The parks and environment agencies were spraying water mist and planting trees to lower local temperatures.",
    "rests_on": [
     [
-     "jk-kj25",
-     "mempercepat penanaman pohon dan penyemprotan water mist pada jam-jam puncak panas"
+     "jk-idn25",
+     "melakukan penyemprotan water mist dan penanaman pohon untuk menurunkan suhu mikro"
+    ],
+    [
+     "jk-ant25",
+     "mempercepat program penanaman pohon untuk mengurangi efek"
     ]
    ]
   },
   {
    "id": "c-jk-schools",
    "where": "Jakarta",
-   "text": "The Education Agency was to make sure every school applied an emergency procedure for hot temperatures, including how students' outdoor activities are arranged.",
+   "text": "The Education Agency rearranged outdoor activities in schools.",
    "rests_on": [
     [
-     "jk-kj25",
-     "memastikan setiap sekolah menerapkan SOP darurat suhu panas, termasuk pengaturan aktivitas luar ruangan bagi peserta didik"
-    ],
-    [
-     "jk-rmid25",
-     "Standar Operasional Prosedur (SOP) Suhu Darurat di sekolah"
+     "jk-idn25",
+     "Dinas Pendidikan mengatur ulang aktivitas luar ruangan di sekolah"
     ]
    ]
   },

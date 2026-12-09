@@ -19,69 +19,55 @@
  {
   "id": "c-jk-alert",
   "where": "Jakarta",
-  "text": "In October 2025 Jakarta's governor instructed all regional apparatuses to act quickly to mitigate the impact of extreme heat, citing temperatures recorded by BMKG; the provincial government described the measures it was taking.",
+  "text": "In October 2025 Jakarta's governor instructed all provincial agencies to move quickly to mitigate extreme heat, after BMKG recorded 35 °C in the city on 16 October.",
   "missing": [
-   "jk-alert: \"instructed all regional apparatuses to act quickly in mitigating the impact of the extreme heat in Jakarta\"",
-   "jk-alert: \"Meteorology, Climatology, and Geophysics Agency (BMKG)\""
-  ]
- },
- {
-  "id": "c-jk-weather",
-  "where": "Jakarta",
-  "text": "The measures included weather modification operations that the provincial disaster agency (BPBD) said it was expanding with BMKG.",
-  "missing": [
-   "jk-alert: \"BPBD is expanding weather modification operations\""
+   "jk-kj25: \"Pramono Anung menginstruksikan seluruh perangkat daerah untuk bergerak cepat melakukan mitigasi\"",
+   "jk-kj25: \"mencapai 35 derajat Celsius\""
   ]
  },
  {
   "id": "c-jk-health",
   "where": "Jakarta",
-  "text": "The Health Agency (Dinkes) increased the readiness of health facilities for dehydration, heatstroke and respiratory infections, and health workers distributed drinking water to vulnerable groups.",
+  "text": "The Health Agency raised the readiness of health facilities for dehydration, heatstroke and respiratory infections, and health workers distributed drinking water to vulnerable groups.",
   "missing": [
-   "jk-alert: \"Health Agency (Dinkes) has increased the readiness of healthcare facilities\"",
-   "jk-alert: \"distribute drinking water to vulnerable groups\""
+   "jk-kj25: \"meningkatkan kesiapsiagaan fasilitas kesehatan dalam menangani kasus dehidrasi\"",
+   "jk-kj25: \"distribusi air minum bagi kelompok rentan\""
   ]
  },
  {
   "id": "c-jk-green",
   "where": "Jakarta",
-  "text": "The Parks and City Forest Agency, with the Environmental Agency, was accelerating tree planting and water mist spraying during peak heat hours.",
+  "text": "The Parks and City Forest Agency and the Environment Agency were accelerating tree planting and spraying water mist at peak heat hours to lower local temperatures.",
   "missing": [
-   "jk-alert: \"Parks and City Forest Agency, in collaboration with the Environmental Agency, is accelerating tree planting and water mist spraying during peak heat hours\""
+   "jk-kj25: \"mempercepat penanaman pohon dan penyemprotan water mist pada jam-jam puncak panas\""
   ]
  },
  {
   "id": "c-jk-schools",
   "where": "Jakarta",
-  "text": "The Education Agency asked every school to apply an emergency standard operating procedure for hot temperatures, including regulating outdoor activities for students.",
+  "text": "The Education Agency was to make sure every school applied an emergency procedure for hot temperatures, including how students' outdoor activities are arranged.",
   "missing": [
-   "jk-alert: \"every school implements an emergency standard operating procedure for hot temperatures\""
+   "jk-kj25: \"memastikan setiap sekolah menerapkan SOP darurat suhu panas, termasuk pengaturan aktivitas luar ruangan bagi peserta didik\"",
+   "jk-rmid25: \"Standar Operasional Prosedur (SOP) Suhu Darurat di sekolah\""
   ]
  },
  {
-  "id": "c-jk-channels",
+  "id": "c-jk-rsud26",
   "where": "Jakarta",
-  "text": "Residents were pointed to BMKG information, the 112 emergency service and the JAKI app for heat advisories.",
+  "text": "The Health Agency put 31 regional hospitals, 44 community health centres and 292 auxiliary health centres on standby, with an integrated referral system.",
   "missing": [
-   "jk-alert: \"112 service\"",
-   "jk-alert: \"JAKI app\""
+   "jk-ktv26: \"Sebanyak 31 rumah sakit daerah (RSUD), 44 puskesmas, serta 292 puskesmas pembantu disiagakan\"",
+   "jk-ktv26: \"sistem rujukan terintegrasi\""
   ]
  },
  {
-  "id": "c-jk-dinkes26",
+  "id": "c-jk-omc26",
   "where": "Jakarta",
-  "text": "In March 2026 the Jakarta Health Agency urged the public to be alert to the effects of high temperatures, naming the elderly, children and outdoor workers as vulnerable groups.",
+  "text": "In late October 2026 BMKG and the provincial disaster agency ran weather modification operations over Jakarta, presented as a way to reduce air pollution and heat.",
   "missing": [
-   "jk-dinkes: \"Jakarta Provincial Government through Health Agency has urged the public\"",
-   "jk-dinkes: \"vulnerable groups such as the elderly, children, and outdoor workers\""
-  ]
- },
- {
-  "id": "c-jk-temp",
-  "where": "Jakarta",
-  "text": "BMKG data recorded a maximum of 35.6 °C at the Halim Perdanakusuma meteorological station on 14 and 15 March 2026.",
-  "missing": [
-   "jk-tirto: \"35,6 derajat Celsius di Stasiun Meteorologi Halim Perdanakusuma\""
+   "jk-bmkg26: \"Tekan Polusi Udara dan Suhu Panas Jakarta\"",
+   "jk-bmkg26: \"melaksanakan operasi modifikasi cuaca (OMC) di wilayah Jakarta\"",
+   "jk-bmkg26: \"23 Oktober 2026\""
   ]
  },
  {

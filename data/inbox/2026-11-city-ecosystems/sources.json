@@ -2286,22 +2286,11 @@
   "kind": "news report",
   "where": "Indonesia",
   "expect": [
-   "Pramono",
-   "Pramono Anung menginstruksikan seluruh perangkat daerah untuk bergerak cepat melakukan mitigasi",
-   "mencapai 35 derajat Celsius",
-   "meningkatkan kesiapsiagaan fasilitas kesehatan dalam menangani kasus dehidrasi",
-   "distribusi air minum bagi kelompok rentan",
-   "mempercepat penanaman pohon dan penyemprotan water mist pada jam-jam puncak panas",
-   "memastikan setiap sekolah menerapkan SOP darurat suhu panas, termasuk pengaturan aktivitas luar ruangan bagi peserta didik"
+   "Pramono"
   ],
-  "claims": [
-   "c-jk-alert",
-   "c-jk-health",
-   "c-jk-green",
-   "c-jk-schools"
-  ],
-  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
-  "archive": "https://web.archive.org/web/20251118182620/https://koran-jakarta.com/2025-10-17/pemprov-dki-siaga-hadapi-panas-ekstrem"
+  "claims": [],
+  "archive": "https://web.archive.org/web/20251118182620/https://koran-jakarta.com/2025-10-17/pemprov-dki-siaga-hadapi-panas-ekstrem",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  },
  {
   "id": "src-ce-jk-ant25",
@@ -2319,16 +2308,20 @@
    "Pramono",
    "Gubernur DKI Jakarta Pramono Anung telah menginstruksikan jajarannya untuk mengambil langkah-langkah mitigasi",
    "melanjutkan dan memperluas Operasi Modifikasi Cuaca (OMC) untuk mengatur distribusi curah hujan dan mengurangi intensitas panas",
+   "meningkatkan kesiapan fasilitas kesehatan untuk menangani kasus terkait panas ekstrem, seperti dehidrasi, heatstroke, dan ISPA",
+   "mempercepat program penanaman pohon untuk mengurangi efek",
    "melaporkan kondisi darurat melalui layanan 112",
    "Informasi lebih lanjut dapat diakses melalui JAKI"
   ],
   "claims": [
    "c-jk-alert",
    "c-jk-weather",
+   "c-jk-health",
+   "c-jk-green",
    "c-jk-channels"
   ],
-  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
-  "archive": "https://web.archive.org/web/20260720104235/https://www.antaranews.com/berita/5178905/pramono-instruksikan-mitigasi-dampak-cuaca-panas-ekstrem-di-jakarta"
+  "archive": "https://web.archive.org/web/20260720104235/https://www.antaranews.com/berita/5178905/pramono-instruksikan-mitigasi-dampak-cuaca-panas-ekstrem-di-jakarta",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  },
  {
   "id": "src-ce-jk-idn25",
@@ -2344,15 +2337,22 @@
   "where": "Indonesia",
   "expect": [
    "Pramono",
+   "menginstruksikan seluruh perangkat daerah untuk melakukan mitigasi berbasis data dan kolaborasi lintas sektor",
+   "(16/10/2025) mencapai 35 derajat Celsius",
    "distribusi air minum bagi kelompok rentan",
+   "melakukan penyemprotan water mist dan penanaman pohon untuk menurunkan suhu mikro",
+   "Dinas Pendidikan mengatur ulang aktivitas luar ruangan di sekolah",
    "menggandeng komunitas dan perusahaan air minum untuk menyediakan akses air di ruang publik"
   ],
   "claims": [
+   "c-jk-alert",
    "c-jk-health",
+   "c-jk-green",
+   "c-jk-schools",
    "c-jk-water25"
   ],
-  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
-  "archive": "https://web.archive.org/web/20251113201932/https://www.idntimes.com/news/indonesia/pemprov-dki-siaga-hadapi-panas-ekstrem-fokus-pada-keselamatan-warga-00-kb4l4-cwhd4w"
+  "archive": "https://web.archive.org/web/20251113201932/https://www.idntimes.com/news/indonesia/pemprov-dki-siaga-hadapi-panas-ekstrem-fokus-pada-keselamatan-warga-00-kb4l4-cwhd4w",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  },
  {
   "id": "src-ce-jk-rmid25",
@@ -2367,14 +2367,11 @@
   "kind": "news report",
   "where": "Indonesia",
   "expect": [
-   "water mist",
-   "Standar Operasional Prosedur (SOP) Suhu Darurat di sekolah"
+   "water mist"
   ],
-  "claims": [
-   "c-jk-schools"
-  ],
-  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
-  "archive": "https://web.archive.org/web/20251025233027/https://rm.id/baca-berita/megapolitan/286753/dki-terapkan-6-jurus-redam-dampak-buruk-waspada-cuaca-ekstrem-bisa-ganggu-fungsi-otak"
+  "claims": [],
+  "archive": "https://web.archive.org/web/20251025233027/https://rm.id/baca-berita/megapolitan/286753/dki-terapkan-6-jurus-redam-dampak-buruk-waspada-cuaca-ekstrem-bisa-ganggu-fungsi-otak",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  },
  {
   "id": "src-ce-jk-antm26",
@@ -2399,8 +2396,8 @@
    "c-jk-dinkes26",
    "c-jk-rtrw26"
   ],
-  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
-  "archive": "https://web.archive.org/web/20260714070244/https://megapolitan.antaranews.com/berita/515046/warga-dki-diminta-waspada-risiko-kesehatan-saat-cuaca-panas-ekstrem"
+  "archive": "https://web.archive.org/web/20260714070244/https://megapolitan.antaranews.com/berita/515046/warga-dki-diminta-waspada-risiko-kesehatan-saat-cuaca-panas-ekstrem",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  },
  {
   "id": "src-ce-jk-ktv26",
@@ -2422,8 +2419,8 @@
   "claims": [
    "c-jk-rsud26"
   ],
-  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
-  "archive": "https://web.archive.org/web/20260321025436/https://www.kompas.tv/regional/657974/panas-ekstrem-di-jakarta-dinkes-siagakan-31-rsud-dan-lebih-dari-300-puskesmas"
+  "archive": "https://web.archive.org/web/20260321025436/https://www.kompas.tv/regional/657974/panas-ekstrem-di-jakarta-dinkes-siagakan-31-rsud-dan-lebih-dari-300-puskesmas",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  },
  {
   "id": "src-ce-jk-bbt26",
@@ -2445,8 +2442,8 @@
   "claims": [
    "c-jk-temp"
   ],
-  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
-  "archive": "https://web.archive.org/web/20260518090231/https://www.bloombergtechnoz.com/detail-news/103446/pemprov-dki-jakarta-minta-masyarakat-waspadai-panas-ekstrem"
+  "archive": "https://web.archive.org/web/20260518090231/https://www.bloombergtechnoz.com/detail-news/103446/pemprov-dki-jakarta-minta-masyarakat-waspadai-panas-ekstrem",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  },
  {
   "id": "src-ce-jk-bmkg26",
@@ -2469,7 +2466,7 @@
   "claims": [
    "c-jk-omc26"
   ],
-  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
-  "archive": "https://web.archive.org/web/20261209102602/https://www.bmkg.go.id/berita/utama/tekan-polusi-udara-dan-suhu-panas-jakarta-bmkg-bpbd-dki-laksanakan-modifikasi-cuaca"
+  "archive": "https://web.archive.org/web/20261209102602/https://www.bmkg.go.id/berita/utama/tekan-polusi-udara-dan-suhu-panas-jakarta-bmkg-bpbd-dki-laksanakan-modifikasi-cuaca",
+  "note": "Staged from the city ecosystems batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  }
 ]

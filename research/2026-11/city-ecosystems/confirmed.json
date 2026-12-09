@@ -1261,6 +1261,50 @@
   ]
  },
  {
+  "id": "c-jk-weather",
+  "where": "Jakarta",
+  "text": "The provincial disaster agency (BPBD) was to continue and expand weather modification operations with BMKG, to manage rainfall and reduce the intensity of the heat.",
+  "sources": [
+   {
+    "label": "ANTARA: Pramono instruksikan mitigasi dampak cuaca panas ekstrem di Jakarta, 2025",
+    "url": "https://www.antaranews.com/berita/5178905/pramono-instruksikan-mitigasi-dampak-cuaca-panas-ekstrem-di-jakarta"
+   }
+  ]
+ },
+ {
+  "id": "c-jk-channels",
+  "where": "Jakarta",
+  "text": "Residents were asked to follow BMKG information and report emergencies through the 112 service, with further information on the JAKI app.",
+  "sources": [
+   {
+    "label": "ANTARA: Pramono instruksikan mitigasi dampak cuaca panas ekstrem di Jakarta, 2025",
+    "url": "https://www.antaranews.com/berita/5178905/pramono-instruksikan-mitigasi-dampak-cuaca-panas-ekstrem-di-jakarta"
+   }
+  ]
+ },
+ {
+  "id": "c-jk-dinkes26",
+  "where": "Jakarta",
+  "text": "In March 2026 the provincial government urged residents to take precautions against extreme heat, naming older people, children, outdoor workers and people with certain health conditions as vulnerable.",
+  "sources": [
+   {
+    "label": "ANTARA Megapolitan: Warga DKI diminta waspada risiko kesehatan saat cuaca panas ekstrem, 2026",
+    "url": "https://megapolitan.antaranews.com/berita/515046/warga-dki-diminta-waspada-risiko-kesehatan-saat-cuaca-panas-ekstrem"
+   }
+  ]
+ },
+ {
+  "id": "c-jk-temp",
+  "where": "Jakarta",
+  "text": "Air temperature in Jakarta reached 35.6 °C in March 2026, and BMKG expected the heat to continue towards Lebaran.",
+  "sources": [
+   {
+    "label": "Bloomberg Technoz: Pemprov DKI Jakarta Minta Masyarakat Waspadai Panas Ekstrem, 2026",
+    "url": "https://www.bloombergtechnoz.com/detail-news/103446/pemprov-dki-jakarta-minta-masyarakat-waspadai-panas-ekstrem"
+   }
+  ]
+ },
+ {
   "id": "c-jk-gov26",
   "where": "Jakarta",
   "text": "In March 2026, after a BMKG heatwave forecast, Jakarta's governor advised residents to take measures against rising temperatures and said public health facilities were fully prepared to assist those affected.",
@@ -1279,6 +1323,28 @@
    {
     "label": "Indonesian National Police news service: Jakarta Governor Urges Vigilance as Extreme Heat Grips Capital, 2026",
     "url": "https://inp.polri.go.id/artikel/jakarta-governor-urges-vigilance-as-extreme-heat-grips-capital"
+   }
+  ]
+ },
+ {
+  "id": "c-jk-water25",
+  "where": "Jakarta",
+  "text": "The provincial government said it was working with communities and drinking water companies to provide access to water in public spaces.",
+  "sources": [
+   {
+    "label": "IDN Times: Pemprov DKI Siaga Hadapi Panas Ekstrem, Fokus pada Keselamatan Warga, 2025",
+    "url": "https://www.idntimes.com/news/indonesia/pemprov-dki-siaga-hadapi-panas-ekstrem-fokus-pada-keselamatan-warga-00-kb4l4-cwhd4w"
+   }
+  ]
+ },
+ {
+  "id": "c-jk-rtrw26",
+  "where": "Jakarta",
+  "text": "The disaster agency, the Health Agency, the city mayors and the heads of sub-districts and urban villages were instructed to strengthen outreach through neighbourhood units (RT/RW) and health monitoring at community health centres and Posyandu.",
+  "sources": [
+   {
+    "label": "ANTARA Megapolitan: Warga DKI diminta waspada risiko kesehatan saat cuaca panas ekstrem, 2026",
+    "url": "https://megapolitan.antaranews.com/berita/515046/warga-dki-diminta-waspada-risiko-kesehatan-saat-cuaca-panas-ekstrem"
    }
   ]
  },

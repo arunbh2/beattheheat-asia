@@ -13,7 +13,7 @@
  "coalition": null,
  "orientation": [
   {
-   "text": "Jakarta's provincial government responds to heat episode by episode. In October 2025 the governor instructed every agency to act: weather modification, health facilities made ready, drinking water for vulnerable groups, trees and water mist, and an emergency procedure in schools. In March 2026 hospitals and health centres were put on standby and outreach ran through neighbourhood units. No standing city heat action plan was found. Researchers have shown that heat falls hardest on dense low-income neighbourhoods, and reporting points to outdoor workers and children's playgrounds.",
+   "text": "Jakarta's provincial government responds to heat episode by episode. In October 2025 the governor instructed every agency to act: weather modification, health facilities made ready, drinking water for vulnerable groups, trees and water mist, and outdoor activities in schools rearranged. In March 2026 hospitals and health centres were put on standby and outreach ran through neighbourhood units. No standing city heat action plan was found. Researchers have shown that heat falls hardest on dense low-income neighbourhoods, and reporting points to outdoor workers and children's playgrounds.",
    "claims": [
     "c-jk-alert",
     "c-jk-health",
@@ -341,8 +341,8 @@
    "evidence": "own",
    "last": "2025-10",
    "id": "jk-green",
-   "title": "Tree planting and water mist in peak heat",
-   "desc": "The Parks and City Forest Agency, with the Environmental Agency, said it was accelerating tree planting and water mist spraying during peak heat hours.",
+   "title": "Tree planting and water mist",
+   "desc": "In October 2025 the parks and environment agencies sprayed water mist and planted trees to lower local temperatures, as part of the provincial response.",
    "place": "Jakarta",
    "precision": "city",
    "status": "not_stated",
@@ -369,8 +369,8 @@
    "evidence": "own",
    "last": "2025-10",
    "id": "jk-schools",
-   "title": "Hot-weather procedure in schools",
-   "desc": "The Education Agency asked every school to apply an emergency procedure for hot temperatures, including regulating outdoor activities.",
+   "title": "Outdoor activities in schools rearranged",
+   "desc": "In October 2025 the Education Agency rearranged outdoor activities in schools as part of the provincial response; how, and for which hours, is not described in the sources read.",
    "place": "Every school",
    "precision": "city",
    "status": "announced",
@@ -541,7 +541,7 @@
   {
    "date": "2025-10",
    "kind": "plan",
-   "text": "The governor instructs all agencies to act on extreme heat: weather modification, health readiness, drinking water, trees and water mist, a school procedure.",
+   "text": "The governor instructs all agencies to act on extreme heat: weather modification, health readiness, drinking water, trees and water mist, school outdoor activities.",
    "claims": [
     "c-jk-alert"
    ]
@@ -570,7 +570,7 @@
   "Cooling centres or public cool spaces; none was found in the sources read.",
   "Heat in the provincial budget.",
   "What the measures of October 2025 and March 2026 delivered: no count of people reached, water distributed or schools applying the procedure was found.",
-  "The school heat procedure itself; it is described in reports, but its text was not found.",
+  "How schools rearranged outdoor activities; no written procedure was found in the sources read.",
   "The provincial government's own news site refused automated readers, so its measures are read through Indonesian news reports that quote it."
  ],
  "contradictions": [],
@@ -585,7 +585,7 @@
   },
   {
    "who": "A school or education office",
-   "text": "An emergency heat procedure for schools is described; asking for its text is a first step.",
+   "text": "Outdoor activities in schools were rearranged in October 2025; how, and for which hours, is not described in the sources read.",
    "ref": [
     "jk-schools"
    ]
