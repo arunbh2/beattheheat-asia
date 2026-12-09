@@ -7268,6 +7268,41 @@
    "/plan/national/"
   ],
   "links": []
+ },
+  {
+  "id": "g-csr-heat",
+  "kind": "tool",
+  "root": "financing",
+  "added": "2026-12-09",
+  "pr": 463,
+  "title": "Company giving and heat: what CSR can fund, in seven countries",
+  "why": "Corporate social responsibility money rarely reaches heat protection by name. A new page sets out the CSR rules of all seven covered countries in their own checked words, and a tool helps organisations seeking CSR money and companies' CSR teams prepare a concept note and a checklist for a CSR committee.",
+  "places": [
+   "region"
+  ],
+  "people": [],
+  "topics": [],
+  "event": {
+   "what": "Page published",
+   "date": "2026-12-09"
+  },
+  "review": "Each line shows only when the terms it rests on were found in its source. Countries are listed alphabetically and never compared; no company is named or rated; nothing is legal, tax or financial advice.",
+  "effort": {
+   "asked": "What do the CSR rules in each covered country allow companies to fund, and where could heat protection sit among them?",
+   "inbox": "data/inbox/2026-12-csr-heat",
+   "open": "National CSR Portal spending data; published accounts of what happens to CSR-funded protection after the CSR period ends."
+  },
+  "pages": [
+   [
+    "/understand/csr/",
+    "Company giving and heat"
+   ]
+  ],
+  "action": [
+   "Prepare a CSR proposal for heat",
+   "/understand/csr/#prepare"
+  ],
+  "links": []
  }
  ]
 }

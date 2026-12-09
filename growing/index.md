@@ -5,7 +5,7 @@ updated: 2026-12-09
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 159 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 160 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-159 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+160 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -167,6 +167,34 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [India](https://beattheheat.asia/countries/india/)[Bangladesh](https://beattheheat.asia/countries/bangladesh/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20resilience%2C%20stage%20by%20stage%2C%20for%20each%20country%2C%20and%20a%20workbook%20for%20budget%20lines&ref=g-national-scaffold#way-share)
+
+Tool improved · Financing
+
+### Company giving and heat: what CSR can fund, in seven countries
+
+Added 9 December 2026 · Page published 9 December 2026
+
+Why it matters our readingCorporate social responsibility money rarely reaches heat protection by name. A new page sets out the CSR rules of all seven covered countries in their own checked words, and a tool helps organisations seeking CSR money and companies' CSR teams prepare a concept note and a checklist for a CSR committee.
+
+- South and Southeast Asia
+
+ReviewEach line shows only when the terms it rests on were found in its source. Countries are listed alphabetically and never compared; no company is named or rated; nothing is legal, tax or financial advice.. 70 checked · 45 confirmed · 25 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** What do the CSR rules in each covered country allow companies to fund, and where could heat protection sit among them?
+- **The search.** 70 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 45 confirmed, and 25 could not be (14 blocked automated reading, 8 did not respond, 3 did not show the expected text).
+
+- **What is still open.** National CSR Portal spending data; published accounts of what happens to CSR-funded protection after the CSR period ends.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-csr-heat/link-check.json)
+
+[Prepare a CSR proposal for heat](https://beattheheat.asia/understand/csr/#prepare)
+[Company giving and heat](https://beattheheat.asia/understand/csr/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Company%20giving%20and%20heat%3A%20what%20CSR%20can%20fund%2C%20in%20seven%20countries&ref=g-csr-heat#way-share)
 
 Tool improved · Institutions and plans
 
