@@ -176,6 +176,14 @@
       "skillPath": "skills/remove-animations/SKILL.md",
       "computedHash": "22491898575c9eed57fc1add66a072bfb5ed2cc946289c54f41c3d10b6be4204"
     },
+    "research-playbook": {
+      "source": "paulklayvc/skills",
+      "commit": "aa0bd197e4f87f1af25160d7eeaec6d57810bc1c",
+      "sourceType": "github",
+      "skillPath": "research-playbook/SKILL.md",
+      "computedHash": "24a6790e58519bd55157d407bdc8a722e1e0557416dff6351b58d8211d2ae033",
+      "note": "Added at the owner's request, 9 December 2026, for city ecosystem research"
+    },
     "review-animations": {
       "source": "emilkowalski/skills",
       "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
