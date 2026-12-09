@@ -1,0 +1,472 @@
+{
+ "about": "Candidates from the weekly funding and careers harvest (tools/funding-harvest.js). Not published and not evidence. For each: open the link, find the primary page (an aggregator is discovery only), and set decision to 'propose' (stage its facts for the source check), or 'reject' with a reason in 'note'. 'relevance' is a hint from words in the feed. 'status_changes' lists published records whose status the dates now change, for review.",
+ "run": {
+  "date": "2026-12-09",
+  "since": "2026-11-18",
+  "days": 21
+ },
+ "summary": {
+  "added": 11,
+  "changed": 3,
+  "expired": 3,
+  "review_due": 6,
+  "rejected": 791,
+  "rejected_detail": {
+   "off_topic": 587,
+   "old": 194,
+   "known": 10
+  }
+ },
+ "sources": [
+  {
+   "id": "uncareers",
+   "name": "UN Careers job openings (the portal's public data: every active opening, read in pages of 100; the portal's keyword filter matches titles only, so relevance is tested here on title and description)",
+   "status": "OK",
+   "items": 440,
+   "kept": 6
+  },
+  {
+   "id": "wb-procurement",
+   "name": "World Bank procurement notices (public API)",
+   "status": "OK",
+   "items": 211,
+   "kept": 5
+  },
+  {
+   "id": "eu-ft-calls",
+   "name": "EU Funding and Tenders portal search (public SEDIA key)",
+   "status": "OK",
+   "items": 92,
+   "kept": 0
+  },
+  {
+   "id": "reliefweb-jobs",
+   "name": "ReliefWeb jobs (API; needs the approved app name in RELIEFWEB_APPNAME)",
+   "status": "waiting for an approved app name (RELIEFWEB_APPNAME secret not set)",
+   "items": 0
+  },
+  {
+   "id": "ilo-jobs-rss",
+   "name": "ILO jobs (career site RSS)",
+   "status": "OK",
+   "items": 20,
+   "kept": 0
+  },
+  {
+   "id": "unicef-jobs-rss",
+   "name": "UNICEF jobs (RSS)",
+   "status": "OK",
+   "items": 0,
+   "kept": 0
+  },
+  {
+   "id": "nus-jobs-rss",
+   "name": "National University of Singapore jobs (career site RSS, 'heat')",
+   "status": "OK",
+   "items": 13,
+   "kept": 0
+  },
+  {
+   "id": "ilo-jobs-heat-rss",
+   "name": "ILO jobs (career site RSS, 'heat')",
+   "status": "OK",
+   "items": 1,
+   "kept": 0
+  },
+  {
+   "id": "who-jobs-rss",
+   "name": "WHO vacancies (RSS)",
+   "status": "OK",
+   "items": 0,
+   "kept": 0
+  },
+  {
+   "id": "undp-jobs-rss",
+   "name": "UNDP jobs (RSS)",
+   "status": "OK",
+   "items": 0,
+   "kept": 0
+  },
+  {
+   "id": "uncareers-rss",
+   "name": "UN Careers (RSS)",
+   "status": "OK",
+   "items": 0,
+   "kept": 0
+  },
+  {
+   "id": "devnetjobs-rss",
+   "name": "DevNetJobs India (RSS, discovery only)",
+   "status": "OK",
+   "items": 0,
+   "kept": 0
+  },
+  {
+   "id": "iisd-jobs-rss",
+   "name": "IISD community job board (aggregator RSS, discovery only)",
+   "status": "OK",
+   "items": 25,
+   "kept": 0
+  }
+ ],
+ "status_changes": [
+  {
+   "id": "opp-gcc-nexa-lighthouse-2026",
+   "title": "Nexa Lighthouse: Transition to Scale funding for climate and health innovation in Asia and the Pacific",
+   "was": "open",
+   "now": "closed",
+   "why": "The published deadline has passed."
+  },
+  {
+   "id": "opp-iki-medium-2026",
+   "title": "IKI Medium Grants 2026",
+   "verification": "conflicting",
+   "why": "The IKI page lists Medium Grants 2026 as closed; secondary listings gave a deadline of 12 January 2027. The official page is followed here."
+  },
+  {
+   "id": "opp-apn-2026",
+   "title": "APN calls for proposals 2026: CRRP and CAPaBLE",
+   "was": "open",
+   "now": "closed",
+   "why": "The deadline day has ended everywhere."
+  },
+  {
+   "id": "opp-apn-2026",
+   "title": "APN calls for proposals 2026: CRRP and CAPaBLE",
+   "verification": "unconfirmed",
+   "why": "Some key facts were not found on the official page."
+  },
+  {
+   "id": "opp-he-envhlth-02-2027",
+   "title": "Horizon Europe: integrating climate-related exposures into the human exposome (HORIZON-HLTH-2027-01-ENVHLTH-02)",
+   "verification": "conflicting",
+   "why": "Published deadlines for this topic differ between sources (17 February 2027 and 13 April 2027); check the Funding and Tenders portal."
+  },
+  {
+   "id": "opp-ctcn-ap-2026",
+   "title": "CTCN and Adaptation Fund: Climate Adaptation Innovation in Asia Pacific",
+   "verification": "unconfirmed",
+   "why": "Some key facts were not found on the official page."
+  },
+  {
+   "id": "opp-cool-bth-eoi",
+   "title": "Beat the Heat in Cities: expression of interest for countries and cities",
+   "verification": "unconfirmed",
+   "why": "Some key facts were not found on the official page."
+  },
+  {
+   "id": "opp-ceew-incris-heat-insurance-broker-2026",
+   "title": "CEEW request for proposals: insurance broker for a heat insurance pilot in Delhi and Amravati",
+   "verification": "conflicting",
+   "why": "The terms of reference give two dates for proposals: 18 December 2026, 11:59 p.m. IST in the summary and the timeline, and 11 December 2026, 11:59 p.m. IST in section 8. The earlier date is shown here; check with CEEW."
+  },
+  {
+   "id": "car-unep-scccs-mel-287469",
+   "title": "Programme support and MEL expert: Sustainable Cooling and Cold Chain Solutions programme",
+   "was": "open",
+   "now": "closed",
+   "why": "The published deadline has passed."
+  }
+ ],
+ "candidates": [
+  {
+   "feed": "careers",
+   "source": "uncareers",
+   "discovery_only": false,
+   "title": "Intern on population and social development",
+   "org": "Economic and Social Commission for Asia and the Pacific",
+   "url": "https://careers.un.org/jobSearchDescription/290001?language=en",
+   "published": "2026-12-08",
+   "deadline_text": "2027-01-22T04:59:59.000Z",
+   "location": "BANGKOK",
+   "relevance": {
+    "strength": "adjacent",
+    "terms": [
+     "social protection"
+    ],
+    "asia": true
+   },
+   "summary": "Intern on population and social development. Work Location Bangkok Expected duration 3-6 months Duties and Responsibilities The Social Development Division/ Sustainable Demographic Transition Section internship is for 3-6 months. The internship is UNPAID and full-time. Interns work five days per wee",
+   "extra": {
+    "job_id": "290001",
+    "data_url": "https://careers.un.org/api/public/opening/jo/290001/en",
+    "level": "I-1",
+    "category": {
+     "code": "INT",
+     "name": "Affiliate Personnel – Internships"
+    }
+   },
+   "decision": "pending"
+  },
+  {
+   "feed": "careers",
+   "source": "uncareers",
+   "discovery_only": false,
+   "title": "Creative Risk Communication",
+   "org": "United Nations Office for Disaster Risk Reduction",
+   "url": "https://careers.un.org/jobSearchDescription/289639?language=en",
+   "published": "2026-12-08",
+   "deadline_text": "2026-12-15T04:59:59.000Z",
+   "location": "BANGKOK",
+   "relevance": {
+    "strength": "adjacent",
+    "terms": [
+     "disaster risk"
+    ],
+    "asia": true
+   },
+   "summary": "Creative Risk Communication. Result of Service The consultancy will deliver a professionally produced dance version of the Indonesian Tsunami Song and an accompanying music video featuring local artists and/or students. The outputs will provide engaging and accessible tools to promote tsunami awaren",
+   "extra": {
+    "job_id": "289639",
+    "data_url": "https://careers.un.org/api/public/opening/jo/289639/en",
+    "level": "CON",
+    "category": {
+     "code": "CON",
+     "name": "Affiliate Personnel – Consultants/Individual Contractors"
+    }
+   },
+   "decision": "pending"
+  },
+  {
+   "feed": "careers",
+   "source": "uncareers",
+   "discovery_only": false,
+   "title": "Sri Lanka & Bhutan VSR/VLR and Urban Resilience Regional Consultant",
+   "org": "Economic and Social Commission for Asia and the Pacific",
+   "url": "https://careers.un.org/jobSearchDescription/283160?language=en",
+   "published": "2026-12-02",
+   "deadline_text": "2026-12-10T04:59:59.000Z",
+   "location": "BANGKOK",
+   "relevance": {
+    "strength": "adjacent",
+    "terms": [
+     "urban resilience"
+    ],
+    "asia": true
+   },
+   "summary": "Sri Lanka & Bhutan VSR/VLR and Urban Resilience Regional Consultant. Result of Service Outputs: a. Activity 1: Inception and Programme Preparation (by 21 September 2026) This activity establishes the technical, institutional and operational foundation for implementation of the VNR localization and u",
+   "extra": {
+    "job_id": "283160",
+    "data_url": "https://careers.un.org/api/public/opening/jo/283160/en",
+    "level": "CON",
+    "category": {
+     "code": "CON",
+     "name": "Affiliate Personnel – Consultants/Individual Contractors"
+    }
+   },
+   "decision": "pending"
+  },
+  {
+   "feed": "careers",
+   "source": "uncareers",
+   "discovery_only": false,
+   "title": "Information Management Intern: UX Design",
+   "org": "United Nations Office for Disaster Risk Reduction",
+   "url": "https://careers.un.org/jobSearchDescription/289074?language=en",
+   "published": "2026-12-02",
+   "deadline_text": "2026-12-19T04:59:59.000Z",
+   "location": "BANGKOK",
+   "relevance": {
+    "strength": "adjacent",
+    "terms": [
+     "disaster risk"
+    ],
+    "asia": true
+   },
+   "summary": "Information Management Intern: UX Design. Work Location Bangkok Expected duration 6 months Duties and Responsibilities Created in December 1999, the United Nations Office for Disaster Risk Reduction (UNDRR) is the designated focal point in the United Nations system for the coordination of efforts to",
+   "extra": {
+    "job_id": "289074",
+    "data_url": "https://careers.un.org/api/public/opening/jo/289074/en",
+    "level": "I-1",
+    "category": {
+     "code": "INT",
+     "name": "Affiliate Personnel – Internships"
+    }
+   },
+   "decision": "pending"
+  },
+  {
+   "feed": "careers",
+   "source": "uncareers",
+   "discovery_only": false,
+   "title": "Information Management Intern: Data and Artificial intelligence (AI)",
+   "org": "United Nations Office for Disaster Risk Reduction",
+   "url": "https://careers.un.org/jobSearchDescription/289085?language=en",
+   "published": "2026-12-02",
+   "deadline_text": "2026-12-19T04:59:59.000Z",
+   "location": "BANGKOK",
+   "relevance": {
+    "strength": "adjacent",
+    "terms": [
+     "disaster risk"
+    ],
+    "asia": true
+   },
+   "summary": "Information Management Intern: Data and Artificial intelligence (AI). Work Location Bangkok Expected duration 6 months Duties and Responsibilities Created in December 1999, the United Nations Office for Disaster Risk Reduction (UNDRR) is the designated focal point in the United Nations system for th",
+   "extra": {
+    "job_id": "289085",
+    "data_url": "https://careers.un.org/api/public/opening/jo/289085/en",
+    "level": "I-1",
+    "category": {
+     "code": "INT",
+     "name": "Affiliate Personnel – Internships"
+    }
+   },
+   "decision": "pending"
+  },
+  {
+   "feed": "careers",
+   "source": "uncareers",
+   "discovery_only": false,
+   "title": "Intern - Human Rights",
+   "org": "Office of the High Commissioner for Human Rights",
+   "url": "https://careers.un.org/jobSearchDescription/283456?language=en",
+   "published": "2026-08-24",
+   "deadline_text": "2027-08-25T03:59:59.000Z",
+   "location": "BANGKOK",
+   "relevance": {
+    "strength": "adjacent",
+    "terms": [
+     "early warning"
+    ],
+    "asia": true
+   },
+   "summary": "Intern - Human Rights. Work Location In-person in Bangkok office Expected duration This internship is designed to be full-time (6 months) and in-person. Duties and Responsibilities The intern shall support OHCHR in fulfilling its mission: to work for the protection of all human rights for all people",
+   "extra": {
+    "job_id": "283456",
+    "data_url": "https://careers.un.org/api/public/opening/jo/283456/en",
+    "level": "I-1",
+    "category": {
+     "code": "INT",
+     "name": "Affiliate Personnel – Internships"
+    }
+   },
+   "decision": "pending"
+  },
+  {
+   "feed": "procurement",
+   "source": "wb-procurement",
+   "discovery_only": false,
+   "title": "Procurement of Equipment and Material for Public Health lab (Food Testing Lab in DSCC & CCC): Urban Health, Nutrition and Population Project",
+   "org": "Local Government Division",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484368",
+   "published": "2026-11-28",
+   "deadline_text": "2026-12-17T00:00:00Z",
+   "location": "Bangladesh",
+   "relevance": {
+    "strength": "adjacent",
+    "terms": [
+     "public health"
+    ],
+    "asia": true
+   },
+   "summary": "Procurement of Equipment and Material for Public Health lab (Food Testing Lab in DSCC & CCC). Invitation for Bids. Request for Bids. Urban Health, Nutrition and Population Project. Bangladesh. View IFT /PQ / REOI / RFP / PPS Notice Details Ministry : Ministry of Local Government, Rural Development a",
+   "extra": {
+    "notice_type": "Invitation for Bids",
+    "method": "Request for Bids",
+    "project": "P171144"
+   },
+   "decision": "pending"
+  },
+  {
+   "feed": "procurement",
+   "source": "wb-procurement",
+   "discovery_only": false,
+   "title": "Restoration of Damages to Escape Channel & Akbar Minor along with Structures (One No. Super Passage and Allied Structures), District Jhal Magsi (Package VI Lot-III): Integrated Flood Resilience and Adaptation Project",
+   "org": "PIU- IFRAP Community Infrastructure Rehabilitation",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486032",
+   "published": "2026-12-07",
+   "deadline_text": "2027-01-11T00:00:00Z",
+   "location": "Pakistan",
+   "relevance": {
+    "strength": "adjacent",
+    "terms": [
+     "adaptation"
+    ],
+    "asia": true
+   },
+   "summary": "Restoration of Damages to Escape Channel & Akbar Minor along with Structures (One No. Super Passage and Allied Structures), District Jhal Magsi (Package VI Lot-III). Invitation for Bids. Request for Bids. Integrated Flood Resilience and Adaptation Project. Pakistan. I NVITATION FOR BIDS (IFB) Single",
+   "extra": {
+    "notice_type": "Invitation for Bids",
+    "method": "Request for Bids",
+    "project": "P180323"
+   },
+   "decision": "pending"
+  },
+  {
+   "feed": "procurement",
+   "source": "wb-procurement",
+   "discovery_only": false,
+   "title": "Restoration of Flood Protection Bund Gandawah Town, District Jhal Magsi (Package VI Lot-II): Integrated Flood Resilience and Adaptation Project",
+   "org": "PIU- IFRAP Community Infrastructure Rehabilitation",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486028",
+   "published": "2026-12-07",
+   "deadline_text": "2027-01-11T00:00:00Z",
+   "location": "Pakistan",
+   "relevance": {
+    "strength": "adjacent",
+    "terms": [
+     "adaptation"
+    ],
+    "asia": true
+   },
+   "summary": "Restoration of Flood Protection Bund Gandawah Town, District Jhal Magsi (Package VI Lot-II). Invitation for Bids. Request for Bids. Integrated Flood Resilience and Adaptation Project. Pakistan. I NVITATION FOR BIDS (IFB) Single Stage One Envelope Date: December 2026 IDA Credit No.: 7333-PK 1. The Go",
+   "extra": {
+    "notice_type": "Invitation for Bids",
+    "method": "Request for Bids",
+    "project": "P180323"
+   },
+   "decision": "pending"
+  },
+  {
+   "feed": "procurement",
+   "source": "wb-procurement",
+   "discovery_only": false,
+   "title": "Rehabilitation of Flood Protection Bund for Dera Allah Yar Town and Realignment of Jhat Pat Main Drain (Package VI Lot-I): Integrated Flood Resilience and Adaptation Project",
+   "org": "PIU- IFRAP Community Infrastructure Rehabilitation",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486018",
+   "published": "2026-12-07",
+   "deadline_text": "2027-01-11T00:00:00Z",
+   "location": "Pakistan",
+   "relevance": {
+    "strength": "adjacent",
+    "terms": [
+     "adaptation"
+    ],
+    "asia": true
+   },
+   "summary": "Rehabilitation of Flood Protection Bund for Dera Allah Yar Town and Realignment of Jhat Pat Main Drain (Package VI Lot-I). Invitation for Bids. Request for Bids. Integrated Flood Resilience and Adaptation Project. Pakistan. I NVITATION FOR BIDS (IFB) Single Stage One Envelope Date: December 2026 IDA",
+   "extra": {
+    "notice_type": "Invitation for Bids",
+    "method": "Request for Bids",
+    "project": "P180323"
+   },
+   "decision": "pending"
+  },
+  {
+   "feed": "procurement",
+   "source": "wb-procurement",
+   "discovery_only": false,
+   "title": "Construction of channel No.1 from Hung Hoa 1 retention lake to Hoi Chua pumping station and channel operation and maintenance road system: Nghe An Province's Vinh City Priority Infrastructure and Urban Resilience Development Project",
+   "org": "World Bank-financed project",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484555",
+   "published": "2026-11-30",
+   "deadline_text": "2026-11-30T00:00:00Z",
+   "location": "Viet Nam",
+   "relevance": {
+    "strength": "adjacent",
+    "terms": [
+     "urban resilience"
+    ],
+    "asia": true
+   },
+   "summary": "Construction of channel No.1 from Hung Hoa 1 retention lake to Hoi Chua pumping station and channel operation and maintenance road system. Contract Award. Request for Bids. Nghe An Province's Vinh City Priority Infrastructure and Urban Resilience Development Project. Viet Nam. Contract Award Project",
+   "extra": {
+    "notice_type": "Contract Award",
+    "method": "Request for Bids",
+    "project": "P174157"
+   },
+   "decision": "pending"
+  }
+ ]
+}
