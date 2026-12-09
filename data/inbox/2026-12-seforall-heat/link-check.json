@@ -1,0 +1,99 @@
+{
+ "_terms": {
+  "https://www.seforall.org/data-stories/chilling-prospects-data-story-addressing-the-dangers-of-heat-for-outdoor-workers": {
+   "hydration stations, shaded rest areas, and cooled public rooms": true,
+   "markets and stalls designed with passive cooling strategies": true,
+   "financial support or income guarantees during heatwaves": true,
+   "manage lost earnings": true,
+   "data is still notably lacking especially in low-income countries": true
+  },
+  "https://www.seforall.org/our-work/research-analysis/chilling-prospects-series/chilling-prospects-special-heat-vulnerability-mortality": {
+   "546K estimated annual heat-related deaths": true
+  },
+  "https://www.seforall.org/chilling-prospects-special-edition-data-story/how-heat-kills-who-is-at-risk": {
+   "Below 25°C": true,
+   "body can recover thermally": true,
+   "sleep quality impaired": true,
+   "thermal recovery significantly impaired": true,
+   "Fans remain effective at reducing perceived thermal stress during sleep": true,
+   "below approximately 38°C dry-bulb": true,
+   "should be understood as a floor, not a ceiling": true
+  },
+  "https://www.seforall.org/chilling-prospects-special-edition-data-story/measuring-heat-related-mortality": {
+   "heat deaths are routinely miscoded": true,
+   "Improving measurement is therefore itself an intervention": true,
+   "237 studies found 116 different definitions of extreme heat": true,
+   "routinely misrepresent risk when applied elsewhere": true,
+   "Mahila Housing Trust has reported": true,
+   "networks of community health workers and local women": true,
+   "current instruments are not designed to capture heat as a contributing factor": true,
+   "asking about time outdoors, sleep disruption, housing conditions and hydration": true
+  },
+  "https://www.seforall.org/chilling-prospects-special-edition-data-story/cooling-access-and-heat-mortality": {
+   "over 1 billion of the world's rural and urban poor are currently at high risk of lacking access to cooling": true,
+   "the most equitable, scalable first line of protection": true
+  },
+  "https://www.seforall.org/chilling-prospects-special-edition-data-story/passive-and-nature-based-cooling": {
+   "can be inherently more inclusive than household-level solutions": true,
+   "do not depend on individual purchasing power or electricity connection": true,
+   "Experience from Jodhpur, India": true,
+   "community managed, linked to trusted community organizations and tied to everyday services": true
+  },
+  "https://www.seforall.org/chilling-prospects-special-edition-data-story/low-energy-solutions": {
+   "less than 5 percent of the energy consumed by air-conditioning": true,
+   "In India, 90 percent of the population rely on fans as their only form of space cooling": true,
+   "the cheapest fans and air conditioners are frequently the least efficient": true,
+   "running up operating costs and straining fragile grids": true,
+   "consume quantities of electricity that are similar to or higher than those consumed by higher-income families": true
+  },
+  "https://www.seforall.org/chilling-prospects-special-edition-data-story/heat-resilience-cooling-access": {
+   "a recurring and predictable risk that is anticipated and financed for in advance": true,
+   "poverty alleviation, social safety nets and energy access as structural enablers": true
+  },
+  "https://www.seforall.org/data-stories/chilling-prospects-data-story-heat-vulnerability-assessments-in-low-income-countries": {
+   "a simple, transparent heat vulnerability index built from a small number of strong indicators is more actionable": true,
+   "Validation of heat vulnerability indices remains limited": true,
+   "they generally show correlations with heat-related illness and mortality": true
+  },
+  "https://www.seforall.org/global-cooling-access": {
+   "1.09B": true,
+   "Rural and urban poor, likely to lack viable cooling": true,
+   "2.43B": true,
+   "limited purchasing choices": true
+  },
+  "https://www.seforall.org/news/sustainable-energy-for-all-launches-first-of-its-kind-global-dashboard-on-heat-related-needs": {
+   "Since 2018, Sustainable Energy for All has shone a spotlight on heat-related challenges": true,
+   "data for over 130 countries in Africa, Asia, Latin America and the Pacific": true,
+   "gender disaggregated data": true
+  },
+  "https://www.seforall.org/system/files/2026-11/SEforALL-Investment%20Prospectus%20Guide%20for%20Heat%20and%20Cooling%20Action%20Plans.pdf": {
+   "A step-by-step guide for subnational governments to turn Heat Action Plans into finance-ready projects": true,
+   "While informed by experience in Kenya": true,
+   "servicing cooling centres": true,
+   "Utilities: electricity for cooling centres": true,
+   "These costs should be estimated annually and projected over the full asset lifetime": true,
+   "often lack the financial detail required to assess investment needs": true,
+   "Financing-ready does not necessarily mean commercially bankable": true,
+   "some interventions will appropriately rely on public budgets or grants": true,
+   "repair of shading, compressor or unit replacement": true
+  },
+  "https://www.seforall.org/system/files/2025-06/SEforALL_report-threads-of-transformation-2025.pdf": {
+   "Cornell University": true,
+   "In Dhaka, the temperature in upper garment factory floors often exceeds 30°C": true,
+   "topping 35°C on an average of 110 days a year": true
+  }
+ },
+ "https://www.seforall.org/data-stories/chilling-prospects-data-story-addressing-the-dangers-of-heat-for-outdoor-workers": "OK",
+ "https://www.seforall.org/our-work/research-analysis/chilling-prospects-series/chilling-prospects-special-heat-vulnerability-mortality": "OK",
+ "https://www.seforall.org/chilling-prospects-special-edition-data-story/how-heat-kills-who-is-at-risk": "OK",
+ "https://www.seforall.org/chilling-prospects-special-edition-data-story/measuring-heat-related-mortality": "OK",
+ "https://www.seforall.org/chilling-prospects-special-edition-data-story/cooling-access-and-heat-mortality": "OK",
+ "https://www.seforall.org/chilling-prospects-special-edition-data-story/passive-and-nature-based-cooling": "OK",
+ "https://www.seforall.org/chilling-prospects-special-edition-data-story/low-energy-solutions": "OK",
+ "https://www.seforall.org/chilling-prospects-special-edition-data-story/heat-resilience-cooling-access": "OK",
+ "https://www.seforall.org/data-stories/chilling-prospects-data-story-heat-vulnerability-assessments-in-low-income-countries": "OK",
+ "https://www.seforall.org/global-cooling-access": "OK",
+ "https://www.seforall.org/news/sustainable-energy-for-all-launches-first-of-its-kind-global-dashboard-on-heat-related-needs": "OK",
+ "https://www.seforall.org/system/files/2026-11/SEforALL-Investment%20Prospectus%20Guide%20for%20Heat%20and%20Cooling%20Action%20Plans.pdf": "OK",
+ "https://www.seforall.org/system/files/2025-06/SEforALL_report-threads-of-transformation-2025.pdf": "OK"
+}
