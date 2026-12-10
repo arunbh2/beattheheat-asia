@@ -25,7 +25,7 @@ Company giving rules rarely name heat, yet heat protection can sit under health,
 
 ## Prepare a CSR proposal for heat
 
-Choose a country, a heat protection and who would carry it out. You get the checked lines that speak to it, Common Shade's reading of where it could sit, the questions a CSR committee tends to ask, a concept note and a checklist to print, copy or download.
+Say whether you are preparing a proposal or reading proposals for a company, then choose a country, a heat protection and who would carry it out. You get the checked lines that speak to it, Common Shade's reading of where it could sit and which pot pays for what, a plan for the years after the first, the questions a CSR committee tends to ask, a concept note and a checklist to print, copy or download.
 
 This tool needs JavaScript. Without it, the country rules below are listed in full, and the checklist is printed at the end of this page.
 
@@ -65,6 +65,19 @@ A rule for banks and financial institutions; reporting for listed companies
 - Bangladesh Bank now asks banks and financial institutions to submit an annual CSR budget to it, by February. [United News of Bangladesh, 2025](https://unb.com.bd/category/Business/bangladesh-bank-mandates-annual-csr-budget-submission-for-banks-and-financial-institutions/167821)
 - In 2022, The Business Standard reported banks overspending by 73% on disaster management, bypassing the CSR directives. [The Business Standard, 2022](https://www.tbsnews.net/economy/banking/banks-overspend-73-disaster-management-bypassing-csr-directives-521026)
 - The IFRS Foundation's profile of Bangladesh describes how the Financial Reporting Council and Bangladesh Bank approach IFRS S1 and IFRS S2 sustainability disclosure for listed companies and banks. [IFRS Foundation, 2025](https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/bangladesh-ifrs-profile.pdf)
+- Bangladesh Bank's sustainability rating of banks and financial institutions counts their CSR spending on health, education and the Climate Risk Fund, and names humanitarian relief and disaster response among CSR engagements. [Bangladesh Bank (copy held by the Sustainable Banking and Finance Network), 2023](https://data.sbfnetwork.org/sites/default/files/oct222023sfd04new.pdf)
+
+### Four common questions
+
+**Can CSR money pay running costs, such as upkeep, water or power?**: Not found in the sources read
+
+**Can it go through a government body or a city?**: Not found in the sources read
+
+**Can it pay staff?**: Not found in the sources read
+
+**Can it cover several years?**: Not found in the sources read
+
+"Not found in the sources read" describes the lines read here, not the country's rules. It is not a no.
 
 Common Shade's reading, not the sources'
 
@@ -81,6 +94,24 @@ A share of profit, by law, under the Companies Act
 - A capital asset created with CSR money is to be held by the implementing agency, a public authority or the beneficiaries, as the rules list, and the CSR committee draws up an Annual Action Plan for the board. [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf)
 - In 2020, the government clarified that contributions to State Disaster Management Authorities for COVID-19 count as CSR spending under Schedule VII's item on disaster management. [Press Information Bureau, India, 2020](https://pib.gov.in/PressReleasePage.aspx?PRID=1613404)
 - Invest India's summary of the same clarifications covers PM CARES, Chief Minister relief funds and ex-gratia payments, showing that what counts in a disaster is set out by clarification as well as by the Act. [Invest India, 2020](https://www.investindia.gov.in/team-india-blogs/frequently-asked-questions-faqs-csr-clarification-mca)
+- The ministry's 2021 answers to common questions class salary and training for staff in a company's CSR division as administrative overheads, within the overheads limit, while the salaries of staff such as teachers on a project count as the project's cost. [TaxGuru, 2021](https://taxguru.in/company-law/mca-issues-updated-faqs-corporate-social-responsibility-csr.html)
+- In 2020, asked whether salaries and wages paid during the lockdown could count as CSR spending, the government called them a contractual and statutory obligation of the company, and a moral obligation of employers during the lockdown.
+- An overview of the 2021 rules records that an ongoing project is a multi-year project with timelines of up to three years, not counting the financial year in which it began. [JICA India office, 2021](https://www.jica.go.jp/india/office/others/ku57pq00003tsps1-att/20210922_03.pdf)
+- The same overview records that a company can carry out CSR through a section 8 company, a registered public trust or a registered society, including one established by the Central or State Government, or through an entity set up by an Act of Parliament or a state legislature. [JICA India office, 2021](https://www.jica.go.jp/india/office/others/ku57pq00003tsps1-att/20210922_03.pdf)
+
+### Four common questions
+
+**Can CSR money pay running costs, such as upkeep, water or power?**: Not found in the sources read
+
+**Can it go through a government body or a city?**: The same overview records that a company can carry out CSR through a section 8 company, a registered public trust or a registered society, including one established by the Central or State Government, or through an entity set up by an Act of Parliament or a state legislature. [JICA India office, 2021](https://www.jica.go.jp/india/office/others/ku57pq00003tsps1-att/20210922_03.pdf)
+In 2020, the government clarified that contributions to State Disaster Management Authorities for COVID-19 count as CSR spending under Schedule VII's item on disaster management. [Press Information Bureau, India, 2020](https://pib.gov.in/PressReleasePage.aspx?PRID=1613404)
+
+**Can it pay staff?**: The ministry's 2021 answers to common questions class salary and training for staff in a company's CSR division as administrative overheads, within the overheads limit, while the salaries of staff such as teachers on a project count as the project's cost. [TaxGuru, 2021](https://taxguru.in/company-law/mca-issues-updated-faqs-corporate-social-responsibility-csr.html)
+In 2020, asked whether salaries and wages paid during the lockdown could count as CSR spending, the government called them a contractual and statutory obligation of the company, and a moral obligation of employers during the lockdown.
+
+**Can it cover several years?**: An overview of the 2021 rules records that an ongoing project is a multi-year project with timelines of up to three years, not counting the financial year in which it began. [JICA India office, 2021](https://www.jica.go.jp/india/office/others/ku57pq00003tsps1-att/20210922_03.pdf)
+
+"Not found in the sources read" describes the lines read here, not the country's rules. It is not a no.
 
 Common Shade's reading, not the sources'
 
@@ -93,6 +124,21 @@ A duty for companies working with natural resources
 - Article 74 of Law No. 40 of 2007 on limited liability companies requires companies doing business in, or related to, natural resources to carry out social and environmental responsibility. [Indonesia Investments, 2020](https://www.indonesia-investments.com/business/foreign-investment/company-law-indonesia/item8311)
 - Government Regulation 47 of 2012 says this responsibility is planned in the company's annual work plan, budgeted as a company cost with regard to propriety and fairness, and reported in the annual report. [Ministry of Finance, Indonesia (JDIH), 2012](https://jdih.kemenkeu.go.id/fulltext/2012/47tahun2012pp.htm)
 - The regulation provides for sanctions where companies do not carry out the responsibility, and for recognition of those that do. [Ministry of Finance, Indonesia (JDIH), 2012](https://jdih.kemenkeu.go.id/fulltext/2012/47tahun2012pp.htm)
+- Surabaya's regional regulation No. 2 of 2021 on company social and environmental responsibility gives a forum set up under it the role of mediator and facilitator between the parties. [Pemerintah Kota Surabaya (JDIH), 2021](https://jdih.surabaya.go.id/peraturan/3913)
+- Under Cirebon regency's CSR regulation, the local government can propose priority needs and companies carry them out, a news report records. [Hukumonline, 2025](https://www.hukumonline.com/berita/a/pemkab-cirebon-terapkan-perda-csr-untuk-percepat-pembangunan-daerah-lt68c134ac8d9ff)
+
+### Four common questions
+
+**Can CSR money pay running costs, such as upkeep, water or power?**: Not found in the sources read
+
+**Can it go through a government body or a city?**: Surabaya's regional regulation No. 2 of 2021 on company social and environmental responsibility gives a forum set up under it the role of mediator and facilitator between the parties. [Pemerintah Kota Surabaya (JDIH), 2021](https://jdih.surabaya.go.id/peraturan/3913)
+Under Cirebon regency's CSR regulation, the local government can propose priority needs and companies carry them out, a news report records. [Hukumonline, 2025](https://www.hukumonline.com/berita/a/pemkab-cirebon-terapkan-perda-csr-untuk-percepat-pembangunan-daerah-lt68c134ac8d9ff)
+
+**Can it pay staff?**: Not found in the sources read
+
+**Can it cover several years?**: Not found in the sources read
+
+"Not found in the sources read" describes the lines read here, not the country's rules. It is not a no.
 
 Common Shade's reading, not the sources'
 
@@ -107,6 +153,23 @@ A share of profit, by law, under the Industrial Enterprises Act; a rule for bank
 - Nepal Rastra Bank's research on banking describes its rule that banks set aside 1 percent of net profit for corporate social responsibility. [Nepal Rastra Bank, 2020](https://nrb.org.np/red/corporate-social-responsibility-in-nepalese-banking-industry)
 - In July 2025, Nepal's Supreme Court said CSR money is meant to benefit the poor, not private interests. [The Kathmandu Post, 2025](https://kathmandupost.com/national/2025/07/09/csr-must-benefit-the-poor-not-private-interests-says-supreme-court)
 - In May 2026, the private sector opposed a government plan to centralise CSR funds. [The Kathmandu Post, 2026](https://kathmandupost.com/money/2026/05/27/private-sector-opposes-government-plan-to-centralise-csr-funds)
+- Banks and financial institutions set aside at least 1 percent of net profit for CSR; in 2025, after a court ruling, Nepal Rastra Bank amended its CSR guidelines so that the funds go to the welfare of poor, disadvantaged and targeted groups, a news report records. [New Business Age, 2025](https://newbusinessage.com/news/45266/nepal-rastra-bank-tightens-rules-on-csr-fund-spending)
+- Each bank submits a half-yearly CSR spending plan to Nepal Rastra Bank; money spent outside the targeted groups, or for employees' personal benefit, can lead to action under the banking law, and rebuilding school buildings in disaster-affected areas can count, a news report records. [NEPSE Trading, 2025](https://nepsetrading.com/news/nepal-rastra-bank-issues-new-csr-guidelines)
+- Nepal Rastra Bank directed banks to keep a CSR fund and spend what is collected in one financial year on projects in the next; the areas listed include education, health, natural disaster management and environmental conservation, a 2017 news report records. [The Kathmandu Post, 2017](https://kathmandupost.com/money/2017/01/28/bfis-told-to-spend-1-percent-of-profit-on-csr-activities)
+- A legal note on the Industrial Enterprises Act records that industries allocate at least one percent of annual profit to CSR, and that their annual plans and programmes for the money need no prior approval from government authorities. [Pioneer Law Associates, 2022](https://pioneerlaw.com/wp-content/uploads/2022/02/legal-note-csr-iea.pdf)
+- Banks are to spend 5 percent of their CSR fund on financial literacy, a news report records. [Republica, 2023](https://myrepublica.nagariknetwork.com/news/banks-now-required-to-spend-5-percent-out-of-total-csr-fund-on-financial-literacy)
+
+### Four common questions
+
+**Can CSR money pay running costs, such as upkeep, water or power?**: Not found in the sources read
+
+**Can it go through a government body or a city?**: Not found in the sources read
+
+**Can it pay staff?**: Each bank submits a half-yearly CSR spending plan to Nepal Rastra Bank; money spent outside the targeted groups, or for employees' personal benefit, can lead to action under the banking law, and rebuilding school buildings in disaster-affected areas can count, a news report records. [NEPSE Trading, 2025](https://nepsetrading.com/news/nepal-rastra-bank-issues-new-csr-guidelines)
+
+**Can it cover several years?**: Nepal Rastra Bank directed banks to keep a CSR fund and spend what is collected in one financial year on projects in the next; the areas listed include education, health, natural disaster management and environmental conservation, a 2017 news report records. [The Kathmandu Post, 2017](https://kathmandupost.com/money/2017/01/28/bfis-told-to-spend-1-percent-of-profit-on-csr-activities)
+
+"Not found in the sources read" describes the lines read here, not the country's rules. It is not a no.
 
 Common Shade's reading, not the sources'
 
@@ -120,6 +183,19 @@ A duty for mining companies; reporting for listed companies
 - SEC Memorandum Circular No. 16 of 2025 adopts PFRS S1 and PFRS S2, sustainability and climate-related disclosure standards, for publicly listed companies. [Securities and Exchange Commission, Philippines (Grant Thornton copy), 2025](https://www.grantthornton.com.ph/contentassets/2960c737e3264797a043e6918bc117b2/2026mc_sec-mc-no-16-s-of-2025-adoption-of-philippine-financial-reporting-standards-pfrs-on-sustainability-disclosures.pdf)
 - A news report described the December 2025 memorandum circular as tightening the SEC's CSR reporting rules. [Daily Tribune, 2025](https://tribune.net.ph/2025/12/27/sec-tightens-csr-reporting-rules)
 - The IFRS Foundation's profile of the Philippines describes the Securities and Exchange Commission's adoption of IFRS S1 and IFRS S2 for publicly listed companies. [IFRS Foundation, 2025](https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/philippines-ifrs-profile.pdf)
+- Memorandum Circular No. 16 of 2025 took effect on 8 January 2026 and replaced Memorandum Circular No. 4 of 2019; it extends sustainability reporting to large non-listed companies, a law firm's bulletin records. [SyCip Salazar Hernandez & Gatmaitan, 2026](https://syciplaw.com/sec-adopts-revised-sustainability-reporting-requirements-large-non-listed-entities-now-covered/)
+
+### Four common questions
+
+**Can CSR money pay running costs, such as upkeep, water or power?**: Not found in the sources read
+
+**Can it go through a government body or a city?**: Not found in the sources read
+
+**Can it pay staff?**: Not found in the sources read
+
+**Can it cover several years?**: Not found in the sources read
+
+"Not found in the sources read" describes the lines read here, not the country's rules. It is not a no.
 
 Common Shade's reading, not the sources'
 
@@ -133,6 +209,19 @@ Reporting for listed companies; tax relief for donations
 - The Colombo Stock Exchange has offered listed companies voluntary guidance on sustainability reporting. [Colombo Stock Exchange, 2015](https://umbraco-prod.globalreporting.org/media/ulhp2n2y/cse-sustainability-reporting-guidance.pdf)
 - Under the Inland Revenue Act, a donation to an approved charitable institution can count as a qualifying payment for tax relief. [KPMG Sri Lanka, 2026](https://assets.kpmg.com/content/dam/kpmgsites/lk/pdf/kpmg-tax-news/2026/june/The_Inland_Revenue_Amending_Act_June_2026.pdf)
 - Donations by companies to the Rebuilding Sri Lanka Fund qualify for a tax deduction. [TaxAdvisor.lk, 2026](https://www.taxadvisor.lk/article/rsf)
+- A tax adviser's answers on the Inland Revenue Act list, among qualifying payments, a donation in money or otherwise to the Government of Sri Lanka or to a local authority. [TaxAdvisor.lk, 2018](https://www.taxadvisor.lk/data/files/PDF/FAQ/FAQ-New%20IR%20Act%20-%201-10.pdf)
+
+### Four common questions
+
+**Can CSR money pay running costs, such as upkeep, water or power?**: Not found in the sources read
+
+**Can it go through a government body or a city?**: A tax adviser's answers on the Inland Revenue Act list, among qualifying payments, a donation in money or otherwise to the Government of Sri Lanka or to a local authority. [TaxAdvisor.lk, 2018](https://www.taxadvisor.lk/data/files/PDF/FAQ/FAQ-New%20IR%20Act%20-%201-10.pdf)
+
+**Can it pay staff?**: Not found in the sources read
+
+**Can it cover several years?**: Not found in the sources read
+
+"Not found in the sources read" describes the lines read here, not the country's rules. It is not a no.
 
 Common Shade's reading, not the sources'
 
@@ -146,6 +235,21 @@ Reporting for listed companies; an industry certification
 - The SEC's One Report replaced separate annual filings for listed companies from 2022. [Tilleke & Gibbins, 2021](https://www.tilleke.com/insights/thailands-sec-unifies-annual-report-listed-companies/35/)
 - Disclosure based on the ISSB standards is being phased in, beginning with the SET50 companies, with dates in 2026 and 2027. [Slaughter and May, 2026](https://www.slaughterandmay.com/services/practices/environmental-social-and-governance/esg-in-apac-2026/thailand/)
 - The Department of Industrial Works certifies Green Industry at five levels, up to Green Culture and Green Network, and links it to its CSR-DIW standard for social responsibility. [Department of Industrial Works, Thailand, 2022](https://greenindustry.diw.go.th/webgi/wp-content/uploads/2022/05/Brochrure_eng.pdf)
+- The Revenue Department's guide lists donations for public charity, to public hospitals and public educational institutions among them, as deductible up to 2% of net profit. [The Revenue Department, Thailand, 2024](https://www.rd.go.th/fileadmin/user_upload/kormor/15_Donation_company.pdf)
+- The same guide lists the cost of building and maintaining a playfield, park or sports field for a double deduction. [The Revenue Department, Thailand, 2024](https://www.rd.go.th/fileadmin/user_upload/kormor/15_Donation_company.pdf)
+- Some donations made through the e-Donation system qualify for a 200% deduction for set periods, capped at 10% of net profits, a tax adviser's year-end review records. [Forvis Mazars Thailand, 2025](https://www.forvismazars.com/th/en/insights/doing-business-in-thailand/tax/year-end-tax-review-key-deductions-and-incentives)
+
+### Four common questions
+
+**Can CSR money pay running costs, such as upkeep, water or power?**: The same guide lists the cost of building and maintaining a playfield, park or sports field for a double deduction. [The Revenue Department, Thailand, 2024](https://www.rd.go.th/fileadmin/user_upload/kormor/15_Donation_company.pdf)
+
+**Can it go through a government body or a city?**: The Revenue Department's guide lists donations for public charity, to public hospitals and public educational institutions among them, as deductible up to 2% of net profit. [The Revenue Department, Thailand, 2024](https://www.rd.go.th/fileadmin/user_upload/kormor/15_Donation_company.pdf)
+
+**Can it pay staff?**: Not found in the sources read
+
+**Can it cover several years?**: Not found in the sources read
+
+"Not found in the sources read" describes the lines read here, not the country's rules. It is not a no.
 
 Common Shade's reading, not the sources'
 
@@ -277,7 +381,7 @@ The same list the tool gives, for any country, to print or copy.
 
 ## The sources, checked one by one
 
-A source is linked once it opened and the words its lines rest on were found there. 34 of 48 are checked so far.
+A source is linked once it opened and the words its lines rest on were found there. 48 of 62 are checked so far.
 
 - DENR Administrative Order No. 2010-21: revised implementing rules and regulations of the Philippine Mining Act of 1995 Department of Environment and Natural Resources, Philippines (Supreme Court E-Library copy) · 2010 · Not yet confirmed: could not be checked automatically
 - DENR Administrative Order No. 2010-21: revised implementing rules and regulations of the Philippine Mining Act UNEP Law and Environment Assistance Platform · 2010 · Not yet confirmed: could not be checked automatically
@@ -292,29 +396,42 @@ A source is linked once it opened and the words its lines rest on were found the
 - [Communicating sustainability: six recommendations for listed companies](https://umbraco-prod.globalreporting.org/media/ulhp2n2y/cse-sustainability-reporting-guidance.pdf) Colombo Stock Exchange · 2015 · Opened and checked
 - Legal basis: Safety, Health, Environment and Social Development and Management Program Mines and Geosciences Bureau, Philippines · 2015 · Not yet confirmed: could not be checked automatically
 - Inland Revenue Act, No. 24 of 2017 Government of Sri Lanka · 2017 · Not yet confirmed: could not be checked automatically
+- [BFIs told to spend 1 percent of profit on CSR activities](https://kathmandupost.com/money/2017/01/28/bfis-told-to-spend-1-percent-of-profit-on-csr-activities) The Kathmandu Post · 2017 · Opened and checked
+- [FAQ on the new Inland Revenue Act](https://www.taxadvisor.lk/data/files/PDF/FAQ/FAQ-New%20IR%20Act%20-%201-10.pdf) TaxAdvisor.lk · 2018 · Opened and checked
 - [Industrial Enterprises Act, 2020 (English)](https://image.mfa.go.th/mfa/0/5bdN9SBnCZ/File_PDF/Industrial_Enterprises_Act__2020.pdf) Government of Nepal (copy held by the Ministry of Foreign Affairs, Thailand) · 2020 · Opened and checked
 - [Company law in Indonesia](https://www.indonesia-investments.com/business/foreign-investment/company-law-indonesia/item8311) Indonesia Investments · 2020 · Opened and checked
 - [Frequently asked questions on CSR (COVID-19)](https://www.investindia.gov.in/team-india-blogs/frequently-asked-questions-faqs-csr-clarification-mca) Invest India · 2020 · Opened and checked
 - [Industrial Enterprises Act 2076, Section 54: provisions relating to corporate social responsibility](https://nepallaws.com/Laws/industrial-enterprises-act-2076/chapter-9-miscellaneous/section-54-provisions-relating-to-corporate-social-responsibility/) Nepal Laws · 2020 · Opened and checked
 - [Corporate social responsibility in the Nepalese banking industry](https://nrb.org.np/red/corporate-social-responsibility-in-nepalese-banking-industry) Nepal Rastra Bank · 2020 · Opened and checked
 - [Clarification on CSR contributions to State Disaster Management Authorities](https://pib.gov.in/PressReleasePage.aspx?PRID=1613404) Press Information Bureau, India · 2020 · Opened and checked
+- [CSR compliance in India: an overview of the Act, the 2014 Rules and the 2021 Amendment Rules](https://www.jica.go.jp/india/office/others/ku57pq00003tsps1-att/20210922_03.pdf) JICA India office · 2021 · Opened and checked
 - [Companies (Corporate Social Responsibility Policy) Amendment Rules, 2021 (copy)](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf) Ministry of Corporate Affairs, India · 2021 · Opened and checked
+- [Peraturan Daerah Kota Surabaya tentang penyelenggaraan tanggung jawab sosial dan lingkungan perusahaan](https://jdih.surabaya.go.id/peraturan/3913) Pemerintah Kota Surabaya (JDIH) · 2021 · Opened and checked
 - [Corporate Social Responsibility: the revised regime](https://www.rsm.global/india/sites/default/files/media/RSM%20India/Publications/2021/rsm_newsflash_-_corporate_social_responsibility_csr_the_revised_regime_-_february_2021.pdf) RSM India · 2021 · Opened and checked
+- [MCA issues updated FAQs on corporate social responsibility (CSR): General Circular No. 14/2021 (text)](https://taxguru.in/company-law/mca-issues-updated-faqs-corporate-social-responsibility-csr.html) TaxGuru · 2021 · Opened and checked
 - [Thailand's SEC unifies annual reporting for listed companies](https://www.tilleke.com/insights/thailands-sec-unifies-annual-report-listed-companies/35/) Tilleke & Gibbins · 2021 · Opened and checked
 - [Green Industry (brochure)](https://greenindustry.diw.go.th/webgi/wp-content/uploads/2022/05/Brochrure_eng.pdf) Department of Industrial Works, Thailand · 2022 · Opened and checked
+- [Legal note: corporate social responsibility under the Industrial Enterprises Act](https://pioneerlaw.com/wp-content/uploads/2022/02/legal-note-csr-iea.pdf) Pioneer Law Associates · 2022 · Opened and checked
 - [One Report: environmental, social and governance disclosure](https://www.sec.or.th/TH/Documents/OneReport/OneReport-ESG.pdf) Securities and Exchange Commission, Thailand · 2022 · Opened and checked
 - Banks move towards a more meaningful CSR mandate The Business Standard · 2022 · Not yet confirmed: could not be checked automatically
 - [Banks overspend on disaster management, bypassing CSR directives](https://www.tbsnews.net/economy/banking/banks-overspend-73-disaster-management-bypassing-csr-directives-521026) The Business Standard · 2022 · Opened and checked
 - [BB delineates CSR fund use](https://www.thedailystar.net/node/2936676) The Daily Star · 2022 · Opened and checked
+- [SFD Circular No. 04 of 2023: sustainability rating of banks and financial institutions (copy)](https://data.sbfnetwork.org/sites/default/files/oct222023sfd04new.pdf) Bangladesh Bank (copy held by the Sustainable Banking and Finance Network) · 2023 · Opened and checked
 - [Finding the Finance: a guide to identifying centrally sponsored schemes to fund heat resilience solutions](https://cprindia.org/wp-content/uploads/2023/12/CPR_Final_Finding-the-Finance_04th-Dec-2023-1.pdf) Centre for Policy Research · 2023 · Opened and checked
+- [Banks now required to spend 5 percent out of total CSR fund on financial literacy](https://myrepublica.nagariknetwork.com/news/banks-now-required-to-spend-5-percent-out-of-total-csr-fund-on-financial-literacy) Republica · 2023 · Opened and checked
 - [Schedule VII to the Companies Act, 2013 (consolidated)](https://ca2013.com/?p=1551) ca2013.com · 2024 · Opened and checked
 - [Extreme heat in India needs funds to fix](https://idronline.org/article/climate-emergency/extreme-heat-in-india-needs-funds-to-fix/) India Development Review · 2024 · Opened and checked
+- [Donation (company)](https://www.rd.go.th/fileadmin/user_upload/kormor/15_Donation_company.pdf) The Revenue Department, Thailand · 2024 · Opened and checked
 - [DENR aligns mining with UN sustainability goals](https://tribune.net.ph/2025/02/17/denr-aligns-mining-with-un-sustainability-goals) Daily Tribune · 2025 · Opened and checked
 - [SEC tightens CSR reporting rules](https://tribune.net.ph/2025/12/27/sec-tightens-csr-reporting-rules) Daily Tribune · 2025 · Opened and checked
 - DENR set to revise miners' social development plans Department of Environment and Natural Resources, Philippines · 2025 · Not yet confirmed: could not be checked automatically
+- [Year-end corporate income tax review: deductions and incentives](https://www.forvismazars.com/th/en/insights/doing-business-in-thailand/tax/year-end-tax-review-key-deductions-and-incentives) Forvis Mazars Thailand · 2025 · Opened and checked
+- [Pemkab Cirebon terapkan perda CSR untuk percepat pembangunan daerah](https://www.hukumonline.com/berita/a/pemkab-cirebon-terapkan-perda-csr-untuk-percepat-pembangunan-daerah-lt68c134ac8d9ff) Hukumonline · 2025 · Opened and checked
 - [Jurisdictional profile: Bangladesh](https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/bangladesh-ifrs-profile.pdf) IFRS Foundation · 2025 · Opened and checked
 - [Jurisdictional profile: Philippines](https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/philippines-ifrs-profile.pdf) IFRS Foundation · 2025 · Opened and checked
 - [Jurisdictional profile: Sri Lanka](https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/sri-lanka-ifrs-profile.pdf) IFRS Foundation · 2025 · Opened and checked
+- [Nepal Rastra Bank issues new CSR guidelines](https://nepsetrading.com/news/nepal-rastra-bank-issues-new-csr-guidelines) NEPSE Trading · 2025 · Opened and checked
+- [Nepal Rastra Bank tightens rules on CSR fund spending](https://newbusinessage.com/news/45266/nepal-rastra-bank-tightens-rules-on-csr-fund-spending) New Business Age · 2025 · Opened and checked
 - [DENR to miners: include UN sustainability goals in development plans](https://newsinfo.inquirer.net/2035538/denr-to-miners-include-un-sustainability-goals-in-devt-plans) Philippine Daily Inquirer · 2025 · Opened and checked
 - [SEC Memorandum Circular No. 16, Series of 2025: adoption of PFRS on sustainability disclosures](https://www.grantthornton.com.ph/contentassets/2960c737e3264797a043e6918bc117b2/2026mc_sec-mc-no-16-s-of-2025-adoption-of-philippine-financial-reporting-standards-pfrs-on-sustainability-disclosures.pdf) Securities and Exchange Commission, Philippines (Grant Thornton copy) · 2025 · Opened and checked
 - [Lenders asked to file annual CSR budget by Feb](https://www.thedailystar.net/business/news/lenders-asked-file-annual-csr-budget-feb-3981751) The Daily Star · 2025 · Opened and checked
@@ -323,6 +440,7 @@ A source is linked once it opened and the words its lines rest on were found the
 - [Critical Perspectives on Extreme Heat in India](https://clje.law.harvard.edu/app/uploads/2026/04/April-2026-Critical-Perspectives-on-Extreme-Heat-in-India_web.pdf) Harvard Law School Center on Labor and a Just Economy · 2026 · Opened and checked
 - [The Inland Revenue (Amendment) Act, June 2026](https://assets.kpmg.com/content/dam/kpmgsites/lk/pdf/kpmg-tax-news/2026/june/The_Inland_Revenue_Amending_Act_June_2026.pdf) KPMG Sri Lanka · 2026 · Opened and checked
 - [ESG in APAC 2026: Thailand](https://www.slaughterandmay.com/services/practices/environmental-social-and-governance/esg-in-apac-2026/thailand/) Slaughter and May · 2026 · Opened and checked
+- [SEC adopts revised sustainability reporting requirements; large non-listed entities now covered](https://syciplaw.com/sec-adopts-revised-sustainability-reporting-requirements-large-non-listed-entities-now-covered/) SyCip Salazar Hernandez & Gatmaitan · 2026 · Opened and checked
 - [Rebuilding Sri Lanka Fund: donations qualify for tax deduction](https://www.taxadvisor.lk/article/rsf) TaxAdvisor.lk · 2026 · Opened and checked
 - [Private sector opposes government plan to centralise CSR funds](https://kathmandupost.com/money/2026/05/27/private-sector-opposes-government-plan-to-centralise-csr-funds) The Kathmandu Post · 2026 · Opened and checked
 - [Time to move beyond ceremonial CSR](https://kathmandupost.com/columns/2026/10/08/time-to-move-beyond-ceremonial-csr-for-the-private-sector-s-greater-development-engagement) The Kathmandu Post · 2026 · Opened and checked

@@ -193,7 +193,7 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Common Shade's reading, not the sources':** Bangladesh's CSR rule is written for banks and financial institutions. For other companies, the rules read here ask for reporting rather than spending.
 
-[Prepare a CSR proposal for heat in Bangladesh](https://beattheheat.asia/understand/csr/?c=bd#prepare) · [Read Bangladesh's rules](https://beattheheat.asia/understand/csr/#c-bd) (2 more lines on the page). Not legal, tax or financial advice.
+[Prepare a CSR proposal for heat in Bangladesh](https://beattheheat.asia/understand/csr/?c=bd#prepare) · [Read Bangladesh's rules](https://beattheheat.asia/understand/csr/#c-bd) (3 more lines on the page). Not legal, tax or financial advice.
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Bangladesh: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=BD)
 

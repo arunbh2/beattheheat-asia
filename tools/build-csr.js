@@ -15,11 +15,13 @@ const { documents, APPLIES_CSS } = require("./build-esg-workplace.js");
 
 const CSS = `${APPLIES_CSS}.csr-check{list-style:none;padding:0;margin:var(--s-2) 0}.csr-check li{display:flex;gap:10px;align-items:flex-start;padding:6px 0}.csr-check input{width:22px;height:22px;margin-top:2px;flex:none}
 .csr-kind{font-weight:700}
+.csr-q{margin:var(--s-2) 0}.csr-q dt{font-weight:700;margin-top:var(--s-2)}.csr-q dd{margin:4px 0 0}.csr-nf{color:var(--grey-700)}
+.csr-plan .wl-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:var(--s-2)}.csr-plan input{font-size:16px;min-height:44px;width:100%;box-sizing:border-box}
 .csr-c .br-ex>li+li,#heat .br-ex>li+li{margin-top:var(--s-3)}.csr-c .br-ex .sol-note a,#heat .br-ex .sol-note a{position:relative}.csr-c .br-ex .sol-note a::after,#heat .br-ex .sol-note a::after{content:"";position:absolute;inset:-4px -4px}
 .csr-c>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;font-weight:700;font-size:var(--fs-18);line-height:1.4}
 .csr-c{border-top:1px solid var(--line);padding:var(--s-2) 0}
 @media print{html.csr-print .wbh>:not(.csr-tool),html.csr-print .csr-tool>:not([data-csr]),html.csr-print .csr-tool form,html.csr-print .wl-acts{display:none!important}
-html.csr-print[data-csr-part=note] [data-part=check],html.csr-print[data-csr-part=check] [data-part=note]{display:none!important}
+html.csr-print[data-csr-part=note] [data-part]:not([data-print~=note]),html.csr-print[data-csr-part=check] [data-part]:not([data-print~=check]),html.csr-print[data-csr-part=committee] [data-part]:not([data-print~=committee]){display:none!important}
 html:not(.csr-print) .csr-printcheck{display:block}}
 `;
 
@@ -28,10 +30,10 @@ function data(D) {
   const countries = {};
   for (const [code, c] of Object.entries(T.COUNTRIES)) {
     const shown = T.gate(c.lines).shown;
-    countries[code] = { name: c.name, kind: c.kind, fit: c.fit || {}, questions: c.questions || [], checklist: c.checklist || [],
+    countries[code] = { name: c.name, kind: c.kind, common: T.answers(code).map(a => ({ id: a.id, q: a.q, lines: a.lines.map(l => l.text) })), fit: c.fit || {}, questions: c.questions || [], checklist: c.checklist || [],
       lines: shown.map(l => { const d = D.find(x => x.sid === T.via(l)); return { text: l.text, a: l.a, i: l.i, src: d && d.status === "checked" ? { url: d.url, label: `${d.publisher}, ${d.year}` } : null }; }) };
   }
-  return { countries, note: W.NOT_ADVICE, words: Object.assign({}, W.TOOL, { action: W.ACTION, impl: W.IMPL, questions: W.QUESTIONS, checklist: W.CHECKLIST, note: W.NOTE }) };
+  return { countries, note: W.NOT_ADVICE, words: Object.assign({}, W.TOOL, { action: W.ACTION, impl: W.IMPL, questions: W.QUESTIONS, checklist: W.CHECKLIST, note: W.NOTE, common: W.COMMON_W, plan: W.PLAN, pots: W.POTS, committee: W.COMMITTEE, implH: W.IMPL_H }) };
 }
 
 module.exports = function build({ page, write, esc, ROOT }) {
@@ -48,10 +50,13 @@ module.exports = function build({ page, write, esc, ROOT }) {
   const src = c => { const d = D.find(x => x.sid === T.via(c)); return d ? ` <span class="sol-note">${ext(d.url, esc(`${d.publisher}, ${d.year}`))}</span>` : ""; };
   const ul = list => `<ul class="br-ex">${list.map(c => `<li>${esc(c.text)}${src(c)}</li>`).join("")}</ul>`;
 
+  // the four common questions, answered only from shown lines; otherwise "Not found in the sources read"
+  const common = code => `<h3 class="wl-h">${esc(W.COMMON_W.h)}</h3><dl class="csr-q">${T.answers(code).map(a => `<dt>${esc(a.q)}</dt><dd>${a.lines.length ? a.lines.map(l => `${esc(l.text)}${src(l)}`).join("<br>") : `<span class="csr-nf">${esc(W.COMMON_W.none)}</span>`}</dd>`).join("")}</dl><p class="sol-note">${esc(W.COMMON_W.note)}</p>`;
   const country = ([code, c]) => { const sh = T.gate(c.lines).shown;
     return `<details class="csr-c" id="c-${code}"><summary>${esc(c.name)}</summary>
       <p><span class="csr-kind">${esc(c.kind)}</span></p>
       ${sh.length ? ul(sh) : `<p>${esc(W.TOOL.none)}</p>`}
+      ${common(code)}
       ${c.reading ? `<div class="cs-note cs-note--example"><p class="cs-note__label">Common Shade's reading, not the sources'</p><p>${esc(c.reading)}</p></div>` : ""}
     </details>`; };
   const ev = T.gate(T.EVIDENCE).shown;
@@ -74,6 +79,7 @@ module.exports = function build({ page, write, esc, ROOT }) {
       <p class="br-lede">${esc(TL.lede)}</p>
       <p class="sol-note" data-csr-nojs>${esc(TL.nojs)}</p>
       <div data-csr hidden><form class="wl-form" action="#${TL.id}">
+        <label>${esc(W.COMMITTEE.role)}<select name="r">${W.COMMITTEE.roles.map(([v, t]) => `<option value="${esc(v)}">${esc(t)}</option>`).join("")}</select></label>
         <label>Country<select name="c">${opt(Object.entries(T.COUNTRIES).map(([k, c]) => [k, c.name]), "Choose a country")}</select></label>
         <label>Heat protection<select name="a">${opt(W.ACTION, "Choose a protection")}</select></label>
         <label>Who would carry it out<select name="i">${opt(W.IMPL, "Choose who")}</select></label>

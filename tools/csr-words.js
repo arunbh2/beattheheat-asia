@@ -92,7 +92,7 @@ const NOTE = {
 
 const TOOL = {
   id: "prepare", h: "Prepare a CSR proposal for heat",
-  lede: "Choose a country, a heat protection and who would carry it out. You get the checked lines that speak to it, Common Shade's reading of where it could sit, the questions a CSR committee tends to ask, a concept note and a checklist to print, copy or download.",
+  lede: "Say whether you are preparing a proposal or reading proposals for a company, then choose a country, a heat protection and who would carry it out. You get the checked lines that speak to it, Common Shade's reading of where it could sit and which pot pays for what, a plan for the years after the first, the questions a CSR committee tends to ask, a concept note and a checklist to print, copy or download.",
   nojs: "This tool needs JavaScript. Without it, the country rules below are listed in full, and the checklist is printed at the end of this page.",
   empty: "Choose a country, a heat protection and who would carry it out.",
   none: "None of the checked lines for this country speaks to this choice directly. That describes the lines read here, not the rules.",
@@ -140,12 +140,12 @@ const PLAN = {
   h: "Year two, written down",
   lede: "Heat protection tends to fail when nobody pays to keep it running. Enter your own figures, in one currency, and say who pays in each year. Nothing is filled in for you, nothing is converted, and what you enter stays in this browser.",
   cap: "Capital cost (to build or buy)", run: "Running cost each year (staff, water, power, repair)", cur: "Currency, as you write it",
-  capBy: "Capital paid by", year: n => `Year ${n}: running cost paid by`, after: "After year 3, kept running by",
+  capBy: "Capital paid by", year: "Year {n}: running cost paid by", after: "After year 3, kept running by",
   payers: [["csr", "CSR money"], ["city", "A city or local body"], ["public", "A government department or disaster authority"], ["community", "A community group"], ["implementer", "The implementer's own funds"], ["none", "Not decided yet"]],
   choose: "Choose",
-  total: (t, cur) => `Over three years, capital and running costs come to ${t}${cur ? ` ${cur}` : ""}.`,
-  csr: (c, t, cur) => `CSR money is set to cover ${c}${cur ? ` ${cur}` : ""} of that ${t}${cur ? ` ${cur}` : ""}.`,
-  gap: ys => `No payer is named yet for ${ys}. A committee is likely to ask about it.`,
+  total: "Over three years, capital and running costs come to {t}.",
+  csr: "CSR money is set to cover {c} of that {t}.",
+  gap: "No payer is named yet for {years}. A committee is likely to ask about it.",
   noAfter: "No one is named yet to keep it running after year 3.",
   nofig: "Enter the capital and running costs to see the three-year total.",
   bad: "Enter a figure of zero or more, without commas or currency signs.",
@@ -175,7 +175,7 @@ const POTS = {
 // "Reading a heat proposal": for a company's CSR team. Questions, never a score.
 const COMMITTEE = {
   h: "Reading a heat proposal",
-  lede: "For a company's CSR team or committee. Questions to read a heat proposal by, from the same checked lines and readings. There is no score: the decision stays with the committee.",
+  lede: "For a company's CSR team or committee. Questions to read a heat proposal by, from the same checked lines and readings. Nothing is marked or totted up: the decision stays with the committee.",
   roles: [["seek", "I am preparing a proposal"], ["read", "I read proposals for a company"]], role: "I am",
   all: [
     "Which item in our CSR policy and in the rules does this sit under, in the rule's own words?",
@@ -191,7 +191,17 @@ const COMMITTEE = {
   md: "Reading a heat proposal: questions for a CSR committee",
   btn: { print: "Print the questions", copy: "Copy the questions", save: "Download the questions" },
 };
+// Four questions that recur in every country (Lever 1 of briefs/csr-100x-prompt.md). Each country answers each only
+// from a checked line; otherwise "Not found in the sources read" (the owner's wording, 10 December 2026), which
+// describes the lines read here, never the country's rules.
+const COMMON = [
+  { id: "running", q: "Can CSR money pay running costs, such as upkeep, water or power?" },
+  { id: "public", q: "Can it go through a government body or a city?" },
+  { id: "staff", q: "Can it pay staff?" },
+  { id: "years", q: "Can it cover several years?" },
+];
+const COMMON_W = { h: "Four common questions", lede: "The same four questions, country by country, answered only from the checked lines on this page.", none: "Not found in the sources read", note: "\"Not found in the sources read\" describes the lines read here, not the country's rules. It is not a no." };
 // what the checked lines say about the chosen implementer (lines tagged with it, not "all")
 const IMPL_H = "What the checked lines say about who carries it out";
 
-module.exports = { PLAN, POTS, COMMITTEE, IMPL_H, PLACE, NOT_ADVICE, PRIMER, ACTION, IMPL, QUESTIONS, CHECKLIST, NOTE, TOOL, READING, PRACTICE, LIMITS, LINKS };
+module.exports = { COMMON, COMMON_W, PLAN, POTS, COMMITTEE, IMPL_H, PLACE, NOT_ADVICE, PRIMER, ACTION, IMPL, QUESTIONS, CHECKLIST, NOTE, TOOL, READING, PRACTICE, LIMITS, LINKS };

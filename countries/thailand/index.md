@@ -651,7 +651,7 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Common Shade's reading, not the sources':** In Thailand, the rules read here shape what companies report, and a certification rewards social responsibility in industry; spending is voluntary.
 
-[Prepare a CSR proposal for heat in Thailand](https://beattheheat.asia/understand/csr/?c=th#prepare) · [Read Thailand's rules](https://beattheheat.asia/understand/csr/#c-th) (2 more lines on the page). Not legal, tax or financial advice.
+[Prepare a CSR proposal for heat in Thailand](https://beattheheat.asia/understand/csr/?c=th#prepare) · [Read Thailand's rules](https://beattheheat.asia/understand/csr/#c-th) (5 more lines on the page). Not legal, tax or financial advice.
 
 **Background figures from open data.** National context from open public sources, each with its year. They describe the country, not heat risk, and not any city or group within it.
 

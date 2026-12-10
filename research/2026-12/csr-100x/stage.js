@@ -15,17 +15,17 @@ const NOTE = "Staged for the second round of the page on corporate social respon
 
 const SRC = {
   // India
-  "cx-in-rules-jica": ["Companies (Corporate Social Responsibility Policy) Amendment Rules, 2021 (copy)", "Ministry of Corporate Affairs, India (copy held by JICA India)", 2021, "official", "https://www.jica.go.jp/india/office/others/ku57pq00003tsps1-att/20210922_03.pdf"],
+  "cx-in-rules-jica": ["CSR compliance in India: an overview of the Act, the 2014 Rules and the 2021 Amendment Rules", "JICA India office", 2021, "independent", "https://www.jica.go.jp/india/office/others/ku57pq00003tsps1-att/20210922_03.pdf"],
   "cx-in-faq-caclub": ["FAQs on Corporate Social Responsibility (CSR) dated 25 August 2021 (text)", "CAclubindia", 2021, "independent", "https://www.caclubindia.com/articles/mca-faqs-corporate-social-responsibility-csr-dated-25th-august-2021-45655.asp"],
-  "cx-in-faq-taxguru": ["MCA issues updated FAQs on corporate social responsibility (CSR)", "TaxGuru", 2021, "independent", "https://taxguru.in/company-law/mca-issues-updated-faqs-corporate-social-responsibility-csr.html"],
+  "cx-in-faq-taxguru": ["MCA issues updated FAQs on corporate social responsibility (CSR): General Circular No. 14/2021 (text)", "TaxGuru", 2021, "independent", "https://taxguru.in/company-law/mca-issues-updated-faqs-corporate-social-responsibility-csr.html"],
   "cx-in-iepf-faq": ["Help and FAQs on CSR", "Ministry of Corporate Affairs, India (IEPF Authority site)", 2024, "official", "https://iepf.gov.in/content/csr/global/master/home/helpandfaqs.html"],
   "cx-in-pib-covid": ["Clarification on eligible CSR activities for COVID-19", "Press Information Bureau, India", 2020, "official", "https://pib.gov.in/PressReleasePage.aspx?PRID=1613404"],
   "cx-in-ey-rules": ["Governance strategy under new amendments to the CSR provisions", "EY India", 2021, "industry", "https://assets.ey.com/content/dam/ey-sites/ey-com/en_in/topics/corporate-social-responsibility/2021/ey-forensics-governance-strategy-under-new-amendments-to-the-csr-provisions.pdf"],
   "cx-in-cleartax": ["CSR Amendment Rules 2021", "ClearTax", 2021, "independent", "https://cleartax.in/s/csr-amendment-rules-2021"],
   // Bangladesh
   "cx-bd-sbfn-sfd06": ["SFD circular, Bangladesh Bank (December 2023, copy)", "Bangladesh Bank (copy held by the Sustainable Banking and Finance Network)", 2023, "official", "https://data.sbfnetwork.org/sites/default/files/dec262023sfd06e.pdf"],
-  "cx-bd-sbfn-sfd03": ["SFD circular, Bangladesh Bank (October 2023, copy)", "Bangladesh Bank (copy held by the Sustainable Banking and Finance Network)", 2023, "official", "https://data.sbfnetwork.org/sites/default/files/oct222023sfd03new.pdf"],
-  "cx-bd-sbfn-sfd04": ["SFD circular, Bangladesh Bank (October 2023, copy)", "Bangladesh Bank (copy held by the Sustainable Banking and Finance Network)", 2023, "official", "https://data.sbfnetwork.org/sites/default/files/oct222023sfd04new.pdf"],
+  "cx-bd-sbfn-sfd03": ["SFD Circular No. 03 of 2023: Sustainable Finance Policy for banks and financial institutions (copy)", "Bangladesh Bank (copy held by the Sustainable Banking and Finance Network)", 2023, "official", "https://data.sbfnetwork.org/sites/default/files/oct222023sfd03new.pdf"],
+  "cx-bd-sbfn-sfd04": ["SFD Circular No. 04 of 2023: sustainability rating of banks and financial institutions (copy)", "Bangladesh Bank (copy held by the Sustainable Banking and Finance Network)", 2023, "official", "https://data.sbfnetwork.org/sites/default/files/oct222023sfd04new.pdf"],
   "cx-bd-sf-dec25": ["Quarterly review report on sustainable finance (December 2025)", "Bangladesh Bank", 2026, "official", "https://www.bb.org.bd/pub/quaterly/greenbanking/sf report december 25.pdf"],
   "cx-bd-sf-jun26": ["Quarterly review report on sustainable finance (June 2026)", "Bangladesh Bank", 2026, "official", "https://www.bb.org.bd//pub/quaterly/greenbanking/sf report june 26_final.pdf"],
   "cx-bd-fe-print": ["BB issues new CSR guideline", "The Financial Express", 2022, "independent", "https://today.thefinancialexpress.com.bd/print/bb-issues-new-csr-guideline-1641838232"],

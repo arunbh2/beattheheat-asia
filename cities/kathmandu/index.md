@@ -195,7 +195,7 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Common Shade's reading, not the sources':** Nepal's rules are a share of profit for industries and for banks. Whether CSR money is pooled by the government or spent by each company was an open question in 2026.
 
-[Prepare a CSR proposal for heat in Nepal](https://beattheheat.asia/understand/csr/?c=np#prepare) · [Read Nepal's rules](https://beattheheat.asia/understand/csr/#c-np) (3 more lines on the page). Not legal, tax or financial advice.
+[Prepare a CSR proposal for heat in Nepal](https://beattheheat.asia/understand/csr/?c=np#prepare) · [Read Nepal's rules](https://beattheheat.asia/understand/csr/#c-np) (8 more lines on the page). Not legal, tax or financial advice.
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Nepal: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=NP)
 

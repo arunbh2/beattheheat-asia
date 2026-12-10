@@ -198,7 +198,7 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Common Shade's reading, not the sources':** Indonesia's rule is a duty rather than a fixed share of profit; how much is spent is left to the company's plan and its sense of what is proper and fair.
 
-[Prepare a CSR proposal for heat in Indonesia](https://beattheheat.asia/understand/csr/?c=id#prepare) · [Read Indonesia's rules](https://beattheheat.asia/understand/csr/#c-id) (1 more line on the page). Not legal, tax or financial advice.
+[Prepare a CSR proposal for heat in Indonesia](https://beattheheat.asia/understand/csr/?c=id#prepare) · [Read Indonesia's rules](https://beattheheat.asia/understand/csr/#c-id) (3 more lines on the page). Not legal, tax or financial advice.
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Indonesia: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=ID)
 

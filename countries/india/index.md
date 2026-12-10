@@ -847,7 +847,7 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Common Shade's reading, not the sources':** In India, heat protection is eligible through several Schedule VII items rather than one. A State Disaster Management Authority, which often leads the heat action plan, can be a CSR partner.
 
-[Prepare a CSR proposal for heat in India](https://beattheheat.asia/understand/csr/?c=in#prepare) · [Read India's rules](https://beattheheat.asia/understand/csr/#c-in) (5 more lines on the page). Not legal, tax or financial advice.
+[Prepare a CSR proposal for heat in India](https://beattheheat.asia/understand/csr/?c=in#prepare) · [Read India's rules](https://beattheheat.asia/understand/csr/#c-in) (9 more lines on the page). Not legal, tax or financial advice.
 
 **Background figures from open data.** National context from open public sources, each with its year. They describe the country, not heat risk, and not any city or group within it.
 

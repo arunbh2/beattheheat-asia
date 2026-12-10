@@ -59,7 +59,42 @@ ok(CORE.clean({ c: "xx", a: "water", i: "ngo" }, DATA).c === "" && !CORE.pick(DA
   const n = CORE.note(DATA, r, true), k = CORE.checklist(DATA, r, true);
   ok(n.startsWith("# ") && n.includes(W.NOT_ADVICE) && n.includes(W.NOTE.reading) && r.rules.every(l => n.includes(l.text)), "the concept note carries the not-advice note, the picked lines and the labelled reading");
   ok(k.includes("- [ ] ") && k.includes(W.NOT_ADVICE), "the checklist is a list of boxes under the not-advice note"); }
+// Phase 2 of briefs/csr-100x-prompt.md: the workbook. Arithmetic on the reader's own figures only: nothing filled in,
+// nothing converted, a bad figure refused rather than guessed, and the years with no payer named said so.
+{ const P = CORE.plan;
+  const e = P({}, DATA);
+  ok(e.total == null && e.csr == null && e.gaps.join() === "1,2,3" && e.after === "", "an empty plan has no figures filled in and names every year as without a payer");
+  const a = P({ cap: "1000", run: "200", cur: "INR", capBy: "csr", y1: "csr", y2: "city", y3: "none", after: "city" }, DATA);
+  ok(a.total === 1600 && a.csr === 1200 && a.gaps.join() === "3" && a.after === "city", "a plan adds capital to three years' running cost, counts only what CSR money is set to pay, and names the year with no payer");
+  ok(P({ cap: "1,000", run: "200" }, DATA).bad && P({ cap: "1,000", run: "200" }, DATA).total == null && P({ cap: "-5", run: "1" }, DATA).bad, "a figure with commas, signs or letters is refused, not guessed");
+  ok(P({ cap: "0.1", run: "0.2" }, DATA).total === 0.7, "decimals are kept, rounded to two places");
+  ok(CORE.cleanPlan({ capBy: "bank", y1: "<b>" }, DATA).capBy === "" && CORE.cleanPlan({ y1: "<b>" }, DATA).y1 === "", "a payer the tool does not offer is dropped");
+  const t = CORE.planText(DATA, a, true);
+  ok(t.includes("1600 INR") && t.includes(CORE.fill(W.PLAN.gap, { years: "year 3" })) && t.includes("1200 INR of that 1600 INR") && !/[$€£₹]|convert/i.test(t.replace(W.PLAN.lede, "")), "the plan's text keeps the reader's own currency, unconverted");
+  const r = CORE.pick(DATA, { c: "in", a: "cooling", i: "city" }), x = CORE.pots(DATA, r);
+  ok(x.reading.length === W.POTS.by_action.cooling.length && x.lines.every(l => l.i.includes("public") || l.i.includes("city")), "which pot pays: the labelled reading for the protection and only the lines that speak about a public body or a city");
+  ok(CORE.implLines(DATA, r).every(l => l.i.includes("city")), "the implementer's lines are those tagged with it");
+  ok(W.ACTION.every(([k]) => (W.POTS.by_action[k] || []).length), "every protection has a labelled reading of which pot pays");
+  const c = CORE.committee(DATA, r, true);
+  ok(c.includes(W.NOT_ADVICE) && W.COMMITTEE.all.every(q => c.includes(q)) && !/\b(score|points|pass|fail)\b/i.test(c), "the committee's questions carry the not-advice note and no score");
+  ok(CORE.clean({ r: "judge" }, DATA).r === "seek" && CORE.clean({ r: "read" }, DATA).r === "read", "the role is one of the two offered, preparing by default"); }
 ok(!/\b(score|rank(ed|ing)?|best|worst|eligible for)\b/i.test(JSON.stringify(DATA.words)), "the tool's words carry no score, ranking or eligibility verdict");
+
+// Phase 1 of briefs/csr-100x-prompt.md: four common questions per country, answered only from shown lines; otherwise
+// "Not found in the sources read", which the page says describes the lines read, not the rules
+{ const bad = [], shownAll = new Set(T.gate(all).shown);
+  for (const code of codes) { const ans = T.answers(code), c = T.COUNTRIES[code];
+    const keys = Object.values(c.common || {}).flat(), known = new Set(c.lines.map(l => l.key).filter(Boolean));
+    if (ans.length !== W.COMMON.length) bad.push(`${c.name}: ${ans.length} answers`);
+    keys.filter(k => !known.has(k)).forEach(k => bad.push(`${c.name}: common names a line key that does not exist (${k})`));
+    ans.forEach(a => a.lines.forEach(l => { if (!shownAll.has(l)) bad.push(`${c.name}: ${a.id} answered by a held line`); }));
+    const box = (H.match(new RegExp(`id="c-${code}"[\\s\\S]*?</details>`)) || [""])[0];
+    ans.forEach(a => { if (!box.includes(a.q.replace(/'/g, "'")) || (a.lines.length ? !a.lines.every(l => txtOf(box).includes(l.text)) : !box.includes(W.COMMON_W.none))) bad.push(`${c.name}: ${a.id} not shown as answered`); }); }
+  ok(!bad.length, `each country answers the four common questions from checked lines, or says "${W.COMMON_W.none}"${bad.length ? `; ${bad.slice(0, 3).join("; ")}` : ""}`, BUILD);
+  ok(txt.includes(W.COMMON_W.note) && read("llms-full.txt").includes(W.COMMON_W.note), "the page and llms-full.txt say that \"not found\" describes the lines read, not the rules", BUILD);
+  const r = CORE.pick(DATA, { c: "bd", a: "water", i: "ngo" }), n = CORE.note(DATA, r, true);
+  ok(n.includes(W.COMMON_W.h) && n.includes(W.COMMON_W.none), "the concept note carries the country's four common questions, with the not-found words where no line answers");
+  ok(fs.existsSync(path.join(ROOT, "research/2026-12/csr-100x/outcome.json")), "every staged primary text has a recorded outcome", "node research/2026-12/csr-100x/outcome.js"); }
 
 // wiring
 const nav = read("data/site/nav.json"), share = read("data/site/share.json");

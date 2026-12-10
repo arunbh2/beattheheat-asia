@@ -183,7 +183,7 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Common Shade's reading, not the sources':** In the Philippines, most companies are asked to report rather than to spend; the mining rule is the clearest spending duty read here.
 
-[Prepare a CSR proposal for heat in Philippines](https://beattheheat.asia/understand/csr/?c=ph#prepare) · [Read Philippines's rules](https://beattheheat.asia/understand/csr/#c-ph) (2 more lines on the page). Not legal, tax or financial advice.
+[Prepare a CSR proposal for heat in Philippines](https://beattheheat.asia/understand/csr/?c=ph#prepare) · [Read Philippines's rules](https://beattheheat.asia/understand/csr/#c-ph) (3 more lines on the page). Not legal, tax or financial advice.
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Philippines: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=PH)
 

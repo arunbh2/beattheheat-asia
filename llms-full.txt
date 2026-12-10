@@ -10851,7 +10851,7 @@ Public schemes that could cushion a household through a hot season, in 6 countri
 
 https://beattheheat.asia/growing/
 
-See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 161 changes are recorded since 23 October 2026, 10 of them corrections or revised interpretations and 19 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
+See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 163 changes are recorded since 23 October 2026, 10 of them corrections or revised interpretations and 19 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
 
 ### How the work behind the commons grew
 
@@ -10866,6 +10866,10 @@ Dated by the publication date of the work Common Shade draws on (1166 of 1999 wo
 - 2026 so far: 259 works published (152 with a known month), 1166 in all by the end of the period. Financing: 230; Institutions and plans: 136; Practical measures: 260; Experience: 109; Evidence: 431.
 
 ### Changes, newest first
+
+- Evidence added: CSR rules read from more primary texts, with four common questions answered country by country. Added 10 December 2026 · Evidence added 10 December 2026. Why it matters (our reading): Primary texts and close readings in all seven countries add lines on staff costs, multi-year projects, working through a government body or a city, and park upkeep. Each country now answers four common questions only from checked lines, and says "Not found in the sources read" where none does. Places: South and Southeast Asia. Review: Lines show only when their terms were found. A probe found inside an unrelated word or a site menu was read and set aside; no text read names heat as a hazard to people. One Philippine line was corrected.. Next: Read the four common questions https://beattheheat.asia/understand/csr/#countries. What it took to add this: The question: Can CSR money pay running costs, go through a government body, pay staff, or cover several years, in each country? 39 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 26 confirmed, and 13 could not be (6 blocked automated reading, 5 did not respond, 2 did not show the expected text). Still open: The scanned official texts that opened with no words found.
+
+- Tool improved: A CSR proposal for heat now plans years two and three, and a company's CSR team can read one. Added 10 December 2026 · Tool added 10 December 2026. Why it matters (our reading): The tool on the CSR page now asks who pays to keep a protection running after the first year, sets out which public budgets tend to cover what and what CSR money could add, and offers a company's CSR team questions to read a heat proposal by. Figures are the reader's own and stay in the browser; nothing is scored. Places: South and Southeast Asia. Review: The arithmetic is checked on fixtures, and in a browser at 390px: no figures filled in, figures with commas refused, no currency converted, no score in the committee's questions.. Next: Plan year two https://beattheheat.asia/understand/csr/#prepare. What it took to add this: The question: How can a proposal for heat protection show who keeps it running once the CSR money ends? 70 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 45 confirmed, and 25 could not be (14 blocked automated reading, 8 did not respond, 3 did not show the expected text). Still open: Whether proposals that name a year-two payer stay open longer.
 
 - Connection documented: Company giving rules reach country and city pages, and CSR rule changes are followed. Added 10 December 2026 · Connections added 10 December 2026. Why it matters (our reading): Each covered country's page, and the page of every city in it, now shows what its company giving rules ask, in checked lines, with a link to prepare a proposal for heat. The CSR page gains a fifty-word opening to share, a two-page printed sheet, a feed and Moving now, and changes to CSR rules are followed on Signals. Places: South and Southeast Asia. Review: Lines show only when their terms were found in their source. Signals records under the new topic say how heat relates to each rule, as Common Shade's reading. City blocks say the rules are national.. Next: Prepare a CSR proposal for heat https://beattheheat.asia/understand/csr/#prepare. What it took to add this: The question: How can a city team or an organisation find its country's company giving rules where it already looks, and see when they change? 70 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 45 confirmed, and 25 could not be (14 blocked automated reading, 8 did not respond, 3 did not show the expected text). Still open: Whether CSR money reaches heat protection after the rule changes followed here.
 
@@ -13267,7 +13271,13 @@ Bangladesh (A rule for banks and financial institutions; reporting for listed co
 - Bangladesh Bank now asks banks and financial institutions to submit an annual CSR budget to it, by February.
 - In 2022, The Business Standard reported banks overspending by 73% on disaster management, bypassing the CSR directives.
 - The IFRS Foundation's profile of Bangladesh describes how the Financial Reporting Council and Bangladesh Bank approach IFRS S1 and IFRS S2 sustainability disclosure for listed companies and banks.
+- Bangladesh Bank's sustainability rating of banks and financial institutions counts their CSR spending on health, education and the Climate Risk Fund, and names humanitarian relief and disaster response among CSR engagements.
 - Common Shade's reading: Bangladesh's CSR rule is written for banks and financial institutions. For other companies, the rules read here ask for reporting rather than spending.
+Four common questions (Bangladesh):
+- Can CSR money pay running costs, such as upkeep, water or power? Not found in the sources read.
+- Can it go through a government body or a city? Not found in the sources read.
+- Can it pay staff? Not found in the sources read.
+- Can it cover several years? Not found in the sources read.
 India (A share of profit, by law, under the Companies Act):
 - Schedule VII of the Companies Act lists the activities CSR money can fund. They include preventive health care, sanitation and safe drinking water; environmental sustainability, ecological balance and agroforestry; rural development and slum area development; and disaster management, including relief, rehabilitation and reconstruction.
 - The 2021 amendment rules say who can carry out CSR work for a company: the company itself, or an implementing agency such as a registered trust, society or section 8 company, which registers with Form CSR-1.
@@ -13276,37 +13286,84 @@ India (A share of profit, by law, under the Companies Act):
 - A capital asset created with CSR money is to be held by the implementing agency, a public authority or the beneficiaries, as the rules list, and the CSR committee draws up an Annual Action Plan for the board.
 - In 2020, the government clarified that contributions to State Disaster Management Authorities for COVID-19 count as CSR spending under Schedule VII's item on disaster management.
 - Invest India's summary of the same clarifications covers PM CARES, Chief Minister relief funds and ex-gratia payments, showing that what counts in a disaster is set out by clarification as well as by the Act.
+- The ministry's 2021 answers to common questions class salary and training for staff in a company's CSR division as administrative overheads, within the overheads limit, while the salaries of staff such as teachers on a project count as the project's cost.
+- In 2020, asked whether salaries and wages paid during the lockdown could count as CSR spending, the government called them a contractual and statutory obligation of the company, and a moral obligation of employers during the lockdown.
+- An overview of the 2021 rules records that an ongoing project is a multi-year project with timelines of up to three years, not counting the financial year in which it began.
+- The same overview records that a company can carry out CSR through a section 8 company, a registered public trust or a registered society, including one established by the Central or State Government, or through an entity set up by an Act of Parliament or a state legislature.
 - Common Shade's reading: In India, heat protection is eligible through several Schedule VII items rather than one. A State Disaster Management Authority, which often leads the heat action plan, can be a CSR partner.
+Four common questions (India):
+- Can CSR money pay running costs, such as upkeep, water or power? Not found in the sources read.
+- Can it go through a government body or a city? The same overview records that a company can carry out CSR through a section 8 company, a registered public trust or a registered society, including one established by the Central or State Government, or through an entity set up by an Act of Parliament or a state legislature. In 2020, the government clarified that contributions to State Disaster Management Authorities for COVID-19 count as CSR spending under Schedule VII's item on disaster management.
+- Can it pay staff? The ministry's 2021 answers to common questions class salary and training for staff in a company's CSR division as administrative overheads, within the overheads limit, while the salaries of staff such as teachers on a project count as the project's cost. In 2020, asked whether salaries and wages paid during the lockdown could count as CSR spending, the government called them a contractual and statutory obligation of the company, and a moral obligation of employers during the lockdown.
+- Can it cover several years? An overview of the 2021 rules records that an ongoing project is a multi-year project with timelines of up to three years, not counting the financial year in which it began.
 Indonesia (A duty for companies working with natural resources):
 - Article 74 of Law No. 40 of 2007 on limited liability companies requires companies doing business in, or related to, natural resources to carry out social and environmental responsibility.
 - Government Regulation 47 of 2012 says this responsibility is planned in the company's annual work plan, budgeted as a company cost with regard to propriety and fairness, and reported in the annual report.
 - The regulation provides for sanctions where companies do not carry out the responsibility, and for recognition of those that do.
+- Surabaya's regional regulation No. 2 of 2021 on company social and environmental responsibility gives a forum set up under it the role of mediator and facilitator between the parties.
+- Under Cirebon regency's CSR regulation, the local government can propose priority needs and companies carry them out, a news report records.
 - Common Shade's reading: Indonesia's rule is a duty rather than a fixed share of profit; how much is spent is left to the company's plan and its sense of what is proper and fair.
+Four common questions (Indonesia):
+- Can CSR money pay running costs, such as upkeep, water or power? Not found in the sources read.
+- Can it go through a government body or a city? Surabaya's regional regulation No. 2 of 2021 on company social and environmental responsibility gives a forum set up under it the role of mediator and facilitator between the parties. Under Cirebon regency's CSR regulation, the local government can propose priority needs and companies carry them out, a news report records.
+- Can it pay staff? Not found in the sources read.
+- Can it cover several years? Not found in the sources read.
 Nepal (A share of profit, by law, under the Industrial Enterprises Act; a rule for banks):
 - Section 54 of the Industrial Enterprises Act requires medium and large industries, and smaller ones with an annual turnover above one hundred fifty million rupees, to set aside at least one percent of annual net profit for corporate social responsibility, spent through an annual plan.
 - The Act lets the amount spent on corporate social responsibility be deducted as an expense.
 - Nepal Rastra Bank's research on banking describes its rule that banks set aside 1 percent of net profit for corporate social responsibility.
 - In July 2025, Nepal's Supreme Court said CSR money is meant to benefit the poor, not private interests.
 - In May 2026, the private sector opposed a government plan to centralise CSR funds.
+- Banks and financial institutions set aside at least 1 percent of net profit for CSR; in 2025, after a court ruling, Nepal Rastra Bank amended its CSR guidelines so that the funds go to the welfare of poor, disadvantaged and targeted groups, a news report records.
+- Each bank submits a half-yearly CSR spending plan to Nepal Rastra Bank; money spent outside the targeted groups, or for employees' personal benefit, can lead to action under the banking law, and rebuilding school buildings in disaster-affected areas can count, a news report records.
+- Nepal Rastra Bank directed banks to keep a CSR fund and spend what is collected in one financial year on projects in the next; the areas listed include education, health, natural disaster management and environmental conservation, a 2017 news report records.
+- A legal note on the Industrial Enterprises Act records that industries allocate at least one percent of annual profit to CSR, and that their annual plans and programmes for the money need no prior approval from government authorities.
+- Banks are to spend 5 percent of their CSR fund on financial literacy, a news report records.
 - Common Shade's reading: Nepal's rules are a share of profit for industries and for banks. Whether CSR money is pooled by the government or spent by each company was an open question in 2026.
+Four common questions (Nepal):
+- Can CSR money pay running costs, such as upkeep, water or power? Not found in the sources read.
+- Can it go through a government body or a city? Not found in the sources read.
+- Can it pay staff? Each bank submits a half-yearly CSR spending plan to Nepal Rastra Bank; money spent outside the targeted groups, or for employees' personal benefit, can lead to action under the banking law, and rebuilding school buildings in disaster-affected areas can count, a news report records.
+- Can it cover several years? Nepal Rastra Bank directed banks to keep a CSR fund and spend what is collected in one financial year on projects in the next; the areas listed include education, health, natural disaster management and environmental conservation, a 2017 news report records.
 Philippines (A duty for mining companies; reporting for listed companies):
 - Under DENR Administrative Order 2010-21, mining companies set aside 1.5% of operating cost for community programmes, including a Social Development and Management Program (SDMP) for host and neighbouring communities.
 - SEC Memorandum Circular No. 16 of 2025 adopts PFRS S1 and PFRS S2, sustainability and climate-related disclosure standards, for publicly listed companies.
 - A news report described the December 2025 memorandum circular as tightening the SEC's CSR reporting rules.
 - The IFRS Foundation's profile of the Philippines describes the Securities and Exchange Commission's adoption of IFRS S1 and IFRS S2 for publicly listed companies.
+- Memorandum Circular No. 16 of 2025 took effect on 8 January 2026 and replaced Memorandum Circular No. 4 of 2019; it extends sustainability reporting to large non-listed companies, a law firm's bulletin records.
 - Common Shade's reading: In the Philippines, most companies are asked to report rather than to spend; the mining rule is the clearest spending duty read here.
+Four common questions (Philippines):
+- Can CSR money pay running costs, such as upkeep, water or power? Not found in the sources read.
+- Can it go through a government body or a city? Not found in the sources read.
+- Can it pay staff? Not found in the sources read.
+- Can it cover several years? Not found in the sources read.
 Sri Lanka (Reporting for listed companies; tax relief for donations):
 - The IFRS Foundation's profile of Sri Lanka describes SLFRS S1 and SLFRS S2, the national sustainability disclosure standards issued by CA Sri Lanka, for listed companies.
 - The Colombo Stock Exchange has offered listed companies voluntary guidance on sustainability reporting.
 - Under the Inland Revenue Act, a donation to an approved charitable institution can count as a qualifying payment for tax relief.
 - Donations by companies to the Rebuilding Sri Lanka Fund qualify for a tax deduction.
+- A tax adviser's answers on the Inland Revenue Act list, among qualifying payments, a donation in money or otherwise to the Government of Sri Lanka or to a local authority.
 - Common Shade's reading: Sri Lanka's rules read here ask for reporting and reward giving through tax; they do not set how much a company gives.
+Four common questions (Sri Lanka):
+- Can CSR money pay running costs, such as upkeep, water or power? Not found in the sources read.
+- Can it go through a government body or a city? A tax adviser's answers on the Inland Revenue Act list, among qualifying payments, a donation in money or otherwise to the Government of Sri Lanka or to a local authority.
+- Can it pay staff? Not found in the sources read.
+- Can it cover several years? Not found in the sources read.
 Thailand (Reporting for listed companies; an industry certification):
 - Listed companies report on sustainability in Form 56-1 One Report, which asks about environmental and social matters including community, human rights and climate.
 - The SEC's One Report replaced separate annual filings for listed companies from 2022.
 - Disclosure based on the ISSB standards is being phased in, beginning with the SET50 companies, with dates in 2026 and 2027.
 - The Department of Industrial Works certifies Green Industry at five levels, up to Green Culture and Green Network, and links it to its CSR-DIW standard for social responsibility.
+- The Revenue Department's guide lists donations for public charity, to public hospitals and public educational institutions among them, as deductible up to 2% of net profit.
+- The same guide lists the cost of building and maintaining a playfield, park or sports field for a double deduction.
+- Some donations made through the e-Donation system qualify for a 200% deduction for set periods, capped at 10% of net profits, a tax adviser's year-end review records.
 - Common Shade's reading: In Thailand, the rules read here shape what companies report, and a certification rewards social responsibility in industry; spending is voluntary.
+Four common questions (Thailand):
+- Can CSR money pay running costs, such as upkeep, water or power? The same guide lists the cost of building and maintaining a playfield, park or sports field for a double deduction.
+- Can it go through a government body or a city? The Revenue Department's guide lists donations for public charity, to public hospitals and public educational institutions among them, as deductible up to 2% of net profit.
+- Can it pay staff? Not found in the sources read.
+- Can it cover several years? Not found in the sources read.
+"Not found in the sources read" describes the lines read here, not the country's rules. It is not a no.
 What is written about company money and heat:
 - India Development Review describes heat action plans and cool roofs as needing steadier funding, and names CSR and philanthropy among the possible sources.
 - The Centre for Policy Research's Finding the Finance maps centrally sponsored schemes, such as MGNREGS, that can fund heat resilience, including cool roofs, through convergence with a heat action plan.
@@ -13367,6 +13424,7 @@ Read on: [Heat and security: what defence documents see, and what they miss](htt
 - [Rebuilding Sri Lanka Fund: donations qualify for tax deduction](https://www.taxadvisor.lk/article/rsf): Report or briefing, TaxAdvisor.lk, 2026
 - [Scaling Up Investment in Clean and Efficient Cold-Chain in India (Project Brief)](https://coolcoalition.org/download/file/394b93ab-35d8-4603-a4c8-d7cc461aa870%3Ffilename%3DUNEP-Project%20Brief-29042026%20%282%29.pdf): Report or briefing, UNEP Cool Coalition, 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-haryana-cold-chain-policy-2026
 - [Scenarios Towards Viksit Bharat and Net Zero: Sectoral Insights — Buildings](https://www.niti.gov.in/sites/default/files/2026-02/Scenarios-Towards-Viksit-Bharat-and-Net-Zero-Sectoral-Insights-Buildings.pdf): Report or briefing, NITI Aayog, Government of India, 2026
+- [SEC adopts revised sustainability reporting requirements; large non-listed entities now covered](https://syciplaw.com/sec-adopts-revised-sustainability-reporting-requirements-large-non-listed-entities-now-covered/): Report or briefing, SyCip Salazar Hernandez & Gatmaitan, 2026
 - [Starred Question No. 25: Pending Claims of PMFBY (July 2026)](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS25_tpFUNy.pdf?source=lsapps): Policy, plan or guidance, Lok Sabha / Ministry of Agriculture & Farmers Welfare, India, 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-pmfby-pending-claims-2026
 - [The Inland Revenue (Amendment) Act, June 2026](https://assets.kpmg.com/content/dam/kpmgsites/lk/pdf/kpmg-tax-news/2026/june/The_Inland_Revenue_Amending_Act_June_2026.pdf): Law, regulation or standard, KPMG Sri Lanka, 2026
 - [Time to move beyond ceremonial CSR](https://kathmandupost.com/columns/2026/10/08/time-to-move-beyond-ceremonial-csr-for-the-private-sector-s-greater-development-engagement): Report or briefing, The Kathmandu Post, 2026
@@ -13398,7 +13456,10 @@ Read on: [Heat and security: what defence documents see, and what they miss](htt
 - [Meeting India's Peak Power Demand with Clean Energy](https://ieefa.org/sites/default/files/2025-07/Meeting%20India%E2%80%99s%20Peak%20Power%20Demand%20with%20Clean%20Energy_0.pdf): Report or briefing, Institute for Energy Economics and Financial Analysis (IEEFA), 2025
 - [National Interdisciplinary Climate Risk Assessment (NiKE)](https://metis.unibw.de/assets/pdf/National_Interdisciplinary_Climate_Risk_Assessment.pdf): Report or briefing, German Federal Foreign Office, BND, Metis Institute & PIK, 2025
 - [NDRI Annual Report 2025](https://ndri.res.in/sites/default/files/NDRI%20AR-2025.pdf): Report or briefing, ICAR-National Dairy Research Institute (NDRI), 2025
+- [Nepal Rastra Bank issues new CSR guidelines](https://nepsetrading.com/news/nepal-rastra-bank-issues-new-csr-guidelines): Policy, plan or guidance, NEPSE Trading, 2025
+- [Nepal Rastra Bank tightens rules on CSR fund spending](https://newbusinessage.com/news/45266/nepal-rastra-bank-tightens-rules-on-csr-fund-spending): Law, regulation or standard, New Business Age, 2025
 - [Order in Petition No. 64/2024: Tata Power-DDL Replacement Scheme for Non-5 Star ACs and BLDC Fans](https://www.derc.gov.in/sites/default/files/Order%20in%20Petition%20No.%2064_2024%20-%2018.06.2025.pdf): Report or briefing, Delhi Electricity Regulatory Commission (DERC), 2025; Followed on Signals: https://beattheheat.asia/signals/#sig-delhi-ac-rebate-2025
+- [Pemkab Cirebon terapkan perda CSR untuk percepat pembangunan daerah](https://www.hukumonline.com/berita/a/pemkab-cirebon-terapkan-perda-csr-untuk-percepat-pembangunan-daerah-lt68c134ac8d9ff): Report or briefing, Hukumonline, 2025
 - [Rajya Sabha Unstarred Question No. 926 on Climate & Defence Readiness](https://sansad.in/getFile/annex/268/AU926_ibKvaZ.pdf?source=pqars): Policy, plan or guidance, Government of India, Ministry of Defence (Rajya Sabha), 2025
 - [Rising Heat, Rising Risk: Policy Pathways for Regional Resilience (Asia-Pacific Disaster Report 2025)](https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download): Policy, plan or guidance, United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), 2025
 - [SEC Memorandum Circular No. 16, Series of 2025: adoption of PFRS on sustainability disclosures](https://www.grantthornton.com.ph/contentassets/2960c737e3264797a043e6918bc117b2/2026mc_sec-mc-no-16-s-of-2025-adoption-of-philippine-financial-reporting-standards-pfrs-on-sustainability-disclosures.pdf): Law, regulation or standard, Securities and Exchange Commission, Philippines (Grant Thornton copy), 2025; Followed on Signals: https://beattheheat.asia/signals/#sig-ph-sec-sustainability-2025
@@ -13410,6 +13471,7 @@ Read on: [Heat and security: what defence documents see, and what they miss](htt
 - [The Critical National Infrastructure Threat Landscape](https://english.nctv.nl/site/binaries/site-content/collections/documents/2025/11/14/the-critical-national-infrastructure-threat-landscape/84346-NCTV-Dreigingsbeeld+Vitale+Infrastructuur-ENG_TG-UA+def.pdf): Report or briefing, Netherlands National Coordinator for Security and Counterterrorism (NCTV), 2025
 - [The Heat is On: how heat stress impacts the apparel industry, jobs, and worker health](https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf): Report or briefing, Cornell Global Labor Institute and IFC, with ILO Better Work, 2025
 - [Voltas Limited Annual Report 2024-2025](https://www.voltas.in/file-uploads/financial-snapshot/Annual-reports/VoltasAnnualReport2024-2025.pdf): Report or briefing, Voltas Limited, 2025
+- [Year-end corporate income tax review: deductions and incentives](https://www.forvismazars.com/th/en/insights/doing-business-in-thailand/tax/year-end-tax-review-key-deductions-and-incentives): Report or briefing, Forvis Mazars Thailand, 2025
 
 ### Act
 

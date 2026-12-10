@@ -16,11 +16,11 @@ const detail = [];
 for (const [code, c] of Object.entries(T.COUNTRIES)) {
   const g = T.gate(c.lines), sids = [...new Set(c.lines.flatMap(l => l.src))], D = sids.map(doc);
   const probes = HEAT.filter(h => D.some(d => d.terms[h] === true));
-  const common = (W.COMMON || []).filter(q => ((c.common || {})[q.id] || {}).line).length;
+  const common = T.answers ? T.answers(code).filter(a => a.lines.length).length : 0;
   rows.push([c.name, g.shown.length, c.lines.length - g.shown.length, D.length, D.filter(d => d.kind === "official").length, D.filter(d => Object.values(d.terms).some(Boolean)).length, D.filter(d => d.opened && !Object.values(d.terms).some(Boolean)).length, probes.join(", ") || "none", W.COMMON ? `${common} of ${W.COMMON.length}` : "not asked yet"]);
   detail.push(`## ${c.name}`, "", ...D.map(d => `- \`${d.sid}\` (${d.kind}${d.doc ? `, ${d.doc}` : ""}): ${!d.opened ? "did not open" : Object.values(d.terms).some(Boolean) ? `found ${Object.entries(d.terms).filter(([, v]) => v).length} of ${Object.keys(d.terms).length} terms` : "opened, no term found (often a scanned PDF)"}`), "");
 }
-out.push(rows.map((r, i) => `| ${r.join(" | ")} |${i === 0 ? `\n|${r.map(() => "---").join("|")}|` : ""}`).join("\n"), "", "Heat probes are the words the staged terms looked for; a source that does not hold them describes the document, never the country.", "", ...detail);
+out.push(rows.map((r, i) => `| ${r.join(" | ")} |${i === 0 ? `\n|${r.map(() => "---").join("|")}|` : ""}`).join("\n"), "", "Heat probes are the words the staged terms looked for; a source that does not hold them describes the document, never the country. A probe is matched inside words and page menus (Heating, Theater), so outcome.json records what each hit was.", "", ...detail);
 const ev = T.gate(T.EVIDENCE);
 out.push("## Company money and heat", "", `${ev.shown.length} of ${T.EVIDENCE.length} lines shown.`, "");
 fs.writeFileSync(path.join(__dirname, "BASELINE.md"), out.join("\n"));

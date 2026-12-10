@@ -1,7 +1,7 @@
 ---
 title: "Corrections"
 url: https://beattheheat.asia/corrections/
-updated: 2026-12-06
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -34,6 +34,14 @@ The page changes, the change is listed below, and older figures are kept as supe
 [Suggest a correction](https://beattheheat.asia/join/#join-form)
 
 ## What we have corrected
+
+- 10 December 2026 · Company giving and heat: what CSR can fund (the Philippines), Signals: the Philippines' SEC adopts sustainability disclosure standards
+
+**What was wrong.** A line said the Philippines' Securities and Exchange Commission tightened its CSR reporting rules in December 2025. The circular behind it, Memorandum Circular No. 16 of 2025, adopts sustainability and climate-related disclosure standards; calling it CSR reporting was a news report's framing.
+
+**What changed.** The line now says that a news report described the circular as tightening CSR reporting, and a line from the circular itself says what it adopts. A law firm's bulletin adds that it took effect on 8 January 2026 and reaches large non-listed companies.
+
+We are sorry. Readers preparing proposals rely on a rule's own words, not a summary of them.
 
 - 6 December 2026 · From seed to plate: extreme heat in the food system (what heat takes from farms), Signals: heat, lost wages and kidney symptoms among informal workers in India
 

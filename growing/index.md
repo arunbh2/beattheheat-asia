@@ -5,7 +5,7 @@ updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 161 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 163 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,11 +13,66 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-161 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 15 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+163 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 15 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
 ## Updates, newest first
+
+Evidence added · Financing
+
+### CSR rules read from more primary texts, with four common questions answered country by country
+
+Added 10 December 2026 · Evidence added 10 December 2026
+
+Why it matters our readingPrimary texts and close readings in all seven countries add lines on staff costs, multi-year projects, working through a government body or a city, and park upkeep. Each country now answers four common questions only from checked lines, and says "Not found in the sources read" where none does.
+
+- South and Southeast Asia
+
+ReviewLines show only when their terms were found. A probe found inside an unrelated word or a site menu was read and set aside; no text read names heat as a hazard to people. One Philippine line was corrected.. 39 checked · 26 confirmed · 13 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** Can CSR money pay running costs, go through a government body, pay staff, or cover several years, in each country?
+- **The search.** 39 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 26 confirmed, and 13 could not be (6 blocked automated reading, 5 did not respond, 2 did not show the expected text).
+
+- **What is still open.** The scanned official texts that opened with no words found.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-csr-100x/link-check.json)
+
+[Read the four common questions](https://beattheheat.asia/understand/csr/#countries)
+[Corrections](https://beattheheat.asia/corrections/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=CSR%20rules%20read%20from%20more%20primary%20texts%2C%20with%20four%20common%20questions%20answered%20country%20by%20country&ref=g-csr-primary#way-share)
+
+Tool improved · Financing
+
+### A CSR proposal for heat now plans years two and three, and a company's CSR team can read one
+
+Added 10 December 2026 · Tool added 10 December 2026
+
+Why it matters our readingThe tool on the CSR page now asks who pays to keep a protection running after the first year, sets out which public budgets tend to cover what and what CSR money could add, and offers a company's CSR team questions to read a heat proposal by. Figures are the reader's own and stay in the browser; nothing is scored.
+
+- South and Southeast Asia
+
+ReviewThe arithmetic is checked on fixtures, and in a browser at 390px: no figures filled in, figures with commas refused, no currency converted, no score in the committee's questions.. 70 checked · 45 confirmed · 25 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** How can a proposal for heat protection show who keeps it running once the CSR money ends?
+- **The search.** 70 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 45 confirmed, and 25 could not be (14 blocked automated reading, 8 did not respond, 3 did not show the expected text).
+
+- **What is still open.** Whether proposals that name a year-two payer stay open longer.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-csr-heat/link-check.json)
+
+[Plan year two](https://beattheheat.asia/understand/csr/#prepare)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20CSR%20proposal%20for%20heat%20now%20plans%20years%20two%20and%20three%2C%20and%20a%20company's%20CSR%20team%20can%20read%20one&ref=g-csr-workbook#way-share)
 
 Connection documented · Financing
 

@@ -7270,6 +7270,74 @@
   "links": []
  },
   {
+   "id": "g-csr-primary",
+   "kind": "evidence",
+   "root": "financing",
+   "added": "2026-12-10",
+   "pr": 466,
+   "title": "CSR rules read from more primary texts, with four common questions answered country by country",
+   "why": "Primary texts and close readings in all seven countries add lines on staff costs, multi-year projects, working through a government body or a city, and park upkeep. Each country now answers four common questions only from checked lines, and says \"Not found in the sources read\" where none does.",
+   "places": [
+    "region"
+   ],
+   "people": [],
+   "topics": [],
+   "links": [],
+   "event": {
+    "what": "Evidence added",
+    "date": "2026-12-10"
+   },
+   "review": "Lines show only when their terms were found. A probe found inside an unrelated word or a site menu was read and set aside; no text read names heat as a hazard to people. One Philippine line was corrected.",
+   "effort": {
+    "asked": "Can CSR money pay running costs, go through a government body, pay staff, or cover several years, in each country?",
+    "inbox": "data/inbox/2026-12-csr-100x",
+    "open": "The scanned official texts that opened with no words found."
+   },
+   "pages": [
+    [
+     "/understand/csr/#countries",
+     "Country by country"
+    ],
+    [
+     "/corrections/",
+     "Corrections"
+    ]
+   ],
+   "action": ["Read the four common questions", "/understand/csr/#countries"]
+  },
+  {
+   "id": "g-csr-workbook",
+   "kind": "tool",
+   "root": "financing",
+   "added": "2026-12-10",
+   "pr": 466,
+   "title": "A CSR proposal for heat now plans years two and three, and a company's CSR team can read one",
+   "why": "The tool on the CSR page now asks who pays to keep a protection running after the first year, sets out which public budgets tend to cover what and what CSR money could add, and offers a company's CSR team questions to read a heat proposal by. Figures are the reader's own and stay in the browser; nothing is scored.",
+   "places": [
+    "region"
+   ],
+   "people": [],
+   "topics": [],
+   "links": [],
+   "event": {
+    "what": "Tool added",
+    "date": "2026-12-10"
+   },
+   "review": "The arithmetic is checked on fixtures, and in a browser at 390px: no figures filled in, figures with commas refused, no currency converted, no score in the committee's questions.",
+   "effort": {
+    "asked": "How can a proposal for heat protection show who keeps it running once the CSR money ends?",
+    "inbox": "data/inbox/2026-12-csr-heat",
+    "open": "Whether proposals that name a year-two payer stay open longer."
+   },
+   "pages": [
+    [
+     "/understand/csr/#prepare",
+     "Prepare a CSR proposal for heat"
+    ]
+   ],
+   "action": ["Plan year two", "/understand/csr/#prepare"]
+  },
+  {
    "id": "g-csr-follow",
    "kind": "connection",
    "root": "financing",

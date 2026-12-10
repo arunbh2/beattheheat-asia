@@ -194,7 +194,7 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Common Shade's reading, not the sources':** Sri Lanka's rules read here ask for reporting and reward giving through tax; they do not set how much a company gives.
 
-[Prepare a CSR proposal for heat in Sri Lanka](https://beattheheat.asia/understand/csr/?c=lk#prepare) · [Read Sri Lanka's rules](https://beattheheat.asia/understand/csr/#c-lk) (2 more lines on the page). Not legal, tax or financial advice.
+[Prepare a CSR proposal for heat in Sri Lanka](https://beattheheat.asia/understand/csr/?c=lk#prepare) · [Read Sri Lanka's rules](https://beattheheat.asia/understand/csr/#c-lk) (3 more lines on the page). Not legal, tax or financial advice.
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Sri Lanka: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=LK)
 
