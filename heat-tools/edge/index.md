@@ -1,7 +1,7 @@
 ---
 title: "IFC EDGE: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/edge/
-updated: 2026-10-01
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Design cooler places. Explore building resource-efficiency options, including co
 
 Suits: Designers and engineers, Funders.
 
-## What you need to provide
+## What it asks of you
 
 - Building type, location and design specifications.
 

@@ -1,7 +1,7 @@
 ---
 title: "GHHIN Heat Tool Directory: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/ghhin/
-updated: 2026-10-01
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Browse other directories. Discover additional operational heat-health resources.
 
 Suits: City and district teams, Health workers and agencies, NGOs and community groups, Researchers.
 
-## What you need to provide
+## What it asks of you
 
 - Topic, place and context filters.
 

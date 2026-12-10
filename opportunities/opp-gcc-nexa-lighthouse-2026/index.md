@@ -1,7 +1,7 @@
 ---
 title: "Nexa Lighthouse: Transition to Scale funding for climate and health innovation in Asia and the Pacific (Grand Challenges Canada)"
 url: https://beattheheat.asia/opportunities/opp-gcc-nexa-lighthouse-2026/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -15,7 +15,7 @@ Grand Challenges Canada · Projects implemented in eligible countries in Asia an
 
 Grant or funding callFor organisationsDirect heat relevanceDeadline passedVerified
 
-Funds proven innovations that help local health actors turn climate-risk signals into timely action, for hazards including extreme heat.
+Funds innovations ready to move to scale, as the call describes them, that help local health actors turn climate-risk signals into timely action, for hazards including extreme heat.
 
 **Location**: Projects implemented in eligible countries in Asia and the Pacific, listed in Appendix B of the funding opportunity.
 

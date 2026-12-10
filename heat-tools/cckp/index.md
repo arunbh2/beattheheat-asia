@@ -1,7 +1,7 @@
 ---
 title: "World Bank Climate Change Knowledge Portal: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/cckp/
-updated: 2026-10-01
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Understand future heat. Explore comparable historical climate and future scenari
 
 Suits: City and district teams, Funders, Researchers.
 
-## What you need to provide
+## What it asks of you
 
 - Geography, variable, period, scenario and ensemble statistic.
 

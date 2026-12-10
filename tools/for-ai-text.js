@@ -46,6 +46,7 @@ const ENDPOINTS = [
   ["/data/static/finance-and-banking-sources.json", "the documents read on Banks, microfinance and regulators and on Private capital and markets, each with its kind and check", "JSON"],
   ["/data/static/cooling-trap-sources.json", "the documents read on The cooling trap (air-conditioner markets, standards, refrigerants, passive cooling), each with its kind and check", "JSON"],
   ["/data/static/food-and-agriculture-sources.json", "the documents read on Food, seeds and cold chains, each with its kind and check", "JSON"],
+  ["/data/static/csr-rules.json", "the checked lines on company giving (CSR) rules in the seven covered countries, each with its source and check, the heat protections it speaks to (Common Shade's reading) and four common questions answered only from checked lines; no company, score or spending figure", "JSON"],
   // listed once its first daily read has written it (tools/water-pulse/run.js)
   ...(require("fs").existsSync(require("path").join(__dirname, "..", "v1", "water", "pulse.json")) ? [["/v1/water/pulse.json", "the water pulse: modelled rain, drying power, soil moisture and river flow for every covered city, read daily, with local reports and data credits; figures only, never ranked", "JSON"]] : []),
   ["/data/core/LOOPS.json", "the vicious cycles", "JSON"],
@@ -82,13 +83,14 @@ const API_TOOLS = [
   ["search_system_lens_sources", "the documents read on the two system lenses (the cooling trap; food, seeds and cold chains), with each document's kind and check"],
   ["get_city_water_pulse", "modelled water figures for one covered city (rain, drying power, soil moisture, river flow), dated, with any local report; figures only, with citation and canonical_url"],
   ["list_city_water_pulse", "the water pulse for every covered city, or one country's, alphabetical and never ranked, with citation and canonical_url"],
-  ["get_country_scaffold", "heat resilience stage by stage for one covered country (projections, city heat stress, levers with their checked lines and who holds the next decision), or the list of countries; never a score"]
+  ["get_country_scaffold", "heat resilience stage by stage for one covered country (projections, city heat stress, levers with their checked lines and who holds the next decision), or the list of countries; never a score"],
+  ["get_csr_rules", "company giving (CSR) rules for one covered country, as checked lines with sources, filtered by heat protection, with four common questions answered only from checked lines ('not found in the sources read' is not a no), or the list of countries; no company named, no score, not legal advice"]
 ];
 const API_ROUTES = [
   ["/v1/meta", "counts, licence, endpoints and caveats"], ["/v1/cities", "covered cities; /v1/cities/{id} for one profile"],
   ["/v1/solutions", "solutions, filtered by q, setting, evidence, cost and cycle"], ["/v1/cycles", "vicious cycles; /v1/cycles/{id} for one"],
   ["/v1/haps", "India heat action plans, by state and q"], ["/v1/signals", "Signals, by place, kind, status and since"],
-  ["/v1/basis-risk", "trigger levels by country or city"], ["/v1/actions", "practical actions for a setting"], ["/v1/aidmi-corpus", "AIDMI's heat issues, by q, theme, intervention and group"], ["/v1/finance-sources", "documents on public finance, banks and private capital for heat, by q, page, kind and check"], ["/v1/system-lens-sources", "documents on cooling markets and the food system under heat, by q, page, kind, check and place"], ["/v1/water/pulse.json", "the daily water pulse for every covered city, figures only"], ["/v1/country-scaffold", "covered countries; /v1/country-scaffold/{id} for one country's records, stage by stage"], ["/v1/openapi.json", "OpenAPI 3.1 description"]
+  ["/v1/basis-risk", "trigger levels by country or city"], ["/v1/actions", "practical actions for a setting"], ["/v1/aidmi-corpus", "AIDMI's heat issues, by q, theme, intervention and group"], ["/v1/finance-sources", "documents on public finance, banks and private capital for heat, by q, page, kind and check"], ["/v1/system-lens-sources", "documents on cooling markets and the food system under heat, by q, page, kind, check and place"], ["/v1/water/pulse.json", "the daily water pulse for every covered city, figures only"], ["/v1/country-scaffold", "covered countries; /v1/country-scaffold/{id} for one country's records, stage by stage"], ["/v1/csr-rules", "covered countries; /v1/csr-rules/{id} for one country's CSR rules, by protection"], ["/v1/openapi.json", "OpenAPI 3.1 description"]
 ];
 function api() {
   const a = API_STATUS, live = a.live === true && /^\d{4}-\d{2}-\d{2}$/.test(a.confirmed || "");

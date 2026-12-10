@@ -1,7 +1,7 @@
 ---
 title: "The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia"
 url: https://beattheheat.asia/understand/cooling-trap/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -25,7 +25,7 @@ Heat sells air conditioners, and air conditioners heat the street. This page rea
 
 How to read these pages
 
-Each line rests on one document, named beside it with its kind: official documents, multilateral or research-network reports, and independent research. A figure stays in the document's own frame: a projection is not a measurement, a trial is not a programme, and a company's own figure is marked as its own. A line appears only where the document's own words were found. A document that does not mention heat is not a sign that an institution ignores it.
+Each line rests on one document, named beside it with its kind: official documents, multilateral or research-network reports, and independent research. A figure stays in the document's own frame: a projection is not a measurement, a trial is not a programme, and a company's own figure is marked as its own. A line appears only where the document's own words were found. A document that does not mention heat does not show how an institution weighs heat.
 
 - Official: Official document: a ministry, regulator or standards body, a national research institute, a central bank, a UN technical agency, or a company's audited report
 - Multilateral or industry: Multilateral or research-network report: a development bank, a UN programme, an intergovernmental centre or a CGIAR or international institute synthesis

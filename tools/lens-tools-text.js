@@ -95,7 +95,7 @@ const LOAN = {
     I("cover", { role: ["mfi", "lender"] }, "Do housing loans pay for cooler roofs for the families who live under them?", "Mahila Housing Trust", [["/solutions/", "Solutions library"]]),
     I("where", { role: ["investor"] }, "Is the money reaching shared cooling and cold chains, or only room air conditioners?", "district cooling company", []),
     I("where", { role: ["investor"] }, "Are guarantees or blended finance bringing adaptation money in, and for whom?", "For every $1 of guarantees", []),
-    I("where", { role: ["investor", "lender"] }, "For farm and rural cooling, is the technology proven in this market?", "emerging and unproven in many markets", []),
+    I("where", { role: ["investor", "lender"] }, "For farm and rural cooling, has the technology been shown to work in this market?", "emerging and unproven in many markets", []),
   ],
 };
 
@@ -155,7 +155,7 @@ const FOOD = {
     I("store", { food: ["wheat", "rice", "pulses"] }, "How much is lost after harvest, and is there storage near the farm?", "Rs. 1.53 trillion"),
     I("store", { food: ["wheat", "rice", "pulses"] }, null, "249 packhouses"),
     I("store", { food: ["dairy"] }, "How far is the nearest chilling or packhouse, and how much can it take in a day?", "Mithila dairy union"),
-    I("store", { food: ["dairy", "poultry", "fish"] }, "What would off-grid cold storage cost here, and is it proven in this market?", "US$1,240–3,800"),
+    I("store", { food: ["dairy", "poultry", "fish"] }, "What would off-grid cold storage cost here, and has it been shown to work in this market?", "US$1,240–3,800"),
     I("store", ALL, "Does the state have a cold-chain policy, and does it reach small farms?", "Haryana adopted its first cold-chain development policy"),
     I("market", ALL, "Is the price of this food read against temperature? The study cited here reads vegetable prices.", "2.60 to the momentum", [["/fund/banks-regulators/#prices", "Heat, food prices and monetary policy"]]),
     I("market", { food: ["fish"] }, "Who depends on the catch for food and work?", "40 million people in the Lower Mekong"),
@@ -235,7 +235,7 @@ const MEET = [
   ]),
   meet("heat-health-risks", "The Lancet's review of heat and health (2021)", [
     I("finds", ALL, null, "Excess deaths and many heat-related health risks are preventable"),
-    I("finds", { role: ["health", "city"] }, null, "Heart and blood-vessel illness"),
+    I("finds", { role: ["health", "city"] }, null, "heart and blood-vessel illness"),
     I("finds", { role: ["community", "money"] }, null, "paid by the piece"),
     I("finds", { role: ["city"] }, null, "grows stronger at night"),
     I("ask", ALL, "Which of the people at highest risk does our plan reach before the heat, not after?", "living alone", [["/who-is-at-risk/", "Who is at risk"]]),

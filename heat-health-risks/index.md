@@ -1,7 +1,7 @@
 ---
 title: "How heat harms health, read for action"
 url: https://beattheheat.asia/heat-health-risks/
-updated: 2026-12-07
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -36,7 +36,7 @@ With JavaScript on, this section makes a one-page meeting sheet for who you are.
 
 ## How heat harms the body
 
-- Heart and blood-vessel illness of every kind is the main cause of death during heatwaves, which puts any densely populated place at risk when extreme heat arrives.
+- The review describes heart and blood-vessel illness of every kind as the main cause of death during heatwaves, which puts any densely populated place at risk when extreme heat arrives.
 - Sweating without enough water strains the heart and can injure the kidneys. Repeated dehydration can lead to chronic kidney disease, a concern for outdoor workers in India, Mesoamerica and other regions.
 - Harm from heat does not always end when the heat does: after a severe heat injury, damage to thinking and to organs can last for years, and the person can carry a two to three times greater risk of death for decades.
 - Heat is also linked to adverse pregnancy outcomes and to poorer motor and thinking performance.

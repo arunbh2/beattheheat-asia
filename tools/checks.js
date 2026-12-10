@@ -9,6 +9,7 @@
 "use strict";
 const CHECKS = [
   { name: "voice", cmd: "node tools/check-voice.js", guards: "no instructing voice, no words that suggest wrongdoing, no em dashes, on every page" },
+  { name: "editorial", cmd: "node scripts/editorial-lint.mjs", guards: "editorial neutrality on the compiled output (pages, meta and JSON-LD, llms.txt, llms-full.txt, open JSON and the API bundle): no blame words, no advocacy or deontic modality in the site's voice, no loaded framing, no unattributed evaluative claims; verbatim titles and quotes only through scripts/editorial-allowlist.json with a reason" },
   { name: "data", cmd: "node tools/check-data.js", guards: "knowledge-base records keep their schema and sources" },
   { name: "build-data", cmd: "node tools/build-data.js --check", guards: "data.js matches data/core; no typed counts in the menu; homepage story rules" },
   { name: "hap", cmd: "node tools/check-hap-archive.js", guards: "the India heat action plan archive and its catalogue" },

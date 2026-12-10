@@ -83,6 +83,8 @@ Common Shade's reading, not the sources'
 
 Bangladesh's CSR rule is written for banks and financial institutions. For other companies, the rules read here ask for reporting rather than spending.
 
+[Print Bangladesh on two pages](https://beattheheat.asia/print/csr-bd/)
+
 India
 
 A share of profit, by law, under the Companies Act
@@ -95,7 +97,7 @@ A share of profit, by law, under the Companies Act
 - In 2020, the government clarified that contributions to State Disaster Management Authorities for COVID-19 count as CSR spending under Schedule VII's item on disaster management. [Press Information Bureau, India, 2020](https://pib.gov.in/PressReleasePage.aspx?PRID=1613404)
 - Invest India's summary of the same clarifications covers PM CARES, Chief Minister relief funds and ex-gratia payments, showing that what counts in a disaster is set out by clarification as well as by the Act. [Invest India, 2020](https://www.investindia.gov.in/team-india-blogs/frequently-asked-questions-faqs-csr-clarification-mca)
 - The ministry's 2021 answers to common questions class salary and training for staff in a company's CSR division as administrative overheads, within the overheads limit, while the salaries of staff such as teachers on a project count as the project's cost. [TaxGuru, 2021](https://taxguru.in/company-law/mca-issues-updated-faqs-corporate-social-responsibility-csr.html)
-- In 2020, asked whether salaries and wages paid during the lockdown could count as CSR spending, the government called them a contractual and statutory obligation of the company, and a moral obligation of employers during the lockdown.
+- In 2020, asked whether salaries and wages paid during the lockdown could count as CSR spending, the government called them a contractual and statutory obligation of the company, and a moral obligation of employers during the lockdown. [Press Information Bureau, India, 2020](https://pib.gov.in/PressReleasePage.aspx?PRID=1613404)
 - An overview of the 2021 rules records that an ongoing project is a multi-year project with timelines of up to three years, not counting the financial year in which it began. [JICA India office, 2021](https://www.jica.go.jp/india/office/others/ku57pq00003tsps1-att/20210922_03.pdf)
 - The same overview records that a company can carry out CSR through a section 8 company, a registered public trust or a registered society, including one established by the Central or State Government, or through an entity set up by an Act of Parliament or a state legislature. [JICA India office, 2021](https://www.jica.go.jp/india/office/others/ku57pq00003tsps1-att/20210922_03.pdf)
 
@@ -107,7 +109,7 @@ A share of profit, by law, under the Companies Act
 In 2020, the government clarified that contributions to State Disaster Management Authorities for COVID-19 count as CSR spending under Schedule VII's item on disaster management. [Press Information Bureau, India, 2020](https://pib.gov.in/PressReleasePage.aspx?PRID=1613404)
 
 **Can it pay staff?**: The ministry's 2021 answers to common questions class salary and training for staff in a company's CSR division as administrative overheads, within the overheads limit, while the salaries of staff such as teachers on a project count as the project's cost. [TaxGuru, 2021](https://taxguru.in/company-law/mca-issues-updated-faqs-corporate-social-responsibility-csr.html)
-In 2020, asked whether salaries and wages paid during the lockdown could count as CSR spending, the government called them a contractual and statutory obligation of the company, and a moral obligation of employers during the lockdown.
+In 2020, asked whether salaries and wages paid during the lockdown could count as CSR spending, the government called them a contractual and statutory obligation of the company, and a moral obligation of employers during the lockdown. [Press Information Bureau, India, 2020](https://pib.gov.in/PressReleasePage.aspx?PRID=1613404)
 
 **Can it cover several years?**: An overview of the 2021 rules records that an ongoing project is a multi-year project with timelines of up to three years, not counting the financial year in which it began. [JICA India office, 2021](https://www.jica.go.jp/india/office/others/ku57pq00003tsps1-att/20210922_03.pdf)
 
@@ -116,6 +118,8 @@ In 2020, asked whether salaries and wages paid during the lockdown could count a
 Common Shade's reading, not the sources'
 
 In India, heat protection is eligible through several Schedule VII items rather than one. A State Disaster Management Authority, which often leads the heat action plan, can be a CSR partner.
+
+[Print India on two pages](https://beattheheat.asia/print/csr-in/)
 
 Indonesia
 
@@ -143,6 +147,8 @@ Under Cirebon regency's CSR regulation, the local government can propose priorit
 Common Shade's reading, not the sources'
 
 Indonesia's rule is a duty rather than a fixed share of profit; how much is spent is left to the company's plan and its sense of what is proper and fair.
+
+[Print Indonesia on two pages](https://beattheheat.asia/print/csr-id/)
 
 Nepal
 
@@ -175,6 +181,8 @@ Common Shade's reading, not the sources'
 
 Nepal's rules are a share of profit for industries and for banks. Whether CSR money is pooled by the government or spent by each company was an open question in 2026.
 
+[Print Nepal on two pages](https://beattheheat.asia/print/csr-np/)
+
 Philippines
 
 A duty for mining companies; reporting for listed companies
@@ -201,6 +209,8 @@ Common Shade's reading, not the sources'
 
 In the Philippines, most companies are asked to report rather than to spend; the mining rule is the clearest spending duty read here.
 
+[Print Philippines on two pages](https://beattheheat.asia/print/csr-ph/)
+
 Sri Lanka
 
 Reporting for listed companies; tax relief for donations
@@ -226,6 +236,8 @@ Reporting for listed companies; tax relief for donations
 Common Shade's reading, not the sources'
 
 Sri Lanka's rules read here ask for reporting and reward giving through tax; they do not set how much a company gives.
+
+[Print Sri Lanka on two pages](https://beattheheat.asia/print/csr-lk/)
 
 Thailand
 
@@ -254,6 +266,8 @@ Reporting for listed companies; an industry certification
 Common Shade's reading, not the sources'
 
 In Thailand, the rules read here shape what companies report, and a certification rewards social responsibility in industry; spending is voluntary.
+
+[Print Thailand on two pages](https://beattheheat.asia/print/csr-th/)
 
 ## What is written about company money and heat
 

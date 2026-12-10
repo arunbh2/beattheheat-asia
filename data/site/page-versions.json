@@ -13604,7 +13604,7 @@
   "changed": "2026-12-09"
  },
  "/actions/": {
-  "hash": "53f7a009548db772",
+  "hash": "ad22a0acba760b97",
   "changed": "2026-12-10"
  },
  "/approach/": {
@@ -13816,8 +13816,8 @@
   "changed": "2026-12-07"
  },
  "/cooling-options/": {
-  "hash": "49263dcf4830c453",
-  "changed": "2026-12-09"
+  "hash": "904b8c828c07f47e",
+  "changed": "2026-12-10"
  },
  "/corrections/": {
   "hash": "f3e5aed4fc5a95bd",
@@ -13868,16 +13868,16 @@
   "changed": "2026-12-10"
  },
  "/evidence-map/": {
-  "hash": "7ca6611723e57777",
-  "changed": "2026-12-09"
+  "hash": "a53976250d7283f9",
+  "changed": "2026-12-10"
  },
  "/evidence/": {
   "hash": "5c56658acefa6401",
   "changed": "2026-12-06"
  },
  "/factory-heat/": {
-  "hash": "2ae1228b5c456d9b",
-  "changed": "2026-12-09"
+  "hash": "97c27620d5156421",
+  "changed": "2026-12-10"
  },
  "/factory-heat/worksheet/": {
   "hash": "0b6d8f6faa6b8005",
@@ -13888,7 +13888,7 @@
   "changed": "2026-12-04"
  },
  "/for-ai/": {
-  "hash": "228d18b95c5f2a71",
+  "hash": "4a51b3a7bfb399b0",
   "changed": "2026-12-10"
  },
  "/fund/": {
@@ -13896,23 +13896,23 @@
   "changed": "2026-12-06"
  },
  "/fund/banks-regulators/": {
-  "hash": "4a3d43f83525df09",
-  "changed": "2026-12-07"
+  "hash": "9c919892c602d353",
+  "changed": "2026-12-10"
  },
  "/fund/private-capital/": {
-  "hash": "4f08bba4cd96763d",
-  "changed": "2026-12-07"
+  "hash": "d327bae1c1914a3d",
+  "changed": "2026-12-10"
  },
  "/fund/public-finance/": {
-  "hash": "f0681413e48344be",
-  "changed": "2026-12-09"
+  "hash": "7b738de3c74989f6",
+  "changed": "2026-12-10"
  },
  "/glossary/": {
   "hash": "6ad0d2be92ad47e6",
   "changed": "2026-12-06"
  },
  "/growing/": {
-  "hash": "bcf91615822200e7",
+  "hash": "36a363f47adde66e",
   "changed": "2026-12-10"
  },
  "/guide/": {
@@ -14736,8 +14736,8 @@
   "changed": "2026-12-05"
  },
  "/heat-economy/opportunities/": {
-  "hash": "1d13477648944ee8",
-  "changed": "2026-12-06"
+  "hash": "3b36b0f8432d771b",
+  "changed": "2026-12-10"
  },
  "/heat-economy/where-costs-land/": {
   "hash": "c705641114ecb014",
@@ -14760,8 +14760,8 @@
   "changed": "2026-11-30"
  },
  "/heat-health-risks/": {
-  "hash": "2e9049ec94e634b9",
-  "changed": "2026-12-07"
+  "hash": "fcbd5f8fefc45e75",
+  "changed": "2026-12-10"
  },
  "/heat-network/": {
   "hash": "c13e80e806d902fb",
@@ -14772,160 +14772,160 @@
   "changed": "2026-12-09"
  },
  "/heat-tools/": {
-  "hash": "69b441fbf50d827f",
-  "changed": "2026-12-09"
+  "hash": "3a0de44b5c531a1d",
+  "changed": "2026-12-10"
  },
  "/heat-tools/artpark_heat_forecast/": {
-  "hash": "8d46263f038fb21c",
-  "changed": "2026-11-28"
+  "hash": "015faea2095aa447",
+  "changed": "2026-12-10"
  },
  "/heat-tools/asmc_enso/": {
-  "hash": "b943b753b0db2074",
-  "changed": "2026-11-26"
+  "hash": "e37639f5df18fdfe",
+  "changed": "2026-12-10"
  },
  "/heat-tools/asmc_so/": {
-  "hash": "d06baf9a2ddd4c94",
-  "changed": "2026-11-26"
+  "hash": "b3e47ae3fb5284ed",
+  "changed": "2026-12-10"
  },
  "/heat-tools/bmd/": {
-  "hash": "c68a37a836632ce4",
-  "changed": "2026-11-26"
+  "hash": "35b00a4b38b4a8dc",
+  "changed": "2026-12-10"
  },
  "/heat-tools/bom_enso/": {
-  "hash": "7569c7fb354e7570",
-  "changed": "2026-10-01"
+  "hash": "1d4ee305b780cf1a",
+  "changed": "2026-12-10"
  },
  "/heat-tools/cbe/": {
-  "hash": "710986eb10c075f5",
-  "changed": "2026-10-01"
+  "hash": "35862b24f276e91b",
+  "changed": "2026-12-10"
  },
  "/heat-tools/cckp/": {
-  "hash": "121d7db927f32ab3",
-  "changed": "2026-10-01"
+  "hash": "767f09c98ff66a48",
+  "changed": "2026-12-10"
  },
  "/heat-tools/ceew/": {
-  "hash": "efdb3d3a3222ab88",
-  "changed": "2026-10-01"
+  "hash": "6e424526250dc418",
+  "changed": "2026-12-10"
  },
  "/heat-tools/chirts_era5/": {
-  "hash": "b36a7adc080c4166",
-  "changed": "2026-11-17"
+  "hash": "fb3a49b0f8bf64d7",
+  "changed": "2026-12-10"
  },
  "/heat-tools/climate_shift_index/": {
-  "hash": "19735904f6b392a9",
-  "changed": "2026-12-05"
+  "hash": "4ff8599302900476",
+  "changed": "2026-12-10"
  },
  "/heat-tools/cooling_singapore_duct/": {
-  "hash": "5e30484cc396f4cd",
-  "changed": "2026-12-05"
+  "hash": "44b43ba19ac1e3b4",
+  "changed": "2026-12-10"
  },
  "/heat-tools/cs_build/": {
-  "hash": "ea02ee431a18510c",
-  "changed": "2026-10-01"
+  "hash": "7ab7e3f926eee2e8",
+  "changed": "2026-12-10"
  },
  "/heat-tools/cs_enso_worksheet/": {
-  "hash": "ce71ce16cd31db22",
-  "changed": "2026-11-26"
+  "hash": "f8fcaffde85ae34d",
+  "changed": "2026-12-10"
  },
  "/heat-tools/cs_finance/": {
-  "hash": "c9619800f2f60d48",
-  "changed": "2026-10-01"
+  "hash": "1f4aa338b6874a0e",
+  "changed": "2026-12-10"
  },
  "/heat-tools/cs_intersections/": {
-  "hash": "de5e5f8765981a53",
-  "changed": "2026-10-01"
+  "hash": "ad52cab8e27536d8",
+  "changed": "2026-12-10"
  },
  "/heat-tools/cs_plan/": {
-  "hash": "f9cf0de6d559a7f7",
-  "changed": "2026-11-26"
+  "hash": "99bab1caab9a30e6",
+  "changed": "2026-12-10"
  },
  "/heat-tools/cstep_deft/": {
-  "hash": "87e46ec9a98538be",
-  "changed": "2026-11-28"
+  "hash": "ccd9cda6187e3c68",
+  "changed": "2026-12-10"
  },
  "/heat-tools/dhm/": {
-  "hash": "09859bf44c7f5f43",
-  "changed": "2026-11-26"
+  "hash": "3b4c516b6a41c6f9",
+  "changed": "2026-12-10"
  },
  "/heat-tools/edge/": {
-  "hash": "69f4dbcf0e36abae",
-  "changed": "2026-10-01"
+  "hash": "b4fe97c693370352",
+  "changed": "2026-12-10"
  },
  "/heat-tools/era5/": {
-  "hash": "cc5c2a8afeb30f02",
-  "changed": "2026-10-01"
+  "hash": "110e62f6fbc8c305",
+  "changed": "2026-12-10"
  },
  "/heat-tools/ghhin/": {
-  "hash": "834048960f47fff9",
-  "changed": "2026-10-01"
+  "hash": "c2b7d0a7f902bdb9",
+  "changed": "2026-12-10"
  },
  "/heat-tools/heatwatch_apartment_charter/": {
-  "hash": "2bf1f99674371345",
-  "changed": "2026-11-28"
+  "hash": "2fa1fe5028fa3cf5",
+  "changed": "2026-12-10"
  },
  "/heat-tools/iitd_heat_vulnerability_zones/": {
-  "hash": "bc920db62c1b74ff",
-  "changed": "2026-12-05"
+  "hash": "7ad9139e5ab0c4fb",
+  "changed": "2026-12-10"
  },
  "/heat-tools/imd/": {
-  "hash": "62b829a131994446",
-  "changed": "2026-11-26"
+  "hash": "36ec0c8c523fadfb",
+  "changed": "2026-12-10"
  },
  "/heat-tools/imd_enso/": {
-  "hash": "840ac1844aedfc7a",
-  "changed": "2026-10-01"
+  "hash": "2fdc67245aea84d8",
+  "changed": "2026-12-10"
  },
  "/heat-tools/imd_erf/": {
-  "hash": "61519e5a9cb53e5b",
-  "changed": "2026-10-01"
+  "hash": "b7db94b2574e0ddd",
+  "changed": "2026-12-10"
  },
  "/heat-tools/niosh/": {
-  "hash": "b513fd4643bda32e",
-  "changed": "2026-10-01"
+  "hash": "a3b1824df9b453f8",
+  "changed": "2026-12-10"
  },
  "/heat-tools/niua_heat_resilient_cities_framework/": {
-  "hash": "6360191f8956f4ac",
-  "changed": "2026-12-05"
+  "hash": "e840b5dc8b039529",
+  "changed": "2026-12-10"
  },
  "/heat-tools/noaa_enso/": {
-  "hash": "9b4ea35c52d9f23f",
-  "changed": "2026-10-01"
+  "hash": "64e35e0fa98a7065",
+  "changed": "2026-12-10"
  },
  "/heat-tools/seforall_cooling_access_dashboard/": {
-  "hash": "20bfdda05d864fe5",
-  "changed": "2026-10-01"
+  "hash": "2b2681b7e3745183",
+  "changed": "2026-12-10"
  },
  "/heat-tools/seforall_investment_prospectus_guide/": {
-  "hash": "d2913eec4fa6de64",
-  "changed": "2026-10-01"
+  "hash": "140421dd105bea24",
+  "changed": "2026-12-10"
  },
  "/heat-tools/sg/": {
-  "hash": "b627333cd8485a64",
-  "changed": "2026-11-26"
+  "hash": "0b70676f6925c17f",
+  "changed": "2026-12-10"
  },
  "/heat-tools/solweig/": {
-  "hash": "1be8edd92ae3cef8",
-  "changed": "2026-10-01"
+  "hash": "f3a4c520b8199078",
+  "changed": "2026-12-10"
  },
  "/heat-tools/thinkhazard/": {
-  "hash": "ff9581574d1d2313",
-  "changed": "2026-10-01"
+  "hash": "45bf7285f8c2c1da",
+  "changed": "2026-12-10"
  },
  "/heat-tools/who_hhap/": {
-  "hash": "0f2675cf4000ac75",
-  "changed": "2026-11-26"
+  "hash": "e7699ddaa18105a9",
+  "changed": "2026-12-10"
  },
  "/heat-tools/who_work/": {
-  "hash": "01e64d6cdcff2686",
-  "changed": "2026-10-01"
+  "hash": "4f299c336a69fbb5",
+  "changed": "2026-12-10"
  },
  "/heat-tools/wmo_gscu/": {
-  "hash": "5b8166a31030f820",
-  "changed": "2026-10-01"
+  "hash": "d158d434b0c08761",
+  "changed": "2026-12-10"
  },
  "/heat-tools/workheat/": {
-  "hash": "244a98c239e57002",
-  "changed": "2026-10-01"
+  "hash": "fdac8f3a9764ea44",
+  "changed": "2026-12-10"
  },
  "/heatwaves/": {
   "hash": "a0b2e4a97acb5add",
@@ -14940,8 +14940,8 @@
   "changed": "2026-11-30"
  },
  "/how-heat-is-reported/": {
-  "hash": "54e1d727df95a21d",
-  "changed": "2026-12-04"
+  "hash": "f4157088a157e36f",
+  "changed": "2026-12-10"
  },
  "/intersections/": {
   "hash": "980eb07c4c1858b7",
@@ -15260,8 +15260,8 @@
   "changed": "2026-11-30"
  },
  "/living-knowledge/method/": {
-  "hash": "a748c162bcab1be0",
-  "changed": "2026-11-30"
+  "hash": "57378a8f05ec02a3",
+  "changed": "2026-12-10"
  },
  "/living-knowledge/neighbour-warnings/": {
   "hash": "478eb79cf8419aad",
@@ -15556,8 +15556,8 @@
   "changed": "2026-12-05"
  },
  "/opportunities/opp-gcc-nexa-lighthouse-2026/": {
-  "hash": "d42c3cc33103d9f4",
-  "changed": "2026-12-09"
+  "hash": "5ba2e1dc318fbcbe",
+  "changed": "2026-12-10"
  },
  "/opportunities/opp-gcf-readiness-2027/": {
   "hash": "985a313918f62501",
@@ -15696,7 +15696,7 @@
   "changed": "2026-12-07"
  },
  "/print/": {
-  "hash": "62baf707c8c3475c",
+  "hash": "b6d743d715e92bac",
   "changed": "2026-12-10"
  },
  "/print/a-livable-future/": {
@@ -15872,7 +15872,7 @@
   "changed": "2026-12-09"
  },
  "/print/cooling-waiting/": {
-  "hash": "08f3d02b4a5ec264",
+  "hash": "edcf68c7c4ac2f01",
   "changed": "2026-12-10"
  },
  "/print/cooling-work/": {
@@ -15882,6 +15882,34 @@
  "/print/corporate-esg/": {
   "hash": "ffbea7b76aa41b21",
   "changed": "2026-12-07"
+ },
+ "/print/csr-bd/": {
+  "hash": "eb8a71cbe3b0df7b",
+  "changed": "2026-12-10"
+ },
+ "/print/csr-id/": {
+  "hash": "4335934812723d5c",
+  "changed": "2026-12-10"
+ },
+ "/print/csr-in/": {
+  "hash": "e22392ed08e4b0bc",
+  "changed": "2026-12-10"
+ },
+ "/print/csr-lk/": {
+  "hash": "c743f41b20cacab5",
+  "changed": "2026-12-10"
+ },
+ "/print/csr-np/": {
+  "hash": "5f52ad64a0137f45",
+  "changed": "2026-12-10"
+ },
+ "/print/csr-ph/": {
+  "hash": "42494420a60015c1",
+  "changed": "2026-12-10"
+ },
+ "/print/csr-th/": {
+  "hash": "1b085d59e41d0d63",
+  "changed": "2026-12-10"
  },
  "/print/csr/": {
   "hash": "545b9495ff48fe25",
@@ -15916,8 +15944,8 @@
   "changed": "2026-12-07"
  },
  "/print/heat-health-risks/": {
-  "hash": "ecac65b8d9b40d3b",
-  "changed": "2026-12-07"
+  "hash": "752eb4ca3884b201",
+  "changed": "2026-12-10"
  },
  "/print/heat-risk-assessment/": {
   "hash": "7a71ed4a85e30a5a",
@@ -15992,7 +16020,7 @@
   "changed": "2026-11-19"
  },
  "/signals/": {
-  "hash": "917382c538944f00",
+  "hash": "2bcf137af787356d",
   "changed": "2026-12-10"
  },
  "/signals/all/": {
@@ -16004,8 +16032,8 @@
   "changed": "2026-11-30"
  },
  "/solutions/": {
-  "hash": "2327d7909a7a0789",
-  "changed": "2026-12-06"
+  "hash": "9c131c42304a8c10",
+  "changed": "2026-12-10"
  },
  "/sources/": {
   "hash": "27952b2ba6664051",
@@ -16028,28 +16056,28 @@
   "changed": "2026-12-09"
  },
  "/understand/cooling-trap/": {
-  "hash": "8972ae3db3eca3af",
-  "changed": "2026-12-09"
+  "hash": "27ae4080083bdad3",
+  "changed": "2026-12-10"
  },
  "/understand/corporate-esg/": {
   "hash": "82416e83d9c695ab",
   "changed": "2026-12-07"
  },
  "/understand/csr/": {
-  "hash": "7f4259d7f00a5e57",
+  "hash": "ed8b44701f2581cd",
   "changed": "2026-12-10"
  },
  "/understand/food-and-agriculture/": {
-  "hash": "a5b6d2b2bd88d6bd",
-  "changed": "2026-12-07"
+  "hash": "5bfd47b71f61ec6c",
+  "changed": "2026-12-10"
  },
  "/use-with-ai/": {
   "hash": "6a0b73611039878b",
   "changed": "2026-12-06"
  },
  "/wet-bulb-wall/": {
-  "hash": "9edf503671a00f6a",
-  "changed": "2026-12-06"
+  "hash": "aac21df27e5aab00",
+  "changed": "2026-12-10"
  },
  "/whats-new/": {
   "hash": "16145176f4982f0f",

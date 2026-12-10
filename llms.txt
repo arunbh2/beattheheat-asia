@@ -164,6 +164,13 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [Company giving and heat: the two-page sheet](https://beattheheat.asia/print/csr/index.md)
 - [Bangladesh: heat resilience, stage by stage](https://beattheheat.asia/print/stage-by-stage-bangladesh/index.md)
 - [India: heat resilience, stage by stage](https://beattheheat.asia/print/stage-by-stage-india/index.md)
+- [Bangladesh: company giving (CSR) and heat](https://beattheheat.asia/print/csr-bd/index.md)
+- [India: company giving (CSR) and heat](https://beattheheat.asia/print/csr-in/index.md)
+- [Indonesia: company giving (CSR) and heat](https://beattheheat.asia/print/csr-id/index.md)
+- [Nepal: company giving (CSR) and heat](https://beattheheat.asia/print/csr-np/index.md)
+- [Philippines: company giving (CSR) and heat](https://beattheheat.asia/print/csr-ph/index.md)
+- [Sri Lanka: company giving (CSR) and heat](https://beattheheat.asia/print/csr-lk/index.md)
+- [Thailand: company giving (CSR) and heat](https://beattheheat.asia/print/csr-th/index.md)
 
 ## Heat Tool Finder
 

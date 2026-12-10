@@ -1,7 +1,7 @@
 ---
 title: "Nepal DHM Weather and Heat-Wave Bulletins: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/dhm/
-updated: 2026-11-26
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Check official warnings. Find Nepal's meteorological warnings and heat-wave moni
 
 Suits: City and district teams, Employers and workplaces, NGOs and community groups, Health workers and agencies.
 
-## What you need to provide
+## What it asks of you
 
 - Navigate to current warnings or heat-wave monitoring.
 

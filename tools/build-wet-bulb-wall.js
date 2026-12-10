@@ -171,7 +171,7 @@ module.exports = function wetBulbWall({ page, write, esc, hero, V }) {
       <details class="wbw-det" open><summary>Words that are not interchangeable</summary><dl class="wbw-terms">
         <div><dt>Air temperature</dt><dd>What a shaded thermometer reads (the “dry-bulb” temperature).</dd></div>
         <div><dt>Relative humidity</dt><dd>How much water vapour the air holds, as a share of the most it could hold at that temperature.</dd></div>
-        <div><dt>Wet-bulb temperature</dt><dd>The temperature air would cool to by evaporating water into it. It combines temperature and humidity, and equals air temperature when the air is saturated. This page calculates it; it ignores sun and wind.</dd></div>
+        <div><dt>Wet-bulb temperature</dt><dd>The temperature air would cool to by evaporating water into it. It combines temperature and humidity, and equals air temperature when the air is saturated. This page calculates it; it leaves out sun and wind.</dd></div>
         <div><dt>Wet-bulb globe temperature (WBGT)</dt><dd>A workplace heat index that adds sun (radiant heat) and wind. It cannot be calculated from temperature and humidity alone, so this page does not show it. <a href="/glossary/#wbgt">Glossary: WBGT</a>.</dd></div>
         <div><dt>Heat index</dt><dd>An estimate of how hot it feels from temperature and humidity, used by some weather services; a different scale again.</dd></div>
         <div><dt>Loss of heat balance</dt><dd>When the body gains heat faster than it can lose it and core temperature keeps rising. What the chamber studies measured.</dd></div>

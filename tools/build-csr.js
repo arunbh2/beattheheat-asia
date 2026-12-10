@@ -12,6 +12,8 @@
 const fs = require("fs"), path = require("path");
 const T = require("./csr-text.js"), W = require("./csr-words.js"), G = require("./source-gate.js");
 const { documents, APPLIES_CSS } = require("./build-esg-workplace.js");
+// a source staged twice at one address is listed once: find its document by id, then by address
+const docOf = (D, sid) => D.find(x => x.sid === sid) || D.find(x => x.url === ((G.get(sid) || {}).url));
 
 const CSS = `${APPLIES_CSS}.sol-note a{display:inline-block;padding-block:3px}.csr-check{list-style:none;padding:0;margin:var(--s-2) 0}.csr-check li{display:flex;gap:10px;align-items:flex-start;padding:6px 0}.csr-check input{width:22px;height:22px;margin-top:2px;flex:none}
 .csr-kind{font-weight:700}
@@ -31,7 +33,7 @@ function data(D) {
   for (const [code, c] of Object.entries(T.COUNTRIES)) {
     const shown = T.gate(c.lines).shown;
     countries[code] = { name: c.name, kind: c.kind, common: T.answers(code).map(a => ({ id: a.id, q: a.q, lines: a.lines.map(l => l.text) })), fit: c.fit || {}, questions: c.questions || [], checklist: c.checklist || [],
-      lines: shown.map(l => { const d = D.find(x => x.sid === T.via(l)); return { text: l.text, a: l.a, i: l.i, src: d && d.status === "checked" ? { url: d.url, label: `${d.publisher}, ${d.year}` } : null }; }) };
+      lines: shown.map(l => { const d = docOf(D, T.via(l)); return { text: l.text, a: l.a, i: l.i, src: d && d.status === "checked" ? { url: d.url, label: `${d.publisher}, ${d.year}` } : null }; }) };
   }
   return { countries, note: W.NOT_ADVICE, words: Object.assign({}, W.TOOL, { action: W.ACTION, impl: W.IMPL, questions: W.QUESTIONS, checklist: W.CHECKLIST, note: W.NOTE, common: W.COMMON_W, plan: W.PLAN, pots: W.POTS, committee: W.COMMITTEE, implH: W.IMPL_H }) };
 }
@@ -47,7 +49,7 @@ module.exports = function build({ page, write, esc, ROOT }) {
   const STATUS = { checked: "Opened and checked", "not confirmed": "Not yet confirmed: could not be checked automatically" };
 
   const all = T.ALL(), D = documents(all), n = s => D.filter(d => d.status === s).length;
-  const src = c => { const d = D.find(x => x.sid === T.via(c)); return d ? ` <span class="sol-note">${ext(d.url, esc(`${d.publisher}, ${d.year}`))}</span>` : ""; };
+  const src = c => { const d = docOf(D, T.via(c)); return d ? ` <span class="sol-note">${ext(d.url, esc(`${d.publisher}, ${d.year}`))}</span>` : ""; };
   const ul = list => `<ul class="br-ex">${list.map(c => `<li>${esc(c.text)}${src(c)}</li>`).join("")}</ul>`;
 
   // the four common questions, answered only from shown lines; otherwise "Not found in the sources read"
@@ -58,6 +60,7 @@ module.exports = function build({ page, write, esc, ROOT }) {
       ${sh.length ? ul(sh) : `<p>${esc(W.TOOL.none)}</p>`}
       ${common(code)}
       ${c.reading ? `<div class="cs-note cs-note--example"><p class="cs-note__label">Common Shade's reading, not the sources'</p><p>${esc(c.reading)}</p></div>` : ""}
+      <p class="sol-note"><a href="/print/csr-${code}/">Print ${esc(c.name)} on two pages</a></p>
     </details>`; };
   const ev = T.gate(T.EVIDENCE).shown;
   const Q = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "learning.json"), "utf8")).questions.find(x => x.id === T.QUESTION);
@@ -109,11 +112,35 @@ module.exports = function build({ page, write, esc, ROOT }) {
       <ol class="refs__list">${D.map(d => `<li>${d.status === "checked" ? ext(d.url, esc(d.title)) : `<q class="hr-t">${esc(d.title)}</q>`} <span class="sol-note">${esc(d.publisher)} · ${esc(String(d.year))} · ${esc(STATUS[d.status])}</span></li>`).join("")}</ol></section>
   </article>`;
   write(P.slug, page(P.slug, P.title, P.desc, html, HEAD));
+  openData(D, ROOT);
   const g = T.gate(all);
   console.log(`  ${P.slug}: ${g.shown.length} of ${all.length} lines, ${n("checked")} of ${D.length} sources checked${g.held.length ? `; held back until their terms are found: ${g.held.map(c => `${c.src[0]}: ${c.terms.join(" + ")}`).join(" | ")}` : ""}`);
   return D;
 };
 module.exports.data = data;
+
+// open data (Phase 4 of briefs/csr-100x-prompt.md): data/static/csr-rules.json, one row per checked line, with its
+// country, source and check, the a and i tags (Common Shade's reading, labelled) and the four common answers. Feeds the
+// partner API (/v1/csr-rules, MCP get_csr_rules). No company, no spending figure, no score; under 100 KB.
+function openData(D, ROOT) {
+  const src = c => { const d = docOf(D, T.via(c)); return d ? { id: d.sid, title: d.title, publisher: d.publisher, year: d.year, url: d.url, check: d.status } : null; };
+  const row = c => ({ line: c.text, source: src(c), protections: c.a, implementers: c.i });
+  const countries = Object.entries(T.COUNTRIES).map(([code, c]) => ({ code, name: c.name, kind: c.kind,
+    url: `${T.SITE}/${T.PAGE.slug}/#c-${code}`, tool: `${T.SITE}/${T.PAGE.slug}/?c=${code}#prepare`,
+    lines: T.gate(c.lines).shown.map(row),
+    common: T.answers(code).map(a => ({ id: a.id, question: a.q, answer: a.lines.length ? "found" : "not found in the sources read", lines: a.lines.map(l => l.text) })),
+    reading: c.reading || null })).sort((a, b) => a.name.localeCompare(b.name));
+  const out = { about: `${T.PAGE.title}: the checked lines on corporate social responsibility (CSR) rules in the seven covered countries, as read on ${T.SITE}/${T.PAGE.slug}/.`,
+    licence: "CC BY 4.0 (Common Shade's words); sources remain their owners'", page: `${T.SITE}/${T.PAGE.slug}/`, not_advice: W.NOT_ADVICE,
+    reading: "protections and implementers are Common Shade's reading of each line's own words; kind and reading are Common Shade's, labelled.",
+    not_found: W.COMMON_W.note, protections: W.ACTION.map(([id, label]) => ({ id, label })), implementers: W.IMPL.map(([id, label]) => ({ id, label })),
+    countries, evidence: T.gate(T.EVIDENCE).shown.map(row) };
+  const s = JSON.stringify(out, null, 1) + "\n";
+  if (s.length > 100000) throw new Error(`csr: csr-rules.json is ${s.length} bytes, over 100 KB`);
+  fs.mkdirSync(path.join(ROOT, "data/static"), { recursive: true });
+  fs.writeFileSync(path.join(ROOT, "data/static/csr-rules.json"), s);
+}
+module.exports.openData = openData;
 
 // "Company giving rules here" (Phase 3 of briefs/csr-100x-prompt.md): on each covered country's page and on the pages of
 // the cities in it, between <!--csr-ctx--> markers before </main>: the country's kind of rule, its first two checked
@@ -150,3 +177,25 @@ function context(ROOT) {
 }
 module.exports.context = context;
 module.exports.placeBlock = placeBlock;
+
+// country print sheets (Phase 4): /print/csr-<code>/, two pages each, written by tools/build-print.js. The country's
+// checked lines numbered by source, the four common questions, the questions and checklist, the labelled reading and
+// the not-advice note. Countries are never set side by side.
+function sheets() {
+  const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const D = documents(T.ALL());
+  return Object.entries(T.COUNTRIES).sort((a, b) => a[1].name.localeCompare(b[1].name)).map(([code, c]) => {
+    const src = [], num = l => { const d = docOf(D, T.via(l)); if (!d || d.status !== "checked") return ""; let i = src.findIndex(x => x.url === d.url); if (i < 0) { src.push({ label: `${d.publisher}, ${d.year}`, url: d.url }); i = src.length - 1; } return ` [${i + 1}]`; };
+    const sh = T.gate(c.lines).shown;
+    const body = `<h2>The rules, in their checked words</h2><p style="font-size:8.4pt"><b>${esc(c.kind)}</b> (Common Shade's reading)</p>
+  <ul class="check">${sh.length ? sh.map(l => `<li>${esc(l.text)}${num(l)}</li>`).join("") : `<li>${esc(W.TOOL.none)}</li>`}</ul>
+  <h2>${esc(W.COMMON_W.h)}</h2><table><tbody>${T.answers(code).map(a => `<tr><td><b>${esc(a.q)}</b></td><td>${a.lines.length ? a.lines.map(l => esc(l.text) + num(l)).join("<br>") : `<i>${esc(W.COMMON_W.none)}</i>`}</td></tr>`).join("")}</tbody></table>
+  <p style="font-size:7.6pt;color:#5E6570">${esc(W.COMMON_W.note)}</p>
+  ${c.reading ? `<div class="box" style="margin-top:6px;break-inside:avoid"><b>Common Shade's reading, not the sources':</b> ${esc(c.reading)}</div>` : ""}
+  <h2>Questions to ask before a proposal</h2><ul class="check">${[...W.QUESTIONS.all, ...(c.questions || [])].map(q => `<li>${esc(q)}</li>`).join("")}</ul>
+  <h2>${esc(W.CHECKLIST.title)}</h2><ul class="check">${[...W.CHECKLIST.all, ...(c.checklist || [])].map(q => `<li>${esc(q)}</li>`).join("")}</ul>
+  <div class="box" style="margin-top:8px;break-inside:avoid">${esc(W.NOT_ADVICE)} No company is named and nothing is scored. Prepare a concept note for ${esc(c.name)}: ${esc(T.SITE.replace(/^https?:\/\//, ""))}/${T.PAGE.slug}/?c=${code}#prepare</div>`;
+    return { slug: `csr-${code}`, code, title: `${c.name}: company giving (CSR) and heat`, lede: `What ${c.name === "Philippines" ? "the Philippines'" : c.name + "'s"} CSR rules ask of companies, in checked words, and the questions to settle before a heat proposal reaches a CSR committee.`, body, live: `/${T.PAGE.slug}/#c-${code}`, sources: src };
+  });
+}
+module.exports.sheets = sheets;

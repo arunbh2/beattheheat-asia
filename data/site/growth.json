@@ -7270,6 +7270,42 @@
   "links": []
  },
   {
+   "id": "g-csr-open",
+   "kind": "connection",
+   "root": "financing",
+   "added": "2026-12-10",
+   "pr": 467,
+   "title": "Company giving rules for heat, as open data, through the partner API and on paper by country",
+   "why": "The checked lines on CSR rules in seven countries are now one open file, an API route and a tool for AI assistants, each keeping 'not found in the sources read' apart from 'no', and each country prints on two pages with its four common questions. A logged scan of two indexes found no study of company money and heat protection together, so the open question stays open.",
+   "places": [
+    "region"
+   ],
+   "people": [],
+   "topics": [],
+   "links": [],
+   "event": {
+    "what": "Connection added",
+    "date": "2026-12-10"
+   },
+   "review": "The open file holds only shown lines with checked sources; the API and MCP answers are tested; the country sheets are checked for their common questions and the not-advice note; draft translations stay off the site.",
+   "effort": {
+    "asked": "Can a city team, a CSR team or an AI assistant read the CSR rules for one country without the page?",
+    "inbox": "data/inbox/2026-12-csr-100x",
+    "open": "When company CSR money pays for heat protection, does anyone keep it running once the CSR period ends?"
+   },
+   "pages": [
+    [
+     "/data/static/csr-rules.json",
+     "CSR rules, open data"
+    ],
+    [
+     "/print/csr-in/",
+     "India on two pages"
+    ]
+   ],
+   "action": ["Print a country", "/print/"]
+  },
+  {
    "id": "g-csr-primary",
    "kind": "evidence",
    "root": "financing",

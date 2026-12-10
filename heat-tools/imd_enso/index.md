@@ -1,7 +1,7 @@
 ---
 title: "IMD ENSO and IOD update bulletin: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/imd_enso/
-updated: 2026-10-01
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Prepare for El Niño and seasonal risk. India's national reading of ENSO and the
 
 Suits: City and district teams, NGOs and community groups, Health workers and agencies, Employers and workplaces.
 
-## What you need to provide
+## What it asks of you
 
 - Open the bulletin and read its issue date.
 

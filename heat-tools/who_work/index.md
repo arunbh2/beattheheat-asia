@@ -1,7 +1,7 @@
 ---
 title: "WHO–WMO Workplace Heat Stress Guidance (2025): Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/who_work/
-updated: 2026-10-01
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Plan worker protection. Develop locally appropriate occupational heat-protection
 
 Suits: Employers and workplaces, NGOs and community groups, Health workers and agencies, City and district teams.
 
-## What you need to provide
+## What it asks of you
 
 - Workplace exposures, tasks, workers and delivery arrangements.
 

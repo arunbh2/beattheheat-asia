@@ -1,7 +1,7 @@
 ---
 title: "Ideas for businesses and services that protect people from heat"
 url: https://beattheheat.asia/heat-economy/opportunities/
-updated: 2026-12-06
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -932,7 +932,7 @@ In the researchers’ own words, which are more technical.
 
 #### Risks to watch
 
-Pressure to keep unsafe schools open, maintenance gaps, excluding disabled children, diverting teaching budgets and confusing cooler yards with proven lower dropout.
+Pressure to keep unsafe schools open, maintenance gaps, excluding disabled children, diverting teaching budgets and reading cooler yards as evidence of lower dropout.
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
@@ -1188,7 +1188,7 @@ In the researchers’ own words, which are more technical.
 
 #### Risks to watch
 
-Shade reducing suitable crop light, pest/humidity shifts, water depletion, indebted farmers paying for failed measures and neglect of worker exposure.
+Shade reducing suitable crop light, pest/humidity shifts, water depletion, indebted farmers paying for failed measures and less attention to worker exposure.
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 

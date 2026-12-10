@@ -1,7 +1,7 @@
 ---
 title: "CBE Thermal Comfort Tool: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/cbe/
-updated: 2026-10-01
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Design cooler places. Compare indoor thermal-comfort design conditions.
 
 Suits: Designers and engineers, Researchers, Employers and workplaces.
 
-## What you need to provide
+## What it asks of you
 
 - Temperature, humidity, air speed, radiation, clothing and activity, depending on method.
 

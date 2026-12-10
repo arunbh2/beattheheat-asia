@@ -36,6 +36,16 @@ Single A4 pages from the map, for meetings, briefings and noticeboards. Each one
 - [Bangladesh: heat resilience, stage by stage](https://beattheheat.asia/print/stage-by-stage-bangladesh/)Two pages, for national and city teams
 - [India: heat resilience, stage by stage](https://beattheheat.asia/print/stage-by-stage-india/)Two pages, for national and city teams
 
+## Company giving (CSR) and heat, by country (two pages each)
+
+- [Bangladesh: company giving (CSR) and heat](https://beattheheat.asia/print/csr-bd/)Two pages, for NGOs, city teams and CSR teams
+- [India: company giving (CSR) and heat](https://beattheheat.asia/print/csr-in/)Two pages, for NGOs, city teams and CSR teams
+- [Indonesia: company giving (CSR) and heat](https://beattheheat.asia/print/csr-id/)Two pages, for NGOs, city teams and CSR teams
+- [Nepal: company giving (CSR) and heat](https://beattheheat.asia/print/csr-np/)Two pages, for NGOs, city teams and CSR teams
+- [Philippines: company giving (CSR) and heat](https://beattheheat.asia/print/csr-ph/)Two pages, for NGOs, city teams and CSR teams
+- [Sri Lanka: company giving (CSR) and heat](https://beattheheat.asia/print/csr-lk/)Two pages, for NGOs, city teams and CSR teams
+- [Thailand: company giving (CSR) and heat](https://beattheheat.asia/print/csr-th/)Two pages, for NGOs, city teams and CSR teams
+
 ## Practical actions, by setting
 
 - [Practical actions: Outdoor and hot workplaces (1 of 2)](https://beattheheat.asia/print/actions-work/)Anyone who has to act

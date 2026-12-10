@@ -296,7 +296,7 @@
     "have": "Laws and guidance; few studies of the rest workers actually take.",
     "could": "Compare rest taken during heat alerts in workplaces with and without paid rest.", "scale": "Two countries, one hot season" },
   { "id": "q-csr-heat", "loop": "squeeze", "status": "open",
-    "history": [{ "date": "2026-12-09", "status": "open", "note": "Opened on the learning agenda" }],
+    "history": [{ "date": "2026-12-09", "status": "open", "note": "Opened on the learning agenda" }, { "date": "2026-12-10", "status": "open", "note": "A targeted scan of Europe PMC and Crossref found no study that reads company money and heat protection together in a covered country" }],
     "q": "When company CSR money pays for heat protection, does anyone keep it running once the CSR period ends?",
     "have": "Rules on what CSR can fund; few published accounts of what happens to the protection afterwards.",
     "could": "Follow a set of CSR-funded water points, shade or cooling spaces for two hot seasons after the money ends.", "scale": "One district, two hot seasons" }

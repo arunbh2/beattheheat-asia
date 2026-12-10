@@ -7,5 +7,6 @@ exclude:
   - data/site/briefs/drafts
 # Draft translations of the newest pages' "In short" texts, not yet reviewed by a speaker (never served).
   - research/2026-12/new-pages-100x/translations
+  - research/2026-12/csr-100x/translations
 # The partner API Worker's source (deployed to Cloudflare, not served by GitHub Pages).
   - workers

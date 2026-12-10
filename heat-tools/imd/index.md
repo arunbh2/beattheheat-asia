@@ -1,7 +1,7 @@
 ---
 title: "IMD Heat Wave Guidance: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/imd/
-updated: 2026-11-26
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Check official warnings. Find India's official heat bulletins and outlooks.
 
 Suits: City and district teams, Employers and workplaces, NGOs and community groups, Health workers and agencies.
 
-## What you need to provide
+## What it asks of you
 
 - Select the relevant bulletin, place and validity period.
 

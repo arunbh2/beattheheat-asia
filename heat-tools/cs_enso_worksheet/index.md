@@ -1,7 +1,7 @@
 ---
 title: "El Niño preparedness worksheet (one A4 page): Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/cs_enso_worksheet/
-updated: 2026-11-26
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -28,7 +28,7 @@ Prepare for El Niño and seasonal risk. A one-page worksheet for a municipal tea
 
 Suits: City and district teams, NGOs and community groups.
 
-## What you need to provide
+## What it asks of you
 
 - Your setting, the people who use it, and who authorises, operates and pays.
 

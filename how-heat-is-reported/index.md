@@ -1,7 +1,7 @@
 ---
 title: "How extreme heat is reported in South and Southeast Asia"
 url: https://beattheheat.asia/how-heat-is-reported/
-updated: 2026-12-04
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -1969,7 +1969,7 @@ Not assessed Not coded separately for this record.
 **What remains open**: Not found in the reviewed material No specific earlier promise or intervention revisited in the reviewed text.
 Not assessed No caution recorded.
 
-These describe what the review found in the article, not what happened in the world. "Not found" means the reviewer did not find it in the text read, not that a journalist left something out or that an institution failed. "Not assessed" means the review did not look.
+These describe what the review found in the article, not what happened in the world. "Not found" means the reviewer did not find it in the text read, not that a journalist left something out or that an institution did not act. "Not assessed" means the review did not look.
 
 [See it in the list](#rec-pk-karachi-roles-2024)
 
@@ -1998,7 +1998,7 @@ Not assessed Not coded separately for this record.
 **What remains open**: Not found in the reviewed material No specific earlier promise or intervention revisited in the reviewed text.
 Not assessed No caution recorded.
 
-These describe what the review found in the article, not what happened in the world. "Not found" means the reviewer did not find it in the text read, not that a journalist left something out or that an institution failed. "Not assessed" means the review did not look.
+These describe what the review found in the article, not what happened in the world. "Not found" means the reviewer did not find it in the text read, not that a journalist left something out or that an institution did not act. "Not assessed" means the review did not look.
 
 [See it in the list](#rec-lk-school-directive-2024)
 
@@ -2027,7 +2027,7 @@ Not assessed Not coded separately for this record.
 **What remains open**: Not found in the reviewed material No specific earlier promise or intervention revisited in the reviewed text.
 Not assessed No caution recorded.
 
-These describe what the review found in the article, not what happened in the world. "Not found" means the reviewer did not find it in the text read, not that a journalist left something out or that an institution failed. "Not assessed" means the review did not look.
+These describe what the review found in the article, not what happened in the world. "Not found" means the reviewer did not find it in the text read, not that a journalist left something out or that an institution did not act. "Not assessed" means the review did not look.
 
 [See it in the list](#rec-ph-labour-day-2024)
 
@@ -2056,7 +2056,7 @@ Not assessed Not coded separately for this record.
 **What remains open**: Not found in the reviewed material No specific earlier promise or intervention revisited in the reviewed text.
 Described in the reviewed material On the law: Headline/legal gap recorded as article framing; not a current legal conclusion from this review.
 
-These describe what the review found in the article, not what happened in the world. "Not found" means the reviewer did not find it in the text read, not that a journalist left something out or that an institution failed. "Not assessed" means the review did not look.
+These describe what the review found in the article, not what happened in the world. "Not found" means the reviewer did not find it in the text read, not that a journalist left something out or that an institution did not act. "Not assessed" means the review did not look.
 
 [See it in the list](#rec-th-outdoor-rights-2025)
 
@@ -2085,7 +2085,7 @@ Described in the reviewed material Reporters compare measurements and worker acc
 **What remains open**: Described in the reviewed material Revisits an earlier action or incident.
 Described in the reviewed material On heat measures: Story’s terminology mixes wet-bulb and heat-index discussion; do not reuse it as WBGT guidance.
 
-These describe what the review found in the article, not what happened in the world. "Not found" means the reviewer did not find it in the text read, not that a journalist left something out or that an institution failed. "Not assessed" means the review did not look.
+These describe what the review found in the article, not what happened in the world. "Not found" means the reviewer did not find it in the text read, not that a journalist left something out or that an institution did not act. "Not assessed" means the review did not look.
 
 [See it in the list](#rec-kh-measured-factory-2026)
 
@@ -2114,7 +2114,7 @@ Described in the reviewed material Unions question compliance; ministry clarific
 **What remains open**: Described in the reviewed material Revisits an earlier action or incident.
 Not assessed No caution recorded.
 
-These describe what the review found in the article, not what happened in the world. "Not found" means the reviewer did not find it in the text read, not that a journalist left something out or that an institution failed. "Not assessed" means the review did not look.
+These describe what the review found in the article, not what happened in the world. "Not found" means the reviewer did not find it in the text read, not that a journalist left something out or that an institution did not act. "Not assessed" means the review did not look.
 
 [See it in the list](#rec-kh-factory-enforcement-2026)
 
@@ -2143,7 +2143,7 @@ Described in the reviewed material Union complaints, cited documents and request
 **What remains open**: Described in the reviewed material Revisits an earlier action or incident. Returns to earlier power agreements and plant suspension, rather than a matched heat-event follow-up.
 Not assessed No caution recorded.
 
-These describe what the review found in the article, not what happened in the world. "Not found" means the reviewer did not find it in the text read, not that a journalist left something out or that an institution failed. "Not assessed" means the review did not look.
+These describe what the review found in the article, not what happened in the world. "Not found" means the reviewer did not find it in the text read, not that a journalist left something out or that an institution did not act. "Not assessed" means the review did not look.
 
 [See it in the list](#rec-mm-power-workers-2024)
 
@@ -2172,7 +2172,7 @@ Described in the reviewed material Reporters revisit previous results and hear w
 **What remains open**: Described in the reviewed material Revisits an earlier action or incident.
 Described in the reviewed material On figures: Reported premiums and payouts require programme documentation before reuse as independent impact evidence. Funding of the article: Publisher says feature supported by Open Society Foundations.
 
-These describe what the review found in the article, not what happened in the world. "Not found" means the reviewer did not find it in the text read, not that a journalist left something out or that an institution failed. "Not assessed" means the review did not look.
+These describe what the review found in the article, not what happened in the world. "Not found" means the reviewer did not find it in the text read, not that a journalist left something out or that an institution did not act. "Not assessed" means the review did not look.
 
 [See it in the list](#rec-in-insurance-followup-2025)
 
@@ -2201,7 +2201,7 @@ Described in the reviewed material Researchers test assumptions and call for reg
 **What remains open**: Described in the reviewed material Revisits an earlier action or incident.
 Not assessed No caution recorded.
 
-These describe what the review found in the article, not what happened in the world. "Not found" means the reviewer did not find it in the text read, not that a journalist left something out or that an institution failed. "Not assessed" means the review did not look.
+These describe what the review found in the article, not what happened in the world. "Not found" means the reviewer did not find it in the text read, not that a journalist left something out or that an institution did not act. "Not assessed" means the review did not look.
 
 [See it in the list](#rec-in-insurance-design-2026)
 
@@ -2230,7 +2230,7 @@ Described in the reviewed material Commentary compares published records and mor
 **What remains open**: Described in the reviewed material Revisits an earlier action or incident.
 Described in the reviewed material Scope: China and COVID examples are comparisons; India remains country focus.
 
-These describe what the review found in the article, not what happened in the world. "Not found" means the reviewer did not find it in the text read, not that a journalist left something out or that an institution failed. "Not assessed" means the review did not look.
+These describe what the review found in the article, not what happened in the world. "Not found" means the reviewer did not find it in the text read, not that a journalist left something out or that an institution did not act. "Not assessed" means the review did not look.
 
 [See it in the list](#rec-in-deaths-commentary-2023)
 
@@ -2355,7 +2355,7 @@ Coding definitions
 
 **Publication record and story**: A publication record is one listing of one URL. The same story can appear in both collections, or under another outlet's name as syndicated copy. Counts on this page say which they count.
 
-**Reporting trail states**: Described in the reviewed material; Explicitly reported as unknown; Not found in the reviewed material; Not assessed. These describe what the review found in the article, not what happened in the world. "Not found" means the reviewer did not find it in the text read, not that a journalist left something out or that an institution failed. "Not assessed" means the review did not look.
+**Reporting trail states**: Described in the reviewed material; Explicitly reported as unknown; Not found in the reviewed material; Not assessed. These describe what the review found in the article, not what happened in the world. "Not found" means the reviewer did not find it in the text read, not that a journalist left something out or that an institution did not act. "Not assessed" means the review did not look.
 
 The pilot's full codebook is not in the repository. The definitions above are taken from the codes and the evidence notes each record carries. [Working definitions, as applied in the pilot records](https://beattheheat.asia/research/2026-10/media/pilot/working-definitions-as-applied.md): written after coding from the codes and evidence notes, not the original codebook.
 

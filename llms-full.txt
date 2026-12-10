@@ -1552,6 +1552,8 @@ Could help interrupt: The dry-soil loop, The melting-ice loop, The wildfire loop
 
 In practice: Across 2.7 million firms in 23 advanced economies, places used to heat coped better with days of 30–35 °C, but none had adapted to days above 40 °C. Each degree avoided keeps more days below that line.
 
+Watch for: No side effect is documented for this action itself in the sources read so far.
+
 - Guide: AR6 Synthesis Report: Climate Change 2023 (Intergovernmental Panel on Climate Change, 2023) https://www.ipcc.ch/report/ar6/syr/
 
 - Guide: The heat is on: Heat stress, productivity and adaptation among firms (OECD Economics Department, 2024) https://doi.org/10.1787/19d94638-en
@@ -1566,6 +1568,8 @@ Could help interrupt: The global cooling loop
 
 In practice: The Kigali Amendment to the Montreal Protocol (2016) commits countries to phase down the most climate-warming refrigerants.
 
+Watch for: No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: Efficient BLDC ceiling fans (https://beattheheat.asia/solutions/#active_bldc_ceiling_fan); Efficient DC table/pedestal fans, including solar-home-system operation (https://beattheheat.asia/solutions/#active_dc_table_pedestal_fan); Coordinated fans and higher-setpoint air conditioning (https://beattheheat.asia/solutions/#active_fan_assisted_ac_control); Powered direct evaporative air cooler (https://beattheheat.asia/solutions/#active_direct_evaporative_cooler); Indirect/dew-point evaporative cooling (https://beattheheat.asia/solutions/#active_indirect_evaporative_cooler); Efficient variable-speed/inverter room air conditioner (https://beattheheat.asia/solutions/#active_efficient_inverter_room_ac); AC sizing, commissioning and operational controls (https://beattheheat.asia/solutions/#system_ac_commissioning_controls); Transition to purpose-designed low-GWP room AC (https://beattheheat.asia/solutions/#system_low_gwp_room_ac_transition); Leak prevention, refrigerant recovery and end-of-life management (https://beattheheat.asia/solutions/#system_refrigerant_service_recovery); Integrated dehumidification with separate sensible cooling (https://beattheheat.asia/solutions/#active_decoupled_latent_sensible_cooling); District cooling networks (https://beattheheat.asia/solutions/#system_district_cooling); Cooling as a Service contracts (https://beattheheat.asia/solutions/#system_cooling_as_service); Solar-PV-supported compressor air conditioning (https://beattheheat.asia/solutions/#active_pv_powered_ac); Ice thermal storage for cooling (https://beattheheat.asia/solutions/#system_ice_thermal_storage); Stratified chilled-water thermal storage (https://beattheheat.asia/solutions/#system_chilled_water_storage); Solar-thermal absorption cooling (https://beattheheat.asia/solutions/#active_solar_thermal_absorption); Solar-direct-drive vaccine refrigeration (https://beattheheat.asia/solutions/#active_solar_direct_vaccine_fridge); Shared solar-powered food cold rooms (https://beattheheat.asia/solutions/#active_solar_community_cold_room); Resilient power for health-facility cooling and cold-chain loads (https://beattheheat.asia/solutions/#system_health_critical_power); Demand response and scheduled flexible loads to relieve heat-period peaks (https://beattheheat.asia/solutions/#system_demand_flexibility); Heatwave grid-readiness planning and emergency resource coordination (https://beattheheat.asia/solutions/#system_heatwave_grid_readiness); National cooling action plans and cross-sector implementation roadmaps (https://beattheheat.asia/solutions/#system_national_cooling_action_plans); Building energy and environmental sustainability codes (https://beattheheat.asia/solutions/#system_building_energy_codes); Minimum energy performance standards for cooling appliances (https://beattheheat.asia/solutions/#system_minimum_energy_performance_standards); Comparable appliance energy labels and product registries (https://beattheheat.asia/solutions/#system_appliance_energy_labels); Demand aggregation and bulk procurement of efficient cooling (https://beattheheat.asia/solutions/#system_bulk_procurement); On-bill financing and tariff-based cost recovery for efficient cooling (https://beattheheat.asia/solutions/#system_on_bill_finance); Solar-reflective roof coatings (https://beattheheat.asia/solutions/#passive_cool_roof_coating); Reflective single-ply roof membranes (https://beattheheat.asia/solutions/#passive_cool_roof_membrane); Bulk roof insulation, including beneath metal sheets (https://beattheheat.asia/solutions/#passive_roof_bulk_insulation); Secondary or false ceiling with an air gap (https://beattheheat.asia/solutions/#passive_false_ceiling); Low-emissivity radiant barrier beneath roof or ceiling (https://beattheheat.asia/solutions/#passive_radiant_barrier); Ventilated double-skin roof (https://beattheheat.asia/solutions/#passive_ventilated_double_roof); Independent over-roof shade, including ventilated PV shade (https://beattheheat.asia/solutions/#passive_independent_roof_shade); Vegetated or green roof (https://beattheheat.asia/solutions/#passive_green_roof); White reflective tiles or china-mosaic roof finish (https://beattheheat.asia/solutions/#passive_reflective_roof_tiles); Spectrally engineered daytime radiative-cooling paint (emerging) (https://beattheheat.asia/solutions/#passive_radiative_paint); Passive radiative-cooling film or laminate (emerging) (https://beattheheat.asia/solutions/#passive_radiative_film); Reflective cool pavements with pedestrian radiation screening (https://beattheheat.asia/solutions/#passive_reflective_pavements).
+
 - Guide: India Cooling Action Plan (Ministry of Environment, Forest and Climate Change, India, 2019) https://ozonecell.nic.in/home-page/resource-informations/reports-publications/india-cooling-action-plan/
 
 ### Keep water in the soil
@@ -1576,6 +1580,8 @@ Cuts the link: Drying soils → Extreme heat. Who can act: Farmers’ organisati
 
 Could help interrupt: The dry-soil loop
 
+Watch for: No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: Solar/hybrid pumping with water storage for resilient water service (https://beattheheat.asia/solutions/#system_water_power_resilience); Retain or restore urban lakes and ponds with climate screening (https://beattheheat.asia/solutions/#passive_urban_waterbodies); Blue-green river corridors and naturalised drainage landscapes (https://beattheheat.asia/solutions/#passive_bluegreen_corridors); Permeable pavements retaining rainfall for evaporative surface cooling (https://beattheheat.asia/solutions/#passive_permeable_pavements); Shade-tree agroforestry for crops (https://beattheheat.asia/solutions/#passive_crop_agroforestry); Silvopasture: trees integrated with grazing livestock (https://beattheheat.asia/solutions/#passive_silvopasture); Shade-net structures for crop microclimate protection (https://beattheheat.asia/solutions/#passive_crop_shade_nets); Organic residue mulch for cooler crop root zones (https://beattheheat.asia/solutions/#passive_organic_soil_mulch).
+
 ### Cut black carbon
 
 Cleaner stoves, engines and brick kilns and an end to open burning cut black carbon, the soot that darkens snow and ice.
@@ -1583,6 +1589,8 @@ Cleaner stoves, engines and brick kilns and an end to open burning cut black car
 Cuts the link: Glacier and snow melt → Extreme heat. Who can act: National governments, City and local governments.
 
 Could help interrupt: The melting-ice loop
+
+Watch for: No side effect is documented for this action itself in the sources read so far.
 
 - Guide: Cleaner brick production: a natural-draught zig-zag kiln case study (Climate and Clean Air Coalition) https://www.ccacoalition.org/resources/cleaner-brick-production-case-study-2-production-bricks-through-natural-draft-zigzag-kiln
 
@@ -1593,6 +1601,8 @@ Early detection, community fire crews and land management that reduces fuel keep
 Cuts the link: Wildfires → Extreme heat. Who can act: National governments, Community and civil society groups.
 
 Could help interrupt: The wildfire loop
+
+Watch for: No side effect is documented for this action itself in the sources read so far.
 
 - Guide: Spreading like Wildfire: The Rising Threat of Extraordinary Landscape Fires (UNEP and GRID-Arendal, 2022) https://www.unep.org/resources/report/spreading-wildfire-rising-threat-extraordinary-landscape-fires
 
@@ -1628,6 +1638,8 @@ Could help interrupt: The cooling trap
 
 In practice: Cooling Singapore, a research programme across agencies, models where heat builds up street by street to test which mix of greenery, materials and layout cools each district best. Indian cities and states such as Ahmedabad and Telangana have run programmes that paint roofs to reflect sunlight. The Green Tamil Nadu Mission aims to raise the state’s forest and tree cover from 23.8% to 33% of its land by 2030–31. Tamil Nadu's Urban Greening Policy 2026 asks city governments to keep at least 15% of their area under green cover.
 
+Watch for: No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: Vegetated or green roof (https://beattheheat.asia/solutions/#passive_green_roof); Climbing-plant green facades and trellises (https://beattheheat.asia/solutions/#passive_climbing_green_facades); Street trees and retained mature canopy (https://beattheheat.asia/solutions/#passive_street_trees); Public parks with shade and permeable planted ground (https://beattheheat.asia/solutions/#passive_urban_parks); Retain or restore urban lakes and ponds with climate screening (https://beattheheat.asia/solutions/#passive_urban_waterbodies); Blue-green river corridors and naturalised drainage landscapes (https://beattheheat.asia/solutions/#passive_bluegreen_corridors); Schoolyard greening, depaving and shade as a coordinated retrofit (https://beattheheat.asia/solutions/#passive_schoolyard_greening).
+
 - Guide: Urban heat: resources and partner networks (Zurich Climate Resilience Alliance) https://zcralliance.org/resources-urban-heat/
 
 - Guide: Nature-Based Solutions to Climate Change Adaptation in Urban Areas (Kabisch, Korn, Stadler and Bonn (eds), Springer, 2017, open access) https://doi.org/10.1007/978-3-319-56091-5
@@ -1648,6 +1660,8 @@ Could help interrupt: The dying-green loop
 
 In practice: Berlin wrote a shared “good care” manual for its 12 districts, setting maintenance standards for street trees and green spaces, with drought-resistant species for replanting and a calendar of care. It followed losses such as a park where more than 500 of 870 new trees died within ten years despite watering.
 
+Watch for: No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: Vegetated or green roof (https://beattheheat.asia/solutions/#passive_green_roof); Climbing-plant green facades and trellises (https://beattheheat.asia/solutions/#passive_climbing_green_facades); Street trees and retained mature canopy (https://beattheheat.asia/solutions/#passive_street_trees); Public parks with shade and permeable planted ground (https://beattheheat.asia/solutions/#passive_urban_parks); Blue-green river corridors and naturalised drainage landscapes (https://beattheheat.asia/solutions/#passive_bluegreen_corridors); Schoolyard greening, depaving and shade as a coordinated retrofit (https://beattheheat.asia/solutions/#passive_schoolyard_greening); Shade-tree agroforestry for crops (https://beattheheat.asia/solutions/#passive_crop_agroforestry); Silvopasture: trees integrated with grazing livestock (https://beattheheat.asia/solutions/#passive_silvopasture); Community maintenance arrangements backed by public/service support (https://beattheheat.asia/solutions/#nonphysical_community_maintenance).
+
 - Guide: Climate change increases global risk to urban forests: which city tree species are at risk (Esperon-Rodriguez et al., Nature Climate Change, 2022) https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf
 
 ### Green without pushing people out
@@ -1659,6 +1673,8 @@ Cuts the link: Green space follows wealth → Greening pushes people out. Who ca
 Could help interrupt: The green-displacement loop
 
 In practice: In Bangkok, the Baan Mankong programme of the Community Organizations Development Institute gives canal-side communities subsidies and cheap loans to secure land and rebuild their homes. Along Khlong Lat Phrao, where flood works needed the canal banks, communities planned their own moves and rebuilding instead of being evicted.
+
+Watch for: No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: Vegetated or green roof (https://beattheheat.asia/solutions/#passive_green_roof); Climbing-plant green facades and trellises (https://beattheheat.asia/solutions/#passive_climbing_green_facades); Street trees and retained mature canopy (https://beattheheat.asia/solutions/#passive_street_trees); Public parks with shade and permeable planted ground (https://beattheheat.asia/solutions/#passive_urban_parks); Blue-green river corridors and naturalised drainage landscapes (https://beattheheat.asia/solutions/#passive_bluegreen_corridors); Schoolyard greening, depaving and shade as a coordinated retrofit (https://beattheheat.asia/solutions/#passive_schoolyard_greening).
 
 - Guide: Urban green space, public health and environmental justice: the challenge of making cities “just green enough” (Wolch, Byrne and Newell, Landscape and Urban Planning, 2014) https://doi.org/10.1016/j.landurbplan.2014.01.017
 
@@ -1672,6 +1688,8 @@ Cuts the link: Water shortages → Power plants cut output. Who can act: Utiliti
 
 Could help interrupt: The energy–water loop
 
+Watch for: No side effect is documented for this action itself in the sources read so far.
+
 ### Backup power for water
 
 Solar pumps and backup supply keep water flowing when the grid fails.
@@ -1679,6 +1697,8 @@ Solar pumps and backup supply keep water flowing when the grid fails.
 Cuts the link: Power cuts and grid stress → Water shortages. Who can act: Water authorities, Utilities and energy regulators.
 
 Could help interrupt: The energy–water loop
+
+Watch for: No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: Solar/hybrid pumping with water storage for resilient water service (https://beattheheat.asia/solutions/#system_water_power_resilience).
 
 - Guide: Climate-resilient water safety plans: managing health risks associated with climate variability and change (World Health Organization, 2017) https://www.who.int/publications/i/item/9789241512794
 
@@ -1701,6 +1721,8 @@ Crop insurance that pays out after a heat-hit season, affordable credit and heat
 Cuts the link: Failing harvests → Farmers fall into debt. Who can act: Banks, insurers and financial regulators, Farmers’ organisations and agriculture agencies, Development banks, donors and climate funds.
 
 Could help interrupt: The farm-debt loop
+
+Watch for: No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: Clay pot-in-pot or pot-in-dish produce cooler (https://beattheheat.asia/solutions/#passive_clay_pot_produce).
 
 - Guide: Pradhan Mantri Fasal Bima Yojana, India’s national crop insurance scheme (Ministry of Agriculture and Farmers Welfare, India) https://pmfby.gov.in/
 
@@ -1745,6 +1767,8 @@ Cuts the link: Health systems overwhelmed → Heatstroke and heat exhaustion. Wh
 Could help interrupt: The overwhelmed-clinic loop
 
 In practice: On Assam’s Brahmaputra river islands, boat clinics run by C-NES with the National Health Mission switched from diesel to solar power, so lights, fans and vaccine fridges keep working and emergencies can be seen after dark. Tamil Nadu’s heat strategy proposes a simple step for mothers: screen for heat risk in the check-ups of the state’s pregnancy scheme, which has run in various forms since 1987.
+
+Watch for: No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: Solar-direct-drive vaccine refrigeration (https://beattheheat.asia/solutions/#active_solar_direct_vaccine_fridge); Validated cold transport: freeze-preventive vaccine carriers (https://beattheheat.asia/solutions/#system_freeze_preventive_transport); Resilient power for health-facility cooling and cold-chain loads (https://beattheheat.asia/solutions/#system_health_critical_power); Indoor temperature and humidity monitoring linked to an action protocol (https://beattheheat.asia/solutions/#system_indoor_heat_monitoring_action); Pre-season drills and operational handovers (https://beattheheat.asia/solutions/#nonphysical_readiness_drills); Heat-ready clinic protocols and staff capability (https://beattheheat.asia/solutions/#nonphysical_clinic_readiness); Heat surge staffing, triage and referral coordination (https://beattheheat.asia/solutions/#nonphysical_surge_referral); Reduce financial barriers to heat-related care (https://beattheheat.asia/solutions/#nonphysical_financial_access_to_care); Timely heat-illness and death surveillance (https://beattheheat.asia/solutions/#nonphysical_heat_illness_surveillance); Community-health-worker heat education and referral (https://beattheheat.asia/solutions/#nonphysical_community_heat_education).
 
 - Guide: National Action Plan on Heat-Related Illness (National Centre for Disease Control, Ministry of Health and Family Welfare, India, 2021) https://ncdc.mohfw.gov.in/uploads/pdf/heat12.pdf
 
@@ -1802,6 +1826,8 @@ Could help interrupt: The poverty–heat trap
 
 In practice: In Rajshahi, Bangladesh, a heatwave study found the government's Old Age Allowance suited to early cash before heat peaks, given its digitised list of recipients and nationwide reach; a simulation then tested the idea.
 
+Watch for: No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: Heat-vulnerability mapping linked to beneficiary targeting (https://beattheheat.asia/solutions/#nonphysical_vulnerability_targeting); Heat-triggered cash outside an insurance contract (https://beattheheat.asia/solutions/#nonphysical_noninsurance_cash); Scale up existing social protection for heat risk (https://beattheheat.asia/solutions/#nonphysical_shock_responsive_social_protection); Recognise heat in disaster-funding rules and eligibility (https://beattheheat.asia/solutions/#nonphysical_disaster_law_fund_access); Targeted premium support and renewal finance (https://beattheheat.asia/solutions/#nonphysical_premium_support); Reduce financial barriers to heat-related care (https://beattheheat.asia/solutions/#nonphysical_financial_access_to_care); Closure decisions with offline learning continuity (https://beattheheat.asia/solutions/#nonphysical_learning_continuity); Disability-inclusive outreach, communication and referral (https://beattheheat.asia/solutions/#nonphysical_disability_access); Consent-based registers and check-ins for isolated people (https://beattheheat.asia/solutions/#nonphysical_isolated_people_registers); Prevent heat-period electricity/water disconnection for inability to pay (https://beattheheat.asia/solutions/#nonphysical_utility_heat_protection).
+
 - Guide: Addressing the impacts of extreme heat through social protection (International Labour Organization) https://www.ilo.org/resource/article/addressing-impacts-extreme-heat-through-social-protection
 
 ### Free care for heat illness
@@ -1813,6 +1839,8 @@ Cuts the link: Heatstroke and heat exhaustion → Medical costs and debt. Who ca
 Could help interrupt: The medical-debt trap, The energy-poverty trap
 
 In practice: Singapore's MediFund is a safety net for people who face financial difficulties with their remaining bills after government subsidies, insurance and MediSave; a committee at each approved institution decides the help.
+
+Watch for: No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: Reduce financial barriers to heat-related care (https://beattheheat.asia/solutions/#nonphysical_financial_access_to_care); Heat-death investigation and consistent certification (https://beattheheat.asia/solutions/#nonphysical_heat_death_certification).
 
 - Guide: Climate change and health: heat-illness guidelines, emergency cooling guidance and heat stroke units (National Centre for Disease Control, India) https://ncdc.mohfw.gov.in/includes/About/CentresAndDivision/CEOH.php
 
@@ -1862,6 +1890,8 @@ Could help interrupt: The lost-schooling loop
 
 In practice: When heat closes schools, children lose more than lessons: consultations for Tamil Nadu’s heat strategy found that long breaks cost children in schools serving marginalised groups their midday meals. India’s school meal scheme can keep serving meals through the summer holidays in areas declared drought-hit, as Odisha did in 27 districts in a year when a forecast heatwave also extended school closures. In the Philippines, heat helped drive the return to a June school start, keeping classes out of the hottest months, April and May.
 
+Watch for: No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: Schoolyard greening, depaving and shade as a coordinated retrofit (https://beattheheat.asia/solutions/#passive_schoolyard_greening); Heat-responsive school timetables and activity changes (https://beattheheat.asia/solutions/#nonphysical_school_timetables); Closure decisions with offline learning continuity (https://beattheheat.asia/solutions/#nonphysical_learning_continuity); School heat operating plans, water access and escalation (https://beattheheat.asia/solutions/#nonphysical_school_heat_operations).
+
 - Guide: Learning Interrupted: global snapshot of climate-related school disruptions (UNICEF, 2026) https://www.unicef.org/reports/learning-interrupted
 
 ### Cool nights and support
@@ -1871,6 +1901,8 @@ Cooling centres open at night, shaded and ventilated homes, and mental-health su
 Cuts the link: Sleepless hot nights → Mental health suffers. Who can act: City and local governments, Health authorities, Community and civil society groups.
 
 Could help interrupt: The sleepless-nights loop
+
+Watch for: No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: Efficient BLDC ceiling fans (https://beattheheat.asia/solutions/#active_bldc_ceiling_fan); Efficient DC table/pedestal fans, including solar-home-system operation (https://beattheheat.asia/solutions/#active_dc_table_pedestal_fan); Coordinated fans and higher-setpoint air conditioning (https://beattheheat.asia/solutions/#active_fan_assisted_ac_control); Building energy and environmental sustainability codes (https://beattheheat.asia/solutions/#system_building_energy_codes); Indoor temperature and humidity monitoring linked to an action protocol (https://beattheheat.asia/solutions/#system_indoor_heat_monitoring_action); Climate-responsive street orientation and canyon geometry (https://beattheheat.asia/solutions/#passive_street_geometry); Night-time and round-the-clock outreach with heat escalation (https://beattheheat.asia/solutions/#nonphysical_night_outreach); Consent-based registers and check-ins for isolated people (https://beattheheat.asia/solutions/#nonphysical_isolated_people_registers).
 
 - Guide: How summer heat affects health, and how to keep cool, including cooling homes at night (WHO Regional Office for Europe, 2025) https://www.who.int/europe/news/item/23-06-2025-how-summer-heat-impacts-health-and-how-to--keepcool
 
@@ -1885,6 +1917,8 @@ Cuts the link: Heat deaths → Heat deaths under-recorded. Who can act: Health a
 Could help interrupt: The invisible-deaths loop
 
 In practice: Timor-Leste's 2026 WHO climate and health profile shows heat-related deaths and illness as not specified, rather than as zero, which keeps the gap visible.
+
+Watch for: No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: Timely heat-illness and death surveillance (https://beattheheat.asia/solutions/#nonphysical_heat_illness_surveillance); All-cause and excess-mortality analysis for heat attribution (https://beattheheat.asia/solutions/#nonphysical_excess_mortality); Heat-death investigation and consistent certification (https://beattheheat.asia/solutions/#nonphysical_heat_death_certification).
 
 - Guide: Autopsy findings in heat-related deaths: guidance for recording heat as a cause (National Centre for Disease Control, India, in the GHHIN resource library) https://heathealth.info/resources/autopsy-findings-in-heat-related-deaths/
 
@@ -1924,6 +1958,8 @@ Could help interrupt: The reactive-spending loop, The protection-gap loop
 
 In practice: Since August 2026, India’s disaster response funds can pay for heatwave relief; preparing for heat is still paid for separately. Since September 2024, states may also use their disaster mitigation funds for heatwave projects, and Kerala gave each district collector ₹1 crore for heat protection such as drinking water kiosks and cooling centres. In Nepal, Madhesh Province and five municipalities committed 5% of sectoral budgets to adaptation and disaster risk reduction, with support from Practical Action and Mercy Corps. In Bangkok, a 2026 financing strategy with UNDP costs the city’s heat plan at about THB 146 million to set up and THB 10.8 million a year to run, and proposes climate budgeting so that adaptation spending can be identified and reported.
 
+Watch for: No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: District cooling networks (https://beattheheat.asia/solutions/#system_district_cooling); Cooling as a Service contracts (https://beattheheat.asia/solutions/#system_cooling_as_service); Solar-PV-supported compressor air conditioning (https://beattheheat.asia/solutions/#active_pv_powered_ac); Ice thermal storage for cooling (https://beattheheat.asia/solutions/#system_ice_thermal_storage); Stratified chilled-water thermal storage (https://beattheheat.asia/solutions/#system_chilled_water_storage); Solar-thermal absorption cooling (https://beattheheat.asia/solutions/#active_solar_thermal_absorption); Demand response and scheduled flexible loads to relieve heat-period peaks (https://beattheheat.asia/solutions/#system_demand_flexibility); Heatwave grid-readiness planning and emergency resource coordination (https://beattheheat.asia/solutions/#system_heatwave_grid_readiness); Mechanically cooled worker rest shelter (https://beattheheat.asia/solutions/#active_cooled_worker_rest_shelter); Public air-conditioned cooling centre or shared refuge (https://beattheheat.asia/solutions/#active_public_cooling_centre); National cooling action plans and cross-sector implementation roadmaps (https://beattheheat.asia/solutions/#system_national_cooling_action_plans); Demand aggregation and bulk procurement of efficient cooling (https://beattheheat.asia/solutions/#system_bulk_procurement); Heat action plans with a seasonal responsibility matrix (https://beattheheat.asia/solutions/#nonphysical_heat_action_plan); Accountable heat officer or cross-departmental coordinator (https://beattheheat.asia/solutions/#nonphysical_heat_coordinator); Independent service audits and corrective-action review (https://beattheheat.asia/solutions/#nonphysical_independent_service_audit); Dedicated and traceable heat operating budgets (https://beattheheat.asia/solutions/#nonphysical_dedicated_heat_budgets); Recognise heat in disaster-funding rules and eligibility (https://beattheheat.asia/solutions/#nonphysical_disaster_law_fund_access); Community maintenance arrangements backed by public/service support (https://beattheheat.asia/solutions/#nonphysical_community_maintenance); Procure and verify an operating protection service (https://beattheheat.asia/solutions/#nonphysical_service_procurement).
+
 - Guide: Finding the Finance: a guide to identifying centrally sponsored schemes to fund heat resilience (Centre for Policy Research, India) https://cprindia.org/workingpapers/finding-the-finance-a-guide-to-identifying-centrally-sponsored-schemes-to-fund-heat-resilience-solutions/
 
 - Guide: How is India adapting to heatwaves? An assessment of 37 heat action plans (Centre for Policy Research, India, 2023) https://cprindia.org/briefsreports/how-is-india-adapting-to-heatwaves-an-assessment-of-heat-action-plans-with-insights-for-transformative-climate-action/
@@ -1940,6 +1976,8 @@ Could help interrupt: The reactive-spending loop
 
 In practice: On 21 April 2024, with forecasts above 38 °C, the Bangladesh Red Crescent Society activated its heatwave early action protocol for Dhaka: warnings, drinking water, cooling stations and cash grants, with about CHF 500,000 from the IFRC to reach some 124,000 people. WHO and WMO estimate that bringing heat-health warning systems to the countries that lack them could prevent nearly 100,000 deaths a year.
 
+Watch for: No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: Demand response and scheduled flexible loads to relieve heat-period peaks (https://beattheheat.asia/solutions/#system_demand_flexibility); Heatwave grid-readiness planning and emergency resource coordination (https://beattheheat.asia/solutions/#system_heatwave_grid_readiness); Worksite WBGT monitoring linked to heat protection (https://beattheheat.asia/solutions/#system_worksite_wbgt_action); Mobile shaded rest shelters for agricultural workers (https://beattheheat.asia/solutions/#passive_mobile_farmworker_shade); Locally calibrated impact-based heat-warning triggers (https://beattheheat.asia/solutions/#nonphysical_impact_based_warning); Warning delivery without a smartphone (https://beattheheat.asia/solutions/#nonphysical_offline_warning); Pre-season drills and operational handovers (https://beattheheat.asia/solutions/#nonphysical_readiness_drills); Scale up existing social protection for heat risk (https://beattheheat.asia/solutions/#nonphysical_shock_responsive_social_protection); Pre-agreed heat anticipatory action and forecast finance (https://beattheheat.asia/solutions/#nonphysical_forecast_based_finance); Pooled pre-arranged finance for heat action (https://beattheheat.asia/solutions/#nonphysical_pooled_risk_finance).
+
 - Guide: Understanding the global landscape of heat early warning systems (with case studies from Bangladesh, Nepal, Pakistan, the Philippines and Vietnam) (IFRC, Practical Action and the Red Cross Red Crescent Climate Centre, for the Zurich Climate Resilience Alliance, 2026) https://www.preventionweb.net/publication/documents-and-publications/understanding-global-landscape-heat-early-warning-systems
 
 - Guide: Early warning systems: resources (Zurich Climate Resilience Alliance) https://zcralliance.org/resources-ews/
@@ -1955,6 +1993,8 @@ Cuts the link: Loan repayments slip → Borrowing costs rise. Who can act: Banks
 Could help interrupt: The heat credit squeeze
 
 In practice: India’s banks can already reschedule loans and pause repayments in areas hit by notified natural calamities, under a 2018 Reserve Bank of India direction. India added heatwaves to its notified calamities in 2026; whether that relief now reaches heat-hit borrowers is worth asking your bank. Southeast Asia has the same machinery for floods and storms. In the Philippines, banks in areas under a state of calamity can give borrowers up to six months’ grace with no penalties. Indonesia’s regulator let banks restructure Rp12.58 trillion of loans for 237,083 borrowers after the 2025 Sumatra floods, and Vietnam let lenders reschedule debts hit by Typhoon Yagi until 2027. None of these rules yet names heat as a trigger.
+
+Watch for: No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: Shared solar-powered food cold rooms (https://beattheheat.asia/solutions/#active_solar_community_cold_room); On-bill financing and tariff-based cost recovery for efficient cooling (https://beattheheat.asia/solutions/#system_on_bill_finance); Heat-relevant housing and cooling credit with technical appraisal (https://beattheheat.asia/solutions/#nonphysical_heat_smart_lending).
 
 - Guide: Master Direction: Relief measures by banks in areas affected by natural calamities (Reserve Bank of India, 2018) https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10478
 
@@ -1974,6 +2014,8 @@ Could help interrupt: The protection-gap loop
 
 In practice: Regional risk pools such as the African Risk Capacity and the Caribbean’s CCRIF share disaster risk across countries.
 
+Watch for: No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: Parametric heat insurance for income shocks (https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance); Pooled pre-arranged finance for heat action (https://beattheheat.asia/solutions/#nonphysical_pooled_risk_finance); A fallback funding layer when an index misses real harm (https://beattheheat.asia/solutions/#nonphysical_basis_risk_fallback); Targeted premium support and renewal finance (https://beattheheat.asia/solutions/#nonphysical_premium_support).
+
 - Guide: Scaling Parametric Insurance in Asia: regulation, design, basis risk and why pilots stall (Global Asia Insurance Partnership, 2026) https://www.gaip.global/publications/scaling-parametric-insurance-in-asia/
 
 - Guide: Global Shield against Climate Risks in Pakistan: pre-arranged finance for climate shocks (UNDP) https://www.undp.org/pakistan/projects/global-shield-against-climate-risks
@@ -1986,6 +2028,8 @@ Cuts the link: Risks in pregnancy → Babies and young children at risk. Who can
 
 In practice: Tamil Nadu’s heat strategy proposes screening for heat risk in the check-ups of the state’s pregnancy scheme.
 
+Watch for: No side effect is documented for this action itself in the sources read so far.
+
 - Guide: Protecting maternal, newborn and child health from the impacts of climate change: a call for action (WHO, UNICEF and UNFPA, 2023) https://www.who.int/publications/i/item/9789240085350
 
 - Guide: Heat and Pregnancy: Guidance for Healthcare Providers and Community Health Workers (Ministry of Health and Family Welfare and UNFPA India, 2026) https://india.unfpa.org/en/publications/heat-and-pregnancy-guidance-healthcare-providers-and-community-health-workers
@@ -1996,6 +2040,8 @@ Heat plans that include mental health: support that reaches farm households afte
 
 Cuts the link: Mental health suffers → Suicides rise. Who can act: Health authorities, National governments, Community and civil society groups.
 
+Watch for: No side effect is documented for this action itself in the sources read so far.
+
 - Guide: Mental health and climate change: policy brief (World Health Organization, 2022) https://www.who.int/publications/i/item/9789240045125
 
 ### Violence prevention in heat planning
@@ -2004,6 +2050,8 @@ Helplines, shelters and women’s groups included in heat plans and kept open in
 
 Cuts the link: Lost work hours and wages → Violence against women rises. Who can act: Community and civil society groups, National governments, Health authorities.
 
+Watch for: No side effect is documented for this action itself in the sources read so far.
+
 ### Safe water and rehydration for young children
 
 Safe drinking water, handwashing and oral rehydration salts in place before the hot months, carried to families by clinics and community health workers.
@@ -2011,6 +2059,8 @@ Safe drinking water, handwashing and oral rehydration salts in place before the 
 Cuts the link: Sanitation and hygiene fail → Diarrhoea in young children. Who can act: Water authorities, Health authorities, Community and civil society groups.
 
 In practice: In 2024, Bangladesh's Directorate General of Health Services launched national guidance to protect children and pregnant women from heat, built with UNICEF.
+
+Watch for: No side effect is documented for this action itself in the sources read so far.
 
 ### Efficient air conditioners within reach
 
@@ -2384,7 +2434,7 @@ Key caution: Put the shade where people actually stand, at the hours they wait.
 
 - Trees where queues form: Canopy over the places people wait every day. Keeps working with: Root space, water and three years of care. Avoid: Planting where the queue isn’t. Rough cost: about US$21–US$84 per tree, with 2–3 years’ care (₹2,000–₹8,000 at Indian prices, converted at ₹95 per US dollar, mid-2026; planning estimate, medium confidence)
 
-- Shorter waits: Appointment slots, token systems and timed services so fewer people stand in the sun at midday. Keeps working with: Agreement from the clinic, office or transport operator. Avoid: Assuming shade is the only answer. Rough cost: No range solid enough to share: get local quotes.
+- Shorter waits: Appointment slots, token systems and timed services so fewer people stand in the sun at midday. Keeps working with: Agreement from the clinic, office or transport operator. Avoid: Assuming shade is the only option. Rough cost: No range solid enough to share: get local quotes.
 
 Measuring how hot people actually feel on summer days in Tempe, Arizona, researchers found shade from buildings cooled most by day, then trees, then light structures such as sails. Air temperature barely differed between them, and every kind of shade held heat after sunset. (Middel et al., 50 Grades of Shade, Bulletin of the American Meteorological Society, https://par.nsf.gov/biblio/10230332-grades-shade)
 
@@ -8101,7 +8151,7 @@ Women make up most of the garment workforce in many producing countries. Some di
 In the laboratory simulation, the cooling options lowered core temperature in men more often than in women: women's core temperature fell only with air conditioning. The tasks differed by design (men ironed, women sewed) and the participants were healthy volunteers, so the result points to a question for real factories, not a settled difference.
 - What the body brings: Body size, fitness, acclimatisation, age and health all shape heat tolerance, and individuals differ widely. Occupational guidance notes that women tend to sweat less than men of the same fitness, size and acclimatisation, and that differences in heat tolerance narrow once those are taken into account. Physiology is one part; the arrangements below are often the larger one.
 - Tasks and authority: Women are often concentrated in seated, target-paced sewing and finishing work, and less often in supervisory roles that decide when lines pause, who rests and where fans go. Ask who holds those decisions.
-- Targets, piece rates and attendance bonuses: Where pay depends on pieces completed or on a perfect attendance record, a break or a sick day costs money. In a study at two garment factories in Dhaka, quota pressures restricted workers' use of drinking water. Protection that ignores this may exist on paper and go unused.
+- Targets, piece rates and attendance bonuses: Where pay depends on pieces completed or on a perfect attendance record, a break or a sick day costs money. In a study at two garment factories in Dhaka, quota pressures restricted workers' use of drinking water. Protection that leaves this out may exist on paper and go unused.
 - Water and toilets: People drink less when toilets are far, dirty, unsafe or require permission. Water and toilets belong in the same plan, measured in walking minutes and in whether people actually use them.
 - Pregnancy and breastfeeding: Occupational health guidance links a pregnant worker's core temperature rising above 38 °C to risks for the fetus, and suggests doing tasks earlier in the day or in cooler places, with work-rest cycles. Evidence in humans of harm to the developing baby is not conclusive, so this guidance is precautionary. Pregnant and breastfeeding workers need reliable access to drinking water. The response is an individual assessment with the worker and her health provider, adjusted tasks, timing or location, and protected earnings, not exclusion from work by default.
 - Lactation: Where the ILO Maternity Protection Convention (No. 183) is ratified, it gives a right to daily breaks or reduced hours to breastfeed, counted as working time and paid. A clean, private, cool place to express milk and store it is part of that.
@@ -10851,7 +10901,7 @@ Public schemes that could cushion a household through a hot season, in 6 countri
 
 https://beattheheat.asia/growing/
 
-See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 163 changes are recorded since 23 October 2026, 10 of them corrections or revised interpretations and 19 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
+See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 164 changes are recorded since 23 October 2026, 10 of them corrections or revised interpretations and 19 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
 
 ### How the work behind the commons grew
 
@@ -10866,6 +10916,8 @@ Dated by the publication date of the work Common Shade draws on (1166 of 1999 wo
 - 2026 so far: 259 works published (152 with a known month), 1166 in all by the end of the period. Financing: 230; Institutions and plans: 136; Practical measures: 260; Experience: 109; Evidence: 431.
 
 ### Changes, newest first
+
+- Connection documented: Company giving rules for heat, as open data, through the partner API and on paper by country. Added 10 December 2026 · Connection added 10 December 2026. Why it matters (our reading): The checked lines on CSR rules in seven countries are now one open file, an API route and a tool for AI assistants, each keeping 'not found in the sources read' apart from 'no', and each country prints on two pages with its four common questions. A logged scan of two indexes found no study of company money and heat protection together, so the open question stays open. Places: South and Southeast Asia. Review: The open file holds only shown lines with checked sources; the API and MCP answers are tested; the country sheets are checked for their common questions and the not-advice note; draft translations stay off the site.. Next: Print a country https://beattheheat.asia/print/. What it took to add this: The question: Can a city team, a CSR team or an AI assistant read the CSR rules for one country without the page? 39 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 26 confirmed, and 13 could not be (6 blocked automated reading, 5 did not respond, 2 did not show the expected text). Still open: When company CSR money pays for heat protection, does anyone keep it running once the CSR period ends?
 
 - Evidence added: CSR rules read from more primary texts, with four common questions answered country by country. Added 10 December 2026 · Evidence added 10 December 2026. Why it matters (our reading): Primary texts and close readings in all seven countries add lines on staff costs, multi-year projects, working through a government body or a city, and park upkeep. Each country now answers four common questions only from checked lines, and says "Not found in the sources read" where none does. Places: South and Southeast Asia. Review: Lines show only when their terms were found. A probe found inside an unrelated word or a site menu was read and set aside; no text read names heat as a hazard to people. One Philippine line was corrected.. Next: Read the four common questions https://beattheheat.asia/understand/csr/#countries. What it took to add this: The question: Can CSR money pay running costs, go through a government body, pay staff, or cover several years, in each country? 39 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 26 confirmed, and 13 could not be (6 blocked automated reading, 5 did not respond, 2 did not show the expected text). Still open: The scanned official texts that opened with no words found.
 
@@ -11209,7 +11261,7 @@ Overview, by the furthest step each deliverable has evidence for: Announced 13 (
 
 Evidence states: Checked against an original source; Reported by secondary sources; original not checked; Not verified: no source passed a content check.
 
-How records are kept: One canonical record per initiative, with stable identifiers for each record, deliverable and milestone; later developments are added to the same record, and nothing inconvenient is deleted. A commitment is tracked deliverable by deliverable. Funding announced, committed, paid out and spent are separate steps, as are a rule's adoption, the date it takes effect, and evidence that it is applied. Each milestone names its sources and what each one establishes. Whether it is confirmed comes from the site's source check (data/inbox/*/link-check.json): a page that merely opens is not evidence, and a secondary report is shown as reported until the original is checked. An evaluation is recorded with its findings, positive, mixed or negative, and is not treated as proof of cause. Interpretation is labelled as Common Shade's reading and kept apart from what sources say. Broad climate or health funding is never shown as money for heat unless the source says so. Maintenance: node tools/signals-review.js lists records due for review and what each source's check found, and turns a proposed milestone into a record only with its evidence. Nothing is published without review.
+How records are kept: One canonical record per initiative, with stable identifiers for each record, deliverable and milestone; later developments are added to the same record, and nothing inconvenient is deleted. A commitment is tracked deliverable by deliverable. Funding announced, committed, paid out and spent are separate steps, as are a rule's adoption, the date it takes effect, and evidence that it is applied. Each milestone names its sources and what each one establishes. Whether it is confirmed comes from the site's source check (data/inbox/*/link-check.json): a page that only opens is not evidence, and a secondary report is shown as reported until the original is checked. An evaluation is recorded with its findings, positive, mixed or negative, and is not treated as proof of cause. Interpretation is labelled as Common Shade's reading and kept apart from what sources say. Broad climate or health funding is never shown as money for heat unless the source says so. Maintenance: node tools/signals-review.js lists records due for review and what each source's check found, and turns a proposed milestone into a record only with its evidence. Nothing is published without review.
 
 ### El Niño watch: implications for Asia's next hot season
 
@@ -11830,7 +11882,7 @@ Status rules: application status (upcoming, open, deadline day, rolling, closed,
 - IKI Small Grants: eighth call (GIZ; Grant call; Grant). Local climate and biodiversity projects by non-profit organisations in ODA-eligible countries. Status: Open; Verified. Deadline: No deadline published. Funding: EUR 60,000 to EUR 200,000 per award. Who can apply: Sub-national, national and regional non-profit organisations in ODA-eligible countries.. https://iki-small-grants.de/
 - Horizon Europe: integrating climate-related exposures into the human exposome (HORIZON-HLTH-2027-01-ENVHLTH-02) (European Commission; Grant call; Grant). Research on climate-related exposures and how the human exposome changes with climate change. Status: Upcoming; Conflicting information. Deadline: No deadline published. Funding: Not published. Who can apply: Consortia; international cooperation is encouraged. Whether a partner from a given Asian country receives EU funding depends on Horizon Europe's country list.. https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-ENVHLTH-02
 - GCF Readiness support: proposals accepted at any time, recommended by 31 March 2027 (Green Climate Fund; Readiness support window; Grant). Readiness support for national institutions, country programming and direct access entities; submissions may be made at any time during the Readiness Strategy 2024 to 2027. Status: Rolling; Verified. Deadline: 31 March 2027 (cut-off time not published). Funding: Not published. Who can apply: National Designated Authorities, or entities they nominate; not open to other organisations directly.. https://www.greenclimate.fund/readiness
-- Nexa Lighthouse: Transition to Scale funding for climate and health innovation in Asia and the Pacific (Grand Challenges Canada; Grant call; Grant, debt or equity). Funds proven innovations that help local health actors turn climate-risk signals into timely action, for hazards including extreme heat. Status: Closed; Verified. Deadline: 8 December 2026, 14:00 ET. Funding: USD 250,000 to USD 2,000,000 per award. Who can apply: Applicants incorporated and implementing in countries across Asia and the Pacific; the full list of eligible countries is in Appendix B of the funding opportunity.. https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/
+- Nexa Lighthouse: Transition to Scale funding for climate and health innovation in Asia and the Pacific (Grand Challenges Canada; Grant call; Grant, debt or equity). Funds innovations ready to move to scale, as the call describes them, that help local health actors turn climate-risk signals into timely action, for hazards including extreme heat. Status: Closed; Verified. Deadline: 8 December 2026, 14:00 ET. Funding: USD 250,000 to USD 2,000,000 per award. Who can apply: Applicants incorporated and implementing in countries across Asia and the Pacific; the full list of eligible countries is in Appendix B of the funding opportunity.. https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/
 - ILO request for quotation: desk review and evidence mapping of occupational exposure to excessive heat in Thailand (International Labour Organization; Request for quotation; Contract (procurement, not a grant)). Desk review and evidence mapping of occupational exposure to excessive heat and its impacts on workers' safety and health in Thailand. Status: Closed; Verified. Deadline: 2 November 2026, 17:00 GMT+1. Funding: Not published. Who can apply: Suppliers responding through the UN Global Marketplace.. https://www.ungm.org/Public/Notice/317698
 - Commonwealth Foundation open grants call 2026 to 2027 (Commonwealth Foundation; Grant call; Grant). Grants to civil society organisations and collectives; climate and environmental justice is one of three priorities. Status: Closed; Verified. Deadline: 26 October 2026, 13:00 GMT. Funding: Not published. Who can apply: Not-for-profit organisations and collectives registered in eligible Commonwealth member countries.. https://commonwealthfoundation.com/grants/annual/
 - Global EbA Fund: small-size grants, eighth call (IUCN; Grant call; Grant). Ecosystem-based adaptation projects. Status: Closed; Verified. Deadline: 26 October 2026 (cut-off time not published). Funding: Up to USD 250,000 per award. Who can apply: Organisations as the call defined, with a focus on the least developed countries and small island states.. https://iucn.org/news/202608/iucn-and-unep-offering-usd75-million-grants-ecosystem-based-adaptation-projects
@@ -12646,7 +12698,7 @@ Key messages:
 - People suffer and die in the heat unnecessarily, and the health risk to populations and the vulnerability of communities often go unrecognised.
 - With further warming, the limits of what the human body can tolerate in heat will be reached regularly.
 How heat harms the body:
-- Heart and blood-vessel illness of every kind is the main cause of death during heatwaves, which puts any densely populated place at risk when extreme heat arrives.
+- The review describes heart and blood-vessel illness of every kind as the main cause of death during heatwaves, which puts any densely populated place at risk when extreme heat arrives.
 - Sweating without enough water strains the heart and can injure the kidneys. Repeated dehydration can lead to chronic kidney disease, a concern for outdoor workers in India, Mesoamerica and other regions.
 - Harm from heat does not always end when the heat does: after a severe heat injury, damage to thinking and to organs can last for years, and the person can carry a two to three times greater risk of death for decades.
 - Heat is also linked to adverse pregnancy outcomes and to poorer motor and thinking performance.
@@ -13898,7 +13950,7 @@ Cover and products already working:
 Where capital is moving:
 - Is the money reaching shared cooling and cold chains, or only room air conditioners? (Why ask this: District cooling, IFC and Tabreed Asia: IFC's project record describes an equity investment of US$25 million for a 25% stake in a district cooling company, to deploy around 90,000 refrigeration tons of cooling in India and other Asian markets.) [for: An investor or fund]
 - Are guarantees or blended finance bringing adaptation money in, and for whom? (Why ask this: Guarantees, ADB IF-CAP: For every $1 of guarantees, ADB says it can accelerate up to $5 of climate finance, for mitigation and adaptation.) [for: An investor or fund]
-- For farm and rural cooling, is the technology proven in this market? (Why ask this: For off-grid farm and rural cooling, the World Bank's energy programme notes that some technologies are still emerging and unproven in many markets, and points to working capital finance for suppliers among the ways to reach small farmers.) [for: An investor or fund, A bank or lender]
+- For farm and rural cooling, has the technology been shown to work in this market? (Why ask this: For off-grid farm and rural cooling, the World Bank's energy programme notes that some technologies are still emerging and unproven in many markets, and points to working capital finance for suppliers among the ways to reach small farmers.) [for: An investor or fund, A bank or lender]
 
 Choose a cooling tier for a place (https://beattheheat.asia/understand/cooling-trap/#choose-tier): Choose a place and how reliable its power is. The three tiers come back in the order the cooling trap reads them, passive first, each with questions to ask before anything is bought.
 Choices. The place: A home in an informal settlement; Another home; A workplace: factory, shop or workshop; A public building: school, clinic or hospital. Its power: Power is mostly steady; Power cuts are common.
@@ -13946,7 +13998,7 @@ After harvest: storage and cold chains:
 - How much is lost after harvest, and is there storage near the farm? (Why ask this: Cold chains, Food lost after harvest: India loses about Rs. 1.53 trillion (USD 18.5 billion) of food after harvest every year, a national survey cited by ICRIER estimates.) [for: Wheat, Rice, Pulses]
 - From the checked document: Cold chains, Packhouses near farms: India recorded 249 packhouses in 2015, the National Centre for Cold Chain Development notes, against far larger bulk storage built for a few crops. [for: Wheat, Rice, Pulses]
 - How far is the nearest chilling or packhouse, and how much can it take in a day? (Why ask this: A net zero packhouse planned with the Mithila dairy union in Bihar is designed to handle 40 MT a day in two 8-hour shifts.) [for: Milk]
-- What would off-grid cold storage cost here, and is it proven in this market? (Why ask this: Off-grid solar refrigerators larger than 400 litres cost about US$1,240–3,800, and some off-grid cold-chain technologies are still emerging and unproven in many markets, the World Bank's energy programme notes.) [for: Milk, Eggs and chicken, Fish]
+- What would off-grid cold storage cost here, and has it been shown to work in this market? (Why ask this: Off-grid solar refrigerators larger than 400 litres cost about US$1,240–3,800, and some off-grid cold-chain technologies are still emerging and unproven in many markets, the World Bank's energy programme notes.) [for: Milk, Eggs and chicken, Fish]
 - Does the state have a cold-chain policy, and does it reach small farms? (Why ask this: Haryana adopted its first cold-chain development policy, and a proposed USD 320 million risk-sharing facility with SIDBI would support cold chains and packhouses, UNEP's Cool Coalition reports.) [for: every choice]
 Market and prices:
 - Is the price of this food read against temperature? The study cited here reads vegetable prices. (Why ask this: A one-unit increase in temperature deviation adds 2.60 to the momentum of India's vegetable prices, against 0.07 for rainfall, an RBI Bulletin study estimates.) [for: every choice]
@@ -14017,7 +14069,7 @@ Choices. Who you are: A city or state official; A health department or health wo
 Not advice: The findings are the report's, in its own frame and with its limits. The questions are Common Shade's suggestions for a meeting. Nothing here is policy, legal, medical or investment advice.
 Findings, in the report's frame:
 - From the checked document: Excess deaths and many heat-related health risks are preventable, the authors write, with better preparedness and less exposure. [for: every choice]
-- From the checked document: Heart and blood-vessel illness of every kind is the main cause of death during heatwaves, which puts any densely populated place at risk when extreme heat arrives. [for: A health department or health worker, A city or state official]
+- From the checked document: The review describes heart and blood-vessel illness of every kind as the main cause of death during heatwaves, which puts any densely populated place at risk when extreme heat arrives. [for: A health department or health worker, A city or state official]
 - From the checked document: Workers who keep a fixed pace set by someone else, or are paid by the piece, face more heat strain than workers free to set their own pace. [for: A union, NGO or community group, A finance ministry, funder or investor]
 - From the checked document: The urban heat island grows stronger at night, when heat stored in the day is released, and with the size and density of a city. [for: A city or state official]
 Questions to bring:
@@ -15192,7 +15244,7 @@ What we have restates the limits the cited studies give themselves; what could a
 
 - Where rest in heat is paid, do workers take more of it than where it is not? [open; open 2026-12-07] What we have: Laws and guidance; few studies of the rest workers actually take. What could answer it: Compare rest taken during heat alerts in workplaces with and without paid rest. Scale: Two countries, one hot season
 
-- When company CSR money pays for heat protection, does anyone keep it running once the CSR period ends? [open; open 2026-12-09] What we have: Rules on what CSR can fund; few published accounts of what happens to the protection afterwards. What could answer it: Follow a set of CSR-funded water points, shade or cooling spaces for two hot seasons after the money ends. Scale: One district, two hot seasons
+- When company CSR money pays for heat protection, does anyone keep it running once the CSR period ends? [open; open 2026-12-09; open 2026-12-10] What we have: Rules on what CSR can fund; few published accounts of what happens to the protection afterwards. What could answer it: Follow a set of CSR-funded water points, shade or cooling spaces for two hot seasons after the money ends. Scale: One district, two hot seasons
 
 ## Heat Tool Finder
 
@@ -15346,6 +15398,6 @@ Worth doing: Cite the original source of a figure as well as Common Shade. Pass 
 
 Please avoid: Presenting an illustrative number as measured. Illustrative figures are labelled illustrative. Reading an official plan, scheme or rule as proof that it worked. A rule on paper is not yet a result. Presenting a projection as a fact. Projections are labelled inferred. Ranking countries, cities or organisations from this site. It never does, and listing an organisation implies no partnership, affiliation or endorsement. Reading a signal's rung on the ladder as a score of how well an institution performs. The ladder records how far a signal has got. Inventing a statistic, study or link. If a figure is not here, say so, and look for it at its source.
 
-Partner API and MCP server (prepared, not yet live): A read-only partner API and remote MCP server over the same data as the site: no key, no account, nothing stored about what is asked. Tools: get_city_heat_profile, search_solutions, get_vicious_cycles, search_indian_haps, get_signals, get_underwriter_basis_risk, get_practical_actions, search_aidmi_corpus, search_finance_sources, search_system_lens_sources, get_city_water_pulse, list_city_water_pulse, get_country_scaffold. Credit Common Shade (beattheheat.asia), CC BY 4.0, and link the record's url. Cite a figure's original source too. No key is needed. Please keep to a few requests a second and reuse answers for an hour: responses say they may be cached that long.
+Partner API and MCP server (prepared, not yet live): A read-only partner API and remote MCP server over the same data as the site: no key, no account, nothing stored about what is asked. Tools: get_city_heat_profile, search_solutions, get_vicious_cycles, search_indian_haps, get_signals, get_underwriter_basis_risk, get_practical_actions, search_aidmi_corpus, search_finance_sources, search_system_lens_sources, get_city_water_pulse, list_city_water_pulse, get_country_scaffold, get_csr_rules. Credit Common Shade (beattheheat.asia), CC BY 4.0, and link the record's url. Cite a figure's original source too. No key is needed. Please keep to a few requests a second and reuse answers for an hour: responses say they may be cached that long.
 
 The record in full: https://beattheheat.asia/for-ai.json (structured) and https://beattheheat.asia/for-ai.txt (plain text).

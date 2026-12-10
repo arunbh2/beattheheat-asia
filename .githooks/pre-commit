@@ -1,0 +1,4 @@
+#!/bin/sh
+# Common Shade: refuse a commit whose built output breaks editorial neutrality.
+# Turn it on once per clone with: git config core.hooksPath .githooks
+exec npm run --silent lint:editorial

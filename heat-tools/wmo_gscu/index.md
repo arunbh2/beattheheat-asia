@@ -1,7 +1,7 @@
 ---
 title: "WMO Global Seasonal Climate Update: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/wmo_gscu/
-updated: 2026-10-01
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Prepare for El Niño and seasonal risk. Multi-model global probabilities for tem
 
 Suits: City and district teams, NGOs and community groups, Health workers and agencies, Funders.
 
-## What you need to provide
+## What it asks of you
 
 - Read the edition for the three months you plan for.
 

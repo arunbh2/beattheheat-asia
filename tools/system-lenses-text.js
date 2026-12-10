@@ -49,7 +49,7 @@ const TIERS = {
 const TIER_SHORT = F.TIER_SHORT;
 const READ = {
   h: "How to read these pages",
-  body: "Each line rests on one document, named beside it with its kind: official documents, multilateral or research-network reports, and independent research. A figure stays in the document's own frame: a projection is not a measurement, a trial is not a programme, and a company's own figure is marked as its own. A line appears only where the document's own words were found. A document that does not mention heat is not a sign that an institution ignores it.",
+  body: "Each line rests on one document, named beside it with its kind: official documents, multilateral or research-network reports, and independent research. A figure stays in the document's own frame: a projection is not a measurement, a trial is not a programme, and a company's own figure is marked as its own. A line appears only where the document's own words were found. A document that does not mention heat does not show how an institution weighs heat.",
   advice: "These pages read published documents for understanding. They are not agronomic, veterinary, engineering, medical or investment advice: a variety, a coating or a cooling system that worked in one place may not suit another, and local advice comes first.",
 };
 

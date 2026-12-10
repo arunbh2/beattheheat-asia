@@ -1,7 +1,7 @@
 ---
 title: "UMEP / SOLWEIG: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/solweig/
-updated: 2026-10-01
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Design cooler places. Examine how urban form and vegetation affect radiant heat 
 
 Suits: Designers and engineers, Researchers, City and district teams.
 
-## What you need to provide
+## What it asks of you
 
 - Urban geometry, location and meteorological inputs; QGIS/UMEP workflow.
 

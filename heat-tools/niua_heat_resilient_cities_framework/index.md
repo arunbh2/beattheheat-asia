@@ -1,7 +1,7 @@
 ---
 title: "Heat Resilient Cities Framework (NIUA Climate Centre for Cities): Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/niua_heat_resilient_cities_framework/
-updated: 2026-12-05
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Build a heat response; Design cooler places. A framework for Indian cities plann
 
 Suits: City and district teams.
 
-## What you need to provide
+## What it asks of you
 
 - Not documented on the page checked.
 

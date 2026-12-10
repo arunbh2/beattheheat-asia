@@ -1,7 +1,7 @@
 ---
 title: "How heat harms health, read for action: the two-page sheet | Common Shade two-page sheet"
 url: https://beattheheat.asia/print/heat-health-risks/
-updated: 2026-12-07
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -23,7 +23,7 @@ The first lines of the page, each with its source number. The page holds the res
 - Excess deaths and many heat-related health risks are preventable, the authors write, with better preparedness and less exposure. **[1]**
 - People suffer and die in the heat unnecessarily, and the health risk to populations and the vulnerability of communities often go unrecognised. **[2]**
 - With further warming, the limits of what the human body can tolerate in heat will be reached regularly. **[1]**
-- Heart and blood-vessel illness of every kind is the main cause of death during heatwaves, which puts any densely populated place at risk when extreme heat arrives. **[2]**
+- The review describes heart and blood-vessel illness of every kind as the main cause of death during heatwaves, which puts any densely populated place at risk when extreme heat arrives. **[2]**
 - Sweating without enough water strains the heart and can injure the kidneys. Repeated dehydration can lead to chronic kidney disease, a concern for outdoor workers in India, Mesoamerica and other regions. **[2]**
 - Harm from heat does not always end when the heat does: after a severe heat injury, damage to thinking and to organs can last for years, and the person can carry a two to three times greater risk of death for decades. **[2]**
 - Heat is also linked to adverse pregnancy outcomes and to poorer motor and thinking performance. **[1]**

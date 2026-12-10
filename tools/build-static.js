@@ -255,6 +255,12 @@ run=run||load("/scenes/stick.js?v="+v);run.then(function(){return load("/scenes/
 if(rm){b.hidden=true;}else{b.textContent="Play again";b.focus();requestAnimationFrame(function(){el.click();});}})
 .catch(function(){run=null;b.disabled=false;b.textContent=label;if(!box.querySelector("[role=status]")){var m=document.createElement("p");m.setAttribute("role","status");m.textContent="The drawing could not load. The watch-out above says what it shows.";box.appendChild(m);}});});});})();</script>`;
 // actions
+// symmetry: every action shows what to watch for. Where no side effect is documented for the action itself, it says so
+// and points to the linked solutions, whose cards record what could stop each (never copied across as the action's own).
+const NO_WATCH = { text: "No side effect is documented for this action itself in the sources read so far.", see: "What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions:", more: n => `and ${n} more in the solutions library` };
+const LEVER_SOLS = [["active", "active_solutions"], ["passive", "passive_solutions"], ["policy_and_finance", "policy_and_finance_solutions"]]
+  .flatMap(([f, k]) => JSON.parse(fs.readFileSync(path.join(ROOT, `research/2026-10/${f}_solutions.json`), "utf8"))[k]);
+const leverSols = id => LEVER_SOLS.filter(o => (o.levers || []).includes(id));
 {
   const p = PAGES[2], intro = `${D.LEVERS.length} actions that cut a link in one or more vicious cycles of extreme heat: who can take each one, how soon it works, examples from Asia and practical guides.`;
   let h = "", m = [`## ${p.title}`, intro];
@@ -265,11 +271,12 @@ if(rm){b.hidden=true;}else{b.textContent="Play again";b.focus();requestAnimation
       ${ls.length ? `<p><strong>Could help interrupt:</strong> ${ls.map(l => `<a href="/loops/#${l.id}">${esc(l.name)}</a>`).join(", ")}</p>` : ""}
       ${v.example ? `<p><strong>In practice:</strong> ${esc(v.example)}</p>${srcs(v.exampleSources)}` : ""}
       ${(v.watch || []).map(w => `<p><strong>Watch for:</strong> ${esc(w.text)}</p>${srcs(w.sources)}`).join("")}
+      ${(v.watch || []).length ? "" : `<p><strong>Watch for:</strong> ${esc(NO_WATCH.text)}${(x => x.length ? ` ${esc(NO_WATCH.see)} ${x.slice(0, 4).map(o => `<a href="/solutions/#${o.id}">${esc(o.name)}</a>`).join(", ")}${x.length > 4 ? ` ${esc(NO_WATCH.more(x.length - 4))}` : ""}.` : "")(leverSols(v.id))}</p>`}
       ${SCENE_AT[v.id] ? sceneFig(SCENE_AT[v.id]) : ""}
       ${(v.guides || []).length ? `<h3>Practical guides</h3><ul>${v.guides.map(g => `<li>${ext(g.url, g.title)} <span class="meta">${esc(g.by)}</span></li>`).join("")}</ul>` : ""}
       <p class="meta"><a href="/#break-${v.id}">See it on the map</a>${D.ORGANISATIONS.some(o => (o.levers || []).includes(v.id)) ? ` · <a href="/heat-network/?action=${v.id}">Who works on this</a>` : ""}</p>${require("./signals-context.js").leverLine(esc, v.id)}`;
     m.push(`### ${v.title}`, v.text, `Cuts the link: ${name(v.edge[0])} → ${name(v.edge[1])}. Who can act: ${who.join(", ")}.`, ls.length ? `Could help interrupt: ${ls.map(l => l.name).join(", ")}` : "",
-      v.example ? `In practice: ${v.example}` : "", ...(v.watch || []).map(w => `Watch for: ${w.text} (${w.sources.map(x => `${x.label}, ${x.url}`).join("; ")})`), SCENE_AT[v.id] ? `On the page: ${SCENE_AT[v.id].caption}` : "", ...(v.guides || []).map(g => `- Guide: ${g.title} (${g.by}) ${g.url}`));
+      v.example ? `In practice: ${v.example}` : "", ...(v.watch || []).map(w => `Watch for: ${w.text} (${w.sources.map(x => `${x.label}, ${x.url}`).join("; ")})`), (v.watch || []).length ? "" : `Watch for: ${NO_WATCH.text}${(x => x.length ? ` ${NO_WATCH.see} ${x.map(o => `${o.name} (${SITE}/solutions/#${o.id})`).join("; ")}.` : "")(leverSols(v.id))}`, SCENE_AT[v.id] ? `On the page: ${SCENE_AT[v.id].caption}` : "", ...(v.guides || []).map(g => `- Guide: ${g.title} (${g.by}) ${g.url}`));
   });
   if (D.LEVERS.some(v => SCENE_AT[v.id])) h += SCENE_JS;
   out[p.slug] = page(p, intro, h, [{ "@context": "https://schema.org", "@type": "ItemList", name: "Actions against extreme heat", numberOfItems: D.LEVERS.length,

@@ -8,7 +8,7 @@
 // (data/site/signals-checks.json, written by tools/signals-sync.js from data/inbox/*/link-check.json and the link checks).
 //   - checked against an original: an original source passed a content check for the terms the milestone rests on
 //   - reported: only secondary sources (news, legal updates, partner accounts) passed that content check
-//   - not verified: no source passed a content check; a page that merely opened is not evidence
+//   - not verified: no source passed a content check; a page that only opened is not evidence
 // Evidence at one step never implies the steps before it, an effective date passing never implies compliance, a published
 // evaluation never implies good results or proven impact, and missing evidence means not verified, never failed.
 "use strict";

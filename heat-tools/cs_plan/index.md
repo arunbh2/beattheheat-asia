@@ -1,7 +1,7 @@
 ---
 title: "Common Shade: Plan a response: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/cs_plan/
-updated: 2026-11-26
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -28,7 +28,7 @@ Build a heat response. Translate a protection idea into a practical team workboo
 
 Suits: City and district teams, NGOs and community groups, Health workers and agencies, Employers and workplaces, Funders.
 
-## What you need to provide
+## What it asks of you
 
 - People, actions, roles, payers, triggers and checks.
 

@@ -1,7 +1,7 @@
 ---
 title: "ASMC El Niño / La Niña status: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/asmc_enso/
-updated: 2026-11-26
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Prepare for El Niño and seasonal risk. Southeast Asia's regional centre's readi
 
 Suits: City and district teams, NGOs and community groups, Health workers and agencies, Funders.
 
-## What you need to provide
+## What it asks of you
 
 - Read the update date and the regional notes.
 

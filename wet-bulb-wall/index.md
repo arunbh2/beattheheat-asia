@@ -1,7 +1,7 @@
 ---
 title: "The wet-bulb wall"
 url: https://beattheheat.asia/wet-bulb-wall/
-updated: 2026-12-06
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -156,7 +156,7 @@ Words that are not interchangeable
 
 **Relative humidity**: How much water vapour the air holds, as a share of the most it could hold at that temperature.
 
-**Wet-bulb temperature**: The temperature air would cool to by evaporating water into it. It combines temperature and humidity, and equals air temperature when the air is saturated. This page calculates it; it ignores sun and wind.
+**Wet-bulb temperature**: The temperature air would cool to by evaporating water into it. It combines temperature and humidity, and equals air temperature when the air is saturated. This page calculates it; it leaves out sun and wind.
 
 **Wet-bulb globe temperature (WBGT)**: A workplace heat index that adds sun (radiant heat) and wind. It cannot be calculated from temperature and humidity alone, so this page does not show it. [Glossary: WBGT](https://beattheheat.asia/glossary/#wbgt).
 

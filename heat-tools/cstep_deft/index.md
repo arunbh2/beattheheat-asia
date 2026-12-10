@@ -1,7 +1,7 @@
 ---
 title: "DEFT: Ecosystem-based Adaptation Feasibility Tool (Bengaluru): Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/cstep_deft/
-updated: 2026-11-28
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Design cooler places; Decide where to focus. A GIS-based decision-support tool i
 
 Suits: City and district teams, Designers and engineers, Researchers.
 
-## What you need to provide
+## What it asks of you
 
 - Not yet public; the project describes hydrology, land use, biodiversity and socio-economic data, a household survey and an ecological survey.
 

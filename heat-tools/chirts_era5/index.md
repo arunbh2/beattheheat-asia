@@ -1,7 +1,7 @@
 ---
 title: "CHIRTS-ERA5 daily temperature and heat data: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/chirts_era5/
-updated: 2026-11-17
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Analyse heat exposure. Analyse recent and past daily heat across a quasi-global 
 
 Suits: Researchers, City and district teams.
 
-## What you need to provide
+## What it asks of you
 
 - Area, dates and variable; technical data workflow (GeoTIFF or NetCDF files).
 

@@ -365,7 +365,7 @@
         "name": "Shorter waits",
         "does": "Appointment slots, token systems and timed services so fewer people stand in the sun at midday.",
         "keeps": "Agreement from the clinic, office or transport operator.",
-        "avoid": "Assuming shade is the only answer.",
+        "avoid": "Assuming shade is the only option.",
         "cost": {
           "conf": "low"
         }

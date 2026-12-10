@@ -1,7 +1,7 @@
 ---
 title: "Common Shade: Intersections: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/cs_intersections/
-updated: 2026-10-01
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -28,7 +28,7 @@ Check who protection misses. Explore who a protection package may miss.
 
 Suits: NGOs and community groups, City and district teams, Health workers and agencies, Funders.
 
-## What you need to provide
+## What it asks of you
 
 - Choose protections and reconsider access barriers.
 

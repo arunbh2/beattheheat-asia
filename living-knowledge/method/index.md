@@ -1,7 +1,7 @@
 ---
 title: "Method and rights: Living Knowledge"
 url: https://beattheheat.asia/living-knowledge/method/
-updated: 2026-11-30
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -17,7 +17,7 @@ How this was researched, what the labels mean, and whose knowledge it is.
 
 Searches of Europe PMC (which covers PubMed), PMC, Frontiers journals and Crossref by domain and region, official pages from WHO, UNICEF, UNFPA and the World Bank, and the seed sources supplied with the brief. Every query, date and hit count is in the search log; every screening decision is recorded.
 
-A claim is published only when every word it rests on was found on its source by an automated check on GitHub. A practice is shown only when all its claims passed. A page that merely opened is not evidence.
+A claim is published only when every word it rests on was found on its source by an automated check on GitHub. A practice is shown only when all its claims passed. A page that only opened is not evidence.
 
 Open-access, English-language and biomedical sources are easier to find than others, so building, textile and craft knowledge is under-represented here.
 

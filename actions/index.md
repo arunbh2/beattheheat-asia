@@ -27,6 +27,8 @@ Cuts the link: Extreme heat → Nature and ecosystems. How soon it works: A deca
 
 Sources: [OECD Economics Department, Working Paper No. 1828, 2024](https://doi.org/10.1787/19d94638-en)
 
+**Watch for:** No side effect is documented for this action itself in the sources read so far.
+
 ### Practical guides
 
 - [AR6 Synthesis Report: Climate Change 2023](https://www.ipcc.ch/report/ar6/syr/) Intergovernmental Panel on Climate Change, 2023
@@ -46,6 +48,8 @@ Cuts the link: Cooling demand peaks → Emissions from cooling rise. How soon it
 
 Sources: [UNEP, reported by IISD: Kigali Amendment enters into force](https://sdg.iisd.org/news/kigali-amendment-enters-into-force-bringing-promise-of-reduced-global-warming/)
 
+**Watch for:** No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan), [Efficient DC table/pedestal fans, including solar-home-system operation](https://beattheheat.asia/solutions/#active_dc_table_pedestal_fan), [Coordinated fans and higher-setpoint air conditioning](https://beattheheat.asia/solutions/#active_fan_assisted_ac_control), [Powered direct evaporative air cooler](https://beattheheat.asia/solutions/#active_direct_evaporative_cooler) and 35 more in the solutions library.
+
 ### Practical guides
 
 - [India Cooling Action Plan](https://ozonecell.nic.in/home-page/resource-informations/reports-publications/india-cooling-action-plan/) Ministry of Environment, Forest and Climate Change, India, 2019
@@ -62,6 +66,8 @@ Cuts the link: Drying soils → Extreme heat. How soon it works: 1–3 years. Wh
 
 **Could help interrupt:** [The dry-soil loop](https://beattheheat.asia/loops/#soil)
 
+**Watch for:** No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: [Solar/hybrid pumping with water storage for resilient water service](https://beattheheat.asia/solutions/#system_water_power_resilience), [Retain or restore urban lakes and ponds with climate screening](https://beattheheat.asia/solutions/#passive_urban_waterbodies), [Blue-green river corridors and naturalised drainage landscapes](https://beattheheat.asia/solutions/#passive_bluegreen_corridors), [Permeable pavements retaining rainfall for evaporative surface cooling](https://beattheheat.asia/solutions/#passive_permeable_pavements) and 4 more in the solutions library.
+
 [See it on the map](https://beattheheat.asia/#break-soilwater) · [Who works on this](https://beattheheat.asia/heat-network/?action=soilwater)
 
 ## Cut black carbon
@@ -71,6 +77,8 @@ Cleaner stoves, engines and brick kilns and an end to open burning cut black car
 Cuts the link: Glacier and snow melt → Extreme heat. How soon it works: 1–3 years. Who can act: National governments, City and local governments. How to track it: Brick kilns and engines switched to cleaner technology.
 
 **Could help interrupt:** [The melting-ice loop](https://beattheheat.asia/loops/#ice)
+
+**Watch for:** No side effect is documented for this action itself in the sources read so far.
 
 ### Practical guides
 
@@ -85,6 +93,8 @@ Early detection, community fire crews and land management that reduces fuel keep
 Cuts the link: Wildfires → Extreme heat. How soon it works: 1–3 years. Who can act: National governments, Community and civil society groups. How to track it: Area burned each fire season.
 
 **Could help interrupt:** [The wildfire loop](https://beattheheat.asia/loops/#fire)
+
+**Watch for:** No side effect is documented for this action itself in the sources read so far.
 
 ### Practical guides
 
@@ -132,6 +142,8 @@ Cuts the link: Urban heat islands → Cooling demand peaks. How soon it works: 1
 
 Sources: [Cooling Singapore: digital urban climate twin](https://www.thegpsc.org/sites/gpsc/files/cooling_singapore_-_digital_urban_climate_twin.pdf) · [Tamil Nadu Pollution Control Board, G.O. 215, 2023: the Green Tamil Nadu Mission target](https://tnpcb.gov.in/PDF/About_Us/Announcementgos/GoNo_215_101123.pdf) · [NRDC, 2026: Extreme Heat in India, a review of the evolving policy and practice landscape](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf)
 
+**Watch for:** No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: [Vegetated or green roof](https://beattheheat.asia/solutions/#passive_green_roof), [Climbing-plant green facades and trellises](https://beattheheat.asia/solutions/#passive_climbing_green_facades), [Street trees and retained mature canopy](https://beattheheat.asia/solutions/#passive_street_trees), [Public parks with shade and permeable planted ground](https://beattheheat.asia/solutions/#passive_urban_parks) and 3 more in the solutions library.
+
 ### Practical guides
 
 - [Urban heat: resources and partner networks](https://zcralliance.org/resources-urban-heat/) Zurich Climate Resilience Alliance
@@ -156,6 +168,8 @@ Cuts the link: Urban heat islands → City trees and parks die. How soon it work
 
 Sources: [Hansen et al., chapter 10 in Nature-Based Solutions for Cities, 2023](https://doi.org/10.4337/9781800376762)
 
+**Watch for:** No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: [Vegetated or green roof](https://beattheheat.asia/solutions/#passive_green_roof), [Climbing-plant green facades and trellises](https://beattheheat.asia/solutions/#passive_climbing_green_facades), [Street trees and retained mature canopy](https://beattheheat.asia/solutions/#passive_street_trees), [Public parks with shade and permeable planted ground](https://beattheheat.asia/solutions/#passive_urban_parks) and 5 more in the solutions library.
+
 ### Practical guides
 
 - [Climate change increases global risk to urban forests: which city tree species are at risk](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf) Esperon-Rodriguez et al., Nature Climate Change, 2022
@@ -174,6 +188,8 @@ Cuts the link: Green space follows wealth → Greening pushes people out. How so
 
 Sources: [Christian Science Monitor, 2019: when a city of canals floods, what happens to waterway shantytowns?](https://proof.csmonitor.com/Environment/2019/0703/When-a-city-of-canals-floods-what-happens-to-waterway-shantytowns)
 
+**Watch for:** No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: [Vegetated or green roof](https://beattheheat.asia/solutions/#passive_green_roof), [Climbing-plant green facades and trellises](https://beattheheat.asia/solutions/#passive_climbing_green_facades), [Street trees and retained mature canopy](https://beattheheat.asia/solutions/#passive_street_trees), [Public parks with shade and permeable planted ground](https://beattheheat.asia/solutions/#passive_urban_parks) and 2 more in the solutions library.
+
 ### Practical guides
 
 - [Urban green space, public health and environmental justice: the challenge of making cities “just green enough”](https://doi.org/10.1016/j.landurbplan.2014.01.017) Wolch, Byrne and Newell, Landscape and Urban Planning, 2014
@@ -189,6 +205,8 @@ Cuts the link: Water shortages → Power plants cut output. How soon it works: A
 
 **Could help interrupt:** [The energy–water loop](https://beattheheat.asia/loops/#energywater)
 
+**Watch for:** No side effect is documented for this action itself in the sources read so far.
+
 [See it on the map](https://beattheheat.asia/#break-drypower)
 
 ## Backup power for water
@@ -198,6 +216,8 @@ Solar pumps and backup supply keep water flowing when the grid fails.
 Cuts the link: Power cuts and grid stress → Water shortages. How soon it works: 1–3 years. Who can act: Water authorities, Utilities and energy regulators. How to track it: Water pumping stations with backup power.
 
 **Could help interrupt:** [The energy–water loop](https://beattheheat.asia/loops/#energywater)
+
+**Watch for:** No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: [Solar/hybrid pumping with water storage for resilient water service](https://beattheheat.asia/solutions/#system_water_power_resilience).
 
 ### Practical guides
 
@@ -230,6 +250,8 @@ Crop insurance that pays out after a heat-hit season, affordable credit and heat
 Cuts the link: Failing harvests → Farmers fall into debt. How soon it works: 1–3 years. Who can act: Banks, insurers and financial regulators, Farmers’ organisations and agriculture agencies, Development banks, donors and climate funds. How to track it: Farmers covered by crop insurance or fair credit.
 
 **Could help interrupt:** [The farm-debt loop](https://beattheheat.asia/loops/#farmdebt)
+
+**Watch for:** No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: [Clay pot-in-pot or pot-in-dish produce cooler](https://beattheheat.asia/solutions/#passive_clay_pot_produce).
 
 ### Practical guides
 
@@ -285,6 +307,8 @@ Cuts the link: Health systems overwhelmed → Heatstroke and heat exhaustion. Ho
 **In practice:** On Assam’s Brahmaputra river islands, boat clinics run by C-NES with the National Health Mission switched from diesel to solar power, so lights, fans and vaccine fridges keep working and emergencies can be seen after dark. Tamil Nadu’s heat strategy proposes a simple step for mothers: screen for heat risk in the check-ups of the state’s pregnancy scheme, which has run in various forms since 1987.
 
 Sources: [Thomson Reuters Foundation, via Eco-Business: Brahmaputra boat clinic goes solar](https://www.eco-business.com/news/brahmaputra-boat-clinic-goes-solar-powering-up-rural-healthcare/) · [Tamil Nadu State Planning Commission, Beating the Heat: Tamil Nadu Heat Mitigation Strategy, 2024](https://spc.tn.gov.in/wp-content/uploads/Heat_Mitigation_Strategy.pdf)
+
+**Watch for:** No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: [Solar-direct-drive vaccine refrigeration](https://beattheheat.asia/solutions/#active_solar_direct_vaccine_fridge), [Validated cold transport: freeze-preventive vaccine carriers](https://beattheheat.asia/solutions/#system_freeze_preventive_transport), [Resilient power for health-facility cooling and cold-chain loads](https://beattheheat.asia/solutions/#system_health_critical_power), [Indoor temperature and humidity monitoring linked to an action protocol](https://beattheheat.asia/solutions/#system_indoor_heat_monitoring_action) and 6 more in the solutions library.
 
 ### Practical guides
 
@@ -366,6 +390,8 @@ Cuts the link: Lost work hours and wages → Informal workers can’t stop work.
 
 Sources: [Anticipation Hub: shock-responsive social protection simulation for anticipatory action in Rajshahi city, Bangladesh](https://www.anticipation-hub.org/Documents/Reports/0_RCCC_SRSP_simulation_Rajshahi_Advocacy_brief_V3.pdf)
 
+**Watch for:** No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: [Heat-vulnerability mapping linked to beneficiary targeting](https://beattheheat.asia/solutions/#nonphysical_vulnerability_targeting), [Heat-triggered cash outside an insurance contract](https://beattheheat.asia/solutions/#nonphysical_noninsurance_cash), [Scale up existing social protection for heat risk](https://beattheheat.asia/solutions/#nonphysical_shock_responsive_social_protection), [Recognise heat in disaster-funding rules and eligibility](https://beattheheat.asia/solutions/#nonphysical_disaster_law_fund_access) and 6 more in the solutions library.
+
 ### Practical guides
 
 - [Addressing the impacts of extreme heat through social protection](https://www.ilo.org/resource/article/addressing-impacts-extreme-heat-through-social-protection) International Labour Organization
@@ -385,6 +411,8 @@ Cuts the link: Heatstroke and heat exhaustion → Medical costs and debt. How so
 **In practice:** Singapore's MediFund is a safety net for people who face financial difficulties with their remaining bills after government subsidies, insurance and MediSave; a committee at each approved institution decides the help.
 
 Sources: [Ministry of Health, Singapore: MediFund](https://www.moh.gov.sg/managing-expenses/schemes-and-subsidies/medifund/)
+
+**Watch for:** No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: [Reduce financial barriers to heat-related care](https://beattheheat.asia/solutions/#nonphysical_financial_access_to_care), [Heat-death investigation and consistent certification](https://beattheheat.asia/solutions/#nonphysical_heat_death_certification).
 
 ### Practical guides
 
@@ -454,6 +482,8 @@ Cuts the link: Deepening inequality → Children pulled out of school. How soon 
 
 Sources: [Tamil Nadu State Planning Commission, Beating the Heat: Tamil Nadu Heat Mitigation Strategy, 2024](https://spc.tn.gov.in/wp-content/uploads/Heat_Mitigation_Strategy.pdf) · [The Quint: Odisha extends school holidays and keeps midday meals going](https://www.thequint.com/news/hot-news/met-dept-predicts-severe-heatwave-odisha-extends-school-holidays) · [Inquirer: DepEd all set for June school opening in 2025](https://newsinfo.inquirer.net/1940232/deped-all-set-for-june-school-opening-in-25)
 
+**Watch for:** No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: [Schoolyard greening, depaving and shade as a coordinated retrofit](https://beattheheat.asia/solutions/#passive_schoolyard_greening), [Heat-responsive school timetables and activity changes](https://beattheheat.asia/solutions/#nonphysical_school_timetables), [Closure decisions with offline learning continuity](https://beattheheat.asia/solutions/#nonphysical_learning_continuity), [School heat operating plans, water access and escalation](https://beattheheat.asia/solutions/#nonphysical_school_heat_operations).
+
 ### Practical guides
 
 - [Learning Interrupted: global snapshot of climate-related school disruptions](https://www.unicef.org/reports/learning-interrupted) UNICEF, 2026
@@ -467,6 +497,8 @@ Cooling centres open at night, shaded and ventilated homes, and mental-health su
 Cuts the link: Sleepless hot nights → Mental health suffers. How soon it works: Works this season. Who can act: City and local governments, Health authorities, Community and civil society groups. How to track it: Night-time indoor temperatures in target homes.
 
 **Could help interrupt:** [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep)
+
+**Watch for:** No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan), [Efficient DC table/pedestal fans, including solar-home-system operation](https://beattheheat.asia/solutions/#active_dc_table_pedestal_fan), [Coordinated fans and higher-setpoint air conditioning](https://beattheheat.asia/solutions/#active_fan_assisted_ac_control), [Building energy and environmental sustainability codes](https://beattheheat.asia/solutions/#system_building_energy_codes) and 4 more in the solutions library.
 
 ### Practical guides
 
@@ -488,6 +520,8 @@ Cuts the link: Heat deaths → Heat deaths under-recorded. How soon it works: 1�
 **In practice:** Timor-Leste's 2026 WHO climate and health profile shows heat-related deaths and illness as not specified, rather than as zero, which keeps the gap visible.
 
 Sources: [WHO, 2026: climate change country profile, Timor-Leste](https://cdn.who.int/media/docs/default-source/searo/hsd/country-profiles/tls-climate-change-cf-2026.pdf?download=true&sfvrsn=131a4a74_3)
+
+**Watch for:** No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: [Timely heat-illness and death surveillance](https://beattheheat.asia/solutions/#nonphysical_heat_illness_surveillance), [All-cause and excess-mortality analysis for heat attribution](https://beattheheat.asia/solutions/#nonphysical_excess_mortality), [Heat-death investigation and consistent certification](https://beattheheat.asia/solutions/#nonphysical_heat_death_certification).
 
 ### Practical guides
 
@@ -542,6 +576,8 @@ Cuts the link: Public budgets strained → Heat protection underfunded. How soon
 
 Sources: [CEEW, Nepal in a Warming World, 2025](https://www.ceew.in/publications/nepal-heat-health-action) · [UNDP and Bangkok Metropolitan Administration: Bangkok's financing strategy for tackling urban heat, 2026](https://www.undp.org/sites/g/files/zskgke326/files/2026-10/en-undp-bma_financial_strategy_on_urban_heat.pdf) · [NRDC, 2026: Extreme Heat in India, a review of the evolving policy and practice landscape](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf)
 
+**Watch for:** No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: [District cooling networks](https://beattheheat.asia/solutions/#system_district_cooling), [Cooling as a Service contracts](https://beattheheat.asia/solutions/#system_cooling_as_service), [Solar-PV-supported compressor air conditioning](https://beattheheat.asia/solutions/#active_pv_powered_ac), [Ice thermal storage for cooling](https://beattheheat.asia/solutions/#system_ice_thermal_storage) and 15 more in the solutions library.
+
 ### Practical guides
 
 - [Finding the Finance: a guide to identifying centrally sponsored schemes to fund heat resilience](https://cprindia.org/workingpapers/finding-the-finance-a-guide-to-identifying-centrally-sponsored-schemes-to-fund-heat-resilience-solutions/) Centre for Policy Research, India
@@ -563,6 +599,8 @@ Cuts the link: Heat protection underfunded → Emergency services stretched. How
 **In practice:** On 21 April 2024, with forecasts above 38 °C, the Bangladesh Red Crescent Society activated its heatwave early action protocol for Dhaka: warnings, drinking water, cooling stations and cash grants, with about CHF 500,000 from the IFRC to reach some 124,000 people. WHO and WMO estimate that bringing heat-health warning systems to the countries that lack them could prevent nearly 100,000 deaths a year.
 
 Sources: [Red Cross Red Crescent Climate Centre, 2024](https://www.climatecentre.org/13733/red-crescent-activates-early-action-protocol-for-heatwaves-in-dhaka/)
+
+**Watch for:** No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: [Demand response and scheduled flexible loads to relieve heat-period peaks](https://beattheheat.asia/solutions/#system_demand_flexibility), [Heatwave grid-readiness planning and emergency resource coordination](https://beattheheat.asia/solutions/#system_heatwave_grid_readiness), [Worksite WBGT monitoring linked to heat protection](https://beattheheat.asia/solutions/#system_worksite_wbgt_action), [Mobile shaded rest shelters for agricultural workers](https://beattheheat.asia/solutions/#passive_mobile_farmworker_shade) and 6 more in the solutions library.
 
 ### Practical guides
 
@@ -586,6 +624,8 @@ Cuts the link: Loan repayments slip → Borrowing costs rise. How soon it works:
 
 Sources: [Philstar: BSP expands calamity relief for banks and borrowers, 2025](https://www.philstar.com/business/2025/10/27/2482726/bsp-expands-calamity-relief-banks-borrowers) · [Bisnis.com: OJK loan restructuring for Sumatra disaster victims reaches Rp12.58 trillion, 2026](https://finansial.bisnis.com/read/20260127/90/1947681/ojk-nilai-restrukturisasi-kredit-bagi-korban-bencana-sumatra-capai-rp1258-triliun) · [Viet Nam News: banks allowed to extend debt repayment for Typhoon Yagi-affected customers to 2027](https://vietnamnews.vn/economy/1688781/banks-allowed-to-extend-debt-repayment-for-typhoon-yagi-affected-customers-to-2027.html)
 
+**Watch for:** No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: [Shared solar-powered food cold rooms](https://beattheheat.asia/solutions/#active_solar_community_cold_room), [On-bill financing and tariff-based cost recovery for efficient cooling](https://beattheheat.asia/solutions/#system_on_bill_finance), [Heat-relevant housing and cooling credit with technical appraisal](https://beattheheat.asia/solutions/#nonphysical_heat_smart_lending).
+
 ### Practical guides
 
 - [Master Direction: Relief measures by banks in areas affected by natural calamities](https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10478) Reserve Bank of India, 2018
@@ -607,6 +647,8 @@ Cuts the link: Insurance losses and retreat → Public budgets strained. How soo
 
 Sources: [World Bank: sovereign catastrophe risk pools, 15 years on](https://blogs.worldbank.org/en/psd/sovereign-catastrophe-risk-pools-15-years-and-still-more-come)
 
+**Watch for:** No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance), [Pooled pre-arranged finance for heat action](https://beattheheat.asia/solutions/#nonphysical_pooled_risk_finance), [A fallback funding layer when an index misses real harm](https://beattheheat.asia/solutions/#nonphysical_basis_risk_fallback), [Targeted premium support and renewal finance](https://beattheheat.asia/solutions/#nonphysical_premium_support).
+
 ### Practical guides
 
 - [Scaling Parametric Insurance in Asia: regulation, design, basis risk and why pilots stall](https://www.gaip.global/publications/scaling-parametric-insurance-in-asia/) Global Asia Insurance Partnership, 2026
@@ -624,6 +666,8 @@ Cuts the link: Risks in pregnancy → Babies and young children at risk. How soo
 
 Sources: [Tamil Nadu Heat Mitigation Strategy, 2024](https://spc.tn.gov.in/wp-content/uploads/Heat_Mitigation_Strategy.pdf)
 
+**Watch for:** No side effect is documented for this action itself in the sources read so far.
+
 ### Practical guides
 
 - [Protecting maternal, newborn and child health from the impacts of climate change: a call for action](https://www.who.int/publications/i/item/9789240085350) WHO, UNICEF and UNFPA, 2023
@@ -639,6 +683,8 @@ Heat plans that include mental health: support that reaches farm households afte
 
 Cuts the link: Mental health suffers → Suicides rise. How soon it works: 1–3 years. Who can act: Health authorities, National governments, Community and civil society groups. How to track it: Heat plans that name mental health, with services and support lines that stay open in heatwaves.
 
+**Watch for:** No side effect is documented for this action itself in the sources read so far.
+
 ### Practical guides
 
 - [Mental health and climate change: policy brief](https://www.who.int/publications/i/item/9789240045125) World Health Organization, 2022
@@ -651,6 +697,8 @@ Helplines, shelters and women’s groups included in heat plans and kept open in
 
 Cuts the link: Lost work hours and wages → Violence against women rises. How soon it works: 1–3 years. Who can act: Community and civil society groups, National governments, Health authorities. How to track it: Heat plans that include helplines, shelters and women’s groups.
 
+**Watch for:** No side effect is documented for this action itself in the sources read so far.
+
 [See it on the map](https://beattheheat.asia/#break-safeathome)
 
 ## Safe water and rehydration for young children
@@ -662,6 +710,8 @@ Cuts the link: Sanitation and hygiene fail → Diarrhoea in young children. How 
 **In practice:** In 2024, Bangladesh's Directorate General of Health Services launched national guidance to protect children and pregnant women from heat, built with UNICEF.
 
 Sources: [UNICEF, 2024: new guidelines launched to protect children and pregnant women from heat in Bangladesh](https://www.unicef.org/press-releases/new-guidelines-launched-protect-children-and-pregnant-women-heat-stress-bangladesh)
+
+**Watch for:** No side effect is documented for this action itself in the sources read so far.
 
 [See it on the map](https://beattheheat.asia/#break-childwater)
 
