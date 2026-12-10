@@ -35,18 +35,18 @@ for (const p of T.PAGES) {
 }
 
 // "Read on the newest pages"
-const all = {}; T.PAGES.forEach(p => { all[p.slug] = B.lines(p.slug); });
+const all = {}; T.PLACE.forEach(p => { all[p.slug] = B.lines(p.slug); });
 for (const c of R) {
   const h = read(`countries/${c.slug}/index.html`), b = (h.match(/<!--rn-ctx-->([\s\S]*?)<!--\/rn-ctx-->/) || [])[1] || "";
-  const re = B.words([c.name, ...(T.DEMONYM[c.name] || [])]), k = T.PAGES.filter(p => all[p.slug].some(l => re.test(l.text))).length;
-  ok(b && b.includes(T.READ.count(k, T.PAGES.length, c.name)), `/countries/${c.slug}/: ${k} of the newest pages name ${c.name}`, "node tools/build-static.js");
+  const re = B.words([c.name, ...(T.DEMONYM[c.name] || [])]), k = T.PLACE.filter(p => all[p.slug].some(l => re.test(l.text))).length;
+  ok(b && b.includes(T.READ.count(k, T.PLACE.length, c.name)), `/countries/${c.slug}/: ${k} of the newest pages name ${c.name}`, "node tools/build-static.js");
 }
 const cities = JSON.parse(read("data/core/LIVE_CITIES.json"));
 ok(cities.every(c => /<!--rn-ctx-->/.test(read(`cities/${c.id}/index.html`))), `every city page (${cities.length}) carries the block`);
 for (const id of Object.keys(T.REGIONS)) {
   const b = (read(`cities/${id}/index.html`).match(/<!--rn-ctx-->([\s\S]*?)<!--\/rn-ctx-->/) || [])[1] || "";
-  ok(T.PAGES.every(p => b.includes(`href="/${p.slug}/"`)) && T.REGIONS[id].every(r => b.includes(r)), `/cities/${id}/: every new page, with what it says or does not yet say about ${T.REGIONS[id][0]}`);
-  ok(b.includes("This describes the pages, not the place") || T.PAGES.every(p => all[p.slug].some(l => B.words(T.REGIONS[id]).test(l.text))), `/cities/${id}/: a page that does not name it says so, describing the page`);
+  ok(T.PLACE.every(p => b.includes(`href="/${p.slug}/"`)) && T.REGIONS[id].every(r => b.includes(r)), `/cities/${id}/: every new page, with what it says or does not yet say about ${T.REGIONS[id][0]}`);
+  ok(b.includes("This describes the pages, not the place") || T.PLACE.every(p => all[p.slug].some(l => B.words(T.REGIONS[id]).test(l.text))), `/cities/${id}/: a page that does not name it says so, describing the page`);
 }
 // a line shown under a place names it
 const dhaka = (read("cities/dhaka/index.html").match(/<!--rn-ctx-->([\s\S]*?)<!--\/rn-ctx-->/) || [])[1] || "";
@@ -69,7 +69,7 @@ for (const p of T.PAGES) {
   ok(P && P.includes('class="sheet two"') && P.includes(unesc(d.note).replace(/&/g, "&amp;").replace(/'/g, "'")) , `/print/${sh}/: a two-page sheet carrying the page's not-advice note`, "node tools/build-static.js");
   ok(d.lines.length >= 5 && d.lines.every(l => P.includes(l.text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"))), `/print/${sh}/: its lines are the page's own checked lines (${d.lines.length})`);
   ok(d.questions.length >= 3, `/print/${sh}/: questions to bring (${d.questions.length})`);
-  ok(Object.values(drafts.drafts).every(L => !h.includes(L.text[p.slug]) && !P.includes(L.text[p.slug])), `${u}: no unreviewed translation draft is published`);
+  ok(Object.values(drafts.drafts).every(L => !L.text[p.slug] || (!h.includes(L.text[p.slug]) && !P.includes(L.text[p.slug]))), `${u}: no unreviewed translation draft is published`);
 }
 ok(Object.values(drafts.drafts).every(L => L.status === "not reviewed" || /^reviewed \d{4}-\d{2}-\d{2}$/.test(L.status)), "translation drafts carry their review status");
 ok(/^\s*- research\/2026-12\/new-pages-100x\/translations$/m.test(read("_config.yml")), "the translation drafts are kept off the served site (_config.yml)");

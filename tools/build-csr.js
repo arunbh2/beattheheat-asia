@@ -4,7 +4,8 @@
 // heat" (understand/csr/csr-core.js and csr.js; the checked lines passed in as window.CSRDATA), a plain-English primer,
 // the rules country by country at equal depth (a line shows only when verify-sources.yml found every term it names),
 // what is written about company money and heat, what usually goes wrong (about practice, never a company), Common
-// Shade's reading, Moving now (Signals records under the topic "esg"), the open question, limits, the printable
+// Shade's reading, the open question (Moving now, figures by country, "In short" and the feed come from
+// tools/build-page-follow.js), limits, the printable
 // checklist and the sources, each linked once it passed. Reuses the World Bank heat pages' stylesheet and the ESG
 // tools' small stylesheet. Called by tools/build-pages.js after tools/build-esg-workplace.js.
 "use strict";
@@ -12,13 +13,15 @@ const fs = require("fs"), path = require("path");
 const T = require("./csr-text.js"), W = require("./csr-words.js"), G = require("./source-gate.js");
 const { documents, APPLIES_CSS } = require("./build-esg-workplace.js");
 
-const CSS = `${APPLIES_CSS}.csr-check{list-style:none;padding:0;margin:var(--s-2) 0}.csr-check li{display:flex;gap:10px;align-items:flex-start;padding:6px 0}.csr-check input{width:22px;height:22px;margin-top:2px;flex:none}
+const CSS = `${APPLIES_CSS}.sol-note a{display:inline-block;padding-block:3px}.csr-check{list-style:none;padding:0;margin:var(--s-2) 0}.csr-check li{display:flex;gap:10px;align-items:flex-start;padding:6px 0}.csr-check input{width:22px;height:22px;margin-top:2px;flex:none}
 .csr-kind{font-weight:700}
+.csr-q{margin:var(--s-2) 0}.csr-q dt{font-weight:700;margin-top:var(--s-2)}.csr-q dd{margin:4px 0 0}.csr-nf{color:var(--grey-700)}
+.csr-plan .wl-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:var(--s-2)}.csr-plan input{font-size:16px;min-height:44px;width:100%;box-sizing:border-box}
 .csr-c .br-ex>li+li,#heat .br-ex>li+li{margin-top:var(--s-3)}.csr-c .br-ex .sol-note a,#heat .br-ex .sol-note a{position:relative}.csr-c .br-ex .sol-note a::after,#heat .br-ex .sol-note a::after{content:"";position:absolute;inset:-4px -4px}
 .csr-c>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;font-weight:700;font-size:var(--fs-18);line-height:1.4}
 .csr-c{border-top:1px solid var(--line);padding:var(--s-2) 0}
 @media print{html.csr-print .wbh>:not(.csr-tool),html.csr-print .csr-tool>:not([data-csr]),html.csr-print .csr-tool form,html.csr-print .wl-acts{display:none!important}
-html.csr-print[data-csr-part=note] [data-part=check],html.csr-print[data-csr-part=check] [data-part=note]{display:none!important}
+html.csr-print[data-csr-part=note] [data-part]:not([data-print~=note]),html.csr-print[data-csr-part=check] [data-part]:not([data-print~=check]),html.csr-print[data-csr-part=committee] [data-part]:not([data-print~=committee]){display:none!important}
 html:not(.csr-print) .csr-printcheck{display:block}}
 `;
 
@@ -27,10 +30,10 @@ function data(D) {
   const countries = {};
   for (const [code, c] of Object.entries(T.COUNTRIES)) {
     const shown = T.gate(c.lines).shown;
-    countries[code] = { name: c.name, kind: c.kind, fit: c.fit || {}, questions: c.questions || [], checklist: c.checklist || [],
+    countries[code] = { name: c.name, kind: c.kind, common: T.answers(code).map(a => ({ id: a.id, q: a.q, lines: a.lines.map(l => l.text) })), fit: c.fit || {}, questions: c.questions || [], checklist: c.checklist || [],
       lines: shown.map(l => { const d = D.find(x => x.sid === T.via(l)); return { text: l.text, a: l.a, i: l.i, src: d && d.status === "checked" ? { url: d.url, label: `${d.publisher}, ${d.year}` } : null }; }) };
   }
-  return { countries, note: W.NOT_ADVICE, words: Object.assign({}, W.TOOL, { action: W.ACTION, impl: W.IMPL, questions: W.QUESTIONS, checklist: W.CHECKLIST, note: W.NOTE }) };
+  return { countries, note: W.NOT_ADVICE, words: Object.assign({}, W.TOOL, { action: W.ACTION, impl: W.IMPL, questions: W.QUESTIONS, checklist: W.CHECKLIST, note: W.NOTE, common: W.COMMON_W, plan: W.PLAN, pots: W.POTS, committee: W.COMMITTEE, implH: W.IMPL_H }) };
 }
 
 module.exports = function build({ page, write, esc, ROOT }) {
@@ -47,14 +50,16 @@ module.exports = function build({ page, write, esc, ROOT }) {
   const src = c => { const d = D.find(x => x.sid === T.via(c)); return d ? ` <span class="sol-note">${ext(d.url, esc(`${d.publisher}, ${d.year}`))}</span>` : ""; };
   const ul = list => `<ul class="br-ex">${list.map(c => `<li>${esc(c.text)}${src(c)}</li>`).join("")}</ul>`;
 
+  // the four common questions, answered only from shown lines; otherwise "Not found in the sources read"
+  const common = code => `<h3 class="wl-h">${esc(W.COMMON_W.h)}</h3><dl class="csr-q">${T.answers(code).map(a => `<dt>${esc(a.q)}</dt><dd>${a.lines.length ? a.lines.map(l => `${esc(l.text)}${src(l)}`).join("<br>") : `<span class="csr-nf">${esc(W.COMMON_W.none)}</span>`}</dd>`).join("")}</dl><p class="sol-note">${esc(W.COMMON_W.note)}</p>`;
   const country = ([code, c]) => { const sh = T.gate(c.lines).shown;
     return `<details class="csr-c" id="c-${code}"><summary>${esc(c.name)}</summary>
       <p><span class="csr-kind">${esc(c.kind)}</span></p>
       ${sh.length ? ul(sh) : `<p>${esc(W.TOOL.none)}</p>`}
+      ${common(code)}
       ${c.reading ? `<div class="cs-note cs-note--example"><p class="cs-note__label">Common Shade's reading, not the sources'</p><p>${esc(c.reading)}</p></div>` : ""}
     </details>`; };
   const ev = T.gate(T.EVIDENCE).shown;
-  const mv = require("./signals-context.js").topicList(esc, "esg", 4);
   const Q = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "learning.json"), "utf8")).questions.find(x => x.id === T.QUESTION);
   if (!Q) throw new Error(`csr: the open question ${T.QUESTION} is not on the learning agenda (data/site/learning.json)`);
   const DATA = JSON.stringify(data(D)).replace(/</g, "\\u003c");
@@ -69,11 +74,12 @@ module.exports = function build({ page, write, esc, ROOT }) {
       <div class="cs-note cs-note--limit" role="note"><p class="cs-note__label">Not advice</p><p>${esc(W.NOT_ADVICE)}</p></div>
     </header>
     <nav class="br-s" aria-label="On this page"><ul class="sol-bar">
-      <li><a href="#${TL.id}">${esc(TL.h)}</a></li><li><a href="#plain-english">CSR in plain English</a></li><li><a href="#countries">Country by country</a></li>${ev.length ? `<li><a href="#heat">Company money and heat</a></li>` : ""}<li><a href="#practice">What tends to go wrong</a></li><li><a href="#reading">Common Shade's reading</a></li><li><a href="#checklist">Checklist</a></li><li><a href="#sources">Sources</a></li></ul></nav>
+      <li><a href="#${TL.id}">${esc(TL.h)}</a></li><li><a href="#plain-english">CSR in plain English</a></li><li><a href="#countries">Country by country</a></li>${ev.length ? `<li><a href="#heat">Company money and heat</a></li>` : ""}<li><a href="#practice">What tends to go wrong</a></li><li><a href="#reading">Common Shade's reading</a></li><li><a href="#limits">Limits</a></li><li><a href="#checklist">Checklist</a></li><li><a href="#sources">Sources</a></li></ul></nav>
     <section class="br-s wl-tool csr-tool" id="${TL.id}"><h2>${esc(TL.h)}</h2>
       <p class="br-lede">${esc(TL.lede)}</p>
       <p class="sol-note" data-csr-nojs>${esc(TL.nojs)}</p>
       <div data-csr hidden><form class="wl-form" action="#${TL.id}">
+        <label>${esc(W.COMMITTEE.role)}<select name="r">${W.COMMITTEE.roles.map(([v, t]) => `<option value="${esc(v)}">${esc(t)}</option>`).join("")}</select></label>
         <label>Country<select name="c">${opt(Object.entries(T.COUNTRIES).map(([k, c]) => [k, c.name]), "Choose a country")}</select></label>
         <label>Heat protection<select name="a">${opt(W.ACTION, "Choose a protection")}</select></label>
         <label>Who would carry it out<select name="i">${opt(W.IMPL, "Choose who")}</select></label>
@@ -92,7 +98,6 @@ module.exports = function build({ page, write, esc, ROOT }) {
     <section class="br-s" id="reading"><h2>Where heat could fit</h2>
       <div class="cs-note cs-note--example"><p class="cs-note__label">Common Shade's reading, not the sources'</p>
       <ul>${W.READING.map(([t, l]) => `<li>${esc(t)} <span class="sol-note">${l.map(link).join(" · ")}</span></li>`).join("")}</ul></div></section>
-    ${mv.n ? `<section class="br-s" id="moving"><h2>Moving now</h2><p class="br-lede">Signals records on corporate reporting and ESG.</p>${mv.html}<p class="sol-note"><a href="/signals/?topic=esg">All ${mv.n} on Signals</a></p></section>` : ""}
     <section class="br-s" id="open-question"><h2>An open question</h2><p class="br-lede">${esc(Q.q)}</p><p class="sol-note">On the <a href="/evidence-map/#${esc(Q.id)}">learning agenda</a>: ${esc(Q.have)}</p></section>
     <section class="br-s" id="limits"><h2>Limits</h2><ul>${W.LIMITS.map(t => `<li>${esc(t)}</li>`).join("")}</ul>
       <p class="sol-note">Read beside this: ${W.LINKS.map(link).join(" · ")}</p></section>
@@ -109,3 +114,39 @@ module.exports = function build({ page, write, esc, ROOT }) {
   return D;
 };
 module.exports.data = data;
+
+// "Company giving rules here" (Phase 3 of briefs/csr-100x-prompt.md): on each covered country's page and on the pages of
+// the cities in it, between <!--csr-ctx--> markers before </main>: the country's kind of rule, its first two checked
+// lines with their sources, Common Shade's reading (labelled) and links to the rules and to the tool with the country
+// chosen. A city's block says the rules are national. Called at the end of tools/build-static.js; safe to rerun.
+const CTX = /\n?\s*<!--csr-ctx-->[\s\S]*?<!--\/csr-ctx-->/;
+function placeBlock(code, city) {
+  const esc = s => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  const c = T.COUNTRIES[code], P = W.PLACE, sh = T.gate(c.lines).shown, G2 = require("./source-gate.js");
+  const src = l => { const g = G2.get(T.via(l)); return g && g.url ? ` <span class="src">Source: <a href="${esc(g.url)}" target="_blank" rel="noopener">${esc(`${g.publisher}, ${g.year}`)}<span class="visually-hidden"> (opens in a new tab)</span></a></span>` : ""; };
+  const u = `/${T.PAGE.slug}/`;
+  return `<section class="container hub" id="company-giving" aria-label="${esc(P.h(c.name))}"><h2 class="hub-h">${esc(P.h(c.name))}</h2>
+    <p class="hub-p">${esc(P.lede)}${city ? ` ${esc(P.city(city, c.name))}` : ""}</p>
+    <p class="hub-p"><b>${esc(P.kind)}</b> ${esc(c.kind)}</p>
+    <ul class="br-ex">${sh.slice(0, 2).map(l => `<li>${esc(l.text)}${src(l)}</li>`).join("")}</ul>
+    ${c.reading ? `<p class="hub-p"><b>${esc(P.reading)}</b> ${esc(c.reading)}</p>` : ""}
+    <p class="hub-p"><a href="${u}?c=${code}#${W.TOOL.id}">${esc(P.tool(c.name))}</a> · <a href="${u}#c-${code}">${esc(P.rules(c.name))}</a>${sh.length > 2 ? ` (${esc(P.more(sh.length - 2))})` : ""}. ${esc(P.note)}</p></section>`;
+}
+function context(ROOT) {
+  const ins = (file, block) => {
+    if (!fs.existsSync(file)) return false;
+    let h = fs.readFileSync(file, "utf8").replace(CTX, ""); const at = h.lastIndexOf("</main>"); if (at < 0) return false;
+    fs.writeFileSync(file, h.slice(0, at) + `\n  <!--csr-ctx-->${block}<!--/csr-ctx-->\n` + h.slice(at)); return true;
+  };
+  const regions = require("./open-data/regions.json").countries, byName = {};
+  for (const [code, c] of Object.entries(T.COUNTRIES)) byName[c.name] = code;
+  const done = { countries: 0, cities: 0 };
+  for (const r of regions) { const code = byName[r.name]; if (code && ins(path.join(ROOT, "countries", r.slug, "index.html"), placeBlock(code))) done.countries++; }
+  for (const c of JSON.parse(fs.readFileSync(path.join(ROOT, "data", "core", "LIVE_CITIES.json"), "utf8"))) {
+    const code = byName[c.country]; if (code && ins(path.join(ROOT, "cities", c.id, "index.html"), placeBlock(code, c.name))) done.cities++;
+  }
+  console.log(`  company giving rules: ${done.countries} country and ${done.cities} city pages`);
+  return done;
+}
+module.exports.context = context;
+module.exports.placeBlock = placeBlock;

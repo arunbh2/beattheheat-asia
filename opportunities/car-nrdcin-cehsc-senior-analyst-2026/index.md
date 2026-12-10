@@ -1,7 +1,7 @@
 ---
 title: "Senior Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC) (NRDC India)"
 url: https://beattheheat.asia/opportunities/car-nrdcin-cehsc-senior-analyst-2026/
-updated: 2026-12-05
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -13,7 +13,7 @@ licence: CC BY 4.0
 
 [NRDC India](https://beattheheat.asia/heat-network/#org-nrdc-india) · Mumbai, Maharashtra, India. The listing also asks for the ability to work based in Mumbai or Nagpur, prefers candidates based in Maharashtra and in Mumbai, and mentions about 20-30% travel.
 
-Individual consultancyFor individualsDirect heat relevanceOpenVerified
+Individual consultancyFor individualsDirect heat relevanceDeadline dayVerified
 
 Leads research on extreme heat, including health impacts, occupational exposure and health-system preparedness, and manages NRDC India's technical support to the Government of Maharashtra for its Centre of Excellence for Heat Resilience and Sustainable Cooling.
 

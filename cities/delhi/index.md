@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Delhi: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/delhi/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -272,7 +272,7 @@ Listing does not imply partnership, affiliation or endorsement.
 
 Plans and law, warnings, rules for heat at work, cooling, money and other cities in India: [the India country snapshot](https://beattheheat.asia/countries/india/).
 
-**Open heat opportunities connected to Delhi:** [CEEW request for proposals: insurance broker for a heat insurance pilot in Delhi and Amravati](https://beattheheat.asia/opportunities/opp-ceew-incris-heat-insurance-broker-2026/) (Council on Energy, Environment and Water (CEEW); 11 December 2026, 23:59 IST · 2 days left). [Heat Opportunities](https://beattheheat.asia/opportunities/?city=delhi)
+**Open heat opportunities connected to Delhi:** [CEEW request for proposals: insurance broker for a heat insurance pilot in Delhi and Amravati](https://beattheheat.asia/opportunities/opp-ceew-incris-heat-insurance-broker-2026/) (Council on Energy, Environment and Water (CEEW); 11 December 2026, 23:59 IST · 1 day left). [Heat Opportunities](https://beattheheat.asia/opportunities/?city=delhi)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
@@ -375,6 +375,19 @@ The lines on Common Shade's newest pages that name this place, each in its docum
 
 - [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/)
 - Mahila Housing Trust, a 2026 Earthshot Prize finalist, uses reflective roof coatings that can lower indoor temperatures by up to 5°C, and 49,000 women across Delhi and Gujarat have received its parametric heat insurance. Source: [Mahila Housing Trust (MHT) / The Earthshot Prize, 2026](https://earthshotprize.org/winners-finalists/mahila-housing-trust/)
+
+## Company giving rules in India
+
+What the corporate social responsibility (CSR) rules read on Common Shade ask of companies here, in their own checked words, and a tool to prepare a proposal for heat protection. These are India's national rules. They say nothing specific about Delhi; a city or district team can use them to prepare a proposal.
+
+**Kind of rule, as Common Shade reads it:** A share of profit, by law, under the Companies Act
+
+- Schedule VII of the Companies Act lists the activities CSR money can fund. They include preventive health care, sanitation and safe drinking water; environmental sustainability, ecological balance and agroforestry; rural development and slum area development; and disaster management, including relief, rehabilitation and reconstruction. Source: [ca2013.com, 2024](https://ca2013.com/?p=1551)
+- The 2021 amendment rules say who can carry out CSR work for a company: the company itself, or an implementing agency such as a registered trust, society or section 8 company, which registers with Form CSR-1. Source: [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf)
+
+**Common Shade's reading, not the sources':** In India, heat protection is eligible through several Schedule VII items rather than one. A State Disaster Management Authority, which often leads the heat action plan, can be a CSR partner.
+
+[Prepare a CSR proposal for heat in India](https://beattheheat.asia/understand/csr/?c=in#prepare) · [Read India's rules](https://beattheheat.asia/understand/csr/#c-in) (9 more lines on the page). Not legal, tax or financial advice.
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in India: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=IN)
 

@@ -161,6 +161,7 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [Cooling India, read for action: the two-page sheet](https://beattheheat.asia/print/cooling-investment-india/index.md)
 - [Heat as an economic risk, read for action: the two-page sheet](https://beattheheat.asia/print/heat-economic-risk/index.md)
 - [Rising heat across Asia and the Pacific, read for action: the two-page sheet](https://beattheheat.asia/print/rising-heat-rising-risk/index.md)
+- [Company giving and heat: the two-page sheet](https://beattheheat.asia/print/csr/index.md)
 - [Bangladesh: heat resilience, stage by stage](https://beattheheat.asia/print/stage-by-stage-bangladesh/index.md)
 - [India: heat resilience, stage by stage](https://beattheheat.asia/print/stage-by-stage-india/index.md)
 
@@ -180,7 +181,7 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 
 ## Everything the site covers: the evidence
 
-- [2,763 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
+- [2,768 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
 - [173 studies graded](https://beattheheat.asia/evidence-map/index.md): cycle by cycle, on the evidence map
 - [60 learning questions](https://beattheheat.asia/evidence-map/index.md): nobody has answered yet
 - [397 report references](https://beattheheat.asia/lancet-countdown-2026/index.md): the Lancet Countdown 2026, in plain language
@@ -250,4 +251,4 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 
 ## Optional
 
-- [The whole site in one file](https://beattheheat.asia/llms-full.txt): every page above as plain text, for reading in one go (about 2.4 MB)
+- [The whole site in one file](https://beattheheat.asia/llms-full.txt): every page above as plain text, for reading in one go (about 2.5 MB)

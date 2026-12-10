@@ -101,5 +101,5 @@ function record(s, C, today) {
   return out.join("\n");
 }
 // topics a record may carry (optional "topics" in signals.json), each a filter on the page and a lens page to read beside it
-const TOPICS = { food: "Food and agriculture", cooling: "Cooling", labour: "Labour and cities", esg: "Corporate ESG and reporting" };
+const TOPICS = { food: "Food and agriculture", cooling: "Cooling", labour: "Labour and cities", esg: "Corporate ESG and reporting", csr: "Company giving (CSR) rules" };
 module.exports = { TOPICS, NEXT_STEP, MADE_BY, COV_H, COV_NOTE, COV_SEARCHED, COV_NOT_YET, COV_REGION, PROOF, PATH, OLDER, MOVED_NOTE, MOVED_NONE, AHEAD_NOTE, SHOWING, SEE_ALL, ALL_LEDE, TITLE, LEDE, NOTE, USES, DISTINCT, NO_SYNTHESIS, FOLD_HINT, WATCH_NOTE, SAVED_NOTE, EMPTY, METHOD, V, date, kindOf, load, checks, denominator, standing, md, record };

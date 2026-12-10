@@ -1,7 +1,7 @@
 ---
 title: "Heat in the news, and new research | Common Shade"
 url: https://beattheheat.asia/news/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -30,9 +30,9 @@ How the region’s media covers heat, and what it leaves less visible: [How heat
 
 ## Behind the newest pages: reports, laws, policies and briefings
 
-The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 9 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 157 documents in all.
+The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 9 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 162 documents in all.
 
-**Understand** 64 documents
+**Understand** 69 documents
 
 Read on: [Heat and security: what defence documents see, and what they miss](https://beattheheat.asia/heat-and-security/) · [The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia](https://beattheheat.asia/understand/cooling-trap/) · [Corporate ESG and supply chains: who counts heat?](https://beattheheat.asia/understand/corporate-esg/) · [Company giving and heat: what CSR can fund](https://beattheheat.asia/understand/csr/) · [From seed to plate: extreme heat across South and Southeast Asia's food system](https://beattheheat.asia/understand/food-and-agriculture/)
 
@@ -53,10 +53,11 @@ Read on: [Heat and security: what defence documents see, and what they miss](htt
 - [LÜKEX 26: Gemeinsam gegen die Folgen von Hitze und Dürre](https://www.bundeswehr.de/de/auftrag/uebungen/luekex-laender-ressortuebergreifende-krisenmanagementuebung/gegen-folgen-hitze-duerre-6169838) Report or briefing · German Bundeswehr / Federal Office of Civil Protection (BBK) · 2026
 - [Mandatory Energy Improvement (MEI) Regime](https://www1.bca.gov.sg/sustainability/legislation-on-environmental-sustainability-for-buildings/existing-buildings/mandatory-energy-improvement-mei-regime/) Report or briefing · Building and Construction Authority (BCA), Singapore · 2026
 - [Omnibus I: the European Union concludes CSDDD and CSRD reforms](https://www.cliffordchance.com/insights/resources/blogs/business-and-human-rights-insights/2026/02/omnibus-i-the-european-union-concludes-csddd-and-csrd-reforms.html) Law, regulation or standard · Clifford Chance · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-eu-omnibus-csddd-2026)
-- [Private sector opposes government plan to centralise CSR funds](https://kathmandupost.com/money/2026/05/27/private-sector-opposes-government-plan-to-centralise-csr-funds) Policy, plan or guidance · The Kathmandu Post · 2026
+- [Private sector opposes government plan to centralise CSR funds](https://kathmandupost.com/money/2026/05/27/private-sector-opposes-government-plan-to-centralise-csr-funds) Policy, plan or guidance · The Kathmandu Post · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-np-csr-centralise-2026)
 - [Rebuilding Sri Lanka Fund: donations qualify for tax deduction](https://www.taxadvisor.lk/article/rsf) Report or briefing · TaxAdvisor.lk · 2026
 - [Scaling Up Investment in Clean and Efficient Cold-Chain in India (Project Brief)](https://coolcoalition.org/download/file/394b93ab-35d8-4603-a4c8-d7cc461aa870%3Ffilename%3DUNEP-Project%20Brief-29042026%20%282%29.pdf) Report or briefing · UNEP Cool Coalition · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-haryana-cold-chain-policy-2026)
 - [Scenarios Towards Viksit Bharat and Net Zero: Sectoral Insights — Buildings](https://www.niti.gov.in/sites/default/files/2026-02/Scenarios-Towards-Viksit-Bharat-and-Net-Zero-Sectoral-Insights-Buildings.pdf) Report or briefing · NITI Aayog, Government of India · 2026
+- [SEC adopts revised sustainability reporting requirements; large non-listed entities now covered](https://syciplaw.com/sec-adopts-revised-sustainability-reporting-requirements-large-non-listed-entities-now-covered/) Report or briefing · SyCip Salazar Hernandez & Gatmaitan · 2026
 - [Starred Question No. 25: Pending Claims of PMFBY (July 2026)](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS25_tpFUNy.pdf?source=lsapps) Policy, plan or guidance · Lok Sabha / Ministry of Agriculture & Farmers Welfare, India · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-pmfby-pending-claims-2026)
 - [The Inland Revenue (Amendment) Act, June 2026](https://assets.kpmg.com/content/dam/kpmgsites/lk/pdf/kpmg-tax-news/2026/june/The_Inland_Revenue_Amending_Act_June_2026.pdf) Law, regulation or standard · KPMG Sri Lanka · 2026
 - [Time to move beyond ceremonial CSR](https://kathmandupost.com/columns/2026/10/08/time-to-move-beyond-ceremonial-csr-for-the-private-sector-s-greater-development-engagement) Report or briefing · The Kathmandu Post · 2026
@@ -69,7 +70,7 @@ Read on: [Heat and security: what defence documents see, and what they miss](htt
 - [When El Niño Brings Drought, Every Minute Counts (Cambodia ASIS Early Warning)](https://www.fao.org/newsroom/story/when-el-nino-brings-drought-every-minute-counts/en) Report or briefing · FAO · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-fao-cambodia-drought-advisories-2026)
 - [Affordable Access to Solar Powered Cold Storages](https://snrd-asia.org/wp-content/uploads/2025/07/Affordable-Access-to-Solar-Powered-Cold-Storages.pdf) Report or briefing · GIZ / SNRD Asia · 2025
 - [Australia's National Climate Risk Assessment Report 2025](https://unfccc.int/sites/default/files/resource/Australia_National_Climate_Risk_Assessment_Report_2025.pdf) Report or briefing · Australian Climate Service / Commonwealth of Australia · 2025
-- [Bangladesh Bank mandates annual CSR budget submission for banks and financial institutions](https://unb.com.bd/category/Business/bangladesh-bank-mandates-annual-csr-budget-submission-for-banks-and-financial-institutions/167821) Policy, plan or guidance · United News of Bangladesh · 2025
+- [Bangladesh Bank mandates annual CSR budget submission for banks and financial institutions](https://unb.com.bd/category/Business/bangladesh-bank-mandates-annual-csr-budget-submission-for-banks-and-financial-institutions/167821) Policy, plan or guidance · United News of Bangladesh · 2025 · [Followed on Signals](https://beattheheat.asia/signals/#sig-bd-bank-csr-budget-2025)
 - [Crop Improvement Thematic Portfolio: Dryland Climate-Resilient Varieties](https://icrisat.org/assets/Flyers/Thematic-Flyers/Crop-Improvement.pdf) Report or briefing · ICRISAT · 2025
 - [CSR must benefit the poor, not private interests, says Supreme Court](https://kathmandupost.com/national/2025/07/09/csr-must-benefit-the-poor-not-private-interests-says-supreme-court) Report or briefing · The Kathmandu Post · 2025
 - [DENR aligns mining with UN sustainability goals](https://tribune.net.ph/2025/02/17/denr-aligns-mining-with-un-sustainability-goals) Report or briefing · Daily Tribune · 2025
@@ -83,16 +84,19 @@ Read on: [Heat and security: what defence documents see, and what they miss](htt
 - [Jurisdictional profile: Bangladesh](https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/bangladesh-ifrs-profile.pdf) Report or briefing · IFRS Foundation · 2025
 - [Jurisdictional profile: Philippines](https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/philippines-ifrs-profile.pdf) Report or briefing · IFRS Foundation · 2025
 - [Jurisdictional profile: Sri Lanka](https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/sri-lanka-ifrs-profile.pdf) Report or briefing · IFRS Foundation · 2025
-- [Lenders asked to file annual CSR budget by Feb](https://www.thedailystar.net/business/news/lenders-asked-file-annual-csr-budget-feb-3981751) Policy, plan or guidance · The Daily Star · 2025
+- [Lenders asked to file annual CSR budget by Feb](https://www.thedailystar.net/business/news/lenders-asked-file-annual-csr-budget-feb-3981751) Policy, plan or guidance · The Daily Star · 2025 · [Followed on Signals](https://beattheheat.asia/signals/#sig-bd-bank-csr-budget-2025)
 - [Measures to facilitate ease of doing business with respect to framework for assurance or assessment, ESG disclosures for value chain](https://www.sebi.gov.in/sebi_data/attachdocs/mar-2025/1743159419610.pdf) Policy, plan or guidance · Securities and Exchange Board of India · 2025 · [Followed on Signals](https://beattheheat.asia/signals/#sig-sebi-brsr-core-value-chain-2025)
 - [Meeting India's Peak Power Demand with Clean Energy](https://ieefa.org/sites/default/files/2025-07/Meeting%20India%E2%80%99s%20Peak%20Power%20Demand%20with%20Clean%20Energy_0.pdf) Report or briefing · Institute for Energy Economics and Financial Analysis (IEEFA) · 2025
 - [National Interdisciplinary Climate Risk Assessment (NiKE)](https://metis.unibw.de/assets/pdf/National_Interdisciplinary_Climate_Risk_Assessment.pdf) Report or briefing · German Federal Foreign Office, BND, Metis Institute & PIK · 2025
 - [NDRI Annual Report 2025](https://ndri.res.in/sites/default/files/NDRI%20AR-2025.pdf) Report or briefing · ICAR-National Dairy Research Institute (NDRI) · 2025
+- [Nepal Rastra Bank issues new CSR guidelines](https://nepsetrading.com/news/nepal-rastra-bank-issues-new-csr-guidelines) Policy, plan or guidance · NEPSE Trading · 2025
+- [Nepal Rastra Bank tightens rules on CSR fund spending](https://newbusinessage.com/news/45266/nepal-rastra-bank-tightens-rules-on-csr-fund-spending) Law, regulation or standard · New Business Age · 2025
 - [Order in Petition No. 64/2024: Tata Power-DDL Replacement Scheme for Non-5 Star ACs and BLDC Fans](https://www.derc.gov.in/sites/default/files/Order%20in%20Petition%20No.%2064_2024%20-%2018.06.2025.pdf) Report or briefing · Delhi Electricity Regulatory Commission (DERC) · 2025 · [Followed on Signals](https://beattheheat.asia/signals/#sig-delhi-ac-rebate-2025)
+- [Pemkab Cirebon terapkan perda CSR untuk percepat pembangunan daerah](https://www.hukumonline.com/berita/a/pemkab-cirebon-terapkan-perda-csr-untuk-percepat-pembangunan-daerah-lt68c134ac8d9ff) Report or briefing · Hukumonline · 2025
 - [Rajya Sabha Unstarred Question No. 926 on Climate & Defence Readiness](https://sansad.in/getFile/annex/268/AU926_ibKvaZ.pdf?source=pqars) Policy, plan or guidance · Government of India, Ministry of Defence (Rajya Sabha) · 2025
 - [Rising Heat, Rising Risk: Policy Pathways for Regional Resilience (Asia-Pacific Disaster Report 2025)](https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download) Policy, plan or guidance · United Nations Economic and Social Commission for Asia and the Pacific (ESCAP) · 2025
-- [SEC Memorandum Circular No. 16, Series of 2025: adoption of PFRS on sustainability disclosures](https://www.grantthornton.com.ph/contentassets/2960c737e3264797a043e6918bc117b2/2026mc_sec-mc-no-16-s-of-2025-adoption-of-philippine-financial-reporting-standards-pfrs-on-sustainability-disclosures.pdf) Law, regulation or standard · Securities and Exchange Commission, Philippines (Grant Thornton copy) · 2025
-- [SEC tightens CSR reporting rules](https://tribune.net.ph/2025/12/27/sec-tightens-csr-reporting-rules) Law, regulation or standard · Daily Tribune · 2025
+- [SEC Memorandum Circular No. 16, Series of 2025: adoption of PFRS on sustainability disclosures](https://www.grantthornton.com.ph/contentassets/2960c737e3264797a043e6918bc117b2/2026mc_sec-mc-no-16-s-of-2025-adoption-of-philippine-financial-reporting-standards-pfrs-on-sustainability-disclosures.pdf) Law, regulation or standard · Securities and Exchange Commission, Philippines (Grant Thornton copy) · 2025 · [Followed on Signals](https://beattheheat.asia/signals/#sig-ph-sec-sustainability-2025)
+- [SEC tightens CSR reporting rules](https://tribune.net.ph/2025/12/27/sec-tightens-csr-reporting-rules) Law, regulation or standard · Daily Tribune · 2025 · [Followed on Signals](https://beattheheat.asia/signals/#sig-ph-sec-sustainability-2025)
 - [Seeds of Change: Farmer Responses to Varietal Replacement and Crop Diversification in Odisha, India](https://www.cgiar.org/news-events/news/seeds-of-change-farmer-responses-to-varietal-replacement-and-crop-diversification-in-odisha-india) Report or briefing · CGIAR Initiative on Market Intelligence · 2025
 - [Senate Inquiry Report: Climate Risk Assessment](https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/CRA48P/Report) Policy, plan or guidance · Parliament of Australia (Senate Environment & Communications Committee) · 2025
 - [Shaping a Cooler Bangkok: Tackling Urban Heat for a More Livable City](https://documents1.worldbank.org/curated/en/099032525024532810/pdf/P181082-9cc5dd2a-bc60-49ed-a145-c3a8621dc1f4.pdf) Report or briefing · World Bank · 2025
@@ -100,6 +104,7 @@ Read on: [Heat and security: what defence documents see, and what they miss](htt
 - [The Critical National Infrastructure Threat Landscape](https://english.nctv.nl/site/binaries/site-content/collections/documents/2025/11/14/the-critical-national-infrastructure-threat-landscape/84346-NCTV-Dreigingsbeeld+Vitale+Infrastructuur-ENG_TG-UA+def.pdf) Report or briefing · Netherlands National Coordinator for Security and Counterterrorism (NCTV) · 2025
 - [The Heat is On: how heat stress impacts the apparel industry, jobs, and worker health](https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf) Report or briefing · Cornell Global Labor Institute and IFC, with ILO Better Work · 2025
 - [Voltas Limited Annual Report 2024-2025](https://www.voltas.in/file-uploads/financial-snapshot/Annual-reports/VoltasAnnualReport2024-2025.pdf) Report or briefing · Voltas Limited · 2025
+- [Year-end corporate income tax review: deductions and incentives](https://www.forvismazars.com/th/en/insights/doing-business-in-thailand/tax/year-end-tax-review-key-deductions-and-incentives) Report or briefing · Forvis Mazars Thailand · 2025
 
 **Act** 44 documents
 

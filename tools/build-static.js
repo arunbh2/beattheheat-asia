@@ -783,6 +783,7 @@ require("./build-heat-economy.js").context(ROOT);
 require("./build-heat-businesses.js").context();
 require("./build-system-lenses.js").context(ROOT);
 require("./build-page-follow.js").context();   // "Read on the newest pages" on city and country pages
+require("./build-csr.js").context(ROOT);   // "Company giving rules here" on country and city pages (tools/csr-words.js PLACE)
 require("./build-open-data.js").context(s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;" })[c]));   // "Background figures from open data" on the country snapshots
 require("./build-national-scaffold.js").context();   // "Heat resilience, stage by stage" on the country snapshots
 require("./build-heat-economy.js").exportData(ROOT);

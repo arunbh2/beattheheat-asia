@@ -1,0 +1,518 @@
+{
+ "about": "What became of each primary text staged for /understand/csr/ in batch 2026-12-csr-100x (Phase 1 of briefs/csr-100x-prompt.md). Written by outcome.js from the source check; heat notes were read from each hit's excerpt. No excerpt read here names heat as a hazard to people.",
+ "written": "2026-12-10",
+ "sources": [
+  {
+   "id": "cx-in-rules-jica",
+   "title": "CSR compliance in India: an overview of the Act, the 2014 Rules and the 2021 Amendment Rules",
+   "publisher": "JICA India office",
+   "kind": "independent",
+   "opened": true,
+   "terms_found": "20 of 31",
+   "lines": [
+    {
+     "text": "An overview of the 2021 rules records that an ongoing project is a multi-year project with timelines of up to three years, not counting the financial year in which it began.",
+     "shown": true
+    },
+    {
+     "text": "The same overview records that a company can carry out CSR through a section 8 company, a registered public trust or a registered society, including one established by the Central or State Government, or through an entity set up by an Act of Parliament or a state legislature.",
+     "shown": true
+    }
+   ],
+   "outcome": "Read; its lines are on the page.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-in-faq-caclub",
+   "title": "FAQs on Corporate Social Responsibility (CSR) dated 25 August 2021 (text)",
+   "publisher": "CAclubindia",
+   "kind": "independent",
+   "opened": false,
+   "terms_found": "0 of 30",
+   "lines": [],
+   "outcome": "Did not open for the automated check; no line rests on it.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-in-faq-taxguru",
+   "title": "MCA issues updated FAQs on corporate social responsibility (CSR): General Circular No. 14/2021 (text)",
+   "publisher": "TaxGuru",
+   "kind": "independent",
+   "opened": true,
+   "terms_found": "14 of 26",
+   "lines": [
+    {
+     "text": "The ministry's 2021 answers to common questions class salary and training for staff in a company's CSR division as administrative overheads, within the overheads limit, while the salaries of staff such as teachers on a project count as the project's cost.",
+     "shown": true
+    }
+   ],
+   "outcome": "Read; its lines are on the page.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-in-iepf-faq",
+   "title": "Help and FAQs on CSR",
+   "publisher": "Ministry of Corporate Affairs, India (IEPF Authority site)",
+   "kind": "official",
+   "opened": false,
+   "terms_found": "0 of 27",
+   "lines": [],
+   "outcome": "Did not open for the automated check; no line rests on it.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-in-pib-covid",
+   "title": "Clarification on eligible CSR activities for COVID-19",
+   "publisher": "Press Information Bureau, India",
+   "kind": "official",
+   "opened": true,
+   "terms_found": "9 of 29",
+   "lines": [
+    {
+     "text": "In 2020, asked whether salaries and wages paid during the lockdown could count as CSR spending, the government called them a contractual and statutory obligation of the company, and a moral obligation of employers during the lockdown.",
+     "shown": true
+    }
+   ],
+   "outcome": "Read; its lines are on the page.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-in-ey-rules",
+   "title": "Governance strategy under new amendments to the CSR provisions",
+   "publisher": "EY India",
+   "kind": "industry",
+   "opened": false,
+   "terms_found": "0 of 26",
+   "lines": [],
+   "outcome": "Did not open for the automated check; no line rests on it.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-in-cleartax",
+   "title": "CSR Amendment Rules 2021",
+   "publisher": "ClearTax",
+   "kind": "independent",
+   "opened": false,
+   "terms_found": "0 of 26",
+   "lines": [],
+   "outcome": "Did not open for the automated check; no line rests on it.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-bd-sbfn-sfd06",
+   "title": "SFD circular, Bangladesh Bank (December 2023, copy)",
+   "publisher": "Bangladesh Bank (copy held by the Sustainable Banking and Finance Network)",
+   "kind": "official",
+   "opened": true,
+   "terms_found": "7 of 29",
+   "lines": [],
+   "outcome": "Read; no line was written from it, because its excerpts held nothing the page did not already say, or only page furniture.",
+   "heat": "\"heat\" is found only in \"Heating, Ventilation, and Air Conditioning\" and \"heat or steam\" in the definition of Scope 2 emissions."
+  },
+  {
+   "id": "cx-bd-sbfn-sfd03",
+   "title": "SFD Circular No. 03 of 2023: Sustainable Finance Policy for banks and financial institutions (copy)",
+   "publisher": "Bangladesh Bank (copy held by the Sustainable Banking and Finance Network)",
+   "kind": "official",
+   "opened": true,
+   "terms_found": "15 of 28",
+   "lines": [],
+   "outcome": "Read; no line was written from it, because its excerpts held nothing the page did not already say, or only page furniture.",
+   "heat": "\"heat\" is found only in \"Heating, Ventilation, and Air Conditioning\" in the list of abbreviations."
+  },
+  {
+   "id": "cx-bd-sbfn-sfd04",
+   "title": "SFD Circular No. 04 of 2023: sustainability rating of banks and financial institutions (copy)",
+   "publisher": "Bangladesh Bank (copy held by the Sustainable Banking and Finance Network)",
+   "kind": "official",
+   "opened": true,
+   "terms_found": "9 of 28",
+   "lines": [
+    {
+     "text": "Bangladesh Bank's sustainability rating of banks and financial institutions counts their CSR spending on health, education and the Climate Risk Fund, and names humanitarian relief and disaster response among CSR engagements.",
+     "shown": true
+    }
+   ],
+   "outcome": "Read; its lines are on the page.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-bd-sf-dec25",
+   "title": "Quarterly review report on sustainable finance (December 2025)",
+   "publisher": "Bangladesh Bank",
+   "kind": "official",
+   "opened": true,
+   "terms_found": "0 of 27",
+   "lines": [],
+   "outcome": "Opened, but none of its terms were found (a scanned or image-only text, or a page that refuses automated readers); no line rests on it.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-bd-sf-jun26",
+   "title": "Quarterly review report on sustainable finance (June 2026)",
+   "publisher": "Bangladesh Bank",
+   "kind": "official",
+   "opened": true,
+   "terms_found": "0 of 27",
+   "lines": [],
+   "outcome": "Opened, but none of its terms were found (a scanned or image-only text, or a page that refuses automated readers); no line rests on it.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-bd-fe-print",
+   "title": "BB issues new CSR guideline",
+   "publisher": "The Financial Express",
+   "kind": "independent",
+   "opened": false,
+   "terms_found": "0 of 30",
+   "lines": [],
+   "outcome": "Did not open for the automated check; no line rests on it.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-id-pp47-go",
+   "title": "Peraturan Pemerintah Nomor 47 Tahun 2012 tentang Tanggung Jawab Sosial dan Lingkungan Perseroan Terbatas",
+   "publisher": "Kementerian Hukum, Indonesia (peraturan.go.id)",
+   "kind": "official",
+   "opened": false,
+   "terms_found": "0 of 31",
+   "lines": [],
+   "outcome": "Did not open for the automated check; no line rests on it.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-id-pp47-medan",
+   "title": "PP 47 Tahun 2012 (salinan)",
+   "publisher": "Pemerintah Kota Medan",
+   "kind": "official",
+   "opened": false,
+   "terms_found": "0 of 29",
+   "lines": [],
+   "outcome": "Did not open for the automated check; no line rests on it.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-id-surabaya-perda",
+   "title": "Peraturan Daerah Kota Surabaya tentang penyelenggaraan tanggung jawab sosial dan lingkungan perusahaan",
+   "publisher": "Pemerintah Kota Surabaya (JDIH)",
+   "kind": "official",
+   "opened": true,
+   "terms_found": "5 of 27",
+   "lines": [
+    {
+     "text": "Surabaya's regional regulation No. 2 of 2021 on company social and environmental responsibility gives a forum set up under it the role of mediator and facilitator between the parties.",
+     "shown": true
+    }
+   ],
+   "outcome": "Read; its lines are on the page.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-id-tangerang-perda",
+   "title": "Peraturan Daerah Kota Tangerang Nomor 12 Tahun 2023",
+   "publisher": "Pemerintah Kota Tangerang (peraturan.go.id)",
+   "kind": "official",
+   "opened": false,
+   "terms_found": "0 of 30",
+   "lines": [],
+   "outcome": "Did not open for the automated check; no line rests on it.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-id-hukumonline-cirebon",
+   "title": "Pemkab Cirebon terapkan perda CSR untuk percepat pembangunan daerah",
+   "publisher": "Hukumonline",
+   "kind": "independent",
+   "opened": true,
+   "terms_found": "4 of 27",
+   "lines": [
+    {
+     "text": "Under Cirebon regency's CSR regulation, the local government can propose priority needs and companies carry them out, a news report records.",
+     "shown": true
+    }
+   ],
+   "outcome": "Read; its lines are on the page.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-id-kppod",
+   "title": "Kajian kebijakan daerah terkait penyelenggaraan tanggung jawab sosial dan lingkungan",
+   "publisher": "KPPOD (via Neliti)",
+   "kind": "independent",
+   "opened": true,
+   "terms_found": "2 of 27",
+   "lines": [],
+   "outcome": "Read; no line was written from it, because its excerpts held nothing the page did not already say, or only page furniture.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-np-nba-csr",
+   "title": "Nepal Rastra Bank tightens rules on CSR fund spending",
+   "publisher": "New Business Age",
+   "kind": "independent",
+   "opened": true,
+   "terms_found": "9 of 30",
+   "lines": [
+    {
+     "text": "Banks and financial institutions set aside at least 1 percent of net profit for CSR; in 2025, after a court ruling, Nepal Rastra Bank amended its CSR guidelines so that the funds go to the welfare of poor, disadvantaged and targeted groups, a news report records.",
+     "shown": true
+    }
+   ],
+   "outcome": "Read; its lines are on the page.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-np-nepse-csr",
+   "title": "Nepal Rastra Bank issues new CSR guidelines",
+   "publisher": "NEPSE Trading",
+   "kind": "independent",
+   "opened": true,
+   "terms_found": "11 of 28",
+   "lines": [
+    {
+     "text": "Each bank submits a half-yearly CSR spending plan to Nepal Rastra Bank; money spent outside the targeted groups, or for employees' personal benefit, can lead to action under the banking law, and rebuilding school buildings in disaster-affected areas can count, a news report records.",
+     "shown": true
+    }
+   ],
+   "outcome": "Read; its lines are on the page.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-np-ekantipur",
+   "title": "Rashtra Bank's control over expenditure of social responsibility funds",
+   "publisher": "Ekantipur",
+   "kind": "independent",
+   "opened": false,
+   "terms_found": "0 of 27",
+   "lines": [],
+   "outcome": "Did not open for the automated check; no line rests on it.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-np-pioneer",
+   "title": "Legal note: corporate social responsibility under the Industrial Enterprises Act",
+   "publisher": "Pioneer Law Associates",
+   "kind": "independent",
+   "opened": true,
+   "terms_found": "10 of 29",
+   "lines": [
+    {
+     "text": "A legal note on the Industrial Enterprises Act records that industries allocate at least one percent of annual profit to CSR, and that their annual plans and programmes for the money need no prior approval from government authorities.",
+     "shown": true
+    }
+   ],
+   "outcome": "Read; its lines are on the page.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-np-kp-2017",
+   "title": "BFIs told to spend 1 percent of profit on CSR activities",
+   "publisher": "The Kathmandu Post",
+   "kind": "independent",
+   "opened": true,
+   "terms_found": "12 of 28",
+   "lines": [
+    {
+     "text": "Nepal Rastra Bank directed banks to keep a CSR fund and spend what is collected in one financial year on projects in the next; the areas listed include education, health, natural disaster management and environmental conservation, a 2017 news report records.",
+     "shown": true
+    }
+   ],
+   "outcome": "Read; its lines are on the page.",
+   "heat": "\"heat\" is found only in the site menu (\"Theater\")."
+  },
+  {
+   "id": "cx-np-republica-literacy",
+   "title": "Banks now required to spend 5 percent out of total CSR fund on financial literacy",
+   "publisher": "Republica",
+   "kind": "independent",
+   "opened": true,
+   "terms_found": "11 of 26",
+   "lines": [
+    {
+     "text": "Banks are to spend 5 percent of their CSR fund on financial literacy, a news report records.",
+     "shown": true
+    }
+   ],
+   "outcome": "Read; its lines are on the page.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-np-sharesansar",
+   "title": "Banks spend more than they have to on corporate social responsibility",
+   "publisher": "ShareSansar",
+   "kind": "independent",
+   "opened": true,
+   "terms_found": "5 of 26",
+   "lines": [],
+   "outcome": "Read; no line was written from it, because its excerpts held nothing the page did not already say, or only page furniture.",
+   "heat": "\"heat\" is found only in the site menu (\"Stock Heat Map\")."
+  },
+  {
+   "id": "cx-ph-gt-alert",
+   "title": "Adoption of PFRS sustainability disclosures and issuance of reporting guidelines",
+   "publisher": "Grant Thornton Philippines",
+   "kind": "industry",
+   "opened": true,
+   "terms_found": "5 of 28",
+   "lines": [],
+   "outcome": "Read; no line was written from it, because its excerpts held nothing the page did not already say, or only page furniture.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-ph-sycip",
+   "title": "SEC adopts revised sustainability reporting requirements; large non-listed entities now covered",
+   "publisher": "SyCip Salazar Hernandez & Gatmaitan",
+   "kind": "independent",
+   "opened": true,
+   "terms_found": "5 of 28",
+   "lines": [
+    {
+     "text": "Memorandum Circular No. 16 of 2025 took effect on 8 January 2026 and replaced Memorandum Circular No. 4 of 2019; it extends sustainability reporting to large non-listed companies, a law firm's bulletin records.",
+     "shown": true
+    }
+   ],
+   "outcome": "Read; its lines are on the page.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-ph-rajah",
+   "title": "Securities and Exchange Commission adopts reporting standards on sustainability disclosures",
+   "publisher": "Rajah & Tann Asia",
+   "kind": "independent",
+   "opened": true,
+   "terms_found": "7 of 27",
+   "lines": [],
+   "outcome": "Read; no line was written from it, because its excerpts held nothing the page did not already say, or only page furniture.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-ph-mb-2026",
+   "title": "SEC tightens sustainability disclosure requirements to build market credibility",
+   "publisher": "Manila Bulletin",
+   "kind": "independent",
+   "opened": false,
+   "terms_found": "0 of 26",
+   "lines": [],
+   "outcome": "Did not open for the automated check; no line rests on it.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-ph-gt-csr",
+   "title": "Not your old CSR report: the Philippines moves forward on sustainability reporting",
+   "publisher": "Grant Thornton Philippines",
+   "kind": "industry",
+   "opened": true,
+   "terms_found": "6 of 26",
+   "lines": [],
+   "outcome": "Read; no line was written from it, because its excerpts held nothing the page did not already say, or only page furniture.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-lk-ira-2017",
+   "title": "Inland Revenue Act, No. 24 of 2017",
+   "publisher": "Government of Sri Lanka (Department of Government Printing)",
+   "kind": "official",
+   "opened": false,
+   "terms_found": "0 of 29",
+   "lines": [],
+   "outcome": "Did not open for the automated check; no line rests on it.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-lk-ira-consol",
+   "title": "Consolidated Inland Revenue Act No. 24 of 2017",
+   "publisher": "TaxAdvisor.lk",
+   "kind": "independent",
+   "opened": true,
+   "terms_found": "18 of 28",
+   "lines": [],
+   "outcome": "Read; no line was written from it, because its excerpts held nothing the page did not already say, or only page furniture.",
+   "heat": "\"heat\" was found somewhere in the full text, perhaps inside a longer word; the excerpts kept do not show it, so nothing is claimed from it."
+  },
+  {
+   "id": "cx-lk-ira-faq",
+   "title": "FAQ on the new Inland Revenue Act",
+   "publisher": "TaxAdvisor.lk",
+   "kind": "independent",
+   "opened": true,
+   "terms_found": "7 of 26",
+   "lines": [
+    {
+     "text": "A tax adviser's answers on the Inland Revenue Act list, among qualifying payments, a donation in money or otherwise to the Government of Sri Lanka or to a local authority.",
+     "shown": true
+    }
+   ],
+   "outcome": "Read; its lines are on the page.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-lk-srilankalaw",
+   "title": "Inland Revenue Act",
+   "publisher": "Laws of Sri Lanka",
+   "kind": "independent",
+   "opened": true,
+   "terms_found": "16 of 26",
+   "lines": [],
+   "outcome": "Read; no line was written from it, because its excerpts held nothing the page did not already say, or only page furniture.",
+   "heat": "\"heat\" was found somewhere in the full text, perhaps inside a longer word; the excerpts kept do not show it, so nothing is claimed from it."
+  },
+  {
+   "id": "cx-th-rd-donation",
+   "title": "Donation (company)",
+   "publisher": "The Revenue Department, Thailand",
+   "kind": "official",
+   "opened": true,
+   "terms_found": "9 of 30",
+   "lines": [
+    {
+     "text": "The Revenue Department's guide lists donations for public charity, to public hospitals and public educational institutions among them, as deductible up to 2% of net profit.",
+     "shown": true
+    },
+    {
+     "text": "The same guide lists the cost of building and maintaining a playfield, park or sports field for a double deduction.",
+     "shown": true
+    }
+   ],
+   "outcome": "Read; its lines are on the page.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-th-pwc-deduct",
+   "title": "Thailand: corporate deductions",
+   "publisher": "PwC Worldwide Tax Summaries",
+   "kind": "industry",
+   "opened": true,
+   "terms_found": "7 of 29",
+   "lines": [],
+   "outcome": "Read; no line was written from it, because its excerpts held nothing the page did not already say, or only page furniture.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-th-rsm-deduct",
+   "title": "What can be deducted under Thai tax law?",
+   "publisher": "RSM Thailand",
+   "kind": "industry",
+   "opened": true,
+   "terms_found": "7 of 27",
+   "lines": [],
+   "outcome": "Read; no line was written from it, because its excerpts held nothing the page did not already say, or only page furniture.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  },
+  {
+   "id": "cx-th-forvis",
+   "title": "Year-end corporate income tax review: deductions and incentives",
+   "publisher": "Forvis Mazars Thailand",
+   "kind": "industry",
+   "opened": true,
+   "terms_found": "10 of 27",
+   "lines": [
+    {
+     "text": "Some donations made through the e-Donation system qualify for a 200% deduction for set periods, capped at 10% of net profits, a tax adviser's year-end review records.",
+     "shown": true
+    }
+   ],
+   "outcome": "Read; its lines are on the page.",
+   "heat": "Not found in the text read (describes the document, never the country)."
+  }
+ ]
+}

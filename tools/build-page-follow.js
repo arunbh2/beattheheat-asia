@@ -21,6 +21,7 @@ const ext = s => s ? ` <span class="src">${esc(T.READ.source)} <a href="${esc(s.
 
 // every shown line of a page, with its checked source (the lens and report pages through build-lens-tools.js's pool)
 function lines(slug) {
+  if (slug === "understand/csr") { const C = require("./csr-text.js"); return C.gate(C.ALL()).shown.map(c => ({ text: c.text, src: src(c) })); }
   if (slug === "understand/corporate-esg" || slug === "act/workplace-heat-law") {
     const E = require("./esg-workplace-text.js"), all = slug === "act/workplace-heat-law" ? E.ALL_LAW() : E.ALL_ESG(), shown = new Set(E.gate(all).shown);
     return all.filter(c => shown.has(c)).map(c => ({ text: c.text, src: src(c) }));
@@ -127,8 +128,8 @@ function pages({ V } = {}) {
 
 // ---------- "Read on the newest pages" on city and country pages ----------
 function placeBlock(place, terms, all, opts = {}) {
-  const R = T.READ, re = words(terms), n = T.PAGES.length;
-  const hits = T.PAGES.map(p => ({ p, ls: all[p.slug].filter(l => re.test(l.text)) }));
+  const R = T.READ, re = words(terms), n = T.PLACE.length;
+  const hits = T.PLACE.map(p => ({ p, ls: all[p.slug].filter(l => re.test(l.text)) }));
   const named = hits.filter(x => x.ls.length);
   const item = ({ p, ls }) => `<li><a href="/${p.slug}/"><b>${esc(p.short)}</b></a>${ls.length ? `<ul class="br-ex">${ls.slice(0, 2).map(l => `<li>${esc(l.text)}${ext(l.src)}</li>`).join("")}</ul>${ls.length > 2 ? `<p class="src">${esc(R.moreLead)} <a href="/${p.slug}/">${esc(R.more(ls.length - 2))}</a></p>` : ""}` : ` <span class="sol-note">${esc(R.none(opts.noneOf || place))}</span>`}</li>`;
   // the pages that do not name the place are listed once, together, so the same sentence is not repeated page by page
@@ -137,7 +138,7 @@ function placeBlock(place, terms, all, opts = {}) {
   return { k: named.length, html: `<section class="container hub" aria-label="${esc(R.h)}" id="newest-pages"><h2 class="hub-h">${esc(R.h)}</h2><p class="hub-p">${esc(R.lede(R.count(named.length, n, place)))}${opts.every ? ` ${esc(R.region)} ${esc(R.regionNote)}` : ""}</p>${named.length ? `<ul class="he-list">${named.map(item).join("")}</ul>` : ""}${restHtml}</section>` };
 }
 function context() {
-  const all = {}; T.PAGES.forEach(p => { all[p.slug] = lines(p.slug); });
+  const all = {}; T.PLACE.forEach(p => { all[p.slug] = lines(p.slug); });
   const ins = (file, block) => {
     if (!fs.existsSync(file)) return false;
     let h = fs.readFileSync(file, "utf8").replace(/\n?\s*<!--rn-ctx-->[\s\S]*?<!--\/rn-ctx-->/, ""); const at = h.lastIndexOf("</main>"); if (at < 0) return false;
@@ -160,12 +161,12 @@ function context() {
 
 // as text for llms-full.txt: what each place is named in, from the same lines
 function md(site = T.SITE) {
-  const all = {}; T.PAGES.forEach(p => { all[p.slug] = lines(p.slug); });
+  const all = {}; T.PLACE.forEach(p => { all[p.slug] = lines(p.slug); });
   const out = [`## The newest pages, ${T.IN_SHORT.label.toLowerCase()}`, "", "The fifty-word reading at the opening of each page, also on its two-page printed sheet.", "",
     ...T.PAGES.map(p => `- ${p.short} (${site}/${p.slug}/, printed sheet ${site}/print/${sheetSlug(p.slug)}/): ${T.SHORT[p.slug]}`), "",
     `## ${T.READ.h}, by country`, "", "Which of the newest pages name each country in their checked lines (page addresses below; the lines are on each page)."];
   for (const c of require("./open-data/regions.json").countries) {
-    const re = words([c.name, ...(T.DEMONYM[c.name] || [])]), named = T.PAGES.filter(p => all[p.slug].some(l => re.test(l.text)));
+    const re = words([c.name, ...(T.DEMONYM[c.name] || [])]), named = T.PLACE.filter(p => all[p.slug].some(l => re.test(l.text)));
     out.push(`- ${c.name}: ${named.length ? named.map(p => `${p.short} (${site}/${p.slug}/)`).join("; ") : "not named yet on these pages"}`);
   }
   return out.join("\n");
@@ -182,7 +183,9 @@ function sheetData(p) {
   const num = s => { if (!s) return null; let i = sources.findIndex(x => x.url === s.url); if (i < 0) { sources.push(s); i = sources.length - 1; } return i + 1; };
   const shown = ls.map(l => ({ text: l.text, n: num(l.src) }));
   let qs = [], note;
-  if (p.slug === "understand/corporate-esg") {
+  if (p.slug === "understand/csr") {
+    const W = require("./csr-words.js"); qs = W.QUESTIONS.all.slice(); note = W.NOT_ADVICE;
+  } else if (p.slug === "understand/corporate-esg") {
     const ok = E.gate(E.ALL_ESG()).shown, line = k => ok.find(c => c.key === k || c.over === k);
     const list = E.ASK.list.filter(([, , k]) => line(k));
     const take = role => list.filter(([r, rule]) => r === role && !rule).map(x => x[3]);

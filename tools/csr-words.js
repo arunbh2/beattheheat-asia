@@ -92,7 +92,7 @@ const NOTE = {
 
 const TOOL = {
   id: "prepare", h: "Prepare a CSR proposal for heat",
-  lede: "Choose a country, a heat protection and who would carry it out. You get the checked lines that speak to it, Common Shade's reading of where it could sit, the questions a CSR committee tends to ask, a concept note and a checklist to print, copy or download.",
+  lede: "Say whether you are preparing a proposal or reading proposals for a company, then choose a country, a heat protection and who would carry it out. You get the checked lines that speak to it, Common Shade's reading of where it could sit and which pot pays for what, a plan for the years after the first, the questions a CSR committee tends to ask, a concept note and a checklist to print, copy or download.",
   nojs: "This tool needs JavaScript. Without it, the country rules below are listed in full, and the checklist is printed at the end of this page.",
   empty: "Choose a country, a heat protection and who would carry it out.",
   none: "None of the checked lines for this country speaks to this choice directly. That describes the lines read here, not the rules.",
@@ -120,4 +120,88 @@ const LIMITS = [
 ];
 const LINKS = [["/understand/corporate-esg/", "Corporate ESG and supply chains"], ["/plan/national/", "National heat plan workbook"], ["/heat-economy/who-keeps-it-running/", "Who keeps it running"], ["/fund/public-finance/", "Public finance and procurement"], ["/community-cooling-spaces/", "Community cooling spaces"], ["/heat-network/", "Organisations working on extreme heat"]];
 
-module.exports = { NOT_ADVICE, PRIMER, ACTION, IMPL, QUESTIONS, CHECKLIST, NOTE, TOOL, READING, PRACTICE, LIMITS, LINKS };
+// "Company giving rules here" on country and city pages (tools/build-csr.js context(), between <!--csr-ctx--> markers)
+const PLACE = {
+  h: country => `Company giving rules in ${country}`,
+  lede: "What the corporate social responsibility (CSR) rules read on Common Shade ask of companies here, in their own checked words, and a tool to prepare a proposal for heat protection.",
+  city: (city, country) => `These are ${country}'s national rules. They say nothing specific about ${city}; a city or district team can use them to prepare a proposal.`,
+  kind: "Kind of rule, as Common Shade reads it:",
+  reading: "Common Shade's reading, not the sources':",
+  more: k => `${k} more ${k === 1 ? "line" : "lines"} on the page`,
+  tool: country => `Prepare a CSR proposal for heat in ${country}`,
+  rules: country => `Read ${country}'s rules`,
+  note: "Not legal, tax or financial advice.",
+};
+
+// Phase 2 of briefs/csr-100x-prompt.md: the workbook beside the concept note. All of it is Common Shade's, labelled.
+// "Year two, written down": the reader's own figures for capital and running costs and who pays in each of the first
+// three years; no default figures, no conversion, no payback (understand/csr/csr-core.js plan()).
+const PLAN = {
+  h: "Year two, written down",
+  lede: "Heat protection tends to fail when nobody pays to keep it running. Enter your own figures, in one currency, and say who pays in each year. Nothing is filled in for you, nothing is converted, and what you enter stays in this browser.",
+  cap: "Capital cost (to build or buy)", run: "Running cost each year (staff, water, power, repair)", cur: "Currency, as you write it",
+  capBy: "Capital paid by", year: "Year {n}: running cost paid by", after: "After year 3, kept running by",
+  payers: [["csr", "CSR money"], ["city", "A city or local body"], ["public", "A government department or disaster authority"], ["community", "A community group"], ["implementer", "The implementer's own funds"], ["none", "Not decided yet"]],
+  choose: "Choose",
+  total: "Over three years, capital and running costs come to {t}.",
+  csr: "CSR money is set to cover {c} of that {t}.",
+  gap: "No payer is named yet for {years}. A committee is likely to ask about it.",
+  noAfter: "No one is named yet to keep it running after year 3.",
+  nofig: "Enter the capital and running costs to see the three-year total.",
+  bad: "Enter a figure of zero or more, without commas or currency signs.",
+  saved: "Saved in this browser only.",
+  md: "Year two, written down (the proposer's own figures)",
+};
+// "Which pot pays for what": Common Shade's reading, by protection, of what public money already tends to cover and what
+// CSR money could add. A reading of how such programmes are usually set up, never a statement about a place's budget.
+const POTS = {
+  h: "Which pot pays for what",
+  label: "Common Shade's reading, not the sources'",
+  lede: "CSR money goes further when it adds to what public money already does. Check the city's or district's heat action plan and budget first; the plan may already name this protection.",
+  by_action: {
+    water: ["Public water and health programmes often pay for supply and testing.", "CSR money could add points where people wait or work in heat, and their upkeep through the season."],
+    shade: ["Housing, school and public works budgets often pay for buildings.", "CSR money could add cool roofs or shade on buildings already planned or standing, with the owner's agreement to maintain them."],
+    cooling: ["Disaster and health budgets sometimes pay to open cooling spaces in a declared heatwave.", "CSR money could add the hours, staff and water that keep a space open by day and night through the season."],
+    warn: ["Weather services and disaster authorities issue warnings.", "CSR money could add the last step: reaching people who do not read or use phones, in their languages."],
+    health: ["Health departments pay for staff and medicines.", "CSR money could add equipment, cool rooms and training that the department agrees to staff and keep."],
+    income: ["Social protection and public works programmes, where they exist, decide who is paid in heat.", "CSR money could add rest places and water at work sites; replacing a day's income is usually a public or employer duty."],
+    green: ["City parks and forestry budgets often plant trees.", "CSR money could add watering and care in the first years, when most young trees are lost."],
+    data: ["Cities and weather services hold most heat data.", "CSR money could add local measurement or mapping that the city agrees to use and keep up to date."],
+  },
+  public: "What the checked lines say about working with a public body",
+  none: "None of the checked lines for this country speaks about working with a public body. That describes the lines read here, not the rules.",
+  links: [["/plan/national/", "National heat plan workbook"], ["/fund/public-finance/", "Public finance and procurement"], ["/resources/heat-action-plans/india/", "India heat action plan archive"]],
+};
+// "Reading a heat proposal": for a company's CSR team. Questions, never a score.
+const COMMITTEE = {
+  h: "Reading a heat proposal",
+  lede: "For a company's CSR team or committee. Questions to read a heat proposal by, from the same checked lines and readings. Nothing is marked or totted up: the decision stays with the committee.",
+  roles: [["seek", "I am preparing a proposal"], ["read", "I read proposals for a company"]], role: "I am",
+  all: [
+    "Which item in our CSR policy and in the rules does this sit under, in the rule's own words?",
+    "Does the proposal show who pays to keep it running in years two and three, and after?",
+    "Does it add to the city's or district's heat action plan, or repeat what public money already covers?",
+    "Will it be open or working in the hottest weeks and at the hours people need it?",
+    "How are older persons, persons with disabilities, women and outdoor workers able to use it?",
+    "What will be counted, how, and who reviews it, without collecting more personal data than needed?",
+    "Is the implementer registered as the rules require, and who owns what is built or bought?",
+  ],
+  look: "In the running-cost plan, look for",
+  lookFor: ["capital and running costs set out apart", "a payer named for each year", "a written agreement from whoever keeps it running after the CSR period"],
+  md: "Reading a heat proposal: questions for a CSR committee",
+  btn: { print: "Print the questions", copy: "Copy the questions", save: "Download the questions" },
+};
+// Four questions that recur in every country (Lever 1 of briefs/csr-100x-prompt.md). Each country answers each only
+// from a checked line; otherwise "Not found in the sources read" (the owner's wording, 10 December 2026), which
+// describes the lines read here, never the country's rules.
+const COMMON = [
+  { id: "running", q: "Can CSR money pay running costs, such as upkeep, water or power?" },
+  { id: "public", q: "Can it go through a government body or a city?" },
+  { id: "staff", q: "Can it pay staff?" },
+  { id: "years", q: "Can it cover several years?" },
+];
+const COMMON_W = { h: "Four common questions", lede: "The same four questions, country by country, answered only from the checked lines on this page.", none: "Not found in the sources read", note: "\"Not found in the sources read\" describes the lines read here, not the country's rules. It is not a no." };
+// what the checked lines say about the chosen implementer (lines tagged with it, not "all")
+const IMPL_H = "What the checked lines say about who carries it out";
+
+module.exports = { COMMON, COMMON_W, PLAN, POTS, COMMITTEE, IMPL_H, PLACE, NOT_ADVICE, PRIMER, ACTION, IMPL, QUESTIONS, CHECKLIST, NOTE, TOOL, READING, PRACTICE, LIMITS, LINKS };

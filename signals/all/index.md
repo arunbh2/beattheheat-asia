@@ -1,11 +1,11 @@
 ---
 title: "Signals: every record"
 url: https://beattheheat.asia/signals/all/
-updated: 2026-12-07
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
-> All 66 records on Signals, newest first, on one page.
+> All 69 records on Signals, newest first, on one page.
 
 Signals
 
@@ -1480,6 +1480,67 @@ ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026
 
 Explore on Common Shade[Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/#farm)[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)[Heat-tolerant seed that farmers can get and want](https://beattheheat.asia/actions/#heatseed)[Shade, water and cooling for animals](https://beattheheat.asia/actions/#animalcool)
 
+CommitmentLatest development May 2026
+
+### [Nepal's plan to pool CSR funds meets opposition](https://beattheheat.asia/signals/#sig-np-csr-centralise-2026)
+
+Government of Nepal Nepal
+
+In May 2026, Nepal's private sector opposed a government plan to centralise CSR funds, a news report records. Where the money is pooled decides who a heat proposal is written for: each company, or a government fund.
+
+Heat link: Common Shade's reading Pooling would change who decides on CSR spending, heat protection included; the report does not name heat.
+
+What is tracked (1 deliverable)
+
+#### A government plan to centralise CSR funds Funding
+
+- AnnouncedAnnounced, May 2026: reported
+
+Funded and Delivered: not verified in the sources checked. No evaluation found. Adopted: not tracked for this kind of deliverable.
+
+Next step, as the sources describe itA decision on the plan. Commitment made by Government of Nepal.
+
+Evidence, history and what is not known
+
+#### A government plan to centralise CSR funds
+
+- May 2026 **Announced**. Plan reported, with the private sector's opposition
+
+- [The Kathmandu Post, Private sector opposes government plan to centralise CSR funds](https://kathmandupost.com/money/2026/05/27/private-sector-opposes-government-plan-to-centralise-csr-funds) Secondary
+The report records the plan and the opposition to it. reported: checked 9 December 2026 for “CSR”, “centralise”, “government”, “private sector”From the checked page…es from directly spending money allocated under corporate social responsibility (CSR), a move that has created uncertainty in the private sector.
+
+Not known yet
+
+- Whether the plan was adopted: not found in the sources checked
+
+What would change this recordA decision on the plan.
+
+ReviewRecord last reviewed 10 December 2026. Sources last checked 9 December 2026. Next review due 10 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: Nepal
+
+**Type of protection**: Earnings or social protection
+
+**Equity provisions**: Not assessed
+
+**Who delivers**: Government of Nepal
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Announced (proposed)
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[Read beside it](https://beattheheat.asia/understand/csr/#c-np)[Nepal](https://beattheheat.asia/countries/nepal/)[Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash)[Paying for protection](https://beattheheat.asia/paying-for-protection/)
+
 FindingLatest development May 2026
 
 ### [April's pre-monsoon heatwave was made three times more likely](https://beattheheat.asia/signals/#sig-south-asia-pre-monsoon-2026)
@@ -2576,6 +2637,69 @@ Read by script from this record's own summary and its derived stage. Progress is
 
 Explore on Common Shade[Read beside it](https://beattheheat.asia/heat-and-security/)[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)
 
+CommitmentLatest development December 2025
+
+### [The Philippines' SEC adopts sustainability disclosure standards](https://beattheheat.asia/signals/#sig-ph-sec-sustainability-2025)
+
+Securities and Exchange Commission, Philippines Philippines
+
+In December 2025, the Philippines' Securities and Exchange Commission adopted PFRS S1 and PFRS S2, sustainability and climate-related disclosure standards, by Memorandum Circular No. 16 of 2025; a news report described the change as tightening CSR reporting. Disclosure rules decide what a company tells the public about climate risk and its community work.
+
+Heat link: Common Shade's reading Climate-related disclosures are where a company's exposure to heat, and its work on heat protection, would become visible; the circular does not name heat.
+
+What is tracked (1 deliverable)
+
+#### Sustainability and climate-related disclosure standards (PFRS S1 and S2) for companies the SEC regulates Rule or guideline
+
+- AdoptedAdopted, December 2025: original checked
+
+Announced: no separate evidence recorded. Delivered: not verified in the sources checked. No evaluation found. Funded: not tracked for this kind of deliverable.
+
+Next step, as the sources describe itFirst disclosures under the standards. Commitment made by Securities and Exchange Commission, Philippines.
+
+Evidence, history and what is not known
+
+#### Sustainability and climate-related disclosure standards (PFRS S1 and S2) for companies the SEC regulates
+
+- December 2025 **Adopted**. Memorandum Circular No. 16 of 2025
+
+- [Securities and Exchange Commission, Philippines (Grant Thornton copy), SEC Memorandum Circular No. 16, Series of 2025: adoption of PFRS on sustainability disclosures](https://www.grantthornton.com.ph/contentassets/2960c737e3264797a043e6918bc117b2/2026mc_sec-mc-no-16-s-of-2025-adoption-of-philippine-financial-reporting-standards-pfrs-on-sustainability-disclosures.pdf) Original
+The circular adopts PFRS S1 and PFRS S2 for publicly listed companies. original checked: checked 9 December 2026 for “Memorandum Circular No. 16”, “PFRS S1”, “PFRS S2”, “publicly listed”, “climate-related”From the checked pagePermitted to disclose information on only climate-related risks and opportunities: one (1) year for Tiers 1 & 2, two (2) years for Tier 3; 2.
+- [Daily Tribune, SEC tightens CSR reporting rules](https://tribune.net.ph/2025/12/27/sec-tightens-csr-reporting-rules) Secondary
+A news report describes the change as tightening CSR reporting. reported: checked 9 December 2026 for “CSR”, “SEC”, “reporting”, “Memorandum Circular”From the checked pageIn SEC Memorandum Circular (MC) 16, series of 2025, issued on 22 December, the regulator adopted the Philippine Financial Reporting Standards (PFRS) on Sust…
+
+Not known yet
+
+- Whether disclosures under the standards name heat: not found in the sources checked
+
+What would change this recordFirst disclosures under the standards.
+
+ReviewRecord last reviewed 10 December 2026. Sources last checked 9 December 2026. Next review due 10 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: Philippines
+
+**Type of protection**: Earnings or social protection
+
+**Equity provisions**: Not assessed
+
+**Who delivers**: Securities and Exchange Commission, Philippines
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Approved or adopted
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[Read beside it](https://beattheheat.asia/understand/csr/#c-ph)[Philippines](https://beattheheat.asia/countries/philippines/)[Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash)
+
 CommitmentLatest development November 2025
 
 ### [Tamil Nadu and the UK set up a Heat Resilience Centre for the state](https://beattheheat.asia/signals/#sig-tamil-nadu-heat-resilience-centre)
@@ -2719,6 +2843,69 @@ Health and equity reach
 Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
 
 Explore on Common Shade[Bangladesh](https://beattheheat.asia/countries/bangladesh/)[Heat action plans](https://beattheheat.asia/actions/#hap)[Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres)
+
+CommitmentLatest development September 2025
+
+### [Bangladesh Bank asks lenders for an annual CSR budget](https://beattheheat.asia/signals/#sig-bd-bank-csr-budget-2025)
+
+Bangladesh Bank Bangladesh
+
+Bangladesh Bank asked banks and financial institutions to submit their annual CSR budget to it, by February, news reports record. The rule shapes when a heat proposal to a bank's CSR desk can be planned in.
+
+Heat link: Common Shade's reading The budget rule shapes when CSR money for heat protection can be planned; the reports do not name heat.
+
+What is tracked (1 deliverable)
+
+#### An annual CSR budget filed with Bangladesh Bank by February Rule or guideline
+
+- AdoptedAdopted, September 2025: reported
+
+Announced: no separate evidence recorded. Delivered: not verified in the sources checked. No evaluation found. Funded: not tracked for this kind of deliverable.
+
+Next step, as the sources describe itBudgets filed and reported. Commitment made by Bangladesh Bank.
+
+Evidence, history and what is not known
+
+#### An annual CSR budget filed with Bangladesh Bank by February
+
+- September 2025 **Adopted**. Instruction to banks and financial institutions reported
+
+- [United News of Bangladesh, Bangladesh Bank mandates annual CSR budget submission for banks and financial institutions](https://unb.com.bd/category/Business/bangladesh-bank-mandates-annual-csr-budget-submission-for-banks-and-financial-institutions/167821) Secondary
+The report records the instruction to submit an annual CSR budget. reported: checked 9 December 2026 for “CSR”, “budget”, “February”, “Bangladesh Bank”From the checked pageBangladesh Bank has taken this measure is intended to ensure the proper use of CSR funds, as per the established policy guidelines, said in the directive.
+- [The Daily Star, Lenders asked to file annual CSR budget by Feb](https://www.thedailystar.net/business/news/lenders-asked-file-annual-csr-budget-feb-3981751) Secondary
+A second report records the same instruction. reported: checked 9 December 2026 for “CSR”, “budget”, “February”, “Bangladesh Bank”From the checked page…le annual CSR budget by Feb Published: 9 September 2025 Updated: 10 September 2025, 00:08 BUSINESS SHARE Star Business Report The Bangladesh Bank has directed all scheduled banks and non-bank financial institutions (NBFIs) to submit their annual corporate social responsibili…
+
+Not known yet
+
+- How much of the budgets goes to heat or disaster preparedness: not found in the sources checked
+
+What would change this recordBudgets filed and reported.
+
+ReviewRecord last reviewed 10 December 2026. Sources last checked 9 December 2026. Next review due 10 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: Bangladesh
+
+**Type of protection**: Earnings or social protection
+
+**Equity provisions**: Not assessed
+
+**Who delivers**: Bangladesh Bank
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Approved or adopted
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[Read beside it](https://beattheheat.asia/understand/csr/#c-bd)[Bangladesh](https://beattheheat.asia/countries/bangladesh/)[Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash)
 
 CommitmentLatest development August 2025
 

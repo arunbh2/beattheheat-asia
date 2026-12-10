@@ -7,16 +7,4 @@ X-WR-CALNAME:Common Shade: Signals, scheduled dates
 X-WR-CALDESC:Dates that commitments tracked on Common Shade's Signals are
   scheduled to reach\, and the next El Niño bulletin. A date reached is 
  not evidence of implementation.
-BEGIN:VEVENT
-UID:enso-next-2026-12-10@beattheheat.asia
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Next scheduled bulletin: NOAA Climate Prediction Center\, ENSO Di
- agnostic Discussion
-DESCRIPTION:The El Niño watch on Signals is reviewed against each new bu
- lletin. https://beattheheat.asia/signals/#el-nino-watch
-URL:https://beattheheat.asia/signals/#el-nino-watch
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

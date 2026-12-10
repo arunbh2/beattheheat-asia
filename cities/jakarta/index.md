@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Jakarta: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/jakarta/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -285,6 +285,19 @@ The lines on Common Shade's newest pages that name this place, each in its docum
 
 - [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/)
 - The Asian Development Bank's Urban Heat and Health (HEAT) Toolkit was used in Jakarta to map heat-risk hotspots, weighing heat exposure with vulnerability, informal settlements, critical infrastructure and access to cooling and health care. Source: [World Economic Forum (with the Asian Development Bank), 2026](https://www.weforum.org/stories/climate-action-and-waste-reduction/extreme-heat-economic-risk-asia-pacific)
+
+## Company giving rules in Indonesia
+
+What the corporate social responsibility (CSR) rules read on Common Shade ask of companies here, in their own checked words, and a tool to prepare a proposal for heat protection. These are Indonesia's national rules. They say nothing specific about Jakarta; a city or district team can use them to prepare a proposal.
+
+**Kind of rule, as Common Shade reads it:** A duty for companies working with natural resources
+
+- Article 74 of Law No. 40 of 2007 on limited liability companies requires companies doing business in, or related to, natural resources to carry out social and environmental responsibility. Source: [Indonesia Investments, 2020](https://www.indonesia-investments.com/business/foreign-investment/company-law-indonesia/item8311)
+- Government Regulation 47 of 2012 says this responsibility is planned in the company's annual work plan, budgeted as a company cost with regard to propriety and fairness, and reported in the annual report. Source: [Ministry of Finance, Indonesia (JDIH), 2012](https://jdih.kemenkeu.go.id/fulltext/2012/47tahun2012pp.htm)
+
+**Common Shade's reading, not the sources':** Indonesia's rule is a duty rather than a fixed share of profit; how much is spent is left to the company's plan and its sense of what is proper and fair.
+
+[Prepare a CSR proposal for heat in Indonesia](https://beattheheat.asia/understand/csr/?c=id#prepare) · [Read Indonesia's rules](https://beattheheat.asia/understand/csr/#c-id) (3 more lines on the page). Not legal, tax or financial advice.
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Indonesia: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=ID)
 

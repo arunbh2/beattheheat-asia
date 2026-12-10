@@ -1,7 +1,7 @@
 ---
 title: "Thailand: heat country snapshot"
 url: https://beattheheat.asia/countries/thailand/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -639,6 +639,19 @@ The lines on Common Shade's newest pages that name this place, each in its docum
 
 - [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/)
 - Thailand, Bank of Thailand, annual report, 2024: Its first pilot test in 2024 focused on physical risk with 11 banks, preparing for a scenario of severe and sudden major flooding in 2030. Source: [Bank of Thailand (BOT), 2024](https://www.bot.or.th/content/dam/bot/documents/en/research-and-publications/reports/annual-report/AnnualReport_2024Eng.pdf)
+
+## Company giving rules in Thailand
+
+What the corporate social responsibility (CSR) rules read on Common Shade ask of companies here, in their own checked words, and a tool to prepare a proposal for heat protection.
+
+**Kind of rule, as Common Shade reads it:** Reporting for listed companies; an industry certification
+
+- Listed companies report on sustainability in Form 56-1 One Report, which asks about environmental and social matters including community, human rights and climate. Source: [Securities and Exchange Commission, Thailand, 2022](https://www.sec.or.th/TH/Documents/OneReport/OneReport-ESG.pdf)
+- The SEC's One Report replaced separate annual filings for listed companies from 2022. Source: [Tilleke & Gibbins, 2021](https://www.tilleke.com/insights/thailands-sec-unifies-annual-report-listed-companies/35/)
+
+**Common Shade's reading, not the sources':** In Thailand, the rules read here shape what companies report, and a certification rewards social responsibility in industry; spending is voluntary.
+
+[Prepare a CSR proposal for heat in Thailand](https://beattheheat.asia/understand/csr/?c=th#prepare) · [Read Thailand's rules](https://beattheheat.asia/understand/csr/#c-th) (5 more lines on the page). Not legal, tax or financial advice.
 
 **Background figures from open data.** National context from open public sources, each with its year. They describe the country, not heat risk, and not any city or group within it.
 

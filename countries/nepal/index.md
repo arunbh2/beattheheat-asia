@@ -1,7 +1,7 @@
 ---
 title: "Nepal: heat country snapshot"
 url: https://beattheheat.asia/countries/nepal/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -623,7 +623,7 @@ Intervention type, as SEforALL's guide groups them: Public good or social protec
 
 What each lever is expected to change comes from its own source; an evaluation, where one is found, is not proof of cause.
 
-- What is moving here: [Signals](https://beattheheat.asia/signals/).
+- What is moving here: [the records Signals follows for Nepal](#sg-ctx-h).
 - An open question: Where a national heat plan names who holds each lever, do warnings turn into action faster than where holders are not named? [On the learning agenda](https://beattheheat.asia/evidence-map/#q-national-handoffs).
 
 [Turn this into budget lines: the national workbook](https://beattheheat.asia/plan/national/?country=nepal)
@@ -659,6 +659,19 @@ The lines on Common Shade's newest pages that name this place, each in its docum
 - Public employment and public works, such as Nepal's National Employment Promotion Program and the rural employment guarantees in India and Bangladesh: during heat alerts, working hours could move away from the hottest part of the day, with shade, water and rest at worksites. Source: [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
 - Community health workers (accredited social health activists in India, female community health volunteers in Nepal, government and NGO networks in Bangladesh): heat warnings, referral and care through the protocols they already use, reaching people a mass-media alert misses. Source: [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
 
+## Company giving rules in Nepal
+
+What the corporate social responsibility (CSR) rules read on Common Shade ask of companies here, in their own checked words, and a tool to prepare a proposal for heat protection.
+
+**Kind of rule, as Common Shade reads it:** A share of profit, by law, under the Industrial Enterprises Act; a rule for banks
+
+- Section 54 of the Industrial Enterprises Act requires medium and large industries, and smaller ones with an annual turnover above one hundred fifty million rupees, to set aside at least one percent of annual net profit for corporate social responsibility, spent through an annual plan. Source: [Nepal Laws, 2020](https://nepallaws.com/Laws/industrial-enterprises-act-2076/chapter-9-miscellaneous/section-54-provisions-relating-to-corporate-social-responsibility/)
+- The Act lets the amount spent on corporate social responsibility be deducted as an expense. Source: [Government of Nepal (copy held by the Ministry of Foreign Affairs, Thailand), 2020](https://image.mfa.go.th/mfa/0/5bdN9SBnCZ/File_PDF/Industrial_Enterprises_Act__2020.pdf)
+
+**Common Shade's reading, not the sources':** Nepal's rules are a share of profit for industries and for banks. Whether CSR money is pooled by the government or spent by each company was an open question in 2026.
+
+[Prepare a CSR proposal for heat in Nepal](https://beattheheat.asia/understand/csr/?c=np#prepare) · [Read Nepal's rules](https://beattheheat.asia/understand/csr/#c-np) (8 more lines on the page). Not legal, tax or financial advice.
+
 **Background figures from open data.** National context from open public sources, each with its year. They describe the country, not heat risk, and not any city or group within it.
 
 - Annual mean fine particulate matter (PM2.5), whole country: 46.7 µg/m³ (2023) World Health Organization
@@ -676,9 +689,11 @@ The lines on Common Shade's newest pages that name this place, each in its docum
 
 ## What is moving here
 
-No development in Nepal is tracked on Signals yet. This describes the records kept here, not what is happening in Nepal.
+Developments in Nepal tracked on Signals, newest first, with the furthest step each has evidence for.
 
-[22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+- [Nepal's plan to pool CSR funds meets opposition](https://beattheheat.asia/signals/#sig-np-csr-centralise-2026) Announced, reported · latest development May 2026
+
+[On Signals, with the evidence](https://beattheheat.asia/signals/?place=nepal) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ---
 Human edition: https://beattheheat.asia/countries/nepal/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

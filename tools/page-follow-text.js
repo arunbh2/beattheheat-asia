@@ -26,6 +26,9 @@ const PAGES = [
   { slug: "cooling-investment-india", short: "Cooling India, read for action", topics: ["cooling"] },
   { slug: "heat-economic-risk", short: "Heat as an economic risk, read for action", topics: ["esg", "labour"] },
   { slug: "rising-heat-rising-risk", short: "Rising heat across Asia and the Pacific, read for action", topics: ["labour", "cooling"] },
+  // added by Phase 4 of briefs/csr-100x-prompt.md; place: false keeps it out of "Read on the newest pages", since
+  // country and city pages carry its own block, "Company giving rules here" (tools/build-csr.js context())
+  { slug: "understand/csr", short: "Company giving and heat", topics: ["csr", "esg"], place: false },
 ];
 
 // ---------- "Read on the newest pages" on city and country pages ----------
@@ -78,6 +81,7 @@ const NUMBERS = {
     "cooling-investment-india": ["power", "urban"],
     "heat-economic-risk": ["informal", "older"],
     "rising-heat-rising-risk": ["urban", "older", "informal"],
+    "understand/csr": ["informal", "urban"],
   },
 };
 
@@ -127,6 +131,7 @@ const SHORT = {
   "cooling-investment-india": "Who in India has cooling, and where could investment go? The World Bank's 2022 report on India's cooling sector, read for action: the India Cooling Action Plan, investment opportunities with figures kept in the report's frame, limits, every reference checked, and a meeting sheet for your role.",
   "heat-economic-risk": "Heat is becoming an economic risk. A World Economic Forum report on insurance, IMF working papers on heat and growth, an Asia-Pacific story with the Asian Development Bank and McKinsey studies of India, read for action: each figure in its own frame, every endnote checked, and a meeting sheet.",
   "rising-heat-rising-risk": "ESCAP's Asia-Pacific Disaster Report 2025, Rising Heat, Rising Risk, read for action: cities, health, work, power and warnings, a regional heat-resilience framework and how to pay for it, each figure in its own frame, every bibliography entry checked, and a meeting sheet for your role.",
+  "understand/csr": "Company giving rules rarely name heat, yet heat protection can sit under health, water, environment and disaster. This page reads the CSR rules of seven countries in their own checked words, and helps prepare a concept note and a checklist for a CSR committee. Not legal, tax or financial advice.",
 };
 const IN_SHORT = {
   label: "In short", copy: "Copy for WhatsApp", copied: "Copied. Paste it into a chat.", failed: "Copying did not work here; select the text above instead.",
@@ -145,4 +150,6 @@ const SHEET = {
 // ---------- the Atom feed of each page's changes ----------
 const FEED = { title: short => `Changes to ${short}`, subtitle: "Each reviewed change to this page on Common Shade, from its record of changes" };
 
-module.exports = { SITE, SHORT, IN_SHORT, SHEET, PAGES, READ, REGIONS, DEMONYM, FIG, NUMBERS, MOVING, QUESTIONS, NEW_QUESTIONS, FEED };
+// the pages read on city and country pages ("Read on the newest pages")
+const PLACE = PAGES.filter(p => p.place !== false);
+module.exports = { SITE, PLACE, SHORT, IN_SHORT, SHEET, PAGES, READ, REGIONS, DEMONYM, FIG, NUMBERS, MOVING, QUESTIONS, NEW_QUESTIONS, FEED };

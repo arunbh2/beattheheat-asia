@@ -1,7 +1,7 @@
 ---
 title: "Printable one-pagers | Common Shade"
 url: https://beattheheat.asia/print/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -29,6 +29,7 @@ Single A4 pages from the map, for meetings, briefings and noticeboards. Each one
 - [Cooling India, read for action: the two-page sheet](https://beattheheat.asia/print/cooling-investment-india/)Two pages, for meetings and noticeboards
 - [Heat as an economic risk, read for action: the two-page sheet](https://beattheheat.asia/print/heat-economic-risk/)Two pages, for meetings and noticeboards
 - [Rising heat across Asia and the Pacific, read for action: the two-page sheet](https://beattheheat.asia/print/rising-heat-rising-risk/)Two pages, for meetings and noticeboards
+- [Company giving and heat: the two-page sheet](https://beattheheat.asia/print/csr/)Two pages, for meetings and noticeboards
 
 ## Heat resilience, stage by stage, by country (two pages each)
 
@@ -98,7 +99,7 @@ Single A4 pages from the map, for meetings, briefings and noticeboards. Each one
 
 Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-© Common Shade contributors. Shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): copy, adapt, translate and share, with credit and a link to beattheheat.asia. Sources cited remain their owners’. Generated 2026-12-09.
+© Common Shade contributors. Shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): copy, adapt, translate and share, with credit and a link to beattheheat.asia. Sources cited remain their owners’. Generated 2026-12-10.
 
 ---
 Human edition: https://beattheheat.asia/print/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
